@@ -1,0 +1,226 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1477
+WAYBACK CAPTURE: 20050925180647
+FILE: pages/solaris7/s7_design_battlemech_1477.html
+TITLE: Marauder MAD-4S
+
+Marauder - MAD-4S : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1477
+THURSDAY, DECEMBER 18, 2003
+UPDATE: 12/11/2004
+164 DOWNLOADS
+Marauder MAD-4S |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+|
+Faction Availability |
+|
+House Steiner-Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE MARCH 4, 3051 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Ferro-Fibrous |
+Tons |
+7.5 |
+12 |
+Head |
+3 |
+9 |
+Center Torso |
+23 |
+33/11 |
+L/R Torso |
+16 |
+22/7 |
+L/R Arm |
+12 |
+22 |
+L/R Leg |
+16 |
+30 |
+|
+Standard |
+Battle Value: |
+1559 |
+|
+C-Bill Cost: |
+7,078,750 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Laser |
+LA |
+2 |
+5 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Gauss Rifle |
+RT |
+7 |
+15 |
+3 |
+Ammo (Gauss Rifle) 8 |
+RT |
+3 |
+3 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+17 |
+30.5 |
+4SE |
+Battle Value: |
+1595 |
+|
+C-Bill Cost: |
+7,309,750 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+LA |
+2 |
+5 |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+Gauss Rifle |
+RT |
+7 |
+15 |
+3 |
+Ammo (Gauss Rifle) 8 |
+RT |
+3 |
+3 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+|
+Totals |
+|
+21 |
+30.5 |
+|
+Overview: |
+**ComStar Technical Readout - MAD-4S - 0708-3054**
+Desperately trying to stand their ground in the face of the Clans, the besieged houses rushed to send advanced technology to the front lines.
+Amongst this equipment one could find Gauss Rifles, Missile Fire Control sytems, advanced Autocannons and Ferro-fibrous armor.
+These items were often found in many different combinations on the various machines of war until our Blessed Order gained a pause for the Inner Sphere, allowing the House militaries to catch their breath and achieve a fair level of standardization in some of their units.
+These records show two examples of a fairly common and simple Lyran Marauder refit. It is not a simple field refit - the BattleMech will have to be taken in to a full-fledged 'Mech depot as to have the advanced heatsinks and ammunition storage constructions installed.
+Both variants use twelve tons of Ferro-Fibrous armour and the massive Poland Model A Gauss Rifle with three tons of aluminium slugs.
+The first variant - derived from the MAD-3M - uses ten double heatsinks, which is sufficient for the regular Large and Medium Lasers, though repeated alpha-striking is not recommended.
+The second variant features two entirely new lower-arm weapon pods. Two Extended- Range Large Lasers now make up the rest of the loadout. The two Medium Lasers were exchanged for two addition double heatsinks, necessary if the pilot wishes to fire the two lasers regularly. |
+Capabilities: |
+While mounting more and better armour than the original Marauders, the MAD-4S is still not the most armoured heavy 'Mech around.
+The Gauss Rifle amplifies the long-range focus of the Marauder, though with two Large and Medium Lasers, the MAD-4S still has a decent short-range bite.
+The MAD-4SE however, relies only on the two Extended-Range Lasers in case of an enemy within the Gauss Rifle's short minimum range. While not being as notoriously inaccurate at short range as LRMs or PPCs, the Gauss Rifle does have problems when its targets are close.
+The 4SE is in its prime when distanced from its target, and field commanders should make sure they don't deploy the 4SE without the companionship of 'Mechs more efficient at close-range combat. |
+Battle History: |
+The fearsome Gauss Rifle, able to dish out concentrated long-range fire like no other weapon in the Inner Sphere, quickly became popular and desired.
+Malvin "Jinx" Evans, well-known drunkard in certain bars on Solaris VII, claims to have placed "at leassht six Gawsh shlags" in clan cockpits on the Lyran front. While this is doubtable, the number of near-intact salvaged Clan 'Mechs did increase slightly after the spheroid Gauss Rifle arrived at the frontlines. |
+Deployment: |
+The 4SE variant became a relatively common Lyran Marauder refit, and many of these still serve with various units in the Federated Commonwealth. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+OdMagnus |
+0 |
+9/30/2004 |
+|
+If anyone wonders what on earth MT is on about, this 'Mech was for .Dragon's MAD refit challenge, and I posted it with the comment "Here's the Lyran refit, the one I thought MajorTom would make. :)" |
+MajorTom |
+0 |
+12/18/2003 |
+|
+LOL, well done. I considered doing a 'mech like this, but I didn't want to drop the PPC's for a Steiner 'mech (felt they'd want it all on one mean machine =P), so I went with mod'ing the Marik version, since it has the most spare tonnage to play with. Plus their 3050 version, the 5M, is AWFUL, so I wanted to give them something decent. |
+|

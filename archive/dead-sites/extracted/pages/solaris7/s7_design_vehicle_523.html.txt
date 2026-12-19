@@ -1,0 +1,217 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=523
+WAYBACK CAPTURE: 20050926172309
+FILE: pages/solaris7/s7_design_vehicle_523.html
+TITLE: Keru APC
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #523
+TUESDAY, JANUARY 25, 2005
+119 DOWNLOADS
+Keru APC |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Wheeled |
+Tonnage: |
+15 Tons |
+Designer: |
+Orochi Cavalcanti |
+Armory: |
+Orochi Teppo - Marshdale |
+Keru HMV (Heavy Metal Vee) File |
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+BATTLEROM IMAGE AUGUST 17, 3023 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+Type/Model: |
+Keru APC |
+Tech: |
+Inner Sphere / 3060 |
+Config: |
+Wheeled Vehicle |
+Rules: |
+Level 1, Standard design |
+|
+|
+Mass: |
+15 tons |
+Power Plant: |
+70 Magna I.C.E. |
+Cruise Speed: |
+64,8 km/h |
+Maximum Speed: |
+97,2 km/h |
+Armor Type: |
+Durallex Standard |
+Armament:
+1 Johnston Minigun Machine Gun
+Manufacturer:    Orochi Teppo
+Location:    Marshdale
+Communications System:    Garret 5M
+Targeting & Tracking System: Garret A6
+Overview:
+In February, 3023, Denizard Cavalcanti was contacted by DCMS representatives to produce an inexpensive Armored Personal Carrier to deploy foot infantry into the battlefield.
+Although somewhat inexpressive, this contract was very important to Orochi Teppo Armories, not only because it was the first military contract they got after the implantation of the new Marshdale factory and the loss of their former manager, Ieharu Cavalcanti in 3020, but mainly because it helped to stabilize the financial situation of the Marshdale filial.
+The DCMS required a heavily armored foot platoon transport, which means internal space for 28 equipped soldiers, at a cost not superior of 100.000 CBills and to be deployed before the end of the year to the garrison infantry forces stationed into the Pesht District.
+Using the Shitsukoi frame, a ten-wheeled truck developed in 3018 to rally competitions, as the base for the new project, Orochi Teppo engineers managed to finish the new design ahead of time and slightly under the budget. The first unit of the Gallop APC, or Keru APC in Japanese, was shipped from Marshdale before November end, in the same year.
+Capabilities:
+Costing slightly less than 100.000 CBills, the 15 Ton Keru is a 6x6, ten-wheeled truck with a reinforced transmission to improve its all terrain characteristics.
+Made in a period where Fusion Engines were rare and valuable, the vehicle was projected with a Magna 70 Internal Combustion Engine.     Cheap and reliable, the engine provides sufficient power to push the vehicle over difficult terrains to a top speed slightly under 100 KPH. Keru APC engineers changed velocity and firepower for toughness, being careful to not to be too slow to compromise its primary mission.
+Armor is its primary characteristic and it has more of them than many mechs with twice its tonnage. Its 4.5 ton of Durallex Standard Armor answers for almost a third of its tonnage and 40% of its end cost, offering a good protection for its crew and passengers.
+The only weapon in the design is a Johnston Minigun, a reliable and well-known Kurita Machine Gun, with 100 rounds. Primarily, it was mounted in a mobile turret, but the approved design had it front mounted and the half-ton of the turret mechanisms diverted to more armor.
+Two reinforced doors at his back give access to a crude but spacious, 3 Ton, platoon sized cabin. Without connection due security considerations, the cockpit access is through a door into the left side, over the front wheel.
+In an overall analysis, Orochi Teppo Keru APC is a cheap and well armored, although not too fast, neither well armed, platoon transport, mainly used by militia infantry units through the Kurita space.
+Variants:
+Through the time, some variants of the Keru APC became available. Three of those variants deserve attention, two military, J and T, and one civilian, V.
+The T variant was born firstly than the main Keru, but it was discarded into the initial tests in favor of more armor. Later, the turret design, with half-ton less armor, was rescued as a variant, using a newly developed Orochi Teppo Gattling Machine Gun.
+Costing a little less than the main variant (97.288 CBills) it divides the preference of the crews, due the better fire arc provide by the turret to the machine gun, which is an important point against swarming infantry or during a tactical fast retreat.
+The second military variant, the J, changes a full ton of armor to improve the platoon cabin tonnage capacity, allowing the Keru APC to transport a full-equipped jump platoon. This specific variant is not very popular and everyone Orochi Teppo Military Consulters will propose faster units to deploy jump platoons. Although that, the variant was necessary to supply the needs of some renitent military units.
+The last variant, the Keru V, was developed to fulfill a civilian role, the transport of values. As a civilian vehicle, it could not afford the military grade machine gun and the cargo capacity is an important factor. Then, they changed the Machine Gun and a full Ton of Armor to allow the transport of 5 Ton of valued cargo. Costing 83.313 CBills, it is the cheapest Keru produced.
+Deployment
+Due its low cost and the technology utilized, the Keru APC is a common option to infantry militia through the Kurita space. Its toughness and reliability is well-deserved reputations, which made it a serious competitor in its very specific niche.
+Type/Model: |
+Keru APC |
+Mass: |
+15 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+8 pts Standard |
+0 |
+1,50 |
+Engine: |
+70 I.C.E. |
+0 |
+4,00 |
+Cruise MP: |
+6 |
+|
+|
+Flank MP: |
+9 |
+|
+|
+Heat Sinks: |
+0 Single |
+0 |
+,00 |
+Cockpit & Controls:
+0 |
+1,00 |
+Crew: |
+1 Members |
+0 |
+,00 |
+Armor Factor: |
+72 pts Standard |
+0 |
+4,50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+2 |
+22 |
+|
+Left / Right Sides: |
+2 |
+18/18 |
+|
+Rear: |
+2 |
+14 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 Machine Gun |
+Front |
+0 |
+100 |
+2 |
+1,00 |
+Infantry Platoon (Foot) |
+Body |
+0 |
+|
+1 |
+3,00 |
+TOTALS: |
+|
+0 |
+|
+3 |
+15,00 |
+Items & Tons Left: |
+|
+|
+|
+5 |
+,00 |
+Calculated Factors: |
+Total Cost: |
+99.975 C-Bills |
+Battle Value: |
+77 |
+Cost per BV: |
+1.298,38 |
+Weapon Value: |
+5 / 5 (Ratio = ,06 / ,06) |
+Damage Factors:     |
+SRDmg = 1; MRDmg = 0; LRDmg = 0 |
+BattleForce2: |
+MP: 6W,    Armor/Structure: 0 / 3 |
+|
+Damage PB/M/L: -/-/-,    Overheat: 0 |
+|
+Class: GL,    Point Value: 1 |
+|
+Specials: tran3 |
+Created with HeavyMetal Vee
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Lord Cain |
+0 |
+1/31/2005 |
+|
+4.5 tons armor...infantry pleasing. And as stated inexpensive |
+Modok |
+5 |
+1/28/2005 |
+|
+nice light infantry carrier, speed is poor compaired to simmiar vehicles but its well armored for its size. and CHEAP. |
+Warhawk |
+4 |
+1/26/2005 |
+|
+Nicely done. A cheap, yet rather efficient infantry carrier. Nice image as well. |
+Knightmare |
+4 |
+1/25/2005 |
+|
+This is lovely...
+cheers |
+|

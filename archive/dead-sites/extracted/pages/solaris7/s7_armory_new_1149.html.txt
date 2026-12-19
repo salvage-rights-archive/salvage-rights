@@ -1,0 +1,308 @@
+SOURCE: http://www.solaris7.com:80/Armory/ArmoryInfo.asp?ID=1149
+WAYBACK CAPTURE: 20060109212515
+FILE: pages/solaris7/s7_armory_new_1149.html
+TITLE: Assault Technologies Ltd.
+
+|
+|
+Get Firefox Plugin |
+|
+Assault Technologies Ltd. |
+Company President: |
+User J.C. |
+Planetary Location: |
+New Avalon |
+|
+Date Founded: |
+4/29/2005 |
+Last Update: |
+1/5/2006 |
+|
+|
+Our firm, Assault Technologies Ltd. has been designing and producing Mechs and Vehicles for the past 30 years, We opened our first factory on New Avalon, in July of 3025 and have been working hard to produce hard working and dependable equipment to this day. |
+BattleMechs |
+BattleMech Name |
+Tonnage |
+Technology |
+Level |
+TRO |
+Rvw |
+Anubis-ABS-3J |
+30 |
+Inner Sphere |
+2 |
+3067 |
+1 |
+Corvis-1J |
+40 |
+Inner Sphere |
+1 |
+3067 |
+1 |
+Ursus-URS-1X |
+50 |
+Inner Sphere |
+1 |
+3067 |
+2 |
+Little Bang-LB-1X |
+50 |
+Inner Sphere |
+1 |
+3067 |
+1 |
+Stalking Spider-SSP-1X |
+50 |
+Inner Sphere |
+1 |
+3067 |
+1 |
+Suicide-SCD-M34 |
+50 |
+Inner Sphere |
+2 |
+3050 |
+2 |
+Shadow Hawk-SHD-5D |
+55 |
+Inner Sphere |
+2 |
+3067 |
+3 |
+Raven II-RVN-5I |
+55 |
+Inner Sphere |
+2 |
+3060 |
+3 |
+Jinggau-JN-G7J |
+60 |
+Inner Sphere |
+1 |
+3067 |
+1 |
+Axeman-AXM-1J |
+65 |
+Inner Sphere |
+1 |
+3060 |
+1 |
+Nova Cat-NC-1X |
+70 |
+Inner Sphere |
+1 |
+3067 |
+2 |
+Penetrator-PTR-4J |
+70 |
+Inner Sphere |
+1 |
+3067 |
+2 |
+Barghest-BGS-2J |
+70 |
+Inner Sphere |
+1 |
+3067 |
+1 |
+Thunder-Thr-1J |
+70 |
+Inner Sphere |
+1 |
+3060 |
+1 |
+Awesome-AWS-8J |
+80 |
+Inner Sphere |
+2 |
+3055 |
+1 |
+Thunder Stallion-TST-1X |
+85 |
+Inner Sphere |
+1 |
+3067 |
+1 |
+Short Bow-SHB-1X |
+85 |
+Inner Sphere |
+2 |
+3067 |
+1 |
+Viking-VKG-1X |
+90 |
+Inner Sphere |
+1 |
+3067 |
+3 |
+Grand Champion-GCP-1n |
+90 |
+Inner Sphere |
+2 |
+3050 |
+1 |
+Alabatross-ALB-3J |
+95 |
+Inner Sphere |
+1 |
+3060 |
+1 |
+Big Bang-BB-1X |
+100 |
+Inner Sphere |
+1 |
+3060 |
+1 |
+Thunder Hawk-TDK-1X |
+100 |
+Inner Sphere |
+1 |
+3067 |
+1 |
+Kodiak-1X |
+100 |
+Inner Sphere |
+1 |
+3067 |
+0 |
+Grand Titan-T-IT-N10J |
+100 |
+Inner Sphere |
+1 |
+3060 |
+1 |
+Not So Great Death-NSGD-1X |
+100 |
+Inner Sphere |
+2 |
+3060 |
+1 |
+Imortal-IMT-1X |
+100 |
+Inner Sphere |
+3 |
+3067 |
+1 |
+Juggernut-1X |
+100 |
+Inner Sphere |
+3 |
+3067 |
+1 |
+Vehicle |
+Vehicle Name |
+Tonnage |
+Technology |
+Level |
+TRO |
+Rvw |
+PT Boat-1X |
+25 |
+Inner Sphere |
+1 |
+3060 |
+1 |
+Wasp Gunship-1X |
+30 |
+Inner Sphere |
+2 |
+3067 |
+2 |
+Zhukov Heavy Tank-Mk III |
+75 |
+Inner Sphere |
+2 |
+3060 |
+1 |
+Broadsword City Assault Tank-Mk I |
+80 |
+Inner Sphere |
+2 |
+3060 |
+1 |
+Los Angeles Class Attack Sub-1X |
+100 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+MRLS-Tbolt |
+100 |
+Inner Sphere |
+2 |
+3060 |
+1 |
+Jupiter Heavy Tank-1X |
+200 |
+Inner Sphere |
+2 |
+3060 |
+3 |
+Missile Boat-1X |
+200 |
+Inner Sphere |
+2 |
+3060 |
+2 |
+Destroyer-1X |
+200 |
+Inner Sphere |
+3 |
+3060 |
+1 |
+Bismar Class Battleship-1X |
+310 |
+Inner Sphere |
+1 |
+2750 |
+1 |
+Intrepid Class Aircraft Carrier-1X |
+510 |
+Inner Sphere |
+2 |
+3060 |
+2 |
+Fighter |
+Fighter Name |
+Tonnage |
+Technology |
+Level |
+TRO |
+Rvw |
+Thunderbolt-A-10 |
+100 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Spaceships |
+Spaceship Name |
+Tonnage |
+Technology |
+Level |
+TRO |
+Rvw |
+Gulfstream- |
+100 |
+Inner Sphere |
+2 |
+3060 |
+2 |
+Model 98 Tugboat- |
+50,000 |
+Inner Sphere |
+2 |
+3060 |
+1 |
+Gargantuan Cargo Transport- |
+100,000 |
+Inner Sphere |
+2 |
+3057 |
+0 |
+Repair Frigate- |
+2,500,000 |
+Inner Sphere |
+2 |
+3060 |
+0 |

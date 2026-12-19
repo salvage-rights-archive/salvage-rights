@@ -1,0 +1,606 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6508
+WAYBACK CAPTURE: 20071013225003
+FILE: pages/solaris7/s7_design_battlemech_6508.html
+TITLE: Warhound WAR-8D
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #6508
+WEDNESDAY, JUNE 28, 2006
+UPDATE: 6/29/2006
+395 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6508]
+|
+Warhound WAR-8D |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Gauntlet |
+Armory: |
+SLDF Desgin and Drafting Board |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+House Steiner-Davion |
+Inner Sphere |
+|
+Star League |
+Star League |
+|
+Terran Hegemony |
+Star League |
+Tags |
+DOGA |
+Custom Image |
+Battlemech |
+|
+BATTLEROM IMAGE OCTOBER 21, 2696 |
+** FOR ISF USE ONLY ** |
+|
+|
+BattleMech
+Technical Readout
+Type/Model: |
+Warhound
+WAR-8D |
+Tech: |
+Inner Sphere 2750 |
+Configuration: |
+Biped BattleMech |
+Rules: |
+Level 2 Custom
+Design |
+Mass: |
+100 tons |
+Chassis: |
+Warrior-2 Mk VII Endo Steel
+|
+Power Plant: |
+300 Vlar Fusion
+|
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets |
+none |
+Jump
+Capacity: |
+none |
+Armor Type: |
+ArcShield VII Mk 5 Standard
+|
+Armament: |
+|
+2 Defiance Disintegrator LB 10-X ACs
+3 Defiance B3M Medium Lasers
+1 Grizzard Model 200 Gauss
+Rifle     |
+|
+Manufacturer: |
+Gorton, Kingsley and
+Thorpe Enterprises
+|
+Location: |
+Satalice
+|
+Communications System: |
+Hector VII
+|
+Targeting & Tracking
+System: |
+Starlight Seeker LX-4K
+|
+Overview:
+The largest mech ever produced by GKTE, the Warhound
+was
+developed under direct order by the SLDF Quartermaster's Command. Under
+the watchful eye of SLDF scientists, the GKTE engineers were instructed
+to develop a mech that blended the dangerous long-range striking power
+of the venerable Highlander, with the deadly "gap-seeking" capabilities
+of the Emperor battlemechs. Chosen by the Quartermaster's Command for
+their reputation for innovation, and having won a lucrative production
+contract with the SLDF for their Einherjar
+medium battlemech, GTKE was eager to comply.
+The goal behind developing the Warhound was to round out the
+capabilities of the SLDF's Royal Assault battalions. Long the favorite
+of the Royal units, the Highlander was found to have some performance
+deficiencies, primarily it's reliance on ammunition. The same held
+true for the Emperor. The Quartermaster's Command hoped to
+find a
+mech to fill the gaps in performance left by each machine.
+The development stage of the Warhound was the longest of any mech that
+GKTE ever developed, and the most costly. The SLDF scientist led design
+group was intent on making the finest combat machine as possible. Over
+the course of the development, the designing engineers were unable to
+select a single weapons configuration that they felt was "ideal" and as
+such, once finally possessed of combat ready prototypes, offered up a
+plethora of variants for the SLDF QC to choose from. Ultimately, the
+Quartermaster's Command selected the WAR-8D Warhound as it's primary
+machine.
+|
+Capabilities:
+Aided by the SLDF scientists, the GKTE plant on
+Satalice
+was retooled to produce the huge 5 ton endo steel Warrior-2 Mk VII
+skeleton for the Warhound. Fully loaded and equipped, the mech would
+weigh in at 100 tons.
+To make the Warhound as long-lived on the battlefield as possible, an
+enormous Vlar 300 grade standard fusion engine was selected to power
+the mech. The dependable, and durable Vlar engine was a costly import
+from Edasich in the Lyran Commonwealth. It's performance record however
+was sterling, and as such, made it the ideal engine for the huge war
+machine. At 32.4 km/h, and at a top speed of 54.0 km/h, the Warhound
+could move at the average speed for most other assault class
+battlemechs.
+The decision to add jump jets, or leave them off was a firestorm debate
+among the designers. Ultimately, it was decided to go without them, in
+order to mount a greater weapon payload. Two jump capable variants were
+developed into the prototype stage, but their deliverable payload
+seemed too weak to the design team.
+To best combine the capabilities of both the Highlander and Emperor,
+GKTE decided to actually utilize components from each mech. Due to it's
+superior tensile strength and New Earth Trading Company's "near"
+proximity to the Satalice plant, GKTE chose to armor the Warhound with
+19.0 tons of ArcShield VII Mk 5 standard armor from New Earth, the same
+armor used for the fearsome Emperor.
+Providing communication and telemetry for the Warhound is the Hector
+VII communication suite from StarCorps Industries on Son Hoa. Used also
+in the Highlander, the Hector VII provides the mech with current
+streaming data from it's lance and company-mates at a significantly
+higher transfer rate than 40% of the other systems available.
+Also from StarCrops Industries on Son Hoa is the Starlight Seeker LX-4K
+targeting and tracking system. Capable of tracking more than 30 enemy
+targets at one time, the superior quality  of the Seeker LX-4K
+made it a must have for the Warhound, not to mention it was the
+T&T
+system used in the Emperor, and as such, in keeping with the entire
+project.
+To blend the dangerous long-range firepower of the Highlander with the
+gap seeking capability of the Emperor, the design group pushed into
+prototype production eight variants of the Warhound. Each used a
+different weapons configuration. Only one was determined to completely
+provide the firepower that the SLDF QC was looking for.
+A Grizzard Model 200 gauss rifle, produced by Yankee Weapon Systems of
+New Earth, mounted in a state-of-the-art VRS or Vertical Rotation
+System in the left torso provides the Warhound with a deadly, heat
+efficient long-range whollop. The VRS allows for highly efficient
+tracking and targeting of mobile enemy units. With a 70 degree vertical
+rotation, the Warhound can target airborne or high ground units without
+making costly stance-pitch adjustments while on the move,
+allowing
+the Warhound to deliver a deadly payload without fear of a miss-step.
+With three tons of ammunition, the Warhound can keep up a dangerous
+barrage of fire from the gauss rifle, with little concern for
+ammunition conservation. The Cellular Ammunition Storage Equipment, or
+CASE mounted in the torso with the gauss rifle protects the mech from a
+potentially deadly capacitor backlash should the gauss rifle take a
+critical strike.
+Supplementing the Grizzard Model 200 gauss rifle are a pair of Defiance
+Disintegrator LB 10-X autocannons, imported from Hesperus II along with
+the three Defiance B3M medium lasers. Each cannon is supplied with two
+tons of ammunition, a ton of cluster munitions, and a ton of standard
+munitions. Again, the ammunition is protected by CASE. Though not
+produced by the same company as the cannons on the Emperor, the
+Disintegrator cannons provide the same middle to short range "gap
+seeking" capabilities as that venerated mech. Rounding out the weapons
+for the Warhound are a trio of medium lasers from Defiance Industries
+on Hesperus II. Mounted in each arm and the right torso, the lasers
+provide an ammo-free secondary weapon, that is heat conservative, since
+the Warhound only mounts three tons of additional heat exchangers.
+During the development stage of the Warhound's production, GKTE
+discovered that Pyrotechnix, a hated rival and well known assault class
+battlemech producer, was also chosen to develop an assault mech for the
+SLDF Quartermaster's Command. Determined to ensure that Pyrotechnix did
+not win the contract, the GKTE engineers set to work to develop a
+"modular" weapon arm. The concept had been introduced by the on-site
+SLDF scientist who had come to Satalice help with the Warhound's
+development.
+This "modular" weapon arm concept was originated with the Mercury and
+its weapon systems, and though simple in theory, was quite complicated
+in application. Essentially, the Warhound's arms were not equipped with
+lower arm and hand actuators, and as such were in essence, large
+cannons on turrets. By developing the arm and cannons as a single unit,
+shoulder, and upper arm actuators, cannons and armor, then repair could
+conceivably become a matter of minutes in comparison to the hours or
+days of other mechs. By removing the whole damaged unit, and replacing
+it with a spare, the mech could in theory, be combat ready in an
+incredibly short amount of time. So long as the torso mounting and
+ammunition feed systems were not destroyed.
+By far the most time consuming and costly design concept, GKTE was
+determined to make the modular cannon-arms work. After nearly six
+months of trial and error, they did. Using arm-mounted assisted drive
+actuators, and specialized compartmentalized ammunition feed systems, a
+formula had been developed that would allow the cannons, armor, and
+actuators to be build as a single component. It was this
+state-of-the-art rapid repair concept that GKTE felt would
+seal
+the contract with the QC.
+|
+Battle History:
+The first battle fought by the Warhound was not one
+in
+service to the SLDF. Rather, it was fought on Outreach, on the
+Pyrotechnix proving grounds. Through the course of the Warhound's
+development, GKTE and Pyrotechnix's bitter rivalry had reached a
+boiling point. Determined to teach each other a lesson, both companies
+agreed to a trial by combat for their machines.
+2 July, 2696 saw the Warhound enter it's baptism of fire. Under command
+of Ret. Cpt. Royson Dent, a lance of security personel, under the
+watchfully eye of the SLDF Quartermaster's Command representatives,
+piloted their Warhound battlemechs into battle against a lance of
+Pyrotechnix produced Sparticus
+battlemechs.
+The fighting was vicious, with the opening barrages from the GKTE
+forces gauss rifles crumpling the armor of the Pyrotechnix mechs from
+long-range. Over the course of half an hour, the ranges closed and the
+mechs laid into each other with wicked abandon. The Warhound's gauss
+rifles cracked armor, while the PPCs of the enemy Sparticus mechs
+vaporised the Warhound's protective plating. Soon each machine was
+smoking and stumbling from the horrific damage being done to
+them. For the next three-quarters of an hour the mechs battled
+back and forth, until finally no mechs were left standing. Each
+company's mech had failed to destroy all of it's enemies, and the
+battle ended in a draw. Having seen the potential of the machines first
+hand, the Quartermaster's Command extended production contracts to both
+companies.
+During it's service with the SLDF Royal regiments, the Warhound became
+known as a mech to rely on, even if it did take a while to reach it's
+destination. The modular cannon arms made for extremely fast repair,
+while the CASE, and standard engine made the mech tremendously hard to
+kill. Heat efficient and capable of long-term combat, the only
+complaint that the SLDF high command did have in regard to the Warhound
+was it's ammunition dependency. The QC had hoped to see a mech produced
+by GKTE that was more energy based, but the sheer battle and damage
+capacity that the Warhound possessed was considered more than
+sufficient to justify the ammunition requirements.
+Used to great success during the Terran Reclamation against Republican
+forces, the Warhound developed a die hard reputation, and became a
+feared opponent on the battlefield. One such battle took place just
+outside the Las Vegas Metropolitan Megaplex, the massive metropolis of
+once casino oriented Las Vegas.
+Fighting the last remaining vestiges of three separate Republican
+regiments, the Baker battalion of the 2nd regiment, 48th Royal
+Battlemech Division, under command of Colonel Kailynn Davidson was sent
+to reclaim the megalopolis. Using the range of her gauss rifles,
+Davidson slowly advanced, breaking the defensive structuring the
+Republicans had established. On a separate spur of the battle, Davidson
+called in support from Delta battalion of the 2nd regiment and it's
+quick-footed Mastiff medium mechs, to flush out those Republicans
+hiding in the city itself. The two units, working in a reverse pincer
+attack, quickly crushed the Republicans on the outskirts, and secured
+the city.
+|
+Variants:
+Due to the modular nature of the weapon arms, once
+the
+Warhound's chassis was completed, the final construction took place
+very quickly. In order to sufficiently impress the Quartermaster's
+Command, GKTE constructed eight variants of the Warhound. Each was
+meant to fight at long range, and carry a powerful punch at closer
+ranges. All utilized the same endo steel skeleton, and 19.0 tons or
+armor. They all also utilized standard
+heat dissipation technologies.
+WAR-1D:
+Equipped
+with two PPCs, an AC/20 with 2 tons of CASE protected ammunition, two
+Streak SRM 2s with a single ton of CASE protected armor and two medium
+lasers, the 1D configuration was a very hot one. Carrying 14 tons of
+heat exchangers, the 1D was sometimes difficult to manage. Yet, if a
+properly trained pilot utilized his range brackets, the machine could
+be quite formidable.
+WAR-2D:
+Again mounting two PPCs, the 2D also mounted two standard 5 grade
+autocannons
+with two tons of CASE protected ammunition and two medium lasers. Also
+carrying 14 tons of additional heat sinks, the 2D made for a dangerous
+long-range shootist, but did not carry a significant short-range punch.
+WAR-3D:
+The
+3D variant carried two PPCs, and AC/20 with two tons of CASE protected
+ammunition, and an LRM 10 with Artemis VI FCS and two tons of
+ammunition. With 20 total heat sinks, the mech could fire it's PPC and
+LRM 10 from a standstill, and not build too dangerous a heat level. Yet
+when on the move, the mech proved too hot to utilize to it's fullest.
+WAR-4D:
+The
+4D variant was a deviation from the feel of the others. It mounted two
+PPCs, an LB 10-X autocannon with two tons of CASE protected ammunition,
+an LRM 10 with Artemis IV FCS and two tons of ammunition. It also
+mounted three Odin's Own Type II jump jets, providing a 90 meter jump
+capacity, and an anti-missile system with a single ton of ammunition.
+Though a viable variant, the GKTE engineers felt it was not powerful
+enough to submit to the QC on it's own.
+WAR-5D:
+Another
+challenging variant was the 5D with it's twin ER PPCs and Ultra 5
+Autocannons. Though it had significant range, and a pair of medium
+lasers for close range combat, the mech was extremely hot. Equipped
+with 14 extra heat sinks it simply was ineffective in a prolonged
+combat.
+WAR-6D:
+The
+6D mounted dual LRM 15 Artemis IV guided missile launchers, with two
+tons of CASE protected ammunition per launcher. It also mounted twin
+PPCs and paired medium lasers. Another viable variant the 6D was
+equipped with 14 extra heat sinks which made volley fire easy and
+simplistic. Capable of delivering significant damage at long range, the
+6D was found to be ineffective at shorter ranges.
+WAR-7D:
+The
+7D was the inspiration for the 8D variant. It mounted twin PPCs and
+dual LB 10-X autocannons, as well as two medium lasers and 8 extra heat
+sinks. Carrying two tons of ammunition for each cannon, the 7D's only
+flaw was it's heat dissipation capacity. Like so many other variants,
+the 7D was simply too hot.
+|
+Notable 'Mechs & Warriors:
+Colonel
+Kailynn Davidson:
+A career soldier, Colonel Davidson served the SLDF with distinction.
+She was known as a dedicated officer who worked hard to get her
+soldiers what they needed. She was a hard commander, who expected
+nothing less than total
+devotion to the SLDF from her troops. Colonel Davidson was killed on
+Terra attempting to reclaim the planet.
+|
+Deployment:
+Seen only among the Royal regiments of the SLDF, the
+Warhound fought alongside such mechs as the Highlander, Emperor, and
+Pillager. Hard to kill, and deadly to their enemies, the mechs had a
+sterling performance record with the SLDF. If a commander was pressed
+to give a complaint about the mech, it would be it's lack of jump
+capability. If asked what the best feature of the mech was, the
+commander would note without hesitation the modular arm construction.
+It made for rapid repair and rearmament, a huge selling point for any
+unit commander.
+The Exodus of Kerensky saw the departure of the Warhound from the Inner
+Sphere. After the Fall, and the Succession Wars, GKTE lost the
+capability to produce the machines. Over the course of nearly three
+centuries, the design schematics for the mech were also lost.
+Clan Ghost Bear has confirmed possession of some of these mechs in one
+of their Brian Caches, and they suspect that the Wolves may be in
+possession of some as well, but are unable to confirm this suspicion.
+|
+Type/Model: |
+Warhound WAR-8D |
+Mass: |
+100 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+152 pts Endo Steel |
+14 |
+5.00 |
+(Endo
+Steel Loc: 1 HD, 2 LA, 2 RA, 1 LT, 2 RT, 2 CT, 2 LL, 2 RL) |
+Engine: |
+300 |
+6 |
+19.00 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+13 Single |
+1 |
+3.00 |
+(Heat
+Sink Loc: 1 RT) |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support,
+Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+304 pts Standard |
+0 |
+19.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+31 |
+47 |
+|
+Center Torso (Rear): |
+|
+12 |
+|
+L/R Side Torso: |
+21 |
+32/32 |
+|
+L/R Side Torso (Rear): |
+|
+10/10 |
+|
+L/R Arm: |
+17 |
+34/34 |
+|
+L/R Leg: |
+21 |
+42/42 |
+Weapons
+& Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 LB 10-X AC |
+RA |
+2 |
+40 |
+10 |
+15.00 |
+(Ammo
+Loc: 4 RT) |
+1 Medium Laser |
+RA |
+3 |
+|
+1 |
+1.00 |
+1 LB 10-X AC |
+LA |
+2 |
+|
+6 |
+11.00 |
+1 Medium Laser |
+LA |
+3 |
+|
+1 |
+1.00 |
+1 Medium Laser |
+RT |
+3 |
+|
+1 |
+1.00 |
+1 Gauss Rifle |
+LT |
+1 |
+24 |
+10 |
+18.00 |
+(Ammo
+Loc: 3 LT) |
+CASE Equipment: |
+LT RT |
+|
+|
+2 |
+1.00 |
+TOTALS: |
+|
+14 |
+|
+73 |
+100.00 |
+Crits & Tons Left: |
+|
+|
+|
+5 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+10,848,000 C-Bills |
+Battle Value: |
+1,959 |
+Cost per BV: |
+5,537.52 |
+Weapon Value: |
+3,230 / 3,230 (Ratio = 1.65 / 1.65) |
+Damage Factors:     |
+SRDmg = 37; MRDmg = 25; LRDmg = 12 |
+BattleForce2: |
+MP: 3,    Armor/Structure:
+8/8 |
+|
+Damage PB/M/L:
+7/5/4,    Overheat: 0 |
+|
+Class:
+MA,    Point Value: 20 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+7/22/2006 |
+|
+Nice concept. I am sure, it will reap its opponents and destroy them quickly. It could even be the inspiration for Amaris' folly (for those who know what I am talking about).
+The fluff is nice, the pictures are great (although I do agree that they are a bit too light for an assault 'Mech).
+Really good job as always.
+|
+D |
+5 |
+7/3/2006 |
+|
+I had something similar in design to this (somewhat) but it wasn't nearly as worked out as your machine here. Prometheus is right, you rival canon artists with your renderings, and this thing does have the feel of a masive machine of war. Sorta reminds me of the Behemoth in that the cockpit gives you a really good scale reference for the machine. There's nothing wrong with twin LB/10X, Gauss, and you've got plenty of supplies for them. Granted, you're simply not gonna make something with this many guns stray too far from supply lines. The artwork is unsurpassed, the fluff is awesome, and the mech is terrifying. This thing should be in a tech readout.
+|
+Prometheus Fire |
+5 |
+6/29/2006 |
+|
+I only have to say that I think FanPro should get you under contract. Your mech images surpass the alot of the recent canon material. Many of the canon mechs look nothing like military machines. Time and time again you put out art that that shows best what a war-making battlemech should look like. |
+Stolen_Thunder |
+0 |
+6/29/2006 |
+|
+nice. even though i think i would prefer the -7d, even though it's heat efficiency isnt the greatest. oh yeah, love the pics, too, of course. |
+Lonely Coyote |
+4 |
+6/29/2006 |
+|
+I had considered mentioning something about the Omni-thing, but you used the technology for easy repair, and never took that next step to provide different weapon configurations, so it is still a Coyote invention. You just helped out, a bit. :)
+The pics are great, but don't have an "Assault" feel to them... I was imagining something more in the "Heavy" range, when I saw your 'Mech hiding in the picture you posted. This last one, with the arms flipped is almost cute. It has a "I'm being sneaky" feel all over. :)
+It is interesting that the final configuration Mounts Twin LB/10-Xs and a Gauss Cannon, since all of the other variants were (Twin PPC)/(AC or LRM) I would have liked to see a little more variety, but that is a minor point, when considering all of the great info in the fluff.
+Nice variety in the picture, yet again, and well written fluff. I like the back-story about its development. :) |
+Gauntlet |
+0 |
+6/29/2006 |
+|
+Okay nitpicker sP!
+1. Fabrizo, in regard to the ammo dependancy, it was addressed in the fluff. Here's the quote "Heat efficient and capable of long-term combat, the only complaint that the SLDF high command did have in regard to the Warhound was it's ammunition dependency. The QC had hoped to see a mech produced by GKTE that was more energy based, but the sheer battle and damage capacity that the Warhound possessed was considered more than sufficient to justify the ammunition requirements." So, nanny-nanny, boo-boo!
+2. Warhawk, thanks for catching that. My goof, it's been fixed.
+As far as the ammo goes, I know it's totally not what the SLDF QC wanted, but the firepower was just too tempting to pass up! And to be honest, I'm amazed nobody busted my chops for practically inventing the omni-mech! Wasn't my intention, but I just noticed it as I was reading through again just now! Heh. Anyhow, hope that solves everything.
+|
+Warhawk |
+5 |
+6/29/2006 |
+|
+I do like the pics, almost a treat there. The fluff is nice as well and I do have to echo Fabrizo about the ammunition amount. The GR has enough, but the LB-X cannons could use a bit more, though from where is the question.
+A fluff issue also, for the -2D model, LB-5X autocannons are a thing of the 3060s and wasn't available during the Star League period. Replacing them with standard AC/5s is a viable alternative.
+All in all a nicely fluffed 'Mech and amazing pics. |
+Fabrizo |
+0 |
+6/28/2006 |
+6/29/2006 |
+Seems a decent enough Mech, good range, punch, and crit seeking ability at a very reasonable price. Taking into consideration its time period, there were few other Mechs that compare.
+Two little nit picks though.
+"the Highlander was found to have some performance deficiencies, primarily it's reliance on ammunition"
+This things easily just as reliant on ammo as the Highlander, so theres no improvement there.
+And a related nit pick, for a Mech as reliant on ammo as this, it really doesnt carry much. For a 1 on 1 fight this would be sufficiant, but for an extended battle, the pilot is going to end up husbanding his ammo fairly quickly. We've been seeing that with the Stormbringer in N&B Throwdown, even with 3 tons for a single LB10X, it has come dangerously low, even in a 1 on 1 battle.
+Over all though, nice Mech, great pic (as always), and good fluff.
+*edit* Hmmm, I think we may be having a little misunderstanding, and thats probably my fault, sorry. I have no problem with Mechs that rely on Ammo dependent weapons to do damage, god knows Ive made them. I was just trying to suggest that I dont think it has enough ammo for a Mech that absolutly needs it to be effective. Since the primary weapons of the Warhound make next to no heat, the trading of the 3 extra SHS for 2 more tons of LB-X ammo and 1 more ton of Gauss ammo would allow the Mech to participate in a much longer engagement.*/edit* |
+|

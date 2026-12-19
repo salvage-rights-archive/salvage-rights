@@ -1,0 +1,107 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=16362
+WAYBACK CAPTURE: 20111221055018
+FILE: pages/solaris7/s7_design_battlemech_16362.html
+TITLE: Battlemaster BLR-PR
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #16362
+TUESDAY, NOVEMBER 22, 2011
+172 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=16362 ]
+Battlemaster BLR-PR
+Level: Custom Level 2 / 3075
+Era [Rules]: All Eras (non-canon) [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 85 Tons
+Designer: Breetai
+Armory: Project Phoenix Rising
+Battlemaster BLR-PR
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3075 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 340 Light Fusion Engine |
+Cruising Speed: | 43.2 km/h |
+Maximum Speed: | 64.8 km/h (86.4 km/h) |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Unknown Standard Armor w/ CASE |
+Armament: |
+2 PPCs |
+1 LB 10-X AC |
+4 Medium Lasers |
+1 Improved C3 Computer |
+Manufacturer: | Black Hawk Mechworks |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+The decision made by Vicore Industries to revive, revamp, and retool centuries-old designs through their much-vaunted Project Phoenix was an inspired one, which led to both a tidy profit and to the re-introduction of designs to the modern battlefield that had been practically unseen for decades. Part of the reason why this was so successful was that the range of 'Mechs that were released formed a very coherent spread of battlefield roles and responsibilities: 'Mechs of all weights, speeds, and mission profiles were developed, allowing for the potential to build up an entire armed force from the Project Phoenix 'Mechs on offer while maintaining balanced capabilities. In the early 3070's, Black Hawk Mechworks performed somewhat of a coup when it 'poached' a number of executives from Vicore; namely those who were responsible for the implementation of Project Phoenix. Since the development of C3i technology, the availability of a robust C3 network that did not rely on highly specialised and expensive Master Units made a very good case for the universal adoption of C3i units in armed forces of virtually any size. The hiring of the individuals responsible for the original Project Phoenix was undertaken so that they could use their expertise and attempt to capture lightning in a bottle for a second time: Project Phoenix Rising, as the initiative was eventually called, was an attempt to build a coherent, universally-applicable force of Battlemechs that also happened to all mount C3i tech. Using the same designs that made the original Project Phoenix a success, Project Phoenix Rising includes a number of both budget, and high-performance models that seek to cover all battlefield roles.
+Capabilities
+Since the inception of the original design, the Battlemaster has been the quintessential Command 'Mech; massive, fast for its size and very well armoured, despite its rather lacklustre weapons package (particularly at range) when compared to its contemporaries on the battlefield. Its best asset has been its ability to keep its pilot alive, operational, and in the field for extended periods, and on occasion its superior protection ahs allowed it to defeat more heavily-armed designs through sheer attrition and the ability to absorb more damage than its opponent. In revamping the Battlemaster for Project Phoenix Rising, Black Hawk Mechworks sought to push its capabilities far in excess of the original design; massively increasing its ranged capabilities as well as its motive systems and protection.
+An Endo-Steel chassis and a Light Fusion Engine provide significant weight savings for the Battlemaster-PR, allowing for a much more diverse and heavy assortment of weapons and equipment. Its frame is encased in 16 tons of CASE-equipped armour; granting it protection in excess of its forebear and very nearly the maximum it is capable of carrying. Perhaps the most striking addition to the Battlemaster's frame is that of triple-strength myomer. This allows the Battlemaster-PR to move at unprecedented speeds for an Assault 'Mech; equalling the movement capabilities of most Heavy Cavalry designs, and letting it outgun practically any Inner Sphere 'Mech that it can't outgun. This mix of expensive technologies makes the Battlemaster-PR one of the most costly 'Mechs in the Black Hawk Mechworks arsenal, however its price is comparable to many XL-engine-mounting Battlemechs produced by other 'Mech manufacturing companies, and its enhanced performance justifies the cost if used as a ride for commanders and veteran or elite pilots. The Battlemaster's weapons load makes it very easy to achieve and maintain the optimum heat levels for myomer activation, and a specialised control panel in the cockpit has been added in order to allow pilots greater control over the activation and deactivation of heatsinks in order to further aid this. Add to this the Battlemaster's massive fists and a kick that can remove the leg of some Medium 'Mechs in a single blow, and you have a brawler that is capable of reaping absolute havoc at melee range.
+The Battlemaster-PR is no slouch at ranged combat, either. The SRM pack of the original design is gone; replaced by a Particle Projection Cannon in a shoulder mount, which is mirrored by another PPC in the other torso. An LB10-X Autocannon completes the trio of long-range, high-penetration weapons, while also allowing for the usage of cluster munitions in order to assault damaged enemy 'Mechs' internal components. Finally, a quartet of Medium Lasers rounds out the design's short-range capabilities, allowing it to return accurate fire when within the minimum rated range of the Particle Cannons. A complement of 12 Double Heatsinks allows the Battlemaster to maintain a number of completely heat-neutral firing plans, aiding the 'Mechs ability to move at an optimum rate.
+Technology Base: | Inner Sphere | 85.00 tons |
+Chassis Config: | Biped | Cost: | 20,325,210 C-Bills |
+BV2: | 2,204 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 4.50 |
+Internal Locations: 5 LT, 3 RT, 6 LA |
+Engine: | 340 | Light Fusion Engine | 20.50 |
+Walking MP: | 4 |
+Running MP: | 6 (8) |
+Jumping MP: | 0 |
+Heat Sinks: | 12 (24) - Double (12 in engine) | 2.00 |
+Gyro: | Standard | 4.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+TSM Locations: 2 LA, 2 LL, 2 RL |
+Armor: | 256 points - Standard Armor | 16.00 |
+CASE Locations: 1 RT | 0.50 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 27 | 43 |
+Center Torso (rear): | | 10 |
+R/L Torso: | 18 | 28 |
+R/L Torso (rear): | | 8 |
+R/L Arm: | 14 | 26 |
+R/L Leg: | 18 | 35 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+LB 10-X AC | RA | 2 | 6 | 11.00 |
+PPC | RT | 10 | 3 | 7.00 |
+2 Medium Lasers | RT | 6 | 2 | 2.00 |
+PPC | LT | 10 | 3 | 7.00 |
+2 Medium Lasers | LT | 6 | 2 | 2.00 |
+Improved C3 Computer | CT | 0 | 2 | 2.50 |
+@LB 10-X (Slug) (10) | RA | -- | 1 | 1.00 |
+@LB 10-X (Cluster) (10) | RA | -- | 1 | 1.00 |
+@LB 10-X (Slug) (10) | RT | -- | 1 | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 9 | Points: 22 |
+4 | 4 | 4 | 2 | 0 | 4 | 1 | Structure: 5 | |
+Special Abilities: TSM, C3I, CASE, MHQ2, SRCH, ES, SOA, FLK 1/1/1 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+12/5/2011
+Ice Hellion
+Something a little different but an interesting member of a C3i unit.
+11/23/2011
+4   Grimnahr
+Its like an Awesome but better ...awesomer?
+11/23/2011
+4   Lafie
+Exept for the "small matter" of them being level 3 tech, Limerickcot.
+Now as for me, I love this take on the old Beemer.
+11/23/2011
+5   LoneWolfSyndrome
+Very well done! Have you thought about maybe switching the standard PPC's to Snubbies and then converting the ML to Pulse, adding a small or two for better control. That's about the only change/variant I'd make to it.
+11/23/2011
+4   Limerickcot
+I like this a lot, too, but isn't CASE II available by 3075? If it is then I think thats the only thing extra I'd want on this. I might contemplate putting in an ER PPC but that changes the heat patterns. Its a nice solid mech.
+11/23/2011
+4   jadedtoxicpixie
+That's got a lot of power in the mid & close range, and should be a sturdy beast even with the Light engine. Nice - excellent C3i brawler or point man for a Heavy/Assault Lance.

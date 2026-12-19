@@ -1,0 +1,220 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8885
+WAYBACK CAPTURE: 20071014093706
+FILE: pages/solaris7/s7_design_battlemech_8885.html
+TITLE: Prince of Darkness POD-S7GE
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8885
+FRIDAY, AUGUST 31, 2007
+UPDATE: 9/9/2007
+66 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8885]
+|
+Prince of Darkness POD-S7GE |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+Cowboy |
+Armory: |
+Garrett-Ericson |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MARCH 4, 3067 |
+** FOR MI2 USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 375 |
+19.5T |
+Gyro: |
+Standard |
+4T |
+Walk: |
+5 [6] MP |
+Run: |
+8 [9] MP |
+Jump: |
+5 MP |
+Double Heat Sinks: |
+16 [32] |
+6T |
+|
+15 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+4 |
+14 |
+Head |
+3 |
+9 |
+Center Torso |
+23 |
+33/11 |
+L/R Torso |
+16 |
+22/8 |
+L/R Arm |
+12 |
+23 |
+L/R Leg |
+16 |
+32 |
+|
+|
+Standard |
+Battle Value: |
+2101 |
+|
+C-Bill Cost: |
+21,524,562 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Small Laser |
+H |
+1 |
+0.5 |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+2 |
+Medium Laser |
+RA |
+2 |
+2 |
+1 |
+ER PPC |
+LT |
+3 |
+7 |
+1 |
+Beagle Active Probe |
+LT |
+2 |
+1.5 |
+1 |
+C3 Slave |
+RT |
+1 |
+1 |
+1 |
+TAG |
+RT |
+1 |
+1 |
+1 |
+Targeting Computer |
+RT |
+3 |
+3 |
+1 |
+Guardian ECM |
+RT |
+2 |
+1.5 |
+2 |
+Jump Jets |
+RL |
+2 |
+2 |
+2 |
+Jump Jets |
+LL |
+2 |
+2 |
+1 |
+Jump Jets |
+CT |
+1 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+3 |
+Triple-Strength Myomer |
+RA |
+3 |
+0 |
+3 |
+Triple-Strength Myomer |
+LA |
+3 |
+0 |
+|
+Totals |
+|
+45 |
+24.5 |
+Overview: |
+While this mech is not a favorite of the Garrett-Ericson design team it has performed marginally in tests designed to test it's field capabilities. We feel we would be remice if we didn't mention the lack of need for ammunition in this battlemech.
+This battlemech was a response to several off colour remarks made by certain competitors about Garrett-Ericsons lack of design use when it came to ecm's, and our belief that a battlemech should be able to withstand long standing field maneuvars.
+While typically Garett-Ericson designs battlemechs with a bit more bite, and a bit better heat management, this is our attempt at quelling the trash talk we receive from other battlemech companies.
+Available to all factions this battlemech is not set for any one particular millitary establishment, which we can only hope will help increase the sell of this design. Although so far the mech has had a hard time moving from our warehouse.
+|
+Capabilities: |
+This battlemech incoroporates use of both the Beagle active probe and the Guardian ECM, coupled with a c3Slave unit for possible induction into a lance using the c3 technology. The advanced electronics suite is probably the saving grace of the battlemech as we feel it's bark is a bit bigger than it's bite.
+Not fully armored, and far from being able to pack a walloping punch this battlemech seems to be capable of handling most any electronic problem. The C3 Slave and the TAG, coupled with the extreme movement capabilities of this battlemech make it a decent battlemech for as far as co-operation with lance mates would go.
+|
+Configuration / Variants: |
+This battlemech is unique in that Garrett-Ericson sent each one into the field with questionaires, asking for pilots to send feedback. After recieving only two pieces of this mail back Garrett- Ericson has only officially came up with one variant.
+The POD-S7GE-1  Which removes the four medium lasers ( two in each arms) and replaces them with the newer extended range version. It also removes the tag in the left torso and replaces it with an Extended range small laser.  Which was approximately the best the design team could come up with, when faced with the remarks left by one particularly fierce warrior, who wanted his Tripple Strength myomer to kick in much quicker.
+The other questionaire has presented problems that the design team has not fixed yet. We are however working on a sword weilding variant of this design. Please stay tuned.
+|
+Battle History: |
+These battlemechs have had little to no battle history, performing only marginally in each unit they have been attached too, the pilots of these battlemechs seem to hold the battlemech back. There's no place in battle for a loud mouthed, no it all, and that seems to be the pilots this battlemech is stuck with.
+Green to the core, and knowing very little about the way battlefield maneuvars work one young green pilot, who was more used to the solarian arena's of his home world, than actual field manuevars, believed that the advanced electronic equipment, coupled with the lack of any ammunition that could possibly explode, would save him. Until he did run upon one of our older battlemechs, the venerable HBK-6GE which made short work of the green pilot, slamming his massive AC20 deep into the internal components of the POD, and wasting nearly 21 million c-bills worth of good electronic equipment.
+In this particular battle the HBK had ran in a lance with several other battlemechs one of which made use of the brand new angel ecm technology. When the pilot of the "POD" could not get a lock with the targeting computer, it was all over for him, as the much slower, much cheaper, and much more deadly HBK ripped chunk after chunk of armor from the machine.
+|
+Deployment: |
+While we really haven't seen much interest in this battlemech we have seen a few deployed. Mostly as companion units to other battlemechs that might need the help of the advanced electronic suite's. Field reports do say, much to our chagrin that the pilots of these battlemechs tend to be green pilots, just graduating the academy. These pilots tend not to work well in a group which further dashes the hopes of Garrett-Ericson of grabbing any good reviews of this battlemech. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/9/2007 |
+|
+Aren't you a bit harsh on Prince of Darkness (just look at the fluff)?
+This 'Mech has a rather low firepower for a 'Mech of this period. Sure it has a good movement profile but to do what?
+This 'Mech cannot activate the TSM in an efficient way. It would have to wait 5 turns at close range, a long time even for a Heavy 'Mech.
+It has also a good electronic warfare package but what use would it have of a Beagle Active Probe for example? And having a TAG and a C3 slave seems a bit too much to me.
+I am not really fan of this 'Mech. |
+Prince of Darkness |
+0 |
+8/31/2007 |
+9/16/2007 |
+EDIT:
+I now that I find to read the damn thing, I have found one thing-
+You're just an ass, aren't you? |
+|

@@ -1,0 +1,662 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+	<title>
+		Fisher-Price Mechworks Armory
+	</title>
+	<meta name="description" content="Solaris7, The Gaming World: Information for Classic Battletech Communities" />
+	<meta name="keywords" content="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,
+	clan,clans,federation,commonwealth,suns,lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,
+	draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,periphery,inner,sphere,merc,mercs,
+	mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+	solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,
+	myomer,castle,brian,first,lord,exodus,civil,succession,general,aleksandr,terra,
+	precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,hanse,victor,tukayyid,sun,tzu,
+	warlord,wardens,crusaders,dragoons,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game," />
+	<meta name="author" content="George 'Skyhigh' Blouin" />
+
+	<script src="/includes/jquery/jquery-1.3.2.min.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.bgiframe.pack.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.tooltip.pack.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.idTabs.pack.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.corner.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery-calendar.pack.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.wresize.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/ui.core.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/ui.tabs.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.fancybox-1.2.6.pack.js" type="text/javascript" language="javascript"></script>
+
+	<script type="text/javascript" src="/includes/js/sidebar.js"></script>
+	<script type="text/javascript" src="/Includes/js/Solaris7.js"></script>
+	<script type="text/javascript" src="/Includes/Menu/milonic_src.js"></script>
+	<script type="text/javascript" src="/Includes/Menu/mmenudom.js"></script>
+	<script type="text/javascript" src="/Includes/Menu/menu_data.js"></script>
+	<!--[if lt IE 7.]>
+	<script defer type="text/javascript" src="/Includes/JS/pngfix.js"></script>
+	<![endif]-->
+
+	<link href="/Includes/css/Solaris7.css" type="text/css" rel="stylesheet" />
+	<link href="/Includes/css/jquery-calendar.css" type="text/css" rel="stylesheet" />
+	<link href="/Includes/css/solaris7-ui-theme.css" type="text/css" rel="stylesheet" />
+	<link href="/includes/css/jquery.fancybox-1.2.6.css" type="text/css" rel="Stylesheet" />
+</head>
+
+<body onload="drawMenus(); urchinTracker('/Fisher-Price_Mechworks_Armory.asp');">
+
+<table border="0" cellpadding="0" cellspacing="0" width="990" style="margin: 5px 0 0 0;">
+	<thead id="Site">
+	<tr>
+		<td valign="top">
+			<div class="Left">
+				<form method="post" action="/Search.asp" id="form1" name="form1">
+				<input type="text" id="EngineString" name="SearchString" value="" /><br />
+				<input type="submit" id="EngineBtn" value="Site Search" class="Button" name="EngineBtn" />
+				</form>
+			</div>
+		</td>
+		<td valign="top" width="840">
+			<div style="z-index:10; position:absolute; left:910px;">
+				<form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+				<input type="hidden" name="cmd" value="_s-xclick" />
+				<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but11.gif" name="submit" alt="Make payments with PayPal - it's fast, free and secure!" />
+				<input type="hidden" name="encrypted" value="-----BEGIN PKCS7-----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-----END PKCS7-----
+				" />
+				<a href="/Donations.asp"><img src="/images/icons/16/help.png" height="16" width="16" alt="Donate" title="Why Donate to Solaris7" border="0" /></a>
+				</form>
+			</div>
+			<a href="/"><img src="/images/website/HeaderLeft4.gif" width="145" height="100" border="0" alt="" />
+			<img src="/images/website/HeaderCenter2.jpg" width="480" height="100" border="0" alt="" />
+			<img src="/images/website/HeaderRight4.gif" width="145" height="100" border="0" alt="" /></a></td>
+	</tr>
+	</thead>
+	<tbody>
+  <tr>
+    <td align="center" valign="top" width="150">
+    <img border="0" src="/images/website/Nav-Top.gif" width="150" height="25" alt="" /><br />
+    <img src="/images/website/Nav-Members.gif" id="Members" name="Members" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Members1', 'Members', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Communications.gif" id="Comm" name="Comm" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Communications4', 'Comm', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Armory.gif" id="Armory" name="Armory" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Armory5', 'Armory', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-TechReadout.gif" id="TRO" name="TRO" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Technical Readouts32', 'TRO', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Fiction.gif" id="Fiction" name="Fiction" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Fiction33', 'Fiction', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Planet.gif" id="Planet" name="Planet" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Planetary Database34', 'Planet', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Links.gif" id="Link" name="Link" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Website Links35', 'Link', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Gallery.gif" id="Image" name="Image" border="0" height="25" width="150" alt=""
+	    onmouseover="popup('Image Gallery36', 'Image', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Downloads.gif" id="Download" name="Download" border="0" height="25" width="150" alt=""
+	    onmouseover="popup('Downloads37', 'Download', -20, 150);" onmouseout="popdown();" /><br />
+	<a href="/NewAdditions.asp"><img src="/images/website/Nav-NewAdditions.gif" border="0" height="25" width="150" alt="" /></a><br />
+	<!--<img src="/images/website/Nav-Ladder.gif" id="Ladder" name="Ladder" border="0" height="25" width="150" alt=""
+		onmouseover="popup('MegaMek Ladder40', 'Ladder', -20, 150);" onmouseout="popdown();" /><br />-->
+    <!--
+    <script>
+    
+    </script>
+    
+	<noscript>
+	
+	</noscript>
+	-->
+    <img border="0" src="/images/website/Nav-Bottom.gif" width="150" height="25" alt="" />
+    <div class="CurUsers">	<b><a href="/Members/MemberProfile.asp?ID=73">Warlock</a></b> @ 09:07:04</div><div class="CurUsers">	<b><a href="/Members/MemberProfile.asp?ID=1580">Lonely Coyote</a></b> @ 08:55:37</div><div class="CurUsers">	<b><a href="/Members/MemberProfile.asp?ID=3721">Ice_Lion</a></b> @ 08:51:41</div>
+    <a href="http://www.classicbattletech.com/" target="_new"><img src="/Images/Sites/CBT.gif" border="0" alt="" /></a>
+	<br /><br />
+    <a href="http://www.battlecorps.com/" target="_new"><img src="/Images/Sites/Battlecorps.gif" border="0" alt="" /></a>
+    <br /><br />
+    <a href="http://www.catalystgamelabs.com/" target="_new"><img src="/Images/Sites/catalyst_logo.png" border="0" alt="" /></a>
+    <br /><br />
+    <a href="http://www.spreadfirefox.com/node&id=0&t=305"><img border="0" alt="Firefox 3" title="Firefox 3" src="http://sfx-images.mozilla.org/affiliates/Buttons/firefox3/110x32_best-yet.png"/></a>
+    <br /><br />
+    </td>
+    <td valign="top" align="left" width="840">
+    <div>
+		<div class="RightFloat"></div>
+		<div class="RightFloat">
+			
+		</div>
+		<div class="LeftFloat">
+			<a href="/Printable.asp?Page=/Armory/ArmoryInfo.asp&amp;QS=Sort%3DTonnage%26Direction%3DASC%26Table%3DTRO%5FBattleMech%5FHTML%26ID%3D2369"><img src="/Boards/images/icon_print.gif" width="16" height="17" border="0" alt="" /></a>
+		</div>
+		<div class="LeftFloat" style="margin-left: 10px;">
+			<a class="Chat" href="http://www.meebo.com/room/solaris7/" target="_blank">Chat Now!</a>
+		</div>
+    </div>
+    <a name="TopOfPage"></a><br />
+    <img src="/images/website/trans.gif" width="840" height="1" border="0" alt="" />
+<script type="text/javascript">
+	$(document).ready(function() {
+		switch ('TRO_BattleMech_HTML') {
+			case "TRO_BattleMech_HTML":
+				$("#Tabs > ul").tabs("select", 1);
+				break;
+			case "TRO_Vehicle":
+				$("#Tabs > ul").tabs("select", 2);
+				break;
+			case "TRO_AerospaceFighter":
+				$("#Tabs > ul").tabs("select", 3);
+				break;
+			case "TRO_Spaceship":
+				$("#Tabs > ul").tabs("select", 4);
+				break;
+			case "TRO_BattleArmor":
+				$("#Tabs > ul").tabs("select", 5);
+				break;
+			case "TRO_Protomech":
+				$("#Tabs > ul").tabs("select", 6);
+				break;
+			case "Miniature":
+				$("#Tabs > ul").tabs("select", 7);
+				break;
+		}
+	});
+</script>
+
+<h1>Fisher-Price Mechworks</h1>
+<div class="Header PadSmall">CEO: <a href="/Members/MemberProfile.asp?ID=4654">Gecarcinus</a></div>
+<div class="Header PadSmall">Location: <a class="NewsLink" href="/Planets/PlanetInfo.asp?ID=1948">Terra</a></div>
+<div class="Header PadSmall">Founded: 11/16/2010</div>
+<div class="Header PadSmall">Data Updated: 11/16/2010</div>
+<br clear="all" />
+<div id="Tabs">
+	<ul>
+		<li><a href="#Description">Description</a></li>
+		<li><a href="#BattleMechs">BattleMechs (7)</a></li>
+	</ul>
+	<div id="Description" class="Armory">
+		<p>This is <em>my first armory,</em> where I'll be learning how to upload and manage designs I suspect might be worth sharing.&nbsp;</p>
+<p>I usually dream up things I imagine buyers in-universe would like to see on the market, which results in things that might feel too optimised and/or simplistic for some people out here in real life.&nbsp; </p>
+		<br clear="all" />
+	</div>
+	<div id="BattleMechs" class="Armory"><table class="tablesorter" cellpadding="2" cellspacing="1" border="0" width="100%">
+<thead>
+<tr><td colspan="9" class="Header">BattleMech</td></tr>
+<tr>
+<th 	class="ColumnHeader" 	align="left" >
+<a class="ColumnHeader" href="?Sort=Name&amp;Direction=DESC&amp;Table=TRO_BattleMech_HTML&ID=2369" > 
+Name
+</a>
+</th>
+<th 	class="ColumnHeader" 	align="right" >
+<a class="ColumnHeader" href="?Sort=vTechnology&amp;Direction=DESC&amp;Table=TRO_BattleMech_HTML&ID=2369" > 
+Technology
+</a>
+</th>
+<th 	class="ColumnHeader" 	align="right" >
+<a class="ColumnHeader" href="?Sort=Tonnage&amp;Direction=DESC&amp;Table=TRO_BattleMech_HTML&ID=2369" > 
+Tonnage
+</a>
+</th>
+<th 	class="ColumnHeader" 	align="center" >
+<a class="ColumnHeader" href="?Sort=RulesLevelDisplay&amp;Direction=DESC&amp;Table=TRO_BattleMech_HTML&ID=2369" > 
+Rules Level
+</a>
+</th>
+<th 	class="ColumnHeader" 	align="center" >
+<a class="ColumnHeader" href="?Sort=EraDisplay&amp;Direction=DESC&amp;Table=TRO_BattleMech_HTML&ID=2369" > 
+Era
+</a>
+</th>
+<th 	class="ColumnHeader" 	align="center" >
+<a class="ColumnHeader" href="?Sort=Rating&amp;Direction=DESC&amp;Table=TRO_BattleMech_HTML&ID=2369" > 
+R
+</a>
+</th>
+<th 	class="ColumnHeader" 	align="center" >
+<a class="ColumnHeader" href="?Sort=ReviewCount&amp;Direction=DESC&amp;Table=TRO_BattleMech_HTML&ID=2369" > 
+#
+</a>
+</th>
+<th 	class="ColumnHeader" 	align="right" >
+<a class="ColumnHeader" href="?Sort=DateCreated&amp;Direction=DESC&amp;Table=TRO_BattleMech_HTML&ID=2369" > 
+Posted
+</a>
+</th>
+<th 	class="ColumnHeader" 	align="right" >
+<a class="ColumnHeader" href="?Sort=Views&amp;Direction=DESC&amp;Table=TRO_BattleMech_HTML&ID=2369" > 
+Views
+</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="startPopUp('/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14615');" 
+
+>
+
+<td
+ align="left" 
+>
+Brundlefly&nbsp;GWS-3
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+55T
+</td>
+<td
+ align="center" 
+>
+Tournament Legal
+</td>
+<td
+ align="center" 
+>
+Clan Invasion
+</td>
+<td
+ align="center" 
+>
+3
+</td>
+<td
+ align="center" 
+>
+4
+</td>
+<td
+ align="right" 
+>
+11/16/2010
+</td>
+<td
+ align="right" 
+>
+174
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="startPopUp('/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14633');" 
+
+>
+
+<td
+ align="left" 
+>
+Shadow Flare&nbsp;BHKU-55DK
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+55T
+</td>
+<td
+ align="center" 
+>
+Tournament Legal
+</td>
+<td
+ align="center" 
+>
+Clan Invasion
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="right" 
+>
+11/26/2010
+</td>
+<td
+ align="right" 
+>
+86
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="startPopUp('/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14625');" 
+
+>
+
+<td
+ align="left" 
+>
+Shadow Flare&nbsp;BHKU-55E
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+55T
+</td>
+<td
+ align="center" 
+>
+Tournament Legal
+</td>
+<td
+ align="center" 
+>
+Clan Invasion
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+4
+</td>
+<td
+ align="right" 
+>
+11/21/2010
+</td>
+<td
+ align="right" 
+>
+147
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="startPopUp('/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14616');" 
+
+>
+
+<td
+ align="left" 
+>
+Crockett&nbsp;5003-IC
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+85T
+</td>
+<td
+ align="center" 
+>
+Introductory
+</td>
+<td
+ align="center" 
+>
+Age of War/Star League
+</td>
+<td
+ align="center" 
+>
+4
+</td>
+<td
+ align="center" 
+>
+4
+</td>
+<td
+ align="right" 
+>
+11/16/2010
+</td>
+<td
+ align="right" 
+>
+169
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="startPopUp('/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14621');" 
+
+>
+
+<td
+ align="left" 
+>
+Crockett&nbsp;CRK-5003-D
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+85T
+</td>
+<td
+ align="center" 
+>
+Tournament Legal
+</td>
+<td
+ align="center" 
+>
+Clan Invasion
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="right" 
+>
+11/19/2010
+</td>
+<td
+ align="right" 
+>
+87
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="startPopUp('/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14622');" 
+
+>
+
+<td
+ align="left" 
+>
+Crockett&nbsp;CRK-5003-SR
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+85T
+</td>
+<td
+ align="center" 
+>
+Tournament Legal
+</td>
+<td
+ align="center" 
+>
+Clan Invasion
+</td>
+<td
+ align="center" 
+>
+4
+</td>
+<td
+ align="center" 
+>
+3
+</td>
+<td
+ align="right" 
+>
+11/19/2010
+</td>
+<td
+ align="right" 
+>
+124
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="startPopUp('/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14620');" 
+
+>
+
+<td
+ align="left" 
+>
+Crockett&nbsp;CRK-5003-W
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+85T
+</td>
+<td
+ align="center" 
+>
+Tournament Legal
+</td>
+<td
+ align="center" 
+>
+Clan Invasion
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="right" 
+>
+11/19/2010
+</td>
+<td
+ align="right" 
+>
+105
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br />
+
+<h3>User Reviews</h3>
+
+<div class="MainRow Margin PadMe" style="width: 99%;">
+	<div class="Right">11/16/2010</div>
+	<div class="Left">
+		
+		<span class="Rating"></span> &nbsp;<a href="/Members/MemberProfile.asp?ID=3780">Vidar</a></div>
+	<br clear="all" />
+	<div class="Margin">Can not wait to see.</div>
+</div>
+		<br />
+    </td>
+  </tr>
+  </tbody>
+  <tfoot>
+  <tr>
+    <td align="center"><a href="#TopOfPage"><img src="/Boards/images/icon_go_up.gif" border="0" alt="" /></a></td>
+    <td><span class="Copyright">Copyright &copy; 2010 Solaris7 Industries.&nbsp; All Rights Reserved</span></td>
+  </tr>
+  <tr>
+    <td colspan="2">
+    <br /><span class="Copyright">WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video 
+    and/or any proprietary material used in connection with the game <b><i>Classic BattleTech</i></b>. WizKids, LLC has granted permission to 
+    Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but 
+    does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever.</span></td>
+  </tr>
+  </tfoot>
+</table>
+<a href="http://www.milonic.com" class="Milonic">http://www.milonic.com</a>
+<script src="http://www.google-analytics.com/urchin.js" type="text/javascript"></script>
+<script type="text/javascript">
+_uacct = "UA-50063-2";
+//urchinTracker();
+</script>
+</body>
+</html>

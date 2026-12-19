@@ -1,0 +1,267 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3638
+WAYBACK CAPTURE: 20050825122308
+FILE: pages/solaris7/s7_design_battlemech_3638.html
+TITLE: Fox Fire FXF-3R
+
+Fox Fire - FXF-3R : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3638
+FRIDAY, APRIL 29, 2005
+UPDATE: 4/29/2005
+39 DOWNLOADS
+Fox Fire FXF-3R |
+Level: |
+Custom Level 2 / 3055 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+60 Tons |
+Designer: |
+MajorTom |
+Armory: |
+Robertson Mechworks |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+ComStar |
+Inner Sphere |
+|
+House Allard-Liao |
+Inner Sphere |
+|
+House Davion |
+Inner Sphere |
+|
+House Kurita |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Magnusson |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+New Star League |
+Inner Sphere |
+|
+Magistracy of Canopus |
+Periphery |
+|
+Taurian Concordat |
+Periphery |
+|
+BATTLEROM IMAGE JANUARY 31, 3055 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Fox Fire FXF-3R |
+Tech: |
+Inner Sphere / 3055 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+60 tons |
+Chassis: |
+RMW Type-H2 Endo Steel |
+Power Plant: |
+300 GM XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Star Slab Standard |
+Armament:
+4 RAMTech 1200 Large Lasers
+2 RAMTech 800 Medium Lasers
+Manufacturer:    Robertson Mechworks
+Location:    New Kyoto
+Communications System:    O/P 3000 COMSET
+Targeting & Tracking System: O/P 1500 ARB
+Overview:
+Based loosely on the Rifleman, the Fox Fire was RMW's first 'mech off of the production lines in mid-3055. With good speed, heavy armor, and a healthy load of weaponry, it was designed to be ideal for extended missions or to respond quickly to breaches in friendly or enemy lines.
+Capabilities:
+The Fox Fire combines old and new technology to produce a deadly yet easily maintained raider and response 'mech.
+For it's primary weaponry, the Fox Fire carries four standard Large Lasers, two in each arm. While lacking the range of more modern weaponry, the sheer fact that there are four of them coupled with the 'mechs above average ground speed minimize this flaw. The Fox Fire is not meant to stay "at range", but rather close with and destroy the enemy as soon as possible. To this end, backup weaponry of two Medium Lasers are also mounted on the center line, adding to the deadly hail of firepower this 'mech can dish out.
+Despite the all-energy configuration, the Fox Fire handles the heat burden quite well. A total of 17 double heat sinks provide a signifigant ammount of cooling, allowing the 'mech to fire ober 85% of it's weaponry without a single worry. Pilots are cautioned against the repeated use of Alpha Strikes, however, since the bleed over, regardless of how small, can still overload the 'mechs circuits after repeated firings.
+Finally, the 'mechs frame and power plant use the most advanced technology available at the time. A GM 300XL engine provides power for the 'mechs various systems and despite it's bulk is one of the most rugged engines available in the XL class. The 'mechs chassis uses Endo Steel technology to lighten the overall structure, although it's bulk, combined with the larger engine, make the interior of the 'mech quite crowded. Engineer's went to specific steps to prevent this from hampering the maintenance of the 'mech though, and systems that commonly wear out were intentionally made easily accessible. Lastly, the intire 'mech is wrapped in   high grade Star Slab armor, with over twelve tons covering it's frame.
+Battle History:
+The Fox Fire has seen it's share of action over the past dozen years, mostly in the so-called Chaos March where it's heavy weapons load and thick armor make it ideal for the extended raiding and guerilla warfare that commonly take place on those worlds.
+Variants:
+There are numerouse field variants of this flexible 'mech, though most deal with trading one or more of the Large Lasers out for different weaponry.
+One of the most common replaces two Large Lasers, the two Medium Lasers, and two double heat sinks with a pair of PPC's. Whether they are ER versions or not depends on the pilot. Officially, this variant is known as the FXF-3T.
+Deployment
+As stated, the Fox Fire is most commonly found in Chaos March, though it is found in varying numbers in all of the Great Houses. It has even reached the periphery in small numbers, mostly with the Taurian Concordat and the Magistracy of Canopus.
+Type/Model: |
+Fox Fire FXF-3R |
+Mass: |
+60 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+99 pts Endo Steel |
+14 |
+3.00 |
+(Endo Steel Loc: 1 HD, 3 LA, 3 RA, 3 RT, 2 LL, 2 RL)
+Engine: |
+300 XL |
+12 |
+9.50 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+17 Double [34] |
+15 |
+7.00 |
+(Heat Sink Loc: 3 LT, 2 RT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+200 pts Standard |
+0 |
+12.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+20 |
+30 |
+|
+Center Torso (Rear): |
+|
+9 |
+|
+L/R Side Torso: |
+14 |
+21/21 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+10 |
+20/20 |
+|
+L/R Leg: |
+14 |
+28/28 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 Large Lasers |
+RA |
+16 |
+|
+4 |
+10.00 |
+2 Large Lasers |
+LA |
+16 |
+|
+4 |
+10.00 |
+2 Medium Lasers |
+CT |
+6 |
+|
+2 |
+2.00 |
+TOTALS: |
+|
+38 |
+|
+72 |
+60.00 |
+Crits & Tons Left: |
+|
+|
+|
+6 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+11,275,200 C-Bills |
+Battle Value: |
+1,401 |
+Cost per BV: |
+8,047.97 |
+Weapon Value: |
+2,206 / 2,206 (Ratio = 1.57 / 1.57) |
+Damage Factors:     |
+SRDmg = 32; MRDmg = 18; LRDmg = 2 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 5/2 |
+|
+Damage PB/M/L: 5/4/-,    Overheat: 0 |
+|
+Class: MH,    Point Value: 14 |
+Created with HeavyMetal Pro
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+5/1/2005 |
+|
+A nice concept, the "small" brother of the Flashman rather than of the Rifleman.
+I think it will work well where the original felt thanks to its heavier firepower, good protection and good heat management.
+A good job. |
+|

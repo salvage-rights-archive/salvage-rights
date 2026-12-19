@@ -1,0 +1,345 @@
+SOURCE: http://www.solaris7.com:80/TRO/Aerospace/FighterInfo.asp?ID=22
+WAYBACK CAPTURE: 20050921042518
+FILE: pages/solaris7/s7_design_fighter_22.html
+TITLE: Hawkeye F/R
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #22
+SUNDAY, APRIL 11, 2004
+134 DOWNLOADS
+Hawkeye F/R |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Conventional |
+Tonnage: |
+30 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+Hawkeye HMA (Heavy Metal Aero) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE APRIL 8, 3065 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Hawkeye |
+Tech: |
+Inner Sphere / 3067 |
+Vessel Type: |
+Conventional Fighter |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+30 tons |
+Power Plant: |
+210 Fusion |
+Safe Thrust: |
+7 |
+Maximum Thrust: |
+11 |
+Armor Type: |
+Standard |
+Armament:
+1 TAG
+1 Beagle Active Probe
+1 ER Large Laser
+Manufacturer:    Jalastar Aerospace
+Location:    Panpour
+Overview:
+Plans of refurnishing the garrison aerospace forces of the Federated Commonwealth had been in the works for a short time when civil war hit full-force, causing resources to be diverted from that project as the devastating conflict raged across the realm.
+However, as the war progressed, Davion high command saw the need for cost-effective conventional fighters stationed with their defensive forces. As a result of this, two fighters were devised; the Hawkeye medium strike fighter and the Shreaker heavy strike fighter.
+As the Marik Heavy Strike Fighter, both of them use relatively expensive fusion engines to maximize the payload - however the engine sizes needed were so small that the costs will still be relatively low.
+Capabilities:
+The Hawkeye is part spotter and part strike fighter. Able to accelerate at 5,5G, it is among the quickest conventional fighters ever created. This complements its electronics package nicely - its ability to react quickly to combat situations and bring its artillery target acquisitioning gear to hot spots on the battlefield has gained an advantage for a number of Davion units in tight situations.
+The Hawkeye also mounts an extensive active sensor array within its large nose - allowing it to act as a scout plane if needed, seeking out enemy supply depots and force columns for friendly artillery to shell.
+Not neglecting direct fire capabilities, an ER Large Laser is also fitted in the nose. Tied to an advanced Targeting Computer, it can direct accurate long-range fire in air-to-air fights as well as being able to strafe ground units to some degree.
+All of these traits combine to create a versatile fighter capable of performing important support functions for a planetary defense unit, and Davion command has issued that a small number of Hawkeyes be placed with the majority of the militia units.
+Variants:
+The Hawkeye R is a further specialized reconnaissance variant. The ER Large Laser is removed in favor of a quartet of ER Medium Lasers tied to a smaller targeting computer, while a lone ER Small Laser guards the aft arc.
+The remaining tonnage is used for an external fuel tank, carrying one ton of fuel and giving the Hawkeye R an extensive operational timeframe.
+In addition, this variant mounts advanced optical sensors similar to those on the Boomerang, allowing for pictures of all sorts to be taken from far away for intelligence sections to study.
+The Hawkeye R has become quite popular as a dogfighter due to the high damage potential of the lasers. The fuel tank, optics and active probe are often discarded for extra weaponry; it has become common to fit four Medium Lasers in the nose and one ER Medium Laser in each wing.
+Deployment
+Hawkeyes did not begin to come off the Jalastar Aerospace lines on Panpour until the end of the civil war, and few saw action in that conflict. However, quite a few Hawkeyes are now beginning to filter out to various militias, and the lithe fighter has become a pretty common sight in Davion AFBs.
+Class/Model/Name: |
+Hawkeye |
+Mass: |
+30 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+210 Fusion |
+9,00 |
+Engine Shielding: |
+|
+4,50 |
+Structural Integrity: |
+7 |
+,00 |
+Safe Thrust: |
+7 |
+|
+Maximum Thrust: |
+11 |
+|
+Heat Sinks: |
+10 Double |
+,00 |
+Fuel: |
+|
+2,00 |
+Cockpit & Avionics: |
+|
+3,00 |
+Armor Factor: |
+30 Standard |
+2,00 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Nose: |
+|
+11 |
+|
+|
+|
+|
+|
+Left / Right Wings: |
+|
+7 / 7 |
+|
+|
+|
+|
+|
+Aft: |
+|
+5 |
+|
+|
+|
+|
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+1 TAG |
+Nose |
+-- |
+-- |
+-- |
+-- |
+0 |
+1,00 |
+1 Beagle Active Probe |
+Nose |
+-- |
+-- |
+-- |
+-- |
+0 |
+1,50 |
+1 ER Large Laser |
+Nose |
+8 |
+8 |
+8 |
+-- |
+12 |
+5,00 |
+1 Targeting Computer |
+Body |
+|
+|
+|
+|
+|
+2,00 |
+TOTALS: |
+|
+|
+|
+|
+|
+12 |
+30,00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+,00 |
+Calculated Factors: |
+Total Cost: |
+1 191 055 C-Bills |
+Battle Value: |
+494 |
+Cost per BV: |
+2 411,04 |
+Weapon Value: |
+565 (Ratio = 1,14) |
+Damage Factors:     |
+SRDmg = 8; MRDmg = 7; LRDmg = 3; ERDmg = 0 |
+BattleForce2: |
+MP: 7N,    Armor/Structure: 1 / 0 |
+|
+Damage PB/M/L: 1/1/1,    Overheat: 0 |
+|
+Class: FL,    Point Value: 5 |
+|
+Specials: tag, prb |
+Hawkeye R
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+1 TAG |
+Nose |
+-- |
+-- |
+-- |
+-- |
+0 |
+1,00 |
+1 Beagle Active Probe |
+Nose |
+-- |
+-- |
+-- |
+-- |
+0 |
+1,50 |
+2 ER Medium Laser |
+Nose |
+5 |
+5 |
+-- |
+-- |
+10 |
+2,00 |
+1 ER Medium Laser |
+LW |
+5 |
+5 |
+-- |
+-- |
+5 |
+1,00 |
+1 ER Medium Laser |
+RW |
+5 |
+5 |
+-- |
+-- |
+5 |
+1,00 |
+1 ER Small Laser |
+Aft |
+3 |
+-- |
+-- |
+-- |
+2 |
+0,50 |
+1 Targeting Computer |
+Body |
+|
+|
+|
+|
+|
+1,00 |
+1 Optical Sensors |
+Nose |
+|
+|
+|
+|
+|
+,50 |
+1 External Fuel Tank |
+|
+|
+|
+|
+|
+|
+1,00 |
+TOTALS: |
+|
+|
+|
+|
+|
+22 |
+30,00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+,00 |
+Calculated Factors: |
+Total Cost: |
+1 330 493 C-Bills |
+Battle Value: |
+673 |
+Cost per BV: |
+1 976,96 |
+Weapon Value: |
+686 (Ratio = 1,02) |
+Damage Factors:     |
+SRDmg = 20; MRDmg = 15; LRDmg = 0; ERDmg = 0 |
+BattleForce2: |
+MP: 7N,    Armor/Structure: 1 / 0 |
+|
+Damage PB/M/L: 2/2/-,    Overheat: 0 |
+|
+Class: FL,    Point Value: 7 |
+|
+Specials: tag, prb |
+|
+|
+|
+|
+|

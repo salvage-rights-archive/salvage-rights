@@ -1,0 +1,222 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3169
+WAYBACK CAPTURE: 20071012065751
+FILE: pages/solaris7/s7_design_battlemech_3169.html
+TITLE: G.S. Wild Weasel
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3169
+FRIDAY, MARCH 11, 2005
+UPDATE: 3/11/2005
+176 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3169]
+|
+G.S. Wild Weasel |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+60 Tons |
+Designer: |
+Ek chuah |
+Armory: |
+NOIDS R&D Facility |
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER 22, 3067 |
+** FOR ISF USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Compact (Small) |
+2T |
+Engine: |
+XL 240 |
+6T |
+Gyro: |
+Extra-Light |
+1.5T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+11 [22] |
+1T |
+|
+9 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+6 |
+11.5 |
+Head |
+3 |
+8 |
+Center Torso |
+20 |
+28/8 |
+L/R Torso |
+14 |
+20/8 |
+L/R Arm |
+10 |
+18 |
+L/R Leg |
+14 |
+24 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Rotary AC/2 |
+RT |
+3 |
+8 |
+2 |
+Ammo (Rotary AC/2) 45 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Rotary AC/2 |
+LT |
+3 |
+8 |
+2 |
+Ammo (Rotary AC/2) 45 |
+LT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+2 |
+ER Medium Laser |
+RT |
+2 |
+2 |
+2 |
+ER Medium Laser |
+LT |
+2 |
+2 |
+2 |
+Machine Gun |
+RA |
+2 |
+1 |
+1 |
+Ammo (Machine Gun) 100 |
+RA |
+1 |
+0.5 |
+2 |
+Machine Gun |
+LA |
+2 |
+1 |
+1 |
+Ammo (Machine Gun) 100 |
+LA |
+1 |
+0.5 |
+2 |
+Rocket Launcher/10 |
+RA |
+2 |
+1 |
+1 |
+Rocket Launcher/10 |
+RT |
+1 |
+0.5 |
+2 |
+Rocket Launcher/10 |
+H |
+2 |
+1 |
+1 |
+Rocket Launcher/10 |
+LT |
+1 |
+0.5 |
+2 |
+Rocket Launcher/10 |
+LA |
+2 |
+1 |
+1 |
+Double Heat Sink |
+RA |
+3 |
+1 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+|
+Totals |
+|
+36 |
+32 |
+|
+Overview: |
+... |
+Capabilities: |
+... |
+Configuration / Variants: |
+... |
+Battle History: |
+... |
+Deployment: |
+... |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ek chuah |
+0 |
+3/18/2005 |
+3/18/2005 |
+The mech is just an approximation of the ZOIDS Gun Sniper (piloted by Leena in the series) using BT rules. Her G.S. on the show wasn't known for being the quickest ZOID on two feet, so I saw no reason to make it any faster that it had to be. I included the Lvl. 3 tech based purely on weight and space concerns. I know, I know...Mechs Rule! and ZOIDS Drool! |
+Ice Hellion |
+0 |
+3/18/2005 |
+|
+This could work as a fine harasser if it had a little more speed. Reverse to lvl 2, drop the RL and the MG for a larger engine and you should be able to have a 5/8 Mech. |
+|

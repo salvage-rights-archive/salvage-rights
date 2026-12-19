@@ -1,0 +1,137 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=103
+WAYBACK CAPTURE: 20050907064933
+FILE: pages/solaris7/s7_design_ship_103.html
+TITLE: Kortenaer monitor 1
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #103
+SUNDAY, MAY 16, 2004
+91 DOWNLOADS
+Kortenaer monitor 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Monitor |
+Tonnage: |
+30,000 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Kortenaer monitor HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE MARCH 6, 3067 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Kortenaer monitor
+Tech: Inner Sphere / 3067
+Vessel Type: Monitor (JumpShip Transportable)
+Rules: Level 3, Standard design
+Rules Set: AeroTech2
+Mass: 30,000 tons
+Power Plant: Standard
+Safe Thrust: 6
+Maximum Thrust: 9
+Armor Type: Standard
+Armament:
+1 Heavy NPPC
+30 Small Pulse Laser
+10 Heavy Gauss Rifle
+2 NL55
+2 Barracuda-T
+20 LRM 20+ArtIV
+2 NL45
+------------------------------------------------------------------------------
+==Overview:==
+The Kortenaer is the smallest type of monitor. Designed to replace the assault
+dropship in direct combat against warships.
+==Capabilities:==
+Formost a combat warship. She carries a heavy firepower and carries a squadron
+of bombers and of fighters as well as 2 other small craft. She is also so fast
+that special devices were inmplanted inside the ships strucutural inergity
+systems to allow for high speed manuvering and keeping hte crew from blacking
+out.
+==Battle History:==
+A Kortenaer class vessels hells wind detained a cargo vessel that after
+scanned had contraband on it. As they attempted to dock the vessel moved away
+and hit the Hells wind when she manuverd out the way. THe cargo vessle being
+smaller basically was hurled into space. The Hells wind using ther high speed
+was able to catch up and slow down cargo vessel. After boarding her they found
+not contraband but a ship full of children and teens fleeing from a doomed
+world.....
+==Deployment==
+Over 100 are being used. Many patrol star systems keeping the peace. The fleet
+uses another 50 as part of transport escorts.
+------------------------------------------------------------------------------
+Class/Model/Name: Kortenaer monitor
+Mass: 30,000 tons
+Equipment: Mass
+Power Plant, Drive & Control: 10,800.00
+Thrust: Safe Thrust: 6
+Maximum Thrust: 9
+Structural Integrity: 30 900.00
+Total Heat Sinks: 400 Double 209.00
+Fuel & Fuel Pumps: 1,037.00
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 75.00
+Fire Control Computers: .00
+Food & Water: (101 days supply) 92.00
+Armor Type: Standard (40 total armor pts) 18.00
+Capital Scale Armor Pts
+Location: L / R
+Fore: 11
+Fore-Left/Right: 6/6
+Aft-Left/Right: 6/6
+Aft: 5
+Cargo:
+Bay 1: Fighters (12) with 6 doors 1,800.00
+Small Craft (12) with 2 doors 2,400.00
+Heavy Vehicles (51-100T) (2) 200.00
+Cargo (1) with 5 doors 1,851.00
+DropShip Capacity: 1 Docking Hardpoints 1,000.00
+Grav Decks #1 - 2: (250-meter diameter) 200.00
+Life Boats: 16 (7 tons each) 112.00
+Escape Pods: 15 (7 tons each) 105.00
+Crew and Passengers:
+8 Officers (12 minimum) 80.00
+43 Crew (43 minimum) 301.00
+17 Gunners (17 minimum) 119.00
+15 Marine Battle Armor Troopers/Elementals 105.00
+100 Bay Personnel .00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+1 Heavy NPPC Nose 15 15 15 15 225 3,000.00
+5 Small Pulse Laser Nose 2(15) -- -- -- 10 5.00
+10 Heavy Gauss Rifle(104 roNose 25(250)20(200)10(100) -- 20 206.00
+1 NL55 FL/R 6 6 6 6 170 2,200.00
+1 Barracuda-T(10 msls) FL/R 2 2 2 2 20 800.00
+5 Small Pulse Laser FL/R 2(15) -- -- -- 20 10.00
+5 LRM 20+ArtIV(60 rounds) FL/R 8(80) 8(80) 8(80) -- 60 130.00
+1 NL45 AL/R 5 5 5 5 140 1,800.00
+5 Small Pulse Laser AL/R 2(15) -- -- -- 20 10.00
+5 LRM 20+ArtIV(60 rounds) AL/R 8(80) 8(80) 8(80) -- 60 130.00
+5 Small Pulse Laser Aft 2(15) -- -- -- 10 5.00
+1 Lot Spare Parts (1.00%) 300.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 755 30,000.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 138,252,528 C-Bills
+Battle Value: 24,559
+Cost per BV: 5,629.4
+Weapon Value: 9,103 (Ratio = .37)
+Damage Factors: SRV = 970; MRV = 733; LRV = 398; ERV = 113
+Maintenance: Maintenance Point Value (MPV) = 67,177
+(15,612 Structure, 30,750 Life Support, 20,815 Weapons)
+Support Points (SP) = 70,680 (105% of MPV)
+BattleForce2: Not applicable
+|
+|
+|
+|
+|

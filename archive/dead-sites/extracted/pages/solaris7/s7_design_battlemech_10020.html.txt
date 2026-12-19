@@ -1,0 +1,191 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10020
+WAYBACK CAPTURE: 20080531172026
+FILE: pages/solaris7/s7_design_battlemech_10020.html
+TITLE: Orion ON1-KR
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10020
+SUNDAY, MAY 25, 2008
+UPDATE: 5/26/2008
+43 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10020]
+Orion ON1-KR |
+Level: |
+Custom
+Level 2
+/ 2750 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+75
+Tons |
+Designer: |
+Grimnahr
+|
+Armory: |
+Whittington Mech Works
+|
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER
+22, 2570 |
+** FOR ISF USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA+LA |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Ferro-Fibrous |
+Tons |
+7.5 |
+11.5 |
+Head |
+3 |
+9 |
+Center Torso |
+23 |
+30/9 |
+L/R Torso |
+16 |
+20/10 |
+L/R Arm |
+12 |
+20 |
+L/R Leg |
+16 |
+29 |
+|
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LB 10-X AC |
+RT |
+6 |
+11 |
+2 |
+Ammo (LB 10-X AC) 10 |
+RT |
+2 |
+2 |
+1 |
+LRM-15 |
+LT |
+3 |
+7 |
+1 |
+Artemis IV FCS |
+LT |
+1 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+SRM-2 |
+LA |
+1 |
+1 |
+1 |
+Ammo (SRM-2) 50
+|
+LT |
+1 |
+1 |
+1 |
+Ammo (LRM-15) 16
+|
+rt |
+2 |
+2 |
+|
+Totals |
+|
+33 |
+28 |
+Overview: |
+Another Field upgrade kit produced by Whittington Mech Works ...Striving to bring new life to old warhorses |
+Capabilities: |
+Providing upgrades to the Orion platform The minds at W.M.W. have brainstormed for about 20 min and came up with the ON1-KR refit kit exchanging the old AC 10 with a new LBX model and providing Artemis VI to the death bloom LRM system. Also adding the protection of C.A.S.E. to both torso locations keeping the original medium lasers and SRM launcher. The Armor was reduced to 12 and 1/2 tons of fer-fibrous for the same amount of protection keeping this workhorse in prime condition for years to come |
+Configuration / Variants: |
+No other field upgrade packages or changes are currently beeing produced by W.M.W. |
+Battle History: |
+Reports from customers who have purchased this refit kit have come back with a few comments such as the ammo feed for the AC still jams if you load all 20 rounds in the hopper and the LRM system or shoulder actuator stop functioning the problem is old and known but the same fixes that techs have used to remedy problems still hold true |
+Deployment: |
+Mostly bought by Merc units and Militia units |
+|
+User Reviews
+5/26/2008
+Prince of Darkness
+I like it. The SRM 2 is kinda odd, but packing with infernos, the Artemis, and the LBX kinda makes up for it. I would hope for a variant with either a gauss rifle or AC/20 to take advantage of the LB-10.
+Nice job.
+5/26/2008
+Ice Hellion
+A new life in 2750?
+You would still be 1 ton underweight (another ton of ammo for the LB10-X?).
+It is nearly as powerful as the 3050 Upgrade of the Orion while costing half less.
+Like your other upgrade kit, I have troubles with the Double Heat Sinks.
+Nice job.
+Design Updated on 5/26/2008 8:59:05 AM
+5/25/2008
+Grimnahr
+I forgot to add the 2 tons of LRM ammo ill fix it as soon as i figure out how =)

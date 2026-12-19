@@ -1,0 +1,1728 @@
+SOURCE: http://www.solaris7.com/Armory/ArmoryInfo.asp?ID=393
+WAYBACK CAPTURE: 20110716105215
+FILE: pages/solaris7/s7_armory_new_393.html
+TITLE: TRO 3058
+
+|
+|
+Myrmidon @ 03:48:30
+Mediocrates @ 03:35:16
+|
+Chat Now!
+TRO 3058
+CEO: FASA
+Location: Terra
+Founded: 7/20/2003
+Data Updated: 7/16/2010
+Description
+BattleMechs (56)
+Vehicles (36)
+Incredible discoveries of ancient, long-buried Star League records have uncovered dozens of BattleMech and vehicle designs thought lost to antiquity. Re-tooled for the 31st century, these blueprints have porduced the latest and most effective weapons in the Inner Sphere's life-or-death struggle against the invading Clans.
+BattleTech Technical Readout: 3058 provides illustrations, descriptions and game statistics for these classic units and for new Inner Sphere and Clan BattleMechs, including modular BattleMech designs featured in full color. Technical Readout: 3058 also offers a host of tanks, hovercraft, and other armored vehicles upgraded with the latest weapons and equipment.
+All mechs and vehicles contained within are official versions and may be used in any tournament and/or sanctioned matches.
+FINISHED
+BattleMechs Updated to Total Warfare ruleset; SSW files added
+The Topps Company, Inc. has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video and/or any proprietary material used in connection with the game BattleTech.
+Battlecorps.com provides an online store for purchase of this sourcebook. A PDF copy of TRO 3058 Upgrade is available for purchase and download HERE .
+BattleMech |
+Name
+|
+Technology
+|
+Tonnage
+|
+Rules Level
+|
+Era
+|
+R
+|
+#
+|
+Posted
+|
+Views
+|
+Piranha
+|
+Clan
+|
+20T
+|
+Tournament Legal
+|
+Succession Wars
+|
+0
+|
+0
+|
+7/20/2003
+|
+2339
+|
+Fire Falcon
+|
+Clan
+|
+25T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+7/20/2003
+|
+2395
+|
+Arctic Cheetah (Hankyu)
+|
+Clan
+|
+30T
+|
+Tournament Legal
+|
+Succession Wars
+|
+0
+|
+0
+|
+7/21/2003
+|
+1962
+|
+Battle Cobra
+|
+Clan
+|
+40T
+|
+Tournament Legal
+|
+Succession Wars
+|
+0
+|
+0
+|
+7/21/2003
+|
+2325
+|
+Mongrel (Grendel)
+|
+Clan
+|
+45T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+7/21/2003
+|
+2176
+|
+Shadow Cat
+|
+Clan
+|
+45T
+|
+Tournament Legal
+|
+Succession Wars
+|
+0
+|
+0
+|
+7/22/2003
+|
+3451
+|
+Hunchback IIC
+|
+Clan
+|
+50T
+|
+Tournament Legal
+|
+Succession Wars
+|
+0
+|
+0
+|
+7/25/2003
+|
+2268
+|
+Hunstman (Nobori-nin)
+|
+Clan
+|
+50T
+|
+Tournament Legal
+|
+Succession Wars
+|
+0
+|
+0
+|
+8/22/2003
+|
+2090
+|
+Black Lanner
+|
+Clan
+|
+55T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+3/18/2005
+|
+2251
+|
+Thresher
+|
+Clan
+|
+60T
+|
+Tournament Legal
+|
+Succession Wars
+|
+0
+|
+0
+|
+3/18/2005
+|
+1620
+|
+Crossbow
+|
+Clan
+|
+65T
+|
+Tournament Legal
+|
+Succession Wars
+|
+0
+|
+0
+|
+3/21/2005
+|
+1736
+|
+Ebon Jaguar (Cauldron-Born)
+|
+Clan
+|
+65T
+|
+Tournament Legal
+|
+Succession Wars
+|
+0
+|
+0
+|
+3/21/2005
+|
+3320
+|
+Grizzly
+|
+Clan
+|
+70T
+|
+Tournament Legal
+|
+Succession Wars
+|
+0
+|
+0
+|
+3/21/2005
+|
+1869
+|
+Night Gyr
+|
+Clan
+|
+75T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+3/21/2005
+|
+2402
+|
+Kingfisher
+|
+Clan
+|
+90T
+|
+Tournament Legal
+|
+Succession Wars
+|
+0
+|
+0
+|
+4/25/2005
+|
+2346
+|
+Supernova
+|
+Clan
+|
+90T
+|
+Tournament Legal
+|
+Succession Wars
+|
+0
+|
+0
+|
+4/25/2005
+|
+2401
+|
+Turkina
+|
+Clan
+|
+95T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+4/25/2005
+|
+2849
+|
+Kodiak
+|
+Clan
+|
+100T
+|
+Tournament Legal
+|
+Succession Wars
+|
+0
+|
+0
+|
+4/25/2005
+|
+2898
+|
+Nexus NXS1-A
+|
+Inner Sphere
+|
+25T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+7/20/2003
+|
+1714
+|
+Raptor RTX1-O
+|
+Inner Sphere
+|
+25T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+7/20/2003
+|
+2380
+|
+Falcon Hawk FNHK-9K
+|
+Inner Sphere
+|
+35T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+7/21/2003
+|
+1839
+|
+Night Hawk NTK-2Q
+|
+Inner Sphere
+|
+35T
+|
+Tournament Legal
+|
+Age of War/Star League
+|
+0
+|
+0
+|
+7/21/2003
+|
+1883
+|
+Owens OW-1
+|
+Inner Sphere
+|
+35T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+7/21/2003
+|
+2145
+|
+Spector SPR-5F
+|
+Inner Sphere
+|
+35T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+7/21/2003
+|
+2021
+|
+Talon TLN-5W
+|
+Inner Sphere
+|
+35T
+|
+Tournament Legal
+|
+Age of War/Star League
+|
+0
+|
+0
+|
+7/21/2003
+|
+1789
+|
+Strider SR1-O
+|
+Inner Sphere
+|
+40T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+7/21/2003
+|
+1639
+|
+Firestarter FS9-O
+|
+Inner Sphere
+|
+45T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+7/21/2003
+|
+1708
+|
+Blackjack BJ2-O
+|
+Inner Sphere
+|
+50T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+7/25/2003
+|
+1970
+|
+Chameleon CLN-7V
+|
+Inner Sphere
+|
+50T
+|
+Introductory
+|
+Age of War/Star League
+|
+0
+|
+0
+|
+7/25/2003
+|
+1832
+|
+Enfield END-6Q
+|
+Inner Sphere
+|
+50T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+7/25/2003
+|
+2185
+|
+Raijin RJN101-A
+|
+Inner Sphere
+|
+50T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+4/23/2005
+|
+1758
+|
+Starslayer STY-3C
+|
+Inner Sphere
+|
+50T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+4/23/2005
+|
+2435
+|
+Bushwacker BSW-X1
+|
+Inner Sphere
+|
+55T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+4/23/2005
+|
+3075
+|
+Lineholder KW1-LH2
+|
+Inner Sphere
+|
+55T
+|
+Introductory
+|
+Clan Invasion
+|
+0
+|
+0
+|
+4/23/2005
+|
+2109
+|
+Lynx LNX-9Q
+|
+Inner Sphere
+|
+55T
+|
+Tournament Legal
+|
+Age of War/Star League
+|
+0
+|
+0
+|
+4/23/2005
+|
+2031
+|
+Black Hawk-KU BHKU-O
+|
+Inner Sphere
+|
+60T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+4/23/2005
+|
+2366
+|
+Merlin MLN-1A
+|
+Inner Sphere
+|
+60T
+|
+Introductory
+|
+Succession Wars
+|
+0
+|
+0
+|
+4/23/2005
+|
+1822
+|
+Cestus CTS-6Y
+|
+Inner Sphere
+|
+65T
+|
+Tournament Legal
+|
+Age of War/Star League
+|
+0
+|
+0
+|
+4/23/2005
+|
+2045
+|
+Avatar AV1-O
+|
+Inner Sphere
+|
+70T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+4/23/2005
+|
+2568
+|
+Excalibur EXC-B2
+|
+Inner Sphere
+|
+70T
+|
+Tournament Legal
+|
+Age of War/Star League
+|
+0
+|
+0
+|
+4/23/2005
+|
+1703
+|
+Shootist ST-8A
+|
+Inner Sphere
+|
+70T
+|
+Tournament Legal
+|
+Age of War/Star League
+|
+0
+|
+0
+|
+4/23/2005
+|
+2135
+|
+Dragon Fire DGR-3F
+|
+Inner Sphere
+|
+75T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+4/23/2005
+|
+2242
+|
+Maelstrom MTR-5K
+|
+Inner Sphere
+|
+75T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+4/23/2005
+|
+2611
+|
+Grand Crusader GRN-D-01
+|
+Inner Sphere
+|
+80T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+4/25/2005
+|
+1952
+|
+O-Bakemono OBK-M10
+|
+Inner Sphere
+|
+80T
+|
+Advanced Rules
+|
+Clan Invasion
+|
+0
+|
+0
+|
+4/25/2005
+|
+1371
+|
+Spartan SPT-N2
+|
+Inner Sphere
+|
+80T
+|
+Tournament Legal
+|
+Age of War/Star League
+|
+0
+|
+0
+|
+4/25/2005
+|
+1969
+|
+Striker STC-2C
+|
+Inner Sphere
+|
+80T
+|
+Introductory
+|
+Age of War/Star League
+|
+0
+|
+0
+|
+4/25/2005
+|
+1985
+|
+Longbow LGB-7Q
+|
+Inner Sphere
+|
+85T
+|
+Introductory
+|
+Age of War/Star League
+|
+0
+|
+0
+|
+4/25/2005
+|
+2560
+|
+Emperor EMP-6A
+|
+Inner Sphere
+|
+90T
+|
+Tournament Legal
+|
+Age of War/Star League
+|
+0
+|
+0
+|
+4/25/2005
+|
+2344
+|
+Sunder SD1-O
+|
+Inner Sphere
+|
+90T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+0
+|
+0
+|
+4/25/2005
+|
+3370
+|
+Nightstar NSR-9J
+|
+Inner Sphere
+|
+95T
+|
+Tournament Legal
+|
+Age of War/Star League
+|
+0
+|
+0
+|
+4/25/2005
+|
+2527
+|
+Devastator DVS-2
+|
+Inner Sphere
+|
+100T
+|
+Tournament Legal
+|
+Succession Wars
+|
+0
+|
+0
+|
+10/1/2007
+|
+1873
+|
+Mackie MSK-5S
+|
+Inner Sphere
+|
+100T
+|
+Era Specific
+|
+Age of War/Star League
+|
+0
+|
+0
+|
+7/29/2009
+|
+735
+|
+Mackie MSK-6S
+|
+Inner Sphere
+|
+100T
+|
+Era Specific
+|
+Age of War/Star League
+|
+0
+|
+0
+|
+4/25/2005
+|
+2453
+|
+Pillager PLG-3Z
+|
+Inner Sphere
+|
+100T
+|
+Tournament Legal
+|
+Age of War/Star League
+|
+0
+|
+0
+|
+4/25/2005
+|
+3406
+|
+Thunder Hawk TDK-7X
+|
+Inner Sphere
+|
+100T
+|
+Tournament Legal
+|
+Age of War/Star League
+|
+0
+|
+0
+|
+4/25/2005
+|
+2920
+|
+Vehicle |
+Name
+|
+Technology
+|
+Tonnage
+|
+Level
+|
+Year
+|
+R
+|
+#
+|
+Posted
+|
+Views
+|
+Sprint Scout Helicopter [3058]
+|
+Inner Sphere
+|
+10T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1081
+|
+Maultier Hover APC [3058]
+|
+Inner Sphere
+|
+15T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/25/2005
+|
+1050
+|
+Centipede Scout Car [3058]
+|
+Inner Sphere
+|
+20T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/25/2005
+|
+858
+|
+Warrior H-8 Attack Helicopter [3058]
+|
+Inner Sphere
+|
+20T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1337
+|
+Blizzard Hover Transport [3058]
+|
+Inner Sphere
+|
+25T
+|
+1
+|
+3058
+|
+0
+|
+0
+|
+4/25/2005
+|
+1102
+|
+Cavalry Attack Helicopter [3058]
+|
+Inner Sphere
+|
+25T
+|
+1
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1174
+|
+Kestrel VTOL [3058]
+|
+Inner Sphere
+|
+25T
+|
+1
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1144
+|
+Badger Tracked Transport [3058]
+|
+Inner Sphere
+|
+30T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1008
+|
+Galleon Light Tank [3058]
+|
+Inner Sphere
+|
+30T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1098
+|
+Karnov UR Transport [3058]
+|
+Inner Sphere
+|
+30T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+922
+|
+Peregrine Attack VTOL [3058]
+|
+Inner Sphere
+|
+30T
+|
+1
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1136
+|
+Yellow Jacket Gunship [3058]
+|
+Inner Sphere
+|
+30T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1491
+|
+Hunter Light Support Tank [3058]
+|
+Inner Sphere
+|
+35T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+932
+|
+Pegasus Scout Hover Tank [3058]
+|
+Inner Sphere
+|
+35T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/25/2005
+|
+994
+|
+Plainsman Medium Hovertank [3058]
+|
+Inner Sphere
+|
+35T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/25/2005
+|
+1035
+|
+Striker Light Tank [3058]
+|
+Inner Sphere
+|
+35T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1085
+|
+Goblin Infantry Support Vehicle [3058]
+|
+Inner Sphere
+|
+45T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1273
+|
+Regulator Hovertank [3058]
+|
+Inner Sphere
+|
+45T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/25/2005
+|
+1170
+|
+Bandit Hovercraft [3058]
+|
+Inner Sphere
+|
+50T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/25/2005
+|
+1064
+|
+Fulcrum Heavy Hovertank [3058]
+|
+Inner Sphere
+|
+50T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/25/2005
+|
+1281
+|
+Maxim Heavy Hover Transport [3058]
+|
+Inner Sphere
+|
+50T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/25/2005
+|
+1103
+|
+Vedette Medium Tank [3058]
+|
+Inner Sphere
+|
+50T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1317
+|
+LRM Carrier [3058]
+|
+Inner Sphere
+|
+60T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1014
+|
+Manticore Heavy Tank [3058]
+|
+Inner Sphere
+|
+60T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1354
+|
+Po Heavy Tank [3058]
+|
+Inner Sphere
+|
+60T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1216
+|
+SRM Carrier [3058]
+|
+Inner Sphere
+|
+60T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+707
+|
+Tokugawa Heavy Tank [3058]
+|
+Inner Sphere
+|
+60T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1120
+|
+Pilum Heavy Tank [3058]
+|
+Inner Sphere
+|
+70T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1070
+|
+Typhoon Urban Assault Vehicle [3058]
+|
+Inner Sphere
+|
+70T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1096
+|
+Brutus Assault Tank [3058]
+|
+Inner Sphere
+|
+75T
+|
+1
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1370
+|
+Padilla Heavy Artillery Tank [3058]
+|
+Inner Sphere
+|
+75T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1151
+|
+Zhukov Heavy Tank [3058]
+|
+Inner Sphere
+|
+75T
+|
+1
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1533
+|
+Partisan Air Defense Tank [3058]
+|
+Inner Sphere
+|
+80T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1182
+|
+Challenger X MBT [3058]
+|
+Inner Sphere
+|
+90T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1356
+|
+Alacorn Mk VI Heavy Tank [3058]
+|
+Inner Sphere
+|
+95T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1547
+|
+Ontos Heavy Tank [3058]
+|
+Inner Sphere
+|
+95T
+|
+2
+|
+3058
+|
+0
+|
+0
+|
+4/26/2005
+|
+1310
+|
+|
+|
+Copyright © 2011 Solaris7 Industries.  All Rights Reserved |
+WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video
+and/or any proprietary material used in connection with the game Classic BattleTech . WizKids, LLC has granted permission to
+Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but
+does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever. |
+http://www.milonic.com

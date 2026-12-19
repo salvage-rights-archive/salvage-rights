@@ -1,0 +1,195 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3020
+WAYBACK CAPTURE: 20071014040657
+FILE: pages/solaris7/s7_design_battlemech_3020.html
+TITLE: Tomahawk HWK-4T
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3020
+WEDNESDAY, FEBRUARY 16, 2005
+UPDATE: 3/30/2005
+273 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3020]
+|
+Tomahawk HWK-4T |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+45 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JANUARY 30, 3057 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 180 |
+7T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+4 MP |
+Standard Heat Sinks: |
+16  |
+6T |
+|
+7 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+4.5 |
+7 |
+Head |
+3 |
+8 |
+Center Torso |
+14 |
+15/5 |
+L/R Torso |
+11 |
+14/4 |
+L/R Arm |
+7 |
+12 |
+L/R Leg |
+11 |
+12 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LRM-10 |
+RT |
+2 |
+5 |
+1 |
+Ammo (LRM-10) 12 |
+RT |
+1 |
+1 |
+3 |
+Heat Sink |
+RT |
+3 |
+3 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+6 |
+Heat Sink |
+LT |
+6 |
+6 |
+2 |
+Medium Laser |
+RA |
+2 |
+2 |
+1 |
+Large Laser |
+LA |
+2 |
+5 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+|
+Totals |
+|
+21 |
+15.5 |
+|
+Overview: |
+When Jeffery Calderon took control of the Taurian Concordat, he was appalled to learn of the staggering rate that Concordat, Hatchetman 'Mechs, were needing to be replaced. The light armor, and close-quarters fighting style of the Hatchet, lead to a much higher destuction rate than other comparable sized 'Mechs, within his realm. In order to help control military expenditures, he ordered Taurus Technical Industries (TTI) to come up with a refit that encouraged long-range combat. The success of this refit gave Jeffery Calderon the confidence to commission TTI to later develop the new MHL-X1 Marshal.
+* Note: While it is produced at the same Taurian Factory that produces the HCT-3F Hatchetman, this refit was so drastically different from the original, that it has been re-designated the HWK-4T Tomahawk. |
+Capabilities: |
+A successful design, the Tomahawk is the furthest thing from the original concept of the Hatchetman. The first thing most MechWarriors notice, is the missing Hatchet. The TTI research team concluded that if you want to keep them out at long-range, take away the incentive to close. The next major change came in the replacement of the shoulder-mounted AutoCannon with a Delta Dart 10-shot Long Range Missile rack. This further pushed pilots back from a direct conflict, as the missiles have difficulty locking onto targets within 200 meters.
+To give the 'Mech back some of its former punch, the team incorporated a Sterope-produced Sunglow Type 2 Large Laser into the Left Arm, pairing the Diverse Optics Type 18 Medium Laser from that arm with the other, on the right. While the Large Laser does not have the same kick as the AutoCannon, its range is comparable, and it suplements the Long Range Missiles well. The arm-mounting of the Large Laser has given the 'Mech's heaviest weapon a much wider targeting-field. More Heat Sinks have been added, to cover the heat generated from these weapon changes.
+The defensive upgrades were twofold. First, the armor coverage was increased by 7.6 percent, in an attempt to correct some of the more blatant flaws in the Hatchetman's shielding. Second, the only advanced tech on the 'Mech, CASE, was incorporated into the ammo-bay, to keep the 'Mech from being hulled by a catastrophic ammunition discharge. The additional cost of the system was justified by the increased survivability of the 'Mech. |
+Configuration / Variants: |
+The HWK-4T weapons configuration has lead to the Tomahawk being called "the poor-man's Griffin". Emulating this even closer, the HWK-4P configuration regains some of the original Harchetman's punch by down-grading the LRM rack, to a pair of Delta Dart LRM 5 launchers, and upgrading the Large Laser to a Donal PPC, at the cost of a Medium Laser. Some feel that this field refit fulfills the original parameters better than the "official" version.
+The Tomahawks that are being exported to the Concordat's new ally, the Magistracy of Canopus, are designated HWK-4R. These add a Shannon Fore SRM 4 launcher to the Center Torso, with the Short Range Missile ammunition situated underneath the LRM ammo, sharing in the protection of its CASE system. This was done at the expense of three Heat Sinks. While the pilot needs to be more careful about heat buildup, at long-range, the short-range combat heat is ballanced perfectly with the maneuverability of the 'Mech. The added short-range firepower makes this version more likely to close with an enemy, but the protection of the CASE system still allows the pilot a chance to retreat, when the fight gets too intense for the 'Mech. |
+Deployment: |
+The Taurian Concordat began producing the HWK-4T Tomahawk to replace their dwindling Hatchetman numbers late in 3057. The HWK-4P field refit began showing up through the next couple of years.
+The HWK-4R Tomahawks are being exported to the Magistracy of Canopus, incorporating their own design specifications. This new open nature between the Magistracy and Concordat is helping to build a formitable power on the outskirts of the Inner Sphere. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Magermh |
+5 |
+5/18/2006 |
+|
+Nice medium mech with a good ballince of fire power and movement. I love the addition of the jump jets. Its a step up from the Watchmen. The fluff is good read too. I wish i had more time but i will be back to check all your designs for more i missed. |
+Ice Hellion |
+0 |
+2/19/2005 |
+|
+A nice militia 'Mech that would work well in the open field (unlike so many garisson 'Mechs) plus the fluff is also nicely written. The only mistake is that the Hatchetman was never produced in the TC (it was there because of Richard's Panzer Brigade) but this is just a detail.
+|
+Knightmare |
+4 |
+2/17/2005 |
+|
+A poor man's Wyvern. I like it and could easily see this machine used a suppliment to the Marshal.
+cheers |
+Orochi Cavalcanti |
+4 |
+2/17/2005 |
+|
+I agree with Lord Cain.
+It is a good "transition tech" machine, somewhat in the begin of the move from L1 to L2 ... I like it ... |
+Lord Cain |
+0 |
+2/16/2005 |
+|
+Fine fluff Coyote, and easy to convert this machine to a level one mech (x out the CASE) Aside from that little click, this is a solid machine 45 tonner with 7.0 tons of armor and jumpjets too. It sports good heat discharge and has the broad weapon ranges of the level 1 rules covered well. |
+|

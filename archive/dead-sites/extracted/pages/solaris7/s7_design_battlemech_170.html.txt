@@ -1,0 +1,211 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=170
+WAYBACK CAPTURE: 20050824214145
+FILE: pages/solaris7/s7_design_battlemech_170.html
+TITLE: Griffin GRF-2A
+
+Griffin - GRF-2A : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #170
+THURSDAY, NOVEMBER 06, 2003
+UPDATE: 10/22/2004
+204 DOWNLOADS
+Griffin GRF-2A |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Warhawk |
+Armory: |
+All about Griffins |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Kurita |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE JANUARY 31, 3011 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 275 |
+15.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Standard Heat Sinks: |
+14  |
+4T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+5.5 |
+10.5 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+24/7 |
+L/R Torso |
+13 |
+20/6 |
+L/R Arm |
+9 |
+18 |
+L/R Leg |
+13 |
+20 |
+|
+Standard |
+Battle Value: |
+1059 |
+|
+C-Bill Cost: |
+4,865,656 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+1 |
+Heat Sink |
+RA |
+1 |
+1 |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+1 |
+SRM-6 |
+RT |
+2 |
+3 |
+1 |
+Ammo (SRM-6) 15 |
+RT |
+1 |
+1 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+1 |
+Heat Sink |
+RL |
+1 |
+1 |
+1 |
+Heat Sink |
+LL |
+1 |
+1 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+15 |
+13.5 |
+|
+Overview: |
+Once considered an assault 'Mech by the Great Houses during the Star League era, the Griffin is classed as a medium design. Unlike other medium 'Mechs, the Griffin must often fight against heavies on an almost daily basis. The overall design of the Griffin is one that has remained unchanged in its primary role of fire support for light and medium units. This versatility has allowed the Griffin to faithfully serve all of the Great Houses. |
+Capabilities: |
+The GRF-2A is simply an upgrade of the venerable -1N version. The original chassis remains as does the original fusion plant. The biggest change is a far more efficient heat dissipation circuit (14 heat sinks instead of 12). Another change is the addition of extra armor plating mainly used to beef up the chest, arms, and legs of the Griffin. A new set of jump jets with adequate cooling replaces the old jump jet model, though the jump capacity has remained the same.
+The main change of the -2A variant is in the weapons suite. A large laser replaces the old PPC (each one being a House-specific manufacturer). A SRM 6 with a single ton of ammo replaces the old LRM rack. A pair of medium lasers rounds out the new weapons suite of the -2A Griffin. The new weaponry gives the Griffin a much more close range punch and when paired with standard models and with the new -2B version it is a rather fearsome combination. |
+Configuration / Variants: |
+One of several variants produced during the era of the Succession Wars several other variations in the design will be forthcoming in other readouts. |
+Battle History: |
+Used by all of the major Houses in the IS, the Griffin has been used successfully and not-so successfully in many battles. As medium 'Mechs are generally the workhorse design of all of the Houses, the Griffin does tend to see more combat than other types.
+One notable engagment where the -2A featured heavily was during the waning days of the 3rd Succession War. Two companies of the Davion Light Guards was made up solely of Griffins and were used to attack a Liao held world. The two companies were made up of both the standard version and the refitted -2A version. After an uneventful grounding, the Davion force advanced on the prize that they were sent after, a small cache of armor quality diamonds. Defending the diamonds was a company of heavies supported by light armor and some infantry.
+The first company composed of the -2A configuration advanced on the Liao company while supported by heavy LRM and PPC fire from the other company. As the first company closed, the light armor and infantry advanced in a screen for the Liao 'Mech company, however they took severe damage and almost 80% casualties to the infantry because of the concentrated barrages fired by the supporting Davion company. Many of the Liao 'Mechs were primarily long range combatants and were unsuited for close quarters fighting. The "new" Davion Griffins with their SRM racks and heavy laser armament were able to inflict heavy damage on the Liao 'Mechs.
+After an hour of heavy fighting, the Liao garrison was savaged by the Davion unit and had fled from the field of battle. Davion casualties was light and the diamond cache was recovered. The added close range firepower, the addition of heat sinks, and the heavier armor allowed the -2A Griffins to dominate the Liao force. |
+Deployment: |
+Almost every Great House has access to the Griffin. Following the successful use of the -2A Griffin against House Liao, several other Davion units have been seen operating them. Additional sources also report that House Kurita also makes use of them, though they use a slightly different variant, the -2B model. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Outlaw |
+0 |
+4/16/2004 |
+|
+Very similar to the Wolverine M, but better IMO. Found a replacement for my GRF-1S's |
+Anubis |
+0 |
+11/18/2003 |
+|
+Very well done, good fluff, good design, love it, and only level 1 tech, great job |
+Darkone2 |
+0 |
+11/10/2003 |
+|
+I like it Warhawk. Nice and simple. It sloves the problem of the Griffins, no close range weapons, and with the Large Laser gives it some range too. Is there going to be a 3050 version perhaps simular to what I am doing with the Coventry AFFC Depot? |
+Lars |
+0 |
+11/6/2003 |
+|
+Nice to see a level 1 design; It really reminds me of one of the old Wolverine variants, though. I can't remember the designation right now though. Anyways good knife-fighter, nice mobility, only thing lacking is the range. Maybe drop 2 heat sinks to up the Large laser to a PPC? (The though, you'd have my GRF-1D Griffin up at Lars Corp... Hmm...) |
+|

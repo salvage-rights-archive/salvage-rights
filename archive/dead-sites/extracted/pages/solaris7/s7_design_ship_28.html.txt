@@ -1,0 +1,164 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=28
+WAYBACK CAPTURE: 20050907053954
+FILE: pages/solaris7/s7_design_ship_28.html
+TITLE: Fletcher Destroyer 1
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #28
+SUNDAY, APRIL 25, 2004
+176 DOWNLOADS
+Fletcher Destroyer 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Warship |
+Tonnage: |
+400,000 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Fletcher Destroyer HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE SEPTEMBER 20, 3067 |
+** FOR ISF USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Fletcher Destroyer
+Tech: Inner Sphere / 3067
+Vessel Type: WarShip
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 400,000 tons
+K-F Drive System: (Unknown)
+Power Plant: Standard
+Safe Thrust: 5
+Maximum Thrust: 8
+Armor Type: Improved Ferro-aluminum
+Armament:
+1 Heavy N-Gauss
+60 Small Pulse Laser
+10 Heavy Gauss Rifle
+25 MRM 40
+8 Heavy NPPC
+2 AR10 Launcher
+18 LRM 20+ArtIV
+2 Barracuda-T
+------------------------------------------------------------------------------
+==Overview:==
+The Fletcher is the standard destroyer in use. She is fast manuverable and
+powerful.
+==Capabilities:==
+Foremost the role of a destroyer is just that to destroy other ships. She
+carries heavy firepower and adequate AA defense. She also carries one sqadron
+of fighters and 4 small craft for offensive capability. Also 4 dropship ports
+as well.
+==Battle History:==
+When the rebellian became larger even after retaking the capital world the
+rebels move to anotehr world an industrial world and continued the fight for
+freedom. A fletcher was captured by enemy forces and to this day is used. She
+is still armed wtih 3 predator Assault dropships and one panther CV outfited
+with the B1 bombers. In her latest terrosit attack the Rebels fletcher was
+used to raid a convoy after destroying her vincent escorts she moved in and
+forced the transports to give up thier cargo. Unfortunatly for the rebels
+during the finale battle the battle known as the battle in the rings of
+altimor the fletcher and what was left of the rebellian fought to the last
+man.
+==Deployment==
+227 are in use
+------------------------------------------------------------------------------
+Class/Model/Name: Fletcher Destroyer
+Mass: 400,000 tons
+Equipment: Mass
+Power Plant, Drive & Control: 120,000.00
+Thrust: Safe Thrust: 5
+Maximum Thrust: 8
+Kearny-Fuchida Hyperdrive: Compact (Integrity = 9) 181,000.00
+Lithium Fusion Battery 4,000.00
+Jump Sail: (Integrity = 4) 50.00
+Structural Integrity: 90 36,000.00
+Total Heat Sinks: 1,300 Double 766.00
+Fuel & Fuel Pumps: 3,060.00
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 1,000.00
+Fire Control Computers: 3,232.00
+Food & Water: (140 days supply) 227.00
+Armor Type: Improved Ferro-aluminum (486 total armor pts) 719.50
+Capital Scale Armor Pts
+Location: L / R
+Fore: 89
+Fore-Left/Right: 81/81
+Aft-Left/Right: 81/81
+Aft: 73
+Cargo:
+Bay 1: Fighters (12) with 6 doors 1,800.00
+Small Craft (4) with 2 doors 800.00
+Cargo (1) 2,840.50
+DropShip Capacity: 4 Docking Hardpoints 4,000.00
+Grav Decks #1 - 2: (90-meter diameter) 100.00
+Life Boats: 30 (7 tons each) 210.00
+Escape Pods: 25 (7 tons each) 175.00
+Crew and Passengers:
+49 Officers (46 minimum) 490.00
+200 Crew (76 minimum) 1,400.00
+32 Gunners (32 minimum) 224.00
+44 Bay Personnel .00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+1 Heavy N-Gauss(10 rounds) Nose 30 30 30 30 18 7,005.00
+10 Small Pulse Laser Nose 3(30) -- -- -- 20 10.00
+5 Heavy Gauss Rifle(52 rounNose 13(125)10(100) 5(50) -- 10 103.00
+5 MRM 40(54 rounds) Nose 12(120)12(120) -- -- 60 69.00
+3 Heavy NPPC FL/R 45 45 45 45 1350 18,000.00
+1 AR10 (3 KW, 2 WS, 5 B) FL/R * * * * 40 1,260.00
+10 Small Pulse Laser FL/R 3(30) -- -- -- 40 20.00
+4 LRM 20+ArtIV(42 rounds) FL/R 6(64) 6(64) 6(64) -- 48 102.00
+5 MRM 40(54 rounds) FL/R 12(120)12(120) -- -- 120 138.00
+1 Heavy NPPC AL/R 15 15 15 15 450 6,000.00
+1 Barracuda-T(10 msls) AL/R 2 2 2 2 20 800.00
+10 Small Pulse Laser AL/R 3(30) -- -- -- 40 20.00
+5 LRM 20+ArtIV(54 rounds) AL/R 8(80) 8(80) 8(80) -- 60 128.00
+5 MRM 40(54 rounds) AL/R 12(120)12(120) -- -- 120 138.00
+10 Small Pulse Laser Aft 3(30) -- -- -- 20 10.00
+5 Heavy Gauss Rifle(52 rounAft 13(125)10(100) 5(50) -- 10 103.00
+1 Lot Spare Parts (1.00%) 4,000.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 2,426 400,000.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 14,474,204,000 C-Bills
+Battle Value: 69,218
+Cost per BV: 209,110.4
+Weapon Value: 40,551 (Ratio = .59)
+Damage Factors: SRV = 2,658; MRV = 2,187; LRV = 1,278; ERV = 469
+Maintenance: Maintenance Point Value (MPV) = 784,404
+(78,248 Structure, 634,350 Life Support, 71,806 Weapons)
+Support Points (SP) = 326,141 (42% of MPV)
+BattleForce2: Not applicable
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+acepilot_100 |
+0 |
+4/25/2004 |
+|
+Agreed with Knightmare. MRM40s are not all that great, at least from a fluff-based POV. (Since I don't know if MRMs have any specials or any of their weakpoints removed in AT2)
+Also, your Support Point needs a bit of work. It's so often neglected by designers.
+But otherwise, a nice little destroyer, with 4 hardpoints to boot. |
+Knightmare |
+0 |
+4/25/2004 |
+|
+Not bad at all....good work here! Just the MRMs again, and that's all. This reminds me of a more advanced, Lyran-built Essex Class. I was always a fan of NGauss Rifles.
+cheers mate |
+|

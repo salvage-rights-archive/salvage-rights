@@ -1,0 +1,206 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10032
+WAYBACK CAPTURE: 20080531172126
+FILE: pages/solaris7/s7_design_battlemech_10032.html
+TITLE: Jagermech JM7-C
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10032
+WEDNESDAY, MAY 28, 2008
+UPDATE: 5/28/2008
+37 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10032]
+Jagermech JM7-C |
+Level: |
+Custom
+Level 2
+/ 3067 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+65
+Tons |
+Designer: |
+Prince of Darkness
+|
+Armory: |
+The Subsidiaries of Chaos
+|
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MARCH
+6, 3069 |
+** FOR MI2 USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 260 |
+13.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Heavy Ferro-Fibrous |
+Tons |
+6.5 |
+10 |
+Head |
+3 |
+9 |
+Center Torso |
+21 |
+29/10 |
+L/R Torso |
+15 |
+20/8 |
+L/R Arm |
+10 |
+20 |
+L/R Leg |
+15 |
+27 |
+|
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Light Autocannon/2 |
+LA |
+1 |
+4 |
+1 |
+Light Autocannon/2 |
+RA |
+1 |
+4 |
+1 |
+Light Autocannon/5 |
+LA |
+2 |
+5 |
+1 |
+Light Autocannon/5 |
+RA |
+2 |
+5 |
+1 |
+ER Medium Laser |
+LT |
+1 |
+1 |
+1 |
+ER Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Targeting Computer |
+LT |
+5 |
+5 |
+1 |
+Ammo (Autocannon/2) 45 |
+LA |
+1 |
+1 |
+1 |
+Ammo (Autocannon/2) 45 |
+RA |
+1 |
+1 |
+1 |
+Ammo (Autocannon/5) 20 |
+LA |
+1 |
+1 |
+1 |
+Ammo (Autocannon/5) 20 |
+RA |
+1 |
+1 |
+1 |
+CASE |
+LA |
+1 |
+0.5 |
+1 |
+CASE |
+RA |
+1 |
+0.5 |
+|
+Totals |
+|
+19 |
+29 |
+Overview: |
+The onset of the Jihad brought about the harsh realization to many independent militia units- the ancient, 4th succession war-era technology they used wasn’t anywhere near to what they needed to battle the Word of Blake. Despite the lack of long-ranged weapons on the Celestial chassis, only mech’s 10-15 tons heavier could hope to beat them in terms of actual firepower, and that was not even counting the Elite Manei Domini pilots.
+During the 5-year hiatus the Chaos forge went through (in which they built up an amazing level of resources all while keeping clan jade falcon at bay) several of their subsidiaries began to produce kits for ancient militia level battlemechs to stem the tide of the Jihad onslaught. Most of these kits primarily included parts for upgrading the pre-existing design with better weapons and firepower (much of which had only just been produced) while keeping most of the original chassis untouched. This cut down time to just several hours of refit and increased the Chaos Forge’s bankroll to a level that rivaled many smaller Periphery States.
+|
+Capabilities: |
+The remake of the Jagermech into a much more powerful machine was seen as an incredible boon to all pilots. The original Jagermech was primarily used for forward-support, a job that it could only do well on special occasions. While the original Mydron Model D AC/2’s had a farther reach than any weapon in existence at the time, they were horribly underpowered. With the full scope of new autocannons created and produced by 3062, the Original autocannon seemed to have finally breathed their last breath.
+However, there were two lights upon the horizon: Specialty munitions (mainly armor-piercing) could make even the smallest autocannon into a lethal killer, but this was paled when compared to the prototype “Light” autocannons.
+Light AC’s were basically a “Sawed-off” version of standard, smaller caliber guns. While they were made with some lighter polymers, the fact was that the newer cannons were lighter, smaller, and much more effective at the roles that the ancient standards lacked. For one, the loss of range was actually a boon, because the light AC’s lost the unusual targeting problems that occurred within them. However, they did this all while still being compatible with the standard munitions; something that the Chaos Forge, as well as the Federated Suns, had been stockpiling ever since their inception.
+The JM7-C Jagermech refit package presents a “Fix-all” towards these problems. Firstly, every standard, low-damage autocannon is replaced with a Lighter Variation. While this degregades range (something the Jagermech was built for) it bolsters its medium-ranged firepower. This is further supplied by the addition of two Extended-range medium lasers, each taking the place of the originals.
+While this refit seems like a foolish idea, it actually is a smart one. For one, the Word of Blake prefers to fight within the short confines of a city, unlike the battles of the Succession wars. While many would see this as a bad idea, it is remembered that it is hard to pull the religious zealots out of an area that they consider rather defensible. But the true advantage of these shorter-ranged weapons is that the JM7-C comes with 10 tons of the Lyran Alliance’s new Heavy Ferro-Fibrous armor composite. This more than doubles the total armor protection of the Jagermech, which binds well with the standard engine, gyro, and internal structure to make a cheap, damage-intolerant design.
+The autocannons themselves, however, differ from the originals, and not just that they are of the newer Light designation. Whereas the original JM6-S’s stored the ammo in the torso, the JM7-C’s ammo bins are completely self-contained within the arms with CASE bins. While some see this as dangerous, many pilots relish in the protection it gives, as an ammunition explosion will not cripple the machine- only rid it of one of it’s elbow/hand less arms.
+But what makes the JM6-S truly dangerous is it’s use of Armor-piercing bullets. Armor piercing doesn’t matter upon the total damage that it does- just that it hits a target. The JM7-C refit package carries 22 full-burst rounds of AC/2 rounds; making the extremely dangerous critical-seeking weapons.
+However, the Armor-piercing bullets are notoriously clumsy in flight. The heavier advanced ballistic materials make the bullets dip and easier to move within the air, and thus the lasers and autocannon were slaved to an advanced 5 ton targeting computer. This makes everything dangerously accurate; something many Word of Blake attackers have discovered to their end.
+|
+Configuration / Variants: |
+Because the refit replaces the heat sinks with doubles, many variants revolve around replacing the autocannons with energy weapons. The favorite design so far, known as the JM8-S, replaces all the Autocannons for a much more powerful Heavy PPC within the right arm. Another Double heat sink is added to the arm while the weight of the Targeting computer goes down by a full ton. Then, a hornet’s nest of Streak SRM 4’s rest in the opposite arm, along with a single ton of ammo to make an extremely damaging weapon. Then, three jump jets are added to the torso and legs while another half-ton of armor is added, turning the originally Long-ranged Jagermech into an awesome short-ranged barrage vehicle. |
+Battle History: |
+So far, the refit package is highly sought-after and many of the Chaos Forge’s subsidiaries have been backlogged for several weeks. Demand is quite high, and their production of other packages slows its proliferation somewhat, however it is expected that by 3072 at least 75% of all JM6-S Jagermechs should be replaced by this more efficient design. |
+Deployment: |
+Most of the JM7-C refit packages are being sent out to House Liao and Federated Suns units that are actively fighting the Word of Blake. The Chaos Forge also states that a new package will be made for the poorly received Jagermech III, which will attempt to solve the poor battlemech’s problems. |
+|
+User Reviews
+5/29/2008
+Ice Hellion
+Slightly better than the original Jaggermech and its variants, mostly thanks to its better armour.
+However I find it a bit lacking in real firepower.
+It is only slighter better than the 3025 Jaggermech (and mostly thanks to the Targeting Computer).
+Forgot to edit the weight of the Targeting Computer. Design Updated on 5/28/2008 12:49:15 PM
+Entering post-3067 weapons. Design Updated on 5/28/2008 12:43:40 PM

@@ -1,0 +1,157 @@
+SOURCE: http://solaris7.com:80/TRO/Aerospace/FighterInfo.asp?ID=268
+WAYBACK CAPTURE: 20050214173139
+FILE: pages/solaris7/s7_design_fighter_268.html
+TITLE: Nachtjager-2 Strike-Fighter 1st
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #268
+MONDAY, JANUARY 24, 2005
+31 DOWNLOADS
+Nachtjager-2 Strike-Fighter 1st |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere Aerospace |
+Tonnage: |
+100 Tons |
+Designer: |
+Undertaker |
+Armory: |
+Portland Aerospace Research Technologies Inc. |
+Nachtjager-2 Strike-Fighter HMA (Heavy Metal Aero) File |
+Faction Availability |
+|
+ComStar |
+Inner Sphere |
+|
+Word of Blake |
+Inner Sphere |
+|
+BATTLEROM IMAGE APRIL 6, 3010 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Nachtjager-2 Strike-Fighter(CRR)
+Tech: Inner Sphere / 3010
+Vessel Type: Aerospace Fighter
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 100 tons
+Length: 22 meters
+Power Plant: 300 Fusion
+Safe Thrust: 5
+Maximum Thrust: 8
+Armor Type: Standard
+Armament:
+2 Large Laser
+2 Gauss Rifle
+2 Medium Laser
+------------------------------------------------------------------------------
+==Overview:==
+-With the approval to start regular production of the Nachtjager
+Strike-Fighter on 8 September, 3005 Portland Aerospace Research Technologies
+Inc.(PART Inc.) started a legacy for themselve's of building a line of heavy
+fighters that would becom known throughout the Inner-Sphere and beyond for
+their range, speed, durability, and ability to deliver considerable damage on
+any target before them.
+-On 4 March, 3010 PART Inc. introduced the second model in their line of
+Nachtjager Strike-Fighter series the Nachtjager-2 Strike-Fighter. The two,
+nose mounted large lasers were still in evidence, but replacing the two large
+lasers under each wing was a single 155mm gauss rifle capable of delivering
+considerable damage out to the range of 900 meters, well beyond that of the
+standard large laser, ER large laser, ppc, or ER ppc. 5-tons of gauss rifle
+ammunition, 19-tons of armor protection, and 10-tons of fuel assured a long
+loiter time in the combat zone for the pilot.
+==Capabilities:==
+-The replacement of the four wing mounted large lasers with two wing mounted
+155mm gauss rifles came about as a request from Com Guard/Militia commander's
+who wanted a ground/attack capability in the fighter that could keep their
+pilot's out of range of the normal modes of return fire from the standard
+energy weapons commonly in use. The two wing mounted gauss rifle's met this
+request, even with their limited ammunition capacity of 5-tons. Com
+Guard/Militia commander's liked the idea of a fighter that could crack open
+the back, or front, of many 'Mech's commonly in use, while remaining outside
+the effective range of any return fire that most 'Mech's would be able to
+mount, with the exception of LRM's of course*.
+-When it came to the much closer aspects of ground-attack; strafing, bombing
+runs, etc.,, the Nachtjager-2 Strike-Fighter was capable of carrying up to
+20,000 lbs. of disposable ordinance on five hard points under the fighter.
+One ordinance hard point on the fuselage center-line, and two under each wing.
+This slowed the fighter down so much that most unit's in actual combat
+practice never loaded their aircraft with more than 5,000 lbs. of disposable
+ordinance.
+*Note:
+With the entrance of the Clans, and their extremely long range ER large laser,
+later into Inner-Sphere affair's Com Guard/Militia commander's were still
+pleased with the range of the Nachtjager-2 Strike-Fighter's twin gauss
+rifle's.
+==Deployment==
+-Com Guard/Militia until 3052, and then began to show up with remarkable speed
+in the regular, and irregular, Great House military force's. A surprising
+number of the larger, more established, mercenary command's brought a number
+of the Nachtjager-2 Strike-Fighter as well being well pleased with the normal
+low overhead cost of maintenance and replacement parts due to the fighter's
+remarkable durability.
+------------------------------------------------------------------------------
+Class/Model/Name: Nachtjager-2 Strike-Fighter(CRR)
+Mass: 100 tons
+Equipment: Mass
+Power Plant: 300 Fusion 19.00
+Thrust: Safe Thrust: 5 (4 at max bomb load)
+Maximum Thrust: 8 (6 at max bomb load)
+Structural Integrity: 10 .00
+Total Heat Sinks: 12 Double 2.00
+Fuel: 10.00
+Cockpit & Attitude Thrusters: 3.00
+Armor Type: Standard (304 total armor pts) 19.00
+Standard Scale Armor Pts
+Location: L / R
+Nose: 85
+Left/Right Wings: 73/73
+Aft: 73
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+2 Large Laser Nose 8 8 -- -- 16 10.00
+1 Gauss Rifle RW 15 15 15 -- 1 15.00
+1 Gauss Rifle LW 15 15 15 -- 1 15.00
+Ammo (Gauss) 40 --- 5.00
+2 Medium Laser Aft 5 -- -- -- 6 2.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 24 100.00
+Tons Left: .00
+External Stores Load:
+5 Laser-Guided (LG) Bombs (5 tons)
+Total Stores Load 5 tons total
+Note: Safe Thrust is reduced from 5 to 4 at max bomb load.
+Calculated Factors:
+Total Cost: 6,530,000 C-Bills
+Battle Value: 2,475
+Cost per BV: 2,638.38
+Weapon Value: 2,488 (Ratio = 1.01)
+Damage Factors: SRV = 51; MRV = 33; LRV = 8; ERV = 0
+BattleForce2: MP: 5, Armor/Structure: 8 / 0
+Damage PB/M/L: 5/5/3, Overheat: 0
+Class: FH; Point Value: 25
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+BobCat |
+4 |
+2/1/2005 |
+|
+Remember, Modok, even Comstar has a budget. It's a great fighter, and if it's cheap, all the better. |
+Modok |
+3 |
+1/29/2005 |
+|
+nice early fighter design but comstar would quickly use an XL design to get more armor, and weapons. |
+|

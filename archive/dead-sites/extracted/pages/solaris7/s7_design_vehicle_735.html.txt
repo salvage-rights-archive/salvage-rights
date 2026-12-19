@@ -1,0 +1,130 @@
+SOURCE: http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=735
+WAYBACK CAPTURE: 20071013230412
+FILE: pages/solaris7/s7_design_vehicle_735.html
+TITLE: Firefly AX-10
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #735
+THURSDAY, JUNE 30, 2005
+UPDATE: 6/30/2005
+217 DOWNLOADS
+Firefly AX-10 |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere VTOL |
+Tonnage: |
+30 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Liao |
+Inner Sphere |
+|
+BATTLEROM IMAGE DECEMBER 27, 2690 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+SOLARIS7: VEHICLE TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit & Controls: |
+Standard |
+1.5 |
+Lift Equipment: |
+Rotor |
+3 |
+Engine: |
+I. C. E. 160 |
+12 |
+Cruise: |
+10 MP |
+Flank: |
+15 MP |
+Heat Sinks: |
+0 |
+0 |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Location |
+3 |
+3 |
+Front |
+3 |
+12 |
+L/R Sides |
+3 |
+12 |
+Rear |
+3 |
+10 |
+Rotor |
+2 |
+2 |
+|
+Standard |
+Battle Value: |
+395 |
+|
+C-Bill Cost: |
+1184000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Tonnage |
+2 |
+SRM 2 |
+Front |
+2 |
+1 |
+SRM 2 |
+Right |
+1 |
+1 |
+SRM 2 |
+Left |
+1 |
+1 |
+Ammunition (SRM 2) 50 |
+Body |
+1 |
+1 |
+TAG |
+Body |
+1 |
+1 |
+ECM Suite |
+Body |
+1.5 |
+|
+Total |
+|
+7.5 |
+|
+Overview: |
+The Firefly first appeared in the military of the Rim Worlds Republic in the late 2600's. This ill-loved VTOL was used extensively, during the coup, in scorched-earth campaigns throughout the Hegemony. |
+Capabilities: |
+The Firefly has the capability to advance into enemy territory, using its speed and stealth to maneuver into prime positions, where it can reap the most devistation, calling down artillery fire with its advanced Targeting Acquisition Gear, and spread general chaos with its Inferno SRM's.
+While Armor on the Firefly is light, it is sufficient to allow the vehicle to escape most situations, intact.
+The use of an Internal Combustion Engine allows for easy maintenance, and keeps the price of the vehicle low, allowing an army to field many of these in conjunction with their military units. |
+Variants: |
+As technology levels decreased with the first two Succession Wars, and spare parts became scarce, the advanced TAG and ECM systems were removed in favor of an additional half-ton of armor, and two tons of personnel space. The added room was large enough to carry two squads of infantry. This has changed the role of the Firefly from Deep-Penetration Skirmisher, to Infantry Support Vehicle. It performs these duties well, and has served admirably through to this day.
+As the old technologies have been rediscovered, the Capellan Confederation has been rebuilding most of its Fireflys back up to the original specifications. Some modern Fireflys have been known to mount an Active Probe, in place of the ECM Suite. These are used as scouts to rout-out ambushes before the frontline forces enter the territory. About a quarter of all Fireflys are thought to be configured this way. |
+Battle History: |
+During the Usurper's coup, Fireflys were used extensively in scorched-earth tactics throughout the Hegemony. By Stefan Amaris' order, they called down artillery strikes on viliages, and burned towns with their Inferno SRM's.
+The Succession Wars were not kind to this vehicle, but it still saw use through the past three centuries within the Capellan Confederation, who captured a large number of these during campaigns to take Hegemony worlds, after the fall of the Star League.
+One of the more recent uses saw a lance of rebuilt Fireflys helping out Capellan frontline forces. The advancing Capellan military had stumbled onto a well-placed minefield. With the help of the Fireflys, coordinating with rear-guard Catapults, they were able to lay-down a precision line of artillery fire to clear a path through the minefield. The Capellan units were then free to move in on the flanks of the enemy forces. pinching them in a crushing blow. |
+Deployment: |
+While the Firefly has not been built in over three centuries, many have still survived to this day and serve valiantly in the ranks of the Capellan Confederation. |
+|
+|
+|

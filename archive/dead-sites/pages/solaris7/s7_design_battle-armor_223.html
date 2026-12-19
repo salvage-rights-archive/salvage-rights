@@ -1,0 +1,222 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+
+function adminAlertPopUp(url)
+{
+    if (confirm('Do you want to report this design to the Moderators?'))
+    {
+    alert = window.open(url, "Alert", "width=200,height=200");
+    window.alert.focus();
+    }
+}
+
+function updateFloat(element, add_y)
+{
+    var y = 0;
+    var floater = Get_Object(element);
+    if (document.body.scrollTop) { y=document.body.scrollTop; }
+    if (document.documentElement.scrollTop) {y=document.documentElement.scrollTop; }
+    floater.style.top = y + add_y;
+}
+
+function Get_Object(name) {
+  var fobj
+  if (document.getElementById) {
+    fobj = document.getElementById(name);
+  } else if (document.all) {
+    fobj = document.all[name];
+  } else if (document.layers) {
+    if (document.layers[name]) {
+      fobj = document.layers[name];
+    } else {
+      fobj = document.layers.testP.layers[name];
+    }
+  }
+  return fobj
+}
+
+var ns6 = (document.getElementById)? true:false;
+var ns4 = (document.layers)? true:false;
+var ie4 = (document.all)? true:false;
+
+function getPageCoords (element) {
+  var coords = {x: 0, y: 0};
+  while (element) {
+    coords.x += element.offsetLeft;
+    coords.y += element.offsetTop;
+    element = element.offsetParent;
+  }
+  return coords;
+}
+
+function ShowPopup(sDivName){
+	var Marker;
+	var DivToShow;
+	var MarkerPos;
+
+	if (ns4) DivToShow=document.layers[sDivName]
+		else if (ie4) DivToShow=document.all[sDivName]
+	else if (ns6) DivToShow=document.getElementById(sDivName);
+
+	if (ns4) Marker=document.layers["DivMarker"]
+		else if (ie4) Marker=document.all["DivMarker"]
+	else if (ns6) Marker=document.getElementById("DivMarker");
+
+	MarkerPos=getPageCoords(Marker);
+
+	//DivToShow.style.top = MarkerPos.y;
+	//DivToShow.style.left = MarkerPos.x;
+
+	if (ns4) {
+		getStyleRef(sDivName).top = MarkerPos.y + 230;
+		getStyleRef(sDivName).left = MarkerPos.x + 520;
+	}
+	else {
+		DivToShow.style.top = MarkerPos.y;
+		DivToShow.style.left = MarkerPos.x;
+	}
+
+	if (ns4) DivToShow.visibility = "show"
+		else if (ie4) DivToShow.style.visibility = "visible"
+	else if (ns6) DivToShow.style.visibility="visible";
+
+}
+
+function getStyleRef(id)
+{
+  var value = false;
+
+  if(document.layers)
+    value = document.layers[id];
+  else
+  {
+    if(document.all)
+      value = document.all[id];
+    else
+    {
+      if(document.getElementById)
+        value = document.getElementById(id);
+    }
+    if(value)
+      value = value.style;
+  }  //  end else
+
+  return value;
+}  //  end function
+
+function HidePopup(sDivName){
+	if (ns4) document.layers[sDivName].visibility = "hidden"
+	else if (ie4) document.all[sDivName].style.visibility = "hidden"
+	else if (ns6) document.getElementById(sDivName).style.visibility="hidden";
+}
+//-->
+</script>
+<link REL="stylesheet" TYPE="text/css" HREF="/TRO/Includes/TRO.css">
+<body onscroll="updateFloat('floatingDiv', 5);">
+
+<div class="UpperRightFloat" id="floatingDiv">
+
+<a href="javascript:window.print();"><img src="/Boards/images/icon_print.gif" border="0" alt="Print" title="Print" /></a>&nbsp;
+<a href="javascript:window.close();"><img src="/images/icons/window_delete.png" border="0" alt="Close Window" title="Close Window" /></a>
+</div>
+
+<center><font class="SmallText">
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #223<br>
+SUNDAY, OCTOBER 23, 2005<BR>
+669 DOWNLOADS<BR><BR></font></center>
+<table WIDTH="675" CELLPADDING="0" CELLSPACING="0" BORDER="0">
+  <tr>
+    <td valign="top">
+	<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+	  <tr>
+	    <td COLSPAN="2" ALIGN="CENTER" Class="Header"><b>Nighthawk&nbsp;Mk. XXII</b></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Level:</td>
+	    <td>
+	    Custom Level 2 / 2750</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Technology:</td>
+	    <td>
+	    Inner Sphere&nbsp;PA(L)&nbsp;Humanoid</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td><font FACE="" SIZE="2">Designer: </td>
+	    <td>
+	    <a href="" onClick="window.opener.location.href='/Members/MemberProfile.asp?ID=2694'; return false;">Dark Moon</a></td>
+	  </tr>
+	  <tr Class="AltRow">
+	    <td><font FACE="" SIZE="2">Armory: </td>
+		<td>
+		<a href="" onClick="window.opener.location.href='/Armory/ArmoryInfo.asp?ID=1304';window.opener.focus(); return false;">Dark Moon Heavy Industries</a></td>
+	  </tr>
+		
+		 <tr Class="MainRow">
+		   <td colspan="2" align="center"><font SIZE="1" FACE="">&nbsp;</font></td>
+		 </tr>
+		
+	</table>
+	
+<br>
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+  <TR>
+    <TD COLSPAN=3 CLASS="Header">Faction Availability</TD>
+  </TR>
+</table>
+<div class="FactionList" id="FactionList">
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+
+  <TR CLASS="MainRow">
+	
+	<TD ALIGN="CENTER"><IMG SRC='/Images/Logos/TerranHegemony.jpg' BORDER=0 HEIGHT=20 WIDTH=20></TD>
+    <TD>Terran Hegemony</TD>
+    <TD CLASS="SmallText">Star League</TD>
+
+  </TR>
+
+</table>
+</div>
+</td>
+    <td VALIGN="TOP" ALIGN="RIGHT">
+    <table WIDTH="325" HEIGHT="100%" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+      <tr>
+        <td ALIGN="CENTER" Class="Header"><font class="SmallText">BATTLEROM IMAGE SEPTEMBER&nbsp;21, 2750</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><font class="SmallText">** FOR ISF USE ONLY **</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><IMG SRC='/images/TRO/BattleArmor/Infiltrator MkII LT.jpg' HEIGHT='375' WIDTH='325'></td>
+      </tr>
+    </table>
+    </td>
+  </tr>
+  <tr>
+    <td COLSPAN="2"><BR>
+    Mk. XXII Nighthawk<BR><BR>Mass: 390kg<BR>Chassis: PA(L)<BR>Tech Base: Inner Sphere<BR>Ground Speed: 10.8 kph.<BR>VTOL Speed: N/A<BR>UMU Speed: N/A<BR>Jump Capability: 60 meters<BR>Armor: Stealth<BR>Armament:<BR>2 Micro Grenade Launchers<BR>Hand Held AP Weapons (Optional)<BR>Manufacturer: Star League Weapons Research<BR>Primary Factory: Terra<BR>Communications System: Unknown<BR>Targeting and Tracking System: Unknown<BR>R&D Start Date: 2745<BR>Prototype Design and Production: 2750<BR>Standard Production: N/A<BR><BR>Although the Mk. XXI Nighthawk was a resounding success, some Hegemony scientists were of the opinion that it would be possible to push the technology even further. Envisaged as a combat version of the successful power armor, the Mk. XXII sacrifices some mobility and the extensive ECM systems of its predecessor to pack two shoulder-mounted micro grenade launchers. The heavy weapons were found to be deadly against infantry and could even be a threat to vehicles and light Mechs.<BR><BR>The heavy weapons were supplemented by the Nighthawks dextrous armoured gloves, which allow the trooper to also use conventional infantry weapons – normally the standard issue Mauser Assault System.<BR><BR>The prototype Mk. XXII Nighthawk was developed in the greatest secrecy on New Earth before being shipped out for final field trials in the Periphery, but the fall of the Star League prevented it ever entering full-scale production. While General Alexander Kerensky and his followers took most of the prototypes and technical information with them into exile, there have been scattered reports of an example of the design on various Periphery worlds.<BR><BR>Location Component Slots Mass(kg)<BR>Chassis Exo/PA(L) 115<BR>Armor 2+1 (Standard Stealth) Body/RA/LA 3/1/1 120<BR>Ground 1 MP Body 0 0<BR>Jump 2 MP Body 2 40<BR>Heat Sinks 2 (1 Extra) Body 1 100<BR>Armored Glove RA 1 0<BR>Armored Glove LA 1 0<BR>Micro Grenade Launcher Body 1 10<BR>Micro Grenade Launcher Body 1 10<BR>Searchlight Body 1 5<BR>May perform Swarm and Leg Attacks and operate as Mechanised Infantry.<BR>User also carries Mauser Assault System as a hand-held weapon (weight not included in suit). Other hand held weapons may be used.<BR><BR>Cost (C-Bills/Suit): 102,000<BR>Squad BV:<BR>Mauser(Pulse Laser), Infantry: 43<BR>Laser, Infantry/SRM, Infantry: 42<BR>MG, Infantry: 38<BR>Rifle, Infantry/Flamer,Infantry: 35</td>
+  </tr>
+  <tr>
+	  <td HEIGHT="15"></td>
+  </tr>
+  <tr>
+    <td colspan=2 align="center">
+
+	</td>
+  </tr>
+</table>

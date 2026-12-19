@@ -1,0 +1,202 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=17943
+WAYBACK CAPTURE: 20130202093031
+FILE: pages/solaris7/s7_design_battlemech_17943.html
+TITLE: Decanus DEC-1D
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #17943
+SATURDAY, JANUARY 26, 2013
+79 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=17943 ]
+Decanus DEC-1D
+Level: Custom Level 2 / 3075
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 50 Tons
+Designer: mobiusguy
+Armory: Apocalyptic Inc.
+Faction Availability
+Decanus DEC-1D
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3075 |
+Extinct By: |
+Never |
+Chassis: |
+Corean Model K7 Standard |
+Power Plant: |
+Nissan 200 200 Fusion Engine |
+Cruising Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+McCloud Specials |
+Jump Capacity: |
+120 meters |
+Armor: |
+Starshield Standard Armor w/ CASE |
+Armament: |
+1 ChisComp 43 Special Large Laser |
+1 Luxor Multi-Flex 9 Tube MML-9 w/ Artemis IV FCS |
+2 SperryBrowning Machine Guns |
+Manufacturer: |
+Corean Enterprises |
+Primary Factory: |
+New Avalon |
+Communications System: |
+Corean Transband-J9 |
+Targeting and Tracking System: |
+Modified Corean B-Tech |
+Overview
+The fires of the Jihad had left many worlds devastated and without adequate defences. Even New Avalon was no exception. And, just like in the Clan Invasion, weapons manufacturers were tasked with finding a profitable solution to this problem. Corean Enterprises responded to the call with Decanus. Corean's facilities on New Avalon were damaged in the Blakist withdraw. Instead of a full re-build of their Centurion line, they opted instead to bring it up to just over Succession Wars standards and dedicated it to producing a new Mech to meet the needs of planetary militia.
+Capabilities
+By basing the Decanus' design on the Succession Wars Centurion, designers at Corean were able to go from the drawing board to a full production model in under a year. For parts they looked at two very common Davion Mechs - the Centurion, and the Enforcer. They began with the K7 chassis and Nissan 200 Engine from the Centurion. This gave the Decanus an acceptable, if not impressive, land speed of 64.8 kph. They added to that four McCloud Specials jump jets from the Enforcer which gave it a 120 meter jumping range.
+For the Decanus' main weapon, the ChisComp 43 Special Large Laser (also from the Enforcer) was installed in place of the traditional autocannon. The one concession to modern equipment was an Artemis equipped nine-tube Multi-Missile Launcher that was added to the left torso with two tons of ammo. This gives the Decanus the ability to use whatever missiles are on hand or captured by the militia forces. Corean is deploying technicians with every shipment of Decanus to teach local militia techs how to maintain and repair both the launcher and fire control system. Finally, two Sperry Browning Machine Guns were added to the left arm, as it was predicted that infantry would play an increased role in attacks moving forward.
+The Decanus is protected by 10.5 tons of Starshield armour and the ammunition are in CASE protected bins. This protection combined with the standard engine gives the Decanus longevity on the battlefield.
+Deployment
+The Decanus has already been deployed on New Avalon to local security forces and is currently being deployed to border worlds along the Periphery.
+Known Variants
+There is an "Officer's Model" of the Decanus. The DEC-2D removes the extra three heat sinks and upgrades the remainder to doubles. This extra available weight is used to change the ChisComp Large Laser for a Donal PPC and a head mounted ChisComp 39 Medium Laser.
+Technology Base: |
+Inner Sphere |
+50.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+3,670,000 C-Bills |
+BV2: |
+1,106 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+5.00 |
+Engine: |
+200 |
+Fusion Engine |
+8.50 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 2 CT, 1 LL, 1 RL |
+2.00 |
+Heat Sinks: |
+13 - Single (8 in engine) |
+3.00 |
+Heat Sink Locations: 1 HD, 2 RT, 1 LL, 1 RL |
+Gyro: |
+Standard |
+2.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA |
+Armor: |
+168 points - Standard Armor |
+10.50 |
+CASE Locations: 1 LT |
+0.50 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+16 |
+25 |
+Center Torso (rear): |
+|
+6 |
+R/L Torso: |
+12 |
+20 |
+R/L Torso (rear): |
+|
+4 |
+R/L Arm: |
+8 |
+16 |
+R/L Leg: |
+12 |
+24 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+MML-9 |
+LT |
+5 |
+5 |
+6.00 |
+Artemis IV FCS |
+LT |
+-- |
+1 |
+1.00 |
+Large Laser |
+RA |
+8 |
+2 |
+5.00 |
+2 Machine Guns |
+LA |
+0 |
+2 |
+1.00 |
+@MML-9 (LRM) (13) |
+LT |
+-- |
+1 |
+1.00 |
+@MML-9 (SRM) (11) |
+LT |
+-- |
+1 |
+1.00 |
+@MG (1/2) (100) |
+LT |
+-- |
+1 |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 6 |
+Points: 11 |
+4j |
+3 |
+2 |
+1 |
+0 |
+2 |
+0 |
+Structure: 4 |
+|
+Special Abilities: CASE, SRCH, ES, SEAL, SOA, IF 1 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+Design Updated on 1/26/2013 5:54:01 AM

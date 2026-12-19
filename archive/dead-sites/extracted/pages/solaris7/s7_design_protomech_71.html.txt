@@ -1,0 +1,169 @@
+SOURCE: http://www.solaris7.com:80/TRO/Protomech/ProtomechInfo.asp?ID=71
+WAYBACK CAPTURE: 20101014222005
+FILE: pages/solaris7/s7_design_protomech_71.html
+TITLE: Campe 1
+
+SOLARIS7: PROTOMECH TECHNICAL READOUT: ARCHIVE ID #71
+TUESDAY, OCTOBER 12, 2010
+83 DOWNLOADS
+[ http://www.solaris7.com/TRO/Protomech/ProtomechInfo.asp?ID=71 ]
+Campe 1
+Level: Custom Level 3 / 3067
+Technology: Clan
+Tonnage: 9 Tons
+Designer: Luxan
+Armory: Obscure Design Database
+Faction Availability
+BattleTech ProtoMech Technical Readout
+Type/Model: |
+Campe |
+Tech: |
+Clan / 3078 |
+Config: |
+ProtoMech |
+Rules: |
+Rules Level 3, Experimental design |
+|
+|
+Mass: |
+9 tons   (9,000 kg) |
+Chassis: |
+Standard |
+Power Plant: |
+55 Size Fusion |
+Cruise Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+4 ProtoMech Jump Jets |
+Jump Capacity:     |
+120 meters |
+Armor Type: |
+Standard |
+Armament:
+1 Improved Heavy Medium Laser
+1 Streak LRM-2 Launcher
+Manufacturer:    Triton Assembly Yard
+Location:    Roche
+Communications System:    Unknown
+Targeting & Tracking System: Unknown
+Overview:
+Developed by Clan Goliath Scorpion, the Campe was supposed to address shortcomings observed in the Triton. As a replacement for the Triton in service to the Seekers, it ultimately failed. Though it achieves improved performance over the Triton, its experimental weapon systems require frequent maintenance. While many Seekers found the Triton an asset, most of them found that the short maintenance intervals of the Campe slowed them down. Even so, its heavy firepower and flexibility has earned it a place among the more traditional elements of the Scorpion's Touman.
+Capabilities:
+A full ton heavier than the Triton, the Campe has even thicker armor. Protection is especially improved on the torso, which can now absorb a direct blast from any heavy weapon short of an assault class autocannon. The Campe also carries its weapons in shoulder mounts protected by the Torso armor, instead of the fragile Main Gun configuration.
+Like the Triton, the Campe also carries a missile launcher paired with a laser weapon. However, the weapon's roles are reversed. Where the Triton's firepower came mainly from its Streak SRM launcher, the Campe's bite comes from an Improved Heavy Medium Laser. This weapon packs all of the punch of a Clan large laser or Inner Sphere PPC, but avoids the targeting difficulties of previous Heavy Lasers through advanced plasma lasing techniques developed by the Goliath Scorpions. A Streak LRM launcher augments the bite of the laser and offers a sting at long range. Though heavier than a standard LRM launcher, the Streak technology ensures that the Campe's 18-missile payload lives up to its full potential.
+The Campe has similar maneuverability to the Triton, which makes it slower than most of the heavy 'Mechs that it operates with. The first Campe prototypes had a larger engine and were capable of reaching a top speed of 86 kph, which would have kept pace with most heavy 'Mechs. However, these prototypes lacked jump jets. Battle footage of other ProtoMechs in action suggested that Jump Jets were an even greater asset to a ProtoMech than to a BattleMech because of the ProtoMech's greater difficulty in navigating steep terrain. The design team was deadlocked in the debate of jump jets versus higher top speed when the decision to incorporate the heavier Streak LRM launcher forced the decision.
+Deployment
+Because of its cutting edge weaponry, the Campe is almost exclusively deployed among the Scorpion's front line galaxies. So far, deployment has been limited, but Campes are being used to augment the battlearmor stars of Battle and Assault Trinaries in Dragoon, Cuirassier and Grenadier Clusters. These formations benefit the most from the Campe's heavy firepower while not being hampered by its modest speed.
+Variants
+The original prototypes of the Campe used a 75-rated fusion engine and carried a standard, three-tube LRM launcher with 10 reloads instead of the Streak LRM of the final version.
+Type/Model: |
+Campe |
+Mass: |
+9 tons   (9,000 kg) |
+Equipment: |
+|
+Mass |
+Internal Structure: |
+20 pts Standard |
+900 |
+|
+Engine: |
+55 Size Fusion |
+1,500 |
+|
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+4 |
+|
+|
+Cockpit, Life Support, |
+Sensors & Pilot: |
+500 |
+|
+Heat Sinks: |
+7 ProtoMech |
+1,750 |
+|
+Armor Factor: |
+40 pts Standard |
+2,000 |
+|
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+2 |
+6 |
+|
+Torso: |
+9 |
+18 |
+|
+Left / Right Arms: |
+2 / 2 |
+3 / 3 |
+|
+Legs: |
+5 |
+10 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Mass |
+1 Improved Heavy Medium Laser |
+Torso |
+7 |
+|
+1,000 |
+|
+1 Streak LRM-2 |
+Torso |
+0 |
+9 |
+950 |
+|
+4 Jump Jets |
+|
+|
+0 |
+400 |
+|
+TOTALS: |
+|
+7 |
+|
+9,000 |
+|
+Mass Left, kg: |
+|
+|
+|
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+984,161 C-Bills |
+Battle Value: |
+345 |
+Cost per BV: |
+2,852.64 |
+User Reviews
+Design Updated on 10/14/2010 6:31:07 AM
+Design Updated on 10/14/2010 6:29:33 AM
+Design Updated on 10/12/2010 4:10:25 PM

@@ -1,0 +1,186 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=3
+WAYBACK CAPTURE: 20071012185257
+FILE: pages/solaris7/s7_design_battle-armor_3.html
+TITLE: Fusilier Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #3
+TUESDAY, MAY 04, 2004
+918 DOWNLOADS
+Fusilier Battle Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Light Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE MAY 9, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+Type/Model: |
+Fusilier Battle Armor |
+Tech: |
+Inner Sphere / 3090 |
+Chassis Type: |
+Humanoid, IAS/L7-II |
+Weight Class: |
+Light Battle Armor (401 - 750 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+32.4 km/h |
+Propulsion System: |
+Energizer T90 |
+Armor Type: |
+Kevlar V Standard |
+Armament:
+1 M11A1 14mm Chaingun Support Machine Gun
+1 (Anti-Personnel Weapon Space)
+1 60mm AM-1 Launcher SRM 1 Launcher
+1 40mm Mk 44 Mod 0 Automatic Grenade Launcher
+R&D Start Date: October 7, 3086
+Prototype Design and Production: December 7, 3088
+Standard Production: June 6, 3090
+Manufacturer:    Infantry Armament Systems
+Location:    (Unknown)
+Communications System:    AN/ZTR-88
+Targeting & Tracking System: ANS-96q T&T Package
+Overview:
+Developed by Infantry Armament Systems, the Fusilier Light Armored Suit is one of the many new trooper designs to appear in the Inner Sphere.   Marketed to the private sector for mercenaries, private security forces, and even militias, the Fusilier is intended to give the firepower of a heavy weapons squad to a single trooper, acting as a force multiplier for units low on manpower.
+Capabilities:
+Fully kitted, the Fusilier masses a full 750 kilograms, placing it at the far end of the light-class designation.   Using a titanium-derived chassis wrapped in myomer musculature, and powered by a T90 Energizer Power Cell, the Fusilier is a full 200% faster on the ground then typical battle armor.   Kevlar V Armor sheaths give full protection to the Fusilier, making it nearly impervious to small arms fire and capable of withstanding heavy infantry support weapons. Should any of the plates become damaged, they can be easily be replaced as the old plates are simply detached from the hardpoints.   Each arm ends in a fully functional five-fingered manipulator, which can take advantage of the suit's enhanced strength.   Though incapable of using normal infantry personal weapons, engineers were able to adjust the sensitivity of the manipulators allowing finer control then the standard.   They also adjusted the electrical impulses through the myomer, allowing for better reflexes.   Coupled with the lack of jump jets, the Fusilier has a very low learning curve, making it easy to train with.   For armament, the Fusiler carries a 14mm Chaingun mounted under the right arm, while the left carries a standard hardpoint for a light secondary weapon.   Firing over the right shoulder is a 60mm Short Range Missile Launcher, with a four round magazine.   The SRM Launcher gives the Fusiler heavy hitting power against light vehicles and fortifications, especially when loaded with inferno rounds.   The 4-round Magazine can easily be replaced, and once spent the entire launcher can be jettisoned for better maneuverability.   Firing over the left should is a 40mm Grenade Launcher, with a 20 round box magazine.   The Grenade Launcher can fire singlely, in 3-round burst mode, or fully automatic.     The Grenade Launcher is typically used for starshell and indirect HEAP(High Explosive, Anti-Personnel) fire.
+Variants:
+The Fusilier-2 reduces the armor protection slightly, adding a second weapons hardpoint right next the chaingun.   The suit also a built in load bearing kit, which can support up to 45 kilograms of extra equipment and grenades.   The Fusiler-3 has full armor protection, but fixes the SRM Launcher and adds the second hardpoint next to the chaingun, and is equipped with a helmet-mounted multi-spectrum searchlight.   The SRM Launcher can be jettisoned in an emergency, but cannot be reattached without serious downtime.   The micro-explosive bolts ruin the hardpoint.
+Type/Model: |
+Fusilier Battle Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Light Class Humanoid |
+0 |
+100 |
+Motive System: |
+Ground Movement (3 MP) |
+0 |
+60 |
+Armor Type: |
+6 Points Standard |
+0 |
+300 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Basic Manipulator |
+0 |
+0 |
+Right Arm: |
+Basic Manipulator |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Support Machine Gun |
+RA |
+50 |
+1 |
+100 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+5 |
+100 |
+|
+(Anti-Personnel Weapon Space) |
+LA |
+|
+0 |
+0 |
+|
+Detachable Missile Pack |
+Body |
+|
+0 |
+10 |
+|
+SRM 1 Launcher |
+Body |
+4 |
+2 |
+100 |
+|
+(with Inferno Missiles) |
+Body |
+|
+|
+|
+|
+Automatic Grenade Launcher |
+Body |
+20 |
+1 |
+75 |
+|
+(with High-Explosive Ammo) |
+Body |
+|
+|
+|
+|
+TOTALS: |
+|
+|
+5 |
+750 |
+|
+Slots & Mass Left: |
+|
+|
+3 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+243,240 C-Bills |
+Battle Value: |
+36 (144 for 4) |
+Cost per BV: |
+6,757 |
+Weapon Value: |
+21 (Ratio=.58) |
+BattleForce2: |
+Class: IB,   MP: 3,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 7/7/6/6,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 1,   Target Size Modifier: 0 |
+|
+Movement Modifiers: Walking: +2, Running: +4, Sprinting: +6 |
+|
+Attribute Modifiers:   STR: +2,   DEX: 0,   RFL: 0 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+|

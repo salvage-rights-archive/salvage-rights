@@ -1,0 +1,238 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3493
+WAYBACK CAPTURE: 20050513010501
+FILE: pages/solaris7/s7_design_battlemech_3493.html
+TITLE: Flashpoint FPNT-1X
+
+Flashpoint - FPNT-1X : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3493
+SUNDAY, APRIL 17, 2005
+48 DOWNLOADS
+Flashpoint FPNT-1X |
+Level: |
+Custom Level 1 / 3057 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+25 Tons |
+Designer: |
+Stolen_Thunder |
+Armory: |
+Carthage Mechworks |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Circinus Federation |
+Periphery |
+|
+Magistracy of Canopus |
+Periphery |
+|
+Marian Hegemony |
+Periphery |
+|
+Outworlds Alliance |
+Periphery |
+|
+Taurian Concordat |
+Periphery |
+|
+BATTLEROM IMAGE MARCH 5, 3059 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Flashpoint FPNT-1X |
+Tech: |
+Inner Sphere / 3025 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 1, Standard design |
+|
+|
+Mass: |
+25 tons |
+Chassis: |
+Standard |
+Power Plant: |
+125 Nissan Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+1 PPC
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+Based on the Inner Sphere's Hollander chassis, the Flashpoint serves as a light barrage vehicle with quick response capabilities as well.
+Not having access to higher technologies, Carthage Mechworks chose the PPC as a suitable replacement for the Gauss Cannon, enabling the use of a lighter frame, and therefor, a smaller engine to get the same speed and handling of the Hollander. The only difference between the two 'mechs, firepower-wise, is a slight reduction in damage and range, although the problem caused by the limited ammunition carried by the Hollander is resolved by using an energy-based main gun.
+Type/Model: |
+Flashpoint FPNT-1X |
+Mass: |
+25 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+43 pts Standard |
+0 |
+2.50 |
+Engine: |
+125 |
+6 |
+4.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+11 Single |
+6 |
+1.00 |
+(Heat Sink Loc: 1 HD, 1 CT, 2 LL, 2 RL)
+Gyro: |
+|
+4 |
+2.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+88 pts Standard |
+0 |
+5.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+8 |
+11 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+6 |
+9/9 |
+|
+L/R Side Torso (Rear): |
+|
+3/3 |
+|
+L/R Arm: |
+4 |
+8/8 |
+|
+L/R Leg: |
+6 |
+12/12 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 PPC |
+RT |
+10 |
+|
+3 |
+7.00 |
+TOTALS: |
+|
+10 |
+|
+40 |
+25.00 |
+Crits & Tons Left: |
+|
+|
+|
+38 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+1,817,916 C-Bills |
+Battle Value: |
+570 |
+Cost per BV: |
+3,189.33 |
+Weapon Value: |
+287 / 287 (Ratio = .50 / .50) |
+Damage Factors:     |
+SRDmg = 6; MRDmg = 6; LRDmg = 2 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 2/2 |
+|
+Damage PB/M/L: 1/1/1,    Overheat: 0 |
+|
+Class: ML,    Point Value: 6 |
+Created with HeavyMetal Pro
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+MajorTom |
+4 |
+4/22/2005 |
+|
+NICE! |
+Ice Hellion |
+0 |
+4/20/2005 |
+|
+A small Jackall also.
+Nice job and a serious thread to most pirates. |
+DeadFish |
+0 |
+4/19/2005 |
+|
+Half a Puma, and cheaper too! Nice job! |
+Warhawk |
+0 |
+4/18/2005 |
+|
+Interesting design. Good firepower for its size. It does have one major benefit over the Hollander, armor protection.
+Fluff shouldn't be a chore for your 'Mechs, you don't have to go to the extreme that I tend to go to, but even a little is nice to have. |
+|

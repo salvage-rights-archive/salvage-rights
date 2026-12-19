@@ -1,0 +1,193 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8863
+WAYBACK CAPTURE: 20071014093915
+FILE: pages/solaris7/s7_design_battlemech_8863.html
+TITLE: King Warlord KGW-1E
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8863
+MONDAY, AUGUST 27, 2007
+UPDATE: 8/27/2007
+47 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8863]
+|
+King Warlord KGW-1E |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Cowboy |
+Armory: |
+Garrett-Ericson |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 24, 3020 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+24  |
+14T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+10 |
+19 |
+Head |
+3 |
+9 |
+Center Torso |
+31 |
+52/9 |
+L/R Torso |
+21 |
+32/9 |
+L/R Arm |
+17 |
+34 |
+L/R Leg |
+21 |
+42 |
+|
+Standard |
+Battle Value: |
+1516 |
+|
+C-Bill Cost: |
+9,136,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+1 |
+Large Laser |
+LA |
+2 |
+5 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Autocannon/20 |
+LT |
+10 |
+14 |
+1 |
+LRM-5 |
+H |
+1 |
+2 |
+3 |
+Ammo (Autocannon/20) 5 |
+RT |
+3 |
+3 |
+1 |
+Ammo (LRM-5) 24 |
+RT |
+1 |
+1 |
+6 |
+Heat Sink |
+RT |
+6 |
+6 |
+2 |
+Heat Sink |
+RL |
+2 |
+2 |
+2 |
+Heat Sink |
+LL |
+2 |
+2 |
+2 |
+Heat Sink |
+CT |
+2 |
+2 |
+|
+Totals |
+|
+33 |
+32 |
+|
+Overview: |
+The very first Battlemech ever designed by User A.E. (2). Before he even started his own company this battlemech was laid in print. Arthur an engineer and tech for a small band of House Davion troops had always dreamed one day his designs would charge into battle with the Davion Logo on their chest. Proudly defending his home.
+This the first of his designs never even made it into first run production. It was lost and forgotten about for quite some time. Although it was the basis for the first Battlemech ever produced from the small unknown company known as Ericson Enterprises. |
+Capabilities: |
+With twin Large Lasers giving this battlemech it's long range weaponry, it boasts as any might expect a bit shorter range than some of the bigger mechs. The real punch comes when the King Warlord gets in close. It's Ac 20 is a formidable weapon, that even with a limited supply of ammunition can devistate on the battlefield.
+When User A.E. (2) first envisioned this battlemech he had in mind a 100 ton Warhammer, and more or less that is what he got. Granted the warhammer had more of a long range punch with it's twin ppc's but it could not come close to the close range punch added by the ac20. Nor did it have the bulky armour this design boasts to stand in a fire fight long enough to use such close range weaponry. |
+Configuration / Variants: |
+No Known Variants exsist of this first model of King Warlord! |
+Battle History: |
+There is no recorded battlefield history for this battlmech! |
+Deployment: |
+This design never saw the assembly line and as such never saw deployment. It was reasoned that if it were actually assembled it would be sent as a battlemech piloted by a lance commander, in charge of a lance with heavy mechs bolstering energy weapons to round out the lance. Due to it's dependence on Ammunition for it's largest weapon, many scholars who have studied the design believe it to be impractical for use on the line. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/8/2007 |
+|
+A good firepower in layer with the LRM-5/Large Lasers combo followed by the AC/20/Medium Lasers one.
+I am not fully convinced by the LRM-5 but I could not find what to put instead of it.
+Nice job. |
+ArcAngel |
+0 |
+8/27/2007 |
+|
+Hmm. I'm fond of the LLs and MLs in the arms, but I'm not sure about the AC20... The armour is quite good, and the mech has enough heat sinks to use most of its firepower, except the AC20 with incuring major heat. It's slow, but it's masses 100 tonnes; It should be slow. I would have used an AC10, and a larger LRM, but mech is still very powerful. |
+|

@@ -1,0 +1,94 @@
+SOURCE: http://www.solaris7.com:80/TRO/Aerospace/FighterInfo.asp?ID=82
+WAYBACK CAPTURE: 20050910000422
+FILE: pages/solaris7/s7_design_fighter_82.html
+TITLE: Cutlas  F-1TAR
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #82
+TUESDAY, MAY 18, 2004
+180 DOWNLOADS
+Cutlas  F-1TAR |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Aerospace |
+Tonnage: |
+20 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Cutlas HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE SEPTEMBER 20, 3067 |
+** FOR ISF USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Cutlas F-1TAR
+Tech: Inner Sphere / 3067
+Vessel Type: Aerospace Fighter
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 20 tons
+Power Plant: 120 Fusion
+Safe Thrust: 8
+Maximum Thrust: 12
+Armor Type: Standard
+Armament:
+1 Large Laser
+2 Small Laser
+------------------------------------------------------------------------------
+==Overview:==
+The Cutlass is a fast interceptor designed for carrier use.
+==Capabilities:==
+Her main armament is centered around a large laser. This weapon is hear main
+weapon and can do medium damage to enemy fighters. Backing it up are 2 wing
+mounted small lasers only put on as an afterthought. Her fast speed allows her
+to move in to bonber formations and destroy them.
+==Deployment==
+over 900 are in use. Most are assigned to planetary defense forces. Most large
+carriers have at least 36 of these onboard.
+------------------------------------------------------------------------------
+Class/Model/Name: Cutlas F-1TAR
+Mass: 20 tons
+Equipment: Mass
+Power Plant: 120 Fusion 4.00
+Thrust: Safe Thrust: 8
+Maximum Thrust: 12
+Structural Integrity: 8 .00
+Total Heat Sinks: 10 Double .00
+Fuel: 4.00
+Cockpit & Attitude Thrusters: 3.00
+Armor Type: Standard (48 total armor pts) 3.00
+Standard Scale Armor Pts
+Location: L / R
+Nose: 16
+Left/Right Wings: 12/12
+Aft: 8
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+1 Large Laser Nose 8 8 -- -- 8 5.00
+1 Small Laser RW 3 -- -- -- 1 .50
+1 Small Laser LW 3 -- -- -- 1 .50
+------------------------------------------------------------------------------
+TOTALS: Heat: 10 20.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 1,197,350 C-Bills
+Battle Value: 441
+Cost per BV: 2,715.08
+Weapon Value: 632 (Ratio = 1.43)
+Damage Factors: SRV = 13; MRV = 6; LRV = 0; ERV = 0
+BattleForce2: MP: 8, Armor/Structure: 1 / 0
+Damage PB/M/L: 1/1/-, Overheat: 0
+Class: FL; Point Value: 4
+|
+|
+|
+|
+|

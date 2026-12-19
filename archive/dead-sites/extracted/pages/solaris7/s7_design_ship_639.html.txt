@@ -1,0 +1,785 @@
+SOURCE: http://www.solaris7.com/TRO/Spaceship/ShipInfo.asp?ID=639
+WAYBACK CAPTURE: 20071013122030
+FILE: pages/solaris7/s7_design_ship_639.html
+TITLE: Hyperborea 1
+
+Checking for Hyperborea639.hma
+Checking for 639.hma
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #639
+SATURDAY, DECEMBER 03, 2005
+UPDATE: 12/14/2006
+374 DOWNLOADS
+Hyperborea 1 |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere Space Station |
+Tonnage: |
+964,000 Tons |
+Designer: |
+truegrit |
+Armory: |
+ViMH Designs |
+|
+Faction Availability |
+|
+Star League |
+Star League |
+|
+BATTLEROM IMAGE NOVEMBER 25, 2762 |
+** FOR LOKI USE ONLY ** |
+|
+|
+[ Excerpts from the Encyclopedia
+of the Sphere , 3038 ]
+…Like many myths, this
+one has ties to reality. Due to the tilted nature of Terra's axis, the summer
+months bring almost continual daylight to regions within the planet's Arctic
+circle.
+THE SPACE STATION
+In modern times, it still
+refers to a utopian setting in a lost age, albeit a much more recent one.
+Many names conjur up the glory of the fallen Star League, but few capture
+the sense of optimism and possibility more than Hyperborea. In the early
+2750s, shipping magnate and minor noble Philip van der Brugg lobbied, along
+with colleagues in the industry, to push a number of initiatives through the legislature of the Terran Hegemony. Although many of these changes only seemed to only affect minor matters, dealing primarily with conduct aboard ships in uncontested space, cumulatively the initiatives granted an unprecendented amount of jurisdiction to the merchant admiralty. Muckrakers were of course quick to accuse van der Brugg and other businessmen of creating an environment perfect for corrupt business practices, as commercial vessels were now mostly self-regulated. Although understandable, this time paranoia towards big business proved to be unwarranted. In the weeks following the approval of the Smyth-Laine Act, the umbrella for the separate initiatives, in 2754, van der Brugg issued a number of statements to the press. In these statements he outlined an incredible venture, the creation of a privately-owned space colony, housed in orbit around the Jovian moon Europa.
+More than the simple habitat stations used for cheap housing, Hyperborea, as it was dubbed, would be a fully functioning community, with as many of the amenities of ground-bound life as possible, but very few of the restrictions. The Smyth-Laine Act allowed van der Brugg to propose a pseudo-libertarian democratic governance for his new utopia. Despite the wonders afforded by the peace of the Star League, many societies still remained conservative when it came to experimental approaches to social structure. Van der Brugg hoped that the use of work automation and the careful screening of passengers — which still ignored class or economic status — could produce a more egalitarian life for those aboard the station. Once a citizen of Hyperborea, an individual was expected to behave under a "common sense" doctrine. A small elected body would have the right to intervene if abuses occured, but tight controls were places to dictate the parameters of their power.
+Hyperborea became a reality in 2762, and simply put, it worked. The nature of the project made it desirable mainly to those that would be inclined to believe in van der Brugg's principles. Technology was put to good use, producing giant hydroponics farms and a first-class hospital. Free from governmental interference, the hospital could use experimental new treatments and controversial holistic approaches. It also allowed euthenasia, something banned across many worlds at the time. For that reason, a healthy medical tourism trade developed, allowing the station to keep itself supplied. Although it could have been a ripe target for plunder, it's proximity to Terra gave it some protection. In addition, any attacker would have to negotiate with the Griffins, a fleet of aerospace fighters and highly skilled pilots that resided at the station. Hyperborea itself was not without defenses, with large naval guns and missile bays ringing the exterior, but these were only useful for fending off large targets like WarShips…
+…and in 2767, Amaris struck. Under the pretense of pursuing political refugees,
+the ursurper's military attempted a boarding action that would end in tragedy
+for all. The Griffins died to a man during the fighting, and eventually Hyperborea
+crashed into the surface of Europa, leaving hundreds of citizens dead. The
+radiation and extreme conditions of the moon's surface prevented any sort of
+retrieval, and so like Atlantis, the empty husk now lies under an icy sea,
+lost to time. Mankind is without the knowledge of what might have been, if
+van der Brugg's grand plan could have lasted past its initial generation. Had it succeeded, humanity might have seen an entire host of communes stretching out into the cosmos, or even the radical ideas that fueled Hyperborea adopted into the mainstream.
+[ End Excerpt ]
+Overview:
+Hyperborea was the name of
+an ambitious attempt at social engineering during the middle of the 28th
+century. The brainchild of Philip van der Brugg, this space station took
+advantage of laws that increased autonomy aboard commercial vessels. Like a suburb
+of a metropolis, the station was situated near Terra and provided a simpler lifestyle
+that was still in close proximity to a larger range of resources. Everyone who
+earned a spot on the station agreed to abide by a loose moral code, governed
+by peers, that was essentially a derivative of the Golden Rule of "Do unto others…"
+Protected by an ace aerospace volunteer corps, it could exist in its own little
+microcosm. Unfortunately, the timing of the project, right before the Amaris
+Coup, doomed it, and in his eagerness to secure the Sol system, Amaris brought
+it down in its infancy.
+Capabilties:
+At almost two kilometers
+in length, Hyperborea had enough space for 20,000 plus to reside comfortably.
+The tremendous amount of automation afforded its citizens with a high quality
+of life, even for standards of the Star League. The amount of work onboard was
+kept to a minimum. Besides the appointed crew of the station, trained staff were
+only necessary really for the first-class hospital and the massive agricultural
+farms. Both of those facilities kept the people aboard hale and hearty despite
+the effects of living in zero-G. With a multitude of large gravity decks, the
+station could provide its citizens with near-Terra level of gravity as well as
+lower levels of gravity for exercise and for those that simply wanted to feel "grounded" for
+a period of time. Most people onboard or visiting would truly feel that they
+wanted for nothing. Giant energy storage batteries enabled the station to power
+itself for enormous stretches of time. A local HPG unit enabled instantaneous
+communication to friends and loved ones elsewhere. The station also maintained
+a fleet of space shuttles for transit in-system. Heavily
+shielding from radiation also made the station fairly impervious to harm. But
+just in case, several capital cannons were built in as van der Brugg wanted his
+people to feel as safe as possible.
+The hospital bears note
+because it was a marvel in an age of marvels, with state-of-the-art equipment
+and a 3,000-bed capacity. Relatively close to Terra, it was utilized to treat
+overflow patients and to host visiting researchers and students who studied
+medical procedures in zero-G environments. Free from regulations that governed
+earth-bound medical centers, the Hyperborean hospital indulged in a number
+of experimental treatments, all voluntary on the part of the patients, and
+even extreme elective cosmetic surgery. Van der Brugg also opened it up as
+a hospice, to treat those who had terminal illnesses with dignity, and if
+need be, to give them a choice as to when to end their life. The availability
+of all these options led to a thriving practice of medical tourism, with
+visitors paying a premium to enter the hospital. The revenues went a long
+way towards helping to sustain the station.
+Free from industry,
+a cottage industry of books, art, and crafts also sprung forth from the Hyperborean
+people. On the way out of or in to the system, DropShips would stop to pick
+up new products to trade in other parts of known space. Also, the presence
+of hydroponics rooms and large grav decks modified for livestock use provided the station with a rarity for space, which was fresh food. Crews fed up with the
+preserved rations of interstellar travel would often stop just to eat, too
+impatient to wait for the final leg of their journey.
+Deployment:
+Hyperborea was constructed to orbit around the Jovian moon Europa, where it stayed until its demise in 2767.
+Name: |
+Hyperborea Space Station |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Type: |
+Civilian Space Station |
+|
+Use: |
+Habitat |
+|
+|
+|
+Tech: |
+Star League |
+|
+Introduced: |
+2762 |
+|
+|
+|
+Mass: |
+964000 tons |
+|
+Fuel: |
+1500 |
+|
+|
+|
+|
+|
+|
+Tons/Burn Day: |
+3.95 |
+|
+|
+|
+Dimensions: |
+|
+|
+Station-Keeping
+Thrust: |
+0.1 |
+|
+|
+|
+Length: |
+1870 meters |
+|
+Maximum Thrust: |
+0 |
+|
+|
+|
+Width: |
+712 meters |
+|
+Heat Sinks: |
+3724 |
+|
+|
+|
+Sail Diameter: |
+954 meters |
+|
+Structural Integrity: |
+1 |
+|
+|
+|
+|
+|
+|
+Sail Integrity: |
+9 |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Armor (Standard): |
+|
+Cargo: |
+|
+|
+|
+|
+|
+Nose: |
+300 (3000) |
+|
+19000 |
+|
+1st class passengers (Residential)     |
+Fore-Left: |
+300 (3000) |
+|
+600 |
+|
+2nd class passengers     |
+Fore-Right: |
+300 (3000) |
+|
+30 |
+|
+Additional officer quarters     |
+Aft: |
+300 (3000) |
+|
+250 |
+|
+Additional Crew quarters     |
+Aft-Left: |
+300 (3000) |
+|
+2500 |
+|
+Crew quarters (Hospital beds)     |
+Aft-Right: |
+300 (3000) |
+|
+2 |
+|
+Energy Storage Battery     |
+|
+|
+|
+200 |
+|
+Marines |
+|
+|
+|
+|
+|
+|
+Bay 1: Fighters (12) |
+4 Doors |
+|
+|
+|
+|
+|
+|
+Bay 2: Fighters (12) |
+4 Doors |
+|
+|
+|
+|
+|
+|
+Bay 3: Fighters (12) |
+4 Doors |
+|
+|
+|
+|
+|
+|
+Bay 4: Fighters (12) |
+4 Doors |
+|
+|
+|
+|
+|
+|
+Bay 5: Fighters (12) |
+4 Doors |
+|
+|
+|
+|
+|
+|
+Bay 6: Fighters (12) |
+4 Doors |
+|
+|
+|
+|
+|
+|
+Bay 7: Small Craft (25) |
+8 Doors |
+|
+|
+|
+|
+|
+|
+Bay 8: Small Craft (25) |
+8 Doors |
+|
+|
+|
+|
+|
+|
+Bay 9: Small Craft (25) |
+8 Doors |
+|
+|
+|
+|
+|
+|
+Bay 10: Small Craft
+(25) |
+8 Doors |
+|
+|
+|
+|
+|
+|
+6000 tons |
+Ammunition   |
+|
+|
+|
+|
+|
+131312.5 tons |
+Cargo (Hydroponics ,
+entertainment centers, etc.)
+|
+|
+|
+|
+35000 tons |
+Food and Water     |
+|
+|
+|
+|
+5000 tons |
+Fuel |
+|
+|
+|
+|
+|
+|
+60000 tons |
+Spare Parts |
+|
+|
+|
+|
+|
+|
+61500 tons |
+Repair Facilities (pressurized) 510000 tons   |
+|
+|
+|
+1 |
+|
+Repair Facilities (pressurized) 150000 tons   |
+|
+|
+|
+1 |
+|
+Repair Facilities (unpressurized) 110000 tons   |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Escape Pods: |
+2000 |
+|
+DropShip Capacity: |
+19 |
+|
+|
+|
+Life Boats: |
+2200 |
+|
+Grav Deck: |
+25 990-meter grav decks     |
+Crew: |
+100 officers, 554 enlisted/non-rated (including
+gunners) |
+|
+|
+|
+75 475-meter grav decks     |
+|
+|
+|
+|
+|
+100 175-meter grav decks     |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Ammunition: |
+5000 rounds Machine Gun
+ammunition (25 tons). 120 rounds NAC/20 ammunition (48 tons). 40 rounds White
+Shark Missile ammunition (1600 tons). 40 rounds Killer Whale Missile
+ammunition (2000 tons). 120 rounds Barracuda Missile ammunition (3600 tons).
+300 rounds Heavy N-Gauss ammunition (150 tons). |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Notes: |
+Equipped with HPG and 3000 tons of Improved
+Ferro-aluminum armor |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Weapons: |
+|
+Capital Attack Values (Standard) |
+|
+|
+|
+|
+|
+Arc (Heat) |
+Type |
+Short |
+Medium |
+Long |
+Extreme |
+Class |
+Location |
+|
+Nose (423 Heat)   |
+|
+|
+|
+|
+|
+|
+|
+|
+1 Heavy N-Gauss (50) |
+30 (300) |
+30 (300) |
+30 (300) |
+30 (300) |
+Capital Gauss |
+Nose |
+|
+|
+3 NAC/20 (120) |
+60 (600) |
+60 (600) |
+60 (600) |
+— |
+Capital AC |
+Nose |
+|
+|
+1 Heavy NPPC |
+15 (150) |
+15 (150) |
+15 (150) |
+15 (150) |
+Capital PPC |
+Nose |
+|
+FL/FR (353 Heat) |
+|
+|
+|
+|
+|
+|
+|
+|
+1 Heavy N-Gauss (50) |
+30 (300) |
+30 (300) |
+30 (300) |
+30 (300) |
+Capital Gauss |
+Fore-Sides |
+|
+|
+2 AR10 |
+— |
+— |
+— |
+— |
+AR10 |
+Fore-Sides |
+|
+|
+Barracuda Missile (30) |
+— |
+— |
+— |
+— |
+|
+Fore-Sides |
+|
+|
+Killer Whale Missile (10) |
+— |
+— |
+— |
+— |
+|
+Fore-Sides |
+|
+|
+White Shark Missile (10) |
+— |
+— |
+— |
+— |
+|
+Fore-Sides |
+|
+|
+20 Machine Gun (1000) |
+4 (40) |
+— |
+— |
+— |
+Point Defense |
+Fore-Sides |
+|
+|
+8 PPC |
+8 (80) |
+8 (80) |
+— |
+— |
+PPC |
+Fore-Sides |
+|
+|
+10 Large Laser |
+8 (80) |
+8 (80) |
+— |
+— |
+Laser |
+Fore-Sides |
+|
+|
+1 Medium NPPC |
+9 (90) |
+9 (90) |
+9 (90) |
+9 (90) |
+Capital PPC |
+Fore-Sides |
+|
+AL/AR (353 Heat) |
+|
+|
+|
+|
+|
+|
+|
+|
+1 Heavy N-Gauss (50) |
+30 (300) |
+30 (300) |
+30 (300) |
+30 (300) |
+Capital Gauss |
+Aft-Sides |
+|
+|
+2 AR10 |
+— |
+— |
+— |
+— |
+AR10 |
+Aft-Sides |
+|
+|
+Barracuda Missile (30) |
+— |
+— |
+— |
+— |
+|
+Aft-Sides |
+|
+|
+Killer Whale Missile (10) |
+— |
+— |
+— |
+— |
+|
+Aft-Sides |
+|
+|
+White Shark Missile (10) |
+— |
+— |
+— |
+— |
+|
+Aft-Sides |
+|
+|
+20 Machine Gun (1000) |
+4 (40) |
+— |
+— |
+— |
+Point Defense |
+Aft-Sides |
+|
+|
+8 PPC |
+8 (80) |
+8 (80) |
+— |
+— |
+PPC |
+Aft-Sides |
+|
+|
+10 Large Laser |
+8 (80) |
+8 (80) |
+— |
+— |
+Laser |
+Aft-Sides |
+|
+|
+1 Medium NPPC |
+9 (90) |
+9 (90) |
+9 (90) |
+9 (90) |
+Capital PPC |
+Aft-Sides |
+|
+Aft (347 Heat)   |
+|
+|
+|
+|
+|
+|
+|
+|
+1 Heavy N-Gauss (50) |
+30 (300) |
+30 (300) |
+30 (300) |
+30 (300) |
+Capital Gauss |
+Aft |
+|
+|
+1 Heavy NPPC |
+7 (70) |
+7 (70) |
+7 (70) |
+— |
+Capital Laser |
+Aft |
+|
+|
+2 NL35 |
+4 (40) |
+— |
+— |
+— |
+Point Defense |
+Aft |
+|
+|
+20 Machine Gun (1000) |
+15 (150) |
+15 (150) |
+15 (150) |
+15 (150) |
+Capital PPC |
+Aft |
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Warhawk |
+5 |
+12/5/2005 |
+|
+Echoing Knightmare here, but incredible fluff and a rich history. Just incredible. |
+Iron Wolf |
+5 |
+12/4/2005 |
+|
+Nice. Maybe you (or someone else) could make a little scenario depecting the battle for Hyperborea? |
+Knightmare |
+5 |
+12/3/2005 |
+|
+This is outstanding work my friend! *Hat's off* Lovely writ and the custom stations is a charm! Well done!
+cheers |
+|

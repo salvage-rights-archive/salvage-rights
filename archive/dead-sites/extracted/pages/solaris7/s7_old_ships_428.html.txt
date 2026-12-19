@@ -1,0 +1,177 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=428
+WAYBACK CAPTURE: 20000307193311
+FILE: pages/solaris7/s7_old_ships_428.html
+TITLE: Constellation Class Jumpship
+
+Constellation Class Jumpship
+Designer: e-mail-removed
+Tech: Clan
+Introduced: 3055
+Mass: 845000 tons
+Length: 375 meters
+Width: 65 meters
+Height: 55 meters
+Sail Diameter: 700 meters
+Fuel: 10000 tons
+Tons/Burn-day: 335
+Safe Thrust: 270
+Maximum Thrust:
+Sail Integrity: 350
+KF Drive Integrity: 500
+Heat Sinks: 210210
+Structural Integrity: 3500
+Armor
+Fore: 1000
+Fore-Sides: 650
+Aft-Sides: 650
+Aft: 1000
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+Aft |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+Aft |
+SRM |
+- |
+- |
+- |
+- |
+- |
+- |
+AL |
+LRM |
+- |
+- |
+- |
+- |
+- |
+- |
+AR |
+LRM |
+- |
+- |
+- |
+- |
+- |
+- |
+FL |
+Pulse |
+- |
+- |
+- |
+3 |
+- |
+- |
+FR |
+Pulse |
+- |
+- |
+- |
+3 |
+- |
+- |
+LW |
+PPC |
+- |
+- |
+- |
+5 |
+- |
+- |
+LW |
+Pulse |
+- |
+- |
+- |
+5 |
+- |
+- |
+Nose |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+LRM |
+- |
+- |
+- |
+- |
+- |
+- |
+RW |
+PPC |
+- |
+- |
+- |
+5 |
+- |
+- |
+RW |
+Pulse |
+- |
+- |
+- |
+5 |
+- |
+- |
+Cargo: 370000 tons
+Bay 1:
+Passenger Quarters
+(750)
+200
+Door(s)
+Bay 2:
+Cargo
+(150)
+70 Door(s)
+Bay 3:
+BattleMechs
+(30)
+15 Door(s)
+Dropship Capacity: 7
+Grav Deck: 30
+Escape Pods: 210
+Life Boats: 130
+Crew: 750+
+Armament
+Numerous Lrg Pulse lasers thoroughout the ship
+The wings are now retrofitted with ER. PPCs.
+Aft portions of the ship are now armed with missiles rather then energy weapon.
+Notes: After looking into the technical faults
+of the A. Class we began immediate
+research into the B. Class, Slightly
+larger but better armed.
+History: None.

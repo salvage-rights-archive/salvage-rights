@@ -1,0 +1,171 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=180
+WAYBACK CAPTURE: 20050828195652
+FILE: pages/solaris7/s7_design_battlemech_180.html
+TITLE: Griffin GRF-4D2
+
+Griffin - GRF-4D2 : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #180
+THURSDAY, JANUARY 22, 2004
+UPDATE: 10/22/2004
+120 DOWNLOADS
+Griffin GRF-4D2 |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Warhawk |
+Armory: |
+All about Griffins |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Steiner-Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE JUNE 12, 3052 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 275 |
+15.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Double Heat Sinks: |
+11 [22] |
+1T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Ferro-Fibrous |
+Tons |
+5.5 |
+9 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+21/7 |
+L/R Torso |
+13 |
+20/6 |
+L/R Arm |
+9 |
+16 |
+L/R Leg |
+13 |
+20 |
+|
+Standard |
+Battle Value: |
+1398 |
+|
+C-Bill Cost: |
+5,626,706 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+1 |
+LRM-15 |
+RT |
+3 |
+7 |
+1 |
+Artemis IV FCS |
+RT |
+1 |
+1 |
+2 |
+Ammo (LRM-15) 8 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+|
+Totals |
+|
+28 |
+18 |
+|
+Overview: |
+The -4D2 variant of the Griffin was developed by Steiner-Davion engineers working with several MechWarriors of the Donegal Guards and the Davion Guards. While they liked the firepower of the -4D variant, they felt that it lacked enough firepower especially after the ammo was expended. Using both BattleROMs and first hand testimonials from Warriors that piloted the Griffin, Steiner-Davion engineers came up with the -4D2 variant.
+The Griffin has come into its own among the army of the Federated Commonwealth. The unlocking of the GDL's historic memory code has allowed Steiner-Davion engineers to dramatically upgrade several of their old designs. Among these upgraded 'Mechs is the Griffin. Even though another Griffin factory was seized by the Fed-Com during the 4th War, it was tooled for the Marik model of the Griffin, many pilots disliked this model because of its relatively short-ranged armament and many felt that the more expensive XL engine that it used was not worth the loss in survivability nor the cost of the new units.
+The original -4D was extremely popular with Steiner MechWarriors and those few Davion warriors who got to pilot them also praised the efficiency of the 'Mech's design. With technical specs of the original -4D in hand, technicians were able to upgrade the performance of the Griffin without resorting to use an expensive XL engine, nor did they make the 'Mech lose its long ranged punch. |
+Capabilities: |
+Rather than building the -4D2 from the ground-up as a new 'Mech, the Steiner-Davion engineers decided to simply modify existing -4D Griffins to this version. Several small changes have been made with the general layout of the revised -4Ds. The heat exchange system has been switched out with the new double-chambered design, even with the loss of a heat sink the new system can dissipate around 80% more heat than the old system. The other change came with the introduction of ferro-fibrous armor along with CASE to protect against ammunition explosions. Even though the -4D2 carries a lower mass of armor, it does have better protection thanks to the addition of the ferro-fibrous.
+The main weapon no longer is a standard large laser, but has been replaced with an ER large laser in a similar mounting. The shoulder mounted LRM 15 has been upgraded with an Artemis IV FC system to improve accuracy. Visually the -4D2 is very similar to the -4D often confusing the battlecomputers on opposing 'Mechs. The new weapons mix enhances the -4D2's role as a scout hunter/killer.
+|
+Configuration / Variants: |
+A single variant has been proposed by several Steiner commanders to give the -4D2 some more punch on the battlefield. The spare DHS along with the Artemis IV FCS has been dropped with the ER LL upgraded to an ER PPC. The only fault that has been found with this variant is that it overheats rather badly when the jump jets are used after an Alpha-Strike. The increased range of the ER PPC does tend to make-up for it, though some commanders still prefer to use the upgraded models coming from Earthwerks if they wish to have an ER PPC instead of the ER LL. |
+Battle History: |
+The newly upgraded -4D2's have been sent primarily to several units stationed along both the Marik border and along the Liao border. In late 3051, several of the Fed-Com RCTs were sent against the Clans. In their ranks were several companies of the new -4D2 Griffins. Their first "Baptism of Fire" came when a company of the new model Griffins were deployed along the Fed-Com flank to defend against an attack from that direction. Two stars of Jade Falcon scout OmniMechs tried to force their way through the Fed-Com flanks, but were stopped for a small while as the Griffins used their more accurate LRMs to great effect. As the scouts tried to close with the force they ran head long into a salvo of large laser beams that felled over half of their number. By this time, the Fed-Com commander sent a company of armor to reinforce his flank, though by the time that they got there nine light OmniMechs were smoking on the ground with only three Fed-Com Griffins destroyed by Clan fire. |
+Deployment: |
+The vast majority of the upgraded -4D2's have been spotted within several of the regiments that were loyal to House Steiner before the merger with House Davion. A large number of these 'Mechs have also turned up in several March Militias mainly due to their lower cost when compared to the upgraded Griffins coming off of Earthwerk's production lines. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+User T.W. |
+4 |
+1/5/2005 |
+|
+This is a great Griffin refit (Or variant if you like.). The only thing that I can suggest is down grading the LRM-15 (And removing the LRM-15 ammo.) to a LRM-10 with two tons of LRM-10 ammo. Then you would have two tons left over for two Medium Lasers or ER Medium Lasers.
+But I would still use this Griffin refit as is anyways because it is very good and is supported by rock soild fluff. If only my fluff could be so good.
+LT. GEN Methos Coldsteel, Coldsteel Services |
+|

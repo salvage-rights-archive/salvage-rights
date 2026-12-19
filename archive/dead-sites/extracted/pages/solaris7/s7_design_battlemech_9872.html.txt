@@ -1,0 +1,276 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9872
+WAYBACK CAPTURE: 20080421064906
+FILE: pages/solaris7/s7_design_battlemech_9872.html
+TITLE: Arctic Wolf Y
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9872
+WEDNESDAY, APRIL 02, 2008
+UPDATE: 4/3/2008
+29 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9872]
+Arctic Wolf Y |
+Level: |
+Custom
+Level 2
+/ 3067 |
+Technology: |
+Clan
+Biped |
+Tonnage: |
+40
+Tons |
+Designer: |
+Tigershark
+|
+Armory: |
+Yenadushi / American arms proving grounds
+|
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Clan Wolf in Exile |
+Clan |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE AUGUST
+18, 3067 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Arctic Wolf Y |
+Tech: |
+Clan / 3067 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+40 tons |
+Chassis: |
+Type AR1 Endo Steel |
+Power Plant: |
+240 Light Force XL Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Royal-7 Ferro-Fibrous |
+Armament:
+2 SRM 6s
+2 ER Small Lasers
+2 Adv. Tact. Msl. 3s
+2 Medium Pulse Lasers
+1 Narc Missile Beacon
+Manufacturer:    Yenadushi / American arms proving grounds
+Location:    Terra,Arizona Desert
+Communications System:    HWLR Designation ComSys
+Targeting & Tracking System: Hunter (7) Dedicated TTS
+Overview:
+Impressed with the Arctic Wolf the yenadushi imediatly inquiered Clan Wolf for liscenced or negotiated production. The Wolves were reluctant,but since we employ many clan wolf warriors  felt obligated to provide some quality equipment to ensure their success on the battlefield. This did not just include the mech its self but as well as access to the advanced tactical missle systems for out proposed variant of the Arctic Wolf.
+The negatiations ended very well and expectations high. In accordance with the agreement the yenadushi were to share the produced mech variant if proven successful   and sold at discount prices of cource. Clan Wolf also showed interest in future joint work on other second line mechs. We hope to work on the Orion llC as it is a favorit of ours. This partnership not only gave us the tacticle missile system but most common clan technologies.
+Capabilities:
+This new wolf is actualy cheaper then the original and more efffective and able to surrive more weapon hits if neccecary. The 2 SRM6's are retained in the arms with 45 round of amuniton     and 2 tacitcal missle 3 systems one in each torso with a combined 40 reloads. The narc becon is retaind for missle accuracy. 2 ER small lasers are added as well as 2 medium pulse lasers, these were added since the mech is ammuniton heavy. The armor is increased by one ton to improve overall protection, but this comes at the cost of some speed.
+Variants:
+Another variant is in the works but details are top secret.
+Deployment
+This Arctic Wolf has seen combat in some clan wolf trials of positon and general service with the yenadushi mercenary group.
+Type/Model: |
+Arctic Wolf Y |
+Mass: |
+40 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+67 pts Endo Steel |
+7 |
+2.00 |
+(Endo Steel Loc: 1 LT, 1 RT, 1 CT, 2 LL, 2 RL) |
+Engine: |
+240 XL |
+10 |
+6.00 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+2 |
+.00 |
+(Heat Sink Loc: 1 RA) |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+134 pts Ferro-Fibrous |
+7 |
+7.00 |
+(Armor Crit Loc: 1 HD, 2 LA, 2 RA, 1 LT, 1 RT) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+12 |
+16 |
+|
+Center Torso (Rear): |
+|
+5 |
+|
+L/R Side Torso: |
+10 |
+15/15 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+6 |
+12/12 |
+|
+L/R Leg: |
+10 |
+20/20 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 SRM 6 |
+RA |
+4 |
+45 |
+4 |
+4.50 |
+(Ammo Loc: 3 LT) |
+1 ER Small Laser |
+RA |
+2 |
+|
+1 |
+.50 |
+1 SRM 6 |
+LA |
+4 |
+|
+1 |
+1.50 |
+1 ER Small Laser |
+LA |
+2 |
+|
+1 |
+.50 |
+1 Adv. Tact. Msl. 3 |
+RT |
+2 |
+40 |
+4 |
+3.50 |
+(Ammo Loc: 1 LT, 1 RT) |
+1 Medium Pulse Laser |
+RT |
+4 |
+|
+1 |
+2.00 |
+1 Adv. Tact. Msl. 3 |
+LT |
+2 |
+|
+2 |
+1.50 |
+1 Medium Pulse Laser |
+LT |
+4 |
+|
+1 |
+2.00 |
+1 Narc Missile Beacon |
+CT |
+0 |
+6 |
+2 |
+3.00 |
+(Ammo Loc: 1 RT) |
+TOTALS: |
+|
+24 |
+|
+68 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+10 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,027,860 C-Bills |
+Battle Value: |
+1,238 |
+Cost per BV: |
+5,676.79 |
+Weapon Value: |
+1,476 / 1,476 (Ratio = 1.19 / 1.19) |
+Damage Factors:     |
+SRDmg = 31; MRDmg = 14; LRDmg = 0 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 6/4/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 12 |
+Created with HeavyMetal Pro
+|
+User Reviews
+4/9/2008
+Ice Hellion
+It packs more armour for a reduced speed but the main problem I see with this 'Mech is that it might be trying to do too many things at the same time: the original Arctic Wolf carries a big short range punch and if you want a long range one, you can always use the Baboon but this Arctic Wolf Y falls in the middle and lacks a little something to be efficient.
+Maybe dropping the Narc and the ER Small Lasers in exchange of upgrading the ATM would be a solution.
+4/4/2008
+2   Vidar
+A suggestion remove the SRMs and upgrade the ATMs.
+Design Updated on 4/3/2008 12:05:55 PM
+Design Updated on 4/2/2008 6:38:22 PM

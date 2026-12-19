@@ -1,0 +1,259 @@
+SOURCE: http://www.solaris7.com:80/TRO/Aerospace/FighterInfo.asp?ID=290
+WAYBACK CAPTURE: 20050904231903
+FILE: pages/solaris7/s7_design_fighter_290.html
+TITLE: Templar TMP-1
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #290
+THURSDAY, MARCH 24, 2005
+UPDATE: 6/28/2005
+78 DOWNLOADS
+Templar TMP-1 |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Aerospace |
+Tonnage: |
+50 Tons |
+Designer: |
+James the Dark |
+Armory: |
+Cuthbert Commonality Defence Force |
+|
+Faction Availability |
+|
+Taurian Concordat |
+Periphery |
+|
+BATTLEROM IMAGE MAY 10, 2632 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+|
+|
+TemplarTMP-1
+FIGHTER BLUEPRINTS
+Developed By Aerotech Shipyard
+Vessel Name/Class: |
+Templar TMP-1 |
+Technology Base: |
+Inner Sphere - Level 1 |
+Vessel Classification: |
+Aerospace Fighter |
+Vessel Hull: |
+(Unknown) |
+Mission Profile: |
+Patrol |
+Mass: |
+50 tons |
+|
+Engine: |
+200 Nissan Fusion |
+Movement: |
+Safe Thrust: |
+6 |
+Maximum Thrust: |
+9 |
+Armour Type: |
+Durallex Heavy Standard |
+Armament:
+2x Nietzsche 100 Large Laser
+3x Nietzsche 43 Medium Laser
+1x Nietzsche 10 Small Laser
+Manufacturer:    Nietzsche Aerotech
+Location:    New Columbia
+Communications System:    Sony MST-15
+Targeting & Tracking System: Nietzsche Hardtrac System
+OVERVIEW:
+The Templar Medium Fighter was born in the first years of the
+Commonality, but Nietzsche pulled its punch when releasing its intended
+factory model. Religious disputes popped up frequently during the early
+years in the Ring Worlds, mostly about the recent abolition of Nietzsche's
+policy of slavery. The lost labor force, with the corrisponding loss in military
+production, set Nietzsche very much on edge. So when it produced its
+Templar Fighter, it didn't do so 'for the good of the Commonality', but
+rather to get Cuthbert off their backs while they built up their marshal
+might.
+The first Templar, which was released to the CCDF in 2632, had many of
+the same statistics as the current design, with a pair of notable
+exceptions. The 'false' Templar, rather than a pair of Nietzsche 100 series
+Large Lasers as the main armament, had a pair of Quicksilver 6-pipe SRM
+units, one to a wing. This design, which is critically ammo-dependant, was
+distributed to the meager Aerospace force that defended the
+Commonality. When Nietzsche attacked, it had its own Templar, which,
+after the war's completion, was produced to this day.
+CAPABILITITES:
+The Templar, like the Marionette, was designed to take advantage of
+Nissan's 200 rated engine, and does so to good effect. It gives the craft a
+respectable speed, is not too difficult to repair, nor too fragile for active
+service. What sets the Templar apart is its use of Nietzsche's heaviest
+weapon, the 100 series Large Laser. Both are mounted in nose gimbles,
+and are supported by a pair of medium lasers in either wing. As well, a 10
+series light laser shares the nose with the 100s. The aft, in this version, is
+protected by a single medium laser. It is not much, but, say the designers,
+is better than nothing.
+The Templar's longevity is assured by its 14 tonnes of armor coverage,
+which is actually better than any Battlemech in its weight bracket. As well,
+five tonnes of reaction mass are provided for the engine, ensuring it will
+remain aloft long enough to extract a goodly measure of pain from its
+opponents.
+When the 'true' Templar entered service, it caught many of its opponents
+off guard. The air war was brutal but swift, and one sided in Nietzsche's
+favor. The main problem with the chassis is that there were never enough
+produced, and that problem remained so until the twenty nineth century.
+Vessel Name/Class: |
+Templar TMP-1 |
+Mass: |
+50 Tons |
+Vessel Details: |
+|
+|
+Mass |
+Engine: |
+200 Fusion |
+|
+8.5 |
+Structural Integrity: |
+6 |
+|
+0 |
+Thrust: |
+Safe Thrust: |
+6 MP |
+|
+|
+Maximum Thrust: |
+9 MP |
+|
+|
+Heat Sinks: |
+16 - Single |
+|
+6 |
+Fuel Capacity: |
+400 Fuel Points |
+|
+5 |
+Cockpit and Controls: |
+|
+|
+3 |
+|
+|
+|
+|
+Crew: |
+1 |
+|
+0 |
+|
+|
+|
+|
+Armor: |
+224 points Standard |
+|
+14 |
+|
+-Standard Scale- |
+|
+|
+|
+|
+|
+Armor |
+|
+Front: |
+|
+71 |
+|
+Left / Right: |
+|
+49 / 49 |
+|
+Rear: |
+|
+55 |
+|
+|
+|
+|
+|
+|
+Standard Weapons and Equipment: |
+Loc |
+Ammo |
+Heat |
+SRV |
+MRV |
+LRV |
+ERV |
+Mass |
+2 Large Laser |
+Nose |
+* |
+16 |
+16 |
+16 |
+- |
+- |
+10 |
+1 Medium Laser |
+LW |
+* |
+3 |
+5 |
+- |
+- |
+- |
+1 |
+1 Medium Laser |
+RW |
+* |
+3 |
+5 |
+- |
+- |
+- |
+1 |
+1 Medium Laser |
+Aft |
+* |
+3 |
+5 |
+- |
+- |
+- |
+1 |
+1 Small Laser |
+Nose |
+* |
+1 |
+3 |
+- |
+- |
+- |
+0.5 |
+|
+|
+|
+|
+|
+|
+Tonnage Left: |
+|
+|
+|
+|
+|
+|
+|
+0 |
+Vessel Cost: |
+2,308,021 C-Bills
+Battle Value: |
+1048 |
+|
+|
+|
+|
+|

@@ -1,0 +1,262 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7214
+WAYBACK CAPTURE: 20071013074409
+FILE: pages/solaris7/s7_design_battlemech_7214.html
+TITLE: Vanaheim VAN-M3FS
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7214
+TUESDAY, SEPTEMBER 26, 2006
+40 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7214]
+|
+Vanaheim VAN-M3FS |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+User J.V. |
+Armory: |
+Vanaheim Industries |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE FEBRUARY 1, 3060 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Vanaheim VAN-M3FS |
+Tech: |
+Inner Sphere / 3060 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+75 tons |
+Chassis: |
+VI Tornado HX75is Endo Steel |
+Power Plant: |
+300 VI Plasmastorm L300is Light Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+VI Monsoon CS75is Standard |
+Armament:
+1 Vanaheim GR200 Gauss Rifle
+3 Vanaheim XTM60 ER Medium Lasers
+1 Vanaheim LM15 LRM 15 w/ Artemis IV
+1 Vanaheim BAP12 Beagle Active Probe
+1 Vanaheim Warband C³ Slave Unit
+Manufacturer:    Vanaheim Industries
+Location:    Terra
+Communications System:    VI Globochat B18
+Targeting & Tracking System: VI Hunter TTS-90
+Overview:
+In 3060, Vanaheim Industries designed a heavy 'mech chassis that would become their flagship 'mech of the 3060 production line. The Vanaheim, named after the company and its CEO, would play the role of a superb medium range fighter with a good reach when needed.
+Four different variants were produced. There was the standard chassis that was just a decent heavy 'mech that wouldn't put a huge dent in one's wallet. The Command features a C3 Master. The Fire Support features heavier long range weaponry. The Jump model features jump jets and an impressive electronics package.
+Capabilities:
+The Vanaheim is a medium range fighter that has a long reach that allows it to close the gap and bring its heavier firepower into the fight. While trying to stay on the affordable side some components couldn't be overlooked to make the construction fit together neatly. The Light engine and Endo steel chassis while consuming extra space allowed the use of heavier weapon systems. The light engine however comes back to bite the designers as the extra space taken means greater chance of being damaged when the armor has been breached.
+The Fire Support model replaces the AC/10 with a gauss rifle and its laser loadout is changed to just 3 ER medium lasers. A Beagle Active Probe and C3 Slave unit was added as well.
+Variants:
+This is the fire support variant of the Vanaheim. There is also the standard, command, and jump capable variants.
+Deployment
+A very diverse deployment record is expected as Vanaheim Industries has very open customer policies and is neutral to all factions.
+Type/Model: |
+Vanaheim VAN-M3FS |
+Mass: |
+75 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+114 pts Endo Steel |
+14 |
+4.00 |
+(Endo Steel Loc: 5 LA, 1 RA, 4 LT, 2 LL, 2 RL)
+Engine: |
+300 Light |
+10 |
+14.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+0 |
+2.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+231 pts Standard |
+0 |
+14.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+23 |
+34 |
+|
+Center Torso (Rear): |
+|
+12 |
+|
+L/R Side Torso: |
+16 |
+24/24 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+12 |
+24/24 |
+|
+L/R Leg: |
+16 |
+32/32 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Gauss Rifle |
+RA |
+1 |
+24 |
+10 |
+18.00 |
+(Ammo Loc: 3 RT)
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 LRM 15 w/ Artemis IV |
+RT |
+5 |
+16 |
+6 |
+10.00 |
+(Ammo Loc: 2 RT)
+2 ER Medium Lasers |
+LT |
+10 |
+|
+2 |
+2.00 |
+1 Beagle Active Probe |
+CT |
+0 |
+|
+2 |
+1.50 |
+1 C³ Slave Unit |
+HD |
+0 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+21 |
+|
+72 |
+75.00 |
+Crits & Tons Left: |
+|
+|
+|
+6 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+13,770,750 C-Bills |
+Battle Value: |
+1,723 (+238 for C³) |
+Cost per BV: |
+7,992.31 |
+Weapon Value: |
+2,477 / 2,367 (Ratio = 1.44 / 1.37) |
+Damage Factors:     |
+SRDmg = 26; MRDmg = 24; LRDmg = 12 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 6/4 |
+|
+Damage PB/M/L: 5/4/3,    Overheat: 0 |
+|
+Class: MH,    Point Value: 17 |
+|
+Specials: c3s, prb |
+Created with HeavyMetal Pro
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+10/12/2006 |
+10/12/2006 |
+I am unsure if this is a fire support 'Mech or a general fighter. I think I would go for the second option.
+This is a rather nice job, superior to the original Vanaheim in firepower and similar in every other aspect. Its main advantage is that it is able to work in team with the Command version.
+Just a question: why does it have a BAP? I would rather use a GECM to keep it shielded from detection.
+Nice job. |
+|

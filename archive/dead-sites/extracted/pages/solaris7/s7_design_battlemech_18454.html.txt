@@ -1,0 +1,620 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18454
+WAYBACK CAPTURE: 20131208075554
+FILE: pages/solaris7/s7_design_battlemech_18454.html
+TITLE: Daikyu DAI-01K
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18454
+SUNDAY, JULY 14, 2013
+155 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18454 ]
+Daikyu DAI-01K
+Level: Custom Level 2 / 3060
+Era [Rules]: Clan Invasion [Advanced Rules]
+Technology: Inner Sphere  Biped
+Tonnage: 70 Tons
+Designer: Sturm-Krahe
+Armory: Sturm's Alternate Universe Project TRO
+Faction Availability
+Daikyu DAI-01K
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3060 |
+Extinct By: |
+Never |
+Chassis: |
+Star Shield Endo-Steel |
+Power Plant: |
+Hermes 350 Fusion XL Engine |
+Cruising Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+Unknown |
+Jump Capacity: |
+0 meters |
+Armor: |
+Starshield A Standard Armor |
+Armament: |
+32.50 tons of pod space. |
+Manufacturer: |
+Luthien Armor Work |
+Primary Factory: |
+Luthien |
+Communications System: |
+Sipher Security Plus |
+Targeting and Tracking System: |
+Matabushi Sentinel |
+Overview
+The Zanbato proved to be extremely popular with Combine pilots due to its extreme level of mobility for its weight, unfortunately however this left the DCMS lacking a true front line combat unit. To remedy this, engineers at Luthien Armor Works proposed a new 70 ton OmniMech in 3059 that would be able to stand up to whatever the Lyran Commonwealth or the Federated Suns could field at the time.
+Capabilities
+The new design designated Daikyu was previously in developement as a standard BattleMech however the need for a new front line OmniMech spurred on a redesign. The new 70 ton design makes use of a light weight frame constructed from an Endo-Steel Composite cutting the overall weight of the structural components in half, and freeing up extra weight for weapons and equipment. At the heart of the Daikyu sits a Hermes 350 rated Extra Light Fusion engine allowing the machine to reach an impressive top speed of almost 86 KPH, while helping free up weight for twelve tons of Starshield A armor while still retaining 32.5 tons of payload capacity. With all of these features, the Daikyu soon became the go-to OmniMech for the Draconis Combine and proved its worth time and again against the armed forces of both the Lyran Commonwealth and Federated Suns.
+Known Variants
+The primary configuration of the Daikyu is geared towards long range combat, however it also aims to reduce limitations at closer ranges by making use of weapons that are still reliable even at near point blank ranges. The primary weapons compliment of the primary configuration is a pair of Class 5 Ultra Autocannons and a single Extended Range PPC giving it formidible punch at range, while four tons of ammunition keep the Ultra Autocannons fed for over six and a half minutes of continous fire at the maximum rate of fire. To attempt to cover the minimum effective range of the Ultra Autocannons a pair of Medium Lasers and single Small Laser were mounted, however these weapons can easily overwhelm the the cooling circuit should they be fired while the main weapons compliment is in use.
+Built for effectiveness in most situations the Alternate A configuration relies heavily on energy based firepower where its paired Extended Range PPCs are capable of dishing out heavy damage at any range, while having a long maximum effective range making it effective in stand-off situations, when the target is sufficiently damaged, the pilot can choose to rush in to make use of the MRM 20 missile system which is slaved to an Apollo FCS giving it improved chances to hit its target while a Medium Pulse Laser and Medium Laser combo provide added damage at extremely close ranges. Unfortunately, while the A configuration has a generous compliment of Double Heat Sinks they can easily be overwhelmed if the pilot is not concious of what weapons he/she deploys.
+Focusing on dishing out as much damage as possible to the target the Alternate B configuration delivers on these concepts with devastating efficiency. Custom tailored for these capabilities the weapons layout is built around a Gauss Rifle which is fed by three tons of ammunition mounted alongside it is a Heavy PPC both of these weapons together can devastate even the heaviest of armor this aspect coupled with an advanced ECM package means that this layout is highly effective when employed as a head hunter for high value targets. To combat targets in the minimum range brackets of the Gauss Rifle and Heavy PPC, this configuration relies on a trio of Medium Lasers giving it sufficient firepower to run off most units that are able to outmanuver the Daikyu and get close enough to negate the primary weapons compliment.
+A major deviation from the first three layouts, the Alternate C configuration is built for close range combat with enhanced mobility making it a deadly adversary in urban environments. The weapon compliment is extremely short range however the mobility added by pod mounted jump jets negates this issue. The weapons layout consists of a pair of highly accurate Large Pulse Lasers coupled with a pair of Medium Pulse Lasers and a Streak SRM 6 pack giving it the ability to exploit damage caused by the main weapon systems.
+Going back to well rounded configurations, the Alternate D configuration focuses on this capability while being mainly effective in mid range combat. A Class 10 Ultra Autocannon forms the centerpiece for the armament on this configuration giving the pilot heavy hitting capability at mid range, while a cluster of laser consisting of a single Large Laser and paired Medium lasers provide an energy based option that can be added to the range bracket and in emergencys protection should the pilot need to fall back after expending their ammunition stores. Lastly this configuration makes use of an LRM 10 rack which is coupled with an advanced fire control system giving it limited long range damage capabilities.
+The finaly of the commonly deployed Daikyu layouts is a dedicated fire support platform that uses the principle of highly accurate long range missile bombardment. Giving this confguration to accurately bombard targets at range is a pair of LRM 15 racks which have been mated to an advanced fire control system, ensuring that the maximum possible number of missiles will hit the target. To combat the configurations vulnerability at close range the pilot has a grouping of short range energy weapons at their disposal consisting of a Large Pulse Laser and a pair of Medium Lasers.
+Technology Base: |
+Inner Sphere |
+70.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+18,313,958 C-Bills |
+BV2: |
+870 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Endo-Steel |
+3.50 |
+Internal Locations: 1 HD, 2 CT, 3 LT, 3 RT, 1 RA, 2 LL, 2 RL |
+Engine: |
+350 |
+XL Fusion Engine |
+15.00 |
+Walking MP: |
+5 |
+Running MP: |
+8 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+10 (20) - Double (10 in engine) |
+0.00 |
+Gyro: |
+Standard |
+4.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: |
+192 points - Standard Armor |
+12.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+22 |
+29 |
+Center Torso (rear): |
+|
+8 |
+R/L Torso: |
+15 |
+24 |
+R/L Torso (rear): |
+|
+6 |
+R/L Arm: |
+11 |
+19 |
+R/L Leg: |
+15 |
+24 |
+Configuration Primary |
+Cost: |
+20,207,865 C-Bills |
+BV2: |
+1,621 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Ultra AC/5 |
+RA |
+1 /shot (2.0 max) |
+5 |
+9.00 |
+Small Laser |
+RA |
+1 |
+1 |
+0.50 |
+Ultra AC/5 |
+LA |
+1 /shot (2.0 max) |
+5 |
+9.00 |
+ER PPC |
+LA |
+15 |
+3 |
+7.00 |
+Medium Laser |
+RT |
+3 |
+1 |
+1.00 |
+Medium Laser |
+LT |
+3 |
+1 |
+1.00 |
+@Ultra AC/5 (40) |
+RA |
+-- |
+2 |
+2.00 |
+@Ultra AC/5 (40) |
+LA |
+-- |
+2 |
+2.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+10 (20) |
+0.00 |
+CASE Locations: 1 LT, 1 RT |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 6 |
+Points: 16 |
+5 |
+3 |
+3 |
+3 |
+0 |
+3 |
+1 |
+Structure: 3 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA |
+Configuration Alternate A |
+Cost: |
+20,502,708 C-Bills |
+BV2: |
+1,737 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Rules Level: Experimental Tech |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+ER PPC |
+RA |
+15 |
+3 |
+7.00 |
+ER PPC |
+LA |
+15 |
+3 |
+7.00 |
+MRM-20 |
+LT |
+6 |
+3 |
+7.00 |
+Apollo FCS |
+LT |
+-- |
+1 |
+1.00 |
+Medium Laser |
+LT |
+3 |
+1 |
+1.00 |
+Medium Pulse Laser |
+LT |
+4 |
+1 |
+2.00 |
+@MRM-20 (24) |
+RT |
+-- |
+2 |
+2.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+15 (30) |
+5.00 |
+Heat Sink Locations: 1 RT, 2 LA, 2 RA |
+CASE Locations: 1 RT |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 6 |
+Points: 17 |
+5 |
+4 |
+4 |
+2 |
+0 |
+3 |
+0 |
+Structure: 3 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA |
+Configuration Alternate B |
+Cost: |
+20,162,708 C-Bills |
+BV2: |
+2,166 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Heavy PPC |
+RA |
+15 |
+4 |
+10.00 |
+Medium Laser |
+RA |
+3 |
+1 |
+1.00 |
+Gauss Rifle |
+LA |
+1 |
+7 |
+15.00 |
+2 Medium Lasers |
+RT |
+6 |
+2 |
+2.00 |
+Guardian ECM Suite |
+LT |
+0 |
+2 |
+1.50 |
+@Gauss Rifle (24) |
+LA |
+-- |
+3 |
+3.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+10 (20) |
+0.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 6 |
+Points: 22 |
+5 |
+4 |
+4 |
+3 |
+0 |
+3 |
+0 |
+Structure: 3 |
+|
+Special Abilities: OMNI, ECM, SRCH, ES, SEAL, SOA |
+Configuration Alternate C |
+Cost: |
+20,651,883 C-Bills |
+BV2: |
+1,655 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Large Pulse Laser |
+RA |
+10 |
+2 |
+7.00 |
+Large Pulse Laser |
+LA |
+10 |
+2 |
+7.00 |
+Guardian ECM Suite |
+RT |
+0 |
+2 |
+1.50 |
+2 Medium Pulse Lasers |
+RT |
+8 |
+2 |
+4.00 |
+Streak SRM-6 |
+LT |
+4 |
+2 |
+4.50 |
+@Streak SRM-6 (15) |
+LT |
+-- |
+1 |
+1.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Heat Sinks: |
+13 (26) |
+3.00 |
+Heat Sink Locations: 2 LA, 1 RA |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 2 LT, 2 RT |
+4.00 |
+CASE Locations: 1 LT |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 6 |
+Points: 17 |
+5/3j |
+5 |
+5 |
+0 |
+0 |
+3 |
+0 |
+Structure: 3 |
+|
+Special Abilities: OMNI, ECM, CASE, SRCH, ES, SEAL, SOA |
+Configuration Alternate D |
+Cost: |
+19,920,458 C-Bills |
+BV2: |
+1,639 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Large Laser |
+RA |
+8 |
+2 |
+5.00 |
+2 Medium Lasers |
+RA |
+6 |
+2 |
+2.00 |
+Ultra AC/10 |
+LA |
+4 /shot (8.0 max) |
+7 |
+13.00 |
+LRM-10 |
+LT |
+4 |
+2 |
+5.00 |
+Artemis IV FCS |
+LT |
+-- |
+1 |
+1.00 |
+@Ultra AC/10 (30) |
+LA |
+-- |
+3 |
+3.00 |
+@LRM-10 (Artemis) (24) |
+LT |
+-- |
+2 |
+2.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+11 (22) |
+1.00 |
+Heat Sink Locations: 1 RT |
+CASE Locations: 1 LT |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 6 |
+Points: 16 |
+5 |
+4 |
+4 |
+3 |
+0 |
+3 |
+1 |
+Structure: 3 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA, IF 1 |
+Configuration Alternate E |
+Cost: |
+20,704,583 C-Bills |
+BV2: |
+1,672 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+LRM-15 |
+RA |
+5 |
+3 |
+7.00 |
+Artemis IV FCS |
+RA |
+-- |
+1 |
+1.00 |
+LRM-15 |
+LA |
+5 |
+3 |
+7.00 |
+Artemis IV FCS |
+LA |
+-- |
+1 |
+1.00 |
+Guardian ECM Suite |
+RT |
+0 |
+2 |
+1.50 |
+Medium Laser |
+RT |
+3 |
+1 |
+1.00 |
+Medium Pulse Laser |
+LT |
+4 |
+1 |
+2.00 |
+Large Pulse Laser |
+LT |
+10 |
+2 |
+7.00 |
+@LRM-15 (Artemis) (16) |
+RA |
+-- |
+2 |
+2.00 |
+@LRM-15 (Artemis) (16) |
+LA |
+-- |
+2 |
+2.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+10 (20) |
+0.00 |
+CASE Locations: 1 LT, 1 RT |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 6 |
+Points: 17 |
+5 |
+3 |
+4 |
+2 |
+0 |
+3 |
+1 |
+Structure: 3 |
+|
+Special Abilities: OMNI, ECM, CASE, SRCH, ES, SEAL, SOA, IF 2 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+7/15/2013
+5   Terrace
+Effective. About time the Dracs had something in the Heavy weight class that's only for them other than the Zanbato.
+7/14/2013
+Sturm-Krahe
+Heres a new Heavy OmniMech for the Draconis Combine for my Alternate Universe. While I was always a fan of my Zanbato design i felt it left the Dracs lacking in actual front line combat as the Zanbato's specialty seems to be more suited to the role of a skirmisher.

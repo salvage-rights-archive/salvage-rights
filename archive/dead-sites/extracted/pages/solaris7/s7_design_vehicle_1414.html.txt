@@ -1,0 +1,194 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=1414
+WAYBACK CAPTURE: 20080531173045
+FILE: pages/solaris7/s7_design_vehicle_1414.html
+TITLE: AMX 30
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1414
+MONDAY, MAY 26, 2008
+UPDATE: 5/27/2008
+37 DOWNLOADS
+AMX 30 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Tracked |
+Tonnage: |
+60 Tons |
+Designer: |
+Tigershark |
+Armory: |
+American Arms Incorparated |
+AMX HMV (Heavy Metal Vee) File |
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+|
+BATTLEROM IMAGE OCTOBER 24, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+Type/Model: |
+AMX-30 |
+Tech: |
+Inner Sphere / 3067 |
+Config: |
+Tracked Vehicle |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+60 tons |
+Power Plant: |
+240 Ford Fusion |
+Cruise Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 105mm AC10*
+1 Imperator Smoothie Light Autocannon/2
+1 Ramsey Machine Gun
+Manufacturer:    American Arms icorperated
+Location:    Terra
+Communications System:    Allet-C308
+Targeting & Tracking System: AL2200
+Overview:
+Another realworld tank
+Type/Model: |
+AMX-30 |
+Mass: |
+60 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+30 pts Standard |
+0 |
+6.00 |
+Engine: |
+240 Fusion |
+0 |
+11.50 |
+Shielding & Trans Equip: |
+|
+0 |
+6.00 |
+Cruise MP: |
+4 |
+|
+|
+Flank MP: |
+6 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Cockpit & Controls: |
+0 |
+3.00 |
+Crew: |
+4 Members |
+0 |
+.00 |
+Turret Equipment: |
+|
+0 |
+2.00 |
+Armor Factor: |
+170 pts Ferro-Fibrous |
+2 |
+9.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+6 |
+51 |
+|
+Left / Right Sides: |
+6 |
+34/34 |
+|
+Rear: |
+6 |
+23 |
+|
+Turret: |
+6 |
+28 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 105mm AC10* |
+Turret |
+0 |
+30 |
+2 |
+13.50 |
+1 Autocannon/2 |
+Turret |
+0 |
+45 |
+2 |
+7.00 |
+1 Machine Gun |
+Turret |
+0 |
+200 |
+2 |
+1.50 |
+TOTALS: |
+|
+0 |
+|
+8 |
+60.00 |
+Items & Tons Left: |
+|
+|
+|
+9 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+2,899,840 C-Bills |
+Battle Value: |
+1,493 |
+Cost per BV: |
+1,942.29 |
+Weapon Value: |
+1,032 / 1,032 (Ratio = .69 / .69) |
+Damage Factors:     |
+SRDmg = 25; MRDmg = 21; LRDmg = 12 |
+BattleForce2: |
+MP: 4T,    Armor/Structure: 0 / 7 |
+|
+Damage PB/M/L: 3/3/3,    Overheat: 0 |
+|
+Class: GH,    Point Value: 15 |
+Created with HeavyMetal Vee
+|
+|
+User Reviews
+5/27/2008
+Prince of Darkness
+Ac/2? Kind of an odd weapon for a long range weapon.
+I know this is a custom, real-world transverse, but I think it would be a better idea (if in a tournament game) to replace the AC/2 for an LRM 10 with at least a ton of ammo.
+Design Updated on 5/27/2008 12:42:58 AM
+|

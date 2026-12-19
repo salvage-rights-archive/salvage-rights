@@ -1,0 +1,212 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9120
+WAYBACK CAPTURE: 20071011033034
+FILE: pages/solaris7/s7_design_battlemech_9120.html
+TITLE: Rainmaker RNM-6K
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9120
+WEDNESDAY, OCTOBER 10, 2007
+UPDATE: 10/10/2007
+18 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9120]
+|
+Rainmaker RNM-6K |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Mixed Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Reaper |
+Armory: |
+Industrial Republic Armory |
+|
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE FEBRUARY 1, 3067 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+5 |
+18.5 |
+Head |
+3 |
+9 |
+Center Torso |
+31 |
+43/14 |
+L/R Torso |
+21 |
+29/13 |
+L/R Arm |
+17 |
+32 |
+L/R Leg |
+21 |
+41 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C Gauss Rifle |
+LA |
+6 |
+12 |
+1 |
+C Gauss Rifle |
+RA |
+6 |
+12 |
+1 |
+Ammo (Gauss Rifle) 8 |
+LT |
+1 |
+1 |
+1 |
+Ammo (Gauss Rifle) 8 |
+RT |
+1 |
+1 |
+1 |
+LRM-15 |
+LT |
+3 |
+7 |
+1 |
+LRM-15 |
+RT |
+3 |
+7 |
+1 |
+Ammo (LRM-15) 8 |
+LT |
+1 |
+1 |
+1 |
+Ammo (LRM-15) 8 |
+RT |
+1 |
+1 |
+1 |
+C ER Medium Laser |
+LT |
+1 |
+1 |
+1 |
+C ER Medium Laser |
+RT |
+1 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Artemis IV FCS |
+LT |
+1 |
+1 |
+1 |
+Artemis IV FCS |
+RT |
+1 |
+1 |
+1 |
+Guardian ECM |
+CT |
+2 |
+1.5 |
+|
+Totals |
+|
+44 |
+48.5 |
+|
+Overview: |
+The RNM-6K Rainmaker had been ordered into production towards the end of the FedCom Civil War by Archon-Princess Katrina Steiner. However, only four units had been delivered to loyalist forces when Victor Steiner-Davion dethrowned her, and placed their siblings, Yvonne Steiner-Davion and Peter Steiner-Davion, on the throwns of the Federated Suns and the Lyran Alliance, respectively. Archon Peter, seeing the capabilities of the design, kept the line going by placing a new order for an additional eight machines. Designed as a command 'Mech, the Rainmaker was assigned to units guarding the border against Clan Jade Falcon. |
+Capabilities: |
+At one hundred tons, the Rainmaker is among the heaviest of all BattleMechs. The use of Endo-Steel in the internal structure lightened and strengthened the frame. The use of standard armor cut down on cost, and the Rainmaker carries eighteen point five tons of it. The original prototype carried two Heavy Gauss, like the Fafnir BattleMech, but the Industrial Republic Armory's design team decided to drop those in favor of two arm-mounted Gauss Rifles built by Clan Wolf and gifted to Katrina Steiner by the Wolf khan, Vlad Ward. It is also armed with an LRM-15 rack in each torso, and one ton of ammunition for each. It also carries one ton of ammunition for each Gauss Rifle, as well a Clan-built ER Medium Laser in the left and right torsos. It mounts CASE in each torso, to protect the LRM ammunition, as well as an Artemis IV FCS for each launcher. It also mounts a Guardian ECM in the center torso. This 'Mech is fast for an Assault-class, well-armored, and well-armed. |
+Configuration / Variants: |
+The RNM-6K is the only variant produced by the IRA, but they are looking at creating a variant for service with the Federated Suns. |
+Battle History: |
+Currently, the Rainmaker is undergoing combat testing with Lyran units stationed along the Jade Falcon border. The Industrial Republic Armory, as of this writing, hasn't received any information regarding their actual combat performance. |
+Deployment: |
+There are currently six Rainmakers in the Lyran Alliance Armed Forces, with another six on the way. The first six are stationed with units along the Jade Falcon border. The other six are also marked for deployment along the Clan border. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+10/10/2007 |
+|
+It is a bit too light (3 tons).
+This really looks like a pre invasion Clan 'Mech: powerful firepower but not enough ammo to use it on the long run.
+I find it strange that the Lyran engineers would design such a thing; after all they have the reputation of being able to understand how Assault designs work.
+You have an explanation for the Clan tech but if I remember well, Vlad Ward dislikes the Inner Sphere and would be really unlikely to give them access to Clan tech. |
+Prince of Darkness |
+0 |
+10/10/2007 |
+|
+Long range power...but within the short range, you'd pritty much be canned meat. And, besides the fact of Clan tech in an Inner sphere design, why not have a standard Clan ECM? Why not just have clan tech, so it isn't a level 3? Why level 3 in the first place? |
+|

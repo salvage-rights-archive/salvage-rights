@@ -1,0 +1,158 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8988
+WAYBACK CAPTURE: 20071014043436
+FILE: pages/solaris7/s7_design_battlemech_8988.html
+TITLE: Blood Asp D
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8988
+WEDNESDAY, SEPTEMBER 19, 2007
+76 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8988]
+|
+Blood Asp D |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Clan Biped |
+Tonnage: |
+90 Tons |
+Designer: |
+StarColonel |
+Armory: |
+StarCorp Advanced Battlemech Division |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Clan Star Adder |
+Clan |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MAY 10, 3060 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: Blood Asp D Variant
+Tech: Clan / 3060
+Config: Biped OmniMech
+Rules: Level 2, Modified design
+Mass: 90 tons
+Chassis: Type MAES-90 Light Endo Steel
+Power Plant: 360 Consolidated XL Fusion
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: 4 Clan Series Type 4 Heavy Standard Jump Jets
+Jump Capacity: 120 meters
+Armor Type: Forging ZZ7 Ceramic Plate Standard
+Armament:
+2 Series 6W ER Large Lasers
+2 Fransican Monks Inc. Heavy Medium Lasers
+4 Kolibri Delta Series Medium Pulse Lasers
+1 Tracker Series ECM Suite
+2 Series 1 ER Micro Lasers
+1 Tracker Series Active Probe
+1 Type XV LRM 15
+Manufacturer: Sheridan LM-TA 8-10
+Location: (Unknown)
+Communications System: Series D8 CC-25X
+Targeting & Tracking System: "Hermes" CT-42 Mk. II
+==Overview:==
+Clan Star Adder scientists based this 'Mech on the Kingfisher. Installing an extralight engine nearly doubled the amount of available pod space, though structural constraints forced them to replace the Kingfisher's ferro-fibrous armor with standard plate. This 'Mech entered service as the Blood Asp, an insult aimed at the Star Adder's longtime rivals, Clan Blood Spirit.
+==Capabilities:==
+Five variants of the Blood Asp have already appeared. The primary configuration mounts a pair of Gauss rifles, a Streak SRM rack and a trio of lasers in each arm.
+The most common variant is an assault design, configured to deliver maximum firepower with the greatest possible accuracy. This configuration is well-suited for any type of terrain. The Beta configuration is outfitted for sustained fire-support missions.
+The C variant relies almost exclusively on ammunition-based weapons, and is therefore best suited for the short and deadly Trials preferred by Clan warriors. The final variant is configured for long-range suppression fire. Its lasers give it excellent defensive capabilities even after its ammunition stores run dry.
+The D Variant Mounts a pair of Extended Range Large Lasers, one in each arm with a pair of Heavy medium laser complementing it.. In its center Torso is mounts a LRM 15 rack, with a ton of ammo in the left and right torso's. included in each torso is a Pair of Kolibri Delta Series Medium Pulse Lasers. Giving the Blood Asp a Active probe, ECM suite and four pod mounted clan series type 4 heavy jump jets rounded out this configuration.
+==Deployment==
+Blood Asps are being assigned to Clan Star Adder's front-line Galaxies. Alpha Galaxy has received the majority of these new 'Mechs, while the two Keshiks, Delta Gamma and Kappa Galaxies have received only a few each.
+--------------------------------------------------------
+Type/Model: Blood Asp D Variant
+Mass: 90 tons
+Equipment: Crits Mass
+Int. Struct.: 138 pts Endo Steel 7 4.50
+(Endo Steel Loc: 1 HD, 2 LA, 2 RA, 1 LT, 1 RT)
+Engine: 360 XL 10 16.50
+Walking MP: 4
+Running MP: 6
+Jumping MP: 4
+Heat Sinks: 22 Double [44] 16 12.00
+(Heat Sink Loc: 2 LA, 2 RA, 1 LT, 1 RT, 1 LL, 1 RL)
+Gyro: 4 4.00
+Cockpit, Life Supt., Sensors: 5 3.00
+Actuators: L: Sh+UA R: Sh+UA 12 .00
+Armor Factor: 256 pts Standard 0 16.00
+Internal Armor
+Structure Value
+Head: 3 9
+Center Torso: 29 40
+Center Torso (Rear): 13
+L/R Side Torso: 19 24/24
+L/R Side Torso (Rear): 11/11
+L/R Arm: 15 28/28
+L/R Leg: 19 34/34
+Weapons and Equipment Loc Heat Ammo Crits Mass
+--------------------------------------------------------
+1 ER Large Laser RA 12 1 4.00
+1 Heavy Medium Laser RA 7 2 1.00
+1 ER Large Laser LA 12 1 4.00
+1 Heavy Medium Laser LA 7 2 1.00
+2 Medium Pulse Lasers RT 8 2 4.00
+1 ECM Suite RT 0 1 1.00
+1 ER Micro Laser RT 1 1 .25
+2 Medium Pulse Lasers LT 8 2 4.00
+1 Active Probe LT 0 1 1.00
+1 ER Micro Laser LT 1 1 .25
+1 LRM 15 CT 5 16 4 5.50
+(Ammo Locations: 1 LT, 1 RT)
+4 Standard Jump Jets: 4 8.00
+(Jump Jet Loc: 2 LT, 2 RT)
+--------------------------------------------------------
+TOTALS: 61 76 90.00
+Crits & Tons Left: 2 .00
+Calculated Factors:
+Total Cost: 30,518,750 C-Bills
+Battle Value: 2,668
+Cost per BV: 11,438.81
+Weapon Value: 4,681 / 4,681 (Ratio = 1.75 / 1.75)
+Damage Factors: SRDmg = 53; MRDmg = 35; LRDmg = 13
+BattleForce2: MP: 4J, Armor/Structure: 6/5
+Damage PB/M/L: 7/6/2, Overheat: 3
+Class: MA; Point Value: 27
+Specials: omni, ecm, prb
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+StarColonel |
+0 |
+10/4/2007 |
+|
+Why thank you i have thought about what you guy's have said, but in the combat trials this design did well, so i will keep this design, and it there is ever a need for a change, its Omni so i guess i will just make it work.
+|
+Ice Hellion |
+0 |
+9/25/2007 |
+|
+Interesting approach (but Cowboy is right about the D configuration).
+I agree with the point made on the Active Probe and the ER Micro Lasers. I would exchange them for an Artemis IV and a Micro Pulse Laser (as a last resort defence).
+Nice job. |
+Cowboy |
+4 |
+9/24/2007 |
+|
+There's already a D config of the Blood-asp. It carries a load out very close to this one, but without the micros and the lrm 15 and has no jump jets, but does carry Gauss Rifles.
+I think maybe this should be renamed to E or some such.. Other than that.. Solid design. I like it. |
+Prince of Darkness |
+0 |
+9/19/2007 |
+|
+For it's role, it is not very powerful. I'd remove the Active Probe, (maybe) the LRM and probably the micro lasers for a TC and a few ER Med. lasers. |
+Cypher Himura |
+0 |
+9/19/2007 |
+|
+Interesting config, although i'm not very sure about the ER Micros. The jumpjets are a surprise and should make things rather interesting. |
+|

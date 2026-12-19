@@ -1,0 +1,186 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=1551
+WAYBACK CAPTURE: 20150102224845
+FILE: pages/solaris7/s7_design_vehicle_1551.html
+TITLE: Mechanized Infantry Combat Vehicle - Marder
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1551
+FRIDAY, DECEMBER 26, 2008
+1736 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1551 ]
+Mechanized Infantry Combat Vehicle - Marder
+Level: Custom Level 2 / 3067
+Technology: Inner Sphere  Tracked
+Tonnage: 25 Tons
+Designer: RCHI
+Armory: Rim Collection Heavy Industries
+VEHICLE CONSTRUCTION REPORT
+Vehicle: |
+Mechanized Infantry Combat Vehicle - Marder |
+Tech Base: |
+Inner Sphere - Level 2 |
+Chassis Design: |
+Tracked |
+Vehicle Mass: |
+25 tons |
+|
+Engine: |
+125 Vlar Fusion |
+Vehicle Movement: |
+Cruise Speed: |
+54 km/h |
+Flank Speed: |
+86.4 km/h |
+Armour Type: |
+Durallex Standard w/CASE |
+Armament:
+1x RAMTech 1500Z ER Medium Laser
+1x RCHI "Iklaw" Multi-role Missile Launcher
+1x Maxell Small Pulse Laser
+1x ArmourGuard Infantry Bay
+Manufacturer:    Rim Collection Heavy Industries
+Location:    All Dawn, RC
+Communications System:    SINGARS VRC-7700
+Targeting & Tracking System: Cyclops 9
+OVERVIEW:
+RCHI designers took a long look at the offerings for track-based Infantry Carriers and found that on one end of the spectrum, APCs were fast, cheap, underarmored, underarmed and unable to support their passangers, while at the other end, slow, heavy and expensive. With the Marder, RCHI hopes to address these shortcomings and excesses by offering an Infantry Fighting Vehicle with good mobility, adequate firepower, protection, passenger support and carrying ability at a modest price.
+CAPABILITIES:
+RCHI began by basing the Marder on a tracked, twenty-five ton chassis with a well sloped body which provides additional passive protection against kinetic projectiles via deflection in conjunction with six and one-half tons of Durallex standard armor. A Vlar 125 rated fusion engine provides the Marder with more than adequate mobility as well as allowing the mounting of energy based weapons in the form of a turret mounted Lyran Alliance RAMTech 1500Z medium grade extended range laser. To cover the rear flank and support exiting troops, a Maxell light pulse laser was added. Also mounted to the turret is a versatile, newly manufactured Rim Collection "Iklaw" Multi-role Missile Launcher, providing the Marder and its passengers with the versatility of long and short range firepower in one weapon.
+DEPLOYMENT:
+A production run of 12 Marders is nearing completion.
+VARIANTS:
+The "Steel Horse" variant of the Marder exchanges the RAMTech 1500Z Extended Range medium grade laser for a Clan Extended Range medium grade laser
+Type/Model: |
+Mechanized Infantry Combat Vehicle - Marder |
+Mass: |
+25 tons |
+Vehicle Details: |
+|
+Crits |
+Mass |
+Internal Structure: |
+15 |
+0 |
+2.5 |
+Engine: |
+125 Fusion |
+0 |
+6 |
+Engine Shielding: |
+|
+0 |
+2 |
+Cruise: |
+5 MP |
+|
+|
+Flank: |
+8 MP |
+|
+|
+Heat Sinks: |
+10 |
+0 |
+0 |
+Cockpit and Controls: |
+|
+0 |
+1.5 |
+Vehicle Crew: |
+2 |
+0 |
+0 |
+Turret Equipment: |
+|
+0 |
+0.5 |
+|
+|
+|
+|
+Armor: |
+104 points Standard |
+0 |
+6.5 |
+|
+|
+I.S |
+Armor |
+|
+Front: |
+3 |
+22 |
+|
+Left / Right: |
+3 / 3 |
+20 / 20 |
+|
+Rear: |
+3 |
+22 |
+|
+Turret |
+3 |
+20 |
+Weapons and Equipment: |
+Loc |
+Heat |
+Shots |
+Slots |
+Mass |
+1 ER Medium Laser |
+Turret |
+5 |
+N/A |
+1 |
+1 |
+1 MML-3 |
+Turret |
+0 |
+LRM(40)/SRM(33) |
+2 |
+3.5 |
+1 Small Pulse Laser |
+Rear |
+2 |
+N/A |
+1 |
+1 |
+1 Infantry Bay |
+Body |
+0 |
+N/A |
+1 |
+2 |
+C.A.S.E |
+Body |
+0 |
+N/A |
+1 |
+0.5 |
+|
+|
+|
+|
+|
+|
+Crits and Tons Left: |
+|
+|
+|
+5 |
+0 |
+Vehicle Cost: |
+731,042 C-Bills |
+Battle Value: |
+269 |
+User Reviews
+Design Updated on 9/11/2009 5:01:15 PM
+9/14/2009
+5   Magermh
+A nice APC and i second Einherjar. I am still working of a APC consept that is not a light target too. Something better then my Berretta APC. I like the weapons and the armor. Good job.
+Design Updated on 1/2/2009 12:42:10 PM
+Design Updated on 12/31/2008 11:06:14 PM
+Design Updated on 12/30/2008 10:25:29 AM
+12/26/2008
+4   Einherjar
+huh...nice concept! APC that's NOT a roving bulls-eye!

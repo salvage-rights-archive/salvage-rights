@@ -1,0 +1,122 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9877
+WAYBACK CAPTURE: 20080421064912
+FILE: pages/solaris7/s7_design_battlemech_9877.html
+TITLE: Haste HAS-TE
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9877
+THURSDAY, APRIL 03, 2008
+49 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9877]
+Haste HAS-TE |
+Level: |
+Custom
+Level 2
+/ 3067 |
+Technology: |
+Clan
+Biped |
+Tonnage: |
+30
+Tons |
+Designer: |
+mik
+|
+Armory: |
+Macree Macross Markk Inc.
+|
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+All Clan Factions |
+Clan |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE AUGUST
+18, 3069 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+HAS-TE Haste
+Chassis: Unknown
+Power Plant: XL 300 XL
+Cruising Speed: 107.5
+Maximum Speed: 161.25
+Jump Jets: Unknown
+Jump Capacity: 300 meters
+Armor: Unknown
+Armament:
+1 ER Medium Laser
+2 ER Small Lasers
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown with Beagle Active Probe
+Overview:
+One night, while our guards were sleeping, a new 'Mech dashed in,
+firing it's jump jets after seeng us. Our defense force woke up
+within the blare of the siren. All our men dashed in their proper
+'Mechs, and started patrolling. Their strong weapons, however cannot
+have a chance to hit the 'Mech as it dashed away. Luckily, we had a
+lance of Crabs that are active, and they took down the 'Mech. As they
+scrapped it, they discovered that it was part of a recon lance for
+the Clans. Their objective is to scout the Inner Sphere, and giving
+the Clans as much information as they
+can.
+--------------------------------------------------From a Wolf's
+Dragoon warrior's
+diary--------------------------------------------------------------------------
+The Haste BattleMech is the fastest and most manuverable 'Mech,
+or as it wants to believe. Although there are 'Mechs that can outrun
+it or outjump it, it does so to mount a formidable array of weapons.
+The Clans have spared no expense as it carries an XL Engine, five
+tons of Ferro Fibrous armor, and an Endo Steel internal structure.
+The standard ten double heat sinks can keep it cool.
+Capabilities:
+The Haste's weapons are not as advanced as it's components,
+however. The Haste's primary weapon is an ER Medium Laser that can
+stop any Light 'Mech from pursuing the Haste. To support the primary
+weapon, a pair of arm mounted ER Small Lasers are installed.
+Deployment:
+Currently there is only one Haste, the salvaged one.
+Battle History:
+See Overview.
+Known Variants:
+None.
+HAS-TE Haste
+Technology Base: - Clan - Level 2
+Equipment Mass
+Internal Structure: - EndoSteel 1.5
+Engine: 300 XL 9.5
+Walking MP: 10
+Running MP: 15
+Jumping MP: 10
+Heat Sinks: 10(20) - Double 0
+Gyro: 3
+Cockpit: 3
+Armor Factor: 96 - Ferro-Fibrous 5
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 10 15
+Center Torso(rear) 4
+R/L Torso 7 9
+R/L Torso(rear) 2
+R/L Arm 5 10
+R/L Leg 7 13
+Weapons and Ammo Location Critical Tonnage
+ER Small Laser LA 1 0.5
+Jump Jet LT 5 0.5
+Jump Jet RT 5 0.5
+ER Small Laser RA 1 0.5
+Active Probe CT 1 1
+ER Medium Laser CT 1 1
+|
+User Reviews
+4/9/2008
+Ice Hellion
+I do not see the Clans designing such a 'Mech: it is too specialised and not combat ready enough.
+For the Inner Sphere, it would work (although it should also use an ECM suite).
+4/4/2008
+3   Vidar
+Understanding were your are coming from, but I still don't like it.

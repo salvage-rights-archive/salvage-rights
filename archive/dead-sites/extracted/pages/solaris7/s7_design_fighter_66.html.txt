@@ -1,0 +1,101 @@
+SOURCE: http://www.solaris7.com:80/TRO/Aerospace/FighterInfo.asp?ID=66
+WAYBACK CAPTURE: 20050915143042
+FILE: pages/solaris7/s7_design_fighter_66.html
+TITLE: Super Hornet II F/A-18TAR 1
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #66
+SUNDAY, APRIL 25, 2004
+140 DOWNLOADS
+Super Hornet II F/A-18TAR 1 |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Aerospace |
+Tonnage: |
+50 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Super Hornet II F/A-18TAR HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE SEPTEMBER 20, 3060 |
+** FOR ISF USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Super Hornet II F/A-18TAR
+Tech: Inner Sphere / 3067
+Vessel Type: Aerospace Fighter
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 50 tons
+Power Plant: 200 Light Fusion
+Safe Thrust: 6
+Maximum Thrust: 9
+Armor Type: Ferro-aluminum
+Armament:
+1 PPC
+1 Medium Pulse Laser
+2 Streak SRM 6
+1 ER Small Laser
+------------------------------------------------------------------------------
+==Overview:==
+The super hornet II is a medium fighter.
+==Capabilities:==
+She is an attack fighter with secondary dogfightnig modes. She carries heavy
+firepower cordinated via a targeting computer giving her accuracy unparalled
+to most fighters.
+==Battle History:==
+During operations against the rebels Super hornet II's were used to destroy
+rebel supply convoys on the planet surface.
+==Deployment==
+over 500 are in use.
+------------------------------------------------------------------------------
+Class/Model/Name: Super Hornet II F/A-18TAR
+Mass: 50 tons
+Equipment: Mass
+Power Plant: 200 Light Fusion 6.50
+Thrust: Safe Thrust: 6
+Maximum Thrust: 9
+Structural Integrity: 6 .00
+Total Heat Sinks: 14 Double 4.00
+Fuel: 4.00
+Cockpit & Attitude Thrusters: 3.00
+Armor Type: Ferro-aluminum (161 total armor pts) 9.00
+Standard Scale Armor Pts
+Location: L / R
+Nose: 54
+Left/Right Wings: 40/40
+Aft: 27
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+1 PPC Nose 10 10 -- -- 10 7.00
+1 Medium Pulse Laser Nose 6 -- -- -- 4 2.00
+1 Streak SRM 6 RW 12 -- -- -- 4 4.50
+1 Streak SRM 6 LW 12 -- -- -- 4 4.50
+Ammo (Streak 6) 30 --- 2.00
+1 ER Small Laser Aft 3 -- -- -- 2 .50
+1 Targeting Computer 3.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 24 50.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 4,621,938 C-Bills
+Battle Value: 1,163
+Cost per BV: 3,974.15
+Weapon Value: 1,716 (Ratio = 1.48)
+Damage Factors: SRV = 41; MRV = 8; LRV = 0; ERV = 0
+BattleForce2: MP: 6, Armor/Structure: 4 / 0
+Damage PB/M/L: 4/1/-, Overheat: 0
+Class: FM; Point Value: 12
+|
+|
+|
+|
+|

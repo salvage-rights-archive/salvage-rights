@@ -1,0 +1,255 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7212
+WAYBACK CAPTURE: 20071013074540
+FILE: pages/solaris7/s7_design_battlemech_7212.html
+TITLE: Vanaheim VAN-M1S
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7212
+TUESDAY, SEPTEMBER 26, 2006
+54 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7212]
+|
+Vanaheim VAN-M1S |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+User J.V. |
+Armory: |
+Vanaheim Industries |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE SEPTEMBER 20, 3060 |
+** FOR ISF USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Vanaheim VAN-M1S |
+Tech: |
+Inner Sphere / 3060 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+75 tons |
+Chassis: |
+VI Tornado HX75is Endo Steel |
+Power Plant: |
+300 VI Plasmastorm L300is Light Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+VI Monsoon CS75is Standard |
+Armament:
+1 Vanaheim RC100 Autocannon/10
+1 Vanaheim XTL90 ER Large Laser
+1 Vanaheim LM15 LRM 15 w/ Artemis IV
+1 Vanaheim XTM60 ER Medium Laser
+1 Vanaheim XTS30 ER Small Laser
+Manufacturer:    Vanaheim Industries
+Location:    Terra
+Communications System:    VI Globochat B18
+Targeting & Tracking System: VI Hunter TTS-90
+Overview:
+In 3060, Vanaheim Industries designed a heavy 'mech chassis that would become their flagship 'mech of the 3060 production line. The Vanaheim, named after the company and its CEO, would play the role of a superb medium range fighter with a good reach when needed.
+Four different variants were produced. There was the standard chassis that was just a decent heavy 'mech that wouldn't put a huge dent in one's wallet. The Command features a C3 Master. The Fire Support features heavier long range weaponry. The Jump model features jump jets and an impressive electronics package.
+Capabilities:
+The Vanaheim is a medium range fighter that has a long reach that allows it to close the gap and bring its heavier firepower into the fight. While trying to stay on the affordable side some components couldn't be overlooked to make the construction fit together neatly. The Light engine and Endo steel chassis while consuming extra space allowed the use of heavier weapon systems. The light engine however comes back to bite the designers as the extra space taken means greater chance of being damaged when the armor has been breached.
+Variants:
+This is the standard variant of the Vanaheim. There is also the command, fire support, and jump capable variants.
+Deployment
+A very diverse deployment record is expected as Vanaheim Industries has very open customer policies and is neutral to all factions.
+Type/Model: |
+Vanaheim VAN-M1S |
+Mass: |
+75 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+114 pts Endo Steel |
+14 |
+4.00 |
+(Endo Steel Loc: 1 HD, 3 LA, 1 RA, 2 LT, 1 RT, 2 CT, 2 LL, 2 RL)
+Engine: |
+300 Light |
+10 |
+14.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+15 Double [30] |
+9 |
+5.00 |
+(Heat Sink Loc: 1 LA, 2 LT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+231 pts Standard |
+0 |
+14.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+23 |
+34 |
+|
+Center Torso (Rear): |
+|
+12 |
+|
+L/R Side Torso: |
+16 |
+24/24 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+12 |
+24/24 |
+|
+L/R Leg: |
+16 |
+32/32 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Autocannon/10 |
+RA |
+3 |
+20 |
+9 |
+14.00 |
+(Ammo Loc: 2 RT)
+1 ER Large Laser |
+LA |
+12 |
+|
+2 |
+5.00 |
+1 LRM 15 w/ Artemis IV |
+RT |
+5 |
+16 |
+6 |
+10.00 |
+(Ammo Loc: 2 RT)
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+1 ER Small Laser |
+LT |
+2 |
+|
+1 |
+.50 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+27 |
+|
+78 |
+75.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+12,845,438 C-Bills |
+Battle Value: |
+1,463 |
+Cost per BV: |
+8,780.2 |
+Weapon Value: |
+2,304 / 2,195 (Ratio = 1.57 / 1.50) |
+Damage Factors:     |
+SRDmg = 24; MRDmg = 21; LRDmg = 8 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 6/4 |
+|
+Damage PB/M/L: 5/4/2,    Overheat: 0 |
+|
+Class: MH,    Point Value: 15 |
+|
+Specials: if |
+Created with HeavyMetal Pro
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+10/12/2006 |
+|
+A nice 'Mech with decent firepower at all ranges, the capacity to use it, good protection and a rather low price.
+The only problem I can see (but I had to find something) is that Light Engines were not available in 3060 but only from 3066-3067 on.
+Nice job. |
+|

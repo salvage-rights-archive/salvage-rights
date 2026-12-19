@@ -1,0 +1,136 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2013
+WAYBACK CAPTURE: 20080421064524
+FILE: pages/solaris7/s7_design_battlemech_2013.html
+TITLE: Cicada CDA-2F
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2013
+TUESDAY, NOVEMBER 11, 2003
+UPDATE: 12/21/2004
+189 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2013]
+Cicada CDA-2F |
+Level: |
+Custom
+Level 2
+/ 3050 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+40
+Tons |
+Designer: |
+Darkone2
+|
+Armory: |
+Coventry LAAF Depot
+|
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Steiner-Davion |
+Inner Sphere |
+Tags |
+Clan War |
+Refits |
+|
+BATTLEROM IMAGE OCTOBER
+22, 3051 |
+** FOR ISF USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 320 |
+22.5T |
+Gyro: |
+Standard |
+4T |
+Walk: |
+8 MP |
+Run: |
+12 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+10  |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Ferro-Fibrous |
+Tons |
+4 |
+4 |
+Head |
+3 |
+9 |
+Center Torso |
+12 |
+12/7 |
+L/R Torso |
+10 |
+8/3 |
+L/R Arm |
+6 |
+4 |
+L/R Leg |
+10 |
+7 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+3,761,216 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Small Laser |
+CT |
+1 |
+0.5 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+|
+Totals |
+|
+18 |
+2.5 |
+|
+Overview: |
+With the coming of the Clan Invation it caught most militaries in the inner sphere off guard. As the Waves of the Clan Invation wore on more and more the old mechs proved obsolete. So the AFFC in order to keep more units at the front instructed their Depots to repair and retrofit as much new tech into existing battlemechs as soon as possible. Coventry which was being used as a rallying point against the Jade Falcon Clan and was thought to be the a target started to refit what ever mechs were on planet. The AFFC Depot on planet kept it quick and simple limiting the refits to basic electriconics, heat sinks, some weapons, and upgrading the armor to ferro-fiberous.
+|
+Capabilities: |
+The Cicada CDA-2F (F for Field Refit) is the refit package for the standard Cicada CDA-2A Medium Battlemech. The only change need to be done to this mech was the addition of Feero-Fiberous Armor which increased its protection levels. |
+Configuration / Variants: |
+The Cicada CDA-2BF is the refit for the Cicada CDA-2BF.
+The Cicada CDA-3F is the refit for the Cicada CDA-3C. |
+Battle History: |
+Fought in the 3052 Clan Fighting and were then retired to Militia and Reserve Units. |
+Deployment: |
+Accurate Numbers are hard to come by as most are carried on the books as Cicada CDA-2A. |
+|

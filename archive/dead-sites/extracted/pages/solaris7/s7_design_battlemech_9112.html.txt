@@ -1,0 +1,246 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9112
+WAYBACK CAPTURE: 20071011033230
+FILE: pages/solaris7/s7_design_battlemech_9112.html
+TITLE: Fubuki FBK-2
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9112
+SUNDAY, OCTOBER 07, 2007
+UPDATE: 10/7/2007
+43 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9112]
+|
+Fubuki FBK-2 |
+Level: |
+Custom Level 2 / 3055 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Gunblade |
+Armory: |
+Cosby Battlemech Research Firm |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JANUARY 29, 3054 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+FBK-2 Fubuki
+Mass: 35 tons
+Chassis: Foundation CMRFa7 Endo Steel
+Power Plant: Magna 175
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: Pitban 9000
+Jump Capacity: 150 meters
+Armor: Starshield A
+Armament:
+4 Victory Heartbeat Medium Pulse Lasers
+Manufacturer(s):
+Cosby Battlemech Research Firm
+Communications System: Garret T11-A
+Targeting & Tracking System: Garret D5j
+Overview:
+The FBK-2 Fubuki, manufactured by the Cosby
+Battlemech Research Firm with the input of the 17th
+Legion of Vega, is intended to operate for long periods of
+time behind enemy lines, ambushing enemy 'mechs in
+transit and raiding the rear of enemy battle formations. Its
+impressive armament of 4 Victory Heartbeat Medium Pulse
+Lasers and jump range of 150 meters has led to the
+popular tactic of jumping behind an enemy 'mech and
+striking its weaker rear armor. The Fubuki's 7.5 tons of
+Starshield A armor and ability to maneuver through rough
+terrain with jump jets grants it the superior survivability
+required to operate in hostile territory. It also boasts a
+MASC system, which allows it to dash between cover in
+open areas, though at the risk of crippling the 'mech. As
+such, Fubuki pilots prefer to jump while hugging cover
+when approaching enemy 'mechs. Constantly doing so
+has no heat repercussions for the 'mech, further
+supporting this tactic.
+Type: FBK-2 Fubuki
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 35
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+Mass |
+Internal Structure: |
+ES |
+|
+|
+2.0 |
+Engine: |
+175 |
+|
+|
+7.0 |
+|
+Walking MP: |
+5 |
+|
+Running MP: |
+8 [10] |
+|
+Jumping MP: |
+5 |
+Heat Sinks: |
+11 [22] |
+|
+|
+1.0 |
+Gyro: |
+|
+|
+|
+2.0 |
+Cockpit: |
+|
+|
+|
+3.0 |
+Armor Factor: |
+120 |
+|
+|
+7.5 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+11 |
+17 |
+|
+Center Torso (Rear): |
+|
+5 |
+|
+R/L Torso: |
+8 |
+12 |
+|
+R/L Torso (Rear): |
+|
+4 |
+|
+R/L Arm: |
+6 |
+12 |
+|
+R/L Leg: |
+8 |
+16 |
+BV : 919 Cost : 3241261
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+Medium Pulse Laser |
+|
+RA |
+1 |
+4 |
+2.0 |
+Medium Pulse Laser |
+|
+LA |
+1 |
+4 |
+2.0 |
+Medium Pulse Laser |
+|
+CT |
+1 |
+4 |
+2.0 |
+Medium Pulse Laser |
+|
+H |
+1 |
+4 |
+2.0 |
+2 MASC |
+|
+RT |
+2 |
+0 |
+2.0 |
+Jump Jet(s) |
+|
+CT |
+1 |
+0 |
+0.5 |
+2 Jump Jet(s) |
+|
+RL |
+2 |
+0 |
+1.0 |
+2 Jump Jet(s) |
+|
+LL |
+2 |
+0 |
+1.0 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ironraven |
+0 |
+10/9/2007 |
+|
+Nasty flanker and great for COIN operations. And I'm sure Elementals don't like it one bit. It just feels Drac- I see it working with Komodos very nicely. |
+Queek One-Eye |
+0 |
+10/9/2007 |
+|
+Evil little mech that doesn't die when it should...I approve, just so long as the thing stays out side of 9 hexes. |
+Prince of Darkness |
+0 |
+10/9/2007 |
+|
+I'm with IH on this design, and it's likeability. I, personally, would have replaced the Medium Pulse Lasers with ER Medium's and a Targeting Computer (More range) and GECM- that way it could fulfill it's role more effectively as a "mugger" battlemech. Probably could even spare a half-ton of armor for more heat sinks with that idea... |
+Cowboy |
+3 |
+10/8/2007 |
+|
+Good job! |
+Ice Hellion |
+0 |
+10/8/2007 |
+|
+A nice light 'Mech that could be the bane of infantry units and of damaged 'Mechs (thanks to its precise firepower).
+The fluff explains what this 'Mech is supposed to do.
+Nice job. |
+|

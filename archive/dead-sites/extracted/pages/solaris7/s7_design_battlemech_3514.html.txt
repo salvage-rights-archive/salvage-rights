@@ -1,0 +1,141 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3514
+WAYBACK CAPTURE: 20050824105955
+FILE: pages/solaris7/s7_design_battlemech_3514.html
+TITLE: Swashbuckler  WTC-4P
+
+Swashbuckler - WTC-4P : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3514
+THURSDAY, APRIL 21, 2005
+UPDATE: 5/6/2005
+73 DOWNLOADS
+Swashbuckler  WTC-4P |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+40 Tons |
+Designer: |
+snow raven bob |
+Armory: |
+RavenWorks |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE JUNE 12, 3062 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+|
+|
+BattleMech Technical Readout
+Type/Model: Swashbuckler SWS-101
+Tech: Inner Sphere / 3062
+Config: Biped BattleMech
+Rules: Level 2, Custom design
+Mass: 40 tons
+Chassis: Standard Standard
+Power Plant: 200 Nissan Fusion
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: 5 Standard Jump Jets
+Jump Capacity: 150 meters
+Armor Type: Ferro-Fibrous
+Armament:
+1 Large Laser
+1 Flamer
+1 SRM 2
+Manufacturer: (Unknown)
+Location: (Unknown)
+Communications System: (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+In the mid 3050's at Duke Sandoval's behest, a battlemech was designed due to the shortfall of mainline units which left to fight the Clans. The new 'Mech, based on the Federated Commonwealth mainstay, the Enforcer, was christened the Watchman, and excelled at the task it was designed to do: defense of backwater worlds. Fate was not kind to the Watchman, however, and the advancement of technology soon made it less than a match for other 'Mechs its own size even by the end of the decade. Thus, its sister 'Mech was designed, the Sentry, which eventually replaced the Watchman, causing it to gradually fade into obscurity. Incidentally, the Watchman, which was largely a design native to the Draconis March, ended up on Davion backwater worlds such Broken Wheel and Filtvet, either in militia units or in stockpiles within only a few years after the Sentry's inception.
+It was there, surprisingly, where the Watchman gained a new lease on life, but not in a way that could have been foreseen. With the onset of tensions in the Federated Suns reaching a boiling point, many units protecting the Outback worlds began to be bogged down in internal matters, and created a potential for pirates to maraud the March almost unmolested. On the eve of the Federated Commonwealth Civil War, the pirate band, Tortuga Fusiliers, was able to purloin almost an entire
+company of Watchmen and two lances through extortion and bribery.
+The Watchman, designed to be exceedingly easy to repair, also proved to be just as easy to modify. Although several different modifications were made on the Watchman chassis, one became more predominant than the others, and in accordance to its pirate visage, it was dubbed the
+'Swashbuckler.'
+Capabilities:
+With the exceptions of offensive weapons, the combat capabilities of the Swashbuckler is identical to the Watchman, in much the same way as the Charger and Hatamoto-Chi or Crockett and Katana are similar. The Swashbuckler maintains the same com system, the Achernar Electronics
+HICS-11, allowing even poorly trained pirates to pilot it with ease. It also utilizes the same number of double heat sinks, and shares its parent's mediocre heat curve. The Swashbuckler can fire its large laser, short range missile pack and run at full speed with no discernible change in heat, however if it were it jump full distance and fire all of its weapons, the Swashbuckler would be in serious trouble. The Swashbuckler has the same movement curve with a walking speed of 56 kph and a maximum running speed of 86kph, with a jump capacity of 150 meters. This profile allows the Swashbuckler to carry considerable weaponry yet still be able to run if it meets significant
+opposition.
+Because the Swashbuckler's purpose, raiding, is entirely different from the Watchmam's, its offensive weapons are correspondingly different. The Sperry-Browning machine guns were removed in favor a Zippo Flamer in the left arm, trading decreasing effectiveness against unarmored troops but gaining the ability to start fires. Ironically, the Zippo Flamer is also used in the Sentry. Tortuga techs, however decided to retain the ChisComp 43 Special Large Laser, although it is the only weapon remaining from the former design. The CASE was removed from the left torso, and a short range missile pack was added in its place, although the Swashbuckler now lacks protection against ammunition explosions. Pilots of the Swashbuckler frequently load these ammunition bins with inferno or fragmentation rounds.
+As the protection of the Watchman was deemed adequate, techs nevertheless opted for replacement of the original standard composite for ferro fibrous armor. Although the overall protection is slightly lower, it allowed for extra tons to be devoted to weaponry. This armor
+is said to be stolen from the Taurians, although another rumor claims the armor came from an organization pulling Lady Death's strings.
+The lack of medium lasers in the right arm are another departure from the original design. When they were first removed, it was unclear what would be put in their stead. Suggestions were put up for a battery of quad small lasers or advanced extended range lasers from the Federated Suns. Finally, after much consideration, an idea was put forth to utilize depleted uranium from spent autocannnon shells into the production of a battlemech-class sword. Such weapons had been recently
+employed on the Kuritan 'Mech, the No-Dachi, and although never having seen such a mech, a sword was a piece of tech simple enough for even a bandit kingdom to reverse engineer. And, although the pirate blade was little more than a knockoff, more designed to inspire fear in one's enemies than true effectiveness, it is a weapon worthy of respect, nonetheless.
+In an engagement on an unihabited world near Great Gorge, a lance of Swashbucklers faired well against an equal number of 'Mechs from the Brotherhood of Randis. Although one Swashbuckler was heavily damaged, the Tortugan mechs were able to dispatch the lighter Randis 'Mechs, two Stingers, a Wasps and a Clint with ease when they came within melee distance. However, a skirmish on the Outback world of New Delos, initially going well, turned into a disaster when the a lance of FedSuns militia mechs led by a Nightstar ambushed the pirate unit. Apparently, the AFFC had been fieldtesting the ancient Star League design on their periphery border worlds, and unfortunately led to the distruction of a pair of Swashbucklers, and highlighting the design's weakness against larger foes. Despite this, the Swashbuckler should remain a popular design due to the fact that if they can help it, successful pirates rarely engage head-on with units larger than themselves anyway.
+Variants: Although numerous variants to the Swashbuckler, the most popular one, the 4P, prevailed, and as of 3062, all Swashbucklers converted thus. However, when Rocket Launcher technology filtered through the Periphery in 3064, a new variant emerged, which now competes with the 4P for the most common design, the 5P. This variant removes the SRM2 in the left torso for twin Rocket Launcher 10-packs, one in each torso, with an additional Zippo Flamer in the left arm. The
+5P lacks the lethality of launching inferno rounds, however it negates the danger of an ammunition explosion and offers the chance of delivering a devastating, decisive blow to the enemy.
+Deployment
+So far, only 21 Watchmen being converted into Swashbucklers, and it remains to be seen if the bandits will pilfer any more. Whether or not the Swashbuckler proves itself in combat is a side issue; the Tortuga Fusiliers, formerly the Fuchida's Fusiliers, although only been in the Dominions for little more than a decade, have a large cache of spare parts for the design. Tortugan brigands have marauded the Federated Suns for centuries, as such, there are considerable deposits salvage accumulated by the erstwhile bandits, and one of the most common designs among these caches is the Enforcer, the antecedent of the Watchman and, by extension, the Swashbuckler. As such, although replacements for the Hildco jumpjets on the Swashbuckler and Watchman can only be procured from the Capellan Confederation or in parts depots in the Federated Suns (which by now is savvy to the Tortugan's larceny), the Tortugans have quite a number of old McCloud Special
+jumpjets from the Enforcer and have no trouble replacing them. As most other parts such as the ChisComp 43 Special Large Laser on the Swashbuckler are off the shelf and easy to procure, even for pirates, our Order has determined that this design will faithfully serve the Tortugan bandits--- and a bane for the Federated Suns for generations to come.
+Rumor also has it that a number of these 'Mechs have worked their way into the Pirate's Cluster and fallen into the hands of Lady Death Trevelane.
+--------------------------------------------------------------------------------
+Type/Model: Swashbuckler SWS-101
+Mass: 40 tons
+Equipment: Crits Mass
+Internal Structure: 67 pts Standard 0 4.00
+Engine: 200 6 8.50
+Walking MP: 5
+Running MP: 8
+Jumping MP: 5
+Heat Sinks: 12 Single 4 2.00
+(Heat Sink Loc: 1 LT, 1 RT, 1 LL, 1 RL)
+Gyro: 4 2.00
+Cockpit, Life Support, Sensors: 5 3.00
+Actuators: L: Sh+UA+LA+H, R: Sh+UA+LA+H 16 .00
+Armor Factor: 134 pts Ferro-Fibrous 14 7.50
+(Armor Crit Loc: 1 HD, 3 LA, 3 RA, 3 LT, 3 RT, 1 CT)
+--------------------------------------------------------------------------------
+Internal Armor
+Structure Value
+Head: 3 9
+Center Torso: 12 18
+Center Torso (Rear): 5
+L/R Side Torso: 10 16/16
+L/R Side Torso (Rear): 4/4
+L/R Arm: 6 12/12
+L/R Leg: 10 19/19
+--------------------------------------------------------------------------------
+Weapons & Equipment: Loc Heat Ammo Crits Mass
+1 Large Laser LA 8 2 5.00
+1 Flamer LA 3 1 1.00
+1 SRM 2 LT 2 50 2 2.00
+(Ammo Loc: 1 LT)
+CASE Equipment: LT 1 .50
+1 Sword: RA 3 2.00
+5 Standard Jump Jets: 5 2.50
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT, 1 LL, 1 RL)
+TOTALS: 13 63 40.00
+Crits & Tons Left: 15 .00
+--------------------------------------------------------------------------------
+Calculated Factors:
+Total Cost: 3,043,926 C-Bills
+Battle Value: 766
+Cost per BV: 3,973.79
+Weapon Value: 341 / 341 (Ratio = .45 / .45)
+Damage Factors: SRDmg = 10; MRDmg = 5; LRDmg = 0
+BattleForce2: MP: 5J, Armor/Structure: 3/3
+Damage PB/M/L: 2/1/-, Overheat: 1
+Class: MM, Point Value: 8
+--------------------------------------------------------------------------------
+Created with HeavyMetal Pro |
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Warhawk |
+0 |
+4/21/2005 |
+|
+Copying directly from the TRO 3055 isn't posting your own 'Mech design, its plagarism. Its ok to use the fluff text to create your own, but copying it isn't right.
+Where's the equipment? There's no stats, just a new name. |
+|

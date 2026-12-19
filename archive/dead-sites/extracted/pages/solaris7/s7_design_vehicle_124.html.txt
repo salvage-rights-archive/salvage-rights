@@ -1,0 +1,102 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=124
+WAYBACK CAPTURE: 20050905220138
+FILE: pages/solaris7/s7_design_vehicle_124.html
+TITLE: Apache II AH-64 1
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #124
+THURSDAY, APRIL 22, 2004
+197 DOWNLOADS
+Apache II AH-64 1 |
+Level: |
+Custom Level 3 / 2750 |
+Technology: |
+Inner Sphere VTOL |
+Tonnage: |
+30 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Apache II AH-64 HMV (Heavy Metal Vee) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE MARCH 4, 2750 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+BattleTech Vehicle Technical Readout
+VALIDATED
+Type/Model: Apache II AH-64
+Tech: Inner Sphere / 3060
+Config: V.T.O.L.
+Rules: Level 2, Standard design
+Mass: 30 tons
+Power Plant: 40 GM XL Fusion
+Cruise Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Armor Type: Ferro-Fibrous
+Armament:
+2 Rocket Launcher 20s
+1 Streak SRM 6
+1 PPC
+1 Improved C³ CPU
+Manufacturer: (Unknown)
+Location: (Unknown)
+Communications System: (Unknown)
+Targeting & Tracking System: (Unknown)
+==Overview:==
+The Apache II is a heavy assault helicopter designed for heavy combat use.
+==Capabilities:==
+Its weapons are centered around a PPC nose mounted. Using this weapon it can do damage to enemies at medium ranges and can bring to bear her SRM and Rocket launchers to finsh off targets.
+==Battle History:==
+The 1st air brigade attached to the 9th division used thier attack helicopters to keep an enemy mech regiment busy while the ulitary squadron moved in a heavy company of infantry into positions to mine the valley that caused the regiment its destruction.
+==Deployment==
+1200 are in use. Most are grouped into air brigades. Each air brigade consists of 3 squadrons of 12 apache II's and 3 scout helicopters and 1 squadron of utility helicopters.
+--------------------------------------------------------
+Type/Model: Apache II AH-64
+Mass: 30 tons
+Equipment: Items Mass
+Int. Struct.: 15 pts Standard 0 3.00
+Engine: 40 XL Fusion 2 .50
+Shielding & Transmission Equipment: 0 .50
+Cruise MP: 6
+Flank MP: 9
+Heat Sinks: 10 Single 0 .00
+Cockpit & Controls: 0 1.50
+Crew: 2 Members 0 .00
+Rotor Equipment: Main/Tail Rotors 0 3.00
+Armor Factor: 63 pts Ferro-Fibrous 2 3.50
+Internal Armor
+Structure Value
+Front: 3 21
+Left / Right Sides: 3 15/15
+Rear: 3 10
+Rotor: 3 2
+Weapons and Equipment Loc Heat Ammo Items Mass
+--------------------------------------------------------
+1 Rocket Launcher 20 Front 0 1 1.50
+1 Rocket Launcher 20 Front 0 1 1.50
+1 Streak SRM 6 Front 0 15 2 5.50
+1 PPC Front 10 1 7.00
+1 Improved C³ CPU Body 0 1 2.50
+--------------------------------------------------------
+TOTALS: 10 10 30.00
+Items & Tons Left: 1 .00
+Calculated Factors:
+Total Cost: 3,538,000 C-Bills
+Battle Value: 1,030 (+110 for C³)
+Cost per BV: 3,434.95
+Weapon Value: 299 / 264 (Ratio = .29 / .26)
+Damage Factors: SRDmg = 45; MRDmg = 16; LRDmg = 2
+BattleForce2: MP: 6V, Armor/Structure: 0 / 3
+Damage PB/M/L: 2/2/1, Overheat: 0
+Class: VA; Point Value: 10
+Specials: c3i
+|
+|
+|
+|
+|

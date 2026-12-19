@@ -1,0 +1,48 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=1729
+WAYBACK CAPTURE: 20001026045724
+FILE: pages/solaris7/s7_old_weapons_1729.html
+TITLE: 40 mm Grenade Launcher
+
+|
+Custom Weaponry |
+40 mm Grenade Launcher |
+Personal |
+|
+Uses special clips of 6 rounds.
+Smoke operates just like standard area affect weapon, blocking LOS through the affected area.
+KO gas is a non-leathal variant that focres characters caught within the area of effect to make a saving throw vs. BLD or be knocked out for 1d6 rounds.
+|
+|
+Notes:  none
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+1-9 |
+10-18 |
+19-27 |
+|
+Weight: |
+4.5 lbs. |
+Heat: |
+0 |
+Damage: |
+4d6* |
+Criticals: |
+0 |
+Ammo: |
+6 |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |

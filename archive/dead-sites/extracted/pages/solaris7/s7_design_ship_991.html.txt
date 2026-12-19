@@ -1,0 +1,343 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=991
+WAYBACK CAPTURE: 20080531173035
+FILE: pages/solaris7/s7_design_ship_991.html
+TITLE: Melissa Steiner-Davion 1
+
+Checking for Melissa_Steiner-Davion991.hma
+Checking for 991.hma
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #991
+THURSDAY, MAY 29, 2008
+23 DOWNLOADS
+Melissa Steiner-Davion 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Warship |
+Tonnage: |
+720,000 Tons |
+Designer: |
+Skystriker |
+Armory: |
+Transgal Astronautics |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE AUGUST 16, 3068 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Melissa Steiner-Davion Frigate
+Tech: Inner Sphere / 3067
+Vessel Type: WarShip
+Rules: Level 2, Custom design
+Rules Set: AeroTech2
+Mass: 720,000 tons
+K-F Drive System: (Unknown)
+Length: 715 meters
+Sail Diameter: 1,105 meters
+Power Plant: Standard
+Safe Thrust: 3
+Maximum Thrust: 5
+Armor Type: Lamellor Ferro-carbide
+Armament:
+10 NAC/20
+2 Kraken-T
+30 ER PPC
+16 Rotary AC/5
+32 Small Laser
+17 NL55
+2 Medium N-Gauss
+5 NL45
+5 AR10 Launcher
+21 LRM 15+ArtIV
+4 Screen Launcher
+Manufacturer: Federated-Boeing Interstellar
+Location: Galax
+------------------------------------------------------------------------------
+==Overview:==
+One of the greatest disappointments of the AFFC admiralty was the
+Durandal class destroyer. The design originally put forward by
+Federated-Boeing showed considerable promise on paper. Computer simulations
+proposed that the design would be superior to both the Tatsumaki and the
+Impavido classes and it was expected that the Durandal would form the backbone
+of future Federation naval operations.
+The keel of the Durandal (Hull #1267) was laid on December 06, 3062,
+co-insiding with the tragic death of Arthur Steiner-Davion. Two days later
+Victor Steiner-Davion officially called for the removal of his sister
+Katherine from power. The outbreak of civil war provided the impetous for a
+speedy construction and the workers of Federated-Boeing pulled double shifts
+to meet the demands of their Princess. The hull itself was completed in near
+record time and by December of 3063 the ship was already being fitted with
+weapons and electronics. On April 01 (April Fool's day) the Durandal slipped
+it's moorings and began initial tests prior to her inter-system shakedown
+cruise.
+Problems started almost immediately. It was discovered that several of
+the heat sinks installed in the engine were defective and that the central
+computer was intermittantly firing the station keeping thrusters for no
+apparent reason. Technicians quickly rerouted the engine heat dissipation
+system through the rear weapons suite but the problem with the attitude
+thrusters remained an enigma. Technicians could discover no physical reason
+for the problem and therefore assumed that it was a programming error. The
+issue was solved by overriding the thruster command manually.
+Three days later the Durandal began it's first, and last, cruise. The
+projected flight plan called for a slow speed pass by Galax's moon and then a
+20 second full burn towards the zenith recharge station. Seven seconds into
+the full burn dissaster struck when the port side engine exploded. No one was
+injured but the ship immediately lost control and began careening off into
+space. Luckily, the Durandal was being accompanied by several observation
+ships which quickly moved in to get her under control. Crew members were
+evacuated and the ship was towed back into drydock to asses the damage and
+determine what went wrong.
+A six month inquiry determined the cause of the problems to be a faulty
+design complicated by rushed construction. The faulty heat sinks had never
+been quality tested due to time constraints. This paled in comparison to the
+real issue.
+The excessive application of the attitude thrusters was due to the
+displacement of the main drive engines. In essence the central computer was
+eternally correcting what it perceived as a continual yaw but what was in fact
+a missaligned engine. The port engine had been 12 centimeters off center and
+when full burn was initiated it ruptured it's main fuel line and ignited the
+fuel. Luckily, the fail-safe in the fuel line prevented a catastrophic
+explosion.
+The worst result of the missaligned engine was that the drive core was
+irrepairably warped. The mass at the front of the vessel coupled with the
+thrust at the rear combined to twist the center of the vessel. While this
+resulted in only about one centimeter of torque, it was enough to permanently
+destroy the drive core.
+It was decided that without a complete redesign the Durandal project was
+untenable. The enormous cost of the project up until then coupled with the
+fact that the civil war was escalating sealed the ships fate and in November
+of 3064 the ship was placed in high orbit above Galax until it could be
+scrapped. There it remained, forgotten as larger events ravaged the inner
+sphere.
+The end of the civil war marked the beginning of a new era in the
+Federated Suns. It was recognized across the realm that the most urgent task
+at hand was to rebuild the nation. Nowhere was this better illustrated than
+the Federal Navy. After five years of some of the most bitter fighting seen
+since the destruction of the Star League, the AFFS navy was a shadow of it's
+former glory.
+In an effort ot rebuild as quickly as possible all avenues were explored.
+Once again technicians began looking at the dark hulk that had been floating
+quietly in the Galax system for almost two years.
+Designers began looking for ways to salvage the hull of the Durandal and
+in doing so provide the Suns with a much needed boost to its warship fleet.
+The first thing the designers needed to tackle was the structural issue.
+They accomplished this in two ways. First, the interior bracings were
+enlarged and their numbers were increased. Second, large bulges were added to
+the port and starboard beam. Combined, these alterations gave an increase of
+nearly 20 percent to the structural integrity of the hull. It also raised the
+ships mass by over 200 kilotons. The ship was no longer considered to be a
+destroyer and was redesignated a frigate.
+The engines were kept and the port side unit was replaced. Unfortunately,
+due to the increased mass, the ship was now only able to safely manuever at
+1.5 G's and had an overthrust maximum of 2.5 G's. While this was considered
+adequate it was a far cry from the Durandals original design spec's.
+A number of other amenities were lost in the effort to salvage the ship.
+Originally the design had called for 5 docking collars. The additional hull
+bulges had necessitated the removal of those along the port and starboard
+quarters which left only the single dorsal collar. The added internal
+bracings had reduced the fighter complement from a full wing to two squadrons
+and the small craft from twelve to six. It was hoped that the the addition of
+roughly 30 percent more conventional weaponry would make up for the loss in
+small craft.
+On February 12, 3068, engineers crossed their fingers as Hull #1267-A left
+drydock for open space. The ship performed perfectly through all shake down
+tests and on March 10 was commisioned into the AFFS as the Melissa
+Steiner-Davion in honor of the brilliant stateswoman who had acted as regent
+for the Federated Commonwealth.
+==Capabilities:==
+Despite the fact that she was essentially an ad-hoc design the Melissa
+Steiner-Davion is an extremely capable warship that illustrates the latest
+AFFS naval theories.
+The Melissa Steiner-Davion is designed to be a fleet unto itself. The
+ship carries a standard six months of consumables for the crew and passengers
+and with nearly 74 kilotons of cargo space it has room for any conceivable
+equipment needed. She also carries a minimum of three percent spare parts in
+addition to her cargo capacity and her fuel tanks hold 10 kilotons of
+aero-fuel. This combination of cargo, consumables, and fuel allow the frigate
+to maintain it's station without resupply for exceedingly lengthy periods of
+time.
+The designers also took crew comfort into account when they drafted the
+ship. It was expected that the crew would be spending extended periods of
+time on board so comfort and recreation were paramount in order to alleviate
+stress. The Melissa Steiner-Davion mounts three large grav decks and the crew
+quarters are pallacial in comparison to most other recent designs. The ship
+features an onboard electronic library and crew members can relax on their off
+duty hours in the well stocked rec-room. Food is another amenity aboard as
+the AFFS navy enjoys the best cuisine in the military.
+Safety was another major issue in the design. Most naval vessels don't
+carry nearly enough escape craft in order to evacuate their crews in the event
+of the ships destruction. The admiralty recognized this as an issue for two
+reasons. First, it takes great amounts of time and money to train even the
+most lowly deckhand, so allowing them to perish with the ship seemed to be an
+extremely negligent policy. Second, once the crew recognizes that there is
+good chance they will live through the destruction of their ship, moral seems
+to improve considerably. As a consequence, the Melissa Steiner-Davion is
+equipped with enough escape pods to save the entire crew complement and all
+potential passengers. She doesn't carry any life boats, however, since these
+craft have absolutely no ability to manuever or land if necessary.
+Tactically, the ship is designed as a broadside fighter. The highest
+concentration of armor and weapon throw weight is located on the broadside
+arcs. Most of the capital scale weaponry is designed to reach out to extreme
+range in order to make up for the mediocre thrust capacity.
+The ship is also protected by long range conventional weapons such as
+long range missiles with Artemis IV and extended range particle projection
+cannons. These are supplemented by 5cm rotary autocannons for threats closer
+in.
+Defensively, the ship is fitted with four screen launchers in the fore
+and aft quarters to cover all fire arcs and each arc is covered by a quad
+small laser turret for point defense. Notably lacking are the anti-missile
+systems which were fitted on the Avalon class cruiser. Experience during the
+civil war showed that the AMS were useless against capital missiles and that
+their tendency to fire continuously often overtaxed the heat dissipation
+system.
+The Melissa Steiner-Davion has 1650 double heat sinks dedicated to the
+weapons systems. While this doesn't allow the ship to fire all weapons at
+once it does provide for 98 percent of the heat produced. It was thought that
+if the ship ever found itself surrounded it had more serious issues than lack
+of adequate cooling systems.
+The frigate carries two squadrons of fighters and six small craft. The
+lack of dropship collars is one of the least desirable qualities of the
+design. Unfortunately, the steps needed to make the ship a viable combat
+platform also dictated the lack of dropships. As it stands, it is planned to
+pair the ship with one of the newer Overlord A3 assault ships or possibly one
+of the variants of the High Guard assault ships that are being constructed in
+the Victoria system.
+The frigate is also equipped for strategic warfare as well. One of the
+main requirements was the inclusion of a lithium fusion battery to allow as
+many strategic options as possible. The ship also carries the ubiquitous
+"Black Box" sytem (as does every other ship in the fleet) in order to maintain
+communication other fleet units and naval command.
+Finally, the Melissa Steiner-Davion is able to serve as a fleet flagship.
+Her ten first class cabins and twenty-five second class cabins are more than
+enough for an admiral and staff officers. At all times the frigate carries a
+full company of standard marines and a full company battle armored marines.
+==Battle History:==
+As yet, the ship has not fired a shot in anger.
+==Variants:==
+The Melissa Steiner-Davion represents the last ditch effort to salvage a
+failed design. There seems little doubt that, had the Durandal project been
+successful, this ship would have never been designed. As such, there are no
+plans to repeat the ship and expand the class. Incidently, the stated cost of
+the ship only represents what it would cost to construct a sister ship. The
+actual cost, from the initial design of the Durandal to the final completion
+of the Melissa Steiner-Davion, was slightly over three times as much.
+==Notable Vessels & Crews:==
+The current commander of the Melissa Steiner-Davion is Captain Scott
+Mallory. Captain Mallory began his career as Mid-Shipman aboard an Avenger
+class assault ship. He spent the majority of the civil war as the Executive
+Officer on board the Avalon class cruiser Melissa Davion. His actions during
+the war led to his promotion to command.
+Captain Mallory takes his command very seriously. He expects that should
+another war break out with either the Draconis Combine or the Cappellan
+Confederation the Melissa Steiner-Davion will be in the thick of the fighting.
+His years aboard assault ships and the allied flagship have given him
+enormous insight in the tactics and strategies of modern naval conflict. He
+drills the crew under his command daily. As a result his crew is probably the
+best trained in the fleet.
+==Deployment==
+Current policy precludes the AFFS from disclosing the location of naval
+vessels on patrol but considering the current tensions on the borders of the
+Federation it seems likely that the Melissa Steiner-Davion will be stationed
+in the Draconis March to head off Kurita aggression.
+------------------------------------------------------------------------------
+Class/Model/Name: Melissa Steiner-Davion Frigate Revised
+Mass: 720,000 tons
+Equipment: Mass
+Power Plant, Drive & Control: 129,600.00
+Thrust: Safe Thrust: 3
+Maximum Thrust: 5
+Kearny-Fuchida Hyperdrive: Compact (Integrity = 15) 325,800.00
+Lithium Fusion Battery 7,200.00
+Jump Sail: (Integrity = 4) 66.00
+Structural Integrity: 90 64,800.00
+Total Heat Sinks: 1,650 Double 1,096.00
+Fuel & Fuel Pumps: 10,200.00
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 1,800.00
+Fire Control Computers: .00
+Food & Water: (180 days supply) 460.00
+Armor Type: Lamellor Ferro-carbide (1,250 total armor pts) 1,196.00
+Capital Scale Armor Pts
+Location: L / R
+Fore: 201
+Fore-Left/Right: 223/223
+Aft-Left/Right: 211/211
+Aft: 181
+Cargo:
+Bay 1: Fighters (12) with 8 doors 1,800.00
+Small Craft (6) 1,200.00
+Bay 2: Cargo (1) with 2 doors 74,500.00
+DropShip Capacity: 1 Docking Hardpoints 1,000.00
+Grav Deck #1: (130-meter diameter) 100.00
+Grav Decks #2 - 3: (85-meter diameter) 100.00
+Escape Pods: 86 (7 tons each) 602.00
+Crew and Passengers:
+55 Officers (45 minimum) 550.00
+145 Crew (134 minimum) 1,015.00
+72 Gunners (62 minimum) 504.00
+10 1st Class Passengers 100.00
+25 2nd Class Passengers 175.00
+86 Marines 430.00
+64 Marine Battle Armor Troopers/Elementals 448.00
+54 Bay Personnel .00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+2 NAC/20(60 rounds) Nose 40 40 40 -- 120 5,024.00
+2 Kraken-T(40 msls) Nose 20 20 20 20 100 4,440.00
+2 ER PPC Nose 2(20) 2(20) 2(20) -- 30 14.00
+2 Rotary AC/5(240 rounds) Nose 4(40) 4(40) -- -- 12 32.00
+4 Small Laser Nose 1(12) -- -- -- 4 2.00
+1 NL55 Nose 6 6 6 6 85 1,100.00
+1 Medium N-Gauss(60 rounds)FL/R 25 25 25 25 30 11,048.00
+1 NL55 FL/R 10 10 10 10 170 2,200.00
+1 NL45 140 1,800.00
+1 AR10 (10 KW, 10 WS, 20 B)FL/R * * * * 40 3,500.00
+4 ER PPC FL/R 4(40) 4(40) 4(40) -- 120 56.00
+3 LRM 15+ArtIV(160 rounds) FL/R 4(36) 4(36) 4(36) -- 30 88.00
+4 Small Laser FL/R 1(12) -- -- -- 8 4.00
+2 Rotary AC/5(240 rounds) FL/R 4(40) 4(40) -- -- 24 64.00
+1 Screen Launcher(10 scrns)FL/R -- -- -- -- 20 280.00
+2 NAC/20(60 rounds) L/RBS 40 40 40 -- 240 10,048.00
+4 ER PPC L/RBS 4(40) 4(40) 4(40) -- 120 56.00
+4 Small Laser L/RBS 1(12) -- -- -- 8 4.00
+3 LRM 15+ArtIV(160 rounds) L/RBS 4(36) 4(36) 4(36) -- 30 88.00
+2 Rotary AC/5(240 rounds) L/RBS 4(40) 4(40) -- -- 24 64.00
+4 NL55 L/RBS 22 22 22 22 680 8,800.00
+2 NL55 AL/R 16 16 16 16 340 4,400.00
+1 NL45 140 1,800.00
+2 NAC/20(60 rounds) AL/R 40 40 40 -- 240 10,048.00
+1 AR10 (10 KW, 10 WS, 20 B)AL/R * * * * 40 3,500.00
+1 Screen Launcher(10 scrns)AL/R -- -- -- -- 20 280.00
+4 ER PPC AL/R 4(40) 4(40) 4(40) -- 120 56.00
+3 LRM 15+ArtIV(160 rounds) AL/R 4(36) 4(36) 4(36) -- 30 88.00
+4 Small Laser AL/R 1(12) -- -- -- 8 4.00
+2 Rotary AC/5(240 rounds) AL/R 4(40) 4(40) -- -- 24 64.00
+4 ER PPC Aft 4(40) 4(40) 4(40) -- 60 28.00
+2 Rotary AC/5(240 rounds) Aft 4(40) 4(40) -- -- 12 32.00
+3 LRM 15+ArtIV(160 rounds) Aft 4(36) 4(36) 4(36) -- 15 44.00
+4 Small Laser Aft 1(12) -- -- -- 4 2.00
+1 AR10 (5 KW, 10 WS, 20 B) Aft * * * * 20 1,500.00
+1 NL45 Aft 5 5 5 5 70 900.00
+2 NL55 Aft 11 11 11 11 170 2,200.00
+1 Lot Spare Parts (3.00%) 21,600.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 3,348 720,000.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 7,585,736,000 C-Bills
+Battle Value: 138,423
+Cost per BV: 54,801.12
+Weapon Value: 78,114 (Ratio = .56)
+Damage Factors: SRV = 4,543; MRV = 4,289; LRV = 3,041; ERV = 1,135
+Maintenance: Maintenance Point Value (MPV) = 411,926
+(74,301 Structure, 187,730 Life Support, 149,895 Weapons)
+Support Points (SP) = 624,240 (152% of MPV)
+BattleForce2: Not applicable
+|
+|
+|

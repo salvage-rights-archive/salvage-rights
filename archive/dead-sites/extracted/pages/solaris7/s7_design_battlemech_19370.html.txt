@@ -1,0 +1,234 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=19370
+WAYBACK CAPTURE: 20150320160149
+FILE: pages/solaris7/s7_design_battlemech_19370.html
+TITLE: Azathoth
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #19370
+FRIDAY, DECEMBER 12, 2014
+224 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=19370 ]
+Azathoth
+Level: Custom Level 2 / 3085
+Era [Rules]: Dark Ages [Advanced Rules]
+Technology: Clan  Biped
+Tonnage: 100 Tons
+Designer: Mechwarrior Hajime Saito
+Armory: The Cult of the Old Ones
+Azathoth
+Rules Level: |
+Advanced Rules |
+Technology Base: |
+Clan |
+Chassis Config: |
+Biped |
+Production Year: |
+3081 |
+Extinct By: |
+Never |
+Chassis: |
+Unknown Standard |
+Power Plant: |
+Unknown 300 Fusion Engine |
+Cruising Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+Unknown |
+Jump Capacity: |
+60 meters |
+Armor: |
+Unknown Standard Armor |
+Armament: |
+2 Arrow IV Missiles |
+10 Flamers |
+Manufacturer: |
+Unknown |
+Primary Factory: |
+Unknown |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+Overview
+"The flute of Azathoth both makes and unmakes the worlds in ceaseless combinations that are like dancers spinning on the woven carpet of time. There can be no creation without destruction, and no destruction without creation; to unmake a thing is to make something else, and each time a thing is made, something is destroyed. The idiot god on his black throne does not choose what shall rise into being, or what should pass away...
+"Concerning the face of Azathoth no pen has written, unless the writer lied, for no living creature can look upon it and endure its terrible heat and black radiance that is like the reverberating unseen rays of heated iron that strike and prickle the skin, or crisp and sizzle it when too near."
+-The Necronomicon
+True to the above quote, the Battlemech named Azathoth is nothing less than an instrument of indiscriminate destruction. Under normal circumstances, I would say that a mech with this weapons loadout serves as the primary artillery support of the unit it's a part of. However, watching the battleroms of the cult in action, I can safely say that this machine's pilot is motivated less by tactical thinking and more by how many lives he can snuff out and how many smoldering wrecks he leaves behind.
+Capabilities
+Azathoth 's twin Arrow IV launchers make it capable of engaging targets kilometers away, allowing it to soften up opposition before the rest of the cult arrives to join the fight. A staggering four tons of ammunition per launcher keeps the mech well-supplied - and capable of causing even more destruction than the usual artillery support mech.
+It's not just the mech's primary weapons that are destructive, however. Its backup weapons array, consisting of an astonishing ten flamers, allow Azathoth to create a firestorm around itself that spells death for any infantry that attempt to rush the machine attempting to take it out. In an environment such as a forest (or even worse, a city), this loadout makes it frighteningly easy for this machine to start a catastrophic conflagration.
+Azathoth is also equipped with a limited jump capacity. At first, I thought it was just to allow for easier repositioning in combat, but I've seen enough battleroms where it performed the "Highlander Burial" to think that the repositioning advantage was an afterthought. An interesting note: every cultist interrogated has referred to Azathoth 's performance of this move not as the Highlander Burial, but as "The Tunguska Event;" apparently it comes from a piece of cult mythology that says an aborted summoning of Azathoth was responsible for the Tunguska Blast in the Siberian region of Terra in 1908.
+Azathoth has always been painted solid black in every battlerom I've seen of it. I'm unsure whether this reflects a lack of imagination on the cult's part or simply an acknowledgment that, according to The Necronomicon, no one has seen Azathoth's face and remained sane.
+Notable 'Mechs and Mechwarriors
+Herald of Azathoth
+In a cult of madmen, it's difficult for one person to stand out as more psychotic than the rest, but somehow the Herald of Azathoth manages to do it. As I said before, normally I would call him the cult's artillery support specialist, but I think he cares more about his body count than his enemy kill count - and where the bodies come from seems to be irrelevant. I've seen battlerom footage of him launching artillery strikes at the largest concentrations of enemy forces regardless of how many friendlies are in the blast radius. He's used his flamers to set entire cities ablaze even as the cult was retreating to their dropships. I can't even begin to guess what goes through his mind, and frankly I don't want to - staring into the abyss and all that.
+On a more subtly disturbing note, this herald has a tendency to play strange-sounding flute music from his external speakers during raids. I know, it doesn't sound like a big deal, but I've heard the music on the battleroms and...well, it sounds frakking weird. Something about the discordant sound juxtaposed against the carnage he seems to revel in causing gives me the chills.
+Technology Base: |
+Clan |
+100.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+10,230,000 C-Bills |
+BV2: |
+2,208 |
+Tech Rating/Era Availability: |
+E/X-X-D-A |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+10.00 |
+Engine: |
+300 |
+Fusion Engine |
+19.00 |
+Walking MP: |
+3 |
+Running MP: |
+5 |
+Jumping MP: |
+2 Standard |
+Jump Jet Locations: 1 LT, 1 RT |
+4.00 |
+Heat Sinks: |
+15 (30) - Double (12 in engine) |
+5.00 |
+Heat Sink Locations: 1 CT, 1 LT, 1 RT |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: |
+304 points - Standard Armor |
+19.00 |
+CASE Locations: LT, RT |
+0.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+31 |
+48 |
+Center Torso (rear): |
+|
+13 |
+R/L Torso: |
+21 |
+31 |
+R/L Torso (rear): |
+|
+10 |
+R/L Arm: |
+17 |
+34 |
+R/L Leg: |
+21 |
+42 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Arrow IV Missile |
+RT/RA |
+10 |
+2/10 |
+12.00 |
+3 Flamers |
+RT |
+9 |
+3 |
+1.50 |
+Arrow IV Missile |
+LT/LA |
+10 |
+2/10 |
+12.00 |
+3 Flamers |
+LT |
+9 |
+3 |
+1.50 |
+2 (R) Flamers |
+RL |
+6 |
+2 |
+1.00 |
+2 (R) Flamers |
+LL |
+6 |
+2 |
+1.00 |
+@Arrow IV (Non-Home) (20) |
+RT |
+-- |
+4 |
+4.00 |
+@Arrow IV (Non-Home) (20) |
+LT |
+-- |
+4 |
+4.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 10 |
+Points: 22 |
+3/1j |
+5 |
+0 |
+0 |
+0 |
+4 |
+1 |
+Structure: 8 |
+|
+Special Abilities: ARTAC, CASE, HT2, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+IRL Note: The quote at the beginning of this profile is taken from the book "Necronomicon: The Wanderings of AlHazred" by Donald Tyson
+User Reviews
+12/15/2014
+Ice Hellion
+Perhaps the Arrow IV missiles could be the ones making music?
+Why put Flamers on the Rear side?
+Your "unit" is interesting to follow.
+Design Updated on 12/14/2014 8:40:16 PM
+12/14/2014
+Thunder
+Thematically I like it. Functionally... This might actually deserve a 3. I mean there's only 8 shots available...
+@Terrace:
+Would those be the Yellow Jackets their fighters just took out of the sky? The same fighters that are now eying your Leopard?
+@Mechwarrior Hajime Saito:
+Nuclear Arrow IV rounds are 1 shot per ton. You only have 8 tons of ammo.
+12/15/2014
+Terrace
+Arrow IV Urbie commander: Ah, our nemesis has arrived! Ready a full salvo of Homing Rounds once we get the TAG confirmation! Let's see how he likes *precise* destruction! And please, Lord, let one smack him in the head.
+Ok, being serious now. As more of the BattleMech component of the Cult is revealed, the more my non-nuclear strategy is evolving to match them.
+Arrow IV Yellow Jackets lead off when the DropShip comes down, hopefully stranding them with a lucky hit. When the Azathoth walks onto the battlefield, they concentrate on him until the Yig is sighted, at which point they turn tail and run. If the Yig gives chase, great, see if you lead him into an ambush. If not, continue evasive maneuvers to ensure the Azathoth can't tag the Yellow Jackets with counter battery fire.
+When the other five BattleMechs show up, wait until they leave the Azathoth behind, then bring a Leopard in to drop a lance of big beefy 'Mechs with big beefy guns on the Azathoth's head. In the meantime, engage the other four Heralds with the rest of the battalion (technically you can do this with a company, but I don't like my odds against enemies this good with a numerical advantage of just under 2 to 1 when they'd have already had to slog their way through the cannon fodder). And the whole time, the Arrow IV Urbies are lobbing Homing Rounds at the Heralds.
+@Thunder - *facepalm* I forgot about those fighters. Well, having an aerowing of my own to counter theirs would probably be a good idea. For all their viciousness, the Cult's aerojockeys are just as much cannon fodder as the tank crews, and quality will probably be low on average, since attrition is probably high. Combined with the historical unevenness of Introtech fighters, with maybe only one or two advanced birds, and an opposing wing that's Veteran across the board with at least full Level 2 tech should sweep them out of the sky. Bonus is that the friendly wing can then be used for strafing runs against the Heralds.
+@Ice Hellion - Tackling these two separately. On the subject of his missiles making the music, you'd either have to specially shape the Arrow IV missiles so the air rushing past them is forced through a siren (which could unbalance them), or you'd have to put speakers on them (which is a wasted effort when your 'Mech comes with external speakers anyway). As for the rear-mounted Flamers, that's to make sure that hostile infantry have no safe angle to attack from. Plus this guy *loves* setting things on fire, and why should he limit himself just to what's in front of him?
+12/14/2014
+Mechwarrior Hajime Saito
+I updated the design to include a little paragraph on the mech's jump capacity.
+@Thunder: They're not meant to be nuclear Arrow IV missiles

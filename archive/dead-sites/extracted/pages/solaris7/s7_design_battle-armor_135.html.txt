@@ -1,0 +1,61 @@
+SOURCE: http://solaris7.com:80/TRO/BattleArmor/BattleArmorInfo.asp?ID=135
+WAYBACK CAPTURE: 20050214173149
+FILE: pages/solaris7/s7_design_battle-armor_135.html
+TITLE: Aeneas 1
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #135
+TUESDAY, FEBRUARY 01, 2005
+UPDATE: 2/2/2005
+30 DOWNLOADS
+Aeneas 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Light Humanoid |
+Designer: |
+BobCat |
+Armory: |
+Clan Land Shrike |
+|
+Faction Availability |
+|
+Clan Hell's Horse |
+Clan |
+|
+BATTLEROM IMAGE MAY 10, 3064 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+|
+|
+Overview
+As Clan Land Shrike became involved in the recent inter-Clan conflicts, they found their forces being stretched further than ever before. While they were no stranger to large scale conflicts, they had never held much territory beyond Eden and the Chronos system for long periods. Now they had smaller holdings on four planets, which were being violently contested by all comers. With front line equipment being moved from the home front into violent conflicts light-years away, many second line units were finding themselves lacking significant infantry support. The Shrikes have never used large quantities of conventional infantry, due to the large number of vehicles used in front and second line forces. Because vehicles require multiple crewmembers, the Shrikes lack the “surplus” warriors that are usually assigned to infantry clusters. saKhan John Tennyson proposed what eventually became the Aeneas Battle Armor to fill this gap. The suit would be a light suit that could perform the basic duties of the Elemental, but at a significantly reduced cost. Tennyson named the project himself, for the hero of Virgil’s epic, the Aeneid.
+Capabilities
+Designers faced a considerable challenge in designing the Aeneas. How does one match the Elemental in a lighter package? The first step they took was to provide the Aeneas with basic stealth armor. Although the armor is somewhat expensive, it was deemed necessary to compensate for the 40% armor reduction over the standard Elemental. This makes the suit considerably harder to hit at medium and long ranges, where it has the greatest advantage over the Elemental. This advantage comes from a fixed Medium Recoilless Rifle. The weapon, normally intended for anti-vehicle use, has the punch of a small laser and the anti-infantry abilities of a machine gun. Its range, which matches an Inner Sphere medium pulse laser, allows it to stay out of range of most battle armor class weaponry. The only other battlemech grade weapon on the suit is a one-shot SRM-2, which augments the Aeneas’ long range abilities. To assist it in close range fighting, the left arm mounts a slot for an anti-personnel weapon and a vibro-blade battle claw. The claw was added for insurance against other battle armor units that manage to catch the Aeneas at close range.
+Deployment:
+The Aeneas was developed in conjunction with Clan Hell’s Horse on Eden, and as such both they and the Land Shrikes have access to it. The Land Shrikes have adapted the design with much more enthusiasm than the Horses have, which makes a certain degree of sense. For the Clan that developed the Gnome suit, to be saddled with such a small unit would be almost an insult. Thus far, only the 71st Mechanized Cluster uses the design, which has allowed them to promote several of their infantrymen to full elemental status.
+The Land Shrikes seem to have accepted the design as a key part of their forces. A great irony is that the design is so advanced that it is currently restricted to second line deployment. The Shrikes have no existing support structure to supply the recoilless rifles or stealth armor used by the Aeneas, so they are restricted to the Chronos system, where these components are produced. More than a Trinary of Aeneases are in operation in that system, which has freed up Elemental forces to support the fighting on Roche and New Kent.
+Aeneas
+Light Battle Armor
+Clan Level 2
+750 kg
+Note: Cost and BV based on one suit
+Cost: 312,600 C-Bills
+BV: 51 BV
+Chasis: 150 kg
+Ground MP: 0kg (1 MP)
+Jump MP: 75kg (3 MP)
+Armor: 180kg (6 Points) Basic Stealth
+Manipulators
+RA: Armored Glove (0 kg)
+LA: Vibro Battle Claw (50 kg)
+Weapons and Equipment
+RA: Medium Recoilless Rifle-250 kg-2 slots-20 shots
+Body: One-Shot SRM-2-40 kg-1 slot-1 shot
+LA: Anti-Personnel Weapon Mount-5 kg-1 slot-N/A
+LA: Assault Rifle- 0 kg- 0 slots- 15 shots
+|
+|
+|
+|
+|

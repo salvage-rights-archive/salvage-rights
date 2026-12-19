@@ -1,0 +1,150 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=38
+WAYBACK CAPTURE: 20050927161636
+FILE: pages/solaris7/s7_design_ship_38.html
+TITLE: Ipiros  Corvette/picket 1
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #38
+MONDAY, APRIL 26, 2004
+199 DOWNLOADS
+Ipiros Corvette/picket 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Warship |
+Tonnage: |
+100,000 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Ipiros Corvette/picket HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE APRIL 8, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Ipiros Corvette/picket
+Tech: Inner Sphere / 3067
+Vessel Type: WarShip
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 100,000 tons
+K-F Drive System: (Unknown)
+Power Plant: Standard
+Safe Thrust: 6
+Maximum Thrust: 9
+Armor Type: Standard
+Armament:
+36 Small Pulse Laser
+12 Ultra AC/20
+1 Medium NPPC
+2 NL55
+2 Kraken-T
+30 Large Pulse Laser
+20 LRM 20+ArtIV
+2 Barracuda-T
+------------------------------------------------------------------------------
+==Overview:==
+The Ipiros is a corvette/picket vessel.
+==Capabilities:==
+She is a light warship designed for fast lightening strikes and support of
+larget assets.She carries one dropship usually a carrier type and is fast and
+manuverable. Herr armament is more centered around AA then it is warship
+combat but has suffecient anti-warship weaponry to do some damage.
+==Battle History:==
+During the contiued operatons against rebel forces a group of Ipiros happened
+on a group of jumpships heading to the capital system. The transports were
+being escorted by a Lyran cruiser.... They engaged and force the lyran cruiser
+to abandon the escort cliaming not to now of the weapons onboard...
+==Deployment==
+200 are in use. Currently majoriy are assigned indepdently for patrols and
+such.
+------------------------------------------------------------------------------
+Class/Model/Name: Ipiros Corvette/picket
+Mass: 100,000 tons
+Equipment: Mass
+Power Plant, Drive & Control: 36,000.00
+Thrust: Safe Thrust: 6
+Maximum Thrust: 9
+Kearny-Fuchida Hyperdrive: Compact (Integrity = 4) 45,250.00
+Jump Sail: (Integrity = 3) 35.00
+Structural Integrity: 50 5,000.00
+Total Heat Sinks: 986 Double 673.00
+Fuel & Fuel Pumps: 681.00
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 250.00
+Fire Control Computers: .00
+Food & Water: (214 days supply) 122.00
+Armor Type: Standard (110 total armor pts) 99.50
+Capital Scale Armor Pts
+Location: L / R
+Fore: 22
+Fore-Left/Right: 18/18
+Aft-Left/Right: 18/18
+Aft: 16
+Cargo:
+Bay 1: Small Craft (2) with 2 doors 400.00
+Cargo (1) with 6 doors 516.50
+DropShip Capacity: 1 Docking Hardpoints 1,000.00
+Grav Decks #1 - 2: (90-meter diameter) 100.00
+Life Boats: 10 (7 tons each) 70.00
+Escape Pods: 10 (7 tons each) 70.00
+Crew and Passengers:
+15 Officers (15 minimum) 150.00
+55 Crew (50 minimum) 385.00
+24 Gunners (24 minimum) 168.00
+5 Marines 25.00
+5 Marine Battle Armor Troopers/Elementals 35.00
+10 Bay Personnel .00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+6 Small Pulse Laser Nose 2(18) -- -- -- 12 6.00
+6 Ultra AC/20(120 rounds) Nose 18(180)18(180) -- -- 96 114.00
+1 Medium NPPC Nose 9 9 9 9 135 1,800.00
+1 NL55 FL/R 6 6 6 6 170 2,200.00
+1 Kraken-T(10 msls) FL/R 10 10 10 10 100 2,440.00
+6 Large Pulse Laser FL/R 5(54) 5(54) -- -- 120 84.00
+6 Small Pulse Laser FL/R 2(18) -- -- -- 24 12.00
+5 LRM 20+ArtIV(54 rounds) FL/R 8(80) 8(80) 8(80) -- 60 128.00
+1 Barracuda-T(10 msls) AL/R 2 2 2 2 20 800.00
+6 Large Pulse Laser AL/R 5(54) 5(54) -- -- 120 84.00
+6 Small Pulse Laser AL/R 2(18) -- -- -- 24 12.00
+5 LRM 20+ArtIV(54 rounds) AL/R 8(80) 8(80) 8(80) -- 60 128.00
+6 Large Pulse Laser Aft 5(54) 5(54) -- -- 60 42.00
+6 Small Pulse Laser Aft 2(18) -- -- -- 12 6.00
+6 Ultra AC/20(120 rounds) Aft 18(180)18(180) -- -- 96 114.00
+1 Lot Spare Parts (1.00%) 1,000.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 1,109 100,000.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 2,363,354,136 C-Bills
+Battle Value: 35,849
+Cost per BV: 65,925.25
+Weapon Value: 16,547 (Ratio = .46)
+Damage Factors: SRV = 1,405; MRV = 1,142; LRV = 407; ERV = 127
+Maintenance: Maintenance Point Value (MPV) = 276,421
+(42,205 Structure, 190,225 Life Support, 43,991 Weapons)
+Support Points (SP) = 207,225 (75% of MPV)
+BattleForce2: Not applicable
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Knightmare |
+0 |
+4/26/2004 |
+|
+Nice job all around here. Even if the armor is relatively weak, the ships is so small that it really wouldn't matter what type you actually use. The speed is great. excellent for a partol/corvette class. The weapons suite was done well for a ship of this mass and it even has some of the amenities not usually seen on something this little such as, docking collars and small craft. The (SP) is good, and most importantly, that price is outstanding! Great work here, I'll take two dozen and a box of crimpets to go....
+cheers mate |
+|

@@ -1,0 +1,206 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Vehicle&ID=1905
+WAYBACK CAPTURE: 20110726090341
+FILE: pages/solaris7/s7_design_vehicle_1905.html
+TITLE: Aries Infantry Support Vehicle
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1905
+FRIDAY, APRIL 22, 2011
+202 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1905 ]
+Aries Infantry Support Vehicle
+Level: Custom Level 2 / 3076
+Technology: Inner Sphere  Tracked
+Tonnage: 45 Tons
+Designer: Warhawk
+Armory: Republic Armory Systems
+Faction Availability
+Type/Model: |
+Aries Infantry Support Vehicle |
+Tech: |
+Inner Sphere / 3085 |
+Config: |
+Tracked Vehicle |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+45 tons |
+Power Plant: |
+GM 225 XL Fusion |
+Cruise Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Armor Type: |
+ArcShield Maxi II |
+Armament:
+4 Mainfire Light Miniguns
+1 Mainfire Slaved Array
+1 Helga Series 9-Tube Multi-Missile Launcher
+1 Cyclops Eye Large Laser
+Manufacturer:    Republic Armory Systems
+Location:    Terra
+Communications System:    Republic Rover
+Targeting & Tracking System: Evil Eye Mark X
+Overview:
+Production of new equipment remains one of the needs of the nascent Republic of the Sphere. While the majority of their equipment has come about from battlefield salvage, the disparate and conflicting design histories has lead the Republic Armed Forces (RAF) to look for standardized equipment for their future needs. The Swords to Plows program implemented by Devlin Stone has further made the task difficult, especially with the recent lawsuit leveled against the Republic of the Sphere by Krupp Armament Works. The lawsuit contends that the Republic did not do enough to prevent damage to befall Krupp's factories in Europe and that the new programs of the Republic are causing a significant drop in their revenues. To remedy this problem, several concerned citizens created the new Republic Armory Systems (RAS) in North America to short-cut Krupp's lawsuit. Taking a good deal of inspiration from the original Terran Zodiac, the RAS design teams have developed several production designs to supplement RAF forces and some for export to non-Clan nations to make up their budget shortfalls. The first of the new equipment is named after the Ram. The new Aries Infantry Support Vehicle is built on the chassis of the venerable Goblin and looks set to become a standard infantry support vehicle for the RAF.
+Capabilities:
+With a quick licensing agreement with Johnston Industries in the Federated Suns, RAS secured the design plans for the upgraded Goblin from the late 3050's. Basing their new Aries on an existing design saved years from the design process and allowed them to begin producing the new tank after only four months of post processing. The chassis itself is fairly standard with tracks for all-terrain movement. In order to produce far more speed out of the chassis, in order for the Aries to keep up with modern combat elements, a GM 225 XL engine was fitted. While the XL engine is expensive, the higher top speed made it a valuable trade-off. The additional space of weaponry also made it well worth the expense.
+With the increased mass for weaponry due to the XL engine, the design team at RAS decided to focus on "fixing" some of the perceived faults of the old Goblin . Chief among them was the lack of long range weaponry. The addition of a Helga 9-tube MML with a two ton ammo bay gives the tank the ability to rain long range missiles and still have the ability to use short range missiles. The added benefit of using custom ammo loads also makes the system highly sought by the RAF; indeed it makes the MML system on the best pieces of salvage to come from the Jihad. Mounted in a new turret design mounted closer to the front of the Aries , the MML is joined by a Cyclops Eye Large Laser. The laser is best known for being mounted on the old Drillson hovertank and integrates well with the newly produced Evil Eye Mark X targeting system. Using a wrap-around setup in the lower turret ring, the Aries' gunner is able to look at a target and the turret will move to follow. The increased training time is well worth the added benefit of reduced time when selecting targets.
+Rounding out the turret mounted gear is a quad array of light machine guns. Mounting the same Mainfire models as seen on the Republic's Trajan , the Aries has a long ranged anti-infantry deterrent. The addition of the newly produced Mainfire Slaved Array system makes the machine guns better able to threaten enemy Battle Armor and even heavier vehicles with a deadly spray of machine gun fire. The combat ability of the array was one of the main concerns when selecting the heavier system. The final feature of the Aries is the larger Infantry bay. Up to four tons of infantry can be carried in the bay, enough for a Republic Battle Armor Squad. A full lance of Aries tanks can carry a full Battle Armor Platoon and still provide covering fire for the Platoon; this formation has proven to be very popular with the Triarii Defenders. The major complaint brought by many critics is the extremely light armor of the Aries . With the preponderance of advanced equipment already in the tank, the proposed Heavy Ferro-Fibrous armor just would not fit into the tank, at least without a major redesign. Armor protection is identical to the Succession Wars Goblin and was purchased from the rebuilding Aldis Industries and represents one of the few components actually built on Terra, other than the licensed chassis. The addition of CASE to protect against ammunition explosions, a valid concern given the large quantity of ammunition carried by the tank, gives it a bit more protection and allows for increased salvage. Indeed several Inner Sphere powers, most notably the Capellan Confederation makes use of the Aries due to battlefield salvage.
+Deployment
+Being the first vehicle off the Republic Armory Systems vehicle production line, the RAF has some high hopes on the success of the Aries . Already ordered by the RAF, supplemental orders by the Federated Suns (sending the tank in direct competition to the Goblin ) and by the Draconis Combine have catapulted sales of the vehicle. As more tanks come into service, the large infantry formations of the RAF have been happy to welcome the tank into their ranks. It is hoped by RAS that the sales of the Aries will main brisk enough to justify the high cost of the vehicle and to provide additional startup capital for other products on the newly constructed production lines.
+Type/Model: |
+Aries Infantry Support Vehicle |
+Mass: |
+45 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+25 pts Standard |
+0 |
+4.50 |
+Engine: |
+225 XL Fusion |
+2 |
+5.00 |
+Shielding & Trans Equip: |
+|
+0 |
+2.50 |
+Cruise MP: |
+5 |
+|
+|
+Flank MP: |
+8 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Cockpit & Controls: |
+0 |
+2.50 |
+Crew: |
+3 Members |
+0 |
+.00 |
+Turret Equipment: |
+|
+0 |
+1.50 |
+Armor Factor: |
+128 pts Standard |
+0 |
+8.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+5 |
+30 |
+|
+Left / Right Sides: |
+5 |
+24/24 |
+|
+Rear: |
+5 |
+20 |
+|
+Turret: |
+5 |
+30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+4 Light Machine Guns |
+Turret |
+0 |
+200 |
+5 |
+3.00 |
+1 MG Array |
+Turret |
+0 |
+|
+1 |
+.50 |
+1 MML-9 |
+Turret |
+0 |
+26/22 |
+3 |
+8.00 |
+1 Large Laser |
+Turret |
+8 |
+|
+1 |
+5.00 |
+CASE Equipment: |
+Body |
+|
+|
+1 |
+.50 |
+Infantry Bay |
+Body |
+0 |
+|
+1 |
+4.00 |
+TOTALS: |
+|
+8 |
+|
+13 |
+45.00 |
+Items & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+4,651,963 C-Bills |
+Battle Value: |
+819 |
+Cost per BV: |
+5,680.05 |
+Weapon Value: |
+353 / 353 (Ratio = .43 / .43) |
+Damage Factors:     |
+SRDmg = 18; MRDmg = 6; LRDmg = 0 |
+BattleForce2: |
+MP: 5T,    Armor/Structure: 0 / 5 |
+|
+Damage PB/M/L: 2/2/-,    Overheat: 0 |
+|
+Class: GM,    Point Value: 8 |
+|
+Specials: tran4 |
+Many thanks to Thunder for his assistance with the use of his HM Vee.
+User Reviews
+4/22/2011
+Thunder
+The problem with an infantry support vehicle, is the ease in which the vehicle can overshadow the infantry.
+Later models of this vehicle, having grown tired of the finicky Machine gun array which proved to be prone to jamming and excessive maintenance requirements, were rebuilt reducing the Machine guns to a pair of Light Machine Guns with half a ton of ammo, the space freed up in this operation allowed for the inclusion of the initially planned Heavy Ferro-Fibrous armor, and allowed the Laser to be upgraded to an ER variant. The Infantry were replaced with Monkeys armed with Chainsaws as that it was found that most clansmen have deep seated neurosis acquired during childhood rendering them markedly less effective on the battlefield when in the presence of said monkeys.
+4/22/2011
+5   l3lackhorse
+Yup. Love it!! I see it being used for more than just Infantry Support. Well done!!!!

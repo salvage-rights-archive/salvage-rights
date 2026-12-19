@@ -1,0 +1,159 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Vehicle&ID=2171
+WAYBACK CAPTURE: 20131208072253
+FILE: pages/solaris7/s7_design_vehicle_2171.html
+TITLE: Weasel (Scout Car) WES-H-5C
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #2171
+SUNDAY, JULY 14, 2013
+131 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=2171 ]
+Weasel (Scout Car) WES-H-5C
+Level: Custom Level 2 / 2750
+Technology: Inner Sphere  Hover
+Tonnage: 20 Tons
+Designer: Kosmonaut
+Armory: [B:DS] 2728: The Persei Cluster
+Weasel (Scout Car) WES-H-5C
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Hovercraft |
+Production Year: |
+2716 |
+Extinct By: |
+Never |
+Chassis: |
+Standard |
+Power Plant: |
+75 Fusion Engine |
+Cruising Speed: |
+86.4 km/h |
+Maximum Speed: |
+129.6 km/h |
+Armor: |
+Standard Armor |
+Armament: |
+2 ER Medium Lasers |
+1 TAG |
+1 Beagle Active Probe |
+1 Guardian ECM Suite |
+Manufacturer: |
+|
+Primary Factory: |
+|
+Communications System: |
+|
+Targeting and Tracking System: |
+|
+Overview
+Faction: Cygni Coalition
+Role: Recon / Electronic Warfare
+The latter years of the Second Colonial War saw an extensive electronics refit to the Weasel scout car, updating it for relevance on the new electronic battlefield. While it had previously served as a scout/striker hybrid, the newest generation shed weaponry for front-line ECM cover, abandoning the idea of being a serious threat to infantry. It now fills the role of a fast mover that can spot targets with its active probe and TAG and take advantage of its speed to keep the enemy's most important electronics under constant suppression.
+Technology Base: |
+Inner Sphere |
+20.00 tons |
+Chassis Config: |
+Hovercraft |
+Cost: |
+1,158,500 C-Bills |
+BV2: |
+514 |
+Tech Rating/Era Availability: |
+E/X-X-D |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+2.00 |
+Engine: |
+75 |
+Fusion Engine |
+3.00 |
+Cruise MP: |
+8 |
+Flank MP: |
+12 |
+Heat Sinks: |
+10 - Single (3 in engine) |
+0.00 |
+Control Equipment: |
+|
+1.0 |
+Lift Equipment: |
+|
+2.0 |
+Turret: |
+0.5 |
+Armor: |
+72 points - Standard Armor |
+4.50 |
+|
+|
+|
+Armor |
+|
+|
+Factor |
+Front: |
+|
+18 |
+Left/Right: |
+|
+14/14 |
+Turret: |
+|
+14 |
+Rear: |
+|
+12 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+TAG |
+T |
+0 |
+1 |
+1.00 |
+2 ER Medium Lasers |
+T |
+10 |
+2 |
+2.00 |
+Beagle Active Probe |
+BD |
+0 |
+2 |
+1.50 |
+Guardian ECM Suite |
+BD |
+0 |
+2 |
+1.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 2 |
+Points: 5 |
+8 |
+1 |
+1 |
+0 |
+0 |
+1 |
+0 |
+Structure: 1 |
+|
+Special Abilities: TAG, PRB, RCN, ECM, ENE |
+Created using Solaris Armor Werks Downloadable here

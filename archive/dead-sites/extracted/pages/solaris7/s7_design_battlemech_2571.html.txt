@@ -1,0 +1,346 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2571
+WAYBACK CAPTURE: 20071013230808
+FILE: pages/solaris7/s7_design_battlemech_2571.html
+TITLE: Muerta MRT-A1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2571
+WEDNESDAY, APRIL 14, 2004
+UPDATE: 1/4/2005
+112 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2571]
+|
+Muerta MRT-A1 |
+Level: |
+Custom Level 2 / 3058 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+65 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Marik |
+Inner Sphere |
+|
+Word of Blake |
+Inner Sphere |
+|
+Magistracy of Canopus |
+Periphery |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 26, 3056 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 260 |
+7T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+4 MP |
+Double Heat Sinks: |
+13 [26] |
+3T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+6.5 |
+12.5 |
+Head |
+3 |
+9 |
+Center Torso |
+21 |
+31/10 |
+L/R Torso |
+15 |
+21/9 |
+L/R Arm |
+10 |
+20 |
+L/R Leg |
+15 |
+25 |
+|
+MRT-A1 |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+RA |
+3 |
+7 |
+2 |
+Medium Pulse Laser |
+RA |
+2 |
+4 |
+1 |
+Light Gauss Rifle |
+LA |
+5 |
+12 |
+1 |
+Ammo (Light Gauss Rifle) 16 |
+LA |
+1 |
+1 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+2 |
+Machine Gun |
+RT |
+2 |
+1 |
+2 |
+Double Heat Sink |
+LT |
+6 |
+2 |
+1 |
+Ammo (Machine Gun) 100 |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+RL |
+2 |
+2 |
+2 |
+Jump Jets |
+LL |
+2 |
+2 |
+|
+Totals |
+|
+28 |
+30 |
+MRT-AX |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+RA |
+3 |
+7 |
+2 |
+Medium Pulse Laser |
+RA |
+2 |
+4 |
+1 |
+LB 10-X AC |
+LA |
+6 |
+11 |
+2 |
+Ammo (LB 10-X AC) 10 |
+LA |
+2 |
+2 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+2 |
+Machine Gun |
+RT |
+2 |
+1 |
+2 |
+Double Heat Sink |
+LT |
+6 |
+2 |
+1 |
+Ammo (Machine Gun) 100 |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+RL |
+2 |
+2 |
+2 |
+Jump Jets |
+LL |
+2 |
+2 |
+|
+Totals |
+|
+30 |
+30 |
+MRT-AD |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+2 |
+Medium Pulse Laser |
+RA |
+2 |
+4 |
+1 |
+Double Heat Sink |
+RA |
+3 |
+1 |
+1 |
+Rotary AC/5 |
+LA |
+6 |
+10 |
+3 |
+Ammo (Rotary AC/5) 20 |
+LA |
+3 |
+3 |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+2 |
+Machine Gun |
+RT |
+2 |
+1 |
+2 |
+Double Heat Sink |
+LT |
+6 |
+2 |
+1 |
+Ammo (Machine Gun) 100 |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+RL |
+2 |
+2 |
+2 |
+Jump Jets |
+LL |
+2 |
+2 |
+|
+Totals |
+|
+36 |
+30 |
+|
+Overview: |
+So impressed was the renouned engineer, Alecia Klipstine, with the Nobori-Nin B, that she stripped her ThunderBolt down to its chasis, and (over the next three years) re-built it, in the image of the Clan 'Mech. Both Marik, and WoB were impressed by her success in design, and function. They offered her a contract to build the 65 ton MRT-A1 Muerta at the Keystone plant within the Marik Commonwealth. After much negotiation, she agreed. |
+Capabilities: |
+The MRT-A1 Muerta design was configured after Clan Nova Cat's "Nobori-Nin" (known as the "Huntsman" among the Clans). The InnerSphere variant is nearly 30 percent larger than its Clan cousin, gaining in armor protection, what it lost in speed. The weapon structure has been augmented with newer technologies, in the hope to lessen the gap between: the limited InnerSphere weaponry, and the superior Clan equivalents. The Clan autocannon in the left arm, was matched with the Imperator, Light Gauss Cannon, and a ton of ammunition. The remaining weapons were matched up, one for one. The Clan built ER PPC in the opposite arm, was matched with the Fusigon Model XI ER PPC. Rounding out the Muerta's short-range weaponry are a pair of Intek Medium Pulse Lasers, and a pair of reliable LFN Linblad Machine Guns for anti-infantry. The MRT-A1 Muerta is a well rounded 'Mech with the ability to manage its heat through the rear finlike radiator. |
+Configuration / Variants: |
+The insufficient availability of the Light Gauss Cannons to fill the orders for this 'Mech, has forced the Keystone engineers to offer a variant with a Imperator Code Red LB 10-X AC. One ton of ammunition is added to give the AutoCannon more staying power.
+[ci. 3060: Two Lances of these mecha, which have been appropriated for the Star League Armed Forces, have shown up recently at New Avalon where it is believed that the NAIS engineers are attempting to replace the LGR in the left arm with one of their own RAC's. It is assumed that more ammunition would be added to support the new AutoCannon. The recent shipment of Exostar ER Large Lasers has lead us to believe that the ER PPC is to also be replaced, probably in an attempt to handle the additional heat from the RAC. Two extra Freezers would probably also be added to help minimize heat buildup.] |
+Battle History: |
+[Pending] |
+Deployment: |
+This 'Mech is currently being fielded in Marik space with an agreed apon number going, to fill out the Magistracy of Canopus military, where Alecia was born, and educated. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+4/14/2004 |
+|
+Nice design with long and close range firepower and with energy weapons as main weapons to stay on the field longer.
+I really like the FS version with the ER LL and the RAC/5. I think they get together well. |
+Lonely Coyote |
+0 |
+4/14/2004 |
+|
+Can do! |
+Warhawk |
+0 |
+4/14/2004 |
+|
+A pretty good design, but one question is left to ask: how did House Marik acquire the RAC? You did mention in the fluff several possible solutions, but something more concrete really is needed to explain it better. The model with the LB-X cannon is well within the parameters of a WoB or Marik design. Another possible modification would be to replace the RAC with a LGR, which is more in keeping with the Marik mindset. |
+|

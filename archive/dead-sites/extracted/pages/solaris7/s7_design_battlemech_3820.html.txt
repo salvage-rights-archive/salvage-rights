@@ -1,0 +1,219 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3820
+WAYBACK CAPTURE: 20080421052954
+FILE: pages/solaris7/s7_design_battlemech_3820.html
+TITLE: Stalking Spider SSP-1X
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3820
+FRIDAY, MAY 20, 2005
+250 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3820]
+Stalking Spider SSP-1X |
+Level: |
+Custom
+Level 1
+/ 3067 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+50
+Tons |
+Designer: |
+Slayer
+|
+Armory: |
+Assault Technologies Ltd.
+|
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE FEBRUARY
+3, 3067 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Stalking Spider J |
+Tech: |
+Inner Sphere / 3025 |
+Config: |
+Quad BattleMech |
+Rules: |
+Level 1, Standard design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Standard |
+Power Plant: |
+200 Nissan Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+1 PPC
+2 Medium Lasers
+1 SRM 4
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+Another Clan mech with much potential.   The only big change is the lose of range, hey ER PPCs arn't cheep, and cheep is the goal.   We consolidated the two SRMs into one.
+Type/Model: |
+Stalking Spider J |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+91 pts Standard |
+0 |
+5.00 |
+Engine: |
+200 |
+6 |
+8.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+20 Single |
+12 |
+10.00 |
+(Heat Sink Loc: 1 HD, 1 LFL, 1 RFL, 2 LT, 2 RT, 1 CT, 2 LRL, 2 RRL)
+Gyro: |
+|
+4 |
+2.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Leg Act: |
+Hip + UpLeg + LowLeg + Foot |
+16 |
+.00 |
+Armor Factor: |
+152 pts Standard |
+0 |
+9.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+17 |
+|
+Center Torso (Rear): |
+|
+6 |
+|
+L/R Side Torso: |
+12 |
+15/15 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Front Leg: |
+12 |
+20/20 |
+|
+L/R Rear Leg: |
+12 |
+20/20 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 PPC |
+RT |
+10 |
+|
+3 |
+7.00 |
+2 Medium Lasers |
+LT |
+6 |
+|
+2 |
+2.00 |
+1 SRM 4 |
+LT |
+3 |
+25 |
+2 |
+3.00 |
+(Ammo Loc: 1 LT)
+TOTALS: |
+|
+19 |
+|
+50 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+16 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+3,415,000 C-Bills |
+Battle Value: |
+900 |
+Cost per BV: |
+3,794.44 |
+Weapon Value: |
+995 / 995 (Ratio = 1.11 / 1.11) |
+Damage Factors:     |
+SRDmg = 18; MRDmg = 8; LRDmg = 2 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 4/4 |
+|
+Damage PB/M/L: 3/3/1,    Overheat: 0 |
+|
+Class: MM,    Point Value: 9 |
+Created with HeavyMetal Pro
+|
+User Reviews
+5/21/2005
+Ice Hellion
+Way too slow for a medium 'Mech (even more since it cannot jump) and unable to compete against the original Stalking Spider.
+Why is your armory designing such a 'Mech? If they have been in business since 3025 on New Avalon, they should have access to a better technology. Maybe a bit of fluff could explain it better.

@@ -1,0 +1,442 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=15116
+WAYBACK CAPTURE: 20110513034410
+FILE: pages/solaris7/s7_design_battlemech_15116.html
+TITLE: Pisces PIC-XII
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15116
+TUESDAY, MAY 10, 2011
+108 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15116 ]
+Pisces PIC-XII
+Level: Custom Level 2 / 3067
+Era [Rules]: Clan Invasion [Introductory]
+Technology: Inner Sphere  Biped
+Tonnage: 55 Tons
+Designer: Mechwarrior Hajime Saito
+Armory: Wolfsbane Mechworks
+Pisces PIC-XII
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3067 |
+Extinct By: |
+Never |
+Chassis: |
+Orguss Stinger Endo-Steel |
+Power Plant: |
+Defiance 275 Light Fusion Engine |
+Cruising Speed: |
+53.75 km/h |
+Maximum Speed: |
+86.0 km/h |
+Jump Jets: |
+Geotec 300 |
+Jump Capacity: |
+120 meters |
+Armor: |
+ProtecTech 5 Standard |
+Armament: |
+18.0 tons of pod space. |
+1 Improved C3 Computer |
+Manufacturer: |
+Wolfsbane Mechworks |
+Primary Factory: |
+Outreach |
+Communications System: |
+Pauley-Bronson Z |
+Targeting and Tracking System: |
+Angst Clear View 2A |
+Overview
+The Pisces is the twelfth and final mech in the Zodiac Series produced by Wolfsbane Mechworks.
+Pisces is said to represent the fish that the goddess Aphrodite and her son Eros transformed into to escape the monster Typhon in Greek mythology. According to the legend, they were tied together with a cord so they would not become separated. As a result, Jonathan Wolf designed the Pisces as a mech to be used by a team of mechwarriors, who would all be tied together by a C3i system to aid each other in their objectives.
+In order to allow for more flexibility in choosing which variants a team can use on a given mission, the Pisces was made an Omnimech.
+Capabilities
+The capabilities of each variant of the Pisces were designed to mirror the capabilities and weaponry of infantry special forces units. Properly piloted and coordinated, a team of six Pisces mechs is more than a match for any sized target, even a mighty assault mech.
+All Pisces variants are equipped with jump jets for maximum mobility. A C3i system serves to tie the team of Mechwarriors together into a coordinated group. How Jonathan Wolf acquired the C3i systems is something of a mystery, although recent events might shed light on that facet of the mech's construction (see Deployment , below).
+The primary version of the Pisces was intended to perform well at just about any task, though not excelling in any one area. Pulse lasers were chosen as the primary armament for this mech both for their accuracy and the fact that their rapid-fire laser pulses mirror the rapid-firing weapons typically used by special forces squads. Two ER Medium Lasers provide some medium range combat capability as well.
+The Squad Support variant is intended to mimic the capabilities of a heavy weapons trooper in a special forces unit. Just as such troopers typically carry a machine gun as a squad support weapon, this variant carries an RAC/5 to bring heavy firepower to bear against an enemy mech. An ER Large Laser serves as a backup weapon in the event that the autocannon runs dry.
+The Sniper variant is the long range support configuration. Jonathan Wolf, never as enamored with LRM-equipped long range support units as some in the Inner Sphere militaries, gave the Sniper variant direct fire weapons instead. An ER PPC and an ER Large Laser tied into a targeting computer provide deadly accurate firepower from a long distance, allowing the pilot to take quick and decisive action against any threat to his squadmates.
+The Electronic Warfare configuration is designed as a "bloodhound" mech, armed with an Active Probe to hunt down hidden mechs and an ECM to jam the target's communications. A Large Pulse Laser, two ER Medium Lasers and two Machine Guns make the mech a threat to just about any type of opposition it might encounter, be it infantry or mech. As a last resort, the pilot can use the mech's TAG laser to call in an artillery strike should a foe be too powerful to overcome.
+Finally, the Heavy Support variant is intended to be as hard-hitting as the Pisces' size will allow. An Ultra AC-10 gives the machine as much firepower as a Class 20 autocannon when it fires at double rate. Two ER Medium Lasers serve as backup weapons and add to the mech's already impressive hitting power.
+Deployment
+The most recent mech constructed in the Zodiac Series, the Pisces has so far attracted some interest from the Draconis Combine, who wishes to equip at least one DEST unit with the mech, and the Capellan Confederation, whose Death Commandos have shown an interest in the machine. Should test runs with these units prove successful, it seems likely that more elite units will adopt the Pisces.
+In addition, Comstar might be fielding these mechs in the Com Guards as part of a deal with Wolfsbane Mechworks. Scuttlebutt among Inner Sphere intelligence communities says that a civilian Jumpship bearing the insignia of Wolfsbane Mechworks recently left Outreach carrying several Overlord -class Dropships, which scans indicated were fully loaded with Battlemechs. The ship made a coreward jump; however, that was the last anyone heard of it until it returned to Outreach, sans dropships. Several months later, on Tukayyid, Com Guard forces were observed conducting combat exercises in the new Pisces mechs. If the two incidents are linked, it's possible that the Com Guards now have at least three Level III units worth of Pisces battlemechs, a development that the Word of Blake is none too pleased about. Speculation is that Wolfsbane Mechworks offered the mechs to Comstar at a steep discount in exchange for the C3i computers.
+Technology Base: |
+Inner Sphere |
+55 tons |
+Chassis Config: |
+Biped |
+Cost: |
+10,914,906 C-Bills |
+BV2: |
+856 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Endo-Steel |
+3.0 |
+Internal Locations: 5 LT, 5 RT, 2 LA, 2 RA |
+Engine: |
+275 |
+Light Fusion Engine |
+12.0 |
+Walking MP: |
+5 |
+Running MP: |
+8 |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 2 LL, 2 RL |
+2.0 |
+Heat Sinks: |
+10 (20) - Double (10 in engine) |
+0.0 |
+Gyro: |
+Standard |
+3.0 |
+Cockpit: |
+Standard |
+3.0 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: |
+184 points - Standard |
+11.5 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+18 |
+27 |
+Center Torso (rear): |
+|
+8 |
+R/L Torso: |
+13 |
+20 |
+R/L Torso (rear): |
+|
+6 |
+R/L Arm: |
+9 |
+18 |
+R/L Leg: |
+13 |
+26 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Improved C3 Computer |
+CT |
+0 |
+2 |
+2.5 |
+Configuration Prime |
+Cost: |
+11,882,300 C-Bills |
+BV2: |
+1,409 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Large Pulse Laser |
+RA |
+10 |
+2 |
+7.0 |
+Medium Pulse Laser |
+RT |
+4 |
+1 |
+2.0 |
+ER Medium Laser |
+RT |
+5 |
+1 |
+1.0 |
+Medium Pulse Laser |
+LT |
+4 |
+1 |
+2.0 |
+ER Medium Laser |
+LT |
+5 |
+1 |
+1.0 |
+Improved C3 Computer |
+CT |
+0 |
+2 |
+2.5 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Heat Sinks: |
+15 (30) |
+5.0 |
+Heat Sink Locations: 1 LT, 1 RT, 2 LA, 1 RA |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 2 LL, 2 RL |
+2.0 |
+Configuration Squad Support |
+Cost: |
+11,885,072 C-Bills |
+BV2: |
+1,618 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Rotary AC/5 |
+RA |
+6 /shot |
+6 |
+10.0 |
+ER Large Laser |
+LA |
+12 |
+2 |
+5.0 |
+Improved C3 Computer |
+CT |
+0 |
+2 |
+2.5 |
+2 @Rotary AC/5 (40) |
+RA |
+-- |
+2 |
+2.00 |
+@Rotary AC/5 (20) |
+RT |
+-- |
+1 |
+1.0 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA+LA+H    R: SH+UA |
+Heat Sinks: |
+10 (20) |
+0.0 |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 2 LL, 2 RL |
+2.0 |
+Configuration Sniper |
+Cost: |
+11,990,509 C-Bills |
+BV2: |
+1,655 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+ER PPC |
+RA |
+15 |
+3 |
+7.0 |
+ER Large Laser |
+LA |
+12 |
+2 |
+5.0 |
+Targeting Computer |
+RT |
+-- |
+3 |
+3.0 |
+Improved C3 Computer |
+CT |
+0 |
+2 |
+2.5 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA+LA+H    R: SH+UA |
+Heat Sinks: |
+13 (26) |
+3.0 |
+Heat Sink Locations: 1 LT, 1 LA, 1 RA |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 2 LL, 2 RL |
+2.0 |
+Configuration Electronic Warfare |
+Cost: |
+12,662,175 C-Bills |
+BV2: |
+1,425 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Machine Gun |
+RA |
+0 |
+1 |
+0.5 |
+ER Medium Laser |
+RA |
+5 |
+1 |
+1.0 |
+Machine Gun |
+LA |
+0 |
+1 |
+0.5 |
+ER Medium Laser |
+LA |
+5 |
+1 |
+1.0 |
+Beagle Active Probe |
+RT |
+0 |
+2 |
+1.5 |
+Large Pulse Laser |
+RT |
+10 |
+2 |
+7.0 |
+Guardian ECM Suite |
+LT |
+0 |
+2 |
+1.5 |
+ER Medium Laser |
+LT |
+5 |
+1 |
+1.0 |
+Improved C3 Computer |
+CT |
+0 |
+2 |
+2.5 |
+TAG |
+HD |
+0 |
+1 |
+1.0 |
+@MG (1/2) (100) |
+RA |
+-- |
+1 |
+0.5 |
+@MG (1/2) (100) |
+LA |
+-- |
+1 |
+0.5 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Heat Sinks: |
+12 (24) |
+2.0 |
+Heat Sink Locations: 1 LA, 1 RA |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 2 LL, 2 RL |
+2.0 |
+Configuration Heavy Support |
+Cost: |
+11,894,759 C-Bills |
+BV2: |
+1,470 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Ultra AC/10 |
+RA |
+8 /shot |
+7 |
+13.0 |
+2 ER Medium Lasers |
+LA |
+10 |
+2 |
+2.0 |
+Improved C3 Computer |
+CT |
+0 |
+2 |
+2.5 |
+3 @Ultra AC/10 (30) |
+RT |
+-- |
+3 |
+3.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA+LA+H    R: SH+UA |
+Heat Sinks: |
+10 (20) |
+0.0 |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 2 LL, 2 RL |
+2.0 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+Design Updated on 5/11/2011 5:41:12 PM
+5/11/2011
+Ice Hellion
+Nice concept.
+For the Sniper, I would have used a Gauss Rifle but ER PPC and ER Large Laser are also good.
+5/11/2011
+Warhawk
+The only real issue with the 'Mech is the C3i computer. A bit tough to get ahold of, unless you're selling to ComStar or you're Wobbie backed.
+That said, the variants are nicely done.
+5/11/2011
+Mechwarrior Hajime Saito
+Good point. I'll put something in the fluff to explain that.

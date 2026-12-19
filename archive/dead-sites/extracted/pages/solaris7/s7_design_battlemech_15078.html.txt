@@ -1,0 +1,171 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=15078
+WAYBACK CAPTURE: 20110726090335
+FILE: pages/solaris7/s7_design_battlemech_15078.html
+TITLE: Commando COM-2MX
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15078
+WEDNESDAY, APRIL 20, 2011
+183 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15078 ]
+Commando COM-2MX
+Level: Custom Level 1 / 3025
+Era [Rules]: Succession Wars [Introductory]
+Technology: Inner Sphere  Biped
+Tonnage: 25 Tons
+Designer: Myrmidon
+Armory: Weapons by Maserati Design
+Faction Availability
+COM-2MX Commando
+Chassis: Coventry Metal Works
+Power Plant: GM 150
+Cruising Speed: 64 kph
+Maximum Speed: 97
+kphJump Jets: none
+Jump Capacity: none
+Armor: Lexington Limited
+Armament:
+1 PPC
+Manufacturer: Coventry Defense Conglomerate
+Primary Factory: Coventry
+Communications System: TharHes Crystal Flower RG-2
+Targeting and Tracking System: TharHes Star Shark
+Overview:
+The Commando has long been a jealously guarded secret by the
+Lyran Commonwealth, who had by and large prevented the Commando from
+being spread to the Star League Defense Force and subsequently
+further across the Inner Sphere. Though presently serving as a light
+scout and barrage vehicle, the prototype of the Commando called for a
+large laser in the right arm as its primary weapon, and was
+ostensibly a sniper model of some variety. The lubricant breakdown
+issue was rectified by the introduction of the Thunderbolt , whose
+large laser coexisted with its right-hand actuator, and finally the
+revision of the Panther to its -9R variant, with its arm-mounted PPC.
+A captured Kurita Panther was analyzed in detail, and indirectly led
+to the revivial of the original Commando prototype as a variant of
+the now-common 2D model of the machine.
+Capabilities:
+The Commando is regarded for its service as a light barrage
+vehicle and scout, a potent 25-ton machine that hits well above its
+weight thanks to its array of missile launchers. However, the machine
+is only modestly armored for its size, and on top of that, is
+vulnerable to ammunition explosions thanks to the 190 missiles stored
+in its compact frame. While the Commando 's weapons were powerful and
+wisely spread out, they also required the machine to close to
+uncomfortably close ranges to use them. In response, analyses of
+captured Panther s and off-the-shelf Thunderbolt s led to the
+development of new actuators and lubricants that could withstand both
+the strain and the heat load of an arm-mounted weapon. Originally,
+the design staff had intended to rebuild the prototype, installing a
+large laser in place of the SRM-4 launcher and medium laser, but the
+machine was unbalanced as a result. Instead, they opted to remove all
+the 'Mech's weapons, and install a heavy PPC in its place instead.
+This grants this version of the Commando a much more powerful punch
+at range, but it sacrifices heat economy to do so, and is poorly
+equipped for combat at close range as a result. The end result is a
+machine that is a suitable complement for the stock Commando , but
+cannot afford to wander far from its partner. The PPC handily opens
+holes for the -2D's missiles to exploit, and against other light
+'Mechs the -2MX can pound down most opposition in two or three shots.
+Deployment:
+Given the nature of Commandos to work in pairs, it is almost
+mandatory that this Commando is deployed alongside a -2D variant. Few
+of these particular Commandos have been seen, as they work best from
+surprise, and to hit at ranges that are not expected of a 25-ton
+light 'Mech. Tests are currently underway on the Marik border, as the
+Kuritans' signature light 'Mechs, the Panther and the Jenner , could
+give this particular model of the Commando serious problems.
+Known Variants:
+A variant that exchanges the PPC and a heat sink for the original
+large laser and jump jets is said to exist, as well as another
+carries increased armor instead of the jets, and an array of machine
+guns to boot. The latter variants are so rare, however, that they
+show up in most targeting and tracking computers as a COM-1A.
+“ Steiner's people asked us to take a look at the Commando , and see what we could do with it. We got the prototype blueprints, as well as their analyses of the machine and the Panther and the Thunderbolt . They didn't care for our easy solution, which involved just hacking the hand right off and sticking the PPC on instead, like the Vindicator . While I figure whatever worked just fine for the Capellans should do for us, they weren't having any of that. No-go with copying the Griffin or BattleMaster either, and just having it carried in the hand. No, both hands free for melee and other duties, they said. Bother. We finally caved and wrapped the right arm in a cooling jacket, stuck the recoil compensator underneath it, and there they went, happy as clams. Honestly, all that trouble and they could have just gotten themselves more Griffin s.” - Astech Michael Clayworth
+COM-2MX Commando
+Technology Base: - Inner Sphere - Level 1
+Equipment
+|
+Mass
+|
+Internal Structure:
+Engine: GM 150
+Walking MP: 6
+Running MP: 9
+Jumping MP: 0
+Heat Sinks: 11
+Gyro:
+Cockpit
+Armor Factor: 64
+|
+2.5
+5.5
+1
+2
+3
+4
+|
+|
+Internal
+Structure
+|
+Armor
+Value
+|
+Head
+Center Torso
+Center Torso (rear)
+R/L Torso
+R/L Torso (rear)
+R/L Arm
+R/L Leg
+|
+3
+8
+6
+4
+6
+|
+6
+8
+4
+6
+3
+6
+8
+|
+Weapons and Ammo
+|
+Location
+|
+Critical
+|
+Tonnage
+|
+|
+PPC
+|
+RA
+|
+3
+|
+7
+|
+|
+User Reviews
+4/26/2011
+Myrmidon
+Thank you all for your input.
+@jadedtoxicpixie: It held up well when it had the advantage of surprise or open terrain, but in the game tests fared less well when the usual Commando favorites of hills or cities came into play. You are correct in that it has handed Marik machines their butts to them, though, and has been neatly two-shotting most of the common 20-tonners. Sadly you are also right with the possible size issues later. There is another Lyran machine coming in the spirit of the COM.
+@Greywolf79: The machine is more a take on the original 1A rather than the beloved 2D variant, so I understand how it doesn't feel right. I can only think of the Pack Hunter as a PPC-only 'Mech though. Others like the Jackal at least had supporting missiles and such. Thank you for your approval on the fluff, I strive for near-TRO quality fluff content. :)
+4/21/2011
+Ice Hellion
+A nice Steiner Panther design.
+4/21/2011
+jadedtoxicpixie
+Nice Commando-Panther cross. I suspect it would make a decent Jenner-Panther hunter, tbh - fast enough not to get run ragged by the Jenner and with better weapons brackets and a hole punch that'll open one right up. Same range as the Panther but enough speed to be that much harder to hit which should balance out the better armour on the Kurita machine...
+Would also work nicely on the other border, against Marik Hermes'. They can't snipe with the AC-5, and with comparable speed would find it hard to bring their ML into play.
+Good idea from the Steiner design team. Sadly, when it hits the field it'll likely bloat out to 100 tons and die under its own weight :D
+4/20/2011
+4   Greywolf79
+I just dont see it as a COM variant. It is a nice machine over all, but there are several machines out there with a PPC/ERPPC as only weapon (even for the clans). Just does not feel like a Commando, more like a mini-Panther. But overall a nice 3025 era disposable semi-fast unit.
+Nice overall design. I might use some in a set up I have in mind. Good fluff.

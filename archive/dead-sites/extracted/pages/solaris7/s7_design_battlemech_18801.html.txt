@@ -1,0 +1,133 @@
+SOURCE: http://www.solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18801
+WAYBACK CAPTURE: 20140113073917
+FILE: pages/solaris7/s7_design_battlemech_18801.html
+TITLE: Thunder God
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18801
+SATURDAY, JANUARY 11, 2014
+64 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18801 ]
+Thunder God
+Level: Custom Level 3 / 3085
+Era [Rules]: All Eras (non-canon) [Experimental Tech]
+Technology: Clan  Biped
+Tonnage: 80 Tons
+Designer: boomboom517
+Armory: Clan Vengeful Wolverine
+Faction Availability
+Thunder God
+Mass: 80 tons
+Tech Base: Clan
+Chassis Config: Biped Omnimech
+Rules Level: Experimental Tech
+Era: All Eras (non-canon)
+Tech Rating/Era Availability: E/X-E-E-A
+Production Year: 0
+Cost: 6,905,250 C-Bills
+Battle Value: 1,089
+Chassis: Unknown Standard
+Power Plant: Unknown 240 Fusion Engine
+Walking Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Jump Jets: Unknown
+Jump Capacity: 0 meters
+Armor: Unknown Standard Armor
+Armament:
+39.0 tons of pod space.
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard                     122 points                8.00
+Engine:             Fusion Engine                240                      11.50
+Walking MP: 3
+Running MP: 5
+Jumping MP: 0
+Heat Sinks:         Double Heat Sink             10(20)                    0.00
+Heat Sink Locations: 1 CT
+Gyro:               Standard                                               3.00
+Cockpit:            Standard                                               3.00
+Actuators:      L: SH+UA    R: SH+UA
+Armor:              Standard Armor               AV - 247                 15.50
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     25           40
+Center Torso (rear)                  10
+L/R Torso     17           26
+L/R Torso (rear)                  8
+L/R Arm     13           26
+L/R Leg     17           34
+================================================================================
+Loadout Name: Prime                                          Cost: 9,031,500
+Tech Rating/Era Availability: F/X-X-F-A                       BV2: 1,329
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+CASE Locations: LT, RT                                                 0.00
+CASE II Locations: 1 LT, 1 RT                                          1.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Thumper                                      RT/RA     6         5/10     15.00
+Thumper                                      LT/LA     6         5/10     15.00
+2 ER Small Pulse Lasers                      RL        6         2         3.00
+2 ER Small Pulse Lasers                      LL        6         2         3.00
+@Thumper (20)                                RT        -         1         1.00
+@Thumper (20)                                LT        -         1         1.00
+Free Critical Slots: 11
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      8    Points: 13
+3          5       2       0       0      4     1   Structure:  6
+Special Abilities: OMNI, ARTT, CASEII, CASE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: Configuration A                                Cost: 10,212,750
+Tech Rating/Era Availability: F/X-X-F-A                       BV2: 1,917
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+CASE Locations: LT, RT                                                 0.00
+CASE II Locations: 1 LT, 1 RT                                          1.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Arrow IV Missile                             RT/RA     10        2/10     12.00
+Arrow IV Missile                             LT/LA     10        2/10     12.00
+2 ER Small Pulse Lasers                      RL        6         2         3.00
+2 ER Small Pulse Lasers                      LL        6         2         3.00
+@Arrow IV (Homing) (20)                      RT        -         4         4.00
+@Arrow IV (Homing) (20)                      LT        -         4         4.00
+Free Critical Slots: 11
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      8    Points: 19
+3          5       2       0       0      4     1   Structure:  6
+Special Abilities: OMNI, ARTAC, CASEII, CASE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: Configuration B                                Cost: 9,622,125
+Tech Rating/Era Availability: F/X-X-F-A                       BV2: 1,685
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+CASE Locations: LT                                                     0.00
+CASE II Locations: 1 LT                                                0.50
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER Large Pulse Laser                         LA        13        3         6.00
+ER Medium Pulse Laser                        LA        6         2         2.00
+Sniper                                       RT/RA     10        10/10    20.00
+Micro Pulse Laser                            HD        1         1         0.50
+2 ER Small Pulse Lasers                      RL        6         2         3.00
+2 ER Small Pulse Lasers                      LL        6         2         3.00
+@Sniper (40)                                 LT        -         4         4.00
+Free Critical Slots: 14
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      8    Points: 17
+3          4       2       1       0      4     2   Structure:  6
+Special Abilities: OMNI, ARTS, CASEII, CASE, SRCH, ES, SEAL, SOA
+Fluff to come.
+User Reviews
+1/11/2014
+Ice Hellion
+An Artillery 'Mech, something quite difficult to imagine for any Clan.
+Especially when you can make a 'Mech at 55 tons that cost less than half, which means that for a little less than this price you can get the same firepower or more.

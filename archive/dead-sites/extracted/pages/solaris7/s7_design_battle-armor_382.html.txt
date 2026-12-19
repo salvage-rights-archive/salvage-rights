@@ -1,0 +1,57 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=BattleArmor&ID=382
+WAYBACK CAPTURE: 20110513034334
+FILE: pages/solaris7/s7_design_battle-armor_382.html
+TITLE: Clan AP Gauss Field Fun Infantry Motorized
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #382
+WEDNESDAY, MAY 04, 2011
+119 DOWNLOADS
+[ http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=382 ]
+Clan AP Gauss Field Fun Infantry Motorized
+Level: Custom Level 2 / 3076
+Technology: Clan PA(L) Humanoid
+Designer: Thunder
+Armory: Things And Stuff
+Faction Availability
+Clan AP Gauss Field Fun Infantry
+Notable unit: Oh God They're everywhere! ~Final Words of the last Star Adder Khan
+Transport Weight : 80.25 tons  (5.25 for the men. 75 for 2 AP Gauss and 2 tons of ammo for each man.)
+Equipment:
+Primary weapon: Improvised Clubs
+Secondary weapon: N/A
+Armor: N/A
+Battle Value: 966
+Cost: 500,000
+Notes : 50 AP Gauss Rifles with 1 ton of ammo each.  Each AP gauss rifle requires .5 men to operate.
+Platoon Type (specialty) : Motorized Field Gun (Sending massive waves of hypervelocity metal down range)
+Ground MP : 3 (Move or shoot with the field guns. Field Guns must declare a facing when firing)
+Platoon size (Squad/Platoon): 25 (5/5)
+Armor Divisor: 1
+To-hit Modifier (range in hexes):
+Range
+|
+0 |
+Modifier |
+0 |
+Maximum Weapon Damage (Damage in men) (Whatever that means)
+Men |
+Damage |
+25 |
+1 |
+1-24 |
+0 |
+Overview:
+There is good reason why we don't hear from Clan space anymore.  The Blood Spirits have taken it all over. At last reports they were slowly losing their home world of York, but eventually they decided they've had enough.  Unlike other clans the Blood Spirits trained their civilian castes at least a little bit in the warrior ways.  Nominally this was to foster the espirit de corps they are supposedly renowned for.  In reality it gave them the biggest reserve army in the entire Kerensky cluster.  And boy did they use it...
+Capabilities:
+At first glance there is nothing to distinguish a Blood Spirit reserve platoon from a common mob.  No attempt was made to issue uniforms or rifles, that would just add to the cost after all.  Instead these reservist are expected to use whatever they can find or scavenge and go out to face battlemechs.  The only reason this proposition is not completely foolhardy (If you though I was going to say suicidal, I have news for you.  It is.) is the inclusion of uncountable numbers of AP Gauss rifles pressed into service of the Clan.  Barely trained civilians are expected to mount these weapons on whatever is available, common passenger vehicles being the most common method there of, and attack.  This they tend to do quite well actually.  Few things speak with authority so much as 50 AP Gauss rifles being fired at a single target.  Battle Armor and Vehicles simply melt. Light Mechs crumple, Heavy mechs disintegrate if caught in a cross fire.
+And then the Author fell through his own Loophole
+User Reviews
+Design Updated on 5/4/2011 11:45:48 PM
+5/4/2011
+Donteras
+I think the ton of ammo is for the whole platoon. That means each trooper only (!) has to carry 40 kilos of ammo, allowing 1.6 rounds of fire. That means that 15 troopers get to fire both guns and 10 troopers only get to fire one. Of course I could be misinterpreting things here, especially since it seems to be implied that the troopers all have vehicles of some sort.
+EDIT: A ton of ammo each?!? Ok, even 80 kilos is a bit much. One of my coworkers and I had to move metal bars weighing about that much, and even with two of us, it was quite a struggle. And that is not even counting the weight of the weapons!
+5/4/2011
+jadedtoxicpixie
+That's impressively broken!
+Just how does anyone carry a ton of Gauss Rifle and two tons of ammo, anyway... I can see hordes of infantry with shopping trolleys, each with two AP Gauss bolted on top and a ton of ammo in the tray :D

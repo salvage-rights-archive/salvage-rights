@@ -1,0 +1,420 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2382
+WAYBACK CAPTURE: 20071012143438
+FILE: pages/solaris7/s7_design_battlemech_2382.html
+TITLE: Justicar JUC-O
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2382
+SATURDAY, MARCH 06, 2004
+UPDATE: 12/28/2004
+171 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2382]
+|
+Justicar JUC-O |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+User A.R. (3) |
+Armory: |
+Hannover Mekwerken |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE SEPTEMBER 19, 3060 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+4 MP |
+Double Heat Sinks: |
+12 [24] |
+2T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Ferro-Fibrous |
+Tons |
+4 |
+12.5 |
+Head |
+3 |
+9 |
+Center Torso |
+23 |
+34/11 |
+L/R Torso |
+16 |
+23/6 |
+L/R Arm |
+12 |
+24 |
+L/R Leg |
+16 |
+32 |
+|
+Primary |
+Battle Value: |
+2009 |
+|
+C-Bill Cost: |
+9,779,219 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Jump Jets |
+RT |
+2 |
+2 |
+2 |
+Jump Jets |
+LT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+ER PPC |
+LA |
+3 |
+7 |
+1 |
+Rotary AC/5 |
+RA |
+6 |
+10 |
+3 |
+Ammo (Rotary AC/5) 20 |
+RT |
+3 |
+3 |
+1 |
+Medium Pulse Laser |
+RA |
+1 |
+2 |
+1 |
+Targeting Computer |
+LA |
+5 |
+5 |
+|
+Totals |
+|
+51 |
+31.5 |
+Config A |
+Battle Value: |
+1742 |
+|
+C-Bill Cost: |
+10,452,969 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Jump Jets |
+RT |
+2 |
+2 |
+2 |
+Jump Jets |
+LT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+ER PPC |
+LA |
+3 |
+7 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+1 |
+LRM-15 |
+RA |
+3 |
+7 |
+2 |
+Ammo (LRM-15) 8 |
+RT |
+2 |
+2 |
+1 |
+Artemis IV FCS |
+RA |
+1 |
+1 |
+2 |
+Streak SRM-4 |
+RA |
+2 |
+6 |
+1 |
+Ammo (Streak SRM-4) 25 |
+RT |
+1 |
+1 |
+1 |
+Targeting Computer |
+LA |
+2 |
+2 |
+|
+Totals |
+|
+48 |
+31.5 |
+Config B |
+Battle Value: |
+1787 |
+|
+C-Bill Cost: |
+9,702,656 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Jump Jets |
+RT |
+2 |
+2 |
+2 |
+Jump Jets |
+LT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+ER Large Laser |
+LA |
+2 |
+5 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Ultra AC/10 |
+RA |
+7 |
+13 |
+3 |
+Ammo (Ultra AC/10) 10 |
+RT |
+3 |
+3 |
+1 |
+Targeting Computer |
+LA |
+5 |
+5 |
+|
+Totals |
+|
+51 |
+31.5 |
+Config C |
+Battle Value: |
+1644 |
+|
+C-Bill Cost: |
+10,363,281 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Jump Jets |
+RT |
+2 |
+2 |
+2 |
+Jump Jets |
+LT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+2 |
+ER Large Laser |
+LA |
+4 |
+10 |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+3 |
+Medium Laser |
+RA |
+3 |
+3 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+2 |
+Streak SRM-6 |
+RA |
+4 |
+9 |
+2 |
+Ammo (Streak SRM-6) 15 |
+RT |
+2 |
+2 |
+|
+Totals |
+|
+49 |
+31.5 |
+Config D |
+Battle Value: |
+2001 |
+|
+C-Bill Cost: |
+9,820,781 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Jump Jets |
+RT |
+2 |
+2 |
+2 |
+Jump Jets |
+LT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+ER PPC |
+LA |
+3 |
+7 |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+1 |
+Gauss Rifle |
+RA |
+7 |
+15 |
+3 |
+Ammo (Gauss Rifle) 8 |
+RT |
+3 |
+3 |
+|
+Totals |
+|
+48 |
+31.5 |
+|
+Overview: |
+During the Federated Commonwealth Civil War the only Federated Sun's produced OmniMech, the Templar, was used successfully in several of the key battles of this conflict. Seeing the need for another OmniMech, the Department of Quartermaster for the Federated Suns issued a Request for Proposal for a new Omnimech. Eagerly grabbing the chance at aquiring some nifty high-tech gear, Hannover Mekwerken set about outlining such a 'Mech. |
+Capabilities: |
+As the RFP quite clearly indicated that one assault omnimech is ample for the Federated Suns, Hannover Mekwerken settled on the second-best, a heavy Omnimech.
+With an Earthwerks II Endo Steel chassis and StarGuard Ferro-Fibrous armour, the Justicar saves as much weight for weapons as is possible without using ultra-expensive extra-light engines. The standard engine does, however, make the Justicar slow for a heavy 'Mech so the R&D team chose to install fixed jump-jets on the 'Mech. |
+Configuration / Variants: |
+The primary configuration paires a Magna 'Sunstar' PPC and a third-generation Whirlwind AC with an adcanced NAIS targeting system, creating a 'Mech with a heavy punch up close. Configuration A is more balanced with a Magna 'Sunstar' PPC, again tied to a TC, and an Artemis-IV-controlled Delta Dart LRM 15-Rack providing long-range firepower, while a Mk. II ER Medium Laser and a pair of Federated Superstreak 4s beefs the close range bracket. Configuration B is something as rare as a dedicated medium-range fighter, carrying a Magna Mk III ER Large Laser and a Defiance class 10-plus Ultra-Autocannon, both guided by a NAIS TC. Configuration C is the urban variant, with two Magna Mk III ER Large Lasers for the occasional sniping and a main punch provided by 6 Mk II Medium Lasers and a double-rack of Superstreak 6s. The final configuration, intended for fire-support or anti-clan work, closely mimics the Falconer with a 'Sunstar' PPC, a Poland Main Model A Gauss Cannon and a pair of Mk II's. |
+Battle History: |
+The Justicar has yet to see combat, but is expected to do well. |
+Deployment: |
+The first two runs were sent to the Armoured Cavalry and the Davion Heavy Guards, with the next runs heading towards the Liao border. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+OdMagnus |
+0 |
+3/14/2004 |
+|
+Agreed. Excellent mobility, loadouts, cost-effectiveness and durability. |
+Cestusrex |
+0 |
+3/13/2004 |
+|
+I think you've got me beat. Excellent weapons mix, maxed out armor, and good mobility all at a price everyone can afford. Check with your local Hannover dealership for availability. |
+Ice Hellion |
+0 |
+3/7/2004 |
+|
+Good job Andrew. This is a 'Mech every Davion would like to use since it has only Federated weapons and electronics (no Combine things).
+Furthermore, you are offering a configuration for most roles from fire support to close combat and general fighting.
+A really impressive heavy 'Mech. |
+|

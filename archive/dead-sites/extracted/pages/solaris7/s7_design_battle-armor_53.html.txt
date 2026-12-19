@@ -1,0 +1,194 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=53
+WAYBACK CAPTURE: 20071012184730
+FILE: pages/solaris7/s7_design_battle-armor_53.html
+TITLE: Panzerjaeger Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #53
+WEDNESDAY, JUNE 23, 2004
+675 DOWNLOADS
+Panzerjaeger Battle Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE MARCH 4, 3067 |
+** FOR MI2 USE ONLY ** |
+|
+|
+Type/Model: |
+Panzerjaeger Battle Armor |
+Tech: |
+Inner Sphere / 3083 |
+Chassis Type: |
+Humanoid, 1 |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+32.4 km/h |
+Armor Type: |
+Standard |
+Armament:
+1 modified Holly SRM 2 Launcher
+1 M9 Laser Rifle
+1 12-guage Scatter Shotgun, Automatic
+1 Butsen Burner Flamer Pistol
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+The Panzerjaeger or "Tank Hunter" is one of several new suits that the Lyran Commonwealth are perfecting.   True to its name, the Panzerjaeger is designed to hunt tanks and other conventional vehicles.
+Capabilities:
+The Panzerjaeger is one of the few suits whose primary armament is a missile system, in this case a dual-tube SRM Launcher.   The Panzerjaeger's missile pack resembles the Longinus or Elemental, with a missile firing over each shoulder.   The Panzerjaeger carries a total of sixteen missiles, allowing for eight vollies to be fired.   The ammunition magazines can accept a variety of warheads, with infernos being the most common.   This has lead to a special insulation that will protect the wearer in the event of an ammunition explosion.   Engineers originally planned for the missile pack to be detachable.   Testing however revealed that the connections were not secure, often throwing off the trajectory of the missiles.   This lead to a fixed missile pack.   As Inner Sphere engineers had yet to be able to successfully match jump jets with missile packs, the idea of jumping being the primary form of mobility was scrapped.   Like most other suits, the leg myomer was strengthened, allowing the same distance to be covered.   Due to the heavy nature of the missile pack, secondary weapons consist only of anti-personnel weaponry.   The right arm features a single laser rifle, while the left features a hand flamer and an automatic shotgun.   Perfect weapons to stick in a busted coupla or hatch and fire into a vehicle.   Though the Panzerjaeger lacks claws, the basic manipulators still have the strength to rip open vehicle hatches, allowing access to the interior and crew.
+Type/Model: |
+Panzerjaeger Battle Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid |
+0 |
+175 |
+Motive System: |
+Ground Movement (3 MP) |
+0 |
+80 |
+Armor Type: |
+9 Points Standard |
+0 |
+450 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Basic Manipulator |
+0 |
+0 |
+Right Arm: |
+Basic Manipulator |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+SRM 2 Launcher |
+Body |
+8 |
+4 |
+280 |
+|
+(with Inferno Missiles) |
+Body |
+|
+|
+|
+|
+Anti-Personnel Weapon Mount |
+RA |
+|
+5 |
+|
+|
+Laser Rifle |
+RA |
+|
+0 |
+0 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+5 |
+0 |
+|
+Shotgun, Automatic |
+LA |
+48 |
+0 |
+0 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+5 |
+0 |
+|
+Flamer Pistol |
+LA |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+7 |
+1,000 |
+|
+Slots & Mass Left: |
+|
+|
+3 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+314,168 C-Bills |
+Battle Value: |
+38 (152 for 4) |
+Cost per BV: |
+8,268 |
+Weapon Value: |
+24 (Ratio=.63) |
+BattleForce2: |
+Class: IB,   MP: 3,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 1/1/-,   Overheat: 0 |
+|
+Point Value: 2,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/8/7/7,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 1,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: +2, Running: +4, Sprinting: +6 |
+|
+Attribute Modifiers:   STR: +3,   DEX: 0,   RFL: 0 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Griffon1-1 |
+0 |
+6/28/2004 |
+|
+Well that looks scurry for tank crews... :( |
+Warhawk |
+0 |
+6/25/2004 |
+|
+An impressive missile carrying capacity. Fluff as always is top-notch. Makes me kinda want to be a Lyran, but not really. |
+|

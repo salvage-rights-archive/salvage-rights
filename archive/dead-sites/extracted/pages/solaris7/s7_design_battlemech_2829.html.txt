@@ -1,0 +1,200 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2829
+WAYBACK CAPTURE: 20050820102919
+FILE: pages/solaris7/s7_design_battlemech_2829.html
+TITLE: Revenant REV-2-AL
+
+Revenant - REV-2-AL : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2829
+SUNDAY, NOVEMBER 14, 2004
+UPDATE: 1/31/2005
+130 DOWNLOADS
+Revenant REV-2-AL |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+45 Tons |
+Designer: |
+Santander |
+Armory: |
+Abakar Unlimited |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JUNE 11, 3028 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 225 |
+10T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Standard Heat Sinks: |
+11  |
+1T |
+|
+9 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+4.5 |
+8 |
+Head |
+3 |
+9 |
+Center Torso |
+14 |
+20/5 |
+L/R Torso |
+11 |
+15/3 |
+L/R Arm |
+7 |
+13 |
+L/R Leg |
+11 |
+16 |
+|
+Standard |
+Battle Value: |
+880 |
+|
+C-Bill Cost: |
+3,863,900 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Laser |
+RT |
+2 |
+5 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+SRM-4 |
+H |
+1 |
+2 |
+1 |
+Ammo (SRM-4) 25 |
+LT |
+1 |
+1 |
+1 |
+Hatchet |
+RA |
+3 |
+3 |
+1 |
+Heat Sink |
+LL |
+1 |
+1 |
+1 |
+Heat Sink |
+RL |
+1 |
+1 |
+1 |
+Jump Jets |
+LT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+|
+Totals |
+|
+16 |
+15.5 |
+|
+Overview: |
+The second true home-grown battlemech designed by Shateri Al-Abakar, the Revenant was produced in very limited numbers during Abakar Limited's brief stay on Solaris after the Cadaver's success thrust the company into the limelight. Called the Revenant due to the fact that none of the mechs were built new but modified from badly damaged or destroyed Phoenix Hawk chassis they take their name from the undead creature that came back to life to seek revenge against those who killed it.
+Typically, Revenents emerged from Phoenix Hawks that were destroyed due to engine destruction. Due to the incredibly high cost and rarity of fusion engines during this particular time period some stable owners chose to sell off the damaged chassis and aquire another mech rather than waste the time hunting for another GM 270 Engine and leaving the mech taking up idle space that they did not have.
+|
+Capabilities: |
+The Revenant was essentially a major overhaul and rework of the common PHX-1 Phoenix Hawk and largely looked the part in the very basic structure. As each machine was custom built and a work of art however, Al-Abakar strove to make the 'mechs very different in stylistic cues. Gone are the clean lines of the Phoenix Hawk, replaced with a structure that has been called 'skeletal' by many of the Mechwarriors who faced it. This appearance was been further enhanced by the stylistic trend started by Mechwarrior Kage Okapi of the Cereulan Aces stables, painting the 'mech a jet black base with a skeleton of white 'bones' along all of the limbs and across the torso. This was quickly mirrored by most other Revenant pilots and the last Revenant that exists today stands in the Solaris City Mechwarrior's museum bears this appearance.
+The actual Revenant Battlemech diverged from it's Phoenix Hawk base foremost in the engine. Whilst the Phoenix Hawk of the era mounted a GM 70 Fusion Engine, the Revenant was powered by a lighter weight GM engine that provides a weight savings of over seven tons. This reduced the top speed of the 'mech to 86 kilometers an hour but was proved to be little loss in the enclosed spaces of the arena that the Revenant was designed to fight in. Beyond this, it retained most of the Phoenix Hawk's other features including the Pitban 9000 Jump Jets and the eight tons of Durallex Light armour. Due to this, one might have thought that the Revenant is simply a slower Phoenix Hawk, but that belief evaporated quickly when one took a look at the weapons that it carried and their layout.
+When comparing the two machines, the difference in weapon layout is almost immediatly obvious to the eye. The Phoenix Hawk's right arm mounted Harmon Heavy Laser was removed and stripped of it's classic 'Pistol' design. Reduced to the bare emitters and power circuitry it was then crammed into a mounting in the right of the Revenant's torso to permit it to operate when the arms were used in hand to hand combat. This was a fortunate design move for the right arm's hand was rebuilt to carry a massive three ton hatchet, all of which were salvaged from destroyed hatchetmen. This, combined with the Harmon Heavy Laser gave the Revenant the firepower to wreck enemy mechs at range and the strength to cut them to pieces at close range, especially where the two could work togeather. The hatchet and the Harmon Heavy were backed up at close range by the Phoenix Hawk's standard Harmon Medium Lasers and a head mounted Holly Four Tube Short Range Missile Rack. These worked with eleven heat sinks to create a weapons loadout that whilst required a mechwarrior's utmost attention when the machine was jumping could fire a few volleys without shutting down providing the Harmon was used sparingly.
+It is perhaps not surprising that due to it's appearance, speed and crushing short range weapon loadout that the Revenant quickly developed a reputation as a psycotic's mech. Pilots would often close at maximum speed, offering a blistering Alpha strike before placing themselves point blank in front of another mech, hacking with the hatchet and firing the quad SRMs whilst the mech cooled down; only to cut loose with the Harmon again a moment later.
+|
+Configuration / Variants: |
+There are no known variants of the Revenant as all were destroyed with the exception of one museum piece by 3040. |
+Battle History: |
+The Revenant proved it's mettle in many Solaris battles, most famously in Kage Okapi's rise to #2 before he was killed when a Hunchback's autocannon blast struck his mount, 'Kali-Ma' in the face. Over time, all other Revenants have been destroyed or worn out. |
+Deployment: |
+The only Revenant that currently exists was piloted by Kage Okapi in his rise to the #2 medium slot in Solaris. Named 'Kali-Ma', the machine survives as a museum piece after it's owner was killed by a short range autocannon blast and rests in the Solaris Hall of Fame, still bearing Kage Okapi's famous trend-setting paint job. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+11/25/2004 |
+|
+A serious competitor for the Hatchetman.
+Good job for another arena 'Mech made up of small pieces of other ones. |
+OdMagnus |
+0 |
+11/19/2004 |
+|
+Again, very good fluff. Keep it up. |
+Warhawk |
+0 |
+11/15/2004 |
+|
+The LL/Hatchet combo kinda reminds me of my own P-hawk clone. Nicely done, especially for lvl 1 tech. Excellent fluff as well. |
+Knightmare |
+0 |
+11/14/2004 |
+|
+Excellent fluff. Good design with the number of malfunctions and problems associated with its construction. cheers |
+|

@@ -1,0 +1,124 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7693
+WAYBACK CAPTURE: 20071012003034
+FILE: pages/solaris7/s7_design_battlemech_7693.html
+TITLE: Recon Clone CE-02
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7693
+SATURDAY, JANUARY 06, 2007
+85 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7693]
+|
+Recon Clone CE-02 |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Tigershark |
+Armory: |
+American Arms Incorparated |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 24, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+CE-02 Recon Clone
+Chassis: Endo Steel
+Power Plant: GM 210 Light
+Cruising Speed: 64.5
+Maximum Speed: 96.75
+Jump Jets: none
+Jump Capacity: none
+Armor: Standard
+Armament:
+1 ER PPC w/ Capacitor
+1 Diverse Optics Type 18 Medium Laser
+1 Diverse Optics ER Small Laser
+1 Diverse Optics Type 20 Small Laser
+Manufacturer: Unknown
+Primary Factory: Terra
+Communications System: Army Comm. Class 5 with Guardian ECM Suite
+Targeting and Tracking System: Apple Churchill 2000 with TAG
+Overview:
+Intended work with the Clone designers set out to make a recon
+version of the Clone but lighter and faster. Though in early
+developement was slowed due to many malfunctions and thus killing 2
+of our test pilots in the process. This coupled with the loss of the
+prototype prevented it being released with the Clone Commander. A
+test pilot figured out our problem which was a  power cable rupturing
+that connected the PPC to the Left Torso and this was corrected with
+better protecting the wire from the heat produced during operation.
+Eventualy  production went under way with 500 being built half of the
+number the clone produced
+Capabilities:
+This clone is essentially a much smaller Clone mech but with a
+supped up electronics package added and TAG to call in artilary
+support in. The Recon Clone is relativly the same cost as the Clone
+but in a 35 ton package. The ECM Suite alows a stealthy aproach to
+the target then raining artilary with the tag system. A ER PPC
+w/capaciter alows sustianed fire without the short recharge time and
+an asortment of medium and small lasers for support.
+Deployment:
+Has been purchased in small numbers by those  Who have purchased
+the clone and Colone commander mechs. Though it has been produced in
+higher numbers then the Clone Commander.
+CE-02 Recon Clone
+Cost- 5,090,580
+Battle Value- 1,111
+Technology Base: - Inner Sphere - Level 3
+Equipment        Mass
+Internal Structure: - EndoSteel    2
+Engine:        210 Light   7
+Walking MP: 6
+Running MP: 9
+Jumping MP: 0
+Heat Sinks:    12(24) - Double     2
+Gyro:      3
+Cockpit:   3
+Armor Factor:  93 - Light Ferro-Fibrous  5.5
+Internal  Armor
+Structure  Value
+Head    3        9
+Center Torso   11       13
+Center Torso(rear)       4
+R/L Torso       8        9
+R/L Torso(rear)  2
+R/L Arm 6       10
+R/L Leg 8       13
+Weapons and Ammo     Location   Critical  Tonnage
+ER PPC w/ Capacitor     LA  4        8
+Small Laser     LT  1      0.5
+Guardian ECM Suite      RT  2      1.5
+Medium Laser    RT  1        1
+TAG     RT  1        1
+ER Small Laser   H  1      0.5
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+1/8/2007 |
+|
+I do think that this 'Mech has some potential, enough even to rival the Tessen but your use of lvl 3 is wasting it.
+You could make a better 'Mech without using this advanced technology.
+Nice job. |
+|

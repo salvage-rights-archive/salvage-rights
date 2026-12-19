@@ -1,0 +1,169 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8061
+WAYBACK CAPTURE: 20071014041858
+FILE: pages/solaris7/s7_design_battlemech_8061.html
+TITLE: Aescylus AY5-P
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8061
+FRIDAY, MARCH 16, 2007
+UPDATE: 3/16/2007
+60 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8061]
+|
+Aescylus AY5-P |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MARCH 5, 3066 |
+** FOR MI2 USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 275 |
+8T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+5.5 |
+11.5 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+30/5 |
+L/R Torso |
+13 |
+21/5 |
+L/R Arm |
+9 |
+18 |
+L/R Leg |
+13 |
+26 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LB 10-X AC |
+LA |
+6 |
+11 |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+1 |
+MRM-10 |
+LT |
+2 |
+3 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Ammo (MRM-10) 24 |
+LT |
+1 |
+1 |
+3 |
+Ammo (LB 10-X AC) 10 |
+RT |
+3 |
+3 |
+|
+Totals |
+|
+16 |
+24 |
+|
+Overview: |
+The Aescylus is a interesting mech only used by the draconis combine and is a strike mech developed for any purpose. the Aescylus can destroy many mech with relative ease. the First debut of this mech was in 3062 where it served as a efficient Convoy escort carrying a unknown clan snow raven mech from a earlier confrontation. the Aescylus was mass produced afterwards |
+Capabilities: |
+The Aescylus carries a array of weapons made to confront mechs and destroy alot of resistance fast. Though not the most powerful but it can hold its own in a fight. The aescylus was also developed to Fight along side other mechs its size or bigger. |
+Configuration / Variants: |
+only one variant is recorded. another one is being developed. |
+Battle History: |
+the aescylus has had mixed history in ssome cases. the Aescylus is effective but is expensive for a mech that size but can deal a okay amount of damage. |
+Deployment: |
+only deployed by the draconis combine |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+3/18/2007 |
+|
+In order to perform its mission of convoy escort, it might need jump jets.
+Also, the picture is not in line with the way the weapons are placed (but this is a minor issue).
+Maybe you should think about giving it an UAC/10 since this would allow it to destroy its opponent fast (as mentioned in the fluff).
+Nice job that looks a little bit like a Draconis Combine Centurion. |
+Warhawk |
+0 |
+3/16/2007 |
+|
+A minor point that I can see that has a fluff point of view rather than a gameplay one. The ammo for the LB-X cannon is in the opposite torso from the cannon. That could be a problem if battle damage takes out the adjoining location.
+Another minor problem is that though CASE protects the pilot, the 'Mech is effectively scrapped because of the XL engine.
+Still a good design. |
+|

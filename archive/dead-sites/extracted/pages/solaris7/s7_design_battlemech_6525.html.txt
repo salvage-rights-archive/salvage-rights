@@ -1,0 +1,142 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6525
+WAYBACK CAPTURE: 20071012003111
+FILE: pages/solaris7/s7_design_battlemech_6525.html
+TITLE: Ha Otoko 1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #6525
+SATURDAY, JULY 01, 2006
+124 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6525]
+|
+Ha Otoko 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+Tigershark |
+Armory: |
+American Arms Incorparated |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Liao |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JUNE 12, 3067 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+Death Warrior Ha Otoko
+Chassis: Standard
+Power Plant: GM 300 Light
+Cruising Speed: 43
+Maximum Speed: 64.5
+Jump Jets: none
+Jump Capacity: none
+Armor: Standard
+Armament:
+2 ER Medium Lasers
+2 LRM 20s
+2 Medium Lasers
+1 Small Laser
+Manufacturer: American Arms Incorparated
+Primary Factory: Terra
+Communications System: Sony MSF-21
+Targeting and Tracking System: Apple Churchill 2000
+Overview:
+The Dimond Sharks wealth turned out to be both a blessing and a
+Curse because it sparked envy among the clans witch caused some
+fighting among the clans witch alowed American arms spies to do
+their work witch gave us the Ha Otoko Battlemech. The Techs right
+away said lets remove the Two LRM 10s and add some lasers to the mix
+and alow for a better defence of the mech if faced with opponents to
+large to be taken with Missles alone. The tonnage incrase was to
+acomadate weapons and armor and the incrase has overall giving the
+mech a higher survival probablity in combat. I disliked thr mech
+namly because it was only missles and though I liked the apearance it
+did little to stem my reluctance to give funds to the project , but
+my personal tech advisor convinced me otherwise to put the funds into
+the project. I agreed but my tech had to agree to the following term
+he must make it sell at least 100 of this mech to our primary
+customer House Liao. Saddly my friend and tech died in a transport
+accident on his way to the factory and I made it my mission to see
+that the mech sold more then 100. The mech is to go into production
+as fast as possible and take up what production areas we have left
+even if we have to reconfigure the machines to produce the mech we
+will make a record production of a mech for this company and even if
+it Bankrupts us in the process.
+Capabilities:
+The Ha Otoko now has the cappablity to attack at nearly all
+ranges with all bases coverd with the new weapon systems the new mech
+still perform in it's intended role of fire support but with the
+cappacitty to defend itself when needed. It can easly attack at short
+to long range.
+Deployment:
+House Liao was amazingly estatic about our new mech and is
+willing to buy 250 of the new mech from us and is to deployed in
+front line lances that contain the Lao Hu mech and Men Shen
+battlemechs.
+Battle History:
+The Ha Otoko seemed to work well when grouped with the Men Shen
+fireing a full missle salvo and then the Men Shen fininshig the the
+target of with a alpha strike.
+Death Warrior Ha Otoko
+Cost- 12,542,688 C-Bills
+Battle Value (BV)-1,408
+Technology Base: - Mixed (IS Chassis) - Level 2
+Equipment Mass
+Internal Structure: 7.5
+Engine: 300 Light 14.5
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks: 14(28) - Double 4
+Gyro: 3
+Cockpit: 3
+Armor Factor: 231 14.5
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 23 35
+Center Torso(rear) 11
+R/L Torso 16 24
+R/L Torso(rear) 8
+R/L Arm 12 24
+R/L Leg 16 32
+Weapons and Ammo Location Critical Tonnage
+(IS) ER Medium Laser LA 1 1
+(IS) Medium Laser LA 1 1
+(IS) LRM 20 LT 5 10
+(IS) LRM 20 Ammo LT 2 2
+(IS) LRM 20 RT 5 10
+(IS) LRM 20 Ammo RT 2 2
+(IS) ER Medium Laser RA 1 1
+(IS) Medium Laser RA 1 1
+(IS) Small Laser CT 1 0.5
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+7/23/2006 |
+|
+Oversinked? I do not agree with that one.
+I do wonder however about two things: this thing getting within the Liao space (with a Light engine in it?)? And also its use, the fluff of the Ha Otoko says that it could easily become an Inner Sphere design with.
+You are also missing CASE to protect your pilot.
+Apart from that, the weapons remind me of a bigger Dervish (without the jumping capacity) or an Archer. And this is another problem: for one Ha Otoko, I can get two Archers meaning the same number of Lasers but twice the missiles plus two targets. Guess what my choice would be?
+|
+Mr. Ghost Bear |
+0 |
+7/3/2006 |
+|
+While you say the mech is mixed tech, I can't see any Clan components, and explaining (or mentioning) the switch to IS weapons may come in handy. The mech itself is well designed, if slightly oversinked, so good job overall. |
+|

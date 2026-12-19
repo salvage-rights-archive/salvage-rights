@@ -1,0 +1,212 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=16374
+WAYBACK CAPTURE: 20111221055239
+FILE: pages/solaris7/s7_design_battlemech_16374.html
+TITLE: MIGDE
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #16374
+THURSDAY, NOVEMBER 24, 2011
+164 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=16374 ]
+MIGDE
+Level: Custom Level 3 / 2750
+Era [Rules]: All Eras (non-canon) [Experimental Tech]
+Technology: Inner Sphere  Biped
+Tonnage: 70 Tons
+Designer: HIemfire
+Armory: HIemfire's Madness
+MIGDE
+Rules Level: |
+Experimental Tech |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped IndustrialMech |
+Production Year: |
+2012 |
+Extinct By: |
+Never |
+Chassis: |
+Unknown Industrial |
+Power Plant: |
+Unknown 140 I.C.E. Engine |
+Cruising Speed: |
+21.6 km/h |
+Maximum Speed: |
+32.4 km/h (21.6 km/h) |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Unknown Hardened |
+Armament: |
+1 Mace |
+5 Heavy Machine Guns |
+Manufacturer: |
+Unknown |
+Primary Factory: |
+Unknown |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+Something I'm thinking of having guarding my home this time of year next year. Getting a phone call 45 minutes into my daughter's morning nap (I was taking advantage of her being asleep to try and catch up on some myself) from my Queen Bee's grandmother asking if we had plans waking both me and my daughter up is just mean. Next year I hope to be packing one of these to send to visit those that have been told previously and think they have Carte Blanche when it comes to calling for any reason under the sun they can come up with. And yes my wife had told her the answer to the question she had to wake me and the daughter up to ask me. And In-Laws wonder why they are often compared to pond scum.....
+So I'm grumpy. better this than letting it stew.
+Overview
+New from WackHammer Industries! It Crushes! IT Wreaks! It throws out a cloud of lead dense enough to make an Atlas cringe! I Present to you the MIGDE!
+70 tons of pure Industrial mayhame sure to cause any soliciter, nosey neighbor or pesky in-law to think twice before violating the sacred confines of your home. Now with extra pest squishing goodness!
+Capabilities
+Standing a full 10 meters tall when fully erect, the Imposing Stature of the MIGDE is the first sign to vilators that they are not welcome. The massive bulk of the right shoulder and it's companion 7 ton Pest Hammer should be the second sign that they are not welcome. If those two wonderful features don't do the trick 5 fully articulated HEAVY MACHINE GUNS, in a wide sweep mount, make up the left shoulder. Finally, for those who have beeen told time and time again not to bother you the MIGDE is mobile. Capable of a steady 21.6 Kph for a range of 600 kilometers, the Diesel roar of it's GM 140 can be heard for hundreds of meters as it winds up to deliver the message that the itinerants failed to get the first time.
+Hell look at the price! For about the cost of a decent scout you can get one of these 70 ton deterrent devices to protect your sacred palace TODAY!
+Deployment
+Our operators are standing by. We accept all major cred-stick brands and have a fairpayment plan. Order yours now.
+Technology Base: |
+Inner Sphere |
+70.00 tons |
+Chassis Config: |
+Biped IndustrialMech |
+Cost: |
+3,212,372 C-Bills |
+BV2: |
+1,271 |
+Tech Rating/Era Availability: |
+E/X-X-F |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Industrial |
+14.00 |
+Engine: |
+140 |
+I.C.E. Engine |
+10.00 |
+Walking MP: |
+2 |
+Running MP: |
+3 (2) |
+Jumping MP: |
+0 |
+Heat Sinks: |
+0 - Single (0 in engine) |
+0.00 |
+Gyro: |
+Standard |
+2.00 |
+Cockpit: |
+Industrial |
+3.00 |
+Actuators: L: SH+UA    R: SH+UA+LA+H |
+ITSM Locations: 12 RT |
+Armor: |
+216 points - Hardened |
+27.00 |
+CASE II Locations: 1 LT |
+1.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+22 |
+34 |
+Center Torso (rear): |
+|
+9 |
+R/L Torso: |
+15 |
+22 |
+R/L Torso (rear): |
+|
+8 |
+R/L Arm: |
+11 |
+22 |
+R/L Leg: |
+15 |
+30 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Mace |
+RA |
+0 |
+7 |
+7.00 |
+5 Heavy Machine Guns |
+LA |
+0 |
+5 |
+5.00 |
+@HMG (100) |
+LT |
+-- |
+1 |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 11 |
+Points: 13 |
+2 |
+2 |
+0 |
+0 |
+0 |
+3 |
+0 |
+Structure: 6 |
+|
+Special Abilities: I-TSM, MEL, CASEII, SRCH, EE |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+12/8/2011
+Ice Hellion
+Funny idea (when you have an in-law).
+Give it spikes, it will be even meaner and scarier.
+However, I don't understand how the TSM will work.
+*Edit*
+I stand corrected.
+The industrial TSM is different from the normal one.
+11/26/2011
+Donteras
+I like the idea but I feel I should point out that this is far from the cheapest way to go about this. Using a standard engine would require a drop down to 55 tons, but it would be a little bit cheaper. Using a standard battlemech would require we drop it down to 35 tons, but it would cost less than two-thirds as much.
+11/25/2011
+5   Cypher Himura
+-ROFLing-
+11/24/2011
+Limerickcot
+I'm so sorry but in this time of budgetry cuts, I just can't afford such a cheap mech. But can I get one that fires posters instead of bullets? I can use it for the strike next week!
+11/24/2011
+5   Lord_Crazy_Mike
+-dies laughing-
+11/24/2011
+5   Grimnahr
+This thing work on exwives also?.. if it dose ill take two ..one for the inlaws one for the Ex
+11/24/2011
+5   Lafie
+For the giggles, here, have a five.
+11/24/2011
+5   l3lackhorse
+HAHAHAHAHAHAHA +1 for keeping thems peskies away!!!!
+11/26/2011
+HIemfire
+MIGDE= Mechanized In-law Greeting and Deterrence Equipment.
+S7 wouldn't accept the full name for an upload...
+Happy Thanksgiving my fellow USA residents. Well wishes to all the others who post here who don't celebrate Thanksgiving where they are living.
+@ Donteras: But then I lose the shear crushing power of the mace + I-TSM combo (36 points worth of damage) and the immense intimidation factor that something that large brings. I was also trying to keep it, sort of, within tech we (in this era) would have the ability to produce (we actually have everything but the blasted fusion engine within our immediate technology).

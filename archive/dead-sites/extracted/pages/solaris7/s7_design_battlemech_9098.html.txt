@@ -1,0 +1,154 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9098
+WAYBACK CAPTURE: 20071011033122
+FILE: pages/solaris7/s7_design_battlemech_9098.html
+TITLE: Stormcat STR-1C
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9098
+FRIDAY, OCTOBER 05, 2007
+UPDATE: 10/5/2007
+19 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9098]
+|
+Stormcat STR-1C |
+Level: |
+Custom Level 1 / 3026 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+20 Tons |
+Designer: |
+Reaper |
+Armory: |
+Industrial Republic Armory |
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE FEBRUARY 1, 3030 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 120 |
+4T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+6 MP |
+Run: |
+9 MP |
+Jump: |
+6 MP |
+Standard Heat Sinks: |
+10  |
+0T |
+|
+4 in Engine |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+2 |
+4 |
+Head |
+3 |
+8 |
+Center Torso |
+6 |
+7/3 |
+L/R Torso |
+5 |
+7/3 |
+L/R Arm |
+3 |
+6 |
+L/R Leg |
+4 |
+7 |
+|
+Standard |
+Battle Value: |
+438 |
+|
+C-Bill Cost: |
+1,662,240 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+1 |
+Jump Jets |
+LT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+RT |
+1 |
+0.5 |
+3 |
+Heat Sink |
+LT |
+3 |
+3 |
+3 |
+Heat Sink |
+RT |
+3 |
+3 |
+|
+Totals |
+|
+14 |
+5 |
+|
+Overview: |
+When the STR-1M was introduced, it had superior firepower to other comparable designs. But its speed and mobility was less than that of comparable designs. The Industrial Republic Armory decided to correct that, and created the STR-1C Stormcat. So in December of 3029, the IRA design team submitted the -1C configuration to Prince Hanse Davion, and it was approved. |
+Capabilities: |
+The STR-1C has the same speed and Jump capacity as the STG-3R Stinger. It drops the SRM-4 and the ton of ammunition for it that the -1M carried, as well as two Heat Sinks, for its increased speed and the six Jump Jets. It still carries the two Medium Lasers of the Stormcat 1M, as well as the same tonnage and placement of armor, but tests have proven that the Stormcat 1C is superior to its 'brother'. |
+Configuration / Variants: |
+The STR-1C is based off of the STR-1M, which is the only other configuration for this weight. |
+Battle History: |
+STR-1C Stormcats replaced their -1M 'brothers' in units stationed along the Stormcat 1Cs were pivotal in locating a Capellan raider force that had landed on the world of Kittery. Once discovered, they shocked the Capellans by racing off faster than the Stormcat 1Ms they looked like, leading the Capellans into an ambush by Davion forces. |
+Deployment: |
+Davion/Kurita, Davion/Liao, Steiner/Marik, and Steiner/Kurita borders, where their increased speed-and the six Jump Jets-allowed AFFC pilots to find the opposition quicker, and manuever out of difficult situations with more ease than the Stormcat 1M. |
+|
+|
+|

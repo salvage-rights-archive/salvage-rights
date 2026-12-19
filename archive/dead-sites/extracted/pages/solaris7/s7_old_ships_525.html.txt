@@ -1,0 +1,50 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=525
+WAYBACK CAPTURE: 20001102222037
+FILE: pages/solaris7/s7_old_ships_525.html
+TITLE: Gentle Breeze Class Jumpship
+
+Gentle Breeze Class Jumpship
+Designer: e-mail-removed
+Tech: Standard
+Introduced: 3047
+Mass: 52000 tons
+Length: 510 meters
+Width: 200 meters
+Height: 175 meters
+Sail Diameter: 1024 meters
+Fuel: 140 tons
+Tons/Burn-day: 11.95
+Safe Thrust: 4
+Maximum Thrust:
+Sail Integrity: 4
+KF Drive Integrity: 4
+Heat Sinks: 10000
+Structural Integrity: 10
+Armor
+Fore: 60
+Fore-Sides: 60
+Aft-Sides: 60
+Aft: 60
+No Weapons
+Cargo: 5000 tons
+Bay 1:
+BattleMechs
+(15)
+2
+Door(s)
+Bay 2:
+BattleMechs
+(15)
+2 Door(s)
+Bay 3:
+Passenger Quarters
+(50)
+2 Door(s)
+Dropship Capacity: 4
+Grav Deck: 4
+Escape Pods: 10
+Life Boats: 10
+Crew: 20
+Armament
+Notes:
+History:

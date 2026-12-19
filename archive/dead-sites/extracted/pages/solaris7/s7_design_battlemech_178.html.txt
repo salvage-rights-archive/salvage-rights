@@ -1,0 +1,187 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=178
+WAYBACK CAPTURE: 20050903214923
+FILE: pages/solaris7/s7_design_battlemech_178.html
+TITLE: Griffin GRF-2A2
+
+Griffin - GRF-2A2 : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #178
+TUESDAY, DECEMBER 09, 2003
+UPDATE: 10/22/2004
+107 DOWNLOADS
+Griffin GRF-2A2 |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Warhawk |
+Armory: |
+All about Griffins |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE DECEMBER 27, 3049 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 275 |
+15.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Double Heat Sinks: |
+11 [22] |
+1T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+5.5 |
+11.5 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+26/9 |
+L/R Torso |
+13 |
+20/6 |
+L/R Arm |
+9 |
+18 |
+L/R Leg |
+13 |
+26 |
+|
+Standard |
+Battle Value: |
+1327 |
+|
+C-Bill Cost: |
+5,477,906 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+2 |
+Streak SRM-2 |
+RT |
+2 |
+3 |
+1 |
+Ammo (Streak SRM-2) 50 |
+RT |
+1 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+1 |
+Beagle Active Probe |
+LT |
+2 |
+1.5 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+15 |
+15.5 |
+|
+Overview: |
+Once considered an assault 'Mech by the Great Houses during the Star League era, the Griffin is classed as a medium design. Unlike other medium 'Mechs, the Griffin must often fight against heavies on an almost daily basis. The overall design of the Griffin is one that has remained unchanged in its primary role of fire support for light and medium units. This versatility has allowed the Griffin to faithfully serve all of the Great Houses.
+With the unlocking of the Gray Death Memory Core, many new technologies have been making their way to the BattleMech manufacturing complex. The new -2A2 Griffin makes use of several new technologies which have only made the design deadlier with the inclusion of Star League technology. The -2A2 is the first Griffin produced on Torrence that makes use of the new technology. Depending on well the new 'Mech performs on the battlefield, other variants based off of the older standard tech designs may follow. |
+Capabilities: |
+The GRF-2A2 is an upgrade of the -2A version. The original chassis, engine, and some of the original system components remain, while others have been upgraded using the new Star League gear. The biggest change of the -2A2 is that the heat dissipation circuit has been rebuilt with advanced double chambered heat sinks. The weight savings of switching to the new DHS has allowed the designers to give the Griffin maximum armor protection and has also allowed for the inclusion of CASE to protect the missile reloads.
+The weapons load of the -2A2 has several new weapon systems that have just been made available for general use in the Federated Commonwealth and in the Draconis Combine. The old arm mounted large laser has been replaced with a new ER version. The added range more than makes up for the added heat. The pair of medium lasers remain untouched and provide the -2A2 with good close-in firepower. The old SRM launcher on the shoulder has been replaced with a pair of Federated Super Streak SRM 2s with a single ton of ammo for both racks. The Draconis Combine variant makes use of Hovertec Streak SRMs.
+The electronics suite of the -2A2 has been upgraded as well. In addition to a new communications system, a Beagle Active Probe has been added. The addition of the BAP allows the -2A2 to function as a heavy scout. The intuitive nature of the Beagle system also makes the -2A2 invaluable as a training 'Mech.
+(author's note: The memory capability of the BAP stores not only the layout of the most recent opponents, but the system can predict how the unit will fight. By using the control stick, a pilot can make changes in how he reacts to the opponent and the BAP can show how the enemy might react. This feature makes the BAP highly sought after as a training tool.) |
+Configuration / Variants: |
+The second new variant of the Griffin produced on Torrence, the -2A2 is a practical demonstration of how Star League technology can be used to upgrade older 'Mechs. The first upgrade attempted was simply the upgrade of a standard -1N Griffin with the new Star League equipment. |
+Battle History: |
+With the arrival of the Clans, new technology was sent to the frontlines to help hold back the onslaught. Several lances of the new -2A2 were manufactured and rushed into service with several units that were being relocated into the Lyran-half of the Fed Com. Going to pilots who originally piloted Griffins, the -2A2s were greatly appreciated by those units using the new 'Mechs. The increased range and close-in firepower of the new units made them vital in several battles against the Clans. While they were useful in sporatic encounters with OmniMechs, the refitted Griffins were not enough to slow down the Clan juggernaut. |
+Deployment: |
+Most of the operational -2A2 Griffins are in the Lyran-half of the Federated Commonwealth helping to bolster front-line units fighting the Clans. The similar models being used by the Draconis Combine are being used in the same fashion. The models used by House Marik are primarily being sold to the Draconis Combine. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+12/10/2003 |
+|
+Long range firepower and precise fire at close range. This is a good Lvl 2 upgrade for your Griffin.
+I am lucky that my designs from the Clans have superior ranges, otherwise I would be in trouble fighting your Griffins.
+|
+|

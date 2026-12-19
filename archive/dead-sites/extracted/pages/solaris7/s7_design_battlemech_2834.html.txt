@@ -1,0 +1,207 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2834
+WAYBACK CAPTURE: 20050822005343
+FILE: pages/solaris7/s7_design_battlemech_2834.html
+TITLE: Kyriotate KYR-4AL
+
+Kyriotate - KYR-4AL : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2834
+MONDAY, JANUARY 31, 2005
+UPDATE: 1/31/2005
+143 DOWNLOADS
+Kyriotate KYR-4AL |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Santander |
+Armory: |
+Abakar Unlimited |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE NOVEMBER 25, 3034 |
+** FOR LOKI USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+17  |
+7T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+10 |
+16 |
+Head |
+3 |
+9 |
+Center Torso |
+31 |
+40/15 |
+L/R Torso |
+21 |
+30/10 |
+L/R Arm |
+17 |
+20 |
+L/R Leg |
+21 |
+36 |
+|
+Standard |
+Battle Value: |
+1411 |
+|
+C-Bill Cost: |
+9,974,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LRM-20 |
+LT |
+5 |
+10 |
+1 |
+LRM-20 |
+LT |
+5 |
+10 |
+1 |
+LRM-20 |
+RT |
+5 |
+10 |
+1 |
+SRM-4 |
+LA |
+1 |
+2 |
+1 |
+SRM-4 |
+RA |
+1 |
+2 |
+1 |
+SRM-4 |
+RT |
+1 |
+2 |
+1 |
+Ammo (SRM-4) 25 |
+RT |
+1 |
+1 |
+2 |
+Ammo (LRM-20) 6 |
+LT |
+2 |
+2 |
+3 |
+Ammo (LRM-20) 6 |
+RT |
+3 |
+3 |
+2 |
+Heat Sink |
+RL |
+2 |
+2 |
+2 |
+Heat Sink |
+LL |
+2 |
+2 |
+1 |
+Heat Sink |
+CT |
+1 |
+1 |
+|
+Totals |
+|
+29 |
+42 |
+|
+Overview: |
+Tipping the scales at a massive hundred tons, the KYI-4-AL Kyriotate was one of the largest Battlemechs produced by any faction in the Inner Sphere and the Clans let alone Abakar Unlimited. When production began in late December of 3034, the Kyriotate was the largest machine that Shateri Al-Abakar had yet designed, out massing even the powerful SEP-1-AL Seraphim by a full ten tons. During it's day, the Kyriotate was thought by some to outclass even the Seraphim. Considerable punditry among marketeers led Shateri Al-Abakar to explain in his own words why it does not:
+"The Seraphim was named after the Princes of Heaven because of it's ability to command the battlefield directly. Where a bastion of strength and a symbol of power is needed the Seraphim is there and ready to deal out that which is required. It's mobility makes it an officer's battlemech and the direct-fire role guarantees it a place in the middle of the front line. The Kyriotate however, is designed in the mold of the Archer. It is a fire support 'mech first and foremost. Limited maneuverability and heat dispersion capability mean that it is at it's most effective when standing still and firing in support of machines that were designed for fighting at point blank ranges. Almost any machine can destroy a Kyriotate at close range, but most cannot even hope to win a long range engagement with one; or especially a long range engagement against another 'mech with a Kyriotate providing support. "
+|
+Capabilities: |
+At heart, the Kyriotate was a simple design. In a way it echoed the build of the popular Awesome battlemech in having one goal: Mount three of the heaviest weapons possible, provide solid armour protection and basic mobility for those weapons and then point and shoot. Where the Awesome selects medium range particle projector cannons as it's weapons of choice, the Kyriotate carried three of the largest long range missile racks available in the Inner Sphere.
+All other concerns were secondary and came at the cost of secondary weapons and armor protection. Whilst the Kyriotate’s trio of Holly Quad Pack short range missile launchers are enough to threaten an already damaged ‘mech, it lacks the firepower to survive against even a half-weight machine at point blank range. Furthermore, it mounts only sixteen tons of Duralex Heavy Weave armor. Whilst a large amount and more than the Seraphim, it remains sub-par in comparison to other mechs of the Kyriotate’s weight, such as the Atlas. Thankfully however, the machine’s main weapons more than make up for many of these setbacks.
+Reliable and accurate, the Kyriotate's trio of Abakar Fusillade 20 Mount LRM Racks are capable of devastating any target at ranges of up to six hundred and thirty meters. They are noteworthy for their sheer volume, with no 'mech at the time of production capable of delivering as many LRMS in a single volley. This feature alone gave it the ability to more than match almost anything that walked upon the battlefield. In addition, the sheer amount of missiles flying toward a target often resulted in unexpected armor breaches -- scoring critical hits and disabling large weapons and other systems. They also proved themselves to be positively lethal against armored vehicles for the much of the same reasons.
+To ensure that the trio of Fusillade 20’s did not soon run out of ammunition the Kyriotate carried a full five tons of missile reloads, providing enough ammunition for ten full strength volleys. A pilot thus had to be cautious not to exhaust his stores of ammunition in the first few minutes of a battle. A prudent commander likewise stationed a considerable amount of support to a Kyriotate, using J-27’s and reload personnel to keep it supplied.
+Ironically, the Kyriotate’s greatest strength was also it’s most crippling weakness. The five tons of ammunition make up a full six hundred long range missiles -- a tremendous amount of explosive power to carry within the frame of one’s own machine. A lucky shot or excessive heat is capable of detonating these stores and ruining an otherwise pristine ‘mech. The Kyriotate’s light armor for a ‘mech of it’s weight class compounds this problem, as does it’s need for support. Light, fast ‘mechs and hover tanks were the Kyriotate’s bane -- circling to strike at the lifeline that keept it supplied or even it’s own weak rear armor. Indeed, the Kyriotate was known for it’s tendency to explode in combat rather than simply fall. As a result, it gained a reputation as a suicide ‘mech quickly fell out of favor among most pilots. Interestingly enough however, the Kyriotate actually gained a minor following among others. The sheer power that launching seventy-two missile volleys provided was undeniable to some and the fact that they were sitting on top of enough ammunition to create a fair sized crater only encouraged them. Nonetheless, the Kyriotate remained a rare and seldom thought of design up until the beginnings of the Clan War, where it‘s ability to slug at range with Omnimechs was suddenly incredibly valuable.
+|
+Configuration / Variants: |
+There are no known variants other than the KYR-5AL Kyriotate, an upgraded model utilizing recovered technology that was produced for a few months before the fall of Colmar. |
+Battle History: |
+Mentioned in end of Capabilities, along with Deployment. |
+Deployment: |
+The Kyriotate saw limited deployment with both Davion and Steiner with many being destroyed in early engagements. The rest, along with all upgraded KYR-5AL models were destroyed in combat against the Clans. To this day there are no known functioning Kyriotates of any form. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+2/9/2005 |
+|
+I think this is the kind of 'Mech that would be efficient in assault or defense operations with high number of supplies available.
+It could be used as a mobile canon and replace the Long Tom and similar designs.
+However in mobile campaigns, it would face a lot of problems if not protected efficiently. |
+Cypher Himura |
+0 |
+2/6/2005 |
+|
+Inexpensive and well armed, my only nitpick is the reliance on highly explosive ammo. But still, good job. |
+Lord Cain |
+0 |
+1/31/2005 |
+|
+Inexpensive for a fire support mech, vehicles and infantry (power armor included here too) would be in trouble with a swarm of SRM's like this and the heatsinks let is bombard for a good while till the heat builds up then you fire only 2 launchers to cool. When it's time to boogey (as if a 100 ton mech ever 'boogies' it can run at its modest speed and fire its short range compliment without overheating. |
+|

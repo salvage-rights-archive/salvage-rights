@@ -1,0 +1,98 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2367
+WAYBACK CAPTURE: 20010531235542
+FILE: pages/solaris7/s7_old_weapons_2367.html
+TITLE: WF Modular Weapon Integration Circuit
+
+|
+Custom Weaponry |
+WF Modular Weapon Integration Circuit |
+BattleMech |
+|
+Several classic designs such as the BattleMaster and Griffin have used "hand mounted" weapons, leading to countless field variations through out the Inner Sphere. While a hand held weapon does increase the flexibility of the design, changing these weapons is still a time consuming task, and cannot be undertaken on the battlefield. The largest problem with these refits is recalibrating the firing computers for the new weapon, not the actual changing of the gun.
+Wing Fu Technologies set to work on this early after their founding. CEO Hightower, then the head of BBI knew that the tactical flexibility of having a main weapon that could be changed between battles would be enormous. He was almost prophetic in light of the events of the Clan Invasion some ten years later.
+The Modular Integration Circuit, or MIC, is mounted on the 'mech and works with the battle computers. When the hand held weapon is changed, the MIC recalibrates the targeting and tracking system immediately. This saves up to a day of work for the technicians. A single weapon to weapon switch (ie a PPC for a Large Laser), can be accomplished in less than a half hour.
+The MIC is not only a stock item on Griffin and Wolverine 'mechs produced by BBI, but a large export item as well. The largest amount of them are sold to mercenary and front-line units, who know full well the value of tactical flexibility, but cannot afford the newer OmniMechs.
+|
+|
+Notes:  * Weight of weapons divided by five
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+- |
+- |
+- |
+- |
+|
+|
+Weight: |
+* |
+|
+Damage: |
+- |
+Heat: |
+- |
+|
+Criticals: |
+1 |
+Ammo: |
+- |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+Thom™
+12/27/2000 9:22:49 PM |
+Rating 4
+|
+|
+Great concept, but, I see no reason for it to have any real
+weight at all. I would go with 0 Tons and 1 Crit in the
+hand with the weapon. . . |
+|
+|
+Thom™
+12/27/2000 9:21:57 PM |
+Rating 4
+|
+|
+Great concept, but, I see no reason for it to have any real
+weight at all. I would go with 0 Tons and 1 Crit in the
+hand with the weapon. . . |
+|
+|
+.Dragon
+12/19/2000 12:17:13 PM |
+Rating 4
+|
+|
+"Weight of weapons/5." Does that mean that the computer
+varies in weight depending on what weapon is mounted?
+Also, does it recalibrate the computer by having range/lag
+data stored in it at all times, or what? A good start that
+I might like to mount on my 'mech, but explain it a bit
+more, please. |
+|
+|
+|
+Overall Rating
+4   |

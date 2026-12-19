@@ -1,0 +1,192 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1469
+WAYBACK CAPTURE: 20050927073225
+FILE: pages/solaris7/s7_design_battlemech_1469.html
+TITLE: Jagdhund JH-5D
+
+Jagdhund - JH-5D : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1469
+TUESDAY, DECEMBER 30, 2003
+UPDATE: 12/11/2004
+98 DOWNLOADS
+Jagdhund JH-5D |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+60 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+Kell Hounds |
+Mercenary |
+|
+BATTLEROM IMAGE MAY 10, 3065 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Light 300 |
+14.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 [6] MP |
+Run: |
+8 [9] MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+3 |
+12.5 |
+Head |
+3 |
+9 |
+Center Torso |
+20 |
+29/10 |
+L/R Torso |
+14 |
+21/7 |
+L/R Arm |
+10 |
+20 |
+L/R Leg |
+14 |
+28 |
+|
+Standard |
+Battle Value: |
+1353 |
+|
+C-Bill Cost: |
+11,386,160 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+RT |
+2 |
+5 |
+1 |
+LB 10-X AC |
+LT |
+6 |
+11 |
+3 |
+Ammo (LB 10-X AC) 10 |
+LT |
+3 |
+3 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+1 |
+ER Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+1 |
+Small Laser |
+H |
+1 |
+0.5 |
+1 |
+Small Laser |
+CT |
+1 |
+0.5 |
+1 |
+Small Laser |
+RT |
+1 |
+0.5 |
+1 |
+Triple-Strength Myomer |
+LA |
+1 |
+0 |
+1 |
+Triple-Strength Myomer |
+RA |
+1 |
+0 |
+2 |
+Triple-Strength Myomer |
+LL |
+2 |
+0 |
+2 |
+Triple-Strength Myomer |
+RL |
+2 |
+0 |
+|
+Totals |
+|
+24 |
+24 |
+|
+Overview: |
+TSM credit goes to the "Art of TSM" article by .Dragon.
+Following the invention and spread of the Light Engine, Arc-Royal MechWorks began to experiment with various chassises and loadouts.
+One of these test 'Mechs was the Jagdhund. Based on a slightly lighter Verfolger chassis, it incorporates a Light Engine, large enough to propel the Jagdhund as fast as the Verfolger. The addition of Triple-Strength Myomer will further add to the ground speed when activated.
+With these changes, the Engineers hoped to create a fast 'Mech with decent firepower and more durability than the Exterminator, Lancelot, Ninja-To and Grand Dragon.
+The under-arm ER PPC is replaced with an ER Large Laser placed in the right Torso . Two of the Medium Lasers are upgraded to the ER-variant, and three Small lasers are added to the body.
+Lastly, two battle fists, powered by the advanced myomer, are mounted on the arm actuators.
+The MadDragon patented TSM control system allows the pilot to preset several sets of firing circuits.This is needed to make sure the 'Mech stays at the critical and narrow heat range for the triple-strength myomer.
+Presets for standing, walking, running, long- and short-range weapons, and keeping heat levels up with or without the autocannon are needed.
+|
+Capabilities: |
+When the TSM control system is up and running, the Jagdhund is one of the quickest 'Mechs of its class.
+The pilot would be wise to use this speed to bring the LB10-X Autocannon to bear. The potential close-range power of the strong myomer should not be ignored either.
+While the ER Large Laser does offer some long-range bite, a Jagdhund would not be wise to seek out sniper duels with Gauss-Rifle and PPC-toting 'Mechs.
+The high speed and finishing abilities of this 'Mech also opens up possibilities of deploying it in a swift-reaction battle force, speeding around the battlfield to brace against breaches in the line. |
+Configuration / Variants: |
+Only one Jagdhund has been created so far. Being among the many Light Engine variants that Arc Royal MechWorks created for testing, time will show which one(s) the Kell Hounds will prefer. |
+|
+|
+|
+|
+|

@@ -1,0 +1,136 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=204
+WAYBACK CAPTURE: 20000306022506
+FILE: pages/solaris7/s7_old_ships_204.html
+TITLE: Archer Class Jumpship
+
+Archer Class Jumpship
+Designer: e-mail-removed
+Tech: Star League
+Introduced: 2815
+Mass: 560,000 tons
+Length: 870 meters
+Width: N/A meters
+Height: N/A meters
+Sail Diameter: 1,300 meters
+Fuel: 120 tons tons
+Tons/Burn-day: 42.01 tons
+Safe Thrust: 0.46
+Maximum Thrust:
+Sail Integrity: 9
+KF Drive Integrity: 12
+Heat Sinks: 212212
+Structural Integrity: 15
+Armor
+Fore: 23
+Fore-Sides: 20
+Aft-Sides: 20
+Aft: 25
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+PPC |
+15 |
+- |
+- |
+- |
+1 |
+- |
+Aft |
+PPC |
+15 |
+- |
+- |
+- |
+1 |
+- |
+FL |
+LRM |
+5 |
+- |
+- |
+- |
+- |
+1 |
+FR |
+LRM |
+5 |
+- |
+- |
+- |
+- |
+1 |
+LW |
+SRM |
+3 |
+- |
+- |
+- |
+- |
+1 |
+Nose |
+Laser |
+9 |
+- |
+- |
+1 |
+- |
+- |
+Nose |
+Laser |
+9 |
+- |
+- |
+1 |
+- |
+- |
+RW |
+SRM |
+3 |
+- |
+- |
+- |
+- |
+1 |
+Cargo: 58 tons
+Bay 1:
+Vehicles
+(1)
+1
+Door(s)
+Bay 2:
+Cargo
+(2)
+1 Door(s)
+Bay 3:
+Small Craft
+(3)
+2 Door(s)
+Dropship Capacity: 4
+Grav Deck: 1
+Escape Pods: 6
+Life Boats: 3
+Crew: 45
+Armament
+2 Extended Range Large Lasers, Nose mounted
+2 Extended Range PPCs, Aft arc
+2 LRM launchers, Front left and Front right
+2 SRM launchers, Rear left and Rear right
+Notes: This ship contains two hydoponic bays
+(port and starboard) as well as a
+passanger moduale in it's nose.
+History: This ship was first introdced to the
+Star League Defence force as a cheaper
+transport for both millitary and
+civillian DropShips, as well as
+providing additional quarters for any
+other unexpected passengers picked up
+allong the way, and a food supply for
+longer trips.

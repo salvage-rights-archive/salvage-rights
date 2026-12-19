@@ -1,0 +1,143 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=177
+WAYBACK CAPTURE: 20050913051841
+FILE: pages/solaris7/s7_design_ship_177.html
+TITLE: Night Wing II Survelliance
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #177
+THURSDAY, JUNE 03, 2004
+298 DOWNLOADS
+Night Wing II Survelliance  |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere Warship |
+Tonnage: |
+5,500 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Night Wing II Survelliance HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JULY 15, 3067 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Night Wing II Survelliance
+Tech: Inner Sphere / 3067
+Vessel Type: WarShip
+Rules: Level 3, Standard design
+Rules Set: AeroTech2
+Mass: 5,500 tons
+K-F Drive System: (Unknown)
+Power Plant: Standard
+Safe Thrust: 5
+Maximum Thrust: 8
+Armor Type: Lamellor Ferro-carbide
+Armament:
+1 Barracuda-T
+25 Small Pulse Laser
+10 ER PPC
+6 Heavy Gauss Rifle
+1 NL55
+------------------------------------------------------------------------------
+==Overview:==
+The night wing II is a survelliance vessel. Designed to mimic cargo dropships
+she uses a hyper advanced KF drive that is expensive and cannot be used on
+larger combat vessels due to its price and needs.
+==Capabilities:==
+The night wing II is the standard survelliance vessel in use. Armed heavily
+for its weight class the NIght wing II uses special sensosrs that hide the
+weapons making them appear as sensor stubs. Paassing herself off as a cargo
+vessel she can enter pourts do thier mission and get out of thier before
+anyone even has a clue thier being watched. If combat happens to come her
+weapons can bloody the nose of pirates thinking thier getting an easy prize.
+Her hyper advanced K-F Drive is very small but requires an L-F Battery and
+since thier is no jump sail she must use her onboard fusion reactor to charge
+up. Sometimes when needed her cargo can be special forces personal.
+==Battle History:==
+The only recorded incident made public was when a NIghtwing II was on its way
+to spy on the Taffy Shipyards of the Federated Suns. THier was rumors of them
+about to unvil a massive Princeton Class Battleship. The terran Alliance was
+not inivited to the event and was told to keep away. So they sent this vessel
+to watch the ceromonies. Come to find out a terrorst group had killed the crew
+and taken over hte battleship. As the ship attacked the military vessels she
+prepared to head to the jump point and jump out but saw a small cargo dropship
+following. They ordered the cargo vessel to dock and prepare to hand over its
+cargo. Thinking thier lives would be good with such a start the vessel docked.
+ONboard the nightwing were 120 special forces memebers. They retook the ship
+in 20 minutes. The nightwing II hacked the battleships computers and
+decompressed as many decks as they could. Then the specail forces moved in and
+took out the remaining pirates. When the federated suns moved to attack the
+battleship they found it powered down. A note saying "We stopped your bitch
+from running away". Till this day the federated suns dont know excatly what
+happened but do know over 300 pirates were spaced.
+==Deployment==
+Classified
+------------------------------------------------------------------------------
+Class/Model/Name: Night Wing II Survelliance
+Mass: 5,500 tons
+Equipment: Mass
+Power Plant, Drive & Control: 1,650.00
+Thrust: Safe Thrust: 5
+Maximum Thrust: 8
+Kearny-Fuchida Hyperdrive: *Custom K-F Drive* (Integrity = 2) 1,100.00
+Lithium Fusion Battery 55.00
+Jump Sail: No Sail (Fusion-Charged K-F) .00
+Structural Integrity: 17 93.50
+Total Heat Sinks: 153 Double 51.00
+Fuel & Fuel Pumps: .00
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 14.00
+Fire Control Computers: .00
+Armor Type: Lamellor Ferro-carbide (15 total armor pts) 1.50
+Capital Scale Armor Pts
+Location: L / R
+Fore: 5
+Fore-Left/Right: 2/2
+Aft-Left/Right: 2/2
+Aft: 2
+Cargo:
+Bay 1: Small Craft (1) with 1 door 200.00
+Sensors/Cargo (1) with 1 door 152.00
+Life Boats: 4 (7 tons each) 28.00
+Escape Pods: 4 (7 tons each) 28.00
+Crew and Passengers:
+7 Officers (9 minimum) 70.00
+39 Crew (39 minimum) 273.00
+9 Gunners (9 minimum) 63.00
+5 Bay Personnel .00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+1 Barracuda-T(10 msls) Nose 2 2 2 2 10 400.00
+5 Small Pulse Laser Nose 2(15) -- -- -- 10 5.00
+5 Small Pulse Laser Nose 2(15) -- -- -- 10 5.00
+3 ER PPC FL/R 3(30) 3(30) 3(30) -- 90 42.00
+3 Heavy Gauss Rifle(36 rounFL/R 8(75) 6(60) 3(30) -- 12 126.00
+2 ER PPC AL/R 2(20) 2(20) 2(20) -- 60 28.00
+5 Small Pulse Laser AL/R 2(15) -- -- -- 20 10.00
+1 NL55 Aft 6 6 6 6 85 1,100.00
+5 Small Pulse Laser Aft 2(15) -- -- -- 10 5.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 307 5,500.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 16,299,637,000 C-Bills
+Battle Value: 8,150
+Cost per BV: 1,999,955.46
+Weapon Value: 3,543 (Ratio = .43)
+Damage Factors: SRV = 372; MRV = 227; LRV = 98; ERV = 22
+Maintenance: Maintenance Point Value (MPV) = 27,933
+(1,151 Structure, 19,610 Life Support, 7,172 Weapons)
+Support Points (SP) = 58,299 (209% of MPV)
+BattleForce2: Not applicable
+|
+|
+|
+|
+|

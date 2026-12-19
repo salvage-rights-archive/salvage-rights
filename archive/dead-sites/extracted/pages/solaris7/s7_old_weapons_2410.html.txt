@@ -1,0 +1,77 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2410
+WAYBACK CAPTURE: 20010527075547
+FILE: pages/solaris7/s7_old_weapons_2410.html
+TITLE: ECM-PRO
+
+|
+Custom Weaponry |
+ECM-PRO |
+BattleMech |
+|
+This is identical to the ECM suite, just backwards. IT' reverses the projection of the ECM, and uses a torso-mounted dist to project a sort of dome, covering all mechs, friendly and enemy, within a 4 hex radius. It is announced turned on by a player to become active.
+*NOTE it instills a -1MP effect when turned on, and disables Jump Jets.
+|
+|
+Notes:  This makes 3 points of heat a turn activaited
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+- |
+2 |
+3 |
+4 |
+|
+|
+Weight: |
+5 tonns |
+|
+Damage: |
+- |
+Heat: |
+3/t |
+|
+Criticals: |
+3 |
+Ammo: |
+- |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+Vincent
+2/1/2001 6:38:10 AM |
+Rating 3
+|
+|
+I think the idea is more used versus Artemis systems, and
+instead of being within 6 hexes of the mech with Artemis,
+you have to be within 4 of the mech being fired at? (try
+saying that three times fast)
+Has some real potential, but I think you might want to
+rework the weight/heat/crits, as that is a very expensive
+unit and not really worth the cost. |
+|
+|
+|
+Overall Rating
+3   |

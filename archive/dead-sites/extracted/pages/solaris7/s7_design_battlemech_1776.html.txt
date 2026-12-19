@@ -1,0 +1,247 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1776
+WAYBACK CAPTURE: 20050825210720
+FILE: pages/solaris7/s7_design_battlemech_1776.html
+TITLE: Highlander HGN-732AI
+
+Highlander - HGN-732AI : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1776
+MONDAY, DECEMBER 13, 2004
+UPDATE: 12/13/2004
+95 DOWNLOADS
+Highlander HGN-732AI |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+90 Tons |
+Designer: |
+Cypher Himura |
+Armory: |
+Apharmd Industries |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JULY 15, 3050 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 270 |
+14.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+3 MP |
+Double Heat Sinks: |
+11 [22] |
+1T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+4.5 |
+17 |
+Head |
+3 |
+9 |
+Center Torso |
+29 |
+43/14 |
+L/R Torso |
+19 |
+28/9 |
+L/R Arm |
+15 |
+29 |
+L/R Leg |
+19 |
+37 |
+|
+Standard |
+Battle Value: |
+2137 |
+|
+C-Bill Cost: |
+9,496,580 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+3 |
+SRM-4 |
+LA |
+3 |
+6 |
+1 |
+Gauss Rifle |
+RA |
+7 |
+15 |
+2 |
+Ammo (Gauss Rifle) 8 |
+RA |
+2 |
+2 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+3 |
+Medium Laser |
+LT |
+3 |
+3 |
+2 |
+Ammo (SRM-4) 25 |
+LT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+LRM-15 |
+RT |
+3 |
+7 |
+1 |
+Artemis IV FCS |
+RT |
+1 |
+1 |
+2 |
+Ammo (LRM-15) 8 |
+RT |
+2 |
+2 |
+2 |
+Ammo (Gauss Rifle) 8 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+LL |
+1 |
+2 |
+1 |
+Jump Jets |
+RL |
+1 |
+2 |
+1 |
+Jump Jets |
+CT |
+1 |
+2 |
+|
+Totals |
+|
+47 |
+47 |
+|
+Overview: |
+A multiple-purpose assault 'Mech with a variety of capabilities, the
+ninety-ton Highlander was assigned to nearly every Star League Army unit soon
+after its introduction in 2592. Though slow-moving with a maximum speed of 54
+kph, the Highlander can jump up to ninety meters, easily clearing almost any
+obstacle. In doing so the 'Mech causes considerable damage to the terrain
+around its lift-off point. In addition to its jump capability, the original
+Highlander carries fifteen and a half tons of Grumman-3 ferro-fibrous armor
+and has Cellular Ammunition Storage Equipment, plus an impressive array of
+weapons. While the Highlander is impressive, Apharmd Ind clearly realised that the
+design can be slightly tweaked to improve the mech's firepower at a modest
+cost. |
+Capabilities: |
+Using the 732 series as a base model, A.I. engineering crews promptly
+downsized the massive LRM 20 for a lighter and Artemis IV FCS equipped LRM 15.
+The added benefit of downsizing the launcher was the slight increase in ammo
+carrying capacity, a minor short coming in the original series.
+However, that in itself was not satisfactory and A.I. engineering crews again
+decided to reconstruct the machine, this from ground up and using a light but
+bulky endo-steel skeleton. The added weight spared was immediately put to good
+use. Firstly the main weapon of the Highlander, the gauss rifle, was given an
+excessive amount of ammo to ensure long battlefield usage. The LRM 15 with
+Artemis IV was kept and while the tonnage of the ammo has not changed, there
+was at least 25% increase in the number of shots. The left arm short range
+missile array benefits from the installation of 3 SRM 4s over the 2 SRM 6
+array, due to the significant increase in ammo. The left torso laser array
+also includes a addtional medium laser, thereby further improving the
+Highlander's short range punch.
+The antiquated and inefficent heat dissipation system was replaced with a more
+robust and efficent cooling system that made use of double heatsinks and while
+this model carries fewer heatsinks, the improved cooling capacity makes up for
+it. While the 732 uses ferro fiberous armor, A.I. engineering had to make do
+with standard plate but due to the use of weight saving materials, armor
+coverage is at least improved to a modest 97%. Unfortunately the 732 A.I. is still very reliant on ammo based weaponry, although that has been somewhat offset by the incease in the ammo carrying capacity.
+|
+Configuration / Variants: |
+Currently there are no plans to produce a variant for domestic use. However if
+there is a need to, there may a chance of a alternate configuration.
+|
+Battle History: |
+As the design is still new, the 732 A.I. is expected to perform admirably in
+the defense of the Apharmd Ind facility |
+Deployment: |
+As mentioned earlier, the HGN-732 A.I. is meant for domestic use and is
+unlikely to appear outside of the Apharmd Industries facility unless with good
+reason.
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+12/14/2004 |
+|
+A much better 'Mech than the original. The increase in firepower at all ranges with more cooling capacities is really the winning combo.
+Good work. |
+Cypher Himura |
+0 |
+12/13/2004 |
+|
+Repost made due to HMP file not present and minor typo errors corrected... |
+Knightmare |
+0 |
+12/13/2004 |
+|
+Good upgrade over the original. I enjoyed your weapons choices and the supportive fluff! Keeping the Standard engine was a nice touch. Good work.
+cheers |
+|

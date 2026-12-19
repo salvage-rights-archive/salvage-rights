@@ -1,0 +1,293 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8649
+WAYBACK CAPTURE: 20071014094403
+FILE: pages/solaris7/s7_design_battlemech_8649.html
+TITLE: Stinger  RF-1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8649
+TUESDAY, JULY 03, 2007
+UPDATE: 7/25/2007
+84 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8649]
+|
+Stinger  RF-1 |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+20 Tons |
+Designer: |
+TechWarrior |
+Armory: |
+Skilpadde Armory Inc. |
+|
+Faction Availability |
+|
+Outworlds Alliance |
+Periphery |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MAY 10, 2725 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+The year is 2487. Pirates have come to raid again, this time equipped with Mechs. Ferris has Armor, Artillery, and Infantry on the ground.
+The militia have one limited maintenance facility for salvaged aerofighters, two had been shot down while making strafing runs. It also doubles to create light and medium tracked armor.
+It took four troops of medium battle tanks and artillery to stop the raid.
+Two Mechs was recovered after the raid. As there are no production facilities on Ferris the local salvage company decided to go into buisness. Their first attempt at fefurbishing a  Mech was the Stinger -R that was recovered. Using their contacts on other planets they were able to obtain a leg and a SRM-2 with ammunition. There were no jump jets avaliable so it was determined to add armor. The RF prefix will be used on all refurbished Mechs as there are not enough Mechs to warant another designation at this time.
+This Mech is the begining of the only all purpose armory in this quadrant of the Outworlds Alliance. It is the hope of the people of Ferris that time will allow them to arm themselves.
+BattleMech Technical Readout
+Type: Stinger RF-1
+Technology Base: Inner Sphere Level 1 Custom
+Mass:       20 Tons
+Chassis:         Standard
+Power Plant:      Nissan 120
+Cruising Speed:    64.8 km/h
+Maximum Speed:    97.2 km/h
+Jump Jets:    None
+Armor:     Standard
+Armament:
+2 Medium Lasers
+1 SRM 2
+Manufacturer (s):     Unknown
+Communications System:          Omicron 4002 Networking Channel
+T argeting & Tracking Systems:      Federated Hunter Mark II
+Equipment
+|
+|
+|
+Mass
+|
+Internal  Structure
+|
+|
+|
+2.0
+|
+Engine:
+|
+Nissan 120
+|
+|
+4.0
+|
+Walking MP:
+|
+6
+|
+|
+|
+Running MP:
+|
+9
+|
+|
+|
+Jumping MP:
+|
+0
+|
+|
+|
+Heat Sinks:
+|
+11
+|
+|
+3
+|
+Gyro:
+|
+|
+|
+2
+|
+Cockpit:
+|
+|
+|
+3
+|
+Armor Factor:
+|
+0
+|
+|
+0
+|
+|
+|
+INTERNAL
+STRUCTURE
+|
+ARMOR
+VALUE |
+Head
+|
+3
+|
+8
+|
+Center Torso
+|
+6
+|
+9
+|
+Center Torso (rear)
+|
+|
+3
+|
+R/L Torso
+|
+5
+|
+8
+|
+R/L Torso (rear)
+|
+|
+2
+|
+R/L Arm
+|
+3
+|
+6
+|
+R/L Leg
+|
+4
+|
+6
+|
+BV: 415  Cost: 1,545,840
+Qty. |
+Weapons and Ammo
+|
+Location
+|
+Critical
+|
+Heat
+|
+Mass
+|
+1 |
+Heat Sink (s)
+|
+LT
+|
+1
+|
+0
+|
+0.0
+|
+1 |
+Heat Sink (s)
+|
+LA
+|
+1
+|
+0
+|
+0.0
+|
+1 |
+Heat Sink (s)
+|
+LA
+|
+1
+|
+0
+|
+0.0
+|
+1 |
+Heat Sink (s)
+|
+RT
+|
+1
+|
+0
+|
+0.0
+|
+1 |
+Medium Laser
+|
+LA
+|
+1
+|
+3
+|
+1.0
+|
+1 |
+Medium Laser
+|
+LA
+|
+1
+|
+3
+|
+1.0
+|
+1 |
+Heat Sink (s)
+|
+LT
+|
+1
+|
+0
+|
+0.0
+|
+1 |
+SRM-2
+|
+RA
+|
+1
+|
+2
+|
+1.0
+|
+1 |
+§SRM-2   (50)
+|
+RA
+|
+1
+|
+0
+|
+1.0
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+7/3/2007 |
+|
+A non jumping Stinger with more armor and more firepower.
+The trade off could work.
+However, you are too heavy by two tons. You could improve the design by reducing the number of heat sinks (which are not needed since this design does not jump).
+An interesting approach that could be improved by providing some fluff. |
+|

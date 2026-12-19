@@ -1,0 +1,249 @@
+SOURCE: http://solaris7.com:80/TRO/BattleArmor/BattleArmorInfo.asp?ID=136
+WAYBACK CAPTURE: 20050214173205
+FILE: pages/solaris7/s7_design_battle-armor_136.html
+TITLE: Azrael Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #136
+WEDNESDAY, FEBRUARY 02, 2005
+57 DOWNLOADS
+Azrael Battle Armor  |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Clan Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Explorer Corps Report: Clan Star Skimmer |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE MARCH 4, 3050 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+Type/Model: |
+Azrael Battle Armor Clan Star Skimmer |
+Tech: |
+Clan / 3050 |
+Chassis Type: |
+Humanoid, M1/7T |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design / CBT Rules |
+Ground Speed: |
+10.8 km/h |
+Propulsion System: |
+C8 Power Cell |
+Jump Capacity: |
+90 meters |
+Jump System: |
+Starwing Model 90 |
+Armor Type: |
+Compound Plating Standard |
+Armament:
+1 JP Rated Fuel Tank
+1 Magna Multi-Spectrum Searchlight
+1 Zero-g Mark I Space Ops Adaptation
+1 Lifesaver Extended Life Support
+1 Type 2 Cutting Torch
+2 Model 96 Shotgun, Combats
+1 Pattern 57 GL Grenade Launcher
+1 Model 7 Mark 2 Laser Rifle
+Manufacturer:    Clan Star Skimmer
+Location:    Various
+Communications System:    TacCom EQ-8j
+Targeting & Tracking System: ANS-6q
+Overview:
+Clan Star Skimmer has an affinity for space even greater than the the Snow Ravens, and so it is only fitting that their battle armor is designed for their natural environment.   Instead of basing their design on existing Clan Battle Armor, Star Skimmer scientists used their own zero-g exoskeleton as the basis for the Azrael.
+Capabilities:
+The Azrael is a medium, 1-ton suit of battle armor developed by Clan Sea Skimmer.   Though weighing as much as a comparable Elemental, the Azrael is much more compact and features a slimmer profile, thanks to unique zero-g manufacturing processes.   Coupled with the large hatchways on Star Skimmer vessels, this allows Elemental warriors to easily move through passageways.   As the Azrael is intended for fighting in space and aboard star vessels, the suit retains much of the original equipment of its predecessor.   Jettisonable fuel tanks and an extra life-support pack give the Azrael extended operations time, while the multi-spectrum searchlight allows the Azrael to see in the darkness of space.   A retractable cutting torch on the left arm allows the Azrael to breach a ship's hull or bulkheads, with the space adaptation kit makes movement in zero-g effortless.     For armament, the Azrael's main weapon is a 40mm semi-automatic grenade launcher, mounted on the right forearm.   The Grenade Launcher is fed from a twenty-round magazine, and can utilize a variety of rounds.   Typically high-explosive rounds are loaded to deal with hardened targets such as other Clan warriors in battle armor.   For soft targets, a pair of combat shotguns are mounted on the left forearm, while mounted next to the Grenade Launcher sits a laser rifle, which is powered by the suit's own batteries.   Each arm ends in a battle claw with retractable vibro-blades, which have proven to be deadly to unarmored and armored foes alike, as they allow the Azrael to rip right into the hull.   Unlike Snow Raven designs, the Azrael features heavy armor, as likely opponents are other Clans.
+Deployment
+Each vessel of the Star Skimmer fleet carries an Elemental detachment equipped with Azrael suits.
+Type/Model: |
+Azrael Battle Armor Clan Star Skimmer |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid with HarJel |
+0 |
+250 |
+Motive System: |
+Ground Movement (1 MP) |
+0 |
+0 |
+|
+Jump Jets (3 MP) |
+0 |
+150 |
+Armor Type: |
+8 Points Standard |
+0 |
+200 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Battle Vibro-Claw |
+0 |
+50 |
+Right Arm: |
+Battle Vibro-Claw |
+0 |
+50 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Fuel Tank |
+Body |
+|
+1 |
+50 |
+|
+Searchlight |
+Body |
+|
+1 |
+5 |
+|
+Space Ops Adaptation |
+Body |
+|
+1 |
+100 |
+|
+Extended Life Support |
+Body |
+|
+1 |
+25 |
+|
+Cutting Torch |
+LA |
+|
+1 |
+5 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+1 |
+5 |
+|
+Shotgun, Combat |
+LA |
+32 |
+0 |
+0 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+1 |
+5 |
+|
+Shotgun, Combat |
+LA |
+32 |
+0 |
+0 |
+|
+Grenade Launcher |
+RA |
+20 |
+1 |
+100 |
+|
+(with High-Explosive Ammo) |
+RA |
+|
+|
+|
+|
+Anti-Personnel Weapon Mount |
+RA |
+|
+1 |
+5 |
+|
+Laser Rifle |
+RA |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+9 |
+1,000 |
+|
+Slots & Mass Left: |
+|
+|
+1 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+747,018 C-Bills, Including Trooper Training Costs of 200,000 C-bills |
+Battle Value: |
+26 (130 for 5) |
+Cost per BV: |
+21,039 (without Trooper Training costs) |
+Weapon Value: |
+8 (Ratio=.31) |
+Mechanized: |
+Travels on OmniMechs |
+Attacks: |
+Can perform Swarm and Leg attacks |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: mec, soa, car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 9/7/7/6,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: -2, Running: -4, Sprinting: -6 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +4,   DEX: 0,   RFL: 0 |
+|
+Equipment Rating: F/E/E |
+Created by HeavyMetal Battle Armor
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Knightmare |
+0 |
+2/4/2005 |
+|
+This is lovely...Great work Doc. |
+BobCat |
+0 |
+2/2/2005 |
+|
+Cool, you finally found a use for the Grenade Launcher. Inasmuch as you're better off with a machine gun for the same weight, I'd forgotten about the space fighting advantages. Very nice work. |
+|

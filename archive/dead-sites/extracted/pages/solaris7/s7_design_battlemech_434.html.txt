@@ -1,0 +1,237 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=434
+WAYBACK CAPTURE: 20050821055027
+FILE: pages/solaris7/s7_design_battlemech_434.html
+TITLE: SkyFalcon SKY-M7
+
+SkyFalcon - SKY-M7 : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #434
+WEDNESDAY, OCTOBER 27, 2004
+80 DOWNLOADS
+SkyFalcon SKY-M7 |
+Level: |
+Custom Level 2 / 3058 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Skyhigh |
+Armory: |
+Armored Knights |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE DECEMBER 28, 3056 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+SkyFalcon SKY-M7 |
+Tech: |
+Inner Sphere / 3060 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+55 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+275 Core Tek XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 [108.0] km/h |
+Jump Jets: |
+5 Standard Jump Jets |
+Jump Capacity: |
+150 meters |
+Armor Type: |
+Standard |
+Armament:
+1 ER PPC
+2 Streak SRM 6s
+1 ER Small Laser
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+SkyFalcon SKY-M7 |
+Mass: |
+55 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+91 pts Endo Steel |
+14 |
+3.00 |
+(Endo Steel Loc: 6 LA, 4 RA, 1 LT, 2 RT, 1 CT)
+Engine: |
+275 XL |
+12 |
+8.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 [10] |
+|
+|
+Jumping MP: |
+5 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+3 |
+2.00 |
+(Heat Sink Loc: 1 RT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+MASC: |
+|
+3 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+185 pts Standard |
+0 |
+12.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+18 |
+27 |
+|
+Center Torso (Rear): |
+|
+9 |
+|
+L/R Side Torso: |
+13 |
+20/20 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+9 |
+18/18 |
+|
+L/R Leg: |
+13 |
+26/26 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+3 |
+7.00 |
+1 Streak SRM 6 |
+RT |
+4 |
+30 |
+4 |
+6.50 |
+(Ammo Loc: 1 LT, 1 RT)
+1 Streak SRM 6 |
+LT |
+4 |
+|
+2 |
+4.50 |
+1 ER Small Laser |
+HD |
+2 |
+|
+1 |
+.50 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+2.50 |
+(Jump Jet Loc: 1 CT, 2 LL, 2 RL)
+TOTALS: |
+|
+25 |
+|
+72 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+6 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+11,634,894 C-Bills |
+Battle Value: |
+1,547 |
+Cost per BV: |
+7,520.94 |
+Weapon Value: |
+1,593 / 1,311 (Ratio = 1.03 / .85) |
+Damage Factors:     |
+SRDmg = 29; MRDmg = 10; LRDmg = 4 |
+BattleForce2: |
+MP: 5J,    Armor/Structure: 5/2 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 1 |
+|
+Class: MM,    Point Value: 15 |
+Created with HeavyMetal Pro
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Nightstalker666 |
+5 |
+6/9/2005 |
+|
+I like it. why do you have it so that your sensor's and life support take up extra tonnage? whatever, I used to like the shadowhawk the best, but this is a much better mech for it's size. |
+|

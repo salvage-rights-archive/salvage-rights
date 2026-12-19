@@ -1,0 +1,216 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=15665
+WAYBACK CAPTURE: 20110925213917
+FILE: pages/solaris7/s7_design_battlemech_15665.html
+TITLE: Exterminator II EXT-4Db
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15665
+SUNDAY, AUGUST 21, 2011
+184 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15665 ]
+Exterminator II EXT-4Db
+Level: Custom Level 3 / 2750
+Era [Rules]: All Eras (non-canon) [Experimental Tech]
+Technology: Inner Sphere  Biped
+Tonnage: 65 Tons
+Designer: master arminas
+Armory: Royal Mech Works
+Exterminator II  EXT-4Db
+Rules Level: |
+Experimental Tech |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+0 |
+Extinct By: |
+Never |
+Chassis: |
+Unknown Endo-Steel |
+Power Plant: |
+Unknown 390 Fusion XL Engine |
+Cruising Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+Unknown |
+Jump Capacity: |
+180 meters |
+Armor: |
+Unknown Standard Armor |
+Armament: |
+1 Snub-Nose PPC |
+1 Medium Laser |
+2 Small Pulse Lasers |
+Manufacturer: |
+Unknown |
+Primary Factory: |
+Unknown |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+Overview
+[AUTHOR'S NOTE: This design has been heavily reworked to incorporate the systems listed in the original fluff, plus my own brand of Royal upgrading. Enjoy.]
+The Exterminator is a heavy 'Mech designed to hunt down and kill enemy command units. Moving at the speed of a light 'Mech, it uses stealth to surprise it's victims.
+Our Royal upgrade kept the XL engine, since nothing else would allow the Ah Nald to move at 6/9/6. We did decide to use Endo-Steel and 11.5 tons of standard armor, however. There simply wasn't enough room to fit the chassis with ferro-fibrous. That gives this Terminator a 87.2% maximum armor protection. Always wear protection, children. This has been a public service announcement. Now back to the 'Mech.
+Weapons have been completely revamped. The primary gun is a Snub-Nose PPC in the right arm. Possessing the same range as a standard Laser Laser, the SN-PPC is substantially more accurate over its short- and medium- ranges, and deals more damage at short-range. Only at long-range does this Terminator lose damage relative to the standard Large. For anti-personnel work, two Small Pulse Lasers were fitted to the left arm. Secondary weapons consists of a single Medium Laser in the head.
+Like the orginal Exterminator, the Royal model is also fitted with Chamelon Light Polarization Shields and Null-Signature Sheath. Despite carrying fifteen double-strength heat sinks, the Terminator can still overheat when jumping and firing all weapons with the NSS and CLPS activated. However, it can walk and fire the Snubbie and Medium with the Null Signature and Chameleon Shields active and remain at zero net heat.
+Sure, the 'Mech carries the weapons of a high-end Light, along with the speed of a Phoenix Hawk. But, the combination of Null Signature and Chameleon Light Polarization makes it extremely difficult for hostile units to detect, let alone target. And the Terminator has armor protection that many other heavies only wish they had.
+It's not the main course for everyone, but if the Royal Exterminator is your cup of tea, then a tasty cup of tea it is indeed.
+Technology Base: |
+Inner Sphere |
+65.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+19,295,760 C-Bills |
+BV2: |
+1,537 |
+Tech Rating/Era Availability: |
+E/X-X-X |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Endo-Steel |
+3.50 |
+Internal Locations: 3 LT, 3 RT, 4 LA, 4 RA |
+Engine: |
+390 |
+XL Fusion Engine |
+23.00 |
+Walking MP: |
+6 |
+Running MP: |
+9 |
+Jumping MP: |
+6 Standard |
+Jump Jet Locations: 3 LT, 3 RT |
+6.00 |
+Heat Sinks: |
+15 (30) - Double (15 in engine) |
+5.00 |
+Gyro: |
+Standard |
+4.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+184 points - Standard Armor |
+11.50 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+21 |
+25 |
+Center Torso (rear): |
+|
+6 |
+R/L Torso: |
+15 |
+22 |
+R/L Torso (rear): |
+|
+5 |
+R/L Arm: |
+10 |
+20 |
+R/L Leg: |
+15 |
+25 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Snub-Nose PPC |
+RA |
+10 |
+2 |
+6.00 |
+2 Small Pulse Lasers |
+LA |
+4 |
+2 |
+2.00 |
+Medium Laser |
+HD |
+3 |
+1 |
+1.00 |
+Null Signature System |
+* |
+10 |
+7 |
+0.00 |
+Chameleon LPS |
+* |
+6 |
+6 |
+0.00 |
+* The Null Signature System occupies 1 slot in every location except the HD.
+* The Chameleon LPS occupies 1 slot in every location except the HD and CT.
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 6 |
+Points: 15 |
+6j |
+3 |
+2 |
+0 |
+0 |
+3 |
+0 |
+Structure: 3 |
+|
+Special Abilities: ECM, STL, ENE, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+Design Updated on 9/17/2011 8:53:55 PM
+8/23/2011
+Ice Hellion
+Interesting design.
+It still has problems with firepower but this 'Mech had them since the beginning (the price for a high mobility).
+8/22/2011
+lucho
+Sneaky (not so)little SOB, and difficult to modify as a result. You might consider swapping one of the SPLs for a second ML: risk a little heat for a chance at more oomph.
+Even so, a fun ride in the right hands
+8/22/2011
+jadedtoxicpixie
+This is going to ruin some remf's day :) It might have trouble in a stand up fight versus another heavy or assault, but between the stealth systems, the speed and the heavy armour & IS it's not likely to ever get in one!
+Shoot 'em in the back of the head before they even get a target lock!
+8/22/2011
+Warhawk
+Given that the "original" model (the TRO 2750 being suspect with ComStar's interference) only carried a missile rack and a quartet of lasers, the Snubby is a welcome addition. Very solid design and not a whole lot of room for modification either.
+8/21/2011
+Falkwulf
+The star league royal P-Hawk has a snubbie. Ummm well I like what you did here on this royal. Its a real Mobile HQ hunter. And a command vehicle killer. But a command mech would take it apart especially a heavy or assult command mech.
+http://www.sarna.net/wiki/Snub_Nose_PPC there's a link that makes a note of the snubbie being distributed during the acient SL
+8/21/2011
+master arminas
+Yeah, but this is an SLDF Royal Mech, circa 2760-66 or so. Capellan stealth isn't invented for another 300 years!
+8/21/2011
+Ice_Lion
+You might try Capellan Stealth armor, a little cooler running, though fitting in an ECM may be a challenge.
+@Master Arminas: I thought the Snub-Nose PPC was also 3060 Era as the Capellan Stealth Armor, reason I was suggesting it...
+*edit* I'm finding a referance that it(Snubbie) was distributed durring the SL Era yet the Available Year is 3067 as it's 1st introduction, so I am a bit confused.

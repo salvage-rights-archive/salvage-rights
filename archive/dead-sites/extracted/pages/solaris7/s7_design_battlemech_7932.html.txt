@@ -1,0 +1,177 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7932
+WAYBACK CAPTURE: 20071014041640
+FILE: pages/solaris7/s7_design_battlemech_7932.html
+TITLE: Dauntless DAT-3Y
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7932
+TUESDAY, FEBRUARY 13, 2007
+UPDATE: 2/13/2007
+83 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7932]
+|
+Dauntless DAT-3Y |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+80 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JANUARY 31, 3061 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Light 320 |
+17T |
+Gyro: |
+Standard |
+4T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+10  |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+8 |
+15 |
+Head |
+3 |
+9 |
+Center Torso |
+25 |
+40/7 |
+L/R Torso |
+17 |
+26/7 |
+L/R Arm |
+13 |
+25 |
+L/R Leg |
+17 |
+33 |
+|
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Light Gauss Rifle |
+LT |
+5 |
+12 |
+1 |
+Light Gauss Rifle |
+RT |
+5 |
+12 |
+1 |
+Ammo (Light Gauss Rifle) 16 |
+LT |
+1 |
+1 |
+1 |
+Ammo (Light Gauss Rifle) 16 |
+RT |
+1 |
+1 |
+1 |
+Medium Pulse Laser |
+LA |
+1 |
+2 |
+1 |
+Medium Pulse Laser |
+RA |
+1 |
+2 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+|
+Totals |
+|
+17 |
+33 |
+Overview: |
+As a new multi role mech THe dauntlesss was made to do thethe job without much imagination. it was made in effort of protection and attack in non-urban situations it is a long range fighter with some short range guard weapons. it is relatively fast for a 80 ton mech and is a powerful asset to many lances or battalions being able combat from afar while being able to sustain itself in close quarters combat. it is usually teamed up with other long range fire mechs particuraly the Thug. though it does not excel in one job it gets the job done well enough. |
+Capabilities: |
+Its tow light gauss rifles allow for long range support while pulse lasers fend off faster mech who might interceed the Dauntless making this mech invaluable to many situations. its speed allows it to get there relativley fast . |
+Configuration / Variants: |
+another configuration is being discussed right now the new variant is either going to switch out the two llight gauss rifles for other weapons and possibly switch around the laser configuartion a bit. |
+Battle History: |
+it has had mixed reports of sucess in most occasions but can be a bit hard t use in Urban combat. |
+Deployment: |
+it is right now in service with the federated suns and the draconis combine |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+2/15/2007 |
+2/15/2007 |
+It looks like a new version of the Rifleman (in its philosophy).
+It might look a bit undergunned at middle range with only two Light Gauss Rifles to fire (and a limited supply of ammo). I think I would reduce the speed and use a MASC to free some weight for other energy bases weapons for the middle range.
+Also do not forget to use Double Heat Sinks. |
+Warhawk |
+0 |
+2/13/2007 |
+|
+A nice design, but a minor fluff issue over the use of Light Gauss Rifles for a Davion 'Mech. Given the problems with acquiring them in the time period, specifically that problems with getting them from House Marik caused them to be dropped from the Glory Fire Support Vehicle would also limit them in Davion units.
+CASE would be nice also, especially since the Light Engine is less vulnerable to torso engine death and the LGR will explode when hit critically. |
+|

@@ -1,0 +1,211 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=14633
+WAYBACK CAPTURE: 20101127195721
+FILE: pages/solaris7/s7_design_battlemech_14633.html
+TITLE: Shadow Flare BHKU-55DK
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14633
+FRIDAY, NOVEMBER 26, 2010
+65 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14633 ]
+Shadow Flare BHKU-55DK
+Level: Custom Level 2 / 3075
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 55 Tons
+Designer: Gecarcinus
+Armory: Fisher-Price Mechworks
+Shadow Flare SSW (Solaris Skunk Werks) File
+Faction Availability
+Olga,
+I'm hoping you can help me troubleshoot Donkey Kong's number four laser mount. It's taking longer than the rest to show green on the diag MFD when I power up. Nothing feels wrong at all after that, so it seems to be just a startup bug. I checked it out myself right after my last run. I also manually isolated it and ran the self-tests, and I'm sure there's nothing wrong with the laser itself so it looks like I'll need to trace all the connections and possibly dig into the data systems. Did yours ever do something like that, or is it just mine?
+Sten.
+Shadow Flare BHKU-55DK
+55 Ton Inner Sphere Biped
+Rules Level: Tournament Legal
+Era: Clan Invasion
+Tech Rating/Era Availability: E/X-X-E
+Production Year: 3070
+Cost: 5,843,707 C-Bills
+Battle Value: 1,793
+Chassis: Unknown Endo-Steel
+Power Plant: Unknown 275 Fusion Engine
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: None
+Jump Capacity: 150 meters
+Armor: Unknown Light Ferro-Fibrous
+Armament:
+1 Heavy PPC
+6 Medium Lasers
+1 C3 Computer (Slave)
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+|
+|
+|
+Top: a chassis prototype showing
+an early weapons selection
+Left: the -55DK, the most
+successful C3-equipped
+configuration so far
+|
+================================================================================
+Equipment Type Rating Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel 91 points 3.00
+Internal Locations: 3 LT, 3 RT, 3 LA, 3 RA, 1 LL, 1 RL
+Engine: Fusion Engine 275 15.50
+Walking MP: 5
+Running MP: 8
+Jumping MP: 5 Standard
+Jump Jet Locations: 1 CT, 2 LT, 2 RT 2.50
+Heat Sinks: Double Heat Sink 10(20) 0.00
+Gyro: Standard 3.00
+Cockpit: Standard 3.00
+Actuators: L: SH+UA+LA+H R: SH+UA+LA+H
+Armor: Light Ferro-Fibrous AV - 185 11.00
+Armor Locations: 1 CT, 1 LT, 1 RT, 1 LA, 1 RA, 1 LL, 1 RL
+Internal Armor
+Structure Factor
+Head 3 9
+Center Torso 18 24
+Center Torso (rear) 12
+L/R Torso 13 18
+L/R Torso (rear) 8
+L/R Arm 9 18
+L/R Leg 13 26
+================================================================================
+Equipment Location Heat Critical Mass
+--------------------------------------------------------------------------------
+C3 Computer (Slave) HD 0 1 1.00
+Heavy PPC RA 15 4 10.00
+4 Medium Lasers LA 12 4 4.00
+Medium Laser RT 3 1 1.00
+Medium Laser LT 3 1 1.00
+Free Critical Slots: 10
+BattleForce Statistics
+MV S (+0) M (+2) L (+4) E (+6) Wt. Ov Armor: 6 Points: 18
+5j 3 3 1 0 2 2 Structure: 5
+Special Abilities: C3S, ENE, SRCH, ES, SOA
+Hal,
+I'm happy to tell you that I did have the same thing happen with Spunky, and it turned out to be a harmless side-effect of industrial streamlining. I had a lot of fun finding that out, though! Like you said, it works perfectly after Betty unlocks weapons but we checked the power connections anyway since it was (relatively!) easy to do. We tried replacing the whole thing with a spare and swapping them all around, and the startup lag didn't change; it was always whichever laser is in the number four slot. We ended up tearing the whole arm off to diag all the internal sensors, but of course they were fine. In the end it turned out to be because the T&T module uses two FC cards for the lasers; one for the first three arm mounts, and one for the rest. D'oh! It takes an extra heartbeat to init the submodule, so it seems like the first laser after that is slow to come online. We should have gotten a clue much earlier when we noticed the fourth mount seems added onto the design afterward, but I guess we were too busy noticing how luxurious the power and cooling connections are. There are other odd quirks that look like leftovers, too. The C3 unit pops right out of the head, and there are a lot of unused connections behind it. I could even put a flamer in there, there's support for it!
+Olga.
+Left Arm
+[09] 18
+Shoulder
+Upper Arm
+Lower Arm
+Hand
+Endo-Steel
+Endo-Steel
+Endo-Steel
+Lt. Ferro-Fibrous
+Medium Laser #1
+Medium Laser #2
+Medium Laser #3
+Medium Laser #4
+Left Leg
+[13] 26
+Hip
+Upper Leg
+Lower Leg
+Foot
+Endo-Steel
+Lt. Ferro-Fibrous
+|
+Left Torso
+[13] 18/08
+Endo-Steel
+Endo-Steel
+Endo-Steel
+Lt. Ferro-Fibrous
+Jump Jet
+Jump Jet
+Medium Laser #5
+[empty]
+[empty]
+[empty]
+[empty]
+[empty]
+|
+Head
+[3] 9
+Life Support
+Sensors
+Cockpit
+C3 Slave #1
+Sensors
+Life Support
+Center Torso
+[18] 24/12
+Engine
+Engine
+Engine
+Gyro
+Gyro
+Gyro
+Gyro
+Engine
+Engine
+Engine
+Lt. Ferro-Fibrous
+Jump Jet
+|
+Right Torso
+[13] 18/08
+Endo-Steel
+Endo-Steel
+Endo-Steel
+Lt. Ferro-Fibrous
+Jump Jet
+Jump Jet
+Medium Laser #6
+[empty]
+[empty]
+[empty]
+[empty]
+[empty]
+|
+Right Arm
+[09] 18
+Shoulder
+Upper Arm
+Lower Arm
+Hand
+Endo-Steel
+Endo-Steel
+Endo-Steel
+Lt. Ferro-Fibrous
+Hv. PPC #1
+Hv. PPC #1
+Hv. PPC #1
+Hv. PPC #1
+Right Leg
+[13] 26
+Hip
+Upper Leg
+Lower Leg
+Foot
+Endo-Steel
+Lt. Ferro-Fibrous
+|
+credits: both illustrations by Clint Langley, for the BT CCG
+If you like them, you can find a few more of his Novas on sarna.net too.
+As some of you probably suspect, the table is heavily influenced by the MW2 series' mechlabs. If you like it, I'd like for you to use it too because it's intended to make it easier for readers to see what kind of space is available for playing around.
+User Reviews
+11/26/2010
+KlavoHunter
+Mmm, the fun techy-talk helps distract me from the fact that this is the most scrumptiously munchy 55-ton 5/8/5 HPPC/6ML/C3Slave I've seen in a while...
+Design Updated on 11/26/2010 4:41:35 PM
+Design Updated on 11/26/2010 4:38:13 PM
+Design Updated on 11/26/2010 4:32:27 PM
+Design Updated on 11/26/2010 4:29:29 PM
+Design Updated on 11/26/2010 4:28:49 PM
+quick fix for possible formatting problem Design Updated on 11/26/2010 4:27:42 PM
+Design Updated on 11/26/2010 4:17:48 PM
+11/26/2010
+Gecarcinus
+Design Updated (technical difficulties)
+Okay, I hope I have the new crit table looking readable. If it still looks screwy please let me know, and what browser you're using.

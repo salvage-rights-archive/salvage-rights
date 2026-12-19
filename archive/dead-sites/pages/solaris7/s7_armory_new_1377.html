@@ -1,0 +1,378 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+	<title>
+		Battleworthy Arms Armory
+	</title>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-16" />
+	<meta name="description" content="Solaris7, The Gaming World: Information for Classic Battletech Communities" />
+	<meta name="keywords" content="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,
+	clan,clans,federation,commonwealth,suns,lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,
+	draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,periphery,inner,sphere,merc,mercs,
+	mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+	solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,
+	myomer,castle,brian,first,lord,exodus,civil,succession,general,aleksandr,terra,
+	precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,hanse,victor,tukayyid,sun,tzu,
+	warlord,wardens,crusaders,dragoons,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game," />
+	<meta name="author" content="George 'Skyhigh' Blouin" />
+	
+	<script src="/includes/jquery/jquery-1.2.pack.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.bgiframe.pack.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.dimensions.pack.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.tooltip.pack.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.idTabs.pack.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.corner.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery-calendar.pack.js" type="text/javascript" language="javascript"></script>
+		
+	<script type="text/javascript" src="/Includes/js/Solaris7.js" language="javascript"></script>
+	<script type="text/javascript" src="/Includes/Menu/milonic_src.js"></script>
+	<script type="text/javascript" src="/Includes/Menu/mmenudom.js"></script>
+	<script type="text/javascript" src="/Includes/Menu/menu_data.js"></script>
+	<!--[if lt IE 7.]>
+	<script defer type="text/javascript" src="/Includes/JS/pngfix.js"></script>
+	<![endif]-->
+	
+	<link href="/Includes/css/Solaris7.css" type="text/css" rel="stylesheet" />
+	<link href="/Includes/css/jquery-calendar.css" type="text/css" rel="stylesheet" />
+
+</head>
+
+<body onload="drawMenus(); urchinTracker('/Battleworthy_Arms_Armory.asp');">
+
+<table border="0" cellpadding="0" cellspacing="0" width="990" align="center">
+	<tr>
+		<td colspan="2" align="center" width="990">
+		<span class="LeftFloat"><img src="/images/widow-black.png" border="0" alt="" /></span> 
+		<a href="/"><img src="/images/website/HeaderLeft4.gif" width="145" height="100" border="0" alt="" />
+		<img src="/images/website/HeaderCenter.gif" width="480" height="100" border="0" alt="" />
+		<img src="/images/website/HeaderRight4.gif" width="145" height="100" border="0" alt="" /></a></td>
+	</tr>
+  <tr>
+    <td align="center" valign="top" width="150">
+	<form method="post" action="/Search.asp" id="form1" name="form1">
+	<table width="150" border="0" cellpadding="1" cellspacing="0" align="center">
+      <tr>
+        <td><input type="text" id="EngineString" name="SearchString" value="" size="15" />&nbsp;
+			<input type="submit" id="EngineBtn" value="Go!" class="Button" name="EngineBtn" /></td>
+      </tr>
+      <tr>
+		<td><a href="javascript:addEngine('Solaris7','png','Web',0)" style="font-size:8pt">Get Firefox Plugin</a></td>
+      </tr>
+    </table>
+    </form>
+	<script type="text/javascript">
+	<!--
+	function errorMsg()
+	{
+	  alert("Netscape 6 or Mozilla is needed to install a sherlock plugin");
+	}
+	function addEngine(name,ext,cat,type)
+	{
+	  if ((typeof window.sidebar == "object") && (typeof
+	  window.sidebar.addSearchEngine == "function"))
+	  {
+	    //cat="Web";
+	    //cat=prompt('In what category should this engine be installed?','Web')
+	    window.sidebar.addSearchEngine(
+	      "http://www.solaris7.com/files/firefox/"+name+".src",
+	      "http://www.solaris7.com/files/firefox/"+name+"."+ext,
+	      name,
+	      cat );
+	  }
+	  else
+	  {
+	    errorMsg();
+	  }
+	}
+	//-->
+	</script>
+    <img border="0" src="/images/website/Nav-Top.gif" width="150" height="25" alt="" /><br />
+    <img src="/images/website/Nav-Members.gif" id="Members" name="Members" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Members1', 'Members', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Communications.gif" id="Comm" name="Comm" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Communications4', 'Comm', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Armory.gif" id="Armory" name="Armory" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Armory5', 'Armory', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-TechReadout.gif" id="TRO" name="TRO" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Technical Readouts32', 'TRO', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Fiction.gif" id="Fiction" name="Fiction" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Fiction33', 'Fiction', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Planet.gif" id="Planet" name="Planet" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Planetary Database34', 'Planet', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Links.gif" id="Link" name="Link" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Website Links35', 'Link', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Gallery.gif" id="Image" name="Image" border="0" height="25" width="150" alt=""
+	    onmouseover="popup('Image Gallery36', 'Image', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Downloads.gif" id="Download" name="Download" border="0" height="25" width="150" alt=""
+	    onmouseover="popup('Downloads37', 'Download', -20, 150);" onmouseout="popdown();" /><br />
+	<a href="/NewAdditions.asp"><img src="/images/website/Nav-NewAdditions.gif" border="0" height="25" width="150" alt="" /></a><br />
+	<a href="/Projects/ProjectList.asp"><img src="/images/website/Nav-Project.gif" border="0" height="25" width="150" alt="" /></a><br />
+	<img src="/images/website/Nav-Ladder.gif" id="Ladder" name="Ladder" border="0" height="25" width="150" alt=""
+		onmouseover="popup('MegaMek Ladder40', 'Ladder', -20, 150);" onmouseout="popdown();" /><br />
+    <!--
+    <script>
+    
+    </script>
+    
+	<noscript>
+	
+	</noscript>
+	-->
+	
+    <img border="0" src="/images/website/Nav-Bottom.gif" width="150" height="25" alt="" /><br />
+    
+    <br />
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+    <input type="hidden" name="cmd" value="_s-xclick" />
+    <input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but04.gif" name="submit" alt="Make payments with PayPal - it's fast, free and secure!" />
+    <input type="hidden" name="encrypted" value="-----BEGIN PKCS7-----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-----END PKCS7-----
+    " />
+    </form>
+    <a href="/Donations.asp">Why Donate?</a>
+    <br /><br />
+    <a href="http://www.classicbattletech.com/" target="_new"><img src="/Images/Sites/CBT.gif" border="0" alt="" /></a>
+	<br /><br />
+    <a href="http://www.battlecorps.com/" target="_new"><img src="/Images/Sites/Battlecorps.gif" border="0" alt="" /></a>
+    <br /><br />
+    <a href="http://www.catalystgamelabs.com/" target="_new"><img src="/Images/Sites/catalyst_logo.png" border="0" alt="" /></a>
+    <br /><br />
+    <a href="http://www.classicbattletech.com/" target="_new"><img src="/Images/Sites/cbt20.gif" border="0" alt="" /></a>
+    <br /><br />
+    </td>
+    <td valign="top" align="left" width="840">
+    <div>
+		<div class="RightFloat">
+			
+		</div>
+		<div class="LeftFloat">
+			<a href="/Printable.asp?Page=/Armory/ArmoryInfo.asp&amp;QS=ID%3D1377"><img src="/Boards/images/icon_print.gif" width="16" height="17" border="0" alt="" /></a>
+		</div>
+		<div class="LeftFloat" style="margin-left: 10px;">
+			<a class="Chat" href="http://www.meebo.com/room/solaris7/" target="_blank">Chat Now!</a>
+		</div>
+    </div>
+    <a name="TopOfPage"></a><br />
+    <img src="/images/website/trans.gif" width="840" height="1" border="0" alt="" />
+	<h1>Battleworthy Arms</h1>
+	<div class="Header PadSmall">CEO: <a href="/Members/MemberProfile.asp?ID=2424">User V.J.</a></div>
+	<div class="Header PadSmall">Location: <a class="NewsLink" href="/Planets/PlanetInfo.asp?ID=1510">Outreach</a></div>
+	<div class="Header PadSmall">Founded: 1/10/2006</div>
+	<div class="Header PadSmall">Data Updated: 10/11/2007</div>
+	
+<br clear="all" />
+<div id="Tabs" class="idTabs">
+	<ul>
+		<li><a href="#Description">Description</a></li>
+		<li><a href="#BattleMechs">BattleMechs (8)</a></li>
+		<li><a href="#Vehicles">Vehicles (0)</a></li>
+		<li><a href="#Fighters">Fighters (0)</a></li>
+		<li><a href="#Spaceships">Spaceships (0)</a></li>
+		<li><a href="#BattleArmors">Battle Armor (0)</a></li>
+		<li><a href="#ProtoMechs">ProtoMechs (0)</a></li>
+		<li><a href="#Miniatures">Miniatures (0)</a></li>
+	</ul>
+	<div id="Description">
+A D.R.C. corporation, Battleworthy Arms was founded in 3011 to combat decreased sales of the higher end models of the D.R.C. The concept behind Battleworthy Arms was simple, cheap 'Mechs. It has since become one of the most profitable investments of the D.R.C. Critics of Battleworthy Arms often accuse them of producing 'mechs espically geared towards pirates and outlaws seeing how many of their designs are piloted by pirates. When the "Raider" line of 'mechs was first introduced it created an uproar of protest among many of the peripherial states claiming that a disproportionate amount of Battleworthy Arms 'mechs were used in pirate raids. When faced with these series of scathing accusations a Battleworthy Arms public representive released this public rebuttal " As a weapon manufacturer our business is the sale and distrubution of weapons; they are designed to destory things and kill people we do not condone any actions that result in the loss of innocent life, however, we cannot control who uses our product. We take every step possible to ensure that our 'mechs stay in the right hands." The reprecussions of this comment and the continued reports of heavy pirate activity remain to be seen. <BR><BR>Acquisition of Clan Beam Tech<BR><BR>In the early 40’s rumors had begun to spread among various pirate gangs and outlaws of mysterious raiders with advanced technology and superior tactics were attacking fringe outposts. All though reps fiercely deny it Battleworthy Arms maintain a cordial business relationship with many of the larger pirate groups. Contacts within these groups dismissed these rumors as drunken babble and “scary” pirate stories. That was until one of these contacts Mathias Etienne when on a delivery to one of these outposts came into contact with them himself. The drop was on the fringe planet Taimerell a planet so obscure it fails to show on any charts to this date, but this planet plays a very large part in Battleworthy Arms history. When the pirate king failed to show up for the drop Mathias became suspicious after a little searching found the pirates or what was left of them. Very shortly after that the mysterious raiders found them. Luckily for Mathias a battalion of F.A.S.A. (Fox’s Asset Security Agency) mercenaries were hitching a ride on the same jumpship and the ensuing battle was a quick and vicious battle between what appeared to be reinforced company and the F.A.S.A. battalion. The end result found two thirds of the F.A.S.A. battalion destroyed along most of the raiders. Ever the business man Mathias interrogated the leader and with the aid of several powerful if illegal truth serums he was introduced to the Clans. The man they had captured was Uriel that was it no last name or “blood name” as he bitterly referred to it. If it weren’t for the technologically advanced charred hulks of the raiders ‘mechs (including a Gladiator that had been undergoing repairs during the engagement) Mathias would have dismissed the whole thing as an elaborate story from a deranged mind.<BR><BR>Apparently Uriel and his unit was an advanced scout unit sent to test out Inner Sphere defenses for an impending large scale invasion. After further investigation at Threshold and additional scrutiny of their ‘mechs it was decided that further investigation would be in the company’s best interest. With Uriel’s information the D.R.C. (Battleworthy Arms’ parent company) launched an expedition to find the Clans local base of operations. <BR><BR>Located on an unnamed planet the expedition skirted around the planets orbit well outside their sensor range. Or so they thought. The local commander knew full well of their subtle probing and was amused. According to Uriel he was eccentric by even Clan standards and was well on his way to losing his command. The commander was a “Star Colonel” by the name of Harrow. Harrow sent out a batch ball to the expedition force demanding a fight and refusing any offers of negotiation. With knowledge of Clan ways gleaned from Uriel they sent a reply challenging Harrow to a one on one contest. Surprised and somewhat impressed Harrow accepted. The battle was between Harrow in a Loki and F.A.S.A.’s best pilot Ether in an almost pristine Gladiator ‘mech (Uriel’s). The fight was ferocious but in the Ether got the worst of it. When defeat was apparent Ether with the loss of all his weapons literally dropped kicked Harrow’s Loki knocking both of them to the ground. As Ether struggled to get his armless Gladiator upright Harrow put his foot on his chest and demanded he yield. Ether refused by blowing his fusion reactor knocking Harrow on his back once again. <BR><BR>Although they had lost Harrow was impressed by Ether’s stubborn last stand. Saying it was the most backbone he had seen yet in the Inner Sphere and no one had ever knocked him down twice in a fight. A deal was struck to meet everyone’s satisfaction. Harrow needed to send back more evidence backing up the decision to launch a full scale invasion as it stood hard-line wardens were pushing for an even more cautious advance that could take up to a decade. The D.R.C. wanted access to their advanced weaponry. Harrow got the ball rolling and within two years five D.R.C. technicians were allowed full access for ten hours on Harrow’s planet with numerous laser weapons. The technicians of course weren’t allowed take anything home with them, but had managed to discreetly make full copies of the schematics for both the weapons themselves and the machine tools needed to make them. In return the D.R.C. gave them the Kell Hounds. They were the driving force behind the contract that sent the Kell Hounds out into the fringes. The D.R.C. claimed these were some of the best troops the Inner Sphere had to offer and after their sound defeat the invasion heated up. <BR><BR>With their schematics and through rigorous reverse engineering the D.R.C. had prototype lasers and PPC’s. Any materials they couldn’t find in system they managed o find appropriate substitutes for.  By 3055 the D.R.C. had its own ER lasers and ER PPC’s in limited production. Shortly after the defeat of the Kell Hounds the D.R.C. sent another emissary to Harrow requesting a similar deal for clan missile tech. The emissary was beaten nearly to death was told that if anyone else ever suggested that he would DEAL with anyone Inner Sphere he would kill them.  <BR>
+		<br clear="all" />
+	</div>
+
+<div id="BattleMechs">
+
+<table border="0" cellpadding="2" cellspacing="1" width="100%" class="S7Table">
+
+	<tr>
+		<td colspan="6" class="Header">BattleMech</td>
+	</tr>
+
+<tr>
+	<td class="ColumnHeader">BattleMech Name</td>
+	<td class="ColumnHeader" align="center">Tonnage</td>
+	<td class="ColumnHeader">Technology</td>
+	<td class="ColumnHeader" align="center">Level</td>
+	<td class="ColumnHeader" align="center">TRO</td>
+	<td class="ColumnHeader" align="center">Rvw</td>
+</tr>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5956');">
+    <TD WIDTH=60%>
+    
+    <A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5956');">
+    Starraider-RMS-5</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>35</TD>
+    <TD NOWRAP>Clan</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3055</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5958');">
+    <TD WIDTH=60%>
+    
+    <A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5958');">
+    Novaraider-RMS-15</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>65</TD>
+    <TD NOWRAP>Clan</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3055</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5957');">
+    <TD WIDTH=60%>
+    
+    <A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5957');">
+    Sunraider-RMS-20</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>80</TD>
+    <TD NOWRAP>Clan</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3055</TD>
+    <TD ALIGN="CENTER" NOWRAP>5</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5349');">
+    <TD WIDTH=60%>
+    
+    <A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5349');">
+    Tinman-TM-S33</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>35</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3058</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5962');">
+    <TD WIDTH=60%>
+    
+    <A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5962');">
+    Moonraider-RMS-10</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>45</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3055</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5679');">
+    <TD WIDTH=60%>
+    
+    <A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5679');">
+    Riptide-RST-603</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>65</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3055</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5699');">
+    <TD WIDTH=60%>
+    
+    <A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5699');">
+    Gunman-GM-15</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>85</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3057</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5695');">
+    <TD WIDTH=60%>
+    
+    <A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5695');">
+    Grinder-GRM-161</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>95</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3057</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+</table>
+<br />
+
+	<br clear="all" />
+</div>
+
+<div id="Vehicles">
+
+	<br clear="all" />
+</div>
+
+<div id="Fighters">
+
+	<br clear="all" />
+</div>
+
+<div id="Spaceships">
+
+	<br clear="all" />
+</div>
+
+<div id="BattleArmors">
+
+	<br clear="all" />
+</div>
+
+<div id="ProtoMechs">
+
+	<br clear="all" />
+</div>
+
+<div id="Miniatures">
+
+	<br clear="all" />
+</div>
+
+</div>
+
+<br />
+		<br />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="#TopOfPage"><img src="/Boards/images/icon_go_up.gif" border="0" alt="" /></a></td>
+    <td><span class="Copyright">Copyright &copy; 2007 Solaris7 Industries.&nbsp; All Rights Reserved</span></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+    <br /><span class="Copyright">WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video 
+    and/or any proprietary material used in connection with the game <b><i>Classic BattleTech</i></b>. WizKids, LLC has granted permission to 
+    Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but 
+    does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever.</span></td>
+  </tr>
+</table>
+<a href="http://www.milonic.com" class="Milonic">http://www.milonic.com</a>
+<script src="http://www.google-analytics.com/urchin.js" type="text/javascript"></script>
+<script type="text/javascript">
+_uacct = "UA-50063-2";
+//urchinTracker();
+</script>
+</body>
+</html>

@@ -1,0 +1,566 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1456
+WAYBACK CAPTURE: 20050910020946
+FILE: pages/solaris7/s7_design_battlemech_1456.html
+TITLE: Templar (Mods) TLR1-O
+
+Templar (Mods) - TLR1-O : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1456
+SATURDAY, JULY 31, 2004
+UPDATE: 12/11/2004
+118 DOWNLOADS
+Templar (Mods) TLR1-O |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+85 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE SEPTEMBER 19, 3063 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 340 |
+13.5T |
+Gyro: |
+Standard |
+4T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+13 [26] |
+3T |
+|
+13 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+4.5 |
+16.5 |
+Head |
+3 |
+9 |
+Center Torso |
+27 |
+44/10 |
+L/R Torso |
+18 |
+26/10 |
+L/R Arm |
+14 |
+28 |
+L/R Leg |
+18 |
+36 |
+|
+Elena Hasek |
+Battle Value: |
+1492 |
+|
+C-Bill Cost: |
+25,303,762 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Autocannon/10 |
+RA |
+7 |
+12 |
+1 |
+Streak SRM-4 |
+LT |
+1 |
+3 |
+1 |
+ER Large Laser |
+CT |
+2 |
+5 |
+1 |
+ER PPC |
+LA |
+3 |
+7 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+2 |
+Ammo (Autocannon/10) 10 |
+RA |
+2 |
+2 |
+2 |
+Ammo (Autocannon/10) 10 |
+RT |
+2 |
+2 |
+1 |
+Ammo (Streak SRM-4) 25 |
+RT |
+1 |
+1 |
+1 |
+Targeting Computer |
+LT |
+6 |
+6 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+45 |
+40.5 |
+David Tal |
+Battle Value: |
+1653 |
+|
+C-Bill Cost: |
+25,266,762 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Gauss Rifle |
+RA |
+7 |
+15 |
+2 |
+ER Medium Laser |
+CT |
+2 |
+2 |
+1 |
+Autocannon/10 |
+LT |
+7 |
+12 |
+1 |
+ER Large Laser |
+LA |
+2 |
+5 |
+2 |
+Ammo (Gauss Rifle) 8 |
+RA |
+2 |
+2 |
+4 |
+Ammo (Autocannon/10) 10 |
+RT |
+4 |
+4 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+25 |
+40.5 |
+Hospitaler |
+Battle Value: |
+2280 |
+|
+C-Bill Cost: |
+25,909,637 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Gauss Rifle |
+RA |
+7 |
+15 |
+1 |
+Streak SRM-4 |
+RT |
+1 |
+3 |
+2 |
+ER Medium Laser |
+RT |
+2 |
+2 |
+1 |
+ER Large Laser |
+LA |
+2 |
+5 |
+2 |
+Ammo (Gauss Rifle) 8 |
+RA |
+2 |
+2 |
+1 |
+Ammo (Gauss Rifle) 8 |
+RT |
+1 |
+1 |
+1 |
+Ammo (Streak SRM-4) 25 |
+RT |
+1 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+RT |
+1 |
+1 |
+2 |
+Jump Jets |
+CT |
+2 |
+2 |
+1 |
+Jump Jets |
+LT |
+1 |
+1 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+1 |
+Targeting Computer |
+RT |
+6 |
+6 |
+|
+Totals |
+|
+30 |
+40.5 |
+Cavalier |
+Battle Value: |
+2017 |
+|
+C-Bill Cost: |
+26,138,574 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Gauss Rifle |
+RA |
+7 |
+15 |
+1 |
+ER PPC |
+RT |
+3 |
+7 |
+1 |
+ER Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Rotary AC/5 |
+LA |
+6 |
+10 |
+2 |
+Ammo (Gauss Rifle) 8 |
+RA |
+2 |
+2 |
+1 |
+Ammo (Gauss Rifle) 8 |
+RT |
+1 |
+1 |
+3 |
+Ammo (Rotary AC/5) 20 |
+LT |
+3 |
+3 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+C3 Slave |
+CT |
+1 |
+1 |
+|
+Totals |
+|
+25 |
+40.5 |
+Bowman |
+Battle Value: |
+1844 |
+|
+C-Bill Cost: |
+25,997,512 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Gauss Rifle |
+RA |
+7 |
+15 |
+1 |
+ER Medium Laser |
+CT |
+1 |
+1 |
+3 |
+ER Medium Laser |
+LT |
+3 |
+3 |
+1 |
+LRM-20 |
+LA |
+5 |
+10 |
+1 |
+Artemis IV FCS |
+LA |
+1 |
+1 |
+2 |
+Ammo (Gauss Rifle) 8 |
+RA |
+2 |
+2 |
+3 |
+Ammo (LRM-20) 6 |
+LT |
+3 |
+3 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Targeting Computer |
+RT |
+5 |
+5 |
+|
+Totals |
+|
+28 |
+40.5 |
+Tancred 0.5 |
+Battle Value: |
+1849 |
+|
+C-Bill Cost: |
+26,069,199 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LRM-20 |
+RA |
+5 |
+10 |
+1 |
+Artemis IV FCS |
+RA |
+1 |
+1 |
+1 |
+ER PPC |
+RA |
+3 |
+7 |
+1 |
+ER Medium Laser |
+CT |
+1 |
+1 |
+1 |
+Rotary AC/5 |
+LA |
+6 |
+10 |
+3 |
+Ammo (LRM-20) 6 |
+LT |
+3 |
+3 |
+3 |
+Ammo (Rotary AC/5) 20 |
+LT |
+3 |
+3 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Targeting Computer |
+RT |
+5 |
+5 |
+|
+Totals |
+|
+28 |
+40.5 |
+|
+Overview: |
+When the Suns' new flagship assault 'Mech first began to spread throughout the ranks of the AFFS, many warriors were initially content with the standard weapon configurations provided. However, as the Civil War progressed a multitude of load-outs have been tried out and used by Davion warriors. whether designed because of necessity - when equipment choices were limited - or the opposite situation where a well-supplied warrior had been able to pick and choose, these custom configurations have increased in numbers as the warriors began to get familiar with the Templars and explore their possibilities.
+The two most famous configurations are, without doubt, the ones of Tancred Sandoval and Grayson Death Carlyle, and have been copied and used by many a Templar pilot unhappy with the standard configurations.
+This report details a small selection of custom Templar configurations - less well-known than the two abovementioned, but nonetheless popular amongst their users. |
+Configuration / Variants: |
+The first one to be presented is the personal configuration of Leftenant Elena Hasek , a
+distant cousin of the Duke. Discontent with the Templar Prime and its claim to "command a battlefield",
+it retains the NAIS targeting systems but uses a new set of weapons to accomplish the task.
+For ranged combat, an ER PPC and an ER Large Laser replace the Gauss Rifle. While not offering the
+concentrated punch of the GR slugs, the two weapons can, once the Laser enters range, together deliver a
+similar damage potential as the massive rifle.
+Though this change must be considered as a downgrade, the weight savings were needed to replace the
+Large Pulse-Laser with a more versatile weapon.
+Though the Pulse-Laser is an excellent close-range weapon with the accuracy to effectively battle swift
+'Mechs and vehicles, Elena Hasek felt that the Gauss Rifle was too lonely until she engaged in
+close-range fights. Attempting to find a weapon system with better range than the Pulse-Laser but still
+effective in short-range battles, she had her technicians fit a class-10 Autocannon in place of the
+Laser. Offering a 50% increase in maximum range, it can also be used with NAIS' advanced target-seeking
+gyrojet rounds, effectively emulating the Pulse-Laser's advantage in fighting swift-moving targets.
+Unfortunately, to allow for four tons of ammunition, the three remaining lasers had to removed.
+Added to the fact that the precision ammo is no more effective than standard ammo in stand-and-deliver
+fights, this variant only shines in medium-range fighting and is not nearly as proficient in close-range
+combat as the Templar Prime. Due to Leftenant Hasek's fighting style however, this trade-off was worth
+it for her, and this configurations served her and a small number of other warriors in the 8th Syrtis
+Fusiliers well during the Civil War.
+One subvariant exists, one which replaces the Streak rack and the ER LL with an LRM-15 rack with
+enhanced FCS and an ER Medium Laser. As this particular Templar was used in a C3-equipped company, it
+also mounted a C3 Slave and was an important medium-long range fire platform in the assault lance.
+To illustrate the two reasons behind these custom variants mentioned in the introduction and provide
+a contrast, the second configuration is also a variation upon the Templar Prime, but one created out of
+supply shortcomings.
+After one of many pitched engagements on Kathil, Leftenant David Tal with the 6th Syrtis
+Fusiliers limped back to his supply base only to find that there was no replacement for his ruined
+targeting computer.
+Wishing to make the best out of the situation, he first replaced the Large Pulse-Laser due to the
+same reasons as Elena Hasek.
+Further enhancing his ranged capabilities, he also replaced the Streak rack and the Medium
+Pulse-Laser with an ER Large Laser, as the Templar's excellent internal cooling systems are well able to
+handle an alpha-strike from Tal's config.
+This variant was an unpleasant surprise to many of David Tal later opponents; while expecting lone
+GR-slugs, they were at medium range also greeted by laser beams and gyrojet shells.
+The Hospitaler variant was an eventually relatively widespread config in the AFFS. It simply
+removes the two Pulse-Lasers and replaces them with four jumpjets and an ER Large Laser.
+An uncomplicated melding of the Primary's firepower and the A's mobility, this variant has become
+popular with Mechwarriors preferring a Gauss Rifle over the Ultra Autocannon in the A, and an ER Large
+Laser over the Large Pulse-Laser in the Primary.
+As Tal's variant, these changes were also used by Templar pilots to surprise their enemies due to
+the jumpjets allowing for unsuspected manoeuvres.
+Due to C3 networks becoming more and more wide-spread in the AFFS, various modifications were made to
+house the C3 Slaves. Small changes such as the removal of a Medium Laser were common, but occasionally,
+dedicated configs such as the Hasek subvariant were created. The Cavalier is another such,
+sacrificing the Targeting Computer for the raw firepower of a Gauss Rifle, ER PPC, ER ML and a RAC/5.
+Relying on the C3 network to compensate for the lost accuracy, it offers a steadily rising damage
+curve as the range to the target decreases.
+The fifth variant, "Bowman" , is yet another variation upon the Primary. A Gauss Rifle and an LRM-20
+with Artemis IV provide a hefty long-range punch along with the missiles' critical-seeking abilities,
+and four ER MLs chime in at medium ranges. Created by Davion warriors missing a missile-equipped variant
+for the Templar, it is an effective long-range fire platform and can hold its own in close-range fights.
+A subvariant created as a pure fire support platform retains the Gauss Rifle but replaces the
+remaining weaponry with an LRM15 + Artemis IV and 2 tons of ammo, along with an an ER PPC.
+Last in this brief is - reportedly - Tancred Sandoval's secondary, and later discarded
+configuration. Shifting its weapon focus to long-range battles, one of the two Rotary cannons are
+replaced with a LRM-20 rack tied to an Artemis IV FCS. Additionally, two of the ER MLs are removed to
+allow the ER LL to be upgraded to an ER PPC.
+Unfortunately, as the RAC/5 increases its potential at short range, the LRMs lose their
+effectiveness. With only an ERML to take over for the missile rack, this variant and its narrow
+effective range bracket - after the RAC entered medium range, and before the LRM's minimum - was viewed
+as something that wanted to assume too many roles and excelled at neither.
+This configuration never became widespread and was included in this brief to show one of the
+pitfalls for Mechwarriors becoming too experimental with their OmniMechs. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+OdMagnus |
+0 |
+7/31/2004 |
+|
+I put the TC in the wrong torso ^_^. |
+Warhawk |
+0 |
+7/31/2004 |
+|
+Some rather interesting variations of the Templar. The use of the new NAIS ammunition types is rather nice.
+You might want to check the crits on the Hasek model, the spacing is off. |
+|

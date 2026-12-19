@@ -1,0 +1,591 @@
+SOURCE: http://solaris7.com:80/ships/shipinfo.asp?ID=583
+WAYBACK CAPTURE: 20010527080437
+FILE: pages/solaris7/s7_old_ships_583.html
+TITLE: Catalina Class Warship
+
+|
+Catalina Class Warship |
+|
+Basic Information |
+Designer: |
+e-mail-removed |
+Tech: |
+Star League |
+Introduced: |
+2656 |
+Mass: |
+250,000 tons |
+Length: |
+425 meters |
+Width: |
+124 meters |
+Height: |
+86 meters |
+Sail Diameter: |
+995 meters |
+Fuel: |
+400 tons tons |
+Tons/Burn-day: |
+39.52 |
+Safe Thrust: |
+5 |
+Maximum Thrust: |
+8 |
+Sail Integrity: |
+3 |
+KF Drive Integrity: |
+6 |
+Heat Sinks: |
+1030 |
+Structural Integrity: |
+40 |
+Dropship Capacity: |
+2 |
+Grav Deck: |
+2 |
+Escape Pods: |
+40 |
+Life Boats: |
+10 |
+Crew: |
+76 |
+Armor |
+Fore: |
+36 |
+Fore-Sides: |
+40 |
+Aft-Sides: |
+40 |
+Aft: |
+30 |
+|
+Cargo: 2,000 tons |
+Bay 1: |
+Small Craft
+(2)
+|
+2 Door(s) |
+Bay 2: |
+Fighters
+(4)
+|
+4 Door(s) |
+Bay 3: |
+Cargo
+(2)
+|
+4 Door(s) |
+|
+|
+Weapons |
+Range Values |
+Qty |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+1 |
+Nose |
+NAC |
+200 |
+60 |
+60 |
+60 |
+- |
+- |
+1 |
+Nose |
+PPC |
+90 |
+6 |
+6 |
+6 |
+- |
+Y |
+1 |
+Nose |
+AC |
+5 |
+8 |
+8 |
+8 |
+- |
+Y |
+1 |
+Nose |
+LRM |
+30 |
+8 |
+8 |
+8 |
+- |
+Y |
+1 |
+Nose |
+Laser |
+60 |
+4 |
+4 |
+4 |
+- |
+Y |
+1 |
+Nose |
+Pulse |
+50 |
+5 |
+5 |
+- |
+- |
+Y |
+1 |
+FL |
+NPPC |
+225 |
+15 |
+15 |
+15 |
+15 |
+- |
+1 |
+FL |
+LRM |
+12 |
+3 |
+3 |
+3 |
+- |
+Y |
+1 |
+FL |
+PPC |
+45 |
+3 |
+3 |
+3 |
+- |
+Y |
+1 |
+FL |
+NAC |
+100 |
+30 |
+30 |
+30 |
+- |
+- |
+1 |
+FL |
+NL |
+70 |
+5 |
+5 |
+5 |
+5 |
+- |
+1 |
+FL |
+Laser |
+60 |
+4 |
+4 |
+4 |
+- |
+Y |
+1 |
+FL |
+AC |
+5 |
+8 |
+8 |
+8 |
+- |
+Y |
+1 |
+FR |
+NAC |
+100 |
+30 |
+30 |
+30 |
+- |
+- |
+1 |
+FR |
+NL |
+70 |
+5 |
+5 |
+5 |
+5 |
+- |
+1 |
+FR |
+Laser |
+60 |
+4 |
+4 |
+4 |
+- |
+Y |
+1 |
+FR |
+AC |
+5 |
+8 |
+8 |
+8 |
+- |
+Y |
+1 |
+FR |
+NPPC |
+225 |
+15 |
+15 |
+15 |
+15 |
+- |
+1 |
+FR |
+LRM |
+12 |
+3 |
+3 |
+3 |
+- |
+Y |
+1 |
+FR |
+PPC |
+45 |
+3 |
+3 |
+3 |
+- |
+Y |
+1 |
+LBS |
+NAC |
+200 |
+60 |
+60 |
+60 |
+- |
+- |
+1 |
+LBS |
+LRM |
+12 |
+3 |
+3 |
+3 |
+- |
+Y |
+1 |
+LBS |
+Laser |
+60 |
+4 |
+4 |
+4 |
+- |
+Y |
+1 |
+LBS |
+PPC |
+75 |
+5 |
+5 |
+5 |
+- |
+Y |
+1 |
+LBS |
+AC |
+5 |
+8 |
+8 |
+8 |
+- |
+Y |
+1 |
+LBS |
+Pulse |
+30 |
+3 |
+3 |
+- |
+- |
+Y |
+1 |
+RBS |
+NAC |
+200 |
+60 |
+60 |
+60 |
+- |
+- |
+1 |
+RBS |
+Laser |
+60 |
+4 |
+4 |
+4 |
+- |
+Y |
+1 |
+RBS |
+AC |
+5 |
+8 |
+8 |
+8 |
+- |
+Y |
+1 |
+RBS |
+LRM |
+12 |
+3 |
+3 |
+3 |
+- |
+Y |
+1 |
+RBS |
+PPC |
+75 |
+5 |
+5 |
+5 |
+- |
+Y |
+1 |
+RBS |
+Pulse |
+30 |
+3 |
+3 |
+- |
+- |
+Y |
+1 |
+AL |
+NPPC |
+225 |
+15 |
+15 |
+15 |
+15 |
+- |
+1 |
+AL |
+NL |
+70 |
+5 |
+5 |
+5 |
+5 |
+- |
+1 |
+AL |
+LRM |
+12 |
+3 |
+3 |
+3 |
+- |
+Y |
+1 |
+AL |
+Laser |
+60 |
+4 |
+4 |
+4 |
+- |
+Y |
+1 |
+AL |
+PPC |
+45 |
+3 |
+3 |
+3 |
+- |
+Y |
+1 |
+AL |
+AC |
+5 |
+8 |
+8 |
+8 |
+- |
+Y |
+1 |
+AL |
+Pulse |
+20 |
+2 |
+2 |
+- |
+- |
+Y |
+1 |
+AR |
+NPPC |
+225 |
+15 |
+15 |
+15 |
+15 |
+- |
+1 |
+AR |
+NL |
+70 |
+5 |
+5 |
+5 |
+5 |
+- |
+1 |
+AR |
+LRM |
+12 |
+3 |
+3 |
+3 |
+- |
+Y |
+1 |
+AR |
+Laser |
+60 |
+4 |
+4 |
+4 |
+- |
+Y |
+1 |
+AR |
+PPC |
+45 |
+3 |
+3 |
+3 |
+- |
+Y |
+1 |
+AR |
+AC |
+5 |
+8 |
+8 |
+8 |
+- |
+Y |
+1 |
+AR |
+Pulse |
+20 |
+2 |
+2 |
+- |
+- |
+Y |
+1 |
+Aft |
+LRM |
+18 |
+5 |
+5 |
+5 |
+- |
+Y |
+1 |
+Aft |
+Laser |
+60 |
+4 |
+4 |
+4 |
+- |
+Y |
+1 |
+Aft |
+PPC |
+30 |
+2 |
+2 |
+2 |
+- |
+Y |
+1 |
+Aft |
+AC |
+5 |
+8 |
+8 |
+8 |
+- |
+Y |
+1 |
+Aft |
+Pulse |
+50 |
+5 |
+5 |
+- |
+- |
+Y |
+Armament |
+8 NAC/30s
+120 tons NAC Ammunition
+4 Heavy NPPCs
+4 NL/45s
+20 LRM/20s w/ Artemis
+40 tons LRM Ammunition
+40 ER Large Lasers
+30 ER PPCs
+40 Gauss Rifles
+50 tons Gauss Ammunition
+24 Large Pulse Lasers
+**Has Lithium-Fusion Battery** |
+|
+Notes |
+This ship is faster than most other
+Warships and even Dropships, and much
+tougher than any other small Corvette,
+like the Vincent. It also mounts a
+fearsome array of anti-ship weapons,
+being able to get in and out of a heavy
+battle with ease. It's weapons are
+mounted in all-covering angles, so that
+no one point of the ship is
+unprotected, with many weapons having
+overlapping fields of fire. |
+History |
+This small ship was built as a small
+Corvette escort ship. It has a
+secondary function of guarding large
+Battleship ands Frigates from fighter
+swarms, which are a real danger, since
+ships like the McKenna and Texas-Class
+Battleships only have heavy, anti-ship
+missiles that can fight off hordes of
+small fighters. Given time, these
+multiple fighters could destroy even
+the toughest opponent. |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |

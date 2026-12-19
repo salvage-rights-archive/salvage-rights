@@ -1,0 +1,165 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=46
+WAYBACK CAPTURE: 20050907144259
+FILE: pages/solaris7/s7_design_ship_46.html
+TITLE: Taylor Frigate 1
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #46
+TUESDAY, APRIL 27, 2004
+113 DOWNLOADS
+Taylor Frigate 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Warship |
+Tonnage: |
+600,000 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Taylor Frigate HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE APRIL 6, 3067 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Taylor Frigate
+Tech: Inner Sphere / 3067
+Vessel Type: WarShip
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 600,000 tons
+K-F Drive System: (Unknown)
+Power Plant: Standard
+Safe Thrust: 5
+Maximum Thrust: 8
+Armor Type: Improved Ferro-aluminum
+Armament:
+6 Heavy NPPC
+1 Kraken-T
+30 Small Pulse Laser
+12 ER PPC
+30 LRM 20+ArtIV
+4 Barracuda-T
+24 Heavy Gauss Rifle
+4 NAC/30
+2 NAC/10
+------------------------------------------------------------------------------
+==Overview:==
+The Taylor is a frigate class warship. Designed to provide AA support and
+limited anti-warship support to warships as well as be a recon and picket ship
+for large fleets.
+==Capabilities:==
+She carries a massive arsenal of ant-fighter weapons and limited anti-warship
+weapons. Designed to defend heavy assets from fighters and dropships. She is
+fast as well making her an excellent raiding ship. She carries 3 squadrons of
+fighters and a demi unit of small craft. Plus 4 dropships as well to provide
+additional support usually using the new Maggot Assault dropship.
+==Battle History:==
+Frigate task force 1 the first of the frigate forces engaged a Free world
+league task force when they jumped into the styles system a newly colonzied
+Terran Republic world. The free worlds league force claiming the world for
+themselves attacked the fleet. The transport deployed her monitors and they
+formed up with the frigates. They frigates after launching her fighters
+bombers and dropships the fight was on. The frigates using thier high speed
+out manuvered the heavier and slower free worlds league warships and attacked
+them from thier weaker behind destroying the cruiser and 2 of the destroyers.
+The remaining destroyer and the light carrier both withdrew.
+==Deployment==
+100 are being used. Lately they been reassigned into groups of 5 with 4
+frigates and one medium transport and used to patrol far out systems.
+------------------------------------------------------------------------------
+Class/Model/Name: Taylor Frigate
+Mass: 600,000 tons
+Equipment: Mass
+Power Plant, Drive & Control: 180,000.00
+Thrust: Safe Thrust: 5
+Maximum Thrust: 8
+Kearny-Fuchida Hyperdrive: Compact (Integrity = 13) 271,500.00
+Lithium Fusion Battery 6,000.00
+Jump Sail: No Sail (Fusion-Charged K-F) .00
+Structural Integrity: 100 60,000.00
+Total Heat Sinks: 1,190 Double 545.00
+Fuel & Fuel Pumps: 14,513.00
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 1,500.00
+Fire Control Computers: .00
+Food & Water: (179 days supply) 328.50
+Armor Type: Improved Ferro-aluminum (780 total armor pts) 1,199.50
+Capital Scale Armor Pts
+Location: L / R
+Fore: 143
+Fore-Left/Right: 130/130
+Aft-Left/Right: 130/130
+Aft: 117
+Cargo:
+Bay 1: Fighters (36) with 8 doors 5,400.00
+Small Craft (6) 1,200.00
+Cargo (1) with 4 doors 5,137.00
+DropShip Capacity: 4 Docking Hardpoints 4,000.00
+Grav Decks #1 - 6: (90-meter diameter) 300.00
+Life Boats: 40 (7 tons each) 280.00
+Escape Pods: 40 (7 tons each) 280.00
+Crew and Passengers:
+35 Officers (34 minimum) 350.00
+138 Crew (130 minimum) 966.00
+33 Gunners (33 minimum) 231.00
+60 Marine Battle Armor Troopers/Elementals 420.00
+102 Bay Personnel .00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+3 Heavy NPPC Nose 45 45 45 45 675 9,000.00
+1 Kraken-T(10 msls) Nose 10 10 10 10 50 1,220.00
+5 Small Pulse Laser Nose 2(15) -- -- -- 10 5.00
+3 ER PPC Nose 3(30) 3(30) 3(30) -- 45 21.00
+5 LRM 20+ArtIV(54 rounds) Nose 8(80) 8(80) 8(80) -- 30 64.00
+1 Barracuda-T(10 msls) FL/R 2 2 2 2 20 800.00
+5 Small Pulse Laser FL/R 2(15) -- -- -- 20 10.00
+6 Heavy Gauss Rifle(64 rounFL/R 15(150)12(120) 6(60) -- 24 248.00
+5 LRM 20+ArtIV(54 rounds) FL/R 8(80) 8(80) 8(80) -- 60 128.00
+2 NAC/30(20 rounds) L/RBS 70 70 70 -- 400 14,032.00
+1 NAC/10(10 rounds) 60 4,004.00
+1 Barracuda-T(10 msls) AL/R 2 2 2 2 20 800.00
+5 Small Pulse Laser AL/R 2(15) -- -- -- 20 10.00
+3 ER PPC AL/R 3(30) 3(30) 3(30) -- 90 42.00
+6 Heavy Gauss Rifle(64 rounAL/R 15(150)12(120) 6(60) -- 24 248.00
+5 LRM 20+ArtIV(54 rounds) AL/R 8(80) 8(80) 8(80) -- 60 128.00
+3 Heavy NPPC Aft 45 45 45 45 675 9,000.00
+5 Small Pulse Laser Aft 2(15) -- -- -- 10 5.00
+3 ER PPC Aft 3(30) 3(30) 3(30) -- 45 21.00
+5 LRM 20+ArtIV(54 rounds) Aft 8(80) 8(80) 8(80) -- 30 64.00
+1 Lot Spare Parts (1.00%) 6,000.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 2,368 600,000.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 14,611,151,024 C-Bills
+Battle Value: 117,816
+Cost per BV: 124,016.7
+Weapon Value: 59,072 (Ratio = .50)
+Damage Factors: SRV = 3,463; MRV = 3,053; LRV = 2,024; ERV = 701
+Maintenance: Maintenance Point Value (MPV) = 389,541
+(72,751 Structure, 225,550 Life Support, 91,240 Weapons)
+Support Points (SP) = 237,123 (61% of MPV)
+BattleForce2: Not applicable
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Knightmare |
+0 |
+4/27/2004 |
+|
+The design is pretty decent by its lonesome, the only thing that would hamper it in its mission capacity is the lack of (SP) Support Points, a must for a patrol/picket ship away from drydock facilities for any length of time. The price is also crazy for a ship of this size. Uber expensive for its intended role. Still good work.
+cheers mate |
+|

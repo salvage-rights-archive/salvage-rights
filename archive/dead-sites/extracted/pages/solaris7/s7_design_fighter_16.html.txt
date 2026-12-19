@@ -1,0 +1,135 @@
+SOURCE: http://www.solaris7.com:80/TRO/Aerospace/FighterInfo.asp?ID=16
+WAYBACK CAPTURE: 20050905014736
+FILE: pages/solaris7/s7_design_fighter_16.html
+TITLE: Warthog II A-102 1
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #16
+THURSDAY, APRIL 08, 2004
+UPDATE: 4/8/2004
+256 DOWNLOADS
+Warthog II A-102 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Conventional |
+Tonnage: |
+50 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Warthog II A-102 HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE OCTOBER 22, 3067 |
+** FOR ISF USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Warthog II A-102
+Tech: Inner Sphere / 3067
+Vessel Type: Conventional Fighter
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 50 tons
+Power Plant: 150 Turbine
+Safe Thrust: 3
+Maximum Thrust: 5
+Armor Type: Standard
+Armament:
+1 Rotary AC/5
+6 RL 20 (OS)
+------------------------------------------------------------------------------
+==Overview:==
+The Warthog II A-102 is the latest in convnetional fighters. Designed to be
+operated from broken highways and fields as airfields are the first to be
+taken out in an invasion.
+==Capabilities:==
+She carries wing mounted RL-20's and one nose moutned RAC/5. Due to the need
+for heavy armament her speed is slow and carries only 3 tons of fuel but since
+her airfields are expected to be destroyed its expected to have a mobile force
+ready to move her fuel and ammuniation around.
+==Battle History:==
+127th armored brigade used thier attached fighters to harrass clan forces
+during a planetary invasion. They alone destoryed a dozen mechs and casued
+major problems in the clan rear area.
+==Deployment==
+Over 2000 are in use. Suprisingly alot of front line units are using it. The
+127th Armored birigade alone has 6 squadrons of 12 attached to it.
+------------------------------------------------------------------------------
+Class/Model/Name: Warthog II A-102
+Mass: 50 tons
+Equipment: Mass
+Power Plant: 150 Turbine 11.00
+Thrust: Safe Thrust: 3
+Maximum Thrust: 5
+Structural Integrity: 5 .00
+VSTOL Equipment: 2.50
+Total Heat Sinks: 0 Single .00
+Fuel: 3.00
+Cockpit, Avionics & Attitude Thrusters: 5.00
+Armor Type: Standard (50 total armor pts) 3.50
+Standard Scale Armor Pts
+Location: L / R
+Nose: 18
+Left/Right Wings: 12/12
+Aft: 8
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+1 Rotary AC/5 Nose 20 20 -- -- 0 10.00
+Ammo (RAC/5) 100 --- 5.00
+1 RL 20 (OS) RW 12 12 -- -- 0 1.50
+1 RL 20 (OS) LW 12 12 -- -- 0 1.50
+1 RL 20 (OS) RW 12 12 -- -- 0 1.50
+1 RL 20 (OS) LW 12 12 -- -- 0 1.50
+1 RL 20 (OS) RW 12 12 -- -- 0 1.50
+1 RL 20 (OS) LW 12 12 -- -- 0 1.50
+1 C.A.S.E. Equipment Body .50
+------------------------------------------------------------------------------
+TOTALS: Heat: 0 49.50
+Tons Left: .50
+Calculated Factors:
+Total Cost: 1,117,000 C-Bills
+Battle Value: 673
+Cost per BV: 1,659.73
+Weapon Value: 747 (Ratio = 1.11)
+Damage Factors: SRV = 78; MRV = 56; LRV = 0; ERV = 0
+BattleForce2: MP: 3, Armor/Structure: 1 / 0
+Damage PB/M/L: 2/2/-, Overheat: 0
+Class: FM; Point Value: 7
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Honcho |
+0 |
+5/14/2004 |
+5/28/2004 |
+EDIT - After trying to convert this to level 1 I think Its 4.5 tons over weight. (well 5 tons with 0.5 tons not allocated.)
+Great Idea! I plan on using a lvl 1 version of this against my players. (Ac10 and SRM4's) |
+Ajac |
+0 |
+4/19/2004 |
+|
+Well it has VSTOL capabilties so it can be used longer hten the first day of an enemy invasion and I know the real warthog doesnt have it but this one sure does lol |
+Sturm-Krähe |
+0 |
+4/15/2004 |
+|
+Streak SRMs would make for good Mavericks. But this is a beautiful fighter, keep up the good work. Now i just need to build a MiG :P
+|
+OdMagnus |
+0 |
+4/11/2004 |
+|
+Good A-10 conversion in terms of using rocket pods and a nice GAU-8/A Avenger in the nose, but the A-10 isn't a VSTOL plane. You mentioning that it needs a short takeoff/liftoff runway in the fluff is enough, no need to make it a VSTOL in HMA. Use the tonnage for something else; a Maverick- and bomb-carrying variant would be nice to see. Otherwise, good job. |
+|

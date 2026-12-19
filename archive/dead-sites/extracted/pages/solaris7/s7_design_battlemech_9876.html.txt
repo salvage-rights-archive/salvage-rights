@@ -1,0 +1,334 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9876
+WAYBACK CAPTURE: 20080421064611
+FILE: pages/solaris7/s7_design_battlemech_9876.html
+TITLE: Snow Crab CR-A8
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9876
+THURSDAY, APRIL 03, 2008
+UPDATE: 4/3/2008
+49 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9876]
+Snow Crab CR-A8 |
+Level: |
+Custom
+Level 2
+/ 3067 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+65
+Tons |
+Designer: |
+Luxan
+|
+Armory: |
+Obscure Design Database
+|
+|
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+|
+House Kurita |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JANUARY
+31, 3071 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+CR-A8 Snow Crab
+Mass: 65 tons
+Chassis: ThermoNeutron Endo Steel
+Power Plant: GM 260
+Cruising Speed: 43.2 kph
+Maximum Speed: 64.8 kph [86.4 kph]
+Jump Jets: None
+Jump Capacity: None
+Armor: Aldis Heavy Ferro-Fibrous
+Armament:
+2 Lord’s Light Resurrection Snub-Nose PPC
+1 Imperator Light Gauss Rifle
+Manufacturer: LexaTech Industries
+Primary Factory: Hun Ho
+Communications System: O/P 3000 OSJ
+Targeting and Tracking System: O/P Staticbane II
+Overview
+Development of the Snow Crab at LexaTech Industries started in the years just preceding the Word of Blake Jihad. Though their Cerberus BattleMech saw deployment throughout the Inner Sphere during the mid to late 3050’s, especially to House Marik, they had not introduced a new design in more than a decade. Thus it came as a surprise to many when, in June of 3068, they announced that they were beginning development of a new BattleMech to be called the Snow Crab. It took more than three years to get the design ready for production, and by that time, the Word of Blake Jihad was well underway. At that time, the cash strapped armies of the successor states were eager to procure cheap but capable ‘Mechs to replace losses among their armies. The Snow Crab fit this bill well and enjoyed a short period of fame when LexaTech could not keep up with demand for it. But then after the defeat of the Word of Blake and the founding of the Republic of the Sphere, strict sanctions were put in place on the size of standing armies that the great houses could maintain. After that, orders for the Snow Crab ground to a halt and LexaTech was forced to discontinue production.
+Though the structural components of the Snow Crab were well proven by the time of its development, it carried some of the most recent developments in weapon technology for its time. It remains unclear exactly how LexaTech, as such a small production firm, was able to obtain the licenses necessary to manufacture those weapons. The Light Gauss Rifle housed in its torso had been developed in the Free Worlds League well before development of the Snow Crab began, but it had never previously been produced outside of the League. Also, the Draconis Combine had only recently debuted the Snub-Nose PPC carried under each of its arms. It is suspected, however, that LexaTech may have been thrown a bone by House Marik during the secretive technology exchanges that were taking place between the Combine and the League at the time. This may have been due to LexaTech’s willingness to supply the League with Cerberus BattleMechs in the previous decade; the study of which may have been vital to the duplication of Gauss weapon technology by Corean Enterprises and Imperator Automatic Weaponry.
+Capabilities
+Having based the Cerberus loosely on the Star League era King Crab, it seemed only natural for LexaTech to pattern this new, smaller ‘Mech after the Crab. To keep design costs down and increase robustness, LexaTech was adamant about not using an XL engine on the Snow Crab. However, because it was to be 15 tons heavier than the original Crab, this forced LexaTech to settle for a lower top speed. To compensate somewhat, they did install MASC on the Snow Crab, allowing it to match pace with the Crab for short bursts. Like the Crab, LexaTech designed the Snow Crab with raiding in mind. Though the Snow Crab does not carry an energy-only weapons load, a major selling point of the Crab, LexaTech was careful to give the ammunition bin for the Light Gauss Rifle a two-ton capacity, normally sufficient for multiple engagements.
+Mechwarriors who have piloted a Snow Crab often refer to them as “Dancing Crabs.” This is mainly due to the odd range profile of its weapons. Its Light Gauss Rifle allows it to harass opponents at up to 750 meters, but its true firepower comes into play under 300 meters when its Snub-Nose PPCs offer their greatest effect. The odd range profile of these weapons combined with the Light Gauss Rifle’s close up targeting difficulties give the ‘Mech an optimum targeting envelope between 120 and 240 meters, a range window in which most other weapon systems encounter some inaccuracy. A skilled Snow Crab pilot can gain advantage over his opponents by getting close enough to make the best use of the Snow Crab’s weaponry but staying far enough away to give the opponent difficulty. Thus a tantalizing “dance” ensues and the Snow Crab is usually agile enough to gain the advantage.
+Deployment
+The Snow Crab saw deployment primarily, but not exclusively, to Combine and League units during the Jihad. Many Snow Crabs also turned up in mercenary commands under contract to the Word of Blake.
+Technology Base: Inner Sphere
+Mass: 65
+BV1: 1,458
+BV2: 1,651
+Total Cost: 7,849,160 C-Bills
+Equipment
+|
+|
+Mass
+|
+Internal Structure
+|
+Endo Steel
+|
+3.5
+|
+Engine:
+|
+260 Fusion
+|
+13.5
+|
+Walking MP:
+|
+4
+|
+|
+Running MP:
+|
+6 [8]
+|
+|
+Jumping MP:
+|
+0
+|
+|
+Heat Sinks:
+|
+11 [22]
+|
+1
+|
+Gyro:
+|
+Standard
+|
+3
+|
+Cockpit:
+|
+Standard
+|
+3
+|
+Myomer:
+|
+Standard
+|
+|
+Actuators: L: Sh+UA+LA+H R: Sh+UA+LA+H
+|
+Armor Factor:
+|
+206 Ferro-Fibrous
+|
+11.5
+|
+|
+Internal
+Structure
+|
+Armor
+Value
+|
+Head:
+|
+3
+|
+9
+|
+Center Torso:
+|
+21
+|
+31
+|
+Center Torso (rear):
+|
+|
+10
+|
+R/L Torso:
+|
+15
+|
+23
+|
+R/L Torso (rear):
+|
+|
+7
+|
+R/L Arm:
+|
+10
+|
+20
+|
+R/L Leg:
+|
+15
+|
+28
+|
+Weapons and Ammo
+|
+Location
+|
+Critical
+|
+Tonnage
+|
+Snub-Nose PPC
+|
+RA
+|
+2
+|
+6
+|
+Snub-Nose PPC
+|
+LA
+|
+2
+|
+6
+|
+Light Gauss Rifle
+|
+RT
+|
+5
+|
+12
+|
+CASE
+|
+RT
+|
+1
+|
+0.5
+|
+Ammo (Lt. Gauss) 32
+|
+LT
+|
+2
+|
+2
+|
+MASC
+|
+LT
+|
+3
+|
+3
+|
+Double Heat Sink
+|
+RT
+|
+3
+|
+-
+|
+Endo Steel
+|
+RA
+|
+6
+|
+-
+|
+Endo Steel
+|
+RL
+|
+2
+|
+-
+|
+Endo Steel
+|
+RT
+|
+3
+|
+-
+|
+Endo Steel
+|
+CT
+|
+2
+|
+-
+|
+Endo Steel
+|
+LT
+|
+1
+|
+-
+|
+Ferro-Fibrous
+|
+LT
+|
+6
+|
+-
+|
+Ferro-Fibrous
+|
+LL
+|
+2
+|
+-
+|
+Ferro-Fibrous
+|
+LA
+|
+6
+|
+-
+|
+|
+User Reviews
+4/9/2008
+Ice Hellion
+Not a bad idea: it is a little different than the usual Crab but why not?
+I do not care about the jump jets but I do not feel that this 'Mech is truly a raider: to me it is more a front line 'Mech.
+Do not ask me why but I see it as a loyal partner supporting the Lance commander, rather than a stand alone 'Mech doing its job away from all its comrades.
+Interesting idea.
+4/3/2008
+1   mik
+WHAT??? The Crab was supposed to be a laser boat, now, it isn't a Crab anymore.
+4/4/2008
+4   Prince of Darkness
+Raiding? Without Jump Jets? Kinda odd, don't you think?
+Personally, because you ARE going 4/6, to me risking the freezeup roll for 2 extra MP could be better spent on jump jets; you could gain THREE hexes of movement that way, and it also sports the advantage that JJ's carry.
+I especially like the "Crab dance" part.
+EDIT:
+Hey; I was just providing some "Constructive Critisism" here. I LIKE the design.
+4/4/2008
+Luxan
+Wow, didn't expect this one to take so much flak. In its defense, PoD, the original Crab lacked jump jets but was also designed as a raider. And mik, of course its not a Crab, its an entirely new mech just inspired by the Crab. Compare the differences between the Cerberus and the King Crab and you might get a better idea of the kind of connection I was trying to imply.

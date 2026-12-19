@@ -1,0 +1,400 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=4384
+WAYBACK CAPTURE: 20080421064539
+FILE: pages/solaris7/s7_design_battlemech_4384.html
+TITLE: Archimedes Omni
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #4384
+THURSDAY, AUGUST 25, 2005
+263 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=4384]
+Archimedes Omni |
+Level: |
+Custom
+Level 2
+/ 3067 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+60
+Tons |
+Designer: |
+ketsuen ryu
+|
+Armory: |
+Iron Wings Naval Assets
+|
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+New Star League |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JANUARY
+30, 3065 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Vlar 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+3 MP |
+Double Heat Sinks: |
+10(20) |
+0T |
+|
+10 in Engine |
+|
+Internal
+Structure |
+Armor
+|
+Endo-Steel |
+Standard
+Tons |
+3.0 |
+6.0 |
+Head |
+3 |
+9 |
+Center Torso |
+20 |
+15/4 |
+L/R Torso |
+14 |
+9/2 |
+L/R Arm |
+10 |
+10 |
+L/R Leg |
+14 |
+13 |
+|
+Base |
+Battle Value: |
+521 |
+|
+C-Bill Cost: |
+7,436,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C3i |
+RT |
+2 |
+2.5 |
+1 |
+Jump Jet |
+RT |
+1 |
+1 |
+1 |
+Jump Jet |
+LT |
+1 |
+1 |
+1 |
+Jump Jet |
+CT |
+1 |
+1 |
+|
+Totals |
+|
+5 |
+5.5 |
+|
+Laser Trainer |
+Battle Value: |
+1047 |
+|
+C-Bill Cost: |
+8,719,699 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+LT |
+2 |
+5 |
+1 |
+Large Laser |
+LT |
+2 |
+5 |
+1 |
+Large Pulse Laser |
+LT |
+2 |
+7 |
+1 |
+ER Small Laser |
+RT |
+1 |
+0.5 |
+1 |
+Medium Pulse Laser |
+RA |
+1 |
+2 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+9 |
+20.5 |
+|
+Indirect Fire Trainer |
+Battle Value: |
+1185 |
+|
+C-Bill Cost: |
+9,527,200 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LRM 15 |
+RT |
+3 |
+7 |
+1 |
+Artemis IV |
+RT |
+1 |
+1 |
+1 |
+C3 Slave |
+LT |
+1 |
+1 |
+1 |
+LRM 15 |
+LT |
+3 |
+7 |
+1 |
+Artemis IV |
+LT |
+1 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+3 |
+LRM15 Ammo(24) |
+LT |
+3 |
+3 |
+|
+Totals |
+|
+13 |
+20.5 |
+|
+Fire Support Trainer
+Battle Value: |
+1174 |
+|
+C-Bill Cost: |
+8,587,200 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Targeting Computer |
+RT |
+4 |
+4 |
+1 |
+ER Large Laser |
+LT |
+2 |
+5 |
+1 |
+PPC |
+LT |
+3 |
+7 |
+1 |
+Medium Pulse Laser |
+RA |
+1 |
+2 |
+1 |
+Medium Pulse Laser |
+LA |
+1 |
+2 |
+|
+Totals |
+|
+11 |
+20.5 |
+|
+Overview: |
+The arrival or the omni-mech
+in the Inner Sphere afforded the armed services of the Inner Sphere many new
+oppurtunities for their military hardware. One of the lesser realized
+potentials for this technology did not appear until the mid 3060s, over a
+decade after the Omni-mech first appeared. During the days of the original
+Star League there was a powerful assault mech known as the Crockett built
+specifically as a training device. While this provides a solid, stable
+platform from which to train recruits it still proved as limiting as any
+real battlemech.
+Precentor Martial pro-tem Gavin Dows and Commanding General Hohiro Kurita,
+both stationed on Tukayyid at the time and observing one of th earliest
+classes to be going through the Focht War College began to contemplate ways
+to provide a more well rounded training. The two leaders grasped onto the
+idea of the Crockett and expanding on that. A new Omni-mech was
+commissioned for the FWC with unique construction criteria.
+Due to their work on the the three front line Omni-mechs being produced
+for the Star League as well as a plethora of pre-existing projects, the Sons
+of the Dragon R&D team did not a free design team to devote to the project
+and instead handed it off to the aerospace wing of Iron Wings Naval Assets
+branch of the same organization. Major Douglas Kelly took a temporary leave
+from front line duty to make the trip to Kathil so he might lead the design
+team there and help orient them to the particulars of mech construction.
+Their inexperience with mech construction lead to the overly broad and
+somewhat archaic look of the new mech, as well as its stream lined
+construction (more reminiscent of the aerospace fighters the group usually
+built) yet it was also found to provide an unusually stable and forgiving
+chasis which added appeal as a training unit. The new Archimedes Omni-
+trainer was turned over to the new Star League in the fall of 3065 at the
+opening of the new training year. The Archimedes, named after the famous
+educator and wiseman of millenia past, proved an astounding success and
+helped train generations of new warriors.
+It is interesting to note how the Archimedes provided the basis for two of
+the most unique types of battlemech every designed. Once the design teams
+at Iron Wings Naval had an understanding of the battlemech workings they
+were able to apply that with their own aerospace knowledge to create the
+unique Spacemech which became a remarkable commando unit used by special
+forces in several key engagements of the Word of Blake Incursion. This
+later gave way to the far more successful Protean mechs, also called SLAM (
+Space Land Air Mechs) which made an appearence during the middle of the Clan
+war.
+The Archimedes only saw true combat during Vlad Wards second invasion
+during the blockade of Tukayyid and used the decade long blockade to train
+the thousands of citizens into elite warriors who helped in the later waves
+of the war against the Clans. |
+Capabilities:
+|
+The technical specifications
+of the Archimedes clearly shows its intention as a trainer instead of the
+usual front line mech. The first and primary consideration was to create a
+stable and easy platform with a basic layout which would allow anyone who
+had not been in a mech before. The second consideration was to include
+weapon bays capable of supporting even the largest weapon systems built in
+the Inner Sphere with universal connections capable of connecting even to
+Clan weaponry. Both cost and training potential were included as criteria
+as well. For this reason the Archimedes uses both a standard engine and
+standard armor, giving modern concession on to Double heatsinks and Endo-
+Steel structuring.
+Comstar provided their expertise by adding the new C3i system as a
+standard component of the Archimedes for teaching potential. This system
+was directly linked to the main computer of all the Archimedes mechs
+allowing for all data and a small overlap of control activity could be
+transmitted to the teachers mech along with a video overlay of the cockpit,
+allowing an instructor every shred of information being fed to the student
+as well as complete access to every action being performed by that student.
+With the C3i system a training lance of 4 students (the typical combat unit
+of the Star League) could be overseen by two instructors or a training II of
+5 students could learn to operate in a base 6 unit structure used by
+Comstar. The final consideration of the C3i was an override code. The
+adapted C3i did not allow for the transmission of combat Data, instead
+allowing for a master override, allowing an instructor to activate a code
+and take control of any Archimedes in his group, preventing a student from
+making a catastrophic mistake.
+As far as combat potential goes it was decided to go with a 300 rated
+engine on the 60 ton mech, allowing for a speed widely considered the
+average when observing the velocities of all mechs from light to assault
+level. From there is would be easy to transition into either a slower or
+quicker machine. 6 tons of standard armor protect the mech, providing
+enough protection to defend against accidents but saving the rest of its
+space for weaponry and equipment. A trio of jumpjets allow for training in
+Death From Above, Pop-And-Lock, Jack in the Box, and various other tactics
+but still leaves free an impressive 20.5 tons of pod space, primarily in the
+left and right torsos.
+Some of the more common training configurations are the Laser trainer,
+the Indirect Fire trainer, and the Fire Support trainer. The Laser trainer
+is used as an introduction to laser technology for a student, often used
+after basic piloting has been completed. A trio of Large Lasers are the
+primary weapons, each representiving a different type of technology
+including the standard, Extended Range, and Pulse varieties. Opposing ER
+Medium laser and Medium Pulse Lasers help train on the lighter class of
+lasers with a single ER small laser being used to train cadets in anti-
+infantry and point blank fire.
+The Indirect Fire Trainer supports a pair of LRM15s linked with the
+Artemis IV FCS and a trio of ammo bins guarded by CASE. In a particularly
+odd turn a C3 slave of the standard variety is linked to the Artemis IV FCS,
+allowing for targeting data to be collected from a spotter and transmitted
+directly into the Fire Control System, bypassing the C3i computer but not
+allowing the C3 slave from interacting with any other system in the
+Archimedes.
+The Fire Support trainer uses the new targeting computer produced by the
+NAIS to train cadets in gunslinging and pinpoint accuracy. An ER Large
+Laser and PPC connect to the targeting computer for this accuracy while a
+pair of Medium Pulse Lasers showcase to students the advantages of linking
+the two systems.
+Dozens of other variations are possible including Clan, brawler, urban
+fighting, spotter, and recon training variations just to name a few.
+Typically a student will try out every version of the Archimedes to see what
+works best for a student, what combat area they will work best in. During
+the later years an Archimedes is tested through every mech matching the
+students combat profile to find what mech they are most suited for in the
+Star Leagues ranks. If possible the student is then transfered directly
+into that type of mech in the appropriate combat unit to take masimum
+advantage of their skills. |
+|
+User Reviews
+2/13/2007
+5   Magermh
+I have to second Ice Hellion, Warhawk, and Magnus. This is a nice trainer. It has a good price tag with lots of space and some nice configs for new pilots. But i would not mind seeing a line variont of this mech to be used on the front. A variont that doesn't us jump jets as fixed equipment and a well rounded primary config. E-Mail me if you have any questions. e-mail-removed
+8/31/2005
+Ice Hellion
+Nice fluff and concept. I am only missing the direct fire 'Mech.
+Really good job.
+8/28/2005
+OdMagnus
+Nicely fluffed trainer, good job.
+8/25/2005
+5   Warhawk
+Good fluff and a good explanation of why C3i would be on these 'Mechs. It forms a nice counterpoint to the lighter Chameleon and the heavier Crockett.
+Nicely done.

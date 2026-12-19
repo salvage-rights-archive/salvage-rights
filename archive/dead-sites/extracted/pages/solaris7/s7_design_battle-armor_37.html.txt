@@ -1,0 +1,186 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=37
+WAYBACK CAPTURE: 20071012184614
+FILE: pages/solaris7/s7_design_battle-armor_37.html
+TITLE: Kobold Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #37
+MONDAY, MAY 10, 2004
+UPDATE: 12/12/2004
+1124 DOWNLOADS
+Kobold Battle Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+Clan Wolf in Exile |
+Clan |
+|
+BATTLEROM IMAGE OCTOBER 21, 3067 |
+** FOR ISF USE ONLY ** |
+|
+|
+Type/Model: |
+Kobold Battle Armor |
+Tech: |
+Clan / 3064 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+10.8 km/h |
+Jump Capacity: |
+120 meters |
+Armor Type: |
+Standard |
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+As the Inner Sphere became more proficent in the design and fielding of Battle Armor, various Clans dug into the archives and resurrected old designs, or even created new ones, with the hopes of regaining the iniative.   Tailored to specific roles and environments, these suits could never fully replace the multi-use Elemental.   Though satisfied with the basic Elemental, Clan Wolf(in exile) with their limited capabilities in manufacturing required a simpler suit.   Wolf(in exile) scientists looked at the basic Elemental design, then various Inner Sphere designs, made some minor comestic and major functional changes, and produced the Kobold.   The results were a mixed success.   Though quite capable, the Kobold wasn't any easier to produce.
+Capabilities:
+The Kobold is based heavily on the basic multi-purpose suit, using the same chassis, armor, and jump jets.   Unlike the Elemental though, the Kobold has had its jumping capacity increased through the use of a booster.   When activated, the jump booster can extend the Kobold's jump by an additional thirty meters, giving it unparalleled manuverability.   Unlike the Elemental, the Kobold makes use of only a one-shot SRM 2 Pack, which is immediately jettisoned once fired.   Instead of a reconfigurable weapon mount on the right arm, the Kobold makes use of a fixed heavy 20mm machine gun.   Though having a slightly shorter range then comparable energy weapons such as the standard small laser or even the newer micro pulse laser, the Heavy Machine Gun has the same damage potential, superior ammunition capacity, and is murder to unarmored infantry.   The Heavy Machine Gun also has the benefit of being easy to produce and repair, allowing inferior Inner Sphere machinery to make it.   The shorter range hasn't been proven to be a detriment, as the additional thirty meters of jumping capacity allow the Kobold to close quicker and bring its weapon to bear.   The left arm features the standard battle claw with weapon hardpoint for a secondary weapon, such as handflamer, submachinegun, or combat shotgun.
+Deployment
+Only a few Stars worth of Kobold Battle Armor have been produced to date, and mainly serve alongside lighter OmniMech forces, in a "shock and awe" role.
+Type/Model: |
+Kobold Battle Armor Wolf-in-Exile |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid with HarJel |
+0 |
+250 |
+Motive System: |
+Ground Movement (1 MP) |
+0 |
+0 |
+|
+Jump Jets (3 MP) |
+0 |
+150 |
+|
+Jump Booster (Body, +1 Jump MP) |
+2 |
+125 |
+Armor Type: |
+10 Points Standard |
+0 |
+250 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Battle Claw |
+0 |
+15 |
+Right Arm: |
+None |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Detachable Missile Pack |
+Body |
+|
+0 |
+10 |
+|
+SRM 2 (OS) |
+Body |
+|
+2 |
+40 |
+|
+(with Inferno Missiles) |
+Body |
+|
+|
+|
+|
+Heavy Machine Gun |
+RA |
+100 |
+2 |
+155 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+1 |
+5 |
+|
+(Anti-Personnel Weapon Space) |
+LA |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+7 |
+1,000 |
+|
+Slots & Mass Left: |
+|
+|
+3 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+778,500 C-Bills, Including Trooper Training Costs of 200,000 C-bills |
+Battle Value: |
+38 (190 for 5) |
+Cost per BV: |
+15,224 (without Trooper Training costs) |
+Weapon Value: |
+21 (Ratio=.55) |
+BattleForce2: |
+Class: IB,   MP: 4J,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 2,   Specials: mec, car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/8/8/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: -1, Running: -2, Sprinting: -3 |
+|
+Jump: 120 m/turn |
+|
+Attribute Modifiers:   STR: +3,   DEX: 0,   RFL: 0 |
+|
+Equipment Rating: F/D/E |
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+BobCat |
+4 |
+1/13/2005 |
+|
+Nice remake of the old elemental. Not as good for mech combat, but I pity any infantryman who runs into this thing. The increased jump is also a nice touch. |
+|

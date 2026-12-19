@@ -1,0 +1,97 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18451
+WAYBACK CAPTURE: 20131208072458
+FILE: pages/solaris7/s7_design_battlemech_18451.html
+TITLE: Forlorn Hope Omega
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18451
+FRIDAY, JULY 12, 2013
+234 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18451 ]
+Forlorn Hope Omega
+Level: Custom Level 3 / 3075
+Era [Rules]: Dark Ages [Experimental Tech]
+Technology: Inner Sphere  Biped
+Tonnage: 100 Tons
+Designer: Mysterious Dark Lord v3.2
+Armory: Apocalypse Unlimited
+Forlorn Hope Omega
+Rules Level: | Experimental Tech |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped IndustrialMech |
+Production Year: | 3160 |
+Extinct By: | Never |
+Chassis: | Bunyan-12 Logging Mech Industrial |
+Power Plant: | Unknown 300 Fusion Engine |
+Cruising Speed: | 32.4 km/h |
+Maximum Speed: | 54.0 km/h |
+Jump Jets: | Unknown |
+Jump Capacity: | 60 meters |
+Armor: | Unknown Standard Armor |
+Armament: |
+1 Autocannon/20 |
+1 Chainsaw |
+1 Searchlight |
+Manufacturer: | DeFoe Industries |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+In the last days of the Republic, an IndustrialMech factory came under siege by would-be pirates. The local militia took refuge in the factory, and they fought valiantly. Onl;y the fact that someone wanted the factory intact kept the milita alive.
+The technicians, having only the militia's scraps and a factory-second heavy logging chassis, managed to improvise the Forlorn Hope and fight their way to freedom.
+Capabilities
+The Forlorn Hope doesn't have "capabilities" as such. It was just a frame with the simplest controls and the only available weapons bolted on.
+The cockpit is "designed" to carry as many people as possible, so it's rather cramped and unpleasant to ride in. And the mech as a system is entirely improvised with no actual development.
+But on the positive side, the controls are extremely simple, as it was based on a logging IndustrialMech, and the ammunition hoppers are very easy to load up quickly.
+Battle History
+The Forlorn Hope was slapped together by engineers under siege, and made a frontal assault to allow the technicians and surviving militia to escape. OIddly enough, it won, but thet may have been a combination of surprise and pirate-quality opposition.
+Technology Base: | Inner Sphere | 100.00 tons |
+Chassis Config: | Biped IndustrialMech | Cost: | 5,315,000 C-Bills |
+BV2: | 1,369 | Tech Rating/Era Availability: | D/D-E-D |
+|
+Equipment | | | Mass |
+Internal Structure: | Industrial | 20.00 |
+Engine: | 300 | Fusion Engine | 19.00 |
+Walking MP: | 3 |
+Running MP: | 5 |
+Jumping MP: | 2 Standard |
+Jump Jet Locations: 2 CT | 4.00 |
+Heat Sinks: | 10 - Single (10 in engine) | 0.00 |
+Gyro: | Standard | 3.00 |
+Cockpit: | Industrial | 3.00 |
+Actuators: L: SH+UA    R: SH+UA+LA |
+Armor: | 307 points - Standard Armor | 19.50 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 31 | 47 |
+Center Torso (rear): | | 15 |
+R/L Torso: | 21 | 32 |
+R/L Torso (rear): | | 10 |
+R/L Arm: | 17 | 34 |
+R/L Leg: | 21 | 42 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Searchlight | HD | 0 | 1 | 0.50 |
+Chainsaw | RA | 0 | 5 | 5.00 |
+Autocannon/20 | LA | 7 | 10 | 14.00 |
+@AC/20 (60) | LT | -- | 12 | 12.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 10 | Points: 14 |
+3/1j | 0 | 0 | 0 | 0 | 4 | 0 | Structure: 8 | |
+Special Abilities: MEL, SAW, SRCH, SRCH, AC 2/2/0 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+7/14/2013
+4   Headhunter
+Hey, maybe it was a heavy unit in a prosperous timbering setup or something. I'm not going to fault it, it would not stand up to a true assault but pirates who knew the militias heavy machinery was already down and who'd settled in for a siege might get lax enough for the thing to break out. As for the fusion engine, I've had 300s sitting about waiting for something useful before, popular engine size in 60 and 75 tonners. Plate real battle armor on the frame, drop in the engine, hook the only sizable weapon on to it and pray. I would recommend losing 4 tons of ammo for cargo room to reflect having the surviving techs at least under armor :) Interesting machine.
+7/12/2013
+Donteras
+The only real critique? How about: Why in the universe would there be a 100 ton logging 'mech?
+If you trim down to 3 tons of ammo, you could switch to a fuel cell engine with 7 heat sinks and add a lift hoist (which would make sense for a logging 'mech to be able to carry around large trees).
+7/12/2013
+Thunder
+Disappointed in the name. was expecting a shock assault/ line breaker unit. got a kludged industial mech.
+7/12/2013
+Warhawk
+Only real critique is the fusion engine, though downgrading it to a fission or fuel cell or an ICE would lose out a good bit of space.
+Interesting idea, but way way too much ammo unless you're looking at the 'Mech taking the enemy down with an explosion.

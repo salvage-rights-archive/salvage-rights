@@ -1,0 +1,301 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8693
+WAYBACK CAPTURE: 20071011152313
+FILE: pages/solaris7/s7_design_battlemech_8693.html
+TITLE: Lionheart LNH-3RT
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8693
+SATURDAY, JULY 21, 2007
+UPDATE: 7/21/2007
+48 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8693]
+|
+Lionheart LNH-3RT |
+Level: |
+Custom Level 2 / 3055 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+90 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JUNE 12, 3056 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+LNH-3RT Lionheart
+Chassis: Stormvanger HV-7
+Power Plant: GM 270
+Cruising Speed: 32.25
+Maximum Speed: 53.75
+Jump Jets: none
+Jump Capacity: none
+Armor: StarSlab/6 Ferro-Fibrous with CASE
+Armament:
+2 AMSs
+1 LRM 20
+1 ER Large Laser
+1 Large Pulse Laser
+2 Medium Lasers
+1 SRM 6
+1 Small Pulse Laser
+Manufacturer: Stormvanger Assemblies, Unlimited
+Primary Factory: Unknown
+Communications System: Olmstead 840 with SatNav Module
+Targeting and Tracking System: Tacticon Tracer 280 with C3 Computer
+Overview:
+The increased knowledge that the Clans do not have a cooperative
+attitude on the battlefield, indeed individual glory is sometimes
+seen as more important than a missions success, causes the Inner
+Sphere to look for ways to exploit that knowledge. The
+Command/Control/Communication computer was woefully underutilized by
+the Inner Sphere, especially the Draconis Combine, when they first
+acquired the technology. This was not due to the fact it did not
+function properly but because it was not recognized for the amazing
+system it is with the right training and coordination. Eventually
+this was overcome, in production instead of refitting, being the key
+to capable mechs such as the Naginata. You had lance commanders but
+no company commander specific mechs. The Lionheart was built to serve
+that purpose directly.
+Capabilities:
+First and foremost, the Lionheart is to command and link an
+entire company of mechs into one single fully coordinated unit. Every
+other purpose, although not necessarily minor, was relegated to
+secondary status when the design process began. There are many
+advantages to having a Battlemech purposely built to be a company
+commander. There are no vital systems to be removed in order to
+accomadate the bulky and heavy C3 computer systems. Even more
+importantly, the system and mech are built from the start to operate
+in perfect harmony.
+The Lionheart represents one of the first Battlemechs
+specifically designed for the battlefield commander that does more
+than just yell "Charge!" to his unit. The heart, pardon the pun, of
+the mech is the twin C3 computers built into the left and right
+torsos. The Alpha computer in the right torso allows coordination
+with the rest of the command lance as typical in such an arrangement.
+The Beta C3, on the left side, is what makes the Lionheart special.
+It coordinates with the other two C3 master units within the other
+two lances in the company with no additional equipment requirements!
+This allows any one of the twelve Battlemechs to utilize the
+targeting systems of each other and create an unprecedented level of
+tactical options on the battlefield.
+As a building block, the Cyclops was chosen as an ideal frame
+upon which to build the Lionheart. Its formidable communication
+system including SatNav, along with its holographic projector and
+capable tactical computer made it a favorite command mech for many
+centuries. The first decision was to replace the solid but heavy 360
+Hermes with the less powerful but lighter 270 GM. Extra light engine
+technology was determined to be too risky for this projects
+parameters and the already tight quarters because of the C3's meant
+torso space was at a premium.. Cyclops, for their size, were very
+underarmored even with their tendency for behind the lines
+assignments. The engineering team increased the armor protection for
+the Lionheart by 50% over the Cyclops; a total of fifteen tons. This
+level of protection allowed the Lionheart to take a Clan Gauss or PPC
+blast twice in any front torso location with no breach.[HARD
+RETURN]The weapon arrangements of the Cyclops, although functional,
+were not going to work for the Lionheart. The Gauss rifle had to go
+as it was too massive and the weight allowance was needed for the
+twin C3 computers. Originally twin LRM 15's were going to be used but
+due to many constraints, a single LRM 20 was chosen to provide long
+range firepower and with three tons of ammunition has good battle
+endurance.  As additional long range firepower, a single ER Large
+laser was added to the left arm embedded in the forearm assembly and
+in a highly protective sleeve. The Lionheart is capable of keeping up
+a barrage with these two weapons, while on the move, until ammo runs
+out for the long range missiles thanks to its 10 double efficient
+heatsinks.
+For some up close firepower the SRM6 missile system was
+installed. This gives the Lionheart some short range punch along with
+the tried and true dual medium lasers located in the left torso. For
+up close or hard to hit targets, the Large pulse laser was chosen.
+Its compactness, lack of ammunition, and strong damage and hit
+probability factors made it a perfect match for the little remaining
+space of the right torso. There was simply not enough extraneous
+space in the chassis to mount any additional heat sinks so commanders
+must wisely choose their firing profiles.
+Safety of the mech and its important pilot were always a top
+concern. Cellular Ammunition Storage Equipment was added to the right
+torso to contain any ammunition explosion associated with the missile
+reloads located in the torso. An antimissile system was also desired
+but the engineers realized the torsos were "packed to the gills" and
+had to look elsewhere to add any additional equipment. Eventually
+they added a pair of AntiMissile Systems located at each hip of the
+Lionheart. The ammunition bay for each is self contained in each
+respective leg. The ammunition bay locations were originally
+contested but the engineers won the argument with a solid two pronged
+argument. The voratious appetite of the AMS meant the bays would be
+empty long before the leg armor was typically breached and more
+importantly, there was no room anywhere else.
+A small pulse laser was added to the head with the mount actually
+facing to the rear. Although it can be used to harass infantry or
+very slightly discourage pursuit, the addition actually has a
+secondary purpose. Used at a lower power setting but with a more
+tightly focused pulse beam, it can be used as a laser communication
+device with a nearly improbable chance of being intercepted or
+noticed. The range is noticeably short because of the lasers size but
+is effectively another option for a wily commander. The C3 computers,
+assisting the Olmstead 840, can make the adjustments for
+communication use in a matter of seconds.
+At this point, engineers were aware they had used all the mass
+the chassis and respective components could handle. What they did not
+realize until an intern pointed it out was that there was sufficient
+space and strength left on the chassis to utilize the newer
+ferrofibrous armor. This increased armor protection, mostly on the
+limbs, over eleven percent beyond the parameters set forth by the
+mission profile and now allowed every forward section of the
+Lionheart to take the equivalent damage of two Gauss rifle slugs with
+no breach!
+The specific weapon layout that was chosen caused some
+interesting notations to be made both during design and testing. One
+comment was how balanced the mech is in motion. Each torso, by less
+than half a ton, is nearly identical in weight displacement. Although
+the gyro compensates for imbalances in all mechs, the Lionheart is
+said to be easier to pilot than the Cyclops it was based on. Another
+point brought up was the fact most of the weapon systems,
+particularly lasers, remain intact and operational even following an
+ammunition explosion. More importantly, the Beta C3 remains
+functional so command coordination of the company can continue even
+while the mech retreats from the field. The Lionhearts own lance,
+unfortunately, loses its network.
+As a Battlemech in and of itself, the Lionheart is an effective
+but not extraordinary assault class mech. Without a team around it,
+it is carrying ten tons of dead weight. It is when it is doing its
+designed purpose and leading a disciplined and skilled group of
+twelve that makes the Lionheart greater than the sum of its parts.
+Capable of defending itself at any range, well armored and with
+average speed for its size the Lionheart is a mech worth leading
+from.
+Deployment:
+Currently being manufactured in fairly small numbers because of
+its specialty nature. Both the Draconis Combine and Federated
+Commonwealth have shown interest in the design since there has been
+little to no progress in developing internal company command
+Battlemechs. There is currently less than a score of these mechs in
+current rosters, all in test runs and ready for mission profiles. A
+mercenary battalion, supposedly operated by the head engineers son,
+is currently fielding his command company fitted as a C3 linked
+company.
+Battle History:
+There are no direct reports yet on this designs battlefield
+performance. Second hand reports have mentioned only two engagements
+in which the Lionheart was truly operated as a battlefield conductor
+of a full company. Accuracy compared to previous history from the two
+companies was up by over 28%, a good testement for the C3 network but
+noted from even ComStar use of C3 networks in times past. [HARD
+RETURN]The tactical flexibility of using twelve mechs and "split
+lancing" to make use of terrain and circumstance is the advantages
+seen as most effective. Previously each lance had to interact with
+only itself regarding network links. Now all of a companies light
+mechs can break off for pursuit and still utilize the network as long
+as the master C3 computers involved are functioning. Another mention
+was the use of a full indirect LRM barrage from over half the company
+on an unfortunate straggler of their opponents.
+We will wait for further reports and hopefully get one of our
+agents to shadow a unit for a first hand report in the future.
+Known Variants:
+There are two known variants, one minor while the other is a
+little more radical from its original.
+The first variant is the LNH-6E Lionheart. As this is a command
+mech, there was a request for some electronic warfare capability (as
+if the two C3 computers were not enough.) The side torsos where the
+C3 duo were located were so fine tuned and balanced it was determined
+that they were best left alone. This left none too many areas of the
+mech to modify to make room for the requested changes. It was decided
+that the legs were the best place to make the modifications. Removing
+the originally disputed AMS systems made perfect sense.The new BAP
+and Guardian ECM systems weighed and dispaced the exact same as the
+lost AMS systems preventing any drastic changes to the Battlemech.
+This worked so well that there is a field refit kit available that
+any adequately trained technician can duplicate with little to no
+effect on the Lionhearts controls. In fact, each new Lionhearts since
+then are prewired for this refit to make the change even easier.[HARD
+RETURN]The LNH-8J is a more noticeable change to the dynamics of the
+original Lionheart. The center torso MRM system and the right arm ER
+small laser are both removed from the Battlemech. Both leg mounted
+AntiMissile Systems are removed, along with their ammo bays. A new
+AMS is mounted to the center torso in place of the MRM-10 while the
+now vacated ammo bin for the medium range missiles is filled with
+anti-missile ammunition. The feed, although needing modification,
+already provides a link to the center torso. Here is where it gets
+interesting. Three massive Leviathan Lifter jump jets are installed.
+One at each hip where the former AMS systems were located while the
+third is placed in the center torso near the reaction mass controls.
+This changes the weight distribution of the Lionheart but in a fairly
+balanced and easily compensated. Each leg had its equipment weight go
+from 1.5 tons to 2.0 tons while the center torso went from 3.0 to 2.5
+tons. The side torsos remain the same since the MRM ammo bay is now
+occupied by the AMS ammunition. While the LNH-8J looses some
+firepower and the extra anti-missile capability, it gains an entirely
+new range of manueverability not seen on most assault mechs.
+LNH-3R Lionheart
+Technology Base: - Inner Sphere - Level 2
+Equipment        Mass
+Internal Structure:        9
+Engine:        270      14.5
+Walking MP: 3
+Running MP: 5
+Jumping MP: 0
+Heat Sinks:    10(20) - Double     0
+Gyro:      3
+Cockpit:   3
+Armor Factor:  269 - Ferro-Fibrous        15
+Internal  Armor
+Structure  Value
+Head    3        9
+Center Torso   29       40
+Center Torso(rear)      14
+R/L Torso      19       30
+R/L Torso(rear)  8
+R/L Arm        15       30
+R/L Leg        19       35
+Weapons and Ammo     Location   Critical  Tonnage
+ER Large Laser  LA  2        5
+C3 Computer     LT  5        5
+LRM 20  LT  5       10
+Medium Laser    LT  1        1
+Medium Laser    LT  1        1
+AMS     LL  1      0.5
+AMS Ammo        LL  1        1
+AMS     RL  1      0.5
+AMS Ammo        RL  1        1
+C3 Computer     RT  5        5
+LRM 20 Ammo     RT  3        3
+Large Pulse Laser       RT  2        7
+SRM 6 Ammo      RT  1        1
+CASE    RT  1      0.5
+SRM 6   CT  2        3
+Small Pulse Laser        H  1        1
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Wallace-Stone |
+0 |
+7/24/2007 |
+|
+Thanks for the comments but the small pulse is rear firing, do not know why it does not show or what I did. The fluff even says it is :") |
+Prince of Darkness |
+0 |
+7/24/2007 |
+|
+I agree with IH- another benifit would be to make the Small Pulse Laser rear-firing, to keep any battlearmored infantrymen or elementals off your back.
+Great job on a fine command 'mech. |
+Ice Hellion |
+0 |
+7/21/2007 |
+|
+This variant has no timeframe problem and remains impressive (perhaps even more since it is a 3055 design).
+This could be the first Kurita trials of a real command 'Mech.
+Nice job. |
+|

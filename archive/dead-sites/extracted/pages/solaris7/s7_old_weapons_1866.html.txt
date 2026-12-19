@@ -1,0 +1,106 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=1866
+WAYBACK CAPTURE: 20010527082024
+FILE: pages/solaris7/s7_old_weapons_1866.html
+TITLE: Mass Reactive AC Ammo
+
+|
+Custom Weaponry |
+Mass Reactive AC Ammo |
+BattleMech |
+|
+When it hits, a mass-reactive round does half normal damage to armour (because it punches straight through), and one quarter normal damage direct to internal structure (as it explodes inside the 'Mech).
+The damage to internal structure has a chance to cause a critical, but because the explosions are small and localised there is a -3 modifier to the roll on the critical table. Shots that hit a location where all armour has been depleted do full damage direct to internal structure as usual.
+Mass-reactive ammunition can be fired from any autocannon capable of firing normal rounds. It is susceptible to ammo explosions in the normal manner for such things. All other details are as the AC firing it.
+|
+|
+Notes:  This ammuntion is based on the principle that exp
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+- |
+- |
+- |
+- |
+|
+|
+Weight: |
+- |
+|
+Damage: |
+** |
+Heat: |
+- |
+|
+Criticals: |
+- |
+Ammo: |
+- |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+Morgrum
+7/9/2000 4:02:05 AM |
+Rating 2
+|
+|
+Nice idea sounds liek tandam charged missles but it should
+not be able to make crits i mean tandom charged srms a much
+more leathal wpn cannot create crits. |
+|
+|
+lyden
+6/29/2000 8:19:59 AM |
+Rating 2
+|
+|
+So what does it cost? What effect do various armor types
+have on this round? Hardened armor shouldn't be affected
+by this round for a very obvious reason. What about other
+types. I disagree with doing a critical or even the chance
+to do one when the IS is hit due to a penetrating attack.
+Just have it destroy the IS from the inside out with no
+chance of a critical. Theres a lot of myomer in them there
+mechs, ya know. |
+|
+|
+Shadow Five
+6/28/2000 12:18:51 PM |
+Rating 4
+|
+|
+Interesting concept. Maybe if you add a little fluff it
+would sell better. I like the idea of 1/2 damage and 1/4
+damage, like a sabot round striking armor plate. I think
+that the -3 mod is ok, maybe make it a little more powerful,
+-2 perhaps and take into account sprawl. I disagree on the
+full damage in IS once armor is gone, I think it should
+become 1/2 damage just like armor originally, but the
+modifier to crit hit is reduced further to say, -1. So you
+are trading number of crit chances for lower percentage of
+crit hit. Sounds reasonably fair. |
+|
+|
+|
+Overall Rating
+2.67   |

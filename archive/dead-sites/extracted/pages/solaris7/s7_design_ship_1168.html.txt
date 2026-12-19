@@ -1,0 +1,361 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=1168
+WAYBACK CAPTURE: 20090905012238
+FILE: pages/solaris7/s7_design_ship_1168.html
+TITLE: Scorpion TroopShip
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #1168
+TUESDAY, AUGUST 25, 2009
+122 DOWNLOADS
+[ http://www.solaris7.com/TRO/Spaceship/ShipInfo.asp?ID=1168 ]
+Scorpion TroopShip
+Level: Custom Level 2 / 3050
+Technology: Clan  Spheroid Dropship
+Tonnage: 6,000 Tons
+Designer: master arminas
+Armory: Kerensky Cluster Design and Engineering
+Scorpion HMA (Heavy Metal Aero) File
+Faction Availability
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Scorpion (Combined Arms Transport) Mk I |
+Tech: |
+Clan / 3050 |
+Vessel Type: |
+Spheroid DropShip |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+6,000 tons |
+Length: |
+94 meters |
+Power Plant: |
+Standard |
+Safe Thrust: |
+3 |
+Maximum Thrust: |
+5 |
+Armor Type: |
+Ferro-aluminum |
+Armament:
+12 ATM 12
+12 ER Large Laser
+24 ER Medium Laser
+24 AMS
+Overview:
+Designed by Clan Goliath Scorpion in the early years of the 31st Century, the Scorpion class Combined Arms Transport DropShip is ideal for their military operations.   Built specifically to carry their rather unique Toumen into harm's way, these tough vessels give their already flexible Clusters still more versatility.
+Needing orbit-to-surface transport designed to utilize the unique Scorpion military formations of mixed Trinary units, these DropShips were designed specifically to be modular (though not Omni) in nature.   Contrary to general public opinion, the modulars are not exchangable in the field, but require a full-up shipyard or yard-ship and well over a month and a half of time to accomplish.
+The main advantage of the modular system used in the construction the Scorpion class is the interchangability of parts and ease of repair, as well as the reduced costs inherent in using a common hull.   As of the time of this TRO, no other Clan has adopted this modular design philosophy, although three Clans--Ghost Bear, Hell's Horses, and Snow Raven--have expressed interest.
+Capabilities:
+Regardless of the final version, all Scorpions are built on the same basic hull plans:   a 6,000 ton Spheroid vessel, capable of generating a standard thrust 1.5-g's (2.5-g's under full emergency power) protected by 50 tons of Ferro-Aluminum armor plating.   Armament consists of twelve ATM-12 launchers (in six batteries of two), twelve ER Large Lasers (in six batteries of two), twenty-four ER Medium Lasers (in six batteries of four), and twenty-four Anti-Missile Systems (in six batteries of four).
+Each of the ship's six arcs includes an ATM battery, an ER Large Laser battery, an ER Medium Laser battery, and a point-defense AMS battery.   There are a dozen magazines that contain sufficient missiles for 50 salves per ATM launcher and enough ammunition for 102 bursts per AMS emplacement.
+Each of these ships features a crew of 3 officers, 4 crewmen, and 12 gunners, plus accomodations for 11 passengers.   Life support, food, and water are provided for deployments of up to 180 days in length.   The outsized 300-ton fuel bunker ensures that the Scorpion is able to thrust at 1-g for a period of no less than 160 days; although fuel consumption under combat conditions is certainly much less.
+All variants have a 120-ton capacity storage locker for spart parts as well, allowing these ships to conduct basic maintenance and repairs in the field.   Unlike the modified Leopard, Union, and Overlord class vessels in use by the majority of other Clans, the Scorpion was designed from the start to accomodate the genetically altered Elemental phenotype of Warrior.   All passages, compartments, and quarters are designed to give these larger-sized individual ample space.
+Variants:
+The Scorpion Mark I uses no additional bay modules in its design.   Used as a cargo carrier in both the Warror and Merchant Castes, the Mark I is capable of hauling up to 3,458 tons of cargo and supplies.   Several have been modified (the Mark Ib) in serving as fuel tanks, each with 3,000 tons of additional fuel tankage and only 398 tons of cargo space.
+The Mark II is designed to carry the command Trinary of a Scorpion Cluster in harm's way.   Outfitted to carry a dozen OmniMechs, two OmniFighters, and ten Elementals, this version also features a 12-man HQ staff and a 100-ton Command and Communications Center.
+Comprised of older, experienced Warriors no longer fit for front-line service, as well as intelligence analysts, signal and electronic warfare experts, and communication specialists, this staff assists the Star Colonel commanding his Cluster.   Though viewed as dis-honorable among some of the stricter Clans, the Scorpions point to General Kerensky and General DeChevailiers use of similar facilities during the Amaris Coup--and Nicolas Kerensky's use of such a facility during Operation Klondike.
+The Mark II also has space for eight additional passengers (for a total of 19), carries additional provisions and stores (180 days for the entire complement), and features 11 additional escape pods (for a total of 16).   Plus, it still retains the abilty to cargo up to 727 tons of cargo and supplies.
+The Mark III is the Assault Trinary carrier.   This version carries 10 OmniMechs and 25 Elementals, along with 1,412 tons of cargo space.   There is space for twenty-one total passengers, and sixteen escape pods are provided, along with provisions for the entire complement for 180 days.
+Assigned to the Guard Trinary formations are the Mark IV.   Each of these generally serves as the main cargo ship of the Cluster, having space aboard for just 5 OmniMechs and 50 Elementals--but with 1,832 tons of cargo space, along with accomodations for 31 passengers and/or replacement personnel and 20 escape pods.
+The Mark IVb is a conversion of the Mark IV to carry newly developed Proto-mech units.   Each Mark IV can lift 5 OmniMechs and 50 Proto-Mechs, along with 31 passengers, 20 escape pods, and 1,432 tons of cargo and supplies.
+The Mark V is assigned to the Clan's Battle Trinary units.   Able to deploy 5 OmniMechs, 25 Elementals, and 10 OmniFighters, this DropShip is a versatile and capable unit, though relatively limited in cargo space, with space for just 607 tons and only 11 passengers.
+Used by the Clan Striker Trinary formations, the Mark VI can deliver 10 OmniMechs and 10 OmniFighters into battle, a feat few other DropShips can match,   But this version also has the most cramped conditions of any of the Scorpion class ships.   Able to ferry just 11 passengers, the 40 bay personnel are assigned 5-ton quarters instead of the 7-ton units used on other ships.   Even with this concession to the mass savings, the Mark VI has a paltry 173 tons of cargo space available.
+The Mark VII is used by the Clan's Specialist Trinary units, each comprised of 50 Elementals and 10 OmniFighters.   Though it carries a large number of bay personnel, these are more comfortable housed than those aboard the Mark VI, and the VIIs are also provided with space for 21 passengers and 20 escape pods.   1,062 tons of cargo can also be carried aboard.
+Negotiations between the Khans of Goliath Scorpion and those of Hell's Horses may result in the development of still more variant Scorpions, specifically ones able to deploy combined arms units of vehicles, 'Mechs, and Elementals, but as of the time of this writing, no such craft yet exists.
+Deployment
+In constant production for over thirty years, the Scorpion has replaced all other DropShips in the Clan's Toumen.   A sizable number of Mark I cargo ships are also in service with the Merchant class of the Clan.
+To date, no other Clan has secured the design through Trials of Possession, though both the Horses and the Bears possess several examples they have taken as isorla.
+Class/Model/Name: |
+Scorpion (Combined Arms Transport) Mk I |
+Mass: |
+6,000 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+Standard |
+1,098.00 |
+Structural Integrity: |
+14 |
+168.00 |
+Safe Thrust: |
+3 |
+|
+Maximum Thrust: |
+5 |
+|
+Heat Sinks: |
+192 Double |
+106.00 |
+Fuel & Fuel Pumps: |
+|
+300.00 |
+Bridge & Controls: |
+|
+45.00 |
+Food & Water: |
+(180 days supply) |
+27.00 |
+Armor Factor: |
+1,256 Ferro-aluminum |
+50.00 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Fore: |
+|
+320 |
+|
+|
+|
+|
+|
+Left / Right Sides: |
+320 / 320 |
+|
+|
+|
+|
+|
+Aft: |
+|
+296 |
+|
+|
+|
+|
+Equipment & Options: |
+|
+|
+|
+|
+|
+|
+|
+Cargo: |
+|
+|
+Bay 1: |
+Cargo (1) with 4 doors |
+3,458.00 |
+|
+|
+|
+Escape Pods: |
+5 (7 tons each) |
+35 |
+Crew and Passengers: |
+|
+|
+3 Officers (3 minimum) |
+|
+0.00 |
+4 Crew (2 minimum) |
+|
+0.00 |
+12 Gunners (12 minimum) |
+|
+0.00 |
+11 Steerage Passengers |
+|
+0.00 |
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+2 ATM 12(100 rounds) |
+Nose |
+6(60) |
+4(40) |
+2(20) |
+2(20) |
+16 |
+34.00 |
+2 ER Large Laser |
+Nose |
+2(20) |
+2(20) |
+2(20) |
+2(20) |
+24 |
+8.00 |
+4 ER Medium Laser |
+Nose |
+3(28) |
+3(28) |
+-- |
+-- |
+20 |
+4.00 |
+4 AMS(408 rounds) |
+Nose |
+-- |
+-- |
+-- |
+-- |
+4 |
+19.00 |
+2 ATM 12(100 rounds) |
+FL/R |
+6(60) |
+4(40) |
+2(20) |
+2(20) |
+32 |
+68.00 |
+2 ER Large Laser |
+FL/R |
+2(20) |
+2(20) |
+2(20) |
+2(20) |
+48 |
+16.00 |
+4 ER Medium Laser |
+FL/R |
+3(28) |
+3(28) |
+-- |
+-- |
+40 |
+8.00 |
+4 AMS(408 rounds) |
+FL/R |
+-- |
+-- |
+-- |
+-- |
+8 |
+38.00 |
+2 ATM 12(100 rounds) |
+AL/R |
+6(60) |
+4(40) |
+2(20) |
+2(20) |
+32 |
+68.00 |
+2 ER Large Laser |
+AL/R |
+2(20) |
+2(20) |
+2(20) |
+2(20) |
+48 |
+16.00 |
+4 ER Medium Laser |
+AL/R |
+3(28) |
+3(28) |
+-- |
+-- |
+40 |
+8.00 |
+4 AMS(408 rounds) |
+AL/R |
+-- |
+-- |
+-- |
+-- |
+8 |
+38.00 |
+2 ATM 12(100 rounds) |
+Aft |
+6(60) |
+4(40) |
+2(20) |
+2(20) |
+16 |
+34.00 |
+2 ER Large Laser |
+Aft |
+2(20) |
+2(20) |
+2(20) |
+2(20) |
+24 |
+8.00 |
+4 ER Medium Laser |
+Aft |
+3(28) |
+3(28) |
+-- |
+-- |
+20 |
+4.00 |
+4 AMS(408 rounds) |
+Aft |
+-- |
+-- |
+-- |
+-- |
+4 |
+19.00 |
+1 Lot Spare Parts (2.00%) |
+|
+|
+|
+|
+|
+|
+120.00 |
+TOTALS: |
+|
+|
+|
+|
+|
+384 |
+6,000.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+725,205,600 C-Bills |
+Battle Value: |
+13,876 |
+Cost per BV: |
+52,263.3 |
+Weapon Value: |
+11,730 (Ratio = .85) |
+Damage Factors:     |
+SRDmg = 594; MRDmg = 381; LRDmg = 34; ERDmg = 0 |
+Maintenance Point Value:     |
+MPV = 38,275 (17,335 Structure, 12,480 Life Support, 8,460 Weapons) |
+Support Points: |
+SP = 21,383 (56% of MPV) |
+BattleForce2: |
+MP: 3N,    Armor/Structure: 21 / 21 |
+|
+Damage PB/M/L: 18/18/4,    Overheat: 0 |
+|
+Class: DM,    Point Value: 139 |
+|
+Specials: sph |

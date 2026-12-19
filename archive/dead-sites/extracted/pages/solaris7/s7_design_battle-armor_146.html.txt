@@ -1,0 +1,66 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=146
+WAYBACK CAPTURE: 20061217121207
+FILE: pages/solaris7/s7_design_battle-armor_146.html
+TITLE: Bloodrite
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #146
+FRIDAY, FEBRUARY 11, 2005
+632 DOWNLOADS
+Bloodrite  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan PA(L) Humanoid |
+Designer: |
+Gauntlet |
+Armory: |
+Clan Demon Rhino |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JUNE 13, 3067 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+BATTLE ARMOUR CONSTRUCTION REPORT
+-- Battle Armour Overview --
+Battle Armour Name: Bloodrite
+Tech Base: Clan
+Chassis Shape: Humanoid
+Chassis Weight: PA(L) - Chassis Weight 0 - 400kg
+Chassis Movement
+Ground Movement : 32.4 km/h
+Chassis Armour: Standard
+OVERVIEW:
+Designed as the armor worn for the "Taming the Bull" bloodrite ritual.
+Little more than a powered exo-skeleton, the Bloodrite armor gives the
+warrior undergoing his blood name ritual the strength, speed and
+endurance to do battle with the massive demon rhino bull.
+CAPABILITITES:
+Meant only to protect the warrior from the rhino bull, the Bloodrite has
+no combat capabilities. A large endo-steel rod is its only weapon,
+which is meant to be used agains the horns of the rhino.
+-- DETAILED REPORT --
+Slots Mass
+Chassis Model: Bloodrite
+Chassis System: PA(L) - Humanoid 0 130
+Chassis Movement Systems
+Ground Movement : 3 MP 0 50
+Armour Type : 2 points Standard 0 50
+Chassis Manipulators
+Left Arm : Armored Glove 0 0
+Right Arm : Armored Glove 0 0
+_________________________________________________________________
+Chassis Equipment Loc Ammo Slots Mass
+Extended Life Support Body N/A 1 25
+Mission Equipment-145kg Body N/A 1 145
+_________________________________________________________________
+_________________________________________________________________
+Chassis Totals: 2 400
+Chassis Slots/Mass Remaining: 4 0
+_________________________________________________________________
+Battle Armour Cost: 135,000 C-Bills
+|
+|
+|

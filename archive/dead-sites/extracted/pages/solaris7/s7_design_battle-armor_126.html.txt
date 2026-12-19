@@ -1,0 +1,148 @@
+SOURCE: http://solaris7.com:80/TRO/BattleArmor/BattleArmorInfo.asp?ID=126
+WAYBACK CAPTURE: 20050214173050
+FILE: pages/solaris7/s7_design_battle-armor_126.html
+TITLE: Blood Asp  Mk-3
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #126
+SATURDAY, JANUARY 15, 2005
+81 DOWNLOADS
+Blood Asp  Mk-3 |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere PA(L) Humanoid |
+Designer: |
+Undertaker |
+Armory: |
+Computerized Assault Defense Systems |
+|
+Faction Availability |
+|
+ComStar |
+Inner Sphere |
+|
+Word of Blake |
+Inner Sphere |
+|
+BATTLEROM IMAGE APRIL 6, 3012 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+Classic BattleTech Battle Armor Technical Readout
+VALIDATED
+Type/Model: Blood Asp Mk-3(CRR)
+Tech/Era: Inner Sphere / 3012 / CBT Rules
+Chassis Type: Humanoid, CADS Type-1 PA(L)/Hunter's Paradise
+Weight Class: PA(L)/Exoskeleton (0 - 400 kg)
+Rules: Level 2, Standard design
+Ground Speed: 32.4 km/h
+Propulsion System: CADS Mighty Mac-1a/Hunter's Paradise
+Jump Capacity: 90 meters
+Jump System: CADS Rebound-77/Hunter's Paradise
+Armor Type: Simple Armor Plate Standard
+R&D Start Date: 20 April, 3006
+Prototype Design and Production: 23 June, 3008
+Standard Production: 19 November, 3012
+Manufacturer: Computerised Assault Defense Systems/Hunter's Paradise
+Location: Hunter's Paradise
+Communications System: ComStar Bat-COMM-1/Hunter's Paradise
+Targeting & Tracking System: CADS Nite-Lite HUD System/Hunter's Paradise
+==Overview:==
+-20 April, 3006: ComStar offered CADS it's first contract for a
+suit of infantry, or PA(L), armor. By the end of the year a large
+team of ComStar designer's and engineer's had arrived on Hunter's
+Paradise, along with a non-funcctioning Nighthawk XXI PA(L) suit
+for study by both the ComStar and CADS team. ComStar wanted a suit
+in the same weight and armor range, but with more speed, and if
+possible, jump capability. ComStar states that the suit need not
+carry any integral weapons system's as it will most likely be used
+solely for special ops, and or, Marine units stationed aboard
+dropships and jumpships. ComStar states that speed,
+manueverability, and versatility are of more importance. Both
+teams immediately got to work.
+-23 June, 3008: Having finally figured out a way for the suit to
+have jump capability, that resulted in two destroyed prototype
+suit's, both teams make their adjustment's to the third prototype
+suit naming it the Blood Asp Mk-3. Both teams decide that no other
+world would offer the diversity of challenges offered on Hunter's
+Paradise, namely the huge predator's that abounded on the world,
+and that the Blood Asp Mk-3 prototype should conduct it's field
+trials there. Thus begins a full three years of trials which the
+suit passes with relative ease.
+-19 November, 3012: After years of exhaustive testing success is
+finally achieved and Blood Asp Mk-3 PA(L) introduced.
+==Capabilities:==
+-As stated earlier though the Blood Asp Mk-3 PA(L) mount's no
+integral weapons system the Blood Asp Mk-3 PA(L) does offer the
+special forces trooper or Marine speed, enhanced tactical
+maneuverability, and combat versatility. The Blood Asp Mk-3
+PA(L)'s armor offers no defense against heavy weapons such as
+those mounted on BattleMech's, instead the wearer must utilize the
+suit's speed and maneuverability to it's fullest to avoid such,
+and some heavy armored vehicles, but it does offer excellent
+protection against infantry small arms fire.
+-Though carrying no integral weapons system the Blood Asp Mk-3
+PA(L) utilizes fully articulated armored gloves affixed to both
+arm's, allowing the suit's wearer to utilize any standard infantry
+weapon*. The suit's built-in parafoil offers the further tactical
+versatility of airborne drops from high altitude. The suit's
+enhanced strenght also offer's it's wearer a significant edge over
+the standard infantryman in close quarters combat.
+*NOTE*
+-While the standard infantry weapons that the Blood Asp Mk-3 PA(L)
+uses offer no significant threat whatsoever to even the lightest
+of BattleMech's some infantry weapons, when used in large numbers
+by extremely well disciplined troops, can pose a possible threat
+to a BattleMech.
+==Deployment==
+-From 3012 to 3052 the Blood Asp Mk-3 was utilized solely by
+ComStars special forces unit's and ROM. Starting frm late-3052 to
+early-3053 the design started showing up in some select regular
+House unit's and some of the better known, more prestigious
+mercenary unit's.
+------------------------------------------------------------------
+Type/Model: Blood Asp Mk-3(CRR)
+Equipment: Slots Mass
+Chassis Type: PA(L) Class Humanoid 0 80
+Motive System: Ground Movement (3 MP) 0 50
+Jump Jets (3 MP) 0 75
+Parafoil (Body) 1 35
+Armor Type: 2 Points Standard 0 100
+Manipulators:
+Left Arm: Armored Glove 0 0
+Right Arm: Armored Glove 0 0
+Weapons and Equipment Loc Shots Slots Mass
+------------------------------------------------------------------
+Cutting Torch LA 1 5
+Laser Microphone RA 1 5
+Fuel Tank Body 1 50
+------------------------------------------------------------------
+TOTALS: 4 400
+Slots & Mass Left: 2 0
+Calculated Factors:
+Total Cost: 430,250 C-Bills, Including Trooper
+Training Costs of 150,000 C-bills
+Battle Value: 7 (28 for 4) Weapon Value: 2 (Ratio=.29)
+Cost per BV: 40,035.71 (w/o Trooper Training costs)
+Damage Factors: SRDmg = 0 MRDmg = 0 LRDmg = 0
+Mechanized: Travels on OmniMechs
+Attacks: Can perform Swarm and Leg attacks
+BattleForce2: Class: IB MP: 3J Armor/Structure: 1 / 0
+Damage PB/M/L: -/-/- Overheat: 0
+Point Value: 0 Specials: mec, car4
+CBT:RPG Data: Armor Value (M/B/E/X): 4/5/6/5 Coverage: Full
+IR: 0, ECM: 0, Camo: 0
+Melee AP: 0, Target Size Modifier: 0
+Movement Modifiers:
+Walking: +4, Running: +8, Sprinting: +12
+Jump: 90 m/turn
+Attribute Modifiers: STR: 0, DEX: 0, RFL: 0
+Equipment Rating: E/E/E
+Created by HeavyMetal Battle Armor
+|
+|
+|
+|
+|

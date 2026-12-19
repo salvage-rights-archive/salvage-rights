@@ -1,0 +1,226 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9092
+WAYBACK CAPTURE: 20071011033015
+FILE: pages/solaris7/s7_design_battlemech_9092.html
+TITLE: Johnson SGT-001
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9092
+THURSDAY, OCTOBER 04, 2007
+37 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9092]
+|
+Johnson SGT-001 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Biped |
+Tonnage: |
+65 Tons |
+Designer: |
+Queek One-Eye |
+Armory: |
+Strelkovy Armour Works |
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JANUARY 30, 3067 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+SGT-001 Johnson
+Mass: 65 tons
+Chassis: SPT-01 Endo Steel
+Power Plant: 325 XL
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Ferro-Fibrous
+Armament:
+Two sticks and a rock
+for the whole platoon
+and they have to share the rock
+Manufacturer(s):
+UNSC Marine Corps.
+Stelkovy Armour Works
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+Overview:
+"You marines today are lucky. Back in my day we didn't
+have these fancy-schmansy 'mechs. We had sticks. Two
+sticks and a rock for a whole platoon and we had to
+SHARE the rock."
+-Sgt. Johnson, UNSC Marine Corp (paraphrased)
+The Johnson is named after one of the most badass
+Marines ever to don the uniform. This mech is built to take
+down oponents twice its size and still come out on top.
+You will make your opponents regret the day they decided
+to pick a fight with you and your mech. And if it
+falls...make sure it goes out with a bang.
+Type: SGT-001 Johnson
+Technology Base: Clan Custom
+Tonnage: 65
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+Mass |
+Internal Structure: |
+ES |
+|
+|
+3.5 |
+Engine: |
+325 XL |
+|
+|
+12.0 |
+|
+Walking MP: |
+5 |
+|
+Running MP: |
+8 [10] |
+|
+Jumping MP: |
+0 |
+Heat Sinks: |
+13 [26] |
+|
+|
+3.0 |
+Gyro: |
+|
+|
+|
+4.0 |
+Cockpit: |
+|
+|
+|
+3.0 |
+Armor Factor: |
+211 FF |
+|
+|
+11.0 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+21 |
+32 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+R/L Torso: |
+15 |
+23 |
+|
+R/L Torso (Rear): |
+|
+7 |
+|
+R/L Arm: |
+10 |
+20 |
+|
+R/L Leg: |
+15 |
+30 |
+BV : 2105 Cost : 16311462
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+Ultra AC/20 |
+|
+RA |
+8 |
+7 |
+12.0 |
+@Ultra AC/20 (20) |
+|
+RT |
+4 |
+0 |
+4.0 |
+ER PPC |
+|
+LT |
+2 |
+15 |
+6.0 |
+3 MASC |
+|
+LT |
+3 |
+0 |
+3.0 |
+LRM-10 |
+|
+LA |
+1 |
+4 |
+2.5 |
+@LRM-10 (12) |
+|
+LT |
+1 |
+0 |
+1.0 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Cowboy |
+5 |
+10/8/2007 |
+|
+@Ice Hellion it moves 5/8 with masc.. That's pretty maneuverable. The ERPPC, serves just as well as a Gausee.. and for a high balistic weapon.. That ultra Ac has a hell of a bite.
+Queek.. I want one. That's all I'll say.
+I love this design, and boy is it mean. |
+Ice Hellion |
+0 |
+10/5/2007 |
+|
+Straight forward and quite "I will send you everything I have in your face"
+However, my conception of a Marine 'Mech would be a mobile design, simple (ie not too much advanced high tech) and with a long range direct fire ballistic weapon (a Gauss Rifle for example).
+|
+Prince of Darkness |
+4 |
+10/4/2007 |
+|
+Like who?
+I can see it is a clan design; and a damn scary one, as well. Short, sweet, and to the point- in my opinion, kill everything.
+If you had fluff (nothing wrong about it, however) it would be a 4-5...I'll be leniant with a 4. |
+Queek One-Eye |
+0 |
+10/4/2007 |
+|
+A quick note on the Johnson: This mech differs radically from all the other designs posted in this armoury. It does not actually belong in either of my armouries but sometimes tributes to great characters need to be made. |
+|

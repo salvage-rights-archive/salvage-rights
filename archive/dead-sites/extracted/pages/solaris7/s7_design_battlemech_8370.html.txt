@@ -1,0 +1,130 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8370
+WAYBACK CAPTURE: 20071014042556
+FILE: pages/solaris7/s7_design_battlemech_8370.html
+TITLE: Odin ODT-3
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8370
+WEDNESDAY, MAY 02, 2007
+UPDATE: 5/2/2007
+93 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8370]
+|
+Odin ODT-3 |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JULY 15, 3061 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model:    Odin ODT-3
+Tech:  Inner Sphere / 3025
+Config:        Biped BattleMech
+Rules: Level 2, Standard design
+Mass:  35 tons
+Chassis:       Endo Steel
+Power Plant:   175 Omni XL Fusion
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+4 Medium Lasers
+1 MRM 40 (OS)
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+--------------------------------------------------------
+The Odin is one of the most devastating light mechs to date excelling farther than the hollander in firepower. its one shot MRM 40 give sit 40 shots more than the typical MRM 40 launcher. it also contains 4 Medium Lasers as a backup giving the odin superior firepower, and rivals the firepower of most heavy mechs giving the odin a feared reputation.
+its most famous feat is when it single handedly confronted a  Ostroc and swerved around it and sht it in the back several times, killing it.
+these mechs are commonly seen as main attack mechs or scouts allowing this versitale mech to accomplish near every role thrown at it given its not long range.
+there is a rumored variant that contains a LRM 20  with artemis in place of the MRM 40.
+although there is to be several variants the main one is this variant.
+--------------------------------------------------------
+Type/Model:    Odin ODT-3
+Mass:  35 tons
+Equipment: Crits    Mass
+Int. Struct.:  58 pts Endo Steel    14      2.00
+(Endo Steel Loc: 5 LA, 5 RA, 1 LT, 2 LL, 1 RL)
+Engine:        175 XL Fusion        12      3.50
+Walking MP:   5
+Running MP:   8
+Jumping MP:   0
+Heat Sinks:     10 Double [20]       9       .00
+(Heat Sink Loc: 3 RT)
+Gyro:        4      2.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA     15       .00
+Armor Factor:  112 pts Standard      0      7.00
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     11 16
+Center Torso (Rear):  5
+L/R Side Torso:    8      11/11
+L/R Side Torso (Rear):      4/4
+L/R Arm:   6      11/11
+L/R Leg:   8      15/15
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+4 Medium Laser RT     8   4     5.00
+1 MRM 40 (OS)    LT     12   7     12.50
+1 C3 Slave    HD   0      1     1.00
+--------------------------------------------------------
+TOTALS:  8  68     35.00
+Crits & Tons Left:  10       .00
+Calculated Factors:
+Total Cost:        4,214,880 C-Bills
+Battle Value:      625
+Cost per BV:       6,743.81
+Weapon Value:      412 / 412 (Ratio = .66 / .66)
+Damage Factors:    SRDmg = 35;  MRDmg = 17;  LRDmg = 2
+BattleForce2:      MP: 5,  Armor/Structure: 3/1
+Damage PB/M/L: 2/1/-,  Overheat: 0
+Class: ML;  Point Value: 6 |
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Eldur Hall |
+0 |
+5/6/2007 |
+|
+Why did the Dracs name their 'mech Odin? |
+Ice Hellion |
+0 |
+5/6/2007 |
+|
+A OS MRM40? I never heard of that one. I will have to check.
+A bit too one shot weapon: it has a big gun and after that it has 4 Medium Lasers: you lose around 2/3 of your firepower (and the exact amount of damage is decided on a dice).
+Also you miss the jump jets to allow you to get into good position to fire your weapons.
+Not a bad 'Mech per se but it needs a little more finishing work. |
+Prince of Darkness |
+3 |
+5/2/2007 |
+|
+The fluff is weak, but A FULL MRM 40?!?!?
+GAH!
+But it is a bit of a waste, when you think about it- another idea is a MRM 30 with a ton (or two) of ammo and CASE.
+Could kill a lot of stuff, if not a gamble. |
+|

@@ -1,0 +1,168 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8278
+WAYBACK CAPTURE: 20071014042758
+FILE: pages/solaris7/s7_design_battlemech_8278.html
+TITLE: BlackShark BRX-2
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8278
+FRIDAY, APRIL 13, 2007
+UPDATE: 5/23/2007
+70 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8278]
+|
+BlackShark BRX-2 |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+30 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 25, 3060 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 270 |
+7.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+9 MP |
+Run: |
+14 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10  |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+3 |
+6 |
+Head |
+3 |
+9 |
+Center Torso |
+10 |
+17/2 |
+L/R Torso |
+7 |
+12/2 |
+L/R Arm |
+5 |
+7 |
+L/R Leg |
+7 |
+13 |
+|
+|
+Standard |
+Battle Value: |
+742 |
+|
+C-Bill Cost: |
+52,816 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+LA |
+2 |
+5 |
+1 |
+Small Pulse Laser |
+RA |
+1 |
+1 |
+1 |
+C3 Slave |
+H |
+1 |
+1 |
+1 |
+Small Laser |
+CT |
+1 |
+.5 |
+|
+Totals |
+|
+5 |
+7.5 |
+Overview: |
+Although a Any-purpose mech, the BlackShark is the partner for its smaller cousin the White Shark. it has a ER large laser giving it some long range capability while its small pulse lase defends it up close. although commonly seen the Blackshark does haves its share of weaknesses as well. although fast a good shot in the left or right torso will take it out while it does have a good close protection weapon, its not all that protective and can lead to problems in close range combat. Even then the White shark rarely swarms doing so in extremely rare conditions when White Sharks are Present as backup or in rare conditions when deathwinds are seen. although its a fast mech it still  has backup weapons for when it is under attack by elementals or has its main weapon destroyed. although it was recently revealed during a test run those who saw  it where amazed by its ability as a recon, sniper, and a swarmer. although it does not seen like a swarmer, on rare occasions 4 BlackSharks circle enemys in range of the ER large laser firing it whenever possible. once the mech is seriously damaged then the BlackSharks get in closer firing its pulse laser and attempting to demobilize it  and leave it for capture.
+Even at the stats its at now they are still sometimes hard to find on some fronts but they are commonly seen to  support front line mechs or just run into heavy lines and cause havoc among the enemy forces for extended amounts of time before heading back.
+|
+Capabilities: |
+The Black Shark is a minor sniper like mech to some but it does not stand out as a sniper of influence. it does have a arnament similar to that of the Wraith but not exactly like it. it does have a good speed that allows it to get in and out of many situations easily providing support when neccesary. it is also reported to have a extended use as a recon mech that can scan various areas faster than the retired Ostscout. |
+Configuration / Variants: |
+only one variant is in production. although it is rumored to be tested for a Variant similar to the White Shark
+|
+Battle History: |
+it is solemnly seen as a sniper, only doing so when neccesary or during emergencys. otherwise it has had succesful reports as a heavy recon or a fire support mech with good speed. it is also seen alot of times with the White Shark as a partner for backup or for the purpose of a fire support team. |
+Deployment: |
+only in use by the draconis combine |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+4/22/2007 |
+|
+Not a bad 'Mech, not peculiarly inspiring but a solid design.
+I would just give it Double Heat Sinks to allow it to fire without too much problem (a needed move if you want to swarm anything).
+Also, the Small Laser is not worth much. Drop it for 0.5 tons of armor.
+Nice job. |
+Ironraven |
+0 |
+4/13/2007 |
+|
+With the weight issue repaired, solid design. The two Sharks make a good fighting pair, and that honestly is rare in canon. Lots of buddy mechs never really mesh the way these two do. Good in a swarm at long range, and it has enough mobility that it usually doesn't need to worry about the backup weapons. In open country, it will be a nasty little bugger, alone or with it's little brother. My only real quibble is the lack of fluff that keeps this from really standing out.
+I particularly like the artistic decision to put the small laser's armament entry in a smaller font. :) |
+BobCat |
+0 |
+4/13/2007 |
+4/13/2007 |
+There's a significant error here. I think that you meant for this mech to have an extralight engine; without that, it's severely overweight. Also, double heat sinks would be good. Also, that price is way too low.
+Aside from that error, this is a pretty good mech. A little pricey, but it'd be an effective member of a C3 lance or a good long range scout/raider. I might suggest beefing up the rear armor; if it's a scout, it needs to be able to take a hit to the rear and survive. |
+Toodles |
+0 |
+4/13/2007 |
+4/13/2007 |
+there is also a Small laser in the center torso. i'll add that later.
+Added: ironed out the issuye it should be the correct weight. CRAP!! forgot to put in a XL engine! |
+|

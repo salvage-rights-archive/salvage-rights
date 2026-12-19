@@ -1,0 +1,70 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=223
+WAYBACK CAPTURE: 20061217121247
+FILE: pages/solaris7/s7_design_battle-armor_223.html
+TITLE: Nighthawk Mk. XXII
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #223
+SUNDAY, OCTOBER 23, 2005
+669 DOWNLOADS
+Nighthawk Mk. XXII |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere PA(L) Humanoid |
+Designer: |
+Dark Moon |
+Armory: |
+Dark Moon Heavy Industries |
+|
+Faction Availability |
+|
+Terran Hegemony |
+Star League |
+|
+BATTLEROM IMAGE SEPTEMBER 21, 2750 |
+** FOR ISF USE ONLY ** |
+|
+|
+Mk. XXII Nighthawk
+Mass: 390kg
+Chassis: PA(L)
+Tech Base: Inner Sphere
+Ground Speed: 10.8 kph.
+VTOL Speed: N/A
+UMU Speed: N/A
+Jump Capability: 60 meters
+Armor: Stealth
+Armament:
+2 Micro Grenade Launchers
+Hand Held AP Weapons (Optional)
+Manufacturer: Star League Weapons Research
+Primary Factory: Terra
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+R&D Start Date: 2745
+Prototype Design and Production: 2750
+Standard Production: N/A
+Although the Mk. XXI Nighthawk was a resounding success, some Hegemony scientists were of the opinion that it would be possible to push the technology even further. Envisaged as a combat version of the successful power armor, the Mk. XXII sacrifices some mobility and the extensive ECM systems of its predecessor to pack two shoulder-mounted micro grenade launchers. The heavy weapons were found to be deadly against infantry and could even be a threat to vehicles and light Mechs.
+The heavy weapons were supplemented by the Nighthawks dextrous armoured gloves, which allow the trooper to also use conventional infantry weapons – normally the standard issue Mauser Assault System.
+The prototype Mk. XXII Nighthawk was developed in the greatest secrecy on New Earth before being shipped out for final field trials in the Periphery, but the fall of the Star League prevented it ever entering full-scale production. While General Alexander Kerensky and his followers took most of the prototypes and technical information with them into exile, there have been scattered reports of an example of the design on various Periphery worlds.
+Location Component Slots Mass(kg)
+Chassis Exo/PA(L) 115
+Armor 2+1 (Standard Stealth) Body/RA/LA 3/1/1 120
+Ground 1 MP Body 0 0
+Jump 2 MP Body 2 40
+Heat Sinks 2 (1 Extra) Body 1 100
+Armored Glove RA 1 0
+Armored Glove LA 1 0
+Micro Grenade Launcher Body 1 10
+Micro Grenade Launcher Body 1 10
+Searchlight Body 1 5
+May perform Swarm and Leg Attacks and operate as Mechanised Infantry.
+User also carries Mauser Assault System as a hand-held weapon (weight not included in suit). Other hand held weapons may be used.
+Cost (C-Bills/Suit): 102,000
+Squad BV:
+Mauser(Pulse Laser), Infantry: 43
+Laser, Infantry/SRM, Infantry: 42
+MG, Infantry: 38
+Rifle, Infantry/Flamer,Infantry: 35 |
+|
+|

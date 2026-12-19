@@ -1,0 +1,101 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=15073
+WAYBACK CAPTURE: 20110726090314
+FILE: pages/solaris7/s7_design_battlemech_15073.html
+TITLE: War Dog WR-DG-01JW
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15073
+TUESDAY, APRIL 19, 2011
+142 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15073 ]
+War Dog WR-DG-01JW
+Level: Custom Level 2 / 3058
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 75 Tons
+Designer: JadeWolf
+Armory: Developement Archive
+War Dog WR-DG-01JW
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3070 |
+Earliest Production Year: | 3067 |
+Extinct By: | Never |
+Chassis: | Unknown Standard |
+Power Plant: | Unknown 300 Light Fusion Engine |
+Cruising Speed: | 43,2 km/h |
+Maximum Speed: | 64,8 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Unknown Ferro-Fibrous |
+Armament: |
+1 Gauss Rifle |
+1 Snub-Nose PPC |
+2 Medium Lasers |
+3 Streak SRM-2s |
+1 Small Pulse Laser |
+1 Guardian ECM Suite |
+1 Beagle Active Probe |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+Though it is not really an upgrade, the changes could have a worth. The -01JW is much cheaper and a bit more durable like the original model. I tried to keep similar shortrange abilities. The ams has been traded for a bap - the electronic package makes more sense especially in narrow areas.
+Biggest flaws could be the "hot seat" of the pilot (a critical hit means a oneway ticket to any alien in space) and the heat curve.
+Technology Base: | Inner Sphere | 75,00 tons |
+Chassis Config: | Biped | Cost: | 13.146.000 C-Bills |
+BV2: | 1.868 | Tech Rating/Era Availability: | E/X-X-F |
+|
+Equipment | | | Mass |
+Internal Structure: | Standard | 7,50 |
+Engine: | 300 | Light Fusion Engine | 14,50 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 0 |
+Heat Sinks: | 10 (20) - Double (10 in engine) | 0,00 |
+Gyro: | Standard | 3,00 |
+Cockpit: | Standard | 3,00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA |
+Armor: | 224 points - Ferro-Fibrous | 12,50 |
+Armor Locations: 6 LT, 6 RT, 1 LL, 1 RL |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 23 | 36 |
+Center Torso (rear): | | 9 |
+R/L Torso: | 16 | 24 |
+R/L Torso (rear): | | 8 |
+R/L Arm: | 12 | 24 |
+R/L Leg: | 16 | 29 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Streak SRM-2 | CT | 2 | 1 | 1,50 |
+Small Pulse Laser | CT | 2 | 1 | 1,00 |
+Streak SRM-2 | RT | 2 | 1 | 1,50 |
+Beagle Active Probe | RT | 0 | 2 | 1,50 |
+Medium Laser | LT | 3 | 1 | 1,00 |
+Streak SRM-2 | LT | 2 | 1 | 1,50 |
+Guardian ECM Suite | LT | 0 | 2 | 1,50 |
+Gauss Rifle | RA | 1 | 7 | 15,00 |
+Medium Laser | RA | 3 | 1 | 1,00 |
+Snub-Nose PPC | LA | 10 | 2 | 6,00 |
+@Streak SRM-2 (50) | HD | -- | 1 | 1,00 |
+@Gauss Rifle (8) | RT | -- | 1 | 1,00 |
+@Gauss Rifle (8) | RA | -- | 1 | 1,00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 7 | Points: 19 |
+4 | 5 | 4 | 2 | 0 | 3 | 1 | Structure: 4 | |
+Special Abilities: ECM, PRB, RCN, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+4/19/2011
+Ice Hellion
+Perhaps it is more Solaris VII oriented?
+Nice job.
+4/19/2011
+Broken
+i like it only thing i would change is switching the SRM and Gauss ammo locato i feel safer knowning that a luck and shot wouldnt 1 kill my pilot 2 take my mech out of the fight.
+4/19/2011
+Warhawk
+I'm surprised that the Streaks aren't leg mounted like the original and the ammo load for the GR has been dropped to half. Aside from that, decent loadout with some more close-in firepower. All that with a more surviveable engine is nice touch.

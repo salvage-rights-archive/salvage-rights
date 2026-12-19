@@ -1,0 +1,171 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=487
+WAYBACK CAPTURE: 20000416072122
+FILE: pages/solaris7/s7_old_ships_487.html
+TITLE: Dacker Class Jumpship
+
+Dacker Class Jumpship
+Designer: e-mail-removed
+Tech: Clan
+Introduced: 3026
+Mass: 120000 tons
+Length: 142 meters
+Width: 53 meters
+Height: 47 meters
+Sail Diameter: 90 meters
+Fuel: 40000 tons
+Tons/Burn-day: 30
+Safe Thrust: 374
+Maximum Thrust:
+Sail Integrity: 390
+KF Drive Integrity: 382
+Heat Sinks: 327
+Structural Integrity: 421
+Armor
+Fore: 351
+Fore-Sides: 360
+Aft-Sides: 411
+Aft: 398
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+NL |
+- |
+- |
+- |
+- |
+- |
+- |
+AL |
+NPPC |
+- |
+- |
+- |
+- |
+- |
+- |
+AR |
+SRM |
+- |
+- |
+- |
+- |
+- |
+- |
+AR |
+Laser |
+- |
+- |
+- |
+- |
+- |
+- |
+FL |
+PPC |
+- |
+- |
+- |
+- |
+- |
+- |
+FL |
+LBX |
+- |
+- |
+- |
+- |
+- |
+- |
+FR |
+PPC |
+- |
+- |
+- |
+- |
+- |
+- |
+FR |
+AR10 |
+- |
+- |
+- |
+- |
+- |
+- |
+LBS |
+LRM |
+- |
+- |
+- |
+- |
+- |
+- |
+LW |
+NGauss |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+RBS |
+SRM |
+- |
+- |
+- |
+- |
+- |
+- |
+RBS |
+UltraAC |
+- |
+- |
+- |
+- |
+- |
+- |
+RW |
+NAC |
+- |
+- |
+- |
+- |
+- |
+- |
+Cargo: 60000 tons
+Bay 1:
+Passenger Quarters
+(40)
+0
+Door(s)
+Bay 2:
+Cargo
+(300)
+3 Door(s)
+Bay 3:
+Fighters
+(20)
+4 Door(s)
+Dropship Capacity: 0
+Grav Deck: 16
+Escape Pods: 500
+Life Boats: 10
+Crew: 425
+Armament
+Notes:
+History:

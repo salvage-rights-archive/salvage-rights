@@ -1,0 +1,137 @@
+SOURCE: http://solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=465
+WAYBACK CAPTURE: 20050214173114
+FILE: pages/solaris7/s7_design_ship_465.html
+TITLE: Zhukov 1st
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #465
+WEDNESDAY, JANUARY 12, 2005
+53 DOWNLOADS
+Zhukov 1st |
+Level: |
+Custom Level 1 / 3026 |
+Technology: |
+Inner Sphere Jumpship |
+Tonnage: |
+300,000 Tons |
+Designer: |
+Undertaker |
+Armory: |
+Commercial Aeronautic's System's Intergrated(CASI) |
+Zhukov HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JULY 14, 3030 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Zhukov Class(CRR)
+Tech: Inner Sphere / 3030
+Vessel Type: JumpShip
+Rules: Level 1, Standard design
+Rules Set: AeroTech2
+Mass: 300,000 tons
+Hull: CASI T-9 Frame/Farstar
+K-F Drive System: KF King I
+Length: 710 meters
+Sail Diameter: 1,188 meters
+Power Plant: Standard Standard
+Safe Thrust: 0
+Maximum Thrust: 0
+Armor Type: Standard Standard
+Armament:
+2 Parti-Kill Heavy Cannon PPC
+7 Diplan HD Large Laser
+14 Diplan M3 Medium Laser
+6 Delta Dart LRM 15
+Manufacturer: Commercial Aeronautics Systems Intergrated/Farstar
+Location: Farstar/Periphery
+Communications System: ComStar Rover Multi-Band w/Sat. Uplink
+Targeting & Tracking System: ComStarEquipment
+------------------------------------------------------------------------------
+==Overview:==
+-Introduced on 17 March, 3030 the Zhukov Class jumpship was a testament to
+Commercial Aeronautic's Systems's Intergrated, or CASI, and ComStar's working
+together to reach a common goal. ComStar wanted a better armed, and armored,
+jumpship with which to equip their Explorer Corps' and CASI wanted a dropship
+that could garner them income from both the Inner-Sphere and Periphery
+sector's. The Zhukov Class jumpship was the answer.
+-Though classed as a civilian jumpship the Zhukov Class was better armed than
+the majority of jumpships already in existence. CASI explained that this would
+enable captains of Zhukov Class jumpship's to explore commercial sectors that
+had before been unattainable due to pirate activity and unavailability of
+armed escorts. The Zhukov Class jumpship could carry two dropships of any size
+which could easily double as escorts in the more 'lawless' sectors of space.
+==Deployment==
+First sold to ComStar then to all Inner-Sphere Great Houses as well as some of
+the better known, more financially solvent mercenary command's as well.
+------------------------------------------------------------------------------
+Class/Model/Name: Zhukov Class(CRR)
+Mass: 300,000 tons
+Equipment: Mass
+Power Plant, Drive & Control: 3,600.00
+Thrust: Safe Thrust: 0
+Maximum Thrust: 0
+Kearny-Fuchida Hyperdrive: Standard (Integrity = 6) 285,000.00
+Jump Sail (Detachable): (Integrity = 4) 70.00
+Structural Integrity: 1 2,000.00
+Total Heat Sinks: 148 Single 19.00
+Fuel & Fuel Pumps: 727.00
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 750.00
+Fire Control Computers: .00
+Food & Water: (181 days supply) 30.75
+Armor Type: Standard (67 total armor pts) 166.50
+Capital Scale Armor Pts
+Location: L / R
+Fore: 12
+Fore-Left/Right: 11/11
+Aft-Left/Right: 11/11
+Aft: 11
+Cargo:
+Bay 1: Fighters (4) with 2 doors 600.00
+Bay 2: Cargo (1) with 2 doors 1,577.75
+DropShip Capacity: 2 Docking Hardpoints 2,000.00
+Grav Deck #1: (100-meter diameter) 100.00
+Escape Pods: 6 (7 tons each) 42.00
+Crew and Passengers:
+4 Officers (4 minimum) 40.00
+17 Crew (17 minimum) 119.00
+5 Gunners (5 minimum) 35.00
+8 Bay Personnel .00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+1 PPC Nose 1(10) 1(10) -- -- 10 7.00
+2 Large Laser Nose 4(36) 2(16) -- -- 16 10.00
+4 Medium Laser 12 4.00
+1 Large Laser FL/R 2(18) 1(8) -- -- 16 10.00
+2 Medium Laser 12 4.00
+2 LRM 15(48 rounds) FL/R 2(18) 2(18) 2(18) -- 20 40.00
+1 Large Laser AL/R 2(18) 1(8) -- -- 16 10.00
+2 Medium Laser 12 4.00
+1 PPC Aft 1(10) 1(10) -- -- 10 7.00
+1 Large Laser Aft 2(18) 1(8) -- -- 8 5.00
+2 Medium Laser 6 2.00
+2 LRM 15(48 rounds) Aft 2(18) 2(18) 2(18) -- 10 20.00
+1 Lot Spare Parts (1.00%) 3,000.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 148 300,000.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 404,007,810 C-Bills
+Battle Value: 2,959
+Cost per BV: 136,535.25
+Weapon Value: 3,461 (Ratio = 1.17)
+Damage Factors: SRV = 183; MRV = 94; LRV = 15; ERV = 0
+Maintenance: Maintenance Point Value (MPV) = 37,170
+(11,432 Structure, 22,550 Life Support, 3,188 Weapons)
+Support Points (SP) = 57,150 (154% of MPV)
+BattleForce2: Not applicable
+|
+|
+|
+|
+|

@@ -1,0 +1,80 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2366
+WAYBACK CAPTURE: 20010531234632
+FILE: pages/solaris7/s7_old_weapons_2366.html
+TITLE: WF Missle Fire Degradation Circuit
+
+|
+Custom Weaponry |
+WF Missle Fire Degradation Circuit |
+BattleMech |
+|
+One of the largest drawbacks of LRM and SRM launchers is ammo effeciency. On the larger launchers this is only enhanced. While the STREAK system has been developed for SRMs, the LRM had no comparable system. With a ton of LRM-20 ammunition barely being enough for a minute of sustained fire, Wing Fu Technologies worked to devise a way to conserve ammo.
+Using technology very similar to that found on a STREAK launcher, Wing Fu scientists built the FDC, or Fire Degradation Circuit. Much like the STREAK SRM 2, a spread of missles is targeted, and does not fire unless a lock on has been achieved. While the FDC does not ensure that all of the missles will hit, it does keep the ammunition if the missles should miss. Even though the weapon still builds up heat as usual, the ammo saved is often critical later in longer battles.
+The FDC is commonly found on Archer refits and other larger launcher missle 'mechs. For a time it looked as if BBI would be getting a contract with Curtiss Militech to mount these on their Yeoman design. As relations between the Confederation and the Free Worlds League have stagnated this appears less likely.
+Game Use
+The FDC allows missles to be fired only if a hit is achieved. If the missles "miss", then the ammunition is saved, though heat builds up as usual. The FDC must be mounted on every missle launcher if it is mounted on any. The FDC is not compatible with STREAK launchers and Artemis Fire Control Systems, though it does work with most specialized munitions.
+|
+|
+Notes:  Level 3 Inner Sphere
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+- |
+- |
+- |
+- |
+|
+|
+Weight: |
+1 |
+|
+Damage: |
+- |
+Heat: |
+- |
+|
+Criticals: |
+1 |
+Ammo: |
+- |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+.Dragon
+12/19/2000 12:22:50 PM |
+Rating 3
+|
+|
+Personally, I'd rather shoot and miss then get the rude
+surprise in the middle of a battle that my 50-missile salvo
+of LRMs didn't fire, but my heat skyrocketed all the same.
+Maybe some people feel differently about this and would use
+it. Oh, well, a good idea that may be good for fire-
+support 'mechs. PS-I do have a lvl. II(C) design that
+fires 50 LRMs, I'm not BSing to make a point.) |
+|
+|
+|
+Overall Rating
+3   |

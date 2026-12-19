@@ -1,0 +1,403 @@
+SOURCE: http://solaris7.com:80/ships/shipinfo.asp?ID=580
+WAYBACK CAPTURE: 20010531234736
+FILE: pages/solaris7/s7_old_ships_580.html
+TITLE: Los Angeles (Frigate) Class Warship
+
+|
+Los Angeles (Frigate) Class Warship |
+|
+Basic Information |
+Designer: |
+e-mail-removed |
+Tech: |
+Star League |
+Introduced: |
+3063 |
+Mass: |
+650,000 tons |
+Length: |
+630 meters |
+Width: |
+200 meters |
+Height: |
+380 meters |
+Sail Diameter: |
+1,180 meters |
+Fuel: |
+10,000 tons tons |
+Tons/Burn-day: |
+39.52 |
+Safe Thrust: |
+3 |
+Maximum Thrust: |
+5 |
+Sail Integrity: |
+4 |
+KF Drive Integrity: |
+14 |
+Heat Sinks: |
+6,000 |
+Structural Integrity: |
+60 |
+Dropship Capacity: |
+8 |
+Grav Deck: |
+2 |
+Escape Pods: |
+32 |
+Life Boats: |
+0 |
+Crew: |
+150 |
+Armor |
+Fore: |
+120 |
+Fore-Sides: |
+100 |
+Aft-Sides: |
+100 |
+Aft: |
+120 |
+|
+Cargo: 100,000 tons |
+Bay 1: |
+Fighters
+(18)
+|
+6 Door(s) |
+Bay 2: |
+Cargo
+()
+|
+2 Door(s) |
+Bay 3: |
+Small Craft
+(5)
+|
+1 Door(s) |
+|
+|
+Weapons |
+Range Values |
+Qty |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+1 |
+Nose |
+Laser |
+46 |
+5 |
+4 |
+- |
+- |
+Y |
+1 |
+Nose |
+NAC |
+135 |
+40 |
+40 |
+- |
+- |
+N |
+1 |
+Nose |
+NAC |
+135 |
+40 |
+40 |
+- |
+- |
+N |
+1 |
+Nose |
+Laser |
+46 |
+5 |
+4 |
+- |
+- |
+Y |
+1 |
+Nose |
+NAC |
+135 |
+40 |
+40 |
+- |
+- |
+N |
+1 |
+Nose |
+NAC |
+135 |
+40 |
+40 |
+- |
+- |
+N |
+1 |
+Nose |
+NL |
+340 |
+22 |
+22 |
+22 |
+22 |
+N |
+1 |
+FL |
+Laser |
+46 |
+5 |
+4 |
+- |
+- |
+Y |
+1 |
+FL |
+Laser |
+46 |
+5 |
+4 |
+- |
+- |
+Y |
+1 |
+FL |
+NL |
+340 |
+22 |
+22 |
+22 |
+22 |
+N |
+1 |
+FR |
+Laser |
+46 |
+5 |
+4 |
+- |
+- |
+Y |
+1 |
+FR |
+Laser |
+46 |
+5 |
+4 |
+- |
+- |
+Y |
+1 |
+FR |
+NL |
+340 |
+22 |
+22 |
+22 |
+22 |
+N |
+1 |
+LBS |
+Laser |
+46 |
+5 |
+4 |
+- |
+- |
+Y |
+1 |
+LBS |
+NAC |
+180 |
+60 |
+60 |
+60 |
+- |
+N |
+1 |
+LBS |
+NL |
+340 |
+22 |
+22 |
+22 |
+22 |
+N |
+1 |
+LBS |
+NPPC |
+900 |
+60 |
+60 |
+60 |
+60 |
+N |
+1 |
+RBS |
+Laser |
+46 |
+5 |
+4 |
+- |
+- |
+Y |
+1 |
+RBS |
+NL |
+340 |
+22 |
+22 |
+22 |
+22 |
+N |
+1 |
+RBS |
+NAC |
+180 |
+60 |
+60 |
+60 |
+- |
+N |
+1 |
+RBS |
+NPPC |
+900 |
+60 |
+60 |
+60 |
+60 |
+N |
+1 |
+AL |
+Laser |
+46 |
+5 |
+4 |
+- |
+- |
+Y |
+1 |
+AL |
+Laser |
+46 |
+5 |
+4 |
+- |
+- |
+Y |
+1 |
+AL |
+NL |
+340 |
+22 |
+22 |
+22 |
+22 |
+N |
+1 |
+AR |
+Laser |
+46 |
+5 |
+4 |
+- |
+- |
+Y |
+1 |
+AR |
+Laser |
+46 |
+5 |
+4 |
+- |
+- |
+Y |
+1 |
+AR |
+NL |
+340 |
+22 |
+22 |
+22 |
+22 |
+N |
+1 |
+Aft |
+Laser |
+46 |
+5 |
+4 |
+- |
+- |
+Y |
+1 |
+Aft |
+Laser |
+46 |
+5 |
+4 |
+- |
+- |
+Y |
+1 |
+Aft |
+NL |
+340 |
+22 |
+22 |
+22 |
+22 |
+N |
+Armament |
+Armament:
+64 Large Lasers
+128 Medium Lasers
+6 Naval AC/20s
+4 Naval AC/40s
+32 Naval Laser 55s
+8 Heavy Naval PPCs
+3 Screen Launchers (NOSE,FL,FR)
+400 rounds NAC/30 ammunition (320 tons)
+200 rounds NAC/40 ammunition (240 tons)
+50 screen canisters (500 tons)
+Notes: Equipped with a lithium fusion battery system.
+|
+|
+Notes |
+Designed as an inexpensive picket ship
+the Los Angeles has garnered little
+attenion from the Great Houses. However
+the Periphery states and even some of
+the larger mercenary commands has
+expressed interest.
+Note: The Loas Angeles also has 40
+passenger qaurters. |
+History |
+Currently the Los Angeles exists only
+as a computer simulation. |
+Warrior Reviews |
+Post Review |
+|
+Doc
+1/21/2001 7:14:55 PM |
+Rating 2
+|
+|
+As a design, its not bad. As for its for....the Periphery
+will not be fielding any WarShips. And if they do, it wont
+be for a long long time. Same goes for Mercs. |
+|
+|
+|
+Overall Rating
+2   |

@@ -1,0 +1,345 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8456
+WAYBACK CAPTURE: 20071014042130
+FILE: pages/solaris7/s7_design_battlemech_8456.html
+TITLE: Cataclyst CLT-2A
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8456
+SUNDAY, MAY 20, 2007
+40 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8456]
+|
+Cataclyst CLT-2A |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+50 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MAY 9, 3061 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model:    Cataclyst CLT-2A
+Tech:  Inner Sphere / 3060
+Config:        Biped BattleMech
+Rules: Level 2, Standard design
+Mass:  50 tons
+Chassis:       Endo Steel
+Power Plant:   200 Nissan XL Fusion
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+2 LB 10-X ACs
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+------------------------------------------------------------------------------
+==Overview:==
+As a fire support unit the Cataclyst gets its job done, well and efficiently.
+Rarely seen alone these mechs are considered a spinoff of the Galahad, and has
+near the same weaponry as well. originally a Heavy the weight was reduced to
+make it cheaper and to make shure there was no excess weight. although slow
+they tend to carry impressive weapons for a mech its size and  are a favorite
+to those in a C3 lance. though not swarmers they can hold their own at a
+distance, allowing it to get several shots before many can get near giving
+this mech some time to get it back into route before major damage is
+inflicted.
+there has been a presented problem about ammo dependcy, it has been solved by
+either Deploying it near supply lines or  Partnering it up with mechs like the
+Lightning storm.
+==Capabilities:==
+The Cataclyst is more of a fire support mechs  deployed commonly with mechs
+like the Fire panzer or the Pikeman, giving it More of a chance of survival if
+ammo runs out. several flaws in the mech point out  that even though it has
+good weaponry the speed of this mech really  Holds it back and  makes this
+mech a tempting targets for swarmers.   These mechs are also commonly seen as
+mech hunters, employed to  Guard in Areas that are not as big as others or for
+Unknown reasons
+==Variants:==
+There is around 4 variants that will be displayed here(this mech is NOT a
+omni. i am juist putting every  variant here to save time and to prevent me
+from doing multiple posts)
+==Deployment==
+Only in the Draconis Combine are these mechs seen.
+--------------------------------------------------------
+Type/Model:    Cataclyst CLT-2A
+Mass:  50 tons
+Equipment: Crits    Mass
+Int. Struct.:  83 pts Endo Steel    14      2.50
+(Endo Steel Loc: 2 LA, 2 RA, 2 LT, 2 RT, 2 CT, 2 LL, 2 RL)
+Engine:        200 XL Fusion        12      4.50
+Walking MP:   4
+Running MP:   6
+Jumping MP:   0
+Heat Sinks:     10 Double [20]       6       .00
+(Heat Sink Loc: 1 LT, 1 RT)
+Gyro:        4      2.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA    R: Sh+UA     12       .00
+Armor Factor:  160 pts Standard      0     10.00
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     16 22
+Center Torso (Rear):  7
+L/R Side Torso:   12      17/17
+L/R Side Torso (Rear):      6/6
+L/R Arm:   8      15/15
+L/R Leg:  12      23/23
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 LB 10-X AC     RA      2   40     10     15.00
+(Ammo Locations: 2 LT, 2 RT)
+1 LB 10-X AC     LA      2   6     11.00
+1 C³ Slave Unit  HD      0   1      1.00
+CASE Equipment:  LT     RT   2      1.00
+--------------------------------------------------------
+TOTALS:  4  72     50.00
+Crits & Tons Left:   6       .00
+Calculated Factors:
+Total Cost:        7,799,500 C-Bills
+Battle Value:      839  (+104 for C³)
+Cost per BV:       9,296.19
+Weapon Value:      919 / 919 (Ratio = 1.10 / 1.10)
+Damage Factors:    SRDmg = 18;  MRDmg = 13;  LRDmg = 5
+BattleForce2:      MP: 4,  Armor/Structure: 4/2
+Damage PB/M/L: 3/2/2,  Overheat: 0
+Class: MM;  Point Value: 8
+Specials: c3s
+BattleMech Technical Readout
+Type/Model:    Cataclyst CLT-3A
+Tech:  Inner Sphere / 3060
+Config:        Biped BattleMech
+Rules: Level 2, Standard design
+Mass:  50 tons
+Chassis:       Endo Steel
+Power Plant:   200 Nissan XL Fusion
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+1 PPC
+1 ER Medium Laser
+2 Large Pulse Lasers
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+--------------------------------------------------------
+Type/Model:    Cataclyst CLT-3A
+Mass:  50 tons
+Equipment: Crits    Mass
+Int. Struct.:  83 pts Endo Steel    14      2.50
+(Endo Steel Loc: 2 LA, 3 RA, 3 LT, 2 CT, 2 LL, 2 RL)
+Engine:        200 XL Fusion        12      4.50
+Walking MP:   4
+Running MP:   6
+Jumping MP:   0
+Heat Sinks:     15 Double [30]      21      5.00
+(Heat Sink Loc: 1 LA, 1 RA, 2 LT, 3 RT)
+Gyro:        4      2.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA    R: Sh+UA     12       .00
+Armor Factor:  160 pts Standard      0     10.00
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     16 22
+Center Torso (Rear):  7
+L/R Side Torso:   12      17/17
+L/R Side Torso (Rear):      6/6
+L/R Arm:   8      15/15
+L/R Leg:  12      23/23
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 PPC    RA     10   3      7.00
+1 ER Medium Laser        RA      5   1      1.00
+2 Large Pulse Lasers     LA     20   4     14.00
+1 C³ Slave Unit  HD      0   1      1.00
+--------------------------------------------------------
+TOTALS: 35  77     50.00
+Crits & Tons Left:   1       .00
+Calculated Factors:
+Total Cost:        7,367,500 C-Bills
+Battle Value:      959  (+167 for C³)
+Cost per BV:       7,682.48
+Weapon Value:      1,409 / 1,409 (Ratio = 1.47 / 1.47)
+Damage Factors:    SRDmg = 24;  MRDmg = 12;  LRDmg = 2
+BattleForce2:      MP: 4,  Armor/Structure: 4/2
+Damage PB/M/L: 4/3/1,  Overheat: 0
+Class: MM;  Point Value: 10
+Specials: c3s
+BattleMech Technical Readout
+Type/Model:    Cataclyst CLT-4A
+Tech:  Inner Sphere / 3060
+Config:        Biped BattleMech
+Rules: Level 2, Standard design
+Mass:  50 tons
+Chassis:       Endo Steel
+Power Plant:   200 Nissan XL Fusion
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+2 MRM 40 (OS)s
+1 Medium Laser
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+--------------------------------------------------------
+Type/Model:    Cataclyst CLT-4A
+Mass:  50 tons
+Equipment: Crits    Mass
+Int. Struct.:  83 pts Endo Steel    14      2.50
+(Endo Steel Loc: 3 LA, 3 RA, 3 LT, 1 CT, 2 LL, 2 RL)
+Engine:        200 XL Fusion        12      4.50
+Walking MP:   4
+Running MP:   6
+Jumping MP:   0
+Heat Sinks:     11 Double [22]       9      1.00
+(Heat Sink Loc: 1 LT, 2 RT)
+Gyro:        4      2.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA    R: Sh+UA     12       .00
+Armor Factor:  160 pts Standard      0     10.00
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     16 22
+Center Torso (Rear):  7
+L/R Side Torso:   12      17/17
+L/R Side Torso (Rear):      6/6
+L/R Arm:   8      15/15
+L/R Leg:  12      23/23
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 MRM 40 (OS)    RA     12   7     12.50
+1 MRM 40 (OS)    LA     12   7     12.50
+1 Medium Laser   CT      3   1      1.00
+1 C³ Slave Unit  HD      0   1      1.00
+--------------------------------------------------------
+TOTALS:  3  72     50.00
+Crits & Tons Left:   6       .00
+Calculated Factors:
+Total Cost:        6,971,500 C-Bills
+Battle Value:      671  (+48 for C³)
+Cost per BV:       10,389.72
+Weapon Value:      560 / 560 (Ratio = .83 / .83)
+Damage Factors:    SRDmg = 50;  MRDmg = 23;  LRDmg = 3
+BattleForce2:      MP: 4,  Armor/Structure: 4/2
+Damage PB/M/L: 2/1/-,  Overheat: 0
+Class: MM;  Point Value: 7
+Specials: c3s
+BattleMech Technical Readout
+Type/Model:    Cataclyst CLT-4A
+Tech:  Inner Sphere / 3060
+Config:        Biped BattleMech
+Rules: Level 2, Standard design
+Mass:  50 tons
+Chassis:       Endo Steel
+Power Plant:   200 Nissan XL Fusion
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+3 PPCs
+1 Medium Pulse Laser
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+--------------------------------------------------------
+Type/Model:    Cataclyst CLT-4A
+Mass:  50 tons
+Equipment: Crits    Mass
+Int. Struct.:  83 pts Endo Steel    14      2.50
+(Endo Steel Loc: 3 LA, 3 RA, 3 LT, 1 CT, 2 LL, 2 RL)
+Engine:        200 XL Fusion        12      4.50
+Walking MP:   4
+Running MP:   6
+Jumping MP:   0
+Heat Sinks:     14 Double [28]      18      4.00
+(Heat Sink Loc: 1 LA, 2 LT, 3 RT)
+Gyro:        4      2.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA    R: Sh+UA     12       .00
+Armor Factor:  160 pts Standard      0     10.00
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     16 22
+Center Torso (Rear):  7
+L/R Side Torso:   12      17/17
+L/R Side Torso (Rear):      6/6
+L/R Arm:   8      15/15
+L/R Leg:  12      23/23
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+2 PPCs   RA     20   6     14.00
+1 PPC    LA     10   3      7.00
+1 Medium Pulse Laser     LA      4   1      2.00
+1 C³ Slave Unit  HD      0   1      1.00
+--------------------------------------------------------
+TOTALS: 34  76     50.00
+Crits & Tons Left:   2       .00
+Calculated Factors:
+Total Cost:        7,403,500 C-Bills
+Battle Value:      1,044  (+202 for C³)
+Cost per BV:       7,091.48
+Weapon Value:      1,517 / 1,517 (Ratio = 1.45 / 1.45)
+Damage Factors:    SRDmg = 18;  MRDmg = 18;  LRDmg = 7
+BattleForce2:      MP: 4,  Armor/Structure: 4/2
+Damage PB/M/L: 3/3/3,  Overheat: 1
+Class: MM;  Point Value: 10
+Specials: c3s |
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+5/26/2007 |
+|
+You might have heat issues with some variants but only if you try to alphastrike all the time. A disciplined 'Mechwarrior would not have any troubles.
+I have troubles with the MRM-40 variant. You give it an one shot weapon (well two of therm) but what can it do after that?
+Maybe you should downgrade them to MRM-20 with some ammo. |
+Toodles |
+0 |
+5/21/2007 |
+|
+ehh got late. |
+Prince of Darkness |
+0 |
+5/21/2007 |
+|
+The standard is fine- the others are a little too heaty. The Std., with C3 and LBX's, can easily find a niche opening holes in enemies your friends have carved up allready. The others are either too heat intensive or have no real purpose (like the CLT-4A, with OS MRM 40's- with the half-ton you gain from OS, you could get at least one to of ammo in.)
+And why do you have copies of some? |
+|

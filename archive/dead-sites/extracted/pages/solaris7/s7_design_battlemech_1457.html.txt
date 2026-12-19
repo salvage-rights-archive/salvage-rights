@@ -1,0 +1,219 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1457
+WAYBACK CAPTURE: 20050909055736
+FILE: pages/solaris7/s7_design_battlemech_1457.html
+TITLE: Mortequis MTQ-1A
+
+Mortequis - MTQ-1A : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1457
+THURSDAY, SEPTEMBER 30, 2004
+UPDATE: 12/11/2004
+66 DOWNLOADS
+Mortequis MTQ-1A |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+65 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+Star League |
+Star League |
+|
+BATTLEROM IMAGE JULY 15, 2748 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 325 |
+12T |
+Gyro: |
+Standard |
+4T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+15 [30] |
+5T |
+|
+13 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+3.5 |
+12.5 |
+Head |
+3 |
+9 |
+Center Torso |
+21 |
+31/10 |
+L/R Torso |
+15 |
+24/6 |
+L/R Arm |
+10 |
+20 |
+L/R Leg |
+15 |
+25 |
+|
+Standard |
+Battle Value: |
+1435 |
+|
+C-Bill Cost: |
+14,021,259 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+PPC |
+RA |
+3 |
+7 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+PPC |
+RT |
+3 |
+7 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+1 |
+PPC |
+LT |
+3 |
+7 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+|
+Totals |
+|
+19 |
+25 |
+|
+Overview: |
+Deservedly feared for bringing heavy firepower to the battlefield, the Awesome did lack mobility allowing it
+to redeploy its trio of PPCs to best effect once the battle had been joined. While extremely effective at
+being a battering ram, there were times when the heavy PPC barrage was needed more elsewhere.
+Wishing to remedy this, the legendary Star League engineering team Sigma tasked themselves to combine the
+Awesome's firepower with the mobility of a fast heavy-class 'Mech. As it turned out, the "Mortequis" was one
+of team Sigma's very last undertakings before the members were killed or imprisoned during Amaris' coup.
+Working on the base chassis on an Ostsol, Sigma made a slightly heavier 'Mech - 65 tons, as an even
+heavier design would severely stress the project's budget - reaching the same speeds by being propelled by a
+325-rated engine. Using an XL-engine was necessary for the specified firepower, but at the same time limited
+the Mortequis' deployment to few, select units.
+This also had the unfortunate side effect of increasing the vulnerability of the 'Mech. Over twelve tons
+of armour and the absence of ammunition somewhat alleviates this, but it is still not very well suited for
+all-out slug fights.
+After the three PPCs were added along with fifteen double heatsinks needed for sufficient heat
+dissipation, the chassis allowed for a small amount of backup equipment. Due to the PPC's minimum effective
+range, small missile-launchers and special electronics were discarded for a quartet of tried and true
+Medium-class Lasers.
+Very effective weapons when in range, but one or two of the PPCs will have to remain
+silent lest the Mortequis severely overheat during close-range combat.
+Created for the heavy cavalry role, the Mortequis can bring heavy, concentrated firepower to the
+battlefield relatively swiftly. Though well-armoured for its weight, it cannot take the punishment of an
+assault-class BattleMech and is best held in reserve at first, used to reinforce weak spots or exploit the
+enemy's such. |
+Configuration / Variants: |
+Note: The MTQ-1E is overweight because it has 1 less DHS.
+Two official variants wwere created during the Mortequis' design phase, the first using four jumpjets to greatly increase its mobility in rugged terrain. Forsaking some range, the original weaponry was replaced with a quartet of Large Lasers and an additional heatsink, giving this variant good medium-range capabilities
+Popular for its terrain negotiation while retaining good firepower, the MTQ-1C became the choice 'Mech of a small number of SLDF Gunslingers.
+A sub variant of this removed the jumpjets and one of the Large Lasers in favour of an LRM-15 tied to
+Artemis IV FCS and feeding on two tons of ammo encased in cellular storage. Still keeping a good damage
+profile, it also offers a better damage spread ability than the previous variants. |
+Battle History: |
+Kimberly Leroux was one of the first Mechwarriors to receive the MTQ-1C and quickly became attached to her
+new 'Mech. As the young warrior became a part of the Gunslinger program, she replaced one of the lasers and a
+heatsink with an SRM-6, Artemis FCS and an additional jumpjet. The removal of yet another heatsink allowed
+CASE and a halfton of armour to be mounted.
+She soon became renowned for dancing around heavier, slower opponents while wearing their armour away with
+her lasers before sweeping in for the kill with the missiles.
+Unfortunately she was also one of the first to become involved in the heavy fighting during the Usurper's
+coup, she found herself in a dirty urban fight in a metropolis on New Earth.
+After a handful of short but intense fights, her damaged Mortequis faced off against a Marauder down a
+long allé. Dodging several of PPC blasts with her jumpjets, she managed to get to close range of the larger
+'Mech, but without her arms. As its trio of lasers lashed out at her, she fired her remaining laser and her
+missiles at the Marauder, damaging the cockpit with her laser before destroying it as a missile streaked
+towards the doomed pilot.
+Leroux' 'Mech was severely crippled though, and she limped back towards the nearby Castle Brian only to
+find it being razed by Amaris' troops. Auto-ejecting from her 'Mech as an Archer found the Mortequis' innards
+with its missiles, she lived in madness among the ruins for years before succumbing to the New Earth pox. |
+Deployment: |
+As it was a late entry in the SLDF, the Mortequis was not produced in large numbers before the coup. Deployed
+in pure stars mostly with units remaining in the Terran Hegemony, every single one was destroyed during
+Amaris' take over. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Cypher Himura |
+0 |
+10/1/2004 |
+|
+Quick and dangerous...nicely done... |
+OdMagnus |
+0 |
+9/30/2004 |
+9/30/2004 |
+Cheers Warhawk... inspired by KM's SLDF 'Mechs, finally got around to fluff it.
+Thanks to Andrew_Red for the name. (Death Knight.)
+Didn't mean this to sound like an award speech or something. :) |
+Warhawk |
+0 |
+9/30/2004 |
+|
+Excellent firepower for its size. The mobility is a plus as is the concentrated firepower. Excellent fluff as well. |
+|

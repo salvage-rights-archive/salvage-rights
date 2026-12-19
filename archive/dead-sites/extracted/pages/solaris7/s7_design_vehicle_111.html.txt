@@ -1,0 +1,102 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=111
+WAYBACK CAPTURE: 20050911060051
+FILE: pages/solaris7/s7_design_vehicle_111.html
+TITLE: Patton II M488 1
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #111
+TUESDAY, APRIL 20, 2004
+104 DOWNLOADS
+Patton II M488 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Tracked |
+Tonnage: |
+60 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Patton II M488 HMV (Heavy Metal Vee) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JULY 15, 3067 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+BattleTech Vehicle Technical Readout
+VALIDATED
+Type/Model: Patton II M488
+Tech: Inner Sphere / 3060
+Config: Tracked Vehicle
+Rules: Level 2, Standard design
+Mass: 60 tons
+Power Plant: 180 GM Fusion
+Cruise Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Armor Type: Standard
+Armament:
+1 Ultra AC/10
+2 Rocket Launcher 20s
+2 ER Medium Lasers
+1 Machine Gun
+Manufacturer: (Unknown)
+Location: (Unknown)
+Communications System: (Unknown)
+Targeting & Tracking System: (Unknown)
+==Overview:==
+The patton II is an older tank still in use and recently upgraded by the Terran alliance military. She is slow but has impressive firepower
+==Capabilities:==
+The patton II slower and not as advanced as the abrams neverless is still in heavy use as thier are over 20,000 in use by the main military and militia forces. As well as sales to other governments and mercenaries. Her Ultra-ac10 is her main weapon and designed to give her heavy hitting firepower. Her RL-20s are usually used to finish off her target . The er medium lasers are an unsual design to be on a tank but were added as the designers thought the need for a weapon that didnt worry about ammo was needed. A rear mounted machine gun rounds out her weaponry.
+==Battle History:==
+the 92nd tank battalion has 40 of these tanks in this version and used them during actions against one of the Terran alliance neighbors. Though successful at first the enemy use of hover craft and other fast vehicles casued the destruction of 10 tanks but the battatlion still won the battle with thier superiour firepower.
+==Deployment==
+Over 20,000 have been built over the last 100 years or so. Of those only 1000 or so are of this version most are still the older version using the older Ac-10 and no lasers but plenty of ammo for the ac-10.
+--------------------------------------------------------
+Type/Model: Patton II M488
+Mass: 60 tons
+Equipment: Items Mass
+Int. Struct.: 30 pts Standard 0 6.00
+Engine: 180 Fusion 0 7.00
+Shielding & Transmission Equipment: 0 3.50
+Cruise MP: 3
+Flank MP: 5
+Heat Sinks: 10 Single 0 .00
+Cockpit & Controls: 0 3.00
+Crew: 4 Members 0 .00
+Turret Equipment: 0 2.00
+Armor Factor: 248 pts Standard 0 15.50
+Internal Armor
+Structure Value
+Front: 6 74
+Left / Right Sides: 6 50/50
+Rear: 6 33
+Turret: 6 41
+Weapons and Equipment Loc Heat Ammo Items Mass
+--------------------------------------------------------
+1 Ultra AC/10 Turret 0 40 2 17.00
+1 Rocket Launcher 20 Turret 0 1 1.50
+1 Rocket Launcher 20 Turret 0 1 1.50
+1 ER Medium Laser Front 5 1 1.00
+1 ER Medium Laser Front 5 1 1.00
+1 Machine Gun Rear 0 100 2 1.00
+--------------------------------------------------------
+TOTALS: 10 8 60.00
+Items & Tons Left: 9 .00
+Calculated Factors:
+Total Cost: 2,557,600 C-Bills
+Battle Value: 799
+Cost per BV: 3,201.0
+Weapon Value: 848 / 848 (Ratio = 1.06 / 1.06)
+Damage Factors: SRDmg = 49; MRDmg = 20; LRDmg = 3
+BattleForce2: MP: 3T, Armor/Structure: 0 / 9
+Damage PB/M/L: 3/3/2, Overheat: 0
+Class: GH; Point Value: 8
+|
+|
+|
+|
+|

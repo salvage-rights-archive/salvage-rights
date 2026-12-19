@@ -1,0 +1,187 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=411
+WAYBACK CAPTURE: 20050922160917
+FILE: pages/solaris7/s7_design_vehicle_411.html
+TITLE: Hotaru HTU-M1
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #411
+FRIDAY, NOVEMBER 05, 2004
+73 DOWNLOADS
+Hotaru HTU-M1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere VTOL |
+Tonnage: |
+15 Tons |
+Designer: |
+Orochi Cavalcanti |
+Armory: |
+Orochi Teppo - Marshdale |
+Hotaru HMV (Heavy Metal Vee) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE AUGUST 17, 3064 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+Type/Model: |
+Hotaru HTU-M1 |
+Tech: |
+Inner Sphere / 3067 |
+Config: |
+V.T.O.L. |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+15 tons |
+Power Plant: |
+115 Magna I.C.E. |
+Cruise Speed: |
+151,2 km/h |
+Maximum Speed: |
+226,8 km/h |
+Armor Type: |
+Durallex Standard |
+Armament:
+None
+Manufacturer:    Orochi Teppo
+Location:    Marshdale
+Communications System:    Sipher CommSys 1
+Targeting & Tracking System: Matabushi Citizen
+Overview:
+Although the proved efficiency of the Hotaru HTU-1A, Orochi Cavalcanti failed when he tried to convince the his Nova Cat liaison to move it to the regular production line in Orochi Teppo Juazeiro plant.
+The lack of recourses, mainly the XL engine used in the HTU-1A, in its IS realms and some stubborn in their strictly definition of "waste of resources" were sufficient to overrode Orochi´s market projections to the design in other IS worlds.
+Although that, satisfied with the projections, mainly in the medium size companies market where the HTU-1A were too costly to be sold, and without Nova Cat support in Juazeiro, Orochi adapted the Hotaru project to be produced in Orochi Teppo Marshdale plant using only IS technology. This new VTOL was coded HTU-M1 to differ from its older brother.
+Using a cheaper I.C.E. to be more accessible and with a nominal capacity of four passengers and 1 Ton of cargo, this tiny VTOL is a personal VIP transport that could be used inside great cities. Its overall performance and low cost (less than 200.000,00 CBills and only 13% of the original HTU-1A cost) made the Hotaru HTU-M1 another Orochi Teppo market winner through the Inner Sphere.
+Capabilities:
+The Hotaru HTU-M1 is an economically viable VIP fast transport for medium enterprises. Its cheaper and reliable 115 Magna I.C.E. pushes it to almost 230 Km/h over the city traffic or rough terrains.
+Weighting only 15 Ton and with a semi-automatic folding mechanism in its main rotor, the Hotaru HTU-M1 could be easily packed and transported in standard dropship containers. Although used for only a few buyers, this characteristic has a great acceptance amongst them, and is one of the most important features of the HTU-M1 when compared with its main competitors.
+Although its standard four-passenger bay is luxuriously made from factory, one important market feature of the HTU-M1 is that this bay was projected to allow each seller to redesign its interior at the buyer taste, making the HTU-M1 a little different from the others.
+One Ton of Standard Durallex Armor gives some protection to the passengers and to the pilot. Another important characteristic to the VIP market, normally concerned with terrorism, robbery and kidnaps.
+Type/Model: |
+Hotaru HTU-M1 |
+Mass: |
+15 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+10 pts Standard |
+0 |
+1,50 |
+Engine: |
+115 I.C.E. |
+0 |
+8,00 |
+Cruise MP: |
+14 |
+|
+|
+Flank MP: |
+21 |
+|
+|
+Heat Sinks: |
+0 Single |
+0 |
+,00 |
+Cockpit & Controls:
+0 |
+1,00 |
+Crew: |
+1 Members |
+0 |
+,00 |
+Rotor Equipment: |
+Main/Tail Rotors |
+0 |
+1,50 |
+Armor Factor: |
+16 pts Standard |
+0 |
+1,00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+2 |
+5 |
+|
+Left / Right Sides: |
+2 |
+3/3 |
+|
+Rear: |
+2 |
+3 |
+|
+Rotor: |
+2 |
+2 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+Luxury Bay (4 Passengers) |
+Body |
+0 |
+|
+1 |
+1,00 |
+Cargo Bay Capacity |
+Body |
+0 |
+|
+1 |
+1,00 |
+TOTALS: |
+|
+0 |
+|
+2 |
+15,00 |
+Items & Tons Left: |
+|
+|
+|
+6 |
+,00 |
+Calculated Factors: |
+Total Cost: |
+185.625 C-Bills |
+Battle Value: |
+13 |
+Cost per BV: |
+14.278,85 |
+Weapon Value: |
+0 / 0 (Ratio = ,00 / ,00) |
+Damage Factors:     |
+SRDmg = 0; MRDmg = 0; LRDmg = 0 |
+BattleForce2: |
+MP: 14V,    Armor/Structure: 0 / 1 |
+|
+Damage PB/M/L: -/-/-,    Overheat: 0 |
+|
+Class: VA,    Point Value: 0 |
+|
+Specials: tran1 |
+Created with HeavyMetal Vee
+|
+|
+|
+|
+|

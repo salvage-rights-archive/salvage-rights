@@ -1,0 +1,118 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=20
+WAYBACK CAPTURE: 20050909042740
+FILE: pages/solaris7/s7_design_ship_20.html
+TITLE: Panther CV Carrier 1
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #20
+SATURDAY, APRIL 24, 2004
+202 DOWNLOADS
+Panther CV Carrier 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Aerodyne Dropship |
+Tonnage: |
+5,000 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Panther CV Carrier HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE AUGUST 18, 3067 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Panther CV Carrier
+Tech: Inner Sphere / 3067
+Vessel Type: Aerodyne DropShip
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 5,000 tons
+Power Plant: Standard
+Safe Thrust: 4
+Maximum Thrust: 6
+Armor Type: Standard
+Armament:
+4 ER Large Laser
+2 LRM 20+ArtIV
+4 Medium Pulse Laser
+1 ER PPC
+------------------------------------------------------------------------------
+==Overview:==
+The Panther CV is a dropship designed to bring The larger bombers into battle.
+==Capabilities:==
+When design on the B series of bombers started the need for a craft to bring
+then into combat was imediatly seen. She can carry 12 small craft into battle
+making her capable of also carrying a good size marine force as well. Her
+armament is lacking but she is hoped to be paired with escorts.
+==Battle History:==
+During operations against the rebels 2 panthers carried the 19th and 20th
+bomber squadrons into battles. They were able to decimate enemy defenses for
+the ground forces to move in quietly.
+==Deployment==
+5 are in use as production has only recently started
+------------------------------------------------------------------------------
+Class/Model/Name: Panther CV Carrier
+Mass: 5,000 tons
+Equipment: Mass
+Power Plant, Drive & Control: 1,300.00
+Thrust: Safe Thrust: 4
+Maximum Thrust: 6
+Structural Integrity: 10 250.00
+Total Heat Sinks: 214 Double 149.00
+Fuel & Fuel Pumps: 408.00
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 38.00
+Fire Control Computers: .00
+Food & Water: (29 days supply) 10.00
+Armor Type: Standard (760 total armor pts) 45.00
+Standard Scale Armor Pts
+Location: L / R
+Fore: 253
+Left/Right Wings: 190/190
+Aft: 127
+Cargo:
+Bay 1: Small Craft (12) with 6 doors 2,400.00
+Cargo (1) with 4 doors 166.00
+Life Boats: 6 (7 tons each) 42.00
+Escape Pods: 6 (7 tons each) 42.00
+Crew and Passengers:
+1 Officers (1 minimum) 10.00
+5 Crew (4 minimum) 35.00
+2 Gunners (2 minimum) 14.00
+60 Bay Personnel .00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+2 ER Large Laser Nose 2(16) 2(16) 2(16) -- 24 10.00
+1 LRM 20+ArtIV(12 rounds) L/RW 2(16) 2(16) 2(16) -- 12 26.00
+2 Medium Pulse Laser L/RW 1(12) -- -- -- 16 8.00
+1 ER Large Laser L/RW(A) 1(8) 1(8) 1(8) -- 24 10.00
+1 ER PPC Aft 1(10) 1(10) 1(10) -- 15 7.00
+1 Lot Spare Parts (0.60%) 30.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 91 5,000.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 285,177,600 C-Bills
+Battle Value: 3,331
+Cost per BV: 85,613.21
+Weapon Value: 4,774 (Ratio = 1.43)
+Damage Factors: SRV = 92; MRV = 53; LRV = 21; ERV = 0
+Maintenance: Maintenance Point Value (MPV) = 47,297
+(27,827 Structure, 16,400 Life Support, 3,070 Weapons)
+Support Points (SP) = 17,325 (37% of MPV)
+BattleForce2: MP: 4, Armor/Structure: 13 / 12
+Damage PB/M/L: 7/5/5, Overheat: 0
+Class: DM; Point Value: 33
+Specials: if
+|
+|
+|
+|
+|

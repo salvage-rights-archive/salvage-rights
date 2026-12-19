@@ -1,0 +1,221 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9104
+WAYBACK CAPTURE: 20071011033733
+FILE: pages/solaris7/s7_design_battlemech_9104.html
+TITLE: Shadow SDW-1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9104
+FRIDAY, OCTOBER 05, 2007
+UPDATE: 10/5/2007
+39 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9104]
+|
+Shadow SDW-1 |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE SEPTEMBER 19, 3060 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+SDW-1 Shadow
+Chassis: Crucis-II Delux Endo Steel
+Power Plant: VOX 280 XL
+Cruising Speed: 86
+Maximum Speed: 129
+Jump Jets: Rawlings 75
+Jump Capacity: 240 meters
+Armor: Kallon Light Shield A
+Armament:
+2 Tronel XII Medium Pulse Lasers
+2 Diverse Optics ER Medium Lasers
+Manufacturer: Nimakachi Fusion Products Limited
+Primary Factory: Tematagi
+Communications System: Omicron 4002 Networking Channel with Guardian ECM
+Suite
+Targeting and Tracking System: TRSS Eagle Eye with TAG
+Overview:
+The SDW-1 Shadow project is one that is odd even for the TRD
+division at the TEAM armory. Most of the upgrades or "hot rods" they
+have refitted have been old Succession Wars versions with only a
+couple of Star League designs tossed in for good measure. This is the
+first Clan era BattleMech they have refitted and at the request of a
+then unknown Capellan agent working for a false front organization.
+Originally brought forward as a captured Marik Venom, which is most
+likely the only truth about the story, they were asked to create an
+ultimate scout and forward observer.
+The TRD team set forth to do just that and made some interesting
+choices. Through some outside help, it was discovered that the whole
+thing was a ruse to discover if the rumors were true that the TEAM
+R&D department had successfully reverse engineered their own new
+stealth armor. The biggest consolations that Tactical Equipment And
+Munitions have are they kept a copy of the blueprints and found out
+their version of the stealth armor was commented upon its return to
+Capellan space as superior.
+Capabilities:
+The Shadow began as a SDR-9K Venom built at the Nimakachi Plant
+on Tematagi. It apparently served in a Marik unit bordering Liao
+space and was captured by Capellan forces in a raid. TRD normally
+uses a Light engine for its refit projects but the use of such was
+forestalled due to the speed requirements and limited tonnage
+available in such a light Mech. They chose to keep the vulnerable yet
+powerful 280 VOX as the power plant. One advantage is spare parts for
+the 280 VOX are available throughout the Inner Sphere.
+The Kallon FWL ferrofibrous was removed to make room for the
+rebuilding of the entire chassis. Engineers at TRD chose the
+excellent Crucis-II Delux Endo Steel chassis as the base for the new
+Shadow skeleton. Weight savings were not significant but every little
+bit helps on a light class design. Kallon Light Shield A was used to
+shield the entire mech in much heavier protection than the model on
+which it was based. In addition, the armor was modified to use
+stealth technology.
+The stealth technology was just recently acquired by TEAM through
+the remarkable feat of reverse engineering from two battlemechs the
+company had managed to get through unknown means. Dr. Wallace-Stone
+had already been doing research on similar methods inspired by his
+interest in late 20th and early 21st century science fiction. Stealth
+armor is as close to "cloaking" as you can get with current
+technology.
+On the SDW-1, stealth technology is used to pursue, follow or
+even ambush enemy forces. TEAM's own Spectral Guardian ECM, linked
+with the heat baffling, signature damping stealth armor, makes the
+Shadow near impossible to hit at long distances especially when its
+moving swiftly or leaping great distances. Enemy commanders are
+forced to close range on the Shadow to have reasonable chances of
+chasing it off or destroying it. A longer ranged weapon would be nice
+to have on the Shadow to maximize the advantages of the stealth
+technology but designers chose other avenues instead. They did
+provide the SDW-1 with Targeting Acquisition Gear, with a range of
+450 meters, in the cockpit. Building no heat upon use, the SDW-1 can
+use this equipment to accurately call upon far off artillery support
+even while leaping 240 meters with its stealth armor activated.
+Weaponry was also modified to both gain tonnage for other
+equipment and to provide the Shadow with some longer ranged attacks.
+The lower two medium pulse lasers were left alone. The high damage
+profile made them valuable weapons for a unit most likely to face
+other light forces in battle. As the Shadow needs to rely on its own
+mobility and speed for protection, the increased accuracy is
+recognized as more important then the shorter range. The upper two
+weapon ports hold extended range medium class lasers instead of pulse
+versions. A range of 360 meters means the Shadow does not have to get
+too close in order to damage its foes. The large engine allowed the
+switch to double heat sinks, and even with only the standard ten
+sinks, the Shadow can fire all four weapons and travel at maximum
+speed with no heat buildup provided the stealth system is
+deactivated.
+The Shadow is not a powerful force on the battlefield but is
+invaluable as a spotter, scout and reconnaissance unit. Its high
+manueverability, great mobility, good protection and decent firepower
+make it useful and likely to survive. The addition of the stealth
+technology make it even more valuable to wise commanders and even
+wiser pilots. The Shadow is the epitomy of efficiency in a refit
+project as you could not squeeze a small laser on it even if it could
+handle the extra tonnage.
+Deployment:
+There was only one built and it was taken back to Capellan space.
+According to reports, it has been assigned to a unit of Arrow IV
+equipped Catapults as their forward observer. It is expected that it
+will serve admirably.
+Battle History:
+Details are a little sketchy but action in the Chaos March area
+and reports of a "ghost" mech harrassing forces leads us to assume the
+Shadow has seen action. Reports indicate a swift moving foe shadowing
+a reduced company sized unit, followed by Arrow IV artillery strikes.
+Sniping fire from the long range equipped mechs as they were
+retreating fell short or went wide. Eye witness accounts speak of
+them not getting a clean lock and even then the lock was "ghostly"
+with the lock tone warbling on and off.
+The commander eventually was forced to order his recon lance to
+attempt to pin the foe down or chase it off. The faster units were
+able to close the distance as the leaders Griffin fell behind near
+some wooded terrain. They then lost sight of their quarry. Then the
+sensor jamming started. Cautiously approaching the woods, the lead
+Javelin was ambushed himself and took a withering blast of laser fire
+to its rear along with a kick crippling its already damaged leg.
+The "ghost" raced away at reduced, but still swift, speed from
+the heat buildup. Thanks to its stealth armor and quick manuevering
+nearly all return shots missed. Even a lucky shot from the
+approaching Griffins' PPC did not cripple the light mech. Eventually
+the Cicada was the only one able to keep the enemy in sight. That was
+until they reached the base of the nearby mountain range and the unit
+leapt up onto the cliffs and was never seen again.
+Known Variants:
+TRD is attempting to acquire another model to do another refit
+project. It is possible they will replace the TAG with a C3 unit to
+test its abilities in their C3 testbed company. Negotiations with the
+Kuritans has stalled but their working relationship with several
+Marik companies is helping but still slow but may yet bear some fruit.
+SDW-1 Shadow
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: - EndoSteel 2
+Engine: 280 XL 8
+Walking MP: 8
+Running MP: 12
+Jumping MP: 8
+Heat Sinks: 10(20) - Double 0
+Gyro: 3
+Cockpit: 3
+Armor Factor: 104 - Stealth 6.5
+Internal Armor
+Structure Value
+Head 3 8
+Center Torso 11 16
+Center Torso(rear) 4
+R/L Torso 8 12
+R/L Torso(rear) 4
+R/L Arm 6 10
+R/L Leg 8 12
+Weapons and Ammo Location Critical Tonnage
+ER Medium Laser LT 1 1
+Medium Pulse Laser LT 1 2
+Jump Jet LT 4 0.5
+ER Medium Laser RT 1 1
+Medium Pulse Laser RT 1 2
+Jump Jet RT 4 0.5
+Guardian ECM Suite CT 2 1.5
+TAG H 1 1
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Doc |
+0 |
+10/7/2007 |
+|
+I really don't like the CapCon/Venom angle, nor the whole able to reverse engineer stealth armor bit. Even the Lyrans had trouble with it, and that was through legitimate trading. I also don't quite see how this fits in with the location of your armory. With that being said, as a straight up new Capellan design, for say the Death Commandos or something its a pretty nifty 'Mech. I like the TAG, and armament. |
+Ice Hellion |
+0 |
+10/6/2007 |
+|
+Not a 'Mech for the usual 'Mechwarrior: this one takes skills and understanding of its missions to be efficiently piloted.
+A nice commando trooper (although 3060 is a bit too early for the Stealth Armor) that fits with the mentality of the Capellan.
+Nice job.
+Nice job |
+Ironraven |
+0 |
+10/5/2007 |
+|
+I like it- you've got decent defense for a scout, and you can manage the heat well. I like the ECM on an FO mech, even if I'm not often a fan of Stealth armour- you can't do your job as well if they find you and stomp on you. Great mobility, and the armour is decent, particularly if you take your time and use your mobility and stealth to your advantage. Screw scouting and observing- this thing will fill the role originally intended for the Spider better than it or the standard Venom- fast, surgical strikes. This is commando mech. |
+Prince of Darkness |
+0 |
+10/5/2007 |
+|
+Damn shifty Cappies...and the Venom is DC property. And, if you wanted it as a forward-observer role, I would have gone with BAP.
+Otherwise, it seems to me to be an effective hot-running, quick-strike design. |
+|

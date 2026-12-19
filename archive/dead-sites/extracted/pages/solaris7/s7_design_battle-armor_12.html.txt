@@ -1,0 +1,159 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=12
+WAYBACK CAPTURE: 20071012184650
+FILE: pages/solaris7/s7_design_battle-armor_12.html
+TITLE: Gunslinger Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #12
+TUESDAY, MAY 04, 2004
+UPDATE: 5/4/2004
+780 DOWNLOADS
+Gunslinger Battle Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JULY 14, 3067 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+Type/Model: |
+Gunslinger Battle Armor |
+Tech: |
+Inner Sphere / 3120 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+21.6 km/h |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Standard |
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+With the formation of the Republic of the Sphere, many changes came about.   One of the most profound was the reduction in privatedly owned BattleMechs.   Militias and security forces soon found themselves equipped with conventional armored vehicles and battle armor.     The market was ripe for new entries, and several companies began manufacturing their own suits with the hopes of reaping some of the profit.   Though the manufacturer has seen be lost to the passage of time, one of the more successful suits to emerge was the Gunslinger.
+Capabilities:
+Classified as a Medium suit, the Gunslinger is a full ton of man, armor, and weapons.   The titanium alloy chassis is wrapped in myomer musculature, and can acheive a maximum running speed of nearly 22 kph, twice that of conventional suits.   The jump pack allows for 90 meter jumps in any direction, further improving the mobility.   Each arm ends in a fully function manipulator, which has been fine tunned to allow the operator to use many standard pieces of equipment, though conventional infantry weapons such as rifles and pistols can still not be used.   Though slightly less then comparable designs, the Gunslinger still uses 400 kg of armor composite allowing it to stand up to medium caliber mech-grade weaponry.   Attached under each arm is a 12.7mm 6-barrel minigun, from which the Gunslinger derives its name.   The miniguns are capable of destroying light vehicles and are murder to conventional infantry.   The Gunslinger is equipped with advanced Thermal and IR imaging systems, allowing the suit to fight in smoke and low-light situations.   A helmet-mounted multi-spectrum searchlight further enhances the suits capabilities.
+Variants:
+Though there are several varriants of the Gunslinger, the most notable is the Gunslinger-5. Lacking the ability to jump, the Gunslinger-5 is a brawler with a half-ton of armor plating and razor sharp claws for crushing and tearing.   The Gunslinger-5 lacks the heat sensors, relying on the basic targeting and tracking system.
+Type/Model: |
+Gunslinger Battle Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid |
+0 |
+175 |
+Motive System: |
+Ground Movement (2 MP) |
+0 |
+40 |
+|
+Jump Jets (3 MP) |
+0 |
+150 |
+Armor Type: |
+8 Points Standard |
+0 |
+400 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Basic Manipulator |
+0 |
+0 |
+Right Arm: |
+Basic Manipulator |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Support Machine Gun |
+RA |
+100 |
+2 |
+105 |
+|
+Support Machine Gun |
+LA |
+100 |
+2 |
+105 |
+|
+Searchlight |
+Body |
+|
+1 |
+5 |
+|
+Heat Sensor |
+Body |
+|
+1 |
+20 |
+|
+TOTALS: |
+|
+|
+6 |
+1,000 |
+|
+Slots & Mass Left: |
+|
+|
+4 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+469,500 C-Bills |
+Battle Value: |
+36 (144 for 4) |
+Cost per BV: |
+13,042 |
+Weapon Value: |
+17 (Ratio=.47) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 9/7/7/7,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: +1, Running: +2, Sprinting: +3 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +2,   DEX: 0,   RFL: -1 |
+|
+Equipment Rating: E/D/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+|

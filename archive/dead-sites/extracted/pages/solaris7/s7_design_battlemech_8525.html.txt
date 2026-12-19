@@ -1,0 +1,148 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8525
+WAYBACK CAPTURE: 20071014041756
+FILE: pages/solaris7/s7_design_battlemech_8525.html
+TITLE: Drago DRG-2A
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8525
+WEDNESDAY, MAY 30, 2007
+39 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8525]
+|
+Drago DRG-2A |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+80 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 26, 3064 |
+** FOR LOKI USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model:    Drago DRG-2A
+Tech:  Inner Sphere / 3064
+Config:        Biped BattleMech
+Rules: Level 2, Standard design
+Mass:  80 tons
+Chassis:       Endo Steel
+Power Plant:   320 Pitban Fusion
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+2 Large Lasers
+2 LRM 15s w/ Artemis IV
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+------------------------------------------------------------------------------
+==Overview:==
+The Drago is a mech that really seems to copy the thug in a sense, considering
+it has 2 large laser systems and 2 missle systems as well. Developed in 3063
+as a strike mech that has the ability to rain missles with precise accuracy
+and is not defenseless when ammo runs out. it also manages to keep a high top
+speed  as well increasing its use as a support, making it able to bring its
+weapons to different areas  faster allowing it to spread its weapons to
+different areas fast. the Drago also keeps a high armor count which keeps it
+safe in several accounts when this mech draws fire to itself.  the Drago is
+also  formerly used as a main fire mech where this mech uses its missles as a
+distraction while other mechs fire their main weapons at the target.
+the Drago is Capable of inflicting a good amount of damage and contains mainly
+long range weapons  except for the large lasers which are used to defend
+itself if anything comes close to this mech. although it altogether lacks
+weaponry it still is a damaging mech that has good fire support capabilities
+and a guardian to several objectives. the Drago also has a High top speed
+rivaling that of a 75 tonner making this mech a bit more useful. although the
+price is high for a mech this size the Drago is still cheap enough to come in
+a good amount of numbers making this mech able to overwhelm targets in missle
+cross fire.
+there is no recorded variant but there is been a rumor that recently several
+Dragos have been fitted with MRM 30's and ER lasers to give it a urban
+fighting objective.
+although the Drago is new there are several accounts of this mech Taking down
+Ha-otokos with ease and Are able to defend themselves after any sources of
+ammo runs out.
+The Drago is currently in service with the draconis combine and is rarely seen
+within marik forces.
+==Capabilities:==
+( i combined all fluff sections into one sections to save a bit of time :P)
+--------------------------------------------------------
+Type/Model:    Drago DRG-2A
+Mass:  80 tons
+Equipment: Crits    Mass
+Int. Struct.:  122 pts Endo Steel   14      4.00
+(Endo Steel Loc: 2 LA, 2 RA, 2 LT, 2 RT, 2 CT, 2 LL, 2 RL)
+Engine:        320 Fusion    6     22.50
+Walking MP:   4
+Running MP:   6
+Jumping MP:   0
+Heat Sinks:     10 Double [20]       0       .00
+Gyro:        4      4.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA    R: Sh+UA     12       .00
+Armor Factor:  232 pts Standard      0     14.50
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     25 35
+Center Torso (Rear): 12
+L/R Side Torso:   17      24/24
+L/R Side Torso (Rear):      8/8
+L/R Arm:  13      24/24
+L/R Leg:  17      32/32
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Large Laser    RA      8   2      5.00
+1 Large Laser    LA      8   2      5.00
+1 LRM 15 w/ Artemis IV   RT      5   32      8     12.00
+(Ammo Locations: 2 LT, 2 RT)
+1 LRM 15 w/ Artemis IV   LT      5   4      8.00
+1 C³ Slave Unit  HD      0   1      1.00
+CASE Equipment:  LT     RT   2      1.00
+--------------------------------------------------------
+TOTALS: 26  60     80.00
+Crits & Tons Left:  18       .00
+Calculated Factors:
+Total Cost:        9,399,001 C-Bills
+Battle Value:      1,441  (+201 for C³)
+Cost per BV:       6,522.55
+Weapon Value:      2,031 / 1,848 (Ratio = 1.41 / 1.28)
+Damage Factors:    SRDmg = 15;  MRDmg = 19;  LRDmg = 10
+BattleForce2:      MP: 4,  Armor/Structure: 6/6
+Damage PB/M/L: 4/3/2,  Overheat: 0
+Class: MA;  Point Value: 14
+Specials: if, c3s
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+6/5/2007 |
+|
+Range and firepower. Those are the two differences with the Thug.
+Your design has more range but less overall firepower (because of less heat sinks), even if it can fire in layers.
+I like it but if I had to fight the Thug, I would try to improve the heat efficiency.
+On the picture, one cannot really see the LRM.
+Nice overall job. |
+|

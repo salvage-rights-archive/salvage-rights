@@ -1,0 +1,162 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=37
+WAYBACK CAPTURE: 20050926212615
+FILE: pages/solaris7/s7_design_ship_37.html
+TITLE: Baby Escort Carrier 1
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #37
+MONDAY, APRIL 26, 2004
+234 DOWNLOADS
+Baby Escort Carrier 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Warship |
+Tonnage: |
+100,000 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Baby Escort Carrier HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE DECEMBER 27, 3067 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Baby Escort Carrier
+Tech: Inner Sphere / 3067
+Vessel Type: WarShip
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 100,000 tons
+K-F Drive System: (Unknown)
+Power Plant: Standard
+Safe Thrust: 3
+Maximum Thrust: 5
+Armor Type: Ferro-carbide
+Armament:
+6 Screen Launcher
+12 Streak SRM 6
+4 Ultra AC/5
+8 Rotary AC/5
+6 NL45
+8 Barracuda
+------------------------------------------------------------------------------
+==Overview:==
+THe baby is a light carrier designed to escort troop convoys and cargo convoys
+threw space. Weighting in at 100k tons she is one of the smallest warships
+around.
+==Capabilities:==
+She can carry 3 standard aerospace regiments in her massive holds. Also 2
+dropships can be embarked as well usually one cargo and one monitor. Her
+firepower is mainly centered around AA weaponry and light capital scale
+weaponry for anti-dropship support.
+==Battle History:==
+The 4 that were lost were lost during a massive troop ferrying mission. The
+entire 2nd army corp was being moved to the Styles defense zone. Pirates found
+the convoy and though it was huge launched an attack. THe pirate force that
+attacked was 20 diffrent groups that joined up as the spoils of such a convoy
+were they thought worth it. Part of the cargo in this task force was over 100k
+bars of Platnimum and gold being ferried to a fort knox type of facility. THe
+pirates knew the bars were onboard the Gigantor cargo vessel. They had an
+opertive onboard who disabled the engines. THe 4 carriers were flying close
+escort and decided to wait for her to repair her engines. At first the Bismark
+battleship Tripitz stayed but after seeing thier in a safe zone left the
+carriers with the transport to defend it. THe pirates attacked in mass. Over
+200 pirate vessels and 900 or so small fighters attacked. All 4 carriers were
+destroyed. Luckly though they held of the pirates long enough for the fleet to
+return and desroy the majority of the pirate vessels as well.
+==Deployment==
+37 are currently in use by the republic. 4 have been lost in combat though
+unfortunetly.
+------------------------------------------------------------------------------
+Class/Model/Name: Baby Escort Carrier
+Mass: 100,000 tons
+Equipment: Mass
+Power Plant, Drive & Control: 18,000.00
+Thrust: Safe Thrust: 3
+Maximum Thrust: 5
+Kearny-Fuchida Hyperdrive: Compact (Integrity = 4) 45,250.00
+Lithium Fusion Battery 1,000.00
+Jump Sail: (Integrity = 3) 35.00
+Structural Integrity: 80 8,000.00
+Total Heat Sinks: 1,000 Double 766.00
+Fuel & Fuel Pumps: 681.00
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 250.00
+Fire Control Computers: .00
+Food & Water: (296 days supply) 328.50
+Armor Type: Ferro-carbide (240 total armor pts) 160.00
+Capital Scale Armor Pts
+Location: L / R
+Fore: 44
+Fore-Left/Right: 40/40
+Aft-Left/Right: 40/40
+Aft: 36
+Cargo:
+Bay 1: Fighters (54) with 6 doors 8,100.00
+Cargo (1) with 20 doors 3,640.50
+DropShip Capacity: 2 Docking Hardpoints 2,000.00
+Grav Decks #1 - 3: (90-meter diameter) 150.00
+Life Boats: 19 (7 tons each) 133.00
+Escape Pods: 19 (7 tons each) 133.00
+Crew and Passengers:
+15 Officers (15 minimum) 150.00
+55 Crew (50 minimum) 385.00
+24 Gunners (24 minimum) 168.00
+20 Marines 100.00
+108 Bay Personnel .00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+1 Screen Launcher(10 scrns)Nose -- -- -- -- 10 140.00
+2 Streak SRM 6(30 rounds) Nose 2(24) -- -- -- 8 11.00
+1 Ultra AC/5(20 rounds) Nose 5(47) 5(47) 1(7) -- 2 10.00
+2 Rotary AC/5(120 rounds) 12 26.00
+1 Screen Launcher(10 scrns)FL/R -- -- -- -- 20 280.00
+2 Streak SRM 6(30 rounds) FL/R 2(24) -- -- -- 16 22.00
+3 NL45 FL/R 14 14 14 14 420 5,400.00
+3 Barracuda(30 msls) FL/R 6 6 6 6 60 2,340.00
+1 Ultra AC/5(20 rounds) FL/R 5(47) 5(47) 1(7) -- 4 20.00
+2 Rotary AC/5(120 rounds) 24 52.00
+1 Screen Launcher(10 scrns)AL/R -- -- -- -- 20 280.00
+2 Streak SRM 6(30 rounds) AL/R 2(24) -- -- -- 16 22.00
+1 Barracuda(10 msls) AL/R 2 2 2 2 20 780.00
+1 Screen Launcher(10 scrns)Aft -- -- -- -- 10 140.00
+2 Streak SRM 6(30 rounds) Aft 2(24) -- -- -- 8 11.00
+1 Ultra AC/5(20 rounds) Aft 5(47) 5(47) 1(7) -- 2 10.00
+2 Rotary AC/5(120 rounds) 12 26.00
+1 Lot Spare Parts (1.00%) 1,000.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 664 100,000.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 9,093,260,136 C-Bills
+Battle Value: 22,886
+Cost per BV: 397,328.5
+Weapon Value: 15,251 (Ratio = .67)
+Damage Factors: SRV = 712; MRV = 543; LRV = 349; ERV = 166
+Maintenance: Maintenance Point Value (MPV) = 208,123
+(74,596 Structure, 105,625 Life Support, 27,902 Weapons)
+Support Points (SP) = 207,225 (100% of MPV)
+BattleForce2: Not applicable
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Knightmare |
+0 |
+4/26/2004 |
+|
+For a little guy, the armor is not bad, but the weapons load out, even for a Dropship is pretty weak. I guess with every design there is a trade off, so who cares! =) The (SP) is a welcome addition, as well as, your relatively large cargo capacity. (Great on long patrols) The size of the Warship will help in production, but that price makes my wallet burn! Nice job.
+cheers mate |
+|

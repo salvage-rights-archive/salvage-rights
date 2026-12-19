@@ -1,0 +1,272 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=12268
+WAYBACK CAPTURE: 20110827012744
+FILE: pages/solaris7/s7_design_battlemech_12268.html
+TITLE: Houyi YI-3
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #12268
+THURSDAY, SEPTEMBER 10, 2009
+642 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=12268 ]
+Houyi YI-3
+Level: Custom Level 2 / 3067
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 65 Tons
+Designer: Einherjar
+Armory: TRO: Infamous (Pirate 'Mechs)
+Faction Availability
+Houyi YI-3
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3068 |
+Extinct By: |
+Never |
+Chassis: |
+YI-1 |
+Power Plant: |
+Magna 260 Fusion Engine |
+Cruising Speed: |
+43.0 km/h |
+Maximum Speed: |
+64.5 km/h |
+Jump Jets: |
+Anderson Propulsion 21 |
+Jump Capacity: |
+90 meters |
+Armor: |
+ArcShield VII Mk 5 Stealth w/ CASE |
+Armament: |
+1 Magna Magma Star Plasma Rifle |
+1 Zeus LRM-15 |
+3 Diverse Optics ER Medium Lasers |
+1 Apple Churchill Guardian ECM Suite |
+Manufacturer: |
+Aldis Industries |
+Primary Factory: |
+Betelgeuse |
+Communications System: |
+CeresCom Model 21-Rs |
+Targeting and Tracking System: |
+C-Apple Churchill |
+Creator's Note: I apologize if any of my facts are incorrect.  I don't have the required sourcebooks to double-check my work.  I really stepped out of the familiar with this 'Mech.  I RARELY do support units, and I CERTAINLY don't do Cappie units, so please bear with me.  That said, I also apologize for the length of the fluff.  I rambled on, but sadly, it was the only way to really tell the story.  Regardless, I'm proud of the pics at the very least.  Hope you enjoy.
+Einherjar
+The Time of the Ten Suns
+In Chinese mythology, the sun is sometimes symbolized as a three-legged bird, called Sun-Birds. There were ten of these sunbirds, all of whom are the offspring of Dijun, God of the Eastern Heaven. The ten sun birds resided in a mulberry tree in the eastern sea; each day one of the Sun-Birds would travel around the world on a carriage, driven by Xihe, the Mother of the Suns.
+Folklore also held that, at around 2170 BC, the Sun-birds grew tired of the routine and decided that all of them were to rise at the same time. The heat on earth became intense. As a result, crops shriveled in the fields. Lakes and ponds dried up. Human and non-human animals cowered in shelters or collapsed from exhaustion. Time passed and the suffering continued. Yao, the Emperor of China, decided to plead for divine intervention and to ask Dijun for aid.
+Dijun was well aware of his sons' misdeeds, and sent for Houyi, the God of Archery, to teach his sons a lesson. Dijun wanted Houyi to simply frighten them so that they would not dare to cause mischief again. Houyi, too, wanted to settle this crisis peacefully, but a single glance at the scorched land was enough to convince him that desperate measures were needed. Angered by the suffering of the people caused by the Sun-birds' misconduct, Houyi lifted up his bow and shot them down one by one. Upon killing the ninth, Emperor Yao hurried to halt him, as killing the last one would leave the world in total darkness. Houyi agreed and was hailed as a hero for mankind.
+Excerpt: The Legend of Houyi.
+Archive XXIV: Most Holy Wikipedia
+|
+Overview:
+The Houyi is the first BattleMech to be produced by well respected combat vehicle manufacturer Aldis Industries of Betelgeuse.  Though appearing outwardly both humble and modest, utilizing but one advanced weapon technology, nevertheless the Houyi incorporates the core concepts of rebirth and reawakening prevalent in the Xin Sheng movement.  Quietly and subtlety, buried beneath its un-extravagant exterior, the Houyi pushes the envelope of cutting edge weapon development. |
+|
+Capabilities:
+With a pedigree of successful designs such as the Behemoth, Schrek and Demolisher tanks, the design team at Aldis Industries knew that when their BattleMech design was finally put into production it would need to meet the high expectations of their loyal market base.  To that end, the R&D stage of the Houyi was a staggering nine years.  This slow and detailed approach allowed the designers at Aldis the luxury of pre-production error correction which provided the design team a prototype design functionality of 94.7%, a margin uncommonly high for a first time BattleMech prototype production.
+Hoping to insure a long lasting contract with the CCAF, the design team and department heads of Aldis Industries sought to develop a machine that was both impressive with regards to its damage delivery potential in addition to being reliable and resilient over the course of a long deployment.  The operating theory was that if the Houyi contract was approved, it would allow Aldis room for greater creativity on future projects.  To this end, the Houyi design team elected to power the ‘Mech with a standard fusion engine or SFE.  Though heavy in comparison to modern extra-light fusion engines, or XLFE’s, the standard fusion engine requires less space in the BattleMech’s torso, and is more durable than the XLFE’s.  Since the engineers of the Aldis Industries design team were orienting on long-term durability, it was obvious that the best choice for a power source was indeed an SFE, regardless of the greater weight.
+Seeking to make neither too large a splash, nor one too small in the financially dangerous BattleMech production waters, the Aldis engineers determined a sixty-five ton support BattleMech chassis would allow the company to showcase its ‘Mech production prowess properly.  At the same time, the sixty-five ton weight class allowed the Houyi to appear moderately conservative and unimposing, a false trait the Aldis Industries engineers hoped the Houyi pilots would be able to exploit on the battlefield.
+Having elected to design a support unit utilizing a standard fusion engine to prolong the Houyi ’s life on the battlefield, the Aldis Industries design team next had to decide what degree of mobility would best suit the BattleMech.  Being a support unit meant the Houyi did not need to close quickly with its enemies, but it would need to be capable of gaining high ground quickly.  This meant the ‘Mech would need to be jump capable. |
+|
+Seeking to find an agreeable blend of ground based speed with vertical mobility, it was decided that the Houyi would be equipped with a Hollis Incorporated Magna 260 fusion engine built on Cory.  Combined with the Magna SFE would be a trio of Anderson Propulsion 21 jump jets produced by Ceres Metals Industries on Capella, the same jump jets used by the infamous Catapult .  The Magna 260 engine powers the Houyi to a cruising ground speed 43.0 km/h, and a running speed of 64.5 km/h.  The Anderson Propulsion jump jets provide the Houyi with a jump capacity of 90 meters, allowing the Houyi the flexibility needed to acquire a superior firing position. |
+As a support unit, the Aldis engineers knew they would be developing a BattleMech that would be fighting from the rear of most of its battles.  Since long-term survivability was also a primary consideration, various different armor types, tonnages, and equipment combinations were considered.  After the completion of a battery of efficiency tests, the Houyi ’s design team determined that the utilization of eleven tons of Aldis Industries own newly developed ArcShield VII Mk 5 stealth armor (manufactured locally on Betelgeuse), and its integrated Apple Churchill Guardian ECM provided the support BattleMech with adequate armor protection, while simultaneously providing sufficient tonnage for an optimal weapons package. |
+Since the BattleMech was named after Houyi the heroic mythical archer of ancient China, it had been predetermined that the BattleMech would showcase a powerful Zeus LRM-15 missile launcher produced by Shengli Arms on Victoria, also used by the now famous Lao Hu heavy BattleMech.  Housed in the ‘Mech’s left torso the Zeus launcher is supplied with two tons of CASE protected ammunition. Though subtle, the poetic imagery of the Houyi launching a flight of arrows (missiles) at its enemies is nevertheless apparent to one searching for such things. |
+|
+|
+Supporting the Zeus LRM launcher and operating as the Houyi ’s secondary weapon is a newly developed Magna Magma Star plasma rifle.  Produced by Firmir Weaponry on Betelgeuse in close cooperation with Aldis engineers, the Magma Star plasma rifle is more than simply a secondary weapon.  Thanks to design input by Aldis engineers, Firmir is on the cusp of developing the Magma Star into a fully independent weapon system, meaning it would be used as a hand held weapon and operate as a fire and forget weapon once its ammunition was expended. |
+|
+Developed as a ‘Mech scale battle rifle, the Magma Star plasma rifle used by the Houyi is a self-contained unit.  A unique torsion-spiral foamed titanium structure provides the plasma rifle with the increased structural rigidity required for the incorporation of a dual-magazine and integrated ammunition feed mechanism.  Utilizing the tandem magazine allows the rifle to carry two tons of ammunition providing the Houyi with twenty rounds of fire.  Targeting for the weapon is coordinated through the Houyi ’s own C-Apple Churchill T&T system (see “power couple” below). |
+Currently the only thing preventing the Magma Star plasma rifle from operating as a fully self-contained hand held weapon is a lack of a sustained portable power source. Since a BattleMech uses a fusion engine to power all its systems, sustained power is rarely an issue.  Assisted by Aldis engineers, Firmir Weaponry attempted the use of multiple types of high capacity batteries, but for the Magna Star plasma rifle, a stable, sustained, portable power source has yet to be developed.
+Forced to develop a workaround the joint Firmir / Aldis team found a solution based on the principal of “plug-and-play”.  To provide a constant power source to the Magma Star plasma rifle, the weapon is equipped with a recessed connection port on the stock of the rifle itself, housed in the Houyi ’s right arm the associated port.  Both ports are designed to not only shunt power from the Magna fusion engine to the rifle, but to also send and receive status signals from the weapon to the T&T system.  To protect the connection from weapon to power source, a signal is sent to the Houyi ’s wrist actuators once the plasma rifle is in place, locking the actuator in what has become known as “the firing position”.  In addition to freezing the actuator, the connection ports for both weapon and arm are equipped with powerful electromagnets which draw a total of .93% of the Magna fusion engine’s power output.  The magnetic field produced by such power output is extremely strong, making disconnection of the rifle nearly impossible. |
+To Supplement the Zeus LRM launcher and Magna plasma rifle, the Aldis engineers equipped the Houyi with a trio of FWL produced Diverse Optics extended-range medium lasers.  Imported from Irian, the heat intensive ER lasers are housed in the BattleMech’s right torso in conjunction with the Guardian ECM suite.
+As a support unit, much work went into developing the Houyi into not only a powerfully offensive unit, but also ruggedly defensive as well.  This is one reason that the Aldis design team elected to use stealth armor and its integral ECM.  One of the issues that arose from such use however was increased heat output when the armor was activated.  To allow the Houyi the highest level of battlefield flexibility, it was determined that three additional tons of double-strength heat regulation equipment would be installed. |
+|
+By utilizing range-bracketed firing techniques, the three additional tons of heat regulators allow the Houyi pilot a wide “comfort-zone”.  With the stealth armor active, the Houyi pilot can fire both the Zeus LRM and Magna plasma rifle with only minor concern for heat build-up.  Once the ‘Mech’s stealth armor is deactivated, the Houyi can easily fire all weapon systems with little fear of over heat.
+Though simple by outward appearance, closer investigation shows that Aldis Industries truly sought to produce a cutting edge yet durable machine, utilizing both state-of-the-art and tried and true technologies.  In addition, by localizing the component list for the Houyi to manufactures on or near Betelgeuse almost exclusively, production and import costs have been cut dramatically.  In total, the Houyi ’s production cost is only 7,188,310 c-bills, breaking down to just over 110,000 c-bills per ton.  Few other modern era BattleMechs in the same category can boast such a low production price. |
+Battle History: see Notables below .
+Deployment:
+Since its incorporation to the Capellan Confederation Armed Forces, the Houyi has been distributed through nearly all CCAF regular units.  Any company that has a need for a fire support ‘Mech is likely to be assigned a Houyi .
+Variants:
+No variants have been developed yet for the Houyi .  It is unexpected that Aldis would produce any variants considering that the Houyi is a rather specialized BattleMech. |
+Notables:
+Author’s Note: the following journal entries are from Yi-si-ben-bing Hua Cho Yi, formerly of the Prefectorate Guard regiment on Victoria.  Now a member of the 2nd MacCarron’s Armored Calvary, the journal entries listed in this TRO pertain to Hua’s relationship with lifelong friend Peotr Krusciev, the first documented pilot of the Houyi BattleMech.  It should be noted that since Krusciev's death, Hua has inherited his friend's BattleMech and been transferred through multiple units, all of which have fought active aggressive battles with the Word.  He has earned an impressive personal kill card, currently totaling 23 confirmed crippled or destroyed Word of Blake 'Mechs.
+13 April, 3066
+Well, it is official.  Peotr and I have been accepted to the Victoria Academy of Arms and Technology.  Though Peotr is far more excited about our acceptance than I, it can not be said that I am unhappy.  His joy is my joy.  We swore an oath as boys that we would serve together, and while I may have my reservations about military service, I will not betray his trust in me. |
+|
+27 September, 3066
+Peotr does not make friendship easy.  Already his competitive nature has created a rivalry with a large group of other cadets.  It helps our cause not at all that they are all full Chinese from well known families.  With the current trends of Xin Sheng , Peotr is on the wrong side of the social ladder, being from a Russian family with little to no Chinese in his line.  I feel sorry for him that he is suffering for not being born Chinese, yet there is little I can do.
+3 October, 3066
+Damn Peotr’s ego!  We are under disciplinary action for fighting last night in our dormitories.  I tried to make him just walk away, but he would have nothing for the sort.  I could not leave him to take a beating alone from four foes, so I stayed and fought too.  Now not only am I sore from a beating, my name is on record as a trouble-maker too.
+15 January, 3067
+It has been a long time since my last journal entry.  Life has been so busy of late.  Today was our first day of sim training.  Peotr was amazing.  He scored the highest proficiency test of the whole class.  I did not fare nearly so well.  Peotr’s excitement was contagious, and even though I only scored average among the others, I was truly happy with my own performance.  I still wonder if a MechWarrior is what I am meant to be, but on this day, at this moment, I can’t imagine being anything else.
+|
+22 August, 3067
+Again, it has been ages since I have made a journal entry.  Our class has been exceptionally busy.  Today we took shipment of four prototype BattleMechs from Aldis Industries on Betelgeuse.  Named Houyi after the mythic archer, we are to do shakedown trials of the ‘Mech.  I must say, even I am excited to get into the cockpit of a real BattleMech.
+19 October, 3067
+Mother would be so disappointed in me, my journal keeping has become atrocious.  Our class has completed its trial of the Houyi BattleMechs loaned to us by Aldis Industries.  Our findings have been recorded and sent to Betelgeuse with the prototype machines.  Peotr said he overheard that the top two ranking cadets in our class will be awarded a production model Houyi .  Needless to say, this has only served to fuel Peotr’s competitive nature further .
+27 October, 3067
+Peotr came to me today with some very disturbing news.  He is seriously considering undergoing cosmetic surgery to alter his looks.  He wants to be given Chinese eyes.  To say that I was stunned is an understatement.  He explained that if he looked more Chinese, then he would have a better chance to succeed in today’s Xin Sheng oriented military.  I told him he was being ridiculous, but the sad truth is, he may be right. |
+|
+12 December, 3067
+My best friend is an idiot.  A fool.  He’s gone and done it.  Over the weekend, he went and had his eyes altered.  I am furious with him.  Not only is it ridiculous to change one’s appearance just to ensure progression in one’s career, it is immoral!  How could he ever know if he was being promoted for his qualifications or simply because he had the right “look”?  He is such an idiot!
+9 March, 3068
+I still have yet to become accustomed to Peotr’s eyes.  A friend I have known so well for so long, yet now he is different.  Regardless, we are coming to the close of our time here at AA&T.  Everyone has been jockeying for position as we come closer to our final exams.  Peotr is determined to win a Houyi BattleMech AND a position with the Prefectorate Guard here on Victoria.  My own excitement is muted by contrast because I know I will not perform as well as Peotr.  I have accepted this.  I feel that by completing my training and serving my term with the military, not only will I have earned my citizenship, but the right to settle and open a bakery.  A baker’s son has no place in the military, but for now, I shall do all that I can.
+3 June, 3068
+WE DID IT! Peotr and I have graduated!  Peotr did as he said he would, and finished at the top of our class.  He will be awarded his ‘Mech, and has earned a place with the Prefectorate Guard.  Not only did I pass my exams, but I scored high enough to qualify with the Guard as well, even if by the barest of margins.
+9 June, 3068
+Chaos!  Rumors of the Chancellor’s death abound!  Victoria has been attacked by what appears to be the Word of Blake!  Peotr and I had only just taken delivery of our ‘Mechs when the world went mad!  I don’t know what to do or think.  Peotr is ready and I will stand beside him as we take the field of battle.  I wonder if I shall write in this journal again.
+21 August, 3068
+I don’t understand where these damn Blakists came from, and how we didn’t know they were coming.  They won’t leave, and they won’t just DIE!  Peotr has proven to be an exception warrior, but even with his skill, these bastards are slowly getting the better of us.  Why did they have to attack?  I was supposed to open a bakery after my service.  For two months we have fought, to what has become apparently no avail.  We know not if the Chancellor lives or dies, all we do is fight.
+|
+13 September, 3068
+Peotr is dead.
+15 September, 3068
+I am numb.  My closest friend in the world is dead, killed by a gauss rifle round to the cockpit of his BattleMech.  There is no body, there is NOTHING left of him at all.  These Blakists have taken my dearest friend.  I have nothing left in me now but rage. They have taken from me the complacent baker’s son, and in his wake left a festering pool of anger and pain.  They came here seeking death and destruction.  So be it.  I will be THEIR death, THEIR destruction.  I am nothing now.  I am naught but a blade.  Word of Blake, fear the sword for soon I am come, and I bring hell beside me. |
+|
+Technology Base: |
+Inner Sphere |
+65 tons |
+Chassis Config: |
+Biped |
+Cost: |
+7,188,310 C-Bills |
+BV2: |
+1,894 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+|
+6.5 |
+Engine: |
+260 |
+Fusion Engine |
+13.5 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+3 Standard |
+Jump Jet Locations: 1 CT, 1 LT, 1 RT |
+3.0 |
+Heat Sinks: |
+13 (26) - Double (10 in engine) |
+3.0 |
+Heat Sink Locations: 1 RT, 2 LA |
+Gyro: |
+Standard |
+3.0 |
+Cockpit: |
+Standard |
+3.0 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+174 points - Stealth |
+11.0 |
+Armor Locations: 2 LT, 2 RT, 2 LA, 2 RA, 2 LL, 2 RL |
+CASE Locations: 1 LT |
+0.5 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+21 |
+26 |
+Center Torso (rear): |
+|
+9 |
+R/L Torso: |
+15 |
+21 |
+R/L Torso (rear): |
+|
+8 |
+R/L Arm: |
+10 |
+15 |
+R/L Leg: |
+15 |
+21 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Guardian ECM Suite |
+RT |
+0 |
+2 |
+1.5 |
+3 ER Medium Lasers |
+RT |
+15 |
+3 |
+3.0 |
+LRM-15 |
+LT |
+5 |
+3 |
+7.0 |
+Plasma Rifle |
+RA |
+10 |
+2 |
+6.0 |
+2 @LRM-15 (16) |
+LT |
+-- |
+2 |
+2.00 |
+2 @Plasma Rifle (20) |
+RA |
+-- |
+2 |
+2.00 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+9/22/2009
+5   LostInSpace
+As said, Ein, your creative and technical writing skills are awesome, and your mastery of 3D TRO art is astounding. And we haven't even mentioned the 'Mech itself, which is downright cool in too many ways. Excellent work!
+Changed format a bit, added a fluff blurb. Design Updated on 9/11/2009 9:55:42 PM
+Design Updated on 9/11/2009 9:41:02 PM
+9/11/2009
+Ice Hellion
+Great job with nice fluff and good pictures.
+A Stealth support unit is a really nice idea for specific missions (not for all of them).
+9/10/2009
+Knightmare
+Darn good. Nuff said!
+9/10/2009
+Warhawk
+Very nicely fluffed and the custom picks are always a welcome choice.
+9/10/2009
+5   l3lackhorse
+EXCELLENT WORK!!!! Enjoyed the fluff immensely, especially the journal. I am quite impressed with the design as well.
+Welcome back Ein!
+9/10/2009
+4   lucho
+I agree, it has a definite Thunderbolt vibe coming off of it. But stealth armor on a support unit (you're missing two points of armor BTW)? ERPPC and one more DHS might be a better option- and it would solve the Magma's power issues.
+Anyhoo, good illustrations and fluff. Damn Blakists
+9/10/2009
+5   jadedtoxicpixie
+Lovely fluff, great pics (esp. the one looking straight down the business end of the rifle!), and a nice design to boot.
+Feels like a Thunderbolt rebuild (one of my favourite 'mechs ever!), in the style of the previous jump equipped variant but updated to rock n'roll with top end modern tech.
+I'll take a Lance of them, please!
+9/10/2009
+4   Lafie
+Another very nice contest entry. This may sound strange mate, but you should maybe consider doing this sort of design more often since the result was this good.

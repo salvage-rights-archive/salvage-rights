@@ -1,0 +1,163 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8485
+WAYBACK CAPTURE: 20071014041955
+FILE: pages/solaris7/s7_design_battlemech_8485.html
+TITLE: Jagred JRD-2
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8485
+WEDNESDAY, MAY 23, 2007
+UPDATE: 5/23/2007
+43 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8485]
+|
+Jagred JRD-2 |
+Level: |
+Custom Level 1 / 3058 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+45 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+Circinus Federation |
+Periphery |
+|
+Magistracy of Canopus |
+Periphery |
+|
+Marian Hegemony |
+Periphery |
+|
+Outworlds Alliance |
+Periphery |
+|
+Taurian Concordat |
+Periphery |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JULY 16, 3059 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model:    Jagred
+Tech:  Inner Sphere / 3058
+Config:        Biped BattleMech
+Rules: Level 1, Standard design
+Mass:  45 tons
+Chassis:       Standard
+Power Plant:   225 VOX Fusion
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+1 PPC
+1 SRM 6
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+------------------------------------------------------------------------------
+==Overview:==
+One of the best mechs heat wise the Jagred is a  Middle ranged fighter that
+was used in 3025 and is still in service. originally a 3025 middle ranged
+fighter, the Jagred took on  a Ostroc and sucessfully brought it down for
+salvage. the Jagred also has  great heat management, and really generates near
+to none heat unless alot of alpha strikes are performed.
+it has a good amount of firepower that can be used at a distance or up close.
+a PPC is the main firepower of this mech and is able to reach better distances
+than the SRM 6 the backup weapon. these mech have really lost only one percent
+of its armor giving it enhanced survivability as well. features seen in a mech
+this low tech is generally a rare sight on the battlefield.
+==Capabilities:==
+the Better heat management and cheap cost of these mechs are generally rare,
+as well as the secondary weapon which gives this mech a good close in punch as
+well.  the better heat management of this mech is also a good Positive as well
+improving the Reputation of this mech.
+The speed is moderate on a mech this small but the firepower and armor make up
+for it. the cost is also low as well  allowing several of these mech to be
+created and deployed on borters and the Sole hand articulator gives this mech
+a raiding capability as well giving this mech several roles on the
+battlefield.
+==Battle History:==
+in several cases armys  seen with jagreds are more likely to suceed at the
+mission. through the years of use the Jagred has been deployed for several
+roles including fire support which the PPC is More than capable of providing.
+there really is not much to say on the history of this mech(because i cant
+think of any :P)
+==Variants:==
+no variants recorded.
+==Notable 'Mechs & MechWarriors:==
+Samuel Hoffman: when using his mech he is known to stay back and taunt his
+opponents while firing the  PPCs at his chosen target.
+--------------------------------------------------------
+Type/Model:    Jagred
+Mass:  45 tons
+Equipment: Crits    Mass
+Int. Struct.:  75 pts Standard       0      4.50
+Engine:        225 Fusion    6     10.00
+Walking MP:   5
+Running MP:   8
+Jumping MP:   0
+Heat Sinks:     14 Single    5      4.00
+(Heat Sink Loc: 1 HD, 1 LT, 2 RT, 1 RL)
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA     15       .00
+Armor Factor:  152 pts Standard      0      9.50
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     14 20
+Center Torso (Rear):  7
+L/R Side Torso:   11      16/16
+L/R Side Torso (Rear):      6/6
+L/R Arm:   7      14/14
+L/R Leg:  11      22/22
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 PPC    RA     10   3      7.00
+1 SRM 6  CT      4   15      3      4.00
+(Ammo Locations: 1 LT)
+--------------------------------------------------------
+TOTALS: 14  41     45.00
+Crits & Tons Left:  37       .00
+Calculated Factors:
+Total Cost:        3,598,320 C-Bills
+Battle Value:      872
+Cost per BV:       4,126.51
+Weapon Value:      705 / 705 (Ratio = .81 / .81)
+Damage Factors:    SRDmg = 13;  MRDmg = 7;  LRDmg = 2
+BattleForce2:      MP: 5,  Armor/Structure: 4/4
+Damage PB/M/L: 2/2/1,  Overheat: 0
+Class: MM;  Point Value: 9 |
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+5/28/2007 |
+|
+It reminds me a lot of a closer range Vindicator.
+It has more punch, more speed (but less mobility) and a better heat management (when the Vincicator jumps).
+It is a good upgrade over the Vindicator (more close range firepower) but I would have preferred to see some jump jets.
+Nice job. |
+Prince of Darkness |
+0 |
+5/23/2007 |
+|
+You are right- The dissapation is very nice, and you are easily capable of punching open a hole and seeking the crits with the SRM's. While there isn't as much fluff as I would like to see, I really like it. |
+|

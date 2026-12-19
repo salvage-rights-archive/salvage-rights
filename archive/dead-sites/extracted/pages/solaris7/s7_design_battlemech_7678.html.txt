@@ -1,0 +1,140 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7678
+WAYBACK CAPTURE: 20071012003330
+FILE: pages/solaris7/s7_design_battlemech_7678.html
+TITLE: Clone CE-00
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7678
+SUNDAY, DECEMBER 31, 2006
+71 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7678]
+|
+Clone CE-00 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Tigershark |
+Armory: |
+American Arms Incorparated |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JUNE 12, 3067 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+CE-00 Clone
+Chassis: Endo Steel
+Power Plant: GM 275
+Cruising Speed: 53.75
+Maximum Speed: 86
+Jump Jets: none
+Jump Capacity: none
+Armor: Standard with CASE
+Armament:
+2 Diverse Optics Small Pulse Lasers
+1 SperryBrowning Machine Gun
+2 Diverse Optics Type 18 Medium Lasers
+1 Diverse Optics/A Large Laser
+2 Harpoon SRM 4s
+Manufacturer: American Arms Incorparated
+Primary Factory: Terra
+Communications System: Omicron 4002 Networking Channel with Guardian ECM Suite
+Targeting and Tracking System: Apple Churchill 2000
+Overview:
+The Clone battle mech was designed to be the perfect city
+defender. The Clone was to work in groups of Seven or more. american
+arms was despirate for this mech to sell but as luck would have it
+House Davion was intersested in the clone battlemech mainly becaus of
+steiners tactic of destroying whole cities by some of their more
+ruthless commanders. The design team themselves didn't think that the
+mech would even sell at all, but they got a lucky break when buyers
+just kept showing up we knew we had done something right. We had to
+retool the area that had produced our Royal Guard defence mech just
+to keep up with the orders for over 1,000 in 6 months whell this is
+to be exspected as the mech is perform best when working in groups of
+the same mech. Many of the Designers often brag that they created a
+clone army.
+Capabilities:
+The Clone is optimized for City fighting with most of its weapons
+being medium to close range weapons. It has two SRM4 launchers whith
+four tons of amo plenty in extended combat. Heat is not an issue
+whith most of the excess heat being displaced during weapons fire.
+Small pilse lasers and standard medium laser providing plenty of
+close range punch. The large laser provides most of the firepower and the machine gun provides some  anti-infantry ability. Though the lack of jump jets is troublesome we hoped the cheap cost and weapons loadout would leed to great  sales.
+Deployment:
+The Clone has seen deployment with House steiner house Davion And
+Liao
+CE-00 Clone
+Cost- 5,255,481 C-bills
+Battle Value- 1,142
+Technology Base: - Inner Sphere - Level 2
+Equipment        Mass
+Internal Structure: - EndoSteel    3
+Engine:        275      15.5
+Walking MP: 5
+Running MP: 8
+Jumping MP: 0
+Heat Sinks:    10(20) - Double     0
+Gyro:      3
+Cockpit:   3
+Armor Factor:  168      10.5
+Internal  Armor
+Structure  Value
+Head    3        9
+Center Torso   18       25
+Center Torso(rear)       8
+R/L Torso      13       17
+R/L Torso(rear)  5
+R/L Arm 9       18
+R/L Leg        13       23
+Weapons and Ammo     Location   Critical  Tonnage
+Large Laser     LA  2        5
+Guardian ECM Suite      LT  2      1.5
+SRM 4   LT  1        2
+SRM 4   LT  1        2
+Machine Gun Ammo (1/2 ton)      RT  1      0.5
+Medium Laser    RT  1        1
+Medium Laser    RT  1        1
+SRM 4 Ammo      RT  4        4
+CASE    RT  1      0.5
+Machine Gun     RA  1      0.5
+Small Pulse Laser       CT  1        1
+Small Pulse Laser       CT  1        1 |
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+MECHTECH |
+0 |
+6/11/2007 |
+6/11/2007 |
+I think Ice Hellion is wright do way with mg and ammo and 2 tons of srm 4 ammo thats 3 tons. That gives you jump 5 and .5 tons do as you see fit
+|
+Ice Hellion |
+0 |
+1/7/2007 |
+|
+"Steiner tactic of destroying whole cities by some of their more ruthless commanders" : where does that come from?
+"the orders for over 1,000 in 6 months" : I doubt that any company would be able to reach this target.
+Now to the 'Mech, it is not bad but it is lacking a good weapon in cities: jump jets.
+Also 4 tons of ammo for the SRM-4 might be a bit too much. I would drop them and use the weight for Streak SRM-4.
+If you have Small Pulse Lasers, you do not need Machine Gun but you might use the weight to put a much needed Beagle Active Probe.
+|
+|

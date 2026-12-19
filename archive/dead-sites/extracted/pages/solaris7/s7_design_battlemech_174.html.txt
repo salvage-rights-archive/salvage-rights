@@ -1,0 +1,186 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=174
+WAYBACK CAPTURE: 20050824194706
+FILE: pages/solaris7/s7_design_battlemech_174.html
+TITLE: Griffin GRF-4A
+
+Griffin - GRF-4A : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #174
+SUNDAY, NOVEMBER 23, 2003
+UPDATE: 10/22/2004
+109 DOWNLOADS
+Griffin GRF-4A |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Warhawk |
+Armory: |
+All about Griffins |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE OCTOBER 22, 2980 |
+** FOR ISF USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 275 |
+15.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+4 MP |
+Standard Heat Sinks: |
+13  |
+3T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+5.5 |
+10 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+20/7 |
+L/R Torso |
+13 |
+20/6 |
+L/R Arm |
+9 |
+16 |
+L/R Leg |
+13 |
+20 |
+|
+Standard |
+Battle Value: |
+1033 |
+|
+C-Bill Cost: |
+4,721,506 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Heat Sink |
+RA |
+1 |
+1 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+1 |
+LRM-5 |
+RT |
+1 |
+2 |
+1 |
+Ammo (LRM-5) 24 |
+RT |
+1 |
+1 |
+1 |
+Large Laser |
+CT |
+2 |
+5 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+1 |
+LRM-5 |
+LT |
+1 |
+2 |
+1 |
+Ammo (LRM-5) 24 |
+LT |
+1 |
+1 |
+1 |
+Heat Sink |
+LA |
+1 |
+1 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+14 |
+15 |
+|
+Overview: |
+A rather strange variant of the Griffin found to be used by several units in the Davion Brigade of Guards, the GRF-4A represents a more energy weapon equipped version of the Griffin. A resurgence in higher technology following the end of the 2nd Succession War and the limited nature of the 3rd War allowed for a modification to the Griffin.
+(author's note: It may look like an IS version of the Griffin IIC, but really isn't. This graphic was closest to what I see this Griffin looking like. Though the weapons mix is a pretty good representation of what the Griffin IIC carries.) |
+Capabilities: |
+The chassis of the -4A remains the same as with all of the other Griffin variants. The original CoreTek 275 engine powers the -4A to the same top speed of the -1N while a slightly reduced number of jump jet nozzles propels the -4A to a maximum of 120-meters. The heat dissipation circuit has also gone through a change with the addition of a single heat sink to the old circuit. Even though an additional heat sink, for a total of 13, the Griffin still has some heat problems. Additional armor plating along with some cosmetic changes gives the -4A a different external appearance.
+The main weapon of the -4A is a Magna Mk III large laser mounted in a heavily protected bay in the center torso. The familiar tube-mounted LRM launcher has been replaced by a pair of smaller LRM 5 launchers in a torso mounting opposite each other. A Magna Mk II medium laser is carried in each arm. |
+Configuration / Variants: |
+A relatively new, by comparison to other 3025 'Mechs, design the -4A doesn't really have any new variants. Very few of the -4As exist in modern times with the vast majority of them relegated as museum pieces. |
+Battle History: |
+A single notable occassion where the -4A took place was against elements of House Kurita's Galedon Regulars. A heavy company of 'Mechs supported by a single platoon of infantry faced off against a 3rd Guards combat command. The combat command was made up of two medium 'Mech lances, supported by a company of light armor, and a battalion of jump infantry. A majority of the 'Mechs were -4A Griffins supported by several JagerMechs and a single Warhammer. The Davion commander sent his Griffins around in pincer movement against the entrenched Kurita unit. The jump infantry successfully held up their Kurita counterparts and even were able to take out two of their 'Mechs with demolition charges.
+The real combat took place among the 'Mechs and the armor. With the JagerMechs laying down a significant volume of fire against the Regular's fortifications, the Griffins advanced using cover where possible. The massed fire from their combined LRM launchers helped to keep the Regulars pinned into place. The center torso mounting of the large lasers on the Griffins saved more than one pilot. On several notable occassions, a Griffin pilot lost his 'Mech's right arm to concentrated fire, but was able to continue fighting because his main weapon no longer was arm mounted. In the end the unigue weapons placement and the strength of their armor allowed the Davion combat command to prevail over the heavier, but slower Kurita force. |
+Deployment: |
+Up til the 4th Succession War, -4A Griffins could be found with several of the RCTs that made up the Davion Brigade of Guards. After the war, many of these were placed into mothballs or given to regional militias. As of 3067 most of the -4As have been scrapped. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Darkwolf |
+0 |
+11/26/2003 |
+|
+A mini-Grasshopper, I like! |
+|

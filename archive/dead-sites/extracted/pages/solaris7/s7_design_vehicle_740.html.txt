@@ -1,0 +1,120 @@
+SOURCE: http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=740
+WAYBACK CAPTURE: 20071013230510
+FILE: pages/solaris7/s7_design_vehicle_740.html
+TITLE: PathFinder PFI-K7
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #740
+SATURDAY, JULY 09, 2005
+UPDATE: 7/9/2005
+153 DOWNLOADS
+PathFinder PFI-K7 |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere VTOL |
+Tonnage: |
+30 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+BATTLEROM IMAGE APRIL 7, 3060 |
+** FOR MI2 USE ONLY ** |
+|
+|
+SOLARIS7: VEHICLE TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit & Controls: |
+Standard |
+1.5 |
+Lift Equipment: |
+Rotor |
+3 |
+Engine: |
+Fusion 100 |
+4.5 |
+Cruise: |
+8 MP |
+Flank: |
+12 MP |
+Heat Sinks: |
+10 |
+0 |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Location |
+3 |
+4 |
+Front |
+3 |
+18 |
+L/R Sides |
+3 |
+18 |
+Rear |
+3 |
+16 |
+Rotor |
+3 |
+2 |
+|
+Standard |
+Battle Value: |
+797 |
+|
+C-Bill Cost: |
+1470000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Tonnage |
+1 |
+MRM 20 |
+Front |
+7 |
+1 |
+Ammunition (MRM 20) 12 |
+Body |
+1 |
+1 |
+ER Medium Laser |
+Right |
+1 |
+1 |
+ER Medium Laser |
+Left |
+1 |
+1 |
+Battle Armor / Infantry Bay |
+Body |
+4 |
+|
+Total |
+|
+14 |
+|
+Overview: |
+After the fall of the new Star League, the Draconis Combine had to prepare for the real possibility of renewed attacks from its neighbors. In an attempt to replace some of its aging military units that hadn't seen service since the beginning of the Clan Invasion, Draconis PathFinders have been rebuilt to take advantage of newer weapon systems. |
+Capabilities: |
+The new PFI-K7 PathFinder replaces the original LRM rack with a smaller MRM system with nearly the same mine-clearing capabilities.
+The internals of the Vehicle have meen modified quite a bit to allow for a larger engine and the inclusion of an entire squad of Battle Armor Infantry. Each Battle Armor unit has the same mine-detecting capability as a full squad of Foot Infantry with the advantage of increased maneuverability and armor. |
+Variants: |
+This is an updated variant of the centuries-old PFI-H1 PathFinder. |
+Deployment: |
+The PFI-K7 has been recently added to the Draconis Combine's Military Roster. |
+|
+|
+|

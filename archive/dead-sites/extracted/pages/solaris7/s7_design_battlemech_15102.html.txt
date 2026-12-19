@@ -1,0 +1,118 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=15102
+WAYBACK CAPTURE: 20110513034338
+FILE: pages/solaris7/s7_design_battlemech_15102.html
+TITLE: Telespark TSK-1T
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15102
+FRIDAY, MAY 06, 2011
+129 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15102 ]
+Telespark TSK-1T
+Level: Custom Level 1 / 3026
+Era [Rules]: Succession Wars [Introductory]
+Technology: Inner Sphere  Biped
+Tonnage: 35 Tons
+Designer: mik
+Armory: Arbiter of Simplicity Armory / Mainline
+TSK-1T Telespark
+Chassis: StarCorp 100
+Power Plant: VOX 140
+Cruising Speed: 43
+Maximum Speed: 64.5
+Jump Jets: Pitban LFT-50
+Jump Capacity: 90 meters
+Armor: StarGuard 3056 Ferro-Fiberous
+Armament:
+1 PPC
+2 Medium Lasers
+Manufacturer: StarCorp Industries
+Primary Factory: Terra
+Communications System: Telestar Model XTD-67A1
+Targeting and Tracking System: Starlight Seeker LX-4K
+Overview:
+-Log 3: Telespark-
+He pointed to a little-bit larger 'mech.
+"This is the Telespark, our 35-ton hunter. Not as fast as the Sparkman, but packs a bigger punch."
+"Sir, what is special about this, except for that shiny new gun in place of the arm-mounted guns?"
+"That's exactly what's special about this. That thing is the Donal Particle Projectile Cannon, or PPC.
+Not very often do you see a light 'mech armed with such a big weapon, but here it is.
+The big daddy of the starter-level beam weaponry."
+"And what about backup?"
+"Yes, of course. It still retains the twin torso-mounted lasers."
+And so, I looked up. It vaguely resembled a certain BattleMech
+I saw in a book once.
+Yet seemingly, it looked similar to the
+Sparkman.
+"Hey! Dozing again? Come on, let's get you some sleep."
+"Nah, I was just thinking about something regarding this."
+"Okay. But we must go, there's so many to look at."
+-Log end-
+Capabilities:
+As a more engagement-oriented machine, it's speed was reduced to
+64.5 kilometers per hour, and one jump jet was removed, reducing the
+jump capacity to 90 meters.
+As a modification of the Sparkman, it
+removes two medium lasers, adds two heat sinks, and adds a PPC in the
+right hand. This simple modification drastically changed the
+Telespark's role from scout to hunter.
+Due to it's low speed, it's
+best used in sniping or ambushes.
+Despite the efforts of the heat
+sinks to eliminate heat, it's either the PPC or the Medium Lasers
+that is used, for otherwise, it will overheat.
+This matters little,
+since the PPC's mininum range is covered by the Medium Lasers, therby
+creating a balanced cooling.
+Deployment:
+It's low cost and easy repairing, due to it being built out of
+nearly the same parts from the Sparkman, made it popular alongside
+the Sparkman.
+Known Variants:
+Like the Sparkman, there are no official modifications, but it's
+easily-changed materials makes it a hot spot for scavenged parts.
+TSK-1T Telespark
+Technology Base: - Inner Sphere - Level 1
+Equipment                                                Mass
+Internal Structure:                                      3.5
+Engine:                140                                 5
+Walking MP:         4
+Running MP:         6
+Jumping MP:         3
+Heat Sinks:            16                                  6
+Gyro:                                                      2
+Cockpit:                                                   3
+Armor Factor:          80                                  5
+Internal          Armor
+Structure          Value
+Head                    3                6
+Center Torso           11               13
+Center Torso(rear)                       7
+R/L Torso               8                8
+R/L Torso(rear)                          6
+R/L Arm                 6                5
+R/L Leg                 8                8
+Weapons and Ammo                     Location   Critical  Tonnage
+PPC                                     LA          3        7
+Medium Laser                            LT          1        1
+Jump Jet                                LL          1      0.5
+Jump Jet                                RL          1      0.5
+Medium Laser                            RT          1        1
+Jump Jet                                CT          1      0.5
+User Reviews
+5/6/2011
+Lycaon
+Being that it is so slow for being such a small machine, I would be in favor of dropping two heatsinks in favor of an additional JJ and lots more armor. Its slow speed and light armor allotment dont allow for it to stand up long in a fight even against other light mechs that can take advantage of the minimum range of the PPC.
+5/6/2011
+Donteras
+I do hate slow light 'mechs. For a level 1, tho, it's probably pretty good.
+5/6/2011
+Ice Hellion
+A competitor of the Panther.
+It has quite a punch but is really lacking in speed (a common problem with lvl 1 tech since you can't have everything).
+5/6/2011
+Warhawk
+Reminds me a bit of a lighter Vindicator. Some hefty firepower for a light 'Mech, but a bit too slow (albeit fairly equal to a Panther though in ground speed).
+Another good design.
+5/6/2011
+mik
+Jeebuz, creating L1 is so hard. Too easy to make critical mistakes. Oh well.

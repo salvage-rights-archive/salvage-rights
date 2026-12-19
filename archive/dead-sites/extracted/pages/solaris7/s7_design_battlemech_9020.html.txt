@@ -1,0 +1,264 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9020
+WAYBACK CAPTURE: 20071014094517
+FILE: pages/solaris7/s7_design_battlemech_9020.html
+TITLE: Mongoose A-2
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9020
+MONDAY, SEPTEMBER 24, 2007
+UPDATE: 9/24/2007
+40 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9020]
+|
+Mongoose A-2 |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+25 Tons |
+Designer: |
+TechWarrior |
+Armory: |
+Skilpadde Armory Inc. |
+|
+Faction Availability |
+|
+Outworlds Alliance |
+Periphery |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE AUGUST 17, 2890 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model:     Mongoose A-2
+Tech:   Inner Sphere / 2750
+Config:         Biped BattleMech
+Rules: Level 2, Standard design
+Mass:   25 tons
+Chassis:        Kell/D Standard
+Power Plant:    200 VOX XL XL Fusion
+Walking Speed: 86.4 km/h
+Maximum Speed: 129.6 km/h
+Jump Jets:      None
+Jump Capacity: 0 meters
+Armor Type:     Mitchell GA3 Ferro-Fibrous
+Armament:
+1 Medium Laser
+1 Small Pulse Laser
+1 Large Laser
+1 Beagle Active Probe
+Manufacturer:   Diplan Mechyards
+Location:     Ozawa
+Communications System:   Sony MST-15
+Targeting & Tracking System:   Beagle Active Probe
+------------------------------------------------------------------------------
+==Overview:==
+Two modified Mongoose MON-67's were given to the planet Ferris as gifts when
+formal relations were agreed upon between Ferris and it's trading partners
+(five planets in Ferris sphere of influence) and the Taurian Concordat. This
+was and unusual move by both parties as Ferris had never signed an agreement
+with any power larger than itself. Ferris part of the agreement would be to
+allow Taurian Concordat cadets to attend the new MechWarrior University that
+was to be built on Ferris. This was supposed to be for Outworlds Alliance
+cadets, but it was never specifically stated and as the Outworlds Alliance had
+several treaties already in place with the Taurian Concordat there was not a
+lot of objecting to the exchange even from the central government on
+Alpheratz.
+The MON-67's came in their original configurations except the engines had been
+replaced with VOX models. They both had a BAP, two Medium lasers and one small
+laser.
+It was the Kell/D chassis and the Mitchell GA3 Ferro-Fibrous Armor that held
+the interest of Skilpadde Armory Inc. the only armory on Ferris.
+After months of study it was determined that the armor could be duplicated on
+Ferris. Nissan could not duplicate the engine on the planet Praxton that
+supplied the majority of fusion engines to Skilpadde Armory. They could supply
+a Nissan fusion power plant that was the equal if not better than the VOX 225.
+This would call for field trials using two of each, as Skilpadde was currently
+producing their version of the MON-67 they would simply mount two new Mechs
+with the Nissan 200 XL Fusion.
+The trials lasted only a week and it was found that Nissan was not just
+bragging. They did have a superior product that also was cheaper.
+It was at that point the military stepped in and asked for a Mongoose with a
+large laser in one arm. Pirates were learning to use heavier Mechs with larger
+engines and fewer weapons systems to raid. They seemed to be using heavier
+weapons systems on the larger Mechs and teaming with light Mechs for close in
+fighting against lighter Mechs.
+It was decided that if a Mongoose could carry a Large Laser to hit at a
+distance along with its superior speed it could possibly delay the raiders
+until heavier units arrived or enough Light Mechs could be assembled to
+dissuade the invaders.
+==Capabilities:==
+The cooling jacket issue on the MON-66 had been corrected on the MON-67 this
+modification would be of great value to further Mongoose production. The new
+XL engines were also a major assistance with the weight issue, though these
+were not in great supply in the Outworlds Alliance and were an added expense.
+These changes would allow the addition of the Large Laser.
+The final configuration was one Large Laser, one Medium Laser, and one Small
+Pulse Laser. The Small Pulse Laser was a favorite of the Ferris MechWarriors
+for use against light vehicles and infantry. As heat was no longer an issue
+and do to the number of times one could fire the lasers before heating the
+cockpit a pulse laser would not be an issue. Thou few Mechs would be produced
+with the Pulse Laser due to cost and availability. Twelve Mongooses would be
+produced in this variant; the rest would be produced with a Large Laser and
+three Medium Lasers. As long as enough Medium Lasers were available.
+==Battle History:==
+The Mongoose A-2 saw its first action as expected against Pirates in 2890 on
+the planet of Ferris. Once again the raiders came in search of food, as this
+was harvest season in the northern hemisphere of the planet they were
+expected. Thou the raids had not been as numerous in recent years. It was
+believed that the pirates had been raiding in the Federated Suns as once again
+the Great Houses were at war and didn't have the time or the resources to deal
+with pirates unless they became to bold; which few would do.
+Raiding planets in the Outworlds Alliance was generally safer and easier but
+the rewards were less, with the exception of slaves and foodstuffs.
+The raiders were able to land nearly undetected; it wasn't until they were
+entering the atmosphere of Ferris that they were detected. Units were
+dispatched to the general landing area that was plotted.
+One lance of the new A-2s where on temporary duty in the area due to the
+harvest being brought in from the fields. It had been determined long before
+that the raiders would most likely raid at this time.
+The A-2s were the 14th Light Mech Lance; two mixed lances of the 4th Mech
+Company, which had two Griffin A-1s and two Warhammer W6 E-1s, supported them.
+Four Stinger RF-1s rounded out the company.
+The Mongoose lance watched as the raider dropship landed and reported the
+coordinates, and then moved in to make a closer inspection of what forces were
+being deployed.
+Captain Jack Brenner reported six Wasps, and two Orion's as the Mech escort
+along with twelve heavy tracked carriers with approximately two hundred
+infantry.
+It was decided the Mongoose lance would try to draw off the Wasps in a running
+battle hopefully to run into the on coming Stingers. The Orion's were in the
+middle of the convoy with three Wasps out front in a screen and three in the
+back as rear guard.
+Captain Brenner hit the lead Wasp with his second shot of his large laser
+melting some armor, but as much as they tried they ended up settling for long
+distance shots as the raiders would not break formation. Instead the Orion's
+traded places with the Wasps and returned fire. Their PPC's out ranged the
+Mongoose large lasers so the Captain Brenner split his lance and used the
+mobility he had over the Orion's to attack the convoy vehicles and Wasps from
+a distance staying away from the Orion's.
+In the hour-long battle that the Mongoose lance fought alone they inflicted
+heavy damage on the convoy vehicles and two of the Wasps. As one Wasp was
+legged the Commander of the raiders decided enough was enough and ordered his
+convoy back to the dropship. Unfortunately the dropship was now under attack
+by aerospace fighters and was lifting off. The raiders could see the ride
+leaving. They turned to take out their vengeance on the lance that had
+hindered their raid. It was at that time the 4th Mech Company arrived. The
+ensuing battle lasted the rest of the afternoon with the Mongoose lance
+credited with three Wasps and an assist on one of the Orion's. In battle video
+it was later determined that the new Mongoose lance was well worth the time
+and C-Bills invested.
+==Variants:==
+The A-3 uses all Medium Lasers in place of the Large Lasers as components for
+the Large Laser is becoming almost impossible to purchase due to the wars in
+the Inner Sphere. While Skilpadde Armory can produce the components it has
+limited machinery with which to produce them.
+--------------------------------------------------------
+Type/Model:     Mongoose A-2
+Mass:   25 tons
+Equipment: Crits     Mass
+Int. Struct.:   43 pts Standard        0       2.50
+Engine:         200 XL Fusion         12       4.50
+Walking MP:    8
+Running MP:   12
+Jumping MP:    0
+Heat Sinks:      10 Double [20]        6        .00
+(Heat Sink Loc: 1 RA, 1 RT)
+Gyro:         4       2.00
+Cockpit, Life Supt., Sensors:         5       3.00
+Actuators: L: Sh+UA+LA+H     R: Sh+UA+LA+H     16        .00
+Armor Factor:    81 pts Ferro-Fibrous         14       4.50
+(Armor Crit Loc: 2 LA, 2 RA, 3 LT, 3 RT, 2 LL, 2 RL)
+Internal     Armor
+Structure    Value
+Head:       3            9
+Center Torso:       8 10
+Center Torso (Rear):   4
+L/R Side Torso:     6         8/8
+L/R Side Torso (Rear):       3/3
+L/R Arm:    4         7/7
+L/R Leg:    6       11/11
+Weapons and Equipment |
+Loc |
+Heat |
+Ammo    |
+Crits |
+Mass |
+1 Large Laser |
+LA |
+8 |
+|
+2 |
+5.00 |
+1 Medium Laser |
+RA |
+3 |
+|
+1 |
+1.00 |
+1 Small Pulse Laser |
+RA |
+2 |
+|
+2 |
+1.00 |
+1 Beagle Active Probe |
+CT |
+0 |
+|
+2 |
+1.50 |
+TOTALS
+|
+|
+13 |
+|
+63 |
+25.00 |
+Crits & Tons Left: |
+|
+|
+|
+15 |
+.00 |
+Calculated Factors:
+Total Cost:         3,535,416 C-Bills
+Battle Value 2:     749 (old BV = 663)
+Cost per BV2:       4,720.18
+Weapon Value:       385 / 385 (Ratio = .51 / .51)
+Damage Factors:     SRDmg = 12;   MRDmg = 5;   LRDmg = 0
+BattleForce2:       MP: 8,   Armor/Structure: 2/1
+Damage PB/M/L: 2/1/-,   Overheat: 0
+Class: ML;   Point Value: 8
+Specials: prb
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/29/2007 |
+|
+It is not the Mongoose but something else: a mix between the Hussar and the Mongoose maybe?
+It is a fast design (the no jump jet is a link with the original Mongoose) with quite a powerful bite.
+Nice headhunter.
+|
+Ironraven |
+0 |
+9/25/2007 |
+|
+Not a bad design, but the XL on a Mongoose doesn't delight. I see rear armour engine kills all over this thing. |
+Cowboy |
+4 |
+9/25/2007 |
+|
+Good solid design.
+I like it.
+Would have been a five if you could have figured out how to put jump jets on the thing.. Still nice work. |
+|

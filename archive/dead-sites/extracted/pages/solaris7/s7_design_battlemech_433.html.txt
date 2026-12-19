@@ -1,0 +1,182 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=433
+WAYBACK CAPTURE: 20071013225223
+FILE: pages/solaris7/s7_design_battlemech_433.html
+TITLE: Mauler MLR-1P
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #433
+WEDNESDAY, OCTOBER 27, 2004
+UPDATE: 10/27/2004
+156 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=433]
+|
+Mauler MLR-1P |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+90 Tons |
+Designer: |
+Lycaon |
+Armory: |
+Mech Origins Database |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MAY 9, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 270 |
+7.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+12 [24] |
+2T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+9 |
+16.5 |
+Head |
+3 |
+9 |
+Center Torso |
+29 |
+42/13 |
+L/R Torso |
+19 |
+26/9 |
+L/R Arm |
+15 |
+30 |
+L/R Leg |
+19 |
+35 |
+|
+Standard |
+Battle Value: |
+1331 |
+|
+C-Bill Cost: |
+18,156,300 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+PPC |
+LA |
+3 |
+7 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+1 |
+PPC |
+RA |
+3 |
+7 |
+1 |
+Double Heat Sink |
+RA |
+3 |
+1 |
+1 |
+LRM-15 |
+RT |
+3 |
+7 |
+1 |
+Ultra AC/2 |
+RT |
+3 |
+7 |
+2 |
+Ammo (LRM-15) 8 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Ammo (Ultra AC/2) 45 |
+RL |
+1 |
+1 |
+1 |
+LRM-15 |
+LT |
+3 |
+7 |
+1 |
+Ultra AC/2 |
+LT |
+3 |
+7 |
+2 |
+Ammo (LRM-15) 8 |
+LT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Ammo (Ultra AC/2) 45 |
+LL |
+1 |
+1 |
+|
+Totals |
+|
+32 |
+49 |
+|
+Overview: |
+See Mauler in 3050TRO |
+Capabilities: |
+The 1P model Mauler differs from the 1R model in three distinict ways. First standard armor is mounted, and in enough quantity to surpass the protection granted by the ferrofibrous armor of the original model. Second standard PPCs replace the originals ER large lasers, granting a better heatcurve and damage at the same range for just a couple tons more weight. Third a single Ultra AC2 replaces the paired cannons of the original, this upgrade gets the same performance by one cannon as by two of the standard at the same ranges. |
+Configuration / Variants: |
+This is a Varient for the Mauler MLR-1R |
+Battle History: |
+None |
+Deployment: |
+This Model is seeing deployment primarialy amoung DCMS troops. |
+|
+|
+|

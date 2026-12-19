@@ -1,0 +1,93 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=11409
+WAYBACK CAPTURE: 20090321155356
+FILE: pages/solaris7/s7_design_battlemech_11409.html
+TITLE: Shredder SRD-01
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #11409
+SUNDAY, MARCH 08, 2009
+48 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=11409 ]
+Shredder SRD-01
+Level: Custom Level 1 / 3025
+Technology: Inner Sphere  Biped
+Tonnage: 100 Tons
+Designer: Hexblade
+Armory: Guardian Research Institute
+Shredder SRD-01
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3024 |
+Extinct By: | Never |
+Chassis: | Unknown |
+Power Plant: | Unknown 300 Fusion Engine |
+Cruising Speed: | 32.25 km/h |
+Maximum Speed: | 53.75 km/h |
+Jump Jets: | Unknown |
+Jump Capacity: | 60 meters |
+Armor: | Unknown Standard |
+Armament: |
+4 Autocannon/5s |
+4 Medium Lasers |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+In 3022 GRI was approached by representaives from the Lyran Commonwealth's Quartermaster Corp. They were wanting a design that could be used to hold the center of a line, and provide cover fire for advancing units. The Shredder was GRI's answer.
+Capabilities
+At first GRI's designers were perplexed about how best to achieve the goals put to them. The first decision they made was that it would have to be an assault class, and would need to mount near maximum armor to best serve as a line holder. They also decided speed would not be a critical need. GRI determined that direct fire long range weapons were needed. To this affect the crew decided to mount 4 AC 5s. One of team thought the AC 2 might serve better, however teh Director emphatically told him "there is absolutely no way im putting a pop gun on any mech, let alone an assault". The desgin team also figured that since the mech would be holding the center of a line, they would have little time for reloads, therefore they gave the Shredder enough ammo for over 3 mins of continous fire. They then added 4 Medium Lasers to help protect it from the inevitable counter attacks that are typically launched at the center. Jump Jets were also added to give it more maneuverability. While not orginally designed for the role, the Shredder has also been shown to have some promise as an anti-aircraft weapon.
+Battle History
+As of yet, the designe has yet to see any major action. The only engagement they are known to have taken part in was on the Steiner-Kurita border. A Combine raiding force struck a minor planet defended by elements of the 6th Lyran Guard were on planet, with 2 of the SRD-01. 2 Kuritan companies enaged 2nd Company, 2nd Battalion of the 6th outside of the local spaceport. The fight lasted aproximately 5 mins, before the Kurita force was forced to withdraw by the arrival of reinforcments. 10 Kurita mechs where disabled, compared to only 6 fo the Lyran mechs. 1 of the Shredders was disabled when its gyro was shot out, however the 2 mechs accounted for 4 kills between each other.
+Deployment
+10 of these designs have been produced and shipped to the Lyran Commonwealth. 8 of them have been shipped to the various Lyran Guard units, adn 2 have been attached to the 2nd Royal Guard Regiemnt, currently stationed on Tharkad. 4 more have been ordered by the LC Quartermaster, and talks have been opened with Defiance to produce the design, if the LC decides it wants to mass produce them.
+Known Variants
+There has been talk of replacing the autocannons with 2 ppcs and 2 large lasers. However, nothing has been put on paper yet, and several of the designer are worried about the heat this variant might generate.
+Technology Base: | Inner Sphere | 100 tons |
+Chassis Config: | Biped | Cost: | 9,268,000 C-Bills |
+BV2: | 1,798 | Tech Rating/Era Availability: | D/X-E-D |
+|
+Equipment | | | Mass |
+Internal Structure: | | 10.0 |
+Engine: | 300 | Fusion Engine | 19.0 |
+Walking MP: | 3 |
+Running MP: | 5 |
+Jumping MP: | 2 Standard |
+Jump Jet Locations: 1 LL, 1 RL | 4.0 |
+Heat Sinks: | 13 - Single (12 in engine) | 3.0 |
+Heat Sink Locations: 1 RL |
+Gyro: | Standard | 3.0 |
+Cockpit: | Standard | 3.0 |
+Actuators: L: SH+UA+LA    R: SH+UA+LA |
+Armor: | 288 points - Standard | 18.0 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 31 | 47 |
+Center Torso (rear): | | 12 |
+R/L Torso: | 21 | 30 |
+R/L Torso (rear): | | 10 |
+R/L Arm: | 17 | 31 |
+R/L Leg: | 21 | 39 |
+Weapons and Ammo | Location | Criticals | Tonnage |
+Medium Laser | HD | 1 | 1.0 |
+Medium Laser | CT | 1 | 1.0 |
+Medium Laser | RT | 1 | 1.0 |
+Medium Laser | LT | 1 | 1.0 |
+Autocannon/5 | RA | 4 | 8.0 |
+Autocannon/5 | RA | 4 | 8.0 |
+Autocannon/5 | LA | 4 | 8.0 |
+Autocannon/5 | LA | 4 | 8.0 |
+@AC/5 (20) | RT | 1 | 1.0 |
+@AC/5 (20) | LT | 1 | 1.0 |
+@AC/5 (20) | RA | 1 | 1.0 |
+@AC/5 (20) | LA | 1 | 1.0 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+3/11/2009
+Ice Hellion
+Could it be the real origin of the Mauler?
+An interesting concept.
+I am not sure if I like it or not but I find this approach rather interesting.
+Nice job.

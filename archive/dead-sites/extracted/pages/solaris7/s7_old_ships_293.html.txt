@@ -1,0 +1,59 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=293
+WAYBACK CAPTURE: 20000610024035
+FILE: pages/solaris7/s7_old_ships_293.html
+TITLE: Yarrow Class Jumpship
+
+Yarrow Class Jumpship
+Designer: e-mail-removed
+Tech: Standard
+Introduced: 3058
+Mass: 600000 tons
+Length: 1000 meters
+Width: 500 meters
+Height: 300 meters
+Sail Diameter: 1200 meters
+Fuel: 150 tons
+Tons/Burn-day: 10
+Safe Thrust: 1
+Maximum Thrust:
+Sail Integrity: 10
+KF Drive Integrity: 15
+Heat Sinks:
+Structural Integrity: 15
+Armor
+Fore: 30
+Fore-Sides: 20
+Aft-Sides: 20
+Aft: 30
+No Weapons
+Cargo: 60 tons
+Bay 1:
+Cargo
+(1)
+1
+Door(s)
+Bay 2:
+Cargo
+(2)
+1 Door(s)
+Bay 3:
+Small Craft
+(3)
+2 Door(s)
+Dropship Capacity: 4
+Grav Deck: 1
+Escape Pods: 50
+Life Boats: 20
+Crew: 50
+Armament
+1 Extended Range Large laser, nose mounted
+2 Extended Range PPCs, Aft arc
+5 LRM missile launchers, front left and front right
+Notes: This ship is designed for both short-
+and long-range transport of troops, or
+any other passengers, from one star
+system to another.
+History: The GPL Transport Alpha was a totally
+original design based on some design
+schematics worked out shortly after the
+Battle of Tukayyid in 3052.

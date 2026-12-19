@@ -1,0 +1,119 @@
+SOURCE: http://www.solaris7.com:80/TRO/Aerospace/FighterInfo.asp?ID=36
+WAYBACK CAPTURE: 20050907162522
+FILE: pages/solaris7/s7_design_fighter_36.html
+TITLE: B-1 Lancer B-1TAR 1
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #36
+WEDNESDAY, APRIL 21, 2004
+218 DOWNLOADS
+B-1 Lancer B-1TAR 1 |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere Aerospace |
+Tonnage: |
+150 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+B-1 Lancer B-1TAR HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JANUARY 29, 3067 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: B-1 Lancer B-1TAR
+Tech: Inner Sphere / 3067
+Vessel Type: Aerodyne Small Craft
+Rules: Level 3, Standard design
+Rules Set: AeroTech2
+Mass: 200 tons
+Power Plant: Standard
+Safe Thrust: 3
+Maximum Thrust: 5
+Armor Type: Ferro-aluminum
+Armament:
+6 Small Pulse Laser
+4 Thunderbolt 20
+------------------------------------------------------------------------------
+==Overview:==
+The B-1 Lancer is a bomber.
+==Capabilities:==
+She carries point defense weapons to defend herself from enemy attacks and
+also thunder bolt 20 missile launchers 4 of them to take out enemy SAM and
+other defenses enroute to targets. To destroy her targets she carries up to 5
+tons of ordance inside her 2 massive bays. Anything from Arrow IV misisles to
+bombs can be used.
+==Battle History:==
+The 9th airwing assigned to support the 9th divisions efforts has 2 squadrons
+of 18 bombers. They provied thier worth in battle when they each fired 25
+arrow IV missiles at targets in a massive air assault on the capital. The
+bombers also at the time used the new ALCM which has a range of over 500
+miles.
+==Deployment==
+50 are currently being used.
+------------------------------------------------------------------------------
+Class/Model/Name: B-1 Lancer B-1TAR
+Mass: 200 tons
+Equipment: Mass
+Power Plant, Drive & Control: 39.00
+Thrust: Safe Thrust: 3
+Maximum Thrust: 5
+Structural Integrity: 5 5.00
+VSTOL Equipment: 10.00
+Total Heat Sinks: 11 Double 10.00
+Fuel & Fuel Pumps: 5.50
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 1.50
+Fire Control Computers: .00
+Food & Water: (20 days supply) .50
+Armor Type: Ferro-aluminum (104 total armor pts) 5.00
+Standard Scale Armor Pts
+Location: L / R
+Fore: 35
+Left/Right Wings: 26/26
+Aft: 17
+Cargo:
+Bay 1: Cargo (1) with 3 doors 5.00
+Crew and Passengers:
+1 Officers (0 minimum) 10.00
+2 Crew (2 minimum) 14.00
+2 Gunners (2 minimum) 14.00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+1 Small Pulse Laser Nose 3 -- -- -- 2 1.00
+1 Small Pulse Laser RW 3 -- -- -- 2 1.00
+1 Small Pulse Laser LW 3 -- -- -- 2 1.00
+2 Thunderbolt 20 RW 20 20 -- -- 16 30.00
+2 Thunderbolt 20 LW 20 20 -- -- 16 30.00
+Ammo (T-Bolt 20) 39 --- 13.00
+1 Small Pulse Laser RW(A) 3 -- -- -- 2 1.00
+1 Small Pulse Laser LW(A) 3 -- -- -- 2 1.00
+1 Small Pulse Laser Aft 3 -- -- -- 2 1.00
+1 Lot Spare Parts (0.75%) 1.50
+------------------------------------------------------------------------------
+TOTALS: Heat: 44 200.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 23,265,100 C-Bills
+Battle Value: 1,146
+Cost per BV: 20,301.13
+Weapon Value: 1,386 (Ratio = 1.21)
+Damage Factors: SRV = 46; MRV = 29; LRV = 0; ERV = 0
+Maintenance: Maintenance Point Value (MPV) = 2,166
+(520 Structure, 640 Life Support, 1,006 Weapons)
+Support Points (SP) = 6,077 (281% of MPV)
+BattleForce2: MP: 3, Armor/Structure: 3 / 0
+Damage PB/M/L: 5/4/-, Overheat: 2
+Class: DS; Point Value: 11
+|
+|
+|
+|
+|

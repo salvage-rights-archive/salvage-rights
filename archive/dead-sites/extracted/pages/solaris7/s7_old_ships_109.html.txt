@@ -1,0 +1,181 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=109
+WAYBACK CAPTURE: 20000621181448
+FILE: pages/solaris7/s7_old_ships_109.html
+TITLE: H.M.S Invincable Class Jumpship
+
+H.M.S Invincable Class Jumpship
+Designer: e-mail-removed
+Tech: Star League
+Introduced: 2750
+Mass: 100000 tons
+Length: 3000 meters
+Width: 2000 meters
+Height: 4000 meters
+Sail Diameter: 300 meters
+Fuel: 11000000000 tons
+Tons/Burn-day: 9999
+Safe Thrust: 800
+Maximum Thrust:
+Sail Integrity: 423
+KF Drive Integrity: 324
+Heat Sinks: 5000
+Structural Integrity: 500
+Armor
+Fore: 500
+Fore-Sides: 500
+Aft-Sides: 500
+Aft: 500
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+LRM |
+- |
+- |
+- |
+- |
+- |
+- |
+Aft |
+LRM |
+- |
+- |
+- |
+- |
+- |
+- |
+Aft |
+PPC |
+- |
+- |
+- |
+- |
+- |
+- |
+AL |
+Whale |
+- |
+- |
+- |
+- |
+- |
+- |
+AR |
+Whale |
+- |
+- |
+- |
+- |
+- |
+- |
+FL |
+NGauss |
+- |
+- |
+- |
+- |
+- |
+- |
+FR |
+NGauss |
+- |
+- |
+- |
+- |
+- |
+- |
+LBS |
+LBX |
+- |
+- |
+- |
+- |
+- |
+- |
+LW |
+AR10 |
+- |
+- |
+- |
+- |
+- |
+- |
+LWA |
+Barracuda |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+NPPC |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+NPPC |
+- |
+- |
+- |
+- |
+- |
+- |
+RBS |
+LBX |
+- |
+- |
+- |
+- |
+- |
+- |
+RW |
+AR10 |
+- |
+- |
+- |
+- |
+- |
+- |
+RWA |
+Barracuda |
+- |
+- |
+- |
+- |
+- |
+- |
+Cargo: 200 tons
+Bay 1:
+Fighters
+(500)
+20
+Door(s)
+Bay 2:
+BattleMechs
+(40)
+10 Door(s)
+Bay 3:
+Elementals
+(50)
+1 Door(s)
+Dropship Capacity: 40
+Grav Deck: 20
+Escape Pods: 5000
+Life Boats: 200
+Crew: 9000
+Armament
+***TOP SECRET INFORMATION***
+Notes: The ship has survived every attack and
+is the best ship that St have
+History: ***CONFIDENTIAL INFORMATION***

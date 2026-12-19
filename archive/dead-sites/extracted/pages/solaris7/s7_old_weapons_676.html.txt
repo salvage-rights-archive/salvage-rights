@@ -1,0 +1,73 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=676
+WAYBACK CAPTURE: 20001008201841
+FILE: pages/solaris7/s7_old_weapons_676.html
+TITLE: L.A.M. Conversion Equipment
+
+|
+Custom Weaponry |
+L.A.M. Conversion Equipment |
+ProtoMech |
+|
+L.A.M. Conversion Equipment Was origionaly designed during the days of the Fallen Sar Legue. It was a means whereby you could combine the best of the two worlds ('Mech/Aerospace)
+The equipment weighs one tenth of your overall tonnage and provides you with 30 fuel points. The Mechs walking mp is the thrust value when in Aerospace fighter mode.
+For more information see the Tactical Handbook or AeroTech.
+|
+|
+Notes:  Tactical Handbook
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+0 |
+0 |
+0 |
+|
+Weight: |
+mass*.10 |
+Heat: |
+0 |
+Damage: |
+0 |
+Criticals: |
+0 |
+Ammo: |
+0 |
+Warrior Reviews |
+Post Review |
+|
+J-doomferret-dragon
+8/12/00 11:55:59 AM |
+Rating 5
+|
+|
+Good idea I was planning to make it myself. |
+|
+|
+Crazy_Mike
+6/15/00 9:23:32 PM |
+Rating 3
+|
+|
+Have you taken into factor that the pilots might not like
+the sensato you get when trans forming? remember the EI
+system makes the pilot feel what the machine is going
+through. should require A skill roll or somthing to simulate
+what happens to the pilot.
+hehe, still, imagine what the pilot would say during
+transformation: "Oh, My Gawd, that felt Queer...hey, my legs
+are my arms now..cool..." |
+|
+|
+|
+Overall Rating
+4   |

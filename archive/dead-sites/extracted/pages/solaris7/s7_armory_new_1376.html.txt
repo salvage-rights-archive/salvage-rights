@@ -1,0 +1,453 @@
+SOURCE: http://www.solaris7.com/Armory/ArmoryInfo.asp?ID=1376
+WAYBACK CAPTURE: 20071011064208
+FILE: pages/solaris7/s7_armory_new_1376.html
+TITLE: TRO 2750
+
+|
+|
+Get Firefox Plugin |
+Why Donate?
+|
+Chat Now!
+TRO 2750
+CEO: FASA
+Location: Terra
+Founded: 1/5/2006
+Data Updated: 10/4/2007
+Description
+BattleMechs (20)
+Vehicles (18)
+Fighters (12)
+Spaceships (13)
+Battle Armor (0)
+ProtoMechs (0)
+Miniatures (0)
+In the year 2750, humanity was in the midst of a golden age. United under the interstellar government of the Star League, all mankind prospered and enjoyed an improved quality of life made possible by advances in technology, commerce, human rights, and the arts. Humanity had truly inherited the stars. But those same advances also carried a curse, for the engines of war from the Star League era possessed power unequalled in the Successor States today.
+BattleTech Technical Readout: 2750 provides illustrations, statistics, and other vital information about the BattleMechs, AeroSpace Fighters, Tanks and Hovercraft, Personal Equipment, and combat JumpShips of the Star League.
+EDITORS NOTE: TRO 2750 was the first publishing of what is now considered "Level 2" technology, as well as the first appearance of Warships. As a result, many of the designs published had either mistakes or variations from now accepted construction rules. An effort has been made here to strike a balance between being true to the original publishing and providing designs that are legal and within the current construction rules. Ask your GM if you plan on using these designs within your tournament or campaign.
+FINISHED
+Bugeye Surveillance Warship not included due to severe conflict with current construction rules.
+BattleMech |
+BattleMech Name |
+Tonnage |
+Technology |
+Level |
+TRO |
+Rvw |
+Mercury-MCY-99 |
+20 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Thorn-THE-N |
+20 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Mongoose-MON-66 |
+25 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Hermes-HER-1S |
+30 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Hussar-HSR-200-D |
+30 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Sentinel-STN-3L |
+40 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Wyvern-WVE-5N |
+45 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Crab-CRB-27 |
+50 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Kintaro-KTO-19 |
+55 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Champion-CHP-1N |
+60 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Lancelot-LNC25-01 |
+60 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Bombardier-BMB-12D |
+65 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Exterminator-EXT-4D |
+65 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Guillotine-GLT-3N |
+70 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Black Knight-BL6-KNT |
+75 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Flashman-FLS-8K |
+75 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Thug-THG-11E |
+80 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Crockett-CRK-5003-1 |
+85 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Highlander-HGN-732 |
+90 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+King Crab-KGC-000 |
+100 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Vehicle |
+Vehicle Name |
+Tonnage |
+Technology |
+Level |
+TRO |
+Rvw |
+Gabriel-[2750] |
+5 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Ripper-[2750] |
+10 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Beagle-[2750] |
+15 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Rotunda-[2750] |
+20 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Nightshade-[2750] |
+25 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Cyrano-[2750] |
+30 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Lightning-[2750] |
+35 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Zephyr-[2750] |
+40 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Chaparral-[2750] |
+50 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Kanga-[2750] |
+50 |
+Inner Sphere |
+3 |
+2750 |
+0 |
+Thor-[2750] |
+55 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Demon-[2750] |
+60 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Marksman-[2750] |
+65 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Magi-[2750] |
+70 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Burke-[2750] |
+75 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Fury-[2750] |
+80 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Rhino-[2750] |
+80 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Puma-[2750] |
+95 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Fighter |
+Fighter Name |
+Tonnage |
+Technology |
+Level |
+TRO |
+Rvw |
+Trident-TRN-3T |
+20 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Swift-SW-606 |
+25 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Spad-SPD-502 |
+30 |
+Inner Sphere |
+2 |
+2750 |
+1 |
+Zero-ZRO-114 |
+35 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Rogue-RGU-133E |
+40 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Tomahawk-THK-63 |
+45 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Hellcat II-HCT-213B |
+50 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Gotha-GTHA-500 |
+60 |
+Inner Sphere |
+2 |
+2750 |
+1 |
+Ironsides-IRN-SD1 |
+65 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Hammerhead-HMR-HD |
+75 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Rapier-RPR-100 |
+85 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Ahab-AHB-443 |
+90 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Spaceship |
+Spaceship Name |
+Tonnage |
+Technology |
+Level |
+TRO |
+Rvw |
+Confederate-[2750] |
+1,900 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Titan-[2750] |
+12,000 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Vincent Mk 39 (Corvette)-[2750] |
+420,000 |
+Inner Sphere |
+2 |
+2750 |
+1 |
+Essex (Destroyer)-[2750] |
+620,000 |
+Inner Sphere |
+2 |
+2750 |
+1 |
+Lola III (Destroyer)-[2750] |
+680,000 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Aegis (Heavy Cruiser)-[2750] |
+750,000 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Congress (Frigate)-[2750] |
+760,000 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Black Lion (Battlecruiser)-[2750] |
+810,000 |
+Inner Sphere |
+2 |
+2750 |
+1 |
+Sovetskii Soyuz (Heavy Cruiser)-[2750] |
+830,000 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Cameron (Battlecruiser)-[2750] |
+860,000 |
+Inner Sphere |
+2 |
+2750 |
+1 |
+Potemkin (Troop Cruiser)-[2750] |
+1,510,000 |
+Inner Sphere |
+2 |
+2750 |
+1 |
+Texas (Battleship)-[2750] |
+1,560,000 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+McKenna (Battleship)-[2750] |
+1,930,000 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Kelgarian Raptor |
+5 |
+9/7/2007 |
+|
+You have done a service to the BattleTech community posting these |
+|
+|
+Copyright © 2007 Solaris7 Industries.  All Rights Reserved |
+WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video
+and/or any proprietary material used in connection with the game Classic BattleTech . WizKids, LLC has granted permission to
+Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but
+does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever. |
+http://www.milonic.com

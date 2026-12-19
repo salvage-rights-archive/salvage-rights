@@ -1,0 +1,454 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<HTML>
+<HEAD>
+<TITLE>Solaris7 Vejut's mini pics Armory</TITLE>
+</HEAD>
+
+<meta NAME="description" CONTENT="Solaris7, The Gaming World: Information for Classic Battletech Communities">
+<meta NAME="keywords" CONTENT="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,clan,clans,federation,commonwealth,suns,
+lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,
+periphery,inner,sphere,merc,mercs,mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,myomer,castle,brian,fortress,cache,
+combat,first,lord,,timeline,exodus,breakthrough,consolidation,age,war,imperium,reunification,good,years,crisis,civil,succession,general,aleksandr,terra,
+precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,romano,duke,prince,hanse,victor,tukayyid,sun,tzu,possession,warlord,
+takashi,theodore,wardens,crusaders,dragoons,sharilar,mori,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game">
+<meta NAME="author" CONTENT="George 'Skyhigh' Blouin">
+<link REL="stylesheet" TYPE="text/css" HREF="/Includes/Solaris7.css">
+<script language="JavaScript">
+<!--
+/*HM_Loader.js
+* by Peter Belesis. v4.1 010821
+* Copyright (c) 2001 Peter Belesis. All Rights Reserved.
+*/
+
+   HM_DOM = (document.getElementById) ? true : false;
+   HM_NS4 = (document.layers) ? true : false;
+    HM_IE = (document.all) ? true : false;
+   HM_IE4 = HM_IE && !HM_DOM;
+   HM_Mac = (navigator.appVersion.indexOf("Mac") != -1);
+  HM_IE4M = HM_IE4 && HM_Mac;
+
+//4.1
+ HM_Opera = (navigator.userAgent.indexOf("Opera")!=-1);
+ HM_Konqueror = (navigator.userAgent.indexOf("Konqueror")!=-1);
+
+HM_IsMenu = !HM_Opera && !HM_Konqueror && !HM_IE4M && (HM_DOM || HM_NS4 || HM_IE4);
+
+HM_BrowserString = HM_NS4 ? "NS4" : HM_DOM ? "DOM" : "IE4";
+
+
+if(window.event + "" == "undefined") event = null;
+function HM_f_PopUp(){return false};
+function HM_f_PopDown(){return false};
+popUp = HM_f_PopUp;
+popDown = HM_f_PopDown;
+
+
+HM_GL_MenuWidth          = 200;
+HM_GL_FontFamily         = "Trebuchet MS,Arial";
+HM_GL_FontSize           = 10;
+HM_GL_FontBold           = false;
+HM_GL_FontItalic         = false;
+HM_GL_FontColor          = "#FFFFFF";
+HM_GL_FontColorOver      = "#000000";
+HM_GL_BGColor            = "#444444";
+HM_GL_BGColorOver        = "#D98200";
+HM_GL_ItemPadding        = 2;
+
+HM_GL_BorderWidth        = 1;
+HM_GL_BorderColor        = "#444444";
+HM_GL_BorderStyle        = "solid"; //"inset";
+HM_GL_SeparatorSize      = 1;
+HM_GL_SeparatorColor     = "#666666";
+
+HM_GL_ImageSrc = "/images/HM_Menus/HM_More_black_right.gif";
+HM_GL_ImageSrcLeft = "/images/HM_Menus/HM_More_black_left.gif";
+
+HM_GL_ImageSrcOver = "/images/HM_Menus/HM_More_white_right.gif";
+HM_GL_ImageSrcLeftOver = "/images/HM_Menus/HM_More_white_left.gif";
+
+HM_GL_ImageSize          = 5;
+HM_GL_ImageHorizSpace    = 5;
+HM_GL_ImageVertSpace     = 5;
+
+HM_GL_KeepHilite         = false;
+HM_GL_ClickStart         = true;
+HM_GL_ClickKill          = 0;
+HM_GL_ChildOverlap       = 0;
+HM_GL_ChildOffset        = 0;
+HM_GL_ChildPerCentOver   = null;
+HM_GL_TopSecondsVisible  = .2;
+HM_GL_ChildSecondsVisible = .2;
+HM_GL_StatusDisplayBuild = 0;
+HM_GL_StatusDisplayLink  = 1;
+HM_GL_UponDisplay        = null;
+HM_GL_UponHide           = null;
+
+//HM_GL_RightToLeft      = true;
+HM_GL_CreateTopOnly      = HM_NS4 ? true : false;
+HM_GL_ShowLinkCursor     = true;
+
+// the following function is included to illustrate the improved JS expression handling of
+// the left_position and top_position parameters
+// you may delete if you have no use for it
+
+function HM_f_CenterMenu(topmenuid) {
+	var MinimumPixelLeft = 0;
+	var TheMenu = HM_DOM ? document.getElementById(topmenuid) : HM_IE4 ? document.all(topmenuid) : eval("window." + topmenuid);
+	var TheMenuWidth = HM_DOM ? parseInt(TheMenu.style.width) : HM_IE4 ? TheMenu.style.pixelWidth : TheMenu.clip.width;
+	var TheWindowWidth = HM_IE ? document.body.clientWidth : window.innerWidth;
+	//return Math.max(parseInt((TheWindowWidth-TheMenuWidth) / 2),MinimumPixelLeft);
+	return parseInt(TheWindowWidth / 2 - 495 + 150);
+	//return Math.max(parseInt((TheWindowWidth/2-385) + 150),MinimumPixelLeft);
+}
+
+if(HM_IsMenu) {
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Arrays.js' TYPE='text/javascript'><\/SCR" + "IPT>");
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Script"+ HM_BrowserString +".js' TYPE='text/javascript'><\/SCR" + "IPT>");
+}
+
+//-->
+</script>
+<body background="/images/website/specback.gif" link="#00FF00" vlink="#33CC33" alink="#009900" text="#FFFFFF" bgcolor="#000000" marginheight="0" marginwidth="0" leftmargin="0" topmargin="0">
+<table border="0" cellpadding="0" cellspacing="0" width="990" align="center">
+  <tr>
+    <td colspan="2" align="center"><a HREF="/"><img SRC="/images/website/HeaderLeft6.gif" WIDTH="145" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderCenter.gif" WIDTH="480" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderRight7.gif" WIDTH="145" HEIGHT="100" BORDER="0"></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+	<table width="100%" BORDER="0" CELLPADDING="1" CELLSPACING="0" ALIGN="CENTER">
+    <form method="post" action="/Search.asp" id="form1" name="form1">
+      <tr>
+        <td><input TYPE="TEXT" NAME="SearchString" VALUE SIZE="15" STYLE="	WIDTH:100;
+						BACKGROUND:#444444;
+						BORDER-RIGHT:#222222 thin solid;
+						BORDER-LEFT:#222222 thin solid;
+						BORDER-TOP:#222222 thin solid;
+						BORDER-BOTTOM:#222222 thin solid;
+						FONT-FAMILY:Verdana;
+						HEIGHT:20px;
+						COLOR: #009900;">&nbsp;
+			<input TYPE="SUBMIT" VALUE="Go!" CLASS="Button" STYLE="	FONT-SIZE:8pt;
+						WIDTH:30px; 
+						HEIGHT:20px;" id="SUBMIT1" name="SUBMIT1"></td>
+      </tr>
+    </form>
+    </table>
+    <img border="0" src="/images/website/Nav-Top.gif" WIDTH="150" HEIGHT="25"><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu1',event)" onMouseOut="HM_f_PopDown('elMenu1')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Members.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu4',event)" onMouseOut="HM_f_PopDown('elMenu4')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Communications.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu6',event)" onMouseOut="HM_f_PopDown('elMenu6')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Armory.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu5',event)" onMouseOut="HM_f_PopDown('elMenu5')" onClick="return false">
+    <img border="0" src="/images/website/Nav-TechReadout.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu2',event)" onMouseOut="HM_f_PopDown('elMenu2')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Fiction.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu8',event)" onMouseOut="HM_f_PopDown('elMenu8')" onClick="return false">
+    <!--<a HREF="/Planets/PlanetList.asp">-->
+    <img border="0" src="/images/website/Nav-Planet.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu3',event)" onMouseOut="HM_f_PopDown('elMenu3')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Links.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Gallery/ImageList.asp">
+    <img border="0" src="/images/website/Nav-Gallery.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Files/Downloads/">
+    <img border="0" src="/images/website/Nav-Downloads.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/NewAdditions.asp">
+    <img border="0" src="/images/website/Nav-NewAdditions.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Projects/ProjectList.asp">
+    <img border="0" src="/images/website/Nav-Project.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu7',event)" onMouseOut="HM_f_PopDown('elMenu7')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Ladder.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <img border="0" src="/images/website/Nav-Bottom.gif" WIDTH="150" HEIGHT="25"><br>
+    
+    <br>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_new">	<input type="hidden" name="cmd" value="_xclick">	<input type="hidden" name="business" value="e-mail-removed">	<input type="hidden" name="no_note" value="1">	<input type="hidden" name="currency_code" value="USD">	<input type="hidden" name="tax" value="0">	<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but04.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">	</form>
+    <br>
+    <a href="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/CBT.gif" border=0></a>
+	<br><br>
+    <A HREF="http://www.battlecorps.com" target="_new"><img src="/Images/Sites/Battlecorps.gif" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/b_fix_fanpro.png" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/cbt20.gif" border=0></a>
+    </td>
+    <td valign="top" align="left">
+    
+    <a NAME="TopOfPage"></a><br>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="Header">Vejut's mini pics</TD>
+  </TR>
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="ColumnHeader">
+    <TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0 WIDTH=100%>
+      <TR>
+        <TD>
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Company President: </TD>
+		    <TD CLASS="ColumnHeader"><A HREF="/Members/MemberProfile.asp?ID=59">Vejut</A></TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Planetary Location: </TD>
+		    <TD CLASS="ColumnHeader"><A CLASS="NewsLink" HREF="../Planets/PlanetInfo.asp?ID=1">A Place</A></TD>
+		  </TR>
+		</TABLE></TD>
+		<TD VALIGN="TOP" WIDTH=50% ALIGN="RIGHT">
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Date Founded: </TD>
+		    <TD CLASS="ColumnHeader">3/12/2003</TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Last Update: </TD>
+		    <TD CLASS="ColumnHeader">3/12/2003</TD>
+		  </TR>
+		</TABLE></TD>
+	  </TR>
+	</TABLE></TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=2>
+    This armory just a drop-box to allow posting to the mini section....stupid delete button!</TD>
+  </TR>
+</TABLE>
+<BR>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=4 CLASS="Header">Miniature</TD>
+  </TR>
+
+  <TR>
+    <TD CLASS="ColumnHeader">Preview</TD>
+    <TD CLASS="ColumnHeader">Info</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">V</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">R</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=29';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=29"><IMG SRC="/Files/Members/59/Atlas.JPG" 
+    HEIGHT="157" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=29">Atlas</A> (Atlas)<BR>
+    Sorry for the crappy image.  My Atlas.  Note the rubble on the Hex base...only hex base I have!</TD>
+    <TD NOWRAP ALIGN="CENTER">256</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=30';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=30"><IMG SRC="/Files/Members/59/Beowulf.JPG" 
+    HEIGHT="118" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=30">Satyr Beowulf</A> (Beowulf)<BR>
+    one of my weirdo paintjobs (who am I kidding...they're all weird).  Beowulf that just seemed to work...maybe I shouldn't paint Warhammer mini's next to my mechs...</TD>
+    <TD NOWRAP ALIGN="CENTER">162</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=31';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=31"><IMG SRC="/Files/Members/59/Blitz.JPG" 
+    HEIGHT="209" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=31">Texas Blitz</A> (BTZ-3F Blitzkrieg)<BR>
+    A little blurry, but my favorite mech paintjob--my Flag Blitzkreig</TD>
+    <TD NOWRAP ALIGN="CENTER">169</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=32';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=32"><IMG SRC="/Files/Members/59/Nightstar.JPG" 
+    HEIGHT="94" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=32">Nightstar</A> (Custom Miniature)<BR>
+    Tigerstriped Nightstar...not much more to say.</TD>
+    <TD NOWRAP ALIGN="CENTER">141</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=33';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=33"><IMG SRC="/Files/Members/59/talon.JPG" 
+    HEIGHT="112" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=33">Talon</A> (Custom Miniature)<BR>
+    Vejut's incredible Suicidal Talon--keep these things on my computer box, and this one keeps jumping.  Notice the crappy job of blending colors.</TD>
+    <TD NOWRAP ALIGN="CENTER">127</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=201';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=201"><IMG SRC="/Files/Members/59/mech_and_tank.JPG" 
+    HEIGHT="93" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=201">Confederate Flag Blitzkreig-Rear Veiw</A> (Custom Miniature)<BR>
+    Shot of the back of my other Flag Blitzkreig, with the same alacorn.  Autobalanced because it was a tad dark, thus the grainyness.</TD>
+    <TD NOWRAP ALIGN="CENTER">106</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=202';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=202"><IMG SRC="/Files/Members/59/King_Crab_pic_2.JPG" 
+    HEIGHT="62" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=202">Knights of Mars King Crab</A> (Custom Miniature)<BR>
+    Yep...Knights aren't dead yet...Painted this when they were the new big thing....</TD>
+    <TD NOWRAP ALIGN="CENTER">129</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=203';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=203"><IMG SRC="/Files/Members/59/Kingcrab_rear.jpg" 
+    HEIGHT="94" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=203">Rear veiw, KOM King Crab</A> (KGC-000 King Crab)<BR>
+    Same as above, only from the back.</TD>
+    <TD NOWRAP ALIGN="CENTER">140</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=204';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=204"><IMG SRC="/Files/Members/59/Ensamble_mechs.jpg" 
+    HEIGHT="42" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=204">3 of Vejut's mechs</A> (Custom Miniature)<BR>
+    Grainy rear shots of my Nightstar, Confederate Flag Blitzkreig, and King Crab, with a Goblin IFV in the forground.</TD>
+    <TD NOWRAP ALIGN="CENTER">95</TD>
+    <TD NOWRAP ALIGN="CENTER">2</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=263';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=263"><IMG SRC="/Files/Members/59/Blitz_and_Tank_2.JPG" 
+    HEIGHT="88" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=263">Blitzkreig and Alacorn</A> (Custom Miniature)<BR>
+    Two of my miniatures, again.  This time the Blitzkreig is in decent focus--just note, those white stripes are actually silver.</TD>
+    <TD NOWRAP ALIGN="CENTER">102</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=264';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=264"><IMG SRC="/Files/Members/59/Leopard_Catapult.JPG" 
+    HEIGHT="171" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=264">Catty Pult</A> (Catapult)<BR>
+    Leopard paint scheme on a Catapult.  Probably the best painted of my models technically.</TD>
+    <TD NOWRAP ALIGN="CENTER">215</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=265';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=265"><IMG SRC="/Files/Members/59/Tiger_Thug.JPG" 
+    HEIGHT="103" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=265">Thug</A> (THG-11E Thug)<BR>
+    Another cat patterned mech, this one a Thug with tigerstripes.</TD>
+    <TD NOWRAP ALIGN="CENTER">202</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=266';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=266"><IMG SRC="/Files/Members/59/two_tanks.JPG" 
+    HEIGHT="40" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=266">Goblin tanks</A> (Goblin Infantry Support Vehicle)<BR>
+    Two blue goblins--you can't see it too well, but that's a steer skull in silver on the top front grille...</TD>
+    <TD NOWRAP ALIGN="CENTER">243</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=267';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=267"><IMG SRC="/Files/Members/59/mad_sag.JPG" 
+    HEIGHT="117" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=267">Mad Sagitaire</A> (SGT-8R Sagittaire)<BR>
+    Ugly little Saggitaire in green Tigerstripe cammo, and a big learing mouth over the cockpit.</TD>
+    <TD NOWRAP ALIGN="CENTER">262</TD>
+    <TD NOWRAP ALIGN="CENTER">2</TD>
+  </TR>
+
+</table>
+
+<BR>

@@ -1,0 +1,203 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10008
+WAYBACK CAPTURE: 20080531171654
+FILE: pages/solaris7/s7_design_battlemech_10008.html
+TITLE: Battlemaster BLR-3D
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10008
+WEDNESDAY, MAY 21, 2008
+UPDATE: 5/28/2008
+94 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10008]
+Battlemaster BLR-3D |
+Level: |
+Custom
+Level 3
+/ 3067 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+85
+Tons |
+Designer: |
+User B.
+|
+Armory: |
+Anti-Clan Technologies
+|
+|
+Faction Availability |
+|
+Barber´s Marauders IIS |
+Mercenary |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE AUGUST
+16, 3067 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 340 |
+27T |
+Gyro: |
+Standard |
+4T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+20  |
+10T |
+|
+13 in Engine |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Heavy Ferro-Fibrous |
+Tons |
+8.5 |
+13.5 |
+Head |
+3 |
+9 |
+Center Torso |
+27 |
+34/20 |
+L/R Torso |
+18 |
+21/15 |
+L/R Arm |
+14 |
+28 |
+L/R Leg |
+18 |
+36 |
+|
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+PPC |
+RA |
+3 |
+7 |
+1 |
+SRM-6 |
+LT |
+2 |
+3 |
+2 |
+Ammo (SRM-6) 15 |
+LT |
+2 |
+2 |
+3 |
+Medium Laser |
+RT |
+3 |
+3 |
+3 |
+Medium Laser |
+LT |
+3 |
+3 |
+1 |
+Machine Gun |
+LA |
+1 |
+0.5 |
+1 |
+Ammo (Machine Gun) 100 |
+LT |
+1 |
+0.5 |
+4 |
+Heat Sink |
+LT |
+4 |
+4 |
+3 |
+Heat Sink |
+RA |
+3 |
+3 |
+|
+Totals |
+|
+22 |
+19 |
+Overview: |
+In real life, this is the 'Mech of my character in PoD's Dark Star RP.
+(Start Role Play)
+In 3065, during the Jade Falcon incursion, Barber's Marauder IIs was destroyed.  Bagura Lee was its only survivor.  He evaded detection by the Falcons for two months before the Falcons withdrew under the Blair Atholl agreement.  He then decided to find a replacement for his beloved Marauder II.
+Two Years Later
+Hanger 51, Galaport, Galatea
+"What is this piece of crap?"
+"This was a BLR-1G Battlemaster.  It's been in this warehouse for, oh, 200 years.  Sure, it needs a patchjob on the armor and one machine gun's barrel and firing mechanism is kaput, but it otherwise runs fine."
+"So, how much?" asked Bagura Lee with a sigh.
+"Six-and-a-half mil.  Take it or leave it."
+Bagura sighed and fished around in his pocket.  "Here," he said, putting his credit card into the salesman's card-reader.  He muttered so low that a human coudn't hear, "Three-and-a-half million C-Bills left to repair this piece of junk."
+"Have a nice day, sir."
+Bagura left the Hanger and walked around the merchants' sector of Galaport in a huff.  The "patchjob on the armor" the salesman has talked about was complete armor overhaul.  What hadn't been blown off by combat had been mostly rusted away by time.  He was mooding over this when he looked up and saw a sign reading:
+Heavy Ferro-Fibrous Armour
+Only 2000 C-Bills per ton
+Plus 5% Tax
+Intrigued, Bagura wandered to the J-27 that had the sign attached.  On the trailer were piled sheets of armor.  By this time, Bagura had made it to the J-27 and saw that the ammunition section was also piled high with armor plates.  Bagura guessed a combined amount of armor of 60 tons.  He noticed that the cab was enlarged at the cost of the machine guns and that it had been converted into a two-person confer-ence room.  And the door was open.  Bagura went in.  Immediately, he saw an Amazon, of sorts.  The sales representative this time was a woman who had to be 6-foot, 200 pounds, (pure muscle, Bagura noticed) easily.
+"Is the deal posted on the sign out there for real?"
+"Sure is."
+"How much do you have?"
+"85 tons."
+Bagura did some quick calculations and found he could get just under 81 tons of Heavy Ferro for 170000 C-Bills at the price she was offering.  That amount of armor would be able to armor the old wreck of a BLR some eight times over, except for the head on the eigth repair.
+"I would like 170000 C-Bills' worth, please."
+"How about I round that off to 81 tons and shave the resulting hundred C-Bills off to be payed off later?"
+"That would be perfect."  And they shook hands.  "What's your name?"
+"Deborah Sue Morgassae Temple."
+"I'll try to remember that."
+And Bagura continued on.
+|
+Capabilities: |
+Bagura Lee bought the rusted out husk of the BLR on Galatea, the Mercenary's Star.  It was in deplorable shape.  All but a half-ton of the armor was either blown or rusted away.  One machine gun was rusted out, the other had a rusted firing pin.  The SRM reloads had fallen out through a rusted ammo-bay door (the warheads had gone "dud" from age).  The PPC had a damaged ion streamer unit.  Most of the lasers had broken focusing lenses.  And the fusion engine shielding was cracked and rusted.  It took Bagura months and 333000 C-Bills to bring the old BLR back as close to original specifications as possible.  First, he had the PPC, salvagable machine gun, ammo bay door, and the forward-firing lasers repaired.  The fusion engine was replaced with a brand new version.  He then had the rear-firing lasers (somehow undamaged) flipped to the front.  The SRM ammo bay was reloaded and doubled in size.  The dead machine gun was removed as was a half-ton of ammo.  Third, all the armor that was left, and the diamond weave that was left after the rusted armor plate dropped off, was removed.  The two priciest parts of the repair process were the replacement of the engine and the re-forming of the armor to fit the BLR frame.  To make sure that he would not have to go throught the reforming process again, he formed all 81 tons on the spot.  The weight savings totalled up to enough for more heat sinks, raising the total to twenty, enough to run and fire all the lasers and the machine gun without overheat.  One stroke of luck that saved him over 3000 C-Bills was that the original HartfordCo COM 4000 communications system was still there, though the targeting system wasn't.  At the cost of 6000 C-Bills, Bagura bought the top of the line targeting system, the DLK Type Phased Array Sensors.  The battle capacity of the old BLR was increased by at least 50%. |
+Battle History: |
+Pending |
+Deployment: |
+The only version occasion of this BattleMech is in the private hands of Bagura Lee, who is working freelance to recoup his losses from buying and repairing this 'Mech. |
+|
+User Reviews
+Design Updated on 5/28/2008 3:14:59 PM
+5/25/2008
+Prime
+Better heat handling always makes for better mechs.
+So what's the story behind it? it's got some highly advanced armor, but no other toys over tech 1 that you usually see, like DHS, Endosteel, ER or Streak.
+5/22/2008
+User B.
+Thanks, Ice. I don't have an editor program, so I just accept whatever comes out of the "Post Standard BattleMech" sections.
+5/22/2008
+Ice Hellion
+There seems to be a slight mistake: the Gyro should weight 4 tons and not 3.5 tons.
+More armour and a little more Heat Sinks makes it slightly better than the original.

@@ -1,0 +1,652 @@
+SOURCE: http://www.solaris7.com/Armory/ArmoryInfo.asp?ID=592
+WAYBACK CAPTURE: 20071011064019
+FILE: pages/solaris7/s7_armory_new_592.html
+TITLE: TRO 3067
+
+|
+|
+Get Firefox Plugin |
+Why Donate?
+|
+Chat Now!
+TRO 3067
+CEO: FanPro
+Location: Terra
+Founded: 12/12/2003
+Data Updated: 10/4/2007
+Description
+BattleMechs (44)
+Vehicles (16)
+Fighters (16)
+Spaceships (22)
+Battle Armor (0)
+ProtoMechs (0)
+Miniatures (0)
+In the savage FedCom Civil War that rocked the Lyran Alliance and the Federated Commonwealth for the past five years, new machines of war have been rapidly tested and put in the field to help turn the tide of battle in each faction's favor. The Clans and other Houses have also been busy, as the internal and external conflicts drive the rapid deployment of new military hardware.
+Classic BattleTech Technical Readout: 3067 provides descriptions, game statistics and illustrations for new BattleMech and vehicle designs. It finally unveils the next generation of Inner Sphere aerospace fighters and OmniFighters, as well as the Clan's second-line fighters. A handful of Dropships are also premiered. This technical readout includes those designs previously published in the Field Manual series.
+All 'Mechs, vehicles, fighters, dropships, and warships contained within are official versions and may be used in any tournament and/or sanctioned matches.
+FINISHED
+BattleMech |
+BattleMech Name |
+Tonnage |
+Technology |
+Level |
+TRO |
+Rvw |
+Solitaire-2nd line |
+25 |
+Clan |
+2 |
+3067 |
+1 |
+Hellion-Omni |
+30 |
+Clan |
+2 |
+3067 |
+0 |
+Spirit-2nd Line |
+35 |
+Clan |
+2 |
+3067 |
+0 |
+Lobo-2nd Line |
+40 |
+Clan |
+2 |
+3067 |
+0 |
+Pinion-2nd Line |
+45 |
+Clan |
+2 |
+3067 |
+0 |
+Rabid Coyote-2nd Line |
+55 |
+Clan |
+2 |
+3067 |
+0 |
+Hellfire-2nd Line |
+60 |
+Clan |
+2 |
+3067 |
+0 |
+Arcas-2nd Line |
+65 |
+Clan |
+2 |
+3067 |
+0 |
+Bowman-2nd Line |
+70 |
+Clan |
+2 |
+3067 |
+0 |
+Burrock-2nd Line |
+75 |
+Clan |
+2 |
+3067 |
+0 |
+Blood Kite-2nd Line |
+85 |
+Clan |
+2 |
+3067 |
+0 |
+Mad Cat Mk II-2nd Line |
+90 |
+Clan |
+2 |
+3067 |
+0 |
+Scylla-2nd Line |
+100 |
+Clan |
+2 |
+3067 |
+0 |
+Red Shift-RDS-2A |
+20 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Brigand-LDT-1 |
+25 |
+Inner Sphere |
+2 |
+3067 |
+1 |
+Anubis-ABS-3L |
+30 |
+Inner Sphere |
+2 |
+3067 |
+2 |
+Osiris-OSR-3D |
+30 |
+Inner Sphere |
+2 |
+3067 |
+1 |
+Razorback-RZK-9S |
+30 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Gurkha-GUR-2G |
+35 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Stiletto-STO-4A |
+35 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Chimera-CMA-1S |
+40 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Sha Yu-SYU-2B |
+40 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Bloodhound-B1-HND |
+45 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Blue Flame-BLF-21 |
+45 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Hellspawn-HSN-7D |
+45 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Tessen-TSN-1C |
+50 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Uziel-UZL-3S |
+50 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Cronus-CNS-5M |
+55 |
+Inner Sphere |
+2 |
+3067 |
+3 |
+Lightray-LGH-4W |
+55 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Hyena-HYN-4A |
+55 |
+Inner Sphere |
+3 |
+3067 |
+4 |
+Argus-AGS-4D |
+60 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Ninja-To-NJT-2 |
+65 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Verfolger-VR5-R |
+65 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+No-Dachi-NDA-1K |
+70 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+White Flame-WHF-3B |
+70 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Lao Hu-LHU-2B |
+75 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Perseus-P1 |
+75 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Thanatos-TNS-4S |
+75 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Legacy-LGC-01 |
+80 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Templar-TLR1-O |
+85 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Akuma-AKU-1X |
+90 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Sagittaire-SGT-8R |
+95 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Fafnir-FNR-5 |
+100 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Vanquisher-VQR-2A |
+100 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Vehicle |
+Vehicle Name |
+Tonnage |
+Technology |
+Level |
+TRO |
+Rvw |
+Hephaestus Scout Tank-[3067] |
+30 |
+Clan |
+2 |
+3067 |
+0 |
+Tyr Infantry Support Tank-[3067] |
+45 |
+Clan |
+2 |
+3067 |
+0 |
+Enyo Strike Tank-[3067] |
+55 |
+Clan |
+2 |
+3067 |
+0 |
+Shoden Assault Vehicle-[3067] |
+70 |
+Clan |
+2 |
+3067 |
+0 |
+Morrígú Fire Support Vehicle-[3067] |
+80 |
+Clan |
+2 |
+3067 |
+0 |
+Heimdall Ground Monitor Tank-[3067] |
+95 |
+Clan |
+2 |
+3067 |
+0 |
+Minion Advanced Tactical Vehicle-[3067] |
+20 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Main Gauche Light Support Tank-[3067] |
+30 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Stygian Strike Tank-[3067] |
+40 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Glaive Medium Tank-[3067] |
+45 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Musketeer Hover Tank-[3067] |
+50 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Morningstar City Command Vehicle-[3067] |
+60 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Manteuffel Attack Tank-[3067] |
+70 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Fortune Wheeled Assault Vehicle-[3067] |
+80 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Glory Heavy Fire Support Vehicle-[3067] |
+85 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Ajax Assault Tank-[3067] |
+90 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Fighter |
+Fighter Name |
+Tonnage |
+Technology |
+Level |
+TRO |
+Rvw |
+Chaeronea-[3067] |
+25 |
+Clan |
+2 |
+3067 |
+0 |
+Issus-[3067] |
+40 |
+Clan |
+2 |
+3067 |
+0 |
+Tyre-[3067] |
+55 |
+Clan |
+2 |
+3067 |
+0 |
+Ammon-[3067] |
+65 |
+Clan |
+2 |
+3067 |
+0 |
+Xerxes-[3067] |
+85 |
+Clan |
+2 |
+3067 |
+0 |
+Hydaspes-[3067] |
+95 |
+Clan |
+2 |
+3067 |
+0 |
+Corax-CX-0 |
+30 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Dagger-DAR0-1 |
+45 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Lancer-LX-2 |
+50 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Defiance-DFC-O |
+55 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Oni-ON-1 |
+55 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Troika-CMT-3T |
+65 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Tatsu-MIK-O |
+70 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Huscarl-HSCL-1-O |
+75 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Shiva-SHV-O |
+85 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Eisensturm-EST-O |
+95 |
+Inner Sphere |
+2 |
+3067 |
+1 |
+Spaceship |
+Spaceship Name |
+Tonnage |
+Technology |
+Level |
+TRO |
+Rvw |
+Arcadia-[3067] |
+3,000 |
+Clan |
+2 |
+3067 |
+0 |
+Mercer-[3067] |
+4,500 |
+Clan |
+2 |
+3067 |
+0 |
+Outpost-[3067] |
+7,000 |
+Clan |
+2 |
+3067 |
+0 |
+Carrack (Transport)-[3067] |
+300,000 |
+Clan |
+2 |
+3067 |
+0 |
+Conqueror (Battlecruiser/Carrier)-[3067] |
+780,000 |
+Clan |
+2 |
+3067 |
+0 |
+Leviathan (Heavy Transport)-[3067] |
+2,400,000 |
+Clan |
+2 |
+3067 |
+0 |
+Merlin-[3067] |
+2,500 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Union-X-[3067] |
+3,700 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Assault Triumph-[3067] |
+8,000 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Overlord A3-[3067] |
+9,700 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Nekohono'o-[3067] |
+16,000 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Conquistador-[3067] |
+17,400 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Zechetinu (Corvette)-[3067] |
+180,000 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Inazuma (Corvette)-[3067] |
+200,000 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Tatsumaki (Destroyer)-[3067] |
+520,000 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Dante (Frigate)-[3067] |
+610,000 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Eagle (Frigate)-[3067] |
+630,000 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Avalon (Cruiser)-[3067] |
+770,000 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Agamemnon (Heavy Cruiser)-[3067] |
+820,000 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Thera (Carrier)-[3067] |
+960,000 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Feng Huang (Cruiser)-[3067] |
+970,000 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Mjolnir (Battlecruiser)-[3067] |
+1,350,000 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+|
+|
+Copyright © 2007 Solaris7 Industries.  All Rights Reserved |
+WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video
+and/or any proprietary material used in connection with the game Classic BattleTech . WizKids, LLC has granted permission to
+Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but
+does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever. |
+http://www.milonic.com

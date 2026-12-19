@@ -1,0 +1,193 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3352
+WAYBACK CAPTURE: 20071013230608
+FILE: pages/solaris7/s7_design_battlemech_3352.html
+TITLE: Grifftake GFT-K3
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3352
+FRIDAY, APRIL 01, 2005
+UPDATE: 4/1/2005
+187 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3352]
+|
+Grifftake GFT-K3 |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Mixed Biped |
+Tonnage: |
+45 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JUNE 11, 3060 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 270 (IS) |
+7.5T |
+Gyro: |
+Standard |
+3T |
+--Walk: |
+6 MP |
+--Run: |
+9 MP |
+--Jump: |
+6 MP |
+Double Heat Sinks: |
+12 [24] (IS) |
+2T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+C Endo-Steel |
+Standard |
+Tons |
+2.5 |
+9 |
+Head |
+3 |
+8 |
+Center Torso |
+14 |
+22/6 |
+L/R Torso |
+11 |
+18/4 |
+L/R Arm |
+7 |
+14 |
+L/R Leg |
+11 |
+18 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+PPC |
+RA |
+3 |
+7 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Medium Laser |
+H |
+1 |
+1 |
+1 |
+LRM-10 |
+CT |
+2 |
+5 |
+1 |
+Ammo (LRM-10) 12 |
+RT |
+1 |
+1 |
+1 |
+Jump Jets |
+RT |
+1 |
+0.5 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+Jump Jets |
+LT |
+1 |
+0.5 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+|
+šš Totals |
+|
+20 |
+18 |
+|
+Overview: |
+The mercenary company "Flaming Chest Wound", (with the bright red and yellow explosion of a Shadow Hawk suffering an ammo crit as their unit symbol) had made a number of successful excursions into Clan Space. The Grifftake was pieced together from salvage gained while on their most recent assignment for the Federated Commonwealth in the Jade Falcon Occupation Zone.
+The mercs accidentally ran across a Steel Viper garrison as they made their way out of Clan space. When the fighting stopped and the smoke cleared, the mercs had lost a number of 'Mechs, but stood victorious over the enemy scout 'Mechs. In the center of the wreckage stood a pristine Shadow Cat. Its pilot could be seen kicking the foot of his towering 'Mech, whose myomers had given out during the opening maneuvers of the battle.
+The "Flaming Chest Wound" mercs had not only salvaged a Clan 'Mech, but a pilot, as well. The rest of the salvage on the field was only icing on the cake. |
+Capabilities: |
+Unfortunately for Star Commander Gerald, the "Flaming Chest Wound" techs were still new at maintaining Clan tech, and so most of the 'Mech was gutted for lower-grade Inner Sphere tech.
+The first exchange was the removal of the Engine. The techs were able to aquire a used Phoenix Hawk engine, so the 'Mech was able to keep its maneuverability, although the slaged Myomer accellerators were beyond the ability of the techs to replace.
+Secondly, the Clan weaponry was removed. The Gauss Rifle and ER Medium Lasers went straight to the Commander's Marauder. Digging through the unit's inventory, the techs were able to come up with a pair of standard Medium Lasers, and a PPC. All of these lacked in range and damage capasity, from the original weapons, and bondsman Gerald was beginning to wonder if he had made a mistake in surrendering himself to these mercs. Realizing that the PPC was no match for the Gauss Rifle that it replaced, the techs dusted off an old LRM 10. It slid easily it in the Center Torso, utilizing the ammunition space from the removed Gauss.
+The Active Probe was also a total mystery to the techs, and so it was also removed, and replaced with standard sensory equipment.
+While the "Flaming Chest Wound" stockpiles didn't have enough Ferro-Fibrous Armor to accomodate the 'Mech, there was some weight saved in this new configuration. An additional two tons of armor was added to the frame, actually increasing the protection on the arms and torso.
+An extra pair of Double Heat Sinks were also added to account for the heat-spike of the PPC while jumping. |
+Configuration / Variants: |
+This is a one-of-a-kind rebuild. Not even the "Flaming Chest Wound" mercs know how long it will last in its current configuration. |
+Battle History: |
+When bondsman Gerald took his "new" 'Mech out for a trial run, the techs noted that the weapons-profile was very similar to the ancient Griffin designs. (although with a much more favorable heat curve)
+Captain Slade Crockett immediately christened the 'Mech the "Grifftake" as a play on the Clan word, and a reminder to the bondsman of his place. |
+Deployment: |
+Currently, the only Grifftake is being used by the "Flaming Chest Wound" mercenary company. The 'Mech and its pilot are both faring well in the group. |
+Noteable Mechwarrior: |
+Bondsman Gerald
+Formerly a Steel Viper Star Commander, bondsman Gerald, of the "Flaming Chest Wound" mercenary company, is known as "The 150 Meter Man" because of his ability to keep his highly maneuverable 'Mech at exactly 150 meters from his opponent. While this keeps both his Medium Lasers and LRM rack effectively in "Medium-Range", his skills as a pilot allow him to hit quite fequently with all four of his weapon systems.
+This tactic has earned bondsman Gerald many a "kill", along with the diciplinary actions for leaving his "Fire-Support" role that comes with them. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+4/7/2005 |
+|
+An interesting redesign of the Shadow Cat. Your tech must be top of the line to be able to do such wonders. It might not be able to perform as well as Clan 'Mech but it is really a nice 'Mech for IS and as you pointed out it could work well as a "Griffin".
+I also really like the approach you had and the temporary feelings coming out of your fluff.
+Good job. |
+|

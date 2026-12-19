@@ -1,0 +1,201 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9097
+WAYBACK CAPTURE: 20071011034002
+FILE: pages/solaris7/s7_design_battlemech_9097.html
+TITLE: Manta-Ray MNTR-1GE
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9097
+FRIDAY, OCTOBER 05, 2007
+UPDATE: 10/5/2007
+34 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9097]
+|
+Manta-Ray MNTR-1GE |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+50 Tons |
+Designer: |
+Cowboy |
+Armory: |
+Garrett-Ericson |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JUNE 12, 3035 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 300 |
+9.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+6 MP |
+Run: |
+9 [12] MP |
+Jump: |
+6 MP |
+Standard Heat Sinks: |
+11  |
+1T |
+|
+11 in Engine |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+5 |
+11 |
+Head |
+3 |
+9 |
+Center Torso |
+16 |
+24/8 |
+L/R Torso |
+12 |
+18/6 |
+L/R Arm |
+8 |
+16 |
+L/R Leg |
+12 |
+24 |
+|
+|
+Standard |
+Battle Value: |
+1031 |
+|
+C-Bill Cost: |
+10,578,375 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Laser |
+LA |
+2 |
+5 |
+2 |
+Machine Gun |
+LA |
+2 |
+1 |
+3 |
+Jump Jets |
+LT |
+3 |
+1.5 |
+1 |
+Ammo (Machine Gun) 200 |
+LT |
+1 |
+1 |
+1 |
+Medium Laser |
+H |
+1 |
+1 |
+1 |
+Small Laser |
+CT |
+1 |
+0.5 |
+3 |
+Jump Jets |
+RT |
+3 |
+1.5 |
+1 |
+MASC |
+RT |
+3 |
+3 |
+2 |
+Medium Laser |
+RA |
+2 |
+2 |
+2 |
+Machine Gun |
+RA |
+2 |
+1 |
+|
+Totals |
+|
+20 |
+17.5 |
+Overview: |
+***Note: Although this battlemech is listed as a 3050 design, it was actually produced in 3036, along with the STR-1GE Stingray******
+Seen as the big brother to our venerable STR-1GE Stingray, the Manta-Ray boasts the same movement as the much smaller mech, and also a much bigger bite. Still meant to be used as a reconasaince vehicle this design we feel incorporates the best of both worlds, with a wide array of movement and a variable range of weapons fire.
+During the ready call for forces for the upcoming offensive, Prince Davion requested Garrett-Ericson to provide hiim with some surprising new battlemechs for newly forming AFFC. Although his plans would not come to fruition for a full five years after the creation of this battlemech, it was fast tracked to his already well endowed AFFS, and soon would lead the front in the war of 3039.
+|
+Capabilities: |
+While the Garrett-Ericson design team did feel that the addition of the Extra Light engine on a battlemech so small would cause significant problems, again they decided that the best bet would be to embrace the increased speed in lieu of fearing the battlemech may shut down due to engine failure. Even though the extra light engines were still in production in most areas, Garrett-Ericson believed this design would be well suited with one.
+The ammunition for the Machine guns seems to be the biggest problem for this design, with a full 200 shots that could potentially blow the designers struggled hard to find some way to compensate, sadly the technology was simply not available to them at the time. Some suggestions were to move the ammo feed directly to the foot of the battlemech making it much less damaging to the mech should the location be breached and the ammunition hit. More than one pilot has went down to this damaging effect of the designs lack of technological advancement.
+Even with the danger of the ammunition exploding in the torso, the battlemech boasts an impressive array of weaponry, however, it's true bite is up close and personal with infantry. The Manta-Ray's four Ulltralux ( later versions carry the GE) brand Machine guns give the mech quite a wollop when it comes to fighting infantry units.
+Still seen as a medium scout type battlemech the designers of Garrett-Ericson wanted this design to have every advantage as far as speed and mobility were concerned and so the design falls desperately short on fire power. Still the array of lasers the Manta-Ray boasts can not be over looked as they can be quite deadly when used by a savvy pilot.
+Heat build up continues to be a problem for this design, but the design team at the time did not feel that the use of risky "new" technology would benefit the design at all. Preferring to stay with the more easily replaceable parts, in case the battlemech should have to serve long terms without propper repairs.
+|
+Configuration / Variants: |
+The most noted variant of this battlemech removes the Small Laser in the torso to add cellular ammunition Storage equipment to the Left Torso, to aid in saving the life of the pilot should the battlemech recieve critical damage that does destroy the ammo feed there.
+Another variant removes the problem completely by replacing the four machine guns and the ton of ammunition with 6 ER small lasers, dubbed the prince of pain, this variant was seen in atleast five matches in the reaches arena's of Solaris 7. It also replaced the standard heat sinks with double heatsinks, which was seen as a huge improvement on the design.
+The last two known variants of this design, continue with the removal of the Dangerous Machine guns, and their ammunition and replaces it with 3 Medium lasers, and a the heatsinks with their much more heat efficient Double Heat Sink technology. An off take of this particular variant is still used today in some AFFC, military units, although that particular variant keeps the double heat sinks and replaces each laser with an ER Variant. While costly on heat, the extended range makes this battlmech truly deadly on the field.
+There has been some talk of a refit of this particular design, in the upcoming years by Garrett-Ericson as some new electronics suites have become available, and new technology lends some things this battlemech does lack. These are all still drawing board conclusions and have yet to see actual production.
+|
+Battle History: |
+Many of the Manta-ray's were seen in the war of 3039 through out the deiron region. Mostly shoring up lines that had been depleated, and adding to the reconasiance efforts of the Federated Suns.
+In one major battle on the planet of Cestus 3, A Manta-Ray was trapped for a long period of time, shut down behind enemy lines. For four days the mechwarrior, a Sgt, James Patternack waited behind enemy lines, running barely enough equipment to keep him from freezing in the bitter cold winter air, while he slept, and ate inside his cockpit.
+When the lines finally cleared, enough for the shut down mech to make a run for it, the pilot was waiting and ready, flying from the tree line and cutting a swatch through Draconis combine infantry, before leaping to cover in a very deep crevice in the earth. Running at full speed, Sgt, Patternack made it back to Federated Suns territory just in time as the actuators on his battlemech finally froze, being too taxed from the constant use of his Myomer Acceleration System Circuitry. Luckily he ran head long into a Federated Suns assault lance, which was more than happy to help him retain his life, as he fed them all the information he had gathered behind enemy lines.
+|
+Deployment: |
+Deployed primarily along House Davion's borders with House Kurita, this mech served very influential roles in most of the campaigns of the war of 3039, even so, it was later replaced with the much more venerable, and newly designed Stealth. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+10/6/2007 |
+|
+Same general comment as with the Stingray.
+However, this Manta Ray hosts an interesting firepower and could compete with the Phoenix Hawk and outperform it without any major problem (only that you can have 2.5 Phoenix Hawks for 1 Manta Ray but we are talking about the Federated Suns here).
+Nice job. |
+Prince of Darkness |
+0 |
+10/5/2007 |
+|
+It really feels like an older, succession wars design, but it strikes me quite odd that it carries MASC and an XL engine, but only uses SHS and is primarily close-ranged. But then again, they did JUST find old lost technology, so then again, they really didn't know what they were doing... |
+|

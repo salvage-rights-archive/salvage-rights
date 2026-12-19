@@ -1,0 +1,1638 @@
+SOURCE: http://solaris7.com/Armory/ArmoryInfo.asp?Sort=TechLevel&Direction=ASC&Table=TRO_Vehicle&ID=2102
+WAYBACK CAPTURE: 20101128164235
+FILE: pages/solaris7/s7_armory_new_2102.html
+TITLE: Trellisane National Guard
+
+|
+|
+Warlock @ 08:39:25
+|
+Chat Now!
+Trellisane National Guard
+CEO: Samaritan
+Location: Trellisane
+Founded: 4/29/2009
+Data Updated: 11/26/2009
+Description
+BattleMechs (41)
+Vehicles (26)
+Fighters (12)
+Spaceships (4)
+Trellisane National Guard Trellcraft
+The Trellisane National Guard is the indigenous defense force for the United States of Trellisane Federal government.   The TNG was established in (0) and charged with preserving the sovereignty of the Trellisane Constitution.    The framers of the Constitution drew heavily upon the work of Joel Skousen when they drafted the document.   This document, http://www.joelskousen.com/Philosophy/constitution.html , has served to protect and preserve the people of Trellisane from the ravages of conquest from without, and prosperity from within.   While the document itself does not promote any religion, it does stand as one of the strongest proponents of Divine Establishment since the transcription of the Hebrew Codex.   Volitional responsibility for the individual, family, and the nation are well defined and protected.   The nation is further protected by the incorporation of the Constitution into The Uniform Code of Military Justice.   A client member of the Trellisane nation must first pass the Citizen’s Civil Service test before being granted franchise and the privilege of serving in the armed forces.   This general familiarity with every citizen’s duty to uphold the Constitution makes the armed services oath all the more meaningful and effective.    The people are further protected by the Trellisane Government’s adoption of the role of a central bank.
+No formal taxation exists outside of Congressional tariffs and fiscal policy.   The Federal Government controls the money supply and “inflates” the currency by 3% each year.   This currency is then spent into the system to provide for the machinery of law enforcement, the common defense, and the general welfare.   Fractional Reserve banking is illegal and thus almost all savings instruments are transacted in gold and incur a service charge.   This coupled with a Constitutional proscription against deficit spending effectively protects the people’s savings despite the 3% inflation rate.   In a very real sense, this loss of purchasing power is the tax the citizen owes the government.   Individual States retain the power to tax local production, and interstate commerce, but are forbidden any property or estate tax.   The citizen’s freedom to incorporate and establish residency anywhere in the country keeps the local tax burden to a minimum as States vie with one another for residency revenue.   This is subject to a GAO audit every 10 years and is further controlled by a tax and debt amnesty every 50 years.   These controls coupled with the outlawing of any fiat foreign currency exchange, (a form of racketeering and fraud) have kept the economy and destiny of the Trellisane population their own.    This system of principled government and universal military service has preserved the Trellisane people in the face of annexation by the Star League, civil war during the Amaris Coup and incorporation into the Free Worlds League during the interregnum of the Succession Wars.   While the protection of property and contract by law is important, it would all be in vain without a firm grounding in the principal of freedom through military victory.   On Trellisane, that principal is embodied within the Trellisane National Guard.
+The Trellisane National Guard is comprised of four services; The Militia, the High Guard, the Navy, and the Aerospace Coastguard.   Each of the services is ranked in order of prestige and importance and given charge over a specific operational environment in the defense of Trellisane.   The Militia is the premier service in the TNG and the standing army of the Trellisane Federal government.   The Militia has jurisdiction over the TNG air, sea, and land forces of the Federal government stationed within the Trellisane system.   The High Guard is the TNG expeditionary force made available to the Free Worlds League.   The High Guard has jurisdiction over the TNG air, sea, and land forces in the service of the FWL, and any punitive extra-solar force authorized by the First Citizen.   The Navy is the smallest branch of the Trellisane armed services, and arguably the most powerful.   The Navy has jurisdiction over all space assets in the Trellisane system and is charged with maintaining space superiority and control for the High Guard during any FWL service or punitive extra-solar mission.   The fourth armed service operating under the aegis of the TNG is a private conglomeration of insurers operating under Letters of Marque and Reprisal.   This Aerospace Coastguard has the general responsibility for customs law enforcement and Search and Aerospace Rescue.   This collection of Federal Marshals, private bounty hunters, merchant marine, and mercenaries are the plausibly deniable quasi military arm of the Trellisane State Department.   This privatized and militarized police department in space is charged with enforcing the rights of the Trellisane Citizen anywhere the money can be found to do so.
+The Trellisane National Guard is predominantly a conventional arms service.   Local industry provides the numerous small arms and equipment necessary to keep the mechanized infantry at the ready.   The Guard is served by numerous and sundry conventional ICE vehicles of local manufacture.   This TRO entry will focus on the vehicles common to the High Guard Extra-Planetary Defense Force.   The story of the three major eras of the TNG will be told through the development of each of the TRO vehicle entries.   The TNG served with distinction during three major historical eras.   The first major conflict for the TNG was the civil war fought during the Amaris coup.   After the civil war, the fall of the Star League brought on the Interregnum of the Succession Wars for the TNG.   The third era consisted of the reacquisition of an indigenous Battlemech production capacity.   With the reintroduction of Mechs, the TNG played a more active role in stabilizing and expanding the carrying capacity of the Jump Fleet during the raids and reprisals that characterize the Current Era.
+The Battlemechs produced for the Trellisane High Guard are the Heart and soul of this TRO.   No report on the nature and composition of this force would be complete without an explanation of some of the unique “features” to be found amongst these Trellcraft.   This story will be told in greater detail and eloquence within the individual vehicle entries, but for now a few explanations are in order.
+The Trellisane equivalent of DARPA was charged with delineating the characteristics desired in an extra-planetary Armored Fighting Vehicle.   Just as no plan survives contact with the enemy, no defense appropriation recommendation can come out of the Senate Armed Services Committee intact.   What DARPA asked for was a robotic walking tank more in keeping with a good suite of battle armor.   It should be resistant to small arms, enhance strength well enough to compensate for the suite itself, and    be fully integrated into fire teams via a computerized c3I network under the direction of an Corporal.    This modest proposal was best described by Senator REDACTED “Gentlemen, I want an anti tank gun mounted on the back of a goat in a space suite...failing that I'll take a Mech”… faint chuckling   “Can you say Ba'a'a'atletech?”… Laughter”   These recommendations were met by expert testimony in the Senate that emphasized the technical realities more in keeping with the Star league era than the interregnum.   The considerations included the following:
+Horizon to horizon directed energy weapons.
+Target acquisition and weapons free engagements measured in fractions of a second.
+Armor counter measures to include; Stealth, Inverse square law armor cells, ECM, Multi-terra gauss plasma conduction
+Least active/passive signature fire control “For on the battlefield of the blind, the one eyed warrior is king.”
+Battle management/quick-draw decision making in a 360 degree environment emphasizing Pilot judgment
+ALL terrain mobility, I.E. vacuum, multiple graduations of atmospheric pressure and composition, submersion, steep grades, extreme temperatures/polarization
+Depalma gyro inertial compensation and low ground pressure.
+Conclusion?   The AFV should be some kind of two legged spacecraft, and almost as large as one.   This would have been troublesome enough, but neither History nor Murphy has been overly kind to children.   Within the Congressional Record we are constantly reminded that there are no tragedies in history, merely disasters.   Thus we find in Senator REDACTED statement “Gentlemen, all things being equal this is a one shot, one kill, horizon to horizon combat theatre.   Fortunately for you, DARPA has been working to keep your Battlemechs more equal than others.   It is my privilege to introduce to you the Tactical High Energy Laser artillery defense system.”
+Into this rarified atmosphere of Star League ivory towers and bureaucratic engineering by committee, was born the THELtrophy Point Defense System.   The THELtrophy is an integrated point defense grid composed of three historical systems; The Tactical High Energy Laser Artillery Defense Grid, Airbourne Laser Strategic Missile Shield, and the Trophy Manpack Missile Defense System.   Each of these systems were revolutionary and extremely effective in their day, but constitute little more than the common countermeasures incorporated into the 31 st centuries armor factors in common use.   The supposed genius of the system was the amalgamation of the main armament of a networked lance or company to provide for a beaten zone impervious to shot or shell.   It was supposed to be a means of diverting unused fire power for the common defense of the unit.   What it actually achieved was a unique and sometimes embarrassingly unorthodox set of tactical options and equipment that would eventually be derided as “Trellcraft”.   This reputation would last far beyond the teething stages of an untried prototype and color the thinking and deployments the TNG within the FWL for more than 40 years.
+The THEL series of combat units was born of the incestuous relations common to governments familiar with the CAFR system of communitarian tyranny.   The Consolidated Annual Financial Reports of most Federal, State and Local governments reveal that for all intents and purposes, Trellisane had emerged from the interregnum with an unconstitutional and fascist one party oligarchy.   The distributed patchwork of ”open shop” vrs. Union industrial states within Trellisane forced the first attempt to build an indigenous Battlemech to contract for parts and assembly all over the system.   Later with malice aforethought, the company that had struggled to produce 700 Thelfire, and 350 LAM refit kits would use this hodgepodge of industry to secure government funding for the construction of a GM 180 fusion plant assembly under license.   As the Trellisane National Guard CAFR portfolio grew, the manufacturing base was built up and expanded with an eye towards securing future contracts with the government by making pork spending possible in a wider number of congressional districts.   Critical component integration was conducted in specially built cargo canisters that could be loaded onto monorail, land trains, ships, over the road wide load haulers, or lifted into orbit.   This gave the company the ability to give and withhold pork spending throughout the Trellisane Federal system.   These changes in venue were ostensibly for the purpose of obtaining the needed expertise in cost plus contracts, but were in reality a second and more powerful tier in the defense contracting Iron Triangle of pork, kick backs, and back scratching among the good ole boys network.   This Byzantine business as usual had a number of consequences that would impact the TNG Mech Corps for decades to come.   These consequences consisted primarily of;
+1.        Poor industrial engineering rationalization results in imbalanced mech components.
+2.        The "Congressional Committee" approach to mech design criteria results in a generalist mech design philosophy.   This "Every Finger in the Pie" syndrome is largely responsible for the persisting imbalance issues which have culminated in the industrial euphemism "Trellcraft".
+3.        The adoption of distributed tandem cockpits for Pilot/Gunner mech warriors to mitigate/conceal flawed construction
+4.        Congressional mass conscription fuels the demand for a larger Mech Corps. Tandem Cockpits for Mechs, and a large conventional air force make it possible for a majority of Congress critters to get these coveted MOS.   The deliberate sidelining of Congress Critters out of favor with the Guard encouraged the generous and frequent, if maddening distributed defense bills from Congress.
+5.        The Rear Echelon Medium laser Fusilade of Ordenance is the result of a failed THELtrophy system and a Congressman's traumatic encounter with a lance of Ott-07.
+The High Guard was often tasked with restoring the peace in their service to the Free Worlds League.   Their flawed and irregular design kept them out of the more prestigious billets and conflicts due more to the lack of Jump freight capacity and reputation than to any inherent failing of the Guard.   The garrison emphasis of the Thelfire design, and the fact that mech units of any caliber are far denser force multipliers than conventional units, led to the frequent use of these units were ever the Captain General could afford to ignore the problem a little while longer.   The High Guard found themselves forced to improvise and make do with their flawed and faulty equipment in much the same manner that submariners had learned to compensate for the Mark 14 torpedo fiasco.   Some units found that turning the THELtrophy off, and adjusting to the odd weapons arrangement had some merit.   Many opponents were often caught by surprise when they carefully jockeyed themselves into a good firing solution on their 6.   Others simply found that they could not isolate a unit from the firing cycle through superior initiative.   Still others discovered that during a hotly contested fight, their rear was often better armored than their front glacis.   With the chaotic nature of the well armored mech furball a practical reality, the ability to put your entire heat sink capacity into a worthy fusillade fore or aft was often useful in and of itself.   One common solution employed was to detune the laser coherency and install a disco ball laser head.   This provided a reactive web of dazzler antipersonnel laser fire in automatic response to guerrillas in ambush with manpack srms.   While the THELtrophy had problems and a bad reputation, the real impediment to wider distribution of the THEL series mecha lay in the decision to distribute the cockpit services into two specialist crew positions.
+The distributed Pilot/Gunner tandem mech cockpits were discovered to be a mixed blessing as well.   A mech warrior in either position could configure his controls to either move or shoot, but not both.   While this allowed for increased specialization and proficiency in either skill, it kept the mech out of wide spread distribution within the League.   It takes training to work well in a team configured like that as any VTOL crew will attest to.   In many cases the improved proficiency of a pilot or gunnery specialist was offset by the imbalanced nature of the mech’s construction.   This resulted in green pilots stumbling around in imbalanced mechs as often as it produced exceptionally skilled specialists in properly tuned mechs.   The one area where the mech excelled was in the role of aerospace assault drops.    A commander could count on a quarter of any given force to survive an aerospace atmospheric insertion with better odds than most.   This coupled with the higher degree of gunnery proficiency made the practice tolerable so long as you could afford to put two mech warriors where one could do the job in more conventional designs.   For the Trellisane National Guard, this turned out to be a back handed strategic asset in that the High Guard was kept in constant fighting trim and seldom subject to the “you first” meat grinder mentality other territorial units experienced in the service of the FWL military.   This arrangement also kept the High Guard from being robbed blind by the League Government/s hunger for mech parts and supply.   The High Guard assignments weren’t prestigious, or high priorities, but they were survivable and turned out a consistently high percentage of veteran mechwarriors.   Opponents of this tandem arrangement are quick to point out that the same benefit can be obtained with enough head hunters among the ranks of the dispossessed, but their cries often fall upon the deaf ears of Senators whose son’s would soon be called upon to police some Godforsaken hell such as Astrokazy.
+The design philosophy of the THEL series generally strives to accomplish several missions simultaneously.   A Large Laser is employed as the principal armor defeating weapon.   This main gun is highly survivable mounted in the center torso, and chosen specifically to provide the mech with substantial fire power for prolonged engagements.   The LRM is tasked with AAA, Indirect fire support and the distribution of fascam mines before an engagement.   It can be used to jar things loose once the main gun has bored a hole through the glacis.   The SRM was intended to operate with infernos exclusively.   In practice their use is limited far more by expense, availability and personal courage.   The conventional SRM can exploit the damage done to a target and exact a higher incidence of mobility and heat management kills.   The incorporation of the minigun ensures that the THEL series will always have an answer to the queen of battle, Infantry.   In the incorporation of the rear firing THELtrophy series of medium lasers, the mech has a range bracketed fusillade.   The fact that it points to the rear is a minor handicap when you consider the 180 degree arc that represents with a torso twist.   The tandem cockpit arrangement allows the Gunnery specialist to devote his full attention to his role as a tail gunner with a formidable weapons suite, while the pilot concentrates on bugging out.   As the THEL series was built for the assault drop and city fighting role, a 360 multirole weapons suite was built into the mech.   The arrangement might not be the most efficient deployment of the weapons listed, but the heat sink array can be put to use in any direction at a moment’s notice.    The inclusion of all of these service features tends to reduce the overall efficiency of the mech individually, but it guarantees the commander will have consistent access to the same features no matter how severe his combat group losses become or how widely he must disperse his command to try and project strength everywhere in the face of guerrilla warfare tactics.
+All in all the Trellcraft have their problems, but offer an adaptable and robust platform for projecting force through a contested orbital ephemeris.   The mechs are well suited for their intended role as an airmobile tactical reserve and city fighter.   This allows a commander the option of a strategic dispersion to protect as much as possible from guerilla action while allowing the force to be quickly concentrated against the massing of guerilla forces.    The 180 degree off set split range brackets of the THELtrophy system provides for a vigorous prosecution of the enemy regardless of initiative, advance or retreat.   And who knows, they may just work the kinks out of the THELtrophy system someday.   Stranger things have happened, just ask a Clanner.
+BattleMech |
+Name
+|
+Technology
+|
+Tonnage
+|
+Rules Level
+|
+Era
+|
+R
+|
+#
+|
+Posted
+|
+Views
+|
+Travis T. Mcburn IIC
+|
+Clan
+|
+20T
+|
+Tournament Legal
+|
+Age of War/Star League
+|
+0
+|
+1
+|
+10/25/2009
+|
+160
+|
+Morningstar M-100
+|
+Clan
+|
+55T
+|
+Tournament Legal
+|
+Succession Wars
+|
+0
+|
+4
+|
+3/26/2010
+|
+182
+|
+Thelcat
+|
+Inner Sphere
+|
+20T
+|
+Introductory
+|
+Succession Wars
+|
+4
+|
+4
+|
+5/1/2009
+|
+237
+|
+THELSPAG THL-2F1
+|
+Inner Sphere
+|
+20T
+|
+Introductory
+|
+Succession Wars
+|
+0
+|
+4
+|
+10/13/2009
+|
+168
+|
+THL-20 Thelares
+|
+Inner Sphere
+|
+20T
+|
+Introductory
+|
+Succession Wars
+|
+4
+|
+10
+|
+5/23/2009
+|
+240
+|
+Travis T. Mcburn SLDF
+|
+Inner Sphere
+|
+20T
+|
+Introductory
+|
+Age of War/Star League
+|
+0
+|
+2
+|
+10/26/2009
+|
+201
+|
+Travis T. Mcburn TRV-15T
+|
+Inner Sphere
+|
+20T
+|
+Tournament Legal
+|
+Age of War/Star League
+|
+4
+|
+5
+|
+10/23/2009
+|
+227
+|
+Thelceleras THL-08
+|
+Inner Sphere
+|
+25T
+|
+Introductory
+|
+Succession Wars
+|
+3
+|
+3
+|
+5/13/2009
+|
+149
+|
+Thelcinder THL-10
+|
+Inner Sphere
+|
+25T
+|
+Introductory
+|
+Succession Wars
+|
+0
+|
+4
+|
+5/15/2009
+|
+128
+|
+LAM STGR
+|
+Inner Sphere
+|
+30T
+|
+Introductory
+|
+Age of War/Star League
+|
+5
+|
+7
+|
+4/29/2009
+|
+243
+|
+Thelbelli
+|
+Inner Sphere
+|
+35T
+|
+Introductory
+|
+Succession Wars
+|
+2
+|
+3
+|
+5/2/2009
+|
+124
+|
+Thelfire THL-01
+|
+Inner Sphere
+|
+35T
+|
+Introductory
+|
+Succession Wars
+|
+2
+|
+6
+|
+4/30/2009
+|
+208
+|
+THELstallion MBM
+|
+Inner Sphere
+|
+35T
+|
+Introductory
+|
+Succession Wars
+|
+0
+|
+5
+|
+6/16/2009
+|
+199
+|
+Thelvalena THL-09
+|
+Inner Sphere
+|
+35T
+|
+Introductory
+|
+Succession Wars
+|
+0
+|
+3
+|
+5/15/2009
+|
+100
+|
+SKR-5R Skirmisher
+|
+Inner Sphere
+|
+40T
+|
+Introductory
+|
+Succession Wars
+|
+0
+|
+7
+|
+5/14/2009
+|
+172
+|
+Morgan MRG-0N
+|
+Inner Sphere
+|
+45T
+|
+Tournament Legal
+|
+Age of War/Star League
+|
+3
+|
+4
+|
+5/24/2009
+|
+119
+|
+Noirmachanae THL-N01R
+|
+Inner Sphere
+|
+45T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+4
+|
+6
+|
+4/14/2010
+|
+239
+|
+Sundered Hatchetman HCT-3S
+|
+Inner Sphere
+|
+45T
+|
+Introductory
+|
+Succession Wars
+|
+0
+|
+1
+|
+11/26/2009
+|
+205
+|
+THELhammer THL-HMR
+|
+Inner Sphere
+|
+45T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+4
+|
+4
+|
+11/18/2009
+|
+225
+|
+THELhound THL-03
+|
+Inner Sphere
+|
+45T
+|
+Introductory
+|
+Succession Wars
+|
+4
+|
+4
+|
+11/18/2010
+|
+146
+|
+THELhound THL-XL
+|
+Inner Sphere
+|
+45T
+|
+Experimental Tech
+|
+Clan Invasion
+|
+0
+|
+4
+|
+10/10/2009
+|
+235
+|
+Thelightning THL-SR90
+|
+Inner Sphere
+|
+45T
+|
+Introductory
+|
+Succession Wars
+|
+4
+|
+4
+|
+10/2/2009
+|
+279
+|
+THELlegionaire Export
+|
+Inner Sphere
+|
+45T
+|
+Introductory
+|
+Succession Wars
+|
+4
+|
+5
+|
+6/18/2009
+|
+183
+|
+Wallace WLA-5E
+|
+Inner Sphere
+|
+45T
+|
+Introductory
+|
+Succession Wars
+|
+4
+|
+4
+|
+5/16/2009
+|
+139
+|
+Onager AT-ART
+|
+Inner Sphere
+|
+55T
+|
+Experimental Tech
+|
+Succession Wars
+|
+4
+|
+6
+|
+12/15/2009
+|
+220
+|
+THELdrakon THL-ARS
+|
+Inner Sphere
+|
+55T
+|
+Tournament Legal
+|
+Succession Wars
+|
+0
+|
+4
+|
+4/1/2010
+|
+174
+|
+Gatling THL-RJG
+|
+Inner Sphere
+|
+60T
+|
+Tournament Legal
+|
+Clan Invasion
+|
+4
+|
+7
+|
+11/19/2009
+|
+268
+|
+Sundered Rifleman RFL-3C
+|
+Inner Sphere
+|
+60T
+|
+Introductory
+|
+Succession Wars
+|
+4
+|
+3
+|
+8/31/2010
+|
+175
+|
+THELarbalest THL-B
+|
+Inner Sphere
+|
+60T
+|
+Introductory
+|
+Succession Wars
+|
+0
+|
+3
+|
+11/23/2010
+|
+122
+|
+THELarrow THL-AIV
+|
+Inner Sphere
+|
+60T
+|
+Tournament Legal
+|
+Succession Wars
+|
+3
+|
+7
+|
+8/4/2010
+|
+168
+|
+Theleon
+|
+Inner Sphere
+|
+60T
+|
+Introductory
+|
+Succession Wars
+|
+2
+|
+2
+|
+5/1/2009
+|
+135
+|
+Thelfury
+|
+Inner Sphere
+|
+60T
+|
+Introductory
+|
+Succession Wars
+|
+4
+|
+2
+|
+5/2/2009
+|
+126
+|
+THELumbrage THL-60
+|
+Inner Sphere
+|
+60T
+|
+Experimental Tech
+|
+Succession Wars
+|
+0
+|
+3
+|
+1/27/2010
+|
+255
+|
+Munchausen  THL-X3045
+|
+Inner Sphere
+|
+70T
+|
+Tournament Legal
+|
+Succession Wars
+|
+0
+|
+5
+|
+10/12/2009
+|
+180
+|
+Razorback LAR-AAA
+|
+Inner Sphere
+|
+75T
+|
+Introductory
+|
+Age of War/Star League
+|
+4
+|
+9
+|
+2/19/2010
+|
+487
+|
+Bismark B5-MK
+|
+Inner Sphere
+|
+90T
+|
+Introductory
+|
+Succession Wars
+|
+3
+|
+4
+|
+7/31/2010
+|
+177
+|
+Testbed  MA1 IIS
+|
+Inner Sphere
+|
+90T
+|
+Introductory
+|
+Succession Wars
+|
+4
+|
+4
+|
+6/17/2009
+|
+122
+|
+Thelboar THL-07
+|
+Inner Sphere
+|
+90T
+|
+Introductory
+|
+Succession Wars
+|
+0
+|
+4
+|
+5/13/2009
+|
+99
+|
+Thelstorm THL-06
+|
+Inner Sphere
+|
+90T
+|
+Introductory
+|
+Succession Wars
+|
+0
+|
+6
+|
+5/12/2009
+|
+167
+|
+THELsturm AAA
+|
+Inner Sphere
+|
+90T
+|
+Tournament Legal
+|
+Succession Wars
+|
+0
+|
+4
+|
+1/28/2010
+|
+154
+|
+THELBanshee THL-B
+|
+Inner Sphere
+|
+95T
+|
+Introductory
+|
+Succession Wars
+|
+3
+|
+2
+|
+8/22/2010
+|
+133
+|
+Vehicle |
+Name
+|
+Technology
+|
+Tonnage
+|
+Level
+|
+Year
+|
+R
+|
+#
+|
+Posted
+|
+Views
+|
+Harley Schocycle TRL-BA
+|
+Inner Sphere
+|
+2T
+|
+1
+|
+3025
+|
+0
+|
+1
+|
+10/15/2009
+|
+224
+|
+THELyushin  I-86
+|
+Inner Sphere
+|
+2T
+|
+1
+|
+3060
+|
+0
+|
+8
+|
+3/16/2010
+|
+331
+|
+Gavin IFV T ICE
+|
+Inner Sphere
+|
+6T
+|
+1
+|
+3025
+|
+0
+|
+4
+|
+5/27/2009
+|
+224
+|
+Meriwether LAC-3
+|
+Inner Sphere
+|
+6T
+|
+1
+|
+3025
+|
+0
+|
+3
+|
+10/10/2009
+|
+280
+|
+Clover Leaf RC-AC
+|
+Inner Sphere
+|
+10T
+|
+1
+|
+2750
+|
+4
+|
+4
+|
+3/10/2010
+|
+240
+|
+Condottieri AC W ICE
+|
+Inner Sphere
+|
+10T
+|
+1
+|
+2750
+|
+5
+|
+4
+|
+5/29/2009
+|
+156
+|
+HIMARS
+|
+Inner Sphere
+|
+10T
+|
+1
+|
+3025
+|
+5
+|
+5
+|
+10/29/2009
+|
+260
+|
+Myrmidon APC W ICE
+|
+Inner Sphere
+|
+10T
+|
+1
+|
+3025
+|
+0
+|
+1
+|
+5/13/2009
+|
+168
+|
+THELLAV W ICE
+|
+Inner Sphere
+|
+15T
+|
+1
+|
+3025
+|
+0
+|
+1
+|
+5/29/2009
+|
+120
+|
+Longstreet AFV T ICE
+|
+Inner Sphere
+|
+20T
+|
+1
+|
+3025
+|
+0
+|
+2
+|
+5/16/2009
+|
+146
+|
+stogie STS20
+|
+Inner Sphere
+|
+20T
+|
+1
+|
+3025
+|
+0
+|
+4
+|
+4/15/2010
+|
+195
+|
+THELancer T F
+|
+Inner Sphere
+|
+25T
+|
+1
+|
+3025
+|
+4
+|
+3
+|
+5/31/2009
+|
+134
+|
+Dragonfly V-ICE
+|
+Inner Sphere
+|
+30T
+|
+1
+|
+3025
+|
+4
+|
+3
+|
+5/11/2009
+|
+191
+|
+Lusticia VLAR V ICE
+|
+Inner Sphere
+|
+30T
+|
+1
+|
+3025
+|
+0
+|
+3
+|
+5/28/2009
+|
+141
+|
+Janisares  T AFV F-5
+|
+Inner Sphere
+|
+40T
+|
+1
+|
+3025
+|
+5
+|
+3
+|
+6/17/2009
+|
+201
+|
+Charon LC H ICE
+|
+Inner Sphere
+|
+41T
+|
+1
+|
+3025
+|
+0
+|
+1
+|
+5/16/2009
+|
+106
+|
+McArthur H CAV
+|
+Inner Sphere
+|
+41T
+|
+1
+|
+3025
+|
+5
+|
+1
+|
+5/10/2009
+|
+141
+|
+Pegassault 5C0-T
+|
+Inner Sphere
+|
+41T
+|
+1
+|
+3025
+|
+5
+|
+4
+|
+4/12/2010
+|
+184
+|
+Caleb T AFV
+|
+Inner Sphere
+|
+45T
+|
+1
+|
+3025
+|
+0
+|
+0
+|
+5/10/2009
+|
+119
+|
+Murat W IFV
+|
+Inner Sphere
+|
+50T
+|
+1
+|
+3025
+|
+4
+|
+1
+|
+5/10/2009
+|
+145
+|
+THELcryignes THL-28C
+|
+Inner Sphere
+|
+50T
+|
+1
+|
+3025
+|
+3
+|
+1
+|
+8/2/2010
+|
+79
+|
+THELhammer SPG T F
+|
+Inner Sphere
+|
+60T
+|
+1
+|
+3025
+|
+0
+|
+2
+|
+6/2/2009
+|
+274
+|
+Sundered Ontos SO-AAA
+|
+Inner Sphere
+|
+85T
+|
+1
+|
+2750
+|
+4
+|
+2
+|
+8/9/2010
+|
+144
+|
+Ionia C-AFV
+|
+Clan
+|
+20T
+|
+2
+|
+3050
+|
+0
+|
+1
+|
+11/27/2009
+|
+155
+|
+Sundered Rumphaia SXL-R
+|
+Inner Sphere
+|
+46T
+|
+2
+|
+3060
+|
+4
+|
+3
+|
+4/29/2010
+|
+160
+|
+Rocket Carrier RCT-300
+|
+Inner Sphere
+|
+50T
+|
+2
+|
+3050
+|
+0
+|
+6
+|
+1/28/2010
+|
+230
+|
+Aerospace Fighter |
+Name
+|
+Technology
+|
+Tonnage
+|
+Level
+|
+Year
+|
+R
+|
+#
+|
+Posted
+|
+Views
+|
+Nathan Hale RM-SS10
+|
+Inner Sphere
+|
+10T
+|
+1
+|
+2750
+|
+4
+|
+7
+|
+3/23/2010
+|
+260
+|
+THELeagle F-15
+|
+Inner Sphere
+|
+15T
+|
+1
+|
+2750
+|
+0
+|
+4
+|
+6/16/2009
+|
+234
+|
+Sundered Locust CF-20
+|
+Inner Sphere
+|
+20T
+|
+1
+|
+2750
+|
+4
+|
+4
+|
+11/16/2009
+|
+247
+|
+THL-CF03 Thelstar
+|
+Inner Sphere
+|
+20T
+|
+1
+|
+3025
+|
+3
+|
+1
+|
+5/11/2009
+|
+128
+|
+THL-CF07 Thelaero
+|
+Inner Sphere
+|
+25T
+|
+1
+|
+3025
+|
+0
+|
+0
+|
+5/13/2009
+|
+105
+|
+THL-CF02 Thelpneuma
+|
+Inner Sphere
+|
+30T
+|
+1
+|
+3025
+|
+1
+|
+5
+|
+5/11/2009
+|
+173
+|
+THL-CF06 Theltrainer
+|
+Inner Sphere
+|
+35T
+|
+1
+|
+3025
+|
+0
+|
+0
+|
+5/14/2009
+|
+93
+|
+THL-CF-04 Theldrake
+|
+Inner Sphere
+|
+45T
+|
+1
+|
+3025
+|
+0
+|
+1
+|
+5/13/2009
+|
+94
+|
+THL-CF-05 Thelcraft
+|
+Inner Sphere
+|
+45T
+|
+1
+|
+3025
+|
+0
+|
+1
+|
+5/13/2009
+|
+81
+|
+THL-CF01 Thelave
+|
+Inner Sphere
+|
+45T
+|
+1
+|
+3025
+|
+0
+|
+2
+|
+5/11/2009
+|
+118
+|
+Sundered Arrow  F-50
+|
+Inner Sphere
+|
+50T
+|
+1
+|
+2750
+|
+0
+|
+4
+|
+11/15/2009
+|
+282
+|
+THELohim THL-AA
+|
+Inner Sphere
+|
+90T
+|
+1
+|
+2750
+|
+3
+|
+6
+|
+11/1/2009
+|
+261
+|
+Spaceship |
+Name
+|
+Technology
+|
+Tonnage
+|
+Level
+|
+Year
+|
+R
+|
+#
+|
+Posted
+|
+Views
+|
+Phlegethon Aegis Aero 60
+|
+Inner Sphere
+|
+200T
+|
+1
+|
+3025
+|
+0
+|
+0
+|
+5/2/2009
+|
+197
+|
+Hive Monitor
+|
+Inner Sphere
+|
+100000T
+|
+1
+|
+3025
+|
+3
+|
+3
+|
+5/11/2009
+|
+203
+|
+Sardis Mobilebase
+|
+Inner Sphere
+|
+100000T
+|
+1
+|
+2750
+|
+0
+|
+4
+|
+5/11/2009
+|
+229
+|
+Stalwart Corvete
+|
+Inner Sphere
+|
+100000T
+|
+1
+|
+3025
+|
+0
+|
+1
+|
+5/7/2009
+|
+215
+|
+User Reviews
+6/16/2009
+jadedtoxicpixie
+I like where you're coming from with this, and have enjoyed the designs you've produced.
+There's some mighty crosses to bear, which give nice insight into the trials and tribulations of a well off, pork rich mil-industrial complex!
+5/29/2009
+Samaritan
+I have researched and updated the armory weapons and equipment manufacturers.
+Each of the systems in use are produced within the FWL and are associated strongly with the Grumman and Guttierez companies.
+Next step will be the historical wright ups for each of the mechs proper.
+Now that I have the Units uploaded and their components attributed, I will begin relating the tragic comedy that is military procurement in a Republican bueraucracy.
+Ok, I have transcibed a good chunk of the Trellisane TRO. I will now get to work on that fluff.
+Update May 29th, 2009
+I have begun to get my notes sorted out and will begin the transcription of the fluff with the seminal LAM and Thelfire Mechs this weekend. I have attached a few notes with the new vehicles lately to keep you apprised of where I am going with these designs. Thankyou for your time and comments gentlemen. Have patience and you will be rewarded with a great story and some decent megamek units.
+|
+|
+Copyright © 2010 Solaris7 Industries.  All Rights Reserved |
+WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video
+and/or any proprietary material used in connection with the game Classic BattleTech . WizKids, LLC has granted permission to
+Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but
+does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever. |
+http://www.milonic.com

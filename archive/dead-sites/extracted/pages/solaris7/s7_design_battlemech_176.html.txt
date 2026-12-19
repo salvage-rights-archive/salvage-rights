@@ -1,0 +1,160 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=176
+WAYBACK CAPTURE: 20050829031610
+FILE: pages/solaris7/s7_design_battlemech_176.html
+TITLE: Griffin GRF-4C
+
+Griffin - GRF-4C : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #176
+MONDAY, NOVEMBER 24, 2003
+UPDATE: 10/22/2004
+145 DOWNLOADS
+Griffin GRF-4C |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Warhawk |
+Armory: |
+All about Griffins |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Marik |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE NOVEMBER 25, 2984 |
+** FOR LOKI USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 275 |
+15.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Standard Heat Sinks: |
+11  |
+1T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+5.5 |
+9.5 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+20/7 |
+L/R Torso |
+13 |
+20/6 |
+L/R Arm |
+9 |
+14 |
+L/R Leg |
+13 |
+18 |
+|
+Standard |
+Battle Value: |
+1096 |
+|
+C-Bill Cost: |
+5,047,006 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Medium Laser |
+RA |
+2 |
+2 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+1 |
+LRM-20 |
+RT |
+5 |
+10 |
+3 |
+Ammo (LRM-20) 6 |
+RT |
+3 |
+3 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+|
+Totals |
+|
+15 |
+17.5 |
+|
+Overview: |
+An odd configuration of the Griffin used by both House Marik and House Steiner, the -4C is used mainly as a highly-mobile missile platform. While unusual in its overall design, the -4C provides both Marik and Steiner forces with a highly mobile 'Mech that has enough speed to keep up with other medium 'Mechs and has enough firepower to keep heavy 'Mechs pinned down for a long time. Complements other fire support 'Mechs rather nicely with its heavy missile rack and with plenitful ammunition. |
+Capabilities: |
+Using the basic chassis of the original -1N Griffin has saved engineers working for both House Marik and House Steiner a good deal of time when the -4C was developed. Though rather than being a joint project, the -4C was first built by House Marik, though several salvaged 'Mechs were taken by Steiner forces. The only major change made to the chassis was the loss of a single heat sink from the original heat dissipation circuit. Everything else remains the same as the -1N variant.
+The biggest change is with the weaponry of the -4C. The familiar tube mounted LRM rack has been replaced with a missile rack similar to the used by the Archer. The massive LRM 20 mounted in the right torso is supplied with three tons of ammunition giving the Griffin massive firepower at long range for a long sustained barrage. As back-up a pair of medium lasers are mounted where the original PPC once sat. |
+Configuration / Variants: |
+An odd configuration of the Griffin, but effective. The -4C is a one-of-kind factory refit being produced in large numbers in both the Lyran Commonwealth and in the Free Worlds League. A single variant has been seen that replaces the massive LRM 20 rack with a slightly smaller LRM 15. A heat sink has been added and the pair of medium lasers have been replaced with a large laser. |
+Battle History: |
+Several battles have occured that have had Griffins of the -4C variant squaring off against one another. Largely the battles have not been conclusive with the -4Cs cancelling each other out. |
+Deployment: |
+Both House Marik and House Steiner make full use of the -4C Griffin, though Houses Liao and Kurita have been trying to salvage them off of the battlefield but with poor results. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Darkone2 |
+0 |
+11/25/2003 |
+|
+Another good one Warhawk. This one I could see side by side with a Trebuchet and Dervish in a Medium Fire Support Lance. Keep up the good work.
+|
+|

@@ -1,0 +1,212 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=4144
+WAYBACK CAPTURE: 20071013230452
+FILE: pages/solaris7/s7_design_battlemech_4144.html
+TITLE: Trounce TRN-C3
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #4144
+FRIDAY, JULY 15, 2005
+UPDATE: 12/6/2005
+383 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=4144]
+|
+Trounce TRN-C3 |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+Clan Blood Spirit |
+Clan |
+|
+Star League |
+Star League |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MARCH 4, 2698 |
+** FOR MI2 USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 210 |
+9T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+6 MP |
+Run: |
+9 MP |
+Jump: |
+6 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+8 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+2 |
+6 |
+Head |
+3 |
+9 |
+Center Torso |
+11 |
+12/5 |
+L/R Torso |
+8 |
+10/5 |
+L/R Arm |
+6 |
+10 |
+L/R Leg |
+8 |
+10 |
+|
+Standard |
+Battle Value: |
+? |
+|
+C-Bill Cost: |
+3,090,825 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Medium Laser |
+RA |
+2 |
+2 |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+1 |
+Large Laser |
+CT |
+2 |
+5 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+1 |
+Jump Jets |
+RL |
+1 |
+0.5 |
+1 |
+Jump Jets |
+LL |
+1 |
+0.5 |
+|
+Totals |
+|
+18 |
+12 |
+|
+Overview: |
+Combining the Speed and Maneuverability of the Falcon, with the Heavy-Hitting power of the FireFly, and the Punch of a Hussar, the Trounce is a masterpiece of integrated technologies.
+The "Trounce" began development as a secret, Light-Superiority 'Mech, in the late 27th Century. Star League Military Analysts had determined that the Great Houses were catching up, technologically, to the Terran Hegemony they needed a new design, in order to keep their edge.
+The Trounce began development in 2693, and within the next three years, had passed its preliminary design stages with flying colors. It was about to go through its final field testing, when tragedy struck.
+In 2696, the "Saint Joan" incident rattled many of the "Top Brass" of the Star League Admirality. Those who had direct knowledge of the glaring defects in the Cameron Battlecruiser's design, resigned immediately, leaving the rest in the "hot seat" of public dissent.
+Knowing that they needed to focus the "public eye" on something more positive, they unveiled the Trounce at that year's Martial Olimpiad. Elite Test Pilot, Colonel Frederick D. Gregory, bravely took the unproven 'Mech out onto the arenas, where he managed to "trounce" all challengers in a series of contests designed to show off the superior design capabilities of Star League RnD.
+Data gathered from the arena competition shortened the field testing by two years, and by 2698, three Star League Production Facilities had been geared up to produce this popular design. |
+Capabilities: |
+Star League RnD knew that what they were looking for, had never been done. They started with a clean slate, deciding what technologies they were going to use in the Light Design.
+First on "the cutting room floor" was XL technology, for the engine. They wanted their design to have a survivability comparable to the Light 'Mechs that were being fielded by the Great Houses. XL technology, they determined, made the design too fragile, for what would ammount to only a slight increase in speed and a massive increase in cost. To give the Trounce the maneuverability to match its lighter siblings, Jump Jets were included on the design.
+Next, Star League RnD looked to the weapons. A great debate consumed the engineers for the next three weeks, as each touted the advantages of his or her favorite weapon systems, along with the shortcomings of their companion's choices. Eventually, the cost of fielding the design, won out over range and heat-effeciency. An all-laser weapons-load was agreed upon. Although the engineers toyed with the possibility of using an ER Large Laser in the design, initial calculations showed that, even WITH Double Heat Sinks, the Lasers would be pushing the maximum heat capacity that the 'Mech could handle.
+The chosen equipment was installed into a custom 35 Ton Endo Steel II Frame and ballanced against the two Ton Gyro. While the mass that remained for armor was similar to the Falcon, the engineers chose to spread it over the 'Mech in more even slabs to give the pilot a better chance of survival in a tight predicament. The choice to utilize Standard Armor, as opposed to the readily available, Ferro-Fibrous variant was, once again, due to the long-term pricing concerns. |
+Configuration / Variants: |
+No Lower Arm or Hand Actuators.
+Endo Steel: 3 RA, 3 LA, 4 RT, 4 LT |
+Battle History: |
+The popularity of the Trounce grew to such an extent, that the design showed up in droves, during the next Martial Olimpiad. Unfortunately, this also became the downfall of the design.
+With the Trounce competing in so many of the, year 2700 events, the edge of the new design was lost.
+So many people had fought in and against the design that, by the beginning of the 28th Century, the Trounce was just "another Light 'Mech". |
+Deployment: |
+The Star League Army uses the Trounce in a variety of roles, such as Scout-Fire-Support, Break-Through and Harasser although, being a light design, it is rarely seen outside of Striker and Hussar Regiments. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Iron Wolf |
+0 |
+12/6/2005 |
+|
+The Mech looks good, but you seem to be using too many commas, which makes (for me anyways) the fluff harder to read. |
+Lord Cain |
+0 |
+8/4/2005 |
+|
+Ah free to post! I loved this little thing. It really did smoke the other mechs and for the life of me I can't put a finger on any single thing that did the trick (I know it wouldn't have been possible without double heatsinks ect ect) but it was the mix Coyote, the mix that came up pound cake here insead of being some weird Carrot and Tunafish combo.
+Lord Cain |
+Fabrizo |
+0 |
+8/2/2005 |
+|
+A beautiful machine you got here LC, and nice fluff to boot. |
+Ice Hellion |
+0 |
+7/16/2005 |
+|
+Heavy firepower at all ranges and armor with above average mobility (for a light 'Mech). All this with a good fluff.
+A nice light 'Mech. |
+Knightmare |
+5 |
+7/16/2005 |
+|
+Great work here. Well written fluff and a well balanced machine! A lovely addition to any SLDF Royal Regiment!.
+cheers |
+Warhawk |
+5 |
+7/16/2005 |
+|
+A nice light 'Mech. I could see it becoming a staple in the SLDF. Heavy firepower and good fluff to go with it, nice aside to your novella as well.
+Always nice to see a well made light 'Mech. |
+|

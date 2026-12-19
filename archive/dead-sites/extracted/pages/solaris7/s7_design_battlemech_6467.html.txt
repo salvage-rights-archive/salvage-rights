@@ -1,0 +1,148 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6467
+WAYBACK CAPTURE: 20071012003234
+FILE: pages/solaris7/s7_design_battlemech_6467.html
+TITLE: Trigun 1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #6467
+THURSDAY, JUNE 22, 2006
+UPDATE: 6/23/2006
+204 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6467]
+|
+Trigun 1 |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+90 Tons |
+Designer: |
+Tigershark |
+Armory: |
+American Arms Incorparated |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Liao |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JUNE 13, 3067 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+Sovll Trigun
+Chassis: Prototype Trigun
+Power Plant: GM 270 Light
+Cruising Speed: 32.25
+Maximum Speed: 53.75
+Jump Jets: Rawlings 95
+Jump Capacity: 60 meters
+Armor: Standard with CASE
+Armament:
+2 Rotary AC/5s
+4 Diverse Optics ER Medium Lasers
+1 Diverse Optics Type 20 Medium Laser
+1 Light AC/2
+Manufacturer: Unknown
+Primary Factory: Terra
+Communications System: Datacom 26
+Targeting and Tracking System: GPT Multi-Track with Multi-Trac II
+Overview:
+This Mech was designed to be used in the arenas of Solaris and to
+beet the competitian. The Design team at American Arms Inc. was
+looking at new mechs hitting Solaris that were doing reasonably well
+in matches. We looked at the New Gladiater and the Jack hammer for
+insperation and seleceted the main weapon of the Jackhammer as a
+starting point. The executives wanted this to be a mech to be sold
+only to solaris jocks so we were set on a Brawler type chassis and
+set out to build the mech, but while in develope ment the team had
+completly forgotten to name their creation so they desided to name it
+the Trigun after the mechs 3 main guns. The Trigun is made
+specificaly for arena fightingand was to have been given to a few
+liao and Steiner solaris pilots who were in good standings.The Mech is very exspensive but it's performances speak for its self.
+Capabilities:
+The trigun was intended for Arena firghting and has the wapons to
+prove it with more then enough amo two RAC/5 and a Light AC/2 provide
+the most fire power and wtih a multi-track ll targating computer the
+Trigun should not have any difficulty finding the enemy target. 4 ER
+Medium lasers and a medium laser provide backup deffence if the RAC
+cannons jamm. Two jumpjets provide emergency manunverablility and
+with a greate heat curv the trigun will hardley over heat due to the
+fact that almost all heat is dissplaced by the Double heatsinks.
+Deployment:
+Has been sold to a few Solaris jocks Loyal to House Liao and
+Steiner and one independent.
+Battle History:
+from the arena the Trigun performs well against all oppoments
+with some troublre with the Atlas and Awsome mechs. The RAC/5 has
+some tendency to jam but the light ac.2 Covers the problem as well as
+the 4 ER medim lasers.
+Known Variants:
+None
+Trigun
+Technology Base: - Inner Sphere - Level 3
+Equipment Mass
+Internal Structure: 9
+Engine: 270 Light 11
+Walking MP: 3
+Running MP: 5
+Jumping MP: 2
+Heat Sinks: 14(28) - Double 4
+Gyro: - Compact 4.5
+Cockpit: - Small 2
+Armor Factor: 263 16.5
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 29 39
+Center Torso(rear) 13
+R/L Torso 19 27
+R/L Torso(rear) 8
+R/L Arm 15 29
+R/L Leg 19 37
+Weapons and Ammo Location Critical Tonnage
+ER Medium Laser LA 1 1
+ER Medium Laser LA 1 1
+Rotary AC/5 LA 6 10
+Rotary AC/5 Ammo LT 3 3
+CASE LT 1 0.5
+Jump Jet LL 1 2
+Jump Jet RL 1 2
+Rotary AC/5 Ammo RT 3 3
+CASE RT 1 0.5
+ER Medium Laser RA 1 1
+ER Medium Laser RA 1 1
+Rotary AC/5 RA 6 10
+Light AC/2 CT 1 4
+Light AC/2 Ammo CT 2 2
+CASE CT 1 0.5
+Medium Laser H 1 1
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+7/19/2006 |
+|
+I am not really a fan of lvl 3 and I think that this monster could be easily converted to lvl 2.
+With 17.5 tons of armor, 3 JJ, 15 DHS, 2 RAC/5, 6 Medium Lasers, 2 CASE (in the CT, there is no use for it), one GECM, it should really rip its opponents (although it would then miss the third gun). |
+Mr. Ghost Bear |
+0 |
+6/23/2006 |
+|
+2 jump? That's Useless. I'd drop the jump jets, the Light AC, the CT CASE, and the multi-track system (not too useful while dueling), replace your lasers with standard mediums so they can be fired with the rotaries, and add a TC, a streak 4, and an ER small laser. |
+Gauntlet |
+3 |
+6/23/2006 |
+|
+Hmm, a new take on my trusty Jackhammer pic. Not a big fan of level 3 tech, but this seems to be okay. Not too shabby! |
+|

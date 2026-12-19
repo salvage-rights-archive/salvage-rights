@@ -1,0 +1,90 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=15106
+WAYBACK CAPTURE: 20110513034355
+FILE: pages/solaris7/s7_design_battlemech_15106.html
+TITLE: Omega OM-GA
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15106
+FRIDAY, MAY 06, 2011
+103 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15106 ]
+Omega OM-GA
+Level: Custom Level 1 / 3025
+Era [Rules]: All Eras (non-canon) [Introductory]
+Technology: Inner Sphere  Biped
+Tonnage: 85 Tons
+Designer: Breetai
+Armory: Black Hawk Mechworks
+Omega OM-GA
+Rules Level: | Introductory |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 0 |
+Extinct By: | Never |
+Chassis: | Unknown Standard |
+Power Plant: | Unknown 255 Fusion Engine |
+Cruising Speed: | 32.4 km/h |
+Maximum Speed: | 54.0 km/h |
+Jump Jets: | Unknown |
+Jump Capacity: | 90 meters |
+Armor: | Unknown Standard Armor |
+Armament: |
+1 PPC |
+2 LRM-15s |
+3 Medium Lasers |
+Manufacturer: | Black Hawk Mechworks |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+The development of the Omega was conducted with the aim of producing an Assault 'Mech that can handle itself at all ranges, with a special focus on wearing down opponents at long range. Not quite a fire-support 'Mech - the inclusion of heavy, penetrating firepower making it effective outside of simply splattering the enemy with missiles - it has also found a secondary niche; that of a support role in close-ranged focused Assault lances. By including an Omega amongst a mix of close-range designs like the Atlas or King Crab, commanders can augment the ability of said lances to defend themselves as they close in while still retaining a decent mid-range punch once the battle has drawn close. That being said, the Omega is more than capable of operating independently, and can generally be relied upon to put up a fight no matter what range an engagement takes place at.
+Capabilities
+Weighing in at 85 tons, the Omega's land speed is relatively unremarkable for its size; a top running speed of 50kmph puts it amongst the slower Assault designs. That being said, it retains a good amount of manoeuvrability though the inclusion of jump jets, which help to make up for its lack of raw speed and also allow it to move into an elevated firing position faster than most of its peers. 14.5 tons of armour, while not the most that the chassis can carry, is adequate for a design that can effectively wear down the enemy while they are still at range. The price paid by the Omega's lack of speed is redeemed in terms of raw weaponry. Offensively, the Omega carries a good spread of weapons; at range twin LRM-15 units are supplemented by a PPC, and the heatsinks to fire them all while running. Close-up these are joined by a trio of Medium Lasers; useful when the minimum range of the missiles comes into effect. Standards operating procedure when piloting an Omega is simply to fire all of the energy weapons up to 150 meters, and to drop out the Medium Lasers and start firing the LRMs at ranges beyond this. As under this firing pattern the PPC is generally never cycled out, 'techs servicing the Omega must pay particular attention to the PPC as it sees the most use by far.
+Technology Base: | Inner Sphere | 85.00 tons |
+Chassis Config: | Biped | Cost: | 7,510,260 C-Bills |
+BV2: | 1,797 | Tech Rating/Era Availability: | D/C-E-D |
+|
+Equipment | | | Mass |
+Internal Structure: | Standard | 8.50 |
+Engine: | 255 | Fusion Engine | 13.00 |
+Walking MP: | 3 |
+Running MP: | 5 |
+Jumping MP: | 3 Standard |
+Jump Jet Locations: 1 CT, 1 LL, 1 RL | 3.00 |
+Heat Sinks: | 22 - Single (10 in engine) | 12.00 |
+Heat Sink Locations: 4 LT, 4 RT, 4 RA |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: | 232 points - Standard Armor | 14.50 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 27 | 35 |
+Center Torso (rear): | | 10 |
+R/L Torso: | 18 | 28 |
+R/L Torso (rear): | | 8 |
+R/L Arm: | 14 | 23 |
+R/L Leg: | 18 | 30 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+PPC | RA | 10 | 3 | 7.00 |
+LRM-15 | RT | 5 | 3 | 7.00 |
+Medium Laser | LT | 3 | 1 | 1.00 |
+LRM-15 | LT | 5 | 3 | 7.00 |
+Medium Laser | CT | 3 | 1 | 1.00 |
+Medium Laser | HD | 3 | 1 | 1.00 |
+@LRM-15 (16) | RT | -- | 2 | 2.00 |
+@LRM-15 (16) | LT | -- | 2 | 2.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 8 | Points: 18 |
+3j | 2 | 2 | 1 | 0 | 4 | 0 | Structure: 7 | |
+Special Abilities: SRCH, ES, SOA, LRM 1/1/1, IF 1 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+5/8/2011
+Ice Hellion
+Nice job.
+It has everything a lvl 1 Assault 'Mech could ask for.
+5/7/2011
+Warhawk
+Very nice. I can see it working alongside Stalkers in a nice role also.

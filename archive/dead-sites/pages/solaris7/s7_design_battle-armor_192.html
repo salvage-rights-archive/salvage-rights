@@ -1,0 +1,533 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+
+function adminAlertPopUp(url)
+{
+    if (confirm('Do you want to report this design to the Moderators?'))
+    {
+    alert = window.open(url, "Alert", "width=200,height=200");
+    window.alert.focus();
+    }
+}
+
+function updateFloat(element, add_y)
+{
+    var y = 0;
+    var floater = Get_Object(element);
+    if (document.body.scrollTop) { y=document.body.scrollTop; }
+    if (document.documentElement.scrollTop) {y=document.documentElement.scrollTop; }
+    floater.style.top = y + add_y;
+}
+
+function Get_Object(name) {
+  var fobj
+  if (document.getElementById) {
+    fobj = document.getElementById(name);
+  } else if (document.all) {
+    fobj = document.all[name];
+  } else if (document.layers) {
+    if (document.layers[name]) {
+      fobj = document.layers[name];
+    } else {
+      fobj = document.layers.testP.layers[name];
+    }
+  }
+  return fobj
+}
+
+var ns6 = (document.getElementById)? true:false;
+var ns4 = (document.layers)? true:false;
+var ie4 = (document.all)? true:false;
+
+function getPageCoords (element) {
+  var coords = {x: 0, y: 0};
+  while (element) {
+    coords.x += element.offsetLeft;
+    coords.y += element.offsetTop;
+    element = element.offsetParent;
+  }
+  return coords;
+}
+
+function ShowPopup(sDivName){
+	var Marker;
+	var DivToShow;
+	var MarkerPos;
+
+	if (ns4) DivToShow=document.layers[sDivName]
+		else if (ie4) DivToShow=document.all[sDivName]
+	else if (ns6) DivToShow=document.getElementById(sDivName);
+
+	if (ns4) Marker=document.layers["DivMarker"]
+		else if (ie4) Marker=document.all["DivMarker"]
+	else if (ns6) Marker=document.getElementById("DivMarker");
+
+	MarkerPos=getPageCoords(Marker);
+
+	//DivToShow.style.top = MarkerPos.y;
+	//DivToShow.style.left = MarkerPos.x;
+
+	if (ns4) {
+		getStyleRef(sDivName).top = MarkerPos.y + 230;
+		getStyleRef(sDivName).left = MarkerPos.x + 520;
+	}
+	else {
+		DivToShow.style.top = MarkerPos.y;
+		DivToShow.style.left = MarkerPos.x;
+	}
+
+	if (ns4) DivToShow.visibility = "show"
+		else if (ie4) DivToShow.style.visibility = "visible"
+	else if (ns6) DivToShow.style.visibility="visible";
+
+}
+
+function getStyleRef(id)
+{
+  var value = false;
+
+  if(document.layers)
+    value = document.layers[id];
+  else
+  {
+    if(document.all)
+      value = document.all[id];
+    else
+    {
+      if(document.getElementById)
+        value = document.getElementById(id);
+    }
+    if(value)
+      value = value.style;
+  }  //  end else
+
+  return value;
+}  //  end function
+
+function HidePopup(sDivName){
+	if (ns4) document.layers[sDivName].visibility = "hidden"
+	else if (ie4) document.all[sDivName].style.visibility = "hidden"
+	else if (ns6) document.getElementById(sDivName).style.visibility="hidden";
+}
+//-->
+</script>
+<link REL="stylesheet" TYPE="text/css" HREF="/TRO/Includes/TRO.css">
+<body onscroll="updateFloat('floatingDiv', 5);">
+
+<div class="UpperRightFloat" id="floatingDiv">
+
+<a href="javascript:window.print();"><img src="/Boards/images/icon_print.gif" border="0" alt="Print" title="Print" /></a>&nbsp;
+<a href="javascript:window.close();"><img src="/images/icons/window_delete.png" border="0" alt="Close Window" title="Close Window" /></a>
+</div>
+
+<center><font class="SmallText">
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #192<br>
+MONDAY, AUGUST 15, 2005<BR>
+693 DOWNLOADS<BR><BR></font></center>
+<table WIDTH="675" CELLPADDING="0" CELLSPACING="0" BORDER="0">
+  <tr>
+    <td valign="top">
+	<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+	  <tr>
+	    <td COLSPAN="2" ALIGN="CENTER" Class="Header"><b>Light Infantry Suit&nbsp;LIS-X</b></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Level:</td>
+	    <td>
+	    Custom Level 2 / 3058</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Technology:</td>
+	    <td>
+	    Clan&nbsp;PA(L)&nbsp;Humanoid</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td><font FACE="" SIZE="2">Designer: </td>
+	    <td>
+	    <a href="" onClick="window.opener.location.href='/Members/MemberProfile.asp?ID=1974'; return false;">Prometheus Fire</a></td>
+	  </tr>
+	  <tr Class="AltRow">
+	    <td><font FACE="" SIZE="2">Armory: </td>
+		<td>
+		<a href="" onClick="window.opener.location.href='/Armory/ArmoryInfo.asp?ID=960';window.opener.focus(); return false;">Prometheus Armory</a></td>
+	  </tr>
+		
+		 <tr Class="MainRow">
+		   <td colspan="2" align="center"><font SIZE="1" FACE=""><A HREF='/Files/TRO/BattleArmor/Light_Infantry_Suit192.bac'>Light Infantry Suit BAC (Battle Armour Construction) File</A></font></td>
+		 </tr>
+		
+	</table>
+	
+<br>
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+  <TR>
+    <TD COLSPAN=3 CLASS="Header">Faction Availability</TD>
+  </TR>
+</table>
+<div class="FactionList" id="FactionList">
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+
+  <TR CLASS="MainRow">
+	
+	<TD ALIGN="CENTER"><IMG SRC='/Images/Logos/StIvesCompact.jpg' BORDER=0 HEIGHT=20 WIDTH=20></TD>
+    <TD>House Allard-Liao</TD>
+    <TD CLASS="SmallText">Inner Sphere</TD>
+
+  </TR>
+
+  <TR CLASS="AltRow">
+	
+	<TD ALIGN="CENTER"><IMG SRC='/Images/Logos/FederatedCommonwealth.jpg' BORDER=0 HEIGHT=20 WIDTH=20></TD>
+    <TD>House Davion</TD>
+    <TD CLASS="SmallText">Inner Sphere</TD>
+
+  </TR>
+
+  <TR CLASS="MainRow">
+	
+	<TD ALIGN="CENTER"><IMG SRC='/Images/Logos/CapellanConfederation(new).jpg' BORDER=0 HEIGHT=20 WIDTH=14></TD>
+    <TD>House Liao</TD>
+    <TD CLASS="SmallText">Inner Sphere</TD>
+
+  </TR>
+
+  <TR CLASS="AltRow">
+	
+	<TD ALIGN="CENTER"><IMG SRC='/Images/Logos/FederatedCommonWealth.jpg' BORDER=0 HEIGHT=20 WIDTH=20></TD>
+    <TD>House Steiner-Davion</TD>
+    <TD CLASS="SmallText">Inner Sphere</TD>
+
+  </TR>
+
+  <TR CLASS="MainRow">
+	
+	<TD ALIGN="CENTER"></TD>
+    <TD>New Star League</TD>
+    <TD CLASS="SmallText">Inner Sphere</TD>
+
+  </TR>
+
+</table>
+</div>
+</td>
+    <td VALIGN="TOP" ALIGN="RIGHT">
+    <table WIDTH="325" HEIGHT="100%" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+      <tr>
+        <td ALIGN="CENTER" Class="Header"><font class="SmallText">BATTLEROM IMAGE SEPTEMBER&nbsp;19, 3059</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><font class="SmallText">** FOR ISF USE ONLY **</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><IMG SRC='/Images/Art/Achilles.jpg' HEIGHT='289' WIDTH='325'></td>
+      </tr>
+    </table>
+    </td>
+  </tr>
+  <tr>
+    <td COLSPAN="2"><BR>
+    <title>Light Infantry SuitLIS-X</title>
+<H4 align="center">BATTLE ARMOUR FACTORY CONSTRUCTION REPORT</h4>
+</br>
+<table border="0">
+<tr align="left">
+<th>Battle Armour Name:</th>
+<th>Light Infantry Suit LIS-X</th>
+</tr>
+<tr>
+<td><b>Tech Base:</b></td>
+<td>Clan</td>
+
+</tr>
+<tr>
+<td><b>Chassis Design:</b></td>
+<td>Humanoid</td>
+</tr>
+<tr>
+<td><b>Chassis Weight:</b></td>
+<td>PA(L) : Chassis Weight 0 - 400kg</td>
+</tr>
+<tr>
+<td><b>Chassis Movement:</b></td>
+</tr>
+
+<tr>
+<td>&nbsp;&nbsp;Ground Movement:</td>
+<td>32.4 km/h</td>
+</tr>
+<tr>
+<td>&nbsp</td>
+<td></td>
+</tr>
+<tr>
+<td><b>Power Plant:</b></td>
+<td>(Unknown)</td>
+</tr>
+<tr>
+
+<td><b>Armour Type:</b></td>
+<td>(Unknown) Standard</td>
+</tr>
+</table>
+<dl>
+<dt><b>Armament:</b></dt>
+<dd>1 x Unknown Heavy Machine Gun</dd>
+<dd>1 x Unknown Assault Rifle</dd>
+<dt>&nbsp;</dt>
+<dt><b>Manufacturer:&nbsp;&nbsp;&nbsp;</b></dt>
+<dt><b>&nbsp;&nbsp;&nbsp;Location:&nbsp;&nbsp;&nbsp;</b>(Unknown)</dt>
+
+<dt><b>Communications System:&nbsp;&nbsp;&nbsp;</b>(Unknown)</dt>
+<dt><b>Targetting and Tracking System:&nbsp;&nbsp;&nbsp;</b>(Unknown)</dt>
+<dd><br>
+</dd>
+</dl>
+</br>
+</br>
+<p>
+<b>OVERVIEW:</b>
+</br>
+It was well known that replacements would be needed for the combat </br>
+
+attrition of the Prometheus Elemental warriors and the solution was to </br>
+train new infantry soldiers - however,  new armor was needed to equip </br>
+them as the Elemental armor was too large and bulky for soldiers with </br>
+an average build.</br>
+</br>
+In 3055, the engineers and infantry commanders of the Prometheus </br>
+Project met and worked up equipment solutions to outfit the raising </br>
+numbers on infantrymen that were being trained by the Prometheus </br>
+Elemental warriors.  </br>
+
+</br>
+In order to improve on the original Clan Elemental battlearmor 4 </br>
+designs of varying weight classes were conceived to give flexibility </br>
+and lethality to infantry operations.  It was felt that with this variety </br>
+infantry commanders would have multiple options to support and </br>
+affect battlemech and conventional warfare.</br>
+</br>
+In addition to the battlearmor designs, a heavy infantry combat vehicle </br>
+was designed for the rapid transport of those armored troops into </br>
+combat.</br>
+
+</br>
+Led by Clan Elemental warriors, this equipment was to make the over </br>
+1000 infantrymen of the Prometheus military a force to be reckoned </br>
+with.</br>
+</br>
+</p>
+<p>
+<b>CAPABILITITES:</b>
+</br>
+Light, quick and agile this is the staple for the Light Fighter squads of </br>
+the Prometheus military.  Outfitted with a heavy machine gun with </br>
+
+hardened anti-armor ammunition and carrying an assault rifle these </br>
+suits give troopers multiple battlefield roles from infantry combat to light </br>
+anti-battlemech operations.</br>
+</br>
+Easy to manufacture in large quantities, this suit is the lowest level of </br>
+armament for infantry soldiers in the Prometheus military.  Although </br>
+lightly armored, especially against battlemech class weaponry, it gives </br>
+suited infantry a distinct advantage over standard infantry troops.  </br>
+</br>
+Using armored gloves, the suit can be used in anti-battlemech swarm </br>
+
+and leg attacks provided it can survive long enough to close and </br>
+execute those attacks.</br>
+</br>
+</p>
+<p>
+<b>DEPLOYMENT:</b>
+</br>
+The standard deployment scheme for the Light Infantry Suit is no less </br>
+than 8 troopers to a squad.  Heavy APC's are generally enough to </br>
+transport a squad of these troopers.</br>
+</br>
+
+The Prometheus military currently deploys these squads in mass </br>
+formations in order to bring their firepower to bear.  Standard heavy </br>
+APC's (20-40 tons) are easily able to transport these squads and </br>
+ultra-heavy APC's (50-70 tons) are usually able to transport 2 squads </br>
+of this useful troopers.</br>
+</br>
+</p>
+<hr>
+</br>
+<H5 align="center">-- DETAILED REPORT --</H3>
+<table border="0">
+
+<tr align="left">
+<th width="180">Type/Model:</th>
+<th width="380">Light Infantry Suit LIS-X</th>
+</tr>
+</table>
+<table border="0">
+<tr align="center">
+<th width="180" align="left">Chassis Details:</th>
+<th width="250"></th>
+<th width="50" align="center">Slots</th>
+<th width="70" align="right">Mass</th>
+</tr>
+
+<tr>
+<td><b>Chassis Class:</b></td>
+<td>PA(L) Humanoid</td>
+<td align="center">0</td>
+<td align="right">130</td>
+</tr>
+<tr>
+<td><b>Motive Systems:</b></td>
+</tr>
+<td>&nbsp;&nbsp;&nbsp;Ground Movement:</td>
+<td>3 MP</td>
+
+<td align="center">0</td>
+<td align="right">50</td>
+</tr>
+<tr>
+<td><b>Armor Type:</b></td>
+<td>2 points Standard</td>
+<td align="center">0</td>
+<td align="right">50</td>
+</tr>
+<tr>
+<td><b>Chassis Manipulators:</b></td>
+
+</tr>
+<tr>
+<td>&nbsp;&nbsp;Left Arm:</td>
+<td>Armored Glove</td>
+<td align="center">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;Right Arm:</td>
+<td>Armored Glove</td>
+<td align="center">0</td>
+
+<td align="right">0</td>
+</tr>
+</table>
+<hr>
+<table border="0">
+<tr>
+<th width="300" align="left">Weapons and Equipment:</th>
+<th width="80" align="left">Loc</th>
+<th width="50" align="right">Shots</th>
+<th width="50" align="center">Slots</th>
+<th width="70" align="right">Mass</th>
+
+</tr>
+<tr>
+<td>&nbsp;Heavy Machine Gun</td>
+<td>Right Arm</td>
+<td align="right">200</td>
+<td align="center">2</td>
+<td align="right">165</td>
+</tr>
+<tr>
+<td>&nbsp;Assault Rifle</td>
+<td>Right Arm</td>
+
+<td align="right">15</td>
+<td align="center">1</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr
+></table>
+</table>
+<table border="0">
+<tr>
+
+<th width="440" align="left"></th>
+<th width="50" align="center"></th>
+<th width="70" align="right"></th>
+</tr>
+<tr>
+<td><b>Chassis Totals:</b></td>
+<td align="center">3</td>
+<td align="right">400</td>
+</tr>
+<tr>
+<td>Slots and Mass Left:</td>
+<td align="center">3</td>
+
+<td align="right">0</td>
+</tr>
+<tr>
+<td>&nbsp</td>
+<td></td>
+<td></td>
+</tr
+><tr>
+<td><b>Battle Armour BV:</b> 29      (Squad of 5 BV: 145)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><b>Battle Armour Cost:</b> 531,578 C-Bills (731,578 With Trooper) </td>
+
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><b>Battle Armour Mechanised:</b> Omni-Mechs</td>
+<td></td>
+<td></td>
+</tr
+><tr>
+<td><b>Battle Armour Attacks:</b> Swarm and Leg Attacks</td>
+<td></td>
+<td></td>
+
+</tr
+><tr>
+<td>&nbsp</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><small>Battle Armour Factory ver 2.0.0.8</small></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><small>Battletech(R) is a trademark of WizKids, LLC.</small></td>
+<td></td>
+<td></td>
+</tr>
+
+</table>
+</td>
+  </tr>
+  <tr>
+	  <td HEIGHT="15"></td>
+  </tr>
+  <tr>
+    <td colspan=2 align="center">
+
+	</td>
+  </tr>
+</table>

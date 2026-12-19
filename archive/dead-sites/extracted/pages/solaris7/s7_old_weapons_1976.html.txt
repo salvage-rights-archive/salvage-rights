@@ -1,0 +1,148 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=1976
+WAYBACK CAPTURE: 20010601000609
+FILE: pages/solaris7/s7_old_weapons_1976.html
+TITLE: Ion Cannon
+
+|
+Custom Weaponry |
+Ion Cannon |
+BattleMech |
+|
+The Ion Cannon is a weapon designed with the technology base of the Particle Projector Cannon, but at a much larger scale. Basically the Ion Cannon is a double sized PPC cannon that fires an oversized chunk of superheated plasma at long distances. Very similar to a modern particle accelerator, the Ion Cannon got its name from a group of scientists who studied the effects the weapon had on the surrounding atmospheric pressures and elements, and what changes the weapon made to them. It was deterimined that the cannon was so hot that it would actually move molecular ions from one to another, creating new isotopes in the air. So how does it work? Basically (using Tech 2 rules) the Ion Cannon must charge itself for at least 1 combat round before it may fire. So, during its charging phase the Ion Cannon gives the mech 15 heat. Also, during the round when the weapon is fired, the mech will gain another 15 heat (for 30 total in 2 rounds). Should the weapon be charged for more than 1 combat round, the heat will increase by 2. So, on the second round of charging the Ion Cannon will add 17 heat, then 19 heat, then 21, and so on, as long as the mechwarrior decides to keep the weapon charged. However, even if the weapon is charged for multiple rounds the heat is only 15 when it is actually fired.
+|
+|
+Notes:  Energy Weapon
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+3 |
+1-7 |
+8-14 |
+15-23 |
+|
+|
+Weight: |
+8 |
+|
+Damage: |
+30 |
+Heat: |
+15* |
+|
+Criticals: |
+4 |
+Ammo: |
+none |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+Vincent
+1/30/2001 10:22:24 AM |
+Rating 4
+|
+|
+I see possibilities here, dont let the naysayers get you
+down, this has some real potential.
+I am thinking along the lines of a MadCat design, fusion
+XL, 5DB H/S, alternate firing pattern. Excellent support
+potential. |
+|
+|
+illumanatis agent 0701
+12/2/2000 6:32:38 PM |
+Rating 3
+|
+|
+not bad laddie! not bad! mad cat would call this a munchy
+wepon. not i. i am a fan of lams & concider how often i
+fire due to the way i desighn i genrally have to get close
+& that may take a turn or 2 & only genrally mount 1 to 3
+wepons systems oneof which being a primary... which i
+belive this would be ideal for one of special forces lam
+units. the illumanatis thanks you for your desighn... you
+will probably knotice one or 2 of your lab personell
+missing along with files critical to the desighn. our
+agents have been recalled. & you spheroids worry about
+comstar infaltration... dont worry you will also knotice
+your bank accounts getting an occasional over balance.. our
+way of thanks |
+|
+|
+FatherChaos
+8/14/2000 12:56:40 AM |
+|
+|
+OK, after careful consideration, I've decided that the Ion
+Cannon variant that was first posted was a little too
+consuming for practical use. So, what I've done is updated
+the weapon with its original configuration that was
+originally conceived. I've reduced the heat back to 15
+(instead of 20), and made its weight and criticals a little
+more reasonable for a weapon that fires every 2 rounds. I
+just didn't want to make a strong weapon that could
+vaporize a light mech on the first turn, so put in the
+charge and fire penalty. Let me know what you think of the
+new variant of this weapon. |
+|
+|
+Blaine Hawker
+8/2/2000 7:40:10 PM |
+Rating 2
+|
+|
+I have to agree. The heat is tremendous, way too much for
+just about any 'Mech, unless it's loaded to the gills with
+double heat sinks. I think with some tweaking though, it
+could become a VERY good piece of military hardware, one
+that I even might use in my games (with your permission of
+course). About all I could suggest is to gear down the
+heat a little bit, and up the damage. I can see you've
+tried to make a FAIR weapon (none of this 1 heat, 1 ton, 1
+critical, 3000 damage weapon crap), but you might have
+tried a bit too hard. I know that I wouldn't load my 'Mech
+with a weapon that would cause an automatic shutdown in one
+shot for thirty damage. Just some constructive criticism
+from someone who definitely isn't the greatest Mechwarrior
+ever, but at least HOPES he knows what he's talking about
+^_~ A rating of 2... for now |
+|
+|
+retlok
+8/2/2000 12:31:26 AM |
+Rating 2
+|
+|
+Ok, at least some thought went into this one. Plausable
+fluff... severe heat penalties outweigh the extreme damage.
+But, think like a soldier my friend, not a scientist. This
+weapon has now tactical use on a battle field. The heat
+cost is too high, and the damage load nowhere near deadly
+enough to give reason for the every other round fire rate.
+(don't mistake that as guidance to increase the damage to
+an ungoddly rate.) |
+|
+|
+|
+Overall Rating
+2.75   |

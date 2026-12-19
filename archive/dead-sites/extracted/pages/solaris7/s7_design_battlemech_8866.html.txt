@@ -1,0 +1,203 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8866
+WAYBACK CAPTURE: 20071014093347
+FILE: pages/solaris7/s7_design_battlemech_8866.html
+TITLE: King Warlord KGW-3GECX
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8866
+MONDAY, AUGUST 27, 2007
+UPDATE: 8/28/2007
+42 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8866]
+|
+King Warlord KGW-3GECX |
+Level: |
+Custom Level 3 / 3060 |
+Technology: |
+Mixed Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Cowboy |
+Armory: |
+Garrett-Ericson |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER 23, 3056 |
+** FOR ISF USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 300 |
+9.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+C Double Heat Sinks: |
+16 [32] |
+6T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+C Ferro-Fibrous |
+Tons |
+10 |
+16 |
+Head |
+3 |
+9 |
+Center Torso |
+31 |
+52/10 |
+L/R Torso |
+21 |
+32/10 |
+L/R Arm |
+17 |
+34 |
+L/R Leg |
+21 |
+42 |
+|
+|
+Standard |
+Battle Value: |
+2329 |
+|
+C-Bill Cost: |
+23,272,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C Gauss Rifle |
+RA |
+6 |
+12 |
+1 |
+C Gauss Rifle |
+LA |
+6 |
+12 |
+1 |
+C Ultra AC/20 |
+LT |
+8 |
+12 |
+1 |
+C ER PPC |
+RT |
+2 |
+6 |
+1 |
+Medium Laser |
+H |
+1 |
+1 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Ammo (Gauss Rifle) 8 |
+RA |
+1 |
+1 |
+1 |
+Ammo (Gauss Rifle) 8 |
+LA |
+1 |
+1 |
+1 |
+Ammo (Ultra Autocannon/20) 5 |
+LT |
+1 |
+1 |
+1 |
+Ammo (Ultra Autocannon/20) 5 |
+CT |
+1 |
+1 |
+2 |
+C Double Heat Sink |
+RT |
+4 |
+2 |
+1 |
+C Double Heat Sink |
+RL |
+2 |
+1 |
+1 |
+C Double Heat Sink |
+LL |
+2 |
+1 |
+|
+Totals |
+|
+43 |
+48 |
+Overview: |
+It should be noted here that at the time of this model Garrett-Ericson had absolutely no understanding of clan technology. This is a field modification which was made with the help of a captured clan technician after a particular devistating attack on a drop ship of Clan Smoke Jaguar. While we did not have the means to produce this battlemech in the year it was created, new agreements with Clan wolf in exhile have opened the possibility of running a production line of these battlemechs. However for purposes of intel, this battlemech should be seen as a field modification. |
+Capabilities: |
+This field modification of the KGW-3GE is still in use today,  by relatives of the original pilot Gene Carlos. Our understanding of technology has worked out some of the bugs that plagued this first model. The mech was known for losing more armor than was nescessary because of the field refit of Salvaged clan Ferro-Fibrous armour, which was the only way to replace the armor lost to the King Warlord at the time of this refit.
+The catastrophic explosion of the Gauss Rifles in each arm, did show the pilot of the machine exactly how dangerous it was to get caught too close in to the fighting.
+A venerable powerhouse at long range it still has the ammunition problems that have plagued all king warlord designs since the 2-E however, the addition of the Salvaged Clan Erppc with it's much greater damage out put make this battlemech a gem.
+Two Innersphere medium lasers were added in the field after the small laser mounted in the head was destroyed in a lucky shot that nearly killed Gene Carlos in her cockpit.  The medium lasers were added to suppliment some of the weight lost by the addition of the salvaged clan technology  and the clan Double heatsinks which are prone to fail since they don't exactly fit right in the internal slots of the engine did well to round out the weight of the refit.
+Despite all the regular problems of relying too much on ammunition this battlemech has some pretty stiff problems just based on the inherent design incompatability with the salvaged clan technology.
+--Game Notes--
+On a roll of 2-or 3 firing either the UAC20 or the Gauss rifles. The weapon locks up. And remains dead until repaired by a technician with a skill level no less than 4.  Due to their incompatability with the current fcs of the battlemech an additional +1 modifier is added to all gunnery skill rolls.
+The Armor of the Battlemech was pieced on as a field modification when no standard armor could be found to suppliment the armor lost to it.  As such whenever any location takes ten or more points of damage a save roll (2d6) must be rolled. On a result of 6 or less the armor melts away inflicting another 10 points of damage to that location. Critical damage has been dealt due to this destruction of armor.
+Whenever any heat sink  takes a critical hit, it could cause all the heat sinks of the battlmech to shut down for atleast  1 round. The pilot of this mech should make another save roll (2d6) on a result of 5 or less the heatsinks do shut down BEFORE the heat phase of the round the battlemech took the critical hit. |
+Configuration / Variants: |
+The only "Valid"Variant of this King Warlord remains the tried and true KGW-3E |
+Battle History: |
+After the devistation of a Clan Smoke Jaguar drop ship, on a planet near the home world of the 18th RCT, the KGW-3E piloted by Gene Carlos was damaged, to a degree most of the 18th RCT techs thought was unrepairable. When, Marshal Storm Redhawk marched three clan technicians found on the dropship into the repair bay of the makeshift field center, he informed all around that they were his bondsmen, taken fair by the rules of Clan Honour,and as such they would repair the mech they had nearly destroyed. Even so the clan technicians who had only read of the lowgrade technology used by the innersphere they were not capable of repairng the battlemech to pristine working conditions. The refit however, served it's purpose and continues to do so to this day in the little known Mercenary group "Redhawks Rebels" Lead by one Micheal Adam Redhawk. Reports of this particular variant have been cited from battlefields all over the inner sphere, and it is even believed Gene Carlos herself was taken along with Prince Davion's forces when he lead the assault on the clan homeworlds. |
+Deployment: |
+This battlemech is still in use as of 3071 and Garrett-Ericson's new Clan Division is considering creating an assembly line to recreate the battlemech with the help of Kahn Phelan Ward of clan wolf in exhile. Although the battlemech will still be viewed as quite pricey, the unique use of clan and innersphere mixed Technology will make this Battlemech a genuine one of a kind article on the field should that ever come about. Seen largely a variant of this Battlemech was seen recently in the Solaris Championships. The pilot of this battlemech is either classified by the company or unknown to them as they are claiming to have no knowledge of this variant. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/8/2007 |
+|
+At the same time better and worse than the KGW-3E.
+Better since it has even more firepower; worse because it has even more ammo problem. |
+ArcAngel |
+0 |
+8/27/2007 |
+|
+Better than most Mixed Tech mechs, as you clearly identify how the technology was obtained. You also put a fair bit of effort into detailing on complications of combining the two technologies. Good Job |
+|

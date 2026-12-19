@@ -1,0 +1,89 @@
+SOURCE: http://www.solaris7.com:80/TRO/BattleArmor/BattleArmorInfo.asp?ID=18
+WAYBACK CAPTURE: 20050907223452
+FILE: pages/solaris7/s7_design_battle-armor_18.html
+TITLE: Pincer 1
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #18
+WEDNESDAY, MAY 05, 2004
+298 DOWNLOADS
+Pincer 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Light Humanoid |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE FEBRUARY 1, 3067 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+|
+|
+BATTLE ARMOUR CONSTRUCTION REPORT
+-- Battle Armour Overview --
+Battle Armour Name: Pincer 1
+Tech Base: Inner Sphere
+Chassis Shape: Humanoid
+Chassis Weight: Light - Chassis Weight 401 - 750kg
+Chassis Movement
+Ground Movement : 32.4 km/h
+Jump Distance : 60m
+Chassis Armour: Standard
+OVERVIEW
+The pincer is a light battle armor designed for infliration and light units.
+CAPABILITITES
+Carring an ECM suit she can sneak up on enemies and either provide tag support or attack from
+multiple angels. She is a light unit not designed for direct comat. She can carry a support weapon of
+up to 200kg on her left arm wich can be any of the following:
+support laser
+Support machine gun
+Magshot gauss rifle (usualy special forces use this model)
+Tsunime Gauss Rifle
+Light Recollise rifle
+DEPLOYMENT
+Over 1100 are being used.
+-- DETAILED REPORT --
+Slots Mass
+Chassis Model: Pincer 1
+Chassis System: Light - Humanoid 0 100
+Chassis Movement Systems
+Ground Movement : 3 MP 0 60
+Jump Distance : 2 MP 0 50
+Armour Type : 4 points Standard 0 200
+Chassis Manipulators
+Left Arm : No Manipulators 0 0
+Right Arm : Basic Manipulator 0 0
+_________________________________________________________________
+Chassis Equipment Loc Ammo Slots Mass
+ECM Suite Body N/A 1 100
+Custom/Configurable Selection RA 0 1 0
+Mission Equipment-40kg RA N/A 1 40
+Squad Support Weapon LA N/A 1 0
+Mission Equipment-200kg LA N/A 1 200
+_________________________________________________________________
+Chassis Totals: 5 750
+Chassis Slots/Mass Remaining: 3 0
+_________________________________________________________________
+Battle Armour Cost: 300,000 C-Bills
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Doc |
+0 |
+5/5/2004 |
+|
+Ok, the limited fluff, and misspelling hurts. However, there are some problems with the stats themselves. A light suit has two slots per arm, a Modular Weapon Mount requires one slot and weighs 10kg This gives you one free slot for a weapon.
+Now, both the Small Laser and MG require only a single slot, so you're good there. But the Tsumani and Light Recoilless Rifle both require two slots, while the Magshot requires three. Mission Equipment itself also requires a slot. |
+|

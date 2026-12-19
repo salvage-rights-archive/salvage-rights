@@ -1,0 +1,221 @@
+SOURCE: http://www.solaris7.com:80/TRO/Aerospace/FighterInfo.asp?ID=65
+WAYBACK CAPTURE: 20050914134554
+FILE: pages/solaris7/s7_design_fighter_65.html
+TITLE: Eagle F-15TAR 1
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #65
+SUNDAY, APRIL 25, 2004
+105 DOWNLOADS
+Eagle F-15TAR 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Aerospace |
+Tonnage: |
+90 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Eagle F-15TAR HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE MAY 11, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Eagle F-15TAR
+Tech: Inner Sphere / 3067
+Vessel Type: Aerospace OmniFighter
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 90 tons
+Power Plant: 270 Fusion
+Safe Thrust: 5
+Maximum Thrust: 8
+Armor Type: Standard
+Armament:
+1 Large Pulse Laser
+------------------------------------------------------------------------------
+==Overview:==
+The F15TAR Eagle II is the standard heavy fighter in use.
+==Capabilities:==
+THe Eagle is an omni-fighter but has a built in large pulse laser in the nose
+as her fixed armament to make sure the fighter always has a weapon. SHe has 48
+tons of pod space to blow. MOst pilots opt for a an all energy setup but a few
+aces have equiped large caliber autocannons for the sheer stopping power.
+Variants
+Has 48 tons of pod space available.
+Primary
+Class/Model/Name: Eagle Primary F-15TAR
+Mass: 90 tons
+Equipment: Mass
+Power Plant: 270 Fusion 14.50
+Thrust: Safe Thrust: 5
+Maximum Thrust: 8
+Structural Integrity: 9 .00
+Total Heat Sinks: 10 Double .00
+Fuel: 3.00
+Cockpit & Attitude Thrusters: 3.00
+Armor Type: Standard (232 total armor pts) 14.50
+Standard Scale Armor Pts
+Location: L / R
+Nose: 116
+Left/Right Wings: 35/35
+Aft: 46
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+1 Large Pulse Laser Nose 9 9 -- -- 10 7.00
+1 Medium Pulse Laser RW 6 -- -- -- 4 2.00
+1 Medium Pulse Laser LW 6 -- -- -- 4 2.00
+1 Medium Pulse Laser RW 6 -- -- -- 4 2.00
+1 Medium Pulse Laser LW 6 -- -- -- 4 2.00
+1 Medium Pulse Laser RW 6 -- -- -- 4 2.00
+1 Medium Pulse Laser LW 6 -- -- -- 4 2.00
+1 Rotary AC/5 RW 20 20 -- -- 6 10.00
+1 Rotary AC/5 LW 20 20 -- -- 6 10.00
+Ammo (RAC/5) 120 --- 6.00
+1 Targeting Computer 10.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 46 90.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 7,359,656 C-Bills
+Battle Value: 1,645
+Cost per BV: 4,473.96
+Weapon Value: 2,279 (Ratio = 1.39)
+Damage Factors: SRV = 36; MRV = 18; LRV = 0; ERV = 0
+BattleForce2: MP: 5, Armor/Structure: 6 / 0
+Damage PB/M/L: 5/3/-, Overheat: 4
+Class: FH; Point Value: 16
+Specials: omni
+Alpha
+Class/Model/Name: Eagle Alpha F-15TAR
+Mass: 90 tons
+Equipment: Mass
+Power Plant: 270 Fusion 14.50
+Thrust: Safe Thrust: 5
+Maximum Thrust: 8
+Structural Integrity: 9 .00
+Total Heat Sinks: 21 Double 11.00
+Fuel: 5.00
+Cockpit & Attitude Thrusters: 3.00
+Armor Type: Standard (232 total armor pts) 14.50
+Standard Scale Armor Pts
+Location: L / R
+Nose: 116
+Left/Right Wings: 35/35
+Aft: 46
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+1 Large Pulse Laser Nose 9 9 -- -- 10 7.00
+1 ER PPC RW 10 10 10 -- 15 7.00
+1 ER PPC LW 10 10 10 -- 15 7.00
+1 Streak SRM 6 RW 12 -- -- -- 4 4.50
+1 Streak SRM 6 LW 12 -- -- -- 4 4.50
+Ammo (Streak 6) 30 --- 2.00
+1 RL 20 (OS) RW 12 12 -- -- 5 1.50
+1 RL 20 (OS) LW 12 12 -- -- 5 1.50
+1 ER Medium Laser Aft 5 5 -- -- 5 1.00
+1 Targeting Computer 6.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 53 90.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 7,719,256 C-Bills
+Battle Value: 1,903
+Cost per BV: 4,056.36
+Weapon Value: 2,296 (Ratio = 1.21)
+Damage Factors: SRV = 60; MRV = 35; LRV = 6; ERV = 0
+BattleForce2: MP: 5, Armor/Structure: 6 / 0
+Damage PB/M/L: 5/3/2, Overheat: 1
+Class: FH; Point Value: 19
+Specials: omni
+Beta
+Class/Model/Name: Eagle Beta F-15TAR
+Mass: 90 tons
+Equipment: Mass
+Power Plant: 270 Fusion 14.50
+Thrust: Safe Thrust: 5
+Maximum Thrust: 8
+Structural Integrity: 9 .00
+Total Heat Sinks: 14 Double 4.00
+Fuel: 3.00
+Cockpit & Attitude Thrusters: 3.00
+Armor Type: Standard (232 total armor pts) 14.50
+Standard Scale Armor Pts
+Location: L / R
+Nose: 116
+Left/Right Wings: 35/35
+Aft: 46
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+1 Large Pulse Laser Nose 9 9 -- -- 10 7.00
+1 LRM 20+ArtIV RW 16 16 16 -- 6 11.00
+1 LRM 20+ArtIV LW 16 16 16 -- 6 11.00
+Ammo (LRM 20) 24 --- 4.00
+1 Streak SRM 6 RW 12 -- -- -- 4 4.50
+1 Streak SRM 6 LW 12 -- -- -- 4 4.50
+Ammo (Streak 6) 30 --- 2.00
+1 ER Medium Laser RW 5 5 -- -- 5 1.00
+1 ER Medium Laser LW 5 5 -- -- 5 1.00
+1 ER Medium Laser RW 5 5 -- -- 5 1.00
+1 ER Medium Laser LW 5 5 -- -- 5 1.00
+1 Targeting Computer 3.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 50 90.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 8,911,156 C-Bills
+Battle Value: 1,734
+Cost per BV: 5,139.08
+Weapon Value: 2,316 (Ratio = 1.34)
+Damage Factors: SRV = 45; MRV = 27; LRV = 5; ERV = 0
+BattleForce2: MP: 5, Armor/Structure: 6 / 0
+Damage PB/M/L: 5/4/2, Overheat: 4
+Class: FH; Point Value: 17
+Specials: omni, if
+Empty
+------------------------------------------------------------------------------
+Class/Model/Name: Eagle F-15TAR
+Mass: 90 tons
+Equipment: Mass
+Power Plant: 270 Fusion 14.50
+Thrust: Safe Thrust: 5
+Maximum Thrust: 8
+Structural Integrity: 9 .00
+Total Heat Sinks: 10 Single .00
+Fuel: 3.00
+Cockpit & Attitude Thrusters: 3.00
+Armor Type: Standard (232 total armor pts) 14.50
+Standard Scale Armor Pts
+Location: L / R
+Nose: 116
+Left/Right Wings: 35/35
+Aft: 46
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+1 Large Pulse Laser Nose 9 9 -- -- 10 7.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 10 42.00
+Tons Left: 48.00
+Calculated Factors:
+Total Cost: 5,195,531 C-Bills
+Battle Value: 863
+Cost per BV: 6,020.31
+Weapon Value: 1,153 (Ratio = 1.34)
+Damage Factors: SRV = 9; MRV = 8; LRV = 0; ERV = 0
+BattleForce2: MP: 5, Armor/Structure: 6 / 0
+Damage PB/M/L: 1/1/-, Overheat: 0
+Class: FH; Point Value: 9
+Specials: omni
+|
+|
+|
+|
+|

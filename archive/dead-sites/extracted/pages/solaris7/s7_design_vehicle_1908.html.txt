@@ -1,0 +1,205 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Vehicle&ID=1908
+WAYBACK CAPTURE: 20110513034415
+FILE: pages/solaris7/s7_design_vehicle_1908.html
+TITLE: Protector PSBT-3T
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1908
+WEDNESDAY, MAY 04, 2011
+149 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1908 ]
+Protector PSBT-3T
+Level: Custom Level 1 / 2750
+Technology: Inner Sphere  Tracked
+Tonnage: 90 Tons
+Designer: Thunder
+Armory: Improbable Designs
+Type/Model: |
+Protector PSBT-3T |
+Tech: |
+Inner Sphere / 2750 |
+Config: |
+Tracked Vehicle |
+Rules: |
+Level 1, Custom design |
+|
+|
+Mass: |
+90 tons |
+Power Plant: |
+270 GM Fusion |
+Cruise Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Armor Type: |
+Standard |
+Armament:
+2 LRM 15s
+1 Autocannon/5
+1 PPC
+1 SRM 4
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Notes:
+Original design: http://solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=12273
+Challenge for the design: http://www.solaris7.com/boards/topic.asp?TOPIC_ID=4397
+Overview:
+The Protector Siege Battle Tank is a statement of the desperate measures men will attempt to save their homeland.   During the reunification wars the Taurian Concordant could not afford to pass up any opportunity to push firepower onto the battlefield.   When the Star League forces finally cut off the Protector Battlemechs production facility, they rightfully expected a decline in the number of combat units facing them.   Instead they found themselves facing even stiffer opposition in the form of the Protector Siege Tank.
+Capabilities:
+The problem facing the Taurians was deploying weapons built elsewhere onto a chassis they no longer had available.   To fix this problem quickly they took every short cut they could.   Since their lost mech was 90 tons, they immediately considered a 90 ton tank to replace it.   This caused problems in its own right since a vehicle is less efficient then a battlemech by a considerable margin. The point that had to give was in armor coverage.   In return they were able to effectively mount and return to the field the Protector's true essence.
+An Odd design choice was the rear mounting of the LRM batteries.   The design choice was to give the Protector the ability to prolong engagement times against Star league Heavy forces.   By moving "Forward" at flank speed, the Protector could keep typical heavy mechs at range even if they chased after the Tank at their own running speeds.
+Battle History:
+The Star League learned to hate these tanks.   Bearing more armor then average, and the "Cowardly" weapons arrangement prolonging battles made for interesting times for the invading league forces.   When the reunification was over these tanks were abandoned.   Disliked by the league forces, and of poor construction to begin with given their ad hoc nature, the tanks were simply junked.   This did not completely end the legacy of the Protector however.   Where a desperate Ad hoc conversion of a mech into a vehicle signaled the Start of the Star league, it also signaled the end.   Centuries later General Kerensky drew inspiration from the Protector when he ordered the creation of the Vesper, a Vehicularized Atlas.
+Variants:
+The Earliest Protector's weapons compliment was based on the PRT-7L's Twin AC, Twin LRM, Medium laser weapons mix.   Quickly this mix was changed in favor of the PRT-6L's PPC.   Though the tank could not hope to power the Twin PPC arrangement, an augmented mix between the two variants proved to enhance the ranged firepower considerably. Finally an offshoot of the PRT-8L's SRM capability   found it's way onto the tank bearing it's name creating a true amalgamation.
+Type/Model: |
+Protector PSBT-3T |
+Mass: |
+90 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+45 pts Standard |
+0 |
+9.00 |
+Engine: |
+270 Fusion |
+0 |
+14.50 |
+Shielding & Trans Equip: |
+|
+0 |
+7.50 |
+Cruise MP: |
+3 |
+|
+|
+Flank MP: |
+5 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Cockpit & Controls: |
+0 |
+4.50 |
+Crew: |
+6 Members |
+0 |
+.00 |
+Turret Equipment: |
+|
+0 |
+2.00 |
+Armor Factor: |
+232 pts Standard |
+0 |
+14.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+9 |
+40 |
+|
+Left / Right Sides: |
+9 |
+46/46 |
+|
+Rear: |
+9 |
+61 |
+|
+Turret: |
+9 |
+39 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+2 LRM 15s |
+Rear |
+0 |
+32 |
+3 |
+18.00 |
+1 Autocannon/5 |
+Turret |
+0 |
+40 |
+2 |
+10.00 |
+1 PPC |
+Turret |
+10 |
+|
+1 |
+7.00 |
+1 SRM 4 |
+Turret |
+0 |
+25 |
+2 |
+3.00 |
+TOTALS: |
+|
+10 |
+|
+8 |
+90.00 |
+Items & Tons Left: |
+|
+|
+|
+15 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,321,900 C-Bills |
+Battle Value: |
+1,392 |
+Cost per BV: |
+3,823.2 |
+Weapon Value: |
+1,253 / 1,253 (Ratio = .90 / .90) |
+Damage Factors:     |
+SRDmg = 27; MRDmg = 24; LRDmg = 11 |
+BattleForce2: |
+MP: 3T,    Armor/Structure: 0 / 9 |
+|
+Damage PB/M/L: 3/4/3,    Overheat: 0 |
+|
+Class: GA,    Point Value: 14 |
+|
+Specials: if |
+Truthfully, I wanted more Cow Bell.
+User Reviews
+5/11/2011
+Searcher
+Give this a Lvl 2/Clan equipment upgrade and this is one bad **** mother.
+Design Updated on 5/4/2011 11:48:56 PM
+5/4/2011
+jadedtoxicpixie
+Galloping away from the box at flank speed there :D Not a bad piece of kit!
+5/4/2011
+Lafie
+Thats so far out of the box that it built a new box around itself.
+And I love it *grins*
+5/4/2011
+Lycaon
+Way out of the box and 100% cool for being so
+Design Updated on 5/4/2011 2:47:18 PM

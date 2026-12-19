@@ -1,0 +1,128 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8640
+WAYBACK CAPTURE: 20071011130203
+FILE: pages/solaris7/s7_design_battlemech_8640.html
+TITLE: Pheonix Hawk II PHX-4K
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8640
+WEDNESDAY, JUNE 27, 2007
+60 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8640]
+|
+Pheonix Hawk II PHX-4K |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+65 Tons |
+Designer: |
+Ironraven |
+Armory: |
+Miscellanious UnJunk |
+BMI (BattleMech Designer) File |
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JUNE 11, 3049 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+PXH-4 Pheonix Hawk II
+BattleMech Technical Readout
+PXH-4 Pheonix Hawk II
+Mass: 65 tons
+Chassis: Crucis Corean Lightweight
+Power Plant: VOX 325 XL
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: None
+Jump Capacity: 150 meters
+Armor: Ferro-Fibrous
+Armament:
+1 Lords Light ERPPC
+4 Medium Pulse Lasers
+2 srm-4
+Manufacturer(s):
+Kallon Industries
+Communications System: Garret T11-b
+Targeting & Tracking System: Garret A6
+Overview:
+Tai-i Militov's fingers sat lightly on the controls of his mech. He breathed slowly, the teachings of his forefathers with him. His ki reached beyond himself, into his machine, blending with steel, plasma and electronics. His mech, the Ryu Taka, was a part of him; he was a part of the mech. Together, they were calm, ready.
+He and his lances were dispursed through their sector of the space port, along with it's attached company of infantry, the regiment's taishintai. The streets had been sown with sensors, many buildings mined. His mind went to each, seeing it as Ryu Taka's computer scrolled through thier reports. The command channel's words flowed around them, like the winds of a coming storm. They would spread their wings soon, fly among their enemies.
+He could almost feel the wind on his skin, swirling around him, warm, smelling of charcoal smoke, incense and hot metal. His heart was like the beat of a smith's hammer, folding the blade of a sword. He felt the heat flush through him.
+Ryu Taka thrummed softly under him, as eager to run as a well trained horse. Ryu Taka has the strength of steel, the fleet feet of electricity in copper, the precision of silicon. A statue given life by the hands and will of artisans, grounded, solid.
+The Tai-i tightened his fingers fractionally, as if he was prepairing to draw a bow. A machine of the enemy was nearing. Ryu Taka stirred slightly, ready. The sensors' data flittered like the words of songbirds. His men would let the enemy pass, then strike at them from behind. They would sweep thier feet from under them, tumbling and crushing them like a great wave of water.
+Five mechs, passing through his hunting grounds. Blasphemers, unknowing of the Dragon yet obessed with five, as an evil man might be obsessed with his one good act in life. The Combine was built on fives. Five pillars, five rings, five ways. He held the fifth level of rank within the DCMS; Ryu Taka was the fifth of his kind. Five claws on the Dragon's hand. Five fingers on the hand of Kerensky. Soft, weak fingers against hard, sharp talons. Twisted honor, a perverted way. It was looking into a warped mirror.
+His men and thier weapons waited for his signal, he could feel their ki tremble within him. They were his warriors, pledging thier service to him and the Combine. He spoke to Ryu Taka, who whispered the words to the others. His enemy was the last in the column. Ryu Taka and Militov reached out, thier ki becoming one with the enemy's. They rose from thier crouch, shedding the cloak that had hidden thier thermal and electronic signature. The thunder of an explosive charge focused the attention of thier enemy away from them as they crashed through thier eggshell of concrete. There was nothing between mech and pilot, no more than between sword and hand or arrow and wind. They were empty of thought and emotion, embodying the peace of the void. This battle was no different than any they had fought, any yet to be fought. A man/machine would die, a machine/man would survive.
+They grabbed the back of the Dragonfly, pulling hard and forcing it off balance. The particle cannon stabbed into the back of the mech, a spear of energy. The enemy mech went rigid with the assault, like a man at the first assault of pain. The pulse lasers raked over the great wound rent in the armour, like cuts of a sword. They found the engine, the heart of the machine. The magnetic feild around the fusion reactor flailed wildly before collapsing, the superheated life blood cooled by the inward rush of the elements. They released the limp body of thier enemy, striking before it could finish falling. Again, blades of light flashed, this time to allow the enemy to pass into the next world incomplete, burning through the cockpit. The headless mech landed on the tarmac with suprising little noise.
+Tai-i Militov breathed out. Ryu Taka sighed with cooling contentment. Thier comrades had struck with equal suprise. The air carried no echo of the enemies' death cries. For all that these so called Clans had done, they had no understanding of war. As fighters, they had great skill, but thier ki was weak. These were not the first kills of the battle for the Dragon's Nest, for Luthien, nor would they be the last.
+The enemy would learn to be humble before the breath and talons of the Dragon.
+Developed from the PHX-2 Pheonix Hawk II, the PHX-4 is an uncommon machine found solely in the service of the Draconis Combine Mustered Solderly. Often assigned to and favored by the leaders of scouting and raiding units, they have met with suprisingly little enthusiasm from most pilots. Similiar in weight to the Dragon and Grand Dragon, the DCMS has often contemplated ended the production of the Pheonix Hawk II in favor of Dragons or Crusaders.
+The origional fourty-five ton Pheonix Hawk was created by enlarging the chassis of the Stinger by Orguss. Similiarly, the sixty ton frame of the Crusader owes a great deal of it's over all design to the Wasp. The Pheonix Hawk II, in turn, is derived from both the Crusader and the Pheonix Hawk internally, while externally it is nearly identical to it's name sake. Inspired in part by the Wolf Dragoon's Marauder II's ability to be "even more of a Marauder", the Pheonix Hawk II was origionally intended as a hunter/killer and reconisance mech. It's relatively open structure made it a natural for updating, but with a tainted reputation, it was given lowere priority compared to other models. Once permission was granted, the goal of producing the most advanced mech that was reasonable was seen as a way to remove that stigma from the mech. The first updated model stepped from the factory in 3049, several years after other mechs had been improved with the LosTech of the Helm memory core.
+With eleven and half tons of ferro-fiberous armour and a top ground speed of eighty-six kph, it is not only faster and more mobile than many mechs lighter than it, the PHX-4 is also better armoured than a many heavier mechs. It's main weapon is an arm mounted exteneded range partical cannon. Until the arrival of the clans, this was considered the peak of energy weapons technology, and it still allows the Pheonix Hawk II to attack from beyond the reach of most weapons. Each arm also carried a pair of medium pulse lasers for close up work, thier spread making the PHX-4 a very capable exterminator of power armoured infantry. The arsenal is rounded out by a pair SRM-4s in thigh mountings that clearly point to the Crusader heritage of the mech.
+One of the more impressive features of this mech is the coolent system. Unlike most mechs in the DCMS, it is actually difficult for a thinking pilot to overheat the mech. It can fire the SRMs along with either the pulse lasers or the partical cannon, while jumping, and have little to no residual heat build up. While the "alpha strike" favored by less experinced pilots can result in significant heat build up, properly managed this mech has little risk of spontanous shut down to protect the engine core.
+Several versions of this mech have been proposed, but to date none are known to have been produced. The first of these uses a more powerful engine to match the mobility of the PHX-1, but at the cost of the SRMs and half the pulse lasers. The second varient would be largely be identical to the production model, but replacing the SRMs for LRM-4 racks and the ER PPC for a large pulse laser, to create a more capable close range fighter. The third, replacing the PPC with am extended range large laser and an ECM suite, is intended to maximize the performance of this mech as a hunter. The most recent proposal has been to replace the SRMs with MRM-10 racks, but it requires downgradding two of the pulse lasers to conventional medium lasers models.
+Unfortunatly for the mech, it does it's job too well. Many feel that is to does not offer a chance to die properly, nor is it intended to be used in a "fair" fight. As such, it is often assigned were it belongs, to regimental taishintai groups. Usually composed of a lance of medium mechs, often captured gijin machines, and a company of infantry with some light vehicles, the raiding and reconnisance units are not considered to be as honorable a posting as a regular unit. This is due in no small part to the slightly unconventional tactics these units are forced to employ. Thier missions are often described as "sneaking about", "assination", "banditry", and "sabotage", none of which is considered to be the proper place for samurai. As a result, the men and officers of these units often spend thier entire careers in those units, trapped at the lower ranks and considered vaguely unclean by the middile tiers of officers. This lack of honor also traps the Pheonix Hawk II in units where they are unlikely to garner widespread fame while being at higher risk of destruction. It is only by the tenacity and skill of the pilots, and the capabilities of these mechs, that they keep fighting.
+Type: PXH-4 Pheonix Hawk II
+Technology Base: Inner Sphere Level 2 3025
+Tonnage: 65
+| | | | | |
+Equipment | | Mass |
+Internal Structure: | | | | 6.5 |
+Engine: | 325 XL | | | 12.0 |
+| Walking MP: | 5 |
+| Running MP: | 8 |
+| Jumping MP: | 5 |
+Heat Sinks: | 13 [26] | | | 3.0 |
+Gyro: | | | | 4.0 |
+Cockpit: | | | | 3.0 |
+Armor Factor: | 206 FF | | | 11.5 |
+| | Internal | Armor |
+| | Structure | Value |
+| Head: | 3 | 9 |
+| Center Torso: | 21 | 31 |
+| Center Torso (Rear): | | 10 |
+| R/L Torso: | 15 | 21 |
+| R/L Torso (Rear): | | 9 |
+| R/L Arm: | 10 | 20 |
+| R/L Leg: | 15 | 28 |
+BV : 1416 Cost : 14461812
+Weapons and Ammo | | Location | Critical | Heat | Mass |
+ER PPC | | RA | 3 | 15 | 7.0 |
+SRM-4 | | RL | 1 | 3 | 2.0 |
+SRM-4 | | LL | 1 | 3 | 2.0 |
+@SRM-4 (25) | | CT | 1 | 0 | 1.0 |
+Medium Pulse Laser | | RA | 1 | 4 | 2.0 |
+Medium Pulse Laser | | RA | 1 | 4 | 2.0 |
+Medium Pulse Laser | | LA | 1 | 4 | 2.0 |
+Medium Pulse Laser | | LA | 1 | 4 | 2.0 |
+Jump Jet(s) | | CT | 1 | 0 | 1.0 |
+2 Jump Jet(s) | | RT | 2 | 0 | 2.0 |
+2 Jump Jet(s) | | LT | 2 | 0 | 2.0 |
+Ryu Taka, the name given to Tai-i Militov's PHX-4, translates to Dragon Hawk. While more agile, the only hope a fly has against a hawk is to run away- even if they are both dragons.
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+5 |
+7/3/2007 |
+|
+A 'Mech with a Draconis feeling to your fluff (everything is there from honor to samurai).
+The 'Mech is solid with a good punch and would perform well in its mission.
+Good job.
+|
+Toodles |
+4 |
+6/27/2007 |
+8/9/2007 |
+Very nice mech Ironraven it has a solid Draconis feel to the mech. what worries me is the heat this mech is going to give off. but if you manage your weapons correctly you will be okay.
+nice job. |
+|

@@ -1,0 +1,158 @@
+SOURCE: http://solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=464
+WAYBACK CAPTURE: 20050214173439
+FILE: pages/solaris7/s7_design_ship_464.html
+TITLE: Quantrell Class 1st
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #464
+SATURDAY, JANUARY 08, 2005
+47 DOWNLOADS
+Quantrell Class 1st |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Spheroid Dropship |
+Tonnage: |
+4,500 Tons |
+Designer: |
+Undertaker |
+Armory: |
+Commercial Aeronautic's System's Intergrated(CASI) |
+Quantrell Class HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE APRIL 8, 3014 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Quantrell Class(CRR)
+Tech: Inner Sphere / 3014
+Vessel Type: Spheroid DropShip
+Rules: Level 1, Standard design
+Rules Set: AeroTech2
+Mass: 4,500 tons
+Hull: CASI G-9 Hull/Farstar
+Length: 80 meters
+Power Plant: Ford Standard
+Safe Thrust: 3
+Maximum Thrust: 5
+Armor Type: Standard Standard
+Armament:
+7 Parti-Kill Heavy Cannon PPC
+7 Magna Mk III Large Laser
+14 Magna Mk II Medium Laser
+6 Holly LRM 15
+Manufacturer: Commercial Aeronautics Systems Intergrated/Farstar
+Location: Farstar/Periphery
+Communications System: CASI Multi-Comm 9/Farstar
+Targeting & Tracking System: CASI True Tracker Mod-7/Farstar
+------------------------------------------------------------------------------
+==Overview:==
+-Though initial R&D started on the Quantrell Class dropship in the year 3012,
+and the first prototype was launched on 10 August, 3013, it wasn't until 7
+April, 3014 that the Qauntrell Class dropship was officialy introduced and
+regular production begun.
+-Even though CASI(Commercial Aeronautics Systems Intergrated) qualified for
+the use of advanced tech, through SICB Inc. sponsorship under the earlier
+Joint-Technologies Agreement of 31 March, 2899, for access and use of advanced
+tech from ComStar and SICB Inc., CASI administration elected to keep the
+Quantrell as a standard tech vessel, and thereby garner much more interest in
+the design from both Inner-Sphere powers and the much closer Periphery power's
+especially.
+-Though some lighter dropships possessed slightly better firepower, and armor
+protection, not many could claim the ability to fire the vessel's entire
+compliment of weapon's without fear of overheating. The Quantrell Class
+spheroid dropship was also the first of it's kind to possess enough escape
+pods to evacuate 100% of the vessel's compliment should the situation present
+itself. The vessel also had a rather large extra cargo capacity and was noted
+for it's spaciousness, even amongst the enlisted crew's quarter's.
+-Furthermore, despite outweighing the very popular Union class dropship by
+some 900-tons the Qauntrell Class spheroid dropship was just as fast, and
+carried more fuel, while having an initial purchase price that was only
+29,903,104 C-bills more than a standard Union Class vessel.
+==Capabilities:==
+Like the smaller Union the Quantrell Class spheroid drophsip can function
+equally well as either a raider, or in conjunction with other vessel's in
+supporting a major operation. The vessel's bias towards energy weapons as it's
+main offensive and defensive punch lend's itself well to extended, long range
+operation's as well.
+==Deployment==
+-Records indicate that CASI's administrative decision's about the Quantrell
+Class spheroid dropship was financially sound as the Outworld's Alliance
+immediately placed an order for ten of the vessel's upon the class'
+introduction. Record's also indicate that all of the Great House's purchased a
+number of the class, though the same record's don't indicate the exact number
+purchased by each house. It was later revealed that ComStar's Explorer Corps'
+purchased no less than eight of the class themselve's.
+------------------------------------------------------------------------------
+Class/Model/Name: Quantrell Class(CRR)
+Mass: 4,500 tons
+Equipment: Mass
+Power Plant, Drive & Control: 877.50
+Thrust: Safe Thrust: 3
+Maximum Thrust: 5
+Structural Integrity: 14 126.00
+Total Heat Sinks: 198 Single 121.00
+Fuel & Fuel Pumps: 255.00
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 34.00
+Fire Control Computers: .00
+Food & Water: (30 days supply) 8.75
+Armor Type: Standard (856 total armor pts) 50.00
+Standard Scale Armor Pts
+Location: L / R
+Fore: 234
+Left/Right Sides: 210/210
+Aft: 202
+Cargo:
+Bay 1: Fighters (4) with 2 doors 600.00
+Bay 2: BattleMechs (6) with 3 doors 900.00
+Bay 3: BattleMechs (6) with 3 doors 900.00
+Bay 4: Cargo (1) with 2 doors 144.75
+Escape Pods: 10 (7 tons each) 70.00
+Crew and Passengers:
+5 Officers (4 minimum) 50.00
+10 Crew (0 minimum) 70.00
+12 Gunners (6 minimum) 84.00
+32 Bay Personnel .00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+2 PPC Nose 2(20) 2(20) -- -- 20 14.00
+2 Large Laser Nose 4(36) 2(16) -- -- 16 10.00
+4 Medium Laser 12 4.00
+1 PPC FL/R 1(10) 1(10) -- -- 20 14.00
+1 Large Laser FL/R 2(18) 1(8) -- -- 16 10.00
+2 Medium Laser 12 4.00
+2 LRM 15(64 rounds) FL/R 2(18) 2(18) 2(18) -- 20 44.00
+1 PPC AL/R 1(10) 1(10) -- -- 20 14.00
+1 Large Laser AL/R 2(18) 1(8) -- -- 16 10.00
+2 Medium Laser 12 4.00
+1 PPC Aft 1(10) 1(10) -- -- 10 7.00
+1 Large Laser Aft 2(18) 1(8) -- -- 8 5.00
+2 Medium Laser 6 2.00
+2 LRM 15(64 rounds) Aft 2(18) 2(18) 2(18) -- 10 22.00
+1 Lot Spare Parts (1.00%) 45.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 198 4,500.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 256,564,000 C-Bills
+Battle Value: 5,013
+Cost per BV: 51,179.73
+Weapon Value: 7,113 (Ratio = 1.42)
+Damage Factors: SRV = 229; MRV = 130; LRV = 15; ERV = 0
+Maintenance: Maintenance Point Value (MPV) = 31,354
+(15,391 Structure, 11,725 Life Support, 4,238 Weapons)
+Support Points (SP) = 31,961 (102% of MPV)
+BattleForce2: MP: 3, Armor/Structure: 15 / 14
+Damage PB/M/L: 7/5/2, Overheat: 0
+Class: DM; Point Value: 50
+Specials: sph, if
+|
+|
+|
+|
+|

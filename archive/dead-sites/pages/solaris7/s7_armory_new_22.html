@@ -1,0 +1,457 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=500");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<HTML>
+<HEAD>
+<TITLE>Solaris7 : Reborn Mike's Mechworks Armory</TITLE>
+</HEAD>
+
+
+<META NAME="description" CONTENT="Solaris7, The Gaming World: Information for Classic Battletech Communities">
+<META NAME="keywords" CONTENT="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,clan,clans,federation,commonwealth,suns,
+lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,
+periphery,inner,sphere,merc,mercs,mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,myomer,castle,brian,fortress,cache,
+combat,first,lord,,timeline,exodus,breakthrough,consolidation,age,war,imperium,reunification,good,years,crisis,civil,succession,general,aleksandr,terra,
+precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,romano,duke,prince,hanse,victor,tukayyid,sun,tzu,possession,warlord,
+takashi,theodore,wardens,crusaders,dragoons,sharilar,mori,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game">
+<META NAME="author" CONTENT="George 'Skyhigh' Blouin">
+<link REL="stylesheet" TYPE="text/css" HREF="/Includes/Solaris7.css">
+<script language="JavaScript">
+<!--
+/*HM_Loader.js
+* by Peter Belesis. v4.1 010821
+* Copyright (c) 2001 Peter Belesis. All Rights Reserved.
+*/
+
+   HM_DOM = (document.getElementById) ? true : false;
+   HM_NS4 = (document.layers) ? true : false;
+    HM_IE = (document.all) ? true : false;
+   HM_IE4 = HM_IE && !HM_DOM;
+   HM_Mac = (navigator.appVersion.indexOf("Mac") != -1);
+  HM_IE4M = HM_IE4 && HM_Mac;
+
+//4.1
+ HM_Opera = (navigator.userAgent.indexOf("Opera")!=-1);
+ HM_Konqueror = (navigator.userAgent.indexOf("Konqueror")!=-1);
+
+HM_IsMenu = !HM_Opera && !HM_Konqueror && !HM_IE4M && (HM_DOM || HM_NS4 || HM_IE4);
+
+HM_BrowserString = HM_NS4 ? "NS4" : HM_DOM ? "DOM" : "IE4";
+
+
+if(window.event + "" == "undefined") event = null;
+function HM_f_PopUp(){return false};
+function HM_f_PopDown(){return false};
+popUp = HM_f_PopUp;
+popDown = HM_f_PopDown;
+
+
+HM_GL_MenuWidth          = 200;
+HM_GL_FontFamily         = "Trebuchet MS,Arial";
+HM_GL_FontSize           = 10;
+HM_GL_FontBold           = false;
+HM_GL_FontItalic         = false;
+HM_GL_FontColor          = "#FFFFFF";
+HM_GL_FontColorOver      = "#000000";
+HM_GL_BGColor            = "#444444";
+HM_GL_BGColorOver        = "#D98200";
+HM_GL_ItemPadding        = 2;
+
+HM_GL_BorderWidth        = 1;
+HM_GL_BorderColor        = "#444444";
+HM_GL_BorderStyle        = "solid"; //"inset";
+HM_GL_SeparatorSize      = 1;
+HM_GL_SeparatorColor     = "#666666";
+
+HM_GL_ImageSrc = "/images/HM_Menus/HM_More_black_right.gif";
+HM_GL_ImageSrcLeft = "/images/HM_Menus/HM_More_black_left.gif";
+
+HM_GL_ImageSrcOver = "/images/HM_Menus/HM_More_white_right.gif";
+HM_GL_ImageSrcLeftOver = "/images/HM_Menus/HM_More_white_left.gif";
+
+HM_GL_ImageSize          = 5;
+HM_GL_ImageHorizSpace    = 5;
+HM_GL_ImageVertSpace     = 5;
+
+HM_GL_KeepHilite         = false;
+HM_GL_ClickStart         = true;
+HM_GL_ClickKill          = 0;
+HM_GL_ChildOverlap       = 0;
+HM_GL_ChildOffset        = 0;
+HM_GL_ChildPerCentOver   = null;
+HM_GL_TopSecondsVisible  = .2;
+HM_GL_ChildSecondsVisible = .2;
+HM_GL_StatusDisplayBuild = 0;
+HM_GL_StatusDisplayLink  = 1;
+HM_GL_UponDisplay        = null;
+HM_GL_UponHide           = null;
+
+//HM_GL_RightToLeft      = true;
+HM_GL_CreateTopOnly      = HM_NS4 ? true : false;
+HM_GL_ShowLinkCursor     = true;
+
+// the following function is included to illustrate the improved JS expression handling of
+// the left_position and top_position parameters
+// you may delete if you have no use for it
+
+function HM_f_CenterMenu(topmenuid) {
+	var MinimumPixelLeft = 0;
+	var TheMenu = HM_DOM ? document.getElementById(topmenuid) : HM_IE4 ? document.all(topmenuid) : eval("window." + topmenuid);
+	var TheMenuWidth = HM_DOM ? parseInt(TheMenu.style.width) : HM_IE4 ? TheMenu.style.pixelWidth : TheMenu.clip.width;
+	var TheWindowWidth = HM_IE ? document.body.clientWidth : window.innerWidth;
+	//return Math.max(parseInt((TheWindowWidth-TheMenuWidth) / 2),MinimumPixelLeft);
+	return Math.max(parseInt((TheWindowWidth/2-375) + 128),MinimumPixelLeft);
+}
+
+if(HM_IsMenu) {
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='../../../includes/HM_Arrays.js' TYPE='text/javascript'><\/SCR" + "IPT>");
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='../../../includes/HM_Script"+ HM_BrowserString +".js' TYPE='text/javascript'><\/SCR" + "IPT>");
+}
+
+//-->
+</script>
+<body bgcolor="#808080" leftmargin="0" topmargin="0">
+<table border="0" cellpadding="2" cellspacing="0" width="100%">
+  <tr>
+    <td valign="top" width="150">
+      <table border="0" cellpadding="0" cellspacing="0">
+        <tr>
+          <td valign="top" colspan="2" align="center"><a HREF="/"><img border="0" src="/images/Website/S7_Logo16.jpg" width="152" height="152" BORDER="0"></a></td>
+        </tr>
+        <tr>
+          <td valign="top" width="150" align="center"><br>
+			<a HREF onMouseOver="HM_f_PopUp('elMenu1',event)" onMouseOut="HM_f_PopDown('elMenu1')" onClick="return false">
+			<img border="0" src="/images/Website/btn_Access.jpg" width="145" height="27"></a><br>
+            <a HREF onMouseOver="HM_f_PopUp('elMenu4',event)" onMouseOut="HM_f_PopDown('elMenu4')" onClick="return false">
+            <img border="0" src="/images/Website/btn_Messaging.jpg" width="145" height="27"></a><br>
+            <a HREF onMouseOver="HM_f_PopUp('elMenu6',event)" onMouseOut="HM_f_PopDown('elMenu6')" onClick="return false">
+            <img border="0" src="/images/Website/btn_Armory.jpg" width="145" height="27"></a><br>
+            <a HREF onMouseOver="HM_f_PopUp('elMenu5',event)" onMouseOut="HM_f_PopDown('elMenu5')" onClick="return false">
+            <img border="0" src="/images/Website/btn_TRO.jpg" width="145" height="27"></a><br>
+            <a HREF onMouseOver="HM_f_PopUp('elMenu2',event)" onMouseOut="HM_f_PopDown('elMenu2')" onClick="return false">
+            <img border="0" src="/images/Website/btn_Fiction.jpg" width="145" height="27"></a><br>
+            <a HREF="/Planets/PlanetList.asp"><img border="0" src="/images/Website/btn_Planet.jpg" width="145" height="27"></a><br>
+            <a HREF onMouseOver="HM_f_PopUp('elMenu3',event)" onMouseOut="HM_f_PopDown('elMenu3')" onClick="return false">
+            <img border="0" src="/images/Website/btn_Links.jpg" width="145" height="27"></a><br>
+            <A HREF="/Gallery/ImageList.asp">
+            <img border="0" src="/images/Website/btn_Image.jpg" width="145" height="27"></a><br>
+			<A HREF="/Files/Downloads/">
+            <img border="0" src="/images/Website/btn_Download.jpg" width="145" height="27"></a><br>
+			<A HREF="/NewAdditions.asp">
+            <img border="0" src="/images/Website/btn_NewAdditions.jpg" width="145" height="27"></a><br>
+            <A HREF="/Projects/ProjectList.asp">
+            <img border="0" src="/images/Website/btn_PRojects.jpg" width="145" height="27"></a><br>
+			<br>
+            
+          </td>
+        </tr>
+      </table>
+    </td>
+    <td VALIGN="TOP">
+    <IMG SRC="/images/Website/Topper.jpg" HEIGHT=30 WIDTH=620>
+    
+    <A NAME="TopOfPage"></A><BR>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" bgcolor="#000000" width=620>
+
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="Header">Mike's Mechworks</TD>
+  </TR>
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="ColumnHeader">
+    <TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0 WIDTH=100%>
+      <TR>
+        <TD>
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Company President: </TD>
+		    <TD CLASS="ColumnHeader"><A HREF="/Members/MemberProfile.asp?ID=31">Fabrizo</A></TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Planetary Location: </TD>
+		    <TD CLASS="ColumnHeader"><A CLASS="NewsLink" HREF="../Planets/PlanetInfo.asp?ID=614">El Dorado</A></TD>
+		  </TR>
+		</TABLE></TD>
+		<TD VALIGN="TOP" WIDTH=50% ALIGN="RIGHT">
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Date Founded: </TD>
+		    <TD CLASS="ColumnHeader">12/18/2002</TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Last Update: </TD>
+		    <TD CLASS="ColumnHeader">3/22/2003</TD>
+		  </TR>
+		</TABLE></TD>
+	  </TR>
+	</TABLE></TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=2>
+    <TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#000000">
+  <TR><TD>
+<body bgcolor="black" lang="EN-US" link="blue" vlink="purple" style='tab-interval:.5in'>
+
+Pardon the mispelled words, Im a poor speller a slopy typer and I dont always catch all of my mistakes. <br>
+<br> <center><font face="lucida handwriting italic"; size="6"; color="white"><u> <div style="filter:glow(color=blue, strength=7); width=500">Mike's Mechworks</div></u></font><br><br>
+<br><font face="lucida handwriting italic"; color="green"; size="5"><u><div style="filter:glow(color=white, strength=5); width=300">History</div></u></font></center><br>
+<img src="http://www.classicbattletech.com/Logos/Draconis%20Combine.jpg" align="right" width="240" height="180"><p align="justify">
+<font color="grenn"><font face="courier new">Founded in 2881 on the Draconis Combine world of <i>Constance</i> br Misamaru Shiro, a <i>very</i> minor noble of the Combine, the original factory, <i>Misamaru Motorworks</i>, produced mainly civilian vehicles. In order to gain extra profits, and favor in the eyes of the ruling Kurita family, Shiro-san also produced a few military vehicles as well. <i>Misamaru Motorworks</i> ran as was for the next 158 years, until 3049 when word of unknown forces attacking the periphery worlds of the FRR was received. The president Misamaru Akito saw an opportunity for profit. He expanded the plant and added a new wing dedicated to the production of the weapons of war.<img src="http://www.chaosmarch.com/art/mardsun.jpg" width="225" height="301" align="left"><p align="jusitfy"> When clan Ghost Bear concured Constance in 3050, the new wing was nearly compleated. Though he fought bravley and honorably against the invaders, Akito-san died in a duel with the commander of the<img src="http://www.classicbattletech.com/Logos/Clan%20Ghost%20Bear%20.jpg" align="right" width="150" height"147"><p align="justify"> Ghost Bear forces, Star Captain Jamie Ortiz. His <i>Hatamoto-Chi</i> erupted in a ball of plasma when when a cluster shot from the LBX autocannon of the Star Captains Thor destroyed the physical shielding of his fushion reactor after it had been all but gutted by the Thor's ERPPC. With Akito-sans death, his title and the <i>Misamaru Motorworks</i> plant passed to his 24 year old daughter Yuri. Much to his dismay, Yuri had married the exiled son of a wealthy Fed. Sun business man, "Fabizo". ( It has been said by one of Akito-sans servants the he was once heard saying that he would have prefered Yuri had died than marry a <i>Fed Rat</i>.)<br>
+<img src="http://www.classicbattletech.com/Logos/Federated%20Suns.jpg" align="left" width="160" height="167"><p align="justify">
+<br>
+Much to his fathers dismay, Fabrizo had choosen to go to school to become a Mech designer and Mechwarrior. He served one tour in the AFFC were he earned his callsign, "Fabrizo,"  a powerfull demon in some long forgoten legend. After deciding the service wasnt for him, Fabrizo choose to travel the Inner Sphere. Eventualy he wandered into the Draconis Combine, were he meet and married Yuri.<br>
+<br>
+<img src="http://www.chaosmarch.com/art/moontwolf.jpg" width="303" height="303" align="right"><p align="justify">
+Luckly for Fabrizo and Yuri, after the truch of Tukayyid, the Ghost Bears decided to make the Inner Sphere their home. One aspect of this transformation was to build production plants in the Inner Sphere. Knowing that time was short, the Ghost Bear Khans were looking for anyway to speed up the process. The mothballed <i>Misamaru Motorworks</i> was brough to Khan Jorgenson's attention. He decided to finish converting the plant to the production of all the componets nessesary to build BattleMechs, including XL Engines and Targeting Computers. In order to smooth relations with the conqured spheroids, Fabrizo and Yuri were put in charge of the <i>Ghost Bears Inner Sphere Prodution Facility #3</i>, and it was staffed by a local work force, mostly old employees of <i>Misamaru Motorworks</i>. Seeing his chance, Fabrizo began to record every thing he could about Clan weapons and equipment, how to build them, what was needed to build them, and how to make the machines nessesary to build them. With the help of Yuri and several of the workers, he also secretly created a stockpile of Clan tech weapons and equipment. This went on for several years.<br>
+<img src="http://www.chaosmarch.com/art/jump.jpg" align="left" width="303" height"303" aling="left"> <p align="justify">
+<br>
+With the peace the Ghost Bears formed with the Draconis Combine, Fabrizo and Yuri saw their chance. To survive the Ghost Bears were forced to start trading with the Combine, at least for the time being. From his days of travel, Fabrizo contacted an old friend of his who owned a <i>Union</i> class dropship converted into a merchant ship. In exchange for clan versions of the weapons his ship mounted, he snuck onto <i>Constance</i>, posing as a legit merchant ship, and smuggled Fabrizo, Yuri, several of their workers, Fabrizo's entire stockpile and his extensive computer database off planet to Luthien, were the elements of Yuri's family that had escaped fled. Since Yuri was the sole surviving member of her immediate family, she was heir to the family fortunes and the insurance money from the <i>Misamaru Motorworks</i> plant.<br>
+<img src="http://www.chaosmarch.com/art/33twlake.jpg" width="338" height="282" align="right"><p align="justify">
+<br>
+While he was traped on <i>Constance</i>, Fabrizo's father had passed away. The family business and most of the money was left to his older brother, Ben, but his father had set aside a large sum of money should his younger son ever reaturn. With an abundance of cash overhead, a shipload of clan technology and a core workforce of skilled workers, Fabrzio decided to open a Mech production plant at the urging and with the support of his wife. They moved to the Fed. Sun planet of <i>El Dorado</i>, far from the Clan line of advance, and founded <i>Mike's Mechworks</i>.</font></font></center><br>
+<br>
+<center><img src="http://www.chaosmarch.com/art/clan.jpg">
+ <font size="5"><font face="courier new"><font color="white"><b><u><div style="filter:glow(color=blue, strength=5); width=500">MMW Winter 3062 Catalog</b></center></font></font></font></u></div><br><br>
+<font color="red"><font size="4"><font face="courier new"><center><u><div style="filter:glow(color=white, strength=4); width=500">Clan Technology</u></div><br><font size="2">Due to difficulties in aquiering enough clan level components to produce a Mech makes these units special order items only. In many case's the cliant may have to supply some of the parts and the final product will cost much more than a IS Mech of the same weight.</center></font></font></font><br><br>
+<font face="courier new"><font color="yellow">
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5650">Alpha</a>: A light Mech of Clan technology,The Alpha is designed as a Scout/Anti-Scout/Raider.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=7320">GT-1 Grass Tiger</a>:<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5950">BLT-6T Stone Thrower</a>:A Fire Support Assault that can deliver a staggering 80 points of damage at 630 meters with no heat problems.<br><br></font></font>
+<font color="red"><font size="4"><font face="courier new"><center><u><div style="filter:glow(color=white, strength=4); width=500">Inner Sphere Level 1 Technology</font></font></font></center></u></div><br><br>
+<font face="courier new"><font color="yellow">
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5593">CRD-1A Crowd Control</a>: A light Mech designed for police actions and urban defense.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=6017">TMP-10G Risen Demon</a>: A Medium Mech based on MMW succesful <i>Fallen Angel</i>.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5870">TMP-1A Fallen Angel</a>: In the words of the great Cypher; "<i>Nice decent long range oomph and excellent close range damage that is nothing short of blistering</i>."<br>
+</font></font><br><br>
+<font color="red"><font size="4"><font face="courier new"><center><u> <div style="filter:glow(color=white, strength=4); width=500"> Inner Sphere Level 2 Technology</font></font></font></center></u></div><br><br>
+<font color="yellow"><font face="courier new">
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=6836">CC2-1E Croud Control II</a>: An improved version of the Croud Control designed to give the police force on Summer an edge in the combat between blue and white color workers and their PBM's.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5732">HEL-65F Hell Bat</a>: Very fast Light Mech designed for Raiding and to break into an enemys rear and designate targets for destruction by artillary.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=6052">MK1-ZP Static Bolt</a>: A fast 20 tonner with heavy long range fire power designed to harrass enemy units and to hunt down and destroy enemy scouts.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5630">SCT-5H Sailor Scout</a>: A modern Ostscout with improved speed, jumping, weapon,armor, and a full range of electronics.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=6765">YM-1Q Yama</a>: A scout hunter with a top speed of 117KPH employing an ER Large and three ER Medium Laser's linked to a Targ. Comp.<br> 
+ <li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=6570">CPR-5M Chaperone</a>: A fast Medium built to command C3 equiped scout lances.<br>
+ <li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5587">LR4-CH9 Lurch</a>: A fast jump capable Medium Mech made to hunt down and kill scout Mechs. It's twin PPC's and speed make it usefull against all weight calsses however.<br>
+ <li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5749">LR5-CH1 Lurch</a>: Drop's one PPC and one Heat Sink for a ER Large Laser a Guardian ECM and Beagle AP. <br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=6022">LD-3B Minute Man</a>: A Medium Mech utillizing a minimum amout of LVL. 2 technology designed for mercenary's and milita's.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5586">PNT-3K Panther II</a>: A heavier <i>Panther</i> redesigned with LVL. 2 technology that I feel stays true to the original.<br>
+ <li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5686">HOR-2B Horus</a>: A general use Medium Mech mounting a standard engine, a Gauss and 6 Mediums.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=6151">AVL-72A Avalon</a>: A front line Heavy Mech with a good degree of mobility and high firepower for it's weight.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=6260">AVL-99O New Avalon</a>: An OmniMech based on the sucessful Avalon.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=6201">LTN-44N Luthien</a>: A Heavy Mech designed to be used in conjuction with the Avalon.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=6650">HTR-2H Hatter</a>: A redesign of the MD4-HT1 Mad Hatter that cost half as much with the same combat effectivness.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5580">MD3-HT7 Mad Hatter</a>: General use Heavy designed for use at all ranges.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5664">MD4-HT1 Mad Hatter</a>: Slight redesign of the MD3-HT7 with more ammo for LRM's and Gauss.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5673">MWW-48 Rusalka</a>: A Heavy Mech with astandard engine and a limited number of LVL. 2 weapons for milita and mercenary use.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5677">BXT-52 Box Turtle</a>: A Quad Mech with a standard engine designed for fire support.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5702">BXT-53 Box Turtle</a>: A varient of the BXT-52 designed with energy back-up weapons.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=6036">RMK-11P Diana</a>: A Fire Support Mech designed to supply long range fire for a Heavy C3 lance or to compliment the C3 command Mech.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=6796">SHN-2R Shinsenhoti</a>: Designed after the Battle for Monte Diablo. The only MMW Mech to date to mount a HGR. <br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=6430">AK7-BRK Ankle Breaker</a>: A 75 ton Mech with a high rate of movement for it's weight, the Ankle Breaker is designed as a Shock Troop to confuse the enemy while slower units manuver into effective range.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5705">TF-15A Two-Face</a>: A cheap artillary Mech capable of providing it's own covering fire.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5683">WR1-KNG King Gesar</a>: A standard engine mounting Assault Mech designed for use at all ranges.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=7505">TF-2-O Two-Face II</a>: An Omni version of the Two-Face.
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5909">TMP-1B Fallen Angel</a>: Retains the TMP-1A's standard engine, up-grades the Heat sinks to DHS's, add's JJ's, converts the SRM-6's to SSRM-6's, switches PPC's for ERPPC's and mounts 3x Myomer.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5894">TMP-1D Fallen Angel</a>: Complete LVL. 2 upgrade of TMP-1A.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5665">TR5-V2 Tarvaa</a>: Cheap Assault Mech with good long range punch and descent short range firepower.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=7142">IR-6A Iron Ranger</a>: A durable 95 tonner armed with large weapontry. Original modle given to Major Breslin of the El Dorado Planatry Militia.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=7162">IR-6B Iron Ranger</a>: A durable 95 tonner armed with large weapontry. Given to Major Breslin of the El Dorado Planatry Militia. Replaces the -6A's Large Laser with four Mediums and a ton of armor.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5887">SF-1 Street Brawler</a>: Fast 95 tonner made to blast hole's in opponets armor, then go in for the kill with LB-10X cluster shots, Medium lasers, and 3x Myomer powered punches.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=6511">NPT-12A Watatsumi-no-kami</a>: A Command Mech for a C3 Company. The Watatsumi-no-kami differs from standard C3 command units in that it use's direct fire weapons.<br> 
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5672">GD5-GTH Anubis</a>: Cheap, Jump capable 100 tonner with      ECM and Active Probe designed for urban defense or combat in other close quartes enviroments.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5676">GD4-STM Susano</a>: C3 Command unit with heavy long range firepower. Company command unit is also avalible.<br></font></font>
+<br>
+<font color="red"><font size="4"><font face="courier new"><center><u><div style="filter:glow(color=white, strength=4); width=500"> Refits</center></u></font></font></font></div><br>
+<font color="red"><font face="courier new"><center>These Mechs are stock Mechs I have modified to my likeing. Some are avalible as re-fit kits, some as special order items only. Most are just technical specs.</font></font></center><br><br>
+<font color="yellow"><font face="courier new">
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=6006">COM-3C Mini-Blitz</a>: A highly modifed Commando mounting a PPC and two Small Laser's.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=6130">SHD-62H Shadow Falcon</a>: A highly modified Shadow Hawk that Fabrizo built for a friend. It mounts four Medium Laser's, 1 Large Laser, and 1 RAC/5 w/ three tons ammo in a CASE protechted bay.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5581">Thor Omega</a>: My version of the Thor/Summoner.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5595">Daishi Omega</a>: My version of the Daishi/Dire Wolf.<br>
+<li><a href="http://www.solaris7.com/btech/new/mechinfo.asp?ID=5600">MAD-5P Marauder II</a>: My redesign of the Marauder II.<br><br>
+<font color="red"><font size="4"><font face="courier new"><center><u><div style="filter:glow(color=white, strength=4); width=500"> Vehicles</font></font></font></center></u></div><br><br>
+<font face="courier new"><font color="yellow">
+<li><a href="http://www.solaris7.com/vehicles/vehicleinfo.asp?ID=1659">El Dorado</a>: Personal Ground Car<br>
+<li><a href="http://www.solaris7.com/vehicles/vehicleinfo.asp?ID=1733">Mobil HQ Hover</a>: Heavier, faster version of the Wheeled HQ, with more armor, firepower, an ECM suite and limited cargo space.<br>
+<br><br>
+Most, if not all of these Mechs will get reposted. Eventually.
+
+</tr></td></TD>
+  </TR>
+</TABLE>
+<BR>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" bgcolor="#000000" width=620>
+
+  <TR>
+    <TD COLSPAN=6 CLASS="Header">BattleMech</TD>
+  </TR>
+
+  <TR>
+    <TD CLASS="ColumnHeader">BattleMech Name</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Tonnage</TD>
+    <TD CLASS="ColumnHeader">Technology</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Level</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">TRO</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rvw</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=1136')">
+    Urbanmech-UM-R90B</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>30</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=287')">
+    Yama-YM-1Q</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>35</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=310')">
+    Hellspawn-HSN-12M</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>45</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=603')">
+    Chaperone-CPR-5M</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>50</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3060</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=341')">
+    Shadow Falcon-SHD-62H</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>55</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=1172')">
+    Wolverine-WVR-2E</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>55</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=289')">
+    Avalon-AVL-72A</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>65</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=604')">
+    Hatter-HTR-2H</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>70</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3060</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=1142')">
+    Cataphract-CTF-2E</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>70</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=1170')">
+    Armadillo-ARM-22S</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>70</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=938')">
+    Myoo's Sword-MYS-3F</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>95</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+</table>
+
+<br>
+<table border="0" cellpadding="2" cellspacing="1" bgcolor="#000000" width=620>
+
+  <TR>
+    <TD CLASS="Header" COLSPAN=3>User Reviews</TD>
+  </TR>
+  <TR>
+    <TD CLASS="ColumnHeader">User</TD>
+    <TD CLASS="ColumnHeader" ALIGN="RIGHT">Posted</TD>
+    <TD CLASS="ColumnHeader" ALIGN="RIGHT">Updated</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="mailto:e-mail-removed">Crazie General</A></TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>6/8/2003</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP></TD>
+  </TR>
+  <TR CLASS="MainRow">
+    <TD COLSPAN=3>I would just say nice work though it might be a good idea to black out the bg on some of your other pics that have whight bg collors on em.. k just my openyon.</TD>
+  </TR>
+
+  <TR CLASS="AltRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="mailto:e-mail-removed">Cougar</A></TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>5/22/2003</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP></TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=3>Very Nice,  hey I'm from Witchita its nice to see another Kansas boy on here.<BR></TD>
+  </TR>
+</TABLE>

@@ -1,0 +1,165 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10146
+WAYBACK CAPTURE: 20101125065840
+FILE: pages/solaris7/s7_design_battlemech_10146.html
+TITLE: Stinger STG-4G
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10146
+THURSDAY, JUNE 12, 2008
+130 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=10146 ]
+Stinger STG-4G
+Level: Custom Level 2 / 3039
+Era [Rules]: Succession Wars [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 20 Tons
+Designer: Blackhawk
+Armory: Black Hunter
+Faction Availability
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Light 120 |
+3T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+6 MP |
+Run: |
+9 MP |
+Jump: |
+6 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+4 in Engine |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Ferro-Fibrous |
+Tons |
+2 |
+4 |
+Head |
+3 |
+9 |
+Center Torso |
+6 |
+8/4 |
+L/R Torso |
+5 |
+7/3 |
+L/R Arm |
+3 |
+6 |
+L/R Leg |
+4 |
+8 |
+|
+|
+Standard |
+Battle Value: |
+507 |
+|
+C-Bill Cost: |
+2,380,240 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+2 |
+Double Heat Sink |
+LT |
+6 |
+2 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+2 |
+Jump Jets |
+CT |
+2 |
+1 |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+1 |
+Medium Pulse Laser |
+RA |
+1 |
+2 |
+1 |
+Double Heat Sink |
+RA |
+3 |
+1 |
+|
+Totals |
+|
+26 |
+6 |
+Overview: |
+The STG-3R Stinger was the second mass-produced scout and recon 'Mech to be completed. First designed after Earthwerks won the bid against General Mechanics, Incorporated (the designers of the WSP-1A Wasp), the Stinger was put into production along with the Wasp because of the great need for light scouts and also because of the similarities in the design of the two 'Mechs. In 2479, the first Stingers came off the assembly line. In the next four centuries, nearly 200,000 more units would be constructed. Estimates place the number of operation Stingers currently used by the Successor States at 5,000 or more. Indeed, the 'Mech is still being produced in a number of facilities both in and out of the Inner Sphere. The Stinger was designed as a scout and reconnaissance 'Mech, although it is also used as a training 'Mech in some Mechwarrior academies, replacing the TRC-4B Chameleon. The Stinger is lightly armored and mounts limited weapons. Its speed and maneuverability, however, make it a difficult target and a tough 'Mech to pin down. |
+Capabilities: |
+If used as its designers intended, the STG-3R Stinger is an efficient and dependable 'Mech. It mounts an Omicron 3000 medium laser in its right arm, and two LFN Linbald machine guns on the right and left forearm. Though the Stingers armor is minimal, it is considered average for light 'Mechs. Its real defensive strength lies in its speed and maneuverability. With maximum speeds surpassing 90 kph and the powerful jump capability of its Chilton 360 jump jets, the Stinger can get itself out of most tight spots. Overheating is almost never a problem with the Stinger design. The coolant jackets of the Linbald machine guns effectively block all heat emissions from those weapons, and the heat buildup from the Omicron 3000 medium lasers is minor. Even with its jump jets firing continuously, the Stinger rarely develops heat problems. On of the biggest complaints of Stinger pilots is the cramped cockpit space. Many times, a pilot must literally squeeze himself into the control seat, and then often cannot get out again without help from his Tech. Stinger pilots are the reverse of the knights of feudal Earth who could not mount their steeds without help from their squires because of the weight of their armor. |
+Configuration / Variants: |
+Unlike its near-sister Wasp, the Stinger has undergone relatively few variants in its career. Some Mechwarriors have altered their Stingers with the help of the Techs, however, dropping items such as the twin machine guns in favor of additional armor and an additional medium laser (usually in the left arm). This variation does cause the normal heat problems suffered by many other 'Mechs, but makes the Stinger a more potent scout. The Stinger STG-4G is an upgrade from it is original weapons, engine, heat sinks, armor, to something new from the Black Hunter Inc. The engine was switch to a light fusion, the heat sinks went from single to double heat sinks. The weapons were changed from two medium lasers to one medium pulse lasers and one ER Medium lasers. The Armor has been increased and changed from standard to Ferro Fiberious. |
+Battle History: |
+During a rain on Fallon II by elements of the Seventh Crucis Lancers in 3019, Captain Mercer Ravannion led a unit of six Stingers and Wasps in the famous "Charge of the Horde" during the Battle of Markerson. Attacking the recon lance of the elite McKinnon's Raiders, Captain Ravannion's horde of lighter 'Mechs was torn to bits by the heavier enemy units. None of the damaged Stingers or Wasps were recovered, although Ravannion escaped after ejecting from his disabled Wasp. Returning to the Kurita defense area, Ravannion insisted his tactics would work on anybody other than elite Mechwarriors. After the Battle of Markerson, however, no House was willing to risk more 'Mechs on his theories. Elements of the Wolf's Dragoons raided the Davion plane of Doneval II in 3021. During the raid, a part of cadets of the Meistmore Mechwarrior Academy were training on Stingers in a deserted area of the planet, where they were ambushed by a lance of the elite Black Widow Company of Wolf's Dragoons. Almost immediately, the cadets' instructor was put out of action. Meanwhile, the cadets ran for cover, with only the Wasp of the Black Widow Company keeping up. It happened that the first cadet disabled was a woman to whom each of the other four cadets was attracted. Though she ejected successfully, the Black Widow Wasp was quickly upon her. As one, the other four cadets turned around to engage the Wasp, knocking it out before it could get to the girl. The cadets then picket her up, and ran into the wilderness before the heavy enemy 'Mechs could come into range. It was said that the pilot of the Black Widow Wasp nearly died of shame to be taken out by "a bunch of kids". |
+Deployment: |
+The Stinger is being deployed to the Black Phoenix Mercenary Unit and being produced from the Black Hunter Inc. |
+User Reviews
+Design Updated on 11/17/2010 7:58:28 AM
+Design Updated on 12/26/2009 9:34:14 AM
+12/18/2009
+jadedtoxicpixie
+I suspect the cost is a typo ;)
+Decent & solid upgrade, but the MPL is wasted IMO - IS MPLs are just too short ranged to be useful. Go with triple ER MLs and you can bounce around and stay at a somewhat longer range to reduce incoming fire.
+Ice's suggestion of SPLs would keep it in the same mission profile, though, and is a good one too.
+The kicker on the intro date is the LFE - 3062, at the earliest?
+12/18/2009
+Donteras
+I entered this 'mech in SSW and only got a cost of 2,238,240 c-bills.
+12/18/2009
+elitewolverine
+holly hell look at the cost of this mech 22million?!?!
+2/1/2009
+Prince of Darkness
+Your timescale is WAY off- your earliest piece of level 2 tech are the DHS, which debuted in 3037.
+Otherwise, it's...alright, but I find that the short range on the MPL will probably hurt you pretty bad- even with the light engine, you are slow for weight, and thus more vulnerable.
+6/21/2008
+Ice Hellion
+A bit more personal fluff would be appreciated.
+Why did you not go for two Small Pulse Lasers to make this Stinger an infantry hunter?
+Also, in 3026, all the advanced weapons and equipments you are using are not available.

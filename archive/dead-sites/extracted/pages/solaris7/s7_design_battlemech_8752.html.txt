@@ -1,0 +1,172 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8752
+WAYBACK CAPTURE: 20071011132237
+FILE: pages/solaris7/s7_design_battlemech_8752.html
+TITLE: Gecko GEK-4C
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8752
+FRIDAY, AUGUST 03, 2007
+30 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8752]
+|
+Gecko GEK-4C |
+Level: |
+Custom Level 2 / 3055 |
+Technology: |
+Inner Sphere Quad |
+Tonnage: |
+30 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MAY 11, 3054 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+GEK-4C Gecko
+Chassis: Chariot Type II
+Power Plant: Icarus 300 XL
+Cruising Speed: 107.5
+Maximum Speed: 161.25
+Jump Jets: Chilton 365
+Jump Capacity: 300 meters
+Armor: Armorscale
+Armament:
+2 Diverse Optics Type 20 Medium Lasers
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Garret Supremesound
+Targeting and Tracking System: TRSS Eagle Eye with TAG, Beagle Active Probe
+Overview:
+The Gecko is the first quad type BattleMech developed by Tactical
+Equipment and Munitions. Built for one purpose, the Gecko was
+designed to get anywhere and everywhere it wanted. It is specifically
+and solely a reconnaissance mech but of the first degree. So named
+the Gecko because like a lizard on the wall or through a crack, this
+mech can find itself in places others cannot travel. Released in
+limited numbers in 3054 as part of a test run, the Gecko has proven
+at least to be a fun ride.
+Capabilities:
+Designed for recon use as its primary and only function, the
+GEK-4C surpasses nearly all expectations. The engineers at TEAM used
+an endosteel strengthed quad legged structure built around the large
+Icarus 300 engine to create a mech of impressive speed and stability.
+In addition, the Chilton 365 jump jets placed on the Gecko allow the
+pilot to jump an extraordinary 300 meters! Double strength heatsinks
+were installed just to compensate for the massive heat buildup from
+using the jump jet system to its fullest.
+The Garret Supremesound communication system gives the Gecko top
+notch electronics to report findings to anywhere on the planet with
+little chance of jamming. The TRSS Eagle Eye matched with the Beagle
+Active Probe allows for an astounding ability to pinpoint activity
+along all known targeting methods. Target Acquisition Gear was added
+to enable the Gecko to serve as a forward observer, a duty its speed
+and manueverability allow it to perform with unparallelled quickness.
+The entire electronics suite was a key factor in the design for the
+Gecko and they spared no expense and they interact flawlessly with
+each other.
+Combatwise, the Gecko falls flat on the battlefield as anything
+but a recon mech. Its twin medium lasers are barely a threat to
+anything but the smallest BattleMech or vehicle. The armor of the
+Gecko is under four tons and any location is breached by nearly any
+primary weapon system fielded today. Its saving graces are those
+which make it a premier recon BattleMech; a maximum speed of over 160
+kph and jump capacity of 300 meters. The Gecko is truly a lizard
+thats hard to catch much less pin down.
+The cockpit area is truly a marvel to behold. The amount of
+monitors and display capability of the Gecko rivals some command
+modules in use today. It is as comfortable to ride in as the old
+Assassin was cramped. The agility and flexibilty the Gecko exhibits
+makes it a dream to pilot in any terrain. It is an ideal assignment
+for the scout thats in it for the thrill of finding, not necessarily
+killing, the enemy.
+Deployment:
+Dispersed throughout the Clan lines, the Gecko is showing itself
+a very capable reconnaissance Mech. It low slung chassis makes it
+hard to spot and its speed allows it to outrun some hovercraft and
+VTOLS much less BattleMechs. On the otherhand, its electronics suite
+is proving even more impressive than hoped in actual practice and has
+caught many a foe napping when thought to be hidden. The Quad chassis
+is still trying to toss off its bad reputation but hopefully the
+Gecko will show its inherrent strengths, if used in the right
+situation, can make a useful design.
+Battle History:
+During a raid to a Clan held world, a Gecko discovered a Clan
+force stagfing area but was spotted. In a daring tactical plan, the
+pilot allowed the pursuing force to just keep it in range whie
+reporting his vector to his superiors. The Gecko pilot allowed his
+pursuers to force him into a canyon that was apparently a dead end
+and inescapable with walls that were over 250 meters high. As the
+pilot "struggled" to stay ahead of his pursuers, he suddenly jumped
+out of the inescapable area while the rest of his unit struck out
+from the top of the walls. The ambush nearly annihilated the force
+and the pilot was given an accomadation for his bravery and quick
+thinking.
+Known Variants:
+The Gecko was built with such a specific purpose in mind that
+modification would not truly make it effective in any other role. The
+only modification seen to date is some later models have been
+refitted with a C3 Slave module replacing the TAG equipment in the
+cockpit area. This version is used by the C3 equipped company as a
+forward observer in a fire lance. The Geckos extreme manueverability,
+especially when jumping, allows it to close with enemies while making
+itself a very difficult target. Meanwhile, its lancemates use the
+Geckos much closer targeting information to pound foes into oblivion.
+GEK-4C Gecko
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: - EndoSteel 1.5
+Engine: 300 XL 9.5
+Walking MP: 10
+Running MP: 15
+Jumping MP: 10
+Heat Sinks: 10(20) - Double 0
+Gyro: 3
+Cockpit: 3
+Armor Factor: 56 3.5
+Internal Armor
+Structure Value
+Head 3 6
+Center Torso 10 8
+Center Torso(rear) 2
+R/L Torso 7 6
+R/L Torso(rear) 2
+R/L Arm 7 6
+R/L Leg 7 6
+Weapons and Ammo Location Critical Tonnage
+Jump Jet FLL 1 0.5
+Medium Laser LT 1 1
+Jump Jet LT 3 0.5
+Jump Jet RLL 1 0.5
+Jump Jet RRL 1 0.5
+Medium Laser RT 1 1
+Jump Jet RT 3 0.5
+Jump Jet FRL 1 0.5
+Beagle Active Probe CT 2 1.5
+TAG H 1 1
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Wallace-Stone |
+0 |
+8/4/2007 |
+|
+It is lightly armored but trying to hit a mech that just jumped 300 meters in no picnic, believe me because I've tried. It is possible to remove the BAP for an ECM or take it or the TAG entirely out for armor but defeats the purpose. |
+Ice Hellion |
+0 |
+8/4/2007 |
+8/4/2007 |
+Too bad, it is so lightly armored.
+A nice fast light 'Mech that is well suited to deep operations where the only opposition it might face is second line infantry.
+It could provide useful ECM capacities to deep raid forces. |
+|

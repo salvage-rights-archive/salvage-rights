@@ -1,0 +1,81 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=1490
+WAYBACK CAPTURE: 20001007191417
+FILE: pages/solaris7/s7_old_weapons_1490.html
+TITLE: Vulcan Fury mk1
+
+|
+Custom Weaponry |
+Vulcan Fury mk1 |
+ProtoMech |
+|
+A cousin to the rail gun and gauss rifle the VF mk1 fires a highly concentrated spray of armor piercing rounds, consisting of a DU core with a ceramic cap and magnesium coating. Each round weighs approx. .5kg
+A short burst fires 20 rnds and does 1d6 dmg to battlemechs, 4x to infantry
+A long burst fires 50 rnds and does 2d6 dmg
+A ultra long burst fires 100 rnds and does 4d6 dmg
+|
+|
+Notes:  Three burst fire options
+|
+|
+Weapon Information |
+|
+Designer: |
+mveltre@n-link |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+1-6 |
+7-12 |
+13-19 |
+|
+Weight: |
+25kg |
+Heat: |
+0 |
+Damage: |
+* |
+Criticals: |
+0 |
+Ammo: |
+10k |
+Warrior Reviews |
+Post Review |
+|
+DreanKoriander
+1/29/00 7:57:12 AM |
+Rating 4
+|
+|
+i agree that we could probably shorten the ammo load. The
+burst Fire sustem is still a little shakey. Is you just put
+it into the 2 4 8 system it would be easer and not consume
+the ungodly 10,000 rounds. Dammage is nice i agree with
+the way dammage is dealt even though it beats most modern
+weaponry.. but hey when youre throwing a bunch of He rounds
+at gauss riffle speed at one target... youre gonna make a
+dent. |
+|
+|
+Orof Da Ludicrous
+1/23/00 7:48:25 PM |
+Rating 3
+|
+|
+I like the concept of burst fire, but keeping track of
+ammunition would be very difficult. Also the weapon has the
+potential to do more than most full battlemech weapons,
+which isn't logical. Maybe you can do a short burst
+infantry damage only, medium burst 1D6, long burst 2D6 and
+instead of having to subtract 20, 50 and 100 rounds make it
+1 4 and 8 or something. Thgis would solve having to have a
+running tally of 10000 bullets. |
+|
+|
+|
+Overall Rating
+3   |

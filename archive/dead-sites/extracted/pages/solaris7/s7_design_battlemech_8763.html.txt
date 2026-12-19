@@ -1,0 +1,149 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8763
+WAYBACK CAPTURE: 20071011132325
+FILE: pages/solaris7/s7_design_battlemech_8763.html
+TITLE: Retiari RTI-6R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8763
+MONDAY, AUGUST 06, 2007
+32 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8763]
+|
+Retiari RTI-6R |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+45 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE DECEMBER 27, 3050 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+RTI-6R Retiari
+Chassis: Foundation Ultralight Endo Steel
+Power Plant: DAV 225
+Cruising Speed: 53.75
+Maximum Speed: 86
+Jump Jets: Anderson Propulsion 21
+Jump Capacity: 90 meters
+Armor: Valiant Gauntlet Ferro-Fiberous
+Armament:
+2 Blankenburg 25 Large Lasers
+1 Blankenburg Technologies Medium Laser
+1 Telos DecaCluster LRM 10
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Sipher CommSys 3
+Targeting and Tracking System: Wasat Aggressor Type 5
+Overview:
+The Retiari is named after one of the ancient gladiators that
+fought in the Roman Empire so long ago. This particular gladiator
+fought with weapons very different from the rest of the known
+gladiators. Instead of sword and shield combinations of various
+styles, the Retiari used a trident and net. The Retiari also had
+minimal armor protection and had no shield. He survived by being
+nimble, using the net to snag and confound, and utilizing the reach
+of the trident. So thus must the Retiari pilot use his BattleMech,
+using the LRM to rattle his foe and the reach of his large lasers to
+keep his foe away. Mobility and not armor must be his primary means
+of defense.
+Capabilities:
+The RTI-6R is an odd Mech and it has a very distinctive
+appearance. Its left arm is formed from a triple arrangement of
+lasers. The two outside tines are two large lasers while the center
+tine is a medium laser. Although it looks like it could be used to
+spear a fish or Mech, it is not truly a melee weapon. As a side note,
+all the lasers are of standard technology to reduce cost and heat
+buildup.
+The "net" of the right arm is created by use of the Talos
+DecaCluster 10 missile long range system. This has even greater range
+than the large lasers, allowing the Retiari to harry his foes before
+they get close. Once they get within 450 meters, the Retiari can use
+both large lasers along with the LRM-10 pack while maintaining a top
+speed of 86 kph with no heat buildup. Only provided with twelve
+reloads, the pilot must make good use of what they have.
+Speed and manueverability are on par with the older Shadow
+Hawks since three Anderson Propulsion jump jets were installed to add
+mobility to the Retiari. Only capable of launching the Mech 90
+meters, they still give it an edge versus grounded foes. This
+mobility is one of the advantages a Retiari pilot must use because
+armor protection, like its historical namesake, is not that
+impressive.
+Only seven tons of armor protect the Retiari. Using FerroFibrous
+armor did not help that much but every extra bit helps a little. The
+pilot must use speed and guile for defense rather than relying on
+their armor. Keeping foes at a distance is the best strategy since
+the Retiari outguns many of its foes from further ranges.
+Overall, the Retiari can be a very effective Mech if used with
+intelligence and good teamwork. Hatchetmen are frequently seen paired
+with the Retiari as they complement each other very well. Out on the
+open plains or even in outer urban defense settings the Retiari can
+hold its own. Just keep it from the heat of the battle and it does
+fine.
+Battle History:
+The Retiari has been used in some raiding situations but its lack
+of hands and relatively low speed make it a secondary choice for
+those missions. Performing screening duty or hunting down stragglers
+is a much better use of the Retiari especially in open terrain where
+it can maximize its range and speed.
+Known Variants:
+Some have been fitted with either a short range missile pack or a
+Narc beacon instead of the long range missile pack. Both have been
+deemed unsatisfactory because of the limited range of the systems.
+They require the Retiari to get too close to its foes and it is not
+armored for that type of situation.
+RTI-6R Retiari
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: - EndoSteel 2.5
+Engine: 225 10
+Walking MP: 5
+Running MP: 8
+Jumping MP: 3
+Heat Sinks: 11(22) - Double 1
+Gyro: 3
+Cockpit: 3
+Armor Factor: 126 - Ferro-Fibrous 7
+Internal Armor
+Structure Value
+Head 3 8
+Center Torso 14 20
+Center Torso(rear) 6
+R/L Torso 11 15
+R/L Torso(rear) 3
+R/L Arm 7 12
+R/L Leg 11 16
+Weapons and Ammo Location Critical Tonnage
+Large Laser LA 2 5
+Large Laser LA 2 5
+Medium Laser LA 1 1
+Jump Jet LT 1 0.5
+Jump Jet RT 1 0.5
+LRM 10 RA 2 5
+LRM 10 Ammo RA 1 1
+Jump Jet CT 1 0.5
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/1/2007 |
+|
+Interesting approach.
+This would be a good 'Mech when the advanced 'Mech was first introduced. After however, it would not enjoy any longer the advantage of its speed.
+A specialised 'Mech that could probably use a further upgrade with a XL engine and a little more speed and mobility. |
+|

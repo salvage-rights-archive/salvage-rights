@@ -1,0 +1,353 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=425
+WAYBACK CAPTURE: 20050825145534
+FILE: pages/solaris7/s7_design_battlemech_425.html
+TITLE: Rattlesnake Omni
+
+Rattlesnake - Omni : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #425
+THURSDAY, SEPTEMBER 30, 2004
+UPDATE: 10/27/2004
+79 DOWNLOADS
+Rattlesnake Omni |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+40 Tons |
+Designer: |
+Lycaon |
+Armory: |
+Starleage Defense Industries |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+ComStar |
+Inner Sphere |
+|
+New Star League |
+Inner Sphere |
+|
+BATTLEROM IMAGE AUGUST 18, 3067 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 240 |
+6T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+6 MP |
+Run: |
+9 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+9 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+2 |
+8 |
+Head |
+3 |
+9 |
+Center Torso |
+12 |
+18/5 |
+L/R Torso |
+10 |
+15/5 |
+L/R Arm |
+6 |
+11 |
+L/R Leg |
+10 |
+17 |
+|
+Prime |
+Battle Value: |
+1057 |
+|
+C-Bill Cost: |
+7,766,500 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+Targeting Computer |
+RT |
+3 |
+3 |
+1 |
+Large Laser |
+LA |
+2 |
+5 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+2 |
+Double Heat Sink |
+LT |
+6 |
+2 |
+|
+Totals |
+|
+21 |
+18 |
+Alpha |
+Battle Value: |
+1014 |
+|
+C-Bill Cost: |
+8,235,500 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+2 |
+ER Medium Laser |
+LA |
+2 |
+2 |
+2 |
+Medium Pulse Laser |
+LA |
+2 |
+4 |
+2 |
+ER Medium Laser |
+RA |
+2 |
+2 |
+2 |
+Medium Pulse Laser |
+RA |
+2 |
+4 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+3 |
+Double Heat Sink |
+LT |
+9 |
+3 |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+|
+Totals |
+|
+29 |
+18 |
+Beta |
+Battle Value: |
+1063 |
+|
+C-Bill Cost: |
+8,284,500 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+ER PPC |
+LA |
+3 |
+7 |
+1 |
+ER PPC |
+RA |
+3 |
+7 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+3 |
+Double Heat Sink |
+LT |
+9 |
+3 |
+|
+Totals |
+|
+21 |
+18 |
+Charlie |
+Battle Value: |
+940 |
+|
+C-Bill Cost: |
+8,424,500 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+LRM-10 |
+LT |
+2 |
+5 |
+1 |
+Ammo (LRM-10) 12 |
+LT |
+1 |
+1 |
+1 |
+Ammo (Streak SRM-4) 25 |
+RT |
+1 |
+1 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Streak SRM-4 |
+LA |
+1 |
+3 |
+1 |
+ER Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Streak SRM-4 |
+RA |
+1 |
+3 |
+|
+Totals |
+|
+15 |
+18 |
+|
+Overview: |
+When SDI put out a call for designs to be submitted to them for production from outside sources, Comstar submitted this Rattlesnake design as it was lacking the facilities to produce it since being jetisoned from Terra.
+Since the battle of Turkayyid, Comstar has been sitting on a design they gained by examining captured Battle Cobras. Comstar knew that they would be unable to match the Battle Cobras weapon load outs until I.S. weapons manufacturing improved beyond its current capabilities. When the Fed Sun NIAS institute revealed that it had uncovered how to manufacture a viable targeting computer, Comstar knew it had to have this technology to make the newly dubbed Rattlesnake a viable battlefield presence. Only after this technology was worked into the Primary configuration of the machine was the design oked to be drawn up in the rest of its alternate configurations. |
+Capabilities: |
+While the Battle Cobra mounts an impressive amount of weapons for a machine that doesnt use XL engines the Comstar designers knew that in order to accomidate the added weight of I.S. technology a lighter engine would have to be used, as the design team couldnt match the clan grade ferro fibrous armor to lighten the design. The standard configuration of the Rattlesnake is one big comprimise, as there was no way to match the range and accuracy of a clan grade Large pulse laser. Standard large lasers were decided upon backed up by standard medium lasers, this would all be tied into a Targeting computer to meet a halfway point between accuracy and range of the clan weapons. More then enough heatsink pods are attached to make this one of the most cool running machines on the battlefield today.
+|
+Configuration / Variants: |
+The most common variation follows the Battle Cobra A, to a point. Two medium pusle and Er medium lasers are mounted in each arm, giving the Rattlesnake a better attack range profile then going with small pulses to back up the medium pulse lasers.
+Beta configuration mounts paired Er PPCs, while they are not as effective as the clan counter parts the Rattlesnake adds significantly better heat disapation abilities in this configuartion allowing for a much more sustained barage of fire then the Battle Cobra B.
+Charlie configuration was a design added by engineers at the SDI labs prior to production of the design. Both arms mount a streak 4, er medium, and medium laser, a LRM-10 rack located in the torso provides longrange attack abilities until this varient can close. |
+Battle History: |
+There is no known battle roms of this machine at this time. |
+Deployment: |
+New SLDF and Comstar are the only militaries to field this design. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Magermh |
+0 |
+10/6/2004 |
+|
+Impressive design for a newbe. If you are a newbe. To inform you im a good omni mech designer and love IS tech. To rate your mech I'd say 4.0. Good work. Love the beta config. |
+OdMagnus |
+0 |
+10/2/2004 |
+|
+These IS adaptions are hard to make effective, but good job here. |
+|

@@ -1,0 +1,101 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=385
+WAYBACK CAPTURE: 20000610231345
+FILE: pages/solaris7/s7_old_ships_385.html
+TITLE: Hive Class Jumpship
+
+Hive Class Jumpship
+Designer: e-mail-removed
+Tech: Star League
+Introduced: 3060
+Mass: 202,000 tons
+Length: 660 meters
+Width: n/a meters
+Height: n/a meters
+Sail Diameter: 1,306 meters
+Fuel: 80tons tons
+Tons/Burn-day: 16.34
+Safe Thrust: 3
+Maximum Thrust:
+Sail Integrity: 4
+KF Drive Integrity: 4
+Heat Sinks: 116
+Structural Integrity: 2
+Armor
+Fore: 12
+Fore-Sides: 15
+Aft-Sides: 10
+Aft: 7
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+Pulse |
+16 |
+3 |
+3 |
+- |
+- |
+y |
+Aft |
+Pulse |
+16 |
+3 |
+3 |
+- |
+- |
+y |
+Nose |
+Pulse |
+16 |
+3 |
+3 |
+- |
+- |
+y |
+Nose |
+Pulse |
+16 |
+3 |
+3 |
+- |
+- |
+y |
+Cargo: 856 tons
+Bay 1:
+Fighters
+(30)
+2
+Door(s)
+Bay 2:
+Fighters
+(30)
+2 Door(s)
+Bay 3:
+Fighters
+(5)
+1 Door(s)
+Dropship Capacity: 3
+Grav Deck: 2
+Escape Pods: 8
+Life Boats: 2
+Crew: 25
+Armament
+4 Large Pulse Lasers
+Notes: The Hive classe jumpship/fighter
+carrier has been mistaken as a warship
+on several occasions. Though the
+configuration does not allow very much
+armor or weapons, this ship can
+dispatch of almost any kind of threat
+with its massive fighter screen.
+History: Just finishing to come off the assembly
+lines, the Hive classe jumpship has
+proven extremely effective against clan
+born threats.

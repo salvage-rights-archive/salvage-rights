@@ -1,0 +1,120 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8754
+WAYBACK CAPTURE: 20071011152221
+FILE: pages/solaris7/s7_design_battlemech_8754.html
+TITLE: New Beetle BTL-7E
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8754
+FRIDAY, AUGUST 03, 2007
+UPDATE: 8/4/2007
+43 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8754]
+|
+New Beetle BTL-7E |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+20 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MARCH 4, 3050 |
+** FOR MI2 USE ONLY ** |
+|
+|
+BTL-7E New Beetle
+Chassis: Blackstone MD2E Endo Steel
+Power Plant: LTV 140
+Cruising Speed: 75.25
+Maximum Speed: 118.25
+Jump Jets: HildCo Model 12
+Jump Capacity: 150 meters
+Armor: Protec 12 Ferro-Fibrous
+Armament:
+2 Harmon Starclass Medium Lasers
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Neil 8000
+Targeting and Tracking System: RCA Instatrac Mark XII
+Overview:
+Although odd for such a light BattleMech, it was decided to use
+the newly rediscovered technology to try and reinvent the Beetle. It
+was felt that it would give the Beetle a second chance at life since
+it was given its reputation over bad PR and a couple pilots that had
+either bad luck or were incredibly stupid.
+Capabilities:
+Using both endosteel and ferrofibrous materials, the new Beetle
+is costlier than its predessessor but has improved abilities as well.
+The primary defense of a light class battlemech is generally speed
+and/or mobility; the Beetle series is no exception. The engine was
+kept standard for both cost and durability reasons but myomer
+accerator signal circuitry was installed to enable the Beetle to
+burst at speeds approaching 150 kph. Using ferrofibrous armor
+composite allowed armor weight to be reduced and an additional jump
+jet was installed. Overall, the movement capabilities of the Beetle
+were increased with negligible impact to other parameters. Again,
+cost is slightly higher but the Beetle is tough enough for those easy
+jobs.
+Deployment:
+The new Beetle is much more successful than its first run and is
+going out as fast as they can be made. Its lack of ammunition is
+making it successful in training and raiding situations.
+Battle History:
+Proving more elusive than its earlier sibling and just as tough,
+the New Beetle is serving well.
+Known Variants:
+None at this time.
+BTL-7E New Beetle
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: - EndoSteel 1
+Engine: 140 5
+Walking MP: 7[14]
+Running MP: 11
+Jumping MP: 5
+Heat Sinks: 10 0
+Gyro: 2
+Cockpit: 3
+Armor Factor: 63 - Ferro-Fibrous 3.5
+Internal Armor
+Structure Value
+Head 3 7
+Center Torso 6 8
+Center Torso(rear) 2
+R/L Torso 5 8
+R/L Torso(rear) 2
+R/L Arm 3 5
+R/L Leg 4 8
+Weapons and Ammo Location Critical Tonnage
+Medium Laser LT 1 1
+Jump Jet LT 2 0.5
+Medium Laser RT 1 1
+Jump Jet RT 2 0.5
+Jump Jet CT 1 0.5
+MASC CT 1 1
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+8/4/2007 |
+8/6/2007 |
+There is some differences between the fluff and the stats.
+In the stats, you do not have Ferro Fibrous and increased jumping capacities.
+I like the increased speed provided by the MASC.
+Simple and efficient upgrade.
+*Update*
+Now I understand it better. |
+|

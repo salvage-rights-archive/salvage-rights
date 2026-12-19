@@ -1,0 +1,299 @@
+SOURCE: http://solaris7.com:80/armory/armoryinfo.asp?ID=1055
+WAYBACK CAPTURE: 20010527070234
+FILE: pages/solaris7/s7_armory_old_1055.html
+TITLE: TOC
+
+|
+|
+|
+|
+TOC |
+President:
+Gauss
+Location:
+Futuna
+Opened:
+4/14/2000
+|
+|
+TOC is a small company based on the forest world of Futuna. Specialising in state-of-the-art designs, TOC has few more common designs.
+OUTSIDE DEALINGS
+TOC is known to have dealings with
+the FWL and has been seen communicating with SAFE on a number of occasions.
+However, even SAFE has little information on TOC's activities. For an unknown
+reason TOC choses to remain highly secretive. It has helped the people of Futuna
+greatly by providing employment opportunities as engineers, manufacturers, guards
+and mechwarriors. It has also set up installations in the bandit infested sections of
+Futuna's dense forests. These are continuously guarded by TOC's WayWatcher
+BattleGroup(WWBG). These installations are available for use by anyone and are
+basically hi-tech camping facilities.
+RIVALS
+Recently TOC holdings have been
+attacked by TBInc. Technologies. The reason behind the attacks is unknown but
+TOC has promised a swift and lethal reaction if the raids do not cease immediately.
+There has not yet been a reply from TBInc. Technologies headquarters on Wallis.
+TOC also has a great rivalry with The Galactic Republic, Redneck Industries.
+TOC has a great enmity towards all the clans with the exception of Clan Wolf-in-Exile. TOC also works against Comstar and The word of Blake when it can, but like the successor states requires their services.
+ALLIES/'FRIENDLY' ORGANISATIONS
+TOC has a good relationship with Thrax Industries and Wargear. It is known to be watching Ulkesh Mechworks with interest and had made friendly overtunes to TBInc. prior to the attacks.
+TOC has been known to work closely with the FWL on occasion and on one occasion aided Clan Wolf-in-Exile.
+THE WAYWATCHER BATTLE GROUP (WWBG)
+The WWBG was created to operate in the dense forests of Futuna, protecting the populace from the ravages of the bandits. Two years after it's inception and over 150 bandit Mechwarrior's and BattleMechs have been captured. 200 have been destroyed in attempts to capture them and now 98% of travellers have no problems when traversing the forests. Prior to the WWBG's patrols only 5% of travellers went unharrased.
+The WWBG has also aided in the defence of Futuna on three seperate occasions. Two by mercenary bandits attacking en masse and one by a mercenary group believed to have been hired by the Capellans. TOC defended Futuna from these atacks with a minimum of casulties.
+Whilst a number of the designs used in the WWBG have little success in other terrain types. A lot do work well in Urban and Mountainous terrain as well. A few (Such as the WAG-779 WayGuard) also work well in all situations. However it should be remembered that the designs specified as a member of the WWBG are designed to operate in the dense forests of Futuna NOT in other, more open, terrain.
+CURRENT DEVELOPMENTS
+TOC is currently enlarging it's electrnics division, especially the C3 networks.
+We are also investigating the possibilities of a Fast Strike Force Division, which will contain 'Mechs primarily designed to operate in Planetry Assaults. That is they will be heavily armoured, highly survivable, able to operate in numerous terrain types and not dependant on ammo-using weaponary.
+We are also looking into a selection of 'Mechs to take part in the Solaris 7 Arena duels.
+TOC REFITS
+TOC Refits is currently under review by TOC management. The armoury may be removed or completely revamped as it has this far had appalling success rates. The only 'Mech featured as part of TOC Refits that has acheived success is the DVS-2-TOC Devastator which began it's life prior to TOC Refits and as such can be found in both armouries.
+We will inform you of any further updates in the TOC Refits Investigation as they occur.
+IMPORTANT REVIEW NOTES
+It is our belief that the following designs have been done an injustice by certain critics and in part by us. The designs are as follows.
+FEU-400 Feuerrader
+FEU-400A Feurrader
+DVS-2-TOC Devastator
+ARR-9701 Arrach
+Both Feurraders have been reviewed as if they were designed to attack over open terrain not as members of the WWBG. This is in part our fault as we had obviously not described the role required if the WWBG well enough. One of the 2 reviews about the Devastator state that it would be better if it had CASE. The Designers would like to point out that the Devastator carries an XL engine and hence CASE is useless.
+MISSING DBM FILES
+The missing dbm files can be found here.
+MAL-403
+ELT-537
+SER-387B
+CONTACT DETAILS AND OTHER MISCELLANEOUS NOTES
+If you wish to contact us regarding anything to do with the information contained within this site or about any design or any commission to design. Please mail us here .
+Please Note That Any Information Contained Within This Document Is Subject To Change Without Notice And That We Are Not Legally Responsible For Any Inaccuracies In This Document Except Where We Can Not Remove Our Responibility By Law.
+Gauss, TOC President
+TOC: "Protecting Humanity from life, the Universe and Itself"
+|
+|
+BattleMechs - NEW |
+BattleMech Name |
+Tons |
+Files |
+Review? |
+|
+Disruption DIS-414 |
+30T |
+dbm |
+|
+WayGaurd WAG-779 |
+35T |
+dbm |
+4 |
+WayGuard WAG-779S |
+35T |
+dbm |
+|
+Faile FAI-398 |
+45T |
+dbm |
+3.5 |
+Faile FAI-398C |
+45T |
+dbm |
+|
+Arnauld ARN-407 |
+50T |
+dbm |
+4 |
+Perrin FAI-399 |
+55T |
+dbm |
+|
+Perrin FAI-399C |
+55T |
+dbm |
+4 |
+Riotroll RIO-406 |
+60T |
+dbm |
+3 |
+Melora MEA-768 |
+60T |
+dbm |
+|
+Saderman SAD-392 |
+60T |
+dbm |
+3 |
+LeBoucherie LBO-384 |
+65T |
+dbm |
+|
+LeBoucherie LBO-384M |
+65T |
+dbm |
+|
+LeBoucherie LBP-385 |
+65T |
+dbm |
+|
+Zenith ZEN-397 |
+65T |
+dbm |
+|
+El Tundra ELT-537 |
+70T |
+|
+|
+Serenity SER-387A |
+70T |
+dbm |
+|
+Serenity SER-387B |
+70T |
+|
+|
+Entourage ENT-389 |
+70T |
+dbm |
+2 |
+Feuerrader FEU-400 |
+75T |
+dbm |
+3 |
+Feuerrader FEU-400A |
+75T |
+dbm |
+2 |
+Jester JES-417 |
+75T |
+dbm |
+|
+Jester II JES-421 |
+75T |
+dbm |
+|
+Hive HVE-394 |
+85T |
+dbm |
+3 |
+Lewiston LEW-395 |
+85T |
+dbm |
+|
+Hive II HVE-408 |
+85T |
+dbm |
+3 |
+Bluestone BLU-433 |
+85T |
+dbm |
+|
+Tholia THO-393 |
+95T |
+dbm |
+3 |
+Kermode KER-2 |
+100T |
+dbm |
+4 |
+Malevolent MAL-403 |
+100T |
+|
+5 |
+Malevolent MAL-403JDG |
+100T |
+dbm |
+4 |
+|
+BattleMechs - OLD |
+BattleMech Name |
+Tons |
+Files |
+Review? |
+|
+Slaughter SLA-001H |
+50T |
+dbm |
+|
+Slaughter SLA-001 |
+50T |
+dbm |
+|
+Slaughter SLA-001 |
+50T |
+dbm |
+|
+Massacre MAS-002 |
+50T |
+dbm |
+|
+Arrach ARR-9701 |
+55T |
+dbm |
+|
+Helbringer HEL-666 |
+75T |
+dbm |
+|
+Helbringer II HEL-666 II |
+75T |
+dbm |
+|
+Dague DGU-724 |
+75T |
+dbm |
+|
+Dague DGU-724H |
+75T |
+dbm |
+|
+Fusil FUS-243 |
+75T |
+dbm |
+|
+Munchier MUN-687 |
+80T |
+dbm |
+|
+Devastator DVS-2-TOC |
+100T |
+dbm |
+4.67 |
+|
+Warrior Reviews |
+Post Review |
+|
+User A.T. (3)
+5/18/2001 11:36:42 AM |
+Rating 5
+|
+|
+This armory is sweet .
+The fluff is solid, the designs are strong, and there are
+just...so...many.
+Outstanding.
+I am, and shall remain,
+User A.T. (3)
+President and CEO
+Bucket of Blood Industries/
+Wing Fu Technologies
+|
+|
+|
+Tombstone
+12/22/2000 10:38:54 PM |
+Rating 4
+|
+|
+I think TOC has finally come into position as one of
+Solaris' bigger armouries. The 'mechs here are fairly
+dedicated to mobility, and have a nice diversity. In answer
+to Doc: You have heavy EW 'mechs so they don't get
+destroyed. |
+|
+|
+Doc
+11/29/2000 12:02:00 PM |
+Rating 4
+|
+|
+Like the Fluff....lots of nice designs....just a question:
+Why heavy Electronic Warfare 'Mechs? Overall, very nice. |
+|
+|
+|
+Overall Rating
+4.33   |

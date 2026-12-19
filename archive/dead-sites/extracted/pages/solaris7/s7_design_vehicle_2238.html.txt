@@ -1,0 +1,106 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Vehicle&ID=2238
+WAYBACK CAPTURE: 20150320221706
+FILE: pages/solaris7/s7_design_vehicle_2238.html
+TITLE: PanzerIII PZKF-H
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #2238
+SUNDAY, DECEMBER 14, 2014
+150 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=2238 ]
+PanzerIII PZKF-H
+Level: Custom Level 1 / 2750
+Technology: Inner Sphere  Tracked
+Tonnage: 16 Tons
+Designer: Blood Rose
+Armory: Tyrian Ironworks
+PanzerIII PZKF-H
+Mass: 16 tons
+Tech Base: Inner Sphere
+Motive Type: Tracked
+Rules Level: Experimental Tech
+Era: Age of War/Star League
+Tech Rating/Era Availability: D/C-F-X-A
+Production Year: 2750
+Cost: 130,597 C-Bills
+Battle Value: 150
+Power Plant:  65 I.C.E.
+Cruise Speed: 43.2 km/h
+Flanking Speed: 64.8 km/h
+Armor:  Industrial
+Armament:
+1  Light Rifle
+2  Machine Guns
+Manufacturer: Tyrian Ironworks
+Primary Factory:
+Communications System:
+Targeting and Tracking System:
+Overview:
+Released at the same time as the PanzerIV the PanzerIII was intended to
+accompany the heavier tank, fighting alongside it.
+Capabilities:
+The main gun of the PanzerIII is a Light Rifle for which a single ton of
+ammunition is carried. Whilst weaker than the Medium Rifle of the PanzerIV this
+cannon was still a decent anti armour weapon i its day, although in more modern
+times it does suffer from being under powered.
+Powered by a 65 rated ICE engine and protected by 3 tons of Primitive Armour
+the PanzerIII was a standard light gun tank for its day.
+Battle History:
+PanzerIII's where to prove to be a decent light gun tank and good support for
+the PanzerIV's. As the introduction of Mechs forced tactics to change the
+PanzerIII's took to using ambush attacks from close rane to deal the damage
+against their opponents.
+Variants:
+PZKF-J: This variant upgrades the armour to Standard Armour, using the weight
+saved to upgrade the main cannon to a Medium Rifle.
+PZKF-J: The Engine is upgraded to a Fusion variant rated at 80. This increases
+the top speed to 86KPH.
+PZKF-L: Built for close support the main gun is swapped out for a pair of
+SRM4's and a ton of ammunition.
+PZKF-Flamm: The main weapon is swapped out for a pair of Vehicle Flamethrowers
+and a two ton tank of fuel. The remaining weight is used to increase the armour
+protection.
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard                      10 points                2.00
+Engine:             I.C.E. Engine                 65                       4.00
+Cruise MP:  4
+Flank MP:   6
+Heat Sinks:         Single Heat Sink             0                         0.00
+Control Equipment:                                                         1.00
+Lift Equipment:                                                            0.00
+Turret:                                                                    0.50
+Armor:              Industrial                   AV -  32                  3.00
+Armor
+Factor
+Front     9
+Left/Right    6/6
+Turret     7
+Rear     4
+================================================================================
+Equipment                                 Location    Heat     Spaces     Mass
+--------------------------------------------------------------------------------
+Machine Gun                                  FR        0         1         0.50
+Light Rifle                                  T         1         1         3.00
+Machine Gun                                  T         0         1         0.50
+@Light Rifle (18)                            BD        -         0         1.00
+@MG (1/2) (100)                              BD        -         0         0.50
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      1    Points: 2
+4t         1       1       0       0      1     0   Structure:  1
+Special Abilities: EE, TUR(1/1/0)
+User Reviews
+12/19/2014
+Blood Rose
+@Jadedtoxicpixie
+Thats pretty much what it was intended to be - a pre-Mech tank that was cheap and easy to produce.
+@Orochi Cavalcati
+Yes, it is underpowered and crap. But it is built with primitive tech and as a cheap vehicle.
+How many Panzer's can you have for the price of one Scorpion?
+12/18/2014
+4   jadedtoxicpixie
+Only the lack of BAR penetration from the Rifle lets this down - but then, it's an WW2 Pzr3 ;) Actually, from an Age of War/Primitive Tech period PoV it's pretty good. Light, cheap, acceptably capable.
+12/17/2014
+Orochi Cavalcanti
+As slow as the PZKF-F, but with less armor. This one will barely survive a frontal large laser hit, and it could be even worse with a single PPC hit.
+At your side is that the Scorpion is as slow as both PZKF and yours have a better range.

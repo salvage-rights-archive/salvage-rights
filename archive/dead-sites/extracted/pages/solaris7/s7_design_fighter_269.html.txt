@@ -1,0 +1,184 @@
+SOURCE: http://solaris7.com:80/TRO/Aerospace/FighterInfo.asp?ID=269
+WAYBACK CAPTURE: 20050214173126
+FILE: pages/solaris7/s7_design_fighter_269.html
+TITLE: Hammer-Schlag 1 1st
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #269
+MONDAY, JANUARY 31, 2005
+UPDATE: 2/3/2005
+38 DOWNLOADS
+Hammer-Schlag 1 1st |
+Level: |
+Custom Level 2 / 3058 |
+Technology: |
+Inner Sphere Aerospace |
+Tonnage: |
+100 Tons |
+Designer: |
+Undertaker |
+Armory: |
+Portland Aerospace Research Technologies Inc. |
+Hammer-Schlag 1 HMA (Heavy Metal Aero) File |
+Faction Availability |
+|
+ComStar |
+Inner Sphere |
+|
+House Allard-Liao |
+Inner Sphere |
+|
+House Davion |
+Inner Sphere |
+|
+House Davion |
+Inner Sphere |
+|
+House Kurita |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Magnusson |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+|
+New Star League |
+Inner Sphere |
+|
+Word of Blake |
+Inner Sphere |
+|
+BATTLEROM IMAGE JUNE 12, 3060 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Hammer-Schlag 1(CRR)
+Tech: Inner Sphere / 3080
+Vessel Type: Aerospace Fighter
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 100 tons
+Frame: PART Inc. M-0120 Heavy/Portland
+Length: 22 meters
+Power Plant: 300 XL Fusion
+Safe Thrust: 5
+Maximum Thrust: 8
+Armor Type: Standard with CASE Standard
+Armament:
+2 Blankenburg 25 ER Large Laser
+2 Grizzard Model 210 Gauss Rifle
+2 Ramtech 1500Z ER Medium Laser
+1 Federated SuperStreak Streak SRM 2
+Manufacturer: Porland Aerospace Research Technologie's Inc.
+Location: Portland/Periphery
+Communications System: ComStar Rover Multi-Band w/Sat. Uplink
+Targeting & Tracking System: ComStar Test-2 w/Multi-Trac Doplar
+------------------------------------------------------------------------------
+==Overview:==
+-1 August, 3060: Portland Aerospace Research Technologie's Inc.(PART Inc.)
+introduces their 100-ton Hammer-Schlag aerospace fighter. Literally translated
+as 'Hammer Strike' the Hammer-Schlag 1 is aptly named. The two ER large
+lasers, two ER medium lasers, and two 155mm gauss rifle's can inflict
+staggering damage to any target, airborne or ground bound. For defense in the
+rear quarter PART Inc. went with an ammo conservative approach by installing a
+Streak SRM-2 system to discourage attack in that quarter.
+-The Hammer-Schlag 1 came about as PART Inc.'s attempt to enhance the already
+considerable capabilitie's of the earlier produced Nachtjager Strike-Fighter
+and Nachtjager-2 Strike-Fighter's. PART Inc. wanted to beef up the already
+massive amount of armor carried, and firepower as well, so installing an XL
+version of the 300 Fusion engine seemed the logical course, even if much more
+expensive, to take.
+==Capabilities:==
+-As with the earlier produced Nachtjager Strike-Fighter and Nachtjager-2
+Strike-Fighter's the Hammer-Schlag 1 is intended to provide massive, long
+range punch vs. both airborne, and ground target's. The Hammer-Schlag 1 is
+also equipped with five external hard points for the mounting of expendable,
+ground-attack ordinance. Fuel capacity is the same, enabling a long loiter
+time in the combat zone with 19.5-tons of armor protection assuring a high
+survivability rate as well.
+-PART Inc. admit's that the Hammer-Schlag 1 is expensive, but the performance
+expected from the fighter more than compensates for the added purchase cost.
+PART Inc. believe's that ComStar will be more than pleased, even to the point
+of excusing the cost.
+==Deployment==
+-As with the Nachtjager Strike-Fighter and Nachtjager-2 Strike-Fighter the
+Hammer-Schlag initially served only with ComStar's Com Guard/Militia. After a
+year of combat use with the Com Guard's the House militarie's and more
+financially solvent mercenary command's started showing a decided interest in
+the hard hitting, long range, rugged design.
+------------------------------------------------------------------------------
+Class/Model/Name: Hammer-Schlag 1(CRR)
+Mass: 100 tons
+Equipment: Mass
+Power Plant: 300 XL Fusion 9.50
+Thrust: Safe Thrust: 5 (4 at max bomb load)
+Maximum Thrust: 8 (6 at max bomb load)
+Structural Integrity: 10 .00
+Total Heat Sinks: 19 Double 9.00
+Fuel: 10.00
+Cockpit & Attitude Thrusters: 3.00
+Armor Type: Standard (307 total armor pts) 19.50
+Standard Scale Armor Pts
+Location: L / R
+Nose: 85
+Left/Right Wings: 74/74
+Aft: 74
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+2 ER Large Laser Nose 8 8 8 -- 24 10.00
+1 Gauss Rifle RW 15 15 15 -- 1 15.00
+1 Gauss Rifle LW 15 15 15 -- 1 15.00
+Ammo (Gauss) 32 --- 4.00
+1 ER Medium Laser RW 5 5 -- -- 5 1.00
+1 ER Medium Laser LW 5 5 -- -- 5 1.00
+1 Streak SRM 2 Aft 4 -- -- -- 2 1.50
+Ammo (Streak 2) 50 --- 1.00
+1 C.A.S.E. Equipment Body .50
+------------------------------------------------------------------------------
+TOTALS: Heat: 38 100.00
+Tons Left: .00
+External Stores Load:
+5 Laser-Guided (LG) Bombs (5 tons)
+Total Stores Load 5 tons total
+Note: Safe Thrust is reduced from 5 to 4 at max bomb load.
+Calculated Factors:
+Total Cost: 16,139,000 C-Bills
+Battle Value: 2,689
+Cost per BV: 6,001.86
+Weapon Value: 2,598 (Ratio = .97)
+Damage Factors: SRV = 55; MRV = 40; LRV = 13; ERV = 0
+BattleForce2: MP: 5, Armor/Structure: 8 / 0
+Damage PB/M/L: 6/6/5, Overheat: 0
+Class: FH; Point Value: 27
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+BobCat |
+4 |
+2/2/2005 |
+2/2/2005 |
+A great fighter. I can't pinpoint any flaws in the design, save for cost. And that design is definitely worth spending the extra money for. The fluff has one small problem: the Inner Sphere hadn't developed ER-Medium lasers in 3057. Those came in '59.
+|
+|

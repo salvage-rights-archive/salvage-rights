@@ -1,0 +1,218 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=14631
+WAYBACK CAPTURE: 20101127195507
+FILE: pages/solaris7/s7_design_battlemech_14631.html
+TITLE: GN Flag MK ll
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14631
+WEDNESDAY, NOVEMBER 24, 2010
+120 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14631 ]
+GN Flag MK ll
+Level: Custom Level 3 / 3076
+Era [Rules]: Clan Invasion [Experimental Tech]
+Technology: Mixed  LAM
+Tonnage: 50 Tons
+Designer: Tigershark
+Armory: American mercenary development
+Type/Model: |
+GN Flag MK ll |
+Tech: |
+Mixed Tech / 3067 |
+Config: |
+Land Air BattleMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Standard (C) |
+Power Plant: |
+350 GM XXL Fusion (C) |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+6 Devil A7 Standard Jump Jets |
+Jump Capacity: |
+180 meters [540 meters in AirMech mode] |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 Large X-Pulse Laser (IS)
+1 Med X-Pulse Laser (IS)
+Manufacturer:    American Arms
+Location:    Quatre Belle
+Communications System:    CeresCom Recon Model 12K
+Targeting & Tracking System: Cyclops 9b
+Overview:
+Our design staff again visited our archives and looked at the GN Flag in 3070 and decided that with an unlimited budget we could make 2-5 prototypes for our ace security force mechwarriors. Development time was cut down significantly by an intact GN Flag being among the materials saved from destruction by the WOB when our factories on Terra were destroyed. However the design staff felt to prevent pilot death and injury even with the specially G force reduction small cockpit we lost test pilots in the original. So a torso mounted cockpit was designed and proved effective. There was a downside to achieving such results we had to use some clan materials in the design.
+The use of clan tech increased the cost so much that the agreed 2-5 units was cut to 3. The materials used necessitated the lack of automation this meant each mech was built by hand with minimal automation in the construction .
+Capabilities:
+Its capabilities remain largely the same as the first GN Flag but with slightly more firepower at medium range. The sword was further improved taking input data from the original model its now 25% sharper then before and the mixture for the sword still remains secret. The torso mounted cockpit coupled with the G force reduction system the pilot barely feels a thing even during high speed maneuvers. Though a jumpjet was removed due to space issues.
+Type/Model: |
+GN Flag MK ll |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Standard (C) |
+0 |
+5.00 |
+Engine: |
+350 XXL |
+14 |
+10.00 |
+Walking MP: |
+7 |
+|
+|
+Running MP: |
+11 |
+|
+|
+Jumping MP: |
+6 [18] |
+|
+|
+Heat Sinks: |
+10 Double (IS) [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Torso-Mounted Cockpit, Life Support, Sensors: |
+6 |
+4.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+(C) |
+7 |
+7.50 |
+(Armor Crit Loc: 1 HD, 1 LA, 1 RA, 1 LT, 1 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+20 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+12 |
+15/15 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+8 |
+14/14 |
+|
+L/R Leg: |
+12 |
+20/20 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Large X-Pulse Laser (IS) |
+RA |
+14 |
+|
+2 |
+7.00 |
+1 Med X-Pulse Laser (IS) |
+RT |
+6 |
+|
+1 |
+2.00 |
+1 Sword: |
+LA |
+|
+|
+4 |
+2.50 |
+6 Standard Jump Jets: |
+|
+|
+|
+6 |
+3.00 |
+(Jump Jet Loc: 2 LT, 2 RT, 1 LL, 1 RL) |
+LAM Conversion Equipment: |
+|
+|
+|
+0 |
+5.00 |
+TOTALS: |
+|
+20 |
+|
+60 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+18 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+69,802,250 C-Bills |
+Battle Value: |
+1,397 |
+Cost per BV: |
+49,965.82 |
+Weapon Value: |
+591 / 591 (Ratio = .42 / .42) |
+Damage Factors:     |
+SRDmg = 15; MRDmg = 8; LRDmg = 1 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 4/2 |
+|
+Damage PB/M/L: 3/2/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 14 |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+User Reviews
+11/26/2010
+Donteras
+Most of a LAM's mobility comes from its jump jets, so it would be just as mobile if you went with 6/9/6. That might save you enough tonnage for more weapons or armor.
+11/25/2010
+5   DieoX
+Mobile Suit Gundam OO?
+For those that may not know: One of the characters in the series, who ended up calling himself Mr. Bushido, piloted a mobile suit called a Flag. He did however have his own revisions. Regardless, the feel of this 'Mech is very similar to it.
+I like it!
+11/25/2010
+Ice Hellion
+Too much high tech for me but I find its mobility appealing.

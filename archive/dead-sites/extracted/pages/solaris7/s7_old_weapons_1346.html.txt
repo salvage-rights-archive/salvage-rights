@@ -1,0 +1,64 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=1346
+WAYBACK CAPTURE: 20001007024949
+FILE: pages/solaris7/s7_old_weapons_1346.html
+TITLE: Leviathin Capital Missile
+
+|
+Custom Weaponry |
+Leviathin Capital Missile |
+Naval |
+|
+Conseved on two princibles. For a Capital missile to be effective it first has to be accurit and must be able hit a craft where it hurts. The first of these problems was taken from a new ComStar missile used agains the Jags in the Invation bye the InnerSphere. Gunnery station on the bridge, or other areas, are devoted to this missile. The gunner accutaly controles the missile while it is in flight. This has and up side and a down side, first of all it makes the missile more accurit and allows the missile to attack more then once. On the down side the ammo is highly more exspensive and the incredible speed of fighters makes it impossible for this missile to hit them. The second thing is that the missile does not explode on impack. The same gunner must manualy detentat the missile. This give the missile a better chance of penetrating the armor and hitting a vital system.
+Special rules: Missile has a -2 to hit of the first roll. The missile may then attack up to 3 more times over the next three rounds with a -1. After 3 rounds the missile is considered to have run out of fuel and explodes harmlessly. When a missile hits succsessfull, roll like it was a chance for a battlemech critical hit. If the result is 1 critical hit, take the number in perenthsies on the damage chart and apply that derectly to the critical hit chart on the Ship. If the result is 2 or 3 crits Multiply the damage by the appropreret number, apply the dammage in 2 point sets.
+|
+|
+Notes:  has a naval range of Extreme. Ammo is tons/shot
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+0 |
+0 |
+0 |
+|
+Weight: |
+170 |
+Heat: |
+25 |
+Damage: |
+4(2) |
+Criticals: |
+na |
+Ammo: |
+50 |
+Warrior Reviews |
+Post Review |
+|
+Lyden
+11/3/99 10:14:57 AM |
+Rating 4
+|
+|
+The idea is right-on and great for causing internal hits.
+Jamming would be a problem. Unfortunately any system that
+must be guided in flight by an operator is subject to
+jamming. In out battles we've taken that into account but
+the rules gloss over it. Consider a backup Friend or Foe
+computer to guide the missle to its target if control is
+lost and a time limit until detonation if no command comes
+from its controlling ship. |
+|
+|
+|
+Overall Rating
+4   |

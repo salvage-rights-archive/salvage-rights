@@ -1,0 +1,197 @@
+SOURCE: http://www.solaris7.com/TRO/Aerospace/FighterInfo.asp?ID=37
+WAYBACK CAPTURE: 20071012225126
+FILE: pages/solaris7/s7_design_fighter_37.html
+TITLE: Seydlitz SYD-Z1
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #37
+WEDNESDAY, APRIL 21, 2004
+UPDATE: 4/21/2004
+1203 DOWNLOADS
+Seydlitz SYD-Z1 |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Aerospace |
+Tonnage: |
+20 Tons |
+Designer: |
+MajorTom |
+Armory: |
+TRO 3025 |
+|
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE SEPTEMBER 21, 2507 |
+** FOR ISF USE ONLY ** |
+|
+|
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Seydlitz SYD Z1 |
+Tech: |
+Inner Sphere / 3025 |
+Vessel Type: |
+Aerospace Fighter |
+Rules: |
+Level 1, Standard design |
+|
+|
+Mass: |
+20 tons |
+Inner Sphere / 3025: |
+Shipil 15 |
+K-F Drive System: |
+(Unknown) |
+Power Plant: |
+Shipil 180 Fusion
+|
+Safe Thrust: |
+11 |
+Maximum Thrust: |
+17 |
+Armor Type: |
+Standard |
+Armament:
+1 RAMTech 1200 Large Laser
+Manufacturer:    Shipil Company
+Location:    Vance
+Communications System:    O/P AIR500
+Targeting & Tracking System: O/P 3000
+Overview:
+The Star League Defense Forces Contract called for a small planetary defense fighter with fast speed and light armor, but with enough firepower to substantially damage the enemy. The Shipil Company created just such a fighter with their design for the Seydlitz. In the same year, factories on Vance began mass production of the fighter and the first Seydlitzes were deployed extensively in the Lyran Commonwealth. Usually based on small worlds, these tiny twenty-ton fighters proved to be excellent support and escort vessels.
+The original Maztel laser systems were replaced with the current RAMTech series in 2507 because the Maztel laser systems generated too much heat.
+Capabilities:
+In the final days of the Star League, most of the Seydlitz Class aerospace fighters were scattered over House Steiner territory. The Steiner military held onto these fighters, and so very few are deployed beyond the Lyran Commonwealth's borders; the rare exceptions are usually attached to mercenary units.
+During the First Succession War, a Marik invasion force tried to wipe out House Steiner's air support on the world of Megrez. The twenty Seydlitz fighters stationed on the planet swarmed the attacking Marik forces in their first bombing run, moving so fast that the larger, slower Marik bombers could not stop them all. The raid ended in disaster for House Marik, considerably slowing their conquest of the world.
+A full contingent of Seydlitz fighters is rare, but many serve individually in air support units. The Tenth Skye Rangers use them as escorts and fighter cover. In a successful raid by the Rangers on Wheel, a Kurita-held world, the heavy fighter/bombers came in low under cover of Seydlitz Class fighters.
+When the Donegal Guards attacked the Marik held planet of Solaris in 3002, their DropShips were carrying several Seydlitz fighters. In a daring attack, the DropShips launched the fighters in orbit. The aerospace craft dove toward the planet and landed on the Marik-controlled airstrip outside the Callow Mountains. Once on the ground, the Seydlitzes destroyed most of the defending Marik fighters before they could take off.
+House Kurita is known to have captured several of these fighters during the many battles for the planet Alexandria, though to date none have yet appeared in combat among Kurita forces.
+Class/Model/Name: |
+Seydlitz SYD Z1 |
+Mass: |
+20 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+180 Fusion |
+7.00 |
+Engine Shielding: |
+|
+.00 |
+Structural Integrity: |
+11 |
+.00 |
+Safe Thrust: |
+11 |
+|
+Maximum Thrust: |
+17 |
+|
+Heat Sinks: |
+10 Single |
+.00 |
+Fuel: |
+|
+3.00 |
+Cockpit & Attitude Thrusters: |
+|
+3.00 |
+Armor Factor: |
+32 Standard |
+2.00 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Nose: |
+|
+10 |
+|
+|
+|
+|
+|
+Left / Right Wings: |
+6 / 6 |
+|
+|
+|
+|
+|
+Aft: |
+|
+10 |
+|
+|
+|
+|
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+1 Large Laser |
+Nose |
+8 |
+8 |
+-- |
+-- |
+8 |
+5.00 |
+TOTALS: |
+|
+|
+|
+|
+|
+8 |
+20.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+1,370,380 C-Bills |
+Battle Value: |
+472 |
+Cost per BV: |
+2,903.35 |
+Weapon Value: |
+510 (Ratio = 1.08) |
+Damage Factors:     |
+SRDmg = 7; MRDmg = 6; LRDmg = 0; ERDmg = 0 |
+BattleForce2: |
+MP: 11N,    Armor/Structure: 1 / 0 |
+|
+Damage PB/M/L: 1/1/-,    Overheat: 0 |
+|
+Class: FL,    Point Value: 5 |
+|
+|
+|

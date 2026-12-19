@@ -1,0 +1,177 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=27
+WAYBACK CAPTURE: 20050910050130
+FILE: pages/solaris7/s7_design_ship_27.html
+TITLE: Iowa II Battleship 1
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #27
+SATURDAY, APRIL 24, 2004
+692 DOWNLOADS
+Iowa II Battleship 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Warship |
+Tonnage: |
+2,500,000 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Iowa II Battleship HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE AUGUST 17, 3067 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Iowa II Battleship
+Tech: Inner Sphere / 3067
+Vessel Type: WarShip
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 2,500,000 tons
+K-F Drive System: (Unknown)
+Power Plant: Standard
+Safe Thrust: 4
+Maximum Thrust: 6
+Armor Type: Standard
+Armament:
+36 Medium NPPC
+6 Heavy NPPC
+10 Kraken-T
+80 Small Pulse Laser
+20 MRM 40
+30 Streak SRM 6
+32 NL55
+20 AR10 Launcher
+20 Heavy Gauss Rifle
+16 NAC/35
+------------------------------------------------------------------------------
+==Overview:==
+The Iowa II is the most powerful battleship to come out of Terran Republic
+factories.
+==Capabilities:==
+She is fast manuverable and carries massive armament and armor. She carriers
+120 fightes and 36 small craft. Also 6 dropships and has an LF battery. Her
+aresenal can literally destroy another warship in one salvo.
+==Battle History:==
+During operations against the rebellian. The TAR Iowa II namesake for the
+class after retaking the capital it was found out the lyran commonwealth or
+at least parts of its military were helping the rebels out and the Iowa II was
+stantioned in the system were the lyrans were sending the weapons to. She
+stayed hidden as the lyran transports appeared and when the escorts appeard
+she went in after them. Using her massive aresenal she destroyed the escorts
+and disaled the transports taking only minor damage to herself.
+==Deployment==
+12 have been built. Each is a flagship for a taskfoce group.
+------------------------------------------------------------------------------
+Class/Model/Name: Iowa II Battleship
+Mass: 2,500,000 tons
+Equipment: Mass
+Power Plant, Drive & Control: 600,000.00
+Thrust: Safe Thrust: 4
+Maximum Thrust: 6
+Kearny-Fuchida Hyperdrive: Compact (Integrity = 47) 1,131,250.00
+Lithium Fusion Battery 25,000.00
+Jump Sail: (Integrity = 9) 155.00
+Structural Integrity: 160 400,000.00
+Total Heat Sinks: 6,200 Double 5,060.00
+Fuel & Fuel Pumps: 17,000.00
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 6,250.00
+Fire Control Computers: 22,204.00
+Food & Water: (54 days supply) 328.50
+Armor Type: Standard (3,296 total armor pts) 7,999.00
+Capital Scale Armor Pts
+Location: L / R
+Fore: 606
+Fore-Left/Right: 549/549
+Aft-Left/Right: 549/549
+Aft: 494
+Cargo:
+Bay 1: Fighters (120) with 8 doors 18,000.00
+Small Craft (36) 7,200.00
+Cargo (1) 12,951.50
+DropShip Capacity: 6 Docking Hardpoints 6,000.00
+Grav Decks #1 - 2: (90-meter diameter) 100.00
+Life Boats: 100 (7 tons each) 700.00
+Escape Pods: 100 (7 tons each) 700.00
+Crew and Passengers:
+129 Officers (129 minimum) 1,290.00
+500 Crew (416 minimum) 3,500.00
+145 Gunners (145 minimum) 1,015.00
+30 Marine Battle Armor Troopers/Elementals 210.00
+420 Bay Personnel .00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+6 Medium NPPC Nose 69 69 69 69 810 10,800.00
+1 Heavy NPPC 225 3,000.00
+5 Kraken-T(50 msls) Nose 50 50 50 50 250 6,100.00
+10 Small Pulse Laser Nose 3(30) -- -- -- 20 10.00
+5 MRM 40(54 rounds) Nose 12(120)12(120) -- -- 60 69.00
+5 Streak SRM 6(60 rounds) Nose 6(60) -- -- -- 20 26.50
+8 NL55 FL/R 44 44 44 44 1360 17,600.00
+6 Medium NPPC FL/R 69 69 69 69 1620 21,600.00
+1 Heavy NPPC 450 6,000.00
+5 AR10 (15 KW, 15 WS, 20 B)FL/R * * * * 200 6,400.00
+10 Small Pulse Laser FL/R 3(30) -- -- -- 40 20.00
+5 Heavy Gauss Rifle(52 rounFL/R 13(125)10(100) 5(50) -- 20 206.00
+5 Streak SRM 6(60 rounds) FL/R 6(60) -- -- -- 40 53.00
+2 NAC/35(20 rounds) L/RBS 70 70 -- -- 480 16,040.00
+2 NAC/35(20 rounds) L/RBS 70 70 -- -- 480 16,040.00
+2 NAC/35(20 rounds) L/RBS 70 70 -- -- 480 16,040.00
+2 NAC/35(20 rounds) L/RBS 70 70 -- -- 480 16,040.00
+10 Small Pulse Laser L/RBS 3(30) -- -- -- 40 20.00
+8 NL55 AL/R 44 44 44 44 1360 17,600.00
+6 Medium NPPC AL/R 69 69 69 69 1620 21,600.00
+1 Heavy NPPC 450 6,000.00
+5 AR10 (15 KW, 15 WS, 20 B)AL/R * * * * 200 6,400.00
+10 Small Pulse Laser AL/R 3(30) -- -- -- 40 20.00
+5 MRM 40(54 rounds) AL/R 12(120)12(120) -- -- 120 138.00
+5 Heavy Gauss Rifle(52 rounAL/R 13(125)10(100) 5(50) -- 20 206.00
+5 Streak SRM 6(60 rounds) AL/R 6(60) -- -- -- 40 53.00
+6 Medium NPPC Aft 69 69 69 69 810 10,800.00
+1 Heavy NPPC 225 3,000.00
+5 Kraken-T(50 msls) Aft 50 50 50 50 250 6,100.00
+10 Small Pulse Laser Aft 3(30) -- -- -- 20 10.00
+5 MRM 40(54 rounds) Aft 12(120)12(120) -- -- 60 69.00
+5 Streak SRM 6(60 rounds) Aft 6(60) -- -- -- 20 26.50
+1 Lot Spare Parts (1.00%) 25,000.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 12,310 2,500,000.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 21,459,599,728 C-Bills
+Battle Value: 303,949
+Cost per BV: 70,602.63
+Weapon Value: 195,072 (Ratio = .64)
+Damage Factors: SRV = 13,620; MRV = 12,761; LRV = 9,661; ERV = 2,228
+Maintenance: Maintenance Point Value (MPV) = 1,692,464
+(442,729 Structure, 774,325 Life Support, 475,410 Weapons)
+Support Points (SP) = 1,712,475 (101% of MPV)
+BattleForce2: Not applicable
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Knightmare |
+0 |
+4/25/2004 |
+|
+A little perhaps. However, the good: I like the name of the vessel; Great choice. The addition of (6) Docking Collars is great and the armor is decent enough. As far as changes go, I only have a few. Numero Uno, would be to drop half of your fighters and a dozen of the small craft. Even with (8) doors it would take forever to launch all of them, and with a ship of this size, armor and cannons is what counts. This should free up some extra tonnage for more boom boom. Second, why MRMS? They're dummy fire weapons. Great for slow moving ground targets only meters apart, but horrible for fast moving fighters in a vacuum. You're better off with 2nd Generation Streak6s and LB20-X A/Cs. That will put a crimp in any aerojocks day! You might also want to drop the number of Kraken Missiles the Iowa carries by ten or twenty apiece to add more tonnage for more weaponry. Either way, it is a monster bugger and not something I would want to run into in a wee-Dropship. =)
+cheers mate |
+acepilot_100 |
+0 |
+4/24/2004 |
+|
+Is it just me, or is this thing quite under-gunned for a 2.5megatonner? |
+|

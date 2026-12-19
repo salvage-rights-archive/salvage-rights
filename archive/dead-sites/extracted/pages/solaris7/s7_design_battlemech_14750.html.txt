@@ -1,0 +1,100 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=14750
+WAYBACK CAPTURE: 20101217174515
+FILE: pages/solaris7/s7_design_battlemech_14750.html
+TITLE: Storm II
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14750
+WEDNESDAY, DECEMBER 15, 2010
+105 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14750 ]
+Storm II
+Level: Custom Level 3 / 3067
+Era [Rules]: Clan Invasion [Advanced Rules]
+Technology: Clan  Biped
+Tonnage: 75 Tons
+Designer: MechWarriorfreak
+Armory: Custom Heavy Battlemechs
+Storm II
+Rules Level: | Advanced Rules |
+Technology Base: | Clan |
+Chassis Config: | Biped |
+Production Year: | 3070 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 375 Fusion XL Engine |
+Cruising Speed: | 54.0 km/h |
+Maximum Speed: | 86.4 km/h |
+Jump Jets: | Unknown |
+Jump Capacity: | 150 meters |
+Armor: | Unknown Ferro-Fibrous |
+Armament: |
+1 ER Large Laser |
+1 Ultra AC/10 |
+1 Streak SRM-6 |
+2 Medium Pulse Lasers |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Capabilities
+Extremely fast for its's size.
+Technology Base: | Clan | 75.00 tons |
+Chassis Config: | Biped | Cost: | 19,253,500 C-Bills |
+BV2: | 2,666 | Tech Rating/Era Availability: | F/X-X-D |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 4.00 |
+Internal Locations: 1 LT, 2 RT, 1 LA, 1 RA, 1 LL, 1 RL |
+Engine: | 375 | XL Fusion Engine | 19.50 |
+Walking MP: | 5 |
+Running MP: | 8 |
+Jumping MP: | 5 Standard |
+Jump Jet Locations: 1 CT, 2 LT, 2 RT | 5.00 |
+Heat Sinks: | 12 (24) - Double (12 in engine) | 2.00 |
+Gyro: | Standard | 4.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA    R: SH+UA+LA |
+Armor: | 231 points - Ferro-Fibrous | 12.50 |
+Armor Locations: 2 LT, 1 RT, 1 LA, 1 RA, 1 LL, 1 RL |
+CASE Locations: RT, LA | 0.00 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 23 | 35 |
+Center Torso (rear): | | 11 |
+R/L Torso: | 16 | 24 |
+R/L Torso (rear): | | 8 |
+R/L Arm: | 12 | 24 |
+R/L Leg: | 16 | 32 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+ER Large Laser | CT | 12 | 1 | 4.00 |
+Streak SRM-6 | RT | 4 | 2 | 3.00 |
+2 Medium Pulse Lasers | RA | 8 | 2 | 4.00 |
+Ultra AC/10 | LA | 3 /shot (6.0 max) | 4 | 10.00 |
+@Streak SRM-6 (15) | RT | -- | 1 | 1.00 |
+@Ultra AC/10 (30) | LA | -- | 3 | 3.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 8 | Points: 27 |
+5j | 5 | 5 | 2 | 0 | 3 | 1 | Structure: 4 | |
+Special Abilities: CASE, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+12/16/2010
+Ice Hellion
+Interesting firepower, good mobility and decent speed with good protection.
+A nice Second-Line 'Mech.
+12/16/2010
+jadedtoxicpixie
+Nice - feels like a slightly bigger, more bad ass Summoner. Fluff would be nice to see!
+12/16/2010
+Warlock
+5/8 is almost the standered for any frontline clan mech, but adding the jump jets was a nice touch.
+I would say that the 3 tons ammo to the AC is almost unclan like, but it is a ultra AC so it does make sence.
+Nice mech, some fluff about who makes it and why would be nice though.
+12/15/2010
+Warhawk
+Speed is actually pretty common for a Clan Heavy. The JJ's a new touch, given that most Clan pilots tend not to use them all that much.
+Decent ammo reserves for the armament and some good firing arcs.
+Design Updated on 12/15/2010 3:14:30 PM
+Design Updated on 12/15/2010 3:11:20 PM

@@ -1,0 +1,107 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=12197
+WAYBACK CAPTURE: 20090905012435
+FILE: pages/solaris7/s7_design_battlemech_12197.html
+TITLE: Sunder SD2-O (Scourge Variant)
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #12197
+SATURDAY, AUGUST 29, 2009
+93 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=12197 ]
+Sunder SD2-O (Scourge Variant)
+Level: Custom Level 2 / 3060
+Technology: Inner Sphere  Biped
+Tonnage: 90 Tons
+Designer: scourge72
+Armory: NPLB Inc.
+Sunder SD2-O (Scourge Variant)
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3060 |
+Extinct By: | Never |
+Chassis: | Alshain Class 98 Mod |
+Power Plant: | Hermes 360 XL 360 Fusion XL Engine |
+Cruising Speed: | 43.0 km/h |
+Maximum Speed: | 64.5 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Mitchel Argon Mod Standard w/ CASE |
+Armament: |
+1 NPLB Thunderbolt ER PPC |
+1 NPLB Longshot ER Large Laser |
+1 NPLB Blazer ER Medium Laser |
+2 NPLB Hellfire Streak SRM-4s |
+1 NPLB Buzzer (R) Small Pulse Laser |
+1 (R) SRM-2 (OS) |
+1 NPLB Guardian Guardian ECM Suite |
+1 NPLB TAG TAG |
+1 NPLB BAP Beagle Active Probe |
+Manufacturer: | NPLB Inc. |
+Primary Factory: | New Avalon |
+Communications System: | NPLB Uplink |
+Targeting and Tracking System: | NPLB Surefire |
+Overview
+This is what i had as a Sunder during the Black Knight campaign. This is the exact loadout i had, minus the BAP and TAg, rear-facing Small Pulse laser and OS SRM-2. This design only overheats when the pilot uses an alpha strike (unadvised with this current loadout), but otherwise it is under control.
+Capabilities
+For its long range bite I used an ER PPC and and ER Large Laser to tap the enemy on the shoulder, then once in range the ER ML's and twin Streak SRM-4's became used, eventually frying the enemy 'Mech. For its electronics package the BAP can sniff out the enemy, the ECM screws with their electronics, and the TAG allows for artillery strikes on the target. The Scourge Sunder has nearly the maximum amount of armor allowable for it's size bolted on, making it very durable.
+Battle History
+This has only been used later in the Black Knight campaign.
+Deployment
+Me.
+Known Variants
+The SD1-O.
+Notable 'Mechs and Mechwarriors
+Me and my 'Mech.
+Technology Base: | Inner Sphere | 90 tons |
+Chassis Config: | Biped | Cost: | 23,354,200 C-Bills |
+BV2: | 1,700 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | | 9.0 |
+Engine: | 360 | XL Engine | 16.5 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 0 |
+Heat Sinks: | 21 (42) - Double (14 in engine) | 11.0 |
+Heat Sink Locations: 6 LT, 6 RT, 6 LA, 3 RA |
+Gyro: | Standard | 4.0 |
+Cockpit: | Small | 2.0 |
+Actuators: L: SH+UA+LA    R: SH+UA+LA |
+Armor: | 272 points - Standard | 17.0 |
+CASE Locations: 1 LT, 1 RT | 1.0 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 29 | 44 |
+Center Torso (rear): | | 11 |
+R/L Torso: | 19 | 28 |
+R/L Torso (rear): | | 10 |
+R/L Arm: | 15 | 29 |
+R/L Leg: | 19 | 37 |
+Weapons and Ammo | Location | Criticals | Tonnage |
+Streak SRM-4 | HD | 1 | 3.0 |
+Streak SRM-4 | HD | 1 | 3.0 |
+(R) Small Pulse Laser | CT | 1 | 1.0 |
+(R) SRM-2 (OS) | CT | 1 | 1.5 |
+ER PPC | RA | 3 | 7.0 |
+TAG | RA | 1 | 1.0 |
+ER Large Laser | LA | 2 | 5.0 |
+ER Medium Laser | LA | 1 | 1.0 |
+Beagle Active Probe | RL | 2 | 1.5 |
+Guardian ECM Suite | LL | 2 | 1.5 |
+@Streak SRM-4 (25) | RT | 1 | 1.0 |
+@Streak SRM-4 (25) | RT | 1 | 1.0 |
+@Streak SRM-4 (25) | LT | 1 | 1.0 |
+@Streak SRM-4 (25) | LT | 1 | 1.0 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+8/31/2009
+Ice Hellion
+I agree with Lycaon about the Omni problem.
+You might have a bit too much ammo for the Streak (although in long operations, they could be useful) and the Beagle Active Probe seems a bit out of place here.
+Apart from that, a good Assault unit.
+8/29/2009
+Lycaon
+Im not sure if you are aware, but once you start adjusting where armor is layed out(as well as adding half a ton) on an omni it is a band new mech it is no longer a variant. Also you mount a small cockpit which is not found on the Sunder.
+That being said it is not a bad machine, it is just not a Sunder at this point.

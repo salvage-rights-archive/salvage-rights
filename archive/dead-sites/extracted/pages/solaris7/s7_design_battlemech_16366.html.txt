@@ -1,0 +1,144 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=16366
+WAYBACK CAPTURE: 20111221055141
+FILE: pages/solaris7/s7_design_battlemech_16366.html
+TITLE: Holocaust HOL-SE2
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #16366
+WEDNESDAY, NOVEMBER 23, 2011
+105 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=16366 ]
+Holocaust HOL-SE2
+Level: Custom Level 3 / 3076
+Era [Rules]: All Eras (non-canon) [Experimental Tech]
+Technology: Inner Sphere  Biped
+Tonnage: 90 Tons
+Designer: LoneWolfSyndrome
+Armory: S.E.I.
+Type/Model:    Holocaust
+Tech:          Inner Sphere / 3062
+Config:        Biped OmniMech
+Rules:         Level 3, Standard design
+Mass:          90 tons
+Chassis:       Standard
+Power Plant:   270 GM XL Fusion
+Walking Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+==Overview:==
+Holocaust: Destruction or slaughter on a mass scale, esp. caused by fire.
+Then newest mech produced by S.E.I. the Holocaust weighs in at Ninety tons. Relying on an Extra light engine to propel it to a modest 30kph walking and 50 kph running the entire thing is covered in sixteen and a half tons of standard armor.
+This second run of Holocaust's incorporates lessons learned from combat actions as well as the Inferno, a variant developed for the arena's of Solaris 7.
+==Capabilities:==
+Being their first venture into Omni Technology every variant has a locked pair of medium pulse lasers and a standard medium laser. As well as fifteen double strength heat sinks to keep the mech running cool.
+==Variants:==
+Inferno: The Inferno harkens back to every thing the S.E.I. was founded on, and plays into the worst fear of man kind. It’s primary firepower comes from a trio of Plasma Rifles capable of inflicting massive amounts of heat as well as flat out killing opposing vehicles.  A pair of flamers mounted in the legs also add to the fiery show, offering infantry defense as well. The standard trio of lasers is now supported with a pair of Streak Missile Four racks, splitting a single ton of ammunition between them.  Oddly the mech also mounts a pair of experimental Mech Scale Tasers, capable of shutting an opposing mech down and causing severe electrical interference.  Pilots who have faced this machine during it’s testing phase report that there is nothing worse then the feeling of having you mech failing all around you, and knowing that there is nothing you can do about it.
+F.S: The fire support variant’s main fire power comes from a trio of Artemis enhanced Long Range Missile Fifteen racks and their five tons of ammo, allowing more then ample room for specialty munitions. These are backed with a trio of Light Class PPC’s as well as the medium laser trio found on all Holocaust models.  A Improved C3 computer has also been added, but in the machines right leg. Some criticize this placement, but S.E.I.  has found that even in the event of an ammunition explosion, the computer usually remains salvageable.
+----------------------------------------------
+Type/Model:    Holocaust  Inferno
+Mass:          90 tons
+Equipment:                                 Crits    Mass
+Int. Struct.:  138 pts Standard              0      9.00
+Engine:        270 XL                       12      7.50
+Walking MP:   3
+Running MP:   5
+Jumping MP:   0
+Heat Sinks:     15 Double [30]              15      5.00
+(Heat Sink Loc: 1 LA, 1 RA, 2 LT, 1 RT)
+Gyro:                                        4      3.00
+Cockpit, Life Supt., Sensors:                5      3.00
+Actuators: L: Sh+UA    R: Sh+UA             12       .00
+Armor Factor:  264 pts Standard              0     16.50
+Internal    Armor
+Structure   Value
+Head:                      3          9
+Center Torso:             29         41
+Center Torso (Rear):                 14
+L/R Side Torso:           19      27/27
+L/R Side Torso (Rear):              9/9
+L/R Arm:                  15      28/28
+L/R Leg:                  19      36/36
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Plasma Rifle*          RA     10   30      5      9.00
+(Ammo Locations: 1 LA, 1 RA, 1 RT)
+1 Taser*                 RA      6   10      5      6.00
+(Ammo Locations: 1 LA, 1 RA)
+1 Plasma Rifle*          LA     10           2      6.00
+1 Taser*                 LA      6           3      4.00
+1 Plasma Rifle*          RT     10           2      6.00
+1 ER Small Laser         RT      2           1       .50
+2 Streak SRM 4s          LT      6   25      3      7.00
+(Ammo Locations: 1 RT)
+2 Medium Pulse Lasers    CT      8           2      4.00
+1 Medium Laser           HD      3           1      1.00
+1 Flamer                 LL      3           1      1.00
+1 Flamer                 RL      3           1      1.00
+CASE Equipment:          LT                  1       .50
+--------------------------------------------------------
+TOTALS:                         67          75     90.00
+Crits & Tons Left:                           3       .00
+Calculated Factors:
+Total Cost:        23,859,843 C-Bills
+Battle Value:      1,260
+Cost per BV:       18,936.38
+Weapon Value:      1,710 / 1,605 (Ratio = 1.36 / 1.27)
+Damage Factors:    SRDmg = 34;  MRDmg = 17;  LRDmg = 2
+BattleForce2:      MP: 3,  Armor/Structure: 7/3
+Damage PB/M/L: 4/3/-,  Overheat: 4
+Class: MA;  Point Value: 13
+Specials: omni
+--------------------------------------------------------
+Type/Model:    Holocaust  F.S.
+Mass:          90 tons
+Equipment:                                 Crits    Mass
+Int. Struct.:  138 pts Standard              0      9.00
+Engine:        270 XL                       12      7.50
+Walking MP:   3
+Running MP:   5
+Jumping MP:   0
+Heat Sinks:     15 Double [30]              15      5.00
+(Heat Sink Loc: 2 LA, 2 RA, 1 RT)
+Gyro:                                        4      3.00
+Cockpit, Life Supt., Sensors:                5      3.00
+Actuators: L: Sh+UA    R: Sh+UA             12       .00
+Armor Factor:  264 pts Standard              0     16.50
+Internal    Armor
+Structure   Value
+Head:                      3          9
+Center Torso:             29         41
+Center Torso (Rear):                 14
+L/R Side Torso:           19      27/27
+L/R Side Torso (Rear):              9/9
+L/R Arm:                  15      28/28
+L/R Leg:                  19      36/36
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 LRM 15 w/ Artemis IV   RA      5   40      9     13.00
+(Ammo Locations: 4 LT, 1 LL)
+1 LRM 15 w/ Artemis IV   LA      5           4      8.00
+1 LRM 15 w/ Artemis IV   RT      5           4      8.00
+1 Light PPC*             RT      5           2      3.00
+2 Light PPCs*            LT     10           4      6.00
+2 Medium Pulse Lasers    CT      8           2      4.00
+1 Medium Laser           HD      3           1      1.00
+1 Improved C³ CPU        RL      0           2      2.50
+CASE Equipment:          LT                  1       .50
+--------------------------------------------------------
+TOTALS:                         41          77     90.00
+Crits & Tons Left:                           1       .00
+Calculated Factors:
+Total Cost:        25,880,375 C-Bills
+Battle Value:      1,500  (+313 for C³)
+Cost per BV:       17,253.58
+Weapon Value:      2,801 / 2,571 (Ratio = 1.87 / 1.71)
+Damage Factors:    SRDmg = 23;  MRDmg = 34;  LRDmg = 18
+BattleForce2:      MP: 3,  Armor/Structure: 7/3
+Damage PB/M/L: 5/5/4,  Overheat: 2
+Class: MA;  Point Value: 15
+Specials: omni, c3i
+User Reviews
+12/5/2011
+Ice Hellion
+Interesting twist and specialised configurations.

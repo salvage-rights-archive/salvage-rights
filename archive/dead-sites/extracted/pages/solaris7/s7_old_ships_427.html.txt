@@ -1,0 +1,229 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=427
+WAYBACK CAPTURE: 20000307164508
+FILE: pages/solaris7/s7_old_ships_427.html
+TITLE: constellation Class Jumpship
+
+constellation Class Jumpship
+Designer: e-mail-removed
+Tech: Clan
+Introduced: 3050
+Mass: 750000 tons
+Length: 335 meters
+Width: 75 meters
+Height: 45 meters
+Sail Diameter: 400 meters
+Fuel: 7500 tons
+Tons/Burn-day: 225
+Safe Thrust: 325
+Maximum Thrust:
+Sail Integrity: 100
+KF Drive Integrity: 250
+Heat Sinks: 7575
+Structural Integrity: 3000
+Armor
+Fore: 750
+Fore-Sides: 500
+Aft-Sides: 500
+Aft: 750
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+LRM |
+- |
+- |
+- |
+- |
+- |
+- |
+Aft |
+LRM |
+- |
+- |
+- |
+- |
+- |
+- |
+FL |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+FL |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+FL |
+PPC |
+- |
+- |
+- |
+- |
+- |
+- |
+FL |
+LRM |
+- |
+- |
+- |
+- |
+- |
+- |
+FL |
+LRM |
+- |
+- |
+- |
+- |
+- |
+- |
+FR |
+PPC |
+- |
+- |
+- |
+- |
+- |
+- |
+FR |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+FR |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+FR |
+LRM |
+- |
+- |
+- |
+- |
+- |
+- |
+FR |
+LRM |
+- |
+- |
+- |
+- |
+- |
+- |
+LW |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+LW |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+LW |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+LRM |
+- |
+- |
+- |
+- |
+- |
+- |
+RW |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+RW |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+RW |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+Cargo: 250000 tons
+Bay 1:
+Passenger Quarters
+(10)
+75
+Door(s)
+Bay 2:
+Cargo
+(10)
+35 Door(s)
+Bay 3:
+BattleMechs
+(10)
+50 Door(s)
+Dropship Capacity: 5
+Grav Deck: 25
+Escape Pods: 150
+Life Boats: 200
+Crew: 500+
+Armament
+Forward Lrg Pulse Laser 3 emmiters
+Forward LRM 3 launchers
+Port (left) Lrg Pulse laser 3 emmiters
+Prot LRM 4 Launchers
+Starboard (right) Lrg Pulse Laser 3 emmiters
+Starboard LRM 4 Launchers
+Aft LRM 4 Launchers
+Notes: The Constellation is a Mech/troop
+carrier. Carries enough fuel for
+extended journey.
+History: Prototype ship.... No.... combat record
+as of this date.

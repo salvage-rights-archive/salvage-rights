@@ -1,0 +1,122 @@
+SOURCE: http://solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=509
+WAYBACK CAPTURE: 20050214172949
+FILE: pages/solaris7/s7_design_vehicle_509.html
+TITLE: Gadfly 1st
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #509
+MONDAY, JANUARY 17, 2005
+32 DOWNLOADS
+Gadfly 1st |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere VTOL |
+Tonnage: |
+20 Tons |
+Designer: |
+Undertaker |
+Armory: |
+Portland Aerospace Research Technologies Inc. |
+Gadfly HMV (Heavy Metal Vee) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE DECEMBER 28, 3012 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+|
+|
+BattleTech Vehicle Technical Readout
+VALIDATED
+Type/Model: Gadfly(CRR)
+Tech: Inner Sphere / 3012
+Config: V.T.O.L.
+Rules: Level 1, Standard design
+Mass: 20 tons
+Power Plant: 165 Various Fusion
+Cruise Speed: 140.4 km/h
+Maximum Speed: 216.0 km/h
+Armor Type: Basic Metal Plate Standard
+Armament:
+1 Defiance B3M Medium Laser
+2 Defiance B-1A Small Lasers
+Manufacturer: Portland Aerospace Research Technologies Inc./Portland
+Location: Portland/Periphery
+Communications System: GRPNTR Groundpainter 5
+Targeting & Tracking System: BlazeFire Tracker with RangeCheck
+------------------------------------------------------------------------------
+==Overview:==
+-Named after an annoying pest, the Gadfly was introduced on 21 March, 3012. It
+was Portland Aerospace Research Technologies Inc.'s(PART Inc.) second aircraft
+introduced, and it's first VTOL. Though the Gadfly mounted only a medium laser
+in the nose and a single small laser mounted on each side of the craft in
+small weapon's pod's, and these were mainly for self-defense, it's main
+defense was it's speed. A cruising speed of 140.4kph and a flank speed of
+216kph meant it had plenty of speed to exit a tight spot in a hurry. Also the
+Gadfly carries 4-tons of armor for more than ample protection considering
+it's size.
+-The Gadfly was designed by PART Inc. to help the company break into both the
+military and civilian market for fast, nimble helo's. PART Inc. saw that the
+military could use a small, fast, and agile helo for use as a forward spotter,
+reconnaissance unit, and as a possible light raider, able to hug the ground
+till reaching it's operating area and then pop up to take care of whatever
+type mission that might have been assigned. PART Inc. also suspected that the
+Gadfly could be used by both military and civilian agencies for it's
+usefulness in restricting terrain such as citie's.
+-Though utilizing a slightly more expensive fusion engine PART Inc. pointed
+out that their choice of mounting such an engine translated into longer
+operating ranges and duration's for any agency that purchases the Gadfly.
+==Capabilities:==
+-With it's small size, excellent speed, and maneuverability the Gadfly can
+fulfill a number of military missions from spotting to missions against
+supply convoys and rear area installations.
+-For civilian uses the Gadfly also is useful by police agencie's giving them
+both a useful surveillance tool and a powerful containment or interdiction
+vehicle.
+==Deployment==
+-All Great House military units and national police agencie's throughout the
+Inner-Sphere. Also brought by more than a few mercenary unit's for use as a
+fast spotter.
+--------------------------------------------------------
+Type/Model: Gadfly(CRR)
+Mass: 20 tons
+Equipment: Items Mass
+Int. Struct.: 10 pts Standard 0 2.00
+Engine: 165 Fusion 0 6.00
+Shielding & Transmission Equipment: 0 3.00
+Cruise MP: 13
+Flank MP: 20
+Heat Sinks: 10 Single 0 .00
+Cockpit & Controls: 0 1.00
+Crew: 2 Members 0 .00
+Rotor Equipment: Main/Tail Rotors 0 2.00
+Armor Factor: 64 pts Standard 0 4.00
+Internal Armor
+Structure Value
+Front: 2 16
+Left / Right Sides: 2 16/16
+Rear: 2 14
+Rotor: 2 2
+Weapons and Equipment Loc Heat Ammo Items Mass
+--------------------------------------------------------
+1 Medium Laser Front 3 1 1.00
+1 Small Laser Left 1 1 .50
+1 Small Laser Right 1 1 .50
+--------------------------------------------------------
+TOTALS: 5 3 20.00
+Items & Tons Left: 6 .00
+Calculated Factors:
+Total Cost: 720,833 C-Bills
+Battle Value: 431
+Cost per BV: 1,672.47
+Weapon Value: 77 / 77 (Ratio = .18 / .18)
+Damage Factors: SRDmg = 6; MRDmg = 1; LRDmg = 0
+BattleForce2: MP: 13V, Armor/Structure: 0 / 2
+Damage PB/M/L: 1/1/-, Overheat: 0
+Class: VA; Point Value: 4
+|
+|
+|
+|
+|

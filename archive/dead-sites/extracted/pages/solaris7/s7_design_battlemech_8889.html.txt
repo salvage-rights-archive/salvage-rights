@@ -1,0 +1,170 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8889
+WAYBACK CAPTURE: 20071014094306
+FILE: pages/solaris7/s7_design_battlemech_8889.html
+TITLE: Mongoose RF-1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8889
+SATURDAY, SEPTEMBER 01, 2007
+35 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8889]
+|
+Mongoose RF-1 |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+25 Tons |
+Designer: |
+TechWarrior |
+Armory: |
+Skilpadde Armory Inc. |
+|
+Faction Availability |
+|
+Outworlds Alliance |
+Periphery |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MARCH 5, 2750 |
+** FOR MI2 USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Armament:
+2 Medium Lasers
+2 Small Lasers
+1 SRM 4
+1 Flamer
+Manufacturer:    Skilpadde Armory Inc.   Location:    Ferris Communications System:    ON-5       Targeting & Tracking System:  Winston Sidewinder
+Overview:
+In 2668 the Star League stationed at Baliggora was short of personnel for their new found Explorer Corps. The Outworlds Alliance would supply regular troops (pilots, mechwarriors, infantry) for defense of the Outworlds Alliance and Davion controlled space, but not troops to go off exploring into the unknown.
+It wasn't long before the Star League noticed a distinct lack of volunteers from certain planets near the planet Ferris. They soon contacted the FSS and made arrangements to meet with the central government of Ferris. One week after the initial meeting an agreement was signed between a consortium of planets near Ferris. Each planet would receive some type of military aid in trade for the number of volunteers sent to the explorer corps.
+Ferris received two lances of Mongoose light Mechs (Mon-67F and Mon-67M) with technicians on temporary assignment and spare parts. In exchange for one mixed battalion of aerospace warriors, armor personnel, and infantry.
+Six months later the new Endo steel was delivered along with Ferro-Fibrous Armor and the information on how to make both. As this information would be shared with the nearby planets and Ferris was still at this time the main Armory in this sector of the Outworlds Alliance the samples were kept on Ferris to build new Battle Mechs for itself and the other planets that had pacts with Ferris. Six planets in all would be the beneficiaries of this technology.
+As most weaponry was home grown so to speak and Ferris with its friends did not want to call undo attention to themselves they purchased little equipment outside their friends in ComStar. In an agreement with ComStar a HPG station was located on Ferris making Ferris one of the centers of the Outworlds Alliance and aligning themselves with ComStar who turned out to be very cooperative friends.
+Capabilities:
+The Mongoose RF-1 was built solely with what was on hand. The two Medium Lasers in one arm and two Small Lasers in the other arm allow for maximum coverage standing guard or on the move. The SRM-4 is considered lethal to armor especially when coupled with the Medium Lasers. The Flamer was added at the last minute to this model, leaving only 3.5 for armor. The RF-2 will not use the flamer and add the weight saved to the armor.  The flamer is to be more of a suprise factor to pirates as no Mechs on Ferris have ever been outfitted with a flamer. The targeting computer just enhances  this Mechs preformance.
+Due to the leg configuration of this Mech jump jets were ruled out; also jump jets meant that either weapons or armor would have to be given up.
+Though slower than the Star League models these are better armed and armored. Also a deal with the planet Praxton for the 125 Nissan fusion engines set the stage for this model.
+The Mongoose is fast and powerful for a 25-ton Mech. Recon is its specialty, but fast attack in front of heavier Mechs has become the standard form of attack. It was also found to be an excellent command mech due to the room supplied for the Mechwarrior.
+Deployment:
+Due to agreements with the Star League and planets with agreements with the planet Ferris, these Mechs will not be sold outside Ferris sphere of influence. If Mechs are to be sold, they will be older technical Mechs. This will keep Skilpadde Armory real purpose hidden from the rest of the Alliance.
+Battle History:
+Due to the fact that Ferris is not supposed to have a Mongoose in it's inventory these Mechs are being held back during pirate raids as reserve. Also the limited amount of two lances still with new Mechwarriors makes sense that they should not be risked at this time.
+When the new production line of the RF-1 Mongoose has been finished by 2700 and a quantity is being produced along with other new models then it may be harder to hide, but necessary as intelligence has passed word of more conflicts in Kurita and Davion space to come shortly.
+One lance of the new RF-1s was performing field-testing when a pirate raid landed in their area of operation. Thanks to the quick thinking of Captain Ron Bower he was able to hide his lance, then perform a recon undetected by the pirates giving tactical information, which led to circumventing any major destruction of property.
+Known Variants:
+MON-67M and the MON-67F both are becoming standard BattleMechs among the Great Houses of the Inner Sphere.
+Weapons:
+2 Medium Lasers |
+2 Small Lasers |
+1 SRM-4 |
+1 Flamer |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+8 |
+10 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+6 |
+|
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+4 |
+7/7 |
+|
+L/R Leg: |
+6 |
+10/10 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Medium Laser |
+LA |
+3 |
+|
+1 |
+1.00 |
+1 Medium Laser |
+LA |
+3 |
+|
+1 |
+1.00 |
+1 Small Laser |
+RA  |
+1 |
+|
+1 |
+.50 |
+1 Small Laser |
+RA  |
+1 |
+|
+1 |
+.50 |
+1 SRM-4 |
+LT |
+3 |
+|
+2 |
+2.00 |
+1 Ton SRM-4 Ammo |
+LT |
+0 |
+1  |
+1 |
+1.00 |
+1 Flamer |
+RT |
+3 |
+|
+1 |
+1.00 |
+Calculated Factors: |
+Total Cost: |
+1,794,166 C-Bills |
+Battle Value: |
+414 |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/10/2007 |
+|
+Nice punch but not enough armor to survive a long fight.
+Also I had troubles understanding the first part of your fluff but after going through the history of your armory, everything was clearer. Maybe you could rework that part.
+An interesting concept (if only it had more armor). |
+|

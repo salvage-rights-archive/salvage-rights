@@ -1,0 +1,320 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8983
+WAYBACK CAPTURE: 20071014095053
+FILE: pages/solaris7/s7_design_battlemech_8983.html
+TITLE: Cornugon AS-NAS1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8983
+TUESDAY, SEPTEMBER 18, 2007
+UPDATE: 9/18/2007
+49 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8983]
+|
+Cornugon AS-NAS1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Queek One-Eye |
+Armory: |
+Northwind Armour Solutions |
+|
+Faction Availability |
+All Factions |
+Tags |
+Atlas chassis |
+Destroyer |
+|
+BATTLEROM IMAGE JULY 15, 3067 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+AS-NAS1 Cornugon
+Mass: 100 tons
+Chassis: Foundation Type 10X
+Power Plant: Vlar 300 XL
+Cruising Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Jump Jets: 3x Lexington Ltd. Lifters
+Jump Capacity: 90 meters
+Armor: Durallex Special Heavy
+Armament:
+ZGMF Rapid Fire 20
+Jurgen PulsarL
+2x Kneepopper AP Packs
+Jurgen LongshotS
+Jurgen LongshotL
+MS-015 LRM Pack
+T3H-4P4CK SRM System
+Manufacturer(s):
+Northwind Armour Solutions
+Communications System: Army Comm. Class 10 (C3 unit installed)
+Targeting & Tracking System: Army Comp. Type 29K
+Overview:
+Hey boyo, have ye heard o' the most recent mech
+produced by Northwind Armour Solutions? Nay....well
+guess I'll tell ye about it then. See, Old Man Stryker
+recently heard through the grapvine that his sons unit,
+The Republican Guards, needed a new mech tae replace
+the 2-i-C's (M'lady Johanna Halley) beloved Longbow. Ya
+see the Longbow had been destroyed on campaign, and
+her ladyship commandeered a rather experimental mech
+from their armory. The mech needless ta say left an
+impression on her ladyship's tactics. So when they got
+back they discovered Old Man Stryker made a mech
+specifically wi' her ladyship's new fighting style in mind.
+The Old Man had taken an Atlas an' stripped out all the
+weapons an' upgraded the comms to be fit for a command
+mech. He also rebuilt the legs ta contain Jump Jets. He
+stripped out some o' the armour out o' need 'cause he
+needed ta install a wide variety of weapons on such a
+heavy platform. He also installed a more advanced engine
+to help make tonnage available for this designs primary
+weapon, a mighty ZGMF Rapid Fire 20 AC. O' course I'm
+disregarding some of the designs other and no less mighty
+weapons, but when ye have a gun that big, ye tend to
+forget abou' everythin' else. This design was needless ta
+say well recieved by her ladyship. So what do ya say lad,
+what's good enough for a lady is good enough for me?
+Wha...wha dae ye mean ye don' want some bleedin'
+ladies' design? Fine....then what abou' a nice Baratheon?
+Good, then let's gae into me office and talk price.
+-Jonathan Tweet, Salesman, Northwind Office
+Type: AS-NAS1 Cornugon
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 100
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+Mass |
+Internal Structure: |
+|
+|
+|
+10.0 |
+Engine: |
+300 XL |
+|
+|
+9.5 |
+|
+Walking MP: |
+3 |
+|
+Running MP: |
+5 |
+|
+Jumping MP: |
+3 |
+Heat Sinks: |
+14 [28] |
+|
+|
+4.0 |
+Gyro: |
+|
+|
+|
+3.0 |
+Cockpit: |
+|
+|
+|
+3.0 |
+Armor Factor: |
+256 |
+|
+|
+16.0 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+31 |
+38 |
+|
+Center Torso (Rear): |
+|
+13 |
+|
+R/L Torso: |
+21 |
+26 |
+|
+R/L Torso (Rear): |
+|
+9 |
+|
+R/L Arm: |
+17 |
+28 |
+|
+R/L Leg: |
+21 |
+35 |
+BV : 1527 Cost : 25896500
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+Jump Jet(s) |
+|
+CT |
+1 |
+0 |
+2.0 |
+Ultra AC/20 |
+|
+RA |
+10 |
+8 |
+15.0 |
+@Ultra AC/20 (10) |
+|
+RT |
+2 |
+0 |
+2.0 |
+Jump Jet(s) |
+|
+RL |
+1 |
+0 |
+2.0 |
+Jump Jet(s) |
+|
+LL |
+1 |
+0 |
+2.0 |
+AP Pod |
+|
+RL |
+1 |
+0 |
+0.5 |
+AP Pod |
+|
+LL |
+1 |
+0 |
+0.5 |
+ER Small Laser |
+|
+CT |
+1 |
+2 |
+0.5 |
+C3 Computer |
+|
+LT |
+5 |
+0 |
+5.0 |
+LRM-15 |
+|
+LA |
+3 |
+5 |
+7.0 |
+@LRM-15 (8) |
+|
+LT |
+1 |
+0 |
+1.0 |
+@LRM-15 (8) |
+|
+LT |
+1 |
+0 |
+1.0 |
+Large Pulse Laser |
+|
+LA |
+2 |
+10 |
+7.0 |
+ER Large Laser |
+|
+LA |
+2 |
+12 |
+5.0 |
+SRM-4 |
+|
+LA |
+1 |
+3 |
+2.0 |
+@SRM-4 (25) |
+|
+LT |
+1 |
+0 |
+1.0 |
+CASE |
+|
+RT |
+1 |
+0 |
+0.5 |
+CASE |
+|
+LT |
+1 |
+0 |
+0.5 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/23/2007 |
+|
+A good firepower at close range but not enough armor to keep it out of trouble. I have nothing about the leading from the front attitude, you just have to boost enough armor to do so.
+You could drop the ER Small Laser and put a little more armor.
+I also do have a problem with the way your weapons are put. On the modern battlefield with targeting computers and pulse weapons, putting everything in the arms is dangerous. You should split your weapons bringing more to the torsos (this can be done with a little patience and twist). |
+Ironraven |
+0 |
+9/18/2007 |
+|
+Nice alternative to the Atlas, although I'm not sure I like the C3M being in an assault mech. I'd rather see more armour on it, and keep the C3M in mech that is less likely to draw excess attention (everyone pounds on the hundred tonner) or has heavier long range firepower than this. Or trim the weight- you can probably get all of this into a 90 or 95-ton chassis. |
+Queek One-Eye |
+0 |
+9/18/2007 |
+|
+Ack....did I accidentally mark this as level 1. My bad...and thanks for the feedback. |
+Prince of Darkness |
+3 |
+9/18/2007 |
+|
+Problem- this is not level 1. The XL engine, Puls Lasers, ER lasers, Ultra AC, C3 Computer, AP pods...hell, only the SRM 4, LRM 15's, the IS and Armor aren't Level 2.
+Otherwise, it is a command 'mech with a short-ranged bite, but I fear it doesn't have a good long one (It has lower armor and only a LRM 15 & ER Large for long-ranged power). I would replace the Ultra with a Gauss Rifle- the AP pods, LPL, and SRM will be enough in short ranged-fight. The jets also would really do well for the GR.
+Remember- XL's and C3 masters should NEVER get in close.
+-PoD |
+|

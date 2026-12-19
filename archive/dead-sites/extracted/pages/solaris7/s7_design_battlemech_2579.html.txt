@@ -1,0 +1,187 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2579
+WAYBACK CAPTURE: 20071013230109
+FILE: pages/solaris7/s7_design_battlemech_2579.html
+TITLE: Brutus BRT-U5
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2579
+SATURDAY, JULY 24, 2004
+UPDATE: 1/4/2005
+196 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2579]
+|
+Brutus BRT-U5 |
+Level: |
+Custom Level 3 / 3055 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE FEBRUARY 1, 3055 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 300 |
+9.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+14 [28] |
+4T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+7.5 |
+14 |
+Head |
+3 |
+9 |
+Center Torso |
+23 |
+33/10 |
+L/R Torso |
+16 |
+24/8 |
+L/R Arm |
+12 |
+24 |
+L/R Leg |
+16 |
+30 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+PPC w/ Capacitor |
+RA |
+4 |
+8 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Large X-Pulse Laser |
+LA |
+2 |
+7 |
+1 |
+TAG |
+LA |
+1 |
+1 |
+5 |
+Thunderbolt (OS) |
+RT |
+5 |
+5 |
+2 |
+Coolant Pod |
+RT |
+2 |
+2 |
+5 |
+Thunderbolt (OS) |
+LT |
+5 |
+5 |
+2 |
+Coolant Pod |
+LT |
+2 |
+2 |
+1 |
+Double Heat Sink |
+RA |
+3 |
+1 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+1 |
+Null-Signature System |
+CT |
+7 |
+0 |
+1 |
+Cargo Pod |
+RT |
+1 |
+1 |
+1 |
+Cargo Pod |
+LT |
+1 |
+1 |
+1 |
+Cargo Pod |
+CT |
+1 |
+1 |
+|
+Totals |
+|
+43 |
+34 |
+|
+Overview: |
+After retrieving the absconding Professor Kale, and his highly sensitive (and illegal) DNI technologies from the Gladitorial Arenas of Solaris, the NAIS research team, formerly known as "Dark Mirage", returned to New Avalon. The return of all of the equipment, and Professor Kale, alive, impressed their superiors, and landed them the contract of a lifetime. Their new job was to take the experience garnered on Solaris, with their prototype "WildFire" 'Mech, and produce a viable fighting machine to combat the Clan threat. The BRT-U5 brutus is the pinnacle of their research, and achievements. |
+Capabilities: |
+Starting with a 75 ton chassis, the research team, now known as "Sinister Haze", planned the "Brutus" around fledgling technologies being developed within the confines of NAIS.
+To combat the range advantage of the expected Clan foes, "Sinister Haze" equipt the frame, not only with an impressive ammount of armor, but with two emerging pieces of equipment. The Null-Signature System, developed from recovered files within the "Gray Death Memory Core" makes it more difficult for enemy units to target the "Brutus" at range. While this causes the 'Mech to run hot, it is primarily intended to allow the "Brutus" to close with its adversary. The second defensive system was developed right on the NAIS grounds. The "Blue Shield" project surrounds the 'Mech with an electro-static particle field dampener that disrupts incomming PPC charges, nearly halving all damage dealt from these powerful weapons.
+For offense, the researchers combined some of the most advanced technologies available to them. They started with adding a newly developed capasitor to a standard Particle Cannon, mounted to the right arm, in an attempt to match the Clan equivalents in damage, if not in range. A Large Pulse Laser compliments the Particle Cannon in the opposite arm. It has been augmented for exceptional range, although the additional heat output is staggering. The pair of arm-mounted weapons are further enhanced with the addition of a rack of one-shot Thunderbolt missiles, and a solitary ChisComp 39 Medium Laser. A TAG system rounds out its offensive capabilities by giving the "Brutus" the ability to call down Artillery shells on its opponents.
+To keep everything cool, the fourteen frezers have been supplimented with four, newly developed, coolant pods. |
+Configuration / Variants: |
+NOTE:The Ferro Fibrous and Cargo Pods make up for the criticals and weight of the Blue Shield System. (From "Unbound": Three tons. One Crit Slot all locations. Halve all PPC damage taken, and on a roll of "2" when activated, it explodes for 5 points of damage to each location. A critical hit shuts the system down.) |
+Battle History: |
+The BRT-U5 is currently running the gauntlet of battlefield testing. While the results are promissing, it has been questioned whether a less experienced pilot would be able to effectively handle this machine. |
+Deployment: |
+Currently, the only three BRT-U5's constructed, are going through field testing on New Avalon. |
+|
+|
+|

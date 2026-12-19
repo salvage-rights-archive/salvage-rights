@@ -1,0 +1,242 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=12179
+WAYBACK CAPTURE: 20090905005308
+FILE: pages/solaris7/s7_design_battlemech_12179.html
+TITLE: Weasel WSL-24
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #12179
+SUNDAY, AUGUST 23, 2009
+125 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=12179 ]
+Weasel WSL-24
+Level: Custom Level 1 / 3025
+Technology: Inner Sphere  Biped
+Tonnage: 20 Tons
+Designer: Havoc
+Armory: Exile Enterprises
+Faction Availability
+Type/Model: |
+Weasel WSL-24 |
+Tech: |
+Inner Sphere / 3025 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 1, Standard design |
+|
+|
+Mass: |
+20 tons |
+Chassis: |
+Hellespont Type W Standard |
+Power Plant: |
+80 VOX Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+4 Hellespont Leaper Standard Jump Jets |
+Jump Capacity: |
+120 meters |
+Armor Type: |
+ProtecTech Light Standard |
+Armament:
+2 Diverse Optics Type 2 Medium Lasers
+4 Maxi Mini Machine Guns
+Manufacturer:    Hellespont Industries
+Location:    Sian
+Communications System:    Hellespont Tight Beam
+Targeting & Tracking System: RadCom TXXI
+Overview:
+The Federated Suns' use of infantry has long plagued Capellan strategists. While easily dispatched by mechs and vehicles in wide open terrain, infantry is exceedingly difficult to uproot in more varied terrains and environs. Not only can entrenched and hidden infantry pose a real threat to battlemechs, dealing with a well coordinated infantry force can grind an advancing army to a halt.
+During the First Succession War the Capellan Confederation had difficulty dealing with AFFS infantry units. Initially, the Capellan Confederation attempted to improve its own infantry. Doctrinally, however, this move was a difficult leap for the Capellan Military and had little success. In 2824, following the conclusion of the First Succession War, the Capellan Confederation began designing a new mech that would be able to easily handle the Federated Suns' seasoned and effective infantry forces.
+Like the other great houses, the Capellans had been industrially devestated by the war. By necsessity the new design had to be affordable yet simultaneously able to fill traditional mech roles. The resulting mech, the WSL-24 Weasel entered service in 2827, just in time for the beginning of the Second Succession War. Over the course of the Second Succession War 348 Weasels were produced before supply shortages ground production to a halt.
+Following the Second Succession War limited production resumed, albeit at a rate of less than one new Weasel every 9 months. By 3025, fewer than 250 Weasels are known to still be in service.
+Capabilities:
+Weighing in at only twenty metric tons, the Weasel is a small mech. Unlike traditional mechs of its size, however, it isn't especially fast. In an effort to keep costs down, and in light of its primary targets' slow ground speed, the designers chose to outfit the mech with a class 80 VOX Fusion engine. This engine enables the Weasel to reach a top speed of 64 kilometers per hour on even ground. In anticipation of the mechs use in urban and difficult terrain (where most infantry excel), the designers included four back mounted Hellespont Leaper jump jets. These jump jets give the mech a latteral jumping range of 120 meters and vertical jump height of 20 meters. Protecting the mech from small arms fire and other mechs are four and a half tons of ProtoTech Light Armor.
+The Weasel is armed to kill infantry quickly and without discretion. It mounts four Ceres Metals produced Mini Maxi gattling guns. The Mini Maxi is a proven AP weapon in use throughout the Inner Sphere. In normal circumstances a Weasel can expect to completely disable an entire infantry platoon in 10 to 20 seconds of continuous fire. A full ton of ammunition feeds the guns to ensure that the Weasel has enough rounds to finish any job that it starts.
+For engaging more traditional targets the Weasel mounts two arm mounted Diverse Optics Type-2 Medium Lasers.
+This armament gives the Weasel considerable firepower for its class. In total, the Weasel has twice the firepower of the highly popular STG-3R Stinger and nearly one and a half times the Stinger's armor for a much lower price.
+Capellan mechwarriors' only complaint about the mech is its low speed. Many mechwarriors fear being unable to escape from heavier mechs. Capellan strategists generally mitigate this fear by not deploying Weasels in the scouting roles traditionally filled by mechs of its weight class and frequently pair the mech with other slow, light designs like the UrbanMech.
+Battle History:
+While the Weasel's development was far from secret, the AFFS were initially surprised by the mech's anti-infantry capabilities at the beginning of the Second Succession War. The Weasel had a devastating effect on Davion infantry morale when it was deployed to the battlefield. Subsequently, the Weasel became a major battlefield target, disproportianate to its actual tactical and strategic value.
+Notable 'Mechs & MechWarriors:
+Lance Sgt. Benjamen Chiang - During the Battle of New Sagan (Second Succession War), L.Sgt. Chiang's lance stumbled upon a Davion infantry battalion's field camp. Sgt. Chiang's lance mates, already damaged from a previous engagement, reatreated. L. Sgt. Chiang offered to stay behind and cover their slow retreat. The battle between Sgt. Chiang's Weasel and the unprepared and unsupported Davion infantry lasted only 5 minutes before the Davion infantry commander surrendered. In total, Sgt. Chiang killed 148 infantrymen, wounded 187, and captured a total of 372 soldiers and support personnel. Little did the enemy commander know that Sgt. Chiang's Weasel was nearly out of ammunition and had sustained considerable internal damage. The Capellan press heralded Chiang as a war hero and a number of propaganda films were made about the battle. The Federated Suns' press, on the other hand, presented the skirmish as a massacre and decried Sgt. Chiang as a monster. It was revealed decades later that Sgt. Chiang had subsequently suffered from PTSD (Post Traumatic Stress Disorder) in a PTSD public awareness campaign. The Sergeants PTSD had been covered up by the Capellan government at the time in order to avoid embarressment and secure a much needed publicity victory over the FedSuns.
+Deployment
+Easily one of the cheapest mechs in production, the Weasel has found a home in many units throughout the Capellan Confederation. This has been especially true amongst units stationed along the Federated Suns border.
+Type/Model: |
+Weasel WSL-24 |
+Mass: |
+20 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+33 pts Standard |
+0 |
+2.00 |
+Engine: |
+80 |
+6 |
+2.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+4 |
+|
+|
+Heat Sinks: |
+10 Single |
+7 |
+.00 |
+(Heat Sink Loc: 1 HD, 2 CT, 2 LL, 2 RL) |
+Gyro: |
+|
+4 |
+1.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+69 pts Standard |
+0 |
+4.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+6 |
+9 |
+|
+Center Torso (Rear): |
+|
+3 |
+|
+L/R Side Torso: |
+5 |
+8/8 |
+|
+L/R Side Torso (Rear): |
+|
+2/2 |
+|
+L/R Arm: |
+3 |
+6/6 |
+|
+L/R Leg: |
+4 |
+8/8 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Medium Laser |
+RA |
+3 |
+|
+1 |
+1.00 |
+1 Medium Laser |
+LA |
+3 |
+|
+1 |
+1.00 |
+2 Machine Guns |
+RT |
+0 |
+200 |
+3 |
+2.00 |
+(Ammo Loc: 1 RT) |
+2 Machine Guns |
+LT |
+0 |
+|
+2 |
+1.00 |
+4 Standard Jump Jets: |
+|
+|
+|
+4 |
+2.00 |
+(Jump Jet Loc: 2 LT, 2 RT) |
+TOTALS: |
+|
+6 |
+|
+45 |
+20.00 |
+Crits & Tons Left: |
+|
+|
+|
+33 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+1,167,200 C-Bills |
+Battle Value: |
+409 |
+Cost per BV: |
+2,853.79 |
+Weapon Value: |
+168 / 168 (Ratio = .41 / .41) |
+Damage Factors:     |
+SRDmg = 10; MRDmg = 1; LRDmg = 0 |
+BattleForce2: |
+MP: 4J,    Armor/Structure: 2/2 |
+|
+Damage PB/M/L: 2/1/-,    Overheat: 0 |
+|
+Class: ML,    Point Value: 4 |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+User Reviews
+8/25/2009
+jadedtoxicpixie
+Probably better than most 3025 era 'mechs! Great for its intended purpose, nice fluff, Ghu help the pilot if he runs into anything he can't flee from :)
+Edit: Might have sounded too harsh there - I actually like the 'mech a lot!
+8/25/2009
+5   Knightmare
+@Donteras - typical of the 3025 era and certainly tourney legal. So kudos Havoc on keeping this 'Mech Succession War-era worthy! Well done.
+I do agree with cmstea0 though, moving two MGs to either arm would certainly increase the design's field of fire. Otherwise, great write up. Good job.
+@Donteras Mk II: No, just that he did a fine job of designing a tourney legal 3025-era 'Mech. Old school machines rarely mounted less than 1 ton of MG ammo, so I applaud the connection to original TRO machines.
+8/24/2009
+Ice Hellion
+cmstea0 is right but it would not match the picture.
+Interesting concept and nice fluff.
+Nice job.
+8/24/2009
+4   cmstea0
+i like it, but it seems like the purposes of the mech might be better served by having some of the MGs in the arms to improve field of fire. good work!
+8/24/2009
+Donteras
+A very interesting idea. I am still of the opinion that 200 rounds of ammo is too much for 4 machine guns.
+@Knightmare: You are basically saying that there were no good 'mech designers in 3025. I find that hard to believe.
+Design Updated on 8/23/2009 4:48:16 PM

@@ -1,0 +1,241 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=19373
+WAYBACK CAPTURE: 20150321103008
+FILE: pages/solaris7/s7_design_battlemech_19373.html
+TITLE: Shub-Niggurath
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #19373
+SUNDAY, DECEMBER 14, 2014
+203 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=19373 ]
+Shub-Niggurath
+Level: Custom Level 2 / 3085
+Era [Rules]: Dark Ages [Tournament Legal]
+Technology: Clan  Biped
+Tonnage: 100 Tons
+Designer: Mechwarrior Hajime Saito
+Armory: The Cult of the Old Ones
+Shub-Niggurath
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Clan |
+Chassis Config: |
+Biped |
+Production Year: |
+3081 |
+Extinct By: |
+Never |
+Chassis: |
+Unknown Standard |
+Power Plant: |
+Unknown 300 Fusion Engine |
+Cruising Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Unknown Ferro-Fibrous |
+Armament: |
+4 LRM-20s w/ Artemis IV FCS |
+2 LRM-10s w/ Artemis IV FCS |
+Manufacturer: |
+Unknown |
+Primary Factory: |
+Unknown |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+Overview
+"Of the fecundity of the earth there is no end; her womb breeds monsters unglimpsed by those who dwell under the sun...These are the children of Shub-Niggurath, who is called the Goat With One Thousand Young by those who dare not speak her name...
+"In the ancient time, great Cthulhu lay with her and bred upon her the armies that overthrew the Elder Things, for the manner of her bringing forth is not one after the way of women, nor even a score after the way of mice, but myriads of myriads of children issue from her womb, which never closes."
+-The Necronomicon
+Fortunately for the sane people of the Inner Sphere, unlike its namesake, the avatar mech of Shub-Niggurath is not capable of releasing an infinite number of missiles (its "children"). Unfortunately, the number of missiles it can fire is still staggering, capable of causing a tremendous amount of destruction before the mech is forced to reload.
+Capabilities
+Armed with an incredible four LRM-20s and two LRM-10s, Shub-Niggurath is capable of firing 100 missiles with each trigger pull. And with each of those launchers equipped with Artemis IV Fire Control Systems, there's a good chance that most of those missiles are going to hit their target. Ten tons of ammunition for the LRM-20s and three tons for the LRM-10s allow Shub-Niggurath to keep this barrage up for as long as it needs to.
+Shub-Niggurath 's paint job is easily one of the most disturbing seen on the cult's mechs. The cult's technicians, with their usual excellence, paint this machine to look like a giant mass of flesh. In each battlerom I've seen of this mech in action, the design has been different - sometimes it's nothing more than a humanoid-shaped lump of flesh, other times there's human organs depicted in the mass of flesh (and that's all the detail I'll give on the type of organs depicted - not to be prudish, but this report is going to give you and your staff enough nightmares without affecting your intimate lives as well).
+Notable 'Mechs and Mechwarriors
+Herald of Shub-Niggurath
+Of all the cult's heralds, only the Herald of Azathoth goes about his business with more eagerness than the Herald of Shub-Niggurath. She is apparently driven to share "the gifts of her children" with the enemy - that the "gift" she speaks of is a fiery death doesn't seem to bother her in the slightest. In fact, if rumors gleaned from the interrogated cult members are any indication, she might be expanding her repertoire - apparently she's been looking into the feasibility of loading her mech's LRM warheads with various viral and chemical warfare concoctions. Just when you thought these guys couldn't get any scarier...
+Technology Base: |
+Clan |
+100.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+11,980,000 C-Bills |
+BV2: |
+2,984 |
+Tech Rating/Era Availability: |
+F/X-X-C-A |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+10.00 |
+Engine: |
+300 |
+Fusion Engine |
+19.00 |
+Walking MP: |
+3 |
+Running MP: |
+5 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+15 (30) - Double (12 in engine) |
+5.00 |
+Heat Sink Locations: 1 CT, 1 LL, 1 RL |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: |
+307 points - Ferro-Fibrous |
+16.00 |
+Armor Locations: 1 HD, 3 LT, 3 RT |
+CASE Locations: LT, RT |
+0.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+31 |
+52 |
+Center Torso (rear): |
+|
+10 |
+R/L Torso: |
+21 |
+32 |
+R/L Torso (rear): |
+|
+10 |
+R/L Arm: |
+17 |
+34 |
+R/L Leg: |
+21 |
+42 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+2 LRM-20s |
+RA |
+12 |
+8 |
+10.00 |
+2 Artemis IV FCSs |
+RA |
+-- |
+2 |
+2.00 |
+2 LRM-20s |
+LA |
+12 |
+8 |
+10.00 |
+2 Artemis IV FCSs |
+LA |
+-- |
+2 |
+2.00 |
+LRM-10 |
+RT |
+4 |
+1 |
+2.50 |
+Artemis IV FCS |
+RT |
+-- |
+1 |
+1.00 |
+LRM-10 |
+LT |
+4 |
+1 |
+2.50 |
+Artemis IV FCS |
+LT |
+-- |
+1 |
+1.00 |
+@LRM-20 (Artemis) (30) |
+RT |
+-- |
+5 |
+5.00 |
+@LRM-10 (Artemis) (24) |
+RT |
+-- |
+2 |
+2.00 |
+@LRM-20 (Artemis) (30) |
+LT |
+-- |
+5 |
+5.00 |
+@LRM-10 (Artemis) (12) |
+LT |
+-- |
+1 |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 10 |
+Points: 30 |
+3 |
+8 |
+8 |
+8 |
+0 |
+4 |
+0 |
+Structure: 8 |
+|
+Special Abilities: CASE, SRCH, ES, SEAL, SOA, IF 8 |
+Created using Solaris Skunk Werks Downloadable here
+IRL Note: The quote at the beginning of this profile is taken from the book "Necronomicon: The Wanderings of AlHazred" by Donald Tyson
+User Reviews
+12/24/2014
+Thunder
+http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=19387
+Look what you've made me do!
+12/15/2014
+Ice Hellion
+A mix between a Viking and an Archer/Bombardier.
+Interesting idea.
+12/14/2014
+Ogre4Hire
+Hey, what happened to the sun?
+12/14/2014
+Terrace
+I see Psycho Lady wasn't satisfied with a Bane 3...
+Still, that's a real pants-browning amount of firepower the Herald of Shub-Niggurath can bring to bear. Hmm. Given the quote at the beginning, is it possible that the Herald of Shub-Niggurath and the Herald of Cthulu might have at least one kid? What if she goes into battle while pregnant? (What? She certainly seems crazy enough to do so. And if she miscarries, she can always make another one *shudders*)
+Design Updated on 12/14/2014 9:29:23 PM

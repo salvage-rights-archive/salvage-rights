@@ -1,0 +1,185 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2831
+WAYBACK CAPTURE: 20050825060412
+FILE: pages/solaris7/s7_design_battlemech_2831.html
+TITLE: Malakim MAL-2-AL
+
+Malakim - MAL-2-AL : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2831
+MONDAY, NOVEMBER 15, 2004
+UPDATE: 1/31/2005
+110 DOWNLOADS
+Malakim MAL-2-AL |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+Santander |
+Armory: |
+Abakar Unlimited |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE JULY 15, 3032 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+14  |
+4T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+7.5 |
+11.5 |
+Head |
+3 |
+9 |
+Center Torso |
+23 |
+28/5 |
+L/R Torso |
+16 |
+25/5 |
+L/R Arm |
+12 |
+15 |
+L/R Leg |
+16 |
+26 |
+|
+Standard |
+Battle Value: |
+1012 |
+|
+C-Bill Cost: |
+6,644,750 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Autocannon/20 |
+LT |
+10 |
+14 |
+2 |
+Ammo (Autocannon/20) 5 |
+LT |
+2 |
+2 |
+1 |
+SRM-6 |
+RT |
+2 |
+3 |
+1 |
+Ammo (SRM-6) 15 |
+RT |
+1 |
+1 |
+1 |
+Large Laser |
+RT |
+2 |
+5 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Heat Sink |
+LL |
+1 |
+1 |
+1 |
+Heat Sink |
+RL |
+1 |
+1 |
+|
+Totals |
+|
+21 |
+27 |
+|
+Overview: |
+Upon reciept of the SEP-1-AL Seraphim, LCAF and AFFS High Command were impressed with the sheer long range power that it demonstrated. Less than six months later in late 3031, LCAF High Command approached Abakar Limited with a request for another machine. This time they were more specific, requesting a heavy weight Battlemech that carried not only a large bore autocannon but sufficient medium range firepower to do effective damage to the enemy before reaching autocannon range as well as to harass other targets whilst closing. With this in view it had to be capable of at least sixty five kilometers an hour and mount enough armour to survive savage long range fire whilst bringing it's autocannon to bear. In their own words, the machine had to be capable of stamping out each and every honourless opponent who would threaten the Archon, dealing out swift and terrible judgement.
+After a year in design and drafting Shateri Al-Abakar submitted the prototype of what was to become the MAL-2-AL Malakim to LCAF High Command for testing. Less than two months later he had the funding and the go-ahead to expand the Colmar facility to begin full production. With it's approval came the official dubbing of the 'Warhost' series of Battlemech after the Angellic Warhost, the mythical choirs of Angels who fought against Lucifer and his daemon horde. Each design was to represent a different choir and this one was no exception. Indeed, the swift seventy-five tonner was named after the virtuous warrior Angels that doled out the Lord's lightning-fast wrath: The Malakim.
+|
+Capabilities: |
+Invariably, the Malakim has those that love it and those that hate it. Critics either praise it for one aspect or decry it for it's short range and lack of jumping capability. It would seem to be a rule with this particular Battlemech that it was either adored for what it could do or loathed for what it could not, no middle of the road. This would seem to be rather understandable for to make the Malakim do what it could designers were forced to make many concessions in the rest of the seventy five ton machine. So many of the 'mech's characteristics can only be called meerly 'good' instead of 'exceptional', perhaps being what prevented it from being hailed as anything more than 'average'.
+The Malakim's ground speed is 'good' for a heavy mech but average in the long run. It is capable of a top ground speed of sixty four point eight kilometers an hour -- barely meeting LCAF requirements. As it does not mount jump jets, the Malakim is not capable of exceptional manuvers and must rely on either guile and creative use of terrain or an all out kamikaze charge to reach autocannon range. It's eleven and a half tons of Durallex Heavy Weave Armour are once again also 'good' but not outstanding. Whilst a little bit on the light side it does not leave any glaring weaknesses thanks to Shateri Al-Abakar's descision to reduce armour on the arms in order to better protect more vital locations. Even these locations can withstand a direct hit from a Particle Projector Cannon and a pair of Short Range Missile hits without suffering a breach. This would seem to have fulfilled the LCAF's request of being able to survive long enough to bring the Abakar Thunderhammer 200mm Autocannon into play.
+The Thunderhammer has the disctinction of being Abakar Limited's first home-grown weapon. Designed and built at home it would seem that it would stand alongside the models of Defiance Industries in the hearts of Steiner commanders. However, close examination proves that the Thunderhammer is in fact an almost direct copy of the HBK-4G Huchback's Tomodzuru Type 20 Autocannon, a fact that irked some within the High Command. Nonetheless when this is gotten over, the Abakar Thunderhammer proves itself to be a reliable and effective weapon that rarely jams and is capable of delivering devastating volleys accurately time and time again.
+It is this weapon that is the killing punch of the MAL-2-AL Malakim. Providing the machine with sheer armour-rending, mech-smashing firepower at ranges of two hundred and seventy meters or less. This combines itself with a pair of Defiance B3M Medium Lasers and a Holly Six-Pack SRM rack to offer serious short range capabilities. With the Abakar Thunderhammer blasting away huge portions of armour, the Medium Lasers and Short Range Missiles are able to delve deeply within an enemy machine and deal damage to vital systems. Fourteen heat sinks permit the Malakim to keep up an excellent rate of fire to keep the pressure on the enemy.
+With all of this in mind it would appear that the 'mech's huge Thunderbolt A5M Large Laser was added almost as an afterthought, a curious fact for such a destructive weapon. Nestled into the Malakim's right breast it generates too much heat to be used in a frequent manner once the Abakar Thunderhammer has opened fire. Nonetheless, it provides a useful harassment weapon and a way to deal signifigant damage to any target that it is closing with, thereby fulfilling the last of the LCAF's orders. It likewise plays a useful role in the case of the Thunderhammer running out of ammunition, a fairly likely case in a protracted battle.
+|
+Configuration / Variants: |
+In production for eighteen years before the destruction of Abakar Limited's Colmar facility at the hands of Clan Jade Falcon, the MAL-1-AL Malakim is nonetheless a rather rare mech. With perhaps four hundred produced most of these were destroyed during the Clan War as the Malakim by it's very nature tended to be in the thickest of the most brutal fighting. Those few that exist have been upgraded to the MAL-2-AL Malakim, a model using recovered technology to improve it's combat effectiveness. However, there cannot be more than fifty of these mechs scattered throughout Steiner and Davion space.
+|
+Battle History: |
+As the Malakim was never a highly regarded Battlemech there are few stories of it's use circulating the Inner Sphere. Of those that are whispered from mechwarrior to mechwarrior and veteran to veteran, the one that typically attracts the most attention is the tale of Mechwarrior Shaun Coolidge and his machine 'Valour' during the Jade Falcon attack on Barcelona. Serving with the Seventy Skye RCT, Coolidge was the last of his lance to stand against a full star of medium weight Omnimechs. Pushing his Malakim to the absolute limit, his first Abakar Thunderhammer shot taking a battered Battle Cobra through the chest and destroying it's engine. Through the next minute and half he destroyed a Koshi and crippled a Black Hawk before succumbing not to enemy fire but to the explosion of his machine's own ammunition as the heat levels within the frame grew to lethal levels.
+|
+Deployment: |
+The Malakim was deployed in very small numbers throughout Steiner space, never seeing that much use within the Federated Suns. The few that survive to this day, probably less than half a hundred are of the upgraded MAL-3-AL variant.
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+11/26/2004 |
+|
+Another nice design. Not one that I would use (not mobile enough) but one that could be feared (especially in restricted grounds where Jump Jets are not an option).
+The fluff is also good.
+The only problem I do see (apart from the usual problem of limited ammo for really long campaigns, which it is not supposed to fight) is a mistake in the variant part of your fluff when you are describing it as the 1-AL and the lvl 2 as the 2-AL (but this can happen to even the best of us). |
+|

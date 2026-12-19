@@ -1,0 +1,296 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8934
+WAYBACK CAPTURE: 20071014094840
+FILE: pages/solaris7/s7_design_battlemech_8934.html
+TITLE: Luther LUT-H312
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8934
+WEDNESDAY, SEPTEMBER 12, 2007
+30 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8934]
+|
+Luther LUT-H312 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Queek One-Eye |
+Armory: |
+Northwind Armour Solutions |
+|
+Faction Availability |
+All Factions |
+Tags |
+scout |
+TSM |
+|
+BATTLEROM IMAGE DECEMBER 28, 3067 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+LUT-H312 Luther
+Mass: 35 tons
+Chassis: Diplan Scout-A
+Power Plant: Magna 245 XL
+Cruising Speed: 75.6 km/h
+Maximum Speed: 118.8 km/h
+Jump Jets: 7x Odin's Own Model 34z
+Jump Capacity: 210 meters
+Armor: Longanecker Plastisteel
+Armament:
+Dawnbringer ERL
+Grimgor Rotary Rifle
+Manufacturer(s):
+Northwind Armour Solutions
+Communications System: GRPNTR Groundpainter 5
+Targeting & Tracking System: Rander Crosshairs
+Overview:
+The Luther is one of the few scout designs from
+Northwind Armour Solutions, commissioned especially for
+Lance Corporal Victoria Stryker of the Republican Guards
+by her older brother, Commander Sir Coleman Stryker, as a
+replacement for her older SDR-5V Spider. The Luther
+lacks the speed of the older design but more than makes
+up for it with the range of it's Dawnbringer ERL. The
+Luther also has upgraded sensors and ECM compared to
+the older 5V design. It also carries a Grimgor Rotary Rifle
+system to deal with light infantry and soft-skinned vehicles.
+The success of the LUT-H312 on the field with the
+Republican Guards has lead to Northwind Armour works
+keeping it on the books as one of its standard designs.
+Type: LUT-H312 Luther
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 35
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+Mass |
+Internal Structure: |
+|
+|
+|
+3.5 |
+Engine: |
+245 XL |
+|
+|
+6.0 |
+|
+Walking MP: |
+7 |
+|
+Running MP: |
+11 |
+|
+Jumping MP: |
+7 |
+Heat Sinks: |
+10 |
+|
+|
+0.0 |
+Gyro: |
+|
+|
+|
+3.0 |
+Cockpit: |
+|
+|
+|
+3.0 |
+Armor Factor: |
+96 |
+|
+|
+6.0 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+11 |
+13 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+R/L Torso: |
+8 |
+10 |
+|
+R/L Torso (Rear): |
+|
+3 |
+|
+R/L Arm: |
+6 |
+9 |
+|
+R/L Leg: |
+8 |
+13 |
+BV : 777 Cost : 6992686
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+Target Acquisition Gear |
+|
+RT |
+1 |
+0 |
+1.0 |
+Beagle Active Probe |
+|
+RT |
+2 |
+0 |
+1.5 |
+Guardian ECM Suite |
+|
+RT |
+2 |
+0 |
+1.5 |
+@Machine Gun (100) |
+|
+RT |
+1 |
+0 |
+0.5 |
+Jump Jet(s) |
+|
+LT |
+1 |
+0 |
+0.5 |
+Jump Jet(s) |
+|
+LT |
+1 |
+0 |
+0.5 |
+Jump Jet(s) |
+|
+LT |
+1 |
+0 |
+0.5 |
+Jump Jet(s) |
+|
+RT |
+1 |
+0 |
+0.5 |
+Jump Jet(s) |
+|
+RT |
+1 |
+0 |
+0.5 |
+Jump Jet(s) |
+|
+RT |
+1 |
+0 |
+0.5 |
+Jump Jet(s) |
+|
+CT |
+1 |
+0 |
+0.5 |
+3x Myomer |
+|
+LT |
+1 |
+0 |
+0.0 |
+3x Myomer |
+|
+LT |
+1 |
+0 |
+0.0 |
+3x Myomer |
+|
+LT |
+1 |
+0 |
+0.0 |
+3x Myomer |
+|
+LT |
+1 |
+0 |
+0.0 |
+3x Myomer |
+|
+LT |
+1 |
+0 |
+0.0 |
+3x Myomer |
+|
+CT |
+1 |
+0 |
+0.0 |
+ER Large Laser |
+|
+LA |
+2 |
+12 |
+5.0 |
+Machine Gun |
+|
+RA |
+1 |
+0 |
+0.5 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/16/2007 |
+|
+It is true that you would manage to make the TSM work but keeping it working seems quite difficult (after you managed to get the 9 points of heat, you need to produce 0 heat in excess to keep the TSM active).
+Apart from this (which is not a small point), it is a solid scout 'Mech with the capacity to get out of most troubles (a MASC would have been a good addition). |
+Queek One-Eye |
+0 |
+9/13/2007 |
+9/18/2007 |
+Only problem is that TSM and MASC are incompatible (plus you only need 5 extra heat for TSM as it just modifies the regular movement scale) |
+Ironraven |
+0 |
+9/12/2007 |
+|
+Heat balance is still a problem for you unless you are always firing and jumping. TSM, just like anything else in a mech shouldn't be there becuase you think it is cool, but becuase it performs a mission. I see a big expensive engine that under thin back armour. The weapons fit feels like a long range mech, with the MG as a last ditch item- not a mech that would have TSM. Better fluff could support it. It has the potential be a good machine, it just needs to have life breathed into it. Tell us it's story.
+Oh, and post your files! Not too many people still use BMD, but I'd recognize that formating anywhere. |
+|

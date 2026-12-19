@@ -1,0 +1,399 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=500");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=500");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<HTML>
+<HEAD>
+<TITLE>Solaris7 Omega Tech Armory</TITLE>
+</HEAD>
+
+
+<meta NAME="description" CONTENT="Solaris7, The Gaming World: Information for Classic Battletech Communities">
+<meta NAME="keywords" CONTENT="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,clan,clans,federation,commonwealth,suns,
+lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,
+periphery,inner,sphere,merc,mercs,mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,myomer,castle,brian,fortress,cache,
+combat,first,lord,,timeline,exodus,breakthrough,consolidation,age,war,imperium,reunification,good,years,crisis,civil,succession,general,aleksandr,terra,
+precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,romano,duke,prince,hanse,victor,tukayyid,sun,tzu,possession,warlord,
+takashi,theodore,wardens,crusaders,dragoons,sharilar,mori,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game">
+<meta NAME="author" CONTENT="George 'Skyhigh' Blouin">
+<link REL="stylesheet" TYPE="text/css" HREF="/Includes/Solaris7.css">
+<script language="JavaScript">
+<!--
+/*HM_Loader.js
+* by Peter Belesis. v4.1 010821
+* Copyright (c) 2001 Peter Belesis. All Rights Reserved.
+*/
+
+   HM_DOM = (document.getElementById) ? true : false;
+   HM_NS4 = (document.layers) ? true : false;
+    HM_IE = (document.all) ? true : false;
+   HM_IE4 = HM_IE && !HM_DOM;
+   HM_Mac = (navigator.appVersion.indexOf("Mac") != -1);
+  HM_IE4M = HM_IE4 && HM_Mac;
+
+//4.1
+ HM_Opera = (navigator.userAgent.indexOf("Opera")!=-1);
+ HM_Konqueror = (navigator.userAgent.indexOf("Konqueror")!=-1);
+
+HM_IsMenu = !HM_Opera && !HM_Konqueror && !HM_IE4M && (HM_DOM || HM_NS4 || HM_IE4);
+
+HM_BrowserString = HM_NS4 ? "NS4" : HM_DOM ? "DOM" : "IE4";
+
+
+if(window.event + "" == "undefined") event = null;
+function HM_f_PopUp(){return false};
+function HM_f_PopDown(){return false};
+popUp = HM_f_PopUp;
+popDown = HM_f_PopDown;
+
+
+HM_GL_MenuWidth          = 200;
+HM_GL_FontFamily         = "Trebuchet MS,Arial";
+HM_GL_FontSize           = 10;
+HM_GL_FontBold           = false;
+HM_GL_FontItalic         = false;
+HM_GL_FontColor          = "#FFFFFF";
+HM_GL_FontColorOver      = "#000000";
+HM_GL_BGColor            = "#444444";
+HM_GL_BGColorOver        = "#D98200";
+HM_GL_ItemPadding        = 2;
+
+HM_GL_BorderWidth        = 1;
+HM_GL_BorderColor        = "#444444";
+HM_GL_BorderStyle        = "solid"; //"inset";
+HM_GL_SeparatorSize      = 1;
+HM_GL_SeparatorColor     = "#666666";
+
+HM_GL_ImageSrc = "/images/HM_Menus/HM_More_black_right.gif";
+HM_GL_ImageSrcLeft = "/images/HM_Menus/HM_More_black_left.gif";
+
+HM_GL_ImageSrcOver = "/images/HM_Menus/HM_More_white_right.gif";
+HM_GL_ImageSrcLeftOver = "/images/HM_Menus/HM_More_white_left.gif";
+
+HM_GL_ImageSize          = 5;
+HM_GL_ImageHorizSpace    = 5;
+HM_GL_ImageVertSpace     = 5;
+
+HM_GL_KeepHilite         = false;
+HM_GL_ClickStart         = true;
+HM_GL_ClickKill          = 0;
+HM_GL_ChildOverlap       = 0;
+HM_GL_ChildOffset        = 0;
+HM_GL_ChildPerCentOver   = null;
+HM_GL_TopSecondsVisible  = .2;
+HM_GL_ChildSecondsVisible = .2;
+HM_GL_StatusDisplayBuild = 0;
+HM_GL_StatusDisplayLink  = 1;
+HM_GL_UponDisplay        = null;
+HM_GL_UponHide           = null;
+
+//HM_GL_RightToLeft      = true;
+HM_GL_CreateTopOnly      = HM_NS4 ? true : false;
+HM_GL_ShowLinkCursor     = true;
+
+// the following function is included to illustrate the improved JS expression handling of
+// the left_position and top_position parameters
+// you may delete if you have no use for it
+
+function HM_f_CenterMenu(topmenuid) {
+	var MinimumPixelLeft = 0;
+	var TheMenu = HM_DOM ? document.getElementById(topmenuid) : HM_IE4 ? document.all(topmenuid) : eval("window." + topmenuid);
+	var TheMenuWidth = HM_DOM ? parseInt(TheMenu.style.width) : HM_IE4 ? TheMenu.style.pixelWidth : TheMenu.clip.width;
+	var TheWindowWidth = HM_IE ? document.body.clientWidth : window.innerWidth;
+	//return Math.max(parseInt((TheWindowWidth-TheMenuWidth) / 2),MinimumPixelLeft);
+	return parseInt(TheWindowWidth / 2 - 495 + 150);
+	//return Math.max(parseInt((TheWindowWidth/2-385) + 150),MinimumPixelLeft);
+}
+
+if(HM_IsMenu) {
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Arrays.js' TYPE='text/javascript'><\/SCR" + "IPT>");
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Script"+ HM_BrowserString +".js' TYPE='text/javascript'><\/SCR" + "IPT>");
+}
+
+//-->
+</script>
+<body background="/images/website/specback.gif" link="#00FF00" vlink="#33CC33" alink="#009900" text="#FFFFFF" bgcolor="#000000" marginheight="0" marginwidth="0" leftmargin="0" topmargin="0">
+<table border="0" cellpadding="0" cellspacing="0" width="990" align="center">
+  <tr>
+    <td colspan="2" align="center"><a HREF="/"><img SRC="/images/website/HeaderLeft4.gif" WIDTH="145" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderCenter.gif" WIDTH="480" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderRight4.gif" WIDTH="145" HEIGHT="100" BORDER="0"></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+	<table width="100%" BORDER="0" CELLPADDING="1" CELLSPACING="0" ALIGN="CENTER">
+    <form method="post" action="/Search.asp" id="form1" name="form1">
+      <tr>
+        <td><input TYPE="TEXT" NAME="SearchString" VALUE SIZE="15" STYLE="	WIDTH:100;
+						BACKGROUND:#444444;
+						BORDER-RIGHT:#222222 thin solid;
+						BORDER-LEFT:#222222 thin solid;
+						BORDER-TOP:#222222 thin solid;
+						BORDER-BOTTOM:#222222 thin solid;
+						FONT-FAMILY:Verdana;
+						HEIGHT:20px;
+						COLOR: #009900;">&nbsp;
+			<input TYPE="SUBMIT" VALUE="Go!" CLASS="Button" STYLE="	FONT-SIZE:8pt;
+						WIDTH:30px; 
+						HEIGHT:20px;" id="SUBMIT1" name="SUBMIT1"></td>
+      </tr>
+    </form>
+    </table>
+    <img border="0" src="/images/website/Nav-Top.gif" WIDTH="150" HEIGHT="25"><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu1',event)" onMouseOut="HM_f_PopDown('elMenu1')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Members.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu4',event)" onMouseOut="HM_f_PopDown('elMenu4')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Communications.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu6',event)" onMouseOut="HM_f_PopDown('elMenu6')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Armory.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu5',event)" onMouseOut="HM_f_PopDown('elMenu5')" onClick="return false">
+    <img border="0" src="/images/website/Nav-TechReadout.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu2',event)" onMouseOut="HM_f_PopDown('elMenu2')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Fiction.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Planets/PlanetList.asp">
+    <img border="0" src="/images/website/Nav-Planet.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu3',event)" onMouseOut="HM_f_PopDown('elMenu3')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Links.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Gallery/ImageList.asp">
+    <img border="0" src="/images/website/Nav-Gallery.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Files/Downloads/">
+    <img border="0" src="/images/website/Nav-Downloads.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/NewAdditions.asp">
+    <img border="0" src="/images/website/Nav-NewAdditions.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Projects/ProjectList.asp">
+    <img border="0" src="/images/website/Nav-Project.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu7',event)" onMouseOut="HM_f_PopDown('elMenu7')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Ladder.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <img border="0" src="/images/website/Nav-Bottom.gif" WIDTH="150" HEIGHT="25"><br>
+    
+    <br>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_new">
+	<input type="hidden" name="cmd" value="_xclick">
+	<input type="hidden" name="business" value="e-mail-removed">
+	<input type="hidden" name="no_note" value="1">
+	<input type="hidden" name="currency_code" value="USD">
+	<input type="hidden" name="tax" value="0">
+	<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but04.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">
+	</form>
+    <!--    <br>	<a HREF="http://www.fanpro.com" TARGET="_new"><img SRC="/images/Sites/fanprologosm.jpg" BORDER="0"></a>    <br>	<a HREF="http://www.battlecorps.com" TARGET="_new"><img SRC="/images/Sites/BattleCorps_Weblink.gif" BORDER="0"></a>	<br>	<a HREF="http://www.ironwindmetals.com" TARGET="_new"><img SRC="/images/Sites/IWM_Banner2.gif" BORDER="0"></a>-->
+    </td>
+    <td valign="top" align="left">
+    
+    <a NAME="TopOfPage"></a><br>
+
+<!--<body bgcolor="#808080" leftmargin="0" topmargin="0"><table border="0" cellpadding="2" cellspacing="0" width="100%">  <tr>    <td valign="top" width="150">      <table border="0" cellpadding="0" cellspacing="0">        <tr>          <td valign="top" colspan="2" align="center"><a HREF="/"><img border="0" src="/images/Website/S7_Logo6.jpg" width="152" height="152" BORDER="0"></a></td>        </tr>        <tr>          <td valign="top" width="150" align="center">			<br>			<a HREF onMouseOver="HM_f_PopUp('elMenu1',event)" onMouseOut="HM_f_PopDown('elMenu1')" onClick="return false">			<img border="0" src="/images/Website/btn_Access.jpg" width="145" height="27"></a><br>            <a HREF onMouseOver="HM_f_PopUp('elMenu4',event)" onMouseOut="HM_f_PopDown('elMenu4')" onClick="return false">            <img border="0" src="/images/Website/btn_Messaging.jpg" width="145" height="27"></a><br>            <a HREF onMouseOver="HM_f_PopUp('elMenu6',event)" onMouseOut="HM_f_PopDown('elMenu6')" onClick="return false">            <img border="0" src="/images/Website/btn_Armory.jpg" width="145" height="27"></a><br>            <a HREF onMouseOver="HM_f_PopUp('elMenu5',event)" onMouseOut="HM_f_PopDown('elMenu5')" onClick="return false">            <img border="0" src="/images/Website/btn_TRO.jpg" width="145" height="27"></a><br>            <a HREF onMouseOver="HM_f_PopUp('elMenu2',event)" onMouseOut="HM_f_PopDown('elMenu2')" onClick="return false">            <img border="0" src="/images/Website/btn_Fiction.jpg" width="145" height="27"></a><br>            <a HREF="/Planets/PlanetList.asp"><img border="0" src="/images/Website/btn_Planet.jpg" width="145" height="27"></a><br>            <a HREF onMouseOver="HM_f_PopUp('elMenu3',event)" onMouseOut="HM_f_PopDown('elMenu3')" onClick="return false">            <img border="0" src="/images/Website/btn_Links.jpg" width="145" height="27"></a><br>            <a HREF="/Gallery/ImageList.asp">            <img border="0" src="/images/Website/btn_Image.jpg" width="145" height="27"></a><br>			<a HREF="/Files/Downloads/">            <img border="0" src="/images/Website/btn_Download.jpg" width="145" height="27"></a><br>			<a HREF="/NewAdditions.asp">            <img border="0" src="/images/Website/btn_NewAdditions.jpg" width="145" height="27"></a><br>            <a HREF="/Projects/ProjectList.asp">            <img border="0" src="/images/Website/btn_PRojects.jpg" width="145" height="27"></a><br>			<br>			            <br>			<a HREF="http://www.fanpro.com" TARGET="_new"><img SRC="/images/Sites/fanprologosm.jpg" BORDER="0"></a>            <br>			<a HREF="http://www.battlecorps.com" TARGET="_new"><img SRC="/images/Sites/BattleCorps_Weblink.gif" BORDER="0"></a>			<br>			<a HREF="http://www.ironwindmetals.com" TARGET="_new"><img SRC="/images/Sites/IWM_Banner2.gif" BORDER="0"></a>          </td>        </tr>      </table>    </td>    <td VALIGN="TOP">    <img SRC="/images/Website/Topper.jpg" HEIGHT="30" WIDTH="620">        <a NAME="TopOfPage"></a><br>-->
+<table border="0" cellpadding="2" cellspacing="0" width=800>
+
+  <TR>
+    <TD ALIGN="CENTER"><IMG SRC="http://solaris7.com/files/members/270/StarLeague.gif" BORDER=0></TD>
+  </TR>
+</TABLE>
+
+<br>
+<table border="1" cellpadding="2" cellspacing="0" width="800" bordercolorlight="#000000" bordercolordark="#333333">
+<!--<table border="0" cellpadding="2" cellspacing="1" bgcolor="#000000" width=620>-->
+
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="Header">Omega Tech</TD>
+  </TR>
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="ColumnHeader">
+    <TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0 WIDTH=100%>
+      <TR>
+        <TD>
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Company President: </TD>
+		    <TD CLASS="ColumnHeader"><A HREF="/Members/MemberProfile.asp?ID=270">Crazie General</A></TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Planetary Location: </TD>
+		    <TD CLASS="ColumnHeader"><A CLASS="NewsLink" HREF="../Planets/PlanetInfo.asp?ID=1948">Terra</A></TD>
+		  </TR>
+		</TABLE></TD>
+		<TD VALIGN="TOP" WIDTH=50% ALIGN="RIGHT">
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Date Founded: </TD>
+		    <TD CLASS="ColumnHeader">1/6/2003</TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Last Update: </TD>
+		    <TD CLASS="ColumnHeader">9/26/2003</TD>
+		  </TR>
+		</TABLE></TD>
+	  </TR>
+	</TABLE></TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=2>
+    <Html>
+<head>
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0>
+</head>
+<TD background="http://solaris7.com/files/members/270/background.gif">
+<HR width=80%>
+<CENTER><FONT SIZE="6"><FONT COLOR="darkgreen">Omega Tech Armory (The Clans)</FONT></FONT></CENTER>
+<HR width=85%>
+      <div align="center"><img src="http://solaris7.com/files/members/270/clans2.JPG" width="763" height="474" border="0" usemap="#map"></div>
+</center>
+ <map name="map">
+  <area shape="poly" coords="639,43" href="#">
+ <area shape="poly" coords="699,46,640,45,637,52,622,49,608,48,610,52,602,52,608,55,603,57,607,59,601,63,610,66,604,70,612,73,618,75,620,79,624,80,626,84,629,84,630,87,632,90,637,93,640,96,637,99,629,97,620,93,611,88,606,86,604,89,610,93,614,95,618,97,622,99,627,101,631,104,634,105,627,107,629,113,632,117,635,121,635,126,636,130,636,135,636,139,637,141,642,141,647,140,651,140,656,141,664,140,672,141,680,139,686,140,692,141,697,140,702,136,707,131,704,126,704,116,708,115,710,109,708,102,706,98,706,89,704,79,702,66,704,73,701,61,703,53" href="http://solaris7.com/Armory/ArmoryInfo.asp?ID=227">
+  <area shape="circle" coords="668,240,52" href="http://solaris7.com/Armory/ArmoryInfo.asp?ID=160">
+  <area href="http://solaris7.com/Armory/ArmoryInfo.asp?ID=161"
+	alt="Wolf"
+	shape="rect"
+	coords="590,338,751,435">
+ </map>
+<FONT SIZE="3" COLOR="darkgreen">
+<BR><BR><HR><BR>
+<FONT SIZE=2 FACE="arial"><CENTER><FONT SIZE=+3>Clan Exodus and Civil War</FONT></CENTER>
+<HR>
+<P>
+<H4>The Exodus</H4>
+<P>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Whether General Kerensky knew where was leading the Exodus when he left the Inner Sphere is one of the questions historians have tried to answer for the past two and a half centuries. Information gleaned from my studies of the Clans make it obvious that General Kerensky had only a vague sense of his destination. Data from the computers of the Star League Astrological Mapping Corps were downloaded to the flagship McKenna's Pride in preparation for the Exodus, and the original Star League map and chart files were destroyed. The general may have had only a rough idea of his destination, but he made sure that no one from the Inner Sphere could track him or his followers.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The Inner Sphere has dissected and reassembled the life of General Aleksandr Kerensky countless times. Despite all this interest, several crucial facts about his private life have remained unknown until now. At the outset of the Exodus, the general stunned everyone by announcing that he had a wife, Katyusha, and two sons, Nicholas and Andery. According to Wolf Loremasters, Aleksandr had been married for more than 17 years before the Exodus began, but kept the identity of his wife and children secret to shield them from the political intrigues that swirled around him. During the Amaris regime, their anonymity saved them from possible harm by the lunatic leader and his cutthroats.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;General Kerensky mounted an assault on Moscow in 2777, during the initial stages of Terra's liberation, in order to rescue his wife and her underground rebel cell. He kept their identities concealed even after Terra's liberation to protect them from the spies of the House Lords. Once the Exodus was underway, however, Katyusha and the two boys took their rightful places alongside the general.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kerensky was strong and dynamic during the Exodus, shuttling between ships as much as possible to address his followers during the layovers between jumps. He made sure that each man and woman understood the ideals of the Star League. He explained why those ideals were best served by the Exodus rather than by staying and trying to force the House Lords into submission.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The fleet explored new worlds, taking consumable supplies (oxygen, water, and foodstuffs) on board when available. Kerensky changed course many times to discourage pursuit. He also sent out ships to jettison garbage and other debris in randomly chosen star systems to confuse any pursuers. As our own ROM Explorers can attest, the general's precautions were extremely effective.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Over the course of the first uncertain year, the strain and stress of the Exodus began to take its toll despite Kerensky's efforts to maintain unity. The most blatant challenge to his authority came nine months into the Exodus, when the crews and passengers of nine ships mutinied. Led by officers of the Prinz Eugen, a Texas class battleship, the group refused to continue on with the rest of the fleet, choosing instead to return to the Inner Sphere.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The general formed a task force and went after the mutineers, ordering them to surrender unconditionally. They refused, and so the general ordered his task force into action against the rebels. Kerensky's marines captured the Prinz Eugen in a daring boarding action, and the rest of the vessels quickly surrendered. A quick trial was held at the jump point, and all officers at or above the rank of captain were summarily executed.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Clans sources do not record the names of those executed. Research into our own records reveals that the leader of the revolt was probably Major General Wilbur Braso, a highly respected officer of Cameron blood, albeit a distant relation to the First Lord's line.<BR>
+<P>   
+<H4>Hidden Hope</H4>
+ <P>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The Prinz Eugen incident further lowered the morale of the fleet. The mutiny itself was shocking, but the general's swift execution of the ringleaders was not accepted without question. Kerensky's actions made it clear that he considered himself not only the fleet's commander, but also its ruler. Many began to suspect that Kerensky did not have a final destination for the fleet, openly questioning his authority and the decision to leave the Inner Sphere.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In order to quell the growing dissent, Kerensky published General Order 137. This document is etched just above eye level into the Common Room walls of every Clan ship. It is Kerensky's justification for the execution of the Prinz Eugen mutineers, the need to maintain discipline, and the harsh penalties for failure to obey orders or in any other way hinder "the smooth functioning of this emergency operation." His formal yet eloquent statement of goals for himself and those who followed him made this more than just a cold warning. General Order 137 expressed what became known as the Hidden Hope Doctrine.<BR>
+<P>   
+In the general's own words:<BR>
+<P>   
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;   "Return to the Inner Sphere is impossible for us. Our heritage and
+     our convictions are different from those we left behind. The greed
+     of the five Great Houses and the Council Lords is a disease that can
+     only be burned away by the passing of decades, even centuries. And
+     though the fighting may seem to slow, or even cease, it will erupt
+     again as long as there are powerful men to covet one another's
+     wealth. We shall live apart, conserving all the good of the Star
+     League and ridding ourselves of the bad, so that when we return, and
+     return we shall, our shining moral character will be as much our
+     shield as our BattleMechs and fighters."<BR>
+<P>     
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;His prophecy proved chillingly accurate in the light of the destructive Succession Wars the Inner Sphere endured. Kerensky's order apparently served to renew his followers' resolve to continue the journey. How it quelled the swelling discontent is uncertain. Perhaps the dissenters' devotion to the general allowed them to forgive his harshness in hope that his words would prove true. The Jade Falcon Remembrance hints that the general had spies in the Inner Sphere who were already relaying information that illustrated just how pointless return would have been.<BR>
+<P>   
+<H4>A New Beginning</H4>
+<P>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The ships of the Exodus traveled through barren star systems for another month without further incident, but the general must have realized by this time that unless he called and end to their journey soon, his followers would become truly desperate. The fleet, now more than 1300 light years away from Terra, arrived at a cluster of five marginally habitable star systems. The systems lay less than one jump apart and only a few jumps away from a large globular cluster. A thick dust-nebula soon christened Kerensky's Cloak hid them from the Inner Sphere. Short supplies and short tempers prompted Kerensky to announce that the fleet had reached its destination. The date, 24 August 2786, is still celebrated by the Clans as Founding Day.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The five worlds they colonized, Arcadia, Babylon, Circe, Dagda, and Eden were dubbed the Pentagon because of their nearly five-pointed arrangement. The planets were hostile: three hosted microbes that manifested in hideous forms on human hosts, while the other two gad only marginally viable ecosystems. The members of the Exodus nevertheless willingly set up camps and began to colonize the five worlds.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;General Kerensky and his second-in-command, General Aaron DeChevilier, realized during their 21-month hournet that their people lacked the cross- section of skills necessary to colonize new worlds. Overloaded with soldiers and military technicians and lacking experienced farmers and a manual-labor force, Kerensky knew that his new society required more members able to handle the non-military aspects of a community. Ironically, the Inner Sphere would face just the opposite problem in the years ahead: a lack of military technicians to fight the long Succession Wars.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Five months after the colonization began, warships intercepted a Rim World merchant JumpShip that was hopelessly off course. The vessel attempted to flee, but surrendered when boarded. The merchant vessel's crew unwillingly joined Kerensky and served as the seed from which would grow the merchants and laborers of Kerensky's new society. Interviews with the crew and information extracted from the ship's computer plainly showed that the general's grim prophecies were already coming true. The Inner Sphere's slide into destructive conflict was accelerating. Many of the Exodus felt more isolated than ever, and allowed General Kerensky great latitude in shaping their society.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The general's answer to the glut of warriors was obvious but subtle. He ordered a controlled demobilization of 75 percent of armed personnel. The mustering-out was not arbitrary, however. Kerensky introduced a series of tests that everyone from the lowliest private to the highest general had to face. The test left only the top soldiers in uniform. Those who failed were given another series of tests to determine where he or she would best fit in the new order. The use of tests was a shrewd move on the general's part, because those who tested out of the military could not blame anyone but themselves.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The demobilization program resulted in a surplus of military hardware. Huge storage caches were constructed to prevent material from falling into unauthorized hands. The Remembrance refers to those depots as "Brian Caches," an obvious reference to the Star League's Castle Brians. These caches were strongly fortified and guarded by the most loyal troops of the Regular Army. Excess naval vessels were mothballed in orbit around distant planets or moons in each inhabited star system.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;General Kerensky's remarkable vision not only foresaw the coming of the Succession Wars, but also the resulting loss of information and technology. In the Inner Sphere, only our Blessed Order was able to preserve this knowledge. In order to prevent this loss among the new colony worlds, he ordered vast libraries of information to be created and stored in the caches. Everyone with technical or scientific skill recorded his knowledge for these libraries as quickly as possible, even when it meant neglecting important expeditions and projects.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The active naval vessels explored the nearby globular cluster that The Remembrance calls "The Kerensky Cluster" or "The Stars of the Protector." Many of the demobilized troops found a place in the Explorer Corps, a quasi- military organization whose sole aim was to explore and exploit the cluster worlds. The best worlds were colonized. Katyusha Kerensky named the most promising world in the cluster Strana Mechty, Russian for "Land of Dreams."<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Though no maps or star charts were made available to me during my stay with the Clans, I was able to learn the names of some of the other worlds discovered in the cluster. They include Ironhold, Shadow, Hector, Gatekeeper, Brim, and Roche. Most of these worlds supported only small farming and mining communities at first. The worlds of the Pentagon remained the centers of development and continue as the heart of Clan society today.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Within a few years, the people of the Exodus had conquered their environments and overcome their lack of civilian skills to become fully functioning societies with individual economies and cultures. The makeshift camps grew into cities. Each planet's economy became self-sufficient, no longer relying on others to supply food and shelter. All the newly settled worlds boasted light industry, and heavy industry was developing quickly.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;General Kerensky was the guiding force behind the progress. Once again taking the title of Protector of the Star League, he led a provisional government that oversaw the five planetary governments. The few references to the general's government call it the Exodus Planetary Council. Some Loremasters refer to it as "The Star League in Exile" as a reminder of their origins and future. As head of the government, the general encouraged large families by offering generous incentives of goods and land. He sought to expand the population base beyond chance decimation by any natural force such as disease. A large population would also have both the training and size to respond to any challenge or threat.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;For a time, the Star League in Exile appeared to be a stunning success. The strong, united people were free and eager to pursue whatever course their believed leader suggested. Sadly, the plague of war racing through the Inner Sphere would soon stir hatreds thought forgotten.<BR>
+<P>   
+<H4>Time of Darkness</H4>
+<P>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Despite the efforts of General Kerensky and his staff, it gradually became obvious that not all was right. discontent among the civilians grew from grumbling about a lack of once-cherished luxuries to full-scale rioting on all five Pentagon worlds. The problem seemed to be linked to the resentment of demobilized soldiers who could not accept their new roles in society. To be treated as just another civilian was not the reward they thought they deserved for their faithful service to the general. These malcontents agitated for the creation of planetary militias in which they felt they would regain pride in their place in society.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Other tensions rose from cultural differences. The population accepted the concept of a unified world view, but cultural differences began reasserting themselves when demobilization broke up the artificial military culture. All the Pentagon worlds became caught up in the unrest because the political and cultural divisions (Hegemony, Capellan, Lyran, Federated, Combine, and League) reemerged after colonies became established. People of common backgrounds gravitated together and eventually began to view those from other societies with increasing suspicion and bigotry. The globular-cluster colonies did not suffer these problems as severely because they were settled by relatively homogenous groups. They were also too busy trying to survive to be concerned about past loyalties.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Eden's advanced industry and large population centers made the planet a natural focal point for the growing tensions. The Remembrance refers to Eden as "the Garden where the seeds/Of our downfall and birth were sheltered." Most of Eden's population had been raised in the Federated Suns or the Capellan Confederation, two societies not know for mutual cooperation.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tensions between the colonists on Eden reached the boiling point 15 years after their arrival at the Pentagon. At first the violence was limited to local riots and minor clashes between villages, but it escalated steadily, even in the face of harsh punishment from the planetary government. After months of bloody, but still sporadic fighting, full-scale rebellion broke out. Several Liao settlements led the fighting, declaring independence and mounting an attack on one of the caches in order to arm themselves with BattleMechs and other weapons.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;General Kerensky sent General DeChevilier and a detachment of troops to put down the rebellion. During the firefight, General DeChevilier was killed in his BattleMech by a fluke rebel hit from a hand-carried missile system. The cache was intact, but the loss of his closest aide and friend was a heavy price for the aging Kerensky to pay.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;By any standards, the general's response to DeChevilier's death was brutal. Citing General Order 137, he ordered the execution of all rebels, ignoring any legal concerns. Whole settlements were razed and their remaining populations dispersed in what became known as the DeChevilier Massacre. However, instead of preventing further trouble, this overreaction only sowed the seeds of further resentment against General Kerensky and the standing military.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;On Babylon, rioting broke out between citizens of Combine and Lyran heritage. Attacks against Exodus government facilities on Arcadia, Circe, and Dagda became common. With blood on their hands from the DeChevilier Massacre, the Regular Army tried to regain moral high ground by obeying orders to quell the violence in an even-handed manner using a minimum of force. Unfortunately, BattleMechs are not effective riot control vehicles. A 'Mech cannot control a crowd without fatalities, so the military's attempts to back off from the level of violence seen in the massacre were unsuccessful. The rioting and attacks continued and news of more massacres was widely publicized. Before long, the military and the Exodus government were universally despised.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Eden erupted in all-out civil war between the former Liao and Davion citizens. On other worlds, rebels successfully secured arms and weapons from military depots and caches. Soon, private armies staffed with soldiers who had been mustered out of the Regular Army controlled key towns and cities on all five worlds.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;General Kerensky, by now more than a hundred years old, had been kept alive only by pushing the limits of Star League medical technology. Deprived of his closest friend and wife, who had died five years earlier from a mysterious fever, the burden of fighting another civil war proved too heavy. While preparing plans for a campaign to secure Eden, General Kerensky suffered a massive heart attack and died at his command post. Most people reacted to the news of the general's passing by igniting further civil unrest rather than mourning.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;With both Kerensky and DeChevilier dead, the military was crippled. The general's designated successor was his son Nicholas, then in command of the 146th Royal BattleMech Division. Though he had the support of most of the Navy and the military units garrisoning the cluster colonies (no more than one or two regiments per colony), the division commanders on the five Pentagon worlds unexpectedly rejected him as a leader, citing his lack of active command experience. In a situation that oddly parallels the start of the Succession Wars, each division commander pressed his claim to take command of the government, just as the Lords of the Inner Sphere sparked the first Succession War. Within a few months, each of the five planets was divided into enclaves of rebellious citizens and armed troops. The situation was ripe for someone to trigger all-out war.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The 146th did not mobilize to enforce Nicholas' right of command. When his officers urged Nicholas to press his claim, he referred to the writings of his father, saying that "individuals stricken with greed, envy, and avarice hiding behind false patriotism and justice cannot be made to change: they must either burn the sickness out of their lives with years of futile fighting, or die a senseless death, as all fools do."<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The young Kerensky saw that the eventual salvation of his people and the preservation of his father's ideals were far more important than fighting a "political squabble." Thus did Nicholas call for his own "Exodus" to the cluster world of Strana Mechty. Kerensky knew that he must save the civilians and scientists so vital to the survival of his people. He issued pleas through the media of all five planets, urging them to join him. For several tense weeks, loyal Navy ships collected those willing to flee, often under the guns of what were now enemy units. The last ship leaving for the cluster marked the exodus of almost 25 percent of the civilian population, including most of the scientific community.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Full-scale wars erupted on all five worlds within three weeks of Nicholas' Exodus. Passage after passage of The Remembrance describes battles that wiped out entire populations. The land was ravaged by the soldiers once considered the best humanity had to offer. Military units loyal to Nicholas resolutely stayed in the cluster, impervious to pleas for assistance, no matter how compelling or desperate. When the Navy withdrew to the cluster, communication between the Pentagon worlds quickly broke down, yet the fighting continued.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This period of unrelenting violence, called the "Exodus Civil Wars," lasted for almost two decades. The men and women on the Pentagon worlds pounded each other back into barbarism. By the time the civil wars finally ended, most technology was destroyed and the harsh environments, once controlled, were killing those few who survived the man-made holocaust.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In stark contrast, Nicholas Kerensky and his followers thrived on Strana Mechty and the other cluster worlds, furthering the technology their brothers and sisters had abandoned in pursuit of pointless battles and foolish wars. Nicholas bided his time.<BR>
+<P>   
+<H4>Origins</H4>
+<P>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nicholas planned the retaking of the Pentagon worlds for 20 years. While he waited, aided by Jennifer Winson, his wife and most trusted confidant, he moved to rid his supporters of the "last vestiges of that contaminated society that gave us such woe." Central to his plan was the complete and total reorganization of his military.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;He declared the traditions of the Regular Army hopelessly trained by its sinful past. He organized his strike force of 800 into 20 "Clans" of 40 warriors each. Gone were the lances, companies, battalions, and regiments favored by the Star League. As their base, the Clans used "Stars" of five MechWarriors each. Two Stars formed a Binary, and four Binaries formed a Cluster. Each Clan was a Cluster, and several Clusters formed a Galaxy. The most reliable evidence indicates that this germinal force contained five Galaxies, but conflicting records place the numbers at three to seven Galaxies. The original 800 warriors proved crucial to the final form of the Clan structure. Star League ranks, and every other aspect of that army glorifying the individual, were replaced by an organization stressing ongoing testing. The new order also stressed that each Clan was a family, a society unto itself. Using BattleMechs from caches on Strana Mechty, Nicolas equipped and trained his army according to his vision.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When the newly formed Clans returned to the worlds of the Pentagon, they found a nightmare situation. From the descriptions of the Loremasters and the intelligence holotapes taken by Nicolas' forces, it is clear that the Exodus Civil War was far more devastating than any of our Succession Wars. The soldiers who survived faced the Clans in barely functional 'Mechs. Even though the rebels on each of the five worlds had numerical superiority, the firepower and reliability of the Clan BattleMechs won the day. Battles were bitterly fought, and many Clan warriors died. Nicholas Kerensky suffered personal losses. In the final battle for Eden, his younger brother Andery was ambushed and killed by five rebel BattleMechs. Within a year, however, the Pentagon worlds were beaten and forced to acknowledge the supremacy of Nicholas and his Clans.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Many of the survivors hailed Nicholas as a savior. His physical appearance, strikingly similar to his father's, added to his mystique. The supplies he distributed freely saved countless lives. The survivors were so grateful to him and so unbalanced by the events of the past 20 years, that they virtually worshipped Nicholas. In fact, they often hailed him as his father, a mistake Nicholas seemed reluctant to correct.<BR>
+<P>   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The Exodus Civil War took a tremendous toll on the populations of the Pentagon worlds. A census taken soon after Nicholas' invasion found that the survivors numbered less than half the population of General Kerensky's Exodus. The war had cost millions of lives.<BR>
+</FONT>
+</TABLE>
+</BODY>
+</HTML></TD>
+  </TR>
+</TABLE>

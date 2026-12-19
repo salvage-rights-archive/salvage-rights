@@ -1,0 +1,574 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=35
+WAYBACK CAPTURE: 20071012185145
+FILE: pages/solaris7/s7_design_battle-armor_35.html
+TITLE: P-class SAR Powered Armor Upgraded
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #35
+MONDAY, MAY 10, 2004
+765 DOWNLOADS
+P-class SAR Powered Armor Upgraded |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Light Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE DECEMBER 27, 3067 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+Type/Model: |
+P-class SAR Powered Armor(Upgrade) (6 Configurations) |
+Tech: |
+Inner Sphere / 3050 |
+Chassis Type: |
+Humanoid, P1A |
+Weight Class: |
+Light Battle Armor (401 - 750 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+32.4 km/h |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Standard |
+Manufacturer:    Paradise Industries
+Location:    Paradise
+Communications System:    TexComm Rover C80
+Targeting & Tracking System: Hawkeye Beta-series
+Overview:
+Paradise was the world where your dreams came true.   Once barren and inhospitable, the world was heavily terraformed during the heyday of the Star League into a lush and beautiful world, more beautiful then the cradle of humanity.   Its location however, in the Deep Periphery kept it off the top-ten resorts, and soon became the prime R&R spot for SLDF crews, Star League R&D personnel, and   Corps of Discovery crews heading into the deep or returning to civilization.   Many of the recreational pursuits however were dangerous, with vacationers becoming lost in the wilderness or injured and unable to make it back to the resorts.   The high mountains and vicious blizzards were the worst, with conventional SAR teams hindered in their duties.   These teams began looking for a way to overcome nature.   Hearing of the SLDF's Nighthawk PA(L) Suits, SAR Team Leaders were eventually able to acquire plans of the suit.   In conjunction with Paradise Industries, the manufacturers of basically everything on Paradise, they were able to create their own Powered Suit for Search And Rescue duties.
+Capabilities:
+The P-class Search And Rescue (SAR) Powered Armor suit is heavier then the SLDF Nighthawk, massing a full 750 kilograms with full kit.   Starting with a Titanium-Aluminum alloy frame, engineers wrapped the design in special myomer fibers for enhanced strength, speed, and agility.   To make the suits generic and allow multiple operators, inflatable bladders line the interior, and can quickly adjust to the size of the operator.   These inflatable bladders also form the innermost layer of the suit, being completely sealed and having the cooling/heating coils and life support/power lines running through it.   The ALL-IN-1 Pack attached to the back includes the jump pack, life support and battery, parafoil, and approximately 200 kg worth of storage for equipment and gear.   The ability to jump ninety meters gives the P-class Suit the ability to leap vertical cliff facings and other obstacles that hinder conventional SAR teams.   The Parafoil allows the suit to make safer high altitude or orbital drops, allowing the P-class Suit to be dropped right in on the target and not cross treacherous land.   The P-class Suit carries enough power for twenty-fours of operation, while there is enough life-support for twelve hours.   Both feature quick-change abilities, and can be done by the operator in under five minutes.   A filter in the helmet allows the operator to use the basic atmosphere of the planet, while two additional universal couplings can extend the battery and life support.   For protection against the elements native life, and unforseen accidents, the P-class Suit was sheathed in Cerramic/Kevlar plates over the myomer muscle.   Each arm ends in a modular equipment adapator, designed to accept everything the SAR team member could need.   When no tools or attachments are used, the ends can be irised open and allow the operator to use his basic armored gloved hands.   Attachments include basic strength-enhanced manipulators, claws, drills, winches, saws, cutters, extinguishers, with more being developed.   The suit features build in pockets with optional hardshell inserts over upper and lower body, legs, and upper arms for an additional fifty-five kilograms of gear.   The helmet features a multi-spectrum MagnaLite Search Light capable of illuminating up to 270 meters.   SAR Teams required that the suit be extremely modular, and so additional options are available.   These include additional armor plates, cutting torches attached to the arms, various sensors for increased detection and sensitivity, and additional life support and battery power.
+Variants:
+The Upgraded P-class, while virtually identical to the original externally, uses new techniques learned through the process of development, to create a much better suit underneath.   The boots have been retreaded, offering better traction.   They also have build-in retractable 10cm spikes, allowing for a good solid anchor on all but the hardest of surfaces.   Each gauntlet has been redesigned, the Modular Equipment Adapter build around the glove, with the operator switching manipulators much like putting on a pair of gloves.   Each gauntlet also features a row of retractable spikes, which have proven useful in climbing.   New innovative features include the hydro-reclaimation 300r, which absorbs the operators bodily fluids, and purifies it for two purposes.   The first sets aside a portion bladders for the user to drink, giving an "unlimited" supply of fresh water.   The second uses the remaining water as a source of energy.   The suit also features built in rechargers, which work off the wearers own motions.   This results in very little power drain on the suit, so that even though the Battery is rated for only twenty-four hours, a skilled operator can make it last for a full week.   Eyebolts have been built in around the waist and shoulders, for securing rope while the upper back of the armor features a rescue handle, should another P-class operator need to drag out a fallen comrade.   The suit also features the lifeline, which allows a P-class to share its power and life support with another suit.   The final addition is the use of a built in solar recharger.   Deployed on the upper torso or backpack, the collection panels can be detached and placed up to three meters away using a power cable.
+Deployment
+First seen and used on Paradise, the P-class Suit was soon exported to various other worlds such as New Siberia for SAR duty.   P-class Suits were also being purchased by Corps of Discovery teams, as their versatility was a boon to the explorers.
+Configuration: |
+[Base] |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Light Class Humanoid |
+0 |
+100 |
+Motive System: |
+Ground Movement (3 MP) |
+0 |
+60 |
+|
+Jump Jets (3 MP) |
+0 |
+75 |
+|
+Parafoil (Body) |
+1 |
+35 |
+Armor Type: |
+4 Points Standard |
+0 |
+200 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Modular Equipment Adapter |
+2 |
+10 |
+Right Arm: |
+Modular Equipment Adapter |
+2 |
+10 |
+Fixed Weapons & Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Searchlight |
+Body |
+|
+1 |
+5 |
+|
+Mission Equipment Compartment |
+Body |
+|
+1 |
+0 |
+|
+TOTALS: |
+|
+|
+7 |
+495 |
+|
+Slots & Mass Available for Configurations: |
+|
+|
+1 |
+255 |
+|
+Configuration: |
+Prototype |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Manipulators: |
+|
+|
+|
+255 |
+|
+Left Arm: |
+Armored Glove |
+|
+0 |
+0 |
+|
+Right Arm: |
+Armored Glove |
+|
+0 |
+0 |
+|
+Mission Equipment (255kg Capy) |
+Body |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+7 |
+495 |
+|
+Slots & Mass Left: |
+|
+|
+1 |
+255 |
+|
+Calculated Factors: |
+Total Cost: |
+318,500 C-Bills |
+Battle Value: |
+11 (44 for 4) |
+Cost per BV: |
+28,955 |
+Weapon Value: |
+3 (Ratio=.27) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 0,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 5/6/5/5,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 0,   Target Size Modifier: 0 |
+|
+Movement Modifiers: Walking: +4, Running: +8, Sprinting: +12 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +2,   DEX: +1,   RFL: 0 |
+|
+Equipment Rating: E/D/E |
+Configuration: |
+Battle Claws |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Manipulators: |
+|
+|
+|
+255 |
+|
+Left Arm: |
+Battle Claw |
+|
+0 |
+15 |
+|
+Right Arm: |
+Battle Claw |
+|
+0 |
+15 |
+|
+Mission Equipment (225kg Capy) |
+Body |
+|
+0 |
+15 |
+|
+TOTALS: |
+|
+|
+7 |
+525 |
+|
+Slots & Mass Left: |
+|
+|
+1 |
+225 |
+|
+Calculated Factors: |
+Total Cost: |
+333,500 C-Bills |
+Battle Value: |
+11 (44 for 4) |
+Cost per BV: |
+30,318 |
+Weapon Value: |
+3 (Ratio=.27) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 0,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 5/6/5/5,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 1,   Target Size Modifier: 0 |
+|
+Movement Modifiers: Walking: +4, Running: +8, Sprinting: +12 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +2,   DEX: -1,   RFL: 0 |
+|
+Equipment Rating: E/D/E |
+Configuration: |
+Industrial Drill |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Manipulators: |
+|
+|
+|
+225 |
+|
+Left Arm: |
+Armored Glove |
+|
+0 |
+0 |
+|
+Right Arm: |
+Industrial Drill |
+|
+0 |
+30 |
+|
+Mission Equipment (225kg Capy) |
+Body |
+|
+0 |
+30 |
+|
+TOTALS: |
+|
+|
+7 |
+525 |
+|
+Slots & Mass Left: |
+|
+|
+1 |
+225 |
+|
+Calculated Factors: |
+Total Cost: |
+318,500 C-Bills |
+Battle Value: |
+11 (44 for 4) |
+Cost per BV: |
+28,955 |
+Weapon Value: |
+0 (Ratio=.00) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 0,   Specials: car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 5/6/5/5,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 0,   Target Size Modifier: 0 |
+|
+Movement Modifiers: Walking: +4, Running: +8, Sprinting: +12 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +3,   DEX: -4,   RFL: 0 |
+|
+Equipment Rating: E/D/E |
+Configuration: |
+Cargo Lifters |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Manipulators: |
+|
+|
+|
+225 |
+|
+Left Arm: |
+Cargo Lifter |
+|
+0 |
+30 |
+|
+Right Arm: |
+Cargo Lifter |
+|
+0 |
+30 |
+|
+|
+(0.5 Tons Capacity Total for both manipulators) |
+|
+0 |
+30 |
+|
+Mission Equipment (195kg Capy) |
+Body |
+|
+0 |
+30 |
+|
+TOTALS: |
+|
+|
+7 |
+555 |
+|
+Slots & Mass Left: |
+|
+|
+1 |
+195 |
+|
+Calculated Factors: |
+Total Cost: |
+314,500 C-Bills |
+Battle Value: |
+11 (44 for 4) |
+Cost per BV: |
+28,591 |
+Weapon Value: |
+0 (Ratio=.00) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 0,   Specials: car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 5/6/5/5,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 0,   Target Size Modifier: 0 |
+|
+Movement Modifiers: Walking: +2, Running/Sprinting: Not Possible
+|
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +7,   DEX: -3,   RFL: -2 |
+|
+Equipment Rating: E/D/E |
+Configuration: |
+Basic Manipulators |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Manipulators: |
+|
+|
+|
+195 |
+|
+Left Arm: |
+Basic Manipulator |
+|
+0 |
+0 |
+|
+Right Arm: |
+Basic Manipulator |
+|
+0 |
+0 |
+|
+Mission Equipment (255kg Capy) |
+Body |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+7 |
+495 |
+|
+Slots & Mass Left: |
+|
+|
+1 |
+255 |
+|
+Calculated Factors: |
+Total Cost: |
+323,500 C-Bills |
+Battle Value: |
+11 (44 for 4) |
+Cost per BV: |
+29,409 |
+Weapon Value: |
+3 (Ratio=.27) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 0,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 5/6/5/5,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 1,   Target Size Modifier: 0 |
+|
+Movement Modifiers: Walking: +4, Running: +8, Sprinting: +12 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +2,   DEX: 0,   RFL: 0 |
+|
+Equipment Rating: E/D/E |
+Configuration: |
+Drill/Battle Claw |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Manipulators: |
+|
+|
+|
+255 |
+|
+Left Arm: |
+Battle Claw |
+|
+0 |
+15 |
+|
+Right Arm: |
+Industrial Drill |
+|
+0 |
+30 |
+|
+Mission Equipment (210kg Capy) |
+Body |
+|
+0 |
+30 |
+|
+TOTALS: |
+|
+|
+7 |
+540 |
+|
+Slots & Mass Left: |
+|
+|
+1 |
+210 |
+|
+Calculated Factors: |
+Total Cost: |
+326,000 C-Bills |
+Battle Value: |
+11 (44 for 4) |
+Cost per BV: |
+29,636 |
+Weapon Value: |
+3 (Ratio=.27) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 0,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 5/6/5/5,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 1,   Target Size Modifier: 0 |
+|
+Movement Modifiers: Walking: +4, Running: +8, Sprinting: +12 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +3,   DEX: -4,   RFL: 0 |
+|
+Equipment Rating: E/D/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Spectre |
+0 |
+9/2/2004 |
+|
+WOOOOOOOOOOOOOOOOOW. |
+|

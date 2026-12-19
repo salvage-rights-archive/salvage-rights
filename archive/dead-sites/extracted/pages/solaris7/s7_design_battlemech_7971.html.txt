@@ -1,0 +1,490 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7971
+WAYBACK CAPTURE: 20071014041304
+FILE: pages/solaris7/s7_design_battlemech_7971.html
+TITLE: Golem Omni
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7971
+WEDNESDAY, FEBRUARY 28, 2007
+UPDATE: 3/1/2007
+74 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7971]
+|
+Golem Omni |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE SEPTEMBER 19, 3063 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Light 275 |
+12T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+11 [22] |
+1T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+5.5 |
+11.5 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+29/6 |
+L/R Torso |
+13 |
+20/6 |
+L/R Arm |
+9 |
+18 |
+L/R Leg |
+13 |
+26 |
+|
+|
+Primary |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Laser |
+CT |
+2 |
+5 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Streak SRM-6 |
+LT |
+2 |
+4.5 |
+1 |
+Streak SRM-6 |
+RT |
+2 |
+4.5 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Ammo (Streak SRM-6) 15 |
+LT |
+1 |
+1 |
+1 |
+Ammo (Streak SRM-6) 15 |
+RT |
+1 |
+1 |
+|
+Totals |
+|
+12 |
+19 |
+Alternate A |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LRM-20 |
+LT |
+5 |
+10 |
+1 |
+Artemis IV FCS |
+LT |
+1 |
+1 |
+1 |
+ER Medium Laser |
+CT |
+1 |
+1 |
+1 |
+ER Medium Laser |
+LT |
+1 |
+1 |
+1 |
+ER Medium Laser |
+RT |
+1 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+2 |
+Ammo (LRM-20) 6 |
+LT |
+1 |
+2 |
+2 |
+Ammo (LRM-20) 6 |
+RT |
+1 |
+2 |
+|
+Totals |
+|
+13 |
+19 |
+Alternate B |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Autocannon/10 |
+RT |
+7 |
+12 |
+1 |
+Medium Pulse Laser |
+CT |
+1 |
+2 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Ammo (Autocannon/10) 10 |
+RT |
+1 |
+1 |
+1 |
+Ammo (Autocannon/10) 10 |
+LT |
+1 |
+1 |
+|
+Totals |
+|
+16 |
+19 |
+Alternate C |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Light Gauss Rifle |
+LT |
+5 |
+12 |
+2 |
+Ammo (Light Gauss Rifle) 16 |
+LT |
+2 |
+2 |
+1 |
+LRM-5 |
+CT |
+1 |
+2 |
+1 |
+Ammo (LRM-5) 24 |
+RT |
+1 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Artemis IV FCS |
+CT |
+1 |
+1 |
+|
+Totals |
+|
+12 |
+19 |
+Alternate D |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+RT |
+3 |
+7 |
+1 |
+Autocannon/5 |
+LT |
+4 |
+8 |
+1 |
+ER Medium Laser |
+CT |
+1 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Ammo (Autocannon/5) 20 |
+LT |
+1 |
+1 |
+1 |
+Ammo (Autocannon/5) 20 |
+RT |
+1 |
+1 |
+|
+Totals |
+|
+12 |
+19 |
+Alternate M |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LRM-10 |
+LT |
+2 |
+5 |
+1 |
+LRM-10 |
+RT |
+2 |
+5 |
+1 |
+ER Medium Laser |
+CT |
+1 |
+1 |
+1 |
+ER Medium Laser |
+LT |
+1 |
+1 |
+1 |
+ER Medium Laser |
+RT |
+1 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+2 |
+ER Small Laser |
+LA |
+1 |
+1 |
+2 |
+ER Small Laser |
+RA |
+1 |
+1 |
+1 |
+Ammo (LRM-10) 12 |
+LT |
+1 |
+1 |
+1 |
+Ammo (LRM-10) 12 |
+RT |
+1 |
+1 |
+1 |
+Artemis IV FCS |
+CT |
+1 |
+1 |
+|
+Totals |
+|
+14 |
+19 |
+Overview: |
+Meant as a omni with no specific purpose the Golem is a relativley new mech with no specific purpose or goal. made orginally to do a series of tasks eith no real acoplishments the Golem was then decided to make it a omni with a specific goal of attack of defense depending on the variant that is presented to the Pilot of the Golem. it is also a notoriously powerful mech in most situations where it is commonly a strong mech able to take a beating while able to dish out alot of damge.
+|
+Capabilities: |
+being a relativley agile Omni it has a good amount of armor to suit it in major combat situations that require assault. it is also able to outrun alot of mech that try to pursuit it it is widley used as a  anti elemental/anti light mech where it arnament allows it to be able to allow maximum damage.
+|
+Configuration / Variants: |
+being a omni the Golem has 5 variants for the Omni. all variants haves strongpoint like long range, middle range, and short range depending on the mission
+|
+Battle History: |
+it is a relativley succesful mech being able to be a great middle attack range mech with attitude. it is also a great urban fighter for the short range variants.
+|
+Deployment: |
+due to the relative new reports not alot is known about this mech apart from it is produced by the draconis combine and house steiner. Picture by: Madlizardx |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+3/4/2007 |
+|
+I do agree with Outlaw, although the 'Mech is quite interesting, it has a few weaknesses or strange things about it.
+You do not need double CASE for all your configurations (Primary, A in some cases and M being the only ones that would need it). You should add a little more armor to your base configuration and reduce a little bit the weapon load.
+Also variant M is not legal as you need Artemis IV for all systems able to use it (meaning it is too heavy by one ton).
+Some configurations are strange but good work well in combat and are like "cheap" versions of more classical ones. What you are missing is an AC/20 version (the close combat killer).
+Nice job. |
+Outlaw |
+0 |
+3/1/2007 |
+|
+Just a few points.
+How does a Kurita 'Mech have a light engine and a light gauss rifle? Also as a Kurita design I would expect to see a variant with MRM's or a c3 slave(not a big deal tho). The weapon selection seems a bit odd in that where you can get away with using lvl2 you use lvl1. I can see that if you were intending a 'Mech with the versatility of an omni with out the price tag. A little more fluff about it would be good.
+Having said that I think it has the potential to be a solid medium weight machine, just needs a bit of tweaking. |
+|

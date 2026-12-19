@@ -1,0 +1,257 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=543
+WAYBACK CAPTURE: 20050507065506
+FILE: pages/solaris7/s7_design_vehicle_543.html
+TITLE: Alexander WCT-39
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #543
+WEDNESDAY, FEBRUARY 09, 2005
+51 DOWNLOADS
+Alexander WCT-39 |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Wheeled |
+Tonnage: |
+35 Tons |
+Designer: |
+Enigma |
+Armory: |
+Armington Munitions |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE MARCH 6, 3060 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+AlexanderWCT-39
+VEHICLE CONSTRUCTION REPORT
+Vehicle: |
+Alexander WCT-39 |
+Tech Base: |
+Inner Sphere - Level 2 |
+Chassis Design: |
+Wheeled |
+Vehicle Mass: |
+35 tons |
+|
+Engine: |
+155 Vault Fuscore 155 Fusion |
+Vehicle Movement: |
+Cruise Speed: |
+54 km/h |
+Flank Speed: |
+86.4 km/h |
+Armour Type: |
+Armington Bastion Light Standard w/CASE |
+Armament:
+1x BGK Command Centre Basic Mobile HQ
+1x Intel Guardian ECM Suite
+2x Armington Onager V LRM 5
+2x Armington Falconet Machine Gun
+1x Armington 250MJP Infernous Medium Pulse Laser
+Manufacturer:    Armington Munitions
+Location:    Armington
+Communications System:    BGK Hermes Command Link
+Targeting & Tracking System: BGK TargiTrack Truesight
+OVERVIEW:
+The problem that faces most militia commanders is that they lack the
+ability to co-ordinate thier attacks. This leads to the piece meal
+destruction of thier forces by more organized troops. Armington
+Munitions decided to bolster thier planets own militia by creating a
+command tank for thier forces. Thus was born the Alexander. The
+Alexander command tank lacks the firepower of a main battle tank,
+but then again it is not meant to stand in battle.
+CAPABILITITES:
+The center point to this tank is the basic command module. Capable
+of directing and communicating with up to a battalion sized unit, this is
+the brain of any millitary force. The command center allows for field
+commanders to co-ordinate attacks and share resources to win
+battles.
+The weapons mounted on the Alexander allow for only token
+resistance. The LRM racks on the turret allow for indirect fire support
+and 360 degree field of fire. The two machine guns, one nounted on
+the turret and the other on the front glacius, are used in the old fashion
+as co-axial machine guns on other tanks. This means they are used
+to clear infantry off of other vehicles, as the machine guns are more
+dangerous to infantry than armor vehicles. Finailly it mounts the new
+pulse laser in the froont. This is controlled by the driver to clear a path
+through small debris fields.
+The Alexander mounts an six and a half tons of armor that is spread
+almost evenly over the tank. The designers thought that in built up
+terrain and in close quarters, the more even the armor distribution the
+better the survival of the tank. The turret mounts the least amount of
+the armor. To protect the crew form ammo explosions the tank mounts
+the case system to eject the exploding ammo. Durnig field trials, at
+least one tank became disabled due to a premature case explosion.
+Luckily the tank crew and command staff were uninjured.
+Another feature of the Alexander is the somewhat high wheel base.
+As most battle grounds become littered with the debris of the conflict,
+the main roads soon become impassable. The Alexanders high wheel
+base allow the tank to proceed where others may falter. An
+unexpected surprise to hieghtening the wheelbase, is the effect of
+land mines against the tank. The explosion from land mines does less
+damage to the tank due the high wheel base. After careful research,
+the developers found that troops from South Africa in the 20th century
+did the same thing to thier tanks when fighting was fierce there.
+DEPLOYMENT:
+Currently the Alexander is being sold to all customers who can afford
+the 1,051,821 C bill cost. The local militia of Armington recieved the
+first six of the vehicles at no expense. The Armington Munitions public
+relations branch is hoping to drum up business with other militia
+commanders and nobilities.
+VARIANTS:
+Currently there are no standard production variants being produced.
+Local rumours around the production lines speak of a dedicated air
+controll version of the tank and a marine anphibious version. Wether
+or not these roumors are true or just wishful thinking has yet to be seen
+. The main line producing the Alexander can maintain a production of
+eight of these vehicle per month.
+NOTABLE CREW/VEHICLE:
+No notable crews or battles to report. Due to the nature of these
+tanks, and the expense of the tanks, this is not strange or un
+expected.
+Type/Model: |
+Alexander WCT-39 |
+Mass: |
+35 tons |
+Vehicle Details: |
+|
+Crits |
+Mass |
+Internal Structure: |
+20 |
+0 |
+3.5 |
+Engine: |
+155 Fusion |
+0 |
+8.5 |
+Engine Shielding: |
+|
+0 |
+3 |
+Cruise: |
+5 MP |
+|
+|
+Flank: |
+8 MP |
+|
+|
+Heat Sinks: |
+10 |
+0 |
+0 |
+Cockpit and Controls: |
+|
+0 |
+2 |
+Vehicle Crew: |
+3 |
+0 |
+0 |
+Turret Equipment: |
+|
+0 |
+0.5 |
+|
+|
+|
+|
+Armor: |
+104 points Standard |
+0 |
+6.5 |
+|
+|
+I.S |
+Armor |
+|
+Front: |
+4 |
+21 |
+|
+Left / Right: |
+4 / 4 |
+21 / 21 |
+|
+Rear: |
+4 |
+21 |
+|
+Turret |
+4 |
+20 |
+Weapons and Equipment: |
+Loc |
+Heat |
+Shots |
+Slots |
+Mass |
+1 Basic Mobile HQ |
+Rear |
+0 |
+N/A |
+1 |
+3 |
+1 Guardian ECM Suite |
+Front |
+0 |
+N/A |
+1 |
+1.5 |
+2 LRM 5 |
+Turret |
+0 |
+24 |
+3 |
+5 |
+1 Machine Gun |
+Turret |
+0 |
+100 |
+2 |
+1 |
+1 Machine Gun |
+Front |
+0 |
+100 |
+2 |
+1 |
+1 Medium Pulse Laser |
+Front |
+4 |
+N/A |
+1 |
+2 |
+C.A.S.E |
+Body |
+0 |
+N/A |
+1 |
+0.5 |
+|
+|
+|
+|
+|
+|
+Crits and Tons Left: |
+|
+|
+|
+1 |
+0 |
+Vehicle Cost: |
+1,051,821 C-Bills
+Battle Value: |
+372 |
+|
+|
+|
+|
+|

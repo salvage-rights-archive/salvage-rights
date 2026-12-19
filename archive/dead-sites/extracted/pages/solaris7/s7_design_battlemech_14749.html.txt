@@ -1,0 +1,244 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=14749
+WAYBACK CAPTURE: 20101217173846
+FILE: pages/solaris7/s7_design_battlemech_14749.html
+TITLE: Terror Santo TS-001
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14749
+TUESDAY, DECEMBER 14, 2010
+123 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14749 ]
+Terror Santo TS-001
+Level: Custom Level 2 / 3075
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 70 Tons
+Designer: lucho
+Armory: Ill Will Incorporated
+Terror Santo SSW (Solaris Skunk Werks) File
+Faction Availability
+Terror Santo TS-001
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3069 |
+Extinct By: |
+Never |
+Chassis: |
+Alshain Lite Endo-Steel |
+Power Plant: |
+VOX Loctite 280 Compact Fusion Engine |
+Cruising Speed: |
+43.2 km/h (54 km/h) |
+Maximum Speed: |
+64.8 km/h (86.4 km/h) |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+New Samarkand Elite Stealth Armor |
+Armament: |
+1 Victory Blast Furnace Plasma Rifle |
+2 Victory 25E ER Medium Lasers |
+3 Victory 23R Medium Lasers |
+2 ChrisComp 32 Small Lasers |
+1 Zippo Flamer |
+1 New Samarkand Nimbus Guardian ECM Suite |
+Manufacturer: |
+Victory Industries |
+Primary Factory: |
+Marduk |
+Communications System: |
+Sipher BattleCom |
+Targeting and Tracking System: |
+Matabushi Sentinel |
+Overview
+"Caution in the quiet
+Summer twilight. War is peace
+When enemies rest."
+The chaos of the civil war that had engulfed the two halves of the former Federated Commonwealth brought with it repercussions beyond the nation's borders. Indeed, the tumult has resulted in a bonanza of pilfered data within the intelligence community. The Word of Blake is the best known example of this, alongside the notorious case of mutual accusations between the Wolf's Dragoons and the Lyran Alliance. Far from the scrutiny of those cases lies the work of the ever-vigilant metsuke. Concerned about the instability and volatility on his very doorstep the Coordinator of the Draconis Combine authorized several covert operations by the ISF as a precautionary measure. The success of this work led to what some in the DCMS saw as a trump card in the increasingly likely possibility of renewed hostilities. This would prove fortuitous, as no one could predict the apocalypse that mankind would see itself thrust into a mere handful of years after.
+The resulting heavy mech was never intended to serve as a front-line unit. This may sound odd coming from a society that hinges on supporting its noble samurai, but it nevertheless reflects the reality of modern warfare. Its mission is that of assassin, supporting the main body from the shadows. As a corollary, the mech also represents an attempt by the DCMS to resurrect the SLDF concept of a headhunter mech. Like its ancestor the Exterminator the mech can be deployed behind enemy lines to rapidly eliminate key enemy elements. Unlike its ancestor, the TS can draw on the rich body of hard-won lessons that doomed the headhunter tactical doctrine in the first place. Given a free hand by the Gunji-no-Kanrei himself to seek new equipment, The DEST commanders knew exactly what they wanted, and how to get it.
+Capabilities
+"In the bright sunshine
+One should fear small spiders. Death's
+agents may not be big."
+--attributed to Roweena Kurita
+With the specifications coming directly from DEST units, the TS series is tailor-made for the elite commandos. Fast, agile and precise, yet easy to manufacture, the Terror Santo weighs in at seventy tons, comparable to many front-line machines, but it's advanced design and efficient use of internal space is reflected in the mech's squat and compact profile. Standing more than a meter less than mechs of comparable weight, the TS class is frequently misidentified as a medium mech. Such deception can lead careless mechwarriors to dismiss the threat. The new Loctite class of fusion engine gives the mech a speed equal to mechs in its weight class despite presenting a greatly reduced cross-section; although heavier than normal engines of the same output, the VOX Loctite is far more rugged and easier to maintain in the field while still offering far less of a target for any yellow birds it may face. Likewise, the new Loctite series of gyroscopes boasts a much improved survivability through the use of more robust flywheels and multiple redundancies of the major components. Surrounding the engine and gyro compartments is an advanced chassis that consists of an endo-steel skeleton and the recently acquired stealth armor. The result of an infiltration of the Earthwerks offices on Keystone, the new stealth armor is linked to the New Samarkand Nimbus electronic warfare suite to render the entire mech virtually invisible to enemy sensors. The near-nullification of the mech's effective attack surface across the entire range of modern sensors by way of manipulating the unit's EM signature is something of a two-edged sword; the primary drawback to the system is the elevated thermal footprint that results from the internal IR baffles which forced the engineers to mount an additional heatsink in the superstructure. Seeing opportunity in the midst of adversity, the design team turned the armor's chief limitation into an advantage and incorporated triple strength myomer fibers into the frame, further boosting the mech's performance profile. Scales of the Dragon covering a heart of hard iron and steel sinew, the TS series is literally a holy terror to be unleashed upon the enemies of the Dragon.
+The Arm of the Dragon starts with its claws; when compared to the revolutionary chassis the weapon suite is a fluid blend of proven technologies and cutting edge technologies. Wisdom learned from previous ordeals and coupled with new ideas, young and old alike are included. The recently introduced Victory Blast Furnace Plasma Rifle, backed by an array of small- and medium-bore lasers, forms the mech's offensive capability. Acquired by the metsuke operating in the Capellan Confederation, the Plasma Rifle is a dual-purpose weapon, using a jet of ionized plasma to literally incinerate targets. Although somewhat short-ranged and only carrying twenty shots in its magazine, the Rifle is accompanied by a head-mounted Zippo Flamer, making the mech horrifically effective against conventional units. Cleansing fire and righteous light working in tandem, the lasers are a tried-and-true support to the Plasma Rifle, similar to other heavy mechs. The differential in this case however, comes from the fruits of extended work by the ISF resources at the NAIS. Based on covertly obtained copies of the institute's research, Combine scientists have completed production-quality copies of the NAIS targeting module. This gives the array of weapons a superior degree of efficiency, and a mission preparedness far beyond the old Exterminator's profile. Boasting pinpoint accuracy backed by a winning combination of mobility and ruggedness, the Terror Santo is the resolute and relentless enforcer of the unbending will of the Dragon.
+Battle History
+"Tearing through the void
+Prepared for the Yellow Bird
+Expect victory."
+--Hohiro Kurita, 1 May, 3068
+Serving as the weapon of choice for DEST the Terror Santo, like the Kage armor, has acquired a nasty reputation due to the nature of the missions they perform. As a tool of the assassin and not of the samurai, the world of covert operations is not pretty, nor is it forgiving. First deployed discretely among several trusted regiments that have historically relied on DEST teams, the Terror Santo first saw action against dohi forces on Luthien. Totally unprepared to deal with headhunter-type missions, the Kokuryu-kai units lost several high-ranking officers before formulating a response. Nowhere was this more evident than in late 3069: among the ruins on Tokyo island, pairs of the Terror Santo were inserted behind dohi battle lines along with teams of Kage battlearmor, where the mechs and infantry quickly denuded the traitors of support units. This tactic would be repeated on Dieron, where strike teams attached to the Third and Eighth Dieron Regulars used the heavy mech and light battlesuits to provoke chaos among the Blakist formations at the base of Mt. Shanyu, devastating the command & communication networks and allowing the Combine forces to ultimately retake Fortress Dieron.
+Technology Base: |
+Inner Sphere |
+70.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+15,015,307 C-Bills |
+BV2: |
+2,221 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Endo-Steel |
+3.50 |
+Internal Locations: 4 LT, 5 RT, 4 LA, 1 RA |
+Engine: |
+280 |
+Compact Fusion Engine |
+24.00 |
+Walking MP: |
+4 (5) |
+Running MP: |
+6 (8) |
+Jumping MP: |
+0 |
+Heat Sinks: |
+11 (22) - Double (11 in engine) |
+1.00 |
+Gyro: |
+Heavy-Duty |
+6.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+TSM Locations: 2 LT, 2 RT, 1 LA, 1 RA |
+Armor: |
+208 points - Stealth Armor |
+13.00 |
+Armor Locations: 2 LT, 2 RT, 2 LA, 2 RA, 2 LL, 2 RL |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+22 |
+32 |
+Center Torso (rear): |
+|
+9 |
+R/L Torso: |
+15 |
+22 |
+R/L Torso (rear): |
+|
+8 |
+R/L Arm: |
+11 |
+22 |
+R/L Leg: |
+15 |
+27 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Plasma Rifle |
+RA |
+10 |
+2 |
+6.00 |
+Guardian ECM Suite |
+RT |
+0 |
+2 |
+1.50 |
+Small Laser |
+RT |
+1 |
+1 |
+0.50 |
+Small Laser |
+LT |
+1 |
+1 |
+0.50 |
+Targeting Computer |
+LT |
+-- |
+3 |
+3.00 |
+2 ER Medium Lasers |
+CT |
+10 |
+2 |
+2.00 |
+3 Medium Lasers |
+CT |
+9 |
+3 |
+3.00 |
+Flamer |
+HD |
+3 |
+1 |
+1.00 |
+@Plasma Rifle (20) |
+RA |
+-- |
+2 |
+2.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 22 |
+4 |
+3 |
+3 |
+0 |
+0 |
+3 |
+1 |
+Structure: 7 |
+|
+Special Abilities: TSM, ECM, STL, ENE, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+12/16/2010
+Warlock
+I like the mech and its weapons lay out, would be deadly as a city fighter, and some great fluff.
+But i would not use it as a headhunter mech,( out side a city any way ) as it is missing the "one shot, one kill" weapon you would expect to be on a heavy mech.Maybe switch out the plasma rifle for a heavy PPC and some heatsinks, am no expert on TSM so dont know how these changes will effect it.
+12/15/2010
+KlavoHunter
+Somehow I find it a little hard for the Combine to field a physical 'Mech without a Sword, but this is a fine example of a Stealth Mugger, playing unfair close up in one's face.
+12/15/2010
+Ice Hellion
+Grimnahr is right, the best way to eliminate a commander is a precise heavy shot, something your 'Mech is not really able to do.
+However I like the overall concept and fluff.
+Good job.
+12/15/2010
+4   Grimnahr
+Very nice should do good ..and follows the headhunter's of the past... but i always thought if your going after a commander in a mech you need a really big gun to take down the guy in that really big mech . but that's just me. but this is really nice would make a great raider mech
+12/14/2010
+5   Warhawk
+A very nice design. Great fluff and the quotations were just the best part of reading about the 'Mech.
+Only real complaint is that you're relying on an ammunition based weapon for the TSM system, which aside from that is very easy to get to the +9 and very able to stay there for the added speed and combat ability. Perhaps a Snubby instead and a Sword (spare tonnage would be a bit tough to find for it, maybe a retractable blade instead).
+Still, great fluff and that alone gives the high score.
+Design Updated on 12/14/2010 6:49:20 PM
+Design Updated on 12/14/2010 6:41:22 PM

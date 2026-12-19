@@ -1,0 +1,235 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8998
+WAYBACK CAPTURE: 20071014093742
+FILE: pages/solaris7/s7_design_battlemech_8998.html
+TITLE: Golem GL-1GECX
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8998
+THURSDAY, SEPTEMBER 20, 2007
+UPDATE: 9/27/2007
+49 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8998]
+|
+Golem GL-1GECX |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Clan Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Cowboy |
+Armory: |
+Garrett-Ericson |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+Clan Wolf in Exile |
+Clan |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE APRIL 7, 3063 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+C Double Heat Sinks: |
+17 [34] |
+7T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+10 |
+19 |
+Head |
+3 |
+9 |
+Center Torso |
+31 |
+48/14 |
+L/R Torso |
+21 |
+29/12 |
+L/R Arm |
+17 |
+33 |
+L/R Leg |
+21 |
+41 |
+|
+|
+Standard |
+Battle Value: |
+2328 |
+|
+C-Bill Cost: |
+11,766,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C LB 20-X AC |
+LT |
+9 |
+12 |
+3 |
+Ammo (LB 20-X AC) 5 |
+LT |
+3 |
+3 |
+1 |
+C LB 10-X AC |
+RT |
+5 |
+10 |
+2 |
+Ammo (LB 10-X AC) 10 |
+RT |
+2 |
+2 |
+1 |
+C Large Pulse Laser |
+LA |
+2 |
+6 |
+2 |
+C Medium Pulse Laser |
+RA |
+2 |
+4 |
+2 |
+C Medium Pulse Laser |
+RT |
+2 |
+4 |
+1 |
+C Medium Pulse Laser |
+CT |
+1 |
+2 |
+1 |
+Ammo (LB 20-X AC) 5 |
+CT |
+1 |
+1 |
+1 |
+C Double Heat Sink |
+RL |
+2 |
+1 |
+1 |
+C Double Heat Sink |
+LA |
+2 |
+1 |
+1 |
+C Double Heat Sink |
+LL |
+2 |
+1 |
+1 |
+C Double Heat Sink |
+RT |
+2 |
+1 |
+1 |
+C Double Heat Sink |
+RA |
+2 |
+1 |
+|
+Totals |
+|
+44 |
+44 |
+Overview: |
+While we had done redesigns on clan battlemechs before, this was the first battlemech built from the ground up at our "clan division" factory. Commissioned by Kahn Phelan Ward of clan wolf in Exhile because he wanted a brand new assault battlemech. Something to show the Surperiority of Clan Wolf in Exhile in the field. It was a daunting order and one we could not have completed without the help of his own technician caste, and some very influential pieces of technology, which we are under contract not to share with the innersphere.
+|
+Capabilities: |
+With only four tons of ammunition for the massive LB20X autocannon, and two tons for the slightly smaller LB10X Autocannon. We do realize this battlemech relies heavily on ammuntion. But, our "fail safe" (as it were) is the array of pulse laser technology. Which takes quite a bit of bite out of the design, but still allows it to function with deadly accuracy at close to medium range, with no ammunition expenditure.
+While being able to only fire the massive LB20 X for a sustained one and a half minutes we feel that does not subtract from the deadliness of the design. While we may not be able to fire sustained bursts of the LBX20 the ability to bring a weapon that massive to bear is something that can not be overlooked.
+Primarily this design is meant to make use of the much less ammunition dependant LB10X AC, and the array of Pulse Lasers that can fire almost constantly with out having to worry about expending too much heat. However, once in short to medium range bringing to bear the LB20X even once is enough to quickly fell most enemies.
+|
+Configuration / Variants: |
+Our regular Garrett-Ericson Factory located on Lihue has already began production of the GL-2GE Golem. Which has a much more innersphere feel than this battlemech. |
+Battle History: |
+There is no recorded battlehistory for this design at the present movment. |
+Deployment: |
+As with most of our collaboration with Clan wolf in Exhile Scientists, we do not know how this battlemech will be deployed in future Wolf in Exhile movements. We only know that Phelan Ward himself placed an order for 30 of these designs after he originally saw our design schematic. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Cowboy |
+0 |
+9/29/2007 |
+|
+Thank you for all your reviews. I have indeed fixed the stats to represent the Endo-Steel. Sorry bout that, and I have also changed the date. I read the novels dealing with clan wolf in exhile, but I forgot the exact time they happened. ( in my campaign cannon is -skewed a bit- So I have updated that.
+POD.. I did indeed include a reason for using the clan technology. Garrett-Ericson has always been a Davion company, and the clear and distinct friendship between House Davion ( re: User V.D.) and Clan wolf in exhile (re: Phelan Ward [kell]) is well documented. In one book I read recently some tech was shared from Clan Wolf in Exhile with User V.D. himself. So it is not a stretch for him to commission an innersphere factory to make a new Wolf in exhile mech. Even if he had to send over his own technicians, and such to make the design work. It's a collaboration nothing more.
+As far as more like it, I am hesitent to post Clan mechs, I have very few up for that reason. I like designing them, although I do very much like IS lvl 1 and 2 as well. Either way.. Thanks for all your reviews.
+|
+Ice Hellion |
+0 |
+9/27/2007 |
+|
+You forgot to put the Endo Steel in the stats of this 'Mech.
+Overcooled? I do not think so. This 'Mech cannot alphastrike (this is not a criticism) but its firepower will increase as its opponent gets closer and closer.
+A dangerous 'Mech well in the spirit of the Clans: short lived fights.
+Nice job. |
+Cuchulainn |
+0 |
+9/22/2007 |
+|
+Well, my issue with this design is that you have it listed as a 3055-era design, but the Refusal War wasn't til , what, 3057? Fix that (date the design early 3060's) and I'll have fewer problems. |
+StarColonel |
+0 |
+9/21/2007 |
+|
+See PoD this is what we have all been saying about you. Did you ask him why he used clan tech, Ummm my guess is no so again your assuming things with out any real thought about what your doing... maybe it had nothing to do with the clan fire power maybe he just want to make a clan version. did you ever think about that?
+Cowboy i agree with Queek One-Eye very Impressive design hope to see more like it.. |
+Prince of Darkness |
+0 |
+9/21/2007 |
+|
+...lets not forget he is using CLAN tech without much reason, other than power > size. |
+Ironraven |
+0 |
+9/20/2007 |
+|
+A little better, but significantly over cooled. |
+Queek One-Eye |
+0 |
+9/20/2007 |
+|
+Impressive design...with two rather large shotguns (what I call LB-X autocannons) this design is very much a close in fighter. I think you also did a decent job with the fluff too. |
+|

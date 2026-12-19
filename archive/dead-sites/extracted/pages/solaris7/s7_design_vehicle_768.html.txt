@@ -1,0 +1,126 @@
+SOURCE: http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=768
+WAYBACK CAPTURE: 20071014040632
+FILE: pages/solaris7/s7_design_vehicle_768.html
+TITLE: Gustav GST-4V
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #768
+THURSDAY, JULY 21, 2005
+UPDATE: 7/21/2005
+222 DOWNLOADS
+Gustav GST-4V |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere Hover |
+Tonnage: |
+50 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Marik |
+Inner Sphere |
+|
+BATTLEROM IMAGE JUNE 13, 2750 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+So I ask myself, "Self, what would be considered an effective artillery unit?"
+I thought about this, and came up with the "Gustav"
+BattleTech Vehicle Technical Readout
+Type/Model: Gustav GST-4V
+Tech: Inner Sphere / 2750
+Config: Hovercraft
+Rules: Level 2, Standard design
+Mass: 50 tons
+Power Plant: 115 I.C.E.
+Cruise Speed: 75.6 km/h
+Maximum Speed: 118.8 km/h
+Armor Type: Standard
+Armament:
+1 Sniper Artillery
+Manufacturer: (Unknown)
+Location: (Unknown)
+Communications System: (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+Developed in 2410 to bolster the Free World League front against the Capellan's attempt to retake the Andurien worlds, the Gustav was designed to suppliment the Andurien Artillery assets.
+Capabilities:
+Speed is the main defense of this unit. The sniper is built on the largest hover platform available, allowing it to travel over nearly any terrain, to settle down, and begin raining shells down on its opponents. In the event that it is discovered, it has the speed to outmaneuver nearly any opponent, and move to a more secure location.
+It's armor coverage is barely sufficient to cover the machine, but the designers felt that the ability to escape capture was more important than staying to fight.
+Featuring five tons of ammunition, the Gustav is capable of sustaining over eight minutes of continuous fire before needing to reload.
+The controvercial choice of the hover platform, meant that several considerations needed to be made in the design. The Sniper Artillery piece needs a stable, secure platform to fire accurately. When the Gustav gets into position to fire, it must turn off its ventral fanjets, and "land" on four shock-absorbing padds.
+The Artillery piece was mounted to the rear because it is the vehicle's only weapon. If the Gustav needs to flee an engagement, it has the ability to lower its cannon, and directly target persuers, making this a dangerous vehicle to follow. This is not seen as a detriment, because, even in reverse, it has the speed to keep up with the flow of nearly any battle.
+Battle History:
+A company of Gustavs protected Shiro III from Capellan invasion in 2450. The Andurian forces stood behind a curtain of Artillery fire, taunting the invading forces to approach. The Capellan units rushed in, taking heavy losses, before turning back. Patiently, the Capellan commander waited for the shelling to let up, when the Gustavs stopped to reload.
+The line was quickly broken, and the Gustavs overrun. The Company Commander, Captain Henery Stevenson, quickly rallied his Gustavs into a defensive line. They retreated, just infront of the Capellan forces, using what ammunition they were able to reload to cut down the invaders directly, sending them home with little to show for the attack.
+Variants:
+The Gustav is a proven design, and the only changes to this tenatious machine have been to replace the aging electronics with modern equivalents.
+Notable Vehicles & Crews:
+Captain Henery Stevenson was awarded for his quick thinking on Shiro III durring a Capellan invasion. He organized his Company of Gustovs, when the battle lines were broken, to push back the assault.
+Deployment
+The Gustav was deployed along the Andurien/Capellan border, under the command of the Andurian Millitary forces. The capability of the design to escape being overrun, has kept the majority of Gustavs produced, in service with the Marik military, even to this day.
+--------------------------------------------------------------------------------
+Type/Model: Gustav GST-4V
+Mass: 50 tons
+Equipment: Items Mass
+Internal Structure: 20 pts Standard 0 5.00
+Engine: 115 I.C.E. 0 10.00
+Cruise MP: 7
+Flank MP: 11
+Heat Sinks: 0 Single 0 .00
+Cockpit & Controls: 0 2.50
+Crew: 4 Members 0 .00
+Lift Equipment: 0 5.00
+Armor Factor: 40 pts Standard 0 2.50
+--------------------------------------------------------------------------------
+Internal Armor
+Structure Value
+Front: 5 5
+Left / Right Sides: 5 10/10
+Rear: 5 15
+--------------------------------------------------------------------------------
+Weapons & Equipment: Loc Heat Ammo Items Mass
+1 Sniper Artillery Rear 0 50 2 25.00
+TOTALS: 0 2 50.00
+Items & Tons Left: 13 .00
+--------------------------------------------------------------------------------
+Calculated Factors:
+Total Cost: 1,251,667 C-Bills
+Battle Value: 237
+Cost per BV: 5,281.29
+Weapon Value: 78 / 78 (Ratio = .33 / .33)
+Damage Factors: SRDmg = 6; MRDmg = 6; LRDmg = 6
+BattleForce2: MP: 7H, Armor/Structure: 0 / 2
+Damage PB/M/L: 1/1/1, Overheat: 0
+Class: GM, Point Value: 2
+Specials: artS
+--------------------------------------------------------------------------------
+Created with HeavyMetal Vee
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Knightmare |
+0 |
+7/21/2005 |
+|
+Reminds me of a designer that actually reviewed Artillery retreats. Very well done.
+cheers |
+Warhawk |
+5 |
+7/21/2005 |
+|
+An interesting design, nicely fluffed and presented. An interesting location for the artillery piece, but with good fluff to back it up. An odd armor configuration, but understandable given the tactics. |
+Lonely Coyote |
+0 |
+7/21/2005 |
+|
+Rescued from an entry I made a while back in a, now archived, Artillery design competition. |
+|

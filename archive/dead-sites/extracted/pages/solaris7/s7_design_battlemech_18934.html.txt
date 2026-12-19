@@ -1,0 +1,109 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18934
+WAYBACK CAPTURE: 20140404010052
+FILE: pages/solaris7/s7_design_battlemech_18934.html
+TITLE: Phoenix Hawk IIC (Seahawk)
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18934
+SATURDAY, FEBRUARY 08, 2014
+157 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18934 ]
+Phoenix Hawk IIC (Seahawk)
+Level: Custom Level 2 / 3050
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Clan  Biped
+Tonnage: 80 Tons
+Designer: Snowjeepney
+Armory: Sarao Steelworks
+Phoenix Hawk IIC (Seahawk)
+Rules Level: | Tournament Legal |
+Technology Base: | Clan |
+Chassis Config: | Biped |
+Production Year: | 3054 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 400 Fusion XL Engine |
+Cruising Speed: | 54.0 km/h |
+Maximum Speed: | 86.4 km/h |
+Jump Jets: | Unknown |
+Jump Capacity: | 150 meters |
+Armor: | Unknown Ferro-Fibrous |
+Armament: |
+2 ER PPCs |
+6 ER Medium Lasers |
+2 Flamers |
+1 ECM Suite |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+This battlemech was inspired by the Super Bowl XLVIII Champions, the Seattle Seahawks.
+Overview
+In a rare fit of technological innovation, scientists from Clan Steel Viper decided to base a new assault-class BattleMech on the old Phoenix Hawk chassis. The resulting design, known as the Phoenix Hawk IIC is almost twice as heavy as the original, though it is severely under-gunned for an assault 'Mech due its incredible speed for a 'Mech its size. Often compared to the equally derided Charger battlemech, only the use of an XL Engine, Endo Steel, and ten and a half tons of Ferro-Fibrous armor saved the Phoenix Hawk IIC from being totally useless. However, following the introduction of the OmniMech by Clan Coyote, the Phoenix Hawk IIC saw itself relegated to second-line status, where it was often derided as the "Charger IIC".
+One of these "Charger IIC" battlemechs was captured by the Jade Falcons in one of their previous clashes against the Steel Vipers, and later used as part of a Jade Falcon raiding force composed of younger warriors, against the defending Bakanekos mercenary unit in Kikuyu, for training purposes. During the battle, both of the battlemech's Ultra Autocannons got jammed, causing its relatively green pilot to panic; the panicking pilot mistakenly pressed the eject button by accident, sending the poor mechwarrior flying into the sunset. At the conclusion of the battle, the Bakanekos recovered the relatively intact Phoenix Hawk, and its former pilot has become their latest bondsman.
+Unsure of how to make use of the Phoenix Hawk IIC, the Bakanekos kept the battlemech in storage, where it gathered dust, and maybe stripped for parts at a later date. However, following the success of the Bakanekos' "Fullback" conversion of a captured Hunchback IIC, the mercenary unit decided to apply the same changes on the "Fullback" towards the captured Phoenix Hawk IIC. The end result was a new variant of the Phoenix Hawk IIC, in which the Bakanekos have dubbed, the "Seahawk".
+Capabilities
+Like the original Phoenix Hawk IIC, the Seahawk was intended for interdiction action, as nothing was changed in regards of the jump jets, the engine size, nor the internal structure. Only the weaponry was changed, though armor was slightly altered as well.
+In terms of weaponry, each side torso's Ultra AC/10 (along with ammo) was replaced with an ER PPC, vastly improving the battlemech's firepower. Also, each arm was mounted with three ER Medium Lasers, for close range capability, as well as a flamer, for anti-infantry/incendiary purposes. Finally, a head-mounted ECM Suite was installed to help the Seahawk with its interdiction mission profile. . Seventeen double heat sinks were installed to help control the waste heat.
+Though the Seahawk's armor was slightly altered to accomodate the new weapons on the arms, the armor coverage was still the same as before, with 10.5 tons of Ferro-Fibrous armor protecting the battlemech's hide.
+Deployment
+Only the Bakanekos mercenary unit fielded the "Seahawk" variant of the Phoenix Hawk IIC.
+Technology Base: | Clan | 80.00 tons |
+Chassis Config: | Biped | Cost: | 22,556,040 C-Bills |
+BV2: | 3,230 | Tech Rating/Era Availability: | F/X-X-D |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 4.00 |
+Internal Locations: 2 LA, 3 RA, 1 LL, 1 RL |
+Engine: | 400 | XL Fusion Engine | 26.50 |
+Walking MP: | 5 |
+Running MP: | 8 |
+Jumping MP: | 5 Standard |
+Jump Jet Locations: 1 CT, 2 LT, 2 RT | 5.00 |
+Heat Sinks: | 17 (34) - Double (16 in engine) | 7.00 |
+Heat Sink Locations: 1 LT |
+Gyro: | Standard | 4.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: | 201 points - Ferro-Fibrous | 10.50 |
+Armor Locations: 2 RT, 2 LA, 1 RA, 1 LL, 1 RL |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 25 | 30 |
+Center Torso (rear): | | 8 |
+R/L Torso: | 17 | 26 |
+R/L Torso (rear): | | 7 |
+R/L Arm: | 13 | 19 |
+R/L Leg: | 17 | 25 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+3 ER Medium Lasers | RA | 15 | 3 | 3.00 |
+Flamer | RA | 3 | 1 | 0.50 |
+3 ER Medium Lasers | LA | 15 | 3 | 3.00 |
+Flamer | LA | 3 | 1 | 0.50 |
+ER PPC | RT | 15 | 2 | 6.00 |
+ER PPC | LT | 15 | 2 | 6.00 |
+ECM Suite | HD | 0 | 1 | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 7 | Points: 32 |
+5j | 4 | 4 | 2 | 0 | 4 | 2 | Structure: 4 | |
+Special Abilities: ECM, ENE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+2/10/2014
+3   User D.W.
+I like it as the weapons load out remind me of an all Energy Marauder 75. still if you jump n fir those 17 sinks are gonna be working overtime to dump the heat from all that firepower
+2/9/2014
+Snowjeepney
+@Ice Hellion - good suggestions. Due to tonnage limitations, pulse weapons are a no-go. Also, I replaced the Active Probe with the ECM Suite.
+2/9/2014
+Donteras
+This machine would benefit greatly from reducing its mass by 10 tons. You gain 2 tons from it. Unfortunately you can only put 1 ton into armor if you do that, so that would leave you with 1 ton to play with.
+2/10/2014
+Ice Hellion
+Since I don't know anything about this thing you call football, I won't comment on the name or the link with the Seahawks.
+A more diversified and with longer lasting firepower.
+As a sidenote, Pulse weapons could be a good idea and ECM (the interdiction side).
+Interesting mix.
+*Edit*
+Except if you use Large Pulse Lasers instead of the ER PPC and finetune the number of Heat Sinks.

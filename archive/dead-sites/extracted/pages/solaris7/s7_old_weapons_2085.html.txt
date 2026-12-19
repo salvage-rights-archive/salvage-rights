@@ -1,0 +1,72 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2085
+WAYBACK CAPTURE: 20010531235642
+FILE: pages/solaris7/s7_old_weapons_2085.html
+TITLE: Ram
+
+|
+Custom Weaponry |
+Ram |
+BattleMech |
+|
+This is a battering ram conversion for vehicles. It is not for use with any other type of unit. This conversion takes up one slot on the vehicle table, and weighs 1/10 of the vehicles total tonage. The damage is equal to the the rams' weight times the vehicles' crusing MP. The to-hit modifier is +4 at base, plus whatever target and attacker modifiers there are.
+|
+|
+Notes:  For use with vehicles only.
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+0 |
+0 |
+0 |
+|
+|
+Weight: |
+* |
+|
+Damage: |
+* |
+Heat: |
+0 |
+|
+Criticals: |
+N/A |
+Ammo: |
+0 |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+JDGriffith
+8/29/2000 10:14:22 AM |
+|
+|
+I think that if the unit doing the ramming is lighter than
+the unit being rammed then some damage should occur to the
+ramming vehicle's front armor - something like 1 or 2
+points for every 5 tons heavier the defending unit is. |
+|
+|
+|
+Overall Rating
+|

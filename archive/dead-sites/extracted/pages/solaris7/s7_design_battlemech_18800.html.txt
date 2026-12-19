@@ -1,0 +1,221 @@
+SOURCE: http://www.solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18800
+WAYBACK CAPTURE: 20140113081913
+FILE: pages/solaris7/s7_design_battlemech_18800.html
+TITLE: Fox Hound
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18800
+FRIDAY, JANUARY 10, 2014
+108 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18800 ]
+Fox Hound
+Level: Custom Level 3 / 3085
+Era [Rules]: All Eras (non-canon) [Experimental Tech]
+Technology: Clan  Biped
+Tonnage: 35 Tons
+Designer: boomboom517
+Armory: Clan Vengeful Wolverine
+ox Hound
+Mass: 35 tons
+Tech Base: Clan
+Chassis Config: Biped Omnimech
+Rules Level: Experimental Tech
+Era: All Eras (non-canon)
+Tech Rating/Era Availability: F/X-F-F-A
+Production Year: 0
+Cost: 26,666,156 C-Bills
+Battle Value: 695
+Chassis: Unknown Endo-Steel
+Power Plant: Unknown 280 XXL Fusion Engine
+Walking Speed: 86.4 km/h
+Maximum Speed: 129.6 km/h (172.8 km/h)
+Jump Jets: Unknown
+Jump Capacity: 240 meters
+Armor: Unknown Ferro-Fibrous
+Armament:
+7.5 tons of pod space.
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel                    58 points                2.00
+Internal Locations: 3 LT, 2 LA, 2 LL
+Engine:             XXL Fusion Engine            280                       5.50
+Walking MP: 8
+Running MP: 12 (16)
+Jumping MP: 8 Standard
+Jump Jet Locations: 4 LT, 4 RT                                         4.00
+Heat Sinks:         Double Heat Sink             10(20)                    0.00
+Gyro:               Standard                                               3.00
+Cockpit:            Standard                                               3.00
+Actuators:      L: SH+UA    R: SH+UA
+Armor:              Ferro-Fibrous                AV - 115                  6.00
+Armor Locations: 3 RT, 2 RA, 2 RL
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     11           16
+Center Torso (rear)                  6
+L/R Torso     8            13
+L/R Torso (rear)                  3
+L/R Arm     6            12
+L/R Leg     8            14
+================================================================================
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Active Probe                                 RT        0         1         1.00
+ECM Suite                                    LT        0         1         1.00
+TAG                                          CT        0         1         1.00
+MASC                                         HD        -         1         1.00
+Free Critical Slots: 17
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      4    Points: 7
+10/8j      0       0       0       0      1     0   Structure:  1
+Special Abilities: OMNI, PRB, RCN, ECM, TAG, ENE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: Prime                                          Cost: 27,138,656
+Tech Rating/Era Availability: F/X-X-F-A                       BV2: 1,568
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 8  (Standard)
+Jump Jet Locations: 4 LT, 4 RT                                         0.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER Small Pulse Laser                         RA        3         1         1.50
+ER Micro Laser                               RA        1         1         0.25
+ER Small Pulse Laser                         LA        3         1         1.50
+ER Micro Laser                               LA        1         1         0.25
+Active Probe                                 RT        0         1         1.00
+ECM Suite                                    LT        0         1         1.00
+TAG                                          CT        0         1         1.00
+ER Large Laser                               CT        12        1         4.00
+MASC                                         HD        -         1         1.00
+Free Critical Slots: 12
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      4    Points: 16
+10/8j      3       3       1       0      1     0   Structure:  1
+Special Abilities: OMNI, PRB, RCN, ECM, TAG, ENE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: Configuration A                                Cost: 27,391,781
+Tech Rating/Era Availability: F/X-X-F-A                       BV2: 1,565
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 8  (Standard)
+Jump Jet Locations: 4 LT, 4 RT                                         0.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER Large Pulse Laser                         RA        13        3         6.00
+ER Small Pulse Laser                         LA        3         1         1.50
+Active Probe                                 RT        0         1         1.00
+ECM Suite                                    LT        0         1         1.00
+TAG                                          CT        0         1         1.00
+MASC                                         HD        -         1         1.00
+Free Critical Slots: 13
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      4    Points: 16
+10/8j      2       2       2       0      1     0   Structure:  1
+Special Abilities: OMNI, PRB, RCN, ECM, TAG, ENE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: Configuration B                                Cost: 27,223,031
+Tech Rating/Era Availability: F/X-X-F-A                       BV2: 1,985
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 8  (Standard)
+Jump Jet Locations: 4 LT, 4 RT                                         0.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER PPC                                       RA        15        2         6.00
+ER Small Pulse Laser                         LA        3         1         1.50
+Active Probe                                 RT        0         1         1.00
+ECM Suite                                    LT        0         1         1.00
+TAG                                          CT        0         1         1.00
+MASC                                         HD        -         1         1.00
+Free Critical Slots: 14
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      4    Points: 20
+10/8j      3       3       2       0      1     0   Structure:  1
+Special Abilities: OMNI, PRB, RCN, ECM, TAG, ENE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: Configuration C                                Cost: 27,729,281
+Tech Rating/Era Availability: F/X-X-F-A                       BV2: 1,813
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 8  (Standard)
+Jump Jet Locations: 4 LT, 4 RT                                         0.00
+CASE Locations: RA                                                     0.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Imp. Hvy Large Laser                         RA        18        3         4.00
+ER Small Pulse Laser                         LA        3         1         1.50
+ER Medium Pulse Laser                        LA        6         2         2.00
+Active Probe                                 RT        0         1         1.00
+ECM Suite                                    LT        0         1         1.00
+TAG                                          CT        0         1         1.00
+MASC                                         HD        -         1         1.00
+Free Critical Slots: 11
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      4    Points: 18
+10/8j      3       3       0       0      1     0   Structure:  1
+Special Abilities: OMNI, PRB, RCN, ECM, TAG, ENE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: Configuration D                                Cost: 27,294,750
+Tech Rating/Era Availability: F/X-X-F-A                       BV2: 1,523
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 8  (Standard)
+Jump Jet Locations: 4 LT, 4 RT                                         0.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER Medium Pulse Laser                        RA        6         2         2.00
+ER Small Pulse Laser                         RA        3         1         1.50
+ER Medium Pulse Laser                        LA        6         2         2.00
+ER Small Pulse Laser                         LA        3         1         1.50
+Active Probe                                 RT        0         1         1.00
+ECM Suite                                    LT        0         1         1.00
+TAG                                          CT        0         1         1.00
+Micro Pulse Laser                            CT        1         1         0.50
+MASC                                         HD        -         1         1.00
+Free Critical Slots: 10
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      4    Points: 15
+10/8j      3       3       0       0      1     0   Structure:  1
+Special Abilities: OMNI, PRB, RCN, ECM, TAG, ENE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: Configuration E                                Cost: 27,241,594
+Tech Rating/Era Availability: F/X-X-F-A                       BV2: 1,211
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 8  (Standard)
+Jump Jet Locations: 4 LT, 4 RT                                         0.00
+CASE Locations: RA                                                     0.00
+CASE II Locations: 1 RA                                                0.50
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ATM-3                                        RA        2         2         1.50
+ATM-3                                        LA        2         2         1.50
+Active Probe                                 RT        0         1         1.00
+ECM Suite                                    LT        0         1         1.00
+TAG                                          CT        0         1         1.00
+Small Pulse Laser                            CT        2         1         1.00
+MASC                                         HD        -         1         1.00
+@ATM-3 (20)                                  RA        -         1         1.00
+@ATM-3 (ER) (20)                             RA        -         1         1.00
+@ATM-3 (HE) (20)                             RA        -         1         1.00
+Free Critical Slots: 8
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      4    Points: 12
+10/8j      2       2       1       0      1     0   Structure:  1
+Special Abilities: OMNI, PRB, RCN, ECM, TAG, CASEII, CASE, SRCH, ES, SEAL, SOA
+Fluff to come.
+User Reviews
+1/11/2014
+Ice Hellion
+Same question as for the Wolf Hound as this Scout/Headhunter 'Mech has not that much variety in its Configurations.

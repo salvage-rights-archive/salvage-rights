@@ -1,0 +1,130 @@
+SOURCE: http://solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=74
+WAYBACK CAPTURE: 20050131034116
+FILE: pages/solaris7/s7_design_ship_74.html
+TITLE: Taskmaster TM-A3
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #74
+FRIDAY, APRIL 30, 2004
+UPDATE: 9/4/2004
+71 DOWNLOADS
+Taskmaster TM-A3 |
+Level: |
+Custom Level 2 / 3058 |
+Technology: |
+Inner Sphere Aerodyne Small Craft |
+Tonnage: |
+200 Tons |
+Designer: |
+Modok |
+Armory: |
+PeeneMunde Naval Yards |
+|
+Faction Availability |
+|
+Rim Worlds Republic |
+Star League |
+|
+BATTLEROM IMAGE MAY 8, 3055 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+|
+|
+Classified report:::::::
+COMSTAR::::::::
+Field report
+As reported by our operative in the Chainelane isles this craft was spotted operating in the below listed configuration. It is believed the unit is a modification of the Burro craft however this cannot be comfirmed as the opreative were not able to conduct a close inspection.
+As it appears a merchant/mercnary group was in the process of trading with a local warlord when they took the merchants envoys captive. With 2 lances of conventional fighters covering the city Warlord Stranzy felt secure he held the upper hand inthe negoations, he was mistaken.
+flying low and fast 2 Taskmasters engauged the groundfighters at range and speed destroying 3 as they closed. The remaing attempted to manuver for a #6 shot on both crafts but retreated after 2 more were shot down with thier rear cannons.
+With air superoirty achieved each craft deployed one platoon of jump infantry in the compound holding their envoys, landing on the street 2 blocks away they deployed 4 more platoons of infantry to secure passsage from the compound to the ship. Airborn again they straffed Stranzy HQ as the troops assaulted the compond. Landing north of the compound they recovered thier forces with no resistance.
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: TaskMaster TM-GAS TaskMaster Ground Assault Shuttle
+Tech: Inner Sphere / 3060
+Vessel Type: Aerodyne Small Craft
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 200 tons
+Power Plant: Standard
+Safe Thrust: 4
+Maximum Thrust: 6
+Armor Type: Standard
+Armament:
+1 LRM 20+ArtIV
+2 Gauss Rifle
+1 Ultra AC/20
+------------------------------------------------------------------------------
+Class/Model/Name: TaskMaster TM-GAS
+Mass: 200 tons
+Equipment: Mass
+Power Plant, Drive & Control: 52.00
+Thrust: Safe Thrust: 4
+Maximum Thrust: 6
+Structural Integrity: 10 10.00
+Total Heat Sinks: 10 Double 10.00
+Fuel & Fuel Pumps: 5.50
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 1.50
+Fire Control Computers: .00
+Food & Water: (2 days supply) 1.00
+Armor Type: Standard (440 total armor pts) 25.00
+Standard Scale Armor Pts
+Location: L / R
+Fore: 147
+Left/Right Wings: 110/110
+Aft: 73
+Cargo:
+Bay 1: Infantry (jump) Platoons (1) 6.00
+Infantry (foot) Platoons (2) 10.00
+Fuel pod(4.5 tons fuel) (1) 5.00
+Crew and Passengers:
+1 Officers (0 minimum) 2.00
+2 Crew (2 minimum) 4.00
+1 Gunners (1 minimum) 2.00
+82 Bay Personnel .00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+1 LRM 20+ArtIV Nose 16 16 16 -- 6 11.00
+Ammo (LRM 20) 12 --- 2.00
+1 Gauss Rifle RW 15 15 15 -- 1 15.00
+1 Gauss Rifle LW 15 15 15 -- 1 15.00
+Ammo (Gauss) 24 --- 3.00
+1 Ultra AC/20 Aft 30 30 -- -- 16 15.00
+Ammo (Ult AC/20) 20 --- 4.00
+1 Lot Spare Parts (0.50%) 1.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 24 200.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 20,985,100 C-Bills
+Battle Value: 1,963
+Cost per BV: 10,690.32
+Weapon Value: 2,950 (Ratio = 1.50)
+Damage Factors: SRV = 58; MRV = 46; LRV = 11; ERV = 0
+Maintenance: Maintenance Point Value (MPV) = 6,862
+(1,040 Structure, 4,820 Life Support, 1,002 Weapons)
+Support Points (SP) = 5,289 (77% of MPV)
+BattleForce2: MP: 4, Armor/Structure: 11 / 0
+Damage PB/M/L: 5/5/5, Overheat: 0
+Class: DS; Point Value: 20
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Modok |
+0 |
+10/2/2004 |
+|
+well according to Arotech2 revised it is usable for ground assault missions.
+The BAP can be used to detect shutdown mechs and hidden units, a real assset for a landing craft or a fast recon. |
+Knightmare |
+0 |
+4/30/2004 |
+|
+A decent short ranged attack craft. A few things though. Definitely get rid of the BAP. It's worthless on a craft moving at hundreds of kilometers per second. Add the extra weight to more AC/20 ammo. You have three tons, that's barely enough for 7 rounds on Ultra mode. I'd also add more ammo to the GRifles, meaning either keep the AC/20 or drop the LRM20. Additionally, the ship could use more fuel to be tactically useful. You could add that by dropping an infantry platoon, or making the above mentioned weapons changes. In your favor, the armor is decent, the heat dissapation system is good, and the price is right. Nice job!
+cheers mate |
+|

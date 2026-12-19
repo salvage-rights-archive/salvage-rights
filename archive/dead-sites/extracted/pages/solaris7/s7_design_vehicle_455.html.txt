@@ -1,0 +1,237 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=455
+WAYBACK CAPTURE: 20050507065502
+FILE: pages/solaris7/s7_design_vehicle_455.html
+TITLE: Tetra STT-412
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #455
+SUNDAY, DECEMBER 05, 2004
+119 DOWNLOADS
+Tetra STT-412 |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Submarine |
+Tonnage: |
+35 Tons |
+Designer: |
+Enigma |
+Armory: |
+Armington Munitions |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JUNE 12, 3005 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+|
+|
+TetraSTT-412
+VEHICLE CONSTRUCTION REPORT
+Vehicle: |
+Tetra STT-412 |
+Tech Base: |
+Inner Sphere - Level 1 |
+Chassis Design: |
+Submarine |
+Vehicle Mass: |
+35 tons |
+|
+Engine: |
+180 Vault Fuscore 180 Fusion |
+Vehicle Movement: |
+Cruise Speed: |
+64.8 km/h |
+Flank Speed: |
+97.2 km/h |
+Armour Type: |
+Armington Bastion Standard |
+Armament:
+1x ArmourGuard Infantry Bay
+1x Armington Deep 5 Torpedo LR Torpedo 5
+1x Armington Deep 4 Torpedo SR Torpedo 4
+2x Magna Mk II Medium Laser
+Manufacturer:    Armington Munitions
+Location:    Armington
+Communications System:    BGK Phase Shifted Commo
+Targeting & Tracking System: BGK Sonatrack
+OVERVIEW:
+Worlds with bodies of waters present both the defender and the
+attacker with interesting problems for logistics. Using the body of
+water to cloak movement, The Tetra can move men and supplies
+without the opposing forces ever knowing.
+CAPABILITITES:
+The Tetra is designed to dive to a depth of over 1500 meters, and
+cruise along the depths to deliver its payload. The weaponry onboard
+consist of two torpedo launchers one fore and one aft. These provide
+the Tetra its bite. Backing these systems up are two medium range
+lasers capable of slicing through most armor. The infantry/cargo bay
+is the main feature of this unit. Capable of delivering either six tons of
+cargo or an entire platoon of infantry, the bay is sealed off from the
+command deck and has its own airlock system. Another feature of the
+bay is a cycling airlock that can alllow a squad of frogmen deploy from
+the sub while still under the sea. This gives commanders the ability to
+strike at ports and waterborne vessels without exposing the sub to
+enemy fire.
+DEPLOYMENT:
+Used by the Armington Naval Reserves, these units have moved
+marines and supplies to danger spots for the last twenty five years.
+Sold to various wet navies around the Inner Sphere and in the
+Periphery, These units have meet with some success, when used
+properly.
+VARIANTS:
+Only one variant has been produced. This is the deep sea recovery
+vehicle. The weaponry on this varient is removed and the cargo
+space is increased. This unit also has securing points on the crafts
+exterior to allow in easier recovery of items on the sea floor.
+NOTABLE CREW/VEHICLE:
+The Umberlee and her crew are the most notable. Professional
+salvage recovery experts, the crew just recently reclaimed parts from a
+Star League Vampire dropship in nearly 900 meters of water. In
+between recovery jobs the crew of the Umberlee hire themselves out
+as underwater engineering experts. They are currently searching for a
+lost underwater city built during the hieght of the Star League.
+Type/Model: |
+Tetra STT-412 |
+Mass: |
+35 tons |
+Vehicle Details: |
+|
+Crits |
+Mass |
+Internal Structure: |
+16 |
+0 |
+3.5 |
+Engine: |
+180 Fusion |
+0 |
+10.5 |
+Engine Shielding: |
+|
+0 |
+3.5 |
+Cruise: |
+6 MP |
+|
+|
+Flank: |
+9 MP |
+|
+|
+Heat Sinks: |
+10 |
+0 |
+0 |
+Cockpit and Controls: |
+|
+0 |
+2 |
+Vehicle Crew: |
+3 |
+0 |
+0 |
+|
+|
+|
+|
+Armor: |
+120 points Standard |
+0 |
+0 |
+|
+|
+I.S |
+Armor |
+|
+Front: |
+4 |
+34 |
+|
+Left / Right: |
+4 / 4 |
+31 / 31 |
+|
+Rear: |
+4 |
+24 |
+|
+Turret |
+4 |
+0 |
+Weapons and Equipment: |
+Loc |
+Heat |
+Shots |
+Slots |
+Mass |
+1 Infantry Bay |
+Body |
+0 |
+N/A |
+1 |
+6 |
+1 LR Torpedo 5 |
+Front |
+0 |
+24 |
+2 |
+3 |
+1 SR Torpedo 4 |
+Rear |
+0 |
+25 |
+2 |
+3 |
+1 Medium Laser |
+Front |
+3 |
+N/A |
+1 |
+1 |
+1 Medium Laser |
+Rear |
+3 |
+N/A |
+1 |
+1 |
+|
+|
+|
+|
+|
+|
+Crits and Tons Left: |
+|
+|
+|
+6 |
+0 |
+Vehicle Cost: |
+1,439,900 C-Bills
+Battle Value: |
+364 |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Orochi Cavalcanti |
+4 |
+12/6/2004 |
+|
+Very good concept.
+The fluff is good and I like the design too.
+My only concern is that the ML were better used in a turret. But it is more a matter of taste ... |
+Knightmare |
+0 |
+12/5/2004 |
+|
+Great concept, I'd love to see more "fluff" on this machine and its crew.
+cheers |
+|

@@ -1,0 +1,212 @@
+SOURCE: http://www.solaris7.com/TRO/Design.asp?Type=Vehicle&ID=2188
+WAYBACK CAPTURE: 20140113073914
+FILE: pages/solaris7/s7_design_vehicle_2188.html
+TITLE: Bull BU-2B
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #2188
+FRIDAY, JANUARY 10, 2014
+87 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=2188 ]
+Bull BU-2B
+Level: Custom Level 2 / 3085
+Technology: Inner Sphere  Wheeled
+Tonnage: 40 Tons
+Designer: Stormwind
+Armory: Stormwind Armor Works
+Faction Availability
+Bull BU-2B
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Wheeled |
+Production Year: |
+3100 |
+Extinct By: |
+Never |
+Chassis: |
+Standard |
+Power Plant: |
+Magna 260 Fusion XL Engine |
+Cruising Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Armor: |
+Lexington Ltd. High Grade Ferro-Fibrous w/ CASE Ferro-Fibrous |
+Armament: |
+1 BlazeFire Sweetshot ER Large Laser |
+1 Telos TargetLok-4 Streak SRM-4 |
+1 Novaflash II Searchlight |
+1 Westin CASE |
+1 Cyclops-Beagle Sensory Probe Beagle Active Probe |
+Manufacturer: |
+Stormwind Armor Works |
+Primary Factory: |
+New Hope |
+Communications System: |
+Angst Clear Channel 3G |
+Targeting and Tracking System: |
+BlazeFire SightLock with Beagle Active Probe |
+Overview
+Looking slick in it's camouflage, the Bull appears as a new contender for the vehicle market that just roll off the lines from Stormwind Armor Works New Hope factory.
+Boasting great speed coupled with heavy armor and a very low silhouette, Stormwind Armor Works have reportedly allowed honoured dignitaries from various military and even civilian sectors to grace the vehicle launch.
+However despite it looking nearly brand new in the 3100, the Bull had a rather long history for the Stormwind company. History suggested the vehicle has being in production since 3055.
+Capabilities
+The current BU-2B model is Stormwind Armor Works latest contender as a scout and light combat vehicle.
+Capable of moving close to 120 kilometers an hour, the Bull is a swift design, capable of outrunning what it cannot outgun and capable of keeping what it can outgun firmly within grasps. This is made possible by it's powerful but light Magna 260 XL fusion reactor.
+While it boasts great speed, the Bull isn't lacking in protection either. Clad with 9 tons of Lexington High Grade Ferro Fibrous armor (imported off world from New Kyoto), this allows the vehicle to literally charge into the fray, or even lock down or tackle down particularly strong targets while capable of taking some damage.
+To better ferret out's its prey, the Bull utilizes a SAW developed Novaflash II Searchlight that is capable of illuminating targets of up to several kilometers, even in complete darkness. In fact the searchlight is known to be powerful enough to completely dazzle opposing infantry if they are unfortunate enough to be within range. A Cyclops Beagle Probe further auguments the Bull ability to flush out hidden foes even powered down vehicles. So no prey is truly safe.
+Lastly the vehicle is armed with a Blazefire extended range large laser and an  advanced Telos Target Lock Streak 4 missile launcher. The ammo is further protected by SAW in house developed Westin CASE system.
+While this seems lightly armed for it's tonnage, Stormwind has made it clear that the vehicle is largely meant for scouting and recon in force, so speed and protection is a first priority. However, that doesn't mean the Bull is a slouch in combat, it's combat payload, speed and durability will let it easily destroy vehicles or mechs smaller than itself.
+Battle History
+As a brand new design, this vehicle has yet to seen actual combat yet. But it has performed with distinction in all tests so far.
+Crews from various militaries that had the luxury to test drive the vehicle, praised the Bull's easy handling, ability to turn at a dime and highly accurate firepower.
+Deployment
+Stormwind Armor Works has plans to produce a limited run of 200 of these vehicles as a start.
+However there are orders of about 4 companies worth of  Bulls already placed by various Republic and mercenaries units. SAW expects the demand to increase steadily once the vehicle becomes more well knowned.
+Known Variants
+BU-1B.
+The original design that was first produced in 3054.
+The 1B was constructed with older technologies. Using a standard Vlar reactor and armed with a Nightwind large laser and a Holly SRM 4.
+With a top speed of 97 kph and fitted with an older model of the Novaflash Searchlight, the vehicle was instrumental in various Chaos March conflicts where sometimes the powerful Searchlight was all it needed to turn a potential deadly ambush into a rout for the would be ambushers. 9.5 tons of standard Durallex Medium armor protects the vehicle.
+BU-2T
+Designed for more short ranged combat in mind. The 2T removes the BAP, Er Large Laser and Streak SRM4. In place is a Fusigon Smartooth Snub Nose particle cannon and a Spencer Selectable 5 Tube MML-5, slaved to an Artemis IV FCS. 2 tons of ammo supply the missile launchers. Armor and the CASE remain unchanged.
+As expected, the vehicle has improved close combat potential and the high speed further helps it bring it's weapons to bear at optimal ranges.
+BU-3C
+While the 2B is indeed a fine vehicle, SAW is aware that the price tag of nearly 4.3 million C-bills might be a tad hard to swallow for some. The 3C rectifies this issue somewhat.
+By switching over to a new Dynamics "Clean Go" Fuel Cell engine and reducing the top speed to 97 kph, this gives the vehicle enough room to fit a Mydron Snakekiller Light AC/5 with a ton of ammo and a Spencer Selectable 5 tube MML system with 2 tons of missiles. The CASE and Novaflash were retained while the vehicle is protected by 9 tons of Durallex Medium armor.
+While it is certainly isn't as impressive as the 2B or 2T flagship models, the 3C cost a little over 1 million c-bills, or literally 1/4 of the price of the 2B. Stormwind Armor Work to date has receive a far larger order than expected for the 3C models and is frantically trying to open up more productions lines as soon as possible.
+Technology Base: |
+Inner Sphere |
+40.00 tons |
+Chassis Config: |
+Wheeled |
+Cost: |
+4,277,200 C-Bills |
+BV2: |
+934 |
+Tech Rating/Era Availability: |
+E/X-X-E-A |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+4.00 |
+Engine: |
+260 |
+XL Fusion Engine |
+10.50 |
+Cruise MP: |
+7 |
+Flank MP: |
+11 |
+Heat Sinks: |
+12 - Single (10 in engine) |
+2.00 |
+Control Equipment: |
+|
+2.0 |
+Lift Equipment: |
+|
+|
+Turret: |
+1.0 |
+Armor: |
+161 points - Ferro-Fibrous |
+9.00 |
+|
+|
+|
+Armor |
+|
+|
+Factor |
+Front: |
+|
+40 |
+Left/Right: |
+|
+32/32 |
+Turret: |
+|
+32 |
+Rear: |
+|
+25 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Searchlight |
+T |
+0 |
+1 |
+0.50 |
+ER Large Laser |
+T |
+12 |
+2 |
+5.00 |
+Streak SRM-4 |
+T |
+3 |
+1 |
+3.00 |
+CASE |
+BD |
+-- |
+1 |
+0.50 |
+Beagle Active Probe |
+BD |
+0 |
+2 |
+1.50 |
+@Streak SRM-4 (25) |
+BD |
+-- |
+1 |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 5 |
+Points: 9 |
+7w |
+2 |
+2 |
+1 |
+0 |
+2 |
+0 |
+Structure: 2 |
+|
+Special Abilities: SRCH, CASE, PRB, RCN, TUR(2/2/1) |
+Created using Solaris Armor Werks Downloadable here
+User Reviews
+Design Updated on 1/10/2014 8:42:46 PM
+Design Updated on 1/10/2014 8:35:05 PM
+1/10/2014
+4   jadedtoxicpixie
+Nice piccy, and meshes quite well with the 'new' Vedette image too. Solid cavalry scout tank, fast, good punch, handy electronics. I might swap the ER LL & extra heat sinks for a vanilla Peep but that's just personal flavour.
+Design Updated on 1/10/2014 11:42:46 AM
+Design Updated on 1/10/2014 11:34:11 AM
+Design Updated on 1/10/2014 11:28:50 AM
+1/10/2014
+4   boomboom517
+I like it fast, well protected and possessing a good punch. Might I suggest a dedicated combat variant replacing it weapons and recon package with a pair of srm 4 and a pair of lrm 5 each supplied with 1 ton of ammo and a pair of light machine guns with half a ton of ammo.
+1/10/2014
+Stormwind
+Design Updated
+Editor: I cannot add in new images somehow, so I just forced in an img src instead. Hope that is still within the rules :p

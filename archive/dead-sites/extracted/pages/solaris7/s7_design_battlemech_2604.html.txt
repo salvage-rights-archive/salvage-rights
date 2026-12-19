@@ -1,0 +1,186 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2604
+WAYBACK CAPTURE: 20050507065850
+FILE: pages/solaris7/s7_design_battlemech_2604.html
+TITLE: Terrier LEM-2TA
+
+Terrier - LEM-2TA : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2604
+MONDAY, AUGUST 02, 2004
+UPDATE: 1/4/2005
+102 DOWNLOADS
+Terrier LEM-2TA |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+20 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+AHML-K9 Design Innovations |
+|
+Faction Availability |
+|
+House Marik |
+Inner Sphere |
+|
+BATTLEROM IMAGE MAY 9, 3040 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 140 |
+5T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+7 MP |
+Run: |
+11 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+10  |
+0T |
+|
+5 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Ferro-Fibrous |
+Tons |
+1 |
+3.5 |
+Head |
+3 |
+8 |
+Center Torso |
+6 |
+8/3 |
+L/R Torso |
+5 |
+6/3 |
+L/R Arm |
+3 |
+6 |
+L/R Leg |
+4 |
+7 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Small Laser |
+RA |
+1 |
+0.5 |
+1 |
+Machine Gun |
+RA |
+1 |
+0.5 |
+1 |
+Small Laser |
+LA |
+1 |
+0.5 |
+1 |
+Machine Gun |
+LA |
+1 |
+0.5 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Machine Gun |
+CT |
+1 |
+0.5 |
+2 |
+Heat Sink |
+RT |
+2 |
+2 |
+2 |
+Heat Sink |
+LT |
+2 |
+2 |
+1 |
+Heat Sink |
+CT |
+1 |
+1 |
+1 |
+Ammo (Machine Gun) 100 |
+RT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+42 |
+5.5 |
+|
+Overview: |
+After the Success of her "Phantom" design, User H.G. was encouraged by her employers, the Mercenary "Austin's Gambit" to continue to work on improving older designs. She continued in her life's dream under their funding to produce a rebuild of the ancient "Locust" design. |
+Capabilities: |
+Heather started with the "Locust-E" and standard Locust concepts to produce this complete rennovation of what a 20 ton 'Mech could do. She moved the Medium Lasers to the side torsos, from the arms, to better protect them. The space left over in the arms was filled with the standard Machine Guns of the standard "Locust" design. the addition of CASE, helps protect the smaller ammo bin. Endo Steel was added to the design, to increase its weight capasity to handle the added Machine Guns. Ferro Fibrous was utilized to grant nearly the same protection as the "Locust" while allowing Heather to mount a third Machine Gun. A slight reduction in speed was also necessary, but seem insignificant when actually viewed against the origional "Locust" design. |
+Configuration / Variants: |
+Additional emerging advanced technologies were passed up to keep the design affordable. Techs in the field will find this new 'Mech easy to work with, and new variants will probably be seen in the field, but none are planned by Heather's AHML-K9 team. |
+Battle History: |
+[Pending] |
+Deployment: |
+Currently, this new 'Mech is being deployed to strengthen the Andurian border with Capellan space. While select mercenary groups have also placed orders, the factory's first and second run of this design have all been promissed to the Andurian Military. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+8/2/2004 |
+|
+Interesting concept. I am not so fond of MG and SL but for sure, they could be used with devastating effect in certain environments and against infantry and light vehicles.
+This is a nice redesign of the Locust with the potential to become the ultimate infantry and vehicle killer (just missing some flamers and it will be great). |
+|

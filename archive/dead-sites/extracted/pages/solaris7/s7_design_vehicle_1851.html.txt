@@ -1,0 +1,195 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=1851
+WAYBACK CAPTURE: 20101014222051
+FILE: pages/solaris7/s7_design_vehicle_1851.html
+TITLE: Sand Cat BMT-119
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1851
+FRIDAY, OCTOBER 08, 2010
+111 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1851 ]
+Sand Cat BMT-119
+Level: Custom Level 2 / 3076
+Technology: Inner Sphere  Tracked
+Tonnage: 25 Tons
+Designer: Tigershark
+Armory: American mercenary development
+Faction Availability
+Type/Model: |
+Sand Cat BMT-119 |
+Tech: |
+Inner Sphere / 3076 |
+Config: |
+Tracked Vehicle |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+25 tons |
+Power Plant: |
+100 GM Fusion |
+Cruise Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 Diverse Optics Sunbeam ER Large Laser
+1 Voelkers 200 Machine Gun
+1 Pinard Reaper Streak SRM 2
+Manufacturer:    American Arms
+Location:    Quatre Belle
+Communications System:    Communicator
+Targeting & Tracking System: FireScan with IndirecTrack
+Overview:
+Feeling we had failed to provide our Taurian customer with cost effective tanks   Work began on a small through away tank that while cheap could like the scorpion be deployed in mass to overwhelm a stronger enemy. To acheive that end we hesitantly used a fusion reactor as the power plant. Normally when we design a vehicle for the Taurians we use a basic internal combustion engine, but in order to design a cheap and small tank with as much as possible we had to make that choice.
+The chance to build such a machine came at a time when the taurians were looking for a tank that could function in the harsh desert climate of new ganymede. Thought the world is only sparsely populated its valuable mineral ore deposits make a military garrison almost a must.   The taurian desert warfare training facilities are on the planet as well.
+Capabilities:
+The design had to with stand the harsh desert enviorment   of New Ganymede. We had to have as few spots were sand could get in or collect were moving parts were. The tank needed an advantage in combat aside from weapons armor so the tank is low to the ground providing a even smaller target then the tried and true scorpion. Efforts were made to make the weapons housings sand proof but were only completely successful in protecting the main gun.
+That limitation as it were made little difference during trials with the tank showed the machine could lie in wait covered in sand. The tank was dubbed the sand cat.
+Battle History:
+During trials on new Ganymede a total of 8 prototypes while testing in wargame conditions became barried in a sand dune. They found they could move in and out of the sand hill with ease and no damage to the tanks or their main guns. They then advanced to the entrance of a narrow pass with large dunes near the exit. Then backed into the dunes and waited to ambush the enemy. After 2 days of waiting the time came to attack. The tanks performed rather well as many fled from the ambush only to get stuck attempting to go over the dunes only to sink in the sand due to their weight.
+Deployment
+Deployment is rather high with total ordered at 200. Plus 50 for training.
+Type/Model: |
+Sand Cat BMT-119 |
+Mass: |
+25 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+15 pts Standard |
+0 |
+2.50 |
+Engine: |
+100 Fusion |
+0 |
+3.00 |
+Shielding & Trans Equip: |
+|
+0 |
+1.50 |
+Cruise MP: |
+4 |
+|
+|
+Flank MP: |
+6 |
+|
+|
+Heat Sinks: |
+12 Single |
+0 |
+2.00 |
+Cockpit & Controls: |
+0 |
+1.50 |
+Crew: |
+2 Members |
+0 |
+.00 |
+Turret Equipment: |
+|
+0 |
+1.00 |
+Armor Factor: |
+90 pts Ferro-Fibrous |
+2 |
+5.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+3 |
+27 |
+|
+Left / Right Sides: |
+3 |
+18/18 |
+|
+Rear: |
+3 |
+12 |
+|
+Turret: |
+3 |
+15 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 ER Large Laser |
+Turret |
+12 |
+|
+1 |
+5.00 |
+1 Machine Gun |
+Front |
+0 |
+100 |
+2 |
+1.00 |
+1 Streak SRM 2 |
+Turret |
+0 |
+50 |
+2 |
+2.50 |
+TOTALS: |
+|
+12 |
+|
+7 |
+25.00 |
+Items & Tons Left: |
+|
+|
+|
+3 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+737,708 C-Bills |
+Battle Value: |
+508 |
+Cost per BV: |
+1,452.18 |
+Weapon Value: |
+218 / 207 (Ratio = .43 / .41) |
+Damage Factors:     |
+SRDmg = 11; MRDmg = 6; LRDmg = 2 |
+BattleForce2: |
+MP: 4T,    Armor/Structure: 0 / 4 |
+|
+Damage PB/M/L: 1/1/1,    Overheat: 0 |
+|
+Class: GL,    Point Value: 5 |
+Created with HeavyMetal Vee
+User Reviews
+10/11/2010
+jadedtoxicpixie
+Bit expensive for a Scorp replacement, but significantly more useful - decent :)
+If you swap the LL & extra HS for a PPC (keeping it level 1, increasing the punch AND keeping the price the same) I'd even say excellent!
+10/10/2010
+5   Thunder
+Well this does give a bit of an upgrade compared to a scorpion. Which leads to start up costs vs ongoing expenses. This is a better unit in the long run so long as you can avoid having it broken into itty bitty bits.
+10/9/2010
+2   Ogre4Hire
+Hmm. Costs more than twice as much as a Scorpion but doesn't offer significantly more performance.
+Design Updated on 10/9/2010 10:09:26 AM
+Design Updated on 10/9/2010 10:08:20 AM
+10/9/2010
+Tigershark
+I disagree it has doulbe the damage at all ranges over the scorpion.

@@ -1,0 +1,60 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=1430
+WAYBACK CAPTURE: 20000603212353
+FILE: pages/solaris7/s7_old_weapons_1430.html
+TITLE: Siin Naval Gauss Rifle Tractor Beam
+
+|
+Custom Weaponry |
+Siin Naval Gauss Rifle Tractor Beam |
+Naval |
+|
+Rules: A Siin Naval Gauss Rifle Tractor Beam (SNGRTB) can capture any object in its path that's tonnage equals the Naval Gauss Rifle's fire factor multiplied by 4. Multiple NGRs can increase the weight that can be captured, but they must be able to fire into the same firing arc. The SNGRTB's range is 1 hex. Use a standard to-hit roll and apply all modifiers to see if the object can be captured (even small craft can be captured by the tractor beam -- this negates the rule that prohibits naval grade weapons from engaging small craft). If a craft wants to escape the SNGRTB's capture, then it must expend 1 thrust point per SNGRTB fire factor that is capturing it plus one additional thrust point. While the craft is captured by the SNGRTB, it's considered an immobile target. The modification necessary to rework the NGR into a SNGRTB is 1 minute multiplied by the weight divided by the number of workers involved. Additional equipment that weighs 5% of the NGR is necessary to be added to the NGR for the conversion process.
+|
+|
+Notes:  This is a reverse polarity Naval Gauss Rifle
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+1 |
+0 |
+0 |
+|
+Weight: |
+same as NGR |
+Heat: |
+NGR |
+Damage: |
+0 |
+Criticals: |
+N/A |
+Ammo: |
+0 |
+Warrior Reviews |
+Post Review |
+|
+Brian Wolfe
+11/22/99 5:07:34 PM |
+Rating 2
+|
+|
+umm, I thought a Gauss rifle just fired slugs of iron using
+magnets, course maybe the navel version is diffrent. it's a
+good idea but the name sounds weird. why not just call it a
+tractor beam, and say "it uses high powered magnets to
+capture a vessal? |
+|
+|
+|
+Overall Rating
+2   |

@@ -1,0 +1,137 @@
+SOURCE: http://www.solaris7.com:80/btech/mechinfo.asp?ID=365
+WAYBACK CAPTURE: 20000609162742
+FILE: pages/solaris7/s7_old_btech_365.html
+TITLE: Shogun - 3050
+
+Type: Shogun  3050 |
+Technology Base: Standard Inner Sphere 3050 |
+Tonnage: 85 |
+Designer: e-mail-removed |
+Equipment |
+|
+Mass |
+Internal Structure: |
+|
+8.5 |
+Engine: |
+Strand 255 |
+13.0 |
+|
+Standard |
+Walking MP: |
+3 |
+Running MP: |
+5 |
+Jumping MP: |
+3 |
+3 |
+Standard Heat Sinks: |
+17  |
+7 |
+Gyro: |
+|
+3 |
+Cockpit: |
+|
+3 |
+|
+|
+Internal Structure |
+|
+Armor Value |
+|
+|
+Standard |
+|
+Standard |
+|
+Head: |
+3 |
+|
+9 |
+|
+Center Torso: |
+27 |
+|
+40
+(11) |
+|
+R/L Torso: |
+18 |
+|
+28
+(8) |
+|
+Arms: |
+14 |
+|
+22 |
+|
+Legs: |
+18 |
+|
+36 |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+SRM-6 |
+RT |
+2 |
+3 |
+Ammo (SRM-6) 15/T |
+RT |
+1 |
+1 |
+CASE |
+RT |
+1 |
+.5 |
+SRM-6 |
+LT |
+2 |
+3 |
+Ammo (SRM-6) 15/T |
+LT |
+1 |
+1 |
+CASE |
+LT |
+1 |
+.5 |
+LRM-15 |
+RA |
+3 |
+7 |
+Ammo (LRM-15) 8/T |
+RT |
+1 |
+1 |
+LRM-15 |
+LA |
+3 |
+7 |
+Ammo (LRM-15) 8/T |
+LT |
+1 |
+1 |
+ER PPC |
+RT |
+3 |
+7 |
+Jump Jets |
+LL |
+1 |
+1 |
+Jump Jets |
+RL |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+1 |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |

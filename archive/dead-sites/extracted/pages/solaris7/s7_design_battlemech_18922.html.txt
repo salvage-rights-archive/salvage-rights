@@ -1,0 +1,100 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18922
+WAYBACK CAPTURE: 20140404004611
+FILE: pages/solaris7/s7_design_battlemech_18922.html
+TITLE: Hammerfist HRF-1T
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18922
+SATURDAY, FEBRUARY 08, 2014
+49 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18922 ]
+Hammerfist HRF-1T
+Level: Custom Level 2 / 3055
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 70 Tons
+Designer: Quickdraw Crobat
+Armory: Drakefire Company Armory
+Hammerfist HRF-1T
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3055 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Aptera 350 Fusion XL Engine |
+Cruising Speed: | 54.0 km/h |
+Maximum Speed: | 86.4 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Pinnacle Dragon Scale Standard Armor |
+Armament: |
+2 Drakefire Citrine I Large Pulse Lasers |
+1 Drakefire Perforator LRM-10 |
+1 Drakefire Orthagus SRM-6 |
+Manufacturer: | Drakefire Company |
+Primary Factory: | Stoop |
+Communications System: | Drakefire Blackbuck |
+Targeting and Tracking System: | Northop Grumman (presumed) |
+QKD-CR0's Note: This 'mech is based on my Hammerfist loadout for the Cataphract 2X. Some of the equipment locations are different, as is the total heat sink load, but otherwise it's an identical machine.
+Overview
+While mediumweight 'light-hunter' 'mechs exist, and lightweight 'mechs intended to hunt and tear up one another, there haven't generally been any designs of a heavier weight intended to hunt down and destroy lighter machines than themselves.
+According to the Drakefire Company, this is something of an oversight.
+The Hammerfist was intended to do just that, although its nature as a 'first effort' towards a particular goal is quite apparent.
+Capabilities
+The advantages that a medium 'mech holds over a heavy 'mech are few, but they can be very significant. Primarily they are in the individual cost of the 'mech, making it possible to field a larger number of units with less monetary investment, but the second most important advantage is speed- few and far-between are the heavy 'mechs that can really keep up with mediums, particularly medium-weight machines with higher speeds, such as the Centurion, Phoenix Hawk, or Scorpion. In the interest of reducing this deficit, the Hammerfist mounts a massive 350 XL engine, allowing it to push past 80 kilometers per hour.
+The use of the extra-light technology is very significant, as without it the machine simply wouldn't be able to carry any significant weapons loadout (as demonstrated by such machines as the original Banshee or Charger).
+For its primary weaponry, the Hammerfist carries a pair of large pulse lasers in its torso. The improved overall accuracy of the pulse weapons is intended to overcome maneuverability advantages, though it comes at a significant cost- anything that can actually outrun the Hammerfist is likely to simply avoid fire from the lasers altogether.
+Backing up the pulse lasers is an SRM 6-rack, mounted in an arm to improve its targeting arc.
+As a sort of an afterthought, the Hammerfist carries an LRM-10 rack on the opposite arm, allowing it to bombard from a distance. The intent with this is psychological- most machines that mount a single 10-rack are either light fire-support 'mechs or slow assault machines that simply couldn't afford anything else. Supposedly, the use of the LRM rack from a distance should imply to targeted enemies that they aren't in imminent danger as whatever is approaching is either not very dangerous or so slow that it will not arrive in time.
+Deployment
+Circa 3055, only three Hammerfists exist, all within the ranks of the Drakefire Company itself. Supposedly, these are all individually-constructed prototypes, and while they are seen on the field frequently during guarding actions, they see actual combat only rarely.
+Known Variants
+As a prototype 'mech, the 1T Hammerfists are all supposedly slightly different from one another, though what the actual variation is is not clear. The performance of all three machines appears to fall within reasonable standards for them to have identical loadouts, but this is not confirmed and, given the nature of the Drakefire Company, may be subject to change at any time.
+Technology Base: | Inner Sphere | 70.00 tons |
+Chassis Config: | Biped | Cost: | 15,659,607 C-Bills |
+BV2: | 1,449 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 3.50 |
+Internal Locations: 1 HD, 2 CT, 2 LT, 2 RT, 1 LA, 2 RA, 2 LL, 2 RL |
+Engine: | 350 | XL Fusion Engine | 15.00 |
+Walking MP: | 5 |
+Running MP: | 8 |
+Jumping MP: | 0 |
+Heat Sinks: | 15 (30) - Double (14 in engine) | 5.00 |
+Heat Sink Locations: 1 RT |
+Gyro: | Standard | 4.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: | 216 points - Standard Armor | 13.50 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 8 |
+Center Torso: | 22 | 33 |
+Center Torso (rear): | | 11 |
+R/L Torso: | 15 | 23 |
+R/L Torso (rear): | | 7 |
+R/L Arm: | 11 | 22 |
+R/L Leg: | 15 | 30 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+SRM-6 | RA | 4 | 2 | 3.00 |
+LRM-10 | LA | 4 | 2 | 5.00 |
+Large Pulse Laser | RT | 10 | 2 | 7.00 |
+Large Pulse Laser | LT | 10 | 2 | 7.00 |
+@SRM-6 (30) | RA | -- | 2 | 2.00 |
+@LRM-10 (24) | LA | -- | 2 | 2.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 7 | Points: 14 |
+5 | 4 | 4 | 1 | 0 | 3 | 0 | Structure: 3 | |
+Special Abilities: SRCH, ES, SEAL, SOA, IF 1 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+2/8/2014
+Donteras
+Find a niche and fill it. That's the way I like to do things.
+2/8/2014
+Ice Hellion
+A really specialised 'Mech but as a prototype to experiment and test new ideas, it is an interesting idea (even if I don't get why you need bigger 'Mechs hunting recon units, which seems to be the real target).
+You should give it a MASC to allow it to bring its main guns into the game as soon as possible.
+Design Updated on 2/8/2014 1:23:04 AM

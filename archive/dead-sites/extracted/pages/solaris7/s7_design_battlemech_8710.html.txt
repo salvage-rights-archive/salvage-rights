@@ -1,0 +1,196 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8710
+WAYBACK CAPTURE: 20071011131748
+FILE: pages/solaris7/s7_design_battlemech_8710.html
+TITLE: Musketeer MSKT-6R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8710
+WEDNESDAY, JULY 25, 2007
+46 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8710]
+|
+Musketeer MSKT-6R |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+70 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE AUGUST 18, 3050 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+MSKT-6R Musketeer
+Chassis: McLarren-75B
+Power Plant: VOX 280
+Cruising Speed: 43
+Maximum Speed: 64.5
+Jump Jets: CurtissJet 55
+Jump Capacity: 120 meters
+Armor: Valiant Chainmail with CASE
+Armament:
+1 Diverse Optics Sunbeam ER Large Laser
+2 Defiance B4M Medium Pulse Lasers
+1 Federated SRM 6
+2 Defiance B3M Medium Lasers
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Achernar Electronics HID-21 with Guardian ECM Suite
+Targeting and Tracking System: Federated Hunter Mark II
+Overview:
+The last of the three wings discovered at the old Star League
+plant was for the manufacturing of the Guillotine. Dr. User J.W. was overjoyed that a heavy class line was found and in
+particular, for the Guillotine. As his great grandfather had great
+success with the mech until his death, he felt it would be an
+excellent mech to rework with available technology. This Mech was to
+become the signature Battlemech for TEAM, whose company motto was
+already "One for all, all for one".
+Capabilities:
+The Musketeer started out as a Guillotine on paper, and
+technically on the line. It was renamed the Musketeer in honor of the
+original molds french name, its new stylistic look and to represent
+the ideals of the TEAM organization. Particular care was taken to
+mold the mechs head and searchlight into a stylistic representation
+of the ancient Musketeers headware. Further, the head assembly was
+modified to incorporate the full head ejection system found on the
+Hatchetman, Wolfhound and others.
+The Musteteer team first replaced all the standard heatsinks with
+the newer double efficiency heatsinks while reducing the amount of
+extras to only five. This enabled a twenty percent increase in heat
+dissapation while recovering ten percent of the entire Battlemechs
+weight for other use. Endosteel is used, as the line was set up to
+use it just like the original Guillotine. This allowed even more
+weight savings.
+A standard 280 VOX fusion engine is used, and along with
+CurtissJet jump jets, provides the Musketeer average speed plus
+improved mobility for a heavy BattleMech. Not using an Extra Light
+improves both the survivability and cost of the Musketeer which makes
+a good impression for all involved.
+Weaponry is consistant with its predessessor but with some
+upgrades added to improve battle performance. A single extended range
+Diverse Optics Sunbeam laser was chosen to provide the long range
+punch of the Musketeer. The torso mounted lasers were upgraded to
+pulse lasers. Ideal placement in the torso makes them very useful in
+infighting because of their accuracy and damage. The arm mounted pair
+of medium lasers remain as they are but are now mounted on the
+outside of a hand equipped arm. Topping off the firepower is an
+Artemis upgraded SRM-6 in a center torso mount. As a single ton of
+ammo is supplied, this is generally used as the "coup de grace" on a
+weakened opponent.
+Reports from the war front had shown one of the few advantages
+the IS warriors had was their melee weapons. Jerico utilized a full
+half of the weight savings from the heatsink switch to provide his
+new Musketeer with a sword, well a hatchet in effect but designed
+with a heavy double bladed design with a hiltguard making it appear
+more like a sword. This gives the Musketeer an appearance that fits
+its name. Its stylized head and sleeker design, along with a "musket"
+in its left arm and the "sword" in its right make it an impressive
+BattleMech to look at on parade.
+Its heat sinks give the Musketeer the ability to vent all the
+heat created from an alpha strike in under ten seconds. Removing the
+short range missiles from the equation allows the Musketeer to launch
+itself into the air 120 meters and still fully vent the heat created.
+The addition of a serviceable 12.5 tons of armor, an Electronic
+Counter Measure array, CASE and standard engine makes the Musketeer a
+very durable Mech on the battlefield.
+Deployment:
+The new Musketeer is being deployed throughout the Inner Sphere.
+No true proprietary gear is on the Mech and it has become a mainstay
+of the TEAM sales. Its solid safety profile along with its
+respectable but low maintenance firepower have proven to be valid
+selling points for both House and mercenary units. Many former
+Grasshopper pilots are clamoring to acquire this mech due to its
+similar weapon loadout.
+Battle History:
+The Musketeer has seen action on several worlds against the
+Clans. Its appearance varies enough from its predessessor that it is
+unlikely to be recognized as a Guillotine. Heck, the large hatchet
+really gives it a much different appearance. The Musketeer has been
+most successful in close assault roles or situations where
+line-of-sight is limited. Cities have proven a good battleground but
+the Clans seem to avoid confrontation in urban areas.
+The Davion Heavy Guards had several Musketeers turn the tide in a
+heavily forested swamp against the Wolf Clan. The heavy cover nearly
+eliminated the range advantage the Clans enjoy plus the Wold Clans
+apparent disregard for jump jets put them at a disadvantage in
+maneuverability. While the rest of the unit was fighting a delaying
+action, a small jump capable force led by several Musketeer and
+Axmans flanked the Clan force tearing through the light screening
+force in vicious infighting. This turned the core force towards them,
+blunting their advance on the main Davion Guard force. Utilizing
+their jump jets, the force made a quick retreat. Several Mechs were
+lost including two Axmans from engine failure, but all the Musketeers
+made it back bloodied but not beaten.
+Known Variants:
+Their are very few variants of the Musketeer at this time. Only
+one variant exists, the pilot and his technician removed the ECM
+system from the left torso and installed another SRM ammo bay along
+with CASE to provide even further endurance to the potent Federated
+SRM-6 launcher.
+The relative tight confines of this design makes field
+modification a difficult. Dr. Wallace-Stone maximized the use of
+every square meter in the Musketeer and there is not much room to
+wiggle free for other equipment. Removing the hatchet frees up five
+tons and space on the right arm but eliminates one of the primary
+selling points of the design.
+MSKT-6R Musketeer
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: - EndoSteel 3.5
+Engine: 280 16
+Walking MP: 4
+Running MP: 6
+Jumping MP: 4
+Heat Sinks: 15(30) - Double 5
+Gyro: 3
+Cockpit: 3
+Armor Factor: 200 12.5
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 22 30
+Center Torso(rear) 13
+R/L Torso 15 22
+R/L Torso(rear) 8
+R/L Arm 11 21
+R/L Leg 15 23
+Weapons and Ammo Location Critical Tonnage
+ER Large Laser LA 2 5
+Guardian ECM Suite LT 2 1.5
+Medium Pulse Laser LT 1 2
+Jump Jet LT 1 1
+Jump Jet LL 1 1
+Jump Jet RL 1 1
+Medium Pulse Laser RT 1 2
+SRM 6 Ammo - Artemis IV RT 1 1
+CASE RT 1 0.5
+Jump Jet RT 1 1
+Medium Laser RA 1 1
+Medium Laser RA 1 1
+Hatchet RA 0 5
+SRM 6 CT 2 3
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+7/26/2007 |
+|
+Nice design that would go well with Grasshoppers and Guillotines.
+When I saw the name of the 'Mech, I expected something with a big gun (after all the name Musketeer comes from their main weapon the Musket).
+This gun would also be in the spirit of the Federated Commonwealth, the likely user of such a 'Mech (Kurita do not like Hatchets and your design is being used by the Davion Heavy Guards).
+Interesting job. |
+|

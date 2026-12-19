@@ -1,0 +1,248 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=17940
+WAYBACK CAPTURE: 20130202091147
+FILE: pages/solaris7/s7_design_battlemech_17940.html
+TITLE: Zend-hapet JBM-ZH5
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #17940
+THURSDAY, JANUARY 24, 2013
+135 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=17940 ]
+Zend-hapet JBM-ZH5
+Level: Custom Level 2 / 3075
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 75 Tons
+Designer: Snowjeepney
+Armory: New Messengers of Shiva
+Zend-hapet JBM-ZH5
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3200 |
+Extinct By: |
+Never |
+Chassis: |
+Jalastar Zend-hapet Standard |
+Power Plant: |
+Jalastar GM 300 Fusion XL Engine |
+Cruising Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Starguard III Standard Armor w/ CASE |
+Armament: |
+2 Coventry Star Fire LRM-15s w/ Artemis IV FCS |
+3 Johnston Lite Light PPCs |
+5 Exostar Small Lasers |
+1 Wunderland Anomaly Beagle Active Probe |
+Manufacturer: |
+Jalastar Aerospace |
+Primary Factory: |
+Belaire |
+Communications System: |
+Garret T10B |
+Targeting and Tracking System: |
+Jalastar TargiTrack 717 |
+My-75 ton submission for Mekslayer's "Rebuilding the House" Challenge.
+Overview
+The Zend-hapet is Jalastar Aerospace's new 75-ton battlemech. Because it is heavily based on the venerable Archer battlemech, the Zend-hapet's role mimics that of its main influencer, as a dedicated fire support mech and/or command mech.
+Capabilities
+To excel in its role as a fire support mech, the Zend-hapet sports a pair of Artemis-guided LRM15 missile launchers, in which each launcher is given its own 3-ton CASE-protected ammo bin. Furthermore, a Beagle Active Probe is installed on the battlemech, increasing its radar range, and would allow for faster missile lock-on. For closer-range combat, the Zend-hapet sports a trio of Light PPCs, backed up by five Small Lasers. Ten double heat sinks are installed to dissipate the waste heat.
+The Zend-hapet is powered by Jalastar's GM 300 XL fusion engine, giving the battlemech a top speed of 64.8 km/h, which is average for its weight class. The battlemech is protected by 14.5 tons of Starguard III standard armor. Also, the battlemech utilizes a Compact Gyro, making it more difficult to take it out of commision.
+Deployment
+The Zend-hapet is often deployed with either the 100-ton War Elephant, the 60-ton Lightning Strike, or the 50-ton Gladius. It is the battlemech of choice by the Company Commanders of the New Messengers of Shiva Regiment.
+Technology Base: |
+Inner Sphere |
+75.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+17,549,438 C-Bills |
+BV2: |
+1,629 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+7.50 |
+Engine: |
+300 |
+XL Fusion Engine |
+9.50 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+10 (20) - Double (10 in engine) |
+0.00 |
+Gyro: |
+Compact |
+4.50 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+231 points - Standard Armor |
+14.50 |
+CASE Locations: 1 LT, 1 RT |
+1.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+23 |
+35 |
+Center Torso (rear): |
+|
+11 |
+R/L Torso: |
+16 |
+24 |
+R/L Torso (rear): |
+|
+8 |
+R/L Arm: |
+12 |
+24 |
+R/L Leg: |
+16 |
+32 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Small Laser |
+HD |
+1 |
+1 |
+0.50 |
+Beagle Active Probe |
+CT |
+0 |
+2 |
+1.50 |
+Light PPC |
+CT |
+5 |
+2 |
+3.00 |
+LRM-15 |
+RT |
+5 |
+3 |
+7.00 |
+Artemis IV FCS |
+RT |
+-- |
+1 |
+1.00 |
+Small Laser |
+RT |
+1 |
+1 |
+0.50 |
+LRM-15 |
+LT |
+5 |
+3 |
+7.00 |
+Artemis IV FCS |
+LT |
+-- |
+1 |
+1.00 |
+Small Laser |
+LT |
+1 |
+1 |
+0.50 |
+Light PPC |
+RA |
+5 |
+2 |
+3.00 |
+Small Laser |
+RA |
+1 |
+1 |
+0.50 |
+Light PPC |
+LA |
+5 |
+2 |
+3.00 |
+Small Laser |
+LA |
+1 |
+1 |
+0.50 |
+@LRM-15 (Artemis) (24) |
+RT |
+-- |
+3 |
+3.00 |
+@LRM-15 (Artemis) (24) |
+LT |
+-- |
+3 |
+3.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 8 |
+Points: 16 |
+4 |
+3 |
+3 |
+3 |
+0 |
+3 |
+0 |
+Structure: 3 |
+|
+Special Abilities: PRB, RCN, CASE, SRCH, ES, SEAL, SOA, IF 2 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+1/25/2013
+Thunder
+Piffle.... Active probe is useless. Once a single ECM shows up on the other side you can't target anything farther away then 7 hex's. For the 10th of a second it takes for them to close that 20 meter gap and completely destroy your ability to target anything. Then you disappear off your own sides radar making it impossible to notice you're being torn apart as Streak missile after streak missile slams into your torso. You would do much better to have TAG with it's 750 meter range. Punches through ECM, and still allows faster targeting locks with the missiles.
+Now of course My Active probes work completely differently. I can actually find hidden units and mine fields. I can also pick up more exact status information about my targets, reduce the effectiveness of ghost targets, and get a -1 to hit modifier out of it.
+And for those of you who are confused as hell. It's a MechWarrior Online Active Probe that SnowJeepney is describing in his fluff.
+1/25/2013
+Snowjeepney
+Fluff fixed. Thanks for the correction.
+1/25/2013
+Donteras
+The fluff says this design has 11 heat sinks, but the stats say it only has 10.
+The LPPC may not have as much range as LRMs, but I still consider them long range weapons. That means that you generate 27 heat at range and 7 close up (if running and shooting). It seems a lot of your designs have trouble with heat balance.

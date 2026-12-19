@@ -1,0 +1,293 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5078
+WAYBACK CAPTURE: 20071013225205
+FILE: pages/solaris7/s7_design_battlemech_5078.html
+TITLE: Dragoncat NC-Prime
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #5078
+THURSDAY, DECEMBER 29, 2005
+178 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5078]
+|
+Dragoncat NC-Prime |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Lycaon |
+Armory: |
+Mech Origins Database |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Clan Nova Cat |
+Clan |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MARCH 6, 3067 |
+** FOR MI2 USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: Dragoncat NC Base
+Tech: Clan / 3067
+Config: Biped OmniMech
+Rules: Level 2, Standard design
+Mass: 55 tons
+Chassis: Standard
+Power Plant: 275 Fusion
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor Type: Ferro-Fibrous
+Armament:
+None
+Manufacturer: (Unknown)
+Location: (Unknown)
+Communications System: (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+The year is 3067, the clan invasion has been halted for some time now. The FedCom civil war is at its end, and the Great Dragon and the Mystic Cat are living to learn with one another if not in peace then in harmony and mutual benefit. It was at this time the DCMS military arguably the single most experience Inner sphere power, in the development of Omnimech technology extended an olive branch of sorts to the Nova Cat Khans. The DCMS wanted to build a medium omnimech, one that could be jointly produced and used by both powers in a show of melding between the two cultures. The Nova Cats agreed to this joint venture.
+The first step in developing a joint Omnimech from two different technology bases was to determine what would be produced jointly. IS and Clan grade standard fusion engines are near perfect copies of each other, designers decided that was the best option for the viability of the design. Second, how would this machine be supported… Nova Cat Scientists wanted to include clan grade Endo steel structure to lighten the mech, however logistics and feasibility worked against the design team.. They followed thru with using standard grade internal supports to give the design strength and ease of repair. Each side decided that using their own heat sink technology with the machines they would be fielding made the most sense. Each side would also be supplying their own machine with the weaponry to outfit the Omni. While DCMS designers would have loved for the Nova Cats to produce clan grade equipment for them, it just wants a feasibility on the scale needed to support the design. The most interesting compromise came when designers were deciding armor plating. Ferro Fibrous was chosen as the armor of choice, but with each party coating the mech in their own armor. DCMS units received IS grade Ferro, while Nova Cat units were sent to another end of the plant and mounted with Clan grade Ferro. Each design mounts 8.5 tons of armor due to the difference in quality, the machines mount 84% protection, and 90% maximum protection respectively. When the first prototypes were fielded both parties were please with initial reports, a cheap, durable, configurable machine that would be the symbol of a new partnership and the formation of the Dragoncat….
+Capabilities:
+The Dragoncat is a test in cooperation between these two powers, as much as it is a deadly unit on the battle field, compromise was part of the process. While both sides would have liked to see a larger number of advanced technologies put into the design for production, logistics and upkeep just make that an absolute impossibility. Thus a top speed of 85 Kph while respectable by inner sphere standards is hardly something to be awed by in the clans. Armor coverage is considered to be somewhere in the range of minimally substandard to minimally above average. Weapons load out, designers initially thought that with just under 20 tons of total pod space this design could be outgunned on the modern battlefield… testing has proven them wrong much to their delight. Though configurations typically are jack of all trades types to achieve the best amount of firepower, there are a few specialized and highly effective configurations available.
+(From here the capabilities section breaks down into the DCMS version of the Dragon Cat, and the Clan Nova Cat version. As they are really two unique designs)
+Nova Cat leadership was not overly impressed with the initial field reports coming in from the testing site. Nor was there much support among the front line warrior base for such an "inferior" omni. Many of the configurations seemed hap hazard and with little focus, something Khan West took upon himself to fix. In a vision he had about a week into his efforts, he saw his Clans Totem… a great Nova Cat, stalking expertly thru the mists. He could not understand why the animal kept looking behind it while it was stalking its prey….. The mists parted…. The great cat was leading two smaller Nova Cats, teaching them how to hunt…… After the vision abated Khan West immediately went to work on reworking the primary configuration for the Dragoncat… it would mimic their premier front line machine the Nova Cat Omni.
+Weight considerations make it impossible to mount the withering array of heavy energy weapons of the Nova Cat on a smaller design. However if appropriately downsized the weapons load out is an entirely different matter. Twin Er large laser replace the twin PPCs of the Nova Cat, and a trio of Er medium lasers mounted in the opposite arm replace the Large lasers. Most then sufficient firepower for a medium mech. Full jump capacity out to 150 meters is also added , this Nova Cat will be an agile hunter as well.
+Battle History:
+The Dragoncat has yet to see any major action, though initial reports coming back to the high command show that is has faired well against a couple of ghostbear raids.
+Variants:
+Alpha configuration centers its firepower around the terrifying clan grade ER PPC, even though waste heat generated is extreme damage potential and range more then make up for mounting such a heavy piece of equipment. Supporting the PPC, is a large LRM rack guided by an artemis fire control system, and a pair of Medium pulse lasers once combat closes into closer quarters. This design generally sees uses as a command vehicle in fire support units.
+Beta Configuration is a mobile direct fire support specialist. A full 150 meters of jump capability allow this unit to dictate the range and terrain of nearly any fight. Each arm supports a Large Pulse Laser, the ideal weapon to function on a mech intended for this roll. Long has the complaint been for mechwarriors that when piloting a jumping mech it is much to hard to land accurate shots on an enemy, the range and the pulse effects of these weapons all but negate the adverse conditions created from jumping a machine 150 meters at a shot.
+Charlie appears to be a dueling unit. Quad mounted er medium lasers, opposed by an Ultra series 120 mm auto cannon give this unit much more punch then first meets the eyes. Only two tons of munitions feed the auto cannon, hardly enough for a running battle which lends to the belief this design is meant for the short bloody skirmishes clans favor when fighting each other. An Anti missile system with a single ton of ammunition provides extra defense till this machine can close to closer ranges where its weapons are better put to use.
+Delta configuration is a more traditional LRM based fire support unit. Each side torso mounts the single largest long range missile systems in service today, to further add punch to these terrifying weapons advanced artemis fire control units are attached to give every missile better trajectory guidance to the target. A single head mounted er small laser, and an er medium laser in each arm round out the back up weapons systems.
+Epsilon makes a show piece of the clans Advanced Tactical Missile system. A massive twelve tube launcher provides both firepower and ultimate flexibility on the battle field. A single ER large laser in a torso mounted housing adds additional long range firepower to the unit. Each arm also sports a medium pulse laser to provide accurate firepower and assistance in dealing with faster machines. A head mounted er small laser provides final point blank defensive firepower.
+Deployment
+As is standard for a new omni mech, the Dragoncat is being deployed in small test groups in all front line clusters. Oddly, the inexpense of the production for the Dragoncat is allowing it to be deployed amoung secondline forces as well, which are giving rave reviews of its performance. It looks like the Dragoncat will have a home in teh Novacat Touman even if it is worked out of the frontline units due to its ease of production and flexability for a superior quality secondline machine.
+--------------------------------------------------------------------------------
+Type/Model: Dragoncat NC Base
+Mass: 55 tons
+Equipment: Crits Mass
+Internal Structure: 91 pts Standard 0 5.50
+Engine: 275 6 15.50
+Walking MP: 5
+Running MP: 8
+Jumping MP: 0
+Heat Sinks: 10 Double [20] 0 .00
+Gyro: 4 3.00
+Cockpit, Life Support, Sensors: 5 3.00
+Actuators: L: Sh+UA+LA, R: Sh+UA+LA 14 .00
+Armor Factor: 163 pts Ferro-Fibrous 7 8.50
+(Armor Crit Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL)
+--------------------------------------------------------------------------------
+Internal Armor
+Structure Value
+Head: 3 9
+Center Torso: 18 27
+Center Torso (Rear): 5
+L/R Side Torso: 13 18/18
+L/R Side Torso (Rear): 5/5
+L/R Arm: 9 17/17
+L/R Leg: 13 21/21
+--------------------------------------------------------------------------------
+Weapons & Equipment: Loc Heat Ammo Crits Mass
+TOTALS: 0 36 35.50
+Crits & Tons Left: 42 19.50
+--------------------------------------------------------------------------------
+Calculated Factors:
+Total Cost: 5,202,832 C-Bills
+Battle Value: 673
+Cost per BV: 7,730.81
+Weapon Value: 0 / 0 (Ratio = .00 / .00)
+Damage Factors: SRDmg = 1; MRDmg = 0; LRDmg = 0
+BattleForce2: MP: 5, Armor/Structure: 4/5
+Damage PB/M/L: 1/-/-, Overheat: 0
+Class: MM, Point Value: 7
+Specials: omni
+Primary Configuration
+Equipment: Crits Mass
+Heat Sinks: 16 Double [32] 12 6.00
+(Heat Sink Loc: 3 LT, 3 RT)
+Actuators: L: Sh+UA+LA, R: Sh+UA+LA 14 .00
+Weapons & Equipment: Loc Heat Ammo Crits Mass
+2 ER Large Lasers RA 24 2 8.00
+3 ER Medium Lasers LA 15 3 3.00
+5 Standard Jump Jets: 5 2.50
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS: 39 58 55.00
+Crits & Tons Left: 20 .00
+--------------------------------------------------------------------------------
+Calculated Factors:
+Total Cost: 7,045,395 C-Bills
+Battle Value: 2,029
+Cost per BV: 3,472.35
+Weapon Value: 2,043 / 2,043 (Ratio = 1.01 / 1.01)
+Damage Factors: SRDmg = 31; MRDmg = 22; LRDmg = 10
+BattleForce2: MP: 5J, Armor/Structure: 4/5
+Damage PB/M/L: 4/3/2, Overheat: 1
+Class: MM, Point Value: 20
+Specials: omni
+Configuration A
+Equipment: Crits Mass
+Heat Sinks: 13 Double [26] 6 3.00
+(Heat Sink Loc: 2 LT, 1 RT)
+Actuators: L: Sh+UA, R: Sh+UA+LA+H 14 .00
+Weapons & Equipment: Loc Heat Ammo Crits Mass
+2 Medium Pulse Lasers RA 8 2 4.00
+1 ER PPC LA 15 2 6.00
+1 LRM 15 w/ Artemis IV RT 5 16 5 6.50
+(Ammo Loc: 2 RT)
+TOTALS: 28 51 55.00
+Crits & Tons Left: 27 .00
+--------------------------------------------------------------------------------
+Calculated Factors:
+Total Cost: 6,916,842 C-Bills
+Battle Value: 1,763
+Cost per BV: 3,923.34
+Weapon Value: 2,302 / 2,205 (Ratio = 1.31 / 1.25)
+Damage Factors: SRDmg = 35; MRDmg = 25; LRDmg = 11
+BattleForce2: MP: 5, Armor/Structure: 4/5
+Damage PB/M/L: 5/4/3, Overheat: 0
+Class: MM, Point Value: 18
+Specials: omni
+Configuration B
+Equipment: Crits Mass
+Heat Sinks: 12 Double [24] 4 2.00
+(Heat Sink Loc: 2 RT)
+Actuators: L: Sh+UA+LA, R: Sh+UA+LA 14 .00
+Weapons & Equipment: Loc Heat Ammo Crits Mass
+1 Large Pulse Laser RA 10 2 6.00
+1 Large Pulse Laser LA 10 2 6.00
+1 ER Medium Laser RT 5 1 1.00
+1 ER Medium Laser LT 5 1 1.00
+1 ER Medium Laser CT 5 1 1.00
+5 Standard Jump Jets: 5 2.50
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS: 35 52 55.00
+Crits & Tons Left: 26 .00
+--------------------------------------------------------------------------------
+Calculated Factors:
+Total Cost: 6,902,020 C-Bills
+Battle Value: 1,949
+Cost per BV: 3,541.31
+Weapon Value: 1,813 / 1,813 (Ratio = .93 / .93)
+Damage Factors: SRDmg = 28; MRDmg = 20; LRDmg = 13
+BattleForce2: MP: 5J, Armor/Structure: 4/5
+Damage PB/M/L: 4/3/1, Overheat: 1
+Class: MM, Point Value: 20
+Specials: omni
+Configuration C
+Equipment: Crits Mass
+Heat Sinks: 12 Double [24] 4 2.00
+(Heat Sink Loc: 1 LT, 1 RT)
+Actuators: L: Sh+UA+LA, R: Sh+UA 13 .00
+Weapons & Equipment: Loc Heat Ammo Crits Mass
+1 Ultra AC/10 RA 3 20 6 12.00
+(Ammo Loc: 2 RA)
+4 ER Medium Lasers LA 20 4 4.00
+1 Anti-Missile System RT 1 24 2 1.50
+(Ammo Loc: 1 RT)
+TOTALS: 27 51 55.00
+Crits & Tons Left: 27 .00
+--------------------------------------------------------------------------------
+Calculated Factors:
+Total Cost: 6,898,630 C-Bills
+Battle Value: 1,620
+Cost per BV: 4,258.41
+Weapon Value: 1,937 / 1,937 (Ratio = 1.20 / 1.20)
+Damage Factors: SRDmg = 34; MRDmg = 22; LRDmg = 5
+BattleForce2: MP: 5, Armor/Structure: 4/5
+Damage PB/M/L: 6/4/1, Overheat: 0
+Class: MM, Point Value: 16
+Specials: omni
+Configuration D
+Equipment: Crits Mass
+Heat Sinks: 11 Double [22] 2 1.00
+(Heat Sink Loc: 1 CT)
+Actuators: L: Sh+UA+LA, R: Sh+UA+LA 14 .00
+Weapons & Equipment: Loc Heat Ammo Crits Mass
+1 ER Medium Laser RA 5 1 1.00
+1 ER Medium Laser LA 5 1 1.00
+1 LRM 20 w/ Artemis IV RT 6 24 9 10.00
+(Ammo Loc: 2 LT, 2 RT)
+1 LRM 20 w/ Artemis IV LT 6 5 6.00
+1 ER Small Laser HD 2 1 .50
+TOTALS: 24 55 55.00
+Crits & Tons Left: 23 .00
+--------------------------------------------------------------------------------
+Calculated Factors:
+Total Cost: 7,561,255 C-Bills
+Battle Value: 1,763
+Cost per BV: 4,288.86
+Weapon Value: 2,302 / 2,061 (Ratio = 1.31 / 1.17)
+Damage Factors: SRDmg = 41; MRDmg = 30; LRDmg = 14
+BattleForce2: MP: 5, Armor/Structure: 4/5
+Damage PB/M/L: 6/5/3, Overheat: 0
+Class: MM, Point Value: 18
+Specials: omni, if
+Configuration E
+Equipment: Crits Mass
+Heat Sinks: 11 Double [22] 2 1.00
+(Heat Sink Loc: 1 LT)
+Actuators: L: Sh+UA+LA+H, R: Sh+UA+LA+H 16 .00
+Weapons & Equipment: Loc Heat Ammo Crits Mass
+1 Medium Pulse Laser RA 4 1 2.00
+1 Medium Pulse Laser LA 4 1 2.00
+1 Adv. Tact. Msl. 12 RT 8 15 8 10.00
+(Ammo Loc: 3 RT)
+1 ER Large Laser CT 12 1 4.00
+1 ER Small Laser HD 2 1 .50
+TOTALS: 30 52 55.00
+Crits & Tons Left: 26 .00
+--------------------------------------------------------------------------------
+Calculated Factors:
+Total Cost: 7,084,242 C-Bills
+Battle Value: 1,613
+Cost per BV: 4,391.97
+Weapon Value: 1,736 / 1,736 (Ratio = 1.08 / 1.08)
+Damage Factors: SRDmg = 25; MRDmg = 20; LRDmg = 6
+BattleForce2: MP: 5, Armor/Structure: 4/5
+Damage PB/M/L: 6/4/2, Overheat: 1
+Class: MM, Point Value: 16
+Specials: omni
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+12/30/2005 |
+|
+The fluff is really Nova Cat oriented with the vision and so on. This provides to this 'Mech a peculiar approach.
+Nice job. |
+Gauntlet |
+0 |
+12/29/2005 |
+|
+Nice, very nice! |
+Knightmare |
+0 |
+12/29/2005 |
+|
+I would agree with Warhawk's assessment. You certainly do enjoy the NovaCat OmniMech image! =P Well done.
+cheers |
+Warhawk |
+0 |
+12/29/2005 |
+|
+An interesting design, even with just the Clan version. The fluff is good also and could easily be seen as a harbinger of the future.
+Nicely done. |
+Lycaon |
+0 |
+12/29/2005 |
+12/29/2005 |
+DCMS version will be posted in short order... when i get around to it... maybe... or not.... Ok ok... Ill get to it when i can :D
+EDIT: Yea its a good base image for many designs that carry primarily arm based weaponry i found... |
+|

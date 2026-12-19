@@ -1,0 +1,234 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18453
+WAYBACK CAPTURE: 20131208075223
+FILE: pages/solaris7/s7_design_battlemech_18453.html
+TITLE: Marshal MHL-3
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18453
+SATURDAY, JULY 13, 2013
+172 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18453 ]
+Marshal MHL-3
+Level: Custom Level 2 / 3060
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 55 Tons
+Designer: Myrmidon
+Armory: Weapons by Maserati Design
+Faction Availability
+MHL-3 Marshal
+Chassis: Earthwerk GRF
+Power Plant: Magna 220
+Cruising Speed: 43 kph
+Maximum Speed: 64.5 kph
+Jump Jets: Rawlings 55
+Jump Capacity: 120 meters
+Armor: Durallex Super Medium Ferro-Fibrous with CASE
+Armament:
+1 Sunglow Type 2 Large Laser
+3 Diverse Optics Type 18 Medium Lasers
+1 Delta Dart LRM 15
+1 Hotshot Flamer
+2 Diverse Optics S mall P ulse L asers
+Manufacturer: Taurus Territorial Industries
+Primary Factory: Taurus
+Communications System: Neil 9000
+Targeting and Tracking System: Octagon Tartrac System C
+Overview:
+The Marshal was a relatively recent development towards the end
+of 3059. Developed for the Taurian Concordat and Magistracy of
+Canopus, the basic Marshal model is a sturdy, relatively low-tech
+design featuring only a medium pulse laser and ferro-fibrous armor as
+the only examples of newer technology on the machine. The workhorse
+machine spread in the New Colony Region, but a few examples wandered
+into the Inner Sphere to very little fanfare. However, Maserati paid
+notice when the 2L variant appeared, apparently some manner of Liao
+modification to the machine, and discreetly acquired a secondhand
+Marshal of their own. Inspired by the production of what they called
+the 'ultimate blue collar BattleMech,' Maserati set to work quickly
+developing their own modification kit to enhance the 'Mech's already
+respectable abilities.
+Capabilities:
+Maserati designers elected to stay closer to the basic strengths
+inherent to the Marshal . While it was hardly fast, it was sturdy,
+reliable, and simple to use and maintain. Most of all, it was
+inexpensive, especially compared to its contemporaries. To this end,
+it was a nearly unanimous opinion to forego the installation of
+either Endo Steel structure or an extralight engine. Retaining all of
+the simple internal materials would also make it easier to repair;
+given its purpose as a troubleshooting, do-everything BattleMech,
+this would be a benefit. It would also make it easier to upgrade the
+rest of the 'Mech on the fly, as needed. As the Marshal 2L also
+already featured heat sinks as well as an expanded LRM launcher, the
+main changes were to its supplemental weapons. The medium pulse laser
+and machine guns were removed in favor of a pair of standard medium
+lasers and two small pulse lasers to reduce ammunition depedency. The
+small lasers possess a unique 'stun' setting option for crowd-control
+duty. It similar to the blinding flash of a flash bang, but also has the
+limited heating properties of the ancient Active Denial System, which
+distresses but does not kill. By removing a somewhat superfluous ton
+of LRM ammo, CASE was added to the right torso. Taken all together,
+Maserati's variant of the Marshal very much resembles a slightly lighter
+take on the classic TDR-5S Thunderbolt .
+Deployment:
+The new MHL-3 is so far deployed in very limited numbers. House
+Liao has not shown great interest, apparently content with the 2L,
+but the Magistracy of Canopus seems to have seen the potential in
+the proffered upgrades, and in spite of the slightly increased cost
+relative to the base X1 model of the Marshal , the greatly expanded
+firepower and survivability have swayed many skeptics. So far,
+eighteen upgrade kits have been shipped across the Inner Sphere,
+though so far the upgraded Marshals have only appeared in
+Canopian-trained units in the New Colony Region. Lingering fear
+and resentment of anything tied to the Federated Suns seems to have
+stalled acceptance of the kit in Concordat forces, and they do not
+issue nor support the MHL-3 upgrade, especially after the events of
+the Bloody Christmas Rebellion of 3060.
+Battle History:
+One MHL-3 was issued to Colonial Marshal Duke Cockburn, widely
+regarded as one of the best Colonial Marshals to ever serve. A gruff
+and laconic man, short on prose and long on action, Marshal Cockburn
+holds the NCR record for both combat kills and criminals arrested,
+all at the controls of a Marshal . That he is 52 years old only makes
+his record all the more impressive. Marshal Cockburn's most notable
+battle involved his defeat of Pepper's Persuaders, a lance of
+cast-off rogue Mechwarriors, little better than pirates. Having
+caught up to them by the expedient of having his Marshal deployed
+from a Planetlifter, Cockburn caught up to Edmund Pepper and his
+cohorts. His open calls for their surrender went unheeded and a
+pitched battle ensued. It was most notable for Cockburn fighting off
+all four of the lighter Persuader 'Mechs and winning, destroying the
+bandits' two Wasps early by splitting with his fire. He engaged and
+destroyed the rogue Firestarter next by firing on its arm and chest
+mounted flamer tanks as the incendiary 'Mech tried to close the
+range. When the flamer fuel ignited, the 'Mech exploded, killing its
+pilot. Pepper himself tried to engage in his old but otherwise intact
+Vindicator , but even scoring two PPC hits to its leg and bringing the
+Marshal to its knees did not prevent Cockburn from firing every
+available weapon when Pepper closed to close range to ensure his
+kill, unwittingly making it impossible for his old Succession
+Wars-era PPC to focus its beam properly. With his 'Mech badly mauled
+by the heavily overheated Marshal , Pepper ejected, but did not end up
+surviving the landing, suffering a hemothorax when he struck the
+laser mounting in the Vindicator 's head while punching out.
+“ The Marshal is a working man's 'Mech. Nothing flashy, nothing special, but by God at the end of the day it's done the Goddamned job and [expunged] you if you want anything but results. This beast isn't anything fast, but it's durable, mean, and it's easy to fix, which I'm all for encouraging more of. When you fight like a Thunderbolt , move like a Victor , and wear more armor than a Cataphract , someone's day is going to be ugly and short, and with a 'Mech like this, you can sure as hell make it the other guy's instead of yours. ” ~ Engineering Chief Donny “Rotgut” Romstead
+MHL-3 Marshal
+Technology Base: - Inner Sphere - Level 2
+Equipment
+|
+Mass
+|
+Internal Structure:
+Engine: Magna 220
+Walking MP: 4
+Running MP: 6
+Jumping MP: 4
+Heat Sinks: 11 (22) Double
+Gyro:
+Cockpit
+Armor Factor: 179 Ferro-Fibrous
+|
+5.5
+10
+1
+3
+3
+10
+|
+|
+Internal
+Structure
+|
+Armor
+Value
+|
+Head
+Center Torso
+Center Torso (rear)
+R/L Torso
+R/L Torso (rear)
+R/L Arm
+R/L Rear Leg
+|
+3
+18
+13
+9
+13
+|
+9
+26
+8
+20
+6
+18
+24
+|
+Weapons and Ammo
+|
+Location
+|
+Critical
+|
+Tonnage
+|
+|
+Large Laser
+LRM-15
+Medium Laser
+Medium Laser
+Medium Laser
+Flamer
+Small Pulse Laser
+Small Pulse Laser
+Ammo (LRM)
+CASE
+Jump Jets
+Jump Jets
+|
+RA
+RT
+LA
+H
+RT
+CT
+LT
+LT
+RT
+RT
+LL
+RL
+|
+2
+3
+1
+1
+1
+1
+1
+1
+2
+1
+2
+2
+|
+5
+7
+1
+1
+1
+1
+1
+1
+2
+0.5
+1
+1
+|
+|
+User Reviews
+7/14/2013
+Warhawk
+Very solid dependable design. The only change would be to move at least one SPL to the LA for a bit wider field of fire, but that's a minor quibble.
+7/16/2013
+Myrmidon
+Thanks, and while I would agree on that, as a forced 1:1 switch for the MGs I did have to limit myself somewhat for the sake of modification limits.

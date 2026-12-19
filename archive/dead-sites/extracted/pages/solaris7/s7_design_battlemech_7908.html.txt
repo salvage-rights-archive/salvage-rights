@@ -1,0 +1,148 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7908
+WAYBACK CAPTURE: 20071012003310
+FILE: pages/solaris7/s7_design_battlemech_7908.html
+TITLE: Apollo APL-1AM
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7908
+SUNDAY, FEBRUARY 04, 2007
+101 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7908]
+|
+Apollo APL-1AM |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Tigershark |
+Armory: |
+American Arms Incorparated |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE AUGUST 18, 3066 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+APL-1AM Apollo
+Chassis: Earthwerks VOL Endo Steel
+Power Plant: DAV 220 XL
+Cruising Speed: 43
+Maximum Speed: 64.5
+Jump Jets: none
+Jump Capacity: none
+Armor: Standard with CASE
+Armament:
+2 Zeus LRM 20s
+2 Sunglow Prism-Optic Small Pulse Lasers
+1 Diverse Optics ER Small Laser
+Manufacturer: American Arms Incorparated
+Primary Factory: Terra
+Communications System: Neil 6000
+Targeting and Tracking System: Garret T15AJ
+Overview:
+With our devotion to House Liao it wasen't long before House
+Kurita Became interested in or facilities, then the Draconis combine
+asked if we would produce their Apollo medium mech. We gracously
+accepted the offer but with one condition that we make the mech even
+better. Our Modification team proposed several changes the one I
+agreed without question was the inclusion of an endo-steel chassis to
+lighten the entire machine and the number of chnges I agreed to were
+the removal of the LRM15's for LRM20's and keep the Artemis IV
+firecontrol and add a ER small laser with the two Small Pulse Lasers.
+We had difficulty with the engine choices that would give us some fee
+tonage so we went with a Dav XL engine though more vulnerable we
+hoped that with the CASE to protect both amo areas in  the left and
+right Torso.
+Capabilities:
+The ER Small Laser was added to give a little longer medium range
+for the Apollo but not increase the heat produced to a high degree>
+LRMs were uped to 20's in order to maximize its fire support role. We
+include CASE in both left and right torso to prevent the LRm reloads
+from exsploading from enemy fire and with an endo steel skeleton the
+apollo can sport many modifications with out worring about tonnage to
+a degree. the cost is quite an increase but the mech is more
+effective in its intended role.
+Deployment:
+This Apollo model has been deployed in the Marik Guards and some
+of the Draconis Combines Front line borders with the federated
+Commonwealth. In the Draconis Combine its paired with the Daikyu for
+some reason or other.
+Battle History:
+It has yet to see combat with the Commonwealth but it has
+perfomed well against pirates with significant light and medium mech
+forces though theses encounters are rare.
+Known Variants:
+Possibly swaping out a Small pulse laser and ading another ER
+Smal laser and adding a half ton of armor.
+APL-1AM Apollo
+Cost - 9,310,411 C-bills
+Battle Value- 1,129
+Technology Base: - Inner Sphere - Level 2
+Equipment        Mass
+Internal Structure: - EndoSteel    3
+Engine:        220 XL      5
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks:    10(20) - Double     0
+Gyro:      3
+Cockpit:   3
+Armor Factor:  184      11.5
+Internal  Armor
+Structure  Value
+Head    3        9
+Center Torso   18       28
+Center Torso(rear)       7
+R/L Torso      13       20
+R/L Torso(rear)  6
+R/L Arm 9       18
+R/L Leg        13       26
+Weapons and Ammo     Location   Critical  Tonnage
+LRM 20  LT  5       10
+LRM 20 Ammo - Artemis IV        LT  2        2
+Artemis IV      LT  1        1
+CASE    LT  1      0.5
+LRM 20  RT  5       10
+LRM 20 Ammo - Artemis IV        RT  2        2
+Artemis IV      RT  1        1
+CASE    RT  1      0.5
+Small Pulse Laser       CT  1        1
+Small Pulse Laser       CT  1        1
+ER Small Laser   H  1      0.5
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Lord Cain |
+4 |
+2/7/2007 |
+|
+Your idea is sound. The engine kills the effectiveness on both cost and on survivability. Maybe a light engine, and if you are performing a switch, the ER Medium suggestions are for the better. The small pulse lasers were a joke from the start. Great accuracy is meaningless without the power to reach more than three hexes away. Even if there are no ER Mediums, go with the ER Smalls in the place of the Small Pulses. CASE is vital and a good choice, the thick armor is always nice, but not terribly necessary with an XL engine. XL's live fast and die faster. Three areas can kill your mech when you have one, in essence, you are a fatality waiting to happen. The idea is in the right direction, change the way you get there. |
+Ice Hellion |
+0 |
+2/5/2007 |
+|
+More firepower but at an increased cost. For less money, I could get an upgraded version of the Archer that would be as efficient.
+As a suggestion, MRL might have given this 'Mech a real Kurita feeling. |
+Warhawk |
+0 |
+2/5/2007 |
+|
+The extra firepower is a nice touch for this upgrade of the Apollo, but the addition of the XL engine is just a bad investment. The original is cheaper and safer for the pilots, even with the inclusion of CASE the XL engine will suffer STDS (Side Torso Death Syndrome) most of the time negating the extra armament.
+With the upgrade, I honestly would have gone with standard MLs or even ER MLs instead of the SPLs. They just don't have the range to engage a target inside the LRM's minimum range.
+The added firepower is nice, but the trade-offs to get it don't really seem all that great. Fluff point also, for the time period, House Kurita is more closely aligned with House Davion through User V.D. than with their one-time Kapetyn Ally. |
+|

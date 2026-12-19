@@ -1,0 +1,86 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=12531
+WAYBACK CAPTURE: 20140426234237
+FILE: pages/solaris7/s7_design_battlemech_12531.html
+TITLE: Highlander HGN-732c
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #12531
+WEDNESDAY, NOVEMBER 25, 2009
+1219 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=12531 ]
+Highlander HGN-732c
+Level: Custom Level 2 / 3050
+Era [Rules]: Succession Wars [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 90 Tons
+Designer: User C.R.
+Armory: Radick Munitions
+Highlander HGN-732c
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3040 |
+Extinct By: | 2865 |
+Chassis: | Unknown Standard |
+Power Plant: | Unknown 270 Fusion Engine |
+Cruising Speed: | 32.25 km/h |
+Maximum Speed: | 53.75 km/h |
+Jump Jets: | Unknown |
+Jump Capacity: | 90 meters |
+Armor: | Unknown Standard Armor |
+Armament: |
+1 Gauss Rifle |
+1 LRM-15 |
+3 Medium Lasers |
+2 Machine Guns |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+With the discovery and dessemination of the Helm Memory Core in 3028, Cordel requested of his father a variant of the Highlander. This is that variant, the full version wasn't ready until 3040 because of a lack of facilities to craft all the necessary parts (Gauss Rifle).
+Technology Base: | Inner Sphere | 90.00 tons |
+Chassis Config: | Biped | Cost: | 8,107,480 C-Bills |
+BV2: | 2,059 | Tech Rating/Era Availability: | E/X-F-D |
+|
+Equipment | | | Mass |
+Internal Structure: | Standard | 9.00 |
+Engine: | 270 | Fusion Engine | 14.50 |
+Walking MP: | 3 |
+Running MP: | 5 |
+Jumping MP: | 3 Standard |
+Jump Jet Locations: 1 CT, 1 LT, 1 RT | 6.00 |
+Heat Sinks: | 17 - Single (10 in engine) | 7.00 |
+Heat Sink Locations: 1 HD, 1 LT, 3 RT, 1 LL, 1 RL |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA |
+Armor: | 272 points - Standard Armor | 17.00 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 29 | 44 |
+Center Torso (rear): | | 11 |
+R/L Torso: | 19 | 28 |
+R/L Torso (rear): | | 10 |
+R/L Arm: | 15 | 29 |
+R/L Leg: | 19 | 37 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Machine Gun | RA | 0 | 1 | 0.50 |
+Gauss Rifle | RA | 1 | 7 | 15.00 |
+3 Medium Lasers | LA | 9 | 3 | 3.00 |
+Machine Gun | LA | 0 | 1 | 0.50 |
+LRM-15 | LT | 5 | 3 | 7.00 |
+@Gauss Rifle (16) | RT | -- | 2 | 2.00 |
+@LRM-15 (16) | LT | -- | 2 | 2.00 |
+@MG (1/2) (100) | CT | -- | 1 | 0.50 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 9 | Points: 21 |
+3j | 4 | 4 | 3 | 0 | 4 | 0 | Structure: 7 | |
+Special Abilities: SRCH, EEE, ES, SOA, IF 1 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+11/30/2009
+Ice Hellion
+A bit less armour and firepower at long range but better cooling capacities and more firepower at close range.
+Nice job.

@@ -1,0 +1,83 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=12181
+WAYBACK CAPTURE: 20090905012422
+FILE: pages/solaris7/s7_design_battlemech_12181.html
+TITLE: UrbanMech UM-FK61
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #12181
+MONDAY, AUGUST 24, 2009
+114 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=12181 ]
+UrbanMech UM-FK61
+Level: Custom Level 1 / 3025
+Technology: Inner Sphere  Biped
+Tonnage: 30 Tons
+Designer: cmstea0
+Armory: Field Kit Technologies, Ltd.
+UrbanMech UM-FK61
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 2675 |
+Extinct By: | Never |
+Chassis: | Republic-R |
+Power Plant: | Leenex 120 Fusion Engine |
+Cruising Speed: | 43.0 km/h |
+Maximum Speed: | 64.5 km/h |
+Jump Jets: | Pitban 6000 |
+Jump Capacity: | 60 meters |
+Armor: | Durallex Medium Standard |
+Armament: |
+2 SRM-6s |
+1Harmon Small Laser |
+1 Small Laser |
+Manufacturer: | Orgus Industries |
+Primary Factory: | Marcus |
+Communications System: | Dalban Interact |
+Targeting and Tracking System: | Dalban Urban |
+Technology Base: | Inner Sphere | 30 tons |
+Chassis Config: | Biped | Cost: | 2,029,350 C-Bills |
+BV2: | 585 | Tech Rating/Era Availability: | D/C-E-D |
+|
+Equipment | | | Mass |
+Internal Structure: | | 3.0 |
+Engine: | 120 | Fusion Engine | 4.0 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 2 Standard |
+Jump Jet Locations: 2 CT | 1.0 |
+Heat Sinks: | 12 - Single (4 in engine) | 2.0 |
+Heat Sink Locations: 2 LT, 2 RT, 2 LL, 2 RL |
+Gyro: | Standard | 2.0 |
+Cockpit: | Standard | 3.0 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: | 96 points - Standard | 6.0 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 10 | 11 |
+Center Torso (rear): | | 8 |
+R/L Torso: | 7 | 8 |
+R/L Torso (rear): | | 4 |
+R/L Arm: | 5 | 10 |
+R/L Leg: | 7 | 12 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Small Laser | LT | 1 | 1 | 0.5 |
+2 SRM-6s | RA | 8 | 4 | 6.0 |
+Small Laser | LA | 1 | 1 | 0.5 |
+2 @SRM-6 (30) | RT | -- | 2 | 2.00 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+8/25/2009
+Knightmare
+Or move one SRM from the arm to the torso, thereby retaining the ammunition close to the launcher.
+8/25/2009
+Ice Hellion
+An interesting change but I do agree with LostInSpace, another Jump Jet would be a good thing.
+You could also move one SRM to the other arm (unless you want to keep it there for fluff reasons).
+8/24/2009
+LostInSpace
+I might remove a small laser for another jump jet, especially for city-fighting, and maybe that extra heat sink for a medium laser. Otherwise, a face-full of SRMs is always a good thing.
+8/24/2009
+cmstea0
+The AC/10 and underpowered engine have been removed, and replaced with a larger engine [the Leenex 120], 2 SRM-6 packs, an additional small laser, and a heat sink. This makes the mech somewhat more useful in open terrain, and still provides decent close range firepower for city fighting.

@@ -1,0 +1,193 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1182
+WAYBACK CAPTURE: 20050507065511
+FILE: pages/solaris7/s7_design_battlemech_1182.html
+TITLE: Defender DFR-1
+
+Defender - DFR-1 : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1182
+THURSDAY, APRIL 03, 2003
+UPDATE: 12/9/2004
+214 DOWNLOADS
+Defender DFR-1 |
+Level: |
+Custom Level 1 / 3026 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Enigma |
+Armory: |
+Armington Munitions |
+|
+Faction Availability |
+|
+House Allard-Liao |
+Inner Sphere |
+|
+House Davion |
+Inner Sphere |
+|
+House Davion |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE MARCH 4, 3026 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 175 |
+7T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Standard Heat Sinks: |
+10  |
+0T |
+|
+7 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+3.5 |
+7 |
+Head |
+3 |
+9 |
+Center Torso |
+11 |
+16/5 |
+L/R Torso |
+8 |
+11/4 |
+L/R Arm |
+6 |
+11 |
+L/R Leg |
+8 |
+15 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Jump Jets |
+LT |
+1 |
+0.5 |
+1 |
+SRM-4 |
+LT |
+1 |
+2 |
+1 |
+Ammo (SRM-4) 25 |
+LT |
+1 |
+1 |
+1 |
+Heat Sink |
+CT |
+1 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+RT |
+1 |
+0.5 |
+1 |
+Machine Gun |
+RT |
+1 |
+0.5 |
+1 |
+Ammo (Machine Gun) 100 |
+RT |
+1 |
+0.5 |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+1 |
+Heat Sink |
+LL |
+1 |
+1 |
+1 |
+Jump Jets |
+LL |
+1 |
+0.5 |
+1 |
+Heat Sink |
+RL |
+1 |
+1 |
+1 |
+Jump Jets |
+RL |
+1 |
+0.5 |
+|
+Totals |
+|
+15 |
+12.5 |
+|
+Overview: |
+Our first true production model. This mech was designed to fight in the built up areas of a planet. The weapons were chosen to give the pilot a good punch in tight spots. The basic design started as a improved Stinger, but with an increase of five tons to the basic frame. |
+Capabilities: |
+The design process for the DFR-1 began by looking at the speed needed in a city fight and the weapons best suited for the fight. Our designers figured that a cruising speed of 54 KPH as a good controllable speed. The weapons were chosen by the techs of our customization shops, looking at the requirements of other machines that fight in the cities. |
+Configuration / Variants: |
+No authourized variants have been done to date. Individual pilots and techs have made minor changes in weapons configurations only. |
+|
+|
+|
+|
+|

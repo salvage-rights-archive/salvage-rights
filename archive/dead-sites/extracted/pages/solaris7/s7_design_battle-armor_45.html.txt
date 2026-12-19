@@ -1,0 +1,91 @@
+SOURCE: http://www.solaris7.com:80/TRO/BattleArmor/BattleArmorInfo.asp?ID=45
+WAYBACK CAPTURE: 20050916110233
+FILE: pages/solaris7/s7_design_battle-armor_45.html
+TITLE: Ravage  1
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #45
+TUESDAY, JUNE 01, 2004
+211 DOWNLOADS
+Ravage  1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Medium Humanoid |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE MARCH 4, 3067 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+BATTLE ARMOUR CONSTRUCTION REPORT
+Battle Armour Name: Ravage 1
+Tech Base: Inner Sphere
+Chassis Design: Humanoid
+Chassis Weight: Medium -Chassis Weight 751 - 1000kg
+Chassis Movement:
+Ground Movement: 32.4 km/h
+Jump Distance: 90m
+Armour Type: Advanced
+OVERVIEW:
+The Ravage is the standard battle armor in use. She has good speed
+and jump cability/
+CAPABILITITES:
+Moving at fast speed for battle armor she can sneak up on enemy
+armored assets and attack. Its not unusual to see the Ravage hiding
+in tree's waiting for the passing by enemy units.190kg of space for SP
+weapons and 2 slots for AP weapons allows her to carry a nice
+areseal into battle. One Intrestng feature added onto the ravage is
+the adidition of a grappling hook. THis allows her to swarm her target.
+Usually the hook has a magnetic head that attaches to the armor of a
+mech even though mech armor has no magnetic properties the hook
+uses a minature magnetic pulse to force itself to be attached to armor
+staying on thier long enough to allow the armor to get on plant thier
+explosives or fire thier weapons and get off.
+DEPLOYMENT:
+Its the main battle armor in use. About 500 or so are in use and
+production continues at several locations.
+--------------------------------------------------------------------------------
+-- DETAILED REPORT --
+Type/Model: Ravage 1
+Chassis Details: Slots Mass
+Chassis Class: Medium Humanoid 0 175
+Motive Systems:
+Ground Movement: 3 MP 0 80
+Jump Distance: 3 MP 0 80
+Armor Type: 6 points Advanced 5 240
+Chassis Manipulators:
+Left Arm: Basic Manipulator 0 0
+Right Arm: No Manipulators 0 0
+--------------------------------------------------------------------------------
+Weapons and Equipment: Loc Shots Slots Mass
+Anti-Personel Weapon Mount LA N/A 1 5
+-Custom/Configurable Selection- LA N/A 0 0
+Anti-Personel Weapon Mount RA N/A 1 5
+-Custom/Configurable Selection- RA N/A 0 0
+Modular Weapon Mount RA N/A 1 10
+- Weapon Mass (190kg) RA-MWM N/A 0 190
+Chassis Totals: 3 1000
+Slots and Mass Left: 7 0
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Doc |
+0 |
+6/6/2004 |
+|
+Another suit that can use some work. 6 points of armro, and advanced at that is pretty subpar. 190 kg might seem impressive, but it won't even get you a small laser. The 3/3 movement is nice, but you're sacrificing too much for it, and really not getting anything in return. |
+|

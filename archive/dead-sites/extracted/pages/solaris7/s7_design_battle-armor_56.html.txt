@@ -1,0 +1,182 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=56
+WAYBACK CAPTURE: 20071012184130
+FILE: pages/solaris7/s7_design_battle-armor_56.html
+TITLE: Fallschirmjäger Battle Armor FJ-X
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #56
+MONDAY, JUNE 28, 2004
+882 DOWNLOADS
+Fallschirmjäger Battle Armor FJ-X |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Light Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE JUNE 12, 3067 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+Type/Model: |
+Fallschirmjäger Battle Armor FJ-X |
+Tech: |
+Inner Sphere / 3135 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Light Battle Armor (401 - 750 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+21.6 km/h |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Basic Stealth |
+Manufacturer:    Lyran Commonwealth
+Location:    Thrakard
+Overview:
+Despite the apparent peace that Stone's reforms brought to the Inner Sphere, it was merely the calm before the storm.   Beneath the sea of tranquility laid tension and agression, simmering and waiting to boil over.   Though the Great Houses made a public showing of following Stone and scrapping large numbers of BattleMechs and downsizing their armies.   Behind the scenes though was quite different.   For every 'Mech scrapped, dozens were decommissioned and mothballed.   For every 'Mech unit disbanded, three regiments of armor and infantry took their place.   In this era, battle armor became a staple of the army, using suits dating back to times before the Jihad.
+The collapse of the HPG network proved a perfect opportunity for territority to be regained and old scores to be settled.   The Lyran Commonwealth was no exception, with several operations in the works to take advantage of the collapse.
+The FJ-X Fallschirmjäger was part of Archon Melissa Stiener's rearmament program, to launch her blitzkreig against both the Marik-Stewart Commonwealth and the Republic of the Sphere.   The Fallschirmjäger is intended to be a first-wave weapon, dropping to secure landing zones or disrupt the enemy behind the lines.
+Capabilities:
+The FJ-X Fallschirmjäger is a light suit, appearing to be nothing more than a bulkier PA(L) suit.   Though lacking many of the advantages of heavier suits, it does allow for a more natural wear and gives the trooper the ability to perform many of the same actions as unagumented infantry.   the Fallschirmjäger is equipped with a jump pack, allowing for it to leap up to 90 meters at a time.   This gives the Fallschirmjäger better mobility, including the ability to perform HALO and orbital drops.   As the FJ-X is intended to work for extended periods of time without support, the suit was equipped with additional fuel tanks, prolonging the life of the jump jets.   To give the Fallschirmjäger better speed over conventional infantry without the reliance on the jump jets, the leg myomer "muscles" were reinforced, allowing the Fallschirmjäger to cover twice as much distance on the ground as conventional infantry.   A helmet mounted searchlight can illuminate up to 270 meters, and can shine light in both visible, IR, and UV spectrums.   A modular anti-personnel hardpoint on the left arm gives the Fallschirmjäger additional firepower, while the armored gloved hands can carry another one or operator tools, explosives, or machinery.   The remaining mass of the Fallschirmjäger is dedicated to additional equipment such as tools, extra ammunition, grenades, satchel charges, and other essential mission equipment.   The suits integral life support is good for twelve hours, though using the helmet's filters can make that last.   The onboard batteries are good for twenty-four hours.   Both can easily be changed out in the field under five minutes, and feature 30 minute reserves.   For protection, the Fallschirmjäger carries Lite Stealth, making the FJ-X harder to hit   and can stop a medium grade or Class 5 Autocannon.
+Variants:
+Though the Fallschirmjäger lacks the modular weapon mounts found on most battle armor designs, engineers have created several variants to provide Fallschirmjäger teams with heavier firepower.   The FJ-MG lacks the anti-personnel weapon, instead featuring a support-class Machine Gun.   The FJ-GL features an automatic 40mm grenade launcher.   The FJ-TAG uses Target Acquisition Gear, allowing the Fallschirmjäger to spot for friending artillery and airstrikes.   The Fallschirmjäger Mk. II is a heavier design, falling into the medium-weight class and featuring a support-class machine gun as standard armament.
+Type/Model: |
+Fallschirmjäger Battle Armor FJ-X |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Light Class Humanoid |
+0 |
+100 |
+Motive System: |
+Ground Movement (2 MP) |
+0 |
+30 |
+|
+Jump Jets (3 MP) |
+0 |
+75 |
+|
+Parafoil (Body) |
+1 |
+35 |
+Armor Type: |
+6 Points Basic Stealth |
+3 |
+330 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Armored Glove |
+0 |
+0 |
+Right Arm: |
+Armored Glove |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Mission Equipment (120kg Capy) |
+Body |
+|
+1 |
+0 |
+|
+Fuel Tank |
+Body |
+|
+1 |
+50 |
+|
+Searchlight |
+Body |
+|
+1 |
+5 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+5 |
+5 |
+|
+(Anti-Personnel Weapon Space) |
+LA |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+8 |
+630 |
+|
+Slots & Mass Left: |
+|
+|
+0 |
+120 |
+|
+Calculated Factors: |
+Total Cost: |
+306,000 C-Bills |
+Battle Value: |
+19 (76 for 4) |
+Cost per BV: |
+16,105 |
+Weapon Value: |
+5 (Ratio=.26) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 7/7/6/6,   Coverage: Full |
+|
+IR: +6,   ECM: +6,   Camo: 0 |
+|
+Melee AP: 0,   Target Size Modifier: 0 |
+|
+Movement Modifiers: Walking: +2, Running: +4, Sprinting: +6 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +2,   DEX: 0,   RFL: 0 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+User M.T. |
+0 |
+8/8/2004 |
+|
+A good solid design....like the fluff....just like paratroopers of old. Keep up the good work |
+|

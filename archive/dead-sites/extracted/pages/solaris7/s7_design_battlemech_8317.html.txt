@@ -1,0 +1,248 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8317
+WAYBACK CAPTURE: 20071014041139
+FILE: pages/solaris7/s7_design_battlemech_8317.html
+TITLE: Vigoth VG-01
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8317
+FRIDAY, APRIL 20, 2007
+UPDATE: 4/25/2007
+235 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8317]
+|
+Vigoth VG-01 |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Prince of Darkness |
+Armory: |
+PoD's N&B II armory |
+|
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 26, 2751 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 175 |
+7T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Standard Heat Sinks: |
+13 |
+1T |
+|
+7 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+3.5 |
+6 |
+Head |
+3 |
+9 |
+Center Torso |
+11 |
+13/4 |
+L/R Torso |
+8 |
+10/3 |
+L/R Arm |
+6 |
+9 |
+L/R Leg |
+8 |
+13 |
+|
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Laser |
+RT |
+2 |
+5 |
+1 |
+SRM-2 |
+LA |
+1 |
+1 |
+1 |
+Machine Gun |
+RA |
+1 |
+0.5 |
+1 |
+Ammo (Machine Gun) 100 |
+RA |
+1 |
+0.5 |
+1 |
+Ammo (SRM-2) 50 |
+LA |
+1 |
+1 |
+1 |
+Heat Sink |
+LL |
+1 |
+1 |
+1 |
+Heat Sink |
+RL |
+1 |
+1 |
+1 |
+Heat Sink |
+H |
+1 |
+1 |
+1 |
+Heat Sink |
+RT |
+3 |
+3 |
+1 |
+Jump Jets |
+LT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+RT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+LL |
+1 |
+0.5 |
+1 |
+Jump Jets |
+RL |
+1 |
+0.5 |
+|
+Totals |
+|
+16 |
+12.5 |
+Overview: |
+The Successor Houses all use the well known Hunchback- known for being a terribly powerful medium and short range scrapper, the old HBK-4G Hunchback had few problems for what it was made to do. But those problems were great- for a city fighter, it mounted no Jump Jets, which are very useful in those environments, had no real ammunition reserves for it's massive Tomodzuru Type 20 autocannon, and had little in the way of Anti-infantry and anti-vehicle capability. It has been well documented that single Hunchbacks have been damaged or destroyed by simple squads of infantry with carefully placed Vibrabomb mines.
+Defiance industries on Hesperus II had an idea- Battlemech that could support and supplement their larger Hunchback brothers. The risks were great- if the design was poor, Defiance would need a saving grace to not go bankrupt; it had to succeed. But, it would be hard- for it would have some of the highest standards ever recorded. |
+Capabilities: |
+In order to supplement the Medium Hunchbacks, a Light design had to be used. At first, a 25 ton design was going to be used, but there was not enough for other weapons- only one heavy weapon could be mounted, keeping the design from carrying any anti-vehicle or anti-infantry weapons. Jump Jets could not be used, either- a major problem. Thus, Defiance industries instituted a large number of restrictions and guidelines for the mech, including-
+A. All 'mechs must be within the Light class.
+B. The speed must be at least double that of the Hunchback, in walking speed.
+C. The total damage of the main gun must be around half of the origional gun.
+D. They must mount some form of jump jets.
+E. It must be capable of easily fighting vehicles and infantry.
+The design team did not know what to do- the only chassis that could mount that kind of firepower had to be 35 tons. At first, the design team wanted to mount several highly advanced technologies, including Endo Steel for the internal skeleton, Double Heat Sinks, and a Beagle Active Probe. But Defiance would not let them- it was too high of a cost.
+Beginning with a brand-new Hunchback chassis, the designers decided to shave off all of the internal structure until a weight of 3.5 tons was reached with full equality. A standard cockpit, from the Hunchback itself, was made smaller, while the origional Sony MST-15 Communications system was kept. But due to differences in weapon systems, the Tacticon Tracer 300 was not kept- the Tacticon was normally used for heavy autocannon targeting, not for energy weapon or missile targeting, which it was going to have to mount.
+In order to keep the 'mech under speed parameters, a 175 Omni engine was to be used. It's small, commercial nature meant that it is easily bought, and that it can run at a top speed of 86.7 KPH, thus filling the requirement for speed. Five jump jets, all evenly spaced through the 'mech, were then added, giving it a very high level of manuverabilty, especially within a city.
+For a half-power weapon, the answer was obvious- a Large Laser was added to the right torso, just like in the old Hunchback. The SunGlow Type 2 Large Laser, with superior range, lower weight, and smaller size, was perfect for the role. It even did near half the damage- a great boon to the designers.
+The Tacticon Tracer 300, which was going to be used, could not- the SunGlow Type 2 was so close to the cockpit that it interferred with the targeting sensors- the high output of the Laser gave a surge to the system, interferring with the processes.  The Tacticon Tracer 300 thus could not be used.
+So, the designers were hurting for a system. But like a saving grace, Defiance got two things- the Targeting system from a W arhammer, and several parts from an old BAP. It was decided to use the hardier O/P 1500 ARB system with several BAP parts instead of using the Tacticon Tracer 300- as the main system for the targeting system was damaged. The end result was a more expensive, yet better functioning unit, even better for firing at infantry.
+Within the cities, vehicles are commonplace.  So in order to fight vehicles, the answer was obvious- a Bical SRM 2 pack, supplied with Inferno rounds. Within the confines of a city, vehicles cannot move out of the way, and are thus powerless to the heat-adding properties of the fire gel. The inferno missile is also effective against 'mechs and infantry, and can help in starting an all-important fire.
+Armor coverage is by no means minimal. Six tonnes of armor was provided, giving a large ammount of protection for it's size.
+The final four tons were to be used for required things. The first thing to be added was a Machine Gun and a Half-Ton of ammo. Known for annihilating infantry, and for it's no heat generation, the machine gun was a requirement. The other three tons were for extra Heat Sinks, to help dissapate all the extra heat made by the SunGlow Type 2 Large Laser.
+The name Vigoth came from a very odd source- it came from an odd creature that inhabited the planet of Lost in the far pirephery of the Lyran space. The creature is massive and hunched, with large spines coming out of it's back and glowing orange skin. Normally seen in pairs and armored in chintinous plating, would attack humans when frightened or spooked. There was no more information outside of that- up to that point, none had been captured for study.  But, the Defiance industries head members decided it was a good name for the new 'mech, and the name stuck.
+|
+Configuration / Variants: |
+Unfotunetly, the succession wars were not kind to this 'mech and it's odd targeting and tracking system- after the second succession war, there were no more parts for the BAP influenced targeting system, so a normal system had to be used. This was bad- the Large Laser interfered with the main system, and thus, the 'mech was mainly disbanded in all but the pirate kingdoms. This means that there are many different types, so many different variants that it is hard to really track the different types.
+But history has been good to the design. Several have turned up in Star League Caches, and with the similarity to the Hunchback, have been capable of being repaired easily, especially within Marik forces, who continue to produce the design.
+|
+Battle History: |
+During the Battle of Pike IV in 3012, when dual Hunchbacks went into the city, killing off lighter 'mechs, several Vigoth were used to escort and to supplement the Hunchbacks, buy destroying infantry bunkers and killing off any vehicles in their way. Unfortunetly, they did not recieve any of the rewards- they only supported, not destroyed. |
+Deployment: |
+After the second Succession war, only House Marik deployed the Vigoth in any real numbers, but with the re-discovery of ancient Star-League tech, have been making a major comeback.  They are now also seen within Lyran forces again, and several shorter runs have been made in the Federated Commonwealth.
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Death |
+0 |
+5/25/2007 |
+|
+This is meant to be support for a hunchback? It seems like a lance of these alone would be more valuable then a pair of hunchbacks. But it's a good design. Keep it up, Prince. |
+Ironraven |
+0 |
+4/22/2007 |
+|
+Your ability is improving. My only major concern with it is that for all but longer ranged engagements, you are very limited by your ammunition supply and the general lack of impressiveness of the MG. And heat will be a beast- a LL would have given you better flexibility and two more HSs. |
+Ice Hellion |
+0 |
+4/22/2007 |
+|
+If it is meant as a support 'Mech for the Hunchback, I would not give it a PPC since a Large Laser should be enough, giving you more free tons to increase the weapons aimed at infantry and vehicles.
+Nice job. |
+Cypher Himura |
+0 |
+4/21/2007 |
+|
+Hmm, looking good so far. |
+Kit |
+0 |
+4/21/2007 |
+|
+The fluff for your last 'Mech is better, but this still shows that you have been improving significantly. |
+Toodles |
+0 |
+4/21/2007 |
+|
+scary mech. might run hot after a while, but a scary mech. |
+Prince of Darkness |
+0 |
+4/20/2007 |
+5/1/2007 |
+Okay, it has been edited, and I have followed Ice's ideas- It now has a LL and 3 extra HS. |
+|

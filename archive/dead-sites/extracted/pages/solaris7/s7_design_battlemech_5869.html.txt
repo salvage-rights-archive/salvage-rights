@@ -1,0 +1,287 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5869
+WAYBACK CAPTURE: 20071012224845
+FILE: pages/solaris7/s7_design_battlemech_5869.html
+TITLE: Munch Munch PAC-MN
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #5869
+THURSDAY, MARCH 09, 2006
+UPDATE: 7/9/2006
+319 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5869]
+|
+Munch Munch PAC-MN |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Clan Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Samak |
+Armory: |
+PyroTechNix Skunk Works |
+DBM (The Drawing Board) File | HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MARCH 3, 3067 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Munch Munch PAC-MN |
+Tech: |
+Clan / 3067 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 3, Standard design |
+|
+|
+Mass: |
+100 tons |
+Chassis: |
+PyroTechNix Assault-C Standard |
+Power Plant: |
+300 Clan Model XT4 XL Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Forging SA722 with CASE Standard |
+Armament:
+2 Series 7K ER Large Lasers
+1 Clan Mk. XVII ER PPC
+1 DS Series Omega Rotary AC/20 (UK)
+Manufacturer:    PyroTechNix Skunk Works
+Location:    Terra
+Communications System:    TJ6 "Bell" Integrated Communications System
+Targeting & Tracking System: RCA Instatrac Mark VI
+Overview:
+"How much for the Rotary AC's?"
+"Half a million C-Bills, each"
+"You sure that this is a legit deal?   We're kinda out here with our assets out in the open."
+"All Clan Diamond Shark cares about is open wallets and closed mouths.   We'll sell you Spheriods anything you want, just keep it quiet."
+"Fine, fine.   I'll take that entire lot of RACs then, as well as the Endo and Ferro."
+"Engines this time around?"
+"No, we still have plenty, although some we are running low on heat sinks."
+"Standard doubles, or the Lasers?"
+"Either, although the lasers tend to creep out most of our customers.   Leave it to the Falcons to create something that makes the mech look haunted."
+"Hehe, they thought it looked like a Jade Falcons plumage, but most of the rest of the Clans agree with you, although the Trueborns aren't scared of them like you Spheriods are."
+"Just give me the damn invoice."
+"Here it is, see you next month"
+"Yeah, next month"
+As PyroTechNix Skunk Works is way out in the Periphery, they rely on any source of materials that they can get on a regular basis.   This along with Clan Diamond Sharks increasing willingness to deal with Inner Sphere interests, has led to several breakthoughs in both weapon systems and economies.   It is unknown how they first aquirred a Davion RAC, but once they had one, Diamond Shark scientists wasted no time in adapting it to Clan technolgy, and soon the Clans   had a terrifing new weapon, a Rotary clas-20 AC.   Naturally, every Mechjock on Solaris had the same reaction.   "What those Clan bastards have a NEW superweapon?! I want one!"
+PyroTechNix Skunk Works newest monstrosity, the Munch Munch, carries just such a weapon.   built using a standard chassis and armour, the Mech was easy to build early on.   The hard part became the integration of the Clan RAC-20 and PyroTechNix componets.   Unable to find a solution that worked, and afraid of a repeat of the Claymore insident, (See archieved files for more information)   the engineers finally hit with a new and simple idea. use Clan electronics and weapons.   While these cost a little more and even the Diamond Sharks are weary of allowing an IS firm to build Clan grade mechs wholesale, (although this may be due inpart to their wanting to sell said mechs) the limited production run of the Munch Munch eased their fears, and PyroTechNix began production in 3067.   As for the name, all anybody can find out is that a container of Glengarry Reserve arrived at the same time as the latest shipment of Heavy Gauss Rifles, and this project was named shortly after.   All that needs to be said is, draw your own conclusions.
+Capabilities:
+Pure, raw, distructive power, thats what the Munch Munch is all about.   With a Targeting computer linked to twin ERLL and a PPC, the mech would be feared at long ranges by even the most hardened MechWarrior, it is the left arm that scares them the most.   A RAC-20, one of the deadliest advances ever in the history of warfare, is mounted there, and carries 8 tons of ammo.   While this may seem like alot, it is not enough to let the RAC fire 8 salvos at its highest setting.   Luckily, with the TC, and other weapons, unless it is severly outnumbered, 8 tons is more than enough to reduce its opposition to scrap.
+To help protect the mech and the enormous amount of ammo it carries, the Munch Munch carries 19.5 tons of standard armour, the maximum the chassis can handle.   A standard chassis is also used to free up room for the weapons and heat sinks.   While Clan spec Ferro Fibrous armour and Endo-steel where on hand, their bulk would have cut down on internal space, and that space was despartly needed.   The only concession to weight saving was a Clan built XL engine.
+Finally, a total of 21 Clan Double heat-sinks were used.   While even this amount of heat dissipation makes Alpha strikes when the RAC is on full speed impossible, it does allow the pilot to fire multipul weapons, and these salvos can be deadly.
+Battle History:
+Making a name for itself on Solaris VII, the Munch Munch has one very notable death under its belt.   A brand new Balrog Mk II faced off against the Munch Munch in a very exciting match.   as they both wanted to close to bring their close range firepower to bear, neither hid from each other, and very little manuvering took place, they more or less ran right at eachother.   A little long range sniping too place, then thanks to supior Clan technology, the Munch Munch was at optimum distance first, and unloaded on the Balrog.   The Balrog took 3 RAC hits but stayed on its feet, the next salvo did it, 4 RAC hits and a PPC blast where too much, and the Balrog died a spectacular death.   The planet is already abuzz with word that a rematch is in the works.
+Variants:
+Too new and too few in number, at this moment, there is only the stock version, although since most are on Solaris, it is only a matter of time before they are Customized.
+Deployment
+So far, only 5 have been built.   4 are confirmed on Solaris VII, while the fifth as disappeared.   We at PyroTechNix take no responsibilty for what happens where ever it turns up.
+Type/Model: |
+Munch Munch PAC-MN |
+Mass: |
+100 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+152 pts Standard |
+0 |
+10.00 |
+Engine: |
+300 XL |
+10 |
+9.50 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+21 Double [42] |
+18 |
+11.00 |
+(Heat Sink Loc: 3 RA, 1 LT, 2 RT, 1 CT, 1 LL, 1 RL)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+307 pts Standard |
+0 |
+19.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+31 |
+46 |
+|
+Center Torso (Rear): |
+|
+16 |
+|
+L/R Side Torso: |
+21 |
+32/32 |
+|
+L/R Side Torso (Rear): |
+|
+10/10 |
+|
+L/R Arm: |
+17 |
+34/34 |
+|
+L/R Leg: |
+21 |
+42/42 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 ER Large Lasers |
+RA |
+24 |
+|
+2 |
+8.00 |
+1 ER PPC |
+RA |
+15 |
+|
+2 |
+6.00 |
+1 Rotary AC/20 (UK) |
+LA |
+7 |
+40 |
+18 |
+24.00 |
+(Ammo Loc: 8 LT)
+1 Targeting Computer |
+RT |
+|
+|
+6 |
+6.00 |
+TOTALS: |
+|
+81 |
+|
+77 |
+100.00 |
+Crits & Tons Left: |
+|
+|
+|
+1 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+23,926,000 C-Bills |
+Battle Value: |
+3,093 |
+Cost per BV: |
+7,735.53 |
+Weapon Value: |
+4,323 / 4,323 (Ratio = 1.40 / 1.40) |
+Damage Factors:     |
+SRDmg = 63; MRDmg = 38; LRDmg = 21 |
+BattleForce2: |
+MP: 3,    Armor/Structure: 8/6 |
+|
+Damage PB/M/L: 8/7/2,    Overheat: 4 |
+|
+Class: MA,    Point Value: 31 |
+Created with HeavyMetal Pro
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Darkwarrior |
+5 |
+8/12/2007 |
+|
+Nice! I have a mech like this but it has 3 streak SRM 6s instead of the PPC and TC. Also mine only has 6 tons of RAC 20 ammo instead of your 8. I was also thinking about a varient of mine that has a TC but dang, you beat me. I still have to post mine. Nice fluff and good design. |
+Knightmare |
+5 |
+10/23/2006 |
+|
+Orbital bombardment and lots of it. Though a few nice Arrow IVs would work right lovely as well...Great work here Samak. |
+Gauntlet |
+4 |
+3/13/2006 |
+|
+M'kay, so...maybe this slugger machine IS pretty good. Yes, it defeated my newly renovated Balrog. However, in my own defence...I goofed in the fight, and didn't use the cover correctly to close. All I would have needed was 1 good hatchet strike. Anyhow...I'm going to look at it like this. You needed to make a level 3 mech to defeat the Balrog MK II. Had your mech been a level 2, perhaps the story would have been different! At any rate, good job, and good fluff! |
+Ice Hellion |
+0 |
+3/12/2006 |
+|
+Nice fluff with some interesting dealing with the Diamond Sharks (who said traitors?).
+Quite munchy and frightening. I am glad I can still use my speed to get away from it and I can call on Knightmare's aerospace assets to destroy it :P |
+Takaun |
+5 |
+3/10/2006 |
+3/11/2006 |
+How about some satuation bombing. I don't want to be anywhere near this guy.
+You've got a great story line here with that fluff. Maybe a short in the works????? |
+Iron Wolf |
+0 |
+3/10/2006 |
+3/10/2006 |
+This thing will sure "munch" on the enemy!
+Sorry, couldn't resist the lame joke. But seriously, I don't want to be within 20 miles of this thing. I'd be in a 6/9/6 heavy with LRM-20s up the ying-yang to take this thing on... and even then.... |
+Warhawk |
+5 |
+3/10/2006 |
+|
+Terrifying, oh so terrifying.
+Good fluff and a deadly 'Mech. |
+|

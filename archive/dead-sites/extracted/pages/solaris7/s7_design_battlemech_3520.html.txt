@@ -1,0 +1,174 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3520
+WAYBACK CAPTURE: 20071013230543
+FILE: pages/solaris7/s7_design_battlemech_3520.html
+TITLE: Poacher PCH-3R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3520
+SATURDAY, APRIL 23, 2005
+UPDATE: 10/28/2005
+525 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3520]
+|
+Poacher PCH-3R |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+25 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JANUARY 29, 3005 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 125 |
+4T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+10  |
+0T |
+|
+5 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+2.5 |
+5.5 |
+Head |
+3 |
+9 |
+Center Torso |
+8 |
+10/5 |
+L/R Torso |
+6 |
+8/4 |
+L/R Arm |
+4 |
+8 |
+L/R Leg |
+6 |
+12 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+3 |
+Small Laser |
+RA |
+3 |
+1.5 |
+3 |
+Small Laser |
+LA |
+3 |
+1.5 |
+1 |
+Large Laser |
+CT |
+2 |
+5 |
+2 |
+Heat Sink |
+RT |
+2 |
+2 |
+2 |
+Heat Sink |
+LT |
+2 |
+2 |
+1 |
+Heat Sink |
+H |
+1 |
+1 |
+|
+Totals |
+|
+13 |
+8 |
+|
+Overview: |
+Near the end of the 30th Century the Lyran government quietly called upon its two main `Mech-production facilities, TharHes on Tharkad, and Defiance Industries on Hesperus II, to develop a new Light to Medium `Mech for its forces. Archon Alessando Steiner had come to admit that his people's love for large `Mechs was leaving a huge gap in their front-line defenses, which the Kuritans gladly took advantage of with their mass of Jenner and Panther forces.
+They needed a design that could straddle these two design concepts:
+Fast short-range
+Long-range striking power
+The bidding was fierce between these two giants, but Defiance Industries eventually won-out, although it would be decades before its Hatchetman project would prove fruitful. During this time, the limited funding towards new innovations that TharHes RnD received was put towards developing a new light design, the Poacher.
+The failure of Archon Alessando Steiner's "Concentrated Weakness" policy, and resulting forced retirement, has placed the Poacher program on indeffinite hold, but TharHes Industries was able to place a limited number of Poachers into the hands of the Lyran military before this. |
+Capabilities: |
+TharHes engineers began in 2996, with a hull-down concept and a steeply inclined profile. It was hoped that the sharp angles would help to deflect enemy missiles and ballistics. The original prototype model was actually built on a reinforced Locust chassis.
+To give the Poacher the ability to close with the slowe Panther models, they imported a Doorman 125 Fusion Engine from Carlisle for the 25 ton frame. This gave the Poacher enough of a speed advantage, that they did not feel it necessary to include Jump Jets on the design.
+For long-range striking ability, the TharHes engineers chose the TharHes Thunderbolt Large Laser. The range of this weapon easilly fit between the comfortable engagement envelopes of the Kuritan Jenner and Panther designs. This gave the Poacher the ability to strike enemy Jenners before they were able to come within range of their own weapon systems.
+For Close-in firepower, a tripple-array of TharHes Small Lasers was installed into each arm. This not only makes the Poacher a deadly point-defense fighter, but the efficiency of the TharHes model means that the Poacher can deliver more consistant damage, over time, than the enemy Jenner model. |
+Configuration / Variants: |
+The short production history of the Poacher has allowed for little experimentation on the design, but the original construction files mention a possible upgrade of the Poacher's support weapons by replacing four of the Small Lasers with a pair of Mediums. This change would give the Poacher a more even damage increase as it closed with enemy units. |
+Battle History: |
+With the Lyran front-line defenses severely cut back by Archon Katrina Steiner in 3008, House Kurita made an attempt to raid a group of warehouses, protected by a light surveillance unit of the Waco Rangers, on Kobe.
+Composed mainly of fast VTOLs, supported by Jenners and Panthers, the raiders approached the warehouses swiftly. While the VTOLs remained at range on a nearby bluff with the Panthers, the Jenners moved in to clear out the opposition. To their surprise, a Lance of the newly developed Poachers sliced through the oncomming Jenners with ease, taking-out or severely wounding many of them with the initial barrage.
+The enemy Jenners scattered in confusion only to be gunned-down by a pair of Commandos, whos SRMs made short work of the Jenners exposed internals. This brought the Panthers down from their support-positions. Using the longer range of their Particle Cannons, they were able to force the Waco Rangers to fall back within the protective cover of the warehouses. The Panthers remained outside, keeping the Rangers pinned-down, and called in the VTOLs to begin picking through the Lyran supplies.
+This gave the Rangers enough time to regroup. The remaining Lance of Poachers and Commandos rushed the grounded VTOLs, destroying two of them, before they could take off. THe Kuritan Panthers retaliated with PPC fire, destroying one of the Commandos brfore the Poachers could close with them. Both sides were heavilly damaged, and retreated within the confined spaces of the warehouses to play a deadly game of cat and mouse.
+Two of the Panthers were destroyed, but they continued to hold the advantage, until the Waco Rangers' fire-support Lance of Crusaders and Archers moved in from a neighboring site. Only one of the Panthers was able to escape to bring news of the new Lyran `Mech back to the Draconis Combine. |
+Deployment: |
+As of 3025, only a handful of Poachers remain in use within the Lyran military. The immediate success of the Defiance Industry's Hatchetman leaves little room in the LCAF's budget for an even lighter design. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+4/28/2005 |
+|
+A nice harrasser that could work well against 'Mechs from DC.
+The weapons pack enough firepower at long range to worry the Jenner and the speed and heavy firepower at close range are more than enough to give troubles to the Panther. However if the Panther manages to stay at long ranges (probably in restricted grounds), it will be difficult for the Poacher to perform well.
+An interesting lvl 1 design with its strengths and weaknesses.
+Good job. |
+Warhawk |
+5 |
+4/23/2005 |
+|
+Nicely made light 'Mech. A bit on the slow side for fighting Jenners, but against a Panther that bit of extra speed is nice. Good protection and nicely fluffed. Always nice to see a well made lvl 1 'Mech. |
+|

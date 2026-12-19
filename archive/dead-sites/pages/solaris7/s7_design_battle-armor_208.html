@@ -1,0 +1,483 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+
+function adminAlertPopUp(url)
+{
+    if (confirm('Do you want to report this design to the Moderators?'))
+    {
+    alert = window.open(url, "Alert", "width=200,height=200");
+    window.alert.focus();
+    }
+}
+
+function updateFloat(element, add_y)
+{
+    var y = 0;
+    var floater = Get_Object(element);
+    if (document.body.scrollTop) { y=document.body.scrollTop; }
+    if (document.documentElement.scrollTop) {y=document.documentElement.scrollTop; }
+    floater.style.top = y + add_y;
+}
+
+function Get_Object(name) {
+  var fobj
+  if (document.getElementById) {
+    fobj = document.getElementById(name);
+  } else if (document.all) {
+    fobj = document.all[name];
+  } else if (document.layers) {
+    if (document.layers[name]) {
+      fobj = document.layers[name];
+    } else {
+      fobj = document.layers.testP.layers[name];
+    }
+  }
+  return fobj
+}
+
+var ns6 = (document.getElementById)? true:false;
+var ns4 = (document.layers)? true:false;
+var ie4 = (document.all)? true:false;
+
+function getPageCoords (element) {
+  var coords = {x: 0, y: 0};
+  while (element) {
+    coords.x += element.offsetLeft;
+    coords.y += element.offsetTop;
+    element = element.offsetParent;
+  }
+  return coords;
+}
+
+function ShowPopup(sDivName){
+	var Marker;
+	var DivToShow;
+	var MarkerPos;
+
+	if (ns4) DivToShow=document.layers[sDivName]
+		else if (ie4) DivToShow=document.all[sDivName]
+	else if (ns6) DivToShow=document.getElementById(sDivName);
+
+	if (ns4) Marker=document.layers["DivMarker"]
+		else if (ie4) Marker=document.all["DivMarker"]
+	else if (ns6) Marker=document.getElementById("DivMarker");
+
+	MarkerPos=getPageCoords(Marker);
+
+	//DivToShow.style.top = MarkerPos.y;
+	//DivToShow.style.left = MarkerPos.x;
+
+	if (ns4) {
+		getStyleRef(sDivName).top = MarkerPos.y + 230;
+		getStyleRef(sDivName).left = MarkerPos.x + 520;
+	}
+	else {
+		DivToShow.style.top = MarkerPos.y;
+		DivToShow.style.left = MarkerPos.x;
+	}
+
+	if (ns4) DivToShow.visibility = "show"
+		else if (ie4) DivToShow.style.visibility = "visible"
+	else if (ns6) DivToShow.style.visibility="visible";
+
+}
+
+function getStyleRef(id)
+{
+  var value = false;
+
+  if(document.layers)
+    value = document.layers[id];
+  else
+  {
+    if(document.all)
+      value = document.all[id];
+    else
+    {
+      if(document.getElementById)
+        value = document.getElementById(id);
+    }
+    if(value)
+      value = value.style;
+  }  //  end else
+
+  return value;
+}  //  end function
+
+function HidePopup(sDivName){
+	if (ns4) document.layers[sDivName].visibility = "hidden"
+	else if (ie4) document.all[sDivName].style.visibility = "hidden"
+	else if (ns6) document.getElementById(sDivName).style.visibility="hidden";
+}
+//-->
+</script>
+<link REL="stylesheet" TYPE="text/css" HREF="/TRO/Includes/TRO.css">
+<body onscroll="updateFloat('floatingDiv', 5);">
+
+<div class="UpperRightFloat" id="floatingDiv">
+
+<a href="javascript:window.print();"><img src="/Boards/images/icon_print.gif" border="0" alt="Print" title="Print" /></a>&nbsp;
+<a href="javascript:window.close();"><img src="/images/icons/window_delete.png" border="0" alt="Close Window" title="Close Window" /></a>
+</div>
+
+<center><font class="SmallText">
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #208<br>
+THURSDAY, SEPTEMBER 29, 2005<BR>UPDATE: 9/30/2005<BR>
+501 DOWNLOADS<BR><BR></font></center>
+<table WIDTH="675" CELLPADDING="0" CELLSPACING="0" BORDER="0">
+  <tr>
+    <td valign="top">
+	<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+	  <tr>
+	    <td COLSPAN="2" ALIGN="CENTER" Class="Header"><b>Sentinel&nbsp;SNT-1</b></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Level:</td>
+	    <td>
+	    Custom Level 2 / 3050</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Technology:</td>
+	    <td>
+	    Mixed&nbsp;PA(L)&nbsp;Humanoid</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td><font FACE="" SIZE="2">Designer: </td>
+	    <td>
+	    <a href="" onClick="window.opener.location.href='/Members/MemberProfile.asp?ID=2429'; return false;">Iron Wolf</a></td>
+	  </tr>
+	  <tr Class="AltRow">
+	    <td><font FACE="" SIZE="2">Armory: </td>
+		<td>
+		<a href="" onClick="window.opener.location.href='/Armory/ArmoryInfo.asp?ID=1290';window.opener.focus(); return false;">Hyperion Armour Works</a></td>
+	  </tr>
+		
+		 <tr Class="MainRow">
+		   <td colspan="2" align="center"><font SIZE="1" FACE="">&nbsp;</font></td>
+		 </tr>
+		
+	</table>
+	
+<br>
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+  <TR>
+    <TD COLSPAN=3 CLASS="Header">Faction Availability</TD>
+  </TR>
+</table>
+<div class="FactionList" id="FactionList">
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+
+  <TR CLASS="MainRow">
+	
+	<TD ALIGN="CENTER"><IMG SRC='/Images/Logos/MagistracyofCanopus.jpg' BORDER=0 HEIGHT=20 WIDTH=20></TD>
+    <TD>Magistracy of Canopus</TD>
+    <TD CLASS="SmallText">Periphery</TD>
+
+  </TR>
+
+</table>
+</div>
+</td>
+    <td VALIGN="TOP" ALIGN="RIGHT">
+    <table WIDTH="325" HEIGHT="100%" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+      <tr>
+        <td ALIGN="CENTER" Class="Header"><font class="SmallText">BATTLEROM IMAGE OCTOBER&nbsp;22, 3045</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><font class="SmallText">** FOR ISF USE ONLY **</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><IMG SRC='/Files/Members/2429/sentinel4.jpg' HEIGHT='162' WIDTH='325'></td>
+      </tr>
+    </table>
+    </td>
+  </tr>
+  <tr>
+    <td COLSPAN="2"><BR>
+    <title>SentinalSNT-1</title>
+<H4 align="center">BATTLE ARMOUR FACTORY CONSTRUCTION REPORT</h4>
+</br>
+<table border="0">
+<tr align="left">
+<th>Battle Armour Name:</th>
+<th>Sentinel SNT-1</th>
+</tr>
+<tr>
+<td><b>Tech Base:</b></td>
+<td>Clan</td>
+</tr>
+<tr>
+<td><b>Chassis Design:</b></td>
+<td>Humanoid</td>
+</tr>
+<tr>
+<td><b>Chassis Weight:</b></td>
+<td>PA(L) : Chassis Weight 0 - 400kg</td>
+</tr>
+<tr>
+<td><b>Chassis Movement:</b></td>
+</tr>
+<tr>
+<td>  Ground Movement:</td>
+<td>10.8 km/h</td>
+</tr>
+<tr>
+<td>  V.T.O.L Speed:</td>
+<td>64.8 km/h</td>
+</tr>
+<tr>
+<td> </td>
+<td></td>
+</tr>
+<tr>
+<td><b>Power Plant:</b></td>
+<td>PlasFire</td>
+</tr>
+<tr>
+<td><b>V.T.O.L Engine:</b></td>
+<td></td>
+</tr>
+<tr>
+<td><b>Armour Type:</b></td>
+<td>PlasSlab Light Standard</td>
+</tr>
+</table>
+<dl>
+<dt><b>Armament:</b></dt>
+<dd>1 x RoboLauncher Gyrojet</dd>
+<dt> </dt>
+<dt><b>Manufacturer:   </b>Hyperion Armour Works</dt>
+<dt><b>   Location:   </b>Stewart</dt>
+<dt><b>Communications System:   </b>CommandMatrix Uplink</dt>
+<dt><b>Targetting and Tracking System:   </b>RoboTrac 3</dt>
+<dd><br>
+</dd>
+</dl>
+</br>
+</br>
+<p>
+<b>OVERVIEW:</b>
+</br>
+The Sentinel is not a clan invention, but instead the product of a war </br>
+on the planet Zion. Specially commissioned, it is fat and powerful, and </br>
+capable of VTOL flight. This is the story of the SNT-Sentinel, one of </br>
+the smallest anti-personnel killing machines ever devised.</br>
+</br>
+</p>
+<p>
+<b>CAPABILITITES:</b>
+</br>
+The Sentinel is not battle armour, but instead a computer controlled </br>
+robot that looks more like an octopus than actual battle armour. </br>
+Designed specifically to counter the human's APUs (see also: APU </br>
+TRO, the history of Hyperion Armour Works) it is designed with cutting </br>
+claws in order to cut them up into small pieces. For anti-armour, it is </br>
+armed with a gyrojet. A strategy used by the robots is to cut up the </br>
+humans in their under protected APU cockpits, and while they are on </br>
+the ground. A note should be made that a sentinel should not get </br>
+within sixty meters of an ECM source, as this will cut off the link to the </br>
+central AI and cause instant shut down.</br>
+</br>
+The sentinels preformed admirably, killing off almost all the humans </br>
+before a cease-fire was called.</br>
+</br>
+SPECIAL RLUES:</br>
+</br>
+If a Sentinel comes with in one hex of an ECM source, it is immobilized </br>
+for as long as the ECM is active or as long as it is in the ECM's range</br>
+A sentinel can attack a mech with it's claws. To do so, treat the attack as a normal meele attack, execpt for the fact it can use both claws at once and that all claw attacks do one damage to the head ONLY, no matter what you roll. 
+</br>
+</br>
+</p>
+<p>
+<b>DEPLOYMENT:</b>
+</br>
+The sentinel is only available to the AI-controlled machines on Zion. At </br>
+their highest count, there was over 950,000 Sentinels in service</br>
+</br>
+</p>
+<p>
+<b>VARIANTS:</b>
+</br>
+The only existing variant is a robot equipped with an advanced sensor </br>
+package.</br>
+</br>
+</p>
+<p>
+<b>NOTABLE WARRIORS:</b>
+</br>
+Since the Sentinels are AI-controlled, there are no notable warriors</br>
+</br>
+</p>
+<hr>
+</br>
+<H5 align="center">-- DETAILED REPORT --</H3>
+<table border="0">
+<tr align="left">
+<th width="180">Type/Model:</th>
+<th width="380">Sentinal SNT-1</th>
+</tr>
+</table>
+<table border="0">
+<tr align="center">
+<th width="180" align="left">Chassis Details:</th>
+<th width="250"></th>
+<th width="50" align="center">Slots</th>
+<th width="70" align="right">Mass</th>
+</tr>
+<tr>
+<td><b>Chassis Class:</b></td>
+<td>PA(L) Humanoid</td>
+<td align="center">0</td>
+<td align="right">130</td>
+</tr>
+<tr>
+<td><b>Motive Systems:</b></td>
+</tr>
+<td>   Ground Movement:</td>
+<td>1 MP</td>
+<td align="center">0</td>
+<td align="right">0</td>
+</tr>
+<td>   V.T.O.L Speed:</td>
+<td>64.8 km/h MP</td>
+<td align="center">0</td>
+<td align="right">30</td>
+</tr>
+<tr>
+<td><b>Armor Type:</b></td>
+<td>2 points Standard</td>
+<td align="center">0</td>
+<td align="right">50</td>
+</tr>
+<tr>
+<td><b>Chassis Manipulators:</b></td>
+</tr>
+<tr>
+<td>  Left Arm:</td>
+<td>Battle Claw</td>
+<td align="center">0</td>
+<td align="right">15</td>
+</tr>
+<tr>
+<td>  Right Arm:</td>
+<td>Battle Claw</td>
+<td align="center">0</td>
+<td align="right">15</td>
+</tr>
+</table>
+<hr>
+<table border="0">
+<tr>
+<th width="300" align="left">Weapons and Equipment:</th>
+<th width="80" align="left">Loc</th>
+<th width="50" align="right">Shots</th>
+<th width="50" align="center">Slots</th>
+<th width="70" align="right">Mass</th>
+</tr>
+<tr>
+<td> Cutting Torch</td>
+<td>Body</td>
+<td align="right">N/A</td>
+<td align="center">1</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td> Gyrojet</td>
+<td>Body</td>
+<td align="right">10</td>
+<td align="center">1</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr
+</table>
+</table>
+<table border="0">
+<tr>
+<th width="440" align="left"></th>
+<th width="50" align="center"></th>
+<th width="70" align="right"></th>
+</tr>
+<tr>
+<td><b>Chassis Totals:</b></td>
+<td align="center">2</td>
+<td align="right">400</td>
+</tr>
+<tr>
+<td>Slots and Mass Left:</td>
+<td align="center">4</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td> </td>
+<td></td>
+<td></td>
+</tr
+<tr>
+<td><b>Battle Armour BV:</b> 7      (Squad of 5 BV: 35)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><b>Battle Armour Cost:</b> 431,850 C-Bills (631,850 With Trooper) </td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><b>Battle Armour Mechanised:</b> Omni-Mechs</td>
+<td></td>
+<td></td>
+</tr
+<tr>
+<td><b>Battle Armour Attacks:</b> Swarm and Leg Attacks</td>
+<td></td>
+<td></td>
+</tr
+<tr>
+<td> </td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><small>Battle Armour Factory ver 2.0.0.8</small></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><small>Battletech(R) is a trademark of WizKids, LLC.</small></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</td>
+  </tr>
+  <tr>
+	  <td HEIGHT="15"></td>
+  </tr>
+  <tr>
+    <td colspan=2 align="center">
+
+	</td>
+  </tr>
+</table>

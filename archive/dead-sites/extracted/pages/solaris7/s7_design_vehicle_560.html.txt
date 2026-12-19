@@ -1,0 +1,139 @@
+SOURCE: http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=560
+WAYBACK CAPTURE: 20071013230304
+FILE: pages/solaris7/s7_design_vehicle_560.html
+TITLE: Hunter Light Support Tank TC Refit
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #560
+WEDNESDAY, FEBRUARY 16, 2005
+UPDATE: 2/16/2005
+235 DOWNLOADS
+Hunter Light Support Tank TC Refit |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Tracked |
+Tonnage: |
+35 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+Taurian Concordat |
+Periphery |
+|
+BATTLEROM IMAGE JANUARY 29, 3060 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+SOLARIS7: VEHICLE TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit & Controls: |
+Standard |
+2 |
+Lift Equipment: |
+None |
+0 |
+Turret: |
+None |
+0 |
+Engine: |
+Fusion 175 |
+10.5 |
+Cruise: |
+5 MP |
+Fank: |
+8 MP |
+Heat Sinks: |
+10 |
+0 |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Location |
+3.5 |
+6.5 |
+Front |
+4 |
+32 |
+L/R Sides |
+4 |
+24 |
+Rear |
+4 |
+24 |
+|
+Infantry Support |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Tonnage |
+1 |
+Large Laser |
+Front |
+5 |
+1 |
+SRM 2 |
+Left |
+1 |
+1 |
+SRM 2 |
+Right |
+1 |
+1 |
+SRM 2 |
+Rear |
+1 |
+1 |
+Ammunition (SRM 2) 50 |
+Body |
+1 |
+1 |
+CASE |
+Body |
+.5 |
+1 |
+Infantry Bay |
+Body |
+3 |
+|
+Total |
+|
+12.5 |
+|
+Overview: |
+After the acquisition of the new Missile Carriers, Protector Jeffery Calderon realized that he still did not have a unit that could reliably support his realm's most important asset, its infantry. As Taurian Technical Industries was currently busy working on the new MHL-X1 Marshal, ce commissioned Vandenberg Mechanized Industries (VMI) to design a unit capable of supporting the Concordat's many Tracked APC's. They answered their Protector's call with a refit of the ancient Hunter design. |
+Capabilities: |
+As the name states, the Hunter is a support vehicle. Originally designed as a Fire-Support unit, the Hunter's role has changed little over the centuries. With the changes made by VMI, the primary role has not changed, although the units it is designed to support, has.
+Exchanging the Long Range Missiles and Flamer for a host of new weapons, the Hunter's range has been cut back in favor of the better all-round coverage that VMI felt an Infantry Support Vehicle needs. Its new primary weapon is a Sunglow Type 2 Large Laser. This weapon is capable of punching through most standard bunkers with ease. To cover its flanks, three Harvester SRM 2 systems have been added to protect the vehicle. Unfortunately, as the Large Laser is not turret-mounted, the SRM's have had only moderate success in keeping the enemy away. Many times the APC's it is supporting will move in close to the sides of the Hunter, to add their Machine Guns to its flanks.
+The armor coverage needed to be increased by half a ton, in order to cover the bulky Infantry Bay added to the rear of the vehicle. This bay is capable of carrying a full platoon of Foot Infantry into a combat-zone. A full Lance of Infantry Carriers, including two of the modified Hunters, and six Taurian Tracked APC's can bring a total of twelve tons of infantry to the battle-lines. To protect the crew, and the infantry it is carrying, the modified Hunter includes CASE. The addition of the CASE system was controvercial, as many commanders would have liked to see more armor, to protect the vehicle itself. The VMI design team has looked into the problem, and concluded that an additional half ton of armor would not significantly increase the survivability of the machine, while the CASE system nearly guarentees the survivability of the personnel. They stand by their choice of CASE to protect the crew and infantry. |
+Deployment: |
+The New Vandenberg plant has been producing a limited number of modified Hunter Light Support Tanks for distribution along the Concordat's borders. A few have also been seen in the ranks of the Magistracy of Canopus, but their low dependance on both infantry and vehicles means that sales to this realm will not significantly impact the New Vandenberg site. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Orochi Cavalcanti |
+3 |
+2/17/2005 |
+|
+Its an average design with a good fluff.
+One of the main problem with the design is already mentioned in the fluff: the three side mounted SRM2 ... I really dislike this configuration. Maintain it as is, and add a ps note saying that they are studying something better to replace the SRM2s :-)
+The second problem is a matter of taste (my taste). I do not like APC with big teeth, because it makes it a threat, and a preferential target in the field. I prefer it with clearly defensive weaponry ... |
+|

@@ -1,0 +1,1238 @@
+SOURCE: http://www.solaris7.com:80/TRO/Aerospace/FighterInfo.asp?ID=608
+WAYBACK CAPTURE: 20090905012220
+FILE: pages/solaris7/s7_design_fighter_608.html
+TITLE: Comanche Omni
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #608
+THURSDAY, AUGUST 27, 2009
+91 DOWNLOADS
+[ http://www.solaris7.com/TRO/Aerospace/FighterInfo.asp?ID=608 ]
+Comanche Omni
+Level: Custom Level 2 / 3050
+Technology: Clan  Aerospace
+Tonnage: 30 Tons
+Designer: master arminas
+Armory: Kerensky Cluster Design and Engineering
+Comanche HMA (Heavy Metal Aero) File
+Faction Availability
+Class/Model/Name:    |
+Comanche Prime |
+Tech: |
+Clan / 3050 |
+Vessel Type: |
+Aerospace OmniFighter |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+30 tons |
+Length: |
+13 meters |
+Power Plant: |
+300 XL Fusion |
+Safe Thrust: |
+12 |
+Maximum Thrust: |
+18 |
+Armor Type: |
+Ferro-aluminum |
+Armament:
+3 ER Medium Laser
+4 ER Small Laser
+Overview:
+The second design of the Cobra/Scorpion collaboration was the 30-ton Comanche light fighter.   Slightly heavier than the Ute, with less thrust, the Comanche carried still more armor and increased available pod space by 50%.   Used as an interceptor and light strike bomber by both Clans, the Comanche is a dangerous foe.
+Capabilities:
+Massing 30 tons, the Comanche uses a 300XL fusion engine to attain a safe thrust of 6-g's (and an emergency thrust of 9-g's).   Featuring a five-ton fuel tank, this light OmniFighter can outlast many other Clan light models and equal the majority of Inner Sphere designs.
+Incorporating 10 double strength heat sinks as fixed equipment, most configurations of the Comanche generate little if any excess heat production, despite carrying an incredible (to Inner Sphere observers, at least) amount of firepower.   Six tons of pod space for weapons is twice the amount normally seen on similar IS birds.
+Protection has not been neglected, either.   Six and a half tons of ferro-aluminum armor allow the Comanche to absorb two hits from a Clan ER PPC or Gauss Rifle on the nose and the wings without suffering structural damage; while the aft section is not quite as well protected, it can still absorb a direct hit from an AC-20 without going internal.
+As with the Ute Light OmniFighter, the configurations listed below are predominately ones used by the Scorpions.
+The Comanche Prime is the most commonly encountered example of this OmniFighter.   Using three ER Medium Lasers as its primary weaponry (in the nose, right wing, and left wing), the Prime backs up these mid-ranged guns with four ER Small Lasers (two in the nose, one in each of the wing roots).   An eleventh double heat sink alleviates most of the excess heat, but pilots still must take care not to strain their machines with too many alpha strikes.
+Configuration A uses one weapon only:   a nose-mounted Clan ER PPC.   Able to threshold the armor of almost any currently known fighter, this long-ranged weapon is absolutely devastating when used properly.
+Although many Scorpion pilots love the hitting power of the Comanche A, they dislike that it sacrifices range to the Ute A and its Extended-Range Large Laser.   To counter that problem, the Comanche B was introduced.   Featuring an ER Large Laser in the nose (same as the Ute A), the Comanche B also features four ER Small Lasers (two in each wing root) to enhance damage in tight dogfights.   This configuration is quite possibly the favorite among Scorpion pilots as it is perfectly heat-neutral and combines heavy damage with extreme range.
+The second-most popular configuration is the Comanche C.   Four ER Medium Lasers (two in the nose, one in each wing root) provide good firepower at a decent range, while retaining a perfect balance of heat generated against heat sinks mounted.   Four additional Extended-Range lasers (all ER Smalls) are mounted in the tail of the Comanche C to dissuade enemy pilots from closing to short-range.   Although effective only at a close-range, the quad ER Smalls far exceed most other tail guns--in either the Inner Sphere or the Clans.   Heat concerns normally prohibit both sets of weapons from being fired at once.
+Configuration D is a spin-off of the Ute D, featuring two ER Medium Lasers (one per wing root), backed up by no less than six ER Small Lasers (four in the nose, one in each wing root), along with an eleventh double-strength heat sink.   Almost as well-regarded among the Scorpions as the Comanche C, the D configuration is absolutely devastating when conducting ground support operations.
+Highly disliked by the Scorpion pilots are the E and F configurations, due to their use of pulse weaponry.   A limited number do exist in the Scorpion toumen, but these models are much more commonly seen in Cobra hands.   The Comanche E features three Medium Pulse Lasers (one in the nose and in each wing root), while the Comanche F carries but a single nose-mounted Large Pulse Laser.   Although they are effective fighters--and highly accurate ones to boot--neither sees much service among the Scorpions.
+Battle History:
+A brand-new design unveiled just before the start of Operation Revival, the Comanche has yet to prove itself in the heat of battle.   Scorpion and Cobra pilots assigned to the new machines agree that it should perform well above all expectations.
+Variants:
+Each Comanche is capable of carrying up to six tons of external ordnance on hardpoints located beneath the central fuselage and wings (2 center-line and 2 per wing).   However, carrying ordnance or fuel tanks on all six reduces safe thrust to 5-g's (7.5-g's maximum).   Most Scorpion commanders limit their Comanches to a loadout of five tons (center-line and four wing hardpoints), for a final acceleration of 5.5-g's and 8.5-g's.
+Deployment
+Nearly one hundred Comanches of all configurations currently serve in the Scorpion toumen, with more twice that number in the Cobra aerospace forces.   Seeing service among the Scorpions as an interceptor, recon fighter, and light strike bomber, many Scorpion pilots consider the Comanche as the ultimate light combatent.
+Class/Model/Name: |
+Comanche Prime |
+Mass: |
+30 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+300 XL Fusion |
+9.50 |
+Engine Shielding: |
+|
+.00 |
+Structural Integrity: |
+12 |
+.00 |
+Safe Thrust: |
+12 |
+|
+Maximum Thrust: |
+18 |
+|
+Heat Sinks: |
+11 Double |
+1.00 |
+Fuel: |
+|
+5.00 |
+Cockpit & Attitude Thrusters: |
+|
+3.00 |
+Armor Factor: |
+124 Ferro-aluminum |
+6.50 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Nose: |
+|
+34 |
+|
+|
+|
+|
+|
+Left / Right Wings: |
+|
+34 / 34 |
+|
+|
+|
+|
+|
+Aft: |
+|
+22 |
+|
+|
+|
+|
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+1 ER Medium Laser |
+Nose |
+7 |
+7 |
+-- |
+-- |
+5 |
+1.00 |
+2 ER Small Laser |
+Nose |
+5 |
+-- |
+-- |
+-- |
+4 |
+1.00 |
+1 ER Medium Laser |
+LW |
+7 |
+7 |
+-- |
+-- |
+5 |
+1.00 |
+1 ER Medium Laser |
+RW |
+7 |
+7 |
+-- |
+-- |
+5 |
+1.00 |
+1 ER Small Laser |
+LW |
+5 |
+-- |
+-- |
+-- |
+2 |
+0.50 |
+1 ER Small Laser |
+RW |
+5 |
+-- |
+-- |
+-- |
+2 |
+0.50 |
+TOTALS: |
+|
+|
+|
+|
+|
+23 |
+30.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,487,369 C-Bills |
+Battle Value: |
+1,593 |
+Cost per BV: |
+3,444.68 |
+Weapon Value: |
+1,485 (Ratio = .93) |
+Damage Factors:     |
+SRDmg = 36; MRDmg = 15; LRDmg = 0; ERDmg = 0 |
+BattleForce2: |
+MP: 12N,    Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 4/2/-,    Overheat: 0 |
+|
+Class: FL,    Point Value: 16 |
+|
+Specials: omni |
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Comanche Config A |
+Tech: |
+Clan / 3050 |
+Vessel Type: |
+Aerospace OmniFighter |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+30 tons |
+Length: |
+13 meters |
+Power Plant: |
+300 XL Fusion |
+Safe Thrust: |
+12 |
+Maximum Thrust: |
+18 |
+Armor Type: |
+Ferro-aluminum |
+Armament:
+1 ER PPC
+Class/Model/Name: |
+Comanche Config A |
+Mass: |
+30 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+300 XL Fusion |
+9.50 |
+Engine Shielding: |
+|
+.00 |
+Structural Integrity: |
+12 |
+.00 |
+Safe Thrust: |
+12 |
+|
+Maximum Thrust: |
+18 |
+|
+Heat Sinks: |
+10 Double |
+.00 |
+Fuel: |
+|
+5.00 |
+Cockpit & Attitude Thrusters: |
+|
+3.00 |
+Armor Factor: |
+124 Ferro-aluminum |
+6.50 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Nose: |
+|
+34 |
+|
+|
+|
+|
+|
+Left / Right Wings: |
+|
+34 / 34 |
+|
+|
+|
+|
+|
+Aft: |
+|
+22 |
+|
+|
+|
+|
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+1 ER PPC |
+Nose |
+15 |
+15 |
+15 |
+-- |
+15 |
+6.00 |
+TOTALS: |
+|
+|
+|
+|
+|
+15 |
+30.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,500,306 C-Bills |
+Battle Value: |
+1,527 |
+Cost per BV: |
+3,602.03 |
+Weapon Value: |
+1,364 (Ratio = .89) |
+Damage Factors:     |
+SRDmg = 14; MRDmg = 11; LRDmg = 4; ERDmg = 0 |
+BattleForce2: |
+MP: 12N,    Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 2/2/2,    Overheat: 0 |
+|
+Class: FL,    Point Value: 15 |
+|
+Specials: omni |
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Comanche Config B |
+Tech: |
+Clan / 3050 |
+Vessel Type: |
+Aerospace OmniFighter |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+30 tons |
+Length: |
+13 meters |
+Power Plant: |
+300 XL Fusion |
+Safe Thrust: |
+12 |
+Maximum Thrust: |
+18 |
+Armor Type: |
+Ferro-aluminum |
+Armament:
+1 ER Large Laser
+4 ER Small Laser
+Class/Model/Name: |
+Comanche Config B |
+Mass: |
+30 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+300 XL Fusion |
+9.50 |
+Engine Shielding: |
+|
+.00 |
+Structural Integrity: |
+12 |
+.00 |
+Safe Thrust: |
+12 |
+|
+Maximum Thrust: |
+18 |
+|
+Heat Sinks: |
+10 Double |
+.00 |
+Fuel: |
+|
+5.00 |
+Cockpit & Attitude Thrusters: |
+|
+3.00 |
+Armor Factor: |
+124 Ferro-aluminum |
+6.50 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Nose: |
+|
+34 |
+|
+|
+|
+|
+|
+Left / Right Wings: |
+|
+34 / 34 |
+|
+|
+|
+|
+|
+Aft: |
+|
+22 |
+|
+|
+|
+|
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+1 ER Large Laser |
+Nose |
+10 |
+10 |
+10 |
+10 |
+12 |
+4.00 |
+2 ER Small Laser |
+LW |
+5 |
+-- |
+-- |
+-- |
+4 |
+1.00 |
+2 ER Small Laser |
+RW |
+5 |
+-- |
+-- |
+-- |
+4 |
+1.00 |
+TOTALS: |
+|
+|
+|
+|
+|
+20 |
+30.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,421,244 C-Bills |
+Battle Value: |
+1,421 |
+Cost per BV: |
+3,815.09 |
+Weapon Value: |
+1,358 (Ratio = .96) |
+Damage Factors:     |
+SRDmg = 28; MRDmg = 7; LRDmg = 3; ERDmg = 0 |
+BattleForce2: |
+MP: 12N,    Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 3/1/1,    Overheat: 0 |
+|
+Class: FL,    Point Value: 14 |
+|
+Specials: omni |
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Comanche Config C |
+Tech: |
+Clan / 3050 |
+Vessel Type: |
+Aerospace OmniFighter |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+30 tons |
+Length: |
+13 meters |
+Power Plant: |
+300 XL Fusion |
+Safe Thrust: |
+12 |
+Maximum Thrust: |
+18 |
+Armor Type: |
+Ferro-aluminum |
+Armament:
+4 ER Medium Laser
+4 ER Small Laser
+Class/Model/Name: |
+Comanche Config C |
+Mass: |
+30 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+300 XL Fusion |
+9.50 |
+Engine Shielding: |
+|
+.00 |
+Structural Integrity: |
+12 |
+.00 |
+Safe Thrust: |
+12 |
+|
+Maximum Thrust: |
+18 |
+|
+Heat Sinks: |
+10 Double |
+.00 |
+Fuel: |
+|
+5.00 |
+Cockpit & Attitude Thrusters: |
+|
+3.00 |
+Armor Factor: |
+124 Ferro-aluminum |
+6.50 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Nose: |
+|
+34 |
+|
+|
+|
+|
+|
+Left / Right Wings: |
+|
+34 / 34 |
+|
+|
+|
+|
+|
+Aft: |
+|
+22 |
+|
+|
+|
+|
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+2 ER Medium Laser |
+Nose |
+7 |
+7 |
+-- |
+-- |
+10 |
+2.00 |
+1 ER Medium Laser |
+LW |
+7 |
+7 |
+-- |
+-- |
+5 |
+1.00 |
+1 ER Medium Laser |
+RW |
+7 |
+7 |
+-- |
+-- |
+5 |
+1.00 |
+4 ER Small Laser |
+Aft |
+5 |
+-- |
+-- |
+-- |
+8 |
+2.00 |
+TOTALS: |
+|
+|
+|
+|
+|
+28 |
+30.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,593,744 C-Bills |
+Battle Value: |
+1,655 |
+Cost per BV: |
+3,379.91 |
+Weapon Value: |
+1,753 (Ratio = 1.06) |
+Damage Factors:     |
+SRDmg = 31; MRDmg = 14; LRDmg = 0; ERDmg = 0 |
+BattleForce2: |
+MP: 12N,    Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 3/3/-,    Overheat: 0 |
+|
+Class: FL,    Point Value: 17 |
+|
+Specials: omni |
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Comanche Config D |
+Tech: |
+Clan / 3050 |
+Vessel Type: |
+Aerospace OmniFighter |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+30 tons |
+Length: |
+13 meters |
+Power Plant: |
+300 XL Fusion |
+Safe Thrust: |
+12 |
+Maximum Thrust: |
+18 |
+Armor Type: |
+Ferro-aluminum |
+Armament:
+6 ER Small Laser
+2 ER Medium Laser
+Class/Model/Name: |
+Comanche Config D |
+Mass: |
+30 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+300 XL Fusion |
+9.50 |
+Engine Shielding: |
+|
+.00 |
+Structural Integrity: |
+12 |
+.00 |
+Safe Thrust: |
+12 |
+|
+Maximum Thrust: |
+18 |
+|
+Heat Sinks: |
+11 Double |
+1.00 |
+Fuel: |
+|
+5.00 |
+Cockpit & Attitude Thrusters: |
+|
+3.00 |
+Armor Factor: |
+124 Ferro-aluminum |
+6.50 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Nose: |
+|
+34 |
+|
+|
+|
+|
+|
+Left / Right Wings: |
+|
+34 / 34 |
+|
+|
+|
+|
+|
+Aft: |
+|
+22 |
+|
+|
+|
+|
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+4 ER Small Laser |
+Nose |
+5 |
+-- |
+-- |
+-- |
+8 |
+2.00 |
+1 ER Medium Laser |
+LW |
+7 |
+7 |
+-- |
+-- |
+5 |
+1.00 |
+1 ER Medium Laser |
+RW |
+7 |
+7 |
+-- |
+-- |
+5 |
+1.00 |
+1 ER Small Laser |
+LW |
+5 |
+-- |
+-- |
+-- |
+2 |
+0.50 |
+1 ER Small Laser |
+RW |
+5 |
+-- |
+-- |
+-- |
+2 |
+0.50 |
+TOTALS: |
+|
+|
+|
+|
+|
+22 |
+30.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,404,713 C-Bills |
+Battle Value: |
+1,500 |
+Cost per BV: |
+3,603.14 |
+Weapon Value: |
+1,397 (Ratio = .93) |
+Damage Factors:     |
+SRDmg = 40; MRDmg = 10; LRDmg = 0; ERDmg = 0 |
+BattleForce2: |
+MP: 12N,    Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 4/1/-,    Overheat: 0 |
+|
+Class: FL,    Point Value: 15 |
+|
+Specials: omni |
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Comanche Config E |
+Tech: |
+Clan / 3050 |
+Vessel Type: |
+Aerospace OmniFighter |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+30 tons |
+Length: |
+13 meters |
+Power Plant: |
+300 XL Fusion |
+Safe Thrust: |
+12 |
+Maximum Thrust: |
+18 |
+Armor Type: |
+Ferro-aluminum |
+Armament:
+3 Medium Pulse Laser
+Class/Model/Name: |
+Comanche Config E |
+Mass: |
+30 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+300 XL Fusion |
+9.50 |
+Engine Shielding: |
+|
+.00 |
+Structural Integrity: |
+12 |
+.00 |
+Safe Thrust: |
+12 |
+|
+Maximum Thrust: |
+18 |
+|
+Heat Sinks: |
+10 Double |
+.00 |
+Fuel: |
+|
+5.00 |
+Cockpit & Attitude Thrusters: |
+|
+3.00 |
+Armor Factor: |
+124 Ferro-aluminum |
+6.50 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Nose: |
+|
+34 |
+|
+|
+|
+|
+|
+Left / Right Wings: |
+|
+34 / 34 |
+|
+|
+|
+|
+|
+Aft: |
+|
+22 |
+|
+|
+|
+|
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+1 Medium Pulse Laser |
+Nose |
+7 |
+7 |
+-- |
+-- |
+4 |
+2.00 |
+1 Medium Pulse Laser |
+LW |
+7 |
+7 |
+-- |
+-- |
+4 |
+2.00 |
+1 Medium Pulse Laser |
+RW |
+7 |
+7 |
+-- |
+-- |
+4 |
+2.00 |
+TOTALS: |
+|
+|
+|
+|
+|
+12 |
+30.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,327,806 C-Bills |
+Battle Value: |
+1,313 |
+Cost per BV: |
+4,057.74 |
+Weapon Value: |
+1,214 (Ratio = .92) |
+Damage Factors:     |
+SRDmg = 21; MRDmg = 19; LRDmg = 0; ERDmg = 0 |
+BattleForce2: |
+MP: 12N,    Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 2/2/-,    Overheat: 0 |
+|
+Class: FL,    Point Value: 13 |
+|
+Specials: omni |
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Comanche Config F |
+Tech: |
+Clan / 3050 |
+Vessel Type: |
+Aerospace OmniFighter |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+30 tons |
+Length: |
+13 meters |
+Power Plant: |
+300 XL Fusion |
+Safe Thrust: |
+12 |
+Maximum Thrust: |
+18 |
+Armor Type: |
+Ferro-aluminum |
+Armament:
+1 Large Pulse Laser
+Class/Model/Name: |
+Comanche Config F |
+Mass: |
+30 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+300 XL Fusion |
+9.50 |
+Engine Shielding: |
+|
+.00 |
+Structural Integrity: |
+12 |
+.00 |
+Safe Thrust: |
+12 |
+|
+Maximum Thrust: |
+18 |
+|
+Heat Sinks: |
+10 Double |
+.00 |
+Fuel: |
+|
+5.00 |
+Cockpit & Attitude Thrusters: |
+|
+3.00 |
+Armor Factor: |
+124 Ferro-aluminum |
+6.50 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Nose: |
+|
+34 |
+|
+|
+|
+|
+|
+Left / Right Wings: |
+|
+34 / 34 |
+|
+|
+|
+|
+|
+Aft: |
+|
+22 |
+|
+|
+|
+|
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+1 Large Pulse Laser |
+Nose |
+10 |
+10 |
+10 |
+-- |
+10 |
+6.00 |
+TOTALS: |
+|
+|
+|
+|
+|
+10 |
+30.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,320,619 C-Bills |
+Battle Value: |
+1,128 |
+Cost per BV: |
+4,716.86 |
+Weapon Value: |
+1,170 (Ratio = 1.04) |
+Damage Factors:     |
+SRDmg = 10; MRDmg = 9; LRDmg = 5; ERDmg = 0 |
+BattleForce2: |
+MP: 12N,    Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 1/1/1,    Overheat: 0 |
+|
+Class: FL,    Point Value: 11 |
+|
+Specials: omni |
+AeroTech 2 Vessel Technical Readout
+User Reviews
+9/3/2009
+5   Ydnic
+Love the speed. Fast and deadly.
+Ydnic
+8/28/2009
+master arminas
+I didn't want to post TOO many configs, JTP, but I think you can rest assured the Cobras use a mix of missiles and other weapons in THEIR configs. Since these are the Scorpion ones, I thought I would just go with what they are most famous: direct-fire energy. Of course, an AP Gauss armed Comanche might be interesting as well. Two ER Medium and 4 AP Gauss (40 shots) maybe?
+8/29/2009
+jadedtoxicpixie
+Again, I like it - better fuel, decent armour & speed, with interesting & well done fluff. That said, I'd have liked to see a/ more pod space over Ute, and also some non-laser configs :)
+Edit: A fair point, and well made :) I confess I have no idea how well an AP Gauss armed variant would do, it's not a weapon system I've ever considered for an aerospace fighter! Eeeeenteresting...
+And I'm still interested ins eeing what the Cobras would be mounting :)

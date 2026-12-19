@@ -1,0 +1,199 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2577
+WAYBACK CAPTURE: 20071013230125
+FILE: pages/solaris7/s7_design_battlemech_2577.html
+TITLE: Crucible CRB-1L
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2577
+THURSDAY, SEPTEMBER 02, 2004
+UPDATE: 1/4/2005
+172 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2577]
+|
+Crucible CRB-1L |
+Level: |
+Custom Level 3 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+40 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Liao |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE FEBRUARY 2, 2477 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+ICE 120 |
+8T |
+Gyro: |
+Standard |
+1.5T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+5  |
+5T |
+|
+0 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+4 |
+5.5 |
+Head |
+3 |
+8 |
+Center Torso |
+12 |
+14/4 |
+L/R Torso |
+10 |
+10/3 |
+L/R Arm |
+6 |
+10 |
+L/R Leg |
+10 |
+8 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Autocannon/5 |
+RT |
+4 |
+8 |
+1 |
+Ammo (Autocannon/5) 20 |
+RT |
+1 |
+1 |
+1 |
+SRM-2 |
+LA |
+1 |
+1 |
+1 |
+Machine Gun |
+LA |
+1 |
+0.5 |
+1 |
+Machine Gun |
+RA |
+1 |
+0.5 |
+1 |
+Ammo (SRM-2) 50 |
+LT |
+1 |
+1 |
+1 |
+Ammo (Machine Gun) 100 |
+LT |
+1 |
+0.5 |
+2 |
+Heat Sink |
+LT |
+2 |
+2 |
+1 |
+Heat Sink |
+LL |
+1 |
+1 |
+1 |
+Heat Sink |
+RL |
+1 |
+1 |
+1 |
+Heat Sink |
+H |
+1 |
+1 |
+|
+Totals |
+|
+15 |
+12.5 |
+|
+Overview: |
+With the Terran Hemogony and Lyran Commonwealth both producing 'Mechs, the Capellan Confederation did not want to be left out in the cold, when it came to this new battlefield technology.
+Using data gained from raids, and the single Lyran "Commando" they were able to salvage, the Capellan techs began working on their own design. After nearly ten years of development, the "Crucible" began full production at the newly built Shengli Arms Construction Facility, on Victoria.
+The greatest hurdle that the Capellan techs were not able to overcome, was the construction of a stable Fusion Engine Core. The delicate magnetic shielding was beyond the House's ability to manufacture. This did not stop the techs from designing their first 'Mech. |
+Capabilities: |
+Combining a heavier Internal Combustion Engine with the 'Mech technology that they were able to reverse-engineer, the Capellan techs were able to produce the first medium-weight 'Mech.
+Although slow, by modern standards, the techs felt that the speed was adequate to keep up with most major battles. As speed was not going to keep the 'Mech safe, as was common for the "Commando" and "Wasp", an unheard of five and a half tons of Armor was fitted onto the 40 ton frame.
+Next, the Capellan techs looked to outfit the "Crucible" with weapons. Heat management was the greatest concern, so the techs chose low-heat weapons for their 'Mech. As the I. C. Engine was incapable of supporting Energy Weapons without a major overhaul, only Ballistic, and Missile Weapons were considered. The SRM 2 was chosen to match the "Wasp's" sting. While this missile rack was nowhere near as efficient as the "Commando's" pair of SRM's, the light-weight/low-heat Weapon carried enough Ammunition to outlast the longest campaign. The next weapon added was the reliable, shoulder mounted, AC/5. Although this weapon is fairly bulky, its superior range, combined with its heat-efficieny made it the right weapon for the job. Finally, the techs added the Machine Guns, as backup, to give the "Crucible" an Anti-Infantry support Weapon. The close-support weapons were needed to offset the AutoCannon's lower effectiveness at point-blank ranges. The weapons are mounted in the "Crucible's" arms to offer a wider angle of fire.
+As much as the Capellan techs lacked in engine sophistication, they excelled in Heat Sink development. With only five Coolers to dissipate the "Crucible's" heat generation, they knew that placement was key. It was noted, that the Lyran "Commando" was prone to catastrophic Ammunition discharge once heat levels, inside the 'Mech, reached certain levels. By allocating a special coolant collar around the Ammunition in the Left Torso, they hoped to keep the heat in that location under control. Also, the Coolers in the Legs and Head featured a revolutionary radiator design. While the advantages of the new system were marginal, it did alow the "Crucible" to use shallow lakes to better manage its heat levels. The Head-Mounted Cooler was a welcome innovation, allowing the pilot-compartment to remain cool in even the worst conditions.
+While the "Crucible" performed exactly as expected, its less-than-cutting-edge construction left it wanting when it came to fighting the lighter and faster 'Mechs of the other Houses. Even with the technological dissadvantage, the "Crucible" held its own, until the similarly weighted, Davion "Clint", produced thirty years later, out-matched this 'Mech in both speed and payload. After the turn of the Century, the "Crucible" had passed its ability to be useful, and was phased-out for more capable machines. |
+Configuration / Variants: |
+The only known varient, in the short life of the "Crucible", replaced the Machine Guns with a single Vehicle Flamer and a ton of the associated Ammunition. This version readily overheated if the pilot was not careful, and was not a popular design, even with the utility of the flamer. |
+Battle History: |
+The "Crucible was out-gunned and out-maneuvered at nearly every major engagement. The only role the 'Mech seemed to be able to fill, was that of Infantry Support. Even in this role, the only thing going for the "Crucible", was that it was cheap enough to lose.
+On one occasion, two lances of "Crucibles" were guarding a supply depot, along with a lance of "Scorpion Light Tanks", and a Company of Infantry when a Marik DropShip set down just outside of range. A Lance of "Saracen Medium Hover Tanks" began raining Long Range Missiles down on the defenders, a short while later. When the defending Capellan units moved to engage, the Hover Tanks pulled back, using their superior mobility to stay at range. When they finally ran out of Ammunition, only five "Crucibles" and two platoons of Infantry remained to defend the Depot.
+This is when the "Stingers" moved in. Having circled around, behind the depot, while the defenders were busy with the Hover Tanks, the lance of "Stingers" avoided the long-range engagement that the "Crucibles" favored. Using their superior maneuverability, the "Stingers" made short work of the "Crucibles" and Infantry, taking the entire supply of equipment. |
+Deployment: |
+The Capellan Confederation was the only House to deploy the "Crucible". This was a learning experience in design, and manufacturing for the Capellan Confederation, so all was not wasted.
+[Note: Level 3 calculates the Gyro to the half-ton. This was not intended. The Mech's weight is correct with a full two-ton Gyro] |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/8/2004 |
+|
+Nice idea and good point about a first 'Mech with so many flaws. The main problem I see in it is that the fusion engine was rather well developed at the time of the Commando but that's a problem, you could probably fix with changing the affiliation to any remote Periphery state. |
+MajorTom |
+0 |
+9/3/2004 |
+|
+Interesting design and good fluff. Makes much more sense that 'mechs would first have ICE engines and the use of Fusion engines would come later. I don't think that pic's from Solaris though, I belive it is the Hermes II from the Japanese version of BT. |
+Knightmare |
+0 |
+9/2/2004 |
+|
+Nice design, interesting fluff. Some of the facts don't entirely add up, but all is forgiven witht he use of the Solarian pic.
+cheers |
+|

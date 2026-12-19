@@ -1,0 +1,216 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=15103
+WAYBACK CAPTURE: 20110513034344
+FILE: pages/solaris7/s7_design_battlemech_15103.html
+TITLE: Shockstar SHK-1E
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15103
+FRIDAY, MAY 06, 2011
+115 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15103 ]
+Shockstar SHK-1E
+Level: Custom Level 1 / 3026
+Era [Rules]: Succession Wars [Introductory]
+Technology: Inner Sphere  Biped
+Tonnage: 45 Tons
+Designer: mik
+Armory: Arbiter of Simplicity Armory / Mainline
+Shockstar SHK-1E
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3027 |
+Extinct By: |
+Never |
+Chassis: |
+StarCorp 100 (Modified - 45 Tons) Standard |
+Power Plant: |
+VOX 270 Fusion Engine |
+Cruising Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+Pitban LFT - 50 |
+Jump Capacity: |
+120 meters |
+Armor: |
+StarGuard 3056 Standard Armor (Modified) |
+Armament: |
+1 Magna Mk. III Large Laser |
+2 Photech 806c Medium Lasers |
+2 Dodd Small Lasers |
+Manufacturer: |
+StarCorp Industries |
+Primary Factory: |
+Terra |
+Communications System: |
+Telestar Model XTD-67A1 (Modified - Command) |
+Targeting and Tracking System: |
+Starlight Seeker LX-4K |
+Overview
+-Log 4: Shockstar-
+"...and here's the unit commander: the Shockstar."
+"Hmm?"
+I ran to the Arbiter, towards what looked like the Phoenix Hawk, yet still felt oddly similar.
+"I'd hate to question, but is using the same materials over and over quite dangerous?"
+"Oh, that. They only supply the base stuff. We modify them as we see fit."
+"Oh. That explains it."
+"We do so because it's cheaper."
+Observing the Shockstar, I can't help but compare it to the Phoenix Hawk. Both are made to compliment lighter models, both are 45 tons, they both carry nearly the same amarment, sans the swapping of machine guns for lasers.
+"Yeah, this one here is a doozy. Speedy as a Sparkman, yet stronger and bigger. And more expensive by nearly half, I'm afraid..."
+"Yeah, this one also carries an all-energy arsenal. I'll be honest here, it's creeping me out too. A Large Laser, with twin Medium and Small Lasers to round out the arsenal."
+"Oh, before you say anything, yes, I was inspired by the venerable Phoenix Hawk."
+Those words answered my question.
+"Promise, the next one isn't all energy."
+And so we went ahead. Getting late, too.
+-Log ended-
+Capabilities
+As a scout commander, it's communications system was improved upon by the engineers. This allows it to effectively command a lance.
+It retains the same speed and jump capability, and has eight tons of armor, up from five.
+Two of the medium lasers were downgraded to small lasers, to make room for a Large Laser. This gives the Shockstar a long-range punch that the Sparkman lacked.
+Deployment
+It has seen constant use alongside Sparkmen, used by various factions.
+It's somewhat higher price limit's it's usage a little.
+Known Variants
+It, like any mainstream productions of the AoSA, has no variants, but is easy to modify.
+Technology Base: |
+Inner Sphere |
+45.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+3,829,015 C-Bills |
+BV2: |
+1,065 |
+Tech Rating/Era Availability: |
+D/C-E-D |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+4.50 |
+Engine: |
+270 |
+Fusion Engine |
+14.50 |
+Walking MP: |
+6 |
+Running MP: |
+9 |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 2 LL, 2 RL |
+2.00 |
+Heat Sinks: |
+12 - Single (10 in engine) |
+2.00 |
+Heat Sink Locations: 1 LT, 1 RT |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+128 points - Standard Armor |
+8.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+14 |
+18 |
+Center Torso (rear): |
+|
+5 |
+R/L Torso: |
+11 |
+17 |
+R/L Torso (rear): |
+|
+4 |
+R/L Arm: |
+7 |
+12 |
+R/L Leg: |
+11 |
+15 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Small Laser |
+RT |
+1 |
+1 |
+0.50 |
+Small Laser |
+LT |
+1 |
+1 |
+0.50 |
+2 Medium Lasers |
+RA |
+6 |
+2 |
+2.00 |
+Large Laser |
+LA |
+8 |
+2 |
+5.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 4 |
+Points: 11 |
+6/3j |
+2 |
+2 |
+0 |
+0 |
+2 |
+0 |
+Structure: 4 |
+|
+Special Abilities: ENE, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+5/8/2011
+macross_green
+Depends on which Phoenix Hawk he meant. The clans have an 80-ton version. This looks like an alright upgrade, switching out a ton of jumpjets and the machine guns for small lasers and extra heatsinks. I think I'd prefer the full jump capacity instead of the 12th heatsink so it can fully keep up with lighter scout 'mechs, but as it is it's got the battle endurance to match 'em at the same time. Nog bad at all.
+5/6/2011
+Ice Hellion
+Nice lighter Phoenix Hawk.
+Design Updated on 5/6/2011 6:33:29 AM
+5/6/2011
+Warhawk
+A solid lvl 1 design. One issue though with the equipment is that you've got FF listed, though it's actually lvl 2 gear. I use the industries list from Pryde Rock
+http://www.pryderockindustries.com/pryderockindustries/industries/3067/ORFrame.html
+Though it is somewhat "up-to-date" for lvl 2 gear and not as much for lvl 1.
+5/7/2011
+mik
+Before anyone says this, yes, it is similar to the Phoenix Hawk.
+EDIT: FFFFUUUU-
+EDIT2: @IceHellion: You've got it wrong. The Phoenix Hawk is also 45 tons.

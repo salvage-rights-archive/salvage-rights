@@ -1,0 +1,458 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=791
+WAYBACK CAPTURE: 20010521074109
+FILE: pages/solaris7/s7_old_ships_791.html
+TITLE: Eagle-class Class Dropship
+
+|
+Eagle-class Class Dropship |
+|
+Basic Information |
+Designer: |
+e-mail-removed |
+Tech: |
+Star League |
+Introduced: |
+N/A |
+Mass: |
+35,000 tons |
+Length: |
+450 meters |
+Width: |
+300 meters |
+Height: |
+20 meters |
+Fuel: |
+500 tons tons |
+Tons/Burn-day: |
+1.84 |
+Safe Thrust: |
+12 |
+Maximum Thrust: |
+18 |
+Heat Sinks: |
+1,365 |
+Structural Integrity: |
+25 |
+Escape Pods: |
+6 |
+Life Boats: |
+4 |
+Crew: |
+30 |
+Armor |
+Fore: |
+251 |
+Fore-Sides: |
+228 |
+Aft-Sides: |
+--- |
+Aft: |
+200 |
+|
+Cargo: 206.5 tons |
+Bay 1: |
+Fighters
+(2)
+|
+2 Door(s) |
+Bay 2: |
+Small Craft
+(2)
+|
+2 Door(s) |
+Bay 3: |
+Marines
+(10)
+|
+0 Door(s) |
+|
+|
+Weapons |
+Range Values |
+Qty |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+4 |
+Nose |
+AC |
+16 |
+30 |
+30 |
+- |
+- |
+- |
+2 |
+Nose |
+LRM |
+6 |
+16 |
+16 |
+16 |
+- |
+- |
+2 |
+Nose |
+Point |
+1 |
+3 |
+- |
+- |
+- |
+- |
+2 |
+Nose |
+Pulse |
+10 |
+9 |
+9 |
+- |
+- |
+- |
+2 |
+Nose |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+2 |
+LW |
+AC |
+16 |
+30 |
+30 |
+- |
+- |
+- |
+2 |
+LW |
+AC |
+1 |
+15 |
+15 |
+15 |
+- |
+- |
+2 |
+LW |
+Point |
+1 |
+3 |
+- |
+- |
+- |
+- |
+4 |
+LW |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+2 |
+LW |
+Pulse |
+4 |
+6 |
+- |
+- |
+- |
+- |
+1 |
+LWA |
+LRM |
+6 |
+16 |
+16 |
+16 |
+- |
+- |
+4 |
+LWA |
+Pulse |
+4 |
+6 |
+- |
+- |
+- |
+- |
+5 |
+LWA |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+2 |
+RW |
+AC |
+16 |
+30 |
+30 |
+- |
+- |
+- |
+2 |
+RW |
+AC |
+1 |
+15 |
+15 |
+15 |
+- |
+- |
+2 |
+RW |
+Point |
+1 |
+3 |
+- |
+- |
+- |
+- |
+4 |
+RW |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+2 |
+RW |
+Pulse |
+4 |
+6 |
+- |
+- |
+- |
+- |
+1 |
+RWA |
+LRM |
+6 |
+16 |
+16 |
+16 |
+- |
+- |
+4 |
+RWA |
+Pulse |
+4 |
+6 |
+- |
+- |
+- |
+- |
+5 |
+RWA |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+1 |
+LWA |
+LRM |
+6 |
+16 |
+16 |
+16 |
+- |
+- |
+4 |
+LWA |
+Pulse |
+4 |
+6 |
+- |
+- |
+- |
+- |
+5 |
+LWA |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+1 |
+RWA |
+LRM |
+6 |
+16 |
+16 |
+16 |
+- |
+- |
+4 |
+RWA |
+Pulse |
+4 |
+6 |
+- |
+- |
+- |
+- |
+5 |
+RWA |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+2 |
+Aft |
+AC |
+16 |
+30 |
+30 |
+- |
+- |
+- |
+2 |
+Aft |
+Point |
+1 |
+3 |
+- |
+- |
+- |
+- |
+2 |
+Aft |
+Pulse |
+10 |
+9 |
+9 |
+- |
+- |
+- |
+2 |
+Aft |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+2 |
+Aft |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+Armament |
+10 Ultra/20 Autocannons
+60 tons Ultra Ammunition
+4 Gauss Rifles
+12 tons Gauss Ammunition
+4 LRM 20+Artemis Missile Racks
+16 tons LRM Ammunition
+8 Anti-Missile Systems
+40 tons AMS Ammunition
+12 ER PPC's
+6 Large Pulse Lasers
+12 ER Large Lasers
+12 Medium Pulse Lasers
+|
+|
+Notes |
+AT2 Design. All values given in
+standard scale. |
+History |
+The Eagle-class DropShip is the fourth
+Assault Aerodyne DropShip from Norfolk
+Naval Designs, and is a design in which
+they take enormous pride in. The Eagle
+is the largest an Aerodyne DropShip can
+be, weighing in at 35,000 tons. While
+this in itself is not impressive, what
+is is the fact that the Eagle can
+generate 6G's of sustained thrust and a
+maximum of 9G's: More then any other
+known Assault Ship and more then many
+light fighters. While some might think
+this comes at a price in armor and
+armament, this is not so with the
+Eagle. The Eagle-class DropShip has
+126 tons of Ferro-Aluminum Armor for
+protection. Main armament of the Eagle-
+class is ten Class 20 Ultra
+Autocannons, eight of which can fire
+forward and two rear. These
+Autocannons are capable of destroying
+or crippling most fighters and
+DropShips which a few bursts. However,
+the Autocannons lack serious range, and
+so four Gauss Rifles provide long range
+firepower, which are backed up by ten
+Extended Range Particle Projection
+Cannons. Additional long range fire
+comes in the form up a pair of Type 20
+Long Range Missile Racks slaved to
+Artemis IV Fire Control Computers. The
+Aft wing weapons bays each carry an
+additional Type 20 LRM Rack with
+Artemis, while the aft weapons bay
+carries a pair of ER PPC's. The
+armament continues with two nose-
+mounted Large Pulse Lasers, and four
+aft mounted Large Pulse Lasers. Two
+Medium Pulse Lasers are mounted in each
+wing facing forward, while four Medium
+Pulse Lasers are mounted on the wings
+facing aft. To enhance the rear firing
+abilities of the Eagle, there are
+tweleve Extended Range Large Lasers:
+two Aft weapons bay, five per aft wing
+bays. Eight Anti-Missile Systems
+protect against incoming missile
+strikes. All
+ammunition-based weapons have sufficent
+ammunition for a protracted battle.
+The Eagle-class carries a pair of
+Fighters for escort, in addition to two
+Small Craft. Ten Marines are also
+stationed onboard. While conditions
+aboard such DropShips are usually
+cramped, the Eagle-class boasts some of
+the most luxurious crew facilities.
+Every single person onaboard(including
+the Marines) has their own person
+stateroom, equivilant to First Class
+Passenger quarters aboard civilian
+liners. Unlike other NND Assault
+DropShips such as the Osprey,
+Accipiter, or Buetos, which can be used
+in the offensive or defensive role, the
+Eagle-class is mainly an offensive
+platform. |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |

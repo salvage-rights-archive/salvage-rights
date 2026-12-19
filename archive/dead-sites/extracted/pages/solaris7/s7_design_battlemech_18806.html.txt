@@ -1,0 +1,202 @@
+SOURCE: http://www.solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18806
+WAYBACK CAPTURE: 20140113075758
+FILE: pages/solaris7/s7_design_battlemech_18806.html
+TITLE: Ame AME-1A
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18806
+SATURDAY, JANUARY 11, 2014
+72 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18806 ]
+Ame AME-1A
+Level: Custom Level 1 / 2750
+Era [Rules]: Succession Wars [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 70 Tons
+Designer: Einherjar
+Armory: TRO: Infamous (Pirate 'Mechs)
+Ame SSW (Solaris Skunk Werks) File
+Ame AME-1A
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3025 |
+Earliest Production Year: |
+2801 |
+Extinct By: |
+Never |
+Chassis: |
+Unknown Standard |
+Power Plant: |
+Unknown 280 Fusion Engine |
+Cruising Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+Unknown |
+Jump Capacity: |
+120 meters |
+Armor: |
+Unknown Standard Armor |
+Armament: |
+3 LRM-10s |
+2 Medium Lasers |
+Manufacturer: |
+Unknown |
+Primary Factory: |
+Unknown |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+Overview
+Ame = rain
+For Cowboy's design contest.
+I don't actually know if this 'Mech is effective or not, but I can just imagine the 10 racks spitting missiles. Rain...works for me.
+Oh, and the 3025 vibe is in the air, noctice the medium lasers in the arms? With fists? 3025 uselessness, REPRESENT!
+Technology Base: |
+Inner Sphere |
+70.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+6,061,973 C-Bills |
+BV2: |
+1,305 |
+Tech Rating/Era Availability: |
+D/X-E-D |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+7.00 |
+Engine: |
+280 |
+Fusion Engine |
+16.00 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 2 LT, 2 RT |
+4.00 |
+Heat Sinks: |
+13 - Single (11 in engine) |
+3.00 |
+Heat Sink Locations: 1 LT, 1 RT |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+176 points - Standard Armor |
+11.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+22 |
+26 |
+Center Torso (rear): |
+|
+7 |
+R/L Torso: |
+15 |
+23 |
+R/L Torso (rear): |
+|
+6 |
+R/L Arm: |
+11 |
+16 |
+R/L Leg: |
+15 |
+22 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+LRM-10 |
+CT |
+4 |
+2 |
+5.00 |
+LRM-10 |
+RT |
+4 |
+2 |
+5.00 |
+LRM-10 |
+LT |
+4 |
+2 |
+5.00 |
+Medium Laser |
+RA |
+3 |
+1 |
+1.00 |
+Medium Laser |
+LA |
+3 |
+1 |
+1.00 |
+@LRM-10 (36) |
+RT |
+-- |
+3 |
+3.00 |
+@LRM-10 (36) |
+LT |
+-- |
+3 |
+3.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 6 |
+Points: 13 |
+4j |
+1 |
+1 |
+0 |
+0 |
+3 |
+0 |
+Structure: 6 |
+|
+Special Abilities: SRCH, ES, SEAL, SOA, LRM 1/1/1, IF 1 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+1/12/2014
+Headhunter
+Mobile for fire-support of the time, good job. As for uselessness, when my handed mechs carry off more salvage from even a losing fight, or deprive you of my own downed machines at least, then shall we talk useless :)
+1/12/2014
+Ice Hellion
+Less armour and longer range firepower than the Kuritan Archer the ARC-2K but more mobility, endurance and Heat Management.
+Design Updated on 1/11/2014 7:21:15 PM

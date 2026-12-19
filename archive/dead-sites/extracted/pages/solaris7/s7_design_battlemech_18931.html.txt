@@ -1,0 +1,86 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18931
+WAYBACK CAPTURE: 20140404010147
+FILE: pages/solaris7/s7_design_battlemech_18931.html
+TITLE: Bun Bun ( Thumper ) BN-8N
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18931
+SATURDAY, FEBRUARY 08, 2014
+91 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18931 ]
+Bun Bun ( Thumper ) BN-8N
+Level: Custom Level 3 / 2750
+Era [Rules]: All Eras (non-canon) [Experimental Tech]
+Technology: Clan  Biped
+Tonnage: 95 Tons
+Designer: User D.W.
+Armory: Ronco
+Bun Bun ( Thumper ) BN-8N
+Rules Level: | Experimental Tech |
+Technology Base: | Clan |
+Chassis Config: | Biped |
+Production Year: | 0 |
+Earliest Production Year: | 2645 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 380 Fusion XL Engine |
+Cruising Speed: | 43.2 km/h |
+Maximum Speed: | 64.8 km/h |
+Jump Jets: | Unknown |
+Jump Capacity: | 120 meters |
+Armor: | Unknown Standard Armor |
+Armament: |
+2 Thumpers |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Technology Base: | Clan | 95.00 tons |
+Chassis Config: | Biped | Cost: | 24,800,425 C-Bills |
+BV2: | 1,421 | Tech Rating/Era Availability: | E/X-E-E-A |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 5.00 |
+Internal Locations: 1 HD, 2 CT, 2 LT, 2 RT |
+Engine: | 380 | XL Fusion Engine | 20.50 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 4 Standard |
+Jump Jet Locations: 2 LL, 2 RL | 8.00 |
+Heat Sinks: | 10 (20) - Double (10 in engine) | 0.00 |
+Gyro: | Standard | 4.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: | 293 points - Standard Armor | 18.50 |
+CASE Locations: LT, RT | 0.00 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 30 | 45 |
+Center Torso (rear): | | 15 |
+R/L Torso: | 20 | 30 |
+R/L Torso (rear): | | 10 |
+R/L Arm: | 16 | 32 |
+R/L Leg: | 20 | 40 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Thumper | RT/RA | 6 | 5/10 | 15.00 |
+Thumper | LT/LA | 6 | 5/10 | 15.00 |
+@Thumper (Cprhead) (20) | RT | -- | 1 | 1.00 |
+@Thumper (FASCAM) (20) | RT | -- | 1 | 1.00 |
+@Thumper (Illum) (20) | RT | -- | 1 | 1.00 |
+@Thumper (Cluster) (20) | LT | -- | 1 | 1.00 |
+@Thumper (Flechette) (20) | LT | -- | 1 | 1.00 |
+@Thumper (Smoke) (20) | LT | -- | 1 | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 10 | Points: 14 |
+4j | 3 | 0 | 0 | 0 | 4 | 0 | Structure: 5 | |
+Special Abilities: ARTT, CASE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+2/10/2014
+jadedtoxicpixie
+Shouldn't Bun-Bun mount a Long Tom and some subsidiary autocannons and probably an MRM system :)
+That aside, very handy arty unit that's got great mobility AND excellent endurance for both giving fire and taking the hits.
+2/8/2014
+Ice Hellion
+I am sure it won't be deployed alone but some secondary weapons would have been a good idea (reducing the speed would do the trick).

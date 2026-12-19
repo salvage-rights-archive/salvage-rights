@@ -1,0 +1,220 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9935
+WAYBACK CAPTURE: 20080531173031
+FILE: pages/solaris7/s7_design_battlemech_9935.html
+TITLE: Benevolent GZT-BEN-1A
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9935
+SATURDAY, MAY 03, 2008
+UPDATE: 5/27/2008
+85 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9935]
+Benevolent GZT-BEN-1A |
+Level: |
+Custom
+Level 1
+/ 3025 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+95
+Tons |
+Designer: |
+Fang
+|
+Armory: |
+Ground Zero Salvage and Technology
+|
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE SEPTEMBER
+20, 3025 |
+** FOR ISF USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 285 |
+16.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+29  |
+19T |
+|
+11 in Engine |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+9.5 |
+18 |
+Head |
+3 |
+9 |
+Center Torso |
+30 |
+45/14 |
+L/R Torso |
+20 |
+30/10 |
+L/R Arm |
+16 |
+30 |
+L/R Leg |
+20 |
+40 |
+|
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+PPC |
+RA |
+3 |
+7 |
+1 |
+PPC |
+LA |
+3 |
+7 |
+1 |
+PPC |
+LT |
+3 |
+7 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Heat Sink |
+RA |
+1 |
+1 |
+1 |
+LRM-5 |
+RT |
+1 |
+2 |
+1 |
+Ammo (LRM-5) 24 |
+RT |
+1 |
+1 |
+5 |
+Heat Sink |
+RT |
+5 |
+5 |
+2 |
+Heat Sink |
+RL |
+2 |
+2 |
+2 |
+Heat Sink |
+CT |
+2 |
+2 |
+2 |
+Heat Sink |
+LL |
+2 |
+2 |
+5 |
+Heat Sink |
+LT |
+5 |
+5 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Heat Sink |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+31 |
+26 |
+Overview: |
+We here at Ground Zero Salvage and Technology felt it was time to showcase our creations of the past, so that the public may know where it was we came from. Hopefully by studying the success and failures of previous creations, we can  utilize that knowledge to move forward and bring our family back into its former glory. We begin with the 95 ton Benevolent:
+With a screech like Hell’s gates, the gigantic iron doors split and slid apart. Smoke and steam plumed from the hydraulics that had not been used for centuries. Two backlit figures walked into the twilight factory, footsteps echoing into the darkness. There was a shout for lights, a buzz of fluorescents, and slowly the overheads began to illuminate the area. This was the lost Taurian assembly facilities for Ground Zero Salvage and Technology.
+“Not much to look at, is it.” stated the recovery analyst. Dreariness and nightmares seemed to hang from the scaffolding, intertwined with the dust and cobwebs. There was still evidence of the battle that took place so long ago. Bones still lay intermingled with the burnt scarred wreckage on the production room floor.
+“They never stood a chance. The Horde just blew through here and killed everyone.” Stonkin informed his companion. They had hit fast, and hit hard. There had been no real apparent motive, as most of the mechs in production here had been left in the scaffolding, and the equipment had not been specifically targeted. All they cared about was wanton slaughter and destruction. Then they left, just like that.
+The remaining usable equipment and machines had been evacuated when the rescue unit had shown up after the attack. The doors were then shut and sealed, and the factory had been left to rot with its memories.
+“Check it out! That bay in the back has something in it.” John let his eyes follow to where the analyst was pointing.
+”What is that?”
+Stonkin replied. “I don’t recognize that machine. It is not on any manifest or blueprint I ever saw.”
+|
+Capabilities: |
+The Benevolent was a 95 ton monster set for production well before the fall of the League. It never saw use beyond testing and the one production model created . The factory that GZT had hidden on the edge of Taurian space was hit and over run by vicious bandits, then closed. The mech didn’t see light of day until many years later when the facilities were found and reopened for use as a storage vault and maintenance facility. The Benevolent weighs in at 95 tons, making it the heaviest mech created by GZT at that time. It’s mission profile was for limited to no ammo reliance assault capable of standing up to machines its own size. Ground Zero achieved this by mounting three Particle Projection cannons on the chassis, one in each arm and one torso mounted. Each PPC has an under slung medium laser for close in support, and an LRM5 missile launcher is perched at an angle on the right shoulder. While the use of three PPCs is sure to generate copious amounts of heat, 29 single heatsinks ensure a careful pilot will always be able to dish out plenty of particle punishment by cycling between firing two then three then two cannons at a time. The 18 tons of armor protection give the Benevolent a tough hide, making it difficult at best to bring down quickly. |
+Configuration / Variants: |
+Examination of the Taurian facilities records show there was one variation. This version of the Benevolent removed the long range missiles in favor of a single SRM4 launcher and one ton of ammo. There were also indications of replacing the missiles with medium lasers, with one in the rear arc. |
+Battle History: |
+As the Benevolent never saw use beyond testing and the original production model, there are no reliable battle records for the design. There is the data collected from one of the first trials, though. It pitted the Benevolent against a lance of light mechs whose total mass was 5 tons more than the assault machine's. There was a brief period at the begining of the battle when a couple of the light machines were able to get around the larger mech and inflict damage to the rear, but shortly the Benevolent was able to get to higher ground, and deal out severe damage to the other machines. With the lighter machines losing armor and limbs quickly, the tables had apparently turned when a lucky shot from a mongoose struck the already damaged cockpit of the 95 ton beast, effectively ending the test. Had the lighter mech missed, it was quite likely the Benevolent would have destroyed the remainder of the lance in short order.
+Update: Ground Zero has actually started to produce the Benevolent in limited numbers. Every fourth machine carries an SRM4 in place of the LRM launcher. The new Benevolents have already had their first baptism by fire. One encounter in particular saw a Benevolent pitted against a clan piloted Shadow Cat.  The Clan pilot scored hits early on, making it seem that the 95 ton older machine was outclassed. But with the first miss of the Gauss, the assault mech took the opportunity and dealt out particle revenge, rendering the medium mechs weapon useless with the loss of its ammo. The conflict continued, with the Benevolent sustaining painful damage to its large gyroscope and engine. Utilizing his remaining heatsinks, the Benevolent pilot brought the battle to an end when he cored the medium clan machine with well placed medium laser and PPC fire. While the ShadowCat was able to deal out severe damage with the Gauss rifle, GZT's Benevolent emerged victorious. New data will be updated as it is made available.
+|
+Deployment: |
+Ground Zero has decided to resurrect the 95 ton Benevolent. At this time, Stonkin Mechs Inc is the only unit to deploy the mech. One in every four machines carries a short range missile launcher instead of the LRM5. |
+|
+User Reviews
+Design Updated on 5/27/2008 8:48:29 AM
+5/11/2008
+Ice Hellion
+Nice and efficient assault 'Mech.
+I am not sure about the LRM-5 or the SRM-4 but if you want it that way, why not?
+Just a suggestion: I would give the LRM-5 to one 'Mech out of four and give the SRM-4 to the three others.
+Design Updated on 5/8/2008 5:56:58 AM
+Design Updated on 5/7/2008 5:50:16 PM
+5/5/2008
+ArcAngel
+I think I like this. Good firepower, the correct speed for the weight, heavy armour, good cooling. I personally would perfer the SRM4 to the LRM5, but still quite good overall
+5/5/2008
+Prince of Darkness
+With 3 PPC's, the LRM-5 is worthless. Removing it for 2 extra Heat Sinks and another Medium Laser would be a better plan, but so would sacrificing a heat sink and the LRM-5/ammo/medium lasers for jump jets.
+5/4/2008
+4   Vidar
+Nice L1 PPC boat. Better then an Awesome any day, the ML really help. But I might change the LRM for HS and ML. But still a nice mech.
+5/7/2008
+Fang
+For any interested, the Benevolent and another unposted GZT design designated Siren are being put through their paces here. check it out.
+http://www.sarna.net/forums/showflat.php/Cat/0/Number/150330/page//fpart/1/vc/1

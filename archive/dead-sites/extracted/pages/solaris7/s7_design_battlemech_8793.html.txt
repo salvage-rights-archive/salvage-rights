@@ -1,0 +1,233 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8793
+WAYBACK CAPTURE: 20071011152136
+FILE: pages/solaris7/s7_design_battlemech_8793.html
+TITLE: Sabretooth SBR-3R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8793
+FRIDAY, AUGUST 10, 2007
+UPDATE: 8/13/2007
+22 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8793]
+|
+Sabretooth SBR-3R |
+Level: |
+Custom Level 2 / 3055 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+60 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE AUGUST 17, 3055 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+SBT-3R Sabretooth
+Chassis: Kell Reinforced 270
+Power Plant: Hermes 360 XL
+Cruising Speed: 64.5
+Maximum Speed: 96.75
+Jump Jets: Icarus 81
+Jump Capacity: 180 meters
+Armor: Kallon Unity Weave
+Armament:
+1 BlazeFire Sweetshot ER Large Laser
+6 Defiance B4M Medium Lasers
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Garret T12-A, Garret/Guardian Interface Model 2B with
+Guardian ECM Suite
+Targeting and Tracking System: Alexis Photon Targeting Acquisition System
+with TAG
+Overview:
+The Sabretooth is an impressive combination of the latest
+technology and the older "tried and true" equipment used decades and
+centuries ago. As a BattleMech, this top secret design began on the
+planet Basalt in 3053. On the surface, TEAM was supposedly working on
+a project to design a heavy scout and reconnaissance BattleMech for
+use in the Federated Commonwealth. Underneath all the outside fluff
+was a separate team with a most classified underlying purpose.
+This second team was actually creating a true battlefield
+hunter similar in vein to the old Exterminator. Although not able to
+equip it with the stealth capabilities of the EXT-4D, the Sabretooth
+does have other tricks up its sleeve. The final prototype model,
+SBT-2H, is capable of impressive manueverability and is eqipped with
+energy exclusive weaponry. It can serve in recon or scouting roles
+quite admirably but can fulfill other roles as well.
+Capabilities:
+The SBT-2H Sabretooth is quite a package when you look at it
+assembled all together. Its sleek appearance is quite impressive,
+very feline in look, and looks fast just standing still. Thanks to
+the powerful 360 Hermes engine, the Sabretooth can travel at speeds
+approaching 100 kph for a near continual basis. With the triple
+strength myomers installed standard, the top speed becomes closer to
+120 kph. This makes the Sabretooth one of the fastest heavy mechs
+ever built. When you factor in the outstanding Icarus 81 jump jet
+system, for its size the Sabretooth is the most mobile mech in its
+class.
+Mobility all by itself never killed an opponent. A MechWarrior
+must have something with which to strike out at his foe. The SBT-2H
+is equipped with an all energy offensive weapon system to promote
+full weapon capability even on deep strikes into enemy territory. A
+single extended range large laser provides long range firepower for
+the Sabretooth. This may seem as paltry but the Sabretooth can close
+rapidly on a foe. Once the distance is closed a sextet of medium
+lasers can be brought to bear on the enemy. Mounted in each side
+torso in a triangular arrangement, the medium lasers are the primary
+weapons used by a Sabretooth pilot in battle.
+The Alexis Photon Targeting Acquisition System was chosen because
+of its inherant abilities with laser based weaponry. Although capable
+of controlling all weapon systems, the Photon TAS has shown superior
+capabilities with energy weapons making it perfect for use in the
+SBT-2H. It has also proven more than able to link with the TAG system
+in the Sabretooth providing some devastating and often unexpected
+backup firepower.
+The old stealth and null signature systems could not be installed
+within the Sabretooth due to the incapability of their manufacture in
+the modern day. A Guardian ECM system does provide the Sabretooth
+with protection from modern day electronics such as fire control
+systems or C3 networks. This last feature is one that we recognize as
+being quite important in its role of hunter. Disrupting a network of
+a C3 eqiupped lance while trying to take out the lance leader
+provides the Sabretooth a surprise factor. The Garrett T-12A
+communication system is premade with the ability to interface with
+the Guardian ECM suite. These work together and make the SBT-2H very
+difficult to locate even when reporting regularly to friendly
+forces.
+Protection is provided by eleven tons of Kallon Unity Weave
+armor. Some critics point out that more armor should of been used but
+there are two points that must be brought up to counter that
+assertion. First, the Exterminator was heavier than the Sabretooth,
+mounted less armor yet was still very capable of performing its job.
+Also, if you could show me a Mech that is more manueverable than a
+Jenner and is better armored than the Sabretooth, let me know.
+Defensively, the left arm sports twin Voelkers Parasol
+antimissile guns. The only ammunition dependent system on the SBT-2H,
+the Voelkers can create an umbrella of protection from enemy
+missiles. Standard doctrine leaves the system off until the primary
+target is sighted due to the limited ammo supply. At that time, the
+AMS is activated to protect the Sabretooth while it closes on its
+quarry. Watching the Sabretooth snipe from long range while it closes
+at high speed is disheartening enough but to then see your LRM
+barrage get wiped from the sky...that really sinks your heart.
+Once the Sabretooth gets close, it can bring its medium laser
+battery into the action. The design is able to fire its full
+complement of medium lasers while traveling at its maximum speed with
+no heat buildup. Once optimum heat levels are reached by the SBT-2H
+to bring the standard Triple Strength Myomers to the ideal
+temperature, it can hold that temp indefinitely using the same firing
+solution. Getting to the ideal heat levels is a little trickier but
+firing all laser weaponry except for a single medium and moving at
+full power usually hits the "sweet spot" within ten seconds of
+discharge.
+The Sabretooth moves like a hunting cat; graceful, quick and able
+to make powerful leaps. It has good power in the form of weaponry yet
+has the defenses to survive closing on its opponent. When going for
+the kill, it is as swift as it is powerful. The Sabretooth was built
+at its particular weight because a single blow from its TSM enhanced
+fist can destroy the head assembly of any BattleMech. No question
+about it; the Sabretooth is a force to be reckoned with because it
+strikes with amazing quickness and terrifing strength.
+Deployment:
+This BattleMech is being deployed to the elite scouts and special
+deployment forces throughout the Commonwealth. Its cost is nearly 16
+million so it will not be distributed to just any pilot in the
+military. Federated Commonwealth officials have "strongly requested"
+the model be witheld from the general market until final testing is
+complete.
+Battle History:
+The missions generally assigned to pilots in the Sabretooth are
+not the type that are advertised in a broad spectrum. We have become
+privy to a Battle ROM copy through some slightly nefarious means that
+show the Sabretooth in action. The pilot, according to data, went
+deep behind enemy lines and disrupted several back quarter areas
+before dissappearing again. His quarry was apparently a Battalion HQ
+lance in transit from one area of the front to another.
+Apparently hiding in a watering hole until the unit passed,
+the Sabretooth timed his attack with a pair of aerospace support
+craft assigned to his mission. We only know they were aerospace
+assets, not ground forces, from the communication logs and radar
+information. He used his target acquisition gear to nail the assault
+class Battlemech with multiple Arrow IV artillery strikes including a
+smoke round. Getting cover from smoke from two of the remaining
+Mechs, the pilot began his charge. The Lt. Colonel's Orion launched a
+salvo of LRM & SRM only to watch them get blasted out of the sky as
+the Sabretooth launched a fusilade of laser beams melting armor in
+rivulets. Approaching his target, the activated TSM gave him another
+boost of speed surprising his foe and getting behind him.
+He laser blasted the hapless Hammer that came out of the
+smoke, while he smashed his left fist with power that exceeded even
+an Atlas by twenty percent into the rear torso of the Orion and set
+off a chain reaction in one of the ammo feed mechanisms. The poor
+Hammer pilot, unbalanced after being hit by so much damage, collapsed
+to the ground. A final and powerful kick lifted the Hammer off the
+ground, finishing it! The remaining heavy and ravaged assault mech
+tried to give chase but the Sabretooths' mission was complete and he
+sped off faster than they could follow.
+Known Variants:
+The only variant currently in production is one that was
+suggested during final phases of the development. Known as the
+SBT-3R, this Sabretooth lacks the dual AMS system found on the
+standard model. It replaces those systems with a deadly Sabre in its
+left hand. This fits the name of the BattleMech plus gives this 'cat
+a tooth to really sink into its enemies. The sword does not really
+provide that much more of a damage profile but does prove more
+graceful to wield. This further enhances the feline grace and
+mystique the Sabretooth already has in spades.
+SBT-3R Sabretooth
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: - EndoSteel 3
+Engine: 360 XL 16.5
+Walking MP: 6
+Running MP: 9
+Jumping MP: 6
+Heat Sinks: 10(20) - Double 0
+Gyro: 4
+Cockpit: 3
+Armor Factor: 176 11
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 20 25
+Center Torso(rear) 8
+R/L Torso 14 20
+R/L Torso(rear) 8
+R/L Arm 10 18
+R/L Leg 14 21
+Weapons and Ammo Location Critical Tonnage
+Sword LA 4 3
+TSM LA 2 0
+Medium Laser LT 1 1
+Medium Laser LT 1 1
+Medium Laser LT 1 1
+Jump Jet LT 3 1
+Medium Laser RT 1 1
+Medium Laser RT 1 1
+Medium Laser RT 1 1
+Jump Jet RT 3 1
+ER Large Laser RA 2 5
+TSM RA 4 0
+Guardian ECM Suite CT 2 1.5
+TAG H 1 1
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/1/2007 |
+|
+I was never really found of the close combat mystique and for such a 'Mech, I believe it is a huge mistake as it might make pilots try to get at really close range too often, resulting in more enemy firepower being thrown at it. |
+|

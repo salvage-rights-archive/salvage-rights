@@ -1,0 +1,227 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14194
+WAYBACK CAPTURE: 20110827012858
+FILE: pages/solaris7/s7_design_battlemech_14194.html
+TITLE: Havoc H4V-0C
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14194
+FRIDAY, JULY 30, 2010
+237 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14194 ]
+Havoc H4V-0C
+Level: Custom Level 1 / 3025
+Era [Rules]: Age of War/Star League [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 45 Tons
+Designer: Einherjar
+Armory: TRO: Infamous (Pirate 'Mechs)
+Faction Availability
+Havoc H4V-0C
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+2485 |
+Extinct By: |
+Never |
+Chassis: |
+--Classified-- Standard |
+Power Plant: |
+GM 270 Fusion Engine |
+Cruising Speed: |
+64.5 km/h |
+Maximum Speed: |
+96.75 km/h |
+Jump Jets: |
+Rawlings 50 |
+Jump Capacity: |
+180 meters |
+Armor: |
+Starshield Standard Armor |
+Armament: |
+1 Irian Weapon Works 60mm SRM-6 |
+2 Magna Mk II Medium Lasers |
+2 Machine Guns |
+Manufacturer: |
+--Classified-- |
+Primary Factory: |
+--Classified-- |
+Communications System: |
+Corean TransBand-J9 |
+T argeting and Tracking System: |
+Corean B-Tech |
+The eyes haunt me.
+In my dreams they stalk me.
+Cold calculation stripping me apart one layer at a time.
+They laugh at me then, those eyes.
+With their cruel malice and hard-hearted stare.
+The eyes haunt me.
+In my waking hours they prey upon me.
+Hot-blooded rage burning me from within.
+They mock me fiercely, those eyes.
+With their crimson glee and twisted smiling wink.
+The eyes haunt me.
+As I go about my work they devour me.
+Crimson life flows from my clawed hand.
+They testify to that which lies deep.
+With their mad truths and promises of more to come.
+My eyes haunt me.
+Technology Base: |
+Inner Sphere |
+45.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+4,074,740 C-Bills |
+BV2: |
+982 |
+Tech Rating/Era Availability: |
+D/C-E-D |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+4.50 |
+Engine: |
+270 |
+Fusion Engine |
+14.50 |
+Walking MP: |
+6 |
+Running MP: |
+9 |
+Jumping MP: |
+6 Standard |
+Jump Jet Locations: 3 LT, 3 RT |
+3.00 |
+Heat Sinks: |
+11 - Single (10 in engine) |
+1.00 |
+Heat Sink Locations: 1 HD |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+136 points - Standard Armor |
+8.50 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+14 |
+20 |
+Center Torso (rear): |
+|
+5 |
+R/L Torso: |
+11 |
+17 |
+R/L Torso (rear): |
+|
+5 |
+R/L Arm: |
+7 |
+13 |
+R/L Leg: |
+11 |
+16 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Medium Laser |
+RT |
+3 |
+1 |
+1.00 |
+SRM-6 |
+RT |
+4 |
+2 |
+3.00 |
+2 Machine Guns |
+LT |
+0 |
+2 |
+1.00 |
+Medium Laser |
+LT |
+3 |
+1 |
+1.00 |
+@MG (1/2) (100) |
+CT |
+-- |
+1 |
+0.50 |
+@SRM-6 (15) |
+CT |
+-- |
+1 |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 5 |
+Points: 10 |
+6j |
+3 |
+2 |
+0 |
+0 |
+2 |
+0 |
+Structure: 4 |
+|
+Special Abilities: SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+Added custom pic Design Updated on 8/2/2010 3:11:41 PM
+8/2/2010
+lucho
+As long as range isn't an issue- and with its speed, that won't happen often- this is a pretty versatile unit. Fluff is intriguing- I assume we'll see more of the story unfolding in the near future?
+*edit*
+Oh Yeah, a custom pic, and a good one at that. Now that's how an Age of War mech should look :D
+7/31/2010
+4   Greywolf79
+I like the design... I especially am glad to see level 1 tech being used. I had to get this design, in fact since it would not just download for me (might be a web setting or something) I went ahead and put all the info into ssw myself by hand just so I could get it.
+7/31/2010
+Donteras
+The tabs were caused by an old version of SSW which had some sort of formatting error. You can search and replace the ":tab:"s with "" to get rid of them.
+As to how Einherjar got rid of them, I wouldn't know.
+7/31/2010
+LostInSpace
+Good short-ranged brawler, or a medium scout 'Mech.
+7/31/2010
+Ice Hellion
+Simple yet efficient for the era and suited for pirate duties.
+Design Updated on 7/30/2010 11:23:14 PM
+Design Updated on 7/30/2010 11:12:40 PM
+7/31/2010
+4   Ice_Lion
+the return of "the Tabby"
+*edit*
+Ok, looks better now, a bit short ranged for the weight class but mobile. Fits the era and seems durable enough.
+Just a side question, what caused the *tab*s earlier and how did you get rid of them?

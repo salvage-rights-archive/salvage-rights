@@ -1,0 +1,376 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3684
+WAYBACK CAPTURE: 20050513010519
+FILE: pages/solaris7/s7_design_battlemech_3684.html
+TITLE: Dragon DGN-1
+
+Dragon - DGN-1 : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3684
+FRIDAY, MAY 06, 2005
+34 DOWNLOADS
+Dragon DGN-1 |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+40 Tons |
+Designer: |
+Spectre |
+Armory: |
+S.P.E.C.T.R.E. Armories |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+BATTLEROM IMAGE JANUARY 31, 3060 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+|
+|
+Dragon DGN-1
+Chassis: TermoElectron II
+Power Plant: Omni 240 XL
+Cruising Speed: 64.5
+Maximum Speed: 96.75
+Jump Jets: none
+Jump Capacity: none
+Armor: York Industries CTC-O
+Manufacturer: Luthien Armor Works
+Primary Factory: Luthien
+Communications System: OmniComm 3
+Targeting and Tracking System: Omicron TrackerKeeper
+Overview:
+The Dragon DGN-1 is one of the latest omni battlemech models to
+walk off the assembly lines of Luthien Armor Works.
+After being elected First Lord during the Star League conference,
+LAW technicians begin to design a complimentary mech for thei
+Coordinator as a congratulations gift.
+Much thought was placed in the blueprinting of the mech. Some
+techs wanted to reinforce the chassis and increase the weight of the
+existing Dragon DRG-1N, the template the new mech be built off of.
+Others wanted to lighten the chassis and make the Dragon faster. In
+the end, the CEO chose to turn the Dragon into an omnimech.
+The actual converting of the original Dragon, was much tougher
+to due, as replacing existing hardpoints for omni pods dramitically
+increased the weight of the overall design. This forced the
+engineers to have to lighten the chassis and reinforce the Internal
+Structure by using Endo-Steel. The CEO was not pleased to know that
+the new Dragon was lighter, had less armor, and slightly more
+expensive, however, the fact that it retained a maximized speed for
+its power plant, had more weapons, and even had a number of playable
+roles thanks to the omni pods, justified all the hard work and
+refitment.
+Luthien Armor Works released the Dragon DGN-1 on September 2nd,
+3062.
+Capabilities:
+The original Dragon was built to be a heavy mech, but it did not
+make complete use of its 60 ton capacity. As such, Luthien Armor
+Works had little trouble lightening the overall weight without
+comprimising too much of the DRG-1N's capabilities.
+The omnimech technology equipped in this new model allows the mech
+to be fine-tuned, according to to its loadout specifications, between
+battles.
+ALPHA CONFIGURATION:
+The Alpha Config, is the jack-of-all-trades design. The weapon
+lineup is such that the pilot can continue to attack his opponent as
+he gradually cuts the distance between he and his enemy. At max
+range, the ER PPC is the most potent weapon, as well as the only
+weapon of that range. As the mech closes in, options begin to
+present itself, such as, the LRM/5, medium pulse lasers, and at
+closest range, the machine guns. A secondary ER Small lasers is
+mounted when worst comes to worst.
+BETA CONFIGURATION:
+Beta Config is the sniper of the omni's. Armed with a single ER
+PPC, taken from the Alpha setup, the Dragon is able to strip his
+enemies quickly with the aid of its sophisticated targeting computer.
+LAW also added the rare C3i system, thanks to Comstar, allowing the
+pilot to command other units from the safety of his sniper's dugout,
+as well as give his team members the targeting and aquisition
+modifiers he already has. A Guardian ECM and AMS keep the DGN-1
+needed protection when or if it is discovered.
+CHARLIE CONFIGURATION:
+The brute of the Dragon is in the Charlie Configuration. Armed
+only wih medium-short range weapons, the pilot must count his ability
+to dodge enemies and weapons fire using his speed to get close enough
+to rain destruction on his foe. Six machinee guns amounts to the
+majority of the lineup's firepower, along with twin SRM/6 and a pair
+of medium pulse lasers. A single, head-mounted ER Medium lasers is
+Charlie config's only long range weapon.
+DELTA CONFIGURATION:
+When in the thick of combat, techs have little time to reload all
+ammunition weapons on most mechs, especially when the mech's lineup
+is primariy ballistic. The easiest thing to do is remove the
+ballistic weapons and replace them with energy guns. Delta config is
+the energy version of Charlie Config. All weapons were removed and
+replaced with a pair of Large Pulse Lasers, and a targeting
+computer.
+EPSILON CONFIGURATION:
+Epsilon is the scouting config. It has been equipped with a wide
+electronics package, along with a C3 Slave and an AMS for both
+protection and servielance respectively. A trio of ER Medium lasers
+form the brunt of the defense systems, along with an LRM/5. Due to
+its role, the Epsilon config is not built to be fighting, as that
+should be left to other mechs or other variants of this design.
+Epsilon is built to run around the battlefield, gathering information
+on enemy locations and/or pointing out targets for artillery
+units.
+PSY CONFIGURATION:
+As needless as it was, Luthien Armor Works came to the conclusion
+that an omnimech should be as complete as possible. The Psy
+configuration is last model for the Dragon DGN-1. It is essentially a
+medium-long range fire support mech. A Trio of Artemis guided LRM/5s
+display its role. An ER Large laser is the energy part of the
+support fire. As secondary protection, an ER Medium lasers was placed
+on the head.
+Deployment:
+The Dragon DGN-1 is only available to the Draconis Combine.
+Battle History:
+This mech has not seem combat yet.
+Known Variants:
+Alpha: Jack-Of-All-Trades
+Beta: Sniper
+Charlie: Ballistic brute
+Delta: Backup brute (energy variant
+of Charlie)
+Epsilon: Scout
+Psy: Mid to long range fire support.
+-----------------------------------------------------------------
+Dragon (Alpha)
+Technology Base: - Inner Sphere - Level 2 (Omni-Mech)
+Equipment Mass
+Internal Structure: - EndoSteel 2
+Engine: 240 XL 6
+Walking MP: 6
+Running MP: 9
+Jumping MP: 0
+Heat Sinks: 11(22) - Double 1
+Gyro: 3
+Cockpit: 3
+Armor Factor: 112 7
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 12 16
+Center Torso(rear) 5
+R/L Torso 10 11
+R/L Torso(rear) 3
+R/L Arm 6 12
+R/L Leg 10 15
+Weapons and Ammo Location Critical Tonnage
+[Pod] Medium Pulse Laser LA 1 2
+[Pod] LRM 5 LT 1 2
+[Pod] LRM 5 Ammo LT 1 1
+[Pod] Machine Gun LT 1 0.5
+[Pod] Machine Gun LT 1 0.5
+[Pod] Machine Gun Ammo (1/2 ton) LT 1 0.5
+CASE LT 1 0.5
+[Pod] Machine Gun RT 1 0.5
+[Pod] Machine Gun RT 1 0.5
+CASE RT 1 0.5
+[Pod] ER PPC RA 3 7
+[Pod] Medium Pulse Laser RA 1 2
+[Pod] ER Small Laser H 1 0.5
+-----------------------------------------------------------------
+Dragon (Beta)
+Technology Base: - Inner Sphere - Level 2 (Omni-Mech)
+Equipment Mass
+Internal Structure: - EndoSteel 2
+Engine: 240 XL 6
+Walking MP: 6
+Running MP: 9
+Jumping MP: 6
+Heat Sinks: 11(22) - Double 1
+Gyro: 3
+Cockpit: 3
+Armor Factor: 112 7
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 12 16
+Center Torso(rear) 5
+R/L Torso 10 11
+R/L Torso(rear) 3
+R/L Arm 6 12
+R/L Leg 10 15
+Weapons and Ammo Location Critical Tonnage
+[Pod] ER PPC LA 3 7
+[Pod] AMS Ammo LT 1 1
+CASE LT 1 0.5
+Jump Jet LT 1 0.5
+Jump Jet LL 2 0.5
+Jump Jet RL 2 0.5
+[Pod] Guardian ECM Suite RT 2 1.5
+Jump Jet RT 1 0.5
+Targeting Computer RT 2 2
+[Pod] C3i Computer CT 2 2.5
+[Pod] AMS H 1 0.5
+-----------------------------------------------------------------
+Dragon (Charlie)
+Technology Base: - Inner Sphere - Level 2 (Omni-Mech)
+Equipment Mass
+Internal Structure: - EndoSteel 2
+Engine: 240 XL 6
+Walking MP: 6
+Running MP: 9
+Jumping MP: 0
+Heat Sinks: 11(22) - Double 1
+Gyro: 3
+Cockpit: 3
+Armor Factor: 112 7
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 12 16
+Center Torso(rear) 5
+R/L Torso 10 11
+R/L Torso(rear) 3
+R/L Arm 6 12
+R/L Leg 10 15
+Weapons and Ammo Location Critical Tonnage
+[Pod] Machine Gun LA 1 0.5
+[Pod] Machine Gun LA 1 0.5
+[Pod] Machine Gun LA 1 0.5
+[Pod] Machine Gun Ammo (1/2 ton) LA 1 0.5
+[Pod] Medium Pulse Laser LA 1 2
+[Pod] SRM 6 LT 2 3
+[Pod] SRM 6 Ammo LT 1 1
+CASE LT 1 0.5
+[Pod] SRM 6 RT 2 3
+[Pod] SRM 6 Ammo RT 1 1
+CASE RT 1 0.5
+[Pod] Machine Gun RA 1 0.5
+[Pod] Machine Gun RA 1 0.5
+[Pod] Machine Gun RA 1 0.5
+[Pod] Machine Gun Ammo (1/2 ton) RA 1 0.5
+[Pod] Medium Pulse Laser RA 1 2
+[Pod] ER Medium Laser H 1 1
+-----------------------------------------------------------------
+Dragon (Delta)
+Technology Base: - Inner Sphere - Level 2 (Omni-Mech)
+Equipment Mass
+Internal Structure: - EndoSteel 2
+Engine: 240 XL 6
+Walking MP: 6
+Running MP: 9
+Jumping MP: 0
+Heat Sinks: 11(22) - Double 1
+Gyro: 3
+Cockpit: 3
+Armor Factor: 112 7
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 12 16
+Center Torso(rear) 5
+R/L Torso 10 11
+R/L Torso(rear) 3
+R/L Arm 6 12
+R/L Leg 10 15
+Weapons and Ammo Location Critical Tonnage
+[Pod] Large Pulse Laser LA 2 7
+Targeting Computer LT 4 4
+[Pod] Large Pulse Laser RA 2 7
+-----------------------------------------------------------------
+Dragon (Epsilon)
+Technology Base: - Inner Sphere - Level 2 (Omni-Mech)
+Equipment Mass
+Internal Structure: - EndoSteel 2
+Engine: 240 XL 6
+Walking MP: 6
+Running MP: 9
+Jumping MP: 6
+Heat Sinks: 11(22) - Double 1
+Gyro: 3
+Cockpit: 3
+Armor Factor: 112 7
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 12 16
+Center Torso(rear) 5
+R/L Torso 10 11
+R/L Torso(rear) 3
+R/L Arm 6 12
+R/L Leg 10 15
+Weapons and Ammo Location Critical Tonnage
+[Pod] LRM 5 LA 1 2
+[Pod] LRM 5 Ammo LA 1 1
+[Pod] AMS LT 1 0.5
+[Pod] AMS Ammo LT 1 1
+[Pod] Beagle Active Probe LT 2 1.5
+CASE LT 1 0.5
+Jump Jet LT 1 0.5
+Jump Jet LL 2 0.5
+Jump Jet RL 2 0.5
+[Pod] AMS RT 1 0.5
+[Pod] Guardian ECM Suite RT 2 1.5
+Jump Jet RT 1 0.5
+Targeting Computer RT 1 1
+[Pod] ER Medium Laser RA 1 1
+[Pod] ER Medium Laser RA 1 1
+[Pod] ER Medium Laser RA 1 1
+[Pod] C3 Slave CT 1 1
+[Pod] ER Small Laser CT 1 0.5
+[Pod] TAG H 1 1
+-----------------------------------------------------------------
+Dragon (Psy)
+Technology Base: - Inner Sphere - Level 2 (Omni-Mech)
+Equipment Mass
+Internal Structure: - EndoSteel 2
+Engine: 240 XL 6
+Walking MP: 6
+Running MP: 9
+Jumping MP: 0
+Heat Sinks: 11(22) - Double 1
+Gyro: 3
+Cockpit: 3
+Armor Factor: 112 7
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 12 16
+Center Torso(rear) 5
+R/L Torso 10 11
+R/L Torso(rear) 3
+R/L Arm 6 12
+R/L Leg 10 15
+Weapons and Ammo Location Critical Tonnage
+[Pod] LRM 5 LA 1 2
+[Pod] LRM 5 LA 1 2
+[Pod] LRM 5 Ammo - Artemis IV LA 2 2
+Artemis IV LA 2 2
+[Pod] LRM 5 RA 1 2
+[Pod] LRM 5 Ammo - Artemis IV RA 1 1
+Artemis IV RA 1 1
+[Pod] ER Large Laser CT 2 5
+[Pod] ER Medium Laser H 1 1 |
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Lycaon |
+0 |
+5/8/2005 |
+|
+not a bad idea to scale down the machine, however there are a couple issues with who is supposed to be using the mech and some of the equipement available to it. Warhawks touched on some so ill not adress that. However the inculsion of the C3i would not happen in this mech as that is a technology DC has chosen not to use in favor of their homegrown C3 units. and i im pretty sure that COmstar and WoB are the only ones to field it. |
+Ice Hellion |
+0 |
+5/6/2005 |
+|
+An interesting concept that moves quite fast and has a complete set of configurations for all situations.
+I think you are using a bit too much MG in some of your configurations. It is true that they do not produce any heat but they lack range and firepower to deal with 'Mechs.
+Also I would change the Pulse Lasers of your Delta configuration for two ER Lasers, 2 more heat sinks and some JJ.
+Finaly, I think that Artemis IV on LRM 5 are a waste, you would do better by using the weight for more LRM-5 (you should also check your ammo as LRM-5 have huge amounts of ammo available). |
+Warhawk |
+0 |
+5/6/2005 |
+|
+Some fluff issues that need to be corrected. TCs did come out in the 3060s, but only for Davion units. The Dracs didn't have access to them at all, especially not with the Archon-Princess in power. Not even the detente' with the FS would be a reason to give an ancient enemy their newest piece of equipment. |
+|

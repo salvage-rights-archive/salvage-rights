@@ -1,0 +1,200 @@
+
+<HTML>
+<HEAD>
+<TITLE>Solaris7 : Reborn Ravenshome Inc. Armory</TITLE>
+</HEAD>
+
+<link REL="stylesheet" TYPE="text/css" HREF="/Includes/Solaris7.css">
+<script language="JavaScript">
+<!--
+/*HM_Loader.js
+* by Peter Belesis. v4.1 010821
+* Copyright (c) 2001 Peter Belesis. All Rights Reserved.
+*/
+
+   HM_DOM = (document.getElementById) ? true : false;
+   HM_NS4 = (document.layers) ? true : false;
+    HM_IE = (document.all) ? true : false;
+   HM_IE4 = HM_IE && !HM_DOM;
+   HM_Mac = (navigator.appVersion.indexOf("Mac") != -1);
+  HM_IE4M = HM_IE4 && HM_Mac;
+
+//4.1
+ HM_Opera = (navigator.userAgent.indexOf("Opera")!=-1);
+ HM_Konqueror = (navigator.userAgent.indexOf("Konqueror")!=-1);
+
+HM_IsMenu = !HM_Opera && !HM_Konqueror && !HM_IE4M && (HM_DOM || HM_NS4 || HM_IE4);
+
+HM_BrowserString = HM_NS4 ? "NS4" : HM_DOM ? "DOM" : "IE4";
+
+
+if(window.event + "" == "undefined") event = null;
+function HM_f_PopUp(){return false};
+function HM_f_PopDown(){return false};
+popUp = HM_f_PopUp;
+popDown = HM_f_PopDown;
+
+
+HM_GL_MenuWidth          = 200;
+HM_GL_FontFamily         = "Trebuchet MS,Arial";
+HM_GL_FontSize           = 10;
+HM_GL_FontBold           = false;
+HM_GL_FontItalic         = false;
+HM_GL_FontColor          = "#FFFFFF";
+HM_GL_FontColorOver      = "#000000";
+HM_GL_BGColor            = "#444444";
+HM_GL_BGColorOver        = "#D98200";
+HM_GL_ItemPadding        = 2;
+
+HM_GL_BorderWidth        = 1;
+HM_GL_BorderColor        = "#444444";
+HM_GL_BorderStyle        = "solid"; //"inset";
+HM_GL_SeparatorSize      = 1;
+HM_GL_SeparatorColor     = "#666666";
+
+HM_GL_ImageSrc = "../images/HM_Menus/HM_More_black_right.gif";
+HM_GL_ImageSrcLeft = "../images/HM_Menus/HM_More_black_left.gif";
+
+HM_GL_ImageSrcOver = "../images/HM_Menus/HM_More_white_right.gif";
+HM_GL_ImageSrcLeftOver = "../images/HM_Menus/HM_More_white_left.gif";
+
+HM_GL_ImageSize          = 5;
+HM_GL_ImageHorizSpace    = 5;
+HM_GL_ImageVertSpace     = 5;
+
+HM_GL_KeepHilite         = false;
+HM_GL_ClickStart         = true;
+HM_GL_ClickKill          = 0;
+HM_GL_ChildOverlap       = 0;
+HM_GL_ChildOffset        = 0;
+HM_GL_ChildPerCentOver   = null;
+HM_GL_TopSecondsVisible  = .2;
+HM_GL_ChildSecondsVisible = .2;
+HM_GL_StatusDisplayBuild = 0;
+HM_GL_StatusDisplayLink  = 1;
+HM_GL_UponDisplay        = null;
+HM_GL_UponHide           = null;
+
+//HM_GL_RightToLeft      = true;
+HM_GL_CreateTopOnly      = HM_NS4 ? true : false;
+HM_GL_ShowLinkCursor     = true;
+
+// the following function is included to illustrate the improved JS expression handling of
+// the left_position and top_position parameters
+// you may delete if you have no use for it
+
+function HM_f_CenterMenu(topmenuid) {
+	var MinimumPixelLeft = 0;
+	var TheMenu = HM_DOM ? document.getElementById(topmenuid) : HM_IE4 ? document.all(topmenuid) : eval("window." + topmenuid);
+	var TheMenuWidth = HM_DOM ? parseInt(TheMenu.style.width) : HM_IE4 ? TheMenu.style.pixelWidth : TheMenu.clip.width;
+	var TheWindowWidth = HM_IE ? document.body.clientWidth : window.innerWidth;
+	//return Math.max(parseInt((TheWindowWidth-TheMenuWidth) / 2),MinimumPixelLeft);
+	return Math.max(parseInt((TheWindowWidth/2-375) + 128),MinimumPixelLeft);
+}
+
+if(HM_IsMenu) {
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='../../../includes/HM_Arrays.js' TYPE='text/javascript'><\/SCR" + "IPT>");
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='../../../includes/HM_Script"+ HM_BrowserString +".js' TYPE='text/javascript'><\/SCR" + "IPT>");
+}
+
+//-->
+</script>
+<body bgcolor="#808080" leftmargin="0" topmargin="0">
+<table border="0" cellpadding="2" cellspacing="0" width="100%">
+  <tr>
+    <td valign="top" width="150">
+      <table border="0" cellpadding="0" cellspacing="0">
+        <tr>
+          <td valign="top" colspan="2" align="center"><a HREF="/"><img border="0" src="/images/Website/S7_Logo3.jpg" width="152" height="152" BORDER="0"></a></td>
+        </tr>
+        <tr>
+          <!--<td valign="top"><img border="0" src="../../images/Website/Vertical.jpg" width="23" height="257"></td>-->
+          <td valign="top" width="150" align="center"><br>
+			<a HREF onMouseOver="HM_f_PopUp('elMenu1',event)" onMouseOut="HM_f_PopDown('elMenu1')" onClick="return false">
+			<img border="0" src="/images/Website/btn_Access.jpg" width="145" height="27"></a><br>
+            <!--<a HREF="/Boards/Default.asp">-->
+            <a HREF onMouseOver="HM_f_PopUp('elMenu4',event)" onMouseOut="HM_f_PopDown('elMenu4')" onClick="return false">
+            <img border="0" src="/images/Website/btn_Messaging.jpg" width="145" height="27"></a><br>
+            <a HREf="/Armory/ArmoryList.asp"><img border="0" src="/images/Website/btn_Armory.jpg" width="145" height="27"></a><br>
+            <img border="0" src="/images/Website/btn_TRO.jpg" width="145" height="27"><br>
+            <!--<a HREF="../../Fiction/FictionList.asp">-->
+            <a HREF onMouseOver="HM_f_PopUp('elMenu2',event)" onMouseOut="HM_f_PopDown('elMenu2')" onClick="return false">
+            <img border="0" src="/images/Website/btn_Fiction.jpg" width="145" height="27"></a><br>
+            <a HREF="/Planets/PlanetList.asp"><img border="0" src="/images/Website/btn_Planet.jpg" width="145" height="27"></a><br>
+            <!--<a HREF="../../Links/LinkList.asp">-->
+            <a HREF onMouseOver="HM_f_PopUp('elMenu3',event)" onMouseOut="HM_f_PopDown('elMenu3')" onClick="return false">
+            <img border="0" src="/images/Website/btn_Links.jpg" width="145" height="27"></a><br>
+            <br>
+            
+          </td>
+        </tr>
+      </table>
+    </td>
+    <td VALIGN="TOP">
+    <IMG SRC="/images/Website/Topper.jpg" HEIGHT=30 WIDTH=620>
+    
+    <A NAME="TopOfPage"></A><BR><BR>
+<table border="0" cellpadding="2" cellspacing="1" bgcolor="#000000" width=620>
+
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="Header">Ravenshome Inc.</TD>
+  </TR>
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="ColumnHeader">
+    <TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0 WIDTH=100%>
+      <TR>
+        <TD>
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Company President: </TD>
+		    <TD CLASS="ColumnHeader"><A HREF="/Members/MemberProfile.asp?ID=64">Ale'xander Taran</A></TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Planetary Location: </TD>
+		    <TD CLASS="ColumnHeader"><A CLASS="NewsLink" HREF="../Planets/PlanetInfo.asp?ID=1218">Mallory's World</A></TD>
+		  </TR>
+		</TABLE></TD>
+		<TD VALIGN="TOP" WIDTH=50% ALIGN="RIGHT">
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Date Founded: </TD>
+		    <TD CLASS="ColumnHeader">12/18/2002</TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Last Update: </TD>
+		    <TD CLASS="ColumnHeader">1/19/2003</TD>
+		  </TR>
+		</TABLE></TD>
+	  </TR>
+	</TABLE></TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=2>
+    <br>  
+<br>
+<br>
+<br>
+<br>
+              <b> Any 'Mech Your Heart Desires </b><br>
+<br>
+<br>
+<br>
+<br>
+<br>
+     In August 2522, Ale'xander Taran discovered a large cache of Lostech when digging the foundation for his family's new home.  Keeping the discovery quiet, he immediately contacted the highest Federated Suns official available, and sold the equipment to the government on the stipulation that he was allowed to keep the schematics and specifications of the gear.  Careful investing bought the Taran family a large portion of several jumpship-capable shipyards.<br><br>
+<br>
+     500 years later Taran's descendant and namesake, graduated from the New Avalon Institute of Science where he shortly found a job in the R&D depertment.  During the 4th Succession War, he was instrumental in the creation of Triple Strength Myomer and the plan to trick Laio into equipping his units with the fake myomer.<br>
+<br>     Meanwhile, his parents were not idle in the managing of their rather vast fortune.  They had recently bought a couple of  foundering mech production companies on Tikonov and were in the process of merging them and redesigning from the ground up.  The new company was named Taran Industries Inc.<br><br>
+     The 4th Succession War ended on a terrible note for the Taran family.  A Laio raid on the Kathil shipyards killed the elder Tarans and Ale'xander's entire extended family.<br>
+<br>     After the war, Ale'xander left the direct service of the Davions to manage his new-found considerable wealth.  With the costs of labour and land skyrocketing on Tikonov, Ale'xander moved his mech production company to Mallory's World and renamed it Ravenshome Inc.  
+<br><br>Once on the ground -- he accompanied the advance teams -- he set about building a top-of-the-line factory which would allow one assembly line to move from building one line of mechs to building a completely different design and even weightclass within hours.  And with ten assembly lines, this means he can tailor production to match demand.  In order to create lower costs and provide lower prices to his customers, Taran also purchased at least 2 each of every neccessary part of the Battlemech production line.  From arms dealers and armour producers to steel mines.  2 each so as to spread out his companies in case another war took a couple planets from the Davions.<br>
+<br>     Although his family possessed their own jumpships (three of them) and ten fully equipped and armed dropships, transportation of finished and unfinished products to Mallory's world prevented thesweeping drop in prices he had envisioned.  Therefore, despite owning every step of the 'Mech production process, prices of 'mechs built by Ravenshome Inc. remain equivalent to other campanies.<br>
+<br>
+     The first 'mechs built by the new Ravenshome Inc in 3045 were the only ones yet produced that use the Lostech Ale'xander Taran's grandfather discovered.  After field-esting the designs in the games of Solaris, Taran contracted the mechwarriors who had piloted his mechs there for the purpose of protecting the factory; and the planet now that the Kell Hounds have moved on.<br>
+<br>     Stryke Force, to all outward appearances, is the size of a single company, and possesses mechs ranging the gamut from ultraligts to assault mechs.  Stryke Wing, the aerospace fighter-group of Ravenshome gives airsupport to the ground-based force, but is large enough that 2 lances accompany every dropship in Taran's possession.  Not a single person outside of Stryke Force or Stryke Wing possesses even 1 share of stock in the company.<br>
+<br>
+<br>
+     If you wish to purchase a mech built by Ravenshome, any Davion military unit will have a way to contact the company in addition to the various offices we have spread out around the Federated Commonwealth.  If you wish to have your own design built or just a standard mech, we are willing to oblige.  Even if you only know what you want the mech to do or what equipment you want on it, the customer gets what the customer wants -- so long as it is within the bounds of reason and currently available standard technology.</TD>
+  </TR>
+
+</table>

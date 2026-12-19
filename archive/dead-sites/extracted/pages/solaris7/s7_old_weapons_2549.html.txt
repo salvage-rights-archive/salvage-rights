@@ -1,0 +1,103 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2549
+WAYBACK CAPTURE: 20010601000003
+FILE: pages/solaris7/s7_old_weapons_2549.html
+TITLE: Electric Shock Upgrade
+
+|
+Custom Weaponry |
+Electric Shock Upgrade |
+BattleMech |
+|
+This is an Electric Shock Upgrade to a Battlemechs phisical weapon. This device is activated every time the weapon hits the target. If the weapon deals no structure damage, roll on the following table ignoring any rsult other than a 2. If the weapon manages to deal structure damage, roll 2D6 on the following table.
+On a roll of 2, the electric shock backfires on your unit (resolve damge as normal, but roll again on this table, rerolling a 2. That effect takes place on your unit).
+On a 3-10, the electric shock effects all the myomer bundles on the opposing unit, causing them to contract violently (no effect to a torso section, but a limb section becomes useless until replaced).
+On an 11, the electric shock disables all myomer bundles in the effeted area, as well as all actuators (all electronic and weapon systems in the effected area must roll above a 4 to avoid being disabled, all actuators are disabled, and the mechwarrior takes 1 hit due to feedback from the neurohelmet; if a limb section, that limb becomes useless until replaced).
+On a 12, the shock has hit the engine, regardless of where the weapon hit. The pilot takes 2 points of damage due to feedback and the engine takes 3 critical hits (as well as the effects of an 11). The unit imidiatly falls.
+This weapon does not add damage to the phisical weapon. Takes up 1/4 the weight of the weapon and 1/2 the critical slots. If a leg is disabled in any of the above conditions, the battlemech falls.
+|
+|
+Notes:  IS and Clan compatible.
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+0 |
+0 |
+0 |
+|
+|
+Weight: |
+* |
+|
+Damage: |
+0 |
+Heat: |
+4 |
+|
+Criticals: |
+* |
+Ammo: |
+0 |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+Symon
+5/10/2001 12:13:24 PM |
+|
+|
+Well, thanks for the three at least, Eric. I understand
+what you mean, so I am going to quote from the Promotional
+pamphlet distributed by Skobel Mechworks of Terra (found in
+the 'Battleforce 2: Battletech Warefare on a Grand Scale'
+rulebook).
+"Muscles
+Two different systems are used to drive BattleMechs and
+control thier movements. Small, electically driven
+actuators move a 'Mechs light weapons and sensor arrays.
+Bundles of polyacetylene fibers called myomers control
+a 'Mech's limbs and main weapons. Myomers contract when
+exposed to electrical current, much like human muscles.
+And if a BattleMech's myomers are damaged in battle,
+technicians can replace the fiber bundles with new ones
+of "transplant" myomers from other parts of the 'Mech's
+skeleton. Transplanted myomer bundles cannot restore full
+function to a damaged limb, but they do provide limited
+mobility and strength." |
+|
+|
+Eric Atrebas
+2/18/2001 5:04:40 PM |
+Rating 3
+|
+|
+I'll give this one to you: It is realistic in terms of
+electric shock affecting a person. However, it is a little
+munch in terms of BT combat, as a single hit could
+potentially disable a foe, regardless of where hit. A three
+for the thought. |
+|
+|
+|
+Overall Rating
+3   |

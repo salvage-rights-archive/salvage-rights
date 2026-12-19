@@ -1,0 +1,66 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=705
+WAYBACK CAPTURE: 20001009055523
+FILE: pages/solaris7/s7_old_weapons_705.html
+TITLE: Macro-Quark Beam
+
+|
+Custom Weaponry |
+Macro-Quark Beam |
+ProtoMech |
+|
+The Macro-Quark Beam projects a tiny wad of solid quarks, a very small (12 microns dia.) but extremely massive and highly unstable particle. The MQB stores the quark particles in magnetic storage cartrages, which prevent the "quark balls" from reacting prematurely. A direct hit to the ammo, though, will cause an explosion that does 25x(number of rounds left) damage to the hex the Proto is in, then splash damage to surrounding hexes like a fusion engine explosion as per the rules in BTC:ROW. In other words, it is a very powerful gun, but with very dangerous ammo. Use your own discresion to decide wether to use it or not.
+|
+|
+Notes:  3Kg per round of ammo
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+2 |
+4 |
+7 |
+|
+Weight: |
+750Kg |
+Heat: |
+4 |
+Damage: |
+12 |
+Criticals: |
+N/A |
+Ammo: |
+N/A |
+Warrior Reviews |
+Post Review |
+|
+mew_three
+6/14/00 2:38:42 PM |
+Rating 1
+|
+|
+i take it back. i saw some others almost like it and just
+can't happen |
+|
+|
+mew_three
+6/14/00 2:20:30 PM |
+Rating 4
+|
+|
+mama always said " life is like a Macro-Quark Beam....you
+never know whats gonna happen " |
+|
+|
+|
+Overall Rating
+2   |

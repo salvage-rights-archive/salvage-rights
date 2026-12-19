@@ -1,0 +1,84 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=75
+WAYBACK CAPTURE: 20000613115936
+FILE: pages/solaris7/s7_old_ships_75.html
+TITLE: Invader Class Jumpship
+
+Invader Class Jumpship
+Designer: e-mail-removed
+Tech: Standard
+Introduced: 2631
+Mass: 152,000 tons
+Length: 505 meters
+Width: N/A meters
+Height: N/A meters
+Sail Diameter: 1,024 meters
+Fuel: 50 (50) tons
+Tons/Burn-day: 19.75
+Safe Thrust: 0.1G
+Maximum Thrust:
+Sail Integrity: 4
+KF Drive Integrity: 4
+Heat Sinks: 116
+Structural Integrity: 1
+Armor
+Fore: 7
+Fore-Sides: 7
+Aft-Sides: 6
+Aft: 5
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+FL |
+PPC |
+10 |
+1 |
+1 |
+- |
+- |
+- |
+FR |
+PPC |
+10 |
+1 |
+1 |
+- |
+- |
+- |
+Cargo: 522 tons
+Bay 1:
+Cargo
+()
+1
+Door(s)
+Bay 2:
+Small Craft
+(2)
+2 Door(s)
+Bay 3:
+Cargo
+()
+1 Door(s)
+Dropship Capacity: 3
+Grav Deck: 1
+Escape Pods: 6
+Life Boats: 0
+Crew: 24
+Armament
+2 PPCs
+Notes: The other weapons configuration
+carries 2 large lasers in place of the
+PPCs. The Clans also use the Invader.
+Note that this ship has two large
+hydroponic domes in its nose that can be
+extended outwards by hydraulic booms;
+while these domes are extended, the ship
+cannot jump - which can be bad news if
+the booms suffer mechanical failure.
+History:

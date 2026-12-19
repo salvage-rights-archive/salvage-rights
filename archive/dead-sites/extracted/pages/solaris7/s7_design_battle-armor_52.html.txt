@@ -1,0 +1,166 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=52
+WAYBACK CAPTURE: 20071012184934
+FILE: pages/solaris7/s7_design_battle-armor_52.html
+TITLE: Nachtjaeger Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #52
+WEDNESDAY, JUNE 23, 2004
+526 DOWNLOADS
+Nachtjaeger Battle Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE SEPTEMBER 21, 3067 |
+** FOR ISF USE ONLY ** |
+|
+|
+Type/Model: |
+Nachtjaeger Battle Armor Lyran Commonwealth |
+Tech: |
+Inner Sphere / 3085 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+32.4 km/h |
+Armor Type: |
+Improved Stealth |
+Manufacturer:    Lyran Commonwealth
+Location:    Thrakard
+Overview:
+Following the succession of the Lyran Alliance from the Federated Commonwealth Archon Katrina Stiener instituted a series of reforms to distance her realm from that of her estranged brother, and instill a sense of pride in her people.
+The destruction caused by the FedCom Civil War furthered the two nations, with each taking steps to ensuring their own identity and erase that taint of the Federated Commonwealth, despite the fact that members of the Stiener-Davion family headed each realm.
+One such program was designing 'Mechs, Vehicles, and Battle Armor, shaping their armor and assigning names to instill a sense of a strong Stiener heritage.     One such suit of Battle Armor was the Infiltrator Mk. II, which proved deadly during the Civil War.   However, the Infiltrator Mk.   II ranked heavily with the stench of Davionism, prompting many with the LAAF to refuse to even consider the design.   The primary weapon, the MagShot Gauss Rifle, was also a Davion design.   Using examples of the Infiltrator Mk. II, Lyran engineers began working on a suit with similar capabilities of their own.   The result is the Nachtjaeger.
+Capabilities:
+The Nachtjaeger, like most suits of battle armor, is a one-ton design fully kitted, placing it in the medium weight class.   When examing the Infiltrator Mk. II, the Lyran Engineers kept the advanced composite stealth armor, though the Nachtjaeger lacks the advanced electronics in the form of an ECM suite.   The basic manipulators will also retained, with the dexterity fine-tuned, allowing for nearly normal operations.   Instead of mobility provided by jumping, engineers strengthened the leg "muscles" giving the Nachtjaeger the ability to cross the same distance on the ground.   The Nachtjaeger is fitted with advanced thermal sensors, allowing the operator to see in darkness and track the head of warm bodies and fusion engines.   A headmounted multi-spectrum searchlight provides further illumination.   Instead of the MagShot, the Nachtjaeger is fitted with a standard Small Laser.   Like the Infiltrator Mk. II, the Nachtjaeger has the weapon slip over the manipulator, with the added ability of featuring a strorage hardpoint on the back.   An anti-personnel weapon hardpoint is fitted to the left arm, and can be fitted with the usual SMGs, shotguns, flamers, and laser rifles.   The final addition is the fitting of a Light TAG system to the helmet, allowing the Nachtjaeger to spot for artillery and laser-guided bombs.
+Deployment
+Development of the Nachtjaeger was halted by the Word of Blake of Jihad.   Following the Jihad, engineers were able to complete the Nachtjaeger, with the first suits deployed in 3087.
+Type/Model: |
+Nachtjaeger Battle Armor Lyran Commonwealth |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid |
+0 |
+175 |
+Motive System: |
+Ground Movement (3 MP) |
+0 |
+80 |
+Armor Type: |
+8 Points Improved Stealth |
+5 |
+480 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Basic Manipulator |
+0 |
+0 |
+Right Arm: |
+Basic Manipulator |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Heat Sensor |
+Body |
+|
+1 |
+20 |
+|
+Searchlight |
+Body |
+|
+1 |
+5 |
+|
+Light TAG |
+Body |
+60 |
+1 |
+35 |
+|
+Support Laser |
+RA |
+30 |
+1 |
+200 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+5 |
+200 |
+|
+(Anti-Personnel Weapon Space) |
+LA |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+10 |
+1,000 |
+|
+Slots & Mass Left: |
+|
+|
+0 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+436,750 C-Bills |
+Battle Value: |
+38 (152 for 4) |
+Cost per BV: |
+11,493 |
+Weapon Value: |
+15 (Ratio=.39) |
+BattleForce2: |
+Class: IB,   MP: 3,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 2,   Specials: mec, tag, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/6/7/7,   Coverage: Full |
+|
+IR: +6,   ECM: +6,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: +3, Running: +6, Sprinting: +9 |
+|
+Attribute Modifiers:   STR: +3,   DEX: 0,   RFL: 0 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+|

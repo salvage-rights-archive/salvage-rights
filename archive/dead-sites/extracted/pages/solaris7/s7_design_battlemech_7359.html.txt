@@ -1,0 +1,313 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7359
+WAYBACK CAPTURE: 20071012225035
+FILE: pages/solaris7/s7_design_battlemech_7359.html
+TITLE: RACcoon RAC-00
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7359
+TUESDAY, OCTOBER 17, 2006
+140 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7359]
+|
+RACcoon RAC-00 |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Samak |
+Armory: |
+PyroTechNix Skunk Works |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE AUGUST 18, 3067 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+RACoon RAC-00 |
+Tech: |
+Inner Sphere / 3067 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+100 tons |
+Chassis: |
+PyroTechNix Assault Custom Composite |
+Power Plant: |
+300 PyroTechNix Go Light Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+PyroTechNix Chainmail Standard |
+Armament:
+4 NAIS Model 2b Rotary AC/5s
+3 PyroTechNix Short Sword Medium Lasers
+Manufacturer:    PyroTechNix Skunk Works
+Location:    Terra
+Communications System:    Garret Type 4
+Targeting & Tracking System: Federated Hunter Type 3
+Overview:
+"I'm sorry, I didn't hear you right.   Say that again."   Design Chief Winslow said looking down at his dropped coffee.
+"The Home Office agreed that we would build an Assault with four RAC-5s."
+"Who in the Nine Hells came up with this idea?"   Winslow asked.
+"Some nutcase formerly of Hyperion Armour Works.   Guess he's now with Gaunt Wolf Stables on Solaris, tried to get their Talon Division to build it, they laughed at him.   Gaunt Wolf said they'd back it if he could get a Company to build it, not just cobble it together."
+"He worked for Hyperion, why didn't he just use one of their Jackhammers, they're good Mechs.   Or one of our Utgardhalokis or a new Rifleman, or any of the other twin RAC units.   If he wanted more than that, the Templar carries RAC-2s, three I believe."
+"He wanted four.   One in a Turret."
+"Good Lord, Givinio is going to have a stroke.   He hated that Atlas rebuild."
+"One more thing, its using a composite chassis."
+"Are you serious?!"   Winslow said, again dropping his coffee mug.   "Do they not watch what happens to the USG when it gets hit in the arena?"
+"Yeah, well, I guess they figure that a design using four RACs is better than one designed to hunt Giant Squirrels."
+"Well, lets get these blueprints down to the Techs.   If I'm guessing right, this thing will bring in enough we can vacation in the MoC this year."   Winslow said with a smile.
+Capabilities:
+"Its no good boss, we fire all four on full speed, it just rattles the sensors too bad, all we can do is spray and pray."     Weaponry Tech Second Class Demitri Zukov said as he powered the RACcoon down.   PyroTechNix Skunk Works' ballistic weapons specialist, he had been pulled of several other projects to see if this monstrosity could be built.
+"What if we brace it like we did with the Munch Munch.   That Clanner RAC-20 is more powerful than these RAC-5s."   Senior Tech Christof Givinio said into his headset.
+"You don't understand, its not the weapons vibrating, its the whole bloody 'Mech.   The RAC-20 is in one location, these are all over.   Wait, get me the armory."   Zukov said, his mind working.
+"Armory here, what can we do for you."
+"What would it take to make two RAC-5s rotate in the opposite direction?"
+"A complete rework of the receiver and breech."
+"Can it be done?"
+"Yes it can, why?"
+"This friggen RACcoon vibrates too much, maybe if we counter rotate the cannons, it won't."
+"Worth a try.   I'll see what I can do."
+"Good work Demitri, now what about the Chassis?   That composite just kinda melts and burns when it gets hit by energy weapons."   Givinio said happy his specialist came up with an idea he couldn't.
+"All I can say is go with your original idea just stack as much armour as we can on it."
+"Eighteen and a half tons is all that will fit, that's 96% of max.   I guess it will have to be close enough."
+"Roger, Boss.   Good news though the twenty-eight freezers we installed seem to be working good.   Can't fire the RACs at full speed and the mediums, but other than that, its a good balance."
+"Goood.   Now lets see what the armory can actually do about that vibration.   Don't want the pilot to be spitting teeth when he's driving."
+Battle History:
+"Good evening Solaris.   Welcome to Cathay.   Tonight in the Jungle we have an interesting match.   Bubba Ray finally got his Ultimate Squirrel Gun repaired, after yet another run in with Dewayne McGraw and his Samak.   You'd think he'd learn by now that those two are a bad combination.   We also have The Crazy Canadian in his new RACcoon.   Four RAC-5s strapped into one Chassis that could be interesting folks.   Joining in is Kelsey Vokenhelm and her customized Atlas freshly repaired after Henry "Axe Man" Voorhees beat it to scrap several months ago.   She's been out of the action for a while, and it will be interesting to see if she's got any rust.   Rounding out the names in the field is The Preacher in his Grand Crusader.   You gotta wonder about the sanity of somebody if the Wobbies kick you out for being crazy.   Tonight's Jungle match is an Open Class Melee, anything goes, and only one of these 15 contestants will win.
+"There's the buzzer, and they're off.   Bubba Ray quickly goes after a Flea.   Who thought entering a Flea in this match was a good idea?   And there goes the Flea, X-pulse lasers are MEAN!   The Preacher is slugging it out with a Marik Tempest, and BOOM, two down thirteen to go.
+"Look at that, a Sagi and the RACcoon have spotted each other in an opening.   OH MY GOD, did you see that!   The RACcoon just annihilated the Sagi!   He hadn't taken three steps before his Mech was totally scoured!   Chalk up a kill for the Canadian.
+"What's this?   Bubba Ray is chasing down a Warhammer, letting loose with that Caseless RAC, he's blasting away at it, and there goes the reactor.   That's two for Solaris' favorite Red Neck.   Wait a minute, he's crouching the USG down, what's he doing?   The cockpit is opening, wait a second, he's getting out, Bubba Ray has left his 'Mech.   He's got a sidearm.   Who let woodchucks into the Jungle?   Well, that stop for a snack just got him disqualified.   Bubba Ray is being ordered out of the arena, but at least he has dinner.
+"The RACcoon just destroyed a new Battlemaster in record time, and is moving onto The Preacher.   The Preacher has just finished turning Qi-Ning's Victor into a smoking carcass; hopefully she will be able to get it repaired for the upcoming Assault Tourney.   The RACcoon unleashes a hail of autocannon rounds, stripping the Grand Crusader of armour.   The Preacher is ejecting!   This is a first Ladies and Gentlemen.   The Preacher was previously undefeated, yet now loses to a brand new 'Mech.   Kelsey is turning to engage the RACcoon, they're the only two left.   RAC barrels on both Mechs are starting to spin full speed..."
+Variants:
+None, no one can afford or wants to pilot one of these.
+Notable 'Mechs & MechWarriors:
+The Crazy Canadian:
+Piloting the lone RACcoon, the Crazy Canadian, as he is known on Solaris has begun to make a name for himself.   Formerly of Hyperion where he worked as a test pilot, he quit the cushy corporate job when they refused to let him and his old 'Mech, "the Mountie" a Shootist painted bright red run through the streets to celebrate Victoria Day.   He now is a member of Gaunt Wolf Stables on Solaris, where his craziness is hardly noticed.
+Deployment
+The only know RACcoon is currently owned by Gaunt Wolf Stables on Solaris and piloted by the Crazy Canadian
+Type/Model: |
+RACoon RAC-00 |
+Mass: |
+100 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+152 pts Composite |
+0 |
+5.00 |
+Engine: |
+300 Light |
+10 |
+14.50 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+14 Double [28] |
+6 |
+4.00 |
+(Heat Sink Loc: 1 LA, 1 RT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+296 pts Standard |
+0 |
+18.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+31 |
+43 |
+|
+Center Torso (Rear): |
+|
+14 |
+|
+L/R Side Torso: |
+21 |
+31/31 |
+|
+L/R Side Torso (Rear): |
+|
+10/10 |
+|
+L/R Arm: |
+17 |
+33/33 |
+|
+L/R Leg: |
+21 |
+41/41 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Rotary AC/5 |
+RA |
+1 |
+160 |
+14 |
+18.00 |
+(Ammo Loc: 1 LA, 4 RA, 2 LT, 1 RL)
+1 Rotary AC/5 |
+LA |
+1 |
+|
+6 |
+10.00 |
+1 Rotary AC/5 |
+RT |
+1 |
+|
+6 |
+10.00 |
+1 Rotary AC/5 |
+LT |
+1 |
+|
+6 |
+10.00 |
+2 Medium Lasers |
+CT |
+6 |
+|
+2 |
+2.00 |
+1 Medium Laser |
+HD |
+3 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+LT RT |
+|
+|
+2 |
+1.00 |
+Turret Equipment: |
+Left Shoulder |
+|
+|
+1 |
+.00 |
+TOTALS: |
+|
+33 |
+|
+75 |
+100.00 |
+Crits & Tons Left: |
+|
+|
+|
+3 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+18,970,000 C-Bills |
+Battle Value: |
+2,104 |
+Cost per BV: |
+9,016.16 |
+Weapon Value: |
+3,651 / 3,651 (Ratio = 1.74 / 1.74) |
+Damage Factors:     |
+SRDmg = 71; MRDmg = 44; LRDmg = 5 |
+BattleForce2: |
+MP: 3,    Armor/Structure: 7/6 |
+|
+Damage PB/M/L: 10/9/-,    Overheat: 2 |
+|
+Class: MA,    Point Value: 21 |
+Created with HeavyMetal Pro
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+10/25/2006 |
+|
+I have the regret to inform you that this 'Mech is one ton too heavy :( because of the weight of its turret.
+However the concept is brilliant and the fluff is nice (a crazy Canadian in the arenas of Solaris 7 is a great idea).
+I just have a minor fluff problem: I do not think that making the RACs rotate in opposite directions will solve your recoil problem. Recoil pushes you back, it has nothing to do with rotation.
+However it is still a fun and dangerous 'Mech. |
+Iron Wolf |
+0 |
+10/18/2006 |
+|
+Very good, although it's gonna get hot with an alpha strike. |
+Gauntlet |
+4 |
+10/17/2006 |
+|
+So, 4 RACs, 8 tons of ammo, 100 tons on a composite frame. Wow. That's some kind of crazyness, that's for SURE! As long as this sucker can avoid getting hit with a crit, it'll really blow some holes in stuff! Great fluff. Bubby Ray needs to get more regular meals, so he don't have leave a fight! Not too shabby, even if it is fragile! |
+Warhawk |
+5 |
+10/17/2006 |
+|
+Hats off to the both of you.
+Some crazy good fluff here and it scares me a bit to see something like this, even in a S7 arena.
+Good fluff and a deadly design, just a shame that its lvl 3 :P |
+Samak |
+0 |
+10/17/2006 |
+|
+Designed by Iron Wolf, fluffed by me |
+|

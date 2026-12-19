@@ -1,0 +1,113 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8753
+WAYBACK CAPTURE: 20071011132223
+FILE: pages/solaris7/s7_design_battlemech_8753.html
+TITLE: Beetle BTL-4E
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8753
+FRIDAY, AUGUST 03, 2007
+43 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8753]
+|
+Beetle BTL-4E |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+20 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JUNE 12, 3025 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+BTL-4E Beetle
+Chassis: Blackstone QTS Light
+Power Plant: LTV 140
+Cruising Speed: 75.25
+Maximum Speed: 118.25
+Jump Jets: HildCo Model 12
+Jump Capacity: 120 meters
+Armor: Riese Reliable
+Armament:
+2 Harmon Medium Lasers
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Neil 6000
+Targeting and Tracking System: RCA Instatrac Mark X
+Overview:
+The Beetle was designed as blending of the Locust's speed and the
+Stingers mobility. It is this compromise that makes the BTL-4E not as
+fast as the Locust nor as manueverable as a Stinger or Wasp. It was
+not the success that was hoped but its hard carapace gives it usually
+young pilots a chance to survive.
+Capabilities:
+Capable of good speed and with some mobility in rough terrain
+provided by some jump jets, the Beetle can be considered a
+manueverable Battlemech and capable scout. Its two medium lasers give
+it some power with the added benefit of not requiring ammunition. It
+does have a hard "carapace" as a lightest of the light giving it some
+chance of surviving attacks from its peers. Any attack from anything
+larger than a small laser or autocannon is going to cause the Beetle
+some serious problems.
+Deployment:
+Not as widely dispersed as would of been expected, the Beetle has
+seen service in many units throughout the Inner Sphere. Used almost
+exclusively in a reconnassaince role, it gets the job done with a
+life expectancy a little better than its peers.
+Battle History:
+No one point of history shows the Beetle as special but it does
+serve with some distinction in several specialty recon groups.
+Known Variants:
+A close assault version was created replacing the two medium
+lasers with four small lasers but this version is not common.
+BTL-4E Beetle
+Technology Base: - Inner Sphere - Level 1
+Equipment Mass
+Internal Structure: 2
+Engine: 140 5
+Walking MP: 7
+Running MP: 11
+Jumping MP: 4
+Heat Sinks: 10 0
+Gyro: 2
+Cockpit: 3
+Armor Factor: 64 4
+Internal Armor
+Structure Value
+Head 3 7
+Center Torso 6 8
+Center Torso(rear) 3
+R/L Torso 5 8
+R/L Torso(rear) 2
+R/L Arm 3 5
+R/L Leg 4 8
+Weapons and Ammo Location Critical Tonnage
+Medium Laser LT 1 1
+Jump Jet LT 1 0.5
+Medium Laser RT 1 1
+Jump Jet RT 1 0.5
+Jump Jet CT 2 0.5
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+8/4/2007 |
+|
+More speed for less mobility.
+It remains to be seen if this thread off will pay.
+I would test it against a STG-3G, the Stinger with two Medium Lasers. This should give us the answer. |
+|

@@ -1,0 +1,90 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Vehicle&ID=1870
+WAYBACK CAPTURE: 20101127193943
+FILE: pages/solaris7/s7_design_vehicle_1870.html
+TITLE: Destrier DST-1A
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1870
+THURSDAY, NOVEMBER 25, 2010
+73 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1870 ]
+Destrier DST-1A
+Level: Custom Level 3 / 3050
+Technology: Inner Sphere  Hover
+Tonnage: 50 Tons
+Designer: User S.W.
+Armory: Wallace Metalworks
+Faction Availability
+VALIDATED
+Type/Model:    Destrier DST-1A
+Tech:  Inner Sphere / 3050
+Config:        Hovercraft
+Rules: Level 3, Standard design
+Mass:  50 tons
+Power Plant:   165 DAV Fusion
+Cruise Speed:  86.4 km/h
+Maximum Speed: 129.6 km/h
+Armor Type:    Aldis X Ferro-Fibrous
+Armament:
+3 Valiant Ruby Dart Medium Pulse Lasers
+2 ChisComp 39 Medium Lasers
+Manufacturer:  Wallace Metalworks
+Location:    Northwind
+Communications System:  Sipher Security Plus
+Targeting & Tracking System:  TargiTrack 717
+--------------------------------------------------------
+Type/Model:    Destrier DST-1A
+Mass:  50 tons
+Equipment: Items    Mass
+Int. Struct.:  25 pts Standard       0      5.00
+Engine:        165 Fusion    0      6.67
+Shielding & Transmission Equipment:  0      3.33
+Cruise MP:   8
+Flank MP:  12
+Heat Sinks:     18 Single    0      8.00
+Cockpit & Controls:  0      2.50
+Extra Crew:  1 (5 Total)     1       .50
+Lift Equipment:      0      5.00
+Turret Equipment:    0       .50
+Armor Factor:  188 pts Ferro-Fibrous 2     10.50
+Internal    Armor
+Structure   Value
+Front:     5 56
+Left / Right Sides:        5      38/38
+Rear:      5 25
+Turret:    5 31
+Weapons and Equipment    Loc  Heat  Ammo   Items    Mass
+--------------------------------------------------------
+1 Medium Pulse Laser     Front    4  1      2.00
+1 Medium Pulse Laser     Left     4  1      2.00
+1 Medium Pulse Laser     Right    4  1      2.00
+1 Medium Laser   Turret   3  1      1.00
+1 Medium Laser   Turret   3  1      1.00
+--------------------------------------------------------
+TOTALS:  18  8     50.00
+Items & Tons Left:   7       .00
+Calculated Factors:
+Total Cost:        2,437,000 C-Bills
+Battle Value:      618
+Cost per BV:       3,943.37
+Weapon Value:      777 / 777 (Ratio = 1.26 / 1.26)
+Damage Factors:    SRDmg = 21;  MRDmg = 1;  LRDmg = 0
+BattleForce2:      MP: 8H,  Armor/Structure: 0 / 7
+Damage PB/M/L: 3/3/-,  Overheat: 0
+Class: GM;  Point Value: 6
+Overview:
+The DST-1A Destrier is Wallace Metalworks' first successful foray into vehicle production since the discovery of the Helm Memory Core and the access to technologies long considered Lostech and only available in a handful of war machines from the era of the Star League put in deep storage at the Wallace facilities. Using these new technologies, Wallace Metalworks engineers sought to create a versatile machine that could serve the Northwind Highlanders in multiple functions, from a mobile raider, to infantry support, to convoy escort, and almost any other task assigned to it.
+Capabilities:
+While the Destrier lacks long range weaponry, Wallace technicians made up for it the mating of a handful of new technology with tried and true technology that had proven itself over centuries of combat. A standard fusion engine helps keep costs down and survivability up while still retaining a maximum speed of nearly 130 kph, and a standard cruising speed of 86 kph. Mated with 10.5 tons of new ferro-fibrous armor, the Destrier is a fast, well protected steed on the battlefield.
+The Destrier is not an effective ranged combatant. Its' designers opted to cram as much firepower into its hull as possible to make it a powerful multi-role machine. They achieved this by using a laser-only armament. A Valiant Ruby Dart medium pulse laser on a swivel mount forward and to each side permit the Destrier to effectively strafe targets while moving swiftly across the battlefield. Twin reliable ChisComp 39 medium lasers are turret mounted to cover all firing arcs and cover targets outside the range of the medium pulses.
+With such a relatively short ranged loadout, the Destrier is forced to rely on its high speed and superior protection to close quickly and continually strafe targets from various directions as its lasers create and exploit holes in its target's armor. Working in lances, Destrier strike teams can cut off mechs and vehicles in singles or pairs and slice them apart with rapid strikes. Infantry are especially vulnerable to the rapid and concentrated firepower the Destrier can deliver.
+Destrier is unusual for a vehicle of its nature in that it has a crew of five rather than the usual three. this permits the Destrier crew to focus more specifically on their tasks.   A dedicated driver only has to focus on his or her tasks while the crew commander has the machine's electronics and secondary driving controls   at their disposal while manning the frontal pulse laser. Dedicated gunners man the side-mounted pulses, while another gunner mans the turret and serves as the tank's secondary electronics specialist.
+Deployment:
+As of 3051, the Destrier is only found on one planet with two units. The first of those is Northwind Highlander commands stationed on Northwind for planetary defense. The second is the 12th Star Guards as they rebuild on Northwind with the assistance of the clan elders after being shattered resisting Clan incursions into Lyran space.
+Battle History:
+The Destrier has yet to engage actual hostiles in combat. It has, however, shown itself to be a strong player in war games between the Highlanders and the Star Guards, permitting aware commanders to sow confusion among their opponents using Destriers to turn flanks and harass supply and relief convoys.
+Destriers should be seeing combat in the near future, as they are scheduled to deploy with the 12th Star Guards when they complete their rebuild on Northwind. If all goes to plan, they will redeploy to the Clan front in mid 3052.
+User Reviews
+11/26/2010
+4   Grimnahr
+its spendy but it has some serious firepower i like it
+Design Updated on 11/25/2010 10:27:58 PM

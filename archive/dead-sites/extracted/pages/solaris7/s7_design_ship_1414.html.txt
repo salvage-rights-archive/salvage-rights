@@ -1,0 +1,514 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Spaceship&ID=1414
+WAYBACK CAPTURE: 20101127194941
+FILE: pages/solaris7/s7_design_ship_1414.html
+TITLE: Pegasus DE
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #1414
+MONDAY, NOVEMBER 22, 2010
+112 DOWNLOADS
+[ http://www.solaris7.com/TRO/Spaceship/ShipInfo.asp?ID=1414 ]
+Pegasus DE
+Level: Custom Level 1 / 2750
+Technology: Inner Sphere  Warship
+Tonnage: 240,000 Tons
+Designer: master arminas
+Armory: Taurus Military Industries
+Faction Availability
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Pegasus Destroyer Escort |
+Tech: |
+Inner Sphere / 2554 |
+Vessel Type: |
+WarShip |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+240,000 tons |
+Inner Sphere / 2554: |
+Chandler Light 240 |
+K-F Drive System: |
+Hyades KF Engineering Millenium 109 |
+Length: |
+415 meters |
+Sail Diameter: |
+922 meters |
+Power Plant: |
+GE-Westinghouse KVC-58 Standard
+|
+Safe Thrust: |
+4 |
+Maximum Thrust: |
+6 |
+Armor Type: |
+Jessup Composites 220/a Improved Ferro-aluminum |
+Armament:
+8 Jankowski Mk I NAC/10
+32 Aurora Missiliers Deathscap LRM 15
+32 Hyades Weapons Consortium Retaliation Autocannon/10
+4 Martin Gordan Blinder NL45
+4 Norman Raytheon Javelin Barracuda
+Manufacturer:    Chandler Shipwrights
+Location:    New Columbia
+Communications System:    Wintershaven Comm Mark 14
+Targeting & Tracking System: Berringer Systems SPZ-26d Phased Array
+Overview:
+With the rise of tensions between the Inner Sphere and the Periphery nations in the middle of the 26th Century, the Taurian Concordat grew increasingly concerned with the threat of war; not war against a single opponent, but instead total war versus a unified and united realm such as the Star League currently being touted about by Ian Cameron.   Quietly, the Protector ordered the Exchequer, Ministry of Defense, and the Privy Council to dust off contingency plans for a radical expansion of the Concordat's armed forces.   By 2552, the revised plans were presented to the Protector, along with the itemized breakdown on the enormous costs that would be involved.   After four days of consideration, the Protector signed the authorizations that would more than double the size of the Taurian Concordat Navy--and increase its overall firepower and lethality by an order of magnitude.
+Phase I of the naval build-up would require the construction of new building slips and factories to produce the key components and weapons required for new Courageous class Destroyers, Hector class Light Cruisers, and Samantha Calderon class Battleships, as well as resuming production of a modernized Block II Winchester class Cruiser.   But in addition to these heavy ships, the production plan called for lighter ships as well; the Pegasus class Destroyer Escorts.   Intended to supplement the Wildcat class as patrol and escort vessels, the construction of the Pegasus class could begin immediately in the smaller construction bays that simply were unable to accomodate heavier vessels.
+TCS Pegasus entered service in 2554 and sixty-three of her sisters would eventually join the Fleet as well.   Although the TCN originally planned to produce one hundred and twenty new Pegasus class ships, war with Star League commenced far sooner than even the worst simulations had projected.   Requiring the most effective combat ships possible, as quickly as possible, the TCN cancelled the remaining fifty-six hulls in 2577 in order to focus their building efforts on the destroyers, cruisers, and battleships so desperately needed.   TCS Charon (DE-191) was the final Pegaus class hull to be completed; she launched and was commissioned into service in late 2579.
+Capabilities:
+The 240 kiloton Pegasus class ships were far more than simple upgrades of the centuries old Wildcat class ships.   Fifty thousand tons heavier than the Wildcats, the Pegasus incorporated a light battery of Naval Lasers to complement the Capital Missiles and Naval Autocannon of the older design.   They were also the first Taurian vessels designed with the newly acquired Improved Ferro-Aluminum armor composites (although for the past decade existing corvettes, destroyers, and cruisers had received the new armor in refits, no new ships had yet to be constructed with the lighter and more resilient compounds).
+Design work on the Pegasus actually began in the late 2480s, but financial constraints and the success of the Wildcats caused the Concordat government to repeatedly delay laying down any new ships.   The prior work proved instrumental, however, in allowing the TCN to fix the design, begin construction, and launch TCS Pegasus in less than four years.   The most vital components were the design schematics for the Hyades KF Engineering Millenium 109 Kearny-Fuchida drive core and the four GE-Westinghouse KVC-58 transit and maneuver drives.   Having already produced plans for these drive sytems, the TCN was able to shave years off the production process.   Further, the KVC-58s finally corrected the problem with shipboard vibration when under high-G acceleration, a problem which had plagued the older Wildcat and Warlock (as well as Resolution) class ships for centuries.   Able to acheive a maximum thrust of 3-g's, the KVC-58s required roughly twice as much fuel as the lighter and more efficient KVC-46s of the Wildcat class.   Accordingly, the design team increased the capacity of the onboard fuel bunkers to hold a maximum of 7,200 tons of fuel; enough to sustain a 1-g acceleration for slightly more than 182 days.
+Tactical combat, of course, required a far greater expenditure of fuel reserves and the need to supply its eight aerospace fighters and four small craft also reduced the endurance of the Pegasus class.   Still, the Pegasus' were now able to match the Wildcats in terms of patrol duration and combat endurance.
+Armor consisted of two hundred and thirty-seven tons of Jessup Composites 220/a Improved Ferro-Aluminum armor plating.   Pegasus class vessels were the first Taurian ships to include IFA armor packages straight from the building slips, a feature which increased overall protection by 35%.
+Like the Wildcat, the Pegasus lacked docking collars for parasite DropShips, forcing the ship and crew to rely on their small brood of shuttles and fighters for close-support.   A platoon of thirty Taurian Marines was included in their complement, however, allowing the Pegasus class vessels to perform boarding operations of enemy vessels and provide shipboard security.
+The basic armament scheme built upon that of the Wildcat:   eight Jankowski Mk I Naval Autocannon, four Norman-Raytheon Javeliin Capital Missile Launchers, thirty-two Aurora Missiliers Deathscap fifteen-tube LRM launchers, and thirty-two Hyades Weapons Consortium Retaliation Class 10 autocannon were evenly spaced across the perimeter of the ship.   Each of the fore-quarters and stern-quarters arcs also received a new weapon system:   the Martin-Gordan Blinder Class 45 Naval Laser.   Placed in a turret alongside the Javelin launchers, the Blinders gave the Pegasus class a 13% increase in overall firepower along with an extended range reach to complement the range of the Barracuda and Nike class Capital Missiles fired by the Javelins.   As an added bonus, the Blinders did not rely on expendable munitions and could serve as admirable planetary bombardment weapons.
+Living space was also expanded to accomodate the 156 officers and crew, 30 Marines, and up to 84 passengers in reasonable comfort.   Two 95-meter diameter grav decks provided a means of retaining physical health and well-being, while 46 escape pods allowed the onboard personnel a chance to evacuate the ship in the event of catastrophic event.   Seventy of the passenger cabins were of reasonable volume, well able to accomodate most naval personnel travelling between postings.   Two, however, were much larger and more opulently furnished.   Typically reserved for senior officers or Concordat officials, these cabins were more spacious than those of the majority of the embarked officers; only the ship's commander had similarly sized facilities assigned to him.   The remaining dozen cabins were far smaller and cramped, with only austere living conditions.   These quarters doubled as the ship's brig, should that need arise.   Food, water, and life support were provided to allow for deployments of 270 personnel for up to 180 days in duration.
+Sizable cargo and spare parts bays were also included on the design, although not to the scale such facilities were favored by SLDF and Inner Sphere WarShips.   Spare parts stowage allowed for twelve thousand tons of parts and equipment, while the general cargo bays could easily hold another twelve thousand tons.   Combined with the fuel and life support, this gave the Pegasus class ships a total cargo percentage of 13.1%, an acceptable level for a Taurian designed vessel.
+Overall, the Pegasus class of escort and patrol vessel were quite capable ships; swift and maneuverable, well-protected and heavily armed, able to deploy fighters and boarding teams, to operate for up to six months without support.   With their demise in the Reunification Wars it is unlikely that we will soon see their like again.
+Battle History:
+Throughout the war, the Pegasus class were assigned escort duties in high-threat areas where their heavier armor and weaponry would serve in good stead over the older Wildcat class ships.   And because of this, these vessels were decimated in the battles at the Pleaides, Caldwell, Diefenbaker, Flintoff, Horsham, Montour, and the bloodbath of Robsart.   By 2586, only twenty-three Pegasus class ships remained on active service, twenty-two of which were assigned to Home Fleet stationed at Gateway Point.
+The twenty-third vessel, TCS Werewolf, found its withdrawal back to the safety of the Hyades cut off when the Star League offensive cut the Concordat in half at Sterope.   Unable to rejoin the Fleet, Commander David Martens instead began to launch raids on SLDF and Davion forward bases, attempting to destroy the enemies supply train rather than engage his WarShips.   For three and a half years, Werewolf under Martens command slipped in and out of the Badlands star cluster to stick a poker in the eye of his opponents.   His small ship was responsible for the destruction of more than one million tons of cargo vessels during this time.   In 2590, however, Martens luck finally ran out.
+Ambushed by three squadrons of Star League and Davion destroyers and corvettes in the Serenity system, he and his understrength crew attempted to break contact in an effort to reach a jump point--any jump point.   But the years of desperate actions and lack of shipyard maintenance had taken their toll on Werewolf and she was trapped and pinned within the inner system.   She did manage to destroy a Davion class destroyer and three corvettes before a hit on her engines forced Werewolfs power generators into emergency shutdown.   With life support failing, Martens triggered Werewolfs scuttling charges, but in a final irony, years of neglect had damaged the detonators.   The handful of survivors attempted to fight off the enemy boarding parties, but in the end Werewolf was captured by SLDF Marines; none of her crew survived the close-quarters combat within the confines of the ship.
+After being towed to the shipyards at Panpour, Werewolf was repaired and then re-commissioned into service as SLS (Star League Ship) Werewolf in 2594.   For a century and a half, Werewolf served the very Star League she had been built to defend against.   In 2736, after Protector Nicoletta Calderon had infuriated First Lord Jonathon Cameron at a meeting of the High Council, the First Lord requested that Nicoletta come aboard the SLDF Flagship McKenna's Pride to observe a naval excercise.   The exercise was simple:   the thirty-six battleships of the Star League's First Fleet would use SLS Werewolf (unmanned, of course) for target practice.   In less than ten minutes, the final exant Taurian WarShip of the Reunification Wars was little more than dust and debris.
+A smirking First Lord than presented Nicoletta with the original TCN commissioning plague of Werewolf, the bronze rectangle tarnished with age and the scorch marks of her final engagement.   'What wonderful targets you Taurians make,' the First Lord is said to have crowed.
+But his hopes were dashed when Nicoletta returned home to the Hyades and placed the ancient bronze plate bearing the name TCS Werewolf in a place of honor within the Concordat's National Museum.   He was apoletic when he received word that the Taurian media was crowing about the SLDF being so afraid that one obsolete Taurian corvette would infect their navy that it used three dozen battleships to finally bring her down fifteen decades after the last of her sisters fell in battle.   The story was simply too good for the Terran media to pass up, and they ran with the tale, inquiring as to why, when he was in the midst of massive naval build-up and the construction of hundreds of extremely expensive SDS systems and planetary fortifications, had the First Lord seen fit to simply destroy one of his own ships?   First Lord Jonathon fumed over the incident from that day until his death two years later.
+Notable Vessels & Crews:
+TCS Pegasus (DE-129)
+TCS Banshee (DE-130)
+TCS Fury (DE-131)
+TCS Werewolf (DE-132)
+TCS Minotaur (DE-133)
+TCS Hydra (DE-134)
+TCS Valkyrie (DE-135)
+TCS Wyvern (DE-136)
+TCS Unicorn (DE-137)
+TCS Chimera (DE-138)
+TCS Dragon (DE-139)
+TCS Basilisk (DE-140)
+TCS Gorgon (DE-141)
+TCS Norn (DE-142)
+TCS Oroborous (DE-143)
+TCS Phoenix (DE-144)
+TCS Hellhound (DE-145)
+TCS Leviathan (DE-146)
+TCS Behemoth (DE-147)
+TCS Cyclops (DE-148)
+TCS Spectre (DE-149)
+TCS Wraith (DE-150)
+TCS Fenris (DE-151)
+TCS Gremlin (DE-152)
+TCS Mermaid (DE-153)
+TCS Salamander (DE-154)
+TCS Nymph (DE-155)
+TCS Gryphon (DE-156)
+TCS Manticore (DE-157)
+TCS Medusa (DE-158)
+TCS Scylla (DE-159)
+TCS Wyrm (DE-160)
+TCS Satyr (DE-161)
+TCS Incubus (DE-162)
+TCS Centaur (DE-163)
+TCS Fiend (DE-164)
+TCS Grendel (DE-165)
+TCS Poltergeist (DE-166)
+TCS Harpy (DE-167)
+TCS Demon (DE-168)
+TCS Golem (DE-169)
+TCS Dryad (DE-170)
+TCS Siren (DE-171)
+TCS Ogre (DE-172)
+TCS Troll (DE-173)
+TCS Goblin (DE-174)
+TCS Loup-garou (DE-175)
+TCS Cerberus (DE-176)
+TCS Roc (DE-177)
+TCS Mummy (DE-178)
+TCS Vampire (DE-179)
+TCS Zombie (DE-180)
+TCS Wight (DE-181)
+TCS Lich (DE-182)
+TCS Spirit (DE-183)
+TCS Ghoul (DE-184)
+TCS Sphinx (DE-185)
+TCS Charybdis (DE-186)
+TCS Devil (DE-187)
+TCS Succubus (DE-188)
+TCS Fallen Angel   (DE-189)
+TCS Redcap (DE-190)
+TCS Charon (DE-191)
+TCS Hag (DE-192)
+Deployment
+The TCN attempted to deploy their new Pegasus class vessels in the traditional divison of two ships each.   This two-vessel division allowed these light craft to engage much larger and more powerful vessels with a reasonable chance of success and gave each crew a sense of friendly support close at hand.   Used extensively for escort and patrolling, the Pegasus class ships were assigned to formations expected to see heavy combat with the SLDF and AFFSNS.   Accordingly, these ships suffered a far greater percentage of losses early in the Wars than the Wildcat class, which by and large were used to secure less hostile areas.
+Only the Taurians operated the Pegasus (with the exception of one vessel captured by the Star League) although both the Magistracy of Canopus and the Outworlds Alliance attempted to purchase examples of this class.
+Class/Model/Name: |
+Pegasus Destroyer Escort |
+Mass: |
+240,000 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+Standard |
+57,600.00 |
+K-F Hyperdrive: |
+Compact (Integrity = 6) |
+108,600.00 |
+Jump Sail (Detachable): |
+(Integrity = 3) |
+42.00 |
+Structural Integrity: |
+50 |
+12,000.00 |
+Safe Thrust: |
+4 |
+|
+Maximum Thrust: |
+6 |
+|
+Heat Sinks: |
+816 Single |
+432.00 |
+Fuel & Fuel Pumps: |
+|
+7,200.00 |
+Bridge & Controls: |
+|
+600.00 |
+Food & Water: |
+(180 days supply) |
+243.00 |
+Armor Factor: |
+220 Improved Ferro-aluminum |
+237.00 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Capital Scale) |
+|
+|
+|
+|
+|
+Fore: |
+|
+38 |
+|
+|
+|
+|
+|
+Fore Left / Right: |
+38 / 38 |
+|
+|
+|
+|
+|
+Aft Left / Right: |
+|
+38 / 38 |
+|
+|
+|
+|
+|
+Aft: |
+|
+30 |
+|
+|
+|
+|
+Equipment & Options: |
+|
+|
+|
+|
+|
+|
+|
+Cargo: |
+|
+|
+Bay 1: |
+Fighters (4) with 4 doors |
+600.00 |
+|
+Small Craft (2) |
+400.00 |
+Bay 2: |
+Fighters (4) with 4 doors |
+600.00 |
+|
+Small Craft (2) |
+400.00 |
+Bay 3: |
+Cargo (1) with 2 doors |
+12,000.00 |
+|
+|
+|
+Grav Decks: |
+|
+|
+Grav Decks #1 - 2: |
+(95-meter diameter) |
+100 |
+Escape Pods: |
+46 (7 tons each) |
+322 |
+Crew and Passengers: |
+|
+|
+20 Officers (20 minimum) |
+|
+0.00 |
+73 Crew (73 minimum) |
+|
+0.00 |
+27 Gunners (27 minimum) |
+|
+0.00 |
+2 1st Class Passengers |
+|
+0.00 |
+70 2nd Class Passengers |
+|
+0.00 |
+12 Steerage Passengers |
+|
+0.00 |
+30 Marines |
+|
+0.00 |
+36 Bay Personnel |
+|
+0.00 |
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+1 NAC/10(50 rounds) |
+Nose |
+10 |
+10 |
+10 |
+-- |
+30 |
+2,010.00 |
+4 LRM 15(200 rounds) |
+Nose |
+4(36) |
+4(36) |
+4(36) |
+-- |
+20 |
+53.00 |
+4 Autocannon/10(200 rounds) |
+Nose |
+4(40) |
+4(40) |
+-- |
+-- |
+12 |
+68.00 |
+1 NL45 |
+FL/R |
+5 |
+5 |
+5 |
+5 |
+140 |
+1,800.00 |
+1 Barracuda(30 msls) |
+FL/R |
+2 |
+2 |
+2 |
+2 |
+20 |
+1,980.00 |
+1 NAC/10(50 rounds) |
+FL/R |
+10 |
+10 |
+10 |
+-- |
+60 |
+4,020.00 |
+4 LRM 15(200 rounds) |
+FL/R |
+4(36) |
+4(36) |
+4(36) |
+-- |
+40 |
+106.00 |
+4 Autocannon/10(200 rounds) |
+FL/R |
+4(40) |
+4(40) |
+-- |
+-- |
+24 |
+136.00 |
+1 NAC/10(50 rounds) |
+L/RBS |
+10 |
+10 |
+10 |
+-- |
+60 |
+4,020.00 |
+4 LRM 15(200 rounds) |
+L/RBS |
+4(36) |
+4(36) |
+4(36) |
+-- |
+40 |
+106.00 |
+4 Autocannon/10(200 rounds) |
+L/RBS |
+4(40) |
+4(40) |
+-- |
+-- |
+24 |
+136.00 |
+1 NL45 |
+AL/R |
+5 |
+5 |
+5 |
+5 |
+140 |
+1,800.00 |
+1 Barracuda(30 msls) |
+AL/R |
+2 |
+2 |
+2 |
+2 |
+20 |
+1,980.00 |
+1 NAC/10(50 rounds) |
+AL/R |
+10 |
+10 |
+10 |
+-- |
+60 |
+4,020.00 |
+4 LRM 15(200 rounds) |
+AL/R |
+4(36) |
+4(36) |
+4(36) |
+-- |
+40 |
+106.00 |
+4 Autocannon/10(200 rounds) |
+AL/R |
+4(40) |
+4(40) |
+-- |
+-- |
+24 |
+136.00 |
+1 NAC/10(50 rounds) |
+Aft |
+10 |
+10 |
+10 |
+-- |
+30 |
+2,010.00 |
+4 LRM 15(200 rounds) |
+Aft |
+4(36) |
+4(36) |
+4(36) |
+-- |
+20 |
+53.00 |
+4 Autocannon/10(200 rounds) |
+Aft |
+4(40) |
+4(40) |
+-- |
+-- |
+12 |
+68.00 |
+1 Lot Spare Parts (5.00%) |
+|
+|
+|
+|
+|
+|
+12,000.00 |
+36 Bay Personnel Quarters |
+|
+|
+|
+|
+|
+|
+252.00 |
+TOTALS: |
+|
+|
+|
+|
+|
+816 |
+240,000.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+1,657,693,600 C-Bills |
+Battle Value: |
+55,732 |
+Cost per BV: |
+29,744.02 |
+Weapon Value: |
+22,996 (Ratio = .41) |
+Damage Factors:     |
+SRDmg = 1,536; MRDmg = 1,417; LRDmg = 861; ERDmg = 318 |
+Maintenance Point Value:     |
+MPV = 256,189 (76,377 Structure, 139,560 Life Support, 40,252 Weapons) |
+Support Points: |
+SP = 265,500 (104% of MPV) |
+BattleForce2: |
+(Not applicable) |
+User Reviews
+11/24/2010
+Klinktastic
+At least there's no machine guns on it....j/k
+11/22/2010
+5   Tigershark
+Finaly your getting back into posting more. Im still hoping youll repost some stuff you once had.

@@ -1,0 +1,296 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9100
+WAYBACK CAPTURE: 20071011033544
+FILE: pages/solaris7/s7_design_battlemech_9100.html
+TITLE: Supernova SN8794-35
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9100
+FRIDAY, OCTOBER 05, 2007
+UPDATE: 10/5/2007
+62 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9100]
+|
+Supernova SN8794-35 |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Clan Biped |
+Tonnage: |
+90 Tons |
+Designer: |
+StarColonel |
+Armory: |
+StarCorp Advanced Battlemech Division |
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 25, 3060 |
+** FOR LOKI USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Supernova SN8794-35 |
+Tech: |
+Clan / 3060 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+90 tons |
+Chassis: |
+Star League XT Standard |
+Power Plant: |
+360 Firebox XL Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+StarSlab/1 Standard |
+Armament:
+6 Fransican Monks Inc. Heavy Medium Lasers
+10 Series 2a Mk. 5 ER Medium Lasers
+2 Series 6W ER Large Lasers
+1 ECM Suite
+Manufacturer:    Nova II Delta Site
+Location:    Brim
+Communications System:    TJ6 "Bell" Integrated Communications System
+Targeting & Tracking System: Hunter (3) Dedicated TTS
+Overview:
+Created off of the original idea of the Supernova, the SN8794-35 was a high priced experimental prototype. Only three of these prototypes are know to have been made. Once produced they were incorporated into the 1st Raven regulars for combat field testing. in early tests these three units performed above most expectations as long as the pilot learned to fire in groups. Due to the weapon complement   these unit are capable of spiking there heat scales in a mater of seconds, causing a emergancy reactor shutdown, but due to the lack of Ammo dependent weapons this unit does not have to worry about ammo explosions due to over heating.
+Capabilities:
+The Supernova SN8794-35 is capable of producing a endless malstrom of laser fire. With two ERLL for long range fire but once in range it can bear its ten ERML and its six HML with a good heat disipation.
+Battle History:
+It is unknown if this unit has seen combat.
+Deployment
+currently all the SN8794-35 Supernova's are deployed in the Snow Raven's !st Raven Regulars, on Brim.
+Type/Model: |
+Supernova SN8794-35 |
+Mass: |
+90 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+138 pts Standard |
+0 |
+9.00 |
+Engine: |
+360 XL |
+10 |
+16.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+25 Double [50] |
+22 |
+15.00 |
+(Heat Sink Loc: 4 LT, 4 RT, 1 CT, 1 LL, 1 RL) |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+279 pts Standard |
+0 |
+17.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+29 |
+44 |
+|
+Center Torso (Rear): |
+|
+14 |
+|
+L/R Side Torso: |
+19 |
+28/28 |
+|
+L/R Side Torso (Rear): |
+|
+10/10 |
+|
+L/R Arm: |
+15 |
+30/30 |
+|
+L/R Leg: |
+19 |
+38/38 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+3 Heavy Medium Lasers |
+RA |
+21 |
+|
+6 |
+3.00 |
+4 ER Medium Lasers |
+RA |
+20 |
+|
+4 |
+4.00 |
+3 Heavy Medium Lasers |
+LA |
+21 |
+|
+6 |
+3.00 |
+4 ER Medium Lasers |
+LA |
+20 |
+|
+4 |
+4.00 |
+1 ER Large Laser |
+RT |
+12 |
+|
+1 |
+4.00 |
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 ER Large Laser |
+LT |
+12 |
+|
+1 |
+4.00 |
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+1 ECM Suite |
+HD |
+0 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+116 |
+|
+78 |
+90.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+24,494,800 C-Bills |
+Battle Value: |
+2,251 |
+Cost per BV: |
+10,881.74 |
+Weapon Value: |
+5,158 / 5,158 (Ratio = 2.29 / 2.29) |
+Damage Factors:     |
+SRDmg = 62; MRDmg = 36; LRDmg = 11 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 7/5 |
+|
+Damage PB/M/L: 7/7/1,    Overheat: 4 |
+|
+Class: MA,    Point Value: 23 |
+|
+Specials: ecm |
+Created with HeavyMetal Pro
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Cypher Himura |
+0 |
+10/8/2007 |
+|
+Well, in spite of the opinions of my peers, I find I like the present design as it is. It gives it a little character. But yes, IH does raise some valid points for the designer to consider. |
+Cowboy |
+4 |
+10/8/2007 |
+|
+I'd go with Ice Hellion's thoughts on the mech. I don't know it doesn't feel very Snow Ravenish to me.. They were more about Aero and space stuff right? I think that's what I read..
+Either way the mech in and of itself is brutal. I pretty much like it the way it is, although I can see how the addition of Jump Jets would make it even more versatile.
+Still, good design, I like it. |
+Ice Hellion |
+0 |
+10/6/2007 |
+|
+Powerful firepower in layer with an important layer at middle and close range.
+This 'Mech looks like a promising city duellist (although it lacks Jump Jets).
+I would consider dropping the ER Large Lasers and using only 23 Double Heat Sinks and 8 ER Medium Lasers.
+This would allow you to use a MASC and Jump Jets (and to split your weapons).
+Interesting idea. |
+StarColonel |
+0 |
+10/5/2007 |
+|
+ummm nice touch i might just do that
+|
+Prince of Darkness |
+4 |
+10/5/2007 |
+10/5/2007 |
+Damn...what a picture.
+Despite the innacuracy of the HML's, this is a total beat-stick city-cleaner. While you cannot alpha-strike (What clan mech can, anyways?) You can effectively vaporize anything that gets within close range. My only problem is the loss of jump jets, but because you have such a focus on so much close-range firepower, I really wouldn't worry.
+It seems to me like a 'mech for one-on-one duels, or a line-puncher.
+I'd say...a 4. Hope you get some good fluff, like you said in your e-mail!
+EDIT: I thought up a good idea. With a little shuffle of DHS and the removal of 4 HML's, you could fit in a MASC system that would allow this thing to bring it's firepower to bear faster. Just a thought. Plus, it would fit the picture better :p |
+|

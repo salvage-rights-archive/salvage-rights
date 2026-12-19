@@ -1,0 +1,222 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+
+function adminAlertPopUp(url)
+{
+    if (confirm('Do you want to report this design to the Moderators?'))
+    {
+    alert = window.open(url, "Alert", "width=200,height=200");
+    window.alert.focus();
+    }
+}
+
+function updateFloat(element, add_y)
+{
+    var y = 0;
+    var floater = Get_Object(element);
+    if (document.body.scrollTop) { y=document.body.scrollTop; }
+    if (document.documentElement.scrollTop) {y=document.documentElement.scrollTop; }
+    floater.style.top = y + add_y;
+}
+
+function Get_Object(name) {
+  var fobj
+  if (document.getElementById) {
+    fobj = document.getElementById(name);
+  } else if (document.all) {
+    fobj = document.all[name];
+  } else if (document.layers) {
+    if (document.layers[name]) {
+      fobj = document.layers[name];
+    } else {
+      fobj = document.layers.testP.layers[name];
+    }
+  }
+  return fobj
+}
+
+var ns6 = (document.getElementById)? true:false;
+var ns4 = (document.layers)? true:false;
+var ie4 = (document.all)? true:false;
+
+function getPageCoords (element) {
+  var coords = {x: 0, y: 0};
+  while (element) {
+    coords.x += element.offsetLeft;
+    coords.y += element.offsetTop;
+    element = element.offsetParent;
+  }
+  return coords;
+}
+
+function ShowPopup(sDivName){
+	var Marker;
+	var DivToShow;
+	var MarkerPos;
+
+	if (ns4) DivToShow=document.layers[sDivName]
+		else if (ie4) DivToShow=document.all[sDivName]
+	else if (ns6) DivToShow=document.getElementById(sDivName);
+
+	if (ns4) Marker=document.layers["DivMarker"]
+		else if (ie4) Marker=document.all["DivMarker"]
+	else if (ns6) Marker=document.getElementById("DivMarker");
+
+	MarkerPos=getPageCoords(Marker);
+
+	//DivToShow.style.top = MarkerPos.y;
+	//DivToShow.style.left = MarkerPos.x;
+
+	if (ns4) {
+		getStyleRef(sDivName).top = MarkerPos.y + 230;
+		getStyleRef(sDivName).left = MarkerPos.x + 520;
+	}
+	else {
+		DivToShow.style.top = MarkerPos.y;
+		DivToShow.style.left = MarkerPos.x;
+	}
+
+	if (ns4) DivToShow.visibility = "show"
+		else if (ie4) DivToShow.style.visibility = "visible"
+	else if (ns6) DivToShow.style.visibility="visible";
+
+}
+
+function getStyleRef(id)
+{
+  var value = false;
+
+  if(document.layers)
+    value = document.layers[id];
+  else
+  {
+    if(document.all)
+      value = document.all[id];
+    else
+    {
+      if(document.getElementById)
+        value = document.getElementById(id);
+    }
+    if(value)
+      value = value.style;
+  }  //  end else
+
+  return value;
+}  //  end function
+
+function HidePopup(sDivName){
+	if (ns4) document.layers[sDivName].visibility = "hidden"
+	else if (ie4) document.all[sDivName].style.visibility = "hidden"
+	else if (ns6) document.getElementById(sDivName).style.visibility="hidden";
+}
+//-->
+</script>
+<link REL="stylesheet" TYPE="text/css" HREF="/TRO/Includes/TRO.css">
+<body onscroll="updateFloat('floatingDiv', 5);">
+
+<div class="UpperRightFloat" id="floatingDiv">
+
+<a href="javascript:window.print();"><img src="/Boards/images/icon_print.gif" border="0" alt="Print" title="Print" /></a>&nbsp;
+<a href="javascript:window.close();"><img src="/images/icons/window_delete.png" border="0" alt="Close Window" title="Close Window" /></a>
+</div>
+
+<center><font class="SmallText">
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #222<br>
+SUNDAY, OCTOBER 23, 2005<BR>
+456 DOWNLOADS<BR><BR></font></center>
+<table WIDTH="675" CELLPADDING="0" CELLSPACING="0" BORDER="0">
+  <tr>
+    <td valign="top">
+	<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+	  <tr>
+	    <td COLSPAN="2" ALIGN="CENTER" Class="Header"><b>Nighthawk&nbsp;Mk. XXI</b></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Level:</td>
+	    <td>
+	    Custom Level 2 / 2750</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Technology:</td>
+	    <td>
+	    Inner Sphere&nbsp;PA(L)&nbsp;Humanoid</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td><font FACE="" SIZE="2">Designer: </td>
+	    <td>
+	    <a href="" onClick="window.opener.location.href='/Members/MemberProfile.asp?ID=2694'; return false;">Dark Moon</a></td>
+	  </tr>
+	  <tr Class="AltRow">
+	    <td><font FACE="" SIZE="2">Armory: </td>
+		<td>
+		<a href="" onClick="window.opener.location.href='/Armory/ArmoryInfo.asp?ID=1304';window.opener.focus(); return false;">Dark Moon Heavy Industries</a></td>
+	  </tr>
+		
+		 <tr Class="MainRow">
+		   <td colspan="2" align="center"><font SIZE="1" FACE="">&nbsp;</font></td>
+		 </tr>
+		
+	</table>
+	
+<br>
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+  <TR>
+    <TD COLSPAN=3 CLASS="Header">Faction Availability</TD>
+  </TR>
+</table>
+<div class="FactionList" id="FactionList">
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+
+  <TR CLASS="MainRow">
+	
+	<TD ALIGN="CENTER"><IMG SRC='/Images/Logos/TerranHegemony.jpg' BORDER=0 HEIGHT=20 WIDTH=20></TD>
+    <TD>Terran Hegemony</TD>
+    <TD CLASS="SmallText">Star League</TD>
+
+  </TR>
+
+</table>
+</div>
+</td>
+    <td VALIGN="TOP" ALIGN="RIGHT">
+    <table WIDTH="325" HEIGHT="100%" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+      <tr>
+        <td ALIGN="CENTER" Class="Header"><font class="SmallText">BATTLEROM IMAGE SEPTEMBER&nbsp;19, 2500</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><font class="SmallText">** FOR WORD OF BLAKE USE ONLY **</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><IMG SRC='/Images/Art/FSInfiltratorMkII.jpg' HEIGHT='315' WIDTH='325'></td>
+      </tr>
+    </table>
+    </td>
+  </tr>
+  <tr>
+    <td COLSPAN="2"><BR>
+    Mk. XXI Nighthawk<BR><BR>Mass: 400kg<BR>Chassis: PA(L)<BR>Tech Base: Inner Sphere<BR>Ground Speed: 10.8 kph.<BR>VTOL Speed: N/A<BR>UMU Speed: N/A<BR>Jump Capability: 90 meters<BR>Armor: Stealth<BR>Armament:<BR>Hand Held AP Weapons<BR>Manufacturer: Star League Weapons Research<BR>Primary Factory: Terra<BR>Communications System: Unknown<BR>Targeting and Tracking System: Unknown<BR>R&D Start Date: 2703<BR>Prototype Design and Production: 2718<BR>Standard Production: 2720<BR><BR>The years of the first Star League witnessed unparallel advances in science and technology. Although relative peace prevailed throughout the Member States, First Lord Jonathan Cameron was haunted by dreams of the destruction of the Star League and Terra. Although he only spoke of these to close members of his family, he launched an ambitious program to build up the League military and to make the Terran Hegemony secure. The most famous (or infamous) of these projects was the Space Defence System (SDS), but other developments also resulted in the creation of the Nighthawk Power Armor.<BR><BR>Although Powered Exoskeletons had been in use for many commercial applications since the development of myomer technology, the technology had previously failed to translate into a successful design for use on the battlefield. The previous attempts had always resulted in a weapons system that was too unreliable, too costly or too vulnerable to attack. Now the<BR>incredible level of funding resulting from the First Lord’s prophetic dreams allowed a Hegemony research team to finally come up with a workable design. It took the team fifteen torturous years to work the problem and complete the first prototypes. Along the way the team had been forced to totally rework their concept twenty times, finally presenting the SLDF High Command with the Mk. XXI Nighthawk in 2718.<BR><BR>The Nighthawk provided the trooper operating it with mobility and protection undreamed off. Sophisticated ECM and Stealth capabilities made the suit ideal for reconnaissance operations and other covert missions. While the trooper might not be able to stand up to BattleMechs, he would have an improved chance of surviving small arms fire. Although the suit has no integral weapons, the armoured gloves allow the trooper to use standard weapons and equipment with no loss of dexterity.<BR><BR>Two more years of field-testing were required before the equipment was accepted for deployment to selected Royal Infantry Divisions and the Special Forces Command. The Special Forces Command equipped their elite Special Armed Services troops (the Blackhearts) with the Nighthawk in 2722, where it was an instant success. The deployment of the Nighthawk was never<BR>made public and the men and women who used the equipment were so skilled in their job that all the other Member States ever heard were vague rumours of some kind of weird sneak suit.<BR><BR>With the fall of the Star League, the Nighthawk was all-but by all but ComStar until the Clan Invasion in 3050, when the decedents of those who followed Alexandr Kerensky into exile demonstrated what was possible for Power Armor, when the development of the technology is taken to its ultimate conclusion.<BR><BR>The Grey Death Legion made a remarkable find of several Nighthawk suits on Karbala. While most of these suits were turned over to the NAIS for study, the Legion retained an undetermined number that have served them well on several occasions. ComStar and the Word of Blake may also have some Nighthawks, but it is doubtful that they have the ability to produce the<BR>design in quantity.<BR><BR>Location Component Slots Mass(kg)<BR>Chassis Exo/PA(L) 115<BR>Armor 2+1 (Standard Stealth) Body/RA/LA 3/1/1 120<BR>Ground 1 MP Body 0 0<BR>Jump 3 MP Body 3 60<BR>Heat Sinks 1 Body 0 0<BR>Armored Glove RA 1 0<BR>Armored Glove LA 1 0<BR>ECM Body 1 90<BR>Mission Equipment Satchel Charges,<BR>Surveillance<BR>Equipment, Extra<BR>Ammo - Whatever<BR>Body 1 15<BR>May perform Swarm and Leg Attacks and operate as Mechanised Infantry.<BR><BR>Cost (C-Bills/Suit): 173,000<BR>Squad BV:<BR>Laser, Infantry/SRM, Infantry: 46<BR>MG, Infantry: 41<BR>Rifle, Infantry/Flamer, Infantry: 38</td>
+  </tr>
+  <tr>
+	  <td HEIGHT="15"></td>
+  </tr>
+  <tr>
+    <td colspan=2 align="center">
+
+	</td>
+  </tr>
+</table>

@@ -1,0 +1,1665 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=12183
+WAYBACK CAPTURE: 20090905011010
+FILE: pages/solaris7/s7_design_battlemech_12183.html
+TITLE: Desert Tiger Omni
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #12183
+MONDAY, AUGUST 24, 2009
+149 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=12183 ]
+Desert Tiger Omni
+Level: Custom Level 3 / 3050
+Technology: Clan  Biped
+Tonnage: 50 Tons
+Designer: master arminas
+Armory: Kerensky Cluster Design and Engineering
+Desert Tiger HMP (Heavy Metal Pro) File
+Faction Availability
+Type/Model: |
+Desert Tiger Prime |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+300 XL Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 ER PPCs
+1 SRM 4 w/ Artemis V
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+The Desert Tiger is descended from genetically modified Bengal Tigers brought to Babylon by the men and women of the Exodus.   Becoming smaller, leaner, and much more aggressive, these vicious animals prey upon any living creature that enters their territory of the rocky outcroppings along the desert's edge.
+Their fur has evolved into a mottled pattern of grey, yellow, and brown, allowing them to blend into the crags and crevices without being spotted.   Due to the genetic engineering, these cats have reevolved large saber-like fangs not seen since the sabre-tooth cat went extinct on old Earth thousands of years ago.
+If the Desert Tiger was a larger, more powerful animal then it would have become a major threat to the men and women living on the desert's edge.   But that same genetic modification reduced the size of these cats to barely that of an Ocelot.
+Regardless of their diminuitive size, they will attack anyone entering their territory.   Perhaps because of the reduction in size, Desert Tigers hunt in prides--similar to African Lions and very different from the Bengals they are descended from.   A healthy pride will contain between twelve and twenty adults--and perhaps half again as many juveniles.
+When the Scorpions were designing their second new medium-weight Omni, they chose this animal as its namesake.   Aggressive and tenacious--despite its small stature--, more concerned with defending its chosen territory than expanding; these are traits the Khans considered worthy of honoring.
+Capabilities:
+The Desert Tiger is often compared to the Storm Crow.   Massing five tons less at just 50 tons, the Desert Tiger can sustain the same speed as the Storm Crow (97.2 kilometers per hour) and carries one ton less armor (but still manages to attain 96% of the theoretical maximum for its weight).
+Pod space between the two designs are virtually identical as well--with the Desert Tiger having 23.5 tons and the Storm Crow 23.   But, as with all of the new Scorpion designs, the Desert Tiger mounts hard-wired connections for a targeting and fire control computer in the right torso.   While this reduces available pod space below that of the Storm Crow, it does allow the Scorpion Warrior to accurately target specific locations with a precise and lethal concentration of fire.
+The Desert Tiger Prime owes much of its design to the ancient Warhammer.   Two ER PPCs (one per arm) are backed up by a single left torso mounted SRM-4 with Artemis V and one ton of ammunition.   To assist in dealing with the heavy heat burden of these weapons, fifteen double heat sinks are fitted to chassis.
+Configuration A mounts two Extended-Range lasers in each arm--one Large and one Medium.   Additional firepower is provided by the LRM-20 with Artemis V and two tons of ammunition in the left torso (one ton of ammo is stored in the center torso).   Thirteen double heats sinks are provided to assist the Warrior in managing his heat overload.
+The short-range Configuration B carries a defensive anti-missile system with 24 shots in the left torso and three ER Medium Lasers--one in the right arm and two in the left arm.   But the primary weapon is a massive LB-20X autocannon in the right arm/right torso.   Fed by four tons of ammunition, this powerful gun can amputate the limbs of many smaller 'Mechs in a single shot.   Most Scorpion warriors load three cassettes of slugs and just one of cannister--but that cannister load can be exceptional deadly against vehicles and infantry.
+Configuration C takes the concept of urban warfare/anti-personnel work to completely new level.   Each arm mounts two ER Medium Lasers and two AP Gauss, along with a ton of APG ammunition.   The right and left torsos also carry a pair of AP Gauss and another two tons of ammunition (one per torso).   In the left torso there is an SRM-6 launcher with Artemis V and 15 shots, while the center torso houses a defensive AMS with 24 shots.   To aid in detecting enemy forces, an Active Probe has been added to the head.   Because of the massive amounts of heat this configurations weapons can produce, thirteen double heat sinks are also fitted to the design.
+Configuration D is intended to provide electronic warfare support to the heavy stars of the Scorpion toumen.   The center torso carries both an Active Probe and an ECM Suite, while the head mounts a Light TAG unit.   Though TAG and Arrow IV are only seldom used by the Scorpions, the TAG was included to provide an option if events during Revival call for the use of artillery.   Many Warriors in the field replace the TAG with either an ER Small Laser or with a Flamer.   Two missile systems are mounted on this version--the left torso carries an LRM-10 launcher with Atemis V and two tons of missiles, while the right is fitted with an SRM-6 launcher with Artemis V and one ton of munitions.   The left arm retains its hand actuator and mounts a pair of ER Medium Lasers, while the right features an ER PPC and an ER Medium in an over/under mount.
+Configuration E carries four lasers--two in each arm.   The left arm carries an ER Large and an ER Medium, while the right is outfitted with a Heavy Large and an ER Medium, forgoing a hand actuator.   Backing up the lasers is an SRM-6 launcher with Artemis V and 15 shots in the left torso, while an AMS with 24 shots in the center torso gives additional defensive capability.   Sixteen double heat sinks are fitted to help deal with the heat burden.
+The Desert Tiger F uses the same LB-20X and ER Medium right arm over/under configuration as the B model, but carries only three tons of ammo instead of four.   The left arm mounts two Heavy Medium Lasers, giving this variant devastating firepower in close.   A head mounted AMS system with 24 shots in the center torso rounds out the weapons of this beast.   Eleven double heat sinks are fitted to chassis as well.
+The final official configuration is the Desert Tiger G.   Adding six jump jets, this Omni is capable of jumping up to 180 meters in a single bound.   The right arm carries an ER PPC, while the left is fitted with an ER Large Laser.   For backup, an SRM-4 launcher with Artemis V and 25 shots has been placed in the left torso.   Fifteen double heat sinks allow this Omni to fire on the run with minimal heat build-up, though jumping and shooting at the same time can cause difficulties.
+Battle History:
+So far, only the Desert Tiger and the Goliath Scorpion (see Goliath Scorpion entry for full details on that OmniMech) have actually seen combat.
+Shortly after the Khans of the Clan Goliath Scorpion revealed their new Omnis, several batchalls were issued against them.   The most serious was the challenge from the Smoke Jaguars that demanded all forty-five of the new Dune Stalker assault-class OmniMechs as the prize of their victory.
+After long discussion, the Khans chose the 24th Scorpion Cuirassiers to defend their honor--and their property.   The warriors of the Khan's Own Cluster arrived on the field of battle with Trinary Alpha and Trinary Beta, consisting of 8 Desert Tigers and 14 Golaith Scoprions, supported by 35 Elementals and a point of Batu OmniFighters.   Having accepted the batchall, Star Colonel Jillian Scott studied the units from the Jaguar Grenadiers (The Immortals) that Khan Showers had chosen to send against them.   Six assault-class Omnis (two Dire Wolfs and four War Hawks), along with four Hellbringer heavies and two full stars of Elementals.
+Scott outfitted five of her Desert Tigers in Configuration C to deal with the opposing elementals--the other 17 OmniMechs, her own Elemental force, and the fighters would engage the enemy 'Mechs.
+The battle began when her anti-personnel configured Desert Tigers targeted two elemental points each from a range where only their SRMs could reply--but the Scorpions anti-missile systems made short work of their two volleys.   Within thirty seconds, the Jaguar elementals were eliminated by the fire of forty Anti-Personnel Gauss Rifles, five SRM-6s, and twenty ER Medium Lasers.
+Deprived of their infantry support, the Grenadiers advanced, each of their Omnis targeting a Goliath Scorpion--the Omni, not the Clan.   But Scotts forces were well-trained and each of the ten Omnis involved in the engagement concentrated their fire on first the right arm, and then the left of their opponents.
+Five Goliath Scorpions were destroyed within a minute, but all four War Hawks were reduced to just their LRM launchers, and both Dire Wolfs had taken critical damage to their arms.   The Jagauar Hellbringers tore into the center of the Scorpion formation, but four of the five Desert Tigers that had dealt with the elementals turned on them--concentrating their fire against the thin armor of their foes.
+Still, the Jaguar Dire Wolfs continued to advance--but as one destroyed its opponent, the two Scorpion fighters swooped down and let loose a devasting strike on the Jaguar commander.   His engine cored, he was forced to eject.
+After five minutes of battle, the Scorpions stood victorious over the Jaguars.   Twelve of their OmniMechs--ten Goliath Scorpions and two Desert Tigers--had been destroyed, but the Jaguars lost all ten of their Omnis along with fifty Elementals.
+Deployment
+The Desert Tiger is the most common of the new Scorpion 'Mechs and is assigned to all formations with the sole exception of the 31st Scorpion Shock Cluster.   In the six Hussar Clusters--formations built for fast and furious mobile warfare--, fourteen Desert Tigers are the heaviest Omnis assigned, while the twelve Dragoon Clusters each have ten of the versatile new units.   The twelve Cuirassier Clusters--the backbone of their Clan--each have fourteen of the Desert Tigers, while the two command keshiks have four each.
+Following the Trial against the Jaguars, several Clans have expressed interest in acquiring the plans for the Desert Tiger--most notably Hell's Horses and Wolf.   The Jaguars remain furious over their defeat, but still want to acquire the new Omnis for their own use.
+Type/Model: |
+Desert Tiger Prime |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Endo Steel |
+7 |
+2.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+300 XL |
+10 |
+9.50 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+15 Double [30] |
+10 |
+5.00 |
+(Heat Sink Loc: 1 LA, 1 RA, 1 LT, 1 RT, 1 CT) |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+163 pts Ferro-Fibrous |
+7 |
+8.50 |
+(Armor Crit Loc: 1 LA, 1 RA, 1 LT, 2 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+23 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+12 |
+18/18 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+8 |
+16/16 |
+|
+L/R Leg: |
+12 |
+23/23 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+2 |
+6.00 |
+1 ER PPC |
+LA |
+15 |
+|
+2 |
+6.00 |
+1 SRM 4 w/ Artemis V |
+LT |
+3 |
+25 |
+4 |
+3.50 |
+(Ammo Loc: 1 LT) |
+1 Targeting Computer |
+RT |
+|
+|
+3 |
+3.00 |
+TOTALS: |
+|
+33 |
+|
+66 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+12 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+12,862,500 C-Bills |
+Battle Value: |
+2,033 |
+Cost per BV: |
+6,326.86 |
+Weapon Value: |
+2,603 / 2,557 (Ratio = 1.28 / 1.26) |
+Damage Factors:     |
+SRDmg = 32; MRDmg = 25; LRDmg = 18 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 4/3 |
+|
+Damage PB/M/L: 5/4/3,    Overheat: 0 |
+|
+Class: MM,    Point Value: 20 |
+|
+Specials: omni |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Desert Tiger Config A |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+300 XL Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 ER Large Lasers
+2 ER Medium Lasers
+1 LRM 20 w/ Artemis V
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Desert Tiger Config A |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Endo Steel |
+7 |
+2.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+300 XL |
+10 |
+9.50 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+13 Double [26] |
+6 |
+3.00 |
+(Heat Sink Loc: 1 LA, 1 RA, 1 RT) |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+163 pts Ferro-Fibrous |
+7 |
+8.50 |
+(Armor Crit Loc: 1 LA, 1 RA, 1 LT, 2 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+23 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+12 |
+18/18 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+8 |
+16/16 |
+|
+L/R Leg: |
+12 |
+23/23 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Large Laser |
+RA |
+12 |
+|
+1 |
+4.00 |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 ER Large Laser |
+LA |
+12 |
+|
+1 |
+4.00 |
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 LRM 20 w/ Artemis V |
+LT |
+6 |
+12 |
+8 |
+8.50 |
+(Ammo Loc: 1 LT, 1 CT) |
+1 Targeting Computer |
+RT |
+|
+|
+2 |
+2.00 |
+TOTALS: |
+|
+40 |
+|
+69 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+9 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+13,530,000 C-Bills |
+Battle Value: |
+1,933 |
+Cost per BV: |
+6,999.48 |
+Weapon Value: |
+2,632 / 2,488 (Ratio = 1.36 / 1.29) |
+Damage Factors:     |
+SRDmg = 33; MRDmg = 25; LRDmg = 17 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 4/3 |
+|
+Damage PB/M/L: 4/4/3,    Overheat: 2 |
+|
+Class: MM,    Point Value: 19 |
+|
+Specials: omni |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Desert Tiger Config B |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+300 XL Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+3 ER Medium Lasers
+1 LB 20-X AC
+1 Anti-Missile System
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Desert Tiger Config B |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Endo Steel |
+7 |
+2.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+300 XL |
+10 |
+9.50 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA |
+14 |
+.00 |
+Armor Factor: |
+163 pts Ferro-Fibrous |
+7 |
+8.50 |
+(Armor Crit Loc: 1 LA, 1 RA, 1 LT, 2 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+23 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+12 |
+18/18 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+8 |
+16/16 |
+|
+L/R Leg: |
+12 |
+23/23 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 LB 20-X AC |
+RA |
+6 |
+20 |
+13 |
+16.00 |
+(Ammo Loc: 2 RT, 2 CT) |
+2 ER Medium Lasers |
+LA |
+10 |
+|
+2 |
+2.00 |
+1 Anti-Missile System |
+LT |
+1 |
+24 |
+2 |
+1.50 |
+(Ammo Loc: 1 LT) |
+1 Targeting Computer |
+RT |
+|
+|
+3 |
+3.00 |
+TOTALS: |
+|
+22 |
+|
+68 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+10 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+12,962,812 C-Bills |
+Battle Value: |
+1,749 |
+Cost per BV: |
+7,411.56 |
+Weapon Value: |
+2,332 / 2,332 (Ratio = 1.33 / 1.33) |
+Damage Factors:     |
+SRDmg = 36; MRDmg = 23; LRDmg = 2 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 4/3 |
+|
+Damage PB/M/L: 6/5/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 18 |
+|
+Specials: omni |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Desert Tiger Config C |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+300 XL Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+4 ER Medium Lasers
+8 AP Gauss Rifles*
+1 SRM 6 w/ Artemis V
+1 Anti-Missile System
+1 Active Probe
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Desert Tiger Config C |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Endo Steel |
+7 |
+2.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+300 XL |
+10 |
+9.50 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+13 Double [26] |
+6 |
+3.00 |
+(Heat Sink Loc: 1 LA, 1 RA, 1 RT) |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+163 pts Ferro-Fibrous |
+7 |
+8.50 |
+(Armor Crit Loc: 1 LA, 1 RA, 1 LT, 2 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+23 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+12 |
+18/18 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+8 |
+16/16 |
+|
+L/R Leg: |
+12 |
+23/23 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 ER Medium Lasers |
+RA |
+10 |
+|
+2 |
+2.00 |
+2 AP Gauss Rifles* |
+RA |
+2 |
+160 |
+6 |
+5.00 |
+(Ammo Loc: 1 LA, 1 RA, 1 LT, 1 RT) |
+2 ER Medium Lasers |
+LA |
+10 |
+|
+2 |
+2.00 |
+2 AP Gauss Rifles* |
+LA |
+2 |
+|
+2 |
+1.00 |
+2 AP Gauss Rifles* |
+RT |
+2 |
+|
+2 |
+1.00 |
+2 AP Gauss Rifles* |
+LT |
+2 |
+|
+2 |
+1.00 |
+1 SRM 6 w/ Artemis V |
+LT |
+4 |
+15 |
+4 |
+4.00 |
+(Ammo Loc: 1 LT) |
+1 Anti-Missile System |
+CT |
+1 |
+24 |
+2 |
+1.50 |
+(Ammo Loc: 1 CT) |
+1 Active Probe |
+HD |
+0 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+RT |
+|
+|
+2 |
+2.00 |
+TOTALS: |
+|
+33 |
+|
+76 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+2 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+13,447,500 C-Bills |
+Battle Value: |
+1,717 |
+Cost per BV: |
+7,831.97 |
+Weapon Value: |
+2,965 / 2,894 (Ratio = 1.73 / 1.69) |
+Damage Factors:     |
+SRDmg = 46; MRDmg = 22; LRDmg = 2 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 4/3 |
+|
+Damage PB/M/L: 7/6/-,    Overheat: 1 |
+|
+Class: MM,    Point Value: 17 |
+|
+Specials: omni, prb |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Desert Tiger Config D |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+300 XL Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 ER PPC
+3 ER Medium Lasers
+1 SRM 6 w/ Artemis V
+1 LRM 10 w/ Artemis V
+1 Active Probe
+1 ECM Suite
+1 Light TAG
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Desert Tiger Config D |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Endo Steel |
+7 |
+2.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+300 XL |
+10 |
+9.50 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA |
+14 |
+.00 |
+Armor Factor: |
+163 pts Ferro-Fibrous |
+7 |
+8.50 |
+(Armor Crit Loc: 1 LA, 1 RA, 1 LT, 2 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+23 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+12 |
+18/18 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+8 |
+16/16 |
+|
+L/R Leg: |
+12 |
+23/23 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+2 |
+6.00 |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+2 ER Medium Lasers |
+LA |
+10 |
+|
+2 |
+2.00 |
+1 SRM 6 w/ Artemis V |
+RT |
+4 |
+15 |
+4 |
+4.00 |
+(Ammo Loc: 1 RT) |
+1 LRM 10 w/ Artemis V |
+LT |
+4 |
+24 |
+5 |
+6.00 |
+(Ammo Loc: 2 LT) |
+1 Active Probe |
+CT |
+0 |
+|
+1 |
+1.00 |
+1 ECM Suite |
+CT |
+0 |
+|
+1 |
+1.00 |
+1 Light TAG |
+HD |
+0 |
+|
+1 |
+.50 |
+1 Targeting Computer |
+RT |
+|
+|
+2 |
+2.00 |
+TOTALS: |
+|
+38 |
+|
+66 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+12 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+14,862,188 C-Bills |
+Battle Value: |
+1,852 |
+Cost per BV: |
+8,024.94 |
+Weapon Value: |
+2,131 / 2,013 (Ratio = 1.15 / 1.09) |
+Damage Factors:     |
+SRDmg = 30; MRDmg = 19; LRDmg = 12 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 4/3 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 3 |
+|
+Class: MM,    Point Value: 19 |
+|
+Specials: omni, ecm, tag, prb |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Desert Tiger Config E |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+300 XL Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 Heavy Large Laser
+2 ER Medium Lasers
+1 ER Large Laser
+1 SRM 6 w/ Artemis V
+1 Anti-Missile System
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Desert Tiger Config E |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Endo Steel |
+7 |
+2.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+300 XL |
+10 |
+9.50 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+16 Double [32] |
+12 |
+6.00 |
+(Heat Sink Loc: 2 LA, 1 RA, 1 LT, 2 RT) |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA |
+15 |
+.00 |
+Armor Factor: |
+163 pts Ferro-Fibrous |
+7 |
+8.50 |
+(Armor Crit Loc: 1 LA, 1 RA, 1 LT, 2 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+23 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+12 |
+18/18 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+8 |
+16/16 |
+|
+L/R Leg: |
+12 |
+23/23 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Heavy Large Laser |
+RA |
+18 |
+|
+3 |
+4.00 |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 ER Large Laser |
+LA |
+12 |
+|
+1 |
+4.00 |
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 SRM 6 w/ Artemis V |
+LT |
+4 |
+15 |
+4 |
+4.00 |
+(Ammo Loc: 1 LT) |
+1 Anti-Missile System |
+CT |
+1 |
+24 |
+2 |
+1.50 |
+(Ammo Loc: 1 CT) |
+1 Targeting Computer |
+RT |
+|
+|
+2 |
+2.00 |
+TOTALS: |
+|
+45 |
+|
+74 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+4 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+13,213,125 C-Bills |
+Battle Value: |
+1,772 |
+Cost per BV: |
+7,456.62 |
+Weapon Value: |
+2,424 / 2,360 (Ratio = 1.37 / 1.33) |
+Damage Factors:     |
+SRDmg = 34; MRDmg = 22; LRDmg = 8 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 4/3 |
+|
+Damage PB/M/L: 5/4/1,    Overheat: 2 |
+|
+Class: MM,    Point Value: 18 |
+|
+Specials: omni |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Desert Tiger Config F |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+300 XL Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 ER Medium Laser
+1 LB 20-X AC
+2 Heavy Medium Lasers
+1 Anti-Missile System
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Desert Tiger Config F |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Endo Steel |
+7 |
+2.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+300 XL |
+10 |
+9.50 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+11 Double [22] |
+2 |
+1.00 |
+(Heat Sink Loc: 1 LT) |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA |
+14 |
+.00 |
+Armor Factor: |
+163 pts Ferro-Fibrous |
+7 |
+8.50 |
+(Armor Crit Loc: 1 LA, 1 RA, 1 LT, 2 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+23 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+12 |
+18/18 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+8 |
+16/16 |
+|
+L/R Leg: |
+12 |
+23/23 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 LB 20-X AC |
+RA |
+6 |
+15 |
+12 |
+15.00 |
+(Ammo Loc: 2 RT, 1 CT) |
+2 Heavy Medium Lasers |
+LA |
+14 |
+|
+4 |
+2.00 |
+1 Anti-Missile System |
+HD |
+1 |
+24 |
+2 |
+1.50 |
+(Ammo Loc: 1 CT) |
+1 Targeting Computer |
+RT |
+|
+|
+3 |
+3.00 |
+TOTALS: |
+|
+26 |
+|
+71 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+7 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+12,917,812 C-Bills |
+Battle Value: |
+1,560 |
+Cost per BV: |
+8,280.65 |
+Weapon Value: |
+1,954 / 1,954 (Ratio = 1.25 / 1.25) |
+Damage Factors:     |
+SRDmg = 36; MRDmg = 15; LRDmg = 1 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 4/3 |
+|
+Damage PB/M/L: 6/5/-,    Overheat: 1 |
+|
+Class: MM,    Point Value: 16 |
+|
+Specials: omni |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Desert Tiger Config G |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+300 XL Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+6 Standard Jump Jets |
+Jump Capacity: |
+180 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 ER PPC
+1 ER Large Laser
+1 SRM 4 w/ Artemis V
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Desert Tiger Config G |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Endo Steel |
+7 |
+2.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+300 XL |
+10 |
+9.50 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+6 |
+|
+|
+Heat Sinks: |
+15 Double [30] |
+10 |
+5.00 |
+(Heat Sink Loc: 2 LA, 2 RA, 1 RT) |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA |
+14 |
+.00 |
+Armor Factor: |
+163 pts Ferro-Fibrous |
+7 |
+8.50 |
+(Armor Crit Loc: 1 LA, 1 RA, 1 LT, 2 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+23 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+12 |
+18/18 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+8 |
+16/16 |
+|
+L/R Leg: |
+12 |
+23/23 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+2 |
+6.00 |
+1 ER Large Laser |
+LA |
+12 |
+|
+1 |
+4.00 |
+1 SRM 4 w/ Artemis V |
+LT |
+3 |
+25 |
+4 |
+3.50 |
+(Ammo Loc: 1 LT) |
+1 Targeting Computer |
+RT |
+|
+|
+2 |
+2.00 |
+6 Standard Jump Jets: |
+|
+|
+|
+6 |
+3.00 |
+(Jump Jet Loc: 2 LT, 2 RT, 2 CT) |
+TOTALS: |
+|
+30 |
+|
+72 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+6 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+13,343,438 C-Bills |
+Battle Value: |
+2,361 |
+Cost per BV: |
+5,651.6 |
+Weapon Value: |
+2,223 / 2,178 (Ratio = .94 / .92) |
+Damage Factors:     |
+SRDmg = 30; MRDmg = 22; LRDmg = 15 |
+BattleForce2: |
+MP: 6J,    Armor/Structure: 4/3 |
+|
+Damage PB/M/L: 4/3/3,    Overheat: 0 |
+|
+Class: MM,    Point Value: 24 |
+|
+Specials: omni |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+User Reviews
+8/25/2009
+Ice Hellion
+I like it (although I would still use the Sand Devil over this one).
+You just need an UAC variant and it will be really great.
+8/25/2009
+4   Knightmare
+@Ice - Heavy Lasers were introduced by Star Adder late '50s (3059ish to be exact.) Clan Smoke Jaguar didn't pass on until 3060 so the fluff works. MA keeps the intro date flexible, as in i.e. he didn't post one! So this 'Mech could have been introduced anytime up until 3060, but probably more likely early 3058 since he wrote a Trial taking place between the Scorpions and the Jaguars. Taking into account the intro of the lasers, how quickly they could get to Clan Scorpion and then slapped on the Omni the Smoke Jaguars could not have faced one of these with the Heavy Lasers in combat before their demise. (AP Gauss Rifles are something else entirely though...) Good job MA!
+8/24/2009
+4   Lycaon
+Much more varied set of configs then the Sand Devil, really taking advantage of the Omnis flexable platform. Well done.
+8/24/2009
+Havoc
+Mmm' dessert tiger.
+8/25/2009
+4   Ice_Lion
+May need to make note of when certain configurations came into existance, I believe the destruction of Clan Smoke(d) Jaguar predates the developement of heavy lasers. And in regard to clan mechs in general, run away and let the orbital bombardment deal with them!
+@ Havoc... Hmmm not a bad Idea, swap out the SRM for a dessert launcher, nothing ruins an infantry unit faster than a ton of twinkies and ho ho's....
+@Knightmare- the destruction of the Jaguars was compleet by end of 3060...

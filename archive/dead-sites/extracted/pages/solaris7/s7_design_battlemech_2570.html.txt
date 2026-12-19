@@ -1,0 +1,181 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2570
+WAYBACK CAPTURE: 20071013230430
+FILE: pages/solaris7/s7_design_battlemech_2570.html
+TITLE: Sniper SNP-3R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2570
+WEDNESDAY, SEPTEMBER 01, 2004
+UPDATE: 1/4/2005
+389 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2570]
+|
+Sniper SNP-3R |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 24, 2784 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 220 |
+10T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+4 MP |
+Standard Heat Sinks: |
+12  |
+2T |
+|
+8 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+5.5 |
+9.5 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+20/9 |
+L/R Torso |
+13 |
+15/7 |
+L/R Arm |
+9 |
+15 |
+L/R Leg |
+13 |
+20 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Autocannon/2 |
+RA |
+2 |
+12 |
+1 |
+Ammo (Autocannon/2) 45 |
+RA |
+1 |
+1 |
+1 |
+Large Laser |
+LA |
+2 |
+5 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+2 |
+Heat Sink |
+RL |
+2 |
+2 |
+2 |
+Heat Sink |
+LL |
+2 |
+2 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+|
+Totals |
+|
+15 |
+22 |
+|
+Overview: |
+Developed and distributed durring the fall of the Star League, the "Sniper" was designed by the same team that developed the "Enforcer". The "Sniper" was intended to fulfill a variety of roles, from Fire-Support to Supressioin fire. More of an upgrade of a solid design, the "Sniper" offers a unique variation on the theme. |
+Capabilities: |
+Keeping Duke Davion's interest in AutoCannons in mind, the design team chose the superior range of the Mydron Model D AC/2 over more conventional LRM racks. Able to strike effectively at over 700 meters, the paired AutoCannons have performed admirably through the years.
+As a secondary weapon, the engineering team chose the reliable ChisComp 43 Special Large Laser of the "Enforcer". The team's familiarity with the weapon, along with the versatility of the arm-mounted design made this weapon the easy choice to backup the paired AutoCannons in the opposite arm. Offering a compitent medium range punch to the accuracy of the AC/2, this weapon has served the "Sniper" well on many occasions.
+In an attempt to augment the short-range deficiancy of the AutoCannons, the design team opted to mount a pair of ChisComp 39 Medium Lasers. When used in tandem with the other weapons, these Lasers provide good close-in firepower.
+The four, McCloud Specials, Jump Jets were included to give the "Sniper" the mobility that it lacked in raw speed. The nozzel placement is nearly identical to the "Enforcer", allowing techs easy access to the maintenance and replacement of each individual unit.
+Two additional Heat Sinks attempt to keep the "Sniper" cool, although extended use of the heat-inneficient Laser systems can still cause problems for the unwarry pilot. While the AutoCannon Ammunition is kept as far away from the heat generated from the lasers as possible, the protective coating is still susceptible to normal degration, due to heat buildup. |
+Configuration / Variants: |
+The most common Varient replaces the paired AutoCannons, in the Right Arm, with a single Mydron Model B AC/10. This extensive refit nearly reverts the "Sniper" back to its parent design. |
+Battle History: |
+The "Sniper" received a "birth by fire" in the earliest days of the First Succession War. The first "Snipers" off of the production lines were assaulted by Kuritan forces on 2785.
+The first shots were fired by the newly-built "Snipers" against the assaulting Kuritan forces. The enemy inits wadded fearlessly through the raining AutoCannon fire, to assault the Federated army.
+At first it looked like the Kuritan 'Mechs had the advantage, but the accurate AutoCannon fire had done more than just tickle the Dragon's Armor. Later annalysis showed that multiple AutoCannon rounds had pierced the enemy's armor in vulnerable places, subtly deteriorating the effectiveness of the Kuritan forces. The Davion "Snipers" won the battle with marginal losses, driving the surviving Kuritan units back to their waiting DropShips, and off planet. |
+Deployment: |
+The years have not been good to the "Sniper" design. The few remaining, after the destruction of its production facility in 2810, have served the Federated Suns valiently. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Warhawk |
+0 |
+9/2/2004 |
+|
+Good fluff and an interesting design. Reminds me of my Scipio, though you do have a heavier secondary weapon. A little on the slow side, but the firepower is nice and the 'Mech is nicely balanced for a lvl 1 design. I wouldn't mind seeing a lvl 2 model taking advantage of SL tech based on this 'Mech. |
+Knightmare |
+0 |
+9/1/2004 |
+|
+Interesting Level 1 Design, not overly dependent on ammunition and fills a particular niche. Something most pre-3025 'Mechs all did. Great fluff for the machine and a good choice of photo. It's not too often you see an old Solaris 7 Arena 'Mech used...
+cheers |
+|

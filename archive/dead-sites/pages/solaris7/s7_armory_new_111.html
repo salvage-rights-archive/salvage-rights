@@ -1,0 +1,1060 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<HTML>
+<HEAD>
+<TITLE>Solaris7 Hunters' Mech Yard Armory</TITLE>
+</HEAD>
+
+<meta NAME="description" CONTENT="Solaris7, The Gaming World: Information for Classic Battletech Communities">
+<meta NAME="keywords" CONTENT="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,clan,clans,federation,commonwealth,suns,
+lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,
+periphery,inner,sphere,merc,mercs,mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,myomer,castle,brian,fortress,cache,
+combat,first,lord,,timeline,exodus,breakthrough,consolidation,age,war,imperium,reunification,good,years,crisis,civil,succession,general,aleksandr,terra,
+precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,romano,duke,prince,hanse,victor,tukayyid,sun,tzu,possession,warlord,
+takashi,theodore,wardens,crusaders,dragoons,sharilar,mori,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game">
+<meta NAME="author" CONTENT="George 'Skyhigh' Blouin">
+<link REL="stylesheet" TYPE="text/css" HREF="/Includes/Solaris7.css">
+<script language="JavaScript">
+<!--
+/*HM_Loader.js
+* by Peter Belesis. v4.1 010821
+* Copyright (c) 2001 Peter Belesis. All Rights Reserved.
+*/
+
+   HM_DOM = (document.getElementById) ? true : false;
+   HM_NS4 = (document.layers) ? true : false;
+    HM_IE = (document.all) ? true : false;
+   HM_IE4 = HM_IE && !HM_DOM;
+   HM_Mac = (navigator.appVersion.indexOf("Mac") != -1);
+  HM_IE4M = HM_IE4 && HM_Mac;
+
+//4.1
+ HM_Opera = (navigator.userAgent.indexOf("Opera")!=-1);
+ HM_Konqueror = (navigator.userAgent.indexOf("Konqueror")!=-1);
+
+HM_IsMenu = !HM_Opera && !HM_Konqueror && !HM_IE4M && (HM_DOM || HM_NS4 || HM_IE4);
+
+HM_BrowserString = HM_NS4 ? "NS4" : HM_DOM ? "DOM" : "IE4";
+
+
+if(window.event + "" == "undefined") event = null;
+function HM_f_PopUp(){return false};
+function HM_f_PopDown(){return false};
+popUp = HM_f_PopUp;
+popDown = HM_f_PopDown;
+
+
+HM_GL_MenuWidth          = 200;
+HM_GL_FontFamily         = "Trebuchet MS,Arial";
+HM_GL_FontSize           = 10;
+HM_GL_FontBold           = false;
+HM_GL_FontItalic         = false;
+HM_GL_FontColor          = "#FFFFFF";
+HM_GL_FontColorOver      = "#000000";
+HM_GL_BGColor            = "#444444";
+HM_GL_BGColorOver        = "#D98200";
+HM_GL_ItemPadding        = 2;
+
+HM_GL_BorderWidth        = 1;
+HM_GL_BorderColor        = "#444444";
+HM_GL_BorderStyle        = "solid"; //"inset";
+HM_GL_SeparatorSize      = 1;
+HM_GL_SeparatorColor     = "#666666";
+
+HM_GL_ImageSrc = "/images/HM_Menus/HM_More_black_right.gif";
+HM_GL_ImageSrcLeft = "/images/HM_Menus/HM_More_black_left.gif";
+
+HM_GL_ImageSrcOver = "/images/HM_Menus/HM_More_white_right.gif";
+HM_GL_ImageSrcLeftOver = "/images/HM_Menus/HM_More_white_left.gif";
+
+HM_GL_ImageSize          = 5;
+HM_GL_ImageHorizSpace    = 5;
+HM_GL_ImageVertSpace     = 5;
+
+HM_GL_KeepHilite         = false;
+HM_GL_ClickStart         = true;
+HM_GL_ClickKill          = 0;
+HM_GL_ChildOverlap       = 0;
+HM_GL_ChildOffset        = 0;
+HM_GL_ChildPerCentOver   = null;
+HM_GL_TopSecondsVisible  = .2;
+HM_GL_ChildSecondsVisible = .2;
+HM_GL_StatusDisplayBuild = 0;
+HM_GL_StatusDisplayLink  = 1;
+HM_GL_UponDisplay        = null;
+HM_GL_UponHide           = null;
+
+//HM_GL_RightToLeft      = true;
+HM_GL_CreateTopOnly      = HM_NS4 ? true : false;
+HM_GL_ShowLinkCursor     = true;
+
+// the following function is included to illustrate the improved JS expression handling of
+// the left_position and top_position parameters
+// you may delete if you have no use for it
+
+function HM_f_CenterMenu(topmenuid) {
+	var MinimumPixelLeft = 0;
+	var TheMenu = HM_DOM ? document.getElementById(topmenuid) : HM_IE4 ? document.all(topmenuid) : eval("window." + topmenuid);
+	var TheMenuWidth = HM_DOM ? parseInt(TheMenu.style.width) : HM_IE4 ? TheMenu.style.pixelWidth : TheMenu.clip.width;
+	var TheWindowWidth = HM_IE ? document.body.clientWidth : window.innerWidth;
+	//return Math.max(parseInt((TheWindowWidth-TheMenuWidth) / 2),MinimumPixelLeft);
+	return parseInt(TheWindowWidth / 2 - 495 + 150);
+	//return Math.max(parseInt((TheWindowWidth/2-385) + 150),MinimumPixelLeft);
+}
+
+if(HM_IsMenu) {
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Arrays.js' TYPE='text/javascript'><\/SCR" + "IPT>");
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Script"+ HM_BrowserString +".js' TYPE='text/javascript'><\/SCR" + "IPT>");
+}
+
+//-->
+</script>
+<body background="/images/website/specback.gif" link="#00FF00" vlink="#33CC33" alink="#009900" text="#FFFFFF" bgcolor="#000000" marginheight="0" marginwidth="0" leftmargin="0" topmargin="0">
+<table border="0" cellpadding="0" cellspacing="0" width="990" align="center">
+  <tr>
+    <td colspan="2" align="center"><a HREF="/"><img SRC="/images/website/HeaderLeft5.gif" WIDTH="145" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderCenter.gif" WIDTH="480" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderRight6.gif" WIDTH="145" HEIGHT="100" BORDER="0"></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+	<table width="100%" BORDER="0" CELLPADDING="1" CELLSPACING="0" ALIGN="CENTER">
+    <form method="post" action="/Search.asp" id="form1" name="form1">
+      <tr>
+        <td><input TYPE="TEXT" NAME="SearchString" VALUE SIZE="15" STYLE="	WIDTH:100;
+						BACKGROUND:#444444;
+						BORDER-RIGHT:#222222 thin solid;
+						BORDER-LEFT:#222222 thin solid;
+						BORDER-TOP:#222222 thin solid;
+						BORDER-BOTTOM:#222222 thin solid;
+						FONT-FAMILY:Verdana;
+						HEIGHT:20px;
+						COLOR: #009900;">&nbsp;
+			<input TYPE="SUBMIT" VALUE="Go!" CLASS="Button" STYLE="	FONT-SIZE:8pt;
+						WIDTH:30px; 
+						HEIGHT:20px;" id="SUBMIT1" name="SUBMIT1"></td>
+      </tr>
+    </form>
+    </table>
+    <img border="0" src="/images/website/Nav-Top.gif" WIDTH="150" HEIGHT="25"><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu1',event)" onMouseOut="HM_f_PopDown('elMenu1')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Members.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu4',event)" onMouseOut="HM_f_PopDown('elMenu4')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Communications.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu6',event)" onMouseOut="HM_f_PopDown('elMenu6')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Armory.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu5',event)" onMouseOut="HM_f_PopDown('elMenu5')" onClick="return false">
+    <img border="0" src="/images/website/Nav-TechReadout.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu2',event)" onMouseOut="HM_f_PopDown('elMenu2')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Fiction.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu8',event)" onMouseOut="HM_f_PopDown('elMenu8')" onClick="return false">
+    <!--<a HREF="/Planets/PlanetList.asp">-->
+    <img border="0" src="/images/website/Nav-Planet.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu3',event)" onMouseOut="HM_f_PopDown('elMenu3')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Links.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Gallery/ImageList.asp">
+    <img border="0" src="/images/website/Nav-Gallery.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Files/Downloads/">
+    <img border="0" src="/images/website/Nav-Downloads.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/NewAdditions.asp">
+    <img border="0" src="/images/website/Nav-NewAdditions.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Projects/ProjectList.asp">
+    <img border="0" src="/images/website/Nav-Project.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu7',event)" onMouseOut="HM_f_PopDown('elMenu7')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Ladder.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <img border="0" src="/images/website/Nav-Bottom.gif" WIDTH="150" HEIGHT="25"><br>
+    
+    <br>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_new">	<input type="hidden" name="cmd" value="_xclick">	<input type="hidden" name="business" value="e-mail-removed">	<input type="hidden" name="no_note" value="1">	<input type="hidden" name="currency_code" value="USD">	<input type="hidden" name="tax" value="0">	<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but04.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">	</form>
+    <br>
+    <a href="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/CBT.gif" border=0></a>
+	<br><br>
+    <A HREF="http://www.battlecorps.com" target="_new"><img src="/Images/Sites/Battlecorps.gif" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/b_fix_fanpro.png" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/cbt20.gif" border=0></a>
+    </td>
+    <td valign="top" align="left">
+    
+    <a NAME="TopOfPage"></a><br>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="Header">Hunters' Mech Yard</TD>
+  </TR>
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="ColumnHeader">
+    <TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0 WIDTH=100%>
+      <TR>
+        <TD>
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Company President: </TD>
+		    <TD CLASS="ColumnHeader"><A HREF="/Members/MemberProfile.asp?ID=272">Magermh</A></TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Planetary Location: </TD>
+		    <TD CLASS="ColumnHeader"><A CLASS="NewsLink" HREF="../Planets/PlanetInfo.asp?ID=1949">Terra Firma</A></TD>
+		  </TR>
+		</TABLE></TD>
+		<TD VALIGN="TOP" WIDTH=50% ALIGN="RIGHT">
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Date Founded: </TD>
+		    <TD CLASS="ColumnHeader">1/6/2003</TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Last Update: </TD>
+		    <TD CLASS="ColumnHeader">9/18/2004</TD>
+		  </TR>
+		</TABLE></TD>
+	  </TR>
+	</TABLE></TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=2>
+    <html>
+<head>
+<title>Hunters Mech' Yard</title
+</head>
+<!-- Written for learning html beginer 11\11\02 -->
+<body>
+<b><H2>Hunters' Mech Yard History</H2></b>
+<p>
+&nbsp; Recent events manipulated by the Word of Blake lead to the elimination of the Fists of Mokel on Terra Ferma. Triggered the Capollan government to defend itself by hiring mercenaries and destroy the rest of the Fist on Capolla. Now Capolla is faceing the extreme  difficulties rebuild the planet.<BR>
+ Word of Blake has the significant gratitude of the citizens of Terra Forma for liberating them from the  power hungry terrorists. Today Terra Ferma is still divided into many factions and the addition of the Word of Blake is only going to make things more complicated.<BR>
+<p>
+&nbsp; As for the Yard, we are smack in the middle of all the factionalism. As we are a grope of investors from Capolla made rich by our homes high amount of resources. We are part of the Davion faction and Independent Neutral faction on Copalla selling our ores to the Federated Suns. Trade with the Federated Suns helped secure our recognition.<BR>
+ Hear on Capolla most of the Yards administrative head quartos are housed.  As war is so common to this world we cooperate with Terra Ferma were our main factories have massed.<BR>
+<p>
+&nbsp;  How the Yard became located on Terra Ferma is really hard to explain. A Capollan miner related to the later rulers used families money and his investors money to free Capollaes mines by hiring a small mercenary unit of good reputation. With the liberated ores he sold to the Federated Suns he reinvest in his company and Capolla win grate faver and furtion.<BR>
+&nbsp; Amongst survives liberated at the mines our new Nobel found Felifious Bander the later owner of Bander Battlemech. Bander wished to retire after years of forced technical labor for the Fists of Mokel.<BR>
+&nbsp; Our Nobel made a gesture of kindness to the elder Felifious Bander, purchased the rights to Bander Battlemech. The fighting on Terra Ferma had destroyed most of Banders' mech factory so at the time it seem a useless peace of property rights.<BR>
+&nbsp; Also many of Banders technicians came asking their new company owner for work. So he clamed a captered factory the Fist of Mokel created to produce munitions and weapons. Capollaes new Nobel placed the factory in charge of the grope of bisness investors how helped hire the mercenaries.<BR>
+&nbsp;  The Mech Yard was burn. We gave the technicians good money for their work and sent a number of them to salvage some of the battle mechs the Fist left us. After all this our planetary lord discovered he had the legal right to the mech factory on Terra Ferma.<BR>
+<p>
+&nbsp; The Word of Blake eliminated the Fist of Madel on Terra Ferma at the request of Duke Benter of Eridani. After the fighting Word of Blake began rebuilding many spaceports and factories on Terra Ferma. This included the Mech factory. We had exclusive rights to these factories but our cleave owner weighted till Word of Blake was almost 
+finished with the factory then took them to Star League court. <BR>
+ Word of Blake was taken off guard by the move and there recent position in the Star League allowed us to take the factory away from them.<BR>
+&nbsp; As a settlement we ask the court to have the Word of Blake continue the role of keeping the peace. The Word of Blake offered a compromising tribute of profits and sales from the Mech Yard. Out Nobel expected this and accepted because the Cepellan faction was most aggressive on Terra Ferma.<BR>
+<p>
+&nbsp; Quick contracts made the Yard feel a boom in its attlemech industry on Capolla and Terra Ferma. And the sudden stability with Word of Blakes involvement coat the eyes of Wolfs' Dragoons. Wolfs' Dragoons sent a small detachment to Capolla and Terra Ferma to seek an audience with our new Nobility and inspect out factories. Word of Blake swore to stay neutral in the affair. When the Dragoons arrived the Cepellan faction made a hug attempt of espionage to our negotiations.<BR>
+&nbsp; The attempt failed and our Lord and company owner managed to meat with the Dragoons representative and explain our situation. The Dragoons then meet with Terra Ferma planetary administrative liaison for Word of Blake.<BR>
+&nbsp; She wasn't pleased to be involved. There was a big argument in the meeting. Then the Dragoons' left our world but we still don't know what was seid in-between the Word of Blake liaisons and the Wolfs' Dragoons representative.<BR>
+<p>
+&nbsp; The Yards home is very fragile. The Fedcom Civil
+war was the last time we had factional raiding where
+Capollas Davion faction split into two groups and began to bicker in crowds. Our Lord made a big effort to calm the two sides to prevent more death.<BR>
+<p>
+<b><H2>Factories & Industries</H2></b>
+<P>
+<I>Capolla </I><BR>
+&nbsp; Capolla factory is the newest and most moderin to be constructed. Using some of the best machines and machinests. This factory is unable to build light mechs but thay can build most of the heavy and medium mechs including a version of the Bandersnatch, Minetaur, Dark Knight, and deadly Judicator and Gorgan Assoult mechs.
+&nbsp; The Omnimechs are also produced hear consistes of the Hell Bender Omni mech, and Neptune Omnimech.  Other light and assault units have seen alittle prodution but have bin discontinued.<BR>
+&nbsp; A small weapons factory exist on Capolla witch can build munitions, standard lasers, and PPCs. And most resontly medium class Ultra, and LB-X Autocannons. Most other equipment is imported from veriest parts of the innersphere.<BR>
+&nbsp; As part of a lisons agerment we are capable of building light engines and injoy sales of this technoligy to other companies in the innersphere. The Mech Yard does sometimes subcontrate the engines to GM Black Well Industies to assist in there production of Maurader IIs.<BR>
+<P>
+<I>Terra Ferma</I><BR>
+&nbsp; The Yards Terra Ferma mech factory produces mechs under 80 tons. Mechs like the Reaver, Nymph, Recluse, Fire Lance, standard 
+ Bandersnatch, Minotaur, and the advanced version of the Dark Knight. The factory cann't produce heavier assoult mechs.
+&nbsp; Omnimechs produced at this factory are the Seeker, Tomahawk, and Hunter Omnimechs. We work very closely with the Word of Blake and it  isn't uncommen for the Yard to get into an argument with the Blakest. But because of the Blackests this is our most secure factory. There are still parts of the factory incomplet so most of these areas are off limits.<BR>
+<P>
+<I>Terra Ferma site B.</I><BR>
+&nbsp; Terra Ferma site B is pattly controlled by Work of Blake. It is a light factory isolated and consealed under Terra Fermas montines. We have little information of mechs' produced at this factory. The factory is in our name and the Yard reseaves payments for its output.<BR>
+<P>
+<I>Solaris7 the Hanger.</I><BR>
+&nbsp; The hanger on Solaris7 has become a second home for the Mech Yard. With good bisness walking time after time. This has made a booming market for the Yard and it keeps us well funded for our projects. The Solaris7 hanger is the new home of the Hunter design team and who love Solaris7s atmosphere of mech tinkering.
+<P>
+<I><B>Hyper Pulse Link Interupted........</B><BR>
+Cheeking Avalible Links........</I><BR>
+Links to Capolla and Terra Ferma terminated.<BR>
+<P>
+Link to news network.<BR>
+Little news.<BR>
+Comstar force landed on Capolla. Reports of heavy fighting by unknowns. Reports of the Capellan Confederation invalved in HPG attacks. Yard security at full alert.<BR>
+No, new news.<BR>
+</p>
+
+</body>
+</html>
+</TD>
+  </TR>
+</TABLE>
+<BR>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=6 CLASS="Header">BattleMechs</TD>
+  </TR>
+
+  <TR>
+    <TD CLASS="ColumnHeader">BattleMech Name</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Tonnage</TD>
+    <TD CLASS="ColumnHeader">Technology</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Level</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">TRO</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rvw</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=980');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=980')">
+    Basilisk-BSK-4L</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>20</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=957');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=957')">
+    Khan-KH1-N</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>20</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=979');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=979')">
+    Athena-ATH-7R</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>25</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=953');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=953')">
+    Reaver-RAV-R7A</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>30</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=962');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=962')">
+    Seeker "Sucher" Omnimech-SEK-O4</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>30</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3060</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=943');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=943')">
+    Black Scarab-SCR-4L</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>35</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=959');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=959')">
+    Scarab-SCR-3R</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>35</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=956');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=956')">
+    Tiger-SCR-T-M2</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>35</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>5</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=931');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=931')">
+    Aurora-AUR-X35</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>35</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=939');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=939')">
+    Scarab-SCR-2L</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>35</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=936');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=936')">
+    Avenger-ANG-3R</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>40</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=972');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=972')">
+    Nymph-NYM-8D</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>40</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=934');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=934')">
+    Tomahawk Omnimech-TM3-HO</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>45</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=963');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=963')">
+    Fire Blade-FBLD-5K</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>45</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=971');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=971')">
+    Nemesis-NMS-3S</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>50</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=941');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=941')">
+    Recluse-RC-S7</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>50</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=960');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=960')">
+    Recluse-RC-S5</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>50</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=945');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=945')">
+    Nemesis-NMS-4S</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>50</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=946');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=946')">
+    Hell Bender Omnimech-HEL-O-5</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>50</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=984');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=984')">
+    Ronin-RN1-K</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>50</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=952');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=952')">
+    Fire Lance-FLN-5V</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>55</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=935');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=935')">
+    Sungazer-SG2-R3A</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>55</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=973');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=973')">
+    Fire Lance-FLN-5CS</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>55</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=982');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=982')">
+    Phobus-PHB-4R</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>60</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=948');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=948')">
+    Dragon-DRG-7N</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>60</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=965');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=965')">
+    Rifleman-RFL-7D</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>60</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=937');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=937')">
+    Siberia Omnimech-SBR-O-3</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>65</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=951');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=951')">
+    Hunter Omnimech-HNT-O-2</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>65</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=944');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=944')">
+    Thunderbolt-TDR-9SS</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>65</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=983');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=983')">
+    Archer-ARC-2J</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>70</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+    <TD ALIGN="CENTER" NOWRAP>3060</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=932');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=932')">
+    Warhammer-WHM-6H</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>70</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+    <TD ALIGN="CENTER" NOWRAP>3025</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=966');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=966')">
+    Grasshopper-GHR-7S</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>70</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=981');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=981')">
+    Warhammer-WHM-S7</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>70</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=977');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=977')">
+    Belial-BEL-75E</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>75</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=967');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=967')">
+    Bandersnatch-BNDR-01D</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>75</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=961');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=961')">
+    Minotaur-MNT-4CS</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>75</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=985');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=985')">
+    Marauder-MAD-8E</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>75</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=949');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=949')">
+    Bandersnatch-BNDR-02B</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>75</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=958');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=958')">
+    Minotaur-MNT-4S</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>75</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=938');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=938')">
+    Neptune "Taifun" Omnimech-NP5-TO</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>75</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=969');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=969')">
+    Bandersnatch-BNDR-02C</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>75</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=978');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=978')">
+    Minotaur-MNT-X1</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>75</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3060</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=942');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=942')">
+    Medusa-MDS-5E</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>80</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=954');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=954')">
+    Dark Knight Omnimech-KNS-O-3</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>80</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3060</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=947');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=947')">
+    Dark Knight-KNS-6A</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>80</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2490');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2490')">
+    Balias-BLS-X-4</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>85</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=976');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=976')">
+    Stalker-STK-8K</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>85</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=975');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=975')">
+    Judicator-JDCT-3CM</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>90</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=970');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=970')">
+    Adjudicator-JDCT-A5D</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>90</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=955');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=955')">
+    Gorgon-GRG-950</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>95</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=940');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=940')">
+    Colossus-CL-P4-S</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>95</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=974');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=974')">
+    Saturn Omnimech-SAT-O-3</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>100</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=968');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=968')">
+    Sultan-SUL-3</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>100</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+</table>
+
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD CLASS="Header" COLSPAN=4>User Reviews</TD>
+  </TR>
+  <TR>
+    <TD CLASS="ColumnHeader">User</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rating</TD>
+    <TD CLASS="ColumnHeader" ALIGN="RIGHT">Posted</TD>
+    <TD CLASS="ColumnHeader" ALIGN="RIGHT">Updated</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=1271">PastaPunk</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>0</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>12/11/2003</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="MainRow">
+    <TD COLSPAN=4>I agree with Lars.  This armory is great.  It's good to see somebody who doesn't go nuts over ClanTech.  Some of these designs have real potential.</TD>
+  </TR>
+
+  <TR CLASS="AltRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=828">Lars</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>0</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>11/12/2003</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>11/12/2003</TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=4>An underappreciated armory, to say the least. Loads of overlooked quality designs wait at Hunter's Mech Yard to be reviewed. Easily one of the better armories on Solaris 7.<BR><BR>Hehe, but there isn't enough ER PPCs here for my tastes ;D</TD>
+  </TR>
+</TABLE>
+<BR>

@@ -1,0 +1,256 @@
+SOURCE: http://solaris7.com:80/ships/shipinfo.asp?ID=641
+WAYBACK CAPTURE: 20010531235751
+FILE: pages/solaris7/s7_old_ships_641.html
+TITLE: FURY Class Jumpship
+
+|
+FURY Class Jumpship |
+|
+Basic Information |
+Designer: |
+e-mail-removed |
+Tech: |
+Standard |
+Introduced: |
+2750 |
+Mass: |
+300000 tons |
+Length: |
+400 meters |
+Width: |
+200 meters |
+Height: |
+150 meters |
+Sail Diameter: |
+1000 meters |
+Fuel: |
+140 tons |
+Tons/Burn-day: |
+12 |
+Station-keeping thrust: |
+3 |
+Sail Integrity: |
+4 |
+KF Drive Integrity: |
+6 |
+Heat Sinks: |
+10000 |
+Structural Integrity: |
+10 |
+Dropship Capacity: |
+10 |
+Grav Deck: |
+4 |
+Escape Pods: |
+10 |
+Life Boats: |
+10 |
+Crew: |
+10 |
+Armor |
+Fore: |
+20 |
+Fore-Sides: |
+20 |
+Aft-Sides: |
+20 |
+Aft: |
+20 |
+|
+Cargo: 1000 tons |
+Bay 1: |
+Cargo
+(3)
+|
+1 Door(s) |
+Bay 2: |
+Passenger Quarters
+(1)
+|
+0 Door(s) |
+Bay 3: |
+BattleMechs
+(10)
+|
+1 Door(s) |
+|
+|
+Weapons |
+Range Values |
+Qty |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+1 |
+Nose |
+PPC |
+15 |
+- |
+- |
+- |
+- |
+- |
+1 |
+Nose |
+PPC |
+15 |
+- |
+- |
+- |
+- |
+- |
+1 |
+Nose |
+PPC |
+15 |
+2 |
+2 |
+2 |
+- |
+- |
+1 |
+Nose |
+PPC |
+15 |
+2 |
+2 |
+2 |
+- |
+- |
+1 |
+FL |
+Laser |
+34 |
+- |
+- |
+- |
+- |
+- |
+1 |
+FL |
+Laser |
+34 |
+3 |
+3 |
+2 |
+- |
+- |
+1 |
+FR |
+Laser |
+34 |
+- |
+- |
+- |
+- |
+- |
+1 |
+FR |
+Laser |
+34 |
+3 |
+3 |
+2 |
+- |
+- |
+1 |
+LBS |
+Laser |
+34 |
+- |
+- |
+- |
+- |
+- |
+1 |
+LBS |
+Laser |
+34 |
+3 |
+3 |
+2 |
+- |
+- |
+1 |
+RBS |
+Laser |
+34 |
+- |
+- |
+- |
+- |
+- |
+1 |
+RBS |
+Laser |
+34 |
+3 |
+3 |
+2 |
+- |
+- |
+1 |
+AL |
+Laser |
+34 |
+3 |
+3 |
+2 |
+- |
+- |
+1 |
+AL |
+Laser |
+34 |
+3 |
+3 |
+2 |
+- |
+- |
+1 |
+AR |
+Laser |
+34 |
+3 |
+3 |
+- |
+- |
+- |
+1 |
+AR |
+Laser |
+34 |
+3 |
+3 |
+2 |
+- |
+- |
+Armament |
+2 PP'C
+6 ER Large Lasers |
+|
+Notes |
+The FURY Dropshipis the latest creation
+of Black Talon shipyards. This
+spacecraft was already in the works
+prior to the clan invasion. |
+History |
+new ship. |
+Warrior Reviews |
+Post Review |
+|
+sam_sloan
+2/6/2001 6:10:04 PM |
+|
+|
+the date is 3050 |
+|
+|
+|
+Overall Rating
+|

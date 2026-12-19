@@ -1,0 +1,231 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2833
+WAYBACK CAPTURE: 20050822101839
+FILE: pages/solaris7/s7_design_battlemech_2833.html
+TITLE: Seraphim SEP-1-AL
+
+Seraphim - SEP-1-AL : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2833
+MONDAY, NOVEMBER 15, 2004
+UPDATE: 1/31/2005
+123 DOWNLOADS
+Seraphim SEP-1-AL |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+90 Tons |
+Designer: |
+Santander |
+Armory: |
+Abakar Unlimited |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE MAY 10, 3031 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 270 |
+14.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+3 MP |
+Standard Heat Sinks: |
+22  |
+12T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+9 |
+14.5 |
+Head |
+3 |
+9 |
+Center Torso |
+29 |
+31/10 |
+L/R Torso |
+19 |
+28/8 |
+L/R Arm |
+15 |
+26 |
+L/R Leg |
+19 |
+29 |
+|
+Standard |
+Battle Value: |
+1443 |
+|
+C-Bill Cost: |
+8,290,460 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+PPC |
+LT |
+3 |
+7 |
+1 |
+Large Laser |
+RT |
+2 |
+5 |
+1 |
+LRM-15 |
+RT |
+3 |
+7 |
+2 |
+Ammo (LRM-15) 8 |
+RT |
+2 |
+2 |
+1 |
+SRM-4 |
+H |
+1 |
+2 |
+1 |
+SRM-4 |
+LT |
+1 |
+2 |
+1 |
+Ammo (SRM-4) 25 |
+CT |
+1 |
+1 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+2 |
+1 |
+Jump Jets |
+LT |
+1 |
+2 |
+1 |
+Jump Jets |
+RT |
+1 |
+2 |
+1 |
+Heat Sink |
+LL |
+1 |
+1 |
+1 |
+Heat Sink |
+RL |
+1 |
+1 |
+6 |
+Heat Sink |
+LT |
+6 |
+6 |
+4 |
+Heat Sink |
+RT |
+4 |
+4 |
+|
+Totals |
+|
+30 |
+34 |
+|
+Overview: |
+The SEP-1-AL Seraphim is by far one of the most powerful units that Abakar Unlimited has ever produced. Manafactured on the planet Colmar, deep in the Lyran Alliance prior to the Jade Falcon invasion of that world in August of 3050 the Seraphim is unfortunatly no longer in active production. The machine nonetheless saw a nineteen year production run, sending some 475 SEP-1-AL's throughout Davion and Steiner space. Of these, roughly half have been destroyed in combat against the Clans or in various regional wars and the rest were upgraded using recovered technology into the SEP-2-AL variant.
+Mobile for it's behemoth 90 ton weight thanks to massive jump jets, the Seraphim took it's name from it's angellic knight-in-armour physical styling and the massive wing-like structures upon the machine's rear torsos that mount two of the jets themselves and a considerable amount of the Seraphim's twenty-two heat sinks. This arrangement provides not only an asthetically pleasing look but permits more air to heat-sink contact, itself giving a 4% improvement in heat dissipitation abilities. The huge wings are also slightly moveable themselves, providing improved aerodynamics and jet control.
+Of further note is that the SEP-1-AL Seraphim was the first of then Abakar Limited's Warhost series of Battlemechs and is widely considered to have been the most powerful. This is somehow appropriate considering that in the mythology from which it takes it's name, Seraphim were the bearers of fire and the princes of Heaven. In the Inner Sphere, the Seraphim leads the Warhost series into battle.
+|
+Capabilities: |
+In the design of the Seraphim, Shateri-Al Abakar intended to create a machine that could successfuly duel with any heavy or assault mech in the Inner Sphere. His time upon Solaris taught him that three things were paramount in dealing with an enemy mech of that size. The first was the mobility to harass the enemy and stay out of range of it's most powerful close range weaponry, meaning that his design would be required to be either very fleet of foot or mount jump jets. Unfortunatly, the sheer size of the Seraphim ment that an engine capable of moving it at high speeds would be incredibly heavy and Al-Abakar wanted to make certian that he would have the kind of space he needed to guarantee the weapons loadout the he evisioned. To this end, he chose to reduce the Seraphim's overall ground speed in favor of making it jump-capable. In a similar thought as the designer of the rare Highlander Battlemech, Al-Abakar knew that pilots could not resist the urge of utilizing such a huge machine in Death-From-Above attacks and sought to provide a means of control that would permit pilots to do so, eventually developing the huge 'wings' that give the Seraphim it's look and name. Adjustable, these would provide some aerodynamic direction as well as permitting the swivelling of the actual jets, thereby letting the Seraphim come crashing down with all of it's massive weight onto an unlucky target.
+Secondly, he learned that heavy armour was the key to survival as assault mechs are simply not capable of the kind of speed required to perform effective weapons evasion. With this thought in view he armored the Seraphim with a full fourteen and a half tons of Durallex Heavy Weave, protection equal or superior to any 'mech of the day with the exception of the AS7-D Atlas and BNC-3E Banshee. Thickly layered upon the Seraphim's internal structure, these fourteen and a half tons were capable of resisting the most powerful weapons of the day to any one location without a breach.
+Lastly, Al-Abakar learned that weapon mix was everything. A machine had to be able to manuver to evade the opponent's most powerful and often short ranged weaponry, survive what hits it took and return fire with accuracy and power. To this end he chose three common and powerful weapons as the Seraphim's primary weapons. They consisted of a heavy Donal Particle Projector cannon, mounted high up in the left torso, a Coventry Star Fire Fifteen Rack LRM System mounted opposite the Donal in the right and a Thunderbolt A5M Large Laser. The Thunderbolt A5M caused Al-Abakar and his team a considerable amount of headache in selecting a location as he wished to leave the Seraphim's hands free for close combat. Eventually, he settled upon a right torso mounting with the fifteen long range missile tube surrounding the Thunderbolt's emission assembly. Togeather, these three weapons worked with the Seraphim's Jump Jets to savage an opponent at all ranges, always staying one step out of their reach with the 'mech's 22 heat sinks letting it keep up a good rate of fire even whilst on the move.
+Secondary weapons consisted of a pair of Holly Quad-Four Short Range Missile racks, one mounted beneath the Donal PPC in the left torso and one directly beneath the pilot's feet in the head. Themselves backed up by a pair of Defiance B3M Medium Lasers in the arms, they served to locate breaches made by the heavier weaponry as opponents closed. Indeed, it was not uncommon for a mech to be so full of holes by the time it finally cornered the Seraphim that it was easy prey for the short range missiles and laser array.
+Finally, the placement of the Seraphim's weaponry is worth a second look. Because all systems with the exception of the two medium lasers are located within the torso the giant machine's hands and feet are left free for physical combat -- themselves capable of crushing a smaller 'mech outright.
+|
+Configuration / Variants: |
+A fairly rare 'mech, the Seraphim has no official variants except for the SEP-2-AL which utilizes recovered technology to improve the Battlemech's capabilities. This particular variant is most often called the Golden Seraph, however.
+|
+Battle History: |
+The SEP-1-AL Seraphim saw combat throughout the Steiner-Jade Falcon front, suffering heavy losses there. Whilst the Seraphim was not capable of standing up in combat against Clan machines of similar weight it did prove effective against some medium and heavy-weight machines. There are no noted Seraphim pilots.
+|
+Deployment: |
+The Seraphim saw action mostly with the Lyran Guards against Clan Jade Falcon. It is not currently in use, all surviving units having since been upgraded to the SEP-2-AL Model.
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+11/26/2004 |
+|
+Another nice job done with your usual dual SRM-4.
+A welcome addition to any Steiner force (probably too heavy for anyone else) but one that could show the other Houses that you can be heavy, mobile and still have some punch. |
+Cypher Himura |
+0 |
+11/15/2004 |
+|
+And the famed Akabar Unimited returns. Fantastic job of the Seraphim. I hope to see your other angelic designs return soon. |
+Knightmare |
+0 |
+11/15/2004 |
+|
+So I waited to see what all the fuss was about and I wasn't disappointed. Great work here. The fluff is top notch and the concept a pleasure to read. Lovely job...a welcomed addition to S7.
+cheers |
+|

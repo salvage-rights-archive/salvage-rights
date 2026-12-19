@@ -1,0 +1,206 @@
+SOURCE: http://www.solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18807
+WAYBACK CAPTURE: 20140113080218
+FILE: pages/solaris7/s7_design_battlemech_18807.html
+TITLE: Bushido BDO-1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18807
+SATURDAY, JANUARY 11, 2014
+108 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18807 ]
+Bushido BDO-1
+Level: Custom Level 1 / 2750
+Era [Rules]: Age of War/Star League [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 75 Tons
+Designer: Einherjar
+Armory: TRO: Infamous (Pirate 'Mechs)
+Bushido SSW (Solaris Skunk Werks) File
+Bushido BDO-1
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+2750 |
+Earliest Production Year: |
+2470 |
+Extinct By: |
+Never |
+Chassis: |
+Unknown Standard |
+Power Plant: |
+Unknown 300 Fusion Engine |
+Cruising Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Unknown Standard Armor |
+Armament: |
+2 Large Lasers |
+2 SRM-6s |
+2 Medium Lasers |
+Manufacturer: |
+Unknown |
+Primary Factory: |
+Unknown |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+Overview
+For Cowboy's design contest.
+What better way to die than charging forth to striking range of your enemy?
+Dangerous when within physical range, and the twin LL's to scare others while at a distance. Again, probably not especially dangerous to a skilled pilot, but a challenge, not matter what.
+Technology Base: |
+Inner Sphere |
+75.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+6,419,000 C-Bills |
+BV2: |
+1,466 |
+Tech Rating/Era Availability: |
+D/D-E-D |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+7.50 |
+Engine: |
+300 |
+Fusion Engine |
+19.00 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+18 - Single (12 in engine) |
+8.00 |
+Heat Sink Locations: 3 LT, 3 RT |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+231 points - Standard Armor |
+14.50 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+23 |
+35 |
+Center Torso (rear): |
+|
+11 |
+R/L Torso: |
+16 |
+24 |
+R/L Torso (rear): |
+|
+8 |
+R/L Arm: |
+12 |
+24 |
+R/L Leg: |
+16 |
+32 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Large Laser |
+RT |
+8 |
+2 |
+5.00 |
+Medium Laser |
+RT |
+3 |
+1 |
+1.00 |
+SRM-6 |
+RT |
+4 |
+2 |
+3.00 |
+Large Laser |
+LT |
+8 |
+2 |
+5.00 |
+Medium Laser |
+LT |
+3 |
+1 |
+1.00 |
+SRM-6 |
+LT |
+4 |
+2 |
+3.00 |
+@SRM-6 (15) |
+CT |
+-- |
+1 |
+1.00 |
+@SRM-6 (Inferno) (15) |
+CT |
+-- |
+1 |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 8 |
+Points: 15 |
+4 |
+2 |
+2 |
+0 |
+0 |
+3 |
+0 |
+Structure: 6 |
+|
+Special Abilities: SRCH, ES, SEAL, SOA, SRM 1/1/0 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+1/12/2014
+Headhunter
+While I've never liked the range of Large Lasers, I do like their reliability. In the hands of a skilled or even smartly aggressive pilot, this would send many damage-conscious warriors of the age scattering! Good job.
+1/12/2014
+Ice Hellion
+I think it would work well in that area.
+With decent speed and good firepower that increases as it gets closer to its opponents.
+Design Updated on 1/11/2014 7:24:28 PM

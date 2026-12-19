@@ -1,0 +1,238 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=449
+WAYBACK CAPTURE: 20050904094747
+FILE: pages/solaris7/s7_design_battlemech_449.html
+TITLE: Mauler MAL-2R
+
+Mauler - MAL-2R : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #449
+WEDNESDAY, OCTOBER 27, 2004
+UPDATE: 10/30/2004
+56 DOWNLOADS
+Mauler MAL-2R |
+Level: |
+Custom Level 2 / 3055 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+90 Tons |
+Designer: |
+Cypher Himura |
+Armory: |
+Apharmd Industries |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+BATTLEROM IMAGE DECEMBER 28, 3055 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 270 |
+14.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+16 [32] |
+6T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+9 |
+16.5 |
+Head |
+3 |
+9 |
+Center Torso |
+29 |
+41/14 |
+L/R Torso |
+19 |
+27/9 |
+L/R Arm |
+15 |
+28 |
+L/R Leg |
+19 |
+36 |
+|
+Standard |
+Battle Value: |
+1651 |
+|
+C-Bill Cost: |
+10,047,200 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Double Heat Sink |
+LA |
+6 |
+2 |
+1 |
+ER Large Laser |
+LA |
+2 |
+5 |
+2 |
+Double Heat Sink |
+RA |
+6 |
+2 |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+LRM-15 |
+LT |
+3 |
+7 |
+1 |
+Artemis IV FCS |
+LT |
+1 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+2 |
+Medium Laser |
+LT |
+2 |
+2 |
+2 |
+Ammo (LRM-15) 8 |
+LT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+2 |
+Medium Laser |
+CT |
+2 |
+2 |
+1 |
+C3 Slave |
+H |
+1 |
+1 |
+1 |
+LRM-15 |
+RT |
+3 |
+7 |
+1 |
+Artemis IV FCS |
+RT |
+1 |
+1 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+2 |
+Medium Laser |
+RT |
+2 |
+2 |
+2 |
+Ammo (LRM-15) 8 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+43 |
+38 |
+|
+Overview: |
+The Mauler is the Federated Commonwealth code name for an assault 'Mech the DCMS has just begun testing at the proving grounds of Luthien Armor Works. The Draconis Combine has maintained high security around the project, and all available information about the design has been culled from unconfirmed reports, speculation and analysis.
+According to the most recent intelligence, the Mauler is a slow but advanced design that features an extra-light engine, ferro-fibrous armor, and double heat sinks. Several prototypes have been observed, but no one has yet been able to perform a detailed study of the 'Mech. In early 3054, Apharmd Ind was able to acquire more detailed information and noticed a perfect opportunity to correct the flaws found in the MAL-1R model and cut costs down in the process.
+|
+Capabilities: |
+While the MAL-1R is no doubt an advanced design, the design was noticed to be sorely lacking armor and heat efficency. The light, but expensive extralight engine further reduced the life expectancy of the assault mech.Having sneakily 'acquired' one off the DCMS, A.I. technical crews promptly stripped the mech down to its bare bones and decided on what they could do to improve this lacklustre design.
+Firstly, a heavy but sturdy GM 270 engine was installed, giving the Mauler a longer lifespan on the field. The ER large lasers and Shigunga LRM racks were kept, with a minor addition of Artemis IV FCSs to the LRM racks. However, the AC 2 weres promptly dumped and the mass and space spared were used for the installation of traditional armor and the newest piece of equipment from the DCMS, a C3-slave unit. As a result, armor coverage is superior to the original design.
+As a after-thought, A.I. techincal crews decided to install 6 medium lasers to compensate for the loss of the autocannons. While this addition inadvertedly bumps the heat burden of the Mauler, the crews felt that only in a desperate situation would mechwarriors fire all 6 lasers.
+|
+Configuration / Variants: |
+A variant of the MAL-2R, the MAL-2D will feature the inclusion of the more reliable triple strength myomers. In addition to the myomers, the 2D will feature hand actuators to allow the mechwarrior to benefit from the TSM implants. |
+Battle History: |
+None |
+Deployment: |
+While Luthein Armor Works is expected to be given the full schematics as a gesture of goodwill, the schematics have been edited to factor in probable Kuritan weapon manufacturer choices L.A.W. might choose. In return for the assistance, Apharmd Ind is expected to be allowed to produce some MAL-2Rs for its own purposes. The DCMS is expected to see the MAL-2R once L.A.W. retools its Mauler line to produce this sturdier model. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+OdMagnus |
+0 |
+10/30/2004 |
+|
+Nice version. Higher survivability with the sacrifices made in the right places an a close-range firepower upgrade as well. Really nice job. |
+Quetzalcoatl |
+0 |
+10/28/2004 |
+|
+Wouldn't a Mauler with hands just be a Hatamoto? ;) |
+Ice Hellion |
+0 |
+10/27/2004 |
+|
+Another promising change for the Mauler.
+Even if it is quicker, better protected and have a really decent firepower at close range, I will miss the AC/2.
+On the other hand, the TSM variant is really appealing. |
+Warhawk |
+0 |
+10/27/2004 |
+|
+The one variant would be a truly strange sight indeed. Hands on a Mauler!
+An interesting upgrade to say the least. |
+|

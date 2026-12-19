@@ -1,0 +1,193 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3233
+WAYBACK CAPTURE: 20050908050732
+FILE: pages/solaris7/s7_design_battlemech_3233.html
+TITLE: Disciple CHM-1
+
+Disciple - CHM-1 : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3233
+THURSDAY, MARCH 17, 2005
+UPDATE: 3/17/2005
+67 DOWNLOADS
+Disciple CHM-1 |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+80 Tons |
+Designer: |
+James the Dark |
+Armory: |
+Cuthbert Commonality Defence Force |
+BMI (BattleMech Designer) File |
+Faction Availability |
+|
+Taurian Concordat |
+Periphery |
+|
+BATTLEROM IMAGE AUGUST 17, 2746 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 320 |
+22.5T |
+Gyro: |
+Standard |
+4T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+4 MP |
+Standard Heat Sinks: |
+14  |
+4T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+8 |
+14.5 |
+Head |
+3 |
+9 |
+Center Torso |
+25 |
+35/12 |
+L/R Torso |
+17 |
+24/8 |
+L/R Arm |
+13 |
+24 |
+L/R Leg |
+17 |
+32 |
+|
+Standard |
+Battle Value: |
+1242 |
+|
+C-Bill Cost: |
+7,961,521 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Autocannon/10 |
+LA |
+7 |
+12 |
+2 |
+Ammo (Autocannon/10) 10 |
+LA |
+2 |
+2 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Medium Laser |
+H |
+1 |
+1 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+1 |
+SRM-4 |
+RA |
+1 |
+2 |
+1 |
+Ammo (SRM-4) 25 |
+RA |
+1 |
+1 |
+1 |
+Jump Jets |
+LT |
+1 |
+1 |
+2 |
+Jump Jets |
+CT |
+2 |
+2 |
+1 |
+Jump Jets |
+RT |
+1 |
+1 |
+1 |
+Heat Sink |
+LL |
+1 |
+1 |
+1 |
+Heat Sink |
+RL |
+1 |
+1 |
+|
+Totals |
+|
+20 |
+24 |
+|
+Overview: |
+The Commonality's golden age coincided with the dying years of the Star League. Five years after the wars ended, the new and unified Cuthbert Commonality, under the rule of the three houses Vanosza, Cuthbert and Nietzsche. With the people finally fully behind the government, the policies of the Commonality changed from isolationist to developmentalist, and Commonality gold became the currency exchanged for technological advancement. In sending a Dragonfly full of gold to House Cameron, Cuthbert secured the rights to the most advanced technologies available to the human universe. A scientific exchange programme was put into place, and technicians from throughout the Inner Sphere flooded into the Ring Worlds. During this brief but bountiful technological renaissance, the standard of living in the Ring Worlds improved from late twentieth century to early Terran Hegemony.
+With the vastly improved production facilities that this renaissance bore, Cuthbert found itself able to produce the largest chassis yet, to create the most fearsome of the lords of the battlefield. |
+Capabilities: |
+The Disciple programme, to create an Assault Class Battlemech, was based heavily on the Federated Suns' Victor Battlemech. It was a heavy autocannon backed up by lasers and a limited missile tube, and an impressive jump capability. Therein lies the end of similarity. The 100mm, 10-class Autocannon is placed in the 'Mech's left arm, leaving the right hand free for physical attacks, which is a plus for the usually right handed Mechwarriors who pilot the machine. The heavy jump jets are also located in a center out formation, ensuring that the design will never lose too much of its jump capability at one time.
+As well, with the lighter autocannon, the Disciple is able to target opponents that are well outside the Victor's 300 meter operable range. Even more important, the Disciple carries ever more armor, an impressive 14 tonnes. This vastly outclasses the Victor, which has as little as eight and a half tonnes of armor to protect it. A trio of medium lasers provides close support for its autocannon and missile launcher, and gives it a high measure of independance for its missions. Some Mechwarriors may complain that its autocannon is far too ammunition dependant, and they are right to do so. Nietzsche's attempts to create a Particle Cannon based variant hit a stumbling block when all of Nietzsche's capacitor development laboratories were destroyed in a freak storm. The plan to create a standard variant was scrapped.
+|
+Configuration / Variants: |
+Although the Commonality could not consistently create their desired variant, the CHM-2, whenever Star League Particle Cannon could be aquired, one of the existing chassis was refitted to take advantage of the weaponry. The CHM-2 replaces the 100mm autocannon with either an Ostmann Industrie Particle Cannon, or a Cambridge Laboratories ER PPC. The heatsink count is increased from 14 to 21, which is sufficient even for the extremely heat-intensive ER model of the Particle Cannon. No other changes are made to the design.
+|
+Battle History: |
+The Disciple was born into an age of relative peace and prosparity, but there was enough discord to blooden the chassis. When the relationship between the Commonality and the Hegemony became public, the Taurian Concordat launched a series of raids on the Ring Worlds. The actions were not overly severe, but the struggle caused a large amount of dismay amongst the populace. The Disciples, pulled into the struggle despite Cuthbert's best efforts to keep them out of the action, found themselves battling the Taurians on Gateway. As the Taurians were not skilled in offensive actions, they eventually retreated, but relations remained frosty between the two nations for decades.
+The next time that war arrived was the Tortugan Incursion. The pirates of the Tortuga Dominions swept into the Spur and began pressing the local forces back across the planet Gateway. The Seventh Vanoszan nogant, with a strong dilance of Disciples, pushed the pirates out of the Ring Worlds. The fighting, which went on for years, crossed the Void several times as the pirates found new ways to infiltrate the Ring Worlds. After five years, the Seventh managed to push the pirates out of the Spur, and out of the domain of the Commonality. While raiding actions by the Tortugans continued for more than two centuries after the incursion, they never again gained a foothold on Commonality worlds.
+Notable Personage:
+Captain Logan Hauser: Husband to Emmanuel, Logan was given the unpleasant duty of routing the Tortugans from the Spur, which was twice again as unpleasant with the discovery of his wife's brutally beaten visage in the Holstein spaceport. Hauser made an oath to eradicate the Pirates, and were it not for the actions of both his loyal but thoughtful subordinates, he would have gotten himself killed trying. Placing himself in the vanguard of every forward thrust into the Tortugan's proferred territory, and was remarked as one of the most dangerous men to ever pilot a 'Mech. It is often said that the war would not end until Hauser said so, and in many ways it was true. Hauser's tireless efforts both bloodied and disheartened the pirates. When he finally removed the pirates from his home, his children convinced him to return home. After the Incursion ended, Hauser retired to raise his children alone.
+Sargeant Matilda Doyle: Doyle, in her family 'Mech, the Voidwalker, is accredited with the most Battlemech kills of any member of the 3rd Cuthbert Rangers Nagant. Her 'Mech, which was passed down in her family for hundreds of years, was still in near-perfect working order when the Star League collapsed and the Succession Wars came and passed. Doyle's Voidwalker, a CHM-2 Disciple outfitted with a Star League era ER PPC, was noted to have killed more than two hundred Battlemechs during her fights with the Taurian Concordat, and later with the Capellan Confederation. When she completed her ten year stay in the Inner Sphere, she returned to the Ring Worlds with a full Capellan Citizenship, giving all members of the Hauser line free travel into the Confederation, and laying the groundworks for the great Trinity Alliance that would occur not long after her retirement.
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+3/21/2005 |
+|
+A longer reach and more armor but it is behind its parent the Victor in terms of close range firepower. If the pilot makes no mistakes, the Disciple is clearly superior but if there is only one false move and the Victor gets in range.
+As always the fluff is great. It is nice someone putting so much effort in what he is doing. |
+|

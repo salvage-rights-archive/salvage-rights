@@ -1,0 +1,302 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6276
+WAYBACK CAPTURE: 20071012224953
+FILE: pages/solaris7/s7_design_battlemech_6276.html
+TITLE: Samak SM-3X
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #6276
+FRIDAY, JUNE 02, 2006
+176 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6276]
+|
+Samak SM-3X |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Samak |
+Armory: |
+PyroTechNix Skunk Works |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+All Factions |
+Tags |
+Samak |
+assault |
+Redneck |
+LB-20X |
+|
+BATTLEROM IMAGE MAY 10, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Samak SM-3X |
+Tech: |
+Inner Sphere / 3067 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+100 tons |
+Chassis: |
+Standard |
+Power Plant: |
+300 Light Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+1 Flamer
+1 LB 20-X AC
+2 PPCs
+4 SRM 2s
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+After the FedCom war, most arms companies were busy filling orders for the depleted militaries.   The MechJocks of Solaris VII however, were screaming for a new design, or atleast new mechs.   PyroTechNix Skunk Works   decided to answer them with an odd mech that had been kicking around in PyroTechNix computer for several years.   Slightly modified for the arena, it made quite a splash when first released.
+Named for the early 21st Century Redneck Philsopher, the Samak was an odd mech that had an odd history.   Originally built with ERPPCs and extra heat sinks, a targeting computer was added when PSW accidentally obtained a shipment ment for Kallon industries.   This required that several heatsinks and medium lasers be removed.   The trade off was an even more acurate representation of its namesake, known as an expert shot with both a rifle and shotgun.   The rifle is represented by twin PPCs, one in each side torso, and the shotgun by a massive LB-20 in the left arm.
+Because he was known as a firebug, PSW included a flamer in the right arm, along with 3 SRM-2 packs, fed by 2 tons of ammo, normally 1 ton of standard, and one of inferno rounds.
+All this weaponry aside, the Samak does have some quirks that PSW has yet to work out, although all produced are still under warrenty.   One of the main problems is that the shoulder actuators tend to fail on a semi-regular basis.   There is also a problem someplace with the neurohelmet input, as the Samak has a habit of tripping over its own feet on occasion.   A third "design flaw" is that it is taller than most mechs, and pilots have a habit of "bumping their heads" on things.
+So far, just under a dozen Samaks have been produced, leading one Solaris source to quip "More than one Samak, God help us all"
+Capabilities:
+Big, slow, well armoured, and able to able to hit what it is shooting at, the Samak is much like its ancient Namesake.   Carrying a full 19.5 tons of standard armour, the Samak mounts its full armour capacity.   Its main armourment a pair of torso mounted PPCs, backed up by a LB-20 for close range.   The LB is fed by 3 tons of ammo, and the 4 SRMS by 2 tons.   While this creates a very ammo dependant mech, the Samak lacks CASE.   This has caused some complaints, but the thickness of armour, and the fact that it can normally overwhelm opponets fairly fast is seen as an advantage.   Besides, records show that will the original Samak could take a hit, once he went down, he went down hard.
+Speed is only average for the class, athough as it is built for the Arena, it is a non-factor.   The TC helps place shots where they are needed, and helps give the Samak that "Redneck-backwoods shootin' ability"
+Battle History:
+Having just arrived on Solaris, the Samak has created quite a stir with a surprising string of victories.   First was a fight that brought alot of laughs and alot of money to both sides, when Bubba Ray and his Ultimate Squirrel Gun met Dewayne and the Samak.   Billed the "Family Fued" as they were distant realatives (But then again, isn't everybody from the Outworlds Alliance?) the USG gave a good showing of itself, but speed is no match for raw destruciton, and the match went to the Samak.   After that, everybody had to have one.
+Variants:
+The only variant designed is the orginal without the TC.   it features twin medium lasers and more heat sinks.
+Notable 'Mechs & MechWarriors:
+Dewayne McGraw:   A pilot for the Red Barn Stables Dewayne gave up a Munch Munch to pilot the new Samak.   Why he did so was a mystery, untill it became known that he was a member of the Cult of Samak, a small religous movement in the Outworlds Alliance that studies the teachings of History's Greatest Redneck.
+Deployment
+Because it was built by PyroTechNix Skunk Works, the Samak is available to all.
+Type/Model: |
+Samak SM-3X |
+Mass: |
+100 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+152 pts Standard |
+0 |
+10.00 |
+Engine: |
+300 Light |
+10 |
+14.50 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+15 Double [30] |
+9 |
+5.00 |
+(Heat Sink Loc: 3 RA)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+307 pts Standard |
+0 |
+19.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+31 |
+46 |
+|
+Center Torso (Rear): |
+|
+16 |
+|
+L/R Side Torso: |
+21 |
+32/32 |
+|
+L/R Side Torso (Rear): |
+|
+10/10 |
+|
+L/R Arm: |
+17 |
+34/34 |
+|
+L/R Leg: |
+21 |
+42/42 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Flamer |
+RA |
+3 |
+|
+1 |
+1.00 |
+1 LB 20-X AC |
+LA |
+6 |
+15 |
+14 |
+17.00 |
+(Ammo Loc: 3 LT)
+1 PPC |
+RT |
+10 |
+|
+3 |
+7.00 |
+1 PPC |
+LT |
+10 |
+|
+3 |
+7.00 |
+1 SRM 2 |
+LT |
+2 |
+100 |
+3 |
+3.00 |
+(Ammo Loc: 2 LT)
+2 SRM 2s |
+CT |
+4 |
+|
+2 |
+2.00 |
+1 SRM 2 |
+HD |
+2 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+RT |
+|
+|
+7 |
+7.00 |
+TOTALS: |
+|
+37 |
+|
+74 |
+100.00 |
+Crits & Tons Left: |
+|
+|
+|
+4 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+18,393,000 C-Bills |
+Battle Value: |
+1,670 |
+Cost per BV: |
+11,013.77 |
+Weapon Value: |
+2,949 / 2,949 (Ratio = 1.77 / 1.77) |
+Damage Factors:     |
+SRDmg = 36; MRDmg = 24; LRDmg = 7 |
+BattleForce2: |
+MP: 3,    Armor/Structure: 8/6 |
+|
+Damage PB/M/L: 6/4/2,    Overheat: 1 |
+|
+Class: MA,    Point Value: 17 |
+Created with HeavyMetal Pro
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Iron Wolf |
+0 |
+6/6/2006 |
+|
+This is funny as hell. nice work.
+... cult of samak!? where can I sign up! |
+Ironraven |
+0 |
+6/3/2006 |
+|
+The only thing missing is the banjo. :) |
+Lord Cain |
+5 |
+6/2/2006 |
+|
+Rednecks...I served with a couple of rednecks. When it came to the tech they were lost in space, when it came time to fight they were asking ME if THEY got to go HUNTING too. Everything has its own place. |
+Knightmare |
+0 |
+6/2/2006 |
+|
+Best line: "Besides, records show that will the original Samak could take a hit, once he went down, he went down hard." Well done Samak. A funny read, and nicely built (especially with the quirks!) Great work.
+cheers |
+Prometheus Fire |
+5 |
+6/2/2006 |
+|
+I don't know alot about Rednecks (i'm a city slicker myself) but this fluff is great! If I were a Redneck...I'd have a rusty Samak parked on my lawn.... |
+Warhawk |
+0 |
+6/2/2006 |
+|
+Pretty funny stuff there Samak. Nice to see that there are other self-avowed rednecks out there also. (yes, yes that was a big word, but I am an educated Redneck myself) |
+Gauntlet |
+0 |
+6/2/2006 |
+|
+Heh, okay, I have to say it. This was a good read. I'd have to say, you nailed it quite well! Bravo Samak! |
+|

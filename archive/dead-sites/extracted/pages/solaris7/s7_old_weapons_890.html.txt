@@ -1,0 +1,61 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=890
+WAYBACK CAPTURE: 20001120112600
+FILE: pages/solaris7/s7_old_weapons_890.html
+TITLE: "Amber" Missile Ammo
+
+|
+Custom Weaponry |
+"Amber" Missile Ammo |
+BattleMech |
+|
+Amber Missiles were developed by the Inner Sphere to counter act the advantages of Battle Armor (specifically Elementals). Amber warheads can fit into any missile launcher (i.e. Streak, LRM, SRM). Use the standard specifications for the launcher used (range, ammo, tonnage, criticals, etc.). The "Amber" is really a fast drying cement that can encase battle armor. When firing, roll normally. The battle armor and the hex they currently occupy will be flooded with the cement, this will even work on jumping targets. For puposes of damage each amber missile does 5 points, spread it out normally across the battle armor point/unit according to battle armor damage rules (BCTrow or CityTech Second Edition). Once they hit, the missiles spew the amber cement all over the target, it takes 10 rounds to fully dry, but every round before it drys, the battle armor looses one MP and a +2 modifier for all attacks per round, this effect is cumulative. The amber cement clogs jumpjets, scatters energy weapons, and blocks ballistic weapons (i.e. don't fire while encased if you want to survive), any attempt of the unit to fire results in the unit taking the damage of the weapon it fired. The only way to escape is to either make a piloting skill roll to dodge the missile at a +1 modifier or to enter a depth one or deeper water hex before the amber dries and wait for 2-3 rounds for the amber to wash off. If the amber dries before it escapes, then the unit is stuck permanently and can do nothing for the rest of the game unless it is released, any attempt to remove the amber with a weapon results in the encased unit taking half the damage (the amber has 5 CP). This weapon may also be used on all types of infantry, except a hit instantaniuosly kills the trooper hit (obviously he/she dies of suffucation).
+normal cost: 1000 C-bills per ton of ammo.
+|
+|
+Notes:  * Use launcher specs. Avalable to IS only.
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+1 |
+* |
+* |
+* |
+|
+Weight: |
+* |
+Heat: |
+2 |
+Damage: |
+see text |
+Criticals: |
+* |
+Ammo: |
+* |
+Warrior Reviews |
+Post Review |
+|
+Hemophiliac
+6/26/00 11:50:47 PM |
+Rating 2
+|
+|
+Good idea but the battle armor would be fully immoblized
+long before the tenth roles came along. Personally I think
+you would be better off with a weaon that would destroy the
+Elementals out right instead of simply encaseing them in
+concrete. |
+|
+|
+|
+Overall Rating
+2   |

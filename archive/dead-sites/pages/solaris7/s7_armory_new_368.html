@@ -1,0 +1,330 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=500");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<HTML>
+<HEAD>
+<TITLE>Solaris7 : Reborn Rico Heavy Industries Armory</TITLE>
+</HEAD>
+
+
+<META NAME="description" CONTENT="Solaris7, The Gaming World: Information for Classic Battletech Communities">
+<META NAME="keywords" CONTENT="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,clan,clans,federation,commonwealth,suns,
+lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,
+periphery,inner,sphere,merc,mercs,mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,myomer,castle,brian,fortress,cache,
+combat,first,lord,,timeline,exodus,breakthrough,consolidation,age,war,imperium,reunification,good,years,crisis,civil,succession,general,aleksandr,terra,
+precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,romano,duke,prince,hanse,victor,tukayyid,sun,tzu,possession,warlord,
+takashi,theodore,wardens,crusaders,dragoons,sharilar,mori,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game">
+<META NAME="author" CONTENT="George 'Skyhigh' Blouin">
+<link REL="stylesheet" TYPE="text/css" HREF="/Includes/Solaris7.css">
+<script language="JavaScript">
+<!--
+/*HM_Loader.js
+* by Peter Belesis. v4.1 010821
+* Copyright (c) 2001 Peter Belesis. All Rights Reserved.
+*/
+
+   HM_DOM = (document.getElementById) ? true : false;
+   HM_NS4 = (document.layers) ? true : false;
+    HM_IE = (document.all) ? true : false;
+   HM_IE4 = HM_IE && !HM_DOM;
+   HM_Mac = (navigator.appVersion.indexOf("Mac") != -1);
+  HM_IE4M = HM_IE4 && HM_Mac;
+
+//4.1
+ HM_Opera = (navigator.userAgent.indexOf("Opera")!=-1);
+ HM_Konqueror = (navigator.userAgent.indexOf("Konqueror")!=-1);
+
+HM_IsMenu = !HM_Opera && !HM_Konqueror && !HM_IE4M && (HM_DOM || HM_NS4 || HM_IE4);
+
+HM_BrowserString = HM_NS4 ? "NS4" : HM_DOM ? "DOM" : "IE4";
+
+
+if(window.event + "" == "undefined") event = null;
+function HM_f_PopUp(){return false};
+function HM_f_PopDown(){return false};
+popUp = HM_f_PopUp;
+popDown = HM_f_PopDown;
+
+
+HM_GL_MenuWidth          = 200;
+HM_GL_FontFamily         = "Trebuchet MS,Arial";
+HM_GL_FontSize           = 10;
+HM_GL_FontBold           = false;
+HM_GL_FontItalic         = false;
+HM_GL_FontColor          = "#FFFFFF";
+HM_GL_FontColorOver      = "#000000";
+HM_GL_BGColor            = "#444444";
+HM_GL_BGColorOver        = "#D98200";
+HM_GL_ItemPadding        = 2;
+
+HM_GL_BorderWidth        = 1;
+HM_GL_BorderColor        = "#444444";
+HM_GL_BorderStyle        = "solid"; //"inset";
+HM_GL_SeparatorSize      = 1;
+HM_GL_SeparatorColor     = "#666666";
+
+HM_GL_ImageSrc = "/images/HM_Menus/HM_More_black_right.gif";
+HM_GL_ImageSrcLeft = "/images/HM_Menus/HM_More_black_left.gif";
+
+HM_GL_ImageSrcOver = "/images/HM_Menus/HM_More_white_right.gif";
+HM_GL_ImageSrcLeftOver = "/images/HM_Menus/HM_More_white_left.gif";
+
+HM_GL_ImageSize          = 5;
+HM_GL_ImageHorizSpace    = 5;
+HM_GL_ImageVertSpace     = 5;
+
+HM_GL_KeepHilite         = false;
+HM_GL_ClickStart         = true;
+HM_GL_ClickKill          = 0;
+HM_GL_ChildOverlap       = 0;
+HM_GL_ChildOffset        = 0;
+HM_GL_ChildPerCentOver   = null;
+HM_GL_TopSecondsVisible  = .2;
+HM_GL_ChildSecondsVisible = .2;
+HM_GL_StatusDisplayBuild = 0;
+HM_GL_StatusDisplayLink  = 1;
+HM_GL_UponDisplay        = null;
+HM_GL_UponHide           = null;
+
+//HM_GL_RightToLeft      = true;
+HM_GL_CreateTopOnly      = HM_NS4 ? true : false;
+HM_GL_ShowLinkCursor     = true;
+
+// the following function is included to illustrate the improved JS expression handling of
+// the left_position and top_position parameters
+// you may delete if you have no use for it
+
+function HM_f_CenterMenu(topmenuid) {
+	var MinimumPixelLeft = 0;
+	var TheMenu = HM_DOM ? document.getElementById(topmenuid) : HM_IE4 ? document.all(topmenuid) : eval("window." + topmenuid);
+	var TheMenuWidth = HM_DOM ? parseInt(TheMenu.style.width) : HM_IE4 ? TheMenu.style.pixelWidth : TheMenu.clip.width;
+	var TheWindowWidth = HM_IE ? document.body.clientWidth : window.innerWidth;
+	//return Math.max(parseInt((TheWindowWidth-TheMenuWidth) / 2),MinimumPixelLeft);
+	return Math.max(parseInt((TheWindowWidth/2-375) + 128),MinimumPixelLeft);
+}
+
+if(HM_IsMenu) {
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='../../../includes/HM_Arrays.js' TYPE='text/javascript'><\/SCR" + "IPT>");
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='../../../includes/HM_Script"+ HM_BrowserString +".js' TYPE='text/javascript'><\/SCR" + "IPT>");
+}
+
+//-->
+</script>
+<body bgcolor="#808080" leftmargin="0" topmargin="0">
+<table border="0" cellpadding="2" cellspacing="0" width="100%">
+  <tr>
+    <td valign="top" width="150">
+      <table border="0" cellpadding="0" cellspacing="0">
+        <tr>
+          <td valign="top" colspan="2" align="center"><a HREF="/"><img border="0" src="/images/Website/S7_Logo12.jpg" width="152" height="152" BORDER="0"></a></td>
+        </tr>
+        <tr>
+          <td valign="top" width="150" align="center"><br>
+			<a HREF onMouseOver="HM_f_PopUp('elMenu1',event)" onMouseOut="HM_f_PopDown('elMenu1')" onClick="return false">
+			<img border="0" src="/images/Website/btn_Access.jpg" width="145" height="27"></a><br>
+            <a HREF onMouseOver="HM_f_PopUp('elMenu4',event)" onMouseOut="HM_f_PopDown('elMenu4')" onClick="return false">
+            <img border="0" src="/images/Website/btn_Messaging.jpg" width="145" height="27"></a><br>
+            <a HREF onMouseOver="HM_f_PopUp('elMenu6',event)" onMouseOut="HM_f_PopDown('elMenu6')" onClick="return false">
+            <img border="0" src="/images/Website/btn_Armory.jpg" width="145" height="27"></a><br>
+            <a HREF onMouseOver="HM_f_PopUp('elMenu5',event)" onMouseOut="HM_f_PopDown('elMenu5')" onClick="return false">
+            <img border="0" src="/images/Website/btn_TRO.jpg" width="145" height="27"></a><br>
+            <a HREF onMouseOver="HM_f_PopUp('elMenu2',event)" onMouseOut="HM_f_PopDown('elMenu2')" onClick="return false">
+            <img border="0" src="/images/Website/btn_Fiction.jpg" width="145" height="27"></a><br>
+            <a HREF="/Planets/PlanetList.asp"><img border="0" src="/images/Website/btn_Planet.jpg" width="145" height="27"></a><br>
+            <a HREF onMouseOver="HM_f_PopUp('elMenu3',event)" onMouseOut="HM_f_PopDown('elMenu3')" onClick="return false">
+            <img border="0" src="/images/Website/btn_Links.jpg" width="145" height="27"></a><br>
+            <A HREF="/Gallery/ImageList.asp">
+            <img border="0" src="/images/Website/btn_Image.jpg" width="145" height="27"></a><br>
+			<A HREF="/Files/Downloads/">
+            <img border="0" src="/images/Website/btn_Download.jpg" width="145" height="27"></a><br>
+			<A HREF="/NewAdditions.asp">
+            <img border="0" src="/images/Website/btn_NewAdditions.jpg" width="145" height="27"></a><br>
+            <A HREF="/Projects/ProjectList.asp">
+            <img border="0" src="/images/Website/btn_PRojects.jpg" width="145" height="27"></a><br>
+			<br>
+            
+          </td>
+        </tr>
+      </table>
+    </td>
+    <td VALIGN="TOP">
+    <IMG SRC="/images/Website/Topper.jpg" HEIGHT=30 WIDTH=620>
+    
+    <A NAME="TopOfPage"></A><BR>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" bgcolor="#000000" width=620>
+
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="Header">Rico Heavy Industries</TD>
+  </TR>
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="ColumnHeader">
+    <TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0 WIDTH=100%>
+      <TR>
+        <TD>
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Company President: </TD>
+		    <TD CLASS="ColumnHeader"><A HREF="/Members/MemberProfile.asp?ID=863">User M.R.</A></TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Planetary Location: </TD>
+		    <TD CLASS="ColumnHeader"><A CLASS="NewsLink" HREF="../Planets/PlanetInfo.asp?ID=1394">New Avalon</A></TD>
+		  </TR>
+		</TABLE></TD>
+		<TD VALIGN="TOP" WIDTH=50% ALIGN="RIGHT">
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Date Founded: </TD>
+		    <TD CLASS="ColumnHeader">6/16/2003</TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Last Update: </TD>
+		    <TD CLASS="ColumnHeader">7/2/2003</TD>
+		  </TR>
+		</TABLE></TD>
+	  </TR>
+	</TABLE></TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=2>
+    <Body bgcolor=blue>
+<P>NOTE: Please don't rate this, I am still learning HTML and when I have enought time I'll Make it better, I promiss!
+<h1><font color=red>Rico Omni Consumer Products- The future of tomarrow, is here today!</font></h1> 
+<font color=red>
+<P>General Overview
+<P>Rico Heavy Industries is a branch of Rico Omni Consumer Products. RHI manufactures and operates in: Battlemechs, weapons, tanks, dropships, jumpships, cars, ships, mining operations, mining equipment, and Construction. RHI is determined to lead the IS in producing battlemech that can hit harder and are more survivable than others. Our goal is to be the largest manufacturer in all realms of the IS.
+<P>History
+<P>If you went back to the origions of RHI we exist as ROCP produces: computers, software, medical technology, healthcare, food, and home goods. ROCP existed unchange like this until beggining of the Star League. At the Time of the formation of the Star League ROCP was primarly based in the Federated Suns portion of the Inner Sphere. At this time ROCP began its Change. Emilio Rico began expanding into construction and cars and mining. Obviously this was radically different to what ROCP has been doing and for ease of orginization Those new divisions were group toghether and called Rico Heavy Industries.
+<P>Golden age and Expanction:
+<P>At this time both ROCP and RHI began expanding rapidily, Absorbing company after company and growing and opening new divisions. However RHI never went into battlemech construction during the time of the Star League. People thought the colden age could never end, but alas it did.
+<P>Dark age and uncertainy.
+<P>RHI got hit hard as the sucession wars began. Humanity was blasted back by hundreds of years. Dammage from the wars nearly killed RHI mining division among several others. But we survived under Richard Rico who was a shrew buinessman. He managed to drag us through the dark times barily surviving as other companies died and RHI absorbed them. But we survived.
+<P>The Fox and a new hope. 
+<P>Under Juan Rico Rico Heavy Industries absorbed 2 more companies Kukai industries and Vector Industries. From Kukai we got our Space Division and From Vector we finially went into Military production. We got producing battlemechs by the year 3020 and vehicles in the year 3028. Our designs were primarly medium and light and we produced mostily under licence from other companies. When the Federated commonwealth was estabishled RHI expanded into heavy and assualt classes. Hanse Davion issued an order for RHI to begin mass producing as many F-C mechs as possible and in  return we were rewarded very well.
+<P>The clans and Rediscovery.
+<P>The clans appeared in 3048 and weraked haoc across the IS. However RHI was not idle we rose to the challange advancing our desings and making quick upgrade mods to battlemechs. Tukkayyid was a blessing as it gave us time to Study Clan mechs and we can devlope our own. 
+<P>Now....
+<P>ROCP Has advanced is Medical knowledge and healthcare. ROCP is expected to releace Glass door XP in the next year.
+<P>RHI is producing mutiple Omnimechs and Battlemechs (some geared to perphery states)
+<P>We also Have a New Astroid mining technics that we pattened.
+<P>Also We have a securty force to protect our Mech factories. Since we have factories in multiple sucessor states he have a total of  5 RCT's of security troops that we can lend out as mercs. These troops are dispursed amgonst our facilities in the Federated suns, Lyran Commonwealth, Capellian confederation, Free Worlds league, Free Rasaluge Republic, and the Draconis Combine.
+<P>In each realm we have a primary production facility and two secondary facilites to produce military goods.
+<P>Company Info
+<P>Because of the two beanches the company uses a numerical sustem to distinguish each division from each other. ROCP divisions uses Roman numerals while RHI uses Numbers, both ROCP and RHI report to the HQ division which has no number.
+<P>HQ division: HQ division is seperated into sections.
+<P>First section is the command section: They handle the overall command of ROCP and RHI. 
+<P>Second section: Handles our realations with the sucessor states, mercs and now negoating with the clans Nova Cat, Wolf (in exile) and the Ghost bear dominion, we are hoping for thier sucess.(User M.R. adds: "that they better make full use of our facilities on Alshain and rasaluge because we invested a lot in them and now they come and take them away") 
+<P>Third Section is the Company and product appearance section, they are the marketers and advertisers.
+<P>Fourth section: legal affiars section, when we have to use lawyers as Sucesser states use thier armies. They handle licencing and contracts.
+<P>ROCP have 4 Divisions:
+<P>Computer and software division (I division): This division does all research and manufacturing of all computers in ROCP.
+<P>Health division (II division): Handles our Aftalc (c) Healthcare Systen and does all medical research, they are hoping to produce a even better version of Viactive drug this year.
+<P>Foodstuffs Division(III division): Devlopes new methods of farming as well as processing of foods. Their new "insto-eat" tri-vid dinners are a sucess.
+<P>Homeconcepts division(IV division): Making life easier through science is thier motto. They produce home appliances and furniture.
+
+<P>Rico Heavy Industries
+1st Division- Civilian ground transportation. They build and research the various cars and hover cars we offer. The RHI-100 is the best selling luxury hover car in the Inner sphere for 3 years in a row! And the BB-90 Hover SUV provides comfort and saftey to the soccer moms of the inner sphere. 
+<P>2nd Division- Construction: Rebuilding the cities after the Clan wars means big buiness and 2nd division's profits have grown 500% in the last 3 years and we estimate that they will continue to grow at reconstruction continues.
+<P>3rd division: Construction vehicles and mining equipment, also having banner years as the 3rd division continues to mass produce construction in the LC and DC and (to a limited extent) the FRR and FS and CapCon consumer regions.
+<P>4th division: mining operations- With the new astroid mining operations in addition to the large scale mining on planets the 4th div is busy with the recent wars. Their profits asre second to the 3rd and 2nd divisions.
+<P>5th division: Spacecraft division- the revival of knowlege gave a rise to new jump ships and RHI intends to expand into this market. With our current shipyards we can only build drop and jump ships, however in the next 2 years we will have the Utopia Planitia ship yard online and ready to build warships.
+<P>6th Division- "Military devlopement and procurment provisions" Is its offical title but others call it the the "skunk works" or the "death division". The 6th division was the newest and is made up with mostily vector emploies, but the 6th division is having the largest groth of all the divisions in RHI. 
+<P>The 6th Division makes:<Br>(note all designations are : RHI-(then the weapon model) and energy weapons begin with mk and ammo weapons begin with type)<Br>Energy weapons-<Br>Mk 1 Small laser<Br>Mk 2 Medium laser<br>Mk 3 Large laser<Br>Mk 4 PPC<br>Mk 5 ER small laser<br>Mk 6 ER medium laser<br>Mk 7 ER large laser<Br>MK 8 ER PPC<Br>Mk 9 small pulse Laser<Br>Mk 10 medium pulse laser<Br>Mk 11 Large pulse laser<Br>mk 12 Battlemech Flammer<br>
+<P>Ballistic Weapons-<Br>Type 1 Ac-2<Br>Type 2 AC-5<br>Type 3 AC-10<Br>Type 4 AC-20<Br>Type 5 LBX-2<Br>Type 6 LBX-5<Br>Type 7 LBX-10<br>Type 8 LBX-20<Br>Type 9 UAC-2<Br>Type 10<Br>UAC-5<br>Type 11 UAC-10<Br>Type 12 Magnum UAC-20<Br>Type 13 RAC-2 (Under lincence)<br>Type 14 RAC-5 (under Lincence)<Br>Type 15 Gauss Rifle<br>Type 16 Phalanx AMS
+<P>Missile Weapons<br>Type 16 SRM-2<br>Type 17 SRM-4<br>Type 18 SRM-4<br>Type 19 Streak SRM-2<br>Type 20 Streak SRM-4<br>Type 21 Streak SRM 6<br>Type 22 LRM-5
+Type 23 LRM-10<br>Type 24 LRM-15<br>Type 25 LRM-20
+Type 26 Arrow IV
+<P>Electronics<Br>Athena Accutrack<br>Athena Accutrack Modular<br>Athena Accutrack II with TC<br>Secucomn<br>Secucomn Modular<br>Secucomn II with ECM<br>Firespotter Type 100 TAG<br>Comstar C3i (under licence)
+<P>At RHI we find it easy to build our own weapons near the plants, it decreases cost to the buyer and maximizes the efficency, but do to restrictions (primarly on location) we must import.
+<P>We import<br>MRM-10<br>MRM-20<Br>MRM-30<Br>MRM-40<Br>Light Gauss Rifle<Br>Stealth Armor
+</Font>
+</Body>
+</html></TD>
+  </TR>
+</TABLE>
+<BR>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" bgcolor="#000000" width=620>
+
+  <TR>
+    <TD COLSPAN=6 CLASS="Header">BattleMech</TD>
+  </TR>
+
+  <TR>
+    <TD CLASS="ColumnHeader">BattleMech Name</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Tonnage</TD>
+    <TD CLASS="ColumnHeader">Technology</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Level</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">TRO</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rvw</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=1462')">
+    Mongoose II-MOM-2-101</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>35</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3060</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=1477')">
+    Centurion Omni-CNT-O1</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>50</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3060</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=1457')">
+    Huscarl-HSC-1O</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>55</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3060</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=1389')">
+    Remus-REM-1O</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>70</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3060</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=1461')">
+    League's Defender-SL-DENDR-1</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>100</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3060</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+</table>

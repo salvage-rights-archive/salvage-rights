@@ -1,0 +1,105 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18925
+WAYBACK CAPTURE: 20140404001926
+FILE: pages/solaris7/s7_design_battlemech_18925.html
+TITLE: Ogre 01-GRR
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18925
+SATURDAY, FEBRUARY 08, 2014
+80 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18925 ]
+Ogre 01-GRR
+Level: Custom Level 2 / 3058
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 75 Tons
+Designer: Quickdraw Crobat
+Armory: Drakefire Company Armory
+Ogre 01-GRR
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3053 |
+Extinct By: | Never |
+Chassis: | Drakefire Orog I Endo-Steel |
+Power Plant: | Aptera 300 Fusion Engine |
+Cruising Speed: | 43.2 km/h |
+Maximum Speed: | 64.8 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Pinnacle Whelp Scale Standard Armor w/ CASE |
+Armament: |
+1 Pontiac 100 Autocannon/20 |
+2 Drakefire Flame I Medium Lasers |
+3 Drakefire Rhombite SRM-4s |
+1 Drakefire Nemesis Anti-Missile System |
+Manufacturer: | Drakefire Company |
+Primary Factory: | Stoop |
+Communications System: | Drakefire Walkeri Soundcrest |
+Targeting and Tracking System: | Northop Grumman Viper |
+QKD-CR0's Note: The primary (1-GRR) variant of this 'mech is nearly a carbon copy of the loadout I use for my Orion M in Mechwarrior online (giving up two tons of ammo for two more heat sinks and shunting one of the SRM racks out of the center torso). The weaponry, armor, equipment, engine, and structure are all exactly as I use them in that game.
+Overview
+There are, truly, no heavy 'mechs that can equal an assault 'mech for sheer weight of firepower. However, heavy 'mechs are much less expensive and far easier to replace or repair than the 'big men' of the battlefield. In the interest of providing an alternative to such machines as the Atlas and the Victor for close-in combat, the Drakefire Company developed the 01-GRR Ogre, a heavy 'mech with a weapons load that can tear apart nearly anything- provided it manages to close to brawling range. Fortunately, it is also inexpensive to produce, scarcely over seven million C-bills in price (a steal for something with that kind of brutal firepower).
+Capabilities
+With a 300 Standard engine, the Ogre is actually faster than most of the assault 'mechs whose domain it tries to inhabit- and considerably more durable than expected for a machine of its tonnage mounting heavy armament.
+Naturally, this is immediately taken advantage of by the massive 20-rating autocannon that occupies pretty much the entire right torso of the 'mech, giving it a deadly punch for its primary weapon. The design only has space for two tons of ammunition, though, so the pilot needs to ensure that each shot counts as much as possible.
+For additional power, the Ogre carries a staggering three SRM-4 racks. While a similar effect could be obtained by replacing two of the racks with an SRM-6 and an SRM-2, or even replacing all three racks with a pair of SRM-6 racks, it was felt that having one rack on the arms and using only a single size of missile launcher was of the most benefit- with only one kind of ammunition, tonnage was saved, and while having one of the racks on the arm provides a superior field of fire, the majority of the missile firepower in the Ogre is protected by its heavier right torso armor.
+The ammunition, all loaded into the right torso, is protected by CASE, allowing the pilot to survive a catastrophic ammo-bin hit- although they may not want to.
+The only part of the Ogre's weaponry not dependant on the right-torso ammunition bin is the pair of medium lasers mounted to the 'mech's left arm. While not the doughtiest of backup armament, the lasers do help round out the 'mech's potential punch without too much added heat.
+An anti-missile system in the head of the Ogre helps to keep it intact until it can reach its intended functioning range.
+Curiously, the Ogre mounts fourteen double heat sinks, which is more than the machine actually needs even at full operation rate. Any number of explanations have been suggested (alternate energy weapons, use on high-heat worlds, et cetera), but none have been confirmed as accurate to the reasoning. It is entirely possible, Drakefire's technology division being what it is, that the extra cooler is there in case of engine damage.
+Deployment
+Initial Ogre numbers were small, thanks to the design's dependence on the Pontiac 100 Autocannon/20 typically salvaged from Victors upgraded to use of a Gauss Rifle or other alternative weaponry during the technological revolution of the late 3040s and early 3050s. Drakefire Company was not originally capable of producing any form of Autocannon/20, and heavy autocannon are not common in the Kurita space closest to Stoop to begin with. The 'mech has begun making more appearances recently, though, implying that either the Drakefire Company has begun manufacturing their own heavy autocannon (most likely) or they simply somehow came into a large number of class-20 autocannon (unlikely). Alternatively, commanders could be attempting to rid themselves of the close-combat beast, either by selling it through the company or by pushing it into combat so that it will be destroyed (unthinkably unlikely).
+Known Variants
+The GRS variant of the Ogre (sometimes called the 'Ogress' and developed in 3061) replaces the AC/20, its ammunition, and two of the double heat sinks from the GRR with an LB-20X autocannon and two tons each of cluster and slug ammunition. This is generally considered an improvement, as it causes the heat dissipation to match, rather than exceed, the heat generation of the machine at full speed with all weapons firing.
+Technology Base: | Inner Sphere | 75.00 tons |
+Chassis Config: | Biped | Cost: | 7,159,250 C-Bills |
+BV2: | 1,552 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 4.00 |
+Internal Locations: 1 LT, 1 RT, 5 LA, 3 RA, 2 LL, 2 RL |
+Engine: | 300 | Fusion Engine | 19.00 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 0 |
+Heat Sinks: | 14 (28) - Double (12 in engine) | 4.00 |
+Heat Sink Locations: 1 LT, 1 RA |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: | 224 points - Standard Armor | 14.00 |
+CASE Locations: 1 LT | 0.50 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 8 |
+Center Torso: | 23 | 33 |
+Center Torso (rear): | | 13 |
+R/L Torso: | 16 | 20 |
+R/L Torso (rear): | | 12 |
+R/L Arm: | 12 | 23 |
+R/L Leg: | 16 | 30 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+2 Medium Lasers | RA | 6 | 2 | 2.00 |
+SRM-4 | LA | 3 | 1 | 2.00 |
+Autocannon/20 | RT | 7 | 10 | 14.00 |
+2 SRM-4s | LT | 6 | 2 | 4.00 |
+Anti-Missile System | HD | 1 | 1 | 0.50 |
+@AC/20 (10) | LT | -- | 2 | 2.00 |
+@SRM-4 (50) | LT | -- | 2 | 2.00 |
+@Anti-Missile System (12) | LT | -- | 1 | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 7 | Points: 16 |
+4 | 1 | 1 | 0 | 0 | 3 | 0 | Structure: 6 | |
+Special Abilities: AMS, CASE, SRCH, ES, SEAL, SOA, AC 2/2/0, SRM 2/2/0 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+2/8/2014
+2   User D.W.
+I agree with Ice hellion, this needs just a bit more mobility but in knife fighting ranges its very deadly, I don't understand the weapons placement as the weapons arc's are somewhat mismatched or why you didn't opt for streaks, The AMS is needed to get it in close but I see this as a quick fighter, and at 75 tons it should have more endurance.
+2/8/2014
+Ice Hellion
+As you said, if it manages to get "close to brawling range".
+On a modern battlefield, this could be a real problem, even more since it is lacking the mbility provided by Jump Jets.
+Perhaps you could use a Gauss Rifle instead of the AC/20?
+Design Updated on 2/8/2014 2:17:43 AM

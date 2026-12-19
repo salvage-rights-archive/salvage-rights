@@ -1,0 +1,136 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6654
+WAYBACK CAPTURE: 20071012003057
+FILE: pages/solaris7/s7_design_battlemech_6654.html
+TITLE: Trebuchet T-AM
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #6654
+FRIDAY, JULY 21, 2006
+130 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6654]
+|
+Trebuchet T-AM |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Mixed Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Tigershark |
+Armory: |
+American Arms Incorparated |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Liao |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE APRIL 6, 3067 |
+** FOR MI2 USE ONLY ** |
+|
+|
+T-AM Trebuchet
+Chassis: Standard
+Power Plant: Ford 220
+Cruising Speed: 43
+Maximum Speed: 64.5
+Jump Jets: Rawlings 60
+Jump Capacity: 120 meters
+Armor: Ferro-Fibrous with CASE
+Armament:
+1 Diverse Optics ER Small Laser
+2 Diverse Optics Type 20 Medium Lasers
+1 American Arms Type 3 Clan LRM 20
+1 American Arms Dragonfire Type5 Clan ER PPC
+Manufacturer: American Arms Incorparated
+Primary Factory: Terra
+Communications System: Sony MST-15
+Targeting and Tracking System: C-Apple Churchill with Special Targeting Computer
+Overview:
+Show Room Demo:
+In keeping with our companies drive for
+inovation and Devotion we proudly unveill our latest retrofit of the
+Trebuchet witch has given us even more exsperiance in reverse
+enginering Clan weapons tech for our use and new advances.
+The first
+of our second line of reverse enginered weapon systems is the Clan
+ER PPC and LRM20 witch took many years of trial and error. The
+trebuchet now has more bite then ever and don't be thinking that the
+mech will be steching your pocket books it's under 7,000,000
+C-bills. The low cost is the result of using mostly inner sphere
+tech in the design but with a few clan weapon systems. It's so cheap
+in fact that production has already started and has produced 100 of
+the mech already to go.
+Capabilities:
+The Trebuchet is a fire support mech that untill now lacked
+sufficient bite to contend with larger opponents that is why we
+decided to use our two newest prototype renginerd clan weapons the ER
+PPC and LRM 20 to boost the mechs surrviavablity in combat and enough
+LRM reloads to keep the mech in battle fore more then enough time
+before needing to resupply. The ER PPC provides the Trebuchet with
+what it never had a true mech killer gun and coupled with a targeting
+computer could prove to be very deadly. The Trebuchet has back up
+weapons the classic pair of medium lasers in the left arm and a ER
+small laser in the head provide good short range firepower. The
+trebuchet is coverd in Ferro-fibrous armor giveng the mech the
+maximum possible armor it could carry. The Trebuchet can now safely
+say I can stand up to the big guys on the battlefield.
+Deployment:
+House liao has deployed the New trebuchet in medium and asault
+lances througout their territoy and House Steiner has purchesed the
+mech as well and seems to be puting them in the front lines.
+T-AM Trebuchet
+Cost-5,464,861 C-bills
+Batle Value-1,886
+Technology Base: - Mixed (IS Chassis) - Level 2
+Equipment Mass
+Internal Structure: 5.5
+Engine: 220 10
+Walking MP: 4
+Running MP: 6
+Jumping MP: 4
+Heat Sinks: 11(22) - Double 1
+Gyro: 3
+Cockpit: 3
+Armor Factor: 185 - Ferro-Fibrous 10.5
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 18 27
+Center Torso(rear) 9
+R/L Torso 13 20
+R/L Torso(rear) 6
+R/L Arm 9 18
+R/L Leg 13 26
+Weapons and Ammo Location Critical Tonnage
+(IS) Medium Laser LA 1 1
+(IS) Medium Laser LA 1 1
+(C) LRM 20 LT 4 5
+(C) LRM 20 Ammo LT 3 3
+CASE LT 1 0.5
+Jump Jet LL 1 0.5
+Jump Jet RL 1 0.5
+Targeting Computer RT 3 3
+(C) ER PPC RA 2 6
+Jump Jet CT 2 0.5
+(IS) ER Small Laser H 1 0.5
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+7/23/2006 |
+|
+First, mixed tech is lvl 3 but this is not that important.
+I am unsure if I like this heavier Trebuchet (the original one was 50 tons). It has more direct firepower, less indirect firepower and less mobility.
+The lack of the usual twin racks makes this design something new (and a nice 'Mech although a bit slow) but not a Trebuchet. |
+|

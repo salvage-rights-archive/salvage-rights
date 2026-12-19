@@ -1,0 +1,184 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7156
+WAYBACK CAPTURE: 20071014093948
+FILE: pages/solaris7/s7_design_battlemech_7156.html
+TITLE: Axman AXM-3GE
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7156
+MONDAY, SEPTEMBER 18, 2006
+UPDATE: 9/18/2006
+163 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7156]
+|
+Axman AXM-3GE |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+65 Tons |
+Designer: |
+Cowboy |
+Armory: |
+Garrett-Ericson |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER 23, 3071 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 325 |
+12T |
+Gyro: |
+Standard |
+4T |
+Walk: |
+5 [6] MP |
+Run: |
+8 [9] MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+3.5 |
+12.5 |
+Head |
+3 |
+9 |
+Center Torso |
+21 |
+31/10 |
+L/R Torso |
+15 |
+21/6 |
+L/R Arm |
+10 |
+20 |
+L/R Leg |
+15 |
+28 |
+|
+|
+Standard |
+Battle Value: |
+1237 |
+|
+C-Bill Cost: |
+15,526,059 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Hatchet |
+RA |
+5 |
+5 |
+1 |
+Large Pulse Laser |
+LA |
+2 |
+7 |
+3 |
+Medium Pulse Laser |
+LA |
+3 |
+6 |
+1 |
+LB 10-X AC |
+RT |
+6 |
+11 |
+1 |
+Ammo (LB 10-X AC) 10 |
+RT |
+1 |
+1 |
+2 |
+Triple-Strength Myomer |
+CT |
+2 |
+0 |
+1 |
+Triple-Strength Myomer |
+LA |
+1 |
+0 |
+1 |
+Triple-Strength Myomer |
+RA |
+1 |
+0 |
+1 |
+Triple-Strength Myomer |
+RT |
+1 |
+0 |
+1 |
+Triple-Strength Myomer |
+RT |
+1 |
+0 |
+|
+Totals |
+|
+37 |
+30 |
+Overview: |
+Due to the success of Team Banzai's AXM-1N we at Garrett-Ericson decided to take a crack at it. Our development team went to work to decide what systems we would rather see on the battlemech. We decided that only having one long range weapon left the Axeman, while deadly in medium and short range, at a disadvantage. Being unable to fire from longer distances, and thus having to shoulder the brunt of long range attacks while trying to move in closer. In lieu of it's jump capabilities we upgraded the older 260 XL with a 325 GE XL. Moving it's Maximum Speed from 64.8 KPH to a whopping 81 KPH. We also added our own Tripple strength Myomer bundles, to increase the lethality of the hatchet. |
+Capabilities: |
+With improvements to maneuverability and armor, as well as adding additional long range weaponry to allow a bit more of a bite at long range. This battlemech does seem fairly capable of being a head hunting battlemech. Maximum speed can be held for an indefinite amount of time and with an experienced pilot at the controlls heat management makes this battlemech truly deadly. Especially with the increased fire accuracy of the pulse weapon technology, which we chose over standard laser technology to aid the pilot in hitting his target. We here at Garrett-Ericson think Team Banzai would be proud. |
+Configuration / Variants: |
+One proposed problem is the inability to rapidly switch munitions with the lbx Autocannon, the developers came to a conclusion to offer a version of this battlemech that replaces the three pulse laters in the left arm, with three extended range lasers, and added four slots for ammunition for the LB. Other variants of this battlemech are surely far and wide, but this is the only variant produced for mass marketing by Garrett-Ericson. However there is a variant in our database for the AXM-1 Which seems to be a field modification made by Colonel Adam Redhawk, it will be discussed in a later briefing. |
+Battle History: |
+In the battle of Ticonderoga A lance from the 18th RCT's Charlie company featured Anthony Mchmahon piloting a newly produced AXM-2GE with rather nice results. Tearing through two Enemy battlemechs within minutes, and then dropping back to offer cover for the others of his lance, the tactics saved the day as he finally wound down the last of his LBX ammo, the last opposing enemy of the day fell. |
+Deployment: |
+Piloted by Anthony Mcmahon, from the 18th RCT this battlemech has already seen action along the border of the Federated Commonwealth and the Lyran Aliance. It is rumoured that House Davion has placed a large order for their regular house units. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Cowboy |
+0 |
+10/9/2006 |
+|
+yeah, the heat build up is hard to manage, but I've been able to adequately ride the heat scale enough to work it out a few times.. Also there is a variant mentioned in the configuration/variants section that does handle the one ton of ammo issue. I made the mech for my own personal use and I don't care much for cluster ammo so the one ton was enough to get the job done. However, if marketing the mech the developers would certainly want to hit either demographic, thus why the variant is there. I actually owe that thought to Doc, because I had not thought about the necessity of more ammunition so people could switch ammo types. |
+Ice Hellion |
+0 |
+10/8/2006 |
+|
+I can see a problem with this 'Mech: making the TSM work. You do not generate the 9 points of heat needed.
+However, a good point of your 'Mech is its increased range over the Axeman, allowing it to act as a fire support design (although one ton of ammo is not enough).
+Maybe you should have designed this as a variant of the Axeman packing a LB 10-X. |
+|

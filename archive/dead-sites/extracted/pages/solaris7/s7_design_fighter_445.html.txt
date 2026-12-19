@@ -1,0 +1,211 @@
+SOURCE: http://www.solaris7.com/TRO/Aerospace/FighterInfo.asp?ID=445
+WAYBACK CAPTURE: 20071013072508
+FILE: pages/solaris7/s7_design_fighter_445.html
+TITLE: Planetlifter Air Tansport [3026]
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #445
+THURSDAY, SEPTEMBER 21, 2006
+UPDATE: 9/21/2006
+388 DOWNLOADS
+Planetlifter Air Tansport [3026] |
+Level: |
+Custom Level 1 / 3026 |
+Technology: |
+Inner Sphere Conventional |
+Tonnage: |
+50 Tons |
+Designer: |
+MajorTom |
+Armory: |
+TRO 3026 |
+Planetlifter Air Tansport HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE AUGUST 17, 3026 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Planetlifter Air Tansport |
+Tech: |
+Inner Sphere / 3026 |
+Vessel Type: |
+Conventional Fighter |
+Rules: |
+Level 1, Standard design |
+|
+|
+Mass: |
+50 tons |
+Frame: |
+Imstar Type XI |
+Power Plant: |
+GM 200 Turbine |
+Safe Thrust: |
+4 |
+Maximum Thrust: |
+6 |
+Armor Type: |
+Standard |
+Armament:
+None
+Manufacturer:    Imstar Aerospace
+Location:    Various
+Communications System:    IrianUHF
+Targeting & Tracking System: none
+Overview:
+The Planetlifter is a typical example of a conventional heavy transport aircraft. These craft are assigned directly to a planetary garrison commander, allowing him to quickly shift his combat assets from one battlefield to another. This strategic mobility functions effectively as a force-multiplier, allowing a garrison to be spread out for population control and as a counter to small unit raids, but still able to concentrate quickly to blunt major assaults.
+Capabilities:
+The Marik-produced Planetlifter can carry up to 70 tons of cargo. The forward armored section of the aircraft can take up to 20 tons, while another 50 tons can be carried in an unprotected bay. The bulkhead separating the two areas is removable, to allow the aircraft to carry loads that cannot be stored conveniently in one bay or the other.
+The loading procedures for a Planetlifter are unique. Vehicles and infantry can load in the normal manner, via cargo ramps in the tail or the nose. 'Mechs can also be quickly and safely loaded onto the Planetlifter because the entire length of the upper fuselage detaches from the lower fuselage. A Planetlifter lowers itself to ground level on its variable landing gear, detaches the lower fuselage, and then rolls away. The ‘Mech to be transported then lies down on top of the now-exposed cargo bay floor, and is secured by the ground crew. The aircraft then rolls back over the lower fuselage, attaches itself, and is ready to take off. An experienced crew can land, load a Warhammer, and take off again in under 15 minutes.
+The Planetlifter is a very rugged machine. With its VSTOL (Very Short Take Off or Landing) capabilities, it needs not operate only from established airfields. This capability endears it to garrison commanders who have continually seen their established airfields captured or destroyed by the first wave of an invading force. Even if all of a commander’s airfields are knocked out, the Planetlifter gives him the ability to move his forces to and from any area that has at least 400 meters of open space.
+Deployment
+The most famous battle involving Planetlifters occurred in 3002, when a Steiner raiding force attacked the Marik planet of Autumn Wind.
+The Steiner task force consisted of the Union Class DropShip Bolan’s Blood and the ‘Mech company Cassion’s Commandos. The DropShip and Company Commanders, Commander Reynolds and Hauptman Cassion, had been operating together for the previous two years, ranging up and down the Marik border, hitting one world and then another. When they returned from their most recent mission, they were met by their new Task Force Commander, Leutnant Colonel O’Rielly, who had been recently reas-signed to combat duty from the Administrative Section. Leutnant Colonel O'Rielly explained their new mission, a deep penetration raid into Marik space to hit three industrial complexes located on the planet of Autumn Wind. Marik opposition was expected to be light: a few battalions of locally raised militia, three Planetlifters, and a regiment of jump infantry that was refitting.
+Reynolds and Cassion saluted and went to formulate their battle plan. They had been used to having a nominal Task Force Commander assigned from the growing pool of hopeful "Social Generals." Normally, such a commander would just go along for the ride, get his required time in "combat," and return to the rear areas, where he could continue his climb up the social ladder.
+Cassion and Reynolds’s battle plan was based on their two years’ experience. Autumn Wind possessed no space defense force or conventional fighters, so the Blood would land directly on the planet near the first industrial complex. The Commandos would disembark and, with fire support from the Blood, destroy the complex. The ‘Mech company would then re-embark on the DropShip. A suborbital flight would take the Blood to the next complex, and so on down the line.
+Much to the Hauptmann’s shock, Leutnant Colonel O’Rielly rejected the plan and laid out his own. Each of the Commando lances would drop from space to land 20 kilometers away from their assigned complexes in order to reorganize themselves after the drop. The lance would then move to destroy the complexes. Afterward, they would rendezvous at a central point for pickup by the DropShip. This strategy, O’Rielly explained, would not allow the Marik commander to concentrate his forces in a timely manner, and would allow the DropShip to land and give support to any lance that got into trouble.
+Even though Cassion and Reynolds protested this new plan vigorously, O’Rielly was adamant. When he threatened them with summary court-martial, however, they had to relent.
+Colonel Joseph Yetti was the commander of the 751st Jump Regiment and was assigned temporary control of the military defenses of Autumn Wind. When informed of the Steiner force moving toward the planet, he quickly mustered the 751st, loaded them onto Planetlifters, and moved the regiment to an assembly area equidistant from the four complexes. When the Steiner drop began, Yetti loaded the 751st and hit the recon lance just as they started to move from their drop zone. The other three lances continued their advance on the other complexes, but the local militia slowed them down. The Blood was ordered to land and support the recon lance. By the time it made planetfall, the lance had been destroyed and its attackers had vanished.
+Even as the Blood landed, the 751st was hitting the Commandos’ Fire Lance. The Blood lifted again to support the stricken lance, but to no avail. They arrived too late.
+Two hours later, Cassion's Lance had been able to brush aside the defending militia and move to within sight of its assigned complex. At that moment, two Planetlifters flew overhead, and two battalions of the 751st were floating down toward them. Cassion could take no more. He ordered his lance to break off, and called in the Blood to pick them up at a clearing ten kilometers to the north.
+Yetti intercepted that signal and sent his final battalion in on the remaining Planetlifter to secure the landing zone. As the Blood started its final approach, it was met by a barrage of missiles. One lucky hit later, the Blood was a cripple on the ground. The command lance was able to fight its way clear to the DropShip, but there was no way off the planet. Late that afternoon, Cassion’s Commandos and the DropShip Bolan’s Blood surrendered to Colonel Yetti and the battered 751st Jump Regiment.
+Class/Model/Name: |
+Planetlifter Air Tansport |
+Mass: |
+50 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+200 Turbine |
+17.00 |
+Structural Integrity: |
+5 |
+.00 |
+VSTOL Equipment: |
+Equipped |
+2.50 |
+Safe Thrust: |
+4 |
+|
+Maximum Thrust: |
+6 |
+|
+Heat Sinks: |
+None |
+.00 |
+Fuel: |
+|
+2.00 |
+Cockpit & Avionics: |
+|
+5.00 |
+Armor Factor: |
+48 Standard |
+3.00 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Nose: |
+|
+22 |
+|
+|
+|
+|
+|
+Left / Right Wings: |
+|
+7 / 7 |
+|
+|
+|
+|
+|
+Aft: |
+|
+12 |
+|
+|
+|
+|
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+Cargo |
+|
+- |
+- |
+- |
+- |
+- |
+20.00 |
+TOTALS: |
+|
+|
+|
+|
+|
+0 |
+49.50 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.50 |
+Calculated Factors: |
+Total Cost: |
+343,833 C-Bills |
+Battle Value: |
+189 |
+Cost per BV: |
+1,819.22 |
+Weapon Value: |
+0 (Ratio = .00) |
+Damage Factors:     |
+SRDmg = 0; MRDmg = 0; LRDmg = 0; ERDmg = 0 |
+BattleForce2: |
+MP: 4N,    Armor/Structure: 1 / 0 |
+|
+Damage PB/M/L: -/-/-,    Overheat: 0 |
+|
+Class: FM,    Point Value: 2 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+OdMagnus |
+0 |
+9/25/2006 |
+|
+Very nice fluff and a very good example that there are less glorious units that can do crucial war-winning work with the right equipment, and it doesn't even have to be expensive. |
+|

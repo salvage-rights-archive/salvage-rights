@@ -1,0 +1,244 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8991
+WAYBACK CAPTURE: 20071011152748
+FILE: pages/solaris7/s7_design_battlemech_8991.html
+TITLE: Kommisar SAW-003
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8991
+WEDNESDAY, SEPTEMBER 19, 2007
+40 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8991]
+|
+Kommisar SAW-003 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Queek One-Eye |
+Armory: |
+Strelkovy Armour Works |
+|
+Faction Availability |
+All Factions |
+Tags |
+Gauss boat |
+|
+BATTLEROM IMAGE DECEMBER 27, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+SAW-003 Kommisar
+Mass: 100 tons
+Chassis: NAS-SAE01
+Power Plant: Clan 300
+Cruising Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Standard
+Armament:
+3x SAW 122mm D-25G Rifles
+SAW BM-20 "Shturmnovik"
+Manufacturer(s):
+Strelkovy Armour Works
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+Overview:
+The first (and most likely only) assault mech in Strelkovy
+Armour Works catalog, the extremely expensive and
+deadly Kommisar is meant to be a mech killer. With three
+mighty 122mm D-25G Rifles, the Kommisar has a reach
+unlike any other, and with unsurpassed accuracy with an
+upgraded targeting interface. It also carries a single BM-20
+missile pack to allow it to act as light indirect fire support.
+The Kommisar is unusually compact for an assault mech,
+as Strelkovy went with very few decorative flourishes
+beyond a head that looks as though it has a peaked
+commisar's cap. This is because this thing is meant to use
+it's weapons for intimidation, not it's looks. Strelkovy prides
+itself on having the best prices on the market and the
+monstrous Kommisar is actually relatively cheap for such a
+powerful design.
+Type: NAS-003 Kommisar
+Technology Base: Clan Custom
+Tonnage: 100
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+Mass |
+Internal Structure: |
+ES |
+|
+|
+5.0 |
+Engine: |
+300 |
+|
+|
+19.0 |
+|
+Walking MP: |
+3 |
+|
+Running MP: |
+5 |
+|
+Jumping MP: |
+0 |
+Heat Sinks: |
+10 |
+|
+|
+0.0 |
+Gyro: |
+|
+|
+|
+3.0 |
+Cockpit: |
+|
+|
+|
+3.0 |
+Armor Factor: |
+256 |
+|
+|
+16.0 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+31 |
+38 |
+|
+Center Torso (Rear): |
+|
+13 |
+|
+R/L Torso: |
+21 |
+26 |
+|
+R/L Torso (Rear): |
+|
+9 |
+|
+R/L Arm: |
+17 |
+28 |
+|
+R/L Leg: |
+21 |
+35 |
+BV : 2485 Cost : 11412000
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+Gauss Rifle |
+|
+RA |
+6 |
+1 |
+12.0 |
+Gauss Rifle |
+|
+LT |
+6 |
+1 |
+12.0 |
+@Gauss Rifle (24) |
+|
+RT |
+3 |
+0 |
+3.0 |
+Gauss Rifle |
+|
+LA |
+6 |
+1 |
+12.0 |
+Targeting Computer |
+|
+RT |
+8 |
+0 |
+8.0 |
+LRM-20 |
+|
+LT |
+4 |
+6 |
+5.0 |
+@LRM-20 (6) |
+|
+CT |
+1 |
+0 |
+1.0 |
+ECM Suite |
+|
+H |
+1 |
+0 |
+1.0 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/25/2007 |
+|
+Rather than go for an ECM Suite, I would get an Artemis IV to increase the efficiency of the few LRM rounds you have.
+To me, this 'Mech sounds like a Clan 'Mech that did not learn anything from the Invasion.
+It would be devastating in short fights (duels or headhunting operations) but nearly useless in longer operations.
+Nice job. |
+Cowboy |
+4 |
+9/24/2007 |
+|
+Shouldn't you use the picture of the Thunderhawk for this? It seems so much like the Thunderhawk. Still I'll not scoff at any design with three gauss rifles. Even if it does have a bit of a lack of ammo. ( of course to see anyone say anything about a lack of ammo on this site surprises me.. I usually get that I have too much ammo.. LOL)
+The design is solid enough.. Tough to beat in the field I am sure.. Nice work. |
+Ironraven |
+0 |
+9/20/2007 |
+|
+If you are going to go with twin GRs, you don't need more long range firepower. You need close up systems a lot more than the LRM. Or pull a GR (and maybe the TC) and replace it with energy weapons, armour and maybe some cooling. |
+LostInSpace |
+4 |
+9/20/2007 |
+|
+My suggestion would be to remove the targeting computer, add three more tons of Gauss ammo, another ton of LRM-20 ammo, Artemis for the LRM, and three ER Mediums to round out the design.
+Otherwise, good work. It's got character. |
+Cypher Himura |
+0 |
+9/19/2007 |
+|
+Too little ammo for the gauss rifles and LRM 20. I would suggest totally removing the LRM and using the excess space and weight for additional gauss ammo and other items. |
+|

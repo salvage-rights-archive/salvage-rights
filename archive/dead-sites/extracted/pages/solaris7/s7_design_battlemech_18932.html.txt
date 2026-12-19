@@ -1,0 +1,101 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18932
+WAYBACK CAPTURE: 20140404003415
+FILE: pages/solaris7/s7_design_battlemech_18932.html
+TITLE: Ollie ( Arrow ) Ol-1E
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18932
+SATURDAY, FEBRUARY 08, 2014
+77 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18932 ]
+Ollie ( Arrow ) Ol-1E
+Level: Custom Level 3 / 2750
+Era [Rules]: All Eras (non-canon) [Experimental Tech]
+Technology: Clan  Biped
+Tonnage: 70 Tons
+Designer: User D.W.
+Armory: Ronco
+Ollie ( Arrow ) Ol-1E
+Rules Level: | Experimental Tech |
+Technology Base: | Clan |
+Chassis Config: | Biped |
+Production Year: | 0 |
+Extinct By: | Never |
+Chassis: | Unknown Standard |
+Power Plant: | Unknown 280 Fusion XL Engine |
+Cruising Speed: | 43.2 km/h |
+Maximum Speed: | 64.8 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Unknown Standard Armor |
+Armament: |
+2 Arrow IV Missiles |
+2 Machine Guns |
+1 ECM Suite |
+1 Laser Anti-Missile System |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+Understandably this is NOT a combat Mech but a mobile Artilary support unit and should not be used in direct combat.
+Capabilities
+This Mech is designed around the Arrow 4 and it's various different munitions. it is used in indirect fire support and not to be used in frontline combat.
+Deployment
+82 Division
+Planet Io
+Sol star system
+Known Variants
+None known
+Technology Base: | Clan | 70.00 tons |
+Chassis Config: | Biped | Cost: | 14,182,533 C-Bills |
+BV2: | 1,825 | Tech Rating/Era Availability: | F/X-X-E-A |
+|
+Equipment | | | Mass |
+Internal Structure: | Standard | 7.00 |
+Engine: | 280 | XL Fusion Engine | 8.00 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 0 |
+Heat Sinks: | 10 (20) - Double (10 in engine) | 0.00 |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: | 160 points - Standard Armor | 10.00 |
+CASE Locations: LT, RT | 0.00 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 22 | 25 |
+Center Torso (rear): | | 6 |
+R/L Torso: | 15 | 21 |
+R/L Torso (rear): | | 5 |
+R/L Arm: | 11 | 15 |
+R/L Leg: | 15 | 19 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Arrow IV Missile | RT/RA | 10 | 2/10 | 12.00 |
+Laser Anti-Missile System | RT | 5 | 1 | 1.00 |
+Arrow IV Missile | LT/LA | 10 | 2/10 | 12.00 |
+2 Machine Guns | CT | 0 | 2 | 0.50 |
+ECM Suite | HD | 0 | 1 | 1.00 |
+@Arrow IV (Cluster) (10) | RT | -- | 2 | 2.00 |
+@Arrow IV (FASCAM) (5) | RT | -- | 1 | 1.00 |
+@Arrow IV (Homing) (5) | RT | -- | 1 | 1.00 |
+@Arrow IV (Non-Home) (10) | RT | -- | 2 | 2.00 |
+@Arrow IV (Cluster) (5) | LT | -- | 1 | 1.00 |
+@Arrow IV (FASCAM) (10) | LT | -- | 2 | 2.00 |
+@Arrow IV (Homing) (10) | LT | -- | 2 | 2.00 |
+@Arrow IV (Non-Home) (5) | LT | -- | 1 | 1.00 |
+@MG (1/2) (100) | LT | -- | 1 | 0.50 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 5 | Points: 18 |
+4 | 5 | 0 | 0 | 0 | 3 | 0 | Structure: 4 | |
+Special Abilities: ARTAC, ECM, AMS, CASE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+2/8/2014
+Thunder
+Still needs TAG. Still really bloody expensive for a support design.
+2/8/2014
+Ice Hellion
+Slower but as efficient as the Naga and less costly.

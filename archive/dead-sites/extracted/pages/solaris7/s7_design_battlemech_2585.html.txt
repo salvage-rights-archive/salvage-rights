@@ -1,0 +1,195 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2585
+WAYBACK CAPTURE: 20071013225902
+FILE: pages/solaris7/s7_design_battlemech_2585.html
+TITLE: EuroMech ERM-3H
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2585
+WEDNESDAY, MAY 05, 2004
+UPDATE: 1/4/2005
+136 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2585]
+|
+EuroMech ERM-3H |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+New Star League |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JANUARY 30, 3060 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Light 300 |
+14.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+4 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Stealth |
+Tons |
+7.5 |
+14 |
+Head |
+3 |
+9 |
+Center Torso |
+23 |
+27/12 |
+L/R Torso |
+16 |
+22/10 |
+L/R Arm |
+12 |
+24 |
+L/R Leg |
+16 |
+32 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Light Gauss Rifle |
+RT |
+5 |
+12 |
+1 |
+Ammo (Light Gauss Rifle) 16 |
+RT |
+1 |
+1 |
+1 |
+Jump Jets |
+RT |
+1 |
+1 |
+1 |
+MRM-10 |
+LT |
+2 |
+3 |
+1 |
+Ammo (MRM-10) 24 |
+LT |
+1 |
+1 |
+1 |
+Guardian ECM |
+LT |
+2 |
+1.5 |
+1 |
+Jump Jets |
+LT |
+1 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+CT |
+2 |
+2 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Rotary AC/2 |
+LA |
+3 |
+8 |
+1 |
+Ammo (Rotary AC/2) 45 |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+33 |
+33 |
+|
+Overview: |
+It was determined that a new 'Mech should be designed to help strengthen the bonds between "former" enemies. The Successor States were brought together to create a new showpiece of the new Star League. After the expenditure of billions of the taxpayer's money, and years of "discussion", the final trappings of the EuroMech can now be revealed. |
+Capabilities: |
+(What can I say, this is what happens when bureaucrats design a 'Mech.) Based off of the Orion Chasis, the EuroMech is a combination of technologies from across the whole of the new Star League. |
+Configuration / Variants: |
+11: Thou shalt not mess with thy Star League issue equipment. |
+Battle History: |
+The new 'Mech of the new Star League has yet to see combat, although testing has proven it to be a better design than most had expected. |
+Deployment: |
+New EuroMechs are being distributed throughout the new Star League Army. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Doc |
+0 |
+5/5/2004 |
+|
+The idea was done with the Black Watch. |
+Ice Hellion |
+0 |
+5/5/2004 |
+|
+This is the old joke about how a common design is drawn with the lower common things coming alive.
+The concept is interesting but the idea of all the Houses cooperating is quite strange especially when dealing with CC. |
+Cestusrex |
+0 |
+5/5/2004 |
+|
+Design by committee, not a good place to begin. I also see major problems with procurring parts. Also, way too much dependence on ammo weapons. |
+|

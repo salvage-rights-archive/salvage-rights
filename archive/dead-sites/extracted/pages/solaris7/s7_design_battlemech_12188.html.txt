@@ -1,0 +1,1079 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=12188
+WAYBACK CAPTURE: 20090905012714
+FILE: pages/solaris7/s7_design_battlemech_12188.html
+TITLE: Dune Stalker Omni
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #12188
+TUESDAY, AUGUST 25, 2009
+115 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=12188 ]
+Dune Stalker Omni
+Level: Custom Level 3 / 3050
+Technology: Clan  Biped
+Tonnage: 90 Tons
+Designer: master arminas
+Armory: Kerensky Cluster Design and Engineering
+Dune Stalker HMP (Heavy Metal Pro) File
+Faction Availability
+Type/Model: |
+Dune Stalker Prime |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+90 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+360 XL Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+4 ER Large Lasers
+9 ER Medium Lasers
+1 ECM Suite
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+The final OmniMech of the Scorpion pre-Revival upgrades was the 90-ton Dune Stalker.   Named after the great horned lizard of Roche, the Dune Stalker resembles its namesake in both the thickness of its hide and its relatively slow--for a Clan 'Mech--pace of speed.
+The Dune Stalkers of Roche are for the most part relatively passive and calm.   The spend the years of their life roaming about the waste lands, searching for plants and edible berries.   Their bodies combine aspects of both reptiles and mammals, and they use heat from external sources to provide energy when their food reserves grow low.
+An adult Dune Stalker is twice the size of an African rhino, and features a heavily armored skull of thick bone that extends a tall frill over the backof the neck.   Two long horns emerge from the frill over the creature's eyes, and a third shorter horn juts upwards from its nose.   The Dune Stalker has a beak-like mouth capable of cracking open dense tree trunks to extract the moisture within.
+While these creatures are generally not considered dangerous, a herd of them can quickly become lethal.   Faced with a threat that will not back away, the herd grows more and more agitated, concerned with protecting its young in the center.   Finally, after some critical point has passed, one or more of the older females will bellow and charge--followed by the entire herd in a stampeding wall of flesh and bone.
+Documented evidence shows that on one occassion, a Fire Moth belonging to Clan Ghost Bear was destroyed by a rampaging herd after it woke them in the dead of night.   The warrior piloting the machine was killed when his cockpit was crushed by the creatures multi-ton bodies, but the recorders survived the incident.
+For their first and only home-grown assault OmniMech, the Khans of Goliath Scorpion decided to honor the Dune Stalker by giving its name to their latest unit.
+Capabilities:
+Massing 90 tons, the Dune Stalker moves at a fast clip, even for a Clan assault.   Able to sustain a maximum speed of 64.8 kilometers per hour, it is nonetheless the slowest 'Mech in the Scorpion inventory.
+Seventeen tons of standard armor gives the Dune Stalker excellent protection against most opponents, with many warriors assigned to these Omnis impressed with the durability and reliability of the chassis.
+41 tons of free pod space are available, even after the design team added four heat sinks in the engine--for a total of fourteen fixed heat sinks.   As with all of the Scorpion designs discussed in this TRO, the Dune Stalker features an integral targeting computer in the right torso.
+The Prime Configuration features four ER Large Lasers, set two per arm.   A total of nine ER Medium Lasers increase firepower by 50% in close.   These are fitted three in each arm, plus one each in the right torso, center torso, and left torso.   An ECM Suite is mounted in the head and to counteract the tremendous heat output of the laser battery, a total of twenty-four double heat sinks are mounted on the design.
+Configuration A features two ER PPC and two ER Medium Lasers mounted on the left arm, while the right has a Gauss Rifle with 16 shots and a third ER Medium Laser.   Twenty double heat sinks are also fitted.
+Configuration B mounts two ER Large and two ER Medium Lasers on its left arm, while the right is filled with an LB-20X autocannon, along with four tons of ammunition in the right torso.     Three more ER Medium Lasers are mounted in the right torso, center torso, and head.   A total of twenty-one double heats are fitted to this configuration.
+Configuration C has the left arm of the B model--two ER Large Lasers and two ER Medium Lasers--but the right arm weapon is a HAG-30 with four tons of ammunition.   Three ER Mediums--in the right torso, left torso, and center torso round out the weapons.   Nineteen double heats give adequete heat dissipation.
+Finally, Configuration D adds four jump jets for increased mobility.   Three ER Large Lasers give this design punch at long; these are mounted one in each arm and one in the center torso.     Seven ER Medium Lasers are the secondary weapons--two in the left arm, two in the right arm, one in the right torso, one in the left torso, and one in the head.   To further increase point-blank range firepower, an SRM-6 launcher with Atemis IV and one ton of ammunition has been fitted to the left torso.   Finally, 20 double heat sinks allow a Clan Warrior to fire his long-range or his short-range weapons and move without worry of heat overload.
+Battle History:
+Although they have been the target of a Trial, the Dune Stalkers have not yet seen combat.   That is certain to change in the near future.
+Deployment
+Forty-five of these Omnis are in current service with Clan Goliath Scorpion.   Just after the debate over Operation Revival ended, the Khans assembled a new Cluster of elite pilots and assigned these Warriors thirty of the new Goliath Scorpion and forty-five of the new Dune Stalker OmniMechs.
+Configured quite differently from all previous Scorpion Clusters, the 31st Scorpion Shock Cluster is based on the concept first tested by the Wolf Dragoons Zeta Battalion in the Inner Sphere.   Five pure 'Mech trinarys comprise the cluster, with only heavy and assault Omnis assigned to its elite pilots.
+The 31st Shock Cluster is intended to be used as needed to break enemy forces--or to stiffen Scorpion lines if the Clan suddenly finds itself on the defensive.   While other Clans have fielded assault Clusters for quite some time, the 31st Shock is the first attempt by the Scorpions to field a unit of this nature.
+Type/Model: |
+Dune Stalker Prime |
+Mass: |
+90 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+138 pts Endo Steel |
+7 |
+4.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 1 CT, 2 LL, 2 RL) |
+Engine: |
+360 XL |
+10 |
+16.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+24 Double [48] |
+20 |
+14.00 |
+(Heat Sink Loc: 2 LA, 2 RA, 4 LT, 2 RT) |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+272 pts Standard |
+0 |
+17.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+29 |
+42 |
+|
+Center Torso (Rear): |
+|
+9 |
+|
+L/R Side Torso: |
+19 |
+32/32 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+15 |
+30/30 |
+|
+L/R Leg: |
+19 |
+38/38 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 ER Large Lasers |
+RA |
+24 |
+|
+2 |
+8.00 |
+3 ER Medium Lasers |
+RA |
+15 |
+|
+3 |
+3.00 |
+2 ER Large Lasers |
+LA |
+24 |
+|
+2 |
+8.00 |
+3 ER Medium Lasers |
+LA |
+15 |
+|
+3 |
+3.00 |
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+CT |
+5 |
+|
+1 |
+1.00 |
+1 ECM Suite |
+HD |
+0 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+RT |
+|
+|
+5 |
+5.00 |
+TOTALS: |
+|
+93 |
+|
+77 |
+90.00 |
+Crits & Tons Left: |
+|
+|
+|
+1 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+30,302,625 C-Bills |
+Battle Value: |
+2,729 |
+Cost per BV: |
+11,103.93 |
+Weapon Value: |
+6,620 / 6,620 (Ratio = 2.43 / 2.43) |
+Damage Factors:     |
+SRDmg = 57; MRDmg = 40; LRDmg = 25 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 7/5 |
+|
+Damage PB/M/L: 7/6/2,    Overheat: 4 |
+|
+Class: MA,    Point Value: 27 |
+|
+Specials: omni, ecm |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Dune Stalker Config A |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+90 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+360 XL Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+1 Gauss Rifle
+3 ER Medium Lasers
+2 ER PPCs
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Dune Stalker Config A |
+Mass: |
+90 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+138 pts Endo Steel |
+7 |
+4.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 1 CT, 2 LL, 2 RL) |
+Engine: |
+360 XL |
+10 |
+16.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+20 Double [40] |
+12 |
+10.00 |
+(Heat Sink Loc: 4 LT, 2 RT) |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+272 pts Standard |
+0 |
+17.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+29 |
+42 |
+|
+Center Torso (Rear): |
+|
+9 |
+|
+L/R Side Torso: |
+19 |
+32/32 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+15 |
+30/30 |
+|
+L/R Leg: |
+19 |
+38/38 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Gauss Rifle |
+RA |
+1 |
+16 |
+8 |
+14.00 |
+(Ammo Loc: 2 RA) |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+2 ER PPCs |
+LA |
+30 |
+|
+4 |
+12.00 |
+2 ER Medium Lasers |
+LA |
+10 |
+|
+2 |
+2.00 |
+1 Targeting Computer |
+RT |
+|
+|
+6 |
+6.00 |
+TOTALS: |
+|
+46 |
+|
+71 |
+90.00 |
+Crits & Tons Left: |
+|
+|
+|
+7 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+29,105,625 C-Bills |
+Battle Value: |
+2,777 |
+Cost per BV: |
+10,480.96 |
+Weapon Value: |
+6,562 / 6,562 (Ratio = 2.36 / 2.36) |
+Damage Factors:     |
+SRDmg = 56; MRDmg = 45; LRDmg = 28 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 7/5 |
+|
+Damage PB/M/L: 8/7/5,    Overheat: 1 |
+|
+Class: MA,    Point Value: 28 |
+|
+Specials: omni |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Dune Stalker Config B |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+90 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+360 XL Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+1 LB 20-X AC
+2 ER Large Lasers
+5 ER Medium Lasers
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Dune Stalker Config B |
+Mass: |
+90 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+138 pts Endo Steel |
+7 |
+4.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 1 CT, 2 LL, 2 RL) |
+Engine: |
+360 XL |
+10 |
+16.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+21 Double [42] |
+14 |
+11.00 |
+(Heat Sink Loc: 2 LA, 5 LT) |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+272 pts Standard |
+0 |
+17.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+29 |
+42 |
+|
+Center Torso (Rear): |
+|
+9 |
+|
+L/R Side Torso: |
+19 |
+32/32 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+15 |
+30/30 |
+|
+L/R Leg: |
+19 |
+38/38 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 LB 20-X AC |
+RA |
+6 |
+20 |
+13 |
+16.00 |
+(Ammo Loc: 4 RT) |
+2 ER Large Lasers |
+LA |
+24 |
+|
+2 |
+8.00 |
+2 ER Medium Lasers |
+LA |
+10 |
+|
+2 |
+2.00 |
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+CT |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+HD |
+5 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+RT |
+|
+|
+5 |
+5.00 |
+TOTALS: |
+|
+55 |
+|
+77 |
+90.00 |
+Crits & Tons Left: |
+|
+|
+|
+1 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+29,808,625 C-Bills |
+Battle Value: |
+2,474 |
+Cost per BV: |
+12,048.76 |
+Weapon Value: |
+6,170 / 6,170 (Ratio = 2.49 / 2.49) |
+Damage Factors:     |
+SRDmg = 56; MRDmg = 39; LRDmg = 15 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 7/5 |
+|
+Damage PB/M/L: 8/7/2,    Overheat: 2 |
+|
+Class: MA,    Point Value: 25 |
+|
+Specials: omni |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Dune Stalker Config C |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+90 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+360 XL Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+1 HAG-30*
+2 ER Large Lasers
+5 ER Medium Lasers
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Dune Stalker Config C |
+Mass: |
+90 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+138 pts Endo Steel |
+7 |
+4.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 1 CT, 2 LL, 2 RL) |
+Engine: |
+360 XL |
+10 |
+16.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+19 Double [38] |
+10 |
+9.00 |
+(Heat Sink Loc: 1 LA, 4 LT) |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+272 pts Standard |
+0 |
+17.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+29 |
+42 |
+|
+Center Torso (Rear): |
+|
+9 |
+|
+L/R Side Torso: |
+19 |
+32/32 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+15 |
+30/30 |
+|
+L/R Leg: |
+19 |
+38/38 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 HAG-30* |
+RA |
+6 |
+16 |
+12 |
+17.00 |
+(Ammo Loc: 1 RA, 3 RT) |
+2 ER Large Lasers |
+LA |
+24 |
+|
+2 |
+8.00 |
+2 ER Medium Lasers |
+LA |
+10 |
+|
+2 |
+2.00 |
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+CT |
+5 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+RT |
+|
+|
+6 |
+6.00 |
+TOTALS: |
+|
+55 |
+|
+73 |
+90.00 |
+Crits & Tons Left: |
+|
+|
+|
+5 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+29,661,375 C-Bills |
+Battle Value: |
+2,631 |
+Cost per BV: |
+11,273.8 |
+Weapon Value: |
+6,848 / 6,848 (Ratio = 2.60 / 2.60) |
+Damage Factors:     |
+SRDmg = 59; MRDmg = 46; LRDmg = 32 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 7/5 |
+|
+Damage PB/M/L: 7/7/4,    Overheat: 3 |
+|
+Class: MA,    Point Value: 26 |
+|
+Specials: omni |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Dune Stalker Config D |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+90 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+360 XL Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+4 Standard Jump Jets |
+Jump Capacity: |
+120 meters |
+Armor Type: |
+Standard |
+Armament:
+3 ER Large Lasers
+7 ER Medium Lasers
+1 SRM 6 w/ Artemis V
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Dune Stalker Config D |
+Mass: |
+90 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+138 pts Endo Steel |
+7 |
+4.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 1 CT, 2 LL, 2 RL) |
+Engine: |
+360 XL |
+10 |
+16.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+4 |
+|
+|
+Heat Sinks: |
+20 Double [40] |
+12 |
+10.00 |
+(Heat Sink Loc: 2 LA, 2 RA, 1 LT, 1 RT) |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+272 pts Standard |
+0 |
+17.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+29 |
+42 |
+|
+Center Torso (Rear): |
+|
+9 |
+|
+L/R Side Torso: |
+19 |
+32/32 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+15 |
+30/30 |
+|
+L/R Leg: |
+19 |
+38/38 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Large Laser |
+RA |
+12 |
+|
+1 |
+4.00 |
+2 ER Medium Lasers |
+RA |
+10 |
+|
+2 |
+2.00 |
+1 ER Large Laser |
+LA |
+12 |
+|
+1 |
+4.00 |
+2 ER Medium Lasers |
+LA |
+10 |
+|
+2 |
+2.00 |
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+1 SRM 6 w/ Artemis V |
+LT |
+4 |
+15 |
+4 |
+4.00 |
+(Ammo Loc: 1 LT) |
+1 ER Large Laser |
+CT |
+12 |
+|
+1 |
+4.00 |
+1 ER Medium Laser |
+HD |
+5 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+RT |
+|
+|
+4 |
+4.00 |
+4 Standard Jump Jets: |
+|
+|
+|
+4 |
+8.00 |
+(Jump Jet Loc: 2 LT, 2 RT) |
+TOTALS: |
+|
+75 |
+|
+72 |
+90.00 |
+Crits & Tons Left: |
+|
+|
+|
+6 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+30,799,000 C-Bills |
+Battle Value: |
+3,030 |
+Cost per BV: |
+10,164.69 |
+Weapon Value: |
+5,423 / 5,357 (Ratio = 1.79 / 1.77) |
+Damage Factors:     |
+SRDmg = 50; MRDmg = 34; LRDmg = 19 |
+BattleForce2: |
+MP: 4J,    Armor/Structure: 7/5 |
+|
+Damage PB/M/L: 6/5/2,    Overheat: 4 |
+|
+Class: MA,    Point Value: 30 |
+|
+Specials: omni |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+User Reviews
+8/27/2009
+5   Takaun
+That Prime is a beast. I wouldn't want to face him at any range. Perhaps with some Arrow IV. Either that, or have him with me. With the two weapon loads, the Prime is exceptionaly dangerous.
+8/25/2009
+Knightmare
+4 ER Large Lasers...ouch
+8/25/2009
+Ice Hellion
+Nice job although I am not sure the Zeta approach is something the Goliath Scorpions would follow (their usual organization is better and more flexible).
+Design Updated on 8/25/2009 8:23:21 AM

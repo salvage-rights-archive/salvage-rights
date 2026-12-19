@@ -1,0 +1,828 @@
+SOURCE: http://www.solaris7.com/Armory/ArmoryInfo.asp?ID=397
+WAYBACK CAPTURE: 20071011064631
+FILE: pages/solaris7/s7_armory_new_397.html
+TITLE: TRO 3050
+
+|
+|
+Get Firefox Plugin |
+Why Donate?
+|
+Chat Now!
+TRO 3050
+CEO: FASA
+Location: Terra
+Founded: 7/23/2003
+Data Updated: 10/4/2007
+Description
+BattleMechs (126)
+Vehicles (0)
+Fighters (0)
+Spaceships (0)
+Battle Armor (1)
+ProtoMechs (0)
+Miniatures (0)
+More than 250 years ago, Aleksandr Kerensky, Protector-General of The Star League, left known space. With him he took nearly half the MechWarriors, BattleMechs and Support personnel in the Inner Sphere. In the years that followed, the Inner Sphere's Successor States battled for supremacy, waging terrible wars that claimed millions of lives and crippled their technological knowledge and manufacturing capabilities. Now the descendants of Kerensky are returning, armed with superior 'Mechs and driven by one goal: total domination of the Inner Sphere.
+BattleTech Technical Readout: 3050 provides illustrations, descriptions an game statistics for all state-of-the-art Inner Sphere BattleMechs and the OmniMechs used by the Invading Clans. All mechs contained within are official versions and may be used in any tournament and/or sanctioned matches.
+FINISHED
+WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video and/or any proprietary material used in connection with the game Classic BattleTech.
+Battlecorps.com provides an online store for purchase of this sourcebook. A paperback copy of this TRO is available for purchase HERE  or a PDF copy is available for purchase and download HERE .
+BattleMech |
+BattleMech Name |
+Tonnage |
+Technology |
+Level |
+TRO |
+Rvw |
+Fire Moth (Dasher)-Omni |
+20 |
+Clan |
+2 |
+3050 |
+0 |
+Mist Lynx (Koshi)-Omni |
+25 |
+Clan |
+2 |
+3050 |
+0 |
+Kit Fox (Uller)-Omni |
+30 |
+Clan |
+2 |
+3050 |
+1 |
+Adder (Puma)-Omni |
+35 |
+Clan |
+2 |
+3050 |
+1 |
+Dragonfly-Omni |
+40 |
+Clan |
+2 |
+3050 |
+0 |
+Fenris-Omni |
+45 |
+Clan |
+2 |
+3050 |
+0 |
+Black Hawk-Omni |
+50 |
+Clan |
+2 |
+3050 |
+0 |
+Ryoken-Omni |
+55 |
+Clan |
+2 |
+3050 |
+0 |
+Vulture-Omni |
+60 |
+Clan |
+2 |
+3050 |
+0 |
+Loki-Omni |
+65 |
+Clan |
+2 |
+3050 |
+2 |
+Thor-Omni |
+70 |
+Clan |
+2 |
+3050 |
+0 |
+Timber Wolf (Mad Cat)-Omni |
+75 |
+Clan |
+2 |
+3050 |
+0 |
+Man O' War-Omni |
+80 |
+Clan |
+2 |
+3050 |
+0 |
+Masakari-Omni |
+85 |
+Clan |
+2 |
+3050 |
+0 |
+Gladiator-Omni |
+95 |
+Clan |
+2 |
+3050 |
+0 |
+Daishi-Omni |
+100 |
+Clan |
+2 |
+3050 |
+1 |
+Flea-FLE-17 |
+20 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Hornet-HNT-171 |
+20 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Locust-LCT-1L |
+20 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Locust-LCT-3D |
+20 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Locust-LCT-3M |
+20 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Locust-LCT-3S |
+20 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Mercury-MCY-97 |
+20 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Stinger-STG-5M |
+20 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Wasp-WSP-1S |
+20 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Wasp-WSP-3M |
+20 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Wasp-WSP-3W |
+20 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Commando-COM-5S |
+25 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Falcon-FLC-4P |
+30 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Firefly-FFL-4B |
+30 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Hermes-HER-3S |
+30 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Javelin-JVN-10P |
+30 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Spider-SDR-7M |
+30 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Urbanmech-UM-R63 |
+30 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Valkyrie-VLK-QD |
+30 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+FireStarter-FS9-S |
+35 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Jenner-JR7-K |
+35 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Ostscout-OTT-7K |
+35 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Panther-PNT-10K |
+35 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Raven-RVN-3L |
+35 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Wolfhound-WLF-2 |
+35 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Assassin-ASN-23 |
+40 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Cicada-CDA-3M |
+40 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Clint-CLNT-2-3U |
+40 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Hermes II-HER-5S |
+40 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Sentinel-STN-3M |
+40 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Vulcan-VT-5M |
+40 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Vulcan-VT-5S |
+40 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Whitworth-WTH-2 |
+40 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Blackjack-BJ-2 |
+45 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Hatchetman-HCT-5S |
+45 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Phoenix Hawk-PXH-3D |
+45 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Phoenix Hawk-PXH-3K |
+45 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Phoenix Hawk-PXH-3M |
+45 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Phoenix Hawk-PXH-3S |
+45 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Vindicator-VND-3L |
+45 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Wolf Trap-WFT-1 |
+45 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Centurion-CN9-D |
+50 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Crab-CRB-27 |
+50 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Enforcer-ENF-5D |
+50 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Hunchback-HBK-5M |
+50 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Trebuchet-TBT-7M |
+50 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Dervish-DV-7D |
+55 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Griffin-GRF-1DS |
+55 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Griffin-GRF-3M |
+55 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Hoplite-HOP-4D |
+55 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Kintaro-KTO-20 |
+55 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Scorpion-SCP-10 |
+55 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Shadow Hawk-SHD-2D2 |
+55 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Shadow Hawk-SHD-5M |
+55 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Wolverine-WVR-7D |
+55 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Wolverine-WVR-7K |
+55 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Wolverine-WVR-7M |
+55 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Grand Dragon-DRG-5K |
+60 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Ostroc-OSR-2D |
+60 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Ostsol-OTL-5M |
+60 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Quickdraw-QKD-5K |
+60 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Quickdraw-QKD-5M |
+60 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Rifleman-RFL-5D |
+60 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Rifleman-RFL-5M |
+60 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Axman-AXM-1N |
+65 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Catapult-CPLT-C3 |
+65 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Crusader-CRD-4D |
+65 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Crusader-CRD-4K |
+65 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Crusader-CRD-5M |
+65 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Crusader-CRD-5S |
+65 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Jagermech-JM6-DD |
+65 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Thunderbolt-TDR-7M |
+65 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Thunderbolt-TDR-9S |
+65 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Thunderbolt-TDR-9SE |
+65 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Archer-ARC-4M |
+70 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Archer-ARC-5R |
+70 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Archer-ARC-5S |
+70 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Archer-ARC-5W |
+70 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Caesar-CES-3R |
+70 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Cataphract-CTF-3D |
+70 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Cataphract-CTF-3L |
+70 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Grasshopper-GHR-5J |
+70 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Guillotine-GLT-5M |
+70 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Warhammer-WHM-7M |
+70 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Warhammer-WHM-7S |
+70 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Marauder-MAD-5D |
+75 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Marauder-MAD-5M |
+75 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Marauder-MAD-5S |
+75 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Orion-ON1-M |
+75 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Awesome-AWS-9M |
+80 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Charger-CGR-3K |
+80 |
+Inner Sphere |
+2 |
+3050 |
+2 |
+Goliath-GOL-3M |
+80 |
+Inner Sphere |
+2 |
+3050 |
+2 |
+Hatamoto-Chi-HTM-27T |
+80 |
+Inner Sphere |
+2 |
+3050 |
+3 |
+Victor-VTR-9K |
+80 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Zeus-ZEU-9S |
+80 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Battlemaster-BLR-3M |
+85 |
+Inner Sphere |
+2 |
+3050 |
+1 |
+Battlemaster-BLR-3S |
+85 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Katana-CRK-5003-2 |
+85 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Shogun-SHG-2F |
+85 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Stalker-STK-5M |
+85 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Stalker-STK-5S |
+85 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Cyclops-CP-11-A |
+90 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Cyclops-CP-11-C |
+90 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Mauler-MAL-1R |
+90 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Banshee-BNC-5S |
+95 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Annihilator-ANH-2A |
+100 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Atlas-AS7-K |
+100 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Atlas-AS7-S |
+100 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Imp-IMP-3E |
+100 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Marauder II-MAD-5A |
+100 |
+Inner Sphere |
+2 |
+3050 |
+0 |
+Battle Armor |
+Battle Armor Name |
+Weight |
+Technology |
+Level |
+TRO |
+Rvw |
+Elemental  |
+Medium |
+Clan |
+2 |
+3050 |
+0 |
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Wolfshadow |
+0 |
+1/2/2005 |
+|
+Amazing effort, and outstanding dedication to the BT community in general. |
+Verian |
+0 |
+9/18/2003 |
+|
+This must have taken a TON of work to post it all, good job doing it, im tempted to start doing one of the other TROs myself, but i doubt i will. All in all, great job, and thnx for doing it. |
+|
+|
+Copyright © 2007 Solaris7 Industries.  All Rights Reserved |
+WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video
+and/or any proprietary material used in connection with the game Classic BattleTech . WizKids, LLC has granted permission to
+Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but
+does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever. |
+http://www.milonic.com

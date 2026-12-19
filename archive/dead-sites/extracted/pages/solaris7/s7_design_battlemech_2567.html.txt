@@ -1,0 +1,238 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2567
+WAYBACK CAPTURE: 20071013230705
+FILE: pages/solaris7/s7_design_battlemech_2567.html
+TITLE: Sun Devil SecondLine
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2567
+MONDAY, AUGUST 23, 2004
+UPDATE: 1/4/2005
+202 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2567]
+|
+Sun Devil SecondLine |
+Level: |
+Custom Level 2 / 3055 |
+Technology: |
+Clan Biped |
+Tonnage: |
+60 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 25, 3055 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 300 |
+9.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+C Double Heat Sinks: |
+15 [30] |
+5T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+C Endo-Steel |
+C Ferro-Fibrous |
+Tons |
+3 |
+7.5 |
+Head |
+3 |
+9 |
+Center Torso |
+20 |
+20/7 |
+L/R Torso |
+14 |
+20/6 |
+L/R Arm |
+10 |
+10 |
+L/R Leg |
+14 |
+18 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C LRM-10 |
+RT |
+1 |
+2.5 |
+1 |
+Ammo (LRM-10) 12 |
+RT |
+1 |
+1 |
+1 |
+C ER Large Laser |
+RT |
+1 |
+4 |
+1 |
+C ER Medium Laser |
+RT |
+1 |
+1 |
+1 |
+C ER Medium Laser |
+RT(R) |
+1 |
+1 |
+1 |
+C LRM-10 |
+LT |
+1 |
+2.5 |
+1 |
+Ammo (LRM-10) 12 |
+LT |
+1 |
+1 |
+1 |
+C ER Large Laser |
+LT |
+1 |
+4 |
+1 |
+C ER Medium Laser |
+LT |
+1 |
+1 |
+1 |
+C ER Medium Laser |
+LT(R) |
+1 |
+1 |
+1 |
+C Streak SRM-2 |
+RA |
+1 |
+1 |
+1 |
+C ER Medium Laser |
+RA |
+1 |
+1 |
+1 |
+C Streak SRM-2 |
+LA |
+1 |
+1 |
+1 |
+C ER Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Ammo (Streak SRM-2) 50 |
+RT |
+1 |
+1 |
+1 |
+C Double Heat Sink |
+LT |
+2 |
+1 |
+1 |
+C Double Heat Sink |
+RA |
+2 |
+1 |
+1 |
+C Double Heat Sink |
+LA |
+2 |
+1 |
+2 |
+Jump Jets |
+RL |
+2 |
+2 |
+2 |
+Jump Jets |
+LL |
+2 |
+2 |
+1 |
+Jump Jets |
+CT |
+1 |
+1 |
+|
+Totals |
+|
+40 |
+29 |
+|
+Overview: |
+The "Dervish" has been the workhorse of the Inner Sphere since the days of the Star League, so seeing this familiar form within the Clan ranks brought us no surprise. The fact that this well-known machine has been merged with one of the best in the, "Ost" series, shocked everyone. In another example of superior Clan engineering, the "Dervish" and "Ostsol" were combined into a devastating Heavy fighter.
+Seeming to pre-date the "Vulture", the "Sun Devil" is a capable machine, performing both Fire-Support, and Brawling roles equally well. The only reason we can find as to why we haven't seen this 'Mech in greater numbers, is due to the prestige of the OmniMech over this versatile, yet static, design. |
+Capabilities: |
+Similar to the better-known "Vulture" OmniMech, the "Sun Devil" has the ability to perform both Fire-Support and Brawling actions. The familiar pair of LRM racks, supplemented by the "Ostsol's" Large Lasers provides the "Sun Devil" with ample long-range firepower, while four Medium Lasers compliment an accurate pair of SRM launchers when the "Sun Devil" chooses to close in.
+An additional pair of Medium Lasers protect the "Sun Devil" from attacks from behind, although with the excellent maneuverability granted by the Jump Jets, this is a rare occurrence.
+Rounding out this deadly Heavy 'Mech, is an ample supply of armor. While the weight is only that of the original "Dervish", the protection is that of the formidable "Ostsol". |
+Configuration / Variants: |
+Very few "Sun Devils" have been encountered, much less captured for study. The only observable difference from one encounter to another was the fact that an estimated one in five "Sun Devils" have had their rear firing lasers removed. We can only guess as to the use of the freed up space, but two possibilities would be to augment the LRM racks with a more accurate Artemis FCS, or suppliment the electronics with an ECM and Active Probe package, turning this machine into a formidable hunter. |
+Battle History: |
+The sight of this well-known profile, has lead many Inner Sphere pilots to underestimate this machine.
+The first engagement between "Sun Devils", and Inner Sphere forces happened during a Lyran raid into Jade Falcon space. Two lances of Lyran raiders, composed mainly of Heavy-Medium 'Mechs, such as the "Shadow Hawk" and "Wolverine", assaulted the Falcon garrison on Sudeten. The two "Dervishes" accompanying the raiders were singled out by the Falcon "Sun Devil" commander. In a brutal example of Clan superior engineering, the "Sun Devil" tore the pair of "Dervishes" apart. Only one of the raiding 'Mechs was allowed to escape to bring back the first report of the existence of this impressive design to Inner Sphere Intelligence. |
+Deployment: |
+"Sun Devils" have been observed within the ranks of all of the invading Clans, albeit in very limited numbers. The majority of "Sun Devils" seen have been used as Garrison Command 'Mechs, leading us to believe that even though the "Sun Devil" is not a frontline OmniMech, it is still a prestigious, if underrated machine. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+8/24/2004 |
+|
+Rather impressive mix between two nice 'Mechs.
+Although it has some heat problems, the sheer firepower at all ranges, the allowed choice between several weapons for all ranges and the use of it only by expert warriors would be good points allowing it to overpass these heat problems.
+Good job. |
+Quetzalcoatl |
+0 |
+8/23/2004 |
+|
+Very interesting combination mech. In particular I'm impressed by the mech's ability to handle the heat it generates. |
+|

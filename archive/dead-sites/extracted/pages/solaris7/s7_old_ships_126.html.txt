@@ -1,0 +1,235 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=126
+WAYBACK CAPTURE: 20000622034547
+FILE: pages/solaris7/s7_old_ships_126.html
+TITLE: Excelsior Class Jumpship
+
+Excelsior Class Jumpship
+Designer: e-mail-removed
+Tech: Star League
+Introduced: 3054
+Mass: 1,508,000 tons
+Length: 1,508 meters
+Width: 900 meters
+Height: 900 meters
+Sail Diameter: 1,345 meters
+Fuel: 10,000 tons tons
+Tons/Burn-day: 39.52
+Safe Thrust: 2
+Maximum Thrust:
+Sail Integrity: 6
+KF Drive Integrity: 29
+Heat Sinks: 3325
+Structural Integrity: 80
+Armor
+Fore: 179
+Fore-Sides: 201
+Aft-Sides: 201
+Aft: 156
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+Barracuda |
+40 |
+8 |
+8 |
+8 |
+8 |
+Y |
+AL |
+NPPC |
+675 |
+45 |
+45 |
+45 |
+45 |
+- |
+AL |
+NPPC |
+675 |
+45 |
+45 |
+45 |
+45 |
+- |
+AL |
+NL |
+280 |
+18 |
+18 |
+18 |
+18 |
+- |
+AR |
+NPPC |
+675 |
+45 |
+45 |
+45 |
+45 |
+- |
+AR |
+NPPC |
+675 |
+45 |
+45 |
+45 |
+45 |
+- |
+AR |
+NL |
+280 |
+18 |
+18 |
+18 |
+18 |
+- |
+FL |
+NL |
+210 |
+14 |
+14 |
+14 |
+14 |
+- |
+FL |
+Barracuda |
+20 |
+4 |
+4 |
+4 |
+4 |
+Y |
+FR |
+NL |
+210 |
+14 |
+14 |
+14 |
+14 |
+- |
+FR |
+Barracuda |
+20 |
+4 |
+4 |
+4 |
+4 |
+Y |
+LBS |
+NPPC |
+675 |
+45 |
+45 |
+45 |
+45 |
+- |
+LBS |
+NPPC |
+675 |
+45 |
+45 |
+45 |
+45 |
+- |
+Nose |
+NL |
+140 |
+9 |
+9 |
+9 |
+9 |
+- |
+RBS |
+NPPC |
+675 |
+45 |
+45 |
+45 |
+45 |
+- |
+RBS |
+NPPC |
+675 |
+45 |
+45 |
+45 |
+45 |
+- |
+Cargo: 373,677 tons
+Bay 1:
+Small Craft
+(5)
+1
+Door(s)
+Bay 2:
+Small Craft
+(5)
+1 Door(s)
+Bay 3:
+Cargo
+()
+1 Door(s)
+Dropship Capacity: 25
+Grav Deck: 1
+Escape Pods: 50
+Life Boats: 50
+Crew: 256
+Armament
+16 NL-45s
+24 Heavy Navel PPCs
+8 Barracuda Missile Launchers
+20 Barracuda Missiles (600 tons)
+Notes: The Excelsior Class Troop Transport is
+an attempted remake of the Clan
+Potemkin Class Troop Cruiser. The
+massive ship was drawn up after the
+destruction of a Clan Potemkin Class
+outside of the Lyran Alliance space.
+The remains were studied by a House
+Steiner Research team for nearly 2
+years. After the long, hard study of
+the remains House Steiner contracted
+Star Guards Space Tech to build the
+massive ships. After long contract
+talks with Steiner, Star Guards Space
+and House Steiner reached an agreement
+that House Steiner would build Star
+Guards Space Tech 2 addition shipyards
+in Lyran Alliance space. One to produce
+the massive ship hulls and the other to
+begin producing of the large KF Drives
+used to drive the ship in normal space.
+The contract also agrees that House
+Steiner shall have the sole rights to
+this ship, making it the largest ship
+constructed by an Inner Sphere
+Successor State.
+The massive jumpship carries an unreal
+25 dropships and load of weapons that
+could take on a small battlegroup, but
+this use will probably not be used due
+to the sheer cost of these machines.
+History: The first designs this ship originated
+in the Star League Navy. After,
+Operation Liberation only 30 of these
+ships remained to make the exodus with
+General Kerensky. According to sources,
+28 managed to make it today. One being
+destroyed during the Exodus and one
+destroyed outside of Lyran Alliance
+space.
+After the Star Guards/House Steiner
+agreement to once agian produce these
+ships, after the 4 years it will take
+to construct the large shipyards,
+according to specs it will take 18
+months to 2 years to produce one of
+these massive ships.

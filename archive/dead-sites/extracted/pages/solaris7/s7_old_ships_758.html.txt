@@ -1,0 +1,329 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=758
+WAYBACK CAPTURE: 20010521074046
+FILE: pages/solaris7/s7_old_ships_758.html
+TITLE: Buetos-class Assault Ship Class Dropship
+
+|
+Buetos-class Assault Ship Class Dropship |
+|
+Basic Information |
+Designer: |
+e-mail-removed |
+Tech: |
+Star League |
+Introduced: |
+N/A |
+Mass: |
+1500 tons |
+Length: |
+95 meters |
+Width: |
+80 meters |
+Height: |
+25 meters |
+Fuel: |
+200 tons |
+Tons/Burn-day: |
+1.84 |
+Safe Thrust: |
+7 |
+Maximum Thrust: |
+11 |
+Heat Sinks: |
+172 |
+Structural Integrity: |
+15 |
+Escape Pods: |
+2 |
+Life Boats: |
+0 |
+Crew: |
+10 |
+Armor |
+Fore: |
+272 |
+Fore-Sides: |
+250 |
+Aft-Sides: |
+--- |
+Aft: |
+200 |
+|
+Cargo: 188.5 tons |
+Bay 1: |
+Cargo
+(CRGO)
+|
+2 Door(s) |
+Bay 2: |
+N/A
+()
+|
+0 Door(s) |
+Bay 3: |
+N/A
+()
+|
+0 Door(s) |
+|
+|
+Weapons |
+Range Values |
+Qty |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+2 |
+Nose |
+Gauss |
+1 |
+15 |
+15 |
+15 |
+- |
+- |
+2 |
+Nose |
+AC |
+16 |
+30 |
+30 |
+- |
+- |
+- |
+1 |
+Nose |
+LRM |
+5 |
+12 |
+12 |
+12 |
+- |
+- |
+2 |
+Nose |
+Laser |
+3 |
+5 |
+- |
+- |
+- |
+- |
+2 |
+LW |
+LBX |
+2 |
+6 |
+6 |
+- |
+- |
+- |
+1 |
+LW |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+1 |
+LW |
+LRM |
+5 |
+12 |
+12 |
+12 |
+- |
+- |
+2 |
+LWA |
+Laser |
+3 |
+5 |
+- |
+- |
+- |
+- |
+1 |
+LWA |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+2 |
+RW |
+LBX |
+2 |
+6 |
+6 |
+- |
+- |
+- |
+1 |
+RW |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+1 |
+RW |
+LRM |
+5 |
+12 |
+12 |
+12 |
+- |
+- |
+1 |
+RWA |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+2 |
+RWA |
+Laser |
+3 |
+5 |
+- |
+- |
+- |
+- |
+2 |
+LWA |
+Laser |
+3 |
+5 |
+- |
+- |
+- |
+- |
+1 |
+LWA |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+1 |
+RWA |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+2 |
+RWA |
+Laser |
+3 |
+5 |
+- |
+- |
+- |
+- |
+4 |
+Aft |
+Laser |
+3 |
+5 |
+- |
+- |
+- |
+- |
+2 |
+Aft |
+Pulse |
+10 |
+9 |
+9 |
+- |
+- |
+- |
+1 |
+Aft |
+LRM |
+5 |
+12 |
+12 |
+12 |
+- |
+- |
+Armament |
+2 Gauss Rifles
+10 tons Gauss Ammunition
+2 Ultra/20 Autocannons
+16 tons Ultra Ammunition
+4 LB 10-X Autocannons
+16 tons LB-X Ammunition
+4 ER PPC's
+2 Large Pulse Lasers
+4 LRM 15 + Artemis Missile Racks
+12 tons LRM Ammunition
+10 Medium Lasers
+|
+|
+Notes |
+Designed using AT2. All values given in
+standard scale. |
+History |
+The Buetos-class Assault DropShip is
+the newest Assault DropShip from
+Norfolk Naval Designs. Like the
+Accipiter-class, the Buetos is simply
+an overgrown fighter. The Buetos-class
+also resembles the Accipter and Osprey,
+have the swan-like appearance. Its
+powerful engine allows the Buetos to
+generate 3.5 G's of sustained thrust,
+which is equal to that of medium
+fighters. The Buetos-class carries an
+impressive and deadly arsenal of
+weapons. The nose weapons bay carries
+two Gauss Rifles and two Class 20 Ultra
+Autocannons; enough firepower to
+decimate most fighters. The nose
+weapons bay is rounded out with two
+Medium Lasers and a single LRM 15
+Missile Rack with Artemis IV FCS. Each
+forward wing bay houses an Extended
+Range Particle Projection Cannon, LRM
+15 Missile Rack with Artemis IV FCS,
+and dual Class 10 LB-X Autocannons.
+This however, comes at the price of
+lack of firepower in the aft arc. Only
+two Medium Lasers and a single ER PPC
+are mounted in the rear of each wing,
+while the aft bay carries only a pair
+of Large Pulse Lasers and the fourth
+LRM 15 Rack with Artemis. The crew of
+ten each has their own small, yet
+comfortable cabin. Like all NND
+designs, the Buetos-class has enough
+heat sinks to allow the firing of all
+weapons at once. Buetos-class Assault
+DropShips are intended for system
+defense, but may be carried by WarShips
+as part of their escort. |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |

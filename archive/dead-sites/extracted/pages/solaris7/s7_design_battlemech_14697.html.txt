@@ -1,0 +1,219 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=14697
+WAYBACK CAPTURE: 20101217174222
+FILE: pages/solaris7/s7_design_battlemech_14697.html
+TITLE: King Crab KGC-20-A
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14697
+FRIDAY, DECEMBER 10, 2010
+113 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14697 ]
+King Crab KGC-20-A
+Level: Custom Level 3 / 3075
+Era [Rules]: Dark Ages [Advanced Rules]
+Technology: Inner Sphere  Biped
+Tonnage: 100 Tons
+Designer: MechWarriorfreak
+Armory: Custom Assault Battlemechs
+King Crab KGC-20-A
+Rules Level: |
+Advanced Rules |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3138 |
+Extinct By: |
+Never |
+Chassis: |
+Unknown Standard |
+Power Plant: |
+Unknown 300 Light Fusion Engine |
+Cruising Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Unknown Standard Armor |
+Armament: |
+1 Heavy PPC |
+1 Ultra AC/10 |
+1 LRM-10 |
+2 ER Medium Lasers |
+2 SRM-6s |
+Manufacturer: |
+Unknown |
+Primary Factory: |
+Unknown |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+Technology Base: |
+Inner Sphere |
+100.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+17,934,000 C-Bills |
+BV2: |
+2,104 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+10.00 |
+Engine: |
+300 |
+Light Fusion Engine |
+14.50 |
+Walking MP: |
+3 |
+Running MP: |
+5 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+17 (34) - Double (12 in engine) |
+7.00 |
+Heat Sink Locations: 2 LT, 1 RT, 2 RA |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: |
+307 points - Standard Armor |
+19.50 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+31 |
+47 |
+Center Torso (rear): |
+|
+15 |
+R/L Torso: |
+21 |
+32 |
+R/L Torso (rear): |
+|
+10 |
+R/L Arm: |
+17 |
+34 |
+R/L Leg: |
+21 |
+42 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Heavy PPC |
+RA |
+15 |
+4 |
+10.00 |
+Ultra AC/10 |
+LA |
+4 /shot (8.0 max) |
+7 |
+13.00 |
+LRM-10 |
+RT |
+4 |
+2 |
+5.00 |
+SRM-6 |
+RT |
+4 |
+2 |
+3.00 |
+SRM-6 |
+LT |
+4 |
+2 |
+3.00 |
+2 ER Medium Lasers |
+CT |
+10 |
+2 |
+2.00 |
+@Ultra AC/10 (30) |
+LA |
+-- |
+3 |
+3.00 |
+@LRM-10 (24) |
+RT |
+-- |
+2 |
+2.00 |
+@SRM-6 (15) |
+RT |
+-- |
+1 |
+1.00 |
+@SRM-6 (15) |
+LT |
+-- |
+1 |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 10 |
+Points: 21 |
+3 |
+4 |
+4 |
+3 |
+0 |
+4 |
+2 |
+Structure: 5 |
+|
+Special Abilities: SRCH, ES, SOA, SRM 1/1/0, IF 1 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+12/14/2010
+Ice Hellion
+This is no longer a King Crab but something different and quite interesting.
+CASE would be nice to protect it.
+Nice job.
+12/11/2010
+Warlock
+Like Ice said fluff would be nice.
+Beside that, nice mech, i dont know if i would still call this a King Crag anymore though.
+I would also drop the Ultra AC, and down grade the SRM6 to SRM4, but i would replave these with a Gauss Rifle and ammo. This would give it alittle feel of a King Crab again.
+12/11/2010
+Ice_Lion
+No fluff so I dont quite understand the weapons lay-out. Personally I am not a fan of IS Ultra's larger than the Ultra 5 as they seem to scale innefficiently. I'd favor replacing with an ER Lg/Ultra 5 in the same space (2 tons of ammo). As to the LRM 10, scale back the SRM6's to SRM4's and up-scale the LRM to a 15-rack and shift the ammo to the LT for both LRM and SRM (possibly swapping a ton to inferno). and last, drop that silly half ton extra of armor and CASE the LT!
+PS: optional, trade ER Med's for standards *shrug*
+@Warlock: WoB did King Crab refits with HPPC's in each arm, this could be a refit of one, though again, no faction listings
+Design Updated on 12/10/2010 5:03:36 PM

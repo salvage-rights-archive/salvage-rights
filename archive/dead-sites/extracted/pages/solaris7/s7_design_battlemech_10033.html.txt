@@ -1,0 +1,269 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10033
+WAYBACK CAPTURE: 20080531172131
+FILE: pages/solaris7/s7_design_battlemech_10033.html
+TITLE: Harconen lll
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10033
+WEDNESDAY, MAY 28, 2008
+UPDATE: 5/29/2008
+59 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10033]
+Harconen lll |
+Level: |
+Custom
+Level 2
+/ 3067 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+100
+Tons |
+Designer: |
+Tigershark
+|
+Armory: |
+American Arms Incorparated
+|
+|
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER
+23, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Harconen lll |
+Tech: |
+Inner Sphere / 3067 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+100 tons |
+Chassis: |
+Standard |
+Power Plant: |
+300 Ford Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard with CASE Standard |
+Armament:
+2 NAIS Model 2b Rotary AC/5s
+3 Sorenstein V Medium Lasers
+1 Sunglow Prism-Optic Small Pulse Laser
+1 Valiant Arbalest LRM 15 w/ Artemis IV
+Manufacturer:    American Arms Incorperated
+Location:    Terra
+Communications System:    Dalban Commline
+Targeting & Tracking System: Cyclops 9
+Overview:
+Based on the Harconen l design while striving to creat a cost effective mech. Though the result was a monster comparable to most assault class mechs. We took carfull time with this behemoth over 3 years before the first two harconens were in production. This was done so too alow for hype to build up and alow for a sizable price increase.
+Capabilities:
+MY god it has 2 Rotary autocannon 5s supported by 1 LRM15 with artemis fire controll, 3 medium lasers, a small pulse laser, and a ERsmall laser. It may be slow but its got a standard fusion ensuring pilot protection as well as 19.5 tons of armor.
+Type/Model: |
+Harconen lll |
+Mass: |
+100 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+152 pts Standard |
+0 |
+10.00 |
+Engine: |
+300 |
+6 |
+19.00 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+14 Double [28] |
+6 |
+4.00 |
+(Heat Sink Loc: 2 RT) |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+304 pts Standard |
+0 |
+19.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+31 |
+44 |
+|
+Center Torso (Rear): |
+|
+15 |
+|
+L/R Side Torso: |
+21 |
+32/32 |
+|
+L/R Side Torso (Rear): |
+|
+10/10 |
+|
+L/R Arm: |
+17 |
+34/34 |
+|
+L/R Leg: |
+21 |
+42/42 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Rotary AC/5 |
+RA |
+1 |
+120 |
+12 |
+16.00 |
+(Ammo Loc: 3 LT, 3 RT) |
+1 Medium Laser |
+RA |
+3 |
+|
+1 |
+1.00 |
+1 Rotary AC/5 |
+LA |
+1 |
+|
+6 |
+10.00 |
+1 Medium Laser |
+LA |
+3 |
+|
+1 |
+1.00 |
+1 Small Pulse Laser |
+RT |
+2 |
+|
+1 |
+1.00 |
+1 LRM 15 w/ Artemis IV |
+LT |
+5 |
+24 |
+7 |
+11.00 |
+(Ammo Loc: 3 LT) |
+1 Medium Laser |
+CT |
+3 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+LT RT |
+|
+|
+2 |
+1.00 |
+TOTALS: |
+|
+28 |
+|
+68 |
+100.00 |
+Crits & Tons Left: |
+|
+|
+|
+10 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+10,586,000 C-Bills |
+Battle Value: |
+2,121 |
+Cost per BV: |
+4,991.04 |
+Weapon Value: |
+3,481 / 3,367 (Ratio = 1.64 / 1.59) |
+Damage Factors:     |
+SRDmg = 49; MRDmg = 32; LRDmg = 7 |
+BattleForce2: |
+MP: 3,    Armor/Structure: 8/8 |
+|
+Damage PB/M/L: 8/7/1,    Overheat: 0 |
+|
+Class: MA,    Point Value: 21 |
+|
+Specials: if |
+Created with HeavyMetal Pro
+|
+User Reviews
+Design Updated on 5/29/2008 3:22:27 PM
+5/29/2008
+Ice Hellion
+I like the raw firepower of its design and its capacity to still annoy people at longer ranges.
+I would drop one Heat Sink (not needed) to give it the missing ton of ammo for the LRM-15.
+An interesting concept.
+Design Updated on 5/28/2008 6:51:57 PM
+5/29/2008
+Prime
+Indeed. At ranges over 15 it has only 3 LRM 5's, and at 3/5 movement, it's not closing the distance very quickly. A stock 3025 Vindicator that plays a good game of keepaway could challenge this mech 1 on 1. (And lose, but still... a 45 tonner shouldn't even be a challenge.)
+Your series' dedication to autocannon technology is cool, but remember that relying ONLY on autocannons is a good way to get outgunned. Mixing an autocannon or gauss rifle with another system like an LRM or a PPC provides more firepower, decent heat management, and good ranged response... all for about the same weight and space.
+EDIT - LRM15 with Artemis is a good change. I'd suggest dumping the ER Small and a half ton of armor (it's only providing you 3 points anyway) and bumping up the LRM ammo.
+5/28/2008
+Prince of Darkness
+Interesting, but way too short-ranged. The LRM 5's can only really provide spread damage, and the SPL/ER SL serve little purpose. Some LRM 15 would be a better idea.

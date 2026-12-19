@@ -1,0 +1,142 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6813
+WAYBACK CAPTURE: 20071011131339
+FILE: pages/solaris7/s7_design_battlemech_6813.html
+TITLE: Recondo COM-2R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #6813
+SATURDAY, AUGUST 12, 2006
+77 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6813]
+|
+Recondo COM-2R |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+25 Tons |
+Designer: |
+Ironraven |
+Armory: |
+Miscellanious UnJunk |
+BMI (BattleMech Designer) File |
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+Tags |
+recon |
+|
+BATTLEROM IMAGE JULY 15, 3048 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+COM-2R Recondo
+BattleMech Technical Readout
+COM-2R Recondo
+Mass: 25 tons
+Chassis: Coventry Metal Works
+Power Plant: GM 150
+Cruising Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Ferro-Fibrous
+Armament:
+2 Coventry Streak SRM-2s
+1 Hesperus-B3M Medium Laser
+1 Active Probe
+1 ECM Suite
+Manufacturer(s):
+Coventry Metal Works
+Communications System: TharHes Crystal Flower RG-2
+Targeting & Tracking System: TharHes Star Shark
+Overview:
+Declassified in 3049, the COM-2R
+Commando is intended to serve as a "pointman" for it's
+unit, and as an advanced reconisance mech. Dubbed the
+"Recondo" by it's pilots, these mechs are built around the
+frame of the COM-2D, allowing those units taken off front
+line duty as the -5S is produced to be given new life.
+While not as well armed as the -2D, the Recondo is
+intended to be used as part of a unit. Still equipped with
+the Hesperus-B3M medium laser in the left arm, the
+origional missile systems have been replaced. The SRM-6
+and it's ammunition have been removed to make space for
+an active probe and ECM suite, allowing it see and not be
+seen as it patrols. The SRM-4 has been replaced with a
+pair of twin-tubed, streak-type launchers. Each of these
+luanchers is as effective as an average salvo of four unguided
+SRMs. These have the added advantage of not
+launching unless they have a confirmed target lock,
+allowing the Recondo to lie in ambush until it has a
+possitive shot. Most pilots tie the two weapons together in
+the fire control system for that first shot, allowing an almost
+gaurenteed kill or crippling against most light mechs, with
+the laser a heartbeat behind if they fire.
+The origional armour is belived to have been replaced with ferro-fiberous armour, improving the defensive capabilities while reducing weight. As these mechs are refits, they only way to know for sure will be to see how much damage they can take. Often used in conjunction with the Commando-2D or
+5S, the Recondo is most frequently paired with the
+LRM-armed -3D Commando varient (or other similiarly armed
+mechs with the same mobility profile) for a two unit patrols
+and special missions. While the exact number of
+Recondos is classified, it is estimated that perhaps
+as many as 40 mechs have undergone this modification,
+and are used exclusively by Stiener units of the
+Federated Commonwealth.
+Type: COM-2R Recondo
+Technology Base: Inner Sphere Level 2 3025
+Tonnage: 25
+| | | | | |
+Equipment | | Mass |
+Internal Structure: | | | | 2.5 |
+Engine: | 150 | | | 5.5 |
+| Walking MP: | 6 |
+| Running MP: | 9 |
+| Jumping MP: | 0 |
+Heat Sinks: | 10 | | | 0.0 |
+Gyro: | | | | 2.0 |
+Cockpit: | | | | 3.0 |
+Armor Factor: | 72 FF | | | 4.0 |
+| | Internal | Armor |
+| | Structure | Value |
+| Head: | 3 | 8 |
+| Center Torso: | 8 | 10 |
+| Center Torso (Rear): | | 3 |
+| R/L Torso: | 6 | 7 |
+| R/L Torso (Rear): | | 2 |
+| R/L Arm: | 4 | 7 |
+| R/L Leg: | 6 | 9 |
+BV : 534 Cost : 2303750
+Weapons and Ammo | | Location | Critical | Heat | Mass |
+Medium Laser | | LA | 1 | 3 | 1.0 |
+Streak SRM-2 | | RA | 1 | 2 | 1.5 |
+Streak SRM-2 | | RA | 1 | 2 | 1.5 |
+@Streak SRM-2 (50) | | RT | 1 | 0 | 1.0 |
+Beagle Active Probe | | CT | 2 | 0 | 1.5 |
+Guardian ECM Suite | | LT | 2 | 0 | 1.5 |
+2 Heat Sink | | RL | 2 | 0 | 0 |
+2 Heat Sink | | LL | 2 | 0 | 0 |
+Ferro-Fiberous | | LA | 7 | 0 | 0.0 |
+Ferro-Fiberous | | RA | 6 | 0 | 0.0 |
+Ferro-Fiberous | | LT | 1 | 0 | 0.0 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+8/22/2006 |
+|
+More armor and a similar damage profile thanks to a better heat management.
+Also the added electronicals are great things for such a recon 'Mech.
+Nice job. |
+|

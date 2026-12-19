@@ -1,0 +1,384 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5770
+WAYBACK CAPTURE: 20071013121922
+FILE: pages/solaris7/s7_design_battlemech_5770.html
+TITLE: Ringhal 1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #5770
+SUNDAY, FEBRUARY 26, 2006
+UPDATE: 8/21/2007
+202 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5770]
+|
+Ringhal 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Biped |
+Tonnage: |
+60 Tons |
+Designer: |
+truegrit |
+Armory: |
+ViMH Designs |
+|
+Faction Availability |
+|
+Clan Cloud Cobra |
+Clan |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JUNE 12, 3064 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+"Well, I have to say, I'm impressed. I have seen the technical specifications, of course, so I know in my head how much damage those HE missiles are capable of doing. When you are there on the battlefield, however, all you see are these relatively little launchers. Compare that to a Blood Kite - when that thing opens up, it is an almost opaque swarm of missiles. So you see, what, twenty-seven? About thirty missiles headed towards you. Respectable for a medium BattleMech perhaps. And then the next thing you know your BattleMech is being pummeled and almost half your armor is gone."
+- Star Commander Kevin Riaz, Ringhal combat trial opponent
+Overview:
+Always welcoming new technology, Clan Cloud Cobra scientists were quick to realize the power inherent in the flexibility of the Coyote's advanced tactical missile systems. When they acquired the technology, the Cloud Cobras saw that they now possessed, in essence, an omni-weapon. By varying the warhead payload for a unit equipped with ATMs, the unit could serve a number of different purposes. Because the Cobras continue to work with limited resources from their slim holdings, the scientists hoped to create a standard chassis that could be tuned for a number of roles by using the launchers as the primary armament. To test the effectivenss of this design strategy, they put together the Ringhal .
+Capabilties:
+For a heavy Clan warmachine, the Ringhal appears to be barely-armed. Even a quick glance shows that it only carries a trio of missile launchers, and a laughable array of small-caliber machine guns. However, only those unfamiliar with ATMs would make the mistake of underestimating the potential locked behind the launcher doors. When firing the special HE warheads, each launcher can rip through armor, equaling or even surpassing the damage output of a superheavy autocannon. Indeed, when headed for close-combat assault or dueling, warriors often eschew the other ammunition types, opting to gear their 'Mech for the biggest bang for their proverbial buck.
+Of course, per the original design brief, the Ringhal can slip into another role by using the other ATM warheads. When used as fire-support, it carries missiles that exceed the normal LRM munitions in range, allowing the 'Mech rain fire down on its enemies while staying out of harm's way. When entering combat with limited intelligence on the enemy, the five spacious ammunition bins allow for a more subtle mix of munitions than most ATM-equipped units, letting the warriors and technicians design a loadout that ensures that the 'Mech will be able to handle the most likely scenarios.
+Without a flexible base, however, the variety of options for the missile launchers would not even matter. Fortunately, the engineers took the time to blend mobility and endurance into the Ringhal . Capable of an 80+ kph top speed, the Ringhal can match most Clan heavy 'Mechs in speed. The open-mindedness found in the Cobras gave the scientists the confidence to install jump jets as well, counting on the warriors to use this edge to outmanuever opponents on the battlefield. Even though continual fire from the Ringhal's machine guns would normally never give another heavy pause, those same bullets could prove deadly when shot from behind.
+Deployment:
+Although created shortly after the introduction of ATM technology into Clan Cloud Cobra, it is only recently that the Ringhal has become a production model. In the fighting on Homer, the few Ringhals that were present acquitted themselves well against the Steel Vipers, each one accounting for at least one kill before being taken out of combat.
+Variants:
+Althoug the Ringhal was designed as a proof-of concept, it's performance justified its adoption into the Cloud Cobra touman. Despite the shift in tactical bias towards mobility, some warriors still prefer to stay ground-bound, removing the jump jets to make room for an additional missile launcher.
+Type: Ringhal |
+|
+|
+|
+|
+|
+|
+|
+|
+Technology Base: Clan   |
+|
+|
+|
+|
+|
+|
+|
+Movement Type: Biped   |
+|
+|
+|
+|
+|
+|
+|
+Tonnage: 60   |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+|
+|
+|
+Mass |
+|
+|
+|
+|
+Internal Structure: |
+|
+|
+|
+6 |
+|
+|
+|
+|
+Engine: |
+|
+|
+300 XL |
+|
+9.5 |
+|
+|
+|
+|
+Walking MP:   |
+|
+5 |
+|
+|
+|
+|
+|
+|
+Running MP:   |
+|
+8 |
+|
+|
+|
+|
+|
+|
+Jumping MP:   |
+|
+5 |
+|
+|
+|
+|
+|
+|
+Heat Sinks:   |
+|
+10 [20] |
+|
+10 |
+|
+|
+|
+|
+Gyro: |
+|
+|
+|
+|
+3 |
+|
+|
+|
+|
+Cockpit: |
+|
+|
+|
+|
+3 |
+|
+|
+|
+|
+Armor Factor: |
+|
+184 |
+|
+11.5 |
+|
+|
+|
+|
+|
+|
+|
+Internal Structure |
+Armor Value |
+|
+|
+|
+|
+|
+Head |
+|
+|
+3 |
+9 |
+|
+|
+|
+|
+|
+Center Torso   |
+|
+20 |
+25 |
+|
+|
+|
+|
+|
+Center Torso (rear) |
+|
+|
+12 |
+|
+|
+|
+|
+|
+R/L Torso |
+|
+|
+14 |
+20/20 |
+|
+|
+|
+|
+|
+R/L Torso (rear) |
+|
+|
+8/8 |
+|
+|
+|
+|
+|
+R/L Arm |
+|
+|
+10 |
+17/17 |
+|
+|
+|
+|
+|
+R/L Leg |
+|
+|
+14 |
+24/24 |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Weapons and Ammo |
+|
+Location |
+|
+Tonnage |
+|
+Ammo |
+|
+Tonnage |
+ATM 9 |
+|
+|
+RA |
+5 |
+35 |
+5 |
+|
+|
+|
+ATM 9 |
+|
+|
+LA |
+5 |
+|
+|
+|
+|
+|
+ATM 9 |
+|
+|
+RT |
+5 |
+|
+|
+|
+|
+|
+Light Machine Gun |
+|
+LT |
+0.25 |
+100 |
+0.5 |
+|
+|
+|
+Light Machine Gun |
+|
+LT |
+0.25 |
+|
+|
+|
+|
+|
+Light Machine Gun |
+|
+LT |
+0.25 |
+|
+|
+|
+|
+|
+Light Machine Gun |
+|
+LT |
+0.25 |
+|
+|
+|
+|
+|
+Light Machine Gun |
+|
+RA |
+0.25 |
+|
+|
+|
+|
+|
+Light Machine Gun |
+|
+LA |
+0.25 |
+|
+|
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+2/27/2006 |
+|
+Impressive long range or short range firepower (depending on the ammo loaded). The concept is interesting and introduces the flexibility of an OmniMech into a non OmniMech.
+I would second Warhawk and suggest to remove 4 Light MGs for 2 ER Micro Lasers and 1 ton of ammo.
+Nice job. |
+Warhawk |
+0 |
+2/27/2006 |
+|
+Nice bit of firepower potential with the ATM racks, but the Light MGs aren't really that impressive. Maybe a grouping of ER Micro Lasers would make up for the ammo needed to give the MGs their potential and it would fit in with the Cloud Cobras and their laser industry capabilities. |
+|

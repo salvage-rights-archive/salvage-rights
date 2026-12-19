@@ -1,0 +1,252 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=14627
+WAYBACK CAPTURE: 20101127194556
+FILE: pages/solaris7/s7_design_battlemech_14627.html
+TITLE: THELarbalest THL-B
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14627
+TUESDAY, NOVEMBER 23, 2010
+117 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14627 ]
+THELarbalest THL-B
+Level: Custom Level 1 / 3025
+Era [Rules]: Succession Wars [Introductory]
+Technology: Inner Sphere  Biped
+Tonnage: 60 Tons
+Designer: Samaritan
+Armory: Trellisane National Guard
+Faction Availability
+BattleMech Technical Readout
+Type/Model: |
+THELarbalest THL-B |
+Tech: |
+Inner Sphere / 3025 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 1, Standard design |
+|
+|
+Mass: |
+60 tons |
+Chassis: |
+Standard |
+Power Plant: |
+180 GM Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+3 Standard Jump Jets |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Durrelex Heavy Armor |
+Armament:
+6 Irian Weapon Works LRM 5s
+8 Hellion Type II b Medium Lasers
+Manufacturer:    GRC CAFR Group
+Location:    Trellisane
+Communications System:    Trellcom 69
+Targeting & Tracking System: SyncomVax
+Overview:
+In 3024 the High Guard mission to pacify the Anton Marches had escallated to the point that   separatists and corporate raiders alike enjoyed the open support of "rogue" units from local militias.   This open warfare had been coordinated with an attempt to cripple the Trellisane economy   in the League Courts by contesting the proceeds from siezed goods and properties.   The Trellisane Letters of Marik and Reprisal authorized armed interventions in the name of the League and required the local Militias to cooperate with logistical and G2 support.   In reality the High Guard was forced to maintain it's own support services and carefully vete the local help.
+Nowhere was this more obvious than in the deployment of the Sardis Monitor.   Trellisane Industry had taken the Behemoth hull and put it through a refit redesigned to operate as an orbital logistics base for High Guard deployments.   An entire Mechanized Brigade could be deployed from orbit within minutes from the Sardis, but in practice operational security required that mechs be kept in rotational ephemeri around the planete while the Sardis remained under thrust.   The increased expense and tempo of the Sardis deployments from system to system began to put pressure on the Trellisane National Guard to justify the limited Mech Bays with heavier and more capable units.
+By 3027 the call for the serial production of a heavy chasis could no longer be denied.
+The High Guard needed a rugged all terain jump capable heavy mech that could be called upon to interdict the one shot Thunderbolt Light Artillary Rocket strikes popular within the Anton Marches.   The new mech would also need to specialize in the long range manuever dueling that had come to dominate "Rogue" cavalry strikes against isolated mech lances
+Capabilities:
+The High Guard needed a rugged all terain jump capable heavy mech that could be called upon to interdict the one shot Thunderbolt Light Artillary Rocket strikes popular within the Anton Marches.   The new mech would also need to specialize in the long range manuever dueling that had come to dominate "Rogue" cavalry strikes against isolated mech lances.   As a heavy mech chasis built specifically to maximize the throw weight of the Sardis Mobile Base mech compliment, the THELarbalest was specialized as a Fire Support and Mech Destroyer chasis.   An anti personel suite was not considered necessary for a mech chasis that would be backed up by a mechanized brigade.   This coupled with the THEL-Trophy dazler laser heads and flechete rounds available to the LRMs allowed the THELarbalest design team to economize and specialize as few Trellcraft could.
+The THELarbalest design was passed off as a multi-role Artillery Point Defense Grid and AAA platform in the early debates in the House of Congress.   Once the defense appropriations bill had passed muster in the House, the Senate Armed Services Committee took their turn at the trough.   The GRC CAFR Group managed to prove the old addage that defense contracting was a profitable buisness, all the more so a second time at twice the price.
+Two complete THEL-Trophy Point Defense systems were built into the THELarbalest.   These bays were configured as rear facing artillery interdiction systems in order to meet the letter of House Ways and Means Committee support, but in reality the laser heads could be installed to the fore or aft as required by the mission.   The vast majority of the machines wound up splitting the two systems fore and aft to simplify their role as a range bracketed support battery.   This coupled with the 6 Irian Weapons works LRM 5s gave the THELarbalest a solid base of fire throughout the short, medium, and long range engagement brackets.
+The Irian Weapons Works LRM 5 is one of the most common weapon systems in service with the conventional vehicles of the TNG.   As such it was a natural choice for engineers seeking to economize on the mass and thermal load of a mech main battery.   As with the Razorback of old, the THELarbelest sought to perform the AAA role by maximizing the joy that could be assigned to multiple vectors.   The THELarbalest design team parted company with their revered ancestors by placing the missile batteries in flipable arms rather than entirely to the rear.   In this manner 30 missiles could be brought to bear against any target at a moments notice.   This light weight, direct fire, and AAA capable indirect fire aritillery system could hold it's own with the direct energy and solid shot cannons wielded by the weightier opposition.
+The Trellcraftsmen assigned to turn committee speced mandates into viable war machines had a reputation for conserving mass.   The GM 180 Fusion plant was a magnificent multi role power plant and a wide range of platforms had been built around it.   Unfortunately the reduced logistics signiture of the uniform power plant began to falter with the heavier platforms in service.   The limitations of the GM 180 left Trellisane with a single 60 ton platform among the heavy weight mech chaseys.   Although 60 tons barely qualified as a heavy platform the GM 180 could only drive the mech to 50 KPH.   This was considerably inferior to the Inner Sphere standard of 60 KPH.   In order to overcome this handicap, the design team chose to take the risk of incorporating a jump jet suite capable of 90 meter intervals.
+The Trellisane arms industry had been rationalized along the lines of a platonic civil defense zoning code predicated upon the reality of the 1st and 2nd   Succession Wars liberal use of WMDs.   As such, contracting and assembly for anything remotely worthy of such attentions had to meet stringent guidlines for continuity of war materiel production.   The intent of the legislation was to keep every State a free and soveriegn power with the wherewithal to wage war, yet another hard lesson from the Civil War.     This distributed manufacturing model was designed to allow for an effective common defense to be raised and supported from anywhere in the system.   The net effect of these Constitutional provisions was to provide for targetted pork legislation across multiple redundant over capacities within the defense contracting community.   In most communities conventional vehicles and small arms were all that could be maintained., but for the lucky few, manna from heaven came in form of 60 ton Congressional pork bellies.
+While this distributed manufacturing system provided for a resilitant war time industrial capacity, the differing component manufacturers could not always be made to work in harmony.   Up to 25% of the mechs in service with the High Guard operated with chronic mechanical dificulties modifying PSC and weapons targeting.   Entire units rolled in and out of this impaired condition as varrying defense industrialists won maintenance appropriations contracts for the Department of Defense.   The regular incorportation of jump jets was therefore avoided where possible.
+The THELarbalest was one of the few exceptions to the no jump jet policy.   Intended to operate from orbit in rough terrain.   Jump jets could not be left out of the service suite.   A tandem inline cockpit was provided to mitigate these difficulties by providing seperate pilot and gunner crew posititons.   While the increased specializaton of the crew did improve the piloting and gunnery performance of the mech, paying two mechwarriors to field Trellcraft such as these discouraged wider distribution within the League.
+As the mech was unavoidably slow, a respectable punch at long range would need to be available to the chasis as well.   6 LRM5s with 120 salvos was deemed sufficient to engage the enemy long enough for conventional air assets to be vectored in to settle the matter.   As the High Guard was frequently called upon to interdict surfact to surface strategic missile strikes, two batteries of 4 THEL-Trophy lasers were mounted as well.   These dual role range bracketed direct fire and artillery point defense grid systems could be configured fore or aft as the mission required.
+In the final analysis, the THELarbalest accomplished the task for which it was designed; It provided a hard hitting tough platform that could maximize the combat denstity of the Sardis mech bays.
+Battle History:
+Tamarind.   If there is another world more troublesome in all the League, few have made the attempt to lay claim to the title.   A rebelious people floundering in a democracy poised to become a dictatorship, Tamarind has ever been a thorn in Janos' side.   The S.A.F.E Station Chief on Tamarind commands a small army of agents dedicated to keeping civil war at bay and keeping interplanetary commercial interests secure.   With three agents assigned to Tamarind for every one that would suffice anywhere else, the High Guard Mission is an especially welcome sight in the eyes of Marik's Kingsmen.
+In 3028 the 195th Mechanized Cavalry Brigade rotated through another tour of duty over Tamarind aboard the TNS Sardis.   The Trellisane naval task force consisted of the TNS "Sardis", a Mule collier "Hote", and a mercenary Leopard "Fire For Hire".   The Task Force had been rotated through the Tamarind naval station for maintenance and refit as well as to show the collours and keep the peace.
+Four months into the tour the Parliamentary election cycle began to heat up with allegations of electronic vote tampering.   This coupled with the triggering of a conditioned manchurian candidate durring a live broad cast sparked a riot which lead to the deaths of numerous prominent citizens.   Several artists were included among the victims.
+With the death of the artists, a number of "patriots"   came into the instant wealth which accrued to their works.   With little consideration and a lot of outrage, this fortune was spent on an attempt in the courts to challenge the recent election.   When it became obvious that the courts could not be trusted, those funds were turned to insurrection.
+On January 25th 3028 an assassination attempt on the Tamarind Parliament en mass was made with a 30 minute barrage of over 40 Thunderbolt SS 5s deployed from tractor trailer cansiters stacked at the starport.   The successfull distraction of the 195th drop ready lance of THELarbalests resulted in a protracted counter battery duel.   The High Guard attempted to silence the rebel tubes all the while lazing LAR fire arcs across suburban housing.   A series of well paid missunderstandings ensured the escalation of the fight to include rebelious elements of Port Securty.
+This distraction provided the necessary time to move a reinforced Battalion of foot rifles into position to storm the central bank offices and abduct senior regulatory administration personnel.   A Tammarind Lt. Colonel working with the rebels provided security for the ransacking of the capital government archives by obstructing and miss directing security and emergency service personel for two and half hours under the pretext of his loyal service to the country.   Tens of millions of government and central bank cartel   records were thus dumped onto the planetary data network before the raiders successfully dispersed back into the population.
+Within 24 hours the fighting was over and Tamarind Millitia forces had restored order.   Over the next three days the shock and rage of an entire nation culminated in a volcanic insurrection against the naked treason and corruption revealed in documentaion taken in the raid.   Police, millitary, and government office holders alike began to take matters into their own hands acting upon the information as their concience or lack there of dictated.   into this paralysis, the 195th was ordered to hot drop into the capitol and secure the space port.
+Soon after a shaky chain of command had been restored in the capitol, the Prime Minister gave the 195th orders to secure each of the military bases and cities that had fallen into chaos as like minded rebels sought to form a coherent resistance.   A rapid succession of battalion strength high altitude drops and reorganized Tamarind garrisons began to spread in every direction in a bid to stop the civil war before it had time to properly coalesce.
+This attempt to restore order began to bog down as armed citizens took to the streets.   The mob had no capacity to reason and no clear line of representation for parley.   As such, Tamarind troops and politicians who could otherwise be swayed to see reason found themselves compeled to succor the people in thoughtless penny packet slaughters.   This resistance was no match for the regular military, but peer to peer video of the carnage threatened to inflame entire line units into joining the rebel ranks.
+Into this firestorm came a chilling scene from mideval terrestrial history.   A nationwide broadcast of the summary executions of the Chief Justices, Parliament, and the Oficers and share holders of the national central bank.   With this gross miscarriage of vengence masquerading as justice, the mob could no longer find the ardour necessary to storm the ranks of professional soldiery.
+Years later when the investigations into the intelligence failure finnally played out before a League commission.   Egard Cayce, a ranking survivor among the S.A.F.E. remnant on Tamarind, testified to the effect that no middle class shorn of it's wealth, trade, and recousre to the courts,   could be expected to accept slavery and death when suddenly embued with the where withal to do some thing about it.   The ignorance, arrogance, and criminality of the insurrection could not obscure the fact that moral and patriotic impulses compeled a few to give their countrymen an opportunity to choose between a restoration of civil freedom and the continued slavery in peace.   It was in the end a right thing done in a wrong way, and made possible only by the aggregate strength the Marik family could bring to bear against a lone world in the support of cooperative tyrants.
+Variants:
+The principal variations to the design consist of configuring the THEL-Trophy systems fore or aft.   Some pilots prefer to forgo one battery all together with a brace of 4 heat sinks.   asside from these modular field kits, few company sponsored variants have seen service.
+Notable 'Mechs & MechWarriors:
+Of the many mechwarriors to serve in the THELarbalest, Major Derreck Kone, and Lt. Andras Szabo became widely recognized for their skill and cunning on the Solars 7 mech circuit.   Their long and honorable career as THELarbalest mechwarriors was translated into a successfull stint in the Solaris arrenas for three years before retiring.
+Deployment
+The THELarbalest is exclusively deployed in company strength aboard the Sardis.   By the time production ques could have accomadated more of their numbers in service, technological progress had made superior chaseys availble to the TNG.
+Type/Model: |
+THELarbalest THL-B |
+Mass: |
+60 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+99 pts Standard |
+0 |
+6.00 |
+Engine: |
+180 |
+6 |
+7.00 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+3 |
+|
+|
+Heat Sinks: |
+12 Single |
+5 |
+2.00 |
+(Heat Sink Loc: 2 LL, 2 RL) |
+Gyro: |
+|
+4 |
+2.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+192 pts Standard |
+0 |
+12.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+8 |
+|
+Center Torso: |
+20 |
+30 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+L/R Side Torso: |
+14 |
+20/20 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+10 |
+20/20 |
+|
+L/R Leg: |
+14 |
+24/24 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+3 LRM 5s |
+RA |
+6 |
+120 |
+8 |
+11.00 |
+(Ammo Loc: 2 LA, 2 RA, 1 CT) |
+3 LRM 5s |
+LA |
+6 |
+|
+3 |
+6.00 |
+4 Medium Lasers |
+RT(R) |
+12 |
+|
+4 |
+4.00 |
+4 Medium Lasers |
+LT(R) |
+12 |
+|
+4 |
+4.00 |
+3 Standard Jump Jets: |
+|
+|
+|
+3 |
+3.00 |
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT) |
+TOTALS: |
+|
+36 |
+|
+54 |
+60.00 |
+Crits & Tons Left: |
+|
+|
+|
+24 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+4,432,000 C-Bills |
+Battle Value: |
+1,028 |
+Cost per BV: |
+4,311.28 |
+Weapon Value: |
+799 / 799 (Ratio = .78 / .78) |
+Damage Factors:     |
+SRDmg = 16; MRDmg = 14; LRDmg = 8 |
+BattleForce2: |
+MP: 3J,    Armor/Structure: 5/5 |
+|
+Damage PB/M/L: 2/2/2,    Overheat: 0 |
+|
+Class: MH,    Point Value: 10 |
+|
+Specials: if |
+Created with HeavyMetal Pro
+User Reviews
+11/24/2010
+Donteras
+Also, this 'mech has some long range firepower. The designs that have good bracketed firing capability never really needed to go fast. Granted the long range firepower is a little bit on the wimpy side, but considering the limitations it had to suffer, I think it's a pretty good design.
+I like how if you set aside one ton for flechette ammo, it still has 16 rounds per launcher. Of course, with that many shots, you kinda want to avoid jumping since you will almost always miss if you jump....
+11/24/2010
+jadedtoxicpixie
+Another interesting TNG design, and I like how you've enabled the use of the ThelTrophy to potentially fire forwards :)
+Ice: The speed is limited by the engines Trellisane produces - it only has access to the 240 rated plant... makes sense in fluff terms, even if it requires some serious compromises on game designs :D
+11/23/2010
+Ice Hellion
+I am not sure about this 'Mech.
+It is an interesting approach but is too slow for its own good.

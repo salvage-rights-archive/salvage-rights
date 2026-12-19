@@ -1,0 +1,562 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8577
+WAYBACK CAPTURE: 20071014041222
+FILE: pages/solaris7/s7_design_battlemech_8577.html
+TITLE: Sand Dragon Omni
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8577
+THURSDAY, JUNE 14, 2007
+UPDATE: 6/15/2007
+48 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8577]
+|
+Sand Dragon Omni |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+45 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER 23, 3072 |
+** FOR LOKI USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model:    Sand Dragon Base
+Tech:  Inner Sphere / 3072
+Config:        Biped OmniMech
+Rules: Level 2, Standard design
+Mass:  45 tons
+Chassis:       Endo Steel
+Power Plant:   270 GM Fusion
+Walking Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+------------------------------------------------------------------------------
+==Overview:==
+During the Jihad era,  6 new Wob omnis where sighted on the world of luthien.
+to counter these mechs the draconis Created 6 new omnis of their own. Of the
+medium classes the Sand Dragon is the most noteable. it contains superior
+range than most would expect and is protected when it comes in close range as
+well. one of the Key features on this mech is its top speed, which rivals most
+45 tonners, and keeps this mech out of harms way.
+the Main weapon on the Sand
+dragon is the ER PPC which gives this mech range and  a Sniping capability as
+well. the SRM 6 gives the Sand Dragon close in protection which is vital to
+this mech, considering the ER PPC is the main weapon. During a duel between a
+preta and a Sand Dragon the Sand Dragon Strafed left and hit the Preta With a
+ER PPC  blowing several Key Weapons and destroying the mech.
+Some have linked the Sand Dragon to the jagred, it being they both have
+similar weapons and a similar speed.
+==Capabilities:==
+the Sand Dragon is equipped with a  Endo steel structure and a C3 slave unit
+giving the Sand Dragon a ability to work in lances. the Speed of the  Sand
+dragon is noteable but firepower suffers from it. the Srm 6 is mounted to give
+it close in protection and vain attempts to remove Vehicles and infantry from
+play. though uneffective at both the Sand Dragon is Most noticeably a sniping
+mech due to the main weapon a ER PPC.
+During several Defense operations with  Sand Dragons Sand Dragons are commonly
+deployed with Charons to hide it from radar and disguise it as recon Vehicles
+while the Sand Dragon fires away at targets
+==Battle History:==
+one of  the most succesful front line omnis to be produced
+the Sand Dragon has a pontentially dangerous mix of weapons that covers this mech
+in near any situations and allows the Sand dragons to fight in melee range and From afar.
+in a recent confrontation on New avalon, several Malaks where rooted out by 2 laces of sand Dragons
+and captured 2 of 10 malaks hidden in a City enviroment.
+the Fluff is still not finished yet, i will work on it soon.
+==Variants:==
+Currently as of now there is 4 variants and one expirimental Variant that Has
+Extended LRMs, which is referred as the R Variant and is in testing.
+==Notable 'Mechs & MechWarriors:==
+Garret  Kaufman: During several WOB attacks He would say hidden and ambush
+lights and mediums to reduce the amount of enemys in a attack.
+==Deployment==
+this mech is commonly deployed with the Stone Serpent,The Lindorm, The Balaur, The Zilant
+and the Bakonawa Omnimechs
+--------------------------------------------------------
+Type/Model:    Sand Dragon Base
+Mass:  45 tons
+Equipment: Crits    Mass
+Int. Struct.:  75 pts Endo Steel    14      2.50
+(Endo Steel Loc: 2 LA, 2 RA, 1 LT, 5 RT, 2 LL, 2 RL)
+Engine:        270 Fusion    6     14.50
+Walking MP:   6
+Running MP:   9
+Jumping MP:   0
+Heat Sinks:     10 Double [20]       0       .00
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA        14       .00
+Armor Factor:  152 pts Standard      0      9.50
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     14 20
+Center Torso (Rear):  7
+L/R Side Torso:   11      16/16
+L/R Side Torso (Rear):      6/6
+L/R Arm:   7      14/14
+L/R Leg:  11      22/22
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 C³ Slave Unit  HD      0   1      1.00
+--------------------------------------------------------
+TOTALS:  0  44     33.50
+Crits & Tons Left:  34     11.50
+Calculated Factors:
+Total Cost:        4,827,323 C-Bills
+Battle Value:      600  (+0 for C³)
+Cost per BV:       8,045.54
+Weapon Value:      0 / 0 (Ratio = .00 / .00)
+Damage Factors:    SRDmg = 1;  MRDmg = 0;  LRDmg = 0
+BattleForce2:      MP: 6,  Armor/Structure: 4/4
+Damage PB/M/L: 1/-/-,  Overheat: 0
+Class: MM;  Point Value: 6
+Specials: omni, c3s
+BattleMech Technical Readout
+Type/Model:    Sand Dragon Primary
+Tech:  Inner Sphere / 3067
+Config:        Biped OmniMech
+Rules: Level 2, Standard design
+Mass:  45 tons
+Chassis:       Endo Steel
+Power Plant:   270 GM Fusion
+Walking Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+1 ER PPC
+1 SRM 6
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+--------------------------------------------------------
+Type/Model:    Sand Dragon Primary
+Mass:  45 tons
+Equipment: Crits    Mass
+Int. Struct.:  75 pts Endo Steel    14      2.50
+(Endo Steel Loc: 2 LA, 2 RA, 1 LT, 5 RT, 2 LL, 2 RL)
+Engine:        270 Fusion    6     14.50
+Walking MP:   6
+Running MP:   9
+Jumping MP:   0
+Heat Sinks:     10 Double [20]       0       .00
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA        14       .00
+Armor Factor:  152 pts Standard      0      9.50
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     14 20
+Center Torso (Rear):  7
+L/R Side Torso:   11      16/16
+L/R Side Torso (Rear):      6/6
+L/R Arm:   7      14/14
+L/R Leg:  11      22/22
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 ER PPC RA     15   3      7.00
+1 SRM 6  LT      4   15      3      4.00
+(Ammo Locations: 1 LT)
+1 C³ Slave Unit  HD      0   1      1.00
+CASE Equipment:  LT  1       .50
+--------------------------------------------------------
+TOTALS: 19  51     45.00
+Crits & Tons Left:  27       .00
+Calculated Factors:
+Total Cost:        5,655,635 C-Bills
+Battle Value:      1,025  (+101 for C³)
+Cost per BV:       5,517.69
+Weapon Value:      868 / 868 (Ratio = .85 / .85)
+Damage Factors:    SRDmg = 16;  MRDmg = 8;  LRDmg = 4
+BattleForce2:      MP: 6,  Armor/Structure: 4/4
+Damage PB/M/L: 3/2/1,  Overheat: 0
+Class: MM;  Point Value: 10
+Specials: omni, c3s
+BattleMech Technical Readout
+Type/Model:    Sand Dragon A
+Tech:  Inner Sphere / 3067
+Config:        Biped OmniMech
+Rules: Level 2, Standard design
+Mass:  45 tons
+Chassis:       Endo Steel
+Power Plant:   270 GM Fusion
+Walking Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+1 Medium Laser
+1 ER Large Laser
+1 Large Laser
+1 Small Laser
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+--------------------------------------------------------
+Type/Model:    Sand Dragon A
+Mass:  45 tons
+Equipment: Crits    Mass
+Int. Struct.:  75 pts Endo Steel    14      2.50
+(Endo Steel Loc: 2 LA, 2 RA, 1 LT, 5 RT, 2 LL, 2 RL)
+Engine:        270 Fusion    6     14.50
+Walking MP:   6
+Running MP:   9
+Jumping MP:   0
+Heat Sinks:     10 Double [20]       0       .00
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA        14       .00
+Armor Factor:  152 pts Standard      0      9.50
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     14 20
+Center Torso (Rear):  7
+L/R Side Torso:   11      16/16
+L/R Side Torso (Rear):      6/6
+L/R Arm:   7      14/14
+L/R Leg:  11      22/22
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Medium Laser   RA      3   1      1.00
+1 ER Large Laser RT     12   2      5.00
+1 Large Laser    LT      8   2      5.00
+1 Small Laser    CT      1   1       .50
+1 C³ Slave Unit  HD      0   1      1.00
+--------------------------------------------------------
+TOTALS: 24  50     45.00
+Crits & Tons Left:  28       .00
+Calculated Factors:
+Total Cost:        5,463,962 C-Bills
+Battle Value:      1,015  (+120 for C³)
+Cost per BV:       5,383.21
+Weapon Value:      1,026 / 1,026 (Ratio = 1.01 / 1.01)
+Damage Factors:    SRDmg = 17;  MRDmg = 10;  LRDmg = 3
+BattleForce2:      MP: 6,  Armor/Structure: 4/4
+Damage PB/M/L: 3/2/1,  Overheat: 0
+Class: MM;  Point Value: 10
+Specials: omni, c3s
+BattleMech Technical Readout
+Type/Model:    Sand Dragon B
+Tech:  Inner Sphere / 3067
+Config:        Biped OmniMech
+Rules: Level 2, Standard design
+Mass:  45 tons
+Chassis:       Endo Steel
+Power Plant:   270 GM Fusion
+Walking Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+1 ER Large Laser
+2 SRM 4s
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+--------------------------------------------------------
+Type/Model:    Sand Dragon B
+Mass:  45 tons
+Equipment: Crits    Mass
+Int. Struct.:  75 pts Endo Steel    14      2.50
+(Endo Steel Loc: 2 LA, 2 RA, 1 LT, 5 RT, 2 LL, 2 RL)
+Engine:        270 Fusion    6     14.50
+Walking MP:   6
+Running MP:   9
+Jumping MP:   0
+Heat Sinks:     10 Double [20]       0       .00
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA        14       .00
+Armor Factor:  152 pts Standard      0      9.50
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     14 20
+Center Torso (Rear):  7
+L/R Side Torso:   11      16/16
+L/R Side Torso (Rear):      6/6
+L/R Arm:   7      14/14
+L/R Leg:  11      22/22
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 ER Large Laser RA     12   2      5.00
+2 SRM 4s CT      6   50      4      6.00
+(Ammo Locations: 2 LT)
+1 C³ Slave Unit  HD      0   1      1.00
+CASE Equipment:  LT  1       .50
+--------------------------------------------------------
+TOTALS: 18  51     45.00
+Crits & Tons Left:  27       .00
+Calculated Factors:
+Total Cost:        5,595,823 C-Bills
+Battle Value:      976  (+84 for C³)
+Cost per BV:       5,733.43
+Weapon Value:      826 / 826 (Ratio = .85 / .85)
+Damage Factors:    SRDmg = 16;  MRDmg = 7;  LRDmg = 2
+BattleForce2:      MP: 6,  Armor/Structure: 4/4
+Damage PB/M/L: 3/2/1,  Overheat: 0
+Class: MM;  Point Value: 10
+Specials: omni, c3s
+BattleMech Technical Readout
+Type/Model:    Sand Dragon D
+Tech:  Inner Sphere / 3067
+Config:        Biped OmniMech
+Rules: Level 2, Standard design
+Mass:  45 tons
+Chassis:       Endo Steel
+Power Plant:   270 GM Fusion
+Walking Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+1 LRM 5
+2 Medium Lasers
+2 SRM 4s
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+--------------------------------------------------------
+Type/Model:    Sand Dragon D
+Mass:  45 tons
+Equipment: Crits    Mass
+Int. Struct.:  75 pts Endo Steel    14      2.50
+(Endo Steel Loc: 3 LA, 3 RA, 2 LT, 2 RT, 2 LL, 2 RL)
+Engine:        270 Fusion    6     14.50
+Walking MP:   6
+Running MP:   9
+Jumping MP:   0
+Heat Sinks:     10 Double [20]       0       .00
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA        14       .00
+Armor Factor:  152 pts Standard      0      9.50
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     14 20
+Center Torso (Rear):  7
+L/R Side Torso:   11      16/16
+L/R Side Torso (Rear):      6/6
+L/R Arm:   7      14/14
+L/R Leg:  11      22/22
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 LRM 5  RA      2   24      2      3.00
+(Ammo Locations: 1 LT)
+2 Medium Lasers  RA      6   2      2.00
+2 SRM 4s CT      6   50      4      6.00
+(Ammo Locations: 2 LT)
+1 C³ Slave Unit  HD      0   1      1.00
+CASE Equipment:  LT  1       .50
+--------------------------------------------------------
+TOTALS: 14  53     45.00
+Crits & Tons Left:  25       .00
+Calculated Factors:
+Total Cost:        5,487,073 C-Bills
+Battle Value:      946  (+75 for C³)
+Cost per BV:       5,800.29
+Weapon Value:      838 / 838 (Ratio = .89 / .89)
+Damage Factors:    SRDmg = 17;  MRDmg = 5;  LRDmg = 1
+BattleForce2:      MP: 6,  Armor/Structure: 4/4
+Damage PB/M/L: 3/3/-,  Overheat: 0
+Class: MM;  Point Value: 9
+Specials: omni, c3s
+BattleMech Technical Readout
+Type/Model:    Sand Dragon H
+Tech:  Inner Sphere / 3067
+Config:        Biped OmniMech
+Rules: Level 2, Standard design
+Mass:  45 tons
+Chassis:       Endo Steel
+Power Plant:   270 GM Fusion
+Walking Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+1 ER Large Laser
+2 Medium Lasers
+1 C³ Master Computer
+1 Small Laser
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+--------------------------------------------------------
+Type/Model:    Sand Dragon H
+Mass:  45 tons
+Equipment: Crits    Mass
+Int. Struct.:  75 pts Endo Steel    14      2.50
+(Endo Steel Loc: 3 LA, 3 RA, 2 LT, 2 RT, 2 LL, 2 RL)
+Engine:        270 Fusion    6     14.50
+Walking MP:   6
+Running MP:   9
+Jumping MP:   0
+Heat Sinks:     10 Double [20]       0       .00
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA        14       .00
+Armor Factor:  152 pts Standard      0      9.50
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     14 20
+Center Torso (Rear):  7
+L/R Side Torso:   11      16/16
+L/R Side Torso (Rear):      6/6
+L/R Arm:   7      14/14
+L/R Leg:  11      22/22
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 ER Large Laser RA     12   2      5.00
+2 Medium Lasers  RA      6   2      2.00
+1 C³ Master Computer     LT      0   5      5.00
+1 Small Laser    CT      1   1       .50
+--------------------------------------------------------
+TOTALS: 19  53     45.00
+Crits & Tons Left:  25       .00
+Calculated Factors:
+Total Cost:        7,620,838 C-Bills
+Battle Value:      980  (+92 for C³)
+Cost per BV:       7,776.37
+Weapon Value:      925 / 925 (Ratio = .94 / .94)
+Damage Factors:    SRDmg = 16;  MRDmg = 7;  LRDmg = 2
+BattleForce2:      MP: 6,  Armor/Structure: 4/4
+Damage PB/M/L: 3/2/1,  Overheat: 0
+Class: MM;  Point Value: 10
+Specials: omni, c3m
+BattleMech Technical Readout
+THB Weapons
+Type/Model:    Sand Dragon R
+Tech:  Inner Sphere / 3067
+Config:        Biped OmniMech
+Rules: Level 3, Standard design
+Mass:  45 tons
+Chassis:       Endo Steel
+Power Plant:   270 GM Fusion
+Walking Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+1 ELRM-10 (THB)
+1 Medium Laser
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+--------------------------------------------------------
+Type/Model:    Sand Dragon R
+Mass:  45 tons
+Equipment: Crits    Mass
+Int. Struct.:  75 pts Endo Steel    14      2.50
+(Endo Steel Loc: 3 LA, 3 RA, 2 LT, 2 RT, 2 LL, 2 RL)
+Engine:        270 Fusion    6     14.50
+Walking MP:   6
+Running MP:   9
+Jumping MP:   0
+Heat Sinks:     10 Double [20]       0       .00
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA        14       .00
+Armor Factor:  152 pts Standard      0      9.50
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     14 20
+Center Torso (Rear):  7
+L/R Side Torso:   11      16/16
+L/R Side Torso (Rear):      6/6
+L/R Arm:   7      14/14
+L/R Leg:  11      22/22
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 ELRM-10 (THB)  RT      6   18      6     10.00
+(Ammo Locations: 2 RT)
+1 Medium Laser   CT      3   1      1.00
+1 C³ Slave Unit  HD      0   1      1.00
+CASE Equipment:  RT  1       .50
+Turret Equipment:        Right Shoulder      1       .00
+--------------------------------------------------------
+TOTALS:  9  53     45.00
+Crits & Tons Left:  25       .00
+Calculated Factors:
+Total Cost:        5,724,510 C-Bills
+Battle Value:      889  (+57 for C³)
+Cost per BV:       6,439.27
+Weapon Value:      417 / 417 (Ratio = .47 / .47)
+Damage Factors:    SRDmg = 4;  MRDmg = 4;  LRDmg = 5
+BattleForce2:      MP: 6,  Armor/Structure: 4/4
+Damage PB/M/L: 2/1/1,  Overheat: 0
+Class: MM;  Point Value: 9
+Specials: omni, c3s |
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+6/16/2007 |
+|
+A nice design but it lacks a dedicated jumping variant.
+You also have some problems with the H and R configurations. The H is one ton too heavy (because the C3 slave is a fixed equipment) and the R is using a lvl 3 equipment (ERLM are still lvl 3).
+For the Kurita feeling, I would like to see a MRM variant.
+Nice job for a not so costly Omni. |
+User K.K. |
+0 |
+6/14/2007 |
+|
+Fast, hits hard. Nasty if you can utilize the C3 network. I see a lance command variant as well, working in lance units. Would be nice to see a jump-capable variant, but I may have just missed it. Not sure what the Extended-range missiles bring to the table, but overall a decent offering. Has a decent "snake" feel to it as well. Nice job. |
+Prince of Darkness |
+0 |
+6/14/2007 |
+6/15/2007 |
+I agree with KK over there- nice design, could use a variant for striking missions with jets, allthough. |
+Toodles |
+0 |
+6/14/2007 |
+|
+Technically this is a Level 3, but the majority of the Variants are Level 2 so i just went with A Level 2 omni. |
+|

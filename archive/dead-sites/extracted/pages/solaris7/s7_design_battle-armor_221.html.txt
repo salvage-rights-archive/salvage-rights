@@ -1,0 +1,61 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=221
+WAYBACK CAPTURE: 20061217121125
+FILE: pages/solaris7/s7_design_battle-armor_221.html
+TITLE: Heavy Industrial Exoskeleton
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #221
+SUNDAY, OCTOBER 23, 2005
+444 DOWNLOADS
+Heavy Industrial Exoskeleton  |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere PA(L) Humanoid |
+Designer: |
+Dark Moon |
+Armory: |
+Dark Moon Heavy Industries |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JULY 15, 2500 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+Heavy Industrial Exoskeleton
+Mass: 400kg
+Chassis: PA(L)
+Tech Base: Inner Sphere
+Ground Speed: 10.8 kph.
+VTOL Speed: N/A
+UMU Speed: N/A
+Jump Capability: None
+Armor: Standard
+Armament:
+None
+Manufacturer: Various
+Primary Factory: Various
+Communications System: Various
+Targeting and Tracking System: Various
+R&D Start Date: 2350
+Prototype Design and Production: 2384
+Standard Production: 2395
+Myomer technology was developed in 2350 by professor Gregory Atlas and was used to create industrial Worker Mechs. Years later the technology had been adapted to reduce the size and cost, a development that heralded in the Industrial Exoskeleton.
+Years later the Star League would refine the technology further to produce the NightHawk series, and the Clans would take it to it to the ultimate extreme with the Elemental.
+The Exoskeleton is clumsy and slow, making it totally unsuitable for deployment in a combat situation. Despite this, the design is commonly used by the military in non-combat roles. Technicians often use the Exoskeleton to help with repair and rearming tasks. Some have also been deployed in salvage and recovery teams or to aid in search and rescue operations where the
+powerful bank of searchlights mounted on the chassis has proven invaluable.
+Often built with an environmentally sealed body-shell, the exoskeleton allows humans to operate for up to twelve hours in hostile environments. The body shell is not capable to resisting a serious attack however.
+The design is also widely used in commercial environments were WorkerMechs are too large or expensive to be deployed effectively.
+Location Component Slots Mass(kg)
+Chassis Exo/PA(L) 115
+Armor 1+1 50
+Ground 1 MP Body 0 0
+Heat Sinks 1 Body 0 0
+Cargo Lifters 2 tons capacity RA/LA 4/4 220
+3 Search Lights Body 3 15
+May not perform Swarm and Leg Attacks or operate as Mechanised Infantry.
+Cost (C-Bills/Suit): 56,300
+Squad BV: 14 |
+|
+|

@@ -1,0 +1,316 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8932
+WAYBACK CAPTURE: 20071014094805
+FILE: pages/solaris7/s7_design_battlemech_8932.html
+TITLE: Caiphas CAI-930
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8932
+TUESDAY, SEPTEMBER 11, 2007
+42 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8932]
+|
+Caiphas CAI-930 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+50 Tons |
+Designer: |
+Queek One-Eye |
+Armory: |
+Northwind Armour Solutions |
+|
+Faction Availability |
+All Factions |
+Tags |
+urban |
+Interceptor |
+|
+BATTLEROM IMAGE MAY 10, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+CAI-930 Caiphas
+Mass: 50 tons
+Chassis: Earthwerks APL I
+Power Plant: Vlar 300 XL
+Cruising Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets: 6x 100AFVTA
+Jump Capacity: 180 meters
+Armor: Lexington Ltd. High Grade Ferro-Fibrous
+Armament:
+Northstar 5SG Semiguided LRM
+Lightbringer ER PPC
+Fletcher Streak 2 System
+Jurgen PulsarM
+2x AP Charges
+Manufacturer(s):
+Northwind Armour Solutions
+Communications System: Sony MSF-21
+Targeting & Tracking System: Dalban Urban
+Overview:
+The CAI-930 Caiphas is one of Northwind Armour
+Solutions few standardized mechs. It is mainly marketed to
+mercs who specialize in urban combat, providing them
+with the ability to (with the aid of a spotter) to rain down a
+hail of fire from the other side of a building and adding a
+heavy direct fire punch to any unit foolish enough to
+engage it up close. The Caiphas also mounts twin AP
+charges to discourage infantry attacks that are all to
+common in an urban environment.
+Type: CAI-930 Caiphas
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 50
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+Mass |
+Internal Structure: |
+|
+|
+|
+5.0 |
+Engine: |
+300 XL |
+|
+|
+9.5 |
+|
+Walking MP: |
+6 |
+|
+Running MP: |
+9 |
+|
+Jumping MP: |
+6 |
+Heat Sinks: |
+10 [20] |
+|
+|
+0.0 |
+Gyro: |
+|
+|
+|
+3.0 |
+Cockpit: |
+|
+|
+|
+3.0 |
+Armor Factor: |
+170 FF |
+|
+|
+9.5 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+24 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+R/L Torso: |
+12 |
+18 |
+|
+R/L Torso (Rear): |
+|
+6 |
+|
+R/L Arm: |
+8 |
+16 |
+|
+R/L Leg: |
+12 |
+24 |
+BV : 1263 Cost : 11145000
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+Jump Jet(s) |
+|
+RT |
+1 |
+0 |
+0.5 |
+Jump Jet(s) |
+|
+LT |
+1 |
+0 |
+0.5 |
+Jump Jet(s) |
+|
+RL |
+1 |
+0 |
+0.5 |
+Jump Jet(s) |
+|
+LL |
+1 |
+0 |
+0.5 |
+Jump Jet(s) |
+|
+CT |
+1 |
+0 |
+0.5 |
+Jump Jet(s) |
+|
+CT |
+1 |
+0 |
+0.5 |
+ER PPC |
+|
+RA |
+3 |
+15 |
+7.0 |
+LRM-5 |
+|
+LT |
+1 |
+2 |
+2.0 |
+@Semi-Guided LRM-5 (24) |
+|
+LT |
+1 |
+0 |
+1.0 |
+@Semi-Guided LRM-5 (24) |
+|
+LT |
+1 |
+0 |
+1.0 |
+Streak SRM-2 |
+|
+LA |
+1 |
+2 |
+1.5 |
+@Streak SRM-2 (50) |
+|
+LT |
+1 |
+0 |
+1.0 |
+Medium Pulse Laser |
+|
+RT |
+1 |
+4 |
+2.0 |
+3x Myomer |
+|
+RA |
+1 |
+0 |
+0.0 |
+3x Myomer |
+|
+RA |
+1 |
+0 |
+0.0 |
+3x Myomer |
+|
+RA |
+1 |
+0 |
+0.0 |
+3x Myomer |
+|
+RA |
+1 |
+0 |
+0.0 |
+AP Pod |
+|
+LL |
+1 |
+0 |
+0.5 |
+AP Pod |
+|
+RL |
+1 |
+0 |
+0.5 |
+3x Myomer |
+|
+LA |
+1 |
+0 |
+0.0 |
+3x Myomer |
+|
+LA |
+1 |
+0 |
+0.0 |
+CASE |
+|
+LT |
+1 |
+0 |
+0.5 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Queek One-Eye |
+0 |
+9/17/2007 |
+9/18/2007 |
+ER PPC...high damage no minimum range (good for urban combat)
+LRM 5 with Semi-Guided LRMs...Indirect fire so buildings don't block LoS
+Medium Pulse Laser...accurate at short ranges (much like a shotgun)
+AP Pods...I explained that one in the fluff
+Streak 2...Short ranged and ammo efficent. |
+Ice Hellion |
+0 |
+9/15/2007 |
+|
+You fluff is describing it as an urban fighter but its choice of weapon are strange. They do not fit with this role.
+To me, this is more like a quick interceptor but one with only light weapons, decreasing its utility on the field. |
+Ironraven |
+0 |
+9/11/2007 |
+|
+TSM is wasted here, you're going to have a hard time staying in the sweetspot for your heat unless you are always jumping and always alpha striking. Save the money and the crits. I'm also not feeling the role of this mech- fluff would have helped. |
+|

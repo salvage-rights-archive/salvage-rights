@@ -1,0 +1,99 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2405
+WAYBACK CAPTURE: 20010531235144
+FILE: pages/solaris7/s7_old_weapons_2405.html
+TITLE: High-Focus Large Laser
+
+|
+Custom Weaponry |
+High-Focus Large Laser |
+BattleMech |
+|
+In 3057, PyroTech Industries acquired examples of Clan lasers and immediately began to try to duplicate their increased hitting power and range. While unsuccessful for many years, PyroTech scientists made a breakthrough in 3062 when they finally invented an advanced focusing crystal.
+However, these new crystals have proven highly unstable and have minute chance of shattering when exposed to light energy, often with the catastrophic result of shunting the energy through the mech. Though more powerful than IS lasers at slightly increased ranges, the devastating potential for explosion keeps the HF laser from becoming standard equipment on any mech.
+It is currently labeled as a prototype weapon, though some brave (and possibly insane) warriors have bought them to refit their own machines with. All HF lasers come with a 90 day warranty to replace shattered crystals, as well as a disclaimer that PyroTech Industries is not to be held liable for injury or death caused by the use of the weapons.
+Additional note:
+HF Crystal Explosion (Custom L3 rule):
+The advanced focusing crystal is usually in the part of the laser's barrel that protrudes into or past the mech's armor, so damage is applied externally, then internally if any is left. Pilot damage is not an issue, as the shattering crystal and reflected light energy does not produce neural feedback. The effect is quite similar to the weapon being blown off by enemy fire. The explosion renders the weapon unusable until repaired.
+|
+|
+Notes:  Explodes on roll of 2 for 10 pts. 185 BV
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+6 |
+12 |
+18 |
+|
+|
+Weight: |
+5 |
+|
+Damage: |
+10 |
+Heat: |
+12 |
+|
+Criticals: |
+2 |
+Ammo: |
+0 |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+Thunder
+1/16/2001 8:26:28 PM |
+|
+|
+Under what conditions does it explode? Same as UAC's possible? |
+|
+|
+lt_matrix
+1/15/2001 4:56:33 PM |
+Rating 5
+|
+|
+not bad well balanced & a good try for a custom wepon. but
+anybody who dont like custom weapons will call any non-fasa
+weapon munchy. i personally like this one, just beware of
+reviews from mad cat hes an "EX-MUNCHY EXTREMIST CONVERSION"
+ie hes verry critical of anything that doesnt comply with
+the letter of fasa rules. |
+|
+|
+Pyro
+1/2/2001 10:03:47 PM |
+|
+|
+I tried to make these lasers as un-Munchkinish as possible,
+yet still have an IS laser weapon that does the damage of a
+Clan one. A good way to demunchkinize something with a
+goal like that was to make it explosive. Gives it a bit of
+a balance that otherwise wouldn't be there. Let me know
+what you think. |
+|
+|
+|
+Overall Rating
+5   |

@@ -1,0 +1,213 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=336
+WAYBACK CAPTURE: 20050910050821
+FILE: pages/solaris7/s7_design_battlemech_336.html
+TITLE: Swarm Drone SWM-2D
+
+Swarm Drone - SWM-2D : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #336
+SUNDAY, MARCH 30, 2003
+UPDATE: 10/24/2004
+97 DOWNLOADS
+Swarm Drone SWM-2D |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Orochi Cavalcanti |
+Armory: |
+Orochi Teppo - Marshdale |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Clan Nova Cat |
+Clan |
+|
+House Kurita |
+Inner Sphere |
+|
+BATTLEROM IMAGE AUGUST 18, 3063 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 280 |
+8T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+8 MP |
+Run: |
+12 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Ferro-Fibrous |
+Tons |
+2 |
+6.5 |
+Head |
+3 |
+9 |
+Center Torso |
+11 |
+16/5 |
+L/R Torso |
+8 |
+12/4 |
+L/R Arm |
+6 |
+12 |
+L/R Leg |
+8 |
+15 |
+|
+Standard |
+Battle Value: |
+996 |
+|
+C-Bill Cost: |
+7,117,110 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Medium Laser |
+RA |
+1 |
+1 |
+1 |
+TAG |
+LA |
+1 |
+1 |
+1 |
+Beagle Active Probe |
+RT |
+2 |
+1.5 |
+1 |
+Guardian ECM |
+LT |
+2 |
+1.5 |
+1 |
+Anti-Missile System |
+LT |
+1 |
+0.5 |
+1 |
+Ammo (Anti-Missile System) 12 |
+LT |
+1 |
+1 |
+1 |
+ER Large Laser |
+CT |
+2 |
+5 |
+1 |
+C3 Slave |
+H |
+1 |
+1 |
+|
+Totals |
+|
+39 |
+12.5 |
+|
+Overview: |
+The first major project developed by Orochi Teppo team after its liberation from Jaguar domain was the Swarm C³ Company Concept. The project consists in the development of a group of Mechs equipped with C³ Systems and specifically designed to work together in a battlefield.
+One of the projected roles to be performed by the Swarm C³ Mechs is: find the enemy and tag it to the Fire Support units. It is a very dangerous job to be done, because it needs that the Mech get close of the enemy units, tag then, and survive to return to the friend lines.
+The first possibility is a fast recon Mech, which depends on its speed to get into the range to TAG the enemy and get out before the enemy could inflict substantial damage. Two designs were tested to this role, the Swarm Locust and the Swarm Fly, but the problems with mixed technology in the first and the high cost of the second made Orochi team to try a third design: The Swarm Drone.
+The first prototype was finished in 3063, and ever it do not perform so good as the two others, it was good enough and do not have theirs problems. Then, the Swarm Drone entered in production in the end of that year, at Marshdale.
+|
+Capabilities: |
+With a cruise speed of 86 Km/h, the Swarm Drone is far away from the contest to be the fastest Mech in the field, but it is sufficient fast to do its role: close the bigger enemy Mechs and shows them to the Fire Support guys with a TAG unit.
+Designed as part of the Swarm C³ Company Concept, its potential in the field is better used when joined with others C³ equipped units. A Guardian ECM Suite allow better protection against enemy ECM and allied with a Beagle Active Probe make it a superb scout.
+Its main weapon is an ER Large Laser in the center torso, and it is complemented with an ER Medium Laser in the right arm, an Anti-Missile System and 6.5 Ton of Ferro-Fibrous Armor. That makes the Swarm Drone a formidable opponent to Mechs slower than it.
+|
+Configuration / Variants: |
+Two variants are developed and tested with similar performance. The main variant, called “defensive”, has an Anti-Missile System in left torso and an ER Medium Laser in the right arm.
+The other variant was called “aggressive” because it was developed to provide more accuracy to the Mech main weapon with an insertion of a Target Computer in the left torso, replacing the Anti-Missile System. The difference of tonnage was balanced exchanging the ER Medium Laser in the right arm, by an ER Small Laser.
+Type/Model : Swarm Drone SWM-2D
+Tech : Inner Sphere / 3060
+Config : Biped BattleMech
+Rules : Level 2, Standard design
+Mass : 35 tons
+Chassis : Foundation Ultralight Endo Steel
+Power Plant : 280 Magna XL Fusion
+Walking Speed : 86,4 km/h
+Maximum Speed : 129,6 km/h
+Heat Sinks : 10 Double
+Armor Type : Durallex Special Heavy Ferro-Fibrous
+Communications System : Sipher CommCon SCU-4 w. Guardian ECM Suite
+Targeting & Tracking System : Matabushi Sentinel
+Manufacturer : Orochi Teppo
+Location : Marshdale
+Defensive Drone
+BV : 996
+Cost : 7.117.110
+Jump Jets : None
+Jump Capacity : 0 meters
+Equipment :
+1 Sipher Beagle Active Probe
+1 Matabushi Guardian Guardian ECM
+1 Matabushi Citizen C³ Slave Unit
+Armament :
+1 Diverse Optics Type ER Medium Laser
+1 Garret Mole TAG
+1 Deprus Swarmshot Anti-Missile System (12)
+1 Diverse Optics Type 30X ER Large Laser
+Aggressive Drone
+BV : 947
+Cost : 6.913.597
+Jump Jets : None
+Jump Capacity : 0 meters
+Equipment :
+1 Sipher Beagle Active Probe
+1 Matabushi Guardian Guardian ECM
+1 Matabushi Citizen C³ Slave Unit
+1 Orochi Teppo SureTag Targeting Computer
+Armament :
+1 Diverse Optics Type ER Small Laser
+1 Garret Mole TAG
+1 Diverse Optics Type 30X ER Large Laser
+|
+Battle History: |
+Don't tested in a live field yet ...
+|
+Deployment: |
+The first C³ Company was delivered to DCMS in 3064 to field tests. It was a reinforced company with a total of 15 units, 3 of them Swarm Drone “defensive” and 2 Swarm Drone “offensive”.
+Later, that year, they were assigned to further tests against conventional DCMS troops.
+|
+|
+|
+|
+|
+|

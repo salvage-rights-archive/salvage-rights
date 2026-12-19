@@ -1,0 +1,213 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3315
+WAYBACK CAPTURE: 20050915032608
+FILE: pages/solaris7/s7_design_battlemech_3315.html
+TITLE: Covenant CUVN-1C
+
+Covenant - CUVN-1C : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3315
+THURSDAY, MARCH 24, 2005
+UPDATE: 3/24/2005
+120 DOWNLOADS
+Covenant CUVN-1C |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+90 Tons |
+Designer: |
+James the Dark |
+Armory: |
+Cuthbert Commonality Defence Force |
+BMI (BattleMech Designer) File |
+Faction Availability |
+|
+Taurian Concordat |
+Periphery |
+|
+BATTLEROM IMAGE MARCH 5, 2880 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 270 |
+14.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+3 MP |
+Standard Heat Sinks: |
+18  |
+8T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+9 |
+15.5 |
+Head |
+3 |
+9 |
+Center Torso |
+29 |
+40/11 |
+L/R Torso |
+19 |
+30/8 |
+L/R Arm |
+15 |
+25 |
+L/R Leg |
+19 |
+31 |
+|
+Standard |
+Battle Value: |
+1477 |
+|
+C-Bill Cost: |
+8,100,080 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Autocannon/10 |
+RA |
+7 |
+12 |
+2 |
+Ammo (Autocannon/10) 10 |
+RA |
+2 |
+2 |
+1 |
+LRM-15 |
+LA |
+3 |
+7 |
+2 |
+Ammo (LRM-15) 8 |
+LA |
+2 |
+2 |
+1 |
+Large Laser |
+LT |
+2 |
+5 |
+2 |
+Medium Laser |
+RT |
+2 |
+2 |
+1 |
+Medium Laser |
+CT(R) |
+1 |
+1 |
+1 |
+Jump Jets |
+LL |
+1 |
+2 |
+1 |
+Jump Jets |
+CT |
+1 |
+2 |
+1 |
+Jump Jets |
+RL |
+1 |
+2 |
+1 |
+Heat Sink |
+LL |
+1 |
+1 |
+3 |
+Heat Sink |
+LT |
+3 |
+3 |
+3 |
+Heat Sink |
+RT |
+3 |
+3 |
+1 |
+Heat Sink |
+RL |
+1 |
+1 |
+|
+Totals |
+|
+30 |
+37 |
+|
+Overview: |
+The Covenant is the child of the alliance with House Cameron, in every sense of the word. Using technologies purchased from the Terran Hegemony, coupled with the New Renaissance, created the opportunity to create the singularly largest Battlemech to ever be produced in the Commonality, a ninety tonne behemoth with weaponry surpassing anything that was built do date. Using only the very best in Hegemony technology, it can lay down a burning streak out to six hundred meters. The Covenant programme was actually created by the three Houses as an Alamo unit, a last line of defence to be exhausted after all others. As the technologies used to create it are more expensive than any others created by Cuthbert, it is entirely understandable that they chose to place them in something which could survive the worst firefight and come out alive and functioning.
+The Covenant first strode off the production lines on Redemption in 2880, long after the death of the Star League from which its devices were born. This, the last vestige of the fallen House Cameron, still enjoys production, at a rate of one every seven years, and the orbital facility which produces the 'Mech's precious Endo-steel skeleton at a rate of less than five tonnes of metal annually still works as well as the day it was built. Since Nietzsche overhauled its production lines to produce Pulse Lasers and the Extended Range version of the large laser, the weapons can be replaced as needed, and refitting of existing chassis has begun to take place as Cuthbert's Freezer programme moves into overdrive.
+of existing chassis has begun to take place as Cuthbert's Freezer programme moves into overdrive. |
+Capabilities: |
+The Covenant was recently developed to serve as the force commander for Spur units, and in order to solidify their hold in the garrison worlds in both the Ring Worlds and beyond; it mounts an impressive 15-pipe LRM launcher, and uses standard medium lasers. The left arm carries a Cuthbert Heavy Munitions AC-10, and the standard fused-titanium skeleton ensures that the more common of the two Covenants enjoys ease of repair and affordability. With a price tag of about 8.1 million C-bill equivalents (about 10.9 million Dollars), it is rarely seen outside the Commonality, and when it is, it is always under the aegis of one of the more skilled or experienced Mechwarriors.
+The main problem wiht the Covenant is its excessively slow land speed; the CUVN-1C is unable to run faster than 54 km/h. This posed a serious problem for the CCDF, as they were not used to having a 'Mech traveling that slow, and were vexed by its lack of mobility. To remedy this problem, a trio of jump jets were mounted into the chest and legs of the chassis, enabling it to jump 90 meters and clear troublesome terrain with relative ease. Some have expressed dire concern that the leg actuators would not be able to withstand the stress of a ninety tonne Battlemech leaping about, but the Star League Technical manuals made mention of another jump-capable 90 tonner, the Highlander. The protesters were still skeptical, but not convinced. Only when the design underwent a torture test, consisting of two hundred consecutive jumps without critical failures did the outcry cease. When all parties were satisfied, production began, and the Covenant, to this day, enjoys a production of one chassis every three years.
+|
+Configuration / Variants: |
+The upgraded version, labled the CUVN-0, is much more tricky to produce, as it borrowed heavily from the Star League Techinical Manuals that Cuthbert had purchased during the good years. A glut of advanced technology went into the CUVN-0, first and foremost being an Endo-steel skeleton. The orbital facility above New Columbia, produced for this exclusively to produce this delicate but lightweight substance, can only produce about one viable tonne per year, which is sufficient as one CUVN-0 is produced every decade. Also present in the -0 are a small number of Hegemony era Freezer Heat Sinks. These double heat sinks, produced entirely out of local components at local production facilities, enjoyed the lowest failure rate of any attempt to create their like in the Inner Sphere during the Second and Third Succession Wars. The failure rate on Cuthbert Freezers is often as low as a mere 33%
+These were not the only advances. The Technical manuals also gave Nietzsche Lasers the expertise necessary to produce limited numbers of both pulse lasers and the ER Large laser. Both an ER Large and a tetrad of medium pulse lasers make the CUVN-0 their home. The LRM launcher in the left hand is upgraded to a 20-missile system, and Cuthbert's newest heavy weapon to see production, the LB Autocannon, finds a place in the AC-10's place. As Cluster ammunition is unavailable in the Ring Worlds, only Slug ammunition is ever fitted into the ammo bins. Also, for when armor becomes more memory than reality, a 4-missile SRM system is mounted in the breast. The amounts of ammo remain the same between the CUVN-1C and -0, save for the SRM-4, which is given one tonne.
+(NOTE: For Covenant Double Heat Sinks, roll 1d6 every heat phase. On a result of 3 or higher, the sinks work perfectly, sapping heat equal to twice their number. On the result of 2, they work at half capacity, sapping heat equal to their total number. On a roll of 1, they fail completely, sapping no heat (unless submerged).)
+|
+Battle History: |
+The Covenant missed the end of the Tortugan Wars by five years, so has never been involved in a major conflict on its home soil. As the Commonality began to reach out for possible relations with the Taurian Concordat and the Capellan Confederation, Cuthbert had to make concessions to help arm its allies in order to forge its alliances. Producing the low-tech designs like the Shadowdancer and the CUVN-1C Covenant and selling them at rather low price to the Concordat did improve their relationship, but it left the Ring Worlds somewhat spread thin, especially when the New Columbia Mechworks was destroyed in an earthquake and was replaced with a manual assembly plant. The Succession Wars marked a plateau in the Commonality, and a slight depression by its end as the resources of Gateway were beginning to run dry. Coupled with several years of bad harvest on Bounty, the Commonality was in dire straits.
+It was during this period that the Commonality resorted to piracy for the first time in its history. Nipping at the flanks of the Federated Suns in Inner Sphere built Battlemechs, they stole food and spare parts to repair their structures. The Suns, very likely, didn't even remember their once-allies from the periphery, and blamed the raids on the Tortugan Pirates. A lone Covenant saw action as a planetary militia became overly ambitious, attacking a Spur world in retribution. With most of the CCDF garrisoned on Shadow, at the far end of the Spur, the already famous Thunder Mountain Boys had to hold off a battalion of passionate Davion Mechwarriors. Despite their Nagant only being at one third strength, Captain Tucker managed to outfox the Davion force, dividing it and destroying the pieces one at a time.
+Notable Personage:
+Captain Eddie Tucker: Eddie Tucker, a young member of the historic and famous First Cuthbert Rangers, also called the Thunder Mountain Boys, was assigned to guard the entrance into the Commonality on Jonathan's World. When the Davion unit jumped into system, the TMB found itself without any sort of Aerofighter screen, and was forced to allow the intruders an undisputed landing. Although outnumbered easily two to one, and having a unit comprised of as many tanks as 'Mechs, Tucker used the difficult terrain of Jonathan's World to his advantage, forcing the militia forces to divide themselves in order to hunt them down. When the clockwork electrical storms blew in, the Davions found themselves both lost and blind, and were picked off by the Thunder Mountain Boys, one after the next.
+The final battle, fought between Tucker's Covenant and Leftenant Lessner's Victor, was fought on the shores of Jonathan's Ocean. The two, evenly matched in terms of skill, faced each other down in a battle that lasted for several hours as they hunted each other through the forests that formed a wall above the sands. In the end, Tucker smote his foe with a heavy autocannon shell to the head, and ordered all the rest of the captured Davions killed. Not even a rumor must escape of the Commonality. Secrecy was life. Due in no small part to his decisions and actions on those terrible days, Tucker eventually became the Colonel of the Thunder Mountain Boys Nagant.
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+3/31/2005 |
+|
+Another great design.
+It carries quite a punch from middle ranges on and can still harrass from afar and it has some back up weapons when the ammo is expanded.
+All this is done with only lvl 1 tech, an impressive work. |
+Warhawk |
+5 |
+3/24/2005 |
+|
+An interesting fluff with a rather unique twist with the use of advanced technology in its sole variant. Nicely made and fluffed.
+Great job. |
+|

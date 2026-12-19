@@ -1,0 +1,85 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=15075
+WAYBACK CAPTURE: 20110726090319
+FILE: pages/solaris7/s7_design_battlemech_15075.html
+TITLE: Pain
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15075
+TUESDAY, APRIL 19, 2011
+160 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15075 ]
+Pain
+Level: Custom Level 3 / 3075
+Era [Rules]: Clan Invasion [Advanced Rules]
+Technology: Clan  Biped
+Tonnage: 100 Tons
+Designer: MechWarriorfreak
+Armory: Arc-Royal Mech Industries
+Pain
+Rules Level: | Advanced Rules |
+Technology Base: | Clan |
+Chassis Config: | Biped |
+Production Year: | 3070 |
+Extinct By: | Never |
+Chassis: | Unknown Standard |
+Power Plant: | Unknown 300 Fusion Engine |
+Cruising Speed: | 32.4 km/h |
+Maximum Speed: | 54.0 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Unknown Standard Armor |
+Armament: |
+3 Large Pulse Lasers |
+3 Heavy Medium Lasers |
+1 Anti-Missile System |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Technology Base: | Clan | 100.00 tons |
+Chassis Config: | Biped | Cost: | 10,136,000 C-Bills |
+BV2: | 2,698 | Tech Rating/Era Availability: | F/X-X-D |
+|
+Equipment | | | Mass |
+Internal Structure: | Standard | 10.00 |
+Engine: | 300 | Fusion Engine | 19.00 |
+Walking MP: | 3 |
+Running MP: | 5 |
+Jumping MP: | 0 |
+Heat Sinks: | 28 (56) - Double (12 in engine) | 18.00 |
+Heat Sink Locations: 1 CT, 3 LT, 6 RT, 2 LA, 2 RA, 1 LL, 1 RL |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: | 307 points - Standard Armor | 19.50 |
+CASE Locations: LT | 0.00 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 31 | 47 |
+Center Torso (rear): | | 15 |
+R/L Torso: | 21 | 32 |
+R/L Torso (rear): | | 10 |
+R/L Arm: | 17 | 34 |
+R/L Leg: | 21 | 42 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Anti-Missile System | HD | 1 | 1 | 0.50 |
+Targeting Computer | LT | -- | 5 | 5.00 |
+3 Heavy Medium Lasers | RA | 21 | 6 | 3.00 |
+3 Large Pulse Lasers | LA | 30 | 6 | 18.00 |
+@Anti-Missile System (24) | LT | -- | 1 | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 10 | Points: 27 |
+3 | 7 | 7 | 4 | 0 | 4 | 0 | Structure: 8 | |
+Special Abilities: AMS, ENE, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+4/20/2011
+Ice Hellion
+You should split your weapons to decrease the vulnerability of this design.
+Precise and heavy firepower while remaining cheap (not a bad thing even for the Clans).
+Design Updated on 4/19/2011 10:59:56 PM
+Design Updated on 4/19/2011 10:27:21 PM
+4/19/2011
+Lord_Crazy_Mike
+Masakari Prime would rip this thing apart. however this thing will terrorize what ever iis around until the masakari shows up :)

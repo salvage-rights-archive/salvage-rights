@@ -1,0 +1,230 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9011
+WAYBACK CAPTURE: 20071014093554
+FILE: pages/solaris7/s7_design_battlemech_9011.html
+TITLE: Aracnid TRNTLA-1GE
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9011
+MONDAY, SEPTEMBER 24, 2007
+UPDATE: 9/28/2007
+48 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9011]
+|
+Aracnid TRNTLA-1GE |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+Cowboy |
+Armory: |
+Garrett-Ericson |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER 23, 3063 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+4 MP |
+Double Heat Sinks: |
+21 [42] |
+11T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+7.5 |
+14.5 |
+Head |
+3 |
+9 |
+Center Torso |
+23 |
+35/11 |
+L/R Torso |
+16 |
+24/8 |
+L/R Arm |
+12 |
+24 |
+L/R Leg |
+16 |
+32 |
+|
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Laser |
+LA |
+2 |
+5 |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+2 |
+Double Heat Sink |
+LA |
+6 |
+2 |
+3 |
+Double Heat Sink |
+LT |
+9 |
+3 |
+2 |
+Jump Jets |
+LL |
+2 |
+2 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+1 |
+Ammo (Streak SRM-6) 15 |
+CT |
+1 |
+1 |
+1 |
+Medium Laser |
+H |
+1 |
+1 |
+1 |
+Streak SRM-6 |
+RT |
+2 |
+4.5 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+2 |
+Medium Laser |
+RA |
+2 |
+2 |
+2 |
+Double Heat Sink |
+RA |
+6 |
+2 |
+2 |
+Jump Jets |
+RL |
+2 |
+2 |
+|
+Totals |
+|
+45 |
+26.5 |
+Overview: |
+The TRNTLA-1GE was not originally a Garrett-Ericson design. Instead it was designed by Field Marshal Storm Redhawk of the 5th Brigade Dragon Militia, a Mercenary that has been in faithful service of House Davion and the Federated Suns for nearly a decade. When troubled by the inability of one of his newer recruits to become accustomed to the battlemech she was assigned, Marshal Redhawk sat down with a piece of paper and designed the TRNTLA-1GE Aracnid.
+While the battlemech has a price tag of 16 million c-bills, Marshal Redhawk originally fronted Garrett-Ericson nearly 30 million credits to get the design off the ground. Once our techs had a look at the design we decided it would do quite well serving House Davion's military needs. It seemed to suit House Davion's "hit and run" tactics quite well.
+|
+Capabilities: |
+Seen as more of a no frills battlemech this design does have some surprising capabilties. At first glance the use of far outdated laser technology might seem a bit off, however, we have found that any variant of newer laser weaponry would blow the heat dissipation capacity of this battlemech completely off the chart, not to mention the availability of replacement parts and the minimal cost for repairs of the rather simplistic technology.
+Several of our design team did bring to light the closeness of this design with the BLK- Black Knight, however we feel this design does manage it's heat a lot easier, and doesn't have some of the problems at short range that the BLK might suffer.
+|
+Configuration / Variants: |
+New developments have brought a striking new variant to this design.  The most prevalent of these is the Venerable TNRTLA-1GES7IH Which drops 4 heat sinks, the Streak SRM-6 and half a ton of armor, and replaces them with 1 more medium laser, two streak srm-4 packs, with a ton of ammo each, and adds cellular ammunition storage, in the torso's where each missle rack his held.
+Field modification packs are being issued to units wishing to mod the aracnid in this manner.
+|
+Battle History: |
+Seen most prevailantly piloted by Racheal Arcaniss of the 5th Brigade Dragon Militia, this battlemech served as her ride on a championship ride on Solaris 7. Finally knocked out in the final round of the Championship she finished in third place. Just behind her lance companions Edward Hawkins and Jhuto Ghurak. ( both of which were piloting Garrett-Ericson Designs)
+|
+Deployment: |
+While one of these battlmechs is currently in service to Bendmarks Brigadiers, ( a mercenary unit some how attached to the Fifth Brigade Dragon Militia) the most of these designs have been sent to shore up units that are typically cut off from supply lines. Our most recent order went to the 7th RCT on Tergia. Where ammunition is in limited supply since there have been many recent raids by an unnamed mercenary unit believed to be in contract with the Cappellan Confederation.
+Both the House Davion reports involving these battlemechs and those coming in from Bendmarks Brigadiers have reported no losses of this battlmech in the field.
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+4 |
+9/28/2007 |
+|
+I like the concept and the way you made it (there is a small mistake in the stats as this 'Mech is supposed to have a XL engine).
+I would agree with Ironraven on the Double Heat Sinks and the Streak SRM.
+This is why I would suggest (and I say suggest) a variant: drop 4 Heat Sinks, the Streak SRM-6 and half a ton of armor for 1 more Medium Laser, two Streak SRM-4 (each with one ton of ammo) and two CASE.
+Nice job. |
+Ironraven |
+0 |
+9/25/2007 |
+|
+The decision to keep LLs rather than enhanced versions gives this some character. But you are seriously over cooled IMO- you don't need to use everything every turn. Never forget the lessons of L1 mechs; most people don't start with them anymore, and it is more the pity because heat management skills suffer. And as an L1, this would be a very good machine.
+From an operational point of view, I'd like to see CASE for the ammo. In 3060, no excuse not to have it. I'd also not be impressed with only 15 shot, unless you were planning on having it as finishing blow type weapon. In which case, you aren't going to be firing it every turn (you almost never are with Streaks), you can pull a heatsink out. 2 points of residual heat won't bother this thing. |
+Cowboy |
+0 |
+9/25/2007 |
+9/28/2007 |
+I don't see the point really, with the speed of the battlemech, and the heat to build up ratio. The ER's aren't a good bet. Same Damage, more heat, and only 4 extra hexes of firing capacity.
+Either way, Thanks for your input. The design works fine for my preferences as it is. However, if you would like I will post in the variants section a variant that uses ER Large Lasers instead.
+***EDIT****
+Thanks for everyone's input.. Ice Hellion, I did indeed add your variant to the list, as I do think it is a decent variation. Thanks much.. |
+Prince of Darkness |
+0 |
+9/24/2007 |
+|
+It can easily dissapate all of it's heat, which is good, and has a major short-ranged bite. The only problem and/or concern is that you have no long-range firepower. If you have DHS, you should switch those Large LAsers over to their ER cousins. |
+|

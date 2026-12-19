@@ -1,0 +1,165 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=8
+WAYBACK CAPTURE: 20071012185041
+FILE: pages/solaris7/s7_design_battle-armor_8.html
+TITLE: Kämpfer Medium Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #8
+TUESDAY, MAY 04, 2004
+614 DOWNLOADS
+Kämpfer Medium Battle Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE JANUARY 29, 3067 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+Type/Model: |
+Kämpfer Medium Battle Armor |
+Tech: |
+Inner Sphere / 3050 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Standard design |
+Ground Speed: |
+10.8 km/h |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Standard |
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+The Lyran Alliance fielded battle armor, but the two native designs were abnormal in that they were quads.   Though capable of carrying immense weapon payloads, they were unnatural to pilot and couldn't perform the one thing battle armor was good at: swarming.   These quads were used in the supporting role.   Though they did have access to the basic Inner Sphere suit of Armor and the FedSuns Cavalier suit, the Lyran Alliance lacked their own variation of the standard suit to inspire national patriotism, and to simply put them apart from the rest of the Inner Sphere.
+Capabilities:
+The Kämpfer is a variation of the basic suit used throughout the Inner Sphere.   Lyran scientists started by removing the modular weapon mount, and giving the Kämpfer a fixed Small Laser as the primary weapon.   As the Small Laser was the biggest weapon capable of being mounted, anything less would have been un-Lyran.   Engineers also gave the Laser an enlarged power supply, doubling the number of shots.   On the left arm a hardpoint for an Anti-Personnel weapon was mounted, allowing for secondary firepower.
+Type/Model: |
+Kämpfer Medium Battle Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid |
+0 |
+175 |
+Motive System: |
+Ground Movement (1 MP) |
+0 |
+0 |
+|
+Jump Jets (3 MP) |
+0 |
+150 |
+Armor Type: |
+9 Points Standard |
+0 |
+450 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Battle Claw |
+0 |
+15 |
+Right Arm: |
+None |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Support Laser |
+RA |
+60 |
+2 |
+205 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+5 |
+205 |
+|
+(Anti-Personnel Weapon Space) |
+LA |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+3 |
+1,000 |
+|
+Slots & Mass Left: |
+|
+|
+7 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+436,250 C-Bills |
+Battle Value: |
+37 (148 for 4) |
+Cost per BV: |
+11,791 |
+Weapon Value: |
+18 (Ratio=.49) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 9/8/7/7,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 1,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: 0, Running: 0, Sprinting: 0 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +3,   DEX: -3,   RFL: 0 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+BobCat |
+0 |
+1/14/2005 |
+|
+A pretty typical design, though it's one that I'm suprised that the Lyrans haven't thought up yet. |
+|

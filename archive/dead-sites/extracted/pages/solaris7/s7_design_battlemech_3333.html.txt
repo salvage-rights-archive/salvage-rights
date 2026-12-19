@@ -1,0 +1,165 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3333
+WAYBACK CAPTURE: 20071012065717
+FILE: pages/solaris7/s7_design_battlemech_3333.html
+TITLE: Bison D
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3333
+MONDAY, MARCH 28, 2005
+UPDATE: 3/28/2005
+234 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3333]
+|
+Bison D |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere Quad |
+Tonnage: |
+100 Tons |
+Designer: |
+Ek chuah |
+Armory: |
+NOIDS R&D Facility |
+|
+Faction Availability |
+|
+Star League |
+Star League |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE DECEMBER 27, 3065 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Compact (Small) |
+2T |
+Engine: |
+XL 400 |
+26.5T |
+Gyro: |
+Compact |
+6T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+18 [36] |
+8T |
+|
+16 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Reinforced |
+Standard |
+Tons |
+20 |
+20 |
+Head |
+6 |
+9 |
+Center Torso |
+62 |
+44/15 |
+L/R Torso |
+42 |
+32/10 |
+L/R Arm |
+34 |
+42 |
+L/R Leg |
+42 |
+42 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+6 |
+Medium Laser |
+RT |
+6 |
+6 |
+4 |
+Medium Laser |
+CT |
+4 |
+4 |
+6 |
+Medium Laser |
+LT |
+6 |
+6 |
+1 |
+Guardian ECM |
+H |
+2 |
+1.5 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+|
+Totals |
+|
+24 |
+19.5 |
+|
+Overview: |
+. |
+Capabilities: |
+. |
+Configuration / Variants: |
+. |
+Battle History: |
+. |
+Deployment: |
+. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+4/5/2005 |
+|
+May I ask why you are mounting so many Medium Lasers? You cannot efficiently fire all of them, so this does not seem a wise move.
+Also, this 'Mech is good only when attacking positions (with its close range firepower and heavy protection). On more open grounds, give me a lance of Valkyrie or Jackal and this 'Mech will be destroyed without being able to return fire. |
+DeadFish |
+0 |
+3/29/2005 |
+|
+Pretty good, but I don't understand the need for Reinforced internal structure... Unless you're planning to gore some other Mech with the thing... |
+Lonely Coyote |
+0 |
+3/29/2005 |
+|
+While fast for its weight, it has a HUGE blind-spot to the sides and rear. A Locust or Spider should be able to out-maneuver this and take it down. (assuming there is enough cover to run/jump to for the rounds the Light 'Mech loses init.) |
+|

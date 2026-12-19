@@ -1,0 +1,285 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=445
+WAYBACK CAPTURE: 20050824084610
+FILE: pages/solaris7/s7_design_battlemech_445.html
+TITLE: Battlemaster BLR-3S2
+
+Battlemaster - BLR-3S2 : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #445
+FRIDAY, AUGUST 27, 2004
+UPDATE: 10/30/2004
+100 DOWNLOADS
+Battlemaster BLR-3S2 |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+85 Tons |
+Designer: |
+Cypher Himura |
+Armory: |
+Apharmd Industries |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Davion |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE MAY 10, 3050 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 340 |
+13.5T |
+Gyro: |
+Standard |
+4T |
+Walk: |
+4 [5] MP |
+Run: |
+6 [8] MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+17 [34] |
+7T |
+|
+13 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+8.5 |
+16 |
+Head |
+3 |
+9 |
+Center Torso |
+27 |
+40/13 |
+L/R Torso |
+18 |
+26/9 |
+L/R Arm |
+14 |
+27 |
+L/R Leg |
+18 |
+35 |
+|
+Standard |
+Battle Value: |
+1463 |
+|
+C-Bill Cost: |
+22,625,994 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Double Heat Sink |
+LA |
+6 |
+2 |
+2 |
+Triple-Strength Myomer |
+LA |
+2 |
+0 |
+2 |
+Medium Pulse Laser |
+LT |
+2 |
+4 |
+4 |
+SRM-4 |
+LT |
+4 |
+8 |
+2 |
+Ammo (SRM-4) 25 |
+LT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+2 |
+Medium Pulse Laser |
+CT |
+2 |
+4 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+2 |
+Medium Pulse Laser |
+RT |
+2 |
+4 |
+2 |
+Ammo (LRM-15) 8 |
+RT |
+2 |
+2 |
+1 |
+Triple-Strength Myomer |
+RT |
+1 |
+0 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Triple-Strength Myomer |
+RL |
+1 |
+0 |
+1 |
+Triple-Strength Myomer |
+LL |
+1 |
+0 |
+1 |
+LRM-15 |
+RA |
+3 |
+7 |
+1 |
+Ammo (LRM-15) 8 |
+RA |
+1 |
+1 |
+1 |
+Double Heat Sink |
+RA |
+3 |
+1 |
+1 |
+Triple-Strength Myomer |
+RA |
+1 |
+0 |
+|
+Totals |
+|
+38 |
+33 |
+|
+Overview: |
+Though produced in only moderate numbers at three factories, the
+BattleMaster is a relatively common sight because of its durability and
+versatility. The design is tough enough to withstand great punishment and
+valuable enough to make it worthwhile for Techs to go to great lengths to
+patch together a crippled BattleMaster. In addition to the standard design,
+Successor State armies deploy small numbers of BattleMasters in three other
+variations. |
+Capabilities: |
+The BLR-3S2 was developed by Apharmd Industries as a alternative to the
+BLR-3S model. Conceived as a add on, rather than a new model, the 3S2 has much
+in common with its predecessor.
+However, the 3S2's armament and heat dissipation system are among the most
+effective of their time. The lighter Coventry StarFire LRM 15 rack replaces
+the heavier Farfire Maxi-Rack. While some critics may argue the loss of 5
+extra missiles per shot may affect the performance of the 'Mech, the 3S2 has
+the added advantage of a Artemis IV FCS, which increase the numbers of missile
+in a strike. 2 of the 6 Defiance P5M medium pulse lasers were placed in the
+front instead of the rear, thus providing added accuracy and damage against
+agile mechs and Elementals. 4 locally produced Holly-4 SRM 4racks provide
+addtional bistering short range firepower. While conventional missiles are
+carried most of the time. Inferno rounds can be substitued to provide added
+offensiveness against vehicles and mechs.
+Dispite all its armament, the 3S2 runs relatively cool, thanks to the generous
+usage of double heat sinks. The installation of TSM allows the 3S2 to
+virtually reach a speed of 86.4kph, a feat rarely matched by assault mechs.
+Not only does the TSM provide a extra bost of speed when activated, the myomer
+also allows the 3S2 to brawl with shocking efficency. Typical doctrine would
+be for the Battlemaster to close in as fast as possible and activate the TSM
+and punish the oppoment with savage physical attacks and blistering short
+ranged weaponry.
+|
+Configuration / Variants: |
+One possible variant would be shifting the LRM 15 rack to its SRM
+counterpart's position. The space spared by the loss of the SRM racks and the
+shifting of the LRM rack will be utilised in the installation of 2 extended
+range large lasers. While this drives the heat curve really high, Apharmd is
+undecided if the trade off of increased long range damage is worth the loss of
+the SRM racks |
+Battle History: |
+One Battlemaster 3S2 was spotted duelling on the arenas of Solaris 7. The "El
+Diablo", as the mech is popularly known as, has fared relatively well so far,
+but only time will tell if it can be among the cream of the crop. |
+Deployment: |
+Currently, the 3S2 is being produced as fast as Apharmd's manufacturing lines
+are able to handle the extra work. Priority is being given to mechwarriors who
+wish to trade in their older model BLRs or dispossed BLR pilots for the 3S2.
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Cypher Himura |
+0 |
+8/31/2004 |
+|
+Points taken...expect a amendment of the design when time permits. In this circumstances consider the Art IV to be replaced with a extra ton of LRM ammo. |
+Ice Hellion |
+0 |
+8/30/2004 |
+|
+Unfortunately Warhawk is right and you must mount Artemis IV in all your misiles or in none (and you cannot give it any Streak, Narc).
+To be honnest, I would drop the LRM-15 and go for a fully short range 'MEch with Artemis IV SRM-6 and one ton of ammo for each.
+This would really create a fearsome close range machine that could surpass even most Clan designs at short range. Obviously, it would need supressive fire and cover to come within range but those tactics are in line with the IS, so why not? |
+OdMagnus |
+0 |
+8/28/2004 |
+|
+Eh? I thought you could have LRMs w/ Artemis along with SRMs w/o Artemis, or vice versa. That's what TDB and HMA allow.
+On the 'Mech, it's not something I'd like to face in the arenas, that's for sure. Short-range accuracy, melee strength, crit seeking. |
+Warhawk |
+0 |
+8/27/2004 |
+|
+Just one small problem with your design, if you carry Artemis for one of your missile racks you have to carry it for all of them.
+A simple enough solution would be to drop the Artemis that you have in favor of more LRM ammo.
+Or, you can drop two of the SRM racks, mount Artemis on the other two, and add in another MPL. |
+|

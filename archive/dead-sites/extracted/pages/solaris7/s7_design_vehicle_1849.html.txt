@@ -1,0 +1,172 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=1849
+WAYBACK CAPTURE: 20101016205742
+FILE: pages/solaris7/s7_design_vehicle_1849.html
+TITLE: Elephant BMT-118
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1849
+THURSDAY, OCTOBER 07, 2010
+101 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1849 ]
+Elephant BMT-118
+Level: Custom Level 2 / 3076
+Technology: Inner Sphere  Tracked
+Tonnage: 75 Tons
+Designer: Tigershark
+Armory: American mercenary development
+Faction Availability
+Type/Model: |
+Elephant BMT-118 |
+Tech: |
+Inner Sphere / 3076 |
+Config: |
+Tracked Vehicle |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+75 tons |
+Power Plant: |
+225 Magna I.C.E. |
+Cruise Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 Armstrong Class-B ClusterGuns LB 10-X ACs
+1 Delta Dart LRM 5
+2 20mm Gatling Gun Machine Guns
+Manufacturer:    American Arms
+Location:    Quatre Belle
+Communications System:    Communicator
+Targeting & Tracking System: FireScan with IndirecTrack
+Overview:
+The combat data we gathered from the Bull showed while it performed admerabley it still became overwelmed when faced with larger oponents. The need for a hevier partner machine with a similar weapons profile.   With the design teams   vacation extended   the two youg upstarts had their work cut out for them again. They choose the chassis of the patton, but designed the turret from the ground up in 3 weeks time. A week after that a working prototype was in working order and undergoing trials with the taurian armored corps.   Over all the 2 people who stayed with out vacation earned a raise and a bounus in pay.
+Capabilities:
+After the trials were completed the main complaint was the protection level of the tank. The armor type was changed to ferro-fibrous thus somewhat off setting the lack of protection for such a heavy machine. The main guns selected were Armstrong class B cluster guns produced in   taurian space. Crew effectiveness was a chief concern so we looked at the layout of the turret and chassis which influenced the design of the turret.   The majority of the weapons were the same as the BMT-117, but to compensate   for the lack of case the ammo feeds from the rear of the turret and is seperated from the crew by a 14 inch thick door made of standard armor plate. This both alows the crew to correct jams in needed or load the main guns if the feeds are damaged.
+The design team tried to give some commonality of parts with the targeting and comm systems being the same used   in the Bull. Repair and basic preventive maintenance in the field were addressed with 3 tool kits provided as standard.
+Deployment
+Though   deployed in fewer numbers the rough figure for service in the taurian armored corps is about 2 for every Bull BMT-117 in service.
+Type/Model: |
+Elephant BMT-118 |
+Mass: |
+75 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+40 pts Standard |
+0 |
+7.50 |
+Engine: |
+225 I.C.E. |
+0 |
+20.00 |
+Cruise MP: |
+3 |
+|
+|
+Flank MP: |
+5 |
+|
+|
+Heat Sinks: |
+0 Single |
+0 |
+.00 |
+Cockpit & Controls: |
+0 |
+4.00 |
+Crew: |
+5 Members |
+0 |
+.00 |
+Turret Equipment: |
+|
+0 |
+2.50 |
+Armor Factor: |
+188 pts Ferro-Fibrous |
+2 |
+10.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+8 |
+56 |
+|
+Left / Right Sides: |
+8 |
+38/38 |
+|
+Rear: |
+8 |
+25 |
+|
+Turret: |
+8 |
+31 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+2 LB 10-X ACs |
+Turret |
+0 |
+40 |
+3 |
+26.00 |
+1 LRM 5 |
+Turret |
+0 |
+24 |
+2 |
+3.00 |
+2 Machine Guns |
+Front |
+0 |
+100 |
+3 |
+1.50 |
+TOTALS: |
+|
+0 |
+|
+10 |
+75.00 |
+Items & Tons Left: |
+|
+|
+|
+10 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+2,690,188 C-Bills |
+Battle Value: |
+1,043 |
+Cost per BV: |
+2,579.28 |
+Weapon Value: |
+696 / 696 (Ratio = .67 / .67) |
+Damage Factors:     |
+SRDmg = 21; MRDmg = 15; LRDmg = 6 |
+BattleForce2: |
+MP: 3T,    Armor/Structure: 0 / 8 |
+|
+Damage PB/M/L: 3/2/2,    Overheat: 0 |
+|
+Class: GH,    Point Value: 10 |
+Created with HeavyMetal Vee

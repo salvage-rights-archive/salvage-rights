@@ -1,0 +1,339 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8618
+WAYBACK CAPTURE: 20071012030945
+FILE: pages/solaris7/s7_design_battlemech_8618.html
+TITLE: Lamia MKII LMA-3 MKII
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8618
+MONDAY, JUNE 18, 2007
+UPDATE: 8/29/2007
+97 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8618]
+|
+Lamia MKII LMA-3 MKII |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Kit |
+Armory: |
+Kit's Nuts and Bolts Armory |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Star League |
+Star League |
+Tags |
+Nuts and Bolts 2 |
+Light BattleMechs Phase II |
+|
+BATTLEROM IMAGE OCTOBER 22, 2750 |
+** FOR ISF USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Lamia LMA-3 MKII |
+Tech: |
+Inner Sphere / 2750 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+35 tons |
+Chassis: |
+Kallon Light Type Endo Steel |
+Power Plant: |
+210 GTEM Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Livingston Ceramics Standard |
+Armament:
+5 Medium Lasers
+1 SRM 6
+Manufacturer:    Kendall Solutions, Inc.
+Location:    Kendall
+Communications System:    Army Comm. Class 3
+Targeting & Tracking System: Wasat Aggressor
+Overview:
+It is not necessary to change.   Survival is not mandatory.
+-W. Edwards Deming
+-----     * * * Begin Transcript Log * * * -----
+"What'd the Star League give us for upgrades?" Jodie asked while he watched the trucks roll into the 'Mech repair bay the Star League had given them access to.
+Jimmy tried to get a look in the back of a truck, but only saw that everything was still in crates.   "I sure would like to play with one of those XL engines."
+"Those newfangled things are [expletive deleted].   Their shielding is too bulky, too prone to damage," Tom said and spat at the ground.   "Besides, I am hoping that they managed to get us some of that Endo Steel I wanted."
+"Endo-what?" the other two men asked at the same time.
+"Fancy material made in orbit.   Little more bulky than what we are used to, but lighter and just as strong.   More weight to use for other things," Tom explained.   "Unfortunately, also means we need to rebuild a skeleton from scratch."
+By the expression on Jodie and Jimmy's he might as well have asked them to walk on water.
+"What?" Jimmy asked.
+"How the 'ell are we supposed to do that?" Jodie agreed.
+Tom just smiled.
+-----     * * * End Transcript Log * * * -----
+The results for the trials run on the Lamia prototype gave mixed results.   On the one hand the Lamia gave a decent showing and received an average ranking.   At the same time the combat trial had revealed some of the Lamia 's flaws with crystal clarity.
+A prominent problem was heat.   Although the Lamia could closely control how much heat it produced the combat trials showed that the urge to alpha strike when the opportunity presented itself was simply too difficult for most 'Mech pilots to resist.   This led the design to suffer critical heat loads, dangerous to both the equipment and the pilot.
+Even so, the performance was considered good enough that it was approved to be admitted to phase two after an upgrade to include some Star League controlled technology.   With this new, advanced technology Kendall Solutions, Inc. set out to improve their design to ensure they secured a production contract at the conclusion of Phase II.
+Capabilities:
+-----     * * * Begin Transcript Log * * * -----
+Jimmy looked over the half formed chassis of the Lamia MKII , or rather the pile of pieces on the floor that had just started to look like something that might fit together into a BattleMech.   Maybe.
+"Hey, Jimmy, how are the changes to that Fusion Reactor coming?" Jodie asked, taking a break from his welding.
+"Amazingly.   These new heat sinks they gave us are just wonderful.   With just the ten they gave us I think I can almost double our ability to bleed off waste heat," he said.
+"Really?   Sounds wonderful.   Fixes one of the problems we had at least."
+The younger man laughed.   "That or it might just mean Tom will take it as a sign that we can cram in more weapons."
+-----     * * * End Transcript Log * * * -----
+The base concept of the Lamia MKII remained unchanged.   Durability remained the primary focus of the 'Mech.   Because redundancy had been one of the primary advantages the design had shown during the Star League Quartermaster Command's combat trials the design team did not want to make any changes that would negate this advantage.
+A decision was made to go with an Endo Steel construction for the internal structure of the Lamia MKII .   Although this took up more space than standard construction materials, the design team found that there was ample room inside the Lamia for the additional bulk.   It was also believed that going with Endo Steel instead of Ferro-Fibrous armor would provide the weight savings while allowing the unit to remain easy to maintain in the field.
+The same GTEM 210 Fusion was used because of some concern about the newer XL designs.   Although the newer fusion reactors weigh an impressive 50% less than the standard reactors, reports showed that the newer designs were also much more prone to battle damage.   It was, in fact, discovered that the loss of a single torso section could render the new XL reactors completely inoperable, something that did not fit in with the idea of a highly durable 'Mech.
+Following the trend for reliability the Lamia MKII sticks with old and proven weapon systems.   The same Omicron 3000 Medium Lasers that were mounted in the prototype were used in the updated version, however the torso mounted lasers could be moved to the arms due to the removal of the Manga MK1 Small Lasers.   An additional Medium Laser was added to the weapon load out as well, and was placed just over the cockpit.
+The Manga MK1 Small Lasers were replaced with a single Harpoon-6 SRM 6 missile rack mounted on the center torso to prevent exposing the ammo feed or missile rack itself to enemy weapon fire.   A two ton ammo bay in the right torso ensured that there was an ample supply of missiles.   Although in theory the launcher could be equipped with NARC capable missiles, for the trials the design team chose to stick with standard munitions.   The only advanced feature to the missile system was the addition of a simple CASE system to the right torso, something that was considered a worth while safety feature for a 'Mech that carried any type of explosive ammunition.
+While the new weapon load could not do the same maximum amount of damage as the original Lamia , it carried the newer Lamia MKII could use all of its weapons at its maximum engagement range of 270 meters.   This move eliminated the need for the 'Mech to get up close to its intended target, and increased the damage it could deal at range by a significant amount.
+One side effect of the new weapon selection was that the Lamia MKII only mounted 6 weapon systems, down from the 10 mounted originally.   This relieved many of the problems the Lamia was having with its Wasat Aggressor targeting computer.   With a much reduced load on the system's ability to compute a firing solution for multiple weapon systems the problem of the targeting computer overheating during combat was corrected.
+Another upgrade seen in the Lamia MKII as a result of its new weapon systems was the switch to Double Heat Sinks.   Because of the newer, more powerful heat sinks the updated design can alpha strike without any dangerous heat build up even though the updated weapon systems actually produce more head than the original Lamia .
+The final change the design sees is the move from the Irian E.A.R. to a new communication system.   Several field tests had shown that a quirk of the Irian E.A.R. Communications System caused it to transmit noise on every frequency at very low power under the proper conditions.   Although this was not dangerous to the pilot or a risk to detection by conventional methods, the sudden burst in RF signals interfered with the 'Mech's targeting systems.
+Rather than track down the source of the problem the design team made use of a completely new communications system.   The Army Comm. Class 3, an early version of the system that would be used on the Atlas, was selected.   Although the Army Comm. Class 3 features an antenna for encrypted orbital communication, the design was far from perfected and required very specific conditions.   As a result Kendall Solutions, Inc. removed the antenna assembly completely in order to better fit the new communications system into their 'Mech.
+Battle History:
+-----     * * * Begin Transcript Log * * * -----
+"They're sending it WHERE?" Tom asked, his agitation clear on his face.
+"All finished 'Mechs have been commandeered to help deal with this uprising," Jodie said, "Since ours was one of the first finished, it is going to spearhead the assault."
+"Jesus Christ!   It ain't finished yet!" Tom shouted.
+"But you said the weapons were all installed..." Jodie told his boss.
+Tom shook his head.   "They are, but I hadn't finished completely."
+"I am sure the Star League techs will be able to figure it out."
+"That is just the problem," Tom said, "It -looks- finished and the weapons all work.   But the ammo feed for the SRM6 isn't situated quite right yet.   A direct hit will cause all sorts of damage by cooking off a missile."
+Jodie got quiet for a second then patted his friend on the back.   "That doesn't sound too likely to happen.   I'm sure it will be fine."
+-----     * * * End Transcript Log * * * -----
+Unlike its progenitor, the Lamia MKII had its initial combat tests run in a simulator environment courtesy of the Star League Quartermaster Command.   Although Tom Irion, owner of Kendall Solutions, Inc., would have preferred several live fire trials that was not a possibility.   With the decision to switch over to an Endo Steel internal construction the skeleton of the Lamia MKII would need to be completely rebuilt.   So he was left with the decision between entering a design with no testing or a design with only simulator testing.   The choice seemed clear.
+Simulation results were hopeful, however.   The largest problem the original design had, its high heat, was corrected almost entirely so that the LMA-3 MKII could fire all of its weapon systems at a full run with negligible heat buildup.   In addition, the shift in weapon systems gave the MechWarrior piloting the Lamia some additional latitude when deciding on an engagement range.
+Because of its early completion the Lamia MKII was one of the first 'Mechs to see combat against rebel forces that had been involved in the uprising earlier in the trials.   Unfortunately the design was taken before all work had been completed.   The SRM6 launcher mounted in the center torso had an ammo feed that was still slightly lose.   During its assault of a cave system this flaw resulted in nearly crippling damage when a missile struck the launcher.   The minor explosion this caused knocked out the weapon and also damaged the gyro housing and reactor shielding.
+Despite the early setback the rugged build of the Lamia allowed it to continue its mission.   It managed to destroy a half company of light BattleMechs composed of Stingers , Wasps , and a single Javelin .   In addition to this already stunning achievement, the pilot of the Lamia MKII also managed to down a Rifleman through a combination of maneuverability and impressive short range firepower.
+Deployment
+-----     * * * Begin Transcript Log * * * -----
+The Lamia plodded back to the 'Mech Bay that had been assigned to Kendall Solutions, Inc. with an easy gate.   Jodie and Tom watched it carefully when it backed into place and started to shut down, glad to see that their 'baby' had returned in good health.   They were both surprised when Matthew Smith jumped from the cockpit.
+"Heck of a lot of changes you boys made to this thing," Matthew commented off hand.
+"Jesus, Matthew," Jodie said, "why didn't you tell us you was the pilot?   We would have thrown some sort of party for you."
+Matthew grinned.   "Didn't know I was gonna be 'till the Star League drafted me to pilot the 'Mech.   Apparently they wanted me since I have the most hours in this thing and it was gonna be in combat, and once they had me I couldn't z'actly make any calls."
+Tom waved his hand a little bit and walked around the 'Mech.   "They replaced the SRM tubes, I see.   Let me guess, they blew up on you?" he asked, and glanced at Jodie.
+"Sure did.   Barely set foot on the field when a bastard Jav. hit it dead on with a missile.   Screwed up the gyro and engine too, but I'll be damned if the 'Mech didn't seem to care one wit."
+Tom smiled.   "So it did well then?"
+Matthew laughed.   "Well?   Heck, I [expletive deleted] was well on my way to killing a full company of 'Mechs.   Woulda gotten there too if I wouldn't of crossed paths with that blasted Rifleman ."
+"Jesus, they had a Rifleman ?" Tom asked.
+"Good to see you gave it the slip," Jodie added.
+Matthew roared with laughter again.   "Gave it the slip?   Hell, I mopped the floor with the thing easy.   It just dealt out so much damage to me that I figured that it would be best to not push the issue too much further once I gutted the reactor."
+For a moment the 'Mech Jock was certain Tom's jaw would hit the ground.
+-----     * * * End Transcript Log * * * -----
+Initially only one of the Lamia LMA-3 MKII was finished in time for the second phase of the Star League Quartermaster Command's trials.   A second was planned for completion, but instead the parts that had been made were put into reserve to provide spares.
+As with the original LMA-3, the newer version was one of the first 'Mechs "completed" and officially entered.   While the previous Lamia had drawn harsh criticism over design decisions, the LMA-3 MKII was much better received.   This was, in part, to the fact that the previous version had managed to successfully take on a full lance worth of 'Mechs despite the problems with the design.   With much improved cooling and an updated weapon load the newer Lamia was expected to give an excellent showing for the second phase of the trials.
+Instead of the trials that had been expected, however, the 'Mech was deployed to help put down an insurgency.   Although there was still some work to do on the design to make it fully combat ready, the Lamia MKII participated in an attack on a rebel facility as one of the spearhead 'Mechs.
+NOTES:
+Built for Nuts and Bolts MKII light BattleMech competition (phase 2). Submitted 06/18/2007.
+Official Trail Held 06/27/2007.   Total of 13 points earned.
+Original Lamia
+Type/Model: |
+Lamia LMA-3 MKII |
+Mass: |
+35 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+58 pts Endo Steel |
+14 |
+2.00 |
+(Endo Steel Loc: 3 LA, 3 RA, 2 LT, 2 RT, 2 LL, 2 RL)
+Engine: |
+210 |
+6 |
+9.00 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+6 |
+.00 |
+(Heat Sink Loc: 1 LT, 1 RT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA+LA |
+14 |
+.00 |
+Armor Factor: |
+119 pts Standard |
+0 |
+7.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+11 |
+17 |
+|
+Center Torso (Rear): |
+|
+5 |
+|
+L/R Side Torso: |
+8 |
+12/12 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+6 |
+12/12 |
+|
+L/R Leg: |
+8 |
+16/16 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 Medium Lasers |
+RA |
+6 |
+|
+2 |
+2.00 |
+2 Medium Lasers |
+LA |
+6 |
+|
+2 |
+2.00 |
+1 SRM 6 |
+CT |
+4 |
+30 |
+4 |
+5.00 |
+(Ammo Loc: 2 RT)
+1 Medium Laser |
+HD |
+3 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+19 |
+|
+59 |
+35.00 |
+Crits & Tons Left: |
+|
+|
+|
+19 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+3,226,500 C-Bills |
+Battle Value: |
+1,030 |
+Cost per BV: |
+3,132.52 |
+Weapon Value: |
+929 / 929 (Ratio = .90 / .90) |
+Damage Factors:     |
+SRDmg = 25; MRDmg = 4; LRDmg = 0 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 4/3/-,    Overheat: 0 |
+|
+Class: ML,    Point Value: 10 |
+Created with HeavyMetal Pro
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Cypher Himura |
+0 |
+6/25/2007 |
+|
+A very vicious infighter, with all those MLs and SRM 6. Deadly...very deadly. |
+Fabrizo |
+0 |
+6/21/2007 |
+|
+Nice suggestion IH, but this thing is already using the 6 tech points it earned, and MASC is a bit expensive at 3 points (though I'd say that it is a fair price, it's MASC system is one of the reasons the Aurora has done so well).
+Nice change from the original. I think the SRM-6 will serve you better than all those smalls the L1 version mounted. |
+Ice Hellion |
+0 |
+6/21/2007 |
+|
+Light, fast and with a good firepower at short range.
+A nice combo.
+Maybe I would exchange the SRM-6 for a SRM-4 with only one ton of ammo. This would allow you to put a MASC and increase your speed, allowing you to bring your firepower in line more quickly.
+Nice job.
+|
+Warhawk |
+0 |
+6/19/2007 |
+|
+Nice firepower, almost reminiscent of a smaller Nova here. Woe to the pirates/Big 5 plaguing S7. |
+Kit |
+0 |
+6/18/2007 |
+|
+Um... it should have CASE... *checks the post* yep, case in the RT with the 2T of ammo. And I will fix the 10T thing at the top. That is my bad. |
+Prince of Darkness |
+0 |
+6/18/2007 |
+|
+Uhhh...Kit?
+You know that it reads- "10 tons" at the top?
+Anyways...DAMNIT! Leave it to level 2 tech for you to make a short-ranged murderer. 4 ML and SRM 6? If only you could get Artemis...or better yet, CASE.
+Nice, evil job. |
+|

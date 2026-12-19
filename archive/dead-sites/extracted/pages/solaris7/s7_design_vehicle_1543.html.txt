@@ -1,0 +1,203 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=1543
+WAYBACK CAPTURE: 20090905012456
+FILE: pages/solaris7/s7_design_vehicle_1543.html
+TITLE: Assault Gun, Heavy - JadgTiger
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1543
+WEDNESDAY, DECEMBER 17, 2008
+200 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1543 ]
+Assault Gun, Heavy - JadgTiger
+Level: Custom Level 2 / 3067
+Technology: Inner Sphere  Tracked
+Tonnage: 80 Tons
+Designer: RCHI
+Armory: Rim Collection Heavy Industries
+Faction Availability
+VEHICLE CONSTRUCTION REPORT
+Vehicle: |
+Assault Gun, Heavy - JadgTiger |
+Tech Base: |
+Inner Sphere - Level 2 |
+Chassis Design: |
+Tracked |
+Vehicle Mass: |
+80 tons |
+|
+Engine: |
+240 Pitban Fusion |
+Vehicle Movement: |
+Cruise Speed: |
+32.4 km/h |
+Flank Speed: |
+54 km/h |
+Armour Type: |
+Durallex Super Medium Ferro Fibrous w/CASE |
+Armament:
+1x Defiance Hammerfist Heavy Gauss Rifle
+2x RCHI Pilum Multi-role Launcher MML-7
+2x Defiance B3M Medium Laser
+1x Maxell Small Pulse Laser
+Manufacturer:    Rim Collection Heavy Industries
+Location:    All Dawn, RC
+Communications System:    SINGARS VRC-7700
+Targeting & Tracking System: Cyclops 9
+OVERVIEW:
+With the introduction of RCHI's Panther, designers moved on to creating, in the vein of ancient German designs, a heavy tank capable of carrying the Rim Collections' newly aquired Heavy Gauss Rifle shipment. What they designed was a virtual copy of the fearsome World War Two German JadgTiger which, at the time fielded the most powerful tank gun ever mounted.
+The main purpose of the "JadgTiger" is to bring to the battlefield the awesome firepower of the Heavy Gauss Rifle in a heavily armored chassis. RCHI designers envisioned the JadgTiger as a heavy defense/assault vehicle operating in conjuction with other armor units and/or Battle Armor/Infantry.
+CAPABILITITES:
+Mounted to a raised superstructure, the Defiance Hammerfist Heavy Gauss Rifle is the centerpiece of the Jadgtiger's weapon suite, able to inflict significant damage at long ranges. Supporting the JadgTiger's main "gun" is a pair of the Rim Collections' newly manufactured "Pilum" Multi-role Missile Launchers, mounted to either side the Gauss Rifle. Rounding out the Jadgtigers' formidable weaponry is a turret mounted pair of Defiance B3M medium grade lasers to cover the minimum range of the Heavy Gauss Rifle and provide 360 degree flank coverage of the vehicle. For anti-personnel defence, a Maxell light grade pulse laser is included alongside the twin B3M lasers.
+The main drawback of this design is is slow speed. While it is average for a vehicle of eighty tons, the JadgTiger, if unsupported by other units, can be a sitting duck, despite it's firepower. The JadgTigers' other drawback is that the Heavy Gauss Rifles' structural mounting has only limited traverse, necessitating that the whole vehicle be turned in the general direction of firing. This drawback, reinforces the need for supporting units.
+In defensive operations, the JadgTigers' drawbacks are considerably lessened when, if retreat is necessary, the JadgTiger can withdraw to pre-planned routes and firing positions.
+As with the Panther tank, the JadgTiger utilizes the interleaved suspension.
+As always, the designs' detractors will cite expense and slow speed but, RCHI point out that these detractors are "bean" counters and have little or no knowledge of how to employ these powerful vehicles.
+DEPLOYMENT:
+Since production of the JadgTiger began in the summer of 3074, a limited run of twelve units have been completed.
+Type/Model: |
+Assault Gun, Heavy - JadgTiger |
+Mass: |
+80 tons |
+Vehicle Details: |
+|
+Crits |
+Mass |
+Internal Structure: |
+40 |
+0 |
+8 |
+Engine: |
+240 Fusion |
+0 |
+17.5 |
+Engine Shielding: |
+|
+0 |
+6 |
+Cruise: |
+3 MP |
+|
+|
+Flank: |
+5 MP |
+|
+|
+Heat Sinks: |
+10 |
+0 |
+0 |
+Cockpit and Controls: |
+|
+0 |
+4 |
+Vehicle Crew: |
+6 |
+0 |
+0 |
+Turret Equipment: |
+|
+0 |
+0.5 |
+|
+|
+|
+|
+Armor: |
+242 points Ferro Fibrous |
+2 |
+13.5 |
+|
+|
+I.S |
+Armor |
+|
+Front: |
+8 |
+58 |
+|
+Left / Right: |
+8 / 8 |
+55 / 55 |
+|
+Rear: |
+8 |
+44 |
+|
+Turret |
+8 |
+30 |
+Weapons and Equipment: |
+Loc |
+Heat |
+Shots |
+Slots |
+Mass |
+1 Heavy Gauss Rifle |
+Front |
+0 |
+16 |
+2 |
+22 |
+2 MML-7 |
+Front |
+0 |
+LRM-17/SRM-14 |
+3 |
+11 |
+2 Medium Laser |
+Turret |
+6 |
+N/A |
+2 |
+2 |
+1 Small Pulse Laser |
+Turret |
+2 |
+N/A |
+1 |
+1 |
+C.A.S.E |
+Body |
+0 |
+N/A |
+1 |
+0.5 |
+|
+|
+|
+|
+|
+|
+Crits and Tons Left: |
+|
+|
+|
+10 |
+0 |
+Vehicle Cost: |
+4,975,200 C-Bills |
+Battle Value: |
+1074 |
+User Reviews
+Design Updated on 8/25/2009 8:29:00 AM
+Design Updated on 8/20/2009 12:30:03 PM
+Design Updated on 8/20/2009 12:27:43 PM
+4/20/2009
+5   jadedtoxicpixie
+Nice fluff, nice design. Pretty much exactly what I expect a top end heavy assault gun to look like!
+A bit ambitious for a Periphery design, but with only 12 produced as a limited run for a special purpose it's exactly the kind of 'huge white elephant' beleoved of all good prestige seeking governments :)
+Design Updated on 12/21/2008 5:13:43 PM
+12/20/2008
+4   Lafie
+Ouwch.
+edit2: strike that again, must be the lack of sleep as I didn't notice you had a ton of lrm ammo along with the srm ammo.
+Just keep this bad boy as is.
+12/17/2008
+3   Elsdragon
+It would definately require supporting light armor/infantry units, or be deployed specifically in support of battlemechs in an ambush or masked assault. A few of these by themselves would simply be sitting ducks, as covered in the write up.
+Well armored, with significant firepower. The only draw backs this tank has is speed and cost.
+For 5 million C-bills, I think I'd rather field a lance of light mechs over one of these. You can almost get 4 3050 Hornets for that much, giving you 4 LRM 5 racks and 4 Medium lasers with alot better speed and maneuverability.
+12/20/2008
+4   Einherjar
+Man...that's a beast! A few of these bad boys will wreck shop on the field! Bravo!
+EDIT:
+Elsdragon, again, you're missing the point. The tank DOES need support but that was covered in the fluff, HOWEVER, you can't concentrate the damage delivered by those Hornets you'd like to field rather than this thing. Though you might have more bodies on the field, this sucker will kill em a LOT faster than your hornets and thier pop-guns

@@ -1,0 +1,164 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=32
+WAYBACK CAPTURE: 20071012185201
+FILE: pages/solaris7/s7_design_battle-armor_32.html
+TITLE: Musketeer Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #32
+MONDAY, MAY 10, 2004
+647 DOWNLOADS
+Musketeer Battle Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE MAY 9, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+Type/Model: |
+Musketeer Battle Armor |
+Tech: |
+Inner Sphere / 3067 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+21.6 km/h |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Standard |
+Manufacturer:    NAIS
+Location:    New Avalon
+Overview:
+The Musketeer is a new medium suit of armor appearing in the Federated Suns.   Using the Cavalier as a starting point, NAIS engineers were able to reduce R&D time to nothing.   Afterall, there was nothing new about the Musketeer.   Merely a different kitting of the basic suit of Battle Armor.
+Capabilities:
+The Musketeer is a full ton of man, metal, and weaponry, and in nearly every aspect identical to the Cavalier.   There are differences however.   The Musketeer offers the AFFS a suit of Battle Armor that is equal to that of the Clan Elemental in terms of armor protection.   Carrying half of its weight in armor plating, the Musketeer is capable of stopping a hit from an Inner Sphere PPC or Class 10 Autocannon.   To acheive this level of protection however, engineers had to sacrifice offensive armament.   The sacrifice though was not as much as one might expect.   Instead of a modular mount capable of supporting a single 200kg payload and featuring plug-and-play capabilities, engineers fitted the Musketeer with a 0.50 calibre minigun under the right arm.   Much maligned on 'Mechs, the Machine Gun comes into its own with Battle Armor.   Fair damage and range, coupled with low costs, maintance, weight, and high ammunition makes the Machine Gun an ideal weapon for Battle Armor.   The left arm, unlike the Cavalier and standard Battle Armor, features a hardpoint for a secondary weapon.   This is typically a Flamer of Combat Shotgun, though Gyrojet and Flechette guns can also be mounted along with laser rifles.   Each arm ends in a three-talon battle claw, allowing the Musketeer to perform swarming attacks and ride OmniMechs.   The final enhancement to the Musketeer which makes it truly different is the reaction-time in the mymomer-enhanced legs.   In addition to being able to jump 90 meters, on the ground the Musketeer can move 100% faster then the similar Cavalier.   Engineers also increased the dexterity of the Musketeer like they did with the Cavalier, along with increasing the flexes, making the suit easier to wear.   The final change was physical, altering the exterior appearance.   The major change was to the helmet with the addition of a large brim giving to the image of a hat.   As an added touch, the helmet features a hollow tube which is the right size for an oversized feather or plum. This enhancements, dispite the simplicity of the systems and no R&D time, does make the Musketeer more expensive then the Cavalier.
+Deployment
+The Musketeer saw limited action in the FedCom Civil War, as the facilities to produce Battle Armor were busy with the Cavalier or Infiltrator Mk. II.   The Musketeer shined in the Word of Blake Jihad, and became a favorite design in the Republic of the Sphere.
+Type/Model: |
+Musketeer Battle Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid |
+0 |
+175 |
+Motive System: |
+Ground Movement (2 MP) |
+0 |
+40 |
+|
+Jump Jets (3 MP) |
+0 |
+150 |
+Armor Type: |
+10 Points Standard |
+0 |
+500 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Battle Claw |
+0 |
+15 |
+Right Arm: |
+Battle Claw |
+0 |
+15 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Support Machine Gun |
+RA |
+50 |
+1 |
+100 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+5 |
+100 |
+|
+(Anti-Personnel Weapon Space) |
+LA |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+2 |
+1,000 |
+|
+Slots & Mass Left: |
+|
+|
+8 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+476,000 C-Bills |
+Battle Value: |
+34 (136 for 4) |
+Cost per BV: |
+14,000 |
+Weapon Value: |
+14 (Ratio=.41) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 9/8/7/6,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: +1, Running: +2, Sprinting: +3 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +3,   DEX: -1,   RFL: 0 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Queek One-Eye |
+0 |
+10/2/2007 |
+|
+Solid design with good amount of thought. It seems like a faster strike armour, something which I have been needing for my unit in Battletech. |
+|

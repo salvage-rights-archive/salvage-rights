@@ -1,0 +1,189 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=34
+WAYBACK CAPTURE: 20050914092235
+FILE: pages/solaris7/s7_design_ship_34.html
+TITLE: Essex Fleet Carrier 1
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #34
+SUNDAY, APRIL 25, 2004
+268 DOWNLOADS
+Essex Fleet Carrier 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Warship |
+Tonnage: |
+1,500,000 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Essex Fleet Carrier HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE MARCH 4, 3067 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Essex Fleet Carrier
+Tech: Inner Sphere / 3067
+Vessel Type: WarShip
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 1,500,000 tons
+K-F Drive System: (Unknown)
+Power Plant: Standard
+Safe Thrust: 4
+Maximum Thrust: 6
+Armor Type: Lamellor Ferro-carbide
+Armament:
+54 Small Pulse Laser
+30 LRM 20+ArtIV
+30 ER PPC
+30 Streak SRM 6
+30 Heavy Gauss Rifle
+2 Heavy N-Gauss
+8 Barracuda-T
+4 NAC/35
+2 NAC/30
+------------------------------------------------------------------------------
+==Overview:==
+The essex is a fleet carrier designed to support fleet and ground operations
+wtih her massive fighter and bomber squadrons.
+==Capabilities:==
+She is a carrier and thus is not equiped heavily with capital scale weapons.
+She does carry minor weapons to be used in an emergency. She does carry heavy
+anti-fighter weapons and can decmate squadrons in seconds. She has 720
+fighters and 72 small craft as well a 15 dropships.Her armor is heavy and
+allows her to take heavy damage.
+==Battle History:==
+The TRS Broadway was assigned to patrol the boarder between The lyran
+commonwealth and the Terran Republic. A lyran force attempted to destroy the
+carrier as she was right were they needed to ferry equipment to the rebels.
+They attacked wtih a modest fleet size. The carrier and her escorts spread out
+with the carrier retreating but launching her fighters and bombers at the
+enemy. Then she deployed her dropships all of which were assault anti-warship
+types. Using this massive force plus the escorts for the carrier the lyran
+force was destroyed. The lyran command ship a battleship class vessel was
+destroyed as she attempted to jump out of the system.
+==Deployment==
+20 Fleet carriers exist. Each is the flagship for 20 Carrier groups. Usually
+dropship wise assigned to a fleet carrier are 3 standard fighter carriers 3
+bomber carriersa demi-squadron of 6 assault dropships and 3 cargo dropships.
+But due to missions this can change.
+------------------------------------------------------------------------------
+Class/Model/Name: Essex Fleet Carrier
+Mass: 1,500,000 tons
+Equipment: Mass
+Power Plant, Drive & Control: 360,000.00
+Thrust: Safe Thrust: 4
+Maximum Thrust: 6
+Kearny-Fuchida Hyperdrive: Compact (Integrity = 29) 678,750.00
+Lithium Fusion Battery 15,000.00
+Jump Sail: (Integrity = 6) 105.00
+Structural Integrity: 120 180,000.00
+Total Heat Sinks: 1,000 Double 107.00
+Fuel & Fuel Pumps: 10,200.00
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 3,750.00
+Fire Control Computers: 2,306.00
+Food & Water: (324 days supply) 4,633.25
+Armor Type: Lamellor Ferro-carbide (3,672 total armor pts) 3,600.00
+Capital Scale Armor Pts
+Location: L / R
+Fore: 673
+Fore-Left/Right: 612/612
+Aft-Left/Right: 612/612
+Aft: 551
+Cargo:
+Bay 1: Fighters (720) with 8 doors 108,000.00
+Small Craft (72) 14,400.00
+Cargo (1) with 20 doors 36,308.75
+DropShip Capacity: 15 Docking Hardpoints 15,000.00
+Grav Decks #1 - 2: (90-meter diameter) 100.00
+Life Boats: 250 (7 tons each) 1,750.00
+Escape Pods: 250 (7 tons each) 1,750.00
+Crew and Passengers:
+109 Officers (109 minimum) 1,090.00
+500 Crew (236 minimum) 3,500.00
+45 Gunners (45 minimum) 315.00
+50 1st Class Passengers 500.00
+100 2nd Class Passengers 700.00
+200 Steerage Passengers 1,000.00
+60 Marine Battle Armor Troopers/Elementals 420.00
+1,800 Bay Personnel .00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+9 Small Pulse Laser Nose 3(27) -- -- -- 18 9.00
+5 LRM 20+ArtIV(60 rounds) Nose 8(80) 8(80) 8(80) -- 30 65.00
+5 ER PPC Nose 5(50) 5(50) 5(50) -- 75 35.00
+5 Streak SRM 6(75 rounds) Nose 6(60) -- -- -- 20 27.50
+5 Heavy Gauss Rifle(60 rounNose 13(125)10(100) 5(50) -- 10 105.00
+2 Heavy N-Gauss(20 rounds) Nose 60 60 60 60 36 14,010.00
+9 Small Pulse Laser FL/R 3(27) -- -- -- 36 18.00
+5 LRM 20+ArtIV(60 rounds) FL/R 8(80) 8(80) 8(80) -- 60 130.00
+5 ER PPC FL/R 5(50) 5(50) 5(50) -- 150 70.00
+5 Streak SRM 6(75 rounds) FL/R 6(60) -- -- -- 40 55.00
+5 Heavy Gauss Rifle(60 rounFL/R 13(125)10(100) 5(50) -- 20 210.00
+2 Barracuda-T(20 msls) FL/R 4 4 4 4 40 1,600.00
+2 NAC/35(20 rounds) L/RBS 70 70 -- -- 480 16,040.00
+9 Small Pulse Laser AL/R 3(27) -- -- -- 36 18.00
+5 LRM 20+ArtIV(60 rounds) AL/R 8(80) 8(80) 8(80) -- 60 130.00
+5 ER PPC AL/R 5(50) 5(50) 5(50) -- 150 70.00
+5 Streak SRM 6(75 rounds) AL/R 6(60) -- -- -- 40 55.00
+5 Heavy Gauss Rifle(60 rounAL/R 13(125)10(100) 5(50) -- 20 210.00
+1 NAC/30(10 rounds) AL/R 30 30 30 -- 200 7,016.00
+2 Barracuda-T(20 msls) AL/R 4 4 4 4 40 1,600.00
+9 Small Pulse Laser Aft 3(27) -- -- -- 18 9.00
+5 LRM 20+ArtIV(60 rounds) Aft 8(80) 8(80) 8(80) -- 30 65.00
+5 ER PPC Aft 5(50) 5(50) 5(50) -- 75 35.00
+5 Streak SRM 6(75 rounds) Aft 6(60) -- -- -- 20 27.50
+5 Heavy Gauss Rifle(60 rounAft 13(125)10(100) 5(50) -- 10 105.00
+1 Lot Spare Parts (1.00%) 15,000.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 1,714 1,500,000.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 42,477,796,000 C-Bills
+Battle Value: 161,040
+Cost per BV: 263,771.71
+Weapon Value: 124,524 (Ratio = .77)
+Damage Factors: SRV = 4,425; MRV = 3,527; LRV = 2,293; ERV = 387
+Maintenance: Maintenance Point Value (MPV) = 973,960
+(313,663 Structure, 571,075 Life Support, 89,222 Weapons)
+Support Points (SP) = 748,285 (77% of MPV)
+BattleForce2: Not applicable
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Dante Kardaan |
+0 |
+5/9/2004 |
+|
+Eight doors for 720 fighters is my major complaint about this design, but other than that good job. |
+Whipped |
+0 |
+5/5/2004 |
+|
+Very impressive design. Lots of firepower, good protection, and decent speed.
+However, one question... How in the world does the Terran Republic have enough aerospace power to keep these things? 40 Aerospace squadrons (or 12 Wings) per ship is quite a huge fighter complement for most of the Successor States... and the TRN can not only provide 14,400 fighters for these ships but the huge number of fighters for the other ones as well? |
+Knightmare |
+0 |
+4/26/2004 |
+|
+The Armor is good, and you have explained away most of my changes! The SP isn't terrible but the price is unreal. Good work on producing a space faring Nimitz |
+Ajac |
+0 |
+4/25/2004 |
+5/5/2004 |
+Well for one my universe I am creating is a more realstic approach and it considers the succession wars to not have happened in such a brutal way each side didnt waiste thier time destroying each othres industry limiting each other to small units. This is more based on a what if the sucession wars barely scratched each industries. And in that aspect 14,400 fighters is nothing. |
+|

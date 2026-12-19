@@ -1,0 +1,309 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8779
+WAYBACK CAPTURE: 20071011152149
+FILE: pages/solaris7/s7_design_battlemech_8779.html
+TITLE: Ebon Hawk EBH-6G
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8779
+WEDNESDAY, AUGUST 08, 2007
+UPDATE: 8/8/2007
+29 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8779]
+|
+Ebon Hawk EBH-6G |
+Level: |
+Custom Level 2 / 3058 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JANUARY 31, 3058 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+EBH-6G Ebon Hawk
+Chassis: Crucis-II Delux Endo Steel
+Power Plant: General Mechanics 300 XL
+Cruising Speed: 43
+Maximum Speed: 64.5
+Jump Jets: Rawlings 75
+Jump Capacity: 120 meters
+Armor: Durallex Special Heavy with CASE
+Armament:
+1 Holly LRM 10
+1 Holly SRM 4
+1 Blankenburg ER Large Laser
+1 Corean Enterprises Light Gauss Rifle
+1 Blankenburg Technologies Medium Laser
+Manufacturer: Achernar BattleMechs
+Primary Factory: New Avalon
+Communications System: Achernar Electronics HID-21 with Guardian ECM Suite
+Targeting and Tracking System: Blankenburg Trooper
+Overview:
+The famed Shadow Hawk had been the poster mech for many of the
+recruiting and marketing advertisements for anything BattleMech
+related for centuries after its introduction. The recent surge of new
+designs since the Gray Death memory core discoveries and other
+situation has caused the Shadow Hawk to fade from memory. What made
+the Shadow Hawk so memorable for so many. It was not a great
+BattleMech from any perspective readily offered by most warriors or
+technicians. You must look at the sum of its parts to see what was so
+attractive about this often misunderstood but recognized Mech.[HARD
+RETURN]First, the Shadow Hawk is an attractive Mech from a design and
+visual standpoint. It looked like an everyman (or EveryMech) since it
+was not sleek like the Phoenix Hawk or foreign looking like the
+Marauder or Thunderbolt. It had a human shape, full arms and hands
+plus a easy to view head in addition to a bulkier appearance that
+lent itself to the everyman image. It looked like a soldier, pack and
+weapons at the ready, waiting for the call to march soldiers have
+received for millenia.
+That readiness is also what is so appealing about the SHD from
+many perspectives. It is an easy to handle model with a large canopy
+for visual piloting. Newer technologies have allowed MechWarriors to
+rely on electronic visual feeds and cues causing the "windowed eyes"
+of the cockpit to get progressively smaller. Although more exposed
+than many of the recent models, the chance of a cockpit hit in battle
+remains the same no matter how big your window canopy is or
+isn't.
+The ease of handling, along with its optimum weapon loadout of
+all available weapon system types, made it the ideal Battlemech to
+train new pilots or to use in demonstrations with the public. It had
+a ballistic weapon for the big bang enthusiast, a laser for no ammo
+worries and both a short and long range missile system. Its jump jets
+gave it some mobility on the battlefield and the Shadow Hawk could
+not build heat without some outside help or an engine malfunction. It
+was truly a great blending of speed, mobility, endurance and
+firepower when viewed separately does not impress but all together
+kept friends and foes alike aware of its capabilities.[HARD
+RETURN]Thus, we come to the present. A Shadow Hawk had been in the
+Wallace family for over a century. It had served on the battlefield
+and as the trainer for each new generation of MechWarrior in
+preparation for military service. The War of 3039 saw the end to the
+family Mech and even though it was replaced by something newer it was
+missed for sentimental reasons at the least. Jerico set out to
+recreate an image of the Shadow Hawk but with a darker tone for
+todays darker times. The Shadow got dark and dirty to become the
+EBH-4W Ebon Hawk.
+Capabilities:
+The design team set out to specifically mimic as much of the
+Shadow Hawk as possible while still making it a viable force on
+todays deadlier battlefield. Arguments were made back and forth about
+what tonnage the new mech should be built at first. Many argued it
+should stay a medium but Dr. Wallace-Stone chose to increase the
+original by twenty tons putting it at the top of the heavy class. He
+stated the older 'Hawk was no longer as relevant because of its
+inability to project itself on todays battles. "The Free Worlds
+League has done a wonderful job on their Shadow Hawk but our version
+will be in a different image" so said the CEO of Tactical Equipment
+And Munitions.
+Using a 300 GM XL engine to give it just average performance in
+its weight class was not the original intent. The larger 375 XL was
+chosen at first to give the Ebon Hawk similar performance to the
+original Shadow Hawk. During stress tests, when traveling at the
+maximum speed the 375 XL provided, the Ebon Hawk experienced fracture
+problems with its chassis. Already using an EndoSteel strengthed
+structure, Jerico opted to place the smaller General Mechanics 300 XL
+engine along with the new in-house developed TEAM MASC equipment.
+This combination gave the Ebon Hawk the ability to execute similar
+manueverability and speed at a fraction of the weight the 375 XL
+required but for limited amounts of time. Pilots could get an extra
+boost of speed when they needed it but the otherwise sturdy chassis
+could not be pushed enough to get into trouble. The slower standard
+speed is compensated somewhat by the four powerful Rawlings 75 jump
+jets in the legs giving the Ebon Hawk a flight distance of 120
+meters.
+The one positive thing the engine compromise created was there
+was more weight to be allocated to other equipment upgrades. Again,
+the sentimental Dr. Wallace-Stone wanted the look and feel of the
+Ebon Hawk to come as close to its progenitor as possible. The Ebon
+Hawk, like the original SHD-2H Shadow Hawk, has only four weapon
+systems. The big difference is that each of the weapons have doubled
+in firepower when compared to the SHD-2H.
+Foremost, the over the shoulder Armstrong autocannon is what most
+people remember about the Shadow Hawk. The new Armstrong Class B is
+mounted over the same left shoulder providing twice the punch of the
+old autocannon but at the same ranges. The Class B also can utilize
+"cluster" ammunition to allow the Ebon Hawk capabilities in anti-air
+duty or is used to exploit breaches in armor. Both the LRM and SRM
+systems were upgraded to ten missile and four missile versions and on
+a nostalgic note are manufactured by the Holly Corporation. The old
+Martell laser, always seen as too large and more impressive looking
+than it was impressive on the battlefield is gone. In its place is
+the Blankenburg Heavy pulse laser system on the Ebon Hawks right
+forearm. Linked with the Blankenburg Trooper targeting system, this
+laser is incredibly accurate at ranges slightly longer than the old
+Martell but causing nearly twice the damage.
+Now placed in the heavy class, the Ebon Hawk was going to require
+more defensive protection that its forebear. Fourteen tons of
+Durallex Special Heavy is generously covering the entire chassis of
+the BattleMech. Not including the standard cockpit protection, the
+Ebon Hawk has on average 35% more protection in nearly all locations.
+Foreseeing the need and desire for all pilots in Mechs with jump
+jets, TEAM placed 100%, yes thats right, more armor on the Ebon Hawks
+legs. For less reckless reasons, this also helps keep the Ebon Hawk
+mobile even when the torsos may be shot to pieces since the jump jet
+systems are in the legs. In addition, CASE is used in both torso ammo
+bays. Cellular Ammunition Storage Equipment will likely not save the
+Mech but will help the pilot survive the very real battlefield danger
+of an ammunition explosion.
+On top of the heavy armor, a Guardian ECM system tucked into the
+thick center torso protects the Ebon Hawk from the various electronic
+systems used today. Throwing off Artemis systems, nullifing Narc pods
+and disrupting C3 networks are all things the Guardian provides its
+user. Although not a "true" stealth system, the ECM system along with
+tactical planning can provide the Ebon Hawk opportunities for
+surprising its foes. An additional benefit is the system protects its
+nearby lance mates from the electronic predations of the enemy.[HARD
+RETURN]Last but not least, the new Ebon Hawk has the exact same heat
+profile the original its based on showed on the battlefield. The Ebon
+Hawk can fire its jump jets on full and activate all the weapon
+systems and still loose heat it somehow had built up. This makes the
+Ebon Hawk tenacious in the field since the MechWarrior does not need
+to let up because of a climbing heat register and makes it very
+comfortable for the pilot. Working with the Kell Hound engineers from
+Arc-Royal, TEAM created a roomy and comfortable head assembly that
+not only fully separates upon ejection but has room for a training
+officer on board. The extra passenger makes things tight but the
+opportunity for direct performance appraisal should make the Ebon
+Hawk a desirable heavy class trainer to those that can afford
+it.
+Overall, the Ebon Hawk epitimizes what the old school Shadow Hawk
+represented especially to the generations fighting before the Clans
+arrived in the Inner Sphere. It has an impressive array of new
+technology, good handling and armor characteristics plus firepower
+that gives it the flexibility of its predessessor. The Ebon Hawk is a
+Heavy BattleMech that would be welcome in nearly any lance profile
+and could perform nearly any role required.
+Deployment:
+The Ebon Hawk is being made available to any units that need
+replacements. TEAM is even allowing the other Houses to manufacture
+the design for a small licensing fee. As the truce will not last
+forever and fighting is still being done by both sides in the
+conflict, this is going to send Ebon Hawks all over the Inner Sphere.
+Its heavy armor protection and flexible weapon loadout is quickly
+making it a favorite. The Extra Light engine gives the Ebon Hawk the
+same vulnerability any Mech using the XL series has to worry about in
+addition to higher cost. The tradeoff seems worth it as you get a lot
+of "bang for your C-bill" at just over 18 million.
+Battle History:
+Mostly used to shore up garrison forces along the Clan borders,
+Ebon Hawks have seen little fighting as of yet. They have seen some
+combat and have proven as tenacious and flexible as the preliminary
+tests shown them to be capable.
+Young Leftenant Deric Wallace-Stone used his Ebon Hawk, along
+with his lance, defending his zone from Clan raiders. He has a
+penchant for night fighting and is a first class pilot even at his
+age. The Ebon Hawks Guardian system did not allow the Jade Falcons to
+pin his lances location down and Deric persistently hit them from all
+sides. Only when the Clan brought in Active Probe using units, did
+they stop the relentless attacks and enable them to push the IS units
+back. Deric retreated and came back missing his Mechs left arm but
+told Dad the Ebon Hawk is "bloody awesome".
+Another episode shows the Hawks predilection for worlds with
+higher heat indexes like tropical or desert areas. The Ebon Hawk
+regularly outfought opponents on the desert world of (xxx) because of
+its excellent heat dissapation profile. The two Ebon Hawk pilots had
+great success in taking out overheated enemies. Lancemates especially
+begrudged the pilots when they proceeded to drink cold electrolyte
+beverages after the battle from the onboard refridgerator - a true
+luxury.
+Known Variants:
+All you have to do is look at the design specs for the Ebon Hawk
+to see that modifying this Mech would be a monstrous undertaking.
+Every open space is filled with useful or required equipment and
+space is even more limited due to using EndoSteel construction
+techniques. Even if there was any weight allowance left, not a thing
+could be added to the EBH-4W since every crevice is filled. This is
+not to say people won't tinker with the design just that it would be
+a major undertaking. Even exchanging the Large Pulse Laser for a
+Extended Range PPC is not feasible because the arm structure, even
+though the weapons weigh the same, cannot support the extra mass and
+volume of the PPC.
+The main gun is what most changes will be focused on since the
+torso is where most of the armament is located. The EBH-5K replaces
+the large LB-10-X Armstrong with the slightly smaller GM Nova Ultra 5
+series autocannon. This version also has two tons of ammunition so
+can sustain good fire rates during battle. The space freed by the
+slightly smaller autocannon is filled with a medium pulse laser;
+really the only option unless you want to leave the 5K a bit short on
+its weight allotment. This laser does compensate for the minimum
+range limitations of the Ultra 5 but does increase the heat index
+beyond the heat exchangers full efficiency.
+[ Editors Note: Once they became available, the Free Worlds
+League began mounting their new Light Gauss Rifles on their Ebon
+Hawks. Once this was discovered to be a manufacturing modification
+and not an occasional field modification, TEAM lawyers stepped in to
+prevent this violation of the licensing agreement. The League did not
+want to stop building the Ebon Hawk so they in turn settled out of
+court by providing Tactical Equipment And Munitions with the
+specifications for the Light Gauss Rifle. The so named EBH-6G is a
+very efficient sniper and an excellent complement to the standard
+EBH-4W. The large pulse laser is replaced with an extended range
+large laser releasing enough weight for two tons of Light Gauss Ammo
+and a secondary medium laser in the left torso.]
+EBH-6G Ebon Hawk
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: - EndoSteel 4
+Engine: 300 XL 9.5
+Walking MP: 4[8]
+Running MP: 6
+Jumping MP: 4
+Heat Sinks: 12(24) - Double 2
+Gyro: 3
+Cockpit: 3
+Armor Factor: 224 14
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 23 32
+Center Torso(rear) 11
+R/L Torso 16 24
+R/L Torso(rear) 8
+R/L Arm 12 22
+R/L Leg 16 32
+Weapons and Ammo Location Critical Tonnage
+Light Gauss Rifle LT 5 12
+Light Gauss Rifle Ammo LT 2 2
+Medium Laser LT 1 1
+CASE LT 1 0.5
+Jump Jet LL 2 1
+Jump Jet RL 2 1
+LRM 10 RT 2 5
+LRM 10 Ammo RT 1 1
+SRM 4 Ammo RT 1 1
+CASE RT 1 0.5
+MASC RT 4 4
+ER Large Laser RA 2 5
+Guardian ECM Suite CT 2 1.5
+SRM 4 H 1 2
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/1/2007 |
+|
+The real long range fighter of the Ebon Hawk.
+It can harass its opponent for a long time and with different means increasing its survivability.
+Nice job (by the way, you do not need a CASE for the Gauss Rifle ammo) and an interesting family of 'Mechs. |
+Toodles |
+0 |
+8/9/2007 |
+|
+Ths one is my favorite. you have the speed of several medium mechs thanks the Masc. you have a great sniping capability due to the light gauss. the addition of the ER large laser gives it a farther hitting range. the SRM 4 gives you close in protection and the LRm gives you a Fire support capability.
+i really like this mech, and i would invision it in several marik armies. great job. |
+|

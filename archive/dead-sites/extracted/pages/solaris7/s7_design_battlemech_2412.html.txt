@@ -1,0 +1,517 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2412
+WAYBACK CAPTURE: 20071012144158
+FILE: pages/solaris7/s7_design_battlemech_2412.html
+TITLE: Nobori-nin Omni
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2412
+FRIDAY, AUGUST 22, 2003
+UPDATE: 4/25/2005
+984 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2412]
+|
+Nobori-nin Omni |
+Level: |
+Custom Level 2 / 3058 |
+Technology: |
+Clan Biped |
+Tonnage: |
+50 Tons |
+Designer: |
+Dark Vampire |
+Armory: |
+TRO 3058 |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+Clan Nova Cat |
+Clan |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE APRIL 7, 3058 |
+** FOR MI2 USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 250 |
+6.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+C Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+C Endo-Steel |
+C Ferro-Fibrous |
+Tons |
+2.5 |
+9 |
+Head |
+3 |
+9 |
+Center Torso |
+16 |
+25/7 |
+L/R Torso |
+12 |
+18/6 |
+L/R Arm |
+8 |
+16 |
+L/R Leg |
+12 |
+24 |
+|
+Fixed |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Jump Jets |
+LT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+RT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+LL |
+1 |
+0.5 |
+1 |
+Jump Jets |
+RL |
+1 |
+0.5 |
+|
+Totals |
+|
+19 |
+2.5 |
+A |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Jump Jets |
+LT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+RT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+LL |
+1 |
+0.5 |
+1 |
+Jump Jets |
+RL |
+1 |
+0.5 |
+1 |
+C Large Pulse Laser |
+LA |
+2 |
+6 |
+1 |
+C Large Pulse Laser |
+RA |
+2 |
+6 |
+1 |
+C LB 2-X AC |
+LA |
+3 |
+5 |
+1 |
+C LRM-10 |
+RA |
+1 |
+2.5 |
+1 |
+Ammo (LB 2-X AC) 45 |
+RT |
+1 |
+1 |
+1 |
+Ammo (LRM-10) 12 |
+LT |
+1 |
+1 |
+1 |
+C Double Heat Sink |
+RT |
+2 |
+1 |
+1 |
+C Double Heat Sink |
+LT |
+2 |
+1 |
+|
+Totals |
+|
+33 |
+26 |
+B |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Jump Jets |
+LT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+RT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+LL |
+1 |
+0.5 |
+1 |
+Jump Jets |
+RL |
+1 |
+0.5 |
+1 |
+C ER PPC |
+RA |
+2 |
+6 |
+1 |
+C LB 10-X AC |
+LA |
+5 |
+10 |
+2 |
+C Medium Pulse Laser |
+RA |
+2 |
+4 |
+2 |
+C Machine Gun |
+RT |
+2 |
+0.5 |
+2 |
+Ammo (LB 10-X AC) 10 |
+LT |
+2 |
+2 |
+1 |
+Ammo (Machine Gun) 200 |
+RT |
+1 |
+1 |
+|
+Totals |
+|
+33 |
+26 |
+C |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Jump Jets |
+LT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+RT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+LL |
+1 |
+0.5 |
+1 |
+Jump Jets |
+RL |
+1 |
+0.5 |
+1 |
+C LRM-15 |
+LT |
+2 |
+3.5 |
+1 |
+C LRM-20 |
+RT |
+4 |
+5 |
+1 |
+C Streak SRM-4 |
+RA |
+1 |
+2 |
+1 |
+C ER Medium Laser |
+LT |
+1 |
+1 |
+1 |
+C ER Small Laser |
+LT |
+1 |
+0.5 |
+1 |
+C Ultra AC/5 |
+LA |
+3 |
+7 |
+1 |
+C Flamer |
+RT |
+1 |
+0.5 |
+1 |
+Ammo (LRM-15) 8 |
+LT |
+1 |
+1 |
+1 |
+Ammo (LRM-20) 6 |
+RT |
+1 |
+1 |
+1 |
+Ammo (Streak SRM-4) 25 |
+RA |
+1 |
+1 |
+1 |
+Ammo (Ultra AC/5) 20 |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+36 |
+26 |
+Prime |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+C ER Medium Laser |
+RA |
+2 |
+2 |
+2 |
+C ER Medium Laser |
+LA |
+2 |
+2 |
+1 |
+C Ultra AC/2 |
+RA |
+2 |
+5 |
+1 |
+C Streak SRM-6 |
+LA |
+2 |
+3 |
+1 |
+C LRM-10 |
+RT |
+1 |
+2.5 |
+1 |
+C Artemis IV FCS |
+RT |
+1 |
+1 |
+1 |
+C Anti-Missile System |
+LT |
+1 |
+0.5 |
+1 |
+C Active Probe |
+RT |
+1 |
+1 |
+1 |
+C TAG |
+LT |
+1 |
+1 |
+1 |
+C Anti-Personnel Pod |
+RL |
+1 |
+0.5 |
+1 |
+C Anti-Personnel Pod |
+LL |
+1 |
+0.5 |
+1 |
+C Flamer |
+LT |
+1 |
+0.5 |
+1 |
+Ammo (Ultra AC/2) 45 |
+RA |
+1 |
+1 |
+1 |
+Ammo (Streak SRM-6) 15 |
+LA |
+1 |
+1 |
+1 |
+Ammo (LRM-10) 12 |
+RT |
+1 |
+1 |
+1 |
+C Ammo (Anti-Missile System) 24 |
+LT |
+1 |
+1 |
+1 |
+Jump Jets |
+LL |
+1 |
+0.5 |
+1 |
+Jump Jets |
+RL |
+1 |
+0.5 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+1 |
+Jump Jets |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+25 |
+26 |
+|
+Overview: |
+The first Nobori-nin, or "Banner-bearer," appeared during the Battle of Luthien in the colors of the 119th Nova Cat Striker Cluster. The single finlike projection sprouting from its back gave this humanoid 'Mech its name. Apparently it reminded a DCMS intelligence officer of the banner samurai sometimes wore on their backs in feudal Japan. This design is known as the Huntsman among the Clans. It exemplifies the OmniMech concept, as it fills a variety of roles depending on its pod configuration. |
+Capabilities: |
+In its primary configuration, the Nobori-nin makes a superb prolonged-combat 'Mech. The right arm mounts an AC-5 Ultra autocannon, the left a Streak SRM-6. Each arm also holds a pair of medium lasers. An LRM- 10 slaved to an Artemis IV fire-control system provides the Nobori-nin with accurate long-range fire capability. An anti-missile system and A-pods provide close defense, and an active probe/TAG combination provides the pilot with his electronic eyes. A standard flamer rounds out the primary weapons array.
+Alternate configuration A mounts a large pulse laser in each arm. The right arm also supports an LB 2-X autocannon, the left an LRM-10 system. Apparently, the Nobori-nin A's LRM launcher uses the same technology as the LRM-20 found on the Atlas. A rapid-cycle ammo feed allows the weapon to fire five missiles through each tube in the same amount of time normal missile launchers require to cycle once. Two additional double heat sinks help dissipate the great heat generated by these weapons.
+The Nobori-nin B, designed for sudden raids and rapid strike operations, mounts an extended-range particle cannon in its right arm backed up by a pair of medium pulse lasers. The left arm supports a LB 10-X autocannon. Two tons of ammunition stored in the left torso provides enough ammunition for a fast strike. The B variant's anti-infantry weapons include two 11-mm rotary machine guns.
+The C variant seems to have been intended for long-range fire support. It mounts an LRM-20 in its right torso, an LRM-15 in its left. One ER medium laser, an ER small laser and an AC-5 Ultra provide more accurate fire. A Streak SRM-4 provides heavy striking power, while a flamer handles close-in defense.
+|
+Deployment: |
+Since the Battle of Luthien, the Nobori-nin has been spotted in striker Clusters all along the Draconis Combine border. It is seen more often among Nova Cat units than any other, but is uncommon even among them. This indicates that the design is either new or that its use carries some sort of inherent dishonor. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Dark Vampire |
+0 |
+8/22/2003 |
+|
+a note on the prime, the jump jets are fixed on the standard design, the reason there is 2 in the left torso rather than one in each of the left and center is that i ran out of slots on the design page, so i had to improvise. the 2nd jump jet is really in the center torso |
+|

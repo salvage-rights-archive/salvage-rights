@@ -1,0 +1,174 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=179
+WAYBACK CAPTURE: 20050825010406
+FILE: pages/solaris7/s7_design_battlemech_179.html
+TITLE: Griffin GRF-2N
+
+Griffin - GRF-2N : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #179
+TUESDAY, DECEMBER 09, 2003
+UPDATE: 10/22/2004
+122 DOWNLOADS
+Griffin GRF-2N |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Warhawk |
+Armory: |
+All about Griffins |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Steiner-Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE FEBRUARY 1, 3048 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 275 |
+15.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+3 |
+11.5 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+26/9 |
+L/R Torso |
+13 |
+20/6 |
+L/R Arm |
+9 |
+18 |
+L/R Leg |
+13 |
+26 |
+|
+Standard |
+Battle Value: |
+1393 |
+|
+C-Bill Cost: |
+5,564,706 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+PPC |
+RA |
+3 |
+7 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+1 |
+LRM-10 |
+RT |
+2 |
+5 |
+1 |
+Artemis IV FCS |
+RT |
+1 |
+1 |
+2 |
+Ammo (LRM-10) 12 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+|
+Totals |
+|
+29 |
+19 |
+|
+Overview: |
+Once considered an assault 'Mech by the Great Houses during the Star League era, the Griffin is classed as a medium design. Unlike other medium 'Mechs, the Griffin must often fight against heavies on an almost daily basis. The overall design of the Griffin is one that has remained unchanged in its primary role of fire support for light and medium units. This versatility has allowed the Griffin to faithfully serve all of the Great Houses.
+The GRF-2N is the first Griffin variant produced on Torrence that makes use of the new Star League equipment that is becoming available for general use. Several new manufacturing techniques have been used on the -2N as well as some upgraded weaponry. |
+Capabilities: |
+With the reintroduction of Star League technology, the Federated Commonwealth has revived a large portion of the dormant facilities that were shutdown due to a lack of spare parts. In orbit in both the Torrence and Galax systems, Endo Steel II manufacturing plants have been renovated and are now producing their products for several new designs.
+The -2N makes use of Endo Steel II to both lighten and strengthen the chassis of the Griffin. The original engine has been retained for ease of maintenance. The old heat dissipation circuit has been replaced with one that can dissipate 200% more heat than the old system. The weight savings of switching to Endo Steel and making use of DHS has allowed the Griffin design team to armor the 'Mech with as close to the maximum amount that the 'Mech can hold. Another recovered piece of hardware is the reintroduction of CASE, with the LRM ammunition being protected by the CASE.
+The weapon system of the -2N has changed slightly. The main weapon is still a PPC carried in a rifle-like housing on the right arm. The missile rack now has Artemis IV FCS which makes it more accurate. A single medium laser has been added in a torso mounting providing an energy back-up, though if the 'Mech is used as it should be the laser would be seldom used. |
+Configuration / Variants: |
+After the success of the -2N, several other variants of the Griffin has been authorized for production. |
+Battle History: |
+The familiar Griffins that guard the throne on Tharkad have been switched out for the new -2N variant. The new variant has only been used against IS opponents at the time of the Clan Invasion. Several of the units that were deployed against the initial Clan attacks have been assigned several -2N and -2A2 Griffins to bolster their ranks. |
+Deployment: |
+All of the elite commands within the Federated Commonwealth have been seen using the -2N Griffin. Its popularity among several units and well as its low cost has made it a very sought after design, though because of the Clan War many of the -2N's are going to former -1N pilots primarily in the Lyran-theater. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+User T.W. |
+0 |
+9/23/2004 |
+|
+I like any mech that uses a PPC to "pepper off"(to kill)the oppnet, really good simple and solid design.
+LT. GEN Methos Coldsteel, Coldsteel Services |
+|

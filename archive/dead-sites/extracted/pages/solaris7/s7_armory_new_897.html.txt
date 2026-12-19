@@ -1,0 +1,199 @@
+SOURCE: http://solaris7.com:80/Armory/ArmoryInfo.asp?ID=897
+WAYBACK CAPTURE: 20040820124243
+FILE: pages/solaris7/s7_armory_new_897.html
+TITLE: Firefox Ltd
+
+|
+|
+|
+|
+Firefox Ltd |
+Company President: |
+User J.F. (3) |
+Planetary Location: |
+Brundage |
+|
+Date Founded: |
+8/1/2004 |
+Last Update: |
+|
+|
+|
+Knightmare Security Detachment Update: 3067
+Precentor ROM,
+I have received some news about this company and its mysterious salesmen that
+have been so active in the past years throughout the Inner Sphere and its major
+powers. We have managed to locate a small research and development facility
+on Brundage, a mountainous world from the Federated Suns that once hosted an
+ancient Star League weapons depot now under the control of Knightmare Battle
+Technology Incorporated.
+The loss of the Star League depot was one of our order's greatest failures of
+the last fifty years, a fact compounded by the probability that these two companies,
+KBT and Firefox Ltd., seem to be closely linked. Upon successful penetration
+of KBT, proof was found that Firefox Ltd. fulfills the role of providing new
+designs for Knightmare Battle Technology Incorporated to successfully manufacture.
+Although our agent was unable to verify whether Firefox Ltd. is linked to the
+above mentioned sales at this time. This co-operation seems to go a step further
+as the defence forces of both companies are also working in conjunction, with
+the smaller unit from Firefox focusing primarily on testing.
+Upon conclusion of the first deep analysis and with the proof our mole managed
+to successfully uncover, I believe this Firefox Ltd. has no association with
+any other entity other than KBT. Unless you wish for further resources and precious
+time to be wasted on this avenue, I plan on recalling our agent at the first
+possible convenience. My recommendation is that this investigation be closed
+and that Agent Sylon be moved to Port Kirin to infiltrate a suspected lead.
+Gudrun Sigurdsottir Demi-Precentor IV-Mu
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+As written by the Loremaster of Clan Ice Hellion.
+"This is what is thought as being the truth by most Inner Sphere powers.
+The reality is a bit more complex than that.
+Seeing that too many people and organisations both within the Clans and the
+Inner Sphere were becoming extremely suspicious about a line of new 'Mechs being
+sold to the Inner Sphere and that these new machines were coming from an unknown
+source, the Khan of Clan Ice Hellion, and provider of the new 'Mechs, Khan Raina
+Montose decided to quickly (and in a true Hellion way) solve the interest problem
+by providing every inquiring intelligence organisation with an obvious answer
+in an effort to stop their researches. One positive unexpected side effect of
+the solution would be a reduction in the delay between any specific order and
+its final delivery.
+The solution was to find a world within the Federated Suns (already a customer
+of several designs and therefore eager to co-operate) that could host a small,
+but potent think-tank Clan-run facility, that would be within easy reach of
+a decent manufacturer that could produce the think-tank findings without undo
+suspicion.
+The ideal location for the new facility was found on Brundage, a mountainous
+planet, which once hosted an extensive Star League Depot, now discovered. This
+site had several immediate advantages among others, the location of renowned
+manufacturer, Knightmare Battle Technology Incorporated, which had the resources
+and several sites necessary for a successful endeavour.
+To secure the needed cooperation, Khan Raina Montose sent an envoy to meet with
+User J.F. (3), CEO of the company on New Avalon to conclude a deal with
+him for the authorisation to settle on Brundage, now landhold of his family,
+and a license for production that would provide the think tank with a modest
+profit. An unexpected bonus in the agreement was the inclusion that Frakes'
+Knights would provide additional security for the Research and Development facility,
+as well as provide additional test pilots if the need ever arose. Together,
+the KSD would work with a small mercenary company that had already been recruited
+to ensure close protection and testing of the new prototypes.
+Upon reaching an amicable agreement (and telling User J.F. (3) most
+of the story under an oath of death), the new company was named Firefox Ltd.
+to ensure to the public eye that their "loyalty" lies with the Federated
+Suns. Many observers were immediately sceptical of the company and it existence,
+which nay-sayers claimed was a front for everything from a Draconis Combine
+DEST operation, to a much closer to home Clan infiltration plot. Just as quickly,
+the spin doctors at Knightmare Battle Technologies Incorporated claimed Firefox
+Ltd. as a cooperative that existed for years. Most of the scepticism died since
+the company had no reason to lie. With only the most diehard intelligence agencies
+investigating, it became business as usual.
+For personnel, our Clan selected a fine combination of both scientists and
+Elementals. They were tested to the highest quality, having to both live in
+the Inner Sphere, and in isolation for up to six months at a time. This intense
+pressure, not only to succeed but thrive in an alien environment, has led to
+one unfortunate suicide. The victim was a freeborn scientist of no great importance,
+but after the incident measures were taken to prevent a reoccurrence. Following
+a six month rotation, a new team is moved into the facility while the previous
+group is thoroughly debriefed to prevent any Inner Sphere ideology from poisoning
+their minds (cf. files on the traitor unit made of freeborns and named Wolf's
+Dragoons). As could be expected from all loyal Clansmen, none have failed in
+their debriefing."
+|
+BattleMech |
+BattleMech Name |
+Tonnage |
+Technology |
+Level |
+TRO |
+Rvw |
+Commando-COM-6S |
+25 |
+Inner Sphere |
+2 |
+3067 |
+2 |
+Chu-Ko-Nu-CKN-1 |
+35 |
+Inner Sphere |
+2 |
+3067 |
+1 |
+Kusunoki-KSU-1 |
+40 |
+Inner Sphere |
+2 |
+3067 |
+1 |
+Werewolf-WRW-LF005 |
+40 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Avenger-AVG-1 |
+45 |
+Inner Sphere |
+2 |
+3067 |
+1 |
+Chelonethida-CHL-1 |
+45 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Dervish-DV-8DK |
+55 |
+Inner Sphere |
+2 |
+3067 |
+2 |
+Scorpion-SCP-121S |
+55 |
+Inner Sphere |
+2 |
+3067 |
+1 |
+Minotaur-MNR-30TC |
+60 |
+Inner Sphere |
+2 |
+3067 |
+3 |
+Cestus-CTS-7A |
+65 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Eraser-ERS-1 |
+75 |
+Inner Sphere |
+2 |
+3067 |
+1 |
+Squire-SQ1-O |
+75 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Paladin-PLD-1 |
+90 |
+Inner Sphere |
+2 |
+3058 |
+1 |
+User Reviews |
+User |
+Posted |
+Updated |
+Warhawk |
+8/1/2004 |
+|
+Excellent fluff as always. I'm impressed by what you've been able to do recently. |
+Knightmare |
+8/1/2004 |
+8/6/2004 |
+Excellent...changes to Frakes's Knights finished! KBT is soon to follow.
+cheers
+KSD is complete...KBT is next!
+Thanks for the necessary pics. |

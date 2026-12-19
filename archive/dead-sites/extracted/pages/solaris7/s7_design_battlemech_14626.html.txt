@@ -1,0 +1,112 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=14626
+WAYBACK CAPTURE: 20101127194536
+FILE: pages/solaris7/s7_design_battlemech_14626.html
+TITLE: Mole M-1E
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14626
+MONDAY, NOVEMBER 22, 2010
+112 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14626 ]
+Mole M-1E
+Level: Custom Level 1 / 2750
+Era [Rules]: Age of War/Star League [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 50 Tons
+Designer: Teufelhund
+Armory: Combined Armaments Manufacturing Inc.
+Mole M-1E
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped IndustrialMech |
+Production Year: | 2832 |
+Extinct By: | Never |
+Chassis: | CAM E3 Work Chassis Industrial |
+Power Plant: | Standard 200 Fusion 200 Fusion Engine |
+Cruising Speed: | 43.2 km/h |
+Maximum Speed: | 64.8 km/h |
+Jump Jets: | CAM J-223 Jumpers |
+Jump Capacity: | 120 meters |
+Armor: | CAM Ironhide Standard Armor |
+Armament: |
+1 Diverse Optics Type 10 Small Laser |
+1 Krueger KR1 Boremaster Mining Drill |
+1 Krueger KR200 Multi-phase Welder Spot Welder |
+1 Rand-Sorenson D11 Nite-Lite Searchlight |
+1 Cargo, Insulated (4.0 tons) |
+1 Hollister Lift-Master Lift Hoist |
+Manufacturer: | Combined Armaments Manufacturing |
+Primary Factory: | Portland/Periphery |
+Communications System: | ComStar Track-1 Two-Way Multi-Channel |
+Targeting and Tracking System: | ComStar Clear-Loc 5 Sensor Sweep |
+Overview
+11 November, 2832: Combined Armaments Manufacturing introduces the 55-ton Mole M-1E MiningMech. This would be the companies fourth production 'Mech and the first 'Mech the company has researched, developed and designed from the ground up.
+The Mole M-1E was conceived as a long term money saving investment by CAM for use in mining operations, primarily on Portland, but also for potential mining operations throughout the Portland star system where it's environmentally sealed chassis could be used to its fullest potential.
+Capabilities
+For its intended role as that of a MiningMech the Mole M-1E is ably equipped. A right arm mounted Krueger KR1 Boremaster mining drill handles all mining duties required. Also mounted on the right arm is a Krueger KR200 Multi-Phase welder for any and all such maintenance work that might be required onsite.
+For situations that might require blasting from a distance and that might be too dangerous for un-armored, and or un-augmented mining personnel the Mole M-1E comes equipped with a left arm mounted Diverse Optics Type 10 small laser which can be powered up or down depending on the situation.
+Load carrying capacity is 4-tons in an insulated cargo bay which, in a pinch, can double for short term usage for the carrying of personnel. A Hollister Lift-Master hoist also comes standard for moving of material as does a Rand-Sorenson D11 Nite-Lite search lite which can help illuminate otherwise dark work sites.
+Unlike other IndustrialMechs the Mole M-1E uses a standard 200 rated fusion powerplant due to it's non-existent pollution emission and the fact that it offers the highest, most stable and durable power to weight ratio of all known powerplant types available. The Mole M-1E is also equipped with a feature not at all common to other IndustrialMechs, four CAM J-223 Jumper jump jets. This affords the design unparralelled manueverability over other IndustrialMechs, whether is be getting over and past underground obstacles or getting to an otherwise unreachable dig site altogether.
+Lastly but not least the Mole M-1E is environmentally sealed for work in vacuum and other hazardous environments and carries 6.5-tons of standard armor plate offering the upmost in work site protection for the worker piloting the Mole M-1E.
+Battle History
+As it was never designed for combat, and thusly not equipped for such, there is no combat history to relate pertaining to the Mole M-1E.
+Deployment
+Pre-ComStar Schism: ComStar, CAM
+Post-ComStar Schism: ComStar, CAM, Star League, Inner-Sphere business concerns, some Periphery sales
+Technology Base: | Inner Sphere | 50.00 tons |
+Chassis Config: | Biped IndustrialMech | Cost: | 2,431,313 C-Bills |
+BV2: | 503 | Tech Rating/Era Availability: | D/C-D-D |
+|
+Equipment | | | Mass |
+Internal Structure: | Industrial | 10.00 |
+Engine: | 200 | Fusion Engine | 8.50 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 4 Standard |
+Jump Jet Locations: 2 LT, 2 RT | 2.00 |
+Heat Sinks: | 10 - Single (8 in engine) | 0.00 |
+Heat Sink Locations: 2 LT |
+Gyro: | Standard | 2.00 |
+Cockpit: | Industrial | 3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA |
+Armor: | 104 points - Standard Armor | 6.50 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 16 | 15 |
+Center Torso (rear): | | 4 |
+R/L Torso: | 12 | 13 |
+R/L Torso (rear): | | 4 |
+R/L Arm: | 8 | 9 |
+R/L Leg: | 12 | 12 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Mining Drill | RA | 0 | 4 | 3.00 |
+Spot Welder | RA | 2 | 1 | 2.00 |
+Small Laser | LA | 1 | 1 | 0.50 |
+Cargo, Insulated (4.0 tons) | RT | 0 | 4 | 4.00 |
+Lift Hoist | LT | 0 | 3 | 3.00 |
+Searchlight | CT | 0 | 1 | 0.50 |
+Environmental Sealing | * | -- | 8 | 5.00 |
+* The Environmental Sealing occupies 1 slot in every location.
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 3 | Points: 5 |
+4j | 1 | 0 | 0 | 0 | 2 | 0 | Structure: 4 | |
+Special Abilities: MEL, SRCH, ENE, SRCH, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+11/23/2010
+Ice Hellion
+Nice Industrial 'Mech.
+11/23/2010
+Bombast
+Industrial mechs are always interesting. The armor actually makes a lot of sense, especially if you take modern (Real) models into account.
+The jump jets still confuse me though. I understand the concept of reaching hard to reach work sites, but in practice it makes no real sense.
+All the same, nice.
+11/22/2010
+Donteras
+I like the idea of small lasers on mining 'mechs, even tho the mining drill and the cutting torch (spot welder) should be able to do everything that you would use the laser for, except for long distance demolition ignition, I suppose.
+Jump jets would seem a little useless in a mine unless you are going for strip mining operations.
+All-in-all, thinking outside the box is a good thing.
+11/22/2010
+Teufelhund
+My first attempt at a commercial/industrial-Mech. This was "NOT" designed with combat in mind despite the small laser, armor and jump jets. Just wanted to get that out of the way before the "Authorities" started getting all in a twitter about those items. Just something really to help me think outside the box so to speak and relax while designing. Also to add a little flavor to my armory and armory background.

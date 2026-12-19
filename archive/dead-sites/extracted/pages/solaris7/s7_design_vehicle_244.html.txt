@@ -1,0 +1,103 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=244
+WAYBACK CAPTURE: 20050911015922
+FILE: pages/solaris7/s7_design_vehicle_244.html
+TITLE: Banisher BH-1TRA 1
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #244
+TUESDAY, JUNE 22, 2004
+73 DOWNLOADS
+Banisher BH-1TRA 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Hover |
+Tonnage: |
+50 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Banisher BH-1TRA HMV (Heavy Metal Vee) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE OCTOBER 23, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+|
+|
+BattleTech Vehicle Technical Readout
+VALIDATED
+Type/Model: Banisher BH-1TRA
+Tech: Inner Sphere / 3060
+Config: Hovercraft
+Rules: Level 2, Standard design
+Mass: 50 tons
+Power Plant: 115 I.C.E.
+Cruise Speed: 75.6 km/h
+Maximum Speed: 118.8 km/h
+Armor Type: Standard
+Armament:
+1 Ultra AC/20
+Manufacturer: (Unknown)
+Location: (Unknown)
+Communications System: (Unknown)
+Targeting & Tracking System: (Unknown)
+------------------------------------------------------------------------------
+==Overview:==
+The Banisher is a high speed strike hover craft designed to attack large
+assets with her only weapon and be able to get out of a threat area before she
+sustains to much damage.
+==Capabilities:==
+The bansiher is a fast hover craft carring heavy armor for her weight class
+and a poweful ultra-ac-20 in a turret. Using her speed and firepower she can
+decimate even an assault mech in a few minutes from a massive barrage of her
+weapon. Due to her high speed most personal in a Banisher have to wear a G
+suit to counterr the high speed turns they will be doing while manuvering in
+combat against a mech. To help her fast maunvering she has small fins on the
+sides and one on top to allow her a bumpy free ride.
+==Deployment==
+only 500 are in use. Production is slowly being increased as the intial sales
+of the vehicle were expected to be low but the New Terran republic ordered
+2000 after a combat demostration of the unit.
+--------------------------------------------------------
+Type/Model: Banisher BH-1TRA
+Mass: 50 tons
+Equipment: Items Mass
+Int. Struct.: 25 pts Standard 0 5.00
+Engine: 115 I.C.E. 0 10.00
+Cruise MP: 7
+Flank MP: 11
+Heat Sinks: 0 Single 0 .00
+Cockpit & Controls: 0 2.50
+Crew: 4 Members 0 .00
+Lift Equipment: 0 5.00
+Turret Equipment: 0 1.50
+Armor Factor: 144 pts Standard 0 9.00
+Internal Armor
+Structure Value
+Front: 5 31
+Left / Right Sides: 5 35/35
+Rear: 5 23
+Turret: 5 20
+Weapons and Equipment Loc Heat Ammo Items Mass
+--------------------------------------------------------
+1 Ultra AC/20 Turret 0 10 2 17.00
+--------------------------------------------------------
+TOTALS: 0 2 50.00
+Items & Tons Left: 13 .00
+Calculated Factors:
+Total Cost: 1,776,667 C-Bills
+Battle Value: 740
+Cost per BV: 2,400.9
+Weapon Value: 393 / 393 (Ratio = .53 / .53)
+Damage Factors: SRDmg = 23; MRDmg = 5; LRDmg = 0
+BattleForce2: MP: 7H, Armor/Structure: 0 / 6
+Damage PB/M/L: 2/2/-, Overheat: 0
+Class: GM; Point Value: 7
+|
+|
+|
+|
+|

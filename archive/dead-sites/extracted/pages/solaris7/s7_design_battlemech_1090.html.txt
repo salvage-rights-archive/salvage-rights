@@ -1,0 +1,182 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1090
+WAYBACK CAPTURE: 20050824193105
+FILE: pages/solaris7/s7_design_battlemech_1090.html
+TITLE: Nightstar IIc
+
+Nightstar - IIc : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1090
+WEDNESDAY, DECEMBER 08, 2004
+UPDATE: 12/8/2004
+187 DOWNLOADS
+Nightstar IIc |
+Level: |
+Custom Level 3 / 3058 |
+Technology: |
+Clan Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Lando |
+Armory: |
+影の鬼 Industries |
+|
+Faction Availability |
+|
+Clan Ghost Bear |
+Clan |
+|
+Clan Nova Cat |
+Clan |
+|
+Clan Wolf in Exile |
+Clan |
+|
+BATTLEROM IMAGE OCTOBER 22, 3058 |
+** FOR ISF USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Enhanced Imaging |
+3T |
+Engine: |
+XL 300 |
+9.5T |
+Gyro: |
+Compact |
+4.5T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+C Double Heat Sinks: |
+17 [34] |
+7T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Composite |
+C Ferro-Fibrous |
+Tons |
+5 |
+16 |
+Head |
+3 |
+9 |
+Center Torso |
+31 |
+47/15 |
+L/R Torso |
+21 |
+32/10 |
+L/R Arm |
+17 |
+34 |
+L/R Leg |
+21 |
+42 |
+|
+Longshot |
+Battle Value: |
+2880 |
+|
+C-Bill Cost: |
+24,634,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C Large Pulse Laser |
+LA |
+2 |
+6 |
+1 |
+C Gauss Rifle |
+LA |
+6 |
+12 |
+2 |
+Ammo (Gauss Rifle) 8 |
+LA |
+2 |
+2 |
+1 |
+C Large Pulse Laser |
+RA |
+2 |
+6 |
+1 |
+C Gauss Rifle |
+RA |
+6 |
+12 |
+2 |
+Ammo (Gauss Rifle) 8 |
+RA |
+2 |
+2 |
+1 |
+C Large Pulse Laser |
+CT |
+2 |
+6 |
+1 |
+C Targeting Computer |
+LT |
+9 |
+9 |
+5 |
+C Double Heat Sink |
+RT |
+10 |
+5 |
+|
+Totals |
+|
+48 |
+55 |
+|
+Overview: |
+The Nightstar was one of the last Star League mechs off the drawingboard before Kerensky left the Inner Sphere. This design represents the evolution of this mech over the centuries. |
+Capabilities: |
+Equipped with both an Enhanced Imaging cockpit and a Targeting Computer, the Nightstar is an incredibly deadly sniper. Nightstar IIc's are often seen standing atop the highground of the battlefield incapacitating the enemy from on high. |
+Configuration / Variants: |
+The Nightstar mounts two Gauss Rifles and a trio of Large Pulse Lasers. While this configuration does not fully maximize the damage potential for a mech of this class, the deadly precision of the targeting system allows the pilot to concentrate his fire on the location of his choice. |
+Battle History: |
+Even in its early years the Nightstar had distinguished itself as an exceedingly capable command mech capable of holding its own if pressed. |
+Deployment: |
+Due to it's slow speed and lack of a strong short range weapons array, the Nightstar IIc is most often seen in the second wave of a planetary assault, deployed to command the mop up operations. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Quetzalcoatl |
+0 |
+12/14/2004 |
+|
+Very little actually has to change to make it lvl 2. In fact, I think it makes a better mech. Simply remove the ferro (replace with 18.5 tons of standard, you lose 11 points of armor0, add endo instead of composite (much safer if shots go internal), and remove a single heat sink. With the removal of the compact gyro, you gain back the 2.5 tons you spent on the armor and are able to keep the entire weapons compliment. With a max overheat of 2 (all from movement) and an alpha strike of 60 damage at -1/-3 to hit at 20 hexes this mech would be deadly. |
+Ice Hellion |
+0 |
+12/11/2004 |
+|
+Having such a powerful firepower at such a cost for mob up operations? This is a waste of precious ressources. This unit should lead the assault or provide covering fire (depending on your point of view).
+I would like to see what it would be with only Clan lvl 2 tech. |
+|

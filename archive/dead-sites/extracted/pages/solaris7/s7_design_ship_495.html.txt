@@ -1,0 +1,352 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=495
+WAYBACK CAPTURE: 20050908151131
+FILE: pages/solaris7/s7_design_ship_495.html
+TITLE: Firefly Modular Dropship FFLY-MC
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #495
+FRIDAY, MARCH 25, 2005
+UPDATE: 7/14/2005
+134 DOWNLOADS
+Firefly Modular Dropship FFLY-MC |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Aerodyne Dropship |
+Tonnage: |
+2,000 Tons |
+Designer: |
+James the Dark |
+Armory: |
+Cuthbert Commonality Defence Force |
+|
+Faction Availability |
+|
+Taurian Concordat |
+Periphery |
+|
+BATTLEROM IMAGE DECEMBER 28, 2635 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+|
+|
+Firefly
+Dropship Schematics
+Developed By Aerotech Shipyard
+Vessel Name/Class: |
+Firefly |
+Technology Base: |
+Inner Sphere - Level 1 |
+Vessel Classification: |
+Aerodyne Dropship |
+Vessel Hull: |
+(Unknown) |
+Mission Profile: |
+Carrier |
+Mass: |
+2000 tons |
+|
+Engine: |
+Nissan Fusion |
+Movement: |
+Safe Thrust: |
+4 |
+Maximum Thrust: |
+6 |
+Armour Type: |
+Durallex Standard |
+Armament:
+6x Unknown Medium Laser
+Manufacturer:    Macht Aerotech
+Location:    New Columbia
+Communications System:    Sony MSF-21
+Targeting & Tracking System: Varies between craft
+OVERVIEW:
+The Firefly Modular Cargohauler, or simply Firefly to those who know and
+love them, was the very first Dropship to be designed in the Ring Worlds.
+It has come a long way from its humble beginnings, from an oversized
+Drop shuttle literally strapped over the cargobay doors, to a singularly
+amazing craft with almost infinite customizability. The heavily centralized
+structure of the craft allows for a good deal of alterations to the exterior of
+the craft without weakening the integrity of the craft, which has served it
+very well over the years. As well, with a simple design and readily
+available spare parts, all that a Firefly needs to keep flying is a mechanic
+who's half awake and a crew that understands a Firefly's role.
+The first Firefly massed at half the current design, and was created to
+combat the frustration of only being able to carry 30 tonnes of materials
+from cargo bays to planetside. Constructed out of the hulls of the ship's
+other small craft, the new vessal managed to have enough cargo
+capacity to match ten of the dropshuttles, and did so using only five
+shuttles. These did have constant and worrying problems, as the first
+'Docking Collar's were nylon cords holding the craft over the doors to a
+craft's Cargo doors. This lashing to took hours to properly secure each
+Firefly, and the craft could not be dragged through hyperspace at all.
+Despite this, the Firefly mk. I saw service for the entire history of the Ring
+Worlds Commonality.
+When Cuthbert entered the Ring Worlds, they brought with them proven
+and reliable technology that proved that Dropships could be carried
+through hyperspace. With this tech, Cuthbert began to retrofit the
+precious FTL craft in the Ring Worlds to carry one or more docking
+collars, and upgraded the Firefly to its current mk. II configuration.
+CAPABILITITES:
+The Firefly mk.II carries approximately 50% of its total mass in cargo. The
+unmodified craft carries 1135 tonnes of materials, food, or fuel, at a
+reasonable pace, and for a reasonable price. With its simple and
+replaceable components, most craft first created in the twenty seventh
+century still see service to this day. The main problem some cited with the
+original is its total lack of armaments. A package was released in 2640
+that reduced the cargo capacity to 1130 tonnes, and added a pair of
+small lasers to the nose, a medium laser in each wing, and one in the rear.
+This array offers point defence, if nothing else, and has brought up the
+popularity of the design. A modest 45 tonnes of armor sheath this craft,
+which only goes to reinforce the fact that this is not a combat craft. The
+crew live in reasonably well furnished cabins, but whatever passengers
+are forced to sleep either two or up to four to a room. With the Firefly,
+cargo is king.
+DEPLOYMENT:
+Unfortunately, with the advent of the much tougher Dragonfly, the Firefly
+is beginning to see a waning of interest. With fewer buyers for this almost
+unarmed craft, the production facilities were given an overhaul to produce
+the more popular Dragonfly. Production of the Firefly ceased entirely in the
+early 28th century, and they have been growing scarcer ever since.
+VARIANTS:
+The Firefly is infinitely modular, as is implied by its name. A common design
+is to reduce the cargo capacity and bolt in a pair of small craft hangars.
+Another design does the same, except it replaces the small craft with a
+pair of Aerofighters. The last, and least common of the variants, vastly
+reduces the cargo capacity to carry a lance of Battlemech gantries. This
+capability made Fireflys the primary 'Mechtaxi during the Nietzschean
+Wars, and is why the variant is the least common; many of the craft
+serving in this military fashion have been destroyed. With the advent of
+the Dragonfly Military Dropship, the Firefly retired from this duty, and very
+few 'Mech packages have been produced since.
+NOTABLE CREW/VEHICLE:
+Malcom Reynolds:
+Serenity:
+Stories told around campfires often shift to the tale of Malcom Reynolds, a
+fighter in the Reunification Wars for the Outworld Alliance. When his
+nation lost the war, and was subjugated by the Star League, he reputedly
+departed his realm and found his way into the Ring Worlds. How he
+managed that task is still unknown.
+Using what remained of his meager funds, he bought a salvaged Firefly
+and repaired it to working order. After taking on crew and a few
+passengers, he vanished. He was not officially heard of since.
+As the stories go, however, Reynolds was involved in hiding a rogue
+'reader', a pseudo-telepath created by cerebral experimentation. While he
+managed to elude the authorities for a time, they eventually caught up
+with him. At this point, the stories diverge. Some say he was killed, others,
+that Serenity was destroyed with him, but many hang to the hope that he
+managed to escape one more time, and that his ship is still out there.
+Still flying.
+Vessel Name/Class: |
+Firefly |
+Mass: |
+2000 Tons |
+Vessel Details: |
+|
+|
+Mass |
+Drive: |
+Fusion |
+|
+520 |
+Structural Integrity: |
+10 |
+|
+100 |
+Thrust: |
+Safe Thrust: |
+4 MP |
+|
+|
+Maximum Thrust: |
+6 MP |
+|
+|
+Heat Sinks: |
+26 - Single |
+|
+0 |
+Fuel & Pumps: |
+2000 Fuel Points |
+|
+51 |
+Bridge and Controls: |
+|
+|
+15 |
+Fire Control Computers: |
+|
+|
+0 |
+|
+|
+|
+|
+Crew & Passengers: |
+|
+|
+|
+Officers: |
+1 |
+|
+10 |
+Crew: |
+4 |
+|
+28 |
+Gunnery Crew: |
+1 |
+|
+7 |
+Steerage Passengers: |
+6 |
+|
+30 |
+Food & Supplies: |
+30 days |
+|
+2 |
+Escape Pods: |
+2 |
+|
+14 |
+|
+|
+|
+|
+Cargo Bays: |
+|
+|
+|
+Bay 1 |
+1152 Cargo Space - 1 door/s |
+|
+1152 |
+|
+|
+|
+|
+Armor: |
+720 points Standard |
+|
+45 |
+|
+-Standard Scale- |
+|
+|
+|
+|
+|
+Armor |
+|
+Front: |
+|
+211 |
+|
+Left / Right: |
+|
+194 / 194 |
+|
+Rear: |
+|
+161 |
+|
+|
+|
+|
+|
+|
+Standard Weapons and Equipment: |
+Loc |
+Ammo |
+Heat |
+SRV |
+MRV |
+LRV |
+ERV |
+Mass |
+2 Medium Laser |
+Nose |
+* |
+6 |
+10 |
+- |
+- |
+- |
+2 |
+1 Medium Laser |
+LW |
+* |
+3 |
+5 |
+- |
+- |
+- |
+1 |
+1 Medium Laser |
+RW |
+* |
+3 |
+5 |
+- |
+- |
+- |
+1 |
+2 Medium Laser |
+Aft |
+* |
+6 |
+10 |
+- |
+- |
+- |
+2 |
+1.00 % Spare Parts |
+Body |
+N/A |
+- |
+- |
+- |
+- |
+- |
+20 |
+|
+|
+|
+|
+|
+|
+Tonnage Left: |
+|
+|
+|
+|
+|
+|
+|
+0 |
+Vessel Cost: |
+110,851,200 C-Bills
+Battle Value: |
+1825 |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+James the Dark |
+0 |
+5/19/2005 |
+|
+Who doesn't? And doesn't it just strike you with all the BT similarities? |
+Malakar |
+0 |
+5/18/2005 |
+|
+Excellent, I liked the series too |
+|

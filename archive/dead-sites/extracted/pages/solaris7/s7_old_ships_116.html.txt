@@ -1,0 +1,128 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=116
+WAYBACK CAPTURE: 20000305113527
+FILE: pages/solaris7/s7_old_ships_116.html
+TITLE: Over bound Class Jumpship
+
+Over bound Class Jumpship
+Designer: e-mail-removed
+Tech: Clan
+Introduced: 2750
+Mass: 230 tons
+Length: 100 meters
+Width: 50 meters
+Height: 17 meters
+Sail Diameter: 40 meters
+Fuel: fusion tons
+Tons/Burn-day: dosen't
+Safe Thrust: 67
+Maximum Thrust:
+Sail Integrity: 38
+KF Drive Integrity: 30
+Heat Sinks: 1212
+Structural Integrity: 25
+Armor
+Fore: 34
+Fore-Sides: 34
+Aft-Sides: 34
+Aft: 34
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+FL |
+Barracuda |
+2 |
+2 |
+2 |
+2 |
+2 |
+2 |
+FR |
+Shark |
+2 |
+2 |
+2 |
+2 |
+2 |
+2 |
+LW |
+PPC |
+11 |
+11 |
+11 |
+11 |
+11 |
+11 |
+Nose |
+Pulse |
+8 |
+8 |
+8 |
+8 |
+8 |
+8 |
+Nose |
+Pulse |
+8 |
+8 |
+8 |
+8 |
+8 |
+8 |
+Nose |
+Pulse |
+8 |
+8 |
+8 |
+8 |
+8 |
+8 |
+RW |
+PPC |
+11 |
+11 |
+11 |
+11 |
+11 |
+11 |
+RW |
+Whale |
+2 |
+2 |
+2 |
+2 |
+2 |
+2 |
+Cargo: 300 tons
+Bay 1:
+N/A
+(1)
+1
+Door(s)
+Bay 2:
+BattleMechs
+(1)
+1 Door(s)
+Bay 3:
+BattleMechs
+(1)
+1 Door(s)
+Dropship Capacity: 36'
+Grav Deck: 12
+Escape Pods: 7
+Life Boats: 3
+Crew: 7
+Armament
+none available
+Notes: tested on mostly carrying and speed this
+small ship can carry up to 100 tons and
+is a fast reacter.
+History: this ship was tested with the weight of
+350 (not recomended) and passed the test
+basicly

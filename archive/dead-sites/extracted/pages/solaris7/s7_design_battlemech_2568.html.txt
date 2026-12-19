@@ -1,0 +1,178 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2568
+WAYBACK CAPTURE: 20071013225702
+FILE: pages/solaris7/s7_design_battlemech_2568.html
+TITLE: Phantom GHO-5T
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2568
+WEDNESDAY, APRIL 07, 2004
+UPDATE: 1/4/2005
+220 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2568]
+|
+Phantom GHO-5T |
+Level: |
+Custom Level 1 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+50 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Marik |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 26, 3035 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 250 |
+12.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+4 MP |
+Standard Heat Sinks: |
+14  |
+4T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+5 |
+8.5 |
+Head |
+3 |
+8 |
+Center Torso |
+16 |
+20/6 |
+L/R Torso |
+12 |
+18/6 |
+L/R Arm |
+8 |
+12 |
+L/R Leg |
+12 |
+15 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LRM-5 |
+H |
+1 |
+2 |
+1 |
+Ammo (LRM-5) 24 |
+RT |
+1 |
+1 |
+1 |
+Large Laser |
+CT |
+2 |
+5 |
+2 |
+Medium Laser |
+RA |
+2 |
+2 |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+2 |
+Heat Sink |
+RL |
+2 |
+2 |
+2 |
+Heat Sink |
+LL |
+2 |
+2 |
+|
+Totals |
+|
+16 |
+14 |
+|
+Overview: |
+Designed, under contract for the Free Worlds League, the GHO-5T Phantom is a late-in-comming low-tech design. It's design history is fraught with delays, and cancellations due to the Fourth Succession war, and the Andurian secession. The fact that this design has been completed, at all, is proof of the love of one Engineer, and her dream.
+The original concept was a merge of the speed, and firepower of the aging Jenner, and Locust Mecha. The young engineer, Heather Garnner, kept working on this idea, even after her initial design contract was cancelled. Selling her Whitworth for parts, she finished the prototype with the help of her daughter, and a healthy donation from, Austin's Gambit, the small mercenary company she was working for, at the time. |
+Capabilities: |
+The GHO-5T Phantom is a marriage of fire-power, and speed. Sporting a single Holly Long Range 5 Missile Rack supported by a Harmon Heavy Laser for a solid long-range hit, this mech has the ability to "reach out, and touch someone". For infighting, the four Argra 3L Medium Lasers have more than proven their effectiveness for the Jenner, for which they had been orrigionally manufactured. The Smithson Lifters give this mech the maneuverability to fight in all terrain from Open, to Forested Hills, to the close-in chaos of the City. While it's top speed, is standard, for a mech of this size, and much slower from the designs it was based off of, it's scouting capabilities are well above average, only needing to conserve ammunition for one of it's sysems. |
+Configuration / Variants: |
+Variants are pending until more field information can be gathered. |
+Battle History: |
+This design has already proven itself in minor engagements, along the periphery near the Marik/Stiener border. It has shown its tenasity on Cerillos when a company of Circinus Federation armor units, supported by a Lance of Mecha, and aerospace jumped the Marik Guard in a water-raid. Although, out-maneuvered on many occasions, by the periphery-hovercraft, and light mecha, its firepower cut through the enemy armor with little problem. In the final battle, a pair of Phantoms, along with a firestarter, and a Griffin cut through the enemy attack, and dove right into the unit's DropShip. Enemy infantry, and armor units were no match for the lance, as they tried to re-board their transport and escape. Limited to advancing two-at-a-time, the Vehicles were cut-down before they could fire a shot. When all was said and done, the Phantoms strode, victoriously out of their new prize. |
+Deployment: |
+This design is being field tested along the Marik/Stiener Front. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Lonely Coyote |
+0 |
+4/8/2004 |
+10/28/2005 |
+This should fix the problem.
+Thanks for the review. :)
+|
+Ice Hellion |
+0 |
+4/8/2004 |
+|
+I like this design. It has a story on its own and although it might not be the design carrying more weapons or being the quickest, it has a certain flavour.
+Just two points: first you are running a bit hot but I know most lvl 1 have this problem. The second problem is that your split of JJ is illegal as you must balance them equally between the left and right sides. Since you have already a Large Laser in the Center Torso, just drop one JJ and upgrade the armor a little. |
+|

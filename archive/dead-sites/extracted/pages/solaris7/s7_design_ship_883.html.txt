@@ -1,0 +1,378 @@
+SOURCE: http://www.solaris7.com/TRO/Spaceship/ShipInfo.asp?ID=883
+WAYBACK CAPTURE: 20071013074048
+FILE: pages/solaris7/s7_design_ship_883.html
+TITLE: Enterprise Class Carrier
+
+Checking for Enterprise_Class_Carrier883.hma
+Checking for 883.hma
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #883
+SUNDAY, MARCH 25, 2007
+75 DOWNLOADS
+Enterprise Class Carrier  |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Warship |
+Tonnage: |
+500,000 Tons |
+Designer: |
+Kit |
+Armory: |
+Custom Naval TRO |
+Enterprise Class Carrier HMA (Heavy Metal Aero) File |
+Faction Availability |
+|
+Star League |
+Star League |
+|
+Terran Hegemony |
+Star League |
+|
+BATTLEROM IMAGE DECEMBER 27, 2750 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Enterprise Class Carrier |
+Tech: |
+Inner Sphere / 2384 |
+Vessel Type: |
+WarShip |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+500,000 tons |
+K-F Drive System: |
+KF Mark XIX |
+Length: |
+605 meters |
+Sail Diameter: |
+1,024 meters |
+Power Plant: |
+Durandal MX-9 Standard
+|
+Safe Thrust: |
+3 |
+Maximum Thrust: |
+5 |
+Armor Type: |
+Grumman-3 Improved Ferro-aluminum |
+Armament:
+12 NL45
+3 Medium NPPC
+2 Killer Whale
+2 White Shark
+2 NL35
+2 Barracuda
+Manufacturer:    Boeing Interstellar
+Location:    Terra
+Communications System:    OMP MultiCom Plus
+Targeting & Tracking System: Phoenix FCS
+Overview:
+The Enterprise Class Carrier was designed at about the same time as the Aegis Heavy Cruiser, although production would start twelve years later.   Designed to be able to project a frightening amount of firepower at a fraction of the cost of the Aegis, the Enterprise Class would have its service marked by both stunning success and dismal failure.   A complete departure from most ship designs of its time, the debate over the effectiveness of WarShips verses AeroSpace fighters would follow the ship for the duration of its service in the Terran Hegemony and the Star League.
+Interestingly, the complete dedication of the Enterprise design to its intended purpose has caused debate to continue to surround it to this day, although now the topic is a completely acedemic one held between naval history experts.   Detractors point to the numerious design flaws that resulted from the dedicated design approach.   Most often criticized are the lack of sufficent defenses and the weakened aft-sides that resulted from the large fighter bays.   They often cite these problems as the cheif cause for many of the class's more famous failures.   Supporters of the design claim that the design flaws are more a result of inexperience at designing a completely new class of warship.   They commonly point out the spetacular successes the design had carried out while down playing its failures as the result of inexperienced commanders or bad luck, and further assert that the appearance of dedicated anti-fighter weapons on WarShips proves that massed fighters are a superior doctrine than large WarShips mounting naval grade weapon systems.
+Capabilities:
+The initial design plans for the Enterprise Class only resemble the final product in spirit.   They called for a 600,000 ton craft which would be able to field a force of over 200 fighters.   The Admiralty also wanted the ship to be capable of 2 G burns so it would be able to effectively evade enemy WarShips that might try to hunt it down.   It wasn't until the designers threatened to quit in protest that the Admiralty of the Terran Hegemony would allow the project to be scaled back to something more reasonable.
+A final design was finally presented in 2380, and was a compromize between the initial project details and what was actually possible to build.   The Enterprise Class was literally designed around its two massive fighter bays and the accomanying cargo hold that would allow it to hold and support a full fighter regiment.   Although this was roughly half of what the design called for orignally, the firepower that this allowed the carrier to launch was unprecidented.
+The fighter bays also made room for a total of 16 small craft.   Orrignially intended to carry out resupply operations they were made obsolite when a docking hard point was added because the designers determined that resupply would take too long without one.   Because of miscommunication the small craft made it all the way into the final design plans before the error was discovered.   Rather than admit the mistake, however, the design team stated that the small craft bays would enable the carrier to provide a compliment of heavier, but still economical, craft.
+It took some time for a hull design capable of supporting these numerous strike craft without buckling under their weight to be developed.   Although the design was successful, it resulted in a hull structure which was more suited for resisting constant stress loads rather than the sudden spikes that would result from enemy weapon fire.   The result, the aft left and right sides (where the fighter bays where located) are especially vunerable to weapon fire.
+With so much space dedicated to servicing the fighters, there was little room left for weapon systems.   This problem was especially prevalant in the aft sides, where almost all available space was dedicated to fighter cubicles and repair hangars.   The rear sections of the ship only mount a pair of lasers and a pair of Baracuda missile tubes.   The rest of the ship is not much better off, relying heavily on several additional missile systems and naval lasers.
+While these weapons don't give the carrier a very threatening damage profile (there are some corvettes that can out-gun it) the reliance of energy weapons means that almost all of the carrier's cargo space can be devoted to its fighter compliment.   This ment that fighters could launch many sorties before having to worry about supply issues hindering their operations.
+The most impressive feature of the Enterprise Class was its electronics package, and many discoveries that were incorprated in the electronics for the carriers would be used in later WarShip designs.   Being able to field over 100 friendly fighters caused a logistics nightmare, both in communications and targeting.
+In order to solve problems with targeting enemies a completely new fire control logic needed to be developed, one which could quickly and efficently filter out friendly targets without any loss in the ability to classify enemy threats accurately.   The answer to this problem came in the form of the Phoenix FCS.   Although the targeting computer was a crude solution it   possessed several surprising abilities.   Most notable was a capability which allowed targeting data to be forwarded to friendly ships on the fly, and weapon co-ordination between friendly ships and fighter craft.
+Communication was another dizzying problem, with the worst case requiring that the Enterprise Class Carrier be able to communicate with its full compliment of fighters as well as other friendly WarShips.   In this case the designers were able to heavily modify the communication system used by the Aegis Heavy Cruiser, dubing the alteration the OMP MultiCom Plus.
+Battle History:
+One of the most famous failures of the class is shown in the battle between the TAS Defiant and a FWL destroyer that had a chance encounter during the Age of War.   While enrout to its post the Defiant came upon the FWL Warship.   During the ensuing fighting the FWL destroyer managed to close with the Defiant before it could launch its full fighter compliment.
+The destroyer's weapons struck along the entire hull of the carrier, but several struck the aft sections which were more lightly protected.   The Naval grade AutoCannons easily breached the thin armor, causing heavy damage to all internal systems .   The Defiant was destroyed shortly after, although the launched fighters were able to finish off the FWL WarShip before it was able to escape.
+Unfortunately, despite the fact that much of the crew managed to evacuate the Defiant they all perished before a rescue craft was able to recover them.   The pilots of the fighters that had been launched did not fare any better, without any place to land and life support systems designed to work for several days in a single run at most, the majority died several days after the battle.
+Deployment
+The first Enterprise Class Carrier was launched in 2384, with an additional carrier being produced every 4 years until a total of 10 carriers had been produced.   While each new carrier did have obvious updates in technology, especially in the electronics package, the overal design for each of the carriers was identical.
+Initially the class was put to work patroling border planets, ready to intercept any armed force with its fighter compliment.   In this capacity the Enterprise Class proved to be decently well suited because its fighters allowed it to project its firepower far beyond standard weapon ranges, and were more than sufficent for turning aside any minor incursions.
+It wasn't until the Age of War that the Enterprise carriers had their doctrine changed.   A chance encounter with a FWL warship left the TAS Defiant a smouldering husk.   This single encounter helped to ensure the dominance of traditional WarShip design through the Age of War and until the death of the Star League.
+The destruction of the TAS Defiant ensured that no Enterprise carrier would ever operate alone again, and often they would be seen escorted by the Vincent Class Corvette or as part of a larger battlegroup.   Despite this handycap the design continued to be in high demand within the Terran Hegemony fleet because of its unique capabilities.   The large fighter compliment was ideal for intercepting enemy forces or supporting ground operations, while the new Firebird FCS and OMP MultiCom Plus made the carrier the ideal command ship for large fleet actions.
+Remaining Enterprise carriers served through the Age of War and under the banner of the Star League until the Amaris Coup.   In the opening shots of this conflict, forces loyal to Amaris were able to destroy 7 of the remaining 9 Enterprise Class Cariers with nukes (three of which were still in their moorings).   The remaining two ships of the class were destroyed during the fighting to take Terra.
+Class/Model/Name: |
+Enterprise Class Carrier |
+Mass: |
+500,000 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+Standard |
+90,000.00 |
+K-F Hyperdrive: |
+Compact (Integrity = 11) |
+226,250.00 |
+Jump Sail: |
+(Integrity = 4) |
+55.00 |
+Structural Integrity: |
+50 |
+25,000.00 |
+Safe Thrust: |
+3 |
+|
+Maximum Thrust: |
+5 |
+|
+Heat Sinks: |
+972 Single |
+503.00 |
+Fuel & Fuel Pumps: |
+|
+10,000.00 |
+Bridge & Controls: |
+|
+1,250.00 |
+Food & Water: |
+(366 days supply) |
+922.50 |
+Armor Factor: |
+330 Improved Ferro-aluminum |
+499.50 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Capital Scale) |
+|
+|
+|
+|
+|
+Fore: |
+|
+70 |
+|
+|
+|
+|
+|
+Fore Left / Right: |
+65 / 65 |
+|
+|
+|
+|
+|
+Aft Left / Right: |
+|
+35 / 35 |
+|
+|
+|
+|
+|
+Aft: |
+|
+60 |
+|
+|
+|
+|
+Equipment & Options: |
+|
+|
+|
+|
+|
+|
+|
+Cargo: |
+|
+|
+Bay 1: |
+Fighters (54) with 3 doors |
+8,100.00 |
+|
+Small Craft (8) with 1 door |
+1,600.00 |
+Bay 2: |
+Fighters (54) with 3 doors |
+8,100.00 |
+|
+Small Craft (8) with 1 door |
+1,600.00 |
+Bay 3: |
+Cargo (1) with 2 doors |
+75,000.00 |
+|
+|
+|
+DropShip Capacity: |
+1 Docking Hardpoints |
+1,000 |
+Grav Decks: |
+|
+|
+Grav Decks #1 - 2: |
+(90-meter diameter) |
+100 |
+Life Boats: |
+40 (7 tons each) |
+280 |
+Escape Pods: |
+45 (7 tons each) |
+315 |
+Crew and Passengers: |
+|
+|
+32 Officers (29 minimum) |
+|
+0.00 |
+120 Crew (113 minimum) |
+|
+0.00 |
+28 Gunners (23 minimum) |
+|
+0.00 |
+28 Marines |
+|
+0.00 |
+296 Bay Personnel |
+|
+0.00 |
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+2 NL45 |
+Nose |
+9 |
+9 |
+9 |
+9 |
+140 |
+1,800.00 |
+1 Medium NPPC |
+Nose |
+9 |
+9 |
+9 |
+9 |
+135 |
+1,800.00 |
+2 NL45 |
+FL/R |
+9 |
+9 |
+9 |
+9 |
+280 |
+3,600.00 |
+1 Killer Whale(10 msls) |
+FL/R |
+7 |
+7 |
+7 |
+7 |
+40 |
+1,300.00 |
+1 White Shark |
+|
+|
+|
+|
+|
+30 |
+1,040.00 |
+2 NL45 |
+L/RBS |
+13 |
+13 |
+13 |
+9 |
+280 |
+3,600.00 |
+1 NL35 |
+|
+|
+|
+|
+|
+104 |
+1,400.00 |
+1 Medium NPPC |
+L/RBS |
+9 |
+9 |
+9 |
+9 |
+270 |
+3,600.00 |
+1 Barracuda(10 msls) |
+AL/R |
+2 |
+2 |
+2 |
+2 |
+20 |
+780.00 |
+2 NL45 |
+Aft |
+9 |
+9 |
+9 |
+9 |
+140 |
+1,800.00 |
+1 Lot Spare Parts (5.40%) |
+|
+|
+|
+|
+|
+|
+27,009.00 |
+TOTALS: |
+|
+|
+|
+|
+|
+1,439 |
+500,000.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+2,540,420,000 C-Bills |
+Battle Value: |
+31,888 |
+Cost per BV: |
+79,666.96 |
+Weapon Value: |
+21,452 (Ratio = .67) |
+Damage Factors:     |
+SRDmg = 659; MRDmg = 659; LRDmg = 522; ERDmg = 214 |
+Maintenance Point Value:     |
+MPV = 249,766 (73,550 Structure, 137,825 Life Support, 38,391 Weapons) |
+Support Points: |
+SP = 400,500 (160% of MPV) |
+BattleForce2: |
+(Not applicable) |
+|
+|
+|

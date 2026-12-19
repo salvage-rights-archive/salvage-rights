@@ -1,0 +1,189 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=335
+WAYBACK CAPTURE: 20050909104228
+FILE: pages/solaris7/s7_design_battlemech_335.html
+TITLE: Swarm Fly SWM-3F
+
+Swarm Fly - SWM-3F : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #335
+SUNDAY, MARCH 30, 2003
+UPDATE: 10/24/2004
+162 DOWNLOADS
+Swarm Fly SWM-3F |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+25 Tons |
+Designer: |
+Orochi Cavalcanti |
+Armory: |
+Orochi Teppo - Marshdale |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Clan Nova Cat |
+Clan |
+|
+House Kurita |
+Inner Sphere |
+|
+BATTLEROM IMAGE MAY 9, 3063 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Compact (Small) |
+2T |
+Engine: |
+XXL 300 |
+6.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+12 MP |
+Run: |
+18 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Ferro-Fibrous |
+Tons |
+1.5 |
+5 |
+Head |
+3 |
+9 |
+Center Torso |
+8 |
+11/5 |
+L/R Torso |
+6 |
+8/4 |
+L/R Arm |
+4 |
+8 |
+L/R Leg |
+6 |
+12 |
+|
+Standard |
+Battle Value: |
+726 |
+|
+C-Bill Cost: |
+15,392,500 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Medium Laser |
+RA |
+1 |
+1 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Beagle Active Probe |
+RT |
+2 |
+1.5 |
+1 |
+Guardian ECM |
+LT |
+2 |
+1.5 |
+1 |
+C3 Slave |
+CT |
+1 |
+1 |
+1 |
+TAG |
+H |
+1 |
+1 |
+|
+Totals |
+|
+36 |
+7 |
+|
+Overview: |
+The Swarm Project developed by the Orochi Teppo Armory calls for a mech to spot enemies units inside the battlefield, and TAG it to friendly Support Fire.
+Three independent projects was developed to do this role:
+Swarm Locust: a mixed tech variant of the fast and reliable Locust;
+Swarm Tower: a heavy mech with good protection, able to survive the close combat;
+Swarm Fly: a very fast and very expensive, 20 ton mech whose only protection is the speed.
+The Swarm Fly - SWM-3F is that third mech. Only one prototype was constructed, because its 15.000.000 CBill cost and its low survive prognostics into the battlefield, could not be balanced by its abilities. Then, the project was abandoned after the initial field tests with the prototype.
+Nevertheless, it is a superb machine. Its 300 Magna XXL Fusion Engine could push it to astonished 200 Km/h, which makes it one of the fastest functional Inner sphere mechs ever constructed.
+|
+Capabilities: |
+In one word: speed.
+It is not necessary to say anything more about the Swarm Fly. With a very expensive 300 Magna XXL Fusion Engine, and a top speed of 200 Km/h, the other characteristics of this mech are really eclipsed, except by its cost.
+But, with a Matabushi Guardian ECM and a Sipher Beagle Active Probe, it is an efficient ECM platform, too. Armed with two Diverse Optics Type ER Medium Lasers and 5 Ton of Ferro-Fibrous Armor, it is not too bad as a warrior, mainly if it is into an open battlefield.
+When working together with the other members of the Swarm Company, its Matabushi Citizen C3 slave Computer and Garret Mole TAG turn it in a very dangerous element.
+Maybe some day the XXL Engines costs came down and this mech could enter in the production lines ...
+|
+Configuration / Variants: |
+Type/Model : Swarm Fly SWM-3F
+Tech : Inner Sphere / 3062
+Config : Biped BattleMech
+Rules : Level 3, Standard design
+Mass : 25 tons
+Chassis : Foundation Ultralight Endo Steel
+Power Plant : 300 Magna XXL Fusion
+Walking Speed : 129,6 km/h
+Maximum Speed : 194,4 km/h
+Heat Sinks : 10 Double
+Armor Type : Durallex Special Heavy Ferro-Fibrous
+Communications System : Sipher Security Plus w. Guardian ECM Suite
+Targeting & Tracking System : Matabushi Sentinel
+Manufacturer : Orochi Teppo
+Location : Marshdale
+Base
+BV : 726
+Cost : 15.392.500
+Jump Jets : None
+Jump Capacity : 0 meters
+Equipment :
+1 Sipher Beagle Active Probe
+1 Matabushi Guardian Guardian ECM
+1 Matabushi Citizen C³ Slave Unit
+Armament :
+2 Diverse Optics Type ER Medium Lasers
+1 Garret Mole TAG
+|
+Battle History: |
+Its very good performance in the field tests, and in the posterior tests of the Swarm C3 Company Concept, were not enough to put this very expensive mech in the production lines. Then, it was never tested in a live battlefield.
+|
+Deployment: |
+Just one prototype was produced, and it is in the Orochi Teppo plant of Marshdale.
+|
+|
+|
+|
+|
+|

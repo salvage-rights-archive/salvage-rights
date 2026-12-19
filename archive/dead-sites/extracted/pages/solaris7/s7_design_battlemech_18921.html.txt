@@ -1,0 +1,89 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18921
+WAYBACK CAPTURE: 20140404011958
+FILE: pages/solaris7/s7_design_battlemech_18921.html
+TITLE: Gatecrasher GTS-C1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18921
+SATURDAY, FEBRUARY 08, 2014
+46 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18921 ]
+Gatecrasher GTS-C1
+Level: Custom Level 2 / 3058
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 65 Tons
+Designer: Quickdraw Crobat
+Armory: Drakefire Company Armory
+Gatecrasher GTS-C1
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3057 |
+Extinct By: | Never |
+Chassis: | Mouko I Endo-Steel |
+Power Plant: | Aptera 260 Fusion XL Engine |
+Cruising Speed: | 43.2 km/h |
+Maximum Speed: | 64.8 km/h |
+Jump Jets: | Drakefire Soarwing |
+Jump Capacity: | 120 meters |
+Armor: | Pinnacle Whelp Scale Standard Armor |
+Armament: |
+2 Drakefire Harlequin I PPCs |
+1 Drakefire Cavitor LB 10-X AC |
+4 Drakefire Amaranth I Small Lasers |
+Manufacturer: | Drakefire Company |
+Primary Factory: | Stoop |
+Communications System: | Drakefire Blackbuck |
+Targeting and Tracking System: | Northop Grumman Peregrine |
+This 'mech design is based on the 'From The Blue' loadout I use in Mechwarrior Online for my Thunderbolt 5S. The weapon layout is a bit different, and including jump jets and using a slightly heavier engine mandated swapping out a pair of SRM 4-racks for a quartet of small lasers, but I think the principle still holds- and the added mobility was worth the cost.
+Overview
+Intended as a combat-support 'mech both at a distance and close-up, the Gatecrasher has had a number of unpleasant things said about it- unfortunately for the design, most of these things are true.
+Fortunately for the design, using it in its intended role often prevents these allegations from mattering. This is not a machine for being first into the fight- but it is definitely one for finishing any such battle.
+Capabilities
+Slow for its tonnage, the Gatecrasher uses an XL engine not to achieve excellent speed, but to spare remarkable amounts of tonnage for weaponry. A quartet of jump jets are mounted in the machine's legs in an attempt to compensate, and go a long way to allowing it to keep up with its lancemates.
+A pair of PPCs are mounted high on the machine's shoulders for the sake of field of fire, and these are generally intended to be used while the pilot approaches a target- they are for ripping armor open both for the Gatecrasher itself and for any of its allies to then exploit the 'punctured' armor of the enemy.
+Following suit, the machine's close-range weapon suite is oriented entirely towards exploiting any such holes in enemy armor to cripple internal components. The cluster shot of the LB 10-X autocannon is prone to ricocheting about the interior of enemy 'mechs, and the quartet of small lasers on the left arm are intended to 'spray' the enemy so as to seek out weakened points.
+Critics have blasted the use of arm mounts for all of the 'mech's close-range weaponry, as well as the fact that the autocannon's ammunition is stocked in the arm with the autocannon itself- and while the Drakefire Company has acknowledged that these can be issues, it maintains that when used for its intended purpose and in its intended fashion, said issues will become moot.
+Technology Base: | Inner Sphere | 65.00 tons |
+Chassis Config: | Biped | Cost: | 12,128,930 C-Bills |
+BV2: | 1,599 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 3.50 |
+Internal Locations: 1 HD, 2 CT, 3 LT, 3 RT, 1 LA, 4 RA |
+Engine: | 260 | XL Fusion Engine | 7.00 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 4 Standard |
+Jump Jet Locations: 2 LL, 2 RL | 4.00 |
+Heat Sinks: | 12 (24) - Double (10 in engine) | 2.00 |
+Heat Sink Locations: 1 LT, 1 RT |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA    R: SH+UA+LA+H |
+Armor: | 209 points - Standard Armor | 13.50 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 21 | 30 |
+Center Torso (rear): | | 12 |
+R/L Torso: | 15 | 21 |
+R/L Torso (rear): | | 9 |
+R/L Arm: | 10 | 20 |
+R/L Leg: | 15 | 29 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+4 Small Lasers | RA | 4 | 4 | 2.00 |
+LB 10-X AC | LA | 2 | 6 | 11.00 |
+PPC | RT | 10 | 3 | 7.00 |
+PPC | LT | 10 | 3 | 7.00 |
+@LB 10-X (Cluster) (20) | LA | -- | 2 | 2.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 7 | Points: 16 |
+4j | 4 | 3 | 3 | 0 | 3 | 0 | Structure: 3 | |
+Special Abilities: SRCH, ES, SEAL, SOA, FLK 1/1/1 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+2/8/2014
+Ice Hellion
+I would prefer to have bigger Lasers to have a little more range and firepower but apart from that it is a solid Heavy 'Mech.

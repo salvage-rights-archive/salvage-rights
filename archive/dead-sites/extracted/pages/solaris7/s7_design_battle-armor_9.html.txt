@@ -1,0 +1,204 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=9
+WAYBACK CAPTURE: 20071012184332
+FILE: pages/solaris7/s7_design_battle-armor_9.html
+TITLE: Corsair Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #9
+TUESDAY, MAY 04, 2004
+1095 DOWNLOADS
+Corsair Battle Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Light Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE DECEMBER 27, 3067 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+Type/Model: |
+Corsair Battle Armor |
+Tech: |
+Inner Sphere / 3050 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Light Battle Armor (401 - 750 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+10.8 km/h |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Standard |
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+Reports of a new type of Battle Armor identified as Corsair operating in the periphery have been proven true.   Though it is still unknown who exactly is operating the battle armor or where they acquired it, it is known that the suits belong to a group of pirates, possibly operating out of Star's End.   It is possible that the suit's of are Star League vintage, though records make no mention of any other suits then the Nighthawk PA(L) designs, which themselves were kept strictly secret.   Another theory is that they are simply converted zero-g exoskeletons, though their appearance and the fluidity of their movements would suggest otherwise.   If indeed this new suit is really a new design, one must wonder where they are getting the facilities.   I would not put it past the Word of Blake to be helping these rogues and cutthroats, but how the Word of Blake managed to increase their armor producing facilities leaves many unanswered questions.   The posibility of a deep periphery realm which is rumored to exist and use battle armor heavily could be another source, but why would a realm enlist the aide of pirates and equip them with advanced technology leads to merely more questions.
+Capabilities:
+Though we have been unable to study a suit of Corsair Battle Armor up close, eye-witness acounts along with the few holo-recordings made allow us to put together a plausible picture.   Due to the narrow confines on most merchant and civilian ships, the Corsair would most likely fall into the light-weight class, massing no more then 750 kg.   The suit itself is designed with a horrible vistage, with spikes attached at the knees, elbows, and shoulders, and helmet visor shaped like a skull.   External recorders show the Corsair moving fairly fast for such a small suit, indicating a jump pack, possibly with a one to two-g acceleration rate.   The left arm terminates in a wicket vibro-claw, which is made up of four razor sharp talons.   The claw also features four retractable vibro-blades, three around the wrist and one which springs from the palm of the claw.   The left arm also appears to feature a hardpoint for a secondary, personal weapon. Finally, a retractable cutting torch adorns the left forearm, which has proven capable of slicing through airlocks and hull.   Build into the suit are numerous hardshell pocket, which have been reported to sport extra ammunition, tools, and grenades.   The right arm features a simple armored glove, allowing the operator to make use of the grenades or any keypads onboard.   A second hardpoint is mounted under the left arm, further increasing the suit's aresenal.   The most terrifying weapon carried though is the massive support laser, which slides over the right hand.   More then capable of mowing down defending marines, the laser is capable of hulling the target ship from the inside, which the pirates have done on more then one occassion.   Once having boarded, it is an effective way to have a ship's crew and passengers surrender, for fear of sucking vaccuum.   Finally, a searchlight is mounted on the skull-shaped helmet.
+Deployment
+To date, we believe the Corsair operates only among a single pirate clan, but we cannot verify how many suits are in existance, or if the facilities to produce more exist.
+Type/Model: |
+Corsair Battle Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Light Class Humanoid |
+0 |
+100 |
+Motive System: |
+Ground Movement (1 MP) |
+0 |
+0 |
+|
+Jump Jets (3 MP) |
+0 |
+75 |
+Armor Type: |
+4 Points Standard |
+0 |
+200 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Battle Vibro-Claw |
+0 |
+50 |
+Right Arm: |
+Armored Glove |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Support Laser |
+RA |
+30 |
+1 |
+200 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+5 |
+200 |
+|
+(Anti-Personnel Weapon Space) |
+LA |
+|
+0 |
+0 |
+|
+Searchlight |
+Body |
+|
+1 |
+5 |
+|
+Cutting Torch |
+LA |
+|
+1 |
+5 |
+|
+Anti-Personnel Weapon Mount |
+RA |
+|
+5 |
+5 |
+|
+(Anti-Personnel Weapon Space) |
+RA |
+|
+0 |
+0 |
+|
+Fuel Tank |
+Body |
+|
+1 |
+50 |
+|
+Mission Equipment (55kg Capy) |
+Body |
+|
+1 |
+0 |
+|
+TOTALS: |
+|
+|
+7 |
+695 |
+|
+Slots & Mass Left: |
+|
+|
+1 |
+55 |
+|
+Calculated Factors: |
+Total Cost: |
+270,750 C-Bills |
+Battle Value: |
+26 (104 for 4) |
+Cost per BV: |
+10,413 |
+Weapon Value: |
+9 (Ratio=.35) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 6/6/6/5,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: 0 |
+|
+Movement Modifiers: Walking: -1, Running: -2, Sprinting: -3 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +2,   DEX: -2,   RFL: -1 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Spectre |
+0 |
+9/2/2004 |
+|
+Umm, DOC, you MUST check the LA. It says the weight is 200 kg for a AP weapons mount.
+You are really good at this. |
+Knightmare |
+0 |
+5/27/2004 |
+|
+Very neat, and the fluff is outstanding! Doc: Master of BA. |
+|

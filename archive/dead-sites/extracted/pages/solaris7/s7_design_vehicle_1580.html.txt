@@ -1,0 +1,178 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=1580
+WAYBACK CAPTURE: 20090221001115
+FILE: pages/solaris7/s7_design_vehicle_1580.html
+TITLE: Tank, Light Multi-role - Ranger
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1580
+SUNDAY, FEBRUARY 01, 2009
+30 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1580 ]
+Tank, Light Multi-role - Ranger
+Level: Custom Level 2 / 3060
+Technology: Inner Sphere  Tracked
+Tonnage: 30 Tons
+Designer: Drakkon1
+Armory: Peterbilt Refurbishing & Designs Company
+VEHICLE CONSTRUCTION REPORT
+Vehicle: |
+Tank, Light Multi-role - Ranger |
+Tech Base: |
+Inner Sphere - Level 2 |
+Chassis Design: |
+Tracked |
+Vehicle Mass: |
+30 tons |
+|
+Engine: |
+150 GM Fusion |
+Vehicle Movement: |
+Cruise Speed: |
+54 km/h |
+Flank Speed: |
+86.4 km/h |
+Armour Type: |
+Durallex Super Medium Ferro Fibrous |
+Armament:
+1x Defiance B3L Large Laser
+1x Defiance B3M Medium Laser
+1x Defiance A5L Small Laser
+1x Sperry Browning M20 Heavy Machine Gun
+1x Sperry Browning M20 Heavy Machine Gun
+Manufacturer:    Peterbilt Refurbishing Industries
+Location:    Waypoint, RC
+Communications System:    SINGARS VRC-7700
+Targeting & Tracking System: Cyclops Multi-Tasker 10
+OVERVIEW:
+During on of his many trips to All Dawn, Robert Kebble met a recently discharged armor commander of the Lyran Alliance who, by good fortune had come into a large inheritance. This Commander, was in the market for a tank configured for little or no ammunition dependency for the combined-arms raiding unit he was forming and had come to All Dawn to investigate the Rim Collection Heavy Industries' offerings. During his investigations, he came across the listing of Peterbilt's "Langstreckenjager", a design ready for production but had no orders. While very impressed with the light tanks' capabilities, he was daunted by the price. As luck would have it, Kebble and the original designer of the Langstreckenjager, Janek Blackhorse happened to be nearby and twenty-four hours later, after reviving and reworking the original Ranger design, a deal was struck.
+CAPABILITIES:
+The Ranger is basically a simpler and "detuned' variant of the Langstreckenjager, the only "high tech" part about it is the 6 tons of Durallex Super Medium Ferro Fibrous armor. To reduce the cost, a standard GM 150 rated fusion engine was substituted for the 180 XL engine of the Langstreckenjager, reducing the speed of the Ranger slightly and the price drastically. The reduction in engine weight, allowed the Ranger to carry almost the same, though less sophisticated weapons array as the Langstreckenjager. The majority of the turret mounted armament is comprised of energy weapons in the form of a three lasers; Defiance's B3L, B3M and A5L models. The exception being a Sperry Browning M20 Heavy machine gun mounted atop the turret, mated to an independently rotating, automated swivel mount centered behind the Tank Commander(TC) and gunner hatches, controlled either remotely from within by the TC or manually outside the turret.. To increase the Rangers' anti-personnel capabilities, a second Sperry Browning M20 heavy machine gun is mounted in the forward hull,controlled by the driver.
+The Ranger shares the track system of the Langstreckenjager. Unlike the normal individual track segments that are held together by pins, the "tracks" of the Ranger are similar to that of a "rubber band". Formed from exceptionally resilient but flexible synthetic rubber compounds, these tracks have four braided industrial cables embedded within, adding strength to the whole "track". Changing the "track" on the Ranger, as with the Langstreckenjager, is quite simple, consisting of releasing the pressure of the rear idler wheel and engaging the wedge shaped ratchet jack and moving slowly forwards or rearwards until the track is free. Mounting the replacement track is just as easy. Another advantage to the "rubber" track system is the elimination of the clattering and clanking prevelant with normal tracks, giving the Ranger a very quiet noise print, making it difficult to hear coming.
+Peterbilt hopes that more units seeking an armored vehicle with the capabilities of the Ranger will show interest in purchasing this design.
+DEPLOYMENT:
+Four "Rangers" have been sold to.
+VARIANTS:
+See "Langstreckenjager"
+Type/Model: |
+Tank, Light Multi-role - Ranger |
+Mass: |
+30 tons |
+Vehicle Details: |
+|
+Crits |
+Mass |
+Internal Structure: |
+15 |
+0 |
+3 |
+Engine: |
+150 Fusion |
+0 |
+8.5 |
+Engine Shielding: |
+|
+0 |
+3 |
+Cruise: |
+5 MP |
+|
+|
+Flank: |
+8 MP |
+|
+|
+Heat Sinks: |
+12 |
+0 |
+2 |
+Cockpit and Controls: |
+|
+0 |
+1.5 |
+Vehicle Crew: |
+3 |
+0 |
+0 |
+Turret Equipment: |
+|
+0 |
+1 |
+|
+|
+|
+|
+Armor: |
+108 points Ferro Fibrous |
+2 |
+6 |
+|
+|
+I.S |
+Armor |
+|
+Front: |
+3 |
+22 |
+|
+Left / Right: |
+3 / 3 |
+22 / 22 |
+|
+Rear: |
+3 |
+18 |
+|
+Turret |
+3 |
+24 |
+Weapons and Equipment: |
+Location |
+Heat |
+Shots |
+Slots |
+Mass |
+1 Large Laser |
+Turret |
+8 |
+N/A |
+1 |
+5 |
+1 Medium Laser |
+Turret |
+3 |
+N/A |
+1 |
+1 |
+1 Small Laser |
+Turret |
+1 |
+N/A |
+1 |
+0.5 |
+1 Machine Gun |
+Turret |
+0 |
+0 |
+1 |
+0.5 |
+1 Machine Gun |
+Front |
+0 |
+100 |
+2 |
+1 |
+|
+|
+|
+|
+|
+|
+Crits and Tons Left: |
+|
+|
+|
+3 |
+0 |
+Vehicle Cost: |
+826,475 C-Bills |
+Battle Value: |
+380 |

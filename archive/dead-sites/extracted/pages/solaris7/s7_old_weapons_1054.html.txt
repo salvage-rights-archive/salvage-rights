@@ -1,0 +1,47 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=1054
+WAYBACK CAPTURE: 20000116051737
+FILE: pages/solaris7/s7_old_weapons_1054.html
+TITLE: Proximity Detonated Limpet Mine P.D.L.M.
+
+|
+Custom Weaponry |
+Proximity Detonated Limpet Mine P.D.L.M. |
+Naval |
+|
+Aerospace fighters have always been a threat to WarShips. Despite fihter covr and a few specialized weapons this problem has yet to be seriously looked at.
+The P.D.L.M. is an anti-fighter mine. When fired the P.D.L.M. launcher fires a disc shaped sensor pod attached to a blister pack containinng high explosive armor piercing grenades. The sensors on the pod detect enemy fighters and calculate weather or not the fighter will pass within three hexes of the mine. If it will the mine detonated and spreads the area around it, up to three hexes away, with proximity detonated grenades. The first row of hexes each contain 20 grenades, the second row 10 grenades, and the thried row 5 grenades, each grenade does five points of damage.
+|
+|
+Notes:
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+4 |
+6 |
+16 |
+23 |
+|
+Weight: |
+60 tons |
+Heat: |
+10 |
+Damage: |
+5 per cluster |
+Criticals: |
+N/A |
+Ammo: |
+10 |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |

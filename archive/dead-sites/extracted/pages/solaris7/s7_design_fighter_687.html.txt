@@ -1,0 +1,32 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Fighter&ID=687
+WAYBACK CAPTURE: 20101217174850
+FILE: pages/solaris7/s7_design_fighter_687.html
+TITLE: Boomerang Spotter Plane (RL)
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #687
+WEDNESDAY, DECEMBER 15, 2010
+51 DOWNLOADS
+[ http://www.solaris7.com/TRO/Aerospace/FighterInfo.asp?ID=687 ]
+Boomerang Spotter Plane (RL)
+Level: Custom Level 2 / 3067
+Technology: Inner Sphere  Conventional
+Tonnage: 10 Tons
+Designer: Nova Captain Daniel
+Armory: Those Damned Scallywags!!!
+Boomerang Spotter Plane (RL)
+IS Tournament Level
+5 tons
+BV: 59
+Cost: 773,636 C-bills
+Aerotech Fighters have always been a problem for the Damned Scallywags.  Up until now, they had no air coverage because fighters (salvaged or stolen) were utilized in space to defend their naval assets (Gangplank and Crow's Nest).  Something was required to assist ground forces so the scallywags looked at conventional fighters.  After some research the Boomerang was modified to do so.
+The craft itself is aged but it has been a reliable asset through the Succession Wars.  The plan was used for recon, using its camera to send data on enemy positions so other units could avoid or advance further.  The Damned Scallywags use this same methods only they replace the camera with a rocket launcher 10 so the craft can fire at ground targets.  Sometimes, the craft will carry more rockets and even bomb loads.  When providing recon data scallywag pilots use binoculars.
+What sold the Boomerang to the Damned Scallywags was one of its key features.  In a pinch, the craft can be disassembled and packed onto any kind of dropship.
+Movement: 9/14 (Turbine)
+Engine: 35 ICE
+Armor: 0 Integrity: 9
+Nose:  0
+Right:  0
+Left:  0
+Aft:  0
+Weapons
+1 Rocket Launcher 10, NOSE

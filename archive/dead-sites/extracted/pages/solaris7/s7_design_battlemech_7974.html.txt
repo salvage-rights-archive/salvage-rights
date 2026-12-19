@@ -1,0 +1,164 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7974
+WAYBACK CAPTURE: 20071014043243
+FILE: pages/solaris7/s7_design_battlemech_7974.html
+TITLE: Oder ODR-3M
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7974
+FRIDAY, MARCH 02, 2007
+UPDATE: 3/12/2007
+57 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7974]
+|
+Oder ODR-3M |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+65 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Magnusson |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JULY 14, 3065 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 260 |
+13.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10  |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+6.5 |
+12.5 |
+Head |
+3 |
+9 |
+Center Torso |
+21 |
+30/7 |
+L/R Torso |
+15 |
+22/7 |
+L/R Arm |
+10 |
+19 |
+L/R Leg |
+15 |
+29 |
+|
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Gauss Rifle |
+LA |
+14 |
+15 |
+1 |
+ER PPC |
+RT |
+6 |
+14 |
+1 |
+ER Small Laser |
+CT |
+1 |
+0.5 |
+2 |
+Ammo (Gauss Rifle) 8 |
+LT |
+2 |
+2 |
+2 |
+Ammo (Gauss Rifle) 8 |
+LT |
+2 |
+2 |
+|
+Totals |
+|
+25 |
+26.5 |
+Overview: |
+The Oder is a good example of a great long range mech with great heat management. the first full prototype of this mech was unveiled in 3054 as a long range mech meant for long range attacks. it sports a good mix between various laser and Ballistic weapons ableto support itself without ammo. its first call to arms was in 3066 where 2 atacking star of clan mechs invaded draconis terriotory. 2 battalions of Oders were sent to clean up the situation and did well too. the Oders half a star of mechs before they actually got inside of draconis territory the rest where annihilated by 3 supporting Drakes. |
+Capabilities: |
+it is a long range mech with ample defense if enemys get too close it uses a supply of ER PPCs and ER small lasers to fend them off where gauss rifle attempt to pluck off enemys from a distance with a little effort. |
+Configuration / Variants: |
+although widley succesful it is not as effective in urban situations. a new variants for urban combat is being developed. |
+Battle History: |
+the Oder is a widley succesful mech able to give a beating to opposing mechs well before they get into firing range. they also have the same fear affect of the atlas combining raw firepower with a demonic face. |
+Deployment: |
+alot of the great house use this terrifying mech especially the draconis combine.
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+3/4/2007 |
+3/4/2007 |
+An interesting 'Mech: good double punch at long range and a solid 'Mech while still being a cheap one.
+I would just drop the ER Small Laser for a little more armor.
+I think you should switch your Heat Sinks to Double ones (this would make more sense).
+Another problem is that the location of ammo in the opposite torso might give it some troubles (look at the fluff of the Enforcer).
+Also, the way you located your weapons does not match with your picture. You should switch the weapons.
+Once these little problems are solved, it should be a nice 'Mech. |
+|

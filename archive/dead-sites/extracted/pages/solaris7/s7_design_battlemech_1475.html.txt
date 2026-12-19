@@ -1,0 +1,350 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1475
+WAYBACK CAPTURE: 20050928135501
+FILE: pages/solaris7/s7_design_battlemech_1475.html
+TITLE: Trebuchet TBT-7N
+
+Trebuchet - TBT-7N : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1475
+FRIDAY, JULY 16, 2004
+UPDATE: 12/11/2004
+111 DOWNLOADS
+Trebuchet TBT-7N |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+50 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+BATTLEROM IMAGE JUNE 11, 3011 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 250 |
+12.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Standard Heat Sinks: |
+11  |
+1T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+5 |
+9 |
+Head |
+3 |
+9 |
+Center Torso |
+16 |
+22/5 |
+L/R Torso |
+12 |
+15/4 |
+L/R Arm |
+8 |
+15 |
+L/R Leg |
+12 |
+20 |
+|
+Standard |
+Battle Value: |
+914 |
+|
+C-Bill Cost: |
+4,319,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+PPC |
+RA |
+3 |
+7 |
+1 |
+Autocannon/2 |
+LT |
+1 |
+6 |
+1 |
+Ammo (Autocannon/2) 45 |
+LT |
+1 |
+1 |
+1 |
+Heat Sink |
+CT |
+1 |
+1 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+|
+Totals |
+|
+11 |
+16.5 |
+TBT-7O |
+Battle Value: |
+929 |
+|
+C-Bill Cost: |
+4,307,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Laser |
+RT |
+2 |
+5 |
+1 |
+Autocannon/5 |
+LT |
+4 |
+8 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Ammo (Autocannon/5) 20 |
+LT |
+1 |
+1 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+|
+Totals |
+|
+13 |
+17.5 |
+TBT-7P |
+Battle Value: |
+861 |
+|
+C-Bill Cost: |
+4,316,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Autocannon/2 |
+LT |
+1 |
+6 |
+1 |
+LRM-10 |
+RT |
+2 |
+5 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Ammo (Autocannon/2) 45 |
+LT |
+1 |
+1 |
+2 |
+Ammo (LRM-10) 12 |
+RT |
+2 |
+2 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+|
+Totals |
+|
+12 |
+17.5 |
+|
+Overview: |
+While a fine skirmisher and support 'Mech in its own right, the Trebuchet 7K
+did lack mobility. It was not at all able to keep up with Panthers in rugged
+terrain, and Kuritan pilots ran the risk of being caught up with when
+attempting to skirmish among hills and forests. And when that happened, the
+light armour did not do much to keep enemy laser beams, shells and missiles
+from destroying the 'Mech.
+In order to modify the Trebuchet to better support their favored tactics,
+the Prosperina Hussars created the TBT-7N field refit.
+Removing the SRM-2 - oft replaced by Kuritan warriors with twin Medium Lasers - was an
+easy choice, as keeping a small short-range punch did not have nearly the
+same priority as upholding the ranged capabilities.
+This allowed for four jumpjets to be mounted, but left no free weight for
+more armour. The Hussars first considered downgrading the PPC to a Large
+Laser, increasing the design's versatility. However, after some debate it was
+decided that the 'Mech's skirmishing ability should be further optimised
+rather than compromised.
+Thus the AC/5 was replaced with an AC/2, sacrificing damage for a
+significant range increase. The saved weight from this resulted in the
+addition of a fifth jumpjet and 1.5 tons of armour. While still not as
+well-armored as a Wolverine or a Hunchback, this is a significant improvement
+of the Trebuchet's resilience.
+Lastly, the PPC was moved to the right arm for a better firing arc;
+unfortunately it is now more vulnerable, but the risk was valued as worth
+taking.
+As usual, the targeting computers initially had problems with the new
+location of the PPC as well as calculating with wind factors, friction and
+gravity for the ballistic arc of the AC/2, but the experienced techs of the
+Hussars were soon able to rectify these problems.
+The power lines running to the PPC are, however, rather exposed if the
+armour coating the arm would be breached - the weapon runs the risk of
+being cut off from the reactor should this happen. To somewhat alleviate this
+concern, a small amount of armour has been shifted from the left to the right
+arm.
+These changes have moulded the TBT-7K in to a dedicated skirmisher,
+keeping its distance with its mobility while whittling away the enemy's
+armour with its AC/2 or moving closer to bring its powerful PPC to bear. |
+Configuration / Variants: |
+Note: The two variants are overweight because they only have 10 heatsinks.
+The Prosperina Hussars have refitted many of their Trebuchets to meet the
+7N's specs. In addition, the O and P variants have been used - the first one
+is the abovementioned Large Laser variant, while the P variant replaces the
+PPC and a heatsink with an LRM-10 launcher, two tons of ammunition and a
+Medium Laser. Similar to the Dragon-C, it has less punch than the N but
+better reach. |
+Battle History: |
+Somewhat of a legend in the 21st Galedon Regulars, Tai-I Calista Hamoud in her
+TBT-7N once led her company command lance of a Griffin and two Shadow Hawks
+to a small mountain overlooking the path of an oncoming Davion column that
+was attempting to circle around one of the Regulars' entrenched positions.
+By using their jumpjets, hands and skills gained from training with the
+5th, Tai-I Hamoud's lance scaled the mountain, finding excellent defensive
+positions in the fractured mountainside.
+With iron veins in the mountain rendering the mag-scanners of the Davion
+forces ineffective, the approaching column did not notice the heads, raised
+PPCs, shoulder-slung autocannons and missile racks of the Kuritan defenders
+until the barrage was let loose. One Centurion was destroyed by the first
+salvo as PPC bolts cut through its torso armour, laying the ammunition bays
+open for the missile salvos to ignite them.
+Faced with nothing more to target than some glowing hot IR signatures
+from the PPC barrels and missile racks, the Davion medium lance retreated
+from the mountain pass under heavy fire, severely damaging the remaining
+three 'Mechs. The Davion sneak attack had been refused, and as the main
+positions stood their ground, the incursion was soon aborted.
+However, the return fire had damaged the mountainside near Hamoud's
+Trebuchet so much that it resulted in a rockslide, causing her to lose her
+foothold. Her Trebuchet tumbled down the mountainside and crushed its head
+against a large boulder at the rocky base of the mountain. A shocking
+experience that led her husband and lancemate Mamuro Asano to shun any 'Mech
+with a protruding head, he now pilots a Locust in the 12th Galedon Regulars. |
+Deployment: |
+Originating in the Prosperina Hussars, the 7N-P refits are also extensively
+used by the similar 2nd Arkab Legion and the mountain specialists in the 5th
+Galedon Regulars. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+7/19/2004 |
+|
+An interesting upgrade. To be honnest, I did not know of that variant but your variants improve on it and give it the needed added mobility.
+Each variant provides interesting tactical opportunities for a skirmisher.
+My only negative comment would be that I would expect a 'Mech made for mountain fighting to have both hands (maybe that's why Tai-I Calista Hamoud died). |
+RaVeNLoRD |
+0 |
+7/19/2004 |
+|
+I like the Standard vesion the best, got good long range fire power, the other two are also overweight. |
+OdMagnus |
+0 |
+7/16/2004 |
+7/20/2004 |
+Ice, I'm not sure how easy it is to field fit a hand actuator, but if so I'm sure the 5th have done so, moving the PPC somewhat further back on the lower arm. |
+Warhawk |
+0 |
+7/16/2004 |
+|
+Excellent fluff and a rather unique design. Good ranged firepower. An odd Trebuchet without its missiles, but effective none the less. |
+|

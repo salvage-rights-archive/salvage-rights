@@ -1,0 +1,219 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5700
+WAYBACK CAPTURE: 20071011131512
+FILE: pages/solaris7/s7_design_battlemech_5700.html
+TITLE: Pathfinder 2nd Line
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #5700
+TUESDAY, FEBRUARY 14, 2006
+UPDATE: 3/10/2006
+213 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5700]
+|
+Pathfinder 2nd Line |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Clan Biped |
+Tonnage: |
+70 Tons |
+Designer: |
+Ironraven |
+Armory: |
+Miscellanious UnJunk |
+|
+Faction Availability |
+|
+Clan Nova Cat |
+Clan |
+Tags |
+ATM-6 |
+TAG |
+Nova Cat |
+AMS |
+|
+BATTLEROM IMAGE JANUARY 30, 3061 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+Pathfinder
+Mass: 70 tons
+Chassis: Standard
+Power Plant: 350 XL
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Armor:
+Armament:
+ER Large Laser
+2 Large Pulse Lasers
+ATM-6 (20 salvos)
+Light TAG
+ECM Suite
+Anti-missile system (24 bursts)
+My Khan, it is a great honor to be asked to be prepare this sitrep on the
+condition of our touman. As per your request, my staff and I have prepared
+individual reports for our overall condition, individual units, and
+militarily significant technologies and
+populations within the non-warrior castes. For completeness, Sir, my staff
+took the initiative of breaking our forces down to Clusters, rather than at the
+Galaxy-level you had specified....
+Addendum SR.TM.147.0
+Status of the Pathfinder project
+As you know, your predecessors requested of members of the Scientist caste a new
+2nd line battlemech to recoup our losses in garrisoning our Inner Sphere
+holdings. Approximately fourteen months ago, trials were completed on this mech,
+designated the Pathfinder, and production commenced.
+Capabilities
+The Pathfinder is a seventy ton biped meant to take advantage several of our most
+reliable weapon systems. Despite the current fad among the designers of the other Clans, it was decided that an upright mech provided the best visibility of the battlefield and the greatest effectiveness in garrison assignments. Originally designed with a cruising speed of 43 kph and a 120m jump capability, it was decided that the over all speed of the mech was of greater importance, particularly when used in conjunction with fighter support. To create a 10% higher cruising speed, an extra-light engine was selected, despite the slightly reduced probability of survival that are included. All cooling systems are integrated into the engine housing, allowing all parts of the power core to be replaced as a single package.
+The primary weapon is a large laser mounted above the
+right hand. This backed up by a large pulse laser in each forearm. These are
+supported by what was our first self-made model of the advanced tactical missile
+system, a six-tubed model, with two tons of ammunition in independent bins to take
+advantage of the versatility of this new weapons system. These twenty reloads
+allow the Pathfinder to stay in the fight either as a long range bombard and
+fire support unit, or for close assaults.
+The Pathfinder is protected by thirteen and a half of standard armour,
+providing a level of defense near the theoretical maximum for this weight class.
+For active protection, we equipped the Pathfinder with an electronics
+countermeasure suite and an anti-missile system in the head. As part of a
+combine arms initiative initiated by the former commander of Beta Galaxy, the
+Pathfinder carries a short range TAG system for directing artillery and air
+assault munitions.
+The findings of the test pilots supported the computer modeling, in which the
+extended range large laser and/or extended range missiles should be used at
+long ranges, with the pulse lasers and normal and short range missiles reserved
+for close combat. While it is possible to fire all available weapons systems for
+a single, intensive strike, it is not recommended as the cooling systems can
+not reliably dissipate that level of heat quickly.
+Alternative models:
+As you know, my Khan, with the limited availability of the ATM-6 system and the critical need for mechs of any type, the Pathfinder-A served both as a preproduction and substitute
+standard within Nova Cat forces. Replacing the ATM with an LRM-5 and a SRM-6 rack, with 24 and 15 reloads each, we were able to finish the final ten specimens that were complete but for the unavailable ATMs. Only about half of the -A models that we produced were equipped with the TAG; instead, they mounted an extended range medium laser. The majority of Pathfinders in our touman are of this model.
+A single specimen of the Pathfinder-B was produced before the Abjuration. The -B is designed for close quarters combat, with the TAG replaced by a micro-pulse laser. In addition, the main energy weapons battery is reconfigured with a large, heavy laser in the right forearm mount, with a pair of medium pulse lasers in the left. Additional heat sinks help to manage the increased heat load, while the choice to switch out the ECM suite for an active probe package improves it's
+survivability in urban and jungle warfare, particularly against infantry. At this time, it's fate is unknown.
+We have not yet assembled a prototype of the -C model (see addendum SR.TM.147.0C for specifications). Intended to be a stopgap mech, the -C model is a distasteful but possibly needed option, as it can be constructed using nearly all Combine-produced components. It would require replacing the missile racks with indigenously produced S-SRM-2 and LRM-5 racks, and exchanging
+our higher performance extended range large laser with one of theirs. Additionally, each
+of our large pulse lasers would have to be replaced with two medium lasers of local manufacture, and the TAG would have to be removed entirely. I personally hope it does not come to this option, but it may be a useful as a trade item, despite the uncouthness of being reduced to common merchants.
+Operational Deployment and History:
+Due to the newness of the Pathfinder, and their direct introduction into the fighting, we have had little time to truly gauge the effectiveness of this 'mech. Based on initial debriefings of those mechwarriors who survived, it faired well against those who judged us. The main model served as a rude surprise to our enemies after facing the more conventionally armed -A submodel on Gatekeeper.
+At this time, we have 9 Pathfinders available to us, only four of those of the
+main model. The rest were destroyed defending our embarkation areas during the
+evacuation of our people. We have full plans for the mech, and it's subsystems,
+including the advanced tactical missile system and its ammunition. At this time,
+we are searching for an assembly line to increase our numbers of these mechs,
+even if only the stopgap -C model.
+Of the nine, only 6 are fully operational. All but one of the main model are
+among that six, but at this time, they are being held in reserve. Our stocks of
+the advanced tactical missile are extremely limited, amounting to a supply
+sufficient for one day of full engagement, no more. If I may be
+so bold, My Khan, may I suggest that we not barter the ATM weapon system to the
+Combine in all but the most dire circumstances. Finding a production facility
+within our own territory for these munitions is of great importance; otherwise, we may be forced to replace these versatile weapons with more limited launchers within the next few
+months. The combinations of range and damage give our warriors greater
+confidence in their mechs, particularly with the increased
+deployment of ERLRM and "Thunderbolt" weapons systems in adjoining prefectures.
+Our few intelligence assets still operational back home indicate that the
+toumans of Clans Star Raven and Diamond Shark may be beginning to field a mech
+similar or identical to the Pathfinder. I pray that it was a vision-inspired
+trade that gave them these plans, rather than looting our homes after we were
+forced from them. The Cloud Cobras are also fielding Pathfinders, based on their
+isorla.
+Those who selected the name Pathfinder are unfortunately no longer among us. It
+is possible that they named this mech after the first faster than light craft;
+it is possible they named it in dedication to the discovery of the paths that shall lead us to the Way.
+As the
+truth was found among the stars, and could only have been reached with that
+first ancient starship, I privately believe this mech, our newest
+mech, could lead our way to reclaimed glory in our new home..
+Type: Pathfinder
+Technology Base: Clan
+Tonnage: 70
+| | | | | |
+Equipment | | Mass |
+Internal Structure: | | | |
+7.0 |
+Engine: | 350 XL | | | 15.0 |
+| Walking MP: | 5 |
+| Running MP: | 8 |
+| Jumping MP: | 0 |
+Heat Sinks: | 13 [26] | | | 3.0 |
+Gyro: | | | | 4.0 |
+Cockpit: | | | | 3.0 |
+Armor Factor: | 216 | | | 13.5 |
+| | Internal | Armor |
+| | Structure | Value |
+| Head: | 3 | 9 |
+| Center Torso: | 22 | 31 |
+| Center Torso (Rear): | | 12 |
+| R/L Torso: | 15 | 20 |
+| R/L Torso (Rear): | | 10 |
+| R/L Arm: | 11 | 22 |
+| R/L Leg: | 15 | 30 |
+Weapons and Ammo | | Location | Critical | Heat | Mass |
+Large Pulse Laser | | LA | 2 | 10 | 6.0 |
+Large Pulse Laser | | RA | 2 | 10 | 6.0 |
+ER Large Laser | | RA | 1 | 12 | 4.0 |
+ATM-6 | | RT | 3 | 4 | 3.5 |
+@ATM-6 (20) (48) | | RT | 2 | 0 | 2.0 |
+ECM Suite | | CT | 1 | 0 | 1.0 |
+Light TAG | | CT | 1 | 0 | 0.5 |
+Anti-Missile System | | H | 1 | 1 | 0.5 |
+@Anti-Missile System (24) | | RT | 1 | 0 | 1.0 |
+CASE | | RT | 0 | 0 | 0.0 |
+Designer notes:
+I am entering the main model of the Pathfinder for the N&B VII compition.
+Points break down (out of 4):
+XL Engine 2pts
+DHS 1pt
+For it's Trial of Position, it stood against a Thor (Pr), Loki (pr) and Vulture (C). It stood the honor, killing the first two mechs but with unfortunately minor damage on the Vulture. 2 honor points rewarded.
+And yes, the fluff sucks. And I need an image, other than the Hellhound, but I can't draw to save my
+life.
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Doc |
+4 |
+3/23/2006 |
+|
+If this fluff sucks, I'd love to see your good stuff. I like it because its a Clan Mech meant for a Clan. It has a purpose behind it, and is a decent machine stats wise. I'm personally not a big fan of the TAG, but thats me. Good job. |
+Cypher Himura |
+5 |
+2/16/2006 |
+|
+As per what IH mentioned...pretty potent design. Great job though ! |
+Takaun |
+5 |
+2/15/2006 |
+|
+For not having done a Clan mech in a while, you don't seem to have lost your touch. This is a very good and deadly mech. Hats off to you and you well written fluff. |
+Ice Hellion |
+0 |
+2/15/2006 |
+|
+Well the fluff is nicely done and has a certain Nova Cat feelings to it (especially with the political and strategical considerations within it).
+The 'Mech is also a nice jack-of-all-trades with good armor, reasonable speed for a heavy, precise firepower at all ranges and offers some interesting options for fighting.
+Good job. |
+Samak |
+5 |
+2/15/2006 |
+|
+I like it. Acurate, well armoured, and fast. It also carries a nasty weapons load. Fluff is great, and I agree with Warhawk, it feels very canon-like, good job |
+Warhawk |
+0 |
+2/15/2006 |
+|
+Don't be quite so hard on yourself. The fluff is good, it has an almost canon feel to it. The armament is nasty at just about every range. |
+Lord Cain |
+0 |
+2/15/2006 |
+|
+Inexpensive, a fine entry. |
+Ironraven |
+0 |
+2/14/2006 |
+3/17/2006 |
+I haven't made a Clan mech in almost a decade. I hope it at least dies with honor. |
+|

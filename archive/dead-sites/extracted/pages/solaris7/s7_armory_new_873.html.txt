@@ -1,0 +1,400 @@
+SOURCE: http://www.solaris7.com:80/Armory/ArmoryInfo.asp?ID=873
+WAYBACK CAPTURE: 20050908094310
+FILE: pages/solaris7/s7_armory_new_873.html
+TITLE: Monolith Yards
+
+|
+|
+|
+Monolith Yards |
+Company President: |
+User C.J. |
+Planetary Location: |
+Kesai IV |
+|
+Date Founded: |
+6/27/2004 |
+Last Update: |
+7/27/2004 |
+|
+|
+The 238th Fleet traces its’ origins to the late 26th century as one of the Flotillas that was assigned the 2nd and 5th Corps attacking the Outworlds Alliance during the Reunification War. The fleet originated in the Hegemony and was considered a Royal unit for Star League purposes. Immediately after the Reunification war it was decided that a base in the Deep periphery would be beneficial for long term operations. The worlds of the Confederacy were discovered around 2620 and the Prometheus naval base was established there in the Kintara system in orbit of a large Gas giant. Krester Ships got the contract and built a massive facility that was a marvel even for its day. Work continued as additional colony cylinders were constructed to form what would become known as the Jovian colonies. These housed most of the construction and civilian research personnel employed by Kresters. The first of the Jovian Colony cylinders was created by Krester shipyard to support the construction of the original SLDF 7 KM Naval base. Using advanced automated construction technique the largest colony cylinders to date were created. As refuges continued to arrive from the Inner Sphere more colonies were started and the robotic construction systems were expanded. Using hydrogen gas harvested from the local gas giant for energy the colonies began to expand. By the end of the SL civil war there were over 50 and by 3050 there were 198 colonies in the Jovian Confederation. The Jovian Confederation has representation in the Confederate council and is an unofficial power block voting with Kintera and the SLDF Navy in many cases because of similar interests. The Jovian Confederation is the largest gathering of artificial habitats in human history and represents a unique space borne nation. Great strides have been made is space faring technology because the majority of the Jovian population lives in space stations. The Jovians use the SLDF yards for some projects but have their own yards and factories to fabricate the colony cylinders.
+The Prometheus Naval base was used to test new SLDF ship designs and was built to be self sufficient as a behind the lines outpost. Many older ship designs were mothballed here to prevent them from being discovered and to provide an emergency supply of vessels in a war. The 238th TF was assigned to the OWA section of the 18th Army. It conducted anti piracy raids and patrols until the completion of the Prometheus Research/Naval Base. Originally just a Flotilla, the group was expanded to patrol the Confederate and the periphery of the 18th Army’s’ region of space. It was expanded from Combat Flotilla 238 and eventually evolved into a fleet designation as more warship and warship groups came under the command. The fleet had a mix of ships because it was so far from civilization. The core fleet vessels were standard designs but many older designs were retained because there were not enough new warships available for such a distant post. On the other hand because new prototype designs were available some of the newest designs were available in limited numbers. When the Periphery uprising began the facility supported fleets in the Outworlds Alliance with the 238th acting as the primary defense fleet. The Facility began Warship, Jumpship, and Dropship production and repair The Monolith Shipyards were created to supplement the production capacity of the Prometheus shipyards in the Deep periphery and help with maintenance requirements.
+The SLDF Navy made contact with Focht the Precenter Marshal of Comstar shortly after Tukayyid. After the Whitting Conference the SLDF Army and Navy offered support to the fledgling Star League. Using stockpiled resources, local forces were recruited and local units were built and local supply contracts established. Several bases were established in the Inner sphere. Around May of 3060 the Monolith yards were disassembled and reassembled in the Kesai IV system. Initially the intention is to provide fleet support but as factories were relocated production was started for SLDF spacecraft and fighters.
+The basic yard is as follows
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Monolith Yards
+Tech: Inner Sphere / 3067
+Vessel Type: Space Station
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 2,500,000 tons
+Power Plant: Standard
+Safe Thrust: 0
+Maximum Thrust: 0
+Armor Type: Standard
+Armament:
+60 AMS
+60 ER PPC
+------------------------------------------------------------------------------
+Class/Model/Name: Monolith Yards
+Mass: 2,500,000 tons
+Equipment: Mass
+Power Plant, Drive & Control: 30,000.00
+Thrust: Safe Thrust: 0
+Maximum Thrust: 0
+Structural Integrity: 1 25,000.00
+Total Heat Sinks: 480 Double 191.00
+Fuel & Fuel Pumps: 5,100.00
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 2,500.00
+Fire Control Computers: .00
+Food & Water: (365 days supply) 21,982.25
+Hyperpulse Generator: 50.00
+Armor Type: Standard (2,000 total armor pts) 4,999.00
+Capital Scale Armor Pts
+Location: L / R
+Fore: 335
+Fore-Left/Right: 333/333
+Aft-Left/Right: 333/333
+Aft: 333
+Cargo:
+Bay 1: Small Craft (200) with 8 doors 40,000.00
+UnPress Repair Facil. (30-2,000,000 T Capy, 30 doors) ,500,000.00
+Press Repair Facil. (60-100,000 T Capy, 60 doors) 450,000.00
+Cargo (1) with 40 doors 169,461.80
+Grav Decks #1 - 20: (150-meter diameter) 2,000.00
+Grav Decks #21 - 24: (1000-meter diameter) 2,000.00
+Escape Pods: 2008 (7 tons each) 14,056.00
+Crew and Passengers:
+125 Officers (124 minimum) 1,250.00
+600 Crew (420 minimum) 4,200.00
+20 Gunners (20 minimum) 140.00
+10,000 1st Class Passengers 100,000.00
+300 Marines 1,500.00
+1,000 Bay Personnel .00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+10 AMS(240 rounds) Nose -- -- -- -- 10 25.00
+10 ER PPC Nose 10(100)10(100)10(100) -- 150 70.00
+10 AMS(240 rounds) FL/R -- -- -- -- 20 50.00
+10 ER PPC FL/R 10(100)10(100)10(100) -- 300 140.00
+10 AMS(240 rounds) AL/R -- -- -- -- 20 50.00
+10 ER PPC AL/R 10(100)10(100)10(100) -- 300 140.00
+10 AMS(240 rounds) Aft -- -- -- -- 10 25.00
+10 ER PPC Aft 10(100)10(100)10(100) -- 150 70.00
+1 Lot Spare Parts (5.00%) 125,000.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 960 2,500,000.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 1,807,853,995,000 C-Bills
+Battle Value: 42,741
+Cost per BV: 42,297,887.16
+Weapon Value: 32,258 (Ratio = .75)
+Damage Factors: SRV = 715; MRV = 433; LRV = 167; ERV = 0
+Maintenance: Maintenance Point Value (MPV) = 761,804
+(114,194 Structure, 632,250 Life Support, 15,360 Weapons)
+Support Points (SP) = 854,185 (112% of MPV)
+BattleForce2: Not applicable
+|
+Fighter |
+Fighter Name |
+Tonnage |
+Technology |
+Level |
+TRO |
+Rvw |
+A-Wing-02 |
+25 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Viper-01 |
+40 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+TAAF-54-01 |
+45 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Hellcat-IIP |
+50 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Viper-02 |
+50 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+X-9 Ghost SDS Fighter-01 |
+50 |
+Inner Sphere |
+3 |
+2750 |
+2 |
+Gotha-600P |
+60 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+M-39 SDS Drone-01 |
+60 |
+Inner Sphere |
+3 |
+2750 |
+2 |
+Ironsides-SD1 |
+65 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+CF-78 Nukdae-01 |
+90 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+KR-61 shuttlecraft-01 |
+100 |
+Inner Sphere |
+1 |
+2750 |
+0 |
+UD-4L Dropshuttle-L |
+100 |
+Inner Sphere |
+2 |
+2750 |
+2 |
+Spaceships |
+Spaceship Name |
+Tonnage |
+Technology |
+Level |
+TRO |
+Rvw |
+Xiong Shou heavy fighter-02 |
+150 |
+Inner Sphere |
+2 |
+2750 |
+2 |
+Sparticus-01 |
+200 |
+Inner Sphere |
+3 |
+2750 |
+0 |
+C-Class Heavy Fighter-01 |
+400 |
+Inner Sphere |
+3 |
+2750 |
+0 |
+Multi-Mission Scout-Basic |
+600 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Drum Class space station-01 |
+3,000 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Victrix class assault dropship-01 |
+4,500 |
+Inner Sphere |
+2 |
+2750 |
+1 |
+Titan-BK-3 |
+12,000 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Nekohono'o - |
+16,000 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Frontier class dropship-Cargo |
+20,000 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Chimera SDB-BK 03 |
+35,000 |
+Inner Sphere |
+2 |
+2750 |
+1 |
+Tariq class patrol ship-01 |
+50,000 |
+Inner Sphere |
+3 |
+2750 |
+0 |
+Dreadnaught-BK1 |
+70,000 |
+Inner Sphere |
+3 |
+2750 |
+2 |
+Urchin-01 |
+100,000 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+M-5 SDS Drone-A |
+100,000 |
+Inner Sphere |
+3 |
+2750 |
+1 |
+Bastion -BK3 |
+150,000 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Invader class Jumpship-LL |
+152,000 |
+Inner Sphere |
+1 |
+2750 |
+0 |
+Io-01 |
+200,000 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Bastille class destroyer-BK-01 |
+220,000 |
+Inner Sphere |
+2 |
+2750 |
+2 |
+Heavy Orbsat-01 |
+240,000 |
+Inner Sphere |
+3 |
+2750 |
+0 |
+Deil Class Cruiser-01 |
+250,000 |
+Inner Sphere |
+2 |
+2750 |
+3 |
+Lancer Frigate-BK 01 |
+250,000 |
+Inner Sphere |
+2 |
+2750 |
+3 |
+Athena Class destroyer-BK-02 |
+300,000 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Nova class carrier-01 |
+300,000 |
+Inner Sphere |
+2 |
+2750 |
+3 |
+Donosev-BK2 |
+400,000 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Firestar-BK2 |
+410,000 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Alabama Class Carrier-01 |
+440,000 |
+Inner Sphere |
+2 |
+2750 |
+4 |
+Leviathan Class Cruiser-01 |
+500,000 |
+Inner Sphere |
+2 |
+2750 |
+2 |
+Tatsumaki -BK 02 |
+520,000 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Suffren Cruiser-BK 02 |
+540,000 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Dante Heavy Cruiser-BK 02 |
+610,000 |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Danube class cruiser -BK01 |
+650,000 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Godsfire class battlecruiser-03 |
+1,450,000 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Texas Class Battleship-BK03 |
+1,560,000 |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Monolith Shipyards-01 |
+2,500,000 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Doc |
+0 |
+7/3/2004 |
+|
+I would strongly suggest using the <br> Tags to break up paragraphs. I find this really hard to read. |

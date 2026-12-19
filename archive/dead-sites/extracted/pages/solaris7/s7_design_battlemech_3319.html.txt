@@ -1,0 +1,158 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3319
+WAYBACK CAPTURE: 20071012065834
+FILE: pages/solaris7/s7_design_battlemech_3319.html
+TITLE: Cannon T.
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3319
+THURSDAY, MARCH 24, 2005
+UPDATE: 3/24/2005
+169 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3319]
+|
+Cannon T. |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere Quad |
+Tonnage: |
+80 Tons |
+Designer: |
+Ek chuah |
+Armory: |
+NOIDS R&D Facility |
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER 23, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 240 |
+11.5T |
+Gyro: |
+Compact |
+4.5T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+11 [22] |
+1T |
+|
+9 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Reinforced |
+Standard |
+Tons |
+16 |
+14.5 |
+Head |
+6 |
+8 |
+Center Torso |
+50 |
+40/10 |
+L/R Torso |
+34 |
+26/8 |
+L/R Arm |
+26 |
+28 |
+L/R Leg |
+34 |
+25 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Long Tom Cannon |
+RT/CT |
+12/3 |
+20 |
+5 |
+Ammo (LONG TOM) 5 |
+LT |
+5 |
+5 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+2 |
+ER Medium Laser |
+RFL |
+2 |
+2 |
+2 |
+ER Medium Laser |
+LFL |
+2 |
+2 |
+2 |
+Double Heat Sink |
+LT |
+6 |
+2 |
+|
+Totals |
+|
+31 |
+29.5 |
+|
+Overview: |
+. |
+Capabilities: |
+. |
+Configuration / Variants: |
+. |
+Battle History: |
+. |
+Deployment: |
+. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+4/5/2005 |
+|
+Did you consider putting up some fluff to explain us the origin and goals of this artillery 'Mech?
+I would consider giving it some electronic protection for close range fights like a GECM to increase its efficiency if anything fast with a C3 comes near it. |
+Ek chuah |
+0 |
+3/24/2005 |
+|
+Viola! |
+|

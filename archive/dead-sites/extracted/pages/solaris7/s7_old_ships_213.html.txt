@@ -1,0 +1,8 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=213
+WAYBACK CAPTURE: 20000623095856
+FILE: pages/solaris7/s7_old_ships_213.html
+TITLE: ADODB.Field error '80020009'
+
+ADODB.Field error '80020009'
+Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record.
+/ships/shipinfo.asp , line 28

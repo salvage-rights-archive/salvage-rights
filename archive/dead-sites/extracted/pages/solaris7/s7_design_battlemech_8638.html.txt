@@ -1,0 +1,178 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8638
+WAYBACK CAPTURE: 20071014152022
+FILE: pages/solaris7/s7_design_battlemech_8638.html
+TITLE: Hedgehog HH-2
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8638
+TUESDAY, JUNE 26, 2007
+UPDATE: 6/27/2007
+69 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8638]
+|
+Hedgehog HH-2 |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+25 Tons |
+Designer: |
+Show Time |
+Armory: |
+Crimson Battlemech Heralds |
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE SEPTEMBER 20, 2750 |
+** FOR ISF USE ONLY ** |
+|
+|
+HH-2 Hedgehog
+Chassis: Unknown
+Power Plant: Standard 175
+Cruising Speed: 75.25
+Maximum Speed: 118.25
+Jump Jets: none
+Jump Capacity: none
+Armor: Unknown with CASE
+Armament:
+1 Medium Laser
+2 Streak SRM 2s
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown with Beagle Active Probe
+Overview:
+The up-graded HH-2 Hedgehog takes advantage of the technological
+advances that the Star League offered Crimson Battlemech Heralds
+after a successful trial run in the phase one period of testing. Mr.
+Firswell challenged his designers to take advantage of that to
+increase the scouting function of the Hedgehog, in order to identify
+its primary intention.
+Capabilities:
+The HH-2 takes advantage of the free incorporation of the new
+Beagle Active Probe, installing it right in the center torso.This
+along with its top speed make for a perfect reconnasance funtion.
+In order to obsorb the new weight added from the BAP and still
+increase the Hedgehog's firepower, its protection had to be altered.
+The standard internal structure was replaced with new endo steel, and
+the armor was upgraded to Ferro Fiberous. Even still, the mech had to
+drop a half a ton of armor in order to make up for upgraded offensive
+force. This was taken from the relatively unused right arm. Although
+this unbalanced the mech at first, after a few adjustments with the
+internal gyro the mech was fine.
+With these upgrades complete, Hedgehog designers contemplated how
+they could improve on its offensive capabilities. The first choice
+was simple, the small laser must be upgraded to a medium. It was then
+decided that it would be better to move the laser to the head instead
+of relying on so much of its weaponry in one arm. The short-range
+missile systems were next, upgraded into streak systems to
+consolodate ammo consumption and improve accuracy. The increased
+weight of the new systems regretfully required the loss of one of the
+three launchers, but when considering this change, designers noticed
+that only a few of the missile fired even hit the target. Thus they
+hypothesized that even though less missiles would be fired, the same
+amount if not more would hit the target at a time.
+Deployment:
+Being only the second mech ever produced by Crimson Battlemech
+Heralds, deployment is nonexistant outside of Solaris 7. Although,
+Mr. Firswell believes that after this demonstration, many will begin
+to spread throughout the Inner Sphere. As such, he has purchased
+several facilities on Solaris 7 in order to begin production when the
+time comes.
+Battle History:
+"Alright Mr. Firswell, take it easy. We've worked this simulator
+with the planned upgrades for the 'hog. Walk it around a bit to get
+yourself oriented."
+"Don't worry Phil, remember, this is my personal
+mech simulator. I've used it before."
+"Ok, are you ready?"
+"Hard
+lock and fire."
+"Alrighty, here we go. We're setting you up with a
+stinger. Lets see how the ol' hog handles it."
+Firswell pushed the
+mech up to full speed smoothly running upon the simulated grassland.
+Lets see if this new equipment works, he thought. He continued to jog
+the mech into small town situate in the center of the testing field.
+He slowed the mech to a walk, watching the BAP monitor closely. He
+walked down the side of the street, peering around every corner.
+Gotcha! HIs new BAP system was picking up a light mech powered down,
+waiting for him two streets down. Hmmm, lets see how you like this,
+he mused to himself. He took the next left, slowing down in order to
+lower his siesmic impacts, just in case. He stopped as he approached
+the next turn. Here goes, he thought, as he pushed his mech quickly
+around the corner. The stinger was successfullly caught unawares!
+Firswell released an alpha strike emediatly as the stinger struggled
+to start up. The medium laser scored a right arm hit destroying armor
+and reaching into the structure and breaking an arm actuator, but
+only one of the srm 's achieved a lock. That didn't phase him much,
+because the two missiles that did hit, scored a critical hit in the
+center torso, an engine hit and a gyro. The stinger righted itself
+and turned around. Firswell took advantage of the hogs speed and
+rushed right around the stationary stinger, positioning himself
+squarely in his oppenents rear armor again. He launched another alpha
+stirke, not having to worry about heat because the hog's supreme heat
+management. This time everything hit. One pair of missiles destroyed
+the left torso armor and hit internal structure. The other pair
+nailed the left leg, nearly taking out the armor there. The medium
+laser however dug up where the missiles punched a whole earlier in
+the center torso rear, melting internal structure, and, in a
+brilliant, beautifully simulated explosion, cooked off the machine
+gun ammunition. \
+"Whoooooohoo! Thank you maim may I have another!
+Yah!"
+"Alright, that's what I like to see!" said Phil.
+"You and me
+both, brother. Set me up with another."
+"But sir, its time to
+deliver the new model for testing is it not?"
+"Do it now, Phil!
+Besides, eh, we still have a couple of..., .....minutes. Come on!"
+HH-2 Hedgehog
+Technology Base: - Inner Sphere - Level 2
+Equipment        Mass
+Internal Structure: - EndoSteel  1.5
+Engine:        175 7
+Walking MP: 7
+Running MP: 11
+Jumping MP: 0
+Heat Sinks:    10  0
+Gyro:      2
+Cockpit:   3
+Armor Factor:  81 - Ferro-Fibrous        4.5
+Internal  Armor
+Structure  Value
+Head    3        9
+Center Torso    8       12
+Center Torso(rear)       4
+R/L Torso       6       10
+R/L Torso(rear)  2
+R/L Arm 4      2/8
+R/L Leg 6       11
+Weapons and Ammo     Location   Critical  Tonnage
+Beagle Active Probe     CT  2      1.5
+Medium Laser     H  1        1
+Streak SRM 2    LA  1      1.5
+CASE    LT  1      0.5
+Streak SRM 2    LT  1      1.5
+Streak SRM 2 Ammo (50)  LT  1        1
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+6/27/2007 |
+|
+Fast and with a rather powerful punch but still simple.
+I like the idea and the way you made it.
+My only preference would be to have a Guardian ECM instead of a Beagle Active Probe.
+Nice job. |
+|

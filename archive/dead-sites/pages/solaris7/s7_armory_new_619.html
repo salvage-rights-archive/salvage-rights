@@ -1,0 +1,900 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<HTML>
+<HEAD>
+<TITLE>Solaris7 Aozora Technical Records Armory</TITLE>
+</HEAD>
+
+<meta NAME="description" CONTENT="Solaris7, The Gaming World: Information for Classic Battletech Communities">
+<meta NAME="keywords" CONTENT="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,clan,clans,federation,commonwealth,suns,
+lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,
+periphery,inner,sphere,merc,mercs,mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,myomer,castle,brian,fortress,cache,
+combat,first,lord,,timeline,exodus,breakthrough,consolidation,age,war,imperium,reunification,good,years,crisis,civil,succession,general,aleksandr,terra,
+precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,romano,duke,prince,hanse,victor,tukayyid,sun,tzu,possession,warlord,
+takashi,theodore,wardens,crusaders,dragoons,sharilar,mori,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game">
+<meta NAME="author" CONTENT="George 'Skyhigh' Blouin">
+<link REL="stylesheet" TYPE="text/css" HREF="/Includes/Solaris7.css">
+
+<script type="text/javascript" src="/Includes/Menu/milonic_src.js"></script>	
+<script	type="text/javascript">
+if(ns4)_d.write("<scr"+"ipt type=text/javascript src='/Includes/Menu/mmenuns4.js'><\/scr"+"ipt>");		
+  else _d.write("<scr"+"ipt type=text/javascript src='/Includes/Menu/mmenudom.js'><\/scr"+"ipt>"); 
+</script>
+
+<body onLoad="drawMenus()" background="/images/website/specback.gif" link="#00FF00" vlink="#33CC33" alink="#009900" text="#FFFFFF" bgcolor="#000000" marginheight="0" marginwidth="0" leftmargin="0" topmargin="0">
+<table border="0" cellpadding="0" cellspacing="0" width="990" align="center">
+  <tr>
+    <td colspan="2" align="center"><a HREF="/"><img SRC="/images/website/HeaderLeft3.gif" WIDTH="145" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderCenter.gif" WIDTH="480" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderRight2.gif" WIDTH="145" HEIGHT="100" BORDER="0"></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+	<table width="100%" BORDER="0" CELLPADDING="1" CELLSPACING="0" ALIGN="CENTER">
+    <form method="post" action="/Search.asp" id="form1" name="form1">
+      <tr>
+        <td><input TYPE="TEXT" NAME="SearchString" VALUE SIZE="15" STYLE="	WIDTH:100;
+						BACKGROUND:#444444;
+						BORDER-RIGHT:#222222 thin solid;
+						BORDER-LEFT:#222222 thin solid;
+						BORDER-TOP:#222222 thin solid;
+						BORDER-BOTTOM:#222222 thin solid;
+						FONT-FAMILY:Verdana;
+						HEIGHT:20px;
+						COLOR: #009900;">&nbsp;
+			<input TYPE="SUBMIT" VALUE="Go!" CLASS="Button" STYLE="	FONT-SIZE:8pt;
+						WIDTH:30px; 
+						HEIGHT:20px;" id="SUBMIT1" name="SUBMIT1"></td>
+      </tr>
+    </form>
+    </table>
+    
+    <img border="0" src="/images/website/Nav-Top.gif" WIDTH="150" HEIGHT="25"><br>
+    <SCRIPT>
+<!--
+_menuCloseDelay=200;
+_menuOpenDelay=0;
+_subOffsetTop=0;
+_subOffsetLeft=2;
+
+with(MainMenuStyle=new mm_style()){
+	fontfamily="Verdana";
+	fontsize="8pt";
+	fontstyle="normal";
+	headerbgcolor="#ffffff";
+	headercolor="#000000";
+	offbgcolor="#444444";
+	offcolor="#00CC00";
+	onbgcolor="#666666";
+	oncolor="#EEEEEE";
+	outfilter="randomdissolve(duration=0.3);";
+	overfilter="Fade(duration=0.2);Alpha(opacity=100);";
+	padding=0;
+	separatorcolor="#111111";
+	separatorsize=1;
+	subimage="";
+	subimagepadding=0;
+}
+with(menuStyle=new mm_style()){
+	fontfamily="Verdana";
+	fontsize="8pt";
+	fontstyle="normal";
+	offbgcolor="#333333";
+	offcolor="#00CC00";
+	onbgcolor="#006600";
+	oncolor="#EEEEEE";
+	outfilter="randomdissolve(duration=0.3);";
+	overfilter="Fade(duration=0.2);Alpha(opacity=100);Shadow(color='#000000',Direction=135,Strength=5)";
+	padding=4;
+	pagebgcolor="#444444";
+	pagecolor="#FFFFFF";
+	separatorcolor="#111111";
+	separatorsize=1;
+	subimage="/Includes/Menu/arrow.gif";
+	subimagepadding=4;
+	onsubimage="/Includes/Menu/arrow-on.gif";
+}
+	
+with(milonic=new menuname("Main Menu")){
+	overflow="scroll";
+	style=MainMenuStyle;
+
+	top=10;
+	left=10;
+	alwaysvisible=1;
+	orientation="vertical";
+	position="relative";
+	aI("status=Members;image=/images/website/Nav-Members.gif;showmenu=Members1;");
+	aI("status=Communications;image=/images/website/Nav-Communications.gif;showmenu=Communications4;");
+	aI("status=Armory;image=/images/website/Nav-Armory.gif;showmenu=Armory5;");
+	aI("status=Technical Readouts;image=/images/website/Nav-TechReadout.gif;showmenu=Technical Readouts32;");
+	aI("status=Fiction;image=/images/website/Nav-Fiction.gif;showmenu=Fiction33;");
+	aI("status=Planetary Database;image=/images/website/Nav-Planet.gif;showmenu=Planetary Database34;");
+	aI("status=Website Link;image=/images/website/Nav-Links.gif;showmenu=Website Links35;");
+	aI("status=Image Gallery;image=/images/website/Nav-Gallery.gif;url=/Gallery/ImageList.asp;");
+	aI("status=Downloads;image=/images/website/Nav-Downloads.gif;url=/Files/Downloads/;");
+	aI("status=New Additions;image=/images/website/Nav-NewAdditions.gif;url=/NewAdditions.asp;");
+	aI("status=Solaris7 Projects;image=/images/website/Nav-Project.gif;url=/Projects/ProjectList.asp;");
+	aI("status=MegaMek Ladder;image=/images/website/Nav-Ladder.gif;showmenu=MegaMek Ladder40;");
+}
+
+with(milonic=new menuname("Members1")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=My Account;text=My Account;url=/Members/MyAccount.asp;");
+	aI("status=Frequently Asked Questions;text=FAQ;url=/FAQ/FAQ.asp;");
+	aI("status=Member List;text=Member List;url=/Members/MemberList.asp;");
+	aI("status=Find Player(s);text=Find Player;url=/Members/FindPlayer.asp;");
+	aI("status=My Messages;text=My Messages;url=/IM/InternalMessageList.asp;");
+	aI("status=Current Users;text=Current Users;url=/Members/CurrentUsers.asp;");
+	aI("status=Register New Member;text=Register New Member;url=/Members/NewMember.asp;");
+}
+
+with(milonic=new menuname("Communications4")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Message Boards;text=Message Boards;url=/Boards/Default.asp;");
+	aI("status=My Messages;text=My Messages;url=/IM/InternalMessageList.asp;");
+	aI("status=IRC Chat;text=IRC Chat;url=/Chat/Chat.asp;");
+	aI("status=IRC Chat (Framed);text=IRC Chat (Framed);url=/Frame.asp;");
+	aI("status=Contact Management;text=Contact Management;url=/Members/Contact.asp;");
+}
+
+with(milonic=new menuname("Armory5")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Top Rated Armories;text=Top Rated;url=/Armory/ArmoryList.asp?Action=TopRated;");
+	aI("status=All Armories;text=All Armories;url=/Armory/ArmoryList.asp?Ltr=A;");
+	aI("status=New Armories;text=New Armories;url=/Armory/ArmoryList.asp?Ltr=New;");
+	aI("status=Armories with BattleMechs;text=Armories with BattleMechs;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML;showmenu=Armories with BattleMechs13;");
+	aI("status=Armories with Vehicles;text=Armories with Vehicles;url=/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle;showmenu=Armories with Vehicles23;");
+	aI("status=Armories with Fighters;text=Armories with Fighters;url=/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter;showmenu=Armories with Fighters24;");
+	aI("status=Armories with Spaceships;text=Armories with Spaceships;url=/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship;showmenu=Armories with Spaceships25;");
+	aI("status=Armories with Battle Armor;text=Armories with Battle Armor;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor;showmenu=Armories with Battle Armor26;");
+	aI("status=Armories with Protomechs;text=Armories with Protomechs;url=/Armory/ArmoryList.asp?A=C&D=TRO_Protomech;");
+	aI("status=Armories with Ratings;text=Armories with Ratings;url=/Armory/ArmoryList.asp?A=Rate;");
+	aI("status=Standard TRO's;text=Standard TRO's;url=/Armory/ArmoryList.asp?A=TRO;");
+}
+
+with(milonic=new menuname("Armories with BattleMechs13")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Armories with Inner Sphere BattleMechs;text=Inner Sphere;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML&T=4;");
+	aI("status=Armories with Clan BattleMechs;text=Clan;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML&T=5;");
+	aI("status=Armories with Mixed BattleMechs;text=Mixed;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML&T=6;");
+}
+
+with(milonic=new menuname("Armories with Vehicles23")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Armories with Inner Sphere Vehicles;text=Inner Sphere;url=/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle&T=4;");
+	aI("status=Armories with Clan Vehicles;text=Clan;url=/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle&T=5;");
+	aI("status=Armories with Mixed Vehicles;text=Mixed;url=/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle&T=6;");
+}
+
+with(milonic=new menuname("Armories with Fighters24")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Armories with Inner Sphere Fighters;text=Inner Sphere;url=/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter&T=4;");
+	aI("status=Armories with Clan Fighters;text=Clan;url=/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter&T=5;");
+	aI("status=Armories with Mixed Fighters;text=Mixed;url=/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter&T=6;");
+}
+
+with(milonic=new menuname("Armories with Spaceships25")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Armories with Inner Sphere Spaceships;text=Inner Sphere;url=`/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship&T=4;");
+	aI("status=Armories with Clan Spaceships;text=Clan;url=/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship&T=5;");
+	aI("status=Armories with Mixed Spaceships;text=Mixed;url=/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship&T=6;");
+}
+
+with(milonic=new menuname("Armories with Battle Armor26")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Armories with Inner Sphere Battle Armor;text=Inner Sphere;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor&T=4;");
+	aI("status=Armories with Clan Battle Armor;text=Clan;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor&T=5;");
+	aI("status=Armories with Mixed Battle Armor;text=Mixed;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor&T=6;");
+}
+
+with(milonic=new menuname("Technical Readouts32")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=BattleMechs;text=BattleMechs;url=/TRO/HTMLBattleMech/BattleMechList.asp;showmenu=BattleMechs64;");
+	aI("status=Vehicles;text=Vehicles;url=/TRO/Vehicle/VehicleList.asp;showmenu=Vehicles65;");
+	aI("status=Aerospace Fighters;text=Aerospace Fighters;url=/TRO/Aerospace/FighterList.asp;showmenu=Aerospace Fighters66;");
+	aI("status=Spaceships;text=Spaceships;url=/TRO/Spaceship/ShipList.asp;showmenu=Spaceships67;");
+	aI("status=Battle Armor;text=Battle Armor;url=/TRO/BattleArmor/BattleArmorList.asp;showmenu=Battle Armor68;");
+	aI("status=Protomechs;text=Protomechs;url=/TRO/Protomech/ProtomechList.asp;");
+	aI("status=Miniatures;text=Miniatures;url=/Miniature/MiniatureList.asp;showmenu=Miniatures70;");
+	aI("status=Faction Specific Units;text=Faction Specific Units;url=/TRO/FSL/UnitGeneration.asp;showmenu=Faction Specific Units71;");
+	aI("status=Custom Units;text=Custom Units;url=/TRO/Unit/UnitList.asp;");
+}
+
+with(milonic=new menuname("BattleMechs64")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=By Technology;text=By Technology;showmenu=By Technology73;");
+	aI("status=By Tech Level;text=By Tech Level;showmenu=By Tech Level74;");
+	aI("status=Top Rated;text=Top Rated;url=/TRO/HTMLBattleMech/BattleMechList.asp?Action=TopRated;");
+}
+
+with(milonic=new menuname("By Technology73")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Inner Sphere;text=Inner Sphere;url=/TRO/HTMLBattleMech/BattleMechList.asp?Type=4;");
+	aI("status=Clan;text=Clan;url=/TRO/HTMLBattleMech/BattleMechList.asp?Type=5;");
+	aI("status=Mixed;text=Mixed;url=/TRO/HTMLBattleMech/BattleMechList.asp?Type=6;");
+}
+
+with(milonic=new menuname("By Tech Level74")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Level 1;text=Level 1;url=/TRO/HTMLBattleMech/BattleMechList.asp?L=1;");
+	aI("status=Level 2;text=Level 2;url=/TRO/HTMLBattleMech/BattleMechList.asp?L=2;");
+	aI("status=Level 3;text=Level 3;url=/TRO/HTMLBattleMech/BattleMechList.asp?L=3;");
+}
+
+with(milonic=new menuname("Vehicles65")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=By Technology;text=By Technology;showmenu=By Technology82;");
+	aI("status=By Tech Level;text=By Tech Level;showmenu=By Tech Level83;");
+	aI("status=Top Rated;text=Top Rated;url=/TRO/Vehicle/VehicleList.asp?Action=TopRated;");
+}
+
+with(milonic=new menuname("By Technology82")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Inner Sphere;text=Inner Sphere;url=/TRO/Vehicle/VehicleList.asp?Type=4;");
+	aI("status=Clan;text=Clan;url=/TRO/Vehicle/VehicleList.asp?Type=5;");
+	aI("status=Mixed;text=Mixed;url=/TRO/Vehicle/VehicleList.asp?Type=6;");
+}
+
+with(milonic=new menuname("By Tech Level83")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Level 1;text=Level 1;url=/TRO/Vehicle/VehicleList.asp?L=1;");
+	aI("status=Level 2;text=Level 2;url=/TRO/Vehicle/VehicleList.asp?L=2;");
+	aI("status=Level 3;text=Level 3;url=/TRO/Vehicle/VehicleList.asp?L=3;");
+}
+
+with(milonic=new menuname("Aerospace Fighters66")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=By Technology;text=By Technology;showmenu=By Technology91;");
+	aI("status=By Tech Level;text=By Tech Level;showmenu=By Tech Level92;");
+	aI("status=Top Rated;text=Top Rated;url=/TRO/Aerospace/FighterList.asp?Action=TopRated;");
+}
+
+with(milonic=new menuname("By Technology91")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Inner Sphere;text=Inner Sphere;url=/TRO/Aerospace/FighterList.asp?Type=4;");
+	aI("status=Clan;text=Clan;url=/TRO/Aerospace/FighterList.asp?Type=5;");
+	aI("status=Mixed;text=Mixed;url=/TRO/Aerospace/FighterList.asp?Type=6;");
+}
+
+with(milonic=new menuname("By Tech Level92")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Level 1;text=Level 1;url=/TRO/Aerospace/FighterList.asp?L=1;");
+	aI("status=Level 2;text=Level 2;url=/TRO/Aerospace/FighterList.asp?L=2;");
+	aI("status=Level 3;text=Level 3;url=/TRO/Aerospace/FighterList.asp?L=3;");
+}
+
+with(milonic=new menuname("Spaceships67")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=By Technology;text=By Technology;showmenu=By Technology100;");
+	aI("status=By Tech Level;text=By Tech Level;showmenu=By Tech Level101;");
+	aI("status=Top Rated;text=Top Rated;url=/TRO/Spaceship/ShipList.asp?Action=TopRated;");
+}
+
+with(milonic=new menuname("By Technology100")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Inner Sphere;text=Inner Sphere;url=/TRO/Spaceship/ShipList.asp?Type=4;");
+	aI("status=Clan;text=Clan;url=/TRO/Spaceship/ShipList.asp?Type=5;");
+	aI("status=Mixed;text=Mixed;url=/TRO/Spaceship/ShipList.asp?Type=6;");
+}
+
+with(milonic=new menuname("By Tech Level101")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Level 1;text=Level 1;url=/TRO/Spaceship/ShipList.asp?L=1;");
+	aI("status=Level 2;text=Level 2;url=/TRO/Spaceship/ShipList.asp?L=2;");
+	aI("status=Level 3;text=Level 3;url=/TRO/Spaceship/ShipList.asp?L=3;");
+}
+
+with(milonic=new menuname("Battle Armor68")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=By Technology;text=By Technology;showmenu=By Technology109;");
+	aI("status=By Weight Class;text=By Weight Class;showmenu=By Weight Class110;");
+	aI("status=Top Rated;text=Top Rated;url=/TRO/BattleArmor/BattleArmorList.asp?Action=TopRated;");
+}
+
+with(milonic=new menuname("By Technology109")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Inner Sphere;text=Inner Sphere;url=/TRO/BattleArmor/BattleArmorList.asp?Type=4;");
+	aI("status=Clan;text=Clan;url=/TRO/BattleArmor/BattleArmorList.asp?Type=5;");
+	aI("status=Mixed;text=Mixed;url=/TRO/BattleArmor/BattleArmorList.asp?Type=6;");
+}
+
+with(milonic=new menuname("By Weight Class110")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=PA(L);text=PA(L);url=/TRO/BattleArmor/BattleArmorList.asp?V=157;");
+	aI("status=Light;text=Light;url=/TRO/BattleArmor/BattleArmorList.asp?V=158;");
+	aI("status=Medium;text=Medium;url=/TRO/BattleArmor/BattleArmorList.asp?V=159;");
+	aI("status=Heavy;text=Heavy;url=/TRO/BattleArmor/BattleArmorList.asp?V=160;");
+	aI("status=Assault;text=Assault;url=/TRO/BattleArmor/BattleArmorList.asp?V=161;");
+}
+
+with(milonic=new menuname("Miniatures70")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Top Rated;text=Top Rated;url=/Miniature/MiniatureList.asp?Action=TopRated;");
+	aI("status=By Artist;text=By Artist;url=/Miniature/MiniatureListUser.asp;");
+	aI("status=By Type;text=By Type;showmenu=By Type122;");
+	aI("status=By Rating;text=By Rating;url=/Miniature/MiniatureList.asp?Sort=Rating&Direction=DESC;");
+}
+
+with(milonic=new menuname("By Type122")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=BattleMech;text=BattleMech;url=/Miniature/MiniatureList.asp?Type=Mech;");
+	aI("status=Vehicle;text=Vehicle;url=/Miniature/MiniatureList.asp?Type=Vehicle;");
+	aI("status=Aerospace Fighter;text=Aerospace Fighter;url=/Miniature/MiniatureList.asp?Type=Aero;");
+	aI("status=Battle Armor;text=Battle Armor;url=/Miniature/MiniatureList.asp?Type=BA;");
+	aI("status=Protomech;text=Protomech;url=/Miniature/MiniatureList.asp?Type=Proto;");
+	aI("status=Infantry;text=Infantry;url=/Miniature/MiniatureList.asp?Type=Infantry;");
+}
+
+with(milonic=new menuname("Faction Specific Units71")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=FSL Unit List;text=FSL Unit List;url=/TRO/FSL/UnitGeneration.asp;");
+	aI("status=FSL Random Unit Generator;text=FSL Random Unit Generator;url=/TRO/FSL/RandomUnitGeneration.asp;");
+	aI("status=FSL Unit Search;text=FSL Unit Search;url=/TRO/FSL/UnitSearch.asp;");
+	aI("status=TRO Unit Search;text=TRO Unit Search;url=/TRO/Faction/UnitSearch.asp;");
+}
+
+with(milonic=new menuname("Fiction33")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Top Rated;text=Top Rated;url=/Fiction/FictionList.asp?Action=TopRated;");
+	aI("status=New Fiction;text=New Fiction;url=/Fiction/FictionList.asp;");
+	aI("status=Articles;text=Articles;url=/Fiction/FictionList.asp?CID=952;");
+	aI("status=Short Stories;text=Short Stories;url=/Fiction/FictionList.asp?CID=950;");
+	aI("status=Novellas;text=Novellas;url=/Fiction/FictionList.asp?CID=951;");
+	aI("status=Rants;text=Rants;url=/Fiction/FictionList.asp?CID=953;");
+	aI("status=House Rules;text=House Rules;url=/Fiction/FictionList.asp?CID=984;");
+}
+
+with(milonic=new menuname("Planetary Database34")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Search Planetary Database;text=Search Planetary Database;url=/Planets/PlanetList.asp;");
+	aI("status=View 3025 Map;text=View 3025 Map;url=/Planets/Map.asp;");
+}
+
+with(milonic=new menuname("Website Links35")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=New Website Links;text=New Website Links;url=/Links/LinkList.asp;");
+	aI("status=Official Website Links;text=Official Website Links;url=/Links/LinkList.asp?CID=948;");
+	aI("status=Community Website Links;text=Community Website Links;url=/Links/LinkList.asp?CID=949;");
+}
+
+with(milonic=new menuname("MegaMek Ladder40")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=MegaMek Ladder Home;text=MegaMek Ladder Home;url=/MegaMek/index.asp;");
+	aI("status=My Profile;text=My Profile;url=/MegaMek/Profile.asp;");
+	aI("status=Member List;text=Member List;url=/MegaMek/MemberList.asp;");
+	aI("status=Ladder Rules;text=Ladder Rules;url=/MegaMek/FAQ.asp?Category=Rules;");
+	aI("status=Chat Room (Find Games);text=Chat Room (Find Games);url=/Chat/Chat.asp;");
+	aI("status=Chat Room (Framed);text=Chat Room (Framed);url=/Frame.asp;");
+	aI("status=Create Character;text=Create Character;url=/MegaMek/NewCharacter.asp;");
+}
+drawMenus();
+//-->
+</SCRIPT>
+	<NOSCRIPT>
+	<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 WIDTH=150>
+  <TR>
+    <TD>
+    <UL>
+		<LI><A HREF="">Members</A>
+			<UL>
+				<LI><A HREF="/Members/MyAccount.asp">My Account</A>
+				<LI><A HREF="/FAQ/FAQ.asp">FAQ</A>
+				<LI><A HREF="/Members/MemberList.asp">Member List</A>
+				<LI><A HREF="/Members/FindPlayer.asp">Find Player</A>
+				<LI><A HREF="/IM/InternalMessageList.asp">My Messages</A>
+				<LI><A HREF="/Members/CurrentUsers.asp">Current Users</A>
+				<LI><A HREF="/Members/NewMember.asp">Register New Member</A>
+			</UL>
+		<LI><A HREF="">Communications</A>
+			<UL>
+				<LI><A HREF="/Boards/Default.asp">Message Boards</A>
+				<LI><A HREF="/IM/InternalMessageList.asp">My Messages</A>
+				<LI><A HREF="/Chat/Chat.asp">IRC Chat</A>
+				<LI><A HREF="/Frame.asp">IRC Chat (Framed)</A>
+				<LI><A HREF="/Members/Contact.asp">Contact Management</A>
+			</UL>
+		<LI><A HREF="">Armory</A>
+			<UL>
+				<LI><A HREF="/Armory/ArmoryList.asp?Action=TopRated">Top Rated</A>
+				<LI><A HREF="/Armory/ArmoryList.asp?Ltr=A">All Armories</A>
+				<LI><A HREF="/Armory/ArmoryList.asp?Ltr=New">New Armories</A>
+				<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML">Armories with BattleMechs</A>
+				<UL>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML&T=4">Inner Sphere</A>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML&T=5">Clan</A>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML&T=6">Mixed</A>
+				</UL>
+				<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle">Armories with Vehicles</A>
+					<UL>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle&T=4">Inner Sphere</A>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle&T=5">Clan</A>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle&T=6">Mixed</A>
+					</UL>
+				<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter">Armories with Fighters</A>
+					<UL>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter&T=4">Inner Sphere</A>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter&T=5">Clan</A>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter&T=6">Mixed</A>
+					</UL>
+				<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship">Armories with Spaceships</A>
+					<UL>
+					<LI><A HREF="`/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship&T=4">Inner Sphere</A>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship&T=5">Clan</A>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship&T=6">Mixed</A>
+					</UL>
+				<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor">Armories with Battle Armor</A>
+					<UL>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor&T=4">Inner Sphere</A>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor&T=5">Clan</A>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor&T=6">Mixed</A>
+					</UL>
+				<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Protomech">Armories with Protomechs</A>
+				<LI><A HREF="/Armory/ArmoryList.asp?A=Rate">Armories with Ratings</A>
+				<LI><A HREF="/Armory/ArmoryList.asp?A=TRO">Standard TRO's</A>
+			</UL>
+		<LI><A HREF="">Technical Readouts</A>
+			<UL>
+				<LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp">BattleMechs</A>
+					<UL>
+						<LI><A HREF="">By Technology</A>
+							<UL>
+								<LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp?Type=4">Inner Sphere</A>
+								<LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp?Type=5">Clan</A>
+								<LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp?Type=6">Mixed</A>
+							</UL>
+						<LI><A HREF="">By Tech Level</A>
+							<UL>
+								<LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp?L=1">Level 1</A>
+								<LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp?L=2">Level 2</A>
+								<LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp?L=3">Level 3</A>
+							</UL>
+						<LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp?Action=TopRated">Top Rated</A>
+					</UL>
+				<LI><A HREF="/TRO/Vehicle/VehicleList.asp">Vehicles</A>
+					<UL>
+					<LI><A HREF="">By Technology</A>
+						<UL>
+							<LI><A HREF="/TRO/Vehicle/VehicleList.asp?Type=4">Inner Sphere</A>
+							<LI><A HREF="/TRO/Vehicle/VehicleList.asp?Type=5">Clan</A>
+							<LI><A HREF="/TRO/Vehicle/VehicleList.asp?Type=6">Mixed</A>
+						</UL>
+					<LI><A HREF="">By Tech Level</A>
+						<UL>
+							<LI><A HREF="/TRO/Vehicle/VehicleList.asp?L=1">Level 1</A>
+							<LI><A HREF="/TRO/Vehicle/VehicleList.asp?L=2">Level 2</A>
+							<LI><A HREF="/TRO/Vehicle/VehicleList.asp?L=3">Level 3</A>
+						</UL>
+					<LI><A HREF="/TRO/Vehicle/VehicleList.asp?Action=TopRated">Top Rated</A>
+					</UL>
+				<LI><A HREF="/TRO/Aerospace/FighterList.asp">Aerospace Fighters</A>
+					<UL>
+						<LI><A HREF="">By Technology</A>
+							<UL>
+								<LI><A HREF="/TRO/Aerospace/FighterList.asp?Type=4">Inner Sphere</A>
+								<LI><A HREF="/TRO/Aerospace/FighterList.asp?Type=5">Clan</A>
+								<LI><A HREF="/TRO/Aerospace/FighterList.asp?Type=6">Mixed</A>
+							</UL>
+						<LI><A HREF="">By Tech Level</A>
+							<UL>
+								<LI><A HREF="/TRO/Aerospace/FighterList.asp?L=1">Level 1</A>
+								<LI><A HREF="/TRO/Aerospace/FighterList.asp?L=2">Level 2</A>
+								<LI><A HREF="/TRO/Aerospace/FighterList.asp?L=3">Level 3</A>
+							</UL>
+						<LI><A HREF="/TRO/Aerospace/FighterList.asp?Action=TopRated">Top Rated</A>
+					</UL>
+				<LI><A HREF="/TRO/Spaceship/ShipList.asp">Spaceships</A>
+					<UL>
+						<LI><A HREF="">By Technology</A>
+							<UL>
+								<LI><A HREF="/TRO/Spaceship/ShipList.asp?Type=4">Inner Sphere</A>
+								<LI><A HREF="/TRO/Spaceship/ShipList.asp?Type=5">Clan</A>
+								<LI><A HREF="/TRO/Spaceship/ShipList.asp?Type=6">Mixed</A>
+							</UL>
+						<LI><A HREF="">By Tech Level</A>
+							<UL>
+								<LI><A HREF="/TRO/Spaceship/ShipList.asp?L=1">Level 1</A>
+								<LI><A HREF="/TRO/Spaceship/ShipList.asp?L=2">Level 2</A>
+								<LI><A HREF="/TRO/Spaceship/ShipList.asp?L=3">Level 3</A>
+							</UL>
+						<LI><A HREF="/TRO/Spaceship/ShipList.asp?Action=TopRated">Top Rated</A>
+					</UL>
+				<LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp">Battle Armor</A>
+					<UL>
+						<LI><A HREF="">By Technology</A>
+							<UL>
+								<LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?Type=4">Inner Sphere</A>
+								<LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?Type=5">Clan</A>
+								<LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?Type=6">Mixed</A>
+							</UL>
+						<LI><A HREF="">By Weight Class</A>
+							<UL>
+								<LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?V=157">PA(L)</A>
+								<LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?V=158">Light</A>
+								<LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?V=159">Medium</A>
+								<LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?V=160">Heavy</A>
+								<LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?V=161">Assault</A>
+							</UL>
+						<LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?Action=TopRated">Top Rated</A>
+					</UL>
+				<LI><A HREF="/TRO/Protomech/ProtomechList.asp">Protomechs</A>
+				<LI><A HREF="/Miniature/MiniatureList.asp">Miniatures</A>
+					<UL>
+						<LI><A HREF="/Miniature/MiniatureList.asp?Action=TopRated">Top Rated</A>
+						<LI><A HREF="/Miniature/MiniatureListUser.asp">By Artist</A>
+						<LI><A HREF="">By Type</A>
+							<UL>
+								<LI><A HREF="/Miniature/MiniatureList.asp?Type=Mech">BattleMech</A>
+								<LI><A HREF="/Miniature/MiniatureList.asp?Type=Vehicle">Vehicle</A>
+								<LI><A HREF="/Miniature/MiniatureList.asp?Type=Aero">Aerospace Fighter</A>
+								<LI><A HREF="/Miniature/MiniatureList.asp?Type=BA">Battle Armor</A>
+								<LI><A HREF="/Miniature/MiniatureList.asp?Type=Proto">Protomech</A>
+								<LI><A HREF="/Miniature/MiniatureList.asp?Type=Infantry">Infantry</A>
+							</UL>
+					<LI><A HREF="/Miniature/MiniatureList.asp?Sort=Rating&Direction=DESC">By Rating</A>
+					</UL>
+				<LI><A HREF="/TRO/FSL/UnitGeneration.asp">Faction Specific Units</A>
+					<UL>
+						<LI><A HREF="/TRO/FSL/UnitGeneration.asp">FSL Unit List</A>
+						<LI><A HREF="/TRO/FSL/RandomUnitGeneration.asp">FSL Random Unit Generator</A>
+						<LI><A HREF="/TRO/FSL/UnitSearch.asp">FSL Unit Search</A>
+						<LI><A HREF="/TRO/Faction/UnitSearch.asp">TRO Unit Search</A>
+					</UL>
+				<LI><A HREF="/TRO/Unit/UnitList.asp">Custom Units</A>
+			</UL>
+		<LI><A HREF="">Fiction</A>
+			<UL>
+				<LI><A HREF="/Fiction/FictionList.asp?Action=TopRated">Top Rated</A>
+				<LI><A HREF="/Fiction/FictionList.asp">New Fiction</A>
+				<LI><A HREF="/Fiction/FictionList.asp?CID=952">Articles</A>
+				<LI><A HREF="/Fiction/FictionList.asp?CID=950">Short Stories</A>
+				<LI><A HREF="/Fiction/FictionList.asp?CID=951">Novellas</A>
+				<LI><A HREF="/Fiction/FictionList.asp?CID=953">Rants</A>
+				<LI><A HREF="/Fiction/FictionList.asp?CID=984">House Rules</A>
+			</UL>
+		<LI><A HREF="">Planetary Database</A>
+			<UL>
+				<LI><A HREF="/Planets/PlanetList.asp">Search Planetary Database</A>
+				<LI><A HREF="/Planets/Map.asp">View 3025 Map</A>
+			</UL>
+		<LI><A HREF="">Website Links</A>
+			<UL>
+				<LI><A HREF="/Links/LinkList.asp">New Website Links</A>
+				<LI><A HREF="/Links/LinkList.asp?CID=948">Official Website Links</A>
+				<LI><A HREF="/Links/LinkList.asp?CID=949">Community Website Links</A>
+			</UL>
+		<LI><A HREF="/Gallery/ImageList.asp">Image Gallery</A>
+		<LI><A HREF="/Files/Downloads/">Downloads</A>
+		<LI><A HREF="/NewAdditions.asp">New Additions</A>
+		<LI><A HREF="/Projects/ProjectList.asp">Solaris7 Projects</A>
+		<LI><A HREF="">MegaMek Ladder</A>
+			<UL>
+				<LI><A HREF="/MegaMek/index.asp">MegaMek Ladder Home</A>
+				<LI><A HREF="/MegaMek/Profile.asp">My Profile</A>
+				<LI><A HREF="/MegaMek/MemberList.asp">Member List</A>
+				<LI><A HREF="/MegaMek/FAQ.asp?Category=Rules">Ladder Rules</A>
+				<LI><A HREF="/Chat/Chat.asp">Chat Room (Find Games)</A>
+				<LI><A HREF="/Frame.asp">Chat Room (Framed)</A>
+				<LI><A HREF="/MegaMek/NewCharacter.asp">Create Character</A>
+			</UL>
+	</UL></TD>
+  </TR>
+</TABLE>
+	</NOSCRIPT>
+	
+    <img border="0" src="/images/website/Nav-Bottom.gif" WIDTH="150" HEIGHT="25"><br>
+    
+    <br>
+    <a href="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/CBT.gif" border=0></a>
+	<br><br>
+    <A HREF="http://www.battlecorps.com" target="_new"><img src="/Images/Sites/Battlecorps.gif" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/b_fix_fanpro.png" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/cbt20.gif" border=0></a>
+    </td>
+    <td valign="top" align="left">
+    
+    <a NAME="TopOfPage"></a><br>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="Header">Aozora Technical Records</TD>
+  </TR>
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="ColumnHeader">
+    <TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0 WIDTH=100%>
+      <TR>
+        <TD>
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Company President: </TD>
+		    <TD CLASS="ColumnHeader"><A HREF="/Members/MemberProfile.asp?ID=881">Akagi</A></TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Planetary Location: </TD>
+		    <TD CLASS="ColumnHeader"><A CLASS="NewsLink" HREF="../Planets/PlanetInfo.asp?ID=2083">Vinton</A></TD>
+		  </TR>
+		</TABLE></TD>
+		<TD VALIGN="TOP" WIDTH=50% ALIGN="RIGHT">
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Date Founded: </TD>
+		    <TD CLASS="ColumnHeader">1/3/2004</TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Last Update: </TD>
+		    <TD CLASS="ColumnHeader">4/8/2004</TD>
+		  </TR>
+		</TABLE></TD>
+	  </TR>
+	</TABLE></TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=2>
+    <style type="text/css">
+<!--
+.style1 {
+	color: #FFFFFF;
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: small;
+}
+.style2 {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: small;
+}
+.style4 {color: #00CCFF}
+.style5 {color: #00CCFF; font-family: Geneva, Arial, Helvetica, sans-serif; font-size: small; }
+.style6 {color: #CCCCCC; font-family: Geneva, Arial, Helvetica, sans-serif; font-size: small; }
+.style7 {color: #33CCCC; font-family: Geneva, Arial, Helvetica, sans-serif; font-size: small; }
+.style8 {color: #33CCCC}
+-->
+</style>
+</head>
+<body>
+<table width="90%" border="0" table bgcolor="#000000" align="center">
+  <tr> 
+    <td>
+<div align="center"> 
+  <p><img src="http://www.home.no/slacker/misc/aozora1.jpg" width="430" height="199"> </p>
+  <p align="left" class="style1"><span class="style4"><em> Strato Domingo, planetside<br>
+  </em><em>April, 3063 </em></span></p>
+  <p align="left" class="style5"> Sadhra watched the two large, hulking BattleMechs exit the <em>Aozora Tokousha </em>as she walked towards the <img src="http://www.home.no/slacker/misc/Necropolis-Spaceport.JPG" width="220" height="336" align="right">dropship, her new assignment. A scattering of clouds tattered the sky, and the rays of Strato Domingo's sun danced over the intricate paintwork on the BattleMechs and the busy starport cradled by low, green hills.<br>
+    She took a look at her birthplanet and sighed. A warm breeze ruffled her long and dark hair as she entered the ship and her new, star-faring life.</p>
+  <p align="left" class="style5"> A half-hour later, she stood at the captain's quarters. <br>
+    <em>-&quot;The cap'n is one o' them warrior-traders. Ex-aerospace pilot,&quot; said the sailor escorting her to the captain's room. He flashed an uneven set of teeth at her. -&quot;Quite the skirt-hunter too.&quot; <br>
+She shot him an angry look. &quot;Ex-warrior or not, if he touches me I'll give him a full broadside,&quot; she thought to herself. <br>
+-&quot;</em> Yes, come in!&quot;<br>
+    The room was spartan, a very nice way of interior decorating when the writer is tired and wants to go to sleep. The captain also looked very spartan, compact of size, his split chin jutting forward, steel gray eyes settling on her. The softness around them put her at ease, however, negating the potentially aggressive and piercing effect of his visage. <br>
+    -&quot;Ah, the new recruit! Welcome to the Aozora Tokousha and have a seat, young one. Relax, I can feel the tension in your shoulders from across this desk! Now, where was I... yes, your first tasks here. You are a computer technician, quiaff? Yes, well, the data central on deck B needs some help with their databases right now. A few weeks ago, our cook tried to find the recipe of Galedonian Sharkfin soup but ended up with the technical readout of a Mad Dog.&quot;<br>
+    -&quot;Needless to say, if this merchant ship is going make profits, we can not jump around in space without knowing what we are trading. Now, I will send for a crewmate to make sure you can find your way on this ship and show you to the central dataroom. Whoever the officer on duty may be over there will assign you to a terminal and guide you through the systems. Now, do not waste too much time on the chatterweb, quineg? He he, worry not, you will fit right in here with this motley crew. All right, dismissed!&quot; The captain smiled briefly at her, then returned his attention to the paperwork on his desk. Sadhra managed to whip up a salute before she hurried out of the room, muted by the Captain's verbal torrent.</p>
+  <p align="left" class="style5"> -&quot;Well, we do all sorts of data collection. Maintaining the database is only part of the job.&quot;<br>
+    Sadhra watched Akagi, the senior computer technician, sip her coffee and tap away at the keyboard. The data central was small and had a distinct chaotic feel to it, terminals, mocca-masters and technicians strewn around the place in a seemingly haphazard fashion.<br>
+    -&quot;You've got some experience with interface programming? Good, we need to remake the whole thing. Oh, and we've got an unknown - that's any object previously unrecorded in the database - 'Mech coming aboard right now. Go over to the 'Mech bays later today and get a hold of the specs, the bay folks will help you along.&quot; Akagi glanced at her wristwatch. -&quot;Time for lunch, it seems. Come on, I'll show you the way to the mess.&quot;</p>
+  <p align="left" class="style5"> Before soon, they had traversed the pathways to the mess and found themselves waiting in line for the meal of the day - pasta with some sort of fish sauce. The mess was teeming with life and conversations while the room was painted in a dark burgundy colour, artificial plants climbing up the walls and giving the somewhat dimly lit mess a cozy feel.<br>
+    Sadhra looked sideways at the tall, older woman, the short and blond hair framing her sharply cut face and its emerald eyes.<br>
+    <img src="http://www.home.no/slacker/misc/ccg244.jpg" width="147" height="137" align="left">-&quot;Say, Akagi...&quot;<br>
+    -&quot;Aye?&quot;<br>
+    -&quot;The captain... I heard he was, uhm, sort of a womanizer?&quot;<br>
+    -&quot;Midovar?&quot; Akagi's face broke up in laughter. -&quot;That old dog hasn't laid an eye on anyone in the crew since he met me, and that was ages ago. Who told you that? Probably just someone wanting to rattle your nerves...&quot;<br>
+    -&quot;Eh? You and the captain are-&quot;<br>
+    -&quot;Pay attention, it's your turn now,&quot; said Akagi with a smile lurking at the corners of her mouth and eyes.<br>
+    Sadhra received her helping, and followed Akagi to a table near the corner of the room, where a small stage had been put up. The stage was currently occupied by two musicians in wrappings strange to Sadhra. A tall, slender woman with an elegant air playing a piccolo flute while a young, stocky man playing a cello followed her lead , sometimes falling out of her path as they wove the intricate melody.<br>
+    Akagi sensed her question. -&quot;They're Goliath Scorpion Seekers. We're taking them to some planet in the periphery off the Kuritan worlds. It's mostly an act of good will. We were heading for the Nova Cats anyway, and while it will be a de-tour, it is in our interest to form good relations. Apparently these two had found some sort of hint pertaining this certain planet, and needed to get there in a hurry. And who knows, we might find something worthwhile on that planet.&quot; Akagi shrugged and slurped her spaghetti.<br>
+    Sadhra looked around. The Diamond Shark crew sitting near the stage seemed to have been drawn in by the hypnotizing effect of the music - indeed, it almost seemed as if she was standing on a sand dune, gazing out on the desert as two warm suns heated the air till it jittered and danced.<br>
+    Suddenly, the spell broke and the two musicians laid down their instruments. As if the crowd needed some time to regain their bearings, a number of heartbeats passed before the applause and cheers began. The Scorpions smiled and bowed and seated themselves at a nearby table to refresh themselves with clear water.<br>
+    -&quot;They're the warriors of the two new Omnis in our bays right now. They came aboard after we unloaded the two Alseides prototypes we were bringing.&quot;<br>
+    -&quot;Hey, Akagi!&quot;<br>
+    Two deck officers approached their table, and Sadhra found herself being talked at by some obnoxious junior navigator for the remainder of the lunch. She smiled at the navigator and continued to eat as he went on about landing approach vectors and the turn rates of a Bashkir.</p>
+  <p align="left" class="style6"><em> Deep Periphery <img src="http://www.home.no/slacker/misc/kashyyk2.jpg" width="174" height="315" align="right"></em></p>
+  <p align="left" class="style6"> Sadhra gazed out through a viewport towards the twin suns of the periphery system as they burned towards the planet. Thinking of family and friends back home, she had lost track of time.<br>
+    <em>Clang clang clang clang. <br>
+  </em>The metallic sound resounded in the hull and awoke her from her day-dreaming as it grew louder and louder. -&quot;What in-&quot;<br>
+  A dark shape swooped over the viewport. <em>Clang clang clang. </em>-&quot;Was that a... I didn't know we had any industrial exoskeletons of that size onboard.&quot; Intrigued by this, she went back to the data central. She found Akagi bent over a dissected noteputer, soldering wires to its display.<br>
+  -&quot;Akagi, do we have any exoskeletons on board?&quot;<br>
+  -&quot;What? Ohh, you spotted our little errant 'Mech.&quot;<br>
+  -&quot;Eh?&quot;<br>
+  -&quot;Project Rovalin. A failed ultralight 'Mech. One of the prototypes found its way to our little fleet, and has been performing extravehicular heavy-duty work for some time now.&quot; Akagi stopped her soldering, sighed, and threw the noteputer in her wastepaper basket. &quot;Fancy lunch now, by the way?&quot;</p>
+  <p align="left" class="style6"> On their way to the mess they passed one of the Goliath Scorpion elementals - two points in number - they had picked up prior to traveling towards Kuritan space. Dressed in Undine aquatic battlesuits, they were instrumental to the seeker's quest as there was a high probability that part of the target area would be underwater.</p>
+  <p align="left" class="style7"><em> Wayward-IV, planetside </em></p>
+  <p align="left" class="style1"><span class="style8"> The <em>Aozora</em> had landed only two klicks from the lake the Scorpions intended to investigate. Prior to touchdown they were able to see traces of some sort of facility by the waterside, partially hidden in the lush jungle that dominated the single, small continent of this planet.<br>
+      <img src="http://www.home.no/slacker/misc/Yavin4b.jpg" width="218" height="154" align="left">The two Goliath Scorpion 'Mechs exited the cargo bays, followed by the Rovalin. The 10-ton humanoid seemed truly tiny walking next to the assault 'Mech. Two Undines rode on the small Omni - taking a full point would severely disrupt the weight balance of the Rovalin. The remainders of the two points were mounted on the Tailstinger and Necrorsis.<br>
+    The Tailstinger waved a farewell to the Mule, and the trio set off towards the lake as the suns rose above the horizon. Shielding her eyes against the reborn suns, Sadhra watched the warriors and wished them good luck, before going to the mission control room to follow their progress.<br>
+    -&quot;Aff, switching active sensors on!&quot; Mechwarrior Naota felt the shift in balance and compensated for the two Undines he carried as he turned on his Active Probe - luckily, the running speed of Vitaly's Necrorsis was an easy stride for Naota's Rovalin.<br>
+    -&quot;Everybody, heads up.&quot; It was Toshka Yeh's voice over the comms. &quot;Star Commander Baba, take all of your Undines underwater save two as soon as we reach the water. The rest of us will cover the land approach.&quot;<br>
+    -&quot;Aff.&quot;<br>
+    Toshka tried to relax. It shaped up to be a simple retrieval mission, but who knew. Still, if they managed to find what they had come for... Her attention snapped back to her sensors as they neared the ruined facility.
+    </span>
+    </p>
+  <p align="left" class="style2">&nbsp;</p>
+  </div>
+
+</td>
+  </tr>
+</table>
+</body>
+</html></TD>
+  </TR>
+</TABLE>
+<BR>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=6 CLASS="Header">BattleMechs</TD>
+  </TR>
+
+  <TR>
+    <TD CLASS="ColumnHeader">BattleMech Name</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Tonnage</TD>
+    <TD CLASS="ColumnHeader">Technology</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Level</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">TRO</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rvw</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1479');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1479')">
+    Rovalin-Prime</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>10</TD>
+    <TD NOWRAP>Clan</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1481');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1481')">
+    Wily Coyote-</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>35</TD>
+    <TD NOWRAP>Clan</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1482');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1482')">
+    Tailstinger-Prime</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>35</TD>
+    <TD NOWRAP>Clan</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1483');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1483')">
+    Alseides-</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>75</TD>
+    <TD NOWRAP>Clan</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1480');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1480')">
+    Necrornis-Prime</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>85</TD>
+    <TD NOWRAP>Clan</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+</table>
+
+<BR>

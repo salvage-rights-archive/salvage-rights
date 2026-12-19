@@ -1,0 +1,198 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2589
+WAYBACK CAPTURE: 20071013225819
+FILE: pages/solaris7/s7_design_battlemech_2589.html
+TITLE: GeoWing G3O-R6E
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2589
+SATURDAY, APRIL 24, 2004
+UPDATE: 1/4/2005
+209 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2589]
+|
+GeoWing G3O-R6E |
+Level: |
+Custom Level 3 / 3060 |
+Technology: |
+Inner Sphere LAM |
+Tonnage: |
+55 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JULY 15, 3060 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 275 |
+8T |
+Gyro: |
+Standard |
+3T |
+LAM Conversion Equipment: |
+5.5T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+3 |
+10.5 |
+Head |
+3 |
+8 |
+Center Torso |
+18 |
+26/10 |
+L/R Torso |
+13 |
+18/8 |
+L/R Arm |
+9 |
+18 |
+L/R Leg |
+13 |
+18 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+RT |
+2 |
+5 |
+2 |
+Thunderbolt (OS) |
+RT |
+2 |
+2 |
+1 |
+SRM-4 |
+LT |
+1 |
+2 |
+1 |
+Ammo (SRM-4) 25 |
+LT |
+1 |
+1 |
+2 |
+Thunderbolt (OS) |
+LT |
+2 |
+2 |
+1 |
+Hatchet |
+RA |
+4 |
+4 |
+2 |
+ER Medium Laser |
+LA |
+2 |
+2 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+1 |
+Guardian ECM |
+LT |
+2 |
+1.5 |
+|
+Totals |
+|
+35 |
+22 |
+|
+Overview: |
+NAIS Scientists were looking to develope a machine to replace VTOL's, and Hovercraft on scouting missions that were deemed too dangerous, or sensitive to religate to those fragile craft. Most mecha were seen as too slow, or too lightly armored for the types of missions that this "dream-machine" was intended for, and AeroSpace fighters were unable to stop and investigate an area thoroughly. The LAM concept, developed centuries before, seemed to fit the bill. Over the next couple of years NAIS Scientists experimented with the few LAM's that they had, and were able to determine that they would be able to resurrect the ancient art of LAM engineering. |
+Capabilities: |
+Fast enough to replace a VTOL, or Hovercraft on a scouting mission, strong enough to take a hit, and able to fight its way out of a bad situation, the GeoWing is a capable machine. As a 'Mech, its weapons and speed compliment other mecha of similar size, but are not strong enough to stand alone on today's battlefield. As an AeroSpace Fighter, it is slower, and under-armed than Fighters of comparable size. As an Air-Mech, it's scouting abilities are supurbe. This is where the 'Mech excells. Fast, and difficult to target, and able to take a hit, the GeoWing fulfills its intended role well. The Exostar ER Large Laser allows this craft to strike at long-range, while the Holly-4 SRM rack is a solid short-range punch. The paired RAMTech 1500Z ER Medium Lasers fill in the middle range. Four ThunderBolt Missiles offer the GeoWing a "Panic-Solution". When an enemy overpowers the GeoWing, these four one-shot missiles deliver a strong, unexpected blow to "unwanted guests". An interesting addition is the Hatchet. Called "the can opener" by the pilots-in-training, it is a hard hitting weapon for when the GeoWing is unable to avoid a confrontation. The trainees have already proven that the superior agility of this craft can be used to "open up" enemy mecha with a devistating rear-strike from this weapon. |
+Configuration / Variants: |
+These mecha are intended to be deployed in pairs, skirting the treetops in AirMech Mode. One GeoWing would be loaded with an ECM Suite, while the other would have an Active Probe. By working in pairs, they can handle most enemy scouts, and confuse heavier patrols to escape. |
+Battle History: |
+[Pending] |
+Deployment: |
+The specialized pilots for these are currently going through the intensive training necissary to control this craft. None have yet been deployed to main military units. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Nightstalker666 |
+5 |
+4/16/2007 |
+|
+yay! somone who appreciates the LAM enough to go and make a good design! other than my own of course. I like the fluff work as well, and making your own picture was a nice addition. |
+Liio |
+4 |
+4/28/2005 |
+|
+This is a very, very nice design. I personally like it very much. Being an artist, I am tempted to comment on your drawing, but the design you've got going sort of obscures the perspective difficulties in the picture :D
+I do agree with Ice Hellion that you're gonna burn up real quick with only 10DHS... I would recommend dropping the hatchet for some extra heatsinks. |
+Lonely Coyote |
+0 |
+4/26/2004 |
+|
+True, and True. The Hatchet folds back, under the LAM in AeroSpace mode (per "RoboTech" standards) to become a vertical stabalizer under the aircraft. Also, this 'Mech was never intended to go up against AeroSpace. It's AeroSpace form is a fast way out of trouble, but if there are other AeroSpace in the area, it is severely out gunned, and out maneuvered by craft even 10 tons lighter than this. LAM's have one good mode, as far as I'm concerned, but if you want to try to take advantage of it's alternate modes (for surprise, or a quick escape) then be my guest. |
+Ice Hellion |
+0 |
+4/24/2004 |
+|
+Interesting concept. You are running a bit too hot and you do not have CASE to protect your left torso.
+The most annoying point for me is the use of Hatchet. This is something useless when you are in Aerospace mode, it is 4 tons partly wasted. I also wonder where it goes when the LAM is in Aerospace mode? |
+|

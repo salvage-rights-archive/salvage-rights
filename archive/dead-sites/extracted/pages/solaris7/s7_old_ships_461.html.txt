@@ -1,0 +1,136 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=461
+WAYBACK CAPTURE: 20000612183037
+FILE: pages/solaris7/s7_old_ships_461.html
+TITLE: Explorer Class Jumpship
+
+Explorer Class Jumpship
+Designer: e-mail-removed
+Tech: Standard
+Introduced: 3062
+Mass: 243,000 tons
+Length: 605 meters
+Width: 102 meters
+Height: 154 meters
+Sail Diameter: 1,135 meters
+Fuel: 100 tons
+Tons/Burn-day: 37.44
+Safe Thrust: 0.3
+Maximum Thrust:
+Sail Integrity: 4
+KF Drive Integrity: 6
+Heat Sinks: 8
+Structural Integrity: 1
+Armor
+Fore: 5
+Fore-Sides: 7
+Aft-Sides: 7
+Aft: 4
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+AL |
+Laser |
+34 |
+3 |
+3 |
+2 |
+2 |
+- |
+AR |
+Laser |
+34 |
+3 |
+3 |
+2 |
+2 |
+- |
+FL |
+Laser |
+34 |
+3 |
+3 |
+2 |
+2 |
+- |
+FR |
+Laser |
+34 |
+3 |
+3 |
+2 |
+2 |
+- |
+LBS |
+Laser |
+34 |
+3 |
+3 |
+2 |
+2 |
+- |
+Nose |
+PPC |
+15 |
+2 |
+2 |
+2 |
+- |
+- |
+Nose |
+PPC |
+15 |
+2 |
+2 |
+2 |
+- |
+- |
+RBS |
+Laser |
+34 |
+3 |
+3 |
+2 |
+2 |
+- |
+Cargo: 1,200 tons
+Bay 1:
+BattleMechs
+(20)
+2
+Door(s)
+Bay 2:
+BattleMechs
+(20)
+2 Door(s)
+Bay 3:
+BattleMechs
+(20)
+2 Door(s)
+Dropship Capacity: 7
+Grav Deck: 2
+Escape Pods: 4
+Life Boats: 3
+Crew: 23
+Armament
+2 PPC's
+6 ER Large Lasers
+Notes: The typical military jumpship of the
+Red Star Order, it has proven itself
+against Thomas Mariks forces so many
+times that even the distant Draconis
+Combine wants to purchase several. The
+only real problem is its lack of armor
+and weapons for a military jumpship.
+History: Arcmine Industries has thrown out over
+85 of these in under 4 years, a record
+that will not be easy to beat. The cost
+effective jumpship is a durable and
+venerable design which should not be
+taken for granted.

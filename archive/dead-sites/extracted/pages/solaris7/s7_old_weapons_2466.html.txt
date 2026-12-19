@@ -1,0 +1,60 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2466
+WAYBACK CAPTURE: 20010531234448
+FILE: pages/solaris7/s7_old_weapons_2466.html
+TITLE: Heat Lance
+
+|
+Custom Weaponry |
+Heat Lance |
+BattleMech |
+|
+The Heat Lance is a hand weapon that is attached to the battlemech to use in close range combat. The structure consists of a large steel lance that is specially fitted with heat coils on the inside to heat them to enormous proportions, which is all dependent on the size of the battlemech using it. For construction purposes, the Heat Lance will weigh 1.5 tons for every 10 tons the battlemech weighs, rounding up. The lance also takes up 1 critical space for every 10 tons, rounding up. If the lance is used to attack, any weapons mounted on the arm will not be able to fire. If a successful hit is achieved with the lance, the damage will be the mech's tonnage divided by 5. In addition to the damage, the superheated coils from the lance will give the opposing mech an addition 1 heat for every 10 tons of the attacking mech, rounding down. If you are attacking with the lance, you must add 1 heat for every 10 tons of your mech, rounding up, to power the heat coils. If you do not wish to use the additional heat with the attack, add no additional heat during the heat phase and the attack will do normal damage.
+|
+|
+Notes:  Physical Weapon
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+1 |
+- |
+- |
+|
+|
+Weight: |
+* |
+|
+Damage: |
+* |
+Heat: |
+* |
+|
+Criticals: |
+* |
+Ammo: |
+0 |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |

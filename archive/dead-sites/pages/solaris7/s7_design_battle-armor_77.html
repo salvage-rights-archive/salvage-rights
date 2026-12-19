@@ -1,0 +1,265 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+
+function adminAlertPopUp(url)
+{
+    if (confirm('Do you want to report this design to the Moderators?'))
+    {
+    alert = window.open(url, "Alert", "width=200,height=200");
+    window.alert.focus();
+    }
+}
+
+function updateFloat(element, add_y)
+{
+    var y = 0;
+    var floater = Get_Object(element);
+    if (document.body.scrollTop) { y=document.body.scrollTop; }
+    if (document.documentElement.scrollTop) {y=document.documentElement.scrollTop; }
+    floater.style.top = y + add_y;
+}
+
+function Get_Object(name) {
+  var fobj
+  if (document.getElementById) {
+    fobj = document.getElementById(name);
+  } else if (document.all) {
+    fobj = document.all[name];
+  } else if (document.layers) {
+    if (document.layers[name]) {
+      fobj = document.layers[name];
+    } else {
+      fobj = document.layers.testP.layers[name];
+    }
+  }
+  return fobj
+}
+
+var ns6 = (document.getElementById)? true:false;
+var ns4 = (document.layers)? true:false;
+var ie4 = (document.all)? true:false;
+
+function getPageCoords (element) {
+  var coords = {x: 0, y: 0};
+  while (element) {
+    coords.x += element.offsetLeft;
+    coords.y += element.offsetTop;
+    element = element.offsetParent;
+  }
+  return coords;
+}
+
+function ShowPopup(sDivName){
+	var Marker;
+	var DivToShow;
+	var MarkerPos;
+
+	if (ns4) DivToShow=document.layers[sDivName]
+		else if (ie4) DivToShow=document.all[sDivName]
+	else if (ns6) DivToShow=document.getElementById(sDivName);
+
+	if (ns4) Marker=document.layers["DivMarker"]
+		else if (ie4) Marker=document.all["DivMarker"]
+	else if (ns6) Marker=document.getElementById("DivMarker");
+
+	MarkerPos=getPageCoords(Marker);
+
+	//DivToShow.style.top = MarkerPos.y;
+	//DivToShow.style.left = MarkerPos.x;
+
+	if (ns4) {
+		getStyleRef(sDivName).top = MarkerPos.y + 230;
+		getStyleRef(sDivName).left = MarkerPos.x + 520;
+	}
+	else {
+		DivToShow.style.top = MarkerPos.y;
+		DivToShow.style.left = MarkerPos.x;
+	}
+
+	if (ns4) DivToShow.visibility = "show"
+		else if (ie4) DivToShow.style.visibility = "visible"
+	else if (ns6) DivToShow.style.visibility="visible";
+
+}
+
+function getStyleRef(id)
+{
+  var value = false;
+
+  if(document.layers)
+    value = document.layers[id];
+  else
+  {
+    if(document.all)
+      value = document.all[id];
+    else
+    {
+      if(document.getElementById)
+        value = document.getElementById(id);
+    }
+    if(value)
+      value = value.style;
+  }  //  end else
+
+  return value;
+}  //  end function
+
+function HidePopup(sDivName){
+	if (ns4) document.layers[sDivName].visibility = "hidden"
+	else if (ie4) document.all[sDivName].style.visibility = "hidden"
+	else if (ns6) document.getElementById(sDivName).style.visibility="hidden";
+}
+//-->
+</script>
+<link REL="stylesheet" TYPE="text/css" HREF="/TRO/Includes/TRO.css">
+<body onscroll="updateFloat('floatingDiv', 5);">
+
+<div class="UpperRightFloat" id="floatingDiv">
+
+<a href="javascript:window.print();"><img src="/Boards/images/icon_print.gif" border="0" alt="Print" title="Print" /></a>&nbsp;
+<a href="javascript:window.close();"><img src="/images/icons/window_delete.png" border="0" alt="Close Window" title="Close Window" /></a>
+</div>
+
+<center><font class="SmallText">
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #77<br>
+THURSDAY, OCTOBER 14, 2004<BR>UPDATE: 10/14/2004<BR>
+609 DOWNLOADS<BR><BR></font></center>
+<table WIDTH="675" CELLPADDING="0" CELLSPACING="0" BORDER="0">
+  <tr>
+    <td valign="top">
+	<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+	  <tr>
+	    <td COLSPAN="2" ALIGN="CENTER" Class="Header"><b>Sheriff&nbsp;-1F</b></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Level:</td>
+	    <td>
+	    Custom Level 2 / 3067</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Technology:</td>
+	    <td>
+	    Inner Sphere&nbsp;PA(L)&nbsp;Humanoid</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td><font FACE="" SIZE="2">Designer: </td>
+	    <td>
+	    <a href="" onClick="window.opener.location.href='/Members/MemberProfile.asp?ID=1251'; return false;">Silent_Coyote</a></td>
+	  </tr>
+	  <tr Class="AltRow">
+	    <td><font FACE="" SIZE="2">Armory: </td>
+		<td>
+		<a href="" onClick="window.opener.location.href='/Armory/ArmoryInfo.asp?ID=649';window.opener.focus(); return false;">Rusty's Crustys</a></td>
+	  </tr>
+		
+		 <tr Class="MainRow">
+		   <td colspan="2" align="center"><font SIZE="1" FACE="">&nbsp;</font></td>
+		 </tr>
+		
+	</table>
+	
+<br>
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+  <TR>
+    <TD COLSPAN=3 CLASS="Header">Faction Availability</TD>
+  </TR>
+</table>
+<div class="FactionList" id="FactionList">
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+
+  <TR CLASS="MainRow">
+	
+	<TD ALIGN="CENTER"><IMG SRC='/Images/Logos/FederatedSuns.jpg' BORDER=0 HEIGHT=20 WIDTH=20></TD>
+    <TD>House Davion</TD>
+    <TD CLASS="SmallText">Inner Sphere</TD>
+
+  </TR>
+
+</table>
+</div>
+</td>
+    <td VALIGN="TOP" ALIGN="RIGHT">
+    <table WIDTH="325" HEIGHT="100%" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+      <tr>
+        <td ALIGN="CENTER" Class="Header"><font class="SmallText">BATTLEROM IMAGE DECEMBER&nbsp;27, 3082</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><font class="SmallText">** FOR HEIMDAL USE ONLY **</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><IMG SRC='/images/TRO/BattleArmor/AchileusLT.jpg' HEIGHT='295' WIDTH='325'></td>
+      </tr>
+    </table>
+    </td>
+  </tr>
+  <tr>
+    <td COLSPAN="2"><BR>
+    BATTLE ARMOUR CONSTRUCTION REPORT<BR><BR>Battle Armour Name: 	Sheriff-1F<BR>Tech Base: 	Inner Sphere<BR>Chassis Design: 	Humanoid<BR>Chassis Weight: 	PA(L) -Chassis Weight 0 - 400kg<BR>Chassis Movement:<BR>  Ground Movement: 	10.8 km/h<BR>Armour Type: 	Standard<BR><BR><BR>OVERVIEW:<BR>the Sheriff-1F is used by the Federated sun as a police suit, with<BR>enought armor to keep down most small arms weapons, Pistols, Rifles,<BR>and the occasional laser pistol / rifle. Its main weapon(s) is a pair of<BR>Support Machine Guns with 100 rounds of ammo. with a normal<BR>walking speed, and no jump the Sheriff-1F is a cheap and effective<BR>armor used for Crowd control.<BR>"remember how the Combine created those genetically engineered aberrations there?"<BR>"yeah?"<BR>"we can test the new Power Armor there."<BR>"good idea"<BR><BR>CAPABILITITES:<BR>Bosting 100 kilograms of standard armor the Sheriff-1F is a strong and<BR>durible, Power Armor.<BR><BR>DEPLOYMENT:<BR>Used by FedSun police and SWAT teams in large city areas, also in testing on Solaris VII<BR>***note since Solaris7 doesn't list anytimes after 3067, i have to use that for the time period, its supposed to be 3082***<BR><BR>-------------------------------------------------------------------------------------------------<BR>  -- DETAILED REPORT --<BR>Type/Model: 	Sheriff -1F<BR>Chassis Details: 		Slots 	Mass<BR>Chassis Class: 	PA(L) Humanoid 	0 	80<BR>Motive Systems:<BR>   Ground Movement: 	1 MP 	0 	0<BR>Armor Type: 	2 points Standard 	0 	100<BR>Chassis Manipulators:<BR>  Left Arm: 	No Manipulators 	0 	0<BR>  Right Arm: 	No Manipulators 	0 	0<BR>-------------------------------------------------------------------------------------------------<BR>Weapons and Equipment: 	Loc 	Shots 	Slots 	Mass<BR> Support Machine Gun 	RA 	50 	1 	100<BR> Support Machine Gun 	LA 	50 	1 	100<BR> Heat Sensors 	Body 	N/A 	1 	20<BR>Chassis Totals: 			3 	400<BR>Slots and Mass Left: 			3 	0<BR>total cost:  95,000 C-Bills.</td>
+  </tr>
+  <tr>
+	  <td HEIGHT="15"></td>
+  </tr>
+  <tr>
+    <td colspan=2 align="center">
+
+<br>
+<table WIDTH="100%" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+
+  <TR>
+    <TD CLASS="Header" COLSPAN=4>User Reviews</TD>
+  </TR>
+  <TR>
+    <TD CLASS="ColumnHeader">User</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rating</TD>
+    <TD CLASS="ColumnHeader" ALIGN="RIGHT">Posted</TD>
+    <TD CLASS="ColumnHeader" ALIGN="RIGHT">Updated</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=1925">Lycaon</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>0</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>10/15/2004</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="MainRow">
+    <TD COLSPAN=4>I like it, simple cheap effective.... would be a real good unit for a MW RPG game. No where can i get my hands on that program :p</TD>
+  </TR>
+
+  <TR CLASS="AltRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=525">Cain "Mordred" Arthur</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>0</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>10/14/2004</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=4>its always nice to see people using my lil program, *wipes tear from eye* makes me so proud :)</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=488">Spectre</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>0</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>10/14/2004</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="MainRow">
+    <TD COLSPAN=4>Very nice design.  ike my SWAT suit, this one has a true purpose instead of just going out for mech hunting.<BR><BR>I like it.  The military grade MGs can certainly stop criminals in a hurry.  I also like the fact that it is armored, packs a punch, and still costs little.</TD>
+  </TR>
+</TABLE>
+	</td>
+  </tr>
+</table>

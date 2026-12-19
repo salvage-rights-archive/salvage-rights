@@ -1,0 +1,96 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18928
+WAYBACK CAPTURE: 20140404004843
+FILE: pages/solaris7/s7_design_battlemech_18928.html
+TITLE: Grinder SNS-T4R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18928
+SATURDAY, FEBRUARY 08, 2014
+75 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18928 ]
+Grinder SNS-T4R
+Level: Custom Level 2 / 3058
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 75 Tons
+Designer: Quickdraw Crobat
+Armory: Drakefire Company Armory
+Grinder SNS-T4R
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3056 |
+Extinct By: | Never |
+Chassis: | Bismuth I Endo-Steel |
+Power Plant: | Aptera 375 Fusion XL Engine |
+Cruising Speed: | 54.0 km/h |
+Maximum Speed: | 86.4 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Pinnacle Whelp Scale Standard Armor |
+Armament: |
+1 Drakefire Cavitor LB 10-X AC |
+4 Drakefire Flame II Medium Lasers |
+4 Drakefire Pentad LRM-5s |
+Manufacturer: | Drakefire Company |
+Primary Factory: | Stoop |
+Communications System: | Drakefire Blackbuck |
+Targeting and Tracking System: | Northop Grumman Peregrine |
+Overview
+Considered to possibly be a 'response' to the design of the Ogre, or perhaps as a bizarre alternative to the Firestar, the Grinder is a 'mech whose design is as inscrutable as it is startling. The 'mech can't seem to decide what its purpose is, and when questioned, the design team just shrugs. For whatever reason, though, some pilots just like it.
+Capabilities
+The core of the Grinder is a 375 XL engine, which combines with its long-range weaponry to make for a startlingly spry fire-support 'mech. It does put the machine at some added risk, but the largest issue it likely results in is the staggering 18-million C-bill pricetag on the machine.
+The primary weaponry of the Grinder is intended for use at mid to long range- a quartet of LRM-5s spread around the body of the 'mech and an LB-10X autocannon crammed into the right torso. While these aren't terribly effective weapons to strike at a fresh target with, there's something to be said for the effect of twenty missiles and an LB-X spray all seeking out weakened points in enemy armor simultaneously. They have definitely proven effective in practice.
+For closer work, the Grinder can still rely on its LB 10-X, but it also has a quartet of medium lasers to lean on, two in either arm. This makes it fairly effective at handling enemy light 'mechs compared to most machines in its own tonnage range.
+Technology Base: | Inner Sphere | 75.00 tons |
+Chassis Config: | Biped | Cost: | 18,077,500 C-Bills |
+BV2: | 1,689 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 4.00 |
+Internal Locations: 5 LA, 5 RA, 2 LL, 2 RL |
+Engine: | 375 | XL Fusion Engine | 19.50 |
+Walking MP: | 5 |
+Running MP: | 8 |
+Jumping MP: | 0 |
+Heat Sinks: | 10 (20) - Double (10 in engine) | 0.00 |
+Gyro: | Standard | 4.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA    R: SH+UA+LA |
+Armor: | 231 points - Standard Armor | 14.50 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 23 | 34 |
+Center Torso (rear): | | 12 |
+R/L Torso: | 16 | 21 |
+R/L Torso (rear): | | 11 |
+R/L Arm: | 12 | 24 |
+R/L Leg: | 16 | 32 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+2 Medium Lasers | RA | 6 | 2 | 2.00 |
+2 Medium Lasers | LA | 6 | 2 | 2.00 |
+LB 10-X AC | RT | 2 | 6 | 11.00 |
+LRM-5 | RT | 2 | 1 | 2.00 |
+LRM-5 | LT | 2 | 1 | 2.00 |
+LRM-5 | CT | 2 | 1 | 2.00 |
+LRM-5 | HD | 2 | 1 | 2.00 |
+@LB 10-X (Cluster) (10) | RT | -- | 1 | 1.00 |
+@LB 10-X (Slug) (10) | RT | -- | 1 | 1.00 |
+@LRM-5 (96) | LT | -- | 4 | 4.00 |
+@LB 10-X (Slug) (10) | CT | -- | 1 | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 8 | Points: 17 |
+5 | 3 | 3 | 1 | 0 | 3 | 0 | Structure: 3 | |
+Special Abilities: SRCH, ES, SEAL, SOA, LRM 1/1/1, IF 1, FLK 1/1/1 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+2/8/2014
+4   User D.W.
+I'm a fan of the LBX and personally would have reversed the ammo load out for more cluster ( -1 to hit_ but thats just personal preference.
+The LRM 5 ( 20) is an interesting augmentation to the AC for longer ranges ( some task specific ammo would be a good mix here also) and the Med's make a nice ( when things go to hell or ammo is gone) backup for closer ranges. as it stands you heat will be awful lower at long-med range ( always a good thing )
+all in all a nice design
+2/8/2014
+Ice Hellion
+I can't seem to decide what to think of this 'Mech.
+It looks like it misses a bigger gun but it looks like it can be really annoying.

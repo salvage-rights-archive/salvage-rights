@@ -1,0 +1,172 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=424
+WAYBACK CAPTURE: 20000611140700
+FILE: pages/solaris7/s7_old_ships_424.html
+TITLE: Work Horse Class Jumpship
+
+Work Horse Class Jumpship
+Designer: e-mail-removed
+Tech: Clan
+Introduced: 3030
+Mass: 500,000 tons
+Length: 850 meters
+Width: 500 meters
+Height: 550 meters
+Sail Diameter: 1700 meters
+Fuel: 1,000t tons
+Tons/Burn-day: 20
+Safe Thrust: 1G
+Maximum Thrust:
+Sail Integrity: 20
+KF Drive Integrity: 12
+Heat Sinks: 30
+Structural Integrity: 35
+Armor
+Fore: 9800
+Fore-Sides: 9600
+Aft-Sides: 9600
+Aft: 9400
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+Aft |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+Aft |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+Aft |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+LW |
+Laser |
+- |
+- |
+- |
+- |
+- |
+- |
+LW |
+Whale |
+- |
+- |
+- |
+- |
+- |
+- |
+LW |
+Whale |
+- |
+- |
+- |
+- |
+- |
+- |
+LW |
+Shark |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+NGauss |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+NPPC |
+- |
+- |
+- |
+- |
+- |
+- |
+RW |
+Laser |
+- |
+- |
+- |
+- |
+- |
+- |
+RW |
+Whale |
+- |
+- |
+- |
+- |
+- |
+- |
+RW |
+Whale |
+- |
+- |
+- |
+- |
+- |
+- |
+RW |
+Shark |
+- |
+- |
+- |
+- |
+- |
+- |
+Cargo: 250,000 tons
+Bay 1:
+Cargo
+()
+20
+Door(s)
+Bay 2:
+Cargo
+()
+20 Door(s)
+Bay 3:
+Cargo
+()
+15 Door(s)
+Dropship Capacity: 8
+Grav Deck: 10
+Escape Pods: 115
+Life Boats: 20
+Crew: 300
+Armament
+Notes: 3 batteries can jump 4 times.
+and is as its called a workhorse. job after job
+History: Has seen battle many times and almost always comes back in good order.

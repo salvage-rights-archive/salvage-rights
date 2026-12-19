@@ -1,0 +1,82 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=17948
+WAYBACK CAPTURE: 20130202093036
+FILE: pages/solaris7/s7_design_battlemech_17948.html
+TITLE: Locust IIC M1-C
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #17948
+SUNDAY, JANUARY 27, 2013
+64 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=17948 ]
+Locust IIC M1-C
+Level: Custom Level 2 / 3060
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Clan  Biped
+Tonnage: 25 Tons
+Designer: ACE
+Armory: Clan Garrison Project
+Locust IIC M1-C
+Rules Level: | Tournament Legal |
+Technology Base: | Clan |
+Chassis Config: | Biped |
+Production Year: | 3059 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 200 Fusion Engine |
+Cruising Speed: | 86.4 km/h |
+Maximum Speed: | 129.6 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Unknown Ferro-Fibrous |
+Armament: |
+1 ER Medium Laser |
+4 ER Small Lasers |
+2 Small Pulse Lasers |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+The Locust IIC M1-C was designed as a simple, cheap, and effective garrison mech to defend worlds captured that by the Clans in the Inner Sphere.
+Technology Base: | Clan | 25.00 tons |
+Chassis Config: | Biped | Cost: | 2,078,542 C-Bills |
+BV2: | 992 | Tech Rating/Era Availability: | F/X-X-D |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 1.50 |
+Internal Locations: 7 LT |
+Engine: | 200 | Fusion Engine | 8.50 |
+Walking MP: | 8 |
+Running MP: | 12 |
+Jumping MP: | 0 |
+Heat Sinks: | 10 (20) - Double (8 in engine) | 0.00 |
+Heat Sink Locations: 1 LL, 1 RL |
+Gyro: | Standard | 2.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: | 88 points - Ferro-Fibrous | 5.00 |
+Armor Locations: 7 RT |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 8 | 12 |
+Center Torso (rear): | | 3 |
+R/L Torso: | 6 | 9 |
+R/L Torso (rear): | | 3 |
+R/L Arm: | 4 | 8 |
+R/L Leg: | 6 | 12 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+2 ER Small Lasers | RA | 4 | 2 | 1.00 |
+Small Pulse Laser | RA | 2 | 1 | 1.00 |
+2 ER Small Lasers | LA | 4 | 2 | 1.00 |
+Small Pulse Laser | LA | 2 | 1 | 1.00 |
+ER Medium Laser | CT | 5 | 1 | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 3 | Points: 10 |
+8 | 4 | 4 | 0 | 0 | 1 | 0 | Structure: 2 | |
+Special Abilities: ENE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+1/27/2013
+4   Ice_Lion
+Nice design, but light on fluff. Only suggestion (and made by several others over the years) is to move the DHS from Legs to side Torso's as crit padding to avoid automatic transfers to the Center. Other then that, it's effective in a multi-use role vs infantry, vehicles, power armor, and mechs, though I wouldnt take it up against an Overlord!

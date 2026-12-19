@@ -1,0 +1,522 @@
+SOURCE: http://www.solaris7.com:80/TRO/BattleMech/BattleMechInfo.asp?ID=1307
+WAYBACK CAPTURE: 20030727022814
+FILE: pages/solaris7/s7_design_battlemech_1307.html
+TITLE: Phoenix Hawk  PXH-1SW
+
+Phoenix Hawk-PXH-1SW : Solaris7 BattleMech Technical Readout
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1307
+MONDAY, JUNE 09, 2003
+26 DOWNLOADS
+Phoenix Hawk  PXH-1SW |
+Level: |
+Custom Level 2 / 3050 |
+Role: |
+Scout |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+45 Tons |
+Designer: |
+Orochi Cavalcanti |
+Armory: |
+Shadowhispers Junkyards |
+Phoenix Hawk HMP (Heavy Metal Pro) File
+|
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 270 |
+14.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+6 [7] MP |
+Run: |
+9 [11] MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Ferro-Fibrous |
+Tons |
+2.5 |
+8.5 |
+Head |
+3 |
+9 |
+Center Torso |
+14 |
+20/7 |
+L/R Torso |
+11 |
+16/6 |
+L/R Arm |
+7 |
+14 |
+L/R Leg |
+11 |
+22 |
+|
+BATTLEROM IMAGE JULY 14, 3050 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+|
+New Star League |
+Inner Sphere |
+|
+ERLL |
+Battle Value: |
+1167 |
+|
+C-Bill Cost: |
+4,840,490 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Medium Pulse Laser |
+LA |
+1 |
+2 |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+Medium Pulse Laser |
+RA |
+1 |
+2 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+1 |
+Guardian ECM |
+CT |
+2 |
+1.5 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+1 |
+Jump Jets |
+LL |
+1 |
+0.5 |
+1 |
+Jump Jets |
+RL |
+1 |
+0.5 |
+VALIDATED |
+Totals |
+|
+40 |
+13.5 |
+ERPPC |
+Battle Value: |
+1276 |
+|
+C-Bill Cost: |
+4,927,390 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+1 |
+ER PPC |
+RA |
+3 |
+7 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+1 |
+Guardian ECM |
+CT |
+2 |
+1.5 |
+1 |
+Jump Jets |
+LL |
+1 |
+0.5 |
+1 |
+Jump Jets |
+RL |
+1 |
+0.5 |
+VALIDATED |
+Totals |
+|
+41 |
+13.5 |
+ERLL-TSM |
+Battle Value: |
+1249 |
+|
+C-Bill Cost: |
+5,753,890 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Medium Pulse Laser |
+LA |
+1 |
+2 |
+3 |
+Triple-Strength Myomer |
+LA |
+3 |
+0 |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+Medium Pulse Laser |
+RA |
+1 |
+2 |
+1 |
+Triple-Strength Myomer |
+RA |
+1 |
+0 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+1 |
+Guardian ECM |
+CT |
+2 |
+1.5 |
+1 |
+Jump Jets |
+LL |
+1 |
+0.5 |
+1 |
+Triple-Strength Myomer |
+LL |
+1 |
+0 |
+1 |
+Jump Jets |
+RL |
+1 |
+0.5 |
+1 |
+Triple-Strength Myomer |
+RL |
+1 |
+0 |
+VALIDATED |
+Totals |
+|
+46 |
+13.5 |
+ERPPC-TSM |
+Battle Value: |
+1364 |
+|
+C-Bill Cost: |
+5,840,890 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+2 |
+Triple-Strength Myomer |
+LA |
+2 |
+0 |
+1 |
+Triple-Strength Myomer |
+H |
+1 |
+0 |
+1 |
+ER PPC |
+RA |
+3 |
+7 |
+1 |
+Triple-Strength Myomer |
+RA |
+1 |
+0 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+1 |
+Guardian ECM |
+CT |
+2 |
+1.5 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+1 |
+Jump Jets |
+LL |
+1 |
+0.5 |
+1 |
+Triple-Strength Myomer |
+LL |
+1 |
+0 |
+1 |
+Jump Jets |
+RL |
+1 |
+0.5 |
+1 |
+Triple-Strength Myomer |
+RL |
+1 |
+0 |
+VALIDATED |
+Totals |
+|
+47 |
+13.5 |
+|
+Overview: |
+In 3050, the Davion Military Command asks for a cheap Battlemech to be used against the superior clan weaponry, mainly in one-to-one combat tactics favored by them. Another important item of the proposal is which they want a machine that could be manufactured at Davion space using existents equipments and infrastructure, which limits the available tonnage up to 75 Ton.
+At the time that this Davion request for proposals (RFP) came to Solaris VII, the brothers Shadowhisper were working with two Achernar Battlemechs designs salvaged from the arenas recent combats, a 45 Ton Phoenix Hawk PXH-1 and a 20 Ton Locust LCT-1V.
+With three facilities in Davion space, including one in New Avalon, the Achernar Battlemechs is an important Davion manufacturer and both designs are very common in Davion units, which complains with the terms of the current RFP.
+Another important point that favored the Shadowhispers projects was that it could be used into a full manufacturer line to produce brand new units or as major upgrade kit, which needs an average field maintenance facility to be applied into existent units.
+With a base cost of less than five million C-Bills and an upgrade cost to the existent units of a half of this, the Phoenix Hawk PXH-1SW is a stronger competitor to win the Davion contract.
+|
+Capabilities: |
+One of the staples of the Star League recon forces, the Phoenix Hawk speed and maneuverability are very well-suited to its recon and raiding role.
+Although the original Tek Tru-Trak targeting computer system was one of the most advanced systems already developed, its maintenance and repair declined considerably and its production was severely crippled after the Star League fall, reducing the efficiency of the currently produced Phoenix Hawk.
+Created to fight one-to-one against the superior clan weaponry, the PXH-1SW weaponry consists in one ER Large Laser and two Medium Pulse Lasers (or one ER PPC and two Medium Lasers), manufactured in Addicks by an old Davion manufacturer: Johnston Industries, and linked with a recently developed Garret T-19G Targeting & Tracking System.
+The main modification made in the PXH-1SW was the use of an endo-steel chassis manufactured by Achernar under the Shadowhispers specifications. All heat sinks were substituted by the double version and the original 8 Ton of standard armor were increased to 8.5 Ton of Johnston Duraweave 6000 Ferro-Fibrous Armor.
+The original Tek BattleCom System was substituted by a modern Garret T-19G Communication System connected to a Garret Guardian ECM console. It makes the PXH-1SW well-suited to a command, forward operations or infiltration roles in lighter lances, or to a ECM role amongst heavier machines.
+Finally, to maintain the superb speed and maneuverability that made the Phoenix Hawk fame since its development in 2832, they choose to use the same 270 GM fusion engine and the six Pitban 9000 Standard Jump Jets already in the original model. This decision makes the cost to upgrade a PXH-1 unit to the PXH-1SW standards very interesting to Davion units.
+|
+Configuration / Variants: |
+Four variants were projected.
+The two main variants differ in the weapon array used, one with an ER Large Laser and two Medium Pulse Lasers and the other with an ER PPC and two Standard Medium Lasers.
+Another secondary variant of both main designs were developed using the expensive Tripple-Strenght Myomer recently developed. It increases the cost of the mech in almost 20% to get some more speed into the battlefield.
+Type/Model : Phoenix Hawk PXH-1SW
+Tech : Inner Sphere / 3050
+Config : Biped BattleMech
+Rules : Level 2, Standard design
+Mass : 45 tons
+Chassis : Achernar Endo Steel
+Power Plant : 270 GM Fusion
+Heat Sinks : 10 Double
+Jump Jets : 6 Pitban 9000 Standard Jump Jets
+Jump Capacity : 180 meters
+Armor Type : Johnston Duraweave 6000 Ferro-Fibrous
+Communications System : Garret T-19G
+Targeting & Tracking System : Garret T-19G
+Equipments :
+1 Garret/Guardian Interface Guardian ECM
+Manufacturer : Shadowhispers Junkyards
+Location : Solaris VII
+Variant: ERLL
+BV : 1.167
+Cost : 4.840.390
+Walking Speed : 64,8 km/h
+Maximum Speed : 97,2 km/h
+Armament :
+1 Johnston Industries Large Laser
+2 Johnston Industries Medium Pulse Lasers
+Variant: ERPPC
+BV : 1.276
+Cost : 4.927.390
+Walking Speed : 64,8 km/h
+Maximum Speed : 97,2 km/h
+Armament :
+1 Johnston Industries ER PPC
+2 Johnston Industries Medium Lasers
+Variant: ERLL-TSM
+BV : 1.249
+Cost : 5.753.890
+Walking Speed : 64,8 km/h
+Maximum Speed : 97,2 [118,8] km/h
+Armament :
+1 Johnston Industries ER Large Laser
+2 Johnston Industries Medium Pulse Lasers
+Variant: ERPPC-TSM
+BV : 1.364
+Cost : 5.840.890
+Walking Speed : 64,8 km/h
+Maximum Speed : 97,2 [118,8] km/h
+Armament :
+1 Johnston Industries ER PPC
+2 Johnston Industries Medium Lasers |
+Deployment: |
+Obs: Developed to the challenge proposed by .Dragon in the S7 Message Board
+|
+Critical Hit Table |
+Left Arm
+1. Shoulder
+2. Upper Arm Actuator
+3. Lower Arm Actuator
+4. Hand Actuator
+5. Medium Pulse Laser
+6. Endo-Steel
+1. Endo-Steel
+2. Endo-Steel
+3. Endo-Steel
+4. Endo-Steel
+5. Roll Again
+6. Roll Again
+|
+Head
+1. Life Support
+2. Sensors
+3. Cockpit
+4. Roll Again
+5. Sensors
+6. Life Support
+|
+Right Arm
+1. Shoulder
+2. Upper Arm Actuator
+3. Lower Arm Actuator
+4. Hand Actuator
+5. ER Large Laser
+6. ER Large Laser
+1. Medium Pulse Laser
+2. Ferro Fibrous
+3. Ferro Fibrous
+4. Ferro Fibrous
+5. Ferro Fibrous
+6. Ferro Fibrous
+|
+Left Torso
+1. Jump Jets
+2. Jump Jets
+3. Endo-Steel
+4. Endo-Steel
+5. Endo-Steel
+6. Endo-Steel
+1. Endo-Steel
+2. Endo-Steel
+3. Endo-Steel
+4. Endo-Steel
+5. Endo-Steel
+6. Roll Again
+|
+Center Torso
+1. Fusion Engine
+2. Fusion Engine
+3. Fusion Engine
+4. Gyro
+5. Gyro
+6. Gyro
+1. Gyro
+2. Fusion Engine
+3. Fusion Engine
+4. Fusion Engine
+5. Guardian ECM
+6. Guardian ECM
+|
+Right Torso
+1. Jump Jets
+2. Jump Jets
+3. Ferro Fibrous
+4. Ferro Fibrous
+5. Ferro Fibrous
+6. Ferro Fibrous
+1. Ferro Fibrous
+2. Ferro Fibrous
+3. Ferro Fibrous
+4. Ferro Fibrous
+5. Ferro Fibrous
+6. Roll Again
+|
+Left Leg
+1. Hip
+2. Upper Leg Actuator
+3. Lower Leg Actuator
+4. Foot Actuator
+5. Jump Jets
+6. Roll Again
+|
+|
+Right Leg
+1. Hip
+2. Upper Leg Actuator
+3. Lower Leg Actuator
+4. Foot Actuator
+5. Jump Jets
+6. Roll Again
+|

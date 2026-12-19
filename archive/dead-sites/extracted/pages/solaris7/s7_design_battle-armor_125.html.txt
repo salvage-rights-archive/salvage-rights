@@ -1,0 +1,71 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=125
+WAYBACK CAPTURE: 20061217121341
+FILE: pages/solaris7/s7_design_battle-armor_125.html
+TITLE: Argive  BA-1
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #125
+THURSDAY, JANUARY 13, 2005
+UPDATE: 1/13/2005
+549 DOWNLOADS
+Argive  BA-1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere PA(L) Humanoid |
+Designer: |
+BobCat |
+Armory: |
+Pathfinder War Works |
+|
+Faction Availability |
+|
+Ark Royal Defense Cordom |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE MAY 9, 3066 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+Overview:
+In a memo handed down from User A.V., CEO of Pathfinder War Works, he chided the long suffering Battle Armor Research Department. The BARD (as it is often called) was founded in 3053 when the company came into posession of a half destroyed suit of elemental battle armor. Over the next ten years, sucess in duplicating the suit was somewhat elusive. Somewhat being an understatement. Their efforts at copying the suit were just plain embarrassing. The memo, sent to the BARD in 3063, carried the aging Vost's usual combination of good humor and dissapointment. To duplicate the memo here would take too much space. However, one line of the memo is key to understanding how the Argive PA(L) came about.
+"Pathfinder has always been good at finding a unique niche and exploiting it. Every Great House has their Elemental knock off. Some even have two. We will not make any money flooding the market when existing units do it just as well. Take what you have and think, 'what can we do that they can't?'"
+This gave the designers pause. They were stumped for some time, until engineer Pat McCoy remembered their first prototype suit, codenamed Hamlet (since their acaronym was BARD, they named all of their projects after Shakespearean characters and plays). The Hamlet armor had been tested between 3058 and 3062. The exoskeleton had been a proof of concept suit, intended to hammer out the details of battle armor movement and structure, which they upscaled for their now cancelled Romeo suit. Then inspiration struck her. "The Poor Bloody Infantry are targets on the modern battlefield.
+A coworker, more than a little cranky after having two years of work cancelled by the higher ups, made a derogatory remark about stating the obvious. Pat continued undaunted. "Why not fix that? We still have our old Hamlet suits lying around. The armor those things carry will at least triple their life expectancy, and are way cheaper to make than the Romeo ever was. Great Houses could buy them in bulk and improve entire companies of troops for the cost of one platoon of bigger suits!"
+Thus was the old Hamlet taken out of storage and redesigned. Most of the redesign was cosmetic, to make it look like an ancient Greek Hoplite. McCoy, a fan of Homer's Iliad, named it the Argive in honor of the Greek troops who sacked Troy.
+Capabilities:
+The Argive is designed to enhance the effectiveness of standard infantryman. To accomplish this, the Argive has maximum armor for its weight. Although this is only sufficient to deflect a single machine gun round or short range missile, it is a great improvement over standard flak vests or even the experimental "heavy" infantry. Armored gloves gives the troooper sufficient dexterity to use standard infantry weapons when needed and ride Omnimechs into combat. A jump capacity of ninety meters gives the Argive maneuverability to match the majority of armored suits and compensates for its low ground speed. Its only weapon is an auto-grenade launcher attached to the right arm, which is capable of stinging heavier units and decimating unarmored infantry. It was felt that because the armored gloves allowed the Argives to use handheld weaponry, pods for anti-personnel weapons were not needed. To compensate, the suit carries an extra twenty shots for its gun, giving the Argive an extended lifespan. The remaining weight was devoted to secondary equipment that allows the suit to operate in a wide variety of combat situations. A searchlight in the left arm provides nighttime visibility. The unit has extra air stores and recyclers, allowing trooper inside to survive for twenty two hours without external air supplies. The final touch, considered an odd choice by most, is a parafoil. This was included for orbital drops, making the Argive an excellent choice for paratroopers.
+Deployment:
+Production of the Argive was scheduled to begin in late 3064. However, when a regiment of the Lyran Regulars successfully captured the planet a month before full scale production was slated to begin, the heavily pro-Victor Vost decided to suspend production until the planet was liberated. He figured that if he couldn't keep known units like the Havoc, Heron and Tian Wang out of loyalist hands, he could at least keep his prototypes secret. The Regulars were always too occupied fighting guerilla raids to ever wonder why one factory on the southern continents was dormant. Production officially began in August of 3067 and the handful of units produced before the capture of Notdam were purchased by the LAAF. This was a surprise to Comstar personel, who had been ignorant of the project until the official announcement. As yet, surprisingly few of the suits have been produced, as advice from a technician known mainly as Doc has forced the BARD to rethink the designs equipment. If these changes enhance the Argive's capabilities, those in the field will likely be recalled for refitting.
+Argive Infantry Enhancement Suits
+PA(L) Suit
+Tech Base: Inner Sphere
+Mass: 400 kg
+Cost (by squad): 1,561,500 C-Bills
+Battle Value (by squad): 32
+Chasis: 80kg
+Ground Movement: 0 kg (1 hex)
+Jump Jets: 75kg (3 hexes)
+Armor: 100 kg Standard (2 points)
+Equipment Mass(kg) Location
+Armored Glove 0 RA/LA
+Auto-Grenade Launcher 75 RA
+Autogrenade ammo (20) 5 RA
+Searchlight 5 LA
+Extended Life Support 25 Body
+Parafoil 35 Body
+Note: As I do not play CBT: RPG or Battleforce 2, I have not taken the time to make the stats for the Argive in those games yet. I will add them soon, though. |
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Doc |
+0 |
+1/13/2005 |
+|
+Everyone has this idea. While interesting, I don't think its a good suit for the common grunt. If that's what you want, I'd drop the Jump Pack and give it a 3 ground MP, which would lower the learning curve. That would require the removal of the Parafoil, but again thats something that the common grunt does not do. If this is an IS suit, extra life support only provides 10 hours, so you'd have 22 hours. I'd also add mission equipment, so that would be the kit. Extra ammo, grenades, etc... |
+|

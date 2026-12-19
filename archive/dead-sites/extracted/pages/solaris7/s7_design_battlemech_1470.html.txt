@@ -1,0 +1,744 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1470
+WAYBACK CAPTURE: 20050922153918
+FILE: pages/solaris7/s7_design_battlemech_1470.html
+TITLE: Hermes IV H1
+
+Hermes IV - H1 : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1470
+TUESDAY, OCTOBER 12, 2004
+UPDATE: 12/11/2004
+65 DOWNLOADS
+Hermes IV H1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+40 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Marik |
+Inner Sphere |
+|
+BATTLEROM IMAGE MARCH 3, 3060 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 280 |
+8T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+7 MP |
+Run: |
+11 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+2 |
+8 |
+Head |
+3 |
+9 |
+Center Torso |
+12 |
+18/5 |
+L/R Torso |
+10 |
+15/4 |
+L/R Arm |
+6 |
+12 |
+L/R Leg |
+10 |
+17 |
+|
+Primary |
+Battle Value: |
+1236 |
+|
+C-Bill Cost: |
+9,447,668 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+Guardian ECM |
+RT |
+2 |
+1.5 |
+1 |
+Beagle Active Probe |
+LT |
+2 |
+1.5 |
+1 |
+ER Large Laser |
+CT |
+2 |
+5 |
+1 |
+TAG |
+LA |
+1 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+|
+Totals |
+|
+15 |
+16 |
+Alpha |
+Battle Value: |
+1026 |
+|
+C-Bill Cost: |
+9,689,168 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Narc Missile Beacon |
+RA |
+2 |
+3 |
+2 |
+Ammo (Narc Missile Beacon) 6 |
+RT |
+2 |
+2 |
+1 |
+Guardian ECM |
+CT |
+2 |
+1.5 |
+1 |
+ER Large Laser |
+LT |
+2 |
+5 |
+1 |
+Beagle Active Probe |
+LT |
+2 |
+1.5 |
+3 |
+Jump Jets |
+LT |
+3 |
+1.5 |
+3 |
+Jump Jets |
+RT |
+3 |
+1.5 |
+|
+Totals |
+|
+16 |
+16 |
+Beta |
+Battle Value: |
+1237 |
+|
+C-Bill Cost: |
+9,153,668 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+ER PPC |
+LT |
+3 |
+7 |
+3 |
+Jump Jets |
+LT |
+3 |
+1.5 |
+3 |
+Jump Jets |
+RT |
+3 |
+1.5 |
+|
+Totals |
+|
+14 |
+16 |
+Gamma |
+Battle Value: |
+1070 |
+|
+C-Bill Cost: |
+9,087,604 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+ER Medium Laser |
+RA |
+2 |
+2 |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+1 |
+Guardian ECM |
+RT |
+2 |
+1.5 |
+1 |
+Jump Jets |
+RT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+1 |
+ER Medium Laser |
+CT |
+1 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+1 |
+ER Medium Laser |
+H |
+1 |
+1 |
+2 |
+ER Medium Laser |
+LT |
+2 |
+2 |
+2 |
+Double Heat Sink |
+LT |
+6 |
+2 |
+1 |
+Jump Jets |
+LT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+|
+Totals |
+|
+30 |
+16 |
+Delta |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+LRM-15 |
+LT |
+3 |
+7 |
+1 |
+Artemis IV FCS |
+LT |
+1 |
+1 |
+2 |
+Ammo (LRM-15) 8 |
+LT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+ER Small Laser |
+LA |
+1 |
+0.5 |
+|
+Totals |
+|
+10 |
+16 |
+Epsilon |
+Battle Value: |
+1099 |
+|
+C-Bill Cost: |
+8,875,418 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Light Gauss Rifle |
+RT |
+5 |
+12 |
+1 |
+Ammo (Light Gauss Rifle) 16 |
+RT |
+1 |
+1 |
+1 |
+ER Medium Laser |
+LT |
+1 |
+1 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+9 |
+16 |
+Epsilon-X |
+Battle Value: |
+1004 |
+|
+C-Bill Cost: |
+9,082,354 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Medium Laser |
+RA |
+1 |
+1 |
+1 |
+LB 10-X AC |
+RT |
+6 |
+11 |
+2 |
+Ammo (LB 10-X AC) 10 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+ER Small Laser |
+LT |
+1 |
+0.5 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+12 |
+16 |
+Desperado |
+Battle Value: |
+942 |
+|
+C-Bill Cost: |
+9,215,354 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+ER Small Laser |
+CT |
+1 |
+0.5 |
+1 |
+SRM-6 |
+LT |
+2 |
+3 |
+1 |
+Artemis IV FCS |
+LT |
+1 |
+1 |
+2 |
+Ammo (SRM-6) 15 |
+LT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+SRM-6 |
+LA |
+2 |
+3 |
+1 |
+Artemis IV FCS |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+12 |
+16 |
+Tsuchi |
+Battle Value: |
+1156 |
+|
+C-Bill Cost: |
+8,856,168 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+1 |
+ER PPC |
+LT |
+3 |
+7 |
+2 |
+Double Heat Sink |
+LT |
+6 |
+2 |
+|
+Totals |
+|
+17 |
+16 |
+Kanashiki |
+Battle Value: |
+954 |
+|
+C-Bill Cost: |
+8,921,354 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Pulse Laser |
+RA |
+2 |
+7 |
+1 |
+Guardian ECM |
+CT |
+2 |
+1.5 |
+1 |
+Large Pulse Laser |
+LT |
+2 |
+7 |
+1 |
+ER Small Laser |
+LA |
+1 |
+0.5 |
+|
+Totals |
+|
+7 |
+16 |
+Rose Knight |
+Battle Value: |
+1061 |
+|
+C-Bill Cost: |
+8,474,668 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+Large Laser |
+CT |
+2 |
+5 |
+1 |
+Large Laser |
+LT |
+2 |
+5 |
+|
+Totals |
+|
+9 |
+16 |
+|
+Overview: |
+When the 1st Marik Militia received a lance of Owens OmniMechs from the Combine they
+quickly became enamoured with the speed and versatility of the design. On Colonel
+Rashpurtey's recommendation, Irian attempted to license the design from Luthien Armour
+Works.
+However this did not come to be as the LCCC had already planned to task Irian to create
+the next member of the venerable Hermes line, a new Omni that would fill the same role as
+the Owens.
+Though it was early on decided by the LCCC to include an XL-engine for a maximized
+payload, the design team debated the best weight to speed-ratio at length.
+Wishing to avoid an undergunned 'Mech like the Owens as well as a too slow
+Phoenix-Hawk-ish creation, they eventually arrived at the same specs as the original Hermes
+II; 40 tons with a top speed of roughly 120 kph. The designers felt that this would allow
+it to be a quick scout while still carrying a respectable weapons array.
+Eight tons of standard armour coat the Hermes IV. Due to the inclusion of Endo-Steel
+armour, it was not possible to use bulky Ferro-Fibrous armour. This was good news to the
+weapon pod designers, not having to worry about making angled armour to fit on the pods and
+the target 'Mechs.
+Irian included six configurations with the first edition of this readout; two recon
+loadouts, two for general combat and two for fire support. As always, pilots have later on
+experimented with the 'Mech, and some of these custom variations have been included with
+this revised version.
+|
+Configuration / Variants: |
+The first scout config includes an extensive electronics package with its active probe,
+ECM-suite and the target acquisitioning gear.
+Twin ER Large Lasers cooled by twelve double heatsinks provide a good ranged bite,
+allowing this config to be useful during combat while staying away from enemy medium- and
+short-range fire.
+The Alpha config has only half of this firepower, but carries a Narc launcher in place
+of the TAG. As one has to get somewhat close to an enemy to use the pod launcher, six
+jumpjets have been fitted to allow the Hermes to swiftly withdraw to cover after firing the
+Narc pod.
+Both scout configs carry the ECM and probe units essential to a modern recon 'Mech. In
+addition, they carry means to greatly enhance friendly LRM-fire, coming well in hand when
+the League's new specialized missiles are used.
+Beta and Gamma are the general combat configurations, using jumpjets for excellent
+agility.The Beta mounts an ER PPC and a Large Laser, offering good long- and medium-range
+firepower. However, with only 11 double heatsinks its cooling system is somewhat strained
+when firing both weapons and moving at flank speed.
+The Gamma version was envisioned as a guerrilla fighter. With jump range of 210 metres
+and six ER Medium Lasers it has the shortest range of all Hermes IV variants, but does have
+the mobility to move in and use it. In addition, an ECM suite will hopefully shield its
+manoeuvring from enemy eyes.
+15 double heatsinks were necessary to keep this config cool when running and firing,
+but jumping and alpha-striking will result in reduced reactor efficiency for a short period
+of time.
+Delta config is the first of the two fire support loadouts. With an ER Large Laser and
+an LRM-15 launcher, it is a mobile and adept support design. The launcher is tied to an
+Artemis IV FCS (replaced by ammo if special LRM munitions are being used) and feeds on two
+ton of ammunition encased in cellular storage.
+Compared to the Delta, the Epsilon's long-range damage profile does seem pitiful.
+However, the Light Gauss Rifle's extreme range has proven to be useful for Marik units on
+several occasions. Still, it remains a much less used config.
+Depending on the impending mission, either one ton of ammo and 3 ER Medium Lasers or
+two of each are mounted on the Hermes.
+A subvariant of Epsilon has recently been developed, one that replaces the LGR with an
+LB 10-X autocannon with two tons of ammo and CASE, along with twin ERMLs and an ERSL.
+This version commonly waits for any opportunities to open up before it sweeps in with
+its cluster munitions to exploit any rends in the armor of enemy units and reach their
+internals.
+Critical-seeking is also the role of another custom, the "Desperado". Using an ER Large
+Laser during the initial clashes, but once friendly forces have softened up the enemy it
+rushes in - a bit closer than the Epsilon LB-X - and opens up with twin SRM-6 launchers,
+both augmented with Artemis IV.
+It has become popular a number of gung-ho pilots, but the frailness of the Hermes IV is
+rather ill suited for such dirty close-range work.
+Two other customs that have become popular are the "Tsuchi" and "Kanashiki" - Hammer and
+Anvil. Two configs using somewhat different means to reach the same ends that the designs
+named so were supposed to.
+While the (ill named, as many would say) Hammer used a somewhat weak missile attack,
+the Tsuchi fields an ER PPC and an ER Large Laser for a ranged punch more befitting the
+name.
+Initially the Tsuchi used twin regular PPCs, 10 double heatsinks and two Medium
+Lasers to emulate the original Warhammer, but the two ER large weapons along with 4 double
+heatsinks provided an even more heat efficient solution with better range and short-range
+firepower, only suffering a slight damage reduction.
+The Kanashiki fields a very similar loadout to some of the Anvil variants. Twin Large
+Pulselasers and an ER Small Laser provide devastatingly accurate short-range firepower
+while an ECM suite helps veiling the approach of this close-range config.
+These two configs have proven to work well together against 'Mechs of similar size,
+especially with one of the critical-seeking configurations in addition. However, the Hermes
+IV is too lightly armoured to go up against the heavier opponents that the Hammer/Anvil
+team were designed for, and it is expected that the LCCC will request Gibson Federated to
+redesign the Anvil/Hammer team for higher combat efficiency.
+The last of the custom configs included here is the Knight of the Rose created by Simia
+Landro, a warrior in the Knights of The Inner Sphere. After receiving a Hermes IV to
+replace her upgraded Hermes III (damaged beyond salvage), it was an easy choice for her to
+fit three Large Lasers and 11 double heatsinks on the design.
+An excellent medium-range fighter, it has performed well for Landro in many duels on
+the battlefield and in the simulator alike. |
+Deployment: |
+Designed simultaneously with the Diomedes, the Hermes IV was slightly delayed and entered
+production one year later. However, it is created in larger numbers due to the Hermes II
+line on Irian as well as the one on Shiro III having been converted to produce the Hermes
+IV. As Irian already were well familiar with Omnimechs through the Blackjack Omni and the
+Diomedes, this process went very smoothly.
+Currently, only units with the Omnipod supply system already established are receiving
+the Hermes IV. Unfortunately this has led to bad blood between units as some have large
+numbers of Perseus, Diomedes and Hermes IV OmniMechs while other units - perhaps with equal
+or even better status - have few or none so far. The Logistics corps have recently received
+extended funding to remedy the situation and allow for more units to be able to keep
+OmniMechs operational during extended campaigns. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Lycaon |
+0 |
+10/12/2004 |
+|
+Man im finding myself a little jelous, great scout omni and can still hold it own in a fight extremely well. I really like this design... i think i need to go before i turn green :p |
+Warhawk |
+0 |
+10/12/2004 |
+|
+An impressive upgrade of the Hermes into an Omni and excellent fluff. The only thing that I can say wrong is that the Primary just doesn't feel like the original Hermes without having the Flamer. Otherwise an impressive amount of pod space available for such a light 'Mech. |
+Ice Hellion |
+0 |
+10/12/2004 |
+|
+I never really thought of the Hermes as an Omni but this impressive work was nicely done and fluffed (I guess people from House Marik should get better teaching in logistics). And furthermore, it as my favorite speed (another good point).
+Good work |
+|

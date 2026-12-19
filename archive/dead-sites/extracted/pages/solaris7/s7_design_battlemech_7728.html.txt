@@ -1,0 +1,175 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7728
+WAYBACK CAPTURE: 20071014041508
+FILE: pages/solaris7/s7_design_battlemech_7728.html
+TITLE: Tokoloshe TOK-1S
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7728
+SATURDAY, JANUARY 13, 2007
+UPDATE: 1/13/2007
+66 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7728]
+|
+Tokoloshe TOK-1S |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Magnusson |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MARCH 5, 3067 |
+** FOR MI2 USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 245 |
+12T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+7 MP |
+Run: |
+11 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+11 [22] |
+1T |
+|
+9 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+3.5 |
+7.5 |
+Head |
+3 |
+9 |
+Center Torso |
+11 |
+15/7 |
+L/R Torso |
+8 |
+10/6 |
+L/R Arm |
+6 |
+12 |
+L/R Leg |
+8 |
+16 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Laser |
+LA |
+2 |
+5 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+1 |
+ER Small Laser |
+H |
+1 |
+0.5 |
+1 |
+ER Small Laser |
+RA |
+1 |
+0.5 |
+1 |
+LRM-5 |
+CT |
+1 |
+2 |
+1 |
+Ammo (LRM-5) 24 |
+RT |
+1 |
+1 |
+1 |
+Ammo (LRM-5) 24 |
+LT |
+1 |
+1 |
+|
+Totals |
+|
+8 |
+11 |
+|
+Overview: |
+The Tokoloshe is a Heavy scout/ light assault 35 tonner mech meant to support slower mechs of the sort. it is slow for a light mech but extremely armed. |
+Capabilities: |
+the tokoloshe's speed allows t to get there with arnament that suits a medium mech. |
+Configuration / Variants: |
+the only known variant is the tok-1s a new design is being fielded |
+Battle History: |
+it is just being deployed at the moment. |
+Deployment: |
+only in use with ryuken yon |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Toodles |
+0 |
+1/13/2007 |
+|
+hmm im just waiting for my version of hmp to arrive before i make the actual stats |
+Ice Hellion |
+0 |
+1/13/2007 |
+|
+This 'Mech is a bit too heavy for its own good (unless it carries a XL engine). Also it carries too much ammo for the LRM-5.
+I would increase its weight to 40 tons, decrease the speed to 6/9 and drop one ton of ammo.
+I have also troubles with the weapon in the RA: an ER Small Laser seems a bit small for the big gun you have there. |
+|

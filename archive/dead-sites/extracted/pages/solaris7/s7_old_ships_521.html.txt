@@ -1,0 +1,123 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=521
+WAYBACK CAPTURE: 20000711232542
+FILE: pages/solaris7/s7_old_ships_521.html
+TITLE: malatari Class Dropship
+
+malatari Class Dropship
+Designer: e-mail-removed
+Tech: Clan
+Introduced: 2890
+Mass: 4000 tons
+Length: 70 meters
+Width: 50 meters
+Height: 130 meters
+Fuel: 560 tons
+Tons/Burn-day: 1,28
+Station-keeping thrust: 5
+Heat Sinks: 100
+Structural Integrity: 9
+Armor
+Fore: 15
+Fore-Sides: 14
+Aft-Sides: 14
+Aft: 12
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+UltraAC |
+10 |
+4 |
+8 |
+12 |
+n/a |
+n/a |
+Aft |
+NGauss |
+- |
+- |
+- |
+- |
+- |
+- |
+FL |
+Barracuda |
+- |
+- |
+- |
+- |
+- |
+- |
+FR |
+Barracuda |
+- |
+- |
+- |
+- |
+- |
+- |
+LBS |
+NL |
+- |
+- |
+- |
+- |
+- |
+- |
+RBS |
+Laser |
+25 |
+- |
+- |
+- |
+- |
+- |
+RBS |
+NL |
+- |
+- |
+- |
+- |
+- |
+- |
+Cargo: 1000 tons
+Bay 1:
+N/A
+(1a)
+2
+Door(s)
+Bay 2:
+Cargo
+(2a)
+4 Door(s)
+Bay 3:
+Passenger Quarters
+(3a)
+4 Door(s)
+Escape Pods: 1
+Life Boats: 2
+Crew: 24
+Armament
+ppc+(4),lrm30(12),sturm(24)
+Notes: DOCKING BAY 1A 350 TONS.THE COREL DRAFT
+IS A GROUP LIVING IN THE DROPSHIP
+(MISSIG PEOPLE).
+DOCKING BAY 2A 350 TONS CARGO 10
+PPC+,20 STURM,12LRM30,WITH 4 ENGINER
+(1ROOM).
+DOCKING BAY 3A: CONTROL ROOM THIS IS
+THE ROON OF DESITION FINAL THE
+SANCTUARY OF LEADER OF FLOTE.
+History: LOST IN THE SPACE CREATED FOR
+CORPORATION CORMASKI INC IN THE 2800
+IN MASS FOR PREPARRING IN THE BATLE WHIT
+HOUSE STEINER/DAVION.YOUR CREATOR
+ENGINER IN CHIEF EDDY HIDDE.
+MI E-MAIL IS e-mail-removed

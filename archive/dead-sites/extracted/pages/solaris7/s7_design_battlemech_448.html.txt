@@ -1,0 +1,224 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=448
+WAYBACK CAPTURE: 20050907145921
+FILE: pages/solaris7/s7_design_battlemech_448.html
+TITLE: Sagittaire C SGT-11C
+
+Sagittaire C - SGT-11C : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #448
+THURSDAY, MARCH 27, 2003
+UPDATE: 10/30/2004
+312 DOWNLOADS
+Sagittaire C SGT-11C |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Biped |
+Tonnage: |
+95 Tons |
+Designer: |
+Cypher Himura |
+Armory: |
+Apharmd Industries |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE DECEMBER 28, 3067 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 285 |
+16.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+3 MP |
+C Double Heat Sinks: |
+24 [48] |
+14T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+C Endo-Steel |
+Standard |
+Tons |
+5 |
+18.5 |
+Head |
+3 |
+9 |
+Center Torso |
+30 |
+45/15 |
+L/R Torso |
+20 |
+30/10 |
+L/R Arm |
+16 |
+32 |
+L/R Leg |
+20 |
+40 |
+|
+Standard |
+Battle Value: |
+3131 |
+|
+C-Bill Cost: |
+9,988,875 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+3 |
+C Double Heat Sink |
+LA |
+6 |
+3 |
+1 |
+C ER Large Laser |
+LA |
+1 |
+4 |
+1 |
+C Medium Pulse Laser |
+LA |
+1 |
+2 |
+5 |
+C Double Heat Sink |
+LT |
+10 |
+5 |
+1 |
+C ER PPC |
+LT |
+2 |
+6 |
+1 |
+Jump Jets |
+LL |
+1 |
+2 |
+1 |
+Jump Jets |
+CT |
+1 |
+2 |
+3 |
+C Double Heat Sink |
+RA |
+6 |
+3 |
+1 |
+C ER Large Laser |
+RA |
+1 |
+4 |
+1 |
+C Medium Pulse Laser |
+RA |
+1 |
+2 |
+1 |
+C Double Heat Sink |
+RT |
+2 |
+1 |
+1 |
+C Targeting Computer |
+RT |
+5 |
+5 |
+1 |
+C Double Heat Sink |
+RT |
+2 |
+1 |
+3 |
+C Medium Pulse Laser |
+RT |
+3 |
+6 |
+1 |
+Jump Jets |
+RL |
+1 |
+2 |
+|
+Totals |
+|
+50 |
+35 |
+|
+Overview: |
+Although the Sagittaire saw production in mid-3063, Robinson's semi-isolationist policies with regard to the civil war kept the design out of the general militaries until much later. As the civil war progressed, however, the fighting took a nasty, personal turn for the worst.
+MechWarriors began to demand machines that were superior at point-blank range, whether for fighting in narrow city streets or for brawls on the open no-man's-land between cities. The Sagittaire was just such a design.
+By late 3064, A.I. had acquired one such machine and began a series of exhaustive trials, which ended in December 3064. Results show that the sheer lack of range on the inferior pulse lasers made the Sagittaire a walking target instead of a feared assault mech.
+Cypher, on a whim, decided to use the last of his currently dwindling Clan supplies to construct a improved and superior version of the mech, adding the completed machine to his personal collection of Clan grade mechs.
+|
+Capabilities: |
+The first matter on hand was to remount the all rear pointed weapons to the front, so as to increase firepower and replace the inferior IS weaponry with the lighter and more efficent Clan grade ones.
+The Magna 600P lasers were replaced by the more common Kolibri Delta series of medium pulse lasers, 3 of which are mounted on a turret like structure, thereby providing it with a wider arc of fire. The 2 Magna 900P pulse lasers were replaced with 2 Series 7W extended range large lasers to provide more of a long range punch, which was sorely lacking in the SGT-8R. Naturally, the Defiance 1001 PPC was replaced with a Clan Mk XVII, provide the Sagittaire C with the ability to head cap targets as well as lay some serious pain.
+Using the mass spared from the weaponry, Cypher was able to mount a Heavy Force 285 standard engine, instead of a more vulnerable extra light version, to power the laser heavy Sagittaire C. Which naturally kept production costs down so low that it was comparable to that of a circa 3025 Atlas, as well as making the mech harder to take down.
+The use of the above standard engine also freed up enough space to mount a clan grade targetting computer, which in turn resulted in a higher rate of accuracy for the medium pulse lasers. As a result, the heavily armored 11C, like the 8R, is still able to leap around and still hold an edge against most other BattleMechs. But when on terra firma or its equivalent, the 11C is devastating, no thanks to its superior weaponry and targetting system.
+In order to compensate for the high heat output of such a energy weapon dependent based armament, some 24 double strength freezers were mounted about to help control the mech's internal temperature, thus allowing the SGT-11C to operate at a optimum level, without fear of the heat overwhelming the delicate systems.
+|
+Configuration / Variants: |
+Given the rarity of the availability of Clan tech, it is highly unlikely that Apharmd Ind will ever mass produce the machine. Hence there are no plans to manufacture or even create any variants at all.
+|
+Battle History: |
+So far, the sole prototype in existance is undergoing combat trials to evaluate its effectivenes in battle and all seems to be going rather well at the moment.
+|
+Deployment: |
+The sole prototype is housed in a private mechbay under Apharmd Ind's massive facility. Naturally, this being one of the mechs in the private collection of the CEO, no expense has been spared to ensure its security.
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Lars |
+0 |
+12/12/2003 |
+|
+I don't remember but, did the original have an XL?
+If it did thats really cool how you dumped it while making the weapons much better all at the same time. |
+acepilot_100 |
+0 |
+3/27/2003 |
+|
+Hmm... what's up? I'm reading 5 tons of free tonnage on my Drawing Board...
+But yes. One of the evilest mechs on S7 is back with a vengeance =) |
+Saint AJ |
+0 |
+3/27/2003 |
+|
+evil...it's just evil... |
+|

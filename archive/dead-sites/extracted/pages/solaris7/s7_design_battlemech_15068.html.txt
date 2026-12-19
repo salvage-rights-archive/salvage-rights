@@ -1,0 +1,91 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=15068
+WAYBACK CAPTURE: 20110726090306
+FILE: pages/solaris7/s7_design_battlemech_15068.html
+TITLE: Helios HEL-5D
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15068
+MONDAY, APRIL 18, 2011
+108 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15068 ]
+Helios HEL-5D
+Level: Custom Level 2 / 3058
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 60 Tons
+Designer: JadeWolf
+Armory: Developement Archive
+Helios HEL-5D
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3070 |
+Earliest Production Year: | 3068 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 240 Fusion Engine |
+Cruising Speed: | 43,2 km/h |
+Maximum Speed: | 64,8 km/h |
+Jump Jets: | Unknown |
+Jump Capacity: | 120 meters |
+Armor: | Unknown Standard Armor w/ CASE |
+Armament: |
+1 ER PPC |
+2 ER Medium Lasers |
+2 MML-5s |
+1 Guardian ECM Suite |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+A variant of the Helios. It is a bit less ammo dependant, though the firepower is also a bit lower. Tactical abilities have been improved. All in all it could be an alternative in its role as bodyguard, though the price tag is higher...
+Technology Base: | Inner Sphere | 60,00 tons |
+Chassis Config: | Biped | Cost: | 6.027.200 C-Bills |
+BV2: | 1.593 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 3,00 |
+Internal Locations: 1 HD, 2 CT, 4 LT, 2 RT, 1 LA, 2 LL, 2 RL |
+Engine: | 240 | Fusion Engine | 11,50 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 4 Standard |
+Jump Jet Locations: 2 LT, 2 RT | 4,00 |
+Heat Sinks: | 14 (28) - Double (9 in engine) | 4,00 |
+Heat Sink Locations: 1 RT, 2 LA, 2 RA |
+Gyro: | Standard | 3,00 |
+Cockpit: | Standard | 3,00 |
+Actuators: L: SH+UA+LA    R: SH+UA+LA |
+Armor: | 200 points - Standard Armor | 12,50 |
+CASE Locations: 1 LT | 0,50 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 20 | 31 |
+Center Torso (rear): | | 8 |
+R/L Torso: | 14 | 21 |
+R/L Torso (rear): | | 7 |
+R/L Arm: | 10 | 20 |
+R/L Leg: | 14 | 28 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Guardian ECM Suite | RT | 0 | 2 | 1,50 |
+MML-5 | RT | 3 | 3 | 3,00 |
+MML-5 | LT | 3 | 3 | 3,00 |
+ER PPC | RA | 15 | 3 | 7,00 |
+2 ER Medium Lasers | LA | 10 | 2 | 2,00 |
+@MML-5 (LRM) (24) | LT | -- | 1 | 1,00 |
+@MML-5 (SRM) (20) | LT | -- | 1 | 1,00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 7 | Points: 16 |
+4j | 3 | 3 | 2 | 0 | 3 | 0 | Structure: 5 | |
+Special Abilities: ECM, CASE, SRCH, ES, SOA, IF 1 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+4/19/2011
+jadedtoxicpixie
+Nice - even without the punch of the Gauss, I think I prefer this version! Much better staying power, makes it a real grinder.
+4/19/2011
+Ice Hellion
+Able to perform for longer periods of time its job.
+An interesting variant over the 4A.

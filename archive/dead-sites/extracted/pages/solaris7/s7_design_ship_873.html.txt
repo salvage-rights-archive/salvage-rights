@@ -1,0 +1,405 @@
+SOURCE: http://www.solaris7.com/TRO/Spaceship/ShipInfo.asp?ID=873
+WAYBACK CAPTURE: 20071013073837
+FILE: pages/solaris7/s7_design_ship_873.html
+TITLE: Mandrake Class Light Cruiser
+
+Checking for Mandrake_Class_Light_Cruiser873.hma
+Checking for 873.hma
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #873
+TUESDAY, JANUARY 16, 2007
+149 DOWNLOADS
+Mandrake Class Light Cruiser  |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Warship |
+Tonnage: |
+620,000 Tons |
+Designer: |
+Kit |
+Armory: |
+Custom Naval TRO |
+Mandrake Class Light Cruiser HMA (Heavy Metal Aero) File |
+Faction Availability |
+|
+House Marik |
+Inner Sphere |
+|
+Star League |
+Star League |
+|
+BATTLEROM IMAGE NOVEMBER 24, 2375 |
+** FOR LOKI USE ONLY ** |
+|
+|
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Mandrake Light Cruiser |
+Tech: |
+Inner Sphere / 2375 |
+Vessel Type: |
+WarShip |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+620,000 tons |
+Inner Sphere / 2375: |
+L2 Standard |
+K-F Drive System: |
+KF King I |
+Length: |
+682 meters |
+Sail Diameter: |
+1,068 meters |
+Power Plant: |
+Generic Standard
+|
+Safe Thrust: |
+3 |
+Maximum Thrust: |
+5 |
+Armor Type: |
+Kallon AeroWeave Standard |
+Armament:
+16 Barracuda
+4 NAC/10
+12 NAC/30
+12 NAC/35
+Manufacturer:    Kallon Industries, Free Worlds Defence Industries
+Communications System:    Kallon Secure Net
+Targeting & Tracking System: Maxell TA55
+Overview:
+The Mandrake Light Cruiser was an early development by Free Worlds League.   Several factors spurred development along, but the two most importain were the mounting tensions between all of the Houses of Inner Sphere and the launching of the first Aegis Heavy Cruiser in 2372.   Funding for the project was approved by the Parliament almost exactly 48 hours after the launch of the Aegis Heavy Cruiser, and the project was code named Second Sight.
+Project Second Sight was billed with producing a 'Economic and reliable warship that was faster than the Aegis without any compromise in armor or firepower.'   A massive clandestine effort was launched to try to steal the design plans of the Aegis Heavy Cruiser to aid in this endevor, producing only partial success.
+Capabilities:
+Despite the fact that the Free Worlds League was unable to steal the plans for the Aegis Heavy Cruiser they did manage to learn a number of details about its capabilities.   Figuring that the Aegis was 'the way things were done' what they learned about the new heavy cruiser was used as a basis for their own lighter cruiser.
+Because the Aegis Heavy Cruiser was able to accelerate at a mere 1G, the designers of the Mandrake determined that an acceleration of 1.5G's would be sufficent to provide their design with superior mobility.   This would require a large 111,600 ton engine, much larger than that used by the Aegis, and in order to keep costs down the decision was made to accept a lowest bid and take a generic engine build; something that would haunt early Mandrake Cruisers.
+As with many ships of its time the Mandrake mounts absoutely no anti-fighter point defenses, instead carrying an array heavy Naval Autocannons.   These weapons were arranged in a pattern that clearly favors broadside exchanges, leaving only light weapons on the nose and aft of the craft.   While there was some care taken to spread the weapons across the different firing arcs more completely, providing a greater weapon coverage area, this did result is a slightly narrowed area where the ship's full broadside could be released.   In order to defend against fighters the Mandrake was able to field a reinforced squadron of fighters.
+Armor for the Mandrake is unusually thick for such an early era ship.   The decision was made to make use of standard armored plates in order to speed construction by avoiding more costly materials.   As a result of this the Mandrake mounts just over 900 tons of armor, yet has protection that is just equivilant of the Aegis which made use of Improved Ferro-Aluminum.
+The one area where the Mandrake cannot hold a candle to the larger Aegis Heavy Cruiser was in the area of cargo space.   Because of the room required for its massive engine the Mandrake can only carry about half the cargo of an Aegis Cruiser.
+Deployment
+The Mandrake, the class's namesake, completed its final shakedown and was offically launched in late 2375.   Despite the significance of the event the NIA, the Free Worlds League's orrignal intellegence orgnization that would be replaced by SAFE, had successfully hide the nature of the Second Sight project from the public eye.   This included the launch of the Mandrake which was witnessed only by a few key members of Parliament and the Marik family.
+Efforts to keep the existance of the new Mandrake Light Cruiser from the other houses had mixed results.   A sudden increase in the Marik AeroSpace budget with the ambiguous goal of 'refitting current bases as necessary for future operations' led the other nations to the conclusion that the Free Worlds League had developed some sort of new space craft, although what was not clear.
+By 2398 at least six of the light cruisers had been produced.   Four of these, including the Mandrake, were within striking distance of the Capallen Confederation when the Chancellor declared war on the Free Worlds League.   The three cruisers saw intense action at this time, openly confronting the Capallens in Peter Marik's drive for Sian.   These were the first confrontations that the Mandrake class cruisers fought in, and they proved formidable indeed.
+During the Drive to Sian the other two light cruisers were occupied delaying the Lyrans advances.   The warships preformed well in this capacity, patrolling key worlds in Marik space and launching the odd preemptive attack to destroy enemy naval assets as they formed up near a jump point.   They also proved instremental in the capture of Rochelle, being sent to jump into other systems as a distraction, drawing off Lyran naval assets from the real target.
+Despite the success of the design there were several flaws revealed during the initial exchanges in the Age of War.   First discovered was that certain sections of the large ships had been rivoted together, and if the warships suffered a significant impact these rivots had a tendancy to pop and become deadly projectiles.   This problem was solved during the realitive peace between 2418 and 2420, with the rivots being replaced with weldings that became standard in all later Mandrake Light Cruisers.
+A much larger flaw was revealed in 2427 during the campaign to retake Bolan and Kamenz from the Lyrans.   During a standard resupply trip back to a Marik Starbase the Mandrake, namesake of its class, suffered a cataclysmic failure just one week from its destination.   There was hardly time to send a destress signal, much less abandon ship.   The few who witnessed the event said that the warship seemed fine, then suddenly a shudder ran through the entire frame just before a fire errupted out of the port side.
+The warship, which had recently celebrated half a century of service, had reported intermitant drive trouble so the first suspect was the ship's engine.   When a manned investigation crew made its way into wreckage this was confirmed.   A critical valve had failed and the resulting spike in pressure ruptured open the Mandrake's engine.   Intense heat poured through the ship's second deck, nearly gutting the proud warship, before burning a hole in the side of the hull roughly thirty seconds later.   Dammage was so extensive that when the hull was breached the entire ship suffered an explosive decompression, venting all of its atmosphere into space within 2 minutes.
+As a result of this failure all remaining Mandrake Light Cruisers (approximately 16) were recalled and their drive systems inspected.   Each one of them was found to have the same flaw in their design, requiring a costly and difficult overhaul to make them safe once more.   Furious, Terrance Marik convinced Parliament to force the firm which had produced the engine to pay for the cost of overhauling the remaining light cruisers.   Parliament agreed and a bill was passed which ultimately drove the company out of business due to massive proffit losses.
+As a result of the refits most of the Mandrake class cruisers were not available again until 2439, just in time to participate in the renewed drive to retake Kamenz and Bolan in 2441.   They then remained on a patrol of the Lyran fronteir until the end of the war, with another 3 of their number destroyed in the fighting to blunt the Lyran advance to Alula Australis.
+The remaining 13 Mandrake Light Cruisers were leased to the SDLF in order to help fulfill House Marik's obligations created by Directive 22 and as an excuse to replace the aging design which was by then nearing 200 years old.   The remaining Mandrake Light Cruisers were lost when redeployed by the SDLF in an attempt to peirce the heavily mined Hyades Nebula.
+Class/Model/Name: |
+Mandrake Light Cruiser |
+Mass: |
+620,000 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+Standard |
+111,600.00 |
+K-F Hyperdrive: |
+Compact (Integrity = 13) |
+280,550.00 |
+Jump Sail: |
+(Integrity = 4) |
+61.00 |
+Structural Integrity: |
+75 |
+46,500.00 |
+Safe Thrust: |
+3 |
+|
+Maximum Thrust: |
+5 |
+|
+Heat Sinks: |
+1,460 Single |
+943.00 |
+Fuel & Fuel Pumps: |
+|
+7,114.00 |
+Bridge & Controls: |
+|
+1,550.00 |
+Food & Water: |
+(180 days supply) |
+289.00 |
+Armor Factor: |
+420 Standard |
+929.00 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Capital Scale) |
+|
+|
+|
+|
+|
+Fore: |
+|
+70 |
+|
+|
+|
+|
+|
+Fore Left / Right: |
+70 / 70 |
+|
+|
+|
+|
+|
+Aft Left / Right: |
+|
+70 / 70 |
+|
+|
+|
+|
+|
+Aft: |
+|
+70 |
+|
+|
+|
+|
+Equipment & Options: |
+|
+|
+|
+|
+|
+|
+|
+Cargo: |
+|
+|
+Bay 1: |
+Cargo (1) with 1 door |
+40,831.00 |
+Bay 2: |
+Fighters (12) with 6 doors |
+1,800.00 |
+|
+|
+|
+DropShip Capacity: |
+2 Docking Hardpoints |
+2,000 |
+Grav Decks: |
+|
+|
+Grav Decks #1 - 2: |
+(90-meter diameter) |
+100 |
+Life Boats: |
+15 (7 tons each) |
+105 |
+Escape Pods: |
+20 (7 tons each) |
+140 |
+Crew and Passengers: |
+|
+|
+50 Officers (43 minimum) |
+|
+0.00 |
+169 Crew (119 minimum) |
+|
+0.00 |
+50 Gunners (44 minimum) |
+|
+0.00 |
+28 Marines |
+|
+0.00 |
+24 Bay Personnel |
+|
+0.00 |
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+2 Barracuda(20 msls) |
+Nose |
+4 |
+4 |
+4 |
+4 |
+20 |
+780.00 |
+2 NAC/10(20 rounds) |
+Nose |
+20 |
+20 |
+20 |
+-- |
+60 |
+4,004.00 |
+2 Barracuda(20 msls) |
+FL/R |
+4 |
+4 |
+4 |
+4 |
+40 |
+1,560.00 |
+2 NAC/30(30 rounds) |
+FL/R |
+60 |
+60 |
+60 |
+-- |
+400 |
+14,048.00 |
+2 NAC/35(30 rounds) |
+FL/R |
+70 |
+70 |
+-- |
+-- |
+480 |
+16,060.00 |
+2 Barracuda(20 msls) |
+L/RBS |
+4 |
+4 |
+4 |
+4 |
+40 |
+1,560.00 |
+2 NAC/30(30 rounds) |
+L/RBS |
+60 |
+60 |
+60 |
+-- |
+400 |
+14,048.00 |
+2 NAC/35(30 rounds) |
+L/RBS |
+70 |
+70 |
+-- |
+-- |
+480 |
+16,060.00 |
+2 NAC/35(30 rounds) |
+L/RBS |
+70 |
+70 |
+-- |
+-- |
+480 |
+16,060.00 |
+2 Barracuda(20 msls) |
+AL/R |
+4 |
+4 |
+4 |
+4 |
+40 |
+1,560.00 |
+2 NAC/30(30 rounds) |
+AL/R |
+60 |
+60 |
+60 |
+-- |
+400 |
+14,048.00 |
+2 Barracuda(20 msls) |
+Aft |
+4 |
+4 |
+4 |
+4 |
+20 |
+780.00 |
+2 NAC/10(20 rounds) |
+Aft |
+20 |
+20 |
+20 |
+-- |
+60 |
+4,004.00 |
+1 Lot Spare Parts (3.00%) |
+|
+|
+|
+|
+|
+|
+18,600.00 |
+TOTALS: |
+|
+|
+|
+|
+|
+2,920 |
+620,000.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+3,991,988,512 C-Bills |
+Battle Value: |
+119,794 |
+Cost per BV: |
+33,323.78 |
+Weapon Value: |
+51,091 (Ratio = .43) |
+Damage Factors:     |
+SRDmg = 3,918; MRDmg = 3,918; LRDmg = 3,108; ERDmg = 644 |
+Maintenance Point Value:     |
+MPV = 392,382 (52,997 Structure, 155,705 Life Support, 183,680 Weapons) |
+Support Points: |
+SP = 307,572 (78% of MPV) |
+BattleForce2: |
+(Not applicable) |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Knightmare |
+0 |
+1/17/2007 |
+|
+A good read. The fluff was well put together, although the rivet issue seemed a bit excessive. The spare parts could be upped to AT2r standard, but that's minor. Well done.
+cheers |
+Kit |
+0 |
+1/16/2007 |
+|
+Worked really hard on this, part of a project to force myself to try something new. Since I am not exactly well versed in the history of House Marik and the FWL this seemed like a good place to start. My first extremely serious attempt at something that should fit into House Marik during the Age of War. |
+|

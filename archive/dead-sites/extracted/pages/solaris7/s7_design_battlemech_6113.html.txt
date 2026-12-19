@@ -1,0 +1,386 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6113
+WAYBACK CAPTURE: 20071013122135
+FILE: pages/solaris7/s7_design_battlemech_6113.html
+TITLE: Vaquero VU-R1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #6113
+MONDAY, MAY 08, 2006
+UPDATE: 5/12/2006
+218 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6113]
+|
+Vaquero VU-R1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+truegrit |
+Armory: |
+ViMH Designs |
+|
+Faction Availability |
+|
+Taurian Concordat |
+Periphery |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MARCH 5, 3065 |
+** FOR MI2 USE ONLY ** |
+|
+|
+Overview:
+After the shock and disappointment following the colonial marshals' mutiny,
+more and more commanders found the
+performance of Marshal -piloting warriors declining without
+any apparent reason. Although a relatively
+new machine, and an effective one at that, members of the Taurian armed forces
+could not help but feel a negative bias towards the eponymous 'Mech, and that
+unconscious reluctance to associate with the marshals hampered their ability
+to perform in the field. To improve matters, the Concordant decided to invest
+in the development of yet another machine, not so reluctantly though, since
+this time around they could leverage the know-how from the Capellan Confederation.
+Under an agreement similar to the one used to develop the Trinity battle armor,
+with production in the Concordant this time, the Taurian Defense Force soon
+received its first shipments of the VU-R1 Vaquero .
+Capabilities:
+A medium-class machine like the 'Mech it replaces, the Vaquero has a
+decidely more battle-oriented slant than the Marshal , as it will fill
+a less varied role. Although equipped with fully-articulated hands for peacetime
+duties, the large autocannon on its shoulder leaves no doubt as to what its designers
+had in mind. A new weapon for the Periphery, the 55 mm cannon has the capability
+of switching to rapid-fire mode, roughly doubling the amount of damage it can
+inflict. Of course, that means it can use ammunition twice as quickly. Luckily,
+the engineers have incorporated vast ammunition bins. Even at the higher rate-of-fire,
+a pilot would only expend its ammunition after five minutes of continuous fire,
+a virtual eternity on the modern battlefield. Vaquero pilots have
+the luxury of staying at range and pick at opponents, controlling the pace of the
+fight and closing only when the situation benefits them. Once
+the warrior does close in, his options expand to include twin pairs of lasers
+mounted in the 'Mech's arms. As a surprise tactic, and to give the 'Mech an additional
+long-range punch, the engineers opted to install four small rocket launchers
+into the torso. Concealed behind breakaway doors, most opponents have no idea
+that they are even there.
+No longer notable in the modern age, the Vaquero still has adequate speed
+for its size. Powered by a standard fusion engine, the engineers wanted to
+save on costs and improve survivability at the same time. Some of those cost-savings
+went into the advanced materials used for the 'Mech's frame and armor, though.
+Because of the heavy engine, the design uses both an endo steel frame and
+ferro-fibrous armor to free up tonnage for weaponry. As battle damage to these
+components tends to occur piecemeal,
+the financial drain of replacing these parts over time will not weigh as heavily
+as paying for new advanced extra-light engines.
+Deployment:
+For their efforts in the Capellan Civil War, the Concordant Jaegers had
+the honor of incorporating the first Vaqueros into their ranks. As
+production ramps up, the Taurian quartermaster command plans on spreading the
+subsequent units throughout the TDF. Meanwhile, as the second phase of the
+agreement, Taurian engineers have temporarily moved to the Capellan Confederation
+to help House Liao develop their own version.
+Variants:
+Currently, no variants exist. Reports from within the Capellan Confederation
+report that the CCAF does plan on making a few significant alterations though.
+According to the most recent intellligence, the Confederation plans on stripping
+out the rocket launchers in order to make room for the ECM necessary to mount
+a stealth armor system. A more drastic change supposedly under consideration
+is the replacement of the autocannon for an extended-range PPC and enough
+heat sinks to acommodate its operation.
+Notable Mechwarriors: Subaltern
+Otto Chen
+A veteran member of the Concordant Jaegers, Subaltern Chen
+played an important part in the fight against the Second St. Ives Lancers,
+covering crippled units as they retreated for repairs. Like many of the paricipants
+of that engagement, Chen received the Standard of Taurus, but for his actions,
+he got one more prize, a newly-minted Vaquero . Since then, he has
+worked with the quartermaster to customize his 'Mech, True Grit , to
+take advantage of Federated Suns salvage. Swapping the ultra autocannon and
+rocket launchers for a large-bore standard cannon, Chen can now take to the
+field with 2 tons of specialized ammunition, trading staying power for lethality.
+Type: VU-R1 Vaquero |
+|
+|
+|
+Technology Base: Inner Sphere |
+|
+|
+|
+Movement Type: Biped |
+|
+|
+|
+Tonnage: 55 |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+|
+|
+|
+Mass
+|
+Internal Structure: |
+|
+Endo Steel
+|
+|
+3
+|
+Engine: |
+|
+|
+275
+|
+|
+15.5
+|
+Walking MP: |
+|
+5
+|
+|
+|
+Running MP: |
+|
+8
+|
+|
+|
+Jumping MP: |
+|
+0
+|
+|
+|
+Heat Sinks: |
+|
+10 [20]
+|
+|
+0
+|
+Gyro: |
+|
+|
+|
+|
+3
+|
+Cockpit: |
+|
+|
+|
+|
+3
+|
+Armor Factor: |
+|
+179
+|
+|
+10
+|
+|
+|
+|
+Internal Structure
+|
+Armor Value
+|
+|
+Head |
+|
+|
+3
+|
+9
+|
+|
+Center Torso |
+|
+18
+|
+24
+|
+|
+Center Torso (rear) |
+|
+|
+12
+|
+|
+R/L Torso |
+|
+|
+13
+|
+18/18
+|
+|
+R/L Torso (rear) |
+|
+|
+8/8
+|
+|
+R/L Arm |
+|
+|
+9
+|
+17/17
+|
+|
+R/L Leg |
+|
+|
+13
+|
+24/24
+|
+|
+|
+|
+|
+|
+|
+|
+Weapons and Ammo |
+|
+Location
+|
+|
+Tonnage
+|
+Ultra AC/5 |
+|
+|
+LT
+|
+|
+9
+|
+Medium Laser |
+|
+RA
+|
+|
+1
+|
+Pulse Laser (Medium) |
+|
+RA
+|
+|
+2
+|
+Pulse Laser (Medium) |
+|
+LA
+|
+|
+2
+|
+Medium Laser |
+|
+LA
+|
+|
+1
+|
+Rocket Launcher 10 |
+|
+CT
+|
+|
+0.5
+|
+Rocket Launcher 10 |
+|
+CT
+|
+|
+0.5
+|
+Rocket Launcher 10 |
+|
+LT
+|
+|
+0.5
+|
+Rocket Launcher 10 |
+|
+RT
+|
+|
+0.5
+|
+Ammo (Ultra AC/5) 60 |
+|
+LT
+|
+|
+3
+|
+CASE |
+|
+|
+LT
+|
+|
+0.5
+|
+|
+|
+|
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+5 |
+5/14/2006 |
+|
+The design reminds me a bit of the original Shadow Hawk but seems better (with really balanced options at each range). The story is in line with the evolution of the universe and the picture is great.
+Really good job (I can even hear it calling me to test it :P). |
+Knightmare |
+5 |
+5/12/2006 |
+|
+Well written, well designed, much better than the Colonial Marshall. Still, I'd love to read some information about this machine's battle history in addtion to the excellent description.
+Well done my friend. Great Work.
+cheers |
+Warhawk |
+5 |
+5/8/2006 |
+|
+Far better than the Marshall that it's intended to replace. The ammo stores for the Ultra cannon is phonemenal and like Gauntlet, the pic gives me some inspiration.
+Nice fluff and a great medium 'Mech. |
+Ironraven |
+0 |
+5/8/2006 |
+|
+Ohhhh... nifty. Good mix of ranges, but the heats gonna get you with this. |
+Gauntlet |
+5 |
+5/8/2006 |
+|
+This I like. Well documented and explained. Durable and dangerous. Nice machine! Now, that pic is sweet! I think I may have just gotten inspiration for a mech based on that pic. Perhaps you'll win and I can show you the pic. We'll see, not sure. At any rate, I like it! |
+|

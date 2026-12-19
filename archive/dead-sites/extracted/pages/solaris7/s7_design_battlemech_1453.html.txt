@@ -1,0 +1,162 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1453
+WAYBACK CAPTURE: 20050910000336
+FILE: pages/solaris7/s7_design_battlemech_1453.html
+TITLE: Mangudai MG-M31
+
+Mangudai - MG-M31 : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1453
+MONDAY, SEPTEMBER 15, 2003
+UPDATE: 12/11/2004
+128 DOWNLOADS
+Mangudai MG-M31 |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+BMI (BattleMech Designer) File |
+Faction Availability |
+|
+House Liao |
+Inner Sphere |
+|
+Magistracy of Canopus |
+Periphery |
+|
+Taurian Concordat |
+Periphery |
+|
+BATTLEROM IMAGE JULY 15, 3062 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 245 |
+12T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+7 MP |
+Run: |
+11 [14] MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+9 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Ferro-Fibrous |
+Tons |
+2 |
+6 |
+Head |
+3 |
+9 |
+Center Torso |
+11 |
+14/5 |
+L/R Torso |
+8 |
+11/4 |
+L/R Arm |
+6 |
+11 |
+L/R Leg |
+8 |
+14 |
+|
+Standard |
+Battle Value: |
+906 |
+|
+C-Bill Cost: |
+3,953,161 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+RT |
+3 |
+7 |
+1 |
+MASC |
+CT |
+2 |
+2 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+|
+Totals |
+|
+36 |
+9 |
+|
+Overview: |
+As the Taurian light 'Mech lines were producing Stingers,
+Wasps and Locusts, all short-range backstab designs, the
+Taurian Defence Force wanted to bolster their lines with
+something more potent. While many Griffins are available
+to provide fire support for the light units, its ground speed
+is too slow for it to be an optimal flanking 'Mech.
+Thus the Mangudai, named after the elite Mongolian horse
+archers of ancient Terra, was created. Heavy for its class,
+it weighs in at 35 tons. This allows it to carry
+good armor for its weight and an ER PPC, while able to
+reach high speeds. At normal operation it can run at 120
+km/h, however when the myomer acceleration unit is
+engaged, this can rise to as much as 150 km/h. Lengthy
+use of the MASC unit is risky, so caution is advised to
+pilots new to this design. |
+Capabilities: |
+The extended-range particle projector cannon along with
+the high speed gives this 'Mech the ability to harass even
+quick combat 'Mechs such as the Phoenix Hawk 3 and
+the Centurion 9-series.
+|
+Deployment: |
+Many Mangudai have come off the Jamestown assembly lines, to be deployed in many different TDF units. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/15/2003 |
+|
+This is a more durable version of the Jackal.
+Capability to engage and disengage at will, long range concentratred capacity, durability.
+|
+|

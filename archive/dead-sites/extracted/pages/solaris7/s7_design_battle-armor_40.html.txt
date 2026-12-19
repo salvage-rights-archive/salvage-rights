@@ -1,0 +1,199 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=40
+WAYBACK CAPTURE: 20071012185009
+FILE: pages/solaris7/s7_design_battle-armor_40.html
+TITLE: Myrmidon Assault Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #40
+SATURDAY, MAY 15, 2004
+1432 DOWNLOADS
+Myrmidon Assault Battle Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Assault Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+House Marik |
+Inner Sphere |
+|
+Word of Blake |
+Inner Sphere |
+|
+BATTLEROM IMAGE DECEMBER 27, 3067 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+Type/Model: |
+Myrmidon Assault Battle Armor |
+Tech: |
+Inner Sphere / 3065 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Assault Battle Armor (1,501 - 2,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+10.8 km/h |
+Armor Type: |
+Advanced |
+Armament:
+1 Diverse Optics Type ER Heavy Support Laser
+2 Sub-Machine Guns
+1 Searchlight
+1 Flamer Pistol
+R&D Start Date: December 3058
+Prototype Design and Production: June 3062
+Standard Production: August 3065
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+The Myrmidon Assault Battle Armor is the predecessor to the Theseus/Praetorian Assault Suit.   Developed in conjunction with the Longinus and Achileus, the Myrmidon was plagued with problems, and eventually put on hold until the other two suits were completed and tested.   Development restarted in 3058, and though even with Word of Blake assistance a prototype wasn't ready until 3062.
+Capabilities:
+Being the predecessor to the Theseus, the Myrmidon is virtually identical to it, though there are some minor changes. The Myrmidon is massive, massing a full two tons of man, armor, and weapons.   Like the Juggernaught, the Myrmidon is worn, instead of piloted.   Though more natural and not as cramped, it did require extensive reworking of the power supply and motive systems.   Scientists and engineers had to use three times the myomer, just to give the operator enough power to keep the suit from crushing him.   Even so the Myrmidon is slow, capable of moving only as fast as an unarmored person.   Unlike the Theseus, the Myrmidon features the right-arm mounted Extended-Range Medium Laser in a fixed mount.   The weapon is equipped with two extra batteries, giving Myrmidon prolonged use of the massive weapon.   Instead of modular weapon mounts on the shoulders, the Myrmidon is fitted with two hardwired Submachineguns, for close-in defense.   This is further enhanced with a hand flamer, which is mounted under the heavy battle claw.   The final difference is the high-powered searchlight, which is fitted right above the visor.   The hardest obstacle to overcome during the Myrmidon development was equipping the suit with sufficent armor.   This was overcome by using the new advanced composites, which are used on the Longinus.   This allows the Myrmidon to carry enough armor to stop a Gauss Rifle to the chest, with minimal lost of momentum.
+Deployment
+Though the Theseus was produced at the same time and enter service at the same time, the Myrmidon was still to be produced, merely in limited numbers.   The Myrmidon entered service in 3065, with the first suits going to the Free Worlds Legionnaires and the Free Worlds Guards.   Plans for the Myrmidon were to see the suit deployed eventually in every unit, though the Word of Blake Jihad and breakup of the FWL halted deployment.   During the ensuing chaos, Myrmidons were seen serving on all sides, and on more than one occassion seen battling eachother.
+Type/Model: |
+Myrmidon Assault Battle Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Assault Class Humanoid |
+0 |
+550 |
+Motive System: |
+Ground Movement (1 MP) |
+0 |
+0 |
+Armor Type: |
+15 Points Advanced |
+5 |
+600 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Heavy Battle Claw |
+0 |
+20 |
+Right Arm: |
+None |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+ER Heavy Support Laser |
+RA |
+60 |
+4 |
+810 |
+|
+Anti-Personnel Weapon Mount |
+Body |
+|
+5 |
+810 |
+|
+Sub-Machine Gun |
+Body |
+200 |
+0 |
+0 |
+|
+Anti-Personnel Weapon Mount |
+Body |
+|
+5 |
+0 |
+|
+Sub-Machine Gun |
+Body |
+200 |
+0 |
+0 |
+|
+Searchlight |
+Body |
+|
+1 |
+5 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+5 |
+5 |
+|
+Flamer Pistol |
+LA |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+13 |
+2,000 |
+|
+Slots & Mass Left: |
+|
+|
+1 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+694,250 C-Bills |
+Battle Value: |
+65 (260 for 4) |
+Cost per BV: |
+10,681 |
+Weapon Value: |
+102 (Ratio=1.57) |
+BattleForce2: |
+Class: IB,   MP: 1,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 2/2/-,   Overheat: 0 |
+|
+Point Value: 3,   Specials: car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 10/9/9/9,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 3+2D6,   Target Size Modifier: -2 |
+|
+Movement Speed: Half Normal |
+|
+Movement Speed: Half Normal |
+|
+Attribute Modifiers:   STR: +5,   DEX: -3,   RFL: -4 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Tigershark |
+5 |
+6/23/2007 |
+|
+Dude totaly awesome keep it up man! |
+|

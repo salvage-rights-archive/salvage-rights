@@ -1,0 +1,186 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=90
+WAYBACK CAPTURE: 20071012184433
+FILE: pages/solaris7/s7_design_battle-armor_90.html
+TITLE: Vodyany Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #90
+SATURDAY, OCTOBER 30, 2004
+676 DOWNLOADS
+Vodyany Battle Armor   |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+Clan Goliath Scorpion |
+Clan |
+|
+BATTLEROM IMAGE NOVEMBER 25, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+Type/Model: |
+Vodyany Battle Armor |
+Tech: |
+Clan / 3050 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+10.8 km/h |
+UMU Speed: |
+43.2 km/h |
+Armor Type: |
+Standard |
+Armament:
+3 Fishtail-3 Mini-Torpedo Rack SRM 3 Launcher (OS)s
+Manufacturer:    Clan Goliath Scorpion
+Location:    Dagda, Facility 5 Beta
+Overview:
+Clan Goliath Scorpion's holdings on Dagda contain a wealth of minerals and metal, but to mine them one must brave the deep depths of the oceans, where these deposits are located.   To aide in the mining of these deposits, Goliath Scorpion scientists developed the Poseidon Hardsuit, an armored exoskeleton with claws and drills.   It was the Poseidon Hardsuit which Clan Wolf used to develope battle armor, with results culminating in the Elemental.
+After the invasion of the Inner Sphere and decline in battle armor superiority the Clans faced, they began working on new suits tailored to specific environments.   Clan Goliath Scorpion responded with the Udine, whose predecessor was the Vodyany.
+The Vodyany was a suit seen only among Goliath Scorpion and only on the world of Dagda.   Despite the enhanced safeties the Poseidon brought, workers will still lost to the mighty krakens, and the resource rich world was a constant prize for Trials of Possession.   To protect their investments, Scorpion scientists began looking at ways to arm the Poseidon, with research efforts ending in the development of the Vodyany.
+Capabilities:
+The Vodyany uses the same basic frame and hull as the Poseidon, simplifying matters greatly.   Instead of the modular equipment adapters used on the Poseidon, Goliath Scorpion scientists fitted the Vodyany with a pair of basic claws, which were sharp enough to pierce rock and the tough hides of the deep sea creatures such as the Kraken.   In an interesting move, scientists stripped one-fifth of the armor away, giving slightly less protection.   As ballistic weapons are ineffectual and energy-based weapons have reduced range, scientists decided to use torpedoes.   However, conventional torpedo racks were too large to be fitted on battle armor.   SRM Racks though had been successfully fitted on battle armor suits, so scientists modified the SRM Racks to fire miniature torpedoes.   For the Vodyany, a trio of single-shot triple-tube racks were selected.   One rack is mounted on the back, firing over the head.   The other two are mounted on the arms, built around the wrist.   The number of torpedoes that can be fired is variable, so the warrior can select one to nine torpedoes to salvo off.   The Vodyany features an incredibly streamlined hull, allowing it to glide effortlessly through the water.   Though capable of moving steadily at 43 kph under the water, with the arms retracted for maximum streamline, the Vodyany can achieve speeds nearing 60 kph.
+Deployment
+The deployment of the Vodyany is extremely limited, seen only in Clan Goliath Scorpion only on the world of Dagda, and only with second-line and Solahma units.   Its existance was quickly overshadowed with the introduction of the Udine, which could be used both underwater and on land.
+Type/Model: |
+Vodyany Battle Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid with HarJel |
+0 |
+250 |
+Motive System: |
+Ground Movement (1 MP) |
+0 |
+0 |
+|
+UMU Equipment (4 MP) |
+0 |
+340 |
+Armor Type: |
+8 Points Standard |
+0 |
+200 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Battle Claw |
+0 |
+15 |
+Right Arm: |
+Battle Claw |
+0 |
+15 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+SRM 3 Launcher (OS) |
+RA |
+|
+2 |
+60 |
+|
+(with Torpedo Missiles) |
+RA |
+|
+|
+|
+|
+SRM 3 Launcher (OS) |
+LA |
+|
+2 |
+60 |
+|
+(with Torpedo Missiles) |
+LA |
+|
+|
+|
+|
+SRM 3 Launcher (OS) |
+Body |
+|
+2 |
+60 |
+|
+(with Torpedo Missiles) |
+Body |
+|
+|
+|
+|
+TOTALS: |
+|
+|
+6 |
+1,000 |
+|
+Slots & Mass Left: |
+|
+|
+4 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+572,500 C-Bills |
+Battle Value: |
+33 (165 for 5) |
+Cost per BV: |
+17,348 |
+Weapon Value: |
+17 (Ratio=.52) |
+BattleForce2: |
+Class: IB,   MP: 4S,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 2,   Specials: car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 9/7/7/7,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: -2, Running: -4, Sprinting: -6 |
+|
+Underwater Maneuvering Unit (UMU): 120 m/turn |
+|
+Attribute Modifiers:   STR: +4,   DEX: -2,   RFL: -2 |
+|
+Equipment Rating: F/D/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+BobCat |
+0 |
+1/13/2005 |
+|
+It does what it's made to do. I wouldn't use this thing, but unlike many suits I see it matches its fluff nicely. |
+|

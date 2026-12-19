@@ -1,0 +1,751 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=14506
+WAYBACK CAPTURE: 20101014233939
+FILE: pages/solaris7/s7_design_battlemech_14506.html
+TITLE: Night Gyr NGR-1M
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14506
+THURSDAY, OCTOBER 07, 2010
+141 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14506 ]
+Night Gyr NGR-1M
+Level: Custom Level 2 / 3060
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 75 Tons
+Designer: Sturm-Krahe
+Armory: Sturm's Alternate Universe Project TRO
+Faction Availability
+Night Gyr NGR-1M
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3059 |
+Earliest Production Year: |
+3058 |
+Extinct By: |
+Never |
+Chassis: |
+GFB Falco-75 Endo-Steel |
+Power Plant: |
+Vlar 300 Fusion XL Engine |
+Cruising Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+Unknown |
+Jump Capacity: |
+0 meters |
+Armor: |
+Kallon FWL Special Standard Armor |
+Armament: |
+40.00 tons of pod space. |
+Manufacturer: |
+Gibson Federated Battlemechs, Irian Battlemechs Unlimited |
+Primary Factory: |
+Gibson, Irian, Shiro III |
+Communications System: |
+Irian Technologies HMR-35s |
+Targeting and Tracking System: |
+Omicron TrackerKeeper |
+Overview
+After border skirmishes showed the potency of the Lyran's surprisingly mobile Thor design, the Free Worlds League Military went ahead with a project that would develope a counter to this new threat. Some observers have noted that the FWLM really took a page out of their old rivals book, and created a devestating weapons platform to counter this new threat.
+When the specifications were released, Gibson Federated Battlemechs stepped up to the plate this time, and delivered a solid heavy weight mech, that was more than capable of taking on anything its weight and lighter. It should be noted that by the time the Night Gyr went into production Parliment and FWLM leaders were finally realizing the full potential of Omni mech technology, and thus this new design had a much warmer reception than its predecessor. Gibson Federated Battlemechs however have been swamped with orders from both the FWLM and their allies in the Capellan Confederation, and have started to license the design out to Irian Battlemechs Unlimited.
+As per their agreement with the Capellan Confederation, the Night Gyr became quite popular, especially when the CCAF used the design to engage the Federated Suns and their new Omni Mech forces during the 5th Succession War. The Night Gyr has found much more success with the Capellans than the Warhawk design did, mainly because of the reduced cost and the fact that components for the Night Gyr were more readily available than the Warhawk.
+Capabilities
+The Night Gyr is a step back from most of the more recent designs that have been put into production by the rest of the Innersphere, as it instead focuses on Armor and Firepower, while maintaining a speed profile similar to classic units such as the Warhammer and Marauder.
+When Gibson Federated Battlemechs got ahold of the design they threw out the rule book and started re-writing it. They realized that if one were to take a smaller Extra Light Fusion powerplant, and build a light weight endo steel structure around it, one could free up enough weight on a heavy chassis to compete with the payload of some assault class mechs. They gave the Night Gyr a 300 Rated Vlar Extra Light fusion engine, allowing it to keep pace with the Warhawk, this coupled with the Endo Steel structure gave it 53 tons of un-allocated weight. Next the team at GFB went ahead and allocated 13.5 tons of armor giving it excellent armor protection for a mech of its weight, as well as placing 12 double strength freezers in the engine, this left 40 tons of weight for weapons and other equipment.
+Known Variants
+The Primary configuration of the Night Gyr is a heavy hitting multi-role platform, one that is especially devastating at short to medium ranges. The primary firepower comes from its paired PPCs, which is supplemented by a newly developed Class 10 Ultra Autocannon, finally a trio of Medium Pulse Lasers provide accurate firepower when the target comes within the minimum range of the PPCs, unfortunately the 15 double strength freezers used on this configuration can quickly be overwhelmed if all of the firepower is used at once, and so pilots are trained to bracket their fire as much as possible, and use discretion when engaging an enemy.
+The Alternate A configuration is a short range powerhouse in every sense of the word, as it is built around a massive Class 20 Autocannon which had been "borrowed" from the Hunchback. Supplementing this firepower is a pair of Streak SRM 6 packs which are effective at finding holes torn open by the primary weapon. This configuration also makes use of energy weapons for backup should the pilot run out of ammo, or the Autocannon be put out of commission, and this consists of an Extended Range Large Laser providing it with its only moderate range weapon, and a pair of accurate Medium Pulse Lasers. This configuration also makes use of a TAG system, allowing the pilot to spot for attached artillary units.
+The second alternate configuration is meant to dominate its opponents at range, and is very effective at this, as it makes use of a pair of devastating Gauss Rifles fed with 6 tons of ammo, giving it impressive staying power, finally a quartet of Extended Range Medium Lasers give it close range firepower that can be used either when the rifles run out of ammo, or to supplement the damage of these weapons at close range while still remaining heat efficient.
+Another sniper platform, the Alternate C configuration is really only meant to serve to soften up its opponent for other units to finish off, as it carries no serious firepower. The armament consists of a pair of Class 2 Ultra Autocannons, as well as a pair of Extended Range Large Lasers, and for indirect firesupport, this configuration makes use of an LRM 15 rack, supplementing this is a pair of ER Medium Lasers.
+A truly unique fire support design, the Alternate D configuration carries a quartet of LRM 15 racks slaved to an advanced fire control system giving it increased accuracy, unfortunately however this configuration suffers from ammo shortages, and often leaves the pilot relying on a pair of Extended Range Medium Lasers to defend themselves.
+The Alternate E configuration is built for endurance, especially in situations where supply lines have been cut off. Its primary armament comes from a pair of Extended Range Large Lasers for use at medium range, while a pair of ammo conserving Streak SRM 6 packs allow it to exploit damage in the targets armor, and finally at extremely close ranges this configuration carries an accurate array of pulse lasers, consisting of five Medium Pulse Lasers, and a pair of Small Pulse Lasers, unfortunately this comes at a price, and that price is the atrocious heat buildup of the unit, making it one of the rarer configurations in use by either the FWLM or CCAF.
+The last of the common configurations is built to put as much firepower on the target as possible, and excels at medium to long range engagements. This configuration makes use of the newly developed Heavy PPC, as well as an ER PPC and Gauss Rifle for long range engagements, these three weapons allow it to go toe to toe with some of the Innerspheres heaviest hitters and have a fighting chance, finally a Medium Pulse laser was added to cover the Heavy PPCs minimum range.
+Technology Base: |
+Inner Sphere |
+75.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+17,159,844 C-Bills |
+BV2: |
+880 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Endo-Steel |
+4.00 |
+Internal Locations: 2 CT, 2 LT, 2 RT, 2 LA, 2 RA, 2 LL, 2 RL |
+Engine: |
+300 |
+XL Fusion Engine |
+9.50 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+12 (24) - Double (12 in engine) |
+2.00 |
+Gyro: |
+GyroStandard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: |
+216 points - Standard Armor |
+13.50 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+23 |
+34 |
+Center Torso (rear): |
+|
+7 |
+R/L Torso: |
+16 |
+27 |
+R/L Torso (rear): |
+|
+5 |
+R/L Arm: |
+12 |
+24 |
+R/L Leg: |
+16 |
+27 |
+Configuration Primary |
+Cost: |
+19,301,953 C-Bills |
+BV2: |
+1,682 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Medium Pulse Laser |
+HD |
+4 |
+1 |
+2.00 |
+Medium Pulse Laser |
+RT |
+4 |
+1 |
+2.00 |
+Medium Pulse Laser |
+LT |
+4 |
+1 |
+2.00 |
+2 PPCs |
+RA |
+20 |
+6 |
+14.00 |
+Small Laser |
+RA |
+1 |
+1 |
+0.50 |
+Ultra AC/10 |
+LA |
+4 /shot (8.0 max) |
+7 |
+13.00 |
+@Ultra AC/10 (20) |
+LT |
+-- |
+2 |
+2.00 |
+@Ultra AC/10 (10) |
+LA |
+-- |
+1 |
+1.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+15 (30) |
+3.00 |
+Heat Sink Locations: 1 LT, 2 RT |
+CASE Locations: 1 LT |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 17 |
+4 |
+4 |
+4 |
+3 |
+0 |
+3 |
+1 |
+Structure: 3 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SOA |
+Configuration Alternate A |
+Cost: |
+19,382,344 C-Bills |
+BV2: |
+1,577 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+TAG |
+HD |
+0 |
+1 |
+1.00 |
+2 Streak SRM-6s |
+RT |
+8 |
+4 |
+9.00 |
+Autocannon/20 |
+LT/LA |
+7 |
+2/8 |
+14.00 |
+2 Medium Pulse Lasers |
+RA |
+8 |
+2 |
+4.00 |
+ER Large Laser |
+RA |
+12 |
+2 |
+5.00 |
+@Streak SRM-6 (30) |
+RT |
+-- |
+2 |
+2.00 |
+@AC/20 (15) |
+LT |
+-- |
+3 |
+3.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+13 (26) |
+1.00 |
+Heat Sink Locations: 1 RA |
+CASE Locations: 1 LT, 1 RT |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 16 |
+4 |
+4 |
+4 |
+1 |
+0 |
+3 |
+1 |
+Structure: 3 |
+|
+Special Abilities: OMNI, TAG, CASE, SRCH, ES, SOA, AC 2/2/0 |
+Configuration Alternate B |
+Cost: |
+19,172,344 C-Bills |
+BV2: |
+2,126 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+2 ER Medium Lasers |
+RT |
+10 |
+2 |
+2.00 |
+2 ER Medium Lasers |
+LT |
+10 |
+2 |
+2.00 |
+Gauss Rifle |
+RA |
+1 |
+7 |
+15.00 |
+Gauss Rifle |
+LA |
+1 |
+7 |
+15.00 |
+@Gauss Rifle (24) |
+RT |
+-- |
+3 |
+3.00 |
+@Gauss Rifle (24) |
+LT |
+-- |
+3 |
+3.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+12 (24) |
+0.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 21 |
+4 |
+5 |
+5 |
+3 |
+0 |
+3 |
+0 |
+Structure: 3 |
+|
+Special Abilities: OMNI, SRCH, ES, SOA |
+Configuration Alternate C |
+Cost: |
+19,537,656 C-Bills |
+BV2: |
+1,546 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+ER Medium Laser |
+RT |
+5 |
+1 |
+1.00 |
+LRM-15 |
+RT |
+5 |
+3 |
+7.00 |
+ER Medium Laser |
+LT |
+5 |
+1 |
+1.00 |
+2 ER Large Lasers |
+RA |
+24 |
+4 |
+10.00 |
+2 Ultra AC/2s |
+LA |
+1 /shot (4.0 max) |
+6 |
+14.00 |
+@LRM-15 (16) |
+RT |
+-- |
+2 |
+2.00 |
+@Ultra AC/2 (90) |
+LA |
+-- |
+2 |
+2.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+14 (28) |
+2.00 |
+Heat Sink Locations: 1 LT, 1 RA |
+CASE Locations: 1 LT, 1 RT |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 15 |
+4 |
+3 |
+3 |
+2 |
+0 |
+3 |
+1 |
+Structure: 3 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SOA |
+Configuration Alternate D |
+Cost: |
+19,916,094 C-Bills |
+BV2: |
+1,756 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+LRM-15 |
+RT |
+5 |
+3 |
+7.00 |
+Artemis IV FCS |
+RT |
+-- |
+1 |
+1.00 |
+ER Medium Laser |
+RT |
+5 |
+1 |
+1.00 |
+LRM-15 |
+LT |
+5 |
+3 |
+7.00 |
+Artemis IV FCS |
+LT |
+-- |
+1 |
+1.00 |
+ER Medium Laser |
+LT |
+5 |
+1 |
+1.00 |
+LRM-15 |
+RA |
+5 |
+3 |
+7.00 |
+Artemis IV FCS |
+RA |
+-- |
+1 |
+1.00 |
+LRM-15 |
+LA |
+5 |
+3 |
+7.00 |
+Artemis IV FCS |
+LA |
+-- |
+1 |
+1.00 |
+@LRM-15 (Artemis) (8) |
+RT |
+-- |
+1 |
+1.00 |
+@LRM-15 (Artemis) (8) |
+LT |
+-- |
+1 |
+1.00 |
+@LRM-15 (Artemis) (16) |
+RA |
+-- |
+2 |
+2.00 |
+@LRM-15 (Artemis) (16) |
+LA |
+-- |
+2 |
+2.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+12 (24) |
+0.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 18 |
+4 |
+3 |
+5 |
+5 |
+0 |
+3 |
+1 |
+Structure: 3 |
+|
+Special Abilities: OMNI, SRCH, ES, SOA, IF 4 |
+Configuration Alternate E |
+Cost: |
+20,056,094 C-Bills |
+BV2: |
+1,797 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Medium Pulse Laser |
+HD |
+4 |
+1 |
+2.00 |
+Medium Pulse Laser |
+RT |
+4 |
+1 |
+2.00 |
+Streak SRM-6 |
+RT |
+4 |
+2 |
+4.50 |
+Medium Pulse Laser |
+LT |
+4 |
+1 |
+2.00 |
+Streak SRM-6 |
+LT |
+4 |
+2 |
+4.50 |
+ER Large Laser |
+RA |
+12 |
+2 |
+5.00 |
+Medium Pulse Laser |
+RA |
+4 |
+1 |
+2.00 |
+Small Pulse Laser |
+RA |
+2 |
+1 |
+1.00 |
+ER Large Laser |
+LA |
+12 |
+2 |
+5.00 |
+Medium Pulse Laser |
+LA |
+4 |
+1 |
+2.00 |
+Small Pulse Laser |
+LA |
+2 |
+1 |
+1.00 |
+@Streak SRM-6 (15) |
+RT |
+-- |
+1 |
+1.00 |
+@Streak SRM-6 (15) |
+LT |
+-- |
+1 |
+1.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+14 (28) |
+2.00 |
+Heat Sink Locations: 1 LA, 1 RA |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 2 LT, 2 RT |
+4.00 |
+CASE Locations: 1 LT, 1 RT |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 18 |
+4j |
+4 |
+4 |
+1 |
+0 |
+3 |
+4 |
+Structure: 3 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SOA |
+Configuration Alternate F |
+Cost: |
+19,189,844 C-Bills |
+BV2: |
+2,029 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Medium Pulse Laser |
+HD |
+4 |
+1 |
+2.00 |
+Heavy PPC |
+LT |
+15 |
+4 |
+10.00 |
+Gauss Rifle |
+RA |
+1 |
+7 |
+15.00 |
+ER PPC |
+LA |
+15 |
+3 |
+7.00 |
+@Gauss Rifle (24) |
+RT |
+-- |
+3 |
+3.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+15 (30) |
+3.00 |
+Heat Sink Locations: 1 LT, 1 RT, 1 LA |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 20 |
+4 |
+4 |
+5 |
+4 |
+0 |
+3 |
+0 |
+Structure: 3 |
+|
+Special Abilities: OMNI, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+10/7/2010
+Ice Hellion
+Nice job but Lycaon is right as some of these configurations need more mobility and Jump Jets would be a welcomed addition.
+10/7/2010
+jadedtoxicpixie
+Man, that's a lot of pod space! Nice piece of work.
+10/7/2010
+4   Lycaon
+Its a great conversion, with excellent fluff as always. I only find myself wishing there were more jump capable configs.
+10/7/2010
+Sturm-Krahe
+Ok, so this is the Alt-U take on the Night Gyr, and the Free Worlds League have developed a heavy mech that the Lyrans can be envious... anyways it is meant to counter the Thor, but do not take the current Thor to heart as I have a major revision planned for it, one that will give it that Steiner flair while still remaining somewhat faithful to the original design.

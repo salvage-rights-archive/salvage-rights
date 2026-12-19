@@ -1,0 +1,147 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8975
+WAYBACK CAPTURE: 20071014093102
+FILE: pages/solaris7/s7_design_battlemech_8975.html
+TITLE: Turkina  Seburo-SX
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8975
+MONDAY, SEPTEMBER 17, 2007
+53 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8975]
+|
+Turkina  Seburo-SX |
+Level: |
+Custom Level 2 / 3058 |
+Technology: |
+Clan Biped |
+Tonnage: |
+95 Tons |
+Designer: |
+StarColonel |
+Armory: |
+StarCorp Advanced Battlemech Division |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Clan Jade Falcon |
+Clan |
+|
+Clan Smoke Jaguar |
+Clan |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE DECEMBER 29, 3058 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: Turkina Seburo-SX
+Tech: Clan / 3058
+Config: Biped OmniMech
+Rules: Level 2, Custom design
+Mass: 95 tons
+Chassis: Standard
+Power Plant: 285 XL Fusion
+Walking Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Jump Jets: 3 Standard Jump Jets
+Jump Capacity: 90 meters
+Armor Type: Standard
+Armament:
+2 ER Large Lasers
+2 Adv. Tact. Msl. 12s
+2 Streak SRM 6s
+1 ECM Suite
+Manufacturer: (Unknown)
+Location: (Unknown)
+Communications System: (Unknown)
+Targeting & Tracking System: (Unknown)
+==Overview:==
+Clan Jade Falcon uses the massive, jump capable assault OmniMech named the Turkina in situations other Clans might address with a Dire Wolf (Daishi). The addition of jump jets as standard equipment marks this OmniMech as unique among the Clans. The Clans build few jump capable 'Mechs, instead taking advantage of the OmniMech's modular nature to add jump jets when required by the current mission and configuring extra weapons when jump jets are not necessary.
+The most plausible explanation for this radical departure from standard design parameters is that the younger MechWarriors find themselves overwhelmed by the panoply of choices they confront in 'Mech training. While most Inner Sphere warriors stay with one type of 'Mech for most of their careers, Clan warriors must face the task of mastering what is effectively an infinite variety of systems. To misquote an old saying, Clan warriors possess the potential to become jacks of all trades and masters of none. On the homeworlds, the sibko training regime was rigorous enough to insure that the graduates could rise to this challenge and still maintain their edge. In the Jade Falcon Clan, it seems that the losses suffered at Tukayyid and during the Refusal War have forced the Clan to relax its strict standards in this matter and allow new cadets to gain the benefits of a certain level of standardization. The Turkina may represent a minor concession to the need for Clan MechWarriors to spend more training time in a standard platform.
+==Capabilities:==
+The most common configuration of the Turkina is equipped with two racks of long range missile launchers, two LB-X class autocannon and two improved PPCs. This flexible mix of weapons systems gives the Turkina exactly twice the punch packed by the primary configuration of the Thor and adds just more than 40 percent the Thor's weight.
+For situations likely to result in long range engagements, the first alternate configuration carries two Gauss rifles and two massive racks of LRMs.
+Configuration B of the Turkina demonstrates that the Clans learned from their defeats on Tukayyid and other planets. The extended campaigns the Clans fought on Tukayyid placed great stress on ammo resupply efforts. In those thirty terrible days, many Clan units found their firepower significantly reduced through the failure of their supply system to provide them with sufficient ammo. Rather than beef up their logistical units, the Clans now field more 'Mechs equipped solely with energy weapons. The Turkina B mounts all laser weapons combined with a deadly accurate targeting computer.
+The Turkina C represents another lesson learned from the ongoing struggle between the Clans and the people of the Inner Sphere. This 'Mech is configured for close in city fighting against swarms of infantry, both standard and power suit equipped.
+The Turkina Seburo-SX Uses some of the most advanced weapons to date. Carring 2 ATM12 combinded with the Extended Range large Lasers makes this deadly at long range. but when the enemy gets with in range the Seburo carrys a pair of Streak SRM6's to finish the job... all this combined with a ECM suite to help keep this Giant hidden makes it a deadlt combo.
+==Deployment==
+Current reports show the Turkina to be deployed only with Clan Jade Falcon, though earlier reports claimed that Smoke Jaguar units were also using this 'Mech.
+--------------------------------------------------------
+Type/Model: Turkina Seburo-SX
+Mass: 95 tons
+Equipment: Crits Mass
+Int. Struct.: 145 pts Standard 0 9.50
+Engine: 285 XL 10 8.50
+Walking MP: 3
+Running MP: 5
+Jumping MP: 3
+Heat Sinks: 21 Double [42] 20 11.00
+(Heat Sink Loc: 4 LA, 4 RA, 1 LL, 1 RL)
+Gyro: 4 3.00
+Cockpit, Life Supt., Sensors: 5 3.00
+Actuators: L: Sh+UA R: Sh+UA 12 .00
+Armor Factor: 288 pts Standard 0 18.00
+Internal Armor
+Structure Value
+Head: 3 9
+Center Torso: 30 45
+Center Torso (Rear): 10
+L/R Side Torso: 20 30/30
+L/R Side Torso (Rear): 10/10
+L/R Arm: 16 32/32
+L/R Leg: 20 40/40
+Weapons and Equipment Loc Heat Ammo Crits Mass
+--------------------------------------------------------
+1 ER Large Laser RA 12 1 4.00
+1 ER Large Laser LA 12 1 4.00
+1 Adv. Tact. Msl. 12 RT 8 25 10 12.00
+(Ammo Locations: 1 LA, 1 RA, 1 LT, 1 RT, 1 CT)
+1 Streak SRM 6 RT 4 30 4 5.00
+(Ammo Locations: 1 LT, 1 RT)
+1 Adv. Tact. Msl. 12 LT 8 5 7.00
+1 Streak SRM 6 LT 4 2 3.00
+1 ECM Suite HD 0 1 1.00
+3 Standard Jump Jets: 3 6.00
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT)
+--------------------------------------------------------
+TOTALS: 48 78 95.00
+Crits & Tons Left: 0 .00
+Calculated Factors:
+Total Cost: 28,332,281 C-Bills
+Battle Value: 2,914
+Cost per BV: 9,722.81
+Weapon Value: 4,441 / 4,046 (Ratio = 1.52 / 1.39)
+Damage Factors: SRDmg = 46; MRDmg = 37; LRDmg = 11
+BattleForce2: MP: 3J, Armor/Structure: 7/5
+Damage PB/M/L: 11/8/4, Overheat: 1
+Class: MA; Point Value: 29
+Specials: omni, ecm
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Cowboy |
+4 |
+9/24/2007 |
+9/24/2007 |
+I prefer a Turkina to a Direwolf any day.. Good Solid design.. Even if it is abit ammo dependant..
+***edit**
+shouldn't that read "clan SMOKED Jaguar"?
+|
+Ice Hellion |
+0 |
+9/23/2007 |
+|
+Nice firepower at long range and still impressive at close.
+I do wonder why a Clan that understood the supply problems would go for a 'Mech that is so dependent on ammo.
+Therefore I would agree with Cypher Himura but not for the same reasons. |
+Cypher Himura |
+0 |
+9/17/2007 |
+|
+Its rather nice, although I would prefer to replace the SSRMs with MPLs. But then again, those SSRMs would be quite deadly once the cracks start appearing in the armor. |
+|

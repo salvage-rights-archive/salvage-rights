@@ -1,0 +1,141 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=14625
+WAYBACK CAPTURE: 20101127194736
+FILE: pages/solaris7/s7_design_battlemech_14625.html
+TITLE: Shadow Flare BHKU-55E
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14625
+SUNDAY, NOVEMBER 21, 2010
+142 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14625 ]
+Shadow Flare BHKU-55E
+Level: Custom Level 2 / 3075
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 55 Tons
+Designer: Gecarcinus
+Armory: Fisher-Price Mechworks
+Shadow Flare SSW (Solaris Skunk Werks) File
+Faction Availability
+Shadow Flare BHKU-55E
+Mass: 55 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Tournament Legal
+Era: Clan Invasion
+Tech Rating/Era Availability: E/X-X-E
+Production Year: 3073
+Cost: 5,659,257 C-Bills
+Battle Value: 1,464
+Chassis: Unknown Endo-Steel
+Power Plant: Unknown 275 Fusion Engine
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: Unknown
+Jump Capacity: 150 meters
+Armor: Unknown Light Ferro-Fibrous w/ CASE
+Armament:
+1  Large Laser
+2  Medium Lasers
+3  MML-3s
+1  C3 Computer (Slave)
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+Overview:
+This 'mech started out as a relatively affordable omni-pod prototyping and
+testing tool for the Black Hawk-KU.  When it was noted that the platform could
+be optimised for mass-production at less than half the cost of the heavier
+Omnimech, Luthien Armor Works saw an opportunity to develop a new and improved
+generation of C3-equipped Spheroid Nova derivatives.
+The Shadow Flare lies between the original Nova and the Black Hawk-KU in mass
+and armor coverage, but this time manages the same mobility without resorting
+to a more expensive and vulnerable engine.  Overall its robustness is
+considered to be a rare improvement on its Clan predecessor, even considering
+the five ton mass increase.
+Cost projections for developing it into an Omnimech suggest a likely
+improvement over the Black Hawk-Ku, but the redundancy of such an undertaking
+makes the idea difficult to sell.
+Capabilities:
+This particular configuration was intended provide a pod setup to mimic the
+Nova Echo.  A single Large Laser matches the range of the trio of lasers on the
+Nova E, though firepower falls far short.  This is partly made up at shorter
+range by supporting medium lasers.  A nine-tube missile battery capable of
+firing most LRM and SRM munitions echos the ATM rack on the Nova.  This again
+falls short in firepower, but adds the ability to dispense much smaller serving
+sizes and benefits from slightly better battlefield longevity even firing full
+salvos.  Testing shows improved effectiveness against aircraft and, with
+relatively affordable inferno munitions, also infantry and conventional armor.
+Three ammo bins allow it to at least challenge the flexibility of the Clan
+ATMs.  Since developing into its own 'mech, the trade of the third medium laser
+for a C3 slave unit is expected to make up for the relative lack of firepower
+and the flexibility of the weapons to partially compensate for the loss of
+Omnitech.
+Variants:
+One very popular modification is to replace all of the lasers with an ER PPC,
+providing a more concentrated punch with even better range than the MML system.
+This has proven so effective that a refit kit is already being offered and it
+should replace this configuration in future production runs if the 'mech proves
+so successful.
+Two more configurations, echoing the Prime and Alpha loadouts in a surprising
+way, are scheduled to be rolled out soon.
+================================================================================
+Equipment   Type Rating   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel    91 points        3.00
+Internal Locations: 3 LT, 3 RT, 3 LA, 3 RA, 1 LL, 1 RL
+Engine:     Fusion Engine        275      15.50
+Walking MP: 5
+Running MP: 8
+Jumping MP: 5 Standard
+Jump Jet Locations: 1 CT, 2 LT, 2 RT   2.50
+Heat Sinks: Double Heat Sink     11(22)    1.00
+Gyro:       Standard       3.00
+Cockpit:    Standard       3.00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Armor:      Light Ferro-Fibrous  AV - 185 11.00
+Armor Locations: 1 CT, 1 LT, 1 RT, 1 LA, 1 RA, 1 LL, 1 RL
+CASE Locations: 1 RT   0.50
+Internal       Armor
+Structure      Factor
+Head     3    9
+Center Torso     18   24
+Center Torso (rear)  12
+L/R Torso     13   18
+L/R Torso (rear)  8
+L/R Arm     9    18
+L/R Leg     13   26
+================================================================================
+Equipment Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+C3 Computer (Slave)  HD        0 1 1.00
+MML-3        RT        2 2 1.50
+Medium Laser LT        3 1 1.00
+2 MML-3s     RA        4 4 3.00
+Large Laser  LA        8 2 5.00
+Medium Laser LA        3 1 1.00
+@MML-3 (SRM) (33)    RT        - 1 1.00
+@MML-3 (SRM Inferno) (33)    RT        - 1 1.00
+@MML-3 (LRM Semi-G) (40)     RT        - 1 1.00
+Free Critical Slots: 6
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      6    Points: 15
+5j 3       3       1       0      2     0   Structure:  5
+Special Abilities: C3S, CASE, SRCH, ES, SOA, IF 1
+User Reviews
+11/24/2010
+Donteras
+I like the ER PPC version of this design. True, you do lose a lot of short range firepower, but by the time it gets into short range, it should have enough holes in the armor to make up for the lack.
+11/23/2010
+Ice Hellion
+A decent Medium 'Mech with a rather flexible firepower.
+11/26/2010
+Thunder
+A decent work horse medium. A point in your fluff I have questions about however, what do you mean by "improved effectiveness against aircraft?"
+@Gecarcinus:
+Would make for a good house rule Less damage for better accuracy or some such. LRM's do tend to be decent at anti-Air, but their 5 point clusters limit their ability to get critical hits in. the MML-3's potential is a bit weaker then most, But at least you can still get a hit in for a control roll.
+11/26/2010
+Gecarcinus
+It seems I must choose an image, so I tried to find the best fit. Design Updated
+@Thunder:
+I thought Frag LRMs were flak weapons, my bad. :(

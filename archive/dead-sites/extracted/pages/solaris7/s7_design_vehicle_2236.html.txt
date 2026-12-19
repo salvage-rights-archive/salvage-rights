@@ -1,0 +1,461 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Vehicle&ID=2236
+WAYBACK CAPTURE: 20150320095418
+FILE: pages/solaris7/s7_design_vehicle_2236.html
+TITLE: Perun Omni
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #2236
+SUNDAY, DECEMBER 14, 2014
+180 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=2236 ]
+Perun Omni
+Level: Custom Level 2 / 3085
+Technology: Clan  Wheeled
+Tonnage: 30 Tons
+Designer: Thunder
+Armory: Clan New Technology Forum
+Faction Availability
+Perun
+Mass: 30 tons
+Tech Base: Clan
+Motive Type: Wheeled OmniVehicle
+Rules Level: Tournament Legal
+Era: Clan Invasion
+Tech Rating/Era Availability: E/X-X-E-A
+Production Year: 3070
+Cost: 445,625 C-Bills
+Battle Value: 269
+Power Plant:  100 Fusion Engine
+Cruise Speed: 43.2 km/h
+Flanking Speed: 64.8 km/h
+Armor:  Standard Armor
+Armament:
+14.0 tons of pod space.
+Manufacturer:
+Primary Factory:
+Communications System:
+Targeting and Tracking System:
+Overview:
+In only 35 years the clan war-machine wrecked itself.  Early successes in the
+inner sphere prompted the home clans to over extend their resources in an
+attempt to match the invading clan's new found wealth in territory and
+resources.  The practice of staging trials for needed materials slowly began to
+escalate as resources became scarce.  One example being a trial between Clan
+Cloud Cobra and Clan Coyote over a star of newly produced battlemechs.  A
+Trinary of mechs were lost between both sides for the gain of only a Star.  And
+then new trials would be declared in an attempt to find the parts needed to
+repair damaged mechs.  This viscous cycle is the root cause of the wars of
+reaving.
+One of the results of the lost of their manufacturing base was a need to be as
+efficient and frugal as possible when building up new forces.  Which is where
+the Perun comes in.  A Light Omnivehicle capable of covering the roles of a
+majority of older clan vehicles without breaking the budget.
+Capabilities:
+Making their new light tank a wheeled vehicle strikes many an analyst as odd.
+But to be fair it is a choice that works for the clans.  A by product of their
+ritualized combat is giving the defender the choice of location in which to
+fight.  By selecting an appropriate venue in which to fight, a wheeled vehicle
+is rarely inconvenienced.  Alternatively if honorable combat is not offered it
+is more then likely that combat will be occurring on the clan's grounds
+directly which implies cultivated lands and roads.  Its this rational that
+explains the wider use of wheeled vehicles of all sized within their toumans.
+Its a choice that also helps in making the vehicle cheaper to produce and
+easier to operate.
+The tendency for minimized costs follows through most of the design.  A smaller
+then average engine gives adequate mobility without even trying to match the
+speed of higher end Clan vehicles.  Though initially more expensive the use of
+Fusion power eliminates a host of maintenance and refueling problems.
+Defensively the Perun uses Standard plate armor, not offering the best
+protection per ton, but costing less then half as much as more advanced armor
+types.  Six tons of armor are enough to allow the Perun to stand up to direct
+fire briefly.  Even the decision to make the Perun 30 tons rather then the more
+typical 35 tons of Clan light tanks is intended to reduce the logistical tail
+of a unit of these tanks by reducing crew needs by 33%.
+Offensively, the Perun has 14 tons of Omnipod space.  Astute observers may
+notice that this weapons payload matches that of the Badb Omni-Vtol being used
+in the Raven-Alliance.  Also in line with the Badb is the method of naming
+configurations.  Prime for Energy weapon primary configurations, A for
+Missiles, B for ballistic weapons, C for Cargo and equipment Configurations,
+and D for configurations that focus on electronics.  As per usual
+configurations can very wildly and the "Official" variants should only be
+considered as starting points from which to build off of.
+For the Prime configurations the starting recommended point begins with an
+ERPPC backed by twin LRM-5's.  This weapons mix offers high hitting power and
+excellent range.  Variants of this concept usually will downgrade the main
+energy mount in favor of larger missile racks.  Large pulse lasers are
+especially popular given the general lackluster training most crews receive.
+The next variation within the prime range focus's on massed Medium weight
+weapons.  Once again pulse lasers are the preferred weapon for Clan crews.  On
+average 4 Medium Pulse lasers fill this role, though more affluent or desperate
+units may find alternatives to this configuration.  Insulated lasers or
+captured Inner Sphere Medium lasers have all been seen at one time or another.
+The A configurations missile based power are the rock on which most Perun based
+formations are based.  No other weapon in the clan arsenal can pack so much
+Bang in such a small package.  The first variation on the theme of missile
+power is a SRM carrier.  6 SRM's provide a crushing volume of fire.  Ammo is
+somewhat limited offering only 5 Salvo's of fire.  Though this may seem limited
+its really more of a statement of a Perun's expected life span in close contact
+with a presumably heavier foe.  A volley of small lasers add to the missiles
+power efficiently utilizing the Fusion engine's integral heat sinks.
+The second missile based configuration is somewhat less efficient with the heat
+sinks.  A Heavy Medium laser serves as an adequate back up weapon to the twin
+LRM-15's.  A Quad of AP Gauss rifles tends to keep even the most fool hardy
+infantry and other light units at bay.  Assuming they're still installed.
+Heavier launchers, more ammo, bigger secondary weapons, even a fairly decent
+copy of the Ares has been seen.  And of course there is a variant with an Arrow
+IV, listed presumably to remind commanders that it is an option.
+In the Ballistics section there tends to be a list of primary 10 ton guns.  2
+tons of ammo and 2 spare ER Medium lasers mounted in the forward Demi-turret.
+The most preferred gun is the Clan RAC-5, offering the highest rate of damage
+output.  Next up is the HAG-20, followed by the UAC-10, and finally the LB-10
+as a last resort.  Officially the HAG-20 is listed as the main gun, with
+RAC-5's being rare still.  In reality older UAC-10's seem to be relegated to
+these second line forces with disturbing frequency.
+A second alternative is the use of even larger Cannons.  Nothing says "Die!" to
+a light foe like encountering a UAC-20 where it wasn't expected.  Even heavier
+targets tend to respect, if respect means concentrate fire on, units carrying
+UAC-20's.  On the other hand, Gauss rifles and HAG-30's are almost never seen
+as options.  One is too easily matched by the Prime configuration's ERPPC.  the
+other is just too heavy to be really effective.
+Another rarely seen configuration mounts Ten Medium Chemical Lasers.  It may
+seem like such a configuration is miss placed under the "Ballistics" heading,
+the actual operating nature of Chemical lasers is much closer to that of
+ballistic weapons rather then energy weapons for Vehicles.  Other weapons also
+appear in the B configurations.  One of the early iterations of the Perun
+mounted a LB-5x and a LRM-10 demonstrating it's ability to replace the Zorya
+Light tank.  This is also where the Perun's name comes from, Zorya being
+closely associated with Perun in the pantheon of gods they come from.
+Uncertainty abounds within the C configurations.  The first recommended
+configuration covers combat engineering duties, while the second is an Infantry
+transport.  Just to be efficient there is even a firetruck set of Omni
+equipment so that the Perun can help in civilian duties.  After all, combat is
+rare.  The need for Civil services is constant.
+Though the C configurations are wildly varied, they also tend to be somewhat
+mundane.  Less so for D configurations.  Using advanced electronics these
+configurations tend to be rare, save for when Peruns are actually being used in
+front line combat,  Or perhaps a particularly affluent Star Colonel found some
+spare gear for his vehicular forces.
+First up is an ECM equipped "Battlefield Management" configuration.  It's
+practically a Prime configuration with some tweaks, but the use of ECM and the
+targeting computer move it around in the current description scheme.  The
+"Battlefield management" portion of its job description comes from the ECM and
+the extended ammo bins intended for Smoke rounds.  Disrupting electronics, and
+controlling line of sight to cover it's Star can help achieve miraculous things.
+On the flip side is a "Scout" variant.  Active probes, NARC, and even an ATM
+with it's integral Artemis systems all place this configuration well within the
+D category.  Spare flamers, and a medium pulse laser help deal with the hidden
+attackers and infantry which tend to be a scouts first and occasionally last
+contact with the enemy.
+The most common Unusual variant of the electronics configurations mounts an
+Inner Sphere produced C3 master.  Though Clan mechwarriors may disdain such
+systems as dishonorable,  their vehicle crews hardly agree.  Freed from the
+constraints of Zelbriggen and more accustomed to using teamwork to bring down
+more powerful foes, integrating a Star as a C3 Network just makes sense.  For a
+full star a truncated Type 1 communications link is employed.  a Central master
+links 3 other masters, each of which controls 2 additional slaves for a total
+of 10 units.  Though rare for now, if such formations are sufficiently enhanced
+to justify the cost, there is a possibility that the Clans just might apply
+their superior technology to large scale C3 networks.
+Variants:
+Despite being relatively new, there is a major production level variation on
+the Perun.  Referred to as a Perun (T).  A Slower tracked version of this tank
+is otherwise identical to the more common wheeled chassis.  Once again this
+makes sense from a cost effectiveness standpoint.  Reusing the hull allows a
+streamlining of production,  while the availability of a tracked version of the
+tank allows them to be used in harsher terrain then they normally can handle.
+Then there are armor upgrades.  Though standard armor was chosen for it's low
+price, some units have found the resources to upgrade their tanks.
+Ferro-Fibrous armor upgrades are somewhat common, though the upgrade
+occasionally forces a reworking of a tank's weapons configuration.  If they can
+find it, Ferro-Lamelor armor is of course the armor of choice.  Most tanks will
+never see such an upgrade though.  The vast majority of Perun's produced are
+spread through the Clan's second an third tier holdings, preforming the ever
+important duty of holding ground, showing the flag, and promising to increase
+the butcher's bill for any raider dumb enough to tangle with them on their own
+ground.
+Additional OOC notes:
+Not 100% sure where this design came from.  I decided the clans needed a cheap
+vehicle to fill up their territory with.  I decided on 30 tons as an optimized
+tonnage without needing that 3rd crewmen.  As usual the balancing act of
+weapons, armor, and mobility took agonizing hours of indecision to resolve.
+Eventually though I decided that the tank had to have 14 tons of pod space to
+match one of my other Clan Omni vehicles the Badb.  I find it amusing when
+different omni units can cross swap configurations.  (Kit fox, Adder, Nova...
+16 tons of pod space.  It gets hilarious when you put 12 ERMedium laser on the
+Kit fox...)  The next major decision was to make it wheeled, for reasons which
+are explained in the fluff.  Admittedly those reasons showed while I was
+writing said fluff...
+Minor appoligies about the formatting of the wall of stats.  SAW isn't exporting this design to HTML
+================================================================================
+Equipment   Type Rating   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard      15 points     3.00
+Engine:     Fusion Engine        100        4.50
+Cruise MP:  4
+Flank MP:   6
+Heat Sinks: Single Heat Sink     10        0.00
+Control Equipment:                 1.50
+Lift Equipment:                  0.00
+Turret:                         1.00
+Armor:      Standard Armor       AV -  96  6.00
+Armor
+Factor
+Front     24
+Left/Right   19/19
+Turret     19
+Rear     15
+================================================================================
+Loadout Name: Prime  Cost: 977,500
+Tech Rating/Era Availability: F/X-X-E-A       BV2: 861
+Equipment   Type Rating   Mass
+--------------------------------------------------------------------------------
+Heat Sinks: Single Heat Sink     15        5.00
+Equipment Location    Heat     Spaces     Mass
+--------------------------------------------------------------------------------
+ER PPC       T 15        1 6.00
+2 LRM-5s     T 4 2 2.00
+@LRM-5 (24)  BD        - 0 1.00
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      3    Points: 9
+4w 3       3       3       0      1     0   Structure:  2
+Special Abilities: OMNI, TUR(3/3/3), IF 1
+================================================================================
+Loadout Name: Prime 2        Cost: 807,875
+Tech Rating/Era Availability: F/X-X-E-A       BV2: 766
+Equipment   Type Rating   Mass
+--------------------------------------------------------------------------------
+Heat Sinks: Single Heat Sink     16        6.00
+Equipment Location    Heat     Spaces     Mass
+--------------------------------------------------------------------------------
+4 Medium Pulse Lasers        T 16        4 8.00
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      3    Points: 8
+4w 4       4       0       0      1     0   Structure:  2
+Special Abilities: OMNI, ENE, TUR(4/4/0)
+================================================================================
+Loadout Name: A      Cost: 1,223,313
+Tech Rating/Era Availability: F/X-X-E-A       BV2: 847
+Equipment   Type Rating   Mass
+--------------------------------------------------------------------------------
+Equipment Location    Heat     Spaces     Mass
+--------------------------------------------------------------------------------
+4 ER Small Lasers    FR        8 4 2.00
+6 SRM-6s     T 24        6 9.00
+Small Pulse Laser    T 2 1 1.00
+@SRM-6 (30)  BD        - 0 2.00
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      3    Points: 8
+4w 6       6       0       0      1     0   Structure:  2
+Special Abilities: OMNI, TUR(4/4/0, SRM 4/4/0), SRM 4/4/0
+================================================================================
+Loadout Name: A2     Cost: 1,150,000
+Tech Rating/Era Availability: F/X-X-E-A       BV2: 889
+Equipment   Type Rating   Mass
+--------------------------------------------------------------------------------
+Equipment Location    Heat     Spaces     Mass
+--------------------------------------------------------------------------------
+2 LRM-15s    T 10        2 7.00
+4 AP Gauss Rifles    T 4 4 2.00
+Heavy Medium Laser   T 7 1 1.00
+@LRM-15 (24) BD        - 0 3.00
+@AP Gauss Rifle (40) BD        - 0 1.00
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      3    Points: 9
+4w 4       4       2       0      1     0   Structure:  2
+Special Abilities: OMNI, TUR(4/4/2, LRM 2/2/2, IF 2/2/2), LRM 2/2/2, IF 2
+================================================================================
+Loadout Name: B      Cost: 1,250,625
+Tech Rating/Era Availability: F/X-X-E-A       BV2: 884
+Equipment   Type Rating   Mass
+--------------------------------------------------------------------------------
+Equipment Location    Heat     Spaces     Mass
+--------------------------------------------------------------------------------
+2 ER Medium Lasers   FR        10        2 2.00
+HAG-20       T 4 1        10.00
+@HAG-20 (12) BD        - 0 2.00
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      3    Points: 9
+4w 3       3       2       0      1     0   Structure:  2
+Special Abilities: OMNI, TUR(2/2/2, FLK 1/1/1), FLK 1/1/1
+================================================================================
+Loadout Name: B2     Cost: 1,135,625
+Tech Rating/Era Availability: F/X-X-E-A       BV2: 738
+Equipment   Type Rating   Mass
+--------------------------------------------------------------------------------
+Equipment Location    Heat     Spaces     Mass
+--------------------------------------------------------------------------------
+Ultra AC/20  FR        7 1        12.00
+@Ultra AC/20 (10)    BD        - 0 2.00
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      3    Points: 7
+4w 3       3       0       0      1     0   Structure:  2
+Special Abilities: OMNI, TUR()
+================================================================================
+Loadout Name: C      Cost: 977,500
+Tech Rating/Era Availability: F/X-X-E-A       BV2: 551
+Equipment   Type Rating   Mass
+--------------------------------------------------------------------------------
+Equipment Location    Heat     Spaces     Mass
+--------------------------------------------------------------------------------
+Bulldozer    FR        0 1 2.00
+Lift Hoist   FR        0 1 3.00
+(R) Bridgelayer, Heavy       RR        0 1 6.00
+2 ER Medium Lasers   T 10        2 2.00
+2 Machine Guns       T 0 2 0.50
+@MG (1/2) (100)      BD        - 0 0.50
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      3    Points: 6
+4w 2       2       0       0      1     0   Structure:  2
+Special Abilities: OMNI, ENG, TUR(2/2/0)
+================================================================================
+Loadout Name: C2     Cost: 769,062
+Tech Rating/Era Availability: F/X-X-E-A       BV2: 587
+Equipment   Type Rating   Mass
+--------------------------------------------------------------------------------
+Equipment Location    Heat     Spaces     Mass
+--------------------------------------------------------------------------------
+2 Micro Pulse Lasers T 2 2 1.00
+2 LRM-10s    T 8 2 5.00
+Infantry Compartment (5.0 tons)      BD        0 1 5.00
+@LRM-10 (36) BD        - 0 3.00
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      3    Points: 6
+4w 2       2       2       0      1     0   Structure:  2
+Special Abilities: OMNI, TUR(2/2/2, LRM 1/1/1, IF 1/1/1), LRM 1/1/1, IF 1
+================================================================================
+Loadout Name: D      Cost: 1,243,438
+Tech Rating/Era Availability: F/X-X-E-A       BV2: 846
+Equipment   Type Rating   Mass
+--------------------------------------------------------------------------------
+Equipment Location    Heat     Spaces     Mass
+--------------------------------------------------------------------------------
+Large Pulse Laser    T 10        1 6.00
+2 SRM-6s     T 8 2 3.00
+ECM Suite    BD        0 1 1.00
+Targeting Computer   BD        - 1 2.00
+@SRM-6 (30)  BD        - 0 2.00
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      3    Points: 8
+4w 3       3       2       0      1     0   Structure:  2
+Special Abilities: OMNI, ECM, TUR(3/3/2, SRM 2/2/0), SRM 2/2/0
+================================================================================
+Loadout Name: D2     Cost: 1,308,125
+Tech Rating/Era Availability: F/X-X-E-A       BV2: 697
+Equipment   Type Rating   Mass
+--------------------------------------------------------------------------------
+Equipment Location    Heat     Spaces     Mass
+--------------------------------------------------------------------------------
+Narc Launcher        T 0 1 2.00
+2 Flamers    T 6 2 1.00
+ATM-9        T 6 1 5.00
+Medium Pulse Laser   T 4 1 2.00
+Active Probe BD        0 1 1.00
+@Narc (Homing) (6)   BD        - 0 1.00
+@ATM-9 (HE) (7)      BD        - 0 1.00
+@ATM-9 (7)   BD        - 0 1.00
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      3    Points: 7
+4w 4       3       1       0      1     0   Structure:  2
+Special Abilities: OMNI, SNARC, PRB, RCN, TUR(4/3/1)
+================================================================================
+Loadout Name: B3     Cost: 876,875
+Tech Rating/Era Availability: E/X-X-E-A       BV2: 706
+Rules Level: Experimental Tech
+Equipment   Type Rating   Mass
+--------------------------------------------------------------------------------
+Equipment Location    Heat     Spaces     Mass
+--------------------------------------------------------------------------------
+10 Medium Chem Lasers        T 20        10       10.00
+@Medium Chem Laser (120)     BD        - 0 4.00
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      3    Points: 7
+4w 5       5       0       0      1     0   Structure:  2
+Special Abilities: OMNI, ENE, TUR(5/5/0)
+================================================================================
+Loadout Name: D3     Cost: 2,952,625
+Tech Rating/Era Availability: X/X-X-X-A       BV2: 628
+Rules Level: Experimental Tech  Tech Base: Mixed
+Equipment   Type Rating   Mass
+--------------------------------------------------------------------------------
+Heat Sinks: Single Heat Sink     12        2.00
+Equipment Location    Heat     Spaces     Mass
+--------------------------------------------------------------------------------
+2 Light Machine Guns FR        0 2 0.50
+C3 Computer (Master) T 0 1 5.00
+ER Large Laser       T 12        1 4.00
+LRM-5        T 2 1 1.00
+@LRM-5 (24)  BD        - 0 1.00
+@LMG (1/2) (100)     BD        - 0 0.50
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      3    Points: 6
+4w 2       2       2       0      1     0   Structure:  2
+Special Abilities: OMNI, C3M, TAG, MHQ5, TUR(2/2/2)
+================================================================================
+Loadout Name: A3     Cost: 1,092,500
+Tech Rating/Era Availability: E/X-X-E-A       BV2: 605
+Rules Level: Advanced Rules
+Equipment   Type Rating   Mass
+--------------------------------------------------------------------------------
+Equipment Location    Heat     Spaces     Mass
+--------------------------------------------------------------------------------
+Arrow IV Missile     FR        10        1        12.00
+@Arrow IV (Homing) (10)      BD        - 0 2.00
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      3    Points: 6
+4w 2       0       0       0      1     0   Structure:  2
+Special Abilities: OMNI, ARTAC, TUR()
+================================================================================
+Loadout Name: C3     Cost: 589,088
+Tech Rating/Era Availability: E/X-X-E-A       BV2: 282
+Rules Level: Advanced Rules
+Equipment   Type Rating   Mass
+--------------------------------------------------------------------------------
+Equipment Location    Heat     Spaces     Mass
+--------------------------------------------------------------------------------
+Searchlight  FR        0 1 0.50
+(R) Fluid Suction System, Standard   RR        0 1 1.00
+Searchlight  T 0 1 0.50
+2 Fluid Guns T 0 2 4.00
+Cargo, Liquid (8.0 tons)     BD        0 1 8.00
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      3    Points: 3
+4w 0       0       0       0      1     0   Structure:  2
+Special Abilities: OMNI, SRCH, TUR()
+User Reviews
+12/16/2014
+Thunder
+@Orochi Cavalcanti
+Really. The Configurations are the easy part. Too many years of playing, too many other omni configurations. It all started with my Bolo tank. IS 50 tons. omni. Over 20 configurations, before the crash, which was over a decade ago. This tank just borrows already established archtypes of weapon configurations (Go Look up the Badb... It was mentioned before. there are More configurations that can be borrowed over there.) I'd say that 2 units of time went into deciding how much armor and movement to give it along with deciding if the result was interesting enough to be worth posting. 1 unit of time went into the configurations. And 2 more units of time went into typing it all up.
+As for the C3 Networked configurations. I figure the C3 is from salvage. Mechwarriors wouldn't use the things, but tankers will. That is also the only configuration over 2 Million, and it's because of the C3 Master. Next most expensive is 1.3M, and has lots of advanced electronics and weapons. (D2 Configuration.)
+I would not say this is a Home Clan design. I'm sure they have their own version of it, but its the Invading clans that really needed spare vehicles to hold ground.
+But what would you do with more speed? Come into range of a force with even more firepower faster? Try to outrun Aerospace fighters? Speed has it's advantages and is generally nice to have, but discounting slower units who lack it is generally a mistake.
+@Donteras:
+Can't tell if you're serious or sarcastic.
+If Serious, it really wasn't that much work. Fluff is very straight forward explanation of the configurations without much creativity included. And Omni-configurations in overwhelming abundance is just how I think in terms of omni units. The break down really does follow that Prime A B C thing. Pick a type of weapons, what can be done with them. Pick the next type, throw out some examples of what can be done.
+Now if it was Sarcasm, well then I guess you're onto me. But as mentioned before its hard to pick up tone over the interwebs.
+@Ogre4hire.
+Its accepted that these tanks will die in combat. So much so that I considered naming it the St.Jude, patron saint of hopeless causes. It's real advantage is in having enough Dakka to worry potential enemies. No one wants to walk into the range of 10 ERPPC's for example. The Idea is to place about a Star of these tanks near semi important locations. From there the break down is honorable opponents vs dishonorable opponents. Against other clans acting honorably, the hope is that they will bid below an acceptable cutoff.
+"We defend with a Star of Light vehicles."
+"Well crap, we will look bad if we bid anything higher then that. Uh we attack with 2 Light mechs and 2 Medium mechs."
+"Bugger that. I bid 4 Light mechs."
+"You are Crazy. Fine go do that and die. Your Codex will show great and glorious defeat against mere vehicles."
+Against Dishonorable opponents...
+"I Pirate bob shall attack this depot and make off with great clan tech booty!"
+"Uh sir. they have 10 tanks and we only have 4 battlemechs. And I hear these guys are crazy we'll probably lose a mech or two if we try. I don't think the booty is worth that much risk."
+"Arrg You're right. Lets go attack somewhere else instead."
+As for mobility, With roads it's 5/8. Otherwise, its supposed to be a defender. It should have the interior position allowing it to cut the distance it needs to travel. Once engaged it's Stand and fire, Hold the Line time.
+@Ogre4hire 2:
+True, but the advantage of anti-Vehicle weapons is lessened by the basic fragility of the tank. By the time you could get a Technical knock out with Critical hit weapons, you're likely to already have a full knock out from pure damage. What I would really not like to see is protomechs deployed against these tanks. 2 points worth of heavy protomechs has the armor and firepower mix to take on a star of these tanks without much trouble. Plus it looks good from the "Point" and tonnage measures. Protomechs would cost more, but their losses in the end would be less then the tank's losses.
+12/16/2014
+4   Orochi Cavalcanti
+It is hard times when honorable claners have to retreat to desgra spheroid economics ... and tatics ... who gave a C3 blue print to home clans?
+Good omni vee ... And you put a lot of time on so much variants.
+Some of them are far from cheap, costing more than 2 million, but you cant expect that clanners understand the concept and stay on the cheap side, aff?
+My only concern is the speed, too slow for my personal taste
+12/18/2014
+Donteras
+I gotta admire how much work went into this TRO.
+@Thunder: You make Sarcasm sound so much better. Unfortunately I was serious. I try to avoid sarcasm when I type. Like you said, no inflection possible.
+12/15/2014
+Ogre4Hire
+Well, having a light vehicle that's that slow always worries me, but it is designed to be cheap so the speed makes sense. It otherwise looks like a pretty decent design.
+@Thunder- You just hope that the other Clan isn't loading up with LB-X ACs and Inferno SRMs.

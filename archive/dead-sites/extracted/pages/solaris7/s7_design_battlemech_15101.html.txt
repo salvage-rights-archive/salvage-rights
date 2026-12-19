@@ -1,0 +1,110 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=15101
+WAYBACK CAPTURE: 20110513034622
+FILE: pages/solaris7/s7_design_battlemech_15101.html
+TITLE: Sparkman SKM-2S
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15101
+THURSDAY, MAY 05, 2011
+136 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15101 ]
+Sparkman SKM-2S
+Level: Custom Level 1 / 3026
+Era [Rules]: Succession Wars [Introductory]
+Technology: Inner Sphere  Biped
+Tonnage: 30 Tons
+Designer: mik
+Armory: Arbiter of Simplicity Armory / Mainline
+SKM-2S Sparkman
+Chassis: StarCorp 100
+Power Plant: VOX 180
+Cruising Speed: 64.5
+Maximum Speed: 96.75
+Jump Jets: Pitban LFT-50
+Jump Capacity: 120 meters
+Armor: StarGuard 3056 Ferro-Fiberous
+Armament:
+4 Photech 806c Medium Lasers
+Manufacturer: StarCorp Industries
+Primary Factory: Terra
+Communications System: Telestar Model XTD-67A1
+Targeting and Tracking System: Starlight Seeker LX-4K
+Overview:
+-Log 2: Sparkman-
+And so I was led around the factory, letting me sleep as well. Man, he's quite a friendly man.
+"Behold, our premier scout; the Sparkman!"
+"This 30-ton beauty is quite the speedy one, and it still has enough weapons to
+pack a punch. Add some jump jets for good measure, and it's ready to
+hail Medium Lasers on their heads!"
+"But that's not the main purpose. It's designed to scout areas, and it's maneuverability does that to their end. The Medium Lasers are just for defense."
+I stared upon the 'mech. It was not as massive or imposing as what I've seen, considering I saw an Atlas in combat. But that's no problem, seeing as it is a light 'mech, after all.
+A voice called out from down the lane.
+"Hey! That's not all, laddie. Come here, there are lots more to see."
+And so I went.
+And a last thing the Arbiter whispered to me:
+"We had an agreement with StarCorp Industries for this."
+-Log end-
+Capabilities:
+The Sparkman is designed with scouting in mind, and it's capabilities are designed around it.
+It is powered by a VOX 180 engine, capable of propelling the Sparkman to 96.75 kilometers per  hour.
+Accompanying this is four Pitban LFT-50 Jump Jets, capable of boosting the Sparkman to 120 meters high.
+Protecting the Sparkman is five tons of StarGuard 3056 Ferro-Fiberous Armor.
+For self-defense, the Sparkman is armed with four Medium Lasers, one in each arm and torso.
+Fourteen heat sinks keeps the Sparkman cool, but they have trouble with keeping the jump jets and the lasers cool at the same time.
+To keep costs to a mininum, all of the materials are contracted from a nearby manufacturer: StarCorp Industries.
+Deployment:
+With it's low cost and efficiency, plus it's simplicity, the Sparkman has been used by several factions.
+It's low tech requirement kept it from being unable to be built during the Succession Wars.
+It's low tech requirement is also it's disadvantage: it is outgunned by more advanced models.
+Known Variants:
+There are no official variants.
+However, it's ease of reparation caused many variations to arise, as the Succession Wars made many Mechwarriors scavenge for parts.
+SKM-2S Sparkman
+Technology Base: - Inner Sphere - Level 1
+Equipment                                                Mass
+Internal Structure:                                        3
+Engine:                180                                 7
+Walking MP:         6
+Running MP:         9
+Jumping MP:         4
+Heat Sinks:            14                                  4
+Gyro:                                                      2
+Cockpit:                                                   3
+Armor Factor:          80                                  5
+Internal          Armor
+Structure          Value
+Head                    3                6
+Center Torso           10               13
+Center Torso(rear)                       7
+R/L Torso               7                8
+R/L Torso(rear)                          6
+R/L Arm                 5                5
+R/L Leg                 7                8
+Weapons and Ammo                     Location   Critical  Tonnage
+Medium Laser                            LA          1        1
+Medium Laser                            LT          1        1
+Jump Jet                                LL          2      0.5
+Jump Jet                                RL          2      0.5
+Medium Laser                            RT          1        1
+Medium Laser                            RA          1        1
+User Reviews
+5/8/2011
+macross_green
+14 heat sinks? I like having plenty of Heat Sinks on my designs, but honestly, that's over-sinked by at least two. I'd use the weight gained by dropping two heat sinks by adding full jump capacity and two small lasers to handle infantry, as Warhawk suggested. Doing this helps, I think, in giving the battlemech a little personality as well. Besides, too many heat sinks on a design that doesn't need 'em spoils the pilots.
+5/6/2011
+Ice Hellion
+Nice lvl 1 Light 'Mech.
+Check your fluff as it says "Protecting the Sparkman is five tons of StarGuard 3056 Ferro-Fiberous Armor" and in 3026, there is no Ferro-Fibrous.
+5/6/2011
+Warhawk
+Nice bit of fluff for a first entry. I'd almost recommend dropping one of the ML's for full jump to get a really capable scout out of the 'Mech or go with a pair of SL's for anti-infantry gear.
+Have you heard of SSW? It allows you to post to the site with nice HTML and does all of the calculations for you. There's a thread on the message board with the download link or go to one of my designs and the link is at the bottom.
+Design Updated on 5/6/2011 1:35:09 AM
+Design Updated on 5/5/2011 11:58:53 PM
+Design Updated on 5/5/2011 11:57:50 PM
+Design Updated on 5/5/2011 11:56:27 PM
+5/6/2011
+mik
+Er, temporary picture.
+EDIT: QUAD EDIT!
+oh wait. 5x EDIT COMBO!
+EDIT2: I don't see.

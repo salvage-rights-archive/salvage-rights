@@ -1,0 +1,116 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=15104
+WAYBACK CAPTURE: 20110513034349
+FILE: pages/solaris7/s7_design_battlemech_15104.html
+TITLE: Spore Spewer SPS-1Y
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15104
+FRIDAY, MAY 06, 2011
+128 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15104 ]
+Spore Spewer SPS-1Y
+Level: Custom Level 1 / 3026
+Era [Rules]: Succession Wars [Introductory]
+Technology: Inner Sphere  Biped
+Tonnage: 55 Tons
+Designer: mik
+Armory: Arbiter of Simplicity Armory / Mainline
+Spore Spewer SPS-1Y
+Rules Level: | Introductory |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3027 |
+Extinct By: | Never |
+Chassis: | StarCorp 100 (Modified - 55 Tons) Standard |
+Power Plant: | VOX 165 Fusion Engine |
+Cruising Speed: | 32.4 km/h |
+Maximum Speed: | 54.0 km/h |
+Jump Jets: | Pitban LFT-50 |
+Jump Capacity: | 90 meters |
+Armor: | StarGuard 3056 (Modified - Standard) Standard Armor |
+Armament: |
+2 Holly (Modified - 5 racks removed) LRM-15s |
+4 Photech 806c Medium Lasers |
+Manufacturer: | StarCorp Industries |
+Primary Factory: | Terra |
+Communications System: | Telestar Model XTD-67A1 |
+Targeting and Tracking System: | Starlight Seeker LX-4K (Modified - Added missile lock-on) |
+Overview
+-Log 5: Spore Spewer-
+"See? Told you it won't be all lasers this time."
+It resembled the Ryoken, down to the laser and missile setup.
+"This, here, is the Spore Spewer, our long-ranged support 55-tonner. Armed with twin Holly LRM-20s engineered to shoot out 15 missiles only, and a quadro Medium Laser set, this thing can bomb from afar and still hold it's own in a close confrontation."
+"Uh-huh. I've been noticing lately that modifications are quite common here."
+"Well, did the saying 'Customization' made you think?"
+"No, not exactly. I thought it's only restricted to 'mechs."
+"Well, it's not."
+"Oh. And I gotta sleep now, it's getting late."
+"Be my guest."
+-Log ended-
+Capabilities
+The Spore Spewer is designed for long ranged combat, and does not require much speed to do so. As such, speed was reduced, and so was the number of jump jets.
+Its primary weapons are a pair of modified Holly LRM-20 launchers, made into LRM-15 launchers, each provided with three tons of ammo. Since CASE is not available, this provides a risk.
+It's secondary weapons, should an enemy manage to close in, are four medium lasers, two in each arm.
+Nine tons of armor protect it.
+Deployment
+This 'mech is often seen at the back lines, acting as artillery support.
+It's price is, oddly enough, similar to that of the Shockstar.
+Known Variants
+No official variants are available.
+A large amount of unofficial variants, however, have sprung up.
+Technology Base: | Inner Sphere | 55.00 tons |
+Chassis Config: | Biped | Cost: | 3,825,090 C-Bills |
+BV2: | 1,252 | Tech Rating/Era Availability: | D/X-E-D |
+|
+Equipment | | | Mass |
+Internal Structure: | Standard | 5.50 |
+Engine: | 165 | Fusion Engine | 6.00 |
+Walking MP: | 3 |
+Running MP: | 5 |
+Jumping MP: | 3 Standard |
+Jump Jet Locations: 1 CT, 1 LL, 1 RL | 1.50 |
+Heat Sinks: | 14 - Single (6 in engine) | 4.00 |
+Heat Sink Locations: 2 LT, 2 RT, 2 LA, 2 RA |
+Gyro: | Standard | 2.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: | 144 points - Standard Armor | 9.00 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 18 | 21 |
+Center Torso (rear): | | 6 |
+R/L Torso: | 13 | 18 |
+R/L Torso (rear): | | 5 |
+R/L Arm: | 9 | 13 |
+R/L Leg: | 13 | 18 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+LRM-15 | RT | 5 | 3 | 7.00 |
+LRM-15 | LT | 5 | 3 | 7.00 |
+2 Medium Lasers | RA | 6 | 2 | 2.00 |
+2 Medium Lasers | LA | 6 | 2 | 2.00 |
+@LRM-15 (24) | RT | -- | 3 | 3.00 |
+@LRM-15 (24) | LT | -- | 3 | 3.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 5 | Points: 13 |
+3j | 2 | 2 | 0 | 0 | 2 | 0 | Structure: 5 | |
+Special Abilities: SRCH, ES, SOA, LRM 1/1/1, IF 1 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+5/10/2011
+jadedtoxicpixie
+Design wise I might trim the heat sinks a little to go for more armour - as pointed out, your movement mods are not going to be great at the best of times.
+Which brings to the same thing as everyone else - you're going to get hit, *a lot*. Unless you can interpose something more dangerous between you & the foe, that's a more tempting target.
+I can see this working as support to a heavy or assault lance, as a cheap way to cover their advance to contact. In a Lance with more mobile companions it'll (probably) get picked on & killed very swiftly!
+5/9/2011
+5   Thunder
+Well seeing as that I'm not a fan of the wasteful expenditure on resources inherent in building fast mechs. I like it. It's a mini catapult, but with more ammo.
+5/9/2011
+macross_green
+I'd definitely recommend increasing the movement rate to 4/6 if possible. As it is, it's a slower Apollo, though the increased ammo is nice. Are these made with a conscious limitation to pre-3030 technology only, but are produced beyond the 3040s? I ask, since you mentioned CASE, which likely wouldn't have been known by many in 3027. I also have to wonder if it'd be worth it to remove a ton of ammo or two to increase the armor more, since this thing won't be escaping any incoming hits.
+5/6/2011
+Ice Hellion
+You said it yourself: too slow but quite versatile.
+5/6/2011
+mik
+Er, what the? It's too slow!

@@ -1,0 +1,72 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2435
+WAYBACK CAPTURE: 20010601001401
+FILE: pages/solaris7/s7_old_weapons_2435.html
+TITLE: Cryogenic Coolant System
+
+|
+Custom Weaponry |
+Cryogenic Coolant System |
+BattleMech |
+|
+The Cryogenic Coolant System is a very large vent-like system that dissapates heat much more effectively than standard heat sinks. The unit is comprised of a very large fan that pushes heated air out of the battlemech after it has been mixed with liquid nitrogen. What this does is during the heat phase the Cryogenic Coolant System dissapates 10 heat, making it function as though it were 5 double heat sinks. The system takes up 5 critical spots, but can only be placed in either the left or right torso areas (since these areas are closest to the battlemech's reactor). If any portion of the coolant system takes a critical hit it is considered destroyed an no longer functions.
+|
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+0 |
+0 |
+0 |
+|
+|
+Weight: |
+5 |
+|
+Damage: |
+0 |
+Heat: |
+0 |
+|
+Criticals: |
+5 |
+Ammo: |
+0 |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+User R.K. (2)
+5/15/2001 12:16:08 PM |
+Rating 2
+|
+|
+Why don't you place two heat exchangers on each side RT/LT
+1 crit a piece with liquid nitrogen circulation system and
+two fans. whole thing weight 1 ton and take 2 differnet
+spaces. use in conjuction with double heat sinks in torso
+locations to raise thier efficientcy. Bonus of maybe 1 or 2. |
+|
+|
+|
+Overall Rating
+2   |

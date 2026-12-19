@@ -1,0 +1,93 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=14504
+WAYBACK CAPTURE: 20101016190850
+FILE: pages/solaris7/s7_design_battlemech_14504.html
+TITLE: Bane Iota-I
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14504
+WEDNESDAY, OCTOBER 06, 2010
+106 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14504 ]
+Bane Iota-I
+Level: Custom Level 2 / 3075
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Clan  Biped
+Tonnage: 100 Tons
+Designer: JadeWolf
+Armory: Developement Archive
+Bane Iota-I
+Rules Level: | Tournament Legal |
+Technology Base: | Clan |
+Chassis Config: | Biped |
+Production Year: | 3070 |
+Earliest Production Year: | 3069 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 300 Fusion Engine |
+Cruising Speed: | 32.400000000000006 km/h |
+Maximum Speed: | 54.0 km/h |
+Jump Jets: | Unknown |
+Jump Capacity: | 90 meters |
+Armor: | Unknown Standard Armor |
+Armament: |
+1 HAG-30 |
+1 LB 20-X AC |
+3 Medium Pulse Lasers |
+1 MG Array (3 MG) |
+2 Small Pulse Lasers |
+1 ECM Suite |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Technology Base: | Clan | 100,00 tons |
+Chassis Config: | Biped | Cost: | 11.754.500 C-Bills |
+BV2: | 3.012 | Tech Rating/Era Availability: | F/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 5,00 |
+Internal Locations: 1 CT, 2 LT, 2 RT, 1 LL, 1 RL |
+Engine: | 300 | Fusion Engine | 19,00 |
+Walking MP: | 3 |
+Running MP: | 5 |
+Jumping MP: | 3 Standard |
+Jump Jet Locations: 1 CT, 1 LT, 1 RT | 6,00 |
+Heat Sinks: | 14 (28) - Double (12 in engine) | 4,00 |
+Heat Sink Locations: 1 RT, 1 RA |
+Gyro: | GyroStandard | 3,00 |
+Cockpit: | Standard | 3,00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: | 296 points - Standard Armor | 18,50 |
+CASE Locations: LT, RA | 0,00 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 31 | 49 |
+Center Torso (rear): | | 12 |
+R/L Torso: | 21 | 31 |
+R/L Torso (rear): | | 11 |
+R/L Arm: | 17 | 31 |
+R/L Leg: | 21 | 40 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Medium Pulse Laser | RT | 4 | 1 | 2,00 |
+ECM Suite | RT | 0 | 1 | 1,00 |
+2 Small Pulse Lasers | RT | 4 | 2 | 2,00 |
+Medium Pulse Laser | LT | 4 | 1 | 2,00 |
+MG Array (3 MG) | LT | 0 | 1 | 0,25 |
+3 Machine Guns | LT | 0 | 3 | 0,75 |
+HAG-30 | RA | 6 | 8 | 13,00 |
+LB 20-X AC | LA | 6 | 9 | 12,00 |
+Medium Pulse Laser | LA | 4 | 1 | 2,00 |
+@HAG-30 (12) | RT | -- | 3 | 3,00 |
+@LB 20-X (Cluster) (10) | LT | -- | 2 | 2,00 |
+@LB 20-X (Slug) (5) | LT | -- | 1 | 1,00 |
+@MG (1/2) (100) | LT | -- | 1 | 0,50 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 10 | Points: 30 |
+3j | 7 | 6 | 2 | 0 | 4 | 0 | Structure: 8 | |
+Special Abilities: ECM, CASE, SRCH, ES, SOA, FLK 3/3/2 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+10/7/2010
+Ice Hellion
+Interesting modern upgrade.

@@ -1,0 +1,780 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=414
+WAYBACK CAPTURE: 20050825111046
+FILE: pages/solaris7/s7_design_battlemech_414.html
+TITLE: Titan Omni
+
+Titan - Omni : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #414
+SUNDAY, OCTOBER 10, 2004
+UPDATE: 10/27/2004
+113 DOWNLOADS
+Titan Omni |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Lycaon |
+Armory: |
+Starleage Defense Industries |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+House Allard-Liao |
+Inner Sphere |
+|
+House Davion |
+Inner Sphere |
+|
+House Kurita |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Magnusson |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+JarnFolk |
+Inner Sphere |
+|
+New Star League |
+Inner Sphere |
+|
+BATTLEROM IMAGE NOVEMBER 25, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 400 |
+26.5T |
+Gyro: |
+Standard |
+4T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+16 [32] |
+6T |
+|
+16 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+5 |
+19 |
+Head |
+3 |
+9 |
+Center Torso |
+31 |
+45/16 |
+L/R Torso |
+21 |
+32/10 |
+L/R Arm |
+17 |
+34 |
+L/R Leg |
+21 |
+41 |
+|
+Prime |
+Battle Value: |
+1772 |
+|
+C-Bill Cost: |
+35,906,668 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Targeting Computer |
+LT |
+3 |
+3 |
+2 |
+ER Large Laser |
+LA |
+4 |
+10 |
+1 |
+LRM-15 |
+RA |
+3 |
+7 |
+1 |
+Double Heat Sink |
+RA |
+3 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Streak SRM-4 |
+LT |
+1 |
+3 |
+1 |
+C3 Slave |
+H |
+1 |
+1 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+1 |
+Streak SRM-4 |
+RT |
+1 |
+3 |
+3 |
+Ammo (LRM-15) 8 |
+RT |
+3 |
+3 |
+1 |
+Ammo (Streak SRM-4) 25 |
+RT |
+1 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+29 |
+36.5 |
+Alpha |
+Battle Value: |
+1897 |
+|
+C-Bill Cost: |
+31,085,334 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C3 Master |
+LT |
+5 |
+5 |
+1 |
+ER PPC |
+LA |
+3 |
+7 |
+1 |
+ER PPC |
+RA |
+3 |
+7 |
+1 |
+Gauss Rifle |
+RT |
+7 |
+15 |
+1 |
+Ammo (Gauss Rifle) 8 |
+RT |
+1 |
+1 |
+1 |
+Ammo (Gauss Rifle) 8 |
+H |
+1 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+21 |
+36.5 |
+Beta |
+Battle Value: |
+1708 |
+|
+C-Bill Cost: |
+35,669,168 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C3 Slave |
+H |
+1 |
+1 |
+1 |
+ER PPC |
+LA |
+3 |
+7 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+3 |
+Medium Pulse Laser |
+LT |
+3 |
+6 |
+1 |
+Rotary AC/5 |
+RA |
+6 |
+10 |
+1 |
+MRM-20 |
+RT |
+3 |
+7 |
+1 |
+Ammo (MRM-20) 12 |
+RT |
+1 |
+1 |
+3 |
+Ammo (Rotary AC/5) 20 |
+RT |
+3 |
+3 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+24 |
+36.5 |
+Charlie |
+Battle Value: |
+1674 |
+|
+C-Bill Cost: |
+37,362,292 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LRM-15 |
+LA |
+3 |
+7 |
+1 |
+Artemis IV FCS |
+LA |
+1 |
+1 |
+1 |
+LRM-15 |
+RA |
+3 |
+7 |
+1 |
+Artemis IV FCS |
+LA |
+1 |
+1 |
+1 |
+LRM-15 |
+RT |
+3 |
+7 |
+1 |
+Artemis IV FCS |
+RT |
+1 |
+1 |
+3 |
+Ammo (LRM-15) 8 |
+LT |
+3 |
+3 |
+1 |
+C3 Slave |
+LT |
+1 |
+1 |
+1 |
+ER Medium Laser |
+LT |
+1 |
+1 |
+1 |
+ER Small Laser |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+ER Medium Laser |
+H |
+1 |
+1 |
+1 |
+ER Medium Laser |
+CT |
+1 |
+1 |
+1 |
+ER Medium Laser |
+RT |
+1 |
+1 |
+3 |
+Ammo (LRM-15) 8 |
+RT |
+3 |
+3 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+26 |
+36.5 |
+Lyran |
+Battle Value: |
+1756 |
+|
+C-Bill Cost: |
+37,646,668 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LB 20-X AC |
+RA |
+11 |
+14 |
+3 |
+Ammo (LB 20-X AC) 5 |
+RT |
+3 |
+3 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+ER PPC |
+LA |
+3 |
+7 |
+3 |
+Medium Pulse Laser |
+LT |
+3 |
+6 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+1 |
+C3 Slave |
+H |
+1 |
+1 |
+1 |
+Beagle Active Probe |
+LT |
+2 |
+1.5 |
+1 |
+Guardian ECM |
+LT |
+2 |
+1.5 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+|
+Totals |
+|
+30 |
+36.5 |
+Kurita |
+Battle Value: |
+1619 |
+|
+C-Bill Cost: |
+41,689,792 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+PPC |
+LA |
+3 |
+7 |
+1 |
+Large Laser |
+LA |
+2 |
+5 |
+1 |
+PPC |
+RA |
+3 |
+7 |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+1 |
+C3 Master |
+LT |
+5 |
+5 |
+1 |
+C3 Master |
+RT |
+5 |
+5 |
+1 |
+ER Small Laser |
+H |
+1 |
+0.5 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+|
+Totals |
+|
+27 |
+36.5 |
+Comstar |
+Battle Value: |
+1619 |
+|
+C-Bill Cost: |
+37,486,668 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C3i |
+LT |
+2 |
+2.5 |
+1 |
+ER PPC |
+LA |
+3 |
+7 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+1 |
+LRM-10 |
+LT |
+2 |
+5 |
+1 |
+Ammo (LRM-10) 12 |
+LT |
+1 |
+1 |
+1 |
+ER Medium Laser |
+LT |
+1 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+ER Medium Laser |
+H |
+1 |
+1 |
+1 |
+ER Medium Laser |
+RT |
+1 |
+1 |
+1 |
+LRM-10 |
+RT |
+2 |
+5 |
+1 |
+Ammo (LRM-10) 12 |
+RT |
+1 |
+1 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Ammo (iNarc Missile Beacon) 4 |
+RT |
+1 |
+1 |
+3 |
+Ammo (iNarc Missile Beacon) 4 |
+RA |
+3 |
+3 |
+1 |
+iNarc Missile Beacon |
+RA |
+3 |
+5 |
+|
+Totals |
+|
+29 |
+36.5 |
+Lyran 2 |
+Battle Value: |
+1622 |
+|
+C-Bill Cost: |
+36,381,668 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C3 Slave |
+H |
+1 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+LB 20-X AC |
+RA |
+11 |
+14 |
+3 |
+Ammo (LB 20-X AC) 5 |
+RT |
+3 |
+3 |
+1 |
+Ultra AC/20 |
+LA |
+10 |
+15 |
+3 |
+Ammo (Ultra AC/20) 5 |
+LT |
+3 |
+3 |
+|
+Totals |
+|
+29 |
+36.5 |
+Comstar 2 |
+Battle Value: |
+1780 |
+|
+C-Bill Cost: |
+36,681,668 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C3i |
+LT |
+2 |
+2.5 |
+2 |
+PPC |
+LA |
+6 |
+14 |
+2 |
+PPC |
+RA |
+6 |
+14 |
+2 |
+Double Heat Sink |
+LT |
+6 |
+2 |
+3 |
+Double Heat Sink |
+RT |
+9 |
+3 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+|
+Totals |
+|
+30 |
+36.5 |
+|
+Overview: |
+With the SDI engineers pleased with the performance of the Skirmisher C3 unit omni concept, they wanted to puch the envelope as far as they could go with this concept, and as such decided the next design had to be an Assult chasis. Designers were interested in developing a whole new ground breaking machine to accomplish this task, however in the end they chose to upgrade a design that was sold throughout the innersphere as the premier assult mech in 3055. The Grand Titan. Engineers like the fact that the Grand Titan could keep up with many machines up to 40 tons lighter then itself made it an idealy flexible machine to centerpiece a C3 unit. Earthwerks, was contacted and readily agreed to give the original Grand Titan designs to the SDI teams, in exchange for contracted rights to sell the design to all comers. |
+Capabilities: |
+The Titan as the Omni version of this machine is called, keeps the majority of the structural and mechanical peices of the Grand Titan mech. Endot Steel is included as wel as the massive 400xl plant the largest XL engine ever produced. Armor plating was however upgraded by a full ton to nineteen total tons of coverage. The newly dubbed Titan will be able to command battlefields extrodinaryly well with that kind of protection. One of the largest changes was the addition of six double heatsinks in the base configuration, the massive engine allows for the addition without cramping space in the rest of the machine.
+The most common varient looks almost identical to the Grand Titan, however it carries a much deadlier weapons load at range. Twin ER large laser replace the large pulses, streak-4 racks replace the srm-6s, standard medium lasers replace the pulse versions. the Arm mounted LRM 15 is kept however it trades out the Artemis system for an extra ton of ammo stored in the torse in Case protected bins. A targeting computer ties all of the direct fire weapons together, while a C3 slave enhances weapon accuracy based off of lancemate triangulation. |
+Configuration / Variants: |
+The Alpha Configuration is the lance C3 Command Unit. Arm mounted ERPPCs and a torso mounted Gauss riffle give tremendous punch at range, which is only made more effective being tied into the C3 network. Two tons of Gauss ammo provides adequete fire for most missions.
+Beta Configuration is a very deadly medium range brawler. An ERPPC provides long range firepowers. At ranges of 450 meters the Rotary AC5 and MRM-20 add a startleing amount of firepower. and if a target contiues to close a trio of torso mounted medium pulse lasers quickly destory what may have made it that far.
+Charlie is a true Firesupport varient. A trio of Artemis enhanced LRM15s lay down devistating fire, while 4 ER mediums and a small laser provide backup firepower to the LRMS, this varient mounts the C3 slave in the torso instead of the head.
+Many of the houses have also begun fielding their own personalized varients of the Titan in order to customize the machine to fit their military better. Comstar has also asked for a version to be made implimenting the C3i systems, this design is still in its prototype stage.
+DESIGNERS NOTES: Comstar and Lyran 2 designs inspired by Ice's comments, Im not entirely sure im happy with the comstar version as it seems undergunned.... Ill prob be posting a remodel in a day or two when i can get a mix im happy with. |
+Battle History: |
+No Battle History at this time. |
+Deployment: |
+Currently the SLDF has placed about 60% of the total orders for this mech, while the other 40 is mainly split up betweent the Lyran Alliance, Draconis Combine, and Fed Suns. House Liao has ordered a lance for a trial of the C3 systems but is unlikely to purchase manymore due to the exobident costs of one machine. the FWL has shown very little interest in this design. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Cypher Himura |
+0 |
+5/7/2005 |
+|
+Its amazing how i never noticed this design till now. Anyway, very nicely done and love the what you did with it. And I think i need a product name for the TCs on it......I should try my own custom version. |
+OdMagnus |
+0 |
+10/12/2004 |
+|
+Nice idea. I never liked 100 ton 4/6 'Mechs but I think you've found a good use for them. |
+Ice Hellion |
+0 |
+10/11/2004 |
+|
+Nice idea to convert a Grand Titan into the center for a C3 network or even an extented one.
+Maybe you could also make a ComStar variant with a C3i? The Lyran version is maybe lacking a second big weapon (HGR, UAC/20) that would show it is the kind of heavy hitter favoured by the LA.
+Good job anyway. |
+Lycaon |
+0 |
+10/10/2004 |
+|
+My applogies there was an error for whom this design was available too, it was supposed to list all of the great houses, as the Grand Titan was available to all of them. So the Marik Lack of TC technology isnt a serious fluff point as they have shown almost no interest as per the deployment section. SDI, has a partnership with Apharmd Industries, an arms dealer for the Fed Suns so in exchange for TC shipments, we make a portion of SDIs production runs available to them at reduced costs..... Partnership is mentioned in the Armory fluff, forgot to post it here. |
+Warhawk |
+0 |
+10/10/2004 |
+10/11/2004 |
+Just a comment about the primary variant, its just the use of the TC which House Marik really doesn't have access to nor does the SLDF its primarily a Davion invention with a few units stolen by the WoB.
+The other variants are solid, though pricey. Good job here.
+*Update*
+Thanks for the explanation and the Kurita model is truly impressive for the amount of energy weaponry carried by it. |
+|

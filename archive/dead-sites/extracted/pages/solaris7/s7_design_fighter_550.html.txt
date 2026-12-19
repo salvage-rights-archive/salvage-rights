@@ -1,0 +1,400 @@
+SOURCE: http://www.solaris7.com:80/TRO/Aerospace/FighterInfo.asp?ID=550
+WAYBACK CAPTURE: 20080531171638
+FILE: pages/solaris7/s7_design_fighter_550.html
+TITLE: AirBlast ABLST-NX[]
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #550
+SATURDAY, MAY 24, 2008
+49 DOWNLOADS
+AirBlast ABLST-NX[] |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Conventional |
+Tonnage: |
+45 Tons |
+Designer: |
+Kronos_Riker |
+Armory: |
+Kronos Battle Systems [KBS] |
+AirBlast HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE DECEMBER 28, 2500 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+Conventional Fighter Technical Readout
+Class/Model/Name:    |
+AirBlast ABLST-NX01 |
+Tech: |
+Inner Sphere / 2750 |
+Vessel Type: |
+Conventional Fighter |
+Rules: |
+Level 1, Standard design |
+|
+|
+Mass: |
+45 tons |
+Length: |
+15 meters |
+Power Plant: |
+270 Fusion |
+Thrust: |
+6 |
+Overthrust: |
+9 |
+Armor Type: |
+Standard |
+Armament:
+1 Large Laser
+2 LRM 5
+Manufacturer/s/:    Rockwell Aerotech
+Aliance Motor Company- Aerospace Division
+Location:    various
+Overview
+Before the introduction of the Land-Air 'Mech , The United Systems Military had conventional fighters. The ABLST-NX01 is one such fighter.
+Introduced in the 2400's, The AirBlast fighter was on of the common fighters available. The 45 ton fighter was deployed as a multi-role unit. Even though the fighter is a bit inferior to the Aerospace fighters when it comes to some aspects, The price and ease of maintenance was better in the long run when it came to purchase and repairs.
+Capabilities
+The AirBlast uses a 270 rated Fusion engine using VSTOL equipment to allow the unit to be flexible when it came to allowing the unit to land and take off in almost any location. The unit is covered with 3 tons of armor- the most the can apply to the unit. Employing 10 heatsinks allow the fighter to handle the heat generated from both the engine and most of the weapon systems used.
+Variants
+ABLST-NX01 [Factory Variant 01]
+The NX01 variant uses wing-mounted 5-pack Long Range Missile systems, both wing launchers fed by 1 ton of ammo in one bin. Once that bin was empty, The unit can still fight using the nose-mounted Large Laser.
+ABLST-NX02 [Factory Variant 02]
+The NX02 swaps out the 5-pack LRM system for a 4-tube wing-mounted Short Range Missle System. This version could make use of Inferno Rounds.
+ABLST-NX03 [Factory Variant 03]
+The NX03 removes the missiles all together and mounts a Medium Laser on the left and right wing. To compensate for the additional heat Generated, 3 additional heatsinks were added. Even though the unit could build up heat with all weapons firing, Pilots can easily manage it by alternating Medium and Large Laser firings.
+Deployment
+Even though Aerospace Fighters and Land-Air 'Mechs are the main fighters of the United Systems Military and the AirBlast has been phased out in the majority of Military units, The unit still sees service in Civil Defense Units and the Private sector as escort units.
+AeroTech Technical Readout Stats
+Class/Model/Name: |
+AirBlast ABLST-NX01 |
+Mass: |
+45 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+270 Fusion |
+14.50 |
+Engine Shielding: |
+|
+7.50 |
+Structural Integrity: |
+6 |
+.00 |
+VSTOL Equipment: |
+Equipped |
+2.50 |
+Safe Thrust: |
+6 |
+|
+Maximum Thrust: |
+9 |
+|
+Heat Sinks: |
+10 Single |
+.00 |
+Fuel: |
+|
+3.00 |
+Cockpit & Avionics: |
+|
+4.50 |
+Armor Factor: |
+45 Standard |
+3.00 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Nose: |
+|
+11 |
+|
+|
+|
+|
+|
+Cockpit: |
+|
+5 |
+|
+|
+|
+|
+|
+Left / Right Wings: |
+|
+7 / 7 |
+|
+|
+|
+|
+|
+Fuselage: |
+|
+9 |
+|
+|
+|
+|
+|
+Engine: |
+|
+6 |
+|
+|
+|
+|
+Weapons & Equipment: |
+Loc |
+Dmg |
+|
+|
+|
+Heat |
+Mass |
+1 Large Laser |
+Nose |
+8 |
+|
+|
+|
+8 |
+5.00 |
+1 LRM 5 |
+LW |
+1/hit |
+|
+|
+|
+0 |
+2.00 |
+1 LRM 5 |
+RW |
+1/hit |
+|
+|
+|
+0 |
+2.00 |
+Ammo (LRM 5) 24 |
+--- |
+|
+|
+|
+|
+|
+1.00 |
+TOTALS: |
+|
+|
+|
+|
+|
+8 |
+45.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+1,421,674 C-Bills |
+Battle Value: |
+501 |
+Cost per BV: |
+2,837.67 |
+Weapon Value: |
+655 (Ratio = 1.31) |
+Damage Factors:     |
+SRDmg = 13; MRDmg = 10; LRDmg = 2; ERDmg = 0 |
+BattleForce2: |
+MP: 6N,    Armor/Structure: 1 / 0 |
+|
+Damage PB/M/L: 1/1/1,    Overheat: 0 |
+|
+Class: FL,    Point Value: 5 |
+|
+Specials: if |
+AeroTech 2 Technical Readout Stats
+Class/Model/Name: |
+AirBlast ABLST-NX01 |
+Mass: |
+45 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+270 Fusion |
+14.50 |
+Engine Shielding: |
+|
+7.50 |
+Structural Integrity: |
+6 |
+.00 |
+VSTOL Equipment: |
+Equipped |
+2.50 |
+Safe Thrust: |
+6 |
+|
+Maximum Thrust: |
+9 |
+|
+Heat Sinks: |
+10 Single |
+.00 |
+Fuel: |
+|
+3.00 |
+Cockpit & Avionics: |
+|
+4.50 |
+Armor Factor: |
+45 Standard |
+3.00 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Nose: |
+|
+15 |
+|
+|
+|
+|
+|
+Left / Right Wings: |
+|
+10 / 10 |
+|
+|
+|
+|
+|
+Aft: |
+|
+10 |
+|
+|
+|
+|
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+1 Large Laser |
+Nose |
+8 |
+8 |
+-- |
+-- |
+8 |
+5.00 |
+1 LRM 5 |
+LW |
+3 |
+3 |
+3 |
+-- |
+0 |
+2.00 |
+1 LRM 5 |
+RW |
+3 |
+3 |
+3 |
+-- |
+0 |
+2.00 |
+Ammo (LRM 5) 24 |
+--- |
+|
+|
+|
+|
+|
+1.00 |
+TOTALS: |
+|
+|
+|
+|
+|
+8 |
+45.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+1,421,674 C-Bills |
+Battle Value: |
+501 |
+Cost per BV: |
+2,837.67 |
+Weapon Value: |
+655 (Ratio = 1.31) |
+Damage Factors:     |
+SRDmg = 13; MRDmg = 10; LRDmg = 2; ERDmg = 0 |
+BattleForce2: |
+MP: 6N,    Armor/Structure: 1 / 0 |
+|
+Damage PB/M/L: 1/1/1,    Overheat: 0 |
+|
+Class: FL,    Point Value: 5 |
+|
+Specials: if |
+|
+User Reviews
+5/26/2008
+Toodles
+Kinda Slow for a fighter that small. What i would do personally is remove the LRM 5, for just one Nose mounted LRM 10, so that way the firepower isn't as spread out.
+Still, pretty good though.

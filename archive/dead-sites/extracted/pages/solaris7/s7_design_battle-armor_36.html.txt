@@ -1,0 +1,187 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=36
+WAYBACK CAPTURE: 20071012184308
+FILE: pages/solaris7/s7_design_battle-armor_36.html
+TITLE: Nemesis Battle Armor A
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #36
+MONDAY, MAY 10, 2004
+UPDATE: 12/12/2004
+811 DOWNLOADS
+Nemesis Battle Armor A |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+Clan Wolf |
+Clan |
+|
+BATTLEROM IMAGE AUGUST 17, 3067 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+Type/Model: |
+Nemesis Battle Armor A |
+Tech: |
+Clan / 3063 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+10.8 km/h |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Basic Stealth |
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+During the invasion of the Inner Sphere, Clan Wolf used the tactic of headhunting against their opponents.   Usually made up of select Elemental Stars, these warriors would slip behind enemy lines and hunt down their headquarters, destroying it.   These tactics required that the Elemental suits be modified with extra life support and jump fuel, often resulting in a reduced armament and armor.   Nevertheless, the payoff was well worth the risk, as the destruction of the HQ would throw the unit into chaos.
+In early 3052, Clan Wolf scientists began looking at the possibility of developing a new type of Battle Armor designed specifically for headhunting duty.   Unfortunetly, Clan technology was essentially stagnant at that point, resulting in a very inefficent suit, eventually languishing on the drawing board.   It wasn't until after the Refusal War and split of the Clan, that the headhunting suit, now named Nemesis, was once again looked at.   With the Inner Sphere fielding battle armor of their own and the Elemental no longer superior, various Clans began looking to older designs and creating specific suits to fill certain roles, in the hopes of maintaining their superiority.   Khan Vlad Ward took personal interest in the Nemesis, with the new suit being completed by 3063.
+Capabilities:
+The Nemesis suit is based on the Elemental chassis, though upon closer inspection the suit shares many traits with the Fire Mandrill Salamander design, leading some to speculate that the Nemesis is actually based on the Fire Mandrill design instead.   As the Nemesis is intended to slip behind enemy lines and destroy the commanding element, Wolf scientists gave the suit basic stealth capabilities, including armor and an ECM suit.   The ECM suit allows not only the disruption of guided weapons and communications, but it can also disrupt the C3 network appearing on Inner Sphere units, further increasing the chaos.   The Nemesis carries 210 kilograms of Lite stealth plating, resulting in less protection than the basic Elemental and on par with the Salamander.   Each arm ends in a battle claw which has been enhanced with additonal magnets, making swarming attacks easier and more difficult to dislodge.   Under the left arm is a hardpoint for a secondary weapon.   The right arm features a Micro Pulse Laser mounted under it along with a second secondary weapon hardpoint.   The Micro Pulse Laser has the same damage potential and range as the typical Small Laser, but at less weight.   This made the Micro Pulse Laser an ideal choice, especially with its increased accuracy. The only draw back is the limited power supply.   As the Nemesis is intended to operate deep behind enemy lines,   the suit has been enhanced with extra fuel tanks for the jump jets and additional life support extending the self-contained environment time to twenty-four hours.
+Variants:
+Clan Wolf scientists made sure that the connectors for the life support were universal, and would easily mate with a second battery.   This allows on normal atmospheric worlds for the Nemesis to use the filter, and additonal power being carried, which can extend the suit's time to thirty-six hours.   Though the Micro Pulse Laser is hardwired onto the suit, it can be replaced.   Some warriors have taken to carrying Flamers or even various Machine Guns, in place of the Pulse Laser.   It is rumored that Wolf scientists have created a version of the Nemesis which makes use of a Modular weapon mount, allowing a quick swap of weapons in the field.
+Deployment
+Deployment of the Nemesis has been kept in the dark, with many enemies finding it a rude surprise.   It is interesting to note that though Clan Wolf first pioneered headhunting in the Inner Sphere, the tactic has caught on with other Clans, resulting in new suits similar to the Nemesis.
+Type/Model: |
+Nemesis Battle Armor A |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid with HarJel |
+0 |
+250 |
+Motive System: |
+Ground Movement (1 MP) |
+0 |
+0 |
+|
+Jump Jets (3 MP) |
+0 |
+150 |
+Armor Type: |
+7 Points Basic Stealth |
+3 |
+210 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Battle Claw (Magnets) |
+0 |
+35 |
+Right Arm: |
+Battle Claw (Magnets) |
+0 |
+35 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+ECM Suite |
+Body |
+|
+1 |
+75 |
+|
+Extended Life Support |
+Body |
+|
+1 |
+25 |
+|
+Fuel Tank |
+Body |
+|
+1 |
+50 |
+|
+Micro Pulse Laser |
+RA |
+17 |
+1 |
+160 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+1 |
+5 |
+|
+(Anti-Personnel Weapon Space) |
+LA |
+|
+0 |
+0 |
+|
+Anti-Personnel Weapon Mount |
+RA |
+|
+1 |
+5 |
+|
+(Anti-Personnel Weapon Space) |
+RA |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+9 |
+1,000 |
+|
+Slots & Mass Left: |
+|
+|
+1 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+751,400 C-Bills, Including Trooper Training Costs of 200,000 C-bills |
+Battle Value: |
+44 (220 for 5) |
+Cost per BV: |
+12,532 (without Trooper Training costs) |
+Weapon Value: |
+17 (Ratio=.39) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 2,   Specials: mec, mecm, car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/7/7/7,   Coverage: Full |
+|
+IR: +6,   ECM: +6,   Camo: 0 |
+|
+Melee AP: 3,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: 0, Running: 0, Sprinting: 0 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +4,   DEX: -1,   RFL: -1 |
+|
+Equipment Rating: F/D/E |
+Created by HeavyMetal Battle Armor
+|
+|
+|

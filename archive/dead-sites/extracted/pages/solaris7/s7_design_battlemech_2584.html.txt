@@ -1,0 +1,198 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2584
+WAYBACK CAPTURE: 20071013230648
+FILE: pages/solaris7/s7_design_battlemech_2584.html
+TITLE: Jen Pan Li JPN-L1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2584
+TUESDAY, AUGUST 24, 2004
+UPDATE: 1/4/2005
+157 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2584]
+|
+Jen Pan Li JPN-L1 |
+Level: |
+Custom Level 2 / 3055 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MAY 9, 3052 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 245 |
+6T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+7 MP |
+Run: |
+11 MP |
+Jump: |
+5 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+9 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Ferro-Fibrous |
+Tons |
+2 |
+5.5 |
+Head |
+3 |
+9 |
+Center Torso |
+11 |
+12/6 |
+L/R Torso |
+8 |
+11/5 |
+L/R Arm |
+6 |
+10 |
+L/R Leg |
+8 |
+10 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+2 |
+ER Medium Laser |
+LA |
+2 |
+2 |
+1 |
+Streak SRM-4 |
+CT |
+1 |
+3 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+1 |
+Ammo (Streak SRM-4) 25 |
+RT |
+1 |
+1 |
+1 |
+Guardian ECM |
+RT |
+2 |
+1.5 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+45 |
+15.5 |
+|
+Overview: |
+Battle ROMs from the Clan invasion showed the blaring deficits of the Draconis light 'Mechs. The popular "Panther" design had the necessary range to engage Clan 'Mechs, but was consistently out-maneuvered at every engagement. While the Combine's beloved "Jenner" model had the necessary speed, its lack of range meant that it was gunned down before it could close with the enemy. Senior Engineer Takashi Kurama of Alshain Weapons on Tok Do proposed a radical solution. Blend the "Panther's" range with the "Jenner's" speed and close-quarters maneuverability. Three months later, the "Jen Pan Li" was born.
+While Luthien Armor Works concentrated on matching the Clans' OmniTechnology, Alshain Weapons was producing this fearsome 'Mech for those dispossessed by the invasion. |
+Capabilities: |
+The "Jen Pan Li" is a Light 'Mech, capable of striking its enemies from afar with its Diverse Optics Type 30X ER Large Laser. Former "Panther" pilots will appreciate the range and firing arc of the arm-mounted weapon. While it doesn't have the striking power of the Particle Cannons they are used to, it matches the range, with a manageable heat output due to the use of the Double Heat Sinks.
+Those used to piloting a "Jenner" will find the added range of the pair of ER Medium Lasers, on the other arm, along with the new Guided Technologies 2nd Generation Streak Four's efficient use of ammunition a welcome advantage.
+The speed and maneuverability of the original "Jenner" chassis have not been hampered. The use of advanced building materials, while bulkier than their counterparts allows this combination of weaponry and maneuverability to seamlessly meld into a single deadly machine.
+Defensive components were also added. A Maximillian CASE system protects the "Jen Pan Li" from total destruction in the event of an uncontrolled ammunition discharge, and an advanced Matabushi Guardian ECM Suite, from Luthien, blankets the area surrounding the "Jen Pan Li", confusing enemy targeting sensors. These systems, along with a respectable armor protection, make the "Jen Pan Li" a tenacious fighter. |
+Configuration / Variants: |
+About a third of the "Jen Pan Lis" produced have their ECM components exchanged for either an Active Probe, or a TAG Artillery spotter and a Small Laser. These have been designated the JPN-L2 and JPN-L3 respectively. Their ability to work closely with the original model, to enhance performance is remarkable.
+Unfortunately, due to the rushed design stages, it will not be possible to upgrade the "Jen Pan Li" into an OmniMech configuration. |
+Battle History: |
+In its short life, the "Jen Pan Li" has already proven itself against the Clan Juggernaught. A Lance of patrol 'Mechs, including a pair of "Jen Pan Lis", encountered a Star of raiding Smoke Jaguar 'Mechs in the wastelands surrounding the Tok Do facilities. While the patrol lance was no match for the Star of Clan 'Mechs, the "Jen Pan Lis" survived long enough to relay a warning back to the factory. By the time the Smoke Jaguar 'Mechs reached the factory, the defenses had been raised, and the Star was unable to penetrate the grounds. |
+Deployment: |
+"Jen Pan Lis" are being distributed to the many "Jenner" and "Panther" dispossessed pilots of the Clan Invasion. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Prince of Darkness |
+5 |
+11/15/2006 |
+|
+Great.
+Thats all I gotta say. |
+OdMagnus |
+0 |
+8/28/2004 |
+|
+Very very nice and mobile all-round light. |
+Silent_Coyote |
+0 |
+8/24/2004 |
+|
+good overall design.... but where is the panthers claim to fame the PPC?
+tonnage becomes the issue there. but you can fit it on another variant maybe...
+where you exchange the ERLL, ECM, and a ER ML for the ERPPC but its up to you to decied on that 1 |
+Ice Hellion |
+0 |
+8/24/2004 |
+|
+I really like this one. It perfectly mixes two concepts of Kurita 'Mechs: the Jenner and the Panther while adding to each of them something. Speed, increased close range firepower and better heat management to the Panther. Armor, long range firepower to the Jenner.
+A really good mix. |
+|

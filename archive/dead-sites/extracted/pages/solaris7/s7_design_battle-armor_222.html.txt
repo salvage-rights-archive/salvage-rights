@@ -1,0 +1,76 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=222
+WAYBACK CAPTURE: 20061217121116
+FILE: pages/solaris7/s7_design_battle-armor_222.html
+TITLE: Nighthawk Mk. XXI
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #222
+SUNDAY, OCTOBER 23, 2005
+456 DOWNLOADS
+Nighthawk Mk. XXI |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere PA(L) Humanoid |
+Designer: |
+Dark Moon |
+Armory: |
+Dark Moon Heavy Industries |
+|
+Faction Availability |
+|
+Terran Hegemony |
+Star League |
+|
+BATTLEROM IMAGE SEPTEMBER 19, 2500 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+Mk. XXI Nighthawk
+Mass: 400kg
+Chassis: PA(L)
+Tech Base: Inner Sphere
+Ground Speed: 10.8 kph.
+VTOL Speed: N/A
+UMU Speed: N/A
+Jump Capability: 90 meters
+Armor: Stealth
+Armament:
+Hand Held AP Weapons
+Manufacturer: Star League Weapons Research
+Primary Factory: Terra
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+R&D Start Date: 2703
+Prototype Design and Production: 2718
+Standard Production: 2720
+The years of the first Star League witnessed unparallel advances in science and technology. Although relative peace prevailed throughout the Member States, First Lord Jonathan Cameron was haunted by dreams of the destruction of the Star League and Terra. Although he only spoke of these to close members of his family, he launched an ambitious program to build up the League military and to make the Terran Hegemony secure. The most famous (or infamous) of these projects was the Space Defence System (SDS), but other developments also resulted in the creation of the Nighthawk Power Armor.
+Although Powered Exoskeletons had been in use for many commercial applications since the development of myomer technology, the technology had previously failed to translate into a successful design for use on the battlefield. The previous attempts had always resulted in a weapons system that was too unreliable, too costly or too vulnerable to attack. Now the
+incredible level of funding resulting from the First Lord’s prophetic dreams allowed a Hegemony research team to finally come up with a workable design. It took the team fifteen torturous years to work the problem and complete the first prototypes. Along the way the team had been forced to totally rework their concept twenty times, finally presenting the SLDF High Command with the Mk. XXI Nighthawk in 2718.
+The Nighthawk provided the trooper operating it with mobility and protection undreamed off. Sophisticated ECM and Stealth capabilities made the suit ideal for reconnaissance operations and other covert missions. While the trooper might not be able to stand up to BattleMechs, he would have an improved chance of surviving small arms fire. Although the suit has no integral weapons, the armoured gloves allow the trooper to use standard weapons and equipment with no loss of dexterity.
+Two more years of field-testing were required before the equipment was accepted for deployment to selected Royal Infantry Divisions and the Special Forces Command. The Special Forces Command equipped their elite Special Armed Services troops (the Blackhearts) with the Nighthawk in 2722, where it was an instant success. The deployment of the Nighthawk was never
+made public and the men and women who used the equipment were so skilled in their job that all the other Member States ever heard were vague rumours of some kind of weird sneak suit.
+With the fall of the Star League, the Nighthawk was all-but by all but ComStar until the Clan Invasion in 3050, when the decedents of those who followed Alexandr Kerensky into exile demonstrated what was possible for Power Armor, when the development of the technology is taken to its ultimate conclusion.
+The Grey Death Legion made a remarkable find of several Nighthawk suits on Karbala. While most of these suits were turned over to the NAIS for study, the Legion retained an undetermined number that have served them well on several occasions. ComStar and the Word of Blake may also have some Nighthawks, but it is doubtful that they have the ability to produce the
+design in quantity.
+Location Component Slots Mass(kg)
+Chassis Exo/PA(L) 115
+Armor 2+1 (Standard Stealth) Body/RA/LA 3/1/1 120
+Ground 1 MP Body 0 0
+Jump 3 MP Body 3 60
+Heat Sinks 1 Body 0 0
+Armored Glove RA 1 0
+Armored Glove LA 1 0
+ECM Body 1 90
+Mission Equipment Satchel Charges,
+Surveillance
+Equipment, Extra
+Ammo - Whatever
+Body 1 15
+May perform Swarm and Leg Attacks and operate as Mechanised Infantry.
+Cost (C-Bills/Suit): 173,000
+Squad BV:
+Laser, Infantry/SRM, Infantry: 46
+MG, Infantry: 41
+Rifle, Infantry/Flamer, Infantry: 38 |
+|
+|

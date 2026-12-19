@@ -1,0 +1,199 @@
+SOURCE: http://www.solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18808
+WAYBACK CAPTURE: 20140113080656
+FILE: pages/solaris7/s7_design_battlemech_18808.html
+TITLE: Tora TRA-06
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18808
+SATURDAY, JANUARY 11, 2014
+99 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18808 ]
+Tora TRA-06
+Level: Custom Level 1 / 3025
+Era [Rules]: Age of War/Star League [Introductory]
+Technology: Inner Sphere  Biped
+Tonnage: 60 Tons
+Designer: Snowjeepney
+Armory: As Samik Historical Records
+Tora SSW (Solaris Skunk Werks) File
+Faction Availability
+Tora TRA-06
+Rules Level: |
+Introductory |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+2759 |
+Extinct By: |
+Never |
+Chassis: |
+Alshain Tigris Standard |
+Power Plant: |
+Pitban 240 Fusion Engine |
+Cruising Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+Lexington Lifters |
+Jump Capacity: |
+120 meters |
+Armor: |
+Maximillian 42 Standard Armor |
+Armament: |
+1 Lord's Light PPC |
+1 Telos DecaCluster LRM-10 |
+3 Victory 23R Medium Lasers Medium Lasers |
+Manufacturer: |
+Alshain Weapons |
+Primary Factory: |
+Alshain |
+Communications System: |
+Sipher CommCon CSU-4 |
+Targeting and Tracking System: |
+Cat's Eyes 5 |
+For Cowboy's "I need new Kuritan mooks to kill" design challenge
+Overview
+The Tora (Japanese for "Tiger") battlemech was designed to act as a fire support for House Kurita's Dragon battlemechs. Essentially a "heavy" Panther, the Tora was built on the same factory as it's light counterpart.
+Capabilities
+Due to its design origins, the Tora shares many parts that the Panther uses, such as its commmuncation systems and T&T systems.
+For long-range combat, the Tora uses the Lord's Light PPC for direct-fire, and a Telos Delacluster LRM-10 for indirect fire. For close range, the Tora has 3 Medium Lasers, with all of them facing forward.
+Like the Panther, the Tora has 4 jump jets that would allow it to get over tough terrain, as well as to make up for its slow speed.
+Finally, the Tora is well-protected, with 12.5 tons of armor protecting its hide.
+Technology Base: |
+Inner Sphere |
+60.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+5,098,560 C-Bills |
+BV2: |
+1,381 |
+Tech Rating/Era Availability: |
+D/C-E-D |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+6.00 |
+Engine: |
+240 |
+Fusion Engine |
+11.50 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 2 LL, 2 RL |
+4.00 |
+Heat Sinks: |
+13 - Single (9 in engine) |
+3.00 |
+Heat Sink Locations: 1 LT, 2 RT, 1 RA |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+200 points - Standard Armor |
+12.50 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+20 |
+31 |
+Center Torso (rear): |
+|
+8 |
+R/L Torso: |
+14 |
+21 |
+R/L Torso (rear): |
+|
+7 |
+R/L Arm: |
+10 |
+20 |
+R/L Leg: |
+14 |
+28 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+PPC |
+RA |
+10 |
+3 |
+7.00 |
+Medium Laser |
+RA |
+3 |
+1 |
+1.00 |
+Medium Laser |
+LA |
+3 |
+1 |
+1.00 |
+LRM-10 |
+CT |
+4 |
+2 |
+5.00 |
+Medium Laser |
+HD |
+3 |
+1 |
+1.00 |
+@LRM-10 (24) |
+LT |
+-- |
+2 |
+2.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 14 |
+4j |
+2 |
+2 |
+1 |
+0 |
+3 |
+1 |
+Structure: 5 |
+|
+Special Abilities: SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+1/12/2014
+Ice Hellion
+A bigger Panther or a slower Grand Dragon.
+I think the Alleys won't be safe anylonger with all these cats playing around them.
+Design Updated on 1/11/2014 10:19:23 PM
+Design Updated on 1/11/2014 10:17:55 PM

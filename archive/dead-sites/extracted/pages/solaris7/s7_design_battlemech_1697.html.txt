@@ -1,0 +1,207 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1697
+WAYBACK CAPTURE: 20050416171931
+FILE: pages/solaris7/s7_design_battlemech_1697.html
+TITLE: Dust Devil DSD-1
+
+Dust Devil - DSD-1 : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1697
+MONDAY, OCTOBER 20, 2003
+UPDATE: 1/22/2005
+60 DOWNLOADS
+Dust Devil DSD-1 |
+Level: |
+Custom Level 2 / 3055 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+70 Tons |
+Designer: |
+Gremlin |
+Armory: |
+Crater MechWorks Ltd. |
+|
+Faction Availability |
+|
+Clan Snow Raven |
+Clan |
+|
+BATTLEROM IMAGE MARCH 5, 3059 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 350 |
+15T |
+Gyro: |
+Standard |
+4T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+11 [22] |
+1T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+7 |
+12.5 |
+Head |
+3 |
+9 |
+Center Torso |
+22 |
+29/10 |
+L/R Torso |
+15 |
+21/7 |
+L/R Arm |
+11 |
+20 |
+L/R Leg |
+15 |
+28 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Medium Pulse Laser |
+RA |
+1 |
+2 |
+1 |
+Medium Pulse Laser |
+LA |
+1 |
+2 |
+1 |
+LRM-15 |
+RT |
+3 |
+7 |
+1 |
+Artemis IV FCS |
+RT |
+1 |
+1 |
+2 |
+Ammo (LRM-15) 8 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+LRM-15 |
+LT |
+3 |
+7 |
+1 |
+Artemis IV FCS |
+LT |
+1 |
+1 |
+2 |
+Ammo (LRM-15) 8 |
+LT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Anti-Missile System |
+H |
+1 |
+0.5 |
+2 |
+Ammo (Anti-Missile System) 12 |
+CT |
+2 |
+2 |
+|
+Totals |
+|
+19 |
+27.5 |
+|
+Overview: |
+This 'mech has now been field testing with Kellie's Marauders for over a year and has aquitted itself well.
+With this design concept, Kellie's Marauders wanted a fire support 'mech that could keep pace with it's Clan counterparts and keep the price down - with the Dust Devil being the end result.
+This is Crater Mechworks' commercial version of that design concept. |
+Configuration / Variants: |
+There is rumored to be a version designed specifically for the Kellie's Marauders mercenary unit, but as yet no information has been forthcoming.
+A version with jump jets and an Endo-steel chassis has just started field testing. |
+Deployment: |
+Various chassis are with Kellie's Marauders and Huskarler Mercenary Command
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Leo |
+0 |
+10/20/2003 |
+|
+Nice, but don't you think there ought to be some medium-range firepower? Ice Hellion's suggestion would put more strain on the heat sinks, but it would also give you a good amount of medium-range firepower that could be brought to bear on short-range targets as well. (Of course, you could just do 1 MPL and 2 ER Med. Lasers...) |
+Ice Hellion |
+0 |
+10/20/2003 |
+|
+Another solution would be to drop the Med Pulse Lasers and to go for 4 ER Med Lasers.
+This would not solve any heat problem but give more firepower at close range. |
+Skyhigh |
+0 |
+10/20/2003 |
+|
+It's the case in the two torsos. You have this design set as an Inner Sphere design and CASE costs .5 tons per location. |
+Gremlin |
+0 |
+10/20/2003 |
+10/20/2003 |
+Easily rectified :-) Thanks |
+Warhawk |
+0 |
+10/20/2003 |
+|
+You're overweight by a ton. You could drop one ton of ammo for the AMS or drop the pair of SLs to make the design legal weight-wise. Good speed and pretty good firepower, though some more close-in weaponry would be nice especially with the speed that you have. Dropping the LRM-15s to 10s would leave some room for extra MLs for some more firepower in close.
+Good job. |
+|

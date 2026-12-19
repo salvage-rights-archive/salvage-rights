@@ -1,0 +1,284 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3006
+WAYBACK CAPTURE: 20050416172330
+FILE: pages/solaris7/s7_design_battlemech_3006.html
+TITLE: Dust Devil DSD-2
+
+Dust Devil - DSD-2 : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3006
+TUESDAY, FEBRUARY 15, 2005
+15 DOWNLOADS
+Dust Devil DSD-2 |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+70 Tons |
+Designer: |
+Gremlin |
+Armory: |
+Crater MechWorks Ltd. |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE APRIL 6, 3064 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Dust Devil DSD-2 |
+Tech: |
+Inner Sphere / 3062 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+70 tons |
+Chassis: |
+CMW - Endo II Endo Steel Endo Steel |
+Power Plant: |
+350 Magna XL XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+CMW Type 3 Standard Standard |
+Armament:
+2 Exostar LRM 15s w/ Artemis IV
+4 Diverse Optics Sunfire ER Medium Lasers
+1 Guardian Interface Model 2B Guardian ECM
+1 MainFire Point Defense Anti-Missile System
+Manufacturer:    Crater Mechworks Ltd
+Location:    Crater, Nelson IV Protectorate
+Communications System:    Cyclops 14
+Targeting & Tracking System: Cyclops Multi-Tasker 10 w. Artemis FCS
+Overview:
+The Dust Devil 2 is Crater Mechworks commercial version of the Mech used by Kellie's Marauders.
+This version of that Mech however, has had ER type Medium Range Lasers fitted instead of the standard versions.
+The designers also added extra ammunition for the Missile Launchers to increase its staying power during combat.
+When compared to the DSD-1, it is quite obvious that this Mech is far and away superior in armour and firepower.
+In field teting, pilots of the older 1 version found the heat managment to be somewhat different and this can be attributed to the ER lasers that have been added.
+Again, the Extra Light engine was considered a risky but worthwhile trade off and in combat against Word of Blake forces, very few were lost to enemy fire.
+The overall design has had very few tweaks from the mercenary version and should serve those who purchase it with distinction.
+Capabilities:
+Technically the version 2 of the Dust Devil has been around for some years.
+However, Kellie's Marauders have moved on to a newer version, allowing this 2 model to be made available.
+Designers at Crater Mechworks decided that they would tweak the design in an attempt to make some improvements.
+After some thought, they decided to replace the four standard Medium Type Lasers with four ER Type Medium Lasers. They also upped the ammunition for the Missile Launchers to improve it's battlefield staying power.
+The "newer" setup is as follows:
+2 x LRM 15's with Artemis IV FCS fitted   to torso mountings and 48 rounds of ammunition. This is protected with torso fitted CASE.
+4x ER Type Medium Lasers. Split between the arms and torso's
+1x Anti Missile System fitted to the head area for increased arc, and has 24 rounds of ammunition. this is also protected with the torso CASE.
+1x Guardian ECM fitted to the centre torso
+Battle History:
+Served in its mercenary type with Kellie's Marauders. Proved to be an effective support unit with very few lost to enemy action.
+Variants:
+There is rumored to be a version designed specifically for the Kellie's Marauders mercenary unit, but as yet no information has been forthcoming.
+A version with jump jets and an Endo-steel chassis has started field testing.
+Deployment
+Various chassis are with Kellie's Marauders and Huskarler Mercenary Command
+Type/Model: |
+Dust Devil DSD-2 |
+Mass: |
+70 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+107 pts Endo Steel |
+14 |
+3.50 |
+(Endo Steel Loc: 3 LA, 3 RA, 2 LT, 2 RT, 2 LL, 2 RL)
+Engine: |
+350 XL |
+12 |
+15.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+216 pts Standard |
+0 |
+13.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+22 |
+35 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+15 |
+24/24 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+11 |
+22/22 |
+|
+L/R Leg: |
+15 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 LRM 15 w/ Artemis IV |
+RA |
+5 |
+48 |
+10 |
+14.00 |
+(Ammo Loc: 3 LT, 3 RT)
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 LRM 15 w/ Artemis IV |
+LA |
+5 |
+|
+4 |
+8.00 |
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+1 Guardian ECM |
+CT |
+0 |
+|
+2 |
+1.50 |
+1 Anti-Missile System |
+HD |
+1 |
+24 |
+3 |
+2.50 |
+(Ammo Loc: 2 RT)
+CASE Equipment: |
+LT RT |
+|
+|
+2 |
+1.00 |
+TOTALS: |
+|
+31 |
+|
+76 |
+70.00 |
+Crits & Tons Left: |
+|
+|
+|
+2 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+17,485,406 C-Bills |
+Battle Value: |
+1,358 |
+Cost per BV: |
+12,875.85 |
+Weapon Value: |
+1,679 / 1,536 (Ratio = 1.24 / 1.13) |
+Damage Factors:     |
+SRDmg = 15; MRDmg = 17; LRDmg = 9 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 5/3 |
+|
+Damage PB/M/L: 3/3/2,    Overheat: 2 |
+|
+Class: MH,    Point Value: 14 |
+|
+Specials: if, ecm |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+2/18/2005 |
+|
+I like this 'Mech. It is well protected, carries the same firepower as the Archer and can fire for long periods of time.
+However, I guess only rich units would be able to use it (the only drawback I see). |
+|

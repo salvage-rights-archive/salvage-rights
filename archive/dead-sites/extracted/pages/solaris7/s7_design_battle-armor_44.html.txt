@@ -1,0 +1,102 @@
+SOURCE: http://www.solaris7.com:80/TRO/BattleArmor/BattleArmorInfo.asp?ID=44
+WAYBACK CAPTURE: 20050926000302
+FILE: pages/solaris7/s7_design_battle-armor_44.html
+TITLE: Menasor 1  1
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #44
+TUESDAY, JUNE 01, 2004
+313 DOWNLOADS
+Menasor 1  1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Assault Humanoid |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE AUGUST 18, 3067 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+BATTLE ARMOUR CONSTRUCTION REPORT
+Battle Armour Name: Menasor 1
+Tech Base: Inner Sphere
+Chassis Design: Humanoid
+Chassis Weight: Assault -Chassis Weight 1501 - 2000kg
+Chassis Movement:
+Ground Movement: 21.6 km/h
+Jump Distance: 30m
+Armour Type: Advanced
+OVERVIEW:
+Menasor is an assault battle armor designed for direct combat. She is
+slow moving but has jump cability.
+CAPABILITITES:
+She can allocate 290kg of weight to her SP weapons. Most use the
+standard support laser but many city defense units use a medium
+recollise rifle. In this mode troops use the AP warhead to tear threw
+buildings.She can also carry 2 AP weapoins in the arms.
+DEPLOYMENT:
+3 Prototypes exist.
+The 3 prototypes in combat trials were able to disable an atlas during
+mock combat. With weapons set to testing and missiles loaded with
+dummy warheads the 3 armos were able to keep an atlas on its toes
+for over 2 hours. Finally one battle armor broke the stalemate by
+attackin the atlas from behind and destroying the head with a lucky
+SRM shot.
+--------------------------------------------------------------------------------
+-- DETAILED REPORT --
+Type/Model: Menasor 1
+Chassis Details: Slots Mass
+Chassis Class: Assault Humanoid 0 550
+Motive Systems:
+Ground Movement: 2 MP 0 160
+Jump Distance: 1 MP 0 160
+Armor Type: 14 points Advanced 5 700
+Chassis Manipulators:
+Left Arm: Heavy Battle Claw 0 20
+Right Arm: Armored Glove 0 0
+--------------------------------------------------------------------------------
+Weapons and Equipment: Loc Shots Slots Mass
+Anti-Personel Weapon Mount RA N/A 1 5
+-Custom/Configurable Selection- RA N/A 0 0
+Anti-Personel Weapon Mount LA N/A 1 5
+-Custom/Configurable Selection- LA N/A 0 0
+Detachable Missile Launcher Body N/A 0 10
+-SRM 2 Launcher- Body 2 3 160
+Modular Weapon Mount RA N/A 1 10
+- Weapon Mass (290kg) RA-MWM N/A 0 290
+Mission Equipment-5kg RA N/A 1 5
+Chassis Totals: 12 2000
+Slots and Mass Left: 2 0
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ajac |
+0 |
+12/14/2004 |
+|
+any design that isnt his isnt good |
+Doc |
+0 |
+6/2/2004 |
+6/18/2004 |
+Its not really a good design. The 1 Jump MP is a waste, requiring too much mass, not to mention this limits its use in the RPG. Its essentially an oversized Longinus, that really can't carry anything truly big like a ER SL or SPL. |
+Cain "Mordred" Arthur |
+0 |
+6/1/2004 |
+|
+Hi Ajac, does the version your using have the export to html function? just that it makes it a bit easier to read as text looses its formatting on web pages. |
+|

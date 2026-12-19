@@ -1,0 +1,440 @@
+
+<HTML>
+<HEAD>
+<TITLE>BattleMech Listing</TITLE>
+</HEAD>
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "toolbar,status,scrollbars,width=700,height=500");
+    window.remote.focus();
+}
+//-->
+</script>
+
+<style>
+	A {text-decoration: none;}
+</style>
+
+
+<BODY BGCOLOR=BLACK BACKGROUND="../images/specback.gif" TEXT=C0C0C0 LINK=CCCCCC ALINK=999999 VLINK=666666
+	onLoad="top.frames[0].location = '../search.asp?Type=Mech';"
+	onUnload="top.frames[0].location = '../random.html';">
+<TABLE WIDTH=650 BORDER=0>
+  <tr>
+    <td colspan=2 align=center>
+    
+<A HREF="http://www.ugo.com"><IMG SRC="http://www.solaris7.com/images/ugologoborder55.gif" ALT="UGO !" NOSAVE BORDER=0 HEIGHT=60 WIDTH=55></A>
+<!--Solaris7 PC Homepage 468x60-->
+<iframe width=468 height=60 marginwidth=0 marginheight=0 frameborder=0 bordercolor=000000 scrolling=no
+src="http://adserver.ugo.com:80/html.ng/cat=games&cat2=pc&page=111&site=solaris7&size=468x60">
+
+<script language="javascript1.1"
+src="http://adserver.ugo.com:80/js.ng/params.richmedia=yes&cat=games&cat2=pc&page=111&site=solaris7&size=468x60">
+</script>
+
+<noscript>
+<a  href="http://adserver.ugo.com:80/click.ng/params.richmedia=yes&UID=$random$&cat=games&cat2=pc&page=111&site=solaris7&size=468x60">
+<img src="http://adserver.ugo.com:80/image.ng/params.richmedia=yes&UID=$random$&cat=games&cat2=pc&page=111&site=solaris7&size=468x60" border=0></a>
+</noscript>
+</iframe>
+
+    </TD>
+  </tr>
+</TABLE>
+<TABLE WIDTH=650 BORDER=0 CELLPADDING=0 CELLSPACING=1>
+	<TR>
+	  <TD ALIGN=CENTER><IMG SRC="battle.gif" BORDER=0></TD>
+	</tR>
+	<TR>
+	  <TD ALIGN=CENTER><A HREF="insert.asp"><IMG SRC="registermech.gif" BORDER=0></A></TD>
+	</tR>
+</TABLE>
+
+<TABLE WIDTH=650 CELLPADDING=1 CELLSPACING=0 BORDER=0>
+  <TR>
+    <TD ALIGN=CENTER>
+
+<TABLE BORDER=0 WIDTH=600 CELLPADDING=2>
+	<TR>
+	    <TD ALIGN=LEFT WIDTH=20%>
+			<FONT FACE="Verdana,Arial" SIZE=2><B>
+			
+				<A HREF="mechlist.asp?rs_PagingMove=Prev&Action=Move&CompanyID=&Update="><< Previous 20</A>
+			</B></tD>
+		<TD WIDTH=60% NOWRAP ALIGN=CENTER>
+		<FONT FACE="Verdana,Arial" SIZE=2 COLOR="#888888"><B>
+		...
+	<A HREF="mechlist.asp?rs_PagingMove=PageNum&PageNum=5&Action=Move&CompanyID=&Update=">5</A>
+
+	<A HREF="mechlist.asp?rs_PagingMove=PageNum&PageNum=6&Action=Move&CompanyID=&Update=">6</A>
+
+	<A HREF="mechlist.asp?rs_PagingMove=PageNum&PageNum=7&Action=Move&CompanyID=&Update=">7</A>
+
+	<A HREF="mechlist.asp?rs_PagingMove=PageNum&PageNum=8&Action=Move&CompanyID=&Update=">8</A>
+
+	<A HREF="mechlist.asp?rs_PagingMove=PageNum&PageNum=9&Action=Move&CompanyID=&Update=">9</A>
+
+	<A HREF="mechlist.asp?rs_PagingMove=PageNum&PageNum=10&Action=Move&CompanyID=&Update=">10</A>
+
+	<A HREF="mechlist.asp?rs_PagingMove=PageNum&PageNum=11&Action=Move&CompanyID=&Update=">11</A>
+
+	<A HREF="mechlist.asp?rs_PagingMove=PageNum&PageNum=12&Action=Move&CompanyID=&Update=">12</A>
+
+	<A HREF="mechlist.asp?rs_PagingMove=PageNum&PageNum=13&Action=Move&CompanyID=&Update=">13</A>
+
+	<A HREF="mechlist.asp?rs_PagingMove=PageNum&PageNum=14&Action=Move&CompanyID=&Update=">14</A>
+
+	<A HREF="mechlist.asp?rs_PagingMove=PageNum&PageNum=15&Action=Move&CompanyID=&Update=">15</A>
+...
+		</B></FONT></TD>
+		<TD ALIGN=RIGHT WIDTH=20%>
+			<FONT FACE="Verdana,Arial" SIZE=2><B>
+			
+				<A HREF="mechlist.asp?rs_PagingMove=Next&Action=Move&CompanyID=&Update=">Next 20 >></A>
+			</B></TD>
+	</TR>
+</TABLE>
+
+	        <TABLE BORDER=0 CELLPADDING=0 CELLSPACING=1>
+	    
+  <TR>
+    <TD HEIGHT=10></TD>
+  </TR>
+  <TR BGCOLOR="#808080">
+    <TD><FONT FACE="Verdana,Arial" SIZE=2 COLOR="#EEEEEE">
+	<B>Custom Clan</B></TD>
+	<TD COLSPAN=4 ALIGN=CENTER NOWRAP><FONT FACE="Verdana,Arial" SIZE=1 COLOR="#EEEEEE">
+	Search in upper left corner!</TD>
+  </TR>
+  <TR BGCOLOR="#EEEEEE">
+    <TD WIDTH=75%><FONT FACE="Verdana,Arial" SIZE=1 COLOR="#000000">BattleMech Name</TD>
+    <TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1 COLOR="#000000">Tons</TD>
+    <TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1 COLOR="#000000">Armory</TD>
+    <TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1 COLOR="#000000">Files</TD>
+    <TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1 COLOR="#000000">Rating</TD>
+  </TR>
+  <TR>
+    <TD HEIGHT=5></TD>
+  </TR>
+
+  <TR>
+    <TD><FONT SIZE=2 FACE="Verdana,Arial">&nbsp;
+	
+		<A HREF="javascript:startPopUp('mechinfo.asp?ID=5466')">
+	URBANMECH IIC&nbsp;3055</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>30T</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF><A HREF='../armory/armoryinfo.asp?ID=938'>Y</A></FONT></TD>
+	<TD ALIGN=CENTER><FONT SIZE=1 FACE="Verdana,Arial">
+	</TD>
+	<TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1>3</FONT></TD>
+	
+  </TR>
+
+  <TR>
+    <TD><FONT SIZE=2 FACE="Verdana,Arial">&nbsp;
+	
+		<A HREF="javascript:startPopUp('mechinfo.asp?ID=3861')">
+	UrbanMech III&nbsp;Prime</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>30T</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF><A HREF='../armory/armoryinfo.asp?ID=166'>Y</A></FONT></TD>
+	<TD ALIGN=CENTER><FONT SIZE=1 FACE="Verdana,Arial">
+	</TD>
+	<TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1></FONT></TD>
+	
+  </TR>
+
+  <TR>
+    <TD><FONT SIZE=2 FACE="Verdana,Arial">&nbsp;
+	
+		<A HREF="javascript:startPopUp('mechinfo.asp?ID=5820')">
+	UrbanWreck&nbsp;IIC</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>30T</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF><A HREF='../armory/armoryinfo.asp?ID=958'>Y</A></FONT></TD>
+	<TD ALIGN=CENTER><FONT SIZE=1 FACE="Verdana,Arial">
+	</TD>
+	<TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1>4</FONT></TD>
+	
+  </TR>
+
+  <TR>
+    <TD><FONT SIZE=2 FACE="Verdana,Arial">&nbsp;
+	
+		<A HREF="javascript:startPopUp('mechinfo.asp?ID=6229')">
+	Viper&nbsp;Primary</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>30T</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF><A HREF='../armory/armoryinfo.asp?ID=1099'>Y</A></FONT></TD>
+	<TD ALIGN=CENTER><FONT SIZE=1 FACE="Verdana,Arial">
+	 <A HREF='http://www.solaris7.com/files/Viper6229.dbm'>dbm</A></TD>
+	<TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1>4</FONT></TD>
+	
+  </TR>
+
+  <TR>
+    <TD><FONT SIZE=2 FACE="Verdana,Arial">&nbsp;
+	
+		<A HREF="javascript:startPopUp('mechinfo.asp?ID=1509')">
+	Vixen&nbsp;A1</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>30T</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF><A HREF='../armory/armoryinfo.asp?ID=79'>Y</A></FONT></TD>
+	<TD ALIGN=CENTER><FONT SIZE=1 FACE="Verdana,Arial">
+	</TD>
+	<TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1>1</FONT></TD>
+	
+  </TR>
+
+  <TR>
+    <TD><FONT SIZE=2 FACE="Verdana,Arial">&nbsp;
+	
+		<A HREF="javascript:startPopUp('mechinfo.asp?ID=4725')">
+	Vixen-WPDesign&nbsp;Dragoon</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>30T</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF><A HREF='../armory/armoryinfo.asp?ID=814'>Y</A></FONT></TD>
+	<TD ALIGN=CENTER><FONT SIZE=1 FACE="Verdana,Arial">
+	 <A HREF='http://www.solaris7.com/files/Vixen-WPDesign4725.dbm'>dbm</A></TD>
+	<TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1>3</FONT></TD>
+	
+  </TR>
+
+  <TR>
+    <TD><FONT SIZE=2 FACE="Verdana,Arial">&nbsp;
+	
+		<A HREF="javascript:startPopUp('mechinfo.asp?ID=3064')">
+	Vyper&nbsp;Prime</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>30T</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF><A HREF='../armory/armoryinfo.asp?ID=452'>Y</A></FONT></TD>
+	<TD ALIGN=CENTER><FONT SIZE=1 FACE="Verdana,Arial">
+	</TD>
+	<TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1></FONT></TD>
+	
+  </TR>
+
+  <TR>
+    <TD><FONT SIZE=2 FACE="Verdana,Arial">&nbsp;
+	
+		<A HREF="javascript:startPopUp('mechinfo.asp?ID=2953')">
+	Wakizashi&nbsp;WKS-01C</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>30T</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>N</FONT></TD>
+	<TD ALIGN=CENTER><FONT SIZE=1 FACE="Verdana,Arial">
+	</TD>
+	<TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1></FONT></TD>
+	
+  </TR>
+
+  <TR>
+    <TD><FONT SIZE=2 FACE="Verdana,Arial">&nbsp;
+	
+		<A HREF="javascript:startPopUp('mechinfo.asp?ID=808')">
+	Aftiel&nbsp;ATL-1A</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>35T</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF><A HREF='../armory/armoryinfo.asp?ID=11'>Y</A></FONT></TD>
+	<TD ALIGN=CENTER><FONT SIZE=1 FACE="Verdana,Arial">
+	</TD>
+	<TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1>4</FONT></TD>
+	
+  </TR>
+
+  <TR>
+    <TD><FONT SIZE=2 FACE="Verdana,Arial">&nbsp;
+	
+		<A HREF="javascript:startPopUp('mechinfo.asp?ID=3331')">
+	Ambuscade&nbsp;Primary</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>35T</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF><A HREF='../armory/armoryinfo.asp?ID=32'>Y</A></FONT></TD>
+	<TD ALIGN=CENTER><FONT SIZE=1 FACE="Verdana,Arial">
+	</TD>
+	<TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1></FONT></TD>
+	
+  </TR>
+
+  <TR>
+    <TD><FONT SIZE=2 FACE="Verdana,Arial">&nbsp;
+	
+		<A HREF="javascript:startPopUp('mechinfo.asp?ID=824')">
+	Annoyed Cat&nbsp;ACT-1A</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>35T</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF><A HREF='../armory/armoryinfo.asp?ID=11'>Y</A></FONT></TD>
+	<TD ALIGN=CENTER><FONT SIZE=1 FACE="Verdana,Arial">
+	</TD>
+	<TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1>4</FONT></TD>
+	
+  </TR>
+
+  <TR>
+    <TD><FONT SIZE=2 FACE="Verdana,Arial">&nbsp;
+	
+		<A HREF="javascript:startPopUp('mechinfo.asp?ID=155')">
+	Ares&nbsp;A</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>35T</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>N</FONT></TD>
+	<TD ALIGN=CENTER><FONT SIZE=1 FACE="Verdana,Arial">
+	</TD>
+	<TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1></FONT></TD>
+	
+  </TR>
+
+  <TR>
+    <TD><FONT SIZE=2 FACE="Verdana,Arial">&nbsp;
+	
+		<A HREF="javascript:startPopUp('mechinfo.asp?ID=5006')">
+	Aurora&nbsp;Clan</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>35T</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF><A HREF='../armory/armoryinfo.asp?ID=569'>Y</A></FONT></TD>
+	<TD ALIGN=CENTER><FONT SIZE=1 FACE="Verdana,Arial">
+	 <A HREF='http://www.solaris7.com/files/Aurora5006.dbm'>dbm</A></TD>
+	<TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1>4</FONT></TD>
+	
+  </TR>
+
+  <TR>
+    <TD><FONT SIZE=2 FACE="Verdana,Arial">&nbsp;
+	
+		<A HREF="javascript:startPopUp('mechinfo.asp?ID=3553')">
+	Bearcat&nbsp;Stndrd</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>35T</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF><A HREF='../armory/armoryinfo.asp?ID=295'>Y</A></FONT></TD>
+	<TD ALIGN=CENTER><FONT SIZE=1 FACE="Verdana,Arial">
+	 <A HREF='http://www.solaris7.com/files/Bearcat3553.dbm'>dbm</A></TD>
+	<TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1>5</FONT></TD>
+	
+  </TR>
+
+  <TR>
+    <TD><FONT SIZE=2 FACE="Verdana,Arial">&nbsp;
+	
+		<A HREF="javascript:startPopUp('mechinfo.asp?ID=4158')">
+	Bioroid&nbsp;Blue</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>35T</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF><A HREF='../armory/armoryinfo.asp?ID=710'>Y</A></FONT></TD>
+	<TD ALIGN=CENTER><FONT SIZE=1 FACE="Verdana,Arial">
+	 <A HREF='http://www.solaris7.com/files/Bioroid4158.dbm'>dbm</A></TD>
+	<TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1></FONT></TD>
+	
+  </TR>
+
+  <TR>
+    <TD><FONT SIZE=2 FACE="Verdana,Arial">&nbsp;
+	
+		<A HREF="javascript:startPopUp('mechinfo.asp?ID=5870')">
+	Blade Runner&nbsp;BLADE</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>35T</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>N</FONT></TD>
+	<TD ALIGN=CENTER><FONT SIZE=1 FACE="Verdana,Arial">
+	 <A HREF='http://www.solaris7.com/files/Blade Runner5870.mek'>mek</A></TD>
+	<TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1></FONT></TD>
+	
+  </TR>
+
+  <TR>
+    <TD><FONT SIZE=2 FACE="Verdana,Arial">&nbsp;
+	
+		<A HREF="javascript:startPopUp('mechinfo.asp?ID=4627')">
+	Blood Hawk&nbsp;Prime</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>35T</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF><A HREF='../armory/armoryinfo.asp?ID=778'>Y</A></FONT></TD>
+	<TD ALIGN=CENTER><FONT SIZE=1 FACE="Verdana,Arial">
+	</TD>
+	<TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1>3</FONT></TD>
+	
+  </TR>
+
+  <TR>
+    <TD><FONT SIZE=2 FACE="Verdana,Arial">&nbsp;
+	
+		<A HREF="javascript:startPopUp('mechinfo.asp?ID=3333')">
+	Boilermaker BLM-X&nbsp;Primary</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>35T</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF><A HREF='../armory/armoryinfo.asp?ID=32'>Y</A></FONT></TD>
+	<TD ALIGN=CENTER><FONT SIZE=1 FACE="Verdana,Arial">
+	</TD>
+	<TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1></FONT></TD>
+	
+  </TR>
+
+  <TR>
+    <TD><FONT SIZE=2 FACE="Verdana,Arial">&nbsp;
+	
+		<A HREF="javascript:startPopUp('mechinfo.asp?ID=6596')">
+	Cage&nbsp;A</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>35T</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>N</FONT></TD>
+	<TD ALIGN=CENTER><FONT SIZE=1 FACE="Verdana,Arial">
+	</TD>
+	<TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1></FONT></TD>
+	
+  </TR>
+
+  <TR>
+    <TD><FONT SIZE=2 FACE="Verdana,Arial">&nbsp;
+	
+		<A HREF="javascript:startPopUp('mechinfo.asp?ID=6597')">
+	Cage&nbsp;B</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>35T</FONT></TD>
+    <TD ALIGN=CENTER NOWRAP><FONT SIZE=1 FACE="Verdana,Arial" COLOR=8080FF>N</FONT></TD>
+	<TD ALIGN=CENTER><FONT SIZE=1 FACE="Verdana,Arial">
+	</TD>
+	<TD ALIGN=CENTER><FONT FACE="Verdana,Arial" SIZE=1></FONT></TD>
+	
+  </TR>
+
+	        </TABLE>
+	        
+<TABLE BORDER=0 WIDTH=600 CELLPADDING=2>
+	<TR>
+	    <TD ALIGN=LEFT WIDTH=20%>
+			<FONT FACE="Verdana,Arial" SIZE=2><B>
+			
+				<A HREF="mechlist.asp?rs_PagingMove=Prev&Action=Move&CompanyID=&Update="><< Previous 20</A>
+			</B></tD>
+		<TD WIDTH=60% NOWRAP ALIGN=CENTER>
+		<FONT FACE="Verdana,Arial" SIZE=2 COLOR="#888888"><B>
+		...
+	<A HREF="mechlist.asp?rs_PagingMove=PageNum&PageNum=5&Action=Move&CompanyID=&Update=">5</A>
+
+	<A HREF="mechlist.asp?rs_PagingMove=PageNum&PageNum=6&Action=Move&CompanyID=&Update=">6</A>
+
+	<A HREF="mechlist.asp?rs_PagingMove=PageNum&PageNum=7&Action=Move&CompanyID=&Update=">7</A>
+
+	<A HREF="mechlist.asp?rs_PagingMove=PageNum&PageNum=8&Action=Move&CompanyID=&Update=">8</A>
+
+	<A HREF="mechlist.asp?rs_PagingMove=PageNum&PageNum=9&Action=Move&CompanyID=&Update=">9</A>
+
+	<A HREF="mechlist.asp?rs_PagingMove=PageNum&PageNum=10&Action=Move&CompanyID=&Update=">10</A>
+
+	<A HREF="mechlist.asp?rs_PagingMove=PageNum&PageNum=11&Action=Move&CompanyID=&Update=">11</A>
+
+	<A HREF="mechlist.asp?rs_PagingMove=PageNum&PageNum=12&Action=Move&CompanyID=&Update=">12</A>
+
+	<A HREF="mechlist.asp?rs_PagingMove=PageNum&PageNum=13&Action=Move&CompanyID=&Update=">13</A>
+
+	<A HREF="mechlist.asp?rs_PagingMove=PageNum&PageNum=14&Action=Move&CompanyID=&Update=">14</A>
+
+	<A HREF="mechlist.asp?rs_PagingMove=PageNum&PageNum=15&Action=Move&CompanyID=&Update=">15</A>
+...
+		</B></FONT></TD>
+		<TD ALIGN=RIGHT WIDTH=20%>
+			<FONT FACE="Verdana,Arial" SIZE=2><B>
+			
+				<A HREF="mechlist.asp?rs_PagingMove=Next&Action=Move&CompanyID=&Update=">Next 20 >></A>
+			</B></TD>
+	</TR>
+</TABLE>
+
+  <TR>
+    <TD HEIGHT=10></TD>
+  </tR>
+  <TR>
+    <TD ALIGN=CENTER>
+	<A HREF="insert.asp">
+	<IMG SRC="registermech.gif" BORDER=0></A></TD>
+  </TR>
+</TABLE>
+<P>
+<IMG SRC="../counter.asp?Page=BattleMechList" HEIGHT=1 WIDTH=1>
+</BODY>
+</HTML>
+
+
+

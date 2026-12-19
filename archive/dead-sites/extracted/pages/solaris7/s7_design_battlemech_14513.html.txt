@@ -1,0 +1,752 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=14513
+WAYBACK CAPTURE: 20101014221951
+FILE: pages/solaris7/s7_design_battlemech_14513.html
+TITLE: Marauder MAD-7O
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14513
+TUESDAY, OCTOBER 12, 2010
+145 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14513 ]
+Marauder MAD-7O
+Level: Custom Level 2 / 3067
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 75 Tons
+Designer: Sturm-Krahe
+Armory: Sturm's Alternate Universe Project TRO
+Faction Availability
+Marauder MAD-7O
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3070 |
+Earliest Production Year: |
+3062 |
+Extinct By: |
+Never |
+Chassis: |
+GM-Marauder (Modular) Endo-Steel |
+Power Plant: |
+GM 300 Light Fusion Engine |
+Cruising Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+Unknown |
+Jump Capacity: |
+0 meters |
+Armor: |
+Aldis Plate Standard Armor |
+Armament: |
+35.00 tons of pod space. |
+Manufacturer: |
+GM North America |
+Primary Factory: |
+Terra-North America |
+Communications System: |
+Marshall 333 |
+Targeting and Tracking System: |
+Blankenburg Trooper with Hot Swap |
+Overview
+In 3060 when GM unveild the new Light Fusion Engine, they did so in an all new Marauder Chassis that was specifically designed with Mercenaries in mind. With the rest of the Innersphere developing expensive omni's that are far from affordable by most mercenary commands, the use of their new light weight engine dropped costs drastically enough to make it a bit more within reach of some mid class mercenary units.
+In 3062 with political tension at an all time high, and the fear of a full blown war between the Successor States almost imminent, the mercenary trade started booming. As a result of these tensions the nations of the Innersphere moved to secure contracts to bolster their forces, most units, with the initial payments in hand snapped up many of these new designs before moving off to their prospective employer.
+Capabilities
+The Marauder MAD-7O modernizes the classic GM Marauder and gives the design new life, however aesthetically it only shares a passing resemblance to the old workhorse of the Innersphere, and with its revamped armor layout, and advanced Endo Steel construction, the new Marauder is deadlier than ever.
+At the Heart of the Marauder sits a brand new 300 rated GM Light weight Fusion powerplant, giving it the extra weight needed to carry the heavy firepower it is able to, while giving it better longevity than most new designs that had been flooding the fields by the major houses.
+This new layout also includes thirteen and a half tons of Aldis Plate armor, giving it more protection than early model Marauders, and infact allowing it to stand toe to toe with the best the Innersphere has to offer, levelling the playing field should the mercenary unit fight a House military unit.
+Known Variants
+The Primary configuration makes use of a mix of advanced and time proven technologies, keeping the cost down and making it easier to maintain in the field. The long range weapon compliment of this configuration comes in the form of a pair of Extended Range PPCs which also give it respectable punch at these ranges, up close however the design is even more viscious than Marauders that had come before it, as it makes use of a Class 10 Autocannon, and paired Medium Pulse Lasers and Small laser to provide more punishing close range support.
+The first of the alternate configurations, uses the same mix of advanced and standard technologies like the first, this time, however a Gauss rifle provides hard hitting long range firepower, while a pair of Large Lasers, and Medium Pulse lasers give it short range firepower in support of the ammo hungry Gauss rifle.
+The next alternate configuration is a medium range powerhouse and one that is seen with mercenaries that are in good standing with the Federated Suns. This design diverts from the others as it uses some fairly advanced tech. The primary firepower comes from its paired Heavy PPCs, which are particularly destructive, backing this up is a Light Autocannon with 3 tons of ammo, giving it ample space to make use of advanced ammunition. Finally a pair of Medium Lasers and a small laser round out the weapons load of this configuration.
+The Alternate C configuration is seen almost exclusively with the Twelfth Star Guards, where their cheif tech Felfilious Bander came up with this layout to give their newly aquired Marauders versatility in the field, its primary firepower comes in the form of a pair of Class 10 LBX autocannons, which can make use of cluster or slugs allowing it to open up holes in the targets armor and then exploit them, backing these up is a compliment of energy weapons consisting of a quartet of Medium lasers, and a pair of Medium Pulse lasers which give the pilot back up should the autocannons run out of ammunition.
+The alternate D configuration is meant as a multi-role unit, and it excells at this, its weapon compliment is tailored to take on targets at medium-short range, and stay in the field for long periods of time. Consisting of a Heavy PPC, backed by a Class 10 LBX autocannon, and Large Laser, this configuration can provide punishing firepower at medium range, while its paired Medium Pulse lasers help cover the minimum range of the Heavy PPC, finally pod-mounted jump jets were added to give it extra mobility in confined terrain.
+The final common configuration of the new Marauder Omni is designed as a multi-role unit as well that is specifically designed with extended operations in mind. The primary firepower of this configuration comes from its paired Large Lasers, as well as a pair of Light PPCs recently unveild by Venom Arms. At close range the pilot can make use of a pair of Medium Pulse lasers, and ammo conserving Streak SRM 6 packs as well as a flamer that can make quick work of conventional infantry units.
+Notable 'Mechs and Mechwarriors
+One of the most famous mercenary commanders is undoubetdly Grayson 'Death' Carlyle, his dedication to the Lyran Commonwealth is well known. Due to the stalwart service of the Gray Death Legion to the Lyran Commonwealth, they were given a land grant by Archon Melissa Steiner in 3054 on the world of Glengarry. Throughout his career he piloted different designs covering most weight classes, including an old model Marauder. It was his use of a Marauder during the early part of his career that prompted GM to offer him a brand new Marauder Omni as sort of an endorsement deal for the famous mercenary commaner.
+Grayson Carlyle's particular Marauder is a deadly opponent on the field, that specializes in short range combat, where its Class 20 LBX autocannon can breach and shred armor with ease, while its Heavy PPC gives it deadly firepower at medium range. Backing these two destructive weapons are a pair of Extended Range Medium Lasers, as well as a Medium Pulse laser and Small Laser.
+Technology Base: |
+Inner Sphere |
+75.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+13,878,594 C-Bills |
+BV2: |
+931 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Endo-Steel |
+4.00 |
+Internal Locations: 2 CT, 2 LT, 2 RT, 2 LA, 2 RA, 2 LL, 2 RL |
+Engine: |
+300 |
+Light Fusion Engine |
+14.50 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+12 (24) - Double (12 in engine) |
+2.00 |
+Gyro: |
+GyroStandard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: |
+216 points - Standard Armor |
+13.50 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+23 |
+34 |
+Center Torso (rear): |
+|
+9 |
+R/L Torso: |
+16 |
+24 |
+R/L Torso (rear): |
+|
+8 |
+R/L Arm: |
+12 |
+22 |
+R/L Leg: |
+16 |
+28 |
+Configuration Primary |
+Cost: |
+15,990,078 C-Bills |
+BV2: |
+1,680 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+ER PPC |
+RA |
+15 |
+3 |
+7.00 |
+Medium Laser |
+RA |
+3 |
+1 |
+1.00 |
+ER PPC |
+LA |
+15 |
+3 |
+7.00 |
+Medium Laser |
+LA |
+3 |
+1 |
+1.00 |
+Autocannon/10 |
+RT |
+3 |
+7 |
+12.00 |
+Small Laser |
+HD |
+1 |
+1 |
+0.50 |
+@AC/10 (10) |
+RT |
+-- |
+1 |
+1.00 |
+@AC/10 (10) |
+LT |
+-- |
+1 |
+1.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+16 (32) |
+4.00 |
+Heat Sink Locations: 2 LT, 1 LA, 1 RA |
+CASE Locations: 1 LT |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 17 |
+4 |
+4 |
+4 |
+2 |
+0 |
+3 |
+1 |
+Structure: 4 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SOA |
+Configuration Alternate A |
+Cost: |
+15,832,578 C-Bills |
+BV2: |
+1,901 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Medium Pulse Laser |
+RA |
+4 |
+1 |
+2.00 |
+ER Large Laser |
+RA |
+12 |
+2 |
+5.00 |
+Medium Pulse Laser |
+LA |
+4 |
+1 |
+2.00 |
+ER Large Laser |
+LA |
+12 |
+2 |
+5.00 |
+Gauss Rifle |
+RT |
+1 |
+7 |
+15.00 |
+Small Laser |
+LT |
+1 |
+1 |
+0.50 |
+@Gauss Rifle (24) |
+LT |
+-- |
+3 |
+3.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+14 (28) |
+2.00 |
+Heat Sink Locations: 1 LA, 1 RA |
+CASE Locations: 1 RT |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 19 |
+4 |
+4 |
+4 |
+3 |
+0 |
+3 |
+1 |
+Structure: 4 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SOA |
+Configuration Alternate B |
+Cost: |
+15,661,953 C-Bills |
+BV2: |
+1,845 |
+Tech Rating/Era Availability: |
+E/X-X-F |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Heavy PPC |
+RA |
+15 |
+4 |
+10.00 |
+Medium Laser |
+RA |
+3 |
+1 |
+1.00 |
+Heavy PPC |
+LA |
+15 |
+4 |
+10.00 |
+Medium Laser |
+LA |
+3 |
+1 |
+1.00 |
+Light AC/5 |
+RT |
+1 |
+2 |
+5.00 |
+Small Laser |
+HD |
+1 |
+1 |
+0.50 |
+@Light AC/5 (60) |
+RT |
+-- |
+3 |
+3.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+16 (32) |
+4.00 |
+Heat Sink Locations: 2 LT, 1 LA, 1 RA |
+CASE Locations: 1 RT |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 18 |
+4 |
+4 |
+4 |
+3 |
+0 |
+3 |
+1 |
+Structure: 4 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SOA |
+Configuration Alternate C |
+Cost: |
+16,459,844 C-Bills |
+BV2: |
+1,661 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+LB 10-X AC |
+RA |
+2 |
+6 |
+11.00 |
+2 Medium Lasers |
+RA |
+6 |
+2 |
+2.00 |
+LB 10-X AC |
+LA |
+2 |
+6 |
+11.00 |
+2 Medium Lasers |
+LA |
+6 |
+2 |
+2.00 |
+Medium Pulse Laser |
+RT |
+4 |
+1 |
+2.00 |
+Medium Pulse Laser |
+LT |
+4 |
+1 |
+2.00 |
+@LB 10-X (Cluster) (10) |
+RT |
+-- |
+1 |
+1.00 |
+@LB 10-X (Slug) (10) |
+RT |
+-- |
+1 |
+1.00 |
+@LB 10-X (Cluster) (10) |
+LT |
+-- |
+1 |
+1.00 |
+@LB 10-X (Slug) (10) |
+LT |
+-- |
+1 |
+1.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+12 (24) |
+0.00 |
+CASE Locations: 1 LT, 1 RT |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 17 |
+4 |
+5 |
+5 |
+2 |
+0 |
+3 |
+0 |
+Structure: 4 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SOA, FLK 1/1/1 |
+Configuration Alternate D |
+Cost: |
+16,353,203 C-Bills |
+BV2: |
+1,908 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Heavy PPC |
+RA |
+15 |
+4 |
+10.00 |
+LB 10-X AC |
+LA |
+2 |
+6 |
+11.00 |
+Large Laser |
+RT |
+8 |
+2 |
+5.00 |
+2 Medium Lasers |
+LT |
+6 |
+2 |
+2.00 |
+Small Laser |
+HD |
+1 |
+1 |
+0.50 |
+@LB 10-X (Cluster) (10) |
+LA |
+-- |
+1 |
+1.00 |
+@LB 10-X (Slug) (10) |
+LA |
+-- |
+1 |
+1.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+12 (24) |
+0.00 |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 2 LT, 2 RT |
+4.00 |
+CASE Locations: 1 LT |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 19 |
+4j |
+3 |
+3 |
+2 |
+0 |
+3 |
+1 |
+Structure: 4 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SOA, FLK 0/0/0 |
+Configuration Alternate E |
+Cost: |
+15,960,000 C-Bills |
+BV2: |
+1,734 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Large Laser |
+RA |
+8 |
+2 |
+5.00 |
+Light PPC |
+RA |
+5 |
+2 |
+3.00 |
+Large Laser |
+LA |
+8 |
+2 |
+5.00 |
+Light PPC |
+LA |
+5 |
+2 |
+3.00 |
+Streak SRM-6 |
+RT |
+4 |
+2 |
+4.50 |
+Medium Laser |
+RT |
+3 |
+1 |
+1.00 |
+Streak SRM-6 |
+LT |
+4 |
+2 |
+4.50 |
+Medium Laser |
+LT |
+3 |
+1 |
+1.00 |
+Flamer |
+HD |
+3 |
+1 |
+1.00 |
+@Streak SRM-6 (15) |
+RT |
+-- |
+1 |
+1.00 |
+@Streak SRM-6 (15) |
+LT |
+-- |
+1 |
+1.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+16 (32) |
+4.00 |
+Heat Sink Locations: 1 LT, 1 RT, 1 LA, 1 RA |
+CASE Locations: 1 LT, 1 RT |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 17 |
+4 |
+5 |
+5 |
+1 |
+0 |
+3 |
+1 |
+Structure: 4 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SOA |
+Configuration Carlyle |
+Cost: |
+16,379,453 C-Bills |
+BV2: |
+1,883 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Heavy PPC |
+LA |
+15 |
+4 |
+10.00 |
+Medium Pulse Laser |
+LA |
+4 |
+1 |
+2.00 |
+LB 20-X AC |
+RT/RA |
+6 |
+3/8 |
+14.00 |
+2 ER Medium Lasers |
+LT |
+10 |
+2 |
+2.00 |
+Small Laser |
+HD |
+1 |
+1 |
+0.50 |
+@LB 20-X (Cluster) (10) |
+RT |
+-- |
+2 |
+2.00 |
+@LB 20-X (Slug) (10) |
+RT |
+-- |
+2 |
+2.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+14 (28) |
+2.00 |
+Heat Sink Locations: 1 LT, 1 LA |
+CASE Locations: 1 RT |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 19 |
+4 |
+4 |
+4 |
+2 |
+0 |
+3 |
+1 |
+Structure: 4 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SOA, FLK 1/1/0 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+10/14/2010
+jadedtoxicpixie
+Lots of good Marauder feel - very nice! Lot of punch, decent armour with the vulnerable Light equipped side torsos heavily protected, and some excellent fluff.
+Top notch :)
+10/13/2010
+Mediocrates
+Considering the non-standard engine and the average speed, higher armor might be called for. Most of the configurations seem to feature an odd small laser, so you could probably get away with another half ton of armor without seriously decreasing the firepower of most of the configs.
+Very nice, punchy configs. D is probably my favorite. Though I would second Lycaon's call for an LRM config. It's practically required for a heavy omnimech.
+10/13/2010
+5   Lycaon
+love it! Every config has a MAD feel to it, but to be a true omni I feel like it needs an LRM config to let it function in the fire support role.
+10/13/2010
+Ice Hellion
+Nice job on an Omni Marauder.
+10/12/2010
+4   Grimnahr
+This is really nice good fluff and who wouldn't like an omni marauder
+10/12/2010
+Sturm-Krahe
+While struggling with writers block on a few conversions, I decided to go and upgrade a classic battlemech with omni technology. This debuts the Light Fusion and Light PPC in my alternate universe, and gives Mercenaries another affordable option as far as Omnimechs go.

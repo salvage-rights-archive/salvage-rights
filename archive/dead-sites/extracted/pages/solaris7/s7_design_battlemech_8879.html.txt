@@ -1,0 +1,220 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8879
+WAYBACK CAPTURE: 20071014094018
+FILE: pages/solaris7/s7_design_battlemech_8879.html
+TITLE: Titan TIT-1GE
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8879
+WEDNESDAY, AUGUST 29, 2007
+UPDATE: 8/29/2007
+54 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8879]
+|
+Titan TIT-1GE |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+80 Tons |
+Designer: |
+Cowboy |
+Armory: |
+Garrett-Ericson |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JANUARY 31, 3059 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 240 |
+11.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+3 MP |
+Double Heat Sinks: |
+13 [26] |
+3T |
+|
+9 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+8 |
+15.5 |
+Head |
+3 |
+9 |
+Center Torso |
+25 |
+40/10 |
+L/R Torso |
+17 |
+26/8 |
+L/R Arm |
+13 |
+26 |
+L/R Leg |
+17 |
+34 |
+|
+Standard |
+Battle Value: |
+1471 |
+|
+C-Bill Cost: |
+14,306,400 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Autocannon/20 |
+RA |
+10 |
+14 |
+1 |
+Autocannon/20 |
+LA |
+10 |
+14 |
+1 |
+Medium Laser |
+H |
+1 |
+1 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+1 |
+SRM-6 |
+LT |
+2 |
+3 |
+1 |
+Jump Jets |
+RT |
+1 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+1 |
+1 |
+Jump Jets |
+LT |
+1 |
+1 |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+2 |
+Double Heat Sink |
+LT |
+6 |
+2 |
+2 |
+Ammo (Autocannon/20) 5 |
+RL |
+2 |
+2 |
+2 |
+Ammo (Autocannon/20) 5 |
+LL |
+2 |
+2 |
+1 |
+Ammo (SRM-6) 15 |
+RT |
+1 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+45 |
+41.5 |
+|
+Overview: |
+Largely seen as one of Garret-Ericsons tragic folleys the TIT-1GE Titan is capable of dispensing a pretty sizable amount of damage. Ammo feed problems have been reported in some field tests, so the battlemech is risky for the price tag. No one could deny the pleasant punch of the machine though.
+Considered a head hunting machine, the Titan was inspired by the Solaran arena battles, and that is the market we are attempting to attract with this fine mech. While it's requirement for ammunition may be too much to deal with in the field we do believe that in the close quarters, one on one environment Solaris offers, this battlemech will perform above and beyond the limits.
+Small militia units might, also consider purchasing this mech to fill out their ranks with heavier assualt battlemechs. The ability of the TIT to flip the massive AC20's and fire in the rear firing arc, make this particular mech a one of a kind in the field.
+|
+Capabilities: |
+Given unlimited/un interupted supply lines there would be no stopping a unit fielding three or four TIT-1GE, however there is no such condition we know of. With limited fire power once the ammunition has been expended in a little over two minutes, we believe this battlemech might be best served fighting in the arena's of solaris.
+Still, the 80 ton design doesn't leave much to be desired in over all punch and it's heat management is well served, but in the hands of a mechwarrior who atleast graduated the NAIS this mech could be quite heat efficient, and that would make it a deadly force on the field.. For the two and a half minutes it would last.
+The unique ability not often seen in field battlemechs to flip it's arms and fire in the rear firing arc, is probably this machines saving grace. Too many times have pilots been caught unawares by someone jumping behind them and getting off that lucky shot to an unprotected torso. While the Atlas and Battlemaster mount weapons to prevent this, we at Garrett-Ericson believe the ability to flip arms and fire the main weapons in either the front or rear firing arcs is indispensible.
+|
+Configuration / Variants: |
+Ard Rhys did mention that he would prefer a machine that built less heat possibly possibly replacing the lasers with machine guns. We are currently considering his request. |
+Battle History: |
+There is no recorded battle history for this battlemech. |
+Deployment: |
+Ard Rhys currently employed by BlackStar Stables has requested one of these battlemechs for the upcoming solaris tournaments. Since that is our target market we plan to counter offer at a reduced rate for his endorsement of the battlemech.
+At this time no house militaries have approached us about purchasing this particular design. We do hope however to see them in the arena's of solaris quite soon.
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Doc |
+0 |
+9/13/2007 |
+|
+In the Inner Sphere - Anything can be blow up by LRMs. Or in Clan space or the Periphery too for that matter. This could be a command mech turn bodyguard mech like the Shootist. Stick one of these in a lance of LRM boats and things could be quite interesting. |
+Ice Hellion |
+0 |
+9/9/2007 |
+|
+There is a mistake in the stats. It should have a XL engine where the stats you have posted do not show it.
+Another of your all or nothing 'Mech perfect to break the enemy line or the last impetus of its assault.
+I see these 'Mechs as being dropped in the teeth of the battle from orbit (I do not know why) or being used like the Force of Last Resort on Hesperus II.
+You know what? I am beginning to think about making an unit based on these designs (but I have a twisted mind sometimes). |
+ArcAngel |
+0 |
+8/29/2007 |
+|
+PoD's right, this is an excellent arena mech. For non-arena use (ie. general combat) consider replacing one or both of the AC20s with GRs, and removing a few heat sinks. |
+Prince of Darkness |
+0 |
+8/29/2007 |
+|
+In the Inner Sphere- blown up by LRM's.
+On Solaris- HELL YES!
+As a dueler, this thing would blow the hell out of anything- the AC/20's to open the holes,and the SRM'S to seek the crits. My only problem is that those will be power-keg legs...hopefully, nothing hit's them... |
+|

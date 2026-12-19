@@ -1,0 +1,99 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2519
+WAYBACK CAPTURE: 20010518131012
+FILE: pages/solaris7/s7_old_weapons_2519.html
+TITLE: Arrow VI Cluster LRM
+
+|
+Custom Weaponry |
+Arrow VI Cluster LRM |
+BattleMech |
+|
+The Arrow VI Cluster LRM is arguably the most powerful weapon in 'mechwarfare. It consists of one primarily missile with 6 submissiles for a total of 7 missiles, each with equal explosive capacity. The extreme weight of the weapons themselves comes from the independent round targeting system as well as the massive firepower of the warheads. The cluster is fired, then shortly the 6 submissiles detach and ignite their engines. This maneuver makes the Arrow VI Cluster LRM practically undetectable to ams/lams defense (2D6 roll- dif. 10/each).
+2D6 2:3 hit 3-4:4 5-6:5 7:6 8-12:7
+|
+|
+Notes:  1-3 rounds can be mounted on 1 Critical location
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+5 |
+6-15 |
+16-24 |
+25-37 |
+|
+|
+Weight: |
+14 Tons |
+|
+Damage: |
+7/submissile |
+Heat: |
+10 |
+|
+Criticals: |
+14 |
+Ammo: |
+2 |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+wargear
+2/4/2001 8:50:43 AM |
+Rating 1
+|
+|
+I can only view this as an attempt to build an uberweapon.
+The concept is not original, the effects overblown, and the
+costs inadequate. |
+|
+|
+Vincent
+2/1/2001 7:31:16 PM |
+Rating 2
+|
+|
+Multiple warhead missile fired as one and breaks in mid-
+air, but in game terms, that is merely aesthetic. The
+problem is this.
+There are 7 warheads, each doing 7 damage and they are
+rolled much like missile hits, but the minimum is 3, so the
+minimum damage is 21, and to have all 7 hit, you only need
+an 8, (on 2d6 8 or more is 15/36 combination or 41.67%) so
+over 40% of the time you are going to be doing max damage
+which is (7 x 7) 49 damage! Even worse is 83% of time you
+are doing 35 damage.(5 hit)
+This needs some major tweaking. |
+|
+|
+Doc
+2/1/2001 3:56:34 PM |
+|
+|
+Arrow IVs do you mean? I'm having a hard time really
+understanding what this is for. More fluff would be helpful |
+|
+|
+|
+Overall Rating
+1   |

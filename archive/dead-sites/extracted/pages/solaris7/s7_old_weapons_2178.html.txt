@@ -1,0 +1,84 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2178
+WAYBACK CAPTURE: 20010531234539
+FILE: pages/solaris7/s7_old_weapons_2178.html
+TITLE: Emergency Cryogenic Coolent System
+
+|
+Custom Weaponry |
+Emergency Cryogenic Coolent System |
+BattleMech |
+|
+This prototype coolant system is for the battlemech heat-hog. In an emergency situation, the pilot (or an automatic system; by pilot choice) can soak his/her battlemech's weapons in cryogenic fluid, super cooling them. The bonus to this is that an automatic shutdown (due to heat) can be shortened to only a turn. The downside is that the extreme cooling can devistate the weapons systems on the unit. If a rapid cooldown is initiated, roll 2D6. On a roll of 5-9, a majority of the weapons systems have been destroyed and are useless. On a roll of 7, the engine has also suffered a crack and the shielding has been deactivated, rendering the unit immobile. On a roll of 12, the coolent has damaged 1 or more components. Roll on the critical hits table and add one critical hit. Roll normally to resolve these hits, and treat them as normal critical strikes. On a roll of a 1, the pilot has lost conciousness due to extreme cold. deal 1 hit to the pilot every turn until death or auto eject and render that unit useless. On any other roll, the unit has survived the deep freeze and becomes active again on the next turn with no heat on the scale.
+If the unit uses this Cryo cool-down in water, roll 1D6. On a roll of 1 or 2, the water around the unit has frozen. If in depth 1 water, the unit may fire arm and upper torso weapons. If in depth 2 or deaper water, the unit is concidered destroyed. Regardless of the depth of the water, the unit is now immobile.
+The weight of the unit is determined by the weaight of all weapon systems that generate more than 3 heat. Add together the total weight of these systems and devide that number by 10 (round up normally on .5). The criticals that this unit takes up is determined by the size of the unit. Light: 1 in each arm, 1 in each leg, 2 in each side torso, and 1 in the center. Medium: 1 in each arm, 2 in each leg, 2 in each side torso, and 2 in the center. Heavy: 2 in each arm, 2 in each leg, 3 in each side torso, and 2 in the center. Assault: 2 in each arm, 3 in each leg, 3 in each side torso, 2 in the center, and 1 in the head. Also note that this system is only good for 1 use. More coolant may be carried, but at 1 ton per charge and 2 critical slots per charge. Also, if the system takes a critical hit, it activates in that area. All coolant will be spewed from all locations to the damaged location, rendering that location useless (if this happens in the center torso, the engine and the gyro become popcicles, disabling the unit).
+|
+|
+Notes:  A one time cool-down.
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+- |
+- |
+- |
+|
+|
+Weight: |
+* |
+|
+Damage: |
+0 |
+Heat: |
+* |
+|
+Criticals: |
+* |
+Ammo: |
+1 |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+Symon
+10/14/2000 6:44:46 PM |
+|
+|
+Just a note for the more hard-core fan, this system uses
+liquid helium. This liquid is inert, so it will not
+explode. But, it is still extremly cold. |
+|
+|
+White Raven
+10/14/2000 8:38:24 AM |
+Rating 4
+|
+|
+This isn't a bad idea. I would roll for each weapon
+seperatly rather than a all or nothing thing. Roll the gyro
+and engine as a sigle roll together. Has the draw backs
+nessary for a system like this. |
+|
+|
+|
+Overall Rating
+4   |

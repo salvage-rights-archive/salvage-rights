@@ -1,0 +1,113 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=14621
+WAYBACK CAPTURE: 20101125065721
+FILE: pages/solaris7/s7_design_battlemech_14621.html
+TITLE: Crockett CRK-5003-D
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14621
+FRIDAY, NOVEMBER 19, 2010
+77 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14621 ]
+Crockett CRK-5003-D
+Level: Custom Level 2 / 3075
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 85 Tons
+Designer: Gecarcinus
+Armory: Fisher-Price Mechworks
+Crockett SSW (Solaris Skunk Werks) File
+Crockett CRK-5003-D
+Mass: 85 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Tournament Legal
+Era: Clan Invasion
+Tech Rating/Era Availability: E/X-X-D
+Production Year: 3075
+Cost: 8,374,025 C-Bills
+Battle Value: 2,080
+Chassis: Geometric Hard Core Standard
+Power Plant: Strand 255 Fusion Engine
+Walking Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Jump Jets: Geotec 300
+Jump Capacity: 90 meters
+Armor: Carbostrand 30 Weight AS Standard Armor
+Armament:
+2 Blankenburg 200 ER PPCs
+6 Blankenburg Medium Pulse Lasers
+2 Omicron 950 Medium Lasers
+2 Zippo Flamers
+Manufacturer: Blankenburg Technologies
+Primary Factory: Terra
+Communications System: Groundpainter 5
+Targeting and Tracking System: Scope 30 RNDST
+Overview, Capabilities, Deployment:
+The relative success of the "Iron Crow" refit project has emboldened the design
+team to continue their work in three different directions.  The second such
+path uses much more recovered technology, upgrading precision and reach rather
+than raw firepower.
+Like its sister upgrade, the -D variant uses Double Heatsinks to upgrade the
+weapons, retains the standard engine, and simplifies rather than complicates
+the arms.  The main differences are that it upgrades the twin PPCs to ER models
+instead of adding a third one, and uses most of the tonnage savings to upgrade
+six of the medium lasers to pulse versions instead of adding two more
+standards.  The flamers are retained and yet another heatsink is added,
+allowing more options up close and adding a bit of redundancy in case of battle
+damage to compensate for reverting to twin PPCs.
+The increase in range is expected to close the performance gap with Gauss
+Rifles, which have rejoined LRMs in the decreasingly elite group of highly
+threatening weapons that outrange the PPC.  The addition of pulse technology is
+intended to help counter the reemergence of fast, vicious scrappers which
+specialise in dashing or leaping to positions behind their opponents.
+Hopefully this new armament will also work well against battle armor and
+aircraft, though the usual presence of good support with assault 'mechs means
+this has yet to be put to the test.
+This is the second most prolific variant of this trio, finding the most success
+as an anchor for an assault lance and as a sentinel.
+================================================================================
+Equipment   Type Rating   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard     130 points        8.50
+Engine:     Fusion Engine        255      13.00
+Walking MP: 3
+Running MP: 5
+Jumping MP: 3 Standard
+Jump Jet Locations: 1 CT, 1 LT, 1 RT   3.00
+Heat Sinks: Double Heat Sink     18(36)    8.00
+Heat Sink Locations: 2 LT, 2 RT, 2 LA, 2 RA
+Gyro:       Standard       3.00
+Cockpit:    Standard       3.00
+Actuators:      L: SH+UA    R: SH+UA
+Armor:      Standard Armor       AV - 263 16.50
+Internal       Armor
+Structure      Factor
+Head     3    9
+Center Torso     27   36
+Center Torso (rear)  18
+L/R Torso     18   24
+L/R Torso (rear)  12
+L/R Arm     14   28
+L/R Leg     18   36
+================================================================================
+Equipment Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Medium Pulse Laser   HD        4 1 2.00
+Medium Pulse Laser   CT        4 1 2.00
+2 Medium Pulse Lasers        RT        8 2 4.00
+Medium Laser RT        3 1 1.00
+Flamer       RT        3 1 1.00
+2 Medium Pulse Lasers        LT        8 2 4.00
+Medium Laser LT        3 1 1.00
+Flamer       LT        3 1 1.00
+ER PPC       RA        15        3 7.00
+ER PPC       LA        15        3 7.00
+Free Critical Slots: 8
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      9    Points: 21
+3j 5       4       2       0      4     3   Structure:  7
+Special Abilities: ENE, SRCH, ES, SOA
+User Reviews
+11/23/2010
+Ice Hellion
+The Medium Pulse Lasers are not really worth it, unless you want to make an urban fighter but then you would need to change its main weapons too.
+Design Updated on 11/19/2010 1:22:02 AM

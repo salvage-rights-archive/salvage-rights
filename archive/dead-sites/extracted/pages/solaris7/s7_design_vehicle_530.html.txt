@@ -1,0 +1,68 @@
+SOURCE: http://solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=530
+WAYBACK CAPTURE: 20050215102603
+FILE: pages/solaris7/s7_design_vehicle_530.html
+TITLE: MASH truck Mk-IV
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #530
+MONDAY, JANUARY 31, 2005
+UPDATE: 2/1/2005
+38 DOWNLOADS
+MASH truck Mk-IV |
+Level: |
+Custom Level 3 / 2750 |
+Technology: |
+Clan Wheeled |
+Tonnage: |
+51 Tons |
+Designer: |
+ammoman |
+Armory: |
+Base alpha |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE APRIL 6, 2750 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+==Overview==
+MASH trucks run along the lines picking up wounded Mech and tank pilots. If fired at the driver calls for surpport from the nerest Mech.
+==Capabilities==
+The MASH truck is unarmed and some what slow and may become a prime target for the unhonorable Mech pilot.
+==Equpment==
+MASH truck carry medical supplies and machines to heal wounded soldiers.
+(any sugestions to make this more usable would be nice) |
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+ammoman |
+0 |
+2/4/2005 |
+|
+Orochi Cavalanti
+download didn't work,
+help would be nice
+out |
+Orochi Cavalcanti |
+0 |
+1/31/2005 |
+2/1/2005 |
+Ammoman, one design needs, at least, two basic things:
+1. The battletech construction statistics
+2. Some fluff explaining the design
+This design has none of them.
+Without the stats, your design do not exists in the BT universe, because no one could use it. And without fluff, your design has no soul, is just a group of numbers ...
+To the first item you could use some construction software, like the one Cain is working on and you could download here in S7.
+To the second, you have to read others fluffs and some battletech history to understand where you are. With this base, the rest is just imagination.
+<edited>
+first sugestion, download Cain´s vehicle construction software at the Files section and create your vehicle using it.
+</edited> |
+|

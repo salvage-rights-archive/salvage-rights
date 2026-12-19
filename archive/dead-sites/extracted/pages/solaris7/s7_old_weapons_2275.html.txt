@@ -1,0 +1,80 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2275
+WAYBACK CAPTURE: 20010601000758
+FILE: pages/solaris7/s7_old_weapons_2275.html
+TITLE: Gigas AC/2
+
+|
+Custom Weaponry |
+Gigas AC/2 |
+BattleMech |
+|
+This weapon was loosly based on the UAC design. This weapon has the extremly useful ability to fire at triple rate, delivering 3 rounds in a single turn! The dowsides are similar to that of a UAC (such as each round generates heat, uses more ammo on the higher shot rate stings, so on and so on). The only addition is the problem with triple rate fire. If the to-hit roll is a 2, and the weapon was being fired at triple rate, one of the rounds has jamed in the barel. Roll 1D6. On a 1 or 2, the first round jamed and the second 2 have exploded in the chamber (the weapon can not be salvaged and the 'mech takes the damage of all three rounds to whatever location the weapon was mounted in). On a 3 or 4, the second round has jamed, and the weapon is again destroyed (can not be salvaged and the 'mech takes the 2 round damage), but the last shot has made it. On a 5 or 6, only the last shot has jamed and the warrior has lucked out (the weapon has taken 1 critical hit and is unusable untill fixed and the 'mech takes no damage), plus, the other 2 rounds have left the barel. This weapon is compatable with the T-comp (use standard UAC rules with the addition of the following: If the firing unit is using a Clan targeting computer to aim at a specific location, and all 3 shots hit, all three shots hit the targeted location.). This weapon can be fired at single, double, or triple rate, and the pilot must anounce which setting he is using befor he rolls for the attack. Uses modified UAC/2 rounds (They are slightly longer).
+|
+|
+Notes:  Protype weapon.
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+2 |
+1-8 |
+9-16 |
+17-24 |
+|
+|
+Weight: |
+5 |
+|
+Damage: |
+2 |
+Heat: |
+1 |
+|
+Criticals: |
+3 |
+Ammo: |
+45 |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+lyden
+11/13/2000 8:46:29 AM |
+Rating 3
+|
+|
+3 |
+|
+|
+Mdog6464
+11/5/2000 7:32:14 PM |
+Rating 4
+|
+|
+Hey, not bad... It has some strengths and weaknesses, but i
+still think you could use a large laser at lower risk and
+do the same damage... |
+|
+|
+|
+Overall Rating
+3.5   |

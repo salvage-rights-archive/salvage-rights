@@ -1,0 +1,61 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=436
+WAYBACK CAPTURE: 20001120043200
+FILE: pages/solaris7/s7_old_weapons_436.html
+TITLE: "Chainshot" AC Ammo
+
+|
+Custom Weaponry |
+"Chainshot" AC Ammo |
+BattleMech |
+|
+This ammo is simmilar to a Narc Bola pod. Follow these special rules when using thjs ammo. First, unless otherwise noted, all hits do normal AC damage. If a shot hits an arm, add a +1 modifier next turn for all activity affecting that arm (punching, weapons attacks, ect.), effects being cumulative. If a shot hits a leg, the pilot must make a Piloting Skill Roll with a +1 modifier (cumulative) to avoid falling. The following turn, the mech has it's walking MP reduced by 1 for every shot that hits its legs the previous turn. Running is not affected. If the shot hits the left or right torso, split the damage in half (round down). Half of the damage goes to the front, while the other half wraps around to the corresponding rear torso, and vice versa. Because of its unstable nature, add a +1 to the to-hit number. Chainshot Ammo only holds half the standard amount of rounds for that type of ammo.
+|
+|
+Notes:  Not Avalible to Clans!
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+- |
+- |
+- |
+- |
+|
+Weight: |
+- |
+Heat: |
+- |
+Damage: |
+* |
+Criticals: |
+- |
+Ammo: |
+* |
+Warrior Reviews |
+Post Review |
+|
+Hemophiliac
+6/26/00 11:53:06 PM |
+Rating 3
+|
+|
+I like this idea. I think you should make it unavailable
+for class 2 and 5 autocanons, they are just to small to
+carry a chain sufficently large enough to impair a mechs
+movement and have a +1 modifyer for class 10 autocannons
+and a +2 for the 20 classers. That would simulate the
+larger size of the bola. |
+|
+|
+|
+Overall Rating
+3   |

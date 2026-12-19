@@ -1,0 +1,348 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<HTML>
+<HEAD>
+<TITLE>Solaris7 Draken Productions Armory</TITLE>
+</HEAD>
+
+<meta NAME="description" CONTENT="Solaris7, The Gaming World: Information for Classic Battletech Communities">
+<meta NAME="keywords" CONTENT="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,clan,clans,federation,commonwealth,suns,
+lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,
+periphery,inner,sphere,merc,mercs,mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,myomer,castle,brian,fortress,cache,
+combat,first,lord,,timeline,exodus,breakthrough,consolidation,age,war,imperium,reunification,good,years,crisis,civil,succession,general,aleksandr,terra,
+precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,romano,duke,prince,hanse,victor,tukayyid,sun,tzu,possession,warlord,
+takashi,theodore,wardens,crusaders,dragoons,sharilar,mori,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game">
+<meta NAME="author" CONTENT="George 'Skyhigh' Blouin">
+<link REL="stylesheet" TYPE="text/css" HREF="/Includes/Solaris7.css">
+<script language="JavaScript">
+<!--
+/*HM_Loader.js
+* by Peter Belesis. v4.1 010821
+* Copyright (c) 2001 Peter Belesis. All Rights Reserved.
+*/
+
+   HM_DOM = (document.getElementById) ? true : false;
+   HM_NS4 = (document.layers) ? true : false;
+    HM_IE = (document.all) ? true : false;
+   HM_IE4 = HM_IE && !HM_DOM;
+   HM_Mac = (navigator.appVersion.indexOf("Mac") != -1);
+  HM_IE4M = HM_IE4 && HM_Mac;
+
+//4.1
+ HM_Opera = (navigator.userAgent.indexOf("Opera")!=-1);
+ HM_Konqueror = (navigator.userAgent.indexOf("Konqueror")!=-1);
+
+HM_IsMenu = !HM_Opera && !HM_Konqueror && !HM_IE4M && (HM_DOM || HM_NS4 || HM_IE4);
+
+HM_BrowserString = HM_NS4 ? "NS4" : HM_DOM ? "DOM" : "IE4";
+
+
+if(window.event + "" == "undefined") event = null;
+function HM_f_PopUp(){return false};
+function HM_f_PopDown(){return false};
+popUp = HM_f_PopUp;
+popDown = HM_f_PopDown;
+
+
+HM_GL_MenuWidth          = 200;
+HM_GL_FontFamily         = "Trebuchet MS,Arial";
+HM_GL_FontSize           = 10;
+HM_GL_FontBold           = false;
+HM_GL_FontItalic         = false;
+HM_GL_FontColor          = "#FFFFFF";
+HM_GL_FontColorOver      = "#000000";
+HM_GL_BGColor            = "#444444";
+HM_GL_BGColorOver        = "#D98200";
+HM_GL_ItemPadding        = 2;
+
+HM_GL_BorderWidth        = 1;
+HM_GL_BorderColor        = "#444444";
+HM_GL_BorderStyle        = "solid"; //"inset";
+HM_GL_SeparatorSize      = 1;
+HM_GL_SeparatorColor     = "#666666";
+
+HM_GL_ImageSrc = "/images/HM_Menus/HM_More_black_right.gif";
+HM_GL_ImageSrcLeft = "/images/HM_Menus/HM_More_black_left.gif";
+
+HM_GL_ImageSrcOver = "/images/HM_Menus/HM_More_white_right.gif";
+HM_GL_ImageSrcLeftOver = "/images/HM_Menus/HM_More_white_left.gif";
+
+HM_GL_ImageSize          = 5;
+HM_GL_ImageHorizSpace    = 5;
+HM_GL_ImageVertSpace     = 5;
+
+HM_GL_KeepHilite         = false;
+HM_GL_ClickStart         = true;
+HM_GL_ClickKill          = 0;
+HM_GL_ChildOverlap       = 0;
+HM_GL_ChildOffset        = 0;
+HM_GL_ChildPerCentOver   = null;
+HM_GL_TopSecondsVisible  = .2;
+HM_GL_ChildSecondsVisible = .2;
+HM_GL_StatusDisplayBuild = 0;
+HM_GL_StatusDisplayLink  = 1;
+HM_GL_UponDisplay        = null;
+HM_GL_UponHide           = null;
+
+//HM_GL_RightToLeft      = true;
+HM_GL_CreateTopOnly      = HM_NS4 ? true : false;
+HM_GL_ShowLinkCursor     = true;
+
+// the following function is included to illustrate the improved JS expression handling of
+// the left_position and top_position parameters
+// you may delete if you have no use for it
+
+function HM_f_CenterMenu(topmenuid) {
+	var MinimumPixelLeft = 0;
+	var TheMenu = HM_DOM ? document.getElementById(topmenuid) : HM_IE4 ? document.all(topmenuid) : eval("window." + topmenuid);
+	var TheMenuWidth = HM_DOM ? parseInt(TheMenu.style.width) : HM_IE4 ? TheMenu.style.pixelWidth : TheMenu.clip.width;
+	var TheWindowWidth = HM_IE ? document.body.clientWidth : window.innerWidth;
+	//return Math.max(parseInt((TheWindowWidth-TheMenuWidth) / 2),MinimumPixelLeft);
+	return parseInt(TheWindowWidth / 2 - 495 + 150);
+	//return Math.max(parseInt((TheWindowWidth/2-385) + 150),MinimumPixelLeft);
+}
+
+if(HM_IsMenu) {
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Arrays.js' TYPE='text/javascript'><\/SCR" + "IPT>");
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Script"+ HM_BrowserString +".js' TYPE='text/javascript'><\/SCR" + "IPT>");
+}
+
+//-->
+</script>
+<body background="/images/website/specback.gif" link="#00FF00" vlink="#33CC33" alink="#009900" text="#FFFFFF" bgcolor="#000000" marginheight="0" marginwidth="0" leftmargin="0" topmargin="0">
+<table border="0" cellpadding="0" cellspacing="0" width="990" align="center">
+  <tr>
+    <td colspan="2" align="center"><a HREF="/"><img SRC="/images/website/HeaderLeft3.gif" WIDTH="145" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderCenter.gif" WIDTH="480" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderRight3.gif" WIDTH="145" HEIGHT="100" BORDER="0"></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+	<table width="100%" BORDER="0" CELLPADDING="1" CELLSPACING="0" ALIGN="CENTER">
+    <form method="post" action="/Search.asp" id="form1" name="form1">
+      <tr>
+        <td><input TYPE="TEXT" NAME="SearchString" VALUE SIZE="15" STYLE="	WIDTH:100;
+						BACKGROUND:#444444;
+						BORDER-RIGHT:#222222 thin solid;
+						BORDER-LEFT:#222222 thin solid;
+						BORDER-TOP:#222222 thin solid;
+						BORDER-BOTTOM:#222222 thin solid;
+						FONT-FAMILY:Verdana;
+						HEIGHT:20px;
+						COLOR: #009900;">&nbsp;
+			<input TYPE="SUBMIT" VALUE="Go!" CLASS="Button" STYLE="	FONT-SIZE:8pt;
+						WIDTH:30px; 
+						HEIGHT:20px;" id="SUBMIT1" name="SUBMIT1"></td>
+      </tr>
+    </form>
+    </table>
+    <img border="0" src="/images/website/Nav-Top.gif" WIDTH="150" HEIGHT="25"><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu1',event)" onMouseOut="HM_f_PopDown('elMenu1')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Members.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu4',event)" onMouseOut="HM_f_PopDown('elMenu4')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Communications.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu6',event)" onMouseOut="HM_f_PopDown('elMenu6')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Armory.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu5',event)" onMouseOut="HM_f_PopDown('elMenu5')" onClick="return false">
+    <img border="0" src="/images/website/Nav-TechReadout.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu2',event)" onMouseOut="HM_f_PopDown('elMenu2')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Fiction.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu8',event)" onMouseOut="HM_f_PopDown('elMenu8')" onClick="return false">
+    <!--<a HREF="/Planets/PlanetList.asp">-->
+    <img border="0" src="/images/website/Nav-Planet.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu3',event)" onMouseOut="HM_f_PopDown('elMenu3')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Links.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Gallery/ImageList.asp">
+    <img border="0" src="/images/website/Nav-Gallery.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Files/Downloads/">
+    <img border="0" src="/images/website/Nav-Downloads.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/NewAdditions.asp">
+    <img border="0" src="/images/website/Nav-NewAdditions.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Projects/ProjectList.asp">
+    <img border="0" src="/images/website/Nav-Project.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu7',event)" onMouseOut="HM_f_PopDown('elMenu7')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Ladder.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <img border="0" src="/images/website/Nav-Bottom.gif" WIDTH="150" HEIGHT="25"><br>
+    
+    <br>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_new">	<input type="hidden" name="cmd" value="_xclick">	<input type="hidden" name="business" value="e-mail-removed">	<input type="hidden" name="no_note" value="1">	<input type="hidden" name="currency_code" value="USD">	<input type="hidden" name="tax" value="0">	<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but04.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">	</form>
+    <br>
+    <a href="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/CBT.gif" border=0></a>
+	<br><br>
+    <A HREF="http://www.battlecorps.com" target="_new"><img src="/Images/Sites/Battlecorps.gif" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/b_fix_fanpro.png" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/cbt20.gif" border=0></a>
+    </td>
+    <td valign="top" align="left">
+    
+    <a NAME="TopOfPage"></a><br>
+<table border="0" cellpadding="2" cellspacing="0" width=800>
+
+  <TR>
+    <TD ALIGN="CENTER"><IMG SRC="http://www.solaris7.com/files/members/224/draken.jpg" BORDER=0></TD>
+  </TR>
+</TABLE>
+
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="Header">Draken Productions</TD>
+  </TR>
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="ColumnHeader">
+    <TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0 WIDTH=100%>
+      <TR>
+        <TD>
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Company President: </TD>
+		    <TD CLASS="ColumnHeader"><A HREF="/Members/MemberProfile.asp?ID=224">Ethran Verian</A></TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Planetary Location: </TD>
+		    <TD CLASS="ColumnHeader"><A CLASS="NewsLink" HREF="../Planets/PlanetInfo.asp?ID=1">A Place</A></TD>
+		  </TR>
+		</TABLE></TD>
+		<TD VALIGN="TOP" WIDTH=50% ALIGN="RIGHT">
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Date Founded: </TD>
+		    <TD CLASS="ColumnHeader">12/29/2002</TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Last Update: </TD>
+		    <TD CLASS="ColumnHeader">10/7/2003</TD>
+		  </TR>
+		</TABLE></TD>
+	  </TR>
+	</TABLE></TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=2>
+    <h2><u>Nothing but a dream...</u></h2>
+<br>
+In the year 3040, high school graduate Regard Verian and close friends Adam Knight, Jason Galsen, and Kevin Basario all wanted to design mechs, they already knew enough to be technicians, and had spent a summer with the merc unit that Verian's older brother was a part off. There, Verian got his first taste of combat piloting a spare mech that had been salvaged and repaired when the Kuritans the mercs were fighting launched a surprise attack on the unit's base camp. Although he claimed no kills, he did severely damage a panther.<br>
+<br>
+So, Adam, Jason, and Kevin all applied to a university of mech design. Verian however, having tasted combat, and wanting to follow the family mechwarrior tradition, applied to a little known academy which taught mech design, among other things, as well as trained its students as mechwarriors for the federated commonwealth. It required students to complete an 8 month, combat-intensive, tour of duty along hotspots of the of the Davion-periphery border.<br>
+<br>
+Verian excelled, and became the highest rated student in the academy's 2 century history. It was there he designed the MAD-5X, for a project, although his teacher said the design was impossible as the marauder chassis couldn't support the weapons array, nontheless, Verian got the highest mark.<br>
+<br>
+When Verian's tour of duty came up, he was well prepared, in addition to the academy training, he had logged countless hours in his family's simulators. He, along with 10 others, and a seasoned veteran who lead the company, fought numerous battles against pirates. Verian received several of the academy's awards for his actions in combat.<br>
+<br>
+Despite the company's success, everything went to hell at the last battle. Angered by the company's success, a little known bandit lord lead his battalion (1 mech company, 2 armor companies) on a rampaging assault against the planet the company was assigned to. <br>
+<br>
+After smashing local defenders, the battered pirate battalion came to the company, 5 of the pilots died, including the leader. However, it would have been a complete slaughter for the pirates had Verian not stepped up and taken command when the commander's Marauder went down. <br>
+<br>
+Verian killed the bandit lord himself, as well as a pirate centurion and crusader. Several armor units also fell to his crusader's missiles barrages. <br>
+<br>
+As a reward, Verian was given a salvaged pirate Enforcer and was asked to stay an additional year to lead a cadre of mechwarriors and assist in teaching mech design concepts. He also spent much of his free time coming up with refit kits, and maintaining his enforcer. <br>
+<br>
+When the time came to lead the cadre, they were assigned to the world where the final battle of Verian's other company was fought. For one reason or another pirate activity increased heavily when Verian's company arrived. <br>
+<br>
+Out of the newly trained mechwarriors Verian lead, one stood out, a son from a fairly wealthy family, Johnston O'Riley. Him and Verian quickly became best friends, and near equals in terms of mech skills, although Verian came out on top, by just a tiny bit. <br>
+<br>
+Verian and his company soon found out why pirate activity had increased, the dead bandit lord's son had come to claim revenge on Verian for his fathers death, and soon Verian found himself in a repeat battle.<br>
+<br>
+However, a well executed death from above attack by Verian slew the bandit lord's son, while Johnston killed the second in command, the pirate forces, badly damaged, and now demoralized and leaderless, fled.<br>
+<br>
+As an award to Johnston for his skills, and for leading half the unit when they split into two groups, he was given a blackjack. As an award for Verian, the academy created an award in his name.<br>
+<br>
+Verian returned to the world where he grew up, and found his friends working rather nice jobs at the starport, and one worked at a battlemech design firm, the ones working at the starport however, weren't believed to be good enough to worth hiring as designers.<br>
+<br>
+Verian decided to tell his friends about his dream he had for them all, there own mech company. Of course, they would need a large grant from the government, and would have to prove their designs worked first. So they got together, and  in 3045, they formed Draken Productions.<br>
+<br> 
+They offered refit kits, and custom modifications, and showed all their customers the 2 mechs they had designed. They made a nice bit of money, but never got a government grant. A small mech production company did take one of the designs, it was basically a redesigned warhammer.<br>
+<br>
+<h2><u>Disaster, to a dream come true...</u></h2>
+<br>
+In 3046, the most unexpected thing happened, Johnston O'Riley showed at Draken productions' doors. Verian sat down with him and they talked about what had happened in the year since they last saw each other, Johnston, and several of their fellow warriors from the academy had formed a mercenary unit, called the Ripperjacks after the nickname they had given their academy company.<br>
+<br>
+They had fulfilled one contract so far, a small one, but one that had netted the unit a jumpship as spoils of war. They had recently been offered defense duty along the Steinar-Periphery border, and Johnston wanted to go in with a full company, not the two mech lances and armor support they had.<br>
+<br>
+Verian agreed, he was granted command of the third lance, and they recruited a trio of new mechwarriors. They made their way to the border, and started their duties.<br>
+<br>
+Throughout the year long contract, they were treated like dirt by the Steinar forces, never granted support, ever, and being thrown at next to everything. Once the contract was up, the unit retreated into the periphery. <br>
+<br>
+A unaminous decision lead the unit to repaint themselves, and rename themselves as a pirate force, and they began raiding Steinar territory. They took high risk, high reward, chances, scoring each and every time.<br>
+<br>
+After close to two years had passed, a steinar trap left Johnston, and his XO dead. Verian took up the command spot and lead the unit out of the ambush. As a final raid, Verian and his forces captured a steinar starport, and captured themselves a full company of mechs. They quickly retreated with stockpiles of goodies, along with several captured dropships.<br>
+<br>
+When word of the clans reached Verian, a mere week after the last raid. Verian had the unit repainted to their old scheme, and renamed back to the Ripperjacks, they built themselves up to a regiment, over a battalion of mechs, and 2 battalions of vehicles with limited aerospace support.<br>
+<br>
+Verian accepted numerous contracts for numerous forces. By the end of the invasion the unit fielded 3 mech battalions, 2 reinforced armor battalions, and an aerotech battalion. Not to mention the remnants of numerous destroyed units.<br>
+<br>
+So, now with a large war chest, and over a regiment of troops under his command, Verian had returned to Draken Productions. His friends were shocked, as they had assumed he had died in combat years ago. Adam and Jason had wives, and Adam had a 2 year old son. <br>
+<br>
+Verian told them all that had happened, and said that he had numerous goodies for them to look over, including his personal mech, a clan omnimech, the assault class Masakari. His friends drooled over the omnimechs and other clan goodies, as well as the new inner sphere technologies they also had.<br>
+<br>
+Which is when Verian told them of the millions and millions he had in the unit's war chest. He said, that as a favor from House Kurita for bravely holding the line on Luthien alongside more famous units such as Wolf's Dragoons and the Kell hounds, and for a promise of first pick at new designs, Verian had obtained a large industrial complex near the Davion-Kurita border which consisted of mech and vehicle plants, along with various smaller factories for production of other things.<br>
+<br>
+And thus, Draken Productions as we know it today, was truly born.
+<br>
+<h2><u>Modern Times</u></h2>
+<br>
+Now, The ripperjacks have greatly expanded, augmented heavily with Draken battlemechs and omnimechs (such as the lancer) they serve as a permament defense force for the Draken Confederation (a 4 four world periphery nation bordering the Draconis Combine formed by Verian in the late 3050s). <br>
+<br>
+CEOship of Draken Productions passed onto Verian's nephew, orphaned after his father died in a raid against the clans. He also happens to command a small regiment, under semi-permament Kuritan employ.<br>
+<br>
+Draken Productions produces high quality vehicles and mechs for a variety of duties, cargo transport, fire support, artillery, anti-elemental, anti-infantry, anti-air, and recently, has begun developing ITSMs (infantry tactical support mechs, conceived by Knight Industries CEO User R.K. (2))<br>
+<br>
+Currently, Draken Productions sells to a variety of factions, a personal friendship with User V.D. and Regard ensure a return customer from the Federated Commonwealth, and being married to a distant relative of the Draconis Combine's coordinator and another friendship between Verian and Theodore Kurita also help ensure another customer.<br>
+<br>
+Mercenaries and both major periphery, and deep periphery nations also make up a large amount of Draken Sales. Draken Productions also sells to houses Marik and Liao, although not often. Draken refuses to sell to Steinar, and hold a hatred of them, both for the initial Ripperjack contract and the death of Johnston O'Riley, and also for the Fed-Comm civil war.<br>
+<br>
+<h2><u>Other Companies</u></h2>
+<br>
+Draken Productions also owns several other companies, Periphery Productions, a small mech production firm that went under with the advent of the new technologies just before the clan invasion. Battlefield technologies, they now produce the majority of the weapons and munitions along with conduction R&D for new technologies. Toyama Mining and manufacturing provides Draken Productions with vast amounts of raw ores and structural parts, such as actuators, myomer bundling, armor, and internal structure. Diplan Staryards, a jumpship producing company that went down under soon after opening, Draken has greatly expanded their line of products, as they now produce dropships, VTOLs, satellites, aerospace fighters, and in 3061, a joint venture with House Kurita ended in the completion of the Draken Shipyards in 3065, it produces jumpships, and rumours are currently abound of a warship under construction, although access to the shipyards is closely guarded so the rumours cannot be confirmed.<br>
+<br>
+<h2><u>Production Abilities</u></h2>
+<p>
+<img src="http://www.solaris7.com/files/members/224/factory-b.jpg"
+width="300" height="288">
+</p>
+<br>
+Draken Productions makes use of the some of the most advanced manufacturing facilities in the Inner Sphere. Our newer plants built after the Formation of the Draken Confederation make use of modular structuring. The standard Draken mech plant is a large several story circular building. The battlemech assembly lines stick outwards and are locked into massive tracks. This allows the lines to actually be rotated to a new position, allowing additional lines to be added. The track system allows the line to move without it actually having to shut down, thus production can still continue during the lengthy rotation. The standard plant has 4 lines, with the largest one having 8. Each assembly line can produce one mech every two weeks. Construction of the lines are scheduled so that the plants produce one mech every three and a half days. <br>
+<br>
+Our fighters are built in orbital factories, while dropships and jumpships are constructed at the shipyards or at special scaffolds that are setup for one time construction. Vehicles are constructed at factories similiar to the battlemech plants, though without the track system, and less advanced. Our civilian productions are manufactured in various types of factories depending on the product.
+</TD>
+  </TR>
+</TABLE>
+
+<BR>

@@ -1,0 +1,194 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=1417
+WAYBACK CAPTURE: 20080531182653
+FILE: pages/solaris7/s7_design_vehicle_1417.html
+TITLE: Cobra AH-8R
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1417
+FRIDAY, MAY 30, 2008
+5 DOWNLOADS
+Cobra AH-8R |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere VTOL |
+Tonnage: |
+10 Tons |
+Designer: |
+MajorTom |
+Armory: |
+Robertson MechWorks |
+Cobra HMV (Heavy Metal Vee) File |
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+|
+BATTLEROM IMAGE NOVEMBER 25, 3060 |
+** FOR LOKI USE ONLY ** |
+|
+|
+Type/Model: |
+Cobra AH-8R |
+Tech: |
+Inner Sphere / 3060 |
+Config: |
+V.T.O.L. |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+10 tons |
+Power Plant: |
+60-D General Electric I.C.E. |
+Cruise Speed: |
+118.8 km/h |
+Maximum Speed: |
+183.6 km/h |
+Armor Type: |
+Valiant Lamellor Standard |
+Armament:
+1 20mm Gatling Gun Machine Gun
+4 Hellfire Rocket Launcher 10's
+Manufacturer:    Robertson Mechworks
+Location:    New Kyoto
+Communications System:    O/P 500A
+Targeting & Tracking System: O/P Scanoptics 400BP
+Overview:
+Like the M7A3 Bradley also produced by Robertson Mechworks, the AH-8R Cobra is a member of the thousands of militia vehicles that, while astheitcally different, are essentially the same performance wise from planet to planet. What does set the Cobra apart is the very fact that it is produced by a major international company and as a result has much better logistical and technical support when deployed by commands that oversee more then one system. Introduced by RMW in early 3060 as a part of their expansion of their combat vehicle factory, the Cobra enjoys popularity thanks to both it's capabilities as well as the support RMW provides, a popularty that has only increased as the fires of the Jihad rage.
+Capabilities:
+Weighing a mere 10 tons, the AH-8R Cobra is designed as a light armor and infantry support VTOL, a role in which it excels. Powered by the efficient and rugged General Electronics 60-D Turbine, the Cobra can rapidly respond to the fluid battlefield and the demands of unit commanders with an online fuel capacity allowing for an operational range of nearly 1500 kilometers.
+Once on the battlefield, the Cobra uses both it's speed and 1.5 tons of armor to evade or deflect incomming fire. Despite the comparitively low ammount of Valiant Lamellor armor, it wraps the Cobra's small frame with enough protection to make the it nearly immune to small arms fire and able to withstand at least one hit from most medium-caliber battlefield weaponry. Because flights of Cobras are often called in to soften up armored tank formations, this small but efficient ammount of protection has usually been the difference between life and death. Scores of Cobras have been able to limp home, lacking any armor but still flying.
+To accomplish it's support mission, the Cobra is lightly but effectively armed. Under the chin of the craft is mounted a single 20mm Gatling Gun, able to rip opposing infantry to shreds. It is most often used however to ensure that infantry keep their heads down while the Cobra attacks it's armored prey. Four Hellfire-10 Rocket Launchers, two on each side, give the Cobra surprising punch even against battlemechs and can be deadly when used in unison by a Cobra lance. Even a lone Cobra can easily disable light or medium tanks in a single strike and a common tactic is to quickly return to a forward base to reload to wreak havoc again.
+Variants:
+There are two variants of the Cobra in limited production, the AH-8T and AH-8Z. The AH-8T replaces the four Hellfire launchers with a single Holly SRM-2 launcher. Designed to aleviate the need to quickly return to base for relaod, 8T is not as popular as the 8R but does have it's supporters. Because the Holly launcher does not pack the same punch as the Hellfires, 8T pilots often arm themselves with inferno ammunition in order demoralize enemy formations and cause panic among crews of enemy armor.
+The AH-8Z is the advanced upgrade, trading the GE 60-D Turbine for a GM 70 fusion engine, increasing the ground speed of the Cobra and allowing the mounting of a RAMTech 1200 Extended Range Medium Laser in place of the 20mm Gatling Gun and ammunition. These changes nearly double the price of the Cobra but make it much more effective against a variety of targets. An improved targeting and communications suite is also present on those deployed by RMW's security forces.
+Notable Vehicles & Crews:
+Smile for the Camera
+"Smile for the Camera" is a heavily modified AH-8R Cobra in use by the 129th Alcor Militia. Removing two of the Hellfire racks for a TAG unit, the militia used this Cobra to devastating effect against a recent Word of Blake "peace keeping" incursion onto the planet. Not only did "Smile for the Camera" fill the role typically reserved for the Cobra, it also brought heavy artillery barrages with it wherever it appeared. Eventually the Blakists figured this out and intentionally targeted the VTOL, only the Cobra's speed and armor (combined with the efforts of the rest of the Cobra squadron) allowed the crew to escape relatively unharmed.
+Deployment
+The Cobra is deployed throughout the Lyran Alliance but is especially concentrated in the Bolan and Skye Provinces thanks to RMW's location on New Kyoto being easy to acces from both areas. Logically, RMW uses the craft in their own security forces, although they are all the AH-8Z model. The Cobra is also popular with a wide selection of mercenaries throughout the Inner Sphere, from regimental sized 'mech units to company sized infantry units or smaller.
+Type/Model: |
+Cobra AH-8R |
+Mass: |
+10 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+5 pts Standard |
+0 |
+1.00 |
+Engine: |
+60 I.C.E. |
+0 |
+3.00 |
+Cruise MP: |
+11 |
+|
+|
+Flank MP: |
+17 |
+|
+|
+Heat Sinks: |
+0 Single |
+0 |
+.00 |
+Cockpit & Controls: |
+0 |
+.50 |
+Crew: |
+1 Members |
+0 |
+.00 |
+Rotor Equipment: |
+Main/Tail Rotors |
+0 |
+1.00 |
+Armor Factor: |
+24 pts Standard |
+0 |
+1.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+1 |
+8 |
+|
+Left / Right Sides: |
+1 |
+5/5 |
+|
+Rear: |
+1 |
+4 |
+|
+Rotor: |
+1 |
+2 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 Machine Gun |
+Front |
+0 |
+100 |
+2 |
+1.00 |
+2 Rocket Launcher 10 (OS)s |
+Left |
+0 |
+|
+2 |
+1.00 |
+2 Rocket Launcher 10 (OS)s |
+Right |
+0 |
+|
+2 |
+1.00 |
+TOTALS: |
+|
+0 |
+|
+6 |
+10.00 |
+Items & Tons Left: |
+|
+|
+|
+1 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+194,000 C-Bills |
+Battle Value: |
+284 |
+Cost per BV: |
+683.1 |
+Weapon Value: |
+44 / 44 (Ratio = .15 / .15) |
+Damage Factors:     |
+SRDmg = 31; MRDmg = 18; LRDmg = 6 |
+BattleForce2: |
+MP: 11V,    Armor/Structure: 0 / 1 |
+|
+Damage PB/M/L: -/-/-,    Overheat: 0 |
+|
+Class: VA,    Point Value: 3 |
+Created with HeavyMetal Vee
+|
+|
+|

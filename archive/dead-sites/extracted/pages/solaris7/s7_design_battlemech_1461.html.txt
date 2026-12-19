@@ -1,0 +1,451 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1461
+WAYBACK CAPTURE: 20050929183847
+FILE: pages/solaris7/s7_design_battlemech_1461.html
+TITLE: Kisai KSA-2A
+
+Kisai - KSA-2A : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1461
+SUNDAY, SEPTEMBER 26, 2004
+UPDATE: 12/11/2004
+72 DOWNLOADS
+Kisai KSA-2A |
+Level: |
+Custom Level 2 / 3055 |
+Technology: |
+Inner Sphere Quad |
+Tonnage: |
+85 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+BATTLEROM IMAGE JANUARY 30, 3056 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 255 |
+13T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+3 MP |
+Double Heat Sinks: |
+12 [24] |
+2T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+8.5 |
+17 |
+Head |
+3 |
+9 |
+Center Torso |
+27 |
+48/6 |
+L/R Torso |
+18 |
+26/10 |
+L/R Arm |
+14 |
+28 |
+L/R Leg |
+18 |
+36 |
+|
+Standard |
+Battle Value: |
+2217 |
+|
+C-Bill Cost: |
+10,827,310 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+LA |
+2 |
+5 |
+1 |
+C3 Master |
+RT |
+5 |
+5 |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+1 |
+Jump Jets |
+RT |
+1 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+1 |
+1 |
+Medium Laser |
+CT(R) |
+1 |
+1 |
+1 |
+Medium Laser |
+H |
+1 |
+1 |
+1 |
+Gauss Rifle |
+LT |
+7 |
+15 |
+3 |
+Ammo (Gauss Rifle) 8 |
+LT |
+3 |
+3 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+LT |
+1 |
+1 |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+|
+Totals |
+|
+31 |
+38.5 |
+KSA-2C |
+Battle Value: |
+2020 |
+|
+C-Bill Cost: |
+9,047,610 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LRM-15 |
+RT |
+3 |
+7 |
+1 |
+Artemis IV FCS |
+RT |
+1 |
+1 |
+2 |
+Ammo (LRM-15) 8 |
+RT |
+2 |
+2 |
+1 |
+ER PPC |
+RT |
+3 |
+7 |
+1 |
+Jump Jets |
+RL |
+1 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+1 |
+1 |
+Medium Laser |
+H |
+1 |
+1 |
+1 |
+C3 Slave |
+CT |
+1 |
+1 |
+1 |
+Jump Jets |
+LL |
+1 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Gauss Rifle |
+LT |
+7 |
+15 |
+3 |
+Ammo (Gauss Rifle) 8 |
+LT |
+3 |
+3 |
+|
+Totals |
+|
+26 |
+41 |
+KSA-2E |
+Battle Value: |
+1945 |
+|
+C-Bill Cost: |
+8,625,810 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Gauss Rifle |
+RT |
+7 |
+15 |
+3 |
+Ammo (Gauss Rifle) 8 |
+RT |
+3 |
+3 |
+1 |
+ER Medium Laser |
+H |
+1 |
+1 |
+1 |
+C3 Slave |
+CT |
+1 |
+1 |
+1 |
+ER Medium Laser |
+CT |
+1 |
+1 |
+1 |
+Gauss Rifle |
+LT |
+7 |
+15 |
+3 |
+Ammo (Gauss Rifle) 8 |
+LT |
+3 |
+3 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+25 |
+41 |
+KSA-2N |
+Battle Value: |
+1918 |
+|
+C-Bill Cost: |
+8,448,210 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+MRM-30 |
+RT |
+5 |
+10 |
+2 |
+Ammo (MRM-30) 8 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+RT |
+1 |
+1 |
+1 |
+Medium Laser |
+H |
+1 |
+1 |
+1 |
+C3 Slave |
+CT |
+1 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+1 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+Gauss Rifle |
+LT |
+7 |
+15 |
+2 |
+Ammo (Gauss Rifle) 8 |
+LT |
+2 |
+2 |
+1 |
+Jump Jets |
+LT |
+1 |
+1 |
+|
+Totals |
+|
+27 |
+39.5 |
+|
+Overview: |
+By now the history and merits of the Kuritan C3-network are well known. Though slow to implement, it has
+become an integral tool to many crack DCMS units, and is now being introduced in the AFFS while the
+ComGuards and WoB Militia use an improved version.
+The largest hinder to the C3 network spreading in the DCMS during the mid to late 3050's was fitting
+the bulky C3 Master Computer to existing 'Mechs. To alleviate this, Kurita engineers proposed an entirely
+new design built around the C3M unit. Though Independence Weaponry is credited for this, it was Yori that
+first sent such a design proposal to the DCMS - who then sent a design request to Independence Weaponry,
+not trusting a company previously known to only be able to upgrade and build Atlases to provide the only
+option for this niche.
+After the trials the larger company later won the main contract with their Naginata, a cost-effective
+BattleMech with excellent range and indirect-fire capabilities.
+However, the Kisai's direct-fire weaponry and mobility scored some points with the DCMS, who tasked
+Yori to create a small production run of the Kisai. |
+Capabilities: |
+As the Naginata, the Kisai is a low-end assault-class, low-cost single C3M-carrier, but the similarities
+end there as Yori strangely enough opted for a quad design. This effectively removed the possibility of
+any Samurai styling to the 'Mech, and may have been one of the reasons DCMS turned it down for a major
+contract.
+The Kisai also differs in that it relies solely on direct-fire weaponry - twin ER Large Lasers and a
+Gauss Rifle provide heavy ranged firepower well befitting a command 'Mech that needs hold back. For added
+close-range protection, two Medium Lasers are fitted to the 'Mech, one of them facing the rear.
+However, where the Kisai really shines is its armour protection. 17 tons, nearly the maximum of what a
+quad design of this mass can support, coats the Kisai, granting it excellent resilience along with the
+safe standard fusion-engine and the CASE handling any excessive weapons explosions.
+Another factor improving the survivability is the Kisai's 90-metre jump capability, allowing it to
+reach cover and high ground with relative ease when needed. |
+Configuration / Variants: |
+Note: The two first variants are overweight because the have 0.5t less armour, the 2C and E have 10DHS, N has 11DHS.
+Armor placement: FRL/FLL:36, RRL/RLL: 33, CT: 40/13, LT/RT: 28/8, H:9.
+As the small KSA-2A contract was ended, Yori Mechworks were all but happy over the small returns of
+their costly project. Wishing to continue to use the old retooled Atlas lines without a yet another
+time-consuming conversion, Yori created two C3 slave unit-carrying variants and offered them to the DCMS.
+Again, a relatively small contract was awarded, but together the two Kisai variants did become
+profitable for Yori.
+The KSA-2C replaces all of the laser-weaponry except the forward-facing Medium Laser with an ER PPC and
+an LRM-15 launcher tied to an Artemis IV FCS. With increased range and weapon spread capability, the
+KSA-2C is an effective and mobile assault-class fire support 'Mech.
+To accommodate for CASE in both torsos, a half-ton of armour was shaved off.
+The KSA-2E utilizes twin Gauss Rifles for a heavy concentrated ranged punch. Not defenceless at short
+range, it also fields a quartet ER Medium Lasers. However, to this end the jumpjets had to be removed.
+Best used for static defense, its lesser versatility has made it much less popular than the C-variant.
+Lastly, the KSA-2N is a later field refit of the 2C. The ER PPC is replaced with an ER Large Laser, the LRM-15 and the rear laser with an MRM-30. Though it has less accuracy and range, it is used by a few warriors who prefer
+the increased raw firepower. |
+Deployment: |
+Produced in low numbers, the Kisai - Japanese for Wizard - has become popular with most of the warriors
+piloting it. Due to its strange appearance it has not been deployed with the most prominent of Kuritan
+units, but has a good service record and continues serve with distinction to this date. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Slasher |
+0 |
+9/26/2004 |
+|
+I think the case is intended for the GR itself rather than its ammo. |
+Ice Hellion |
+0 |
+9/26/2004 |
+|
+Another nice idea for a C3 Master Quad.
+The direct firepower is impressive and the different versions would work well together.
+My only comment would be that CASE are not needed for Gauss Rifle ammo, unless you want to prevent damages from getting transfered (although I always felt this was a bit a trick of the rules). |
+|

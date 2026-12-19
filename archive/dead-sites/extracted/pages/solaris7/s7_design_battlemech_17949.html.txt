@@ -1,0 +1,214 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=17949
+WAYBACK CAPTURE: 20130202091613
+FILE: pages/solaris7/s7_design_battlemech_17949.html
+TITLE: OSPREY II OSP-31
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #17949
+SUNDAY, JANUARY 27, 2013
+117 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=17949 ]
+OSPREY II OSP-31
+Level: Custom Level 2 / 3085
+Era [Rules]: Clan Invasion [Advanced Rules]
+Technology: Inner Sphere  Biped
+Tonnage: 75 Tons
+Designer: Kokanee
+Armory: Kokanee Consolidated Mechworks
+OSPREY II SSW (Solaris Skunk Werks) File
+Faction Availability
+OSPREY II OSP-31
+Rules Level: |
+Advanced Rules |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3130 |
+Extinct By: |
+Never |
+Chassis: |
+Hollis Mk III Endo-Steel |
+Power Plant: |
+DAV 300 Fusion XL Engine |
+Cruising Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Durallex Heavy Standard Armor w/ CASE |
+Armament: |
+2 Yankee Weapons Systems Gauss Rifles |
+4 Achernar BattleMechs ER Medium Lasers |
+1 TAG |
+Manufacturer: |
+Hollis Incorporated |
+Primary Factory: |
+Corey |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Kokanee Consolidated TAG (under license from Ceres Metal Industries) |
+Technology Base: |
+Inner Sphere |
+75.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+15,617,875 C-Bills |
+BV2: |
+2,037 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Endo-Steel |
+4.00 |
+Internal Locations: 5 LA, 5 RA, 2 LL, 2 RL |
+Engine: |
+300 |
+XL Fusion Engine |
+9.50 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+12 (24) - Double (12 in engine) |
+2.00 |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: |
+231 points - Standard Armor |
+14.50 |
+CASE Locations: 1 LT, 1 RT |
+1.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+23 |
+35 |
+Center Torso (rear): |
+|
+11 |
+R/L Torso: |
+16 |
+24 |
+R/L Torso (rear): |
+|
+8 |
+R/L Arm: |
+12 |
+24 |
+R/L Leg: |
+16 |
+32 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+TAG |
+CT |
+0 |
+1 |
+1.00 |
+Gauss Rifle |
+RT |
+1 |
+7 |
+15.00 |
+Gauss Rifle |
+LT |
+1 |
+7 |
+15.00 |
+2 ER Medium Lasers |
+RA |
+10 |
+2 |
+2.00 |
+2 ER Medium Lasers |
+LA |
+10 |
+2 |
+2.00 |
+@Gauss Rifle (8) |
+CT |
+-- |
+1 |
+1.00 |
+@Gauss Rifle (8) |
+RT |
+-- |
+1 |
+1.00 |
+@Gauss Rifle (8) |
+LT |
+-- |
+1 |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 8 |
+Points: 20 |
+4 |
+5 |
+5 |
+3 |
+0 |
+3 |
+0 |
+Structure: 3 |
+|
+Special Abilities: TAG, CASE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+1/27/2013
+Donteras
+It's a tiny bit light on ammo. With 2 gauss rifles you don't really need TAG, so you can trade that for a ton of ammo. IMO, TAG should go on faster units anyway.
+EDIT: Better yet, keep the TAG and drop a heat sink. The extra heat from firing all the weapons could be easily compensated for in later turns.
+Design Updated on 1/27/2013 1:50:56 PM
+Design Updated on 1/27/2013 1:49:24 PM
+Design Updated on 1/27/2013 1:48:14 PM
+Design Updated on 1/27/2013 1:34:39 PM
+1/27/2013
+Ice_Lion
+I dont get the CT CASE, and doesnt feel like a Bird of Prey with out the jumpjets. Might squeeze in 3 if you drop the 2 extra DHS, CT CASE, and shave a half ton of armor off. And just noticed the Med Lasers were ER versions...
+LOL!! You updated design as I posted!!! I see Fluff now!
+Design Updated on 1/27/2013 10:11:31 AM
+Design Updated on 1/27/2013 10:10:14 AM
+Design Updated on 1/27/2013 10:09:19 AM
+Design Updated on 1/27/2013 10:01:06 AM
+1/27/2013
+Kokanee
+Yes my apologies I'm new to Solaris7, just learning how the submission process works. I will take your suggestion to heart and keep it in mind when I game this, and will tweak accordingly if needed.

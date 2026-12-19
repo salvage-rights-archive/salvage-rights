@@ -1,0 +1,268 @@
+SOURCE: http://www.solaris7.com/TRO/Aerospace/FighterInfo.asp?ID=492
+WAYBACK CAPTURE: 20071014094434
+FILE: pages/solaris7/s7_design_fighter_492.html
+TITLE: Mercenary AF-3
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #492
+SATURDAY, SEPTEMBER 01, 2007
+42 DOWNLOADS
+Mercenary AF-3 |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Aerospace |
+Tonnage: |
+40 Tons |
+Designer: |
+TechWarrior |
+Armory: |
+Skilpadde Armory Inc. |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JANUARY 31, 2700 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #442
+THURSDAY, AUGUST 31, 2006
+115 DOWNLOADS
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:
+|
+Mercenary AF-3
+|
+Tech:
+|
+Inner Sphere / 2700
+|
+Vessel Type:
+|
+Aerospace Fighter
+|
+Rules:
+|
+Level 1, Standard design
+|
+|
+|
+Mass:
+|
+40 tons
+|
+Power Plant:
+|
+280 Nissan Fusion
+|
+Safe Thrust:
+|
+9
+|
+Maximum Thrust:
+|
+14
+|
+Armor Type:
+|
+Standard
+|
+Armament:
+6 Medium Laser
+1 Sensor Package
+14 Single Heat Sinks
+Overview:
+This Aero fighter was built in the interest of making C-Bills for the planet Ferris, which was in short supply of Inner Sphere currency. It was determined that Skilpadde Armory could not compete with the Inner Sphere Armories in size not capacity of production, nor did they want too. The Mercenary AF-3, was built to be sold to private interests and mercenary companies looking for a close support aero fighter that was affordable but still a viable threat. A forty-ton fighter was deemed the answer the choice of design was the issue. The 15-ton Falen design was decided as the best and easiest design to work with. Its sleek appearance and price would be a draw to many buyers.
+It was also decided to use common interchangeable parts, weapons, and engines common to the Inner Sphere to entice those skittish buyers. At around two million C-bills it was deemed at hit when an order was received from a new mercenary company that would be working in or near Davion space. They ordered eight with a contingent of four more upon return from their first contract.
+The planet Praxton also ordered twelve with an option of twelve more at a later date. Praxton would pay using the Nissan fusion engines produced from the facility located on Praxton.
+Capabilities:
+.  The Mercenary AF-3 is a close support aircraft with six medium lasers. There are few aero fighters in its weight class that can move with the agility of this craft. It does not have a long-range weapons capability but can easily have the medium lasers replaced in the nose for a large laser while eliminating at least two medium lasers in the wing to help compensate fort the weight factor.
+Deployment:
+As the orders come in this fighter will be seen across the Inner Sphere as production is increased. The planet Praxton is in negotiation with Skilpadde Armory Inc.   to build a new installation on Praxton which could help reduce the cost further as the fusion power plants are purchased from Praxton.
+Class/Model/Name:
+|
+Mercenary AF-3
+|
+Mass:
+|
+40 tons
+|
+Equipment:
+|
+|
+|
+|
+|
+|
+|
+Mass
+|
+Power Plant:
+|
+280 Nissan Fusion
+|
+11.50
+|
+Engine Shielding:
+|
+25 points
+|
+.00
+|
+Structural Integrity:
+|
+9
+|
+.00
+|
+Safe Thrust:
+|
+8/9
+|
+|
+Maximum Thrust:
+|
+12/14
+|
+|
+Heat Sinks:
+|
+14 Single
+|
+4.00
+|
+Fuel:
+|
+3 Tons
+|
+5.00
+|
+Cockpit & Attitude Thrusters:
+|
+|
+3.00
+|
+Armor:
+|
+8 Tons
+|
+5.00
+|
+|
+|
+|
+Armor Value
+|
+|
+|
+|
+(Standard Scale)
+|
+|
+|
+|
+|
+|
+Nose:
+|
+|
+22
+|
+|
+|
+|
+|
+|
+Left / Right Wings:</B< td>
+|
+|
+22 / 22
+|
+|
+|
+|
+|
+|
+Aft:
+|
+|
+25
+|
+|
+|
+|
+|
+Weapons & Equipment:
+|
+Loc
+|
+SRV
+|
+MRV
+|
+LRV
+|
+ERV
+|
+Heat
+|
+Mass
+|
+2 Medium Laser
+|
+Nose
+|
+5
+|
+--
+|
+--
+|
+--
+|
+3
+|
+1.00
+|
+2 Medium Laser
+|
+LW
+|
+5
+|
+--
+|
+--
+|
+--
+|
+6
+|
+2.00
+|
+2 Medium Laser
+|
+RW
+|
+5
+|
+--
+|
+--
+|
+--
+|
+6
+|
+2.00
+|
+Calculated Factors:
+|
+Total Cost:
+|
+2,110,000 C-Bills
+|
+|
+|
+|
+|

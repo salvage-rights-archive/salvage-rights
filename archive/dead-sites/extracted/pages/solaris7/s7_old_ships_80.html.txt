@@ -1,0 +1,163 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=80
+WAYBACK CAPTURE: 20000613214454
+FILE: pages/solaris7/s7_old_ships_80.html
+TITLE: Tramp Class Jumpship
+
+Tramp Class Jumpship
+Designer: e-mail-removed
+Tech: Star League
+Introduced: 2754
+Mass: 250,000 tons
+Length: 640 meters
+Width: N/A meters
+Height: N/A meters
+Sail Diameter: 1,160 meters
+Fuel: 500 (250) tons
+Tons/Burn-day: 39.52
+Safe Thrust: 0.1G
+Maximum Thrust:
+Sail Integrity: 4
+KF Drive Integrity: 5
+Heat Sinks: 122
+Structural Integrity: 1
+Armor
+Fore: 3
+Fore-Sides: 3
+Aft-Sides: 2
+Aft: 3
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+Laser |
+24 |
+2 |
+2 |
+2 |
+- |
+- |
+Aft |
+Point |
+2 |
+1 |
+- |
+- |
+- |
+- |
+AL |
+Laser |
+12 |
+1 |
+1 |
+1 |
+- |
+- |
+AL |
+Point |
+2 |
+1 |
+- |
+- |
+- |
+- |
+AR |
+Laser |
+12 |
+1 |
+1 |
+1 |
+- |
+- |
+AR |
+Point |
+2 |
+1 |
+- |
+- |
+- |
+- |
+FL |
+Laser |
+12 |
+1 |
+1 |
+1 |
+- |
+- |
+FL |
+Point |
+2 |
+1 |
+- |
+- |
+- |
+- |
+FR |
+Laser |
+12 |
+1 |
+1 |
+1 |
+- |
+- |
+FR |
+Point |
+2 |
+1 |
+- |
+- |
+- |
+- |
+Nose |
+Laser |
+24 |
+2 |
+2 |
+2 |
+- |
+- |
+Nose |
+Point |
+2 |
+1 |
+- |
+- |
+- |
+- |
+Cargo: 2,834 tons
+Bay 1:
+Small Craft
+(2)
+2
+Door(s)
+Bay 2:
+Cargo
+()
+1 Door(s)
+Bay 3:
+Cargo
+()
+1 Door(s)
+Dropship Capacity: 3
+Grav Deck: 1
+Escape Pods: 5
+Life Boats: 0
+Crew: 21
+Armament
+8 ER large lasers
+12 anti-missile systems
+24 tons AMS ammo.
+Notes: Rereleased in 3046 by the Free Worlds
+League, but it took until 3055 before
+all the bugs were ironed out. The Clans
+also use this ship and install a LI-F
+battery, although this SEVERELY reduces
+the ship's cargo capacity.
+History:

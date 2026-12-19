@@ -1,0 +1,183 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=444
+WAYBACK CAPTURE: 20050825154752
+FILE: pages/solaris7/s7_design_battlemech_444.html
+TITLE: ThunderHawk C TDK-11C
+
+ThunderHawk C - TDK-11C : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #444
+SATURDAY, MARCH 29, 2003
+UPDATE: 10/30/2004
+357 DOWNLOADS
+ThunderHawk C TDK-11C |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Clan Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Cypher Himura |
+Armory: |
+Apharmd Industries |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE APRIL 7, 3060 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+C Double Heat Sinks: |
+12 [24] |
+2T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+C Endo-Steel |
+C Ferro-Fibrous |
+Tons |
+5 |
+16 |
+Head |
+3 |
+9 |
+Center Torso |
+31 |
+46/16 |
+L/R Torso |
+21 |
+32/10 |
+L/R Arm |
+17 |
+34 |
+L/R Leg |
+21 |
+42 |
+|
+Standard |
+Battle Value: |
+2869 |
+|
+C-Bill Cost: |
+11,656,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C ER PPC |
+LA |
+2 |
+6 |
+1 |
+C Gauss Rifle |
+LT |
+6 |
+12 |
+4 |
+Ammo (Gauss Rifle) 8 |
+LT |
+4 |
+4 |
+1 |
+C ER Medium Laser |
+H |
+1 |
+1 |
+1 |
+Ammo (Gauss Rifle) 8 |
+CT |
+1 |
+1 |
+1 |
+C Gauss Rifle |
+RT |
+6 |
+12 |
+4 |
+Ammo (Gauss Rifle) 8 |
+RT |
+4 |
+4 |
+1 |
+C Gauss Rifle |
+RA |
+6 |
+12 |
+|
+Totals |
+|
+44 |
+52 |
+|
+Overview: |
+The ThunderHawk. One of the very few assault mechs feared simply for its triple gauss rifle payload, yet one of the more vulnerable designs, due to its XL engine. |
+Capabilities: |
+This upgraded version of the excellent Thunderhawk makes it a even more dangerous opponent than its Inner Sphere parent. While its speed and armor have remain unchanged, the weaponry itself has undergone slight changes to improve its long distance attack capabilites.
+First and foremost, the Norse Storm Gauss rifles were replaced with the Clan EMRG "Captain" series of Gauss rifles, resulting in extra space and mass being released for tweaking. In a bid to increase the battlefield life expectancy of the rifles, 3 tons of ammo have been allocated to each Gauss.
+Next, it was decided that the medium laser array needed to be replaced with something more damaging and a Clan Mk. XVII ER PPC was elected to be placed on the left arm to cover any attacks from the left flank of the Thunderhawk. Lastly, a single head mounted Series Mk. 3 ER medium laser rounds up the Thunderhawk's weapons system.
+Unexpectedly, there lurked a possibilty that there might be a chance that it was possible that a heavier and hardier standard engine could be mounted instead of a more vulnerable extra light version. By employing the use of Endo steel and Ferro fiberous armor, sufficent mass was spared to mount a 300 rated standard engine, thus reducing its overall production cost to half of that of the standard model.
+One interesting thing to note was its damage profile was quite similar to that of the Masakari primary configuration. Yet this loadout can do similar damage for barely 1/3 of the heat output of the Masakari Prime. Even if its engine suffers from 2 hits, the Thunderhawk still has enough cooling power to continually pummel opponents with its triple gauss rifles until forced to retreat.
+|
+Configuration / Variants: |
+Given the rarity of the availability of Clan tech, it is highly unlikely that Apharmd Ind will ever mass produce the machine. Hence there are no plans to manufacture or even create any variants at all.
+|
+Battle History: |
+So far, the sole prototype in existance is undergoing combat sim trials to evaluate its effectiveness in battle and all seems to be going rather well at the moment. |
+Deployment: |
+The T-hawk only exists in the form of a computer file stored at the A.I. mainframe at this point in time. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Cypher Himura |
+0 |
+5/24/2003 |
+|
+Umm rear mounted weapons ? All of them are being forward mounted. |
+Hunting_Wolf |
+0 |
+5/23/2003 |
+|
+Wow, I mean, this is the first realistic mech that i've seen. The rear mounted weapon will be hard to use during a heated conflict, but by running past an enemy, you can always utilize the rear weapons, though i dont forsee this mech doing much running. A+ |
+acepilot_100 |
+0 |
+3/29/2003 |
+|
+Egads!!!
+Another scary machine.
+Lots of ammo, with an ERPPC and ER med to defend itself if it runs out. However, there is a possibility of rear strikes by Light Mechs, without a rear-mounted weapon to fend them off. That's the only nitpick about this thing. |
+|

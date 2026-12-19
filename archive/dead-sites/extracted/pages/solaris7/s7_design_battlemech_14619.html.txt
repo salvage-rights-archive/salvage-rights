@@ -1,0 +1,265 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=14619
+WAYBACK CAPTURE: 20101125065906
+FILE: pages/solaris7/s7_design_battlemech_14619.html
+TITLE: THELhound THL-03
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14619
+THURSDAY, NOVEMBER 18, 2010
+135 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14619 ]
+THELhound THL-03
+Level: Custom Level 1 / 3025
+Era [Rules]: Succession Wars [Introductory]
+Technology: Inner Sphere  Biped
+Tonnage: 45 Tons
+Designer: Samaritan
+Armory: Trellisane National Guard
+Faction Availability
+BattleMech Technical Readout
+Type/Model: |
+THELhound THL-03 |
+Tech: |
+Inner Sphere / 3025 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 1, Standard design |
+|
+|
+Mass: |
+45 tons |
+Chassis: |
+Standard |
+Power Plant: |
+180 GM Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+4 Standard Jump Jets |
+Jump Capacity: |
+120 meters |
+Armor Type: |
+Standard |
+Armament:
+2 Guiterrez Point Defense Machine Guns
+1 Holly SRM 4
+4 Hellion II Type B Medium Lasers
+1 Irian Weapons Works LRM 5
+1 Hellion III Type A Large Laser
+Manufacturer:    GRC CAFR
+Location:    Trellisane
+Communications System:    Trellcom 69
+Targeting & Tracking System: Syncom Vax
+Overview:
+In 3016, a GM 180 chasis contract bid resulted in a medium weight main battlemech in service with the Trelisane National Guard.   The GRC CAFR Group, working closely with the Dept. of Defense, presented the Senate Armed Services Committee with the first and most successful of the main battlemech designs to serve in the   Anton Marches Campaign.
+Trellisane industry had progressed from the purchase of the Guiterrez Refit Kit, to the distributed assembly of the THELfire, culminating with the full fledged production line for the THELcat.   With each step in the industrial rationalization bringing a greater degree of sophistication and experience to the Iron Triangle of the defense contracting establishment, a middle weight MBM could now be prototyped.
+As a proof of concept testbed, the THELhound met with success early and often.   The best talents in the industry coupled with the lavish attentions of the strategic industrial materiel sciences insured the finest craftmanship possible within the distributed manufacturing contracting community.   Cost Plus contracting and the vigorous competition for the lucrative defense appropriations bills to come insured that the THELhound project would remain awash with the funds necessary to overcome any obstacle or complaint.
+With the success of the THELhound preordained, the Senate Armed Services Committee set about definning the role and services of the war machine with the aid of the Joint Chiefs, and the GRC CAFR financiers.   With every finger in the pie, the Trelisane National Guard was to recieve a generalist chasey that would be the object of equal parts infamy and glory.
+Capabilities:
+The Joint Chiefs put in a request for a middleweight cruiser mech capable of keeping up with the Inner Sphere Standard of 4/6 and be jump capable.   A centerline main battery to consist of the Marik standard Large Laser was to provide the primary armor defeating system.
+The Senators were thoroughly lobied and contributed a specifications list that had more to do with district manufacturing facilities, than a coherent system of integrated MBM services.   An Irian Weapons Works LRM 5 was added to the machine only later to be justified in the AAA role while others insisted on an indirect artillery function.   By the time the THELhound was tooled up for serial production, these considerations had fadded and the LRM system was configured for a direct fire support role to compliment the Large Laser.   One of the legacy consequences of this decision making process was that one in four mechs left the assembly line with an AAA fire control system.
+A second missile battery was assigned to the right torso to equalize the load bearing characteristics of a chasis already suffering the imballanced components of the distributed manufacturing motif.   A real fight ensued over the service proffered by this second missile battery.   Many argued for an additional LRM 5 to provide the mech with a long range combat factor.   Still others sung the praises of the Inferno and argued for an SRM4.   The committee compromised with a missile bay capable of servicing both missile systems, but the High Guard wound up with a preponderance of SRM4 Inferno packs in the field.
+A dedicated brace of Guiterrez Point Deffense MGs rounded out the service suite and guaranteed the support of several swing votes for another bill in the process.   The brokering of this back room deal was sponsored by the GRC CAFR Group as the means to offer up another platform venue for their infamous THEL-Trophy Artillery Point Defense Grid.
+The 4 laser battery strong THEL-Trophy was foisted onto the chasis at the last minute.   The system was welcomed by the Committee and widely touted as the signiture service for which the THELhound would enter service.   Unfortunately for the troopers who would go on to pilot the mech, the combination of extreme temperatures associated with the THEL-Trophy did not fare well with the Inferno loadouts commonly in service.   This oversight was to foster a scandal two years later when the first of many teething problems of the THEL-Trophy claimed the life of it's first mechwarriors.
+Durring the course of the inquiry into the cause of the catastrophic explosion, The GRC CAFR Group was able tosuccessfully pin the blame for the user error on the imballanced components associated with the jump jet service suite.   A rough landing followed by a hard fall and critical armor failure were credited with the inferno detonation.   The modest heat incurred by the successfull interdiction of a Light Artillery Rocket strike was played down and eventually dismissed by a Tripartisan Congressional panel taped to investigate the matter.
+The results of this investigation eventuated in a hefty armor refit program for the THELhound which in the end boasted 9 tons of Durrelex Heavy Armor.   The incorporation of yet another company within the GRC Iron Triangle was counted a master stroke of political finess.
+Battle History:
+In 3020, the THELhound won notoriety League wide for the first time when 2nd lance third company of the 195th plunged from orbit and successfully interdicted a strategic missile strike by separatists on Thermopolae.   A local commander took umbrage to the violation of territory and ordered the lance to stand down after the embarrasing heroics.
+Neither commander was of a mind to back down.   Thermopolaen guile sized the initiative and two THELhounds were flanked and fired upon.   The Blue on Blue knife fight was quickly stopped by the respective high commands, but not before a Thermopolean Dervish had been caught in the cross fire of 16 medium lasers and cored.   Durring the course of the 60 second fire fight, the capacity to express a battery of weapons fire coming or going in any direction was credited with the survival of the THELhound lance.   Treacherous manuever and superior initiative could not close any member of the 3rd out of the firing cycle.
+This demonstration of THEL-Trophy utility as a defense grid and a bracketed short range battery would be used to justify the incorporation of the system through out the High Guard deployment.
+Variants:
+It is not widely known, and seldom encountered, but provision for a second LRM 5 in place of the Inferno 4pack can be had by any pilot willing to brave the red tape required to solicit one.   As with many of the Trell craft produced in this era, some commanders have found it necessary to pull the THEL-Trophy all together and replace the system with forward facing medium lasers and or heat sinks as their norms and standards required.
+Notable 'Mechs & MechWarriors:
+Mechwarrior Richard Alleman won fifteen minutes of fame on Thermopolae.   His quick thinking and personal initiative saved a session of the Thermopolean ruling body from a strategic missile strike.   He was subsequently court martialed for the ensuing fire fight, and pardoned. The officer was cashiered 2 years ahead of his unversal millitary conscription and does not generrally suffer overmutch once the circumstances of his departure from service have been explained.
+Deployment
+The THELhound sees extensive service with the High Guard throughout the Anton Marches.   Imballanced components and a tandem inline cockpit have thus far cooled the interests of a wider League deployment.
+Type/Model: |
+THELhound THL-03 |
+Mass: |
+45 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+75 pts Standard |
+0 |
+4.50 |
+Engine: |
+180 |
+6 |
+7.00 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+4 |
+|
+|
+Heat Sinks: |
+11 Single |
+4 |
+1.00 |
+(Heat Sink Loc: 2 LL, 2 RL) |
+Gyro: |
+|
+4 |
+2.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+144 pts Standard |
+0 |
+9.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+8 |
+|
+Center Torso: |
+14 |
+21 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+11 |
+15/15 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+7 |
+14/14 |
+|
+L/R Leg: |
+11 |
+20/20 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Machine Gun |
+RA |
+0 |
+100 |
+2 |
+1.00 |
+(Ammo Loc: 1 RA) |
+1 Machine Gun |
+LA |
+0 |
+|
+1 |
+.50 |
+1 SRM 4 |
+RT |
+3 |
+25 |
+2 |
+3.00 |
+(Ammo Loc: 1 RT) |
+2 Medium Lasers |
+RT(R) |
+6 |
+|
+2 |
+2.00 |
+1 LRM 5 |
+LT |
+2 |
+24 |
+2 |
+3.00 |
+(Ammo Loc: 1 LT) |
+2 Medium Lasers |
+LT(R) |
+6 |
+|
+2 |
+2.00 |
+1 Large Laser |
+CT |
+8 |
+|
+2 |
+5.00 |
+4 Standard Jump Jets: |
+|
+|
+|
+4 |
+2.00 |
+(Jump Jet Loc: 2 LT, 2 RT) |
+TOTALS: |
+|
+25 |
+|
+52 |
+45.00 |
+Crits & Tons Left: |
+|
+|
+|
+26 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+3,325,865 C-Bills |
+Battle Value: |
+870 |
+Cost per BV: |
+3,822.83 |
+Weapon Value: |
+601 / 601 (Ratio = .69 / .69) |
+Damage Factors:     |
+SRDmg = 13; MRDmg = 7; LRDmg = 2 |
+BattleForce2: |
+MP: 4J,    Armor/Structure: 4/4 |
+|
+Damage PB/M/L: 2/1/-,    Overheat: 1 |
+|
+Class: MM,    Point Value: 9 |
+|
+Specials: if |
+Created with HeavyMetal Pro
+User Reviews
+11/23/2010
+Ice Hellion
+A versatile 'Mech, a bit too slow for its category but this is not a problem in the 3020s.
+11/19/2010
+Samaritan
+Thank you for your kind words.
+@Greywolf79 1/4 ton ammo bins are not easy to represent in Heavy Metal Pro. Rest assured ammo bins adjoin each of the MGs.
+11/19/2010
+4   Greywolf79
+I like the design over all and the fluff was well thought out. The only issue I have, the MGs. 1 MG farthest away possible from the ammo bin, might have been better to swap the 2 MGs and ammo for a heat sink and 1 small laser. But just my thoughts. Nice job though.
+11/19/2010
+4   Gecarcinus
+Tactical High Energy Laser? The fluff is pure evil, goo- er... impressive job.

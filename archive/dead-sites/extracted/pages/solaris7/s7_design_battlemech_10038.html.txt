@@ -1,0 +1,182 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10038
+WAYBACK CAPTURE: 20080531173009
+FILE: pages/solaris7/s7_design_battlemech_10038.html
+TITLE: Axman AXM-2N
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10038
+FRIDAY, MAY 30, 2008
+UPDATE: 5/31/2008
+43 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10038]
+Axman AXM-2N |
+Level: |
+Custom
+Level 2
+/ 3050 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+65
+Tons |
+Designer: |
+Crumb
+|
+Armory: |
+Lochridge-Clark Industries
+|
+|
+Faction Availability |
+|
+House Steiner-Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE DECEMBER
+28, 3050 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 260 |
+7T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+4 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Ferro-Fibrous |
+Tons |
+6.5 |
+10 |
+Head |
+3 |
+9 |
+Center Torso |
+21 |
+28/6 |
+L/R Torso |
+15 |
+21/6 |
+L/R Arm |
+10 |
+17 |
+L/R Leg |
+15 |
+24 |
+|
+|
+Standard |
+Battle Value: |
+1238 |
+|
+C-Bill Cost: |
+11,989,011 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LRM-15 |
+RT |
+3 |
+7 |
+1 |
+LRM-15 |
+LT |
+3 |
+7 |
+2 |
+Ammo (LRM-15) 8 |
+LT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Large Pulse Laser |
+LA |
+2 |
+7 |
+1 |
+Hatchet |
+RA |
+5 |
+5 |
+2 |
+Jump Jets |
+LL |
+2 |
+2 |
+2 |
+Jump Jets |
+RL |
+2 |
+2 |
+|
+Totals |
+|
+23 |
+35.5 |
+Overview: |
+The Axman, a larger version of Banzai Weapon Design Company's Hatchetma, is the culmination of years of planning and design work.
+Apparently designed for widespread deployment throughout the Federated Commomwealth, the Axman features weapons and equipment from manufacturers in Davion and Steiner space. The Axman also uses Kallon Unity Weave Ferro-Fibrous Armor from a former Liao factory in the Sarna March and HildCo Model 12 Jump Jets from the St. Ives Compact.
+The first Axman 'Mechs suffered jamming problems with their mammoth Luxor Devastator-20 Autocannons, which served as the primary weapons on the machines. In response to this problem, Banzai replaced the autocannon with two LRM-15 racks on the AXM-2N version.
+|
+|
+User Reviews
+'Mech is not custom but a standard 'mech. Design Updated on 5/31/2008 8:16:08 AM
+5/31/2008
+Luxan
+Interesting mod, annoying at all ranges but not really frightening at any. But I'll never understand why they put all of those medium lasers on the same arm with the hatchet.
+5/31/2008
+Ice Hellion
+Isn't this a standard design?
+I changed the 'mechs designation around to look like the others on this site. Design Updated on 5/30/2008 2:57:16 PM
+5/30/2008
+4   Tigershark
+Interesting idea and great picture too.

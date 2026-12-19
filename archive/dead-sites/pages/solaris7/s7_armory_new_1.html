@@ -1,0 +1,729 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+	<title>
+		Armored Knights Armory
+	</title>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-16" />
+	<meta name="description" content="Solaris7, The Gaming World: Information for Classic Battletech Communities" />
+	<meta name="keywords" content="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,
+	clan,clans,federation,commonwealth,suns,lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,
+	draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,periphery,inner,sphere,merc,mercs,
+	mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+	solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,
+	myomer,castle,brian,first,lord,exodus,civil,succession,general,aleksandr,terra,
+	precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,hanse,victor,tukayyid,sun,tzu,
+	warlord,wardens,crusaders,dragoons,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game," />
+	<meta name="author" content="George 'Skyhigh' Blouin" />
+	
+	<script src="/includes/jquery/jquery-1.2.pack.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.bgiframe.pack.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.dimensions.pack.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.tooltip.pack.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.idTabs.pack.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.corner.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery-calendar.pack.js" type="text/javascript" language="javascript"></script>
+		
+	<script type="text/javascript" src="/Includes/js/Solaris7.js" language="javascript"></script>
+	<script type="text/javascript" src="/Includes/Menu/milonic_src.js"></script>
+	<script type="text/javascript" src="/Includes/Menu/mmenudom.js"></script>
+	<script type="text/javascript" src="/Includes/Menu/menu_data.js"></script>
+	<!--[if lt IE 7.]>
+	<script defer type="text/javascript" src="/Includes/JS/pngfix.js"></script>
+	<![endif]-->
+	
+	<link href="/Includes/css/Solaris7.css" type="text/css" rel="stylesheet" />
+	<link href="/Includes/css/jquery-calendar.css" type="text/css" rel="stylesheet" />
+
+</head>
+
+<body onload="drawMenus(); urchinTracker('/Armored_Knights_Armory.asp');">
+
+<table border="0" cellpadding="0" cellspacing="0" width="990" align="center">
+	<tr>
+		<td colspan="2" align="center" width="990">
+		<span class="LeftFloat"><img src="/images/widow-black.png" border="0" alt="" /></span> 
+		<a href="/"><img src="/images/website/HeaderLeft5.gif" width="145" height="100" border="0" alt="" />
+		<img src="/images/website/HeaderCenter.gif" width="480" height="100" border="0" alt="" />
+		<img src="/images/website/HeaderRight5.gif" width="145" height="100" border="0" alt="" /></a></td>
+	</tr>
+  <tr>
+    <td align="center" valign="top" width="150">
+	<form method="post" action="/Search.asp" id="form1" name="form1">
+	<table width="150" border="0" cellpadding="1" cellspacing="0" align="center">
+      <tr>
+        <td><input type="text" id="EngineString" name="SearchString" value="" size="15" />&nbsp;
+			<input type="submit" id="EngineBtn" value="Go!" class="Button" name="EngineBtn" /></td>
+      </tr>
+      <tr>
+		<td><a href="javascript:addEngine('Solaris7','png','Web',0)" style="font-size:8pt">Get Firefox Plugin</a></td>
+      </tr>
+    </table>
+    </form>
+	<script type="text/javascript">
+	<!--
+	function errorMsg()
+	{
+	  alert("Netscape 6 or Mozilla is needed to install a sherlock plugin");
+	}
+	function addEngine(name,ext,cat,type)
+	{
+	  if ((typeof window.sidebar == "object") && (typeof
+	  window.sidebar.addSearchEngine == "function"))
+	  {
+	    //cat="Web";
+	    //cat=prompt('In what category should this engine be installed?','Web')
+	    window.sidebar.addSearchEngine(
+	      "http://www.solaris7.com/files/firefox/"+name+".src",
+	      "http://www.solaris7.com/files/firefox/"+name+"."+ext,
+	      name,
+	      cat );
+	  }
+	  else
+	  {
+	    errorMsg();
+	  }
+	}
+	//-->
+	</script>
+    <img border="0" src="/images/website/Nav-Top.gif" width="150" height="25" alt="" /><br />
+    <img src="/images/website/Nav-Members.gif" id="Members" name="Members" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Members1', 'Members', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Communications.gif" id="Comm" name="Comm" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Communications4', 'Comm', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Armory.gif" id="Armory" name="Armory" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Armory5', 'Armory', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-TechReadout.gif" id="TRO" name="TRO" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Technical Readouts32', 'TRO', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Fiction.gif" id="Fiction" name="Fiction" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Fiction33', 'Fiction', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Planet.gif" id="Planet" name="Planet" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Planetary Database34', 'Planet', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Links.gif" id="Link" name="Link" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Website Links35', 'Link', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Gallery.gif" id="Image" name="Image" border="0" height="25" width="150" alt=""
+	    onmouseover="popup('Image Gallery36', 'Image', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Downloads.gif" id="Download" name="Download" border="0" height="25" width="150" alt=""
+	    onmouseover="popup('Downloads37', 'Download', -20, 150);" onmouseout="popdown();" /><br />
+	<a href="/NewAdditions.asp"><img src="/images/website/Nav-NewAdditions.gif" border="0" height="25" width="150" alt="" /></a><br />
+	<a href="/Projects/ProjectList.asp"><img src="/images/website/Nav-Project.gif" border="0" height="25" width="150" alt="" /></a><br />
+	<img src="/images/website/Nav-Ladder.gif" id="Ladder" name="Ladder" border="0" height="25" width="150" alt=""
+		onmouseover="popup('MegaMek Ladder40', 'Ladder', -20, 150);" onmouseout="popdown();" /><br />
+    <!--
+    <script>
+    
+    </script>
+    
+	<noscript>
+	
+	</noscript>
+	-->
+	
+    <img border="0" src="/images/website/Nav-Bottom.gif" width="150" height="25" alt="" /><br />
+    
+    <br />
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+    <input type="hidden" name="cmd" value="_s-xclick" />
+    <input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but04.gif" name="submit" alt="Make payments with PayPal - it's fast, free and secure!" />
+    <input type="hidden" name="encrypted" value="-----BEGIN PKCS7-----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-----END PKCS7-----
+    " />
+    </form>
+    <a href="/Donations.asp">Why Donate?</a>
+    <br /><br />
+    <a href="http://www.classicbattletech.com/" target="_new"><img src="/Images/Sites/CBT.gif" border="0" alt="" /></a>
+	<br /><br />
+    <a href="http://www.battlecorps.com/" target="_new"><img src="/Images/Sites/Battlecorps.gif" border="0" alt="" /></a>
+    <br /><br />
+    <a href="http://www.catalystgamelabs.com/" target="_new"><img src="/Images/Sites/catalyst_logo.png" border="0" alt="" /></a>
+    <br /><br />
+    <a href="http://www.classicbattletech.com/" target="_new"><img src="/Images/Sites/cbt20.gif" border="0" alt="" /></a>
+    <br /><br />
+    </td>
+    <td valign="top" align="left" width="840">
+    <div>
+		<div class="RightFloat">
+			
+		</div>
+		<div class="LeftFloat">
+			<a href="/Printable.asp?Page=/Armory/ArmoryInfo.asp&amp;QS=ID%3D1"><img src="/Boards/images/icon_print.gif" width="16" height="17" border="0" alt="" /></a>
+		</div>
+		<div class="LeftFloat" style="margin-left: 10px;">
+			<a class="Chat" href="http://www.meebo.com/room/solaris7/" target="_blank">Chat Now!</a>
+		</div>
+    </div>
+    <a name="TopOfPage"></a><br />
+    <img src="/images/website/trans.gif" width="840" height="1" border="0" alt="" />
+	<h1>Armored Knights</h1>
+	<div class="Header PadSmall">CEO: <a href="/Members/MemberProfile.asp?ID=3">Skyhigh</a></div>
+	<div class="Header PadSmall">Location: <a class="NewsLink" href="/Planets/PlanetInfo.asp?ID=1834">Solaris</a></div>
+	<div class="Header PadSmall">Founded: 12/17/2002</div>
+	<div class="Header PadSmall">Data Updated: 10/11/2007</div>
+	
+<br clear="all" />
+<div id="Tabs" class="idTabs">
+	<ul>
+		<li><a href="#Description">Description</a></li>
+		<li><a href="#BattleMechs">BattleMechs (3)</a></li>
+		<li><a href="#Vehicles">Vehicles (0)</a></li>
+		<li><a href="#Fighters">Fighters (0)</a></li>
+		<li><a href="#Spaceships">Spaceships (0)</a></li>
+		<li><a href="#BattleArmors">Battle Armor (0)</a></li>
+		<li><a href="#ProtoMechs">ProtoMechs (0)</a></li>
+		<li><a href="#Miniatures">Miniatures (32)</a></li>
+	</ul>
+	<div id="Description">
+
+		<img class="Right" style="padding:2px; display: inline;" src="http://www.solaris7.com/images/website/logo.jpg" border="0" alt="" />
+The Armored Knights armory was created originally to store Standard designs that were created by FASA.<br />
+<br />
+During the rebuild this armory will more then likely remain empty until I can get the new TRO sections up and running.  I don't know exactly when that will be.
+		<br clear="all" />
+	</div>
+
+<div id="BattleMechs">
+
+<table border="0" cellpadding="2" cellspacing="1" width="100%" class="S7Table">
+
+	<tr>
+		<td colspan="6" class="Header">BattleMech</td>
+	</tr>
+
+<tr>
+	<td class="ColumnHeader">BattleMech Name</td>
+	<td class="ColumnHeader" align="center">Tonnage</td>
+	<td class="ColumnHeader">Technology</td>
+	<td class="ColumnHeader" align="center">Level</td>
+	<td class="ColumnHeader" align="center">TRO</td>
+	<td class="ColumnHeader" align="center">Rvw</td>
+</tr>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9061');">
+    <TD WIDTH=60%>
+    
+    <A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9061');">
+    Bangalore-BNG-X</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>75</TD>
+    <TD NOWRAP>Clan</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>5</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=434');">
+    <TD WIDTH=60%>
+    
+    <A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=434');">
+    SkyFalcon-SKY-M7</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>55</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3058</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8751');">
+    <TD WIDTH=60%>
+    
+    <A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8751');">
+    Marauder II-4X</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>100</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+    <TD ALIGN="CENTER" NOWRAP>3026</TD>
+    <TD ALIGN="CENTER" NOWRAP>4</TD>
+  </TR>
+
+</table>
+<br />
+
+	<br clear="all" />
+</div>
+
+<div id="Vehicles">
+
+	<br clear="all" />
+</div>
+
+<div id="Fighters">
+
+	<br clear="all" />
+</div>
+
+<div id="Spaceships">
+
+	<br clear="all" />
+</div>
+
+<div id="BattleArmors">
+
+	<br clear="all" />
+</div>
+
+<div id="ProtoMechs">
+
+	<br clear="all" />
+</div>
+
+<div id="Miniatures">
+
+<table border="0" cellpadding="2" cellspacing="1" width="100%" class="S7Table">
+
+	<tr>
+		<td colspan="4" class="Header">Miniature</td>
+	</tr>
+
+<tr>
+	<td class="ColumnHeader">Preview</td>
+	<td class="ColumnHeader">Info</td>
+	<td class="ColumnHeader" align="center">V</td>
+	<td class="ColumnHeader" align="center">R</td>
+</tr>
+
+<tr class="MainRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'MainRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=1';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=1">
+		<img src="/Files/Members/3/Yeoman_Front.jpg" height="133" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=1">Desert Camo Yeoman</a>
+		(YMN-6Y Yeoman)<br />
+		This Yeoman is disliked by many due to it's blocky nature...but I really like the way my desert camo attempt came out.</td>
+	<td nowrap align="CENTER">778</td>
+	<td nowrap align="CENTER">6</td>
+</tr>
+
+<tr class="AltRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'AltRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=2';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=2">
+		<img src="/Files/Members/3/Barghest.jpg" height="100" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=2">Barghest</a>
+		(Barghest)<br />
+		I was very happy with the way that this one turned out.  The detail work on the mini is great for drybrushing.</td>
+	<td nowrap align="CENTER">833</td>
+	<td nowrap align="CENTER">4</td>
+</tr>
+
+<tr class="MainRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'MainRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=3';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=3">
+		<img src="/Files/Members/3/Mini/Fafnir.jpg" height="110" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=3">Fafnir</a>
+		(FNR-5  Fafnir)<br />
+		This is my recently completed Fafnir.  I need to finish up some detailing work but I kinda like it.</td>
+	<td nowrap align="CENTER">1528</td>
+	<td nowrap align="CENTER">6</td>
+</tr>
+
+<tr class="AltRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'AltRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=4';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=4">
+		<img src="/Files/Members/3/Mini/Atlas.jpg" height="133" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=4">Camo Atlas</a>
+		(Atlas)<br />
+		This is one of the first miniatures I painted when I got back into painting.  The camo turned out very well but I still am not quite happy with the head.</td>
+	<td nowrap align="CENTER">912</td>
+	<td nowrap align="CENTER">4</td>
+</tr>
+
+<tr class="MainRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'MainRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=5';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=5">
+		<img src="/Files/Members/3/Mini/Centurion.jpg" height="44" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=5">Desert Camo Centurion</a>
+		(Centurion)<br />
+		This was the first mini I did in the desert camoflage.  You will see changes in the scheme on each mech.  I still really like the way this came out.</td>
+	<td nowrap align="CENTER">668</td>
+	<td nowrap align="CENTER">4</td>
+</tr>
+
+<tr class="AltRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'AltRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=6';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=6">
+		<img src="/Files/Members/3/Mini/Pillager.jpg" height="133" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=6">Pillager</a>
+		(PLG-32 Pillager)<br />
+		This Pillager turned out ok.  I didn't have any definite scheme in mind.  I still need to add details and things though to finish this miniature out.</td>
+	<td nowrap align="CENTER">632</td>
+	<td nowrap align="CENTER">4</td>
+</tr>
+
+<tr class="MainRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'MainRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=7';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=7">
+		<img src="/Files/Members/3/Mini/Dervish.jpg" height="67" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=7">Red Dervish</a>
+		(Dervish)<br />
+		I always thought the Dervish was a cool mech.  It's too bad that they aren't making them at the moment.</td>
+	<td nowrap align="CENTER">525</td>
+	<td nowrap align="CENTER">1</td>
+</tr>
+
+<tr class="AltRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'AltRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=14';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=14">
+		<img src="/Files/Members/3/Mini/Orion.jpg" height="133" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=14">3025 Orion</a>
+		(Orion)<br />
+		This is the original casting of the Orion.  Sometimes the colors just seem to work out great.  This one turned out nice even though I just added colors as I went along.</td>
+	<td nowrap align="CENTER">475</td>
+	<td nowrap align="CENTER">0</td>
+</tr>
+
+<tr class="MainRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'MainRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=15';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=15">
+		<img src="/Files/Members/3/Mini/Stalker.jpg" height="133" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=15">3025 Stalker</a>
+		(Stalker)<br />
+		Another original.  This mini turned into a snow colored version when the glue I was using made the green bushes turn white.</td>
+	<td nowrap align="CENTER">567</td>
+	<td nowrap align="CENTER">2</td>
+</tr>
+
+<tr class="AltRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'AltRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=16';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=16">
+		<img src="/Files/Members/3/Mini/Panther.jpg" height="133" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=16">Kurita Panther</a>
+		(Panther)<br />
+		This was the jumping version which I, like many ppl, reposed.  I started by cutting the feet apart, then bent the legs into a new position so that it looks like it is walking.  then proceeded to use a 3 color camo, added decals that I got off of E-bay, and created a custom foam hexbase.</td>
+	<td nowrap align="CENTER">671</td>
+	<td nowrap align="CENTER">1</td>
+</tr>
+
+<tr class="MainRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'MainRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=17';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=17">
+		<img src="/Files/Members/3/Mini/SavannahMaster.jpg" height="133" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=17">Savannah Master</a>
+		(Savannah Master)<br />
+		I am quite proud of how this little guy turned out...especially since he is such a darn little guy!  This Savannah Master is in the desert Camo scheme seen before on my Centurion and Yeoman.</td>
+	<td nowrap align="CENTER">811</td>
+	<td nowrap align="CENTER">4</td>
+</tr>
+
+<tr class="AltRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'AltRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=18';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=18">
+		<img src="/Files/Members/3/Mini/Yu_Huang.jpg" height="133" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=18">Silver Yu Huang</a>
+		(Yu Huang)<br />
+		This is my characters personal mech in our local mercenary campaign.  I am using the 10G version with the GR.  This guy turned out pretty good overall...and I like the way the little rocks turned out on the base.</td>
+	<td nowrap align="CENTER">539</td>
+	<td nowrap align="CENTER">3</td>
+</tr>
+
+<tr class="MainRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'MainRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=19';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=19">
+		<img src="/Files/Members/3/Mini/Jenner.jpg" height="133" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=19">Jenner</a>
+		(Jenner)<br />
+		I guess I am fairly into camo.  This Jenner is sporting a camoflage paintjob with some striping added to it.  Not too bad overall.</td>
+	<td nowrap align="CENTER">469</td>
+	<td nowrap align="CENTER">1</td>
+</tr>
+
+<tr class="AltRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'AltRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=34';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=34">
+		<img src="/Files/Members/3/Mini/Viking.jpg" height="126" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=34">Viking</a>
+		(VKG-2F Viking)<br />
+		This is a one color dry-brush that I liked so much I didn't add anything else.  I also *attempted* to hand paint the V which is supposed to be the mech number/marking.</td>
+	<td nowrap align="CENTER">418</td>
+	<td nowrap align="CENTER">0</td>
+</tr>
+
+<tr class="MainRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'MainRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=35';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=35">
+		<img src="/Files/Members/3/Mini/Vedette.jpg" height="200" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=35">Vedette Tanks</a>
+		(Vedette)<br />
+		These Vedette's were painted with new technique that I was trying...and I really like the results.  I am also quite proud of the hand painted numbers on the sides and front right treads.</td>
+	<td nowrap align="CENTER">868</td>
+	<td nowrap align="CENTER">4</td>
+</tr>
+
+<tr class="AltRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'AltRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=36';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=36">
+		<img src="/Files/Members/3/Mini/ShaYu.jpg" height="134" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=36">Sha Yu</a>
+		(Sha Yu)<br />
+		I saw one of these and really liked the look of the Mech so I picked one up to paint.  This one doesn't really have any details but I still like the overall look of it.</td>
+	<td nowrap align="CENTER">391</td>
+	<td nowrap align="CENTER">2</td>
+</tr>
+
+<tr class="MainRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'MainRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=37';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=37">
+		<img src="/Files/Members/3/Mini/BlackKnight.jpg" height="134" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=37">Black Knight</a>
+		(Black Knight)<br />
+		I am not completely happy with this paint job but it's not as bad as the picture looks.  I think I just need to add some detail work and it will be a great mini.</td>
+	<td nowrap align="CENTER">486</td>
+	<td nowrap align="CENTER">0</td>
+</tr>
+
+<tr class="AltRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'AltRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=38';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=38">
+		<img src="/Files/Members/3/Mini/SRMCarrier.jpg" height="83" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=38">Stripey SRM Carrier</a>
+		(SRM Carrier)<br />
+		This camo job turned out ok...but doesn't look random enough for me to really believe that it is camoflage.</td>
+	<td nowrap align="CENTER">635</td>
+	<td nowrap align="CENTER">3</td>
+</tr>
+
+<tr class="MainRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'MainRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=39';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=39">
+		<img src="/Files/Members/3/Mini/SRMCarrier2.jpg" height="83" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=39">Camo SRM Carrier</a>
+		(SRM Carrier)<br />
+		This was another different camo technique that I tried.  Turned out pretty well...at least in randomness.</td>
+	<td nowrap align="CENTER">655</td>
+	<td nowrap align="CENTER">3</td>
+</tr>
+
+<tr class="AltRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'AltRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=40';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=40">
+		<img src="/Files/Members/3/Mini/Victor.jpg" height="134" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=40">Ghost Victor</a>
+		(Victor)<br />
+		This Victor was done using a black primer and just simply drybrushing on a light grey color.  Overall the mech looks great and I have done 3 more in the same fashion.</td>
+	<td nowrap align="CENTER">456</td>
+	<td nowrap align="CENTER">1</td>
+</tr>
+
+<tr class="MainRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'MainRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=57';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=57">
+		<img src="/Files/Members/3/Mini/Yu_Huang-GRN.jpg" height="133" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=57">Green Yu Huang</a>
+		(Yu Huang)<br />
+		The idea behind this green painted Yu Huang is based in my characters background.  Being a Marik national there was a "mishap" with a Capellan whereby my character was able to "procure" this Yu Huang.  So, I am attempting a Capellan style color scheme.  I still would like to do some details and touch up.
+
+The center torso and shoulders have a hand-painted representation of our unit logo.  The only part missing is the lancer on a horse...but I didn't feel capable of painting one accurately.</td>
+	<td nowrap align="CENTER">454</td>
+	<td nowrap align="CENTER">1</td>
+</tr>
+
+<tr class="AltRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'AltRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=123';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=123">
+		<img src="/Files/Members/3/Mini/Hunchback.jpg" height="133" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=123">Underwater Hunchback</a>
+		(Hunchback )<br />
+		This was kind of an underwater theme...when I painted the hunchback the different blues it just made me think of the Hunchback walking along an ocean or lake bottom so I added the stuff on the base that made me think of underwater plants.</td>
+	<td nowrap align="CENTER">935</td>
+	<td nowrap align="CENTER">5</td>
+</tr>
+
+<tr class="MainRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'MainRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=124';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=124">
+		<img src="/Files/Members/3/Mini/Zeus.jpg" height="133" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=124">Camoflage Zeus</a>
+		(Zeus)<br />
+		The same as the Atlas...one of my first camo jobs.</td>
+	<td nowrap align="CENTER">444</td>
+	<td nowrap align="CENTER">0</td>
+</tr>
+
+<tr class="AltRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'AltRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=125';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=125">
+		<img src="/Files/Members/3/Mini/Victor.jpg" height="134" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=125">Ghost Victor</a>
+		(Victor)<br />
+		This Victor is part of a lance that are all painted in the same style.  No particular unit or faction but I liked the outcome of the look.</td>
+	<td nowrap align="CENTER">402</td>
+	<td nowrap align="CENTER">2</td>
+</tr>
+
+<tr class="MainRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'MainRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=127';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=127">
+		<img src="/Files/Members/3/Mini/Javelin.jpg" height="133" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=127">Javelin</a>
+		(Javelin)<br />
+		I finally got a hold of one of these little guys...</td>
+	<td nowrap align="CENTER">312</td>
+	<td nowrap align="CENTER">0</td>
+</tr>
+
+<tr class="AltRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'AltRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=128';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=128">
+		<img src="/Files/Members/3/Mini/Vulcan.jpg" height="133" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=128">Vulcan</a>
+		(Vulcan)<br />
+		Another 3025'er...got this one off of E-bay already painted the green base but added some highlights and details.</td>
+	<td nowrap align="CENTER">337</td>
+	<td nowrap align="CENTER">0</td>
+</tr>
+
+<tr class="MainRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'MainRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=205';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=205">
+		<img src="/Files/Members/3/ComstarForce.jpg" height="75" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=205">Comstar Force</a>
+		(Custom Miniature)<br />
+		This is a set of miniatures that I painted all in a Comstar scheme for our local Denver vs. Colorado Springs battles.</td>
+	<td nowrap align="CENTER">496</td>
+	<td nowrap align="CENTER">6</td>
+</tr>
+
+<tr class="AltRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'AltRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=206';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=206">
+		<img src="/Files/Members/3/Thunderbolt.jpg" height="65" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=206">Thunderbolt</a>
+		(Thunderbolt)<br />
+		I started this color scheme thinking it would be too bright...somehow it turned out really well.  I also did quite a bit of detail work on this including the orange cockpit with an attempt at white glare streaks.</td>
+	<td nowrap align="CENTER">394</td>
+	<td nowrap align="CENTER">3</td>
+</tr>
+
+<tr class="MainRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'MainRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=207';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=207">
+		<img src="/Files/Members/3/Sagittaire.jpg" height="60" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=207">Sagittaire</a>
+		(SGT-8R Sagittaire)<br />
+		This is in the same scheme as the Thunderbolt, again thought the green would be too bright.  This one is still a work in progress as you can see that the base is not complete, some detail work needs to be finished, and the gun on the right fell off =)</td>
+	<td nowrap align="CENTER">471</td>
+	<td nowrap align="CENTER">3</td>
+</tr>
+
+<tr class="AltRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'AltRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=521';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=521">
+		<img src="/Files/Members/3/Comstar_Level_II.jpg" height="98" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=521">Comstar Level II</a>
+		(Custom Miniature)<br />
+		This is a Comstar Level II that I put together from the Faction Specific List and painted up in light grey with red highlights.  I still have to decal them but I like the way they turned out.</td>
+	<td nowrap align="CENTER">280</td>
+	<td nowrap align="CENTER">0</td>
+</tr>
+
+<tr class="MainRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'MainRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=522';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=522">
+		<img src="/Files/Members/3/Federated_Assault_Lance.jpg" height="69" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=522">Federated Suns Assault Lance</a>
+		(Custom Miniature)<br />
+		This is a lance of Federated Suns mechs that I put together and painted in a green and tan/beige scheme.  This lance contains a Rifleman, Uziel, BattleMaster, and Templar.</td>
+	<td nowrap align="CENTER">277</td>
+	<td nowrap align="CENTER">1</td>
+</tr>
+
+<tr class="AltRow" valign="top" onmouseover="this.className = 'Highlight';" onmouseout="this.className = 'AltRow';" onclick="window.location.href = '/Miniature/MiniatureInfo.asp?ID=523';">
+	<td><a href="/Miniature/MiniatureInfo.asp?ID=523">
+		<img src="/Files/Members/3/Lyran_Scout_Lance.jpg" height="50" width="100" border="0" alt="" /></a></td>
+	<td width="400" nowrap valign="top">
+	<a href="/Miniature/MiniatureInfo.asp?ID=523">Lyran Alliance Scout Lance</a>
+		(Custom Miniature)<br />
+		This Lance is a Lyran Scout lance that I put together using the Faction Specific List.  These are a Blitzkrieg, Valykrie, Stiletto, and Wolfhound painted in a Red and White scheme.</td>
+	<td nowrap align="CENTER">273</td>
+	<td nowrap align="CENTER">0</td>
+</tr>
+
+</table>
+<br />
+
+	<br clear="all" />
+</div>
+
+</div>
+
+<table border="0" cellpadding="2" cellspacing="0" width="100%" class="S7Table">
+
+	<tr>
+		<td class="Header" colspan="4">User Reviews</td>
+	</tr>
+	<tr>
+		<td class="ColumnHeader">User</td>
+		<td class="ColumnHeader" align="center">Rating</td>
+		<td class="ColumnHeader" align="right">Posted</td>
+		<td class="ColumnHeader" align="right">Updated</td>
+	</tr>
+
+	<tr class="MainRow">
+		<td class="SmallText" width="80%"><a href="/Members/MemberProfile.asp?ID=1517">Trill</a></td>
+		<td class="SmallText" align="center" nowrap="nowrap">0</td>
+		<td class="SmallText" align="right" nowrap="nowrap">3/20/2004</td>
+		<td class="SmallText" align="right" nowrap="nowrap">&nbsp;</td>
+	</tr>
+	<tr class="MainRow">
+		<td colspan="4">Cool<br />Nice job!<br />____________________________________________________________________<br />visit The Black Iferno</td>
+	</tr>
+
+	<tr class="AltRow">
+		<td class="SmallText" width="80%"><a href="/Members/MemberProfile.asp?ID=1251">Silent_Coyote</a></td>
+		<td class="SmallText" align="center" nowrap="nowrap">0</td>
+		<td class="SmallText" align="right" nowrap="nowrap">12/5/2003</td>
+		<td class="SmallText" align="right" nowrap="nowrap">&nbsp;</td>
+	</tr>
+	<tr class="AltRow">
+		<td colspan="4">WoW thats alot of mech mini in just starting to collect minis do you have any advice on witch ones to buy?<br /></td>
+	</tr>
+
+	<tr class="MainRow">
+		<td class="SmallText" width="80%"><a href="/Members/MemberProfile.asp?ID=270">Crazie General</a></td>
+		<td class="SmallText" align="center" nowrap="nowrap">0</td>
+		<td class="SmallText" align="right" nowrap="nowrap">6/2/2003</td>
+		<td class="SmallText" align="right" nowrap="nowrap">&nbsp;</td>
+	</tr>
+	<tr class="MainRow">
+		<td colspan="4">cool armory SH, I just have two Q's:<br />1: will you have a bg collor on your armory or miniatures?<br />2: how advanced do you plan to make your armory?<br /><br />The only reason I ask is that the blend from bg to wight distracts me personaly, thought it probly is a good idea.. oh well it looks cool and your stuff always rocks.<br /><br />Andrew M.<br />(Crazy General)</td>
+	</tr>
+
+	<tr class="AltRow">
+		<td class="SmallText" width="80%"><a href="/Members/MemberProfile.asp?ID=246">Luke Skywalker</a></td>
+		<td class="SmallText" align="center" nowrap="nowrap">0</td>
+		<td class="SmallText" align="right" nowrap="nowrap">6/2/2003</td>
+		<td class="SmallText" align="right" nowrap="nowrap">&nbsp;</td>
+	</tr>
+	<tr class="AltRow">
+		<td colspan="4">................................................................................................<br />I think you have posted the most 'mechs on solaris7 so far... wow.<br />I really never tried my hand at minatures but seeing your little collection i'm considering...<br />anyway, good job.<br /><br />Luke<br /><br />................................................................................................<br />Visit SKYWALKER INDUSTRIES</td>
+	</tr>
+</TABLE>
+<br />
+		<br />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="#TopOfPage"><img src="/Boards/images/icon_go_up.gif" border="0" alt="" /></a></td>
+    <td><span class="Copyright">Copyright &copy; 2007 Solaris7 Industries.&nbsp; All Rights Reserved</span></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+    <br /><span class="Copyright">WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video 
+    and/or any proprietary material used in connection with the game <b><i>Classic BattleTech</i></b>. WizKids, LLC has granted permission to 
+    Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but 
+    does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever.</span></td>
+  </tr>
+</table>
+<a href="http://www.milonic.com" class="Milonic">http://www.milonic.com</a>
+<script src="http://www.google-analytics.com/urchin.js" type="text/javascript"></script>
+<script type="text/javascript">
+_uacct = "UA-50063-2";
+//urchinTracker();
+</script>
+</body>
+</html>

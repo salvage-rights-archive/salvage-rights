@@ -1,0 +1,274 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=764
+WAYBACK CAPTURE: 20010521074318
+FILE: pages/solaris7/s7_old_ships_764.html
+TITLE: Gorgon-class Heavy Cruiser Class Warship
+
+|
+Gorgon-class Heavy Cruiser Class Warship |
+|
+Basic Information |
+Designer: |
+e-mail-removed |
+Tech: |
+Star League |
+Introduced: |
+N/A |
+Mass: |
+850,000 tons |
+Length: |
+845 meters |
+Width: |
+100 meters |
+Height: |
+80 meters |
+Sail Diameter: |
+900 meters |
+Fuel: |
+8,000 tons |
+Tons/Burn-day: |
+39.52 |
+Safe Thrust: |
+3 |
+Maximum Thrust: |
+5 |
+Sail Integrity: |
+4 |
+KF Drive Integrity: |
+17 |
+Heat Sinks: |
+1480 |
+Structural Integrity: |
+100 |
+Dropship Capacity: |
+2 |
+Grav Deck: |
+3 |
+Escape Pods: |
+100 |
+Life Boats: |
+75 |
+Crew: |
+300 |
+Armor |
+Fore: |
+3100 |
+Fore-Sides: |
+2950 |
+Aft-Sides: |
+2950 |
+Aft: |
+2700 |
+|
+Cargo: 92,761.5 tons |
+Bay 1: |
+Fighters
+(18)
+|
+6 Door(s) |
+Bay 2: |
+Small Craft
+(2)
+|
+2 Door(s) |
+Bay 3: |
+Cargo
+(ALL)
+|
+2 Door(s) |
+|
+|
+Weapons |
+Range Values |
+Qty |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+2 |
+Nose |
+NAC |
+135 |
+400 |
+400 |
+- |
+- |
+- |
+4 |
+Nose |
+NAC |
+85 |
+250 |
+250 |
+250 |
+- |
+- |
+2 |
+FL |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+3 |
+FL |
+NGauss |
+15 |
+250 |
+250 |
+250 |
+250 |
+- |
+2 |
+FL |
+NAC |
+85 |
+250 |
+250 |
+250 |
+- |
+- |
+2 |
+FR |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+3 |
+FR |
+NGauss |
+15 |
+250 |
+250 |
+250 |
+250 |
+- |
+2 |
+FR |
+NAC |
+85 |
+250 |
+250 |
+250 |
+- |
+- |
+2 |
+LBS |
+NAC |
+85 |
+250 |
+250 |
+250 |
+- |
+- |
+2 |
+RBS |
+NAC |
+85 |
+250 |
+250 |
+250 |
+- |
+- |
+2 |
+AL |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+2 |
+AL |
+NPPC |
+225 |
+150 |
+150 |
+150 |
+150 |
+- |
+2 |
+AR |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+2 |
+AR |
+NPPC |
+225 |
+150 |
+150 |
+150 |
+150 |
+- |
+Armament |
+2 NAC/40 Naval Autocannons
+200 rounds NAC/40 Ammunition(240 tons)
+8 NL/55 Naval Lasers
+4 Heavy Naval PPCs
+6 Medium Naval Gauss Cannons
+600 rounds M. NGauss Ammunition(240 tons)
+12 NAC/25 Naval Autocannons
+2,400 rounds NAC/25 Ammunition(1,440 tons)
+|
+|
+Notes |
+Includes Lithium-Fusion Battery and
+1,700 tons of Lamellor Ferro-Carbide
+Armor. All values are given in
+standard scale. |
+History |
+In keeping with Norfolk Naval Designs
+current policy of designing one ship
+for every class and sub-class, the
+Gorgon-class Heavy Cruiser was
+developed. The Gorgon-class Heavy
+Cruiser is 850,000 tons, making it
+100,000 tons lighter then the
+Invincible-class Battlecruiser. Each
+Gorgon has lower thrust then typical of
+NND Designs, but this is offset by its
+massive armor load: 1,700 tons of
+Lamellor
+Ferro-Carbide plating. The Armament is
+geared for combating WarShips, put does
+possess eight Class 55 Naval Lasers and
+four Heavy Naval Particle Projection
+Cannons, which are good for combating
+DropShips. Main armament is two Class
+40 Naval Autocannons mounted in the
+nose. Because the Class 40 Autocannons
+lack range and have a limited fire arc,
+six Medium Naval Gauss Cannons and
+twelve Class 25 Naval Autocannons
+supplement the two Class 40's. Since
+most of the armament is situated in the
+forward portion of the vessel, more
+armor was devoted to the nose. A SLDF
+aerospace regiment of eighteen fighters
+provides escort and additional punch
+against enemy fighters and DropShips.
+The Gorgon-class can only carry two
+DropShips. A marine battalion is
+stationed onboard to repell boarders,
+or conduct their own boarding
+operations using two Small Craft.
+Includes NND trademarks such as Lithium-
+Fusion Battery and crew comfort. |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |

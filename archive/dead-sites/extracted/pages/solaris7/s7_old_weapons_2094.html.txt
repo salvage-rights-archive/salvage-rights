@@ -1,0 +1,61 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2094
+WAYBACK CAPTURE: 20010601000037
+FILE: pages/solaris7/s7_old_weapons_2094.html
+TITLE: Personal Mechwarrior Experience Table
+
+|
+Custom Weaponry |
+Personal Mechwarrior Experience Table |
+Personal |
+|
+This is not actually a weapon, but a specialized experience table that I use during missions. The table is relativly simple, and the player is able to costomize their mechwarriors more effectivly. The equasion for the experience is the tonage of the opposing unit minus the tonage of your unit (negative numbers are made positive and are devided by 10), and then multiplied by the adjusted Battle Point value given to the opposing unit (for those of you that do not play Battleforce, this is the opposing units BV devided by 100, rounded up to the nearest whole number; remember to adjust for the pilot). After a battle, the experience is added to the total experience of the mechwarrior. If the warrior has accumulated 1000 EP, he or she may lower their gunnery by 1. If the warrior has accumulated 1200 EP, he or she may lower their piloting by 1. And, as always, the pilot's skills may not be lowered below 0.
+These experience points are subject to the Game Master's opinion (If you have one; if not, then be friendly and work it out nicely). These points are just guidlines, not anything set in stone. If it is felt that the Spider pilot does not deserve the experience for killing the Atlas on acount that the Atlas had no way of harming the Spider, then maybe that Spider doesn't deserve the experience points. Also, if two Daishi's are engaged in single combat and a Dasher appears out of nowhere and makes a kill-shot, then maybe that Dasher doesn't deserve the experience (but it had better run. Quickly). These are only examples, and can be interpereted to fit your campaign settings.
+|
+|
+Notes:  A pesonal idea.
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+N/A |
+N/A |
+N/A |
+|
+|
+Weight: |
+N/A |
+|
+Damage: |
+N/A |
+Heat: |
+N/A |
+|
+Criticals: |
+N/A |
+Ammo: |
+N/A |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |

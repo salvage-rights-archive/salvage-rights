@@ -1,0 +1,188 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8712
+WAYBACK CAPTURE: 20071011152619
+FILE: pages/solaris7/s7_design_battlemech_8712.html
+TITLE: Tundra TND-3A
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8712
+THURSDAY, JULY 26, 2007
+42 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8712]
+|
+Tundra TND-3A |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER 23, 3025 |
+** FOR LOKI USE ONLY ** |
+|
+|
+TND-3R TUNDRA
+Chassis: Earthwerk TDR
+Power Plant: VOX 300
+Cruising Speed: 43
+Maximum Speed: 64.5
+Jump Jets: Lexington Lifters
+Jump Capacity: 120 meters
+Armor: Durallex Heavy
+Armament:
+2 Diverse Optics Type 18 Medium Lasers
+1 Defiance Mech Hunter Autocannon/20
+1 Defiance B3L Large Laser
+1 ChrisComp 32 Small Laser
+Manufacturer: Robinson Standard BattleWorks
+Primary Factory: Robinson
+Communications System: Dalban Commline
+Targeting and Tracking System: Dalban Urban
+Overview:
+The Tundra was designed to be a powerhouse on the battlefield.
+When User J.W. started his TEAM corporation, he envisioned
+the Tundra as inhospitable a foe as the Arctic tundra on Terra. Those
+unaware of his meaning, tundra is the flat or nearly flat treeless
+plain between the treeline and the Arctic ice cap. The subsoil is
+permanently frozen. Living in this area of a planet is difficult at
+best. The creatures that do are a very hardy class. It felt fitting
+at the time, since the mobility and firepower of the Tundra makes it
+a formidable foe, ironically, especially in tight terrain.
+Capabilities:
+TEAM designers had originally envisioned the Tundra as a
+BattleMech that threw Lightning and shot Thunder at its foes. This
+was remarked because they chose the most powerful energy and
+strongest ballistic weapons as the main armament of the Tundra.
+Unfortunately, balancing all the other requirements of the design
+downgraded the PPC to a Large Laser. Nevertheless, the Tundra is
+still a force on the battlefield, even more so if it gets to choose
+where to strike.
+The Tundra has a good blend of mobility, armor protection and
+firepower. What it does not have is good heat management. A
+MechWarrior that is not careful can get himself in some trouble if he
+is not wary of overheating the Tundra. Only two extra heatsinks were
+added to the design in an almost afterthought. In every other area
+the Tundra offers at least above average specifications.[HARD
+RETURN]The Tundras top speed is in the mid-sixties kph, average for
+its weight class. The Doctor wanted the addition of jump jets to
+increase the manueverability of the Tundra in difficult-to-traverse
+terrain. Most heavy class Mechs do not have this ability and a pilot
+should attempt to make the most of it when the opportunity presents
+itself.
+Armor protection is a substantial twelve tons. The theoretical
+maximum the Tundra chassis could support is about 17% more than
+current capacity but tonnage was reserved for weapon payload and the
+aforementioned jump capacity falls into defensive tonnage in many
+MechWarriors eyes.
+Firepower is where the Tundra really struts its stuff. Over
+twenty percent of the Tundra is dedicated to its left arm, or more
+precisely the huge Defiance Mech Hunter Class 20 Autocannon and its
+accompanying ammunition. This weapon has been known to saw light
+mechs in half with a single salvo. It even gives the Tundra an
+opportunity to compete with BattleMechs half again its size.[HARD
+RETURN]As the original PPC was causing serious stress problems with
+the arm and feedback tenuations with the targeting systems, the
+designers opted for the reliable Defiance B3L Large Laser for long
+range power. Its range, power and non dependance on ammo made it a
+worthy opposite of the mammoth AC20. Thus, Defiance provided the main
+armament of the Tundra. A pair of common Diverse Optics medium lasers
+located in the right torso provide secondary offensive power for the
+Tundra. A single small laser mounted centrally on the torso provdes
+some anti-infantry capability.
+Deployment:
+The Tundra was came off the assembly line in 3030 and has
+steadily become a regularly used heavy mech in many frontline forces
+in the Federated Suns as well as the Lyran Commonwealth. Of primary
+focus, the Tundra is commonly found providing bodyguard duty to fire
+lances and artillery units. It has also successfully been deployed in
+urban specialist units due to its mobility and close range firepower.
+Battle History:
+One of the most noteworthy battles involving a Tundra was on a
+Liao raid into the Capellan March in 3033. Harlocks Warlocks were
+part of the garrison forces protecting one of the metropolitan
+centers of the planet. A single lance of the Warlocks was on hand
+when the Liao raiding force moved in outnumbering the Davion force 2
+to 1. Luke Harlock, young son of the Mercenary leader, was leading a
+team of a jump capable Hunchback and two UrbanMechs from his Tundra.
+They had been stationed in the area for two months and knew the
+layout fairly well. Although the Capellan force outnumbered them, it
+consisted mostly of light and medium mechs ideal for raiding. The
+heaviest mech on their side was a Quickdraw. Utilizing the canyons of
+the city, they ambushed the initial surge into the city. The heavy
+autocannon fire destroyed the lighter mechs in a matter of seconds
+before the Capellans realized what they were facing.
+The Warlocks continued to make magic until one of the UrbanMechs
+was ambushed by the Quickdraw and the only Shadow Hawk. The mech was
+savaged by the two Capellan Mechs but they in turn suffered as well.
+Luke was just on the otherside of the Maxis building when the attack
+came. Leaping his Mech over like an avenging angel, the massive
+autocannon ripped through the rear torso of the Shadow Hawk and
+caused the engine to go critical even while landing on the head of
+the Quickdraw. Unbeknown to Jake, he had just finished off the two
+remaining officers in the raiding force. The rest fled off to their
+dropship without getting whatever they were after.
+Known Variants:
+More common than any changes is the removal of the jump jets,
+usually for more heatsinks or armor. This changes the strategy one
+employs using the Tundra but works for pilots that prefer to stay on
+the ground. The Defiance AC20 has worked superbly on the Tundra since
+its first production run but some do not like its ammunition appetite
+nor its limited range. The arm mount is specifically designed for
+ballistic weapon usage especially in regards to ammunition feed
+mechanisms so most changes involve a smaller autocannon.
+TND-3R TUNDRA
+Technology Base: - Inner Sphere - Level 1
+Equipment Mass
+Internal Structure: 7.5
+Engine: 300 19
+Walking MP: 4
+Running MP: 6
+Jumping MP: 4
+Heat Sinks: 12 2
+Gyro: 3
+Cockpit: 3
+Armor Factor: 192 12
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 23 30
+Center Torso(rear) 11
+R/L Torso 16 22
+R/L Torso(rear) 9
+R/L Arm 12 20
+R/L Leg 16 20
+Weapons and Ammo Location Critical Tonnage
+Autocannon/20 LA 10 14
+Autocannon/20 Ammo LT 3 3
+Jump Jet LT 1 1
+Jump Jet LL 1 1
+Jump Jet RL 1 1
+Medium Laser RT 1 1
+Medium Laser RT 1 1
+Jump Jet RT 1 1
+Large Laser RA 2 5
+Small Laser CT 1 0.5
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+3 |
+7/28/2007 |
+|
+Interesting 'Mech: it is mobile and well armored for the era and for its weight.
+As most lvl 1 'Mech, it has troubles with heat but considering its role, this is not really important.
+The fluff is also nice.
+A good overall 'Mech. My only suggestion would be to drop the small laser for more armor. |
+|

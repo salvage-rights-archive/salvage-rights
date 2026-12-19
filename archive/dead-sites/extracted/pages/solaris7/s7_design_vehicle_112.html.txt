@@ -1,0 +1,112 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=112
+WAYBACK CAPTURE: 20050913064629
+FILE: pages/solaris7/s7_design_vehicle_112.html
+TITLE: Avenger  1
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #112
+TUESDAY, APRIL 20, 2004
+93 DOWNLOADS
+Avenger  1 |
+Level: |
+Custom Level 1 / 3067 |
+Technology: |
+Inner Sphere Tracked |
+Tonnage: |
+50 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Avenger HMV (Heavy Metal Vee) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE FEBRUARY 3, 3067 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+|
+|
+BattleTech Vehicle Technical Readout
+VALIDATED
+Type/Model: Avenger
+Tech: Inner Sphere / 3060
+Config: Wheeled Vehicle
+Rules: Level 2, Standard design
+Mass: 50 tons
+Power Plant: 180 GM Fusion
+Cruise Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Armor Type: Standard
+Armament:
+1 LRM 20 w/ Artemis IV
+1 Rotary AC/2
+Manufacturer: (Unknown)
+Location: (Unknown)
+Communications System: (Unknown)
+Targeting & Tracking System: (Unknown)
+==Overview:==
+The avenger is highly mobile air defense unit that can also serve as a long range attack vehicle as well.
+==Capabilities:==
+She carries only 2 weapons an LRM wtih an artemis and a RAC-2 both give her long range bitting power to decimate aerospace units helicopters and conventional fighters. Also do to her weapon package she can provide units with long range firesupport to.
+==Battle History:==
+During the siege by the 9th division on the capital city the avengers of the division alone took out over 30 enemy fighters.
+==Deployment==
+900 are in use. Its a light AA unit and is assigned at the company level in groups of 4 to units.
+--------------------------------------------------------
+Type/Model: Avenger
+Mass: 50 tons
+Equipment: Items Mass
+Int. Struct.: 25 pts Standard 0 5.00
+Engine: 180 Fusion 0 7.00
+Shielding & Transmission Equipment: 0 3.50
+Cruise MP: 4
+Flank MP: 6
+Heat Sinks: 10 Single 0 .00
+Cockpit & Controls: 0 2.50
+Crew: 4 Members 0 .00
+Turret Equipment: 0 2.00
+Armor Factor: 80 pts Standard 0 5.00
+Internal Armor
+Structure Value
+Front: 5 14
+Left / Right Sides: 5 19/19
+Rear: 5 13
+Turret: 5 15
+Weapons and Equipment Loc Heat Ammo Items Mass
+--------------------------------------------------------
+1 LRM 20 w/ Artemis IV Turret 0 12 2 13.00
+1 Rotary AC/2 Turret 0 90 2 10.00
+1 Targeting Computer 1 2.00
+--------------------------------------------------------
+TOTALS: 0 5 50.00
+Items & Tons Left: 10 .00
+Calculated Factors:
+Total Cost: 1,757,500 C-Bills
+Battle Value: 565
+Cost per BV: 3,110.62
+Weapon Value: 298 / 265 (Ratio = .53 / .47)
+Damage Factors: SRDmg = 16; MRDmg = 17; LRDmg = 9
+BattleForce2: MP: 4W, Armor/Structure: 0 / 4
+Damage PB/M/L: 2/2/2, Overheat: 0
+Class: GM; Point Value: 6
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+ZeusMaster |
+0 |
+1/25/2005 |
+|
+This also isn't level one what are you doing? |
+User A.R. (3) |
+0 |
+4/25/2004 |
+|
+not a level 1 design |
+|

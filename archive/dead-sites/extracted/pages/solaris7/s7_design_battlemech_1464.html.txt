@@ -1,0 +1,208 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1464
+WAYBACK CAPTURE: 20050909182109
+FILE: pages/solaris7/s7_design_battlemech_1464.html
+TITLE: Mongrel MGR-7N
+
+Mongrel - MGR-7N : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1464
+FRIDAY, FEBRUARY 20, 2004
+UPDATE: 12/11/2004
+109 DOWNLOADS
+Mongrel MGR-7N |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+50 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE JULY 15, 3063 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 300 |
+9.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+6 MP |
+Run: |
+9 MP |
+Jump: |
+6 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Stealth |
+Tons |
+2.5 |
+9.5 |
+Head |
+3 |
+9 |
+Center Torso |
+16 |
+23/6 |
+L/R Torso |
+12 |
+19/4 |
+L/R Arm |
+8 |
+12 |
+L/R Leg |
+12 |
+22 |
+|
+Standard |
+Battle Value: |
+1181 |
+|
+C-Bill Cost: |
+10,447,500 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Light Gauss Rifle |
+LT |
+5 |
+12 |
+2 |
+Ammo (Light Gauss Rifle) 16 |
+LA |
+2 |
+2 |
+1 |
+Targeting Computer |
+RT |
+3 |
+3 |
+1 |
+Guardian ECM |
+RT |
+2 |
+1.5 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+2 |
+Jump Jets |
+CT |
+2 |
+1 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+1 |
+TAG |
+H |
+1 |
+1 |
+|
+Totals |
+|
+27 |
+22.5 |
+|
+Overview: |
+Hesperus II, August 12, 3063
+Defiance Industries, Design Engineering Educational Division.
+"-No, no, no! You do NOT get to use Targeting Computers for your Hauptmann variant project! No, not Rotaries either! Elmerson, what did I say about... bah, better tell the whole class."
+"-Class! Listen up! I thought I told you last week, but it doesn't seem to have stuck in your head! There are certain pieces of equipment that we simply do not have well enough access to to be able to mass-produce designs incorporating them."
+"-Eh, Sir?"
+"-Yes, Schesser?"
+"-Haven't we salvaged a lot of equipment from the Jade Falcons over the years?"
+"-Certainly not enough for regular production runs!"
+"-What about reverse engineering, sir?"
+"-Advances have been made, but we are far from being up to par with the Clans in production techniques."
+"-But we can use anything else, right?"
+"-No! Here, let me show you something I cooked up for use in the 'Mech simulators once... There. Look at the equipment list, and think about the supply routes needed to produce this 'Mech. NAIS Targeting Computers, Marik Light Gauss Rifles and Liao Stealth armour. How would you go about aquiring all that?." |
+Capabilities: |
+Two hours later...
+"-Ah, sir, about that 'Mech you showed us earlier today..."
+"-Yes?"
+"-Well, you said you made it for use in the 'Mech simulators. But I cannot possibly see why anyone would choose this over a Phoenix Hawk, Night Hawk or a Nightsky, for instance?"
+"-Ah, well, are you familiar with the effective range of a Light Gauss Rifle?"
+"-Yes."
+"-And the effects of Stealth armor?."
+"-Aye."
+"-Well, with the mobility, range of accuracy of this 'Mech I hoped to irritate fresh students in their lumbering AC/20-'Mechs so much that they would learn the value of mixing weaponry, as well as get them to put some effort in to their light and medium 'Mech projects.
+"The Light Gauss Rifle outranges pretty much anything we know about - due to space constraints however, the ammo compartment was built as an outcropping of the side torso, in an exposed position.
+"With the six jumpjets and good speed I can stay within the LGRs
+medium range to a target, and with the Targeting Computer I should be
+able to get enough hits in to annoy my targets. Rear armor shots
+-possible with the help of the ECM suite and stealth armor- could of
+course do more than just annoy them.
+"The inclusion of Targeting Aquisition Gear is a potential killer if you have arty support in the scenario. I've seen a fair share of Atlases being taken out by Arrow IV-missiles in our simulators.
+"Lastly, the stealth armor will greatly increase my longevity as long as I keep a healthy distance. Most students here don't make a lot of medium 'Mechs running at 120 kph, so I usually don't have to worry about being caught." |
+Configuration / Variants: |
+One hour later...
+"-Eh sir, one more question about that 'Mech."
+"-Yes?"
+"-If we did have access to all that technology, would you be putting forward the design to the Defiance board?"
+"-Well... actually, with the large XL-engine and the lack of CASE, the cost-effectiveness if this 'Mech is very low. You reduce the speed to roughly 85 kph, put in a standard fusion engine, up the tonnage to 55, and remove the TAG or a ton of ammo. Remove half a ton of armor to add CASE for the LGR, and I guess you've got something that perhaps could be feasable. To be frank though, I would rather have a Regulator." |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+acepilot_100 |
+0 |
+2/21/2004 |
+2/21/2004 |
+Sure you are bigger and you have a bigger payload, Sturm, but understand this: Even if you have competent pilots in BOTH machines, your mech would never, ever be able to TOUCH this guy in "usual" fighting terrain. You have half his speed, you don't have his range, you don't have Jumpers, you don't have ECM, and you don't have Stealth Armor. Big target for him. Oh yeah, did I mention that he also has a TC, which you don't have?
+It's built to be a harasser. Sure, the compilation of parts are ridiculous, but it's explained well enough in the fluff. And if used right, this can ruin your whole day, or at least annoy the hell out of you. |
+FatTony |
+0 |
+2/21/2004 |
+|
+lol Chris way to be suttle, even with stealth its not effective enough to be popular |
+Wolfshadow |
+0 |
+2/20/2004 |
+|
+It's definitely got mobility and range on it's side. The steath armour would make this unit even harder to hit. I like it even although the pricetag is high... but it's a specialized Mech built with a purpose and it fills that role well. |
+Sturm-Krähe |
+0 |
+2/20/2004 |
+|
+This thing costs almost as much as my Endlose Wut which is 95 tons and has a much better payload than this, im sorry but this is rather bad. |
+|

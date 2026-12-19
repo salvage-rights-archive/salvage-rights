@@ -1,0 +1,57 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=782
+WAYBACK CAPTURE: 20001010005906
+FILE: pages/solaris7/s7_old_weapons_782.html
+TITLE: Naval Autocannon Splitter
+
+|
+Custom Weaponry |
+Naval Autocannon Splitter |
+Naval |
+|
+A Naval Autocannon Splitter (NACS) is a type of NAC shell that explodes into 10 Naval Autocannon shells. When firing NACS, add a -2 to the to hit number. The damage of each shell is equal to the autocannon that fires them divided by 10. Roll 2D6 and consult the 10 column on the missiles table of BT: RoW to find out how many shells hit. This piece of equipment is available only to Inner Sphere forces. When firing at surface hexes, NACs inflict only 75% of their damage.
+One NACS: 10 shells' tonnage combined, range, and cost equals the tonnage, range, and cost of one standard NAC shot.
+|
+|
+Notes:  none
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+see rules |
+see rules |
+see rules |
+|
+Weight: |
+see rules |
+Heat: |
+H |
+Damage: |
+D |
+Criticals: |
+0 |
+Ammo: |
+see |
+Warrior Reviews |
+Post Review |
+|
+Thunder
+10/4/00 12:29:53 AM |
+Rating 4
+|
+|
+interesting sort of a LB cannon for naval weapons. |
+|
+|
+|
+Overall Rating
+4   |

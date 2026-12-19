@@ -1,0 +1,74 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2487
+WAYBACK CAPTURE: 20010531234822
+FILE: pages/solaris7/s7_old_weapons_2487.html
+TITLE: Meltdown Self Destruct Sequence
+
+|
+Custom Weaponry |
+Meltdown Self Destruct Sequence |
+BattleMech |
+|
+During a long battle I just recently participated in, I realized that there are times when battlemechs become almost useless. After losing so many heat sinks, jump jets, weapons, and limbs, a mech has put itself on a terminal list that cannot be altered. Therefore, I decided to come up with a way for a mech that is almost completely destroyed to still have some use that didn't involve DFA attacks or kicking. Thus, I designed the Meltdown Self Destruct Sequence. What this does is it gives the attacker the ability to purposely overload the mech's reactor with a lot of heat to cause it to explode, taking out anything within the blast area. The MSDS is actually a sequence charge that can only be fitted in one of the two critical slots on the bottom chart of the center torso area. The way to use this is simple; during the movement phase, a battlemech that wishes to self destruct must enter a hex (by jumping or ground movment) that an enemy unit occupies, then declares that he or she is using the self destruct. The damage will actually take place before the weapons phase, allowing a mech to explode and take out some of (or possibly all of) its opposition before it gets a chance to fire. After entering the hex where the target is, the destructing battlemech must roll an attack which has a base number of 2. Use normal modifiers for everything. If the roll is successful, the battlemech has exploded, ejecting its pilot, and deals damage to the opposing mech. If the attack roll fails, the pilot ejects, the mech explodes, but something went wrong to cause either a delayed or premature explosion that left the enemy unit undamaged. The way you deal damage after a self destruction is you take the destructing mech's tonnage, divide it by 10, and multiply that number by 4. So, for example, a 60 ton mech self destructs, so 60 / 10 is 6, multiplied by 4 is 24, so it deals 24 damage. The damage will be split up into 5 point clusters, like LRM fire. Any mech that uses the MSDS cannot be salvaged, as the reactor, along with most of the mech, have been either vaporized or charred beyond use.
+|
+|
+Notes:  Equipment
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+0 |
+0 |
+0 |
+|
+|
+Weight: |
+3 |
+|
+Damage: |
+* |
+Heat: |
+0 |
+|
+Criticals: |
+1 |
+Ammo: |
+none |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+User R.K. (2)
+5/15/2001 12:00:57 PM |
+Rating 1
+|
+|
+If your thinking about suicide mechs all you have to do is
+shut magnetic containment on reactor core. This is a built
+in system wouldn't cost any wieght. Well it would cost a
+pilot. Unless your protecting your homeworld I see no use
+in it. Sorry but good try. |
+|
+|
+|
+Overall Rating
+1   |

@@ -1,0 +1,277 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8706
+WAYBACK CAPTURE: 20071011131936
+FILE: pages/solaris7/s7_design_battlemech_8706.html
+TITLE: Commander CMDR-1A
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8706
+TUESDAY, JULY 24, 2007
+36 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8706]
+|
+Commander CMDR-1A |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+95 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Davion |
+Inner Sphere |
+|
+House Kurita |
+Inner Sphere |
+|
+House Magnusson |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE FEBRUARY 2, 3050 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+CMDR-1A Commander
+Chassis: Corean-II Delux Endo Steel
+Power Plant: GM 380 XL
+Cruising Speed: 43
+Maximum Speed: 64.5
+Jump Jets: Northrup 12000
+Jump Capacity: 120 meters
+Armor: Durallex Special Heavy with CASE
+Armament:
+2 BlazeFire Sweetshot ER Large Lasers
+4 Sutel Precision Line Medium Pulse Lasers
+1 Sutel Precision Line Small Pulse Laser
+2 Harpoon SRM 6s
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Lockheed/CBM Comset 100 with Guardian ECM Suite
+Targeting and Tracking System: DLK Type Phased Array Sensor System with Beagle Active Probe
+Overview:
+In 2048, when TEAM had discovered the ancient Star League factory
+on their land, priority was given first to the Lancelot line.
+Eventually it was redesigned as a medium mech and went on to be
+successful. Ironically, the first line discovered by the exploration
+team was for the manufacturing line of the Banshee. It is said that Dr.
+Wallace-Stones' first comment upon being informed was "no wonder this
+factory was forgotten about".
+Excited about the discovery nonetheless, he eventually got around
+to utilizing the assault mech wing of the newly acquired factory.
+Battle with the Clans had been joined already and the reports were
+none too gentle about survivability of the Inner Sphere recon mechs.
+Dr. Wallace-Stone decided to take the Banshee into an entirely new
+direction since "any direction from the old one has got to be
+better".
+Capabilities:
+The Commander was designed to be used by a lance commander
+specifically one leading a scout lance into enemy territory.
+Utilizing the same size engine as the original Banshee but in the
+newly rediscovered Extra Light configuration allowed much more weight
+to be utilized for equipment. This also kept a good speed for a mech
+in its weight class. Jump jets were also incorporated into the design
+to give it the mobility a force recon team would need in difficult
+terrain. The excellent Northrup 12000 series was used because of
+their thrust to weight ratio and above average flight control
+subsystems. These choices allowed the Commander to be as mobile as
+Mechs like the old Vindicator or Enforcer, 50 tons lighter than
+itself.
+Endosteel was chosen for the chassis because of the stress caused
+when the Commander jumped great distances or performed the difficult
+but deadly "Death from above" attack. Corean-II Delux provides extra
+strength to the skeleton of the mech for the extra stress caused by
+physical combat and jump jet use. The trade off from the stronger and
+lighter endosteel is the extra space taken up by the new alloys. The
+old joke which weighs more; a pound of lead or pound of feathers
+takes on new meaning when choosing how to develop the structure of a
+mech.
+Fortunately, the extra internal space in the Commander was
+designed to effect both the arms and the legs rather than the torso.
+This focused design point that Jerico specified allowed the arms and
+legs to have greater tensile strength per inch than normal on a mech
+of this size. This allows the Commander to have excellent
+capabilities in hand-to-hand combat and extra strength in the legs
+for kicking and jumps.
+The Durallex Special Heavy Armor with CASE provides the Commander
+with excellent all around protection. The armor layout was not
+changed in the torso area from the original Banshee design but the
+limbs, especially the legs, were beefed up considerably. Additional
+protection is provided by the electronic suites installed in the
+torso of the battlemech. Both a Beagle Active Probe and Guardian ECM
+suite give the Commander pilot and its lance the opportunity to avoid
+an ambush or set one up themselves. This is in addition to the
+jamming capability during combat the Guardian provides versus
+opposing Artemis or Narc Beacon systems.
+Weapon systems were intentially energy based because of the
+desire for the Commander to be less dependent on supplies than most
+assault Battlemechs. Long range firepower is provided by the
+excellent Blazefire Sweetshot in use with the newly redesigned
+Enforcer. Installed on the outside of each forearm but well protected
+to enable the Commander to use its arms and hands freely in combat or
+to carry objects. The left and right torso each house two of the
+Sutel Precision medium class pulse lasers. These lasers provide
+deadly accurate and powerful fire at the expense of range. Tucked
+under the two lasers in each torso are Harpoon Six short range
+missile packs linked to an Artemis IV guidance system. The only
+ammunition dependent system on the Commander, they still provide that
+extra punch up close to finish off a damaged foe. Each SRM launcher
+is provided with a full complement of 90 missiles in a CASE protected
+bay. A final addition is the small laser kept in the head but
+upgraded to a pulse laser improving its performance versus
+infantry.
+All around, you will not find an Assault Mech that combines
+speed, mobility, endurance, protection and firepower better than a
+Commander. Keeping the overall look and visage of the Banshee, albeit
+sleeker and more refined, is seen as a risk by many. That Mechs poor
+performance and reputation over the centuries may harm the first
+impression of the Commander. Back at its inception it was recognized
+as impressive looking and it is hoped the Commander will impress the
+military today by not just its looks but by its performance as well.
+Another possibility is it being mistakenly identified by its Clan
+foes, allowing for a surprise or two before its noticed as different.
+Deployment:
+Currently on just its second production run, the Commander has
+been deployed to several regiments that were hit hard by the Clans
+earlier this year. Predictably, they are being given to replace some
+assault pilots that lost their Mech in the Clan onslaught. Upon
+recommendation by Dr. Jerico, medium scout leaders are also being
+given the Commander. A little slower than the Wolverines or Shadow
+Hawks they used to pilot, they are nearly as mobile and pack
+considerably more firepower in addition to greater levels of
+protection.
+Interestingly, the Eridani Light Horse found out about the design
+and ordered a large consignment of them. It is believed the design,
+being based on an original Star League Battlemech, plus its
+manueverability attracted them to it. Current plans are to match it
+up with their special Thunderbolts along with Grasshoppers and
+Catapults to make a highly mobile strike force.
+Battle History:
+The mech has been spotted at several conflicts since its arrival
+on the fronts. Well accepted on both the Steiner and Davion sides but
+for different reasons. Most Steiner pilots recogize it is an Assault
+and try to utilize it in a more traditional way similar to a Zeus or
+Stalker. They applaud its protection and endurance plus its
+capability in close assault. The long range firepower, while
+adequate, is more for softening up an opponent. Many of the Steiner
+contingent prefer big power from long range on in. [HARD
+RETURN]Finesse, on the otherhand, is allowing this Mech not to
+survive one encounter but several before the combat stress threshhold
+is reached in the hands of some Davion pilots. Using the terrain plus
+the Commanders mobility and electronics allowed the Commander to
+surprise some Clan recon patrols. The BAP detected mechs nearby and
+the quick reacting lance jumped into the fray and took them by
+surprise thanks to the Guardian confusing the Clan Star on where the
+lance was located.
+Further success is expected especially with the Clans apparent
+disregard for jump jets and infighting. Many were approached with
+disdain or even ignored by some of the Clan warriors that fought
+them. The Commander was designed to use its arm mounted ER lasers
+while closing and providing the broadest targeting arc during that
+movement. Once up close, the mechs arms are free for brawling and the
+accurate pulse lasers and powerful SRM launchers in the torso can be
+used to savage the foe. This tactic, if used properly, builds no
+dangerous heat at all even when using full use of the jump jets. The
+arm weapons and torso weapons were placed specifically because they
+are completely balanced in heat buildup.
+Known Variants:
+Performance so far shows the Mech very capable on the front as
+developed. Many are reporting it has similar combat profile to a
+Battlemaster with better armor, manueverability, electronics and
+slightly better firepower. Constraints on the endosteel strengthened
+arms prevent major changes there; even a PPC causes structural
+problems unless the hand actuators are removed, This reduces the
+infighting ability of the Commander a little but has been seen on a
+few mechs on the front. It is not known if the PPC are of the
+extended range variant or not. Two Medium Pulse Lasers are removed to
+facilitate this change.
+Another change is the removal of the electronics systems in each
+torso and replacing them with dual anti-missile systems. This has
+been done by mechwarriors not in a command or scouting capacity but
+working in direct frontline units. A couple of mechs have been
+noticed with both of aboved noticed changes.
+Not done as of yet, there will possibly be a modification done to
+remove the jump jets. This frees up nearly a tenth of the entire
+weight of the Commander but changes its originating purpose as a
+mobile assault platform. Most likely to happen with a House Steiner
+operated mech due to indications they rarely, if ever, use the jump
+jets in reports from the front.
+CMDR-1A Commander
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: - EndoSteel 5
+Engine: 380 XL 20.5
+Walking MP: 4
+Running MP: 6
+Jumping MP: 4
+Heat Sinks: 14(28) - Double 4
+Gyro: 4
+Cockpit: 3
+Armor Factor: 280 17.5
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 30 40
+Center Torso(rear) 15
+R/L Torso 20 30
+R/L Torso(rear) 10
+R/L Arm 16 28
+R/L Leg 20 40
+Weapons and Ammo Location Critical Tonnage
+ER Large Laser LA 2 5
+Guardian ECM Suite LT 2 1.5
+Medium Pulse Laser LT 1 2
+Medium Pulse Laser LT 1 2
+SRM 6 LT 2 3
+SRM 6 Ammo - Artemis IV LT 1 1
+Artemis IV LT 1 1
+CASE LT 1 0.5
+Jump Jet LL 1 2
+Jump Jet RL 1 2
+Beagle Active Probe RT 2 1.5
+Medium Pulse Laser RT 1 2
+Medium Pulse Laser RT 1 2
+SRM 6 RT 2 3
+SRM 6 Ammo - Artemis IV RT 1 1
+Artemis IV RT 1 1
+CASE RT 1 0.5
+ER Large Laser RA 2 5
+Jump Jet CT 2 2
+Small Pulse Laser H 1 1
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Cypher Himura |
+0 |
+7/30/2007 |
+|
+I was thinking of ditching the SPL for another heatsink. Or dropping the art IV along with the SPl for another SRM 6 rack. But thats just me. Overall its pretty good, although i wonder about the XL engine though. |
+Ice Hellion |
+0 |
+7/25/2007 |
+|
+A good assault 'Mech but not a good commander for scout lances as it is way too slow.
+This 'Mech is meant to assault an enemy position in order to take it down.
+Nice job. |
+|

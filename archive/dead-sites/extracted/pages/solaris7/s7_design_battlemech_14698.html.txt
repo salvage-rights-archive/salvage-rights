@@ -1,0 +1,212 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=14698
+WAYBACK CAPTURE: 20101217174259
+FILE: pages/solaris7/s7_design_battlemech_14698.html
+TITLE: Uziel UZL-4S
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14698
+FRIDAY, DECEMBER 10, 2010
+147 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14698 ]
+Uziel UZL-4S
+Level: Custom Level 3 / 3075
+Era [Rules]: Clan Invasion [Advanced Rules]
+Technology: Clan  Biped
+Tonnage: 50 Tons
+Designer: MechWarriorfreak
+Armory: Custom Medium Battlemechs
+Faction Availability
+Uziel UZL-4S
+Rules Level: |
+Advanced Rules |
+Technology Base: |
+Clan |
+Chassis Config: |
+Biped |
+Production Year: |
+3077 |
+Extinct By: |
+Never |
+Chassis: |
+Unknown Endo-Steel |
+Power Plant: |
+Unknown 300 Fusion XL Engine |
+Cruising Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+Unknown |
+Jump Capacity: |
+180 meters |
+Armor: |
+Unknown Ferro-Fibrous |
+Armament: |
+1 ER PPC |
+1 Ultra AC/5 |
+2 Medium Pulse Lasers |
+1 SRM-6 |
+Manufacturer: |
+Unknown |
+Primary Factory: |
+Unknown |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+Technology Base: |
+Clan |
+50.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+10,276,500 C-Bills |
+BV2: |
+2,223 |
+Tech Rating/Era Availability: |
+F/X-X-D |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Endo-Steel |
+2.50 |
+Internal Locations: 1 HD, 1 LT, 1 RT, 1 LA, 1 RA, 1 LL, 1 RL |
+Engine: |
+300 |
+XL Fusion Engine |
+9.50 |
+Walking MP: |
+6 |
+Running MP: |
+9 |
+Jumping MP: |
+6 Standard |
+Jump Jet Locations: 3 LT, 3 RT |
+3.00 |
+Heat Sinks: |
+11 (22) - Double (11 in engine) |
+1.00 |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: |
+144 points - Ferro-Fibrous |
+7.50 |
+Armor Locations: 2 LT, 1 RT, 1 LA, 1 RA, 1 LL, 1 RL |
+CASE Locations: CT, RA |
+0.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+16 |
+21 |
+Center Torso (rear): |
+|
+6 |
+R/L Torso: |
+12 |
+18 |
+R/L Torso (rear): |
+|
+5 |
+R/L Arm: |
+8 |
+13 |
+R/L Leg: |
+12 |
+18 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+SRM-6 |
+CT |
+4 |
+1 |
+1.50 |
+Medium Pulse Laser |
+RA |
+4 |
+1 |
+2.00 |
+Ultra AC/5 |
+RA |
+1 /shot (2.0 max) |
+3 |
+7.00 |
+ER PPC |
+LA |
+15 |
+2 |
+6.00 |
+Medium Pulse Laser |
+LA |
+4 |
+1 |
+2.00 |
+@SRM-6 (15) |
+CT |
+-- |
+1 |
+1.00 |
+@Ultra AC/5 (20) |
+RA |
+-- |
+1 |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 5 |
+Points: 22 |
+6j |
+4 |
+4 |
+2 |
+0 |
+2 |
+1 |
+Structure: 3 |
+|
+Special Abilities: CASE, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+12/15/2010
+lucho
+Pretty straightforward upgrade to clantech. I take it the SRM ammo is stored in the CT in order to prevent the mech from falling into the hands of the IS?
+Design Updated on 12/14/2010 8:01:46 PM
+Design Updated on 12/14/2010 8:01:07 PM
+Design Updated on 12/14/2010 7:57:57 PM
+12/14/2010
+Ice Hellion
+A Clan Uziel? Why not?
+The Clan Pulse Lasers are quite good when compared to the Inner Sphere ones.
+I think a Large Pulse Laser instead of the Ultra AC/5 would be a good idea.
+Just a quick comment on your answer, try to design 'Mechs for you and not for us.
+12/11/2010
+Warlock
+know this i like. The only thing i might change is the SRM6 for a Streak SRM6 by switching out one or both Med Pulse lasers with ER vesions. I think that fits the clan ideal of waste not want not.
+But would have no problem takeing the feild in it as is.
+12/15/2010
+MechWarriorfreak
+Lucho a lot of the 4Ss were sold TO the Inner Sphere.

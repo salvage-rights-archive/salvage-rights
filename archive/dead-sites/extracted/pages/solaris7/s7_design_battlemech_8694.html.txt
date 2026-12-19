@@ -1,0 +1,186 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8694
+WAYBACK CAPTURE: 20071011132209
+FILE: pages/solaris7/s7_design_battlemech_8694.html
+TITLE: Revere RVR-2P
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8694
+SATURDAY, JULY 21, 2007
+50 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8694]
+|
+Revere RVR-2P |
+Level: |
+Custom Level 1 / 3026 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+25 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JANUARY 31, 3026 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+RVR-2E Revere
+Chassis: Technicron 1L
+Power Plant: Nissan 200
+Cruising Speed: 86
+Maximum Speed: 129
+Jump Jets: none
+Jump Capacity: none
+Armor: Star Guard I
+Armament:
+2 Martell Medium Lasers
+2 LFN Lindblad Machine Guns
+Manufacturer: Komiyaba/Nissan General Industries
+Primary Factory: Unknown
+Communications System: Garret T11-b
+Targeting and Tracking System: Dalban HiRez II
+Overview:
+TEAM was just starting out after the Fourth Succession War and
+had been given an estate and factory complex for service rendered
+during the War. The key point to this factory was the engine wing,
+that manufactured the Nissan 200 engine. Tactical Equipment and
+Munitions was created to provide war material for the future. Mechs
+were not the main focus but equipment for Battlemechs was going to be
+one of the mainstays for the company.  Blake Wallace wanted to start
+his own business to support his new family and gain some independence
+from others. Along with his brother in law, the idea of a garrison
+mech that could double as a community support mech was something they
+felt could be sold across to planetary militias. Thus, the Revere was
+born.
+Named after the famous Paul Revere, the service he provided to
+his community and country during their Revolution seemed ideal.
+Creating a battlemech that could be used for both war and peacetime
+meant it was an efficient and useful purchase for a militia or home
+guard unit.
+Capabilities:
+The Revere was created as a multi-purpose design to fullfil many
+duties. The speed of the Locust was admired but its lack of hands
+meant it was not as useful for non-combat duties a militia might need
+to perform. The Commando on the other hand handled superb but did not
+have a significant land speed to compensate for lack of jump jets.
+TEAM started with the 200 Nissan fusion engine and the Commando
+chassis weight to create the RVR-2E.
+Many light mechs are equipped very similarly and the Revere is no
+exception. Mounting a pair of Machine Guns in each arm with its own
+supply of ammo provides the Revere with efficient Anti Infantry and
+small vehicle protection. The arm mounts allow the Revere to aim
+behind it in case of ambush. The mainstay of the firepower comes from
+the effective Medium Lasers located in each of the side torsos.[HARD
+RETURN]The armor coverage of the Revere is impressive if taken into
+perspective, it is a 25 Ton mech after all. It is superior to that of
+most light mechs in service at the time. Heat efficiency is very good
+even on worlds where movement heat buildup is 200% of standard. The
+extra bit of confidence, and comfort, given by a mech that runs cool
+and will protect its pilot cannot be emphasized enough.[HARD
+RETURN]Speed is the first line of defense, and offense, for the
+Revere. As with its historical namesake, providing information and
+forewarning is the mainstay of the Revere. A light mech will not
+likely change the course of the battle with its firepower but could
+very well do so by preventing its unit from blundering into an
+ambush. A top speed of nearly 130 kph means the Revere can cover
+ground very quickly and can still maintain a speed of 86.7 kph in the
+confines of a city with a low chance of control loss.
+The armor protection, respectable firepower, and speed make the
+Revere a useful recon and garrison mech. Its two full arms and other
+commercial/industrial flexibility make it the perfect choice for a
+planet on a budget.
+Deployment:
+The capability of the TEAM plant is nowhere near that of other
+major Mech plants. The primary focus was for the Revere to be sold to
+militias needing replacements or being created. Most Revere's are
+along the Capellan March on planets newly acquired by the Federated
+Suns. There were some taken on as scout mechs for both Mercenary and
+House units but that number is relatively small.
+Battle History:
+The Revere has performed well as both a battlemech and a "worker"
+mech. A full lance of these mechs was purchased by the planet for a
+national guard response team for emergencies. The planet population
+was relatively small but had its cities spread out and they
+appreciated the speed the Revere offered.
+Interestingly enough, the first recording event of the Revere in
+action was not a battle but a civil emergency. An earhquake has
+caused both a leak a local dam and sparked a fire downtown. Utilizing
+their hands at the dam, they were able to brace the dam and assist
+arriving emergency repair crews. It was ruled that their quick
+reponse and ability to use their hands saved the dam from at least
+partially breaking. The special tools that come with each mech
+including a hammer, blowtorch (hooked to the fusion engine), and
+others proved very helpful.The firefighting equipment that was
+installed in place of the machine gun was used to supress the
+downtown fire while rescueing any trapped victims it could
+reach.
+The Revere is capable of fighting though. Working alongside other
+lights, the Revere has shown itself at least their equal. The speed
+allows it to keep up with Locust while its hands keep it on even par
+with the Stinger or Wasp in close infighting.
+Known Variants:
+Variants are almost too many to list because of the utility this
+unit was designed to provide to its owner. There are community
+variants that include fire suppresion equipment, construction
+performance, hoists, etc. The mech has been recognized widely as
+having the best, and most sensiitive hand actuator controls in
+existence.
+Mechwarriors have replaced the machineguns on each arm with dual
+small lasers for close attack or medium lasers to double the
+firepower. Both of these options begin to tax the Reveres heat
+venting ability. Others have replaced the machineguns with two SRM-2
+launchers and removed a medium laser for ammo storage. This maintains
+better heat efficiency but its success is up to each pilots opinion.
+RVR-2E Revere
+Technology Base: - Inner Sphere - Level 1
+Equipment        Mass
+Internal Structure:      2.5
+Engine:  200       8.5
+Walking MP: 8
+Running MP: 12
+Jumping MP: 0
+Heat Sinks:    10  0
+Gyro:              2
+Cockpit:        3
+Armor Factor:  80  5
+Internal  Armor
+Structure  Value
+Head    3        8
+Center Torso    8       12
+Center Torso(rear)       4
+R/L Torso       6        8
+R/L Torso(rear)  4
+R/L Arm 4        6
+R/L Leg 6       10
+Weapons and Ammo     Location   Critical  Tonnage
+Machine Gun     LA  1      0.5
+Machine Gun Ammo (1/2 ton)      LA  1      0.5
+Medium Laser    LT  1        1
+Medium Laser    RT  1        1
+Machine Gun     RA  1      0.5
+Machine Gun Ammo (1/2 ton)      RA  1      0.5
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Prince of Darkness |
+0 |
+7/24/2007 |
+|
+I like it- keeps the spirit of the original lights in (the MG's) and makes for a good replacement for the locust or cicada. |
+Ice Hellion |
+3 |
+7/22/2007 |
+|
+Nice job for a fast light design that would outperform the Locust and the Cicada.
+The way the weapons are put is also well thought.
+Good job. |
+|

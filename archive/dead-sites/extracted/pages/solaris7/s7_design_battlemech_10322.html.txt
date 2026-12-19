@@ -1,0 +1,679 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10322
+WAYBACK CAPTURE: 20101125070043
+FILE: pages/solaris7/s7_design_battlemech_10322.html
+TITLE: Marauder MAD-10A
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10322
+FRIDAY, AUGUST 22, 2008
+295 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=10322 ]
+Marauder MAD-10A
+Level: Custom Level 2 / 3060
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 75 Tons
+Designer: Blackhawk
+Armory: Black Hunter
+Faction Availability
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 300 |
+9.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+12 [24] |
+2T |
+|
+12 in Engine |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+7.5 |
+14.5 |
+Head |
+3 |
+9 |
+Center Torso |
+23 |
+36/10 |
+L/R Torso |
+16 |
+24/8 |
+L/R Arm |
+12 |
+24 |
+L/R Leg |
+16 |
+32 |
+Prime |
+Battle Value: |
+1311 |
+|
+C-Bill Cost: |
+18,660,469 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+PPC |
+LA |
+3 |
+7 |
+1 |
+Medium Pulse Laser |
+LA |
+1 |
+2 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+3 |
+Double Heat Sink |
+LT |
+9 |
+3 |
+1 |
+Small Pulse Laser |
+CT |
+1 |
+1 |
+1 |
+Autocannon/5 |
+RT |
+4 |
+8 |
+1 |
+Small Pulse Laser |
+RT |
+1 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+2 |
+Ammo (Autocannon/5) 20 |
+RT |
+2 |
+2 |
+1 |
+PPC |
+RA |
+3 |
+7 |
+1 |
+Medium Pulse Laser |
+RA |
+1 |
+2 |
+1 |
+Double Heat Sink |
+RA |
+3 |
+1 |
+|
+Totals |
+|
+32 |
+35.5 |
+Alpha |
+Battle Value: |
+1252 |
+|
+C-Bill Cost: |
+18,870,469 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Laser |
+LA |
+2 |
+5 |
+2 |
+ER Medium Laser |
+LA |
+2 |
+2 |
+2 |
+Double Heat Sink |
+LA |
+6 |
+2 |
+1 |
+Streak SRM-6 |
+LT |
+2 |
+4.5 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+2 |
+Ammo (Streak SRM-6) 15 |
+LT |
+2 |
+2 |
+1 |
+Small Pulse Laser |
+CT |
+1 |
+1 |
+1 |
+Small Pulse Laser |
+RT |
+1 |
+1 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+2 |
+Ammo (Autocannon/10) 10 |
+RT |
+2 |
+2 |
+1 |
+Autocannon/10 |
+RA |
+7 |
+12 |
+1 |
+Double Heat Sink |
+RA |
+3 |
+1 |
+|
+Totals |
+|
+36 |
+35.5 |
+Bravo |
+Battle Value: |
+1300 |
+|
+C-Bill Cost: |
+18,661,562 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Pulse Laser |
+LA |
+2 |
+7 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Small Laser |
+LA |
+1 |
+0.5 |
+2 |
+Double Heat Sink |
+LA |
+6 |
+2 |
+3 |
+Double Heat Sink |
+LT |
+9 |
+3 |
+1 |
+Medium Pulse Laser |
+CT |
+1 |
+2 |
+1 |
+Small Pulse Laser |
+CT |
+1 |
+1 |
+1 |
+MRM-20 |
+RT |
+3 |
+7 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+2 |
+Ammo (MRM-20) 12 |
+RT |
+2 |
+2 |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+1 |
+ER Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Small Laser |
+RA |
+1 |
+0.5 |
+2 |
+Double Heat Sink |
+RA |
+6 |
+2 |
+|
+Totals |
+|
+40 |
+35.5 |
+Charlie |
+Battle Value: |
+1357 |
+|
+C-Bill Cost: |
+19,439,219 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+PPC |
+LA |
+3 |
+7 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+3 |
+Double Heat Sink |
+LT |
+9 |
+3 |
+2 |
+Small Pulse Laser |
+CT |
+2 |
+2 |
+1 |
+Small Pulse Laser |
+RT |
+1 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+6 |
+Ammo (LB 20-X AC) 5 |
+RT |
+6 |
+6 |
+1 |
+LB 20-X AC |
+RA |
+11 |
+14 |
+|
+Totals |
+|
+37 |
+35.5 |
+delta |
+Battle Value: |
+1380 |
+|
+C-Bill Cost: |
+19,041,094 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+LA |
+3 |
+7 |
+2 |
+Double Heat Sink |
+LA |
+6 |
+2 |
+3 |
+Double Heat Sink |
+LT |
+9 |
+3 |
+2 |
+Small Pulse Laser |
+CT |
+2 |
+2 |
+1 |
+LRM-20 |
+RT |
+5 |
+10 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+3 |
+Ammo (LRM-20) 6 |
+RT |
+3 |
+3 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+2 |
+Medium Pulse Laser |
+RA |
+2 |
+4 |
+1 |
+Small Pulse Laser |
+RA |
+1 |
+1 |
+2 |
+Double Heat Sink |
+RA |
+6 |
+2 |
+|
+Totals |
+|
+39 |
+35.5 |
+Echo |
+Battle Value: |
+1418 |
+|
+C-Bill Cost: |
+18,983,671 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+LA |
+3 |
+7 |
+1 |
+Small Laser |
+LA |
+1 |
+0.5 |
+2 |
+Double Heat Sink |
+LA |
+6 |
+2 |
+3 |
+Double Heat Sink |
+LT |
+9 |
+3 |
+2 |
+Medium Pulse Laser |
+CT |
+2 |
+4 |
+1 |
+Large Laser |
+RT |
+2 |
+5 |
+1 |
+Small Laser |
+RT |
+1 |
+0.5 |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+1 |
+ER PPC |
+RA |
+3 |
+7 |
+1 |
+Small Laser |
+RA |
+1 |
+0.5 |
+2 |
+Double Heat Sink |
+RA |
+6 |
+2 |
+2 |
+Anti-Personnel Pod |
+LL |
+2 |
+1 |
+2 |
+Anti-Personnel Pod |
+RL |
+2 |
+1 |
+|
+Totals |
+|
+44 |
+35.5 |
+Nightmare |
+Battle Value: |
+1630 |
+|
+C-Bill Cost: |
+19,584,688 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+PPC |
+LA |
+3 |
+7 |
+1 |
+Small Laser |
+LA |
+1 |
+0.5 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+1 |
+Anti-Missile System |
+LT |
+1 |
+0.5 |
+1 |
+Medium Pulse Laser |
+LT |
+1 |
+2 |
+1 |
+Small Laser |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+2 |
+Ammo (Anti-Missile System) 12 |
+LT |
+2 |
+2 |
+1 |
+Guardian ECM |
+CT |
+2 |
+1.5 |
+1 |
+Anti-Missile System |
+RT |
+1 |
+0.5 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Small Pulse Laser |
+RT |
+1 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+2 |
+Ammo (Gauss Rifle) 8 |
+RT |
+2 |
+2 |
+1 |
+Gauss Rifle |
+RA |
+7 |
+15 |
+|
+Totals |
+|
+28 |
+35.5 |
+Overview: |
+One of the mech warriors from the Black Phoenix, Kenny “Claymore” Taylor, is looking for a heavier chassis to pilot. His old, bent up chimera is missing one arm, half its armor and heat sinks. Kenny wants a heavy mech, 75 tons, which would out way the chimera by 25 tons. He goes and speaks with his lance commander to see if he can scrap the chimera and get a new mech. The lance commander agrees with Kenny that he should be bumped up to a 75 ton mech chassis, but gave him two restrictions:
+1. Has to be under $37 million c-bills
+2. Shouldn’t be brand new
+Kenny agrees to the terms that his lance commander gave him. He goes to Terra, to find a old Star League base. Kenny lands on terra on the continent of North America. He sees a big building on his left side out side the space port, on which it looked abandoned. He goes over and enters the building, and Kenny took one step in the doorway which he sees that the building is completely dark, so he is looking for a switch to turn on the lights. He finds the light switch on his right side about four feet from the door way, Kenny flips the switch and all the lights come online, and he sees something at the very end of the hanger.
+When Kenny tries to look more closely, he guessed that it is a mech. Which he is right, it is an very old mech, he remembers from his school that it is a Marauder MAD-3R, and a quote comes up as he looks at this design, “The Marauder is considered one of the most effective Battle Mech in existence.” He looked around the building, no one is near by to this hanger but decides to find the GM Company Official and he remembers that there is no population here on Terra. Kenny then turns to his friend , who is a mechanic truck Driver, to get a truck and load the Marauder MAD-3R on it, and put it on the dropship.
+After the mech was loaded on the dropship, they dropship took off from Terra Spaceport on the North America continent, and back into space. At 10 minutes after getting into space the dropship docked with the Jumpship. The Jumpship then jumped towards Hassi’R’mel with the old Marauder, Kenny is looking over the Marauder and found that this mech was in moderate condition but decides to rebuild the Marauder MAD-3R and rename the model name to MAD-10A Omni mech.
+|
+Capabilities: |
+The MAD-10A will keep most of the MAD-3R components, but a lot of the components will be replaced. The armor was stripped off the chassis, and was saved to be research about the Valiant Lamellor armor with the ability to distribute heat and kinetic energy. The guts of the mech are showing, the scientist completely takes every components out of the chassis.
+The Old GM Marauder Standard chassis was scrapped but before it got scrapped the scientist made sure the chassis was blue printed so they can make a new chassis. It is going to look the same, but it will have a couple of things changed,. The old chassis didn’t have Omni hard points also the old chassis had problems with the autocannon 5 linkage to the chassis had been troublesome when the gun itsle tends to be rather temperamental the weapon refused to function at crucial moments, but the new chassis will have the Omni hard points with the arms having no lower arm actuators and the problem with the linkage that holds the autocannon has been fixed.
+The Krupp Marauder Mk II will replace the GM Marauder chassis. While the chassis was replaced, the scientist wanted to replace the 300 Vlar Fusion reactor with a 300 Magna XL Fusion reactor which freed up more tonnage to increase the armor, weapons and heat sinks. The 20 single heat sinks also have been replaced with 12 double heat sinks in the engine, but each configuration is going to add more heat sinks to them. When the scientist finished with the research on the Valiant Lamellor standard armor they found that they can add more attributes to the armor, so it can distribute heat and the kinetic energy more from its own weapons but they found that they can do the same thing when the mech gets hit with a ppc it will distribute the kinetic energy away from the cockpit so the instruments wont get fried. This new armor was named the Valiant Lamellor Mk II Type HK standard armor. 14.5 tons of this armor covers this mech chassis to help protect its internal components and pilot better, then the original Marauder MAD-3R.
+Even the ball and socket arm joints are still intact but since the Omni hard points were installed there are 7 configurations. The Communication system got upgraded to a Comstat 500 ATM, because Comstat is a better system to communicate with the company lance with out any problems. The targeting and tracking system had a problem with the field of vision, so the scientist decided to upgrade the targeting and tracking computer, so it will have a better field of vision. They have upgraded to the Matabushi Sentinel which allows the operators field of vision to double that of the original one. Also the targeting and tracking computer has the flexibility to work with all the configurations with out any problems.
+|
+Configuration / Variants: |
+The Marauder MAD-10A has seven different configurations, each configurations has offensive and defensive strengths. The list below is going to describe the configurations:
+Prime Configuration: The scientist of the Black Hunter Inc. wanted to keep some of the weapons of the MAD-3D but change the Magna Mk III Large Laser for the two Victory Heartbeat Medium Pulse Laser, and they added the Armstrong J11 Autocannon 5 form the MAD-3R plus two Victory Throb Small Pulse Lasers. This configuration is meant to do a lot of damage at short to medium range, while the Tiegart PPC do damage at medium to long ranges.
+Alpha Configurations: The scientist wanted to have a configuration that can do damage at medium to short range. So they equipped the mech with a Ceres Arms Model T Autocannon/10, a Magna Mk III Large Laser, two Magna Mk VI ER Medium Lasers, two Victory Throb Small Lasers, and a Generation Streak SRM 6. This configuration is meant to be used in urban fighting.
+Bravo Configuration: Is an Energy and Missile weapon base urban fighting.
+Charlie Configuration: A Mechwarrior requested the scientist to make a configuration for a mech killer. They installed a Defiance Disintegrator LBX-AC/20 for the killer punch to kill any mech after the Tiegart PPC and the Magna Mk VI ER Medium Laser will weaken the enemy’s armor at long range. The three Victory Throb Small Pulse Lasers are used for defensive against infantry and light vehicles.
+Delta Configuration: A Mechwarrior who is a fire support specialist wants a configuration to support his lance mates at extreme range. So the scientist installed a Tiegart Magnum ER PPC and a Shigunga LRM 20 to engage the enemy at extreme range. While the secondary weapons are energy base weapons, the Magna Mk II Medium Laser, two Victory Heartbeat Medium Pulse Laser and three Victory Small Pulse Laser to keep the enemy away.
+Echo Configuration: This configuration is like the MAD-3D but have replace two Tiegart PPC with two Tiegart Magnum ER PPC, added three Magna Mk I Small Laser, a Magna Mk III Large Laser, two Victory Heartbeat Medium Pulse Laser and four Ma Mien Anti-Personnel Pods.
+Nightmare Configuration: This configuration is made to make other mech pilots have a night mare because of one, two punch from the Dragon’s Fire Gauss Rifle and the Tiegart PPC, while the secondary weapons are to keep enemy’s away, with a two Magna Mk I Small Laser, a Magna Mk II Medium Laser, a Victory Throb Small Pulse Laser, and a Victory Heartbeat Medium Pulse Laser. It also have a nasty defensive against missiles and against enemy radar, twin MainFire Point Defense Anti-Missile Systems and a Matabushi Guardian ECM.
+|
+Battle History: |
+I will be getting more informaiton on the MAD-10A test trials.... |
+Deployment: |
+The MAD-10A prototype is deployed with the Black Phoenix, and the Black Hunter Inc. is producing this design. |
+User Reviews
+Design Updated on 11/17/2010 8:03:35 AM
+8/24/2008
+Ice Hellion
+Einherjar is right with its corn field example.
+What puzzle me is the following sentence: "The Old GM Marauder Standard chassis was scrapped but before it got scrapped the scientist made sure the chassis was blue printed so they can make a new chassis."
+Don't you think that the Marauder would be well known?
+Some configurations look like a Marauder, others like a mix between a Marauder and something else.
+But doing an Omni out of such an old 'Mech was likely to produce such results.
+Interesting idea.
+8/22/2008
+LostInSpace
+Something to keep in mind, Terra is not unpopulated, nor would it's masters (Terran Hegemony, the Star League, then Comstar, then the Word of Blake) leave mechs lying around.
+As far as the fluff, you'll want to watch your grammer and sentence structure, and run it through a spell checker. Your "tense" is very static and doesn't flow from one event to the other. You've put a lot of work into the writing, it seems, which is a good thing. Now you need to polish it up. Right now it reads like a "How to build a Mech" example out of Tech Manual.
+On to the mech. You missed your price goal by quite a bit. Prime config is good, but I personally would have dropped the SPLs to get a UAC/5. I'd have to agree with Ein on the rest of them.
+8/22/2008
+2   Einherjar
+So...the guy goes to Terra, and finds the wold UN-populated, then just happens to stroll over to a 'Mech hangar next to the Spaceport, and flips on the switch to find an old MAD-3R chillin in the corner? Now I've seen some wild explanations as to why a guy got a 'Mech, but this is right up there with, "Well, I walked out into the corn field and it was just sitting there. Never mind that we've lived here for 150 years and never noticed it before." I'm sorry, but, even though you have fluff, for which you earn points, I'm not fond of your explanation.
+'Mech itself...I really only like your Charie config. It doesn't exactly feel Marauder-ish, but neither do your other configs. The Charlie though DOES have the potential to really mess with somebody.
+Design Updated on 8/22/2008 10:36:07 AM

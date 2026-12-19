@@ -1,0 +1,46 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=769
+WAYBACK CAPTURE: 20000609001755
+FILE: pages/solaris7/s7_old_weapons_769.html
+TITLE: DSI-65 Laser Cannon
+
+|
+Custom Weaponry |
+DSI-65 Laser Cannon |
+Naval |
+|
+Small, Lightweight, Quick. This weapon is mounted on small fighters.
+|
+|
+Notes:  Can fire twice per round, causing double heat.
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+5 |
+10 |
+15 |
+|
+Weight: |
+1 |
+Heat: |
+5 |
+Damage: |
+5 |
+Criticals: |
+1 |
+Ammo: |
+N/A |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |

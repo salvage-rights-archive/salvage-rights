@@ -1,0 +1,272 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3641
+WAYBACK CAPTURE: 20050503144209
+FILE: pages/solaris7/s7_design_battlemech_3641.html
+TITLE: Destroyer DEST-2A
+
+Destroyer - DEST-2A : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3641
+FRIDAY, APRIL 29, 2005
+UPDATE: 4/29/2005
+19 DOWNLOADS
+Destroyer DEST-2A |
+Level: |
+Custom Level 2 / 3058 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+MajorTom |
+Armory: |
+Robertson Mechworks |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+ComStar |
+Inner Sphere |
+|
+House Allard-Liao |
+Inner Sphere |
+|
+House Davion |
+Inner Sphere |
+|
+House Kurita |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Magnusson |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+New Star League |
+Inner Sphere |
+|
+Magistracy of Canopus |
+Periphery |
+|
+Taurian Concordat |
+Periphery |
+|
+BATTLEROM IMAGE JUNE 12, 3057 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Destroyer DEST-2A |
+Tech: |
+Inner Sphere / 3058 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+75 tons |
+Chassis: |
+RMW Heavy ES Endo Steel |
+Power Plant: |
+300 GM XL Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Star Slab Standard |
+Armament:
+1 RAMTech 1200X ER Large Laser
+2 RAMTech 800 Medium Lasers
+2 Grizzard Model 200 Gauss Rifles
+Manufacturer:    Robertson Mechworks
+Location:    New Kyoto
+Communications System:    O/P 3000 COMSET
+Targeting & Tracking System: O/P 1500 ARB
+Overview:
+The Flagship of Robertson Mechworks, the DEST-2A Destroyer has already had a illustriouse career in the 10 years it has been in production. Easily one of the most heavily armed of any Inner Sphere heavy mechs, the sight of a Destroyer on the modern day battlefield signals a drop in moral and even occasional desertions on the part of enemies of this mech. Time has proven the DEST-2A to be a stable and deadly design, and RMW is proud to have it in its ranks.
+Capabilities:
+As most can attest, the Destroyer's main high point is the twin Gauss Rifles that sit on its shoulders. Supplied with 4 tons of ammo, this is more than enough to maintain an extended campaign. Thirteen and a half tons of armor cover the frame, providing near maximum coverage and ensuring the sensitive Gauss Rifles are well protected. The secondary armaments are the Large ER Laser on the Right Arm, and the twin Medium Lasers in the Left Arm. These provide ample backup for the heavy hitting punch of the GR's, and keep the damage curve up at the close ranges where the main weapons become slightly less effective.
+Battle History:
+As stated, the DEST-2A has seen plenty of action in the past 10 years, from Chaos March, to Project Bulldog to, most recently, the FedCom civil war. One notable conflict was actaully earlier in the mechs career, when it was not so widespread. A mercenary unit known as Mason's Cavalry employed by the LAAF engaged the Jade Falcon's on a undisclosed planet to conduct a raid for supplies and weaponry. The CO was piloting the units newly aquired DEST-2A and engaged the CO of the Falcon Trinary in his Timber Wolf in one on one combat. The quicker and just as heavily armed Timber Wolf seemed to have the upper hand for a moment, but it could simply not stand up to the concentrated punishment from the Gauss Rifles, and finally went down in a fireball as it's LRM ammo blew from a direct hit. Sad to say, despite this victory, the Clan forces rallied and decimated the remainder of Mason's Cavalry. Only three mechs escaped the blood bath, including the heavily damaged but intact Destroyer. Since this incident, word spread of the "MadCat Killer", and the Destroyer became a household name soon after.
+Variants:
+As of 3067, there are two major variations of the base model Destroyer.
+The DEST-3S Destroyer, which had its origins in major field variants, carries one Heavy and one Light Gauss Rifle in place of the twin Gauss Rifles. This arrangement focuses the firepower at the extremes of ranges, both very distant and extremely close. It is very popular in the Lyran Alliance and has seen an surprising increase in numbers in the Free Rashalague Republic.
+The second variant, the DEST-5K, was produced at the request of the Draconis Combine to fit in with it's mobile C3 lances. Carrying twin LB-10X autocannon's in place of the Gauss Rifles, it uses the weight savings to mount a full 120 jump jet capability, as well as additional armor, heat sinks, and a Slave C3 computer tied into the targeting system. Thanks to it's increased mobility, the 5K is very popular amongst units operating in cities and difficult terrain.
+Deployment
+The Destroyer is deployed in every region of the Inner Sphere and rumor even has it that a handful are in the periphery. The heaviest concentration is in the Lyran Alliance, however, because it had sole rights to the design during the civil war.
+Type/Model: |
+Destroyer DEST-2A |
+Mass: |
+75 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+114 pts Endo Steel |
+14 |
+4.00 |
+(Endo Steel Loc: 1 HD, 4 LA, 3 RA, 2 CT, 2 LL, 2 RL)
+Engine: |
+300 XL |
+12 |
+9.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+11 Double [22] |
+0 |
+1.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+216 pts Standard |
+0 |
+13.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+23 |
+35 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+L/R Side Torso: |
+16 |
+25/25 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+12 |
+24/24 |
+|
+L/R Leg: |
+16 |
+25/25 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Large Laser |
+RA |
+12 |
+|
+2 |
+5.00 |
+2 Medium Lasers |
+LA |
+6 |
+|
+2 |
+2.00 |
+1 Gauss Rifle |
+RT |
+1 |
+32 |
+11 |
+19.00 |
+(Ammo Loc: 2 LT, 2 RT)
+1 Gauss Rifle |
+LT |
+1 |
+|
+7 |
+15.00 |
+TOTALS: |
+|
+20 |
+|
+73 |
+75.00 |
+Crits & Tons Left: |
+|
+|
+|
+5 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+15,431,500 C-Bills |
+Battle Value: |
+1,833 |
+Cost per BV: |
+8,418.71 |
+Weapon Value: |
+2,790 / 2,790 (Ratio = 1.52 / 1.52) |
+Damage Factors:     |
+SRDmg = 36; MRDmg = 29; LRDmg = 16 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 5/3 |
+|
+Damage PB/M/L: 6/5/4,    Overheat: 0 |
+|
+Class: MH,    Point Value: 18 |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+5/1/2005 |
+|
+Nice 'Mech.
+I like the concept of hunting 'Mech and this one seems quite efficient.
+Even the different variants are well thought and are in line with the feeling of the different States using them.
+Really good job. |
+|

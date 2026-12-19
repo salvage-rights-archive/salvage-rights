@@ -1,0 +1,201 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=16356
+WAYBACK CAPTURE: 20111221055131
+FILE: pages/solaris7/s7_design_battlemech_16356.html
+TITLE: Thug THG-11i
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #16356
+MONDAY, NOVEMBER 21, 2011
+100 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=16356 ]
+Thug THG-11i
+Level: Custom Level 2 / 3050
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 80 Tons
+Designer: Limerickcot
+Armory: Vickers CGRAD (Tukkayid Challenge)
+Thug THG-11i
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3050 |
+Extinct By: |
+Never |
+Chassis: |
+Earthwerks VOL Standard |
+Power Plant: |
+GM 250 Fusion XL Engine |
+Cruising Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+Lexington Heavy Lifters |
+Jump Capacity: |
+90 meters |
+Armor: |
+Durallex Heavy Special Standard Armor |
+Armament: |
+2 Poland Main A Gauss Rifles |
+1 Kinslaughter ER PPC |
+|
+Manufacturer: |
+Earthwerks Incorporated |
+Primary Factory: |
+Keystone |
+Communications System: |
+Colmax-025 |
+Targeting and Tracking System: |
+Instatrac Mark XV |
+Overview
+When the ability to produce advanced metallurgy was destroyed during the succession wars, some manufacturers managed to continue producing, what had been advanced machines, with lower technology parts.
+Such was the case with the Thug, which saw both its endo-steel skeleton and CASE protection lost to time, followed by its extended range weaponry. However it was still a potent mech and the 10E Thug was still popular.
+Originally planning to upgrade the model, problems with overcoming the now common warhammer parts that had been used with its Donal PPC's left Comstar technicians with two different sets of parts and components. With a lack of spares to allow the easy upgrade originally expected, with the Clan invasion now in full throw, the project was relegated.
+Until the Battle for Tukkayid was revealed. Now it was a case of preparing all machines for a cutting edge war that, until the Clans came, Comstar always expected to have the edge in.
+That desperation saw a small number of 10E's coverted into the more numerous 11Eb but it still left others. Instead of just fielding them as they are, a crash program developed an assault mech instead.
+Capabilities
+To allow the refit to go ahead, the engineers found themselves having to use an extralight engine instead of a standard one. There was simply no spare manufacturing capacity for a new series of engines, there were none available in store and the secrecy surrounding the forthcoming conflict meant that none could be bought in. So designers turned to Vickers CGRAD for their expertise, already shown in their lighter redesigns, of fitting non-standard rated engines into mechs. With their help, a GM 250 rated extralight engine was retrofitted into the new Thug 11i. Given the drop in speed, Vickers took the decision to include jumpjets in the final design, adding mobility in place of speed, although this means that no secondary weapons can be carried.
+As the major problem with the 10E model was the arms and the Donal PPC's, engineers totally stripped the arms off the Thug and re-equipped them with a reinforced structure that could now house a Gauss rifle. With these long range, and cool running, armaments, the heatsinks could be reduced to just ten double heatsinks, freeing up more mass and space.
+A Donal Extended Range PPC, in store since the beginning of the technological revolution started sweeping the Inner Sphere, was hastily found and fitted into the torso, buried under the armour where it should be able to withstand the damage this mech is bound to take. Dispite the danger of damage if the gauss rifles explode, the CASE has been removed. No other support weapons are included in the radical redesign.
+Battle History
+Given the very limited mobility of the revised Thug 11i, it was assigned to pilots who were used to driving slower machines such as the original Awesome's. Despite its lack of secondary armament, the range of its weaponry plus lack of heat concerns actually saw it stand in place to cover other designs that started to overheat in the midst of battle. This 'shield wall' technique, abhorant to the Clan mentality, helped divide individual attacks time and again during the very worst of the conflict.
+Deployment
+With only a limited number of such designs being built nearly all were shipped out directly to Tukkayid. A smaller number were deployed to units allocated to Operation:Scorpion as assault mechs.
+Technology Base: |
+Inner Sphere |
+80.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+14,352,840 C-Bills |
+BV2: |
+2,257 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+8.00 |
+Engine: |
+250 |
+XL Fusion Engine |
+6.50 |
+Walking MP: |
+3 |
+Running MP: |
+5 |
+Jumping MP: |
+3 Standard |
+Jump Jet Locations: 1 CT, 1 LL, 1 RL |
+3.00 |
+Heat Sinks: |
+10 (20) - Double (9 in engine) |
+0.00 |
+Heat Sink Locations: 1 LT |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+247 points - Standard Armor |
+15.50 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+25 |
+38 |
+Center Torso (rear): |
+|
+12 |
+R/L Torso: |
+17 |
+26 |
+R/L Torso (rear): |
+|
+8 |
+R/L Arm: |
+13 |
+26 |
+R/L Leg: |
+17 |
+34 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+ER PPC |
+RT |
+15 |
+3 |
+7.00 |
+Gauss Rifle |
+RA |
+1 |
+7 |
+15.00 |
+Gauss Rifle |
+LA |
+1 |
+7 |
+15.00 |
+@Gauss Rifle (16) |
+RT |
+-- |
+2 |
+2.00 |
+@Gauss Rifle (16) |
+LT |
+-- |
+2 |
+2.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 8 |
+Points: 23 |
+3j |
+4 |
+4 |
+4 |
+0 |
+4 |
+0 |
+Structure: 4 |
+|
+Special Abilities: SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+11/29/2011
+Ice Hellion
+This is no longer a Thug but it is an upgraded Awesome or any other Gauss Rifle carrier.
+But I do like its firepower.
+11/21/2011
+Warhawk
+It is a very solid update of the Thug. Reminds me a bit of one of my own redesigns that has GRs on it. Plenty of firepower and deadly enough to do it all. Nice job here.
+Design Updated on 11/21/2011 1:44:06 PM
+Design Updated on 11/21/2011 1:41:03 PM

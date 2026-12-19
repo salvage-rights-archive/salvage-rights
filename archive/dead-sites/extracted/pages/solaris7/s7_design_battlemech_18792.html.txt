@@ -1,0 +1,94 @@
+SOURCE: http://www.solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18792
+WAYBACK CAPTURE: 20140113082321
+FILE: pages/solaris7/s7_design_battlemech_18792.html
+TITLE: Maruda 2C
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18792
+FRIDAY, JANUARY 10, 2014
+61 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18792 ]
+Maruda 2C
+Level: Custom Level 3 / 3085
+Era [Rules]: All Eras (non-canon) [Experimental Tech]
+Technology: Clan  Biped
+Tonnage: 75 Tons
+Designer: boomboom517
+Armory: Clan Vengeful Wolverine
+Faction Availability
+Marauder 2C 1
+Mass: 75 tons
+Tech Base: Clan
+Chassis Config: Biped
+Rules Level: Experimental Tech
+Era: All Eras (non-canon)
+Tech Rating/Era Availability: F/X-X-E-A
+Production Year: 0
+Cost: 7,953,750 C-Bills
+Battle Value: 2,239
+Chassis: Unknown Standard
+Power Plant: Unknown 300 Fusion Engine
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Unknown Ferro-Fibrous
+Armament:
+1  ER PPC
+2  HAG-20s
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard                     114 points                7.50
+Engine:             Fusion Engine                300                      19.00
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks:         Double Heat Sink             10(20)                    0.00
+Gyro:               Standard                                               3.00
+Cockpit:            Standard                                               3.00
+Actuators:      L: SH+UA+LA    R: SH+UA+LA
+Armor:              Ferro-Fibrous                AV - 220                 11.50
+Armor Locations: 1 HD, 1 LT, 1 RT, 2 LL, 2 RL
+CASE Locations: LA, RA                                                 0.00
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     23           40
+Center Torso (rear)                  5
+L/R Torso     16           25
+L/R Torso (rear)                  5
+L/R Arm     12           22
+L/R Leg     16           31
+================================================================================
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+HAG-20                                       RA        4         6        10.00
+HAG-20                                       LA        4         6        10.00
+ER PPC                                       CT        15        2         6.00
+@HAG-20 (6)                                  RA        -         1         1.00
+@HAG-20 (12)                                 RT        -         2         2.00
+@HAG-20 (12)                                 LT        -         2         2.00
+Free Critical Slots: 23
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      7    Points: 22
+4          4       4       4       0      3     0   Structure:  6
+Special Abilities: CASE, SRCH, ES, SEAL, SOA, FLK 3/2/2
+Fluff to come. But its the wolverines take.
+User Reviews
+1/11/2014
+Divine Dragoon
+Don Talking from experience on my part I to like to make my machines run a tad hot or other design flaws (either in fluff or the design itself) so I can forgive the heat problem.
+as to the main weapons, I just don't get that Marauder feel.
+1/11/2014
+boomboom517
+To a certain extent they will certainly need heat management.
+1/10/2014
+Donteras
+Are all of your designs going to run hot?
+1/10/2014
+Ice Hellion
+It lacks a bit of the diversity provided to the Marauder by its original weapon package but it is an interesting reverse of its original paradigm with the main guns being ammo fed.

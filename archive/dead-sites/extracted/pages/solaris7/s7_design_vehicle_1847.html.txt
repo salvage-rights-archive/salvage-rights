@@ -1,0 +1,1350 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=1847
+WAYBACK CAPTURE: 20101014235619
+FILE: pages/solaris7/s7_design_vehicle_1847.html
+TITLE: Hecate VTOL
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1847
+WEDNESDAY, OCTOBER 06, 2010
+97 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1847 ]
+Hecate VTOL
+Level: Custom Level 3 / 3050
+Technology: Clan  VTOL
+Tonnage: 25 Tons
+Designer: master arminas
+Armory: Kerensky Cluster Design and Engineering
+Hecate HMV (Heavy Metal Vee) File
+Faction Availability
+Type/Model: |
+Hecate Base |
+Tech: |
+Clan / 3050 |
+Config: |
+V.T.O.L. Omni |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+25 tons |
+Power Plant: |
+210 XL Fusion |
+Cruise Speed: |
+151.2 km/h |
+Maximum Speed: |
+226.8 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+None
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+During the 3030s, the leaders of Clan Goliath Scorpion were in the midst of a major overhaul of existing military equipment within their toumen.   As part of that restoration of martial prowess, select members of the Khan's senior staff turned their attention to the Clan's garrison units.   A proposal in 3032 to outfit these second-line warriors with modern and highly efficient OmniVehicles initially garnered little support from the Khan and his senior advisors.   However, a presentation on Clan Hell's Horses Epona Pursuit Tank--one of the only OmniVehicles in service at the time--by a former Horse's Star Captain now turned Scorpion abtakha persuaded the Khan and his council to allocate resources to the project.
+Difficulties in converting standard Clan vehicles to Omni configurations prompted months of high level negotiations between the Horses and Scorpions in late 3034, resulting in an agreement to jointly develop and share the results of the program.
+Five new OmniVehicles were successfully developed, field tested, and deployed over the course of following decade:   the Hecate Strike VTOL, the Chiron Pursuit Tank, the Artemis Light Tank, the Hera Infantry Carrier, and the Nike Heavy Tank.   Although each was an extraodinary design that epitomized Clan tactical doctrine, the high per-unit cost in resources caused Scorpion leaders to balk at actually fielding these vehicles in second-line units.
+In fact, it was only after the Clan Invasion of the Inner Sphere was halted at Tukayyid in 3052 that the first Scorpion PGC was fully equipped with the new vehicles.   More than a decade later, in 3067, only five PGCs--a third of the Scorpion toumen--had been fully upgraded.
+The Horse's, on the other hand, began immediate production and integration of these vehicles into their own toumen as early as 3037.   By the time of the Great Refusal, all Horse front-line clusters had refitted their vehicle Novas with the new OmniVehicles and well over ninety percent of their second-line and garrison clusters had been fully refitted as well.
+Capabilities:
+The first of the new OmniVehicle line to emerge from factories on Roche and Eden was the 25-ton Hecate class Strike VTOL.   Four tons heavier than the common Clan Donar design, the heavier and more capable Hecate featured the first ever Omni-configurable VTOL weapons platform and incorporated some of the most advanced technologies of the day in its construction.
+Designers used a 210-rate extra-light fusion engine on the Hecate to provide a maximum flight speed of 226.8 kilometers per hour, outpacing any other known VTOL in existence except for the SLDF Nightshade, which matched its speed and mass exactly.   In fact, the Horse and Scorpion designers used the Nightshade as the template upon which they constructed the Hecate, aiming for a highly mobile and agile strike and recon vehicle that could nonetheless carry an impressive weapons payload.
+In comparison to the Donar, the Hecates cruising speed of 151.2 kilometers per hour equalled the older chopper's maximum speed.   The Donar did, however, carry an additional half-ton of ferro-fibrous armor plating for protection.   The two-and-a-half tons allocated for armor aboard the Hecate was sufficient to armor the nose to withstand a direct hit from a Class 20 autocannon--once.   The sides featured half as much armor, but could still absorb the damage from an ER Large Laser, Large Pulse Laser, or Class 10 autocannon without suffering internal damage.   The rear was much less well protected; with just roughly 60% the plating of the right and left sides, while the rotors (like all VTOL craft produced to date) were extremely vulnerable weapons fire.
+That vulnerability was one reason that the design team did not allocate more tonnage to armor protection for the Hecate.   Their decision did give the Omni-VTOL a full nine tons for pod-mounted weapons and equipment, or roughly equal to the ordnance/heat sink package of the Donar.   Unlike the Donar, the Hecate's ground support crew and two-man flight crew (pilot and gunner) could reconfigure the weapons and electronics array for specific mission assignments, resulting in a faster and more effective vehicle well suited to variety of combat and non-combat roles.
+Variants:
+[Editors Note:   The configurations shown below are those predominately used by Clan Goliath Scorpion and all feature the integral targeting computer so beloved by members of that Clan.   Due to the insular nature of Hell's Horses society and their lack of cooperation with the authors of this material, no information on Horse specific configurations was available at the time of publication.]
+The Hecate Prime is armed with twin ER Medium Lasers mounted in the nose, both of which have been tied into a targeting computer for precision targeting.   To the right and left of the two-man in-line armored cockpit are a pair of five-tube LRM launchers, each equipped with Artemis V fire-control systems.   The twin launchers are fed from a single one-ton missile magazine that contains twenty-four missile salvoes.
+Configuration A utilizes an ER Large Laser in the nose for exceptional range and damage capability, with a pair of AP Gauss Rifles set snuggly alongside for additional short-range firepower.   The APGs use a single one-ton ammunition magazine for a total for 40 bursts of fire.   All three weapons are tied into the central targeting computer and fire-control system.
+Configuration B outwardly resembles the Prime, but replaces the twin LRM-5 launchers with SRM-4 units, also equipped with Artemis V and fed from a one-ton missile magazine (25 missile salvoes).   Warriors assigned to the Hecate B are concerned with the loss of long-range weapons, but do acknowledge the devastating strike ability of this design at close ranges.
+The Hecate C is intended for recon and electronic warfare assignments.   The main guns are a pair of ER Medium Lasers (once again tied into an integral targeting computer), with only a single five-tube LRM launcher for support (fed from a one-ton missile magazine giving the Hecate C twenty-four missile salvoes).   Between the forward mounted lasers, the design team incorporated a TAG-system for directing Arrow IV artillery rockets and designated targets, while the main chassis featured both an ECM Suite and a Light Active Probe.
+Configuration D uses a trio of nose-mounted ER Medium Lasers tied into the targeting computer for exceptional and accurate medium-range combat.   The large number of heat sinks this design requires precluded the addition of other weapon systems.
+Configuration E is only rarely seen among the Scorpion toumen, forgoing any direct-fire energy or ballistic weapons in favour of mounting two six-tube Advanced Tactical Missile launchers, both firing forward.   A two-ton missile magazine provides for a total of twenty missile salvoes, normally divided among extended-range munitions and high-explosive munitions.   This combination gives the Hecate E one of the longest ranged weapons in the Clan arsenal combined with the capacity for a brutal short-range barrage.
+Finally, the Hecate F is a general-purpose cargo model.   Utilizing one forward-mounted ER Medium Laser, flanked with a pair of AP Gauss Rifles (fed from a one-ton magazine containing forty bursts of fire), the remaining five tons has been devoted to space for cargo.   While not able to deliver the heaviest payload of cargo on the tactical battlefield, the Hecate F is perhaps the fastest of any dedicated cargo VTOL in known space.
+Deployment
+Fewer than one hundred Hecates have been produced for the Scorpion toumen, owing to the high per-unit cost in both resources and training time.   Among the Horses, however, Hecates can be encountered in nearly every single Cluster--be it front-line, second-line, or garrison.
+The majority of other Clans seem to be content with their Donar VTOLs and have refrained for issuing batchalls for the design--the Star Adders and Blood Spirits being two notable exceptions.   The Adders succeeded on a Trial of Possession in 3044 versus the Horses and have incorporated several dozen Hecates into their own second-line forces as scouts and recon platforms.   The Spirits captured several Adder Hecates during the Burrock Absorption and began producing a nearly identical design within three years, an incident which has only added to the animosity between those two Clans.
+Type/Model: |
+Hecate Base |
+Mass: |
+25 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+15 pts Standard |
+0 |
+2.50 |
+Engine: |
+210 XL Fusion |
+1 |
+4.50 |
+Shielding & Trans Equip: |
+|
+0 |
+2.50 |
+Cruise MP: |
+14 |
+|
+|
+Flank MP: |
+21 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Cockpit & Controls:
+0 |
+1.50 |
+Crew: |
+2 Members |
+0 |
+.00 |
+Rotor Equipment: |
+Main/Tail Rotors |
+0 |
+2.50 |
+Armor Factor: |
+48 pts Ferro-Fibrous |
+1 |
+2.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+3 |
+20 |
+|
+Left / Right Sides: |
+3 |
+10/10 |
+|
+Rear: |
+3 |
+6 |
+|
+Rotor: |
+3 |
+2 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+0 |
+|
+2 |
+16.00 |
+Items & Tons Left: |
+|
+|
+|
+8 |
+9.00 |
+Calculated Factors: |
+Total Cost: |
+3,758,333 C-Bills |
+Battle Value: |
+33 |
+Cost per BV: |
+113,888.89 |
+Weapon Value: |
+0 / 0 (Ratio = .00 / .00) |
+Damage Factors:     |
+SRDmg = 0; MRDmg = 0; LRDmg = 0 |
+BattleForce2: |
+MP: 14V,    Armor/Structure: 0 / 2 |
+|
+Damage PB/M/L: -/-/-,    Overheat: 0 |
+|
+Class: VA,    Point Value: 0 |
+|
+Specials: omni |
+Created with HeavyMetal Vee
+Type/Model: |
+Hecate Config Prime |
+Tech: |
+Clan / 3050 |
+Config: |
+V.T.O.L. Omni |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+25 tons |
+Power Plant: |
+210 XL Fusion |
+Cruise Speed: |
+151.2 km/h |
+Maximum Speed: |
+226.8 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 ER Medium Lasers
+2 LRM 5s w/ Artemis V
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Hecate Config Prime |
+Mass: |
+25 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+15 pts Standard |
+0 |
+2.50 |
+Engine: |
+210 XL Fusion |
+1 |
+4.50 |
+Shielding & Trans Equip: |
+|
+0 |
+2.50 |
+Cruise MP: |
+14 |
+|
+|
+Flank MP: |
+21 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Cockpit & Controls:
+0 |
+1.50 |
+Crew: |
+2 Members |
+0 |
+.00 |
+Rotor Equipment: |
+Main/Tail Rotors |
+0 |
+2.50 |
+Armor Factor: |
+48 pts Ferro-Fibrous |
+1 |
+2.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+3 |
+20 |
+|
+Left / Right Sides: |
+3 |
+10/10 |
+|
+Rear: |
+3 |
+6 |
+|
+Rotor: |
+3 |
+2 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 ER Medium Laser |
+Front |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+Front |
+5 |
+|
+1 |
+1.00 |
+2 LRM 5s w/ Artemis V |
+Front |
+0 |
+24 |
+3 |
+6.00 |
+1 Targeting Computer |
+|
+0 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+10 |
+|
+8 |
+25.00 |
+Items & Tons Left: |
+|
+|
+|
+2 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,775,000 C-Bills |
+Battle Value: |
+2,652 |
+Cost per BV: |
+2,177.6 |
+Weapon Value: |
+339 / 314 (Ratio = .13 / .12) |
+Damage Factors:     |
+SRDmg = 21; MRDmg = 16; LRDmg = 5 |
+BattleForce2: |
+MP: 14V,    Armor/Structure: 0 / 2 |
+|
+Damage PB/M/L: 2/2/1,    Overheat: 0 |
+|
+Class: VA,    Point Value: 27 |
+|
+Specials: omni, if |
+Created with HeavyMetal Vee
+Type/Model: |
+Hecate Config A |
+Tech: |
+Clan / 3050 |
+Config: |
+V.T.O.L. Omni |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+25 tons |
+Power Plant: |
+210 XL Fusion |
+Cruise Speed: |
+151.2 km/h |
+Maximum Speed: |
+226.8 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 ER Large Laser
+2 AP Gausss*
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Hecate Config A |
+Mass: |
+25 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+15 pts Standard |
+0 |
+2.50 |
+Engine: |
+210 XL Fusion |
+1 |
+4.50 |
+Shielding & Trans Equip: |
+|
+0 |
+2.50 |
+Cruise MP: |
+14 |
+|
+|
+Flank MP: |
+21 |
+|
+|
+Heat Sinks: |
+12 Single |
+0 |
+2.00 |
+Cockpit & Controls:
+0 |
+1.50 |
+Crew: |
+2 Members |
+0 |
+.00 |
+Rotor Equipment: |
+Main/Tail Rotors |
+0 |
+2.50 |
+Armor Factor: |
+48 pts Ferro-Fibrous |
+1 |
+2.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+3 |
+20 |
+|
+Left / Right Sides: |
+3 |
+10/10 |
+|
+Rear: |
+3 |
+6 |
+|
+Rotor: |
+3 |
+2 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 ER Large Laser |
+Front |
+12 |
+|
+1 |
+4.00 |
+2 AP Gausss* |
+Front |
+0 |
+40 |
+3 |
+2.00 |
+1 Targeting Computer |
+|
+0 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+12 |
+|
+7 |
+25.00 |
+Items & Tons Left: |
+|
+|
+|
+3 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+4,301,458 C-Bills |
+Battle Value: |
+2,287 |
+Cost per BV: |
+1,880.83 |
+Weapon Value: |
+273 / 273 (Ratio = .12 / .12) |
+Damage Factors:     |
+SRDmg = 15; MRDmg = 10; LRDmg = 6 |
+BattleForce2: |
+MP: 14V,    Armor/Structure: 0 / 2 |
+|
+Damage PB/M/L: 2/2/1,    Overheat: 0 |
+|
+Class: VA,    Point Value: 23 |
+|
+Specials: omni |
+Created with HeavyMetal Vee
+Type/Model: |
+Hecate Config B |
+Tech: |
+Clan / 3050 |
+Config: |
+V.T.O.L. Omni |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+25 tons |
+Power Plant: |
+210 XL Fusion |
+Cruise Speed: |
+151.2 km/h |
+Maximum Speed: |
+226.8 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 ER Medium Lasers
+2 SRM 4s w/ Artemis V
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Hecate Config B |
+Mass: |
+25 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+15 pts Standard |
+0 |
+2.50 |
+Engine: |
+210 XL Fusion |
+1 |
+4.50 |
+Shielding & Trans Equip: |
+|
+0 |
+2.50 |
+Cruise MP: |
+14 |
+|
+|
+Flank MP: |
+21 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Cockpit & Controls:
+0 |
+1.50 |
+Crew: |
+2 Members |
+0 |
+.00 |
+Rotor Equipment: |
+Main/Tail Rotors |
+0 |
+2.50 |
+Armor Factor: |
+48 pts Ferro-Fibrous |
+1 |
+2.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+3 |
+20 |
+|
+Left / Right Sides: |
+3 |
+10/10 |
+|
+Rear: |
+3 |
+6 |
+|
+Rotor: |
+3 |
+2 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 ER Medium Laser |
+Front |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+Front |
+5 |
+|
+1 |
+1.00 |
+2 SRM 4s w/ Artemis V |
+Front |
+0 |
+25 |
+3 |
+6.00 |
+1 Targeting Computer |
+|
+0 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+10 |
+|
+8 |
+25.00 |
+Items & Tons Left: |
+|
+|
+|
+2 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,878,125 C-Bills |
+Battle Value: |
+2,373 |
+Cost per BV: |
+2,477.09 |
+Weapon Value: |
+330 / 307 (Ratio = .14 / .13) |
+Damage Factors:     |
+SRDmg = 24; MRDmg = 11; LRDmg = 1 |
+BattleForce2: |
+MP: 14V,    Armor/Structure: 0 / 2 |
+|
+Damage PB/M/L: 3/3/-,    Overheat: 0 |
+|
+Class: VA,    Point Value: 24 |
+|
+Specials: omni |
+Created with HeavyMetal Vee
+Type/Model: |
+Hecate Config C |
+Tech: |
+Clan / 3050 |
+Config: |
+V.T.O.L. Omni |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+25 tons |
+Power Plant: |
+210 XL Fusion |
+Cruise Speed: |
+151.2 km/h |
+Maximum Speed: |
+226.8 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 ER Medium Lasers
+1 TAG
+1 Light Active Probe
+1 ECM Suite
+1 LRM 5 w/ Artemis V
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Hecate Config C |
+Mass: |
+25 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+15 pts Standard |
+0 |
+2.50 |
+Engine: |
+210 XL Fusion |
+1 |
+4.50 |
+Shielding & Trans Equip: |
+|
+0 |
+2.50 |
+Cruise MP: |
+14 |
+|
+|
+Flank MP: |
+21 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Cockpit & Controls:
+0 |
+1.50 |
+Crew: |
+2 Members |
+0 |
+.00 |
+Rotor Equipment: |
+Main/Tail Rotors |
+0 |
+2.50 |
+Armor Factor: |
+48 pts Ferro-Fibrous |
+1 |
+2.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+3 |
+20 |
+|
+Left / Right Sides: |
+3 |
+10/10 |
+|
+Rear: |
+3 |
+6 |
+|
+Rotor: |
+3 |
+2 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 ER Medium Laser |
+Front |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+Front |
+5 |
+|
+1 |
+1.00 |
+1 TAG |
+Front |
+0 |
+|
+1 |
+1.00 |
+1 Light Active Probe |
+Front |
+0 |
+|
+1 |
+.50 |
+1 ECM Suite |
+Body |
+0 |
+|
+1 |
+1.00 |
+1 LRM 5 w/ Artemis V |
+Front |
+0 |
+24 |
+2 |
+3.50 |
+1 Targeting Computer |
+|
+0 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+10 |
+|
+10 |
+25.00 |
+Items & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,050,000 C-Bills |
+Battle Value: |
+2,276 |
+Cost per BV: |
+2,658.17 |
+Weapon Value: |
+286 / 273 (Ratio = .13 / .12) |
+Damage Factors:     |
+SRDmg = 17; MRDmg = 13; LRDmg = 3 |
+BattleForce2: |
+MP: 14V,    Armor/Structure: 0 / 2 |
+|
+Damage PB/M/L: 2/2/-,    Overheat: 0 |
+|
+Class: VA,    Point Value: 23 |
+|
+Specials: omni, ecm, tag, prb |
+Created with HeavyMetal Vee
+Type/Model: |
+Hecate Config D |
+Tech: |
+Clan / 3050 |
+Config: |
+V.T.O.L. Omni |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+25 tons |
+Power Plant: |
+210 XL Fusion |
+Cruise Speed: |
+151.2 km/h |
+Maximum Speed: |
+226.8 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+3 ER Medium Lasers
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Hecate Config D |
+Mass: |
+25 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+15 pts Standard |
+0 |
+2.50 |
+Engine: |
+210 XL Fusion |
+1 |
+4.50 |
+Shielding & Trans Equip: |
+|
+0 |
+2.50 |
+Cruise MP: |
+14 |
+|
+|
+Flank MP: |
+21 |
+|
+|
+Heat Sinks: |
+15 Single |
+0 |
+5.00 |
+Cockpit & Controls:
+0 |
+1.50 |
+Crew: |
+2 Members |
+0 |
+.00 |
+Rotor Equipment: |
+Main/Tail Rotors |
+0 |
+2.50 |
+Armor Factor: |
+48 pts Ferro-Fibrous |
+1 |
+2.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+3 |
+20 |
+|
+Left / Right Sides: |
+3 |
+10/10 |
+|
+Rear: |
+3 |
+6 |
+|
+Rotor: |
+3 |
+2 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 ER Medium Laser |
+Front |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+Front |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+Front |
+5 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+|
+0 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+15 |
+|
+6 |
+25.00 |
+Items & Tons Left: |
+|
+|
+|
+4 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+4,354,167 C-Bills |
+Battle Value: |
+2,522 |
+Cost per BV: |
+1,726.47 |
+Weapon Value: |
+348 / 348 (Ratio = .14 / .14) |
+Damage Factors:     |
+SRDmg = 20; MRDmg = 14; LRDmg = 2 |
+BattleForce2: |
+MP: 14V,    Armor/Structure: 0 / 2 |
+|
+Damage PB/M/L: 2/2/-,    Overheat: 0 |
+|
+Class: VA,    Point Value: 25 |
+|
+Specials: omni |
+Created with HeavyMetal Vee
+Type/Model: |
+Hecate Config E |
+Tech: |
+Clan / 3050 |
+Config: |
+V.T.O.L. Omni |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+25 tons |
+Power Plant: |
+210 XL Fusion |
+Cruise Speed: |
+151.2 km/h |
+Maximum Speed: |
+226.8 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 Adv. Tact. Msl. 6s
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Hecate Config E |
+Mass: |
+25 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+15 pts Standard |
+0 |
+2.50 |
+Engine: |
+210 XL Fusion |
+1 |
+4.50 |
+Shielding & Trans Equip: |
+|
+0 |
+2.50 |
+Cruise MP: |
+14 |
+|
+|
+Flank MP: |
+21 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Cockpit & Controls:
+0 |
+1.50 |
+Crew: |
+2 Members |
+0 |
+.00 |
+Rotor Equipment: |
+Main/Tail Rotors |
+0 |
+2.50 |
+Armor Factor: |
+48 pts Ferro-Fibrous |
+1 |
+2.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+3 |
+20 |
+|
+Left / Right Sides: |
+3 |
+10/10 |
+|
+Rear: |
+3 |
+6 |
+|
+Rotor: |
+3 |
+2 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+2 Adv. Tact. Msl. 6s |
+Front |
+0 |
+20 |
+3 |
+9.00 |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+0 |
+|
+5 |
+25.00 |
+Items & Tons Left: |
+|
+|
+|
+5 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+4,675,000 C-Bills |
+Battle Value: |
+1,710 |
+Cost per BV: |
+2,733.92 |
+Weapon Value: |
+161 / 161 (Ratio = .09 / .09) |
+Damage Factors:     |
+SRDmg = 11; MRDmg = 9; LRDmg = 1 |
+BattleForce2: |
+MP: 14V,    Armor/Structure: 0 / 2 |
+|
+Damage PB/M/L: 3/2/1,    Overheat: 0 |
+|
+Class: VA,    Point Value: 17 |
+|
+Specials: omni |
+Created with HeavyMetal Vee
+Type/Model: |
+Hecate Config F |
+Tech: |
+Clan / 3050 |
+Config: |
+V.T.O.L. Omni |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+25 tons |
+Power Plant: |
+210 XL Fusion |
+Cruise Speed: |
+151.2 km/h |
+Maximum Speed: |
+226.8 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 ER Medium Laser
+2 AP Gausss*
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Hecate Config F |
+Mass: |
+25 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+15 pts Standard |
+0 |
+2.50 |
+Engine: |
+210 XL Fusion |
+1 |
+4.50 |
+Shielding & Trans Equip: |
+|
+0 |
+2.50 |
+Cruise MP: |
+14 |
+|
+|
+Flank MP: |
+21 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Cockpit & Controls:
+0 |
+1.50 |
+Crew: |
+2 Members |
+0 |
+.00 |
+Rotor Equipment: |
+Main/Tail Rotors |
+0 |
+2.50 |
+Armor Factor: |
+48 pts Ferro-Fibrous |
+1 |
+2.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+3 |
+20 |
+|
+Left / Right Sides: |
+3 |
+10/10 |
+|
+Rear: |
+3 |
+6 |
+|
+Rotor: |
+3 |
+2 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 ER Medium Laser |
+Front |
+5 |
+|
+1 |
+1.00 |
+2 AP Gausss* |
+Front |
+0 |
+40 |
+3 |
+2.00 |
+1 Targeting Computer |
+|
+0 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+Cargo Bay Capacity |
+Body |
+0 |
+|
+1 |
+5.00 |
+TOTALS: |
+|
+5 |
+|
+8 |
+25.00 |
+Items & Tons Left: |
+|
+|
+|
+2 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+4,017,292 C-Bills |
+Battle Value: |
+1,205 |
+Cost per BV: |
+3,333.85 |
+Weapon Value: |
+182 / 182 (Ratio = .15 / .15) |
+Damage Factors:     |
+SRDmg = 12; MRDmg = 6; LRDmg = 1 |
+BattleForce2: |
+MP: 14V,    Armor/Structure: 0 / 2 |
+|
+Damage PB/M/L: 1/1/-,    Overheat: 0 |
+|
+Class: VA,    Point Value: 12 |
+|
+Specials: omni, tran5 |
+Created with HeavyMetal Vee
+User Reviews
+10/8/2010
+Lycaon
+I love the idea, and the design is pretty good too.
+From a fluff stand point I'de like to see it developed with a standard fusion engine. Even the Epona follows that guideline. They are just so fragile its hard to justify the cost being that it could be taken out of action with a single LBX pellet fairly easy.
+10/8/2010
+jadedtoxicpixie
+That must be the highest BV to tonnage ratio I've ever seen! And on a vehicle to boot :S
+Nice stuff, fluff and stats wise.
+10/7/2010
+Donteras
+Omnichopper. I like it.

@@ -1,0 +1,239 @@
+SOURCE: http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1160
+WAYBACK CAPTURE: 20071013074030
+FILE: pages/solaris7/s7_design_vehicle_1160.html
+TITLE: McDonnel Landing Craft LCAC-24A
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1160
+SUNDAY, DECEMBER 03, 2006
+98 DOWNLOADS
+McDonnel Landing Craft LCAC-24A |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Hover |
+Tonnage: |
+50 Tons |
+Designer: |
+Kit |
+Armory: |
+Custom Naval TRO |
+|
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+|
+BATTLEROM IMAGE MAY 9, 2750 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+McDonnel Landing Craft LCAC-24A
+VEHICLE CONSTRUCTION REPORT
+Vehicle: |
+McDonnel Landing Craft LCAC-24A |
+Tech Base: |
+Inner Sphere - Level 1 |
+Chassis Design: |
+Hovercraft |
+Vehicle Mass: |
+50 tons |
+|
+Engine: |
+165 GM Fusion |
+Vehicle Movement: |
+Cruise Speed: |
+86.4 km/h |
+Flank Speed: |
+129.6 km/h |
+Armour Type: |
+Maximillian Standard |
+Armament:
+2x Unknown Cargo Bay
+2x Telos SRM 4
+Manufacturer:    (Unknown)
+Location:    Terra
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+OVERVIEW:
+The McDonnel Landing Craft was developed on Terra as one of the
+'Landing Craft: Air Cushion' (LCAC) vehicles. Also known as "Over the
+Beach" craft, these types of landing craft were very importaint to
+military forces attempting to make a naval landing since they were able
+to access more than 70% of Terra's coastlines when compaired to the
+15% available to conventional landing craft.
+A breakthrough at the time, the LCAC-24 made use of fusion
+technology and had an impressive payload for its day. Coupled with
+its high top speed, the McDonnel was ideal for landing assault forces
+quickly on a beach before defending forces could react.
+CAPABILITITES:
+The primary feature of the McDonnel Landing Craft is its top speed of
+~130 km/h, which let it swiftly close in on a landing site to drop off its
+payload before withdrawing. Because the design uses hover
+technology it is also able to successfully get around many traditional
+costal defenses at the time, most notably mines and obstructions
+placed in the water.
+An impressive payload of 15 tons ment it could carry many tanks of its
+era, or many smaller vehicles. With the LCAC-24's high speed it could
+generally make several landings during the same operation, and do so
+quickly enough to ensure the defenders were overwhelmed. Later on
+during a landing the McDonnel's would supply the beach head and
+continue to supply reenforcements for the landing.
+Because it was assumed that the LCAC-24 would be making its
+landings under fire it was provided with a full 6.5 tons of armor to
+protect its hull and cargo. Additionally it was provided with a pair of
+short range missile racks mounted into the front, allowing it to provide
+its own covering fire for loading and unloading operations. Although
+its skirt was always vunerable to enemy fire, normally it could make a
+landing before the enemy realized what was happening and withdraw
+before taking too much dammage.
+DEPLOYMENT:
+The McDonnel was the landing craft of choise for many years due to
+its high speed and impressive payload capacity. Typically early on the
+landings would be run with McDonnel's configured to carry large
+numbers of infantry (see variants) which would clear the landing area
+for heavier assets. Often this would be done using one or two
+McDonnel's as cover since they were unlikely to set off any land
+mines planted and could clear most obstructions if needed.
+Later stages would see McDonnel's carrying tanks or other vehicles to
+further improve the hold on the landing area. These armored vehicles
+could range from standard treaded tanks and APC's to specalty
+vehicles designed to further clear out obstructions on the landing area.
+Even with a beach head established the work of the McDonnel
+Landing Craft was not finished. They would be called on to supply the
+landing until a port could be secured or made, and to deliver more
+troops to the landing site so that friendly forces could advance inland
+to prevent being overrun when their foes reacted to the landing.
+The LCAC-24A was eventually phased out as sea power became less
+decisive in conflicts on Terra.
+VARIANTS:
+The LCAC-24A typically could have its cargo bay easily converted to
+be suitable for carrying infantry. This was accomplished through the
+use of floor pannels that could be removed, revealing attachment
+points for (primiarly) seats. Typically conversion to be suitable for
+carrying troops took 4-6 hours per craft.
+Type/Model: |
+McDonnel Landing Craft LCAC-24A |
+Mass: |
+50 tons |
+Vehicle Details: |
+|
+Crits |
+Mass |
+Internal Structure: |
+20 |
+0 |
+5 |
+Engine: |
+165 Fusion |
+0 |
+10 |
+Engine Shielding: |
+|
+0 |
+3.5 |
+Cruise: |
+8 MP |
+|
+|
+Flank: |
+12 MP |
+|
+|
+Heat Sinks: |
+10 |
+0 |
+0 |
+Cockpit and Controls: |
+|
+0 |
+2.5 |
+Vehicle Crew: |
+4 |
+0 |
+0 |
+|
+|
+|
+|
+Armor: |
+104 points Standard |
+0 |
+6.5 |
+|
+|
+I.S |
+Armor |
+|
+Front: |
+5 |
+30 |
+|
+Left / Right: |
+5 / 5 |
+25 / 25 |
+|
+Rear: |
+5 |
+24 |
+Weapons and Equipment: |
+Loc |
+Heat |
+Shots |
+Slots |
+Mass |
+1 Cargo Bay |
+Body |
+0 |
+N/A |
+1 |
+10 |
+1 Cargo Bay |
+Body |
+0 |
+N/A |
+1 |
+5 |
+2 SRM 4 |
+Front |
+0 |
+50 |
+3 |
+6 |
+|
+|
+|
+|
+|
+|
+Crits and Tons Left: |
+|
+|
+|
+10 |
+0 |
+Vehicle Cost: |
+1,928,000 C-Bills
+Battle Value: |
+262 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Kit |
+0 |
+12/4/2006 |
+|
+Just a comment. 2 Cargo Bays is a side effect of the software I was using to make this. They really are the same bay, I just didn't feel like taking the time to edit the nice looking HTML formating it gives me. |
+Orochi Cavalcanti |
+4 |
+12/4/2006 |
+12/8/2006 |
+I like the idea, although I would change it a bit:
+Firstly, this kind of vehicle is secondary and expendable, even during Star League Era I would prefer to use an ICE into it (this almost halves the cost).
+The 8/12 speed is good, it allows to carry up to 65 Ton tanks at a reasonable half speed ... but why did you used 2 Cargo Bays ? <Updated: as I suspected, it was a software idiosyncrasy :->
+The design will have few opportunities to use 25 salves of SRM, 12 salves (one ton of ammo) would be sufficient and the Ton used elsewhere.
+Good fluff ... |
+|

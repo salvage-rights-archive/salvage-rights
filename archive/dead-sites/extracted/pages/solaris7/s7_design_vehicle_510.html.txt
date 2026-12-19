@@ -1,0 +1,137 @@
+SOURCE: http://solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=510
+WAYBACK CAPTURE: 20050214173424
+FILE: pages/solaris7/s7_design_vehicle_510.html
+TITLE: Jayhawk Attack Helicopter 1st
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #510
+MONDAY, JANUARY 17, 2005
+45 DOWNLOADS
+Jayhawk Attack Helicopter 1st |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere VTOL |
+Tonnage: |
+30 Tons |
+Designer: |
+Undertaker |
+Armory: |
+Portland Aerospace Research Technologies Inc. |
+Jayhawk Attack Helicopter HMV (Heavy Metal Vee) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE AUGUST 18, 3027 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+BattleTech Vehicle Technical Readout
+VALIDATED
+Type/Model: Jayhawk Attack Helicopter(CRR)
+Tech: Inner Sphere / 3027
+Config: V.T.O.L.
+Rules: Level 1, Standard design
+Mass: 30 tons
+Power Plant: 70 Various Fusion
+Cruise Speed: 75.6 km/h
+Maximum Speed: 118.8 km/h
+Armor Type: Basic Metal Plate Standard
+Armament:
+1 Parti-Kill Heavy Cannon PPC
+2 Federated 5-Shot LRM 5s
+Manufacturer: Portland Aerospace Research Technologies Inc./Portland
+Location: Portland/Periphery
+Communications System: ComStar Equipment
+Targeting & Tracking System: PART Inc. B90 Snooper (Portland/Periphery)
+------------------------------------------------------------------------------
+==Overview:==
+-15 years after the introduction of their 20-ton Gadfly and it's surprising
+popularity, especially amongst para-military and police force's, PART Inc.
+introduced their 30-ton Jayhawk Attack helicopter on 11 May, 3027.
+-Though not the fastest of it's kind the Jayhawk carries a decent payload with
+it's nose mounted ppc and two side mounted 5-tube lrm's. PART Inc. helped to
+insure the Jayhawk's combat survival by protecting it with no less than
+6.5-tons of armor. As a matter of fact one of their most successful
+advertisement's was where they claimed that the Jayhawk could take a ppc blast
+on either side, with the exception of the main and tail rotor's of course, and
+survive. Later, during the Clan Invasion, Jayhawk crew's were very delighted
+to find out that the Jayhawk's armor could also stop a hit from a Clan ER ppc
+as well.
+-Another point about the Jayhawk that seemed to sway clients into purchasing
+the design was the Jayhawk's communications system which was ComStar's basic
+communications suite. Nothing fancy but the design was rugged, had good range,
+and it automatically encrypted any transmission sent out. And what surprised
+most even more than that was the fact that ComStar even went so far as to
+allow PART Inc. to provide a users manual for each and every one of their comm
+suite's put into a Jayhawk.
+==Capabilities:==
+-While not the fastest the Jayhawk's armament makes it a decidedly deadly
+opponent to dismisss as it has the longest engagement capability, with the
+exception of the Yellow Jacket, of any standard production helicopter.
+-With it's excellent maneuverability the Jayhawk is excellent for use against
+advancing 'Mech and armor forces as a good pilot can take advantage of
+surrounding terrain to make 'pop-up' attacks where the pilot pops up from
+behind cover long enough to take a shot with either the ppc or twin LRM-5's,
+or both, and then ducks back behind cover to then move to another position to
+take another shot.
+==Deployment==
+A surprising number of Jayhawk's were sold to all the Great Houses with a
+decent sized number also going to some of the more capable merc unit's.
+Surprisingly the Draconis Combine brought the highest number of Jayhawk's,
+often teaming up Jayhawk squadron's with light 'Mech companies which would
+work in tandem utilizing both group's tactical manueverability to utmost
+advantage.
+--------------------------------------------------------
+Type/Model: Jayhawk Attack Helicopter(CRR)
+Mass: 30 tons
+Equipment: Items Mass
+Int. Struct.: 15 pts Standard 0 3.00
+Engine: 70 Fusion 0 2.00
+Shielding & Transmission Equipment: 0 1.00
+Cruise MP: 7
+Flank MP: 11
+Heat Sinks: 10 Single 0 .00
+Cockpit & Controls: 0 1.50
+Crew: 2 Members 0 .00
+Rotor Equipment: Main/Tail Rotors 0 3.00
+Armor Factor: 104 pts Standard 0 6.50
+Internal Armor
+Structure Value
+Front: 3 27
+Left / Right Sides: 3 25/25
+Rear: 3 25
+Rotor: 3 2
+Weapons and Equipment Loc Heat Ammo Items Mass
+--------------------------------------------------------
+1 PPC Front 10 1 7.00
+1 LRM 5 Right 0 24 2 3.00
+1 LRM 5 Left 0 24 1 3.00
+--------------------------------------------------------
+TOTALS: 10 4 30.00
+Items & Tons Left: 7 .00
+Calculated Factors:
+Total Cost: 1,380,000 C-Bills
+Battle Value: 982
+Cost per BV: 1,405.3
+Weapon Value: 386 / 386 (Ratio = .39 / .39)
+Damage Factors: SRDmg = 12; MRDmg = 11; LRDmg = 5
+BattleForce2: MP: 7V, Armor/Structure: 0 / 4
+Damage PB/M/L: 1/2/2, Overheat: 0
+Class: VA; Point Value: 10
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Modok |
+4 |
+1/21/2005 |
+|
+nice level 1 design, resonable fast and a powerful weapons suite. |
+|

@@ -1,0 +1,357 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8910
+WAYBACK CAPTURE: 20071014094238
+FILE: pages/solaris7/s7_design_battlemech_8910.html
+TITLE: Warhammer W6 E-1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8910
+SATURDAY, SEPTEMBER 08, 2007
+UPDATE: 9/13/2007
+68 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8910]
+|
+Warhammer W6 E-1 |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+70 Tons |
+Designer: |
+TechWarrior |
+Armory: |
+Skilpadde Armory Inc. |
+|
+Faction Availability |
+|
+Outworlds Alliance |
+Periphery |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE APRIL 7, 2768 |
+** FOR MI2 USE ONLY ** |
+|
+|
+Type/Model:
+|
+Warhammer WHM-6R
+|
+Tech:
+|
+Inner Sphere / 3025
+|
+Config:
+|
+Biped BattleMech
+|
+Rules:
+|
+Level 2, Standard design
+|
+|
+|
+Mass:
+|
+70 tons
+|
+Chassis:
+|
+StarCorp 100 Standard
+|
+Power Plant:
+|
+280 VOX Fusion
+|
+Walking Speed:
+|
+43.2 km/h
+|
+Maximum Speed:
+|
+64.8 km/h
+|
+Jump Jets:
+|
+None
+|
+Jump Capacity:
+|
+0 meters
+|
+Armor Type:
+|
+Ferro-Fibrous
+|
+Armament:
+1 LBX 10-AC
+1 Small Laser
+3 Martell Medium Pulse Lasers
+2 Magna Small Pulse Lasers
+1 Guardian ECM Suite
+Manufacturer:    StarCorps Industries
+Communications System:    O/P 3000 COMSET
+Targeting & Tracking System: Skyhunter IV
+Overview:
+Skilpadde Armory Inc. was given four new WH-6R Warhammer's for testing. New weapons systems, Armor, Chassis, Communication System, and Targeting Computers where included. In the interest of secrecy as ComStar was not an arms supplier the Mechs were brought in as Industrial Mechs and attachments. It is believed this didn't fool the Star League Customs agents but was still allowed to pass to the planet Ferris.
+Negotiations with planets in the Outworlds Alliance were always a touchy subject with the Star League. The Star League had very good relations with several planets within the area of Ferris. These planets were in constant conflict with the policies of the central government of Alpheratz. They were also the up and coming power in this section of space in the Outworlds Alliance especially Praxton, Baligora, and Ferris. Tellman IV had been the planet of choice until it was invaded and a third of the planet put to ruins. Tellman IV was on good terms with Praxton, and Ferris but wanted nothing to do with the Star League though it did realize it had little choice in the matter.
+Ferris had gained their trust by shipping them older Mechs such as Stinger RF-1 and the Griffin A-1 as they were replaced with newer models. Also Ferris had been first to send food stuffs and medical personnel once the invaders had been defeated.
+This model Warhammer if passing it trials would be sold to the Tellman IV armed forces once Ferris armed forces had been sufficiently supplied. If it was determined that this Mech was not what was needed on Ferris the four proto types would be sold to Tellman IV armed forces, they were offering cold hard C-Bills for all the Mechs they could get from Skilpadde Armory and Ferris was always in need of C-Bills.
+Capabilities:
+With the new LB 10 - X, Medium and Small Pulse Laser technology that came with these Mechs it was believed that these would be excellent weapons for close combat especially if necessary in city fighting. On one continent that was mainly high rolling hills it was found that with the new ECM technology this Model became especially dangerous as it could get within firing range a large amount of the time.
+Coupled with another WH-6 model with PPC's they became very powerful hunter killer teams. Add a Mongoose or two to the mix just made them that much more dangerous.
+Stories had been told of how Mechwarriors were know to avoid combat at often as possible with Warhammer's. If nothing else it is believed that by being able to field the Warhammer in any variant would have a psychological advantage to those who could.
+Battle History:
+This model has not been dispatched to any pirate incursions as it is still being tested.
+Variants:
+There are no other variants with the technology installed in this model at this time.
+Notable MechWarriors:
+Brendon Corbett is Master Mechwarrior for Skilpadde Armory Inc.
+Type/Model:
+|
+Warhammer WHM 6-E1
+|
+Mass:
+|
+70 tons
+|
+Equipment:
+|
+|
+Crits
+|
+Mass
+|
+Internal Structure:
+|
+|
+0
+|
+14.00
+|
+Engine:
+|
+Nissan 280
+|
+6
+|
+16.00
+|
+Walking MP:
+|
+4
+|
+|
+|
+Running MP:
+|
+6
+|
+|
+|
+Jumping MP:
+|
+0
+|
+|
+|
+Heat Sinks:
+|
+10 Double
+|
+0
+|
+0.00
+|
+Gyro:
+|
+|
+3
+|
+3.00
+|
+Cockpit, Life Support, Sensors:
+|
+3
+|
+3.00
+|
+Armor Factor:
+|
+217 pts Standard
+|
+0
+|
+12.5
+|
+|
+|
+Internal
+|
+Armor
+|
+|
+|
+Structure
+|
+Value
+|
+|
+Head:
+|
+3
+|
+9
+|
+|
+Center Torso:
+|
+22
+|
+33
+|
+|
+Center Torso (Rear):
+|
+11
+|
+22
+|
+|
+L/R Side Torso:
+|
+15
+|
+23/23
+|
+|
+L/R Side Torso (Rear):
+|
+11
+|
+15/15
+|
+|
+L/R Arm:
+|
+11
+|
+22/22
+|
+|
+L/R Leg:
+|
+15
+|
+30/30
+|
+Weapons & Equipment:
+|
+Loc
+|
+Crits
+|
+Mass
+|
+1 LBX 10 AC
+|
+RA
+|
+3
+|
+11.00
+|
+3 Medium Pulse Laser’s
+|
+LA
+|
+3
+|
+6.00
+|
+2 Tons LBX 10-X Ammo with Case
+|
+RT
+|
+3
+|
+2.00
+|
+(Ammo Loc: 1 RT)
+|
+2 /Small Pulse Laser
+|
+CT
+|
+1
+|
+2.00
+|
+1 Small Laser
+|
+RT
+|
+|
+0.50
+|
+1 Guardian ECM Suite
+|
+LT
+|
+2
+|
+1.50
+|
+1 Targeting Computer
+|
+LT
+|
+|
+5.00
+|
+Calculated Factors:
+|
+Total Cost:
+|
+6,750,134 C-Bills
+|
+Battle Value:
+|
+1322
+|
+Weapon Value:
+|
+BV: 403 Cost 836,000.00
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/12/2007 |
+|
+I am not going to complain about the lack of twin PPC but the lack of twin weapons in the arms (this is what the Warhammer really is).
+Also, Targeting Computer was not available for the Inner Sphere before 3060-3067 and ComStar did not exist prior to the collapse of the Star League.
+Now back to the 'Mech: its lack of long range weapons (it has the LB10-X but that is all) is worrying and its lack of jump jets could give it troubles in the urban setting.
+I cannot decide what to do with that 'Mech. It is not bad but it lacks a little something. |
+Prince of Darkness |
+0 |
+9/9/2007 |
+|
+Well, I'll whine about not having PPC's...you also said this is level 1...but the TC, LBX, FF armor, ECM, Pulse, and DHS are level 2; I doubt the Outworlds alliance could get thatkind of stuff. Other than that, I like it...but the lack of any long-ranged firepower worries me. |
+TechWarrior |
+0 |
+9/9/2007 |
+9/13/2007 |
+I stand corrected on both ComStar and the targeting computer. Last was a misunderstanding on my part. ComStar dates no excuse. Both have been corrected. |
+Ironraven |
+0 |
+9/8/2007 |
+9/8/2007 |
+Very different. Interesting weapons fit, it feels very urban to me. I think you've undersized your cannon though. But I'm not sure about where you placed in the timeline.
+Oh, and people are going to whine becuase it isn't twin PPCs. I'm not one of them. :) |
+|

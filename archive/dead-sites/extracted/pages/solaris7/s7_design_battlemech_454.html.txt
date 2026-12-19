@@ -1,0 +1,193 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=454
+WAYBACK CAPTURE: 20050825185417
+FILE: pages/solaris7/s7_design_battlemech_454.html
+TITLE: Challenger CLGR-21
+
+Challenger - CLGR-21 : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #454
+FRIDAY, JUNE 18, 2004
+UPDATE: 10/30/2004
+74 DOWNLOADS
+Challenger CLGR-21 |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+80 Tons |
+Designer: |
+Cypher Himura |
+Armory: |
+Apharmd Industries |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE NOVEMBER 26, 3062 |
+** FOR LOKI USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 240 |
+11.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+9 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+4 |
+15.5 |
+Head |
+3 |
+9 |
+Center Torso |
+25 |
+38/12 |
+L/R Torso |
+17 |
+26/8 |
+L/R Arm |
+13 |
+26 |
+L/R Leg |
+17 |
+34 |
+|
+Standard |
+Battle Value: |
+1534 |
+|
+C-Bill Cost: |
+8,697,600 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+4 |
+ER Small Laser |
+LA |
+4 |
+2 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+1 |
+LB 10-X AC |
+LT |
+6 |
+11 |
+2 |
+Ammo (LB 10-X AC) 10 |
+LT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+C3 Slave |
+H |
+1 |
+1 |
+1 |
+LB 10-X AC |
+RT |
+6 |
+11 |
+2 |
+Ammo (LB 10-X AC) 10 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+LB 10-X AC |
+RA |
+6 |
+11 |
+2 |
+Ammo (LB 10-X AC) 10 |
+RA |
+2 |
+2 |
+|
+Totals |
+|
+48 |
+43 |
+|
+Overview: |
+The AWS-8Q Awesome is one of the most feared vehicles on the battlefields of the Succession Wars. First built in 2665 by the Technicron Manufacturing Conglomerate under license from the Star League, it soon became a popular assault 'Mech in many regimental assault lances. Based on the design of the STR-2C Striker, the original assault 'Mech, the Awesome soon superseded that aging vehicle as the main heavy assault 'Mech in almost all the Successor States. The STR-2C Striker is almost never seen in front-line 'Mech regiments today.
+The Awesome is widely used as an initial penetration assault vehicle. Massed Awesome assault lances are sent to destroy a point in the enemy defenses, allowing units that follow to exploit the breach. The Awesome is also used in many defensive situations, where it is usually responsible for the most threatened or important areas of a perimeter.
+In 3062 when the revolutionary rotary autocannon first appeared. Apharmd Industries seized the opportunity to incorporate the RAC into many of its products but realised that instead of constantly producing new RAC based products, surely there had to be a current machine that was capable of mounting the new autocannon and yet be as tough as nails. With that, they looked to the Awesome for inspiration and the Challenger was born.
+|
+Capabilities: |
+Deciding on the use of a light but bulky Techicron Type H Endo Steel chassis from a AWS-9Q, the design crew elected to use the General Motors 240 rated fusion engine from the Hellcat and Manticore, to power the Challenger at a respectable 32 kph.
+The Federated Hunter Mk II TTS and Achernar Electronics HID-21, were sourced onworld to cut production costs and transport time. the crew, however, had decided to add a C3 slave after much thought. Since the HID-21 was not meant to support a addional C3s module, the HID-23 w C3S module had to be developed at extra cost to complete the electronics suite.
+3 Mydron Excel LB-10X autocannoms form the primary capability of the Challenger. Capable of using cluster rounds, the Challenger is able to send a deadly hail of submunitions that is able to serious damage the delicate control surfaces of aricraft or sand off armor from 'Mechs or vehicles . 4 Diverse Optics Sunbeam ER small lasers are mounted on the left arm as a afterthought. Instead of having four holes on the limb, the Challenger sports six holes. The bottom two holes are not laser ports. Rather, they are hookup points for coolant hoses so that excess heat can be purged by cooler trucks.
+CASE panels in the left and right torsos protect the sturdy mech from the highly explosive ammo while a C3S module allows it to share targetting data with other units.
+|
+Configuration / Variants: |
+The CLGR-19, replaces the Mybron Excel autocannons with 3 Dagger Dart Rotary autocannons with 3 tons of ammo per autocannon. |
+Battle History: |
+None as of this time |
+Deployment: |
+Currently, the Challenger is being distributed slowly due to the relative new-ness of the RAC. Once the RAC line on New Avalon is fully online, the distribution rate is expected to increase. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Warhawk |
+0 |
+6/18/2004 |
+|
+Just as nasty as the variant mounting the Rotaries, but even nastier with lots of cluster rounds. Nice bit of fluff about the extra set of holes on the arm, sounds a lot like the entry for the Orion. Good job. |
+Ice Hellion |
+0 |
+6/18/2004 |
+|
+This is really a nice variation on the concept of the assault fire platform (not using rotary but lots of clusters ammo, a welcome change).
+The only drawback I see is the use of ER SL. I do not understand the use of so many of them. Anyway, if you like them, just go ahead. |
+|

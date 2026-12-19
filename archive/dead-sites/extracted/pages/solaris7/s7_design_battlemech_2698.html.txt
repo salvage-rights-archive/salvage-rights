@@ -1,0 +1,587 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2698
+WAYBACK CAPTURE: 20071013230030
+FILE: pages/solaris7/s7_design_battlemech_2698.html
+TITLE: Guerilla GRL-1A
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2698
+SUNDAY, JANUARY 16, 2005
+UPDATE: 1/17/2005
+202 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2698]
+|
+Guerilla GRL-1A |
+Level: |
+Custom Level 3 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+65 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Liao |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JULY 14, 3060 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 260 |
+7T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+4 MP |
+Double Heat Sinks: |
+12 [24] |
+2T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Industrial Frame |
+Stealth |
+Tons |
+13 |
+13 |
+Head |
+3 |
+9 |
+Center Torso |
+21 |
+27/12 |
+L/R Torso |
+15 |
+20/10 |
+L/R Arm |
+10 |
+20 |
+L/R Leg |
+15 |
+30 |
+|
+GRL-1A |
+Battle Value: |
+1236 |
+|
+C-Bill Cost: |
+12,753,868 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Jump Jet |
+CT |
+2 |
+2 |
+4 |
+Cargo |
+RT |
+4 |
+4 |
+1 |
+Diverse Optics ER Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Firmir LaserLite Small Laser |
+RT |
+1 |
+.5 |
+1 |
+Jump Jet |
+RT |
+1 |
+1 |
+4 |
+Cargo |
+LT |
+4 |
+4 |
+1 |
+Diverse Optics ER Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Firmir LaserLite Small Laser |
+LT |
+1 |
+.5 |
+1 |
+Jump Jet |
+LT |
+1 |
+1 |
+1 |
+Martell ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+Apple Churchill Guardian ECM Suite |
+RA |
+2 |
+1.5 |
+1 |
+Double Heat Sink |
+RA |
+3 |
+1 |
+1 |
+Lower Arm and Hand Actuators |
+LA |
+2 |
+0 |
+1 |
+Apple Churchill Guardian ECM Suite |
+LA |
+2 |
+1.5 |
+1 |
+Hotshot Flamer |
+LA |
+1 |
+1 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+|
+Totals |
+|
+40 |
+24 |
+|
+Overview: |
+The Gorilla Heavy Loader, industrial 'Mech was
+developed over 300 years ago to aid in the construction of large buildings and military bases.
+This 'Mech's role changed during the First Succession War, from construction, to salvage
+retrieval. As 'Mech resources diminished through the First and Second Succession Wars, the few
+Gorillas that avoided being stripped down, fell into obscurity.
+This 'Mech came back into the spotlight during the Fourth Succession War, when Zhang-si
+Richard Xiong, of the Warrior House, Lu Sann, confiscated a pair of the rare industrial 'Mechs
+from a nearby construction site. He used them to ferry infantry forces into the overrun capital
+city of Terra Firma and secure Duchess Yin Mai and her family from their homes as the planet
+fell to the Davian Onslaught. Impressed by the resourceful use of the civilian design, the Liao
+military began to take steps, to see if there were other uses for a 'Mech that could transport
+personnel across the battlefield. Four prototypes rolled off the Grand Base RnD floors, two
+years later.
+Battle footage from the prototypes' trials-by-fire, during the combined Andurien/Canopian
+assault, showed many of the advantages, and problems, with a 'Mech-based infantry carrier. Once
+the assault force learned what to look for, the prototype Guerillas were hunted down, and
+slaughtered. The lack of any advanced electronics to protect the 'Mech from enemy detection
+meant that, while it worked behind enemy lines, it was easily discovered by random patrols. An
+unconfirmed report also states that, on at least one occasion, one of the prototypes ran its heat
+dangerously high, as it attempted to defend itself. The report states that every infantryman
+onboard was killed by the extreme heat levels, as the 'Mech attempted to escape from the enemy
+forces.
+Modern versions, designated as "GRL-1A Guerilla" as both a play on words, and a description of
+its primary role, are now being built with lessons learned from these hard-fought trials. |
+Capabilities: |
+Utilizing as many advanced construction techniques as
+they can afford, the modern Guerilla is a technical marvel. Featuring an extra-light engine, and
+jump capabilities, the maneuverability of the 'Mech has been improved. The Cargo space within
+the fragile industrial frame has been increased by two tons over the prototype models, to eight.
+The 'Mech, and its cargo is protected by the latest in stealth armors, making the 'Mech and its
+two foot platoons nearly invisible while they work behind enemy lines.
+The cargo compartments have been reconfigured to the rear, with bunkers that hold each of the
+infantrymen, buckled individually, in their own seats. The rear mounting provides two
+advantages. First, the bunkers can be individually dropped in the field to serve as a base of
+operations for the platoon. Second, the rear mounting, and bunker system, separates the men from
+the internal heat of the 'Mech, allowing the pilot to fire his weapons freely, without having to
+worry about his passengers. Each bunker has been sealed against inhospitable environments, using
+the 'Mech's own fusion engine to power the life-support systems, similar to the way that trailers
+use the power plant of their coach vehicle.
+The weapons of the final design cover a wide variety of ranges, allowing the Guerilla to
+engage opponents in any situation. The arm-mounted Martell ER Large Laser gives the 'Mech its
+primary punch, while a pair of Diverse Optics ER Medium Lasers back it up at closer ranges. As
+the Guerilla's primary function is based around infantry, and deep strike operations, the other
+two Medium Lasers from the prototype were exchanged for a pair of Firmir LaserLite Small Lasers,
+and and arm-mounted Hotshot Flamer.
+In a bold move, the design team incorporated a PAIR of Apple Churchill Guardian ECM Suites
+into the design. This controversial feature allows the Guerilla to keep its stealth armor
+active, while tuning the other Suite to counter enemy ECM technologies. Lance-mates, such as the
+Raven, and Sha-Yu, are then freed up to use their TAG systems to call in artillery strikes
+against especially difficult targets. Also, with the difficulty of operations behind enemy
+lines, the backup Suite has proven its usefulness on multiple occasions. |
+Configuration / Variants: |
+The bunkers can be configured to hold a wide variety
+of conventional infantry. The most common, is a full platoon of foot infantry in each of the two
+bunkers. A single platoon of motorized infantry can also be used, filling both bunkers. The
+final usual arrangement, incotrporates a platoon and a half of jump-capable infantry.
+Alternately, a full squad of elite Power Armored infantry may be incorporated into on of the
+four ton cargo bays, without the use of a bunker, allowing for the Guerilla to drop in, behind
+enemy lines, with a PAIR of Power Armored squads. |
+Battle History: |
+As the combined Andurien/Canopian attack began to
+overrun Grand Base, a pair of the prototype Guerillas were secured in hidden locations with a
+pair of foot infantry platoons, each. The two 'Mechs waited for the battle line to pass by them,
+and then moved to assault the lightly defended rear supply lines. Unfortunately, due to their
+limited speed and maneuverability, they were quickly hunted down and destroyed. The other two
+prototypes served the Liao supply lines, protecting the supply vehicles, and carrying volitile
+components to the front lines.
+During House Liao's "Xin Sheng", multiple Guerillas were dropped from reconfigured Commercial
+Drop Ships, onto planets within the Chaos March, to make short work of anarchist supply lines,
+before the main assault arrived. The included infantry was able to incite confusion and spread
+pro-Liao propoganda while the 'Mechs remained hidden, and invisible. As the main force
+approached the planet, the Guerillas would activate and raid multiple bases, running their
+infantry compliment right into the main HQ and dropping them, before turning on the base
+defenses. On many occasions, the Liao platoons were able to take the base with little to no loss
+of life, on either side.
+The cargo carrying capabilities were taken advantage of during a recent raid on the
+independant planet of, Styk, within the Chaos March. A pair of Guerillas moved into a base,
+dropping off its infantry. Once the base's defenders were routed, the infantrymen quickly loaded
+as much as they could into the cargo-holds that they had previously occupied. They were able to
+move out with the base's main supplies, before the enemy could remobilize and intercept the Liao
+raides. |
+Deployment: |
+Currently, Liao forces are field-testing the first
+limited run of Guerillas, primarily, within the Chaos March. A few, scattered, reports also
+place at least a pair of Guerillas within the forces of the SLDF.
+With the age of unregulated spending past, it is unlikely that much more money will be devoted to such an expensive, special-purpose design. |
+4-Ton Infantry
+Bunker |
+Equipment |
+|
+Mass |
+Cockpit & Controls: |
+None |
+0T |
+Engine: |
+None |
+0T |
+Lift: |
+None |
+0T |
+Walk: |
+0 MP |
+Run: |
+0 MP |
+Jump: |
+0 MP |
+Environmental Sealing |
+Standard |
+0.4T |
+Heat Sinks: |
+None |
+0T |
+|
+0 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+0.4 |
+0 |
+Front |
+1 |
+0 |
+L/R Sides |
+1 |
+0 |
+Rear |
+1 |
+0 |
+|
+Standard |
+Battle Value: |
+1 |
+|
+C-Bill Cost: |
+5,100 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Tonnage |
+1 |
+Cargo |
+Body |
+3.2 |
+|
+|
+|
+Capabilities: |
+The bunker was constructed to carry 3 tons of
+infantry. This normally consists of four squads of foot infantry, three squads of jump infantry,
+or two squads of motorized infantry. (Assuming all infantry platoons consist of four squads, reguardless of total number of men.)
+While it is secured inside one of the Guerilla's cargo-holds, the bunker draws power from
+the 'Mech's fusion engine to run the life-support systems, in the same way that a vehicle trailer
+draws power from the coach vehicle.
+Each bunker may be individually dropped, in the field, to act as a shelter, and command center
+for the infantry troops. While it does not have any power-source of its own, it is still more
+than most covert teams have, while behind enemy lines.
+Once dropped, it is difficult to reload the bunker back into the cargo-hold of the 'Mech.
+Under ideal conditions, it takes a squad of infantry less than ten minutes to winch the bunker back into place, and reattach the power cables. To avoid this, the bunker is designed to be entered and
+exited while attached inside of the 'Mech's cargo-hold. |
+Guerilla GRL-1X Prototype 'Mech
+Infantry Carrier |
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 260 |
+13.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Single Heat Sinks: |
+17 |
+7T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Industrial Frame |
+Standard |
+Tons |
+13 |
+10.5 |
+Head |
+3 |
+9 |
+Center Torso |
+21 |
+25/10 |
+L/R Torso |
+15 |
+15/7 |
+L/R Arm |
+10 |
+15 |
+L/R Leg |
+15 |
+25 |
+|
+GRL-1X Prototype |
+Battle Value: |
+944 |
+|
+C-Bill Cost: |
+4,964,218 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Single Heat Sink |
+CT |
+1 |
+1 |
+3 |
+Cargo |
+RT |
+3 |
+3 |
+2 |
+Diverse Optics Medium Laser |
+RT |
+2 |
+2 |
+1 |
+Single Heat Sink |
+RT |
+1 |
+1 |
+3 |
+Cargo |
+LT |
+3 |
+3 |
+2 |
+Diverse Optics Medium Laser |
+LT |
+2 |
+2 |
+1 |
+Single Heat Sink |
+LT |
+1 |
+1 |
+1 |
+Firmir MaxiLase Large Laser |
+RA |
+2 |
+5 |
+1 |
+Lower Arm and Hand Actuators |
+LA |
+2 |
+0 |
+2 |
+Single Heat Sink |
+RL |
+2 |
+2 |
+2 |
+Single Heat Sink |
+LL |
+2 |
+2 |
+|
+Totals |
+|
+19 |
+15 |
+|
+Gorilla Heavy Loader Industrial
+'Mech |
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+I. C. E. 260 |
+27T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Single Heat Sinks: |
+2 |
+2T |
+|
+0 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Industrial Frame |
+Standard |
+Tons |
+13 |
+2 |
+Head |
+3 |
+8 |
+Center Torso |
+21 |
+4/2 |
+L/R Torso |
+15 |
+2/1 |
+L/R Arm |
+10 |
+3 |
+L/R Leg |
+15 |
+3 |
+|
+Construction/Salvage Loading and
+Retrieval |
+Battle Value: |
+342 |
+|
+C-Bill Cost: |
+3,066,718 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Single Heat Sink |
+CT |
+2 |
+2 |
+6 |
+Cargo |
+RT |
+6 |
+6 |
+6 |
+Cargo |
+LT |
+6 |
+6 |
+1 |
+Lift Hoist |
+RA |
+3 |
+3 |
+1 |
+Lower Arm and Hand Actuators |
+LA |
+2 |
+0 |
+|
+Totals |
+|
+17 |
+15 |
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ironraven |
+0 |
+6/3/2006 |
+|
+Interesting idea. A little iffy, in one or two details, but if you are using mech/infantry teams in urban warfare, you can't go wrong. Like Hellion, I wonder about the usefulness of the indivdual bunkers/shelters being detachable, but as far transports, personal armour and ejection seats are a good thing. For this kind of role, though, I usually like quads- used with jump troops with these kind of individual bays, you basically get infantry VLS tubes. :) |
+Lord Cain |
+0 |
+1/17/2005 |
+|
+Hey, the Clans use their infantry as bullet soakers on their mechs to protect the almighty mechwarrior and mech from damage at the expense of a few meaty Elementals. At least the bunkers protect the men not the machine, and imagine what would happen if an anti-mech attack was in progress as the bunkers opened. It is an infantry fighting machine with built in ground support. |
+Ice Hellion |
+0 |
+1/17/2005 |
+|
+Impressive fluff and thoughts.
+The idea of a 'Mech carrying infantry in its back in little bunkers is really great. I do question its usefulness on a real battlefield or even as a guerrilla fighter because of its lack of long range weapons but nevertheless it is quite an unique 'Mech. |
+|

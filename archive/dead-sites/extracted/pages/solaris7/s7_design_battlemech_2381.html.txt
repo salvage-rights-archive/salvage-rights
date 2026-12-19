@@ -1,0 +1,368 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2381
+WAYBACK CAPTURE: 20071012143338
+FILE: pages/solaris7/s7_design_battlemech_2381.html
+TITLE: Hospitaler HOS-O
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2381
+TUESDAY, MARCH 16, 2004
+UPDATE: 12/28/2004
+160 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2381]
+|
+Hospitaler HOS-O |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+70 Tons |
+Designer: |
+User A.R. (3) |
+Armory: |
+Hannover Mekwerken |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JUNE 13, 3060 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 350 |
+15T |
+Gyro: |
+Standard |
+4T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+14 [28] |
+4T |
+|
+14 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+3.5 |
+13.5 |
+Head |
+3 |
+9 |
+Center Torso |
+22 |
+33/10 |
+L/R Torso |
+15 |
+23/7 |
+L/R Arm |
+11 |
+22 |
+L/R Leg |
+15 |
+30 |
+|
+Primary |
+Battle Value: |
+1555 |
+|
+C-Bill Cost: |
+20,436,832 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+RA |
+3 |
+7 |
+1 |
+PPC |
+LA |
+3 |
+7 |
+3 |
+ER Medium Laser |
+LT |
+3 |
+3 |
+2 |
+Medium Laser |
+RA |
+2 |
+2 |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+1 |
+Targeting Computer |
+RT |
+6 |
+6 |
+|
+Totals |
+|
+33 |
+27 |
+Config A |
+Battle Value: |
+1870 |
+|
+C-Bill Cost: |
+20,075,582 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Gauss Rifle |
+LA |
+7 |
+15 |
+2 |
+Ammo (Gauss Rifle) 8 |
+LT |
+2 |
+2 |
+5 |
+ER Medium Laser |
+RA |
+5 |
+5 |
+1 |
+Targeting Computer |
+RT |
+5 |
+5 |
+|
+Totals |
+|
+33 |
+27 |
+Config B |
+Battle Value: |
+1816 |
+|
+C-Bill Cost: |
+21,979,582 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+LA |
+3 |
+7 |
+5 |
+ER Medium Laser |
+RA |
+5 |
+5 |
+1 |
+Targeting Computer |
+RT |
+3 |
+3 |
+2 |
+Anti-Missile System |
+LA |
+2 |
+1 |
+3 |
+Ammo (Anti-Missile System) 12 |
+LA |
+3 |
+3 |
+1 |
+Beagle Active Probe |
+LT |
+2 |
+1.5 |
+1 |
+Guardian ECM |
+LT |
+2 |
+1.5 |
+1 |
+Jump Jets |
+CT |
+1 |
+1 |
+2 |
+Jump Jets |
+LT |
+2 |
+2 |
+2 |
+Jump Jets |
+RT |
+2 |
+2 |
+|
+Totals |
+|
+39 |
+27 |
+Config C |
+Battle Value: |
+1886 |
+|
+C-Bill Cost: |
+20,611,082 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+ER Large Laser |
+LA |
+2 |
+5 |
+2 |
+Medium Laser |
+RA |
+2 |
+2 |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+2 |
+Medium Laser |
+LT |
+2 |
+2 |
+1 |
+Targeting Computer |
+RT |
+4 |
+4 |
+1 |
+Jump Jets |
+CT |
+1 |
+1 |
+2 |
+Jump Jets |
+LT |
+2 |
+2 |
+2 |
+Jump Jets |
+RT |
+2 |
+2 |
+1 |
+Double Heat Sink |
+RA |
+3 |
+1 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+|
+Totals |
+|
+39 |
+27 |
+Config D |
+Battle Value: |
+1806 |
+|
+C-Bill Cost: |
+20,139,332 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Gauss Rifle |
+LA |
+7 |
+15 |
+3 |
+Ammo (Gauss Rifle) 8 |
+LT |
+3 |
+3 |
+1 |
+ER PPC |
+RA |
+3 |
+7 |
+2 |
+ER Medium Laser |
+RT |
+2 |
+2 |
+|
+Totals |
+|
+29 |
+27 |
+|
+Overview: |
+Late in the design process of the Justicar, when the various configurations were compared to existing FedCom 'Mechs, the R&D team realised that using a cheap standard engine might have been a mistake, as most of the FedCom arsenal sported extra-lights. As the Justicar was almost finished, Hannover Mekwerken chose to submit the original and a variant using an XL engine. |
+Capabilities: |
+Redesigning the torso to encompass a bulky Magna 350-rated extra-light engine, the chassis was also lightened slightly as this would reduce cost without affecting the tonnage of weapons and armour that could be carried. As Case is not able to protect XL engines from ammo-explosions, the new chassis was not prepared for it. Continuing this line of thought, a full 14 Freezers were installed inside engine. To make adequate room for armament, the bulky StarGuard Ferro-Fibrous armour was replaced by Durallex Heavy. |
+Configuration / Variants: |
+The primary configuration is an unusual mix of ER and standard technology, with both a Magna 'Hellstar' and 'Sunstar' PPC, 3 Mk II ER Medium Lasers and 4 conventional Mk II's, all guided by a state-of-the-art NAIS Targetting Computer. Though the mixture reduces heat to manageable levels, firepower must still be carefully layered. Configuration A is another all-rounder, with a massive Poland Main Model A Gauss Rifle providing devastating firepower at all ranges and 5 Magna Mk II ER Lasers beefing the close-range bracket, further enhanced by the Targetting computer. Configuration B is similar to A, but replaces the Gauss Rifle with a Magna 'Sunstar' ER PPC and a host of other auxiliary systems, including a NAIS ECM suite and Active Probe, twin McArthur Anti-Missile Systems and a set of McCloud Heavy Jump Jets. Configuration C is the close-range configuration with 6 Magna Mk II Medium Lasers guided by a NAIS Targetting Computer providing the main punch, augmented by a pair of Magna Mk II ER Large Lasers. Two extra freezers help dissipate the heat, and a set of McClouds help this configuration get where it belongs. The final configuration, D, is the fire-support configuration, mounting a Poland Main Model A and a Magna 'Sunstar'. The pair is so heavy, however, that the Targetting Computer had to be dropped. To compensate, a pair of ER Mediums were included. |
+Battle History: |
+As the Justicar, the Hospitaler has yet to see combat. It is of course expected to do well too. |
+Deployment: |
+The first run was split between the Armoured Cavalry and the Davion Heavy Guards. No traces of the second run exist, so it is expected it was bought by WoB. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+3/16/2004 |
+|
+Sorry to say that but I think this design is inferior to the Justicar due to its higher cost and vulnerability.
+Furthermore, the weapon mix is not as appealing to me but nevertheless it is a rather versatile 'Mech but it misses a little something to be a really good one. |
+|

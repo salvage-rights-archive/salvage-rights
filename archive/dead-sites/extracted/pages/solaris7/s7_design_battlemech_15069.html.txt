@@ -1,0 +1,90 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=15069
+WAYBACK CAPTURE: 20110726090253
+FILE: pages/solaris7/s7_design_battlemech_15069.html
+TITLE: Kodiak V
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15069
+MONDAY, APRIL 18, 2011
+127 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15069 ]
+Kodiak V
+Level: Custom Level 2 / 3058
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Clan  Biped
+Tonnage: 100 Tons
+Designer: JadeWolf
+Armory: Developement Archive
+Kodiak V
+Rules Level: | Tournament Legal |
+Technology Base: | Clan |
+Chassis Config: | Biped |
+Production Year: | 3070 |
+Earliest Production Year: | 3068 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 400 Fusion XL Engine |
+Cruising Speed: | 43,2 km/h |
+Maximum Speed: | 64,8 km/h |
+Jump Jets: | Unknown |
+Jump Capacity: | 120 meters |
+Armor: | Unknown Ferro-Fibrous |
+Armament: |
+1 HAG-20 |
+6 Medium Pulse Lasers |
+2 Streak SRM-4s |
+1 ECM Suite |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+Variant of a Kodiak which is a bit more mobile, a little bit cheaper and which has slightly higher bv. The longrange capability has been improved - now the potential for a longrange attack has been doubled...
+Technology Base: | Clan | 100,00 tons |
+Chassis Config: | Biped | Cost: | 29.529.333 C-Bills |
+BV2: | 3.010 | Tech Rating/Era Availability: | F/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 5,00 |
+Internal Locations: 3 LT, 1 LA, 3 RA |
+Engine: | 400 | XL Fusion Engine | 26,50 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 4 Standard |
+Jump Jet Locations: 2 LT, 2 RT | 8,00 |
+Heat Sinks: | 17 (34) - Double (16 in engine) | 7,00 |
+Heat Sink Locations: 1 CT |
+Gyro: | Standard | 4,00 |
+Cockpit: | Standard | 3,00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: | 297 points - Ferro-Fibrous | 15,50 |
+Armor Locations: 4 LT, 1 LA, 2 RA |
+CASE Locations: RT, LA | 0,00 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 31 | 48 |
+Center Torso (rear): | | 12 |
+R/L Torso: | 21 | 31 |
+R/L Torso (rear): | | 11 |
+R/L Arm: | 17 | 32 |
+R/L Leg: | 21 | 40 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+HAG-20 | RT | 4 | 6 | 10,00 |
+ECM Suite | LT | 0 | 1 | 1,00 |
+3 Medium Pulse Lasers | RA | 12 | 3 | 6,00 |
+3 Medium Pulse Lasers | LA | 12 | 3 | 6,00 |
+2 Streak SRM-4s | LA | 6 | 2 | 4,00 |
+@HAG-20 (6) | HD | -- | 1 | 1,00 |
+@HAG-20 (12) | RT | -- | 2 | 2,00 |
+@Streak SRM-4 (25) | LA | -- | 1 | 1,00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 10 | Points: 30 |
+4j | 8 | 8 | 2 | 0 | 4 | 0 | Structure: 5 | |
+Special Abilities: ECM, CASE, SRCH, ES, SOA, FLK 2/2/2 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+4/19/2011
+Ice Hellion
+Interesting redesign.
+I might just split the Streak with one in each arm as a precaution against something bad happening.

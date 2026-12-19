@@ -1,0 +1,93 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=15080
+WAYBACK CAPTURE: 20110726090402
+FILE: pages/solaris7/s7_design_battlemech_15080.html
+TITLE: Vega
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15080
+THURSDAY, APRIL 21, 2011
+177 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15080 ]
+Vega
+Level: Custom Level 3 / 3075
+Era [Rules]: Clan Invasion [Advanced Rules]
+Technology: Clan  Biped
+Tonnage: 100 Tons
+Designer: MechWarriorfreak
+Armory: Arc-Royal Mech Industries
+Vega
+Rules Level: | Advanced Rules |
+Technology Base: | Clan |
+Chassis Config: | Biped |
+Production Year: | 3070 |
+Extinct By: | Never |
+Chassis: | Hyperalloy Steel/Titantium Standard |
+Power Plant: | Heavy Force 300 Fusion Engine |
+Cruising Speed: | 32.4 km/h |
+Maximum Speed: | 54.0 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Royal-7 Standard Armor |
+Armament: |
+1 HV-Mk1 ER PPC |
+1 Royal-GR Mk1 Gauss Rifle |
+2 Royal-PL Type Medium Medium Pulse Lasers |
+4 Royal-HHI ER Medium Lasers |
+Manufacturer: | Arc-Royal Mech Industries |
+Primary Factory: | Arc-Royal |
+Communications System: | Royal-KZ1S |
+Targeting and Tracking System: | Royal-7 Custom TC |
+Technology Base: | Clan | 100.00 tons |
+Chassis Config: | Biped | Cost: | 10,348,000 C-Bills |
+BV2: | 3,110 | Tech Rating/Era Availability: | F/X-X-C |
+|
+Equipment | | | Mass |
+Internal Structure: | Standard | 10.00 |
+Engine: | 300 | Fusion Engine | 19.00 |
+Walking MP: | 3 |
+Running MP: | 5 |
+Jumping MP: | 0 |
+Heat Sinks: | 23 (46) - Double (12 in engine) | 13.00 |
+Heat Sink Locations: 1 CT, 4 LT, 2 RT, 2 RA, 1 LL, 1 RL |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: | 288 points - Standard Armor | 18.00 |
+CASE Locations: LA | 0.00 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 31 | 43 |
+Center Torso (rear): | | 12 |
+R/L Torso: | 21 | 30 |
+R/L Torso (rear): | | 11 |
+R/L Arm: | 17 | 34 |
+R/L Leg: | 21 | 37 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+2 ER Medium Lasers | RT | 10 | 2 | 2.00 |
+Targeting Computer | RT | -- | 6 | 6.00 |
+2 ER Medium Lasers | LT | 10 | 2 | 2.00 |
+ER PPC | RA | 15 | 2 | 6.00 |
+Medium Pulse Laser | RA | 4 | 1 | 2.00 |
+Gauss Rifle | LA | 1 | 6 | 12.00 |
+Medium Pulse Laser | LA | 4 | 1 | 2.00 |
+@Gauss Rifle (16) | LT | -- | 2 | 2.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 10 | Points: 31 |
+3 | 8 | 9 | 4 | 0 | 4 | 0 | Structure: 8 | |
+Special Abilities: CASE, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+Design Updated on 4/21/2011 9:41:46 PM
+4/21/2011
+Ice Hellion
+Bracketing is your friend :D
+4/21/2011
+Mediocrates
+It seems really underwhelming for a clan 100 tonner. Probably because you use so much tonnage on heat sinks instead of bracketing.
+4/21/2011
+Thunder
+That's a solid design. Have to love the "Ferro-Fibrous" Standard armor though.
+4/21/2011
+3   Greywolf79
+Seems a lot like the nightmare prime. Why no fluff? Without fluff all it is, is another group of stats. What makes this machine something different?

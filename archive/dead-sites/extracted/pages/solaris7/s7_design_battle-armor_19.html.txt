@@ -1,0 +1,165 @@
+SOURCE: http://www.solaris7.com:80/TRO/BattleArmor/BattleArmorInfo.asp?ID=19
+WAYBACK CAPTURE: 20050216135409
+FILE: pages/solaris7/s7_design_battle-armor_19.html
+TITLE: Trooper MK2
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #19
+WEDNESDAY, MAY 05, 2004
+UPDATE: 5/5/2004
+254 DOWNLOADS
+Trooper MK2 |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Light Humanoid |
+Designer: |
+Cain "Mordred" Arthur |
+Armory: |
+Executive Outcomes, Manufacturing Divsion. |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE SEPTEMBER 21, 3060 |
+** FOR ISF USE ONLY ** |
+|
+|
+|
+|
+TrooperMk2
+BATTLE ARMOUR CONSTRUCTION REPORT
+Battle Armour Name: |
+Trooper Mk2 |
+Tech Base: |
+Inner Sphere |
+Chassis Design: |
+Humanoid |
+Chassis Weight: |
+Light -Chassis Weight 401 - 750kg |
+Chassis Movement: |
+Ground Movement: |
+32.4 km/h |
+Jump Distance: |
+90m |
+Armour Type: |
+Standard |
+OVERVIEW
+The Trooper Mk2 battle armour was a joint project undertaken by
+Executive Outcomes and the Wolf Dragoons. Lacking the ability to
+produce thier own Battle Armour, Executive Outcomes successfully
+negotiated a contract with the Dragoons to supply the Suits. This
+contract encompasses the life phase of the armour. Details of the
+contract are, design and construction of the suit. Training simulators
+and a supply and maintence contract.
+CAPABILITITES
+The Trooper is a very basic suit of armour. Weighing in at 750kg its
+not the most powerful suit. Carrying 300kgs of armour the Trooper
+can withstand hits for all but the largest energy and high calibre
+ballistic weapons. With a top speed of 32.4 km/h and a maximum
+jump of 90m allows gives the Trooper great speed and agility, allowing
+it to perform swarming attacks.
+The main firepower comes from the machine gun mounted in the right
+arm. Whilst not the most threating weapon to a battlemech, it can
+cause series problems to a squad of unarmed infantry. To provide
+some long range fire power, a detachable SRM 2 OneShot missile
+system is fitted the back of the armour. An Infantry sized Gauss Rifle
+is mount on the right fore-arm to provide the Trooper with a form of
+anti-personel weapon system.
+-- DETAILED REPORT --
+Type/Model: |
+Trooper Mk2 |
+Chassis Details: |
+|
+Slots |
+Mass |
+Chassis Class: |
+Light Humanoid |
+0 |
+100 |
+Motive Systems: |
+Ground Movement: |
+3 MP |
+0 |
+60 |
+Jump Distance: |
+3 MP |
+0 |
+60 |
+Armor Type: |
+6 points Standard |
+0 |
+300 |
+Chassis Manipulators: |
+Left Arm: |
+Battle Claw |
+0 |
+15 |
+Right Arm: |
+Armored Glove |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass |
+Support Machine Gun |
+RA |
+50 |
+1 |
+100 |
+Anti-Personel Weapon Mount |
+LA |
+N/A |
+1 |
+5 |
+-Gauss Rifle, Infantry- |
+LA |
+5 |
+0 |
+0 |
+Detachable Missile Launcher |
+Body |
+N/A |
+0 |
+10 |
+-SRM 2 Launcher - OS- |
+Body |
+N/A |
+3 |
+75 |
+Mission Equipment-10kg |
+Body |
+N/A |
+1 |
+10 |
+Chassis Totals: |
+|
+|
+6 |
+750 |
+Slots and Mass Left: |
+|
+|
+2 |
+0 |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Warhawk |
+0 |
+5/5/2004 |
+|
+Not bad though, the fluff is nice and the design is pretty good. |
+Cain "Mordred" Arthur |
+0 |
+5/5/2004 |
+|
+yes, i need to work on my output function, looks like it missed my armour weight. |
+|

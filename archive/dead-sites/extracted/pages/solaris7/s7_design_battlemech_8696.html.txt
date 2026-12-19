@@ -1,0 +1,204 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8696
+WAYBACK CAPTURE: 20071011152019
+FILE: pages/solaris7/s7_design_battlemech_8696.html
+TITLE: Lancer LNC-5R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8696
+SATURDAY, JULY 21, 2007
+UPDATE: 7/27/2007
+38 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8696]
+|
+Lancer LNC-5R |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE SEPTEMBER 21, 3067 |
+** FOR ISF USE ONLY ** |
+|
+|
+LNC-5R Lancer
+Chassis: Crucis-ES Endo Steel
+Power Plant: PlasmaStar 330 XL
+Cruising Speed: 64.5
+Maximum Speed: 96.75
+Jump Jets: none
+Jump Capacity: none
+Armor: StarGuard Ferro-Fiberous
+Armament:
+2 BlazeFire Sweetshot ER Large Lasers
+4 Diverse Optics ER Small Lasers
+Manufacturer: Achernar BattleMechs
+Primary Factory: Loxley
+Communications System: Tek BattleCom
+Targeting and Tracking System: Tek Tru-Trak with TAG, Beagle Active Probe, Special Targeting Computer
+Overview:
+Although the Lancelot is fairly common among the ComGuards, it
+has not been regularly seen in the rest of the Inner Sphere for
+centuries. The fortunate find of a large Star League era Battlemech
+manufacturing complex after a catastrophic volcanic eruption and
+earthquake on the Wallace-Stone continental grant may change that
+fact. The facility was in great shape in areas but completely
+demolished in others. Their were five wings total in the shape of a
+star. Two were mostly destroyed from centuries of neglect and the
+recent catastrophe. User J.W. found a memory core similar
+to that found by the Gray Death Legion nearly 3 decades earlier. His
+engineering background and natuaral aptitude had him latch onto the
+Lancelot Schematics that were found, in addition to the Guillotine
+and Banshee lines for the surviving wings. The first project
+completed by TEAM in the new era was the Lancer, LNC-2R[HARD
+RETURN]The Lancelot was recognized for both its speed and firepower
+but was an odd duck because it was a heavy class Battlemech. Krupp
+Stellar Technologies did a fantastic job creating the Lancelot but
+came in overweight; a medium class mech was what the Star League had
+requested. The TEAM planning team, led by Jerico, set out to fulfill
+the nearly five century old request on their own. If you could go
+back in time, TEAM insists they would of won the Star League
+contract.
+Capabilities:
+The Lancer, as its forebear, is a quick mech useful for a myriad
+of roles. Jerico knows his military history and knew the Kinslaughter
+PPC caused difficulty for the Lancelot in its time. Removing it by
+itself would make the LNC25-01 a medium mech but was a serious loss
+of firepower. As usual, Jerico thinks outside the box. Installing
+newly reaquired extended range large lasers for the standard ones in
+the Lancelot gives two weapons that can reach out beyond the old PPC
+range. Adding another double efficiency heatsink for a total of
+fourteen makes the Lancer just a little hotter than the Lancelot in
+an AlphaStrike situation.
+Secondary weaponry includes two medium pulse lasers over the
+original single medium. These weapons have a 33% less range and
+increased heat compared to the standard laser but have increased
+damage and hit probibility. The total weapon loadout of the Lancer is
+at fourteen tons, comparable to the same weight class mechs like the
+Griffin or Shadow Hawks.
+In addition to gaining mass by the removal of the PPC, engineers
+on the redesign used both endosteel and ferrofibrous materials to get
+even more weight for equipment. It was recognized that space would be
+at a premium using these materials but the compact nature of the
+laser weaponry had most believing they can make it work. Removing
+half a ton of armor still created better coverage through the use of
+the ferrofibrous armor. The rear coverage of the Lancelot was carried
+through but is a little lower in the center torso because of
+structural differences. It still shows the focus of the Lancer being
+a "slasher" or line exploiter. Smashing through a broken line near
+top speed and utilizing the mechs ability to flip its arms into the
+rear quarter make this an important design feature.
+The lancer is also capable of behaving as a heavy scout and
+spotter thanks to its Beagle Active Probe and Target Acquisition
+Gear, in addition to its above average speed. The Lancer has roles it
+can fulfill the original Lancelot could only dream of. Using this
+equipment allows the Lancer to root out ambushes and target hidden
+mechs via far off artillery support before they can react. The BAP
+and TAG give the Lancer some flexibilty in the field if the right
+resources are available.
+Now the Lancer seems impressive now as a medium fire support
+mech, heavy scout or useful for exploiting breaks in the lines.
+Jerico has saved the best for last, my friends. He has has Myomer
+Acceleration Signal Circuitry installed! This mech can chase a Locust
+down like a cheetah chases a gazelle on the Serengeti plain. In short
+bursts, the Lancer can exceed 128 kph using the installed MASC
+equipment. Although prone to shortout, MASC has proven reliable and
+suprisingly effective if used with proper care and timing.[HARD
+RETURN]As you can see, it is quite a package. Compared to the
+original Lancelot, the firepower projected is similar with a slightly
+different range characteristic on the Lancer with greater heat
+dissapation ability. Speed is the same but with the additional option
+of MASC giving one more option. Armor coverage is greater and the
+addition of TAG and BAP electronics create even better opportunities
+for the Lancer to serve. The Lancer took everything the Lancelot was
+and improved on it while still creating a medium mech as the Star
+League asked for in 2581. In the end, the Lancer only costs a little
+over 400,000 C-Bills more than the original (adjusted for inflation).
+Deployment:
+Recently sent to units on the front, Lancers have performed
+admirably so far. Given the variable types of duties it can perform,
+the Lancer has seen action in a variety of conditions. Several
+Regimental Combat Teams on the front have been sent the Lancer
+including both the Lyran and Davion Guards. A special lance of four
+Lancers was created by one of the Davion Guard Battalions to be used
+for a special purpose. It is not known how well it went.
+Battle History:
+Their handling is regarded as impressive by the AFFS pilots
+assigned to them and the MASC has been used to good effect on both
+offense and defense. The firepower of the two ER Lasers is not great
+but the range and lack of ammo is appreciated even though it is not
+near the Clan equivalent.
+Only recently received reports tell of the success a special
+lance of the Davion Guards had exploiting a breach in the Clan line.
+They surged on and through the temporary hole utilizing their MASC.
+The lack of ammunition allowed this Striker lance to create havok
+behind the lines for nearly a week until they made it back to
+friendly lines. They has lost one mech and another had lost an arm
+but it was deemed a successful mission.
+Known Variants:
+With the recently created targeting computers from NAIS this
+favorite is being upgraded. The removal of one heat sink, along with
+the removal of the medium pulse lasers was required to install yet
+another electronic gizmo into the Lancer. Four ER small lasers
+replace the pulse mediums for in close support.
+LNC-5R Lancer
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: - EndoSteel 3
+Engine: 330 XL 12.5
+Walking MP: 6[12]
+Running MP: 9
+Jumping MP: 0
+Heat Sinks: 13(26) - Double 3
+Gyro: 4
+Cockpit: 3
+Armor Factor: 162 - Ferro-Fibrous 9
+Internal Armor
+Structure Value
+Head 3 8
+Center Torso 18 22
+Center Torso(rear) 14
+R/L Torso 13 16
+R/L Torso(rear) 10
+R/L Arm 9 15
+R/L Leg 13 18
+Weapons and Ammo Location Critical Tonnage
+ER Large Laser LA 2 5
+ER Small Laser LA 1 0.5
+ER Small Laser LT 1 0.5
+MASC LT 3 3
+ER Small Laser RT 1 0.5
+Targeting Computer RT 3 3
+ER Large Laser RA 2 5
+ER Small Laser RA 1 0.5
+Beagle Active Probe CT 2 1.5
+TAG H 1 1
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Prince of Darkness |
+0 |
+7/24/2007 |
+|
+Goin' wit Ice again I am. |
+Ice Hellion |
+0 |
+7/22/2007 |
+|
+A little too early for the Targeting Computer.
+It has the capacity to do more damage at all ranges (or at least equivalent to the Lancelot) and the perspective of moving it at full speed to unleash its Small Lasers is way too tempting.
+Nice job. |
+|

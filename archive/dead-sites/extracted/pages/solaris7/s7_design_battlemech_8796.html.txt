@@ -1,0 +1,124 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8796
+WAYBACK CAPTURE: 20071014094205
+FILE: pages/solaris7/s7_design_battlemech_8796.html
+TITLE: Archer A-3
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8796
+SATURDAY, AUGUST 11, 2007
+UPDATE: 9/2/2007
+46 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8796]
+|
+Archer A-3 |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+70 Tons |
+Designer: |
+TechWarrior |
+Armory: |
+Skilpadde Armory Inc. |
+|
+Faction Availability |
+|
+Outworlds Alliance |
+Periphery |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MARCH 4, 2590 |
+** FOR MI2 USE ONLY ** |
+|
+|
+A-3 Archer Chassis: Unknown   |
+Power Plant: Nissan 280   |
+Walking MP: 4   |
+Running MP: 6    |
+Jump Jets: none     |
+Armor: Unknown  |
+Armament:       1 Large Laser,        2 Medium Lasers, 2 LRM 10s    |
+Manufacturer: Skilpadde Armory Inc.  |
+Communications System:     Sony MST-15   |
+Targeting and Tracking System: MatabushiSentinel  |
+A-3 Archer Technology Base: Inner Sphere - Level 1 Equipment Mass  |
+Internal Structure: 7    |
+Engine: 280  16 |
+Heat Sinks: 20 10   |
+Gyro: 3    |
+Cockpit: 3  |
+Armor Factor: 192 12   |
+Internal Armor Structure Value Head 3 9   |
+Center Torso 22 28   |
+Center Torso(rear) 9   |
+R/L Torso 15 20    |
+R/L Torso(rear) 5   |
+R/L Arm 11 22   |
+R/L Leg 15 26  |
+Weapons and Ammo Location Critical Tonnage : |
+Large Laser LA 2 5   |
+LRM 10 LT 2 5   |
+LRM 10 Ammo LT 1 1  |
+LRM 10 RT 2 5  |
+LRM 10 Ammo RT 1 1  |
+Medium Laser RA 1 1  |
+Medium Laser RA 1 1   |
+Overview:
+This is the largest Mech to be produced by Skilpadde Inc. to date. Building an Archer with a different payload was not what was intended. The object was to build an Archer that could stay in the field yet deliver a repeated assault. Other variants were built with LRM-15 and LRM-20 missiles their duration in the field is severely limited due to ammunition. The object in this Mech is while the real heavy hitters would retire from the field of battle to rearm this model could still add it's support to other units or add its fire power of the Large Laser as it moved to the rear to rearm. Not being a faster Archer then it's brethren but with a Large Laser and 14 tons of amour it was decided that it could also serve as an escort Mech for heavy convoy's or for other Mechs as they moved to rearm.
+Capabilities:
+The Archer is a common design that is built and used throughout the Inner Sphere. Parts are plentiful as long as you have the credits; Archers are commonly sold as many chassis are now becoming dated among the major houses. These Mechs are being sent to garrison and reserve units while newer designs are blended in to their armies. The new commanding general of the planet Ferris Armed Forces has given the Skilpadde Armory orders for a hundred Archers. He was informed that it wasn't possible to build that many Archers but they could purchase out of date chassis from sources off world and come close to his order by retro fitting the chassis. When the first chassis arrived some were in dire need of an overhaul, they also came sooner than was expected. The first ones were rebuilt as close to original specs as possible just to get them out the door and appease the new commanding general. The second generation was fit with what ever was available, a few went out with SRM's in place of LRM's which turned out to be a hit with quite a few of the MechWarriors. The standard fit that came to be known as the Archer A-3 was fit with 2 LRM-10's, 1 Large Laser, and 2 Medium Lasers, with 14 tons of armor. LRM-10's racks could be produced in larger quantities then it larger brethren and the amount of of missiles had to be considered as missile production was moving at a good pace but the military was concerned that if a prolonged conflict ensued it may run low or out of missiles. The LRM-10 was the logical choice, add to that a large laser and two medium lasers it was considered by some to be a superior mech to the original design. Once the design was approved, tested and deployed most MechWarriors came to appreciate the addition of the Large Laser. Heat is still a concern with this model in the current configuration. A few models were built using 11 tons of armor instead of 14 tons then making up the difference with heat sinks. Heat is still an issue with those models but for the less experienced warriors it is an advantage while fighting at distance. Deployment: Deployment of the A-3 model is only known to exist on the planet Ferris. The military of Praxton and Raldamax have expressed interest in purchasing Archers. As both have purchased a limited amount of Stingers from Skilpadde Armory over the last few years it is a forgone conclusion that once the line is available Archers will be produced for these new customers. Especially the planet Praxton that supplies many needed power plants for mechs and aero fighters now being produced on Ferris.
+Battle History:
+Only the A-1 model saw limited action when two Archers attempted to ambush a pirate dropship that was trying to sneak into Ferris. Both Archers were outfitted with LRM-20's and were in the general landing area that the dropship was to land. Unfortunately they were slightly out of position. The plan was for them to be camouflaged and in standby mode as not to be detected then when the dropship came into range, then go to combat mode using their LRM's to assault and hopefully damage the dropship. The dropship either changed its trajectory at the last possible moment or its trajectory was miscalculated and the Archers were out of position by five miles. As the Archers moved to reposition themselves the pirates spotted them. The pirates had no choice but to land but lifted almost immediately as their surprise raid had failed. The Archer's fired from maximum distance scoring hits but not enough damage was inflicted to the dropship to stop it from escaping.
+Known Variants:   |
+Archer A-1 |
+2 LRM-20s   |
+4 Medium Lasers   |
+11 Tons of Armor  |
+21 Heat Sinks |
+3/5 Speed |
+Archer A-2    |
+2 LRM-15s |
+4 Medium Lasers  |
+9 Tons of Armor  |
+22 Heat Sinks  |
+|
+Archer A-4   |
+2 LRM 10's  |
+4 Medium Lasers |
+2 Jump Jets  |
+12.0 Tons of Armor  |
+|
+Archer A-5    |
+2 SRM-6s  |
+1 Large Laser  |
+2 Medium Lasers |
+21 Heat Sinks |
+11.0 Tons Armor |
+4 Jump Jets
+4/6 Speed
+|
+|
+BattleValue:  1095 Total Cost: 5,823,974
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+TechWarrior |
+0 |
+9/2/2007 |
+|
+You are correct. I will blame it on the new job and not checking the editor against a second one. Think I have it right now.
+As always thanks ICE. |
+Ice Hellion |
+0 |
+9/2/2007 |
+|
+I have some problems with some variants: for example the A-1 is way too heavy and I think other models are not fully legal (a little too light).
+Your choice of raw firepower instead of protection is an interesting idea that could work in the 3025 setting if you manage to hit your opponent with your missiles (which are not a reliable weapon).
+The A-3 is an interesting concept that would change the traditional role of the Archer with a more direct fire support role.
+Nice job. |
+|

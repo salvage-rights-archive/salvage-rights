@@ -1,0 +1,226 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7945
+WAYBACK CAPTURE: 20071014043138
+FILE: pages/solaris7/s7_design_battlemech_7945.html
+TITLE: Aggresor AGR-3M
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7945
+THURSDAY, FEBRUARY 15, 2007
+UPDATE: 9/1/2007
+129 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7945]
+|
+Aggresor AGR-3M |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+25 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Kurita |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+|
+JarnFolk |
+Inner Sphere |
+|
+New Star League |
+Inner Sphere |
+|
+Nueva Castile |
+Inner Sphere |
+|
+Word of Blake |
+Inner Sphere |
+|
+12th Vegan Rangers |
+Mercenary |
+|
+15th Dracon |
+Mercenary |
+|
+21st Centauri Lancers |
+Mercenary |
+|
+4th Tau Ceti Rangers |
+Mercenary |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE APRIL 6, 3064 |
+** FOR MI2 USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 200 |
+4.5T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+8 MP |
+Run: |
+12 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+8 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+2.5 |
+5 |
+Head |
+3 |
+9 |
+Center Torso |
+8 |
+10/3 |
+L/R Torso |
+6 |
+8/3 |
+L/R Arm |
+4 |
+7 |
+L/R Leg |
+6 |
+11 |
+|
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Medium Pulse Laser |
+LA |
+1 |
+2 |
+1 |
+Medium Pulse Laser |
+RA |
+1 |
+2 |
+1 |
+Small Pulse Laser |
+LA |
+1 |
+1 |
+1 |
+Small Pulse Laser |
+RA |
+1 |
+1 |
+1 |
+ER Medium Laser |
+CT |
+1 |
+1 |
+1 |
+Rocket Launcher/10 |
+LT |
+1 |
+0.5 |
+1 |
+Rocket Launcher/10 |
+RT |
+1 |
+0.5 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+|
+Totals |
+|
+13 |
+8 |
+Overview: |
+A terror on two legs its fast well armed and has no mercy its a agressor. a 25 ton mech with a certain amount of attitude. its a extremley powerful design able to take a good amount of armopr out of the enemy with a relativley good amount of armor. its a fast yet powerful design and was amazingly crammed into a 25 ton mech. it came from a salvaged periphery design and we captured material to transform it.
+|
+Capabilities: |
+its has a relativley good weapons most of which being melee ranged. its has a advantage over most mechs it size with extreme agility and firepower. surprizingly its also semi-affiliated with some 3 unknown clan warriors. its fast and really has no heat gain. |
+Configuration / Variants: |
+it has only one variant. but new variant is in testing at the moment |
+Battle History: |
+It has a very good report overall it able to run up and gun away at targets |
+Deployment: |
+its affiliated with alot of factions |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+2/16/2007 |
+2/16/2007 |
+I like the idea of this swift and light design. It appeals to the Hellion in me.
+I have some troubles with the Inner Sphere using Rocket Launchers (not impossible but not really in their style) and the design might be a bit too advanced for most Deep Periphery States.
+I would drop the XL engine, the Double Heat Sinks and the ER Medium Laser. I would also replace the Pulse Lasers by standard ones. This way you would have a Deep Periphery 'Mech.
+Nice job and nice pic. |
+Doc |
+0 |
+2/16/2007 |
+|
+Wow, drop everything on this design, swap some weapons around, lose the XL engine. Yeah, its the same 'Mech =P
+Rocket Launchers might be the weapon of choice for the Periphery, but hell everybody has just about everything by 3067(MercSup2) and considering their lowtech-ness it wouldnt suprise me to see RLs in the armies of the great houses. Though probably more in militias and such.
+While I enjoy RLs, I don't think they fit this design. Unfortunetly I don't see what else you could do with that 1 ton removing the RLs would free up.
+Fluff could use some cleaning up and fleshing out. The who's, what's, why's, etc...
+Overall decent design. |
+Warhawk |
+0 |
+2/16/2007 |
+|
+A decent design, but how did the Great Houses get their hands on Rocket Launchers, since they're a Periphery invention?
+The overall design is good with high speed and good firepower, though I would have gone with standard MLs instead of the MPLs.
+Looking at it now, this 'Mech could be useful in a Periphery setting. Drop the XL engine, to make up the tonnage, put in the quad MLs, drop the SPLs, the RLs, and the ER ML. That would give you the tonnage to make the change over. You would still have a good lvl 2 design since you could mention piracy as the reason you have DHS. Or switch over to SHS and fluff that the 'Mech had recovered MLs from Kurita Jenners on a lighter custom-built chassis.
+Nice pic also. |
+|

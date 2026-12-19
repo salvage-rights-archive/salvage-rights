@@ -1,0 +1,158 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8689
+WAYBACK CAPTURE: 20071013074953
+FILE: pages/solaris7/s7_design_battlemech_8689.html
+TITLE: Hippogryph  HPG 2
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8689
+THURSDAY, JULY 19, 2007
+UPDATE: 7/20/2007
+71 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8689]
+|
+Hippogryph  HPG 2 |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+45 Tons |
+Designer: |
+Fahrertuer |
+Armory: |
+Fahrertuer's Mech Works |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MAY 9, 3041 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+HPG 2 Hippogryph
+Chassis: Earthwerk GRF
+Power Plant: VOX 225 XL
+Cruising Speed: 53,75
+Maximum Speed: 86
+Jump Jets: none
+Jump Capacity: none
+Armor: Starshield A with CASE
+Armament:
+2 Medium Lasers
+1 Autocannon/20
+Manufacturer: Defiance Industries
+Primary Factory: Hesperus II
+Communications System: Neil 6000
+Targeting and Tracking System: RCA Instatrac Mark X
+Overview:
+The Hippogryph was developed upon the venberable frame of the
+Griffin. The frame was llightened in structure an built from
+EndoSteel. With the maximum load of armor and a 225 rated XL engine
+the Hippogryph has the speed to avoid incoming fire and if that is
+not possible the armor can take some punishment.
+With the AC 20 on the left arm (that is missing the lower arm and hand)
+and the right arm, that is fully developed and missing weapons the Mech
+is very unbalanced. Turns to the left at top speed are much harder then a
+turn to the right. But this has lead to some unconventional maneuvers
+on the battlefield.
+Capabilities:
+The Defiance Mech Hunter gives the Hippogryph a serious punch
+when close to the enemy. Combined with a higher then average speed
+this gives the Hippogryph the perfect foundation for the work it was
+intended for. Supporting other Mechs in combat. This way  it can get
+close to the back of it's target and fire on the less armored parts.
+The two Defiance B3M laser give it an additional punch and backup
+capabilities, if the five tons of ammo for the Mech Hunter rund dry.
+Deployment:
+The Hippogryph is best deployed in conjunction with other Mechs.
+Either to clear the back or to attack the behind of heavier Mechs.
+Against medium or light Mechs it can stand well on it's own and a few
+bursts from the Mech HUnter autocannon can cripple those targets
+fast.
+But prolonged battles should be avoided. Even though the armor
+makes up 22% of the complete mass of the Mech it is not sufficent to
+hold under longer periods of fire.
+Battle History:
+The Hippogryph is a new design with only a few battles on it's
+hide. But those battles were, if used apropriate, a full success. No
+Hippogryph was lost until now and those that faced battle had only
+damage on the armor and not on the internals.
+But time wil tell how this Mech will face itself in the future.
+Known Variants:
+Some MechsWarriors are known to exchange the Defiance Mech Hunter
+for a salvaged Ultra AC20 from Clan Mechs.
+The lighter and more compact Clan weapon allows for two additional B3M medium
+laser to be mounted in the left arm. This is done since the old Instatrax Mark X
+tends to fail to achiive lock with the Clan Ultra AC/20. So with the medium lasers
+a weaponsystem of similar range can lead in the UAC/20.
+The laser in the right torso are then mounted to the rear of the Mech for added
+protection in the rear.
+Also an additional heat sink is put into the right torso to cope with
+the higher heat output of the weapons.
+HPG 2 Hippogryph
+Technology Base: - Inner Sphere - Level 2
+Equipment        Mass
+Internal Structure: - EndoSteel  2,5
+Engine:        225 XL      5
+Walking MP: 5
+Running MP: 8
+Jumping MP: 0
+Heat Sinks:    10(20) - Double     0
+Gyro:      3
+Cockpit:   3
+Armor Factor:  153        10
+Internal  Armor
+Structure  Value
+Head    3        9
+Center Torso   14       21
+Center Torso(rear)       7
+R/L Torso      11       17
+R/L Torso(rear)  5
+R/L Arm 7       14
+R/L Leg        11       22
+Weapons and Ammo     Location   Critical  Tonnage
+Autocannon/20   LA 10       14
+Autocannon/20 Ammo      LT  5        5
+CASE    LT  1      0,5
+Medium Laser    RT  1        1
+Medium Laser    RT  1        1
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Prince of Darkness |
+0 |
+7/24/2007 |
+|
+I agree with Doc...the Xl just makes me pause. |
+Ice Hellion |
+0 |
+7/21/2007 |
+|
+An unbalanced 'Mech? This brings back memories of old rules for the 'Mechs of TRO 3025...
+What this 'Mech lacks is speed. 5/8/0 is not really overwhelming and when I read the fluff, I thought: "this is probably a speedy 'Mech, which comes in, fire and withdraw before anyone can react.".
+A solution would be to drop two tons of ammo for a MASC system.
+Interesting idea. |
+Fahrertuer |
+0 |
+7/21/2007 |
+|
+Nope. The name is not taken from Harry Potter. I just thought what woulf be similar from the Name to Griffin to show the parentage of that mech and i thought Hippogryph would fit. |
+Doc |
+0 |
+7/20/2007 |
+|
+Watching Harry Potter eh? Interesting design. I like the bit about the unbalancing. But its speed is not above average, and will more than likely make it dead to anything bigger. Especially with that XL Engine offering a big vulnerability. Its like a bigger modified Hollander, or a smaller slightly faster hunchback. |
+|

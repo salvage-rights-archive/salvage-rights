@@ -1,0 +1,328 @@
+SOURCE: http://solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=469
+WAYBACK CAPTURE: 20050214173155
+FILE: pages/solaris7/s7_design_ship_469.html
+TITLE: Indafatiguable  BC
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #469
+SATURDAY, JANUARY 22, 2005
+UPDATE: 1/23/2005
+77 DOWNLOADS
+Indafatiguable  BC |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Warship |
+Tonnage: |
+810,000 Tons |
+Designer: |
+BobCat |
+Armory: |
+Clan Land Shrike |
+Indafatiguable HMA (Heavy Metal Aero) File |
+Faction Availability |
+|
+Clan Snow Raven |
+Clan |
+|
+BATTLEROM IMAGE DECEMBER 29, 2872 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Indafatiguable (Battlecruiser) |
+Tech: |
+Clan / 2872 |
+Vessel Type: |
+WarShip |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+810,000 tons |
+Length: |
+797 meters |
+Sail Diameter: |
+1,137 meters |
+Power Plant: |
+Standard |
+Safe Thrust: |
+8 |
+Maximum Thrust: |
+12 |
+Armor Type: |
+Lamellor Ferro-carbide |
+Armament:
+56 Large Pulse Laser
+8 ER Large Laser
+8 Heavy NPPC
+Overview:
+The Indafatigable class of battlecruisers has a history stretching back to a failed contract submission for the Star League Navy.   Riga Interstellar Shipyards, in response to a Star League battlecruiser contract, designed the Invincible class of Warships.   The fastest Warship designed at the time, the Invincibles could accelerate at rates up to 6 Gs.   However, Daussault-Shimmon Enterprises' Cameron class of ships won the contract.   Riga Interstellar built one prototype Invinicible, which was later destroyed in the liberation of Terra.   The Invincible class of ships was widely believed to be completely lost to history after Kerensky retook Terra.
+In the 29th century (the "Golden Century"), Clan Land Shrike found itself largely adopting other Clans' innovations rather than developing its own weapons systems.   Although the Land Shrikes were able to hold their own against most Clans, Khan Alexander Harris feared that some new technology could nearly wipe out the Land Shrikes if it could be implemented before the Clan could acquire it, much as nearly happened to the Draconis Combine and Free Worlds League when the Lyran Commonwealth acquired the Battlemech.   His solution was to commission a Warship that could both preserve lines of communication and disrupt enemy lines of communication.
+This was particularly vital, as during this period the Land Shrikes found themselves clashing with both Clan Mongoose and Clan Snow Raven, both Clans that had focussed on air superiority.   They knew that they could not match either Clan for numbers, and it would be worthless for them to build craft resembling the lumbering Warships already in their Touman.   They decided that they wanted a deep raider, capable of interrupting supply lines with ease, while being able to withdraw swiftly if the craft found itself outnumbered.
+Land Shrike technicians, unaccustomed to designing a multi-thousand-ton Warship, turned to Star League technical readouts for inspiration.   An improper search parameter for fast Warships (request for safe thrust of at least 3 Gs, rather than maximum thrust) revealed only one Warship:   the one-of-a-kind Invincible.   Its simple design, exceptional agility, and hard-hitting armament appealed to the technicians and Khan Harris.   In 2867, design began on the Indafatigable class of battlecruisers, named for the successor to the Invincible class in the old British navy.   In 2872, the first Indafatiguable slipped its moorings and deployed for workup runs.   The new battlecruiser boasted more armor, more firepower, and more independence than the Invincible while retaining its agility and simplicity (so simple that the entire program only cost the equivalent of 3 billion c-bills--less than ships roughly half its size).
+Capabilities:
+Like the Invincible before it, the Indafatiguables have two classes of weaponry installed:   anti-fighter armament, built around Pulse Lasers, and extreme-ranged anti-Warship armament.   This mix reveals the role of the Indafatigable:   pound large craft at range, outmanuever most craft, and destroy any fighters that can keep up.
+Fighters attacking the Indafatigables will first discover that the armament is divided into four arcs, each with full Z-dimension coverage and a 90 degree XY coverage.   This configuration leaves no "dead zones" where fighters can operate unchallenged.   Each arc contains a pair of Extended-Range Large Lasers, which can reach as far as any fighter armament.   These serve to prevent fighters from sniping at range.   However, most fighters must close with the Indafatigable to a range of 20 kilometers, which is within the kill zone.   Each arc mounts 14 Large Pulse Lasers slaved to two control systems.   This ensures that any fighter that can keep up with the Invincible will be destroyed with one hit.   As these bays employ Pulse Laser technology, they rarely miss.   This two-tiered system has served as one of the most effective anti-fighter armaments ever mounted on a Warship.
+The Indafatigable replaces the twin broadside Heavy Naval Gauss Rifles of the Invincible with a quartet of Heavy Naval PPCs, bringing the total capital armament of the Indafatigables to eight HNPPCs, which are the longest-ranged weapons yet developed and able to strip the armor--and more--from a Lola-III class destroyer with one hit.
+Armor is 307 tons of Lamellor Ferro-Carbide, providing reasonable (but not heavy) protection.   This is offset by the Indafatigable's speed, much as in the Invincible.
+The greatest improvement of the Indafatigable was the improvement of patrol time.   The larger crew of the Indafatigable can provide better maintenance over time, the lack of ammunition-fed weapons removes that dependency, and cargo for spare parts has been increased from thirteen tons--never considered adequate--to nearly 4000 tons.   This came at the sacrifice of the Dropship docking collar and a small craft bay, but the engineers of the Indafatigables agree that this tradeoff is well worth it.
+Notable Vessels & Crews:
+One of the destroyed Indafatigables, the Khan Alexander Harris , was involved in one of the most pivotal naval battles in the history of the Land Shrikes.   Its two brothers were on deep raids, and it was in drydock above Bismarck undergoing armor repairs.   As it left drydock fully rearmored, a pair of Steel Viper Warships came out of hyperspace at a pirate point that was uncomfortably close to their colony of New Ethiopia, the fourth planet in the system to Bismarck's third.   They carried no dropships and guarded no fleet.   The Star Captain, Noel Richards, realized their intent: they were going to bombard the planet, the site of one of their largest civilian populations.   Richards quickly ordered a maximum G thrust to New Ethiopia, which allowed them to beat the sluggish Viper Sovetskii Soyuz cruisers there.
+The journey was a physically punishing ordeal.   However, they found that they could not lure the Viper craft from their target and Star Captain Richards immediatly opened fire on one of the craft.   After two barrages, the Sovetskii Soyuz was dead in space.   Unfortunately, the remaining Viper Warship was almost in position.   The Alexander Harris had also taken serious damage in the fight with the Vipers, and most of its weapons were offline.   Captain Richards and his crew, in an act of ultimate sacrifice, rammed the Viper cruiser, destroying both craft in a giant fireball.   In his honor, the crippled Sovetskii Soyuz was repaired and named for Richards.   Although the Land Shrikes attempted to call for the Vipers' Annihilation based on what was obviously a cowardly attack on their civilian population, becuase they had stopped the Vipers from beginning the bombardment, they had no real proof of their intent.   The Vipers went unpunished, fueling the fires of the Land Shrikes' hatred.
+Deployment
+Three Indafatigables were produced over the course of a decade, and all quickly proved their worth.   Four more were produced in the thirtieth century, two to replace combat losses and another two simply because the ship had proven itself so effective.   These craft were not integrated into the Land Shrikes' existing naval reserves, but formed their own battle group.   In fact, they are not officially listed in the Shrikes' Touman in either report they sent to the Grand Council, as they are part of no Galaxy.   They spend most of their time in orbit above Bismarck, providing a formidable defense against the Clan's enemies.
+However, they are truly in their element in deep raiding.   Although they can operate unsupported for less than half a year, they have enough longevity to be the terror of enemy supply lines.   The Snow Ravens likely ceased their raids on the Land Shrikes in the 2890's because of these craft, as they had no effective counter and were involved in their long standing feud with the Jade Falcons.   Rumor has it that the Ravens won the specifications in a Trial of Possession in the 3000's, and they have their own "Shadow Star" of the craft.   Although there is no direct evidence for this, a number of Jade Falcon supply convoys dissapeared during the recent inter-Clan fighting under mysterious circumstances.
+Class/Model/Name: |
+Indafatiguable (Battlecruiser) |
+Mass: |
+810,000 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+Standard |
+388,800.00 |
+K-F Hyperdrive: |
+Compact (Integrity = 17) |
+366,525.00 |
+Jump Sail: |
+(Integrity = 4) |
+70.00 |
+Structural Integrity: |
+19 |
+15,390.00 |
+Safe Thrust: |
+8 |
+|
+Maximum Thrust: |
+12 |
+|
+Heat Sinks: |
+1,228 Double |
+302.00 |
+Fuel & Fuel Pumps: |
+|
+6,000.00 |
+Bridge & Controls: |
+|
+2,025.00 |
+Food & Water: |
+(167 days supply) |
+200.00 |
+Armor Factor: |
+350 Lamellor Ferro-carbide |
+307.00 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Capital Scale) |
+|
+|
+|
+|
+|
+Fore: |
+|
+66 |
+|
+|
+|
+|
+|
+Fore Left / Right: |
+58 / 58 |
+|
+|
+|
+|
+|
+Aft Left / Right: |
+|
+58 / 58 |
+|
+|
+|
+|
+|
+Aft: |
+|
+52 |
+|
+|
+|
+|
+Equipment & Options: |
+|
+|
+|
+|
+|
+|
+|
+Cargo: |
+|
+|
+Bay 1: |
+Small Craft (1) with 1 door |
+200.00 |
+|
+Cargo (1) |
+193.00 |
+|
+|
+|
+Grav Decks: |
+|
+|
+Grav Decks #1 - 2: |
+(95-meter diameter) |
+100 |
+Crew and Passengers: |
+|
+|
+39 Officers (39 minimum) |
+|
+0.00 |
+176 Crew (168 minimum) |
+|
+0.00 |
+19 Gunners (19 minimum) |
+|
+0.00 |
+5 Bay Personnel |
+|
+0.00 |
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+7 Large Pulse Laser |
+FL/R |
+7(70) |
+7(70) |
+7(70) |
+-- |
+140 |
+84.00 |
+7 Large Pulse Laser |
+FL/R |
+7(70) |
+7(70) |
+7(70) |
+-- |
+140 |
+84.00 |
+2 ER Large Laser |
+FL/R |
+2(20) |
+2(20) |
+2(20) |
+2(20) |
+48 |
+16.00 |
+4 Heavy NPPC |
+L/RBS |
+60 |
+60 |
+60 |
+60 |
+1,800 |
+24,000.00 |
+7 Large Pulse Laser |
+AL/R |
+7(70) |
+7(70) |
+7(70) |
+-- |
+140 |
+84.00 |
+7 Large Pulse Laser |
+AL/R |
+7(70) |
+7(70) |
+7(70) |
+-- |
+140 |
+84.00 |
+2 ER Large Laser |
+AL/R |
+2(20) |
+2(20) |
+2(20) |
+2(20) |
+48 |
+16.00 |
+1 Lot Spare Parts (0.45%) |
+|
+|
+|
+|
+|
+|
+3,645.00 |
+TOTALS: |
+|
+|
+|
+|
+|
+2,456 |
+810,000.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+2,530,848,000 C-Bills |
+Battle Value: |
+70,507 |
+Cost per BV: |
+35,894.99 |
+Weapon Value: |
+32,817 (Ratio = .47) |
+Damage Factors:     |
+SRDmg = 1,733; MRDmg = 1,671; LRDmg = 1,159; ERDmg = 347 |
+Maintenance Point Value:     |
+MPV = 514,746 (19,624 Structure, 437,402 Life Support, 57,720 Weapons) |
+Support Points: |
+SP = 517,725 (101% of MPV) |
+BattleForce2: |
+(Not applicable) |
+Notes: .Dragon designed the craft itself, and the Invincible it was based on. He also provided about half of the fluff, specifically much of the overview and all of the capabilities section. |
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Knightmare |
+0 |
+1/23/2005 |
+|
+Collaboration is always good. Good luck with the remainder of Clan Land Shrike!
+cheers |
+|

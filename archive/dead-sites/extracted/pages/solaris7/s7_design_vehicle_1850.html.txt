@@ -1,0 +1,1336 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=1850
+WAYBACK CAPTURE: 20101014222951
+FILE: pages/solaris7/s7_design_vehicle_1850.html
+TITLE: Artemis Light Strike
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1850
+FRIDAY, OCTOBER 08, 2010
+89 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1850 ]
+Artemis Light Strike
+Level: Custom Level 3 / 3050
+Technology: Clan  Tracked
+Tonnage: 40 Tons
+Designer: master arminas
+Armory: Kerensky Cluster Design and Engineering
+Artemis HMV (Heavy Metal Vee) File
+Faction Availability
+Type/Model: |
+Artemis Base |
+Tech: |
+Clan / 3050 |
+Config: |
+Tracked Omni Vehicle |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+40 tons |
+Power Plant: |
+280 XL Fusion |
+Cruise Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+None
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+Designed to carry out many of the duties of the Chiron Pursuit Tanks in terrain enviroments where hovercraft suffer operational difficulties, the Artemis class Light Tank has proven itself as a flexible and capable vehicle design that is well able to operate in even the most rugged conditions.
+Although slower than the Chiron, the ability of the Artemis to function successfully in rocky, broken, and thickly wooded terrain, and its considerablely thicker protective sheath of armor plating have allowed this light tank and its warrior crews to carve out a niche for themselves in Clans Goliath Scorpion and Hell's Horses.
+Capabilities:
+The Artemis masses 45 metric tons in overall weight and relies upon a 280-rate extra-light fusion engine to achieve a maximum ground speed of 118.8 kilometers per hour.   Few other tracked vehicles are able to match the speed of the Artemis and still manage to carry anything resembling a workable package of armor and weaponry.
+Eight full tons of advanced ferro-fibrous armor plating provide significant protection to both the main hull and the turret.   The thickest armor is found on both the forward section and the turret, each of which can absorb two seperate hits from Class 20 autocannon without breaching the armored hull.   The sides and rear are armored much lighter, but can still resist at least one similar strike from a heavy autocannon each.
+Just like the lighter Chiron, the Artemis uses a three-warrior crew to operate:   a driver, a gunner, and a vehicle commander.   The three are even located in same posistions, with the driver isolated forward and the remaining two crewmen stationed within the turret.
+At fourteen tons, the Artemis's pod space matches that of the Chiron Pursuit Tank.   Design engineers incorporated the same removable turret system into both hulls, allowing for techs in the field to interchange Chiron and Artemis configurations as needed.   As such, the Artemis carries an identical array of weaponry as the lighter and faster Chiron.
+Sleek and low-slung, the warriors assigned to Artemis class vehicles have extensively studied SLDF tactical manuals for armored operations, and will use hull-down firing posistions behind ridges as well as maneuvers such as overwatch and advancing en echleon.   Derided by other Clans as dishonorable, the Scorpions and Horses point to General Kerensky's own journals advocating a different doctrine for armored units versus BattleMech formations.
+Horse and Scorpion stars consisting of Artemis and Nike class vehicles typically advance by points, with each point well seperated from the remainder of the star--though still within weapons range.   The lead point will assume hull-down posistions on a ridge and scan for enemies from this overwatch point as the remainder of the star passes them by.   The process continues to repeat itself, as elements of the star halt and watch over their brothers still on the move.   When the star makes contact with the enemy, one or two points will attack to fix them into posistion, while the remainder maneuvers around to either attack their flank or isolate the enemy from reinforcements.   The Horses especially--with their integrated armor/elemental novas--have experienced success with such tactics against other Clan BattleMech and OmniMech formations.
+Often, the offensive use of what other Clans view as defensive armor manages to catch the enemy commanders off-guard, throwing their own operations orders into disarray.   When this does occur, the Horses will increase the pressure on the unit dramatically, until the enemy either regains his equilibrium or breaks under the stress.
+Variants:
+[Editor's note:   Once again, there has been a dearth of information on specific Horse configurations.   One piece of information gained, however, was that all of them seem to remove the onboard targeting computer and instead use that space for additional weaponry and heat sinks.   Rumor abounds that several Horse configurations use an array of pulse lasers--both large and medium--combined with both standard and streak missile racks.   Other possible configurations include the use of medium-heavy ultra autocannon and the lighter hyper-assault guns recently developed.]
+The Artemis Prime carries two weapons in its turret:   an ER Large Laser is the principle gun, while a ten-tube LRM launcher equipped with Artemis V and a two-ton missile magazine containing twenty-four missile salvoes provides support.   The ER Large Laser is tied into the integral targeting computer allowing for precision aiming at hostile units.
+Configuration A utilizes a single weapon system, a Clan ER PPC; primarily due to the high heat production and need to add an additional five tons of heat sinks.   The weapon itself is one of the most feared Clan guns, with its heavy damage and long-range capabilities.   It is also networked with the onboard targeting computer.
+Configuration B is a general purpose design, featuring a mix of lasers and missiles for engagements against almost any target type at short, medium, and long ranges.   The long range battery consists of a ten-tube LRM launcher with Artemis V fed from a two-ton magazine that contains twenty-four missile salvoes.   At mid-range, a pair of extended-range Medium Lasers join in; both of these guns are linked to the central targeting computer and are capable of delivering highly accurate and precise fire.   A six-tube SRM launcher, also equipped with Artemis V, and fed from a one-ton missile magazine that contains fifteen missile salvoes completes the weapons package, covering the Artemis at short-range.
+The Artemis C uses an Ultra autocannon as its main gun, a Class 5 in this case.   Supplied from a two-ton magazine with forty bursts of fire onboard, the autocannon can use precision targeting information from the main fire-control and targeting computer in single-shot mode, although not in double-shot mode.   At mid-range, a pair of ER Medium Lasers chime in, increasing the average damage this vehicle can unleash by more than 200%.
+The Artemis D features another pair of ER Medium Lasers tied into the targeting computer.   In this case, however, the lasers are mere afterthoughts to the primary weapon:   a twelve-tube Advanced Tactical Missile Launcher fed from a three-ton missile magazine containing fifteen salvoes.   Normal magazine loadout consists of five salvoes each of extended-range, armor-piercing, and high-explosive.
+Finally, the Artemis E was uses a variety of direct-fire energy and ballistic weapons all tied into the targeting computer.   The main gun is an ER Large Laser, while four AP Gauss fed from a two-ton ammunition magazine with sufficient capacity for 80 total bursts of fire make this configuration much feared by enemy infantry and Elementals.   To aid in the task of locating hidden infantry on the battlefield, the Artemis E also mounts an Active Probe in the turret; this system requires a spherical sensor array   fitted atop a one-meter tall mast to be added to the turret roof, making this configuration easily identified with a simple visual inspection of the turret.   An alternate version, the -E2, was developed two years after the introduction of the Artemis, replacing the Active Probe with an ECM Suite to provide electronic warfare support to its starmates.
+Deployment
+With slightly more than one hundred and twenty Artemis class Light Tanks in service, this design is the most frequently encountered of the new OmniVehicles in Goliath Scorpion service, althought it still remains quite rare.   Further acquisition of the tank has been delayed by the high cost in both production resources and maintenance man-hours.
+Among the Hell's Horses, the Artemis serves extensively as a flanker and scout for heavy and assault class 'Mech units, as well as the big guns for Mechanized Strike Clusters.   Found in nearly every Horse front-line cluster, the Artemis is also widespread among their second-line and garrison forces.
+The remaining Clans have expressed little interest in what they characterize as an over-priced, under-gunned, mobile target platform.   Only the Star Adders have made any inquiries into possible batchalls, possibly to incorporate the Artemis into their OpFor Kappa Galaxy in order to train Adder warriors how to properly deal with modern fast and mobile light armor.
+Type/Model: |
+Artemis Base |
+Mass: |
+40 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+20 pts Standard |
+0 |
+4.00 |
+Engine: |
+280 XL Fusion |
+1 |
+8.00 |
+Shielding & Trans Equip: |
+|
+0 |
+4.00 |
+Cruise MP: |
+7 |
+|
+|
+Flank MP: |
+11 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Cockpit & Controls:
+0 |
+2.00 |
+Crew: |
+3 Members |
+0 |
+.00 |
+Armor Factor: |
+154 pts Ferro-Fibrous |
+1 |
+8.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+4 |
+42 |
+|
+Left / Right Sides: |
+4 |
+25/25 |
+|
+Rear: |
+4 |
+20 |
+|
+Turret: |
+4 |
+42 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+0 |
+|
+2 |
+26.00 |
+Items & Tons Left: |
+|
+|
+|
+11 |
+14.00 |
+Calculated Factors: |
+Total Cost: |
+5,699,167 C-Bills |
+Battle Value: |
+184 |
+Cost per BV: |
+30,973.73 |
+Weapon Value: |
+0 / 0 (Ratio = .00 / .00) |
+Damage Factors:     |
+SRDmg = 0; MRDmg = 0; LRDmg = 0 |
+BattleForce2: |
+MP: 7T,    Armor/Structure: 0 / 6 |
+|
+Damage PB/M/L: -/-/-,    Overheat: 0 |
+|
+Class: GM,    Point Value: 2 |
+|
+Specials: omni |
+Created with HeavyMetal Vee
+Type/Model: |
+Artemis Config Prime |
+Tech: |
+Clan / 3050 |
+Config: |
+Tracked Omni Vehicle |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+40 tons |
+Power Plant: |
+280 XL Fusion |
+Cruise Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 ER Large Laser
+1 LRM 10 w/ Artemis V
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Artemis Config Prime |
+Mass: |
+40 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+20 pts Standard |
+0 |
+4.00 |
+Engine: |
+280 XL Fusion |
+1 |
+8.00 |
+Shielding & Trans Equip: |
+|
+0 |
+4.00 |
+Cruise MP: |
+7 |
+|
+|
+Flank MP: |
+11 |
+|
+|
+Heat Sinks: |
+12 Single |
+0 |
+2.00 |
+Cockpit & Controls:
+0 |
+2.00 |
+Crew: |
+3 Members |
+0 |
+.00 |
+Turret Equipment: |
+|
+0 |
+1.00 |
+Armor Factor: |
+154 pts Ferro-Fibrous |
+1 |
+8.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+4 |
+42 |
+|
+Left / Right Sides: |
+4 |
+25/25 |
+|
+Rear: |
+4 |
+20 |
+|
+Turret: |
+4 |
+42 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 ER Large Laser |
+Turret |
+12 |
+|
+1 |
+4.00 |
+1 LRM 10 w/ Artemis V |
+Turret |
+0 |
+24 |
+2 |
+6.00 |
+1 Targeting Computer |
+|
+0 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+12 |
+|
+6 |
+40.00 |
+Items & Tons Left: |
+|
+|
+|
+7 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,219,917 C-Bills |
+Battle Value: |
+1,008 |
+Cost per BV: |
+7,162.62 |
+Weapon Value: |
+876 / 804 (Ratio = .87 / .80) |
+Damage Factors:     |
+SRDmg = 17; MRDmg = 14; LRDmg = 10 |
+BattleForce2: |
+MP: 7T,    Armor/Structure: 0 / 6 |
+|
+Damage PB/M/L: 2/2/2,    Overheat: 0 |
+|
+Class: GM,    Point Value: 10 |
+|
+Specials: omni |
+Created with HeavyMetal Vee
+Type/Model: |
+Artemis Config A |
+Tech: |
+Clan / 3050 |
+Config: |
+Tracked Omni Vehicle |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+40 tons |
+Power Plant: |
+280 XL Fusion |
+Cruise Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 ER PPC
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Artemis Config A |
+Mass: |
+40 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+20 pts Standard |
+0 |
+4.00 |
+Engine: |
+280 XL Fusion |
+1 |
+8.00 |
+Shielding & Trans Equip: |
+|
+0 |
+4.00 |
+Cruise MP: |
+7 |
+|
+|
+Flank MP: |
+11 |
+|
+|
+Heat Sinks: |
+15 Single |
+0 |
+5.00 |
+Cockpit & Controls:
+0 |
+2.00 |
+Crew: |
+3 Members |
+0 |
+.00 |
+Turret Equipment: |
+|
+0 |
+1.00 |
+Armor Factor: |
+154 pts Ferro-Fibrous |
+1 |
+8.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+4 |
+42 |
+|
+Left / Right Sides: |
+4 |
+25/25 |
+|
+Rear: |
+4 |
+20 |
+|
+Turret: |
+4 |
+42 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 ER PPC |
+Turret |
+15 |
+|
+1 |
+6.00 |
+1 Targeting Computer |
+|
+0 |
+|
+1 |
+2.00 |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+15 |
+|
+4 |
+40.00 |
+Items & Tons Left: |
+|
+|
+|
+9 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,285,417 C-Bills |
+Battle Value: |
+1,054 |
+Cost per BV: |
+5,963.39 |
+Weapon Value: |
+765 / 765 (Ratio = .73 / .73) |
+Damage Factors:     |
+SRDmg = 15; MRDmg = 12; LRDmg = 9 |
+BattleForce2: |
+MP: 7T,    Armor/Structure: 0 / 6 |
+|
+Damage PB/M/L: 2/2/2,    Overheat: 0 |
+|
+Class: GM,    Point Value: 11 |
+|
+Specials: omni |
+Created with HeavyMetal Vee
+Type/Model: |
+Artemis Config B |
+Tech: |
+Clan / 3050 |
+Config: |
+Tracked Omni Vehicle |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+40 tons |
+Power Plant: |
+280 XL Fusion |
+Cruise Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 ER Medium Lasers
+1 LRM 10 w/ Artemis V
+1 SRM 6 w/ Artemis V
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Artemis Config B |
+Mass: |
+40 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+20 pts Standard |
+0 |
+4.00 |
+Engine: |
+280 XL Fusion |
+1 |
+8.00 |
+Shielding & Trans Equip: |
+|
+0 |
+4.00 |
+Cruise MP: |
+7 |
+|
+|
+Flank MP: |
+11 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Cockpit & Controls:
+0 |
+2.00 |
+Crew: |
+3 Members |
+0 |
+.00 |
+Turret Equipment: |
+|
+0 |
+1.00 |
+Armor Factor: |
+154 pts Ferro-Fibrous |
+1 |
+8.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+4 |
+42 |
+|
+Left / Right Sides: |
+4 |
+25/25 |
+|
+Rear: |
+4 |
+20 |
+|
+Turret: |
+4 |
+42 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 ER Medium Laser |
+Turret |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+Turret |
+5 |
+|
+1 |
+1.00 |
+1 LRM 10 w/ Artemis V |
+Turret |
+0 |
+24 |
+2 |
+6.00 |
+1 SRM 6 w/ Artemis V |
+Turret |
+0 |
+15 |
+2 |
+4.00 |
+1 Targeting Computer |
+|
+0 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+10 |
+|
+9 |
+40.00 |
+Items & Tons Left: |
+|
+|
+|
+4 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,956,667 C-Bills |
+Battle Value: |
+1,086 |
+Cost per BV: |
+7,326.58 |
+Weapon Value: |
+1,154 / 1,031 (Ratio = 1.06 / .95) |
+Damage Factors:     |
+SRDmg = 28; MRDmg = 17; LRDmg = 5 |
+BattleForce2: |
+MP: 7T,    Armor/Structure: 0 / 6 |
+|
+Damage PB/M/L: 3/3/1,    Overheat: 0 |
+|
+Class: GM,    Point Value: 11 |
+|
+Specials: omni, if |
+Created with HeavyMetal Vee
+Type/Model: |
+Artemis Config C |
+Tech: |
+Clan / 3050 |
+Config: |
+Tracked Omni Vehicle |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+40 tons |
+Power Plant: |
+280 XL Fusion |
+Cruise Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 Ultra AC/5
+2 ER Medium Lasers
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Artemis Config C |
+Mass: |
+40 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+20 pts Standard |
+0 |
+4.00 |
+Engine: |
+280 XL Fusion |
+1 |
+8.00 |
+Shielding & Trans Equip: |
+|
+0 |
+4.00 |
+Cruise MP: |
+7 |
+|
+|
+Flank MP: |
+11 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Cockpit & Controls:
+0 |
+2.00 |
+Crew: |
+3 Members |
+0 |
+.00 |
+Turret Equipment: |
+|
+0 |
+1.00 |
+Armor Factor: |
+154 pts Ferro-Fibrous |
+1 |
+8.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+4 |
+42 |
+|
+Left / Right Sides: |
+4 |
+25/25 |
+|
+Rear: |
+4 |
+20 |
+|
+Turret: |
+4 |
+42 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 Ultra AC/5 |
+Turret |
+0 |
+40 |
+2 |
+9.00 |
+1 ER Medium Laser |
+Turret |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+Turret |
+5 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+|
+0 |
+|
+1 |
+2.00 |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+10 |
+|
+7 |
+40.00 |
+Items & Tons Left: |
+|
+|
+|
+6 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,404,417 C-Bills |
+Battle Value: |
+952 |
+Cost per BV: |
+6,727.33 |
+Weapon Value: |
+856 / 856 (Ratio = .90 / .90) |
+Damage Factors:     |
+SRDmg = 20; MRDmg = 16; LRDmg = 5 |
+BattleForce2: |
+MP: 7T,    Armor/Structure: 0 / 6 |
+|
+Damage PB/M/L: 2/2/1,    Overheat: 0 |
+|
+Class: GM,    Point Value: 10 |
+|
+Specials: omni |
+Created with HeavyMetal Vee
+Type/Model: |
+Artemis Config D |
+Tech: |
+Clan / 3050 |
+Config: |
+Tracked Omni Vehicle |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+40 tons |
+Power Plant: |
+280 XL Fusion |
+Cruise Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 ER Medium Lasers
+1 Adv. Tact. Msl. 12
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Artemis Config D |
+Mass: |
+40 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+20 pts Standard |
+0 |
+4.00 |
+Engine: |
+280 XL Fusion |
+1 |
+8.00 |
+Shielding & Trans Equip: |
+|
+0 |
+4.00 |
+Cruise MP: |
+7 |
+|
+|
+Flank MP: |
+11 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Cockpit & Controls:
+0 |
+2.00 |
+Crew: |
+3 Members |
+0 |
+.00 |
+Turret Equipment: |
+|
+0 |
+1.00 |
+Armor Factor: |
+154 pts Ferro-Fibrous |
+1 |
+8.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+4 |
+42 |
+|
+Left / Right Sides: |
+4 |
+25/25 |
+|
+Rear: |
+4 |
+20 |
+|
+Turret: |
+4 |
+42 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 ER Medium Laser |
+Turret |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+Turret |
+5 |
+|
+1 |
+1.00 |
+1 Adv. Tact. Msl. 12 |
+Turret |
+0 |
+15 |
+2 |
+10.00 |
+1 Targeting Computer |
+|
+0 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+10 |
+|
+7 |
+40.00 |
+Items & Tons Left: |
+|
+|
+|
+6 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,011,667 C-Bills |
+Battle Value: |
+1,298 |
+Cost per BV: |
+5,401.9 |
+Weapon Value: |
+1,026 / 1,026 (Ratio = .79 / .79) |
+Damage Factors:     |
+SRDmg = 24; MRDmg = 19; LRDmg = 2 |
+BattleForce2: |
+MP: 7T,    Armor/Structure: 0 / 6 |
+|
+Damage PB/M/L: 5/4/1,    Overheat: 0 |
+|
+Class: GM,    Point Value: 13 |
+|
+Specials: omni |
+Created with HeavyMetal Vee
+Type/Model: |
+Artemis Config E |
+Tech: |
+Clan / 3050 |
+Config: |
+Tracked Omni Vehicle |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+40 tons |
+Power Plant: |
+280 XL Fusion |
+Cruise Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 ER Large Laser
+4 AP Gausss*
+1 Active Probe
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Artemis Config E |
+Mass: |
+40 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+20 pts Standard |
+0 |
+4.00 |
+Engine: |
+280 XL Fusion |
+1 |
+8.00 |
+Shielding & Trans Equip: |
+|
+0 |
+4.00 |
+Cruise MP: |
+7 |
+|
+|
+Flank MP: |
+11 |
+|
+|
+Heat Sinks: |
+12 Single |
+0 |
+2.00 |
+Cockpit & Controls:
+0 |
+2.00 |
+Crew: |
+3 Members |
+0 |
+.00 |
+Turret Equipment: |
+|
+0 |
+1.00 |
+Armor Factor: |
+154 pts Ferro-Fibrous |
+1 |
+8.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+4 |
+42 |
+|
+Left / Right Sides: |
+4 |
+25/25 |
+|
+Rear: |
+4 |
+20 |
+|
+Turret: |
+4 |
+42 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 ER Large Laser |
+Turret |
+12 |
+|
+1 |
+4.00 |
+4 AP Gausss* |
+Turret |
+0 |
+80 |
+5 |
+4.00 |
+1 Active Probe |
+Body |
+0 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+|
+0 |
+|
+1 |
+2.00 |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+12 |
+|
+10 |
+40.00 |
+Items & Tons Left: |
+|
+|
+|
+3 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,530,417 C-Bills |
+Battle Value: |
+919 |
+Cost per BV: |
+7,106.0 |
+Weapon Value: |
+905 / 905 (Ratio = .98 / .98) |
+Damage Factors:     |
+SRDmg = 20; MRDmg = 11; LRDmg = 6 |
+BattleForce2: |
+MP: 7T,    Armor/Structure: 0 / 6 |
+|
+Damage PB/M/L: 2/2/1,    Overheat: 0 |
+|
+Class: GM,    Point Value: 9 |
+|
+Specials: omni, prb |
+Created with HeavyMetal Vee
+Type/Model: |
+Artemis Config E2 |
+Tech: |
+Clan / 3050 |
+Config: |
+Tracked Omni Vehicle |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+40 tons |
+Power Plant: |
+280 XL Fusion |
+Cruise Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 ER Large Laser
+4 AP Gausss*
+1 ECM Suite
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Artemis Config E2 |
+Mass: |
+40 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+20 pts Standard |
+0 |
+4.00 |
+Engine: |
+280 XL Fusion |
+1 |
+8.00 |
+Shielding & Trans Equip: |
+|
+0 |
+4.00 |
+Cruise MP: |
+7 |
+|
+|
+Flank MP: |
+11 |
+|
+|
+Heat Sinks: |
+12 Single |
+0 |
+2.00 |
+Cockpit & Controls:
+0 |
+2.00 |
+Crew: |
+3 Members |
+0 |
+.00 |
+Turret Equipment: |
+|
+0 |
+1.00 |
+Armor Factor: |
+154 pts Ferro-Fibrous |
+1 |
+8.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+4 |
+42 |
+|
+Left / Right Sides: |
+4 |
+25/25 |
+|
+Rear: |
+4 |
+20 |
+|
+Turret: |
+4 |
+42 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 ER Large Laser |
+Turret |
+12 |
+|
+1 |
+4.00 |
+4 AP Gausss* |
+Turret |
+0 |
+80 |
+5 |
+4.00 |
+1 ECM Suite |
+Body |
+0 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+|
+0 |
+|
+1 |
+2.00 |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+12 |
+|
+10 |
+40.00 |
+Items & Tons Left: |
+|
+|
+|
+3 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,530,417 C-Bills |
+Battle Value: |
+966 |
+Cost per BV: |
+6,760.27 |
+Weapon Value: |
+905 / 905 (Ratio = .94 / .94) |
+Damage Factors:     |
+SRDmg = 20; MRDmg = 11; LRDmg = 6 |
+BattleForce2: |
+MP: 7T,    Armor/Structure: 0 / 6 |
+|
+Damage PB/M/L: 2/2/1,    Overheat: 0 |
+|
+Class: GM,    Point Value: 10 |
+|
+Specials: omni, ecm |
+Created with HeavyMetal Vee
+User Reviews
+10/10/2010
+5   Thunder
+Shiny. (Which is not very informative, But I see no reason to restate the obvious details of this design.)
+10/9/2010
+5   Tigershark
+bit pricy but good.

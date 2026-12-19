@@ -1,0 +1,280 @@
+SOURCE: http://www.solaris7.com/TRO/Spaceship/ShipInfo.asp?ID=945
+WAYBACK CAPTURE: 20071011032844
+FILE: pages/solaris7/s7_design_ship_945.html
+TITLE: Pointless PTL-01A
+
+Checking for Pointless945.hma
+Checking for 945.hma
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #945
+WEDNESDAY, OCTOBER 10, 2007
+UPDATE: 10/10/2007
+23 DOWNLOADS
+Pointless PTL-01A |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Spheroid Dropship |
+Tonnage: |
+400 Tons |
+Designer: |
+Kelgarian Raptor |
+Armory: |
+Madhouse Creations |
+Pointless HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE DECEMBER 28, 3067 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Pointless DropShip |
+Tech: |
+Inner Sphere / 3067 |
+Vessel Type: |
+Spheroid DropShip |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+400 tons |
+Length: |
+38 meters |
+Power Plant: |
+Standard |
+Safe Thrust: |
+4 |
+Maximum Thrust: |
+6 |
+Armor Type: |
+Standard |
+Armament:
+6 Medium Laser
+6 Small Laser
+Class/Model/Name: |
+Pointless DropShip |
+Mass: |
+400 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+Standard |
+104.00 |
+Structural Integrity: |
+10 |
+8.00 |
+Safe Thrust: |
+4 |
+|
+Maximum Thrust: |
+6 |
+|
+Heat Sinks: |
+12 Double |
+.00 |
+Fuel & Fuel Pumps: |
+|
+12.00 |
+Bridge & Controls: |
+|
+3.00 |
+Food & Water: |
+(75 days supply) |
+3.00 |
+Armor Factor: |
+280 Standard |
+15.00 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Fore: |
+|
+80 |
+|
+|
+|
+|
+|
+Left / Right Sides: |
+|
+70 / 70 |
+|
+|
+|
+|
+|
+Aft: |
+|
+60 |
+|
+|
+|
+|
+Equipment & Options: |
+|
+|
+|
+|
+|
+|
+|
+Cargo: |
+|
+|
+Bay 1: |
+BattleMechs (1) with 1 door |
+150.00 |
+Bay 2: |
+Cargo (1) |
+50.00 |
+|
+|
+|
+Crew and Passengers: |
+|
+|
+1 Officers (1 minimum) |
+|
+0.00 |
+3 Crew (2 minimum) |
+|
+0.00 |
+2 Gunners (2 minimum) |
+|
+0.00 |
+2 Bay Personnel |
+|
+0.00 |
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+1 Medium Laser |
+Nose |
+1(5) |
+-- |
+-- |
+-- |
+3 |
+1.00 |
+1 Small Laser |
+Nose |
+0(3) |
+-- |
+-- |
+-- |
+1 |
+0.50 |
+1 Medium Laser |
+FL/R |
+1(5) |
+-- |
+-- |
+-- |
+6 |
+2.00 |
+1 Small Laser |
+FL/R |
+0(3) |
+-- |
+-- |
+-- |
+2 |
+1.00 |
+1 Medium Laser |
+AL/R |
+1(5) |
+-- |
+-- |
+-- |
+6 |
+2.00 |
+1 Small Laser |
+AL/R |
+0(3) |
+-- |
+-- |
+-- |
+2 |
+1.00 |
+1 Medium Laser |
+Aft |
+1(5) |
+-- |
+-- |
+-- |
+3 |
+1.00 |
+1 Small Laser |
+Aft |
+0(3) |
+-- |
+-- |
+-- |
+1 |
+0.50 |
+TOTALS: |
+|
+|
+|
+|
+|
+24 |
+400.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+66,890,544 C-Bills |
+Battle Value: |
+877 |
+Cost per BV: |
+76,272.0 |
+Weapon Value: |
+1,692 (Ratio = 1.93) |
+Damage Factors:     |
+SRDmg = 44; MRDmg = 0; LRDmg = 0; ERDmg = 0 |
+Maintenance Point Value:     |
+MPV = 2,778 (996 Structure, 1,440 Life Support, 342 Weapons) |
+Support Points: |
+SP = 6,865 (247% of MPV) |
+BattleForce2: |
+MP: 4N,    Armor/Structure: 5 / 4 |
+|
+Damage PB/M/L: 2/-/-,    Overheat: 0 |
+|
+Class: DS,    Point Value: 9 |
+|
+Specials: sph |
+|
+|
+|

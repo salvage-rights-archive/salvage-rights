@@ -1,0 +1,205 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=11
+WAYBACK CAPTURE: 20071012184845
+FILE: pages/solaris7/s7_design_battle-armor_11.html
+TITLE: Erinyes Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #11
+TUESDAY, MAY 04, 2004
+UPDATE: 12/12/2004
+833 DOWNLOADS
+Erinyes Battle Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JUNE 12, 3067 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+Type/Model: |
+Erinyes Battle Armor |
+Tech: |
+Clan / 3072 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+10.8 km/h |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Standard |
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+The Erinyes is one of two new forms of space-capable battle armor developed by Clan Snow Raven. Though the Elmeth was still serviceable, the Khans were looking to update, ensuring that Clan Snow Raven remained on top.
+Capabilities:
+The Erinyes is nearly identical to the Elmeth in basic form and function.   Fully kitted at 1,000 kilograms, the Erinyes is equipped with additional micro-thrusters and magnets at the joints, countering reactions and providing a more stable working environment in zero-g.   The addition of a jettisonable fuel tank gives the Erinyes improved thrusting capabilities, allowing it to quickly jet from a boarding shuttle or fighter to the target vessel.   Extra life support gives the Erinyes an additional twelve hours of breathing time, giving the operating Elemental plenty of time to complete the mission objective.   A helmet-mounted searchlight with IR/UV spectrums gives the Erinyes the ability to see in low-light and pitch black environments, such as the depths of space.   Unlike the Elmeth, which featured basic manipulators, the Erinyes features a battle claw enhanced with vibro-blades on the left arm.   The claw features a quartet of 38cm retractable blades around the wrist, with a fith 30cm blade that ejects from the wrist.   This gives the Erinyes formidable close quarters battle capabilities, especially in the tight confines of the starship.   The left arm also features a hardpoint for a secondary weapon, typically a flechette rifle or combat shotgun.   The right arm features regular, four-talon battle claw.   Instead of a modular weapon mount, the Erinyes features the new Clan Micro Pulse Laser, affixing to the forearm.   The casing and muzzle have been reinforced, allowing the laser to be used as a battery ram in close combat.   The Pulse Laser features an additional power pack, giving a 100% increase in the number of shots available.   The right arm also features a second hardpoint for a secondary weapon, giving the Erinyes a deadly arsenal.   The Erinyes does carry 50 kg less armor then the Elmeth, though it still offers plenty protection against the small arms encountered on most space going vessels.
+Deployment
+A relatively new design, the Erinyes is currently being deployed in star strength on most WarShips within the Snow Raven Touman.   Minor clashes with Darke Caste bandits have shown the Erinyes to be a formidable design, which could lead to the complete replacement of the Elmeth design currently in service.
+Type/Model: |
+Erinyes Battle Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid with HarJel |
+0 |
+250 |
+Motive System: |
+Ground Movement (1 MP) |
+0 |
+0 |
+|
+Jump Jets (3 MP) |
+0 |
+150 |
+Armor Type: |
+7 Points Standard |
+0 |
+175 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Battle Vibro-Claw |
+0 |
+50 |
+Right Arm: |
+Battle Claw |
+0 |
+15 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Space Operations Adaptation |
+Body |
+|
+1 |
+100 |
+|
+Semi-Portable Support Pulse Laser |
+RA |
+34 |
+2 |
+165 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+1 |
+5 |
+|
+(Anti-Personnel Weapon Space) |
+LA |
+|
+0 |
+0 |
+|
+Searchlight |
+Body |
+|
+1 |
+5 |
+|
+Cutting Torch |
+LA |
+|
+1 |
+5 |
+|
+Fuel Tank |
+Body |
+|
+1 |
+50 |
+|
+Extended Life Support |
+Body |
+|
+1 |
+25 |
+|
+Anti-Personnel Weapon Mount |
+RA |
+|
+1 |
+5 |
+|
+(Anti-Personnel Weapon Space) |
+RA |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+9 |
+1,000 |
+|
+Slots & Mass Left: |
+|
+|
+1 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+537,500 C-Bills |
+Battle Value: |
+38 (190 for 5) |
+Cost per BV: |
+14,145 |
+Weapon Value: |
+17 (Ratio=.45) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 2,   Specials: mec, soa, car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/7/7/7,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: -2, Running: -4, Sprinting: -6 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +4,   DEX: -1,   RFL: 0 |
+|
+Equipment Rating: F/D/E |
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Spectre |
+0 |
+9/2/2004 |
+|
+WHat is the deal here?
+The AP weapons mount on most of your BA weighs in varying amount. |
+|

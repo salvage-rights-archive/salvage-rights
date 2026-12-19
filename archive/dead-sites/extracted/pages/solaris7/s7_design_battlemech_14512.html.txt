@@ -1,0 +1,148 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=14512
+WAYBACK CAPTURE: 20101016205707
+FILE: pages/solaris7/s7_design_battlemech_14512.html
+TITLE: Archer ARC-2R1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14512
+MONDAY, OCTOBER 11, 2010
+156 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14512 ]
+Archer ARC-2R1
+Level: Custom Level 2 / 2750
+Era [Rules]: Succession Wars [Era Specific]
+Technology: Inner Sphere  Biped
+Tonnage: 70 Tons
+Designer: Teufelhund
+Armory: Combined Armaments Manufacturing Inc.
+Archer HMP (Heavy Metal Pro) File
+Faction Availability
+Brion´s Legion
+Grim Determination
+BattleMech Technical Readout
+Type/Model:    Archer ARC-2R1 (CRR)
+Tech:  Inner Sphere / 2750
+Config:        Biped BattleMech
+Rules: Level 2, Standard design
+Mass:  70 tons
+Chassis:       CAM 70-E Ultraframe Endo Steel
+Power Plant:   280 Standard Fusion
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets:     4 CAM J-556 Maxims Standard Jump Jets
+Jump Capacity: 120 meters
+Armor Type:    CAM Ironhide w/CASE Standard
+Armament:
+4 Blankenburg Technologies Medium Lasers
+2 Valiant Arbalest LRM 15s w/ Artemis IV
+Manufacturer:  Combined Armaments Manufacturing
+Location:    Portland/Periphery
+Communications System:  ComStar Rover
+Targeting & Tracking System:  ComStar Test-2 w/Artemis IV FCS
+------------------------------------------------------------------------------
+==Overview:==
+11 October, 2827: CAM introduces it's third production 'Mech, the 70-ton
+Archer ARC-2R1. The Archer ARC-2R1, like it's predecessor the Archer ARC-2R
+which was first introduced in 2474 by Earthwerks Incorporated, was designed to
+deliver sustained direct or indirect missile bombardment in support of other
+units in the assault. The Archer ARC-2R1 therefore is a simple upgrade meant
+for exactly that with no frills, just enhanced armor, firepower, cooling, ammo
+capacity, and improved tactical maneuverability.
+==Capabilities:==
+As was noted earlier the emphasis on upgrades found within the Archer
+ARC-2R1 were enhanced armor protection, firepower, cooling, ammo capacity and
+improved tactical maneuverability(ie.,,,jumping).
+Armor protection on the Archer ARC-2R1 is rated at 99%, much better than
+it's predecessor, with the added safety feature of CASE equipped ammo bins for
+the twin LRM-15 launchers. This has the dual benefits of better battlefield
+longevity for the machine, and more importantly for the MechWarrior.
+Firepower was improved by not only installing all four medium lasers to
+fire into the forward arc but the powerful Artemis IV FCS(Fire Control System)
+was installed on both Valiant Arbalest LRM-15's. With this enhanced targeting
+system the smaller and lighter LRM-15's can achieve a much higher missile hit
+per salvo than previous, unassisted LRM launchers thereby improving the Archer
+ARC-2R1's overall firepower. Firepower was further improved by installing 10
+double heat-sinks which helped to give the design's weapons a much faster
+cyclic rate as well.
+Along with the already mentioned upgrades the Archer ARC-2R1 carries no
+less than six(6) tons of missile ammunition assuring a long loiter time in the
+field and thusly enabling the machine to perform it's primary mission, direct
+and indirect fire support, to it's upmost capability.
+The final, but definitely not least in upgrades was the installation of
+four CAM J-556 Maxim standard jump jets giving the Archer ARC-2R1 an
+unprecedented 120 meter jump capability. This enables the Archer ARC-2R1 to
+fully maximize any existing terrain cover on any current battlefield, greatly
+enhancing the design's tactical versatility.
+==Battle History:==
+Again, reports are sketchy but indications show that the design has been
+well received by both PCAF and Com Guard using units who appreciate the
+design's enhanced toughness, firepower and above all, maneuverability.
+==Deployment==
+Pre-ComStar Schism: Com Guards, PCAF
+Post-ComStar Schism: Com Guards, PCAF, Inner-Sphere House militaries,
+larger mercenary commands and some Periphery units.
+--------------------------------------------------------
+Type/Model:    Archer ARC-2R1 (CRR)
+Mass:  70 tons
+Equipment: Crits    Mass
+Int. Struct.:  107 pts Endo Steel   14      3.50
+(Endo Steel Loc: 1 HD, 4 LA, 4 RA, 2 LT, 2 RT, 1 LL)
+Engine:        280 Fusion    6     16.00
+Walking MP:   4
+Running MP:   6
+Jumping MP:   4
+Heat Sinks:     10 Double [20]       0       .00
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       .00
+Armor Factor:  216 pts Standard      0     13.50
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     22 31
+Center Torso (Rear): 12
+L/R Side Torso:   15      22/22
+L/R Side Torso (Rear):      8/8
+L/R Arm:  11      22/22
+L/R Leg:  15      30/30
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Medium Laser   RA      3   1      1.00
+1 Medium Laser   LA      3   1      1.00
+1 LRM 15 w/ Artemis IV   RT      5   48     10     14.00
+(Ammo Locations: 3 LT, 3 RT)
+1 Medium Laser   RT      3   1      1.00
+1 LRM 15 w/ Artemis IV   LT      5   4      8.00
+1 Medium Laser   LT      3   1      1.00
+CASE Equipment:  LT     RT   2      1.00
+4 Standard Jump Jets:        4      4.00
+(Jump Jet Loc: 1 LT, 1 RT, 2 CT)
+--------------------------------------------------------
+TOTALS: 22  69     70.00
+Crits & Tons Left:   9       .00
+Calculated Factors:
+Total Cost:        7,682,074 C-Bills
+Battle Value 2:    1,817 (old BV = 1,642)
+Cost per BV2:      4,227.89
+Weapon Value:      1,898 / 1,717 (Ratio = 1.04 / .94)
+Damage Factors:    SRDmg = 26;  MRDmg = 18;  LRDmg = 9
+BattleForce2:      MP: 4J,  Armor/Structure: 5/5
+Damage PB/M/L: 4/4/2,  Overheat: 1
+Class: MH;  Point Value: 18
+Specials: if
+User Reviews
+10/12/2010
+Ice Hellion
+A nice upgrade of the classical Archer.
+Nice job.
+10/12/2010
+4   Grimnahr
+nice work
+10/12/2010
+Warlock
+How could anyone not like this upgrade?
+10/12/2010
+jadedtoxicpixie
+I'll take four - very nice! (I like the switch to all forward facing lasers, too.
+10/11/2010
+4   Ice_Lion
+Nice up-grade, I aprove!! Then again, I'm biased towards Archers, however, easily modified to lvl 1 by dropping Art IV, case, half-ton armor, DHS, and a standard frame, making it a long enduring mech through the 1st, 2nd, and 3rd wars.

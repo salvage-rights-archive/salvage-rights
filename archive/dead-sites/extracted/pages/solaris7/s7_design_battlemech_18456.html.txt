@@ -1,0 +1,223 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18456
+WAYBACK CAPTURE: 20131208072307
+FILE: pages/solaris7/s7_design_battlemech_18456.html
+TITLE: Cutthroat CTH-5T
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18456
+MONDAY, JULY 15, 2013
+163 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18456 ]
+Cutthroat CTH-5T
+Level: Custom Level 2 / 2750
+Era [Rules]: Age of War/Star League [Advanced Rules]
+Technology: Inner Sphere  Biped
+Tonnage: 75 Tons
+Designer: Lonely Coyote
+Armory: N&B Developments
+Faction Availability
+Cutthroat CTH-5T
+Rules Level: |
+Advanced Rules |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+2750 |
+Extinct By: |
+2840 |
+Chassis: |
+CTH-6 Endo-Steel |
+Power Plant: |
+VOX 375 Fusion XL Engine |
+Cruising Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+Rawlings 50 |
+Jump Capacity: |
+150 meters |
+Armor: |
+Kallon Royalstar Standard Armor |
+Armament: |
+1 Parti-Kill Heavy Cannon ER PPC |
+3 Magna Mk II Medium Lasers |
+4 Delta Dart LRM-5s |
+4 LFN Linblad Machine Guns |
+Manufacturer: |
+UW Platteville ASP Team |
+Primary Factory: |
+Star League |
+Communications System: |
+Datacom 26 |
+Targeting and Tracking System: |
+Corean B-Tech |
+Upgrade Cost:
+4 - XL Engine
+3 - Endo Steel
+3 - ER PPC
+2 - Double Heat Sinks
+1 - Swarm Missiles
+Total: 13
+Overview
+The Rexito's success, was both a boon and a burden to the Wisconsin engineering team. Kallon Industries, who sponsored the Rexito's initial development, was granted the rights to produce the design for the Armies of the Star League. A majority of the team was snatched up by Kallon Industries, in order to oversee production, leaving the ASPs under-manned for the development of their Heavy design. Fortunately, Senior Engineer Nathanial Hawk was able to call back to his old Alma Matter, and get an influx of new Alpha Sigma Phi members to flush out his team.
+The new team quickly went to work on developing their Heavy design, combining a wide variety of weapon systems to make a 'Mech that is deadly at all ranges.
+Capabilities
+The base Cutthroat was slow for its weight, coming in with a top speed 10 km/h slower than other 'Mechs its size. The upgrade nearly doubled its speed, with the use of an Extra-light Engine. The Jump Jet suite was maximized, matching the maneuverability of some of the best Medium 'Mechs out there, while supporting a weapon load that is hard to match.
+The CTH-5T is capable at all ranges, able to hit from afar with a score of Long Range Missiles on one side, followed closely by the Extended Range Particle Cannon on the other. If an opponent manages to get up-close and personal, a trio of Medium Lasers can replace the LRMs. Four Arm-mounted Machineguns round out the Cutthroat's weaponry, making life difficult for any Infantry unit that ventures too close.
+When the new ASP team members joined the fight, they smuggled in one last surprise for opponents at range.
+Swarm Missiles.
+These babies maximize the effectiveness of the massed Light LRM racks, by making sure that every missile finds a target. It might be plink-a-dink, but it's all of the time, from a chassis that can decide to stay at range, or close at will.
+Technology Base: |
+Inner Sphere |
+75.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+18,557,000 C-Bills |
+BV2: |
+1,854 |
+Tech Rating/Era Availability: |
+E/E-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Endo-Steel |
+4.00 |
+Internal Locations: 1 CT, 3 LT, 4 LA, 4 RA, 1 LL, 1 RL |
+Engine: |
+375 |
+XL Fusion Engine |
+19.50 |
+Walking MP: |
+5 |
+Running MP: |
+8 |
+Jumping MP: |
+5 Standard |
+Jump Jet Locations: 1 CT, 1 LT, 1 RT, 1 LL, 1 RL |
+5.00 |
+Heat Sinks: |
+12 (24) - Double (12 in engine) |
+2.00 |
+Gyro: |
+Standard |
+4.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+224 points - Standard Armor |
+14.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+23 |
+36 |
+Center Torso (rear): |
+|
+9 |
+R/L Torso: |
+16 |
+24 |
+R/L Torso (rear): |
+|
+8 |
+R/L Arm: |
+12 |
+24 |
+R/L Leg: |
+16 |
+29 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Medium Laser |
+RA |
+3 |
+1 |
+1.00 |
+2 Machine Guns |
+RA |
+0 |
+2 |
+1.00 |
+Medium Laser |
+LA |
+3 |
+1 |
+1.00 |
+2 Machine Guns |
+LA |
+0 |
+2 |
+1.00 |
+4 LRM-5s |
+RT |
+8 |
+4 |
+8.00 |
+ER PPC |
+LT |
+15 |
+3 |
+7.00 |
+Medium Laser |
+HD |
+3 |
+1 |
+1.00 |
+@LRM-5 (Swarm) (72) |
+RT |
+-- |
+3 |
+3.00 |
+@MG (1/2) (100) |
+LT |
+-- |
+1 |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 19 |
+5j |
+3 |
+3 |
+2 |
+0 |
+3 |
+1 |
+Structure: 3 |
+|
+Special Abilities: SRCH, ES, SEAL, SOA, IF 1 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+7/18/2013
+4   jadedtoxicpixie
+Fast and jumpy, great ranged hole punch-splatter combo and very decent close in weapons suite. I'd be happy to drop a bit of armour for CASE though, as there's a lot of ammo there...
+7/15/2013
+Warhawk
+Nice use of upgraded tech to turn the 'Mech into a solid and very mobile design. Only gripe is the lack of CASE, but with the XL it is a moot point.
+Design Updated on 7/15/2013 6:36:21 AM

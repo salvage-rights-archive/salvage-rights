@@ -1,0 +1,194 @@
+SOURCE: http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1190
+WAYBACK CAPTURE: 20071013074019
+FILE: pages/solaris7/s7_design_vehicle_1190.html
+TITLE: Minnow Smuggling Ship Type A
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1190
+WEDNESDAY, FEBRUARY 07, 2007
+74 DOWNLOADS
+Minnow Smuggling Ship Type A |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Hydrofoil |
+Tonnage: |
+15 Tons |
+Designer: |
+Kit |
+Armory: |
+Custom Naval TRO |
+Minnow Smuggling Ship HMV (Heavy Metal Vee) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE OCTOBER 22, 2750 |
+** FOR ISF USE ONLY ** |
+|
+|
+Type/Model: |
+Minnow Smuggling Ship Type A |
+Tech: |
+Inner Sphere / 2750 |
+Config: |
+Hydrofoil |
+Rules: |
+Level 1, Standard design |
+|
+|
+Mass: |
+15 tons |
+Power Plant: |
+45 Generic I.C.E. |
+Cruise Speed: |
+108.0 km/h |
+Maximum Speed: |
+162.0 km/h |
+Armor Type: |
+Various Standard |
+Armament:
+1 SRM 2 (OS)
+Manufacturer:    Various
+Location:    Various
+Communications System:    None
+Targeting & Tracking System: None
+Overview:
+Piracy has been a problem that governments have to constantly struggle with.   The problem is a difficult one to solve as pirate and smuggling groups can spring up in very short order and relocate to a different operation area just as quickly.
+The problem is especially bad on any planet which has a significant number of bodies of water.   While transportation of goods by aircraft or dropship have become the norm, transportation of goods by boat is still common.   Used normally for bulk shipments which do not need to arrive quickly or for short distance transportation jobs where the cost of transportation by dropship or aircraft is difficult to justify, these ships are prime targets for the desperate or greedy.
+The Minnow Smuggling Ship isn't an offical class as such.   Rather, the term became standard when refering to any pirate or smuggling ship that was particularly small and fast.   Several trends did happen to emerge, however.
+Capabilities:
+The Type A Minnow was the first one regularly seen across several planets.   The designation did not come from any standardized build, but rather from the use of a one shot SRM2 weapon system.   This was usually simply bolted onto the deck of the ship, and while it was vunerable to weapon fire provided enough of a punch to disable the majority of civilan ships.
+Hydrofoils were a common choice for pirates for several reasons.   The primary reason was that they could reach a high top speed when powered by a realitively small and common engine.   In addition, once a Hydrofoil was up to speed it would be lifted up out of the water which let it escape into shallow areas safey where many enemies would have trouble persuing.
+The majority of Minnows also made accomidations for a small crew.   Although these were generally insufficent for more than a single day voyage, many ships were able to transport between 4 and 7 people.   Often times the crew accomidations would be simply sectioned off from a cargo hold for the transport of loot or smuggled goods.
+Variants:
+As all Minnow Smuggling Ships are cobbled together by individuals with whatever is available there are too many variants to list, however there are several particularly popular loadouts.
+Recently a large number of Minnow ships have been appearing which make use of rocket launcher weapons.   This move is mostly driven by the low cost of rockets that is coupled with their much higher damage output when compared to conventional militarion single shot missile launchers.
+Another popular version makes use of machine guns mounted on the deck on simple swivels.   These have the advantage of being more useful in a prolonged firefight while only using up easy to obtain rounds.   Unfortunately it also comes at the cost of lower effective range.
+A final version that started to emerge during the Succession Wars featured a single turret mounted small laser.   This design has also been gaining popularity because it is a fairly easy modification and does not require additional munitions to operate.
+Type/Model: |
+Minnow Smuggling Ship Type A |
+Mass: |
+15 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+8 pts Standard |
+0 |
+1.50 |
+Engine: |
+45 I.C.E. |
+0 |
+2.00 |
+Cruise MP: |
+10 |
+|
+|
+Flank MP: |
+15 |
+|
+|
+Heat Sinks: |
+0 Single |
+0 |
+.00 |
+Cockpit & Controls:
+0 |
+1.00 |
+Crew: |
+1 Members |
+0 |
+.00 |
+Lift Equipment: |
+|
+0 |
+1.50 |
+Armor Factor: |
+24 pts Standard |
+0 |
+1.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+2 |
+10 |
+|
+Left / Right Sides: |
+2 |
+5/5 |
+|
+Rear: |
+2 |
+4 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 SRM 2 (OS) |
+Front |
+0 |
+|
+1 |
+1.50 |
+Cargo Bay Capacity |
+Body |
+0 |
+|
+1 |
+5.00 |
+Crew Hold |
+Body |
+0 |
+|
+1 |
+.50 |
+Reserve Fuel Tank |
+Body |
+0 |
+|
+1 |
+.50 |
+TOTALS: |
+|
+0 |
+|
+4 |
+15.00 |
+Items & Tons Left: |
+|
+|
+|
+4 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+103,500 C-Bills |
+Battle Value: |
+29 |
+Cost per BV: |
+3,568.97 |
+Weapon Value: |
+3 / 3 (Ratio = .10 / .10) |
+Damage Factors:     |
+SRDmg = 3; MRDmg = 0; LRDmg = 0 |
+BattleForce2: |
+MP: 10N,    Armor/Structure: 0 / 1 |
+|
+Damage PB/M/L: -/-/-,    Overheat: 0 |
+|
+Class: NS,    Point Value: 0 |
+|
+Specials: tran5 |
+Created with HeavyMetal Vee
+|
+|
+|

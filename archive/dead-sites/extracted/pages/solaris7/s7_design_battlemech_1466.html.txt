@@ -1,0 +1,219 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1466
+WAYBACK CAPTURE: 20050924181652
+FILE: pages/solaris7/s7_design_battlemech_1466.html
+TITLE: Frost Wyrm FW8-A
+
+Frost Wyrm - FW8-A : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1466
+TUESDAY, AUGUST 19, 2003
+UPDATE: 12/11/2004
+94 DOWNLOADS
+Frost Wyrm FW8-A |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+60 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+BMI (BattleMech Designer) File |
+Faction Availability |
+|
+Taurian Concordat |
+Periphery |
+|
+BATTLEROM IMAGE JANUARY 30, 3063 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Ferro-Fibrous |
+Tons |
+3 |
+10.5 |
+Head |
+3 |
+9 |
+Center Torso |
+20 |
+28/9 |
+L/R Torso |
+14 |
+21/7 |
+L/R Arm |
+10 |
+17 |
+L/R Leg |
+14 |
+26 |
+|
+Standard |
+Battle Value: |
+1564 |
+|
+C-Bill Cost: |
+5,976,960 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Gauss Rifle |
+RT |
+7 |
+15 |
+2 |
+Ammo (Gauss Rifle) 8 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+1 |
+ER Medium Laser |
+RA |
+1 |
+1 |
+1 |
+ER Medium Laser |
+LT |
+1 |
+1 |
+1 |
+ER Medium Laser |
+CT |
+1 |
+1 |
+|
+Totals |
+|
+14 |
+21.5 |
+B |
+Battle Value: |
+1376 |
+|
+C-Bill Cost: |
+6,015,360 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+RT |
+3 |
+7 |
+1 |
+ER Large Laser |
+LT |
+2 |
+5 |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+2 |
+Medium Laser |
+RA |
+2 |
+2 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+2 |
+Double Heat Sink |
+LT |
+6 |
+2 |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+|
+Totals |
+|
+22 |
+21 |
+|
+Overview: |
+Note: The B variant has 0.5t more armor.
+The Frost Wyrm was created to satisfy the need for
+quicker line 'Mechs in the Taurian Defence Force. When
+it comes to production, most of
+the general combat 'Mechs are sturdy heavies like the
+Thunderbolt and Warhammer, while the TDF's medium
+'Mech production output consists solely of Griffin support
+'Mechs, and in latter years, the slow Marshal.
+To complement this, a sturdy combat 'Mech with
+a top speed of
+over 85 kph was requested by the TDF, and the result
+was
+the Frost Wyrm. |
+Configuration / Variants: |
+Both Frost Wyrm are reduced, standard-engine versions of two Inner Sphere designs - the Jinggau and the Maelstrom.
+The A loses the jumpjets and pulselaser of the Jinggau, retaining the torso-mounted
+Gauss rifle. The quad array ERMLs also remains, coming in to play at medium-short
+ranges.
+The B variant is the little brother of the Maelstrom. The
+difference is that while
+the Maelstrom was made to alpha without any waste heat
+at all, the Frost Wyrm needs to cut away the ERLL or the
+ERPPC when using the MLs, as to not overload the 14
+double heatsinks installed. |
+Deployment: |
+The first few 'Mechs of this kind are currently coming out of the factories, and are spread around in various Taurian heavy and medium units. |
+|
+|
+|
+|
+|

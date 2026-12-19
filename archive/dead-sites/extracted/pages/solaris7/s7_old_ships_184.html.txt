@@ -1,0 +1,112 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=184
+WAYBACK CAPTURE: 20000305213332
+FILE: pages/solaris7/s7_old_ships_184.html
+TITLE: Invader II Class Jumpship
+
+Invader II Class Jumpship
+Designer: e-mail-removed
+Tech: Star League
+Introduced: 3050
+Mass: 160000 tons
+Length: 505 meters
+Width: 65 meters
+Height: 65 meters
+Sail Diameter: None meters
+Fuel: 70 tons
+Tons/Burn-day: See Notes
+Safe Thrust: .2
+Maximum Thrust:
+Sail Integrity: None
+KF Drive Integrity: 5
+Heat Sinks: 116116
+Structural Integrity: 1
+Armor
+Fore: 10
+Fore-Sides: 10
+Aft-Sides: 9
+Aft: 8
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+AL |
+PPC |
+10 |
+1 |
+1 |
+- |
+- |
+Y |
+AR |
+PPC |
+10 |
+1 |
+1 |
+- |
+- |
+Y |
+FL |
+PPC |
+10 |
+1 |
+1 |
+- |
+- |
+Y |
+FR |
+PPC |
+10 |
+1 |
+1 |
+- |
+- |
+Y |
+Cargo: 522 tons
+Bay 1:
+N/A
+(1)
+1
+Door(s)
+Bay 2:
+Cargo
+(2)
+2 Door(s)
+Bay 3:
+Small Craft
+(3)
+1 Door(s)
+Dropship Capacity: 4
+Grav Deck: 1
+Escape Pods: 6
+Life Boats: 0
+Crew: 24
+Armament
+4 PPC's
+Notes: This is an upgraded version of the
+Invader class JumpShip. Lacking a
+jumpsail instead it has a series of 8
+400-class fusion engines. The power
+from these engines is greater than that
+of the original Invader's jumpsail. A
+fourth docking adapter was added to
+carry a 4th dropship. Drive charging
+times are the same as if the ship were
+using a jumpsail. The enginges are in
+the bays where the jumpsail would
+occupy.
+History: Originally designed by the explorer
+corps as a long range and durable
+transport. Capable of carrying an army
+with support elements into battle it
+has taken favor of Precentor Marshall
+Focht as a troop transport. Currently
+only 4 of these vessels are
+operational, they were constructed at
+the O'Neil yards before the yards fell
+to Word of Blake in 3058.

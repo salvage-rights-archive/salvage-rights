@@ -1,0 +1,84 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18929
+WAYBACK CAPTURE: 20140404005507
+FILE: pages/solaris7/s7_design_battlemech_18929.html
+TITLE: Bud BU-6D
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18929
+SATURDAY, FEBRUARY 08, 2014
+61 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18929 ]
+Bud BU-6D
+Level: Custom Level 2 / 2750
+Era [Rules]: All Eras (non-canon) [Tournament Legal]
+Technology: Clan  Biped
+Tonnage: 40 Tons
+Designer: User D.W.
+Armory: Dreamworks Inc.
+Bud BU-6D
+Rules Level: | Tournament Legal |
+Technology Base: | Clan |
+Chassis Config: | Biped |
+Production Year: | 0 |
+Earliest Production Year: | 2826 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 240 Fusion XL Engine |
+Cruising Speed: | 64.8 km/h |
+Maximum Speed: | 97.2 km/h |
+Jump Jets: | Unknown |
+Jump Capacity: | 180 meters |
+Armor: | Unknown Ferro-Fibrous |
+Armament: |
+3 Streak SRM-6s |
+4 ER Medium Lasers |
+Manufacturer: | Lee Systems |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Technology Base: | Clan | 40.00 tons |
+Chassis Config: | Biped | Cost: | 7,356,160 C-Bills |
+BV2: | 2,177 | Tech Rating/Era Availability: | F/X-D-D-A |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 2.00 |
+Internal Locations: 2 LT, 3 RT, 1 LA, 1 RA |
+Engine: | 240 | XL Fusion Engine | 6.00 |
+Walking MP: | 6 |
+Running MP: | 9 |
+Jumping MP: | 6 Standard |
+Jump Jet Locations: 3 LT, 3 RT | 3.00 |
+Heat Sinks: | 11 (22) - Double (9 in engine) | 1.00 |
+Heat Sink Locations: 1 LL, 1 RL |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: | 134 points - Ferro-Fibrous | 7.00 |
+Armor Locations: 1 HD, 2 LT, 1 RT, 2 LA, 1 RA |
+CASE Locations: LT, RT | 0.00 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 12 | 17 |
+Center Torso (rear): | | 6 |
+R/L Torso: | 10 | 15 |
+R/L Torso (rear): | | 5 |
+R/L Arm: | 6 | 12 |
+R/L Leg: | 10 | 19 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+2 ER Medium Lasers | RA | 10 | 2 | 2.00 |
+2 ER Medium Lasers | LA | 10 | 2 | 2.00 |
+Streak SRM-6 | RT | 4 | 2 | 3.00 |
+Streak SRM-6 | LT | 4 | 2 | 3.00 |
+Streak SRM-6 | CT | 4 | 2 | 3.00 |
+@Streak SRM-6 (15) | RT | -- | 1 | 1.00 |
+@Streak SRM-6 (15) | LT | -- | 1 | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 4 | Points: 22 |
+6j | 5 | 5 | 0 | 0 | 2 | 2 | Structure: 2 | |
+Special Abilities: CASE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+2/8/2014
+Ice Hellion
+I would have gone for standard SRM allowing the Bud to load Inferno and normal ammo and giving it the flexibility to be used against different targets.

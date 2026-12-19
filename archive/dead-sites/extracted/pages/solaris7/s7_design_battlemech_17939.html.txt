@@ -1,0 +1,86 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=17939
+WAYBACK CAPTURE: 20130202091337
+FILE: pages/solaris7/s7_design_battlemech_17939.html
+TITLE: Locust IIC 10
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #17939
+THURSDAY, JANUARY 24, 2013
+100 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=17939 ]
+Locust IIC 10
+Level: Custom Level 2 / 3075
+Era [Rules]: All Eras (non-canon) [Tournament Legal]
+Technology: Clan  Biped
+Tonnage: 25 Tons
+Designer: Breetai
+Armory: Clantech
+Locust IIC 10
+Rules Level: | Tournament Legal |
+Technology Base: | Clan |
+Chassis Config: | Biped |
+Production Year: | 3090 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 275 Fusion XL Engine |
+Cruising Speed: | 118.8 km/h |
+Maximum Speed: | 183.6 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Unknown Ferro-Fibrous |
+Armament: |
+3 Heavy Medium Lasers |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+The Locust IIC 10 is an attempt to revitalise the ageing second-line 'Mech in line with the post-jihad tendency for 'Mechs to be faster and harder-hitting. The end result is a blindingly fast, brutal, kamikaze design that can often use its superior manoeuvrability to cripple 'Mechs many times its own weight. It has a particular popularity amongst young warriors aiming to prove themselves, but also is rapidly becoming the darling of Solhama units; a do-or-die approach being quite an attractive prospect to a Clan Mechwarrior aiming to prove their worth.
+Capabilities
+The Locust IIC 10 carries a class-275 Extralight Engine that takes up almost a third of its total mass, and propels it to an impressive 170kmph - faster than most 'Mechs, and capable of matching even a Firemoth over time thanks to its reliance on raw speed rather than MASC. 4.5 tons of Ferro Fibrous armour provides it with near the maximum protection for a 25-ton Battlemech; a concession to protection focussed not so much on protecting its pilot's life, as it is to ensuring that they will get in at least a few hits before expiring. With regards to its offensive power, the Locust IIC 10 deals heavy damage. A trio of Heavy Medium Lasers, slaved into a Targeting Computer in order to offset their inherent inaccuracy, can each deal respectable penetration to enemy armour. This is compounded by the Locust IIC 10's blinding speed, which allows it to strike at the vulnerable rear armour of heavier 'Mechs; potentially dealing crippling critical damage, or even gutting the enemy with a modicum of luck. The fact that it needs to close in to damage the enemy is a minor weakness not due to any inability to do so, but rather due to its vulnerability to pulse weaponry - the bane of any modern light 'Mech. That being said, as a 'no guts, no glory' design it certainly fulfils its remit, and seldom fails to make an impact on the battlefield.
+Technology Base: | Clan | 25.00 tons |
+Chassis Config: | Biped | Cost: | 4,514,792 C-Bills |
+BV2: | 1,186 | Tech Rating/Era Availability: | F/X-X-D |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 1.50 |
+Internal Locations: 7 RA |
+Engine: | 275 | XL Fusion Engine | 8.00 |
+Walking MP: | 11 |
+Running MP: | 17 |
+Jumping MP: | 0 |
+Heat Sinks: | 11 (22) - Double (11 in engine) | 1.00 |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: | 86 points - Ferro-Fibrous | 4.50 |
+Armor Locations: 7 LA |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 8 |
+Center Torso: | 8 | 13 |
+Center Torso (rear): | | 3 |
+R/L Torso: | 6 | 10 |
+R/L Torso (rear): | | 2 |
+R/L Arm: | 4 | 7 |
+R/L Leg: | 6 | 12 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Heavy Medium Laser | RA | 7 | 2 | 1.00 |
+Heavy Medium Laser | LA | 7 | 2 | 1.00 |
+Heavy Medium Laser | CT | 7 | 2 | 1.00 |
+Targeting Computer | HD | -- | 1 | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 3 | Points: 12 |
+11 | 4 | 4 | 0 | 0 | 1 | 0 | Structure: 1 | |
+Special Abilities: ENE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+1/27/2013
+Donteras
+Imagine what this would be like if it had the improved Heavies. People would be targeting these things as if they were Atlases.
+1/26/2013
+5   Limerickcot
+Whereas I can most definitely see that a TC is a perfect match for this machine. I wouldn't waste it on any earlier version using just standard ERML's but with the Heavy's - oh yeah! Lay it on!
+1/26/2013
+5   mobiusguy
+While I'm not entirely sure about a TC for a Second Line mech. I love (hate) this design! This is what a Clan Locust SHOULD be.

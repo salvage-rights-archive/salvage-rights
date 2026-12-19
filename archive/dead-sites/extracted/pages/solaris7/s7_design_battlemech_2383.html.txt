@@ -1,0 +1,204 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2383
+WAYBACK CAPTURE: 20071012143406
+FILE: pages/solaris7/s7_design_battlemech_2383.html
+TITLE: Stone Rhino SRH-2
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2383
+SATURDAY, NOVEMBER 15, 2003
+UPDATE: 12/28/2004
+244 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2383]
+|
+Stone Rhino SRH-2 |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+User A.R. (3) |
+Armory: |
+Hannover Mekwerken |
+|
+Faction Availability |
+|
+ComStar |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE SEPTEMBER 19, 2750 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 200 |
+8.5T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+2 MP |
+Run: |
+3 MP |
+Jump: |
+2 MP |
+Double Heat Sinks: |
+14 [28] |
+4T |
+|
+8 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+10 |
+18 |
+Head |
+3 |
+9 |
+Center Torso |
+31 |
+46/15 |
+L/R Torso |
+21 |
+27/14 |
+L/R Arm |
+17 |
+32 |
+L/R Leg |
+21 |
+36 |
+|
+Standard |
+Battle Value: |
+2053 |
+|
+C-Bill Cost: |
+8,497,168 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Pulse Laser |
+LA |
+2 |
+7 |
+2 |
+Double Heat Sink |
+LA |
+6 |
+2 |
+1 |
+Large Pulse Laser |
+RA |
+2 |
+7 |
+2 |
+Double Heat Sink |
+RA |
+6 |
+2 |
+1 |
+Gauss Rifle |
+LT |
+7 |
+15 |
+2 |
+Ammo (Gauss Rifle) 8 |
+LT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+1 |
+Gauss Rifle |
+RT |
+7 |
+15 |
+2 |
+Ammo (Gauss Rifle) 8 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+Small Laser |
+H |
+1 |
+0.5 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+1 |
+Jump Jets |
+RL |
+1 |
+2 |
+1 |
+Jump Jets |
+LL |
+1 |
+2 |
+|
+Totals |
+|
+46 |
+54.5 |
+|
+Overview: |
+Hannover Mekwerken recognised the Stone Rhino as a good design at the core and experimented with it after the civil war. |
+Capabilities: |
+By reducing speed the weight problem was solved. Also, a pair of double-strength heat sinks were installed in each arm to help cope with heat emmission associated with pulse lasers. Since the smaller engine could not power all three jump jets, the one in the central torso was replaced with a medium pulse laser. The design was now slightly overweight, so the small and medium lasers were downgraded to standard technology. |
+Configuration / Variants: |
+This is a variant of the SRH-1 Stone Rhino ('Amaris' Folly') |
+Battle History: |
+None |
+Deployment: |
+The few built were confiscated by officials shortly after Kjerjenskijs exodus. Their further fate is unknown. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+StarColonel |
+0 |
+9/21/2007 |
+|
+good fire power with bad maneuverability equals a dead mech... Seeing as this is my most favorite of the clan mechs i think i can say this design needs some help in the speed department. even with the weapons this giant carries a light fast mech could take it down by always getting into its back side... but never the less i like this design.... |
+|

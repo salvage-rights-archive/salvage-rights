@@ -1,0 +1,183 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10025
+WAYBACK CAPTURE: 20080531172052
+FILE: pages/solaris7/s7_design_battlemech_10025.html
+TITLE: Reliant GZT-REL-2C
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10025
+TUESDAY, MAY 27, 2008
+UPDATE: 5/27/2008
+40 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10025]
+Reliant GZT-REL-2C |
+Level: |
+Custom
+Level 2
+/ 2750 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+75
+Tons |
+Designer: |
+Fang
+|
+Armory: |
+Ground Zero Salvage and Technology
+|
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE DECEMBER
+28, 2755 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+7.5 |
+12 |
+Head |
+3 |
+9 |
+Center Torso |
+23 |
+30/11 |
+L/R Torso |
+16 |
+18/7 |
+L/R Arm |
+12 |
+19 |
+L/R Leg |
+16 |
+27 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LRM-10 |
+RA |
+2 |
+5 |
+2 |
+Medium Laser |
+RT |
+2 |
+2 |
+1 |
+Large Laser |
+RT |
+2 |
+5 |
+1 |
+SRM-6 |
+LT |
+2 |
+3 |
+2 |
+Medium Laser |
+LT |
+2 |
+2 |
+1 |
+Large Laser |
+LT |
+2 |
+5 |
+1 |
+Ammo (LRM-10) 12 |
+LT |
+1 |
+1 |
+1 |
+Ammo (SRM-6) 15 |
+LT |
+1 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+LRM-10 |
+LA |
+2 |
+5 |
+1 |
+Ammo (LRM-10) 12 |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+18 |
+30.5 |
+|
+Overview: |
+Ground Zero's first attempt at a truly modular machine actually took place durint the waning of the Star League. The original intent was to create a machine that could be easily maintained and repaired, while upgrades and battlefield replacements could be performed with simplicity instead of a long involved operation. While the Reliant never made it to full production, its blueprints and initial testing records are still in the GZT database and are currently in use as a tool for Ground Zero to eventually create their own true OmniMech. |
+Capabilities: |
+At first glance, the reliant seems in exercise in excess. It initially has 10 double heatsinks, but a sustained fire rate or alpha strike generates more than twice the amount of heat it can dissipate. But heat was not the designers main concern. The Reliants strengths are not readily visible in its weapons load or battlefield performance. The mech's engineers were going for something that had not been done before, and had they succeeded, history would likely have had a very different telling. The Reliant was one of the first mechs in dewvelopment to utilize a modular composition. The arm andmost of the torso weapons have a "Hot Swap" approach in that all it takes is the release of several clamps and plugs to remove the module. A ready replacement can be installed just as easily. Most of the electronics and armor are also constructed with a modular design. During tests, the Reliant performed fairly well against other GZT test designs, but scored incredible marks when battlefield repairs were underway. A team of techs could easily repair or replace components and perform upgrades to the Reliant in half the time of conventional designs. The only downside at the time was that all modules had to be GZT produced. Armor patches had to be preformed by Ground Zero and standard patches took longer to mount on the Reliant. GZT was working on a way to use non proprietary armor and weapons when war broke out and all research on the Reliant ceased. With the current technology level and access to salvaged Clan and Inner Sphere omni Ground Zero hopes to ressurrect the Reliant or introduce a new design utilizing omni technology. |
+Configuration / Variants: |
+No variants were ever recorded. It is assumed that Ground Zero had several variant weapon modules created containing various missile and laser weapons, as well as additional heatsinks if needed. |
+Battle History: |
+no battle history exists at this time. |
+Deployment: |
+The Reliant was never produced for deployment. There were a dozen prototypes created, and all but three are accounted for. One remains intact in Ground Zero's Taurian facilities while eight were known to have been destroyed or scrapped over the centuries. |
+|
+User Reviews
+5/27/2008
+Ice Hellion
+I would not say that it is bad: you can fire your two LRM-10 together with one Large Laser and switch after that to the SRM-6 and the 4 Medium Lasers.
+It has only one problematic Large Laser that could be exchanged for more armour and a Guardian ECM or Artemis IV.
+As far as the modular design is concerned, I would like to know how it links with the Mercury.
+Interesting concept.
+5/27/2008
+Prince of Darkness
+Even with DHS, this thing is an oven within the short ranges. Personally, I'd ditch a couple of ML's and the SRM 6 for 2 SRM 4's and two tons of ammo. Then i'd try to get more DHS for the shorter-ranged fights.

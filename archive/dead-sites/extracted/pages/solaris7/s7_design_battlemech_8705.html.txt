@@ -1,0 +1,212 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8705
+WAYBACK CAPTURE: 20071014094451
+FILE: pages/solaris7/s7_design_battlemech_8705.html
+TITLE: Thunderbolt A-1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8705
+TUESDAY, JULY 24, 2007
+UPDATE: 7/25/2007
+79 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8705]
+|
+Thunderbolt A-1 |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+65 Tons |
+Designer: |
+TechWarrior |
+Armory: |
+Skilpadde Armory Inc. |
+|
+Faction Availability |
+|
+Outworlds Alliance |
+Periphery |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE FEBRUARY 1, 2560 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model:
+|
+Thunderbolt A-1
+|
+Tech:
+|
+Inner Sphere / 3025
+|
+Config:
+|
+Biped BattleMech
+|
+Rules:
+|
+Level 1, Modified design
+|
+|
+|
+Mass:
+|
+65 tons
+|
+Chassis:
+|
+Earthwerks Incorporated
+|
+Power Plant:
+|
+260 Magna Fusion
+|
+Walking Speed:
+|
+32.4 km/h
+|
+Maximum Speed:
+|
+54.0km/h
+|
+Jump Jets:
+|
+2 Firestone Radial 6s
+|
+Jump Capacity:
+|
+60.0 meters
+|
+Armor Type:
+|
+Glasglow Limited
+|
+Armament:
+LA: 1 Large Laser
+LT : 1 SRM-2 (1 ton ammo)
+RA:   2 Medium Lasers
+RT: 1 LRM-10 (2 tons ammo)
+CT : Jump Jet
+LL: Jump Jet
+RL: Jump Jet
+Manufacturer:    Skilpadde Armory Inc.
+Communications System:   Neil 8000
+Targeting & Tracking System: RCA Instatrac Mark X
+Equipment |
+|
+Mass: |
+Internal Structure: |
+|
+6.5 |
+Engine: |
+195 |
+8.0 |
+Walking MP: |
+3 |
+|
+Running MP: |
+5 |
+|
+Jumping MP: |
+3 |
+|
+Heat Sinks: |
+23 |
+13 |
+Gyro: |
+|
+2 |
+Cockpit: |
+|
+3 |
+Armor Factor: |
+184 |
+12.5 |
+|
+Internal
+Structure |
+Armor  Value |
+Head |
+3 |
+9 |
+Center  Torso |
+21 |
+31 |
+Center  Torso (rear) |
+|
+10 |
+R/L Torso |
+15 |
+21/21 |
+R/L Torso (rear) |
+|
+7/7 |
+R/L Arm |
+10 |
+19/19 |
+R/L Leg |
+15 |
+28/28 |
+Overview:
+(2550) The Thunderbolt A-1 was the first 65-ton Mech built at Skilpadde Armory on the planet Ferris. An exchange of foodstuffs was made to the planet Praxton when blight struck the crops threw out the planet; Ferris came to their assistance when no one else would. Nissan has set up a limited DSC (Distribution Center) on Praxton. An agreement has come to being that will enable Skilpadde to purchase fusion engines at discount on a limited bases. Also the Praxton Militia had purchased eight Thunderbolt TDR-5S in the last year.
+In gratitude to the people of Ferris they gave one Thunderbolt TDR-5S with diagrams and manuals to the government of Ferris.
+As the Skilpadde Armory was not able to procure many of the original weapons they naturally replaced them with what was on hand.
+(2560) The first Thunderbolt is successfully tested. Production was delayed by years due to limited funding, technology, and lack of skilled labors. Even now production will be limited to Eight Mechs a year due to lack of electronic components.
+Also the Outworlds Alliance based on the planet Alpheratz is starting to become suspicious of Ferris. The government of the Outworlds Alliance has done everything it could to limit trade within the Alliance and from outside the Alliance. All trade agreements are to be ratified threw Alpheratz. Ferris has used the emergency powers act in many cases to make its own agreements. Due to a corrupt Federal Government on Alpheratz and the distance involved Ferris and its neighbors are generally treated as outsiders even in the Alliance. This makes it possible for Ferris and its neighbors to go their own way if the government on Ferris has its way there will soon be a confederation of planets inside the Alliance.
+Capabilities:
+The new Thunderbolt A-1 is considered an equal if not superior to the original design. With the addition of three jump jets to give added mobility. With a Large Laser and a LRM-10 with two tons of ammo for fighting at range, two Medium Lasers and a SRM-2 with one ton of ammo for anything in mid range, It is believed that with the jump jets and additional heat sinks that 12.5 tons of armor would be an advantage.
+Battle History:
+The planet Praxton and Ferris have both used this model to battle raiding pirates. The A-1 version has proven to be highly successful. Pirates rarely expect this Mech to jump. When used in combination of other versions the surprise is nearly always complete. Needless to say this Mech can transverse areas that normally other versions cannot. Which can be highly beneficial in flanking maneuvers when terrain limits defenders to using only light jump capable Mechs. Instead were only a possibility of a light Mech attack was common on two planets you could now face a lance of sixty-five ton Mechs. That can fight at any distance.
+Variants:
+There are many variants of this Mech throughout the Inner Sphere. In the Outworlds Alliance there are several non-jump capable variants. Generally any modification of this Mech is due to limited parts availability.
+Deployment:
+This Mech is currently in service on the planets Ferris and Praxton in the Outworlds Alliance.
+Calculated Factors:
+|
+Total Cost:
+|
+4,460,610 C-Bills
+|
+Battle Value:
+|
+1155
+|
+Heat:
+|
+Max Heat: 25/Heat Dissipation: 25
+|
+Weapon Value:
+|
+2,703,400 C-Bills
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+TechWarrior |
+0 |
+7/28/2007 |
+|
+Fixed the fluff, sorry. Appreciate both of your help. |
+Ice Hellion |
+0 |
+7/25/2007 |
+|
+Then your fluff is no longer in line with the stats of the 'Mech.
+I will stay true to the spirit of this 'Mech and not speak about it being slow.
+It has quite a useful firepower, which for a lvl 1 'Mech is not common. However, it might be low on ammo. I would therefore drop the LRM-15 for a LRM-10 with two tons of ammo.
+This will allow you to drop one heat sink and give this design two tons more of armor.
+Interesting approach. |
+Prince of Darkness |
+0 |
+7/24/2007 |
+|
+How many Heat sinks and how much armor do you have, exactly?
+Also, two jump jets isn't worth it- three heat for only a jump of two? Not a good deal. I'd upgrade the LRM launcher with the extra space, but the stats are unfinished. |
+|

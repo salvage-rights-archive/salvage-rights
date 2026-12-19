@@ -1,0 +1,263 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=337
+WAYBACK CAPTURE: 20050914043512
+FILE: pages/solaris7/s7_design_battlemech_337.html
+TITLE: Swarm Tower SWM-2T
+
+Swarm Tower - SWM-2T : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #337
+SUNDAY, MARCH 30, 2003
+UPDATE: 10/24/2004
+88 DOWNLOADS
+Swarm Tower SWM-2T |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+80 Tons |
+Designer: |
+Orochi Cavalcanti |
+Armory: |
+Orochi Teppo - Marshdale |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Clan Nova Cat |
+Clan |
+|
+House Kurita |
+Inner Sphere |
+|
+BATTLEROM IMAGE JUNE 12, 3063 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 320 |
+11.5T |
+Gyro: |
+Standard |
+4T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+4 MP |
+Double Heat Sinks: |
+12 [24] |
+2T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+4 |
+15.5 |
+Head |
+3 |
+9 |
+Center Torso |
+25 |
+38/12 |
+L/R Torso |
+17 |
+26/8 |
+L/R Arm |
+13 |
+26 |
+L/R Leg |
+17 |
+34 |
+|
+Model A |
+Battle Value: |
+1851 |
+|
+C-Bill Cost: |
+19,614,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Rotary AC/5 |
+LA |
+6 |
+10 |
+1 |
+Ammo (Rotary AC/5) 20 |
+LA |
+1 |
+1 |
+1 |
+Rotary AC/5 |
+RA |
+6 |
+10 |
+1 |
+Ammo (Rotary AC/5) 20 |
+RA |
+1 |
+1 |
+1 |
+TAG |
+H |
+1 |
+1 |
+1 |
+Large Pulse Laser |
+CT |
+2 |
+7 |
+1 |
+Guardian ECM |
+LT |
+2 |
+1.5 |
+1 |
+ER Medium Laser |
+LT |
+1 |
+1 |
+2 |
+Jump Jets |
+LT |
+2 |
+2 |
+1 |
+Beagle Active Probe |
+RT |
+2 |
+1.5 |
+1 |
+ER Medium Laser |
+RT |
+1 |
+1 |
+1 |
+C3 Slave |
+RT |
+1 |
+1 |
+2 |
+Jump Jets |
+RT |
+2 |
+2 |
+|
+Totals |
+|
+42 |
+40 |
+|
+Overview: |
+The first major project developed by Orochi Teppo team after its liberation from Jaguar domain was the Swarm C3 Company Concept. The project consists in the development of a group of mechs equipped with C3 Systems and specifically designed to work together in a battlefield.
+One of the projected roles to be performed by the Swarm C3 mechs is: find the enemy and tag it to the Fire Support units. It is a very dangerous job to be done, because it needs that the mech get close of the enemy units, tag then, and survive to return to the friend lines.
+The first possibility is a fast recon mech, which depends on its speed to get into the range to TAG the enemy and get out before the enemy could inflict substantial damage.
+Other possibility is a good close range fighter, which could combat inside the enemy lines and survive the damage taken in the process. The Swarm Tower was designed to do that. With 80 Ton, a good medium range weapons array and heavy armor, it is a good fighter and an enemy that could not be underestimate in any circumstances.
+Inside a C3 array, with friendly support fire from outside the field, this mech could be really deadly.
+|
+Capabilities: |
+Although the existence of one variant equipped with LRM and Large Pulse Lasers, the Swarm Tower was designed as a close combat warrior. With a cruise speed of 43 Km/h, 15.5 Ton of standard armor and 120 meters of jump capability, it has the durability and maneuverability necessary to survive the close contact within enemy lines.
+Equipped with a C3 Slave and a TAG unit to fit the Swarm C3 Company Concept and a very reliable Matabushi Guardian ECM, the Tower was designed to control the battlefield under a heavy support fire from the friendly units.
+The good fire capability of the Model A at medium ranges and that of the Model M at close ranges make both units deadly opponents, ever without friendly support fire.
+Unfortunately the Model T did not performed as good as the others in the firsts Swarm C3 tests and was not scheduled for production. Nevertheless, it still exists in Orochi Teppo catalog, and could be produced at customers request.
+|
+Configuration / Variants: |
+Three variants were developed, but just two of them, the Models A and M, came to normal production at 3063. All variants were developed over the same base platform, which the main differences between them in the weapons combination used.
+15,5 Ton of standard armor over an 80 Ton Foundation Ultralight endo-steel chassis with a 320 Magna XL Fusion engine form the core of this base platform used. And it is complemented with four Chilton 460 standard jump jets and a Matabushi Guardian ECM unit.
+Other common characteristic of all knew models are the use of a Garret Mole TAG and a Matabushi Citzen C3 slave unit, listed in Orochi Teppo prospects as Swarm C3 company concept common features.
+Type/Model : Swarm Tower SWM-2T
+Tech : Inner Sphere / 3060
+Config : Biped BattleMech
+Rules : Level 2, Standard design
+Mass : 80 tons
+Chassis : Foundation Ultralight Endo Steel
+Power Plant : 320 Magna XL Fusion
+Walking Speed : 43,2 km/h
+Maximum Speed : 64,8 km/h
+Jump Jets : 4 Chilton 460 Standard Jump Jets
+Jump Capacity : 120 meters
+Armor Type : Durallex Heavy Standard
+Communications System : Sipher Security Plus w. Guardian ECM Suite
+Targeting & Tracking System : Matabushi Sentinel
+Manufacturer : Orochi Teppo
+Location : Marshdale
+With 2 Rotary AC/5 and 2 Large Pulse Lasers as its main weapon array and 2 ER Medium Lasers as its secondary, the Model A variant of the Swarm Tower is a very dangerous medium ranger fighter.
+Its ECM capabilities are complemented with a Beagle Active Probe, which turn this machine a very good ECM fighter inside the battlefield.
+Model A
+BV : 1.851 (+261 for C³)
+Cost : 19.614.001 C-Bills
+Equipment :
+1 Sipher Beagle Active Probe
+1 Matabushi Citizen C³ Slave Unit
+1 Matabushi Guardian Guardian ECM
+Armament :
+2 Orochi Teppo GT1 Rotary AC/5s (Ammo: 2 Ton)
+2 Diverse Optics Type ER Medium Lasers
+1 Diverse Optics Type 20 Large Pulse Laser
+1 Garret Mole TAG
+The Model M variant was developed to fight at very close distance. Normally its two Shigunga MRM 20 will be used as secondary weapons because it does not have a good accuracy, but the Tower was intended to close range use, where they could be deadly.
+Its secondary weapon array consists of two Guided Technologies Streak SRM 4 complemented with four Medium Lasers and three ER Small Lasers.
+As a close range fight, the Tower needs some protection in its way to that range. To help in this path it has an Anti-Missile System, but just 1 Ton of ammunition to it, which is one of its knew flaws.
+Another important problem is the heat dissipation. Its 12 Double Heat Sink are not sufficient to the amount of heat generated by its weapons. Then, this model needs a experienced pilot, and he must use its weapons with careful.
+Model M
+BV : 1.556 (+205 for C³)
+Cost : 19.482.151 C-Bills
+Equipment :
+1 Sipher Beagle Active Probe
+1 Matabushi Guardian Guardian ECM
+1 Matabushi Citizen C³ Slave Unit
+Armament :
+3 Diverse Optics Type ER Small Lasers
+2 Shigunga MRM 20s
+2 Guided Technologies 2nd Gen Streak SRM 4s
+1 Garret Mole TAG
+4 Diverse Optics Type 20 Medium Lasers
+1 Deprus Swarmshot Anti-Missile System
+Two LRM 10 and two Large Pulse Lasers, complemented with a sole ER Small Laser, are the weapon array of the last variant developed, the Model T. It is not impressive weaponry to an 80 Ton mech.
+But the addition of an Artemis IV system and a Targeting Computer improve the accuracy of all weapons and makes this variant very dangerous in the field.
+Although the Model T variant had good individual tests, it does not performed as good as the others in the tests of the Swarm C3 Company Concept. The main problem with it was which it has a different concept than that of the role they need to accomplish.
+With a good operational range between medium and long, the Model T was unable to perform its function of show off the enemy units to the support guys. Then, it was not being produced within the Swarm C3 production lines.
+Nevertheless, it proved to be a good mech and Orochi Teppo engineers are working in a new version of this variant idea, without the C3 Slave and the TAG, to be produced as an individual unit, outside the Swarm C3 production lines.
+Model T
+BV : 1.520 (+183 for C³)
+Cost : 19.276.051 C-Bills
+Equipment :
+1 Matabushi Guardian Guardian ECM
+1 Matabushi Citizen C³ Slave Unit
+1 Orochi Teppo SureTag Targeting Computer
+Armament :
+2 Shigunga LRM 10s w/ Artemis IV
+2 Diverse Optics Type 20 Large Pulse Lasers
+1 Diverse Optics Type ER Small Laser
+1 Garret Mole TAG
+|
+Battle History: |
+Don't tested in a live field yet ...
+|
+Deployment: |
+The first C3 Company was delivered to DCMS in 3064 to field tests. It was a reinforced company with a total of 15 units, where three of them are Swarm Towers, one of each variant developed.
+Later, that year, they were assigned to further tests against conventional DCMS troops.
+|
+|
+|
+|
+|
+|

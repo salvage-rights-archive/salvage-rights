@@ -1,0 +1,335 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5849
+WAYBACK CAPTURE: 20071011131254
+FILE: pages/solaris7/s7_design_battlemech_5849.html
+TITLE: Tremor Omni
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #5849
+SUNDAY, MARCH 05, 2006
+408 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5849]
+|
+Tremor Omni |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Clan Quad |
+Tonnage: |
+100 Tons |
+Designer: |
+Ironraven |
+Armory: |
+Miscellanious UnJunk |
+|
+Faction Availability |
+|
+All Clan Factions |
+Clan |
+Tags |
+3/5 |
+Omni |
+missile |
+quad |
+|
+BATTLEROM IMAGE SEPTEMBER 20, 3059 |
+** FOR ISF USE ONLY ** |
+|
+|
+Tremor Omni
+BattleMech Technical Readout
+Tremor Omni
+Mass: 100 tons
+Chassis: Standard
+Power Plant: Vlar 300
+Cruising Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Standard
+Armament:
+Primary:
+6 LRM-15 (64 salvos)
+1 ER Large Laser
+2 ER Medium Lasers
+3 Medium Pulse Lasers
+Alternative A:
+4 LRM-15 (48 salvos)
+4 SRM-6 (60 salvos)
+1 ER Large Laser
+2 ER Medium Lasers
+1 Medium Pulse Laser
+Alternative B:
+6 Streak SRM-6 (120 salvoes)
+1 ER Large Laser
+5 Medium Pulse Lasers
+1 Small Pulse Laser
+Alternative C:
+10 SRM-6 (90 salvoes)
+1 ER Large Laser
+2 ER PPC
+Alternative D:
+1 Arrow IV System (40 shots)
+1 Medium Pulse Laser
+1 TAG
+1 ECM Suite
+2 Anti-Missile Systems (48 bursts)
+Alternative E:
+6 LRM-10 (72 salvos)
+4 SRM-6 (60 salvos)
+2 ER Large Lasers
+2 ER Medium Lasers
+Alternative F:
+4 ER Large Lasers
+1 Targetting Computer
+1 Active Probe
+Alternative G:
+2 Gauss Rifles (64 shells)
+2 ER Large Lasers
+1 Flamer
+Alternative H:
+4 ATM-9 (56 salvos)
+3 ER Large Laser
+Unknown
+Manufacturer(s):
+Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+Overview:
+Mail is good, even if it is from high command. Blasted backwater garrison; don't they know that I deserve better than this. Let's see....
+Holocard? No sender's code. This is interesting... Where is the play but- there we go.
+::young, athletic looking Mechwarrior in a Diamond Shark dress uniform appears, a wireframe of a quad battlemech rotating behind him::
+One of the few 100 ton omnimechs, this new for '59 design from Clan Diamond Shark is the word in earthshaking firepower. Standing only as tall as the tiny Stinger, the Tremor's low riding quadraped frame is able to take advantage of cover unusable by most mechs, wile still packing fourty one tons of pod space and 18 tons of armour. Using the common 300-class engine, and leg actuators modified from those used by the Mad Dog, spares are readily available in large numbers. With an additional heat sink standard in each of the four legs, this mech is able to survive almost any weapons load out. Follow me, and I'll show you what we suggest, and what our initial customers have done with those suggestions.
+::View from above and behind quad mech shown in wireframe, as a simulatious missile salvos strike at 6 seperate target drones, lasers engaging four more, one at long distance and one under camera POV::
+The primary configuration is intended to deal targets at long range, particularly those using the dishonorable swarming tactics common in the Inner Sphere. With 90 LRM tubes, this package is also capable of fighting even after the missiles are gone. With a centerline pod carrying an extended range large laser, it able to snipe at the enemy from 750 meters, while the torso mounted medium lasers just increase the damage as they foolishly get closer. The rear facing pulse laser is mounted so that it has some elevation, allowing it to defend against VTOL-based strikes from the rear, or more mobile mechs and vehicles. The missile tubes are mounted in blocks of fifteen on each side of the torso, with the mounting angles set at 10, 25 and 40 degrees while the elevation and depression motors (+/- 10 degrees) are in their neutral state, so even if they loose power, you can choose to fire directly or indirectly at the barbarian hordes. Each side has an independent ammunition feed mechanism, so even in the even of a catastrophic detonation to one of the ammo bays, the other side will still retain functionality. With each bank equipped with four tons of ammunition space, that works out to slightly more than ten salvos per launcher, more than enough for any honorable battle. While our configuration lacks any form of fire control past basic targetting systems, this "downside" means more ammo and no wasted weight when using Swarm or FASCAM munitions. Against a single mech, this is more than enough firepower to remove them from the field, but when mated with a NARC-equipped starmate, this volley will leave all but the mightest mechs a smoking ruin.
+Type: Tremor Omni
+Technology Base: Clan Custom
+Tonnage: 100
+| | | | | |
+Equipment | | Mass |
+Internal Structure: | | | | 10.0 |
+Engine: | 300 | | | 19.0 |
+| Walking MP: | 3 |
+| Running MP: | 5 |
+| Jumping MP: | 0 |
+Heat Sinks: | 16 [32] | | | 6.0 |
+Gyro: | | | | 3.0 |
+Cockpit: | | | | 3.0 |
+Armor Factor: | 288 | | | 18.0 |
+| | Internal | Armor |
+| | Structure | Value |
+| Head: | 3 | 9 |
+| Center Torso: | 31 | 43 |
+| Center Torso (Rear): | | 12 |
+| R/L Torso: | 21 | 32 |
+| R/L Torso (Rear): | | 10 |
+| R/L Arm: | 21 | 35 |
+| R/L Leg: | 21 | 35 |
+Fixed Configuration
+BV : 1099 Cost : 10015000
+Weapons and Ammo | | Location | Critical | Heat | Mass |
+Dbl Heat Sink | | FLL | 2 | 0 | 1.0 |
+Dbl Heat Sink | | FRL | 2 | 0 | 1.0 |
+Dbl Heat Sink | | RLL | 2 | 0 | 1.0 |
+Dbl Heat Sink | | RRL | 2 | 0 | 1.0 |
+Primary Configuration
+BV : 2355 Cost : 14840000
+Weapons and Ammo | | Location | Critical | Heat | Mass |
+Medium Pulse Laser | | RT | 1 | 4 | 2.0 |
+Medium Pulse Laser | | LT | 1 | 4 | 2.0 |
+ER Large Laser | | CT | 1 | 12 | 4.0 |
+Medium Pulse Laser | | CTR | 1 | 4 | 2.0 |
+LRM-15 | | RT | 2 | 5 | 3.5 |
+LRM-15 | | RT | 2 | 5 | 3.5 |
+LRM-15 | | RT | 2 | 5 | 3.5 |
+@LRM-15 (32) | | RT | 4 | 0 | 4.0 |
+LRM-15 | | LT | 2 | 5 | 3.5 |
+LRM-15 | | LT | 2 | 5 | 3.5 |
+LRM-15 | | LT | 2 | 5 | 3.5 |
+@LRM-15 (32) | | LT | 4 | 0 | 4.0 |
+ER Medium Laser | | LT | 1 | 5 | 1.0 |
+ER Medium Laser | | RT | 1 | 5 | 1.0 |
+Alternate Configuration A
+::Long view, from right side of quad mech as missiles and lasers fire simultaniously, tearing open three light mechs behind it, dropping mines among target drones 600m ahead of it, and devestating a Rashaluge Warmhammer 200m away::
+Speaking of smoking ruins, the A configuration sports 90 long range and 12 short range missile tubes allowing it to lay down a withering swarm of fire, supported by the forward facing lasers. A medium pulse laser and two six tube short range missile racks protect this mech from attacks from the rear, making it a natural for battles where the Clan warriors are outnumbered by higher mobility foes. As each side's SRM racks are fed from the same two bins, infernos or NARC-homing munitions are able to be mixed easily with regular ones, and lobbed fore or aft. As any mech warrior knows, infernos combined with six racks is a six pack of extra spicy firey death. The ignorant and rebellopus children of the Inner Sphere will never know what hit them when the rear firing racks open up with incindiaries.
+BV : 2165 Cost : 14735000
+Weapons and Ammo | | Location | Critical | Heat | Mass |
+ER Medium Laser | | RT | 1 | 5 | 1.0 |
+ER Medium Laser | | LT | 1 | 5 | 1.0 |
+ER Large Laser | | CT | 1 | 12 | 4.0 |
+Medium Pulse Laser | | CTR | 1 | 4 | 2.0 |
+SRM-6 | | RT | 1 | 4 | 1.5 |
+SRM-6 | | LT | 1 | 4 | 1.5 |
+LRM-15 | | LT | 2 | 5 | 3.5 |
+LRM-15 | | LT | 2 | 5 | 3.5 |
+LRM-15 | | RT | 2 | 5 | 3.5 |
+LRM-15 | | RT | 2 | 5 | 3.5 |
+@LRM-15 (24) | | RT | 3 | 0 | 3.0 |
+@LRM-15 (24) | | LT | 3 | 0 | 3.0 |
+@SRM-6 (30) | | LT | 2 | 0 | 2.0 |
+@SRM-6 (30) | | RT | 2 | 0 | 2.0 |
+SRM-6 | | RTR | 1 | 4 | 1.5 |
+SRM-6 | | LTR | 1 | 4 | 1.5 |
+Medium Pulse Laser | | H | 1 | 4 | 2.0 |
+Alternate Configuration B
+::View from next to front left foot, inside edge, from quad mech of a Kuritan Atlas; three dozen lines of smoke leap at it, blasting the torso apart, then pulse lasers burn the rest of the way through out the back, so two more lasers can fire through the hole at Lyran Thunderbolt 500 meters behind Atlas::
+With six, streak-type short range, six tube missile racks, this configuration earns the name "scrap metal dealer" with ease. A full spread of these weapons applies as much high explosives to the target as seven shots from an AC/10, while the ever popular extended range large laser outdistances that relatively puny weapon with ease. With four forward facing medium pulse lasers, the energy-based death and destruction just gets worse the closer you get, while the head mounted small pulse laser can burn unarmoured infantry men from the field a squad at a time. But the real weapons, as we said, are the half a dozen streak launchers with 20 salvos each, the B package is a natural at urban and jungle warfare. If you know you will see them first, and at stone-throwing ranges, this is a natural choice.
+BV : 2415 Cost : 14435000
+Weapons and Ammo | | Location | Critical | Heat | Mass |
+ER Large Laser | | CT | 1 | 12 | 4.0 |
+Medium Pulse Laser | | CTR | 1 | 4 | 2.0 |
+Medium Pulse Laser | | RT | 1 | 4 | 2.0 |
+Medium Pulse Laser | | RT | 1 | 4 | 2.0 |
+Medium Pulse Laser | | LT | 1 | 4 | 2.0 |
+Medium Pulse Laser | | LT | 1 | 4 | 2.0 |
+Streak SRM-6 | | LT | 2 | 4 | 3.0 |
+Streak SRM-6 | | LT | 2 | 4 | 3.0 |
+Streak SRM-6 | | LT | 2 | 4 | 3.0 |
+@Streak SRM-6 (60) | | LT | 4 | 0 | 4.0 |
+Streak SRM-6 | | RT | 2 | 4 | 3.0 |
+Streak SRM-6 | | RT | 2 | 4 | 3.0 |
+Streak SRM-6 | | RT | 2 | 4 | 3.0 |
+@Streak SRM-6 (60) | | RT | 4 | 0 | 4.0 |
+Small Pulse Laser | | H | 1 | 2 | 1.0 |
+Alternate Configuration C
+::View over back of quad mech from right hip, image is obscured by a wave of missile launches; when smoke clears, a wall of fire burns, everything between it and the mech smoking and createred::
+Mounting ten conventional SRM-6s, this model can ripple 60 missiles at any point out to 270 meters. Five of these racks are mounted in each side of the torso, along with three tons ammunion, allowing for nine salvos per rack. For targets that stay outside of this devestating barrage, the Tremor-C mounts an underslung PPC and an extended range large laser. This laser is mounted over the head with the majority of the focusing tube riding back over the center of the torso. This restricts this model to the skiniest of the Clan warriors, as the cockpit can only raise halfway with the laser mounted here, but for mixed short and long range domination of the battlefield, it is a worthy trade off.
+A rarely encountered sub-model is the C* (cee-star) removes two heatsinks and replaces them with four more tons of ammo, allowing another six salvos per launcher. The warriors who prefeer this package usually carry two tons of infernos, allowing it to create a 300m wide barrier of fire that is 30m deep within 10 seconds. Against unarmoured infantry or in forests, it is a truely fearsome weapons platform.
+BV : 1946 Cost : 13980000
+Weapons and Ammo | | Location | Critical | Heat | Mass |
+SRM-6 | | RT | 1 | 4 | 1.5 |
+SRM-6 | | RT | 1 | 4 | 1.5 |
+SRM-6 | | RT | 1 | 4 | 1.5 |
+SRM-6 | | RT | 1 | 4 | 1.5 |
+SRM-6 | | RT | 1 | 4 | 1.5 |
+@SRM-6 (45) | | RT | 3 | 0 | 3.0 |
+SRM-6 | | LT | 1 | 4 | 1.5 |
+SRM-6 | | LT | 1 | 4 | 1.5 |
+SRM-6 | | LT | 1 | 4 | 1.5 |
+SRM-6 | | LT | 1 | 4 | 1.5 |
+SRM-6 | | LT | 1 | 4 | 1.5 |
+@SRM-6 (45) | | LT | 3 | 0 | 3.0 |
+2 Dbl Heat Sink(s) | | LT | 4 | 0 | 2.0 |
+2 Dbl Heat Sink(s) | | RT | 4 | 0 | 2.0 |
+ER PPC | | CT | 2 | 15 | 6.0 |
+ER Large Laser | | H | 1 | 12 | 4.0 |
+Alternate Configuration D
+::Artillery plot, mission timer showing ten-to-one time compression, artillery missiles launching at individual targets::
+An artillery carrier with the ability to carry enough ammuntion to support a protracted engagement is a rarity. Honorable warriors rarely need fire support, but remember troops, the Inner Sphere is ignorant of the Founder's vision of the warrior spirit. The ability to show them the error of thier ways with a heavy weapon that is several kilometers away from the action allows brave warriors in reconisance taskings to return to thier bunks at night, preserving our greatest asset. However, unlike so many older artillery carriers, the Trmor-D is able to defend itself well. We at Clan Diamond Shark might not always have the glory of the battle, but we know that artillery mechs will be targetted by enemy combatants. With ECM and a pair of antimissile systems, the Tremor-D is well defended against counterbattery missiles, while the medium pulse laser and TAG allow the Tremor-D to engage any enemy foolish enough to get close enough for these weapons to brought to bare.
+BV : 1670 Cost : 12630000
+Weapons and Ammo | | Location | Critical | Heat | Mass |
+Arrow IV System | | RT | 12 | 10 | 12.0 |
+ECM Suite | | LT | 1 | 0 | 1.0 |
+Medium Pulse Laser | | LT | 1 | 4 | 2.0 |
+@Arrow IV System (40) | | LT | 8 | 0 | 8.0 |
+Anti-Missile System | | CT | 1 | 1 | 0.5 |
+Anti-Missile System | | CT | 1 | 1 | 0.5 |
+@Anti-Missile System (48) | | LT | 2 | 0 | 2.0 |
+Target Acquisition Gear | | H | 1 | 0 | 1.0 |
+Alternate Configuration E
+::Long shot, over head, right side of quad mech, rippling with missiles, firing for and aft, while a target drone is exploded by twin laser shots::
+With two etended range large lasers in paired pods along the centerline, the Tremor-E was developed by our own warriors during proof testing. With a nearly identical missile loadout to the -A configuration, the improved energy weapons array allow this mech to more direclty support it's starmates up close or at long range. Your enemy will have nothing good to say about your performance if you are driving the Tremor-E.
+Assuming, of course, he's still able to talk.
+BV : 2102 Cost : 14685000
+Weapons and Ammo | | Location | Critical | Heat | Mass |
+ER Large Laser | | CT | 1 | 12 | 4.0 |
+ER Large Laser | | CT | 1 | 12 | 4.0 |
+LRM-10 | | RT | 1 | 4 | 2.5 |
+LRM-10 | | RT | 1 | 4 | 2.5 |
+LRM-10 | | RT | 1 | 4 | 2.5 |
+SRM-6 | | RT | 1 | 4 | 1.5 |
+@LRM-10 (36) | | RT | 3 | 0 | 3.0 |
+@SRM-6 (30) | | RT | 2 | 0 | 2.0 |
+SRM-6 | | RTR | 1 | 4 | 1.5 |
+LRM-10 | | LT | 1 | 4 | 2.5 |
+LRM-10 | | LT | 1 | 4 | 2.5 |
+LRM-10 | | LT | 1 | 4 | 2.5 |
+SRM-6 | | LT | 1 | 4 | 1.5 |
+@LRM-10 (36) | | LT | 3 | 0 | 3.0 |
+@SRM-6 (30) | | LT | 2 | 0 | 2.0 |
+SRM-6 | | LTR | 1 | 4 | 1.5 |
+ER Medium Laser | | RT | 1 | 5 | 1.0 |
+ER Medium Laser | | LT | 1 | 5 | 1.0 |
+Alternate Configuration F
+::View over left shoulder of quad mech, four laser blasts blast a hole through a Phoenix Hawk with ComStar markings, then at four target drones, two of which are revealed after the vegitation they were hiding behind boils away::
+Rarely encountered, this monster mounts another nine heat sinks and a targetting computer to support the quad extended range large lasers. With the addition of an active probe, the Tremor-F is intended as a hunter-killer model able to take the armour off almost any part of any mech encounted on the field of battle. With a total of twenty-five double heatsinks, it is easily capable of moving and firing all four lasers at the same time, while the precision of the targeting computer lets this mech can pick it's targets for maximum effect.
+Many warrior have very strong feelings about thier electronics configuration. As a result, we've tested and developed three additional sub-varients of this configuration. The first, referred to as the F* (eff-star), replaces the active probe with an electronics countermeasure suite; the second, known as the F# (eff-sharp) carries a TAG designator instead. The third and final submodel is the F+ (eff-plus), which removes the center torso heat sink, so it may mount the ECM and active probe in a centerline pod, and a TAG in the head. This last is not as popular, but still has sufficent heat disipation to have almost no effects from the heat. Affectionatly referred to as the "Kerensky Quad" by it's pilots, the Tremor-F+ places them in nearly perfect control of the electronic battlefield and the living one.
+BV : 2306 Cost : 12750000
+Weapons and Ammo | | Location | Critical | Heat | Mass |
+ER Large Laser | | RT | 1 | 12 | 4.0 |
+ER Large Laser | | RT | 1 | 12 | 4.0 |
+ER Large Laser | | LT | 1 | 12 | 4.0 |
+ER Large Laser | | LT | 1 | 12 | 4.0 |
+Targeting Computer | | LT | 4 | 0 | 4.0 |
+3 Dbl Heat Sink(s) | | LT | 6 | 0 | 3.0 |
+Dbl Heat Sink(s) | | CT | 2 | 0 | 1.0 |
+5 Dbl Heat Sink(s) | | RT | 10 | 0 | 5.0 |
+Active Probe | | H | 1 | 0 | 1.0 |
+Alternative Configuration G
+::Cockpit view, the silver streaks of two guass rifles picking off a pair of target drones at about 500m, while lasers engage two more at 700, 350 meters and a VTOL target at about 650::
+With a pair of gauss rifles, this configuration would run cool inside of a volcano while still turning most mechs into scrap metal in thirty seconds or less. With eight tons of ferro-nickle slugs in the mech's body, the Tremor-G is sometimes referred to as the "Sausage Chef", due to the amount of scrap metal it can make. And if it should find more enemies that it has ammo for, the Chef lights up a pair of extended range large lasers, ensuring that there is always something to fight with.
+Two versions of this configuration exist, the G# and the G b . Origionally name the G*, the subvarient armed with a pair of Ultra-20 autocannons was quickly renamed the G-flat by the designers, after what was left of the target drones. The G# is for warriors who prefeer the the versatility and anti-battle armour capabilities of the LB-20X cannon. With either of these, the pilot has 32 shells per cannon. Some warriors further add to the mix by mixing and matching the three versions, as the weapons are somewhat similiar in size, although the bulker autocannons require moving ammuntion to the center torso.
+BV : 2582 Cost : 10692000
+Weapons and Ammo | | Location | Critical | Heat | Mass |
+Gauss Rifle | | RT | 6 | 1 | 12.0 |
+Gauss Rifle | | LT | 6 | 1 | 12.0 |
+ER Large Laser | | LT | 1 | 12 | 4.0 |
+ER Large Laser | | RT | 1 | 12 | 4.0 |
+Flamer | | H | 1 | 5 | 1.0 |
+@Gauss Rifle (32) | | RT | 4 | 0 | 4.0 |
+@Gauss Rifle (32) | | LT | 4 | 0 | 4.0 |
+::Mechwarrior reappears, with a shuffle of shorts behind him, showing mechanical drawings, circuits and piles of parts. Light shift, coral reef and very large hungry looking fish, a glacier wall with near gale force winds, a group of Inner Sphere mechs stumbling through a clan target range, and finally a casino::
+And as always, we Warrior-Traders of Clan Diamond Shark invite you to visit our new test ranges on Vinton. If you have a special need, we can support it with the right item. Weither it is intigrating the latest technology into the Tremor, or retrofit kits for captured Inner Sphere weapons to take advantage of your new holdings' industrial resources immediately, we probably already have it. And if we don't, just ask. And while you're visiting, don't forget to take advantage of our newly epxanded R&R facilities. Swim with a spear to hunt the mighty Vintaccuda in it's home, climb the 800m ice sheet of Mt Winson, qualify with captured Inner Sphere designs to learn first hand what little they can really throw at us, or bid a few credits in our newest leasure facility, Diamond Hall.
+------------------------------------
+Addendum, new for 3061
+Alternate Configuration H
+::External view, left forward, dusk, as mech fires two heavy lasers at the same target as four loads of rockets blast out at targets four targets from 60 to 600 meters::
+Found only in the toumans of Clan Coyote and our own, this newest configuration mounts four ATM-9s and a trio of etended range large lasers. The four missile racks are supported by two tons of ammunition each, with the basic load out being two tons of each of the three types of missiles, with the other two tons of ammo racks being devoted to whichever missile type the pilot feels is needed for the mission. Even after the missiles are gone, the large lasers mean that the Tremor-G can make itself known to the enemy out to 750 meters as often as needed, sacrificing only sixty meters to the long range missiles.
+The H* (ahch-star) sub-model, while underweight, mounts a single ER-PPC in place of the centerline, dual laser pod. While this does not have the power of the two large lasers, it places less strain on the power and heat distribution systems while sacrificing relatively little range and throughput.
+We would like to thank the Khan of Clan Coyote for allowing us to distribute this weapons system, particularly for this mech.
+BV : 1751 Cost : 11515000
+Weapons and Ammo | | Location | Critical | Heat | Mass |
+ER Large Laser | | CT | 1 | 12 | 4.0 |
+ER Large Laser | | CT | 1 | 12 | 4.0 |
+ER Large Laser | | H | 1 | 12 | 4.0 |
+ATM-9 | | LT | 4 | 6 | 5.0 |
+ATM-9 | | LT | 4 | 6 | 5.0 |
+ATM-9 | | RT | 4 | 6 | 5.0 |
+ATM-9 | | RT | 4 | 6 | 5.0 |
+@ATM-9 (28) | | LT | 4 | 0 | 4.0 |
+@ATM-9 (28) | | RT | 4 | 0 | 4.0 |
+::Shuffle of vistas, then a long pan through a muesum or showroom::
+And for those who've never taken the opertunity before, we'd like to reextend our invitation to visit us on Vinton. And while recovering, prowl through a technical showcase featuring the best ideas of Clan thinking combined with the inginuity of our Bondsmen: Streak-type long range lasers, enhanced missile types adapted to our systems, turret mountings, and much, much more. Learn the future of the battlefield by playing with it, by relaxing.
+::hand, with finger pointing at viewer::
+Remember, the only thing you have to loose, is the battle.
+Bloody junk mail! A couple hundred light years from home, and I still get....
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Prince of Darkness |
+0 |
+12/22/2006 |
+|
+THAT IS ALOT OF FREAKING MISSLES!!!!!!!
+|
+Ice Hellion |
+0 |
+3/12/2006 |
+3/12/2006 |
+The fluff is well done and the idea of junk mail quite appealing :D
+The only drawback of this 'Mech is that Configurations B and C would be better on a quicker 'Mech (in my opinion).
+Apart from that a great 'Mech. |
+Gauntlet |
+5 |
+3/7/2006 |
+|
+1st, may I say, MAGNIFICENT fluff concept. Creative and great bottom line! The configs are nicely varied and dangerous. This is an excellent machine. Very nice! |
+Warhawk |
+5 |
+3/6/2006 |
+|
+SPAM mail of the future? Nice bit of fluff and a deadly quad 'Mech. Some insane (in a good way) configs and some heavy missile based firepower. It seems like AMS systems will be the trick for this contest.
+Nice bit of fluff as well. |
+|

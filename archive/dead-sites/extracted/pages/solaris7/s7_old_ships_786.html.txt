@@ -1,0 +1,260 @@
+SOURCE: http://solaris7.com:80/ships/shipinfo.asp?ID=786
+WAYBACK CAPTURE: 20010518130520
+FILE: pages/solaris7/s7_old_ships_786.html
+TITLE: Overlord Class Dropship
+
+|
+Overlord Class Dropship |
+|
+Basic Information |
+Designer: |
+e-mail-removed |
+Tech: |
+Star League |
+Introduced: |
+3052 |
+Mass: |
+9700 tons |
+Length: |
+100 meters |
+Width: |
+100 meters |
+Height: |
+131 meters |
+Fuel: |
+1,836 tons tons |
+Tons/Burn-day: |
+1.84 |
+Safe Thrust: |
+3 |
+Maximum Thrust: |
+5 |
+Heat Sinks: |
+120 |
+Structural Integrity: |
+20 |
+Escape Pods: |
+3 |
+Life Boats: |
+3 |
+Crew: |
+43 |
+Armor |
+Fore: |
+22 |
+Fore-Sides: |
+21 |
+Aft-Sides: |
+21 |
+Aft: |
+17 |
+|
+Cargo: 670 tons |
+Bay 1: |
+BattleMechs
+(24)
+|
+4 Door(s) |
+Bay 2: |
+Vehicles
+(15)
+|
+2 Door(s) |
+Bay 3: |
+Fighters
+(6)
+|
+2 Door(s) |
+|
+|
+Weapons |
+Range Values |
+Qty |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+1 |
+Nose |
+PPC |
+30 |
+2 |
+2 |
+2 |
+- |
+- |
+1 |
+Nose |
+AC |
+3 |
+5 |
+5 |
+5 |
+- |
+- |
+1 |
+FL |
+AC |
+1 |
+2 |
+2 |
+2 |
+- |
+- |
+1 |
+FL |
+LRM |
+6 |
+2 |
+2 |
+2 |
+- |
+- |
+1 |
+FL |
+Laser |
+18 |
+2 |
+1 |
+1 |
+- |
+- |
+1 |
+FR |
+AC |
+3 |
+5 |
+5 |
+5 |
+- |
+- |
+1 |
+FR |
+Laser |
+18 |
+2 |
+1 |
+1 |
+- |
+- |
+1 |
+FR |
+LRM |
+6 |
+2 |
+2 |
+2 |
+- |
+- |
+1 |
+AL |
+Laser |
+12 |
+1 |
+1 |
+1 |
+- |
+- |
+1 |
+AL |
+PPC |
+15 |
+1 |
+1 |
+1 |
+- |
+- |
+1 |
+AL |
+Pulse |
+8 |
+1 |
+- |
+- |
+- |
+- |
+1 |
+AR |
+PPC |
+15 |
+1 |
+1 |
+1 |
+- |
+- |
+1 |
+AR |
+Pulse |
+8 |
+1 |
+- |
+- |
+- |
+- |
+1 |
+AR |
+Laser |
+12 |
+1 |
+1 |
+1 |
+- |
+- |
+1 |
+Aft |
+LRM |
+6 |
+2 |
+2 |
+2 |
+- |
+- |
+1 |
+Aft |
+AC |
+1 |
+2 |
+2 |
+2 |
+- |
+- |
+1 |
+Aft |
+Laser |
+30 |
+3 |
+2 |
+2 |
+- |
+- |
+Armament |
+4 ER PPCs
+6 Gauss Rifles
+3 LRM-20s with Artemis
+6 ER Large Lasers
+6 Medium Lasers
+4 Medium Pulse Lasers
+16 tons LRM ammunition
+16 tons Gauss ammunition |
+|
+Notes |
+|
+History |
+|
+Warrior Reviews |
+Post Review |
+|
+Doc
+5/1/2001 10:18:15 AM |
+|
+|
+Where da fluff? |
+|
+|
+|
+Overall Rating
+|

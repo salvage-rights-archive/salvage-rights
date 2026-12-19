@@ -1,0 +1,254 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1078
+WAYBACK CAPTURE: 20050824192322
+FILE: pages/solaris7/s7_design_battlemech_1078.html
+TITLE: Rambler RBL-1A
+
+Rambler - RBL-1A : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1078
+SATURDAY, AUGUST 16, 2003
+UPDATE: 4/20/2005
+133 DOWNLOADS
+Rambler RBL-1A |
+Level: |
+Custom Level 2 / 3058 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+30 Tons |
+Designer: |
+Darkone2 |
+Armory: |
+Lionsgate Battlemechs Ltd. |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Allard-Liao |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+|
+Illician Lancers |
+Mercenary |
+|
+Kell Hounds |
+Mercenary |
+|
+Narhal´s Raiders |
+Mercenary |
+|
+Nothwind Highlanders |
+Mercenary |
+|
+Wolf´s Dragoons |
+Mercenary |
+|
+BATTLEROM IMAGE OCTOBER 24, 3057 |
+** FOR LOKI USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 270 |
+7.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+9 MP |
+Run: |
+14 MP |
+Jump: |
+9 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Ferro-Fibrous |
+Tons |
+1.5 |
+5.5 |
+Head |
+3 |
+9 |
+Center Torso |
+10 |
+14/4 |
+L/R Torso |
+7 |
+10/2 |
+L/R Arm |
+5 |
+10 |
+L/R Leg |
+7 |
+14 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+5,779,020 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+4 |
+Jump Jets |
+LT |
+4 |
+2 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+1 |
+Streak SRM-2 |
+RT |
+1 |
+1.5 |
+1 |
+Ammo (Streak SRM-2) 50 |
+RT |
+1 |
+1 |
+4 |
+Jump Jets |
+RT |
+4 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+ER Medium Laser |
+RA |
+1 |
+1 |
+|
+Totals |
+|
+42 |
+9.5 |
+|
+Overview: |
+With the appearence of the Clans most Inner Sphere Mechs were Out
+Classed in Speed, Armor, and Fire Power by the Clan Omni-Mechs in the
+front line Clusters. Even most garrison mechs of the Second Line
+Provisional Garrison Clusters out classed most standard production
+mechs. Many refits, redesigns, and new designs went into production
+to close this techonology gap. This led to a whole range of new
+mechs, but light mechs were sadly almost complete forgetton in the
+name of surviviblity. Expect for a few specialized mechs and a new
+reconniassance model, most light mechs found there way out of many
+regiments, with their scout role taken over more and more by medium
+mechs.
+Lionsgate Battlemechs Ltd of New Avalon was a dedicated
+manufactorer of Light mechs. They did have a Medium Line and Heavy
+Line on New Avalon, but largely they built Light Mechs on New Avalon.
+So in order to keep there production lines going they launched
+several key programs under the guidence of the Chief of Operations
+Holcomb Bolts. The first fruits of these labors was retooling the
+classic Reaver design into the new Second Generation Reaver. But the
+"R" Engineering Team coming off their fresh success with the Racer
+Light Mech wanted to design a Light Mech of their own with the
+preformance states to challenge a Clan Light Mech.
+This new design was the Rambler RBL-1A 30ton Light Battlemech.
+It's expressed design purpose is to ride flank guard and screen the
+vanguard of the force their are deployed with against enemy forces.
+It has amble speed to run circles around most light mechs in the
+Inner Sphere. With the advanced weapons fitted to the machine he
+could cause ten types of havoc against most other light mechs. |
+Capabilities: |
+The Rambler has the top speed of 148kph, and the jumping distance
+of 90 meters. Making this a very maneuverable 30ton Mech. Its
+biggest advantage is when it is on open ground, where it could use
+its spped to proform hit and fade strikes against slower enemy mechs.
+Often the Rambler would run at the enemy machine just out of the
+frontal arc of the mech. As they pass by they open fire with all
+there weapons and score enough damage to be taken note of. The only
+time any heat builds up on this machine is when its jumpjets are
+fired and it fires all its weapons. But this is minimum and could be
+easily disappated with in seconds after landing. Over all every test
+pilot that has run the Rambler has had nothing but good things to say
+about it. As also going with Lionsgates Design Philosophy the mech
+also carries maximum amount of armor for it's chassis.
+|
+Configuration / Variants: |
+The Prototypes do not have the ER Medium Lasers or Streak SRM-2
+Racks fitted, they are equipped with standard medium lasers and SRM-2
+Rack. Rykoski's Winged Hussars have expressed intrest in buying a
+modified design, several actually. One with out Jumpjets and another
+with out Streak SRM-2 Rack and Right Hand Actutator. The second
+version would fit another ER Medium Laser and a Beagle Active Probe.
+|
+Battle History: |
+The 50th Independent Light Company had two Ramblers on there TO&E
+when they were hit by a light raiding for of old Stingers and Wasps
+from the Pheriphery. Hauptmann Gregory Carson sent the two Ramblers
+out ahead to scout of the rest of the company. Sergeant
+Mechwarriors Davis Boone, and Aimee Clay were at the controls of the
+Ramblers when they ran into the lead elements of the raiding company.
+First using the Mechs superior speed the hit and run on several
+Stingers causing them to turn and return fire. In the confusion
+several of the other raider mechs were hit by friendly fire. Boone
+and Clay then turned into a nearby wooded area. The Raiders started
+reorganizing figuring that the Ramblers were done with them, when
+they got flanked attacked by them again. This time the Raiders sent
+several Wasps after them. The Ramblers easily out paced the Wasps
+and used their jump jets to jump over a nearby river. When the Wasps
+reached the river they didn't have enough jump cability to clear the
+river so they decided to ford. Once they were fording the river the
+two Ramblers broke out of there wooden shealther and struck the
+Wasps. They took down one and damaged another. The two Ramblers
+then turned and rejoined the rest of the company that was engaged
+with the main body of the Raiding force. The two surviving Wasps
+managed to get back to the main body in time to get slaughtered by
+the rest of the 50th Independent Light Company.
+The 5th Deneb Light Cavalry had two lances assigned to them in time for the civil war. They were used largely as recon mechs for the main body. This was a role they were completely suited for. Later they were also used to spear head several small sclae raids because of their speed.
+|
+Deployment: |
+The four prototypes are located on New Avalon. Three are in
+storage and one is in the Lionsgate Museum. Approximately ten have
+been shipped out for the AFFC's 30th, 33rd, 34th, 43rd, and 50th Independent Light Companies. After the successful trails of the Rambler RBL-1A Light Battlemech full scale production was ordered and they were quickly shipped to the Clan Front. Among the Regiments that were first to get them were the Deneb Light Cavalry RCTs. The Mercenhary Regiment Rykoski's Winged Hussars have also purchased twenty for their use.
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+James the Dark |
+0 |
+4/21/2005 |
+|
+The Jump distance is not 90m, it's 270m. Other than that, it's alright. |
+|

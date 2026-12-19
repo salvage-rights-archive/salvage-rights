@@ -1,0 +1,212 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=763
+WAYBACK CAPTURE: 20010521074437
+FILE: pages/solaris7/s7_old_ships_763.html
+TITLE: Texaco-class Fleet Tender Class Warship
+
+|
+Texaco-class Fleet Tender Class Warship |
+|
+Basic Information |
+Designer: |
+e-mail-removed |
+Tech: |
+Star League |
+Introduced: |
+N/A |
+Mass: |
+700,000 tons |
+Length: |
+690 meters |
+Width: |
+160 meters |
+Height: |
+55 meters |
+Sail Diameter: |
+710 meters |
+Fuel: |
+8,000 tons |
+Tons/Burn-day: |
+39.52 |
+Safe Thrust: |
+2 |
+Maximum Thrust: |
+3 |
+Sail Integrity: |
+4 |
+KF Drive Integrity: |
+15 |
+Heat Sinks: |
+455 |
+Structural Integrity: |
+20 |
+Dropship Capacity: |
+10 |
+Grav Deck: |
+2 |
+Escape Pods: |
+75 |
+Life Boats: |
+50 |
+Crew: |
+200 |
+Armor |
+Fore: |
+160 |
+Fore-Sides: |
+160 |
+Aft-Sides: |
+160 |
+Aft: |
+160 |
+|
+Cargo: 251,920 tons |
+Bay 1: |
+Small Craft
+(16)
+|
+4 Door(s) |
+Bay 2: |
+Cargo
+(0.5)
+|
+10 Door(s) |
+Bay 3: |
+Cargo
+(0.5)
+|
+100 Door(s) |
+|
+|
+Weapons |
+Range Values |
+Qty |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+5 |
+Nose |
+Laser |
+3 |
+5 |
+- |
+- |
+- |
+- |
+4 |
+FL |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+4 |
+FR |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+5 |
+LBS |
+Laser |
+3 |
+5 |
+- |
+- |
+- |
+- |
+5 |
+RBS |
+Laser |
+3 |
+5 |
+- |
+- |
+- |
+- |
+4 |
+AL |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+4 |
+AR |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+5 |
+Aft |
+Laser |
+3 |
+5 |
+- |
+- |
+- |
+- |
+Armament |
+16 ER Large Lasers
+20 Medium Lasers
+|
+|
+Notes |
+Designed using AT2. All values given
+in standard scale. Includes Lithium-
+Fusion Battery. |
+History |
+Many of Norfolk Naval Designs ships
+feature little cargo room when compared
+to vessels of similar mass. This was
+not a concern however, because the
+ship's role did not require massive
+amounts of cargo to be carried. Still,
+NND needed to design a ship that for
+support, being able to carry supplies
+needed for large journeys. The result
+was the Texaco-class Fleet Tender. The
+Texaco-class mass in at 700,000 tons,
+and can carry alittle over 250,000 tons
+in cargo. Eight thousand tons of fuel
+give it a large operating radius,
+though poor thrust means it doesn't get
+places very fast. The Texaco-class
+carries sixteen Small Craft, and has
+docking hardpoints for up to ten
+DropShips. These are usually support
+DropShips such as cargo haulers,
+Tankers, and Tugs. The armament is
+light, consisting of only several
+lasers. However, armament was not
+deemed important for a support vessel. |
+Warrior Reviews |
+Post Review |
+|
+Mayhem
+4/14/2001 6:35:25 PM |
+Rating 4
+|
+|
+Not outstanding, but it's legal and it's an original
+concept. This ship could especially be an asset in Deep
+Periphery exploration. |
+|
+|
+|
+Overall Rating
+4   |

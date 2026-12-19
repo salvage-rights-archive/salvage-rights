@@ -1,0 +1,274 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9879
+WAYBACK CAPTURE: 20080418034632
+FILE: pages/solaris7/s7_design_battlemech_9879.html
+TITLE: Creme de Menthe GHR-7c
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9879
+FRIDAY, APRIL 04, 2008
+60 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9879]
+Creme de Menthe GHR-7c |
+Level: |
+Custom
+Level 2
+/ 3067 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+70
+Tons |
+Designer: |
+LostInSpace
+|
+Armory: |
+Caldarium Arms
+|
+|
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE APRIL
+8, 3070 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+Creme de Menthe |
+Chassis: |
+Mingh z33/7 Standard |
+Power Plant: |
+280 VOX Light Fusion |
+Cruising Speed: |
+42.2 (54) km/h |
+Maximum Speed: |
+64.8 (86.4) km/h |
+Jump Jets: |
+4 Lexington Lifter Standard |
+Jump Capacity: |
+120 meters |
+Armor: |
+Durallex Heavy Standard |
+Armament: |
+1 Diplan M3 Medium Laser |
+2 Magna UltraFusion Plasma Rifles |
+2 Harvester 16/32K MML-5s |
+2 Firmir LaserLite Small Lasers |
+2 LFN Linblad Shotgun Anti-Missile Systems |
+Manufacturer: |
+Unknown |
+Primary Factory: |
+Solaris VII |
+Communications System: |
+Allet-C308 |
+Targeting and Tracking System: |
+Allet-T11 |
+|
+"It's another exciting night at the Steiner Coloseum! Back from break, this is the fourth match of the night. I'm Vic Romanov..."
+"And I'm Kenneth Albrecht. Tonight's fourth match features our reigning whipping boy Bud Manstrong in his MAD-9M fresh from repair. I hear his techs replaced the TAG system with a medium laser after the last match two weeks ago."
+"Indeed! Let's hope it helps him with a win tonight. His challenger is a newcomer to Solaris, here for his first match, let's welcome Roger Leighton from St. Ives!"
+"He tells us his mech is an altered Grasshopper chassis although it doesn't look much like one now. I'll bet those plasma rifles are stolen Capellan property."
+"Right you are Ken. He's got some new MMLs on the mech to boot. This promises to be an intersting match! Roger let none of the specifics of his mech slip during his earlier interviews. If he wins, you can be sure the BattleROMs will be scrutinized for weeks."
+"They're out of the doors now! It's a closed field right now with all barriers up, Bud's going to have a hard time without jump jets. Looks like he's weaving towards the center."
+"Must not be over his hangover. There's Roger, jumping up to the top of a barrier. The first volley! Plasma and light, looks like both scored hits. Bud moves in closer while Roger jumps to another barrier. Lucky him, the one he was on just dropped!"
+"Bud's opened up with two lasers and his Streaks, trying to keep the heat down. He's playing it safe with those plasma rifles on the field."
+"Right you are Ken. Roger's anti-missile systems took down some of the missiles and he's retaliated with both rifles and the MMLs. Seems like he doesn't mind the heat, Ken. Maybe he has an ace up his sleeve?"
+"TSM for sure, Vic. Ouch! Those MMLs were loaded with Infernos! You can bet Manstrong is jamming the override button about now!"
+"Indeed! Here comes Roger down to Bud's level with another volley of Infernos and those plasma rifles. They're face to face, Bud tries for a kick and misses, Roger rears back and pounds him with those battle fists! What a blow! Manstrong goes down!"
+"Definitely TSM! Roger's caved in one of Bud's torsos and it looks like he's even pinched some engine shielding. Now he's standing over the Marauder, another volley of Infernos and a smattering of laser fire! What a ride!"
+"Is this the death blow? Leighton sweeps his mech's leg back and slams it home! Right into the mangled torso!"
+"Looks like that's the end for Bud. That XL is heavy on the pocket book."
+"Right you are Ken. Leighton is taking his victory circuit while the tractors come out to drag the Marauder back home to it's repair bay. Looks like that concludes our night! Keep an eye out for Roger Leighton in his Creme de Menthe! I'm Vic Romanov..."
+"And I'm Kenneth Albrecht! Thanks for joining us here at the Steiner Coloseum!" |
+|
+Creme de Menthe |
+Technology Base |
+Inner Sphere |
+Tech Manual |
+70 tons |
+Cost: |
+13,806,890 C-Bills |
+BV: |
+1997 |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+standard |
+|
+7.00 |
+Engine: |
+280 |
+light fusion |
+12.00 |
+|
+Walking MP: |
+4 (5) |
+|
+|
+Running MP: |
+6 (8) |
+|
+|
+Jumping MP: |
+4 |
+|
+Heat Sinks: |
+11 (11 in engine) |
+double |
+1.00 |
+Gyro: |
+extra-light |
+|
+1.50 |
+Cockpit: |
+standard |
+|
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H    R: Sh+UA+LA+H |
+Armor Factor |
+216 - standard |
+13.50 |
+|
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Factor |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+22 |
+33 |
+|
+Center Torso (rear): |
+|
+10 |
+|
+R/L Torso: |
+15 |
+22 |
+|
+R/L Torso (rear): |
+|
+8 |
+|
+R/L Arm: |
+11 |
+22 |
+|
+R/L Leg: |
+15 |
+30 |
+|
+Weapons and Ammo |
+Location |
+Critical |
+Tonnage |
+AMS |
+LA |
+1 |
+0.50 |
+Triple-Strength Myomer |
+LA |
+3 |
+0.00 |
+Plasma Rifle |
+LT |
+2 |
+6.00 |
+Ammo (PR) |
+LT |
+2 |
+2.00 |
+MML-5 |
+LT |
+3 |
+3.00 |
+Ammo (MML) |
+LT |
+1 |
+1.00 |
+Small Laser |
+LT |
+1 |
+0.50 |
+CASE |
+LT |
+1 |
+0.50 |
+Plasma Rifle |
+RT |
+2 |
+6.00 |
+Ammo (PR) |
+RT |
+1 |
+1.00 |
+Ammo (AMS) |
+RT |
+1 |
+1.00 |
+MML-5 |
+RT |
+3 |
+3.00 |
+Ammo (MML) |
+RT |
+1 |
+1.00 |
+Small Laser |
+RT |
+1 |
+0.50 |
+CASE |
+RT |
+1 |
+0.50 |
+AMS |
+RA |
+1 |
+0.50 |
+Triple-Strength Myomer |
+RA |
+3 |
+0.00 |
+Jump Jets |
+LL |
+2 |
+2.00 |
+Jump Jets |
+RL |
+2 |
+2.00 |
+Medium Laser |
+HD |
+1 |
+1.00 |
+|
+User Reviews
+4/9/2008
+Chaplelikemaple
+Ohhhh, I get it. Creme de Menthe - Grasshopper. Mmmm mint drinks.
+As far as the mech goes, it has the same issues that the original 'hopper had which was short range weapons and a 4/6/4 movement profile. This one certainly upgrades the ol' 'hopper. It would make a nice urban fighter or arena mech like the fluff.
+4/9/2008
+Ice Hellion
+Crème de Menthe? Are you sure about that name?
+Apart from that, the MML-5 might be a bit too light for real fight but since they should be used to provide suppressive fire while the Crème de Menthe gets into range of its Plasma Rifles.
+As a sight note, it might have troubles making its TSM work and maybe it is not really needed.
+Interesting idea and picture.
+4/4/2008
+5   Vidar
+Nasty love the combo of MML And Plasma Rifles. One hot Mech.

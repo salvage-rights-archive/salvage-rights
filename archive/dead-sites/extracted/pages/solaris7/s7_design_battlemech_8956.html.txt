@@ -1,0 +1,192 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8956
+WAYBACK CAPTURE: 20071014094319
+FILE: pages/solaris7/s7_design_battlemech_8956.html
+TITLE: Thorn T-1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8956
+SATURDAY, SEPTEMBER 15, 2007
+UPDATE: 9/16/2007
+36 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8956]
+|
+Thorn T-1 |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+20 Tons |
+Designer: |
+TechWarrior |
+Armory: |
+Skilpadde Armory Inc. |
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE SEPTEMBER 19, 2880 |
+** FOR ISF USE ONLY ** |
+|
+|
+T-1 Thorn
+Chassis: Standard
+Power Plant: Nissan 120
+Cruising Speed: 64.5
+Maximum Speed: 96.75
+Jump Jets: Chevron II
+Jump Capacity: 90 meters
+Armor: Ferro-Fibrous
+Armament:
+2 Medium Lasers
+1 SRM 2
+1 Small Laser
+Manufacturer:  Skilpadde Armory Inc |
+Primary Factory: Factory #6 |
+Communications System: Sony MST-15 |
+Targeting and Tracking System: Orion 80 |
+Overview:
+The Thon is an older BattleMech design; several upgrades have been produced throughout the Inner Sphere. It is not a highly rated Mech do to its speed and firepower. Speed, armor, or speed is the choices one must make when designing any Mech, this is one of those Mechs you either love to pilot or hate.
+The Outworlds Alliance military decided against purchasing or producing this design. It is only found in mercenary companies or on planets that made private purchases. It is a mass produced Mech which means that spare parts are easily obtained, also as Inner Sphere Houses are purchasing newer designs this Mech and the equipment is becoming readily available. Black market resources are not necessary to purchase this Mech,  permits are easily obtained for transfer directly to the buyer.
+Capabilities:
+This design is strictly a reconnaissance Mech. Mixed reviews are not uncommon among the MechWarriors that test this Mech. They all agree that the next generation will help this design complete its
+mission. Unfortunately with the Inner Sphere at war again the electronics packages that would make this a great Mech leave it as a mediocre design. Jump Jets are a major improvement is the general consensus but an electronic package would be of more help.
+Still the Mech was rated highly by those that cannot live without jump jets, these same people would (not always, but generally) eliminate the small laser and the SRM-2 (for more armor, speed or both.)
+(1) SRM-2  was installed on this model due to the availability, accuracy, weight, and amount of ammunition that could be carried.
+(2) Medium lasers for hitting power and when used in conjunction with the SRM-2 is quite lethal to other light Mechs.
+(1) Small laser is for infantry and small obstacles, when jumping may not be an option.
+(3) Jump jets is what makes most people sit up and pay attention as this design rarely comes with jump jets.
+Deployment:
+This Mech will be used in conjunction with the Mongoose when lances of recon Mechs are sent out, unless it is decided that only jump capable Mechs are to be used. Then the Mongoose will not be used.
+The Thorn will be produced on the planet Ferris as a Mech to be sold as a stock model or customized at the buyer's request. As only six a year can currently be produced it is not expected to draw much attention but still it will bring needed C-Bills to Ferris.
+At  the price local planets and one mercenary company are eager to purchase this Mech.
+Battle History:
+This model has currently only been used in one engagement when a small raid was attempted at the laser production facility on Ferris.
+Two Thorns were currently on guard duty from a local garrison when the raiders landed not far from the facility. In a short engagement with the raiders it was determined that the jump jets were not the major improvement that was hoped. The two Locusts were more maneuverable than the Thorns, and the Griffin that accompanied them could have easily over powered both of them. It was only due to the fact that the nearby garrison was alerted and in close proximity to this engagement that the raiders retreated to their dropship.
+The arrival of a lance of Mongoose MON-66s saved the day, though neither Thorn was badly damaged. It was determined that recon not guard duty was the roll for this Mech.
+Known Variants:
+The two models recieved on Ferris:
+THE-N THORN
+1 Zeus-5 LRM
+2 Hellion Spitfire Medium Lasers
+Case
+No Jump Jets
+T-1 Thorn:
+Technology Base: - Inner Sphere - Level 1
+Equipment  |
+|
+Mass |
+Internal Structure: |
+|
+2 |
+Engine: Nissan 120 |
+|
+4 |
+Walking MP:   6 |
+|
+|
+Running MP:  9 |
+|
+|
+Jumping MP:  3 |
+|
+|
+Heat Sinks:       10 |
+|
+0 |
+Gyro:  |
+|
+2 |
+Cockpit:  |
+|
+3 |
+Armor Factor:    48 |
+|
+3 |
+|
+Internal
+Structure |
+Armor
+Value |
+Head |
+3 |
+9 |
+Center Torso |
+6 |
+7 |
+Center Torso (rear) |
+|
+2 |
+R/L Torso |
+5    |
+4 |
+R/L Torso (rear) |
+|
+0 |
+R/L Arm |
+3 |
+5 |
+R/L Leg |
+4 |
+6 |
+Weapons and Ammo |
+Location |
+Critical |
+Tonnage |
+Medium Laser |
+LA |
+1 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+Jump Jet |
+LL |
+1 |
+0.5 |
+Jump Jet |
+RL |
+1 |
+0.5 |
+SRM-2 |
+RA |
+1 |
+1 |
+SRM-2 Ammo |
+RA |
+1 |
+1 |
+Small Laser |
+CT |
+1 |
+0.5 |
+Jump Jet |
+CT |
+1 |
+0.5 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/22/2007 |
+|
+To me this is no longer a Thorn: the Thorn was a light 'Mech designed with firesupport operations in mind.
+It has more firepower than the Stinger and the Wasp but less mobility. After that, it will depend on your game style. |
+TechWarrior |
+0 |
+9/16/2007 |
+|
+As the original had LRM-5 for its long range hitting power with no targeting computer to assist I changed the load out to SRM-2, which may also not be as accurate but gives the enemy less time to react. With the weight savings I added a small laser and J.J. for more maneuverability than the original (which was a deciding factor on the original.) |
+Prince of Darkness |
+0 |
+9/15/2007 |
+|
+Seems to be now that the Thorn is for fighting Vehicles? Well, sadly, It cannot do as much damage as it's predisessor. In this configuration, I'd replace a medium laser for a Flamer; that way it could hunt vehicles like this variant wants to. |
+|

@@ -1,0 +1,219 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8955
+WAYBACK CAPTURE: 20071014095023
+FILE: pages/solaris7/s7_design_battlemech_8955.html
+TITLE: Felis Domesticus CT-003
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8955
+SATURDAY, SEPTEMBER 15, 2007
+41 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8955]
+|
+Felis Domesticus CT-003 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Quad |
+Tonnage: |
+35 Tons |
+Designer: |
+Queek One-Eye |
+Armory: |
+Northwind Armour Solutions |
+|
+Faction Availability |
+All Factions |
+Tags |
+scout |
+quad |
+|
+BATTLEROM IMAGE JUNE 12, 3067 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+CT-003 Felis Domesticus
+Mass: 35 tons
+Chassis: NAS-401
+Power Plant: GM 315 XL
+Cruising Speed: 97.2 km/h
+Maximum Speed: 151.2 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Starshield Ferro-Fibrous
+Armament:
+2x Jurgen PulsarM
+Manufacturer(s):
+Northwind Armour Solutions
+Communications System: CeresCom Recon Model 12k
+Targeting & Tracking System: Cat's Eyes 5
+Overview:
+Ok...so I know what your all thinking, Old Man Stryker
+finally lost his mind when he designed the CT-103 Felis
+Domesticus, but when you take a look at the recent field
+trials of this mech conducted by the Northwind Higlander's
+First Kearny you will see that this effective light scout
+design more than lives up to its name. It has the speed of
+a cat combined with the claws that allow it to defend itself.
+Nothing will escape the notice of this effective predator
+and when it relays this information to its larger brethren,
+no enemy will survive. So why don't you come with me to
+my office and we'll see about getting you one of these
+mechs.
+-Sales pitch by Kentaro Yabuki, Draconis Office of
+Northwind Armour Solutions
+Type: CT-003 Felis Domesticus
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 35
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+Mass |
+Internal Structure: |
+|
+|
+|
+3.5 |
+Engine: |
+315 XL |
+|
+|
+11.0 |
+|
+Walking MP: |
+9 |
+|
+Running MP: |
+14 [18] |
+|
+Jumping MP: |
+0 |
+Heat Sinks: |
+10 [20] |
+|
+|
+0.0 |
+Gyro: |
+|
+|
+|
+4.0 |
+Cockpit: |
+|
+|
+|
+3.0 |
+Armor Factor: |
+108 FF |
+|
+|
+6.0 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+11 |
+14 |
+|
+Center Torso (Rear): |
+|
+5 |
+|
+R/L Torso: |
+8 |
+11 |
+|
+R/L Torso (Rear): |
+|
+3 |
+|
+R/L Arm: |
+8 |
+13 |
+|
+R/L Leg: |
+8 |
+13 |
+BV : 660 Cost : 7726050
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+2 MASC |
+|
+RT |
+2 |
+0 |
+2.0 |
+Medium Pulse Laser |
+|
+LT |
+1 |
+4 |
+2.0 |
+Medium Pulse Laser |
+|
+LT |
+1 |
+4 |
+2.0 |
+Beagle Active Probe |
+|
+RT |
+2 |
+0 |
+1.5 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/22/2007 |
+|
+A fast light quad: a good thing for me (but then again I am an Ice Hellion).
+I would not see this 'Mech as a city hunter (no jump jets) or a scout (no real electronic package).
+However as a fast Elemental hunter assigned to the battalion headquarters, it could work (a bit like the Fireball).
+I would also suggest to pair it with another Felis Domesticus with a Guardian ECM instead of the Beagle Active Probe. They should well in team (giving you something more to put in your ad).
+Good job
+|
+Queek One-Eye |
+0 |
+9/17/2007 |
+|
+Wow...I'm suprised someone took the claws quip seriously. Dear lord, the fluff is in the style of a sales pitch and he is trying to pitch a Quad mech that has the same name as a COMMON HOUSE CAT. But as to the variant suggestion, it has been noted and will be used to make another config of this. |
+Doc |
+0 |
+9/15/2007 |
+|
+I think you might be taking things too seriously about the claws; claws could be taken as the twin MPLs. It doesn't have range, but then this is a LIGHT MECH, so they're arent generally nown for their standoff attack profiles. Sure, the MPLs are short ranged but then with this things speed it can get in close. I wouldn't want to use it in cities myself, no JJs. A nice variant would be to use ER MLs, and then a TAG/C3 combo. That would turn it into a nice scout, especially going hull down. |
+Ironraven |
+0 |
+9/15/2007 |
+|
+Fast, but no range. Decent hunter in cities, but that would be about it. |
+Prince of Darkness |
+0 |
+9/15/2007 |
+|
+Claws? Tha'd be nice on a quad, but there are none here. Other than that, it looks to be an effective spotter, but you do not have the TAG or/and C3 system for it. I suggest, removing the Medium Pulse Lasers for ER mediums (more range, and you won't want to get to close with this thing) and using the Two tons for (what else?) a TAG and C3 system. |
+|

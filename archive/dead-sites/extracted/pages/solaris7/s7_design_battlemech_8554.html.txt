@@ -1,0 +1,170 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8554
+WAYBACK CAPTURE: 20071014041620
+FILE: pages/solaris7/s7_design_battlemech_8554.html
+TITLE: Obsidian OBS-3NS
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8554
+THURSDAY, JUNE 07, 2007
+UPDATE: 6/8/2007
+89 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8554]
+|
+Obsidian OBS-3NS |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+95 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+Wolf´s Dragoons |
+Mercenary |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE DECEMBER 29, 3070 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model:    Obsidian OBN-3NS
+Tech:  Inner Sphere / 3070
+Config:        Biped BattleMech
+Rules: Level 2, Standard design
+Mass:  95 tons
+Chassis:       Endo Steel
+Power Plant:   285 Pitban Fusion
+Walking Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+1 PPC
+1 LB 20-X AC
+1 LRM 20 w/ Artemis IV
+1 Large Laser
+1 Small Laser
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+------------------------------------------------------------------------------
+==Overview:==
+The Obsidian is as of notice a multi purpose fighter, is commonly seen in
+draconis forces.  developed as a defense mech in the Jihad, to stop Word of
+blake forces, the Obsidian cause more damage than it can take. containing full
+armor and a good set of weapons these mechs are commonly deployed as shock
+troopers or fire support to go along with the Pikeman. during a recent battle
+several obsidian mechs where seen tearing apart several seraph omnimechs nad
+destroying any Malak Omnis who wondered to close to the Lance of Obsidians.
+these mechs  became well known afterwards not only for the firepower, but for
+the Heat spikes this mech gives off.  Although common there have been flaws in
+this design holding it back. the lack of long range firepower holds this mech
+back the LRM 20 covers long range firepower for a while.
+another is the mentioned heat spikes that really keep this mech from using the
+weapons efficiently. the Obsidian is also ammo dependant and is a walking ammo
+trap too. although CASE is present, this mech has been known to suffer serious
+damage from exploding torsos as well.
+==Capabilities:==
+although a mixed fighter, the obsidian can also rain missles on targets,
+demoralizing enemy forces. the Obsidian also contains a good amount of mixed
+firepower making this mech able to siege from all distances. Although slow the
+Obsidian has rear coverage making it difficult to attack from all sides. at
+the rate this mech is being produced ,these mechs are commonly traded for
+other designs and is frequently sold to the Wolfs dragoon for any clan
+material.
+==Battle History:==
+although plentiful there is no history on how this mech fights or where this
+mech is deployed.
+==Variants:==
+although this mech is widely popular no variant is  yet to be dicussed as of
+the moment.
+==Notable 'Mechs & MechWarriors:==
+No notable pilots
+==Deployment==
+seen in the wolfs dragoon and the draconis combine
+--------------------------------------------------------
+Type/Model:    Obsidian OBN-3NS
+Mass:  95 tons
+Equipment: Crits    Mass
+Int. Struct.:  145 pts Endo Steel   14      5.00
+(Endo Steel Loc: 7 RA, 1 LT, 1 RT, 1 CT, 2 LL, 2 RL)
+Engine:        285 Fusion    6     16.50
+Walking MP:   3
+Running MP:   5
+Jumping MP:   0
+Heat Sinks:     12 Double [24]       3      2.00
+(Heat Sink Loc: 1 LT)
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA    R: Sh+UA     12       .00
+Armor Factor:  288 pts Standard      0     18.00
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     30 44
+Center Torso (Rear): 15
+L/R Side Torso:   20      29/29
+L/R Side Torso (Rear):    10/10
+L/R Arm:  16      32/32
+L/R Leg:  20      39/39
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 PPC    RA     10   3      7.00
+1 LB 20-X AC     LA      6   20     15     18.00
+(Ammo Locations: 4 LT)
+1 LRM 20 w/ Artemis IV   RT      6   24     10     15.00
+(Ammo Locations: 4RT)
+1 Large Laser    LT      8   2      5.00
+1 Small Laser    CT(R)   1   1       .50
+1 C³ Slave Unit  HD      0   1      1.00
+CASE Equipment:  LT     RT   2      1.00
+--------------------------------------------------------
+TOTALS: 31  78     95.00
+Crits & Tons Left:   0       .00
+Calculated Factors:
+Total Cost:        11,223,712 C-Bills
+Battle Value:      1,857  (+266 for C³)
+Cost per BV:       6,044.0
+Weapon Value:      2,554 / 2,442 (Ratio = 1.38 / 1.32)
+Damage Factors:    SRDmg = 27;  MRDmg = 24;  LRDmg = 9
+BattleForce2:      MP: 3,  Armor/Structure: 7/7
+Damage PB/M/L: 5/5/2,  Overheat: 1
+Class: MA;  Point Value: 19
+Specials: if, c3s |
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Cypher Himura |
+0 |
+6/9/2007 |
+|
+Personally, I feel it can be improved upon by going ER PPC, Gauss rifle, and dropping the large laser for medium lasers.In this case, I'd rather go for a over and under firing/heat profile to maximize my damage potential. |
+Ice Hellion |
+0 |
+6/8/2007 |
+|
+A bit too ammo dependant but this is not a real problem as it has powerful guns.
+I like the idea and the plethora of weapons for all fighting techniques.
+Its only drawback (apart from being a Jihad 'Mech :P) is that you made it with ammo crossing: i.e. your LB 20-X is in the LA and the ammo in the RT and it is the same for the LRM-20.
+According to my experience, this might give ground to jamming and lose of firepower. Imagine, you lose your right torso. Not only have you lost your LRM-20 but also the ammo for your LB 20-X. |
+Tigershark |
+5 |
+6/7/2007 |
+6/7/2007 |
+A cheap yet amazingly powerfull assault mech! Thumbs up! Though a little too ammunition dependant. |
+|

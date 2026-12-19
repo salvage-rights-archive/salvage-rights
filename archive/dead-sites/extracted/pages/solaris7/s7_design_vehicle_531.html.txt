@@ -1,0 +1,204 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=531
+WAYBACK CAPTURE: 20050925201145
+FILE: pages/solaris7/s7_design_vehicle_531.html
+TITLE: Nagarebosh H
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #531
+TUESDAY, FEBRUARY 01, 2005
+348 DOWNLOADS
+Nagarebosh H |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Hover |
+Tonnage: |
+1 Tons |
+Designer: |
+Orochi Cavalcanti |
+Armory: |
+Orochi Teppo - Marshdale |
+Nagarebosh HMV (Heavy Metal Vee) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JUNE 13, 3022 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+|
+|
+Type/Model: |
+Nagareboshi H |
+Tech: |
+Inner Sphere / 3025 |
+Config: |
+Hovercraft |
+Rules: |
+Level 1-FA, Standard design |
+|
+|
+Mass: |
+1,35 tons |
+Power Plant: |
+25 Magna I.C.E. |
+Cruise Speed: |
+518,4 km/h |
+Maximum Speed: |
+777,6 km/h |
+Armor Type: |
+Standard |
+Armament:
+None
+Manufacturer:    Orochi Teppo
+Location:    Juazeiro
+Communications System:    Garret 5M
+Targeting & Tracking System: Matabushi GPS
+Overview:
+Following the development of the surprisingly Nagareboshi-S in 3021, Orochi Teppo engineers became to deal with the main critics to the model: its high taxes of accidents due the pilot imprudence or lack of skill and its terrain dependency.
+Two different teams worked in the problem and the result was two completely new designs using the same basic conception but very different motive systems, the Nagareboshi-V, with VTOL capabilities, produced in Juazeiro plant, and the hovercraft Nagareboshi-H, produced in the brand new Marshdale plant.
+Looking at the terrain dependency problem of the S model, Marshdale team developed a very different vehicle to fulfill the same specifications as a debut exercise to the new Orochi Teppo plant.
+Unfortunately, the solution failed addressing the main critics made to the model S project: its high taxes of accidents due human mistakes or imprudence. The engineers hoped that the better balance of the hover motive system, mainly when compared to a motorcycle balance, would increase the safety of the design. It really did it, but not so much as they wanted.
+During all project, they had a high-motivated team working in a brand new plant. However, the team was too new and the schedule suffered with the delays until late 3022, when the first Nagareboshi-H came out from the production line.
+Although the team relative inexperience and the critics the design received from analysts, the Nagareboshi-H is a superb machine that has every renowned characteristic of the Nagareboshi series and soon became a popular toy amongst younger adults, like its older cousins.
+Capabilities:
+The Nagareboshi-H, as its cousins, uses the same Magna 25 ICE as its main motive power, which pushes its 1.35 Ton to a top speed over Mach 0.6 in normal conditions. This superb performance from an ICE equipped surface vehicle was not exceeded until now in the Inner Sphere.
+The low cost of the previous Nagareboshi designs was preserved in this hovercraft edition; it costs less than 5.500 CBills. However, to many planetary authorities through the Inner Sphere, this is a dangerous combination of high velocity and low cost.
+Its little cabin resembles a one-man fighter cockpit, were comfort gives its place to functionality and safety. It is mounted into a survive cell made of a graphite compost and ferroglass to increase the pilot protection.
+Using a variation of the Jump Jets exhaustion ports concept to its lift mechanism, they managed to create the necessary air cushion under the design without the big skirts or fans commonly used in hovercrafts. Two rear mounted turbines provides the horizontal power and directional controls.
+Variants:
+The Orochi Teppo Nagareboshi family of designs has three members, but they can't really be called variants, because they are very different machines developed to fulfill the same concept, a tiny, very fast and astonishing cheap civilian vehicles. The known members of the Nagareboshi family are:
+Nagareboshi-S: a superb motorcycle produced in Juazeiro in 3021;
+Nagareboshi-V: very fast VTOL developed in Juazeiro, 3022;
+Nagareboshi-H: a hovercraft developed in Marshdale, 3022;
+Deployment
+All Nagareboshi series were classified as civilian designs and Orochi Teppo Armories received permission to commercialize it to friendly realms. Because that, and the amount of time they are being produced, all designs could be found through the Inner Sphere.
+Type/Model: |
+Nagareboshi H |
+Mass: |
+1,35 tons |
+Const. Options: |
+Fractional Accounting |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+4 pts Standard |
+0 |
+,14 |
+Engine: |
+25 I.C.E. |
+0 |
+1,00 |
+Cruise MP: |
+48 |
+|
+|
+Flank MP: |
+72 |
+|
+|
+Heat Sinks: |
+0 Single |
+0 |
+,00 |
+Cockpit & Controls:
+0 |
+,07 |
+Crew: |
+1 Members |
+0 |
+,00 |
+Lift Equipment: |
+|
+0 |
+,14 |
+Armor Factor: |
+0 pts Standard |
+0 |
+,00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+1 |
+0 |
+|
+Left / Right Sides: |
+1 |
+0/0 |
+|
+Rear: |
+1 |
+0 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+TOTALS: |
+|
+0 |
+|
+0 |
+1,35 |
+Items & Tons Left: |
+|
+|
+|
+5 |
+,00 |
+Calculated Factors: |
+Total Cost: |
+5.456 C-Bills |
+Battle Value: |
+2 |
+Cost per BV: |
+2.727,97 |
+Weapon Value: |
+0 / 0 (Ratio = ,00 / ,00) |
+Damage Factors:     |
+SRDmg = 0; MRDmg = 0; LRDmg = 0 |
+BattleForce2: |
+MP: 48H,    Armor/Structure: 0 / 0 |
+|
+Damage PB/M/L: -/-/-,    Overheat: 0 |
+|
+Class: GL,    Point Value: 0 |
+Created with HeavyMetal Vee
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Lord Cain |
+0 |
+2/4/2005 |
+|
+Good image. The trouble with civilian vehicles in this game makes it difficult to use them as targets in city attacks (exactly how much damage does a Transit Bus take?) this gives us a real vehicle to work with and not just an armor value for the invading mechs to pop.
+|
+Orochi Cavalcanti |
+0 |
+2/3/2005 |
+|
+In this case the most simple ... trial and error :-)
+And insurance premiums are worst to the model S ... :-) |
+Lonely Coyote |
+5 |
+2/3/2005 |
+2/3/2005 |
+I have to say, smart use of "fractional accounting", you left yourself exactly enough space for the engine. :)
+Applied math skills, or trial and error? ;)
+Fluff looks good too! Hope insurance premiums don't get the better of them. |
+|

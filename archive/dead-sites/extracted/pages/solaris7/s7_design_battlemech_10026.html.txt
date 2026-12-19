@@ -1,0 +1,166 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10026
+WAYBACK CAPTURE: 20080531172057
+FILE: pages/solaris7/s7_design_battlemech_10026.html
+TITLE: Longbow LGW-ARW4
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10026
+TUESDAY, MAY 27, 2008
+34 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10026]
+Longbow LGW-ARW4 |
+Level: |
+Custom
+Level 2
+/ 2750 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+85
+Tons |
+Designer: |
+Teufelhund
+|
+Armory: |
+Combined Armaments Manufacturing Inc.
+|
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+ComStar |
+Inner Sphere |
+|
+New Star League |
+Inner Sphere |
+|
+Word of Blake |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE DECEMBER
+28, 3023 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: Longbow LGW-ARW4(CRR)
+Tech: Inner Sphere / 2750
+Config: Biped BattleMech
+Rules: Level 2, Standard design
+Mass: 85 tons
+Chassis: CAM Inc. 85E Ultralight Standard
+Power Plant: 255 CAM Inc. 285FS Fusion
+Walking Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Jump Jets: 3 HildCo Model 11c Standard Jump Jets
+Jump Capacity: 90 meters
+Armor Type: CAM Inc. Series-2 Ironhide w/CASE Standard
+Armament:
+1 Valiant Catapult Arrow IV System
+2 CAM Inc. XR3 ER Large Lasers
+4 Blankenburg Technologies Medium Lasers
+Manufacturer: Combined Armaments Manufacturing Inc.
+Location: Portland/ Periphery
+Communications System: ComStar Rover
+Targeting & Tracking System: ComStar Test-2
+------------------------------------------------------------------------------
+==Overview:==
+16 July, 3023: CAM Inc. introduces a second version of their previous
+Longbow LGW Mk-1A, the far reaching Longbow LGW-ARW4 armed with the long
+ranged, accurate, and deadly Arrow IV missile system.
+The directive to produce such an artillery-Mech came from ComGuard High
+Command after seeing the success with the earlier Longbow LGW Mk-1A with it's
+Artemis IV FCS assisted LRM's and the devastatingly accurate reign of missiles
+it could bring down upon opponents.
+The ComGuards wished to possess the capability to fully utilize, should
+the need arise, their current monopoly of the hi-tech Arrow IV missile system
+on mounted on a much more durable motive system than current vehicle systems
+being used. A 'Mech was the logical choice.
+Furthermore the ComGuard High Command wished to see if such a system,
+once successfuly implemented on a 'Mech, might lead to more such successful
+utilizations of other long range artillery systems with 'Mech based motive
+systems.
+==Capabilities:==
+The Arrow IV's 2,550 meter range makes it an ideal weapons system for
+long range, indirect, accurate artillery. Especially when coupled with a TAG
+equipped unit functioning as a forward spotter which can 'paint' a target with
+a low output laser, thereby guiding the Arrow IV missile to it's target with
+deadly accuracy and results.
+Though the Longbow LGW-ARW4 is undoubtedly built around the Arrow IV
+missile system the design is not without other offensive and defensive means
+at it's disposal. As a matter of fact when faced with direct-fire situations
+the Longbow LGW-ARW4 is better equipped for such situations than it's
+predecessor, the Longbow LGW Mk-1A.
+As with the Longbow LGW Mk-1A the Longbow LGW-ARW4 is a RGM design, Range
+Grouping Mech, and as such it's cooling system is designed around weapons
+groupings based upon engagement range necessities.
+Armor and tactical maneuverabilities are otherwise the same as with the
+earlier Longbow LGW Mk-1A.
+==Battle History:==
+To date the Longbow LGW-ARW4 has seen action with ComGuard units and only
+against marauding pirate bands. In each situation the Longbow LGW-ARW4 has
+shown remarkable staying power due not only to the range of it's main weapons
+system, but also due to it's durability, tactical maneuverability, and
+offensive and defensive capabilities which have proven more than adequate.
+==Variants:==
+==Deployment==
+Pre-3052: ComGuards, Portland Security Forces
+Post-3052: ComGuards, Portland Security Forces, WoB, merecenary commands,
+some Inner-Sphere House units
+--------------------------------------------------------
+Type/Model: Longbow LGW-ARW4(CRR)
+Mass: 85 tons
+Equipment: Crits Mass
+Int. Struct.: 130 pts Standard 0 8.50
+Engine: 255 Fusion 6 13.00
+Walking MP: 3
+Running MP: 5
+Jumping MP: 3
+Heat Sinks: 14 Double [28] 12 4.00
+(Heat Sink Loc: 2 LA, 2 LT)
+Gyro: 4 3.00
+Cockpit, Life Supt., Sensors: 5 3.00
+Actuators: L: Sh+UA R: Sh+UA 12 .00
+Armor Factor: 256 pts Standard 0 16.00
+Internal Armor
+Structure Value
+Head: 3 9
+Center Torso: 27 40
+Center Torso (Rear): 13
+L/R Side Torso: 18 26/26
+L/R Side Torso (Rear): 9/9
+L/R Arm: 14 27/27
+L/R Leg: 18 35/35
+Weapons and Equipment Loc Heat Ammo Crits Mass
+--------------------------------------------------------
+1 Arrow IV System RA 10 25 20 20.00
+(Ammo Locations: 5 RT)
+1 ER Large Laser LA 12 2 5.00
+1 Medium Laser LA 3 1 1.00
+1 ER Large Laser LT 12 2 5.00
+1 Medium Laser LT 3 1 1.00
+1 Medium Laser CT 3 1 1.00
+1 Medium Laser HD 3 1 1.00
+CASE Equipment: RT 1 .50
+3 Standard Jump Jets: 3 3.00
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT)
+--------------------------------------------------------
+TOTALS: 46 71 85.00
+Crits & Tons Left: 7 .00
+Calculated Factors:
+Total Cost: 8,422,125 C-Bills
+Battle Value 2: 1,957 (old BV = 1,617)
+Cost per BV2: 4,303.59
+Weapon Value: 1,913 / 1,913 (Ratio = .98 / .98)
+Damage Factors: SRDmg = 28; MRDmg = 19; LRDmg = 14
+BattleForce2: MP: 3J, Armor/Structure: 6/7
+Damage PB/M/L: 4/3/2, Overheat: 2
+Class: MA; Point Value: 20
+Specials: artA
+|
+User Reviews
+5/28/2008
+Ice Hellion
+A nice artillety support 'Mech still able to defend itself at all ranges while firing its Arrow IV system.
+Nice job.

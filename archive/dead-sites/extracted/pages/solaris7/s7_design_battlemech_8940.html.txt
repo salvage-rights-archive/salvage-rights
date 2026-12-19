@@ -1,0 +1,227 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8940
+WAYBACK CAPTURE: 20071014094851
+FILE: pages/solaris7/s7_design_battlemech_8940.html
+TITLE: Kingfisher KNG-230
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8940
+THURSDAY, SEPTEMBER 13, 2007
+37 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8940]
+|
+Kingfisher KNG-230 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+40 Tons |
+Designer: |
+Queek One-Eye |
+Armory: |
+Northwind Armour Solutions |
+|
+Faction Availability |
+All Factions |
+Tags |
+Sniper |
+assualter |
+|
+BATTLEROM IMAGE MAY 11, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+KNG-230 Kingfisher
+Mass: 40 tons
+Chassis: NWA-001
+Power Plant: Nissan 200 XL
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Armorscale
+Armament:
+Churchill 6 pdr Rapid Fire Autocannon
+2x Jurgen SniperM Lasers
+Manufacturer(s):
+Northwind Armour Solutions
+Communications System: Army Comm. Class 5
+Targeting & Tracking System: Army Comp. Type 29K
+Overview:
+The Kingfisher is the first (and currently only) mech
+designed by Northwind Armour Solutions with a chassis
+built from scratch. The Kingfisher was designed as part of
+a drive by Northwind Armour Solutions to attract the
+attention of the Clan Elders on Northwind to become the
+sole suplier of mechs to the Northwind Highlanders.
+Unsuprisingly they failed to gain enough attention with
+only one completely original mech in their catalog, but the
+Kingfisher remains there in the hopes that some regiment
+looking for a middle weight sniper/assault mech will
+purchase the design, so that they may cover the R&D
+costs entailed with a completely new design. If the
+response to the Kingfisher is positive enough, Northwind
+Armour Solutions will look into adding more in-home
+chassis designs to their catalog. (n.b. the Griffin picture is filler)
+Type: KNG-230 Kingfisher
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 40
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+Mass |
+Internal Structure: |
+|
+|
+|
+4.0 |
+Engine: |
+200 XL |
+|
+|
+4.5 |
+|
+Walking MP: |
+5 |
+|
+Running MP: |
+8 |
+|
+Jumping MP: |
+0 |
+Heat Sinks: |
+10 [20] |
+|
+|
+0.0 |
+Gyro: |
+|
+|
+|
+2.0 |
+Cockpit: |
+|
+|
+|
+3.0 |
+Armor Factor: |
+144 |
+|
+|
+9.0 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+12 |
+18 |
+|
+Center Torso (Rear): |
+|
+6 |
+|
+R/L Torso: |
+10 |
+15 |
+|
+R/L Torso (Rear): |
+|
+5 |
+|
+R/L Arm: |
+6 |
+12 |
+|
+R/L Leg: |
+10 |
+20 |
+BV : 849 Cost : 5498828
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+@Ultra AC/5 (40) |
+|
+LT |
+2 |
+0 |
+2.0 |
+ER Medium Laser |
+|
+RA |
+1 |
+5 |
+1.0 |
+ER Medium Laser |
+|
+RA |
+1 |
+5 |
+1.0 |
+Streak SRM-4 |
+|
+LT |
+1 |
+3 |
+3.0 |
+@Streak SRM-4 (25) |
+|
+LT |
+1 |
+0 |
+1.0 |
+Ultra AC/5 |
+|
+LA |
+5 |
+1 |
+9.0 |
+CASE |
+|
+LT |
+1 |
+0 |
+0.5 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Queek One-Eye |
+0 |
+9/18/2007 |
+9/18/2007 |
+Crap...it is? Proves I should do more research into names of mechs in existence. But than again, it is better than the original name I had for it, because my girlfriend explained that the name would have a double meaning in Spanish. (How was I supposed to know that Spanish for Greenman would have a double meaning, I'm a German student) |
+Ice Hellion |
+0 |
+9/18/2007 |
+9/18/2007 |
+Good armor (although the maximum is 137 points), good harassing weapons (with the firepower to get close and finish its opponent).
+Its only drawback is its lack of mobility and speed for the era (but this is the price to pay for having it nearly all).
+PS: the Kingfisher is already the name of a Clan 'Mech.
+A nice job. |
+Ironraven |
+0 |
+9/14/2007 |
+|
+Decent armour for the weight class, but slightly sub-par mobility due to lack of jumpjets combined with only average speed. Good weapons fit, decent amount of ammo. *thumbs up* It's a keeper. I just wish the fluff was more filled out. |
+|

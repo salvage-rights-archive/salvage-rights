@@ -1,0 +1,450 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<HTML>
+<HEAD>
+<TITLE>Solaris7 ZETA WORKS Armory</TITLE>
+</HEAD>
+
+<meta NAME="description" CONTENT="Solaris7, The Gaming World: Information for Classic Battletech Communities">
+<meta NAME="keywords" CONTENT="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,clan,clans,federation,commonwealth,suns,
+lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,
+periphery,inner,sphere,merc,mercs,mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,myomer,castle,brian,fortress,cache,
+combat,first,lord,,timeline,exodus,breakthrough,consolidation,age,war,imperium,reunification,good,years,crisis,civil,succession,general,aleksandr,terra,
+precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,romano,duke,prince,hanse,victor,tukayyid,sun,tzu,possession,warlord,
+takashi,theodore,wardens,crusaders,dragoons,sharilar,mori,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game">
+<meta NAME="author" CONTENT="George 'Skyhigh' Blouin">
+<link REL="stylesheet" TYPE="text/css" HREF="/Includes/Solaris7.css">
+<script language="JavaScript">
+<!--
+/*HM_Loader.js
+* by Peter Belesis. v4.1 010821
+* Copyright (c) 2001 Peter Belesis. All Rights Reserved.
+*/
+
+   HM_DOM = (document.getElementById) ? true : false;
+   HM_NS4 = (document.layers) ? true : false;
+    HM_IE = (document.all) ? true : false;
+   HM_IE4 = HM_IE && !HM_DOM;
+   HM_Mac = (navigator.appVersion.indexOf("Mac") != -1);
+  HM_IE4M = HM_IE4 && HM_Mac;
+
+//4.1
+ HM_Opera = (navigator.userAgent.indexOf("Opera")!=-1);
+ HM_Konqueror = (navigator.userAgent.indexOf("Konqueror")!=-1);
+
+HM_IsMenu = !HM_Opera && !HM_Konqueror && !HM_IE4M && (HM_DOM || HM_NS4 || HM_IE4);
+
+HM_BrowserString = HM_NS4 ? "NS4" : HM_DOM ? "DOM" : "IE4";
+
+
+if(window.event + "" == "undefined") event = null;
+function HM_f_PopUp(){return false};
+function HM_f_PopDown(){return false};
+popUp = HM_f_PopUp;
+popDown = HM_f_PopDown;
+
+
+HM_GL_MenuWidth          = 200;
+HM_GL_FontFamily         = "Trebuchet MS,Arial";
+HM_GL_FontSize           = 10;
+HM_GL_FontBold           = false;
+HM_GL_FontItalic         = false;
+HM_GL_FontColor          = "#FFFFFF";
+HM_GL_FontColorOver      = "#000000";
+HM_GL_BGColor            = "#444444";
+HM_GL_BGColorOver        = "#D98200";
+HM_GL_ItemPadding        = 2;
+
+HM_GL_BorderWidth        = 1;
+HM_GL_BorderColor        = "#444444";
+HM_GL_BorderStyle        = "solid"; //"inset";
+HM_GL_SeparatorSize      = 1;
+HM_GL_SeparatorColor     = "#666666";
+
+HM_GL_ImageSrc = "/images/HM_Menus/HM_More_black_right.gif";
+HM_GL_ImageSrcLeft = "/images/HM_Menus/HM_More_black_left.gif";
+
+HM_GL_ImageSrcOver = "/images/HM_Menus/HM_More_white_right.gif";
+HM_GL_ImageSrcLeftOver = "/images/HM_Menus/HM_More_white_left.gif";
+
+HM_GL_ImageSize          = 5;
+HM_GL_ImageHorizSpace    = 5;
+HM_GL_ImageVertSpace     = 5;
+
+HM_GL_KeepHilite         = false;
+HM_GL_ClickStart         = true;
+HM_GL_ClickKill          = 0;
+HM_GL_ChildOverlap       = 0;
+HM_GL_ChildOffset        = 0;
+HM_GL_ChildPerCentOver   = null;
+HM_GL_TopSecondsVisible  = .2;
+HM_GL_ChildSecondsVisible = .2;
+HM_GL_StatusDisplayBuild = 0;
+HM_GL_StatusDisplayLink  = 1;
+HM_GL_UponDisplay        = null;
+HM_GL_UponHide           = null;
+
+//HM_GL_RightToLeft      = true;
+HM_GL_CreateTopOnly      = HM_NS4 ? true : false;
+HM_GL_ShowLinkCursor     = true;
+
+// the following function is included to illustrate the improved JS expression handling of
+// the left_position and top_position parameters
+// you may delete if you have no use for it
+
+function HM_f_CenterMenu(topmenuid) {
+	var MinimumPixelLeft = 0;
+	var TheMenu = HM_DOM ? document.getElementById(topmenuid) : HM_IE4 ? document.all(topmenuid) : eval("window." + topmenuid);
+	var TheMenuWidth = HM_DOM ? parseInt(TheMenu.style.width) : HM_IE4 ? TheMenu.style.pixelWidth : TheMenu.clip.width;
+	var TheWindowWidth = HM_IE ? document.body.clientWidth : window.innerWidth;
+	//return Math.max(parseInt((TheWindowWidth-TheMenuWidth) / 2),MinimumPixelLeft);
+	return parseInt(TheWindowWidth / 2 - 495 + 150);
+	//return Math.max(parseInt((TheWindowWidth/2-385) + 150),MinimumPixelLeft);
+}
+
+if(HM_IsMenu) {
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Arrays.js' TYPE='text/javascript'><\/SCR" + "IPT>");
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Script"+ HM_BrowserString +".js' TYPE='text/javascript'><\/SCR" + "IPT>");
+}
+
+//-->
+</script>
+<body background="/images/website/specback.gif" link="#00FF00" vlink="#33CC33" alink="#009900" text="#FFFFFF" bgcolor="#000000" marginheight="0" marginwidth="0" leftmargin="0" topmargin="0">
+<table border="0" cellpadding="0" cellspacing="0" width="990" align="center">
+  <tr>
+    <td colspan="2" align="center"><a HREF="/"><img SRC="/images/website/HeaderLeft1.gif" WIDTH="145" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderCenter.gif" WIDTH="480" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderRight7.gif" WIDTH="145" HEIGHT="100" BORDER="0"></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+	<table width="100%" BORDER="0" CELLPADDING="1" CELLSPACING="0" ALIGN="CENTER">
+    <form method="post" action="/Search.asp" id="form1" name="form1">
+      <tr>
+        <td><input TYPE="TEXT" NAME="SearchString" VALUE SIZE="15" STYLE="	WIDTH:100;
+						BACKGROUND:#444444;
+						BORDER-RIGHT:#222222 thin solid;
+						BORDER-LEFT:#222222 thin solid;
+						BORDER-TOP:#222222 thin solid;
+						BORDER-BOTTOM:#222222 thin solid;
+						FONT-FAMILY:Verdana;
+						HEIGHT:20px;
+						COLOR: #009900;">&nbsp;
+			<input TYPE="SUBMIT" VALUE="Go!" CLASS="Button" STYLE="	FONT-SIZE:8pt;
+						WIDTH:30px; 
+						HEIGHT:20px;" id="SUBMIT1" name="SUBMIT1"></td>
+      </tr>
+    </form>
+    </table>
+    <img border="0" src="/images/website/Nav-Top.gif" WIDTH="150" HEIGHT="25"><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu1',event)" onMouseOut="HM_f_PopDown('elMenu1')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Members.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu4',event)" onMouseOut="HM_f_PopDown('elMenu4')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Communications.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu6',event)" onMouseOut="HM_f_PopDown('elMenu6')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Armory.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu5',event)" onMouseOut="HM_f_PopDown('elMenu5')" onClick="return false">
+    <img border="0" src="/images/website/Nav-TechReadout.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu2',event)" onMouseOut="HM_f_PopDown('elMenu2')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Fiction.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu8',event)" onMouseOut="HM_f_PopDown('elMenu8')" onClick="return false">
+    <!--<a HREF="/Planets/PlanetList.asp">-->
+    <img border="0" src="/images/website/Nav-Planet.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu3',event)" onMouseOut="HM_f_PopDown('elMenu3')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Links.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Gallery/ImageList.asp">
+    <img border="0" src="/images/website/Nav-Gallery.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Files/Downloads/">
+    <img border="0" src="/images/website/Nav-Downloads.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/NewAdditions.asp">
+    <img border="0" src="/images/website/Nav-NewAdditions.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Projects/ProjectList.asp">
+    <img border="0" src="/images/website/Nav-Project.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu7',event)" onMouseOut="HM_f_PopDown('elMenu7')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Ladder.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <img border="0" src="/images/website/Nav-Bottom.gif" WIDTH="150" HEIGHT="25"><br>
+    
+    <br>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_new">	<input type="hidden" name="cmd" value="_xclick">	<input type="hidden" name="business" value="e-mail-removed">	<input type="hidden" name="no_note" value="1">	<input type="hidden" name="currency_code" value="USD">	<input type="hidden" name="tax" value="0">	<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but04.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">	</form>
+    <br>
+    <a href="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/CBT.gif" border=0></a>
+	<br><br>
+    <A HREF="http://www.battlecorps.com" target="_new"><img src="/Images/Sites/Battlecorps.gif" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/b_fix_fanpro.png" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/cbt20.gif" border=0></a>
+    </td>
+    <td valign="top" align="left">
+    
+    <a NAME="TopOfPage"></a><br>
+<table border="0" cellpadding="2" cellspacing="0" width=800>
+
+  <TR>
+    <TD ALIGN="CENTER"><IMG SRC="http://www.solaris7.com/files/members/421/redline.gif" BORDER=0></TD>
+  </TR>
+</TABLE>
+
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="Header">ZETA WORKS</TD>
+  </TR>
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="ColumnHeader">
+    <TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0 WIDTH=100%>
+      <TR>
+        <TD>
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Company President: </TD>
+		    <TD CLASS="ColumnHeader"><A HREF="/Members/MemberProfile.asp?ID=421">SABER1</A></TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Planetary Location: </TD>
+		    <TD CLASS="ColumnHeader"><A CLASS="NewsLink" HREF="../Planets/PlanetInfo.asp?ID=1192">Luthien</A></TD>
+		  </TR>
+		</TABLE></TD>
+		<TD VALIGN="TOP" WIDTH=50% ALIGN="RIGHT">
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Date Founded: </TD>
+		    <TD CLASS="ColumnHeader">1/27/2003</TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Last Update: </TD>
+		    <TD CLASS="ColumnHeader">11/3/2003</TD>
+		  </TR>
+		</TABLE></TD>
+	  </TR>
+	</TABLE></TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=2>
+    <div align="center">
+  <center>
+  <table border="2" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" width="363" height="165" id="AutoNumber1" align="right" bordercolorlight="#00FF00" bordercolordark="#00FF00" background="http://twdmechdesigns.com/zeta_works/bg_scroll.gif">
+    <tr>
+      <td width="363" height="165">&nbsp;<font color="#00FF00">ZETA WORKS Uplink 
+      Established...</font><p><font color="#00FF00">&nbsp;Connecting to 
+      Armory...</font></p>
+      <p><font color="#00FF00">&nbsp;Connected to Armory.</font></p>
+      <p><font color="#00FF00">&nbsp;Loading Network Database...</font></td>
+    </tr>
+  </table>
+  </center>
+</div>
+<p align="right">
+<img border="0" src="http://twdmechdesigns.com/zeta_works/citypose5.JPG" width="527" height="397">&nbsp; <font color="#00FF00" size="2"><i>&quot;Building your mech of your future.&quot;</i></font></p>
+<p align="right">ZETA WORKS IS A COMPANY OF
+<a href="http://www.twdmechdesigns.com" style="text-decoration: none">TWD 
+MECHBAY</a></p>
+<hr color="#00FF00">
+<p align="center"><font size="1">DATABASE LOADED.</font></p>
+<hr color="#00FF00">
+<div align="center">
+  <center>
+  <table border="2" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" width="160" height="21" id="AutoNumber2" bordercolorlight="#00FF00" bordercolordark="#00FF00" background="http://twdmechdesigns.com/zeta_works/bg_scroll.gif">
+    <tr>
+      <td width="160" height="21"><font size="1" color="#00FF00">&nbsp;AUGUST 
+      24th 3350 AD.</font></td>
+    </tr>
+  </table>
+  </center>
+</div>
+<div align="left">
+  <table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" width="902" height="85" id="AutoNumber3" bordercolorlight="#00FF00" bordercolordark="#00FF00" background="http://twdmechdesigns.com/zeta_works/bg_scroll.gif">
+    <tr>
+      <td width="1534" height="85"><font color="#00FF00">NEWS:</font><p>
+      <font color="#00FF00">&nbsp;The Database here at S7 has been updated (as 
+      you all can see), many&nbsp; more changes are going to be made in the 
+      future.</font></p>
+      <p><font color="#00FF00">Not much news at the moment, concentration has 
+      been on getting the Armory Database online. Thanks to many here at S7 and 
+      at TWD Mechbay, the Armory Database is online.</font></p>
+      <p>&nbsp;</p>
+      <p><font color="#00FF00">Thank you everyone.</font></p>
+      <p>&nbsp;</td>
+      <td width="272" height="85" bgcolor="#000000">
+      <p align="center">
+      <img border="0" src="http://twdmechdesigns.com/zeta_works/madcat_02.jpg" width="200" height="245"></td>
+    </tr>
+  </table>
+</div>
+<div align="right">
+  <table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" width="902" height="68" id="AutoNumber4" bordercolorlight="#00FF00" bordercolordark="#00FF00" background="http://twdmechdesigns.com/zeta_works/bg_scroll.gif">
+    <tr>
+      <td width="265" height="68" bordercolorlight="#00FF00" bordercolordark="#00FF00" bgcolor="#000000">
+      <p align="center">
+      <img border="0" src="http://twdmechdesigns.com/zeta_works/01Sabr12.jpg" width="237" height="253"></td>
+      <td width="1555" height="68">&nbsp;<font color="#00FF00">ARMORY 
+      INFORMATION &amp; HISTORY:</font><p><font color="#00FF00">&nbsp;HISTORY</font></p>
+      <p align="right"><font color="#00FF00" size="2">&nbsp;It is the year 3350 
+      AD, 145 years since ZETA WORKS formed.</font></p>
+      <p align="right"><font size="2" color="#00FF00">Year 3300, the war with 
+      Clan Jade Falcon had begun. The need for parts and supplies climbed, 
+      corporations were making millions a day. One of the Corporations was ZETA 
+      WORKS, a supply unit based on Luthien. First acting as a supply unit but 
+      soon moved on to building mechs. After many failing designs, the AR12-A1 
+      was built, the first successful battlemech built by ZETA WORKS. After that 
+      came the AR12-A2, then the A3 and then the GENERATION Battlemechs then the 
+      ALIEN Battlemechs.</font></p>
+      <p align="right"><font size="2" color="#00FF00">Year 3301, ZETA WORKS had 
+      all three AR12 Battlemechs on the market and the GENERATION X-1 and X-2 
+      being built for mass production. ZETA WORKS had become successful in 
+      building Battlemechs. They began making plans for the ALIEN Battlemechs 
+      along with plans for building vehicles, weapons, and many other machines 
+      of war.</font></p>
+      <p align="right"><font size="2" color="#00FF00">Year 3302, ZETA WORKS has 
+      built many Battlemechs and vehicles. Plans for new weapons and equipment 
+      come to mind. Another corporation, known as TWD Mechbay came into view.</font></p>
+      <p align="right"><font size="2" color="#00FF00">Year 3303, ZETA WORKS and 
+      TWD Mechbay work together to build dropships, weapons, and Battlemechs for 
+      both corporations. Many people began to believe that one day the 
+      corporations would battle each other for the top but to many peoples 
+      surprise, the time never came. The war was moving into the picture though 
+      and the cost of parts rose.</font></p>
+      <p align="right"><font size="2" color="#00FF00">Year 3305, ZETA WORKS, 
+      along with TWD Mechbay were in the top corporations of the Draconis 
+      Combine. However the war caused much to change. By the end of the year 
+      3306, the Clans had breached the border of the Draconis Combine. War had 
+      come to the Draconis Combine.</font></p>
+      <p align="right"><font size="2" color="#00FF00">Year 3307, ZETA WORKS 
+      rushed their mechs to IS units and companies. By mid-3307 the war reached 
+      Luthien. Clan Jade Falcon. after seeing what they were fighting, put ZETA 
+      WORKS along with TWD Mechbay into war. Trying to attack Luthien's base of 
+      supplies, the agreement between TWD Mechbay and ZETA WORKS allowed both 
+      corporations to stand up for each other if something like this were to 
+      happen. Using all their power, both corporations sent all their built 
+      Battlemechs and vehicles to the front. This caused Luthien to remain under 
+      IS control for a small amount of time. Then the defenses were breached and 
+      the battle went to the MERCs.</font></p>
+      <p align="right"><font size="2" color="#00FF00">Year 3308, a small MERC 
+      unit cut into the flank of Jade Falcon on Luthien, destroying two of their 
+      dropships and taking out 12 of their Battlemechs. Jade Falcon's control on 
+      Luthien took a dive and many MERC units struck. The remaining Jade Falcon 
+      forces had no choice but to leave Luthien. ZETA WORKS was damaged during 
+      this time and lost much but TWD Mechbay stepped in and restored much that 
+      they had. ZETA WORKS decided to become one of TWD Mechbay's Companies in 
+      the war.</font></p>
+      <p align="right"><font size="2" color="#00FF00">After the war, ZETA WORKS 
+      continued to remain under TWD Mechbay. Now Zeta Works build many mechs, 
+      many of them custom built for a certain person, others are to sell to 
+      MERCs and IS units.</font></p>
+      <p align="right"><font size="2" color="#00FF00">After the war ended, ZETA 
+      WORKS along with TWD Mechbay decided to help build back much that was lost 
+      of the clans. Clan Wolf accepted to invitation with open arms and it was 
+      very soon that ZETA WORKS was building mechs for Clan Wolf.</font></p>
+      <p align="left"><font size="2" color="#00FF00">&nbsp;INFORMATION:</font></p>
+      <p align="left"><font size="2" color="#00FF00">&nbsp;ZETA WORKS has spread 
+      to:</font></p>
+      <ul>
+        <li>
+      <p align="left"><font size="2" color="#00FF00">Pirates &amp; MERC Units</font></p>
+        </li>
+        <li>
+      <p align="left"><font size="2" color="#00FF00">Clan Wolf</font></p>
+        </li>
+        <li>
+      <p align="left"><font size="2" color="#00FF00">Draconis Combine</font></p>
+        </li>
+        <li>
+      <p align="left"><font size="2" color="#00FF00">Solaris 7</font></p>
+        </li>
+      </ul>
+      <p align="left"><font size="2" color="#00FF00">&nbsp;We are looking into 
+      possibly Steiner, Clan Ghost Bear, and possibly Clan Smoke Jaguar.</font></p>
+      <p align="left"><font size="2" color="#00FF00">&nbsp;We also build custom 
+      mechs. Click the email address to contact ZETA WORKS and/or TWD Mechbay.</font></p>
+      <p align="left"><font size="2" color="#00FF00">
+      <a href="mailto:e-mail-removed?subject=Contract to ZETA WORKS (don't change the subject)">
+      Contact ZETA WORKS</a></font></p>
+      <p align="left"><font size="2" color="#00FF00">
+      <a href="mailto:e-mail-removed?subject=Contract to TWD Mechbay (don't change the subject)">
+      Contact TWD Mechbay</a></font></p>
+      <p align="left"><font size="2" color="#00FF00">&nbsp;ZETA WORKS is based off 
+      the novel written by Saber1. You can find it here or at TWD Mechbay. Click 
+      one of the two links below to go to the novel.</font></p>
+      <p align="left"><font size="2" color="#00FF00">
+      <a href="http://twdfiction.proboards19.com/index.cgi?board=sb1b1">TWD 
+      Mechbay</a></font></p>
+      <p align="left"><font size="2" color="#00FF00">
+      <a href="http://www.solaris7.com/Fiction/FictionInfo.asp?ID=200">SOLARIS 7</a></font></p>
+      <p align="right"><font size="1" color="#00FF00">END OF NETWORK</font></p>
+      </td>
+    </tr>
+  </table>
+</div>
+<p align="right">&nbsp;</p></TD>
+  </TR>
+</TABLE>
+
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD CLASS="Header" COLSPAN=4>User Reviews</TD>
+  </TR>
+  <TR>
+    <TD CLASS="ColumnHeader">User</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rating</TD>
+    <TD CLASS="ColumnHeader" ALIGN="RIGHT">Posted</TD>
+    <TD CLASS="ColumnHeader" ALIGN="RIGHT">Updated</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=1261">Jordan</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>0</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>3/9/2004</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="MainRow">
+    <TD COLSPAN=4>Saber! You are here. Hopefully you can help me with a new mech. ;)</TD>
+  </TR>
+
+  <TR CLASS="AltRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=260">Madlizardx</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>0</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>11/15/2003</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=4>Kewl! Took me a few seconds to understand the fluff, but after remembering your novel it makes sence.  Good job on the graphics and the stlye of the armory.  You still need to learn some of the crittical sizes for equipment, and the weapon's ranges, but your mechs are comming along nicely.  Keep up the good work!  </TD>
+  </TR>
+</TABLE>
+<BR>

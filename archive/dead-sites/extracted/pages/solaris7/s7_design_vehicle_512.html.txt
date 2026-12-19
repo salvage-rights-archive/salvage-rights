@@ -1,0 +1,89 @@
+SOURCE: http://solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=512
+WAYBACK CAPTURE: 20050214172940
+FILE: pages/solaris7/s7_design_vehicle_512.html
+TITLE: Bellona Scout VTOL Standard
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #512
+THURSDAY, JANUARY 20, 2005
+UPDATE: 1/20/2005
+38 DOWNLOADS
+Bellona Scout VTOL Standard |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Clan VTOL |
+Tonnage: |
+15 Tons |
+Designer: |
+BobCat |
+Armory: |
+Clan Land Shrike |
+|
+Faction Availability |
+|
+Clan Goliath Scorpion |
+Clan |
+|
+Clan Hell's Horse |
+Clan |
+|
+Clan Jade Falcon |
+Clan |
+|
+Clan Steel Viper |
+Clan |
+|
+BATTLEROM IMAGE APRIL 7, 2881 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+Overview
+For most Clans, the Golden Century was a time of growth and innovation. Clan Ground Shrike was mostly content to make do with what they had. A passage from the remembrance reads, "The Land Shrike has its burrow, and seeks nothing else. So should it be among your Clan." They were content with their holdings in the Chronos System and Eden, launching occasional raids to keep their enemies on their toes and upgrading their units at a slow pace. However, after a few stinging defeats by the Steel Vipers, who fielded new Omnimechs, the Shrikes began an extensive upgrade program for their entire Touman. Unlike most other Clans, they did not neglect their conventional forces in this effort. This program included the Bellona Scout VTOL, named for the companion of Mars in Roman Myth.
+Capabilities
+The requirements for the Bellona were that it be light, fast, capable of scouting missions and cheap. The designers did an admirable job meeting these conflicting requirements. Weighing in at 15 tons, the Bellona is the lightest VTOL used in the Kerensky Cluster. What makes the design stand out is its armor protection, which is equal to VTOLs twice its weight. It accomplishes this through what was then a new type of Ferro Fibrous armor. A maximum speed of 151 kph allows the Bellona to flee from anything but aerospace fighters. Its electronics package, an active probe and an ecm, allows it to hide from detection when it needs to and detect hidden units itself. Its only offensive weapon is a Streak SRM-6. The launcher provides significant firepower, and uses its ammunition effeciently, prolonging the Bellona's longevity.
+Deployment
+The Bellona is common in the Land Shrike Touman, and has become the standard vehicular scout of the Shrikes. The Steel Vipers, Jade Falcons and Goliath Scorpions, longtime enemies of the Shrikes, also field a few stars of the design, almost always with their second line forces. The Hell's Horses, who also are strong believers in combined arms, have several fo their own. These were not taken from the battlefield, but were gifts from the Shrikes, who are their longtime allies.
+Variants
+Despite the unit's long history of combat, there are few variants. There are two factors in this: a general lack of tonnage to tinker with and the fact that the Bellona is very good at its job. The only common variant is used by the Shrikes' Alpha Galaxy. This version replaces the electronics equipment with an LRM-5, and is used as a cavalry unit. Only one in twenty Bellonas features this loadout.
+Bellona Scout VTOL
+Tech Base: Clan
+15 Tons
+Movement Type: VTOL
+Mass
+Internal 1.5
+Engine 40 ICE 2
+Cruising Speed: 9
+Flank Speed: 14
+Heat Sinks 0 0
+Power Amps 0
+Rotor 1.5
+Cockpit and Controls 1
+Armor 58 3
+Armor
+Front 20
+R/L Side 13
+Rear 10
+Rotor 2
+Weapons and Equipment Mass Location
+Streak SRM-6 3 Front
+ammo (SRM) Body 1 Body
+Active Probe 1 Body
+ECM 1 Body
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Modok |
+3 |
+1/21/2005 |
+|
+ok clan design but the donar would eat this one as a snack.
+I would have used a light probe, and a light TAG and changed the mission profile to include arty spotting. |
+|

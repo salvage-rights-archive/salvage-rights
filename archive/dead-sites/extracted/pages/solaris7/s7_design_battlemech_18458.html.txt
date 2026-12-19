@@ -1,0 +1,237 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18458
+WAYBACK CAPTURE: 20131208074039
+FILE: pages/solaris7/s7_design_battlemech_18458.html
+TITLE: Numbuh 3.1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18458
+MONDAY, JULY 15, 2013
+178 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18458 ]
+Numbuh 3.1
+Level: Custom Level 2 / 2750
+Era [Rules]: Age of War/Star League [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 75 Tons
+Designer: Lonely Coyote
+Armory: The Making Company
+Faction Availability
+Numbuh 3.1
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+2750 |
+Extinct By: |
+2840 |
+Chassis: |
+Black Widow Heavy Mk. II Endo-Steel |
+Power Plant: |
+Vlar 300 Fusion Engine |
+Cruising Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+Hellespont Leaper |
+Jump Capacity: |
+120 meters |
+Armor: |
+Valiant Lamellor Standard Armor w/ CASE |
+Armament: |
+1 Ceres Arms Smasher ER PPC |
+1 GM Whirlwind Ultra AC/5 |
+4 Starflash II Medium Lasers |
+3 SureFire MiniGun Machine Guns |
+Manufacturer: |
+The Making Company |
+Primary Factory: |
+Star League |
+Communications System: |
+EasyTalk-4 |
+Targeting and Tracking System: |
+Apple Churchill 2000 |
+Reward: Sprinting
+Watch out, because after the bunny, the kitty follows.
+Upgrade Costs:
+3 - Endo Steel
+3 - ER PPC
+3 - Ultra AC 5
+2 - Double Heat Sinks
+1 - CASE
+Total: 12
+Overview
+This Heavy 'Mech is Black Widow's third creation for use against the renegade Taurian forces. At first sight, this "BunnyMech" looks cute, but when it gets into range, it is anything but. It has a solid long-range punch with plenty of back up weaponry that would give any infantry man nightmares.
+Capabilities
+The Numbuh 3's maneuverability goes above and beyond the norm with its ability to leap over buildings, coverinng up to 120 meters in a single jump. Its heavy Armor protects it from stray shots, maximizing its ability to kick ass.
+This 'Mech feels right at home in a wide variety of terrain. Two heavy-hitting guns in the arms, allow it to "reach out and touch" opponents in an open field. The range of the ER PPC and Ultra AC/5 complement each other with little need to worry about heat. When the terrain gets tight, a team of sorter range backup weapons come into play. The four Medium Lasers can easily pierce armor that has been damaged by the heavier weaponry. Three Machine Guns round out Numbuh 3's potential, with the ability to decimate an entire infantry platoon with a single volly.
+As a whole, this upgraded Numbuh 3 can stand with the best of the Star League designs.
+Notable 'Mechs and Mechwarriors
+Kuki Sanban
+Test pilot Kuki is a happy-go-lucky girl who you do not want to piss off. She ran the Numbuh 3 through the many test phases, and insists that every production model comes with a pink bunny head. Her experience with H.I.P.P.I.E.-H.O.P. has madee her a legend amog test pilots, even though no 'Mech has survived an engagement with her at the controls. The only thing that has survived, is a Rainbow Monkey rear-view mirror charm.
+Technology Base: |
+Inner Sphere |
+75.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+7,603,750 C-Bills |
+BV2: |
+1,825 |
+Tech Rating/Era Availability: |
+E/E-F-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Endo-Steel |
+4.00 |
+Internal Locations: 7 LT, 3 RT, 4 LA |
+Engine: |
+300 |
+Fusion Engine |
+19.00 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 1 LT, 1 RT, 1 LL, 1 RL |
+4.00 |
+Heat Sinks: |
+13 (26) - Double (12 in engine) |
+3.00 |
+Heat Sink Locations: 1 RT |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+231 points - Standard Armor |
+14.50 |
+CASE Locations: 1 RT |
+0.50 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+23 |
+35 |
+Center Torso (rear): |
+|
+11 |
+R/L Torso: |
+16 |
+24 |
+R/L Torso (rear): |
+|
+8 |
+R/L Arm: |
+12 |
+24 |
+R/L Leg: |
+16 |
+32 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Ultra AC/5 |
+RA |
+1 /shot (2.0 max) |
+5 |
+9.00 |
+ER PPC |
+LA |
+15 |
+3 |
+7.00 |
+Medium Laser |
+RT |
+3 |
+1 |
+1.00 |
+Machine Gun |
+RT |
+0 |
+1 |
+0.50 |
+Medium Laser |
+LT |
+3 |
+1 |
+1.00 |
+Machine Gun |
+LT |
+0 |
+1 |
+0.50 |
+Machine Gun |
+CT |
+0 |
+1 |
+0.50 |
+Medium Laser |
+CT |
+3 |
+1 |
+1.00 |
+Medium Laser |
+HD |
+3 |
+1 |
+1.00 |
+@Ultra AC/5 (40) |
+RA |
+-- |
+2 |
+2.00 |
+@MG (1/2) (100) |
+RT |
+-- |
+1 |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 8 |
+Points: 18 |
+4j |
+4 |
+4 |
+2 |
+0 |
+3 |
+0 |
+Structure: 6 |
+|
+Special Abilities: CASE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+7/18/2013
+5   jadedtoxicpixie
+Good ranged ONE-two-three punch then enough secondaries to chew people up when close and personal. Plus it's tough, well sinked and it jumps - good stuff, and good picture. Probably my favourite part of an otherwise duff film :D
+7/15/2013
+Warhawk
+Very nice mix of weaponry for fights at any range increment. Love the pics. Fear the cute bunny :D

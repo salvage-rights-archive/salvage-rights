@@ -1,0 +1,161 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2574
+WAYBACK CAPTURE: 20071013225751
+FILE: pages/solaris7/s7_design_battlemech_2574.html
+TITLE: Stinger LAM STG-LAM2
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2574
+MONDAY, APRIL 26, 2004
+UPDATE: 1/4/2005
+271 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2574]
+|
+Stinger LAM STG-LAM2 |
+Level: |
+Custom Level 3 / 3060 |
+Technology: |
+Inner Sphere LAM |
+Tonnage: |
+30 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE SEPTEMBER 20, 3060 |
+** FOR ISF USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 150 |
+5.5T |
+Gyro: |
+Standard |
+1.5T |
+LAM Conversion Equipment: |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+6 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Ferro-Fibrous |
+Tons |
+1.5 |
+6 |
+Head |
+3 |
+9 |
+Center Torso |
+10 |
+14/6 |
+L/R Torso |
+7 |
+10/4 |
+L/R Arm |
+5 |
+10 |
+L/R Leg |
+7 |
+14 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+RA |
+3 |
+7 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+2 |
+Double Heat Sink |
+LT |
+6 |
+2 |
+|
+Totals |
+|
+48 |
+9.5 |
+|
+Overview: |
+Having descovered the NAIS plans on developing a new 55 ton LAM, the "GeoWing", ISF tracked the development remotely, and reported back of the enormous expence, every one of these units would cost. In response, House Kurita LAM pilots are also getting an upgrade, but at a much lower cost. |
+Capabilities: |
+With a single Tiegart Magnum ER PPC as its weapon, the design seems unballanced, but Wakazashi Enterprises (producer of the Sai Light AeroSpace Fighter) has been instramental in the development the complicated flight-control surfaces, and computers for the refitted Stinger. As this weapon has an extreme range when compared to many others, it is expected that these LAM's will be able to avoid most combat, in favor of "skirting" the edges of an engagement, using its superior range to avoid taking hits. Its 10 standard Freezers keep the machine cool in all modes, and the new, Durallex Ferro-Alluminum Armor protects the craft much better than the origional plating. Although the speed has been reduced to handle the new weapons load, its speed still considered to be sufficient, because of the patrol speeds that this craft is able to achieve. |
+Configuration / Variants: |
+This is an extencive retrofit of the aging Stinger-LAM design. |
+Battle History: |
+[Pending] |
+Deployment: |
+As thes machine costs much less than the Davion counterpart, the Draconis Combine plans on fielding three for every one that their long-time rivals field, placing a "squadron" at any engagement that it is expected that the GeoWing is to be involved in. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Mercer |
+0 |
+4/28/2004 |
+|
+Deffinately one of the best LAM retrofits out there. |
+OdMagnus |
+0 |
+4/28/2004 |
+|
+Almost a Panther LAM, good job. |
+|

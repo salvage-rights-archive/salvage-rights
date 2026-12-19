@@ -1,0 +1,240 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=11152
+WAYBACK CAPTURE: 20090321140552
+FILE: pages/solaris7/s7_design_battlemech_11152.html
+TITLE: Annihilator ANH-3NAR
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #11152
+TUESDAY, FEBRUARY 03, 2009
+115 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=11152 ]
+Annihilator ANH-3NAR
+Level: Custom Level 2 / 3050
+Technology: Inner Sphere  Biped
+Tonnage: 100 Tons
+Designer: Narcoman
+Armory: Narco's Refits
+Faction Availability
+BattleMech Technical Readout
+Type/Model: |
+Annihilator ANH-3NAR |
+Tech: |
+Inner Sphere / 3050 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+100 tons |
+Chassis: |
+Star League MN-01 Endo Steel |
+Power Plant: |
+300 Nissan Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Starshield Special-b Standard |
+Armament:
+2 Ultra AC/5s
+4 ER Medium Lasers
+2 LB 10-X ACs
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    Garret T-19G
+Targeting & Tracking System: Wasat Aggressor Type 5
+Overview:
+The Annihilator is one of the enigmas of Wolf's Dragoons.   Star League records that have survived to the present mention no such design.   In fact, it was unknown in the Inner Sphere until Colonel Jaime Wolf made his first supply run to the Periphery in 3009.   In the many battles since then, 'Mechs of this design seem to have nine lives.   Though they have never existed in great numbers, their numbers also never seem to decline.
+Our best rho agents have been unable to learn whether the design is particularly resilient and easily repaired, or whether the Dragoons have a secret factory or other secret source of new Annihilators.   Precentor IV Fellipe Esau, commander of Uncluttered Speech IV-sigma based on Teng, has passed along reports that the Dragoons are testing a frightening new version of the Annihilator.
+The new model uses Cellular Ammunition Storage Equipment to protect its ammo and upgrades all its weapons with recovered technology, discarding the Class 10 Autocannon for two Mydron Excel LB 10-X models and adding extended range technology to the medium lasers.
+Type/Model: |
+Annihilator ANH-3NAR |
+Mass: |
+100 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+152 pts Endo Steel |
+14 |
+5.00 |
+(Endo Steel Loc: 3 LA, 2 RA, 2 LT, 3 RT, 2 LL, 2 RL) |
+Engine: |
+300 |
+6 |
+19.00 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+288 pts Standard |
+0 |
+18.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+31 |
+51 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+L/R Side Torso: |
+21 |
+33/33 |
+|
+L/R Side Torso (Rear): |
+|
+9/9 |
+|
+L/R Arm: |
+17 |
+34/34 |
+|
+L/R Leg: |
+21 |
+33/33 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Ultra AC/5 |
+RA |
+1 |
+60 |
+8 |
+12.00 |
+(Ammo Loc: 1 LA, 1 RA, 1 LT) |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 Ultra AC/5 |
+LA |
+1 |
+|
+5 |
+9.00 |
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 LB 10-X AC |
+RT |
+2 |
+40 |
+10 |
+15.00 |
+(Ammo Loc: 2 LT, 2 RT) |
+1 LB 10-X AC |
+LT |
+2 |
+|
+6 |
+11.00 |
+2 ER Medium Lasers |
+CT |
+10 |
+|
+2 |
+2.00 |
+CASE Equipment: |
+LT RT |
+|
+|
+2 |
+1.00 |
+TOTALS: |
+|
+28 |
+|
+76 |
+100.00 |
+Crits & Tons Left: |
+|
+|
+|
+2 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+11,470,000 C-Bills |
+Battle Value: |
+1,765 |
+Cost per BV: |
+6,498.58 |
+Weapon Value: |
+2,690 / 2,690 (Ratio = 1.52 / 1.52) |
+Damage Factors:     |
+SRDmg = 33; MRDmg = 22; LRDmg = 10 |
+BattleForce2: |
+MP: 3,    Armor/Structure: 7/8 |
+|
+Damage PB/M/L: 5/4/3,    Overheat: 2 |
+|
+Class: MA,    Point Value: 18 |
+Created with HeavyMetal Pro
+User Reviews
+2/6/2009
+Prince of Darkness
+As an Annhiliator, it's okay, but when you are running 2/3 it is hard to go anywhere but "up". Personally, however, I would have rather seen those UAC's become LRM's, so you could have an even further reach.
+2/6/2009
+Ice Hellion
+A similar punch for a little more range.
+Nice job.
+Design Updated on 2/3/2009 1:30:31 PM
+2/6/2009
+Narcoman
+Well, the goal wasn't to min/max out the design. I tried to keep the design close to it's original configuration while fixing some of the flaws. Not flaming you, I appreciate the input. Just explaining myself :)
+2/3/2009
+Foxcoon
+You forgot to press 'source' before pasting it, and then after that, you need to press 'source' again.

@@ -1,0 +1,217 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8997
+WAYBACK CAPTURE: 20071014093650
+FILE: pages/solaris7/s7_design_battlemech_8997.html
+TITLE: Golem GL-2GE
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8997
+THURSDAY, SEPTEMBER 20, 2007
+UPDATE: 9/20/2007
+58 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8997]
+|
+Golem GL-2GE |
+Level: |
+Custom Level 2 / 3055 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Cowboy |
+Armory: |
+Garrett-Ericson |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MARCH 6, 3063 |
+** FOR MI2 USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Light 300 |
+14.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 [4] MP |
+Run: |
+5 [6] MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+12 [24] |
+2T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+10 |
+19.5 |
+Head |
+3 |
+9 |
+Center Torso |
+31 |
+48/14 |
+L/R Torso |
+21 |
+30/12 |
+L/R Arm |
+17 |
+34 |
+L/R Leg |
+21 |
+42 |
+|
+|
+Standard |
+Battle Value: |
+1749 |
+|
+C-Bill Cost: |
+21,696,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LB 20-X AC |
+LT/CT |
+10/1 |
+14 |
+2 |
+Ammo (LB 20-X AC) 5 |
+LA |
+2 |
+2 |
+2 |
+Ammo (LB 20-X AC) 5 |
+RA |
+2 |
+2 |
+1 |
+LB 10-X AC |
+RT |
+6 |
+11 |
+2 |
+Ammo (LB 10-X AC) 10 |
+RT |
+2 |
+2 |
+1 |
+Large Laser |
+LA |
+2 |
+5 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+1 |
+Medium Laser |
+H |
+1 |
+1 |
+2 |
+Medium Laser |
+RT |
+2 |
+2 |
+1 |
+Hatchet |
+RA |
+7 |
+7 |
+5 |
+Triple-Strength Myomer |
+LA |
+5 |
+0 |
+1 |
+Triple-Strength Myomer |
+RA |
+1 |
+0 |
+|
+Totals |
+|
+43 |
+48 |
+Overview: |
+The GL-2GE is more a retrofit design than anything else. After collaboration with Technicians from Clan Wolf in Exhile To create their newest assault mech, at our newly termed GEC division. Our brain trust decided that the clans should not be the only ones with such an impressive display of weaponry. We immediately went to work to build an innersphere version of the venerable design. What we came up with is the GL-2GE, which has a decidedly more "innersphere" feel to it. The design keeps the same basic weaponry. Twin Lbx autocannons. and a deadly array of lasers to support it once those ran out. What is unique to this design is the hatchet we added in the right arm. Giving it that decidedly Innersphere feel. Heat management was contained with the Tripple strength myomer which solved one of our problems with the original GL-1GECX design. |
+Capabilities: |
+While the long range capabilities of the GL-2 are nothing to scoff at, the real bite comes when the mech closes in to short range. For this reason we have termed this design a head hunting mech. The ability to bring all weapons to bear, within 10 seconds of closing into a 90 meter range of an opponent, coupled with the Tripple Strength myomer make this battlemech a fearsome threat at close range.
+Whle the design is definitely without it's drawbacks, namely cellular ammunition storage for it's massive compliment of ammo, we do feel this design is one of our better assault class designs. The brand new, lighter 300 engine is not so much a threat to the battlemech as the bulky XL engines, and there for not as much of a threat of shut down should the mech take an extreme amount of damage.
+|
+Configuration / Variants: |
+A variant of this battlemech replaces the LBX autocannons with the much more common standard versions of the weapon. While not as bulky this caused some problems with the heat spike of the battlemech. Another possible GE variant of this battlmech does include Jump jets, but original designs for that variant did not make it off the drawing board. |
+Battle History: |
+While very few of these designs have reported battle history at the moment, one story did come accross our desk of a seargent in the AFFS who was assigned one of these as a lead mech in a lance with heavies, that were part of the defending force of tyrlock. A dirty asteroid very near the Davion-Lyran border. Reports have it that after having his last battlemech shot out from under him, Sgt. Peter Bloch asked for the mech by name. Shortly after it was assigned to him he disobeyed orders and took his lance out searching for the Lyrans who had destroyed his much loved AS-7D Atlas.
+After three short days in the field he did run up on the lyran force who had destroyed his original battlemech a brithday gift from his father, and in short order was seen rushing at full speed ( if you could call it rushing) into the frey, Firing off round after round of explosive cluster ammunition and finding chinks in the head armour of several mechs, he soon found himself squared off against the enemy leader.
+Ten Seconds after an alpha strike on the commander, left him vulnerable to the full effect of his hatchet, while the superheated tripple strength myomer increased the speed and strength behind the swing, he slammed the hatchet deep into the curve cut into the center torso previously by the Large Laser. The effects were devistating as the Lyran battlemech found the blade of the massive weapon lodged into the shielding of it's fusion reactor. The commanders mech shut down after falling. Not to be deterred Peter aimed the large laser at the already damaged head of the battlmech and executed a lethal shot to the cockpit of the battlemech. When the smoke cleared, very few of his lance mates had taken critical damage, and they had completely obliterated two full lances of battlemechs.
+|
+Deployment: |
+After the Success of the GL-1 Design this design was marketed and sold to House Davion, which immediately started shoring up it's more rimward worlds with the design. Usually given to the higher ranking officers of the AFFS, this design has seen deployment as deep as Capellan front lines, and it is rumoured that the princess has even ordered several slated to be assigned to her home guard on New Avalon. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/27/2007 |
+|
+A nice hatchet fighter that can quickly activate its TSM and keep it working.
+I do agree with Doc on this one. Doing this change would allow to increase the number of heat sinks by 1, give this 'Mech a standard engine and add a small laser (to keep the TSM active).
+To be precise, in 3055, the LB20-X and the Light Engine were not available yet.
+Nice job. |
+Doc |
+0 |
+9/20/2007 |
+|
+Way slow?? Its a freaking 100 tonner. You aren't going to get much faster without sacrificing tonnage for guns and armor. Undergunned? No big hole maker? Its got a LB TWENTY-X AC, which is a pretty damn big gun. Short ranged maybe, but it does more dmg than that Gauss Rifle. Makes me wonder if Gauntlet even bothered to look at the stats? I'd definitely second picking one of the LB's, and I'd so the 20-X. You're going to want that firepower when you get in close. So I'd drop the 10-X for say an ER PPC or something. The ammo placement is a bit strange. I wouldn't put ammo in the arm with the hatchet, since that's your selling point. The other arm....well the Gauss'd Vulture carries ammo in the arms, but they have built in case and its non explosive. This might be one of those designs where ammo in the legs is the way to go. As for CASE....it would be helpful. But since you don't have any ammo in the torsos, all it is doing would be just preventing dmg from transferring. So I'd leave that up to you. Remember, not all 'Mechs which should have CASE do, for whatever reason. A few small lasers would also probably be helpful. An interesting design, but I think it needs some tweaing. |
+Ironraven |
+0 |
+9/20/2007 |
+|
+The LB-20 or LB-10. Pick one, replace the other energy weapons or missiles. I have my concerns about heat management for the TSM. No CASE, and ammo in the arm- a poor choice.
+It has potential to be good. It has just as much potential to be blown to metallic bacon bits before it gets close enough for the hatchet to matter. |
+Gauntlet |
+3 |
+9/20/2007 |
+|
+As I write this, I will admit I have not read the fluff yet. Here's what comments I have to say.
+1) WAY slow. I've made behemoths like this before, but even though the LOOK dangerous, often times thier slow speed proves to be thier downfall.
+2) Undergunned. You got no big hole makers. For a 100 tonner, you need something big, like a Gauss Rifle.
+3) Where's your CASE? Even with a LT engine, you need CASE, just to protect you ASSets. You could have sacrificed a ton of armor for the CASE in each torso where your ammo SHOULD be stored.
+I don't want to totally knock your design. Like I've said, the big ass hatchet packers are BEASTS when used correctly. But, from experience, they don't work as well as you'd want them too! Correcting the ammo placement, and adding CASE would go a long way to making me like this thing more. |
+|

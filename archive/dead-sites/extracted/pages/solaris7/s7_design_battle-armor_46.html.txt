@@ -1,0 +1,65 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=46
+WAYBACK CAPTURE: 20061217121305
+FILE: pages/solaris7/s7_design_battle-armor_46.html
+TITLE: Raven
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #46
+TUESDAY, JUNE 01, 2004
+945 DOWNLOADS
+Raven   |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere PA(L) Humanoid |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE OCTOBER 23, 3067 |
+** FOR ISF USE ONLY ** |
+|
+|
+BATTLE ARMOUR CONSTRUCTION REPORT
+Battle Armour Name: Raven
+Tech Base: Inner Sphere
+Chassis Design: Humanoid
+Chassis Weight: PA(L) -Chassis Weight 0 - 400kg
+Chassis Movement:
+Ground Movement: 32.4 km/h
+Jump Distance: 60m
+Armour Type: Improved Stealth
+OVERVIEW:
+The raven is a battle armor designed for stealth missions. She has
+150kg of weight for mission equipment in a modular mount.
+CAPABILITITES:
+Formost a stealth unit for special forces the raven has 190kg of free
+space. ANything from sniper rifles to vibro swords have been seen
+and used on this battle armor. A group of women calling themselves
+Cloak and daggers have thier armors even equiped wtith black capes.
+DEPLOYMENT:
+Classified.
+--------------------------------------------------------------------------------
+-- DETAILED REPORT --
+Type/Model: Raven
+Chassis Details: Slots Mass
+Chassis Class: PA(L) Humanoid 0 80
+Motive Systems:
+Ground Movement: 3 MP 0 50
+Jump Distance: 2 MP 0 50
+Armor Type: 1 points Improved Stealth 5 50
+Chassis Manipulators:
+Left Arm: No Manipulators 0 0
+Right Arm: No Manipulators 0 0
+--------------------------------------------------------------------------------
+Weapons and Equipment: Loc Shots Slots Mass
+Modular Weapon Mount RA N/A 1 10
+- Weapon Mass (150kg) RA-MWM N/A 0 150
+Chassis Totals: 6 400
+Slots and Mass Left: 0 0
+|
+|
+|

@@ -1,0 +1,312 @@
+SOURCE: http://www.solaris7.com/TRO/ProtoMech/ProtoMechInfo.asp?ID=20
+WAYBACK CAPTURE: 20071013122206
+FILE: pages/solaris7/s7_design_protomech_20.html
+TITLE: Orthros 1
+
+SOLARIS7: PROTOMECH TECHNICAL READOUT: ARCHIVE ID #20
+SUNDAY, OCTOBER 09, 2005
+UPDATE: 5/3/2006
+636 DOWNLOADS
+Orthros 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan |
+Tonnage: |
+8 Tons |
+Designer: |
+truegrit |
+Armory: |
+ViMH Designs |
+|
+Faction Availability |
+|
+Clan Coyote |
+Clan |
+|
+BATTLEROM IMAGE APRIL 6, 3067 |
+** FOR MI2 USE ONLY ** |
+|
+|
+Mass: 8 tons
+Chassis: Standard
+Power Plant: 65
+Cruising Speed: 54 kph
+Maximum Speed: 86 kph
+Jump Jets: None
+Jump Capacity: None
+Armor: Standard
+Armament:
+2 Extended Range Small Lasers
+2 Streak SRM-1 Launcher
+Manufacturer: Unknown
+Communications System: Unknown
+Targeting and Tracking Systems: Unknown
+Overview
+Even after the massive outlay in years previous to revitalize its military, Clan Coyote still faced the very real possibility of extinction. Despite their conservative tradition, many younger warriors were entering the Clan's ranks ready to give their all to preserve their faction. Although as fervent as the Crusader Wolves that were fueled by impatience and glory, these Coyotes were dedicated to the Warden way, but filled with a burning pride. A growing percentage were willing to undergo the EI implantation process to take the field in the nimble new ProtoMechs, conserving precious resources but still serving the Clan. To show her appreciation, Khan Koga called for the creation of a new design to honor both these warriors and Coyote innovation. The result was the Orthros , named after the two-headed guardian dog of myth. The dual laser, dual missile launcher weapons layout gives this heavy ProtoMech a familiar profile. Indeed, Clan scientists opted to pattern it after the effective Timber Wolf and Mad Dog designs, hoping that the familiarity will hasten the new machine's adoption. In addition, once its missiles are spent, the Orthros has a loadout similar to the Procyon, allowing the two to work well together in stars.
+Type: |
+Orthros |
+|
+|
+|
+|
+|
+|
+|
+|
+Technology Base: |
+Clan ProtoMech |
+|
+|
+|
+|
+|
+|
+|
+Tonnage: |
+8 |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+|
+|
+|
+Mass (kg) |
+|
+|
+|
+|
+Internal Structure: |
+|
+|
+|
+|
+800 |
+|
+|
+|
+|
+Engine: |
+|
+|
+65 |
+|
+2000 |
+|
+|
+|
+|
+Walking MP: |
+|
+|
+5 |
+|
+|
+|
+|
+|
+|
+Running MP: |
+|
+|
+8 |
+|
+|
+|
+|
+|
+|
+Jumping MP: |
+|
+|
+0 |
+|
+0 |
+|
+|
+|
+|
+Heat Sinks: |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Cockpit: |
+|
+|
+|
+|
+500 |
+|
+|
+|
+|
+Armor Factor: |
+|
+|
+32 |
+|
+1600 |
+|
+|
+|
+|
+|
+|
+|
+Internal Structure |
+Armor Value |
+|
+|
+|
+|
+|
+Head |
+|
+|
+2 |
+5 |
+|
+|
+|
+|
+|
+Torso |
+|
+|
+8 |
+11 |
+|
+|
+|
+|
+|
+R/L Arm |
+|
+|
+2/2 |
+4/4 |
+|
+|
+|
+|
+|
+Legs |
+|
+|
+5 |
+8 |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Weapons and Ammo |
+|
+Location |
+|
+Mass (kg) |
+|
+Ammo |
+|
+Tonnage |
+ER Laser (Small) |
+|
+|
+RA |
+|
+500 |
+|
+|
+|
+|
+ER Laser (Small) |
+|
+|
+LA |
+|
+500 |
+|
+|
+|
+|
+Streak SRM |
+|
+|
+T |
+|
+500 |
+|
+5 |
+|
+50 |
+Streak SRM |
+|
+|
+T |
+|
+500 |
+|
+5 |
+|
+50 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Prince of Darkness |
+5 |
+3/23/2007 |
+|
+I agree. i also like the faction specific look of it. |
+Jamo |
+4 |
+4/19/2006 |
+|
+Nice fluff and good proto. |
+|

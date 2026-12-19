@@ -1,0 +1,207 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=17947
+WAYBACK CAPTURE: 20130202091738
+FILE: pages/solaris7/s7_design_battlemech_17947.html
+TITLE: Gallowglas Cooper GAL-1GLS
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #17947
+SUNDAY, JANUARY 27, 2013
+108 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=17947 ]
+Gallowglas Cooper GAL-1GLS
+Level: Custom Level 2 / 3075
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 70 Tons
+Designer: mobiusguy
+Armory: Apocalyptic Inc.
+Gallowglas Cooper GAL-1GLS
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3072 |
+Extinct By: |
+Never |
+Chassis: |
+BLKWL-52gls Endo-Steel |
+Power Plant: |
+VOX 280 280 Fusion Engine |
+Cruising Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+Geotec 300 |
+Jump Capacity: |
+90 meters |
+Armor: |
+Valiant Lamellor Standard Armor |
+Armament: |
+1 Blankenburg "Divine Wrath" Heavy PPC |
+2 Blankenburg Light PPCs |
+2 Martell Model 5 Medium Lasers |
+1 Magna Starglow Small Laser |
+Manufacturer: |
+Blackwell Heavy Industries |
+Primary Factory: |
+Outreach |
+Communications System: |
+Dalban Micronics |
+Targeting and Tracking System: |
+Dalban HiRez II |
+Overview
+Lt. Jeremy Cooper barely managed to get himself and what was left of his GAL-1GLS Gallowglas back into the drop ship after the massacre on Galatea in October 3072. His Mech was shattered, with no side torsos or arms remaining, two engine shielding hits, and barely a scrap of armour left on the entire unit. Since a practical full re-build was in order, the Mech was altered to have its focus shifted away from a Clan threat to fighting the Blakist one.
+Capabilities
+The head mounted Small Laser was the only weapon system to remain from the original unit, and was retained in the build as it was thought "lucky." In addition, the Endo Steel structure, VOX Engine, and Jump Jets were also retained. Armour would be increased to thirteen tons of Valiant Lamellor giving the Mech nearly 96% of maximum protection.
+In place of the traditional ER PPC and Large Laser combo, techs used captured WoB materials consisting of a Heavy PPC and twin Light PPC's. While this combination did put out almost identical damage, it mated the weapons' ranges perfectly, if at the cost of a somewhat reduced reach. The problem now became that the primary systems had minimum range issues. To help with this two Martel Model 5 Medium Lasers were added to the left arm, in place of the traditional Pulse versions. Heat Sinks were added to balance the weapons and all the energy weapons were slaved to a Targeting Computer salvaged from the units' destroyed Sagittaire. This allows the weapons to pin point weak points in the enemy armour and focus fire there.
+Deployment
+Cooper gathered up survivors from his unit, and any other defender from Galatea and formed a new Mercenary Command called Infernal Justice. They started accepting any contract that would throw them at WoB targets. Eventually they would join up with Devlin Stone's Resistance and take part in Operation: SCOUR.
+Known Variants
+The unit is itself a variant of the standard GAL-1GLS.
+Notable 'Mechs and Mechwarriors
+Jeremy Cooper - A veteran of both the Clan Invasion and FedCom civil war, Cooper was one of the few Mercs to make it off Galatea after being attacked by WoB Eleventh Division and 47th Shadow Division. After this point, Cooper changed. Now only a shell remained. He became obsessed with reviewing any data on WoB tactics, deployments and materiel. He hardly slept and barely ate. Destroying the Word of Blake became his only focus. Some said it was hard to tell who was more machine, the Mech or the Man. When deployed against WoB forces, Cooper became a remorseless killer. He had zero compunction against targeting the cockpits of disabled opponents and executing them. This was tolerated only because Stone needed every fighting man available. After the fighting to take Terra was over, Cooper was to face charges for breach of the Ares Conventions. On the day he was to be arrested Cooper was found dead in his room, having taken his own life. He left a suicide note asking to be returned to Galatea and be left with the rest of his unit.
+Technology Base: |
+Inner Sphere |
+70.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+6,734,578 C-Bills |
+BV2: |
+1,972 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Endo-Steel |
+3.50 |
+Internal Locations: 1 CT, 3 LT, 4 RT, 3 LA, 1 RA, 1 LL, 1 RL |
+Engine: |
+280 |
+Fusion Engine |
+16.00 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+3 Standard |
+Jump Jet Locations: 1 CT, 1 LL, 1 RL |
+3.00 |
+Heat Sinks: |
+15 (30) - Double (11 in engine) |
+5.00 |
+Heat Sink Locations: 1 LT, 1 RT, 1 LA, 1 RA |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA |
+Armor: |
+208 points - Standard Armor |
+13.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+22 |
+32 |
+Center Torso (rear): |
+|
+9 |
+R/L Torso: |
+15 |
+23 |
+R/L Torso (rear): |
+|
+7 |
+R/L Arm: |
+11 |
+21 |
+R/L Leg: |
+15 |
+28 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Small Laser |
+HD |
+1 |
+1 |
+0.50 |
+2 Light PPCs |
+RT |
+10 |
+4 |
+6.00 |
+Targeting Computer |
+LT |
+-- |
+5 |
+5.00 |
+Heavy PPC |
+RA |
+15 |
+4 |
+10.00 |
+2 Medium Lasers |
+LA |
+6 |
+2 |
+2.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 20 |
+4/2j |
+4 |
+4 |
+3 |
+0 |
+3 |
+0 |
+Structure: 6 |
+|
+Special Abilities: ENE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+1/30/2013
+Ice Hellion
+Precise and heavy firepower are key to take down any 'Mech.
+It might just need something to take down C3i.
+1/30/2013
+mobiusguy
+@ Ice_Lion - Yep, I take a pretty dark view on the Jihad. I don't think anyone "won."
+@Myrmidon - I'm with you. I couldn't believe there were not more 'glas variants on the site. It's one of my favorite Clan Invasion Mechs.
+@ Ice Hellion - Yes. I played around with taking off a DHS for a GECM, and in a lot of ways it makes sense, as it would keep WoB away from the minimum range issue. The issue then is heat management, always firing at Medium to Long range (for PPC and Med respectively), and also, I didn't want a "perfect" machine as this was suppose to be cobbled together from salvage.
+1/29/2013
+Myrmidon
+How about that, a Gallowglas variant. I don't see enough of these.
+The HPPC and LPPCs tied to the TC are a tight, punchy package at midrange, and with the headcapping options for the HPPC I can see why it'd be desirable over installing a pair of stock PPCs instead.
+1/27/2013
+5   Ice_Lion
+wow... Fluffs a bit dark at end, but fits the time period, nice selection of weapons and equipment, and over all good variant.

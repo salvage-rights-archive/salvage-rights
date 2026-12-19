@@ -1,0 +1,49 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=1855
+WAYBACK CAPTURE: 20001119160100
+FILE: pages/solaris7/s7_old_weapons_1855.html
+TITLE: Arrow IV Vertical Launcher
+
+|
+Custom Weaponry |
+Arrow IV Vertical Launcher |
+BattleMech |
+|
+The Arrow IV Verticle Launcher is an innovation developed by Blue Planet Mechworks' sister company, Xanthippe Surface Industries. XSI's homeworld is 98% waterbound and this promotes heavy use of waterborn assets like ships and submarines. The nature of the world also makes it easy to capture the starport there, built on the only high-elevation land on the whole planet. By the 3040s the Protectorate's expansion into the Periphery netted at least six waterworlds (90% or higher water coverage is considered a waterworld by Protectorate P.E.S.T. (that stands for: Protectorate Exploration Survey Team)). Most military hardware is inappropriate for these planets as mobility is dependent on ones ability to traverse the water or the air. Forced to develop an alternate defensive strategy for these worlds the Protectorate military designed several submarine and naval ships, putting most into service just before the Clan Invasion of 3049-3052.
+The first submarine to enter service sported an interesting design innovation, the Arrow IV Verticle Launcher. Very light units (battlearmor and or TAG equipped battlemechs and vehicles) can utilize the stand-off firepower of the Arrow IV Verticle Launcher without jeopardizing the launch vehicle (which will be out to sea or under the sea as the case may be). Arrow IV Verticle Launcher's are verticle tubes installed into a submarine or other naval vessel's hull (Submarines can have them installed horizontally to aid in firing on other submarines using a built-in TAG). Missiles are specially fitted with boosters to get them out of the ship (and above the surface of the water in the case of a submarine) but have the effect of reducing the total range of the missile by 1 mapsheet (it shoots up into the air and corrects course before getting under way, thus, wasting fuel and shortening its effective range). Otherwise its fired as normal artillery. Use of the unguided Arrow IV missile is not permitted in the Arrow IV Verticle Launcher, however, due to its inherent inaccuracy when fired from a surface or sub-surface naval unit far from the battlefield.
+The first battlefield use of the Arrow IV Verticle Launcher occured on Dryad in 3055. Though the world is just under 90% covered with water, two new Errant Class submarines were there on their maiden trial runs when a large force of mercenary battlemechs assaulted the planet's primary spaceport. Luckily, a few of the garrison battlemechs there were equipped with TAG systems and the submarines were soon lobbing dozens of guided missiles at the invaders. The concentrated force of the artillery barrage broke the enemy battalion's resolve and they retreated to their dropships before reaching their objective. When a garrison scout lance dashed in towards their dropships and managed to call in a successfull strike from the submarines, the enemy commander sued for peace. The enemy mechs were apparently a raiding force hired by a Marik Commonwealth corporation bent on capturing several Protectorate scientists at work in the resort town around the spaceport. A battalion of light mechs with TAG were able to defeat a battalion of ehavy and assault class mechs with the sub's help. Several planetary governments within the Protectorate increased orders for the Errant class submarine after this incident.
+The Arrow IV Verticle Launcher has the same characteristics as the standard Arrow IV, except for cost, its 250,000 C-Bills more expensive to install in a naval ship. It can be fired from underwater by a submarine and requires specially prepared ammunition, the Arrow IV 'Booster' Missile.
+|
+|
+Notes:  Cost: 700,000 (35,000 per ton ammo), 4 Maps Range
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+0 |
+0 |
+4 |
+|
+Weight: |
+15 |
+Heat: |
+10 |
+Damage: |
+20 |
+Criticals: |
+0 |
+Ammo: |
+5 |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |

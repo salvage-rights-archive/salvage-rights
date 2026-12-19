@@ -1,0 +1,263 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1460
+WAYBACK CAPTURE: 20050927195750
+FILE: pages/solaris7/s7_design_battlemech_1460.html
+TITLE: Dune Rider DNR-3DE
+
+Dune Rider - DNR-3DE : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1460
+TUESDAY, AUGUST 05, 2003
+UPDATE: 12/11/2004
+114 DOWNLOADS
+Dune Rider DNR-3DE |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+50 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+BMI (BattleMech Designer) File |
+Faction Availability |
+|
+House Liao |
+Inner Sphere |
+|
+Magistracy of Canopus |
+Periphery |
+|
+Outworlds Alliance |
+Periphery |
+|
+Taurian Concordat |
+Periphery |
+|
+BATTLEROM IMAGE MAY 9, 3061 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+6 MP |
+Run: |
+9 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+13 [26] |
+3T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Ferro-Fibrous |
+Tons |
+2.5 |
+9.5 |
+Head |
+3 |
+9 |
+Center Torso |
+16 |
+24/8 |
+L/R Torso |
+12 |
+18/6 |
+L/R Arm |
+8 |
+16 |
+L/R Leg |
+12 |
+24 |
+|
+Standard |
+Battle Value: |
+1155 |
+|
+C-Bill Cost: |
+4,734,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+LT |
+2 |
+5 |
+1 |
+ER Large Laser |
+RT |
+2 |
+5 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+|
+Totals |
+|
+35 |
+10 |
+3U4 |
+Battle Value: |
+1306 |
+|
+C-Bill Cost: |
+5,343,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+ER Medium Laser |
+LT |
+1 |
+1 |
+1 |
+ER Medium Laser |
+H |
+1 |
+1 |
+1 |
+Streak SRM-6 |
+RT |
+2 |
+4.5 |
+1 |
+Ammo (Streak SRM-6) 15 |
+RT |
+1 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+2 |
+Jump Jets |
+CT |
+2 |
+1 |
+|
+Totals |
+|
+14 |
+13 |
+3DJ |
+Battle Value: |
+1211 |
+|
+C-Bill Cost: |
+5,097,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+LT |
+2 |
+5 |
+1 |
+Large Laser |
+RT |
+2 |
+5 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+2 |
+Jump Jets |
+CT |
+2 |
+1 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+|
+Totals |
+|
+10 |
+13 |
+|
+Overview: |
+Overweight: the two variants only have 10 DHS instead of 13.
+The Dune Rider was created when the need for quicker 'Mechs among the New Colony Marshals became apparent. While the MHL-2L Marshal is a sturdy combat 'Mech, it is severely lacking ground speed.
+While this may not be much needed in the pure defensive missions the Marshals are often engaged in, there is a clear strategic advantage of having a quicker 'Mech such as the Dune Rider work together with Marshals, both in defensive and offensive operations.
+Also, the Marshal is hardly a 'Mech hard to evade on open ground, making escape easy for nimble pirate parties.
+The design is based on the Phoenix Hawk.The tonnage has increased slightly, but the armor is heaver than in the PXH-3 variants. Also, the weapons are placed in the torso, but they can of course be placed in the arms if wished by the customer.
+However, the supporting short-range weaponry and the
+jumpjets had to be dropped. The dual ER LL's are all that
+remain. 13 double heatsinks will sink all waste heat
+normally produced by this 'Mech. |
+Capabilities: |
+The (now very common) jump variants should hopefully be able to use their mobility and speed to gain good firing positions for their dual large lasers, which are not to be scoffed at at all.
+The short-ranged variant should only be used in concert with 'Mechs with heavy weaponry. If so, it will be a competent short-range fighter and finisher.
+The ruggedness and mobility of this design has attracted the interests of the CCAF, who are currently executing combat trials with the Dune Rider. |
+Configuration / Variants: |
+The initial DNR-3DE came without jumpjets, something that TDF pilots were quick to complain about.
+It did not take long before most Dune Riders were field-modified, replacing one of the ER Large Lasers with a regular Large Laser, and removing three of the double heatsinks. This allowed for the fitting of six jumpjets.
+Before long, this also became the standard production model at Celsius Engineering.
+After losing much face when it turned out that field-refitted variants were more effective than the factory version, Celsius wanted to create yet another variant, to at least save some honor; the 3U4. This variant has the jumpjets of the 3DJ, but uses a short-ranged loadout.
+Gone are both large lasers, and in their place we find a Streak SRM-6 pack, along with two ER Medium Lasers and two regular Medium Lasers.
+This variant will need rugged terraint so it can move under cover, as well as 'Mechs with larger guns, more adept at punching holes in an opponent's armor .
+|
+Deployment: |
+Currently in use by the Taurian New Colony Lancers. Is slated for production in the
+Lushann plant in the Outworlds Alliance, and the Capellans have also shown their interest in this 'Mech. |
+|
+|
+|
+|
+|

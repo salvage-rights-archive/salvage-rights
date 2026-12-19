@@ -1,0 +1,154 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Vehicle&ID=2239
+WAYBACK CAPTURE: 20150320095401
+FILE: pages/solaris7/s7_design_vehicle_2239.html
+TITLE: Gyoraitei PTB-1
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #2239
+WEDNESDAY, DECEMBER 17, 2014
+166 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=2239 ]
+Gyoraitei PTB-1
+Level: Custom Level 1 / 3039
+Technology: Inner Sphere  Hydrofoil
+Tonnage: 41 Tons
+Designer: Orochi Cavalcanti
+Armory: Orochi Teppo - Juazeiro
+Gyoraitei HMV (Heavy Metal Vee) File
+Faction Availability
+Gyoraitei PTB-1
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Naval (Hydrofoil) |
+Production Year: |
+3029 |
+Extinct By: |
+Never |
+Chassis: |
+Standard |
+Power Plant: |
+Magna 155 I.C.E. |
+Cruising Speed: |
+108,0 km/h |
+Maximum Speed: |
+162,0 km/h |
+Armor: |
+Durallex Naval Standard Armor |
+Armament: |
+1 Autocannon/5 |
+2 Shigunga SRT-2s |
+Manufacturer: |
+Orochi Teppo |
+Primary Factory: |
+Juazeiro |
+Communications System: |
+Garret |
+Targeting and Tracking System: |
+Matabushi |
+Overview
+The Gyoraitei is another modern redesign is a direct descendent of the ancient Earth WWII PT-Boats.
+PT boats were a variety of torpedo-armed fast attack craft used to attack larger surface ships. During the Old Earth WWII they were nicknamed as mosquito fleet by their crew, but also nicknamed as akuma no boto by the Japanese sailors on the wrong side of its torpedoes at that time.
+As all PT Boats in the history, the same basic and simple ideas are valid:
+- Speed and maneuverability
+- Low cost
+- Torpedoes launchers
+- A multi-use gun
+To meet a very aggressive schedule and launch the first boat at the end of that same year, Orochi engineers took the simple path and literally copied the old PT Boat functionalities on a 45 Ton hydrofoil hull blue print recently acquired.
+The balance of the boat with the ammunition was the trickiest part, but they got help from the VTOL engineers and needed only to adapt the loaders to be a little more resistant to salt water. The torpedoes are loaded to the boat by a specific door, just below the launchers, and above the water line, stored bellow the deck and feed both side launchers.
+The first Gyoraitei was laid down in late July, 3029, and launched near the end of the same year at a nominal cost of 730.000 CBills.
+Capabilities
+The Magna 155 ICE answers for 35% of the Gyoraitei total tonnage and pushes the boat to a top speed of 87 knots. Even at cruise speed, the Gyoraitei is running over 100 Kph. It allows the boat to close the enemy ship and hit it with his front mounted torpedoes.
+The boat has one Shigunga Dual Short Range Torpedo Launcher at each side, with 25 salvos each, and turret mounted Orochi Teppo AC/5. Mainly intended as a defensive weapon, the AC/5 range allow the Gyoraitei to harass the target while it is on the run to launch its torpedoes.
+A small cabin comports the three men crew, normally an officer/pilot, a gunner and a technician, with sufficient resources for small patrol missions. Longer missions are possible, but the crew will have to deal with discomfort, rations control and very crude spaces.
+Deployment
+Two things contribute to the rarity of the Gyoraitei outside the DCMS: first, the Draconis Combine regulatory limitations restrains the commerce of Gyoraitei designs within the realm; and secondly, almost any wet naval yard on the Inner Sphere has a similar design on its own.
+Even within the Combine, only words with large shores and naval commerce really need something like a patrol boat. Satellite coverage and small patrol VTOL are normally sufficient on most of them.
+Known Variants
+In some planets, the torpedoes launchers and ammunition are exchanged for better accommodations, a few operational cargo and a few more crewmen, to allow longer patrol missions.
+However, this modification somewhat hits the Gyoraitei in its core, as his own name means torpedo boat. Because that, these modifications were never accepted as variants by Orochi Teppo engineers.
+Technology Base: |
+Inner Sphere |
+41,00 tons |
+Chassis Config: |
+Naval (Hydrofoil) |
+Cost: |
+728.351 C-Bills |
+BV2: |
+549 |
+Tech Rating/Era Availability: |
+D/X-C-D-A |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+4,50 |
+Engine: |
+155 |
+I.C.E. Engine |
+11,00 |
+Cruise MP: |
+10 |
+Flank MP: |
+15 |
+Heat Sinks: |
+0 - Single (0 in engine) |
+0,00 |
+Control Equipment: |
+|
+2.5 |
+Lift Equipment: |
+|
+4.5 |
+Turret: | 1.0 |
+Armor: |
+88 points - Standard Armor |
+5,50 |
+|
+|
+|
+Armor |
+|
+|
+Factor |
+Front: |
+|
+22 |
+Left/Right: |
+|
+17/17 |
+Turret: | | 18 |
+Rear: |
+|
+14 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+2 SRT-2s |
+FR |
+4 |
+2 |
+2,00 |
+Autocannon/5 |
+T |
+1 |
+4 |
+8,00 |
+@AC/5 (20) |
+BD |
+-- |
+1 |
+1,00 |
+@SRT-2 (50) |
+BD |
+-- |
+1 |
+1,00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 3 | Points: 5 |
+10n | 1 | 1 | 1 | 0 | 2 | 0 | Structure: 3 | |
+Special Abilities: EE, TUR(1/1/1) |
+Created using Solaris Armor Werks
+Downloadable here

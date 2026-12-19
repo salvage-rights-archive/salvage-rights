@@ -1,0 +1,103 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=14745
+WAYBACK CAPTURE: 20101217174109
+FILE: pages/solaris7/s7_design_battlemech_14745.html
+TITLE: Awesome II AWS-2Z
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14745
+MONDAY, DECEMBER 13, 2010
+148 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14745 ]
+Awesome II AWS-2Z
+Level: Custom Level 2 / 3060
+Era [Rules]: Age of War/Star League [Introductory]
+Technology: Inner Sphere  Biped
+Tonnage: 85 Tons
+Designer: Breetai
+Armory: Black Hawk Mechworks
+Awesome II AWS-2Z
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3060 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 255 Fusion Engine |
+Cruising Speed: | 32.25 km/h |
+Maximum Speed: | 53.75 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Unknown Ferro-Fibrous w/ CASE |
+Armament: |
+1 ER PPC |
+3 Light Gauss Rifles |
+Manufacturer: | Black Hawk Mechworks |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+The original Awesome was one of the undisputed kings of the battlefield in the last few succession wars; capable of putting out what was for the time an enormous amount of firepower at long range. Times have changed, however, and while the Awesome still represents a valid battlefield threat it is more suited to the role of a mid-range brawler; standard PPCs just don't cut the mustard anymore.
+With the development of new technologies following the Clan Invasion, Black Hawk Mechworks have tried their hand at redeveloping the Awesome. The result is a slightly heavier Mech that has been redesigned from the ground up, and that can offer a supreme range advantage over 90% of 'Mechs on the market.
+Capabilities
+While 5 tons heavier than the original Awesome, the Awesome II remains affordable through mounting a standard engine. A top speed of 50 kmph is uninspiring; however rapid movement and dogfighting skills are unnecessary in the Awesome II's primary role of a long-range direct-fire-support behemoth. A trio of Light Gauss Rifles - guns whose range even Clan technology must strain to match - are supplemented by an Extended Range PPC which provides the Awesome II with sustainable firing capabilities once its ammo bins are dry. 14.5 tons of Ferro Fibrous armour are just about the maximum its frame can carry, rendering it almost impervious to long-range counter-fire. This, combined with the fact that the Awesome II is designed specifically to provide support from the rear line of a formation, has led to the adage that an Awesome II is never lost until the end of the battle. Few 'Mechs can beat it at range, and it can happily sit behind a screening force of Mediums and Lights until the battle is decided. It is for this reason that Awesome II duty is prized amongst Mechwarriors of the Inner Sphere; the fact that one will rarely be assaulted until the battle is pretty much decided and surrender is an option anyway means that the Awesome II has one of the lowest pilot death rates of any known 'Mech.
+Known Variants
+One minor variant exists; a version that replaces the cockpit with a Small Cockpit, and mounts a C3 computer in the head. This variant also exists as a form of interchangeable refit kit; purchasers who wish to buy an additional head section will find that the Awesome II's head is in fact modular, allowing for the appropriate variant to be fielded dependant on the composition of allied forces.
+Technology Base: | Inner Sphere | 85.00 tons |
+Chassis Config: | Biped | Cost: | 8,796,625 C-Bills |
+BV2: | 1,913 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 4.50 |
+Internal Locations: 1 HD, 2 CT, 2 LT, 2 RT, 2 LA, 2 RA, 1 LL, 2 RL |
+Engine: | 255 | Fusion Engine | 13.00 |
+Walking MP: | 3 |
+Running MP: | 5 |
+Jumping MP: | 0 |
+Heat Sinks: | 10 (20) - Double (10 in engine) | 0.00 |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: | 259 points - Ferro-Fibrous | 14.50 |
+Armor Locations: 6 LT, 3 RT, 2 LA, 2 RA, 1 LL |
+CASE Locations: 1 LT, 1 RT | 1.00 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 27 | 44 |
+Center Torso (rear): | | 10 |
+R/L Torso: | 18 | 28 |
+R/L Torso (rear): | | 8 |
+R/L Arm: | 14 | 27 |
+R/L Leg: | 18 | 35 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Light Gauss Rifle | RA | 1 | 5 | 12.00 |
+Light Gauss Rifle | LA | 1 | 5 | 12.00 |
+Light Gauss Rifle | RT | 1 | 5 | 12.00 |
+ER PPC | LT | 15 | 3 | 7.00 |
+@Light Gauss Rifle (16) | RA | -- | 1 | 1.00 |
+@Light Gauss Rifle (16) | LA | -- | 1 | 1.00 |
+@Light Gauss Rifle (16) | RT | -- | 1 | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 9 | Points: 19 |
+3 | 3 | 4 | 4 | 0 | 4 | 0 | Structure: 7 | |
+Special Abilities: CASE, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+12/15/2010
+KlavoHunter
+This still seems like an Awesome to me, a supremely fire-support version. Huh, deja vu?
+12/15/2010
+Ice Hellion
+Awesome = PPC.
+This is a nice long range sniping design but not an Awesome.
+12/13/2010
+Breetai
+@ Warlock, re: your suggestion;
+http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=12329
+:-)
+12/13/2010
+Warlock
+Nice mech you got here, but it does not have an Awesome feel to it anymore.Insted of " WOW, AWESOME!" i think you wil get " Is this an awesome?".
+I would go with two standered Gauss rifles with two tons ammo each and two SNPPCs, that has a more awesome feel to it then this one.
+@Breetai : Ya something like that just on 85 ton frame.
+Got another idea, how about to gauss rifles with three tons ammo each and a Heavy PPC? now that would be Awesome. ;)

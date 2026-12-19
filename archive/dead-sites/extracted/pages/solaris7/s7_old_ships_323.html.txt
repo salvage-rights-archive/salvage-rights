@@ -1,0 +1,179 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=323
+WAYBACK CAPTURE: 20000610105352
+FILE: pages/solaris7/s7_old_ships_323.html
+TITLE: Oblivion Class Jumpship
+
+Oblivion Class Jumpship
+Designer: e-mail-removed
+Tech: Star League
+Introduced: 2750
+Mass: 50000000 tons
+Length: 7800 meters
+Width: 6700 meters
+Height: 6978 meters
+Sail Diameter: 9999 meters
+Fuel: 3459 tons
+Tons/Burn-day: 500
+Safe Thrust: 7
+Maximum Thrust:
+Sail Integrity: 3765
+KF Drive Integrity: 7562
+Heat Sinks: 25
+Structural Integrity: 8759
+Armor
+Fore: 3700
+Fore-Sides: 2378
+Aft-Sides: 2354
+Aft: 2579
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+Barracuda |
+- |
+- |
+- |
+- |
+- |
+- |
+Aft |
+NPPC |
+- |
+- |
+- |
+- |
+- |
+- |
+AL |
+Whale |
+- |
+- |
+- |
+- |
+- |
+- |
+AR |
+NGauss |
+- |
+- |
+- |
+- |
+- |
+- |
+FL |
+Barracuda |
+- |
+- |
+- |
+- |
+- |
+- |
+FL |
+NPPC |
+- |
+- |
+- |
+- |
+- |
+- |
+LBS |
+Shark |
+- |
+- |
+- |
+- |
+- |
+- |
+LW |
+Whale |
+- |
+- |
+- |
+- |
+- |
+- |
+LWA |
+NGauss |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+Barracuda |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+NPPC |
+- |
+- |
+- |
+- |
+- |
+- |
+RBS |
+Shark |
+- |
+- |
+- |
+- |
+- |
+- |
+RBS |
+Shark |
+- |
+- |
+- |
+- |
+- |
+- |
+RW |
+Whale |
+- |
+- |
+- |
+- |
+- |
+- |
+RWA |
+NGauss |
+- |
+- |
+- |
+- |
+- |
+- |
+Cargo: 5687945 tons
+Bay 1:
+Passenger Quarters
+(9000)
+23
+Door(s)
+Bay 2:
+BattleMechs
+(37)
+13 Door(s)
+Bay 3:
+Fighters
+(25)
+3 Door(s)
+Dropship Capacity: 5
+Grav Deck: 37
+Escape Pods: 7000
+Life Boats: 2000
+Crew: 9000
+Armament
+Notes:
+History:

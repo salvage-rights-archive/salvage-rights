@@ -1,0 +1,152 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6644
+WAYBACK CAPTURE: 20071012003222
+FILE: pages/solaris7/s7_design_battlemech_6644.html
+TITLE: Royal Guard D-1A
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #6644
+THURSDAY, JULY 20, 2006
+UPDATE: 7/20/2006
+108 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6644]
+|
+Royal Guard D-1A |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Tigershark |
+Armory: |
+American Arms Incorparated |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE FEBRUARY 3, 3067 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+D-1A Royal Guard
+Chassis: Standard
+Power Plant: Ford 165
+Cruising Speed: 32.25
+Maximum Speed: 53.75
+Jump Jets: Rawlings 55
+Jump Capacity: 90 meters
+Armor: Standard with CASE
+Armament:
+1 Holly LRM 5
+1 Diverse Optics Type 20 Large Pulse Laser
+2 Diverse Optics ER Medium Lasers
+1 Guided Technologies Streak SRM 4
+2 Diverse Optics ER Small Lasers
+Manufacturer: Unknown
+Primary Factory: Terra
+Communications System: Unknown
+Targeting and Tracking System: Apple Churchill 2000 with TAG, Beagle Active Probe
+Overview:
+Terra weapons and bussiness report:
+There have been strange
+reports of mechs of an new design guarding American Arms
+Incorparated's entrances and the perimater of the facility and it
+seems to aimed at short range combat and that would make sences since
+the company has been attacked by an unkown group and as a result this
+mech seems to have been created to gaurd the facility. The mechs
+appearance seems to be a smaller Ha Otoko but armed with two swords
+and from the looks an aray of short range weaponry. The mech is
+painted in all black warrior look in a atempt to intimadate the
+enemy. From the CEO we have learned that the mech uses only standard
+equipment though that was all we could confirm from him at the time
+and he refused to dissclose anymore information on the matter and
+neither did he commnet on the instalation of artilariy in the sides
+of the facility.
+Capabilities:
+The capablities were published on the mech but that was it. The
+mech is armed with a tag to opperate as a spotter for the deffences
+surrounding the mountain complex and beagle active probe to inform
+the faciliy of incoming targets. The Royal Guard is intended to focus
+on close quarters combat so a large pulse laser and two swords
+provide deadly options and two ER small lasers and TWO ER Medium
+lasers provide grate medium firepower and an streake SRM4 provides
+short fire support and a LRM 5 provides some long range reach. The
+mech is not made to be speedy so the lack of speed is notable for its
+role of guard duty.
+Deployment:
+The mech is to be only used by American Arms Incorparated and is
+not in the market for any buyers and is deployed around the perimater
+of the complex.
+Battle History:
+The Royal Guard performes well at night mainly do to it's black
+color scheme. It is evident it needs more longrange weapons.
+Known Variants:
+on drawing board the reamoval of the beagle active probe for a
+ECM SUITE.
+D-1A Royal Guard
+Cost-5,768,015 C-Bills
+Battle Value-1,235
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: 5.5
+Engine: 165 6
+Walking MP: 3
+Running MP: 5
+Jumping MP: 3
+Heat Sinks: 10(20) - Double 0
+Gyro: 2
+Cockpit: 3
+Armor Factor: 169 11
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 18 24
+Center Torso(rear) 8
+R/L Torso 13 18
+R/L Torso(rear) 6
+R/L Arm 9 16
+R/L Leg 13 24
+Weapons and Ammo Location Critical Tonnage
+ER Medium Laser LA 1 1
+Sword LA 0 6
+TSM LA 3 0
+Beagle Active Probe LT 2 1.5
+LRM 5 LT 1 2
+LRM 5 Ammo LT 1 1
+Streak SRM 4 Ammo LT 1 1
+CASE LT 1 0.5
+Jump Jet LL 1 0.5
+Jump Jet RL 1 0.5
+Large Pulse Laser RT 2 7
+Streak SRM 4 RT 1 3
+TAG RT 1 1
+ER Medium Laser RA 1 1
+Sword RA 0 6
+TSM RA 3 0
+ER Small Laser CT 1 0.5
+Jump Jet CT 1 0.5
+ER Small Laser H 1 0.5
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+8/1/2006 |
+|
+An interesting approach to an important problem: keep our companies safe of intruders.
+The problem here is that it has two swords (which it cannot use in one turn) and is rather slow as sometimes being able to go after the opponent is as important (although the TAG will partly solve that problem).
+Nice job. |
+Blue Lord |
+0 |
+7/27/2006 |
+|
+It can barely out run an urbanmech, it mounts 2 swords when you can only use one, and longe range firepower is laughable. Still it's a good city brawler. I would loose a sword and strip out the LRM 5 to upgrade the egine to 4/6 and trade the large pulse laser for a standard ppc thus giving you descent medium range firepower. |
+|

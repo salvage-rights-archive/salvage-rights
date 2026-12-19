@@ -1,0 +1,263 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2602
+WAYBACK CAPTURE: 20050507065842
+FILE: pages/solaris7/s7_design_battlemech_2602.html
+TITLE: Huskey MEM-4TA
+
+Huskey - MEM-4TA : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2602
+TUESDAY, AUGUST 03, 2004
+UPDATE: 1/4/2005
+79 DOWNLOADS
+Huskey MEM-4TA |
+Level: |
+Custom Level 2 / 3055 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+40 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+AHML-K9 Design Innovations |
+|
+Faction Availability |
+|
+House Marik |
+Inner Sphere |
+|
+BATTLEROM IMAGE JUNE 11, 3054 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 200 |
+8.5T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+4 MP |
+Double Heat Sinks: |
+11 [22] |
+1T |
+|
+8 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Ferro-Fibrous |
+Tons |
+2 |
+7.5 |
+Head |
+3 |
+9 |
+Center Torso |
+12 |
+16/7 |
+L/R Torso |
+10 |
+12/7 |
+L/R Arm |
+6 |
+12 |
+L/R Leg |
+10 |
+20 |
+|
+MEM-4TA |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+1 |
+SRM-4 |
+RT |
+1 |
+2 |
+1 |
+Ammo (SRM-4) 25 |
+RT |
+1 |
+1 |
+1 |
+SRM-4 |
+LT |
+1 |
+2 |
+1 |
+Guardian ECM |
+LT |
+2 |
+1.5 |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+|
+Totals |
+|
+50 |
+16 |
+MEM-4TB |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+1 |
+LRM-5 |
+RT |
+1 |
+2 |
+1 |
+Ammo (LRM-5) 24 |
+RT |
+1 |
+1 |
+1 |
+LRM-5 |
+LT |
+1 |
+2 |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Guardian ECM |
+LT |
+2 |
+1.5 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+|
+Totals |
+|
+23 |
+16 |
+|
+Overview: |
+After the impressive sales of the "Terrier", Heather and her AHML-K9 design team began working on a completely new design. For this, they decided to maximize the production capabilities of the ancient Cicada factory. The "Husky" began to take shape as a well rounded City-Fighter. All-n-all, Heather is happy with the results.
+Wanting to keep development costs down, the AHML-K9 design team opted to pass on the idea of an XL engine. While this kept its top speed to just over 80 kph., the added savings as compaired to many of the newer designs meant that you could purchase two or three "Huskeys" for the price of a similarly sized 'Mech. Unfortunately, this tainted the design as a "Militia" 'Mech, and overall sales were not as good as had been projected. |
+Capabilities: |
+The 'Mech is slow, compaired to newer designs, but should not be overlooked. The use of an Endo Steel Chasis opened up a significant ammount of weight, while double-strength coolers increase the potential output of the design.
+A single Magna Mk III Large Laser stands as the 'Mech's only weapon with significant reach. The remaining weapons compliment its Street-Fighter background. Paired Magna Mk II Medium Lasers and paired Hovertec Quad Missile launchers give the "Huskey" a strong close-in bite.
+Four Rawlings 52 Jump Jets give the "Huskey" the maneuverability that is necessary for close-combat fighting. This makes up for its reletively average top speed, and keeps the enemy guessing where it will be next.
+Kallon FWL Special FF Armor completely protects the "Huskey" to a maximum value. For added protection, from the NARC-happy Cappers, a Garret/Guardian Interface Model 2B ECM Suite was installed. Furthermore, a Kallon CASE emergency system contains and channels any explosions away from the engine core. |
+Configuration / Variants: |
+In order to give the "Huskey" a longer range striking capasity, the AHML-K9 design team has issued a standardized field retro-fit kit. The kit contains the tools and equipment necessary to replace the paired Hovertec Quad Missile launchers with a pair of Delta Dart-Five LRMs. An upgrade, in the right arm to a Hellion-X III Extended Range Large Laser completes the refit. This new model has been designated MEM-4TB, and can be purchased directly from the company. |
+Battle History: |
+[pending] |
+Deployment: |
+The Andurien Military grabbed up the first production run of the standard "Husky" model, and further sales are being fielded to the general public. Many planetary Militias are considering this design for home defense. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Mavrick |
+0 |
+8/4/2004 |
+|
+Nice mech i really like the weapons on this mech |
+Ice Hellion |
+0 |
+8/3/2004 |
+|
+To be honnest, this could make for a simple "militia" Omni if it was not a bit too early for it.
+For a city fighter, I would drop the Large Laser and try to have a BAP and maybe upgrade the SRM to Streak ones (although I do not remember if in 3055, they are there). The other variant is a nice light support 'Mech mixing indirect and direct fire capacities.
+A good result anyway. |
+|

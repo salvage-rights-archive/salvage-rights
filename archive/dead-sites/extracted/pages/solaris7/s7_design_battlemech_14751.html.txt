@@ -1,0 +1,249 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=14751
+WAYBACK CAPTURE: 20101217174618
+FILE: pages/solaris7/s7_design_battlemech_14751.html
+TITLE: Divine Faith DF-1A
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14751
+WEDNESDAY, DECEMBER 15, 2010
+120 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14751 ]
+Divine Faith DF-1A
+Level: Custom Level 2 / 3075
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 100 Tons
+Designer: Warlock
+Armory: Warlocks Collection
+Divine Faith SSW (Solaris Skunk Werks) File
+Divine Faith DF-1A
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3070 |
+Extinct By: |
+Never |
+Chassis: |
+Unknown Endo-Steel |
+Power Plant: |
+Unknown 300 Compact Fusion Engine |
+Cruising Speed: |
+32,4 km/h |
+Maximum Speed: |
+54,0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Unknown Standard Armor w/ CASE |
+Armament: |
+1 Heavy PPC |
+1 Snub-Nose PPC |
+2 MML-7s w/ Artemis IV FCS |
+2 Medium Lasers |
+1 Improved C3 Computer |
+Manufacturer: |
+Unknown |
+Primary Factory: |
+Unknown |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+Overview
+With the disaster of case white, and the revelling of Primus Mori as a deep cover operative of the Draconis Combine moral with in the order reached a all time low.
+To help turn things around Primus Dow started several new programs with in the order, though most of these programs are unknown and unseen by outsiders the one that is most seen and most ovias is the program that went under the name " Face Lift ".
+Primus Dow knew that many people in the IS saw little difference between Comstar and the Word of Blake, to many they where different sides of the same coin. One of the most ovias similarities between the two orders where there mechs, even with the many new designs with in Comstar and Word of Blake the back bone of both there forces where the Star League era designs. So project " Face Lift " was started, with the sole purpose to create a new line of Battlemechs for Comstar. The First of these mech to go into full production was the Divine Faith.
+Capabilities
+Not having the same amount of recourses of the past the design team decided to base there new mech on a old design that had never been seen with in the IS, a mech that had only been in prototype stage at the time of the Amaris civil war and later abondend, the Titan. The team also decided to focus on survivability for the assault class Divine Faith. So at the heart of the mech we find a compact fusion engine, not a cheap peace of hardware, but one that will make the mech very hard to kill. Weapons wise the "Big" gun on this mech is the Heavy PPC, origanl planes had called for a Gauss Rifle but with the strain on Comstars resources it was decided to go with the Heavy PPC to cut down the need for resupply. Backing up the PPC is a Snub Nose PPC, two Medium Lasers and Two MML7´s with two tons of both LRM and SRM, and to make every shout count the MML are equipped with artemis. Both side torsos are protected by CASE and ofcourse the Divine Faith has a C3i system.
+All this is then packed on to a Endo-steel frame and protected by 19 tons of standard armour.
+Battle History
+Shortly after deploying the Divine Faith the Word of Blake deployed there Titan II. A quiescence or a slap in your face to Comstar, saying we still know what you are doing. A question that needs answering.
+The questions that has not been answer about this mech is where it is being produced, and where are it´s componats comeing from?
+Does Comstar have it´s own seceret worlds?
+Deployment
+So far the Divine Faith is only being deployed at the higher ranked levels, and only to the most trusted commanders.
+Known Variants
+There is one variant The 2M, witch replaces the artemis and the medium lasers with two medium pulse lasers.
+Technology Base: |
+Inner Sphere |
+100,00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+15.992.000 C-Bills |
+BV2: |
+2.086 |
+Tech Rating/Era Availability: |
+E/X-X-F |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Endo-Steel |
+5,00 |
+Internal Locations: 1 CT, 1 LT, 1 RT, 7 LA, 2 LL, 2 RL |
+Engine: |
+300 |
+Compact Fusion Engine |
+28,50 |
+Walking MP: |
+3 |
+Running MP: |
+5 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+15 (30) - Double (12 in engine) |
+5,00 |
+Heat Sink Locations: 1 LT, 1 RT, 1 RA |
+Gyro: |
+Standard |
+3,00 |
+Cockpit: |
+Standard |
+3,00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+303 points - Standard Armor |
+19,00 |
+CASE Locations: 1 LT, 1 RT |
+1,00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+31 |
+50 |
+Center Torso (rear): |
+|
+10 |
+R/L Torso: |
+21 |
+34 |
+R/L Torso (rear): |
+|
+8 |
+R/L Arm: |
+17 |
+33 |
+R/L Leg: |
+21 |
+42 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Medium Laser |
+HD |
+3 |
+1 |
+1,00 |
+Snub-Nose PPC |
+CT |
+10 |
+2 |
+6,00 |
+Improved C3 Computer |
+CT |
+0 |
+2 |
+2,50 |
+MML-7 |
+RT |
+4 |
+4 |
+4,50 |
+Artemis IV FCS |
+RT |
+-- |
+1 |
+1,00 |
+MML-7 |
+LT |
+4 |
+4 |
+4,50 |
+Artemis IV FCS |
+LT |
+-- |
+1 |
+1,00 |
+Medium Laser |
+RA |
+3 |
+1 |
+1,00 |
+Heavy PPC |
+RA |
+15 |
+4 |
+10,00 |
+@MML-7 (SRM Art-IV) (14) |
+RT |
+-- |
+1 |
+1,00 |
+@MML-7 (LRM Art-IV) (17) |
+RT |
+-- |
+1 |
+1,00 |
+@MML-7 (LRM) (17) |
+LT |
+-- |
+1 |
+1,00 |
+@MML-7 (SRM) (14) |
+LT |
+-- |
+1 |
+1,00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 10 |
+Points: 21 |
+3 |
+5 |
+4 |
+3 |
+0 |
+4 |
+1 |
+Structure: 10 |
+|
+Special Abilities: C3I, CASE, MHQ2, SRCH, ES, SOA, IF 1 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+12/16/2010
+Ice Hellion
+Problems with logistics but you have a lot of ammo for the MML (all the ammo should be Artemis IV capable).
+Nice job.
+12/15/2010
+KlavoHunter
+Oh, there's 4 tons of ammo there, there's gotta be Infernos somewhere! ^_^
+12/15/2010
+4   Grimnahr
+What No Rabid fire machine guns ??????
+Design Updated on 12/15/2010 4:05:33 PM
+Design Updated on 12/15/2010 4:00:06 PM

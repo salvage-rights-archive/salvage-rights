@@ -1,0 +1,231 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2416
+WAYBACK CAPTURE: 20071012183740
+FILE: pages/solaris7/s7_design_battlemech_2416.html
+TITLE: Night Hawk NTK-2Q
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2416
+MONDAY, JULY 21, 2003
+UPDATE: 10/11/2007
+783 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2416]
+|
+Night Hawk NTK-2Q |
+Level: |
+Custom Level 2 / 3058 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Dark Vampire |
+Armory: |
+TRO 3058 |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+Blue Starr Irregulars |
+Mercenary |
+|
+Snord´s Irregulars |
+Mercenary |
+|
+Vandelay´s Valkyries |
+Mercenary |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JANUARY 29, 3055 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Night Hawk NTK-2Q |
+Tech: |
+Inner Sphere / 3058 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+35 tons |
+Chassis: |
+Telestar Model 6LQ Standard |
+Power Plant: |
+210 GM XL Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+ProtecTech Light Standard |
+Armament:
+1 Defiance B3L Large Laser
+1 Maxell ER Large Laser
+1 Defiance P5M Medium Pulse Laser
+Manufacturer:    Mountain Wolf BattleMechs
+Location:    Vendrell
+Communications System:    TharHes Kr-A P/Comm
+Targeting & Tracking System: RCA Instatrac Mark X
+Overview:
+The SLDF High Command developed the Night Hawk during the Reunification War to hunt down Periphery 'Mech units raiding behind SLDF lines. The High Command wanted the new 'Mech to have energy-based weapons for maximum field endurance.
+In May of 2565 Defiance Industries and Mountain Wolf BattleMechs, a newcomer in the field of BattleMech production, submitted designs to the SLDF High Command for the new 'Mech. The High Command had both companies build prototype 'Mechs, which the High Command then put through six months of grueling combat trials. In January of 2566, the High Command chose the Mountain Wolf design and placed an order for 700 units.
+Mountain Wolf delivered the first of the new 'Mechs, christened the Night Hawk, in October 2566. The Night Hawk received its baptism by fire in December of the same year and served with the SLDF for more than two centuries. After the fall of the Star League, the 'Mech saw action with various House militaries until August 2945, when Marik BattleMech forces destroyed Mountain Wolf's Night Hawk factory. The Night Hawk vanished from Inner Sphere armies until Brandon O'Leary, great-grandson of Mountain Wolf's last president and CEO Eli O'Leary, reopened Mountain Wolf BattleMechs on the planet Vendrell in April of 3055. In November of that year, Mountain Wolf delivered the first new Night Hawks to the Federated Commonwealth.
+Capabilities:
+Built for fast-response and raiding duties, the Night Hawk accomplishes both these missions well. It is as fast as the Stinger and the Wasp, but better armed and armored than its lighter cousins. The Night Hawk uses tested and reliable components, making it easy to maintain. To help the Night Hawk survive extended combat, the design team at Mountain Wolf gave the 'Mech maximum armor protection with ProtecTech Light BattleMech armor, a proven and respected product.
+The 'Mech's primary weapons are the Maxell extended-range large laser and the Defiance large laser. These weapons give the Night Hawk great striking power, as well as the ability to deliver devastating damage that most light 'Mechs cannot withstand. Completing the Night Hawk's weapons is a Defiance medium pulse laser.
+Deployment
+The Night Hawk is deployed along the Jade Falcon-Lyran Alliance front, as well as the Alliance's border with the Periphery. However, the Night Hawk has yet to see combat. Mountain Wolf recently announced plans to sell a limited number of Night Hawks to select mercenary units in the next few months.
+Type/Model: |
+Night Hawk NTK-2Q |
+Mass: |
+35 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+58 pts Standard |
+0 |
+3.50 |
+Engine: |
+210 XL |
+12 |
+4.50 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+12 |
+2.00 |
+(Heat Sink Loc: 2 LT, 2 RT) |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+112 pts Standard |
+0 |
+7.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+11 |
+17 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+8 |
+13/13 |
+|
+L/R Side Torso (Rear): |
+|
+3/3 |
+|
+L/R Arm: |
+6 |
+10/10 |
+|
+L/R Leg: |
+8 |
+15/15 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Large Laser |
+CT |
+8 |
+|
+2 |
+5.00 |
+1 ER Large Laser |
+RA |
+12 |
+|
+2 |
+5.00 |
+1 Medium Pulse Laser |
+LA |
+4 |
+|
+1 |
+2.00 |
+TOTALS: |
+|
+24 |
+|
+50 |
+35.00 |
+Crits & Tons Left: |
+|
+|
+|
+28 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,126,625 C-Bills |
+Battle Value 2: |
+997 |
+Cost per BV2: |
+5,142.05 |
+Weapon Value: |
+832 / 832 (Ratio = .83 / .83) |
+Damage Factors:     |
+SRDmg = 19; MRDmg = 10; LRDmg = 3 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 3/1 |
+|
+Damage PB/M/L: 3/2/1,    Overheat: 0 |
+|
+Class: ML,    Point Value: 10 |
+Created with HeavyMetal Pro
+|
+|
+|

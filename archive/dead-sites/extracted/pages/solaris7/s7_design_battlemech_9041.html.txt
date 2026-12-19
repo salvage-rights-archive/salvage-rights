@@ -1,0 +1,229 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9041
+WAYBACK CAPTURE: 20071014093442
+FILE: pages/solaris7/s7_design_battlemech_9041.html
+TITLE: Round-A-Bout RND-01S7GE
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9041
+FRIDAY, SEPTEMBER 28, 2007
+UPDATE: 9/28/2007
+44 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9041]
+|
+Round-A-Bout RND-01S7GE |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+85 Tons |
+Designer: |
+Cowboy |
+Armory: |
+Garrett-Ericson |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE SEPTEMBER 21, 3065 |
+** FOR ISF USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Light 340 |
+20.5T |
+Gyro: |
+Standard |
+4T |
+Walk: |
+4 MP |
+Run: |
+6 [8] MP |
+Jump: |
+4 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+4.5 |
+13.5 |
+Head |
+3 |
+9 |
+Center Torso |
+27 |
+37/10 |
+L/R Torso |
+18 |
+23/7 |
+L/R Arm |
+14 |
+20 |
+L/R Leg |
+18 |
+30 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+LA |
+3 |
+7 |
+1 |
+LB 5-X AC |
+LT |
+5 |
+8 |
+2 |
+Ammo (LB 5-X AC) 20 |
+LT |
+2 |
+2 |
+2 |
+Small Laser |
+LT |
+2 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+LL |
+2 |
+2 |
+2 |
+Medium Pulse Laser |
+CT |
+2 |
+4 |
+1 |
+ER Small Laser |
+H |
+1 |
+0.5 |
+1 |
+Large Pulse Laser |
+RT |
+2 |
+7 |
+1 |
+MASC |
+RT |
+4 |
+4 |
+3 |
+Small Laser |
+RT |
+3 |
+1.5 |
+2 |
+Jump Jets |
+RL |
+2 |
+2 |
+|
+Totals |
+|
+43 |
+39.5 |
+|
+Overview: |
+Seen as Garrett-Ericson's 20 million c-bill blunder the RND-01 is designed to be an all around type of mech. The original concept was from Markus Davenport, who believed that a battlemech should not have enough heat sinks to cover an alpha strike indeed, what was the point in not building up any heat, yet firing all of your weapons.
+" It is unfathomable to make such heat efficient battlemechs, you lot of horrid tenderfoot technicians. I have been on the battlefield and I rather enjoy not being able to fire all of my weapons at the same time without building up heat. I like my maximum damage output to be limited by my prowess at riding cradled in the arms of the monster known as heat ."- Markus Davenport Jul. 3063"
+Incensed our technician team went to work to design the perfect battlemech for Mr. Davenport. A "Round-A-bout" it was termed because it could do "round about half it's damage", at pretty much every range fathomable without building any heat.
+|
+Capabilities: |
+The myriad of weapons on the RND-01S7GE is it's selling point. Garrett-Ericson attempted to give the battlemech a full range of weaponry at pretty much any fathomable range. Of course this battlemech does require some experience in terms of piloting, as it can build dangerous amounts of heat. The design did meet Mr. Davenport's request. It is a design that does not fire all of it's weapons without building a near insane ammount of heat.
+For the saavy mechwarrior though, 20 million c-bills is one of the better prices on the market for this 85 ton monstrosity that can move a whopping 240 meters within 10 seconds, hopefully without blowing out the sensitive gyroscope or locking up the leg actuators.
+The main drawback of the design is the risky light engine. Should the battlemech take too much damage in either torso, as it tries to meat out it's "round-a-bout" destruction. The mech could lose critical engine shielding. Not to mention the added chance of an ammunition explosion in the Left Torso, where the LBX autocannon has it's ammo feed built directly in. Luckily the design which boasts both a ton of cluster ammunition and a ton of slug ammunition for it's LB5X AC, has built in cellular ammunition storage, which should prevent the transfer of exploded ammunition to another critical area of the mech.
+Largely seen as a moot point by our designers due to the fact the loss of the critical engine shielding in that torso would severely damage the battlemech anyway, it was a direct request from the "concept creator"
+At it's longest range ( 690 meters) the battlemech can fire only it's ER.PPC. While there are weapons out there that have a longer range, it was seen as a selling point of the design to focus on energy weapons more than ammunition type weapons, as this battlemech would require as much time as possible to get the job done.
+However when you move in slightly you see the full potential of the design. From 330 to 630 meters the battlemech can fire the ER. PPC and It's LB-5X Autocannon. Ripping tiny shred after tiny shred of armor off it's enemy from a very long distance.
+When you come in closer, is when the true experience of the pilot comes in to play. A pilot worth his salt, who knows how to "ride the heat" can come within 210 meters of a potential enemy and still fire with no threat of overheating by cutting out fire from the ER.PPC and Switching over to the Large Pulse Laser, and LB5X AC. While this is almost half of the battlmechs full damage capacity at this range, Saavy pilots know when to cut off the long range weapons and go for their shorter ranged cousins. Also at this range, the pulse laser technology kicks itself into high gear, with the large pulse laser making it much easier to hit things from the longer end of this targeting spectrum.
+( an interesting side note here, is that at closer just 30 meters closer, the maximum damage is raised to near half it's full damage potential at that range. By eliminating the Large Pulse Laser, and adding the twin, center torso firing, medium lasers in conjunction with the LB5X)
+At a range of 120 meters to 150 meters the battlmech becomes even deadlier as it does reach nearly half of it's potential lethality by continueing to fire it's twin medium pulse lasers, the LB5X and adding on 1 ER. Small laser. Truly and utterly the designers though this would be the mechs most impressive show of power, but they were wrong.
+Further examination of the design shows that Mr. Davenport had given them a gleam of hope, as the round-a-bout shows it's truly deadly nature from 60 to 90 meters away. Here the LB5X does begin to show a bit of strain, and it is most likely in this range that the pilot would want/need to switch to the cluster ammunition, but the full damage out put at this range, while "riding the heat" is impressive, passing the half way mark by quite a bit the full damage capacity of this mech is impressive at this set of ranges.
+Much to the chagrin of the angry Mr. Davenport, who had been happy with the design up until this point, the damage between 30 and 60 meters away was reduced to nearly half through weapons fire, for a heat saavy pilot. However the pilot who enjoys the rough and tumble dangerous lifestyle of "riding the heat" would also enjoy the ability to punch out with both of the battlmechs arms (as that pesky long range ppc stopped firing a long time ago) and potentially crush the skull of the enemy mech it had taken this long to reach.
+All in all the designers of Garrett-Ericson were not thrilled with this design, especially when reports started coming in that pilots were burning themselves alive due to the massive heat build up of not knowing how to sagely "ride the heat" It was about that time.. Sales dried up on this design.
+|
+Configuration / Variants: |
+There are few, if any reports of variations of this design. Seen as too costly to maintain, and too reliant on veteran pilots who know how to manage heat effectively, this design was not seen by any other military force as a design worth modifying. |
+Battle History: |
+During the battle for Lucas Forge, a forested canyon on the planet Zolaria, the RND-01S7GE was instrumental in the loss of the forge for the AFFS. While the enemy forces poured into the forge, a full lance of RND-01S7GE was seen rushing to meet them headlong. Once they entered the canyon , it was set a blaze by a group of FS-9H firestarters. Unable to cope with the heat, and deal any real damage, the whole lance was lost in what is now termed by most who were in the RCT with the Round-A-bout Lance, as the Garrett-Ericson meltdown.
+In the end, very few pieces of the RND-01S7GE's could be found. The AFFS has since stopped using the design in it's standard military, however some smaller units on backwater planets have been cursed with the design.
+|
+Deployment: |
+Originally deployed by the AFFS, it was hoped that the design, though costly would sure up assault lances, and provide a myriad of fighting styles at a myriad of ranges. This hope was shattered as within 2 weeks of the first 100 of these designs being deployed around the Davion front lines, nearly 2/3 of them had cooked their pilots in their cockpit.
+Future orders for this design were put on hold, and the whole line of Round-A-Bouts was put out to pasture.
+An interesting side note: Markus Davenport, died nearly four days after the retirement of his one and only Garrett-Ericson design. In a solaris 7 arena, oddly enough, once there was critical damage to his engine shielding, the effectiveness of "riding the heat" became a moot point, and Markus quickly found himself in a match he could not win against the much more heat efficient, and close range deadly GL-2GE Golem.
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+10/2/2007 |
+|
+It reminds me a bit of the Banshee: a speedy Assault 'Mech with a firepower not worth of it (if the opponent keeps its distance).
+Here the problem comes from the LB5-X, which is in my opinion not a good weapon for such a 'Mech.
+What about exchanging the LB5-X and the Pulse Medium Lasers for two Medium Lasers and a RAC/5?
+Interesting approach. |
+Cowboy |
+0 |
+9/30/2007 |
+|
+I agree heat does hold it back.. It was designed just for that purpose. |
+Toodles |
+0 |
+9/29/2007 |
+|
+while i like the mech, i do worry about heat. what i would do is lose the Large Pulse laser the LBX 5 AC for a 10 or 20. then use the remaining amount of tons left for heat sinks. it is a rather nice mech but heat holds it back. |
+Ironraven |
+0 |
+9/28/2007 |
+|
+I like the mech. Good, versatil weapons fit, but I might have swapped the twin SLs for an SPL and gone with standard or ER MLs rather than the MPL- personal preference.
+If you can't drive this mech without constantly overheating it, you have no damn business touching L2 mechs. |
+TechWarrior |
+4 |
+9/28/2007 |
+|
+Great fluff. Davenport reminds me of my boss, he would love this mech. Me, I would just die using something like this (to trigger happy.) This would be a suicide machine for me.
+I imagine there are people that would use this Mech in a Solaris game, though none of the major players would touch it without major changes. Still it fits the fluff. |
+|

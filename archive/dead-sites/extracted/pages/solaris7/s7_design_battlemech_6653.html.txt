@@ -1,0 +1,243 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6653
+WAYBACK CAPTURE: 20071014040545
+FILE: pages/solaris7/s7_design_battlemech_6653.html
+TITLE: Cheshire Cat CHR-C7
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #6653
+FRIDAY, JULY 21, 2006
+UPDATE: 7/21/2006
+150 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6653]
+|
+Cheshire Cat CHR-C7 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+45 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JULY 14, 3067 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 240 |
+11.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Standard Heat Sinks: |
+11 |
+1T |
+|
+9 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Ferro-Fibrous |
+Tons |
+4.5 |
+7.5 |
+Head |
+3 |
+9 |
+Center Torso |
+14 |
+21/6 |
+L/R Torso |
+11 |
+16/4 |
+L/R Arm |
+7 |
+14 |
+L/R Leg |
+11 |
+15 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+1 |
+Small Laser |
+RT |
+1 |
+0.5 |
+1 |
+Small Laser |
+LT |
+1 |
+0.5 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Medium Laser |
+H |
+1 |
+1 |
+1 |
+ECM Suite |
+RT |
+2 |
+1.5 |
+1 |
+Active Probe |
+LT |
+2 |
+1.5 |
+1 |
+Heat Sink |
+RT |
+1 |
+1 |
+1 |
+Heat Sink |
+LT |
+1 |
+1 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+1 |
+Jump Jet |
+CT |
+1 |
+0.5 |
+|
+Totals |
+|
+18 |
+14.5 |
+|
+Overview: |
+The scrap at the end of the yard did not look very promising. There were pieces of a Dragon, twisted together with what I can only imagine once resembled a Jenner. Only time would tell what might be further underneath.
+The records showed this as the "winnings" from various competitions that Gaunt Wolf Stables had participated in through the last couple of months... the "winnings" that were too torn up to be rebuilt. Senior Engineer Randolf Gomes has designated these to be cut up for scrap. Now it was my problem. I needed to find something in here to impress the senior engineer, and piece together a ride for the Stable Owner's niece.
+Great. Just what I needed. My first project for "Big Jack" would be to build an Arena 'Mech for some Prissy Princess, just out of the academy. I mean... who gets a custom 'Mech from their uncle? I shook my head.
+"Is there a problem, Journeyman?" Senior Engineer Randolf Gomes glared down at me with a glassy eye.
+"No sir," I quickly answered. "This is just..." I took another look back at the heap of scrap metal, "... grand."
+"Right then," he nodded. "Get to work. We aren't payin' ya to stand around and gape." He turned and limped away with his slow mechanical gate.
+To the side were piles, which might have been considered "organized", of weapons and equipment. Lasers were separated from Auto Cannons and Missile Racks were set off in a third pile. They were all neatly stacked, but if I wanted to get anything, I would have to get the Heavy Mover and dig it out myself. First, though, I would need to know what kind of chassis I was working with.
+The Jenner had been chewed up pretty bad, but the engine looked salvageable. Unfortunately there was little left of the inside of the Dragon. It looked like it had been cored from behind. Under the two obvious choices, was a Medium skeleton. The Myomers looked viable, but the Structure, itself was questionable. It was, unfortunately, the best I had to work with.
+It was an old Chameleon Trainer 'Mech. The Actuators were all there, but the insides were a patchwork of years of abuse and repair. Memories of better days were long lost on this hulk.
+I checked out the cockpit. The sour stench of stale sweat assaulted me, as I popped the hatch. I would have to replace lunch later. The controls looked pretty standard, and if the electronics hadn't been tampered with too much, it would serve well for nearly any weapons layout I eventually pieced together.
+The old Chameleon's chassis was not as structurally sound, as I had hoped, and without the original engine, the Jenner's would have to do. Unfortunately, THIS had also seen better days. I had to shoehorn it into the skeletal frame by shaving off a Half Ton of the shielding. Fortunately, the cables were all pretty standard, so it wasn't too long before I was testing out the myomers and cockpit systems.
+It only took about most of the day. It didn't look pretty, but if I could get the Gyro properly aligned, I was pretty sure that I would be able to walk this out of its cradle without too much more work.
+If there was one thing that increased survivability in the Arenas, it was maneuverability. She would want to be able to jump. Unfortunately, the original Jets were not present. Digging through the piles, I found a number of Chilton 460s from an old Quickdraw. I would have to see if I could get them to work on this lighter design.
+That would have to wait for another day.
+I retired for the night, confident that I would have the 'Mech walking by the next day. The weapons would be next, with the Jump Jets and Armor sometime by the end of the week.
+It took most of the next day to get the Gyro properly aligned. The 'Mech was moving, but in order to get it up to speeds resembling the original Chameleon stats, I had to overrate the poor Jenner's Engine. When I got the 'Mech up to speed, heat began pouring out of the Engine. Shaving the Engine Shielding, along with overrating the Engine was taxing Heat Sinks. After the minor maneuverability test the structure showed signs of stress. I would have to reinforce the entire frame. The Weapons and Armor would have to wait for another time.
+Digging through the piles, I separated some extra Heat Sinks with a "surprise inside".
+A brand-spankin'-new electronics suite somehow had made it to the bottom of the pile of "Miscellaneous Equipment". I quickly claimed the ECM and Probe systems and had them secured under a tarp by the Chameleon before anyone else noticed them.
+The second thing that increased survivability in the arenas was to see, but not be seen. I could not believe this. This might just work out, after all.
+The next day, the old Chameleon chassis was looking fit, although the frame was not going to be able to support a full load. The power conduits for the old Medium Lasers were shot, but the rest of the electronics were good. Of its original equipment, the Large Laser and a pair of Smalls were all that remained.
+I wired in the Electronics Suite, and still had room to include a couple of Medium Lasers, to support the Large. The Ferro-Fibrous plates covered the 'Mech and helped to reinforce the structure better than I had planned.
+On the last day, I strapped three of the massive Jets from the old Quickdraw onto the Chameleon's back. It wasn't pretty. To keep the stress on the frame to a minimum, I had to restrict the Jump to 150 meters. They worked, but the landing still rattled your teeth.
+The final maneuvering trials proved that the 'Mech was viable, even with the light load. All in all, it came in 5 Tons underweight. This helped with the Engine problem, though, because with the lighter load, I was able to down-rate the engine, and keep the same performance. The Heat Spikes nearly disappeared.
+It was a solid, well-balanced design to be somebody's first 'Mech.
+It wasn't flashy, and didn't carry a bunch of fancy advanced tech, but it should do well in the Class C "beginner" matches. With luck, the young Kailynn Jaeger might even make it into the Class B tourneys before she needed to upgrade.
+|
+Capabilities: |
+Senior Engineer Randolf Gomes stood beside me, chewing his cigar. "So, tell me about 'er."
+I beamed him a smile. "Well, sir, I started with the Chameleon chassis from the pile over there..."
+"Just the basics, boy. How many more years you think I got in me?"
+I nodded. "Right. Just the basics." I quickly reorganized my thoughts and continued. "Well, it's not quite as fast, but it still Jumps. The weapons load out is very similar to the original, although it's missing its anti-infantry Machine Guns. The Armor coverage is better all around, and the Heat Dissipation capabilities are superior to the Standard model."
+"You took the Machine Guns out?"
+"No, Sir, they were not there, to begin with."
+"... but you didn't replace them, either."
+"No, Sir. It is in my opinion, that Ammunition in your opponent's 'Mech is your best weapon. It is there, only to explode. Even with CASE, the pilot takes a nasty feedback jolt. I was not willing to risk Kailynn Jaeger's safety, on her first ride."
+Senior Engineer Randolf Gomes considered me, with a glassy eye, and then checked his data reader. "Looks like you're a might underweight."
+"It was necessary, Sir. The frame had seen better days, and the engine isn't quite up to handling the full 50 Tons."
+"No Hatchet? Just a bunch of Lasers? What's the crowd supposed to watch?"
+"With all due respect, Sir, you said this was going to be the Prissy Lit... that this was going to be Kailynn Jaeger's first 'Mech. I wanted to give her something reliable... something she would be familiar with. A Hatchet would only encourage her to get in too close, where moments are measured in the fraction of a second." I shook my head. "I felt it would be better to keep her at a distance, where she would have more time to react, and a better chance at recovering from a mistake." I smiled, as I pointed up to the 'Mech's massive Hands. "... and if she really wants to bash somebody over the head, the Arms have been reinforced to handle the blows."
+His disapproving glare burned into me. "You still haven't answered my question. What's going to draw the crowd to watch a boring 'Mech, like this?"
+"Sir. Better than half of the Class C Arenas, and most of the Class A and B Arenas have some sort of Terrain, to keep the battles in tight. With the advanced electronics, installed, this 'Mech nearly phases right off of your sensors, if it's not directly within line-of-sight. Think of the suspense of the hunt, instead of a flashy kill, when you think of this 'Mech.
+"The old, 'cat-n-mouse'." He made a few notes. "So, what ya gonna call it?"
+"Sir?"
+"The 'Mech. It's gotta have a name."
+I was stunned. It took me a moment to recover, but then the perfect name came to mind. "Cheshire Cat, Sir."
+He nodded. "Right, then." He turned and began walking away. His slow, mechanical, gate stopped beside the ruined Griffin. He addressed me, without turning. "It seems that Jordan's Griffin has put him in the hospital for a couple of days, when his ammo-bin took a hit. See what you can do with the half of the 'Mech that's left, here."
+|
+Deployment: |
+The Cheshire Cat is a unique 'Mech, pieced together from scrap to be Kailynn Jaeger's first 'Mech. She is the niece of Caleb Justusson, owner of Gaunt Wolf stables on Solaris VII. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+5 |
+8/3/2006 |
+|
+The Cheshire Cat? Really in line with the fluff.
+Interesting 'Mech with a background to it. It is for sure not a killer but the potential for "phasing" out is really nice when facing "old" 'Mechs.
+I can imagine an updated version with Stealth Armor (and the needed DHS). |
+Gauntlet |
+5 |
+7/21/2006 |
+|
+Great work Lonely! Love the fluff, and the idea is great. You are 1.5 tons underweight according to HMP, which I'd have to say is just fine. It's a versatile machine, which will make a good hunter/seeker in the arenas. Great job! |
+Warhawk |
+5 |
+7/21/2006 |
+|
+Nice bit of fluff. I thoroughly enjoyed reading it. The 'Mech is interesting also.
+Gauntlet's going to have a tough time running all of these baddies in combat.
+Nice work. |
+|

@@ -1,0 +1,96 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=17945
+WAYBACK CAPTURE: 20130202091222
+FILE: pages/solaris7/s7_design_battlemech_17945.html
+TITLE: Black Hawk Little Mac
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #17945
+SATURDAY, JANUARY 26, 2013
+75 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=17945 ]
+Black Hawk Little Mac
+Level: Custom Level 2 / 3060
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 50 Tons
+Designer: Apo
+Armory: Apex LTD
+Black Hawk Little Mac
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3070 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 300 Light Fusion Engine |
+Cruising Speed: | 64.8 km/h |
+Maximum Speed: | 97.2 km/h (118.8 km/h) |
+Jump Jets: | Unknown |
+Jump Capacity: | 180 meters |
+Armor: | Unknown Light Ferro-Fibrous |
+Armament: |
+1 Light PPC |
+2 Medium Pulse Lasers |
+4 Medium Lasers |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+This Black Hawk remake attempts to make a more rounted unit.
+It mounts a light PPC to give it some long range firepower. As well as 6 medium lasers (two of which are pulse) still give it some up close nasty.
+The interesting parts of the desing are that in mounts tripple strength myomer which gives the unit the punching power of an Atlas. However it is not just limited to point blank fisticufs, it's lasert systems are tied into a targeting computer which allows it to use finess and target weak sections of enemy mechs.
+The Little Mac got it's name after a model of this unit struck an assault class mech to the head with a punch and knocked the pilot out cold. (The pilot survived the assault)
+Technology Base: | Inner Sphere | 50.00 tons |
+Chassis Config: | Biped | Cost: | 9,321,000 C-Bills |
+BV2: | 1,851 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 2.50 |
+Internal Locations: 1 HD, 2 CT, 5 RT, 3 LA, 1 LL, 2 RL |
+Engine: | 300 | Light Fusion Engine | 14.50 |
+Walking MP: | 6 |
+Running MP: | 9 (11) |
+Jumping MP: | 6 Standard |
+Jump Jet Locations: 3 LT, 3 RT | 3.00 |
+Heat Sinks: | 10 (20) - Double (10 in engine) | 0.00 |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA |
+TSM Locations: 1 RT, 1 LA, 4 RA |
+Armor: | 169 points - Light Ferro-Fibrous | 10.00 |
+Armor Locations: 3 LT, 2 LA, 1 RA, 1 LL |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 16 | 24 |
+Center Torso (rear): | | 8 |
+R/L Torso: | 12 | 17 |
+R/L Torso (rear): | | 7 |
+R/L Arm: | 8 | 16 |
+R/L Leg: | 12 | 24 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+4 Medium Lasers | RA | 12 | 4 | 4.00 |
+Light PPC | LA | 5 | 2 | 3.00 |
+Medium Pulse Laser | RT | 4 | 1 | 2.00 |
+Medium Pulse Laser | LT | 4 | 1 | 2.00 |
+Targeting Computer | LT | -- | 3 | 3.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 6 | Points: 19 |
+6j | 4 | 4 | 1 | 0 | 2 | 0 | Structure: 3 | |
+Special Abilities: TSM, ENE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+1/27/2013
+Donteras
+So, you're trying to make the Black Hawk more rounded by making it an Inner Sphere battlemech?
+I've noticed that it's faster than its clan counterpart.
+For a version that is closer to its clan counterpart (except for having a standard engine), check out the Skoll:
+http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=12659
+and
+http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=13595
+1/27/2013
+Apo
+@DONTERAS
+If you hunt around really hard you can actually find some original fasa clan mech sheets that had the black hawk at 6/9 and some other changes to other designs. They they realized they were too powerful and weakened some mechs.
+If you look at the nova, its kinda slow, and has very short range weapons, usually a bad combo. Also with the targeting computer and pulse lasers I think this mech can be much more effective against faster targets.

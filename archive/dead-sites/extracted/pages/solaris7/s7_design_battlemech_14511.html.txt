@@ -1,0 +1,239 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=14511
+WAYBACK CAPTURE: 20101014221946
+FILE: pages/solaris7/s7_design_battlemech_14511.html
+TITLE: Banamadr BNR-1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14511
+SUNDAY, OCTOBER 10, 2010
+154 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14511 ]
+Banamadr BNR-1
+Level: Custom Level 1 / 3039
+Era [Rules]: Age of War/Star League [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 75 Tons
+Designer: Einherjar
+Armory: Jrn Rekkr Vigavinna
+Banamaðr BNR-1
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3043 |
+Extinct By: |
+2865 |
+Chassis: |
+BAN 1 Standard |
+Power Plant: |
+Vlar 300 Fusion Engine |
+Cruising Speed: |
+43.0 km/h |
+Maximum Speed: |
+64.5 km/h |
+Jump Jets: |
+Rawlings 55 |
+Jump Capacity: |
+120 meters |
+Armor: |
+Duralex Heavy Standard Armor |
+Armament: |
+1 Coventry Starfire LRM-15 |
+2 JRBW Longsword Large Lasers |
+4 JRBW Shortsword Medium Lasers |
+Manufacturer: |
+Járn Rekkr Vigavinna |
+Primary Factory: |
+All Dawn |
+Communications System: |
+Angst Clear Channel 3G |
+Targeting and Tracking System: |
+Angst Clear View Multitask |
+Overview
+Einar Fjaralsson, Chief Engineer of Járn Rekkr Vigavinna, began designing the Banamaðr BattleMech during his first year as an engineering student. He would continue developing the design throughout his tenure at university. Though forced to address numerous issues, and to correct various inexperienced misconceptions, nevertheless he approached his goal doggedly. Even after he completed his course studies and had graduated, the Banamaðr continued to evolve as Einar sought to develop a machine that epitomized two simple and very important concepts: flexibility and staying power.
+A child born in the Lyran Commonwealth and raised in the Federated Commonwealth, Einar grew up adoring Heavy and Assault classed BattleMechs. Seeking always to stamp his mark on the world of BattleMech design, Einar studied the machines obsessively, and had learned that many of the mighty machines were often overly specialized and incapable of operating in certain theaters. In addition, a broad selection of the BattleMechs employed by the LCAF and AFFC were able to weather no more than a small handful of exchanges before sustaining serious damage.  The Mechwarriors would then be forced to withdraw their beloved ‘Mechs or risk loosing them to battlefield destruction.
+With the Banamaðr , Einar sought to develop a machine capable of operating in any terrain, and fill any role its unit required. Simultaneously, with the Banamaðr , he attempted to design a machine that was able to carry the fight to its enemies regardless of severe battle damage. |
+Capabilities
+The Banamaðr was designed to survive prolonged engagements while concurrently operating as a “jack-of-all-trades” machine. To accomplish this goal the BattleMech needed to have thick armor, versatile weapons, and adequate mobility.
+The first issue addressed in the Banamaðr ’s evolution was its mobility. A comparative analysis of the cruising and maximum ground speeds of the BattleMech’s most frequently utilized by the AFFC found a mean average of 46.6 and 64.9 kph respectively. Of special note however, was a marked absence of jump capable machines in the 70-75 ton range. Seeking to take advantage of what Einar perceived as a tremendous weakness in the higher end of the Heavy class of BattleMechs, Einar elected that the Banamaðr would not only be maximized at seventy-five tons, but would also be equipped with jump jets.
+The decision to incorporate jump jets as a key design component would color the rest of Einar’s design process. Though a tremendous asset and oft-used ace in the hole by many a Mechwarrior, the proper utilization of jump jets on a BattleMech was no simple task. BattleMechs are designed to walk, and run, not fly. As such, though attaining lift is easily enough achieved, landing a very non-aerodynamic machine massing in excess of seventy tons was an entirely different matter. Even if a pilot became sufficiently skilled with his machine to safely execute the maneuver as a matter of course, the strain on a BattleMech’s inner workings was great, especially on the machine’s knees. The added stress became a concern for the Technicians assigned to a jump capable ‘Mech, since they were often forced to change out the varied components of a BattleMech’s leg assembly twice as frequently as a non-jump capable ‘Mech. This caused for added upkeep costs and excess down time as a machine was repaired.
+In an effort to alleviate such concerns, Einar theorized a wide variety of BattleMech leg assemblies. It would take nearly four years until he would finalize it, but once he had finished, the Banamaðr ’s leg design would become a trade-mark of not only Einar Fjalarsson, but of the company he would later create.
+Based upon the skeletal structure of the Terran Red Kangaroo, Einar developed a leg construction that utilized two high-capacity “knee” actuators. When combined with the raw strength of the myomer muscles that operated a BattleMech’s limbs, Einar’s “double-knee” design actually reduced the landing stress of a jump by 47% in comparison to more convention “humanoid” single knee designs.
+While finalization of the Banamaðr leg assembly took nearly four years, Einar did not fixate upon that one design parameter. As he modified and tweaked the structure of the Banamaðr ’s legs, Einar considered the weaponry and associated equipment for the ‘Mech. As an engineering student at Defiance Industries’ Hesperus II facility, Einar was given access to a multitude of technologies applicable to BattleMech construction. Once such technology, plumbed from the depths of the Helm memory core was that of double-capacity heat exchangers. Viewed by many, Einar included, as the greatest of any lostech contained within the core, the double-strength heat sinks were of particular interest when applied to the Banamaðr ’s development.
+Ask any field commander what he would do to give his machines and edge in long-term deployments, or what type of weapon load out would make for the best multi-purpose ‘Mech, and he’d tell you to slap energy weapons onto his machines, or give him one that was energy weapon dependent. The benefits of their use were easily evident, energy weapons never needed to be loaded, they didn’t explode when struck by opposing weaponry, and they massed far less and occupied less space than more contemporary weapons.
+The primary downside of an energy weapon dependent machine, was the vast amount of heat such a ‘Mech would produce; heat that was extremely, sometimes cripplingly, difficult to dissipate. To compensate, an energy reliant ‘Mech would be forced to mount a greater number of heat exchange units than machines using alternative weapons. The use of double-strength heat sinks however, tremendously augmented the efficiency of energy weapon dependent BattleMechs by virtue of their very nature: they dissipated more heat, while filling less mass than their equivalent older, more widely used standard units. Einar determined that he would incorporate this relatively inexpensive, yet revolutionary technology in the Banamaðr , and would develop the BattleMech’s weapon platform accordingly.
+Before selection of weapons took place, Einar carefully examined the applied utilization of the Banamaðr ’s most basic defense: armor. Few BattleMechs in the same weight class actually carried as much armor as their chassis would allow. To Einar, this seemed to be a flaw that could be exploited by his own design. As a machine meant to have staying power on the battlefield, it was a forgone conclusion that the Banamaðr would be thick skinned. This theory would undergo some negotiation however, as Einar worked out the weaponry the ‘Mech would carry, with the end result a “near” maximization of armor at 93%. The remaining 7% was a concession to tonnage allocated to heat exchange, a fair trade in Einar’s mind.
+Weapon selection for the Banamaðr was difficult, as there were a multitude of different weapons Einar could have chosen which would provide the 'Mech with the flexibility he sought to achieve. Ultimately, the Banamaðr 's weapons list would be comprised of a Járn Rekkr Beam Weapons Longsword large laser and Shortsword medium laser combination in each arm (see below for original production equivalent). The Banamaðr would also be equipped with two more Shortsword medium lasers and a Coventry Starfire LRM-15 long-range missile launcher in its chest. Utilizing range-bracketed firing techniques, the heat produced by the 'Mech's multitude of energy weapons could be effectively managed, while simultaneously providing the machine with a stable consistent rate of fire. In addition, the two tons of LRM ammunition would allow the Banamaðr to sustain a fire-support role for a respectable period of time for a machine primarily equipped with beam weaponry. It was Einar's belief that use of so many beam weapons would provide the Banamaðr the battlefield flexibility to operate in any theater, while maintaining a heavy combat role.
+As the first BattleMech produced by Járn Rekkr Vigavinna, production of the Banamaðr contained several hurdles, the most difficult to overcome were the logistical issues pertaining to component procurement out in the Rim worlds. Many of the companies that produced key components were hundreds of light years away. As with companies throughout time, buying in bulk became a very wise idea indeed.
+Seeking to eliminate as many import costs as possible, Einar bought components from vendors wholly within the Lyran half of the Federated Commonwealth. The Donal PPC's for other designs, and the Nightwind large lasers, as well as the Intek medium lasers were purchased from Blue Shot Weapons on Loxley. The Coventry LRM-15 was imported from Coventry. Components such as the Angst Clear Channel 3G communications suite and Angst Clear View Multitask targeting and tracking system were originally developed for use in the Goliath assault 'Mech design, and were rarely utilized by Defiance Industries. These were sold to Járn Rekkr Vigavinna at a greatly discounted bulk rate, and were therefore used in all designs fielded by JRV following the purchase. Duralex Heavy armor for the Banamaðr was imported from Hesperus II in conjunction with the 'Mech's Rawlings 55 jump-jets, in addition to the communications and targeting equipment. All these cost-savings equated to a an affordable design without additional back-end costs being forced onto JRV's consumers. |
+Battle History
+Though an older design the Banamaðr has seen battle against the Clans, the forces of both the AFFC and LAAF, the Word of Blake, and a wide variety of pirates. In all the confrontations in which it has served, the Banamaðr has been a steadfast and reliable member of its assigned fighting force, thanks primarily to its rugged design and battlefield flexibility.
+The most recent combat within the Rim Worlds Republic against a massive pirate invasion showcased not only the Banamaðr 's strengths, but also its weaknesses, such as a lack of ground speed against more modern designs, and the lack of CASE for the LRM ammunition. Fortunately, these issues had already been addressed with later models of the Banamaðr , which were simply unavailable during the invasion due to destruction at the hands of the Word of Blake during the occupation of All Dawn during the Jihad.
+Deployment
+Originally intended to operate as a heavy combat BattleMech, the Banamaðr has been used as such, and other roles, by every unit to field it. As a flexible unit, amongst the Lyran Commonwealth/Alliance, the Banamaðr is most frequently seen within the Lyran Regular units due to their “unorthodox” tactics and need for reliable machines that can be re-purposed rapidly short to zero notice.
+Known Variants
+There have been no variants produced by JRV for the Banamaðr . Einar Fjalarsson and JRV have developed new models that utilize Endo-Steel structuring, which has eliminated feasible variants, since the replacement of the 'bones' of the 'Mech classify it as a wholly different model.
+Notable 'Mechs and Mechwarriors
+The most famous individual Banamaðr is unquestionably Vidar , the first Banamaðr production model. Also the first Banamaðr to enter combat, Vidar belongs to now retired Solaris VII Champion, Hauptmann Xavier Jaeger, and was a gift to Jaeger after winning six consecutive matches on Solaris VII with the machine. Though he went on to win many more matches, upon winning his sixth match, Einar Fjalarsson awarded Vidar to Jaeger as gift to the formerly dispossessed Mechwarrior for holding true to his word and making the unknown 'Mech design famous in the arenas, kick-starting the success of Járn Rekkr Vigavinna. |
+Technology Base: |
+Inner Sphere |
+75.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+7,145,750 C-Bills |
+BV2: |
+1,724 |
+Tech Rating/Era Availability: |
+E/X-E-D |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+7.50 |
+Engine: |
+300 |
+Fusion Engine |
+19.00 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 2 LT, 2 RT |
+4.00 |
+Heat Sinks: |
+12 (24) - Double (12 in engine) |
+2.00 |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+216 points - Standard Armor |
+13.50 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+23 |
+34 |
+Center Torso (rear): |
+|
+9 |
+R/L Torso: |
+16 |
+24 |
+R/L Torso (rear): |
+|
+8 |
+R/L Arm: |
+12 |
+22 |
+R/L Leg: |
+16 |
+28 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Large Laser |
+RA |
+8 |
+2 |
+5.00 |
+Medium Laser |
+RA |
+3 |
+1 |
+1.00 |
+Large Laser |
+LA |
+8 |
+2 |
+5.00 |
+Medium Laser |
+LA |
+3 |
+1 |
+1.00 |
+LRM-15 |
+RT |
+5 |
+3 |
+7.00 |
+2 Medium Lasers |
+LT |
+6 |
+2 |
+2.00 |
+@LRM-15 (16) |
+RT |
+-- |
+2 |
+2.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 17 |
+4j |
+3 |
+4 |
+0 |
+0 |
+3 |
+1 |
+Structure: 6 |
+|
+Special Abilities: SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+10/12/2010
+5   MajorTom
+Fantastic design, and great work as usual!
+10/12/2010
+Ice Hellion
+A really interesting 'Mech with some good fluff (the part about the legs is great).
+I think this is a rather flexible 'Mech but for a Solaris VII 'Mech, I would have gone for SRM systems.
+Good job.
+10/12/2010
+Ice_Lion
+Just add Endo-steel and you will have the tonnage for +2DHS, +1 CASE, and either +1 Art IV FCS or +1ton armor.
+10/12/2010
+Warlock
+Nice mech and great fluff.
+That being said i would drop the LRM15 for a LRM10 and add two more heatsinks, that this mech so badly needs.
+10/11/2010
+5   Warhawk
+Fluff as always was a great read. Loved the custom image as well.
+Nice work.
+10/11/2010
+5   Lycaon
+Really good work, and a good read to boot. Really has a Marauder meets T-bolt/Catapult feel to it. The only small issue I could conceivably make would be the lack of CASE for the LRM ammo.
+10/10/2010
+5   Tigershark
+Great fluff and a straigt forward and reliable mech.
+Design Updated on 10/10/2010 8:08:24 PM

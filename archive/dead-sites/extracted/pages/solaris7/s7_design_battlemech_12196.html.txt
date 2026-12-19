@@ -1,0 +1,109 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=12196
+WAYBACK CAPTURE: 20090905002306
+FILE: pages/solaris7/s7_design_battlemech_12196.html
+TITLE: Ettin ET-T1N
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #12196
+FRIDAY, AUGUST 28, 2009
+103 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=12196 ]
+Ettin ET-T1N
+Level: Custom Level 3 / 3075
+Technology: Inner Sphere  Biped
+Tonnage: 70 Tons
+Designer: Feor
+Armory: Hellion Highlander's Tactical Dossier
+Ettin ET-T1N
+Rules Level: | Experimental Tech |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3070 |
+Earliest Production Year: | 3058 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 280 Fusion Engine |
+Cruising Speed: | 43.0 km/h |
+Maximum Speed: | 64.5 km/h |
+Jump Jets: | Unknown |
+Jump Capacity: | 120 meters |
+Armor: | Unknown Standard |
+Armament: |
+1 ER PPC |
+1 ER Medium Laser |
+1 MRM-10 |
+2 Small Lasers |
+1 C3 Computer (Master) |
+1 Guardian ECM Suite |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+When Earthwerks unveiled the new Thunderbolt in the mid
+3060s, many firms which had in the past produced the
+design lept at the chance to put the ancient mech back
+into production using the new base design specs.
+Norse Battlemech Works of Marduk in the Draconis
+Combine was one of these producers. Licensing the
+design they pushed the Thunderbolt 9S into production
+immediatly while developing their own variant of the mech
+using the latest in technology. However, by the time they
+had completed the redesign, the mech was different
+enough that a new designation was deemed appropriate.
+Named for an ancient mythilogical two-headed monster
+the Ettin was devised as a commadn mech. Carrying a C3
+master computer,and a command console in a unique side-
+by-side cockpit assembly.
+Technology Base: | Inner Sphere | 70 tons |
+Chassis Config: | Biped | Cost: | 10,249,823 C-Bills |
+BV2: | 1,519 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 3.5 |
+Internal Locations: 5 LA, 5 RA, 2 LL, 2 RL |
+Engine: | 280 | Fusion Engine | 16.0 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 4 Standard |
+Jump Jet Locations: 2 CT, 1 LT, 1 RT | 4.0 |
+Heat Sinks: | 15 (30) - Double (11 in engine) | 5.0 |
+Heat Sink Locations: 6 LT, 6 RT |
+Gyro: | Standard | 3.0 |
+Cockpit: | Standard | 3.0 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: | 208 points - Standard | 13.0 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 22 | 32 |
+Center Torso (rear): | | 9 |
+R/L Torso: | 15 | 22 |
+R/L Torso (rear): | | 8 |
+R/L Arm: | 11 | 22 |
+R/L Leg: | 15 | 27 |
+Weapons and Ammo | Location | Criticals | Tonnage |
+Command Console | HD | 1 | 3.0 |
+C3 Computer (Master) | RT | 5 | 5.0 |
+Small Laser | LT | 1 | 0.5 |
+Small Laser | LT | 1 | 0.5 |
+Guardian ECM Suite | LT | 2 | 1.5 |
+ER Medium Laser | LT | 1 | 1.0 |
+ER PPC | RA | 3 | 7.0 |
+MRM-10 | LA | 2 | 3.0 |
+@MRM-10 (24) | LA | 1 | 1.0 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+8/31/2009
+Ice Hellion
+A solid Command 'Mech with a good punch/mobility.
+The use of ER Medium Lasers is a good one to allow this 'Mech to project as much firepower from afar as possible (who would want to lose a command 'Mech?).
+8/29/2009
+jadedtoxicpixie
+Very solid design IMO, difficult to kill, agile c3 Lance Master with good ranged and close in punch AND a command console!
+Would sort of echo Ice_Lion re:swapping the SL/MLasers, though I'd be tempted by two standard MLs. That said I guess it's three weapons to keep in with the original picture.
+Fluff is a bit terse, but the design is good.
+8/29/2009
+4   Ice_Lion
+Solid design, though I'd recommend swapping the ER Med for a standard Med Laser and upgrading the two small lasers to ER versions, heat remains same, which seems perfectly balanced.
+@jade: I looked at the picture and coundnt augure against a triple set of lasers either. I'm not fan of IS ER Med lasers, but ER smalls work.

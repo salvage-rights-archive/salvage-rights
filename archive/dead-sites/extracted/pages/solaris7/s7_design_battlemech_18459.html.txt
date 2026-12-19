@@ -1,0 +1,227 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18459
+WAYBACK CAPTURE: 20131208073145
+FILE: pages/solaris7/s7_design_battlemech_18459.html
+TITLE: Hello Kitty HLK-T4
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18459
+MONDAY, JULY 15, 2013
+238 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18459 ]
+Hello Kitty HLK-T4
+Level: Custom Level 1 / 2750
+Era [Rules]: Age of War/Star League [Introductory]
+Technology: Inner Sphere  Biped
+Tonnage: 100 Tons
+Designer: Lonely Coyote
+Armory: The Making Company
+Faction Availability
+Hello Kitty HLK-T4
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+2750 |
+Extinct By: |
+Never |
+Chassis: |
+Unknown Standard |
+Power Plant: |
+Unknown 300 Fusion Engine |
+Cruising Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Unknown Standard Armor |
+Armament: |
+3 Large Lasers |
+9 Medium Lasers |
+12 Small Lasers |
+Manufacturer: |
+Unknown |
+Primary Factory: |
+Unknown |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+Nuts and Bolts Assault
+Technology Base: |
+Inner Sphere |
+100.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+9,446,000 C-Bills |
+BV2: |
+2,022 |
+Tech Rating/Era Availability: |
+D/C-E-D |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+10.00 |
+Engine: |
+300 |
+Fusion Engine |
+19.00 |
+Walking MP: |
+3 |
+Running MP: |
+5 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+26 - Single (12 in engine) |
+16.00 |
+Heat Sink Locations: 5 LT, 5 RT, 2 LL, 2 RL |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+304 points - Standard Armor |
+19.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+31 |
+48 |
+Center Torso (rear): |
+|
+13 |
+R/L Torso: |
+21 |
+31 |
+R/L Torso (rear): |
+|
+11 |
+R/L Arm: |
+17 |
+34 |
+R/L Leg: |
+21 |
+41 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+4 Medium Lasers |
+RA |
+12 |
+4 |
+4.00 |
+2 Small Lasers |
+RA |
+2 |
+2 |
+1.00 |
+4 Medium Lasers |
+LA |
+12 |
+4 |
+4.00 |
+2 Small Lasers |
+LA |
+2 |
+2 |
+1.00 |
+Large Laser |
+RT |
+8 |
+2 |
+5.00 |
+4 Small Lasers |
+RT |
+4 |
+4 |
+2.00 |
+Large Laser |
+LT |
+8 |
+2 |
+5.00 |
+4 Small Lasers |
+LT |
+4 |
+4 |
+2.00 |
+Large Laser |
+CT |
+8 |
+2 |
+5.00 |
+Medium Laser |
+HD |
+3 |
+1 |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 10 |
+Points: 20 |
+3 |
+5 |
+3 |
+0 |
+0 |
+4 |
+3 |
+Structure: 8 |
+|
+Special Abilities: ENE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+7/20/2013
+Gecarcinus
+D'aaw, it looks like it wants to run up and hug me to death! :D
+I'm not usually a fan of melee-focused 'mechs, but this is one of the exceptions. It looks very user-friendly: straitforward, simple & clean, so it's easy to figure out how to use it.
+Just for aesthetic reasons, I'd downgrade to flip-arms: no jets, no hands, just the largest battlemech frame piled high with [all 3 sizes of] one weapon type, armor and heat sinks. (hands being for the "high-tech" upgrade that uses such fancy things as Jump Jets, hand actuators, PPC and Flamers)
+7/18/2013
+jadedtoxicpixie
+"A 'Mech built out of Lasers"
+No kidding :S I can see the Cains' getting good use of this up close and personal. It hole punches, it's a zombie, up close it dices and it slices.
+Not perhaps what I'd want on the open field but up close it's a real nightmare :)
+7/18/2013
+4   boomboom517
+you know what this mech need an xl engin and double heat sinks perhaps as a comstar varient
+7/15/2013
+Cypher Himura
+Very interesting choice, although I feel bad for your targeting computer, dealing with data from so many weapons.
+7/15/2013
+Headhunter
+The only thing melting faster than the enemies armor and your heat sinks will be the poor targeting computer on this thing! "Lords of Light!" as Thundar used to say.
+7/15/2013
+Lonely Coyote
+The original concept for this 'Mech was put into place in preparation as the Assault entry for the last Nuts and Bolts, that unfortunately didn't make it that far.
+"A 'Mech built out of Lasers"
+enjoy! :)

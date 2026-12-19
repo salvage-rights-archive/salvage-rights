@@ -1,0 +1,231 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8725
+WAYBACK CAPTURE: 20071011152004
+FILE: pages/solaris7/s7_design_battlemech_8725.html
+TITLE: Tundra TND-5R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8725
+FRIDAY, JULY 27, 2007
+35 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8725]
+|
+Tundra TND-5R |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE FEBRUARY 2, 3050 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+TND-5R TUNDRA
+Chassis: Earthwerk TDR
+Power Plant: VOX 300 XL
+Cruising Speed: 43
+Maximum Speed: 64.5
+Jump Jets: Lexington Lifters
+Jump Capacity: 120 meters
+Armor: Durallex Heavy with CASE
+Armament:
+1 Defiance B4M Medium Laser
+2 Sutel Precision Line Small Pulse Lasers
+1 Defiance 1001 ER PPC
+1 Stonewall XX LB 10-X AC
+3 Sutel Precision Line Medium Pulse Lasers
+Manufacturer: Robinson Standard BattleWorks
+Primary Factory: Robinson
+Communications System: Dalban Commline with Guardian ECM Suite
+Targeting and Tracking System: Dalban Urban
+Overview:
+The Tundra had proven to be a successful BattleMech on the fields
+of conflict the Inner Sphere had to offer. It had also proven to be a
+lucrative profit point for the young armory known as TEAM. Dr.
+Wallace-Stones colleagues at the NAIS had begun unlocking secrets
+from the Gray Death Core in the late 3040's and he was privy to some
+of the information - he was part of the thinktank afterall. He wanted
+to update the tough Mech that helped get his company off the ground.
+Capabilities:
+The new version of the Tundra was to use some of the new
+technology becoming available. The more massive but less weighty
+ExtraLight fusion engine was decided on to give Jerico the
+opportunity to upgrade other aspects of the Tundra. Luckily, they had
+worked through the problems of mounting an Class 20 Autocannon fully
+on an arm and did not have to worry about the new bulkier engine
+shielding displacing the large weapons placement.[HARD
+RETURN]Choosing not to use the available Ultra 5 or LB 10-X
+autocannons, Jerico kept the powerful Defiance Mech Killer on the
+left arm of the Tundra. He did provide, with the engine weight
+savings, an additional ammo bay for the autocannon. In a heavy
+engagement, the Tundra could still run out of ammunition but those
+extra few shots may make a difference.
+The big change in weaponry was the ER PPC replacing the old large
+laser. The laser used to provide the Tundra with its token long range
+punch. The new ER PPC provided over 25% further range and 20%
+increase in damage but at at nearly a 50% heat increase. The Tundra
+could now shoot "Lightning" and spit "Thunder", using the most
+powerful energy and ballistic weapons available on a single heavy
+chassis.
+The medium lasers were upgraded to the newer Defiance B4M models
+and another was added to create a trio in the right torso. They have
+proven to be a reliable and effective secondary weapon array quite
+similar to the Thunderbolt. The small laser placed in the first model
+for token infantry suppression has been replaced by a pair of the new
+Sutel Precision Light class pulse lasers. The Tundra has been shown
+to be successful at urban combat but was susceptible to concentrated
+infantry attack. The new version of the Tundra will prove to be a
+tougher nut to crack for ground pounders trying to close with it. The
+new pulse lasers are incredibly accurate on any target plus provide
+the suppressive ability of a machine gun without the worries of
+ammunition.
+The Tundra is one of the first models to use the lighter but
+harder to work with Ferro Fibrous armor. Weight savings allowed
+designer to place an additional ton of armor while switching to the
+stronger composite. This provides the Tundra with near perfect armor
+coverage for its weight displacement at reduced weight of the armor.
+It continues to have better than average rear coverage. Dr
+Wallace-Stone is known to have a fascination with all things
+electronic. He placed the newly (re)acquired Guardian ECM gear on the
+Tundra as a countermeasure to many of the new offensive electronics
+on the battlefield. The new ECM gear will also make it that much
+harder for the enemy to locate the Tundra in a sight limited
+engagement. A useful feature indeed for a reknown urban fighter.[HARD
+RETURN]Finally, the newer heatsinks will be used in the new 300 XL GM
+engine. They provide twice the venting capability than the old
+versions. These have not corrected the heat issues of the Tundra
+especially with the addition of the Defiance 1001 PPC. It can move at
+its maximum speed and fire both main weapons safely but secondary
+weapon systems must be used with care.
+Deployment:
+The Tundra since it came off the assembly line in 3030 has
+steadily become a regularly used heavy mech in many frontline forces
+in the Federated Suns as well as the Lyran Commonwealth. Of primary
+focus, the Tundra is commonly found providing bodyguard duty to fire
+lances and artillery units. It has also successfully been deployed in
+urban specialist units due to its mobility and close range
+firepower.
+The new updated version is expected to continue the trend set by
+its forebearer. A couple have even made it to Solaris.
+Battle History:
+A successful warrior on Solaris going by the name Spector used
+the Tundra to great effect especially within the Factory. The close
+confines allowed it to bring its formidable firepower to bear and its
+jump jets provided an extra tactical edge in the few places they
+could in the factory.
+The damage the ER PPC and Autocannon do in one salvo can stagger
+many Mechs yet not degrade the performance of the Tundra in accuracy
+or movement from heat buildup. Only when a pilot gets too aggressive
+with the lasers do they get into serious heat problems.
+Known Variants:
+It is now more common for MechWarriors to leave the jump jets on
+after the success stories of the Tundra finally got around. The new
+Tundra sports more protection including gear, highly accurate close
+support, better heat dissapation and more ammo for the big gun. The
+big gun is the subject of change in the two variants seen so
+far.
+The TND-5G mounts a Gauss Rifle in place of the Defiance Mech
+Hunter. This has become a common field refit for many mechs with an
+Class 20 autocannon like the Cyclops or Victor. The extra ammo bay
+added is usually removed to gain the extra ton required for the Gauss
+Rifle but still provides 24 rounds in the remaining three bays. This
+version becomes an impressive mobile fire support mech that can still
+handle itself up close. Dubbed the "Super Enforcer".
+The TND-6R replaces the AC20 with the new LB 10-X series
+autocannon. The new LB series autocannon has the ability to use the
+Cluster round. This round breaks up into smaller "mini-munitions" on
+the way to a target. Similar in effect to a shotgun, this increases
+the chance for a hit on the battlefield plus makes it an effective
+flak gun against airborne targets. Lighter in weight and much more
+heat efficient due to its heat dissapating alloys, the LB cannon
+helps not only the Tundras' heat issues but allowed the front firing
+lasers to be upgraded to pulse technology. Since the new autocannon
+takes up significantly less space on the arm, TEAM designers actually
+placed an unusual double magazine in the arm with the cannon. [HARD
+RETURN]Dr. Wallace-Stones expertise in autocannon technology
+certaintly shows in this design. The dual ammunition for the LB 10-X
+inspired User J.W. to use caseless rounds and replace the
+old ejection port with a secondary feed mechanism. This, in effect
+created two magazines feeding the same gun. It allows for near
+instant switching from standard slugs to cluster rounds with no feed
+mechanism issues since they are each fed directly into different
+sides of the LB cannonThere is a reserve ton of each type of
+ammunition kept in the torso providing the TND-5R with 20 rounds of
+each ammo type. This large supply, along with the reduced heat,
+allows the Tundra to produce a constant amount of withering fire
+using whichever ammo is tactically useful at the time. This is in
+addition to the doubled effective range of the newer
+autocannon although at the expense of half the firepower. Still, it
+is felt the TND-5R's advantages outweigh the disadvantages and makes
+for a more reliable frontline mech.
+All three versions are expected to be in great demand during the
+Clan conflict and hopefully in the years to come.
+TND-5R TUNDRA
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: 7.5
+Engine: 300 XL 9.5
+Walking MP: 4
+Running MP: 6
+Jumping MP: 4
+Heat Sinks: 12(24) - Double 2
+Gyro: 3
+Cockpit: 3
+Armor Factor: 231 - Ferro-Fibrous 13
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 23 33
+Center Torso(rear) 13
+R/L Torso 16 23
+R/L Torso(rear) 9
+R/L Arm 12 24
+R/L Leg 16 32
+Weapons and Ammo Location Critical Tonnage
+LB 10-X AC LA 6 11
+LB 10-X AC Ammo - Cluster LA 1 1
+LB 10-X AC Ammo - Slug LA 1 1
+Guardian ECM Suite LT 2 1.5
+LB 10-X AC Ammo - Cluster LT 1 1
+LB 10-X AC Ammo - Slug LT 1 1
+Medium Laser LT 1 1
+CASE LT 1 0.5
+Jump Jet LT 1 1
+Jump Jet LL 1 1
+Jump Jet RL 1 1
+Medium Pulse Laser RT 1 2
+Medium Pulse Laser RT 1 2
+Medium Pulse Laser RT 1 2
+Jump Jet RT 1 1
+ER PPC RA 3 7
+Small Pulse Laser CT 1 1
+Small Pulse Laser CT 1 1
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Cypher Himura |
+0 |
+7/30/2007 |
+|
+I like the configuration really. Just that 40 rounds of LBX ammo seems a little excessive to me. |
+Ice Hellion |
+0 |
+7/28/2007 |
+|
+This is the "fire support" version of the Tundra (another name for the can opener).
+I am not a fan of Inner Sphere Medium Pulse Lasers and I think you could exchange them for standard Medium Lasers while freeing some internal space by removing the Ferro-Fibrous armor.
+Nice job. |
+|

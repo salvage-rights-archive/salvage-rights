@@ -1,0 +1,236 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8878
+WAYBACK CAPTURE: 20071014093756
+FILE: pages/solaris7/s7_design_battlemech_8878.html
+TITLE: Netherling NTH-1GE
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8878
+WEDNESDAY, AUGUST 29, 2007
+UPDATE: 8/31/2007
+65 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8878]
+|
+Netherling NTH-1GE |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+80 Tons |
+Designer: |
+Cowboy |
+Armory: |
+Garrett-Ericson |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MARCH 3, 3048 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 240 |
+11.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+3 MP |
+Double Heat Sinks: |
+11  |
+1T |
+|
+9 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+8 |
+15.5 |
+Head |
+3 |
+9 |
+Center Torso |
+25 |
+30/20 |
+L/R Torso |
+17 |
+20/14 |
+L/R Arm |
+13 |
+26 |
+L/R Leg |
+17 |
+34 |
+|
+|
+Standard |
+Battle Value: |
+1802 |
+|
+C-Bill Cost: |
+6,877,800 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Gauss Rifle |
+LT |
+7 |
+15 |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+1 |
+Large Laser |
+LA |
+2 |
+5 |
+7 |
+Machine Gun |
+RT |
+7 |
+3.5 |
+2 |
+Machine Gun |
+RA |
+2 |
+1 |
+2 |
+Machine Gun |
+LA |
+2 |
+1 |
+1 |
+Machine Gun |
+H |
+1 |
+0.5 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+1 |
+Jump Jets |
+RT |
+1 |
+1 |
+1 |
+Jump Jets |
+LT |
+1 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+1 |
+1 |
+Ammo (Gauss Rifle) 8 |
+LT |
+1 |
+1 |
+1 |
+Ammo (Gauss Rifle) 8 |
+LL |
+1 |
+1 |
+1 |
+Ammo (Machine Gun) 200 |
+RT |
+1 |
+1 |
+1 |
+Ammo (Machine Gun) 200 |
+RL |
+1 |
+1 |
+|
+Totals |
+|
+36 |
+38 |
+Overview: |
+Although the original designer of this battlemech has recently found herself committed to the nais reasearch facility for the dillusionally insane. The design laid on our shelves largely forgotten until a rather odd customer requested a rather large mech.
+His request was for a 100 large battlemechs that were like nothing the innersphere had seen before, while the Garrett-Ericson think tank went to work trying to decipher what design could fit the bill, one of the young technician interns decided laughing quite maniacly. The meeting stopped and the young tech was confronted, and muttered through snickering laughs were the words "Hellsfire". While this made no impression on the heads of the company who were considering calling the men in the white jackets to carry off another of their employees. One of the master technicians recognized the name, and pulled this design from the shelves. It was near instantly agreed that the Innersphere had never seen another mech like it, and as such we went right into production.
+With a price tag less than 7 million c-bills we quickly found that this battlemech might be a good design to market to mercenary units running low on cash. While it may not be everyone's cup of tea, a brand new assualt mech for les than 7 mill is quite a steal in this day and age.
+|
+Capabilities: |
+Boasting a Gauss rifle and twin luxxor large capacity lasers as it's primary weaponry we consider this battlemech to be a fire support design there is no mistaking the damage capacity of the short range weaponry. When it was revealed to the technicians in charge of the "Hellsfire" project that the battlemech might be used in urban areas to quell upstart infantry militia on several key planets owned by the myesterious customer, the technicians were very glad that the higher ups had chosen a battlemech with so much capacity for infantry destruction.
+Boasting enough ammo to keep it's long range gauss rifle firing for 5 minutes, and enough infantry killing machine gun Ammo for nearly half that time in full fire. This battlemech does not rely on supply lines as much as one might expect. With a full load of armor this 80 ton mech performed especially well in field trials.
+The decision to mount so much armor in the rear torso's was decided upon by the original designer of the battlmech, and while we may not understand the lessened armor in the front, we believe it might have something to do with the lack of arm and hand actuators which allow the battlemech to flip it's arms.
+|
+Configuration / Variants: |
+There are no known variants of this battlemech. |
+Battle History: |
+We have no field reports of this battlemech being seen in battle. We hope however as soon as it is, these reports will start piling in soon. |
+Deployment: |
+We have no reports of the deployment of the 100 of these battlemechs that we produced, we however do continue to maintain the assembly line and molds, in case someone is interested in purchasing more of the designs. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/9/2007 |
+|
+Strange ideas are floating around these days...
+It has punch, can be an infantry killer but might be considered a little undergunned (although it can alpha strike all the time).
+Since it is a joke 'Mech of a sort, I will not try to think about an use for it.
+I would just advice you to drop one not needed Double Heat Sinks for two CASE system. |
+LostInSpace |
+0 |
+8/30/2007 |
+|
+I like it. If you were using the old Solaris VII 1/4 scale and time rules, this thing would dominate (of course, on Solaris you could swap out the GR for an AC-20 or a bigger engine, also use double heat sinks). Too slow for my tastes, but it's got chutzpah. |
+Cowboy |
+0 |
+8/29/2007 |
+8/29/2007 |
+Arc.. I meant for it to be bizarre.. Trust me the person who I designed it for.. was really bizarre. She told me what she wanted, and I designed it.. lol.. She reviewed it and said change this.. this.. and this.. lol.. So I really can't take credit for the design.
+I really only posted it because it was in my stack of designs and it was unique.
+POD.. If ya couldn't tell, it was more of a joke mech.
+Thanks for your input. |
+ArcAngel |
+0 |
+8/29/2007 |
+|
+Bizarre. Simply Bizarre.
+With that many machine guns, you could fight a regiment of infantry by yourself, but because of the effectively wasted tonne, you will have trouble fighting anything else (other than crappy cannon mechs). The designer really belongs in the mental hospital. |
+Prince of Darkness |
+0 |
+8/29/2007 |
+8/29/2007 |
+12 Machine guns?!?
+Ug...no. I'd say...1/3 of the will hit, that is, if you get into range, and the sections containing the ammo for them is unprotected and very dangerous. The GR+LL combo is nice, but if you have a GR...i'd say, remove ALL machine guns...or all but one. Either way, have a 1/2 ton of ammo for it, PROTECT IT WITH CASE, and switch the LL's to ER LL's to back up the Gauss rifle. Also, you have it posted that it uses single heat sinks, but I believe you are using doubles...and i'd have...maybe a medium laser and a large SRM launcher for crit-seaking and short-ranged support/cleanup. From there, i'd add another 2 or 3 DHS. this, coupled with the Jump Jets, gives it reason for the low speed. |
+|

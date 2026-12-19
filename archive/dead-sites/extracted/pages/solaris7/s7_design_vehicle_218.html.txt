@@ -1,0 +1,61 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=218
+WAYBACK CAPTURE: 20050830161657
+FILE: pages/solaris7/s7_design_vehicle_218.html
+TITLE: Dragon Fly A
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #218
+TUESDAY, JUNE 08, 2004
+UPDATE: 6/8/2004
+170 DOWNLOADS
+Dragon Fly A |
+Level: |
+Custom Level 1 / 3050 |
+Technology: |
+Inner Sphere VTOL |
+Tonnage: |
+15 Tons |
+Designer: |
+Menelaus |
+Armory: |
+Awesome Mechs |
+Dragon Fly VFD (Vehicle Factory) File |
+Faction Availability |
+|
+House Allard-Liao |
+Inner Sphere |
+|
+House Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE APRIL 8, 3052 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+|
+|
+This VTOL was based on a design that was rendered obsolete during the Star League era. Awesome Mech’s armory discovered these plans in reviewing the Carson factory records they then modernized this design that uses a fusion engine increasing the amount of weapons that it can carry by taking up less weight. There are short-range weapons in every arc allowing short but quick firing in many different directions. It was mainly designed as a means to combat guerillas from the air. Some commanders have tried to use it as a reconnaissance vehicle this generally doesn’t work because the lack of sensor suites prevents it from locating hidden enemies. In addition it is also relatively slow. It doesn’t function well in the front-line category because even though it does have an appreciable amount of weapons they are all in different arcs limiting the amount of weapons that can be brought to bear on an opponent at one time.
+15 Tons
+Cruise Mp 10
+Flank MP 15
+Engine 55
+Tonnage 2.25 (fusion)
+Controls 1
+Rotor 1.5
+10 Heatsinks
+Internal Structure
+Armor Tonnage
+Armor 32 (normal)
+Front 0.75 9
+Left/Right 0.5 7/7
+Rear 0.5 7
+Turret 0.25 2
+1(Front) M laser
+1(front) LRM 5
+1 (Left) M laser
+1 (Right) M laser
+1 (Rear) s Laser
+1(body) Lrm 5 Ammo 1 Ton |
+|
+|
+|
+|

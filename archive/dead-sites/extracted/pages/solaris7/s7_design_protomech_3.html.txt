@@ -1,0 +1,144 @@
+SOURCE: http://solaris7.com:80/TRO/ProtoMech/ProtoMechInfo.asp?ID=3
+WAYBACK CAPTURE: 20050214173134
+FILE: pages/solaris7/s7_design_protomech_3.html
+TITLE: Gorgon Refit
+
+SOLARIS7: PROTOMECH TECHNICAL READOUT: ARCHIVE ID #3
+THURSDAY, FEBRUARY 03, 2005
+UPDATE: 2/7/2005
+78 DOWNLOADS
+Gorgon Refit |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Clan |
+Tonnage: |
+8 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Clan Willow Moth |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE OCTOBER 24, 3060 |
+** FOR LOKI USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: PROTOMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+500 kg |
+Engine: |
+Fusion 50 |
+1500 kg |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Heat Sinks: |
+2 |
+500 kg |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Location |
+800 kg |
+1800 kg |
+Head |
+2 |
+4 |
+Torso |
+8 |
+15 |
+L/R Arm |
+2 |
+4 |
+Legs |
+5 |
+9 |
+Main Gun |
+--- |
+--- |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+kg |
+1 |
+Streak SRM 3 |
+Torso |
+1500 |
+1 |
+16 Shots Streak SRM 3 |
+Torso |
+480 |
+1 |
+ER Small Laser |
+R. Arm |
+500 |
+1 |
+Light Machine Gun |
+L. Arm |
+250 |
+1 |
+34 Shots LMG |
+L. Arm |
+170 |
+|
+Total |
+|
+2900 kg |
+|
+Overview: |
+With Clan Willow Moth's capture of former Smoke Jaguar territory on Huntress, they received the technical specifications of the new ProtoMechs. Clan Willow Moth is proceeding slowly in integrating this new technology, allowing only 25 pilots to undergo the highly invasive procedure to add the EI Circuitry.
+It is hoped that this new technology will be able to suppliment the Infantry-Guard Clusters throughout CLan Willow Moth territories. |
+Capabilities: |
+Not willing to waste precious resources on an original design, Clan techs have modified the 8-ton Gorgon ProtoMech to match the standards currently set within the CLan. The weapons configuration of this refit adds an anti-infantry role to the ProtoMech, giving it more versatility, once its long-range ammunition runs out.
+The main weapon is a torso-mounted Streak SRM system with a total of 16 shots. This gives the Gorgon-Refit greater longevity over the standard design, With a similar damage capasity. Backing up the Streak missile Launcher are a pair of Arm-mounted weapons. The Right Arm mounts an ER Small Laser, while the Left Arm mounts a Light Machine Gun with 34 shots. |
+Variants: |
+Clan Willow Moth techs originally attempted to mount the new Heavy Laser on this design. Unfortunately, they were unable to properly shield the cockpit EI controls from the electro-static feedback of the Heavy Laser. Initial experiments killed two pilots, and placed a third in a coma. Clan Willow Moth is currently not planning any more experiments with Heavy Lasers on their ProtoMech designs.
+The techs have also been attempting to mount a Light ATM-system in place of the Streak Missile Launcher without success. It seems that the targeting information is too complicated for the limited Proto-Mech sensor array. |
+Deployment: |
+This model is currently undergoing testing on Clan Willow Moth's territories on Huntress. It is hoped that this medium-range design will be able to be used in infantry-support roles, pending a positive outcome of the medical testing on the current pilots. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Lonely Coyote |
+0 |
+2/5/2005 |
+2/7/2005 |
+Thanks for the "head's up"!
+[edited]
+The ATM 3 has been replaced with a Streak SRM 3.
+The fluff has also been updated. :) |
+BobCat |
+0 |
+2/4/2005 |
+2/11/2005 |
+Okay, much better. I'd advise that you drop some of the ammo in favor of more armor, speed, weapons etc. since a Proto is never going to last long enough to use all that ammo. |
+|

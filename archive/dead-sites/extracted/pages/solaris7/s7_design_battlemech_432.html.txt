@@ -1,0 +1,182 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=432
+WAYBACK CAPTURE: 20071013225619
+FILE: pages/solaris7/s7_design_battlemech_432.html
+TITLE: Mauler MLR-1RA
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #432
+WEDNESDAY, OCTOBER 27, 2004
+UPDATE: 10/27/2004
+184 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=432]
+|
+Mauler MLR-1RA |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+90 Tons |
+Designer: |
+Lycaon |
+Armory: |
+Mech Origins Database |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER 23, 3062 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 270 |
+7.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+12 [24] |
+2T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+9 |
+16.5 |
+Head |
+3 |
+9 |
+Center Torso |
+29 |
+42/13 |
+L/R Torso |
+19 |
+26/9 |
+L/R Arm |
+15 |
+30 |
+L/R Leg |
+19 |
+35 |
+|
+Standard |
+Battle Value: |
+1340 |
+|
+C-Bill Cost: |
+18,395,800 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+LA |
+2 |
+5 |
+2 |
+Double Heat Sink |
+LA |
+6 |
+2 |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+2 |
+Double Heat Sink |
+RA |
+6 |
+2 |
+1 |
+Rotary AC/2 |
+LT |
+3 |
+8 |
+1 |
+LRM-15 |
+LT |
+3 |
+7 |
+2 |
+Ammo (LRM-15) 8 |
+LT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Ammo (Rotary AC/2) 45 |
+LL |
+1 |
+1 |
+1 |
+Rotary AC/2 |
+RT |
+3 |
+8 |
+1 |
+LRM-15 |
+RT |
+3 |
+7 |
+2 |
+Ammo (LRM-15) 8 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Ammo (Rotary AC/2) 45 |
+RL |
+1 |
+1 |
+|
+Totals |
+|
+36 |
+49 |
+|
+Overview: |
+In general see Mauler Desicrption. |
+Capabilities: |
+the 1RA model of Mauler is very similar to the standard configuration of the Mauler, though two distinct differences are to be noted. First standard amor is mounted and is mounted in such a quantity that is surpasses the Ferrofibrous amor protection of its predicessor. Secondly the dual side torso small bore autocannons have been replaced with a single Rotary style cannon in each side torso. While the upgrade in autocannon technology for the 1RA model, to Rotary style is significant for the designs firepower its not without cost. The violent shaken that firing one, let alone two, Rotary cannons on a mech can have a negative effect on the effective range of the said auto cannons, this model is capable of shots at about 70% of the range of the original models or about 540 meters. |
+Configuration / Variants: |
+This is a varient of the original Mauler. |
+Battle History: |
+None as of yet. |
+Deployment: |
+This varient is seeing limited deployments within the Draconis Combine and Federated Suns units. |
+|
+|
+|

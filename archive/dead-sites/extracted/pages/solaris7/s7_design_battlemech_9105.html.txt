@@ -1,0 +1,128 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9105
+WAYBACK CAPTURE: 20071011033907
+FILE: pages/solaris7/s7_design_battlemech_9105.html
+TITLE: Metal Shrew MTS-A
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9105
+FRIDAY, OCTOBER 05, 2007
+34 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9105]
+|
+Metal Shrew MTS-A |
+Level: |
+Custom Level 2 / 3058 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+30 Tons |
+Designer: |
+Show Time |
+Armory: |
+Crimson Battlemech Heralds |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER 23, 3059 |
+** FOR ISF USE ONLY ** |
+|
+|
+MTS-A Metal Shrew
+Chassis: Unknown
+Power Plant: Unknown 180
+Cruising Speed: 64.5
+Maximum Speed: 96.75
+Jump Jets: none
+Jump Capacity: none
+Armor: Unknown with CASE
+Armament:
+1 ER Large Laser
+1 ER Small Laser
+1 SRM 2
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+Overview:
+Built as a light striker, the Metal Shrew is meant for hitting
+hard and quick.
+Capabilities:
+Its firepower revolves around is extended-range large laser. It
+has exceptional range and a good punch.
+If a mech decides to bring
+it in close, however, it unleashes the power of an srm 2 loaded with
+inferno rounds. The small laser came as an afterthought. It's
+intended to back up the srm 2 when the fighting gets close. [HARD
+RETURN]While other mechwarriors are fearfull of mechs overheating,
+the Metal Shrew is nearly exempt thanks to its premium heat
+dissapation system exemplified by its use of double heat sink
+technology.
+Also, with 7 tons of armor, the Metal Shrew is made to last, even
+against mechs much bigger mechs.
+Deployment:
+Only one model of these mechs exist. It is currently going
+through field test.
+Battle History:
+No reports have been made on its field testing yet.
+MTS-A Metal Shrew
+Technology Base: - Inner Sphere - Level 2
+Equipment        Mass
+Internal Structure:        3
+Engine:        180 7
+Walking MP: 6
+Running MP: 9
+Jumping MP: 0
+Heat Sinks:    10(20) - Double     0
+Gyro:      2
+Cockpit:   3
+Armor Factor:  105 7
+Internal  Armor
+Structure  Value
+Head    3        9
+Center Torso   10       15
+Center Torso(rear)       5
+R/L Torso       7       11
+R/L Torso(rear)  3
+R/L Arm 5       10
+R/L Leg 7       14
+Weapons and Ammo     Location   Critical  Tonnage
+SRM 2   LT  1        1
+SRM 2 Ammo - Inferno    LT  1        1
+CASE    LT  1      0.5
+ER Large Laser  RT  2        5
+ER Small Laser   H  1      0.5
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Cowboy |
+3 |
+10/8/2007 |
+10/8/2007 |
+slow for a 30 tonner, but the large laser does make up for that I suppose. I am in pretty much agreement with Doc about the rest of it though. It could be a nasty design, but I think I would prefer to see a bit more maneuverability out of something so small.
+Solid design So I'll give it a 3 |
+Doc |
+0 |
+10/7/2007 |
+|
+Its not exactly what I would call fast, but average. Yes it might be a cheaper Hussar with more armor, but its also a heckuva lot slower. 6/9 on a light was good in 3025, and probably even 3050. Nearing 3060 however something thats described as "hitting hard and quick" I would want 7/11 minimum. I'd ditch the ERSL and some armor to try and get that. Or the SRM2. I don't see it having the engine power to stay at range. Not a bad design though. |
+Ice Hellion |
+0 |
+10/6/2007 |
+|
+Nice concept: a slower Hussar but a much cheaper one and packing more armor.
+The range of its ER Large Laser is a compensation for its "low" mobility for the era.
+Nice job. |
+Ironraven |
+0 |
+10/5/2007 |
+|
+Nasty little raider. It has range, decent speed and armour, and everything it can't carry off it will burn down if you've got it loaded with these infernos. |
+|

@@ -1,0 +1,220 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=441
+WAYBACK CAPTURE: 20000416045614
+FILE: pages/solaris7/s7_old_ships_441.html
+TITLE: Bohemian Queen Class Jumpship
+
+Bohemian Queen Class Jumpship
+Designer: e-mail-removed
+Tech: Clan
+Introduced: 3059
+Mass: 12000000 tons
+Length: 750000 meters
+Width: 800 meters
+Height: 90 meters
+Sail Diameter: 1000 meters
+Fuel: 97500000000000 tons
+Tons/Burn-day: 750
+Safe Thrust: 7800
+Maximum Thrust:
+Sail Integrity: 8000
+KF Drive Integrity: 9999
+Heat Sinks: 99999
+Structural Integrity: 9999
+Armor
+Fore: 9999
+Fore-Sides: 9999
+Aft-Sides: 9999
+Aft: 9999
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+Barracuda |
+- |
+- |
+- |
+- |
+- |
+- |
+Aft |
+NGauss |
+- |
+- |
+- |
+- |
+- |
+- |
+Aft |
+NAC |
+- |
+- |
+- |
+- |
+- |
+- |
+AL |
+NAC |
+- |
+- |
+- |
+- |
+- |
+- |
+AL |
+NL |
+- |
+- |
+- |
+- |
+- |
+- |
+AR |
+NAC |
+- |
+- |
+- |
+- |
+- |
+- |
+AR |
+NL |
+- |
+- |
+- |
+- |
+- |
+- |
+FL |
+Shark |
+- |
+- |
+- |
+- |
+- |
+- |
+FR |
+Whale |
+- |
+- |
+- |
+- |
+- |
+- |
+LBS |
+LRM |
+- |
+- |
+- |
+- |
+- |
+- |
+LW |
+NAC |
+- |
+- |
+- |
+- |
+- |
+- |
+LWA |
+NPPC |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+PPC |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+NPPC |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+NGauss |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+NAC |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+NAC |
+- |
+- |
+- |
+- |
+- |
+- |
+RBS |
+LRM |
+- |
+- |
+- |
+- |
+- |
+- |
+RW |
+NAC |
+- |
+- |
+- |
+- |
+- |
+- |
+RWA |
+NPPC |
+- |
+- |
+- |
+- |
+- |
+- |
+Cargo: 99088978 tons
+Bay 1:
+Passenger Quarters
+(100)
+200
+Door(s)
+Bay 2:
+BattleMechs
+(9999)
+200 Door(s)
+Bay 3:
+Fighters
+(9999)
+3000 Door(s)
+Dropship Capacity: 7000
+Grav Deck: 5000
+Escape Pods: 9999
+Life Boats: 9999
+Crew: 7600
+Armament
+Warlabs Inc.
+Notes: THere GRRREAT
+History:

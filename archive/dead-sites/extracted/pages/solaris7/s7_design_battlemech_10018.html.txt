@@ -1,0 +1,178 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10018
+WAYBACK CAPTURE: 20080531171709
+FILE: pages/solaris7/s7_design_battlemech_10018.html
+TITLE: Badger WHT-67
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10018
+SUNDAY, MAY 25, 2008
+UPDATE: 5/25/2008
+43 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10018]
+Badger WHT-67 |
+Level: |
+Custom
+Level 1
+/ 3025 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+55
+Tons |
+Designer: |
+Grimnahr
+|
+Armory: |
+Whittington Mech Works
+|
+|
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER
+24, 3026 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 275 |
+15.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Standard Heat Sinks: |
+10  |
+0T |
+|
+10 in Engine |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+5.5 |
+9.5 |
+Head |
+3 |
+8 |
+Center Torso |
+18 |
+20/8 |
+L/R Torso |
+13 |
+20/6 |
+L/R Arm |
+9 |
+16 |
+L/R Leg |
+13 |
+16 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+PPC |
+RA |
+3 |
+7 |
+1 |
+Medium Laser |
+H |
+1 |
+1 |
+1 |
+SRM-6 |
+RT |
+2 |
+3 |
+1 |
+Ammo (SRM-6) 15 |
+RT |
+1 |
+1 |
+1 |
+SRM-6 |
+LT |
+2 |
+3 |
+1 |
+Ammo (SRM-6) 15 |
+LT |
+1 |
+1 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+|
+Totals |
+|
+15 |
+18.5 |
+|
+Overview: |
+The Badger is a medium Mech designed for General combat with a mix of medium and short range weapons it was developed to fight in tight to slightly open terrain were cover is in good supply. The LCAF is ramping up its production of Medium mechs by adding a new secret mech line to the new earth trading company's vehicle plant as most of the components used in the Badger are produced there |
+Capabilities: |
+Armed with a Parti Kill heavy cannon , a Highburne Med Laser and 2 Sureshot SRM 6 racks and Rawlings jump jets. The Badger is intended to make hit and run attacks against enemy targets using it's jump capability its use of the Thar Hes Calliope ZE-2 comm system allows it to stay in constant communication with its company and perform command functions as it is the same comm system that is installed in the Zeus as is the Targeting and tracking system. Due to the extensive weapons load and jump capability the armor is lacking as is the heat management the pilot will quickly over heat his vehicle if he dose not use fire disipline also the two SRM racks hamper the pilot in his field of view as they partially block line of sight to the right and left witch has led pilots to torso twist left and right while scanning for targets most pilots call this the Badger twitch another tactic used is the shoot and scoot method were the warrior will use his main weapon and then move to a previously scouted location to cool this method also gives the pilot time to coordinate his lance mates to funnel and guide the enemy into traps and fire zones were it can use its shorter range weapons to good effect |
+Configuration / Variants: |
+The badger WHT-67-A drops the PPC for a Large Laser and 2 more heat sinks also downgrading the SRM-6's to SRM-4's and adding 3 machine guns and 1/2 ton of ammo . Some Warriors replace both SRM-6's with SRM-4's and add 2 heat sinks for added heat management |
+Battle History: |
+So far this mech has lived up to its battle field expectations and has shown that it can preform under extreme battle field conditions
+|
+Deployment: |
+The Badger is being deployed along the draconis border and garrison units all through the Lyran Commonwealth mostly in defense of urban or rugged areas |
+|
+User Reviews
+5/26/2008
+Prince of Darkness
+I know level 1 is hot, but this is too hot. At the least the SRM 6's should be downgraded to SRM 4's for more HS, but removing one SRM 6 just for more HS would be an even better idea.
+5/26/2008
+Ice Hellion
+It is running too hot.
+I would suggest you to drop the second SRM-6 and the ammo for more heat sinks.
+Also in 3025, a PPC is hardly a medium to close range weapon.
+5/25/2008
+Prime
+Beware the temptation to put a PPC onto a mech with 10 heat sinks. =) Heat management is a real problem for this machine, and it's important to be able to move and fire long range weapons without overheating. The second variant is more capable, able to run and fire it's PPC without building up heat, and also able to jump and fire it's short range weaponry with minimal heat buildup.

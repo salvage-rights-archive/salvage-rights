@@ -1,0 +1,248 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9073
+WAYBACK CAPTURE: 20071013230016
+FILE: pages/solaris7/s7_design_battlemech_9073.html
+TITLE: Lamprey LPR-3Y
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9073
+TUESDAY, OCTOBER 02, 2007
+UPDATE: 10/2/2007
+34 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9073]
+|
+Lamprey LPR-3Y |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+70 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+Wolf´s Dragoons |
+Mercenary |
+|
+Rim Worlds Republic |
+Star League |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MARCH 4, 2750 |
+** FOR MI2 USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 210 |
+9T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+2 MP |
+Standard Heat Sinks: |
+18  |
+8T |
+|
+8 in Engine |
+Actuators: |
+L: Sh+UA+LA+H
+R: Sh+UA+LA+H
+|
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+7 |
+13 |
+Head |
+3 |
+9 |
+Center Torso |
+22 |
+29/14 |
+L/R Torso |
+15 |
+20/10 |
+L/R Arm |
+11 |
+22 |
+L/R Leg |
+15 |
+26 |
+|
+|
+Standard |
+Battle Value: |
+1053 |
+|
+C-Bill Cost: |
+5,567,840 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LRM-5 |
+RA |
+1 |
+2 |
+1 |
+Ammo (LRM-5) 24 |
+RA |
+1 |
+1 |
+1 |
+LRM-5 |
+LA |
+1 |
+2 |
+1 |
+Ammo (LRM-5) 24 |
+LA |
+1 |
+1 |
+1 |
+LRM-5 |
+RT |
+1 |
+2 |
+1 |
+SRM-6 |
+RT |
+2 |
+3 |
+1 |
+Ammo (LRM-5) 24 |
+RT |
+1 |
+1 |
+1 |
+Ammo (SRM-6) 15 |
+RT |
+1 |
+1 |
+1 |
+Jump Jets |
+RT |
+1 |
+1 |
+3 |
+Heat Sink |
+RT |
+3 |
+3 |
+1 |
+LRM-5 |
+LT |
+1 |
+2 |
+1 |
+SRM-6 |
+LT |
+2 |
+3 |
+1 |
+Ammo (LRM-5) 24 |
+LT |
+1 |
+1 |
+1 |
+Ammo (SRM-6) 15 |
+LT |
+1 |
+1 |
+1 |
+Jump Jets |
+LT |
+1 |
+1 |
+3 |
+Heat Sink |
+LT |
+3 |
+3 |
+1 |
+Large Laser |
+CT |
+2 |
+5 |
+2 |
+Heat Sink |
+RL |
+2 |
+2 |
+2 |
+Heat Sink |
+LL |
+2 |
+2 |
+|
+Totals |
+|
+28 |
+27 |
+Overview: |
+Excluding the mercenary, Wolf's Dragoons, the Lamprey has not been seen in the Inner Sphere for nearly 200 years. It was originally deployed by the Rim Worlds Republic, long before the fall of the Star League, as their primary Shock Trooper. It served this role well, as it is capable at all ranges, and can cover a variety of combat roles. |
+Capabilities: |
+"Cheap and Deadly" The Lamprey is a well rounded 'Mech. At range, it can serve as Fire Support with an unprecedented four LongFire V Long Range Missile Launchers that form an arc over the back of the 'Mech. Each Launcher is mounted in a separate location, supported by its own ammo bin. By separating the launch tubes out across the entire 'Mech in this way, the Lamprey is assured to be able to launch its missiles through the extent of any encounter.
+If an opponent manages to get too close for comfort, the Lamprey turns up the heat by exchanging twenty Long Range Missiles for twelve Short Range Missiles. The pair of Exostar six-shot missile racks are each supplied by a dedicated Ton of ammo, allowing the Lamprey to indiscriminately pump SRMs into all opponents that stray too close.
+A centrally mounted Large Laser delivers a solid punch at all ranges. Able to vaporize three Tons of Armor a minute, the Nightwind model is able to consistently make life difficult for the Lamprey's opponents, regardless of which set of missiles are fired.
+Backing up this impressive array of weaponry are thirteen Tons of overlapping Armor Plates. They form a nearly impenetrable shell over the sensitive internal components. Sweeping down from the arc of LRM launch tubes is a sort of armored cape that shields the Lamprey's rear and sides. This not only increases protection for the Shoulder Actuators and Cockpit, but also allows the Torso Heat Sinks to run more efficiently with the added surface area.
+Where the Lamprey fals short, when compared to other similar sized designs, is in maneuverability.  The Lamprey tops out at 54 kph and even though it can jump, the 60m range of the jets serves more of a utility role, than being an actual combat advantage.
+Overall though, the Lamprey is a capable design that has only a moderate difficulty keeping up with the flow of battle.  With the added utility of the Jump Jets, it is nearly impossible to trap.
+|
+Configuration / Variants: |
+There are not enough Lampreys present, to promote wide spread experimentation on this successful design. While battlefield refits have made an appearance, from time to time, Wolf's Dragoons techs always rebuild their machines back to the original standards, once time and resources become available. |
+Battle History: |
+The Lamprey design was thought to be lost early in the Succession Wars. The few that remained after the Kerensky's injudicious exodus remained in the hands of the former Rim World pilots turned mercenary.
+To the surprise of our blessed order, the Lamprey reappeared in the ranks of the Wolf's Dragoons after their first supply run, somewhere in the Deep Periphery. The pristine quality, variety and historical nature of the units that they returned with leads us to believe that they have access to at least one, if not multiple, Star League era caches. It is imperative that we locate these and secure them for our blessed order. If even one of the Successor States should locate them first, the threat to our technological superiority would be unimaginable.
+|
+Deployment: |
+Currently, the Wolf's Dragoons is the only power to deploy this ancient design. Although their numbers seem to be limited, the fact that they have ANY, while no others are present in the entire Inner Sphere is more than just a thorn in our side. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+4 |
+10/4/2007 |
+|
+Nice fluff, nice picture and a concept that puts it into a specific class on its own (in a period when you see a lot of munchy designs this is a fresh breeze).
+Good job. |
+Warhawk |
+0 |
+10/3/2007 |
+|
+I like it LC. The fluff is good and that alone carries this design forward. The massed missile batteries have another good advantage aside from massing less than a single LRM-20, they allow the 'Mech to keep on going even when one rack has been disabled in combat.
+Cheap, efficient (somewhat), and deadly all good points. |
+Cowboy |
+4 |
+10/3/2007 |
+|
+It's slow, and I hate LRM5 but the design seems to fit fluff well, and is pretty variable. Speed is slower than some, but yeah.
+atleast it's not a 40 ton mech that could totally shred my Hunchback..
+:-) |
+|

@@ -1,0 +1,543 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=793
+WAYBACK CAPTURE: 20010521074523
+FILE: pages/solaris7/s7_old_ships_793.html
+TITLE: Tsar-class Super Carrier Class Warship
+
+|
+Tsar-class Super Carrier Class Warship |
+|
+Basic Information |
+Designer: |
+e-mail-removed |
+Tech: |
+Star League |
+Introduced: |
+N/A |
+Mass: |
+1,900,000 tons |
+Length: |
+1,850 meters |
+Width: |
+400 meters |
+Height: |
+95 meters |
+Sail Diameter: |
+2,000 meters |
+Fuel: |
+2,636 tons |
+Tons/Burn-day: |
+39.52 |
+Safe Thrust: |
+4 |
+Maximum Thrust: |
+6 |
+Sail Integrity: |
+7 |
+KF Drive Integrity: |
+36 |
+Heat Sinks: |
+2,636 |
+Structural Integrity: |
+70 |
+Dropship Capacity: |
+20 |
+Grav Deck: |
+10 |
+Escape Pods: |
+800 |
+Life Boats: |
+800 |
+Crew: |
+500+ |
+Armor |
+Fore: |
+4470 |
+Fore-Sides: |
+4520 |
+Aft-Sides: |
+4520 |
+Aft: |
+4470 |
+|
+Cargo: 110,378 tons |
+Bay 1: |
+Fighters
+(432)
+|
+216 Door(s) |
+Bay 2: |
+Fighters
+(432)
+|
+216 Door(s) |
+Bay 3: |
+Fighters
+(432)
+|
+216 Door(s) |
+|
+|
+Weapons |
+Range Values |
+Qty |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+2 |
+Nose |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+4 |
+Nose |
+Point |
+1 |
+3* |
+- |
+- |
+- |
+- |
+5 |
+Nose |
+Point |
+2 |
+3 |
+- |
+- |
+- |
+- |
+4 |
+Nose |
+Pulse |
+10 |
+9 |
+9 |
+- |
+- |
+- |
+5 |
+Nose |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+4 |
+Nose |
+AC |
+16 |
+30 |
+30 |
+- |
+- |
+- |
+3 |
+FL |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+6 |
+FL |
+Point |
+1 |
+3* |
+- |
+- |
+- |
+- |
+5 |
+FL |
+Point |
+2 |
+3 |
+- |
+- |
+- |
+- |
+4 |
+FL |
+LBX |
+6 |
+12 |
+12 |
+- |
+- |
+- |
+5 |
+FL |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+3 |
+FR |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+6 |
+FR |
+Point |
+1 |
+3* |
+- |
+- |
+- |
+- |
+5 |
+FR |
+Point |
+2 |
+3 |
+- |
+- |
+- |
+- |
+4 |
+FR |
+LBX |
+6 |
+12 |
+12 |
+- |
+- |
+- |
+5 |
+FR |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+4 |
+LBS |
+Point |
+1 |
+3* |
+- |
+- |
+- |
+- |
+5 |
+LBS |
+Point |
+2 |
+3 |
+- |
+- |
+- |
+- |
+4 |
+LBS |
+Pulse |
+10 |
+9 |
+9 |
+- |
+- |
+- |
+5 |
+LBS |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+6 |
+LBS |
+AC |
+16 |
+30 |
+30 |
+- |
+- |
+- |
+4 |
+RBS |
+Point |
+1 |
+3* |
+- |
+- |
+- |
+- |
+5 |
+RBS |
+Point |
+2 |
+3 |
+- |
+- |
+- |
+- |
+4 |
+RBS |
+Pulse |
+10 |
+9 |
+9 |
+- |
+- |
+- |
+5 |
+RBS |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+6 |
+RBS |
+AC |
+16 |
+30 |
+30 |
+- |
+- |
+- |
+3 |
+AL |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+6 |
+AL |
+Point |
+1 |
+3* |
+- |
+- |
+- |
+- |
+5 |
+AL |
+Point |
+2 |
+3 |
+- |
+- |
+- |
+- |
+4 |
+AL |
+LBX |
+6 |
+12 |
+12 |
+- |
+- |
+- |
+5 |
+AL |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+3 |
+AR |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+6 |
+AR |
+Point |
+1 |
+3* |
+- |
+- |
+- |
+- |
+5 |
+AR |
+Point |
+2 |
+3 |
+- |
+- |
+- |
+- |
+4 |
+AR |
+LBX |
+6 |
+12 |
+12 |
+- |
+- |
+- |
+5 |
+AR |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+4 |
+Aft |
+Pulse |
+10 |
+9 |
+9 |
+- |
+- |
+- |
+2 |
+Aft |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+4 |
+Aft |
+Point |
+1 |
+3* |
+- |
+- |
+- |
+- |
+5 |
+Aft |
+Point |
+2 |
+3 |
+- |
+- |
+- |
+- |
+5 |
+Aft |
+Laser |
+2 |
+8 |
+8 |
+8 |
+- |
+- |
+4 |
+Aft |
+AC |
+16 |
+30 |
+30 |
+- |
+- |
+- |
+Armament |
+4 Screen Launchers
+40 Screen Canisters(400 tons)
+16 NL/55 Naval Lasers
+40 Anti-Missile Systems
+200 tons AMS Ammunition
+40 Small Pulse Lasers
+20 ER Large Lasers
+20 ER PPCs
+16 Large Pulse Lasers
+16 LB 20-X Autocannons
+160 tons LB-X Ammunition
+20 Ultra/20 Autocannons
+200 tons Ultra Ammunition |
+|
+Notes |
+AT2 Design. Each bay also holds 16
+Small Craft. Crew of 500+ means plus
+Pilots, Techs, and Marines. Includes
+Lithium-Fusion Battery, and 2,660 tons
+of Lamellor Ferro-Carbide Armor. All
+values given in standard scale. |
+History |
+The Tsar-class Super Carrier is a
+redesign of the Olympus-class Super
+Carrier. NND felt the Olympus-class
+wasn't sufficiently armored for a
+vessel of its size. Being a carrier,
+designers decided to strip the Olympus
+of most its offensive weaponry,
+focusing more on a Anti-Fighter
+armament. The new
+Tsar-class is a considerable
+improvement over the Olympus. The Tsar-
+class carries an impressive 2,660 tons
+of Lamellor Ferro-Carbide Armor, which
+provides superb protection. The flanks
+of the vessel are more heavily armored
+then the nose or aft quarters, to
+better protect the flight bays. The
+new armament, geared more for dealing
+with fighters, consists of Pulse
+Lasers, Extended Range Lasers and
+Particle Projection Cannons, plus flak
+LB-X Autocannons and rapid-fire Ultra
+Autocannons. Anti-Missile Systems and
+Small Pulse Lasers provide point
+defense protection. The Tsar-class
+still retains the ability to transport
+twenty-four SLDF fighter wings, plus
+forty-eight small craft. Quarters for
+all personal were upgraded to the
+equivilant of first-class passengers.
+The marine battalion carried aboard has
+more luxurious quarters then Marines
+are use to. Like the Olympus-class,
+the Tsar-class has a Lithium-Fusion
+Battery. Unfortunetly, the Tsar-class
+is an expensive piece of hardware, and
+so no more then two would ever be
+built. |
+Warrior Reviews |
+Post Review |
+|
+Doc
+5/3/2001 5:45:35 PM |
+|
+|
+* denotes against Missiles only. Does not list the 4
+Screen Launchers. Their locations are the FR/FL & AR/AL |
+|
+|
+|
+Overall Rating
+|

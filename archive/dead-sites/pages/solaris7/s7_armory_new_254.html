@@ -1,0 +1,397 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<HTML>
+<HEAD>
+<TITLE>Solaris7 4th Capellan Hussars Dynasty Guard Armory</TITLE>
+</HEAD>
+
+<meta NAME="description" CONTENT="Solaris7, The Gaming World: Information for Classic Battletech Communities">
+<meta NAME="keywords" CONTENT="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,clan,clans,federation,commonwealth,suns,
+lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,
+periphery,inner,sphere,merc,mercs,mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,myomer,castle,brian,fortress,cache,
+combat,first,lord,,timeline,exodus,breakthrough,consolidation,age,war,imperium,reunification,good,years,crisis,civil,succession,general,aleksandr,terra,
+precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,romano,duke,prince,hanse,victor,tukayyid,sun,tzu,possession,warlord,
+takashi,theodore,wardens,crusaders,dragoons,sharilar,mori,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game">
+<meta NAME="author" CONTENT="George 'Skyhigh' Blouin">
+<link REL="stylesheet" TYPE="text/css" HREF="/Includes/Solaris7.css">
+<script language="JavaScript">
+<!--
+/*HM_Loader.js
+* by Peter Belesis. v4.1 010821
+* Copyright (c) 2001 Peter Belesis. All Rights Reserved.
+*/
+
+   HM_DOM = (document.getElementById) ? true : false;
+   HM_NS4 = (document.layers) ? true : false;
+    HM_IE = (document.all) ? true : false;
+   HM_IE4 = HM_IE && !HM_DOM;
+   HM_Mac = (navigator.appVersion.indexOf("Mac") != -1);
+  HM_IE4M = HM_IE4 && HM_Mac;
+
+//4.1
+ HM_Opera = (navigator.userAgent.indexOf("Opera")!=-1);
+ HM_Konqueror = (navigator.userAgent.indexOf("Konqueror")!=-1);
+
+HM_IsMenu = !HM_Opera && !HM_Konqueror && !HM_IE4M && (HM_DOM || HM_NS4 || HM_IE4);
+
+HM_BrowserString = HM_NS4 ? "NS4" : HM_DOM ? "DOM" : "IE4";
+
+
+if(window.event + "" == "undefined") event = null;
+function HM_f_PopUp(){return false};
+function HM_f_PopDown(){return false};
+popUp = HM_f_PopUp;
+popDown = HM_f_PopDown;
+
+
+HM_GL_MenuWidth          = 200;
+HM_GL_FontFamily         = "Trebuchet MS,Arial";
+HM_GL_FontSize           = 10;
+HM_GL_FontBold           = false;
+HM_GL_FontItalic         = false;
+HM_GL_FontColor          = "#FFFFFF";
+HM_GL_FontColorOver      = "#000000";
+HM_GL_BGColor            = "#444444";
+HM_GL_BGColorOver        = "#D98200";
+HM_GL_ItemPadding        = 2;
+
+HM_GL_BorderWidth        = 1;
+HM_GL_BorderColor        = "#444444";
+HM_GL_BorderStyle        = "solid"; //"inset";
+HM_GL_SeparatorSize      = 1;
+HM_GL_SeparatorColor     = "#666666";
+
+HM_GL_ImageSrc = "/images/HM_Menus/HM_More_black_right.gif";
+HM_GL_ImageSrcLeft = "/images/HM_Menus/HM_More_black_left.gif";
+
+HM_GL_ImageSrcOver = "/images/HM_Menus/HM_More_white_right.gif";
+HM_GL_ImageSrcLeftOver = "/images/HM_Menus/HM_More_white_left.gif";
+
+HM_GL_ImageSize          = 5;
+HM_GL_ImageHorizSpace    = 5;
+HM_GL_ImageVertSpace     = 5;
+
+HM_GL_KeepHilite         = false;
+HM_GL_ClickStart         = true;
+HM_GL_ClickKill          = 0;
+HM_GL_ChildOverlap       = 0;
+HM_GL_ChildOffset        = 0;
+HM_GL_ChildPerCentOver   = null;
+HM_GL_TopSecondsVisible  = .2;
+HM_GL_ChildSecondsVisible = .2;
+HM_GL_StatusDisplayBuild = 0;
+HM_GL_StatusDisplayLink  = 1;
+HM_GL_UponDisplay        = null;
+HM_GL_UponHide           = null;
+
+//HM_GL_RightToLeft      = true;
+HM_GL_CreateTopOnly      = HM_NS4 ? true : false;
+HM_GL_ShowLinkCursor     = true;
+
+// the following function is included to illustrate the improved JS expression handling of
+// the left_position and top_position parameters
+// you may delete if you have no use for it
+
+function HM_f_CenterMenu(topmenuid) {
+	var MinimumPixelLeft = 0;
+	var TheMenu = HM_DOM ? document.getElementById(topmenuid) : HM_IE4 ? document.all(topmenuid) : eval("window." + topmenuid);
+	var TheMenuWidth = HM_DOM ? parseInt(TheMenu.style.width) : HM_IE4 ? TheMenu.style.pixelWidth : TheMenu.clip.width;
+	var TheWindowWidth = HM_IE ? document.body.clientWidth : window.innerWidth;
+	//return Math.max(parseInt((TheWindowWidth-TheMenuWidth) / 2),MinimumPixelLeft);
+	return parseInt(TheWindowWidth / 2 - 495 + 150);
+	//return Math.max(parseInt((TheWindowWidth/2-385) + 150),MinimumPixelLeft);
+}
+
+if(HM_IsMenu) {
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Arrays.js' TYPE='text/javascript'><\/SCR" + "IPT>");
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Script"+ HM_BrowserString +".js' TYPE='text/javascript'><\/SCR" + "IPT>");
+}
+
+//-->
+</script>
+<body background="/images/website/specback.gif" link="#00FF00" vlink="#33CC33" alink="#009900" text="#FFFFFF" bgcolor="#000000" marginheight="0" marginwidth="0" leftmargin="0" topmargin="0">
+<table border="0" cellpadding="0" cellspacing="0" width="990" align="center">
+  <tr>
+    <td colspan="2" align="center"><a HREF="/"><img SRC="/images/website/HeaderLeft1.gif" WIDTH="145" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderCenter.gif" WIDTH="480" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderRight1.gif" WIDTH="145" HEIGHT="100" BORDER="0"></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+	<table width="100%" BORDER="0" CELLPADDING="1" CELLSPACING="0" ALIGN="CENTER">
+    <form method="post" action="/Search.asp" id="form1" name="form1">
+      <tr>
+        <td><input TYPE="TEXT" NAME="SearchString" VALUE SIZE="15" STYLE="	WIDTH:100;
+						BACKGROUND:#444444;
+						BORDER-RIGHT:#222222 thin solid;
+						BORDER-LEFT:#222222 thin solid;
+						BORDER-TOP:#222222 thin solid;
+						BORDER-BOTTOM:#222222 thin solid;
+						FONT-FAMILY:Verdana;
+						HEIGHT:20px;
+						COLOR: #009900;">&nbsp;
+			<input TYPE="SUBMIT" VALUE="Go!" CLASS="Button" STYLE="	FONT-SIZE:8pt;
+						WIDTH:30px; 
+						HEIGHT:20px;" id="SUBMIT1" name="SUBMIT1"></td>
+      </tr>
+    </form>
+    </table>
+    <img border="0" src="/images/website/Nav-Top.gif" WIDTH="150" HEIGHT="25"><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu1',event)" onMouseOut="HM_f_PopDown('elMenu1')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Members.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu4',event)" onMouseOut="HM_f_PopDown('elMenu4')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Communications.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu6',event)" onMouseOut="HM_f_PopDown('elMenu6')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Armory.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu5',event)" onMouseOut="HM_f_PopDown('elMenu5')" onClick="return false">
+    <img border="0" src="/images/website/Nav-TechReadout.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu2',event)" onMouseOut="HM_f_PopDown('elMenu2')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Fiction.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu8',event)" onMouseOut="HM_f_PopDown('elMenu8')" onClick="return false">
+    <!--<a HREF="/Planets/PlanetList.asp">-->
+    <img border="0" src="/images/website/Nav-Planet.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu3',event)" onMouseOut="HM_f_PopDown('elMenu3')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Links.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Gallery/ImageList.asp">
+    <img border="0" src="/images/website/Nav-Gallery.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Files/Downloads/">
+    <img border="0" src="/images/website/Nav-Downloads.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/NewAdditions.asp">
+    <img border="0" src="/images/website/Nav-NewAdditions.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Projects/ProjectList.asp">
+    <img border="0" src="/images/website/Nav-Project.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu7',event)" onMouseOut="HM_f_PopDown('elMenu7')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Ladder.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <img border="0" src="/images/website/Nav-Bottom.gif" WIDTH="150" HEIGHT="25"><br>
+    
+    <br>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_new">	<input type="hidden" name="cmd" value="_xclick">	<input type="hidden" name="business" value="e-mail-removed">	<input type="hidden" name="no_note" value="1">	<input type="hidden" name="currency_code" value="USD">	<input type="hidden" name="tax" value="0">	<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but04.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">	</form>
+    <br>
+    <a href="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/CBT.gif" border=0></a>
+	<br><br>
+    <A HREF="http://www.battlecorps.com" target="_new"><img src="/Images/Sites/Battlecorps.gif" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/b_fix_fanpro.png" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/cbt20.gif" border=0></a>
+    </td>
+    <td valign="top" align="left">
+    
+    <a NAME="TopOfPage"></a><br>
+<table border="0" cellpadding="2" cellspacing="0" width=800>
+
+  <TR>
+    <TD ALIGN="CENTER"><IMG SRC="http://home.attbi.com/~schloe/capcon_ancient.jpg" BORDER=0></TD>
+  </TR>
+</TABLE>
+
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="Header">4th Capellan Hussars Dynasty Guard</TD>
+  </TR>
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="ColumnHeader">
+    <TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0 WIDTH=100%>
+      <TR>
+        <TD>
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Company President: </TD>
+		    <TD CLASS="ColumnHeader"><A HREF="/Members/MemberProfile.asp?ID=645">Capellan Confederation</A></TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Planetary Location: </TD>
+		    <TD CLASS="ColumnHeader"><A CLASS="NewsLink" HREF="../Planets/PlanetInfo.asp?ID=1149">Liao</A></TD>
+		  </TR>
+		</TABLE></TD>
+		<TD VALIGN="TOP" WIDTH=50% ALIGN="RIGHT">
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Date Founded: </TD>
+		    <TD CLASS="ColumnHeader">3/28/2003</TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Last Update: </TD>
+		    <TD CLASS="ColumnHeader">4/8/2003</TD>
+		  </TR>
+		</TABLE></TD>
+	  </TR>
+	</TABLE></TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=2>
+    This is a work in Progress... <BR><BR>The 4th is configured as an amoured cavalry regiment. <BR>It's current organization is as follows:<BR><BR>1st  Guard Squadron<BR> 	1st Guard HQ Troop<BR>A Guard Troop<BR>B Guard Troop<BR>C Guard Troop<BR>D Tank Company<BR>	E Hoover Tank Company<BR><BR>2nd Guard Squadron <BR>2nd Guard HQ Troop<BR>F Guard Troop<BR>G Guard Troop<BR>H Guard Troop<BR>I Tank Company<BR>	J Mechanized Infantry Troop<BR><BR>3rd Guard Squadron<BR>3rd Guard HQ Troop<BR>K Guard Troop<BR>L Guard Troop<BR>M Guard Troop<BR>N Tank Company<BR>	O Mechanized Infantry Troop<BR><BR>4th Hussar Air Guard Squadron<BR>	Air Guard HQ Troop<BR>	A Aero Scout Troop<BR>	B Aero Scout Troop<BR>	C Aero Scout Troop<BR>	D Aero Transport Troop<BR><BR>Unit info:<BR>  The 1st Guard Squadron just returned to Liao. The 1st was the last to return after an extended stay in the Xin Sheng province, now known as the St. Ives province.  There it preformed peacekeeping operations and training for the returning Capellan citizens. <BR>  The 1st, unlike the 2nd and 3rd, is the heaviest of the three Hussar Squadrons.  A Guard, and B Guard comprise almost exclusively of Assault class Battlemechs. <BR>  To make up for the lack of speed from the Assault ‘mechs, the 1st also fields a Hoover Tank Company.  E Hoover Tank Company uses the latest in military hardware to deliver infantry to the battlefield.   <BR><BR>1st  Guard Squadron<BR> <BR>1st Guard HQ Troop<BR>6 Battlemechs (1 Lance of Catapults), 1 Mobile Command Vehicle, 4 Transport Trucks <BR>A Guard Troop<BR>12 Battlemechs, <BR>B Guard Troop<BR>12 Battlemechs<BR>C Guard Troop<BR>12 Battlemechs<BR>D Tank Company<BR>	10 Armored Tanks<BR>E Hoover Tank Company<BR>10 Armored Hoover Tanks, 4 Hoover Transports, 4 Infantry Platoons, 1 Fa Shih Platoon.<BR>  <BR><BR>  The 2nd Squadron holds the distinct privilege of guarding the Royal Palace on Liao.  The 4th rotates this honor throughout the 3 squadrons, but because of the deployment of the 3rd Guard Squadron to Acamr in the spring of ’64 the 2nd Squadron has held this post for over two years.  Because of this prolonged stay as the Honor Guard, the 2nd Squadron will receive the next combat deployment given to the 4th Hussars.<BR>  Although, typically not the lead elements of the 4th the 2nd Squadron does train extensively with the Liao Conservatory of Military Arts Academy cadre.  Exceptional students are often offered a spot on the 2nd’s roster.  Because of this constant training in no way should one believe the 2nd is sword is dull.  On the contrary, the 2nd is one of the most well disciplined units in the Capellan Confederation.<BR>  The 2nd, when in combat, relies heavily on it’s VTOL assets. B Aero Guard Troop is attached to the 2nd during combat operations. <BR>    <BR>2nd Guard Squadron <BR><BR>2nd Guard HQ Troop<BR>6 Battlemechs (1 Lance of Catapults), 1 Mobile Command Vehicle, 4 Transport Trucks <BR>F Guard Troop<BR>12 Battlemechs, 1 Fa Shih Battlearmor Platoon<BR>G Guard Troop<BR>12 Battlemechs, 1 Fas Shih Battlearmor Platoon<BR>H Guard Troop<BR>12 Battlemechs, 1 Fa Shih Battlearmor Platoon<BR>I Tank Company<BR>	10 Armored Tanks<BR>J Mechanized Infantry Troop<BR>	3 Infantry Platoons, 12 APC, 1 Fa Shih Battlearmor Platoon<BR><BR><BR>  Lead by Zhong-shao Lorraine Lee the 3rd Squadron is the most technologically advanced unit in the 4th Hussars. It is on par with the units of the 1st Hussars Regiment, but not as heavy as the 1st. It is the elite of the 4th Hussars.  3rd Squadron is typically the tip of the spear, spearheading most planetary assaults.<BR>  Seeing combat in recent months on the small planet of Acamar, 3rd Squadron uses it’s technological and human assets to over come the enemy.  Normally not willing to risk the loss of these advanced units, the action on Acamar was contained to small skirmishes with local militia and mercenary units.<BR>  C Aero Scout Troop of the 1st Air Guard Squadron is commonly attached to the 3rd Squadron.  The Aero Scout Troop VTOLs are the eyes of the Guard Squadrons.  <BR><BR><BR>3rd Guard Squadron<BR><BR>3rd Guard HQ Troop<BR>6 Battlemechs (1 Lance of Catapults), 1 Mobile Command Vehicle, 4 Transport Trucks <BR>K Guard Troop<BR>12 Battlemechs<BR>L Guard Troop<BR>12 Battlemechs (1st Lance is a C3 Lance)<BR>M Guard Troop<BR>12 Battlemechs, 1 Fa Shih Battlearmor Platoon<BR>N Tank Company<BR>	10 Armored Tanks<BR>O Mechanized Infantry Troop<BR>	3 Infantry Platoons, 12 APC, 1 Fa Shih Battlearmor Platoon<BR><BR><BR><BR><BR>This is a work in Progress... <BR><BR>The 4th is configured as an amoured cavalry regiment. <BR>It's current organization is as follows:<BR><BR><BR><BR></TD>
+  </TR>
+</TABLE>
+<BR>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=4 CLASS="Header">Miniature</TD>
+  </TR>
+
+  <TR>
+    <TD CLASS="ColumnHeader">Preview</TD>
+    <TD CLASS="ColumnHeader">Info</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">V</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">R</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=95';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=95"><IMG SRC="/Files/Members/645/IM000655.jpg" 
+    HEIGHT="67" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=95">4th Capellan Hussar Tank Company</A> (Custom Miniature)<BR>
+    The 4th Capellan Hussars use the Ontos Heavy Tanks as their main battle tank.  Supported by four Hunter support tanks, three Vendetta and one Pegasus Scout tank the members of 'D' Tank Company of the 1st Guard Squadron have seen minor combat.    </TD>
+    <TD NOWRAP ALIGN="CENTER">169</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=96';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=96"><IMG SRC="/Files/Members/645/IM00083335_2.jpg" 
+    HEIGHT="67" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=96">Fa Shih Battle Amour</A> (FA-SHIH Battle Armor)<BR>
+    Combined Arms is the name of the game for the 4th.  The 4th Hussars employs the newest of the Liao Battle armor: the Fa Shih. Seen here with a formidable Awesome class battlemech and their VTOL transport, the FA Shih give added versatility to the Commander's arsenal. </TD>
+    <TD NOWRAP ALIGN="CENTER">509</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=107';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=107"><IMG SRC="/Files/Members/645/4th_Vindi1.JPG" 
+    HEIGHT="67" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=107">Vindicator</A> (VND-3L Vindicator)<BR>
+    The 4th boast a number of these classic Capellan Mechs. </TD>
+    <TD NOWRAP ALIGN="CENTER">222</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=108';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=108"><IMG SRC="/Files/Members/645/4th_Thunder1.JPG" 
+    HEIGHT="67" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=108">Thunder</A> (Custom Miniature)<BR>
+    The Thunder Battlemech is an original Capellan design.  Existing only in few Capellan units, the 4th was able to secure four of these fierce fighting machines.</TD>
+    <TD NOWRAP ALIGN="CENTER">207</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=109';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=109"><IMG SRC="/Files/Members/645/4th_Command1.JPG" 
+    HEIGHT="67" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=109">Lao Hu</A> (Lao Hu)<BR>
+    The Lao Hu is becoming very popular in the Capellan military.  Piloted by Sang-shao Brian Nguyen of the L Troop 3rd Guard Squadron, this particular Lao Hu fields the ultra-rare C3 Master Computer.  His lance mates, also fielding the C3 slave computers in their Sha Yu battlemechs, coordinate their lighting fast attacks with grace and precision.     </TD>
+    <TD NOWRAP ALIGN="CENTER">239</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=111';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=111"><IMG SRC="/Files/Members/645/Awesome.JPG" 
+    HEIGHT="67" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=111">4th Awesom</A> (Awesome)<BR>
+    The 4th uses the 4 PPC veriant. Massive fire power = Massive Heat</TD>
+    <TD NOWRAP ALIGN="CENTER">247</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=112';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=112"><IMG SRC="/Files/Members/645/LiaoC3team.jpg" 
+    HEIGHT="67" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=112">4th's C3 Team</A> (Sha Yu)<BR>
+    The 4th fields one C3 team. </TD>
+    <TD NOWRAP ALIGN="CENTER">267</TD>
+    <TD NOWRAP ALIGN="CENTER">2</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=113';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=113"><IMG SRC="/Files/Members/645/Jav1.JPG" 
+    HEIGHT="67" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=113">Capellan Javelin?</A> (Javelin)<BR>
+    Common in the 4th are salvaged ‘Mechs.  Soon to be phased out and sent to a needy Reserve Cavalry regiment, this old work horse is counting down the days to retirement. </TD>
+    <TD NOWRAP ALIGN="CENTER">292</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=114';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=114"><IMG SRC="/Files/Members/645/Green.jpg" 
+    HEIGHT="67" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=114">Yu Huang</A> (Yu Huang)<BR>
+    Fielding 4 of these glorious machines the Dynasty Guard protect the homeworld of the House of Liao: Liao
+</TD>
+    <TD NOWRAP ALIGN="CENTER">305</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+</table>
+
+<BR>

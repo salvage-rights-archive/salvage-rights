@@ -1,0 +1,222 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+
+function adminAlertPopUp(url)
+{
+    if (confirm('Do you want to report this design to the Moderators?'))
+    {
+    alert = window.open(url, "Alert", "width=200,height=200");
+    window.alert.focus();
+    }
+}
+
+function updateFloat(element, add_y)
+{
+    var y = 0;
+    var floater = Get_Object(element);
+    if (document.body.scrollTop) { y=document.body.scrollTop; }
+    if (document.documentElement.scrollTop) {y=document.documentElement.scrollTop; }
+    floater.style.top = y + add_y;
+}
+
+function Get_Object(name) {
+  var fobj
+  if (document.getElementById) {
+    fobj = document.getElementById(name);
+  } else if (document.all) {
+    fobj = document.all[name];
+  } else if (document.layers) {
+    if (document.layers[name]) {
+      fobj = document.layers[name];
+    } else {
+      fobj = document.layers.testP.layers[name];
+    }
+  }
+  return fobj
+}
+
+var ns6 = (document.getElementById)? true:false;
+var ns4 = (document.layers)? true:false;
+var ie4 = (document.all)? true:false;
+
+function getPageCoords (element) {
+  var coords = {x: 0, y: 0};
+  while (element) {
+    coords.x += element.offsetLeft;
+    coords.y += element.offsetTop;
+    element = element.offsetParent;
+  }
+  return coords;
+}
+
+function ShowPopup(sDivName){
+	var Marker;
+	var DivToShow;
+	var MarkerPos;
+
+	if (ns4) DivToShow=document.layers[sDivName]
+		else if (ie4) DivToShow=document.all[sDivName]
+	else if (ns6) DivToShow=document.getElementById(sDivName);
+
+	if (ns4) Marker=document.layers["DivMarker"]
+		else if (ie4) Marker=document.all["DivMarker"]
+	else if (ns6) Marker=document.getElementById("DivMarker");
+
+	MarkerPos=getPageCoords(Marker);
+
+	//DivToShow.style.top = MarkerPos.y;
+	//DivToShow.style.left = MarkerPos.x;
+
+	if (ns4) {
+		getStyleRef(sDivName).top = MarkerPos.y + 230;
+		getStyleRef(sDivName).left = MarkerPos.x + 520;
+	}
+	else {
+		DivToShow.style.top = MarkerPos.y;
+		DivToShow.style.left = MarkerPos.x;
+	}
+
+	if (ns4) DivToShow.visibility = "show"
+		else if (ie4) DivToShow.style.visibility = "visible"
+	else if (ns6) DivToShow.style.visibility="visible";
+
+}
+
+function getStyleRef(id)
+{
+  var value = false;
+
+  if(document.layers)
+    value = document.layers[id];
+  else
+  {
+    if(document.all)
+      value = document.all[id];
+    else
+    {
+      if(document.getElementById)
+        value = document.getElementById(id);
+    }
+    if(value)
+      value = value.style;
+  }  //  end else
+
+  return value;
+}  //  end function
+
+function HidePopup(sDivName){
+	if (ns4) document.layers[sDivName].visibility = "hidden"
+	else if (ie4) document.all[sDivName].style.visibility = "hidden"
+	else if (ns6) document.getElementById(sDivName).style.visibility="hidden";
+}
+//-->
+</script>
+<link REL="stylesheet" TYPE="text/css" HREF="/TRO/Includes/TRO.css">
+<body onscroll="updateFloat('floatingDiv', 5);">
+
+<div class="UpperRightFloat" id="floatingDiv">
+
+<a href="javascript:window.print();"><img src="/Boards/images/icon_print.gif" border="0" alt="Print" title="Print" /></a>&nbsp;
+<a href="javascript:window.close();"><img src="/images/icons/window_delete.png" border="0" alt="Close Window" title="Close Window" /></a>
+</div>
+
+<center><font class="SmallText">
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #65<br>
+SATURDAY, SEPTEMBER 11, 2004<BR>
+615 DOWNLOADS<BR><BR></font></center>
+<table WIDTH="675" CELLPADDING="0" CELLSPACING="0" BORDER="0">
+  <tr>
+    <td valign="top">
+	<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+	  <tr>
+	    <td COLSPAN="2" ALIGN="CENTER" Class="Header"><b>Stalker&nbsp;MK-2</b></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Level:</td>
+	    <td>
+	    Custom Level 2 / 3060</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Technology:</td>
+	    <td>
+	    Inner Sphere&nbsp;PA(L)&nbsp;Humanoid</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td><font FACE="" SIZE="2">Designer: </td>
+	    <td>
+	    <a href="" onClick="window.opener.location.href='/Members/MemberProfile.asp?ID=488'; return false;">Spectre</a></td>
+	  </tr>
+	  <tr Class="AltRow">
+	    <td><font FACE="" SIZE="2">Armory: </td>
+		<td>
+		<a href="" onClick="window.opener.location.href='/Armory/ArmoryInfo.asp?ID=194';window.opener.focus(); return false;">S.P.E.C.T.R.E. Armories</a></td>
+	  </tr>
+		
+		 <tr Class="MainRow">
+		   <td colspan="2" align="center"><font SIZE="1" FACE="">&nbsp;</font></td>
+		 </tr>
+		
+	</table>
+	
+<br>
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+  <TR>
+    <TD COLSPAN=3 CLASS="Header">Faction Availability</TD>
+  </TR>
+</table>
+<div class="FactionList" id="FactionList">
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+
+  <TR CLASS="MainRow">
+	
+	<TD ALIGN="CENTER"><IMG SRC='/Images/Logos/ClanNovaCat(old).jpg' BORDER=0 HEIGHT=20 WIDTH=20></TD>
+    <TD>Clan Nova Cat</TD>
+    <TD CLASS="SmallText">Clan</TD>
+
+  </TR>
+
+</table>
+</div>
+</td>
+    <td VALIGN="TOP" ALIGN="RIGHT">
+    <table WIDTH="325" HEIGHT="100%" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+      <tr>
+        <td ALIGN="CENTER" Class="Header"><font class="SmallText">BATTLEROM IMAGE NOVEMBER&nbsp;24, 3063</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><font class="SmallText">** FOR LOKI USE ONLY **</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><IMG SRC='/images/TRO/BattleArmor/Kage LT.jpg' HEIGHT='288' WIDTH='325'></td>
+      </tr>
+    </table>
+    </td>
+  </tr>
+  <tr>
+    <td COLSPAN="2"><BR>
+    Type/model: Stalker MK-2 Exoskeleton battle armor<BR>Tech: Inner Sphere<BR>Weight Class: PA (L)<BR>Rules: Level 2, custom<BR><BR>Ground speed: 3 MP<BR>Jump capacity: 2<BR>UMU movement: -<BR>VTOL movement: -<BR><BR>Armor Type: Standard<BR>Manufacturer:  Terran Commonwealth<BR>Location: Irece<BR><BR>Overview:<BR>The Stalker MK-2 is the upgraded version to the original Stalker exoskeleton armor.  Like its brother, the MK-2 is based on the suits used by the DEST.  Unlike the MK-1, however, its statistics have changed.  <BR><BR>After their cruel defeat against a squad of DEST armor (during a training period), Zane made the requirement that the Stalker had to possess more anti-mech power while and an enhanced sniping capability.  The result was slightly stronger but had a downgrade of anti-personnel abilities.  <BR><BR>The SRM/2 launcher was replaced with a Tsunami Heavy Gauss Rifle and the AP weapon on their mounts was replaced with infantry standard gauss rifles.  In essence, the MK-2 became more of a sniper, thus giving more justification to the name, Stalker. <BR><BR>Capabilities:<BR>The Stalker MK-2 has many new augmentations that boost its capabilities.<BR><BR>The twin AP mounts in the right arm have been removed and replaced with a Tsunami heavy gauss rifle.  Alongside it is a cache of three magazines in the back that stretch the armor’s usefulness in the field.  One of the Armored gloves has been swapped for a basic manipulator for more physical strength.  Lastly, a heat sensor has been installed in the back to give a warrior the ability to see human being easier in the dark.  This system also allows the user to find mechs hidden in the shadows.<BR><BR>Deployment:<BR>Only in the Terran Commonwealth.<BR>________________________________________________________________________<BR><BR>MANIPULATORS:<BR><BR>LEFT ARM:<BR>Armored Glove<BR>RIGHT ARM:<BR>---------Basic Manipulator<BR>________________________________________________________________________<BR><BR>WEAONS/EQUIPMENT PLACEMNETS:<BR><BR>LEFT ARM:<BR>AP weapons mounts x2 (W. infantry gauss rifles each)<BR><BR>RIGHT ARM:<BR>Tsunami Heavy Gauss Rifle<BR><BR>BODY:<BR>Tsunami Heavy Gauss Rifle ammo (3 extra magazines) (15 kg)<BR>Heat Sensor<BR>________________________________________________________________________<BR><BR>TOTAL COST: 219,060 c-bills<BR>SLOTS LEFT: 0  <BR>WEIGHT LEFT: 0<BR></td>
+  </tr>
+  <tr>
+	  <td HEIGHT="15"></td>
+  </tr>
+  <tr>
+    <td colspan=2 align="center">
+
+	</td>
+  </tr>
+</table>

@@ -1,0 +1,163 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=14748
+WAYBACK CAPTURE: 20101217173828
+FILE: pages/solaris7/s7_design_battlemech_14748.html
+TITLE: Super Awsume AWE-s12
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14748
+TUESDAY, DECEMBER 14, 2010
+149 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14748 ]
+Super Awsume AWE-s12
+Level: Custom Level 2 / 3060
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 100 Tons
+Designer: Vidar
+Armory: snake custom chop shop
+Super Awesome AWE-s12
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3070 |
+Earliest Production Year: |
+3067 |
+Extinct By: |
+Never |
+Looking at the Awesome II I remember this moster sitting un fluffed in my SSW file and thought I would share the insanity.  This is what happens when you stuff 3 H-PPC in an Awesome the size has go up as well as engine rating just to fit al the DHS in.  You could go slower and add secondary weapons but this is just so silly that I like it.
+Technology Base: |
+Inner Sphere |
+100.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+28,013,333 C-Bills |
+BV2: |
+2,262 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+10.00 |
+Engine: |
+400 |
+XL Fusion Engine |
+26.50 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+20 (40) - Double (16 in engine) |
+10.00 |
+Heat Sink Locations: 3 LA, 1 RA |
+Gyro: |
+XL |
+2.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA    R: SH+UA |
+Armor: |
+296 points - Standard Armor |
+18.50 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+31 |
+49 |
+Center Torso (rear): |
+|
+12 |
+R/L Torso: |
+21 |
+31 |
+R/L Torso (rear): |
+|
+11 |
+R/L Arm: |
+17 |
+31 |
+R/L Leg: |
+21 |
+40 |
+Weapons and Ammo |
+Location |
+Heat |
+Awesome |
+Tonnage |
+Heavy PPC |
+RT |
+15 |
+4 |
+10.00 |
+Heavy PPC |
+LT |
+15 |
+4 |
+10.00 |
+Heavy PPC |
+RA |
+15 |
+4 |
+10.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 10 |
+Points: 23 |
+4 |
+4 |
+5 |
+5 |
+0 |
+4 |
+0 |
+Structure: 4 |
+|
+Special Abilities: ENE, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+12/16/2010
+Warlock
+Now thats a Awsome! :)
+But i do like luchos idea, and with the reach of the HPPC, speed is not that importent. An d the price of the mech would go down quit a bit.
+12/15/2010
+Ice Hellion
+It has the "I am an advanced Awesome: come and get me" feeling :P
+Nice job.
+12/15/2010
+lucho
+yeah, it's silly, no ifs, ands, or buts. Dropping down to 3/5/0, SFE and compact gyro, you could mount 24 heatsinks, the triple HPPC salute, and still have one ton to play with. And all without XL engine and gyro. That would capture the Awesome feel.
+*EDIT*
+True dat. I sacrificed the actuators to mount the DHS, and take comfort in being able to flip arms (an HPPC in each arm, and the third in the CT. thus the compact gyro). 4 DHS in each torso, 2 in each arm, and 12 in the engine.
+12/14/2010
+Ogre4Hire
+Hmm, the XL engine really breaks the "Awesome" feel (the variant from 3050 notwithstanding).
+12/15/2010
+Vidar
+Design Updated
+The slower 3/4 starts having issues fittting in all the HS, try it. No room with the legs and keeping the lower arms like all awesomes seem to have.

@@ -1,0 +1,252 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9102
+WAYBACK CAPTURE: 20071011033831
+FILE: pages/solaris7/s7_design_battlemech_9102.html
+TITLE: Griffin "Grief" GRF-SAW1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9102
+FRIDAY, OCTOBER 05, 2007
+37 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9102]
+|
+Griffin "Grief" GRF-SAW1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Queek One-Eye |
+Armory: |
+Northwind Armour Solutions |
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE FEBRUARY 2, 3067 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+GRF-SAW1 Griffin "Greif"
+Mass: 55 tons
+Chassis: Earthwerks GRF
+Power Plant: Defiance Motors 275 XL
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: Rawlings 55
+Jump Capacity: 150 meters
+Armor: Starshield A with CASE
+Armament:
+Staghorn ER PPC
+2x Jurgen PulsarS
+NW41 L15IV Pack
+Manufacturer(s):
+Northwind Armour Solutions
+Communications System: Neil 6000
+Targeting & Tracking System: RCA Instatrac Mark X
+Overview:
+A customized Griffin, the Greif replaces the LRM 20 with
+a LRM 15 with Artemis and adds in two small pulse lasers
+to provide extra close ranged punch. The Greif redesign
+was commissioned by Sgt. Peter Stryker of the Republican
+Guards in an attempt to increase the effectiveness of his
+beloved Griffin, which has survived pretty much every
+major engagement the Guards have been in unscathed
+while having destroyed over a company of mechs to
+date.This redesign is also available to the general public
+for only 10,323,208 c-bills so contact your nearest
+Northwind Armour Solutions Salesperson today.
+Type: GRF-SAW1 Griffin "Greif"
+Technology Base: Inner Sphere Level 2 3050
+Tonnage: 55
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+Mass |
+Internal Structure: |
+|
+|
+|
+5.5 |
+Engine: |
+275 XL |
+|
+|
+8.0 |
+|
+Walking MP: |
+5 |
+|
+Running MP: |
+8 |
+|
+Jumping MP: |
+5 |
+Heat Sinks: |
+14 [28] |
+|
+|
+4.0 |
+Gyro: |
+|
+|
+|
+3.0 |
+Cockpit: |
+|
+|
+|
+3.0 |
+Armor Factor: |
+152 |
+|
+|
+9.5 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+18 |
+20 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+R/L Torso: |
+13 |
+20 |
+|
+R/L Torso (Rear): |
+|
+6 |
+|
+R/L Arm: |
+9 |
+14 |
+|
+R/L Leg: |
+13 |
+18 |
+BV : 1391 Cost : 10323208
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+Jump Jet(s) |
+|
+CT |
+1 |
+0 |
+0.5 |
+LRM-15 |
+|
+RT |
+3 |
+5 |
+7.0 |
+Artemis IV FCS |
+|
+RT |
+1 |
+0 |
+1.0 |
+@LRM-15 (16) |
+|
+LT |
+2 |
+0 |
+2.0 |
+2 Jump Jet(s) |
+|
+LL |
+2 |
+0 |
+1.0 |
+2 Jump Jet(s) |
+|
+RL |
+2 |
+0 |
+1.0 |
+Small Pulse Laser |
+|
+LA |
+1 |
+2 |
+1.0 |
+Small Pulse Laser |
+|
+LA |
+1 |
+2 |
+1.0 |
+ER PPC |
+|
+RA |
+3 |
+15 |
+7.0 |
+CASE |
+|
+LT |
+1 |
+0 |
+0.5 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Queek One-Eye |
+0 |
+10/8/2007 |
+|
+Yeah...I'm usually facing opponents who love fast little buggers, so the SPLs are a god send. I don't like using ER lasers or regular lasers for this because they don't get that all important -2 to hit mod. |
+Cowboy |
+3 |
+10/8/2007 |
+|
+Solid Design.. I think I would actually ( OMG DON'T QUOTE ME) Agree with POD on this one. I think the addition of M. Las ( not ER.. GOD NOT ER) would be something to shoot for here.
+The design is solid, but I just don't see a need for the SPL. Not on this particular design.. Then again.. there is always that one chance, something could get in close, what with movements like the smaller mechs must have, so I guess I can see it, I just would prefer to see the SPL replaced with MED Las.
+Good, solid design. I like it. |
+Ice Hellion |
+0 |
+10/6/2007 |
+|
+A good change for the LRM but the introduction of Small Pulse Lasers in a fire support 'Mech is not really a good choice.
+Ironraven is also right about the overheating and the save of some weight to increase your armor. |
+Ironraven |
+0 |
+10/5/2007 |
+|
+Like the switch to the LRM-15, with the ArtIV it gives you the same kind of perfomance with more ammunition and less heat. I do agree with PoD's assesment of the value of the SPL, but not with changing it- a mech can only beat it's equivalent BV in infantry by running away or killing all of them.
+My grumble is again over cooling- 2 SPLs are 4pts of heat with a max range of 3 hexes, the LRM-15 is 5 with an effective minimum range of 7 hexes. You will never bring both to the same target. I would have stripped out two DHS for something more useful, and you'd still be doing a long range alpha (20pts) and jumping (4pts) and be running frosty. The Griffens can usually use a little more armour, and this is no exception- what is there is good, but you've got wasted mass that could have been used to make your armour better. |
+Prince of Darkness |
+0 |
+10/5/2007 |
+|
+Personally, since I find the SPL's are only really effective for anti-infantry, I'd replace them with Medium Lasers, or ER Mediums. |
+|

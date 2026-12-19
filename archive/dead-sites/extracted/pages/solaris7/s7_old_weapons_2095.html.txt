@@ -1,0 +1,82 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2095
+WAYBACK CAPTURE: 20010601001004
+FILE: pages/solaris7/s7_old_weapons_2095.html
+TITLE: Daisy Cutter
+
+|
+Custom Weaponry |
+Daisy Cutter |
+BattleMech |
+|
+This weapon was first employed during the 20th century on Terra. The purpose of this weapon was to clear landing zones for VTOL's in dense jungle. This weapon is a modified version of that weapon. It throws a fuel-air bomb on a lobing trajectory into a nearby hex. The bomb explodes before it touches the ground, and any forest in the hex it lands in is cleared automaticaly. Any battlemech caught in its devestating blast radius suffers 8 damage as determined by the bettlemech punch location table. Vehicles caught in the blast suffer 8 damage to the turret. If there is no turret, it suffers 2 damage to every location. If a VTOL is unlucky enough to be caught in the blast, it is knocked out of the air and crashes. If the VTOL is grounded, deal 2 damage to all locations, including the rotor. Aerospace fighters may not be hit with this weapon unless grounded. The to hit for this weapon is rolled per the immobile target modifiers. The weapon may not be fired in a direct fire arc.
+|
+|
+Notes:  Modified fule-air bomb.
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+1 |
+2 |
+4 |
+6 |
+|
+|
+Weight: |
+10 tons |
+|
+Damage: |
+8 |
+Heat: |
+4 |
+|
+Criticals: |
+2 |
+Ammo: |
+10 |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+Symon
+11/3/2000 5:59:49 PM |
+|
+|
+Well, I have news for you. This weapon was used in
+Vietnam, and it is a fuel-air bomb. In addition, it is the
+united state's second most powerful weapon (second to the
+nuke). If you don't belive me, just look it up in the
+history books. |
+|
+|
+lyden
+9/2/2000 10:17:16 PM |
+Rating 3
+|
+|
+I have news for you: the daisy cutter was a 20,000 pound
+bomb. Not a fuel air weapon. Nice write up, though. |
+|
+|
+|
+Overall Rating
+3   |

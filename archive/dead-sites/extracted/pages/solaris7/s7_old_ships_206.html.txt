@@ -1,0 +1,105 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=206
+WAYBACK CAPTURE: 20000623062738
+FILE: pages/solaris7/s7_old_ships_206.html
+TITLE: Magellan  11 Class Jumpship
+
+Magellan 11 Class Jumpship
+Designer: e-mail-removed
+Tech: Standard
+Introduced: 3058
+Mass: 850,000 tons
+Length: 5,000 meters
+Width: N/A meters
+Height: N/A meters
+Sail Diameter: 2,500 meters
+Fuel: 350 tons
+Tons/Burn-day: 43.59
+Safe Thrust: .5
+Maximum Thrust:
+Sail Integrity: 12
+KF Drive Integrity: 15
+Heat Sinks: 240
+Structural Integrity: 32
+Armor
+Fore: 35
+Fore-Sides: 45
+Aft-Sides: 45
+Aft: 32
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+Laser |
+9 |
+- |
+- |
+1 |
+- |
+- |
+Aft |
+Laser |
+9 |
+- |
+- |
+1 |
+- |
+- |
+Nose |
+NGauss |
+1 |
+- |
+- |
+- |
+1 |
+- |
+Nose |
+PPC |
+15 |
+- |
+- |
+- |
+1 |
+- |
+Cargo: 560,324 tons
+Bay 1:
+Cargo
+(1)
+2
+Door(s)
+Bay 2:
+Small Craft
+(2)
+3 Door(s)
+Bay 3:
+Fighters
+(3)
+5 Door(s)
+Dropship Capacity: 12
+Grav Deck: 3
+Escape Pods: 9
+Life Boats: 4
+Crew: 56
+Armament
+1 Nose mounted Gauss rifle, 4 tons ammo
+1 Nose mounted PPC
+2 Aft mounted Large lasers
+Notes: This ship is one of the newest designs
+available to the Inner Sphere. As per
+design all passengers and crew have
+quarters aboard the ship's three Grav
+Decks, it also features a series of
+double swing arms for DropShip docking
+as well as a miniature HPG.
+History: First introduces in 3058 after a joint
+project between NAIS and ComStar the
+Magellan II offers extensive cargo
+capacity, massive DRopShip carrying
+capacity, the convinience of three Grav
+Decks, and a thick hide.

@@ -1,0 +1,190 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=451
+WAYBACK CAPTURE: 20050827082328
+FILE: pages/solaris7/s7_design_battlemech_451.html
+TITLE: Apharmd Striker RVR-33S1
+
+Apharmd Striker - RVR-33S1 : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #451
+SUNDAY, MAY 25, 2003
+UPDATE: 10/30/2004
+208 DOWNLOADS
+Apharmd Striker RVR-33S1 |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+70 Tons |
+Designer: |
+Cypher Himura |
+Armory: |
+Apharmd Industries |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE JANUARY 30, 3050 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 280 |
+16T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+4 MP |
+Double Heat Sinks: |
+15 [30] |
+5T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+3.5 |
+13.5 |
+Head |
+3 |
+9 |
+Center Torso |
+22 |
+32/11 |
+L/R Torso |
+15 |
+22/8 |
+L/R Arm |
+11 |
+22 |
+L/R Leg |
+15 |
+30 |
+|
+Standard |
+Battle Value: |
+1648 |
+|
+C-Bill Cost: |
+7,095,574 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LRM-15 |
+LT |
+3 |
+7 |
+1 |
+Artemis IV FCS |
+LT |
+1 |
+1 |
+2 |
+Ammo (LRM-15) 8 |
+LT |
+2 |
+2 |
+2 |
+Medium Laser |
+LT |
+2 |
+2 |
+1 |
+Jump Jets |
+LT |
+1 |
+1 |
+1 |
+Medium Laser |
+H |
+1 |
+1 |
+2 |
+Jump Jets |
+CT |
+2 |
+2 |
+3 |
+Double Heat Sink |
+RT |
+9 |
+3 |
+2 |
+Medium Laser |
+RT |
+2 |
+2 |
+1 |
+Jump Jets |
+RT |
+1 |
+1 |
+1 |
+PPC |
+RA |
+3 |
+7 |
+1 |
+Double Heat Sink |
+RA |
+3 |
+1 |
+|
+Totals |
+|
+43 |
+26 |
+|
+Overview: |
+Conceived after the recovery of the GDL memory core, the Apharmd Striker was designed to be the new Heavy battlemech of choice for the Armed Forces of the Federated Suns. |
+Capabilities: |
+Based of the familiar Grasshopper heavy battle mech. the Striker is in all aspects a virtually well armored and upgraded version of that battlemech.
+Taking on a humanoid appearance, the Striker moves and jumps as well as the Grasshopper does. It even carries the same engine as the latter, a hardy VOX 280. Yet the rest of the components in this hardy machine comes completely from AFFC territory.
+The weaponry itself was also taken from the AFFC territory, although care was taken to use the closest sources as much as possible, so as to decrease transport time and costs.
+A single shoulder mounted Coverntry Star Fire 15, tied to a Artemis IV FCS, provides the Striker with a highly damaging missile attack at range. A right arm mounted Johnston Parti-cannon complements the LRM rack as the Striker closes in, give the Striker a heavy punch that can threaten most mechs.
+For the more nasty close in fighting, the Striker has a array of 5 medium lasers to aid in slagging the opponent. Of course with all these energy weapons, one would expect the Striker to run pretty hot, but on the contrary. Overheating is very minimal when running at full speed and firing.
+Apharmd Industries expects a minimum of 5 of these mechs to be produced every 2 weeks, given the proximity of most of the parts used. |
+Configuration / Variants: |
+Another possibility is under exploration. The alternative variant would involve a lighter XL engine to provide for a more mobile and well armed design. |
+Battle History: |
+As of this time...none have been forwarded to the head office |
+Deployment: |
+Currently the Striker is being distributed to all AFFS units in need of a good mobile heavy mech. Priority has been given to Dispossed pilots, but demand may outstrip current supply as some pilots traded their antiquated machines for the newer Striker. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Anubis |
+0 |
+11/22/2003 |
+|
+Very nic design, yet another quality mech Cypher, though I must say the pic looks something of an Armored Core design... oh well |
+|

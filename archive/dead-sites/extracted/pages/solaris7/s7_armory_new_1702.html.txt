@@ -1,0 +1,277 @@
+SOURCE: http://www.solaris7.com/Armory/ArmoryInfo.asp?ID=1702
+WAYBACK CAPTURE: 20071011183610
+FILE: pages/solaris7/s7_armory_new_1702.html
+TITLE: Macross Manufacturing
+
+|
+|
+Get Firefox Plugin |
+Why Donate?
+|
+Chat Now!
+Macross Manufacturing
+CEO: ArcAngel
+Location: Yorii
+Founded: 5/20/2007
+Data Updated: 10/11/2007
+Description
+BattleMechs (35)
+Vehicles (0)
+Fighters (0)
+Spaceships (0)
+Battle Armor (0)
+ProtoMechs (0)
+Miniatures (0)
+Founded in 2689, Macross Manufacturing began as a small factory producing WHR-6R Warhammers under licence from Starcorps. They began producing their own designs in 2709, with the MBR-04 Tomahawk and the FSR-04 Phalanx. Over their 100 year histroy, Macross Manufacturing created several designs, some that were successful, and some that were not. Their primary customer was the Star League Armed forces, and the Exodus devestated the company, causing it to collapsed in 2797.
+Designer's Note: Part of the intent of this armoury was to present versions of the Macross/Robotech Mechs that FASA 'borrowed' that are more in-line with the originals as well as designs from the source material that FASA did not translate. As such, I present a 'conversion' key to identify the mechs I redesigned:
+Boxer, Boxer II -> Archer
+Tomahawk, Tomahawk II -> Warhammer
+Defender ->Rifleman
+Phalanx, Phalanx II -> Longbow
+Masamune -> Unused
+Warlord, Warlord II -> Marauder
+Monster -> Unused
+Cheyenne -> Unused
+Paladin -> Crusader
+Lightning-> Unused
+BattleMech |
+BattleMech Name |
+Tonnage |
+Technology |
+Level |
+TRO |
+Rvw |
+Cheyenne-ADR-02 |
+45 |
+Inner Sphere |
+1 |
+2750 |
+3 |
+Cheyenne-ADR-02L |
+45 |
+Inner Sphere |
+1 |
+2750 |
+2 |
+Cheyenne-ADR-02M |
+45 |
+Inner Sphere |
+1 |
+2750 |
+2 |
+Masamune-MBR-08 |
+45 |
+Inner Sphere |
+1 |
+2750 |
+5 |
+Masamune-MBR-08C |
+45 |
+Inner Sphere |
+1 |
+2750 |
+3 |
+Masamune-MBR-08S |
+45 |
+Inner Sphere |
+1 |
+2750 |
+3 |
+Lightning-MBR-13 |
+55 |
+Inner Sphere |
+2 |
+2750 |
+3 |
+Defender-ADR-04 |
+60 |
+Inner Sphere |
+2 |
+2750 |
+2 |
+Defender-ADR-04P |
+60 |
+Inner Sphere |
+2 |
+2750 |
+2 |
+Paladin-FSR-05 |
+65 |
+Inner Sphere |
+2 |
+2750 |
+3 |
+Paladin-FSR-05G |
+65 |
+Inner Sphere |
+2 |
+2750 |
+3 |
+Paladin-FSR-05S |
+65 |
+Inner Sphere |
+2 |
+2750 |
+4 |
+Phalanx-FSR-04 |
+65 |
+Inner Sphere |
+2 |
+2750 |
+3 |
+Phalanx-FSR-04A |
+65 |
+Inner Sphere |
+2 |
+2750 |
+3 |
+Phalanx-FSR-04B |
+65 |
+Inner Sphere |
+2 |
+2750 |
+3 |
+Phalanx II-FSR-10 |
+65 |
+Inner Sphere |
+2 |
+2750 |
+5 |
+Boxer II-MBR-12P |
+70 |
+Inner Sphere |
+1 |
+2750 |
+4 |
+Boxer-MBR-07 |
+70 |
+Inner Sphere |
+2 |
+2750 |
+4 |
+Boxer-MBR-07J |
+70 |
+Inner Sphere |
+2 |
+2750 |
+3 |
+Boxer-MBR-07L |
+70 |
+Inner Sphere |
+2 |
+2750 |
+3 |
+Boxer-MBR-07S |
+70 |
+Inner Sphere |
+2 |
+2750 |
+3 |
+Boxer II-MBR-12 |
+70 |
+Inner Sphere |
+2 |
+2750 |
+4 |
+Tomahawk-MBR-04 |
+70 |
+Inner Sphere |
+2 |
+2750 |
+2 |
+Tomahawk-MBR-04E |
+70 |
+Inner Sphere |
+2 |
+2750 |
+2 |
+Tomahawk-MBR-04L |
+70 |
+Inner Sphere |
+2 |
+2750 |
+2 |
+Tomahawk II-MBR-10 |
+70 |
+Inner Sphere |
+2 |
+2750 |
+3 |
+Tomahawk II-MBR-10J |
+70 |
+Inner Sphere |
+2 |
+2750 |
+2 |
+Warlord II-MBR-11A |
+75 |
+Inner Sphere |
+1 |
+2750 |
+4 |
+Warlord-MBR-06 |
+75 |
+Inner Sphere |
+2 |
+2750 |
+4 |
+Warlord-MBR-06J |
+75 |
+Inner Sphere |
+2 |
+2750 |
+2 |
+Warlord-MBR-06XL |
+75 |
+Inner Sphere |
+2 |
+2750 |
+2 |
+Warlord II-MBR-11 |
+75 |
+Inner Sphere |
+2 |
+2750 |
+3 |
+Warlord II-MBR-11L |
+75 |
+Inner Sphere |
+2 |
+2750 |
+3 |
+Warlord II-MBR-11P |
+75 |
+Inner Sphere |
+2 |
+2750 |
+3 |
+Monster-MAC-02 |
+95 |
+Inner Sphere |
+2 |
+2750 |
+6 |
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Toodles |
+5 |
+9/4/2007 |
+|
+actually mechtech i like the macross theme here. alot of the content here is quite cool to see.
+keep up the good work. |
+MECHTECH |
+0 |
+6/17/2007 |
+|
+robo tech is not btech why mix it up let it be |
+|
+|
+Copyright © 2007 Solaris7 Industries.  All Rights Reserved |
+WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video
+and/or any proprietary material used in connection with the game Classic BattleTech . WizKids, LLC has granted permission to
+Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but
+does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever. |
+http://www.milonic.com

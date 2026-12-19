@@ -1,0 +1,104 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=16359
+WAYBACK CAPTURE: 20111221054756
+FILE: pages/solaris7/s7_design_battlemech_16359.html
+TITLE: Zeus ZEU-7Z
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #16359
+MONDAY, NOVEMBER 21, 2011
+148 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=16359 ]
+Zeus ZEU-7Z
+Level: Custom Level 2 / 3050
+Era [Rules]: All Eras (non-canon) [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 80 Tons
+Designer: Breetai
+Armory: Black Hawk Mechworks
+Zeus ZEU-7Z
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3050 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 320 Fusion Engine |
+Cruising Speed: | 43.2 km/h |
+Maximum Speed: | 64.8 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Unknown Ferro-Fibrous w/ CASE |
+Armament: |
+1 ER PPC |
+1 LRM-15 w/ Artemis IV FCS |
+1 LB 10-X AC |
+2 Medium Lasers |
+Manufacturer: | Black Hawk Mechworks |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+Birthed shortly after the production of the four so-called "Renaissance 'Mechs" went into full-swing, the ZEU-7Z essentially acted as a testbed for Black Hawk Mechworks with regards to its ability to use multiple new technologies on the same chassis. The Zeus was chosen for this purpose due to its famed ease of maintenance; the roomy interior of the 'Mech made it a perfect candidate for tinkering, as well as for mounting bulky, weight-saving components. The ZEU-7Z marks the clear delineation between the old production capabilities of Black Hawk Mechworks and its modern capacity for manufacturing newtech designs. Its production in time for the Clan Invasion also made it a very successful money-spinner, with battlefield capabilities that while by no means matched the capabilities of Clan heavy forces, at least gave them a nasty surprise. The fact that it is still in production according to its original specifications in 3085 (albeit more as a capable garrison 'Mech than as a top-of-the-line performance model) is a testimony to its ruggedness, flexibility, and solid weapons mix.
+Capabilities
+The ZEU-7Z Zeus' chassis was essentially built from the ground up, using the schematics and dimensions of the standard, Succession War-era Zeus as a guide. An Endo Steel frame is encased in 11.5 tons of CASE-equipped Ferro-Fibrous alloy; granting the Zeus a solid amount of protection and allowing it to absorb more damage than its forebear. Its robust Standard Fusion engine mounts 12 internal Double Heatsinks, enough to fire all of its long-range weapons, or to fire all direct-fire weapons, with little to no heat buildup.
+Knowing that our first design to mount a plethora of newtech would have to have mass appeal in order to be successful, Black Hawk Mechworks made the ZEU-7Z Zeus a veritable Swiss army knife of offensive capabilities. The LRM system in the Right Arm has been enhanced with the addition of an advanced fire-control system, allowing for additional accuracy when engaging in direct-fire attacks, but also allowing the Zeus to provide indirect fire support to its lancemates in a pinch. The inclusion of two tons of ammo provides adequate battlefield staying power, and also allows for the usage of the more esoteric advanced munitions now making their presence felt throughout the Inner Sphere. For extreme-range, sustainable direct punch, the Large Laser has been upgraded to an Extended Range Particle Projection Cannon; the pinnacle of energy weapons technology commercially available to spheriod forces. In upgrading the Class 5 Autocannon to an LB10-X unit, designers were able to retain the range profile of the previous weapon while eliminating minimum range issues, doubling damage and penetration, allowing for anti-air flak deployment, and greatly improving anti-'Mech flexibility. This Autocannon comes with a standard allotment of one ton each of solid slug and cluster rounds, making it capable of both creating and taking advantages of breaches in armour. Finally, a pair of Medium Lasers provide close-in fire at ranges where the accuracy of the LRM system is compromised. The ZEU-7Z is therefore quite capable at all ranges; allowing it to operate in practically any situation that requires deployment of a Heavy or fast Assault 'Mech, and helping to ensure that it is always capable of contributing a significant amount of weapons fire to the battle.
+Technology Base: | Inner Sphere | 80.00 tons |
+Chassis Config: | Biped | Cost: | 9,255,000 C-Bills |
+BV2: | 1,764 | Tech Rating/Era Availability: | E/E-F-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 4.00 |
+Internal Locations: 1 HD, 1 CT, 3 LT, 2 RT, 1 LA, 2 RA, 2 LL, 2 RL |
+Engine: | 320 | Fusion Engine | 22.50 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 0 |
+Heat Sinks: | 12 (24) - Double (12 in engine) | 2.00 |
+Gyro: | Standard | 4.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA    R: SH+UA+LA |
+Armor: | 206 points - Ferro-Fibrous | 11.50 |
+Armor Locations: 5 LT, 8 RT, 1 RA |
+CASE Locations: 1 LT, 1 RT | 1.00 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 25 | 35 |
+Center Torso (rear): | | 10 |
+R/L Torso: | 17 | 22 |
+R/L Torso (rear): | | 8 |
+R/L Arm: | 13 | 21 |
+R/L Leg: | 17 | 25 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+LRM-15 | RA | 5 | 3 | 7.00 |
+Artemis IV FCS | RA | -- | 1 | 1.00 |
+LB 10-X AC | LA | 2 | 6 | 11.00 |
+Medium Laser | RT | 3 | 1 | 1.00 |
+ER PPC | LT | 15 | 3 | 7.00 |
+Medium Laser | CT | 3 | 1 | 1.00 |
+@LRM-15 (Artemis) (16) | RA | -- | 2 | 2.00 |
+@LB 10-X (Slug) (10) | LA | -- | 1 | 1.00 |
+@LB 10-X (Cluster) (10) | LA | -- | 1 | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 7 | Points: 18 |
+4 | 3 | 4 | 3 | 0 | 4 | 0 | Structure: 6 | |
+Special Abilities: CASE, SRCH, ES, SOA, IF 1, FLK 1/1/1 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+11/29/2011
+Ice Hellion
+Nice upgrade.
+Just for the sake of it, I would have put the ammo in the Torsos to be more logical with what is a CASE but this is just my personal crusade :D
+11/22/2011
+5   Ogre4Hire
+Nice. Sure wish this had actually showed up as an official mech, though the ZEU-5T is close (that's from Record Sheets 3039 Unabridged, for those who aren't familiar with it).
+11/22/2011
+Lafie
+Exept MML's weren't available in 3050, in case you forgot, Warhawk.
+11/22/2011
+Warhawk
+Very solid design. I'd almost be tempted to throw on a MML-9 instead of the LRM-15 with the same artemis system and another ton of specialty munitions. Other than that, a very solid Zeus.
+@Lafie, true, I wasn't paying attention to the year... an upgraded version later could be very nice.
+11/22/2011
+5   jadedtoxicpixie
+Very nice - as a full new build I'd field this in a heartbeat :)

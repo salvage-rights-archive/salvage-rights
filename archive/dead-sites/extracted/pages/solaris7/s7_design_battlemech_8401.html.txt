@@ -1,0 +1,216 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8401
+WAYBACK CAPTURE: 20071014040849
+FILE: pages/solaris7/s7_design_battlemech_8401.html
+TITLE: Tyrant TYN-4T
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8401
+FRIDAY, MAY 11, 2007
+UPDATE: 5/11/2007
+118 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8401]
+|
+Tyrant TYN-4T |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JUNE 11, 3025 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 225 |
+10T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+20  |
+10T |
+|
+9 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+7.5 |
+13.5 |
+Head |
+3 |
+9 |
+Center Torso |
+23 |
+31/14 |
+L/R Torso |
+16 |
+22/10 |
+L/R Arm |
+12 |
+22 |
+L/R Leg |
+16 |
+27 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LRM-15 |
+RA |
+3 |
+7 |
+1 |
+Ammo (LRM-15) 8 |
+RA |
+1 |
+1 |
+1 |
+LRM-15 |
+LA |
+3 |
+7 |
+1 |
+Ammo (LRM-15) 8 |
+LA |
+1 |
+1 |
+1 |
+SRM-6 |
+RT |
+2 |
+3 |
+1 |
+Ammo (SRM-6) 15 |
+RT |
+1 |
+1 |
+2 |
+Medium Laser |
+LT |
+2 |
+2 |
+1 |
+Ammo (LRM-15) 8 |
+LT |
+1 |
+1 |
+1 |
+Large Laser |
+CT |
+2 |
+5 |
+4 |
+Heat Sink |
+RT |
+4 |
+4 |
+4 |
+Heat Sink |
+LT |
+4 |
+4 |
+1 |
+Heat Sink |
+RL |
+1 |
+1 |
+1 |
+Heat Sink |
+LL |
+1 |
+1 |
+1 |
+Heat Sink |
+H |
+1 |
+1 |
+|
+Totals |
+|
+27 |
+28 |
+|
+Overview: |
+The Tyrant is an ancient design, found in the Lyran Commonwealth. It was created, as a response to the Terran Hegemony’s deployment of the Orion, and sparked the beginning of a massive escalation of arms within the member states of the Star League. |
+Capabilities: |
+Intended as a command ‘Mech, the Tyrant was built with longevity in mind. Massive Long Range Missile Racks were placed in each arm. Each rack supports its own payload of missiles, with a reserve load, in the Torso, that is cross-fed to both racks. The Missiles are backed up by a centrally aligned Large Laser. Together, these weapon systems are able to deliver a massive amount of damage, at nearly any range.
+To help compensate for the Long Range Missiles’ deficiency within 120 meters, a pair of Medium Lasers, and a Six-Rack of Short Range Missiles cam be brought to bear, on anyone who survives to get this close. If an opponent dares to challenge the Tyrant at point ‘Blank range, the Arm-Mounted Missile Racks have been reinforced, and are quite able to survive putting out melee assaults.
+With enough Heat Sinks to keep it running cool, with only a marginal thought to weapon choice, the Tyrant can deliver a steady stream of damage that does not waver, no matter what the range of the enemy.
+Covering the Tyrant, is an impressive amount of Armor. All locations have been covered to near capacity. This has lead to a number of scenarios, where enemy forces have concentrated fore on it, with little visible results as it belches forth wave after wave of attacks.
+Unfortunately, the impressive weapon load and armor coverage has come at the price of speed. Topping out at 54kph, the Tyrant is a slow moving monster that has had troubles keeping up with the flow of battle on a number of occasions. This has been marginally compensated for, by the Lyran’s favor of other slower ‘Mechs, but it still has a tendancy to fall behind, leaving it open to a number of attack strategies that more traditional command units rarely have to face. |
+Configuration / Variants: |
+For ease of Maintenance, the Tyrant does not have any Hand Actuators. |
+Deployment: |
+While few have survived the ravages of the Succession Wars, a Tyrant is not a completely uncommon sight within the ranks of the Lyran Military. It still serves in its original command duties, and is mostly deployed along the Marik border. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Eldur Hall |
+3 |
+5/11/2007 |
+|
+I would be concerned about the low ammo loads. Its main guns seem to be the LRM-15s, which would run out after 8 salvos. In a one-on-one battle or other small skirmish, I'm sure this would be fine. In a larger battle, though, I don't know.
+The picture is the Japanese release's Stalker... is that allowed? |
+Gauntlet |
+4 |
+5/11/2007 |
+5/11/2007 |
+The fluff is a little spartan considering past works. Still, it gets the job done. The 'Mech itself is quite capable. Plenty of weaponry for long AND short ranges. I like the heat dissipation as well. The 3/5 movement fits well with Lyran standards, in addition to the heavy armor. All in all, you've got a tough "baby-assault" 'Mech on your hands.
+Complaints? Well, as usual, it has no jump jets, so I would have loved to see some. Personally, I feel you could sacrifice some heat dissipation for the JJs. Thats my own personal opinion though, and I have built plenty of 'Mechs without JJs as well, so it's not a big gripe.
+Well done. |
+Ice Hellion |
+4 |
+5/11/2007 |
+|
+Simple yet quite efficient for an old timer 'Mech.
+It has the Lyran touch as well (and the weapons suit the picture).
+Now, it only lacks some battles. |
+Cypher Himura |
+0 |
+5/11/2007 |
+|
+Impressive. I'm surprised you're not saving this for N&B. I really do love this design alot, simply due to its firepower |
+|

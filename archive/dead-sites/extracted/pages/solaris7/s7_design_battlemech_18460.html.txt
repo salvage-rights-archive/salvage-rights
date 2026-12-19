@@ -1,0 +1,223 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18460
+WAYBACK CAPTURE: 20131208074740
+FILE: pages/solaris7/s7_design_battlemech_18460.html
+TITLE: SHitaki SH-TK1A
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18460
+MONDAY, JULY 15, 2013
+224 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18460 ]
+SHitaki SH-TK1A
+Level: Custom Level 2 / 3067
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 80 Tons
+Designer: Katana
+Armory: Yamata Industries
+Faction Availability
+Shitaki SH-TK1A
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3067 |
+Extinct By: |
+Never |
+Chassis: |
+Alshain-56 Standard |
+Power Plant: |
+Edasich Motors series 320 Light Fusion Engine |
+Cruising Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h (86.4 km/h) |
+Jump Jets: |
+Pitban LFT-65 |
+Jump Capacity: |
+120 meters |
+Armor: |
+MicroFlex Fibreweave Standard Armor |
+Armament: |
+1 Fusigon Longtooth Heavy PPC |
+4 Intek Medium Pulse Lasers |
+1 Yamata Weaponry Sys. Retractable Blade |
+1 Suyiko Small Pulse Laser |
+2 Infantry Defense Sys. A-Pods |
+Manufacturer: |
+Yamata Industries |
+Primary Factory: |
+Luthien |
+Communications System: |
+Datacom 420 |
+Targeting and Tracking System: |
+Dnyatec 12 B |
+Overview
+What's the ONE thing you don't want to see on your viewscreen? A monster mech weighing 80 tons, moving faster than its supposed to, and in a REALLY bad mood! And FYI...He's heading your way! Taking its name from a particularly vicious and ruthless wind spirit (kami) of Japanese mythology, the Shitaki design from Yamata Industries is a city fighter with major attitude! This beast is chock full of surprises. The first is a the "enhanced" myomer system which not only allows it to move at an incredible 86 km/h, which is something you should never see an assault mech do, it also magnifies the damage of this mechs most awe-inspiring and lethal weapon, retractable claws housed in the right arm gauntlet. Second is the addition of Jump Jets which would enable it to easily navigate the city streets it would be called upon to fight in. Third is the weapons it carries, picked out specifically for its "urban renewal" objective. For your worst urban conflict nightmare, choose the Shitaki. It just screams "BRING IT!"
+Capabilities
+The upgraded weapons suite developed for the Shitaki were chosen with the increased damage potential that the newer technologies provide. Replacing the ER Large Laser carried in its left hand is a Heavy PPC; one of the new toys that have recently come into Kurita hands! Additionally the Streak-6 racks were stripped out in oder to mount more Medium Pulse Lasers, enabling horrific damage to be dished out in the close quarters combat it was designed for. The Small Pulse laser remains to deal with any infantry who stray into this brutes crosshairs and is helped with the addition of Anit-Personnel Pods. While it does not carry a sufficent heat management system, this too was by design choice, in order to enable the special characteristics of the enhanced myomers. Put all together this mech presents a major problem to anyone looking to enter HIS city.
+Battle History
+Having succefully been tested and modified the Shitaki was deployed to the Savage Samurai Battalion of the 15th Benjamin Irregulars. It immediately gained a reputation participating in the successful defense of the capital of Belacruse. There a lance of 3 Shitaki's and 1 Battlemaster engaged in a ferocious, deadly game of hide and sneak with a enemy company. The lance successfully routed the enemy with the loss of only one of their number. With this early reputation great things are expected of this impressive city fighter.
+Notable 'Mechs and Mechwarriors
+"I gotta tell you.....I've been a mech pilot for more years than I can count and driven so many machines I can't remember them all, but this bad beast, whew! She blows them all away! This bolier box is by far the baddest cat on the block!"
+"What about its high heat output?"
+"well yea she heats up if you go wild with her! She's like a stallion. You gotta know how to ride her just right, ya know. Besides, think of all the weight I lose in sweat? I could stand to drop a few pounds anyway! Maybe I could market it as a new diet plan! [laughs]"
+"What would you say was her most defining characteristic?"
+"Oh that's easy! I will forever remember now that distinctive SNEECK sound those claws make when I popped them and stuck em deep into that Commando's chest! [chuckles] Hell, wish I coulda seen the look on that fools face when I gutted his mech! Damn fool never knew what hit him! 'Course that's what ya get when you get to close to this beauty!"
+-excerpt from initial debrief of Shitaki test pilot after its shakedown run.
+Technology Base: |
+Inner Sphere |
+80.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+16,530,120 C-Bills |
+BV2: |
+2,093 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+8.00 |
+Engine: |
+320 |
+Light Fusion Engine |
+17.00 |
+Walking MP: |
+4 |
+Running MP: |
+6 (8) |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 2 CT, 1 LT, 1 RT |
+4.00 |
+Heat Sinks: |
+14 (28) - Double (12 in engine) |
+4.00 |
+Heat Sink Locations: 2 LT |
+Gyro: |
+Standard |
+4.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA    R: SH+UA+LA+H |
+TSM Locations: 6 RT |
+Armor: |
+247 points - Standard Armor |
+15.50 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+25 |
+38 |
+Center Torso (rear): |
+|
+12 |
+R/L Torso: |
+17 |
+26 |
+R/L Torso (rear): |
+|
+8 |
+R/L Arm: |
+13 |
+26 |
+R/L Leg: |
+17 |
+34 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Small Pulse Laser |
+HD |
+2 |
+1 |
+1.00 |
+2 Medium Pulse Lasers |
+RT |
+8 |
+2 |
+4.00 |
+2 Medium Pulse Lasers |
+LT |
+8 |
+2 |
+4.00 |
+Retractable Blade |
+RA |
+0 |
+5 |
+4.50 |
+Heavy PPC |
+LA |
+15 |
+4 |
+10.00 |
+A-Pod |
+RL |
+0 |
+1 |
+0.50 |
+A-Pod |
+LL |
+0 |
+1 |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 8 |
+Points: 21 |
+4j |
+4 |
+4 |
+2 |
+0 |
+4 |
+0 |
+Structure: 4 |
+|
+Special Abilities: TSM, MEL, SAW, ENE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+7/21/2013
+Mediocrates
+The light engine is completely unnecessary given that it has the crit space for endo steel, and on a close quarters mech that needs to be able to take a lot of punishment it is a potentially fatal flaw. Also, considering that the Combine makes pretty much everything but the kitchen sink out of endo steel, it would help make this a Combine mech in more than name only. It's gotten to the point that in the new Combine TRO there is only one mech that uses standard internals.
+It should probably also use a sword, the retractable blade has never really been a Combine thing. Although recently the Combine has finally started warming up to the hatchet.
+And as mentioned already, A-Pods are just plain bad.
+7/20/2013
+Gecarcinus
+Given the faction availability flag choice, I think I'd go for a sword and drop the TSM. Like Ogre and Pixie, I also fail to see the appeal of the A-Pods, so I'd also drop that. According to SSW I can fit a Sword, a Heavy PPC, 4 MPL and the single SPL on an 80-tonner moving 4-6-4 with 14 DHS and full armor by using Endo-Steel rather than the Light engine, which is both more practical and more sharply Kurita-flavoured. If the TSM is really important, there's still enough crit slots for it.
+P.S. Is the name a pun that I'm not getting? I know almost nothing about myth, but I know that the similarly-anglicised "Shiitake" is the name of a tasty food mushroom.
+7/18/2013
+jadedtoxicpixie
+A-Pods are definitely "meh". Another SPL would be better... other than that (and not liking the R-Blade, either!), it's decent enough with a big hole punch and good point blank firepower to exploit the holes.
+The TSM does feel a bit of an afterthought. You can make it work but it's hassle, esp. with the main heat source being in an arm; I prefer my TSM mechs to be able to hit the magic 9 in one turn then cycle something out to keep it there.
+I also think they don't need physical weapons - a pair of head popping punches is a very nasty smack down to lay on anyone ;)
+Fluff is decent, design is ok with some interesting less than optimal choices so it's got the "feel" of a canon mech :)
+7/16/2013
+Ogre4Hire
+A-Pods are flat out the weakest possible weapon you can mount on a mech and the Retractable Blade is the weakest melee weapon in Total Warfare. Neither one are worth their tonnage. Ditch them for more lasers, which this mech needs anyway if it wants to get any real use out of that TSM.

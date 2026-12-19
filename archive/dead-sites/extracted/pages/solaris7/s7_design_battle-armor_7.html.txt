@@ -1,0 +1,189 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=7
+WAYBACK CAPTURE: 20071012185417
+FILE: pages/solaris7/s7_design_battle-armor_7.html
+TITLE: Grenadier Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #7
+TUESDAY, MAY 04, 2004
+793 DOWNLOADS
+Grenadier Battle Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE SEPTEMBER 19, 3067 |
+** FOR ISF USE ONLY ** |
+|
+|
+Type/Model: |
+Grenadier Battle Armor |
+Tech: |
+Inner Sphere / 3050 |
+Chassis Type: |
+Humanoid, IAS-2/M |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+32.4 km/h |
+Propulsion System: |
+Duracell E3 Cell |
+Armor Type: |
+IronKevlar Standard |
+Armament:
+2 Mk. 22 Heavy Grenade Launchers
+1 M118 Support Machine Gun
+1 Omni-Hardpoint (Anti-Personnel Weapon Space)
+Manufacturer:    Infantry Armament Systems
+Location:    (Unknown)
+Communications System:    AN9-Q2 Comm
+Targeting & Tracking System: TT-9k
+Capabilities:
+The Grenadier is a medium-weight suit, weighing a full ton fully kitted.   Initial trials at IAS attempted to create a suit that had armor protection, heavy armament, and the ability to jump.   Unfortunetly, everything the engineers wanted to add made the suit overweight and unable to move.   The Grenadier was so top heavy, that every time a jump attempt was made it would go tumbling forward.   Engineers solved this problem by removing the jump pack altogether, leaving the Grenadier on the ground for movement.   To compensate, engineers strengthed the myomer in the legs, allowing the Grenadier to gover the same distances.   Armor Engineers stripped some of the armor, mainly around the joints, giving increased flexibility.   The end result is a suit with slightly less protection than the basic Inner Sphere suit of Battle Armor, but still capable of stopping an IS large laser.   The armament is perhaps the most potent feature of the Grenadier.   The back mounted weapons rack carries two Mk. 22 Grenade Launchers, that fire over each shoulder.   The barrels have adjustable elevation, and can be set for direct fire or go a complete ninety degrees to fire straight up.   Each launcher is fed from two, twenty-round magazines, giving the Grenadier variable ammunition types.   Mounted under the right arm is a six-barrel minigun, for direct support and protection.   The left arm features a hardpoint for a secondary weapon such as hand flamer, shotgun, or laser rifle.   Instead of the typical battle claws found on most Battle Armor suits, the Grenadier features two basic manipulators.   Engineers adjusted the sensitivity, giving increased dexterity.
+Deployment
+The Grenadier is offered to all interested parties, though it is primarily appearing in mercenary units.   Production has been slow, with a six month backorder.   Though designed as a general combat suit, the Grenadier is often seen in the supporting role.
+Type/Model: |
+Grenadier Battle Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid |
+0 |
+175 |
+Motive System: |
+Ground Movement (3 MP) |
+0 |
+80 |
+Armor Type: |
+8 Points Standard |
+0 |
+400 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Basic Manipulator |
+0 |
+0 |
+Right Arm: |
+Basic Manipulator |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Heavy Grenade Launcher |
+Body |
+40 |
+2 |
+115 |
+|
+(with High-Explosive Ammo) |
+Body |
+|
+|
+|
+|
+Heavy Grenade Launcher |
+Body |
+40 |
+2 |
+115 |
+|
+(with High-Explosive Ammo) |
+Body |
+|
+|
+|
+|
+Support Machine Gun |
+RA |
+50 |
+1 |
+100 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+5 |
+100 |
+|
+(Anti-Personnel Weapon Space) |
+LA |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+6 |
+990 |
+|
+Slots & Mass Left: |
+|
+|
+4 |
+10 |
+|
+Calculated Factors: |
+Total Cost: |
+303,600 C-Bills |
+Battle Value: |
+33 (132 for 4) |
+Cost per BV: |
+9,200 |
+Weapon Value: |
+15 (Ratio=.45) |
+BattleForce2: |
+Class: IB,   MP: 3,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/7/7/7,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: +2, Running: +4, Sprinting: +6 |
+|
+Attribute Modifiers:   STR: +3,   DEX: 0,   RFL: 0 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Spectre |
+0 |
+10/20/2004 |
+|
+I like this one. Ummm DOC? could you run by me the combination of weapon that could be attached to a BA? And I mean all combinations. |
+User M.T. |
+0 |
+8/8/2004 |
+|
+I like the concept of an indirect fire power armor suit....possible to trade one of the heavy GLs for extra jump capability? Would be useful in supporting other pa squads. |
+|

@@ -1,0 +1,188 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2832
+WAYBACK CAPTURE: 20050821123750
+FILE: pages/solaris7/s7_design_battlemech_2832.html
+TITLE: Reaver MAD-3AL
+
+Reaver - MAD-3AL : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2832
+MONDAY, NOVEMBER 15, 2004
+UPDATE: 1/31/2005
+108 DOWNLOADS
+Reaver MAD-3AL |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+Santander |
+Armory: |
+Abakar Unlimited |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE NOVEMBER 25, 3026 |
+** FOR LOKI USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+4 MP |
+Standard Heat Sinks: |
+20  |
+10T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+7.5 |
+11.5 |
+Head |
+3 |
+9 |
+Center Torso |
+23 |
+31/8 |
+L/R Torso |
+16 |
+22/5 |
+L/R Arm |
+12 |
+20 |
+L/R Leg |
+16 |
+21 |
+|
+Standard |
+Battle Value: |
+1201 |
+|
+C-Bill Cost: |
+6,749,750 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+1 |
+Large Laser |
+LA |
+2 |
+5 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+SRM-4 |
+RA |
+1 |
+2 |
+1 |
+SRM-4 |
+LA |
+1 |
+2 |
+2 |
+Jump Jets |
+LL |
+2 |
+2 |
+2 |
+Jump Jets |
+RL |
+2 |
+2 |
+4 |
+Heat Sink |
+LT |
+4 |
+4 |
+4 |
+Heat Sink |
+RT |
+4 |
+4 |
+1 |
+Ammo (SRM-4) 25 |
+CT |
+1 |
+1 |
+|
+Totals |
+|
+21 |
+21 |
+|
+Overview: |
+Most individuals with any knowledge of Battlemechs tend to correctly assume upon seeing the MAD-3AU version designation that Shateri Al-Abakar's Reaver design was simply a refit of the vintage Marauader. In truth it was little changed from an interior or an exterior perspective and in fact, the new design name was only used upon insistance from Al-Abakar's client, the Rellwan Reavers stable. It had been their Marauder that went under Al-Abakar's proverbial knife and they wished for the machine to be the flagship 'mech of their stable and thus bear their name. A traditionalist by nature, Al-Abakar did not approve of the idea of giving a simple customization an entirely new name but was willing to comprimise, giving his Reaver the MAD-3AL designation it bore on all official papework until it's destruction in 3032.
+|
+Capabilities: |
+The MAD-3AL Reaver was one of Shateri Al-Abakar's many custom jobs before his departure from Solaris in 3030. His client, the Rellwan Reavers stable had won a MAD-3M Marauder as part of a grand prize in a high-profile arena match. Whilst most would be content with their new aquisition, the Rellwan Reavers were not. They favored highly mobile, jump-capable heavy mechs such as the Grasshopper and the Steiner Thunderbolt that featured a lot of smaller weaponry in addition to one or two main cannons. The thought behind this was that one or two PPCs or large lasers were perfect for opening holes in armour and supporting medium lasers or short range missiles would find the holes via volume of fire to damage internal systems. In this respect, the MAD-3M's paired large lasers were ideal, as was it's heat dissipitation capabilities. It was be Al-Abakar's job to do something about the lack of 'critical damage' seeking weapons and the mobility issue.
+Range was not especially a factor since the Reaver was to be jump capable and so the first move Al-Abakar made was to remove the machine's often-vulnerable GM Whirlwind Autocannon and it's associated ammunition, thereby freeing a full nine tons of space. The Rellwan Reavers gave a nod of approval to this, seeing it as ridding the mech of a weapon that was excessively prone to being shot away before doing any real damage thanks to it's balky linkage system. He then set to work on the Marauder's trademark weapon pods, dismounting the twin of Magna Mk II Medium Lasers and remounting them upon either side of the Reaver's torso. This permitted him the room to radically redesign the bottom portion of the pods, extending their height by a full two and a half feet to make room for a Holly Quad SRM Rack beneath each Magma Mk III Large Laser. Once again, the Reavers nodded their approval -- the ability to fire a volley of eight SRMs in addition to the lasers gave the Reaver considerably more short range firepower and critical-damage seeking ability in exchange for a fairly minor increase in heat management requirements and the cost of a balky long-range weapon that was of limited use in the arena anyway.
+The alterations to the Reaver's weaponry left Al-Abakar with just enough free weight to mount his machine's legs with a quartet of Hildco Model 12 jump jets that provided the Reaver the mobility it needed to get close enough to use it's weaponry. The 20 heat sinks that the original MAD-3M bore provided just enough heat dissipitation capability to allow the 'mech to jump and fire both large lasers without any noticible overheat. This in turn permitted the pilot of the Reaver to play with his or her opponent until the Magma Mk III's had opened enough holes in the target's armour to allow the smaller medium lasers and the pair of Quad SRM racks to take their deadly toll upon the enemy's internal systems. Lastly, Al-Abakar saw fault with the original machine's armour allocation and re-distributed it to provide better protection to the legs and side torsos.
+|
+Configuration / Variants: |
+As the MAD-3AL Reaver was itself an alternate configuration there were no further variants. |
+Battle History: |
+Built and designed for the Rellwan Reavers, the machine served as their flagship mech until the stable's collapse in 3031 when it was traded to Wichita's Warlocks as part of a buyout deal to pay back creditors. In March of 3032 it was destroyed in an arena battle and was scrapped for parts when the Warlocks themselves folded. Although the 'mech was never famous it was regarded as a serious contender for any heavy machine that faced it. When the pilot was good, it was capable of some amazing feats. |
+Deployment: |
+The MAD-3AL Marader was a one of a kind machine and only saw use with two stables, the Rellwan Reavers and Wichita's Warlocks. It no longer exists as it was scrapped for parts in 3032. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+11/26/2004 |
+|
+Nice concept for a 'Mech based on the Marauder and designed for arena combat. It has a rather unique mix of speed, firepower, protection and heat management. The fluff is also quite good.
+A really nice 'Mech. |
+OdMagnus |
+0 |
+11/19/2004 |
+|
+Excellent stuff again. |
+|

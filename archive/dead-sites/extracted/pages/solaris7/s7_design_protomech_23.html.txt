@@ -1,0 +1,210 @@
+SOURCE: http://www.solaris7.com/TRO/ProtoMech/ProtoMechInfo.asp?ID=23
+WAYBACK CAPTURE: 20071013121820
+FILE: pages/solaris7/s7_design_protomech_23.html
+TITLE: Cthulhu 1
+
+SOLARIS7: PROTOMECH TECHNICAL READOUT: ARCHIVE ID #23
+FRIDAY, OCTOBER 28, 2005
+UPDATE: 11/1/2005
+791 DOWNLOADS
+Cthulhu 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan |
+Tonnage: |
+9 Tons |
+Designer: |
+truegrit |
+Armory: |
+ViMH Designs |
+|
+Faction Availability |
+|
+Clan Hell's Horse |
+Clan |
+|
+BATTLEROM IMAGE DECEMBER 26, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+Mass: 9 tons
+Chassis: Standard
+Power Plant: 55
+Cruising Speed: 43 kph
+Maximum Speed: 65 kph
+Jump Jets: 1
+Jump Capacity: 30 meters
+Armor: Standard
+Armament:
+1 Medium Heavy Laser
+1 ECM Suite
+Manufacturer: Clan Hell's Horses
+Communications System: Unknown
+Targeting and Tracking Systems: Unknown
+Overview:
+Once Clan Hell's Horses observed their ProtoMech Stars working effectively with other types of units, they began work on their second proprietary design. Given their combined arms approach it made sense to develop a command ProtoMech, anticipating the time when these units would be leading forces instead of simply being special attachments. Befitting a command vehicle, the new ProtoMech is an imposing beast, fully six meters high – only centimeters shorter than the Blood Spirit's Delphyne – and covered with the maximum amount of armor possible. Plus, the elongated torso/head structure conceals added protection in the form of an ECM suite, with a radius large enough to benefit its Point-mates and others besides. Its armament is as potent as its defenses; the main gun assembly houses a new heavy medium laser, capable of inflicting as much damage as an 90mm autocannon, albeit at short ranges. The one oddity in the design is the inclusion of a single jump jet, mounted in a backpack fashion. Although it's nearly useless for mobility, test pilots were able to integrate it into their movement, using its short bursts to "skip" allowing for quick sidesteps and abrupt facing changes. Once finished, Hell's Horses scientists continued the tradition of stylizing the machine's appearance, choosing to model it after Cthulhu, a legendary beast thought to have been once worshipped by thousands.
+Type: |
+Cthulhu |
+|
+|
+|
+|
+Technology Base: |
+Clan ProtoMech |
+|
+|
+|
+Tonnage: |
+9 |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+|
+|
+|
+Mass (kg) |
+Internal Structure: |
+|
+|
+|
+|
+900 |
+Engine: |
+|
+|
+55 |
+|
+1500 |
+Walking MP: |
+|
+|
+4 |
+|
+|
+Running MP: |
+|
+|
+6 |
+|
+|
+Jumping MP: |
+|
+|
+1 |
+|
+100 |
+Heat Sinks: |
+|
+|
+|
+|
+1750 |
+Cockpit: |
+|
+|
+|
+|
+500 |
+Armor Factor: |
+|
+|
+45 |
+|
+2250 |
+|
+|
+|
+Internal Structure |
+Armor Value |
+|
+Head |
+|
+|
+2 |
+6 |
+|
+Torso |
+|
+|
+9 |
+18 |
+|
+R/L Arm |
+|
+|
+2/2 |
+4/4 |
+|
+Legs |
+|
+|
+5 |
+10 |
+|
+Main Gun |
+|
+|
+1 |
+3 |
+|
+|
+|
+|
+|
+|
+|
+Weapons and Ammo |
+|
+Location |
+|
+Mass (kg) |
+ECM Suite |
+|
+|
+T |
+|
+1000 |
+Heavy Laser (Medium) |
+|
+M |
+|
+1000 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Queek One-Eye |
+0 |
+9/12/2007 |
+|
+ia ia Cthulhu. And yeah..this thing is a tough little bugger and seems to me to be built like a light mech with the fun little abilities of a proto |
+Prince of Darkness |
+5 |
+2/9/2007 |
+4/23/2007 |
+Very creepy, but very cool.The Heavy medium laser+ECM combo is excellent, and makes me think I'm going to be facing a building rather than this evil thing. Very nice, very well done.
+P.S. Holy S**T THE STARS!!! |
+Nightstalker666 |
+4 |
+10/29/2005 |
+|
+good command proto, and not bad for big city Infantry support. umm... this might just be the PC im using but the screen seem's a little scrunched, so some of the stat's are almost unreadable. might be a glitch or you didnt upload it properly. |
+Warhawk |
+0 |
+10/28/2005 |
+|
+Very cool looking Proto and a pretty nicely built one as well. More armor than some light 'Mechs, pretty amazing given the size. |
+|

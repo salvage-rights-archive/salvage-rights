@@ -1,0 +1,221 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=12190
+WAYBACK CAPTURE: 20090905011026
+FILE: pages/solaris7/s7_design_battlemech_12190.html
+TITLE: Goliath TRN-01
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #12190
+WEDNESDAY, AUGUST 26, 2009
+164 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=12190 ]
+Goliath TRN-01
+Level: Custom Level 2 / 3067
+Technology: Inner Sphere  Biped
+Tonnage: 65 Tons
+Designer: scourge72
+Armory: NPLB Inc.
+Faction Availability
+Goliath TRN-01
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3068 |
+Extinct By: |
+Never |
+Chassis: |
+Terran IX |
+Power Plant: |
+NPLB Driver 260 Fusion Engine |
+Cruising Speed: |
+43.0 km/h |
+Maximum Speed: |
+64.5 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+NPLB Vanguard Standard w/ CASE |
+Armament: |
+2 NPLB Autocannon VI Autocannon/5s |
+2 NPLB Hellfire Streak SRM-4s |
+1 TAG |
+Manufacturer: |
+NPLB Inc. |
+Primary Factory: |
+New Avalon |
+Communications System: |
+NPLB ComLink |
+Targeting and Tracking System: |
+NPLB Lock-On |
+Overview
+The Goliath was the brainchild of a gamer who remembered the ancient video game called StarCraft, and this gamer had the idea of creating the Goliath walker from the game. In 3068 the first Goliath walked off the production lines on New Avalon.
+Capabilities
+The Goliath, which shouldn't be confused with the Assault 'Mech created by Brigadier Corp., is equipped with all ammo based weapons. This is considered a drawback by many Mechwarriors. Two Autocannon IV AC/5's provide the bulk of the Goliath's firepower, while twin Hellfire Streak SRM-4's were mainly for AA defense, though most owners now use them for anti-'Mech work instead.
+The Goliath is heavily dependant on ammunition, and much like the Sunder C, must retreat from battle when it runs dry, leaving it vulnerable to attacks from the rear where it's armor is particularly weak.
+Battle History
+The Goliath has not been in any major battle, but the virtual counterpart to this 'Mech has seen better days.
+Deployment
+The Goliath has been deployed throughout the Davion front lines
+Known Variants
+None.
+Notable 'Mechs and Mechwarriors
+None.
+Technology Base: |
+Inner Sphere |
+65 tons |
+Chassis Config: |
+Biped |
+Cost: |
+5,567,150 C-Bills |
+BV2: |
+1,076 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+|
+6.5 |
+Engine: |
+260 |
+Fusion Engine |
+13.5 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+10 - Single (10 in engine) |
+0.0 |
+Gyro: |
+Standard |
+3.0 |
+Cockpit: |
+Standard |
+3.0 |
+Actuators: L: SH+UA+LA    R: SH+UA+LA |
+Armor: |
+144 points - Standard |
+9.0 |
+CASE Locations: 1 LT, 1 RT |
+1.0 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+21 |
+21 |
+Center Torso (rear): |
+|
+6 |
+R/L Torso: |
+15 |
+18 |
+R/L Torso (rear): |
+|
+5 |
+R/L Arm: |
+10 |
+13 |
+R/L Leg: |
+15 |
+18 |
+Weapons and Ammo |
+Location |
+Criticals |
+Tonnage |
+TAG |
+HD |
+1 |
+1.0 |
+Streak SRM-4 |
+RT |
+1 |
+3.0 |
+Streak SRM-4 |
+LT |
+1 |
+3.0 |
+Autocannon/5 |
+RA |
+4 |
+8.0 |
+Autocannon/5 |
+LA |
+4 |
+8.0 |
+@AC/5 (20) |
+RT |
+1 |
+1.0 |
+@AC/5 (20) |
+RT |
+1 |
+1.0 |
+@Streak SRM-4 (25) |
+RT |
+1 |
+1.0 |
+@AC/5 (20) |
+LT |
+1 |
+1.0 |
+@AC/5 (20) |
+LT |
+1 |
+1.0 |
+@Streak SRM-4 (25) |
+LT |
+1 |
+1.0 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+8/27/2009
+jadedtoxicpixie
+Like the concept, and executions decent - I do concur that either going to pure level 1 tech for fluff and cheap cost, or spicing it up to LRMs & Ultras would give it a bit of bite :)
+8/27/2009
+3   TheMagister
+It takes using some level 3 stuff, but if you use a small cockpit, XL Gyro, ES, and FF x 10.5 tons, you can fit 2 RAC/5s and 2 LRM 10s with one ton of ammo for each weapon. Same speed, no XL engine.
+Fits a little better, I think. The Terran Goliaths had a bit of good range with their Ground to Air missiles, especially after you researched the upgrade. :)
+8/26/2009
+Donteras
+Perhaps you could differentiate the name by calling it the Confederate Goliath.
+8/26/2009
+Lycaon
+I agree with the undergunned sentiment going around. An easy fix that that would really make this shine as an AA and support mech would be. Include ES, Drop the TAG and down grade to standard SRM 4s. The saved weight is enough to upgrade both ACs to Lbx-10s with cluster and slug rounds.
+8/26/2009
+Warhawk
+You could make it a bit better if you include that the design makes use of the new AC ammo types, namely the precision and armor piercing. That could bump up the firepower however slightly.
+It just seems a bit low as IH pointed out in the weaponry department. I agree with Ice Lion's recommendation to switch up to the Ultras to really emulate the Goliath from Star Craft.
+8/26/2009
+LostInSpace
+For a 65-tonner using largely obsolete equipment, this is a good design. The TAG seems seriously out of place, and the SSRM-4 launchers could be replaced by older equipment (maybe drop a ton of AC/5 ammo and the SSRM-4s for 4 x SRM-4? you don't need that much AC ammo, really), but otherwise I like the low-cost aspect and find the 'Mech adequate. Would probably do well in a militia or garrison role.
+8/26/2009
+3   Ice_Lion
+It's Davion...
+Must... Use... Auto Cannons...
+I'd recommend Endo Steel and spend spared tonnage on L/RT Case and upgrade the AC/5's to ultra's. Might help with up gunning it a little and shouldn't overly up price it.
+Darn durable (engine wise).
+8/26/2009
+Ice Hellion
+There is already a Goliath, a 4 Legs Assault 'Mechs.
+I find this 'Mech a bit low on firepower and/or too dependant on ammo based weapons.
+Large Lasers instead of AC/5 would be a nice thing.
+Design Updated on 8/26/2009 11:58:13 AM
+Design Updated on 8/26/2009 11:52:37 AM

@@ -1,0 +1,541 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=801
+WAYBACK CAPTURE: 20010521074052
+FILE: pages/solaris7/s7_old_ships_801.html
+TITLE: Krasny-class Missile Frigate Class Warship
+
+|
+Krasny-class Missile Frigate Class Warship |
+|
+Basic Information |
+Designer: |
+e-mail-removed |
+Tech: |
+Star League |
+Introduced: |
+N/A |
+Mass: |
+800,000 tons |
+Length: |
+780 meters |
+Width: |
+295 meters |
+Height: |
+50 meters |
+Sail Diameter: |
+810 meters |
+Fuel: |
+10,000 tons tons |
+Tons/Burn-day: |
+39.52 |
+Safe Thrust: |
+4 |
+Maximum Thrust: |
+6 |
+Sail Integrity: |
+4 |
+KF Drive Integrity: |
+16 |
+Heat Sinks: |
+1632 |
+Structural Integrity: |
+80 |
+Dropship Capacity: |
+4 |
+Grav Deck: |
+3 |
+Escape Pods: |
+70 |
+Life Boats: |
+50 |
+Crew: |
+300+ |
+Armor |
+Fore: |
+2680 |
+Fore-Sides: |
+2530 |
+Aft-Sides: |
+2530 |
+Aft: |
+2480 |
+|
+Cargo: 127,207 tons |
+Bay 1: |
+Fighters
+(6)
+|
+6 Door(s) |
+Bay 2: |
+Small Craft
+(2)
+|
+2 Door(s) |
+Bay 3: |
+Cargo
+()
+|
+2 Door(s) |
+|
+|
+Weapons |
+Range Values |
+Qty |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+5 |
+Nose |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+4 |
+Nose |
+Point |
+1 |
+3* |
+- |
+- |
+- |
+- |
+5 |
+Nose |
+Whale |
+20 |
+40 |
+40 |
+40 |
+40 |
+- |
+3 |
+Nose |
+AC |
+8 |
+15 |
+15 |
+15 |
+- |
+- |
+6 |
+Nose |
+AR10 |
+50 |
+100 |
+100 |
+100 |
+100 |
+- |
+5 |
+FL |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+4 |
+FL |
+Point |
+1 |
+3* |
+- |
+- |
+- |
+- |
+3 |
+FL |
+Whale |
+20 |
+40 |
+40 |
+40 |
+40 |
+- |
+3 |
+FL |
+AC |
+8 |
+15 |
+15 |
+15 |
+- |
+- |
+5 |
+FL |
+LBX |
+2 |
+6 |
+6 |
+- |
+- |
+- |
+5 |
+FR |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+5 |
+FR |
+LBX |
+2 |
+6 |
+6 |
+- |
+- |
+- |
+4 |
+FR |
+Point |
+1 |
+3* |
+- |
+- |
+- |
+- |
+3 |
+FR |
+Whale |
+20 |
+40 |
+40 |
+40 |
+40 |
+- |
+3 |
+FR |
+AC |
+8 |
+15 |
+15 |
+15 |
+- |
+- |
+5 |
+LBS |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+4 |
+LBS |
+Point |
+1 |
+3* |
+- |
+- |
+- |
+- |
+3 |
+LBS |
+AC |
+8 |
+15 |
+15 |
+15 |
+- |
+- |
+2 |
+LBS |
+AR10 |
+50 |
+100 |
+100 |
+100 |
+100 |
+- |
+5 |
+RBS |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+2 |
+RBS |
+AR10 |
+50 |
+100 |
+100 |
+100 |
+100 |
+- |
+4 |
+RBS |
+Point |
+1 |
+3* |
+- |
+- |
+- |
+- |
+3 |
+RBS |
+AC |
+8 |
+15 |
+15 |
+15 |
+- |
+- |
+5 |
+AL |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+4 |
+AL |
+Point |
+1 |
+3* |
+- |
+- |
+- |
+- |
+3 |
+AL |
+Whale |
+20 |
+40 |
+40 |
+40 |
+40 |
+- |
+3 |
+AL |
+AC |
+8 |
+15 |
+15 |
+15 |
+- |
+- |
+5 |
+AL |
+LBX |
+2 |
+6 |
+6 |
+- |
+- |
+- |
+5 |
+AR |
+LBX |
+2 |
+6 |
+6 |
+- |
+- |
+- |
+3 |
+AR |
+AC |
+8 |
+15 |
+15 |
+15 |
+- |
+- |
+5 |
+AR |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+4 |
+AR |
+Point |
+1 |
+3* |
+- |
+- |
+- |
+- |
+3 |
+AR |
+Whale |
+20 |
+40 |
+40 |
+40 |
+40 |
+- |
+6 |
+Aft |
+Barracuda |
+10 |
+20 |
+20 |
+20 |
+20 |
+- |
+2 |
+Aft |
+AC |
+8 |
+15 |
+15 |
+15 |
+- |
+- |
+5 |
+Aft |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+4 |
+Aft |
+Point |
+1 |
+3* |
+- |
+- |
+- |
+- |
+1 |
+Aft |
+Whale |
+20 |
+40 |
+40 |
+40 |
+40 |
+- |
+Armament |
+40 ER Large Lasers
+32 Anti-Missile Systems
+160 tons AMS Ammunition
+20 Ultra/10 Autocannons
+120 tons Ultra Ammunition
+20 LB 10-X Autocannons
+120 tons LB-X Ammunition
+18 Killer Whale-T Missile Launchers
+180 Killer Whale-T Missiles(9,000 tons)
+10 Kraken-T Missile Launchers
+60 Kraken-T Missiles(6,000 tons)
+6 Barracuda-T Missile Launchers
+54 Barracuda-T Missiles(1,620 tons)
+|
+|
+Notes |
+AT2 Design. Includes Lithium-Fusion
+Battery and 1,280 tons of Lamellor
+Ferro-Carbide Armor. All values given
+in standard scale.
+|
+History |
+While awaiting official SLDF approval
+on all their designs, Norfolk Naval
+Designs felt that they should have
+atleast one design for every class of
+vessel, with maybe a few variations for
+each class. The Krasny-class Missile
+Frigate is one such class variation.
+The Krasny-class Missile Frigate is
+designed to be a missile platform, and
+harkens back somewhat to the guided
+missile frigates of the twentieth
+century wet navies. The Krasny-class
+makes use of Tele-operated Missiles.
+Since the AR-10 Multi-Round Missile
+Launcher cannot accept Tele-operated
+Missiles, the designers of the Krasny
+had to include separate launchers for
+each class of missile it carries. Each
+Krasny as its main armament is armed
+with ten Kraken-T Missile Launchers,
+eighteen Killer Whale-T Missile
+Launchers, and six Barracuda-T Missile
+Launchers. The rest of the armament is
+made up of standard-scale weaponry.
+Forty Extended Range Large Lasers
+backed up by twenty Class 10 LB-X and
+twenty Class 10 Ultra Autocannons
+provide main Anti-Fighter/Light
+DropShip weaponry, while thirty-two
+Anti-Missile Systems provide limited
+point-defense. A flaw of the Krasny-
+class is the lack of any energy or
+ballistic weapon that can hit at the
+extreme range. Even some light Naval
+Lasers would be useful. Designers are
+already looking at possible changes to
+the armament, which would most likely
+include Naval Lasers and or Naval
+Particle Projection Cannons. Unlike
+most NND designs, the Krasny-class only
+carries six fighters for escort. A
+pair of small craft are also carried,
+and there are enough docking collars
+for four DropShips. A company of
+Marines is also stationed onboard. It
+is interesting to note that the Krasny-
+class makes use of Lamellor Ferro-
+Carbide Armor, while most NND vessels
+in the same weight class make use of
+standard Ferro-Carbide Armor. The
+Krasny-class includes a Lithium-Fusion
+Battery, and has NND comfort
+standards. Officers have their own
+suite with wash facilities, while
+enlisted bunk two to a cabin, each
+cabin having their own wash
+facilities.
+|
+Warrior Reviews |
+Post Review |
+|
+Thunder
+5/6/2001 4:12:40 AM |
+|
+|
+Have to say I disagree with your missle types used Doc. The
+Krakens are fine. They do the most damage, so you may as well
+use them. But the Whale and Baracuda Missiles are next to
+useless. I would personally use the Shark. Of the
+Whale/Shark/Baracuda mix, The Whale Does the Most damage, but
+not as much as the Kraken so why bother, The Shark Has the Most
+Fuel to use, And The Baracuda Is Useless. Low Damage, Medium
+Fuel, No Special Benefits. In any case thats My View on things. |
+|
+|
+Doc
+5/4/2001 8:53:32 PM |
+|
+|
+All Missiles are Teleoperated. AR10s are representing the
+Kracken-T Missile Launchers. |
+|
+|
+|
+Overall Rating
+|

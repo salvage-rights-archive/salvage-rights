@@ -1,0 +1,194 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=17938
+WAYBACK CAPTURE: 20130202092615
+FILE: pages/solaris7/s7_design_battlemech_17938.html
+TITLE: Lightning Strike JBM-LS4
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #17938
+WEDNESDAY, JANUARY 23, 2013
+158 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=17938 ]
+Lightning Strike JBM-LS4
+Level: Custom Level 2 / 3075
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 60 Tons
+Designer: Snowjeepney
+Armory: New Messengers of Shiva
+Lightning Strike JBM-LS4
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3100 |
+Extinct By: |
+Never |
+Chassis: |
+Model KL78 Endo-Steel |
+Power Plant: |
+Jalastar GM 300 Fusion XL Engine |
+Cruising Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h (97.2 km/h) |
+Jump Jets: |
+Rawlings 95 |
+Jump Capacity: |
+150 meters |
+Armor: |
+Starguard III Standard Armor |
+Armament: |
+2 Johnston High Speed ER PPCs |
+1 Johnston Wide Beam Snub-Nose PPC |
+1 Johnston Cleaver-V Hatchet |
+Manufacturer: |
+Jalastar Aerospace |
+Primary Factory: |
+Panpour |
+Communications System: |
+Garret T10B |
+Targeting and Tracking System: |
+Dynatec 128C |
+My 60-ton submission to Mekslayer's"Rebuilding the House" challenge.
+Overview
+The Lightning Strike battlemech is the result of Jalastar Aerospace's attempt at combining the best aspects of the Black Knight and the Hatchetman battlemechs, as well as licensed weapons from Johnston Industries. Powerful and mobile for its size, the 60-ton battlemech is capable of multiple roles and inflicting major punishment in any range.
+Capabilities
+The Lightning Strike is built on Jalastar Aerospace's new Model KL78 Endo Steel and Triple Strength Myomer as its foundations, and is powered by Jalastar's GM 300 XL Engine that gives the battlemech a top speed of 86.4 km/h (97.2 km/h if TSM is activated). Five Rawlings 95 Jump Jets give the battlemech a jump capability of 150 meters, further augmenting the battlemech's mobility. For protection, the Lightning Strike is mounted with 12.5 tons of Starguard III Standard armour, giving the battlemech 99.5% armor coverage.
+In terms of weaponry, the Lightning Strike carries a pair of Johnston High Speed ER PPCs, with one on the left torso, and another on the right. The left arm is mounted with a Johnston Wide Beam Snub-Nose PPC, while a hand-held Johnston Cleaver-V Hatchet on the right arm rounds out the armament. Ten double heat sinks are enough to efficiently dissipate the produced waste heat, but at the same time, allow for effective use of the mech's TSM.
+Deployment
+The Lightning Strike is one deployed by the New Messengers of Shiva for a variety of roles, due to the battlemech's versatility.
+Technology Base: |
+Inner Sphere |
+60.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+13,760,960 C-Bills |
+BV2: |
+2,011 |
+Tech Rating/Era Availability: |
+E/X-X-F |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Endo-Steel |
+3.00 |
+Internal Locations: 3 LT, 3 RT, 5 LA, 3 RA |
+Engine: |
+300 |
+XL Fusion Engine |
+9.50 |
+Walking MP: |
+5 |
+Running MP: |
+8 (9) |
+Jumping MP: |
+5 Standard |
+Jump Jet Locations: 1 CT, 1 LT, 1 RT, 1 LL, 1 RL |
+5.00 |
+Heat Sinks: |
+10 (20) - Double (10 in engine) |
+0.00 |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+TSM Locations: 1 LT, 1 RT, 1 LA, 1 RA, 1 LL, 1 RL |
+Armor: |
+200 points - Standard Armor |
+12.50 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+20 |
+31 |
+Center Torso (rear): |
+|
+8 |
+R/L Torso: |
+14 |
+21 |
+R/L Torso (rear): |
+|
+7 |
+R/L Arm: |
+10 |
+20 |
+R/L Leg: |
+14 |
+28 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+ER PPC |
+RT |
+15 |
+3 |
+7.00 |
+ER PPC |
+LT |
+15 |
+3 |
+7.00 |
+Hatchet |
+RA |
+0 |
+4 |
+4.00 |
+Snub-Nose PPC |
+LA |
+10 |
+2 |
+6.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 20 |
+5j |
+2 |
+2 |
+1 |
+0 |
+3 |
+0 |
+Structure: 3 |
+|
+Special Abilities: TSM, MEL, ENE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+1/25/2013
+3   Cowboy
+needs 8 more heat sinks.. but I can not find a way to come up with the weight to do it without scrapping it and starting over.. It works... Sure you can maintain 9 heat by jumping constantly and firing one erppc.... You are still really limited though.. It's really wonky.. I mean I could probably figure out how to make it effective.. but.. I dunno.. Fluff is good.. It is plausable to make this work.. you get a 3 from me..
+1/24/2013
+Ice Hellion
+I would rethink a little your weapons as they are not really optimised for your Heat Sinks and use of TSM.
+You generate too much Heat to use both ER PPC and once the TSM is active, the ER PPC and the Snubnose can't be used together.
+1/23/2013
+Thunder
+Someone, involved with the creation of TSM, is spinning in their grave. On fire.
+Which isn't to say I don't like it, it just ignores conventional design doctrine so much I wouldn't want to follow it into the wild places it dares to go.
+Design Updated on 1/23/2013 9:04:08 PM

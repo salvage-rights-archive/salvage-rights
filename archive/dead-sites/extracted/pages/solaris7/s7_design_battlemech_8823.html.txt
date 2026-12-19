@@ -1,0 +1,228 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8823
+WAYBACK CAPTURE: 20071011131955
+FILE: pages/solaris7/s7_design_battlemech_8823.html
+TITLE: Pathfinder PF-44
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8823
+THURSDAY, AUGUST 16, 2007
+35 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8823]
+|
+Pathfinder PF-44 |
+Level: |
+Custom Level 2 / 3055 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+40 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 26, 3055 |
+** FOR LOKI USE ONLY ** |
+|
+|
+PF-44 Pathfinder
+Chassis: Corean Model 101AA Endo Steel
+Power Plant: VOX 280 XL
+Cruising Speed: 75.25
+Maximum Speed: 118.25
+Jump Jets: Northrup 750
+Jump Capacity: 210 meters
+Armor: Valiant Gauntlet Ferro-Fiberous
+Armament:
+1 Diverse Optics Type 20 Large Pulse Laser
+1 Magna 400P Medium Pulse Laser
+1 Apple Churchill Guiding Light Narc Missile Beacon
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: CeresCom Recon Model 12k
+Targeting and Tracking System: Apple Churchill 2000
+Overview:
+The Pathfinder is a unique Mech in that its design is the
+antithesis of anything that would be created for use on Solaris.
+Although there are team fights on Solaris, the big fights are usually
+"mano-y-mano" and you would never see something like the Pathfinder
+in one of its arenas. Its name itself suggests it is there to help
+others, to find a path to ease the travel of others following behind.
+Purely of use to the military, the PF series is beginning to make a
+name for itself in some important circles but it has taken time and a
+redesign to do it.
+After completing the testing of the two prototype PF-22
+BattleMechs, it was felt the design fell short of the original
+objectives. It was a hardier mech than the soon to be extinct
+Assassins they were based on but the firepower left much to be
+desired. The PF series was truly a teamwork oriented Battlemech since
+it mounted a Narc Missile Beacon system but had no missile systems of
+its own. This meant that ten percent of its tonnage supported
+equipment that was useless to itself. The PF-44 uses the weight
+savings of an extralight engine to provide something to both the unit
+commander and the pilot. A unit commander can count on greater
+battlefield endurance since the Pathfinder 44 has twice the Narc
+beacons and an extra ton of armor. On the other hand, the Pathfinder
+pilot has a significantly bigger gun on its right arm compared to the
+original PF-22.
+Capabilities:
+The original Pathfinder was designed to be a hardy but still
+quick scout unit. It was to use its speed and mobility to close on
+opponents and "mark" them for missile barrages by its lancemates.
+This was a problem for most MechWarriors on a personal level since
+the other weaponry massed less than the Narc system. The PF-44 was
+born to help eliminate that stigma and improve its reputation. The
+cost of building the PF-44 was over twice that of the 22 series
+mostly because of the Extra Light VOX 280 used in its construction.
+This engine gave the same power as the standard 280 VOX but at half
+the weight. It was quite a bit bulkier and engineers had some trouble
+squeezing it into the Pathfinder chassis since they had already used
+the advanced endosteel frame and ferrofibrous armor in the previous
+model.
+Even though the new XL gave extra payload to dedicate to weapons,
+it also came with the vulnerability the ExtraLight gave to every
+BattleMech that used one. This danger was warranted as acceptable in
+the design especially since it had no explosive ammunition to
+immediately destroy a torso and therefore the engine on a single hit.
+This also allowed the Pathfinder to not require any CASE - another
+weight saving benefit.
+The heart of the Pathfinder may be its exceptional top speed of
+118 kph and an impressive jump distance of 210 meters. This type of
+manueverability allows the Pathfinder to excel at its primary job and
+provide reconnassaince for its unit. Using its mobility, the
+Pathfinder can travel to places less mobile mechs would find
+inaccessible. Its speed allows the PF-44 to exploit weaknesses and
+flank opponents, minimizing its exposure to concentrated return
+fire.
+Armor coverage is actually impressive when you factor in how
+difficult it is to hit a Pathfinder moving at top speed or leaping
+over 200 meters to a destination. Not recommended but the legs were
+substantially armored to allow pilots to perform the "Death From
+Above" tactical attack. The six and a half tons of Valiant Gauntlet
+armor fit like a glove and have proven easy to repair even in rough
+field conditions.
+Armament consists of the right torso mounted Apple Churchill Narc
+Missile Beacon Launcher. When used in conjuction with the Apple
+Churchill 2000 targeting and tracking system, this launcher is very
+accurate. It fires a magnetic pod that when attached to a target,
+draws properly equipped missiles to it like a magnet increasing the
+cluster hit ratio by nearly twenty percent. Twelve pods are included
+and stored in the Battlemechs left torso.
+Additional armament includes two pulse lasers. The right arm
+mounts the incredibly accurate and equally powerful large class laser
+while the left torso sports a single medium laser. The total
+firepower of the Pathfinder is not that impressive but can hurt many
+of light scouts it will likely face. In addition, the total
+independence from ammunition for its offensive weaponry allows it to
+range far and wide in its scouting role. Heat was also a factor but
+the Pathfinder as designed needs to use its jump jets to their
+fullest while firing both weapons to create a slight heat increase.
+Additional accuracy of the pulse lasers means the Pathfinder will
+often hit its target while its foes will have difficulty targeting
+the speedy PF-44.
+The unusual placement of a system not useful to the Pathfinder
+itself does seem controversial. That is was designed with teamwork in
+mind makes it an anathema to many warriors, especially those of Clan
+heritage, and their perception of what a BattleMechs equipment should
+consist of. When used within a lance and with teammates equipped to
+take advantage of the Narc Beacon, the PF series can show its prowess
+and contribute to the success of the team.
+Deployment:
+Its speed, mobility and armor protection make it a welcome
+addition to any unit but its "useless" Narc Beacon makes it equally
+unwelcome to many Mechwarriors. Nevertheless, it is replacing many of
+the lighter recon and scout mechs destroyed during the Clan invasion.
+It has proven a formidable foe because of its amazing manueverability
+and good armor.
+Battle History:
+Though fielded well after the Clan invasion was over, the
+Pathfinder has been used in action in raids to Clan occupied worlds
+as well as in the Periphery. One Pathfinder saw extensive success in
+action versus Clan Jade Falcon in a guerilla force led by Flynn
+Derringer for the Federated Commonwealth.
+The pilot, Jace Mindou, worked his way behind the Jade Falcons.
+He would then "pod" one or two Jade Falcons while striking from
+ambush then flee. Meanwhile, his lancemates would rain Narc
+controlled LRM ammo down on the Clan forces. Jace understood, along
+with his team, the practical uses of the Pathfinder and was
+successful in apllying those tactics.
+Known Variants:
+It is common to see the added front ammo bay for the Narc
+launcher replaced by a standard medium laser to get some extra
+firepower while still giving the appearance of helping with marking
+foes with the Narc Pod. This leaves the Pathfinder with only six pods
+but seems acceptable to the pilot and his command structure since it
+is fairly common. Six pods is what the original Pathfinder had
+allocated in the first place.
+Other field modifications exist that replace the same front
+ammunition bay with a small pulse laser, C3 slave unit or some target
+acquisition gear. The actual modification is determined by the needs
+of the lance and the current situation faced by the unit. This has
+become so prevalent, and some structural issues have arisen because
+of the modifications, that newer PF-44 have been altered to make
+these field modifications easier to complete. They have refused to
+build any of these variants in any official capacity, however.Only
+two official variants exist.
+The first one, designated the PF-66,
+changes the Large Pulse Laser in the right arm to an Extended Range
+Large Laser. The left arm looses its hand actuator and is replaced
+with either a small pulse laser or flamer for anti-personnel
+purposes. This version also gains an extra ton of armor making it
+tougher than the other versions.
+The other official variant is the PF-82 recently seen coming off
+the assembly line. This version does not have the Narc Missile Beacon
+but replaces it with a pair of Federated Superstreak short range
+missile launchers. Only one ton of ammunition is provided but the
+efficient nature of the Streak system means all 100 missiles will hit
+their target when fired. The front ammunition bay so often replaced
+with other equipment is "officially" done on the PF-82. The
+ammunition space is now filled with a C3 slave system making the
+Pathfinder an able spotter for the other C3 coordinated Battlemechs.
+PF-44 Pathfinder
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: - EndoSteel 2
+Engine: 280 XL 8
+Walking MP: 7
+Running MP: 11
+Jumping MP: 7
+Heat Sinks: 10(20) - Double 0
+Gyro: 3
+Cockpit: 3
+Armor Factor: 116 - Ferro-Fibrous 6.5
+Internal Armor
+Structure Value
+Head 3 8
+Center Torso 12 16
+Center Torso(rear) 4
+R/L Torso 10 14
+R/L Torso(rear) 4
+R/L Arm 6 10
+R/L Leg 10 16
+Weapons and Ammo Location Critical Tonnage
+Medium Pulse Laser LT 1 2
+Narc Missile Beacon Ammo LT 2 2
+Jump Jet LT 3 0.5
+Narc Missile Beacon RT 2 3
+Jump Jet RT 3 0.5
+Large Pulse Laser RA 2 7
+Jump Jet CT 1 0.5
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/3/2007 |
+|
+A strange design but one that uses what is the strength of the Inner Sphere against the Clans: teamwork.
+My advice would be to increase its range and survivability by putting a simple Large Laser, some electronic warfare system and a bit more armor.
+Interesting job. |
+|

@@ -1,0 +1,135 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6812
+WAYBACK CAPTURE: 20071011130125
+FILE: pages/solaris7/s7_design_battlemech_6812.html
+TITLE: Valkyrie VLK-QR
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #6812
+SATURDAY, AUGUST 12, 2006
+98 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6812]
+|
+Valkyrie VLK-QR |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+30 Tons |
+Designer: |
+Ironraven |
+Armory: |
+Miscellanious UnJunk |
+BMI (BattleMech Designer) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Davion |
+Inner Sphere |
+Tags |
+recon |
+|
+BATTLEROM IMAGE MAY 9, 3048 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+VLK-QR Valkyrie
+BattleMech Technical Readout
+VLK-QR Valkyrie
+Mass: 30 tons
+Chassis: Corean Model 1AA
+Power Plant: GM 150
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: Norse Industries 3S
+Jump Capacity: 150 meters
+Armor: Riese-470
+Armament:
+1 Coventry 4-Tube Missile System
+1 Sutel IX Medium Laser
+1 Active Probe
+1 ECM Suite
+Manufacturer(s):
+Corean Enterprises
+Communications System: Lynx-shur
+Targeting & Tracking System: Sync Tracker (39-42071)
+Overview:
+Developed after observing the
+effectiveness of the COM-2R Commando in the hands of
+thier Lyran countrymen, Davion engineers began to draw
+up a similiar modification to the Valkyrie. Already
+possessing the -QF (incindeary) and -QC (close quarters)
+varients, this one is designated the -QR (reconissance)
+model.
+The only place to make room in an existing Valkyrie is
+to remove the LRM-10 rack. Replaced with an four-tube
+SRM rack (belived to be Coventry racks, made available
+possibly though the demobilization of select COM-2Ds),
+the mech sacrifices long range supressive fire for it's
+electronics warfare suite. The Sutel laser is retained for
+further defensive capability.
+With the addition of the active probe and ECM suite,
+this Valkyrie is a natural hunter. Often combined with either
+the VLK-QC for urban operations or the -QA or -QD for most other
+terrains, the "Lectric Valk" is often tasked with routing out
+hidden units and anti-mech boobytraps. It is also used for
+long range patrols where stealth and guile are more
+valuble than power and might, and to lead other mechs with a similiar mission. It is estimate that at least 20 of these mechs are in service, having been converted from older VLK-QAs as the -QD comes into service.
+A limited number of similiarly configured mechs that are
+armed with five-cell LRM racks are belived to be in service
+as well, but there has been no admission to thier
+existance. This model has been speculatively designated
+the -VS (scout) or -VE (electronic warefare) by analysts, but it's exact numbers are unknown. There is also a single report that indicates that a Valkyrie varient exists that replaces the medium laser with a target designation package, but at this time there is nothing to substantiate the existance of such a varient or to provide an estimate on it's other equipment.
+Type: VLK-QR Valkyrie
+Technology Base: Inner Sphere Level 2 3025
+Tonnage: 30
+| | | | | |
+Equipment | | Mass |
+Internal Structure: | | | | 3.0 |
+Engine: | 150 | | | 5.5 |
+| Walking MP: | 5 |
+| Running MP: | 8 |
+| Jumping MP: | 5 |
+Heat Sinks: | 11 | | | 1.0 |
+Gyro: | | | | 2.0 |
+Cockpit: | | | | 3.0 |
+Armor Factor: | 96 | | | 6.0 |
+| | Internal | Armor |
+| | Structure | Value |
+| Head: | 3 | 8 |
+| Center Torso: | 10 | 14 |
+| Center Torso (Rear): | | 4 |
+| R/L Torso: | 7 | 12 |
+| R/L Torso (Rear): | | 2 |
+| R/L Arm: | 5 | 9 |
+| R/L Leg: | 7 | 12 |
+BV : 643 Cost : 2669420
+Weapons and Ammo | | Location | Critical | Heat | Mass |
+Medium Laser | | RA | 1 | 3 | 1.0 |
+SRM-4 | | LT | 1 | 3 | 2.0 |
+@SRM-4 (25) | | RT | 1 | 0 | 1.0 |
+Beagle Active Probe | | RT | 2 | 0 | 1.5 |
+Guardian ECM Suite | | LT | 2 | 0 | 1.5 |
+Jump Jet(s) | | CT | 1 | 0 | 0.5 |
+2 Jump Jet(s) | | RL | 2 | 0 | 1.0 |
+2 Jump Jet(s) | | LL | 2 | 0 | 1.0 |
+2 Heat Sink | | RT | 2 | 0 | 0 |
+2 Heat Sink | | LT | 2 | 0 | 0 |
+Heat Sink | | CT | 1 | 0 | 0 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+8/21/2006 |
+|
+A Valkyrie without a LRM system? Wait, I did something like this also, so it is possible :D
+You changed the role of the Valkyrie from a hunter to a scout (an interesting approach given the peculiar relationship between House Davion and this design) while keeping the missile/laser combo.
+I can see units of Valkyrie on the battlefield: this one scouting and calling back for assistance on the QC, both of them being covered from afar by the standard Valkyrie.
+Nice job. |
+|

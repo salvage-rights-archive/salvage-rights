@@ -1,0 +1,176 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=30
+WAYBACK CAPTURE: 20071012185353
+FILE: pages/solaris7/s7_design_battle-armor_30.html
+TITLE: Kanazuchi Assault Battle Armor Mk. II
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #30
+MONDAY, MAY 10, 2004
+1561 DOWNLOADS
+Kanazuchi Assault Battle Armor Mk. II |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Assault Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+BATTLEROM IMAGE SEPTEMBER 20, 3064 |
+** FOR ISF USE ONLY ** |
+|
+|
+Type/Model: |
+Kanazuchi Battle Armor Mk. II |
+Tech: |
+Inner Sphere / 3064 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Assault Battle Armor (1,501 - 2,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+21.6 km/h |
+Armor Type: |
+Standard |
+R&D Start Date: June 3058
+Prototype Design and Production: June 3064
+Standard Production: April 3067
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+During the Clan invasion, the Draconis Combine came into possession several suits of the Clan Elemental Battle Armor, putting them in the best position for developing their own suits.   Research yielded three such suits, the light Kage, medium Raiden, and the assault Kanazuchi.   The Kanazuchi faced the most trouble,   having research slashed, and early prototypes buckling under their own weight due to an overloading of armor and weaponry.   Again and again, the Kanazuchi was revised, until it met with the approval High Command.   Though a powerful design, the limits of the Kanazuchi were immediately apparent, and as soon as the battle suit entered production research began on an upgraded version.   The first Combine-Ghost Bear War verified the limits of the Kanazuchi, with mobility being the main gripe.
+Capabilities:
+The massive Kanazuchi Mk. II uses the same basic chassis as the original, but strips everything else save the armor; the Kanazuchi can still take a hit from a Gauss Rifle.   The power plant and myomer musculature were upgraded, giving a 100% increase in speed.   Though still not a fast design, it does allow the Mk. II to run down infantry instead of merely keeping pace with them.   After having improved mobility, engineers and scientists looked at possible weapon packages.   The best thing the original Kanazuchi had going for it was the medium-grade laser.   Unfortunetly, the increased speed reduced the available payload mass.     Though several weapons were looked at, in the end a regular small laser was fitted to the right arm.   Instead of double racks of single shot dual SRM launchers, the Mk. II is fitted with the newly miniaturized MRM Rack.   Consisting of four tubes(two over each shoulder like the original SRMs), the MRM Rack has eight missiles allowing for up two two, four-tube vollies.   Unfortunetly, like the larger 'Mech MRM Racks, the ones on the Kanazuchi Mk. II are just as difficult to hit and aim with.   The Mk. II no longer features four AP hardpoints, instead having one on the left arm.     The modular equipment adapter was replaced with a vibro-battle claw, making the Kanazuchi a formidiable close in fighter.   The housing to the small laser was also reinforced, allowing it to be used as a battering ram.   The final addition to the Mk. II was a head mounted searchlight capable of illuminating out to 270 meters.
+Type/Model: |
+Kanazuchi Battle Armor Mk. II |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Assault Class Humanoid |
+0 |
+550 |
+Motive System: |
+Ground Movement (2 MP) |
+0 |
+160 |
+Armor Type: |
+15 Points Standard |
+0 |
+750 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Battle Vibro-Claw |
+0 |
+50 |
+Right Arm: |
+None |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Support Laser |
+RA |
+30 |
+1 |
+200 |
+|
+MRM 4 Launcher |
+Body |
+2 |
+4 |
+280 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+5 |
+280 |
+|
+(Anti-Personnel Weapon Space) |
+LA |
+|
+0 |
+0 |
+|
+Searchlight |
+Body |
+|
+1 |
+5 |
+|
+TOTALS: |
+|
+|
+7 |
+2,000 |
+|
+Slots & Mass Left: |
+|
+|
+7 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+646,918 C-Bills |
+Battle Value: |
+54 (216 for 4) |
+Cost per BV: |
+11,980 |
+Weapon Value: |
+56 (Ratio=1.04) |
+BattleForce2: |
+Class: IB,   MP: 2,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 2/-/-,   Overheat: 0 |
+|
+Point Value: 2,   Specials: car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 10/9/9/9,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 3+2D6,   Target Size Modifier: -2 |
+|
+Movement Speed: Half Normal |
+|
+Movement Speed: Half Normal |
+|
+Attribute Modifiers:   STR: +4,   DEX: -2,   RFL: -4 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+BobCat |
+3 |
+2/19/2005 |
+|
+Here, you trade damage for speed, but I don't think it's worth the tradeoff. The medium laser made the original dangerous; this one is more of a nusiance. The longer range is a slight advantage, but again, the medium laser is just more consistent. |
+Cain "Mordred" Arthur |
+0 |
+5/10/2004 |
+|
+well doc, you sure can design battle armour, makes mine look a tad sad =) |
+|

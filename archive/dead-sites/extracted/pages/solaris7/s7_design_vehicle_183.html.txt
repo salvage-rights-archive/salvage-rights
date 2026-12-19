@@ -1,0 +1,98 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=183
+WAYBACK CAPTURE: 20050914111540
+FILE: pages/solaris7/s7_design_vehicle_183.html
+TITLE: Walker  Light Airm
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #183
+WEDNESDAY, MAY 19, 2004
+85 DOWNLOADS
+Walker  Light Airm |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Tracked |
+Tonnage: |
+30 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Walker HMV (Heavy Metal Vee) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JULY 15, 3067 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+|
+|
+BattleTech Vehicle Technical Readout
+VALIDATED
+Type/Model: Walker Light Airmbile tank
+Tech: Inner Sphere / 3060
+Config: Tracked Vehicle
+Rules: Level 2, Standard design
+Mass: 30 tons
+Power Plant: 120 GM Fusion
+Cruise Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Armor Type: Standard
+Armament:
+1 PPC
+1 Streak SRM 6
+2 Machine Guns
+Manufacturer: (Unknown)
+Location: (Unknown)
+Communications System: (Unknown)
+Targeting & Tracking System: (Unknown)
+==Overview:==
+The walker is a light tank deisnged to able to be transported from conventional transport aircraft to massive dropships.
+==Capabilities:==
+Her main weapon is a PPC turret mounted to giveh er heavy firepower wtih a streak SRM-6 system. 2 front mounted machine guns form her anti-infantry armament. Being at such a light weight many conventional airborn units use the walker as thier main weapon. The tank is so light that a starlifter heavy airborn/cargo transport can carry these as well as infantry into airborn siutations. Also the tank uses a new vehicle landing system to land from dropship as her weight makes her an ideal candiate to be dropped from orbit.
+==Battle History:==
+The walker was the first vehicle to be ever deployed from orbit from a dropship. Falling down like a mech her heat shields break away when she was about 100 miles from the surface parachutes deployed at 10 miles and it saftely landed. THen the vehicle crew landed and mounted the vehicle and were able to attack enemy positons in about 1 minute flat.
+==Deployment==
+over 2500 are in use
+--------------------------------------------------------
+Type/Model: Walker Light Airmbile tank
+Mass: 30 tons
+Equipment: Items Mass
+Int. Struct.: 15 pts Standard 0 3.00
+Engine: 120 Fusion 0 4.00
+Shielding & Transmission Equipment: 0 2.00
+Cruise MP: 4
+Flank MP: 6
+Heat Sinks: 10 Single 0 .00
+Cockpit & Controls: 0 1.50
+Crew: 2 Members 0 .00
+Turret Equipment: 0 1.50
+Armor Factor: 64 pts Standard 0 4.00
+Internal Armor
+Structure Value
+Front: 3 13
+Left / Right Sides: 3 15/15
+Rear: 3 10
+Turret: 3 11
+Weapons and Equipment Loc Heat Ammo Items Mass
+--------------------------------------------------------
+1 PPC Turret 10 1 7.00
+1 Streak SRM 6 Turret 0 15 2 5.50
+2 Machine Guns Front 0 100 3 1.50
+--------------------------------------------------------
+TOTALS: 10 6 30.00
+Items & Tons Left: 5 .00
+Calculated Factors:
+Total Cost: 932,100 C-Bills
+Battle Value: 390
+Cost per BV: 2,390.0
+Weapon Value: 242 / 211 (Ratio = .62 / .54)
+Damage Factors: SRDmg = 18; MRDmg = 8; LRDmg = 2
+BattleForce2: MP: 4T, Armor/Structure: 0 / 3
+Damage PB/M/L: 2/2/1, Overheat: 0
+Class: GL; Point Value: 4
+|
+|
+|
+|
+|

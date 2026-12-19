@@ -1,0 +1,106 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=14618
+WAYBACK CAPTURE: 20101125065520
+FILE: pages/solaris7/s7_design_battlemech_14618.html
+TITLE: Cyclops IIC
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14618
+THURSDAY, NOVEMBER 18, 2010
+142 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14618 ]
+Cyclops IIC
+Level: Custom Level 2 / 2750
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Clan  Biped
+Tonnage: 90 Tons
+Designer: JadeWolf
+Armory: Developement Archive
+Cyclops IIC
+Rules Level: | Tournament Legal |
+Technology Base: | Clan |
+Chassis Config: | Biped |
+Production Year: | 3070 |
+Extinct By: | Never |
+Chassis: | Stormvanger HV-7 C-Modification Endo-Steel |
+Power Plant: | Hermes 360 Fusion Engine |
+Cruising Speed: | 43,2 km/h |
+Maximum Speed: | 64,8 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | FerroProtect 2.0 Ferro-Fibrous |
+Armament: |
+1 Standard-D LB 20-X AC |
+1 Schwarm LRM-15 w/ Artemis IV FCS |
+2 SunBeam 2 ER Medium Lasers |
+1 Dragon Streak SRM-4 |
+2 SunBeam 1P Small Pulse Lasers |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Dialog |
+Targeting and Tracking System: | Search-B |
+Overview
+My idea of an clan-upgrade for the cyclops. I kept more or less the weapons of the 3025 model.
+Technology Base: | Clan | 90,00 tons |
+Chassis Config: | Biped | Cost: | 11.056.860 C-Bills |
+BV2: | 2.179 | Tech Rating/Era Availability: | F/X-X-D |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 4,50 |
+Internal Locations: 3 LA, 4 RA |
+Engine: | 360 | Fusion Engine | 33,00 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 0 |
+Heat Sinks: | 14 (28) - Double (14 in engine) | 4,00 |
+Gyro: | Standard | 4,00 |
+Cockpit: | Standard | 3,00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: | 249 points - Ferro-Fibrous | 13,00 |
+Armor Locations: 2 LT, 3 LA, 2 RA |
+CASE Locations: LT, RT | 0,00 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 29 | 40 |
+Center Torso (rear): | | 10 |
+R/L Torso: | 19 | 28 |
+R/L Torso (rear): | | 10 |
+R/L Arm: | 15 | 25 |
+R/L Leg: | 19 | 32 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Streak SRM-4 | CT | 3 | 1 | 2,00 |
+LB 20-X AC | RT | 6 | 9 | 12,00 |
+LRM-15 | LT | 5 | 2 | 3,50 |
+Artemis IV FCS | LT | -- | 1 | 1,00 |
+ER Medium Laser | RA | 5 | 1 | 1,00 |
+Small Pulse Laser | RA | 2 | 1 | 1,00 |
+ER Medium Laser | LA | 5 | 1 | 1,00 |
+Small Pulse Laser | LA | 2 | 1 | 1,00 |
+@LB 20-X (Cluster) (15) | RT | -- | 3 | 3,00 |
+@LRM-15 (16) | LT | -- | 2 | 2,00 |
+@Streak SRM-4 (25) | LT | -- | 1 | 1,00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 8 | Points: 22 |
+4 | 6 | 6 | 2 | 0 | 4 | 0 | Structure: 7 | |
+Special Abilities: CASE, SRCH, ES, SOA, IF 2, FLK 2/2/0 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+11/24/2010
+5   jadedtoxicpixie
+As a 2nd Line refit it's pretty tasty. Weapons fit improves, armour improves, heat capacity improves - spot on!
+I can see frugal Clans bidding cheap on these from caches/in trails, then ripping out the advanced comms & command gear, then refitting them to this standard as a cheap ish, fast and capable assault mech for their second line troops :)
+Five out of five on the design, would like fluff!
+Design Updated on 11/23/2010 2:18:41 AM
+11/20/2010
+Searcher
+Sorry the mech has detachable command comms unit which makes thie clan mech a misgnomer, its used for Battalion command and sat uplink as well totally against clan doctorine, I do not know which clan would use this mech, but there again as a IS refit it works out well, so all in all pretty good.
+11/18/2010
+Ice Hellion
+My main question is why would the Clans use advanced communication systems?
+Ice_Lion's idea is not bad.
+11/18/2010
+Ice_Lion
+I second Tigersharks comment, and use the extra ton to tandum mount a small pulse laser to each Med for anti infantry use.
+11/18/2010
+Tigershark
+i would have gone with ER mediums.

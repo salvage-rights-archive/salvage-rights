@@ -1,0 +1,183 @@
+SOURCE: http://www.solaris7.com:80/TRO/BattleArmor/BattleArmorInfo.asp?ID=181
+WAYBACK CAPTURE: 20050826082650
+FILE: pages/solaris7/s7_design_battle-armor_181.html
+TITLE: Hydra HD-3X
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #181
+FRIDAY, APRIL 29, 2005
+UPDATE: 8/1/2005
+99 DOWNLOADS
+Hydra HD-3X |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Medium Humanoid |
+Designer: |
+MajorTom |
+Armory: |
+Robertson Mechworks |
+Hydra HMB (Heavy Metal Battle Armor) File |
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE AUGUST 18, 3066 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+Type/Model: |
+Hydra HD-3X |
+Tech: |
+Inner Sphere / 3067 |
+Chassis Type: |
+Humanoid, Standard |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design / CBT Rules |
+Ground Speed: |
+32.4 km/h |
+Propulsion System: |
+General Motors |
+Armor Type: |
+1/Star Slab Advanced |
+Armament:
+2 Magna Mk I Small Lasers
+2 Kicker Rifle, Assault, TKs
+Manufacturer:    Robertson Mechworks
+Location:    New Kyoto
+Communications System:    Dalban Commline
+Targeting & Tracking System: Tek Tru-Trak
+Overview:
+Slow to get their battlearmor program up and running, the HD-3X Hydra is RMW's first forray into the field. A medium suit designed to assault enemy positions, the Hydra is heavily armed for a suit of it's size. Some sacrifices, such as jump capability, were sacrificed to acheive this performance, but engineer's were more then happy with the eventual outcome.
+Capabilities:
+Though the Hydra lacks integral jump capabilities, it's ground speed is faster then 80% of the suits currently in production. In addition, it's advanced armor compounds allow it to take an Inner Sphere Large Laser to the chest and still function, a vital aspect considering it's designated assault role.
+For weaponry the Hydra mounts two Small Lasers, one over each shoulder, for anti-'Mech and anti-vehicle use. A squad is capable of putting a full 8 lasers on target, a threat even to many medium 'mechs. For anti-infantry use, the Hydra initially mounted twin Thunderstroke Infantry Gauss Rifles, but models produced after August 3067 now carry a TK Assault Rifle in each arm instead. Once the glamour of the new (at the time) Thunderstroke wore off, engineer's realized that it was not neccesarily the best choice and opted for the more rugged and powerful TK. This rifle is also mounted on RMW's new light battlearmor, the PR-2X Panther, and so simplifies supply and logistics for units that deploy both suits.
+Lastly, the suit mounts a single battleclaw, allowing it to both hitch a ride on Omni'Mechs, as well as make anti-'Mech swarming attacks. In the other hand is a single armoed glove, giving the wearer the ability to pick and use small arms it may find on the battlefield.
+Variants:
+RMW did signifigant prototyping with the Hydra, and numerouse variants exist. Most dealt with the use of jump jets, trading ground speed and armor for up to a 90 meter jump radius.
+Deployment
+Thus far, only Steiner Royal Guard units have deployed the Hydra on a trial basis.
+Type/Model: |
+Hydra HD-3X |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid |
+0 |
+175 |
+Motive System: |
+Ground Movement (3 MP) |
+0 |
+80 |
+Armor Type: |
+8 Points Advanced |
+5 |
+320 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Armored Glove |
+0 |
+0 |
+Right Arm: |
+Battle Claw |
+0 |
+15 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Small Laser |
+Body |
+30 |
+1 |
+200 |
+|
+Small Laser |
+Body |
+30 |
+1 |
+200 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+1 |
+5 |
+|
+Rifle, Assault, TK |
+LA |
+80 |
+0 |
+0 |
+|
+Anti-Personnel Weapon Mount |
+RA |
+|
+1 |
+5 |
+|
+Rifle, Assault, TK |
+RA |
+80 |
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+9 |
+1,000 |
+|
+Slots & Mass Left: |
+|
+|
+1 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+436,324 C-Bills, Including Trooper Training Costs of 150,000 C-bills |
+Battle Value: |
+47 (188 for 4) |
+Cost per BV: |
+6,092 (without Trooper Training costs) |
+Weapon Value: |
+24 (Ratio=.51) |
+Mechanized: |
+Travels on OmniMechs |
+Attacks: |
+Can perform Swarm and Leg attacks |
+BattleForce2: |
+Class: IB,   MP: 3,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 2/-/-,   Overheat: 0 |
+|
+Point Value: 2,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 9/7/7/7,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: +3, Running: +6, Sprinting: +9 |
+|
+Attribute Modifiers:   STR: +3,   DEX: -2,   RFL: -1 |
+|
+Equipment Rating: E/D/E |
+Created by HeavyMetal Battle Armor
+|
+|
+|
+|
+|

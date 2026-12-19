@@ -1,0 +1,262 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=382
+WAYBACK CAPTURE: 20050909021148
+FILE: pages/solaris7/s7_design_vehicle_382.html
+TITLE: Hinin Drone
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #382
+SUNDAY, OCTOBER 24, 2004
+139 DOWNLOADS
+Hinin Drone |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere VTOL |
+Tonnage: |
+4 Tons |
+Designer: |
+Orochi Cavalcanti |
+Armory: |
+Orochi Teppo - Marshdale |
+Hinin HMV (Heavy Metal Vee) File |
+Faction Availability |
+|
+Clan Nova Cat |
+Clan |
+|
+House Kurita |
+Inner Sphere |
+|
+BATTLEROM IMAGE MAY 10, 3063 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+|
+|
+Type/Model: |
+Hinin Drone |
+Tech: |
+Inner Sphere / 3067 |
+Config: |
+V.T.O.L. Drone |
+Rules: |
+Level 3, Standard design |
+|
+|
+Mass: |
+4 tons |
+Power Plant: |
+25 Magna Fusion |
+Cruise Speed: |
+194,4 km/h |
+Maximum Speed: |
+291,6 km/h |
+Armor Type: |
+Durallex Super Hvy Ferro-Fibrous |
+Armament:
+None
+Manufacturer:    Orochi Teppo
+Location:    Marshdale
+Communications System:    Sipher Security Plus
+Targeting & Tracking System: Matabushi Citizen
+Overview:
+Extremely compact for its tonnage, this slave drone, or non-person as its name could be translated, was developed in 3063, in Marshdale plant, under a specific DCMS contract to re-equip its fast recon and light infantry units. To fulfill the contract, Orochi Teppo proposal combined the recon abilities of the Hinin Drone with a fast and good armored drone carrier hovercraft named Metsuke Scout and a set of cameras and image analyses system named Advanced Optical Probe.
+The Hinin main function is work inside a dangerous area or battlefield to get tri-vid images and tactical data, reducing unnecessary loss of lives common in this kind of mission. It is intended to act as an expendable recon element, executing his job in dangerous fields without risk a trained crew, protecting the lives of high skilled recon soldiers or mechwarriors and the loss of more valuable equipments.
+The Metsuke Scout and its Hinin Drones pair rapidly became very popular amongst scout units, but their commercial success were vastly eclipsed by their civilian versions, which became standards amongst Inner Sphere news companies after 3065.
+Capabilities:
+Developed around its co-axial rotor, this 4 Ton VTOL drone was designed to speed through a battlefield, feeding its carrier controller with live tactical images and data.
+Outside its almost 300 Km/h of final speed, the only protection of the drone is its tiny frame and 350 Kg of Durallex Heavy Ferro-Fibrous Armor.
+Its base cost is under 53.000 CBills, and the drone comes with a non-standard pod into the body, which was developed to allow Hinin technician crew to easily exchange between three specially mounted equipments:
+· An Advanced Optical Probe;
+The AOP is the primary configuration, it allows the drone to map an area and send the data for an Intelligence Analyses Team outside of the field.
+· A TAG;
+Defined as its secondary configuration, the TAG transforms the drone in a fast and reliable artillery observer inside the battlefield.
+· A mech size Machine Gun with 100 shots;
+This tertiary configuration could be used to harass enemy positions during infantry movements. For example, it could be used to buy time during retreats.
+Of course, these items have additional costs, that could vary from only 6.000 CBills to the Machine Gun configuration up to 50.000 CBills to the TAG or to the default Advanced Optical Probe. A full package with all the three options for the pod has a total cost of 106.000 CBills.
+The main problem to use any drone in the battlefield is its vulnerability to ECM. To a flying unit, like the Hinin, the danger associated with the loss of the control signal increases exponentially. The common drone behaviors in this dangerous situation are to remain in the same place or to continue the last movement until the signal returns, which makes it an easy target.
+To difficult the enemy targeting during a loss of control signal, it comes with specialized security control software in its main system, which will try to maintain random movements near the position it had when the failure happens until the return of the signal.
+Game Notes:
+· Changing the pod option
+In normal conditions, and with the right tools and training, one man could change the pod equipment in ten minutes without any roll.     Nevertheless, in stress conditions, it is necessary a technician or engineer skill roll against an easy TN of 10, to do the same thing.
+The base time necessary to stress conditions is five rounds, but it could be reduced down until two rounds for each point of margin of success in the roll.
+If the roll fails for three or less, the technician made the change, but add the double of this difference, in rounds, to the base time required.
+A critical failure means that the technician lost fifteen rounds and that the equipment already in the pod still working, but is gripped there until a full repair. Two consecutives critical failures damage the electronics of the pod, making it useless until repairs.
+· Loss of control signal
+The operator could change the system state during the movement phase, while he retains the control of the drone. However, if he does not declare it the system is considered "on".
+In the beginning of every movement phase where the drone does not have the carrier signal it will:
+System On: move 2d6-2 hexes making a d3 roll to select a front arc turn at each two hexes moved. It will not change its altitude nor avoid any obstacle, crashing in it if the dice calls for that direction.
+System Off: try to repeat exactly the last movement phase it performed.
+· Carrier construction
+A carrier needs a 4 Ton bay to receive a Hinin Drone with its main pod option or a Timmy Drone, and another Ton for each other pod option exchange it will carry for the Hinin.
+Variants:
+The only known variant of the Hinin Drone is its civilian version, nicknamed Timmy from a dinosaur joke.
+Mainly used to gather live tri-vid images of different events and costing only 95.000 CBills, it became the state of art through Inner Sphere news companies, because it could do any function which needs an aerial point of view and could be dangerous or costly to be performed by a live reporters team.
+Its main differences from the military version are:
+- It does not have the specialized pod
+The pod was not assembled in it, which came only with the Advanced Optical Probe fixed in the body and calibrated to tri-vid image quality.
+- It uses a cheap I.C.E.
+Although the use of a 25 Magna I.C.E. in the place of the military Fusion Engine, the Timmy retains the same performance and characteristics of the Hinin.
+- It has no armor
+The tonnage cost of the engine change had to be paid off in armor, and then it has almost no armor, just a very slight protection to the rotor.
+It has the same ECM vulnerability of its military version. Then they use the same security option, which will try to maintain random movements in the same position if the carrier signal was lost.
+Hinin Drone
+BV: 6
+Cost: 52.606 CBills
+Accessories:
+Machine Gun
+BV: +39
+Cost: +6.000 CBills
+Advanced Optical Probe
+BV: +35
+Cost: +50.000 CBills
+TAG
+BV: +0
+Cost: +50.000 CBills
+Timmy Drone
+BV: 44
+Cost: 94.369 CBills
+New Equipment
+Advanced Optical Probe
+Cost: 50.000,00 CBills
+BV:   35
+Criticals: 1
+Weight:       1 Ton
+Overview
+The Advanced Optical Probe was designed specifically for aerial recon missions prior to the combat, although civilian versions of it, where the software is tuned more to image quality than to military precision, are very popular between Inner Sphere news companies.
+Basically, it is an advanced set of lens, filters and cameras, connected to a computer with specialized software for real time image analysis. It simultaneously operates with normal, low-light and infrared cameras and filters, and using these sources, and the slight differences between them, to generate a very detailed 3D digital image, which could be sent to a remote receiver through the communication system of the vehicle.
+Real holographic images could be done, but only through the use of at least three AOP to cover all necessaries angles to mount the holography. Nevertheless, the 3D image generated by only one AOP is sufficient to automatically determine the positions and the distances between the objects in the line of sight of the equipment, which is particularly useful information to recon missions.
+Its high cost came from the high quality crystals lens and the high-specialized microcomputer, storage and software used in the system.
+Game Notes
+The system makes a 360 degrees optical recon in its line of sight area, identifying any known unit, including infantry, and using the parallax effect between its different cameras to determine the exact position of each one in the field.
+The generated images could be recorded locally or could be sent to a remote computer using the communication system.
+All LOS rules apply.
+Obs: It was not designed to been used by the pilot, but if attached to the mech/vehicle sensors it will reduce the penalty to fight at night to +1.
+Type/Model: |
+Hinin Drone |
+Mass: |
+4 tons |
+Const. Options: |
+Fractional Accounting |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+5 pts Standard |
+0 |
+,40 |
+Engine: |
+25 Fusion |
+0 |
+,50 |
+Shielding & Trans Equip: |
+|
+0 |
+,25 |
+Cruise MP: |
+18 |
+|
+|
+Flank MP: |
+27 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+,00 |
+Controls:
+0 |
+,20 |
+Drone Remote Equip & Sensors:
+1 |
+,90 |
+Rotor Equipment: |
+Co-axial Rotors |
+0 |
+,40 |
+Armor Factor: |
+7 pts Hvy Ferro-Fibrous |
+3 |
+,35 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+1 |
+2 |
+|
+Left / Right Sides: |
+1 |
+1/1 |
+|
+Rear: |
+1 |
+1 |
+|
+Rotor: |
+1 |
+2 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+OT Specialized Pod |
+Body |
+0 |
+|
+1 |
+1,00 |
+TOTALS: |
+|
+0 |
+|
+5 |
+4,00 |
+Items & Tons Left: |
+|
+|
+|
+0 |
+,00 |
+Calculated Factors: |
+Total Cost: |
+52.606 C-Bills |
+Battle Value: |
+6 |
+Cost per BV: |
+8.767,59 |
+Weapon Value: |
+0 / 0 (Ratio = ,00 / ,00) |
+Damage Factors:     |
+SRDmg = 0; MRDmg = 0; LRDmg = 0 |
+BattleForce2: |
+MP: 18V,    Armor/Structure: 0 / 0 |
+|
+Damage PB/M/L: -/-/-,    Overheat: 0 |
+|
+Class: VA,    Point Value: 0 |
+Created with HeavyMetal Vee
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Warhawk |
+0 |
+10/24/2004 |
+|
+Nice bit of technology. The custom systems are very nice. A little costly for a vehicle, but the performance more than makes up for it. |
+|

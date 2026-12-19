@@ -1,0 +1,246 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=162
+WAYBACK CAPTURE: 20061217121329
+FILE: pages/solaris7/s7_design_battle-armor_162.html
+TITLE: Assassin ASN-1
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #162
+SATURDAY, FEBRUARY 19, 2005
+789 DOWNLOADS
+Assassin ASN-1 |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Clan PA(L) Humanoid |
+Designer: |
+Spectre |
+Armory: |
+Darkshield Enterprises |
+|
+Faction Availability |
+|
+Clan Wolverine |
+Clan |
+|
+BATTLEROM IMAGE JANUARY 29, 3050 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+AssassinASN-1
+BATTLE ARMOUR FACTORY CONSTRUCTION REPORT
+Battle Armour Name: |
+Assassin ASN-1 |
+Tech Base: |
+Clan |
+Chassis Design: |
+Humanoid |
+Chassis Weight: |
+PA(L) : Chassis Weight 0 - 400kg |
+Chassis Movement: |
+Ground Movement: |
+32.4 km/h |
+Jump Distance: |
+90m |
+|
+|
+Power Plant: |
+(Unknown) |
+Jump Jets: |
+(Unknown) |
+Armour Type: |
+(Unknown) Standard |
+Armament:
+1 x unknown Heavy Gyrojet Rifle
+1 x Unknown Heavy Gyrojet Rifle
+1 x Unknown Heavy Gyrojet Rifle
+1 x Unknown Heavy Gyrojet Rifle
+1 x Unknown Heavy Gyrojet Rifle
+1 x Unknown Heavy Gyrojet Rifle
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targetting and Tracking System:    (Unknown)
+OVERVIEW:
+After acquiring a number of standard battle armour from a Dark Caste
+raid ship, the Black Boas began inventing their own armour designs to
+match and surpass those samples.
+When the Golden Century ended, the Boas completed their first test
+suit which they named the assassin ASN-1. With time constraints set
+by the Khan growing shorter, the technicians were forced to field this
+test prototype as the real thing.
+For the next fifty years, the power armour did fantastically well as a
+sniper, by day, and silent killer, by night. Its speed and agility, which
+was adied by some very powerful jumpjets, had protected its wearer
+on more than one occasion. However, while it was great against
+infantry, the ASN-1 could do little more to a mech than cut slabs of
+armour off with its manipulators. This disappointment fizzled quickly
+when the Black Boas deployed fater tanks and a few heavier weight
+battle armour, which allowed the Assassin to do its best at the role it
+was designed for.
+CAPABILITITES:
+Armed with six heavy gyrojet rifles, the ASN-1 has thirty shots of
+rounds to snipe enemy infantry with. Whe forced to combat mechs,
+groups of Assassins swarm the target and simultaneously jump on it, at
+which time they all start cutting off large chunk of armour from a wide
+area.
+However, the ASN-1 is best used at night, when it can quietly sneak
+up on sentries and slice them without being caught. The only
+drawback known at the moment, is its armor. The original design
+called for basic stealth but ammunition problems forced the use of the
+standard variant.
+DEPLOYMENT:
+Most galaxies in the Black Boa Touman feature a few ASN-1 as they
+are perfect for eleminating troublesome foot soldiers and elementals.
+VARIANTS:
+none at the moment.
+-- DETAILED REPORT --
+Type/Model: |
+Assassin ASN-1 |
+Chassis Details: |
+|
+Slots |
+Mass |
+Chassis Class: |
+PA(L) Humanoid |
+0 |
+130 |
+Motive Systems: |
+Ground Movement: |
+3 MP |
+0 |
+50 |
+Jump Distance: |
+3 MP |
+0 |
+75 |
+Armor Type: |
+2 points Standard |
+0 |
+50 |
+Chassis Manipulators: |
+Left Arm: |
+Basic Manipulator |
+0 |
+0 |
+Right Arm: |
+Heavy Battle Vibro-Claw |
+0 |
+60 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass |
+Anti-Personel Weapon Mount |
+Body |
+N/A |
+0 |
+0 |
+Heavy Gyrojet Rifle |
+Body |
+5 |
+1 |
+5 |
+Anti-Personel Weapon Mount |
+Body |
+N/A |
+0 |
+0 |
+Heavy Gyrojet Rifle |
+Body |
+5 |
+1 |
+5 |
+Anti-Personel Weapon Mount |
+Left Arm |
+N/A |
+0 |
+0 |
+Heavy Gyrojet Rifle |
+Left Arm |
+5 |
+1 |
+5 |
+Anti-Personel Weapon Mount |
+Left Arm |
+N/A |
+0 |
+0 |
+Heavy Gyrojet Rifle |
+Left Arm |
+5 |
+1 |
+5 |
+Anti-Personel Weapon Mount |
+Right Arm |
+N/A |
+0 |
+0 |
+Heavy Gyrojet Rifle |
+Right Arm |
+5 |
+1 |
+5 |
+Anti-Personel Weapon Mount |
+Right Arm |
+N/A |
+0 |
+0 |
+Heavy Gyrojet Rifle |
+Right Arm |
+5 |
+1 |
+5 |
+|
+|
+|
+|
+|
+Chassis Totals: |
+|
+|
+6 |
+395 |
+Slots and Mass Left: |
+|
+|
+0 |
+5 |
+|
+|
+|
+|
+|
+Battle Armour BV: 7 |
+|
+|
+|
+|
+Battle Armour Cost: 335,000 C-Bills |
+|
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Silent_Coyote |
+0 |
+2/24/2005 |
+|
+i find it funny how everone wastes MP on BattleArmor they always make them run as fast as they can jump.... there not mechs people they dont have to have the same MP as JMP, do your selfs a favor and same that kilo space :P
+yeah... i understand your fluff but still its sort of stupid to have the same ground MP as Jump MPs |
+Warhawk |
+0 |
+2/21/2005 |
+|
+Have you considered what happens when you fire a Heavy Gyrojet Rifle? It creates a gigantic plume of smoke. That doesn't do well for a BA named the Assassin. The name just feels wrong, it implies that you're sneaking around trying to make a stealthy kill, which this BA isn't doing at all. |
+BobCat |
+0 |
+2/19/2005 |
+|
+You underestimate this armor's anti mech abilities- with five troopers in a point, a barrage from these things can do 12 damage. I had this idea too, and I'm dissapointed that you beat me to it. The only thing is, you can carry a lot more ammo than that for no extra weight. |
+|

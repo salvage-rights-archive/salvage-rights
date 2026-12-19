@@ -1,0 +1,171 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10021
+WAYBACK CAPTURE: 20080531172031
+FILE: pages/solaris7/s7_design_battlemech_10021.html
+TITLE: Khopesh KPS-0H
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10021
+SUNDAY, MAY 25, 2008
+UPDATE: 5/26/2008
+63 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10021]
+Khopesh KPS-0H |
+Level: |
+Custom
+Level 1
+/ 3025 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+55
+Tons |
+Designer: |
+ArcAngel
+|
+Armory: |
+What Were They Thinking?
+|
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Liao |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MAY
+10, 3024 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 275 |
+15.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+10  |
+0T |
+|
+10 in Engine |
+Actuators: |
+L: Sh+UA+LA+H
+R: Sh+UA+LA+H |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+5.5 |
+7 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+16/5 |
+L/R Torso |
+13 |
+12/4 |
+L/R Arm |
+9 |
+10 |
+L/R Leg |
+13 |
+15 |
+|
+|
+Standard |
+Battle Value: |
+780 |
+|
+C-Bill Cost: |
+4,402,206 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Autocannon/2 |
+CT |
+1 |
+6 |
+1 |
+Autocannon/2 |
+LT |
+1 |
+6 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Autocannon/2 |
+RT |
+1 |
+6 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Ammo (Autocannon/2) 45 |
+CT |
+1 |
+1 |
+|
+Totals |
+|
+6 |
+21 |
+Overview: |
+Bithinian Ballistics sole entry into the field of battlemech design was the short-lived KPS-0H Khopesh. Introduced in 3024, the Fourth Succession War relived critical flaws in the mech's design, but the House Liao's desperate need for war material kept the design in production until after the end of the Andurien War. Direct orders from Romano Liao stopped production, and forbid the autocannon manufacturer from ever producing battlemechs again. Several key design personnel were assassinated shortly after the end-of-production order was issued. |
+Capabilities: |
+The Khopesh is significantly undergunned. 3 Bithinian Ballistics produced Autocannon 2s give it unmatched long strike capable, but had their weight been used for energy weapons, or even larger autocannons would easily double the armour penetration. One autocannon is carried in a marauder-style top-mounted turret, while the others are in side-mounted pods, each of which also houses a medium laser. Otherwise, the Khopesh's performance is acceptable, if not exceptional. The 96kph running speed allows it keep pace with most other 55t mechs. Given the long attack profile its lack of jump jets is not a big issue. 7 tonnes of armour is a bit light for a medium mech, but still provides decent protection from all but the heaviest weapons. |
+Configuration / Variants: |
+After the fourth succession war, numerous Khopeshes had one of the side-pod mounted autocannons replaced with a large laser and an additional heat sink. |
+Battle History: |
+The Khopesh was used during both the Foruth Succession War, and the Andurien War. Numerous Khopesh were destroyed during the Fox's initial attack, but that was typical of House Liao units. However, the Khopesh continued to perform poorly as the Capallen forces regrouped, and began to fight back effectively(ish). Even with the common laser upgrade, it fared awfully during the Andrien War. Warrior House Dai Da Chi mechwarriors equipped with Khopeshes suffered heavy losses during the initial battle for Drozan. |
+Deployment: |
+Sold exclusively to House Liao, the Khopesh was produced in high numbers before the Fourth Succession War, and was assigned mostly to milita units. In the after of that war, Khopesh production continued and was assigned to better quality units; primarily to bring them up to full strength. This practice (and the Khopesh itself) were discontinued after the Andurien Conflict, and the surviving Khopeshes were 'gifted' to mercenary units in House Liao's employ. |
+|
+User Reviews
+Design Updated on 5/26/2008 7:51:23 PM
+5/26/2008
+ArcAngel
+Thank you for the reviews.
+This is another entry in my 'What were they thinking?' armoury, and as such it tends to suck. Since I just got my hands the the Brush Wars Historical, I decide to see what I could work into the fluff from there. I also needed a reason for the design to be used at all, and I thought the Cappies would be really desperate after the 4th Succession war.
+5/26/2008
+Prince of Darkness
+I always like the failed designs :)
+Honestly, 15 rounds of ammo for the AC/2's would be somewhat sufficient, considering with 5.5 tons of ammo it wouldn't surrvive for long.
+5/26/2008
+Ice Hellion
+Bad, bad...
+It is a direct fire support 'Mech (with only one ton of ammo and low armour).
+I think Liao should focus on forming mixed units with Pike and J-27 to support them.
+They could (under the right circumstances) provide a much needed help.
+Interesting idea.
+5/25/2008
+Chaplelikemaple
+It is nice to see an intentionally flawed 'mech occasionally. The three AC/2's would definately give it good range but having only one ton of ammo would hamper it in it's fire support role. I dig the picture.

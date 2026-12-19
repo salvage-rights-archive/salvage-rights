@@ -1,0 +1,265 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=16365
+WAYBACK CAPTURE: 20111221054815
+FILE: pages/solaris7/s7_design_battlemech_16365.html
+TITLE: Stalwart ST-275
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #16365
+WEDNESDAY, NOVEMBER 23, 2011
+120 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=16365 ]
+Stalwart ST-275
+Level: Custom Level 2 / 2750
+Era [Rules]: Age of War/Star League [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 55 Tons
+Designer: Samaritan
+Armory: Trellisane National Guard
+Faction Availability
+BattleMech Technical Readout
+Type/Model: |
+Stalwart ST-275 |
+Tech: |
+Inner Sphere / 2750 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+55 tons |
+Chassis: |
+Memory Foam Endo Steel |
+Power Plant: |
+275 Core Tek Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+5 Standard Jump Jets |
+Jump Capacity: |
+150 meters |
+Armor Type: |
+Inverse Square Cell Ferro-Fibrous |
+Armament:
+6 Medium Lasers
+2 LRM 5s
+1 SRM 6
+1 Machine Gun
+Manufacturer:    (Rht&Bstrd)
+Location:    (Trellisane)
+Communications System:    (TU10KN5)
+Targeting & Tracking System: (DRT-7)
+Overview:
+12 And I beheld when he had opened the sixth seal, and, lo, there was a great earthquake; and the sun became black as sackcloth of hair, and the moon became as blood;
+13 And the stars of heaven fell unto the earth, even as a fig tree casteth her untimely figs, when she is shaken of a mighty wind.
+14 And the heaven departed as a scroll when it is rolled together; and every mountain and island were moved out of their places.
+In the fourth year of the Trellisane Civil War the destruction wreaked by the conflict reached Biblical proportions.   Naval interdiction of WMD strikes, and anything that resembled them, were daily affairs.   High density neutron enriched chemical ballotechnic materiel sciences had produced man portable weapons systems with greater yeilds than the nuclear weapons of previous eras.   A titanic contest for the manipulation of the atmosphere raged across the face of Trellisane.   600 MPH Quixicoutl jet streams scoured the countrysides at random.   Cat 5 hurricanes scoured the seas and coastal regions.   The intensity of the energies used to create and direct these super storms left high frequency pentagram artifacts in the eyes of these storms.   Immeadiately dubbed "Diab-blows" by the press, these storms were routinely named for the infernals referenced in the apocraphal writings of old by the weather services.   The density of the exosphere was pumped and dumped in an effort to incenerate and deflect the weapons, men, and materiel braveing the intra orbital interface.   Weapons strikes and militarized volcanic induction saturated the atmosphere in a particulate suspension that was litterally explosive.   The great wyrm Oroborous writhed across the heavens from pole to pole as titanic electrical charges strove for ballance.   While the heavens raged, the seas boiled.
+The oceans of Trellisane were no less hotly contested than her skies.   Capital ship weapons systems graced squadrons of ABM Boomers as they strove for control of the best vantage points for preserving and interdicting shipments from orbit.   The coastal fusion powered SNAP foundries that distilled the periodic table of elements from cubic miles of sea water every day were constantly being razed and reestablished.   The ultra deep borehole hydrocarbon drilling rigs were under constant threat from capital weapons bearing surface naval and WIGE flotillas.   This inspite of the half dozen disastrous oil volcanoes that had erupted from fractured ultradeep transverse channels from the mantle.   The resluting slicks required constant and highly toxic chemical remediation to keep the resulting plehgm-like hydrocarbons off the surface of the waters.   This compound of proto-oil and water had drastically altered the subsurface flows in the oceans, which in turn had a tremendous effect on the habitability of arctic environs that depended upon the warmth of these waters.     Furthermore, much of the day to day food supply was harvested from the top ten feet of ocean water and that critical source was now in danger.
+The phytoplankton harvest yields had begun to dtrop significantly.   The situation was not helped by the bourgeoning advent of the Grey-Goo scenario developing in the depths.   Hydrocarbon devouring nanotech of great efficiency had been deployed to remediate the oil volcanoe collateral dammage.   These efforts did not enjoy the customary rigor of clinical trials, environmental testing, and Blue Goo precautions of the pre-war period.   As a result the oxygen levels of the seas surrounding these disasters had dropped to less than 20% of the previous decade.   The resulting dead zones around the half dozen burst transverse channels had encouraged the proliferation of a fungal bloom more commonly known as the "Red Tide".   The suspensions of these nano enginered bacteria and fungai were litterally turning the seas to blood.   As the war raged for control of the diminishing bounty from the seas, Trellisane trembled under the onslaught as well.
+Multi-terra watt fusion plants pushed EM charges through fields of antennae arrays across Trellisane.   These signals were bounced off the ionosphere to create conduits between the "Solar Wind" and the high pressure molecular compression bounderies deep within the earth.   The resulting high frequency expansion and contraction of the molecular geometries pounded the battle fields and strategic centers across Trellisane in a litteral Blitz Krieg.   The destruction of these weapons was emense, and frequently resulted in "Naval Punitive Strikes" to silence the offending parties.   the intensity of the liquifaction from these events could and did shake the "Displacement Hull" bunker systems and civil defense shelters to the surface in a disastrously piecemeal fashion.   Troops and conventional vehicles alike were frequently destroyed or stranded by these events and dispatched like a Finish Ranger's Coup de Grace of a Russian "Paratrooper".   The only units which could reliably ignore these effects and carry the fight to the enemy were Battlemech formations.     These weaponized quakes wrought havoc with the TO&E of an aflicted unit as the seperate and high efficiency service platforms for tripple A, artillery, armor and infantry defeating units were destroyed or rendered hours de combat.   Even when mech forces comprised the majority of a given unit, the services offered by those mechs did not always suffice to meet the enemy on even terms in every venue.   This reality forced the developement of a jack of all trades Battlemech known as the Stalwart ST-275.
+Capabilities:
+The Stalwart is a J.A.T. expeditious product built as cheaply and quickly as possible for the Trellisane Civil War.   As such, few examples of this Battlemech survive to the 31st century.   The molecularly brittle construction practices useing memory foam ES, and inverse square cell FF materiel science advances served to see the mech chasey through the decade long conflagration of the Civil War, but failed spactaculary on the fields of the 1st and 2nd Sucession Wars.   The mech was designed to: defeat armor with a directed energy battery from all aspects, provide indirect fire support, stand in for the ADA when needed, exercise collateral damage restraint in the prosecution of infantry with a mini gun array, and probe reactive armor and infantry bunkers with a mixture of solid shot HVK rockets and Inferno munitions.   The platform is a high speed cavalry chasey with a jump interval of 150 meters.   Designed to be deployed from orbit and excelling in the high altitude assault drops from Planet lifter operations, the ST-275 can generally control the tempo and mass of the engagement ensuring a favorable economy of force.
+Variants:
+The Stalwart ST-275 did not always meet with everyone's norms and standards for a viable Jack.   One of the design implementations that helped sell the unit to more efficiency minded buyers flipped the medium laser battery to the fore and traded the heat sinks for armor.   The mech was intended to carry the new Freezer DHS, but the industrial que for these late war advances never produced a sufficient quantity to do so.
+Notable 'Mechs & MechWarriors:
+Valles El Viento, the 6 Km wide, 48 Km long rill gouged out of the Waste Coast diverted the Locorado River in the 5th year of the war.   A confluence of Mtns and Quitzcoutal Jet stream chaos kept the region relatively protected from the DU Plasma and barrium laced winds of the Trellisane Civil War.   Refugees collected by a scuttled submarine mechtender took shelter here, eventually founding the premier Uansicaa Vinyard.   The site is famous for the last remaining ST-275 in service on Trellisane.   Salvaged from the wreck of the tender and used to build and power the settlement's first shelter, the mech stands permanent vigil across the gates to the great hall.   While the mech's systems have been maintained and restored by the Civil War Preservation Society, this giant warrior from the Seven Years of Fire has attrophied to the point that any attempt to move it might well destroy it.   The last "pilot" of the ST-275 was the 14 year old Uansicaan heiress. She got caught popping "icky pill bugs" in the vinyard with the fire control system before being spanked for her heroic efforts.
+Deployment
+Deployed in the Trellisane Civil War, the ST-275 ended it's service record in spectacular displays of structural failure durring the 1st and 2nd Sucession Wars.   These reviled Trellcraft unzipped at the molecular level thanks to cost and time savings measures used in thier construction durring the Civil War.
+Type/Model: |
+Stalwart ST-275 |
+Mass: |
+55 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+91 pts Endo Steel |
+14 |
+3.00 |
+(Endo Steel Loc: 4 LA, 4 RA, 3 LT, 3 RT) |
+Engine: |
+275 |
+6 |
+15.50 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+5 |
+|
+|
+Heat Sinks: |
+13 Single |
+2 |
+3.00 |
+(Heat Sink Loc: 1 LA, 1 RA) |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+143 pts Ferro-Fibrous |
+14 |
+8.00 |
+(Armor Crit Loc: 4 LA, 4 RA, 3 LT, 3 RT) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+8 |
+|
+Center Torso: |
+18 |
+20 |
+|
+Center Torso (Rear): |
+|
+5 |
+|
+L/R Side Torso: |
+13 |
+20/20 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+9 |
+12/12 |
+|
+L/R Leg: |
+13 |
+18/18 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Medium Laser |
+RA |
+3 |
+|
+1 |
+1.00 |
+1 Medium Laser |
+LA |
+3 |
+|
+1 |
+1.00 |
+2 LRM 5s |
+RT |
+4 |
+24 |
+3 |
+5.00 |
+(Ammo Loc: 1 RL) |
+2 Medium Lasers |
+RT(R) |
+6 |
+|
+2 |
+2.00 |
+1 SRM 6 |
+LT |
+4 |
+30 |
+4 |
+5.00 |
+(Ammo Loc: 2 LL) |
+2 Medium Lasers |
+LT(R) |
+6 |
+|
+2 |
+2.00 |
+1 Machine Gun |
+CT |
+0 |
+100 |
+2 |
+1.00 |
+(Ammo Loc: 1 RL) |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+2.50 |
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT) |
+TOTALS: |
+|
+26 |
+|
+77 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+1 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,310,816 C-Bills |
+Battle Value: |
+1,101 |
+Cost per BV: |
+4,823.63 |
+Weapon Value: |
+739 / 739 (Ratio = .67 / .67) |
+Damage Factors:     |
+SRDmg = 16; MRDmg = 6; LRDmg = 3 |
+BattleForce2: |
+MP: 5J,    Armor/Structure: 4/5 |
+|
+Damage PB/M/L: 3/2/1,    Overheat: 0 |
+|
+Class: MM,    Point Value: 11 |
+|
+Specials: if |
+Created with HeavyMetal Pro
+User Reviews
+12/5/2011
+Ice Hellion
+A brutal war.
+A bit short on range and with a strange facing of the Medium Lasers.
+Interesting evolution.
+11/24/2011
+5   jadedtoxicpixie
+The description of the war leading up to the Stalwarts introduction actually raised goosebumps :) That's truly a slice of hell, and what must have the experience of hundreds of worlds write large across the Civil and Succession Wars.
+Design wise, I question the rearfacing ML battery (as usual!); I'd actually be tempted to sacrifice them & a ton of SRM ammo for a Large Laser for general use.
+Otherwise it's a decent up close brawler with some plinking power to pepper opponents as you close.
+Design wise it'd be a 3-4, but the fluff warrants a 5 IMO!
+11/23/2011
+Samaritan
+Hon. Mechwarriors;
+The Animatrix Second Renaisance part II can provide a little taste of the Trellisane Civil War. It can be found here.
+http://www.youtube.com/watch?v=kI06dqo1Alg
+Hope you guys like the write ups, and as always, I am open to your suggestions.
+Respectfully
+Samaritan

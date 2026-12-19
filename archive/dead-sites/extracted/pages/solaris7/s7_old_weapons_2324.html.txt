@@ -1,0 +1,60 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2324
+WAYBACK CAPTURE: 20010527084143
+FILE: pages/solaris7/s7_old_weapons_2324.html
+TITLE: Turreted Mono Gatling-Gun
+
+|
+Custom Weaponry |
+Turreted Mono Gatling-Gun |
+BattleMech |
+|
+The gatling gun is the single version of an improved machine gun, designed to use the same kind of ammo. It's set in a small turret system already included in weight. It is to be placed on the cockpit of non-humanoid mechs such as the Raven or the Spy, or in some V-Tols or Aerospace Fighters, under their bellys or wings.
+|
+|
+Notes:  Eats twice as much ammo => Shots per Ammo to: 100
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+2 |
+4 |
+6 |
+|
+|
+Weight: |
+.5 ton |
+|
+Damage: |
+5 |
+Heat: |
+1 |
+|
+Criticals: |
+1 |
+Ammo: |
+200 |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |

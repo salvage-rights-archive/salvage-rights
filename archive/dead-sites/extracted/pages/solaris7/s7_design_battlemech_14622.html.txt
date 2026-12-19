@@ -1,0 +1,127 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=14622
+WAYBACK CAPTURE: 20101125070053
+FILE: pages/solaris7/s7_design_battlemech_14622.html
+TITLE: Crockett CRK-5003-SR
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14622
+FRIDAY, NOVEMBER 19, 2010
+114 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14622 ]
+Crockett CRK-5003-SR
+Level: Custom Level 2 / 3075
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 85 Tons
+Designer: Gecarcinus
+Armory: Fisher-Price Mechworks
+Crockett SSW (Solaris Skunk Werks) File
+Crockett CRK-5003-SR
+Mass: 85 tons
+Tech Base: Inner Sphere
+Chassis Config: Biped
+Rules Level: Tournament Legal
+Era: Clan Invasion
+Tech Rating/Era Availability: E/X-X-E
+Production Year: 3078
+Cost: 9,882,546 C-Bills
+Battle Value: 2,015
+Chassis: Norse Heavy XT2-1A Endo-Steel
+Power Plant: Magna 340 Fusion Engine
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: Geotec 300
+Jump Capacity: 120 meters
+Armor: Aldis Heavy Ferro-Fibrous
+Armament:
+2 Magna Hellstar PPCs
+8 Omicron 950 Medium Lasers
+3 Dodd Small Lasers
+2 Zippo Flamers
+Manufacturer: Blankenburg Technologies
+Primary Factory: Terra
+Communications System: Groundpainter 5
+Targeting and Tracking System: Scope 30 RNDST
+Overview:
+The relative success of the "Iron Crow" refit project has emboldened the design
+team to continue their work in three different directions.  The third and most
+ambitious branch, codenamed "Steel Raven" but nicknamed "Magna Monster," leaves
+firepower mostly as it is and instead brings mobility up to heavy 'mech
+standards while retaining assault 'mech durability.
+The Steel Raven takes advantage of the manufacturing of Endo-Steel in-system,
+Ferro-Fibrous armor, and a heatsink switch from 24 singles to 12 doubles in
+order to allow fitting of a massive Magna 340 Assault power plant, a fourth
+Jump Jet and, oddly, a trio of Dodd Small Lasers.
+Capabilities:
+Like its sisters, It's performed particularly well in a defensive role in Taiga
+and Urban environments where its great endurance and jump jets are perfectly
+optimised.
+Firepower is a bit low for modern standards, but it enjoys the benefits of an
+all-beam design and performs like an uncannily durable heavy 'mech.  It has
+seen some success as a front line unit where mobility is more important by
+enough to justify the added cost over the firepower upgrades.  It's able to
+outlast most units it cannot overpower and outrun almost anything else but has
+mostly been overshadowed by the Thug, whose greater scrapping capability is
+usually seen as more valuable than the endurance cost for the front line
+assault role they both compete for.  It also doesn't help that the Thug costs
+less to purchase by more than a million C-bills and the lesser transport costs
+offset the cost of ammo.  Even worse, this branch of the Crockett family has
+been mostly successful in the Rasalhague Dominion where the Thug is relatively
+common.
+Additional:
+Leaving out the odd addition of small lasers would allow use of standard armor, greatly reducing both purchase and maintenance costs, which leads to rumours of graft.  Aldis Industries seems to gain the most from the armor change, but it's not clear who was in the lead given the origin of the new lasers.  It does make the 'mech that much more fearsome and resilient, and pilots like the potential to refrain from firing the laser closest to the cockpit without losing any firepower, but it's not enough to outweigh the rumours or the added cost and complexity.  This combined with the shear bad luck of living in the Thug's shadow to secure an obscure place in history for the Iron Crow/Steel Raven project.
+================================================================================
+Equipment   Type Rating   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel   130 points        4.50
+Internal Locations: 3 LT, 3 RT, 3 LA, 3 RA, 1 LL, 1 RL
+Engine:     Fusion Engine        340      27.00
+Walking MP: 4
+Running MP: 6
+Jumping MP: 4 Standard
+Jump Jet Locations: 2 LT, 2 RT 4.00
+Heat Sinks: Double Heat Sink     12(24)    2.00
+Gyro:       Standard       4.00
+Cockpit:    Standard       3.00
+Actuators:      L: SH+UA    R: SH+UA
+Armor:      Ferro-Fibrous        AV - 263 15.00
+Armor Locations: 3 LT, 3 RT, 3 LA, 3 RA, 1 LL, 1 RL
+Internal       Armor
+Structure      Factor
+Head     3    9
+Center Torso     27   36
+Center Torso (rear)  18
+L/R Torso     18   24
+L/R Torso (rear)  12
+L/R Arm     14   28
+L/R Leg     18   36
+================================================================================
+Equipment Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Medium Laser HD        3 1 1.00
+Medium Laser CT        3 1 1.00
+Small Laser  CT        1 1 0.50
+3 Medium Lasers      RT        9 3 3.00
+Flamer       RT        3 1 1.00
+3 Medium Lasers      LT        9 3 3.00
+Flamer       LT        3 1 1.00
+PPC  RA        10        3 7.00
+Small Laser  RA        1 1 0.50
+PPC  LA        10        3 7.00
+Small Laser  LA        1 1 0.50
+Free Critical Slots: 0
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      9    Points: 20
+4j 4       3       1       0      4     3   Structure:  7
+Special Abilities: ENE, SRCH, ES, SOA
+User Reviews
+11/23/2010
+Ice Hellion
+A nice "low" tech upgrade.
+Nice job.
+11/22/2010
+4   DieoX
+They are all good works it's just I see them as different variations on the first one put up rather then something entirely different in design concept.
+I agree with 4/5 ratings for them.
+11/21/2010
+Gecarcinus
+I was trying to vary their functionality with minimal design change, to represent rapid-fire outcrankery of upgrades. I'm not confident in my sense for how long that should take, but I think I have the production years very close together. The main difference for this upgrade, for example, is that it has much better strategic-level mobility and gets along better with heavies. Now that you mention it, I agree that the weapon upgrades are probably too similar for both to be worthwhile since accuracy translates to firepower. In retrospect, perhaps I should have made just one. Thanks, DieoX.

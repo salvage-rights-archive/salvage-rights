@@ -1,0 +1,219 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8938
+WAYBACK CAPTURE: 20071011132356
+FILE: pages/solaris7/s7_design_battlemech_8938.html
+TITLE: Buccaneer BCN-5R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8938
+THURSDAY, SEPTEMBER 13, 2007
+40 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8938]
+|
+Buccaneer BCN-5R |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MARCH 5, 3067 |
+** FOR MI2 USE ONLY ** |
+|
+|
+BCN-5R Buccaneer
+Chassis: Bander Custom 1
+Power Plant: VOX 330 XL
+Cruising Speed: 64.5
+Maximum Speed: 96.75
+Jump Jets: none
+Jump Capacity: none
+Armor: Paulina Heavy Ferro-Fibrous
+Armament:
+1 Diverse Optics Sunbeam ER Large Laser
+4 Diverse Optics ER Medium Lasers
+1 Diverse Optics Type 18 Medium Laser
+Manufacturer: Bander BattleMechs
+Primary Factory: Kathil
+Communications System: Field Ranger Sightseer
+Targeting and Tracking System: Federated Hunter Mark II with TAG, C3,
+Special Targeting Computer
+Overview:
+The Buccaneer is not a very prolific Mech mostly due to the fact
+it was made specifically for Word of Blake. Some did see service in
+Free Worlds League forces in the late 3050's but most were in the
+various WOB militias. A capable Mech especially in situations lending
+to its combination of speed, toughness and hatchet wielding left
+hand. This particular remake is not a true mass produced model but a
+modified one created for a specific warrior in a specialized
+battalion.
+The Lionhearts are a special battalion sized unit built around a
+C3 equipped company of BattleMechs along with other supporting
+forces. All the unit members were recruited by hand and selectively
+chosen for their talents and the particular attribute of being
+dispossessed. The Buccaneer shown here was created for a Mechwarrior
+known only as Sunblade for the Lionhearts Command Lance. He piloted a
+Wolfhound for a good part of his career (not too much is known about
+Sunblade) so the Buccaneer fit much of the Wolfhound profile.
+Capabilities:
+The Buccaneer BCN-5R differs but little from the 2R model in
+outside appearance or even many performance profiles. The only
+feature immediately evident is that the right arm has been fitted
+with a hand actuator with the Diverse Optics Sunbeam ER Large Laser
+mounted on the arm. This better achieves the objectives of both
+efficient brawler and capable raider.
+The speed of the Buccaneer is impressive with a maximum speed of
+nearly 100 kph. The power of the 330 VOX also gives the Mech superior
+manueverability compared to similar or heavier weighted opponents. As
+with the BCN-3R, no jump jets were installed in order to mount
+heavier armor and armament.
+The armament of the BCN-5R is not overly impressive but similar
+to the 3R in overall function. The aforementioned extended range
+heavy laser gives the Buccaneer impressive long range punch until it
+closes range. All the torso mounted lasers were upgraded to the
+relatively new ER Medium class laser including the pulse laser on the
+left side. One of the center placed ER Medium was changed to face the
+rear quadrant similar to the Wolfhound. The head mounted medium laser
+was left alone to prevent extra heat being generated so close to the
+cockpit.
+Only the SRM-6 in the left torso was dependent on ammunition.
+Originally, the redesign had upgraded the SRM-6 to Streak technology
+and added CASE to protect the one ton of ammunition. As the design
+parameters changed to allow the Buccaneer more independence and
+capabilities as deep raider, the SRM system was dropped entirely. In
+its place was the amazing targeting computer linked to the now
+exclusively laser weaponry on the Buccaneer. Installed in the vacant
+SRM-6 and Artemis IV space in the left torso, the designers left the
+outer shell of the system intact to further the illusion of being the
+same BattleMech.
+At this point the defensive designers had come to the decision
+to use the recently available Heavy FerroFibrous armor for
+protection. Even more efficient than Clan armor on a weight to
+protection ratio, this new armor gives the same protection to the
+Buccaneer even though engineers shaved a full ton off the allocation.
+It was horribly inefficient in its volume displacement however. The
+heavy ferrofibrous armor fully dispaces 50% more interior space than
+standard ferrofibrous armors.
+Between the choices made so far, engineers were left with an
+awful problem. The chassis could still support some extra weight but
+there was no more room to place anything on it. The solution came
+from an unlikely, and until recently, unavailable source. Using some
+of the available weight, designers installed a compact gyro system.
+This makes the gyro less likely to be struck if the center torso is
+ever penetrated plus it takes up only half the space of a standard
+gyro. With the extra space, the designers were able to include the C3
+slave and TAG gear that was a requirement for the Mech at the outset
+in the centerline along with the two ER Medium lasers.
+Lastly, there was no weight allowance remaining to install the
+MASC that was on the "wish list" but enough room was left to squeeze
+a functional triple strength myomer system focused in both legs and
+the hatchet wielding left arm. Not providing quite the speed the MASC
+would create, the TSM does allow a good boost in speed as well as
+impressive power to the limbs.
+Consequently, the upgrading to ER Medium lasers and leaving the
+head mounted laser as standard proved to be quite a boon for this
+Buccaneer. During testing, it was determined that the BCN-5R moving
+at maximum power and firing all forward weapon arrays EXCEPT the head
+laser built the EXACT heat required to perfectly hit the "sweet spot"
+for the triple strength myomers. In addition, firing all forward
+weapons BUT the ER Large laser and continuing at near maximum speed
+kept the Buccaneer at the "sweet spot". All this without touching the
+heat exchange system, knowing it was a heat prone mech to begin
+with!
+A good mech before, the engineers made the BCN-5R
+faster...stronger...better. (du,na,na,na). Anyway, the improved range
+of the ER mediums, armor coverage, targeting computer, excellent
+speed, and C3 network all make this a mech worth piloting into
+combat. In the hands of a superior warrior like Sunblade, deadly.
+(Authors Note: I just received from a friend from Indiana
+the new Total Warfare and Tech Manual direct from GenCon. He and I
+are each creating C3 companies with the new rules. This is the first
+mech I designed with the new rules in mind - specifically a targeting
+computer, heavy ferrofibrous and the compact gyro for Sunblade. Any
+of you who know GI Joe, Sunblade is based on the original Snake-Eyes
+commando. Hope you like it!)
+Deployment:
+Only one has been made since it was a made to order redesign.
+Deployment is with Lyons' Lionhearts and it is piloted by the
+enigmatic Sunblade.
+Battle History:
+The company is just now starting its training, which will be
+extensive. Very few have fought together, especially important when
+utilizing a C3 network. Minor skirmish "live" training will take place
+in the Periphery later this year.
+Known Variants:
+None although the model may see production if deemed successful
+in the field.
+BCN-5R Buccaneer
+Technology Base: - Inner Sphere - Level 3
+Equipment Mass
+Internal Structure: 5.5
+Engine: 330 XL 12.5
+Walking MP: 6
+Running MP: 9
+Jumping MP: 0
+Heat Sinks: 10(20) - Double 0
+Gyro: - Compact 6
+Cockpit: 3
+Armor Factor: 178 - Heavy Ferro-Fibrous 9
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 18 27
+Center Torso(rear) 8
+R/L Torso 13 19
+R/L Torso(rear) 6
+R/L Arm 9 17
+R/L Leg 13 25
+Weapons and Ammo Location Critical Tonnage
+Hatchet LA 0 4
+TSM LA 2 0
+ER Medium Laser LT 1 1
+Targeting Computer LT 3 3
+TSM LL 2 0
+TSM RL 2 0
+ER Medium Laser RT 1 1
+ER Large Laser RA 2 5
+C3 Slave CT 1 1
+ER Medium Laser CT(R) 1 1
+ER Medium Laser CT 1 1
+TAG CT 1 1
+Medium Laser H 1 1
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Wallace-Stone |
+0 |
+9/18/2007 |
+|
+With "Total Warfare", there are no levels any longer. All contents are considered tournament approved. The TC, Heavy Ferro and Gyro upgrades are all okay. Mixed tech is not acceptable until the Tactical/Strategic books are out with those options. |
+Ice Hellion |
+0 |
+9/18/2007 |
+|
+Interesting approach. The TSM will work as you said and the combo of firepower and survivability is a good one.
+Also the fluff explains well why the lvl 3 are there (not where you got it but why you used it).
+However, due to the presence of lvl 3 equipment, this Buccaneer is likely to remain a prototype for a long time. |
+Black Moor |
+0 |
+9/13/2007 |
+|
+I think this is an excellent Design, the only Question I have is can you use the TC with the C3 and TAG? I did not think you could use them together. But I don't have the Level Three Rules, so it may be different them I remember. |
+Toodles |
+0 |
+9/13/2007 |
+|
+I generally like the mech, but the TSM in the center torso will be hard to activate. othert than that a solid addition to most armies. |
+|

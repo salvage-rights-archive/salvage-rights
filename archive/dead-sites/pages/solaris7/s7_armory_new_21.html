@@ -1,0 +1,451 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<HTML>
+<HEAD>
+<TITLE>Solaris7 Nova-Ting Incorporated Armory</TITLE>
+</HEAD>
+
+<meta NAME="description" CONTENT="Solaris7, The Gaming World: Information for Classic Battletech Communities">
+<meta NAME="keywords" CONTENT="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,clan,clans,federation,commonwealth,suns,
+lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,
+periphery,inner,sphere,merc,mercs,mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,myomer,castle,brian,fortress,cache,
+combat,first,lord,,timeline,exodus,breakthrough,consolidation,age,war,imperium,reunification,good,years,crisis,civil,succession,general,aleksandr,terra,
+precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,romano,duke,prince,hanse,victor,tukayyid,sun,tzu,possession,warlord,
+takashi,theodore,wardens,crusaders,dragoons,sharilar,mori,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game">
+<meta NAME="author" CONTENT="George 'Skyhigh' Blouin">
+<link REL="stylesheet" TYPE="text/css" HREF="/Includes/Solaris7.css">
+<script language="JavaScript">
+<!--
+/*HM_Loader.js
+* by Peter Belesis. v4.1 010821
+* Copyright (c) 2001 Peter Belesis. All Rights Reserved.
+*/
+
+   HM_DOM = (document.getElementById) ? true : false;
+   HM_NS4 = (document.layers) ? true : false;
+    HM_IE = (document.all) ? true : false;
+   HM_IE4 = HM_IE && !HM_DOM;
+   HM_Mac = (navigator.appVersion.indexOf("Mac") != -1);
+  HM_IE4M = HM_IE4 && HM_Mac;
+
+//4.1
+ HM_Opera = (navigator.userAgent.indexOf("Opera")!=-1);
+ HM_Konqueror = (navigator.userAgent.indexOf("Konqueror")!=-1);
+
+HM_IsMenu = !HM_Opera && !HM_Konqueror && !HM_IE4M && (HM_DOM || HM_NS4 || HM_IE4);
+
+HM_BrowserString = HM_NS4 ? "NS4" : HM_DOM ? "DOM" : "IE4";
+
+
+if(window.event + "" == "undefined") event = null;
+function HM_f_PopUp(){return false};
+function HM_f_PopDown(){return false};
+popUp = HM_f_PopUp;
+popDown = HM_f_PopDown;
+
+
+HM_GL_MenuWidth          = 200;
+HM_GL_FontFamily         = "Trebuchet MS,Arial";
+HM_GL_FontSize           = 10;
+HM_GL_FontBold           = false;
+HM_GL_FontItalic         = false;
+HM_GL_FontColor          = "#FFFFFF";
+HM_GL_FontColorOver      = "#000000";
+HM_GL_BGColor            = "#444444";
+HM_GL_BGColorOver        = "#D98200";
+HM_GL_ItemPadding        = 2;
+
+HM_GL_BorderWidth        = 1;
+HM_GL_BorderColor        = "#444444";
+HM_GL_BorderStyle        = "solid"; //"inset";
+HM_GL_SeparatorSize      = 1;
+HM_GL_SeparatorColor     = "#666666";
+
+HM_GL_ImageSrc = "/images/HM_Menus/HM_More_black_right.gif";
+HM_GL_ImageSrcLeft = "/images/HM_Menus/HM_More_black_left.gif";
+
+HM_GL_ImageSrcOver = "/images/HM_Menus/HM_More_white_right.gif";
+HM_GL_ImageSrcLeftOver = "/images/HM_Menus/HM_More_white_left.gif";
+
+HM_GL_ImageSize          = 5;
+HM_GL_ImageHorizSpace    = 5;
+HM_GL_ImageVertSpace     = 5;
+
+HM_GL_KeepHilite         = false;
+HM_GL_ClickStart         = true;
+HM_GL_ClickKill          = 0;
+HM_GL_ChildOverlap       = 0;
+HM_GL_ChildOffset        = 0;
+HM_GL_ChildPerCentOver   = null;
+HM_GL_TopSecondsVisible  = .2;
+HM_GL_ChildSecondsVisible = .2;
+HM_GL_StatusDisplayBuild = 0;
+HM_GL_StatusDisplayLink  = 1;
+HM_GL_UponDisplay        = null;
+HM_GL_UponHide           = null;
+
+//HM_GL_RightToLeft      = true;
+HM_GL_CreateTopOnly      = HM_NS4 ? true : false;
+HM_GL_ShowLinkCursor     = true;
+
+// the following function is included to illustrate the improved JS expression handling of
+// the left_position and top_position parameters
+// you may delete if you have no use for it
+
+function HM_f_CenterMenu(topmenuid) {
+	var MinimumPixelLeft = 0;
+	var TheMenu = HM_DOM ? document.getElementById(topmenuid) : HM_IE4 ? document.all(topmenuid) : eval("window." + topmenuid);
+	var TheMenuWidth = HM_DOM ? parseInt(TheMenu.style.width) : HM_IE4 ? TheMenu.style.pixelWidth : TheMenu.clip.width;
+	var TheWindowWidth = HM_IE ? document.body.clientWidth : window.innerWidth;
+	//return Math.max(parseInt((TheWindowWidth-TheMenuWidth) / 2),MinimumPixelLeft);
+	return parseInt(TheWindowWidth / 2 - 495 + 150);
+	//return Math.max(parseInt((TheWindowWidth/2-385) + 150),MinimumPixelLeft);
+}
+
+if(HM_IsMenu) {
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Arrays.js' TYPE='text/javascript'><\/SCR" + "IPT>");
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Script"+ HM_BrowserString +".js' TYPE='text/javascript'><\/SCR" + "IPT>");
+}
+
+//-->
+</script>
+<body background="/images/website/specback.gif" link="#00FF00" vlink="#33CC33" alink="#009900" text="#FFFFFF" bgcolor="#000000" marginheight="0" marginwidth="0" leftmargin="0" topmargin="0">
+<table border="0" cellpadding="0" cellspacing="0" width="990" align="center">
+  <tr>
+    <td colspan="2" align="center"><a HREF="/"><img SRC="/images/website/HeaderLeft6.gif" WIDTH="145" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderCenter.gif" WIDTH="480" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderRight5.gif" WIDTH="145" HEIGHT="100" BORDER="0"></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+	<table width="100%" BORDER="0" CELLPADDING="1" CELLSPACING="0" ALIGN="CENTER">
+    <form method="post" action="/Search.asp" id="form1" name="form1">
+      <tr>
+        <td><input TYPE="TEXT" NAME="SearchString" VALUE SIZE="15" STYLE="	WIDTH:100;
+						BACKGROUND:#444444;
+						BORDER-RIGHT:#222222 thin solid;
+						BORDER-LEFT:#222222 thin solid;
+						BORDER-TOP:#222222 thin solid;
+						BORDER-BOTTOM:#222222 thin solid;
+						FONT-FAMILY:Verdana;
+						HEIGHT:20px;
+						COLOR: #009900;">&nbsp;
+			<input TYPE="SUBMIT" VALUE="Go!" CLASS="Button" STYLE="	FONT-SIZE:8pt;
+						WIDTH:30px; 
+						HEIGHT:20px;" id="SUBMIT1" name="SUBMIT1"></td>
+      </tr>
+    </form>
+    </table>
+    <img border="0" src="/images/website/Nav-Top.gif" WIDTH="150" HEIGHT="25"><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu1',event)" onMouseOut="HM_f_PopDown('elMenu1')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Members.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu4',event)" onMouseOut="HM_f_PopDown('elMenu4')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Communications.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu6',event)" onMouseOut="HM_f_PopDown('elMenu6')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Armory.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu5',event)" onMouseOut="HM_f_PopDown('elMenu5')" onClick="return false">
+    <img border="0" src="/images/website/Nav-TechReadout.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu2',event)" onMouseOut="HM_f_PopDown('elMenu2')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Fiction.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu8',event)" onMouseOut="HM_f_PopDown('elMenu8')" onClick="return false">
+    <!--<a HREF="/Planets/PlanetList.asp">-->
+    <img border="0" src="/images/website/Nav-Planet.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu3',event)" onMouseOut="HM_f_PopDown('elMenu3')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Links.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Gallery/ImageList.asp">
+    <img border="0" src="/images/website/Nav-Gallery.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Files/Downloads/">
+    <img border="0" src="/images/website/Nav-Downloads.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/NewAdditions.asp">
+    <img border="0" src="/images/website/Nav-NewAdditions.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Projects/ProjectList.asp">
+    <img border="0" src="/images/website/Nav-Project.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu7',event)" onMouseOut="HM_f_PopDown('elMenu7')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Ladder.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <img border="0" src="/images/website/Nav-Bottom.gif" WIDTH="150" HEIGHT="25"><br>
+    
+    <br>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_new">	<input type="hidden" name="cmd" value="_xclick">	<input type="hidden" name="business" value="e-mail-removed">	<input type="hidden" name="no_note" value="1">	<input type="hidden" name="currency_code" value="USD">	<input type="hidden" name="tax" value="0">	<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but04.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">	</form>
+    <br>
+    <a href="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/CBT.gif" border=0></a>
+	<br><br>
+    <A HREF="http://www.battlecorps.com" target="_new"><img src="/Images/Sites/Battlecorps.gif" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/b_fix_fanpro.png" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/cbt20.gif" border=0></a>
+    </td>
+    <td valign="top" align="left">
+    
+    <a NAME="TopOfPage"></a><br>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="Header">Nova-Ting Incorporated</TD>
+  </TR>
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="ColumnHeader">
+    <TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0 WIDTH=100%>
+      <TR>
+        <TD>
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Company President: </TD>
+		    <TD CLASS="ColumnHeader"><A HREF="/Members/MemberProfile.asp?ID=35">Nova-Ting Ranger</A></TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Planetary Location: </TD>
+		    <TD CLASS="ColumnHeader"><A CLASS="NewsLink" HREF="../Planets/PlanetInfo.asp?ID=1834">Solaris</A></TD>
+		  </TR>
+		</TABLE></TD>
+		<TD VALIGN="TOP" WIDTH=50% ALIGN="RIGHT">
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Date Founded: </TD>
+		    <TD CLASS="ColumnHeader">12/18/2002</TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Last Update: </TD>
+		    <TD CLASS="ColumnHeader">4/24/2003</TD>
+		  </TR>
+		</TABLE></TD>
+	  </TR>
+	</TABLE></TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=2>
+    <TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#808085"  WIDTH="100%"> <TR><TD><Font Color="#FFFFFF">**Work in progress. 
+
+<p>“Everyday, I wake up, and I get out of bed. And like countless others in the Inner Sphere, I go to work. Like some, I car pool. However, unlike the rest of the Inner Sphere, I live my childhood dream. I get to work with fusion reactors, massive generators of lighting, auto-cannons, and missiles. And it gets better too, I play with giant robots from nine to five.” 
+<CENTER>-Daniel Witwichy, Head of R&D at Nova-Ting Inc.</CENTER> 
+<BR><BR>
+<CENTER><b> Current History </b></CenTER>
+<BR>
+<P>The year is 3067, and the past several years have been very unkind to Nova-Ting Heavy Industries. In 3063, our president and CEO, Ilan Mercado, was arrested for several counts of fraud, murder, impersonation of a duck, and murder of said duck (Ducks are endangered species on Ipava, often eaten by the native Ipava squirrel). During the trial of our former CEO and president, Nova-Ting Heavy Industries’ stock fell by over fifty percent. It was only the Federated Commonwealth’s constant demand for new battlemechs to fill in gaps in line units, along with the Draconis Combine’s demands that kept the company afloat. Eventually, the factory’s parent company(Federated Trade and Marketing) began to question whether or not it would be worth keeping Nova-Ting Heavy Industries open, and to continue with plans to open a branch in Combine space. And not to mention plans for continuing with the development of Nova-Ting Incorporated in the Lyran Alliance. However, then the FedCom civil war broke out. Like all other manufactures during the war, all testing of prototypes and R&D were halted and all efforts were placed on producing many weapons as possible. However, unknown to Katrina Steiner, Nova-Ting was secretly funneling supplies to allied units during the war. 
+<BR>
+<BR>
+<P>Eventually, we were found out. At first, the Archon-Princess placed key officials under arrest, and the factory was placed under supervision. However, the situation escalated, when the colonel of the Nova-Ting Rangers, Allen Sharp, was accidentally killed. Upon Allen’s death, the factory, along with the Rangers, went under siege status, and proclaimed loyalty to Allies. The 10th Deneb Light Cavalry was sent in response. At first, only a battalion was sent to deal with the situation. The Nova-Ting Ranger’s reenforced battalion, along with 2 companies of mercenaries, and the companies’ own defenses, managed to beat back the cavalry unit. Two weeks later, the entire Cavalry was sent, along with several other support units. Soon afterwards, the Rangers were forced into hiding, not before rigging the factory to shut down status, so as not to supply loyalist units with weapons. However, the Cavalry was called back to deal with allied units on New Avalon. But Before the Cavalry left, Commandos rigged half the factory with explosives, and blew most of the factory up. 
+<BR>
+<BR>
+<B> Current Situation </B>
+<BR>
+<P>With the damage done, the company simply waited the rest the war out. Eventually, we began the process of rebuilding. Since the conclusion of the war, the Federated Commonwealth gave Nova-Ting Heavy Industries a generous loan that is being used to fix the least damaged parts of the factory, and to begin construction on a new production wing. Since Nova-Ting Heavy Industries is in a state of reconstruction, and will be for some time, the Lyran Alliance’s Nova-Ting Incorporated, based on Solaris VII, is now the official headquarters of the multi-national armaments factories of Nova-Ting Industries. This plan of action was taken because the Solaris VII factory suffered very little damage during the war, and with no time at all, the factory was completed. All efforts for a factory in Combine space are now redirected towards rebuilding the Ipava factory. 
+<BR>
+<BR>
+<p>Unfortunately, when the 10th Deneb’s Commandos blew parts of Nova-Ting Heavy Industries, the factory’s central computers were destroyed. Among the computer’s many records, were the technical specifications of most Nova-Ting’s designs, such as the Immoral, and many of the Company’s prized omnimechs. However, a few designs were spared. Prior to the war’s out break, several design specs were transferred to the Solaris VII plant. However, not all of these designs will be brought back to production. It was decided that only a handful would be brought back. Most of what will be brought back are either cheap to produce, but very effect units, or flagship designs to ensure a secure cash flow for the company. As for R&D records, they are in much better shape. The building for R&D at Nova-Ting Industries was among the few building left undamaged. Most of the R&D project will be transferred to the Solaris plant. It was decided that most of the R&D division at Ipava will be converted to standard production lines, in order to get N-T Heavy Ind. back on its feet as soon as possible. The Solaris plant already has acceptable R&D facilities, and the facilities are being expanded to allow the Solaris plant to be home of most of the R&D projects. Already this decision is bearing fruit, as a host R&D projects are now completing the testing phase. 
+<BR>
+<BR>
+<B> Nova-Ting Incorporated </b><BR>
+<P> As it was already mentioned numerous times, this plant is based off of Solaris VII. It was decided to open a factory Lyran space, because House of Steiner is well known to be a connoisseur in heavy spending in military matters. In addition, while the two nations are split, both the Federated Commonwealth and the Lyran Alliance use similar equipment, and have somewhat similar needs, it was decided that by opening a plant in the Alliance, Nova-Ting Industries would have very little trouble adopting to the Alliance’s needs. Nova-Ting Industries already has experience in dealing with most technology in use by Alliance, thanks to years of service to the Federated Commonwealth. Plus, Nova-Ting Industries plans use it’s expertise in medium class battlemechs to make a profit by help filling the need for lighter designs in the Alliance. As for the location itself, Solaris was chosen, because it is the one place in the Inner Sphere were any design, both Inner Sphere and Clan, can be found. Which makes for a perfect testing ground in the Solaris stables. 
+<BR>
+<BR>
+<P> The plants facilities include production lines for various weight classes of mechs, production lines for heavy and light vehicles, several Aerospace production lines, and 3 BattleArmor production lines(As of now, Nova-Ting Incorporated is trying to get the rights to produce the new Fafnir quad battlearmor.) In addition, the factory has a massive administration center, as it is now the temporary Headquarters for Nova-Ting Industries. Plus, the factory boost a large R&D complex. As of now, a quarter of the complex is under renovation, since it was decided to expand the complex for future endeavors. As with most factories, the company’s own private security force, the Nova-Ting Rangers, safe guard the facility. As of now, the Solaris Rangers field 3 companies worth of battlemechs, plus various support forces. Originally, the Solaris Rangers were from the Ipava plant, and one company is made up from the Ipava’s employed mercenaries during the Civil War.  Future plans call for the Solaris Rangers to expand to 5 companies by 3069. 
+<BR>
+<BR>
+<B>Nova-Ting Heavy Industries</B><BR>
+<P>The original home of Nova-Ting Industries, through several terrible years, is now under re-construction. Originally, Nova-Ting Industries was a power house of production. The plant was just shy of producing every type of weapon known to man. It was from here, on Ipava, the company started out as a actuator plant, with a partial mech production line. Eventually, through heavy funding, the factory was expanded to one of the Federated Commonwealth’s largest arm manufacturers.  The plant gave birth to the ambitious “Project” Nova, where it called to be the number one makers of omnimechs, even beating out Luthien Metal works if need be. While it was no means another GM or Robinson mech works, the plant produce its own breed of mechs that could be seen even today in the armies of both the Lyran Alliance and the Federated Commonwealth. However, when the Deneb Calvary hit, they took out most of the factory’s stunning features, such as a state of the art production lines, a small, but highly active space port, and more. As of now, only 52% is in any state of production. As of now, current funding and construction call for the plant to be back at 75% by 3076, and fully restored by 3079 or 3080. For now, the plant will handle very few R&D projects, and concentrate on making fully developed designs from the Solaris plant. 
+<BR><BR>
+Presented here is one our first prototypes coming from the Solaris 7 plant. <center><IMG SRC=http://www.solaris7.com/Files/Members/35/Engineer_Battlearmor_copy.jpg></center>
+<BR>
+<B>The Hoist Mk.I Battlearmor</B>
+<BR>
+Much like the CCFF Fa Shih Battlearmor, the Hoist Mk.I is meant to handle a wide range of tasks that other Battlesuits do not deal with directly. However, most of the Battlesuits' uses are non-combat based. The primary task of the Hoist Battlesuit is meant to provide superior protection and preformance of comabt engineers. The suit comes with a wide range enginering tools, such as saws, Laser cutters, power packs, heavy duty claws, and other equipment. In addition, both of the suit's hands are actually hardpoints for various equipment. Since it is the enginer's primary job to function on enginering rather than fighting, most squads only carry anti-infantry weapons, with one trooper armed with a anti-mech weapon. However, each suit can be armed with a anti-mech weapon if need be. 
+</TD /Font color> </TR> </Table></TD>
+  </TR>
+</TABLE>
+<BR>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=4 CLASS="Header">Miniature</TD>
+  </TR>
+
+  <TR>
+    <TD CLASS="ColumnHeader">Preview</TD>
+    <TD CLASS="ColumnHeader">Info</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">V</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">R</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=20';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=20"><IMG SRC="/Files/Members/35/Grand_Titian.jpg" 
+    HEIGHT="75" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=20">Grand Titian</A> (Custom Miniature)<BR>
+    This here is my Grand Titian. In general, the mech stats are weak for it's weight, but the overall look is great. Very Optimus Prime-ish. The colors are bit strong thanks to the flash of the Camera. I tired to fix in Photoshop, but not much could be done about the black. </TD>
+    <TD NOWRAP ALIGN="CENTER">148</TD>
+    <TD NOWRAP ALIGN="CENTER">3</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=21';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=21"><IMG SRC="/Files/Members/35/Warhammer_pic.jpg" 
+    HEIGHT="133" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=21">Reseen Warhammer</A> (Custom Miniature)<BR>
+    Those that have been living under a rock, this is the Reseen WHD-8D Reseen Warhammer. The colors are Panzer Gray, Gaurds Red, Cobalt blue, with a Medium Grey Primer. Unfortunately, I'm not entirely happy with the way it came out. I was more satisfied with the way it came out my emperor. (I'll post some day) </TD>
+    <TD NOWRAP ALIGN="CENTER">269</TD>
+    <TD NOWRAP ALIGN="CENTER">2</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=22';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=22"><IMG SRC="/Files/Members/35/Mauarder.jpg" 
+    HEIGHT="75" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=22">Unseen Mauarder</A> (Custom Miniature)<BR>
+    I'll get a bigger piture soon. This here is one of the original Unseen. I used Panzer Gray, Cobalt Blue, and silver on this. I'm very happy with out the panels came out, and the mini itself in general. </TD>
+    <TD NOWRAP ALIGN="CENTER">219</TD>
+    <TD NOWRAP ALIGN="CENTER">3</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=23';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=23"><IMG SRC="/Files/Members/35/Nightstar.jpg" 
+    HEIGHT="75" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=23">Nightstar</A> (Nightstar)<BR>
+    While it did lack a large number of Panel lines, I was very happy with the way it came out. </TD>
+    <TD NOWRAP ALIGN="CENTER">187</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=24';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=24"><IMG SRC="/Files/Members/35/Savage_Coyote.jpg" 
+    HEIGHT="75" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=24">Savage Coyote</A> (Savage Coyote)<BR>
+    Intially, I really didn't like the Savage Coyote mini, because of that small waist. I felt that it was just too small compared to the original pic in FM: Warden Clans. However, I saw Nova Cat Gon's Savage Coyotes at LOTB, and decided to take a crack at it. I have to say it's one of my favorites now. </TD>
+    <TD NOWRAP ALIGN="CENTER">211</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=25';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=25"><IMG SRC="/Files/Members/35/Stalker.jpg" 
+    HEIGHT="75" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=25">Stalker</A> (Stalker)<BR>
+    I just love this guy, not only for sheer firepower, but the sheer number of panel lines that I had to do. </TD>
+    <TD NOWRAP ALIGN="CENTER">159</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=26';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=26"><IMG SRC="/Files/Members/35/Templar.jpg" 
+    HEIGHT="75" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=26">Templar</A> (Templar)<BR>
+    The Templar is my all time favorite Mini for three reasons: 1. A kick ass Assualt mech for just 6.50 is too much to pass out on. 2. It's up there with other Man-walker minis like the original BattleMaster, Atlas, and Hamato-chi. All mechs that are just great looking. 3. I just really pleased on how this came out. I have another Templar on the back burner, I just hope it turns out half as good as this one. </TD>
+    <TD NOWRAP ALIGN="CENTER">240</TD>
+    <TD NOWRAP ALIGN="CENTER">4</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=27';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=27"><IMG SRC="/Files/Members/35/Viking2.jpg" 
+    HEIGHT="75" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=27">Viking</A> (VKG-2F Viking)<BR>
+    I've been told that people like this one the best, because of all those Panel Lines. I don't actually paint them on, I cheat. :) I use a .005 micron very slowly.  </TD>
+    <TD NOWRAP ALIGN="CENTER">202</TD>
+    <TD NOWRAP ALIGN="CENTER">2</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=28';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=28"><IMG SRC="/Files/Members/35/Standard_Inner_Sphere_Battlearmor.jpg" 
+    HEIGHT="75" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=28">Basic InnerSphere Battle Armor</A> (Basic Innersphere Armor)<BR>
+    Hmm.. gotta get a bigger pic. #Ahem#. I used a metal tree stump for the Commander in the back, but if you look closely, you'll notice he still has parts from his stand on his legs. </TD>
+    <TD NOWRAP ALIGN="CENTER">543</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=116';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=116"><IMG SRC="/Files/Members/35/Atlas.jpg" 
+    HEIGHT="123" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=116">Atlas</A> (Atlas)<BR>
+    Here's one of my Atlases. Right now, I currently have plans to build an assualt company around this fella. I had this mini laying around for the better part of 2 years now, but I never got around to making a unit around it. So far, I have a Reseen Warhammer, Emperor, Mad Cat MK.II, and a Blood Asp painted like it. I also plan on painting a Templar, and a few more big wigs like this one. </TD>
+    <TD NOWRAP ALIGN="CENTER">337</TD>
+    <TD NOWRAP ALIGN="CENTER">2</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=117';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=117"><IMG SRC="/Files/Members/35/Original_Archer.jpg" 
+    HEIGHT="139" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=117">Unseen Archer</A> (Custom Miniature)<BR>
+    Here's one of my three original Archers. This paint scheme (I think) is a Dark Green, Gull Gray, and Guards Red. For some reason, this paint scheme reminds alot of the Macross TV series. </TD>
+    <TD NOWRAP ALIGN="CENTER">327</TD>
+    <TD NOWRAP ALIGN="CENTER">3</TD>
+  </TR>
+
+</table>
+
+<BR>

@@ -1,0 +1,518 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=33
+WAYBACK CAPTURE: 20071012184505
+FILE: pages/solaris7/s7_design_battle-armor_33.html
+TITLE: Grizzly Heavy Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #33
+MONDAY, MAY 10, 2004
+892 DOWNLOADS
+Grizzly Heavy Battle Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Heavy Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE APRIL 8, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+Type/Model: |
+Grizzly Heavy Battle Armor (6 Configurations) |
+Tech: |
+Inner Sphere / 3092 |
+Chassis Type: |
+Humanoid, IAS-12G |
+Weight Class: |
+Heavy Battle Armor (1,001 - 1,500 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+21.6 km/h |
+Armor Type: |
+Composite I Advanced |
+R&D Start Date: 3085
+Prototype Design and Production: 3090
+Standard Production: 3092
+Manufacturer:    Infantry Armament Systems
+Location:    (Unknown)
+Communications System:    Texas Instruments Comm-9
+Targeting & Tracking System: EagleEye T&T
+Overview:
+Following the Jihad, technology began to flow freely between worlds, resulting in a renassiance of innovative designs.   One of the most sought after pieces of technology was the Free World's League Advanced Armor composites for Battle Armor.   Though several houses and independent contractors had made progress on their own, the Jihad severely disrupted their research.   Infantry Armament Systems, who in the late 31st Century began to make a name for themselves in Battle Armor design, sought and acquired the composite formula.   One of the designs which they sought to use this new composite dubbed Composite I, was the Grizzly Heavy Battle Armor suit. Regular armor plating simply proved too heavy, resulting in inadequet protection for the Grizzly.   Though more bulky then regular plating, Composite I is only four-fifths the weight, allowing more plating to be mounted.   The resulting Grizzly was a truly terrifying design.
+Capabilities:
+When fully equipped, the Grizzly masses an amazing 1,500 kilograms.   Though bearing slight resemblence to the Combine's heavier Kanazuchi, the Grizzly has the distinction of being one of the few heavy suits actually worn instead of piloted.   The Grizzly has a large ape-like appearance, with each arm ending in a massive battle claw, for ripping apart metal and flesh with equal ease.   Mounted under each arm is a hardpoint for an Anti-Personnel weapon, for close in work.   For protection, the Grizzly carries an amazing 560 kg of Composite I ceramic plating, more then one-third the mass of the Grizzly.   This heavy protection allows the Grizzly to withstand all but the heaviest of weapon fire.   Advanced myomer control in the legs allows the Grizzly to move twice as fast as many suits of Battle Armor, though the Grizzly does lack jump jets.   What makes the Grizzly stand out though is it's single weapon hardpoint.   Originally carrying a single M9 Medium-grade Laser over the right shoulder, engineers evolved the weapon hardpoint in a modular mount, capable of supporting any single weapon up to 500 kg.   The weapon mount is also a miniature turret, which can transverse 90 degrees, depress 10 degrees, and elevate 45 degrees.   The EagleEye T&T Package is slaved to the weapon, and automatically tracks the nearest target aiming for the center of mass.   The automatic aiming can be overridden.   The suits rechargeable batteries can last for twenty-four hours and easily switched out in under five minutes.   The onboard air tanks can last for twelve hours, so typically the Grizzly relies on the   air filter in the helmet, which can process air for thirty-six hours before requiring a recharge.
+Variants:
+Designated by the weapon it carries, the Grizzly is often seen with the Medium Laser.   Other common configurations are a SRM 5 Drum Launcher with a total of twenty 44mm Short Range Missiles, a Semi-Portable PPC, ER Small Laser, Small Pulse Laser, and Heavy Recoilless Rifle.
+Deployment
+The Grizzly Heavy Battle Armor suit is available on the open market to all interested parties.
+Configuration: |
+[Base] |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Heavy Class Humanoid |
+0 |
+300 |
+Motive System: |
+Ground Movement (2 MP) |
+0 |
+80 |
+Armor Type: |
+14 Points Advanced |
+5 |
+560 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Heavy Battle Claw |
+0 |
+20 |
+Right Arm: |
+Heavy Battle Claw |
+0 |
+20 |
+Fixed Weapons & Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Missile-Capable Modular Weapon Mount |
+Body |
+|
+10 |
+|
+|
+Anti-Personnel Weapon Mount |
+RA |
+|
+5 |
+|
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+5 |
+|
+|
+TOTALS: |
+|
+|
+8 |
+1,000 |
+|
+Slots & Mass Available for Configurations: |
+|
+|
+4 |
+500 |
+|
+Configuration: |
+Medium Laser |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Heavy Support Laser |
+Body/MWM-M |
+30 |
+3 |
+500 |
+|
+Shotgun, Combat |
+RA/APWM |
+32 |
+0 |
+0 |
+|
+Flamer Pistol |
+LA/APWM |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+11 |
+1,500 |
+|
+Slots & Mass Left: |
+|
+|
+1 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+516,734 C-Bills |
+Battle Value: |
+59 (236 for 4) |
+Cost per BV: |
+8,758 |
+Weapon Value: |
+71 (Ratio=1.20) |
+BattleForce2: |
+Class: IB,   MP: 2,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 2/2/-,   Overheat: 0 |
+|
+Point Value: 2,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 10/9/9/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 3,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: -3, Running: -6, Sprinting: -9 |
+|
+Attribute Modifiers:   STR: +6,   DEX: -4,   RFL: -4 |
+|
+Equipment Rating: E/D/E |
+Configuration: |
+SP-PPC |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Semi-Portable Particle Cannon |
+Body/MWM-M |
+98 |
+3 |
+280 |
+|
+Gyroslug Carbine |
+RA/APWM |
+80 |
+0 |
+0 |
+|
+M&G Flechette Rifle |
+LA/APWM |
+120 |
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+11 |
+1,280 |
+|
+Slots & Mass Left: |
+|
+|
+1 |
+220 |
+|
+Calculated Factors: |
+Total Cost: |
+485,052 C-Bills |
+Battle Value: |
+39 (156 for 4) |
+Cost per BV: |
+12,437 |
+Weapon Value: |
+22 (Ratio=.56) |
+BattleForce2: |
+Class: IB,   MP: 2,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 1/1/-,   Overheat: 0 |
+|
+Point Value: 2,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 10/9/9/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 3,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: -3, Running: -6, Sprinting: -9 |
+|
+Attribute Modifiers:   STR: +6,   DEX: -4,   RFL: -4 |
+|
+Equipment Rating: E/D/E |
+Configuration: |
+Small Pulse Laser |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Support Pulse Laser |
+Body/MWM-M |
+98 |
+2 |
+430 |
+|
+Sub-Machine Gun, KA-23 Subgun |
+RA/APWM |
+160 |
+0 |
+0 |
+|
+Shotgun, Automatic |
+LA/APWM |
+48 |
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+10 |
+1,430 |
+|
+Slots & Mass Left: |
+|
+|
+2 |
+70 |
+|
+Calculated Factors: |
+Total Cost: |
+493,482 C-Bills |
+Battle Value: |
+37 (148 for 4) |
+Cost per BV: |
+13,337 |
+Weapon Value: |
+19 (Ratio=.51) |
+BattleForce2: |
+Class: IB,   MP: 2,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 10/9/9/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 3,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: -3, Running: -6, Sprinting: -9 |
+|
+Attribute Modifiers:   STR: +6,   DEX: -4,   RFL: -4 |
+|
+Equipment Rating: E/D/E |
+Configuration: |
+Heavy Recoilless Rifle |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Heavy Recoilless Rifle |
+Body/MWM-M |
+60 |
+4 |
+485 |
+|
+Laser Rifle |
+RA/APWM |
+|
+0 |
+0 |
+|
+Flamer Pistol |
+LA/APWM |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+12 |
+1,485 |
+|
+Slots & Mass Left: |
+|
+|
+0 |
+15 |
+|
+Calculated Factors: |
+Total Cost: |
+485,704 C-Bills |
+Battle Value: |
+44 (176 for 4) |
+Cost per BV: |
+11,039 |
+Weapon Value: |
+34 (Ratio=.77) |
+BattleForce2: |
+Class: IB,   MP: 2,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 1/1/-,   Overheat: 0 |
+|
+Point Value: 2,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 10/9/9/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 3,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: -3, Running: -6, Sprinting: -9 |
+|
+Attribute Modifiers:   STR: +6,   DEX: -4,   RFL: -4 |
+|
+Equipment Rating: E/D/E |
+Configuration: |
+ER Small Laser |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+ER Support Laser |
+Body/MWM-M |
+100 |
+3 |
+370 |
+|
+Gyroslug Rifle |
+RA/APWM |
+200 |
+0 |
+0 |
+|
+Sub-Machine Gun, KA-23 Subgun |
+LA/APWM |
+160 |
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+11 |
+1,370 |
+|
+Slots & Mass Left: |
+|
+|
+1 |
+130 |
+|
+Calculated Factors: |
+Total Cost: |
+489,604 C-Bills |
+Battle Value: |
+41 (164 for 4) |
+Cost per BV: |
+11,942 |
+Weapon Value: |
+26 (Ratio=.63) |
+BattleForce2: |
+Class: IB,   MP: 2,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 1/1/-,   Overheat: 0 |
+|
+Point Value: 2,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 10/9/9/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 3,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: -3, Running: -6, Sprinting: -9 |
+|
+Attribute Modifiers:   STR: +6,   DEX: -4,   RFL: -4 |
+|
+Equipment Rating: E/D/E |
+Configuration: |
+SRM |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+SRM 5 Launcher |
+Body/MWM-M |
+4 |
+4 |
+500 |
+|
+Flamer Pistol |
+RA/APWM |
+|
+0 |
+0 |
+|
+Laser Rifle |
+LA/APWM |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+12 |
+1,500 |
+|
+Slots & Mass Left: |
+|
+|
+0 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+508,704 C-Bills |
+Battle Value: |
+62 (248 for 4) |
+Cost per BV: |
+8,205 |
+Weapon Value: |
+76 (Ratio=1.23) |
+BattleForce2: |
+Class: IB,   MP: 2,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 2/2/-,   Overheat: 0 |
+|
+Point Value: 2,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 10/9/9/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 3,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: -3, Running: -6, Sprinting: -9 |
+|
+Attribute Modifiers:   STR: +6,   DEX: -4,   RFL: -4 |
+|
+Equipment Rating: E/D/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Spectre |
+0 |
+10/20/2004 |
+|
+WOW!!!!!!! |
+|

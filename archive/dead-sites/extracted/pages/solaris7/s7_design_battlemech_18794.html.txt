@@ -1,0 +1,91 @@
+SOURCE: http://www.solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18794
+WAYBACK CAPTURE: 20140113075535
+FILE: pages/solaris7/s7_design_battlemech_18794.html
+TITLE: Blackjack 2C
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18794
+FRIDAY, JANUARY 10, 2014
+42 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18794 ]
+Blackjack 2C
+Level: Custom Level 3 / 3085
+Era [Rules]: All Eras (non-canon) [Experimental Tech]
+Technology: Clan  Biped
+Tonnage: 45 Tons
+Designer: boomboom517
+Armory: Clan Vengeful Wolverine
+Faction Availability
+Blackjack 2C 1
+Mass: 45 tons
+Tech Base: Clan
+Chassis Config: Biped
+Rules Level: Experimental Tech
+Era: All Eras (non-canon)
+Tech Rating/Era Availability: F/X-X-F-A
+Production Year: 0
+Cost: 3,963,575 C-Bills
+Battle Value: 1,429
+Chassis: Unknown Standard
+Power Plant: Unknown 180 Fusion Engine
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: Unknown
+Jump Capacity: 120 meters
+Armor: Unknown Standard Armor
+Armament:
+4  ER Medium Lasers
+2  Ultra AC/2s
+1  Small Pulse Laser
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard                      75 points                4.50
+Engine:             Fusion Engine                180                       7.00
+Walking MP: 4
+Running MP: 6
+Jumping MP: 4 Standard
+Jump Jet Locations: 2 LT, 2 RT                                         2.00
+Heat Sinks:         Double Heat Sink             10(20)                    0.00
+Heat Sink Locations: 1 CT, 1 LL, 1 RL
+Gyro:               Standard                                               2.00
+Cockpit:            Standard                                               3.00
+Actuators:      L: SH+UA    R: SH+UA
+Armor:              Standard Armor               AV - 153                 10.00
+CASE Locations: RT                                                     0.00
+CASE II Locations: 1 RT                                                0.50
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     14           22
+Center Torso (rear)                  6
+L/R Torso     11           17
+L/R Torso (rear)                  5
+L/R Arm     7            14
+L/R Leg     11           22
+================================================================================
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+2 ER Medium Lasers                           RA        10        2         2.00
+Ultra AC/2                                   RA        1         2         5.00
+2 ER Medium Lasers                           LA        10        2         2.00
+Ultra AC/2                                   LA        1         2         5.00
+Small Pulse Laser                            HD        2         1         1.00
+@Ultra AC/2 (45)                             RT        -         1         1.00
+Free Critical Slots: 30
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      5    Points: 14
+4j         4       4       1       0      2     0   Structure:  4
+Special Abilities: CASEII, CASE, SRCH, ES, SEAL, SOA
+Fluff to come.
+User Reviews
+1/10/2014
+boomboom517
+Spot on the auto cannons are mainly for air defence, comined this with urban warfare and it stays true to the original spirit of the Blackjack.
+1/10/2014
+Ice Hellion
+I would have expect something else perhaps more along the lines of the other variants of the Blackjack.
+As it is, this 'Mech has the range but lacks heavy firepower until its opponent gets close enough (although this might be a tactic).

@@ -1,0 +1,168 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10034
+WAYBACK CAPTURE: 20080531172137
+FILE: pages/solaris7/s7_design_battlemech_10034.html
+TITLE: Chameleon CLN Mk-1TR
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10034
+WEDNESDAY, MAY 28, 2008
+44 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10034]
+Chameleon CLN Mk-1TR |
+Level: |
+Custom
+Level 2
+/ 2750 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+50
+Tons |
+Designer: |
+Teufelhund
+|
+Armory: |
+Combined Armaments Manufacturing Inc.
+|
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+ComStar |
+Inner Sphere |
+|
+New Star League |
+Inner Sphere |
+|
+Word of Blake |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JULY
+14, 3032 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: Chameleon CLN Mk-1TR(CRR)
+Tech: Inner Sphere / 2750
+Config: Biped BattleMech
+Rules: Level 2, Standard design
+Mass: 50 tons
+Chassis: CAM Inc. 50E Ultralight Endo Steel
+Power Plant: 300 Standard Fusion
+Walking Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets: 6 CAM Inc. SJ-05 Standard Jump Jets
+Jump Capacity: 180 meters
+Armor Type: CAM Inc. Series-1 Ferro-Plate w/CASE Ferro-Fibrous
+Armament:
+1 CAM Inc. XR3 ER Large Laser
+3 Blankenburg Technologies Medium Lasers
+2 Sperry Browning Machine Guns
+Manufacturer: Combined Armaments Manufacturing Inc.
+Location: Portland/ Periphery
+Communications System: ComStar Equipment
+Targeting & Tracking System: ComStar Test-2
+------------------------------------------------------------------------------
+==Overview:==
+4 March, 3032: CAM Inc. introduces the 50-ton Chameleon CLN Mk-1TR
+advanced training and garrison 'Mech for use with ComGuard and Portland
+Security Forces training academies and city garrison's.
+For more than a couple years previous to it's introduction both the
+ComGuards and the Portland Security Forces had been requesting a 'Mech, in the
+medium weight class, that could serve in both the capacity of an advanced
+trainer for new MechWarriors and as a garrison 'Mech.
+The 'Mech would be expected to be able to function in both capacities
+without causing undue strain on existing supplies of expendables(ie.,,
+ballistic and missile ammunition).
+==Capabilities:==
+As with the original Chameleon the Chameleon CLN Mk-1TR possesses
+relatively light armament, but does possess excellent armor protection and
+tactical maneuverability. Also, with the replacement of the original large
+laser with a longer ranged CAM Inc. XR3 Extended-Range(ER) large laser the
+Chameleon CLN Mk-1TR is able to engage targets at a much greater range.
+When used in the capacity of advanced trainer the Chameleon CLN Mk-1TR's
+computer can, as with the original, be programmed to shutdown weapons jump
+jets to simulate a power plant shutdown if a new MechWarrior fires too many
+weapons at once, or too fast.
+As already stated the Chameleon CLN Mk-1TR can engage a greater ranges
+thanks to it's CAM Inc. XR3 ER large laser, but it can also engage faster
+thanks to the use of double heat-sinks in place of the original single
+heat-sinks. All three small lasers were removed in favor of a third medium
+laser and CASE protection for the design's machinegun ammo. Both mg's were
+retained for when the design is being used to teach a new MechWarrior how to
+deal with hostile infantry.
+==Battle History:==
+Though used mostly as an advanced trainer by both the ComGuards and the
+Portland Security Forces the Chameleon CLN Mk-1TR has seen combat already on
+more than one occasion when eager training units on hand during pirate raids
+have disobeyed orders and thrown themselve's into the fray. So far they've
+acquitted themselve's well and lived to tell the tale. Most pirates are at the
+very least aware of the Chameleon's existence, and it's usual capacity as a
+'Mech, but the one's encountering the Chameleon CLN Mk-1TR were completely
+caught off guard when finding themselve's being engaged at the ranges that the
+design's ER large laser is capable of.
+==Variants:==
+==Deployment==
+Pre-3052: ComGuards, Portland Security Forces
+Post-3052: ComGuards, Portland Security Forces, WoB, merecenary commands,
+some Inner-Sphere House units
+--------------------------------------------------------
+Type/Model: Chameleon CLN Mk-1TR(CRR)
+Mass: 50 tons
+Equipment: Crits Mass
+Int. Struct.: 83 pts Endo Steel 14 2.50
+(Endo Steel Loc: 1 HD, 5 LT, 8 RT)
+Engine: 300 Fusion 6 19.00
+Walking MP: 6
+Running MP: 9
+Jumping MP: 6
+Heat Sinks: 10 Double [20] 0 .00
+Gyro: 4 3.00
+Cockpit, Life Supt., Sensors: 5 3.00
+Actuators: L: Sh+UA+LA+H R: Sh+UA+LA+H 16 .00
+Armor Factor: 169 pts Ferro-Fibrous 14 9.50
+(Armor Crit Loc: 6 LA, 6 RA, 1 LT, 1 RT)
+Internal Armor
+Structure Value
+Head: 3 9
+Center Torso: 16 24
+Center Torso (Rear): 8
+L/R Side Torso: 12 18/18
+L/R Side Torso (Rear): 6/6
+L/R Arm: 8 16/16
+L/R Leg: 12 24/24
+Weapons and Equipment Loc Heat Ammo Crits Mass
+--------------------------------------------------------
+1 ER Large Laser RA 12 2 5.00
+1 Medium Laser LA 3 1 1.00
+1 Machine Gun LA 0 100 2 1.00
+(Ammo Locations: 1 LT)
+1 Medium Laser RT 3 1 1.00
+1 Machine Gun LT 0 1 .50
+1 Medium Laser LT 3 1 1.00
+CASE Equipment: LT 1 .50
+6 Standard Jump Jets: 6 3.00
+(Jump Jet Loc: 2 LT, 2 RT, 2 CT)
+--------------------------------------------------------
+TOTALS: 21 74 50.00
+Crits & Tons Left: 4 .00
+Calculated Factors:
+Total Cost: 5,217,750 C-Bills
+Battle Value 2: 1,427 (old BV = 1,244)
+Cost per BV2: 3,656.45
+Weapon Value: 1,054 / 1,054 (Ratio = .74 / .74)
+Damage Factors: SRDmg = 19; MRDmg = 7; LRDmg = 2
+BattleForce2: MP: 6J, Armor/Structure: 4/4
+Damage PB/M/L: 3/2/1, Overheat: 1
+Class: MM; Point Value: 14
+|
+User Reviews
+5/29/2008
+Teufelhund
+Thanks for the review of the Chameleon CLN Mk-1TR. Actually a cost increase of only 594,375 C-bills when used in terms of a 'Mech's total price would be considered by many to be a minimal increase in cost when compared to the overall improved effectiveness of the machine.
+5/29/2008
+Ice Hellion
+I guess it is also used to teach young 'Mechwarriors about heat discipline.
+More armoured and with more firepower but at the cost of an increase in cost, which is not a good thing for a training 'Mech (although it shall not be a problem for a mercenary unit linked to ComStar).

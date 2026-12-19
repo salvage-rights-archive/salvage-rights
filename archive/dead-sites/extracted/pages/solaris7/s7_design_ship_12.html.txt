@@ -1,0 +1,160 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=12
+WAYBACK CAPTURE: 20050907201109
+FILE: pages/solaris7/s7_design_ship_12.html
+TITLE: IWO JIMA class  1
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #12
+FRIDAY, APRIL 23, 2004
+155 DOWNLOADS
+IWO JIMA class  1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Warship |
+Tonnage: |
+750,000 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+IWO JIMA class HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JULY 14, 3067 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: IWO JIMA class
+Tech: Inner Sphere / 3067
+Vessel Type: WarShip
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 750,000 tons
+K-F Drive System: (Unknown)
+Power Plant: Standard
+Safe Thrust: 3
+Maximum Thrust: 5
+Armor Type: Standard
+Armament:
+36 Small Pulse Laser
+36 ER PPC
+36 Large Pulse Laser
+12 Rotary AC/5
+4 Heavy NPPC
+6 Killer Whale-T
+12 Barracuda-T
+------------------------------------------------------------------------------
+==Overview:==
+The IWO JIMA class is the latest in vessels designed to move large amount of
+troops and equipment into theaters.
+==Capabilities:==
+She can carry 1 mech regiment 2 vehicle regiments 5 infantry regiments one
+battle armor regiment and has fighters and small craft. Plus can hold 15
+dropships as well.
+------------------------------------------------------------------------------
+Class/Model/Name: IWO JIMA class
+Mass: 750,000 tons
+Equipment: Mass
+Power Plant, Drive & Control: 135,000.00
+Thrust: Safe Thrust: 3
+Maximum Thrust: 5
+Kearny-Fuchida Hyperdrive: Compact (Integrity = 16) 339,375.00
+Lithium Fusion Battery 7,500.00
+Jump Sail: (Integrity = 4) 68.00
+Structural Integrity: 100 75,000.00
+Total Heat Sinks: 1,500 Double 936.00
+Fuel & Fuel Pumps: 5,100.00
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 1,875.00
+Fire Control Computers: 1,482.00
+Food & Water: (8 days supply) 328.50
+Armor Type: Standard (660 total armor pts) 1,499.00
+Capital Scale Armor Pts
+Location: L / R
+Fore: 121
+Fore-Left/Right: 110/110
+Aft-Left/Right: 110/110
+Aft: 99
+Cargo:
+Bay 1: BattleMechs (120) with 12 doors 18,000.00
+Heavy Vehicles (51-100T) (120) with 12 doors 12,000.00
+Light Vehicles (to 50T) (120) with 12 doors 6,000.00
+Infantry (foot) Platoons (40) with 40 doors 200.00
+Infantry (jump) Platoons (80) with 40 doors 480.00
+Infantry (motor) Platoons (80) with 40 doors 560.00
+Bay 2: Fighters (18) with 6 doors 2,700.00
+Small Craft (12) with 2 doors 2,400.00
+Cargo (1) 84,983.50
+Bay 3: Battle Armor Points/Squads (120) with 12 doors 1,200.00
+DropShip Capacity: 15 Docking Hardpoints 15,000.00
+Grav Decks #1 - 6: (90-meter diameter) 300.00
+Life Boats: 500 (7 tons each) 3,500.00
+Escape Pods: 500 (7 tons each) 3,500.00
+Crew and Passengers:
+41 Officers (41 minimum) 410.00
+163 Crew (154 minimum) 1,141.00
+42 Gunners (42 minimum) 294.00
+20 Marine Battle Armor Troopers/Elementals 140.00
+7,656 Bay Personnel .00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+6 Small Pulse Laser Nose 2(18) -- -- -- 12 6.00
+6 ER PPC Nose 6(60) 6(60) 6(60) -- 90 42.00
+6 Large Pulse Laser Nose 5(54) 5(54) -- -- 60 42.00
+2 Rotary AC/5(360 rounds) Nose 4(40) 4(40) -- -- 12 38.00
+3 Heavy NPPC Nose 45 45 45 45 675 9,000.00
+6 Small Pulse Laser FL/R 2(18) -- -- -- 24 12.00
+6 ER PPC FL/R 6(60) 6(60) 6(60) -- 180 84.00
+6 Large Pulse Laser FL/R 5(54) 5(54) -- -- 120 84.00
+2 Rotary AC/5(360 rounds) FL/R 4(40) 4(40) -- -- 24 76.00
+3 Killer Whale-T(30 msls) FL/R 12 12 12 12 120 3,960.00
+3 Barracuda-T(30 msls) FL/R 6 6 6 6 60 2,400.00
+6 Small Pulse Laser AL/R 2(18) -- -- -- 24 12.00
+6 ER PPC AL/R 6(60) 6(60) 6(60) -- 180 84.00
+6 Large Pulse Laser AL/R 5(54) 5(54) -- -- 120 84.00
+2 Rotary AC/5(360 rounds) AL/R 4(40) 4(40) -- -- 24 76.00
+3 Barracuda-T(30 msls) AL/R 6 6 6 6 60 2,400.00
+6 Small Pulse Laser Aft 2(18) -- -- -- 12 6.00
+6 ER PPC Aft 6(60) 6(60) 6(60) -- 90 42.00
+6 Large Pulse Laser Aft 5(54) 5(54) -- -- 60 42.00
+2 Rotary AC/5(360 rounds) Aft 4(40) 4(40) -- -- 12 38.00
+1 Heavy NPPC Aft 15 15 15 15 225 3,000.00
+1 Lot Spare Parts (1.00%) 7,500.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 2,184 750,000.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 40,948,268,000 C-Bills
+Battle Value: 58,730
+Cost per BV: 697,229.15
+Weapon Value: 44,867 (Ratio = .76)
+Damage Factors: SRV = 1,972; MRV = 1,720; LRV = 880; ERV = 313
+Maintenance: Maintenance Point Value (MPV) = 766,442
+(125,504 Structure, 565,038 Life Support, 75,900 Weapons)
+Support Points (SP) = 544,275 (71% of MPV)
+BattleForce2: Not applicable
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ajac |
+0 |
+4/24/2004 |
+|
+Well the door limit is for launch doors and the only launch doors are the aersoapce and small craft. No point in launching mechs or infantry or vehicles in space lol so here thier considerd cargo doors main reason its still level 2 and validated by heavy metal areo but i just hope they change the door rule in the supplement coming out soon. |
+Knightmare |
+0 |
+4/24/2004 |
+|
+I don't even know where to start with this beast. It's like a classification unto itself. A pretty neat concept, my only suggestion would be to add some capital-class weapons, an old Essex class could destory this thing. And THAT would be expensive. Also, you might want to fix you door situation (Way to many) to make this thing AT2 legal. my pence as usual....Pretty neat though. Good name choice.
+cheers mate |
+|

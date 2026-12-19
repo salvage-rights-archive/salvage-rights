@@ -1,0 +1,150 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6223
+WAYBACK CAPTURE: 20071012003000
+FILE: pages/solaris7/s7_design_battlemech_6223.html
+TITLE: Lao Hu AS
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #6223
+WEDNESDAY, MAY 31, 2006
+UPDATE: 6/1/2006
+200 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6223]
+|
+Lao Hu AS |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Tigershark |
+Armory: |
+American Arms Incorparated |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Liao |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 26, 3064 |
+** FOR LOKI USE ONLY ** |
+|
+|
+AS Lao Hu
+Chassis: Chariot Type III
+Power Plant: GM 300 Light
+Cruising Speed: 32.25
+Maximum Speed: 53.75
+Jump Jets: none
+Jump Capacity: none
+Armor: Ferro-Fibrous with CASE
+Armament:
+1 ER PPC
+1 Diverse Optics ER Medium Laser
+1 Martell ER Large Laser
+1 LRM 10
+1 LB 10-X AC
+2 Medium Lasers
+Manufacturer: American Arms Incorparated
+Primary Factory: Terra
+Communications System: Ceres Metals Model 666
+Targeting and Tracking System: Apple Churchill 2000 with Multi-Trac II
+Overview:
+Shengli Arms needed help with prodction of a Lao Hu variant due
+to lack of room to keep up with orders being placed by House Liao.
+Shengli while a competitor we agreed to manufacture the mech with
+permission to improve the Lao Hu and American Arms Inc. did so with
+this varriant. Shengli Promissed 50% of proffits of the improved
+variant and Shengli also generasly supplied the communications and
+targeting systems. House Liao seemed happy with the Mech and orders
+are pouring in despite the high price.
+Capabilities:
+This variant was designed to be successfull at all ranges and is
+very ggod at it's intended role. The ER PPC provides heavy long range
+fire power and supported by an LRM 10 and a ER LARGE laser. A ER
+Medium laser and two medium lasers provide medium to close ranges.
+Coolant pods are equiped to improve heat management and as a added
+gift all AH Lao Hu an Artimis IVC FCS for improved LRM 10 accuracy.
+We upped the tonnage to 100T though a radical step it allowed for the
+mech to carry the maximum armor the chass could hold. The mech is
+slower but it works for it's intended role of an assault mech.
+Deployment:
+Has yet to be put into offical combat but skrimishes with with
+mercinaries shows it performs well with some heat issues that are
+manageable if the coolant pods are used sparingly the mech can
+perform very well.
+Battle History:
+My father Donald Sommer tested the mech against an Templar and he
+noted that wille he was slower he had the advantge of being more
+manuverable in combat. It gave the the pilot of the Templar wich was
+Jasek-Kelswa-Steiner leader of the Stormhammers a run for his money.
+He comented that his mech was over heating very fast and that he
+could not susstain the same rate of fire. Jasek exspresed intrest in
+purchasing 2 AS Lao Hu for him and Alexia Wolf.
+My father also was
+amazed at how easlly he dissabled the templar with little
+understanding of what tactics to use.
+AS Lao Hu
+calculated cost- 20,433,200 C-bills
+Technology Base: - Inner Sphere - Level 3
+Equipment Mass
+Internal Structure: 10
+Engine: 300 Light 14.25
+Walking MP: 3
+Running MP: 5
+Jumping MP: 0
+Heat Sinks: 15(30) - Compact (2) 15
+Gyro: - Extra-Light 1.5
+Cockpit: - Small 2
+Armor Factor: 307 - Ferro-Fibrous 17.13
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 31 47
+Center Torso(rear) 15
+R/L Torso 21 32
+R/L Torso(rear) 10
+R/L Arm 17 34
+R/L Leg 21 42
+Weapons and Ammo Location Critical Tonnage
+Coolant Pod LA 1 1
+ER Large Laser LA 2 5
+ER PPC LA 3 7
+Medium Laser LA 1 1
+Coolant Pod LT 1 1
+LB 10-X AC Ammo - Slug LT 2 2
+LRM 10 Ammo - Artemis IV LT 2 2
+CASE LT 1 0.5
+Coolant Pod RT 1 1
+LRM 10 RT 2 5
+Artemis IV RT 1 1
+LB 10-X AC RA 6 11
+Medium Laser RA 1 1
+ER Medium Laser H 1 1
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Mr. Ghost Bear |
+0 |
+6/24/2006 |
+|
+This is definately a mean bombardment mech. It lacks enough back up weapons for my taste, but A) It should have lancemates for that, and B) the Thunderhawk, the most feared mech of a similar role to your mech has similar problems, so good job. |
+Ice Hellion |
+0 |
+5/31/2006 |
+6/6/2006 |
+More firepower, more protection (with the CASE), more costly and a bit heavier than the Lao Hu.
+It is hard to decide which one to use but your strange choices for secondary weapons (SSRM-2, LRM-5 and MG) all of them with plenty ammo and the somehow lesser caliber of most of your weapons would mean that you would have to fight more to take the same opponent down. This is why I would prefer the original Lao Hu.
+Interesting approach.
+* Update *
+It seems you are a bit lighter than you should be.
+Nice change in the weapons but I dislike the lvl 3 approach (although this is just a personal thing).
+Nice setting of weapons.
+|
+|

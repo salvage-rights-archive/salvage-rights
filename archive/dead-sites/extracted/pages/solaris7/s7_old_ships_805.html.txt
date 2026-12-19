@@ -1,0 +1,467 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=805
+WAYBACK CAPTURE: 20010521074422
+FILE: pages/solaris7/s7_old_ships_805.html
+TITLE: Sheffield-class Destroyer Class Warship
+
+|
+Sheffield-class Destroyer Class Warship |
+|
+Basic Information |
+Designer: |
+e-mail-removed |
+Tech: |
+Star League |
+Introduced: |
+N/A |
+Mass: |
+550,000 tons |
+Length: |
+510 meters |
+Width: |
+--- meters |
+Height: |
+--- meters |
+Sail Diameter: |
+550 meters |
+Fuel: |
+15,000 tons tons |
+Tons/Burn-day: |
+39.52 |
+Safe Thrust: |
+5 |
+Maximum Thrust: |
+8 |
+Sail Integrity: |
+3 |
+KF Drive Integrity: |
+12 |
+Heat Sinks: |
+2420 |
+Structural Integrity: |
+60 |
+Dropship Capacity: |
+2 |
+Grav Deck: |
+3 |
+Escape Pods: |
+50 |
+Life Boats: |
+50 |
+Crew: |
+300+ |
+Armor |
+Fore: |
+1020 |
+Fore-Sides: |
+960 |
+Aft-Sides: |
+900 |
+Aft: |
+900 |
+|
+Cargo: 22,949.5 tons |
+Bay 1: |
+Fighters
+(18)
+|
+6 Door(s) |
+Bay 2: |
+Small Craft
+(2)
+|
+2 Door(s) |
+Bay 3: |
+Marines
+(112)
+|
+0 Door(s) |
+|
+|
+Weapons |
+Range Values |
+Qty |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+2 |
+Nose |
+NPPC |
+225 |
+150 |
+150 |
+150 |
+150 |
+- |
+4 |
+Nose |
+NL |
+70 |
+45 |
+45 |
+45 |
+45 |
+- |
+5 |
+Nose |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+5 |
+Nose |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+4 |
+Nose |
+Pulse |
+10 |
+9 |
+9 |
+- |
+- |
+- |
+6 |
+FL |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+5 |
+FL |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+5 |
+FL |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+4 |
+FL |
+Pulse |
+4 |
+6 |
+- |
+- |
+- |
+- |
+4 |
+FL |
+Pulse |
+4 |
+6 |
+- |
+- |
+- |
+- |
+6 |
+FR |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+5 |
+FR |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+5 |
+FR |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+4 |
+LBS |
+NL |
+70 |
+45 |
+45 |
+45 |
+45 |
+- |
+5 |
+LBS |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+5 |
+LBS |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+6 |
+LBS |
+Pulse |
+10 |
+9 |
+9 |
+- |
+- |
+- |
+4 |
+RBS |
+NL |
+70 |
+45 |
+45 |
+45 |
+45 |
+- |
+5 |
+RBS |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+5 |
+RBS |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+6 |
+RBS |
+Pulse |
+10 |
+9 |
+9 |
+- |
+- |
+- |
+2 |
+AL |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+2 |
+AL |
+NL |
+70 |
+45 |
+45 |
+45 |
+45 |
+- |
+5 |
+AL |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+5 |
+AL |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+6 |
+AL |
+Pulse |
+4 |
+6 |
+- |
+- |
+- |
+- |
+2 |
+AR |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+2 |
+AR |
+NL |
+70 |
+45 |
+45 |
+45 |
+45 |
+- |
+5 |
+AR |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+5 |
+AR |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+6 |
+AR |
+Pulse |
+4 |
+6 |
+- |
+- |
+- |
+- |
+2 |
+Aft |
+NPPC |
+135 |
+90 |
+90 |
+90 |
+90 |
+- |
+4 |
+Aft |
+NL |
+70 |
+45 |
+45 |
+45 |
+45 |
+- |
+5 |
+Aft |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+5 |
+Aft |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+4 |
+Aft |
+Pulse |
+10 |
+9 |
+9 |
+- |
+- |
+- |
+Armament |
+2 Heavy Naval PPCs
+2 Medium Naval PPCs
+16 NL/55 Naval Lasers
+20 NL/45 Naval Lasers
+40 ER Large Lasers
+40 ER PPCs
+20 Large Pulse Lasers
+20 Medium Pulse Lasers
+|
+|
+Notes |
+AT2 Design. Includes Lithium-Fusion
+Battery and 660 tons of Ferro-Carbide
+Armor. All values given in standard
+scale. Weapons listed by firing arc,
+not firing bay. Values listed are for
+a single weapon.
+|
+History |
+The Sheffield-class Destroyer is the
+latest design to roll off the ever-busy
+Norfolk Naval Designs drawing boards.
+The Sheffield-class was originally
+intended to be a general-purpose
+destroyer. However, with the fuel and
+cargo capacity, the Sheffield-class
+would make an ideal patrol or raiding
+vessel. Like with 'mech design in
+which raiding 'mechs are given all
+energy armaments, the same is true for
+the Sheffield. Two heavy Naval
+Particle Projections are fixed into the
+nose arc, while two medium Naval
+Particle Projection Cannons are fixed
+in the aft arc. Numerous Class 55 and
+Class 45 Naval Lasers are spread around
+the ship. Extended Range Large Lasers
+and Particle Projection Cannons, with
+Large and Medium Pulse Lasers provides
+defense against small craft, such as
+fighters. The Sheffield-class carries
+its own aero-regiment of eighteen
+fighters, and a pair of small craft. A
+marine company is also stationed
+onboard. Like other NND designs, the
+Sheffield-class boasts a Lithium-Fusion
+Battery, and has above-average crew
+comfort. |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |

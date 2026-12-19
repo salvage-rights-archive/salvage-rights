@@ -1,0 +1,509 @@
+SOURCE: http://solaris7.com:80/armory/armoryinfo.asp?ID=1120
+WAYBACK CAPTURE: 20010519104006
+FILE: pages/solaris7/s7_armory_old_1120.html
+TITLE: Ground Zone, Ltd.
+
+|
+|
+|
+|
+Ground Zone, Ltd. |
+President:
+User J.M. (2)
+Location:
+Solaris
+Opened:
+5/20/2000
+|
+|
+Then
+Ground Zone, Ltd., located on the planet Solaris VII, is a small time company, who
+mainly deals with mercenaries and other private armies. They will
+occassionally strike a deal with the Periphery, but their location
+makes such transactions few. Ground Zone, Ltd. specializes in custom
+designed equipment('Mechs, Vehicles, Aerospace Fighters, etc...).
+They also handle repair work, refitting, upgrading, and modifying.
+When not working on a current contract, Ground Zone, Ltd. acts as a
+huge Think Tank. Ground Zone, Ltd. designers come up with numerous
+designs and upgrade packages, creating a few select prototypes.
+Ground Zone, Ltd. will then license its designs out to other
+companies, who have the capacity for large-scale manufacturing.
+Ground Zone, Ltd. Techs are the Academy Drop-outs, those who are bright but have little use for structured organizations, and are versed in Clan 'mechs and technology.
+They obtained salvaged 'mechs and weapons from the Mercenary Command
+known as Black Magic, and Ground Zone, Ltd.'s own "Salvage" Teams.
+Both conduct raids into Clan-held territory to obtain the ClanTech.
+Ground Zone, Ltd. Technicians are masters at reverse engineering
+technology. So far, they have yet to attempt and reverse any ClanTech
+Systems, instead concentrating on Inner Sphere Tech. Most of Ground
+Zone, Ltd. 'mech designs mount enough heat sinks to cope with all the
+heat generated. This makes cockpit temperatures much tolerable, and
+the risk of overheating virtually nonexistant.
+Now
+Ground Zone, Ltd. has revamped themselves, in hopes of becoming more
+successful. They are still a "Think Tank" Company, but they have
+turned themselves to the design of vehicles. Aerospace Fighters they
+have decided to not even mess with. Ground Zone, Ltd. may design some
+BattleMechs, though they will tend to either be specialized or general,
+cheap 'mechs. Ground Zone, Ltd. also plans to do a lot of customizing
+and modifying work on BattleMechs. Ground Zone, Ltd. Technicians have
+studied hard with the Mercenary command known as Black Magic, and have
+become quite proficent with ClanTech. Ground Zone, Ltd. has created a
+small raiding unit, for raids into Clan territory for Clan equipment.
+They have the ability to produce vehicles in limited numbers, and no
+more then a Lance of four BattleMechs at any single time. Computer
+simulation is used a lot to test a design. Like before, if a design
+appears to have merit, a prototype may be constructed.
+Ground Zone, Ltd. acknowledges that many if not all of their designs lack certain attributes, that they have too narrow a role, or cannot operate independantly. However, Ground Zone, Ltd. creates its designs to work in teams with other Ground Zone, Ltd. designs(i.e. the ADA Platforms).
+Today
+Ground Zone, Ltd., while a successful "Think tank" company, was on the verge of becoming bankrupt. While they had several well liked designs, they were not getting the publicity they deserved. What hurt the small company even more was their lack of manufacturering facilities. The company was just about to shut its doors when they were approached by User P.B., President & CEO of ACME Aerospace Industries. For a few years now, Ground Zone, Ltd. had been receiving royalties on the Goliath Heavy Fighter design, which was originally designed by Ground Zone, Ltd. and purchased by ACME Aerospace Industries. User P.B., hearing of their predicament, decided to step in and offer his assistance. He invested heavily in the small company, bringing their equipment up to standards, and starting up four 'mech construction and six vehicle construction lines. In return, User P.B. will receive some 'mechs, and have a say in any major company decisions. Construction of the production lines is expected to begin within the year, and will take approximately two years to complete. Ground Zone, Ltd. will remain now and forever a "Think Tank" Armory, but they now have the ability to produce their successful designs.
+|
+|
+BattleMechs - NEW |
+BattleMech Name |
+Tons |
+Files |
+Review? |
+|
+Cuckaburro CBO-1A |
+25T |
+bmi |
+|
+Osprey OPY-1 |
+25T |
+bmi |
+|
+Ojos OJ-1 |
+30T |
+|
+3 |
+Jasper JSP-1 |
+35T |
+bmi |
+|
+Magpie MGP-1A |
+35T |
+bmi |
+|
+Otomat OMT-1 |
+35T |
+bmi |
+|
+Cherub CHB-1 |
+35T |
+bmi |
+4 |
+Cherub CHB-2 |
+35T |
+bmi |
+3 |
+Cherub CHB-3 |
+35T |
+bmi |
+|
+Cherub CHB-4 |
+35T |
+bmi |
+|
+Leopard LPD-1A |
+40T |
+bmi |
+|
+Cougar CGR-1 |
+40T |
+bmi |
+|
+Jackal JCK-1A |
+40T |
+bmi |
+4 |
+Cougar OmniMech CGR-2 |
+40T |
+bmi |
+|
+Marksman MK1 |
+45T |
+bmi |
+4 |
+Militiaman MIL-1A |
+45T |
+bmi |
+|
+SuburbanMech SUM-2 |
+55T |
+bmi |
+4 |
+Marksman MK2 |
+55T |
+bmi |
+|
+Petrolus PT-1 |
+65T |
+bmi |
+4 |
+Stormtrooper STM-1 |
+85T |
+bmi |
+4 |
+Asroc ASC-1 |
+85T |
+bmi |
+|
+Talos TLS-1 |
+100T |
+bmi |
+|
+Shock Trooper ST-2 |
+100T |
+bmi |
+2 |
+Hammer I |
+100T |
+bmi |
+3 |
+Shock Trooper OmniMech A-ST-2-P |
+100T |
+dbm |
+5 |
+Polaris Fire Support Mech PLS-1 |
+100T |
+bmi |
+4 |
+|
+BattleMechs - OLD |
+BattleMech Name |
+Tons |
+Files |
+Review? |
+|
+Probe P1 |
+20T |
+bmi |
+2 |
+Runner RNR-1 |
+25T |
+bmi |
+3 |
+Ant ANT-1 |
+25T |
+bmi |
+4 |
+Gnome GNM-1A |
+30T |
+bmi |
+3 |
+Comanche CCH-1A |
+35T |
+bmi |
+3 |
+Tredegar TGR-1A |
+55T |
+bmi |
+4 |
+Primal Rage RG-2A |
+100T |
+bmi |
+4 |
+Behemoth  IS |
+100T |
+bmi |
+4 |
+|
+Vehicles |
+Vehicle Name |
+Version |
+Tons |
+Review? |
+|
+Little Jane |
+M2 |
+10T |
+|
+M6 Tracked Assault Tank |
+A1 |
+10T |
+|
+Mole Hunter |
+M1 |
+10T |
+|
+Mole Hunter |
+M1A2 |
+10T |
+5 |
+M5 Assault Hovercraft |
+A1 |
+15T |
+5 |
+Little Billy |
+M1 |
+15T |
+|
+FireCobra |
+AH6A |
+20T |
+|
+Infantry Support Vehicle |
+M6 |
+20T |
+|
+Piranha-class SubFighter |
+A1 |
+20T |
+4 |
+Light AA Gun |
+Charlie |
+25T |
+|
+Dragoon Recon Vehicle |
+M1 |
+25T |
+2 |
+Light AA Gun |
+Bravo |
+30T |
+|
+Light AA Gun |
+Echo |
+30T |
+|
+Longbow VTOL |
+AH-82 |
+30T |
+3 |
+Havok |
+AH54C |
+30T |
+3 |
+Light AA Gun |
+Alpha |
+35T |
+3 |
+Light AA Gun |
+Delta |
+35T |
+|
+M1 Air Defense Artillery Unit |
+A1 |
+35T |
+4 |
+M9 Infantry Fighting Vehicle |
+A1 |
+35T |
+4 |
+Light LRM Carrier |
+M1H |
+35T |
+|
+Light AA Gun |
+Foxtrot |
+40T |
+|
+SP Artillery |
+M100 |
+45T |
+3 |
+Infantry Support Vehicle |
+M3 |
+45T |
+4 |
+Bradley Infantry Fighting Vehicle |
+M2 |
+45T |
+|
+Self Propelled Artillery |
+M101 |
+45T |
+|
+M3 Air Defense Artillery Unit |
+A1 |
+45T |
+|
+M6 Air Defense Artillery Unit |
+A1 |
+45T |
+|
+M44 Barrel Light Tank |
+A1 |
+45T |
+|
+M8 Urban Tracked Tank |
+A1 |
+45T |
+|
+M7 Hover Tank |
+A2 |
+45T |
+|
+M11 Hover Tank |
+A1 |
+45T |
+|
+AA Controller Van |
+Model 1 |
+50T |
+|
+Rhino Tank |
+M22A1 |
+50T |
+|
+M13 Air Defense Artillery Unit |
+A1 |
+50T |
+3 |
+Self Propelled Artillery |
+M102 |
+50T |
+|
+Self Propelled Artillery |
+M103 |
+50T |
+5 |
+M5 Air Defense Artillery Unit |
+A1 |
+55T |
+|
+M7 Urban Infantry Support Tank |
+A1 |
+55T |
+4 |
+M4 Urban Tracked Tank |
+A1 |
+55T |
+5 |
+M2 Air Defense Artillery Unit |
+A1 |
+60T |
+|
+ADA Controller Van |
+M3063 |
+65T |
+5 |
+M4 Air Defense Artillery Unit |
+A1 |
+80T |
+4 |
+M55 Barrel Tank |
+A1 |
+85T |
+4 |
+M7 Air Defense Artillery Unit |
+A1 |
+85T |
+4 |
+M88 Barrel Heavy Tank |
+A1 |
+100T |
+3 |
+|
+Warrior Reviews |
+Post Review |
+|
+User A.T. (3)
+5/17/2001 4:25:36 PM |
+Rating 5
+|
+|
+How you miss a five on this company is beyond me, and I
+hope mine brings you up to par. This armory is definetly
+up there with the best, MadDragon, that Urbie armory, Zulu
+Manufacturing (and if I may be so bold, my own BBI).
+The best part isn't the 'mechs- hell 'mechs shouldn't even
+exist- its all that self propelled arty you have! I've
+curse FASA for year for not making more vehicles of that
+sort. IMHO- EVERY WORLD would produce at least twenty or
+designs, if not far more, just for their own garrisons.
+House units, hell a House unit should be impossible to
+defeat (hence the trench warfare of the Succession Wars and
+the "Cold War" of our own time).
+I am, and shall
+remain,
+User A.T. (3)
+President & CEO
+Bucket of Blood Industries/
+Wing Fu Technologies
+|
+|
+|
+Vincent
+2/1/2001 6:41:21 AM |
+Rating 5
+|
+|
+This is by far the second-best(behind Jackal Ind. :))
+factory/think tank in the inner sphere. Makes me wonder how
+it is you got less than a 5. |
+|
+|
+Doc
+1/12/2001 10:20:19 AM |
+|
+|
+It has been brought to my attention that my 6/9 Hovercraft
+are illegal for they do not have the 20% minimum of total
+mass engine weight. And he is correct. The affected
+designs are as follows: M4 Urban Infantry Support Tank, M7
+Urban Hovertank, and M8A1 Urban Support Tank. |
+|
+|
+Mutsunokami
+1/12/2001 8:50:13 AM |
+Rating 4
+|
+|
+I like your vehicles. I only looked at a couple 'Mechs, but
+what I really judge an armory by is the vehicle designs it
+has. Oh, and you gave me an idea for some artillery
+vehicles. Thanks. |
+|
+|
+Mutsunokami
+1/12/2001 8:49:26 AM |
+Rating 4
+|
+|
+I like your vehicles. I only looked at a couple 'Mechs, but
+what I really judge an armory by is the vehicle designs it
+has. Oh, and you gave me an idea for some artillery
+vehicles. Thanks. |
+|
+|
+Thunder
+1/12/2001 7:50:02 AM |
+Rating 5
+|
+|
+You almost make me want to go out and make every variant I
+can think of for several of my omni units. The number of
+designs is stagering. Especially for a small company that
+deals with mercs most of the time. |
+|
+|
+Zach
+1/6/2001 1:18:53 PM |
+Rating 3
+|
+|
+Keep working...This is not your area! You are much better
+at Fighters! |
+|
+|
+Doc
+12/12/2000 1:13:36 PM |
+|
+|
+Ok, about the Light AA Guns....while technically they're
+vehicles, they're more just self-propelled. Think of them
+more as towed AA Guns then something like the Partisan. |
+|
+|
+Doc
+6/9/2000 10:32:57 PM |
+|
+|
+I really want this to be a good company, so I'm open to
+suggestions on how to make it better. |
+|
+|
+|
+Overall Rating
+4   |

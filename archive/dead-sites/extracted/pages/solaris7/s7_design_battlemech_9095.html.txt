@@ -1,0 +1,206 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9095
+WAYBACK CAPTURE: 20071011033613
+FILE: pages/solaris7/s7_design_battlemech_9095.html
+TITLE: Stingray STR-1GE
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9095
+FRIDAY, OCTOBER 05, 2007
+UPDATE: 10/5/2007
+27 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9095]
+|
+Stingray STR-1GE |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+20 Tons |
+Designer: |
+Cowboy |
+Armory: |
+Garrett-Ericson |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE APRIL 6, 3036 |
+** FOR MI2 USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 120 |
+2T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+6 MP |
+Run: |
+9 [12] MP |
+Jump: |
+6 MP |
+Standard Heat Sinks: |
+10  |
+0T |
+|
+4 in Engine |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+2 |
+4.5 |
+Head |
+3 |
+9 |
+Center Torso |
+6 |
+9/3 |
+L/R Torso |
+5 |
+8/2 |
+L/R Arm |
+3 |
+6 |
+L/R Leg |
+4 |
+8 |
+|
+|
+Standard |
+Battle Value: |
+297 |
+|
+C-Bill Cost: |
+2,331,840 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Small Laser |
+LA |
+1 |
+0.5 |
+1 |
+Machine Gun |
+LA |
+1 |
+0.5 |
+1 |
+Ammo (Machine Gun) 100 |
+LT |
+1 |
+0.5 |
+3 |
+Jump Jets |
+LT |
+3 |
+1.5 |
+2 |
+Heat Sink |
+LL |
+2 |
+2 |
+2 |
+Heat Sink |
+CT |
+2 |
+2 |
+3 |
+Jump Jets |
+RT |
+3 |
+1.5 |
+1 |
+MASC |
+RT |
+1 |
+1 |
+2 |
+Heat Sink |
+RL |
+2 |
+2 |
+1 |
+Small Laser |
+RA |
+1 |
+0.5 |
+1 |
+Machine Gun |
+RA |
+1 |
+0.5 |
+|
+Totals |
+|
+18 |
+6.5 |
+Overview: |
+****Note: Even though this battlemech is listed as a 3050 mech, the actual design year was 3036. Please take this into account when reviewing this battlemech. Thankyou!*****
+Molded during a time when the innersphere lacked really fast reconasaince battlemechs, the STR-1GE Stingray was designed specificaly to fill that role. While much of the lostech we now embelish in wasn't around in the mid 30's this battlemech does host several of the newer features lost starleague cache's allowed Garrett-Ericson to aqquire.
+The designers chose first to install the risky extra light engine, figuring that if the mech were ever forced to stand and fight the it was dead anyway, due to the extreme lack of armor that a mech of this size can carry . Fool hardy maybe but the designers of Garrett-Ericson design team chose increased speed over the risk the engine might shut down, or even worse explode.
+The incorporation of myomer acceleration system circuitry alllows this mech to reach a blazing top speed, that should give it a quick exit from any battlefield encounters. We do however stress that this design was never meant to be a stand up a fight design. It was meant to focus on speed, grab enemy locations, and report back to base so the more venerable heavy and medium weight designs could have a heads up on Enemy units.
+|
+Capabilities: |
+Boasting only a minute ammount of firepower, the Stingray was never meant to be a front line, destruction type mech. The choice to go with Small lasers was for pure asthetic reasons, the machine guns give this mech a bit of a bite against infantry, and the twin small lasers give it atleast a bit of a sting against other battlemechs.
+The design's main feature is it's movement, which allows it to gain los on a target, and then head back to where larger units lay in wait, give them a briefing of what they may have coming up, and hopefully give them a bit of a tactical advantage in the field.
+|
+Configuration / Variants: |
+There are several known variants of the Stingray still in use today, the most noted replaces the machine guns and the ton of armor with three more small lasers, while this does increase a bit of the heat the mech can dissipate, it does add a bit more of a sting to the mech, as well as making it less reliant on ammunition fill up, and taking away the huge risk of ammunition explosion in the left Torso.
+One modern variation of this battlemech replaces all the mechs main weapons with the new ER version of the same weight, which gives the mech a bit more of a bite at a bit of a longer range. This modification also allows for the addition of double heat sink technology which was not available at the time of this battlemechs production.
+|
+Battle History: |
+Seen primarily used in the war of 3039 the Most noted battle history of the Stingray was on the planet Quentin where the AFFS, fought daringly to keep the advancement of Draconis combine mechs from overtaking the planet. It was all for loss but in the battle of Titan forge in the El minoro polar region of the world, the Stingray was instrumental in handing the AFFS one of the few victories it had on the planet.
+First Leftenant Micheal Rourke would lead a lance of light mechs out on a recon patrol, hoping to gain advanced insight into enemy units, and although 3 of the 4 mechs in his lance, would be gone by the end of the day, one Stingray made it back to the hidden Fed.Suns units to report on the locations of several key troop movements, which gave the ultimate advantage, at least for that battle, to the AFFS.
+Although the planet was eventually lost to the Draconis combine, the battle of Titan forge still stings the throat of most Draconis combine mechwarriors who fought there.
+|
+Deployment: |
+Deployed in 3035 around the border of the Federated Suns and the Draconis combine very few of these battlemechs survived to see the clan invasion. What few did survive were pulled off the field almost immediately and replaced with the newly designed Stealth, which gave the Davion forces not only a decided tactical advantage, but also a heavier mech to do it with.
+Sadly very few of the STR-1GE's still exsist in service today, however some have been spotted in random mercenary units, and even a few have stuck around in the poorer areas of the innersphere. One sad occasion is noted where an STR-1GE was marked as a city defender, on a world where random attacks by upstart citizens caused the capital city some distress.
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+LostInSpace |
+4 |
+10/10/2007 |
+|
+Nice bit of fluff. I'd second Ice Hellion's suggestion, but I'd remove an SL and an MG to get the medium. Even with the XL, it's fairly cheap, too. |
+Ice Hellion |
+0 |
+10/6/2007 |
+10/6/2007 |
+Interesting concept: a 3039 'Mech with few advanced pieces of technology.
+I checked War of 3039 and XL engines or MASC were not available. I know you found the technical specifications for them in a Star League Cache but I doubt that anyone in the Inner Sphere at that time (except ComStar or the Wolf's Dragoons) would be able to manufacture such advanced tech.
+The only drawback of that 'Mech is its lack of firepower: you should exchange the MG for a Medium Laser.
+This would give it more firepower while allowing it to perform long missions.
+Interesting idea. |
+|

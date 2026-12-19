@@ -1,0 +1,55 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=73
+WAYBACK CAPTURE: 20000613030404
+FILE: pages/solaris7/s7_old_ships_73.html
+TITLE: Scout Class Jumpship
+
+Scout Class Jumpship
+Designer: e-mail-removed
+Tech: Standard
+Introduced: 2712
+Mass: 90,000 tons
+Length: 273 meters
+Width: N/A meters
+Height: N/A meters
+Sail Diameter: 890 meters
+Fuel: 46 (184) tons
+Tons/Burn-day: 9.77
+Safe Thrust: 0.2G
+Maximum Thrust:
+Sail Integrity: 3
+KF Drive Integrity: 3
+Heat Sinks: 158
+Structural Integrity: 1
+Armor
+Fore: 6
+Fore-Sides: 6
+Aft-Sides: 5
+Aft: 4
+No Weapons
+Cargo: 26 tons
+Bay 1:
+Cargo
+()
+1
+Door(s)
+Bay 2:
+Small Craft
+(1)
+1 Door(s)
+Bay 3:
+Cargo
+()
+1 Door(s)
+Dropship Capacity: 1
+Grav Deck: None
+Escape Pods: 4
+Life Boats: 0
+Crew: 18
+Armament
+None.
+Notes: The Scout also serves with the Clans.
+The small craft bay can only hold ships
+150 tons or less. The Scout can maneuver
+while carrying droppers of less than
+25,000 tons.
+History:

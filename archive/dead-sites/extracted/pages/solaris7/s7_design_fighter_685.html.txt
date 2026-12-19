@@ -1,0 +1,231 @@
+SOURCE: http://www.solaris7.com:80/TRO/Aerospace/FighterInfo.asp?ID=685
+WAYBACK CAPTURE: 20101125065647
+FILE: pages/solaris7/s7_design_fighter_685.html
+TITLE: Banshee ASF
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #685
+MONDAY, NOVEMBER 22, 2010
+59 DOWNLOADS
+[ http://www.solaris7.com/TRO/Aerospace/FighterInfo.asp?ID=685 ]
+Banshee ASF
+Level: Custom Level 1 / 3025
+Technology: Inner Sphere  Conventional
+Tonnage: 25 Tons
+Designer: master arminas
+Armory: Taurus Military Industries
+Banshee HMA (Heavy Metal Aero) File
+Faction Availability
+Class/Model/Name:    |
+Banshee |
+Tech: |
+Inner Sphere / 3025 |
+Vessel Type: |
+Aerospace Fighter |
+Rules: |
+Level 1, Custom design |
+|
+|
+Mass: |
+25 tons |
+Inner Sphere / 3025: |
+Concordat Light 25 |
+Length: |
+12 meters |
+Power Plant: |
+Nissan 200 Fusion |
+Safe Thrust: |
+10 |
+Maximum Thrust: |
+15 |
+Armor Type: |
+Renault Composites 72 Standard |
+Armament:
+2 Martin Gordan Rapier Medium Laser
+4 Martin Gordan Stiletto Small Laser
+Manufacturer:    Chandler Shipwrights
+Location:    Samantha
+Communications System:    Wintershaven Comm AEGIS III
+Targeting & Tracking System: Bell & Sun Phalanx Silver
+Overview:
+The third and final of the newly designed Taurian aerospace fighters is the 25-ton Banshee class fighter interceptor.   Although the Banshee has received some criticism for a lower than anticipated thrust rating, this crafts heavy firepower and fairly substantial armor protection have won over many Taurian Aerospace Corps pilots.
+Unlike the mid-weight Skyhawk and the heavy Havoc, the Banshee program featured only two entries:   the Chandler Shipwrights design which won the competition and a Nike Aerospace prototype from New Vandenberg designated the X-417.   With the extremely popular Sabre remaining in production in the Taurian factories, the majority of Taurian companies capable of building a comparable fighter found that their proposed designs could only match or marginally improve upon that ancient interceptor, and so they decided against spending precious time and valuable currency reserves to invest in new research and development.   This left only the two largest aerospace manufacturers in the Concordat (Chandler and Nike) to participate in the competition.
+Both of the submitted fighters featured a lower thrust than the Sabre, but where Chandler kept the base chassis light-weight and inexpensive, Nike opted to offer the TAC a 35-ton design that incorporated even heavier firepower and slightly greater armor protection.   Even though a majority of the Procurement Board viewed the X-417 and its superior weaponry as the better design, the test pilots favored the handling characteristics of the Chandler prototypes.   In the end, the less-expensive and lighter-weight Chandler frame was awarded the contract by only a two vote margin by members of the Board.
+Nike challenged the Board's decision with the Concordat Courts in 2993, tieing the entire Banshee program into legal knots for the next six years.   In 2999, the Courts ruled in favor of the original decision by the Procurement Board, citing that Nike could show no undue influence or bias of the individuals sitting on the Board for the Chandler design versus the X-417.   A final appeal to the Protector was declined only three weeks later; full-scale production of the Chandler Banshee began within days of the final ruling.   In early spring of 3000, the first production models of the Banshee finally entered service.
+Capabilities:
+The Banshee is based on a 25-ton frame that is quite similar to that of the locally produced Sabre class light interceptor.   The primarily difference between the two designs is the use of a smaller Nissan 200-rate fusion power plant in the Banshee, versus the VOX 225-rate plant aboard the Sabre.   The use of this lighter and less powerful drive reduced the thrust output of the Banshee to a maximum of 7.5-g's (versus the 8.5-g's of the Sabre) and a safe thrust of 5-g's (compared to 5.5-g's).   The lighter engine allowed Chandler engineers to include slightly greater armor protection than the Sabre and also increase effective firepower by more than 46%.
+Much like the ancient Sabre, the Banshee is a very clean and aerodynamic design, with smooth lines and gracefully swept wings.   Unlike the older interceptor, Chandler incorporated a single tail-fin between the engine exhaust vents; this tail gives the Banshee a greater degree of maneuverability and control within an atmosphere, yet does not radically increase the fighters surface area.   Another addition that increased handling was a pair of canards extending from beneath the nose.
+Chandler included four-and-a-half tons of Renault Composites 72 armor in the Banshee design, slightly more than that carried by the Sabre.   While not the heaviest protective scheme mounted on a light aerospace fighter, the Board considered it adequete for the fighters designed purpose as an interceptor and light strike fighter.   Hewing to traditional Taurian armoring practices, the nose and wings feature an equal amount of plating and can absorb the damage from a single Class 20 autocannon hit.   The rear is noticeably weaker, with only 60% the protection of the remainder of the craft.
+The Banshee's armament was also a matter of controversy during the long drawn-out court battles on Taurus.   Chandler designers opted for a mixed battery of Martin Gordan lasers:   two Rapier mediums and four Stiletto smalls.   Nike argued that by using the lighter and less capable Stilettos, Chandler had decreased the effective range of engagement; however, testimony by experienced TAC pilots showed that in reality both weapons had a similar range in actual combat.   Tests further showed that the addition of multiple smaller lasers increased the Banshee's total firepower over the Sabre by nearly half.   Taurian pilots were also appreciative that the weapons mix meant that Chandler could forgo mounting additional cooling equipment and heat sinks, as the integral units within the power plant and drive could easily handle the burden of an alpha-strike.
+Two of the Stilettos were placed in the root of both the left and right wings, while the remaining small lasers and both Rapiers were concentrated in the nose.   This configuration gives the pilot assigned to a Banshee a greater degree of latitude in his angle of attack than that enjoyed by the Sabre.   Even if a Banshee pilot cannot line up his shot perfectly, he loses at most a single small laser--the remainder of his weapons should be able to bear on the target without difficulty.
+This all-laser armament also makes the Banshee a fearsome ground attack fighter during strafing runs in support of TDF operations on the surface of planet.   Augmenting the strafing capabilites of this fighter is the ability to carry external ordnance on five hardpoints with only a minor loss in thrust.   With the throttle full to the stops, a bomb-laden Banshee can still scream by at a full 7-g's of acceleration and release five tons of ordance onto the battlefield.
+The Banshee shares many of the same cockpit controls and features as the heavier Skyhawk (also produced by Chandler) as well as the impressive visibility offered by the cockpit canopy set high on the back of the little fighter.   As with the majority of Taurian war-machines, there are few of the bells-and-whistles commonly found on Inner Sphere designs.   Installed electronics and equipment are fairly austere in nature, and lack many ultra-modern (and hard to repair) components.   Instead, Chandler decided to follow the lead of the TDF with their new Project 3000 BattleMechs and replaced many of the multi-function displays and digital components with old-style gauges and analog systems.   This decision has resulted in formations outfitted with the Banshee having an extraordinary readiness rate of 97.4%--the highest in known space among any aerospace or conventional fighter.
+Overall, the Banshee is a welcome addition to the Taurian Aerospace Corps, seeing duty as a recon craft, interceptor, light strike fighter, and light fighter-bomber.   Often operating in conjunction with the still quite common and well respected Sabres, this new fighter can meet both the defensive and offensive needs of the Taurian Concordat for the forseeable future.
+Variants:
+At the time of publication of this TRO, there have been no confirmed reports on any production variant of the basic Banshee frame.   There is, however, a rumor which suggests Chandler is working on a Banshee Mod B model which will replace the weaponry with a single nose-mounted Martin Gordan Lance large laser, acquiring the required tonnage by reducing armor protection.   If the rumor is true, this variant Banshee will be able to engage targets at ranges far beyond that of many existing light fighters.   Chandler has so far denied this allegation.
+Deployment
+Banshees are assigned in divisions of four fighters, often operating in the conjunction with a division of Sabres.   Production of this new fighter craft cannot keep up with the demands of the TAC, TDF, and TCN, as all branches of the Concordat military structure desperately want to incorporate the vessel within their own units.   In spite of this, several dozen Banshees have been exported to the Outworlds Alliance in exchange for the services of some of their finest pilots as instructors at various Flight Academies across the Concordat.   The Alliance Air Arm has readily integrated the Banshee into their own military and have requested permission to build their own at the factories on Alpheratz.   Although no official word from the Protector on the subject has been released to Concordat media, several represenatives from Chandler Shipwrights are currently en route to the Outworlds capital aboard a civilian merchant vessel.
+Class/Model/Name: |
+Banshee |
+Mass: |
+25 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+200 Fusion |
+8.50 |
+Engine Shielding: |
+|
+.00 |
+Structural Integrity: |
+10 |
+.00 |
+Safe Thrust: |
+10 |
+|
+Maximum Thrust: |
+15 |
+|
+Heat Sinks: |
+10 Single |
+.00 |
+Fuel: |
+|
+5.00 |
+Cockpit & Attitude Thrusters: |
+|
+3.00 |
+Armor Factor: |
+72 Standard |
+4.50 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Nose: |
+|
+20 |
+|
+|
+|
+|
+|
+Left / Right Wings: |
+|
+20 / 20 |
+|
+|
+|
+|
+|
+Aft: |
+|
+12 |
+|
+|
+|
+|
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+1 Medium Laser |
+Nose |
+5 |
+-- |
+-- |
+-- |
+3 |
+1.00 |
+1 Medium Laser |
+Nose |
+5 |
+-- |
+-- |
+-- |
+3 |
+1.00 |
+1 Small Laser |
+Nose |
+3 |
+-- |
+-- |
+-- |
+1 |
+0.50 |
+1 Small Laser |
+Nose |
+3 |
+-- |
+-- |
+-- |
+1 |
+0.50 |
+1 Small Laser |
+LW |
+3 |
+-- |
+-- |
+-- |
+1 |
+0.50 |
+1 Small Laser |
+RW |
+3 |
+-- |
+-- |
+-- |
+1 |
+0.50 |
+TOTALS: |
+|
+|
+|
+|
+|
+10 |
+25.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+1,518,281 C-Bills |
+Battle Value: |
+549 |
+Cost per BV: |
+2,765.54 |
+Weapon Value: |
+779 (Ratio = 1.42) |
+Damage Factors:     |
+SRDmg = 20; MRDmg = 0; LRDmg = 0; ERDmg = 0 |
+BattleForce2: |
+MP: 10N,    Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 2/-/-,    Overheat: 0 |
+|
+Class: FL,    Point Value: 6 |
+AeroTech 2 Vessel Technical Readout

@@ -1,0 +1,226 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=447
+WAYBACK CAPTURE: 20050908070749
+FILE: pages/solaris7/s7_design_battlemech_447.html
+TITLE: Naginata C NG-11C
+
+Naginata C - NG-11C : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #447
+THURSDAY, MAY 08, 2003
+UPDATE: 10/30/2004
+193 DOWNLOADS
+Naginata C NG-11C |
+Level: |
+Custom Level 2 / 3058 |
+Technology: |
+Clan Biped |
+Tonnage: |
+95 Tons |
+Designer: |
+Cypher Himura |
+Armory: |
+Apharmd Industries |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE OCTOBER 23, 3057 |
+** FOR ISF USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 285 |
+16.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+C Double Heat Sinks: |
+18 [36] |
+8T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+C Ferro-Fibrous |
+Tons |
+9.5 |
+15.5 |
+Head |
+3 |
+9 |
+Center Torso |
+30 |
+50/10 |
+L/R Torso |
+20 |
+30/10 |
+L/R Arm |
+16 |
+32 |
+L/R Leg |
+20 |
+40 |
+|
+Standard |
+Battle Value: |
+2570 |
+|
+C-Bill Cost: |
+11,458,590 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C Double Heat Sink |
+LA |
+2 |
+1 |
+1 |
+C LRM-15 |
+LT |
+2 |
+3.5 |
+1 |
+C Artemis IV FCS |
+LT |
+1 |
+1 |
+3 |
+Ammo (LRM-15) 8 |
+LT |
+3 |
+3 |
+2 |
+C Medium Pulse Laser |
+LT |
+2 |
+4 |
+1 |
+C Targeting Computer |
+LT |
+4 |
+4 |
+1 |
+C ER PPC |
+CT |
+2 |
+6 |
+1 |
+C Medium Pulse Laser |
+H |
+1 |
+2 |
+1 |
+C LRM-15 |
+RT |
+2 |
+3.5 |
+1 |
+C Artemis IV FCS |
+RT |
+1 |
+1 |
+2 |
+Ammo (LRM-15) 8 |
+RT |
+2 |
+2 |
+2 |
+C Medium Pulse Laser |
+RT |
+2 |
+4 |
+2 |
+C Double Heat Sink |
+RT |
+4 |
+2 |
+1 |
+C LRM-15 |
+RA |
+2 |
+3.5 |
+1 |
+C Artemis IV FCS |
+RA |
+1 |
+1 |
+1 |
+Ammo (LRM-15) 8 |
+RA |
+1 |
+1 |
+2 |
+C Double Heat Sink |
+RA |
+4 |
+2 |
+1 |
+C Double Heat Sink |
+LL |
+2 |
+1 |
+1 |
+C Double Heat Sink |
+RL |
+2 |
+1 |
+|
+Totals |
+|
+47 |
+39.5 |
+|
+Overview: |
+The Naginata is well known for its excellent long range firepower and its C3 system. When Apharmd Industries secretly planned for upgrades for its defense forces, the Naginata was among those selected for the upgrade program. |
+Capabilities: |
+This so called improved version of the Naginata involves the stripping of weapons for clan grade versions and extra armor, at the expense of the expensive and heavy C3 master unit.
+With the C3 command computer gone, enough tonnage was spared to enhance the Naginata's standard armor to clan grade ferro fiberous armor, resulting in a well armored but slow machine. While the increase in tonnage is minimal, the increased amount of protection offered by the extra armor ranged from 25% for the leg, 28% for the arms and varying values for the torsos. With the additional bulk, designers were able to give the Naginata a more streamlined profile.
+Weaponry wise, not much has been changed. The 3 Coventry Star Fire LRM 15 racks were replaced by the lighter and more compact Type XV LRM racks. These LRM racks remain in the same location as the parent design, yet each of these locations have been equipped with CASE to improve chances of survivability. Special covers have been installed to hide the missile racks when not in use.
+The Lord's light 2 ER PPC was naturally replaced by a compact and lighter Clan Mk XVII ER PPC. Its new position was also something worth explaining about. By mounting it in the center torso meant that the loss of the arm wouldn't affect the combat performance of the machine, thus giving it a deadly weapon to fire with.
+With quite a fair bit of weight and space remaining, it was decided to include a battery of Kolibri Delta medium pulse lasers for infighting. Taking a page out of Lexatech's MR-V2 Cerberus, the designers chose to hide the pulse lasers and PPC behind fire doors. During non-combat situations, they are invisible. Yet during combat, the doors slide away and the lasers extend out in protected sections, for a better fire angle.
+Yet there was one more item left and that was a clan grade targetting computer. Mounting one of these systems meant that the PPC and pulse lasers could be fired with more accuracy and have a tighter grouping of fire.
+To dissipate the weapon heat output, some 18 double heatsinks were mounted there about to provide adequate cooling power. The test pilot, a Mariko van Houten, was informed that she could fire the 3 missile racks and the PPC at range. If the target got to close fighting, she was advised to fire all the energy weapons while moderating LRM fire. |
+Configuration / Variants: |
+Given the rarity of the availability of Clan tech, it is highly unlikely that Apharmd Ind will ever mass produce the machine. Hence there are no plans to manufacture or even create any variants at all. |
+Battle History: |
+So far, the sole prototype in existance is undergoing combat sim trials to evaluate its effectiveness in battle and all seems to be going rather well at the moment. |
+Deployment: |
+The Naginata only exists in the form of a computer file stored at the A.I. mainframe at this point in time. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Warhawk |
+0 |
+10/18/2003 |
+|
+Its a good design, but without the C3 Master system its almost not worth it. The Clan upgrade is rather nice and makes up almost for the lose of the C3 Master unit. |
+|

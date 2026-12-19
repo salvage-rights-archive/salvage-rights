@@ -1,0 +1,527 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=794
+WAYBACK CAPTURE: 20010521074315
+FILE: pages/solaris7/s7_old_ships_794.html
+TITLE: Colossus-class Battleship Class Warship
+
+|
+Colossus-class Battleship Class Warship |
+|
+Basic Information |
+Designer: |
+e-mail-removed |
+Tech: |
+Star League |
+Introduced: |
+N/A |
+Mass: |
+2,200,000 tons |
+Length: |
+2,130 meters |
+Width: |
+400 meters |
+Height: |
+100 meters |
+Sail Diameter: |
+2,500 meters |
+Fuel: |
+3,000 tons tons |
+Tons/Burn-day: |
+39.52 |
+Safe Thrust: |
+3 |
+Maximum Thrust: |
+5 |
+Sail Integrity: |
+7 |
+KF Drive Integrity: |
+42 |
+Heat Sinks: |
+5185 |
+Structural Integrity: |
+120 |
+Dropship Capacity: |
+4 |
+Grav Deck: |
+6 |
+Escape Pods: |
+300 |
+Life Boats: |
+300 |
+Crew: |
+700+ |
+Armor |
+Fore: |
+8120 |
+Fore-Sides: |
+9720 |
+Aft-Sides: |
+9720 |
+Aft: |
+6120 |
+|
+Cargo: 108,756 tons |
+Bay 1: |
+Fighters
+(18)
+|
+6 Door(s) |
+Bay 2: |
+Small Craft
+(4)
+|
+2 Door(s) |
+Bay 3: |
+Marines
+(448)
+|
+0 Door(s) |
+|
+|
+Weapons |
+Range Values |
+Qty |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+5 |
+Nose |
+AR10 |
+* |
+* |
+* |
+* |
+* |
+- |
+5 |
+Nose |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+6 |
+Nose |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+4 |
+Nose |
+NL |
+52 |
+35 |
+35 |
+35 |
+35 |
+- |
+5 |
+FL |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+4 |
+FL |
+NPPC |
+135 |
+90 |
+90 |
+90 |
+90 |
+- |
+1 |
+FL |
+NAC |
+135 |
+400 |
+400 |
+- |
+- |
+- |
+2 |
+FL |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+7 |
+FL |
+NL |
+52 |
+35 |
+35 |
+35 |
+35 |
+- |
+5 |
+FR |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+4 |
+FR |
+NPPC |
+135 |
+90 |
+90 |
+90 |
+90 |
+- |
+1 |
+FR |
+NAC |
+135 |
+400 |
+400 |
+- |
+- |
+- |
+2 |
+FR |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+7 |
+FR |
+NL |
+52 |
+35 |
+35 |
+35 |
+35 |
+- |
+5 |
+LBS |
+AR10 |
+* |
+* |
+* |
+* |
+* |
+- |
+5 |
+LBS |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+3 |
+LBS |
+NAC |
+135 |
+400 |
+400 |
+- |
+- |
+- |
+5 |
+LBS |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+2 |
+LBS |
+NL |
+52 |
+35 |
+35 |
+35 |
+35 |
+- |
+5 |
+RBS |
+AR10 |
+* |
+* |
+* |
+* |
+* |
+- |
+5 |
+RBS |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+3 |
+RBS |
+NAC |
+135 |
+400 |
+400 |
+- |
+- |
+- |
+5 |
+RBS |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+2 |
+RBS |
+NL |
+52 |
+35 |
+35 |
+35 |
+35 |
+- |
+5 |
+AL |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+4 |
+AL |
+NPPC |
+135 |
+90 |
+90 |
+90 |
+90 |
+- |
+1 |
+AL |
+NAC |
+135 |
+400 |
+400 |
+- |
+- |
+- |
+2 |
+AL |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+7 |
+AL |
+NL |
+52 |
+35 |
+35 |
+35 |
+35 |
+- |
+5 |
+AR |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+4 |
+AR |
+NPPC |
+135 |
+90 |
+90 |
+90 |
+90 |
+- |
+1 |
+AR |
+NAC |
+135 |
+400 |
+400 |
+- |
+- |
+- |
+2 |
+AR |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+7 |
+AR |
+NL |
+52 |
+35 |
+35 |
+35 |
+35 |
+- |
+5 |
+Aft |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+6 |
+Aft |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+4 |
+Aft |
+NL |
+52 |
+35 |
+35 |
+35 |
+35 |
+- |
+Armament |
+30 Heavy Naval Gauss Cannons
+1,200 Rounds H. NGauss Ammunition(600 tons)
+10 NAC/40 Naval Autocannons
+800 Rounds NAC Ammunition(960 tons)
+40 NL/55 Naval Lasers
+40 NL/35 Naval Lasers
+20 Medium Naval PPC's
+15 AR-10 Missile Launchers
+40 Killer Whale Missiles(2,000 tons)
+40 White Shark Missiles(1,600 tons)
+80 Barracuda Missiles(2,400 tons)
+|
+|
+Notes |
+AT2 Design. Crew of 700+ means plus
+pilots and techs. Includes Lithium-
+Fusion Battery and 5,280 tons of
+Lamellor Ferro-Carbide Armor. All
+values given as standard values. |
+History |
+The Colossus-class Battleship is the
+biggest ship designed by Norfolk Naval
+Designs, and will be the largest ship
+ever constructed by the Inner
+Sphere/SLDF, should it ever get
+commissioned. The Colossus-class
+Battleship weighs 2,200,000 tons, more
+then any known Inner Sphere naval
+vessel, and indeed more massive then
+practically all Clan naval vessels.
+The Colossus is a pure Anti-Capital
+Ship combat vessel. Her entire
+armament is made of of Naval-grade
+weaponry, including Missiles,
+Autocannons, Particle Projection
+Cannons, Lasers, and Gauss Cannons.
+Thirty Heavy Naval Gauss Cannons and
+ten Class 40 Naval Autocannons provide
+the main punch. The Heavy Gauss
+Cannons are capable of crippling ships
+at extreme ranges. Should anything
+survive contact up to medium range, the
+Autocannons will finish it off.
+Fifteen AR-10 Multi-purpose Missile
+Launchers provide some secondary
+firepower. Killer Whale, White Shark,
+and Barracuda Missiles are carried
+onboard. Forty Class 35 Naval Lasers
+and forty Class 55 Naval Lasers, onlong
+with twenty Medium Naval Particle
+Projection Cannons, round out the
+Colossus's armament. While the Naval
+Lasers & PPCs can work against
+WarShips, they are the primary Anti-
+DropShip weaponry. Since the Colossus
+lacks and secondary standard armament
+or point defense weaponry, an escort is
+required. The Colossus-class does
+carry a SLDF Aerospace Regiment of
+eighteen fighters, and four docking
+hardpoints for escort DropShips. With
+this much armament and armor, one might
+think the Colossus extremely slow.
+This is not the case however. While
+the Colussus does not generate as much
+thrust as the Invincible-class
+Battlecruiser, its thrust is equal to
+that of most Battlecruisers and
+Battleships. The Colossus-class
+features many NND trademarks such as
+the ability to fire every weapon in
+every arc without worrying about heat
+buildup, and crew comfort. Senior
+Officers have large multi-compartment
+staterooms, while Junior-grade Officers
+have their own smaller staterooms.
+Enlisted bunk two to a cabin, and every
+room is equipped with its own wash
+facilities. Currently, there are no
+known facilities in the Inner Sphere
+that have the capacity to build such a
+large vessel. Even the Norfolk Naval
+Facilities lacks the ability to produce
+anything over two million tons. Work
+is underway to hopefully correct this
+problem. |
+Warrior Reviews |
+Post Review |
+|
+MadCat
+5/19/2001 5:42:11 AM |
+Rating 5
+|
+|
+I'm not really into battlespace, but by the looks of it,
+you designed a big'un. BTW, you apparently have an AOL
+address. You should drop by skippy's fern bar, the
+sanctuary of true AOL BTers. |
+|
+|
+|
+Overall Rating
+5   |

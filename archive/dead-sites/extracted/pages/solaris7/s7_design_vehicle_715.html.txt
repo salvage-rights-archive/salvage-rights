@@ -1,0 +1,110 @@
+SOURCE: http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=715
+WAYBACK CAPTURE: 20071013225313
+FILE: pages/solaris7/s7_design_vehicle_715.html
+TITLE: Wasp 2X
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #715
+SATURDAY, MAY 28, 2005
+UPDATE: 5/31/2005
+243 DOWNLOADS
+Wasp 2X |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere VTOL |
+Tonnage: |
+30 Tons |
+Designer: |
+Lycaon |
+Armory: |
+Mech Origins Database |
+Wasp HMV (Heavy Metal Vee) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE SEPTEMBER 21, 3067 |
+** FOR ISF USE ONLY ** |
+|
+|
+Type/Model: Wasp 2X
+Tech: Inner Sphere / 3060
+Config: V.T.O.L.
+Rules: Level 2, Standard design
+Mass: 30 tons
+Power Plant: 100 I.C.E.
+Cruise Speed: 86.4 km/h
+Maximum Speed: 129.6 km/h
+Armor Type: Ferro-Fibrous
+Armament:
+1 Rotary AC/5
+Manufacturer: (Unknown)
+Location: (Unknown)
+Communications System: (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+The Wasp Gunship is built on the Yellow Jacket chasis. Our major change was puting in an ICE powerplant, & more armor. Early tests have shown that there is vtol has much promise in battle.
+(This mech is a remake based on the review that Lonely Coyote made about a VTOL originaly posted by Slayer.)
+Lower ammo capacit wasnt not truely seen as a concern as this vees armor compliment wouldnt allow it to make full use of a full 3 tons of ammo once it was noticed on the battfield. a full 50% faster then the 1X Model the Wasp 2X, can quickly return to supply depots and rearm and fly back into battle ready to rain down RAC death on unsuspecting foes.
+--------------------------------------------------------------------------------
+Type/Model: Wasp 2X
+Mass: 30 tons
+Equipment: Items Mass
+Internal Structure: 15 pts Standard 0 3.00
+Engine: 100 I.C.E. 0 6.00
+Cruise MP: 8
+Flank MP: 12
+Heat Sinks: 0 Single 0 .00
+Cockpit & Controls: 0 1.50
+Crew: 2 Members 0 .00
+Rotor Equipment: Main/Tail Rotors 0 3.00
+Armor Factor: 80 pts Ferro-Fibrous 2 4.50
+--------------------------------------------------------------------------------
+Internal Armor
+Structure Value
+Front: 3 25
+Left / Right Sides: 3 19/19
+Rear: 3 15
+Rotor: 3 2
+--------------------------------------------------------------------------------
+Weapons & Equipment: Loc Heat Ammo Items Mass
+1 Rotary AC/5 Front 0 40 2 12.00
+TOTALS: 0 4 30.00
+Items & Tons Left: 7 .00
+--------------------------------------------------------------------------------
+Calculated Factors:
+Total Cost: 1,208,000 C-Bills
+Battle Value: 1,162
+Cost per BV: 1,039.59
+Weapon Value: 252 / 252 (Ratio = .22 / .22)
+Damage Factors: SRDmg = 17; MRDmg = 11; LRDmg = 1
+BattleForce2: MP: 8V, Armor/Structure: 0 / 3
+Damage PB/M/L: 2/2/-, Overheat: 0
+Class: VA, Point Value: 12
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Thumper |
+4 |
+9/26/2007 |
+|
+Sweet VTOL hasassment platform. Would team well with Warriors... I love loading Inferno srm in the Warriors. But this design makes me ponder the possibilities of running tandem rounds paired with the RAC of the Wasp... EEEWWWWW. Splat factor for sure.
+|
+DethOkay |
+4 |
+6/4/2005 |
+|
+It is an improvment over the yellow jacket, the damage is lower on avrage but it much faster,
+I have a varient that uses a fusion engine and mounts a PPC with a targeting computer and some Rocket launchers. THere is much untapped potential in the Vtol's |
+Challenger |
+4 |
+6/2/2005 |
+|
+A marked improvement without seriously uping the cost
+The speeds still bear minimum but its now fast enough to get that +5 defencive bonus that should keep it safe. |
+|

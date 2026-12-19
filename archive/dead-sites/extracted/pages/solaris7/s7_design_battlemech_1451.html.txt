@@ -1,0 +1,221 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1451
+WAYBACK CAPTURE: 20050914192610
+FILE: pages/solaris7/s7_design_battlemech_1451.html
+TITLE: Shadow Hawk SHD-5L
+
+Shadow Hawk - SHD-5L : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1451
+FRIDAY, JANUARY 09, 2004
+UPDATE: 12/11/2004
+172 DOWNLOADS
+Shadow Hawk SHD-5L |
+Level: |
+Custom Level 2 / 3055 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Liao |
+Inner Sphere |
+|
+BATTLEROM IMAGE DECEMBER 27, 3061 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 275 |
+8T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+3 |
+10.5 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+25/8 |
+L/R Torso |
+13 |
+17/5 |
+L/R Arm |
+9 |
+18 |
+L/R Leg |
+13 |
+23 |
+|
+Standard |
+Battle Value: |
+2025 |
+|
+C-Bill Cost: |
+10,811,456 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Gauss Rifle |
+LT |
+7 |
+15 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+3 |
+Ammo (Gauss Rifle) 8 |
+RT |
+3 |
+3 |
+1 |
+ER Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Guardian ECM |
+RT |
+2 |
+1.5 |
+1 |
+TAG |
+H |
+1 |
+1 |
+1 |
+ER Medium Laser |
+CT |
+1 |
+1 |
+1 |
+ER Medium Laser |
+RA |
+1 |
+1 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+|
+Totals |
+|
+23 |
+27.5 |
+|
+Overview: |
+In a Capellan military base somewhere along the Marik border...
+...sometime in the 31st century...
+...on a Tuesday, at tea-time...
+-"Sir?"
+-"Yes?"
+-"Ah, uhm, we're supposed to receive a couple of those new... Jinggaus in a week's time, right?
+-"Yes? I told you to prep the 'Mech hangar, did I not?"
+-"Well, er, it's full."
+"What?"
+-"Ehh, remember the two Marik Shadow Hawks that regimental headquarters sent us as replacement 'Mechs last friday? They sort of occupied our two last bays."
+-"Gah, when will those damned desk-jockeys ever get their records right? What to do, what to do..."
+-"Ah, sir, Major Keffar has been requiring a couple of special ops-'Mechs for the last six months-"
+-"Bah, Keffar always wants more units he can toy with in the blasted wargames he make his two companies play out. He thinks our Armed Forces exist for his enjoyment at the strategy table!"
+-"Well sir, perhaps we can mount some equipment and repair the armor on the Shadow Hawks and send them to the good Major?"
+-"Hmm... good idea, Talbot. Now, what junk do we have lying around that we can use?"
+-"We're pretty short on supplies now sir, but we did receive a good deal of back-up weapons for the Jinggaus in advance."
+-"Excellent! Make sure it's done before the Jinggaus arrive, Talbot. Well done!"
+-"Ah, sir, any specific weapon configurations we should should use?"
+-"Well, it has to look professional, so just face the Gauss rifles the right way, and try to avoid putting all of the lasers in the legs, all right?"
+The SHD-5L is a rare Liao take on the Shadow Hawk. The few of its kind are deployed as support 'Mechs in mixed medium and heavy lances.
+Based on a SHD-5M, this Shadow Hawk uses a vulnerable XL-engine; however it does enable the combination of mobility, firepower and electronic packages needed for its intended role.
+The ECM suite allows a small unit to travel under the electronical aegis of the SHD-5L, hidden from watchful eyes. Frightfully accurate artillery can be called down by the TAG unit, and the massive Gauss rifle backed up by four Extended-Range Medium Lasers means that this 'Mech can hold its own as well. |
+Deployment: |
+Only a company's worth of SHD-7Ls currently exist, sprinkled one-and-one in various line units. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Orochi Cavalcanti |
+0 |
+9/9/2004 |
+|
+Good fluff ... a different approach ... |
+WarHighlander |
+0 |
+1/11/2004 |
+|
+(The Marik cowers in his hole from the nasty Liao toy) ;) |
+Mercer |
+0 |
+1/10/2004 |
+|
+I agree with everyone else good fluff and a great design. |
+Anubis |
+0 |
+1/10/2004 |
+|
+A Shadow Hawk based on a Jinggau...very original I like it. Very well done fluff too. |
+Warhawk |
+0 |
+1/9/2004 |
+|
+Impressive fluff. A really dangerous Shadow Hawk as well. That's a rather nice amount of ammo for the GR.
+Good job. |
+|

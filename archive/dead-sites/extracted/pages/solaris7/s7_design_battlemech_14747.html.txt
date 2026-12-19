@@ -1,0 +1,110 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=14747
+WAYBACK CAPTURE: 20101217173711
+FILE: pages/solaris7/s7_design_battlemech_14747.html
+TITLE: Nathair NHR-1X
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14747
+MONDAY, DECEMBER 13, 2010
+106 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14747 ]
+Nathair NHR-1X
+Level: Custom Level 2 / 3075
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 60 Tons
+Designer: Greywolf79
+Armory: Cameron Enterprises
+Nathair NHR-1X
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3071 |
+Extinct By: | Never |
+Chassis: | Alshain Type 56-60H Standard |
+Power Plant: | GM 240 Fusion Engine |
+Cruising Speed: | 43.2 km/h |
+Maximum Speed: | 64.8 km/h |
+Jump Jets: | Chilton 460 |
+Jump Capacity: | 120 meters |
+Armor: | Grumman-3 Ferro Fibrous Ferro-Fibrous |
+Armament: |
+1 M-7 Guass Rifle Gauss Rifle |
+4 ChisComp 38 Medium Laser Medium Lasers |
+1 Small Laser |
+Manufacturer: | Cameron Enterprises |
+Primary Factory: | Broken Wheel |
+Communications System: | Garret T14 |
+Targeting and Tracking System: | Federated Hunter |
+Designed for Stage 3 of the Solaris 7 Wakamole contest.
+With 6 points remaining the following points were spent on this design.
+1 - DHS
+1 - Guass Rifle
+1 - Ferro-Fibrous Armor
+2 - +10 tons
+----------------------------
+5 points total spent
+Overview
+With the fighting with the Word of Blake taking a massive toll on all military forces across the inner sphere and even into clan space, Cameron Enterprises chose to put together a new design.
+The Nathair is the third design by Cameron Enterprises for the sole purpose of fighting the threat of the Word of Blake. The executives of Cameron Enterprises are hoping this design will become a trademark fighter on the battlefield. To help with this they chose a design already known for performance across the inner sphere, they took the old Draconis Combine Dragon design and made the Nathair - Irish for Serpent.
+Capabilities
+With only a small team of designers available to work on the design, Cameron Enterprises called in one of their best test pilots - Ethan Scott. With the help of Ethan and his chief tech Marcus Dylan, the design team from Cameron Enterprises came up with the Nathair.
+Having increased its weight from fifty tons up to sixty tons was one of the first changes made to the design. This would allow for more weaponry and armor to be put onto the machine. Though some scoff at the idea, this group espouses it - bigger is better.
+Using the frame of a dragon to begin, this machine has an obvious similar look to its predecessor. However, that is where the similarity ends. The Nathair chose firepower and armor over speed, so it runs a little slower than the older Dragon design. A top speed of just over sixty KPH allows the Nathair to keep pace with most designs, but it can not be called a fast machine.
+Using a standard GM model 240 engine allows for a decent speed and a longer survivability than the lighter weight models available. Though this uses more weight, it is easier to repair, less costly, and more rugged.
+The next feature the design team chose was the armor. Using the equipment they had on hand, the armor chosen was the Grumman-3 Ferro Fibrous. This allowed for more protection with less weight. Though bulkier than standard armor, the trade off was deemed worth it, and the eleven tons allows for a 98% coverage.
+Next was the weaponry, that seemed a fairly easy choice as well. First, the need of a heavy punch was solved by using an old M-7 Guass Rifle they had on hand. With two tons of ammo this machine can continue firing its main weapon from a distance for a long period of time. Then for when the pilot needs to close in for its kill it has four ChisComp 38 Medium Lasers to exploit the holes made by its guass rifle. Then as more of an after thought a Diverse Optics Type I Small Laser was included to provide limited anti-infantry support.
+Battle History
+Though untested on the actual battle field, the Nathair is expected to do well.
+Deployment
+Currently in the prototype phase of developement, the Nathair already has been ordered for deployment in the Lyran Alliance, the Draconis Combine, and the Federated Commonwealth. If the field trials go well there should be twelve Nathair 'mechs in each of the mentioned armed forces.
+Known Variants
+There are currently no variants of the Nathair.
+Notable 'Mechs and Mechwarriors
+Captain Ethan Scott - After resigning from the Armed Forces of the Federated Commonwealth just after the conclusion of the civil war, Ethan Scott moved on to become a test pilot with Cameron Enterprises. He has piloted every weight class of mech on the field, but has an affinity for the heavy designs. He seems to be looking forward to joining his sister on the battle field in the final tests for Cameron Enterprises' newest designs.
+Technology Base: | Inner Sphere | 60.00 tons |
+Chassis Config: | Biped | Cost: | 5,411,280 C-Bills |
+BV2: | 1,691 | Tech Rating/Era Availability: | E/X-X-D |
+|
+Equipment | | | Mass |
+Internal Structure: | Standard | 6.00 |
+Engine: | 240 | Fusion Engine | 11.50 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 4 Standard |
+Jump Jet Locations: 2 CT, 1 LL, 1 RL | 4.00 |
+Heat Sinks: | 10 (20) - Double (9 in engine) | 0.00 |
+Heat Sink Locations: 1 LA |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA |
+Armor: | 197 points - Ferro-Fibrous | 11.00 |
+Armor Locations: 6 LT, 6 RT, 1 LL, 1 RL |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 20 | 32 |
+Center Torso (rear): | | 8 |
+R/L Torso: | 14 | 21 |
+R/L Torso (rear): | | 7 |
+R/L Arm: | 10 | 20 |
+R/L Leg: | 14 | 26 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+2 Medium Lasers | RT | 6 | 2 | 2.00 |
+2 Medium Lasers | LT | 6 | 2 | 2.00 |
+Gauss Rifle | RA | 1 | 7 | 15.00 |
+Small Laser | LA | 1 | 1 | 0.50 |
+@Gauss Rifle (16) | RA | -- | 2 | 2.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 7 | Points: 17 |
+4j | 4 | 4 | 2 | 0 | 3 | 0 | Structure: 5 | |
+Special Abilities: SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+12/15/2010
+Ice Hellion
+A slower Great Dragon.
+12/14/2010
+Warlock
+Nice "Big Gun" mech to add to your team Greywolf79, but shouldnt you wait to get your fluff pionts before posting?
+Or are you simply saving some piont up for the last round?

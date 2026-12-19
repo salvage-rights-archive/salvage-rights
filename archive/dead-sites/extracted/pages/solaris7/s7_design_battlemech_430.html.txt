@@ -1,0 +1,153 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=430
+WAYBACK CAPTURE: 20071013225456
+FILE: pages/solaris7/s7_design_battlemech_430.html
+TITLE: Clint CLNT-1-2P
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #430
+MONDAY, OCTOBER 25, 2004
+UPDATE: 10/27/2004
+156 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=430]
+|
+Clint CLNT-1-2P |
+Level: |
+Custom Level 2 / 3026 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+40 Tons |
+Designer: |
+Lycaon |
+Armory: |
+Mech Origins Database |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER 22, 3026 |
+** FOR ISF USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 240 |
+11.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+6 MP |
+Run: |
+9 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+13  |
+3T |
+|
+9 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Ferro-Fibrous |
+Tons |
+4 |
+6.5 |
+Head |
+3 |
+9 |
+Center Torso |
+12 |
+17/4 |
+L/R Torso |
+10 |
+13/4 |
+L/R Arm |
+6 |
+10 |
+L/R Leg |
+10 |
+16 |
+|
+Standard |
+Battle Value: |
+798 |
+|
+C-Bill Cost: |
+3,395,280 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Heat Sink |
+LL |
+2 |
+2 |
+2 |
+Heat Sink |
+RL |
+2 |
+2 |
+1 |
+PPC |
+RA |
+3 |
+7 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+|
+Totals |
+|
+23 |
+9 |
+|
+Overview: |
+The Clint which went into military service in 2503 was always considered a middle of the road recon mech, not very fast for its job, well armed but with such heavy dependence on ammo fed firepower it would become vulnerable in a fight, and such a light covering of armor made it prey to even some of the smallest weapons fire if struck int he right spot. A new varient being seen amoung some periphery forces, has been tied back to the earliest of Clint models, though it shares few of the lack luster qualities inbedded in the original Clints. The signiture armstrong cannon is missing in the new design having been replaced with a PPC, this eliminates the dependence on ammunition allowing longer field life. |
+Capabilities: |
+Periphery forces are using this new design to startling effect. Many pilots upon first engaging the new clints are lulled into what they think they now about the design as everything looks nearly identical to the standard CLNT-2-3T configuration, that is until the sky is ablaze with PPC fire. The added firepower behind a solid design is truely fearsome in the hands of a skilled pilot. What is almost unexplainable is the inclusion of a technology thought lost to the ages in the Ferro-fibrous armor that has been coating these designs. Where normaly one or two well place shots have been known to cripple Clints in the past these machines are durable almost beyond imagination for its parent design. One thing this design is lacking is jump capability, it is believed that the weight savings went to further reinforce the cooling system as it is severly taxed by the all energy weapons now loaded on the mech. |
+Configuration / Variants: |
+This design is thought to be a decendent of the CLNT-1-2R. A nonjump capable varient that carried an Armstrong AC-10. This design was nevery very popular as it was too lightly armored and carried just enough ammo for a sustained minuite of continuous fire. |
+Battle History: |
+The CLNT-1-2P has excelled as a flanking unit for periphery forces and as a Calvary mech laying down PPC fire for retreating commands. |
+Deployment: |
+Current number of this design are unknown as the means of its arrival into periphery militaries is unknown at this time. If this machine is being produced, with its advanced armor alloys it could spell doom in the form of bigger and deadlier machines joining their militaries very soon. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+10/26/2004 |
+|
+Good upgrade. I would just decrease the number of heat sinks to 12 (2 for running and 10 for the PPC) and use the last ton for more armor. This way you would increase its protection even more. |
+Warhawk |
+0 |
+10/25/2004 |
+|
+Interesting upgrade of the Clint. The firepower is increased, the heat capacity has been increased to take advantage of the higher heat load, and the best upgrade is the increase in armor protection. Nice job with this refit.
+|
+|

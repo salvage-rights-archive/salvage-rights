@@ -1,0 +1,258 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10014
+WAYBACK CAPTURE: 20080531171704
+FILE: pages/solaris7/s7_design_battlemech_10014.html
+TITLE: Cavalier CV-3W
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10014
+SATURDAY, MAY 24, 2008
+UPDATE: 5/24/2008
+92 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10014]
+Cavalier CV-3W |
+Level: |
+Custom
+Level 2
+/ 3067 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+60
+Tons |
+Designer: |
+Prime
+|
+Armory: |
+Donvalen Designs
+|
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE SEPTEMBER
+20, 3064 |
+** FOR ISF USE ONLY ** |
+|
+|
+Cavalier |
+Chassis: |
+Donvalen 6 |
+Power Plant: |
+Coventry Light 300 |
+Cruising Speed: |
+54 km/h |
+Maximum Speed: |
+89 km/h |
+Jump Jets: |
+3 |
+Jump Capacity: |
+90 meters |
+Armor: |
+Starshield A |
+Armament: |
+1 Donal PPC
+1 Delta Dart LRM 15
+4 Martell Medium Lasers
+|
+Manufacturer: |
+Donvalen Designs |
+Primary Factory: |
+Mesa Verde |
+Communications System: |
+Tek Battlecom |
+Targeting and Tracking System: |
+Beagle Active Probe |
+|
+Overview |
+With the new market for improved mech technologies that flooded the Inner Sphere in the wake of the Clan Invasions, the engineering team at Donvalen Designs began experimenting with completely new ground-up designs. The latest innovations and rediscoveries often could not be properly retrofitted into 300 year old chassis without a great deal of maintenance and overhead, and Donvalen engineers tended to avoid systems that were fragile or increased maintenance requirements. So in 3063 when the Donvalen CEO walked into the research lab with a Coventry Light Fusion Engine in tow, the engineers were thrilled.
+The team had avoided XL engines for years, due to how poorly they absorbed punishment. While this engine was heavier than production XL designs, it was as durable as the Clan designs. The engineers set to designing a frame specificly for this engine, looking to produce a fast heavy mech with command capability. |
+|
+Capabilities |
+The Donvalen Designs team dubbed the new machine the Cavalier. With a total weight of 60 tons, the new engine drives the battlemech at a top speed of 88 kph. The mech also boasts jump capability, an active probe in it's sensor suite, and a dual cockpit. This combination of speed and battlefield awareness makes the Cavalier excellent at both scouting and command duties.
+But the mech's firepower is equivolent to the main battle heavy mechs of the previous generation. A torso mounted Donal PPC is paired with a Delta Dart LRM system for long range fire, and backed up by four Martell medium lasers. Though it's weaponry is a bit old fashioned, the Cavalier has excellent heat management as a result, and spare parts are easy to find. |
+|
+Deployment |
+Strolling off the factory floor in mid 3064, the prototype Cavalier was immediately loaned out to a mercenary unit headed for the deteriorating situation in the Chaos March. Additional battlemechs of this class were not produced for several more years, partly because it took so long for the prototype to come back from it's near-disasterous field test, and partly because the FedCom Civil War was playing merry hell with the purchase of battlemech parts within Steiner space where Donvalen's factory was located. Since that time, orders for the new machine have been trickling in from several Steiner-employed mercenary units and from the Rasalhague KungsArme looking to add non-Comstar designs. |
+|
+Battle History |
+In 3064, the prototype Cavalier was entrusted to Lancean Marr, a veteran mechwarrior in the Mesa Verde factory garrison force. Together with master tech Lisa Donvalen, Marr was to take the battlemech into the field for an extensive live combat test. The FedCom Civil War would provide the battleground, and the duo signed on with Matson's Maulers, a mercenary unit bound for Tecumseh, which they expected would be involved in the fighting but out of the way of the worst of it. They were half right.
+The Maulers' Union class dropship was attacked by planetary defense fighters during it's reentry burn, signalling that the Tecumseh Planetary Guard had sided with Katrina's forces and was taking no chances. Already suited up, Marr and Donvalen fired the Cavalier up just as the dropship lost one of her landing engines and began to roll. They forced their way out one of the drop bay doors and 4 more of the Mauler mechs managed to follow suit before the spiralling dropship slammed into the steppes of the northen continent.
+In the months that followed, Marr's Cavalier led the remains of the merc company on a series of raids and guerilla actions against the planetary defense in the forests and fields near Prophetstown. Master tech Donvalen managed to keep the mechs operational with scavenged ammunition and armor plate, and the team was able to do a surprising amount of damage to the garrison force, thanks in part to a resistance movement that hampered the planetary defense with false information and sabotage.
+The Cavalier and two other battlemechs were still operational by the time forces loyal to Victor Steiner-Davion made a landing on Tecumseh. They joined up with the FedCom loyalists and provided months' worth of reconaissance data, allowing the planetary defense forces to be defeated in detail in under two weeks. Eager to get back to Mesa Verde, Marr and Donvalen opted to load up on the first FedCom dropship outsystem, but were instead diverted into the effort to reinforce the fighting on Kathil.
+Drafted into a Draconis March unit, Marr's Cavalier was assigned the duties of a heavy scout. With an extra pair of eyes manning the active probe, Donvalen and Marr were able to spoil no less than three ambushes of their recon lance, and racked up four additional mech kills before the fighting finally ended. They and the Cavalier remained on Kathil as part of it's new garrison force until late 3067, when they finally returned home to Mesa Verde and a long overdue debreifing. |
+|
+|
+Known Variants |
+Donvalen engineers are experimenting with an all-energy version of the Cavalier, replacing the LRM launcher and the PPC with two ER PPC's instead and increased heat capacity, but this is not a production model. |
+|
+|
+Cavalier |
+Technology Base |
+Inner Sphere |
+Level 2 |
+60 tons |
+Cost: |
+9,975,360 C-Bills |
+BV: |
+1398 |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+EndoSteel |
+|
+3.0 |
+Endo Steel Locations: 1 HD, 1 CT, 4 LA, 4 RA, 2 LL, 2 RL |
+Engine: |
+300 |
+Light |
+14.5 |
+|
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+3 |
+|
+Heat Sinks: |
+11 (all in engine) |
+Double |
+1.0 |
+Gyro: |
+Standard |
+|
+3.0 |
+Cockpit: |
+Standard |
+|
+3.0 |
+Actuators: |
+L: Sh+UA+LA+H    R: Sh+UA+LA+H |
+Armor Factor |
+176 - Standard |
+11.0 |
+Ferro-Fibrous Locations: 0 HD, 0 CT, 0 LT, 0 RT, 0 LA, 0 RA, 0 LL, 0 RL |
+|
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Factor |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+20 |
+27 |
+|
+Center Torso (rear): |
+|
+8 |
+|
+R/L Torso: |
+14 |
+20 |
+|
+R/L Torso (rear): |
+|
+5 |
+|
+R/L Arm: |
+10 |
+18 |
+|
+R/L Leg: |
+14 |
+23 |
+|
+Weapons and Ammo |
+Location |
+Critical |
+Tonnage |
+|
+|
+|
+|
+PPC |
+RT |
+3 |
+7.0 |
+LRM 15 |
+LT |
+3 |
+7.0 |
+Ammo (LRM) 16 |
+LT |
+2 |
+2.0 |
+Medium Laser |
+RA |
+1 |
+1.0 |
+Medium Laser |
+RA |
+1 |
+1.0 |
+Medium Laser |
+LA |
+1 |
+1.0 |
+Medium Laser |
+LA |
+1 |
+1.0 |
+Beagle Active Probe |
+LT |
+2 |
+1.5 |
+Jump Jet |
+RT |
+1 |
+1.0 |
+Jump Jet |
+LT |
+1 |
+1.0 |
+Jump Jet |
+CT |
+1 |
+1.0 |
+|
+User Reviews
+5/26/2008
+Prince of Darkness
+Yeah, pretty much everyone else has covered this one. Stormwind has the best idea, however, but I don't think an ER PPC shoudl be used- the LRM 15 is a fine long-ranged weapon, and the PPC by the time of the light engine is perfect for the medium-long.
+5/25/2008
+Ice Hellion
+A mobile heavy fire support 'Mech.
+I do agree that the Beagle Active Probe is probably not worth the investment on such a specific 'Mech.
+Where is the dual cockpit mentioned in the fluff?
+A nice design that to me looks like a heavier brother of the Shadow Hawk (I do not know why I am saying this but it could be because of the SHD-2K Shadow Hawk).
+Nice job.
+5/25/2008
+Stormwind
+Dropping the beagle will hardly hurt this design as well as using the ERPPC instead of a standard PPC. Can drop the beagle for a JJ and .5 tons of armor will be gold.
+5/25/2008
+Prime
+Dual cockpit is mentioned in the Capabilities section, and is included along with the Active Probe to make the mech useful in a command role. I agree the probe doesn't do much, but one never uses an Active Probe because it's effective, one uses it because it makes sense for the design.
+And I stuck with a standard PPC instead of an ER one so the mech would be able to fire all energy weapons without a heat problem. Were the PPC upgraded, it would force the pilot to choose between overheating or doing less damage close in.
+5/24/2008
+4   Toodles
+Not a Bad mech and picture. pretty fast for its size, easy to manufacture and Mobile too. If i am going to comment on one thing, it's that the Beagle active probe does crap, and i would remove it for a fourth jump jet, or for another Medium laser, as well as an extra .5 tons to the armor as well.
+still, a Good design you have here.

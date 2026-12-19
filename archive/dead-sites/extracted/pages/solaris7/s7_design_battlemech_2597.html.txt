@@ -1,0 +1,191 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2597
+WAYBACK CAPTURE: 20071013230634
+FILE: pages/solaris7/s7_design_battlemech_2597.html
+TITLE: Onager ONG-3R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2597
+THURSDAY, APRIL 29, 2004
+UPDATE: 1/4/2005
+108 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2597]
+|
+Onager ONG-3R |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+60 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Liao |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JUNE 13, 3060 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 240 |
+6T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+4 MP |
+Double Heat Sinks: |
+13 [26] |
+3T |
+|
+9 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+6 |
+10.5 |
+Head |
+3 |
+8 |
+Center Torso |
+20 |
+22/10 |
+L/R Torso |
+14 |
+16/8 |
+L/R Arm |
+10 |
+16 |
+L/R Leg |
+14 |
+24 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+4 |
+LRM-5 |
+RT |
+4 |
+8 |
+3 |
+Ammo (LRM-5) 24 |
+RT |
+3 |
+3 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+2 |
+LRM-5 |
+CT |
+2 |
+4 |
+1 |
+ER Large Laser |
+LT |
+2 |
+5 |
+2 |
+Double Heat Sink |
+LT |
+6 |
+2 |
+2 |
+Medium Laser |
+RA |
+2 |
+2 |
+1 |
+Double Heat Sink |
+RA |
+3 |
+1 |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+2 |
+Jump Jets |
+RL |
+2 |
+2 |
+2 |
+Jump Jets |
+LL |
+2 |
+2 |
+|
+Totals |
+|
+32 |
+28.5 |
+|
+Overview: |
+Overview
+Realizing that they would not be able to repair their dwindling supply of Catapults, indefinately, the Capellan Confederation sponsored research into a design, using upgraded technologies, that they would be able to build within their own borders. After years of trials, and failures, House Liao finally found what they were looking for in the 60 ton Onager.
+|
+Capabilities: |
+Featuring the same flat heat curve of its predicessor, the Onager loads half-again as many missiles, allowing it to stay in its primary role for a much longer time. The medium lasers from the Catapult's main design were kept, but they were moved out to the arms to offer 360 degree coverage. By using a 240 XL engine, technitions were able to add an ER Large Laser. Double Heat sinks assure that this design runs cool at all ranges. |
+Configuration / Variants: |
+None, this is still a very new design. |
+Battle History: |
+Catapult pilots who have received the Onager have been very pleased with its performance, and similarity to the larger Catapult design, that they are used to. |
+Deployment: |
+House Liao is slowly replacing their ancient Catapults with Onagers throughout their military structure. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Lonely Coyote |
+0 |
+5/2/2004 |
+|
+Exchanging the Light for an XL and removing the EndoSteel was an even exchange of weight. While this still didn't allow enough room (or weight) for stealth armor, it DID allow me to add the Lower Arms, and Hands back in to match the picture better. As to the massed LRM's, I needed the weight, not the lower heat. |
+MajorTom |
+0 |
+4/30/2004 |
+|
+Two things: The light engine would be fairly hard to come by for the Capellans, though if this was produced during or after the Jihad, it might be possible (enough time for the technology to spread). Second, it should have Stealth armor =). Doesn't look like you have any room, but it's Liao and that should really be a given. Perhaps if you used an XL, you might save enough weight to remove the Endo Steel to free up enough space for the Stealth. Also not fond of mass LRM's, but that's just personal preference. Overall and interesting design, to be sure. |
+|

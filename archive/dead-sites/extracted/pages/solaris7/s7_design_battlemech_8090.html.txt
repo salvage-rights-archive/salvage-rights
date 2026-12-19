@@ -1,0 +1,179 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8090
+WAYBACK CAPTURE: 20071014043024
+FILE: pages/solaris7/s7_design_battlemech_8090.html
+TITLE: Mist Knight MS9-T
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8090
+WEDNESDAY, MARCH 21, 2007
+UPDATE: 3/21/2007
+83 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8090]
+|
+Mist Knight MS9-T |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+Clan Nova Cat |
+Clan |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE FEBRUARY 1, 3065 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 400 |
+26.5T |
+Gyro: |
+Standard |
+4T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+10 |
+18 |
+Head |
+3 |
+9 |
+Center Torso |
+31 |
+54/7 |
+L/R Torso |
+21 |
+29/7 |
+L/R Arm |
+17 |
+34 |
+L/R Leg |
+21 |
+39 |
+|
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Gauss Rifle |
+RA |
+7 |
+15 |
+1 |
+LRM-20 |
+LT |
+5 |
+10 |
+1 |
+ER Large Laser |
+CT |
+2 |
+5 |
+3 |
+Ammo (Gauss Rifle) 8 |
+LT |
+3 |
+3 |
+4 |
+Ammo (LRM-20) 6 |
+RT |
+4 |
+4 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Artemis IV FCS |
+LT |
+1 |
+1 |
+|
+Totals |
+|
+23 |
+38.5 |
+Overview: |
+The mist Knight is a relativley new mech with devastating results. the Mist knight started out as a long rang e fighter made to attack from a distance with a no real problem. the results turned out that the Mist Knight was one of the most devastating Long range attack mech ever produced by the Draconis mech works and also one of the most expensive available. the first time the Mist knight was sent to battle they devastated msot of the attacking force before they could get close enough to attack. after that the Mist knight was put in a mass production scale |
+Capabilities: |
+The mist knight has superior long range fire power but foregoes close range protection for long range assaults that leave most mechs destroyed and heavily damaged. it also runs at the same speed of the grand titan increasing the purpose of this mech. although not fit at close range the problem was solved by teaming it up with ninja-tos and crusaders. |
+Configuration / Variants: |
+only one variant exists. |
+Battle History: |
+the Mist knight has been able to attack with a lot of force considering i is rumored to be a cross of the centurion and the excalibur. it has also rivaled the use of the use of the refit of the king crab in 3062 |
+Deployment: |
+only in use bythe dracoins combine |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+3/24/2007 |
+|
+Your design is really akin to the Excalibur and is only slightly superior to it in terms of raw firepower (a maximum of 7 points more of damage) but is much better protected and has good ammo capacities (when compared to the Excalibur).
+However for a 100 tons 'Mech, it feels a bit undergunned. If you would exchange your 4/6 speed for a 3/5 one with MASC, you would be still have 13 tons free for more weapons and heat sinks.
+Nice job. I would say it is a rich man Excalibur (which is not a bad thing per se). |
+Toodles |
+0 |
+3/23/2007 |
+|
+well for me what makes it powerful is it s heat management. the Lrm 20 generates about 6 heat everytime you use it the gauss rifle generates about 1 and the ER large laser generates about 12. all in all you get 19 heat just under 20 and enough to use all the weapons every turn( i beleive so correct me if im wrong.) |
+Cypher Himura |
+0 |
+3/23/2007 |
+|
+I noticed how it resembles the Excalibur, but its firepower seems a bit lacking for something of it size. Maybe the design can be further refined in some manner ? |
+Ironraven |
+0 |
+3/21/2007 |
+|
+Nice long range mech, but I wouldn't take it in close. I wonder what the Nova Cats will be doing with it. |
+|

@@ -1,0 +1,115 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=119
+WAYBACK CAPTURE: 20061217121220
+FILE: pages/solaris7/s7_design_battle-armor_119.html
+TITLE: Crimson Wrath
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #119
+WEDNESDAY, JANUARY 05, 2005
+711 DOWNLOADS
+Crimson Wrath  |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Clan PA(L) Humanoid |
+Designer: |
+User S.D. |
+Armory: |
+Quantum-Tech Industries |
+|
+Faction Availability |
+|
+Clan Wolverine |
+Clan |
+|
+Star League |
+Star League |
+|
+BATTLEROM IMAGE OCTOBER 23, 3055 |
+** FOR LOKI USE ONLY ** |
+|
+|
+Classic BattleTech Battle Armor Technical Readout
+VALIDATED
+Type/Model: Crimson Wrath Armor
+Tech/Era: Clan / 3060
+Chassis Type: Humanoid
+Weight Class: PA(L)/Exoskeleton (0 - 400 kg)
+Rules: Level 2, Standard design
+Ground Speed: 21.6 km/h
+Armor Type: Standard Stealth
+==Overview:==
+The distinctive personal body armour of the Elite personal
+bodyguards to the members of the Council of Eleven, the Crimson
+Wrath is designed to be both intimidating and functional.
+==Capabilities:==
+This distinctive red, black and silver armour encases its wearer
+in stealth armor, allowing them to move undetected through the
+shadows. The light recoilless rifle fitted to its right arm
+normally carries anti-personal ammunition, but this can easily be
+changed for anti-armor rounds as needed.
+A pair of rifles, one Gyroslug and one standard automatic, are
+normally slung over the shoulder for close in work, but the suits
+design allows its user to easy pick up and use any standard
+infantry weapon if needed.
+==Battle History:==
+Classified.
+==Variants:==
+Classified.
+==Deployment==
+Used only by the Crimson Wraths, the armor that bares their name
+is a common sight around the major cities of the Outer Colonies,
+especially near government buildings.
+Membership of the Wraths is limited to the best of the best,
+soldiers who have displayed both courage in the line of duty and
+unquestionable loyalty to the government they serve. Many members
+are descended from SLDF officers who served under General Kerensky
+before the fall of the Star League, and they guard their charges
+with fanatical devotion.
+------------------------------------------------------------------
+Type/Model: Crimson Wrath Armor
+Equipment: Slots Mass
+Chassis Type: PA(L) Class Humanoid with HarJel 0 130
+Motive System: Ground Movement (2 MP) 0 25
+Armor Type: 2 Points Standard Stealth 4 70
+Manipulators:
+Left Arm: Armored Glove 0 0
+Right Arm: Armored Glove 0 0
+Weapons and Equipment Loc Shots Slots Mass
+------------------------------------------------------------------
+Light Recoilless Rifle RA 20 2 175
+(with High-Explosive Ammo)
+Gyroslug Rifle Rt Hand 50 0 0
+Rifle, Automatic Lf Hand 30 0 0
+------------------------------------------------------------------
+TOTALS: 6 400
+Slots & Mass Left: 0 0
+Calculated Factors:
+Total Cost: 323,502 C-Bills, Including Trooper
+Training Costs of 200,000 C-bills
+Battle Value: 22 (110 for 5) Weapon Value: 6 (Ratio=.27)
+Cost per BV: 5,613.73 (w/o Trooper Training costs)
+Damage Factors: SRDmg = 1 MRDmg = 0 LRDmg = 0
+BattleForce2: Class: IB MP: 2 Armor/Structure: 2 / 0
+Damage PB/M/L: 1/1/- Overheat: 0
+Point Value: 1 Specials: mec, car5
+CBT:RPG Data: Armor Value (M/B/E/X): 5/5/6/5 Coverage: Full
+IR: +6, ECM: +6, Camo: 0
+Melee AP: 0, Target Size Modifier: 0
+Movement Modifiers:
+Walking: +2, Running: +4, Sprinting: +6
+Attribute Modifiers: STR: +1, DEX: 0, RFL: 0
+Equipment Rating: F/D/E
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+BobCat |
+0 |
+1/13/2005 |
+|
+This armor makes me curious. It's well designed and well armed, as a guard unit should be. I'm also a bit curious as to how a Periphery power got such power high tech. I'm going to have to follow this to your armory. You clever devil you. |
+|

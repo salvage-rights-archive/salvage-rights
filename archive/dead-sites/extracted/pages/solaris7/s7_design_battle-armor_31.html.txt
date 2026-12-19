@@ -1,0 +1,160 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=31
+WAYBACK CAPTURE: 20071012184255
+FILE: pages/solaris7/s7_design_battle-armor_31.html
+TITLE: Mousquetaire Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #31
+MONDAY, MAY 10, 2004
+466 DOWNLOADS
+Mousquetaire Battle Armor   |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE AUGUST 16, 3067 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+Type/Model: |
+Mousquetaire Battle Armor |
+Tech: |
+Inner Sphere / 3132 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+10.8 km/h |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Standard |
+Armament:
+1 Federated-Barrett Magshot Gauss Rifle
+R&D Start Date: May 3067
+Prototype Design and Production: September 3081
+Standard Production: August 3082
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+The Mousquetaire is a rather unusal suit of Battle Armor to have emerged from the Federated Suns.   Nearly indentical to the Musketeer(indeed Mousquetaire is French for Musketeer), the Mousquetaire appears to fill the same role.   Whereas the Musketeer was built using the Cavalier as a starting point, the Mousquetaire appears to use the Infiltrator Mk. II as the starting point.   The Mousquetaire was designed to offer a trooper variant that used the MagShot Gauss Rifle.
+Capabilities:
+The Mousquetaire masses a full 1,000 kg, placing it in the medium weight class.   Like the Infiltrator Mk. II, the Mousquetaire can jump a full 90 meters.   Unlike the Infiltrator Mk. II, the Mousquetaire does not have attachments for a parafoil and mounts 500 kg of basic armor plating, giving protection equal to that of the Clan Elemental.   A feat many engineers try to attain with their designs.   Each arm ends in a fully function five-fingered hand, which has had the dexterity fine tuned allowing better control.   Though the Mousquetaire is still unable to use conventional infantry weapons such as pistols or rifles, it can make use of melee weapons and explosives such as grenades.   The main and only armament of the Mousquetaire is the MagShot Gauss Rifle.   Like the Infiltrator Mk. II, the MagShot slides over the right hand, securing to the arm and becoming an integrated weapons system.   The MagShot offers impressive range, capable of engaging targets out to over a kilometer, with a magazine of twenty shots gives favorable staying power.   The physical appearance of the Mousquetaire was altered, appearing similar to the Musketeer.   Traces of the Infiltrator Mk. II are still evident.
+Variants:
+Because the majority of MagShot Gauss Rifles are paired with the Infiltrator Mk. II or select Special Operations troopers, engineers created the Mousquetaire Mk. II, which uses the more readily available Grand Mauler Gauss Rifle. The Grand Mauler is given an impressive magazine of ammunition, storing forty-rounds worth.   The Mk. II also has two secondary weapon hardpoints fitted to the left forearm, for combat shotguns, laser and automatic rifles, and hand flamers.   The final addition to the Mk. II is a multi-spectrum searchlight to the helmet.
+Deployment
+Development of the Mousquetaire began in 3067, but the Jihad delayed the actual R&D and production to the early 3080's.   The Mousquetaire is proven to be a popular design with those who use them, but limited production of the MagShot Gauss Rifle have kept what Mousquetaires are in service to the Federated Suns.   Some Republic of the Sphere units also use the Mousquetaire.
+Type/Model: |
+Mousquetaire Battle Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid |
+0 |
+175 |
+Motive System: |
+Ground Movement (1 MP) |
+0 |
+0 |
+|
+Jump Jets (3 MP) |
+0 |
+150 |
+Armor Type: |
+10 Points Standard |
+0 |
+500 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Basic Manipulator |
+0 |
+0 |
+Right Arm: |
+Basic Manipulator |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Magshot Gauss Rifle |
+RA |
+20 |
+3 |
+175 |
+|
+TOTALS: |
+|
+|
+3 |
+1,000 |
+|
+Slots & Mass Left: |
+|
+|
+7 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+443,510 C-Bills |
+Battle Value: |
+49 (196 for 4) |
+Cost per BV: |
+9,051 |
+Weapon Value: |
+28 (Ratio=.57) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 1/1/-,   Overheat: 0 |
+|
+Point Value: 2,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/8/8/6,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: -1, Running: -2, Sprinting: -3 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +3,   DEX: 0,   RFL: 0 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Warhawk |
+0 |
+5/11/2004 |
+|
+The Mk II is an impressive variant. Would it be possible for me to buy a couple of companies worth for my own forces?
+The undisputed master at developing BA. |
+|

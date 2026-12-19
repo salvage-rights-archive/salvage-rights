@@ -1,0 +1,122 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=83
+WAYBACK CAPTURE: 20000614050257
+FILE: pages/solaris7/s7_old_ships_83.html
+TITLE: Hunter Class Jumpship
+
+Hunter Class Jumpship
+Designer: e-mail-removed
+Tech: Clan
+Introduced: 2832
+Mass: 95,000 tons
+Length: 302 meters
+Width: N/A meters
+Height: N/A meters
+Sail Diameter: 852 meters
+Fuel: 93 (186) tons
+Tons/Burn-day: 9.77
+Safe Thrust: 0.1G
+Maximum Thrust:
+Sail Integrity: 3
+KF Drive Integrity: 3
+Heat Sinks: 93
+Structural Integrity: 1
+Armor
+Fore: 8
+Fore-Sides: 6
+Aft-Sides: 6
+Aft: 8
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+AL |
+SRM |
+6 |
+2 |
+2 |
+- |
+- |
+- |
+AR |
+SRM |
+6 |
+2 |
+2 |
+- |
+- |
+- |
+FL |
+Pulse |
+20 |
+2 |
+2 |
+2 |
+- |
+- |
+FR |
+Pulse |
+20 |
+2 |
+2 |
+2 |
+- |
+- |
+Nose |
+Pulse |
+10 |
+1 |
+1 |
+1 |
+- |
+- |
+Nose |
+SRM |
+3 |
+1 |
+1 |
+- |
+- |
+- |
+Nose |
+Point |
+2 |
+1 |
+- |
+- |
+- |
+- |
+Cargo: 1,097 tons
+Bay 1:
+Cargo
+()
+1
+Door(s)
+Bay 2:
+Cargo
+()
+1 Door(s)
+Bay 3:
+Cargo
+()
+1 Door(s)
+Dropship Capacity: 1
+Grav Deck: None
+Escape Pods: 0
+Life Boats: 4
+Crew: 10
+Armament
+5 large pulse lasers
+2 anti-missile systems
+5 Streak SRM 4s
+4 tons AMS ammo
+5 tons Streak ammo
+Notes: There is a version equipped with a
+LI-F battery, but that leaves only 147
+tons for cargo space.
+History:

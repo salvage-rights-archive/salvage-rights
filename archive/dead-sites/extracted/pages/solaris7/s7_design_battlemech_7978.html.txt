@@ -1,0 +1,220 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7978
+WAYBACK CAPTURE: 20071014042230
+FILE: pages/solaris7/s7_design_battlemech_7978.html
+TITLE: Xerxes XER-3E
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7978
+SUNDAY, MARCH 04, 2007
+UPDATE: 3/12/2007
+96 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7978]
+|
+Xerxes XER-3E |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JULY 15, 3065 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+10  |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+7.5 |
+13.5 |
+Head |
+3 |
+9 |
+Center Torso |
+23 |
+35/8 |
+L/R Torso |
+16 |
+22/8 |
+L/R Arm |
+12 |
+22 |
+L/R Leg |
+16 |
+30 |
+|
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Medium Laser |
+RA |
+1 |
+1
+|
+1 |
+LRM-10 |
+LT |
+2 |
+5 |
+1 |
+LRM-10 |
+RT |
+2 |
+5 |
+1 |
+SRM-6 |
+LT |
+2 |
+3 |
+1 |
+SRM-6 |
+RT |
+2 |
+3 |
+2 |
+Ammo (LRM-10) 12 |
+LT |
+2 |
+2 |
+2 |
+Ammo (LRM-10) 12 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Ammo (SRM-6) 15 |
+LT |
+1 |
+1 |
+1 |
+Ammo (SRM-6) 15 |
+RT |
+1 |
+1 |
+1 |
+Artemis IV FCS |
+LT |
+1 |
+1 |
+|
+|
+|
+|
+|
+|
+Totals |
+|
+21 |
+29 |
+Overview: |
+The Xerxes was a attempt to produce a good ranged fighting mech with relative agility and precise targeting with lase backup. the first prototype of this mech appeared in 3049 and many configurations have been tested so far this being the most effective and lowest cost being arond the cost of a medium mech. its first called to arm happend around 3061 where only 7 where produced but they where overall very powerful and had a good mixed ranged platform of weapons able to assault from afar but do a good amont of damage at close range. after the first 7 prototypes where produced mass production started. |
+Capabilities: |
+the Xerxes has a great mixed missile platform and a good amount of laser weaponry as backup in case ammo runs out. although not uvh capabilities the Xerxes is good enough to get the job done with a little imagination. |
+Configuration / Variants: |
+although a wide sucess only one variant exists. |
+Battle History: |
+the Xerxes has had alot of deployment and they where all sucessful and able to defend themselves in combat |
+Deployment: |
+only deployed by the draconis combine. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Toodles |
+0 |
+3/6/2007 |
+3/21/2007 |
+fixed many of the problems for some reason the Post new standard battlemechn button hates me because it always goes to level 3 on me. |
+MajorTom |
+0 |
+3/5/2007 |
+3/5/2007 |
+Actually, this design is not overweight, you just forgot to post the Artemis for all launchers (when I drew it up in HMP, I was able to put Artemis on both the LRM's and SRM's, hope that's what you were going for). Overall, not terribly shabby, sort of an Archer-Redux, but it lacks way to much firepower for the modern battlefield.
+I know they're new and so not many people know of them yet, but the MML system would be perfect for this 'mech. MML's can fire both LRM's and SRM's with a single system, rather then carrying both as you have here.
+A pair of MML-9's (they weigh 6 tons & 5 crits each) w/ 6 tons of ammo and Artemis would do nicely, saving you 6 tons overall. I used that tonnage for a Large ER Laser and another Medium Laser and switched out the single heat sinks for double in my version.
+Anyway, I would also like to see this 'mech as a pure level one design since, outside of the Artemis and CASE, that's pretty much what it is. You could then push the design as the DCMS's Archer since, IIRC, they don't produce the ARC, or for that matter it's smaller brothers, the Crusader and Catapult. |
+Ironraven |
+0 |
+3/4/2007 |
+|
+Great art, but what are you using the Artemis on? The SRMs or the LRMs? I'd also worry about the CT lasers if that is an accurate depiction. Other than that, if it had DHSs it would be a very solid trooper mech. Those are basically standard on any L2 mech for obvious reasons.
+Oh, why is it L3? |
+Ice Hellion |
+0 |
+3/4/2007 |
+|
+You have some problems: you are two tons too heavy because you should use Artemis IV on either your SRM or your LRM to follow the rules and you are using simple Heat Sinks, making this design vulnerable to heat.
+Apart from that, it looks fine. |
+|

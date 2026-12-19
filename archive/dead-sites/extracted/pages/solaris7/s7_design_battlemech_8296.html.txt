@@ -1,0 +1,428 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8296
+WAYBACK CAPTURE: 20071014042700
+FILE: pages/solaris7/s7_design_battlemech_8296.html
+TITLE: Salvatoris Omni
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8296
+MONDAY, APRIL 16, 2007
+UPDATE: 4/16/2007
+44 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8296]
+|
+Salvatoris Omni |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JULY 15, 3065 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 275 |
+8T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+5.5 |
+11.5 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+30/5 |
+L/R Torso |
+13 |
+21/5 |
+L/R Arm |
+9 |
+18 |
+L/R Leg |
+13 |
+26 |
+|
+|
+Primary |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LRM-15 |
+LA |
+3 |
+7 |
+1 |
+LRM-15 |
+RA |
+3 |
+7 |
+1 |
+Small Pulse Laser |
+LT |
+1 |
+1 |
+1 |
+Small Pulse Laser |
+RT |
+1 |
+1 |
+1 |
+Artemis IV FCS |
+LA |
+1 |
+1 |
+1 |
+Artemis IV FCS |
+RA |
+1 |
+1 |
+2 |
+Ammo (LRM-15) 8 |
+LT |
+2 |
+2 |
+2 |
+Ammo (LRM-15) 8 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+C3 Slave |
+H |
+1 |
+1 |
+|
+Totals |
+|
+17 |
+24 |
+Alpha |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C3 Slave |
+H |
+1 |
+1 |
+1 |
+Gauss Rifle |
+RA |
+7 |
+15 |
+2 |
+Medium Pulse Laser |
+RA |
+2 |
+4 |
+4 |
+Ammo (Gauss Rifle) 8 |
+LT |
+4 |
+4 |
+|
+Totals |
+|
+13 |
+24 |
+Beta |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C3 Slave |
+H |
+1 |
+1 |
+1 |
+MRM-20 |
+LA |
+3 |
+7 |
+1 |
+MRM-20 |
+RA |
+3 |
+7 |
+1 |
+ER Medium Laser |
+LT |
+1 |
+1 |
+1 |
+ER Medium Laser |
+RT |
+1 |
+1 |
+2 |
+Ammo (MRM-20) 12 |
+LT |
+2 |
+2 |
+2 |
+Ammo (MRM-20) 12 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+|
+Totals |
+|
+19 |
+24 |
+Delta |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C3 Slave |
+H |
+1 |
+1 |
+2 |
+SRM-6 |
+LA |
+4 |
+6 |
+2 |
+SRM-6 |
+RA |
+4 |
+6 |
+2 |
+Ammo (SRM-6) 15 |
+LT |
+2 |
+2 |
+2 |
+Ammo (SRM-6) 15 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Medium Pulse Laser |
+LT |
+1 |
+2 |
+1 |
+Medium Pulse Laser |
+RT |
+1 |
+2 |
+1 |
+Small Pulse Laser |
+LT |
+1 |
+1 |
+1 |
+Small Pulse Laser |
+RT |
+1 |
+1 |
+|
+Totals |
+|
+19 |
+24 |
+Gamma |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C3 Slave |
+H |
+1 |
+1 |
+1 |
+Autocannon/20 |
+RA |
+10 |
+14 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+1 |
+LRM-5 |
+LA |
+1 |
+2 |
+1 |
+Ammo (LRM-5) 24 |
+LT |
+1 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+4 |
+Ammo (Autocannon/20) 5 |
+RT |
+4 |
+4 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+20 |
+24 |
+Overview: |
+the Salvatoris is a omni based off the older black hawk. it has a exceptional sniping capability similar to that of the Makak.developed in 3062 as a another missile based sniper it was proven to be so effective to the point where thety decided to make it a omnimech. during its test trials it annihilated near all the targets with near precise accuracy and a great amount of force. during its days of use they where seen on fields firing several salvos of missles at slower mech that stay behind to provide support. although expensive due to the cost of the XL engine in many situations they are deathly effective snipers or brawlers depending on the variant. one of the Salvatorises most famous deployment was a word of blake attack where there where was a prototype mech referred As the "preta" when the Preta found out the 2 Salvatorises where and blindly ram towards one of the salvatorises but has its right arm blown off by around 6 missles launched at it. it then had a critical shot in the left leg and had the bottom of its right leg blown off and the preta fell and skidded 500 feet across the ground before stopping. after that encounter with the "preta" the salvatoris was immediatley one of the most popular mechs in the draconis combine and was orderd for mass production and them to be sent to the front lines of many armies. |
+Capabilities: |
+being a omni there is a brief description for every version of the Salvatoris nad there is of moment aroun 5 variants Primary- the Primary is a great sniper and has a great usage as a heavy recon and can fire several salvos of missiles as a sniper and has close in protection that is used to fend off enemies or try to ward off elementals. Alpha- a great alternative to the Primary version that carrys a gauss rifle and 2 medium pulse lasers giving it a good sniper weapon and a good close in protection. it might not have as much range as the primary but still is a great sniper. Beta- similar to the primary variant except has twin MRM 20's and 2 ER medium lasers plus 4 jumpjets making a great variant to guard breach points and fend off attackers. it is also a great mech to have when the Primary variant is around as protection. Delta - a grat urbanfighter that has alot of close in weapons that allow it to brawl in urban situations. although it lacks jump jets it still is a devastating variant of the Salvatoris that is also a great breaching mech to send into enemy lines. Gamma- this Variant is a mix between all of the other variants that contains traits as a brawler, a sniper and a breaching mech giving that it can assault other mechs with a great amount of firepower and force. |
+Configuration / Variants: |
+being a omni there is several variants but each have specific purpose and all have the incursion of a C3 slave making it a accurate mech able to depict alot of inforamtion to lance mates and give it the ability to be a good lance leader. |
+Battle History: |
+They are a constant in many situations and have alot of specific purposes to them making them common to see on several fronts being that to some they are miniature omni quickdraws that have several purposes due to the gap between all the variants. they are also seen partrolling the Draconis/ federated suns border to make sure that and federated suns mechs do not perform raids on any draconis deployed bases. |
+Deployment: |
+only in use by the draconis combine |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+4/22/2007 |
+|
+Not a bad design. Comparing its primary version to the Makak is a bit unfair to it: it is much better thanks to its heavier firepower.
+Alpha would be the sniper while Primary would be the missile shower (no precise fire is allowed).
+I like Beta and its middle range firepower.
+To be perfect in its intended role, maybe you should give it Streak SRM-4.
+Finally, Gamma is a mix between all these versions and is a bit lacking in most areas. Giving it a smaller AC would have been a good idea (allowing for a better LRM).
+What I would have expected from a version would have been a C3 Master, giving a lance of Salvatoris the capacity to be autonomous.
+Nice job. |
+Toodles |
+0 |
+4/16/2007 |
+|
+sorry weight problem with 2. i'll fix it later. |
+|

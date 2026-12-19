@@ -1,0 +1,277 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10022
+WAYBACK CAPTURE: 20080531172036
+FILE: pages/solaris7/s7_design_battlemech_10022.html
+TITLE: Stone Rhino (Behemoth) X
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10022
+SUNDAY, MAY 25, 2008
+UPDATE: 5/26/2008
+56 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10022]
+Stone Rhino (Behemoth) X |
+Level: |
+Custom
+Level 3
+/ 3067 |
+Technology: |
+Clan
+Biped |
+Tonnage: |
+100
+Tons |
+Designer: |
+Nova Captain Daniel
+|
+Armory: |
+Some Random Designs (+Minis!)
+|
+|
+Faction Availability |
+|
+All Clan Factions |
+Clan |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JUNE
+13, 3067 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+Not a serious design. Just playing around with Maximum Tech (Think Zeus X). BattleMech Technical Readout
+Type/Model: |
+Stone Rhino (Behemoth) X |
+Tech: |
+Clan / 3025 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 3, Standard design |
+|
+|
+Mass: |
+100 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+200 Fusion |
+Walking Speed: |
+21.6 km/h |
+Maximum Speed: |
+21.6 km/h |
+Jump Jets: |
+2 Standard Jump Jets |
+Jump Capacity: |
+60 meters |
+Armor Type: |
+Hardened |
+Armament:
+2 ER PPCs
+8 ER Medium Lasers
+1 Gauss Rifle
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Stone Rhino (Behemoth) X |
+Mass: |
+100 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+152 pts Endo Steel |
+7 |
+5.00 |
+(Endo Steel Loc: 1 HD, 2 LA, 2 RA, 2 LT) |
+Engine: |
+200 |
+6 |
+8.50 |
+Walking MP: |
+2 |
+|
+|
+Running MP: |
+2 |
+|
+|
+Jumping MP: |
+2 |
+|
+|
+Heat Sinks: |
+16 Double [32] |
+16 |
+6.00 |
+(Heat Sink Loc: 2 LA, 2 RA, 2 LT, 1 LL, 1 RL) |
+Gyro: |
+|
+4 |
+2.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA+LA |
+14 |
+.00 |
+Armor Factor: |
+280 pts Hardened |
+0 |
+35.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+31 |
+45 |
+|
+Center Torso (Rear): |
+|
+16 |
+|
+L/R Side Torso: |
+21 |
+30/30 |
+|
+L/R Side Torso (Rear): |
+|
+12/12 |
+|
+L/R Arm: |
+17 |
+28/28 |
+|
+L/R Leg: |
+21 |
+35/35 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+2 |
+6.00 |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 ER PPC |
+LA |
+15 |
+|
+2 |
+6.00 |
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 Gauss Rifle |
+RT(T) |
+1 |
+24 |
+9 |
+15.00 |
+(Ammo Loc: 1 RT, 2 CT) |
+1 ER Medium Laser |
+RT(R) |
+5 |
+|
+1 |
+1.00 |
+2 ER Medium Lasers |
+RT |
+10 |
+|
+2 |
+2.00 |
+1 ER Medium Laser |
+LT(R) |
+5 |
+|
+1 |
+1.00 |
+2 ER Medium Lasers |
+LT |
+10 |
+|
+2 |
+2.00 |
+2 Standard Jump Jets: |
+|
+|
+|
+2 |
+4.00 |
+(Jump Jet Loc: 1 LT, 1 RT) |
+Turret Equipment: |
+Right Shoulder |
+|
+|
+1 |
+1.50 |
+TOTALS: |
+|
+71 |
+|
+76 |
+100.00 |
+Crits & Tons Left: |
+|
+|
+|
+2 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+10,403,666 C-Bills |
+Battle Value: |
+2,600 |
+Cost per BV: |
+4,001.41 |
+Weapon Value: |
+5,378 / 5,378 (Ratio = 2.07 / 2.07) |
+Damage Factors:     |
+SRDmg = 45; MRDmg = 28; LRDmg = 19 |
+BattleForce2: |
+MP: 2J,    Armor/Structure: 7/8 |
+|
+Damage PB/M/L: 6/5/2,    Overheat: 4 |
+|
+Class: MA,    Point Value: 26 |
+Created with HeavyMetal Pro
+|
+User Reviews
+5/26/2008
+Prince of Darkness
+Interesting is the proper word, and like Ice said, only it's incredibly low speed would save anything else that would try to attack it.
+I kinda like it, but I wonder why...
+5/26/2008
+Ice Hellion
+An impressive firepower but way to slow and unable to use it efficiently, which would probably save its opponents.
+5/26/2008
+Toodles
+Wow, interesting to say the least. For me, it is Way to slow to really pose a threat. i would try to find a way to get it to 3/4, or possibly get 4 ER pulse lasers for the 8 ER mediums.
+Design Updated on 5/26/2008 12:34:04 AM

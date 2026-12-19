@@ -1,0 +1,233 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=15067
+WAYBACK CAPTURE: 20110726090245
+FILE: pages/solaris7/s7_design_battlemech_15067.html
+TITLE: Hellcat HLCT
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15067
+SUNDAY, APRIL 17, 2011
+172 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15067 ]
+Hellcat HLCT
+Level: Custom Level 2 / 3067
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 70 Tons
+Designer: Darkwarrior
+Armory: WarForge Industry
+Hellcat HLCT-1
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3070 |
+Earliest Production Year: |
+3067 |
+Extinct By: |
+Never |
+Chassis: |
+Unknown Standard |
+Power Plant: |
+Unknown 210 Fusion Engine |
+Cruising Speed: |
+32.400000000000006 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Unknown Standard Armor |
+Armament: |
+2 Heavy PPCs |
+10 Medium Lasers |
+Manufacturer: |
+Unknown |
+Primary Factory: |
+Unknown |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+2 points for heavy PPCs
+2 points for -1 to gunnery
+1 points for 5 ton weight increase
+1 point for double heatsinks
+Overview
+Cole: HULK SMASH!!!
+Tech: Do you have to do that every time your mech starts up?
+Cole: Well would you prefer that I make my mech do the robot every time it starts up instead?
+Tech: Really? Why do I get stuck with the smart alack?
+Cole: Well I love you too then.
+Tech: Just shut up and start the training exercise.
+Cole: Can I get a muffin first?
+Tech: What? No! Just go.
+Cole: It needs a muffin button...
+Capabilities
+The Hellcat has become known as something of a pocket assault mech capable of going up against 80 ton mechs. Built around a pair of heavy PPCs the mech has excellent long range punch but necessitated close range weaponry to cover the minimum range of the PPC. Double heat sinks were a must for this mech due to the large heat output of the heavy PPCs and the mech packs enough heat sinks to keep cool while firing both of them and standing still. Medium lasers were installed on the mech to cover the minimum range of the PPCs. Ten of them are used on the mech and are enough to allow the mech to wade into close range combat and to make any mech think twice before closing range. This allows the mech to serve in the role of fire support and as a brawler. Its speed is comparable to an assault mech and is the only down side to the mech but 13 tons of armor allow it to take a beating and keep on going which helps to make up for the slow speed.
+The mech is a solid design and when paired with a good pilot, or a crazy one, should perform well. When paired with I'M A PRETTY PRINCESS!!! I told you. IT. NEEDS. A. MUFFIN. BUTTON!!!
+**** This pilots read/write access ****
+**** to mech documentation has  ****
+****               been revoked!             ****
+Battle History
+Awaiting completion of combat trials.
+Deployment
+Just now beginning trials in the WAKAMOLE tournament.
+Technology Base: |
+Inner Sphere |
+70.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+6,167,600 C-Bills |
+BV2: |
+1,839 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+7.00 |
+Engine: |
+210 |
+Fusion Engine |
+9.00 |
+Walking MP: |
+3 |
+Running MP: |
+5 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+15 (30) - Double (8 in engine) |
+5.00 |
+Heat Sink Locations: 2 LT, 2 RT, 1 LA, 2 RA |
+Gyro: |
+GyroStandard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA    R: SH+UA+LA |
+Armor: |
+208 points - Standard Armor |
+13.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+22 |
+32 |
+Center Torso (rear): |
+|
+9 |
+R/L Torso: |
+15 |
+22 |
+R/L Torso (rear): |
+|
+8 |
+R/L Arm: |
+11 |
+22 |
+R/L Leg: |
+15 |
+27 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+3 Medium Lasers |
+RA |
+9 |
+3 |
+3.00 |
+3 Medium Lasers |
+LA |
+9 |
+3 |
+3.00 |
+Heavy PPC |
+RT |
+15 |
+4 |
+10.00 |
+Medium Laser |
+RT |
+3 |
+1 |
+1.00 |
+Heavy PPC |
+LT |
+15 |
+4 |
+10.00 |
+Medium Laser |
+LT |
+3 |
+1 |
+1.00 |
+2 Medium Lasers |
+CT |
+6 |
+2 |
+2.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 18 |
+3 |
+4 |
+5 |
+2 |
+0 |
+3 |
+3 |
+Structure: 6 |
+|
+Special Abilities: ENE, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+4/19/2011
+Ice Hellion
+A bit slow for its size but it packs a powerful punch and can use it.
+Interesting trade-off.
+4/18/2011
+Warhawk
+Not only that Dark, but the name is the same as an aerospace fighter also. Unique and nasty for the size. Lots of crit seeking with the ML's.
+4/17/2011
+Cypher
+not too bad at all and its got the dbza reference definite points for style good job
+4/17/2011
+4   Greywolf79
+Nice looking stats for the machine. However your math for the points is off... You still have 1 point left (1 points = +5 tons, 2 points = +10 tons). So you can use the point for something else or you can add 5 tons and modify it - assuming you can do it before midnight tonight...
+Design Updated on 4/17/2011 7:52:41 PM
+Design Updated on 4/17/2011 7:37:20 PM
+4/17/2011
+Darkwarrior
+Added fluff.
+@ Greywolf 79:
+Yeah, I had caught that mistake while trying to write the fluff for it and fixed it. It now has a -1 to gunnery. For some reason I was thinking that a 5 ton weight increase was 2 points.
+@ Cypher:
+I was originally thinking about calling it the Recoom and having the fluff be in a WWE style after Recoom in DBZ Abridged. I may still change name later so that I can use the name on a tank as the Hellcat is actually a WWII tank destroyer.

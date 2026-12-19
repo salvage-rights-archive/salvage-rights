@@ -1,0 +1,186 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=88
+WAYBACK CAPTURE: 20071012184049
+FILE: pages/solaris7/s7_design_battle-armor_88.html
+TITLE: Ranger PA(L)
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #88
+FRIDAY, OCTOBER 29, 2004
+1244 DOWNLOADS
+Ranger PA(L)  |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere PA(L) Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE AUGUST 18, 2750 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+Type/Model: |
+Ranger PA(L) |
+Tech: |
+Inner Sphere / 2750 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+PA(L)/Exoskeleton (0 - 400 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+10.8 km/h |
+Jump Capacity: |
+120 meters |
+Armor Type: |
+Standard |
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+The Ranger Powered Armor(Light) or PA(L) suit is a creation of the old Star League, and was intended to be a mass-produced version of the Nighthawk, and replace conventional Jump Infantry.   Conventional infantry, whether foot, jump, motorized or mechanized have always suffered from poor mobility and poor armor protection.   The Ranger program was created to rectify this, using data collected in the use of the Nighthawk .   Unlike the Nighthawk however, the Ranger was expected to have a very public deployment.   Budget cuts and politics however saw the Ranger program cancelled, with the few completed prototypes locked away to collect dust.
+Capabilities:
+The Ranger wraps the soldier in a titanium frame, which supports the 400 kg of kit.   To ensure that the soldier can make use of his suit, the Ranger PA(L) suit makes use of myomers, which enhance the mobility, agility, and strength of the Ranger.   The Ranger is fitted with a modified jump pack, which allows the Ranger to jump an additional 30 meters.   In addition to the soldier's standard issue weapon, the Ranger is equipped with integral armament, built into the forearms.   The right arm features a flamer and automatic shotgun, while the left is fitted with a laser rifle and submachinegun.   For protection, the Ranger features 100 kg of plating, allowing to stop direct hits from 'Mech-grade machine guns.
+Deployment
+One of the main obstacles of the Ranger was its size.   Despite its advantages, it was still fairly heavy, nearly a half ton.   This prevented the Ranger from making use of normal infantry transports.
+Type/Model: |
+Ranger PA(L) |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+PA(L) Class Humanoid |
+0 |
+80 |
+Motive System: |
+Ground Movement (1 MP) |
+0 |
+0 |
+|
+Jump Jets (3 MP) |
+0 |
+75 |
+|
+Jump Booster (Body, +1 Jump MP) |
+2 |
+125 |
+Armor Type: |
+2 Points Standard |
+0 |
+100 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Armored Glove |
+0 |
+0 |
+Right Arm: |
+Armored Glove |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Anti-Personnel Weapon Mount |
+RA |
+|
+1 |
+5 |
+|
+Flamer Pistol |
+RA |
+|
+0 |
+0 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+1 |
+5 |
+|
+Laser Rifle |
+LA |
+|
+0 |
+0 |
+|
+Anti-Personnel Weapon Mount |
+RA |
+|
+1 |
+5 |
+|
+Shotgun, Automatic |
+RA |
+48 |
+0 |
+0 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+1 |
+5 |
+|
+Sub-Machine Gun |
+LA |
+200 |
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+6 |
+400 |
+|
+Slots & Mass Left: |
+|
+|
+0 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+303,608 C-Bills |
+Battle Value: |
+8 (32 for 4) |
+Cost per BV: |
+37,951 |
+Weapon Value: |
+2 (Ratio=.25) |
+BattleForce2: |
+Class: IB,   MP: 4J,   Armor/Structure: 1 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 0,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 4/5/6/5,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 0,   Target Size Modifier: 0 |
+|
+Movement Modifiers: Walking: 0, Running: 0, Sprinting: 0 |
+|
+Jump: 120 m/turn |
+|
+Attribute Modifiers:   STR: 0,   DEX: 0,   RFL: 0 |
+|
+Equipment Rating: E/D/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+|

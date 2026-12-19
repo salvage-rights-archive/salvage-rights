@@ -1,0 +1,141 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=246
+WAYBACK CAPTURE: 20000420000810
+FILE: pages/solaris7/s7_old_ships_246.html
+TITLE: Lordaeron Class Jumpship
+
+Lordaeron Class Jumpship
+Designer: e-mail-removed
+Tech: Star League
+Introduced: 3060
+Mass: 350,000 tons
+Length: 750 meters
+Width: 500 meters
+Height: 500 meters
+Sail Diameter: 1,250 meters
+Fuel: 1,250 tons
+Tons/Burn-day: 39.52
+Safe Thrust: 0.2
+Maximum Thrust:
+Sail Integrity: 5
+KF Drive Integrity: 7
+Heat Sinks: 125
+Structural Integrity: 2
+Armor
+Fore: 20
+Fore-Sides: 15
+Aft-Sides: 15
+Aft: 14
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+Laser |
+11 |
+2 |
+1 |
+- |
+- |
+Y |
+AL |
+Laser |
+11 |
+2 |
+1 |
+- |
+- |
+Y |
+AR |
+Laser |
+11 |
+2 |
+1 |
+- |
+- |
+Y |
+FL |
+Laser |
+11 |
+2 |
+1 |
+- |
+- |
+Y |
+FL |
+LRM |
+12 |
+1 |
+1 |
+1 |
+- |
+Y |
+FR |
+Laser |
+11 |
+2 |
+1 |
+- |
+- |
+Y |
+FR |
+LRM |
+12 |
+1 |
+1 |
+1 |
+- |
+Y |
+Nose |
+AC |
+2 |
+3 |
+3 |
+3 |
+- |
+Y |
+Cargo: 500 tons
+Bay 1:
+Fighters
+(18)
+3
+Door(s)
+Bay 2:
+Small Craft
+(4)
+2 Door(s)
+Bay 3:
+Cargo
+()
+2 Door(s)
+Dropship Capacity: 8
+Grav Deck: 2
+Escape Pods: 3
+Life Boats: 3
+Crew: 40
+Armament
+5 Large Lasers
+5 Medium Lasers
+4 LRM-20s with Artemis
+2 Gauss Rifles
+20 tons LRM-20 ammunition
+10 tons Gauss Rifle ammunition
+Notes: Used as a transport for the Vigilante-
+and the Prowler-class patrol craft.
+Can also be used to transport the Rook-
+and Bishop-class self-defense stations.
+Also carries the Ark Royal-class defense
+ships.
+History: Designed for transporting both the new
+patrol warships recently designed by
+Dionysus Industries. It can also carry
+the new self defense weapon platforms.
+Used mainly as a system defense jumpship
+with a strong fighter support contingent
+and a strong dropship contingent as well
+as a small arsenal.

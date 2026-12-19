@@ -1,0 +1,243 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=14510
+WAYBACK CAPTURE: 20101014222940
+FILE: pages/solaris7/s7_design_battlemech_14510.html
+TITLE: Rifleman RFL-3T
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14510
+SATURDAY, OCTOBER 09, 2010
+159 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14510 ]
+Rifleman RFL-3T
+Level: Custom Level 1 / 3025
+Era [Rules]: Succession Wars [Introductory]
+Technology: Inner Sphere  Biped
+Tonnage: 60 Tons
+Designer: master arminas
+Armory: Taurus Military Industries
+Rifleman HMP (Heavy Metal Pro) File
+Faction Availability
+Type/Model: |
+Rifleman RFL-3T |
+Tech: |
+Inner Sphere / 3025 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 1, Custom design |
+|
+|
+Mass: |
+60 tons |
+Chassis: |
+Concordat Heavy 60 Standard |
+Power Plant: |
+240 Pitban Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Renault Composites 192 Standard |
+Armament:
+2 Hyades Weapons Consortium Reprisal Autocannon/5s
+3 Martin Gordan Rapier Medium Lasers
+4 Hyades Weapons Consortium Reaper Machine Guns
+Manufacturer:    Vandenberg Mechanized Industries (refit only)
+Location:    New Vandenberg
+Communications System:    Garret T-11A
+Targeting & Tracking System: Garret D2j
+Overview:
+One of the more common heavy weight BattleMech designs encountered on the Taurian Rim is the ancient RFL series Rifleman.   Used extensively by both House Davion and Liao in the present time, and a major component of SLDF forces during the Periphery Uprising prior to the Amaris Coup, salvaged Riflemen are often seen in TDF service.
+In spite of House Davions love affair with the machine, the Taurians have not been able to bring themselves to mothball usable BattleMechs, even though the thin armor and extreme heat build-up traditionally associated with this machine do not seem to fit into their modern tactical doctrine.   Rather than simply restore salvaged Riflemen to the orginal -3N configuration--or utilize one of House Davion's much disliked variants--the TDF contracted with VMI in 2982 to overhaul and rebuild existing RFL-3Ns into a new RFL-3T variation.
+The Procurement Board asked VMI for more armor, better heat efficiency, and the addition of anti-personnel capabilities, while retaining the long-range fire-support capacity of the existing unit.   Rather surprisingly, VMI succeeded in meeting and exceeding all of the Board's hopes when the first retrofitted RFL-3T walked from their New Vandenberg factory in 2985.
+Capabilities:
+VMI spent three full years overhauling the half-dozen Riflemen given to then by the TDF.   All of these ancient 'Mechs were rebuilt from the skeleton outwards, replacing stressed and malfunctioning components with modern Concordat equivilants whenever possible.   Two vital pieces of standard equipment that were retained in the design, however, were the communications and targeting systems.   Both manufactured by Garret, the comm (T-11A) and fire control (D2j) excelled at detecting, isolating, and targeting low-flying VTOLs, conventional fighters, and aerospace fighters.
+The twin Imperator A class 5 autocannon were replaced with locally produced Hyades Weapons Consortium Reprisal models, and each AC was given its own one-ton ammunition magazine containing sufficient muntions for twenty bursts of fire.   The addition of the second magazine doubled the endurance of the Taurian Rifleman compared to the standard model.   All four lasers (two Magna Mk III and two Magna Mark II) were removed during the overhaul.   Replacing the Mk IIIs in the arms were a pair of Martin-Gordan Rapier Medium Lasers, with a third set in the center torso.   Although this modification reduced the laser firepower and range of the Rifleman, it did correct much of the original's tendacy to dramatically overheat.
+To help deal with the heat burden of this machine, VMI then installed an 11th heat sink, and moved one of the original complement from the heat to the legs, matching the location of the new sink.   Now, the RFL-3T could fire all five of its major weapons without generating any excess overheat--provided that it did not move.
+A large amount of waste space was left in the right and left torsos by the removal of the Mk IIs which VMI promptly filled with the addition of four Hyades Weapons Consortium Reaper machine-guns--two in each torso.   The Reapers would more than meet the Board's requirement for anti-personnel systems, but did not create any additional stress on the engine or heat dissipation system.   A single half-ton ammunition magazine installed in the center torso provided sufficient muntions for 100 bursts of fire, or roughly twenty-five bursts per machine-gun.
+With four-and-a-half tons remaining, the design team removed the original 7.5 tons of armor plating and instead installed twelve full tons of Renault Composites 192.   Now featuring the equivilant protection of CRD-series Crusader, no one on the Board could accuse the Taurian Rifleman of being thin-skinned or an easy target.
+Although maximum damage and weapons range was reduced versus the RFL-3N, the -3T increased survivability, AP capacity, and heat efficiency, while still retaining the exceptional long-range air defense capabilities that the orginal had excelled at.   Satisfied that all of their requirements had been met, the Board authorized VMI to begin refitting all existing TDF Riflemen to the -3T standard, beginning in 2986.
+Each overhaul takes approximately three years to complete and VMI is able to handle up to half-a-dozen Riflemen at a single time.   So far, slightly more than eighty of these war-machines have gone through the overhaul and emerged reborn as RFL-3Ts.   At least seven have been sold to to foreign powers, but the remainder serve either the TDF or one of the many Noble's Regiments or planetary militias within Concordat space.
+Type/Model: |
+Rifleman RFL-3T |
+Mass: |
+60 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+99 pts Standard |
+0 |
+6.00 |
+Engine: |
+240 |
+6 |
+11.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+11 Single |
+2 |
+1.00 |
+(Heat Sink Loc: 1 LL, 1 RL) |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+192 pts Standard |
+0 |
+12.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+20 |
+26 |
+|
+Center Torso (Rear): |
+|
+9 |
+|
+L/R Side Torso: |
+14 |
+22/22 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+10 |
+20/20 |
+|
+L/R Leg: |
+14 |
+26/26 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Autocannon/5 |
+RA |
+1 |
+40 |
+6 |
+10.00 |
+(Ammo Loc: 1 LA, 1 RA) |
+1 Medium Laser |
+RA |
+3 |
+|
+1 |
+1.00 |
+1 Autocannon/5 |
+LA |
+1 |
+|
+4 |
+8.00 |
+1 Medium Laser |
+LA |
+3 |
+|
+1 |
+1.00 |
+2 Machine Guns |
+RT |
+0 |
+100 |
+3 |
+1.50 |
+(Ammo Loc: 1 CT) |
+2 Machine Guns |
+LT |
+0 |
+|
+2 |
+1.00 |
+1 Medium Laser |
+CT |
+3 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+11 |
+|
+47 |
+60.00 |
+Crits & Tons Left: |
+|
+|
+|
+31 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+4,719,200 C-Bills |
+Battle Value: |
+966 |
+Cost per BV: |
+4,885.3 |
+Weapon Value: |
+1,222 / 1,222 (Ratio = 1.27 / 1.27) |
+Damage Factors:     |
+SRDmg = 22; MRDmg = 8; LRDmg = 2 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 5/5 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 0 |
+|
+Class: MH,    Point Value: 10 |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+User Reviews
+10/12/2010
+Warlock
+Nice rifleman variant here. I think they may have gone 1 ac/5 1 lg laser insted of double ac/5s, so as to make the mech less ammo depended. But htis is still a nice design that would fit well in to the Taurus Military
+10/11/2010
+4   Greywolf79
+I like it... And the fluff is good too. Only thing I would change is the length of time for a refit, I think 3 years is a bit long. They would want them out ASAP. I would imagine a year tops but probably 6 months would be a better estimate (this does not mean they are doing this every year, they may wait for a year or 3 or whatever between offers in doing the refits though). Nice work.
+10/10/2010
+Ice Hellion
+Clearly something else but with a specific flavour.
+Did you consider putting Jump Jets on this 'Mech?
+10/10/2010
+4   Ogre4Hire
+Decent, but dropping the MGs for a pair of flamers and an extra half-ton of armor would be better.

@@ -1,0 +1,98 @@
+SOURCE: http://www.solaris7.com:80/TRO/BattleArmor/BattleArmorInfo.asp?ID=28
+WAYBACK CAPTURE: 20050924225426
+FILE: pages/solaris7/s7_design_battle-armor_28.html
+TITLE: Devestator  1
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #28
+SUNDAY, MAY 09, 2004
+436 DOWNLOADS
+Devestator  1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Assault Humanoid |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE FEBRUARY 1, 3067 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+|
+|
+BATTLE ARMOUR CONSTRUCTION REPORT
+Battle Armour Name: Devestator 1
+Tech Base: Inner Sphere
+Chassis Design: Humanoid
+Chassis Weight: Assault -Chassis Weight 1501 - 2000kg
+Chassis Movement:
+Ground Movement: 21.6 km/h
+Jump Distance: 0m
+Armour Type: Standard
+OVERVIEW
+The devestator is a heavy assault battle armor designed to be used in
+a city enviorment.
+CAPABILITITES
+Slower then most armor but faster then the average assault armor she
+carries a heavy support laser as her main weapon.She also carries a
+one shot SRM-6 launcher on her back as well as 2 AP points that can
+be either in her torso or her arms.
+DEPLOYMENT
+Assault -Chassis Weight 1501 - 2000kg Over 200 have been built and assigned to units that specilze in city and
+closed enivorment combat. Dont be surprised if your fighting in the city and wonder were some
+heavy fire is coming from and look at a window to see a heavy support laser staring at your
+mechs head.
+--------------------------------------------------------------------------------
+-- DETAILED REPORT --
+Type/Model: Devestator 1
+Chassis Details: Slots Mass
+Chassis Class: Assault Humanoid 0 550
+Motive Systems:
+Ground Movement: 2 MP 0 160
+Armor Type: 10 points Standard 0 500
+Chassis Manipulators:
+Left Arm: No Manipulators 0 0
+Right Arm: Battle Claw 0 15
+--------------------------------------------------------------------------------
+Weapons and Equipment: Loc Shots Slots Mass
+SRM 6 Launcher - OS Body N/A 5 200
+Heavy Support Laser LA 30 3 500
+Anti-Personel Weapon Mount Body N/A 1 5
+-Custom/Configurable Selection- Body N/A 0 0
+Anti-Personel Weapon Mount Body N/A 1 5
+-Custom/Configurable Selection- Body N/A 0 0
+Modular Weapon Mount LA N/A 1 10
+Mission Equipment-20kg LA N/A 1 20
+Chassis Totals: 12 2000
+Slots and Mass Left: 2 0
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Cain "Mordred" Arthur |
+0 |
+5/10/2004 |
+5/10/2004 |
+i'll fix it that asap. =)
+edit, hmmm looks like i've added to many crits for it :( |
+Ajac |
+0 |
+5/9/2004 |
+7/15/2005 |
+Oh on further note cains program is AWSOME and it will do greatly against the retail version I doubt I will buy the retail with this program out cain is doing an excellent job and I look forward to seeing it finsihed EXCELLENT JOB CAIN! and doc dont respond to any of my designs please thank you. |
+Doc |
+0 |
+5/9/2004 |
+|
+A SRM6-OS requires only 4 slots, so you might want to mention that to Cain. Otherwise, you wouldn't be able to fit both AP Mounts in the body. You should also give them fixed locations. Armor is a bit light, but it does have a slight canonesque feel to it. However, I so have a beef with your fluff. 200? C'mon man. |
+|

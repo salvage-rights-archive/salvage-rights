@@ -1,0 +1,167 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3405
+WAYBACK CAPTURE: 20080421064856
+FILE: pages/solaris7/s7_design_battlemech_3405.html
+TITLE: Warlord MR-DT3
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3405
+WEDNESDAY, JUNE 23, 2004
+UPDATE: 4/7/2005
+240 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3405]
+Warlord MR-DT3 |
+Level: |
+Custom
+Level 2
+/ 3067 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+85
+Tons |
+Designer: |
+ketsuen ryu
+|
+Armory: |
+Sons of the Dragon R&D
+|
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE AUGUST
+16, 3063 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 340 |
+13.5T |
+Gyro: |
+Standard |
+4T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+2 MP |
+Double Heat Sinks: |
+11 [22] |
+1T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+4.5 |
+16 |
+Head |
+3 |
+9 |
+Center Torso |
+27 |
+38/15 |
+L/R Torso |
+18 |
+24/12 |
+L/R Arm |
+14 |
+28 |
+L/R Leg |
+18 |
+33 |
+|
+Standard |
+Battle Value: |
+2157 |
+|
+C-Bill Cost: |
+20,248,744 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Gauss Rifle |
+RA |
+7 |
+15 |
+1 |
+Gauss Rifle |
+LA |
+7 |
+15 |
+2 |
+Ammo (Gauss Rifle) 8 |
+RT |
+2 |
+2 |
+2 |
+Ammo (Gauss Rifle) 8 |
+LT |
+2 |
+2 |
+1 |
+Medium Pulse Laser |
+RT |
+1 |
+2 |
+1 |
+Medium Pulse Laser |
+LT |
+1 |
+2 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Medium Laser |
+CT(R) |
+1 |
+1 |
+1 |
+Jump Jets |
+RT |
+1 |
+1 |
+1 |
+Jump Jets |
+LT |
+1 |
+1 |
+|
+Totals |
+|
+25 |
+43 |
+|
+Overview: |
+The Cerberus has since 3055 been a strongly favored Assault Mech for its paired Gauss Rifles. However it did have several draw backs to the design which were never addressed, primarily its extremely weak armor for its size. In 3059 Jez Rictheron approached Lexatech Industries with a request for design schematics for the Cerberus and an offer to redesign the unit, sharing production of any product with them. After some tense negotiating, and an offer of dual production rights to the Akula AKU-6, Rictheron got the plans.
+R&D teams 4 and 32 poured over the schematics picking out the weak points and problems with the design, tearing the plans down to their earliest theories and building them back up. In 3060 as the new plans were approaching completion a falling out between Rictheron and the executives of Lexatech. Both agreed to go their seperate ways with Akula production being turned back over to SotD R&D and plans returned to Lexatech. However it turned out that the new Cerberus developed by the R&D teams was different enough from its parent design that it was declared legally seperate from those plans.
+Instead the Sons of the Dragon R&D decided to use the chassis developed for the modern Battlemaster upgrade. This more befitted the new armoring of the unit and manueverability. In 3063 the new mech entered the open market. Billed as the Warlord assault battlemech it has picked up the Cerberus nickname again privately amoung its pilots. |
+Capabilities: |
+The new Warlord mech has dropped ten tons from the original Cerberus design while retaining the same velocity. A pair of JumpJets drastically improves the manueverability of the Warlord over its parent design. The rear mount machine guns were replaced with a single medium laser, allowing it to operate against infantry, battle armor, or mechs at much safer ranges. The greatest upgrade of the Warlord over the Cerberus was the inclusion of 5 tons more armor. |
+|

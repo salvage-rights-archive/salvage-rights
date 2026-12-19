@@ -1,0 +1,354 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=85
+WAYBACK CAPTURE: 20000614155717
+FILE: pages/solaris7/s7_old_ships_85.html
+TITLE: Comitatus Class Jumpship
+
+Comitatus Class Jumpship
+Designer: e-mail-removed
+Tech: Clan
+Introduced: 2995
+Mass: 250,000 tons
+Length: 680 meters
+Width: N/A meters
+Height: N/A meters
+Sail Diameter: 1,150 meters
+Fuel: 460 (230) tons
+Tons/Burn-day: 39.52
+Safe Thrust: 0.1G
+Maximum Thrust:
+Sail Integrity: 4
+KF Drive Integrity: 5
+Heat Sinks: 122
+Structural Integrity: 1
+Armor
+Fore: 16
+Fore-Sides: 14
+Aft-Sides: 12
+Aft: 16
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+AC |
+1 |
+2 |
+2 |
+2 |
+- |
+- |
+Aft |
+LRM |
+12 |
+3 |
+3 |
+3 |
+- |
+- |
+Aft |
+Point |
+2 |
+1 |
+- |
+- |
+- |
+- |
+Aft |
+PPC |
+15 |
+2 |
+2 |
+2 |
+- |
+- |
+Aft |
+Pulse |
+18 |
+2 |
+2 |
+1 |
+- |
+- |
+Aft |
+SRM |
+4 |
+1 |
+1 |
+- |
+- |
+- |
+AL |
+Laser |
+2 |
+2 |
+1 |
+1 |
+- |
+- |
+AL |
+LRM |
+12 |
+3 |
+3 |
+3 |
+- |
+- |
+AL |
+Point |
+2 |
+1 |
+- |
+- |
+- |
+- |
+AL |
+Pulse |
+10 |
+1 |
+1 |
+1 |
+- |
+- |
+AL |
+SRM |
+4 |
+1 |
+1 |
+- |
+- |
+- |
+AR |
+Laser |
+17 |
+2 |
+2 |
+1 |
+1 |
+- |
+AR |
+LRM |
+12 |
+3 |
+3 |
+3 |
+- |
+- |
+AR |
+Point |
+2 |
+1 |
+- |
+- |
+- |
+- |
+AR |
+Pulse |
+10 |
+1 |
+1 |
+1 |
+- |
+- |
+AR |
+SRM |
+4 |
+1 |
+1 |
+- |
+- |
+- |
+FL |
+AC |
+14 |
+3 |
+3 |
+- |
+- |
+- |
+FL |
+Laser |
+17 |
+2 |
+2 |
+1 |
+1 |
+- |
+FL |
+LRM |
+12 |
+3 |
+3 |
+3 |
+- |
+- |
+FL |
+Point |
+2 |
+1 |
+- |
+- |
+- |
+- |
+FL |
+Pulse |
+10 |
+1 |
+1 |
+1 |
+- |
+- |
+FL |
+SRM |
+4 |
+1 |
+1 |
+- |
+- |
+- |
+FR |
+AC |
+14 |
+3 |
+3 |
+- |
+- |
+- |
+FR |
+Laser |
+17 |
+2 |
+2 |
+1 |
+1 |
+- |
+FR |
+LRM |
+12 |
+3 |
+3 |
+3 |
+- |
+- |
+FR |
+Point |
+2 |
+1 |
+- |
+- |
+- |
+- |
+FR |
+Pulse |
+10 |
+1 |
+1 |
+1 |
+- |
+- |
+FR |
+SRM |
+4 |
+1 |
+1 |
+- |
+- |
+- |
+Nose |
+AC |
+1 |
+2 |
+2 |
+2 |
+- |
+- |
+Nose |
+Laser |
+34 |
+3 |
+3 |
+2 |
+2 |
+- |
+Nose |
+LRM |
+12 |
+3 |
+3 |
+3 |
+- |
+- |
+Nose |
+Point |
+2 |
+1 |
+- |
+- |
+- |
+- |
+Nose |
+PPC |
+15 |
+2 |
+2 |
+2 |
+- |
+- |
+Nose |
+Pulse |
+18 |
+2 |
+2 |
+1 |
+- |
+- |
+Nose |
+SRM |
+4 |
+1 |
+1 |
+- |
+- |
+- |
+Cargo: 769 tons
+Bay 1:
+Fighters
+(20)
+2
+Door(s)
+Bay 2:
+Elementals
+(5pt)
+2 Door(s)
+Bay 3:
+Small Craft
+(5)
+1 Door(s)
+Dropship Capacity: 1
+Grav Deck: 1
+Escape Pods: 0
+Life Boats: 4
+Crew: 45
+Armament
+6 ER large lasers
+6 ER medium lasers
+2 ER PPCs
+6 large pulse lasers
+4 medium pulse lasers
+12 anti-missile systems
+2 gauss rifles
+2 Ultra AC 20s
+12 LRM 20s with Artemis
+6 Streak SRM 6s
+48 tons AMS ammo
+5 tons gauss ammo
+10 tons Ultra AC ammo
+24 tons LRM ammo
+6 tons Streak ammo
+Notes: Equipped with ferro-aluminum armor.
+History:

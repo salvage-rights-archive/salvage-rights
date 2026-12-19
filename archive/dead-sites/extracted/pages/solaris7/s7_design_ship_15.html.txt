@@ -1,0 +1,158 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=15
+WAYBACK CAPTURE: 20050907222316
+FILE: pages/solaris7/s7_design_ship_15.html
+TITLE: Indepdence Light Carrier 1
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #15
+FRIDAY, APRIL 23, 2004
+189 DOWNLOADS
+Indepdence Light Carrier 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Warship |
+Tonnage: |
+200,000 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Indepdence Light Carrier HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE AUGUST 18, 3067 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Indepdence Light Carrier
+Tech: Inner Sphere / 3067
+Vessel Type: WarShip
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 200,000 tons
+K-F Drive System: (Unknown)
+Power Plant: Standard
+Safe Thrust: 4
+Maximum Thrust: 6
+Armor Type: Ferro-carbide
+Armament:
+2 NL55
+1 Heavy NPPC
+36 Small Pulse Laser
+30 LRM 20+ArtIV
+30 Streak SRM 6
+2 Kraken-T
+4 Screen Launcher
+------------------------------------------------------------------------------
+==Overview:==
+The Independence light carrier is a small design used mainly for convoy
+escorts and escorts for major warships.
+==Capabilities:==
+Designed as a carrrier she can carry 120 fighters and 4 small craft. She can
+also carry 4 dropships as well usally assault and cargo typess. She is fast
+and carries decent armor for her size. Her firepower is long range to keep the
+enemy as far as possible and her point defense grid is suffecient to destroy
+what her fighters cant.
+==Battle History:==
+During operations against the rebels 2 indepedence carriers were used to
+escort the bulk of the troop convoys and thier supplies to and from the jump
+point. During one of the first escorts the 2 inepdence carriers raleigh and
+linkin were attacked by rebel reinforcements. They kept the 2 enemy monitors
+busy enough to allow the supply ships to reach the jump point and jump out.
+They destroyed one monitor and disabled the second.
+==Deployment==
+30 are in use.
+------------------------------------------------------------------------------
+Class/Model/Name: Indepdence Light Carrier
+Mass: 200,000 tons
+Equipment: Mass
+Power Plant, Drive & Control: 48,000.00
+Thrust: Safe Thrust: 4
+Maximum Thrust: 6
+Kearny-Fuchida Hyperdrive: Compact (Integrity = 6) 90,500.00
+Jump Sail: (Integrity = 3) 40.00
+Structural Integrity: 90 18,000.00
+Total Heat Sinks: 1,000 Double 646.00
+Fuel & Fuel Pumps: 1,360.00
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 500.00
+Fire Control Computers: .00
+Food & Water: (163 days supply) 328.50
+Armor Type: Ferro-carbide (414 total armor pts) 360.00
+Capital Scale Armor Pts
+Location: L / R
+Fore: 76
+Fore-Left/Right: 69/69
+Aft-Left/Right: 69/69
+Aft: 62
+Cargo:
+Bay 1: Fighters (60) with 4 doors 9,000.00
+Fighters (60) with 3 doors 9,000.00
+Small Craft (4) with 1 door 800.00
+Cargo (1) with 20 doors 5,109.50
+DropShip Capacity: 4 Docking Hardpoints 4,000.00
+Grav Decks #1 - 2: (90-meter diameter) 100.00
+Life Boats: 30 (7 tons each) 210.00
+Escape Pods: 30 (7 tons each) 210.00
+Crew and Passengers:
+19 Officers (19 minimum) 190.00
+71 Crew (66 minimum) 497.00
+25 Gunners (25 minimum) 175.00
+10 1st Class Passengers 100.00
+12 Marines 60.00
+5 Marine Battle Armor Troopers/Elementals 35.00
+260 Bay Personnel .00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+1 NL55 Nose 6 6 6 6 85 1,100.00
+1 Heavy NPPC Nose 15 15 15 15 225 3,000.00
+6 Small Pulse Laser Nose 2(18) -- -- -- 12 6.00
+5 LRM 20+ArtIV(54 rounds) Nose 8(80) 8(80) 8(80) -- 30 64.00
+5 Streak SRM 6(60 rounds) Nose 6(60) -- -- -- 20 26.50
+1 Kraken-T(10 msls) FL/R 10 10 10 10 100 2,440.00
+6 Small Pulse Laser FL/R 2(18) -- -- -- 24 12.00
+5 LRM 20+ArtIV(54 rounds) FL/R 8(80) 8(80) 8(80) -- 60 128.00
+5 Streak SRM 6(60 rounds) FL/R 6(60) -- -- -- 40 53.00
+1 Screen Launcher(10 scrns)FL/R -- -- -- -- 20 280.00
+6 Small Pulse Laser AL/R 2(18) -- -- -- 24 12.00
+5 LRM 20+ArtIV(54 rounds) AL/R 8(80) 8(80) 8(80) -- 60 128.00
+5 Streak SRM 6(60 rounds) AL/R 6(60) -- -- -- 40 53.00
+1 Screen Launcher(10 scrns)AL/R -- -- -- -- 20 280.00
+1 NL55 Aft 6 6 6 6 85 1,100.00
+6 Small Pulse Laser Aft 2(18) -- -- -- 12 6.00
+5 LRM 20+ArtIV(54 rounds) Aft 8(80) 8(80) 8(80) -- 30 64.00
+5 Streak SRM 6(60 rounds) Aft 6(60) -- -- -- 20 26.50
+1 Lot Spare Parts (1.00%) 2,000.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 907 200,000.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 4,878,835,864 C-Bills
+Battle Value: 34,421
+Cost per BV: 141,740.1
+Weapon Value: 29,207 (Ratio = .85)
+Damage Factors: SRV = 1,300; MRV = 768; LRV = 466; ERV = 133
+Maintenance: Maintenance Point Value (MPV) = 441,084
+(129,511 Structure, 269,150 Life Support, 42,423 Weapons)
+Support Points (SP) = 254,250 (58% of MPV)
+BattleForce2: Not applicable
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Knightmare |
+0 |
+4/24/2004 |
+|
+A little weak on the Capital Weaponry for a Warship, especially an expensive one to boot. However, I like the carrier notion and the niche it fills. (Cheaper than a Thera at any rate!) My only suggestion would be to combine the Small Craft Bay and door with the (3) Door Fighter bay. This would give you the option of launching 8 fighter craft rather than the six you have, or launch the small craft all at once. Also, with the amount of Cargo you have, you could probably cut the number of doors down to 10. No sense in giving anyone more targets to blow up and ruin your precious food and water? =) my pence as usual...
+cheers |
+|

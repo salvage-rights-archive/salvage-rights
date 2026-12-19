@@ -1,0 +1,261 @@
+SOURCE: http://www.solaris7.com/TRO/Aerospace/FighterInfo.asp?ID=345
+WAYBACK CAPTURE: 20071013122119
+FILE: pages/solaris7/s7_design_fighter_345.html
+TITLE: Shock Fighter Crucible
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #345
+SATURDAY, DECEMBER 03, 2005
+UPDATE: 2/26/2007
+458 DOWNLOADS
+Shock Fighter Crucible |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Conventional |
+Tonnage: |
+25 Tons |
+Designer: |
+truegrit |
+Armory: |
+ViMH Designs |
+|
+Faction Availability |
+|
+Word of Blake |
+Inner Sphere |
+|
+BATTLEROM IMAGE APRIL 8, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+Mass: 25 tons
+Power Plant: Unknown
+Armor: Standard
+Armament:
+1 Sian/Ceres Couger SRM 6 System
+6 Hotshot Flamers
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+Overview:
+During the opening months of the Jihad, the Inner Sphere reeled, staggered
+by the Word of Blake's unforeseen might. Despite their activities within
+the Free Worlds League and the Chaos March, the Blakists had managed to
+conceal the extent of their true strength right under the noses of even
+the most vigilant intelligence agencies. Obviously, the radical faction
+had equipment from its numerous Com Guard defectors. Also, recent technical
+readout reports have detailed production activities undertaken by the Blakists
+in the last several years. Apparently, though, this information only hinted
+at what the Word had in store. As its naval fleet appeared across the Sphere
+and its legions stormed onto numerous worlds, the amount of new technology
+in their ranks startled House, Clan and Periphery forces alike.
+As military analysts scrambled to comprehend the scope of the attacks, they made a startling discovery regarding some of the unfamiliar machines among the Blakists' armies. While the ancient Star League stores of ComStar has long since been common knowledge, the Word of Blake had somehow managed to unearth and utilize additional SLDF records to build their numbers, all in secret.
+One of the the more vicious instruments of war to see action had its origin
+in these covert investigations into the past. Definitely not the most advanced
+nor innovative, neither powerful nor unstoppable, one conventional fighter
+still inspired terror when it led the Blake Militia into battle. The new shock
+fighter, operating under the codename Crucible , is a re-creation of
+an SLDF prototype. An alert archivist with Imstar recognized the fighter's
+attack profile and managed to find documentation that roughly described the
+design. Conceived of as a shock fighter, its strafing runs were to make use
+of wing-mounted flamers to break enemy formations and devastate morale. Especially
+frightening to conventional infantry, the prototype never joined the SLDF.
+As peace reigned throughout much of known space, squeamish administrators within
+Quartermaster Command were able to stall development of the fighter. Clearly,
+the Word of Blake did not share the same reservations.
+Capabilities:
+Although not overly fast, the Crucible has respectable speed
+for its size and construction, hitting supersonic speeds at sea level. Clocked
+at just over Mach 1.8, it is more than capable of serving as the vanguard of
+an attack force, using its relatively high velocity to escape retaliation from
+enemy ground forces. However, compared to other aerospace elements, it can
+quickly find itself out-maneuvered. The craft does carry the maximum amount
+of armor allowed by its frame, but commanders must carefully evaluate if
+it is safe to send these conventional fighters into the fray. Once unleashed,
+though, the Crucible can
+establish the momentum for an entire engagement.
+The key to the dubious success of the Crucible is the array of plasma
+flamers mounted along the front edges of the wings. Originally, the specifications
+called for the use of the then-current Irian Olympian, but battlefield
+reports and hastily gathered ROMs seem to indicate the use of Hotshot flamers,
+which has strengthened suspicions that the Word of Blake has a secret manufacturing
+center somewhere in the Taurian Concordant. Regardless, the Hotshots are
+no less effective, and the sight of fire streaming from the sky has a much
+more profound psychological effect—even from the relative safety of a 'Mech
+cockpit—than blasts from superior weapons.
+To engage skyborne enemies, the Crucible carries a forward-facing
+SRM launcher, from all indications the same Sian/Ceres model carried by the
+Capellan Guardian . The accuracy of the weapon is average, but the
+availability of parts and ease of maintenance must be worth the trade-off.
+Deployment:
+Previously unseen in any division of the militia, the Crucible has
+been seen operating on numerous worlds. Surprisingly effective against Elementals,
+many of the air wings in Inner Sphere Clan space seemed to have been reconfigured
+to include greater numbers of the fighter.
+Variants:
+As a forward element of Blakist combat lines, the Crucible was deemed an ideal vehicle for the potent improved Narc launcher. By leaving off two flamers, the craft could carry a beacon and 3 tons of advanced ammunition in place of the SRM rack. Sweeping across the battlefield, this variant can seed opponents with homing pods, allowing advancing ground troops to accurately rain deadly missile fire from afar. Roughly one in six Crucibles is so equipped.
+Crucible Shock Fighter |
+|
+|
+|
+|
+|
+|
+Type: Conventional Fighter |
+|
+|
+|
+|
+|
+|
+Tech: Inner Sphere (Fusion) |
+Mass: 25 tons |
+|
+|
+|
+|
+Safe Thrust: 6 |
+|
+Fuel: 2 tons (320 points)   |
+|
+|
+|
+Max Thrust: 9 |
+|
+Heat Sinks: 12 |
+|
+|
+|
+|
+Armor: 8/6/6/5 |
+|
+SI: 6 |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Weapons |
+|
+Loc
+|
+Heat
+|
+SRV
+|
+MRV
+|
+LRV
+|
+ERV
+|
+Ammo
+|
+SRM 6 |
+|
+Nose
+|
+4
+|
+8
+|
+—
+|
+—
+|
+—
+|
+15
+|
+Flamer |
+|
+LW
+|
+3
+|
+2
+|
+—
+|
+—
+|
+—
+|
+|
+Flamer |
+|
+LW
+|
+3
+|
+2
+|
+—
+|
+—
+|
+—
+|
+|
+Flamer |
+|
+RW
+|
+3
+|
+2
+|
+—
+|
+—
+|
+—
+|
+|
+Flamer |
+|
+RW
+|
+3
+|
+2
+|
+—
+|
+—
+|
+—
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Orochi Cavalcanti |
+5 |
+12/10/2005 |
+|
+Ouch ...
+An infantry/civilian nightmare ... this thing is really nasty.
+An solid and innovative design, with supperb fluff and a very good free-hand pic ...
+Great work. |
+Knightmare |
+5 |
+12/3/2005 |
+|
+Very nice! Good work here, and the custom picture is always great to see.
+cheers |
+|

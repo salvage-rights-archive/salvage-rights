@@ -1,0 +1,121 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8399
+WAYBACK CAPTURE: 20071014041916
+FILE: pages/solaris7/s7_design_battlemech_8399.html
+TITLE: Eisenfaust EDN-2
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8399
+THURSDAY, MAY 10, 2007
+UPDATE: 5/15/2007
+63 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8399]
+|
+Eisenfaust EDN-2 |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JULY 15, 3061 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model:    Eisenfaust
+Tech:  Inner Sphere / 3062
+Config:        Biped BattleMech
+Rules: Level 2, Standard design
+Mass:  100 tons
+Chassis:       Endo Steel
+Power Plant:   400 LTV XL Fusion
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+3 LB 10-X ACs
+3 Medium Lasers
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+------------------------------------------------------------------------------
+==Overview:==
+ONe of the more well known mechs in kurita territory, the eisenfaust is commonly seen with other mechs of its class, or with other mechs. these mechs are fast and have a good arnament which competes that of the thunder hawk. Developed as a shock troop or a fire support mech, the EisenFaust does its job well and quickly, some proclaimed it as the draconian annihilator with better heat management, twice the speed and twice the cost. the Eisenfaust was formerly a Clan War Hawk mech, containing several Atm Systems and heavy lasers( i created my own clan recently, short is, they broke off from the clan snow ravens.)
+although they lack backup weapons in case if ammo runs out this was solved by teaming them with about 3 Mardkhoras or a few shugenjas. of the variants there is about one that has 4 Lrm 15's or contains  several MRM missle systems as well. They are deployed as mainy guards or shock troops in enemy territory where they are frequently dropped down with other specialized mechs.
+--------------------------------------------------------
+Type/Model:    Eisenfaust
+Mass:  100 tons
+Equipment: Crits    Mass
+Int. Struct.:  152 pts Endo Steel   14      5.00
+(Endo Steel Loc: 2 LA, 3 RA, 3 LT, 2 RT, 2 LL, 2 RL)
+Engine:        400 XL Fusion        12     26.50
+Walking MP:   4
+Running MP:   6
+Jumping MP:   0
+Heat Sinks:     10 Double [20]       0       .00
+Gyro:        4      4.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA        14       .00
+Armor Factor:  288 pts Standard      0     18.00
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     31 44
+Center Torso (Rear): 15
+L/R Side Torso:   21      29/29
+L/R Side Torso (Rear):    10/10
+L/R Arm:  17      32/32
+L/R Leg:  21      39/39
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 LB 10-X AC     RA      2   60     12     17.00
+(Ammo Locations: 6 RT)
+1 Medium Laser   RA      3   1      1.00
+1 LB 10-X AC     LA      2   6     11.00
+1 LB 10-X AC     LT      2   6     11.00
+2 Medium Lasers  CT      6   2      2.00
+1 C³ Slave Unit  HD      0   1      1.00
+CASE Equipment:  RT  1       .50
+--------------------------------------------------------
+TOTALS: 15  78    100.00
+Crits & Tons Left:   0       .00
+Calculated Factors:
+Total Cost:        29,423,334 C-Bills
+Battle Value:      1,584  (+204 for C³)
+Cost per BV:       18,575.34
+Weapon Value:      3,429 / 3,429 (Ratio = 2.16 / 2.16)
+Damage Factors:    SRDmg = 38;  MRDmg = 21;  LRDmg = 7
+BattleForce2:      MP: 4,  Armor/Structure: 7/4
+Damage PB/M/L: 7/5/3,  Overheat:
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+5/11/2007 |
+|
+A good companion 'Mech to a 'Mech designed to use holes in the armor.
+I would only disagree with the placing of the ammo: having it so concentrated is an invitation to disaster. If you lose it, this 'Mech will become an expensive target.
+You should try to split and put CASE in both torsos.
+Also, this is a level 2 'Mech.
+Interesting job. |
+|

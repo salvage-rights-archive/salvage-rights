@@ -1,0 +1,212 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18457
+WAYBACK CAPTURE: 20131208073228
+FILE: pages/solaris7/s7_design_battlemech_18457.html
+TITLE: Ceratops CRT-P5
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18457
+MONDAY, JULY 15, 2013
+225 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18457 ]
+Ceratops CRT-P5
+Level: Custom Level 1 / 2750
+Era [Rules]: Age of War/Star League [Introductory]
+Technology: Inner Sphere  Biped
+Tonnage: 100 Tons
+Designer: Lonely Coyote
+Armory: N&B Developments
+Faction Availability
+Ceratops CRT-P5
+Rules Level: |
+Introductory |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+2750 |
+Extinct By: |
+Never |
+Chassis: |
+Unknown Standard |
+Power Plant: |
+Unknown 300 Fusion Engine |
+Cruising Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Unknown Standard Armor |
+Armament: |
+2 PPCs |
+8 Medium Lasers |
+3 LRM-5s |
+Manufacturer: |
+Unknown |
+Primary Factory: |
+Unknown |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+Nuts and Bolts Assault
+Overview
+Horn nosed.
+Technology Base: |
+Inner Sphere |
+100.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+9,424,000 C-Bills |
+BV2: |
+2,017 |
+Tech Rating/Era Availability: |
+D/C-E-D |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+10.00 |
+Engine: |
+300 |
+Fusion Engine |
+19.00 |
+Walking MP: |
+3 |
+Running MP: |
+5 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+26 - Single (12 in engine) |
+16.00 |
+Heat Sink Locations: 1 HD, 1 CT, 5 LT, 5 RT, 1 LL, 1 RL |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: |
+304 points - Standard Armor |
+19.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+31 |
+48 |
+Center Torso (rear): |
+|
+13 |
+R/L Torso: |
+21 |
+31 |
+R/L Torso (rear): |
+|
+11 |
+R/L Arm: |
+17 |
+33 |
+R/L Leg: |
+21 |
+42 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+4 Medium Lasers |
+RA |
+12 |
+4 |
+4.00 |
+4 Medium Lasers |
+LA |
+12 |
+4 |
+4.00 |
+LRM-5 |
+RT |
+2 |
+1 |
+2.00 |
+PPC |
+RT |
+10 |
+3 |
+7.00 |
+LRM-5 |
+LT |
+2 |
+1 |
+2.00 |
+PPC |
+LT |
+10 |
+3 |
+7.00 |
+LRM-5 |
+CT |
+2 |
+1 |
+2.00 |
+@LRM-5 (24) |
+RT |
+-- |
+1 |
+1.00 |
+@LRM-5 (24) |
+LT |
+-- |
+1 |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 10 |
+Points: 20 |
+3 |
+4 |
+4 |
+2 |
+0 |
+4 |
+3 |
+Structure: 8 |
+|
+Special Abilities: SRCH, ES, SEAL, SOA, IF 1 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+7/20/2013
+Gecarcinus
+I wish I'd seen this a few minutes ago, it looks like a close relative of the Hello Kitty; perhaps even a companion variant. I like them both on their own merits, but even more for how cute a pair they make.
+7/18/2013
+jadedtoxicpixie
+It splatters, it cracks armour, it's a winner :D Dangerous, very very dangerous. Should go thru canon mechs like a sledgehammer through a water melon :)
+7/15/2013
+4   Cypher Himura
+Not a bad weapons combination, and well armored. Plenty of LRM ammo is a plus. Nicely done !
+7/15/2013
+4   Headhunter
+Ugly. Brutal. Crude. Perfect assault mech! Hats off(In memory of its poor victims). The lack of lower arms and hands means I'd be unlikely to pick it first in my mercenary units, but it is quite effective to snap a surprise at those nasty lights that love backstabbing so.

@@ -1,0 +1,175 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=47
+WAYBACK CAPTURE: 20050914132404
+FILE: pages/solaris7/s7_design_ship_47.html
+TITLE: Monterey Cruiser 1
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #47
+TUESDAY, APRIL 27, 2004
+125 DOWNLOADS
+Monterey Cruiser 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Warship |
+Tonnage: |
+700,000 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Monterey Cruiser HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JULY 15, 3067 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Monterey Cruiser
+Tech: Inner Sphere / 3067
+Vessel Type: WarShip
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 700,000 tons
+K-F Drive System: (Unknown)
+Power Plant: Standard
+Safe Thrust: 4
+Maximum Thrust: 6
+Armor Type: Ferro-carbide
+Armament:
+2 Kraken-T
+1 Heavy N-Gauss
+30 Streak SRM 6
+30 Heavy Gauss Rifle
+30 Small Pulse Laser
+6 Screen Launcher
+16 NAC/30
+8 NAC/10
+25 ER PPC
+25 LRM 20+ArtIV
+2 Light NPPC
+------------------------------------------------------------------------------
+==Overview:==
+The Monterey is a gun cruiser. Designed to be mass produced during the time of
+war and cheap to boot as she carries no dropships.
+==Capabilities:==
+The Monterey is a cruiser designed to be mass produced. She carries 4
+squadrons of fighters and a squadron of small craft. She carries no dropships
+as to help reduce costs. She has a large aresenal of naval auto cannons and
+one heavy gauss cannon giving her some heavy hitting capability and her large
+engines can move her at 3g's making her one of the fastest ships of her weight
+class.
+==Battle History:==
+A group of 4 cruisers were used to supress rebels on the world of Balkan
+during the major rebel uprisiing of 3155.
+==Deployment==
+Due to its cost and ease of prodction 600 are in use. Of these 400 are in
+mothball waiting for the time of war. The remaing 200 are in use mainly wtih
+carrier and troop transport task forces as they provide good escort.
+------------------------------------------------------------------------------
+Class/Model/Name: Monterey Cruiser
+Mass: 700,000 tons
+Equipment: Mass
+Power Plant, Drive & Control: 168,000.00
+Thrust: Safe Thrust: 4
+Maximum Thrust: 6
+Kearny-Fuchida Hyperdrive: Compact (Integrity = 15) 316,750.00
+Lithium Fusion Battery 7,000.00
+Jump Sail: (Integrity = 4) 65.00
+Structural Integrity: 110 77,000.00
+Total Heat Sinks: 1,500 Double 876.00
+Fuel & Fuel Pumps: 14,513.00
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 1,750.00
+Fire Control Computers: 4,007.00
+Food & Water: (360 days supply) 741.75
+Armor Type: Ferro-carbide (1,298 total armor pts) 1,539.50
+Capital Scale Armor Pts
+Location: L / R
+Fore: 240
+Fore-Left/Right: 216/216
+Aft-Left/Right: 216/216
+Aft: 194
+Cargo:
+Bay 1: Fighters (48) with 8 doors 7,200.00
+Small Craft (12) 2,400.00
+Cargo (1) with 5 doors 2,608.75
+Grav Decks #1 - 2: (90-meter diameter) 100.00
+Crew and Passengers:
+42 Officers (42 minimum) 420.00
+155 Crew (143 minimum) 1,085.00
+59 Gunners (59 minimum) 413.00
+156 Bay Personnel .00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+1 Kraken-T(10 msls) Nose 10 10 10 10 50 1,220.00
+1 Heavy N-Gauss(10 rounds) Nose 30 30 30 30 18 7,005.00
+5 Streak SRM 6(60 rounds) Nose 6(60) -- -- -- 20 26.50
+5 Heavy Gauss Rifle(52 rounNose 13(125)10(100) 5(50) -- 10 103.00
+5 Small Pulse Laser Nose 2(15) -- -- -- 10 5.00
+1 Screen Launcher(10 scrns)Nose -- -- -- -- 10 140.00
+2 NAC/30(20 rounds) FL/R 70 70 70 -- 400 14,032.00
+1 NAC/10(10 rounds) 60 4,004.00
+2 NAC/30(20 rounds) FL/R 70 70 70 -- 400 14,032.00
+1 NAC/10(10 rounds) 60 4,004.00
+5 ER PPC FL/R 5(50) 5(50) 5(50) -- 150 70.00
+5 LRM 20+ArtIV(54 rounds) FL/R 8(80) 8(80) 8(80) -- 60 128.00
+5 Streak SRM 6(60 rounds) FL/R 6(60) -- -- -- 40 53.00
+5 Heavy Gauss Rifle(52 rounFL/R 13(125)10(100) 5(50) -- 20 206.00
+5 Small Pulse Laser FL/R 2(15) -- -- -- 20 10.00
+1 Screen Launcher(10 scrns)FL/R -- -- -- -- 20 280.00
+2 NAC/30(20 rounds) L/RBS 70 70 70 -- 400 14,032.00
+1 NAC/10(10 rounds) 60 4,004.00
+2 NAC/30(20 rounds) L/RBS 70 70 70 -- 400 14,032.00
+1 NAC/10(10 rounds) 60 4,004.00
+1 Light NPPC AL/R 7 7 7 -- 210 2,800.00
+5 ER PPC AL/R 5(50) 5(50) 5(50) -- 150 70.00
+5 LRM 20+ArtIV(54 rounds) AL/R 8(80) 8(80) 8(80) -- 60 128.00
+5 Streak SRM 6(60 rounds) AL/R 6(60) -- -- -- 40 53.00
+5 Heavy Gauss Rifle(52 rounAL/R 13(125)10(100) 5(50) -- 20 206.00
+5 Small Pulse Laser AL/R 2(15) -- -- -- 20 10.00
+1 Screen Launcher(10 scrns)AL/R -- -- -- -- 20 280.00
+1 Kraken-T(10 msls) Aft 10 10 10 10 50 1,220.00
+5 ER PPC Aft 5(50) 5(50) 5(50) -- 75 35.00
+5 LRM 20+ArtIV(54 rounds) Aft 8(80) 8(80) 8(80) -- 30 64.00
+5 Streak SRM 6(60 rounds) Aft 6(60) -- -- -- 20 26.50
+5 Heavy Gauss Rifle(52 rounAft 13(125)10(100) 5(50) -- 10 103.00
+5 Small Pulse Laser Aft 2(15) -- -- -- 10 5.00
+1 Screen Launcher(10 scrns)Aft -- -- -- -- 10 140.00
+1 Lot Spare Parts (1.00%) 7,000.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 2,993 700,000.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 5,458,820,024 C-Bills
+Battle Value: 210,150
+Cost per BV: 25,975.83
+Weapon Value: 94,946 (Ratio = .45)
+Damage Factors: SRV = 7,423; MRV = 6,623; LRV = 4,771; ERV = 1,739
+Maintenance: Maintenance Point Value (MPV) = 492,431
+(91,566 Structure, 220,275 Life Support, 180,590 Weapons)
+Support Points (SP) = 565,650 (115% of MPV)
+BattleForce2: Not applicable
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ajac |
+0 |
+6/1/2004 |
+6/1/2004 |
+and your assuming a typical shipyard. Production in this time period is closer to a real life number then btech. Also going by the fact the ship uses a basic hull older weapons and most likely is produced in more then one shipyard 6 per year is nothing. If the US can build almost 30 large carriers in 5-6 years during the time of war why can an empire 1100 years in the future not able to build 5-6 cruisers using technology that is suppsodly 1000 times more advances then ours? To be honest the rate of production is most likely alot slower if you evolve production right. And in other games Babylon 5 150,000 capital ships in 100 or so years wasnt it? I think the numbers for this one is right. |
+Godmoo2001 |
+0 |
+6/1/2004 |
+|
+Ok the ship is ok but the numbers (600) produced even if they were commisioned in 3067 and it is the yr 3167 that is production of 6 per year which is a bit much. |
+|

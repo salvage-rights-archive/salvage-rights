@@ -1,0 +1,116 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=15110
+WAYBACK CAPTURE: 20110513034359
+FILE: pages/solaris7/s7_design_battlemech_15110.html
+TITLE: Quickdraw QKDL-L-4T
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15110
+SATURDAY, MAY 07, 2011
+155 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15110 ]
+Quickdraw QKDL-L-4T
+Level: Custom Level 2 / 3058
+Era [Rules]: Age of War/Star League [Introductory]
+Technology: Inner Sphere  Biped
+Tonnage: 55 Tons
+Designer: macross_green
+Armory: Theta Mechworks
+Quickdraw QKDL-L-4T
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3065 |
+Extinct By: | Never |
+Chassis: | Theta Techron Endo Endo-Steel |
+Power Plant: | Coretek 275 Fusion Engine |
+Cruising Speed: | 53.75 km/h |
+Maximum Speed: | 86.0 km/h |
+Jump Jets: | Chilton 460 |
+Jump Capacity: | 150 meters |
+Armor: | Kallon FWL Special Ferro-Fibrous w/ CASE |
+Armament: |
+1 Maxell ER Large Laser |
+2 Holly 4-Pack Mods SRM-4s w/ Artemis IV FCS |
+4 Maxell Medium Lasers |
+1 Beagle Active Probe |
+Manufacturer: | Theta Mechworks |
+Primary Factory: | Imbrial III |
+Communications System: | Garret T12-A |
+Targeting and Tracking System: | Dynatec 2180 |
+Overview
+The QKD-3T Quickdraw, a perennial average seller at best that is produced by Theta Mechworks, was a workhorse without a place to work. Fast enough to close with most battlemechs in it's weight class, but too slow to keep up with most lighter-weight scouts, the lack of good sales of the design began prompting rumors throughout the company that the factory line would be shut down and converted to assist in the production of either a new heavy battlemech or to increase the number of lines dedicated to one of their more popular designs, such as the GHR-4TL Grasshopper.
+That is, however, until a glitch in the Endo Steel manufacturing factory in the orbital station above Imbrial III resulted in a faulty skeleton for the QKD. Instead of a half-weight 60-ton battlemech skeleton, it produced a small number of 55-ton battlemech skeletons instead. This continued for a week before the mistake was discovered when the batch of skeletons was transported to the factories on the planet itself. Faced with the dilemma of losing money due to the somewhat smaller and lighter skeleton, the factory's lead engineer managed to convince the company's president to let him try his hand at making a profit off of the mistake. With 12 chassis at his disposal, the resulting battlemech became known as the QKD-L-4T Quickdraw. At a price tag reminiscent of the -1T while having a very similar load-out to the -3T, the QKD-L-4T is expected to have much more interested buyers than either of the previous models that came before from the company.
+Capabilities
+Deciding on the design's movement speed and maneuverability was not an issue with this lighter Quickdraw. Weighing less than the normal QKD designs by 5 tons, it was the same weight as the GCN-T1 GlassCannon, itself a lighter build copy of the more venerable (and popular) Marauder series. Converting the Coretek Fusion Engine to use in the QKD-4T took little time, and installing the same Jump Jets took even less, though wiring them was tricky as the engineer made the decision to spread the jump jets from only the legs to also the battlemech's back, to spread the lift forces evenly on the design. Ten tons of Kallon FWL Special Ferro Fibrous armor, the same kind and weight found on the QKD-3T, covers the fragile skeleton, just as on the company's main QKD-series. Like the full-sized QKD-3T, only ten double-strength heatsinks are installed, which is not nearly enough to handle the full heat-load that a mechwarrior can push the battlemech into thanks to the weapons installed in the design. As a result, it is not a recommended battlemech for trainee mechwarriors, but the learning curve in using one as a trainer 'mech can certainly be a test for such greenhorns.
+Curiously, the lead engineer designed the first of the twelve battlemechs to include the discarded original foot designs of the old QKD-line of battlemechs to test a theory. The result was astonishing: no stress fractures appeared at all in the foot actuators, despite numerous tests, including a drop from orbit. Even multiple landings after jump jet tests showed no wear and tear on the design's original foot builds, suggesting that something hundreds of years ago got lost during the Succession Wars: the Quickdraw was not designed to be a heavy Battlemech, but in actuality, a medium-weight Battlemech instead. Armed with this information, but no overwhelming evidence to support this despite stress tests, the lead engineer continued to innovate on the design.
+With roughly the same amount of weight available for weaponry as the QKD-3T, a few changes were made. To begin with, the Chiscomp 43 Special Large Laser on the right arm was replaced by a Maxell ER Large Laser, as also found on the company's CP2-T2 Cyclops 2 battlemech. A quartet of Maxell Medium Lasers dot along the left arm and side torsos, with the fourth being mounted centrally on the back of the battlemech. The short-range signature of the QKD-3T, a pair of Holly 4-pack SRM launchers slaved to Artemis IV targeting systems and supported by a single ton of ammunition were both retained in the design. However, modifications made to the casings of the launchers made them into a near-modular set-up for ease of maintenance and removal. However, much of the wiring and the ammunition links are difficult, as the ammunition bay must be cross-fed from the left to right torso for the second SRM launcher. The addition of the single rear medium laser, however, allowed for three total medium lasers to point forward, giving the design a massed laser array to support the SRM launchers at short ranges, while still keeping it's rear protected. The final change was the replacement of the Guardian ECM system with the company's latest Beagle Active Probe design, to make the QKD-L-4T more capable in close-in environments than the original 60-ton designs. With this in mind, the lead engineer reported his findings less than a year after beginning the project to the company's president.
+Battle History
+In order to prove his point to the President, who remained unconvinced about spending the money and resources to retool a barely profitable line of heavy battlemechs, the lead engineer arranged for a demonstration between his prototype and a QKD-3T Quickdraw. Using the test field of the dilapidated factory grounds purchased many years ago would be the area set for the match.
+Silen Del, the test pilot chosen to give the prototype QKD-L-4T it's stress tests in the beginning, was given the opportunity to take the battlemech into battle. The signal was given at noon, and both pilots moved into the zone. Five square kilometers, filled with ancient industrial equipment, dilapidated warehouses, and a few shallow ponds and pools. For twenty minutes, Silen del was unable to get a trace of a trail that the larger QKD-3T would be expected to make- no broken ground, nothing knocked around, and perhaps most importantly, no sign of the 60-ton battlemech's heat signature.
+With that in mind, and the gigantic yet hollowed out buildings, Del activated the Beagle Probe and began to systematically scan his surroundings, taking a chance on the possibility that his quarry had shut down his battlemech to try and set up an ambush amongst the rubble of the buildings. Instantly, the electronics suite identified his target, hunched down inside the shell of a warehouse that was partially destroyed, the roof having fallen into what once held it up. A heat spike was registered as the -3T activated less than 120meters away, even as Del turned to face his target and fired off his medium lasers. The roof practically melted and took most of the hit, any damage hitting the -3T negligible before Del fired off his jump jets to attempt and leapfrog his opponent before the hidden Quickdraw could become fully functional.
+Only partially successful in the maneuver, Del found himself struck on his left by the paired medium lasers from the rear side of the -3T, slagging his left arm's armor but otherwise not doing massive damage. Turning quickly, Del lanced out as soon as he had a targeting solution for the SRM packs. Seven SRMS lanced out, gouging holes across the -3T's rear armor before the paired SRM launchers were joined by Del's large laser, punching a hole through the thin central torso armor. The blast caused dark smoke and coolant to leak, signalling either a lost jump jet or perhaps an engine hit before the -3T lurched away and vaulted into the air, attempting to escape. The Artemis IV system's lock on the -3T was disrupted at the same time, and Del leapt afterward, shrugging off hit after hit from the paired rear medium lasers firing at him. Meeting that fusilade with a trio of mediums and his SRM launchers while jumping in pursuit, few of either of their attacks hit, while Del's heat began to rise quickly from his attacks. Switching his target to the legs, however, he found better luck and managed a crippling strike from his SRMs and large laser, while shrugging off a laser hit that was far too close to the cockpit for comfort.
+The -3T quickly turned upon landing on a less than 90-meter hop, catching Del by surprise by firing off a full salvo of missiles and lasers, knocking Del back by the force of the attack, most of which struck his Quickdraw in the central torso. Half a dozen SRMs exploded on him, followed by the lasers, which slagged roughly half a ton of armor from his right torso as he managed to turn his battlemech's chest away from the strike in time, answering his target's attack with his own lancing at the legs. A full salvo of eight missiles struck the limb and it fell over, the myomer bundles and skeleton exposed as armor flew from it and was then slagged by a duo of medium lasers. Heat Shutdown warnings sounded in his cockpit, but Del overrode them choosing instead to move around his target, to keep the -3T's missile launchers from having a clear bead on him.
+The -3T's pilot, barely able to keep his battlemech standing, could hardly turn in time to keep Del from closing in with his backside, and explosions that leapt from the -3T's rear armor told the story as armor flew and more black smoke erupted from the gaping holes there. Signaling his surrender, the president of Theta Mechworks was impressed enough to immediately give the go-ahead to convert the assembly lines for the -3T to begin work on the -4T instead.
+Deployment
+Already, interest has been shown in the design by the Free Worlds League, as well as by the Lyran Commonwealth. Though the reception of the new Quickdraw design has been lukewarm overall, reception by mercenaries looking for a cheap heavy battlemech has been spectacular, with large orders having been placed by several units throughout the Inner Sphere.
+Known Variants
+The QKD-L-4TA is a variant that has entered production alongside the QKD-L-4T, in which the SRM launchers are swapped with LRM-5 missile launchers for additional ranged support. The ease of installation for this kit, despite the cramped conditions of the internal areas of the battlemech are expected to make it as popular, if not more so, than the -4T standard, and orders for the LRM-equipped variant have already sprung up to be produced at a 6:1 ratio.
+Technology Base: | Inner Sphere | 55.00 tons |
+Chassis Config: | Biped | Cost: | 6,246,457 C-Bills |
+BV2: | 1,547 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 3.00 |
+Internal Locations: 3 LT, 4 RT, 4 LA, 3 RA |
+Engine: | 275 | Fusion Engine | 15.50 |
+Walking MP: | 5 |
+Running MP: | 8 |
+Jumping MP: | 5 Standard |
+Jump Jet Locations: 1 CT, 1 LT, 1 RT, 1 LL, 1 RL | 2.50 |
+Heat Sinks: | 10 (20) - Double (10 in engine) | 0.00 |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: | 179 points - Ferro-Fibrous | 10.00 |
+Armor Locations: 1 HD, 3 LT, 2 RT, 3 LA, 3 RA, 1 LL, 1 RL |
+CASE Locations: 1 LT | 0.50 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 18 | 27 |
+Center Torso (rear): | | 7 |
+R/L Torso: | 13 | 19 |
+R/L Torso (rear): | | 7 |
+R/L Arm: | 9 | 18 |
+R/L Leg: | 13 | 24 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+ER Large Laser | RA | 12 | 2 | 5.00 |
+Medium Laser | LA | 3 | 1 | 1.00 |
+Medium Laser | RT | 3 | 1 | 1.00 |
+Beagle Active Probe | RT | 0 | 2 | 1.50 |
+SRM-4 | RT | 3 | 1 | 2.00 |
+Artemis IV FCS | RT | -- | 1 | 1.00 |
+Medium Laser | LT | 3 | 1 | 1.00 |
+SRM-4 | LT | 3 | 1 | 2.00 |
+Artemis IV FCS | LT | -- | 1 | 1.00 |
+(R) Medium Laser | CT | 3 | 1 | 1.00 |
+@SRM-4 (Artemis) (25) | LT | -- | 1 | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 6 | Points: 15 |
+5j | 3 | 3 | 1 | 0 | 2 | 0 | Structure: 5 | |
+Special Abilities: PRB, RCN, SRCH, EEE, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+5/9/2011
+5   Warhawk
+Very nice fluff and a nice design as well. A very solid design that actually makes the 'Mech useful in combat. I never thought of them as worth the price and the speed really was better in a medium chassis.
+Nice job.
+5/8/2011
+Lycaon
+I like it. It seems with an SRM and LRM variant that a MML variant would be a natural fit. Swapping out both racks in favor of a artemis MML-7 would be a good fit. A snubbie would be another good idea, I think...
+5/8/2011
+Ice Hellion
+Nice job and a really interesting fluff idea.
+5/7/2011
+5   Ice_Lion
+Not a bad redesign even scaled down 5 tons. I would recommend a variant that swaps out each of the SRM4's for paired Streak2's to appeal to house militaries that may favor ammo production of streak over artemis.

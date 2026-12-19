@@ -1,0 +1,333 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Spaceship&ID=1413
+WAYBACK CAPTURE: 20101127195026
+FILE: pages/solaris7/s7_design_ship_1413.html
+TITLE: Foot .
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #1413
+MONDAY, NOVEMBER 22, 2010
+99 DOWNLOADS
+[ http://www.solaris7.com/TRO/Spaceship/ShipInfo.asp?ID=1413 ]
+Foot .
+Level: Custom Level 3 / 3076
+Technology: Inner Sphere  Spheroid Dropship
+Tonnage: 12,000 Tons
+Designer: Thunder
+Armory: Improbable Designs
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Foot |
+Tech: |
+Inner Sphere / 3067 |
+Vessel Type: |
+Spheroid DropShip |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+12,000 tons |
+Length: |
+118 meters |
+Power Plant: |
+Standard |
+Safe Thrust: |
+4 |
+Maximum Thrust: |
+6 |
+Armor Type: |
+Ferro-aluminum |
+Armament:
+4 Arrow IV System
+4 Light Gauss Rifle
+4 ELRM-20 (THB)
+8 ER PPC
+8 Gauss Rifle
+8 LRM 20+Artemis IV
+8 Ultra AC/20
+8 Streak SRM 6
+8 Large Pulse Laser
+4 Small Pulse Laser
+50 AMS
+4 Flamer
+Overview:
+It is often said that a landed dropship is a fearsome opponent, capable of unleashing untold firepower and laying waste to all who dare stand against it.   The reality is somewhat lacking.   Though most combat dropships are more then a match against a limited number of opponents,   Few can stand up to the concentrated attention of an actual battle formation.   As such commanders are wary of allowing combat near their dropships.   This tendency is exploited ruthlessly with the Foot.   Surprise is often the key to victory, and nothing is quite as surprising as a dropship landing on the enemies commander.
+Capabilities:
+The ability to stand up to concentrated fire on the ground is the defining characteristic of the Foot.   Where as most dropships have only a few tons of armor covering their flanks, the Foot has hundreds of tons of armor built into its outer carapace.   Supporting such mass during combat maneuvers is difficult to say the least, but nothing massive over engineering can't handle.   Most observers are surprised to learn that the Foot weights more then almost all other combat dropships given that it's about the same size as a fortress class Dropship.   It's just another function of the Foots dense structure.
+Though the majority of armor on the Foot is devoted to absorbing hostile fire, the shock assault mission role calls for tolerances well beyond that of traditional dropships. Specifically the aft armor plating is tasked with not only absorbing enemy fire, but is also tasked to absorb harsh landings if not an outright crash.   Collapsible armor baffles absorb such rough treatment well enough that the crew and cargo have yet to be unable to walk away from a crash.
+Weapons on the foot are optimized towards ground combat.   This trend begins with the nose firing arcs. Only capable of engaging airborne targets the foots armaments create an air defense umbrella.   Foremost of these weapons are the Air Defense Arrow IV's.   Besides these weapons the other air defense weapons seem more of an after thought.   Extended Range Long Range missiles offer the most impressive range of any non artillery Anti-Air weapon.   The Light Gauss rifles were also chosen for their extended range in addition to their improved ability to punch through an aircraft's armor compared to the LRM's.
+The side weapon bays focus on both long and short range coverage.   The Upper deck bays offer ERPPC,s Gauss Rifles and LRM launchers.   Meanwhile the lower deck weapon bays focus on brutally clearing any nearby opposition it faces.   Utra Autocannons, SRM's and X-Pulse lasers fill this job admirably.   The Aft weapons are solely there to prevent sappers from undermining the ship. Almost never used these weapons are mostly a security measure used when the ship is docked in a spaceport.   Then there is the AMS system.   Recently added in current block construction. The AMS array allows the foot to land despite some of the more common space defenses.
+The final facet of the Foot is it's cargo.   A full company of mechs unloaded into the midst of the enemy can wreak untold havoc.   Given the mission environment, these mechs are invariably Assault class.   Equally invariably these mechs suffer heavy losses.   This leads to one of the downsides of the foot.   It's focus on combat operations makes it a poor fit for battlefield support.   It's Mech bays, intended to allow mechs to exit the craft while incoming fire strikes the craft, are cramped affairs making repairs beyond replacing armor plate almost impossible.
+Variants:
+Variation within a ship class is usually a gradual process.   The most recent refit was the inclusion of the capital grade AMS system.   This refit is significant largely because its the first time the foot's fire control was upgraded to modern standards since the original design specifications.   With the improvement to the Fire Control additional weapon mountings can be integrated into the Foot.   This is prompting a new wave of design work on the shock assault dropship concept.   One experimental configuration of the foot trades the majority of weapons for a battery of Arrow IV launchers complete with an Integrated TAG system for precision work.   This weapons load out has proven to be popular in testing, especially when the Mech contingent is equipped with additional TAG systems.
+It has been suggested that it may be time for the Foot to be retired.   A proposed replacement that devotes additional tonnage to firepower and support roles at the expense of structure, engine power and armor could potentially out class the traditional Foot.   Though commanders are hesitant to accept the reduced defenses.   The raw firepower is able to suppress hostile forces around the dropship faster reducing the overall damage the ship takes.
+Deployment
+Proportional to other combat systems used within the IPD Foot class shock assault dropships are relatively rare.   The problem is the foot competes with orbital bombardment.   Standard doctrine calls for a hardened ground target to be pounded with orbital artillery.   There are few cases when there is a conflict with this doctrine.   The primary case is when the enemy has set up in an area that is desirable to minimize collateral damage.   This is rarely an issue when the fleet is on the attack, but does come up when our own territory has to be retaken.   The second case is when the enemy has built up planetary defenses to the point where placing a ship above them is a bad Idea.   Normally such a problem can be resolved by using multiple bombardment ships in a caracole, giving them time to make repairs before reengaging.   When there isn't time, sending in the foot can open a hole quickly.   The final case is perhaps the most obvious, despite doctrine there isn't always a bombardment platform when you need one.
+Class/Model/Name: |
+Foot |
+Mass: |
+12,000 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+Standard |
+3,120.00 |
+Structural Integrity: |
+180 |
+4,320.00 |
+Safe Thrust: |
+4 |
+|
+Maximum Thrust: |
+6 |
+|
+Heat Sinks: |
+289 Double |
+144.00 |
+Fuel & Fuel Pumps: |
+|
+129.00 |
+Bridge & Controls: |
+|
+90.00 |
+Fire Control Computers: |
+|
+14.00 |
+Armor Factor: |
+12,332 Ferro-aluminum |
+648.00 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Fore: |
+|
+1,015 |
+|
+|
+|
+|
+|
+Left / Right Sides: |
+|
+4733 / 4733 |
+|
+|
+|
+|
+|
+Aft: |
+|
+1851 |
+|
+|
+|
+|
+Equipment & Options: |
+|
+|
+|
+|
+|
+|
+|
+Cargo: |
+|
+|
+Bay 1: |
+BattleMechs (12) with 4 doors |
+1,800.00 |
+Bay 2: |
+Cargo (1) |
+436.00 |
+|
+|
+|
+Crew and Passengers: |
+|
+|
+5 Officers (5 minimum) |
+|
+0.00 |
+1 Crew (1 minimum) |
+|
+0.00 |
+20 Gunners (20 minimum) |
+|
+0.00 |
+12 Marine Battle Armor Troopers/Elementals |
+|
+0.00 |
+24 Bay Personnel |
+|
+0.00 |
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+4 Arrow IV System(80 rounds) |
+Nose |
+8(80) |
+8(80) |
+8(80) |
+8(80) |
+40 |
+76.00 |
+4 Light Gauss Rifle(80 rounds) |
+Nose |
+3(32) |
+3(32) |
+3(32) |
+3(32) |
+4 |
+53.00 |
+4 ELRM-20 (THB)(80 rounds) |
+Nose |
+5(48) |
+5(48) |
+5(48) |
+5(48) |
+40 |
+92.00 |
+4 ER PPC |
+FL/R |
+4(40) |
+4(40) |
+4(40) |
+-- |
+120 |
+56.00 |
+4 Gauss Rifle(80 rounds) |
+FL/R |
+6(60) |
+6(60) |
+6(60) |
+-- |
+8 |
+140.00 |
+4 LRM 20+Artemis IV(84 rounds) |
+FL/R |
+6(64) |
+6(64) |
+6(64) |
+-- |
+48 |
+116.00 |
+4 Ultra AC/20(160 rounds) |
+AL/R |
+12(120) |
+12(120) |
+-- |
+-- |
+128 |
+184.00 |
+4 Streak SRM 6(45 rounds) |
+AL/R |
+5(48) |
+-- |
+-- |
+-- |
+32 |
+42.00 |
+4 Large Pulse Laser |
+AL/R |
+4(36) |
+4(36) |
+-- |
+-- |
+80 |
+56.00 |
+4 Small Pulse Laser |
+Aft |
+1(12) |
+-- |
+-- |
+-- |
+8 |
+4.00 |
+50 AMS(2004 rounds) |
+Aft |
+-- |
+-- |
+-- |
+-- |
+50 |
+192.00 |
+4 Flamer |
+Aft |
+1(8) |
+-- |
+-- |
+-- |
+12 |
+4.00 |
+TOTALS: |
+|
+|
+|
+|
+|
+570 |
+12,000.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+1,882,224,848 C-Bills |
+Battle Value: |
+41,244 |
+Cost per BV: |
+45,636.33 |
+Weapon Value: |
+37,915 (Ratio = .92) |
+Damage Factors:     |
+SRDmg = 958; MRDmg = 581; LRDmg = 136; ERDmg = 5 |
+Maintenance Point Value:     |
+MPV = 459,566 (435,352 Structure, 9,340 Life Support, 14,874 Weapons) |
+Support Points: |
+SP = 31,173 (7% of MPV) |
+BattleForce2: |
+MP: 4N,    Armor/Structure: 06 / 5 |
+|
+Damage PB/M/L: 37/32/16,    Overheat: 0 |
+|
+Class: DL,    Point Value: 412 |
+|
+Specials: sph |
+TLDR: Dropship. Lots of Armor on the sides. And some weapons. And Mech Bays.
+User Reviews
+11/26/2010
+Gecarcinus
+I thought it was designed to squoosh big targets; I like the idea of dropships performing DFA. [:o)]
+11/26/2010
+Donteras
+The name was probably inspired by Monty Python cartoons....
+11/26/2010
+5   Ray Ray
+Was the name of this craft inspired by the novel Footfall?
+I like the approach. This can be a real problem.
+@ Donteras: I hadn't thought of that.

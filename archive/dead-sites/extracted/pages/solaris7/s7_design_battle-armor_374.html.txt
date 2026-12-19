@@ -1,0 +1,26 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=BattleArmor&ID=374
+WAYBACK CAPTURE: 20101217173950
+FILE: pages/solaris7/s7_design_battle-armor_374.html
+TITLE: Scallywag Infantry (Sniper)
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #374
+WEDNESDAY, DECEMBER 15, 2010
+63 DOWNLOADS
+[ http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=374 ]
+Scallywag Infantry (Sniper)
+Level: Custom Level 2 / 3067
+Technology: Inner Sphere PA(L) Humanoid
+Designer: Nova Captain Daniel
+Armory: Those Damned Scallywags!!!
+Damned Scallywag Infantry!!!
+IS Tournament Legal
+BV:  28
+Cost:  1,157,584 C-Bills
+Movement:  1 (Foot)
+Men:  10 (10 per squad)
+Armor: 1
+The Damned Scallywags follow Periphery organization methods when it comes to infantry.  Each squad is armed with automatic rifles supported by two infantrymen with standard sniper rifles.  While the auto-rifle infantry fight the men equipped with sniper rifles pick off enemy units.
+These units are trained to operate in squads rather than full platoons.  Flatbed trucks with light machine guns transport two squads to the desired location, and once deployed, the infantry spilt into two separate formations and fire at enemy units.  While they are less powerful this method ensures that more units come back alive because they are much harder to target (at least by BattleMechs).   Unfortunately, Scallywag infantry are not trained in anti-battlemech tactics.
+The Scallywags also make use of combat engineers (which are the same type of squad only with more advanced training) used during salvage operations.   These units are usually deployed with cargo flatbed trucks.
+Weapons (Per Squad)
+8 Auto-Rifles, 2 Sniper Rifles

@@ -1,0 +1,199 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10024
+WAYBACK CAPTURE: 20080531172047
+FILE: pages/solaris7/s7_design_battlemech_10024.html
+TITLE: Brave GZT-BR-37D
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10024
+TUESDAY, MAY 27, 2008
+UPDATE: 5/27/2008
+43 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10024]
+Brave GZT-BR-37D |
+Level: |
+Custom
+Level 2
+/ 3057 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+55
+Tons |
+Designer: |
+Fang
+|
+Armory: |
+Ground Zero Salvage and Technology
+|
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER
+24, 3057 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 275 |
+8T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Double Heat Sinks: |
+14 [28] |
+4T |
+|
+11 in Engine |
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA+LA |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+3 |
+9.5 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+25/6 |
+L/R Torso |
+13 |
+14/5 |
+L/R Arm |
+9 |
+17 |
+L/R Leg |
+13 |
+20 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Pulse Laser |
+RA |
+2 |
+7 |
+2 |
+Double Heat Sink |
+RA |
+6 |
+2 |
+1 |
+Small Pulse Laser |
+RT |
+1 |
+1 |
+1 |
+Guardian ECM |
+RT |
+2 |
+1.5 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+1 |
+Large Pulse Laser |
+LA |
+2 |
+7 |
+1 |
+SRM-6 |
+LT |
+2 |
+3 |
+1 |
+Ammo (SRM-6) 15 |
+LT |
+1 |
+1 |
+1 |
+Small Pulse Laser |
+LT |
+1 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+|
+Totals |
+|
+40 |
+24.5 |
+|
+Overview: |
+Ground Zero wanted to produce a short range urban brawler capable of causing enemy units to pause before engaging. While the 55 ton Brave may not actually strike fear into enemy pilots, it is still a potent machine. The Brave has been through many inceptions and version before the final version detailed here. It was only through prolonged testing and development that the design was deemed ready for production. |
+Capabilities: |
+The final version differs little from the original plans first laid out for CEO John Stonkin.
+The first Brave was rather lacking in mobility with only two jump jets provided, and was a bit too ammo reliant in the use of machine guns and an SRM6 launcher. The second Brave added 3 more jets and dropped the machine guns, but then replaced the Short Range Missiles with a single Artemis enhanced LRM5 launcher. It did not take long for Stonkin and his techs to pull the long range missiles as they seemed in conflict with the mechs original mission profile of being a short-ranged fighter in close quarters. The third and final Brave regains the short range missiles and adds a Guardian Counter Measures suite. Two Large pulse lasers provide the main punch while the SRM6 can exploit any cracks caused by the laser barrage. The small pulse lasers are used as a deterrent to light units and infantry. Fourteen double heatsinks help keep the heat to a minimum if the pilot is careful. Technicians have actually been more receptive to the design than some pilots. This is due to the semi modular layout of the weapons and components. While not as efficient or advanced as a true Clan or even Inner Sphere omni, the Brave is an indicator that Ground Zero is on the way to developing their own completely modular omnimech.
+|
+Configuration / Variants: |
+There are two factory variants available at this time. The first replaces the small pulse lasers with two flamers. The second changes the mech completely. The 37G removes the large pulse lasers and instead mounts two Particle Projection Cannons and regains the Artemis enhanced LRM5. One Brave in ten is the long range version. The 37G’s in service with the Stonkin Mechs Inc mercenary unit have been further modified. Several have had the PPC’s and LRM5 removed, and in their place are two arm mounted Artemis LRM15 missile launchers. |
+Battle History: |
+none available at this time. |
+Deployment: |
+So far there have been limited orders placed, mostly from House units to see if the Brave is a good fit for their armies or not. There are a number in service with the SMI ( Stonkin Mechs Inc) mercenary force and at least three have been reported dueling in the Solaris VII arenas. |
+|
+User Reviews
+5/27/2008
+LostInSpace
+This is an excellent urban/rough terrain predator. It has everything, including SPLs to take care of infantry. The cost is steep, but you get what you pay for. Great work.
+5/27/2008
+Ice Hellion
+A bit fragile (XL engine + "low" armour and short range weapons) but when fighting in restricted areas where it can appear and disappear at will, it could do wonders.
+I tried to make it more robust with a standard engine and the only way was to make it a 60 tons 4/6/4 'Mech.
+A classical yet efficient design.
+5/27/2008
+Prince of Darkness
+While the manuverability is nice, LPL's on an XL-ed 5/8 running design is quite dangerous; especially with 9.5 tons of armor.
+I also find the use of SPL's odd. Wouldn't they be better put towards armor?
+Otherwise, I could see it as an effective raider unit, but then it lacks the ability to produce fires (but that is just me).

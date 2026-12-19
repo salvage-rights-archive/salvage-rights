@@ -1,0 +1,144 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=14623
+WAYBACK CAPTURE: 20101125070106
+FILE: pages/solaris7/s7_design_battlemech_14623.html
+TITLE: Code Monkey
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14623
+FRIDAY, NOVEMBER 19, 2010
+142 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14623 ]
+Code Monkey
+Level: Custom Level 3 / 3075
+Era [Rules]: All Eras (non-canon) [Experimental Tech]
+Technology: Mixed  Biped
+Tonnage: 55 Tons
+Designer: Vidar
+Armory: Lord of Silence Industry
+Code Monkey
+Rules Level: | Experimental Tech |
+Technology Base: | Mixed |
+Chassis Config: | Biped |
+Construction Options: | Fractional Accounting |
+Production Year: | 0 |
+Extinct By: | Unknown |
+Chassis: | Unknown Standard |
+Power Plant: | Unknown 275 Fusion XL Engine |
+Cruising Speed: | 54.0 km/h |
+Maximum Speed: | 86.4 km/h (64.8 km/h) |
+Jump Jets: | Unknown |
+Jump Capacity: | 0 meters |
+Armor: | Unknown Standard Armor |
+Armament: |
+21.750 tons of pod space. |
+1 C3 Boosted Computer (Slave) |
+1 Angel ECM |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Technology Base: | Mixed | 55.000 tons |
+Chassis Config: | Biped | Cost: | 13,639,677 C-Bills |
+BV2: | 924 | Tech Rating/Era Availability: | X/X-X-X |
+|
+Equipment | | | Mass |
+Internal Structure: | Standard | 5.500 |
+Engine: | 275 | XL Engine | 7.750 |
+Walking MP: | 5 |
+Running MP: | 8 (6) |
+Jumping MP: | 0 |
+Heat Sinks: | 10 - Single Heat Sink (10 in engine) | 0.000 |
+Gyro: | XL | 1.500 |
+Cockpit: | Small | 2.000 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: | 184 points - Standard Armor | 11.500 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 18 | 28 |
+Center Torso (rear): | | 7 |
+R/L Torso: | 13 | 19 |
+R/L Torso (rear): | | 7 |
+R/L Arm: | 9 | 18 |
+R/L Leg: | 13 | 26 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+C3 Boosted Computer (Slave) | HD | 0 | 2 | 3.000 |
+Angel ECM | RT | 0 | 2 | 2.000 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 6 | Points: 9 |
+4 | 0 | 0 | 0 | 0 | 2 | 0 | Structure: 3 | |
+Special Abilities: OMNI, C3BSS, AECM, ENE, SRCH, ES, SOA |
+Configuration Fix it | Cost: | 14,045,583 C-Bills |
+BV2: | 942 | Tech Rating/Era Availability: | X/X-X-X |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+C3 Boosted Computer (Slave) | HD | 0 | 2 | 3.000 |
+Angel ECM | RT | 0 | 2 | 2.000 |
+Recon Camera | LT | 0 | 1 | 0.500 |
+Rivet Gun | RA | 0 | 1 | 0.500 |
+Dual Saw | RA | 0 | 7 | 7.000 |
+Rivet Gun | LA | 0 | 1 | 0.500 |
+Remote Sensor Dispenser | LA | 0 | 1 | 0.500 |
+Salvage Arm | LA | 0 | 2 | 3.000 |
+@Remote Sensors (360) | RT | -- | 6 | 6.000 |
+@Remote Sensors (1/2) (30) | RT | -- | 1 | 0.500 |
+@Nail/Rivet Gun (900) | LT | -- | 3 | 3.000 |
+Equipment | | | Mass |
+Actuators: L: SH+UA+LA    R: SH+UA+LA |
+Heat Sinks: | 10 | 0.000 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 6 | Points: 9 |
+4 | 0 | 0 | 0 | 0 | 2 | 0 | Structure: 3 | |
+Special Abilities: OMNI, C3BSS, AECM, RCN, MEL, SAW, ENE, SRCH, ES, SOA |
+Configuration Hurt it | Cost: | 14,929,180 C-Bills |
+BV2: | 2,028 | Tech Rating/Era Availability: | X/X-X-X |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+C3 Boosted Computer (Slave) | HD | 0 | 2 | 3.000 |
+Angel ECM | RT | 0 | 2 | 2.000 |
+(CL) Hyper Assault Gauss 40 | RT/RL | 8 | 8/2 | 16.000 |
+(IS) Small Laser | RA | 1 | 1 | 0.500 |
+(IS) Medium Laser | LA | 3 | 1 | 1.000 |
+@HAG-40 (12) | LT | -- | 4 | 4.000 |
+Equipment | | | Mass |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Heat Sinks: | 10 | 0.000 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 6 | Points: 20 |
+4 | 4 | 3 | 3 | 0 | 2 | 0 | Structure: 3 | |
+Special Abilities: OMNI, C3BSS, AECM, SRCH, ES, SOA, FLK 3/3/3 |
+Configuration Talk to it | Cost: | 15,498,805 C-Bills |
+BV2: | 1,037 | Tech Rating/Era Availability: | X/X-X-X |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+C3 Boosted Computer (Slave) | HD | 0 | 2 | 3.000 |
+Angel ECM | RT | 0 | 2 | 2.000 |
+Recon Camera | RT | 0 | 1 | 0.500 |
+Modular Armor | RT | 0 | 1 | 1.000 |
+Communications Equipment (1.0 tons) (7.0 tons) | LT | 0 | 7 | 7.000 |
+Recon Camera | LT | 0 | 1 | 0.500 |
+Modular Armor | LT | 0 | 1 | 1.000 |
+(IS) Small Laser | RA | 1 | 1 | 0.500 |
+Searchlight | RA | 0 | 1 | 0.500 |
+Remote Sensor Dispenser | RA | 0 | 1 | 0.500 |
+(CL) ER Micro Laser | LA | 1 | 1 | 0.250 |
+Searchlight | LA | 0 | 1 | 0.500 |
+Remote Sensor Dispenser | LA | 0 | 1 | 0.500 |
+Large Vibroblade | LA | 7 | 4 | 7.000 |
+Equipment | | | Mass |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Heat Sinks: | 10 | 0.000 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 7 | Points: 10 |
+4 | 1 | 1 | 0 | 0 | 2 | 0 | Structure: 3 | |
+Special Abilities: OMNI, C3BSS, AECM, RCN, SRCH, MEL, ENE, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+11/23/2010
+Ice Hellion
+Nice.
+11/20/2010
+Searcher
+Ok a good omni mech with bit of fun, I remember so one on here saying thers no place for mechs that don't have a function or purpose you just stuck two fingers up to that guy, by way its same guy who said second line clan mech never have heavy medium lasers in them but low and behold if so one at CG didn't only prove him wrong but totally shot him down lol, good on you mate like to see some more variants, well done, oh vibroblade "choppy choppy, slicey slicey, very nicely.
+11/19/2010
+Lonely Coyote
+I like that "Talk to it" has a Large Vibroblade.
+"That's not a knoife... THIS is a knoife."
+From the construction tools of the "Fix it" to the Modular Armor of the "Talk to it", this one is fun all around.

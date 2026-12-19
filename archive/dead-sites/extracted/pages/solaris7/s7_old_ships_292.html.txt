@@ -1,0 +1,58 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=292
+WAYBACK CAPTURE: 20001102213552
+FILE: pages/solaris7/s7_old_ships_292.html
+TITLE: Aurora Class Jumpship
+
+Aurora Class Jumpship
+Designer: e-mail-removed
+Tech: Standard
+Introduced: 3058
+Mass: 200000 tons
+Length: 400 meters
+Width: 200 meters
+Height: 150 meters
+Sail Diameter: 1000 meters
+Fuel: tons
+Tons/Burn-day:
+Safe Thrust:
+Maximum Thrust:
+Sail Integrity:
+KF Drive Integrity:
+Heat Sinks: 25
+Structural Integrity:
+Armor
+Fore: 20
+Fore-Sides: 20
+Aft-Sides: 20
+Aft: 20
+No Weapons
+Cargo: 20 tons
+Bay 1:
+Passenger Quarters
+(1)
+1
+Door(s)
+Bay 2:
+BattleMechs
+()
+0 Door(s)
+Bay 3:
+N/A
+()
+0 Door(s)
+Dropship Capacity: 30
+Grav Deck: 5
+Escape Pods: 20
+Life Boats: 20
+Crew: 10
+Armament
+Notes: The Prototype-class Dropship from GPL
+was designed to carry a lot but still
+be fast and use less crew space. So
+far, only one ship of this type has
+been created by GPL. It is currently
+aiding the offensive against the Clan
+invaders.
+History: The GPL Prototype was first put into
+use in 3058, based on a Star League
+design, several decades before Exodus.

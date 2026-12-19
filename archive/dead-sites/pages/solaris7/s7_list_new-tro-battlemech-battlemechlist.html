@@ -1,0 +1,1586 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<HTML>
+<HEAD>
+<TITLE>Solaris7 - BattleMech Technical Readout</TITLE>
+</HEAD>
+
+<meta NAME="description" CONTENT="Solaris7, The Gaming World: Information for Classic Battletech Communities">
+<meta NAME="keywords" CONTENT="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,clan,clans,federation,commonwealth,suns,
+lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,
+periphery,inner,sphere,merc,mercs,mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,myomer,castle,brian,fortress,cache,
+combat,first,lord,,timeline,exodus,breakthrough,consolidation,age,war,imperium,reunification,good,years,crisis,civil,succession,general,aleksandr,terra,
+precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,romano,duke,prince,hanse,victor,tukayyid,sun,tzu,possession,warlord,
+takashi,theodore,wardens,crusaders,dragoons,sharilar,mori,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game">
+<meta NAME="author" CONTENT="George 'Skyhigh' Blouin">
+<link REL="stylesheet" TYPE="text/css" HREF="/Includes/Solaris7.css">
+
+<script type="text/javascript" src="/Includes/Menu/milonic_src.js"></script>	
+<script	type="text/javascript">
+if(ns4)_d.write("<scr"+"ipt type=text/javascript src='/Includes/Menu/mmenuns4.js'><\/scr"+"ipt>");		
+  else _d.write("<scr"+"ipt type=text/javascript src='/Includes/Menu/mmenudom.js'><\/scr"+"ipt>"); 
+</script>
+
+<body onLoad="drawMenus()" background="/images/website/specback.gif" link="#00FF00" vlink="#33CC33" alink="#009900" text="#FFFFFF" bgcolor="#000000" marginheight="0" marginwidth="0" leftmargin="0" topmargin="0">
+<table border="0" cellpadding="0" cellspacing="0" width="990" align="center">
+  <tr>
+    <td colspan="2" align="center"><a HREF="/"><img SRC="/images/website/HeaderLeft4.gif" WIDTH="145" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderCenter.gif" WIDTH="480" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderRight4.gif" WIDTH="145" HEIGHT="100" BORDER="0"></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+	<table width="100%" BORDER="0" CELLPADDING="1" CELLSPACING="0" ALIGN="CENTER">
+    <form method="post" action="/Search.asp" id="form1" name="form1">
+      <tr>
+        <td><input TYPE="TEXT" NAME="SearchString" VALUE SIZE="15" STYLE="	WIDTH:100;
+						BACKGROUND:#444444;
+						BORDER-RIGHT:#222222 thin solid;
+						BORDER-LEFT:#222222 thin solid;
+						BORDER-TOP:#222222 thin solid;
+						BORDER-BOTTOM:#222222 thin solid;
+						FONT-FAMILY:Verdana;
+						HEIGHT:20px;
+						COLOR: #009900;">&nbsp;
+			<input TYPE="SUBMIT" VALUE="Go!" CLASS="Button" STYLE="	FONT-SIZE:8pt;
+						WIDTH:30px; 
+						HEIGHT:20px;" id="SUBMIT1" name="SUBMIT1"></td>
+      </tr>
+    </form>
+    </table>
+    
+    <img border="0" src="/images/website/Nav-Top.gif" WIDTH="150" HEIGHT="25"><br>
+    <SCRIPT>
+<!--
+_menuCloseDelay=200;
+_menuOpenDelay=0;
+_subOffsetTop=0;
+_subOffsetLeft=2;
+
+with(MainMenuStyle=new mm_style()){
+	fontfamily="Verdana";
+	fontsize="8pt";
+	fontstyle="normal";
+	headerbgcolor="#ffffff";
+	headercolor="#000000";
+	offbgcolor="#444444";
+	offcolor="#00CC00";
+	onbgcolor="#666666";
+	oncolor="#EEEEEE";
+	outfilter="randomdissolve(duration=0.3);";
+	overfilter="Fade(duration=0.2);Alpha(opacity=100);";
+	padding=0;
+	separatorcolor="#111111";
+	separatorsize=1;
+	subimage="";
+	subimagepadding=0;
+}
+with(menuStyle=new mm_style()){
+	fontfamily="Verdana";
+	fontsize="8pt";
+	fontstyle="normal";
+	offbgcolor="#333333";
+	offcolor="#00CC00";
+	onbgcolor="#006600";
+	oncolor="#EEEEEE";
+	outfilter="randomdissolve(duration=0.3);";
+	overfilter="Fade(duration=0.2);Alpha(opacity=100);Shadow(color='#000000',Direction=135,Strength=5)";
+	padding=4;
+	pagebgcolor="#444444";
+	pagecolor="#FFFFFF";
+	separatorcolor="#111111";
+	separatorsize=1;
+	subimage="/Includes/Menu/arrow.gif";
+	subimagepadding=4;
+	onsubimage="/Includes/Menu/arrow-on.gif";
+}
+	
+with(milonic=new menuname("Main Menu")){
+	overflow="scroll";
+	style=MainMenuStyle;
+
+	top=10;
+	left=10;
+	alwaysvisible=1;
+	orientation="vertical";
+	position="relative";
+	aI("status=Members;image=/images/website/Nav-Members.gif;showmenu=Members1;");
+	aI("status=Communications;image=/images/website/Nav-Communications.gif;showmenu=Communications4;");
+	aI("status=Armory;image=/images/website/Nav-Armory.gif;showmenu=Armory5;");
+	aI("status=Technical Readouts;image=/images/website/Nav-TechReadout.gif;showmenu=Technical Readouts32;");
+	aI("status=Fiction;image=/images/website/Nav-Fiction.gif;showmenu=Fiction33;");
+	aI("status=Planetary Database;image=/images/website/Nav-Planet.gif;showmenu=Planetary Database34;");
+	aI("status=Website Link;image=/images/website/Nav-Links.gif;showmenu=Website Links35;");
+	aI("status=Image Gallery;image=/images/website/Nav-Gallery.gif;url=/Gallery/ImageList.asp;");
+	aI("status=Downloads;image=/images/website/Nav-Downloads.gif;url=/Files/Downloads/;");
+	aI("status=New Additions;image=/images/website/Nav-NewAdditions.gif;url=/NewAdditions.asp;");
+	aI("status=Solaris7 Projects;image=/images/website/Nav-Project.gif;url=/Projects/ProjectList.asp;");
+	aI("status=MegaMek Ladder;image=/images/website/Nav-Ladder.gif;showmenu=MegaMek Ladder40;");
+}
+
+with(milonic=new menuname("Members1")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=My Account;text=My Account;url=/Members/MyAccount.asp;");
+	aI("status=Frequently Asked Questions;text=FAQ;url=/FAQ/FAQ.asp;");
+	aI("status=Member List;text=Member List;url=/Members/MemberList.asp;");
+	aI("status=Find Player(s);text=Find Player;url=/Members/FindPlayer.asp;");
+	aI("status=My Messages;text=My Messages;url=/IM/InternalMessageList.asp;");
+	aI("status=Current Users;text=Current Users;url=/Members/CurrentUsers.asp;");
+	aI("status=Register New Member;text=Register New Member;url=/Members/NewMember.asp;");
+}
+
+with(milonic=new menuname("Communications4")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Message Boards;text=Message Boards;url=/Boards/Default.asp;");
+	aI("status=My Messages;text=My Messages;url=/IM/InternalMessageList.asp;");
+	aI("status=IRC Chat;text=IRC Chat;url=/Chat/Chat.asp;");
+	aI("status=IRC Chat (Framed);text=IRC Chat (Framed);url=/Frame.asp;");
+	aI("status=Contact Management;text=Contact Management;url=/Members/Contact.asp;");
+}
+
+with(milonic=new menuname("Armory5")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Top Rated Armories;text=Top Rated;url=/Armory/ArmoryList.asp?Action=TopRated;");
+	aI("status=All Armories;text=All Armories;url=/Armory/ArmoryList.asp?Ltr=A;");
+	aI("status=New Armories;text=New Armories;url=/Armory/ArmoryList.asp?Ltr=New;");
+	aI("status=Armories with BattleMechs;text=Armories with BattleMechs;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML;showmenu=Armories with BattleMechs13;");
+	aI("status=Armories with Vehicles;text=Armories with Vehicles;url=/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle;showmenu=Armories with Vehicles23;");
+	aI("status=Armories with Fighters;text=Armories with Fighters;url=/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter;showmenu=Armories with Fighters24;");
+	aI("status=Armories with Spaceships;text=Armories with Spaceships;url=/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship;showmenu=Armories with Spaceships25;");
+	aI("status=Armories with Battle Armor;text=Armories with Battle Armor;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor;showmenu=Armories with Battle Armor26;");
+	aI("status=Armories with Protomechs;text=Armories with Protomechs;url=/Armory/ArmoryList.asp?A=C&D=TRO_Protomech;");
+	aI("status=Armories with Ratings;text=Armories with Ratings;url=/Armory/ArmoryList.asp?A=Rate;");
+	aI("status=Standard TRO's;text=Standard TRO's;url=/Armory/ArmoryList.asp?A=TRO;");
+}
+
+with(milonic=new menuname("Armories with BattleMechs13")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Armories with Inner Sphere BattleMechs;text=Inner Sphere;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML&T=4;");
+	aI("status=Armories with Clan BattleMechs;text=Clan;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML&T=5;");
+	aI("status=Armories with Mixed BattleMechs;text=Mixed;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML&T=6;");
+}
+
+with(milonic=new menuname("Armories with Vehicles23")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Armories with Inner Sphere Vehicles;text=Inner Sphere;url=/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle&T=4;");
+	aI("status=Armories with Clan Vehicles;text=Clan;url=/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle&T=5;");
+	aI("status=Armories with Mixed Vehicles;text=Mixed;url=/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle&T=6;");
+}
+
+with(milonic=new menuname("Armories with Fighters24")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Armories with Inner Sphere Fighters;text=Inner Sphere;url=/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter&T=4;");
+	aI("status=Armories with Clan Fighters;text=Clan;url=/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter&T=5;");
+	aI("status=Armories with Mixed Fighters;text=Mixed;url=/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter&T=6;");
+}
+
+with(milonic=new menuname("Armories with Spaceships25")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Armories with Inner Sphere Spaceships;text=Inner Sphere;url=`/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship&T=4;");
+	aI("status=Armories with Clan Spaceships;text=Clan;url=/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship&T=5;");
+	aI("status=Armories with Mixed Spaceships;text=Mixed;url=/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship&T=6;");
+}
+
+with(milonic=new menuname("Armories with Battle Armor26")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Armories with Inner Sphere Battle Armor;text=Inner Sphere;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor&T=4;");
+	aI("status=Armories with Clan Battle Armor;text=Clan;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor&T=5;");
+	aI("status=Armories with Mixed Battle Armor;text=Mixed;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor&T=6;");
+}
+
+with(milonic=new menuname("Technical Readouts32")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=BattleMechs;text=BattleMechs;url=/TRO/HTMLBattleMech/BattleMechList.asp;showmenu=BattleMechs64;");
+	aI("status=Vehicles;text=Vehicles;url=/TRO/Vehicle/VehicleList.asp;showmenu=Vehicles65;");
+	aI("status=Aerospace Fighters;text=Aerospace Fighters;url=/TRO/Aerospace/FighterList.asp;showmenu=Aerospace Fighters66;");
+	aI("status=Spaceships;text=Spaceships;url=/TRO/Spaceship/ShipList.asp;showmenu=Spaceships67;");
+	aI("status=Battle Armor;text=Battle Armor;url=/TRO/BattleArmor/BattleArmorList.asp;showmenu=Battle Armor68;");
+	aI("status=Protomechs;text=Protomechs;url=/TRO/Protomech/ProtomechList.asp;");
+	aI("status=Miniatures;text=Miniatures;url=/Miniature/MiniatureList.asp;showmenu=Miniatures70;");
+	aI("status=Faction Specific Units;text=Faction Specific Units;url=/TRO/FSL/UnitGeneration.asp;showmenu=Faction Specific Units71;");
+	aI("status=Custom Units;text=Custom Units;url=/TRO/Unit/UnitList.asp;");
+}
+
+with(milonic=new menuname("BattleMechs64")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=By Technology;text=By Technology;showmenu=By Technology73;");
+	aI("status=By Tech Level;text=By Tech Level;showmenu=By Tech Level74;");
+	aI("status=Top Rated;text=Top Rated;url=/TRO/HTMLBattleMech/BattleMechList.asp?Action=TopRated;");
+}
+
+with(milonic=new menuname("By Technology73")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Inner Sphere;text=Inner Sphere;url=/TRO/HTMLBattleMech/BattleMechList.asp?Type=4;");
+	aI("status=Clan;text=Clan;url=/TRO/HTMLBattleMech/BattleMechList.asp?Type=5;");
+	aI("status=Mixed;text=Mixed;url=/TRO/HTMLBattleMech/BattleMechList.asp?Type=6;");
+}
+
+with(milonic=new menuname("By Tech Level74")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Level 1;text=Level 1;url=/TRO/HTMLBattleMech/BattleMechList.asp?L=1;");
+	aI("status=Level 2;text=Level 2;url=/TRO/HTMLBattleMech/BattleMechList.asp?L=2;");
+	aI("status=Level 3;text=Level 3;url=/TRO/HTMLBattleMech/BattleMechList.asp?L=3;");
+}
+
+with(milonic=new menuname("Vehicles65")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=By Technology;text=By Technology;showmenu=By Technology82;");
+	aI("status=By Tech Level;text=By Tech Level;showmenu=By Tech Level83;");
+	aI("status=Top Rated;text=Top Rated;url=/TRO/Vehicle/VehicleList.asp?Action=TopRated;");
+}
+
+with(milonic=new menuname("By Technology82")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Inner Sphere;text=Inner Sphere;url=/TRO/Vehicle/VehicleList.asp?Type=4;");
+	aI("status=Clan;text=Clan;url=/TRO/Vehicle/VehicleList.asp?Type=5;");
+	aI("status=Mixed;text=Mixed;url=/TRO/Vehicle/VehicleList.asp?Type=6;");
+}
+
+with(milonic=new menuname("By Tech Level83")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Level 1;text=Level 1;url=/TRO/Vehicle/VehicleList.asp?L=1;");
+	aI("status=Level 2;text=Level 2;url=/TRO/Vehicle/VehicleList.asp?L=2;");
+	aI("status=Level 3;text=Level 3;url=/TRO/Vehicle/VehicleList.asp?L=3;");
+}
+
+with(milonic=new menuname("Aerospace Fighters66")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=By Technology;text=By Technology;showmenu=By Technology91;");
+	aI("status=By Tech Level;text=By Tech Level;showmenu=By Tech Level92;");
+	aI("status=Top Rated;text=Top Rated;url=/TRO/Aerospace/FighterList.asp?Action=TopRated;");
+}
+
+with(milonic=new menuname("By Technology91")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Inner Sphere;text=Inner Sphere;url=/TRO/Aerospace/FighterList.asp?Type=4;");
+	aI("status=Clan;text=Clan;url=/TRO/Aerospace/FighterList.asp?Type=5;");
+	aI("status=Mixed;text=Mixed;url=/TRO/Aerospace/FighterList.asp?Type=6;");
+}
+
+with(milonic=new menuname("By Tech Level92")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Level 1;text=Level 1;url=/TRO/Aerospace/FighterList.asp?L=1;");
+	aI("status=Level 2;text=Level 2;url=/TRO/Aerospace/FighterList.asp?L=2;");
+	aI("status=Level 3;text=Level 3;url=/TRO/Aerospace/FighterList.asp?L=3;");
+}
+
+with(milonic=new menuname("Spaceships67")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=By Technology;text=By Technology;showmenu=By Technology100;");
+	aI("status=By Tech Level;text=By Tech Level;showmenu=By Tech Level101;");
+	aI("status=Top Rated;text=Top Rated;url=/TRO/Spaceship/ShipList.asp?Action=TopRated;");
+}
+
+with(milonic=new menuname("By Technology100")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Inner Sphere;text=Inner Sphere;url=/TRO/Spaceship/ShipList.asp?Type=4;");
+	aI("status=Clan;text=Clan;url=/TRO/Spaceship/ShipList.asp?Type=5;");
+	aI("status=Mixed;text=Mixed;url=/TRO/Spaceship/ShipList.asp?Type=6;");
+}
+
+with(milonic=new menuname("By Tech Level101")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Level 1;text=Level 1;url=/TRO/Spaceship/ShipList.asp?L=1;");
+	aI("status=Level 2;text=Level 2;url=/TRO/Spaceship/ShipList.asp?L=2;");
+	aI("status=Level 3;text=Level 3;url=/TRO/Spaceship/ShipList.asp?L=3;");
+}
+
+with(milonic=new menuname("Battle Armor68")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=By Technology;text=By Technology;showmenu=By Technology109;");
+	aI("status=By Weight Class;text=By Weight Class;showmenu=By Weight Class110;");
+	aI("status=Top Rated;text=Top Rated;url=/TRO/BattleArmor/BattleArmorList.asp?Action=TopRated;");
+}
+
+with(milonic=new menuname("By Technology109")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Inner Sphere;text=Inner Sphere;url=/TRO/BattleArmor/BattleArmorList.asp?Type=4;");
+	aI("status=Clan;text=Clan;url=/TRO/BattleArmor/BattleArmorList.asp?Type=5;");
+	aI("status=Mixed;text=Mixed;url=/TRO/BattleArmor/BattleArmorList.asp?Type=6;");
+}
+
+with(milonic=new menuname("By Weight Class110")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=PA(L);text=PA(L);url=/TRO/BattleArmor/BattleArmorList.asp?V=157;");
+	aI("status=Light;text=Light;url=/TRO/BattleArmor/BattleArmorList.asp?V=158;");
+	aI("status=Medium;text=Medium;url=/TRO/BattleArmor/BattleArmorList.asp?V=159;");
+	aI("status=Heavy;text=Heavy;url=/TRO/BattleArmor/BattleArmorList.asp?V=160;");
+	aI("status=Assault;text=Assault;url=/TRO/BattleArmor/BattleArmorList.asp?V=161;");
+}
+
+with(milonic=new menuname("Miniatures70")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Top Rated;text=Top Rated;url=/Miniature/MiniatureList.asp?Action=TopRated;");
+	aI("status=By Artist;text=By Artist;url=/Miniature/MiniatureListUser.asp;");
+	aI("status=By Type;text=By Type;showmenu=By Type122;");
+	aI("status=By Rating;text=By Rating;url=/Miniature/MiniatureList.asp?Sort=Rating&Direction=DESC;");
+}
+
+with(milonic=new menuname("By Type122")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=BattleMech;text=BattleMech;url=/Miniature/MiniatureList.asp?Type=Mech;");
+	aI("status=Vehicle;text=Vehicle;url=/Miniature/MiniatureList.asp?Type=Vehicle;");
+	aI("status=Aerospace Fighter;text=Aerospace Fighter;url=/Miniature/MiniatureList.asp?Type=Aero;");
+	aI("status=Battle Armor;text=Battle Armor;url=/Miniature/MiniatureList.asp?Type=BA;");
+	aI("status=Protomech;text=Protomech;url=/Miniature/MiniatureList.asp?Type=Proto;");
+	aI("status=Infantry;text=Infantry;url=/Miniature/MiniatureList.asp?Type=Infantry;");
+}
+
+with(milonic=new menuname("Faction Specific Units71")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=FSL Unit List;text=FSL Unit List;url=/TRO/FSL/UnitGeneration.asp;");
+	aI("status=FSL Random Unit Generator;text=FSL Random Unit Generator;url=/TRO/FSL/RandomUnitGeneration.asp;");
+	aI("status=FSL Unit Search;text=FSL Unit Search;url=/TRO/FSL/UnitSearch.asp;");
+	aI("status=TRO Unit Search;text=TRO Unit Search;url=/TRO/Faction/UnitSearch.asp;");
+}
+
+with(milonic=new menuname("Fiction33")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Top Rated;text=Top Rated;url=/Fiction/FictionList.asp?Action=TopRated;");
+	aI("status=New Fiction;text=New Fiction;url=/Fiction/FictionList.asp;");
+	aI("status=Articles;text=Articles;url=/Fiction/FictionList.asp?CID=952;");
+	aI("status=Short Stories;text=Short Stories;url=/Fiction/FictionList.asp?CID=950;");
+	aI("status=Novellas;text=Novellas;url=/Fiction/FictionList.asp?CID=951;");
+	aI("status=Rants;text=Rants;url=/Fiction/FictionList.asp?CID=953;");
+	aI("status=House Rules;text=House Rules;url=/Fiction/FictionList.asp?CID=984;");
+}
+
+with(milonic=new menuname("Planetary Database34")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Search Planetary Database;text=Search Planetary Database;url=/Planets/PlanetList.asp;");
+	aI("status=View 3025 Map;text=View 3025 Map;url=/Planets/Map.asp;");
+}
+
+with(milonic=new menuname("Website Links35")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=New Website Links;text=New Website Links;url=/Links/LinkList.asp;");
+	aI("status=Official Website Links;text=Official Website Links;url=/Links/LinkList.asp?CID=948;");
+	aI("status=Community Website Links;text=Community Website Links;url=/Links/LinkList.asp?CID=949;");
+}
+
+with(milonic=new menuname("MegaMek Ladder40")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=MegaMek Ladder Home;text=MegaMek Ladder Home;url=/MegaMek/index.asp;");
+	aI("status=My Profile;text=My Profile;url=/MegaMek/Profile.asp;");
+	aI("status=Member List;text=Member List;url=/MegaMek/MemberList.asp;");
+	aI("status=Ladder Rules;text=Ladder Rules;url=/MegaMek/FAQ.asp?Category=Rules;");
+	aI("status=Chat Room (Find Games);text=Chat Room (Find Games);url=/Chat/Chat.asp;");
+	aI("status=Chat Room (Framed);text=Chat Room (Framed);url=/Frame.asp;");
+	aI("status=Create Character;text=Create Character;url=/MegaMek/NewCharacter.asp;");
+}
+drawMenus();
+//-->
+</SCRIPT>
+	<NOSCRIPT>
+	<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 WIDTH=150>
+  <TR>
+    <TD>
+    <UL>
+		<LI><A HREF="">Members</A>
+			<UL>
+				<LI><A HREF="/Members/MyAccount.asp">My Account</A>
+				<LI><A HREF="/FAQ/FAQ.asp">FAQ</A>
+				<LI><A HREF="/Members/MemberList.asp">Member List</A>
+				<LI><A HREF="/Members/FindPlayer.asp">Find Player</A>
+				<LI><A HREF="/IM/InternalMessageList.asp">My Messages</A>
+				<LI><A HREF="/Members/CurrentUsers.asp">Current Users</A>
+				<LI><A HREF="/Members/NewMember.asp">Register New Member</A>
+			</UL>
+		<LI><A HREF="">Communications</A>
+			<UL>
+				<LI><A HREF="/Boards/Default.asp">Message Boards</A>
+				<LI><A HREF="/IM/InternalMessageList.asp">My Messages</A>
+				<LI><A HREF="/Chat/Chat.asp">IRC Chat</A>
+				<LI><A HREF="/Frame.asp">IRC Chat (Framed)</A>
+				<LI><A HREF="/Members/Contact.asp">Contact Management</A>
+			</UL>
+		<LI><A HREF="">Armory</A>
+			<UL>
+				<LI><A HREF="/Armory/ArmoryList.asp?Action=TopRated">Top Rated</A>
+				<LI><A HREF="/Armory/ArmoryList.asp?Ltr=A">All Armories</A>
+				<LI><A HREF="/Armory/ArmoryList.asp?Ltr=New">New Armories</A>
+				<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML">Armories with BattleMechs</A>
+				<UL>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML&T=4">Inner Sphere</A>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML&T=5">Clan</A>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML&T=6">Mixed</A>
+				</UL>
+				<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle">Armories with Vehicles</A>
+					<UL>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle&T=4">Inner Sphere</A>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle&T=5">Clan</A>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle&T=6">Mixed</A>
+					</UL>
+				<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter">Armories with Fighters</A>
+					<UL>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter&T=4">Inner Sphere</A>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter&T=5">Clan</A>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter&T=6">Mixed</A>
+					</UL>
+				<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship">Armories with Spaceships</A>
+					<UL>
+					<LI><A HREF="`/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship&T=4">Inner Sphere</A>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship&T=5">Clan</A>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship&T=6">Mixed</A>
+					</UL>
+				<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor">Armories with Battle Armor</A>
+					<UL>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor&T=4">Inner Sphere</A>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor&T=5">Clan</A>
+					<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor&T=6">Mixed</A>
+					</UL>
+				<LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Protomech">Armories with Protomechs</A>
+				<LI><A HREF="/Armory/ArmoryList.asp?A=Rate">Armories with Ratings</A>
+				<LI><A HREF="/Armory/ArmoryList.asp?A=TRO">Standard TRO's</A>
+			</UL>
+		<LI><A HREF="">Technical Readouts</A>
+			<UL>
+				<LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp">BattleMechs</A>
+					<UL>
+						<LI><A HREF="">By Technology</A>
+							<UL>
+								<LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp?Type=4">Inner Sphere</A>
+								<LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp?Type=5">Clan</A>
+								<LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp?Type=6">Mixed</A>
+							</UL>
+						<LI><A HREF="">By Tech Level</A>
+							<UL>
+								<LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp?L=1">Level 1</A>
+								<LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp?L=2">Level 2</A>
+								<LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp?L=3">Level 3</A>
+							</UL>
+						<LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp?Action=TopRated">Top Rated</A>
+					</UL>
+				<LI><A HREF="/TRO/Vehicle/VehicleList.asp">Vehicles</A>
+					<UL>
+					<LI><A HREF="">By Technology</A>
+						<UL>
+							<LI><A HREF="/TRO/Vehicle/VehicleList.asp?Type=4">Inner Sphere</A>
+							<LI><A HREF="/TRO/Vehicle/VehicleList.asp?Type=5">Clan</A>
+							<LI><A HREF="/TRO/Vehicle/VehicleList.asp?Type=6">Mixed</A>
+						</UL>
+					<LI><A HREF="">By Tech Level</A>
+						<UL>
+							<LI><A HREF="/TRO/Vehicle/VehicleList.asp?L=1">Level 1</A>
+							<LI><A HREF="/TRO/Vehicle/VehicleList.asp?L=2">Level 2</A>
+							<LI><A HREF="/TRO/Vehicle/VehicleList.asp?L=3">Level 3</A>
+						</UL>
+					<LI><A HREF="/TRO/Vehicle/VehicleList.asp?Action=TopRated">Top Rated</A>
+					</UL>
+				<LI><A HREF="/TRO/Aerospace/FighterList.asp">Aerospace Fighters</A>
+					<UL>
+						<LI><A HREF="">By Technology</A>
+							<UL>
+								<LI><A HREF="/TRO/Aerospace/FighterList.asp?Type=4">Inner Sphere</A>
+								<LI><A HREF="/TRO/Aerospace/FighterList.asp?Type=5">Clan</A>
+								<LI><A HREF="/TRO/Aerospace/FighterList.asp?Type=6">Mixed</A>
+							</UL>
+						<LI><A HREF="">By Tech Level</A>
+							<UL>
+								<LI><A HREF="/TRO/Aerospace/FighterList.asp?L=1">Level 1</A>
+								<LI><A HREF="/TRO/Aerospace/FighterList.asp?L=2">Level 2</A>
+								<LI><A HREF="/TRO/Aerospace/FighterList.asp?L=3">Level 3</A>
+							</UL>
+						<LI><A HREF="/TRO/Aerospace/FighterList.asp?Action=TopRated">Top Rated</A>
+					</UL>
+				<LI><A HREF="/TRO/Spaceship/ShipList.asp">Spaceships</A>
+					<UL>
+						<LI><A HREF="">By Technology</A>
+							<UL>
+								<LI><A HREF="/TRO/Spaceship/ShipList.asp?Type=4">Inner Sphere</A>
+								<LI><A HREF="/TRO/Spaceship/ShipList.asp?Type=5">Clan</A>
+								<LI><A HREF="/TRO/Spaceship/ShipList.asp?Type=6">Mixed</A>
+							</UL>
+						<LI><A HREF="">By Tech Level</A>
+							<UL>
+								<LI><A HREF="/TRO/Spaceship/ShipList.asp?L=1">Level 1</A>
+								<LI><A HREF="/TRO/Spaceship/ShipList.asp?L=2">Level 2</A>
+								<LI><A HREF="/TRO/Spaceship/ShipList.asp?L=3">Level 3</A>
+							</UL>
+						<LI><A HREF="/TRO/Spaceship/ShipList.asp?Action=TopRated">Top Rated</A>
+					</UL>
+				<LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp">Battle Armor</A>
+					<UL>
+						<LI><A HREF="">By Technology</A>
+							<UL>
+								<LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?Type=4">Inner Sphere</A>
+								<LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?Type=5">Clan</A>
+								<LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?Type=6">Mixed</A>
+							</UL>
+						<LI><A HREF="">By Weight Class</A>
+							<UL>
+								<LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?V=157">PA(L)</A>
+								<LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?V=158">Light</A>
+								<LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?V=159">Medium</A>
+								<LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?V=160">Heavy</A>
+								<LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?V=161">Assault</A>
+							</UL>
+						<LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?Action=TopRated">Top Rated</A>
+					</UL>
+				<LI><A HREF="/TRO/Protomech/ProtomechList.asp">Protomechs</A>
+				<LI><A HREF="/Miniature/MiniatureList.asp">Miniatures</A>
+					<UL>
+						<LI><A HREF="/Miniature/MiniatureList.asp?Action=TopRated">Top Rated</A>
+						<LI><A HREF="/Miniature/MiniatureListUser.asp">By Artist</A>
+						<LI><A HREF="">By Type</A>
+							<UL>
+								<LI><A HREF="/Miniature/MiniatureList.asp?Type=Mech">BattleMech</A>
+								<LI><A HREF="/Miniature/MiniatureList.asp?Type=Vehicle">Vehicle</A>
+								<LI><A HREF="/Miniature/MiniatureList.asp?Type=Aero">Aerospace Fighter</A>
+								<LI><A HREF="/Miniature/MiniatureList.asp?Type=BA">Battle Armor</A>
+								<LI><A HREF="/Miniature/MiniatureList.asp?Type=Proto">Protomech</A>
+								<LI><A HREF="/Miniature/MiniatureList.asp?Type=Infantry">Infantry</A>
+							</UL>
+					<LI><A HREF="/Miniature/MiniatureList.asp?Sort=Rating&Direction=DESC">By Rating</A>
+					</UL>
+				<LI><A HREF="/TRO/FSL/UnitGeneration.asp">Faction Specific Units</A>
+					<UL>
+						<LI><A HREF="/TRO/FSL/UnitGeneration.asp">FSL Unit List</A>
+						<LI><A HREF="/TRO/FSL/RandomUnitGeneration.asp">FSL Random Unit Generator</A>
+						<LI><A HREF="/TRO/FSL/UnitSearch.asp">FSL Unit Search</A>
+						<LI><A HREF="/TRO/Faction/UnitSearch.asp">TRO Unit Search</A>
+					</UL>
+				<LI><A HREF="/TRO/Unit/UnitList.asp">Custom Units</A>
+			</UL>
+		<LI><A HREF="">Fiction</A>
+			<UL>
+				<LI><A HREF="/Fiction/FictionList.asp?Action=TopRated">Top Rated</A>
+				<LI><A HREF="/Fiction/FictionList.asp">New Fiction</A>
+				<LI><A HREF="/Fiction/FictionList.asp?CID=952">Articles</A>
+				<LI><A HREF="/Fiction/FictionList.asp?CID=950">Short Stories</A>
+				<LI><A HREF="/Fiction/FictionList.asp?CID=951">Novellas</A>
+				<LI><A HREF="/Fiction/FictionList.asp?CID=953">Rants</A>
+				<LI><A HREF="/Fiction/FictionList.asp?CID=984">House Rules</A>
+			</UL>
+		<LI><A HREF="">Planetary Database</A>
+			<UL>
+				<LI><A HREF="/Planets/PlanetList.asp">Search Planetary Database</A>
+				<LI><A HREF="/Planets/Map.asp">View 3025 Map</A>
+			</UL>
+		<LI><A HREF="">Website Links</A>
+			<UL>
+				<LI><A HREF="/Links/LinkList.asp">New Website Links</A>
+				<LI><A HREF="/Links/LinkList.asp?CID=948">Official Website Links</A>
+				<LI><A HREF="/Links/LinkList.asp?CID=949">Community Website Links</A>
+			</UL>
+		<LI><A HREF="/Gallery/ImageList.asp">Image Gallery</A>
+		<LI><A HREF="/Files/Downloads/">Downloads</A>
+		<LI><A HREF="/NewAdditions.asp">New Additions</A>
+		<LI><A HREF="/Projects/ProjectList.asp">Solaris7 Projects</A>
+		<LI><A HREF="">MegaMek Ladder</A>
+			<UL>
+				<LI><A HREF="/MegaMek/index.asp">MegaMek Ladder Home</A>
+				<LI><A HREF="/MegaMek/Profile.asp">My Profile</A>
+				<LI><A HREF="/MegaMek/MemberList.asp">Member List</A>
+				<LI><A HREF="/MegaMek/FAQ.asp?Category=Rules">Ladder Rules</A>
+				<LI><A HREF="/Chat/Chat.asp">Chat Room (Find Games)</A>
+				<LI><A HREF="/Frame.asp">Chat Room (Framed)</A>
+				<LI><A HREF="/MegaMek/NewCharacter.asp">Create Character</A>
+			</UL>
+	</UL></TD>
+  </TR>
+</TABLE>
+	</NOSCRIPT>
+	
+    <img border="0" src="/images/website/Nav-Bottom.gif" WIDTH="150" HEIGHT="25"><br>
+    
+    <br>
+    <a href="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/CBT.gif" border=0></a>
+	<br><br>
+    <A HREF="http://www.battlecorps.com" target="_new"><img src="/Images/Sites/Battlecorps.gif" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/b_fix_fanpro.png" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/cbt20.gif" border=0></a>
+    </td>
+    <td valign="top" align="left">
+    
+    <a NAME="TopOfPage"></a><br>
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<table BORDER="0" WIDTH="800" CELLPADDING="2">
+	<tr>
+	    <td ALIGN="LEFT" WIDTH="150" NOWRAP><b>
+			</b></td>
+		<td WIDTH="320" NOWRAP ALIGN="CENTER"><b>
+		
+<FORM METHOD="POST" ACTION="BattleMechList.asp?blank=&Direction=DESC&amp=&Sort=TechLevel" NAME="thePageIt">Page 
+<SELECT NAME="page" SIZE=1 onChange="window.location.href='BattleMechList.asp?blank=&Direction=DESC&amp=&Sort=TechLevel&page='+this[this.selectedIndex].value;" CLASS="DarkSelect">
+	<OPTION VALUE=1 SELECTED>1
+<OPTION VALUE=2>2
+<OPTION VALUE=3>3
+<OPTION VALUE=4>4
+<OPTION VALUE=5>5
+<OPTION VALUE=6>6
+<OPTION VALUE=7>7
+<OPTION VALUE=8>8
+<OPTION VALUE=9>9
+<OPTION VALUE=10>10
+<OPTION VALUE=11>11
+<OPTION VALUE=12>12
+<OPTION VALUE=13>13
+<OPTION VALUE=14>14
+<OPTION VALUE=15>15
+<OPTION VALUE=16>16
+<OPTION VALUE=17>17
+<OPTION VALUE=18>18
+<OPTION VALUE=19>19
+<OPTION VALUE=20>20
+<OPTION VALUE=21>21
+<OPTION VALUE=22>22
+<OPTION VALUE=23>23
+<OPTION VALUE=24>24
+<OPTION VALUE=25>25
+<OPTION VALUE=26>26
+<OPTION VALUE=27>27
+<OPTION VALUE=28>28
+<OPTION VALUE=29>29
+<OPTION VALUE=30>30
+<OPTION VALUE=31>31
+<OPTION VALUE=32>32
+<OPTION VALUE=33>33
+<OPTION VALUE=34>34
+<OPTION VALUE=35>35
+<OPTION VALUE=36>36
+<OPTION VALUE=37>37
+<OPTION VALUE=38>38
+<OPTION VALUE=39>39
+<OPTION VALUE=40>40
+<OPTION VALUE=41>41
+<OPTION VALUE=42>42
+<OPTION VALUE=43>43
+<OPTION VALUE=44>44
+<OPTION VALUE=45>45
+<OPTION VALUE=46>46
+<OPTION VALUE=47>47
+<OPTION VALUE=48>48
+<OPTION VALUE=49>49
+<OPTION VALUE=50>50
+<OPTION VALUE=51>51
+<OPTION VALUE=52>52
+<OPTION VALUE=53>53
+<OPTION VALUE=54>54
+<OPTION VALUE=55>55
+<OPTION VALUE=56>56
+<OPTION VALUE=57>57
+<OPTION VALUE=58>58
+<OPTION VALUE=59>59
+<OPTION VALUE=60>60
+<OPTION VALUE=61>61
+<OPTION VALUE=62>62
+<OPTION VALUE=63>63
+<OPTION VALUE=64>64
+<OPTION VALUE=65>65
+<OPTION VALUE=66>66
+<OPTION VALUE=67>67
+<OPTION VALUE=68>68
+<OPTION VALUE=69>69
+<OPTION VALUE=70>70
+<OPTION VALUE=71>71
+<OPTION VALUE=72>72
+<OPTION VALUE=73>73
+<OPTION VALUE=74>74
+<OPTION VALUE=75>75
+<OPTION VALUE=76>76
+<OPTION VALUE=77>77
+<OPTION VALUE=78>78
+<OPTION VALUE=79>79
+<OPTION VALUE=80>80
+<OPTION VALUE=81>81
+<OPTION VALUE=82>82
+<OPTION VALUE=83>83
+<OPTION VALUE=84>84
+<OPTION VALUE=85>85
+<OPTION VALUE=86>86
+<OPTION VALUE=87>87
+<OPTION VALUE=88>88
+<OPTION VALUE=89>89
+<OPTION VALUE=90>90
+<OPTION VALUE=91>91
+<OPTION VALUE=92>92
+<OPTION VALUE=93>93
+<OPTION VALUE=94>94
+<OPTION VALUE=95>95
+<OPTION VALUE=96>96
+<OPTION VALUE=97>97
+<OPTION VALUE=98>98
+<OPTION VALUE=99>99
+<OPTION VALUE=100>100
+<OPTION VALUE=101>101
+<OPTION VALUE=102>102
+<OPTION VALUE=103>103
+<OPTION VALUE=104>104
+<OPTION VALUE=105>105
+<OPTION VALUE=106>106
+<OPTION VALUE=107>107
+<OPTION VALUE=108>108
+<OPTION VALUE=109>109
+<OPTION VALUE=110>110
+<OPTION VALUE=111>111
+<OPTION VALUE=112>112
+<OPTION VALUE=113>113
+<OPTION VALUE=114>114
+<OPTION VALUE=115>115
+<OPTION VALUE=116>116
+<OPTION VALUE=117>117
+<OPTION VALUE=118>118
+<OPTION VALUE=119>119
+<OPTION VALUE=120>120
+<OPTION VALUE=121>121
+<OPTION VALUE=122>122
+<OPTION VALUE=123>123
+<OPTION VALUE=124>124
+<OPTION VALUE=125>125
+<OPTION VALUE=126>126
+<OPTION VALUE=127>127
+<OPTION VALUE=128>128
+<OPTION VALUE=129>129
+<OPTION VALUE=130>130
+<OPTION VALUE=131>131
+<OPTION VALUE=132>132
+<OPTION VALUE=133>133
+<OPTION VALUE=134>134
+<OPTION VALUE=135>135
+<OPTION VALUE=136>136
+<OPTION VALUE=137>137
+<OPTION VALUE=138>138
+<OPTION VALUE=139>139
+<OPTION VALUE=140>140
+<OPTION VALUE=141>141
+<OPTION VALUE=142>142
+<OPTION VALUE=143>143
+<OPTION VALUE=144>144
+<OPTION VALUE=145>145
+<OPTION VALUE=146>146
+<OPTION VALUE=147>147
+<OPTION VALUE=148>148
+<OPTION VALUE=149>149
+<OPTION VALUE=150>150
+<OPTION VALUE=151>151
+<OPTION VALUE=152>152
+<OPTION VALUE=153>153
+<OPTION VALUE=154>154
+<OPTION VALUE=155>155
+<OPTION VALUE=156>156
+<OPTION VALUE=157>157
+<OPTION VALUE=158>158
+<OPTION VALUE=159>159
+<OPTION VALUE=160>160
+<OPTION VALUE=161>161
+<OPTION VALUE=162>162
+<OPTION VALUE=163>163
+<OPTION VALUE=164>164
+<OPTION VALUE=165>165
+<OPTION VALUE=166>166
+<OPTION VALUE=167>167
+<OPTION VALUE=168>168
+<OPTION VALUE=169>169
+<OPTION VALUE=170>170
+
+</SELECT><!--&nbsp;<INPUT TYPE=SUBMIT VALUE="Go" CLASS="Button">--> of 170
+		</b></font></td></FORM>
+		<td ALIGN="RIGHT" WIDTH="150" NOWRAP><b>
+			
+				<a HREF="BattleMechList.asp?blank=&Direction=DESC&amp=&Sort=TechLevel&page=2">Next 30 >></A>
+			</b></td>
+	</tr>
+</table>
+
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <tr>
+    <td Class="Header">Solaris7 BattleMech Technical Readout</td>
+	<td Class="Header" COLSPAN="8" ALIGN="CENTER" NOWRAP>&nbsp;</td>
+  </tr>
+  <tr>
+    <td Class="ColumnHeader"><A HREF="BattleMechList.asp?blank=&amp=&Sort=Name&Direction=DESC">BattleMech Name</td>
+    <td Class="ColumnHeader" ALIGN="RIGHT"><A HREF="BattleMechList.asp?blank=&amp=&Sort=Tech&Direction=DESC">Tech</td>
+    <td Class="ColumnHeader" ALIGN="RIGHT"><A HREF="BattleMechList.asp?blank=&amp=&Sort=Tonnage&Direction=DESC">Tons</td>
+    <td Class="ColumnHeader" ALIGN="CENTER"><A HREF="BattleMechList.asp?blank=&amp=&Sort=TechLevel&Direction=ASC">Level</td>
+    <td Class="ColumnHeader" ALIGN="CENTER"><A HREF="BattleMechList.asp?blank=&amp=&Sort=Year&Direction=DESC">Year</td>
+    <td Class="ColumnHeader" ALIGN="CENTER">File</td>
+    <td Class="ColumnHeader" ALIGN="CENTER"><A HREF="BattleMechList.asp?blank=&amp=&Sort=Rating&Direction=DESC">R</td>
+    <td Class="ColumnHeader" ALIGN="CENTER"><A HREF="BattleMechList.asp?blank=&amp=&Sort=ReviewCount&Direction=DESC">#</td>
+    <td Class="ColumnHeader" ALIGN="CENTER"><A HREF="BattleMechList.asp?blank=&amp=&Sort=DateCreated&Direction=DESC">Posted</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=84')">Atlas IIC&nbsp;AS7-OT1</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3067</font></td>
+	<td WIDTH="6%" ALIGN="CENTER">&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">2</td>
+	<td WIDTH="10%" ALIGN="CENTER">1/24/2003</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=117')">Skywalker&nbsp;SKY-7-WK</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3060</font></td>
+	<td WIDTH="6%" ALIGN="CENTER"> <A HREF='/Files/TRO/BattleMechs/Skywalker117.dbm'>dbm</A><BR></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">5</td>
+	<td WIDTH="10%" ALIGN="CENTER">1/25/2003</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=321')">Kommandant&nbsp;KMD-7A</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3060</font></td>
+	<td WIDTH="6%" ALIGN="CENTER"> <A HREF='/Files/TRO/BattleMechs/Kommandant321.dbm'>dbm</A><BR></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td WIDTH="10%" ALIGN="CENTER">2/9/2003</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=334')">FS-12 Fallen Saint&nbsp;</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3060</font></td>
+	<td WIDTH="6%" ALIGN="CENTER">&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td WIDTH="10%" ALIGN="CENTER">2/10/2003</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=366')">Zoner&nbsp;X-01</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C/IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3060</font></td>
+	<td WIDTH="6%" ALIGN="CENTER">&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">2</td>
+	<td WIDTH="10%" ALIGN="CENTER">2/15/2003</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=377')">Zoner&nbsp;X-02</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C/IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3067</font></td>
+	<td WIDTH="6%" ALIGN="CENTER">&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td WIDTH="10%" ALIGN="CENTER">2/17/2003</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=398')">Zoner&nbsp;X-03</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C/IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3067</font></td>
+	<td WIDTH="6%" ALIGN="CENTER">&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td WIDTH="10%" ALIGN="CENTER">2/19/2003</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=422')">Super Cat&nbsp;mk.II</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C/IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3067</font></td>
+	<td WIDTH="6%" ALIGN="CENTER">&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">2</td>
+	<td WIDTH="10%" ALIGN="CENTER">2/24/2003</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=440')">King Crab XE&nbsp;2</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3060</font></td>
+	<td WIDTH="6%" ALIGN="CENTER">&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">1</td>
+	<td WIDTH="10%" ALIGN="CENTER">2/28/2003</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=447')">Blitz&nbsp;Mk. II</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C/IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3067</font></td>
+	<td WIDTH="6%" ALIGN="CENTER">&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">2</td>
+	<td WIDTH="10%" ALIGN="CENTER">3/1/2003</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=448')">JaggerMech&nbsp;Mk.101</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C/IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3060</font></td>
+	<td WIDTH="6%" ALIGN="CENTER">&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">2</td>
+	<td WIDTH="10%" ALIGN="CENTER">3/1/2003</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=503')">Launcher&nbsp;Primary</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3067</font></td>
+	<td WIDTH="6%" ALIGN="CENTER"> <A HREF='/Files/TRO/BattleMechs/Launcher503.bmc'>bmc</A><BR></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">4</td>
+	<td WIDTH="10%" ALIGN="CENTER">3/8/2003</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=507')">Launcher&nbsp;A</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3067</font></td>
+	<td WIDTH="6%" ALIGN="CENTER"> <A HREF='/Files/TRO/BattleMechs/Launcher507.bmc'>bmc</A><BR></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">2</td>
+	<td WIDTH="10%" ALIGN="CENTER">3/9/2003</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=520')">Wall&nbsp;S4-FLF-1</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C/IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3060</font></td>
+	<td WIDTH="6%" ALIGN="CENTER">&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">2</td>
+	<td WIDTH="10%" ALIGN="CENTER">3/11/2003</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=531')">Mara-ure&nbsp;A</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C/IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3060</font></td>
+	<td WIDTH="6%" ALIGN="CENTER">&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td WIDTH="10%" ALIGN="CENTER">3/12/2003</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=600')">Fafnir&nbsp;N-515</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3067</font></td>
+	<td WIDTH="6%" ALIGN="CENTER">&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">1</td>
+	<td WIDTH="10%" ALIGN="CENTER">3/23/2003</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=613')">Requiem&nbsp;RQM-J1</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3067</font></td>
+	<td WIDTH="6%" ALIGN="CENTER">&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">1</td>
+	<td WIDTH="10%" ALIGN="CENTER">3/25/2003</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=622')">Vanquisher&nbsp;Standered</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3067</font></td>
+	<td WIDTH="6%" ALIGN="CENTER">&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">3</td>
+	<td WIDTH="10%" ALIGN="CENTER">3/26/2003</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=666')">Saber Fang&nbsp;MK!</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C/IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3067</font></td>
+	<td WIDTH="6%" ALIGN="CENTER">&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td WIDTH="10%" ALIGN="CENTER">4/2/2003</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=671')">Hanse&nbsp;MK-II</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3058</font></td>
+	<td WIDTH="6%" ALIGN="CENTER">&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td WIDTH="10%" ALIGN="CENTER">4/3/2003</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=710')">Rifleman III&nbsp;RFM-IIIA</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C/IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3060</font></td>
+	<td WIDTH="6%" ALIGN="CENTER"> <A HREF='/Files/TRO/BattleMechs/Rifleman_III710.mek'>mek</A><BR></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td WIDTH="10%" ALIGN="CENTER">4/6/2003</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=712')">SuperJagger&nbsp;MK.II</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C/IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3067</font></td>
+	<td WIDTH="6%" ALIGN="CENTER">&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td WIDTH="10%" ALIGN="CENTER">4/6/2003</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=796')">Preying Mantis&nbsp;P-MNT-1S</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3067</font></td>
+	<td WIDTH="6%" ALIGN="CENTER"> <A HREF='/Files/TRO/BattleMechs/Preying_Mantis796.mek'>mek</A><BR></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">2</td>
+	<td WIDTH="10%" ALIGN="CENTER">4/10/2003</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=861')">ONIX&nbsp;ox-1</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C/IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3067</font></td>
+	<td WIDTH="6%" ALIGN="CENTER">&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">2</td>
+	<td WIDTH="10%" ALIGN="CENTER">4/18/2003</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=873')">Farseer&nbsp;FAR-1</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3060</font></td>
+	<td WIDTH="6%" ALIGN="CENTER"> <A HREF='/Files/TRO/BattleMechs/Farseer873.dbm'>dbm</A><BR></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">2</td>
+	<td WIDTH="10%" ALIGN="CENTER">4/21/2003</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=920')">Savage&nbsp;Pvt. S</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C/IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3067</font></td>
+	<td WIDTH="6%" ALIGN="CENTER">&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td WIDTH="10%" ALIGN="CENTER">4/27/2003</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=922')">Muscle&nbsp;M-1</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C/IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3067</font></td>
+	<td WIDTH="6%" ALIGN="CENTER"> <A HREF='/Files/TRO/BattleMechs/Muscle922.dbm'>dbm</A><BR></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td WIDTH="10%" ALIGN="CENTER">4/27/2003</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=1010')">Nova Commando&nbsp;FVA</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C/IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3067</font></td>
+	<td WIDTH="6%" ALIGN="CENTER"> <A HREF='/Files/TRO/BattleMechs/Nova_Commando1010.dbm'>dbm</A><BR></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">1</td>
+	<td WIDTH="10%" ALIGN="CENTER">5/9/2003</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=1046')">Mesquito&nbsp;ABM/1</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C/IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3067</font></td>
+	<td WIDTH="6%" ALIGN="CENTER">&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">1</td>
+	<td WIDTH="10%" ALIGN="CENTER">5/14/2003</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=1051')">GAM-13 Sirocco&nbsp;Primary</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">C/IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">100T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3060</font></td>
+	<td WIDTH="6%" ALIGN="CENTER">&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td WIDTH="10%" ALIGN="CENTER">5/15/2003</td>
+  </tr>
+
+<table BORDER="0" WIDTH="800" CELLPADDING="2">
+	<tr>
+	    <td ALIGN="LEFT" WIDTH="150" NOWRAP><b>
+			</b></td>
+		<td WIDTH="320" NOWRAP ALIGN="CENTER"><b>
+		
+<FORM METHOD="POST" ACTION="BattleMechList.asp?blank=&Direction=DESC&amp=&Sort=TechLevel" NAME="thePageIt">Page 
+<SELECT NAME="page" SIZE=1 onChange="window.location.href='BattleMechList.asp?blank=&Direction=DESC&amp=&Sort=TechLevel&page='+this[this.selectedIndex].value;" CLASS="DarkSelect">
+	<OPTION VALUE=1 SELECTED>1
+<OPTION VALUE=2>2
+<OPTION VALUE=3>3
+<OPTION VALUE=4>4
+<OPTION VALUE=5>5
+<OPTION VALUE=6>6
+<OPTION VALUE=7>7
+<OPTION VALUE=8>8
+<OPTION VALUE=9>9
+<OPTION VALUE=10>10
+<OPTION VALUE=11>11
+<OPTION VALUE=12>12
+<OPTION VALUE=13>13
+<OPTION VALUE=14>14
+<OPTION VALUE=15>15
+<OPTION VALUE=16>16
+<OPTION VALUE=17>17
+<OPTION VALUE=18>18
+<OPTION VALUE=19>19
+<OPTION VALUE=20>20
+<OPTION VALUE=21>21
+<OPTION VALUE=22>22
+<OPTION VALUE=23>23
+<OPTION VALUE=24>24
+<OPTION VALUE=25>25
+<OPTION VALUE=26>26
+<OPTION VALUE=27>27
+<OPTION VALUE=28>28
+<OPTION VALUE=29>29
+<OPTION VALUE=30>30
+<OPTION VALUE=31>31
+<OPTION VALUE=32>32
+<OPTION VALUE=33>33
+<OPTION VALUE=34>34
+<OPTION VALUE=35>35
+<OPTION VALUE=36>36
+<OPTION VALUE=37>37
+<OPTION VALUE=38>38
+<OPTION VALUE=39>39
+<OPTION VALUE=40>40
+<OPTION VALUE=41>41
+<OPTION VALUE=42>42
+<OPTION VALUE=43>43
+<OPTION VALUE=44>44
+<OPTION VALUE=45>45
+<OPTION VALUE=46>46
+<OPTION VALUE=47>47
+<OPTION VALUE=48>48
+<OPTION VALUE=49>49
+<OPTION VALUE=50>50
+<OPTION VALUE=51>51
+<OPTION VALUE=52>52
+<OPTION VALUE=53>53
+<OPTION VALUE=54>54
+<OPTION VALUE=55>55
+<OPTION VALUE=56>56
+<OPTION VALUE=57>57
+<OPTION VALUE=58>58
+<OPTION VALUE=59>59
+<OPTION VALUE=60>60
+<OPTION VALUE=61>61
+<OPTION VALUE=62>62
+<OPTION VALUE=63>63
+<OPTION VALUE=64>64
+<OPTION VALUE=65>65
+<OPTION VALUE=66>66
+<OPTION VALUE=67>67
+<OPTION VALUE=68>68
+<OPTION VALUE=69>69
+<OPTION VALUE=70>70
+<OPTION VALUE=71>71
+<OPTION VALUE=72>72
+<OPTION VALUE=73>73
+<OPTION VALUE=74>74
+<OPTION VALUE=75>75
+<OPTION VALUE=76>76
+<OPTION VALUE=77>77
+<OPTION VALUE=78>78
+<OPTION VALUE=79>79
+<OPTION VALUE=80>80
+<OPTION VALUE=81>81
+<OPTION VALUE=82>82
+<OPTION VALUE=83>83
+<OPTION VALUE=84>84
+<OPTION VALUE=85>85
+<OPTION VALUE=86>86
+<OPTION VALUE=87>87
+<OPTION VALUE=88>88
+<OPTION VALUE=89>89
+<OPTION VALUE=90>90
+<OPTION VALUE=91>91
+<OPTION VALUE=92>92
+<OPTION VALUE=93>93
+<OPTION VALUE=94>94
+<OPTION VALUE=95>95
+<OPTION VALUE=96>96
+<OPTION VALUE=97>97
+<OPTION VALUE=98>98
+<OPTION VALUE=99>99
+<OPTION VALUE=100>100
+<OPTION VALUE=101>101
+<OPTION VALUE=102>102
+<OPTION VALUE=103>103
+<OPTION VALUE=104>104
+<OPTION VALUE=105>105
+<OPTION VALUE=106>106
+<OPTION VALUE=107>107
+<OPTION VALUE=108>108
+<OPTION VALUE=109>109
+<OPTION VALUE=110>110
+<OPTION VALUE=111>111
+<OPTION VALUE=112>112
+<OPTION VALUE=113>113
+<OPTION VALUE=114>114
+<OPTION VALUE=115>115
+<OPTION VALUE=116>116
+<OPTION VALUE=117>117
+<OPTION VALUE=118>118
+<OPTION VALUE=119>119
+<OPTION VALUE=120>120
+<OPTION VALUE=121>121
+<OPTION VALUE=122>122
+<OPTION VALUE=123>123
+<OPTION VALUE=124>124
+<OPTION VALUE=125>125
+<OPTION VALUE=126>126
+<OPTION VALUE=127>127
+<OPTION VALUE=128>128
+<OPTION VALUE=129>129
+<OPTION VALUE=130>130
+<OPTION VALUE=131>131
+<OPTION VALUE=132>132
+<OPTION VALUE=133>133
+<OPTION VALUE=134>134
+<OPTION VALUE=135>135
+<OPTION VALUE=136>136
+<OPTION VALUE=137>137
+<OPTION VALUE=138>138
+<OPTION VALUE=139>139
+<OPTION VALUE=140>140
+<OPTION VALUE=141>141
+<OPTION VALUE=142>142
+<OPTION VALUE=143>143
+<OPTION VALUE=144>144
+<OPTION VALUE=145>145
+<OPTION VALUE=146>146
+<OPTION VALUE=147>147
+<OPTION VALUE=148>148
+<OPTION VALUE=149>149
+<OPTION VALUE=150>150
+<OPTION VALUE=151>151
+<OPTION VALUE=152>152
+<OPTION VALUE=153>153
+<OPTION VALUE=154>154
+<OPTION VALUE=155>155
+<OPTION VALUE=156>156
+<OPTION VALUE=157>157
+<OPTION VALUE=158>158
+<OPTION VALUE=159>159
+<OPTION VALUE=160>160
+<OPTION VALUE=161>161
+<OPTION VALUE=162>162
+<OPTION VALUE=163>163
+<OPTION VALUE=164>164
+<OPTION VALUE=165>165
+<OPTION VALUE=166>166
+<OPTION VALUE=167>167
+<OPTION VALUE=168>168
+<OPTION VALUE=169>169
+<OPTION VALUE=170>170
+
+</SELECT><!--&nbsp;<INPUT TYPE=SUBMIT VALUE="Go" CLASS="Button">--> of 170
+		</b></font></td></FORM>
+		<td ALIGN="RIGHT" WIDTH="150" NOWRAP><b>
+			
+				<a HREF="BattleMechList.asp?blank=&Direction=DESC&amp=&Sort=TechLevel&page=2">Next 30 >></A>
+			</b></td>
+	</tr>
+</table>
+		<!--</td>	  </tr>	</table>--><br></td>
+  </tr>
+  <tr>
+    <td align="center"><a HREF="#TopOfPage"><img SRC="/Boards/images/icon_go_up.gif" BORDER="0"></a></td>
+    <td><span class="Copyright">Copyright © 2005 Solaris7 Industries.&nbsp; All Rights Reserved</span></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+    <br><span class="Copyright">WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video 
+    and/or any proprietary material used in connection with the game <b><i>Classic BattleTech</i></b>. WizKids, LLC has granted permission to 
+    Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but 
+    does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever.</span></td>
+  </tr>
+</table>
+</body>
+</html>
+</body>
+</html>

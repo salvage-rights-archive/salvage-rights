@@ -1,0 +1,411 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<HTML>
+<HEAD>
+<TITLE>Solaris7 SBMW Armory</TITLE>
+</HEAD>
+
+<meta NAME="description" CONTENT="Solaris7, The Gaming World: Information for Classic Battletech Communities">
+<meta NAME="keywords" CONTENT="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,clan,clans,federation,commonwealth,suns,
+lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,
+periphery,inner,sphere,merc,mercs,mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,myomer,castle,brian,fortress,cache,
+combat,first,lord,,timeline,exodus,breakthrough,consolidation,age,war,imperium,reunification,good,years,crisis,civil,succession,general,aleksandr,terra,
+precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,romano,duke,prince,hanse,victor,tukayyid,sun,tzu,possession,warlord,
+takashi,theodore,wardens,crusaders,dragoons,sharilar,mori,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game">
+<meta NAME="author" CONTENT="George 'Skyhigh' Blouin">
+<link REL="stylesheet" TYPE="text/css" HREF="/Includes/Solaris7.css">
+<script language="JavaScript">
+<!--
+/*HM_Loader.js
+* by Peter Belesis. v4.1 010821
+* Copyright (c) 2001 Peter Belesis. All Rights Reserved.
+*/
+
+   HM_DOM = (document.getElementById) ? true : false;
+   HM_NS4 = (document.layers) ? true : false;
+    HM_IE = (document.all) ? true : false;
+   HM_IE4 = HM_IE && !HM_DOM;
+   HM_Mac = (navigator.appVersion.indexOf("Mac") != -1);
+  HM_IE4M = HM_IE4 && HM_Mac;
+
+//4.1
+ HM_Opera = (navigator.userAgent.indexOf("Opera")!=-1);
+ HM_Konqueror = (navigator.userAgent.indexOf("Konqueror")!=-1);
+
+HM_IsMenu = !HM_Opera && !HM_Konqueror && !HM_IE4M && (HM_DOM || HM_NS4 || HM_IE4);
+
+HM_BrowserString = HM_NS4 ? "NS4" : HM_DOM ? "DOM" : "IE4";
+
+
+if(window.event + "" == "undefined") event = null;
+function HM_f_PopUp(){return false};
+function HM_f_PopDown(){return false};
+popUp = HM_f_PopUp;
+popDown = HM_f_PopDown;
+
+
+HM_GL_MenuWidth          = 200;
+HM_GL_FontFamily         = "Trebuchet MS,Arial";
+HM_GL_FontSize           = 10;
+HM_GL_FontBold           = false;
+HM_GL_FontItalic         = false;
+HM_GL_FontColor          = "#FFFFFF";
+HM_GL_FontColorOver      = "#000000";
+HM_GL_BGColor            = "#444444";
+HM_GL_BGColorOver        = "#D98200";
+HM_GL_ItemPadding        = 2;
+
+HM_GL_BorderWidth        = 1;
+HM_GL_BorderColor        = "#444444";
+HM_GL_BorderStyle        = "solid"; //"inset";
+HM_GL_SeparatorSize      = 1;
+HM_GL_SeparatorColor     = "#666666";
+
+HM_GL_ImageSrc = "/images/HM_Menus/HM_More_black_right.gif";
+HM_GL_ImageSrcLeft = "/images/HM_Menus/HM_More_black_left.gif";
+
+HM_GL_ImageSrcOver = "/images/HM_Menus/HM_More_white_right.gif";
+HM_GL_ImageSrcLeftOver = "/images/HM_Menus/HM_More_white_left.gif";
+
+HM_GL_ImageSize          = 5;
+HM_GL_ImageHorizSpace    = 5;
+HM_GL_ImageVertSpace     = 5;
+
+HM_GL_KeepHilite         = false;
+HM_GL_ClickStart         = true;
+HM_GL_ClickKill          = 0;
+HM_GL_ChildOverlap       = 0;
+HM_GL_ChildOffset        = 0;
+HM_GL_ChildPerCentOver   = null;
+HM_GL_TopSecondsVisible  = .2;
+HM_GL_ChildSecondsVisible = .2;
+HM_GL_StatusDisplayBuild = 0;
+HM_GL_StatusDisplayLink  = 1;
+HM_GL_UponDisplay        = null;
+HM_GL_UponHide           = null;
+
+//HM_GL_RightToLeft      = true;
+HM_GL_CreateTopOnly      = HM_NS4 ? true : false;
+HM_GL_ShowLinkCursor     = true;
+
+// the following function is included to illustrate the improved JS expression handling of
+// the left_position and top_position parameters
+// you may delete if you have no use for it
+
+function HM_f_CenterMenu(topmenuid) {
+	var MinimumPixelLeft = 0;
+	var TheMenu = HM_DOM ? document.getElementById(topmenuid) : HM_IE4 ? document.all(topmenuid) : eval("window." + topmenuid);
+	var TheMenuWidth = HM_DOM ? parseInt(TheMenu.style.width) : HM_IE4 ? TheMenu.style.pixelWidth : TheMenu.clip.width;
+	var TheWindowWidth = HM_IE ? document.body.clientWidth : window.innerWidth;
+	//return Math.max(parseInt((TheWindowWidth-TheMenuWidth) / 2),MinimumPixelLeft);
+	return parseInt(TheWindowWidth / 2 - 495 + 150);
+	//return Math.max(parseInt((TheWindowWidth/2-385) + 150),MinimumPixelLeft);
+}
+
+if(HM_IsMenu) {
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Arrays.js' TYPE='text/javascript'><\/SCR" + "IPT>");
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Script"+ HM_BrowserString +".js' TYPE='text/javascript'><\/SCR" + "IPT>");
+}
+
+//-->
+</script>
+<body background="/images/website/specback.gif" link="#00FF00" vlink="#33CC33" alink="#009900" text="#FFFFFF" bgcolor="#000000" marginheight="0" marginwidth="0" leftmargin="0" topmargin="0">
+<table border="0" cellpadding="0" cellspacing="0" width="990" align="center">
+  <tr>
+    <td colspan="2" align="center"><a HREF="/"><img SRC="/images/website/HeaderLeft4.gif" WIDTH="145" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderCenter.gif" WIDTH="480" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderRight4.gif" WIDTH="145" HEIGHT="100" BORDER="0"></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+	<table width="100%" BORDER="0" CELLPADDING="1" CELLSPACING="0" ALIGN="CENTER">
+    <form method="post" action="/Search.asp" id="form1" name="form1">
+      <tr>
+        <td><input TYPE="TEXT" NAME="SearchString" VALUE SIZE="15" STYLE="	WIDTH:100;
+						BACKGROUND:#444444;
+						BORDER-RIGHT:#222222 thin solid;
+						BORDER-LEFT:#222222 thin solid;
+						BORDER-TOP:#222222 thin solid;
+						BORDER-BOTTOM:#222222 thin solid;
+						FONT-FAMILY:Verdana;
+						HEIGHT:20px;
+						COLOR: #009900;">&nbsp;
+			<input TYPE="SUBMIT" VALUE="Go!" CLASS="Button" STYLE="	FONT-SIZE:8pt;
+						WIDTH:30px; 
+						HEIGHT:20px;" id="SUBMIT1" name="SUBMIT1"></td>
+      </tr>
+    </form>
+    </table>
+    <img border="0" src="/images/website/Nav-Top.gif" WIDTH="150" HEIGHT="25"><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu1',event)" onMouseOut="HM_f_PopDown('elMenu1')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Members.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu4',event)" onMouseOut="HM_f_PopDown('elMenu4')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Communications.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu6',event)" onMouseOut="HM_f_PopDown('elMenu6')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Armory.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu5',event)" onMouseOut="HM_f_PopDown('elMenu5')" onClick="return false">
+    <img border="0" src="/images/website/Nav-TechReadout.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu2',event)" onMouseOut="HM_f_PopDown('elMenu2')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Fiction.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu8',event)" onMouseOut="HM_f_PopDown('elMenu8')" onClick="return false">
+    <!--<a HREF="/Planets/PlanetList.asp">-->
+    <img border="0" src="/images/website/Nav-Planet.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu3',event)" onMouseOut="HM_f_PopDown('elMenu3')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Links.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Gallery/ImageList.asp">
+    <img border="0" src="/images/website/Nav-Gallery.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Files/Downloads/">
+    <img border="0" src="/images/website/Nav-Downloads.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/NewAdditions.asp">
+    <img border="0" src="/images/website/Nav-NewAdditions.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Projects/ProjectList.asp">
+    <img border="0" src="/images/website/Nav-Project.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu7',event)" onMouseOut="HM_f_PopDown('elMenu7')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Ladder.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <img border="0" src="/images/website/Nav-Bottom.gif" WIDTH="150" HEIGHT="25"><br>
+    
+    <br>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_new">	<input type="hidden" name="cmd" value="_xclick">	<input type="hidden" name="business" value="e-mail-removed">	<input type="hidden" name="no_note" value="1">	<input type="hidden" name="currency_code" value="USD">	<input type="hidden" name="tax" value="0">	<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but04.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">	</form>
+    <!--    <br>	<a HREF="http://www.fanpro.com" TARGET="_new"><img SRC="/images/Sites/fanprologosm.jpg" BORDER="0"></a>    <br>	<a HREF="http://www.battlecorps.com" TARGET="_new"><img SRC="/images/Sites/BattleCorps_Weblink.gif" BORDER="0"></a>	<br>	<a HREF="http://www.ironwindmetals.com" TARGET="_new"><img SRC="/images/Sites/IWM_Banner2.gif" BORDER="0"></a>-->
+    </td>
+    <td valign="top" align="left">
+    
+    <a NAME="TopOfPage"></a><br>
+<table border="0" cellpadding="2" cellspacing="0" width=800>
+
+  <TR>
+    <TD ALIGN="CENTER"><IMG SRC="http://www.geocities.com/knight7112000/BTWebpics/companies/sbmw2.jpg" BORDER=0></TD>
+  </TR>
+</TABLE>
+
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="Header">SBMW</TD>
+  </TR>
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="ColumnHeader">
+    <TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0 WIDTH=100%>
+      <TR>
+        <TD>
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Company President: </TD>
+		    <TD CLASS="ColumnHeader"><A HREF="/Members/MemberProfile.asp?ID=2042">UrsisB</A></TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Planetary Location: </TD>
+		    <TD CLASS="ColumnHeader"><A CLASS="NewsLink" HREF="../Planets/PlanetInfo.asp?ID=81">Alshain</A></TD>
+		  </TR>
+		</TABLE></TD>
+		<TD VALIGN="TOP" WIDTH=50% ALIGN="RIGHT">
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Date Founded: </TD>
+		    <TD CLASS="ColumnHeader">11/23/2004</TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Last Update: </TD>
+		    <TD CLASS="ColumnHeader">11/23/2004</TD>
+		  </TR>
+		</TABLE></TD>
+	  </TR>
+	</TABLE></TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=2>
+    <div style="filter:glow(color=white,strength=4); width:540";><font color="0000cc" face="verdana, arial, sans serif" size="+1"><font size=7><center>SBMW Armories</center></font size=7></font></div>
+<p><b><i><FONT COLOR=#3366FF><FONT SIZE=5><center>OVERVIEW</center></i></b></p></FONT SIZE=5><p><b>SBMW</b> is a <b>Clan Ghost Bear</b> production facility, not far from the city of Silverdale.  While formerly languishing under Draconis Combine
+control, it is now flourishing under new management. </p> 
+<p>When the Clan decided to relocate almost entirely to the Inner Sphere (to the <b>Ghost Bear Dominions</b>), it necessitated a rapid increase in war material needed to defend our new home.  Within our new territory, we have more spatial area to defend then ever in our Clan's history.  It is therefore imperative that we make the best use of our resources in the fitting out of our touman.</p> <p><b>SBMW</b> is dedicated to this last statement and so we endeavor to equip the <b>Ghost Bear</b> touman with the most efficient and well engineered equipment possible, as quickly as possible. We use ideas from any source, analyze them, and "tweak" them as necessary.  Included
+in the listed mech designs are not only the current designs actually produced, but also some designs that appear only "on paper" or in historical accounts.  These "old" designs may serve as inspirations for "new" mechs and so are deemed useful to a certain extent.</p></FONT>
+<FONT COLOR=#FF3300><FONT SIZE=5><p><b><i><center>COMPANY ORIGINS</center></i></b></p></FONT SIZE=5>
+<img src="http://www.solaris7.com/armory/images/BTElogo.jpg"height="75" width="75" align="right"> 
+<img src="http://www.solaris7.com/armory/images/sbmw.jpg"height="80" width="80" align="left"> 
+<p><b><FONT COLOR=#3366FF>SBMW</FONT COLOR=#3366FF></b> started out as a small parts and ammunition production subsidiary of <a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1971"><b><font color=#9900CC>Battle Technology Enterprises</font></b></a>.  During the First Succession War, the facilities were nationalized for the DCMS.  <b>SBMW</b> is located about 5 km northeast of the city of Silverdale.  Soon after re-opening for production, some enterprising souls started designing, and then later, making, BattleMech modifications and customizations.  As production need increased due to the Ronin War and the birth of the Free Rasalhague Republic, the <b>SBMW</b> facilities were "conscripted" by the larger <b>Alshain Weapons</b> to produce additional Panther BattleMechs and BattleMech parts.  All in all, life was very serene for the people of Alshain and the workers of <b>SBMW</b> for a number of years.  Then the Clans came.</p>
+<img src="http://www.solaris7.com/images/3d/art/nobo.jpg"height="75" width="100" align="right">  
+  <p>In 3052, when the forces of Clan Ghost Bear's Alpha Galaxy came to conquer the planet, there was some action not far from Silverdale between the 2nd Sword of Light and the 3rd Bear Guards.  Because of the close proximity of the fighting and the apparent inevitability of Alshain's fall, the order came to "bug out" and destroy the factory as best as possible.</p>
+<img src="http://www.solaris7.com/images/toad.jpg"height="90" width="100" align="right">  
+<p>Before the factory's mainframe design computer and the construction infrastructure were completely destroyed, elements of Bravo star from the 45th Elemental Support Binary were able to capture the facilities.  75% of the factory infrastructure was saved, while the capture of the computer center brought mixed results.  Most of the production software had been destroyed (later replaced with upgraded Clan software), but the hardware systems were mostly intact (also upgraded later).  The key find was some undamaged archive hard drives that contained ‘Mech design data.  The ‘Mech designs found will be repeated here as they are translated and as use will allow.</p>
+
+<img src="http://www.solaris7.com/images/btech/panther.gif"height="140" width="80" align="right">  <p>Due to the destruction of the ‘Mech plant, the <b>SBMW</b> facilities focused mostly upon producing ammunition and spare parts.  With the movement of our Clan (and the reconstruction of the production facilities), our mission has changed to full scale ‘Mech production as well as producing supplies.  Due to the large amount of existing factory infrastructure, the Panther IIC-GB is our main product.  While not as flashy as the omni-mechs, it is still a potent weapon with a low cost, that can easily expand the garrison clusters in our touman.</p><img src="http://www.solaris7.com/images/mca/smlspace2.jpg"height="75" width="100" align="right">   <p> Other facilities are being developed for expanded BattleMech and vehicle construction.  Recently, an aerospace refit and construction facility has been placed within our authority, with the primary goal of refitting captured aerospace fighters for garrison work.  Work here is progressing apace. </p></FONT> 
+<FONT COLOR=#FFFF00>
+<p>Officially we are designated as Clan Ghost Bear Production Facility No. 7, but commonly, we are still known as</FONT><FONT COLOR=#3366FF> <b>SBMW</b>.</p></FONT>
+<FONT COLOR=#00FF00>
+<p><b><i><FONT SIZE=5><center>CURRENT PROJECTS</center></i></b></p></FONT SIZE=5>
+<img src="http://www.solaris7.com/images/btech/vulture.gif"height="160" width="120" align="right"><p> As of 3058 <b>SBMW</b> has been building a limited number of Omni-mechs to supplement other manufacturing centers on Alshain and on other systems.  Most of this production is of earlier models, modifications thereof, and some special order designs, as the Khans see fit.  These include but are not limited to the new Fire Fox, War Blade, and Punisher omni-mechs. [see Omni-Mech design history below for details]</p><p> In addition to more standard design production and the mass production of the Panther IIC - GB, the scientists and technicians at <b>SBMW</b> have embarked upon a novel approach to solve the need for easily produced, low cost but effective equipment.  We are calling them <b>"Second line Omni-Mechs"</b>.
+While they use our advanced weapons and construction materials, they all have standard fusion engines vice the XL variety.  This allows for production costs being cut by nearly two thirds in most (if not all) cases.  While this results with slower overall speed of the mechs, typically the addition of jump jets compensates for this and allowing their use in more varied terrain.</p>  <p>The first set of the second line omni designs are our <b>"Bear"</b> line, the Sun Bear, Bear Paw, Bear Tooth, and Bear Claw.  Currently these mechs are being tested out with the 47th Provisional Garrison Cluster on Kempten.  Depending on how these first few mechs perform, we will be making more designs along these lines.</p> 
+<p><FONT SIZE=4><center>SBMW BattleMech Design History</center></font size=4></p>
+<img src="http://www.solaris7.com/images/btech/uller.gif"height="140" width="100" align="right">  <p><b>The Fire Fox</b>.  While the Fire Moth has proved to be a reliable and effective scout ‘Mech against other Clansmen in the past, during the invasion against Inner Sphere opponents it faired rather poorly.  After studying recovered battle ROMs, it was determined that the most common combat failures were due to a lack of sufficient armor in a multi-threat vector environment.
+Some thought was put towards solving this problems and it was discovered that if the Omni-Mech tonnage was increased 50%, armor could be increased 153% and pod space increased 23% with no loss of base ground speed, although the MASC system was removed.  Since this tonnage was equivalent to the Kit Fox omni that existed, and the Technicians were making a successor for the Fire Moth, it was deemed appropriate the new omni design be labeled the Fire Fox, for both of it's predecessor Omnis.  This started the engineers thinking on what other designs they could improve.</p>
+<img src="http://www.solaris7.com/images/btech/gladiator.gif"height="140" width="100" align="right"><p><b>The Punisher</b>.  The engineers and technicians started looking at a favorite Omni-Mech, the Executioner, and began wondering if they could improve on that design as well.  At 95 tons, it was a very imposing Omni-Mech, and many thought it would be hard to improve, much less beat.    All involved agreed that the current maneuverability must be maintained or the project will be useless.  In this case it was deemed that "less might make more", and the technicians started playing around with reducing the tonnage to 85 tons.  The calculations showed that a few things happened at this tonnage.  The most notable was the reduction in jump jet mass required.  It was reduced by half.  Other factors included a marginal reduction in engine mass as well as a reduction in the MASC system required.  These all added up and while the ‘Mech total tonnage decreased by 11% the armor mass increased 19% as well as the pod mass increasing by 21%, theoretically.  Space became a concern, so it was deemed acceptable to go with standard armor instead of the more bulky fibro-ferric type.  As the numbers looked so good, permission was granted to build a proof of concept proto-type.  It performed well in the testing trials, straining the personnel and equipment involved.  It was decided that an appropriate moniker would be Punisher in regards to the testing results and the effects upon the testing equipment and mechs. [Ed. note: some of the freeborn staff have referred to the Punisher as the Executioner's "little brother", but they have been warned to keep that to themselves.]
+
+</p><p> <b>The Gladius</b>.  One of the more exceptional configurations of the Punisher performed so well, that it was thought it might be used as a totem ‘Mech, similar to the Kodiak.  Resource savings were considered, so it was decided to make this a fixed, non-omni variation.  The ER-PPC locations were placed for a maximum firing arc of 330 degrees, 360 degree coverage when taking "torso-twisting" into account.  The torso mounted particle cannon was placed in the most protected area, the center torso, in the hopes of giving the warrior at least one weapon that would be very hard to destroy (the arms, while giving a greater arc of coverage, are more susceptible to combat damage that the torsos).  Originally slated to be called the Ghost Bear, that was considered presumptuous, and changed to a variation of the Inner Sphere term for the Executioner.  Named for the ancient Roman gladiator's weapon, Gladius seemed to fit this design.  </p>
+<img src="http://www.solaris7.com/images/btech/grizzly.jpg"height="120" width="100" align="right"><p>The <b>Silver Back</b> line.  With the rapid expansion of the Clan touman required by the decision to relocate the entire Clan to the Inner Sphere territories, it was pondered if it were possible to keep the firepower of the Punisher/Gladius on a chassis that could be easily mass produced.  Some calculations were made, and current chassis were looked at.  While rather plain and not particularly popular, the Grizzly BattleMech was looked at closely.  In the past there had been some agitation to attempt to improve the Grizzly and this was combined with the current challenge thus solving two problems at once.  The basic Grizzly frame was increased by 5 tons, allowing one more heat sink to be placed internally into the engine.  The three ER-PPCs were judged to be useful for the sheer damage potential and lack of support need, allowing the ‘Mech to spend extended time away from base.  The weapons placement of the Gladius were seen a being rather good, and were kept with this design.  When the final resource cost calculations came down to almost 3 to 1, the project was deemed successful, and the SBMW facilities were expanded to produce this design.  One of the engineers on the design team remembered an ancient reference to older mature (and meaner) Grizzly bears being called "silver backs" due to the large grayish patch of fur that developed on their backs.  This name soon gained popularity amongst the design team, and the ‘Mech was given this official designation.
+<p> One of the design team members, felt a bit uncomfortable with the Silver Back's lack of anti-infantry weaponry.  Wanting to change the ‘Mech as little as possible, the designer postulated replacing the ER-PPCs with large pulse lasers.  This reduced the need for heat sinks, which when reduced, allowed the addition of a targeting computer, making an already accurate weapon, even more so.  This variation was deemed acceptable, and so the Silver Back 2 was created.</p>
+
+<p><b>Ghost Bear Isorla Mechs</b>.  When the Ghost Bears conquered the 54 I.S. systems, quite a bit of isorla equipment was collected.  At a loss of what to do with the inferior equipment, most of the mechs were “traded” to the technician and scientist castes by the warriors for new equipment and spare parts.  After preliminary inspections, many of the units were found to be salvageable and were put into reserve storage.  For a time, most of the isorla mechs waited in the storage areas collecting dust, forgotten or relegated to cadet training uses.</p>
+
+<p>When the Clan decided to relocate to the I.S. holdings, the demand for proper garrisons became extreme, and soon outpaced the Clan’s production capabilities.  Looking for new ways to put more combat effectives out, one of the techs tripped over the reserve storage bays and wondered if any of the old ‘Mech chassis could be useful.</p> 
+
+<p>Within short order, the isorla mechs were being refit with Clan equipment.  The fusion engines were “rebuilt” with double strength heat sinks, but their internal structures could not be changed much.  Adding CASE has been somewhat problematic, but recently, the process has been improved to allow successful implementation.  The rest of the equipment was almost entirely swapped out and replaced with more advanced Clan equipment.</p>
+
+<p>The mechs of this series are designated with the <b>GBI</b> suffix and are strictly for garrison use.  For that purpose, these mechs perform adequately.</p>
+
+
+ <p><b>Come in and look around, warrior.  Any questions, please feel free to ask.</b></p></font>
+<FONT COLOR=#009966>
+<p>One economic note.  The equipment listed herein may have a "c-bill" attribute attached to them.  These are purely for showing relativity of scale and for these listings, represent raw materials and other resources spent or needed to be spent to produce them.  While our economic system is different from the Inner Sphere norm, it still exists nonetheless, and no Clan can field a touman made entirely out of front line omni-mechs.  We therefore offer what hopefully will be seen as a balanced mix of all types of equipment, with the possible exception of proto-mechs.  We are still studying the concept.  </FONT>
+<FONT COLOR=#9933CC>
+<p>Many grateful thanks to <b><FONT COLOR=#00FF00>User R.K. (2)</b></font> of <FONT COLOR=#00FF00><b>Knight Industries</b></font> and of course to <b> <FONT COLOR=#00FF00>SkyHigh</font></b> for all of the helpful hints.</p>
+
+<p> <div style="filter:glow(color=white,strength=4); width:540";><font color="9933cc" face="verdana, arial, sans serif" size="+1"> <FONT SIZE=5>
+Must See Armories</FONT SIZE=5>
+</font></div></FONT>
+
+<FONT COLOR=#9933CC>
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1202"><b><font color=#9900CC> ACME Aerospace Industries Group</font></b></a> and <a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1435"><b><font color=#9900CC> Norfolk Naval Designs</font></b></a> by <b>Doc</b></p>
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1529"><b><font color=#9900CC> Apharmd Industries</font></b></a> by <b>Cypher</b></p>
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=771"><b><font color=#9900CC> Bloodnamed Memorial</font></b></a> and <a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1706"><b><font color=#9900CC> Yeden's Omni Warehouse</font></b></a> by <b>Yeden Osis</b></p>
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1369"><b><font color=#9900CC> Bucket of Blood Industries / Wing Fu Technologies</b></a> by <b>Allen Temple</b></p>
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1518"><b><font color=#9900CC> Calypso Armories</font></b></a> by <b>Reaver</b></p>
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1828"><b><font color=#9900CC> Dr. Schlock Arms</font></b></a> by <b>Vejut</b> 
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1120"><b><font color=#9900CC> Ground Zone, Ltd. </font></b></a> By <b>User J.M. (2)</b> a.k.a. <b>Doc</b>
+
+<p> <a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1335"><b><font color=#9900CC> Improbable designs </font></b></a> by <b>Thunder</b>
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1765"><b><font color=#9900CC> Indian Industries</font></b></a> by <b>Jim WhiteEagle</b></p>
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1505"><b><font color=#9900CC> Jackal Industries</font></b></a> by <b>Vincent Ryan</b></p>
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1523"><b><font color=#9900CC> Knight Industries</font></b></a> by <b>User R.K. (2)</b></p>
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=173"><b><font color=#9900CC>Lars Corp. </font></b></a> by <b>Lars Reichenbach</b>  
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1482"><b><font color=#9900CC>Lostech Gallery </font></b></a> by <b>Zach</b>
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1732"><b><font color=#9900CC> Mad Cow Corporation</font></b></a> by <b>James</b></p>
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1387"><b><font color=#9900CC> Maddragon Modifications</font></b></a> by <b>.Dragon</b></p>
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1822"><b><font color=#9900CC> Mike's Mechworks</font></b></a> by <b>Fabrizo</b></p>
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1775"><b><font color=#9900CC>Nova-Ting Industries </font></b></a> by <b>Nova-Ting Ranger</b>
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1992"><b><font color=#9900CC>Panzerfaust MechWorks </font></b></a> by <b>D</b>
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1125"><b><font color=#9900CC>Storm Tech Inc. 
+</font></b></a> by <b>Storm</b>
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1997"><b><font color=#9900CC>Snowstorm Asylum Mechworks 
+</font></b></a> by <b>Setsura Kurita</b> (a.k.a. <b>Babylon</b>)
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1737"><b><font color=#9900CC> Tesla Technologies Ltd.</font></b></a> by <b>Ruyn</b> (a.k.a. <b>Father)</b></p>
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1551"><b><font color=#9900CC> Urbanmech Paradise</font></b></a> by <b>WolfShadow</b></p>
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1533"><b><font color=#9900CC>War Toy / 4 Horsemen Combine </font></b></a> by <b>Sam Ryan</b>  (a.k.a. <b>Random</b>)
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=854"><b><font color=#9900CC>Whiz Kidz, Inc. </font></b></a> by <b>User M.H. (4)</b>
+
+<p><a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1107"><b><font color=#9900CC>Zulu Ideal Military Designs & Mfg. Ltd. </font></b></a> By <b>Kenneth Kwok</b> (a.k.a. <b>bonkers</b>)
+<p> </p>
+
+<p><div style="filter:glow(color=white,strength=4); width:540";><font color="9933cc" face="verdana, arial, sans serif" size="+1"> <b><FONT SIZE=4>Other Clantech facilities of note:</p></FONT SIZE=4></font></div></b> 
+
+
+<p>Bekker's (a.k.a. Khan Howell) <a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1729"><b><font color=#9900CC>Silver Claw Research Facility</font></b></a>
+
+<p>Doc’s <a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1429"><b><font color=#9900CC>Ghost Bear Scientist & Technician Castes </font></b></a>
+
+<p>Footketball’s <a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1365"><b><font color=#9900CC> Cornwallis Mechworks </font></b></a>
+
+<p>Gerhardt Chrichell’s (a.k.a. FLATLINEDEATH) <a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=295"><b><font color=#9900CC> GyrFalcon Ironhold </font></b></a>
+
+<p> Head Scientist Peabody’s <a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1350"><b><font color=#9900CC>Clan New Technology Forum </font></b></a>
+
+<p>User J.L. (2)'s <a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1289"><b><font color=#9900CC>Red Sector A Research Facility</font></b></a>
+
+<p> Khan Injakra’s  <a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1810"><b><font color=#9900CC>Vengeance Armor Works </font></b></a>
+
+<p>Plotinus Fowler’s <a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1944"><b><font color=#9900CC>Project Atlantis </font></b></a>
+
+<p>User R.K. (3)’s <a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=958"><b><font color=#9900CC> Coyote Mech Factories</font></b></a>
+
+<p>Scientist Andreas' <a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=829"><b><font color=#9900CC>WulfTek0</font></b></a>
+
+<p>Snow Raven Khan's <a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1683"><b><font color=#9900CC>Snow Raven Design Group 207</font></b></a>
+
+<p>Wraith-Magus’<a href="http://www.solaris7.com/armory/armoryinfo.asp?ID=1815"><b><font color=#9900CC> Alldrak - Nova Cat Subaqueous Research Facility  </font></b></a>
+
+
+</FONT>
+<p>If I have missed you, and you wish to be on the list, e-mail me.</p></TD>
+  </TR>
+</TABLE>
+
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD CLASS="Header" COLSPAN=4>User Reviews</TD>
+  </TR>
+  <TR>
+    <TD CLASS="ColumnHeader">User</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rating</TD>
+    <TD CLASS="ColumnHeader" ALIGN="RIGHT">Posted</TD>
+    <TD CLASS="ColumnHeader" ALIGN="RIGHT">Updated</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="mailto:e-mail-removed">Knightmare</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>4</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>11/24/2004</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="MainRow">
+    <TD COLSPAN=4>Tear...Knightmare Battle Technology Inc. nor Devonshire Heavy Aerospace of Marlette? <BR>I'm crushed mate...simply crushed. <BR>Check the formatting of your pics. They may not have their URLs linked to your S7 Uploaded Files. <BR>cheers</TD>
+  </TR>
+</TABLE>
+<BR>

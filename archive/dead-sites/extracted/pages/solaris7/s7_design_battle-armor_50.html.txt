@@ -1,0 +1,178 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=50
+WAYBACK CAPTURE: 20071012184003
+FILE: pages/solaris7/s7_design_battle-armor_50.html
+TITLE: Krieghund Quad Battle Armor Stealth
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #50
+MONDAY, JUNE 07, 2004
+692 DOWNLOADS
+Krieghund Quad Battle Armor Stealth |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Medium Quad |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE DECEMBER 28, 3067 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+Type/Model: |
+Krieghund Quad Battle Armor Stealth |
+Tech: |
+Inner Sphere / 3085 |
+Chassis Type: |
+Quad, C11-T |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+54.0 km/h |
+Propulsion System: |
+Duracell Type 3 |
+Armor Type: |
+Type 1 Lite Basic Stealth |
+Armament:
+2 G42 30mm Support Machine Guns
+1 P300 Multi-Spectrum Searchlight
+Manufacturer:    Lyran R&D
+Location:    Thrakhard
+Communications System:    CommTech ANS-30q
+Targeting & Tracking System: ANQ-30j
+Overview:
+Following the acension of Adam Stiener to the Archonship, the LCAF began to undergo a series of reformations.   Recent combat both against the Clans and the WoB showed that heavy units and static positions would not win a war.   Though the LCAF began to decomission and mothball a large number of their BattleMechs, the Armor and Infantry forces began to expand.   This was especially true of battle armor formations, which saw a sharp increase in size, with dozens of new suits appearing in the Inner Sphere and Clan space.   Despite successful designs such as the Kampfer, Stormtrooper, and Juggernaught, the Lyran's still held an afffinity for quad battle armor. After the introduction of the Bloodhound, Lyran scientists began working on a new quad battle armor suit known as the Krieghund or Warhound.   The original purpose of the Krieghund was to provide a mobile, general-purpose quad unit.   As development progressed however, the Lyrans learned of a new Kurita design which was to feature stealth armor on a mass production design.   Following this insight, the role of the Krieghund was to test the viability of stealth armor on a general purpose design for mass production.
+Capabilities:
+The Krieghund is a medium-sized quad unit, similar to the Bloodhound, though to constraints weighs slightly less.   The Krieghund is surprisingly agile, with the powerful leg muscles capable of propelling the warhound at speeds up to 54 kph.   This allows the Krieghund to keep pace with most main battle tanks and 'Mechs, allowing the unit to act as an escort.   Intended to be a general-purpose unit, the Krieghund's armament is rather simple.   A pair of 30mm Machine Guns mounted on a 360 degree turret gives respectable firepower out to ninety meters, and is situationed center on the back.   The weapons package is equipped with a unique shoot-back system, which automatically swivels and returns fire on the unit attacking.   Though not as accurate, its main purpose is to keep the enemy's head down.   To reduce the profile and signature of the Krieghund and make use of the light stealth armor, engineers gave the Krieghund a sleek, canine profile.   The Krieghund carries enough armor to stop a hit from a large laser.   After initial testing, it was found that the canine profile offered a distinct physcological advantage against an opponent, especially infantry.   Upon learning this, engineers fitted the head with prominent fangs and claws, which proved useful in a close combat situation.   The "eyes" of the Krieghund are actually a multi-spectrum searchlight, which can illuminate in visible, ultraviolet, and infrared spectrums.   To enter the Krieghund, the weapons turret doubles as hatch, hinging forward when the guns are pointed to the rear.   The pilot then enters feet first, with the feet sliding into stirups to the rear, then crawling forward, until he is parallel with the ground.   Once inside, the hatch automatically closes.   In the event of an emergency, the "belly" can be split open allowing a quick egress from the design.
+Variants:
+Though the Krieghund isn't built with a configurable turret like the assault Fenrir, engineers have been working on a few alternate variants.   The most promiment would replace the twin machine guns with a single turreted small laser.   Other variants have tested the viability of using missiles.
+Deployment
+Deployment has been limited, with only a half dozen test units.   Roles for the Krieghund are seen as an escort and general harasser.   It is expected that one of the main uses of the Krieghund will be escorting the similarly sized Bloodhound.
+Type/Model: |
+Krieghund Quad Battle Armor Stealth |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Quad |
+0 |
+175 |
+Motive System: |
+Ground Movement (5 MP) |
+0 |
+120 |
+Armor Type: |
+8 Points Basic Stealth |
+3 |
+440 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+None |
+0 |
+0 |
+Right Arm: |
+None |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Modular Turret Mount (2 slots) |
+Body |
+3 |
+50 |
+|
+|
+Support Machine Gun |
+Body |
+50 |
+(1) |
+100 |
+|
+Support Machine Gun |
+Body |
+50 |
+(1) |
+100 |
+|
+Searchlight |
+Body |
+|
+1 |
+5 |
+|
+TOTALS: |
+|
+|
+7 |
+990 |
+|
+Slots & Mass Left: |
+|
+|
+0 |
+10 |
+|
+Calculated Factors: |
+Total Cost: |
+363,500 C-Bills |
+Battle Value: |
+35 (140 for 4) |
+Cost per BV: |
+10,386 |
+Weapon Value: |
+11 (Ratio=.31) |
+BattleForce2: |
+Class: IB,   MP: 5,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/8/7/7,   Coverage: Full |
+|
+IR: +6,   ECM: +6,   Camo: 0 |
+|
+Melee AP: 1,   Target Size Modifier: 0 |
+|
+Movement Speed: 60 m/turn |
+|
+Movement Speed: 60 m/turn |
+|
+Attribute Modifiers:   STR: +2,   DEX: -4,   RFL: 0 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+OdMagnus |
+0 |
+6/11/2004 |
+|
+Aye, fluff is magnificient. |
+Cain "Mordred" Arthur |
+0 |
+6/8/2004 |
+|
+as always doc, well done . |
+|

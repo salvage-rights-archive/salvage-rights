@@ -1,0 +1,272 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3005
+WAYBACK CAPTURE: 20050416172253
+FILE: pages/solaris7/s7_design_battlemech_3005.html
+TITLE: Dust Devil 3J
+
+Dust Devil - 3J : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3005
+TUESDAY, FEBRUARY 15, 2005
+22 DOWNLOADS
+Dust Devil 3J |
+Level: |
+Custom Level 2 / 3055 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+70 Tons |
+Designer: |
+Gremlin |
+Armory: |
+Crater MechWorks Ltd. |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE SEPTEMBER 19, 3056 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+DSD - 3J Dust Devil |
+Tech: |
+Inner Sphere / 3055 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+70 tons |
+Chassis: |
+CMW - Endo II Endo Steel |
+Power Plant: |
+350 Magna XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+5 Rawlings 75 Standard Jump Jets |
+Jump Capacity: |
+150 meters |
+Armor Type: |
+CMW Type 3 Standard |
+Armament:
+2 Sutel Precision Line Medium Pulse Lasers
+2 Exostar LRM 15s w/ Artemis IV
+2 Exostar Small Lasers
+Manufacturer:    Crater Mechworks
+Location:    Crater, Nelson IV Protectorate
+Communications System:    Cyclops 14
+Targeting & Tracking System: Cyclops Multi-Tasker 10 w. Artemis FCS
+Overview:
+The Commanding officer of Huscarl Mercenary Unit, suggested a version with jump jets...
+Well, here it is.
+A new Endo-Steel chassis was built for this variant and, of course, jump jets were added.
+This version keeps the same armour tonnage as it's predecessor,but loses the Anti-Missile System.
+Capabilities:
+Same setup less the AMS.. Plus, the added element of suprise with the newly fitted jump jets.
+Battle History:
+Too new for any combat reports as yet.
+Deployment
+One of these is currently on field test with
+Huscarl Mercenary Unit
+Type/Model: |
+DSD - 3J Dust Devil |
+Mass: |
+70 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+107 pts Endo Steel |
+14 |
+3.50 |
+(Endo Steel Loc: 1 HD, 6 LA, 5 RA, 1 RT, 1 CT)
+Engine: |
+350 XL |
+12 |
+15.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+5 |
+|
+|
+Heat Sinks: |
+11 Double [22] |
+0 |
+1.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+200 pts Standard |
+0 |
+12.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+22 |
+29 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+L/R Side Torso: |
+15 |
+21/21 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+11 |
+20/20 |
+|
+L/R Leg: |
+15 |
+28/28 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Medium Pulse Laser |
+RA |
+4 |
+|
+1 |
+2.00 |
+1 Medium Pulse Laser |
+LA |
+4 |
+|
+1 |
+2.00 |
+1 LRM 15 w/ Artemis IV |
+RT |
+5 |
+32 |
+8 |
+12.00 |
+(Ammo Loc: 2 LT, 2 RT)
+1 Small Laser |
+RT |
+1 |
+|
+1 |
+.50 |
+1 LRM 15 w/ Artemis IV |
+LT |
+5 |
+|
+4 |
+8.00 |
+1 Small Laser |
+LT |
+1 |
+|
+1 |
+.50 |
+CASE Equipment: |
+LT RT |
+|
+|
+2 |
+1.00 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+5.00 |
+(Jump Jet Loc: 1 CT, 2 LL, 2 RL)
+TOTALS: |
+|
+20 |
+|
+74 |
+70.00 |
+Crits & Tons Left: |
+|
+|
+|
+4 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+17,051,056 C-Bills |
+Battle Value: |
+1,557 |
+Cost per BV: |
+10,951.22 |
+Weapon Value: |
+1,663 / 1,470 (Ratio = 1.07 / .94) |
+Damage Factors:     |
+SRDmg = 16; MRDmg = 16; LRDmg = 9 |
+BattleForce2: |
+MP: 5J,    Armor/Structure: 5/3 |
+|
+Damage PB/M/L: 5/4/2,    Overheat: 0 |
+|
+Class: MH,    Point Value: 16 |
+|
+Specials: if |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+2/18/2005 |
+|
+This 'Mech is inferior to the DSD-2.
+True it is more mobile and carries the same long range firepower but it has less ammo (reducing its lifespan), decreased defenses (no Guardian ECM, no ASM and a bit less armor) and its secondary weapons are not really useful.
+You should rather go for a SRM version here, this would better fit the secondary weapons. |
+Gremlin |
+0 |
+2/15/2005 |
+|
+Please Note: This design was made pre S7 site crash.
+It has been added to bring armoury up to original lists.
+Thanks |
+|

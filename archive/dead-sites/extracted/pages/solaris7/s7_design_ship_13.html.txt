@@ -1,0 +1,162 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=13
+WAYBACK CAPTURE: 20050913162432
+FILE: pages/solaris7/s7_design_ship_13.html
+TITLE: Klinkin Destroyer 1
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #13
+FRIDAY, APRIL 23, 2004
+168 DOWNLOADS
+Klinkin Destroyer 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Warship |
+Tonnage: |
+350,000 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Klinkin Destroyer HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE FEBRUARY 1, 3067 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Klinkin Destroyer
+Tech: Inner Sphere / 3067
+Vessel Type: WarShip
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 350,000 tons
+K-F Drive System: (Unknown)
+Power Plant: Standard
+Safe Thrust: 4
+Maximum Thrust: 6
+Armor Type: Standard
+Armament:
+3 Heavy NPPC
+4 AR10 Launcher
+72 Small Pulse Laser
+6 Screen Launcher
+6 NL55
+4 NAC/35
+2 Kraken-T
+------------------------------------------------------------------------------
+==Overview:==
+The Klinkin is a destroyer designed to escort jumpships and larger combat
+jumpships into combat. She carries mnumum anti-fighter weaponry and relies on
+her heavy anti-warship weaponry to get the job done.
+==Capabilities:==
+She is a destroyer and serves that purpose well. SHe is designed with one goal
+to destroy other warships. She carries heavy anti-warship weaponry and 3
+squadrons of fighters into combat. SHe has minumum defenses and uses her
+fighters to protect against enemy fighters. ONce an enemy closes to medium
+range she can unleash what many obsevors call death strike. Using all of her
+weapons she can destroy a vessel in one or 2 salvos from almost any angle.
+==Deployment==
+Over 100 are being used. Most are assigned as escorts to carriers and
+jumpships.
+------------------------------------------------------------------------------
+Class/Model/Name: Klinkin Destroyer
+Mass: 350,000 tons
+Equipment: Mass
+Power Plant, Drive & Control: 84,000.00
+Thrust: Safe Thrust: 4
+Maximum Thrust: 6
+Kearny-Fuchida Hyperdrive: Compact (Integrity = 8) 158,375.00
+Lithium Fusion Battery 3,500.00
+Jump Sail: (Integrity = 3) 48.00
+Structural Integrity: 100 35,000.00
+Total Heat Sinks: 1,500 Double 1,046.00
+Fuel & Fuel Pumps: 5,100.00
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 875.00
+Fire Control Computers: .00
+Food & Water: (187 days supply) 328.50
+Armor Type: Standard (340 total armor pts) 699.00
+Capital Scale Armor Pts
+Location: L / R
+Fore: 66
+Fore-Left/Right: 56/56
+Aft-Left/Right: 56/56
+Aft: 50
+Cargo:
+Bay 1: Fighters (36) with 6 doors 5,400.00
+Small Craft (4) with 2 doors 800.00
+Cargo (1) with 6 doors 5,435.50
+DropShip Capacity: 2 Docking Hardpoints 2,000.00
+Grav Decks #1 - 3: (90-meter diameter) 150.00
+Life Boats: 30 (7 tons each) 210.00
+Escape Pods: 30 (7 tons each) 210.00
+Crew and Passengers:
+26 Officers (26 minimum) 260.00
+96 Crew (89 minimum) 672.00
+37 Gunners (37 minimum) 259.00
+100 Marines 500.00
+92 Bay Personnel .00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+2 Heavy NPPC Nose 30 30 30 30 450 6,000.00
+1 AR10 (4 KW, 3 WS, 3 B) Nose * * * * 20 660.00
+12 Small Pulse Laser Nose 4(36) -- -- -- 24 12.00
+1 Screen Launcher(10 scrns)Nose -- -- -- -- 10 140.00
+2 NL55 FL/R 11 11 11 11 340 4,400.00
+2 NAC/35(20 rounds) FL/R 70 70 -- -- 480 16,040.00
+1 Kraken-T(10 msls) FL/R 10 10 10 10 100 2,440.00
+1 AR10 (4 KW, 3 WS, 3 B) FL/R * * * * 40 1,320.00
+12 Small Pulse Laser FL/R 4(36) -- -- -- 48 24.00
+1 Screen Launcher(10 scrns)FL/R -- -- -- -- 20 280.00
+1 NL55 AL/R 6 6 6 6 170 2,200.00
+12 Small Pulse Laser AL/R 4(36) -- -- -- 48 24.00
+1 Screen Launcher(10 scrns)AL/R -- -- -- -- 20 280.00
+1 Heavy NPPC Aft 15 15 15 15 225 3,000.00
+1 AR10 (4 KW, 3 WS, 3 B) Aft * * * * 20 660.00
+12 Small Pulse Laser Aft 4(36) -- -- -- 24 12.00
+1 Screen Launcher(10 scrns)Aft -- -- -- -- 10 140.00
+1 Lot Spare Parts (2.14%) 7,500.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 2,049 350,000.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 9,445,062,000 C-Bills
+Battle Value: 75,518
+Cost per BV: 125,070.34
+Weapon Value: 32,915 (Ratio = .44)
+Damage Factors: SRV = 2,544; MRV = 2,328; LRV = 1,834; ERV = 330
+Maintenance: Maintenance Point Value (MPV) = 695,147
+(150,008 Structure, 453,388 Life Support, 91,751 Weapons)
+Support Points (SP) = 351,225 (51% of MPV)
+BattleForce2: Not applicable
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Knightmare |
+0 |
+4/24/2004 |
+|
+I would have to agree with ace, I would also try to stratify your choice of Capital Weapons. Stick to two types on a ship this size. Like NACs and NLs, and try to avoid the capital ship launchers. Any vessel in this tonnage has a very specific mission profile, so having a diverse weapons suite is usually more of a tonnage hinderance rather than a combat advantage.
+Also, since this bugger is only in the 300k range, think about losing some of the Aerospace fighters to free up the extra tonnage. You already have two docking collars, so a Dropship carrier would fill it out nicely.
+That's it from me. Good work though...keep them coming.
+cheers mate |
+acepilot_100 |
+0 |
+4/24/2004 |
+|
+You need more Support points. you're only at 51% of MPV, and that's definitely not enough for a long range escort.
+I like the fuel and food load for this thing. Good Antiship firepower, and excellent fighter capacity for such a small ship.
+However, some nitpicks: Use better armor. If you have a ship this expensive, you might as well spend more on armor, and standard in 3067 doesn't cut it. Try Ferro-Aluminum at least, or better, Ferro-Carbide, even Lamellor FC.
+On a ship with this kinda thin armor, you would want to have more Anti-fighter weapons, as well. That shouldn't be too hard - take 500 tons off from your cargo, and go at it from there.
+Overall, this is a pretty neat little design. Not a destroyer though - More like a Frigate/Corvette. |
+|

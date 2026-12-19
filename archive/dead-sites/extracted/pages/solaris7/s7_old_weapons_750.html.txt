@@ -1,0 +1,46 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=750
+WAYBACK CAPTURE: 20001009121827
+FILE: pages/solaris7/s7_old_weapons_750.html
+TITLE: Flammer Sword
+
+|
+Custom Weaponry |
+Flammer Sword |
+ProtoMech |
+|
+this has the damage that a mech would do, but it raises the targets heat level 6 notches and lights the surounding hexes on fire (only when used).
+|
+|
+Notes:  this is the most advanced weapon we have here
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+0 |
+0 |
+0 |
+|
+Weight: |
+500 kg |
+Heat: |
+2 |
+Damage: |
+* |
+Criticals: |
+1 |
+Ammo: |
+--- |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |

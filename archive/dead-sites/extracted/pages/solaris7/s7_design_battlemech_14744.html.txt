@@ -1,0 +1,102 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=14744
+WAYBACK CAPTURE: 20101217174028
+FILE: pages/solaris7/s7_design_battlemech_14744.html
+TITLE: Guillotine GLT-9C
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14744
+SATURDAY, DECEMBER 11, 2010
+176 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14744 ]
+Guillotine GLT-9C
+Level: Custom Level 3 / 3075
+Era [Rules]: Clan Invasion [Experimental Tech]
+Technology: Clan  Biped
+Tonnage: 70 Tons
+Designer: MechWarriorfreak
+Armory: Custom Heavy Battlemechs
+Guillotine GLT-9C
+Rules Level: | Experimental Tech |
+Technology Base: | Clan |
+Chassis Config: | Biped |
+Production Year: | 3089 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 280 Fusion XL Engine |
+Cruising Speed: | 43.2 km/h |
+Maximum Speed: | 64.8 km/h |
+Jump Jets: | None |
+Jump Capacity: | 120 meters |
+Armor: | Unknown Standard Armor |
+Armament: |
+1 ER PPC |
+2 ER Large Lasers |
+2 ER Medium Lasers |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Technology Base: | Clan | 70.00 tons |
+Chassis Config: | Biped | Cost: | 16,493,683 C-Bills |
+BV2: | 2,723 | Tech Rating/Era Availability: | F/X-X-F |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 3.50 |
+Internal Locations: 1 HD, 1 LT, 1 RT, 2 LL, 2 RL |
+Engine: | 280 | (A) XL Fusion Engine | 13.00 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 4 Standard |
+Jump Jet Locations: 2 LT, 2 RT | 4.00 |
+Heat Sinks: | 23 (46) - Double (11 in engine) | 13.00 |
+Heat Sink Locations: 1 CT, 1 LT, 3 RT, 4 LA, 3 RA |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA    R: SH+UA+LA |
+Armor: | 168 points - Standard Armor | 10.50 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 22 | 24 |
+Center Torso (rear): | | 7 |
+R/L Torso: | 15 | 21 |
+R/L Torso (rear): | | 6 |
+R/L Arm: | 11 | 16 |
+R/L Leg: | 15 | 21 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+ER Large Laser | RT | 12 | 1 | 4.00 |
+ER Large Laser | LT | 12 | 1 | 4.00 |
+Targeting Computer | LT | -- | 4 | 4.00 |
+2 ER Medium Lasers | RA | 10 | 2 | 2.00 |
+ER PPC | LA | 15 | 2 | 6.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 6 | Points: 27 |
+4j | 6 | 6 | 4 | 0 | 3 | 0 | Structure: 4 | |
+Special Abilities: ENE, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+Design Updated on 12/15/2010 4:30:59 PM
+12/15/2010
+Ice_Lion
+This looks more like the classic, though I'd switch the placement of the ER Med's and ER Lg's, that way it doesnt get handicapped on range fighting if it looses both arms.
+Design Updated on 12/15/2010 2:59:02 PM
+12/15/2010
+MechWarriorfreak
+Here y'all go again.
+12/16/2010
+Ice Hellion
+Give me back the Guillotine :D
+Apart from that, an interesting sniper.
+*Edit*
+A Guillotine sniper.
+Nice job and a potentially deadly headhunter.
+12/14/2010
+lucho
+I gotta agree: a Guillotine that can't jump? That is optimized for long-range sniping? That has limited endurance? At least some fluff would explain how this is connected to the Guillotine
+12/11/2010
+Warlock
+Has more of a Archer feel to it. Switching the LRM for SRM would give it back a Guillotine feel.
+Some fluff that explanes your chose of weapons would help as well.
+12/11/2010
+Tigershark
+I hate to say this but this does not have a guillotine feel to it at all.

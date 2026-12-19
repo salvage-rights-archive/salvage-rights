@@ -1,0 +1,673 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<HTML>
+<HEAD>
+<TITLE>Solaris7 Brass Cannons Armory</TITLE>
+</HEAD>
+
+<meta NAME="description" CONTENT="Solaris7, The Gaming World: Information for Classic Battletech Communities">
+<meta NAME="keywords" CONTENT="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,clan,clans,federation,commonwealth,suns,
+lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,
+periphery,inner,sphere,merc,mercs,mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,myomer,castle,brian,fortress,cache,
+combat,first,lord,,timeline,exodus,breakthrough,consolidation,age,war,imperium,reunification,good,years,crisis,civil,succession,general,aleksandr,terra,
+precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,romano,duke,prince,hanse,victor,tukayyid,sun,tzu,possession,warlord,
+takashi,theodore,wardens,crusaders,dragoons,sharilar,mori,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game">
+<meta NAME="author" CONTENT="George 'Skyhigh' Blouin">
+<link REL="stylesheet" TYPE="text/css" HREF="/Includes/Solaris7.css">
+<script language="JavaScript">
+<!--
+/*HM_Loader.js
+* by Peter Belesis. v4.1 010821
+* Copyright (c) 2001 Peter Belesis. All Rights Reserved.
+*/
+
+   HM_DOM = (document.getElementById) ? true : false;
+   HM_NS4 = (document.layers) ? true : false;
+    HM_IE = (document.all) ? true : false;
+   HM_IE4 = HM_IE && !HM_DOM;
+   HM_Mac = (navigator.appVersion.indexOf("Mac") != -1);
+  HM_IE4M = HM_IE4 && HM_Mac;
+
+//4.1
+ HM_Opera = (navigator.userAgent.indexOf("Opera")!=-1);
+ HM_Konqueror = (navigator.userAgent.indexOf("Konqueror")!=-1);
+
+HM_IsMenu = !HM_Opera && !HM_Konqueror && !HM_IE4M && (HM_DOM || HM_NS4 || HM_IE4);
+
+HM_BrowserString = HM_NS4 ? "NS4" : HM_DOM ? "DOM" : "IE4";
+
+
+if(window.event + "" == "undefined") event = null;
+function HM_f_PopUp(){return false};
+function HM_f_PopDown(){return false};
+popUp = HM_f_PopUp;
+popDown = HM_f_PopDown;
+
+
+HM_GL_MenuWidth          = 200;
+HM_GL_FontFamily         = "Trebuchet MS,Arial";
+HM_GL_FontSize           = 10;
+HM_GL_FontBold           = false;
+HM_GL_FontItalic         = false;
+HM_GL_FontColor          = "#FFFFFF";
+HM_GL_FontColorOver      = "#000000";
+HM_GL_BGColor            = "#444444";
+HM_GL_BGColorOver        = "#D98200";
+HM_GL_ItemPadding        = 2;
+
+HM_GL_BorderWidth        = 1;
+HM_GL_BorderColor        = "#444444";
+HM_GL_BorderStyle        = "solid"; //"inset";
+HM_GL_SeparatorSize      = 1;
+HM_GL_SeparatorColor     = "#666666";
+
+HM_GL_ImageSrc = "/images/HM_Menus/HM_More_black_right.gif";
+HM_GL_ImageSrcLeft = "/images/HM_Menus/HM_More_black_left.gif";
+
+HM_GL_ImageSrcOver = "/images/HM_Menus/HM_More_white_right.gif";
+HM_GL_ImageSrcLeftOver = "/images/HM_Menus/HM_More_white_left.gif";
+
+HM_GL_ImageSize          = 5;
+HM_GL_ImageHorizSpace    = 5;
+HM_GL_ImageVertSpace     = 5;
+
+HM_GL_KeepHilite         = false;
+HM_GL_ClickStart         = true;
+HM_GL_ClickKill          = 0;
+HM_GL_ChildOverlap       = 0;
+HM_GL_ChildOffset        = 0;
+HM_GL_ChildPerCentOver   = null;
+HM_GL_TopSecondsVisible  = .2;
+HM_GL_ChildSecondsVisible = .2;
+HM_GL_StatusDisplayBuild = 0;
+HM_GL_StatusDisplayLink  = 1;
+HM_GL_UponDisplay        = null;
+HM_GL_UponHide           = null;
+
+//HM_GL_RightToLeft      = true;
+HM_GL_CreateTopOnly      = HM_NS4 ? true : false;
+HM_GL_ShowLinkCursor     = true;
+
+// the following function is included to illustrate the improved JS expression handling of
+// the left_position and top_position parameters
+// you may delete if you have no use for it
+
+function HM_f_CenterMenu(topmenuid) {
+	var MinimumPixelLeft = 0;
+	var TheMenu = HM_DOM ? document.getElementById(topmenuid) : HM_IE4 ? document.all(topmenuid) : eval("window." + topmenuid);
+	var TheMenuWidth = HM_DOM ? parseInt(TheMenu.style.width) : HM_IE4 ? TheMenu.style.pixelWidth : TheMenu.clip.width;
+	var TheWindowWidth = HM_IE ? document.body.clientWidth : window.innerWidth;
+	//return Math.max(parseInt((TheWindowWidth-TheMenuWidth) / 2),MinimumPixelLeft);
+	return parseInt(TheWindowWidth / 2 - 495 + 150);
+	//return Math.max(parseInt((TheWindowWidth/2-385) + 150),MinimumPixelLeft);
+}
+
+if(HM_IsMenu) {
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Arrays.js' TYPE='text/javascript'><\/SCR" + "IPT>");
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Script"+ HM_BrowserString +".js' TYPE='text/javascript'><\/SCR" + "IPT>");
+}
+
+//-->
+</script>
+<body background="/images/website/specback.gif" link="#00FF00" vlink="#33CC33" alink="#009900" text="#FFFFFF" bgcolor="#000000" marginheight="0" marginwidth="0" leftmargin="0" topmargin="0">
+<table border="0" cellpadding="0" cellspacing="0" width="990" align="center">
+  <tr>
+    <td colspan="2" align="center"><a HREF="/"><img SRC="/images/website/HeaderLeft1.gif" WIDTH="145" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderCenter.gif" WIDTH="480" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderRight1.gif" WIDTH="145" HEIGHT="100" BORDER="0"></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+	<table width="100%" BORDER="0" CELLPADDING="1" CELLSPACING="0" ALIGN="CENTER">
+    <form method="post" action="/Search.asp" id="form1" name="form1">
+      <tr>
+        <td><input TYPE="TEXT" NAME="SearchString" VALUE SIZE="15" STYLE="	WIDTH:100;
+						BACKGROUND:#444444;
+						BORDER-RIGHT:#222222 thin solid;
+						BORDER-LEFT:#222222 thin solid;
+						BORDER-TOP:#222222 thin solid;
+						BORDER-BOTTOM:#222222 thin solid;
+						FONT-FAMILY:Verdana;
+						HEIGHT:20px;
+						COLOR: #009900;">&nbsp;
+			<input TYPE="SUBMIT" VALUE="Go!" CLASS="Button" STYLE="	FONT-SIZE:8pt;
+						WIDTH:30px; 
+						HEIGHT:20px;" id="SUBMIT1" name="SUBMIT1"></td>
+      </tr>
+    </form>
+    </table>
+    <img border="0" src="/images/website/Nav-Top.gif" WIDTH="150" HEIGHT="25"><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu1',event)" onMouseOut="HM_f_PopDown('elMenu1')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Members.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu4',event)" onMouseOut="HM_f_PopDown('elMenu4')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Communications.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu6',event)" onMouseOut="HM_f_PopDown('elMenu6')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Armory.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu5',event)" onMouseOut="HM_f_PopDown('elMenu5')" onClick="return false">
+    <img border="0" src="/images/website/Nav-TechReadout.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu2',event)" onMouseOut="HM_f_PopDown('elMenu2')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Fiction.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu8',event)" onMouseOut="HM_f_PopDown('elMenu8')" onClick="return false">
+    <!--<a HREF="/Planets/PlanetList.asp">-->
+    <img border="0" src="/images/website/Nav-Planet.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu3',event)" onMouseOut="HM_f_PopDown('elMenu3')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Links.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Gallery/ImageList.asp">
+    <img border="0" src="/images/website/Nav-Gallery.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Files/Downloads/">
+    <img border="0" src="/images/website/Nav-Downloads.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/NewAdditions.asp">
+    <img border="0" src="/images/website/Nav-NewAdditions.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Projects/ProjectList.asp">
+    <img border="0" src="/images/website/Nav-Project.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu7',event)" onMouseOut="HM_f_PopDown('elMenu7')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Ladder.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <img border="0" src="/images/website/Nav-Bottom.gif" WIDTH="150" HEIGHT="25"><br>
+    
+    <br>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_new">	<input type="hidden" name="cmd" value="_xclick">	<input type="hidden" name="business" value="e-mail-removed">	<input type="hidden" name="no_note" value="1">	<input type="hidden" name="currency_code" value="USD">	<input type="hidden" name="tax" value="0">	<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but04.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">	</form>
+    <br>
+    <a href="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/CBT.gif" border=0></a>
+	<br><br>
+    <A HREF="http://www.battlecorps.com" target="_new"><img src="/Images/Sites/Battlecorps.gif" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/b_fix_fanpro.png" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/cbt20.gif" border=0></a>
+    </td>
+    <td valign="top" align="left">
+    
+    <a NAME="TopOfPage"></a><br>
+<table border="0" cellpadding="2" cellspacing="0" width=800>
+
+  <TR>
+    <TD ALIGN="CENTER"><IMG SRC="http://www.slice-design.de/rofu/CBT/CBT-TripleG3.jpg" BORDER=0></TD>
+  </TR>
+</TABLE>
+
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="Header">Brass Cannons</TD>
+  </TR>
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="ColumnHeader">
+    <TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0 WIDTH=100%>
+      <TR>
+        <TD>
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Company President: </TD>
+		    <TD CLASS="ColumnHeader"><A HREF="/Members/MemberProfile.asp?ID=1099">TripleG</A></TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Planetary Location: </TD>
+		    <TD CLASS="ColumnHeader"><A CLASS="NewsLink" HREF="../Planets/PlanetInfo.asp?ID=1">A Place</A></TD>
+		  </TR>
+		</TABLE></TD>
+		<TD VALIGN="TOP" WIDTH=50% ALIGN="RIGHT">
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Date Founded: </TD>
+		    <TD CLASS="ColumnHeader">10/1/2003</TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Last Update: </TD>
+		    <TD CLASS="ColumnHeader">10/6/2003</TD>
+		  </TR>
+		</TABLE></TD>
+	  </TR>
+	</TABLE></TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=2>
+    This armory specializes in making High speed heavy mech variants, as well as some mediums. Also deals with clan tech.
+
+Please give me feed back in the form of reviews!</TD>
+  </TR>
+</TABLE>
+<BR>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=4 CLASS="Header">Miniature</TD>
+  </TR>
+
+  <TR>
+    <TD CLASS="ColumnHeader">Preview</TD>
+    <TD CLASS="ColumnHeader">Info</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">V</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">R</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=336';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=336"><IMG SRC="/Files/Members/1099/ARGHus.JPG" 
+    HEIGHT="120" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=336">Ummm, its an argus...</A> (Argus)<BR>
+    My argus, painted in the brass cannons 2nd lance colors, Also it has a rotating torso thanks to magnets installed into both portions of the torso.</TD>
+    <TD NOWRAP ALIGN="CENTER">220</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=337';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=337"><IMG SRC="/Files/Members/1099/Discodude.JPG" 
+    HEIGHT="108" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=337">Disco elemental</A> (Custom Miniature)<BR>
+    This rare breed of elemental pilot has a built in diso ball, giving it an extra +1 to hit bonus, It also has an extremly powerful speaker system,  all mechwarriors in its range must  also succede in a piloting skill roll or dance untill the music stops (see page 666 for dancing rules)</TD>
+    <TD NOWRAP ALIGN="CENTER">170</TD>
+    <TD NOWRAP ALIGN="CENTER">2</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=338';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=338"><IMG SRC="/Files/Members/1099/comdrive1.JPG" 
+    HEIGHT="89" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=338">Comstar Hpg Transmitter</A> (Custom Miniature)<BR>
+    Ok, so I had a little too much spare time on my hands, And a broken hard drive too...</TD>
+    <TD NOWRAP ALIGN="CENTER">151</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=339';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=339"><IMG SRC="/Files/Members/1099/EatThis!.JPG" 
+    HEIGHT="162" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=339">Catapult</A> (Catapult)<BR>
+    This lovable catapult is done in the Brass cannons 2nd lance theme, had has the words "EAT THIS!" written on its missle doors, however the words never show up on my digital camera, tis a shame really.
+
+On a brighter note its got a lovely moon hex base which I made out of watter putty! </TD>
+    <TD NOWRAP ALIGN="CENTER">239</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=340';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=340"><IMG SRC="/Files/Members/1099/griz1.JPG" 
+    HEIGHT="139" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=340">Captured Ghost bear Grizzley</A> (Grizzly)<BR>
+    Also done in the Brass cannons 2nd lance theme, I had a lot of fun painting this grizzley, I even did some cocpit detail, the hex base also sports my first attempt at a river/stream/water thingy. </TD>
+    <TD NOWRAP ALIGN="CENTER">235</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=341';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=341"><IMG SRC="/Files/Members/1099/Rifle1.JPG" 
+    HEIGHT="113" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=341">Reseen Rifleman</A> (Rifleman)<BR>
+    this guy was almost as fun to paint as the grizzley, its also done in the brass cannons 2nd lance paint scheme. Still need to finish its hex base though, got any cool suggestions?</TD>
+    <TD NOWRAP ALIGN="CENTER">262</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=342';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=342"><IMG SRC="/Files/Members/1099/MAd1.JPG" 
+    HEIGHT="123" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=342">Reseen marauder</A> (Marauder)<BR>
+    first off I'd like thank Lt. Nebfer  for saying "that looks cool" just before I started to paint the legs. 
+
+now the picture is kind of , "wacky" the sun was going down and I needed to take its picture FAST. 
+Also I finished the hex base after I took this photo, its a snowy plane made out of flour. looks pretty good.</TD>
+    <TD NOWRAP ALIGN="CENTER">249</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=343';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=343"><IMG SRC="/Files/Members/1099/Thunderbolt2.JPG" 
+    HEIGHT="128" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=343">Reseen Thunderbolt!</A> (Custom Miniature)<BR>
+    first off I'd like to complain about how spread out the legs were before I squeezed them together in a vice, even then It was lifting its right foot off the ground at a strange angle, Luckily I had a spare elemental lying around, So I smashed it with a hammer to get it to fit under the foot. poor guy.
+
+Anyways the hex is themed around one of those cartoonish cannibalistic islands, you know the ones where they allways try to put the hero into the mouth of the tiny volcano?  I had a lot of fun sticking the other elemental on A pike, What is it about causing harm and pain to clanners that is so fun??
+
+This thuderbolt is the last memember in the brass cannons 2nd lance which is now complete. I cant wait to kick some clan buttocks with this guy!</TD>
+    <TD NOWRAP ALIGN="CENTER">182</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=344';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=344"><IMG SRC="/Files/Members/1099/Savanas.JPG" 
+    HEIGHT="36" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=344">Some savannah masters</A> (Custom Miniature)<BR>
+    These guys were the first test bed for my early washes you can see its not bad for my first, they're done in the regular Brass cannosn paint theme with the yellow checkered one being the lance leader. recently I have put them on some grass filled pennies</TD>
+    <TD NOWRAP ALIGN="CENTER">125</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=345';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=345"><IMG SRC="/Files/Members/1099/Shot4.JPG" 
+    HEIGHT="52" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=345">Schrek²</A> (Schrek PPC Carrier)<BR>
+    these guys were my first big wash, they're not as good as my more recent stuff but the desert camo one is almost as good.</TD>
+    <TD NOWRAP ALIGN="CENTER">343</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=346';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=346"><IMG SRC="/Files/Members/1099/Vulture.JPG" 
+    HEIGHT="129" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=346">Customized modified C variant Vulture!</A> (Omnimech Vulture)<BR>
+    Allright first off lets talk weapons, this vulture has 2 C ER PPC's and a Gauss rifle
+now lets talk about the customization I made the arms both from scratch using the lost wax casting method, if you have no idea what I'm taking about look it up on google. This vulture also has a rotating torso just like the argus (it uses magnets) the hex base on this guy is the first hex base of any kind that I ever did, I blame working on plastic models for such a long time before I was introduced to battletech for the good start.</TD>
+    <TD NOWRAP ALIGN="CENTER">332</TD>
+    <TD NOWRAP ALIGN="CENTER">3</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=367';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=367"><IMG SRC="/Files/Members/1099/VerfolgerFront.jpg" 
+    HEIGHT="126" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=367">Verfolger Battlemech front view</A> (Custom Miniature)<BR>
+    Done in the Brass Cannons 1st lance colors</TD>
+    <TD NOWRAP ALIGN="CENTER">126</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=368';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=368"><IMG SRC="/Files/Members/1099/VerfolgerSide.jpg" 
+    HEIGHT="151" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=368">Verfolger side view</A> (Custom Miniature)<BR>
+    Side view, check out the LBX-10 on the top, I drybrushed it twice, once with the pewter grey and the second coat with an even darker grey.</TD>
+    <TD NOWRAP ALIGN="CENTER">75</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=439';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=439"><IMG SRC="/Files/Members/1099/CLANJADETURKEYSM.jpg" 
+    HEIGHT="89" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=439">What the...</A> (Custom Miniature)<BR>
+    Wait a minitue thats not a miniture!</TD>
+    <TD NOWRAP ALIGN="CENTER">96</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=440';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=440"><IMG SRC="/Files/Members/1099/JFGnome.jpg" 
+    HEIGHT="148" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=440">Jade falcon Gnome</A> (Custom Miniature)<BR>
+    When in rome do as the gnomes do...</TD>
+    <TD NOWRAP ALIGN="CENTER">68</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=441';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=441"><IMG SRC="/Files/Members/1099/hunchie1.jpg" 
+    HEIGHT="170" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=441">Hunchback</A> (Custom Miniature)<BR>
+    A messy red hnchback with white and black details, and one of my earlier decaling jobs</TD>
+    <TD NOWRAP ALIGN="CENTER">59</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=442';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=442"><IMG SRC="/Files/Members/1099/MarauderII1.jpg" 
+    HEIGHT="121" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=442">Marauder II</A> (Custom Miniature)<BR>
+    I've redone the cocpit and darkened the decals after this photo was taken, I still cant get a decent picture...</TD>
+    <TD NOWRAP ALIGN="CENTER">85</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=443';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=443"><IMG SRC="/Files/Members/1099/locust1.jpg" 
+    HEIGHT="148" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=443">Reseen locust</A> (Custom Miniature)<BR>
+    This is a reseen locust i did, Man yellow is a trickey color, anyways i've snece done a desert hex base and decals since the pictures been taken.</TD>
+    <TD NOWRAP ALIGN="CENTER">64</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=444';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=444"><IMG SRC="/Files/Members/1099/spirit1.jpg" 
+    HEIGHT="128" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=444">Jade falcon spirit</A> (Custom Miniature)<BR>
+    My first ever drybrush paint job, what a beautie.</TD>
+    <TD NOWRAP ALIGN="CENTER">77</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=445';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=445"><IMG SRC="/Files/Members/1099/stinger80.jpg" 
+    HEIGHT="89" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=445">Reseen stinger</A> (Custom Miniature)<BR>
+    I've finally gotten my self to finish this mini, another yellow challenge.</TD>
+    <TD NOWRAP ALIGN="CENTER">69</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=446';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=446"><IMG SRC="/Files/Members/1099/ummseen1.jpg" 
+    HEIGHT="139" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=446">Ummseen</A> (Custom Miniature)<BR>
+    I have no clue what the name of this mini is, However it does look a bit worn out...</TD>
+    <TD NOWRAP ALIGN="CENTER">81</TD>
+    <TD NOWRAP ALIGN="CENTER">5</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=472';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=472"><IMG SRC="/Files/Members/1099/Wasp1.jpg" 
+    HEIGHT="148" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=472">Unseen wasp, with antenna</A> (Custom Miniature)<BR>
+    This is the unseen wasp that I finally got around to finishing.</TD>
+    <TD NOWRAP ALIGN="CENTER">61</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=473';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=473"><IMG SRC="/Files/Members/1099/rajin5.jpg" 
+    HEIGHT="144" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=473">Rajin</A> (Custom Miniature)<BR>
+    Really enjoyed doing this one, too bad the red dosnt come out too well in this photo.</TD>
+    <TD NOWRAP ALIGN="CENTER">66</TD>
+    <TD NOWRAP ALIGN="CENTER">2</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=474';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=474"><IMG SRC="/Files/Members/1099/MadII4-H2.jpg" 
+    HEIGHT="123" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=474">modified marauder 4H</A> (Custom Miniature)<BR>
+    An experiment that went quite well, helps it reclaim some of that marauder feel.</TD>
+    <TD NOWRAP ALIGN="CENTER">87</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=475';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=475"><IMG SRC="/Files/Members/1099/slayer11.jpg" 
+    HEIGHT="102" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=475">Slayer Aerotech</A> (Custom Miniature)<BR>
+    My first aerotech fighter. Now all i need is some good rules for fighter support</TD>
+    <TD NOWRAP ALIGN="CENTER">69</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=536';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=536"><IMG SRC="/Files/Members/1099/urbie1.JPG" 
+    HEIGHT="152" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=536">Urbanmech</A> (Custom Miniature)<BR>
+    p#33r my urbanmech!</TD>
+    <TD NOWRAP ALIGN="CENTER">88</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=537';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=537"><IMG SRC="/Files/Members/1099/MBATY.jpg" 
+    HEIGHT="39" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=537">Custom artilley</A> (Custom Miniature)<BR>
+    I Bought 4 tumper turrets off the IWM scrap yard and stuck them on some GHQ warrior IFVs turned out pretty good i think.</TD>
+    <TD NOWRAP ALIGN="CENTER">90</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="AltRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=541';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=541"><IMG SRC="/Files/Members/1099/LRM1.jpg" 
+    HEIGHT="108" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=541">Custom LRM carrier</A> (Custom Miniature)<BR>
+    I dont know about you, But I think the original LRM carrier is dang ugly, I enjoy the looks of the mech Commander LRM carriers much better, and that is what i tried to create with this kitbash.
+ 10 "whos line" points to whoever can guess correctly all the parts used in it.</TD>
+    <TD NOWRAP ALIGN="CENTER">94</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"window.location.href = '/Miniature/MiniatureInfo.asp?ID=544';">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=544"><IMG SRC="/Files/Members/1099/TAXI.JPG" 
+    HEIGHT="134" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=544">TAXT Crab (finished)</A> (Custom Miniature)<BR>
+    Go ANYWHERE Park ANYWHERE in Safty And Style 
+in this lovely old Star league era taxi crab! Be the envy of fellow solaris fans when you pull up in this baby! 
+Tired of doging blow after blow from assassins and other hoodlums? well say no more! call x-xxx-xxx-hellcrab today! 
+
+This is pretty much the finished product, one thing i would love to add to this is a "hows my driving" decal, if any of you know where to find one please tell me.</TD>
+    <TD NOWRAP ALIGN="CENTER">97</TD>
+    <TD NOWRAP ALIGN="CENTER">2</TD>
+  </TR>
+
+</table>
+
+<BR>

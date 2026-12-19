@@ -1,0 +1,129 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=116
+WAYBACK CAPTURE: 20061217121139
+FILE: pages/solaris7/s7_design_battle-armor_116.html
+TITLE: Dragon TB
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #116
+FRIDAY, DECEMBER 31, 2004
+UPDATE: 12/31/2004
+737 DOWNLOADS
+Dragon TB |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere PA(L) Humanoid |
+Designer: |
+Spectre |
+Armory: |
+S.P.E.C.T.R.E. Armories |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+BATTLEROM IMAGE FEBRUARY 3, 3050 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+BATTLE ARMOUR CONSTRUCTION REPORT
+-- Battle Armour Overview --
+Battle Armour Name: Dragon tank-buster
+Tech Base: Inner Sphere
+Chassis Shape: Humanoid
+Chassis Weight: PA(L) - Chassis Weight 0 - 400kg
+Chassis Movement
+Ground Movement : 32.4 km/h
+Jump Distance : 90m
+Chassis Armour: Basic Stealth
+OVERVIEW:
+When the Draconis Combine realized that clans had begun to make
+initial movements and preperations for their assault on the Inner
+Sphere, military commanders from every Combine district deemed
+necessary a conclave for the development of new military hardware
+that could threaten their enemies in unbelievable ways. Ideas ranged
+from new battlemechs to stealthy, speedy tanks, but the most revered
+thought was that of novel battle armour.
+At first, it was expected that the clans would aid each other in the
+advancements througout the Inner Sphere. This would imply that they
+would use a large variety of units, including tanks. While most clans
+hated tanks warfare, a select few understood the usefullness it
+provided. This spurred a number of requests from lower level
+commanders for squads of light, cheap, and durable battle armour that
+could set up ambushes for tank companies.
+For many months, this topic was discussed about, until it was quite
+clearly known that the Draconis Combine was the next target in the
+Clan's path. By this time, protoypes were already designed and field
+tested, but the main question was whether the technicians could
+reduced the overall size and cost of the armour, to the point that they
+were merely armoured infatry with tank-killing capabilities. Such was
+the goal of Luthien Armour Works.
+By the time the Clan Wolf made their series of attacks, and the Nova
+cats deployed their small (but lethal) tanks forces, Kurita was fully
+confident that the 5 companies of tank-busting battle armour, his
+armories had, would be suitable enough to overtly annouce to the
+Nova Cats that tanks warfare would not succeed.
+CAPABILITITES:
+The Dragon, utilizes an interesting assortment of weapons, that clearly
+depict its role on the battlefield.
+Each Dragon is fitted with basic Stealth armour, that very helpfully
+hides the operator from the enemy's radar and visual sites. This allows
+each squad to be able to hide in dirt, bushes, forests, behind small hills
+and valleys, or even right next to the targets. When a targets has
+come into sight and range of the ambush, a Dragon commando brings
+to bear his right arm mounted SRM/2 launcher. This dual set of
+Single Shot tubes launches two highly explosive missiles that, if
+properly aimed, can single handedly breach the armour of a tank's
+hatch or hull, thus allowing other units to exploit the breach and
+quickly eliminate the threat. That is, if the missiles do not destroy the
+target first.
+If the commando failes to destroy the tank, but rather blows the
+hatch/hull, he and his accomplises can dart accross the battlefield
+and begin tearing chunks of armour off of the tank, with its heavy-
+battle-vibro-claw, until the crew is unvieled. This allows a squad of
+four Dragons to easily neutralize a tank, and its crew, and stop a
+potential threat from escalating into a catastrophic disaster.
+Once the missiles have been used, and the missile pack is discarded,
+the Dragon quicjly becomes a standard infantry unit, armed with a
+gyroslug rifle, heavy-battke-vibro-claw, and stealth armour.
+*NOTE*
+The armour on the Dragon is far too thin to be able to do any more
+than protect the operator from stray AP fire.
+DEPLOYMENT:
+The Dragon can only be found in the Draconis Combine.
+-- DETAILED REPORT --
+Slots Mass
+Chassis Model: Dragon tank-buster
+Chassis System: PA(L) - Humanoid 0 80
+Chassis Movement Systems
+Ground Movement : 3 MP 0 50
+Jump Distance : 3 MP 0 75
+Armour Type : 1 points Basic Stealth 3 55
+Chassis Manipulators
+Left Arm : Heavy Battle Vibro-Claw 0 60
+Right Arm : Basic Manipulator 0 0
+_________________________________________________________________
+Chassis Equipment Loc Ammo Slots Mass
+Anti-Personel Weapon Mount LA N/A 1 5
+-Gyroslug Rifle- LA 50 0 0
+SRM 2 Launcher - OS RA N/A 2 75
+_________________________________________________________________
+_________________________________________________________________
+Chassis Totals: 6 400
+Chassis Slots/Mass Remaining: 0 0
+_________________________________________________________________
+Battle Armour Cost: 303,500 C-Bills
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Warhawk |
+0 |
+1/3/2005 |
+|
+A fluff issue, BA didn't come into being until after the Battle of Luthien. The only BA used was captured Clan tech. Among the Clans fighting in the DC's attack corridor, the Smoke Jags especially wouldn't even use tanks let alone the Nova Cats at that time.
+Infernos would be a far nastier weapon to use against tanks. |
+|

@@ -1,0 +1,108 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=12189
+WAYBACK CAPTURE: 20090905001506
+FILE: pages/solaris7/s7_design_battlemech_12189.html
+TITLE: Vorhees VRH-3S
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #12189
+TUESDAY, AUGUST 25, 2009
+147 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=12189 ]
+Vorhees VRH-3S
+Level: Custom Level 2 / 3067
+Technology: Inner Sphere  Biped
+Tonnage: 65 Tons
+Designer: User S.W.
+Armory: Spartan Industries
+Faction Availability
+BattleMech Technical Readout
+Type/Model:    Vorhees VRH-3S
+Tech:  Inner Sphere / 3060
+Config:        Biped BattleMech
+Rules: Level 2, Standard design
+Mass:  65 tons
+Chassis:       Endo Steel
+Power Plant:   260 Hermes XL Fusion
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Starshield A Standard
+Armament:
+1 Imperator Code Red LB 10-X AC
+1 Imperator Automatic Ultra AC/10
+2 BlazeFire Longshot ER Medium Lasers
+2 Victory 23R Medium Lasers
+Manufacturer:  Spartan Industries
+Location:    Deshler
+Communications System:  Neil 6000
+Targeting & Tracking System:  Matabushi Sentinel
+--------------------------------------------------------
+Type/Model:    Vorhees VRH-3S
+Mass:  65 tons
+Equipment: Crits    Mass
+Int. Struct.:  104 pts Endo Steel   14      3.50
+(Endo Steel Loc: 1 HD, 4 LT, 3 RT, 2 CT, 2 LL, 2 RL)
+Engine:        260 XL       12      7.00
+Walking MP:   4
+Running MP:   6
+Jumping MP:   0
+Heat Sinks:     11 Double [22]       3      1.00
+(Heat Sink Loc: 1 RT)
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA    R: Sh+UA+LA       14       .00
+Armor Factor:  208 pts Standard      0     13.00
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     21 29
+Center Torso (Rear): 10
+L/R Side Torso:   15      22/22
+L/R Side Torso (Rear):      8/8
+L/R Arm:  10      20/20
+L/R Leg:  15      30/30
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 LB 10-X AC     RA      2   30      9     14.00
+(Ammo Locations: 3 RA)
+1 Ultra AC/10    LA      4   30     10     16.00
+(Ammo Locations: 2 LA, 1 LT)
+1 ER Medium Laser        RT      5   1      1.00
+1 Medium Laser   RT      3   1      1.00
+1 ER Medium Laser        LT      5   1      1.00
+1 Medium Laser   LT      3   1      1.00
+CASE Equipment:  LT  1       .50
+--------------------------------------------------------
+TOTALS: 26  76     65.00
+Crits & Tons Left:   2       .00
+Calculated Factors:
+Total Cost:        12,150,051 C-Bills
+Battle Value:      1,252
+Cost per BV:       9,704.51
+Weapon Value:      2,006 / 2,006 (Ratio = 1.60 / 1.60)
+Damage Factors:    SRDmg = 33;  MRDmg = 19;  LRDmg = 6
+BattleForce2:      MP: 4,  Armor/Structure: 5/3
+Damage PB/M/L: 5/4/2,  Overheat: 1
+Class: MH;  Point Value: 13
+Created Using Heavy Metal Pro
+Overview:
+The VRH-3S Vorhees stalked off of the assembly plant floor in October of 3062.  The Vorhees was born not out of need, but rather emerged as a novelty.  Spartan Industries had quickly gained noteriety for solid medium and heavy mech designs such as the Gwydion, Arawn, and Leucetios.  With high production and sales of those mechs and the income generated as a result, Spartan engineers found themselves with too much free time and so sought a way to alieviate their boredom.  While reading up on old reports about Clan battlemechs and salvage leftover from the production of the Scythe, Chief Engineer Steven Jenks stumbled upon a report detailing a second-line 65-ton Clan omni-mech refered to as the Grey Wolf (Grey Wolf is not mine...you can find it at www.tro42.com).
+Chief Engineer Jenks was smitten with the amount of firepower this second rate omni could carry and felt the irresistable need to tinker with the design, particularly the mech's Configuartion C variant, which was reported to mount dual AC-10s...an LBX and UAC version each, although each weapon was allocated a mere one ton of ammunition.  It would take Engineer Jenks nearly 6 months of work in his free time to create a solid and powerful mech worthy of the Spartan Industries' association but the end result soon proved itself to exceed expectations.
+Despite early misgivings about cost an maintanance, Jenks concluded that the Vorhees, which he named after one of his favorite horror movie characters and reknown for his durability and lethality, would have to mount an XL engine and use an endo steel chassis to free up enough room for weapons.  What the Spartan Industries Review Board saw when presented with the plans for the Vorhees was an adaptable bird-legged mech capable of engaging in extended combat without risking critical heat buildup.  All-in-all a solid line mech capable of going up against most mechs in the DCMS or AFFS arsenals.
+Capabilities:
+The VRH-3S Vorhees is purposely designed to be a force multiplier in prolonged fights.  Engineer Jenks held interviews with mechwarriors and listened to their input and ideas regarding the use of autocannons on mechs.  The biggest complaint Jenks faced was small ammunition bins.  More than one mechwarrior had found themselves in situations where they pulled the trigger only to hear frightening silence.  To solve this problem, Jenks made room in his masterpiece for three tons of ammunition each for a Imperator Code Red LB 10-X AC as well as a Imperator Automatic Ultra AC/10, giving mechwarriors piloting the Vorhees a virtual lifetime worth of ammo in a combat situation.  These monster weapons were placed in the mech's arms due to their massive size and room constraints within the mech's torso.  Accordingly, almost all of the ammunition for the autocannons are also located in bins in the arms with the exception of one ton of ammo for the ultra autocannon, which is protected in the left torso by CASE.
+To provide additional support power at short and mid-ranges and so as to make sure the Vorhees could protect itself on the rare occasions its ammunition bins ran dry, the mech was granted a modest array of lasers.  A pair of BlazeFire Longshot ER Medium Lasers and two Victory 23R Medium Lasers, arranged with one of each in the left and right side torsos, give the Vorhees the ability to exploit gaps in its opponents' armor left by the powerful autocannon.
+While the Vorhees is not a particularly fast mech, its ability to move as fast as 64.8 km/h permits it to remain mobile enough to react to a dynamic battlefield.  An impressive 13 tons of armor, a full 20% of the Varhees' mass, gives this potent machine significant longevity...usually long enough to deliver the vast majority of its payload.
+Deployment :
+The VRH-3S Vorhees is currently deployed in significant numbers only on the worlds of Marduk, Deshler, and Galtor III, as well as with Minoru Kurita's (Novacat) bodyguard unit when he has been present along the border on missions for his father.
+Battle History:
+In early 3063, units equipped, in part, with the Vorhees battlemech conducted retaliatory raids on the Federated Suns worlds of Lima and McComb.  Vorhees pilots were able to weather incoming fire from local militia units and wade into their midst, unable to be stopped by the assortment of light and medium mechs facing them.  Their autocannons wrecked havoc as vehicles and battlemechs fell to concentrated firepower.  During the raid on McComb, four lances of mechs and vehicles being held in reserve actually surrendered after seeing two companies of their comrades be annihilated by advancing Gwydion and Vorhees mechs.
+User Reviews
+8/27/2009
+jadedtoxicpixie
+Decently ranged hole punchers & crit seekers, with things only getting worse when the Lasers come into play. And with plenty of ammo, too!
+Fluff is good, twin advanced AC-10s is a winner, only thing that I can quibble on is my superstitious fear of IS XL engines :D
+8/26/2009
+Ice Hellion
+I can only support 'Mechs with twin advanced AC/10 :D
+Nice job.

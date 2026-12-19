@@ -1,0 +1,152 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=94
+WAYBACK CAPTURE: 20071012184715
+FILE: pages/solaris7/s7_design_battle-armor_94.html
+TITLE: Predator Stalker Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #94
+SATURDAY, OCTOBER 30, 2004
+668 DOWNLOADS
+Predator Stalker Battle Armor   |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JANUARY 30, 3067 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+Type/Model: |
+Predator Stalker Battle Armor |
+Tech: |
+Inner Sphere / 3132 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+32.4 km/h |
+Armor Type: |
+Mimetic |
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+The crash of the HPG network sowed confusion among the Inner Sphere.   Though rumors and speculation were plenty, the only concrete facts were a grainy, two-dimension BattleROM of an unknown battle armor design assaulting a Class A HPG.   It has seen been learned that numerous HPG sites, mainly Class B and C have been hit by raiders in similar armor.   Analysis of data from these raids seems to suggest four different variations of a common suit, which has become known as the Predator.   The Predator Stalker is the fourth confirmed Predator variant, and the third to make use of mimetic armor.
+Capabilities:
+Though the exact configuration of the Predator Stalker cannot be confirmed, examination of the BattleROMs recovered has allowed for engineers and scientists to recreate the suit with a better than 50% chance of accuracy.   Like the Hunter and Warrior designs, the Stalker is a medium weight suit.   Unlike the previous two suits, the Stalker lacks jump jets.   As the Stalker is still a swift and agile suit, this has led analysists to believe that the Predator Stalker uses triple the myomer bundles in the legs, allowing the Stalker to still cover the same distance as a jumping Hunter or Warrior.   The reinforced legs have the added benefit of allowing the Stalker to make small jumps unassisted.   A compact energy cannon on the right shoulder has range and damage profiles consist with that of a support-grade laser.   This cannon can be retracted, folding flush with the suit's integral pack.   The Stalker's hands are fully functional claws, that do not seem to lose any of the dexterity that traditional battle claws have.   In addition, each arm features a quartet of retractable vibro-blades, three mounted above the wrist and the fourth under.     The right arm carries a secondary, close-quarters weapon in the form of a shotgun, believed to be an automatic shotgun.   Like the Hunter and Warrior, the Predator Stalker makes use of mimetic armor.   Unlike the armor used on Purifier, the Stalker appears to use an advanced version, with better processing abilities to allow a smoother transition even while moving rapidly.   Armor however appears to be light, as BattleROMs have shown suits being destroyed with large lasers and heavier weaponry.   The Stalker appears to be able to carry a considerable payload, with nearly a hundred kilograms devoted to melee weapons and other equipment.       Stalkers appear to be fitted with a small bomb, which is armed upon the death of the trooper inside and denonates when anyone comes for a closer inspection.   The physical appearance of the Stalker is like many other suits having appeared out of nowhere and hitting the borders.   The helmet resembles a skull, with jutting tusks and horns.   Shoulders, knees, and elbows also feature horns or spikes, creating an imposing physcological factor.
+Battle History:
+Predator Stalkers have struck numerous HPG facilities, mainly Class C in Periphery nations and along the periphery border.   There have been seven confirmed kills of Stalker suits, but engineers have been unable to study the remains as the suits appear to be booby-trapped and explode when someone gets within a few feet of them.   These raids have resulted in the slaughter of not only the defending militia guarding the facility, but the entire facility staff.   Four stations have been destroyed, with the remaining damaged and requiring extensive repairs.
+Deployment
+Like the Predator Hunter and Warrior teams, Stalkers appear to make heavy use of melee weapons.   The exact composition of these teams is unknown, as it appears that whenever one falls two more emerge from thin air to take its place.   However, no more than twelve Stalkers have currently been encountered in a single location.   All Predator Stalkers have the insignia of a snake wrapped around a sword upon a bloodred circular background imbedded in the chest, and visible only under UV vision.
+Type/Model: |
+Predator Stalker Battle Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid |
+0 |
+175 |
+Motive System: |
+Ground Movement (3 MP) |
+0 |
+80 |
+Armor Type: |
+7 Points Mimetic |
+7 |
+350 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Battle Vibro-Claw |
+0 |
+50 |
+Right Arm: |
+Battle Vibro-Claw |
+0 |
+50 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Support Laser |
+Body |
+30 |
+1 |
+200 |
+|
+Anti-Personnel Weapon Mount |
+RA |
+|
+1 |
+5 |
+|
+Shotgun, Automatic |
+RA |
+48 |
+0 |
+0 |
+|
+Mission Equipment (90kg Capy) |
+Body |
+|
+1 |
+0 |
+|
+TOTALS: |
+|
+|
+10 |
+910 |
+|
+Slots & Mass Left: |
+|
+|
+0 |
+90 |
+|
+Calculated Factors: |
+Total Cost: |
+346,958 C-Bills |
+Battle Value: |
+37 (148 for 4) |
+Cost per BV: |
+9,377 |
+Weapon Value: |
+13 (Ratio=.35) |
+BattleForce2: |
+Class: IB,   MP: 3,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/7/6/6,   Coverage: Full |
+|
+IR: +6,   ECM: +6,   Camo: +4 |
+|
+Melee AP: 2,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: +2, Running: +4, Sprinting: +6 |
+|
+Attribute Modifiers:   STR: +3,   DEX: 0,   RFL: 0 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+|

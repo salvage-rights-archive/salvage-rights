@@ -1,0 +1,233 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=16354
+WAYBACK CAPTURE: 20111221054944
+FILE: pages/solaris7/s7_design_battlemech_16354.html
+TITLE: Aggressor AGG-O-E
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #16354
+MONDAY, NOVEMBER 21, 2011
+81 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=16354 ]
+Aggressor AGG-O-E
+Level: Custom Level 2 / 3075
+Era [Rules]: Age of War/Star League [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 55 Tons
+Designer: Stormwind
+Armory: Stormwind Heavy Industries.
+BattleMech Technical Readout
+Type/Model: |
+Aggressor AGG-O-E |
+Tech: |
+Inner Sphere / 3072 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+55 tons |
+Chassis: |
+AGG-X-Lite Endo Steel |
+Power Plant: |
+220 General Motors Light Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+4 McCloud Specials (Reinforced) Standard Jump Jets |
+Jump Capacity: |
+120 meters |
+Armor Type: |
+Durallex Tensile-4 with CASE Standard |
+Armament:
+1 Autocannon/20
+1 ER Large Laser
+2 ER Medium Lasers
+Manufacturer:    Stormwind Heavy Industries
+Location:    Small World / Galatea
+Communications System:    Sipher CommCon SCU-4
+Targeting & Tracking System: GuideRite with Laser Coordination Link and Artemis IV FCS
+Overview:
+The Aggressor has always being the forefront of combat. Being among the finest medium missile fire support mechs around since it's introduction back in 3060. After more than a decade of excellent service   Stormwind Heavy Industries has finally unveil, it's latest and final upgrade for the Aggressor.
+Turning the Aggressor to an Omni-mech.
+Capabilities:
+Prior to Stormwind adapting the Aggressor for Omni-tech, the techs took a good long and hard look at it's closest rival, the BJ2-O Blackjack. The Blackjack massed at 50 tons and had paritcularly large pod space located in the arms, while the torsos are particularly cramped. That was no issue to the Blackjack since it was mainly a direct fire long range support design.
+The Aggressor being a traditional Missile boat could do away with missile pods in the arms and settle for a larger torso. Hence the Endo-steel internal structure had to be re-done which slightly altered the final interior. While this change might throw off Techs who are familiar with the original Aggressors, the torso re-design   makes access to the reactor and engine dramatically easier, thus making repairs and maintainence work a lot easier, once the techs get used to it of course.
+The Blackjack mounted a vulnerable XL, which gave it sufficient pod space to mount whatever it wanted. The Aggressor, being famed for it's durability could not mount that. Stormwind techs finally settled for a compromise. The Aggressor will be powered by a GM light fusion engine. In addition another ton of armor was smother on top of the frame, bringing up the Aggressor's armor up to 11.5 tons, giving it near maximum protection. Dual CASE has being incoporated in as part of the default package.
+While a fixed CASE seem to an odd addition, this does have it's bonuses among line units that needed units quickly, but do not have time to factory refit in a CASE, even for an Omni-mech. With a final pod space of 26 tons, the re-design was declared complete.
+Variants:
+The E variant of the AGG-O is designed for urban operations. A single arm mounted large bore AC-20 provides heavy damage at close ranges. 3 tons of ammo provide adequate reloads but might not be quite sufficient when the mechwarrior is considering speciality ammo such as Precision or Armor Piercing. Still, a single shot from the AC-20 will routinely cripple most light or mediums that venture too close.
+A single extended range large laser help cover the mech at long range. Another pair of extended medium range lasers provide additional firepower downrange and are best use in conjunction with the AC-20.
+Finally the design retains the 4 jumpjets to give it the mobility it requires to handle urban terrain to bring it's powerful AC-20 to bear.
+Deployment
+As the design was only made public in 3073. it has yet to seen major sales. Also being Omni-tech, it does cost a lot more compared to the original Aggressor.
+But for units that are looking to upgrade their current stock of Aggressors, there might be some good news. Stormwind Heavy Industries is currently drafting up a new package deal, allowing old but functional Aggressors to be traded in and the Omni-tech variant can be purchased at nearly 25% off. SHI will throw in new manuals and optional instructional courses to let Techs who are familiar with Aggressor to pick up to speed with the newer re-design.
+Type/Model: |
+Aggressor AGG-O-E |
+Mass: |
+55 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+91 pts Endo Steel |
+14 |
+3.00 |
+(Endo Steel Loc: 5 LA, 5 RA, 2 LL, 2 RL) |
+Engine: |
+220 Light |
+10 |
+7.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+4 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+6 |
+.00 |
+(Heat Sink Loc: 1 LA, 1 RA) |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+184 pts Standard |
+0 |
+11.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+18 |
+26 |
+|
+Center Torso (Rear): |
+|
+9 |
+|
+L/R Side Torso: |
+13 |
+20/20 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+9 |
+18/18 |
+|
+L/R Leg: |
+13 |
+26/26 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Autocannon/20 |
+RA |
+7 |
+15 |
+13 |
+17.00 |
+(Ammo Loc: 3 LT) |
+1 ER Large Laser |
+LA |
+12 |
+|
+2 |
+5.00 |
+2 ER Medium Lasers |
+LT |
+10 |
+|
+2 |
+2.00 |
+CASE Equipment: |
+LT RT |
+|
+|
+2 |
+1.00 |
+4 Standard Jump Jets: |
+|
+|
+|
+4 |
+2.00 |
+(Jump Jet Loc: 1 LT, 1 RT, 2 CT) |
+TOTALS: |
+|
+29 |
+|
+74 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+4 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+9,820,219 C-Bills |
+Battle Value: |
+1,460 |
+Cost per BV: |
+6,726.18 |
+Weapon Value: |
+1,120 / 1,120 (Ratio = .77 / .77) |
+Damage Factors:     |
+SRDmg = 23; MRDmg = 9; LRDmg = 2 |
+BattleForce2: |
+MP: 4J,    Armor/Structure: 5/3 |
+|
+Damage PB/M/L: 3/3/1,    Overheat: 2 |
+|
+Class: MM,    Point Value: 15 |
+|
+Specials: omni |
+Created with HeavyMetal Pro
+User Reviews
+11/29/2011
+Ice Hellion
+Range does not really matter in urban settings but anti infantry defences, yes.
+Drop the ER Lasers for some Pulse ones.
+11/21/2011
+Breetai
+really
+11/21/2011
+Limerickcot
+I must say that it would have far easier to read and compare all of this if you had put the alternates into just ONE readout instead of Eight.
+Overall I'm not impressed by its speed when compared to other mechs in the same weight class but then thats the trade off to allow the weapons packages.

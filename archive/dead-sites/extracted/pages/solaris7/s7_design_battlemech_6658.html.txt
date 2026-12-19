@@ -1,0 +1,314 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6658
+WAYBACK CAPTURE: 20071012224934
+FILE: pages/solaris7/s7_design_battlemech_6658.html
+TITLE: Gladius Maximus  GLM-1-X
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #6658
+FRIDAY, JULY 21, 2006
+UPDATE: 7/22/2006
+183 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6658]
+|
+Gladius Maximus  GLM-1-X |
+Level: |
+Custom Level 1 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+80 Tons |
+Designer: |
+Samak |
+Armory: |
+PyroTechNix Skunk Works |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+All Factions |
+Tags |
+Game World Challange |
+|
+BATTLEROM IMAGE JULY 15, 3067 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Gladius Maximus GLM-1-X |
+Tech: |
+Inner Sphere / 3025 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 1, Custom design |
+|
+|
+Mass: |
+80 tons |
+Chassis: |
+Wells 990 (Modified) Standard |
+Power Plant: |
+240 Pitban Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Durallex Heavy Standard |
+Armament:
+1 Magna Mk III Large Laser
+1 Tiegart PPC
+1 Zippo Flamer
+2 Hovertec SRM 2s
+1 PyroTechNix Derringer Small Laser
+1 Harpoon-6 SRM 6
+2 Sunglow Type 1 Medium Lasers
+Manufacturer:    Gaunt Wolf Stables
+Location:    Solaris VII
+Communications System:    Tek BattleCom
+Targeting & Tracking System: TargiTrack 717
+Overview:
+"Friggen old time stubborn pack mules!"   I yelled at no one as I climbed out of the cockpit.   The left arm I scavenged from a Thug was still having problems interfacing with the mostly Charger body.   "I've rebuilt a Clan Puma when I was 16 and nobody knew who these bandits where, I was a Senior Tech for the 1st Royal Cavaliers by the time I was 23, and a Team Leader for Defiance by the time I was 26.   But noooooooooo I couldn't keep my mouth shut.   HAD to say that Katty was wrong, and that Victor should have had the Fed Suns returned to him when he got back from huntress, but noooope I spoke my mind, and caught an Atlas's Boot in my ass to help me out the door.   So I sign on to Gaunt Wolf Stables, 'the boss needs a new tech, we think you can handle it' but WROOOOOOOOOOOOONG again some old tech who predates the junk they let me work on wants me building toys for a pre-Madonna Mech-Diva Niece."   I climbed out of the cockpit and down into the shoulder assembly, and began beating on the connection points with a crescent wrench.   Climbing back in, I ran the diagnostic again, this time everything checked out.   "Better rewire the connections, must be a short someplace.   I helped reverse engineer the Clan LB-5, and now I work on pre-Helm Core era mechs."
+"How's comin' Boyo?!" I heard a voice call up from the Mech Bay floor.   "Kailynn's first Assault match's 'Morrow, needs 'er Tin Beastie Yesterday."
+"As soon as I finish with this arm, it will be ready to run.   You know if your so worried about Miss High and Mighty, you could have let her use one of the Mechs here that were built after she was born.   I don't think the Maelstrom in the corner has been moved in the 3 weeks since I got here.   I know its only 75 tons, but it's a better mech than the one you've allowed me to cobble together here.   With more armour and a bigger engine, I could have made a decent mech."   I knew I shouldn't be yelling at the old man, he was after all my supervisor, but I was fed up.   I've basically built a mech from scratch in 3 weeks, and he's complaining cause it won't look pretty.
+"I tol' you bafor we're nota wastin' new par's on your monstros'ty till we know fersher you as good as your r'ord says."
+"Fine, throw me that box of myomer circuit connectors, this arm is still having fits."
+Capabilities:
+"But I wanted ER weapons and jump jets!"
+I let out a sigh as I tried to explain to Kailynn yet again the layout of the Gladius Maximus.   "This is a 'Classics' circuit.   That means nothing more than first generation tech.   That's 3025 era.   Now looket, the left arm was salvaged from a Thug, although the armor is thinner, although not by much.   It mounts the Tiegart PPC, along with a Zippo flamer.   Now, you have to remember, Flamers are not common in the Assault matches, so use it as a surprise.   If you hose down the upper torso and head with the Flamer, you can make even the most seasoned mech-jock panic and eject.   The arm also mounts three heatsinks, so watch it, this thing runs hot already."
+"Doubles would have solved that problem."
+"Yes, but doubles weren't allowed, 3025 remember."   Friggen rich stuck up women.   "Your Right arm is custom built.   It holds the Large Laser and a Hatchet.   Protect that arm at all costs.   That hatchet will make the difference in this circuit, cause again, its not often seen in this weight class.   The Torsos hold your SRMs and ammo, along with several heatsinks.   You have a 6 rack in the left torso along with a ton of ammo, and a twin rack in both the center and the right fed by 2 tons.   Now don't even start whining for CASE, or the fact that you have 15 reloads for the 6 and 100 for the twin racks.   One ton of the twin rack ammo is Inferno rounds, that means WATCH YOUR HEAT!   Use them to burn the stadium down.   Just don't trap yourself in a fire, or else I'll get fired, errrrrrrr you might get hurt."
+"I have piloted a mech before, I even won a couple melees in the medium circuit."
+"Yes, you did.   But you also piloting a Shadow Cat with a Gauss and a TC somebody squeezed in.   This is going to require more skill and cunning, you're not in the best Mech this time.   Besides, this is YOUR mech, not one borrowed from the stable, you need to learn it, make it part of you."   I was getting tired of this, but I couldn't show it.   Unlike my arguments with the Old Man, who was smart enough to know that I was just running my mouth, and not serious, she might go crying to her Uncle, leaving me unemployed, again.
+"And whose fault is it that it's not the best?"
+Ignoring her, "You have two medium lasers, one head mounted, one center torso mounted.   This will cause your mech to feel hotter than it really is, just keep an eye on your sensors.   You also have a small laser just incase things go bad.   I hope you don't need it, but its there.   You only have 22 total heatsinks, so watch your fire, use range salvos.   And 13 tons of armour isn't alot in this class so try to stay behind cover."
+"How Fast?"
+"Atlas fast, so try not to get stuck in the open, cause you can't get out of it in a hurry."   I sighed again at the sound of bubbles snapping.
+Battle History:
+I watched as Kailynn buried her hatchet into the shoulder of Atlas that if possible was older than her cobbled together mech.   I mean the Charger that started her mech.   In reality, her mech was less than a day old.   She was doing good, she had actually listened and flamed a Stalker into thinking he was overheating and ejecting, and then beat a vintage Warhammer into find dust.   She really liked that hatchet.   Figures, women have a mean streak.
+She launched several flights of SRMs at the Atlas as he tried to disengage.   Some exploded and showered it in flaming jelly; others impacted and chipped away at the monster's armour.   An ancient PyroTechNix Mars finally came out of hiding, only to catch a PPC blast from Kailynn in its already weakened torso, setting off the ammo stored there.   The buzzer sounded, as she was awarded her third kill.   I groaned as the Atlas fired its huge Autocannon at Kailynn, and watched as the Thug arm dropped, knowing that if she won this match, the rest of my week would be spent reattaching that miserable arm.
+I couldn't believe it when she Alphaed and dropped the Atlas, then walked over and kicked it, causing the pilot to surrender rather than take any more abuse.   The crowd was booing, but the buzzer sounded yet again.   Four kills, one more to go.   Someplace out there was a Battlemaster wearing SLDF colors, and fighting like some long dead ghost.   He had 5 kills tonight, and was in much better shape.
+Kailynn however had a Hatchet.
+He stepped out from behind a barrier, and let her have it with PPC and laser fire.   She replied with her large laser, and more SRMs.   One Inferno hit directly on the Battlemaster's PPC, he simply dropped in at cocked back the battlefist, ready to start a slugging match with Kailynn.   His final mistake.   Ever.
+Kailynn rocked from the hit to the torso and swung her right arm with all the force an 80-ton mech has, connecting solidly with the Battlemaster's head.   Armour and flesh and bone gave way under the hatchet, and as the mech fell, the final buzzer sounded, she had actually won.
+Variants:
+Are you kidding, this thing barely runs as it is, you think we're building more?
+Notable 'Mechs & MechWarriors:
+Kailynn:   An up and comer in Gaunt Wolf Stables.   She is the Neice of Caleb Justusson, the main Bread Winner of Gaunt Wolf Stables.   Her last name is unknown to the General Public, as she sees herself as big enough for just her first name.   Spoiled, arrogant, and beautiful, a deadly combonation.   She is both hated and loved by the spectators and other Mech-jocks, although the male demographic 14-23 will buy anything that has her picture on it.
+Deployment
+The one and only Gladius Maximus is owned by Gaunt Wolf Stables and piloted by Kailynn
+Type/Model: |
+Gladius Maximus GLM-1-X |
+Mass: |
+80 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+122 pts Standard |
+0 |
+8.00 |
+Engine: |
+240 |
+6 |
+11.50 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+22 Single |
+13 |
+12.00 |
+(Heat Sink Loc: 3 LA, 3 LT, 3 RT, 2 LL, 2 RL)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+208 pts Standard |
+0 |
+13.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+25 |
+29 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+L/R Side Torso: |
+17 |
+22/22 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+13 |
+22/22 |
+|
+L/R Leg: |
+17 |
+29/29 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Large Laser |
+RA |
+8 |
+|
+2 |
+5.00 |
+1 PPC |
+LA |
+10 |
+|
+3 |
+7.00 |
+1 Flamer |
+LA |
+3 |
+|
+1 |
+1.00 |
+1 SRM 2 |
+RT |
+2 |
+100 |
+3 |
+3.00 |
+(Ammo Loc: 2 RT)
+1 Small Laser |
+RT |
+1 |
+|
+1 |
+.50 |
+1 SRM 6 |
+LT |
+4 |
+15 |
+3 |
+4.00 |
+(Ammo Loc: 1 LT)
+1 Medium Laser |
+CT |
+3 |
+|
+1 |
+1.00 |
+1 SRM 2 |
+CT |
+2 |
+|
+1 |
+1.00 |
+1 Medium Laser |
+HD |
+3 |
+|
+1 |
+1.00 |
+1 Hatchet: |
+RA |
+|
+|
+6 |
+6.00 |
+TOTALS: |
+|
+36 |
+|
+66 |
+80.00 |
+Crits & Tons Left: |
+|
+|
+|
+12 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,549,390 C-Bills |
+Battle Value: |
+1,077 |
+Cost per BV: |
+6,081.14 |
+Weapon Value: |
+1,243 / 1,243 (Ratio = 1.15 / 1.15) |
+Damage Factors:     |
+SRDmg = 23; MRDmg = 12; LRDmg = 3 |
+BattleForce2: |
+MP: 3,    Armor/Structure: 5/6 |
+|
+Damage PB/M/L: 5/3/1,    Overheat: 2 |
+|
+Class: MA,    Point Value: 11 |
+Created with HeavyMetal Pro
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Sleeping Dragon |
+4 |
+8/22/2006 |
+|
+The mech doesn't look too stong, but with the limitations of the contest it looks usable. Nice fluff. |
+Ice Hellion |
+0 |
+8/3/2006 |
+|
+Beating so many assault 'Mechs? This is something impressive.
+However I am a bit surprised by the difficulty of your opponents to adapt themselves to a simple hatchet.
+Nice 'Mech with a good old "piece of junk" approach and really built from whatever you could find.
+Nice job. |
+Warhawk |
+5 |
+7/22/2006 |
+|
+The fluff was excellent and pretty nice job with just lvl 1 tech. This could be interesting indeed. |
+Gauntlet |
+4 |
+7/22/2006 |
+|
+Heh, I like it. Perhaps a bit "exagerated" as far as it's capabilities, but I like the fluff anyhow. Tough mech, well done! |
+|

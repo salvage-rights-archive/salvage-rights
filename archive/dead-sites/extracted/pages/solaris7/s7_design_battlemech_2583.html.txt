@@ -1,0 +1,326 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2583
+WAYBACK CAPTURE: 20071013225646
+FILE: pages/solaris7/s7_design_battlemech_2583.html
+TITLE: Liberator MAD-L3R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2583
+FRIDAY, JUNE 25, 2004
+UPDATE: 1/4/2005
+110 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2583]
+|
+Liberator MAD-L3R |
+Level: |
+Custom Level 2 / 3058 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JANUARY 31, 3058 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+4 MP |
+Double Heat Sinks: |
+12 [24] |
+2T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+4 |
+14 |
+Head |
+3 |
+9 |
+Center Torso |
+23 |
+30/15 |
+L/R Torso |
+16 |
+22/10 |
+L/R Arm |
+12 |
+22 |
+L/R Leg |
+16 |
+31 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Jump Jets |
+RT |
+2 |
+2 |
+2 |
+Jump Jets |
+LT |
+2 |
+2 |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Large Laser |
+LA |
+2 |
+5 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Rotary AC/2 |
+RT |
+3 |
+8 |
+1 |
+Ammo (Rotary AC/2) 45 |
+RT |
+1 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+MRM-10 |
+LT |
+2 |
+3 |
+1 |
+Ammo (MRM-10) 24 |
+LT |
+1 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+|
+Totals |
+|
+33 |
+30 |
+Alternate |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Jump Jets |
+RT |
+2 |
+2 |
+2 |
+Jump Jets |
+LT |
+2 |
+2 |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Large Laser |
+LA |
+2 |
+5 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Rotary AC/5 |
+RT |
+6 |
+10 |
+3 |
+Ammo (Rotary AC/5) 20 |
+LT |
+3 |
+3 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Small Laser |
+H |
+1 |
+0.5 |
+|
+Totals |
+|
+21 |
+30 |
+Yet Another |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Jump Jets |
+RT |
+2 |
+2 |
+2 |
+Jump Jets |
+LT |
+2 |
+2 |
+1 |
+PPC |
+RA |
+3 |
+7 |
+1 |
+PPC |
+LA |
+3 |
+7 |
+1 |
+LRM-15 |
+RT |
+3 |
+7 |
+2 |
+Ammo (LRM-15) 8 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Flamer |
+LT |
+1 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+1 |
+Small Laser |
+H |
+1 |
+0.5 |
+|
+Totals |
+|
+21 |
+30 |
+|
+Overview: |
+Each one, a work of art, the Liberator is hand assembled by resistance fighters within the Chaos March for use by anyone who demands independance, against anyone who wishes to take it away. |
+Capabilities: |
+Constructed from equipment that the "Light of Freedom" military group was able to "appropriate" through raids, and Jump-Point strikes, the Liberator is a mix of technologies, most of which are easily replaceable, or difficult to damage. |
+Configuration / Variants: |
+This is the most commonly seen Liberator, although because each is individually built, there are variations based on this common theme. |
+Battle History: |
+A plague in the gut of the Chaos March, the "Light of Freedom" movement is gaining momentum, as they are able to turn their most recent raids into profitable ventures through the sale of these mecha. These raids leave the Houses who are trying to keep hold of each planet to either scale up their defence, or abandon the planet. The "Light of Freedom" has successfully helped to "liberate" the two planets of Acamar and Genoa. Unfortunately, this anarchist group is not pleased to leave these planets alone, and they continue their raids against ANY government that attempts to bring control and stability to the war-torn people. |
+Deployment: |
+The "Light of Freedom" raiders are currently thought to posess three of these mecha, while an aditional two have been known to be sold to other resistance groups within the Chaos March. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Warhawk |
+0 |
+6/25/2004 |
+|
+Its not that expensive for a comparable heavy 'Mech. The thing that I like is that image, its pretty cool. I have to echo Cestus here, it is a really tough 'Mech. |
+Cestusrex |
+0 |
+6/25/2004 |
+|
+No problem. Tough design, though. |
+Lonely Coyote |
+0 |
+6/25/2004 |
+6/25/2004 |
+OK, with the "Fluff Text", this probably shouldn't have been listed as "Militia". (My bad.) |
+|

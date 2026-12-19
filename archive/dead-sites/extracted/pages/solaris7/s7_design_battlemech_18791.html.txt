@@ -1,0 +1,90 @@
+SOURCE: http://www.solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18791
+WAYBACK CAPTURE: 20140113075540
+FILE: pages/solaris7/s7_design_battlemech_18791.html
+TITLE: Spider 2C
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18791
+FRIDAY, JANUARY 10, 2014
+53 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18791 ]
+Spider 2C
+Level: Custom Level 3 / 3085
+Era [Rules]: All Eras (non-canon) [Experimental Tech]
+Technology: Clan  Biped
+Tonnage: 30 Tons
+Designer: boomboom517
+Armory: Clan Vengeful Wolverine
+Faction Availability
+Spider 2C 1
+Mass: 30 tons
+Tech Base: Clan
+Chassis Config: Biped
+Rules Level: Experimental Tech
+Era: All Eras (non-canon)
+Tech Rating/Era Availability: F/X-D-D-A
+Production Year: 0
+Cost: 5,613,790 C-Bills
+Battle Value: 1,401
+Chassis: Unknown Standard
+Power Plant: Unknown 240 Fusion XL Engine
+Walking Speed: 86.4 km/h
+Maximum Speed: 129.6 km/h (172.8 km/h)
+Jump Jets: Unknown
+Jump Capacity: 240 meters (300 meters)
+Armor: Unknown Ferro-Fibrous
+Armament:
+2  ER Medium Lasers
+2  ER Small Lasers
+1  TAG
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard                      51 points                3.00
+Engine:             XL Fusion Engine             240                       6.00
+Walking MP: 8
+Running MP: 12 (16)
+Jumping MP: 8 (10) Standard
+Jump Jet Locations: 4 LT, 4 RT                                         4.00
+Heat Sinks:         Double Heat Sink             10(23)                    0.00
+Heat Sink Locations: 1 CT
+Gyro:               Standard                                               3.00
+Cockpit:            Standard                                               3.00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Armor:              Ferro-Fibrous                AV -  86                  4.50
+Armor Locations: 1 RT, 1 LA, 1 RA, 2 LL, 2 RL
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     10           10
+Center Torso (rear)                  5
+L/R Torso     7            10
+L/R Torso (rear)                  3
+L/R Arm     5            8
+L/R Leg     7            10
+================================================================================
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER Medium Laser                              RT        5         1         1.00
+ER Small Laser                               RT        2         1         0.50
+ER Medium Laser                              LT        5         1         1.00
+ER Small Laser                               LT        2         1         0.50
+MASC                                         LT        -         1         1.00
+Partial Wing                                 LT/RT     -         3/3       1.50
+TAG                                          HD        0         1         1.00
+Free Critical Slots: 14
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      3    Points: 14
+10         3       3       0       0      1     0   Structure:  2
+Special Abilities: TAG, ENE, SRCH, ES, SEAL, SOA
+Fluff to come.
+User Reviews
+1/10/2014
+boomboom517
+Its second line and primarily used to mark targets for artillery. And before someone says it the wolverines still use sldf total warfare tactics. Also one of the variants will obviously have 2 medium pulse lasers.
+1/10/2014
+Ice Hellion
+Why use ER Small Lasers? This Special Force 'Mech (as stated in its fluff) needs Pulse weapons to take care of infantry and a bit more flexibility with the use of an ECM Suite/Active Probe/TAG (making them work in teams of two or three?).

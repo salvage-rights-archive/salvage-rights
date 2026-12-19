@@ -1,0 +1,78 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=1873
+WAYBACK CAPTURE: 20010527082837
+FILE: pages/solaris7/s7_old_weapons_1873.html
+TITLE: Rocket Spike Ammo
+
+|
+Custom Weaponry |
+Rocket Spike Ammo |
+BattleMech |
+|
+This is special ammo for the spike gun. Rather than just firing a solid stake of metal, the spike gun can also fire modified ammunition. Rocket spikes are basically big stakes of metal with a small rocket engine on the back that ignites as the spike leaves the barrel.
+This functions like normal spike gun ammo, except that it does more damage, creates more heat, and has a longer range. It can staple 'Mechs at ranges of up to 4 hexes with chances as follows:
+1 hex = 3+ on one die
+2 hexes = 5+ on one die
+3 hexes = 6 on one die
+4 hexes = 11+ on two dice
+|
+|
+Notes:  See also the spike gun.
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+1-4 |
+5-8 |
+9-12 |
+|
+|
+Weight: |
+|
+|
+Damage: |
++1 |
+Heat: |
++4 |
+|
+Criticals: |
+|
+Ammo: |
+15 |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+wargear
+10/14/2000 10:28:05 AM |
+Rating 1
+|
+|
+In other words it's a missile that doesn't explode. Not the
+brightest idea. Perhaps if the spike was actually capable of
+causing damage...then again, it's being launched by a
+mech-sized spring mechanism... |
+|
+|
+|
+Overall Rating
+1   |

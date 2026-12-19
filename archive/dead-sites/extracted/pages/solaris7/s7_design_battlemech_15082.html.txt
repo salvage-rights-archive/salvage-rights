@@ -1,0 +1,209 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=15082
+WAYBACK CAPTURE: 20110726090358
+FILE: pages/solaris7/s7_design_battlemech_15082.html
+TITLE: Labrys LBS-1MC
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15082
+THURSDAY, APRIL 21, 2011
+192 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15082 ]
+Labrys LBS-1MC
+Level: Custom Level 2 / 3067
+Era [Rules]: Clan Invasion [Experimental Tech]
+Technology: Inner Sphere  Biped
+Tonnage: 70 Tons
+Designer: Sturm-Krahe
+Armory: Sturm's Alternate Universe Project TRO
+Faction Availability
+Labrys LBS-1MC
+Rules Level: |
+Experimental Tech |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3061 |
+Extinct By: |
+Never |
+Chassis: |
+LBS Type 1 Standard |
+Power Plant: |
+VOX 280 Fusion Engine |
+Cruising Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+StarSlab-1 Standard Armor w/ CASE |
+Armament: |
+1 Sunglow Type 2B Binary Laser Cannon |
+1 PartiKill Light Cannon Light PPC |
+1 Marklin 6 Pack SRM-6 |
+2 Martell Model 6 Medium Pulse Lasers |
+Manufacturer: |
+Canopian Defense Industries |
+Primary Factory: |
+Canopus IV |
+Communications System: |
+O-P 300 |
+Targeting and Tracking System: |
+O/P 911 |
+Overview
+During their alliance with the Anduriens in 3031 the Magistracy of Canopus was able to get their hands on some fairly advanced equipment, which was hoped to give them an edge against their neighbors, one such piece of technology was the old Binary Laser Cannon which had been tried many times before by the Successor States during the succession war but abandoned due to the lack of a cooling circuit capable of keeping the machine cool while firing the weapon. In 3055 however the Magistracy was able to obtain specifications on the Double Heatsink design from the Taurian Concordat who had obtained examples of the technology from the Federated Suns during a raid. This opened up new opportunities for the Binary Laser Cannon as now the Magistracy Armed Forces had the technology to help cool their mechs more efficiently making the BLC a viable weapon system.
+Seeing a storm on the horizon Magistrix Emma Centrella poured considerable resources in to creating a new state ran industrialplex on Canopus IV, dubbed Canopian Defense Industries, this new facility would be capable of producing new units for the MAF for defensive purposes as it appeared that a renewed succession war was imminent, she didnt want her realm to be caught off guard. The first product of Canopian Defense Industries was the Labrys, a new 70 ton heavy mech that made use of the latest technology available to the Magistracy of Canopus, including the new Binary Laser Cannon.
+Capabilities
+The new Labrys is a formidable foe on the battlefield of the periphery, where it is intended to protect the Canopians from any attacker whether they are pirates or the militaries of a successor state, with that in mind it is no surprise that this design makes use of the latest technologies available to the Magistracy of Canopus.
+The Labrys is designed for endurance on the battle field, and because of that, it makes use of an energy heavy payload, as well as a thick armor skin consisting of thirteen and a half tons of StarSlab-1 armor providing it with exceptional protection giving it the opportunity to bring its weapons within striking distance. To help aid in this, the Labrys uses a common VOX 280 powerplant which gives it a top speed of 64 KPH.
+Offensively the Labrys can bring to bear potent firepower, its primary weapon system is the new Sunglow Type 2B Binary Laser Cannon giving it a considerable punch at medium range, while a Light PPC occupies the center torso of the mech. For close range the Labrys carries a pair of Martell Model 6 Medium Pulse Lasers, as well as a Marklin 6 Pack SRM system; Another feature of note is the Cellular Ammunition Storage Equipment used to protect the ammunition of the Marklin 6 Pack giving it an overall increase in survivability in the event of an ammunition explosion.
+Deployment
+Currently the Labrys is filling in the role of standard heavy mech for the MAF with the largest concentrations being found in the Magistracy Royal Guards, however the rate of production for this particular machine is rather high and it is estimated that within 2 years most older model heavies may be phased out and replaced by the Labrys, and other designs that are in the planning stages.
+Known Variants
+One other model that is manufactured for the MAF is the Labrys 2MC which swaps out the Medium Pulse Lasers for standard models, and the SRM 6 pack for a Holly LRM 10 rack, increasing the overall range of the design.
+Technology Base: |
+Inner Sphere |
+70.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+6,219,733 C-Bills |
+BV2: |
+1,497 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+7.00 |
+Engine: |
+280 |
+Fusion Engine |
+16.00 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+16 (32) - Double (11 in engine) |
+6.00 |
+Heat Sink Locations: 2 LT, 2 RT, 1 LA |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: |
+216 points - Standard Armor |
+13.50 |
+CASE Locations: 1 RT |
+0.50 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+22 |
+34 |
+Center Torso (rear): |
+|
+9 |
+R/L Torso: |
+15 |
+22 |
+R/L Torso (rear): |
+|
+8 |
+R/L Arm: |
+11 |
+22 |
+R/L Leg: |
+15 |
+30 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+SRM-6 |
+RA |
+4 |
+2 |
+3.00 |
+Binary Laser Cannon |
+LA |
+16 |
+4 |
+9.00 |
+Medium Pulse Laser |
+RT |
+4 |
+1 |
+2.00 |
+Medium Pulse Laser |
+LT |
+4 |
+1 |
+2.00 |
+Light PPC |
+CT |
+5 |
+2 |
+3.00 |
+@SRM-6 (30) |
+RA |
+-- |
+2 |
+2.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 15 |
+4 |
+4 |
+4 |
+1 |
+0 |
+3 |
+0 |
+Structure: 6 |
+|
+Special Abilities: CASE, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+4/26/2011
+Myrmidon
+Very nice, good use of the Blazer Cannon as a solid hole-puncher to let the MPLs and SRMs do their dirty work.
+4/23/2011
+jadedtoxicpixie
+Nice of unusual and cutting edge tech - good periphery thinking for an effective design!
+4/22/2011
+Ice Hellion
+An interesting rework of the Zeus (for the Concept) and with a logical history behind it.
+Nice job.
+4/21/2011
+Sturm-Krahe
+A sign of things to come, the Canopians have given the Periphery a weapon that serves the same role as the Heavy PPC for the rest of the Inner Sphere in my Alternate Universe.

@@ -1,0 +1,192 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=172
+WAYBACK CAPTURE: 20050824113848
+FILE: pages/solaris7/s7_design_battlemech_172.html
+TITLE: Griffin GRF-2AC
+
+Griffin - GRF-2AC : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #172
+WEDNESDAY, NOVEMBER 19, 2003
+UPDATE: 10/22/2004
+222 DOWNLOADS
+Griffin GRF-2AC |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Warhawk |
+Armory: |
+All about Griffins |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Kurita |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE DECEMBER 28, 2896 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 275 |
+15.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Standard Heat Sinks: |
+10  |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+5.5 |
+9.5 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+20/7 |
+L/R Torso |
+13 |
+20/6 |
+L/R Arm |
+9 |
+14 |
+L/R Leg |
+13 |
+18 |
+|
+Standard |
+Battle Value: |
+924 |
+|
+C-Bill Cost: |
+4,788,156 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Autocannon/5 |
+RA |
+4 |
+8 |
+2 |
+Ammo (Autocannon/5) 20 |
+RA |
+2 |
+2 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+1 |
+LRM-5 |
+RT |
+1 |
+2 |
+2 |
+Ammo (LRM-5) 24 |
+RT |
+2 |
+2 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+1 |
+LRM-5 |
+LT |
+1 |
+2 |
+|
+Totals |
+|
+15 |
+18.5 |
+|
+Overview: |
+The ravages of both the 1st Succession War and the 2nd caused much of the high technology of the Star League to be killed off. BattleMechs with their mountains of high technology encased in a rather frail body were almost killed off as well. Only through the adoption of the Ares Convention Articles did humankind avert a wholesale slaughter and a descent into true barbarity. Many realms were thrust into a period of time where their very survival was at stake, causing many of them to find innovative solutions for their dwindling armies.
+One proposed variant of the Griffin was a part of this solution. Many of the high technology factories that produced weaponry was destroyed as a part of attacks by many of the Great Houses. This lack of reliable weaponry forced many of the Houses to limit the weaponry of their designs. Particularly hardest hit were the energy weapon manufacturers, among them PPCs becoming the most scarce of weaponry. This lack of reliable particle beam weaponry led several houses to refit 'Mechs that normally carried them with alternate weaponry. |
+Capabilities: |
+The GRF-2AC is one such variant. The original Griffin chassis remains the same, it only has a few superficial changes made to part of its structure. All extra heat sinks have been removed because of the lack of extra waste heat generation. The armor protection remains the same as does the placement of the jump jets.
+The biggest change in the -2AC variant is in its main weapon. The old PPC, now extremely scarce, has been replaced by a comparable Whirlwind Autocannon normally found on Wolverines. The Wolverine, Shadow Hawk, and the Griffin are all part of the classic "trio" of medium 'Mechs. They have interchangable parts and the -2AC makes full use of that feature. The autocannon is supplied by an ammunition cassette that has double the number of shots available to the Wolverine giving it a more than adequate supply of ammunition. The distictive shoulder mounted LRM rack has been split into a pair of smaller LRM 5 racks with each missile rack mounted on an opposite shoulder mounting. Two tons of ammo in the original ammo bay provides ample reloads for each launcher. |
+Configuration / Variants: |
+Another configuration of the Griffin includes dropping the PPC as well, though it is a bit more radical. The jump jets have also been dropped as well as the extra heat sinks. The PPC has been replaced with an AC 10 with two tons of ammo. The LRM launcher has been switched out with a smaller LRM 5 with a single ton of ammo. A single medium laser is carried as a backup weapon mounted in the left arm. The armor protection has been enhanced by an additional half ton of standard plate. This variant is known as the GRF-3AC. |
+Battle History: |
+With the use of the Whirlwind Autocannon as its primary weapon, the Griffin is seen most often with Wolverines. They both can lay down an effective volley of fire, while the Wolverines can make an enemy dread closing with the force.
+An engagement that took place between troops on the Liao-Marik border illustrates the usefullness of the new Griffin variant. Made up of an almost even mix of Wolverines and Griffins, the Marik force was sent on a raid into Liao space with orders to disrupt airfields and supply depots ahead of the main advance force. The raid quickly became a slugfest as the Liao defenders were well entrenched and quickly repulsed every attack. Eventually the Liao 'Mechs began to run out of ammunition, but the Marik 'Mechs namely the Griffins were able to continue firing at range. This constant harrasment along with a flank attack soon forced the Liao force to surrender. This battle was a credit to the large ammunition capacity of the Griffin along with its ability to merge well with other medium designs. |
+Deployment: |
+Currently each of the major Houses make use of several Griffin variants, though House Marik does have the largest number of the -2AC version. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Darkwolf |
+0 |
+11/26/2003 |
+|
+Now this I like. Just as fast and well protected as a 1N, but virtually impossible to overheat. Through first hand experience I've learned just how important that last one is. However I personally would sacrifice one tone of AC ammo for a medium laser and one of the LRM 5s for an SRM 4. That way you would have a close range sting as powerful as the Wolverine, but still have a heavier long range punch.
+Still an excellent design though. |
+Darkone2 |
+0 |
+11/21/2003 |
+|
+Another good Idea Warhawk! |
+Ice Hellion |
+0 |
+11/20/2003 |
+|
+Nice redesign of the Griffin. This is really a long ranged Wolverine and now the Griffin is much like its cousins the Wolverine and the Shadow Hawk.
+My critic is simply that this variant is like an undergunned Shadow Hawk. |
+|

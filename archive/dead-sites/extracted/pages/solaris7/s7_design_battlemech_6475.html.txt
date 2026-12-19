@@ -1,0 +1,122 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6475
+WAYBACK CAPTURE: 20071012003345
+FILE: pages/solaris7/s7_design_battlemech_6475.html
+TITLE: Eagle EGL-3PRM
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #6475
+FRIDAY, JUNE 23, 2006
+127 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6475]
+|
+Eagle EGL-3PRM |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+30 Tons |
+Designer: |
+Tigershark |
+Armory: |
+American Arms Incorparated |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Liao |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE DECEMBER 27, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+EGL-3PRM Eagle
+Chassis: Unknown
+Cost: 3,913,520
+Power Plant: GM 150 XL
+Cruising Speed: 53.75
+Maximum Speed: 86
+Jump Jets: Rawlings 95
+Jump Capacity: 120 meters
+Armor: Standard
+Armament:
+2 Diverse Optics ER Medium Lasers
+1 Tiegart Magnum ER PPC
+1 Diverse Optics Medium Pulse Laser
+Manufacturer: American Arms Incorparated
+Primary Factory: Terra
+Communications System: Datcom 18
+Targeting and Tracking System: Apple Churchill 2000
+Overview:
+We baught the rights to the Eagle light mech and soon beagain
+working on improving the design from what it once was though it was
+good for what it was it was laking more weapons and armor. By
+increasing the firepower we were able to improve possible damage to
+the enemy while increasing armor without loss of speed. The main
+problem we had was keeping the heat down while keepiing to the30ton
+maximum weight limit set by House Liao when we asked if they were
+intersedted in a new Eagle. The new Eagle is by far a deadlyer
+machine but it's also more exspensive but not to much more even for
+liao.
+Capabilities:
+The new Eagle has demonstraed the abilty to destroy medium and
+light mechs and destroy them but there has been the issue of heat at
+times of overuse of the PPC but that is overshadowed by the fact that
+armor and tonage of increased on the entire mech. The new armor now
+ferro-Firbrus and at 6Tons of the armor it more then out does the
+orignal while keeping most of the same speed but the elimination of
+one of the Jump jets was deemed a necesity in order to continue the
+project.
+Deployment:
+Has Been deployed with lances containing the Duan Gung and other
+light mechs of the Capelan federation.
+Battle History:
+It has become popular with pilots for the firepower available on
+such a light machine but no combat of yet
+Known Variants:
+Other then the orignal design no.
+EGL-3PRM Eagle
+batle vale (BV):886
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: 3
+Engine: 150 XL 3
+Walking MP: 5
+Running MP: 8
+Jumping MP: 4
+Heat Sinks: 10(20) - Double 0
+Gyro: 2
+Cockpit: 3
+Armor Factor: 105 - Ferro-Fibrous 6
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 10 15
+Center Torso(rear) 5
+R/L Torso 7 11
+R/L Torso(rear) 3
+R/L Arm 5 10
+R/L Leg 7 14
+Weapons and Ammo Location Critical Tonnage
+ER Medium Laser LA 1 1
+Jump Jet LT 2 0.5
+ER Medium Laser RT 1 1
+Jump Jet RT 2 0.5
+ER PPC RA 3 7
+Medium Pulse Laser CT 1 2
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+7/21/2006 |
+|
+It is true that it is more impressive but it is also more costly and somehow fragile.
+Also it is no more in line with the original fluff: make a 'Mech more reliable, less costly and with easier shipping of parts.
+Apart from that, its main problem is that it seems to be a light 'Mech hunter but it lacks the needed speed to catch with them. In 3025, it could work but later... |
+|

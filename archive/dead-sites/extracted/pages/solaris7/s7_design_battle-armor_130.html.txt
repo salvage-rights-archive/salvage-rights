@@ -1,0 +1,184 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=130
+WAYBACK CAPTURE: 20071012185220
+FILE: pages/solaris7/s7_design_battle-armor_130.html
+TITLE: Fa Shih Mk. II
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #130
+MONDAY, JANUARY 24, 2005
+689 DOWNLOADS
+Fa Shih Mk. II |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+House Liao |
+Inner Sphere |
+|
+BATTLEROM IMAGE JULY 13, 3067 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+Type/Model: |
+Fa Shih Battle Armor Mk. II |
+Tech: |
+Inner Sphere / 3065 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Standard design / CBT Rules |
+Ground Speed: |
+10.8 km/h |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Basic Stealth |
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+As the use of battle armor spread across the Inner Sphere, the Capellan Confederation was working on their own battle armor program.   Initially working on three suits, complications forced the scientist team to concentrate their efforts on a single suit.   The results of their efforts was the Fa Shih, a unique suit tailored to the Confederation's way of war.
+With the continuous of Xing Sheng, the might of the Capellan battle armor program increased, resulting in a new suit known as the Ying Long.   This allowed second tier commanders to equip their forces with Fa Shih suits.   Though many commanders received the original Mark I's, the CCAF began working on a more advanced Mark II model, using the lessons learned in the St Ives. invasion.
+Capabilities:
+The Mark II version of the Fa Shih is a simple yet effective upgrade, that required minimal retooling of existing lines.   The standard armor plating on the original Fa Shih was light by many standards, unable to take a direct hit from a large laser like the Davion's Cavalier or Kurita's Raiden.   To compensate, engineers replaced it with basic stealth armor, which had become common across the Inner Sphere.   Though offering the same protection as the original Fa Shih, it had the benefit of distorting the Mark II's sensor image, making it slightly more difficult to hit.   Instead of a modular weapon mount on the right arm, engineers equipped the Fa Shih Mk. II with a light recoilless rifle, which had become popular and effective during the Xing Sheng movement and the absorbtion the St. Ives Compact.   The Mark II retains the mine dispenser and mine-detecting manipulators, along with the magnetic clamps allowing it to ride normal 'Mechs.
+Type/Model: |
+Fa Shih Battle Armor Mk. II |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid |
+0 |
+175 |
+Motive System: |
+Ground Movement (1 MP) |
+0 |
+0 |
+|
+Jump Jets (3 MP) |
+0 |
+150 |
+Armor Type: |
+7 Points Basic Stealth |
+3 |
+385 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Mine Clearance |
+0 |
+15 |
+Right Arm: |
+Mine Clearance |
+0 |
+15 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Mine Dispenser |
+Body |
+|
+2 |
+50 |
+|
+Magnetic Clamps |
+Body |
+|
+2 |
+30 |
+|
+Light Recoilless Rifle |
+RA |
+20 |
+2 |
+175 |
+|
+(with High-Explosive Ammo) |
+RA |
+|
+|
+|
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+1 |
+5 |
+|
+Laser Rifle |
+LA |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+10 |
+1,000 |
+|
+Slots & Mass Left: |
+|
+|
+0 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+599,650 C-Bills, Including Trooper Training Costs of 150,000 C-bills |
+Battle Value: |
+45 (135 for 3) |
+Cost per BV: |
+9,992 (without Trooper Training costs) |
+Weapon Value: |
+22 (Ratio=.49) |
+Mechanized: |
+Travels on 'Mechs, OmniMechs & Vehicles |
+Attacks: |
+Can perform Swarm and Leg attacks |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 2/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: xmec, car3 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/7/6/6,   Coverage: Full |
+|
+IR: +6,   ECM: +6,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: -2, Running: -4, Sprinting: -6 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +3,   DEX: -2,   RFL: -2 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Tigershark |
+0 |
+7/3/2006 |
+|
+Very impressive it suits House liao very well. |
+|

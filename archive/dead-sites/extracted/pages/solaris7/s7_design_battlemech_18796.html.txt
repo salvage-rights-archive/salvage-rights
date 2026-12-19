@@ -1,0 +1,97 @@
+SOURCE: http://www.solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18796
+WAYBACK CAPTURE: 20140113074207
+FILE: pages/solaris7/s7_design_battlemech_18796.html
+TITLE: Wolverine 2C
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18796
+FRIDAY, JANUARY 10, 2014
+83 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18796 ]
+Wolverine 2C
+Level: Custom Level 1 / 3085
+Era [Rules]: All Eras (non-canon) [Experimental Tech]
+Technology: Clan  Biped
+Tonnage: 55 Tons
+Designer: boomboom517
+Armory: Clan Vengeful Wolverine
+Faction Availability
+Wolverine 2C 1
+Mass: 55 tons
+Tech Base: Clan
+Chassis Config: Biped
+Rules Level: Experimental Tech
+Era: All Eras (non-canon)
+Tech Rating/Era Availability: F/X-X-F-A
+Production Year: 0
+Cost: 10,577,407 C-Bills
+Battle Value: 1,940
+Chassis: Unknown Standard
+Power Plant: Unknown 275 Fusion XL Engine
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: Unknown
+Jump Capacity: 150 meters
+Armor: Unknown Standard Armor
+Armament:
+1  ER Large Laser
+1  ER Medium Laser
+1  ATM-6
+1  LB 5-X AC
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard                      91 points                5.50
+Engine:             XL Fusion Engine             275                       8.00
+Walking MP: 5
+Running MP: 8
+Jumping MP: 5 Standard
+Jump Jet Locations: 1 CT, 2 LT, 2 RT                                   2.50
+Heat Sinks:         Double Heat Sink             10(20)                    0.00
+Gyro:               Standard                                               3.00
+Cockpit:            Standard                                               3.00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Armor:              Standard Armor               AV - 185                 12.00
+CASE Locations: LT                                                     0.00
+CASE II Locations: 1 LT                                                0.50
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     18           30
+Center Torso (rear)                  6
+L/R Torso     13           20
+L/R Torso (rear)                  6
+L/R Arm     9            18
+L/R Leg     13           26
+================================================================================
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER Large Laser                               RA        12        1         4.00
+LB 5-X AC                                    LA        1         4         7.00
+ATM-6                                        RT        4         3         3.50
+ER Medium Laser                              HD        5         1         1.00
+@LB 5-X (Cluster) (20)                       LT        -         1         1.00
+@LB 5-X (Slug) (20)                          LT        -         1         1.00
+@ATM-6 (10)                                  LT        -         1         1.00
+@ATM-6 (ER) (10)                             LT        -         1         1.00
+@ATM-6 (HE) (10)                             LT        -         1         1.00
+Free Critical Slots: 23
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      6    Points: 19
+5j         4       3       2       0      2     0   Structure:  3
+Special Abilities: CASEII, CASE, SRCH, ES, SEAL, SOA
+Fluff to come. Totem mech.
+User Reviews
+1/12/2014
+Breetai
+It reminds me of a Shadow Hawk more than anything else.
+1/10/2014
+boomboom517
+Hmm...MASC and maybe?
+1/10/2014
+Ice Hellion
+It lacks the proper spirit of the Wolverine.
+It has a lot of it but is lacking a little something.

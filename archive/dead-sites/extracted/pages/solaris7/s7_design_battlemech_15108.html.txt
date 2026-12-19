@@ -1,0 +1,444 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=15108
+WAYBACK CAPTURE: 20110513034638
+FILE: pages/solaris7/s7_design_battlemech_15108.html
+TITLE: General Havoc
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15108
+SATURDAY, MAY 07, 2011
+103 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15108 ]
+General Havoc
+Level: Custom Level 1 / 3057
+Era [Rules]: Clan Invasion [Era Specific]
+Technology: Clan  Biped
+Tonnage: 100 Tons
+Designer: godmoo
+Armory: Trans Universal Exports
+Faction Availability
+General Havoc
+The clan designers decided that after Tukayid, they needed an assault mech based on energy weapons that could stay in the field for long periods. General Havoc is the platform they came up with able to wage havoc on the battlefield as long as it armor lasts or until every enemy mech is gone. The mech can fire at nearly every level and has massive heat disapation abilities ensuring that the mech can level massive damage over and over firing nearly all her weapons again and again. Clan warriors are very keen on the abilties of the General and her protection is second to none. The designers tossed in 2 AMS systems to make sure that missle boats could not take it out in a lucky missle strike.
+Rules Level:
+|
+Era Specific
+|
+Technology Base:
+|
+Clan
+|
+Chassis Config:
+|
+Biped
+|
+Production Year:
+|
+3060
+|
+Extinct By:
+|
+Never
+|
+Chassis:
+|
+Hammerfest Xtra
+|
+Power Plant:
+|
+Clanstar Clan XL Fusion Engine
+|
+Cruising Speed:
+|
+43.0 km/h
+|
+Maximum Speed:
+|
+63.5 km/h
+|
+Jump Jets:
+|
+None
+|
+Jump Capacity:
+|
+0 meters
+|
+Armor:
+|
+UltraFighter Ferro Fiberous
+|
+Armament:
+|
+|
+1 ER Large Lasers
+|
+|
+3 Medium Pulse Lasers
+|
+|
+5 ER Medium Lasers
+|
+|
+3 ER Small Lasers
+|
+|
+2 AMS w/ 2 tons of ammo
+|
+|
+1 Large Pulse Laser
+|
+|
+Manufacturer:
+|
+Trans Universal Exports
+|
+Primary Factory:
+|
+Unkown
+|
+Communications System:
+|
+Nova Contacters
+|
+Targeting and Tracking System:
+Hotspot 5 W/ Angel ECM |
+Hyper Comm
+|
+|
+|
+Technology Base:
+|
+Mixed
+|
+|
+30.00 tons
+|
+Chassis Config:
+|
+Biped
+|
+Cost:
+|
+C-Bills
+|
+BV2:
+|
+|
+Tech Rating/Era Availability:
+|
+D/C-E-D
+|
+|
+|
+|
+|
+Equipment
+|
+|
+|
+Mass
+|
+Internal Structure:
+|
+Standard
+|
+|
+10.00
+|
+Engine:
+|
+400
+|
+XL Fusion Engine Clan Tech
+|
+26.25
+|
+Walking MP:
+|
+4
+|
+|
+|
+Running MP:
+|
+6
+|
+|
+|
+Jumping MP:
+|
+0
+|
+|
+|
+Heat Sinks:
+|
+25 - Double (16 in engine)
+|
+|
+15.00
+|
+Heat Sink Locations: 1 LL
+|
+|
+|
+|
+Gyro:
+|
+Standard
+|
+|
+4.00
+|
+Cockpit:
+|
+Standard
+|
+|
+3.00
+|
+Actuators: L: SH+UA R: SH+UA+RLA LLA
+RH +LH
+|
+|
+|
+|
+Armor:
+|
+307 points - Ferro Fiberous
+|
+|
+6.00
+|
+|
+|
+Internal
+|
+Armor
+|
+|
+|
+Structure
+|
+Factor
+|
+Head:
+|
+|
+3
+|
+9
+|
+Center Torso:
+|
+|
+31
+|
+47
+|
+Center Torso (rear):
+|
+|
+|
+15
+|
+R/L Torso:
+|
+|
+21
+|
+29
+|
+R/L Torso (rear):
+|
+|
+|
+13
+|
+R/L Arm:
+|
+|
+17
+|
+34
+|
+R/L Leg:
+|
+|
+21
+|
+42
+|
+Weapons and Ammo
+|
+Location
+|
+Heat
+|
+Criticals
+|
+Tonnage
+|
+1 Lrg Pulse Laser
+|
+LT
+|
+10
+|
+2
+|
+6.00
+|
+1 ER Large Laser
+|
+RA
+|
+12
+|
+1
+|
+4.00
+|
+2 ER Med Lasers
+|
+LA
+|
+5/10
+|
+2
+|
+2.00
+|
+1 ER Med Laser
+|
+LT
+|
+5
+|
+1
+|
+1.00
+|
+1 ER Med Laser
+|
+RT
+|
+5
+|
+1
+|
+1.00
+|
+1 ER Med Laser
+|
+RA
+|
+5
+|
+1
+|
+1.00
+|
+1 Med Pulse Laser
+|
+LA
+|
+4
+|
+1
+|
+2.00
+|
+1 Med Pulse Laser
+|
+RA
+|
+4
+|
+1
+|
+2.00
+|
+1 ER Small Laser
+|
+LT
+|
+2
+|
+1
+|
+.50
+|
+1 ER Small Laser
+|
+RT
+|
+2
+|
+1
+|
+.50
+|
+1 ER Small Laser
+|
+LA
+|
+2
+|
+1
+|
+.50
+|
+AMS
+|
+H
+|
+1
+|
+1
+|
+.50
+|
+AMS
+|
+RA
+|
+1
+|
+1
+|
+.50
+|
+AMS ammo w/ case
+|
+RT
+|
+0
+|
+2
+|
+2.00
+|
+1 Med Pulse Lasers
+|
+LT
+|
+4
+|
+1
+|
+2.00
+|
+General Havoc
+Level:Standard Level 1 / 3060
+Era [Rules]: 3060 +[Introductory]
+Technology: Clan Biped
+Tonnage: 100 Tons
+Designer:Godmoo
+Armory:Trans Universal
+General Havoc
+User Reviews
+5/8/2011
+Ice Hellion
+A pure energy boat but your selection of weapons seems a bit strange.
+Why did you go from big Lasers to the small ones, which it will probably never use (the Medium Pulse Lasers are good against the infantry, the Elementals and the vehicles)?
+Design Updated on 5/7/2011 1:13:15 AM
+Design Updated on 5/7/2011 1:10:55 AM

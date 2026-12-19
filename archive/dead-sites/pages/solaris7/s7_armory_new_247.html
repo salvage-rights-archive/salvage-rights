@@ -1,0 +1,857 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<HTML>
+<HEAD>
+<TITLE>Solaris7 Codiacs Hell Armory</TITLE>
+</HEAD>
+
+
+<meta NAME="description" CONTENT="Solaris7, The Gaming World: Information for Classic Battletech Communities">
+<meta NAME="keywords" CONTENT="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,clan,clans,federation,commonwealth,suns,
+lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,
+periphery,inner,sphere,merc,mercs,mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,myomer,castle,brian,fortress,cache,
+combat,first,lord,,timeline,exodus,breakthrough,consolidation,age,war,imperium,reunification,good,years,crisis,civil,succession,general,aleksandr,terra,
+precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,romano,duke,prince,hanse,victor,tukayyid,sun,tzu,possession,warlord,
+takashi,theodore,wardens,crusaders,dragoons,sharilar,mori,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game">
+<meta NAME="author" CONTENT="George 'Skyhigh' Blouin">
+<link REL="stylesheet" TYPE="text/css" HREF="/Includes/Solaris7.css">
+<script language="JavaScript">
+<!--
+/*HM_Loader.js
+* by Peter Belesis. v4.1 010821
+* Copyright (c) 2001 Peter Belesis. All Rights Reserved.
+*/
+
+   HM_DOM = (document.getElementById) ? true : false;
+   HM_NS4 = (document.layers) ? true : false;
+    HM_IE = (document.all) ? true : false;
+   HM_IE4 = HM_IE && !HM_DOM;
+   HM_Mac = (navigator.appVersion.indexOf("Mac") != -1);
+  HM_IE4M = HM_IE4 && HM_Mac;
+
+//4.1
+ HM_Opera = (navigator.userAgent.indexOf("Opera")!=-1);
+ HM_Konqueror = (navigator.userAgent.indexOf("Konqueror")!=-1);
+
+HM_IsMenu = !HM_Opera && !HM_Konqueror && !HM_IE4M && (HM_DOM || HM_NS4 || HM_IE4);
+
+HM_BrowserString = HM_NS4 ? "NS4" : HM_DOM ? "DOM" : "IE4";
+
+
+if(window.event + "" == "undefined") event = null;
+function HM_f_PopUp(){return false};
+function HM_f_PopDown(){return false};
+popUp = HM_f_PopUp;
+popDown = HM_f_PopDown;
+
+
+HM_GL_MenuWidth          = 200;
+HM_GL_FontFamily         = "Trebuchet MS,Arial";
+HM_GL_FontSize           = 10;
+HM_GL_FontBold           = false;
+HM_GL_FontItalic         = false;
+HM_GL_FontColor          = "#FFFFFF";
+HM_GL_FontColorOver      = "#000000";
+HM_GL_BGColor            = "#444444";
+HM_GL_BGColorOver        = "#D98200";
+HM_GL_ItemPadding        = 2;
+
+HM_GL_BorderWidth        = 1;
+HM_GL_BorderColor        = "#444444";
+HM_GL_BorderStyle        = "solid"; //"inset";
+HM_GL_SeparatorSize      = 1;
+HM_GL_SeparatorColor     = "#666666";
+
+HM_GL_ImageSrc = "/images/HM_Menus/HM_More_black_right.gif";
+HM_GL_ImageSrcLeft = "/images/HM_Menus/HM_More_black_left.gif";
+
+HM_GL_ImageSrcOver = "/images/HM_Menus/HM_More_white_right.gif";
+HM_GL_ImageSrcLeftOver = "/images/HM_Menus/HM_More_white_left.gif";
+
+HM_GL_ImageSize          = 5;
+HM_GL_ImageHorizSpace    = 5;
+HM_GL_ImageVertSpace     = 5;
+
+HM_GL_KeepHilite         = false;
+HM_GL_ClickStart         = true;
+HM_GL_ClickKill          = 0;
+HM_GL_ChildOverlap       = 0;
+HM_GL_ChildOffset        = 0;
+HM_GL_ChildPerCentOver   = null;
+HM_GL_TopSecondsVisible  = .2;
+HM_GL_ChildSecondsVisible = .2;
+HM_GL_StatusDisplayBuild = 0;
+HM_GL_StatusDisplayLink  = 1;
+HM_GL_UponDisplay        = null;
+HM_GL_UponHide           = null;
+
+//HM_GL_RightToLeft      = true;
+HM_GL_CreateTopOnly      = HM_NS4 ? true : false;
+HM_GL_ShowLinkCursor     = true;
+
+// the following function is included to illustrate the improved JS expression handling of
+// the left_position and top_position parameters
+// you may delete if you have no use for it
+
+function HM_f_CenterMenu(topmenuid) {
+	var MinimumPixelLeft = 0;
+	var TheMenu = HM_DOM ? document.getElementById(topmenuid) : HM_IE4 ? document.all(topmenuid) : eval("window." + topmenuid);
+	var TheMenuWidth = HM_DOM ? parseInt(TheMenu.style.width) : HM_IE4 ? TheMenu.style.pixelWidth : TheMenu.clip.width;
+	var TheWindowWidth = HM_IE ? document.body.clientWidth : window.innerWidth;
+	//return Math.max(parseInt((TheWindowWidth-TheMenuWidth) / 2),MinimumPixelLeft);
+	return parseInt(TheWindowWidth / 2 - 495 + 150);
+	//return Math.max(parseInt((TheWindowWidth/2-385) + 150),MinimumPixelLeft);
+}
+
+if(HM_IsMenu) {
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Arrays.js' TYPE='text/javascript'><\/SCR" + "IPT>");
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Script"+ HM_BrowserString +".js' TYPE='text/javascript'><\/SCR" + "IPT>");
+}
+
+//-->
+</script>
+<body background="/images/website/specback.gif" link="#00FF00" vlink="#33CC33" alink="#009900" text="#FFFFFF" bgcolor="#000000" marginheight="0" marginwidth="0" leftmargin="0" topmargin="0">
+<table border="0" cellpadding="0" cellspacing="0" width="990" align="center">
+  <tr>
+    <td colspan="2" align="center"><a HREF="/"><img SRC="/images/website/HeaderLeft5.gif" WIDTH="145" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderCenter.gif" WIDTH="480" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderRight5.gif" WIDTH="145" HEIGHT="100" BORDER="0"></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+	<table width="100%" BORDER="0" CELLPADDING="1" CELLSPACING="0" ALIGN="CENTER">
+    <form method="post" action="/Search.asp" id="form1" name="form1">
+      <tr>
+        <td><input TYPE="TEXT" NAME="SearchString" VALUE SIZE="15" STYLE="	WIDTH:100;
+						BACKGROUND:#444444;
+						BORDER-RIGHT:#222222 thin solid;
+						BORDER-LEFT:#222222 thin solid;
+						BORDER-TOP:#222222 thin solid;
+						BORDER-BOTTOM:#222222 thin solid;
+						FONT-FAMILY:Verdana;
+						HEIGHT:20px;
+						COLOR: #009900;">&nbsp;
+			<input TYPE="SUBMIT" VALUE="Go!" CLASS="Button" STYLE="	FONT-SIZE:8pt;
+						WIDTH:30px; 
+						HEIGHT:20px;" id="SUBMIT1" name="SUBMIT1"></td>
+      </tr>
+    </form>
+    </table>
+    <img border="0" src="/images/website/Nav-Top.gif" WIDTH="150" HEIGHT="25"><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu1',event)" onMouseOut="HM_f_PopDown('elMenu1')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Members.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu4',event)" onMouseOut="HM_f_PopDown('elMenu4')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Communications.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu6',event)" onMouseOut="HM_f_PopDown('elMenu6')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Armory.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu5',event)" onMouseOut="HM_f_PopDown('elMenu5')" onClick="return false">
+    <img border="0" src="/images/website/Nav-TechReadout.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu2',event)" onMouseOut="HM_f_PopDown('elMenu2')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Fiction.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu8',event)" onMouseOut="HM_f_PopDown('elMenu8')" onClick="return false">
+    <!--<a HREF="/Planets/PlanetList.asp">-->
+    <img border="0" src="/images/website/Nav-Planet.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu3',event)" onMouseOut="HM_f_PopDown('elMenu3')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Links.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Gallery/ImageList.asp">
+    <img border="0" src="/images/website/Nav-Gallery.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Files/Downloads/">
+    <img border="0" src="/images/website/Nav-Downloads.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/NewAdditions.asp">
+    <img border="0" src="/images/website/Nav-NewAdditions.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Projects/ProjectList.asp">
+    <img border="0" src="/images/website/Nav-Project.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu7',event)" onMouseOut="HM_f_PopDown('elMenu7')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Ladder.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <img border="0" src="/images/website/Nav-Bottom.gif" WIDTH="150" HEIGHT="25"><br>
+    
+    <br>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_new">
+	<input type="hidden" name="cmd" value="_xclick">
+	<input type="hidden" name="business" value="e-mail-removed">
+	<input type="hidden" name="no_note" value="1">
+	<input type="hidden" name="currency_code" value="USD">
+	<input type="hidden" name="tax" value="0">
+	<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but04.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">
+	</form>
+    <!--    <br>	<a HREF="http://www.fanpro.com" TARGET="_new"><img SRC="/images/Sites/fanprologosm.jpg" BORDER="0"></a>    <br>	<a HREF="http://www.battlecorps.com" TARGET="_new"><img SRC="/images/Sites/BattleCorps_Weblink.gif" BORDER="0"></a>	<br>	<a HREF="http://www.ironwindmetals.com" TARGET="_new"><img SRC="/images/Sites/IWM_Banner2.gif" BORDER="0"></a>-->
+    </td>
+    <td valign="top" align="left">
+    
+    <a NAME="TopOfPage"></a><br>
+
+<!--<body bgcolor="#808080" leftmargin="0" topmargin="0"><table border="0" cellpadding="2" cellspacing="0" width="100%">  <tr>    <td valign="top" width="150">      <table border="0" cellpadding="0" cellspacing="0">        <tr>          <td valign="top" colspan="2" align="center"><a HREF="/"><img border="0" src="/images/Website/S7_Logo10.jpg" width="152" height="152" BORDER="0"></a></td>        </tr>        <tr>          <td valign="top" width="150" align="center">			<br>			<a HREF onMouseOver="HM_f_PopUp('elMenu1',event)" onMouseOut="HM_f_PopDown('elMenu1')" onClick="return false">			<img border="0" src="/images/Website/btn_Access.jpg" width="145" height="27"></a><br>            <a HREF onMouseOver="HM_f_PopUp('elMenu4',event)" onMouseOut="HM_f_PopDown('elMenu4')" onClick="return false">            <img border="0" src="/images/Website/btn_Messaging.jpg" width="145" height="27"></a><br>            <a HREF onMouseOver="HM_f_PopUp('elMenu6',event)" onMouseOut="HM_f_PopDown('elMenu6')" onClick="return false">            <img border="0" src="/images/Website/btn_Armory.jpg" width="145" height="27"></a><br>            <a HREF onMouseOver="HM_f_PopUp('elMenu5',event)" onMouseOut="HM_f_PopDown('elMenu5')" onClick="return false">            <img border="0" src="/images/Website/btn_TRO.jpg" width="145" height="27"></a><br>            <a HREF onMouseOver="HM_f_PopUp('elMenu2',event)" onMouseOut="HM_f_PopDown('elMenu2')" onClick="return false">            <img border="0" src="/images/Website/btn_Fiction.jpg" width="145" height="27"></a><br>            <a HREF="/Planets/PlanetList.asp"><img border="0" src="/images/Website/btn_Planet.jpg" width="145" height="27"></a><br>            <a HREF onMouseOver="HM_f_PopUp('elMenu3',event)" onMouseOut="HM_f_PopDown('elMenu3')" onClick="return false">            <img border="0" src="/images/Website/btn_Links.jpg" width="145" height="27"></a><br>            <a HREF="/Gallery/ImageList.asp">            <img border="0" src="/images/Website/btn_Image.jpg" width="145" height="27"></a><br>			<a HREF="/Files/Downloads/">            <img border="0" src="/images/Website/btn_Download.jpg" width="145" height="27"></a><br>			<a HREF="/NewAdditions.asp">            <img border="0" src="/images/Website/btn_NewAdditions.jpg" width="145" height="27"></a><br>            <a HREF="/Projects/ProjectList.asp">            <img border="0" src="/images/Website/btn_PRojects.jpg" width="145" height="27"></a><br>			<br>			            <br>			<a HREF="http://www.fanpro.com" TARGET="_new"><img SRC="/images/Sites/fanprologosm.jpg" BORDER="0"></a>            <br>			<a HREF="http://www.battlecorps.com" TARGET="_new"><img SRC="/images/Sites/BattleCorps_Weblink.gif" BORDER="0"></a>			<br>			<a HREF="http://www.ironwindmetals.com" TARGET="_new"><img SRC="/images/Sites/IWM_Banner2.gif" BORDER="0"></a>          </td>        </tr>      </table>    </td>    <td VALIGN="TOP">    <img SRC="/images/Website/Topper.jpg" HEIGHT="30" WIDTH="620">        <a NAME="TopOfPage"></a><br>-->
+<br>
+<table border="1" cellpadding="2" cellspacing="0" width="800" bordercolorlight="#000000" bordercolordark="#333333">
+
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="Header">Codiacs Hell</TD>
+  </TR>
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="ColumnHeader">
+    <TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0 WIDTH=100%>
+      <TR>
+        <TD>
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Company President: </TD>
+		    <TD CLASS="ColumnHeader"><A HREF="/Members/MemberProfile.asp?ID=635">Codiac2600</A></TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Planetary Location: </TD>
+		    <TD CLASS="ColumnHeader"><A CLASS="NewsLink" HREF="../Planets/PlanetInfo.asp?ID=1965">Thorin</A></TD>
+		  </TR>
+		</TABLE></TD>
+		<TD VALIGN="TOP" WIDTH=50% ALIGN="RIGHT">
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Date Founded: </TD>
+		    <TD CLASS="ColumnHeader">3/23/2003</TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Last Update: </TD>
+		    <TD CLASS="ColumnHeader">4/9/2003</TD>
+		  </TR>
+		</TABLE></TD>
+	  </TR>
+	</TABLE></TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=2>
+    Codiacs Hell.....<BR><BR>    A place that brings all things great to the Battlemech world... It is the place where the Greatest BattleMechs ever designed are born. WIth the aid of technical genius and the creative painting skills of Codiac2600 himself; power, agility, and beauty are translated into the ultimate BattleMech man has seen in ages. Each scheme on the 'Mech itself has been hand crafted and painted by eye for each individual 'Mech!! Beware the years to come.... Codiacs Hell burns forever!!<BR>   If anyone would like to have me paint something for them let me know and I will see what i can do for you for a small fee of 10,000,000 C-Bills (10 US Dollars) not including the price of the 'Mech or shipping. The service will include priming, painting, adding specific detail, flocked hex base of your speficications (limited), and two coats of dull coat. Just email me at e-mail-removed</TD>
+  </TR>
+</TABLE>
+<BR>
+<br>
+<table border="1" cellpadding="2" cellspacing="0" width="800" bordercolorlight="#000000" bordercolordark="#333333">
+
+  <TR>
+    <TD COLSPAN=4 CLASS="Header">Miniature</TD>
+  </TR>
+
+  <TR>
+    <TD CLASS="ColumnHeader">Preview</TD>
+    <TD CLASS="ColumnHeader">Info</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">V</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">R</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=80"><IMG SRC="/Files/Members/635/Picture_071.jpg" 
+    HEIGHT="148" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=80">Guilford Viking</A> (Custom Miniature)<BR>
+    This is a custom scheme I made to honor my Highschool colors!!! This is one of my newest paint jobs and it turned out very well indeed!!</TD>
+    <TD NOWRAP ALIGN="CENTER">218</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=81"><IMG SRC="/Files/Members/635/Picture_032.jpg" 
+    HEIGHT="120" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=81">Ghost Bear Kodiak</A> (Custom Miniature)<BR>
+    This is an example of my custom Ghost Bear paint scheme. I think it turned out very well and it is the newest Mech that I have painted that I have a picture of!</TD>
+    <TD NOWRAP ALIGN="CENTER">224</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=82"><IMG SRC="/Files/Members/635/Picture_067.jpg" 
+    HEIGHT="133" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=82">Awesome Awesome</A> (Custom Miniature)<BR>
+    This again is another custom job I've done and painted this one by eye!! Hope you guys all like it!</TD>
+    <TD NOWRAP ALIGN="CENTER">277</TD>
+    <TD NOWRAP ALIGN="CENTER">2</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=83"><IMG SRC="/Files/Members/635/Picture_054.jpg" 
+    HEIGHT="113" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=83">Penetrator</A> (Custom Miniature)<BR>
+    Lyran Guards scheme!! Trying to make it look like Christifori's Penetrator!</TD>
+    <TD NOWRAP ALIGN="CENTER">188</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=84"><IMG SRC="/Files/Members/635/Picture_068.jpg" 
+    HEIGHT="125" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=84">Rifleman</A> (Custom Miniature)<BR>
+    I finished this one about two weeks ago, but didn't really finish it!! I added to it earlier today and it looks a lot better!! Hope you like it anyway!</TD>
+    <TD NOWRAP ALIGN="CENTER">224</TD>
+    <TD NOWRAP ALIGN="CENTER">2</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=85"><IMG SRC="/Files/Members/635/Dragon_Fire.jpg" 
+    HEIGHT="120" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=85">Dragon Fire</A> (DGR-3F Dragon Fire)<BR>
+    This is the Dragon fire I painted especially for the scenario I'm currently playing with my buds!! </TD>
+    <TD NOWRAP ALIGN="CENTER">187</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=86"><IMG SRC="/Files/Members/635/Picture_063.jpg" 
+    HEIGHT="86" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=86">Turkina</A> (Custom Miniature)<BR>
+    This is one of my favorite paint jobs and it's on one of my fav-o-rite mechs!!!</TD>
+    <TD NOWRAP ALIGN="CENTER">150</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=87"><IMG SRC="/Files/Members/635/Picture_070.jpg" 
+    HEIGHT="164" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=87">Yu Huang (spelling???)</A> (Custom Miniature)<BR>
+    THis is just another thrown together paint job for me!! I like the outcome and A lot of people have liked it for some reason????</TD>
+    <TD NOWRAP ALIGN="CENTER">192</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=88"><IMG SRC="/Files/Members/635/Picture_076.jpg" 
+    HEIGHT="142" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=88">Max Tech Zues-X</A> (Custom Miniature)<BR>
+    This is my make of the Zues-X from the cover of Max-tech!! I say it looks pretty darn close to the original!! Wouldn't you???</TD>
+    <TD NOWRAP ALIGN="CENTER">258</TD>
+    <TD NOWRAP ALIGN="CENTER">3</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=89"><IMG SRC="/Files/Members/635/Thor.jpg" 
+    HEIGHT="117" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=89">Thor</A> (Custom Miniature)<BR>
+    This thor was an eye-sore before I redid it!! Now you can all see the glory that is THOR!!</TD>
+    <TD NOWRAP ALIGN="CENTER">231</TD>
+    <TD NOWRAP ALIGN="CENTER">2</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=90"><IMG SRC="/Files/Members/635/Lynx.jpg" 
+    HEIGHT="122" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=90">Lynx</A> (LNX-9Q Lynx)<BR>
+    Here is the lynx that matches my dragonfire!!! Again, another mech in my scenario group!!!</TD>
+    <TD NOWRAP ALIGN="CENTER">140</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=91"><IMG SRC="/Files/Members/635/Shogun.jpg" 
+    HEIGHT="155" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=91">Shiney Shogun</A> (Custom Miniature)<BR>
+    I thought it would be fun to paint a mech with a shiney blue metal look!!! I enjoyed doing it and did it to my highlander as well, which I don't have a pic to post.</TD>
+    <TD NOWRAP ALIGN="CENTER">184</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=92"><IMG SRC="/Files/Members/635/Picture_074.jpg" 
+    HEIGHT="100" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=92">Shadow Cat</A> (Custom Miniature)<BR>
+    This is a shadow cat with my blue and whitish gray paint scheme!! Hope you like it as much as I do!!</TD>
+    <TD NOWRAP ALIGN="CENTER">273</TD>
+    <TD NOWRAP ALIGN="CENTER">2</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=129"><IMG SRC="/Files/Members/635/MVC-888S.JPG" 
+    HEIGHT="75" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=129">First Royal Guards RCT</A> (FNR-5  Fafnir)<BR>
+    This is my version of the First Royal Guards RCT scheme on a Fafnir. I'd say this is one of my best paint jobs, but I still didn't put any effort into it so sit back and enjoy while I start to paint some more this week!!!</TD>
+    <TD NOWRAP ALIGN="CENTER">253</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=130"><IMG SRC="/Files/Members/635/MVC-891S.JPG" 
+    HEIGHT="75" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=130">Same mech different angle</A> (FNR-5  Fafnir)<BR>
+    Here is a different angle of my Royal Guards RCT Fafnir!!</TD>
+    <TD NOWRAP ALIGN="CENTER">180</TD>
+    <TD NOWRAP ALIGN="CENTER">2</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=208"><IMG SRC="/Files/Members/635/Picture_001.jpg" 
+    HEIGHT="117" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=208">Behemoth</A> (Behemoth)<BR>
+    Here is a played and beaten Behemoth!!</TD>
+    <TD NOWRAP ALIGN="CENTER">121</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=209"><IMG SRC="/Files/Members/635/Picture_003.jpg" 
+    HEIGHT="161" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=209">Highlander IIC</A> (Highlander IIC)<BR>
+    Here is a custom paint scheme for one of my players!!</TD>
+    <TD NOWRAP ALIGN="CENTER">144</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=210"><IMG SRC="/Files/Members/635/Picture_005.jpg" 
+    HEIGHT="120" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=210">Nova Cat</A> (Nova Cat (Omni))<BR>
+    I really liked how this turned out... let me know what ya'll think!</TD>
+    <TD NOWRAP ALIGN="CENTER">111</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=211"><IMG SRC="/Files/Members/635/Picture_007.jpg" 
+    HEIGHT="141" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=211">Lyran Devestator</A> (DVS-2 Devastator)<BR>
+    My new Lyran scheme I tried!! Painted on May 28th!!!</TD>
+    <TD NOWRAP ALIGN="CENTER">116</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=212"><IMG SRC="/Files/Members/635/Picture_009.jpg" 
+    HEIGHT="148" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=212">Lyran Royal Guards RCT Atals</A> (Atlas)<BR>
+    Same scheme as the Fafnir, but on an Atlas... pretty sharp!!</TD>
+    <TD NOWRAP ALIGN="CENTER">111</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=213"><IMG SRC="/Files/Members/635/Picture_014.jpg" 
+    HEIGHT="114" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=213">Lyran Guards Bushwacher</A> (Bushwacker)<BR>
+    Here is my try at the Lyran Guards theme!</TD>
+    <TD NOWRAP ALIGN="CENTER">123</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=214"><IMG SRC="/Files/Members/635/Picture_016.jpg" 
+    HEIGHT="125" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=214">Lyran Guards Wolverine</A> (Wolverine)<BR>
+    Another great Lyran mech!!</TD>
+    <TD NOWRAP ALIGN="CENTER">129</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=215"><IMG SRC="/Files/Members/635/Picture_017.jpg" 
+    HEIGHT="151" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=215">Lyran Guards Falconer</A> (Falconer)<BR>
+    Yet another Lyran Guard scheme!!</TD>
+    <TD NOWRAP ALIGN="CENTER">134</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=216"><IMG SRC="/Files/Members/635/Picture_049.jpg" 
+    HEIGHT="129" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=216">Lonestar Battallion Helios</A> (Custom Miniature)<BR>
+    Lonestar Battallion scheme!</TD>
+    <TD NOWRAP ALIGN="CENTER">51</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=217"><IMG SRC="/Files/Members/635/Picture_021.jpg" 
+    HEIGHT="152" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=217">Davion Guards Griffin</A> (Griffin)<BR>
+    Davion Medium Guards</TD>
+    <TD NOWRAP ALIGN="CENTER">185</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=218"><IMG SRC="/Files/Members/635/Picture_006.jpg" 
+    HEIGHT="67" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=218">My work bench!!</A> (Custom Miniature)<BR>
+    This is what I am currently working as of May 30th!!! Check out my messy work!!</TD>
+    <TD NOWRAP ALIGN="CENTER">91</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=219"><IMG SRC="/Files/Members/635/Picture_022.jpg" 
+    HEIGHT="127" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=219">Salamander</A> (Custom Miniature)<BR>
+    My newly finished Salamander!</TD>
+    <TD NOWRAP ALIGN="CENTER">65</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=220"><IMG SRC="/Files/Members/635/Picture_023.jpg" 
+    HEIGHT="160" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=220">Kurita Charger</A> (Charger A1)<BR>
+    A kurita Charger!!!</TD>
+    <TD NOWRAP ALIGN="CENTER">113</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=221"><IMG SRC="/Files/Members/635/Picture_025.jpg" 
+    HEIGHT="140" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=221">Ghost Bear Gladiator</A> (Custom Miniature)<BR>
+    One of my many Ghost Bear schemes!</TD>
+    <TD NOWRAP ALIGN="CENTER">59</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=222"><IMG SRC="/Files/Members/635/Picture_027.jpg" 
+    HEIGHT="136" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=222">Ghost Bear Grizzly</A> (Grizzly)<BR>
+    Another Ghost Bear Mech!!!</TD>
+    <TD NOWRAP ALIGN="CENTER">113</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=223"><IMG SRC="/Files/Members/635/Picture_028.jpg" 
+    HEIGHT="118" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=223">Ghost Bear Arcas</A> (Arcas)<BR>
+    Yet another Ghost Bear Scheme!!</TD>
+    <TD NOWRAP ALIGN="CENTER">173</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=224"><IMG SRC="/Files/Members/635/Picture_038.jpg" 
+    HEIGHT="130" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=224">Night Gyr</A> (Custom Miniature)<BR>
+    A fun looking Night Gyr!</TD>
+    <TD NOWRAP ALIGN="CENTER">59</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=225"><IMG SRC="/Files/Members/635/Picture_040.jpg" 
+    HEIGHT="121" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=225">Savage Coyote</A> (Savage Coyote)<BR>
+    A fun looking Savage Coyote!!</TD>
+    <TD NOWRAP ALIGN="CENTER">136</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=226"><IMG SRC="/Files/Members/635/Picture_050.jpg" 
+    HEIGHT="143" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=226">Davion Assualt Guards Grand Crusader</A> (Grand  Crusader)<BR>
+    A nicely painted Davion Assualt Guard mech!</TD>
+    <TD NOWRAP ALIGN="CENTER">155</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=227"><IMG SRC="/Files/Members/635/Picture_052.jpg" 
+    HEIGHT="120" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=227">Lone Star Battallion Merlin</A> (MLN-1A Merlin)<BR>
+    A Lone Star Battallion Merlin!!</TD>
+    <TD NOWRAP ALIGN="CENTER">131</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=228"><IMG SRC="/Files/Members/635/Picture_053.jpg" 
+    HEIGHT="181" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=228">Big Red Cyclops</A> (Cyclops)<BR>
+    A nice red Cyclops!!</TD>
+    <TD NOWRAP ALIGN="CENTER">149</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=229"><IMG SRC="/Files/Members/635/Picture_033.jpg" 
+    HEIGHT="150" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=229">Hells Horses Iota Galaxy Highlander IIC</A> (Highlander IIC)<BR>
+    Hells Horses Iota Galaxy</TD>
+    <TD NOWRAP ALIGN="CENTER">220</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=230"><IMG SRC="/Files/Members/635/Picture_035.jpg" 
+    HEIGHT="123" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=230">Hells Horses Iota Galaxy Blood Asp</A> (Blood Asp)<BR>
+    Hells Horse Iota Galaxy</TD>
+    <TD NOWRAP ALIGN="CENTER">181</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=231"><IMG SRC="/Files/Members/635/Picture_041.jpg" 
+    HEIGHT="115" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=231">Jade Falcon Stooping Hawk</A> (Stooping Hawk (Omni))<BR>
+    Jade Falcon Scheme</TD>
+    <TD NOWRAP ALIGN="CENTER">172</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=232"><IMG SRC="/Files/Members/635/Picture_045.jpg" 
+    HEIGHT="134" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=232">Lone Star Battallion Black Jack</A> (Blackjack)<BR>
+    Lone Star Battallion scheme</TD>
+    <TD NOWRAP ALIGN="CENTER">141</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=233"><IMG SRC="/Files/Members/635/Picture_047.jpg" 
+    HEIGHT="92" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=233">Ninja-To</A> (Ninja-To)<BR>
+    A custom scheme I tried out</TD>
+    <TD NOWRAP ALIGN="CENTER">190</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=234"><IMG SRC="/Files/Members/635/Picture_048.jpg" 
+    HEIGHT="149" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=234">Men Shen</A> (Men Shen)<BR>
+    A happy Men Shen</TD>
+    <TD NOWRAP ALIGN="CENTER">155</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=235"><IMG SRC="/Files/Members/635/Picture_051.jpg" 
+    HEIGHT="174" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=235">Redfield Renegades Ostol</A> (Ostsol)<BR>
+    Redfield Renegades scheme</TD>
+    <TD NOWRAP ALIGN="CENTER">159</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=236"><IMG SRC="/Files/Members/635/Picture_055.jpg" 
+    HEIGHT="132" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=236">Clan Ghost Bear Crimson Langur</A> (Crimson Langur)<BR>
+    Clan Ghost Bear scheme... probably like my tenth one too!!</TD>
+    <TD NOWRAP ALIGN="CENTER">212</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=237"><IMG SRC="/Files/Members/635/Picture_059.jpg" 
+    HEIGHT="107" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=237">Reseen Warhammer!</A> (Warhammer)<BR>
+    A reseen mech oh my!</TD>
+    <TD NOWRAP ALIGN="CENTER">276</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=238"><IMG SRC="/Files/Members/635/Picture_060.jpg" 
+    HEIGHT="122" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=238">Reseen Marauder</A> (Marauder  (MAD-5L))<BR>
+    The new marauder in all its goodness!!! (thanks Mechnut for the mini too!!)</TD>
+    <TD NOWRAP ALIGN="CENTER">325</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=239"><IMG SRC="/Files/Members/635/Picture_061.jpg" 
+    HEIGHT="140" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=239">Reseen Crusader</A> (Crusader)<BR>
+    I really like the mini... just need to resculpt this thing so the head and hands are attached!!!! ;-)</TD>
+    <TD NOWRAP ALIGN="CENTER">215</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=240"><IMG SRC="/Files/Members/635/Picture_062.jpg" 
+    HEIGHT="108" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=240">Kell Hounds Chimera</A> (Custom Miniature)<BR>
+    My own version of the Kell Hounds scheme</TD>
+    <TD NOWRAP ALIGN="CENTER">82</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=241"><IMG SRC="/Files/Members/635/Picture_064.jpg" 
+    HEIGHT="130" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=241">Clan Ghost Bear Warhawk!</A> (Custom Miniature)<BR>
+    yet another Ghost Bear scheme.. must be a reason huh?</TD>
+    <TD NOWRAP ALIGN="CENTER">75</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=242"><IMG SRC="/Files/Members/635/Picture_065.jpg" 
+    HEIGHT="111" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=242">Clan Ghost Bear Vulture</A> (Custom Miniature)<BR>
+    I think I paint too many Ghost Bear mechs...</TD>
+    <TD NOWRAP ALIGN="CENTER">75</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=243"><IMG SRC="/Files/Members/635/Picture_066.jpg" 
+    HEIGHT="94" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=243">Reseen Goliath</A> (Goliath)<BR>
+    Another reseen mech and it's in the Redfield Renegades theme!</TD>
+    <TD NOWRAP ALIGN="CENTER">201</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=244"><IMG SRC="/Files/Members/635/Picture_069.jpg" 
+    HEIGHT="129" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=244">Reseen Phoenix Hawk</A> (Phoenix Hawk (PXH-4L))<BR>
+    ANother reseen mech and this time it's in my personal "Beat-to-Crap" scheme. Even added rust to some of the edges!!!</TD>
+    <TD NOWRAP ALIGN="CENTER">273</TD>
+    <TD NOWRAP ALIGN="CENTER">2</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=245"><IMG SRC="/Files/Members/635/Picture_072.jpg" 
+    HEIGHT="134" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=245">Reseen Kurita Thunderbolt</A> (Thunderbolt  (TDR-9M))<BR>
+    I've got a bunch of reseen mechs don't I? This one is in my custom Kurita scheme, just needs some decals...</TD>
+    <TD NOWRAP ALIGN="CENTER">282</TD>
+    <TD NOWRAP ALIGN="CENTER">1</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=246"><IMG SRC="/Files/Members/635/Picture_073.jpg" 
+    HEIGHT="59" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=246">Comstar Bishamon</A> (Bishamon)<BR>
+    A nice comstar Bishamon!! Made sure those lines where nice and clean too!!</TD>
+    <TD NOWRAP ALIGN="CENTER">234</TD>
+    <TD NOWRAP ALIGN="CENTER">2</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=247"><IMG SRC="/Files/Members/635/Picture_058.jpg" 
+    HEIGHT="128" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=247">Custom Mad Dog</A> (Custom Miniature)<BR>
+    I made this guy outta some crazy stuff and painted him in a winter white scheme. LOL!!! His pilot name is Saba, which is Egyptian for Tiger!!! LOL!!!</TD>
+    <TD NOWRAP ALIGN="CENTER">117</TD>
+    <TD NOWRAP ALIGN="CENTER">2</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=248"><IMG SRC="/Files/Members/635/Hexes.jpg" 
+    HEIGHT="243" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=248">Mechnut450's Hex Bases!!!</A> (Custom Miniature)<BR>
+    These are the greatest Hex Bases I've ever used in my life!!! All my newly painted mechs are fitted with his hex bases and hopefully you'll be using them soon!! Please find him on the classicbattletech.com forum and order them from him!!!</TD>
+    <TD NOWRAP ALIGN="CENTER">90</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=249"><IMG SRC="/Files/Members/635/Picture.jpg" 
+    HEIGHT="34" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=249">Scott Davis(Eclipz)</A> (Custom Miniature)<BR>
+    These are all the wonderfully painted mechs done by Pro Painter Scott Davis (Eclipz) that I own in my collection. I believe Scott is one of the best Pro Painters out there and is one heck of a guy to do business with. I've bought a few more mechs from him that aren't shown due to the fact that they were used as prizes for events I run as a Fanpro Commando. Please contact Scott if you like his work and get some done for yourself, you won't be dissapointed. 
+
+He's also the guy who taught me how to paint so I thank him everyday I talk with him for getting me where I'm at. </TD>
+    <TD NOWRAP ALIGN="CENTER">178</TD>
+    <TD NOWRAP ALIGN="CENTER">2</TD>
+  </TR>
+
+  <TR CLASS="MainRow" VALIGN="TOP">
+    <TD><A HREF="/Miniature/MiniatureInfo.asp?ID=327"><IMG SRC="/Files/Members/635/Rock-Tech_Banner_v2_copy.jpg" 
+    HEIGHT="16" WIDTH="100" BORDER=0></A></TD>
+    <TD WIDTH="400" NOWRAP VALIGN="TOP">
+    <A HREF="/Miniature/MiniatureInfo.asp?ID=327">Team Jager Bomb</A> (Custom Miniature)<BR>
+    The Team Jager Bomb Logo</TD>
+    <TD NOWRAP ALIGN="CENTER">86</TD>
+    <TD NOWRAP ALIGN="CENTER">0</TD>
+  </TR>
+
+</table>
+
+<BR>

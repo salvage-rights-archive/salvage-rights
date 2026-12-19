@@ -1,0 +1,147 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponlist.asp?rs_PagingMove=PageNum&PageNum=5&Action=Move&CompanyID=&Update=
+WAYBACK CAPTURE: 20001026210436
+FILE: pages/solaris7/s7_list_old-weapons-weaponlist-pagenum-5.html
+TITLE: Solaris7 list: old weapons weaponlist pagenum 5
+
+|
+|
+|
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+...
+|
+Next 20 >>
+|
+|
+Name |
+Heat |
+Damage |
+Type |
+Rating |
+Advanced Heavy Lasers |
+2-10 |
+6-16 |
+BattleMech |
+1 |
+Advanced Sensor Suite |
+0 |
+0 |
+BattleMech |
+3 |
+Advanced Sensor Suite |
+0 |
+* |
+BattleMech |
+|
+Air Rider |
+12 |
+24 |
+BattleMech |
+1 |
+Alexis Tracking System |
+4 |
+- |
+BattleMech |
+4 |
+ALLSOP computer interface |
+0 |
+0 |
+BattleMech |
+|
+Alpha XL Small Balisticka (Artillary) |
+5 |
+3 |
+BattleMech |
+1 |
+Ammo (LRM Reflex Warheads) |
+n/a |
+2/missile |
+BattleMech |
+|
+Ammo (MG Tandem Tipped) |
+0 |
+1internal |
+BattleMech |
+2 |
+Ammo (SRM Reflex Warheads) |
+n/a |
+4/missile |
+BattleMech |
+4 |
+Angel Shield Generator |
+3 |
+- |
+BattleMech |
+1 |
+Angel Shield Generator |
+3 |
+0 |
+BattleMech |
+1 |
+Annihilator class Autocannon |
+6 |
+2/shot |
+BattleMech |
+4 |
+Anti Naval Cannon |
+65 |
+500 |
+BattleMech |
+1 |
+Anti-Aircraft Missiles(4,8,12) |
+* |
+.5/Missile |
+BattleMech |
+4 |
+anti-heater |
+-4 |
+0 |
+BattleMech |
+1 |
+Anti-matter missle |
+25 |
+special |
+BattleMech |
+1 |
+Anti-Missile Laser Array |
+*1 |
+- |
+BattleMech |
+2 |
+Anti-munchkin device |
+0 |
+Kills munchkins |
+BattleMech |
+4 |
+Anti-Munchkinism |
+4 |
+********* |
+BattleMech |
+4 |
+|
+|
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+...
+|
+Next 20 >>
+|
+|
+|
+|

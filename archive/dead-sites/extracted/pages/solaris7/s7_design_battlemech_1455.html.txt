@@ -1,0 +1,452 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1455
+WAYBACK CAPTURE: 20050909054215
+FILE: pages/solaris7/s7_design_battlemech_1455.html
+TITLE: Ripper RI-2C
+
+Ripper - RI-2C : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1455
+TUESDAY, JULY 29, 2003
+UPDATE: 12/11/2004
+76 DOWNLOADS
+Ripper RI-2C |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+40 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+BMI (BattleMech Designer) File |
+Faction Availability |
+|
+ComStar |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+BATTLEROM IMAGE JULY 15, 3061 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 280 |
+8T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+7 MP |
+Run: |
+11 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+14 [28] |
+4T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Ferro-Fibrous |
+Tons |
+2 |
+6 |
+Head |
+3 |
+9 |
+Center Torso |
+12 |
+16/5 |
+L/R Torso |
+10 |
+12/4 |
+L/R Arm |
+6 |
+8 |
+L/R Leg |
+10 |
+15 |
+|
+Standard |
+Battle Value: |
+1156 |
+|
+C-Bill Cost: |
+7,288,214 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+LT |
+3 |
+7 |
+1 |
+ER PPC |
+RT |
+3 |
+7 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+|
+Totals |
+|
+15 |
+14 |
+2D |
+Battle Value: |
+1284 |
+|
+C-Bill Cost: |
+7,535,734 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+LT |
+2 |
+5 |
+1 |
+ER PPC |
+RT |
+3 |
+7 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+2 |
+Jump Jets |
+CT |
+2 |
+1 |
+|
+Totals |
+|
+17 |
+15 |
+2E |
+Battle Value: |
+1123 |
+|
+C-Bill Cost: |
+7,443,334 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LRM-20 |
+LT |
+5 |
+10 |
+1 |
+Artemis IV FCS |
+LT |
+1 |
+1 |
+3 |
+Ammo (LRM-20) 6 |
+RT |
+3 |
+3 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+1 |
+ER Medium Laser |
+RA |
+1 |
+1 |
+1 |
+ER Medium Laser |
+CT |
+1 |
+1 |
+|
+Totals |
+|
+13 |
+17.5 |
+2H |
+Battle Value: |
+1138 |
+|
+C-Bill Cost: |
+7,180,134 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+LT |
+2 |
+5 |
+1 |
+PPC |
+RT |
+3 |
+7 |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+|
+Totals |
+|
+11 |
+15 |
+2R |
+Battle Value: |
+1488 |
+|
+C-Bill Cost: |
+7,441,934 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Rotary AC/5 |
+RA |
+6 |
+10 |
+3 |
+Ammo (Rotary AC/5) 20 |
+LT |
+3 |
+3 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+2 |
+Jump Jets |
+CT |
+2 |
+1 |
+|
+Totals |
+|
+17 |
+17.5 |
+|
+Overview: |
+Overweight notice: The 2D only has 11 DHS, while 2E and 2R have 10 DHS. 2E and 2R have 0.5t more armor, 2H has 1t more, thus the overweight. (Since the variants have less heatsinks than the original. I know, I should've just added the variants with 10DHS first.)
+"This design is the epitome of our first design philosophy,
+based on an ancient poem;"
+-----
+"....and swiftness shall be my protection
+as my arrows fly unerringly on..."
+-----
+-"Is that what they told you? Heh, well, marketing division
+never ceases to surprise me with their gibberish.
+There was never such a poem. However, in the technical
+manuals we used to deliver with our hunter-killers, the first
+page was printed with this;
+'Keep your distance, your ass moving and your guns
+blazing, and you might, just might, live to see the next day,
+Mechjock.'
+Actually, we still print that, now that I think of it. Oh, and it
+wouldn't hurt to watch the heat. You can't fire both
+weapons all the time while running with this 'Mech."
+-Engineer Tirosov, CE Tukayyid factory floor, Dec 3064. |
+Configuration / Variants: |
+2D:
+Jump variant. One of the ER PPC's was replaced with an
+ER LL, and one DHS was removed.
+This allowed for six jumpjets.
+2E
+LRM variant. An LRM20 feeding on three tons ammo and
+controlled by an Artemis IV FCS is the main weapon here,
+while three ER MLs allow for a little medium-range
+firepower.
+2H:
+This variant sacrifices range for the ability to use both main
+weapons every turn. The waste heat of the regular PPC and
+an ER LL as well as a hot-running fusion engine is
+completely negated by 12 double heatsinks.
+To compensate for the PPC's minimum range, three ML's
+are mounted in the arms.
+This variant also has a ton more armor than the
+primary.
+Another variant would be to replace the ML's with
+jumpjets.
+2R:
+This is a ComGuard exclusive variant.
+A RAC/5 with 3 tons of ammo is the main weapon of this variant. Six jumpjets are also added, because the shorter range of this variant will bring the 2R in to more difficult positions.
+The armor shielding the autocannon is at a maximum. To allow for this, the left arm and rear armor is thinner than normal.
+One variant would be to remove the ERML or two jumpjets and add a ton of ammo. |
+Battle History: |
+-"...up on hill 215 with beta two. Fever, you take position
+on hill 209 with the infantry there. Prepare to break out
+and do flanking maneuvers."
+-"Roger that, Lieutenant."
+Hiro Abayama started his Ripper in a trot towards the
+designated hill. Nearing the crest, he slowed down as to
+not trample the LRM-infantry lying there.
+-"Uh, infantry on hill 209? Any place I can crouch
+down here?"
+A figure in a camouflage jacket waved his rifle to get
+Abayama's attention, then pointed towards a
+nearby spot.
+-"Many thanks."
+Abayama positioned his 'Mech - painted black, at the time
+being - in the thicket, only the body of the birdwalker
+showing, and dimmed his active sensors.
+His lance and a pair of light hovertanks had been directed
+here to reinforce two infantry companies that had set up
+an ambush on several hills overlooking a road.
+Abayama tightbeamed a lasercomm relay on the opposite
+hill.
+-"Any news on what we're up against?
+-"No word yet", was the infantry commander's
+response.
+-"We'll just wait and see then."
+-"Outlook four here... incoming vehicles... two Strikers...
+two 'Mechs in sight. Light ones. A Firestarter... and a
+Stinger."
+-"Roger that. Hold your fire until we can catch the big
+prize, people."
+After the recon element, two lances of medium 'Mechs
+came in to view.
+"Someone better take care of the recon group when we
+bear down on those 'Mechs", Abayama thought to
+himself.
+"Ah well, it's time again..." He flexed his fingers.
+When the column was in the midst of the hiding forces,
+radio silence was broken.
+"click-click-click."
+Abayama had already lined up his sights on a Vindicator.
+Blue lightning streaked towards the manwalker, and the
+ground between the hills erupted as weapons bore down
+on the column.
+Two of the medium 'Mechs began to jump up the hill
+where Abayama was crouching. Not feeling up for a
+close-range melee, he turned his 'Mech back and ran
+down the other side of the hill, then turned towards the
+road, intending to attack the column from behind.
+The infantryman was just about to load another
+missile into the portable launcher his mate was operating,
+when the Ripper loped down the hill.
+-"Hey... where's that 'Mech going!"
+He looked down the hill, where the two enemy 'Mechs, a
+Vindicator and a Dervish, were moving up the hill.
+-"Shit..."
+-"Load the damn launcher, man!"
+Nearing the road that the enemy column had travelled,
+just two minutes earlier, he quickly targeted one of the
+'Mechs heading up hill 209.
+Still running at full speed, he unleashed his two
+particle-projector cannons at one of the enemy
+'Mechs.
+-"Shit, aimed too high..."
+The mechwarrior, warned of an enemy lock by alarms
+going off in his Vindicator, quickly triggered his jumpjets,
+and
+jumped in to the path of the two bolts. They hit him square
+in the chest, throwing off the balance of the 'Mech and
+sending it crashing down in to the hill.
+-"Damn. About time I had some luck", Abayama thought.
+The 'Mech was slightly overheating, and he unselected
+one of his twin weapons, turning his sights on the other
+'Mech on the hill.
+Infantry missiles streaked through the air towards the
+standing 'Mech, and his sensors screamed as the Dervish
+turned on him and tried to get a target lock.
+|
+Deployment: |
+A few specimens are scattered around various ComGuard units. |
+|
+|
+|
+|
+|

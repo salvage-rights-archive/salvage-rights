@@ -1,0 +1,713 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<HTML>
+<HEAD>
+<TITLE>Solaris7 Leviathan Defence Industries Armory</TITLE>
+</HEAD>
+
+<meta NAME="description" CONTENT="Solaris7, The Gaming World: Information for Classic Battletech Communities">
+<meta NAME="keywords" CONTENT="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,clan,clans,federation,commonwealth,suns,
+lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,
+periphery,inner,sphere,merc,mercs,mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,myomer,castle,brian,fortress,cache,
+combat,first,lord,,timeline,exodus,breakthrough,consolidation,age,war,imperium,reunification,good,years,crisis,civil,succession,general,aleksandr,terra,
+precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,romano,duke,prince,hanse,victor,tukayyid,sun,tzu,possession,warlord,
+takashi,theodore,wardens,crusaders,dragoons,sharilar,mori,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game">
+<meta NAME="author" CONTENT="George 'Skyhigh' Blouin">
+<link REL="stylesheet" TYPE="text/css" HREF="/Includes/Solaris7.css">
+<script language="JavaScript">
+<!--
+/*HM_Loader.js
+* by Peter Belesis. v4.1 010821
+* Copyright (c) 2001 Peter Belesis. All Rights Reserved.
+*/
+
+   HM_DOM = (document.getElementById) ? true : false;
+   HM_NS4 = (document.layers) ? true : false;
+    HM_IE = (document.all) ? true : false;
+   HM_IE4 = HM_IE && !HM_DOM;
+   HM_Mac = (navigator.appVersion.indexOf("Mac") != -1);
+  HM_IE4M = HM_IE4 && HM_Mac;
+
+//4.1
+ HM_Opera = (navigator.userAgent.indexOf("Opera")!=-1);
+ HM_Konqueror = (navigator.userAgent.indexOf("Konqueror")!=-1);
+
+HM_IsMenu = !HM_Opera && !HM_Konqueror && !HM_IE4M && (HM_DOM || HM_NS4 || HM_IE4);
+
+HM_BrowserString = HM_NS4 ? "NS4" : HM_DOM ? "DOM" : "IE4";
+
+
+if(window.event + "" == "undefined") event = null;
+function HM_f_PopUp(){return false};
+function HM_f_PopDown(){return false};
+popUp = HM_f_PopUp;
+popDown = HM_f_PopDown;
+
+
+HM_GL_MenuWidth          = 200;
+HM_GL_FontFamily         = "Trebuchet MS,Arial";
+HM_GL_FontSize           = 10;
+HM_GL_FontBold           = false;
+HM_GL_FontItalic         = false;
+HM_GL_FontColor          = "#FFFFFF";
+HM_GL_FontColorOver      = "#000000";
+HM_GL_BGColor            = "#444444";
+HM_GL_BGColorOver        = "#D98200";
+HM_GL_ItemPadding        = 2;
+
+HM_GL_BorderWidth        = 1;
+HM_GL_BorderColor        = "#444444";
+HM_GL_BorderStyle        = "solid"; //"inset";
+HM_GL_SeparatorSize      = 1;
+HM_GL_SeparatorColor     = "#666666";
+
+HM_GL_ImageSrc = "/images/HM_Menus/HM_More_black_right.gif";
+HM_GL_ImageSrcLeft = "/images/HM_Menus/HM_More_black_left.gif";
+
+HM_GL_ImageSrcOver = "/images/HM_Menus/HM_More_white_right.gif";
+HM_GL_ImageSrcLeftOver = "/images/HM_Menus/HM_More_white_left.gif";
+
+HM_GL_ImageSize          = 5;
+HM_GL_ImageHorizSpace    = 5;
+HM_GL_ImageVertSpace     = 5;
+
+HM_GL_KeepHilite         = false;
+HM_GL_ClickStart         = true;
+HM_GL_ClickKill          = 0;
+HM_GL_ChildOverlap       = 0;
+HM_GL_ChildOffset        = 0;
+HM_GL_ChildPerCentOver   = null;
+HM_GL_TopSecondsVisible  = .2;
+HM_GL_ChildSecondsVisible = .2;
+HM_GL_StatusDisplayBuild = 0;
+HM_GL_StatusDisplayLink  = 1;
+HM_GL_UponDisplay        = null;
+HM_GL_UponHide           = null;
+
+//HM_GL_RightToLeft      = true;
+HM_GL_CreateTopOnly      = HM_NS4 ? true : false;
+HM_GL_ShowLinkCursor     = true;
+
+// the following function is included to illustrate the improved JS expression handling of
+// the left_position and top_position parameters
+// you may delete if you have no use for it
+
+function HM_f_CenterMenu(topmenuid) {
+	var MinimumPixelLeft = 0;
+	var TheMenu = HM_DOM ? document.getElementById(topmenuid) : HM_IE4 ? document.all(topmenuid) : eval("window." + topmenuid);
+	var TheMenuWidth = HM_DOM ? parseInt(TheMenu.style.width) : HM_IE4 ? TheMenu.style.pixelWidth : TheMenu.clip.width;
+	var TheWindowWidth = HM_IE ? document.body.clientWidth : window.innerWidth;
+	//return Math.max(parseInt((TheWindowWidth-TheMenuWidth) / 2),MinimumPixelLeft);
+	return parseInt(TheWindowWidth / 2 - 495 + 150);
+	//return Math.max(parseInt((TheWindowWidth/2-385) + 150),MinimumPixelLeft);
+}
+
+if(HM_IsMenu) {
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Arrays.js' TYPE='text/javascript'><\/SCR" + "IPT>");
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Script"+ HM_BrowserString +".js' TYPE='text/javascript'><\/SCR" + "IPT>");
+}
+
+//-->
+</script>
+<body background="/images/website/specback.gif" link="#00FF00" vlink="#33CC33" alink="#009900" text="#FFFFFF" bgcolor="#000000" marginheight="0" marginwidth="0" leftmargin="0" topmargin="0">
+<table border="0" cellpadding="0" cellspacing="0" width="990" align="center">
+  <tr>
+    <td colspan="2" align="center"><a HREF="/"><img SRC="/images/website/HeaderLeft4.gif" WIDTH="145" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderCenter.gif" WIDTH="480" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderRight4.gif" WIDTH="145" HEIGHT="100" BORDER="0"></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+	<table width="100%" BORDER="0" CELLPADDING="1" CELLSPACING="0" ALIGN="CENTER">
+    <form method="post" action="/Search.asp" id="form1" name="form1">
+      <tr>
+        <td><input TYPE="TEXT" NAME="SearchString" VALUE SIZE="15" STYLE="	WIDTH:100;
+						BACKGROUND:#444444;
+						BORDER-RIGHT:#222222 thin solid;
+						BORDER-LEFT:#222222 thin solid;
+						BORDER-TOP:#222222 thin solid;
+						BORDER-BOTTOM:#222222 thin solid;
+						FONT-FAMILY:Verdana;
+						HEIGHT:20px;
+						COLOR: #009900;">&nbsp;
+			<input TYPE="SUBMIT" VALUE="Go!" CLASS="Button" STYLE="	FONT-SIZE:8pt;
+						WIDTH:30px; 
+						HEIGHT:20px;" id="SUBMIT1" name="SUBMIT1"></td>
+      </tr>
+    </form>
+    </table>
+    <img border="0" src="/images/website/Nav-Top.gif" WIDTH="150" HEIGHT="25"><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu1',event)" onMouseOut="HM_f_PopDown('elMenu1')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Members.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu4',event)" onMouseOut="HM_f_PopDown('elMenu4')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Communications.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu6',event)" onMouseOut="HM_f_PopDown('elMenu6')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Armory.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu5',event)" onMouseOut="HM_f_PopDown('elMenu5')" onClick="return false">
+    <img border="0" src="/images/website/Nav-TechReadout.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu2',event)" onMouseOut="HM_f_PopDown('elMenu2')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Fiction.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu8',event)" onMouseOut="HM_f_PopDown('elMenu8')" onClick="return false">
+    <!--<a HREF="/Planets/PlanetList.asp">-->
+    <img border="0" src="/images/website/Nav-Planet.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu3',event)" onMouseOut="HM_f_PopDown('elMenu3')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Links.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Gallery/ImageList.asp">
+    <img border="0" src="/images/website/Nav-Gallery.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Files/Downloads/">
+    <img border="0" src="/images/website/Nav-Downloads.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/NewAdditions.asp">
+    <img border="0" src="/images/website/Nav-NewAdditions.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Projects/ProjectList.asp">
+    <img border="0" src="/images/website/Nav-Project.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu7',event)" onMouseOut="HM_f_PopDown('elMenu7')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Ladder.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <img border="0" src="/images/website/Nav-Bottom.gif" WIDTH="150" HEIGHT="25"><br>
+    
+    <br>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_new">	<input type="hidden" name="cmd" value="_xclick">	<input type="hidden" name="business" value="e-mail-removed">	<input type="hidden" name="no_note" value="1">	<input type="hidden" name="currency_code" value="USD">	<input type="hidden" name="tax" value="0">	<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but04.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">	</form>
+    <br>
+    <a href="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/CBT.gif" border=0></a>
+	<br><br>
+    <A HREF="http://www.battlecorps.com" target="_new"><img src="/Images/Sites/Battlecorps.gif" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/b_fix_fanpro.png" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/cbt20.gif" border=0></a>
+    </td>
+    <td valign="top" align="left">
+    
+    <a NAME="TopOfPage"></a><br>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="Header">Leviathan Defence Industries</TD>
+  </TR>
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="ColumnHeader">
+    <TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0 WIDTH=100%>
+      <TR>
+        <TD>
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Company President: </TD>
+		    <TD CLASS="ColumnHeader"><A HREF="/Members/MemberProfile.asp?ID=525">User V.M.</A></TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Planetary Location: </TD>
+		    <TD CLASS="ColumnHeader"><A CLASS="NewsLink" HREF="../Planets/PlanetInfo.asp?ID=1">A Place</A></TD>
+		  </TR>
+		</TABLE></TD>
+		<TD VALIGN="TOP" WIDTH=50% ALIGN="RIGHT">
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Date Founded: </TD>
+		    <TD CLASS="ColumnHeader">1/23/2004</TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Last Update: </TD>
+		    <TD CLASS="ColumnHeader">7/29/2004</TD>
+		  </TR>
+		</TABLE></TD>
+	  </TR>
+	</TABLE></TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=2>
+    <html>
+
+<head>
+<meta HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=windows-1252">
+<meta NAME="GENERATOR" CONTENT="Microsoft FrontPage 3.0">
+<title>Leviathan Defence Industries</title>
+</head>
+
+<body>
+<b><font FACE="Arial" SIZE="4">
+
+<h1 ALIGN="CENTER"></font><font FACE="Arial" size="6"><font color="#0000FF">Leviathan
+Defence Industries</font></h1>
+</font></b>
+
+<p ALIGN="CENTER"><img src="http://www.solaris7.com/Files/Members/525/double%2520headed%2520eagle%2520displayed.gif"
+width="141" height="138" alt="double%20headed%20eagle%20displayed.gif (4458 bytes)"></p>
+
+<h4 ALIGN="CENTER"><font color="#0000FF">Strenth in Unity</font></h4>
+
+<hr>
+<font FACE="Arial">
+
+<p>&nbsp;</p>
+</font>
+
+<table border="0" width="100%" height="516">
+  <tr>
+    <td width="62%" rowspan="2" height="512">&nbsp;<h3 align="center"><font FACE="Arial">History</font></h3>
+    <font SIZE="2"><p>The Planet Leviathan was colonised during the expansion of the Star
+    League. A jump was miscalculated and caused the colony ship to appear in uncharted space.
+    It was during this miss-jump that the drive core failed and was destroyed. Unable to go
+    forward or return for help the colonists looked for a world capable of supporting life.
+    The resulting planet they discovered was larger then Terra. It was during the early years
+    that the planet was nicknamed &#145;Leviathan&#146; and as such the name stuck.</p>
+    <p>As part of setting up the colony, everything useable was stripped from the orbiting
+    Jumpship and was used to help found the colony. The stricken Jumpship&#146;s emergency
+    beacon was activated with the hope that someone would pick up the signal one day.</p>
+    <p>With most equipment needed to build a new world in their hands the people of Leviathan
+    soon forgot about been rescued and began to build their lives on the planet. With limited
+    production means the high level of Star League technology fell into disrepair and the
+    ability to produce things like the fusion reactors soon passed and other power means had
+    to be found. Thankfully they had taken some of the knowledge of the Star League with them,
+    and due to the plentiful resources the colony experienced growth and thrived for the next
+    few 100 years.</p>
+    <p>&nbsp;</p>
+    </font><font FACE="Arial"><h3 align="center">Military</h3>
+    </font><font SIZE="2"><p>As with most Star League colonies a small detachment of military
+    personal accompanied the expedition. As the colony grew the military also grew. However to
+    accommodate the increase in weapons and equipment a few &#145;home grown&#146; military
+    industries evolved.</p>
+    <p>The military might at this point consisted of tanks and other vehicles powered by IC
+    engines. The ability to manufacture advanced weapons such as Lasers was impossible due to
+    the fact that weapon grade crystals couldn&#146;t be found. As a result high calibre
+    ballistic weapons soon became the norm for the defence of Leviathan.</font></td>
+    <td width="38%" height="251"><p align="center"><img src="http://www.solaris7.com/Files/Members/525/CameronStarSM[1].jpg" width="214" height="177"
+    alt="CameronStarSM[1].jpg (3693 bytes)"></td>
+  </tr>
+  <tr>
+    <td width="38%" height="257"></td>
+  </tr>
+</table>
+<font SIZE="2">
+
+<p>&nbsp;</p>
+</font>
+
+<table border="0" width="100%" height="693">
+  <tr>
+    <td width="32%" height="256"><img src="http://www.solaris7.com/Files/Members/525/scout.gif" width="279" height="223"
+    alt="scout.gif (18091 bytes)"></td>
+    <td width="68%" rowspan="2" height="689"><font FACE="Arial">&nbsp;<h3 align="center">Explorer
+    Corps Contact.</h3>
+    </font><font SIZE="2"><p>During the last 20 years the world of Leviathan has undergone
+    massive change. It was during the summer period on Leviathan that contact was made with a
+    vessel. This vessel was belonged to the Explorer Corps of Comstar, which was going about
+    the usual business of charting the region of space known as the Periphery when it
+    discovered the remains of the old Jumpship. As per normal Comstar rules they tried not to
+    interfere with the running of the planet. They did however help to update their medical
+    knowledge and other minor things.</p>
+    <p>They also warned the Planet&#146;s government about the Pirates that they had
+    encountered. It was this last statement that prompted a complete overhaul of the Leviathan
+    Military. Money was spent on researching new weapons and a few new discoveries where made.
+    The major ones included missiles of varying size, ability and damage.</p>
+    <p>However it wasn&#146;t until a retied Army Major, Vincent McKnight founded the company
+    called Leviathan Defence Industries that the world of Leviathan changed. The Major during
+    his military days had access to some of the old Star League files and hidden away in them
+    was the design for a new kind of weapon: the Battlemech. Knowing that they couldn&#146;t
+    build the fusion engine to make it work, they set about building the &#145;mech with the
+    best engineers that Leviathan had.</p>
+    <p>Lacking the sophisticated manufacturing techniques of the Star League the &#145;Mechs
+    lacked many of the features that today&#146;s mechwarrior would consider mandatory. The
+    cockpit of the Mech&#146;s lack the sophistication and safety of the correct cockpit,
+    while lighter the cockpit doesn&#146;t offer the pilot the same safety as the real one.</p>
+    <p>The other is the lack of fusion power. Though the IC engine provides the power to
+    drive the Mech, its weighs more and lacks any of the cooling inbuilt with the fusion power
+    plant.</p>
+    <p>The construction process of the the internal structure for each mech also suffers from
+    its fair share of problems. Though the composite used to make the internal structure is
+    strong and able to support the mech. It is extremely fragile and can't take much damage
+    without giving out completely. This was discovered during the initial shipment to the
+    Leviathan defence force.&nbsp; However after several military investigations the process
+    was cleared and the Freedom was put into full production and the flaw was covered up.</p>
+    <p>&nbsp;</p>
+    </font><font FACE="Arial"><h3 align="center">Pirate Attack.</h3>
+    </font><font SIZE="2"><p>It was 10 years after the Explorer Corps contact that the first
+    pirate raids started on Leviathan. Though the military performed well and managed to drive
+    the pirate&#146;s off, the tanks of the Leviathan army where in ruins. Unable to attack on
+    equal footing as the Pirate Battlemechs, the tank companies where shattered. 3 Months
+    later, following a 4 year period of secrecy, Leviathan Defence Industries unveiled their
+    first Battlemech, the Freedom FRM-3I. </p>
+    <p>The Freedom FRM-3I was hailed as the saviour of the Leviathan planet. Though only
+    weighing in at 30 tons, the &#145;homegrown&#146; Mech was the start of something big for
+    the military. Sweeping changes where made and soon the production lines churned them out
+    at an incredible rate. Military schools teaching Battlemech piloting soon opened and the
+    tactics of the Leviathan Military changed.</p>
+    <p>It was less then a year later that the Freedom engaged and destroyed a small pirate
+    Mech force. Though at a disadvantage the mechwarriors of the Freedom&#146;s out performed
+    the pirates thanks to better training and local knowledge. The success of the Freedom
+    ensured that Leviathan Defence Industries future was safe and also made the Major a very
+    rich man.</font></td>
+  </tr>
+  <tr>
+    <td width="32%" height="429"></td>
+  </tr>
+</table>
+<font SIZE="2">
+
+<p>&nbsp;</p>
+</font>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="74%"><font FACE="Arial"><h3 align="center">Current Day.</h3>
+    </font><font SIZE="2"><p>Though the Freedom has been replaced by larger Mechs, (it now
+    fills the role of scout and recon) the Major funded more research into Battlemech
+    technology and some improvements have been made. The production lines have been increased
+    and as such larger chassis's can be produced. Also thanks to a break through in heat sink
+    technology, the ability to produce more efficient heat sinks is under way. However it
+    looks like they will only be used on the new assault chassis for the moment.</font></td>
+    <td width="26%"></td>
+  </tr>
+</table>
+
+<p>&nbsp;</p>
+
+<table border="0" width="100%">
+  <tr>
+    <td width="56%" rowspan="2"><font SIZE="2">&nbsp;<h4 align="center">Battlechmech&nbsp;
+    Industries Of Leviathan.</h4>
+    <h5><strong>Leviathan Defence Industries (LDI).</strong></h5>
+    <p>Leviathan Defence is the sole manufacturer of Battlemechs on Leviathan.&nbsp; They
+    produce the chassis's, armour and overall design of the battlemechs used by the military
+    of Leviathan.&nbsp; The production of battlemechs has been stepped up and the lines which
+    can produced mechs, have been increased in number and have been known to run all day and
+    night.&nbsp; The newest design to be accepted into the military is the Defiant.&nbsp; A
+    massive 80 ton monster, the Defiant is the pinicale of Leviathan technology, compareable
+    to many Inner Sphere heavy battlemechs.&nbsp; The Defiant is expected to be used by the elite
+    units in the defence of Leviathan.&nbsp; However the Major has now turned his attention
+    to producing the largest battlemech capable, a 100ton mech which he hopes will ensure the
+    safety of his home world.</p>
+    <h5><strong>Leviathan Integrated Weapons (LIW).</strong></h5>
+    <p>LIW is the main contractor suppling the main weapons to LDI.&nbsp; The 37mm Mk 22 and
+    the 50mm Mk 88 autocannons.&nbsp; Currently the R&amp;D section is trying to redesign the
+    massive 75mm autocannon used on the Monolith Battletank, for use on Maj. McKnights massive
+    100ton battlemech.&nbsp; LIW also provide the 20mm machine guns used on all of the LDI
+    battlemechs.</font></td>
+    <td width="44%"><p align="center"><img src="http://www.solaris7.com/Files/Members/525//ballistic1.gif" width="102"
+    height="80" alt="ballistic1.gif (5530 bytes)"></td>
+  </tr>
+  <tr>
+    <td width="44%"><p align="center"><img src="http://www.solaris7.com/Files/Members/525/ballistic2.gif" width="182"
+    height="80" alt="ballistic2.gif (8149 bytes)"></td>
+  </tr>
+</table>
+<font SIZE="2">
+
+<table border="0" width="100%">
+  <tr>
+    <td width="27%"><p align="center"><img src="http://www.solaris7.com/Files/Members/525/missile1.gif" width="111"
+    height="80" alt="missile1.gif (7622 bytes)"></p>
+    <p align="center"><img src="http://www.solaris7.com/Files/Members/525/missile2.gif" width="98" height="80"
+    alt="missile2.gif (7876 bytes)"></td>
+    <td width="73%" rowspan="2">&nbsp;<h5>Maverick Missile Systems (MMS).</h5>
+    <p>MMS is the supplier of all missile weapons used on the Leviathan Battlemechs. &nbsp;
+    Their top selling missile system is the 2.75&quot; Typhoon missile pod.&nbsp; This weapon
+    system fires 10 2.75&quot; Missiles however it is a one-shot weapon. &nbsp; Following a
+    break through, MMS is now currently designing multiple shot missile systems.&nbsp; Using
+    the feed mechanism on the 37mm Mk22 cannon as a starting point, the people at MMS have
+    started to produce missile systems equivalent to Inner Sphere SRM and LRM launchers.</p>
+    <h5>Detrioit-Cummins.</h5>
+    <p>Detriot-Cummins is a company that can draw its history from the old company based on
+    Terra.&nbsp; They are the main manufacturer of engines on Leviathan.&nbsp; They mainly
+    produce engines for the mining sector, but have started to divert money to researching
+    better engine technology for the battlemechs of LDI.&nbsp; They have just started
+    manufacturing a massive 23 ton engine for the Defiant range of battlemechs, and are
+    looking at increasing this to power the 100ton monster for Maj. McKnight.</p>
+    <h5>Holotek.</h5>
+    <p>Holotek was a company that started out producing civilian radios and electrical
+    equipment.&nbsp; It was't until that they won a small military contract to provide
+    communication systems for the Tank Corps that they grew.&nbsp; Reinvesting money into
+    research, Holotek soon was the premier communication and targeting equipment manufacturer
+    for Leviathan.&nbsp; It was this successful history that allowed them to design and
+    produce the electronics used on the Leviathan Battlemechs.</td>
+  </tr>
+  <tr>
+    <td width="27%"><p align="center"><img src="http://www.solaris7.com/Files/Members/525/missilesys1.gif" width="110"
+    height="80" alt="missilesys1.gif (8193 bytes)" align="absbottom"></td>
+  </tr>
+</table>
+</font>
+
+<hr>
+<h3 align="center"><font color="#0000FF">Explorer Corp Update : 3071</font></h3>
+
+<p>During our order's absence the world of Leviathan has under gone massive military
+change.&nbsp; Once ruled by battletanks the world is now protected by IC Engine powered
+battlemechs of capable design.&nbsp; Our own blessed order has witnessed the capablitites
+of these mechs first hand during a pirate attack upon the world.&nbsp; Though lacking
+energy capable weapons these &quot;back world&quot; battlemechs proved equal to the task
+and smashed the force.&nbsp; </p>
+
+<p>With our advanced communication equipment, we where able to monitor their communcation
+systems and have made some new discoveries about the military industries on the planet
+Leviathan.</p>
+
+<h5>Battlemech Production:</h5>
+
+<p>A New battlemech facility has been opened on a continenet called Wyldcott.&nbsp; This
+manufacturing plant seems to be new and producing a new class of battlemech.&nbsp; From
+intercepted comms, it appears to be a faster 'mech compareable to our own Wolverines and
+Shadowhawks not only in speed but also in firepower.&nbsp; It seems the research on the
+planet has discovered a new alloy for making ballistic weapons.</p>
+
+<h5>Weapon Systems and Battlemech Technology:</h5>
+
+<p>A few other intercepted communiques make reference to a few other new technologies
+making an appearance in the testing grounds on Wyldcott.&nbsp; The first is a kind of jump
+booster system.&nbsp; An analogy would be the &quot;po-go stick&quot; from ancient terra.
+&nbsp; Using what appears to be a high tensile alloy, a &quot;spring&quot; is attached to
+the legs of the battlemech and when released the force is enough to launch the mech into
+the air.&nbsp; Our order shall keep watch on the development of this system.</p>
+
+<p>A new company seems to have made a new alloy for the manufacture of ballistic weapons.
+&nbsp; Though it seems the range suffers due to the lightness of the ammunition used, it
+seems to becoming a standard weapon on light weight battlemechs.&nbsp; Our order has made
+reference to it as being similar in design to the N.A.I.S light autocannon project, again
+we shall monitor this development.</p>
+
+<p>Another startling development is the use of a mining laser on battlemechs.&nbsp; Using
+a chemical cocktail as the fuel source, the reaction between the chemicals produces a
+laser beam capable of damaging battlemech grade armour.&nbsp; This new weapon is under
+tight security and our order failed in obtaining further details.</p>
+
+<p>Before our ship left the system, another communique was intercepted about several new
+battlemechs to be built at the Wyldcott plant.&nbsp; Though lacking in design details, we
+have left a drone to further monitor the people of Leviathan.&nbsp; The planets future
+looks to be secure with the new technologies being discovered by the highly resourceful
+people of Leviathan.</p>
+
+<p>&nbsp;</p>
+
+<hr>
+
+<h4>Leviathan Battlemech Flaws.</h4>
+<font SIZE="2">
+
+<ol>
+  <li><font SIZE="2">All mechs use ICE engines</font></li>
+  <li><font SIZE="2">All mechs can only use ballistic or missile weapons</font></li>
+  <li><font SIZE="2">Can only mount small cockpits</font></li>
+  <li><font SIZE="2">All mechs use composite internal structure</font></li>
+</ol>
+</font>
+</body>
+</html>
+</TD>
+  </TR>
+</TABLE>
+<BR>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=6 CLASS="Header">BattleMechs</TD>
+  </TR>
+
+  <TR>
+    <TD CLASS="ColumnHeader">BattleMech Name</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Tonnage</TD>
+    <TD CLASS="ColumnHeader">Technology</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Level</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">TRO</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rvw</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1704');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1704')">
+    Freedom-FRM-3I</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>30</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1708');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1708')">
+    Sovereignty-SVT-J-44</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>30</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1700');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1700')">
+    Sovereignty-SVT-32</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>30</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1701');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1701')">
+    Liberty-LTY-23</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>40</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1707');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1707')">
+    Independence-IDE-5R</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>50</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1702');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1702')">
+    Intrepid-IPD-22</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>50</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1706');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1706')">
+    Resolve-RLV-1B</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>60</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2127');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2127')">
+    Victory-VTY-12</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>75</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+    <TD ALIGN="CENTER" NOWRAP>3060</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1705');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1705')">
+    Defiant-DF-ICE-1</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>80</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1703');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1703')">
+    Constitution-CIT-4R</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>90</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+</table>
+
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD CLASS="Header" COLSPAN=4>User Reviews</TD>
+  </TR>
+  <TR>
+    <TD CLASS="ColumnHeader">User</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rating</TD>
+    <TD CLASS="ColumnHeader" ALIGN="RIGHT">Posted</TD>
+    <TD CLASS="ColumnHeader" ALIGN="RIGHT">Updated</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=251">Warhawk</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>0</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>5/22/2004</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="MainRow">
+    <TD COLSPAN=4>An interesting armory idea.  Its a shame that I didn't see the final product until now.  The fluff fits and you made IC engine 'Mechs possible.  Excellent fluff on each design and the armory is top-notch.</TD>
+  </TR>
+
+  <TR CLASS="AltRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=881">Oderach Magnus</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>0</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>4/5/2004</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=4>Excellently fluffed concept armory. Cheers!</TD>
+  </TR>
+</TABLE>
+<BR>

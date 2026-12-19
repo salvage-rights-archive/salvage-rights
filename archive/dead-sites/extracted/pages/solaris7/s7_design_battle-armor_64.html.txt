@@ -1,0 +1,70 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=64
+WAYBACK CAPTURE: 20061217121313
+FILE: pages/solaris7/s7_design_battle-armor_64.html
+TITLE: Stalker MK-1
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #64
+SATURDAY, SEPTEMBER 11, 2004
+567 DOWNLOADS
+Stalker MK-1 |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere PA(L) Humanoid |
+Designer: |
+Spectre |
+Armory: |
+S.P.E.C.T.R.E. Armories |
+|
+Faction Availability |
+|
+Clan Nova Cat |
+Clan |
+|
+BATTLEROM IMAGE AUGUST 16, 3063 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+Type/model: Stalker Exoskeleton battle armor
+Tech: Inner Sphere
+Weight Class: PA (L)
+Rules: Level 2, custom
+Ground speed: 3 MP
+Jump capacity: 3
+UMU movement: -
+VTOL movement: -
+Armor Type: Standard @ 2 pts.
+Manufacturer: Terran Commonwealth
+Location: Irece
+Overview:
+The Stalker is the first power armor designed by the Terran Commonwealth. This suit started off as a standard PA used by the DEST troops. When Zane decided that something more potent and more maneuverable would be needed for the intense battles against the Lyran Commonwealth and the Federated Suns, Spectre Armories began to design a battle armor that could match the capabilities of a Light BA while retaining the qualities of an exoskeleton system. The result was more impressive than most believed.
+The Stalker, as it had become known as, was an assassin of sorts. Outfitted with both anti-personnel weapons and an anti-battlemech weapon, the operator can easily ‘stalk’ its prey without the bulkiness of a full-fledged piece of armor. The Terran Commonwealth tested their new design against the DEST troops in a training exercise on the planet of Luthien but the stalker failed to attain victory. Partly because of the elite troops they were facing and partly because of the lack of long ranged weapons. This problem was remedied with the addition of a single shot SRM/2 launcher. While designed for the AP role, the Stalker can easily swarm and down a mech
+Capabilities:
+This design has its quirks from the lack of true firepower but it makes up for it with its amazing agility. With a quick ground speed and a jump-jet height of 90 meters, the Stalker can outrun most BA while able to scale almost every building it faces.
+Quad pulse laser rifles allow the use to easily silence human targets and small class Battle armor while an SRM/2 launcher with a single shot permits limited anti-mech abilities.
+In addition to the rifles, a single anti-personnel gauss rifle is always carried in the Armored Gloves of the user. Sniping makes its presence with this weapon.
+Deployment:
+The Stalker is currently only available to the Terran Commonwealth.
+Variants:
+At the moment, an upgrade to the Stalker is in production. It will surpass the Stalker in anti-mech capabilities while augmenting the anti-personnel weapons.
+________________________________________________________________________
+MANIPULATORS:
+LEFT ARM:
+Armored Glove
+RIGHT ARM:
+---------Armored Glove
+________________________________________________________________________
+WEAONS/EQUIPMENT PLACEMNETS:
+LEFT ARM:
+AP weapons mount x2 (W. Pulse Laser rifles on each mount)
+RIGHT ARM:
+AP weapons mount x2 (W. Pulse Laser rifles on each mount)
+BODY:
+OS SRM/2 launcher
+________________________________________________________________________
+TOTAL COST: 317,500 c-bills
+SLOTS LEFT: 0
+WEIGHT LEFT: 0
+|
+|
+|

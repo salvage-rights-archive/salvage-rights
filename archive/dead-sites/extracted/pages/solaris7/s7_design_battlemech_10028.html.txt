@@ -1,0 +1,185 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10028
+WAYBACK CAPTURE: 20080531172106
+FILE: pages/solaris7/s7_design_battlemech_10028.html
+TITLE: Awesome  AWS-J3
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10028
+WEDNESDAY, MAY 28, 2008
+UPDATE: 5/28/2008
+31 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10028]
+Awesome  AWS-J3 |
+Level: |
+Custom
+Level 2
+/ 2750 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+80
+Tons |
+Designer: |
+Teufelhund
+|
+Armory: |
+Combined Armaments Manufacturing Inc.
+|
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+ComStar |
+Inner Sphere |
+|
+New Star League |
+Inner Sphere |
+|
+Word of Blake |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER
+26, 3029 |
+** FOR LOKI USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: Awesome AWS-J3(CRR)
+Tech: Inner Sphere / 2750
+Config: Biped BattleMech
+Rules: Level 2, Standard design
+Mass: 80 tons
+Chassis: CAM Inc. 80S Duraframe Standard
+Power Plant: 240 Standard Fusion
+Walking Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Jump Jets: 3 CAM Inc. SJ-05 Standard Jump Jets
+Jump Capacity: 90 meters
+Armor Type: CAM Inc. Series-2 Ironhide Standard
+Armament:
+3 CAM Inc. K90 PPCs
+8 Blankenburg Technologies Medium Lasers
+Manufacturer: Combined Armaments Manufacturing Inc.
+Location: Portland/ Periphery
+Communications System: ComStar Rover
+Targeting & Tracking System: ComStar Test-2
+------------------------------------------------------------------------------
+==Overview:==
+17 November, 3029: CAM Inc. introduces the Awesome AWS-J3. Both ComGuard
+and Portland Defense Forces High-Commands had requested a well known, widely
+used assault-Class 'Mech to be used as a base model for possible production as
+an assault-Class raider-Mech, able to operate for long duration missions
+without undue worry about re-supply of expendables. This raider-Mech also
+needed to possess enhanced tactical maneuverability. CAM Inc. believed the
+Awesome AWS-J3 fulfilled all the requirements set forth by both commands and
+more.
+==Capabilities:==
+As with the original Awesome AWS-8Q the Awesome AWS-J3 is designed to be
+the key element in both offensive and defensive situations. It's three CAM
+Inc. K90 PPC's give excellent firepower out to ranges of 720 meters. When
+faced with an opponent much closer, within the ppc's minimum engagement range
+of 90 meters, the Awesome AWS-J3 can engage with it's six forward firing
+Blankenburg Technologies medium laser's with devastating effect. Two more
+Blankenburg Technologies medium lasers offer a modicum of defense in the
+'Mech's rear-quarter, something not possessed by other previously produced
+Awesome models.
+Perhaps the most welcomed enhancement found in the Awesome AWS-J3 is the
+installation of no less than three CAM Inc. SJ-05 standard jump jets. With the
+90 meters of jumping ability, coupled with the two rear firing medium lasers,
+the Awesome AWS-J3 has both enhanced defensive and tactical maneuverbility
+capabilities not found in previous Awesomes.
+Protection was also enhanced as the amount of armor carried was increased
+from 15 to 15.5-tons. Not a massive amount in it's own right, but any increase
+in armor protection without decreasing the 'Mech's fighting performance was
+welcomed by any and all using MechWarriors.
+What suprised both the ComGuard and Portland Defense Forces High-Commands
+was that all the previously mentioned upgrades were made possible by CAM Inc.
+changing out the previously used single heat-sinks and replaceing them with
+more efficient double heat-sinks which also allowed for the use of fewer
+heat-sinks which in turn helped reduce the amount of weight used.
+The 17 double heat-sinks allow for the Awesome AWS-J3 to fire all three
+ppc's in conjunction with jumping it's full jump distance, without
+overheating. The same can be done when firing all six of the forward firing
+medium lasers. This fact therefore qualifies the Awesome AWS-J3 as a RGM CAM
+Inc. design.
+As with other CAM Inc. design's utilizing rear-firing weaponry a
+'lock-out' in the 'Mech's firing circuitry prevents the Awesome AWS-J3's two
+rear-firing medium lasers from being fired at the same time as any of it's
+forward-firing weaponry. This is of course a safety measure to help avoid
+possible reactor shutdown, or worse, should a MechWarrior panic and attempt to
+do so.
+==Battle History:==
+As with other CAM Inc. design's produced before the Clan Invasion of 3050
+the Awesome AWS-J3 gained initial combat experience agains marauding pirate
+forces in the Periphery, whether in use with ComGuard or Portland Defense
+Forces units.
+Never the less the site of an 80-ton Awesome lifting up on super-heated
+jets of plasma was often the last site of many pirate forces.
+==Variants:==
+==Deployment==
+Pre-3052: ComGuards, Portland Security Forces
+Post-3052: ComGuards, Portland Security Forces, WoB, merecenary commands,
+some Inner-Sphere House units
+--------------------------------------------------------
+Type/Model: Awesome AWS-J3(CRR)
+Mass: 80 tons
+Equipment: Crits Mass
+Int. Struct.: 122 pts Standard 0 8.00
+Engine: 240 Fusion 6 11.50
+Walking MP: 3
+Running MP: 5
+Jumping MP: 3
+Heat Sinks: 17 Double [34] 24 7.00
+(Heat Sink Loc: 2 LA, 2 RA, 2 LT, 2 RT)
+Gyro: 4 3.00
+Cockpit, Life Supt., Sensors: 5 3.00
+Actuators: L: Sh+UA+LA+H R: Sh+UA+LA 15 .00
+Armor Factor: 247 pts Standard 0 15.50
+Internal Armor
+Structure Value
+Head: 3 9
+Center Torso: 25 38
+Center Torso (Rear): 12
+L/R Side Torso: 17 26/26
+L/R Side Torso (Rear): 8/8
+L/R Arm: 13 26/26
+L/R Leg: 17 34/34
+Weapons and Equipment Loc Heat Ammo Crits Mass
+--------------------------------------------------------
+1 PPC RA 10 3 7.00
+2 Medium Lasers LA 6 2 2.00
+1 PPC RT 10 3 7.00
+1 Medium Laser RT(R) 3 1 1.00
+1 Medium Laser RT 3 1 1.00
+1 PPC LT 10 3 7.00
+1 Medium Laser LT(R) 3 1 1.00
+1 Medium Laser LT 3 1 1.00
+1 Medium Laser CT 3 1 1.00
+1 Medium Laser HD 3 1 1.00
+3 Standard Jump Jets: 3 3.00
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT)
+--------------------------------------------------------
+TOTALS: 54 74 80.00
+Crits & Tons Left: 4 .00
+Calculated Factors:
+Total Cost: 7,540,920 C-Bills
+Battle Value 2: 2,048 (old BV = 1,777)
+Cost per BV2: 3,682.09
+Weapon Value: 2,403 / 2,403 (Ratio = 1.17 / 1.17)
+Damage Factors: SRDmg = 36; MRDmg = 20; LRDmg = 7
+BattleForce2: MP: 3J, Armor/Structure: 6/6
+Damage PB/M/L: 5/4/2, Overheat: 2
+Class: MA; Point Value: 20
+|
+User Reviews
+5/28/2008
+Ice Hellion
+What I would expect from your version of the Awesome: mobility, heavy firepower and the capacity to use it.
+I am lucky that my 'Mechs can run out of range of this monster.
+5/28/2008
+ArcAngel
+Ahem. Sweet!
+A jumping, cooling Awesome with numerous medium lasers!
+Good Fluff too.
+Design Updated on 5/28/2008 10:10:25 AM

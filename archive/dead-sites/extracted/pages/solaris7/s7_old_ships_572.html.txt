@@ -1,0 +1,52 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=572
+WAYBACK CAPTURE: 20001102224048
+FILE: pages/solaris7/s7_old_ships_572.html
+TITLE: Crimson Tide Class Jumpship
+
+Crimson Tide Class Jumpship
+Designer: e-mail-removed
+Tech: Standard
+Introduced: 2974
+Mass: 50000 tons
+Length: 1000 meters
+Width: 150 meters
+Height: 200 meters
+Sail Diameter: 700 meters
+Fuel: 200 tons tons
+Tons/Burn-day: 9.77
+Safe Thrust: 4
+Maximum Thrust:
+Sail Integrity: 3
+KF Drive Integrity: 1
+Heat Sinks: 105
+Structural Integrity: NA
+Armor
+Fore: 60
+Fore-Sides: 60
+Aft-Sides: 60
+Aft: 60
+No Weapons
+Cargo: 40 tons
+Bay 1:
+Marines
+(1)
+2
+Door(s)
+Bay 2:
+Marines
+(2)
+1 Door(s)
+Bay 3:
+Small Craft
+()
+0 Door(s)
+Dropship Capacity: 0
+Grav Deck: 1
+Escape Pods: 2
+Life Boats: 0
+Crew: 22
+Armament
+Notes: Small marine infiltrator. Shuttle lands
+marines on planets, airlocks allow
+takeover of other jumpships.
+History: NA

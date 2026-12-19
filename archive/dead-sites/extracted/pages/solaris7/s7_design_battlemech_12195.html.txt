@@ -1,0 +1,216 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=12195
+WAYBACK CAPTURE: 20090905003329
+FILE: pages/solaris7/s7_design_battlemech_12195.html
+TITLE: Asmodai ASM-1X
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #12195
+FRIDAY, AUGUST 28, 2009
+110 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=12195 ]
+Asmodai ASM-1X
+Level: Custom Level 2 / 3075
+Technology: Inner Sphere  Biped
+Tonnage: 90 Tons
+Designer: Warhawk
+Armory: Technical Mech Intelligence (TMI)
+Faction Availability
+Asmodai ASM-1X
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3068 |
+Extinct By: |
+Never |
+Chassis: |
+Alshain Class 101-Special |
+Power Plant: |
+GM 270 Fusion Engine |
+Cruising Speed: |
+32.25 km/h |
+Maximum Speed: |
+53.75 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Durallex Special Heavy Standard w/ CASE |
+Armament: |
+2 Lord's Light Heavy PPCs |
+1 Guided Technologies 2nd Generation Streak SRM-6 |
+2 Lord's Light PPCs |
+1 Matabushi Coordinator C3 Computer (Master) |
+1 Matabushi Guardian ECM Suite |
+Manufacturer: |
+Luthien Armor Works |
+Primary Factory: |
+Luthien |
+Communications System: |
+Sipher CommSys 3 plus C3 Master and Guardian ECM |
+Targeting and Tracking System: |
+Matabushi Sentinel II |
+Overview
+Ever since the War of '39, the Draconis Combine has had access to a phenomenal piece of equipment that allows for almost instantaneous communications to take place between units of all types. However, they have not made use of this system to its utmost capability until after the Clan Invasion due to the lack of reliable platforms to carry the equipment. Following the Truce of Tukayyid, numerous Draconis Combine BattleMechs were equipped with the Matabushi-produced C3 Master suite, but such refits were lackluster in that the 'Mechs so chosen lost armor protection or had weaponry removed to fit in the heavy equipment.
+It was not until Independence Weaponry on Quentin began production of the specialized Naginata did the Draconis Combine have a command 'Mech capable of using the C3 system for a lance of 'Mechs. Other designs would follow; all produced by Independence, until they almost held a virtual monopoly of producing 'Mechs using the C3 system. Executives at Luthien Armor Works did not appreciate this situation at all. In their eyes, they deserved the attention for producing new BattleMechs for the Draconis Combine Mustered Soldiery (DCMS). While known for producing such designs as the workhorse Grand Dragon , they felt that a 'Mech would need to be built to counter the stranglehold that Independence held on the realm of producing C3 equipped designs (in this case the C3 Master unit, rather than the very common C3 Slave unit).
+Following the development of new technology being produced by the war factories of the Draconis Combine, a new design created in the same vein as the newer "cheaper" designs after the spending sprees of the 3050's was past, was created by Luthien Armor Works to carry C3 Master unit into battle for the DCMS. It would feature the new Lord's Light Heavy and Light PPC's just seeing service. With the launch of the Jihad on the unsuspecting Inner Sphere realms, the war came to Black Luthien as well. Standing in the ranks of the Dragon's defenders was the new ASM-1X Asmodai , so named for the King of Demons.
+Capabilities
+To help keep costs down, the Asmodai was planned from the ground up to make use of locally produced equipment to make use of several caches when production began to outstrip demand. The same chassis as was installed in the Mauler was reused, though it was modified slightly giving the 'Mech a unique silhouette. It was this unknown shape that proved to be the death of so many Black Dragon 'Mechs and even threw the Blakists off for a few moments as they fought against the 'Mech for the first time. A locally produced GM 270 fusion engine gives the 'Mech identical ground movement capabilities much as the Naginata is capable of as well.
+Armor protection is a bit sparse on the final product, but the decision to build the weapon's suite around a pair of the new Lord's Light Heavy PPCs gives the 'Mech the ability to match up with the Clan's fearsome ER PPCs. Mounted next to the arm mounted Heavy PPCs is a smaller Light PPC. The numerous advances made by the Draconis Combine and the location of the main factory for LAW on the capitol world of the Draconis Combine allowed the design team to use the latest designed weaponry for their new 'Mech. Rounding out the weapons suite is a Guided Technologies 2nd Generation Streak SRM-6, also pioneered by the Draconis Combine after reverse-engineering from captured Clan salvage. CASE provides further protection that is enhanced even more by the use of a standard engine and standard structure. In fact, even the armor is of "standard" forging quality. These design choices all lead to a 'Mech that is remarkably easy to repair, even in the field.
+The centerpiece of the 'Mech is the Matabushi Coordinator C3 Master computer system. It is fully integrated with both the communication system and with the Guardian ECM suite mounted on board. The ECM suite was mounted to help protect the command unit from enemy units and also to disrupt enemy C3 networks. As an added benefit, the ECM suite is capable of isolating Blakist units making use of Our Blessed Order's C3i system. While not as debilitating as the effects on a standard C3 network, the ECM system can single out Blakist 'Mechs and prevent them from reporting in the rest of their Level II.
+If there could be any one complaint said about the Asmodai is its lack of sufficient heat sinks to make use of the 'Mech's PPC armament. It should be noted though that at long range, the 'Mech can make use of the massive amounts of firepower that the Heavy PPCs are capable of producing without causing heat induced shutdown of the 'Mech. Once a target closes into the range bracket for the Streak SRM rack, the smaller Light PPCs can be added in for additional firepower. However both systems have the same minimum range requirments, unless the pilot disengages the Inhibitor system.
+Battle History
+When the Black Dragon Society in colusion with the Word of Blake rendered the defenses of Luthien useless, only the dedicated MechWarriors of the DCMS were able to stand against the menace that stalked through the streets. It was only through their perseverance of these valiant warriors that the Draconis Combine was able to continue fighting. Nowhere was this exemplified than during the combined Black Dragon/Blakist assault on the Luthien Armor Works.
+Great Assaults of the 31st Century - Proserpina Military Press, 3076
+The assault on Luthien Armor Works was a bloody affair for both sides that ended when the Blakists ended up destroying the complex in a fit of rage. The defenders at LAW were outfitted with the best that the company produced, including a full battalion with C3 capability. The new Asmodai was featured proudly in several of the assault lances. The multiple C3 systems would simplify communications for the DCMS forces stationed near the Luthien Armor Works, especially for those soldiers who were assigned to the 33rd Provisional Assault Lance, each MechWarrior was assigned their own Asmodai since a recent production batch had been prepared to be sent out, but the Blakist assault found the 'Mechs still at the factory.
+Chu-i (Lieutenant) Walter Gibbs, home on Luthien visiting family, was a MechWarrior assigned to the 3rd Nightsalkers Regiment. A firm devotee of Theodore Kurita's reforms, he was chosen to lead the lance of Asmodais on that fateful day when the Blakists attacked Luthien. Making use of their C3 Master units to form an ad-hoc network, the four pilots spread out near a receiving bay on the southern side of the main factory complex. Behind them the factory floor was spotless and covered with numerous chassis for the various 'Mechs produced by LAW. They didn't have to wait long as the combined enemy force attempted to move quickly in a bid to overtake the defenders.
+As the Black Dragon's lead element of DCMS painted BattleMechs in the colors of the Benjamin District Regulars, the four Asmodais opened fire with their Heavy PPCs and were able to down the lead Grand Dragon . The once prominent Kurita crest had been repainted with a Black Dragon to denote the MechWarrior's new allegiance. After watching the death of their lance commander, the three remaining members of the lance accelerated to move into the bay. The first member through was piloting a brand new Bishamon , but only managed to skylight himself as he was dispatched as well with a fusillade of PPC fire. The added armor on the 'Mech did mean that the two remaining members of his lance were able to breach the receiving bay.
+It was at this point that the Blakists were able to force through several of the Manei Domini assault troops fully supported by Purifier -equipped squads to ensure the destruction of the DCMS defenders in this sector. Playing a deadly cat and mouse game with the two surviving Panthers and the Blakist force, Chu-i Gibbs and his lance was able to destroy the final two 'Mechs, but at the cost of one of their number after his 'Mech shut down from overusing his PPCs. The determination of the LAW defenders was such that the Blakist commander was forced to raze the entirety of the compound to the ground to eradicate the defenders.
+Deployment
+Since the Asmodai was a brand new design at the Battle of Luthien during the Blakist Jihad, it was not featured heavily in any formation. As a C3 equipped 'Mech, it would have gone to those formations who espoused the Coordinator's reforms fully. The legendary Genoysha and Ryuken were both selected to receive the new 'Mechs to honor their commitment to the new tacticss being used by the DCMS to defeat the Clans. The profusion of C3 equipped 'Mechs has helped to ease the transition along with the stunning performance by the Coordinator's son against the Blood Spirits during the Great Refusal.
+It would be the assault on the Luthien Armor Works during the Battle of Luthien that the Asmodai would be used for the first time and fire its weaponry in anger. The power of the new PPCs would be the impetus to force the production of them into high gear and the factory owned by " Uncle Chandy " Kurita on Hachiman was licensed to produce the 'Mech as well. It would be through his massive trading network that the 'Mech would spread throughout both the Draconis Combine and it was even seen in the ranks of the Federated Suns.
+Notable 'Mechs and Mechwarriors
+Chu-i Walter Gibbs was a graduate of the Dieron District Gymnasium and was fortunate enough to be picked for additional training in the Kensai Kami competition in 3060. He excelled in the harsh training environment, though he did receive a mention from his instructors for the abuse he heaped on one arrogant pilot for the 2nd Sword of Light. After he defeated the pilot in a katana duel, the remainder of his experience went by quickly. Quickly promoted to command of a lance in the 3rd Nightstalkers, he was present on Luthien visiting some family and friends when the combined Black Dragon/Blakist assault went after the Luthien Armor Works.
+It was by sheer dumb luck that he was there visiting a friend when the call went out for all pilots to report to help defend the plant. It was because of his rank that he would be assigned to a factory fresh Asmodai . His grasp of dueling tactics and his own adherence to Theodore Kurita's tactics, was his force able to defeat a lance of Black Dragons hell bent on entering the receiving bay that he was protecting. It was only after the Blakists sprung their most secret of weapons, the Manei Domni that his 'Mech was taken out by the cybernetic warrior. Oddly enough, it was not a confirmed kill for the warrior and there are a number of rumors of an Asmodai painted in just plant primer stalking Blakist and Black Dragon 'Mechs through the ruined shell of the former Luthien Armor Works.
+Technology Base: |
+Inner Sphere |
+90 tons |
+Chassis Config: |
+Biped |
+Cost: |
+11,799,800 C-Bills |
+BV2: |
+2,100 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+|
+9.0 |
+Engine: |
+270 |
+Fusion Engine |
+14.5 |
+Walking MP: |
+3 |
+Running MP: |
+5 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+16 (32) - Double (10 in engine) |
+6.0 |
+Heat Sink Locations: 2 LT, 2 RT, 1 LA, 1 RA |
+Gyro: |
+Standard |
+3.0 |
+Cockpit: |
+Standard |
+3.0 |
+Actuators: L: SH+UA+LA    R: SH+UA+LA |
+Armor: |
+256 points - Standard |
+16.0 |
+CASE Locations: 1 RT |
+0.5 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+29 |
+41 |
+Center Torso (rear): |
+|
+10 |
+R/L Torso: |
+19 |
+28 |
+R/L Torso (rear): |
+|
+10 |
+R/L Arm: |
+15 |
+28 |
+R/L Leg: |
+19 |
+32 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Guardian ECM Suite |
+CT |
+0 |
+2 |
+1.5 |
+Streak SRM-6 |
+RT |
+2 |
+2 |
+4.5 |
+C3 Computer (Master) |
+LT |
+0 |
+5 |
+5.0 |
+Heavy PPC |
+RA |
+15 |
+4 |
+10.0 |
+Light PPC |
+RA |
+5 |
+2 |
+3.0 |
+Heavy PPC |
+LA |
+15 |
+4 |
+10.0 |
+Light PPC |
+LA |
+5 |
+2 |
+3.0 |
+@Streak SRM-6 (15) |
+RT |
+-- |
+1 |
+1.0 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+9/3/2009
+Donteras
+Interesting use of heavy and light PPCs. This gives you some heat control options. The only thing I don't like about it is that both types of PPCs have minimum range and the Streak is the only thing covering that.
+9/3/2009
+5   Magermh
+I was toying with this idea of a C3 command mech with the same weapons config. Man good ideas go fast if you sit on them. Nice work very well thought out and you used very little high tech equipment.
+8/31/2009
+Ice Hellion
+Nice use of the Kurita flavour.
+I am just wondering about the efficiency of the Word of Blake: "dead" units can be found fighting all across the Inner Sphere.
+Good job.
+8/29/2009
+jadedtoxicpixie
+Nice reuse of the Hammerhands piccy, and the 'mech certainly fits it! Sturdy & tough even without max armour, and a heck of a punch. Nice c3 Lance Master, even if you have to watch the heat spikes :)
+8/28/2009
+scourge72
+I like this one. I don't like all the heat though. Good fluff. Thumbs up.
+Design Updated on 8/28/2009 6:32:43 PM
+Design Updated on 8/28/2009 6:28:42 PM

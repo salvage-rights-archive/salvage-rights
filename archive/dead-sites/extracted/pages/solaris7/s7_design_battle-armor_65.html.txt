@@ -1,0 +1,69 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=65
+WAYBACK CAPTURE: 20061217121230
+FILE: pages/solaris7/s7_design_battle-armor_65.html
+TITLE: Stalker MK-2
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #65
+SATURDAY, SEPTEMBER 11, 2004
+615 DOWNLOADS
+Stalker MK-2 |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere PA(L) Humanoid |
+Designer: |
+Spectre |
+Armory: |
+S.P.E.C.T.R.E. Armories |
+|
+Faction Availability |
+|
+Clan Nova Cat |
+Clan |
+|
+BATTLEROM IMAGE NOVEMBER 24, 3063 |
+** FOR LOKI USE ONLY ** |
+|
+|
+Type/model: Stalker MK-2 Exoskeleton battle armor
+Tech: Inner Sphere
+Weight Class: PA (L)
+Rules: Level 2, custom
+Ground speed: 3 MP
+Jump capacity: 2
+UMU movement: -
+VTOL movement: -
+Armor Type: Standard
+Manufacturer: Terran Commonwealth
+Location: Irece
+Overview:
+The Stalker MK-2 is the upgraded version to the original Stalker exoskeleton armor. Like its brother, the MK-2 is based on the suits used by the DEST. Unlike the MK-1, however, its statistics have changed.
+After their cruel defeat against a squad of DEST armor (during a training period), Zane made the requirement that the Stalker had to possess more anti-mech power while and an enhanced sniping capability. The result was slightly stronger but had a downgrade of anti-personnel abilities.
+The SRM/2 launcher was replaced with a Tsunami Heavy Gauss Rifle and the AP weapon on their mounts was replaced with infantry standard gauss rifles. In essence, the MK-2 became more of a sniper, thus giving more justification to the name, Stalker.
+Capabilities:
+The Stalker MK-2 has many new augmentations that boost its capabilities.
+The twin AP mounts in the right arm have been removed and replaced with a Tsunami heavy gauss rifle. Alongside it is a cache of three magazines in the back that stretch the armor’s usefulness in the field. One of the Armored gloves has been swapped for a basic manipulator for more physical strength. Lastly, a heat sensor has been installed in the back to give a warrior the ability to see human being easier in the dark. This system also allows the user to find mechs hidden in the shadows.
+Deployment:
+Only in the Terran Commonwealth.
+________________________________________________________________________
+MANIPULATORS:
+LEFT ARM:
+Armored Glove
+RIGHT ARM:
+---------Basic Manipulator
+________________________________________________________________________
+WEAONS/EQUIPMENT PLACEMNETS:
+LEFT ARM:
+AP weapons mounts x2 (W. infantry gauss rifles each)
+RIGHT ARM:
+Tsunami Heavy Gauss Rifle
+BODY:
+Tsunami Heavy Gauss Rifle ammo (3 extra magazines) (15 kg)
+Heat Sensor
+________________________________________________________________________
+TOTAL COST: 219,060 c-bills
+SLOTS LEFT: 0
+WEIGHT LEFT: 0
+|
+|
+|

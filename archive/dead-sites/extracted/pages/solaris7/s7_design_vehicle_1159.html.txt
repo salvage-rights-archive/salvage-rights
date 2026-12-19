@@ -1,0 +1,235 @@
+SOURCE: http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1159
+WAYBACK CAPTURE: 20071013074111
+FILE: pages/solaris7/s7_design_vehicle_1159.html
+TITLE: Matriarch Class Destroyer DD-M63
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1159
+SUNDAY, DECEMBER 03, 2006
+100 DOWNLOADS
+Matriarch Class Destroyer DD-M63 |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Naval |
+Tonnage: |
+75 Tons |
+Designer: |
+Kit |
+Armory: |
+Custom Naval TRO |
+|
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+|
+BATTLEROM IMAGE FEBRUARY 2, 2750 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+Matriarch Class Destroyer
+VEHICLE CONSTRUCTION REPORT
+Vehicle: |
+Matriarch Class Destroyer |
+Tech Base: |
+Inner Sphere - Level 1 |
+Chassis Design: |
+Surface Vessel |
+Vehicle Mass: |
+75 tons |
+|
+Engine: |
+270 GM HeavyLoad I.C.E |
+Vehicle Movement: |
+Cruise Speed: |
+43.2 km/h |
+Flank Speed: |
+64.8 km/h |
+Armour Type: |
+Maximillian Standard |
+Armament:
+1x LongFire V LRM 5
+1x Type 95 LR LR Torpedo 5
+1x Type 80 HS SR Torpedo 2
+2x Imperator Smoothie Light Autocannon/2
+Manufacturer:    (Unknown)
+Location:    Terra
+Communications System:    (Unknown)
+Targeting & Tracking System: AntiAir Flak Systems-1
+OVERVIEW:
+The Matriarc Class Destroyer was, for a time the workhorse of many
+navies on Terra. It was equiped to escort much larger ships, such as
+aircraft carriers, out to sea and protect them from the most common
+threats such vessel's faced at the time of its creation: aircraft and
+submarines.
+To this end the Matriarch mounted a nice selection of weapon
+systems in order to deal with the two very different threats. Although
+fusion reactors had recently been developed at the time of the
+Matriarch's initial production the decision was made to make use of an
+ICE which was at the time more reliable. This same decision also
+carried the benifit of significantly reducing the final cost of the
+destroyer, a fact that made it so popular during its time.
+CAPABILITITES:
+The Matriarch mounts two seperate types of weapon groups, one for
+dealing with fighters and one for hunting down submarines. It also
+mounted a sophosticated sonar system and state-of-the-art radar
+tracking systems in order to find its intended targets and disbatch them
+before they could become a significant threat.
+In order to deal with Aircraft the Matriarch mounts a pair of rapid firing
+autocannons in a fast rotating turret. Although these weapons do not
+deal a significant ammount of dammage, their accuracy allows them to
+be fired accurately for very long distances so that the destroyer can
+knock aircraft from the air before their weapons get into range. Also
+mounted in the turret is a battery of anti-aircraft missiles guided by the
+destroyer's radar.
+Submarines are detected by the ship's Divinity sonor system and
+engaged with torpedos. Depending on the range a captan decides to
+engage at, the destroyer may use either its Type 95 LR torpedos to kill
+a sub at range or the Type 80 High Speed torpedos which travel
+faster in the water and carry a larger payload at the cost of range.
+Defensively the Matriarch is no less impressive. A full 11 tons of cast
+steel protects the hull, and is specially shaped to give the ship a high
+crusing speed. The distinctive 'bullet' shape significantly increases the
+ship's fuel economy while allowing it to be propelled at an impressive
+65 km/h when moving at flank speed.
+DEPLOYMENT:
+Matriarch Class Destroyers were mostly deployed in groups of 2 or 3 as
+part of a carrier battlegroup. Although their primary role was protecting
+the fleet from air threats and enemy submarines, they were also often
+called upon to intercept other vessels which strayed too close to the
+battlegroup and warn the intruders away by firing a salvo across the
+offending vessel's bow.
+Today the roll of the Matriarch has changed little, and although it rarely
+finds itself escorting an aircraft carrier it still is employed in defending
+against aircraft and submarines. Instead it finds itself securing harbors
+against enemy naval and aircraft assets, and commonly works closely
+with costal defense turrets mounted on the shore.
+Type/Model: |
+Matriarch Class Destroyer |
+Mass: |
+75 tons |
+Vehicle Details: |
+|
+Crits |
+Mass |
+Internal Structure: |
+40 |
+0 |
+7.5 |
+Engine: |
+270 I.C.E |
+0 |
+29 |
+Cruise: |
+4 MP |
+|
+|
+Flank: |
+6 MP |
+|
+|
+Heat Sinks: |
+0 |
+0 |
+0 |
+Cockpit and Controls: |
+|
+0 |
+4 |
+Vehicle Crew: |
+5 |
+0 |
+0 |
+Turret Equipment: |
+|
+0 |
+1.5 |
+|
+|
+|
+|
+Armor: |
+176 points Standard |
+0 |
+11 |
+|
+|
+I.S |
+Armor |
+|
+Front: |
+8 |
+40 |
+|
+Left / Right: |
+8 / 8 |
+32 / 32 |
+|
+Rear: |
+8 |
+32 |
+|
+Turret |
+8 |
+40 |
+Weapons and Equipment: |
+Loc |
+Heat |
+Shots |
+Slots |
+Mass |
+1 LRM 5 |
+Turret |
+0 |
+24 |
+2 |
+3 |
+1 LR Torpedo 5 |
+Front |
+0 |
+24 |
+2 |
+3 |
+1 SR Torpedo 2 |
+Front |
+0 |
+50 |
+2 |
+2 |
+2 Autocannon/2 |
+Turret |
+0 |
+90 |
+3 |
+14 |
+|
+|
+|
+|
+|
+|
+Crits and Tons Left: |
+|
+|
+|
+11 |
+0 |
+Vehicle Cost: |
+1,208,625 C-Bills
+Battle Value: |
+353 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Orochi Cavalcanti |
+4 |
+12/4/2006 |
+|
+I like it ... cheap and effective, although a little slow to the intended role.
+As a Star League Era boat, you could exchange the ICE for a Fusion and increase the speed ...
+Overall: a good design with a good fluff ... well done. |
+|

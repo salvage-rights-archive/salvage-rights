@@ -1,0 +1,174 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2380
+WAYBACK CAPTURE: 20071012143452
+FILE: pages/solaris7/s7_design_battlemech_2380.html
+TITLE: Stone Rhino SRH-1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2380
+SATURDAY, NOVEMBER 15, 2003
+UPDATE: 12/28/2004
+343 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2380]
+|
+Stone Rhino SRH-1 |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+User A.R. (3) |
+Armory: |
+Hannover Mekwerken |
+|
+Faction Availability |
+|
+ComStar |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER 23, 2750 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+3 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+10 |
+18 |
+Head |
+3 |
+9 |
+Center Torso |
+31 |
+46/15 |
+L/R Torso |
+21 |
+27/14 |
+L/R Arm |
+17 |
+32 |
+L/R Leg |
+21 |
+36 |
+|
+Standard |
+Battle Value: |
+2235 |
+|
+C-Bill Cost: |
+10,312,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Pulse Laser |
+LA |
+2 |
+7 |
+1 |
+Large Pulse Laser |
+RA |
+2 |
+7 |
+1 |
+Gauss Rifle |
+LT |
+7 |
+15 |
+2 |
+Ammo (Gauss Rifle) 8 |
+LT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Gauss Rifle |
+RT |
+7 |
+15 |
+2 |
+Ammo (Gauss Rifle) 8 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Small Pulse Laser |
+H |
+1 |
+1 |
+1 |
+Jump Jets |
+RL |
+1 |
+2 |
+1 |
+Jump Jets |
+LL |
+1 |
+2 |
+1 |
+Jump Jets |
+CT |
+1 |
+2 |
+|
+Totals |
+|
+28 |
+56 |
+|
+Overview: |
+Amaris' folly. The first 'Mech produced by an optimistic project to develop a 'Mech capable of withstanding an assault by an entire standard BattleMech company. |
+Capabilities: |
+Tremendous firepower and massive armour. Suffers from spontaneous leg-actuator shut-down due to high weight. |
+Configuration / Variants: |
+The SRH-2 Stone Rhino. |
+Battle History: |
+It's leg actuators shut down during the first test run and the project was summarily scrapped. |
+Deployment: |
+None |
+|
+|
+|

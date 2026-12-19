@@ -1,0 +1,244 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9103
+WAYBACK CAPTURE: 20071011033646
+FILE: pages/solaris7/s7_design_battlemech_9103.html
+TITLE: Marauder MAD-LT
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9103
+FRIDAY, OCTOBER 05, 2007
+UPDATE: 10/5/2007
+54 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9103]
+|
+Marauder MAD-LT |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE DECEMBER 27, 3067 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Light 300 |
+14.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+14 [28] |
+4T |
+|
+12 in Engine |
+Actuators: |
+L: Sh+UA+LA
+R: Sh+UA+LA
+|
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+4 |
+13 |
+Head |
+3 |
+9 |
+Center Torso |
+23 |
+30/15 |
+L/R Torso |
+16 |
+20/10 |
+L/R Arm |
+12 |
+22 |
+L/R Leg |
+16 |
+25 |
+|
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+PPC |
+RA |
+3 |
+7 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+PPC |
+LA |
+3 |
+7 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Large Laser |
+CT |
+2 |
+5 |
+1 |
+SRM-6 |
+RT |
+2 |
+3 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Ammo (SRM-6) 15 |
+RT |
+1 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+SRM-6 |
+LT |
+2 |
+3 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Ammo (SRM-6) 15 |
+LT |
+1 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+1 |
+Guardian ECM |
+LL |
+2 |
+1.5 |
+|
+Totals |
+|
+28 |
+33.5 |
+Overview: |
+The Marauder has been a staple of Heavy 'Mechs ever since GM introduced it in the early 2600s. It was revolutionary in its day, and many design elements of modern 'Mechs can be traced back to the original MAD-3R Model. Bowie Industries has been able to modernize this ancient design with new technologies. |
+Capabilities: |
+House Steiner continues to use this as a heavy attack/support 'Mech. While the Dalban Micronics comgear is a bit dated, it still serves lance and company commanders well.
+The twin PPC / Large Laser setup is a familiar one to many who have piloted and faced-off against Marauders in the past. These weapons offer a solid Long Range punch that is supported by 14 Freezers to keep them firing with little worry about Heat.
+The real surprises come, once the MAD-LT closes with an opponent. A new array of Short Ranged weaponry comes to light. Two additional Magna Mk II Medium Lasers have been added to the Torsos, along with a pair of TharHes Maxi six-shot SRMs to take advantage of any holes made by the larger weapons. Each launcher is supported by a dedicated Ton of CASE protected ammunition.
+While Standard Armor is used, its protection has been increased by over two Tons. This has been added over a new Endo Steel frame that makes for a tight fit, when everything comes together.
+Also new to the design, is the VLAR 300 Light Engine. Although performance has not been increased over the original 300, the weight saved has made this design possible, without making the 'Mech as fragile as the original Marauder upgrades. A Norse Guardian ECM Suite, mounted just behind the Hip junction rounds out the MAD-LT's protection, giving it an advantage against many advanced targeting technologies.
+Even though the MAD-LT uses only conventional weaponry, the combination continues to help its duties as a heavy-attack vehicle that is out-matched by few.
+|
+Configuration/Variants: |
+Endo Steel: RA 5, LA 5, RT 2, LT 2 |
+Deployment: |
+House Steiner is field testing this new variant along the borders of the Chaos March. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Doc |
+0 |
+10/9/2007 |
+|
+Stays true to the original? And what original Marauder are you talking about? This about as far from the Marauder as you can get and still call it a Marauder. Since you went with a LFE and DHS I'd like to have seen perhaps an ER LL, some ER MLs, or Artemis or Streak Missiles. The missile setup is similar to the newest Marik MAD, which IMO takes away from the Marauder. Overall an interesting design. |
+Cypher Himura |
+0 |
+10/9/2007 |
+|
+Oh yes, I do like what I see. The SRMs will prove to be a sneaky weapon on unsuspecting opponents. I think Apharmd Ind would definitely be picking up a few of these. |
+Cowboy |
+4 |
+10/8/2007 |
+|
+I love this design.. but I can't help thinking about those SRM launchers in the torso.. Here's a twist on the Mad.. instead of building them into the torso, build them onto the torso, so the launchers come up over the shoulders.. *snicker* think about it closely.. You'll picture it in your head..
+That's right.. I'd look similiar ( very similar in profile) to a Timberwolf ( Mad Cat) and lets face it that could be enough to scare someone away.. *snickers*
+Sthill thumbs up on the design. I love it. I've seen very few Mad upgrades I didn't like, and I think personally it might be one of the best designs made in the innersphere for the time it was made..
+Good job. ( seriously though... picture that image in your head.. It's a mad cat.. noo wait it's a maruader.. would be too funnyheh.. and might make fluff funny too) |
+Ice Hellion |
+0 |
+10/6/2007 |
+|
+Good firepower and with a surprise (nice idea the SRM-6).
+I agree with Ironraven on the interest of using Streak SRM-4 (with your cooling, you would have had more firepower at close range).
+An interesting twist to the original Marauder.
+Good job. |
+Ironraven |
+0 |
+10/5/2007 |
+|
+It's a Mad Hammer! Like the armour fit, love the twin SRMs- most people won't believe if if they know the MADs. Well cooled, I'm glad you didn't go with ER PPCs, keeps this a solid, mid-to-close range killer, rather than giving it longer range punch that you can't use as well up close with the smaller weapons. The only thing I can think of that I would have done with it would have been to use Streak-4s instead *shrugs* matter of taste.
+*thumbs up* |
+LostInSpace |
+4 |
+10/5/2007 |
+|
+I have an aversion to refits of uber-common designs (seems like everyone has five refits of a MAD or WHM), but I like this Maruader. It stays true to the original and is downright deadly. Relatively cheap as well, with more firepower than comparably-priced designs. Think my company may have to pick one of these up. Well done! |
+|

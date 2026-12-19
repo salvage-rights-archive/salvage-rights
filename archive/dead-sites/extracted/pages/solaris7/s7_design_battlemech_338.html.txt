@@ -1,0 +1,328 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=338
+WAYBACK CAPTURE: 20050904062247
+FILE: pages/solaris7/s7_design_battlemech_338.html
+TITLE: Swarm Knight SWM-2K
+
+Swarm Knight - SWM-2K : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #338
+MONDAY, MARCH 31, 2003
+UPDATE: 10/24/2004
+96 DOWNLOADS
+Swarm Knight SWM-2K |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+70 Tons |
+Designer: |
+Orochi Cavalcanti |
+Armory: |
+Orochi Teppo - Marshdale |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Clan Nova Cat |
+Clan |
+|
+House Kurita |
+Inner Sphere |
+|
+BATTLEROM IMAGE SEPTEMBER 20, 3063 |
+** FOR ISF USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 350 |
+15T |
+Gyro: |
+Standard |
+4T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+14 [28] |
+4T |
+|
+14 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+3.5 |
+13.5 |
+Head |
+3 |
+9 |
+Center Torso |
+22 |
+32/11 |
+L/R Torso |
+15 |
+22/8 |
+L/R Arm |
+11 |
+22 |
+L/R Leg |
+15 |
+30 |
+|
+Model L |
+Battle Value: |
+1652 |
+|
+C-Bill Cost: |
+19,031,981 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+LA |
+2 |
+5 |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+ER Small Laser |
+H |
+1 |
+0.5 |
+1 |
+Jump Jets |
+CT |
+1 |
+1 |
+1 |
+Jump Jets |
+LL |
+1 |
+1 |
+1 |
+Jump Jets |
+RL |
+1 |
+1 |
+1 |
+ER Small Laser |
+LT |
+1 |
+0.5 |
+1 |
+Targeting Computer |
+LT |
+3 |
+3 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+1 |
+Jump Jets |
+LT |
+1 |
+1 |
+1 |
+ER Small Laser |
+RT |
+1 |
+0.5 |
+1 |
+C3 Master |
+RT |
+5 |
+5 |
+1 |
+Guardian ECM |
+RT |
+2 |
+1.5 |
+1 |
+Jump Jets |
+RT |
+1 |
+1 |
+|
+Totals |
+|
+39 |
+27 |
+Model M |
+Battle Value: |
+1397 |
+|
+C-Bill Cost: |
+19,545,806 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+LRM-5 |
+LA |
+2 |
+4 |
+2 |
+Artemis IV FCS |
+LA |
+2 |
+2 |
+2 |
+Ammo (LRM-5) 24 |
+LA |
+2 |
+2 |
+1 |
+Anti-Missile System |
+H |
+1 |
+0.5 |
+1 |
+Ammo (Anti-Missile System) 12 |
+CT |
+1 |
+1 |
+2 |
+ER Medium Laser |
+LT |
+2 |
+2 |
+1 |
+Guardian ECM |
+LT |
+2 |
+1.5 |
+2 |
+ER Medium Laser |
+RT |
+2 |
+2 |
+1 |
+C3 Master |
+RT |
+5 |
+5 |
+2 |
+LRM-5 |
+RA |
+2 |
+4 |
+2 |
+Artemis IV FCS |
+RA |
+2 |
+2 |
+1 |
+Ammo (LRM-5) 24 |
+RA |
+1 |
+1 |
+|
+Totals |
+|
+38 |
+27 |
+|
+Overview: |
+The first major project developed by Orochi Teppo team after its liberation from Jaguar domain was the Swarm C3 Company Concept. The project consists in the development of a group of mechs equipped with C3 Systems and specifically designed to work together in a battlefield.
+One of the restrictions of the C3 Systems is that one C3 Master Computer could only control up to three others units. Then, to a full Company, it is necessary four master units in the field.
+Developed in late 3062, the Knight is one of these carriers. Almost designed around the C3 Master Computer and a Guardian ECM, this mech operates at the border of the combat field, providing the necessary link between the fighters into the field and the support fire outside it.
+As a fundamental piece of the C3 system, it needs heavy armor and the necessary structure to withstand close combat if necessary, but their main contact will be at long range and against the fastest enemy units.
+The first prototype walked out of the lunge in mid 3063, and two of its tested variants came to production later, in that year.
+|
+Capabilities: |
+Developed as one of the C3 Master carriers of the Swarm C3 Company Concept, the Knight was intended as a "long range" warrior, which will operate near the battlefield border.
+Its first mission is to maintain the C3 Command structure, feeding information from its controlled lance to the Company Master unit. To do that, it has to operate in the border of the battlefield, within the C3 contact range with the units inside it.
+Its secondary missions includes:
+Defends itself from the enemy fast machines;
+Long range fire protection to the units inside the battlefield;
+Defend the support units.
+As one of key machines of the C3 system command structure, it has to avoid direct combat as much as possible or deal with their opponents as fast as possible. Its both variants were developed under the same concept: inflict as damage as possible before they get close.
+The main variant, labeled "L", uses a better maneuver capacity of five Standard Jump Jets and a pair of ER Large Lasers linked with a Target Computer to weak the enemies, maintaining three ER Small Lasers as secondary weapons for close combat.
+The secondary, labeled "M", lacks the jump capability, but has four Artemis IV equipped LRM 5 as its main weaponry, and four ER Medium Lasers to close combat, complemented by an Anti-Missile System.
+The main variant performed a slight better in the preliminary tests, but both were scheduled to full production.
+|
+Configuration / Variants: |
+All Knights variants were developed over the same base, a 70 Ton machine, with an Endo Steel Chassis and a 350 XL Fusion engine.
+Equipped with 13,5 Ton of Standard Armor, a Guardian ECM and the C3 Master Computer, this mech has 54 Km/h of cruise speed and is great command platform.
+Two variants were developed, one Laser oriented and another Missile oriented.
+Type/Model : Swarm Knight SWM-2K
+Tech : Inner Sphere / 3060
+Config : Biped BattleMech
+Rules : Level 2, Standard design
+Mass : 70 tons
+Chassis : Foundation Ultralight Endo Steel
+Power Plant : 350 Magna XL Fusion
+Walking Speed : 54,0 km/h
+Maximum Speed : 86,4 km/h
+Armor Type : Durallex Heavy Standard
+Communications System : Sipher CommCon SCU-4 w. Guardian ECM Suite
+Targeting & Tracking System : Matabushi Sentinel
+Manufacturer : Orochi Teppo
+Location : Marshdale
+The Swarm Knight Model L exchanges firepower for maneuverability and accuracy. Its five jump jets allow it jumps 150 meters and the addition of a Target Computer and 2 ER Large Laser makes it a dangerous sniper.
+Their main problem is the lack of firepower at close combat, where its pilot has to use its accuracy to defeat its enemy with only three ER Short Lasers.
+Model L
+BV : 1.652 (+158 for C³)
+Cost : 19.031.981 C-Bills
+Jump Jets : 5 Chilton 460 Standard Jump Jets
+Jump Capacity : 150 meters
+Equipment :
+1 Matabushi Coordinator C³ Master Computer
+1 Matabushi Guardian Guardian ECM
+1 Orochi Teppo SureTag Targeting Computer
+Armament :
+2 Diverse Optics Type 30X ER Large Lasers
+3 Diverse Optics Type ER Small Lasers
+Without the jump capability of the Model L, the Model M relies in its secondary weapons, four ER Medium Lasers, to finish its close combat skirmishes. But it was intended to make some hard damage in them, using its four Artemis IV equipped LRM 5, before they could get too close.
+An Anti-Missile System in the head completes the design, but with only one Ton of ammunition, it could be not so helpful if the mech was discovered too fast in a combat.
+Model M
+BV : 1.397 (+162 for C³)
+Cost : 19.545.806 C-Bills
+Jump Jets : None
+Jump Capacity : 0 meters
+Equipment :
+1 Matabushi Coordinator C³ Master Computer
+1 Matabushi Guardian Guardian ECM
+Armament :
+4 Shigunga LRM 5s w/ Artemis IV
+4 Diverse Optics Type ER Medium Lasers
+1 Deprus Swarmshot Anti-Missile System
+|
+Battle History: |
+Don't tested in a live field yet ...
+|
+Deployment: |
+The first Swarm C3 Company was delivered to DCMS in 3064 to field tests. It was a reinforced company with a total of 15 units, where two of them are Swarm Knights, one of each variant developed.
+Later, that year, they were assigned to further tests against conventional DCMS troops.
+|
+|
+|
+|
+|
+|

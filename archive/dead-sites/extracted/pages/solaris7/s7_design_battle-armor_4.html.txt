@@ -1,0 +1,225 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=4
+WAYBACK CAPTURE: 20071012184758
+FILE: pages/solaris7/s7_design_battle-armor_4.html
+TITLE: Elemental Mk. II
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #4
+TUESDAY, MAY 04, 2004
+UPDATE: 2/4/2005
+1612 DOWNLOADS
+Elemental Mk. II |
+Level: |
+Custom Level 2 / 3055 |
+Technology: |
+Clan Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+Elemental HMB (Heavy Metal Battle Armor) File |
+Faction Availability |
+|
+Clan Blood Spirit |
+Clan |
+|
+Clan Burrock |
+Clan |
+|
+Clan Cloud Cobra |
+Clan |
+|
+Clan Coyote |
+Clan |
+|
+Clan Diamond Shark |
+Clan |
+|
+Clan Fire Mandrill |
+Clan |
+|
+Clan Ghost Bear |
+Clan |
+|
+Clan Goliath Scorpion |
+Clan |
+|
+Clan Hell's Horse |
+Clan |
+|
+Clan Ice Hellion |
+Clan |
+|
+Clan Jade Falcon |
+Clan |
+|
+Clan Nova Cat |
+Clan |
+|
+Clan Snow Raven |
+Clan |
+|
+Clan Star Adder |
+Clan |
+|
+Clan Steel Viper |
+Clan |
+|
+Clan Wolf |
+Clan |
+|
+Clan Wolf in Exile |
+Clan |
+|
+BATTLEROM IMAGE JUNE 12, 3055 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+Type/Model: |
+Elemental Mark II |
+Tech: |
+Clan / 3054 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+10.8 km/h |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Standard |
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+One of several new designs seen on the fields of battle, the Mark II Elemental is indistinguishable from the normal Elemental, from afar or even during close inspection. The Mark II is a recent design, first appearing among the Hell's Horses, whose use of combined arms is well known.     Like the heavier Ull design, the Mark II is intended to provide long range fire support to regular Elementals. Unlike the Ull however, the Mark II can perform just like a regular Elemental suit, swarming the enemy.
+Capabilities:
+The Mark II is a standard one-ton suit of battle armor, encasing the mighty bred-for-war Elemental.   The Mark II has all of the attributes of the basic Elemental, the only difference being in the armament.   The Mark II goes back to the traditional use of a fixed primary weapon, being a Small Laser.   The left arm sports the traditional hardpoint, which can carry a point light machine gun, but typically reserved for a submachinegun, hand flamer, or combat shotgun.   Instead of the traditional detachable SRM Pack with two vollies, the Mark II version carries an impressive two-tube LRM Pack, with a total of three vollies or six missiles.   Once all six missiles are fired, the pack can be jettisioned for increased mobility.   It was the inclusion of a six-missile magazine that forced scientists to scrap the modular weapon mount in favor of the standard laser armament.
+Deployment
+Elemental Mark II's, also known as Elemental 2's are often deployed in stars of two Mark II's and three originals.   The 2's provide covering fire, while the originals leapfrog in close to swarm.   The Elemental 2's appearance on the battlefield has come as a great surprise to a number of enemies, who weren't expecting to be hit from afar.
+Type/Model: |
+Elemental Mark II |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid with HarJel |
+0 |
+250 |
+Motive System: |
+Ground Movement (1 MP) |
+0 |
+0 |
+|
+Jump Jets (3 MP) |
+0 |
+150 |
+Armor Type: |
+10 Points Standard |
+0 |
+250 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Battle Claw |
+0 |
+15 |
+Right Arm: |
+None |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Detachable Missile Pack |
+Body |
+|
+0 |
+10 |
+|
+LRM 2 |
+Body |
+3 |
+3 |
+120 |
+|
+Small Laser |
+RA |
+30 |
+1 |
+200 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+1 |
+5 |
+|
+(Anti-Personnel Weapon Space) |
+LA |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+5 |
+1,000 |
+|
+Slots & Mass Left: |
+|
+|
+5 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+712,750 C-Bills, Including Trooper Training Costs of 200,000 C-bills |
+Battle Value: |
+59 (295 for 5) |
+Cost per BV: |
+8,691 (without Trooper Training costs) |
+Weapon Value: |
+54 (Ratio=.92) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 3,   Specials: mec, car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 9/8/8/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: -1, Running: -2, Sprinting: -3 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +4,   DEX: -1,   RFL: -1 |
+|
+Equipment Rating: F/D/E |
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Spectre |
+0 |
+9/2/2004 |
+|
+The AP slot in this one also weighs 200 kg. WHat is the weight of the AP mount plus an AP weapon?
+|
+|

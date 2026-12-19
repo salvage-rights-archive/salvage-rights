@@ -1,0 +1,465 @@
+SOURCE: http://www.solaris7.com/TRO/Spaceship/ShipInfo.asp?ID=879
+WAYBACK CAPTURE: 20071013074246
+FILE: pages/solaris7/s7_design_ship_879.html
+TITLE: Vigilance Class Battlecruiser
+
+Checking for Vigilance_Class_Battlecruiser879.hma
+Checking for 879.hma
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #879
+SATURDAY, JANUARY 27, 2007
+UPDATE: 1/28/2007
+170 DOWNLOADS
+Vigilance Class Battlecruiser  |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Warship |
+Tonnage: |
+800,000 Tons |
+Designer: |
+Kit |
+Armory: |
+Custom Naval TRO |
+Vigilance Class Battlecruiser HMA (Heavy Metal Aero) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE SEPTEMBER 19, 2753 |
+** FOR ISF USE ONLY ** |
+|
+|
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Vigilance Class Battlecruiser |
+Tech: |
+Inner Sphere / 2752 |
+Vessel Type: |
+WarShip |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+800,000 tons |
+Inner Sphere / 2752: |
+First Gen Syrtis Excaliber |
+K-F Drive System: |
+KF King III |
+Length: |
+791 meters |
+Sail Diameter: |
+1,134 meters |
+Power Plant: |
+Modified Syrtis Pulsar Mark IV Standard
+|
+Safe Thrust: |
+4 |
+Maximum Thrust: |
+6 |
+Armor Type: |
+Boeing C-tran Ferro-carbide |
+Armament:
+14 Medium NPPC
+8 NAC/10
+4 Barracuda
+10 NL45
+4 White Shark
+8 NAC/30
+Manufacturer:    New Syrtis Shipyards
+Location:    New Syrtis
+Communications System:    Rander 100
+Targeting & Tracking System: Rander Crosshairs
+Overview:
+**********
+I tell you, it is a damn shame that those lying bastards at Daussault-Shimmon Enterprises won the bid back in '57.   I know better than most, was a part of the team that tested both the Cameron and Vigilance design prototypes.   Got to compare 'em and there was just no comparison. Sure the Cameron was bigger, and had the better weapons, but once you actually set foot on them... well... There was just something about that Vigilance.   Something solid.   Reliable.   A certain elegance that just made it a joy to operate.   Honestly I was sold from the beginning.
+Instead we got that steaming pile they dared to name after our First Lord.   Hell, it wasn't even half as good as the prototype!   Later we were given the Black Lion which was better, but it still lacked that certain something.   A damn shame, I tell you.   Just a goddamn shame.
+--Attributed to Admiral Kozlov of the SLDF
+-------------
+In at this gate none pass the vigilance here placed.
+-Plaque at the helm of the FSS Vigilance
+**********
+The Vigilance Class Battlecruisers are a perfect example of the right design at the right time getting passed over because of bureaucracy and political power-plays.   When the Star League Defense Force announced that it would accept bids to produce a new class of cruiser the New Syrtis Shipyards teamed up with Rander Communications Equipment Inc. to win the bid.
+The prototypes were presented in 2657 the Vigilance actually got the best review from the initial tests.   However there were several factors that started working against it.   First was the fact that the design was considered lightly armed, something that the Admiralty at the time looked down on since they specifically wanted something with "the firepower of a battleship."   There were also claims that the Vigilance was too fast for a battlecruiser, a surprising comment considering that the SLDF had specifically asked for a ship capable of sustained 2G burns.
+In addition, New Syrtis Shipyards was not located in the Terran Hegemony while Daussault-Shimmon Enterprises was; a vital consideration since approval for funds would need to go past the Admiralty of the SLDF, which was primarily from the Terran Hegemony and under political pressure to make the design a 'home project' in order to provide jobs.   That the Daussault-Shimmon Enterprises design had the lowest bid certainly helped as well.
+What proved to be the nail in the coffin of the Vigilance as far as the SLDF was concerned was the announcement that Daussault-Shimmon Enterprises planned to name their new battlecruiser design the Cameron Class.   While clearly pandering to the Terran Hegemony and the First Lord, the move worked to secure the bid for the new shipyard.
+Because New Syrtis Shipyards had believed with some confidence that their bid would be accepted due to it's clearly superior design, further research had already been started.   Rather than abandon the plans and accept the loss, the current CEO of the company looked for another buyer in the most logical place: House Davion.   While the Edict of 2650 had cut the house militaries in half to curtail non-SLDF military spending, this restriction did not restrict research.   As a result the New Syrtis Shipyards, with the help of Rander Communications Equipment Inc., were able to convince Prince Alexander Davion to approve funding to complete the project.   This was done with the understanding that the AFFS would have exclusive rights to the design should the opportunity to build it present itself.
+The design phase was completed in 2668, however production would have to wait until 2752 when the Successor States were able to push through the amendment to the Edict of 2650.   During this breif time before the Amaris Coup the Federated Suns would take advantage of this amendment to build a total of 30 Vigilance Class Battlecruisers.
+Capabilities:
+The Vigilance was designed around the concept of a durable escort craft for the Star League Defense Force, though it would ultimately serve under the Federated Suns banner.   As envisioned by the designers of the New Syrtis Shipyards the Vigilance would be able to keep up with most DropShips, carry enough firepower to destroy or cripple any threat encountered, and have thick enough armor to fight in repeated engagements and continue escort duties without needing repairs.
+Because the New Syrtis Shipyards wanted to produce an effective design a huge amount of work was done on getting the basics right.   As a result the early phases only saw work being done on continually refining the ship superstructure and hull shape for strength and maneuverability, designing a reliable engine for speed, and laying out the ship decks to maximize efficiency.   It was presumed, correctly, that once these details were settled the design crew could deal with other details, such as what would be a suitable armament.
+The hull featured a thick bulwark of heavily reinforced bulkheads.   These were deemed necessary to provide maximum durability and to support the ambitious double hull design envisioned by the New Syrtis Shipyard design team.   Taking a cue from the designers of old submarines on Terra, the double hull idea had a great advantage over more conventional hull designs.   The interior hull was designed specifically to withstand the forces associated with maneuvering the new battlecruiser and gave the massive 800,000 ton WarShip the ability to perform maneuvers usually reserved for smaller ships.
+The outer hull, on the other hand, was made to withstand stresses associated enemy weapons fire almost exclusively.   It was on the outer hull that ship carried nearly a full 1,300 tons of Boeing C-tran Ferro-carbide, something that was a serious departure from most designs of the time but would be seen again when the Star League eventually admitted to the flaws of the Cameron Battlecruiser and had it replaced with the Black Lion.   This same thick armor hide would prove to be a significant boon to the Vigilance, enabling it to continue escorting friendly DropShips even after fighting off an enemy attack.
+In order to propel the 800,000 ton battlecruiser the designers looked to the new Syrtis Pulsar Mark IV's.   Although these engines were specifically designed with Corvette's in mind, the design team saw them as the answer to the problem of getting a huge 800,000 ton ship to hold a 2 G acceleration when most engine designs for larger warships would buckle if subjected to more than 1.5 G's for extended periods of time.   The Syrtis Pulsar Mark IV, by contrast, was specifically designed to withstand 2-2.5 G's for long durations.
+The design team determined that in order to reach the desired 2 G acceleration they would need four of the Syrtis Pulsar's which led to a problem.   With each engine weighing in at 48,000 tons there was not enough room to fit all four into the ship's aft.   This necessitated a massive redesign of the Syrtis Pulsar Mark IV with the intent to keep the engine concept and power the same, but reduce the bulk by arranging the inner workings into a more compact arrangement.
+With the basics covered the designers turned their attention to providing weapons for the ship.   In this respect the designers decided to mount a mixture of long range energy weapons, Medium NPPC's and NL45's, and low caliber NAC10's supported by Barracuda and White Shark missile tubes.   When initial simulations showed that this did not provide ample stopping power the designers also added a few NAC30's in the broadside, giving the Vigilance enough of a punch to deal with most threats.
+This mixture of munition and energy weapons was decided upon in order to provide a balance between heat efficiency of the design and its ability to have the endurance for long battles.   It also increased the amount of time the Vigilance Class could spend in battle before requiring additional ammunition supplies to refill its stores.
+Rather than mounting anti-fighter defenses the designers took two approaches in order to deal with the 'lesser threats.'   The first was the standard inclusion of a fighter escort that the Vigilance could launch at any time it anticipated contact with enemy fighter craft.   The second approach was the inclusion of a full 6 docking hard points, which was considered sufficient to help transport the DropShips the Vigilance would be required to protect and provide enough extra DropShip capacity to bring along one or two Assault Ships (generally a Leopard CV).
+Battle History:
+Initially designed as an escort craft, there was nobody who anticipated that the Vigilance Battlecruisers would often see combat against threats much larger than pirate bands or the odd enemy raiding corvette.   Then again, at the time the Vigilance Battlecruisers were designed nobody would have predicted the fall of the Star League in under 100 years or the destructive wars that would follow.
+Through the remaining years of the Star League the Vigilance Class Battlecruisers mostly served as an escort for military supply DropShip convoys operating in areas that were pirate hot spots or near the boarders of other nations.   In this capacity the Vigilance Battlecruisers generally only faced off against pirate craft.   Early on many pirate ships were surprised to discover the impressive acceleration of the Vigilance made it difficult or impossible to escape.
+The class was considered proven in battle by 2763 when the FSS Gallant managed to almost completely destroy a flotilla of pirate ships that launched an overly ambitious attempt to remove the craft that was preventing them from plying their trade freely in the region.   The pirates expected to quickly overwhelm the Gallant and destroy it before the large naval class weapons could turn the tide against them, a tactic which had been used successfully in several other instances.   Instead they found that the Gallant was able to shrug off almost all of their attacks while being easily able to outmaneuver most of the attacking ships in order to deliver devastating broadsides.   By the time the pirates fell back over half their ships had been gutted by NAC and NPPC fire.   Once the fighting had been settled the Gallant continued its escort duties, completing the remaining 8 months in its tour before returning to port for repairs to its armor.
+After the FSS Gallant 's highly publicized battle most pirate groups would chose to simply avoid a Vigilance Battlecruiser rather than risk the near certainty of destruction or capture at its hands.   It wouldn't be until the dissolution of the Star League that the Vigilance Class would again be tested, this time against the WarShips of other houses.   Early on this caused problems as the commanders of Vigilance Battlecruisers were used to dealing with pirates which use vastly different tactics.   Several Vigilance's were lost due to commanders who failed to adapt.
+During this time the FSS Capable and her crew became heros when protecting vital supplies from a Kuritan attack during the counter-stroke to expel the Draconis Combine from the Federated Suns in 2801.   The Capable maneuvered to block the way as the DropShip flotilla started speeding toward its destination planet.   Although most of the lighter Kuritan ships were forced off before significant damage could be done to the convoy the Capable still had to deal with a powerful McKenna Battleship which was enroute to bombard planet-side Davion forces.
+[Editor's Note: It is not exactly clear which McKenna Battleship the FSS Capable engaged, though sources point to either the DCS Yofune Nushi (formerly the SLS Star Lord ) or the DCS Tsunami (formerly the SLS Ian ) which had both been purchased from the Star League Defense Force.   Draconis Combine records are not particularly helpful in determining which of these two ships it was as the incident was covered up to prevent further demoralization of their troops.]
+For several days the FSS Capable faced off with the McKenna at a stand still.   The McKenna couldn't catch the faster Capable , but the Capable did not have enough weapons to compete with the larger McKenna Battleship.   As a result the McKenna continued its advance on the planet while the Capable 's commander tried to identify a chink in the larger ship's defenses.   With time running out and the McKenna quickly approaching the planet, the commander made a desperate wager.
+Ordering a sudden attack on the McKenna using ellipitical approach, the commander brought his Vigilance Battlecruiser in range to exchange a couple brief broadsides.   Although the results were devastating for the lighter battlecruiser, the hull managed to remain intact and the Capable was able to escape out of the McKenna's weapon range before feigning drive trouble.   The commander of the McKenna, confident that he could capture or destroy his foe, ordered that his battleship continue engaging the Capable , never realizing that somehow the small Battlecruiser managed to stay just outside of weapon range.
+Suddenly the Capable turned back on the McKenna and fired up its drive systems to their maximum output.   Unable to respond nearly as quickly, the McKenna found itself on a collision course with the FSS Capable .   While the impact did not destroy either ship, the commander of the Capable was not quite finished.   Having led the McKenna to a pirate point, he ordered his warship to perform a blind jump.   The ensuing catastrophe completely obliterated both ships in an explosion that could be seen from the planet below.
+Variants:
+Although no variants of the Vigilance Class Battlecruiser were produced during the production run there were several standard versions that eventually appeared as the ships underwent various refits.   Most popular was the replacement many of the NAC's with additional NPPC's.   While this did also require the mounting of additional heat sinks in the most extreme refits, the change made the Vigilance Class able to operate almost independently of ammunition supplies.
+A second refit extended the fighter cubicles into the cargo bay.   Although this usually caused a significant reduction in the cargo space available, the increased fighter compliment was a necessary stop-gap measure to protect the class from enemy fighter swarms.
+Notable Vessels & Crews:
+FSS Vigilance - Launched 2753
+FSS Capable - Launched 2757
+FSS Gallant - Launched 2761
+FSS Pathfinder - Launched 2763
+Deployment
+The Vigilance Class Battlecruisers served out their early years defending military supply convoys in high risk areas.   This matched them up against pirate forces.   Although this didn't result in battles that would make the class famous, there were several distinct instances where the Federated Suns decided to promote the engagements in order to increase public confidence in their military.
+It wasn't until the First Succession War that the Vigilance Class would be tested against 'true' warships of other houses.   When the Draconis Combine attacked the Federated Suns in 2787 the majority of Vigilance Battlecruisers were spared the onslaught because they were with the bulk of the Federated Suns military along the Capellan March.   Only the FSS Vigilance and the FSS Pathfinder would be present on the Draconis Combine front when the fighting started, although their fate is unknown.   They were last seen enroute to help relive the planet of Clovis and both ships were eventually presumed destroyed.
+The remaining Vigilance Battlecruisers would not have the chance to meet the Kuritan juggernaut until the Federated Suns began to launch counter-offensives following the slaughter of Kentares IV.   During these initial spontaneous counter-offensives commanders were given a large degree of freedom to engage the Draconis Combine as they saw fit, and many Vigilance commanders would group together and launch assaults against the Combine navy.   By using their superior maneuverability they could avoid any foe that would pose a serious threat to their ships and catch up to many lighter targets which were less protected.   Although the Vigilance Battlecruisers would be placed back on convoy guard duty once more for the 2801 counter-offensive the Federated Suns would remember the effectiveness of the class.
+By the end of the First Succession War the fighting had taken a heavy toll on ships of all Successor State fleets.   While the Vigilance Class had suffered from the fighting too, its primary role as a convoy escort had exposed it to less of the fighting than most ships of its weight class.   As a result of this many of the Vigilance Battlecruisers underwent various refits during the lull between the First and Second Succession wars before being returned to service to replace ships of the line that had been lost.
+During the Second Succession War the bulk of the Vigilance Battlecruisers were positioned along the Davion-Kurita boarder.   Although the remaining Vigilance Battlecruisers served well in this capacity, it also took a heavy toll on their number in quick order.   Many Kurita commanders had taken to using aerospace fighter swarms to take down the nimble battlecruisers rather than attempt to catch them with their own WarShips.   When it was discovered that the entire class was completely helpless against strike craft without the aid of its fighter compliment due to a complete lack of anti-fighter weapons there were attempts correct the problem by doubling the fighter escort of the remaining ships.   This ultimately had little effect and by the end of the Succession War each Vigilance Battlecruiser had been destroyed by the Kuritans.
+-------------
+*** 3067 Errata ***
+The FSS Vigilance has recently been rediscovered in an uninhabited system just one jump from the planet Clovis.   Identified by the plaque at its helm, the Battlecruiser has heavy damage across its entire hull.   According to various crew logs the FSS Vigilance and the FSS Pathfinder were ambushed shortly after jumping into the Clovis system.   The FSS Pathfinder was lost in the initial exchanges against numerically superior Kuritan ships, but the Vigilance managed to slip away.   It appears that battle damage had caused problems with the K-F Drive, and it failed following the ship's final jump to the uninhabited system.
+Currently there are plans inside the AFFS to attempt a salvage operation.   An initial survey of the FSS Vigilance has concluded that the replacement of several key parts in the K-F Drive might be enough to enable the Vigilance to jump to the Shipyard at Galax.   Such an operation would undoubtebly be risky, however, so plans are perform the jumps with a skeleton crew.   This operation is slated to happen in 3072.
+Class/Model/Name: |
+Vigilance Class Battlecruiser |
+Mass: |
+800,000 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+Standard |
+192,000.00 |
+K-F Hyperdrive: |
+Compact (Integrity = 16) |
+362,000.00 |
+Jump Sail (Detachable): |
+(Integrity = 4) |
+70.00 |
+Structural Integrity: |
+80 |
+64,000.00 |
+Safe Thrust: |
+4 |
+|
+Maximum Thrust: |
+6 |
+|
+Heat Sinks: |
+2,600 Single |
+1,936.00 |
+Fuel & Fuel Pumps: |
+|
+7,917.00 |
+Bridge & Controls: |
+|
+2,000.00 |
+Food & Water: |
+(365 days supply) |
+633.50 |
+Armor Factor: |
+1,072 Ferro-carbide |
+1,279.50 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Capital Scale) |
+|
+|
+|
+|
+|
+Fore: |
+|
+200 |
+|
+|
+|
+|
+|
+Fore Left / Right: |
+178 / 178 |
+|
+|
+|
+|
+|
+Aft Left / Right: |
+|
+178 / 178 |
+|
+|
+|
+|
+|
+Aft: |
+|
+160 |
+|
+|
+|
+|
+Equipment & Options: |
+|
+|
+|
+|
+|
+|
+|
+Cargo: |
+|
+|
+Bay 1: |
+Fighters (12) with 6 doors |
+1,800.00 |
+|
+Small Craft (2) with 2 doors |
+400.00 |
+Bay 2: |
+Cargo (1) with 1 door |
+35,000.00 |
+|
+|
+|
+DropShip Capacity: |
+6 Docking Hardpoints |
+6,000 |
+Grav Decks: |
+|
+|
+Grav Decks #1 - 2: |
+(100-meter diameter) |
+200 |
+Life Boats: |
+25 (7 tons each) |
+175 |
+Escape Pods: |
+30 (7 tons each) |
+210 |
+Crew and Passengers: |
+|
+|
+55 Officers (46 minimum) |
+|
+0.00 |
+175 Crew (150 minimum) |
+|
+0.00 |
+55 Gunners (48 minimum) |
+|
+0.00 |
+28 Marines |
+|
+0.00 |
+34 Bay Personnel |
+|
+0.00 |
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+2 Medium NPPC |
+Nose |
+18 |
+18 |
+18 |
+18 |
+270 |
+3,600.00 |
+2 NAC/10(20 rounds) |
+Nose |
+20 |
+20 |
+20 |
+-- |
+60 |
+4,004.00 |
+2 Barracuda(20 msls) |
+Nose |
+4 |
+4 |
+4 |
+4 |
+20 |
+780.00 |
+2 Medium NPPC |
+FL/R |
+18 |
+18 |
+18 |
+18 |
+540 |
+7,200.00 |
+2 NL45 |
+FL/R |
+9 |
+9 |
+9 |
+9 |
+280 |
+3,600.00 |
+2 White Shark(20 msls) |
+FL/R |
+6 |
+6 |
+6 |
+6 |
+60 |
+2,080.00 |
+2 Medium NPPC |
+L/RBS |
+18 |
+18 |
+18 |
+18 |
+540 |
+7,200.00 |
+2 NAC/30(20 rounds) |
+L/RBS |
+60 |
+60 |
+60 |
+-- |
+400 |
+14,032.00 |
+2 NAC/30(20 rounds) |
+L/RBS |
+60 |
+60 |
+60 |
+-- |
+400 |
+14,032.00 |
+2 Medium NPPC |
+AL/R |
+18 |
+18 |
+18 |
+18 |
+540 |
+7,200.00 |
+2 NL45 |
+AL/R |
+9 |
+9 |
+9 |
+9 |
+280 |
+3,600.00 |
+2 NAC/10(20 rounds) |
+AL/R |
+20 |
+20 |
+20 |
+-- |
+120 |
+8,008.00 |
+2 NL45 |
+Aft |
+9 |
+9 |
+9 |
+9 |
+140 |
+1,800.00 |
+2 NAC/10(20 rounds) |
+Aft |
+20 |
+20 |
+20 |
+-- |
+60 |
+4,004.00 |
+2 Barracuda(20 msls) |
+Aft |
+4 |
+4 |
+4 |
+4 |
+20 |
+780.00 |
+1 Lot Spare Parts (5.00%) |
+|
+|
+|
+|
+|
+|
+40,000.00 |
+TOTALS: |
+|
+|
+|
+|
+|
+3,730 |
+800,000.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,234,725,136 C-Bills |
+Battle Value: |
+117,428 |
+Cost per BV: |
+61,609.88 |
+Weapon Value: |
+72,069 (Ratio = .61) |
+Damage Factors:     |
+SRDmg = 3,270; MRDmg = 3,270; LRDmg = 2,583; ERDmg = 1,019 |
+Maintenance Point Value:     |
+MPV = 468,260 (73,130 Structure, 245,550 Life Support, 149,580 Weapons) |
+Support Points: |
+SP = 639,000 (136% of MPV) |
+BattleForce2: |
+(Not applicable) |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Knightmare |
+0 |
+1/28/2007 |
+|
+Only one glaring fluff mistake. The Edict of 2650 cut House Militaries in half and help curtail military spending in any realm other than the coffers of the SLDF. Consider jumping the design's date to sometime during or after the Coup, with the express purpose of possibily supplying the ship to a rebuilding SLDF (if it had stuck around) or because the AFFS saw the writing on the wall. (more plausible) Other than that, great writing, great work. Well done.
+cheers |
+Warhawk |
+5 |
+1/28/2007 |
+|
+Nice bit of fluff, very much in the style of KM with the historical information attached to it. The Davion in me is also appreciative of the ship.
+Just a shame that politics always has to mess up a good fleet class.
+Nice job. |
+Kit |
+0 |
+1/27/2007 |
+1/28/2007 |
+Ok, editing done. Lots of spelling corrections along with grammar corrections. Also got rid of a few extra spaces here and there. Finally, I realized that Knightmare was correct about the Edict of 2650, so I pushed the design's production back to 2753 when that edict was amended. |
+|

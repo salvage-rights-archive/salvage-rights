@@ -1,0 +1,114 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=120
+WAYBACK CAPTURE: 20061217121323
+FILE: pages/solaris7/s7_design_battle-armor_120.html
+TITLE: Zaitsev Power Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #120
+WEDNESDAY, JANUARY 05, 2005
+UPDATE: 2/10/2006
+850 DOWNLOADS
+Zaitsev Power Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere PA(L) Humanoid |
+Designer: |
+User S.D. |
+Armory: |
+Quantum-Tech Industries |
+|
+Faction Availability |
+|
+Star League |
+Star League |
+|
+BATTLEROM IMAGE FEBRUARY 2, 3062 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+Classic BattleTech Battle Armor Technical Readout
+VALIDATED
+Type/Model: Zaitsev Power Armor
+Tech/Era: Inner Sphere / 3062
+Chassis Type: Humanoid
+Weight Class: PA(L)/Exoskeleton (0 - 400 kg)
+Rules: Level 2, Standard design
+Ground Speed: 32.4 km/h
+Armor Type: Prototype Stealth
+R&D Start Date: Classified.
+Prototype Design and Production: Classified.
+Standard Production: Classified.
+==Overview:==
+Very little is known about the Zaitsev Power Armor: it was created
+for snipers to use, and as such falls under the jurisdiction of
+the Special Operations Executive, the covert-warfare arm of the
+OCDF.
+==Capabilities:==
+Primarily a way supporting and protecting a highly trained sniper,
+Zaitsev armor is light and designed to provide concealment without
+hindering mobility: almost half its weight is taken up with the
+latest word in stealth armor.
+The main armament is a snipers rifle, typically the Minolta-9000,
+but this is often swapped for a different weapon, depending on the
+choice of the user. Back up is provided by a Firedrake Support
+Needler, added encase the sniper is spotted and cornered.
+Advanced heat-sensor allow the sniper to see through thin walls
+and other obstructions, enhancing their ability to find their
+target.
+==Battle History:==
+Classified.
+==Variants:==
+Due to the personal nature that Snipers tend to treat their armor,
+no two suits are identical.
+==Notable Battle Armor & Warriors:==
+Classified.
+==Deployment==
+Classified.
+------------------------------------------------------------------
+Type/Model: Zaitsev Power Armor
+Equipment: Slots Mass
+Chassis Type: PA(L) Class Humanoid 0 80
+Motive System: Ground Movement (3 MP) 0 50
+Armor Type: 2 Points Prototype Stealth 4 200
+Manipulators:
+Left Arm: Armored Glove 0 0
+Right Arm: Armored Glove 0 0
+Weapons and Equipment Loc Shots Slots Mass
+------------------------------------------------------------------
+Rifle, Sniper Minolta 9000 Rt Hand 10 0 0
+Firedrake Support Needler LA 30 1 50
+Heat Sensor Body 1 20
+------------------------------------------------------------------
+TOTALS: 6 400
+Slots & Mass Left: 0 0
+Calculated Factors:
+Total Cost: 372,606 C-Bills, Including Trooper
+Training Costs of 150,000 C-bills
+Battle Value: 10 (40 for 4) Weapon Value: 3 (Ratio=.30)
+Cost per BV: 22,260.6 (w/o Trooper Training costs)
+Damage Factors: SRDmg = 0 MRDmg = 0 LRDmg = 0
+BattleForce2: Class: IB MP: 3 Armor/Structure: 1 / 0
+Damage PB/M/L: -/-/- Overheat: 0
+Point Value: 0 Specials: mec, car4
+CBT:RPG Data: Armor Value (M/B/E/X): 4/5/6/5 Coverage: Full
+IR: +6, ECM: +6, Camo: 0
+Melee AP: 0, Target Size Modifier: -1
+Movement Modifiers:
+Walking: +4, Running: +8, Sprinting: +12
+Attribute Modifiers: STR: 0, DEX: 0, RFL: -1
+Equipment Rating: E/E/E
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+BobCat |
+0 |
+1/13/2005 |
+|
+Another nice design. You've already seen my complaints about dropping the name OCDF without telling us what it is. I'd use it if I were a sniper.
+Though I'm a bit curious about why a sniper designed in 3067 would still be using the bulky prototype armor. I'd propose using more modern stealth armor and upping that needler to something with a bit more punch. Really make people want to stay away, yknow? Or perhaps up the speed or add jump jets so that the sniper can run away. |
+|

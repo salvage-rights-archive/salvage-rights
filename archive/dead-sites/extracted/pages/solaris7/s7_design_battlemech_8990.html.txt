@@ -1,0 +1,220 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8990
+WAYBACK CAPTURE: 20071011152813
+FILE: pages/solaris7/s7_design_battlemech_8990.html
+TITLE: Strelkovy SAW-002
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8990
+WEDNESDAY, SEPTEMBER 19, 2007
+32 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8990]
+|
+Strelkovy SAW-002 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Biped |
+Tonnage: |
+25 Tons |
+Designer: |
+Queek One-Eye |
+Armory: |
+Strelkovy Armour Works |
+|
+Faction Availability |
+All Factions |
+Tags |
+militia |
+|
+BATTLEROM IMAGE FEBRUARY 1, 3067 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+SAW-002 Strelkovy
+Mass: 25 tons
+Chassis: SAW-SL01
+Power Plant: Clan 200 XL
+Cruising Speed: 86.4 km/h
+Maximum Speed: 129.6 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Ferro-Fibrous
+Armament:
+SAW ZIS-2RF
+SAW BM-S2
+Manufacturer(s):
+Strelkovy Armour Works
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+Overview:
+The Strelkovy, or infantryman, is one of the most
+commonly seen works of Strelkovy Armour Works due to
+the fact that it is designed as the mech equivalent of light
+infantry. Armed with a ZIS-2RF autocannon and the
+compact and ammo efficient BM-S2 missile pack, a
+Strelkovy can lay down a withering hail of fire from its
+autocannon at long ranges and switching to it's missiles
+when the enemy gets to close for comfort. The most
+interesting feature of the ZIS-2RF is that the ammunition is
+designed to be easily manufactured on even the most
+backwater of worlds, as most of the range is provided by
+the special barrel design. The BM-S2's ammo is
+occasionally hard for some poorer worlds to afford so a
+common variant switches out the BM-S2 for a BM-4
+missile pack, which is a dumbfire weapon. The Strelkovy
+and its variants are the main components of Strelkovy
+Armour Works' "Gvardeyskiy Strelkovy" program which
+aims to put Clan tech in the hands of even the poorest
+planetary defense forces.
+Type: SAW-002 Strelkovy
+Technology Base: Clan Custom
+Tonnage: 25
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+Mass |
+Internal Structure: |
+|
+|
+|
+2.5 |
+Engine: |
+200 XL |
+|
+|
+4.5 |
+|
+Walking MP: |
+8 |
+|
+Running MP: |
+12 |
+|
+Jumping MP: |
+0 |
+Heat Sinks: |
+10 |
+|
+|
+0.0 |
+Gyro: |
+|
+|
+|
+2.0 |
+Cockpit: |
+|
+|
+|
+3.0 |
+Armor Factor: |
+96 FF |
+|
+|
+5.0 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+8 |
+12 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+R/L Torso: |
+6 |
+9 |
+|
+R/L Torso (Rear): |
+|
+3 |
+|
+R/L Arm: |
+4 |
+8 |
+|
+R/L Leg: |
+6 |
+12 |
+BV : 569 Cost : 3390418
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+Ultra AC/2 |
+|
+RA |
+2 |
+1 |
+5.0 |
+@Ultra AC/2 (45) |
+|
+RT |
+1 |
+0 |
+1.0 |
+Streak SRM-2 |
+|
+LT |
+1 |
+2 |
+1.0 |
+@Streak SRM-2 (50) |
+|
+LT |
+1 |
+0 |
+1.0 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/25/2007 |
+|
+A militia unit with a XL engine? Isn't this a bit too much?
+I do understand Cowboy as this 'Mech might have range but will a militia unit be able to hit a jumping Spider and do enough damage to stop it before it can fire back? I doubt it.
+I would have preferred to see it with maybe a Large Laser or a PPC of any sort.
+By the way, you are carrying a little too much armor: the maximum is 89 points (which still makes 5 tons). |
+Queek One-Eye |
+0 |
+9/24/2007 |
+|
+I'm going to note that a) the armoury does have a program for homeguard units so that they CAN afford clan tech and be able to maintain it and b) this thing is not meant to really face anything beyond light mechs/vehicles and infantry. And on a related note this thing out ranges the Spider by quite a bit so it doesn't exactly need to outgun it. |
+Cowboy |
+2 |
+9/24/2007 |
+|
+hrmm.. The SDR-5V weighs five tons more, and is an innersphere battlemech. With the same walking and running, and a massive 8 jumping as well. I do believe it might out run, and out gun this design. Not to mention it can out run, and out gun without need of re-supply so much . Unlike this design.
+*shrugs* I just don't think it speaks enough for a light mech with an xl Engine. It should jump, and maybe have some kind of decent communications equipment, maybe tag or narc missle beacon or something.
+I guess though, for a 4 mil Price tag, I'd buy one if I could.. ( probably pull the weapons off and replace them with old innersphere medium lasers, but that's just me) |
+Ironraven |
+0 |
+9/20/2007 |
+|
+Too light for the XL engine. All the speed in the world won't mean much when an LL pokes a hole through the back plates and start to trash your engine. Very lightly armed, the UAC/2 would be much better off being swapped with an LL or ERLL.
+And homeguard units aren't going to have the scratch to buy ClanTech. Or maintain it. |
+|

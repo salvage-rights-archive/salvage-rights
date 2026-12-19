@@ -1,0 +1,523 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8653
+WAYBACK CAPTURE: 20071014042519
+FILE: pages/solaris7/s7_design_battlemech_8653.html
+TITLE: Lindorm Omni
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8653
+TUESDAY, JULY 03, 2007
+39 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8653]
+|
+Lindorm Omni |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+40 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE FEBRUARY 1, 3071 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model:    Lindorm Primary
+Tech:  Inner Sphere / 3071
+Config:        Biped OmniMech
+Rules: Level 2, Standard design
+Mass:  40 tons
+Chassis:       Endo Steel
+Power Plant:   240 Pitban Fusion
+Walking Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets:     4 Standard Jump Jets
+Jump Capacity: 120 meters
+Armor Type:    Standard
+Armament:
+2 Medium Lasers
+2 Small Lasers
+1 Streak SRM 6
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+------------------------------------------------------------------------------
+==Overview:==
+Its relativley late tonight so i will just work on fluff tomorrow.
+--------------------------------------------------------
+Type/Model:    Lindorm Primary
+Mass:  40 tons
+Equipment: Crits    Mass
+Int. Struct.:  67 pts Endo Steel    14      2.00
+(Endo Steel Loc: 2 LA, 2 RA, 4 LT, 3 RT, 1 CT, 1 LL, 1 RL)
+Engine:        240 Fusion    6     11.50
+Walking MP:   6
+Running MP:   9
+Jumping MP:   4
+Heat Sinks:     10 Double [20]       3       .00
+(Heat Sink Loc: 1 RT)
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       .00
+Armor Factor:  136 pts Standard      0      8.50
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     12 17
+Center Torso (Rear):  6
+L/R Side Torso:   10      15/15
+L/R Side Torso (Rear):      5/5
+L/R Arm:   6      12/12
+L/R Leg:  10      20/20
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Medium Laser   RT      3   1      1.00
+2 Small Lasers   RT      2   2      1.00
+1 Streak SRM 6   LT      4   15      3      5.50
+(Ammo Locations: 1 LT)
+1 Medium Laser   LT      3   1      1.00
+1 C³ Slave Unit  HD      0   1      1.00
+CASE Equipment:  LT  1       .50
+4 Standard Jump Jets:        4      2.00
+(Jump Jet Loc: 2 LT, 2 RT)
+--------------------------------------------------------
+TOTALS: 12  61     40.00
+Crits & Tons Left:  17       .00
+Calculated Factors:
+Total Cost:        5,092,325 C-Bills
+Battle Value:      960  (+70 for C³)
+Cost per BV:       5,304.51
+Weapon Value:      736 / 620 (Ratio = .77 / .65)
+Damage Factors:    SRDmg = 19;  MRDmg = 3;  LRDmg = 0
+BattleForce2:      MP: 6,  Armor/Structure: 3/3
+Damage PB/M/L: 4/2/-,  Overheat: 0
+Class: MM;  Point Value: 10
+Specials: omni, c3s
+BattleMech Technical Readout
+Type/Model:    Lindorm A
+Tech:  Inner Sphere / 3071
+Config:        Biped OmniMech
+Rules: Level 2, Standard design
+Mass:  40 tons
+Chassis:       Endo Steel
+Power Plant:   240 Pitban Fusion
+Walking Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets:     4 Standard Jump Jets
+Jump Capacity: 120 meters
+Armor Type:    Standard
+Armament:
+1 ER PPC
+1 Medium Pulse Laser
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+------------------------------------------------------------------------------
+--------------------------------------------------------
+Type/Model:    Lindorm A
+Mass:  40 tons
+Equipment: Crits    Mass
+Int. Struct.:  67 pts Endo Steel    14      2.00
+(Endo Steel Loc: 3 LA, 2 RA, 2 LT, 2 RT, 1 CT, 2 LL, 2 RL)
+Engine:        240 Fusion    6     11.50
+Walking MP:   6
+Running MP:   9
+Jumping MP:   4
+Heat Sinks:     10 Double [20]       3       .00
+(Heat Sink Loc: 1 RT)
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       .00
+Armor Factor:  136 pts Standard      0      8.50
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     12 17
+Center Torso (Rear):  6
+L/R Side Torso:   10      15/15
+L/R Side Torso (Rear):      5/5
+L/R Arm:   6      12/12
+L/R Leg:  10      20/20
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 ER PPC LT     15   3      7.00
+1 Medium Pulse Laser     CT      4   1      2.00
+1 C³ Slave Unit  HD      0   1      1.00
+4 Standard Jump Jets:        4      2.00
+(Jump Jet Loc: 2 LT, 2 RT)
+--------------------------------------------------------
+TOTALS: 19  57     40.00
+Crits & Tons Left:  21       .00
+Calculated Factors:
+Total Cost:        5,150,950 C-Bills
+Battle Value:      1,040  (+97 for C³)
+Cost per BV:       4,952.84
+Weapon Value:      719 / 719 (Ratio = .69 / .69)
+Damage Factors:    SRDmg = 15;  MRDmg = 7;  LRDmg = 4
+BattleForce2:      MP: 6,  Armor/Structure: 3/3
+Damage PB/M/L: 2/2/1,  Overheat: 0
+Class: MM;  Point Value: 10
+Specials: omni, c3s
+BattleMech Technical Readout
+Type/Model:    Lindorm B
+Tech:  Inner Sphere / 3071
+Config:        Biped OmniMech
+Rules: Level 2, Standard design
+Mass:  40 tons
+Chassis:       Endo Steel
+Power Plant:   240 Pitban Fusion
+Walking Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets:     4 Standard Jump Jets
+Jump Capacity: 120 meters
+Armor Type:    Standard
+Armament:
+2 Medium Pulse Lasers
+1 MRM 10
+1 Small Laser
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+--------------------------------------------------------
+Type/Model:    Lindorm B
+Mass:  40 tons
+Equipment: Crits    Mass
+Int. Struct.:  67 pts Endo Steel    14      2.00
+(Endo Steel Loc: 3 LA, 2 RA, 2 LT, 2 RT, 1 CT, 2 LL, 2 RL)
+Engine:        240 Fusion    6     11.50
+Walking MP:   6
+Running MP:   9
+Jumping MP:   4
+Heat Sinks:     10 Double [20]       3       .00
+(Heat Sink Loc: 1 RT)
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       .00
+Armor Factor:  136 pts Standard      0      8.50
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     12 17
+Center Torso (Rear):  6
+L/R Side Torso:   10      15/15
+L/R Side Torso (Rear):      5/5
+L/R Arm:   6      12/12
+L/R Leg:  10      20/20
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Medium Pulse Laser     RA      4   1      2.00
+1 Medium Pulse Laser     LA      4   1      2.00
+1 MRM 10 LT      4   24      3      4.00
+(Ammo Locations: 1 LT)
+1 Small Laser    CT      1   1       .50
+1 C³ Slave Unit  HD      0   1      1.00
+CASE Equipment:  LT  1       .50
+4 Standard Jump Jets:        4      2.00
+(Jump Jet Loc: 2 LT, 2 RT)
+--------------------------------------------------------
+TOTALS: 13  60     40.00
+Crits & Tons Left:  18       .00
+Calculated Factors:
+Total Cost:        4,934,387 C-Bills
+Battle Value:      876  (+56 for C³)
+Cost per BV:       5,632.86
+Weapon Value:      525 / 525 (Ratio = .60 / .60)
+Damage Factors:    SRDmg = 14;  MRDmg = 2;  LRDmg = 0
+BattleForce2:      MP: 6,  Armor/Structure: 3/3
+Damage PB/M/L: 3/2/-,  Overheat: 0
+Class: MM;  Point Value: 9
+Specials: omni, c3s
+BattleMech Technical Readout
+Type/Model:    Lindorm C
+Tech:  Inner Sphere / 3071
+Config:        Biped OmniMech
+Rules: Level 2, Standard design
+Mass:  40 tons
+Chassis:       Endo Steel
+Power Plant:   240 Pitban Fusion
+Walking Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets:     6 Standard Jump Jets
+Jump Capacity: 180 meters
+Armor Type:    Standard
+Armament:
+1 ER Medium Laser
+1 Large Pulse Laser
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+--------------------------------------------------------
+Type/Model:    Lindorm C
+Mass:  40 tons
+Equipment: Crits    Mass
+Int. Struct.:  67 pts Endo Steel    14      2.00
+(Endo Steel Loc: 3 LA, 2 RA, 3 LT, 1 RT, 1 CT, 2 LL, 2 RL)
+Engine:        240 Fusion    6     11.50
+Walking MP:   6
+Running MP:   9
+Jumping MP:   6
+Heat Sinks:     10 Double [20]       3       .00
+(Heat Sink Loc: 1 RT)
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       .00
+Armor Factor:  136 pts Standard      0      8.50
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     12 17
+Center Torso (Rear):  6
+L/R Side Torso:   10      15/15
+L/R Side Torso (Rear):      5/5
+L/R Arm:   6      12/12
+L/R Leg:  10      20/20
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 ER Medium Laser        RT      5   1      1.00
+1 Large Pulse Laser      LT     10   2      7.00
+1 C³ Slave Unit  HD      0   1      1.00
+6 Standard Jump Jets:        6      3.00
+(Jump Jet Loc: 3 LT, 3 RT)
+--------------------------------------------------------
+TOTALS: 15  58     40.00
+Crits & Tons Left:  20       .00
+Calculated Factors:
+Total Cost:        5,247,200 C-Bills
+Battle Value:      936  (+63 for C³)
+Cost per BV:       5,605.98
+Weapon Value:      586 / 586 (Ratio = .63 / .63)
+Damage Factors:    SRDmg = 14;  MRDmg = 4;  LRDmg = 0
+BattleForce2:      MP: 6J,  Armor/Structure: 3/3
+Damage PB/M/L: 2/1/-,  Overheat: 0
+Class: MM;  Point Value: 9
+Specials: omni, c3s
+BattleMech Technical Readout
+Type/Model:    Lindorm D
+Tech:  Inner Sphere / 3071
+Config:        Biped OmniMech
+Rules: Level 2, Standard design
+Mass:  40 tons
+Chassis:       Endo Steel
+Power Plant:   240 Pitban Fusion
+Walking Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets:     4 Standard Jump Jets
+Jump Capacity: 120 meters
+Armor Type:    Standard
+Armament:
+1 ER Large Laser
+2 Medium Pulse Lasers
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+--------------------------------------------------------
+Type/Model:    Lindorm D
+Mass:  40 tons
+Equipment: Crits    Mass
+Int. Struct.:  67 pts Endo Steel    14      2.00
+(Endo Steel Loc: 2 LA, 3 RA, 3 LT, 2 RT, 2 LL, 2 RL)
+Engine:        240 Fusion    6     11.50
+Walking MP:   6
+Running MP:   9
+Jumping MP:   4
+Heat Sinks:     10 Double [20]       3       .00
+(Heat Sink Loc: 1 RT)
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       .00
+Armor Factor:  136 pts Standard      0      8.50
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     12 17
+Center Torso (Rear):  6
+L/R Side Torso:   10      15/15
+L/R Side Torso (Rear):      5/5
+L/R Arm:   6      12/12
+L/R Leg:  10      20/20
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 ER Large Laser LT     12   2      5.00
+2 Medium Pulse Lasers    CT      8   2      4.00
+1 C³ Slave Unit  HD      0   1      1.00
+4 Standard Jump Jets:        4      2.00
+(Jump Jet Loc: 2 LT, 2 RT)
+--------------------------------------------------------
+TOTALS: 20  57     40.00
+Crits & Tons Left:  21       .00
+Calculated Factors:
+Total Cost:        5,080,950 C-Bills
+Battle Value:      990  (+91 for C³)
+Cost per BV:       5,132.27
+Weapon Value:      747 / 747 (Ratio = .75 / .75)
+Damage Factors:    SRDmg = 17;  MRDmg = 6;  LRDmg = 2
+BattleForce2:      MP: 6,  Armor/Structure: 3/3
+Damage PB/M/L: 3/2/1,  Overheat: 0
+Class: MM;  Point Value: 10
+Specials: omni, c3s
+BattleMech Technical Readout
+Type/Model:    Lindorm H
+Tech:  Inner Sphere / 3071
+Config:        Biped OmniMech
+Rules: Level 2, Standard design
+Mass:  40 tons
+Chassis:       Endo Steel
+Power Plant:   240 Pitban Fusion
+Walking Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets:     4 Standard Jump Jets
+Jump Capacity: 120 meters
+Armor Type:    Standard
+Armament:
+1 C³ Master Computer
+1 ER Large Laser
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+--------------------------------------------------------
+Type/Model:    Lindorm H
+Mass:  40 tons
+Equipment: Crits    Mass
+Int. Struct.:  67 pts Endo Steel    14      2.00
+(Endo Steel Loc: 2 LA, 3 RA, 3 LT, 2 RT, 2 LL, 2 RL)
+Engine:        240 Fusion    6     11.50
+Walking MP:   6
+Running MP:   9
+Jumping MP:   4
+Heat Sinks:     10 Double [20]       3       .00
+(Heat Sink Loc: 1 RT)
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       .00
+Armor Factor:  136 pts Standard      0      8.50
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     12 17
+Center Torso (Rear):  6
+L/R Side Torso:   10      15/15
+L/R Side Torso (Rear):      5/5
+L/R Arm:   6      12/12
+L/R Leg:  10      20/20
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 C³ Master Computer     LT      0   5      5.00
+1 ER Large Laser CT     12   2      5.00
+4 Standard Jump Jets:        4      2.00
+(Jump Jet Loc: 2 LT, 2 RT)
+--------------------------------------------------------
+TOTALS: 12  59     40.00
+Crits & Tons Left:  19       .00
+Calculated Factors:
+Total Cost:        7,058,450 C-Bills
+Battle Value:      866  (+57 for C³)
+Cost per BV:       8,150.64
+Weapon Value:      461 / 461 (Ratio = .53 / .53)
+Damage Factors:    SRDmg = 8;  MRDmg = 6;  LRDmg = 2
+BattleForce2:      MP: 6,  Armor/Structure: 3/3
+Damage PB/M/L: 2/1/1,  Overheat: 0
+Class: MM;  Point Value: 9
+Specials: omni, c3m
+BattleMech Technical Readout
+Type/Model:    Lindorm M
+Tech:  Inner Sphere / 3071
+Config:        Biped OmniMech
+Rules: Level 2, Standard design
+Mass:  40 tons
+Chassis:       Endo Steel
+Power Plant:   240 Pitban Fusion
+Walking Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+5 Medium Pulse Lasers
+1 Medium Laser
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+--------------------------------------------------------
+Type/Model:    Lindorm M
+Mass:  40 tons
+Equipment: Crits    Mass
+Int. Struct.:  67 pts Endo Steel    14      2.00
+(Endo Steel Loc: 2 LA, 2 RA, 5 LT, 2 RT, 2 LL, 1 RL)
+Engine:        240 Fusion    6     11.50
+Walking MP:   6
+Running MP:   9
+Jumping MP:   0
+Heat Sinks:     10 Double [20]       3       .00
+(Heat Sink Loc: 1 RT)
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       .00
+Armor Factor:  136 pts Standard      0      8.50
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     12 17
+Center Torso (Rear):  6
+L/R Side Torso:   10      15/15
+L/R Side Torso (Rear):      5/5
+L/R Arm:   6      12/12
+L/R Leg:  10      20/20
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+2 Medium Pulse Lasers    RT      8   2      4.00
+2 Medium Pulse Lasers    LT      8   2      4.00
+1 Medium Pulse Laser     CT      4   1      2.00
+1 Medium Laser   CT      3   1      1.00
+1 C³ Slave Unit  HD      0   1      1.00
+--------------------------------------------------------
+TOTALS: 23  55     40.00
+Crits & Tons Left:  23       .00
+Calculated Factors:
+Total Cost:        4,891,950 C-Bills
+Battle Value:      890  (+100 for C³)
+Cost per BV:       5,496.57
+Weapon Value:      889 / 889 (Ratio = 1.00 / 1.00)
+Damage Factors:    SRDmg = 24;  MRDmg = 1;  LRDmg = 0
+BattleForce2:      MP: 6,  Armor/Structure: 3/3
+Damage PB/M/L: 4/4/-,  Overheat: 1
+Class: MM;  Point Value: 9
+Specials: omni, c3s |
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+7/17/2007 |
+|
+Interesting variations over the energy boat concept.
+Some versions might run a little hot when alpha striking but not by much and nothing to really worry about.
+I have more doubts about the M version (not mobile enough to make the best use of its Medium Pulse Lasers) and the Command Version (a Medium 'Mech might be a bit too light if faced with headhunters but it is fast enough to escape most of them).
+My last idea would be to replace the standard lasers of the Primary Configuration with ER versions. It can afford it and this would increase its efficiency.
+An interesting concept that could be improved with fluff. |
+|

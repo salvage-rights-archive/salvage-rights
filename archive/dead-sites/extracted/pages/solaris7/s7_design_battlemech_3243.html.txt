@@ -1,0 +1,180 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3243
+WAYBACK CAPTURE: 20071012065941
+FILE: pages/solaris7/s7_design_battlemech_3243.html
+TITLE: G.S. Basic
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3243
+FRIDAY, MARCH 18, 2005
+UPDATE: 3/19/2005
+127 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3243]
+|
+G.S. Basic |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+40 Tons |
+Designer: |
+Ek chuah |
+Armory: |
+NOIDS R&D Facility |
+|
+Faction Availability |
+|
+Terran Alliance |
+Star League |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JUNE 12, 3050 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 240 |
+11.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+6 MP |
+Run: |
+9 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+9 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+2 |
+8 |
+Head |
+3 |
+8 |
+Center Torso |
+12 |
+16/8 |
+L/R Torso |
+10 |
+12/8 |
+L/R Arm |
+6 |
+12 |
+L/R Leg |
+10 |
+16 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+CT(R) |
+2 |
+5 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+2 |
+Machine Gun |
+RA |
+2 |
+1 |
+1 |
+Ammo (Machine Gun) 100 |
+RT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+2 |
+Machine Gun |
+LA |
+2 |
+1 |
+1 |
+Ammo (Machine Gun) 100 |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Guardian ECM |
+RT |
+2 |
+1.5 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+|
+Totals |
+|
+17 |
+12.5 |
+|
+Overview: |
+No, you're not seeing things, the ER Large Laser is mounted in the CT(R). WHATTA WORLD! |
+Capabilities: |
+. |
+Configuration / Variants: |
+Some pilots remove the MGs & their ammo in order to install a targeting computer and MASC. |
+Battle History: |
+. |
+Deployment: |
+. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+3/23/2005 |
+|
+Probably useful as a 'Mech made for running contest as the rear facing ER Large Laser could deal with 'Mechs left behind thanks to the MASC.
+Otherwise a really strange 'Mech. |
+|

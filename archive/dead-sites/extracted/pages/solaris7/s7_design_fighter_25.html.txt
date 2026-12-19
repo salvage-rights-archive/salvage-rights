@@ -1,0 +1,111 @@
+SOURCE: http://www.solaris7.com:80/TRO/Aerospace/FighterInfo.asp?ID=25
+WAYBACK CAPTURE: 20050905151016
+FILE: pages/solaris7/s7_design_fighter_25.html
+TITLE: Mustang RAF-51 1
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #25
+MONDAY, APRIL 19, 2004
+179 DOWNLOADS
+Mustang RAF-51 1 |
+Level: |
+Custom Level 2 / 3057 |
+Technology: |
+Inner Sphere Aerospace |
+Tonnage: |
+100 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Mustang RAF-51 HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE MAY 9, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Mustang RAF-51
+Tech: Inner Sphere / 3067
+Vessel Type: Aerospace Fighter
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 100 tons
+Power Plant: 300 XL Fusion
+Safe Thrust: 5
+Maximum Thrust: 8
+Armor Type: Standard
+Armament:
+1 ER Large Laser
+2 ER Medium Laser
+2 LRM 20+ArtIV
+2 Streak SRM 6
+2 Medium Pulse Laser
+------------------------------------------------------------------------------
+==Overview:==
+The mustang is a heavy fighter designed to attack dropships and small craft.
+She is pretty fast as well for a heavy fighter and has lethal medium range
+capability.
+==Capabilities:==
+When attacking the Mustang is hoped to fire and use up her LRM stores before
+closing in and finsihg off the target wtih her SRMS and mediums. Her large is
+only to be used when theLRMS are in use to minimize heat as its thought her
+closer ange firepower should be suffecient enough to finsih off any target.
+==Battle History:==
+A squadron of these were used to destroy an overlord A-3 during actions
+against mercenaries who happned to have one.
+==Deployment==
+Over 600 are in use. Many are assigned to space stations and air defense
+bases.
+------------------------------------------------------------------------------
+Class/Model/Name: Mustang RAF-51
+Mass: 100 tons
+Equipment: Mass
+Power Plant: 300 XL Fusion 9.50
+Thrust: Safe Thrust: 5
+Maximum Thrust: 8
+Structural Integrity: 10 .00
+Total Heat Sinks: 20 Double 10.00
+Fuel: 4.00
+Cockpit & Attitude Thrusters: 3.00
+Armor Type: Standard (408 total armor pts) 25.50
+Standard Scale Armor Pts
+Location: L / R
+Nose: 136
+Left/Right Wings: 102/102
+Aft: 68
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+1 ER Large Laser Nose 8 8 8 -- 12 5.00
+1 ER Medium Laser Nose 5 5 -- -- 5 1.00
+1 ER Medium Laser Nose 5 5 -- -- 5 1.00
+1 LRM 20+ArtIV RW 16 16 16 -- 6 11.00
+1 LRM 20+ArtIV LW 16 16 16 -- 6 11.00
+Ammo (LRM 20) 24 --- 4.00
+1 Streak SRM 6 RW 12 -- -- -- 4 4.50
+1 Streak SRM 6 LW 12 -- -- -- 4 4.50
+Ammo (Streak 6) 30 --- 2.00
+1 Medium Pulse Laser RW 6 -- -- -- 4 2.00
+1 Medium Pulse Laser LW 6 -- -- -- 4 2.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 50 100.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 17,201,700 C-Bills
+Battle Value: 2,380
+Cost per BV: 7,227.61
+Weapon Value: 3,038 (Ratio = 1.28)
+Damage Factors: SRV = 64; MRV = 29; LRV = 9; ERV = 0
+BattleForce2: MP: 5, Armor/Structure: 10 / 0
+Damage PB/M/L: 8/4/3, Overheat: 1
+Class: FH; Point Value: 24
+Specials: if
+|
+|
+|
+|
+|

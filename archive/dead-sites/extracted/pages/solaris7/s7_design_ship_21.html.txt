@@ -1,0 +1,147 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=21
+WAYBACK CAPTURE: 20050911185908
+FILE: pages/solaris7/s7_design_ship_21.html
+TITLE: Predator assault 1
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #21
+SATURDAY, APRIL 24, 2004
+353 DOWNLOADS
+Predator assault 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Warship |
+Tonnage: |
+9,000 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Predator assault HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE DECEMBER 27, 3067 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Predator assault
+Tech: Inner Sphere / 3067
+Vessel Type: Aerodyne DropShip
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 9,000 tons
+Power Plant: Standard
+Safe Thrust: 6
+Maximum Thrust: 9
+Armor Type: Standard
+Armament:
+2 Ultra AC/20
+1 Light Gauss Rifle
+1 Gauss Rifle
+7 Large Pulse Laser
+1 Medium Pulse Laser
+36 Small Pulse Laser
+10 LRM 20+ArtIV
+11 Streak SRM 6
+5 ER PPC
+2 Kraken-T
+------------------------------------------------------------------------------
+==Overview:==
+The predator is an assault dropship that carries battle armor as well.
+==Capabilities:==
+The predator is the latest entry into the area of assault dropships. Besides
+that she carries a battalion of battle armor troops as well. She is fast and
+her main duty is escorting dropships and warships into battle. Her firepower
+is designed for sheer stopping power. One of her additional features is the
+inclusion of 2 kraken-T missile launchers giving her a anti-warship bite.
+==Battle History:==
+During operations against the rebels 2 Predators were assigned as escorts to
+the carrier dropships. During operations at the beginging an enemy force
+centered around an Overlord A-3 and a couple of avengers attempted to attack
+the carrier dropships. The predators using thier fiercious firepower destroyed
+the enemy attack force while suffering light damage.
+==Deployment==
+12 are in use.
+------------------------------------------------------------------------------
+Class/Model/Name: Predator assault
+Mass: 9,000 tons
+Equipment: Mass
+Power Plant, Drive & Control: 3,510.00
+Thrust: Safe Thrust: 6
+Maximum Thrust: 9
+Structural Integrity: 20 900.00
+Total Heat Sinks: 214 Double 39.00
+Fuel & Fuel Pumps: 612.00
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 68.00
+Fire Control Computers: 73.00
+Food & Water: (10 days supply) 5.00
+Armor Type: Standard (1,340 total armor pts) 90.00
+Standard Scale Armor Pts
+Location: L / R
+Fore: 447
+Left/Right Wings: 335/335
+Aft: 223
+Cargo:
+Bay 1: Battle Armor Points/Squads (12) with 4 doors 120.00
+Cargo (1) with 12 doors 380.50
+Life Boats: 8 (7 tons each) 56.00
+Escape Pods: 8 (7 tons each) 56.00
+Crew and Passengers:
+4 Officers (4 minimum) 40.00
+5 Crew (2 minimum) 35.00
+15 Gunners (15 minimum) 105.00
+72 Bay Personnel .00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+2 Ultra AC/20(40 rounds) Nose 6(60) 6(60) -- -- 32 38.00
+1 Light Gauss Rifle(16 rounNose 2(23) 2(23) 2(23) 1(8) 1 13.00
+1 Gauss Rifle(16 rounds) 1 17.00
+3 Large Pulse Laser Nose 3(33) 3(27) -- -- 30 21.00
+1 Medium Pulse Laser 4 2.00
+6 Small Pulse Laser Nose 2(18) -- -- -- 12 6.00
+5 LRM 20+ArtIV(60 rounds) L/RW 8(80) 8(80) 8(80) -- 60 130.00
+5 Streak SRM 6(75 rounds) L/RW 6(60) -- -- -- 40 55.00
+2 ER PPC L/RW 2(20) 2(20) 2(20) -- 60 28.00
+6 Small Pulse Laser L/RW 2(18) -- -- -- 24 12.00
+1 Kraken-T(10 msls) L/RW 10 10 10 10 100 2,440.00
+2 Large Pulse Laser L/RW(A) 2(18) 2(18) -- -- 40 28.00
+6 Small Pulse Laser L/RW(A) 2(18) -- -- -- 24 12.00
+1 Streak SRM 6(15 rounds) Aft 1(12) -- -- -- 4 5.50
+1 ER PPC Aft 1(10) 1(10) 1(10) -- 15 7.00
+6 Small Pulse Laser Aft 2(18) -- -- -- 12 6.00
+1 Lot Spare Parts (1.00%) 90.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 459 9,000.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 840,542,400 C-Bills
+Battle Value: 21,322
+Cost per BV: 39,421.37
+Weapon Value: 13,412 (Ratio = .63)
+Damage Factors: SRV = 699; MRV = 422; LRV = 195; ERV = 54
+Maintenance: Maintenance Point Value (MPV) = 126,689
+(90,774 Structure, 11,820 Life Support, 24,095 Weapons)
+Support Points (SP) = 53,100 (42% of MPV)
+BattleForce2: MP: 6, Armor/Structure: 23 / 22
+Damage PB/M/L: 70/51/42, Overheat: 0
+Class: DL; Point Value: 213
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+acepilot_100 |
+0 |
+4/24/2004 |
+|
+Try taking off that lone LGR. It kinda sticks out like a sore thumb, and it doesn't match with the rest of the weapon suite, either. Also, I like the BA compliment in there. If you can, try to make space for a Small Craft or two, so this ship can launch boarding operations on enemy ships. |
+|

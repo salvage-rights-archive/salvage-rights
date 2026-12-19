@@ -1,0 +1,96 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2665
+WAYBACK CAPTURE: 20010527081742
+FILE: pages/solaris7/s7_old_weapons_2665.html
+TITLE: Tiger Pulse Laser (large)
+
+|
+Custom Weaponry |
+Tiger Pulse Laser (large) |
+BattleMech |
+|
+The Tiger is basically a large pulse laser with a nitrogen coolant system. Large Lasers generate a lot of heat and researchers at ACI have found a way to tone the heat done some using the same liquid nitrogen cooling system employed by the Raynor assault rifle we have made a good weapon better.
+|
+|
+Notes:  A version of the large pulse laser
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+- |
+8 |
+15 |
+24 |
+|
+|
+Weight: |
+7 tons |
+|
+Damage: |
+10 |
+Heat: |
+8 |
+|
+Criticals: |
+3 |
+Ammo: |
+- |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+Ghast
+5/26/2001 8:12:37 PM |
+|
+|
+The heat must be released somewhere, or the nitrogen will
+only store the heat until it reaches the temperature of the
+rest of the mech, at which point it will be a gas and
+useless. Also, you may want to require criticals be
+devoted to this liquid nitrogen system, so that a section
+with a breach in this system is rendered useless, a la
+being exposed to vaccum/extreme cold. |
+|
+|
+BattleLion0
+4/1/2001 3:10:57 PM |
+|
+|
+It's liquid nitrogen! Liquid nitrogen is pumped in through
+special cooling tubes. The tubes surround the inside of the
+weapon. After the gun has cooled suffiecently the nitrogen
+is pumped back out. The nitrogen is kept in a storage
+container near the fusion reactor so it can also help keep
+the reactor cool. |
+|
+|
+Thunder
+3/31/2001 8:12:59 PM |
+|
+|
+So how do you cool down the Nitrogen? Is the Nitrogen stored in
+the mech somewhere? How much of it do you have? You cant
+really just get rid of heat, But you can offset and delay it's action. |
+|
+|
+|
+Overall Rating
+|

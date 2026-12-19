@@ -1,0 +1,240 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3677
+WAYBACK CAPTURE: 20050513010513
+FILE: pages/solaris7/s7_design_battlemech_3677.html
+TITLE: Gwai GWA-1L
+
+Gwai - GWA-1L : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3677
+WEDNESDAY, MAY 04, 2005
+34 DOWNLOADS
+Gwai GWA-1L |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+40 Tons |
+Designer: |
+Saint AJ |
+Armory: |
+AJ's Odds and Ends |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+House Liao |
+Inner Sphere |
+|
+BATTLEROM IMAGE APRIL 8, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Gwai GWA-1L |
+Tech: |
+Inner Sphere / 3067 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+40 tons |
+Chassis: |
+Ceresplex VI Endo Steel |
+Power Plant: |
+280 VOX XL Fusion |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Hellespont Lite Stealth Stealth |
+Armament:
+1 B.F.G. LB 20-X AC
+1 Apple Churchill Guardian Guardian ECM
+Manufacturer:    Ceres Metals Industries
+Location:    Capella
+Communications System:    Ceres Metals Model 686 w. Guardian ECM
+Targeting & Tracking System: Apple Churchill 2000
+Overview:
+Impressed by the field performance of the Hellespont Industries' new Sha-Yu, the CCAF directed Ceres Metals Industries to develop an additional stealth BattleMech. The project, codenamed Gwai ("Ghost"), was to produce a 'Mech better suited to reconaissance and headhunting missions.
+Capabilities:
+Ceres' engineers decided early on to depart from the weapons load normally expected of a reconaissance 'Mech, instead equipping the Gwai with an imposing Bao Fe Gou LB-20-X autocannon. The massive gun was mated to a Clint-derived chassis barely large enough to support it. To prevent the recoil from the autocannon from tearing the Gwai's entire arm off, an interlock was added to the fire control system to prevent the weapon from firing if it was not properly braced by the torso.
+In addition to its heavy firepower, the Gwai features significant ground speed, and is able to pace the Sha-Yu it is designed to support. Unlike the Sha-Yu, however, the Gwai is not designed for heavy combat. Instead, the Gwai moves like a 40-ton ninja, using its stealth to sneak up on enemies and lay waste to them with its autocannon before they can react.
+The Gwai's armor is considered adequate for its mission, but is not thick enough to allow the 'Mech to survive intense firefights. This problem is exacerbated by the 'Mech's lack of a secondary weapon. When the autocannon runs out of ammunition, the MechWarrior has no choice but to flee or, failing that, engage in melee combat.
+Deployment
+The Gwai's mission profile precludes widespread deployment. As such, unit acquisition costs for the 'Mech are higher than initially expected, which further curtails extensive use. Despite this, the Gwai has performed admirably in the field. The 'Mech's baptism of fire came in counter-insurgency operations in the former St. Ives Compact, where two Gwais destroyed four times their number in enemy BattleMechs over the course of one week, effectively bringing a guerilla operation to halt.
+Type/Model: |
+Gwai GWA-1L |
+Mass: |
+40 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+67 pts Endo Steel |
+14 |
+2.00 |
+(Endo Steel Loc: 5 LA, 5 LT, 2 RT, 2 CT)
+Engine: |
+280 XL |
+12 |
+8.00 |
+Walking MP: |
+7 |
+|
+|
+Running MP: |
+11 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA |
+14 |
+.00 |
+Armor Factor: |
+104 pts Stealth |
+12 |
+6.50 |
+(Armor Crit Loc: 2 LA, 2 RA, 2 LT, 2 RT, 2 LL, 2 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+6 |
+|
+Center Torso: |
+12 |
+15 |
+|
+Center Torso (Rear): |
+|
+5 |
+|
+L/R Side Torso: |
+10 |
+12/12 |
+|
+L/R Side Torso (Rear): |
+|
+3/3 |
+|
+L/R Arm: |
+6 |
+10/10 |
+|
+L/R Leg: |
+10 |
+14/14 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 LB 20-X AC |
+RA |
+6 |
+10 |
+13 |
+16.00 |
+(Ammo Loc: 2 RT)
+1 Guardian ECM |
+LT |
+0 |
+|
+2 |
+1.50 |
+Stealth Armor Heat |
+|
+10 |
+|
+|
+|
+TOTALS: |
+|
+16 |
+|
+76 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+2 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,877,614 C-Bills |
+Battle Value: |
+1,023 |
+Cost per BV: |
+7,700.5 |
+Weapon Value: |
+484 / 484 (Ratio = .47 / .47) |
+Damage Factors:     |
+SRDmg = 17; MRDmg = 7; LRDmg = 0 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/2 |
+|
+Damage PB/M/L: 3/2/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 10 |
+|
+Specials: ecm |
+Created with HeavyMetal Pro
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+5/5/2005 |
+|
+Reminds me of a lighter and cheaper Blitzkrieg.
+Your Gwai has less ammo and armor but is cheaper, has a longer range and is more stealth.
+Obviously, the two of them would work well together with the Gwai harrassing and the Blitzkrieg coming in to finish.
+A design to be feared and a nice job. |
+Warhawk |
+4 |
+5/5/2005 |
+|
+Interesting design. Devastating firepower, though the short range of the LB-X cannon does limit the use of the stealth armor at less when the 'Mech gets in close, but that's a moot point really then.
+Nicely done. Damn shifty Cappies. |
+|

@@ -1,0 +1,179 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8676
+WAYBACK CAPTURE: 20071012185624
+FILE: pages/solaris7/s7_design_battlemech_8676.html
+TITLE: TGR-1A Tiger Prototype
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8676
+SATURDAY, JULY 07, 2007
+UPDATE: 7/12/2007
+24 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8676]
+|
+TGR-1A Tiger Prototype |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+50 Tons |
+Designer: |
+Flash |
+Armory: |
+Einnod Defense Industries Ltd. |
+BMI (BattleMech Designer) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE AUGUST 17, 2520 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 200 |
+8.5T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+15  |
+5T |
+|
+8 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+5 |
+10.5 |
+Head |
+3 |
+9 |
+Center Torso |
+16 |
+23/8 |
+L/R Torso |
+12 |
+18/6 |
+L/R Arm |
+8 |
+16 |
+L/R Leg |
+12 |
+24 |
+|
+Standard |
+Battle Value: |
+884 |
+|
+C-Bill Cost: |
+3,338,751 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+LRM-5 |
+LT |
+1 |
+2 |
+1 |
+Ammo (LRM-5) 24 |
+LT |
+1 |
+1 |
+2 |
+Heat Sink |
+LT |
+2 |
+2 |
+1 |
+Heat Sink |
+CT |
+1 |
+1 |
+1 |
+Autocannon/5 |
+RT |
+4 |
+8 |
+1 |
+Ammo (Autocannon/5) 20 |
+RT |
+1 |
+1 |
+2 |
+Heat Sink |
+RT |
+2 |
+2 |
+1 |
+Heat Sink |
+LL |
+1 |
+1 |
+1 |
+Heat Sink |
+RL |
+1 |
+1 |
+|
+Totals |
+|
+18 |
+16 |
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+7/18/2007 |
+|
+A versatile lvl 1 'Mech that is just lacking a bit of mobility and speed to be perfect.
+It reminds me a bit of a less mobile and more heavily armed version of the Shadow Hawk.
+Interesting job. |
+|

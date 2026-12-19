@@ -1,0 +1,97 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18926
+WAYBACK CAPTURE: 20140404005551
+FILE: pages/solaris7/s7_design_battlemech_18926.html
+TITLE: Ogre 02-GRR
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18926
+SATURDAY, FEBRUARY 08, 2014
+50 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18926 ]
+Ogre 02-GRR
+Level: Custom Level 2 / 3067
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 75 Tons
+Designer: Quickdraw Crobat
+Armory: Drakefire Company Armory
+Ogre 02-GRR
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3065 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 300 Light Fusion Engine |
+Cruising Speed: | 43.2 km/h |
+Maximum Speed: | 64.8 km/h |
+Jump Jets: | None |
+Jump Capacity: | 120 meters |
+Armor: | Unknown Standard Armor w/ CASE |
+Armament: |
+1 Ultra AC/10 |
+3 Streak SRM-4s |
+3 Medium Lasers |
+1 C3 Computer (Slave) |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+QKD-CR0's Note: The primary (1-GRR) variant of this 'mech is nearly a carbon copy of the loadout I use for my Orion M in Mechwarrior online (giving up two tons of ammo for two more heat sinks and shunting one of the SRM racks out of the center torso). The weaponry, armor equipment, engine, and structure are all exactly as I use them in that game.
+Overview
+Typically, an update of a design involves either addressing issues held by the original, or improving its strong points. The 02 Ogre is an example of the former, though it can be questioned both to what degree it compensates for the problems held by the older model and whether or not those were issues with the 'mech design itself in the first place.
+Capabilities
+The development of Light Fusion technology has been a boon to many 'mechs and 'mech designers, and it is implemented in the 02 Ogre for reasons that many pilots question. While the Ogre remains heavily invested in ammunition weaponry and thus vulnerable to ammo explosions, the combination of CASE and a Light Fusion engine prevents ammo explosions from being instantly deadly to the machine. It does, however, lead to exceedingly expensive repairs and a 'mech that is very sorely crippled after taking such a shot, leading some to contest that there was no point in installing CASE into the frame to begin with.
+Be that as it may, the use of Light Fusion in the Ogre has allowed the Drakefire Company to install jump jets in the thing, a distressingly sudden revelation to some who thought themselves out of its reach until it hurled itself across a small gorge and landed in their face.
+Trading the Autocannon/20 out was necessitated by the Light Fusion engine's intrusion into the machine's outer torso components, but Drakefire has responded by adding a Sabrefang Ultra 10 autocannon as a replacement, offering a similar degree of damage when operating at its higher firing rate. This has had the added effect of alleviating some of the machine's range and ammunition woes, as the lighter autocannon is equipped with three full tons of ammunition and thus can fire more than twice as many times as the cannon in the original Ogre.
+Other ammunition woes have at the same time addressed and returned by swapping the SRM-4 racks out for SRM-4 Streak racks, which apparently was considered an excuse to lose half of the SRM ammunition somewhere in the production line, leaving only a single ton for the launchers to fire from.
+The somewhat anemic pair of medium lasers on the Ogre's left arm has been increased to a triad, though they are still all mounted in the same location and thus relatively vulnerable to limb loss.
+Finally, the anti-missile system of the original Ogre has been completely discarded in favor of a C3 slave computer. Presuming the machine actually closes to its optimal range, this makes it even more dangerous, by allowing it to call in inordinately accurate supporting fire.
+Technology Base: | Inner Sphere | 75.00 tons |
+Chassis Config: | Biped | Cost: | 13,333,250 C-Bills |
+BV2: | 1,809 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 4.00 |
+Internal Locations: 1 LT, 1 RT, 5 LA, 3 RA, 2 LL, 2 RL |
+Engine: | 300 | Light Fusion Engine | 14.50 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 4 Standard |
+Jump Jet Locations: 2 LT, 2 RT | 4.00 |
+Heat Sinks: | 12 (24) - Double (12 in engine) | 2.00 |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: | 224 points - Standard Armor | 14.00 |
+CASE Locations: 1 LT | 0.50 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 8 |
+Center Torso: | 23 | 33 |
+Center Torso (rear): | | 13 |
+R/L Torso: | 16 | 20 |
+R/L Torso (rear): | | 12 |
+R/L Arm: | 12 | 23 |
+R/L Leg: | 16 | 30 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+3 Medium Lasers | RA | 9 | 3 | 3.00 |
+Streak SRM-4 | LA | 3 | 1 | 3.00 |
+Ultra AC/10 | RT | 4 /shot (8.0 max) | 7 | 13.00 |
+2 Streak SRM-4s | LT | 6 | 2 | 6.00 |
+C3 Computer (Slave) | HD | 0 | 1 | 1.00 |
+@Ultra AC/10 (30) | LT | -- | 3 | 3.00 |
+@Streak SRM-4 (25) | LT | -- | 1 | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 7 | Points: 18 |
+4j | 5 | 5 | 2 | 0 | 3 | 1 | Structure: 4 | |
+Special Abilities: C3S, CASE, MHQ1, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+2/8/2014
+3   User D.W.
+The upgrading to streaks is welcome ( see my review on the -01) and it does have a decent mix for when things get into eyeball range. Like the AC-10U and the amount of ammo you put in. Not a fan of the C3 but thats personal preference... Just there is something that seems missing here. not sure what. maybe something with more range or better to-hit ability. thats prolly from the lowered movement rate, makes me wonder if it can get to optimum before it's picked apart.
+2/8/2014
+Ice Hellion
+I prefer this one over the 01 as it has more mobility, range and accuracy.
+It is still a bit limited in terms of long range firepower but most 'MechWarriors should be able to find ways around that problem.

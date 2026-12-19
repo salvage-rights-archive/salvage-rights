@@ -1,0 +1,229 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2580
+WAYBACK CAPTURE: 20071014040914
+FILE: pages/solaris7/s7_design_battlemech_2580.html
+TITLE: Syndicate Standard
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2580
+TUESDAY, APRIL 20, 2004
+UPDATE: 1/4/2005
+145 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2580]
+|
+Syndicate Standard |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Biped |
+Tonnage: |
+60 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+Clan Coyote |
+Clan |
+|
+Clan Diamond Shark |
+Clan |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE DECEMBER 27, 3067 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 300 |
+9.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+C Double Heat Sinks: |
+13 [26] |
+3T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+C Endo-Steel |
+C Ferro-Fibrous |
+Tons |
+3 |
+9.5 |
+Head |
+3 |
+9 |
+Center Torso |
+20 |
+25/10 |
+L/R Torso |
+14 |
+20/8 |
+L/R Arm |
+10 |
+20 |
+L/R Leg |
+14 |
+21 |
+|
+Syndicate |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C ER Medium Laser |
+RA |
+1 |
+1 |
+1 |
+C Machine Gun |
+RA |
+1 |
+0.25 |
+1 |
+C ER Large Laser |
+RA |
+1 |
+4 |
+1 |
+C ATM-6 |
+RT |
+3 |
+3.5 |
+1 |
+C Ammo (ATM/6) 10 |
+RT |
+1 |
+1 |
+1 |
+C ER Medium Laser |
+LA |
+1 |
+1 |
+1 |
+C Machine Gun |
+LA |
+1 |
+0.25 |
+1 |
+C ER Large Laser |
+LA |
+1 |
+4 |
+1 |
+C ATM-6 |
+LT |
+3 |
+3.5 |
+1 |
+C Ammo (ATM/6) 10 |
+LT |
+1 |
+1 |
+1 |
+C ER Medium Laser |
+H |
+1 |
+1 |
+1 |
+C ECM Suite |
+CT |
+1 |
+1 |
+2 |
+Jump Jets |
+RT |
+2 |
+2 |
+2 |
+Jump Jets |
+LT |
+2 |
+2 |
+1 |
+Jump Jets |
+CT |
+1 |
+1 |
+1 |
+C Double Heat Sink |
+RT |
+2 |
+1 |
+2 |
+C Double Heat Sink |
+LT |
+4 |
+2 |
+1 |
+Ammo (Machine Gun) 100 |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+38 |
+29 |
+|
+Overview: |
+Apprentice-Tech:Enrique of Clan Coyote, submitted this design to his mentor, as a possible solution to Clan Diamond Shark's Thresher problem. Favoring Lasers over Auto Cannons, and incorporating the reletively new ATM technology. Even with the re-configured chasis, many of the components from the current Thresher design have been incorporated. Only minor re-tooling of the production facility would be needed to begin producing this design. |
+Capabilities: |
+Paired ER Lasers of all sizes to counter an attack from any distance. The two ATM 6 launchers have two separate ammunition bins located in the torsos. The various ammunition types available allow a MechWarrior some versatility, in the weapons configuration of his Syndicate. While this is nowhere near Omni-Mech technology, it does allow the pilot a limited ability to personalize his weapons load. |
+Configuration / Variants: |
+Studying the Thresher's mission profile, and performance-arc, A-T:Enrique found the only major problems are due to general lack of range, and dependance on ammunition. He felt that a "tweak" of the current design was needed more than an entirely new 'Mech. He did not realize what he was getting himself into when he took this goal upon himself. He started by tilting the engine forward, to lower the 'Mech's center of gravity, and incorporating reverse-actuated legs for stability, and agility. The longer Lower Legs increased the stride-length. This was done to help lower myomer-stress against the high-impact maneuvers caused by MASC activation. Next, A-T:Enrique replaced the Ultra-AC/10, and the Pulse Lasers with Paired ER Large, and Mediums. These were placed in the arms for maximum performance angle. With the real possibility that Clan Garison Units would see combat against Inner Sphere Units, a pair of Machine Guns, supported by a half ton of ammunition were also added to the arms for anti-infantry protection. The two SRM 6 racks were then upgraded to ATM 6 launchers, and moved from the arms to the torsos to incorporate a simpler/more reliable cross-feed mechanism for alternate ammunition in the two bins. The MASC just seemed excessive for what is intended to be a Garrison unit, so it was removed, in favor of an additional pair of Double Heat Sinks to help dissipate the added heat, caused by the main Laser systems. Finally, to help protect the Syndicate against advanced electronics, an ECM Suite was added, along with an upgraded Poly-Armor layout, incorporating angled surfaces to deflect incomming shells, and scatter enemy radar. |
+Battle History: |
+None. |
+Deployment: |
+Even though his mentor sponsored A-T:Enrique's design, the entry came too late to be considered. For now, it remains a computer simulation "on record" in both Clans. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+4/21/2004 |
+|
+This 'Mech is not designed for new Mechwarriors. An Alpha strike is likely to destroy you completely.
+I guess that an experimented pilot could use the mobility and the diversity of its weapons like a pianist to maximise the damage with the minimal increase in heat. |
+Warhawk |
+0 |
+4/20/2004 |
+|
+A pretty impressive design, but its a bit too expensive. You might to run the numbers in a 'Mech designer since the challenge states that the 'Mech can't be more expensive than the Thresher.
+Otherwise a pretty good design. |
+Lonely Coyote |
+0 |
+4/20/2004 |
+4/21/2004 |
+oops... I "lost" my 21+ lines that places the last two ES in the Right Leg, and the last two FF in the Left Leg. :( The additional Heat Sinks should help, but do not solve the problem, completely, for newer MechWarriors. [The new arrangement is very close to the origional Thresher price, but I believe that it comes under by a total of 800 C-Bills (including end pricing multipliers).] |
+|

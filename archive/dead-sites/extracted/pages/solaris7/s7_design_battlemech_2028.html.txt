@@ -1,0 +1,169 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2028
+WAYBACK CAPTURE: 20080421064528
+FILE: pages/solaris7/s7_design_battlemech_2028.html
+TITLE: Javelin JVN-10F
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2028
+FRIDAY, JANUARY 23, 2004
+UPDATE: 12/21/2004
+259 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2028]
+Javelin JVN-10F |
+Level: |
+Custom
+Level 2
+/ 3050 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+30
+Tons |
+Designer: |
+Darkone2
+|
+Armory: |
+Coventry LAAF Depot
+|
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Steiner-Davion |
+Inner Sphere |
+Tags |
+Clan War |
+Refits |
+|
+BATTLEROM IMAGE JANUARY
+30, 3051 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 180 |
+7T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+6 MP |
+Run: |
+9 MP |
+Jump: |
+6 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+7 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Ferro-Fibrous |
+Tons |
+3 |
+4 |
+Head |
+3 |
+9 |
+Center Torso |
+10 |
+10/3 |
+L/R Torso |
+7 |
+9/2 |
+L/R Arm |
+5 |
+6 |
+L/R Leg |
+7 |
+8 |
+|
+Standard |
+Battle Value: |
+568 |
+|
+C-Bill Cost: |
+2,471,040 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+2 |
+Streak SRM-2 |
+LT |
+2 |
+3 |
+1 |
+Ammo (Streak SRM-2) 50 |
+LT |
+1 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+2 |
+Jump Jets |
+CT |
+2 |
+1 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+2 |
+Streak SRM-2 |
+RT |
+2 |
+3 |
+1 |
+Ammo (Streak SRM-2) 50 |
+RT |
+1 |
+1 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+|
+Totals |
+|
+35 |
+11 |
+|
+Overview: |
+With the coming of the Clan Invation it caught most militaries in the inner sphere off guard. As the Waves of the Clan Invation wore on more and more the old mechs proved obsolete. So the AFFC in order to keep more units at the front instructed their Depots to repair and retrofit as much new tech into existing battlemechs as soon as possible. Coventry which was being used as a rallying point against the Jade Falcon Clan and was thought to be the a target started to refit what ever mechs were on planet. The AFFC Depot on planet kept it quick and simple limiting the refits to basic electriconics, heat sinks, some weapons, and upgrading the armor to ferro-fiberous. |
+Capabilities: |
+The Javelin JVN-10F (F for Field Refit) is the first upgrade package for the basic Javelin. Three major changes took place, the two SRM6 Launchers were replaced with the Ammo Effective Streak SRM-2 Launchers, (Four in this case.) Double heatsinks were fitted as was Ferro-Fiberous Armor. This refit was done in small numbers as the newer Javelin JVN-10P was liked better by the High Command and all further refits were done to that standard. |
+Configuration / Variants: |
+Deployed in Ambush Lances of AFFC Regiments of Davion Origin. |
+Battle History: |
+Has seen service in raids against Clans Jade Falcon and Steel Viper. |
+Deployment: |
+Deployed in Ambush Lances of AFFC Regiments of Davion Origin. |
+|

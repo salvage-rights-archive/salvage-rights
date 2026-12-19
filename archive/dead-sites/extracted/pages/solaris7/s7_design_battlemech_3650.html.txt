@@ -1,0 +1,308 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3650
+WAYBACK CAPTURE: 20050825172032
+FILE: pages/solaris7/s7_design_battlemech_3650.html
+TITLE: Dharaaona DAA-2MK
+
+Dharaaona - DAA-2MK : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3650
+SUNDAY, MAY 01, 2005
+UPDATE: 5/1/2005
+51 DOWNLOADS
+Dharaaona DAA-2MK |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Quad |
+Tonnage: |
+20 Tons |
+Designer: |
+Ice Hellion |
+Armory: |
+Canopian Retrofitted Designs |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Marik |
+Inner Sphere |
+|
+BATTLEROM IMAGE SEPTEMBER 21, 3052 |
+** FOR ISF USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 120 |
+4T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+6 MP |
+Run: |
+9 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+10  |
+0T |
+|
+4 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Ferro-Fibrous |
+Tons |
+2 |
+3.5 |
+Head |
+3 |
+9 |
+Center Torso |
+6 |
+9/3 |
+L/R Torso |
+5 |
+6/3 |
+L/R Arm |
+3 |
+6 |
+L/R Leg |
+4 |
+6 |
+|
+Standard |
+Battle Value: |
+368 |
+|
+C-Bill Cost: |
+1,765,440 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Heat Sink |
+LA |
+1 |
+1 |
+1 |
+SRM-2 |
+LT |
+1 |
+1 |
+1 |
+Ammo (SRM-2) 50 |
+LT |
+1 |
+1 |
+1 |
+Beagle Active Probe |
+LT |
+2 |
+1.5 |
+1 |
+Heat Sink |
+LL |
+1 |
+1 |
+1 |
+Heat Sink |
+CT |
+1 |
+1 |
+1 |
+Heat Sink |
+H |
+1 |
+1 |
+1 |
+Heat Sink |
+RT |
+1 |
+1 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Small Pulse Laser |
+RT |
+1 |
+1 |
+1 |
+Heat Sink |
+RA |
+1 |
+1 |
+|
+Totals |
+|
+26 |
+5.5 |
+|
+Overview: |
+At the beginning of the
+3050s, the staff of the 8 th Orloff Grenadiers was becoming
+increasingly worried with what they see as the logical evolution for
+the “Scourge of the Periphery”, the split of their
+regiments into battalions assigned to garrison or to bring peace to
+one specific world.
+Seeing that this would
+prevent them to efficiently support the Bashi-Bazook as the Sarparast
+were assigned to the 'Mech regiment and since it was out of question
+to split the forces below the battalion level, they asked in mid 3052
+through their chain of command, the Chief Armorer Admiral Adam Tam
+the authorisation to launch a contract with Canopian Retrofitted
+Designs for what they called a cheap light infantry support 'Mech
+that would be assigned directly to the Bashi-Bazook and piloted not
+by true 'Mechwarriors but by soldiers from the unit.
+Once granted the
+authorisation and under the express order that unlike the Sarparast
+this design if successful would be shared with the other units, the
+unit contacted Ana Bileygr to see if Canopian Retrofitted Designs
+could work on such a design.
+Seeing this as the golden
+opportunity to officially get a foot within the Free Worlds League
+(her strategy from the beginning), she gathered a team and they
+immediately began to work on it.
+|
+Capabilities: |
+Since it was meant to be
+cheap, the weight was set up at 20 tons and only the minimal amount
+of new technology was used.
+Looking at the mobility
+aspect, it was decided not to put any jump jets as most opponents
+would be infantry and vehicles and as such a pure ground mobility
+would be more than enough to deal with most of them. However not
+willing to take any risk, the engineering team set up the walking
+speed at 64.8 kph similar to the one found in the Wasp and the
+Stinger, classical light 'Mechs of the same weight.
+Thus, the 'Mech received a Magna 120 produced by Irian Battlemechs
+Unlimited for the Wasp.
+The
+next step was to decide the trade-off between armor and firepower.
+For the same reason as the elution of jump jets, it was decided to
+provide priority to the second one. However willing to decrease the
+weigh burden of the prototype, the engineering team at Canopian
+Retrofitted Designs decided to use Ferro Fibrous armor (this choice
+was made as much because of a desire to experiment with something new than because of the difficulties faced with the Sarparast). But even then, with 3.5
+tons of Jolassa-328 Ferro-Fibrous (the same found in the WSP-3M), it
+is more armored than any 20 tons 'Mech produced in the Inner Sphere.
+The
+set of weapons was thought to be efficient and intimidating at the
+same time. A Sunglow Prism-Optic Small Pulse Laser used on the
+Hunchback was selected for the right torso to knock down any infantry
+or mob assault. To strike fear in their hearts, the Irian Weapons
+Works Class 2 of the Wasp was used on the left side but was loaded
+with Inferno ammunitions.
+Although
+this last one is partially efficient against vehicles, Ana Bileygr
+felt that this 'Mech was still missing some fire power against
+heavier vehicles and a few occasional 'Mechs. This came in the form
+of a Hellion-V Medium Laser another proven design used in the Hermes.
+This weapon was put in the right torso above the Small Pulse Laser.
+With
+some weight left, the choice had to be made between putting a Beagle
+Active Probe and a Guardian ECM, both of which could prove useful.
+However, one of the engineers said that “if this 'Mech is to
+intimidate people, it shall find them even when they are hidden”
+and when another added that “against the low technology
+available to the rebels, an ECM would be wasted”. As such, a
+Alexis Photon Target Acquisition System with Beagle Active Probe used
+in the Hermes was used as targeting system. To keep things simple,
+the Irian Telstar communication system also used on the Hermes
+was installed on the 'Mech.
+Special care was given to
+the piloting system as the pilots would all be green. The inspiration
+came from the Chameleon and its easy to use system. Also, a special
+computer was added in order to gather the information available in
+the different sensors and displays and present them in a clear way to
+the 'Mechwarrior.
+The last part was the
+general aspect of the 'Mech. As it was designed also to make people
+still just by looking at it, it was decided to make it a quad (even
+if it would prove more difficult to pilot for the 'Mechwarriors) and
+to make it look like a giant spider with sharpened angles and a
+higher and menacing medium laser that looks like it is on a turret.
+When the first
+Bashi-Bazook came to give their advice, one of them said that this
+'Mech was “dharaaona” or
+scary in urdu. Everybody agreed that this name would reinforce this
+impression and as such the 'Mech was christened the DAA-2MK
+Dharaaona.
+|
+Configuration / Variants: |
+Since this is as a brand
+new design, no variants have been spotted so far.
+|
+Battle History: |
+So far the Dharaaona
+has seen battle only once on the planet of Ghaziabad.
+As rumours were spreading
+of a small group of religious rebels pretending that the end of time
+was near, the FWL decided that it was time to bring civil peace to
+Ghaziabad and as such in late 3052 dispatched the Bashi-Bazook with
+their lance of new Dharaaona.
+At that time, it was
+expected that one DAA-2MK would provide support for one infantry
+company. As the 1 st company of the 2 nd
+Battalion was patrolling a “secure” area and had left its
+Dharaaona at the base camp, they felt into a massive ambush supported
+by a pair of light tanks.
+When he received news
+from that “coward act”, Corporal John Hook, the pilot of
+their DAA-2MK, went completely berserk and disobeying direct orders,
+he rushed towards the site of the ambush managing to flank the light
+tanks and to destroy them. Seeing that the rebels decided to withdraw
+into hiding. However thanks to its superior speed and to the Beagle
+Active Probe, John Hook was able to track them efficiently using its
+inferno ammunitions on them to “make them burn in Hell for what
+they had done.”
+When reinforcements
+reached the site, there were no survivors and Corporal John Hook was
+still shouting out loud about how he had failed to his former
+comrades. He was immediately send to an asylum (had he not, he would
+have been sent to court-martial for disobeying direct orders and
+improper use of force).
+The positive news is that
+the green light was given for producing the Dharaaona. However
+officers are expected to watch over the pilots and to move them to
+another company if they become too deeply involved with the infantry they are supposed to protect.
+|
+Deployment: |
+So far only a lance has
+been deployed with the 8 th Orloff Grenadiers and Canopian
+Retrofitted Designs is busy trying to produce more (at an estimated
+rate of a lance every 6 months). However, the next months should see
+an increase in the availability of the DAA-2MK as Irian
+BattleMechs Unlimited has received the blueprints for producing the
+Dharaaona for the other units of the Free Worlds League.
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Warhawk |
+0 |
+5/1/2005 |
+|
+Nice fluff, good design as well even though one of the first pilots went crazy. Nicely done with a small amount of advanced tech. |
+|

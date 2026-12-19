@@ -1,0 +1,255 @@
+SOURCE: http://www.solaris7.com:80/TRO/Aerospace/FighterInfo.asp?ID=21
+WAYBACK CAPTURE: 20050928132428
+FILE: pages/solaris7/s7_design_fighter_21.html
+TITLE: Harrier IX
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #21
+SUNDAY, APRIL 11, 2004
+292 DOWNLOADS
+Harrier IX |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Conventional |
+Tonnage: |
+20 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+Harrier HMA (Heavy Metal Aero) File |
+Faction Availability |
+|
+Star League |
+Star League |
+|
+BATTLEROM IMAGE MARCH 4, 2590 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Harrier IX |
+Tech: |
+Inner Sphere / 2445 |
+Vessel Type: |
+Conventional Fighter |
+Rules: |
+Level 1, Standard design |
+|
+|
+Mass: |
+20 tons |
+Power Plant: |
+100 Fusion |
+Safe Thrust: |
+5 |
+Maximum Thrust: |
+8 |
+Armor Type: |
+Standard |
+Armament:
+3 Machine Gun
+5 SRM 2
+Manufacturer:    various
+Location:    various
+Overview:
+The Harrier IX was a remake of an old pre-fusion era V/STOL aircraft, renowned for its close support abilities. This twenty-ton, fusion-engine craft attempted to further develop those abilities, utilizing the new possibilities of modern technology.
+Intended as an infantry-support weapons platform, it initially mounted a total of 10 Short-Range Missile launch tubes and three .50 calibre machineguns. The missile tubes were commonly loaded with napalm missiles - earning the Harrier the nickname "Hellbringer". The truly horrifying missiles were effective against vehicles and infantry alike, and the Harrier was often called upon to clear out infantry strongholds and raid enemy vehicle concentrations.
+A field variant soon became common, replacing the SRM tubes with an equal number of LRM tubes (still using two tons of ammunition) and an Artemis IV Fire Control System while the triple machinegun mount was replaced with an ER Medium Laser.
+This variant quickly became a popular harasser, used to pepper enemy vehicles with missiles from afar while maintaining a favorable position using its mobility.
+Finally, a third, factory-built variant was released. Tailored for strafing missions, it used a Large Pulse-Laser and twin ER Medium Lasers along with ten double heatsinks for this purpose, hammering ground units from above - these changes also made it more suited for air-to-air combat.
+Relatively slow but agile, a fully loaded Harrier IX could take off from small, easily transported STOL-rails, its four directional exhaust ports allowing it to hover in place while in flight and land in confined areas once its payload was spent. While it was not produced in large numbers, Harriers have served with many infantry and armor units and done well in the process.
+Few exist to this date, but the almost forgotten VSTOL craft serves with distinction in a number of defensive ComStar units.
+Class/Model/Name: |
+Harrier IX |
+Mass: |
+20 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+100 Fusion |
+3,00 |
+Engine Shielding: |
+|
+1,50 |
+Structural Integrity: |
+5 |
+,00 |
+VSTOL Equipment: |
+Equipped |
+1,00 |
+Safe Thrust: |
+5 |
+|
+Maximum Thrust: |
+8 |
+|
+Heat Sinks: |
+10 Single |
+,00 |
+Fuel: |
+|
+2,00 |
+Cockpit & Avionics: |
+|
+2,00 |
+Armor Factor: |
+20 Standard |
+1,50 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Nose: |
+|
+7 |
+|
+|
+|
+|
+|
+Left / Right Wings: |
+5 / 5 |
+|
+|
+|
+|
+|
+Aft: |
+|
+3 |
+|
+|
+|
+|
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+3 Machine Gun |
+Nose |
+2 |
+-- |
+-- |
+-- |
+0 |
+1,50 |
+Ammo (MG) 100 |
+--- |
+|
+|
+|
+|
+|
+0,50 |
+1 SRM 2 |
+Nose |
+2 |
+-- |
+-- |
+-- |
+0 |
+1,00 |
+Ammo (SRM 2) 50 |
+--- |
+|
+|
+|
+|
+|
+1,00 |
+2 SRM 2 |
+LW |
+2 |
+-- |
+-- |
+-- |
+0 |
+2,00 |
+2 SRM 2 |
+RW |
+2 |
+-- |
+-- |
+-- |
+0 |
+2,00 |
+Ammo (SRM 2) 50 |
+--- |
+|
+|
+|
+|
+|
+1,00 |
+TOTALS: |
+|
+|
+|
+|
+|
+0 |
+20,00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+,00 |
+Calculated Factors: |
+Total Cost: |
+410 777 C-Bills |
+Battle Value: |
+202 |
+Cost per BV: |
+2 033,55 |
+Weapon Value: |
+279 (Ratio = 1,38) |
+Damage Factors:     |
+SRDmg = 15; MRDmg = 0; LRDmg = 0; ERDmg = 0 |
+BattleForce2: |
+MP: 5N,    Armor/Structure: 1 / 0 |
+|
+Damage PB/M/L: 2/-/-,    Overheat: 0 |
+|
+Class: FL,    Point Value: 2 |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Knightmare |
+0 |
+4/11/2004 |
+|
+Nice design/concept mate. Lovely mini-fluff.
+cheers |
+|

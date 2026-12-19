@@ -1,0 +1,167 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8727
+WAYBACK CAPTURE: 20071011152112
+FILE: pages/solaris7/s7_design_battlemech_8727.html
+TITLE: Commander CMDR-4CCM
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8727
+FRIDAY, JULY 27, 2007
+UPDATE: 7/27/2007
+34 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8727]
+|
+Commander CMDR-4CCM |
+Level: |
+Custom Level 2 / 3057 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+95 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE SEPTEMBER 21, 3057 |
+** FOR ISF USE ONLY ** |
+|
+|
+CMDR-4CCM Commander
+Chassis: Corean-II Delux Endo Steel
+Power Plant: GM 380 XL
+Cruising Speed: 43
+Maximum Speed: 64.5
+Jump Jets: Northrup 12000
+Jump Capacity: 120 meters
+Armor: Durallex Special Heavy
+Armament:
+2 ER Large Lasers
+4 Medium Pulse Lasers
+1 Small Pulse Laser
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Lockheed/CBM Comset 100 with Guardian ECM Suite
+Targeting and Tracking System: DLK Type Phased Array Sensor System with Beagle Active Probe, C3 Computer
+Overview:
+In the mid 3050's, TEAM finally got their hands on C3 technology.
+The Lionheart was the first mech designed by TEAM but was contracted
+out and not manufactured by them. The Commander was built by Dr.
+Wallace-Stone but not until he got his hands on C3 technology did he
+feel it earned its name. The Commander seemed to be created for his
+son since Deric has always had the preference of using jump jets in
+his tactical strategies. With TEAM having access to C3 technology
+now, the Commander was reenvisioned using this technology. Unlike the
+Lionheart, which was designed as a company command mech with fire
+support weapons, the Commanders primary focus in on greater
+speed,mobility and extended operations.
+Capabilities:
+The new Commander does lose some of its close range firepower
+since one of the SRM-6 launchers and the attached Artemis FCS were
+removed to install the C3 Master computer. As the CASE system was no
+longer necessary, an extra half ton of armor was placed on the arms
+instead. The Commander had been in use as pointmen in assaults
+requiring mobility or longevity plus the power an Assault Mech can
+bring. They proved popular in Assault Lances but proved very useful
+in force recon or penetration raids that relied more on self
+sufficiency and mobility than overall speed. The Commanders two hands
+(a rarity on many modern Assault class Mechs), near independence from
+ammunition and useful electronic gear allowed it to excel in many of
+these situation in addition to providing formidable firepower and
+physical strength.
+The C3 computer enhances the role the Commander plays in its
+role, whatever that may be at the time. Whether closing on foes or
+sniping with the ER Large lasers, the Commander can provide or use
+targeting information with his lancemates. A variant is being looked
+into to mirror the refit competed to create the 3A and enable the
+Commander to fulfill the role of company commander as well. Although
+there are many Assault mechs out there that out firepower the
+Commander, it can be the choice for the leader that requires more
+than punch to command.
+Deployment:
+Being manufactured in small numbers for testing, they have been
+distributed to many of the same units that have the original
+Commander. Using the C3 computers and their focus on cooperation has
+apparently been easier for the Davion forces than reports from
+Kurita. Hanse Davions Regimental Combat Teams, and their success,
+created a strong sense of teamwork within the AFFS/AFFC.
+Battle History:
+Only tests have been done along with mock battles and
+simulations. It has performed very well and has shown a very high
+survivability rate, partly due to the extra protection shielding the
+XL engine. The original Commanders performance was excellent and the
+loss of the SRM-6 launcher is not deemed critical. In fact, the extra
+accuracy gained from the C3 will more than make up for the loss in
+firepower.
+Known Variants:
+As mentioned previously, work is under way to add a second C3
+Master to convert the Commander to a full Company Command Mech. No
+prototype exists as of yet but the ease in which the perfectly placed
+Short Range Missile system was replaced with the current computer, no
+problems are expected.
+The delay with the CCM design is that Dr. User J.W.
+and his engineers are experimenting with the second C3 computer to
+see if it could be modified to coordinate the targeting of the
+Commanders own weapon systems. They have met with little success but
+Jerico insists that it is entirely possible but maybe not with
+current technology. He is dying to get his hands on Clan technology
+that apparently emulates exactly what he is trying to create. Time
+will tell if he and his team can create a advanced targeting system.
+CMDR-3CCM Commander
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: - EndoSteel 5
+Engine: 380 XL 20.5
+Walking MP: 4
+Running MP: 6
+Jumping MP: 4
+Heat Sinks: 14(28) - Double 4
+Gyro: 4
+Cockpit: 3
+Armor Factor: 293 18.5
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 30 45
+Center Torso(rear) 15
+R/L Torso 20 30
+R/L Torso(rear) 10
+R/L Arm 16 32
+R/L Leg 20 40
+Weapons and Ammo Location Critical Tonnage
+ER Large Laser LA 2 5
+C3 Computer LT 5 5
+Guardian ECM Suite LT 2 1.5
+Medium Pulse Laser LT 1 2
+Medium Pulse Laser LT 1 2
+Jump Jet LL 1 2
+Jump Jet RL 1 2
+Beagle Active Probe RT 2 1.5
+C3 Computer RT 5 5
+Medium Pulse Laser RT 1 2
+Medium Pulse Laser RT 1 2
+ER Large Laser RA 2 5
+Jump Jet CT 2 2
+Small Pulse Laser H 1 1
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Cypher Himura |
+0 |
+7/30/2007 |
+|
+Good commander unit, although i am concerned about the lack of a good ranged attack |
+Ice Hellion |
+0 |
+7/28/2007 |
+|
+for me, it has the same problem as the CMDR-3A, ie the Medium Pulse Lasers.
+However for the era, it is a nice commanding unit. |
+|

@@ -1,0 +1,177 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=57
+WAYBACK CAPTURE: 20071012185244
+FILE: pages/solaris7/s7_design_battle-armor_57.html
+TITLE: Raider Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #57
+WEDNESDAY, JUNE 30, 2004
+672 DOWNLOADS
+Raider Battle Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE NOVEMBER 25, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+Type/Model: |
+Raider Battle Armor |
+Tech: |
+Inner Sphere / 3065 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+10.8 km/h |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Standard |
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+In 3065 reports were coming from the Periphery about Raiders using an unknown suit of Battle Armor.   No images were ever captured however, leading many to dismiss them as mere rumors.   Following the Jihad, however, dozens of reports and eye witness accounts were being filed, reporting raiding pirates and marauding bandits outfitted with Battle Armor.   This was followed by the recordings from a Taurian BattleROM which captured the suit that was raiding one of their worlds.   The suit appears to be similar to the Corsair, which has been founding operating with pirates.   Though the exact origins and place of manufacturing are unknown, decoded Word of Blake ROM documents identify them as the supplier.   These suits have been given the identifier of Raider, though it is to be noted that no two Raiders appear alike, though they do share similar traits.
+Capabilities:
+The Raider appears to be a variation of the standard Inner Sphere suit of battle armor, which can explain the large numbers seen in service.   However, significant changes have been made to the suit, with no two suits ever alike.   The following are the assumed statistics for a suit singled out from the fotage of the BattleRom.
+Instead of the arms ending in a weapon and claw, both arms terminate in a basic, strength-enhancing manipulator.   The left arm appears to feature a modular equipment adapter built around the wrist, with a retractable cutting torch.   The Raider does show signs of what appear to be magnetic clamps, similar to those used on the Capellan Fa Shih.   This would prove useful for pirates, which typically operate conventional battlemechs and vehicles.   The right arm features the weapon, which in this case appears to be a support grade machine gun.   The weapon appears to slip over the right hand, much like the MagShot on the Infiltrator Mk. II, and when not in use can be stored on a backmounted hardpoint.   The helmet features a searchlight, allowing for primitive nightfighting capabilities.   The remaining mass appears to be devoted to storage.   Armor protection is unknown, but the Raider was able to survive a strike from a large laser.
+Variants:
+Raiders vary from suit to suit, in both appearance and loadout.   Like the Corsair, the Raider's helmet often appears as a skull, with spikes and horns affixed at the shoulders, knees, elbows, and other places on the suit.   Armament also appears to vary, with some suits carrying Machine Guns, Flamers, or even Small Lasers.   This leads us to believe that the right arm is fitted with a modular weapon mount.   Some suits appear to be fitted with basic stealth armor, as during engagements they've proven difficult to gain a lock on.
+Deployment
+The Raider appears to operate mainly with pirates around the Periphery near Taurian space, though Raiders or similar suits have been appearing in the Inner Sphere.   The loadout of the Raider makes it ideal for its namesake, with the equipment adapter, cutting torch, and storage allowing the Raider to haul off salvage.
+Type/Model: |
+Raider Battle Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid |
+0 |
+175 |
+Motive System: |
+Ground Movement (1 MP) |
+0 |
+0 |
+|
+Jump Jets (3 MP) |
+0 |
+150 |
+Armor Type: |
+8 Points Standard |
+0 |
+400 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Modular Equipment Adapter |
+2 |
+10 |
+|
+Basic Manipulator |
+0 |
+0 |
+Right Arm: |
+Basic Manipulator |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Missile-Capable Modular Weapon Mount |
+RA |
+|
+10 |
+|
+|
+Support Machine Gun |
+RA |
+50 |
+1 |
+100 |
+|
+Searchlight |
+Body |
+|
+1 |
+5 |
+|
+Magnetic Clamps |
+Body |
+|
+2 |
+30 |
+|
+Mission Equipment (115kg Capy) |
+Body |
+|
+1 |
+0 |
+|
+Cutting Torch |
+LA |
+|
+1 |
+5 |
+|
+TOTALS: |
+|
+|
+9 |
+885 |
+|
+Slots & Mass Left: |
+|
+|
+1 |
+115 |
+|
+Calculated Factors: |
+Total Cost: |
+436,000 C-Bills |
+Battle Value: |
+29 (116 for 4) |
+Cost per BV: |
+15,034 |
+Weapon Value: |
+11 (Ratio=.38) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: xmec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/7/7/7,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: -3, Running: -6, Sprinting: -9 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +3,   DEX: -1,   RFL: 0 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+|

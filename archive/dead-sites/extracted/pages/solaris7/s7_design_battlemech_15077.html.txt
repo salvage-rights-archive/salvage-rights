@@ -1,0 +1,100 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=15077
+WAYBACK CAPTURE: 20110726090326
+FILE: pages/solaris7/s7_design_battlemech_15077.html
+TITLE: Victor VTR-12A
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15077
+WEDNESDAY, APRIL 20, 2011
+165 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15077 ]
+Victor VTR-12A
+Level: Custom Level 3 / 3075
+Era [Rules]: Clan Invasion [Advanced Rules]
+Technology: Clan  Biped
+Tonnage: 80 Tons
+Designer: MechWarriorfreak
+Armory: Arc-Royal Mech Industries
+Victor VTR-12A
+Rules Level: | Advanced Rules |
+Technology Base: | Clan |
+Chassis Config: | Biped |
+Production Year: | 3070 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 320 Fusion XL Engine |
+Cruising Speed: | 43.2 km/h |
+Maximum Speed: | 64.8 km/h |
+Jump Jets: | Unknown |
+Jump Capacity: | 120 meters |
+Armor: | Unknown Standard Armor |
+Armament: |
+1 Ultra AC/20 |
+2 ER Large Lasers |
+1 Streak SRM-6 |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+Fluff will be coming soon.
+Technology Base: | Clan | 80.00 tons |
+Chassis Config: | Biped | Cost: | 18,900,120 C-Bills |
+BV2: | 2,737 | Tech Rating/Era Availability: | F/X-X-D |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 4.00 |
+Internal Locations: 1 LT, 2 RT, 4 LA |
+Engine: | 320 | XL Fusion Engine | 11.50 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 4 Standard |
+Jump Jet Locations: 2 LT, 2 RT | 4.00 |
+Heat Sinks: | 17 (34) - Double (12 in engine) | 7.00 |
+Heat Sink Locations: 2 RT, 1 RA, 1 LL, 1 RL |
+Gyro: | Standard | 4.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA |
+Armor: | 232 points - Standard Armor | 14.50 |
+CASE Locations: CT, LT, RT | 0.00 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 25 | 36 |
+Center Torso (rear): | | 9 |
+R/L Torso: | 17 | 25 |
+R/L Torso (rear): | | 9 |
+R/L Arm: | 13 | 24 |
+R/L Leg: | 17 | 31 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Ultra AC/20 | RA | 7 /shot (14.0 max) | 8 | 12.00 |
+2 ER Large Lasers | LA | 24 | 2 | 8.00 |
+Streak SRM-6 | LT | 4 | 2 | 3.00 |
+Targeting Computer | LT | -- | 4 | 4.00 |
+@Ultra AC/20 (10) | RT | -- | 2 | 2.00 |
+@Streak SRM-6 (15) | LT | -- | 1 | 1.00 |
+@Ultra AC/20 (10) | CT | -- | 2 | 2.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 8 | Points: 27 |
+4j | 6 | 6 | 2 | 0 | 4 | 1 | Structure: 4 | |
+Special Abilities: CASE, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+4/21/2011
+Observer
+The ERLarges provide a decent ranged weapon, while the AC and Streaks are good for when things close. The Targeting Comp. is a great booster here.
+I'd suggest trying the LB20-X on a variant or something. With the ERLL's punching holes at long range, the streaks and a good 20 points of solid crit-seeking might be fun.
+4/21/2011
+Ice Hellion
+Very Clan like and more flexible than the Victor but you could have gone for a lighter design to make it a true IIC version.
+4/21/2011
+jadedtoxicpixie
+I'd shift the CT ammo to an arm or torso - with ammo already there it doesn't really matter, and avoids the TAC-BOOOOOOOM-dead issue :)
+Otherwise, it kind of knocks everything up a notch - AC to Ultra, SRM to biggest Streak, ML to LL, which is a nice touch. Good for raw damage, and the Streaks add decent crit seeking - I might consider an LB-x class cannon, just for extra crit seeking but you can't argue with a 40 point double tap :D
+4/20/2011
+3   Greywolf79
+Very nice upgrade. But I must say, the 2 ER LLs, not very Victor feel to them. ML/MPLs work, extra armor/DHS, maybe even another SRM/SSRM... But the LLs are a little out of the feel for me personally. Still a nice machine though.
+Needs fluff!!!
+4/20/2011
+MechWarriorfreak
+The ER LL are for flexibility and range.

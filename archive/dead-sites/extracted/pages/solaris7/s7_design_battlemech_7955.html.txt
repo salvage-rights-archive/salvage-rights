@@ -1,0 +1,227 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7955
+WAYBACK CAPTURE: 20071014042723
+FILE: pages/solaris7/s7_design_battlemech_7955.html
+TITLE: Katyusha AKT-3M
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7955
+MONDAY, FEBRUARY 19, 2007
+UPDATE: 2/20/2007
+94 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7955]
+|
+Katyusha AKT-3M |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Allard-Liao |
+Inner Sphere |
+|
+House Davion |
+Inner Sphere |
+|
+House Davion |
+Inner Sphere |
+|
+House Kurita |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Magnusson |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MARCH 4, 3061 |
+** FOR MI2 USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10  |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+10 |
+19 |
+Head |
+3 |
+9 |
+Center Torso |
+31 |
+52/7 |
+L/R Torso |
+21 |
+35/7 |
+L/R Arm |
+17 |
+34 |
+L/R Leg |
+21 |
+42 |
+|
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LRM-20 |
+LT |
+5 |
+10 |
+1 |
+LRM-20 |
+RT |
+5 |
+10 |
+4 |
+Ammo (LRM-20) 6 |
+LT |
+4 |
+4 |
+4 |
+Ammo (LRM-20) 6 |
+RT |
+4 |
+4 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Large Laser |
+LA |
+2 |
+5 |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+1 |
+Artemis IV FCS |
+LT |
+1 |
+1 |
+1 |
+Artemis IV FCS |
+RT |
+1 |
+1 |
+1 |
+SRM-6 |
+CT |
+2 |
+3 |
+1 |
+Ammo (SRM-6) 15 |
+LT |
+1 |
+1 |
+1 |
+Double Heat Sink |
+RA |
+3 |
+1 |
+|
+Totals |
+|
+32 |
+46 |
+Overview: |
+Meant as a heavy sequal to the Archer the Katusha depicts the ancient soviet rocket hurling truck. Developed by theodore Kuritas request it was made to be able to Launch Missiles with precise accuracy and precision. It came to role when a point defense operation was called. it tore apart targets from afar and did serious damage to them at melee range adn therefore Increasing its fame |
+Capabilities: |
+Its has extreme missile use And is able to Thrust opponets into a bad state when far away it has deathly Powerful arnament and has been known to Have Extreme heat issues but the power of the Katyusha makes up for it. |
+Configuration / Variants: |
+Although a widley succesful mech there is only one variant but rumors have been going around that the Capellan Confederation is making a new variant. |
+Battle History: |
+it has been proven to be unsucessful at close range but otherwiseprecisely powerful in long range combat and was able to destroy pretty much anything that got too close or was in range for the LRM 20's |
+Deployment: |
+It being widley exported it goes used in the Great Houses |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+2/20/2007 |
+|
+Since Ironraven presented a number of points, I will not insist on them.
+You have two small problems:
+- one, you are carrying a Double Heat Sinks (which is probably a 11th Heat Sink) while you are using regular Heat Sinks. You cannot mix both.
+- two, if you use Artemis IV, all your missile weapons able to carry an Artemis IV should do it. This means your SRM system should also have one system like this (exchange your Double Heat Sink for it and it should be okay). |
+Ironraven |
+0 |
+2/19/2007 |
+|
+Impressive, but you can be just as impressive for less weight. I hope there will be a number of varients, as the Longbow already does this mission with purely L1 tech, for less money, and with more fire power to counter the lack of the FCS, although without the superior defenisve armament. But for a close support mech, I'm not sure that it is as needed, at least according to the text book.
+That being said, it could jump off in a number of different directions. MRM-30s (or -40s if you scrap the SRMs), Arrow IV systems, ATM racks (Diamond Shark sells to everyone, and it is a Drac mech, so expect Nova Cat gear in the line soon enough), etc. The real shining point is the sheer number of slavos you carry, but that can be as much a problem as a boon- you've got the two LLs for defense, when you are out of LRMs switch to those and fall back.
+For all the money you have in this, I would have gone with two tons less ammo, and put 12 DHS into the engine. It wouldn't increase the price dramatically, nor would it really reduce the tactical value of this mech, but it would improve survivability and you'd be able to salvo off each rack every round.
+And your art, is it custom? If so, great work. |
+|

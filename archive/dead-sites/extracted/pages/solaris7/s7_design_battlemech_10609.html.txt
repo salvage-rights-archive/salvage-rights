@@ -1,0 +1,219 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=10609
+WAYBACK CAPTURE: 20110827012853
+FILE: pages/solaris7/s7_design_battlemech_10609.html
+TITLE: Thunderbolt TDR-5PR
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10609
+SUNDAY, NOVEMBER 09, 2008
+310 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=10609 ]
+Thunderbolt TDR-5PR
+Level: Custom Level 1 / 3025
+Era [Rules]: Succession Wars [Introductory]
+Technology: Inner Sphere  Biped
+Tonnage: 65 Tons
+Designer: Einherjar
+Armory: TRO: Infamous (Pirate 'Mechs)
+Thunderbolt TDR-5PR
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3025 |
+Earliest Production Year: |
+2470 |
+Extinct By: |
+Never |
+Chassis: |
+Earthwerks TDR |
+Power Plant: |
+Magna 260 Fusion Engine |
+Cruising Speed: |
+43.0 km/h |
+Maximum Speed: |
+64.5 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Ryerson 150 Standard |
+Armament: |
+1 Pontiac 50 Autocannon/10 |
+1 Large Laser |
+3 Diverse Optics Type 20 Medium Lasers |
+1 Marklin Mini-Missile Pack SRM-2 |
+Manufacturer: |
+Earthwerks |
+Primary Factory: |
+Unknown |
+Communications System: |
+Neil 8000 |
+Targeting and Tracking System: |
+RCA Instatrac Mark X |
+Overview
+I sighed and looked at my handiwork.  More than ten meters tall, my 'Mech stood in imposing silence as I surveyed its new appearance.  I had painted it a multi-shade crimson and gray scheme, reflecting my own personal preferences.  It looked a lot like the TDR-5S Thunderbolt that it had originally began its life as. Six months ago, it would have been lucky to be recognized as anything other than a hulking heap of excess ferro-carbide armor.
+We had been on a "salvage" mission on the Taurian Concordant world of Organo, with our main target the Pinard Protectorates Ltd. Sabre aerofighter production facility.  We had been hoping to recover some repair equipment for our battered 'Mech's and machinery.
+By "we", I mean Anderson and the rest of his "boys", of which I'm a member.  Over the course of the last few years I wonder if it's been by choice that I'm a member of Anderson's crew, or if I've just grown so used to being with them, that I've attached myself to them.
+Either way, I was on the recovery truck with the rest of the tech squad when the 'Mechs broke through the Taurian forces.  Tear-assing our way across the field, dodging errant weapons fire along the way, we drove right up to the factory's thick outer wall.  It had taken a lot more explosive than we thought it would, but we did manage to make a big hole.  Moving as quickly as possible, we drove our dual vehics through the new entry point, and headed straight for the goods.
+I have to say, as unarmored techs, we took a lot of small arms fire while we were behind the walls.  I really think we should have had some guys just working the support guns from the truck. It would have helped a ton.  I'm here to tell you, I really don't like being shot at, especially when I'm on the hunt for spare parts.
+Anyhow, we loaded up as much as we could carry on the first truck, and sent it on its way.  That's when I noticed the heap of parts that was the semi-assembled husk of what would come to be my 'Mech.  I whistled up the recovery crane, and as quickly as I could, got the unknown 'Mech loaded on the truck.  It took up most of the remaining space we had, so I signaled the retreat, and we headed back the way we came.
+Anderson was pretty pissed at me when he found out we only got one truckload of parts and equipment.  I tried to explain to him that I could get it up and running, and then he'd have an extra 'Mech to add to his force.  He responded by informing me, that he'd lost six guys to the employees at Pinard, and he'd lost two 'Mechs that probably would never be fixed.
+Capabilities
+Since I'd gotten myself into the doghouse, I decided it'd be best to stay away from Anderson for a while, and do my best to get my scrapheap of a 'Mech up and running.  Right away, I noticed that the fusion engine was still intact, and for that, I thanked my lucky stars.  Being on the fringe of known space as we usually are, it makes it a whole lot easier repairing a 'Mech if it has an operational power source.
+Sadly, the engine was about the only thing that was in readily working order.  A Thunderbolt normally carries a large laser on its right arm, a fifteen-tube long-range missile launcher in its right chest, a trio of medium lasers in its left torso, a two-rack short-range missile launcher in its center chest, and a couple machine guns in its right arm.  Over the course of the centuries, many of the systems get lost, or are replaced with whatever components the techs have on hand, and most modern day BattleMechs are an amalgamation of various different components salvaged from fallen enemy machines.  My Thunderbolt was different only in a few minor ways.
+Minor way number one, it had not even a shred of its LRM launcher in its right torso.  The launcher, ammunition feed mechanism, and ammunition storage bins were all missing.  Minor way number two was the large laser in the 'Mech's right arm.  A quick diagnostic showed that it worked, but the power couplings were completely fried.  It was a dead weapon essentially.  Lastly, my scrapheap machine was completely missing the machine guns and SRM systems.  The mounting and support systems were in place, but the actual weapons were absent.
+I knew I was in big trouble.  Anderson was going to expect me to get this thing up and running, and he'd want it soon.  Having spent the last few years with Anderson's group, I knew I needed to either pull my weight, or find God in preparation for ejection out an airlock.
+Since we were on a high G burn away from Organo, hoping to outrun the Taurian space defense forces, I'd be unable to do any real work on the 'Mech.  I'd have to wait until we docked with the JumpShip before I'd get to do any real work on the Thunderbolt .  I could however, scrounge around the spare parts and see what I could find for weaponry.
+It took all of the three days of burn time reaching the JumpShip for me to scrape together a potential list of weapon components.  During that time, I also did some more checking, to see just how banged up the old T-Bolt was.  What I found was semi-heartening on both counts.  First off, I managed to find a Marklin Mini-Missile Pack SRM-2 launcher that had been salvaged off a Canopian Wasp .  In addition to that, I found a trio of Diverse Optics Type 18 medium lasers, to replace the three that were already mounted on the T-Bolt.  I wanted to swap them out because the three I already had were three separate makes and brands, and if I went with the D.O. 18's, I'd have three weapons with the same operational profile, and that would reduce the "tweaking" I'd have to do later.
+Secondly, as far as the T-Bolt chassis itself went, I found that the left knee and foot actuator were damaged, but not irreparable.  The 'Mech's torso rotation assembly was out of balance, but I could fix that too.  The main problem I had was filling the gaping hole that the LRM left in the 'Mech's torso.  I could find no LRM launchers in any of our supplies, and I had no clue what to put there.  My other issue with the 'Mech was its lack of armor.  In total it probably only had about 23% of its normal load.  That would take a fair bit of time just to hang into place, not to mention actually welding together.  I also had none of the necessary parts to repair the power coupling on the arm that fed the large laser housed there.
+Once we docked with the JumpShip, aptly name Quick Foot , we made a hasty jump back to our home stomping grounds.  I've been told it's a pirate jump point between Organo and the Pirate's Haven star cluster.  Anderson and the skipper of Quick Foot have never gone into much more detail than that.  Not to mention I personally consider it best not to ask.
+Once we finished the jump, and I got over my jumpsickness, I headed straight for the DropShip's 'Mechbay.  I quickly suited up in my anit-grav equipment, and set to work laying claim to the parts I'd found to repair my T-Bolt.  First off was the SRM.  Using the powered pulleys, I moved the one-ton missile launcher from the storage rack to the T-Bolt's transport cradle.  I was trying to be as quick as possible because the techs of Anderson's crew tend to be a predatory bunch, and if I didn't get what I wanted before they did, I'd lose out.
+Next was the trio of medium lasers, transported in the same manner as the SRM launcher.  If it weren't for the zero-G environment I was operating in, I would never have been able to move the equipment by myself.  As it was, it was slow going, but I managed to recover most of the parts I needed before the other 'Mech techs arrived.
+Once I had secured my replacement parts to the T-Bolt's cradle I was free to attempt to remove the systems I didn't want.  Luckily, for our group, the lasers I was removing from the Thunderbolt were still usable; otherwise, I'd have a fight on my hands for the equipment I had just snatched.  As it was, I had to promise two of them to Anderson's personal tech just to keep the SRM launcher.  I didn't mind though, I was still getting the better deal.
+Over the course of the next three months, I swapped out the medium lasers for my trio of Diverse Optics Type 18s, reinstalled the salvaged Marklin SRM2 launcher, and repaired the foot and knee actuators.  I'd tried on several occasions to re-balance the torso rotation assembly, but had so far been unsuccessful.  I'd also managed to get almost all the new armor hung and welded, thanks to a well-executed "provision aquisition" mission on an outlying Concordant world, from which we gathered said armor.  Overall, the T-Bolt was coming along quite well, as was commented by Anderson in a rare moment of kindness.
+His anger with me had seemed to fade slightly over the last few months, but I knew I was still on his shit list.  I didn't make bones about it though because Anderson knew I was good with 'Mechs, and that eventually, no matter what, I'd get that Thunderbolt up and running.  Once that was done, he'd have a pretty decent 'Mech to add to his force, and that was nothing to spit on.
+Regardless of Anderson's lessening anger with me, I still had no idea how to fill the hole left by the T-Bolt's missing LRM rack.  Nor did I have any idea how to repair the laser's power coupling on the 'Mech's arm.  I even fiddled with the LRM's hard-mounted power coupling, but found that I couldn't "cannibalize" the parts and relocate them to the arm.  It was at that moment that I was struck by a thought of sheer genius.  Why didn't I just mount the laser in the torso?
+My brilliance was far easier to execute in theory than practice, but after another three weeks of grunt work, guesswork and sweat work, I finally managed to get the Sunglow laser mounted in the torso.  The main issue was tweaking the power feed to provide enough energy to the laser, since the LRM required far less juice to launch its payload in comparison to the laser.  Once I figured out how to feed the Sunglow the right amount of energy, all I had to do was close up the torso with customized armor sheeting.
+Once I'd finished with the large laser mount in the T-Bolt's torso I had only to find something to mount onto the 'Mech's right arm.  I didn't mind the absence of the machine guns on the left arm, since those were hardly ever used.  I still needed a big gun though.  After two, more raids on a couple of Federated Suns worlds I still had nothing to claim but a salvaged Pontiac 50 autocannon, presumably from a defeated Hatchetman , but I honestly don't know for sure.
+As far as big guns go, the Pontiac was a good one, but it was designed for a torso mount.  Its associated ammunition feed was a bulky thing that required direct proximity to the weapon itself.   Not to mention the total weight of the Pontiac cannon was more than half again as much as the Sunglow laser had been.  There was no way I could mount it on the T-Bolts arm.  Unless...
+It was risky.  No one mounted ammunition in the arm.  It carries less armor than the torso.  It was usually considered too dangerous because anything that breached the 'Mech's armor would run the risk of blowing up the ammunition stored in the arm, and taking out the 'Mech with it.  It was feasible though, because the Pontiac's feed mechanism was a self-contained system.  If I could fabricate an ammo storage system, and armor it well, it could work.  I could also bypass the damaged power coupling, tying the cannon directly to the engine via the power conduit for the arm itself, since it required very little power at all to work the ammunition feed system.
+It took me another three weeks to manufacture the cannon mount and ammunition housing, in addition to armoring the cannon and ammo storage.  I next had to adjust the electrical signal sent to the T-Bolt's myomer muscles, to compensate for the greater weight of the Pontiac cannon in comparison to the Sunglow laser.  Once I had finished I was more than pleased with my ingenuity.  Though I'd only have a single ton of ammunition for the Pontiac, if used carefully, those ten shots could be quite effective.
+Battle History
+The finished product looked GOOD.  I couldn't wait to climb in and give it a test run.  In addition, I was in luck, because we were on our little world claimed by Anderson as his own.  Little more than a fat asteroid in a standard orbit around an unnamed star, it was "fittingly" called Anderson's World.  It boasted its own Terra like gravity but little else.  A 'Mech needs gravity to operate, and that's all that mattered to me.
+Unfortunately, Anderson's World boasted something else of value to others of our ilk.  Anderson's World was home to a large amount of "pirates", and their DropShips, in addition to a fair amount of trade between the various different clans floating about on the edge of humanity.  On that day, it looked appealing to Anderson's daughter, and she decided that her band was going to lay claim to Anderson's DropShips and his 'Mechs.
+As I ran the Thunderbolt through a system readiness diagnostic, I heard Anderson rallying the troops.  He had apparently already gotten into and fired up his ancient Marauder , and was stomping his way westward to meet Kylie and her gang.  Not really knowing why, I powered up my weapons systems, double-checked by safety harness, and followed him.  My radar said that most of his "boys" were doing the same.
+It was the first time I'd ever been at the controls of a BattleMech in battle.  I can honestly say, I don't remember much about it.  I know I maneuvered the T-Bolt by instinct more than skill.  At some point, I know I fired the big Pontiac cannon at a 'Mech that was near me and Anderson, and I saw a bright flash, but beyond that, I don't know how I managed to make it through that fight.  Anderson told me later that I had acted as his wingman and that by staying close to him, we were able to cover each other well.  Hearing that made me more than a little proud, considering Anderson's warm and nurturing manner, or lack there-of.
+Anderson lived through the experience, as did I, and about half of his crew.  Nearly all of Kylie's group was slain on the field, or shot in the head afterward.  Needless to say, Anderson was fairly pissed at her.
+Kylie herself was executed by Anderson.  Though sub-consiously I think I expected it, that act of barbarism shocked me.  It was that single act that finally drove me over the edge of acceptance.  Life is hard on the fringe, but to execute your own daughter?  No.  I know my time with Anderson is over; I just need to find a way to walk away with my head and back intact.  One thing I do know, having the T-Bolt is going to make things a whole lot easier to get away once I figure out how..
+Technology Base: |
+Inner Sphere |
+65 tons |
+Chassis Config: |
+Biped |
+Cost: |
+5,341,159 C-Bills |
+BV2: |
+1,323 |
+Availability: |
+D/C-E-D |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+|
+6.5 |
+Engine: |
+260 |
+Fusion Engine |
+13.5 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+13 - Single (10 in engine) |
+3.0 |
+Heat Sink Locations: 1 HD, 1 LT, 1 RT |
+Gyro: |
+Standard |
+3.0 |
+Cockpit: |
+Standard |
+3.0 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+208 points - Standard |
+13.0 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+21 |
+32 |
+Center Torso (rear): |
+|
+9 |
+R/L Torso: |
+15 |
+22 |
+R/L Torso (rear): |
+|
+8 |
+R/L Arm: |
+10 |
+20 |
+R/L Leg: |
+15 |
+29 |
+Weapons and Ammo |
+Location |
+Criticals |
+Tonnage |
+SRM-2 |
+CT |
+1 |
+1.0 |
+Medium Laser |
+LT |
+1 |
+1.0 |
+Medium Laser |
+LT |
+1 |
+1.0 |
+Medium Laser |
+LT |
+1 |
+1.0 |
+Large Laser |
+RT |
+2 |
+5.0 |
+Autocannon/10 |
+RA |
+7 |
+12.0 |
+@ SRM-2 (50) |
+CT |
+1 |
+1.0 |
+@ AC/10 (10) |
+RA |
+1 |
+1.0 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+11/15/2008
+4   TechWarrior
+Good twist on a conventional story line, as a T-Bolt fan I don't really care for the make up of the new Mech, that said good job. My personal opinion is of really no matter, just had to put it in.
+11/10/2008
+5   LostInSpace
+Ein, you are a master of teh fluff. I didn't even need to read the stats; the story told me enough and kept me entertained. Great read and a great 'Mech!
+11/10/2008
+Ice Hellion
+Something definitely different and with a nice picture as always.
+I do not think it is still a Thunderbolt but it is an interesting 'Mech nevertheless (even if a SRM-2 seems a bit out of place on it).
+Nice job.
+11/9/2008
+5   Blackhorse
+::Claps:; Bravo Ein. Excellent story and design!!!!
+Design Updated on 11/9/2008 12:08:45 PM
+11/9/2008
+5   Lafie
+Now that is a T-bolt I like. Good job.
+Edited fluff, added pic Design Updated on 11/9/2008 11:27:31 AM

@@ -1,0 +1,141 @@
+SOURCE: http://www.solaris7.com:80/btech/mechinfo.asp?ID=372
+WAYBACK CAPTURE: 20001004141838
+FILE: pages/solaris7/s7_old_btech_372.html
+TITLE: Imp - 3050
+
+Type: Imp  3050 |
+Technology Base: Standard Inner Sphere 3050 |
+Tonnage: 100 |
+Designer: e-mail-removed |
+Equipment |
+|
+Mass |
+Internal Structure: |
+|
+10 |
+Engine: |
+Vlar 300 |
+19.0 |
+|
+XL |
+Walking MP: |
+3 |
+Running MP: |
+5 |
+Jumping MP: |
+0 |
+0 |
+Standard Heat Sinks: |
+30  |
+20 |
+Gyro: |
+|
+3 |
+Cockpit: |
+|
+3 |
+|
+|
+Internal Structure |
+|
+Armor Value |
+|
+|
+Standard |
+|
+Standard |
+|
+Head: |
+3 |
+|
+9 |
+|
+Center Torso: |
+31 |
+|
+40
+(22) |
+|
+R/L Torso: |
+21 |
+|
+30
+(12) |
+|
+Arms: |
+17 |
+|
+24 |
+|
+Legs: |
+21 |
+|
+42 |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+ER PPC |
+RT |
+3 |
+7 |
+ER PPC |
+LT |
+3 |
+7 |
+LRM-15 |
+RA |
+2 |
+7 |
+Ammo (LRM-15) 8/T |
+LT |
+2 |
+2 |
+CASE |
+LT |
+1 |
+.5 |
+Large Pulse Laser |
+LA |
+2 |
+7 |
+Medium Pulse Laser |
+CT |
+1 |
+2 |
+Medium Pulse Laser |
+CT |
+1 |
+2 |
+Medium Laser |
+RT |
+1 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+Warrior Reviews |
+Post Review |
+|
+Gate Crasher
+7/20/00 11:38:41 AM |
+Rating 5
+|
+|
+Looking like an urbanmech straight from hell, this mech
+will stand toe to toe with ANY mech under 90 tons and blast
+it to slag. THe imp is more a tool of fear than a battlemech |
+|
+|
+Savage Coyote
+7/1/00 7:59:37 AM |
+Rating 5
+|
+|
+AAAAH! Da Imp is da Pimp, Mutha****er! |
+|
+|
+|
+Overall Rating
+5   |

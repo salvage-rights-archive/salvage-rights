@@ -1,0 +1,222 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+
+function adminAlertPopUp(url)
+{
+    if (confirm('Do you want to report this design to the Moderators?'))
+    {
+    alert = window.open(url, "Alert", "width=200,height=200");
+    window.alert.focus();
+    }
+}
+
+function updateFloat(element, add_y)
+{
+    var y = 0;
+    var floater = Get_Object(element);
+    if (document.body.scrollTop) { y=document.body.scrollTop; }
+    if (document.documentElement.scrollTop) {y=document.documentElement.scrollTop; }
+    floater.style.top = y + add_y;
+}
+
+function Get_Object(name) {
+  var fobj
+  if (document.getElementById) {
+    fobj = document.getElementById(name);
+  } else if (document.all) {
+    fobj = document.all[name];
+  } else if (document.layers) {
+    if (document.layers[name]) {
+      fobj = document.layers[name];
+    } else {
+      fobj = document.layers.testP.layers[name];
+    }
+  }
+  return fobj
+}
+
+var ns6 = (document.getElementById)? true:false;
+var ns4 = (document.layers)? true:false;
+var ie4 = (document.all)? true:false;
+
+function getPageCoords (element) {
+  var coords = {x: 0, y: 0};
+  while (element) {
+    coords.x += element.offsetLeft;
+    coords.y += element.offsetTop;
+    element = element.offsetParent;
+  }
+  return coords;
+}
+
+function ShowPopup(sDivName){
+	var Marker;
+	var DivToShow;
+	var MarkerPos;
+
+	if (ns4) DivToShow=document.layers[sDivName]
+		else if (ie4) DivToShow=document.all[sDivName]
+	else if (ns6) DivToShow=document.getElementById(sDivName);
+
+	if (ns4) Marker=document.layers["DivMarker"]
+		else if (ie4) Marker=document.all["DivMarker"]
+	else if (ns6) Marker=document.getElementById("DivMarker");
+
+	MarkerPos=getPageCoords(Marker);
+
+	//DivToShow.style.top = MarkerPos.y;
+	//DivToShow.style.left = MarkerPos.x;
+
+	if (ns4) {
+		getStyleRef(sDivName).top = MarkerPos.y + 230;
+		getStyleRef(sDivName).left = MarkerPos.x + 520;
+	}
+	else {
+		DivToShow.style.top = MarkerPos.y;
+		DivToShow.style.left = MarkerPos.x;
+	}
+
+	if (ns4) DivToShow.visibility = "show"
+		else if (ie4) DivToShow.style.visibility = "visible"
+	else if (ns6) DivToShow.style.visibility="visible";
+
+}
+
+function getStyleRef(id)
+{
+  var value = false;
+
+  if(document.layers)
+    value = document.layers[id];
+  else
+  {
+    if(document.all)
+      value = document.all[id];
+    else
+    {
+      if(document.getElementById)
+        value = document.getElementById(id);
+    }
+    if(value)
+      value = value.style;
+  }  //  end else
+
+  return value;
+}  //  end function
+
+function HidePopup(sDivName){
+	if (ns4) document.layers[sDivName].visibility = "hidden"
+	else if (ie4) document.all[sDivName].style.visibility = "hidden"
+	else if (ns6) document.getElementById(sDivName).style.visibility="hidden";
+}
+//-->
+</script>
+<link REL="stylesheet" TYPE="text/css" HREF="/TRO/Includes/TRO.css">
+<body onscroll="updateFloat('floatingDiv', 5);">
+
+<div class="UpperRightFloat" id="floatingDiv">
+
+<a href="javascript:window.print();"><img src="/Boards/images/icon_print.gif" border="0" alt="Print" title="Print" /></a>&nbsp;
+<a href="javascript:window.close();"><img src="/images/icons/window_delete.png" border="0" alt="Close Window" title="Close Window" /></a>
+</div>
+
+<center><font class="SmallText">
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #163<br>
+SUNDAY, FEBRUARY 20, 2005<BR>
+915 DOWNLOADS<BR><BR></font></center>
+<table WIDTH="675" CELLPADDING="0" CELLSPACING="0" BORDER="0">
+  <tr>
+    <td valign="top">
+	<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+	  <tr>
+	    <td COLSPAN="2" ALIGN="CENTER" Class="Header"><b>Peacemaker PA&nbsp;SWAT</b></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Level:</td>
+	    <td>
+	    Custom Level 2 / 3067</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Technology:</td>
+	    <td>
+	    Inner Sphere&nbsp;PA(L)&nbsp;Humanoid</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td><font FACE="" SIZE="2">Designer: </td>
+	    <td>
+	    <a href="" onClick="window.opener.location.href='/Members/MemberProfile.asp?ID=1436'; return false;">User M.T.</a></td>
+	  </tr>
+	  <tr Class="AltRow">
+	    <td><font FACE="" SIZE="2">Armory: </td>
+		<td>
+		<a href="" onClick="window.opener.location.href='/Armory/ArmoryInfo.asp?ID=697';window.opener.focus(); return false;">New Syrtis Armor Works</a></td>
+	  </tr>
+		
+		 <tr Class="MainRow">
+		   <td colspan="2" align="center"><font SIZE="1" FACE=""><A HREF='/Files/TRO/BattleArmor/Peacemaker_PA163.hmb'>Peacemaker PA HMB (Heavy Metal Battle Armor) File</A></font></td>
+		 </tr>
+		
+	</table>
+	
+<br>
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+  <TR>
+    <TD COLSPAN=3 CLASS="Header">Faction Availability</TD>
+  </TR>
+</table>
+<div class="FactionList" id="FactionList">
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+
+  <TR CLASS="MainRow">
+	
+	<TD ALIGN="CENTER"><IMG SRC='/Images/Logos/FederatedSuns.jpg' BORDER=0 HEIGHT=20 WIDTH=20></TD>
+    <TD>House Davion</TD>
+    <TD CLASS="SmallText">Inner Sphere</TD>
+
+  </TR>
+
+</table>
+</div>
+</td>
+    <td VALIGN="TOP" ALIGN="RIGHT">
+    <table WIDTH="325" HEIGHT="100%" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+      <tr>
+        <td ALIGN="CENTER" Class="Header"><font class="SmallText">BATTLEROM IMAGE DECEMBER&nbsp;27, 3069</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><font class="SmallText">** FOR HEIMDAL USE ONLY **</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><IMG SRC='/images/TRO/BattleArmor/Longinus LT.jpg' HEIGHT='400' WIDTH='325'></td>
+      </tr>
+    </table>
+    </td>
+  </tr>
+  <tr>
+    <td COLSPAN="2"><BR>
+            Classic BattleTech Battle Armor Technical Readout<BR>                            VALIDATED<BR><BR>Type/Model:    Peacemaker PA SWAT<BR>Tech/Era:      Inner Sphere / 3067 / CBT Rules<BR>Chassis Type:  Humanoid<BR>Weight Class:  PA(L)/Exoskeleton (0 - 400 kg)<BR>Rules:         Level 2, Standard design<BR><BR>Ground Speed:  32.4 km/h<BR>Jump Capacity: 90 meters<BR>Armor Type:    Standard Stealth<BR>R&D Start Date:  October 3069<BR>Prototype Design and Production:  January 3070<BR>Standard Production:  March 3070<BR><BR>==Overview:==<BR>With the success of their Crimson Fist, and Commando light battle<BR>armor DHHI was approached by several law enforcement agencies<BR>inquiring about an even lighter design.<BR><BR>There are limitations to what the human body can do, and so DHHI<BR>began experimenting with several Exoskeleton prototypes.  After a<BR>relatively short period, they were able to come up with a working<BR>chassis.<BR><BR>The Peacemaker gets it's name from the legendary weapon used on<BR>terra's wild north american frontiers.  This named proved<BR>particularly apt given the design's primary mission.<BR><BR>==Capabilities:==<BR>DHHI wanted to create a specialized SWAT model so they started<BR>with a standard stealth armor package.  The exact make up of the<BR>armor plating is classified, but consists of heat supression<BR>technology as well as RAM.  Designers worked furiourly on reducing<BR>the design's audible signature as well.  Over a month was spent on<BR>removing any chance a target might hear the approaching design.<BR><BR>Given that a SWAT team would need to act swiftly should they need<BR>to use force, the design team gave it one of the most impressive<BR>ground speed currently available.  They also mounted a jump pack<BR>on the rear and legs of the design, and a self deploying parafoil<BR>should the tactical situation call for it.<BR><BR>Once a team reaches the target, they would employ anything from<BR>stun grenades to door breaching charges, and standard manipulators<BR>were too clumsy to handle these devices.  So the design equipped<BR>the Peacemaker with armored gloves, improving the design's manual<BR>dexterity.<BR><BR>A primary weapon can be carried in the right hand, which is<BR>usually some sort of heavily modified (i.e. silenced) carbine or<BR>sub-machine gun.  There is space on the chassis for a secondary<BR>weapon to be carried, which is usually a back-up weapon should the<BR>primary become unusable.<BR><BR>There is little room on the Peacemaker for it to carry ammunition<BR>internally, so spare clips, flashlights, stun grenades, are<BR>usually carried on a web-harness on the design's torso.<BR><BR>The Peacemaker's helmet is where the real technology lies.  It's<BR>intergrated night vision/IR/Thermal imaging viewer is integrated<BR>into a HUD.  Comms are all funneled through the AT-90 encrypted<BR>radio.  This short range frequency hopping device has proven<BR>effective in even the most adverse of conditions.<BR><BR>SWAT personnel from several large law enforcement agencies were<BR>called in at various stages to provide valuable feedback on the<BR>design.  <BR><BR>==Deployment==<BR>The cost is what will limit this design from becoming widespread. <BR>Small municipalities would not be able to afford the price tag of<BR>a squad of these machines.<BR><BR>------------------------------------------------------------------<BR>Type/Model:    Peacemaker PA SWAT<BR>Equipment:                                          Slots    Mass<BR>Chassis Type:  PA(L) Class Humanoid                   0        80<BR>Motive System: Ground Movement (3 MP)                 0        50<BR>               Jump Jets       (3 MP)                 0        75<BR>               Parafoil (Body)                        1        35<BR>Armor Type:    2 Points Standard Stealth              4       120<BR><BR>Manipulators:<BR>  Left Arm:    Armored Glove                          0         0<BR>  Right Arm:   Armored Glove                          0         0<BR><BR>Weapons and Equipment                Loc     Shots  Slots    Mass<BR>------------------------------------------------------------------<BR>(Anti-Personnel Weapon Space)        Rt Hand          0         0<BR>Anti-Personnel Weapon Mount          Body             1         5<BR> (Anti-Personnel Weapon Space)       Body             0         0<BR>------------------------------------------------------------------<BR>TOTALS:                                               6       365<BR>Slots & Mass Left:                                    0        35<BR><BR>Calculated Factors:<BR>Total Cost:     438,500 C-Bills, Including Trooper<BR>                Training Costs of 150,000 C-bills<BR>Battle Value:   8 (32 for 4)  Weapon Value: 2 (Ratio=.25)<BR>Cost per BV:    36,062.5 (w/o Trooper Training costs)<BR>Damage Factors: SRDmg = 0   MRDmg = 0   LRDmg = 0<BR>Mechanized:     Travels on OmniMechs<BR>Attacks:        Can perform Swarm and Leg attacks<BR>BattleForce2:   Class: IB   MP: 3J   Armor/Structure: 1 / 0<BR>                Damage PB/M/L: -/-/-   Overheat: 0<BR>                Point Value: 0    Specials: mec, car4<BR><BR>CBT:RPG Data:   Armor Value (M/B/E/X): 4/5/6/5    Coverage: Full<BR>                IR: +6,  ECM: +6,  Camo: 0<BR>                Melee AP: 0,  Target Size Modifier: 0<BR>                Movement Modifiers:<BR>                  Walking: +4,  Running: +8,  Sprinting: +12<BR>                Jump:  90 m/turn<BR>                Attribute Modifiers:  STR: 0,  DEX: 0,  RFL: 0<BR>                Equipment Rating:  E/E/E<BR><BR>                Created by HeavyMetal Battle Armor<BR></td>
+  </tr>
+  <tr>
+	  <td HEIGHT="15"></td>
+  </tr>
+  <tr>
+    <td colspan=2 align="center">
+
+	</td>
+  </tr>
+</table>

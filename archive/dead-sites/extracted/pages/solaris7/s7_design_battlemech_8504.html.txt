@@ -1,0 +1,113 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8504
+WAYBACK CAPTURE: 20071014152052
+FILE: pages/solaris7/s7_design_battlemech_8504.html
+TITLE: Hedgehog HH-01
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8504
+SATURDAY, MAY 26, 2007
+69 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8504]
+|
+Hedgehog HH-01 |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+25 Tons |
+Designer: |
+Show Time |
+Armory: |
+Crimson Battlemech Heralds |
+|
+Faction Availability |
+|
+Star League |
+Star League |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE SEPTEMBER 19, 2750 |
+** FOR ISF USE ONLY ** |
+|
+|
+HH-01 Hedgehog
+Chassis: Unknown
+Power Plant: Unknown 175
+Cruising Speed: 75.25
+Maximum Speed: 118.25
+Jump Jets: none
+Jump Capacity: none
+Armor: Unknown
+Armament:
+3 SRM 2s
+1 Small Laser
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+Overview:
+The Hedgehog is a testament to procrastination, whether for good
+or bad. It was first considered by a group of private engineers working for an
+eager entreprenuer. User G.F., a man with a positive, eager
+attitude, (and a lot of money), had observed a great rush in the
+creation and testing of new mech designs. He smelled money to be
+made, and decided to pounce.
+He called up several connections from various planets and assembled an expert think tank. Through his network, he was able to acquire a liscense and established Crimson Battlemech Creations. After making his experts an offer they couldn't refuse, he issued his demands for his new battlemech. He told them he wanted it cheap, he wanted it quick, he wanted it to be able to take a beating, and he wanted a lot of missiles for his own personal enjoyment.
+It didn't take long until they had successfully came up with a good idea, but they were shot down, for it was not flashy enough for Firswell. Six ideas and six days later, he said they were close.\
+While his new design team was busy at work, Firswell decided to check out prices for various supplies and parts. He nearly fieghnted. He then quickly informed his men that he would invest in the original idea, much to the dismay of the team.
+Capabilities:
+The  Hedgehog was loosely shaped around a well-used Hermes frame. Firswell had a thing for humanoid mechs, prefering them instead of bird-like designs like the  Locust .
+It relies on armor, pure and simple. It carries 6 tons it, more than several mechs even larger than itself. This was imperative for Firswell. He had to have a mech that could take the heat. Even though it was designed to be exceptually light, even for a light mech, he wanted it to last like heavier and more expensive designs.
+Its speed is good for a mech of its size. Firswell wanted the mech to be able to get in and out quickly, a perfect hit and run mech.
+The  lack of jump jets was alarming to some of the design team, but it was decided that they couldn't have everything.
+Firepower was seconded, but it is not defensless. Its offensive capabilities revolve around its three srm 2's, backed up by a small laser. Firswell didn't want something big. He wanted to be able to lay a large spread of fire quickly, in order to hit multiple targets. This added to its original aim of a formed hit-and-run mech. The weapons were more to harrass and to wear the enemies defense away, not to deliver a knock-out punch.
+Battle History:
+Though the expectancies were low for the hedgehog, it defied them all. In a stirring turn of events, the hedgehog emerged victorious from the phase one testing.
+Not only did it survived, it accomplished the objective that it was given. Thanks to the expert and honorable piloting of Damian Cain, the hedgehog accrued a healthy helping of glory.
+During the testing, the hedgehog took on a pair of stingers. These were quickly replaced by Spiders. Throughout the trial, several platoons of infantry were cought in the middle. They were first assigned to fight against the hedgehog, but after the sudden disappearance of the two stingers, they were in trouble. The spiders were no friends of the infantry for they attacked them even as they attacked the hedgehog. Reckognizing their predicament, Cain used the hedgehog to distract the lowly infantry, buying them the time and cover to mount a counter attack. This came suddenly, severing the legs of the
+of the assailants. Cain took advantage of this and destroyed the left torso of one, and effectivly barrated the other, forcing it to back off. Together the two enemies vacated, running from the 'hog. Throughout the struggle, the 'hog's armor played a pivotal role. It allowed the mech to keep going, even when critical hits in the back were taken to defend the infantry. The construction was sound, and the impressions were great. The infantry whom Cain and the 'hog assisted were so grateful, they led Cain through a star league facility and to a new electronics system. The mech proved so helpful, that it was dubbed, "A freind of the footman".
+Such a nickname is bound to stick and propel the mech's renown into the future.
+HH-01 Hedgehog
+Technology Base: - Inner Sphere - Level 1
+Equipment        Mass
+Internal Structure:      2.5
+Engine:        175 7
+Walking MP: 7
+Running MP: 11
+Jumping MP: 0
+Heat Sinks:    10  0
+Gyro:      2
+Cockpit:   3
+Armor Factor:  89  6
+Internal  Armor
+Structure  Value
+Head    3        9
+Center Torso    8       12
+Center Torso(rear)       4
+R/L Torso       6        9
+R/L Torso(rear)  3
+R/L Arm 4        8
+R/L Leg 6       12
+Weapons and Ammo     Location   Critical  Tonnage
+SRM 2   LA  1        1
+SRM 2   LT  1        1
+SRM 2   LT  1        1
+SRM 2 Ammo      LT  1        1
+Small Laser     RT  1      0.5
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+5/28/2007 |
+|
+Nice job. If I may just suggest one thing: bring one of your SRM-2 to the Center Torso to avoid any lucky shots. |
+|

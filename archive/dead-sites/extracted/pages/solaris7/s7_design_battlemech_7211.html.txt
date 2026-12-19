@@ -1,0 +1,254 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7211
+WAYBACK CAPTURE: 20071013074555
+FILE: pages/solaris7/s7_design_battlemech_7211.html
+TITLE: Gurne GUR-N3P
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7211
+TUESDAY, SEPTEMBER 26, 2006
+51 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7211]
+|
+Gurne GUR-N3P |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Clan Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+User J.V. |
+Armory: |
+Vanaheim Industries |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE SEPTEMBER 20, 3060 |
+** FOR ISF USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Gurne GUR-N3P |
+Tech: |
+Clan / 3060 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+100 tons |
+Chassis: |
+VI Tornado G1 Advanced Endo Steel |
+Power Plant: |
+300 VOX Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+VI Advanced Stormplate Standard |
+Armament:
+2 Type 9 Ultra AC/10s
+1 Type XV LRM 15
+4 Diverse Optics ER Medium Lasers
+1 Series 1 ECM Suite
+Manufacturer:    Vanaheim Industries
+Location:    Terra
+Communications System:    VI MilComms XC2
+Targeting & Tracking System: VI Stalker GR5
+Overview:
+In 3060, Vanaheim Industries had gotten it's hands on a sizeable chunk of Clan technology from undisclosed sources. Though difficult to replicate, Vanaheim Industries' crack team of scientists managed to reverse engineer it and assisted in the ability to semi- mass produce it for a production model. Materials were rather difficult to duplicate but once again the scientists triumphed. The next step was to put it in a functional yet combat effective chassis.
+The process was difficult as trying to adapt the clan tech to an Inner Sphere chassis proved unacceptable. The decision was made, switch to a pure Clan tech chassis. An improved endo steel chassis was developed using Clan methods. This was good as it provided the benefits of Clan endo steel versus IS endo steel.
+Next was to install the weapon systems. The appearance of the Grand Titan appealed to Vanaheim Industries CEO. The two ultra series AC/10s were underslung on the right arm while the LRM15 was underslung on the left. The four ER medium lasers were divded into the left and right torso. To aid in defense and ambushes an ECM suite was built in. A 300 standard fusion is the heart of this beast. While it is not the fastest of 100 ton Battlemechs it can definitely keep pace with combat. The Gurne lives upto the standards of Vanaheim Industries: Affordable, Durable, Deadly.
+Capabilities:
+The Gurne was designed specifically for the purpose of providing an excellent medium range bruiser. It may struggle a little to keep up with 'mechs that are LRM boats or gauss snipers, but it is still a force to be reckoned with. Since it has a good blend of weaponry it has a great adaptability to changing battlefield conditions. ECM makes a welcome addition against enemy scouts and keeping the enemy in the dark before an ambush. A lack of jump jets denies it a better mobility, however.
+Battle History:
+All field trials show excellent potential as a formidable foe on the battlefield, it was recently put out for production and is for sale to any Inner Sphere faction. However for the sake of client confidentiality Vanaheim Industries withholds any battle records for public viewing.
+Variants:
+No official variants exist yet but this is confirmation that a jump capable variant and a command variant is in the works.
+Notable 'Mechs & MechWarriors:
+Once again Vanaheim Industries keeps any client information classified as we value customer privacy.
+Deployment
+Vanaheim Industries keeps a small unit of these deployed for defense of the production facilities. What anyone else deploys them for is strictly their business.
+Type/Model: |
+Gurne GUR-N3P |
+Mass: |
+100 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+152 pts Endo Steel |
+7 |
+5.00 |
+(Endo Steel Loc: 3 LA, 4 LT)
+Engine: |
+300 |
+6 |
+19.00 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+18 Double [36] |
+12 |
+8.00 |
+(Heat Sink Loc: 3 LT, 1 CT, 1 LL, 1 RL)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+307 pts Standard |
+0 |
+19.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+31 |
+46 |
+|
+Center Torso (Rear): |
+|
+16 |
+|
+L/R Side Torso: |
+21 |
+32/32 |
+|
+L/R Side Torso (Rear): |
+|
+10/10 |
+|
+L/R Arm: |
+17 |
+34/34 |
+|
+L/R Leg: |
+21 |
+42/42 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 Ultra AC/10s |
+RA |
+6 |
+100 |
+18 |
+30.00 |
+(Ammo Loc: 10 RT)
+1 LRM 15 |
+LA |
+5 |
+24 |
+5 |
+6.50 |
+(Ammo Loc: 3 LA)
+2 ER Medium Lasers |
+RT |
+10 |
+|
+2 |
+2.00 |
+2 ER Medium Lasers |
+LT |
+10 |
+|
+2 |
+2.00 |
+1 ECM Suite |
+HD |
+0 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+37 |
+|
+78 |
+99.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+1.00 |
+Calculated Factors: |
+Total Cost: |
+11,548,000 C-Bills |
+Battle Value: |
+2,475 |
+Cost per BV: |
+4,665.86 |
+Weapon Value: |
+4,826 / 4,826 (Ratio = 1.95 / 1.95) |
+Damage Factors:     |
+SRDmg = 57; MRDmg = 39; LRDmg = 12 |
+BattleForce2: |
+MP: 3,    Armor/Structure: 8/8 |
+|
+Damage PB/M/L: 9/7/4,    Overheat: 0 |
+|
+Class: MA,    Point Value: 25 |
+|
+Specials: ecm |
+Created with HeavyMetal Pro
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+10/12/2006 |
+|
+Let me put it this way. I really like the concept of both the Grand Titan inspiring the design team and the twin UAC/10 (my favorite weapon).
+I think this 'Mech has potential but would need some rework. The ten tons of ammo for the UAC/10 are not needed and are even dangerous and you are also one ton too light.
+I think I would drop 7 tons of ammo and add 2 Double Heat Sinks and 3 Jump Jets. This would both increase its efficiency and its resistance to damage from critics.
+|
+|

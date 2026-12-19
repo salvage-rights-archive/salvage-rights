@@ -1,0 +1,196 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=175
+WAYBACK CAPTURE: 20050825030733
+FILE: pages/solaris7/s7_design_battlemech_175.html
+TITLE: Griffin GRF-4B
+
+Griffin - GRF-4B : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #175
+MONDAY, NOVEMBER 24, 2003
+UPDATE: 10/22/2004
+111 DOWNLOADS
+Griffin GRF-4B |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Warhawk |
+Armory: |
+All about Griffins |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Kurita |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE MARCH 6, 2980 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 275 |
+15.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+4 MP |
+Standard Heat Sinks: |
+12  |
+2T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+5.5 |
+11.5 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+28/7 |
+L/R Torso |
+13 |
+20/6 |
+L/R Arm |
+9 |
+18 |
+L/R Leg |
+13 |
+26 |
+|
+Standard |
+Battle Value: |
+1024 |
+|
+C-Bill Cost: |
+4,738,944 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+1 |
+LRM-5 |
+RT |
+1 |
+2 |
+1 |
+SRM-4 |
+RT |
+1 |
+2 |
+1 |
+Ammo (LRM-5) 24 |
+RT |
+1 |
+1 |
+1 |
+Ammo (SRM-4) 25 |
+RT |
+1 |
+1 |
+1 |
+Heat Sink |
+H |
+1 |
+1 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+1 |
+Small Laser |
+LA |
+1 |
+0.5 |
+|
+Totals |
+|
+13 |
+14.5 |
+|
+Overview: |
+A slightly more radical variant of the Griffin that has spread throughout each of the Great Houses during the 3rd War. Like many of the other medium 'Mechs used in the IS, the Griffin has become the workhorse for most of the Houses' militaries. The -4B was developed to replace heavy 'Mechs or at least to stand up to a heavy 'Mech in combat. While still possessing the speed and maneuverability of its size, the Griffin now boasts increased armor and a weapons package that can hit at all ranges. |
+Capabilities: |
+The basic chassis of the Griffin remains unchanged from the original developed centuries before. The original CoreTek fusion engine still powers the Griffin to a maximum ground speed of 85.4 kph and the modified jump jets still can provide a jump capacity of 120-meters. The heat dissipation circuit remains untouched, though an Alpha Strike will cause the 'Mech to overheat rather badly. However in the hands of a capable MechWarrior, the Griffin can sufficiently engage any target at just about any combat range. The biggest change that was made to the Griffin is with the armor protection, the -4A carries 99% of its maximum armor. This heavy armor is needed as the Griffin is reguarly used against heavy 'Mechs on the field of battle.
+The main weapon of the Griffin has been changed from the still rare PPC to a more commonly available large laser. Backing up the large laser the Griffin mounts a medium laser and a small laser. The missile weaponry of the -4B is a mix of both long and short ranged missiles. The familiar tube-mounting contains both missile racks. An LRM 5 and a SRM 4 currently resides there with each a single ton of ammo for each launcher supported there as well. With a weapons mix more commonly found on the Shadow Hawk, the Griffin once again is a good complement to the other classic 55-ton 'Mechs. |
+Configuration / Variants: |
+A popular variant with those warriors who have to fight heavier 'Mechs there are no true variants of the -4B. The slightly modular nature of the LRM 5 and the SRM 4 has been discussed many times, with the two launchers being interchangable. Several field variants have been listed as having either two LRM racks or two SRM racks, though these are usually made by the individual warriors themselves rather than as a factory modification. |
+Battle History: |
+Several occassions during the end of the 2nd War and during the 3rd War have highlighted the abilities of the -4B Griffin.
+Elements of House Steiner's Skye Rangers have made use of the -4B Griffin in their raids against both House Marik and House Kurita. During one such raid, Leutant Luther Voss of the 22nd Skye Rangers was credited with an unusual kill. While leading his support lance against the 14th Pesht Regulars, he spotted a Warhammer leading a similar unit coming towards his position. His opponent called out a challenge in the samurai tradition, which Voss readily accepted surprising his lance members and the Kurita MechWarrior as well. The additional armor of the -4B, especially the chest armor, gave Voss some protection from the Warhammer's PPCs until he could close in and bring his SRMs to bear. The fight soon became a slugging match with SRMs and lasers being traded almost constantly. Only through careful maneuvering and the judicious use of his jump jets did Voss finally defeat his opponent, though many outside observers would note that the heavier armor of the -4B likely had just as much to do as Voss' skills as a pilot.
+The heavier armor of the -4B still does give a Griffin pilot the ability to routinely take on heavier opponents. A member of House Marik's Regulan Hussars found this out to his dismay. While advancing against a vanguard force from the 10th Lyran Guard, he thought that he could take on a Stalker and win. Many would note that it seems rather suicidal for him to think that he could take on an assault 'Mech, but like many Centurion pilots he too thought that his armor protection would protect him against a heavier opponent. His misfortune was that the pilot of the Stalker was an elite MechWarrior who knew his 'Mech like nothing else. Even with the higher ground speed and jump jets, the Regulan MechWarrior made several mistakes. At first he tried to engage the Stalker at long range, then tried to close to medium range forgetting that a Stalker is best used at medium-to-long range. The Stalker pilot quickly took down the Griffin before heavy damage was inflicted on his 'Mech.
+While the -4B has exceptionally heavy armor, it is best to note that it is better used against 'Mechs of a similar mass or against light 'Mechs. While mounting more armor than some heavies or even assault 'Mechs, the Griffin just doesn't carry the same amount of weaponry as its larger compatriots. |
+Deployment: |
+Deployed with all of the Great Houses, the Griffin is a favored medium 'Mech used be many MechWarriors. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Darkwolf |
+0 |
+11/26/2003 |
+|
+LOL, not sure about the Stalker, but definately a powerful design, good all around firepower and heavy armor. Definately a keeper. |
+Ice Hellion |
+0 |
+11/24/2003 |
+|
+Another good all around Griffin with quite some armor. I do not think I would go for a Stalker but it is really a nightmare for headhunters. |
+|

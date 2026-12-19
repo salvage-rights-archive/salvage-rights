@@ -1,0 +1,103 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=15100
+WAYBACK CAPTURE: 20110513034617
+FILE: pages/solaris7/s7_design_battlemech_15100.html
+TITLE: Protector PRT-7BLI
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15100
+WEDNESDAY, MAY 04, 2011
+146 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15100 ]
+Protector PRT-7BLI
+Level: Custom Level 1 / 2750
+Era [Rules]: Succession Wars [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 90 Tons
+Designer: jadedtoxicpixie
+Armory: Blackburn Leyland Industries
+Protector PRT-7BLI
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 2750 |
+Extinct By: | Never |
+Chassis: | TTI PRT Standard |
+Power Plant: | VOX 270 Fusion Engine |
+Cruising Speed: | 32.4 km/h |
+Maximum Speed: | 54.0 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Renault Composites 200 Standard Standard Armor |
+Armament: |
+2 NMA PPCs |
+2 Martin-Gordan Rapier Medium Lasers |
+4 Aurora Missiliers Deathscap LRM-5s |
+Manufacturer: | TDF/BLI Rebuild Division |
+Primary Factory: | Taurus |
+Communications System: | Bell & Sun Long Ear model 9 |
+Targeting and Tracking System: | Precision Fire Control Systems Phalanx Gold |
+For Lafies' redesign thread.
+Delivers two ten point hole punches at range, with on average four 'crit seekers' from the LRMs, and can fire all four main guns for eight turns before cooling (movement permitting :)).
+Should get both more consistent damage AND better scouring/crit seeking!
+The downside is a lighter ammo load and only two MLs.
+Overview
+Adapted from the original Protector PRT-7L specifications, the Blackburn Leyland Industries PRT-8BLI answers the call for more concentrated firepower, delivered with longer combat endurance.
+The design completely revamps the cooling system and weapons fit around a pair of NMA PPCs, whilst retaining four small LRM launchers for added low heat, low cost extreme range firepower with multiplely redundant systems.
+The PRT-8BLI can deliver approximately 15% more on target firepower than the original, with the added bonus of delivering much of it in two concentrated, armour piercing bolts from the PPCs. 'Crit Seeking' and general armour degradation is provided by the cluster groupings of the four LRM racks, making the PRT-8BLI equally able both to punch holes in its targets and then exploit them.
+A massive seventeen ton cooling system envelopes the PPCs and LRM batteries, allowing the pilot to fire continuously for over minute without compromising accuracy; cool down to nominal heat is then easily achieved by cycling out the LRM launchers, thus also conserving ammunition whilst retaining high damage yields.
+The short range envelope is less well protected than on the original, mounting only two of the Martin-Gordan Rapier Medium Lasers; however as the PPCs are not constrained by ammunition expenditure it is advised that pilots can take less accurate shots if within field inhibitor range without compromising combat effectiveness.
+Some concern was also raised by the small ammunition supply for the four LRM launchers, but BLI implementation notes & Taurian Defence Force doctrine accept that they are a secondary system intended to supplement and not replace the main punch of the more consistent PPC battery. Also, a low ammunition load is often preferred by pilots wary of a lucky shot touching off the ammuntion bins and destroying the mech; this is also addressed by clustering the bins within a protective cocoon of the LRM launchers and cooling system.
+Technology Base: | Inner Sphere | 90.00 tons |
+Chassis Config: | Biped | Cost: | 7,750,860 C-Bills |
+BV2: | 1,807 | Tech Rating/Era Availability: | D/X-E-D |
+|
+Equipment | | | Mass |
+Internal Structure: | Standard | 9.00 |
+Engine: | 270 | Fusion Engine | 14.50 |
+Walking MP: | 3 |
+Running MP: | 5 |
+Jumping MP: | 0 |
+Heat Sinks: | 27 - Single (10 in engine) | 17.00 |
+Heat Sink Locations: 1 HD, 2 CT, 3 LT, 3 RT, 2 LA, 2 RA, 2 LL, 2 RL |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: | 279 points - Standard Armor | 17.50 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 29 | 44 |
+Center Torso (rear): | | 14 |
+R/L Torso: | 19 | 29 |
+R/L Torso (rear): | | 9 |
+R/L Arm: | 15 | 30 |
+R/L Leg: | 19 | 38 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Medium Laser | RT | 3 | 1 | 1.00 |
+2 LRM-5s | RT | 4 | 2 | 4.00 |
+Medium Laser | LT | 3 | 1 | 1.00 |
+2 LRM-5s | LT | 4 | 2 | 4.00 |
+PPC | RA | 10 | 3 | 7.00 |
+PPC | LA | 10 | 3 | 7.00 |
+@LRM-5 (24) | RT | -- | 1 | 1.00 |
+@LRM-5 (24) | LT | -- | 1 | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 9 | Points: 18 |
+3 | 3 | 3 | 2 | 0 | 4 | 0 | Structure: 7 | |
+Special Abilities: SRCH, ES, SOA, LRM 1/1/1, IF 2 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+5/8/2011
+jadedtoxicpixie
+@Mechslayer - on reflection I could have ridden the heat curve a little harder & swapped out two heat sinks for more medium Lasers. More medium lasers never hurt...
+5/7/2011
+3   Mekslayer
+Its the most similar to mine... but I do better in close range.
+5/5/2011
+Lafie
+Apologies for the delay in responding, rl has been kicking my ass the past couple of days.
+And now to the mech.
+While any Taurian worth his salt would prefer the original (those guys are autocannon crazy), they'd consider this a good substitute.
+5/4/2011
+Ice Hellion
+The long range variant of the Protector and another one with good heat management.

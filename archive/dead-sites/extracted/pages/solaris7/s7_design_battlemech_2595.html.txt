@@ -1,0 +1,204 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2595
+WAYBACK CAPTURE: 20071013230734
+FILE: pages/solaris7/s7_design_battlemech_2595.html
+TITLE: OstRich OST-3H
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2595
+THURSDAY, APRIL 15, 2004
+UPDATE: 1/4/2005
+111 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2595]
+|
+OstRich OST-3H |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+70 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Liao |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER 23, 2774 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 280 |
+16T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+4 MP |
+Standard Heat Sinks: |
+18  |
+8T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+3.5 |
+12.5 |
+Head |
+3 |
+9 |
+Center Torso |
+22 |
+30/9 |
+L/R Torso |
+15 |
+22/8 |
+L/R Arm |
+11 |
+22 |
+L/R Leg |
+15 |
+24 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Laser |
+RT |
+2 |
+5 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Medium Laser |
+RT(R) |
+1 |
+1 |
+1 |
+Ammo (SRM-6) 15 |
+RT |
+1 |
+1 |
+1 |
+Ammo (Machine Gun) 100 |
+RT |
+1 |
+0.5 |
+3 |
+Heat Sink |
+RT |
+3 |
+3 |
+2 |
+Jump Jets |
+RT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Large Laser |
+LT |
+2 |
+5 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Medium Laser |
+LT(R) |
+1 |
+1 |
+1 |
+SRM-6 |
+LT |
+2 |
+3 |
+3 |
+Heat Sink |
+LT |
+3 |
+3 |
+2 |
+Jump Jets |
+LT |
+2 |
+2 |
+1 |
+Heat Sink |
+H |
+1 |
+1 |
+2 |
+Machine Gun |
+CT |
+2 |
+1 |
+|
+Totals |
+|
+40 |
+24 |
+|
+Overview: |
+When the Ostman Industrie shut its doors in 2700, Kong Interstellar, the producer of the OTL-4D Ostsol, purchased the rights to continue production of the OST series of mecha. While their production capabilities were limited, orders for OST mecha, and replacement parts were low enough for the single production facility to handle. Over the next century, more and more contracts were lost to their compeditors who were producing Guillotine, and ThunderBolt mecha. In 2770, Kong Interstellar was facing bankruptsy. Instead of giving up, Carl Richardson placed everything on the line, and mortgaged his entire company towards the announcement of the development of a new OST 'Mech. Over the next four years, Carl worked on the new design, while expanding his facility to support the construction of the larger 'Mech. On June 3rd, 2774, the first OstRich walked out of the Kong Interstellar assembly area to great fanfare. Heavy advertising had created much hype about the "modern, but innexpensive" new design. "You don't have to be rich to afford an OstRich" echoed across the InnerSphere. Intended to fill the same combat roles as the Guillotine, and ThunderBolt, the OTR-3H did its job well, and orders for the design brought new hope to the failing Kong Interstellar. Unfortunately, a raid, ten years later destroyed the facility, and the production of all OST series mecha was brought to a hault. The OTR-3H OstRich is a capable, and innexpensive design, using many components common throughout the InnerSphere. In keeping with the standard OST template, all of the electronics are housed within the main "pod" body of the 'Mech. The laser systems are easily accessable, and the ammunition is loaded in standardized bins through the back, making maintenance on this 'Mech very easy for today's tech. |
+Capabilities: |
+The OTR-3H OstRich starts with the same main Tronel laser arrangement from the smaller OTL-4D Ostsol. This tried, and true system gives the OTR-3H pilot the versitility to fight on the ever-changing field of battle. While slightly slower than its lighter brothers, the addition of Anderson Jump Jets easily makes up for the difference, giving it the same maneuverability as the GLT-3N Guillotine: its chief compeditor. A straight forward weapons configuration, and streamlined cockpit controls add to its ease of use, and allows the pilot to concentrate on the battle. The new weapon systems to the OST series includes the Totshclagen-6 SRM Launcher, and the paired 20mm Gatling Guns. The big brother to the Ostroc's SRM Launcher is located behind the top-mounted Lasers in angled launch tubes, sending the missiles up, and over the 'Mech, giving the OTR-3H an additional short-range punch, while the Machine Guns serve it well as an infantry-hunter. CASE protects both of these ammunition bays, in "case" of a critical failure. The inclusion of larger Battle Fists, and a stronger arm assembly allows the OstRich to engage in melee combat much more efficiantly than earlier OST designs. The "hull-down" configuration, and reverse-actuated legs, sets this 'Mech apart from the others in the OST series. This was done intentionally to give this design the air of the heavier "pod" designs, such as the Marauder, and the Stalker, increasing its popularity, and intimidating its opponents. |
+Configuration / Variants: |
+With the similarity in weapons configuration to the Ostsol, its variants may be seen on this 'Mech in the future. |
+Battle History: |
+The discovery of OTR-3H OstRiches in Liao territory, has brought this 'Mech back into the spotlight after more than 200 years of silence. Liao forces were losing ground fast against the combined assault of the Andurian/Canopian militaries since 3030. With the discovery of a cache of over 100 OTR-3H OstRiches on Raphael late 3033, the Liao military was able to reconstruct one of its regiments that had been crushed in the Fourth Succession War, by the might of Davian. The ease of use, and familiarity to the Ostsol, allowed the formerly disposessed Cappellan pilots to begin turning the tide of battle against the invaders. The included CASE saved more than one of these mecha, giving their comrades a boost in morale to see one of their own step out of the cloud of debris from the ammo explosion, and keep fighting. Many an Andurien pilot "turned tail" and ran from the sight of this "indestructable" 'Mech. Unfortunately, it is likely that the many OST-3H OstRiches lost durring the Andurian/Canopian invasion will never be replaced, as the Cappellan 'Mech construction facilities are unable to handle building a 'Mech of this size. |
+Deployment: |
+Currently, all known OST-3H OstRiches are in the Cappellan Confederation. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Warhawk |
+0 |
+4/15/2004 |
+|
+Pretty nice mod of another RoboTech design. Fits in well with the other "low-tech" SLDF designs like the Guillotine. Good fluff to support it as well. |
+|

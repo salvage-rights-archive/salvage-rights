@@ -1,0 +1,659 @@
+SOURCE: http://www.solaris7.com:80/TRO/BattleMech/BattleMechList.asp?blank=&amp=&page=2
+WAYBACK CAPTURE: 20050827101603
+FILE: pages/solaris7/s7_list_new-tro-battlemech-battlemechlist-page-2.html
+TITLE: Solaris7 list: new tro battlemech battlemechlist page 2
+
+|
+|
+|
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76
+77
+78
+79
+80
+81
+82
+83
+84
+85
+86
+87
+88
+89
+90
+91
+92
+93
+94
+95
+96
+97
+98
+99
+100
+101
+102
+103
+104
+105
+106
+107
+108
+109
+110
+111
+112
+113
+114
+115
+116
+117
+118
+119
+120
+121
+122
+123
+124
+125
+126
+127
+128
+129
+130
+131
+132
+133
+134
+135
+136
+137
+138
+139
+140
+141
+142
+143
+144
+145
+146
+147
+148
+149
+150
+151
+152
+153
+154
+155
+156
+157
+158
+159
+160
+161
+162
+163
+164
+165
+166
+167
+168
+169
+170
+of 170
+|
+Next 30 >>
+|
+Solaris7 BattleMech Technical Readout |
+|
+BattleMech Name |
+Tech |
+Tons |
+Level |
+Year |
+File |
+R |
+# |
+Posted |
+Scorpion 1-01 |
+C/IS |
+10T |
+3 |
+3067 |
+|
+0 |
+3 |
+7/4/2003 |
+Mite M1-T3 |
+IS |
+10T |
+3 |
+3025 |
+|
+0 |
+2 |
+2/3/2003 |
+Suicide SUD-2X |
+IS |
+10T |
+3 |
+3067 |
+hmp
+|
+0 |
+7 |
+1/29/2003 |
+IND-FT1 Industrial 1 |
+IS |
+15T |
+3 |
+3067 |
+|
+0 |
+0 |
+3/23/2005 |
+Order O-1 |
+IS |
+15T |
+3 |
+3060 |
+|
+0 |
+0 |
+3/15/2005 |
+Hoplite PPC HOP-PPC |
+C |
+15T |
+3 |
+3060 |
+dbm
+|
+0 |
+0 |
+1/27/2005 |
+Hoplite HOP-LL |
+C |
+15T |
+3 |
+3060 |
+dbm
+|
+0 |
+0 |
+1/27/2005 |
+Experimental Advanced Elemental PBI-X |
+C |
+15T |
+3 |
+3067 |
+dbm
+|
+0 |
+0 |
+1/26/2005 |
+Small Widow WDW-S |
+IS |
+15T |
+3 |
+3060 |
+dbm
+|
+0 |
+0 |
+1/19/2005 |
+Kicking Chicken KC |
+C |
+15T |
+3 |
+3060 |
+|
+0 |
+0 |
+12/20/2004 |
+Swarm SWR-c2 |
+IS |
+15T |
+3 |
+3060 |
+|
+0 |
+0 |
+12/17/2004 |
+Hellsquirrel HLSR-1 |
+C |
+15T |
+3 |
+3067 |
+|
+4 |
+5 |
+12/4/2004 |
+XLF-1S --- |
+IS |
+15T |
+3 |
+2750 |
+|
+0 |
+1 |
+8/30/2004 |
+Rabbit RAB-X |
+IS |
+15T |
+3 |
+3025 |
+dbm
+|
+0 |
+1 |
+6/22/2004 |
+Sokorr BI-SKR-16 |
+IS |
+15T |
+3 |
+3060 |
+|
+0 |
+1 |
+6/2/2004 |
+Sokorr BI-SKR-15 |
+IS |
+15T |
+3 |
+3060 |
+|
+0 |
+1 |
+6/2/2004 |
+One Shot OS-2 |
+IS |
+15T |
+3 |
+3060 |
+|
+0 |
+1 |
+5/26/2004 |
+Tigress TGR_HE |
+C |
+15T |
+3 |
+3026 |
+dbm
+|
+0 |
+4 |
+2/17/2004 |
+Nognir NGT-S-FF |
+IS |
+15T |
+3 |
+3060 |
+|
+0 |
+1 |
+1/22/2004 |
+MicroRaptor  |
+C |
+15T |
+3 |
+3060 |
+dbm
+|
+0 |
+1 |
+1/18/2004 |
+Hornet VIF-1X |
+IS |
+15T |
+3 |
+3050 |
+|
+0 |
+2 |
+12/14/2003 |
+Drop Commando DCO-01 |
+IS |
+15T |
+3 |
+3060 |
+|
+0 |
+1 |
+12/13/2003 |
+MilkMech MILK |
+IS |
+15T |
+3 |
+3067 |
+dbm
+|
+5 |
+7 |
+12/6/2003 |
+proto mech X-97a |
+C/IS |
+15T |
+3 |
+3060 |
+|
+0 |
+3 |
+12/5/2003 |
+prototype power armor X-23b |
+C/IS |
+15T |
+3 |
+3067 |
+|
+0 |
+3 |
+12/5/2003 |
+Guard Dog GDG-1 |
+IS |
+15T |
+3 |
+2750 |
+bmi
+|
+0 |
+2 |
+9/5/2003 |
+CLOW MKI |
+IS |
+15T |
+3 |
+3060 |
+|
+0 |
+1 |
+7/1/2003 |
+Hermes P |
+C |
+15T |
+3 |
+3067 |
+|
+0 |
+3 |
+4/24/2003 |
+Ankle Biter ANK-83R |
+C |
+15T |
+3 |
+3067 |
+mek
+|
+0 |
+3 |
+4/10/2003 |
+Blaster IS-2D |
+IS |
+20T |
+2 |
+3067 |
+|
+0 |
+0 |
+8/24/2005 |
+|
+Page
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76
+77
+78
+79
+80
+81
+82
+83
+84
+85
+86
+87
+88
+89
+90
+91
+92
+93
+94
+95
+96
+97
+98
+99
+100
+101
+102
+103
+104
+105
+106
+107
+108
+109
+110
+111
+112
+113
+114
+115
+116
+117
+118
+119
+120
+121
+122
+123
+124
+125
+126
+127
+128
+129
+130
+131
+132
+133
+134
+135
+136
+137
+138
+139
+140
+141
+142
+143
+144
+145
+146
+147
+148
+149
+150
+151
+152
+153
+154
+155
+156
+157
+158
+159
+160
+161
+162
+163
+164
+165
+166
+167
+168
+169
+170
+of 170
+|
+Next 30 >>
+|
+|
+|
+Copyright © 2005 Solaris7 Industries.  All Rights Reserved |
+WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video
+and/or any proprietary material used in connection with the game Classic BattleTech . WizKids, LLC has granted permission to
+Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but
+does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever. |

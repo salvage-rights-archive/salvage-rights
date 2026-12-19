@@ -1,0 +1,219 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=334
+WAYBACK CAPTURE: 20050904002742
+FILE: pages/solaris7/s7_design_battlemech_334.html
+TITLE: Swarm Locust SWM-2L
+
+Swarm Locust - SWM-2L : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #334
+SUNDAY, MARCH 30, 2003
+UPDATE: 10/24/2004
+223 DOWNLOADS
+Swarm Locust SWM-2L |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Mixed Biped |
+Tonnage: |
+30 Tons |
+Designer: |
+Orochi Cavalcanti |
+Armory: |
+Orochi Teppo - Marshdale |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Clan Nova Cat |
+Clan |
+|
+House Kurita |
+Inner Sphere |
+|
+BATTLEROM IMAGE SEPTEMBER 20, 3063 |
+** FOR ISF USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Compact (Small) |
+2T |
+Engine: |
+XL 270 |
+7.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+9 MP |
+Run: |
+14 MP |
+Jump: |
+0 MP |
+C Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+C Endo-Steel |
+C Ferro-Fibrous |
+Tons |
+1.5 |
+5.5 |
+Head |
+3 |
+9 |
+Center Torso |
+10 |
+15/5 |
+L/R Torso |
+7 |
+10/4 |
+L/R Arm |
+5 |
+10 |
+L/R Leg |
+7 |
+14 |
+|
+Standard |
+Battle Value: |
+1193 |
+|
+C-Bill Cost: |
+7,013,500 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+TAG |
+RA |
+1 |
+1 |
+1 |
+C3 Slave |
+RT |
+1 |
+1 |
+1 |
+Angel ECM |
+LT |
+2 |
+2 |
+1 |
+C ER Large Laser |
+CT |
+1 |
+4 |
+1 |
+Laser Anti-Missile System |
+H |
+2 |
+1.5 |
+1 |
+C MASC |
+RT |
+1 |
+1 |
+|
+Totals |
+|
+22 |
+10.5 |
+|
+Overview: |
+Smoke Jaguars captured the Orochi Teppo facilities in Marshdale during the Clan Invasion. Orochi Cavalcanti and his technicians were captured and when the Orochi facilities were refitted to a clan second-line Mech production by the Smoke Jaguars, they were assigned to there as labors.
+During the time they worked for the Jaguars, they managed to learn as much as possible of Clan technology and when the planet was liberated in the Operation Bulldog they seized the opportunity and help DCMS forces retaking the Orochi complex almost intact.
+One of the units produced in the complex during Smoke Jaguars control was the robust Locust IIC SJ and that production line was recaptured intact.
+When Orochi team was designing the Swarm C³ Company Concept, the Locust IIC came as a very good alternative to the recon unit needed in the project. Their main problem was the adaptation of the C³ Slave Computer in the Clan Technology.
+Unfortunately, they could not resolve the mixing problems between the technologies and had to change all the electronics of the design to IS version to make it work.
+The main modification includes:
+increase the tonnage in 5 tons;
+change the engine to a 270 XL;
+add a MASC;
+change the cockpit to an IS compact version;
+change all electronics to Inner Sphere version;
+add a C³ Slave;
+The result is a little expensive 30 ton Mech, but with 5.5 tons of Clan Ferro-Fibrous armor, a Clan ER Large Laser and 194 km/h of full speed.
+|
+Capabilities: |
+Robust and fast, the Locust, in all his versions, is a stubbornness design. It could not be a great opponent to a heavy Mech, after all it is a light one, but its stings could be a hurt surprise in the field.
+This variant have 5 tons more and the Clan ER Large Laser of the IIC SJ variant, but all their electronics was refitted with IS versions and a C³ Slave was added. Although the C³ works fine sending information to the master, the differences between the technologies could not be totally resolved, and the Mech itself could not use the C³ information from other units to help its targeting systems.
+Nevertheless this problem the Swarm Locust could be very deadly in battlefield, when allied with the others SWARM Mechs.
+With the MASC, mediums or heavier Mechs are easily outran and just some lights could get close fast enough to survive its ER Large Laser during the process.
+At the end, this “heavy” Locust maintains the good traditions of the Locust design, and is a dangerous enemy in the battlefield.
+|
+Configuration / Variants: |
+Type/Model : Swarm Locust SWM-3L
+Tech : Mixed Tech / 3062
+Config : Biped BattleMech
+Rules : Level 3, Modified design
+Mass : 30 tons
+Chassis : Type MAES-90 Light Endo Steel (C)
+Power Plant : 270 Clan Model XT4 XL Fusion (C)
+Walking Speed : 97,2 km/h
+Maximum Speed : 151,2 [194,4] km/h
+Heat Sinks : 10 Double
+Armor Type : Forging ZZ7 Ceramic Plate Ferro-Fibrous
+Communications System : Sipher Security Plus w. Guardian ECM Suite
+Targeting & Tracking System : Matabushi Sentinel
+Manufacturer : Orochi Teppo
+Location : Marshdale
+Base
+BV : 1.193
+Cost : 7.013.500
+Jump Jets : None
+Jump Capacity : 0 meters
+Equipments :
+1 Matabushi Citizen C³ Slave Unit (IS)
+1 Matabushi Guardian Angel ECM Suite (IS)
+Armament :
+1 Garret Mole TAG (IS)
+1 Series 6b ER Large Laser(C)
+1 Chis Series Laser AMS(C)
+|
+Battle History: |
+Don't tested in a live field, yet...
+|
+Deployment: |
+The mixed technologies problems in this design were never totally solved. Although they managed to get stable prototype versions, they could not manage to do it at the production units. Then, until some technological break out could resolve the mixing problems, the project was archived.
+No more than a handful of Swarm Locusts prototypes were constructed and all them are in operation at Orochi Teppo factories.
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Anubis |
+0 |
+1/1/2004 |
+|
+Me likey very much.
+A really nice mech. |
+Orochi Cavalcanti |
+0 |
+6/8/2003 |
+|
+Yep ...
+It is the SWM-3Lp version, that I do not uploaded yet.
+But it has only the 2 Clan MPLs. There is no tonnage to the ERML (the ERLL (C) has 4 ton and each MPL (C) has 2) |
+Worktroll |
+0 |
+4/6/2003 |
+|
+Good effort put into the fluff, and good reasosn why it won't be in widespread use. Have you considered swapping the ERLL for 2 Clan MPLs and an ERML? |
+|

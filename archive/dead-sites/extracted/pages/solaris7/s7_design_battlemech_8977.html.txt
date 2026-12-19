@@ -1,0 +1,150 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8977
+WAYBACK CAPTURE: 20071014094823
+FILE: pages/solaris7/s7_design_battlemech_8977.html
+TITLE: Springsteen NAS-50
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8977
+MONDAY, SEPTEMBER 17, 2007
+51 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8977]
+|
+Springsteen NAS-50 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+25 Tons |
+Designer: |
+Queek One-Eye |
+Armory: |
+Northwind Armour Solutions |
+|
+Faction Availability |
+All Factions |
+Tags |
+scout |
+raider |
+energy weapons |
+|
+BATTLEROM IMAGE APRIL 6, 3067 |
+** FOR MI2 USE ONLY ** |
+|
+|
+NAS-50 Springsteen
+BattleMech Technical Readout
+NAS-50 Springsteen
+Mass: 25 tons
+Chassis: NAS-SP01
+Power Plant: NAS-SP250 250 XL
+Cruising Speed: 108.0 km/h
+Maximum Speed: 162.0 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Northshield Ferro-Fibrous
+Armament:
+2x Jurgen PulsarM
+2x Jurgen LongshotM
+Manufacturer(s):
+Northwind Armour Solutions
+Communications System: EST-084 w/ Intergrated C3
+Targeting & Tracking System: NAS-SPHP w/ MMT TAG
+Overview:
+The NAS-50 Springsteen...now that is an odd design sure
+as sure. Does it's job rather well tho. It was the first truly
+pure Northwind design, using only parts manufactured on
+Northwind rather than imported from off-world. Old Man
+Stryker named the damn thing after one of his favorite
+artists from the 20th century, so the name doesn't convey
+the true genius of the design. You know how most scout
+mechs have no weapons...well the Springsteen is
+designed as a scout/raider. Now it doesn't have the
+armour for a good-old fashioned mech-grinder, but it does
+pack a surprising number of rather big guns for a mech of
+its size. It also can operate a good distance away from
+allied support as it is an energy based design. Ah...to be a
+mech jock again. Still, don't let an old man like me get off
+on a tangent. If I've sold you on the design, why don't you
+come back to my office and we'll talk price.
+-Ed Mannion, Outreach Office
+Type: NAS-50 Springsteen
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 25
+| | | | | |
+Equipment | | Mass |
+Internal Structure: | ES | | | 1.5 |
+Engine: | 250 XL | | | 6.5 |
+| Walking MP: | 10 |
+| Running MP: | 15 |
+| Jumping MP: | 0 |
+Heat Sinks: | 10 [20] | | | 0.0 |
+Gyro: | | | | 3.0 |
+Cockpit: | | | | 3.0 |
+Armor Factor: | 54 FF | | | 3.0 |
+| | Internal | Armor |
+| | Structure | Value |
+| Head: | 3 | 5 |
+| Center Torso: | 8 | 7 |
+| Center Torso (Rear): | | 2 |
+| R/L Torso: | 6 | 6 |
+| R/L Torso (Rear): | | 2 |
+| R/L Arm: | 4 | 5 |
+| R/L Leg: | 6 | 7 |
+BV : 737 Cost : 4607084
+Weapons and Ammo | | Location | Critical | Heat | Mass |
+Target Acquisition Gear | | RT | 1 | 0 | 1.0 |
+Medium Pulse Laser | | RA | 1 | 4 | 2.0 |
+Medium Pulse Laser | | RA | 1 | 4 | 2.0 |
+ER Medium Laser | | LA | 1 | 5 | 1.0 |
+ER Medium Laser | | LA | 1 | 5 | 1.0 |
+C3 Slave | | RT | 1 | 0 | 1.0 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Cowboy |
+3 |
+9/24/2007 |
+|
+move the lasers to the torso.. and I'd buy it.. |
+Ice Hellion |
+0 |
+9/23/2007 |
+|
+I do agree that Inner Sphere Medium Pulse Lasers are not that efficient and that you have to get close to your target to hit.
+Your speed potential could help you a little to dodge some shots.
+I would rather go for 4 Medium Lasers (or 3 ER Medium Lasers and one Medium Lasers), a Guardian ECM, the C3 Slave and a little more armor.
+Interesting job. |
+Rogue |
+0 |
+9/22/2007 |
+|
+Queek, after reading your post bout the Koshi. to my recolection its a clan mech. theres a "big" diffrence in range between clan MPL's & their sphereorid counterparts. though the -2 may help ya still have to close to a dangerously close range to use them. its an ok design. |
+Ironraven |
+0 |
+9/17/2007 |
+|
+While they are able to put a lot of light up, the IS MPL is a very close ranged weapons system. With armour this light, you shouldn't get too close. Particularly with your XL engine. It isn't horrible, but overly expensive and somewhat fragile. I'd dropped with the TAG or the C3 for another ton of armour, at the very least.
+What you do have is good mobility even without jump jets, and if you can get close enough to use half of it, a good weapons fit. This does have promise, and your fluff is growing. |
+Queek One-Eye |
+0 |
+9/17/2007 |
+10/2/2007 |
+Actually Pulse Lasers are pretty effective on fast light designs because of the -2 to hit bonus. I have a Koshi variant that is equipped with a similar weapons loadout (it replaces the C3 and TAG with ECM and Beagle Active Probe). In games I've played with that Koshi variant it usually ends up taking out around twice it's BV in enemy mechs before my opponent decides that that thing needs to be fragged for good. (By the way, the stuff I just said also works for the Springsteen. In a 2v2 fight the Springsteen ended up taking down two mechs and it only took one hit from an IS PPC because it moved so fast) |
+LostInSpace |
+0 |
+9/17/2007 |
+|
+PoD, it's a TAG, not a targeting computer. He's not overweight.
+Queek, the fluff was entertaining, if short. I wouldn't buy it even at it's (amazingly cheap with XL, ES, and FF) price. Reason is that the weapons are all arm mounted, and I would never use the pulse lasers in this thing because I'd have to get too close. Armor is paper-thin, too.
+My suggestion is to exchange both medium pulse lasers for er mediums and add armor or MASC. Or remove the C3 (it's not a brawler light...) and add armor. Regardless, good job! |
+Prince of Darkness |
+0 |
+9/17/2007 |
+9/22/2007 |
+You are overweight by one ton- IS Targeting Computers weigh a ton and a full critical slot for every 4 tons of laser or Autocannon.
+EDIT: Oh! It is? |
+|

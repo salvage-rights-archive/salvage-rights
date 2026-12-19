@@ -1,0 +1,197 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=13
+WAYBACK CAPTURE: 20071012184412
+FILE: pages/solaris7/s7_design_battle-armor_13.html
+TITLE: Headhunter Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #13
+TUESDAY, MAY 04, 2004
+UPDATE: 12/12/2004
+972 DOWNLOADS
+Headhunter Battle Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JULY 15, 3067 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+Type/Model: |
+Headhunter Battle Armor |
+Tech: |
+Clan / 3063 |
+Chassis Type: |
+Humanoid, HH-36/L |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+10.8 km/h |
+Propulsion System: |
+PowerTech-12 D Cell |
+Jump Capacity: |
+90 meters |
+Jump System: |
+Type II Ultralights |
+Armor Type: |
+FerroKevlar Weave Standard |
+Armament:
+1 L98-s series Micro Pulse Laser
+1 (Anti-Personnel Weapon Space)
+1 Pattern 2/A Advanced SRM 2
+Manufacturer:    Clan Diamond Shark
+Location:    (Unknown)
+Communications System:    PVR/NS-21 Tacticom
+Targeting & Tracking System: Hunter-12 T&T
+Overview:
+Following the invasion of the Inner Sphere, the Clans started to lose their edge as Inner Sphere factions began to field Battle Armor of their own.   In turn, the Clans began to develope and field new battle armor suits of their own, in hopes of regaining the initiative, at the very least in certain environments.   The Hell's Horses had the Gnome and Ull, Fire Mandrill with their Salamander, Snow Raven's with the Elmeth, and the Cloud Cobra's with the Sylph.   Interesting enough, the Headhunter design was created by Clan Diamond Shark, not out of any martial need but solely for profit.     The goal behind the Headhunter was to create a suit that retained the capabilities of the Elemental, but was far superior.   Diamond Shark scientists were unable to create a suitable weapons payload, until the creation of the Micro Pulse Lasers and the Advanced SRM Rack pioneered on the Gnome.   Capable of going toe to toe with the basic Elemental, the Headhunter is in just about every respect far superior to the Elemental.
+Capabilities:
+The Headhunter Battle Armor uses the basic Elemental chassis as the basis for its design.   The suit retains the ability to jump ninety-meters, with its ground speed on par with the basic Elemental and the majority of other battle armor designs.   The left arm features a four talon battle claw, with a hardpoint on the under-arm for a secondary weapon.   The right arm features the modular weapon mount, but the mount on the Headhunter can only support 160-kg standard of weaponry.   The primary weapon most often seen is the Micro Pulse Laser, which has the same range and damage potential as the original support laser, but with better accuracy.   Instead of the regular SRM 2 Pack with four missiles, the Headhunter makes use of the new Advanced SRM 2, offering increased accuracy and a six-missile magazine.   Like the pack on the Elemental, the Headhunter's pack is detachable, increasing maneuverability once jettisoned.
+Variants:
+A slight redesign of the Headhunter, the Headhunter-3 uses a 4 round missile magazine instead of the standard 6-round.   The weapon mount on the right arm was moved to under the arm, with a second battle claw mounted.
+Deployment
+The Headhunter Battlesuit, though relatively new, as made its way to nearly every clan, either through Trial or trade.
+Type/Model: |
+Headhunter Battle Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid with HarJel |
+0 |
+250 |
+Motive System: |
+Ground Movement (1 MP) |
+0 |
+0 |
+|
+Jump Jets (3 MP) |
+0 |
+150 |
+Armor Type: |
+10 Points Standard |
+0 |
+250 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Battle Claw |
+0 |
+15 |
+Right Arm: |
+None |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Missile-Capable Modular Weapon Mount |
+RA |
+|
+1 |
+10 |
+|
+Micro Pulse Laser |
+RA |
+17 |
+1 |
+160 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+1 |
+5 |
+|
+(Anti-Personnel Weapon Space) |
+LA |
+|
+0 |
+0 |
+|
+Detachable Missile Pack |
+Body |
+|
+0 |
+10 |
+|
+Advanced SRM 2 |
+Body |
+3 |
+3 |
+130 |
+|
+TOTALS: |
+|
+|
+6 |
+1,000 |
+|
+Slots & Mass Left: |
+|
+|
+4 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+735,500 C-Bills, Including Trooper Training Costs of 200,000 C-bills |
+Battle Value: |
+68 (340 for 5) |
+Cost per BV: |
+7,875 (without Trooper Training costs) |
+Weapon Value: |
+65 (Ratio=.96) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 2/1/-,   Overheat: 0 |
+|
+Point Value: 3,   Specials: mec, car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 9/8/8/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: -1, Running: -2, Sprinting: -3 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +4,   DEX: -1,   RFL: -1 |
+|
+Equipment Rating: F/D/E |
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Spectre |
+0 |
+9/2/2004 |
+|
+pLEASE EXPLAIN THIS TO ME?
+How do yyou use an anti=personnel weapons mount?
+How much does it weigh?
+How much does the AP weapon weigh?
+How do you use the mod. weapons mount?
+|
+|

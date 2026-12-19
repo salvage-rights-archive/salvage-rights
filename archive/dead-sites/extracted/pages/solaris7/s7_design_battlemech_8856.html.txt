@@ -1,0 +1,149 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8856
+WAYBACK CAPTURE: 20071014043408
+FILE: pages/solaris7/s7_design_battlemech_8856.html
+TITLE: Braska HS
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8856
+SATURDAY, AUGUST 25, 2007
+75 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8856]
+|
+Braska HS |
+Level: |
+Custom Level 2 / 3058 |
+Technology: |
+Clan Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+StarColonel |
+Armory: |
+StarCorp Advanced Battlemech Division |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Clan Ghost Bear |
+Clan |
+|
+Clan Snow Raven |
+Clan |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE FEBRUARY 1, 3058 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: Braska High Summoner
+Tech: Clan / 3058
+Config: Biped BattleMech
+Rules: Level 2, Custom design
+Mass: 75 tons
+Chassis: SL-XT Modified Standard
+Power Plant: 375 Clan Model XT4 XL Fusion
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: 5 Model KT Boosters Standard Jump Jets
+Jump Capacity: 150 meters
+Armor Type: StarSlab/1 Standard
+Armament:
+5 Fransican Monks Inc. Heavy Medium Lasers
+10 Fransican Monks Inc. Heavy Small Lasers
+1 Tracker Series ECM Suite
+1 Tracker Series Active Probe
+Manufacturer: Clan Snow Raven Industrial Complex Chi
+Location: Brim
+Communications System: TJ6 "Bell" Integrated Communications System
+Targeting & Tracking System: Hunter (7) Dedicated TTS
+==Overview:==
+The Braska High Summoner is the Guardian of most Clan city centers. Built as a close range laser platform, the Braska can deal great damage at close range.... but do to the Heavy laser complament the Braska must alternate weapons fire.
+==Capabilities:==
+Carring 10 Heavy Small Lasers and 5 Heavy Medium Lasers, give the Braska supperior close range fire power. Included in it's advanced sensor suite is a Active Probe and a ECM suite, to track enemy mechs and keep its self hidden from those units intending to destroy them.
+==Battle History:==
+The Braska has seen very little combat do to the high security on most Clan homeworlds.
+==Variants:==
+No variants have be spotted in the clan ranks.
+==Deployment==
+Current deployment places most of the Braska's on Clan Snow Raven and Clan Ghost Bear home worlds but it is rummered that one of these mechs has reached the North Scar City. Its is unsure if it will be entering the North Scar City Fights Tournament. If it does it will give many of us the insight of how well some of the clan citys are defended.
+--------------------------------------------------------
+Type/Model: Braska High Summoner
+Mass: 75 tons
+Equipment: Crits Mass
+Int. Struct.: 114 pts Standard 0 7.50
+Engine: 375 XL 10 19.50
+Walking MP: 5
+Running MP: 8
+Jumping MP: 5
+Heat Sinks: 20 Double [40] 10 10.00
+(Heat Sink Loc: 1 RA, 2 LT, 2 RT)
+Gyro: 4 4.00
+Cockpit, Life Supt., Sensors: 5 3.00
+Actuators: L: Sh+UA+LA+H R: Sh+UA+LA+H 16 .00
+Armor Factor: 224 pts Standard 0 14.00
+Internal Armor
+Structure Value
+Head: 3 9
+Center Torso: 23 34
+Center Torso (Rear): 11
+L/R Side Torso: 16 23/23
+L/R Side Torso (Rear): 8/8
+L/R Arm: 12 23/23
+L/R Leg: 16 31/31
+Weapons and Equipment Loc Heat Ammo Crits Mass
+--------------------------------------------------------
+2 Heavy Medium Lasers RA 14 4 2.00
+2 Heavy Medium Lasers LA 14 4 2.00
+6 Heavy Small Lasers RT 18 6 3.00
+1 Heavy Medium Laser LT 7 2 1.00
+4 Heavy Small Lasers LT 12 4 2.00
+1 ECM Suite CT 0 1 1.00
+1 Active Probe HD 0 1 1.00
+5 Standard Jump Jets: 5 5.00
+(Jump Jet Loc: 1 CT, 2 LL, 2 RL)
+--------------------------------------------------------
+TOTALS: 65 72 75.00
+Crits & Tons Left: 6 .00
+Calculated Factors:
+Total Cost: 19,428,500 C-Bills
+Battle Value: 1,591
+Cost per BV: 12,211.5
+Weapon Value: 1,536 / 1,536 (Ratio = .97 / .97)
+Damage Factors: SRDmg = 39; MRDmg = 4; LRDmg = 0
+BattleForce2: MP: 5J, Armor/Structure: 6/4
+Damage PB/M/L: 8/3/-, Overheat: 4
+Class: MH; Point Value: 16
+Specials: ecm, prb
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/6/2007 |
+|
+A 'Mech with a clear objective: to destroy everything at "close" range.
+It has two identified layers: the Heavy Medium Lasers for the extreme close range and the Heavy Small Lasers for the real close range.
+What this 'Mech needs is not a Targeting Computer (after all Clanners are superior warriors) but a MASC system to allow it to get into range faster. |
+Cowboy |
+3 |
+8/29/2007 |
+|
+If I can decipher the code of the design it does seem like a decent enough battlemech. While inaccuracy does happen a crusader mechwarrior with EI could probably over come it quite well.
+I like the design personally, and I know my current GM would. He loves those heavy lasers. It does pack a punch btw. Which is always a plus. A little bit more heat than I prefer if I read that right, but it does seem manageable.
+Good job. |
+Toodles |
+0 |
+8/28/2007 |
+|
+cypher is right this is extremley innacurate. i would get a TC and a gauss or something.
+solid design none the less. |
+Cypher Himura |
+0 |
+8/26/2007 |
+|
+Certainly a rather potent city defender, although I'm not sure if the Clans would waste their valuable XL technology on a 2nd line unit. Perhaps develop a version with a TC to reduce the accuracy issue of the heavy lasers ? |
+|

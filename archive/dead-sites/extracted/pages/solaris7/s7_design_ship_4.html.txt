@@ -1,0 +1,450 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=4
+WAYBACK CAPTURE: 20050910022606
+FILE: pages/solaris7/s7_design_ship_4.html
+TITLE: Gepard Mk.I
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #4
+FRIDAY, APRIL 23, 2004
+UPDATE: 4/28/2004
+205 DOWNLOADS
+Gepard Mk.I |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Aerodyne Dropship |
+Tonnage: |
+7,900 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+Gepard HMA (Heavy Metal Aero) File |
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE DECEMBER 28, 3065 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Gepard |
+Tech: |
+Inner Sphere / 3067 |
+Vessel Type: |
+Aerodyne DropShip |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+7 900 tons |
+Power Plant: |
+Standard |
+Safe Thrust: |
+4 |
+Maximum Thrust: |
+6 |
+Armor Type: |
+Ferro-aluminum |
+Armament:
+12 ER Large Laser
+12 LRM 20+Artemis IV
+18 AMS
+1 Long Tom Artillery
+16 Heavy Gauss Rifle
+11 Large Pulse Laser
+9 Medium Pulse Laser
+Overview:
+Shortly following the initiation of the Mjolnir project, Lyran High Command - in a moment of naval spending frenzy - issued that a new aerodyne dropship project should be attempted.
+The specifications called for an aerodyne as swift as the Leopard, but able to carry a full BattleMech company as well as an Aerospace squadron. The new dropship should also be able to provide heavy ground support, both long-ranged and close.
+Little did the Lyran admirals expect the size of the pricetag as the project team saw the newly dubbed Gepard grow to unexpected proportions on their blueprints...
+To meet the ranged support specifications, one Long Tom artillery cannon was fitted on a partially retractable mount above and behind the command deck.
+Providing similar artillery support as a Fortress-class dropship, the Gepard can also fire while airborne, removing the deployment time that the Fortress might have needed.
+As the weapon mount was not a 360-degree swivel mount, a landed Gepard would have had to lift-off and rotate to bring the weapon to bear. To utilize the Long Tom, the Gepard's bridge was extended with two extra seats for a coordinator officer and an artillery gunner.
+However, the Long Tom fades next to the close-range support abilities of the Gepard. Deciding to use the pride of the Lyran armory, the engineers mounted a total of sixteen Heavy Gauss Rifles in the nose and wings. Adding in the numerous forward-facing lasers and missile launchers, a Gepard sweeping across the battlefield or engaging enemy dropships at close range would have been a frightening sight to witness.
+Knowing that this dropship would have been a tempting target for enemy aerospace forces, the planned tactical doctrine dictated that the Gepard's own aerospace assets should consist of heavy air superiority fighters.
+Of course, as to not solely rely on fighters for protection, the self-defense capabilities were taken care of. In addition to seventy-six tons of ferro-aluminium armor, all of the six arcs featured weapon bays with three ballistic Anti-Missile Systems, two Extended-Range Large Lasers and fourty Long-Range Missile tubes tied to two separate Artemis IV fire-control systems.For close-range fighter defense, pulse-lasers were chosen for their excellent accuracy. The nose had bays with twin Large Pulse Lasers, while the rear pulse-bays included three Large pulselasers and the same amount of Medium-grade pulselasers to protect the ship's vulnerable aft.
+To enhance the Gepard's ability of conducting independent actions, a cargo bay was added for one Battle Armor platoon, two infantry platoons and a small amount of light vehicles.
+The plan was that squads of Infiltrators and Special Forces equipped with artillery spotting gear would have attempted to slip through enemy lines and pinpoint enemy structures and forces for the Long Tom to fire upon, freeing up scout 'Mechs from this duty.
+The light vehicle area had modular vehicle cradles, allowing for the special forces infantry to bring their preferred selection of VTOLs and/or ground vehicles.
+The 'Mech company was carried in two separate bays, both of them with large airlocks for combat-drops. One bay was found along the starboard side, featuring eight 'Mech cubicles, while four doors and retractable ramps allowed for the entry and exit of BattleMechs of any size.
+Due to space constraints, the lance-sized bay in the port side did not have the full 'Mech gantries of regular cubicles, but rather the assortment of mobile repair platforms, equipment cranes and industrial exoskeletons seen in the Leopard.
+The port side also housed the fighter squadron, residing in six full-fledged launch and recovery bays.
+Countering the heat of firing all weapons at once, 216 double heatsinks were planned for the design. The fuel tanks were sized to hold 320 tons of fuel, enough for two months of maximum burn. Lastly, 53 tons of food and water and a general cargo bay able to hold 236 tons was added.
+When the engineers had finished, the Gepard's total weight had amassed to a grand total of 7'900 tons, over four times the weight of a Leopard. While this was indeed a very large ship only to carry only a BattleMech company and
+a single Aerospace fighter squadron, the engineer team felt that the massive weaponry would allow the Gepard to fill a niche role in the Lyran forces.
+What killed the project were the price calculations. Due to the advanced techniques of creating an aerodyne dropship, the ship ended up costing over double that of a Fortress, and almost a third of the Suns' massive Conquistador which has a much larger carrying capacity.
+As the project dragged on, Lyran High Command eventually ordered the project dead and shifted its attention to other endeavours. The blueprints were stored in Ioto Galactic's records on Alarion, and there is a possibility that it will be reworked in to a larger vessel to better match the Conquistador.
+Class/Model/Name: |
+Gepard |
+Mass: |
+7 900 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+Standard |
+2 054,00 |
+Structural Integrity: |
+17 |
+671,50 |
+Safe Thrust: |
+4 |
+|
+Maximum Thrust: |
+6 |
+|
+Heat Sinks: |
+216 Double |
+114,00 |
+Fuel & Fuel Pumps: |
+|
+320,00 |
+Bridge & Controls: |
+|
+60,00 |
+Fire Control Computers: |
+|
+40,00 |
+Food & Water: |
+(60 days supply) |
+53,00 |
+Armor Factor: |
+1 268 Ferro-aluminum |
+76,50 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Fore: |
+|
+423 |
+|
+|
+|
+|
+|
+Left / Right Sides: |
+|
+317 / 317 |
+|
+|
+|
+|
+|
+Aft: |
+|
+211 |
+|
+|
+|
+|
+Equipment & Options: |
+|
+|
+|
+|
+|
+|
+|
+Cargo: |
+|
+|
+Bay 1: |
+BattleMechs (8) with 4 doors |
+1 200,00 |
+Bay 2: |
+BattleMechs (4) with 2 doors |
+600,00 |
+Bay 3: |
+Fighters (6) with 2 doors |
+900,00 |
+Bay 4: |
+Cargo (1) |
+236,00 |
+Bay 5: |
+Battle Armor Points/Squads (3) with 1 door |
+30,00 |
+|
+Light Vehicles (to 50T) (4) with 1 door |
+200,00 |
+|
+Infantry (foot) Platoons (2) with 1 door |
+10,00 |
+|
+|
+|
+Life Boats: |
+16 (7 tons each) |
+112 |
+Crew and Passengers: |
+|
+|
+11 Officers (7 minimum) |
+|
+0,00 |
+16 Crew (0 minimum) |
+|
+0,00 |
+19 Gunners (14 minimum) |
+|
+0,00 |
+130 Bay Personnel |
+|
+0.00 |
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+2 ER Large Laser |
+Nose |
+2(16) |
+2(16) |
+2(16) |
+-- |
+24 |
+10,00 |
+2 LRM 20+Artemis IV(48 rounds) |
+Nose |
+3(32) |
+3(32) |
+3(32) |
+-- |
+12 |
+30,00 |
+3 AMS(72 rounds) |
+Nose |
+-- |
+-- |
+-- |
+-- |
+3 |
+7,50 |
+1 Long Tom Artillery(20 rounds) |
+Nose |
+2(20) |
+2(20) |
+2(20) |
+2(20) |
+20 |
+34,00 |
+4 Heavy Gauss Rifle(80 rounds) |
+Nose |
+10(100) |
+8(80) |
+4(40) |
+-- |
+8 |
+92,00 |
+4 Heavy Gauss Rifle(80 rounds) |
+Nose |
+10(100) |
+8(80) |
+4(40) |
+-- |
+8 |
+92,00 |
+2 Large Pulse Laser |
+Nose |
+2(18) |
+2(18) |
+-- |
+-- |
+20 |
+14,00 |
+2 ER Large Laser |
+L/RW |
+2(16) |
+2(16) |
+2(16) |
+-- |
+48 |
+20,00 |
+2 LRM 20+Artemis IV(48 rounds) |
+L/RW |
+3(32) |
+3(32) |
+3(32) |
+-- |
+24 |
+60,00 |
+3 AMS(72 rounds) |
+L/RW |
+-- |
+-- |
+-- |
+-- |
+6 |
+15,00 |
+4 Heavy Gauss Rifle(80 rounds) |
+L/RW |
+10(100) |
+8(80) |
+4(40) |
+-- |
+16 |
+184,00 |
+2 ER Large Laser |
+L/RW(A) |
+2(16) |
+2(16) |
+2(16) |
+-- |
+48 |
+20,00 |
+2 LRM 20+Artemis IV(48 rounds) |
+L/RW(A) |
+3(32) |
+3(32) |
+3(32) |
+-- |
+24 |
+60,00 |
+3 AMS(72 rounds) |
+L/RW(A) |
+-- |
+-- |
+-- |
+-- |
+6 |
+15,00 |
+3 Large Pulse Laser |
+L/RW(A) |
+5(45) |
+3(27) |
+-- |
+-- |
+60 |
+42,00 |
+3 Medium Pulse Laser |
+|
+|
+|
+|
+|
+24 |
+12,00 |
+2 ER Large Laser |
+Aft |
+2(16) |
+2(16) |
+2(16) |
+-- |
+24 |
+10,00 |
+2 LRM 20+Artemis IV(48 rounds) |
+Aft |
+3(32) |
+3(32) |
+3(32) |
+-- |
+12 |
+30,00 |
+3 AMS(72 rounds) |
+Aft |
+-- |
+-- |
+-- |
+-- |
+3 |
+7,50 |
+3 Large Pulse Laser |
+Aft |
+5(45) |
+3(27) |
+-- |
+-- |
+30 |
+21,00 |
+3 Medium Pulse Laser |
+|
+|
+|
+|
+|
+12 |
+6,00 |
+1 Lot Spare Parts (1,00%) |
+|
+|
+|
+|
+|
+|
+79,00 |
+TOTALS: |
+|
+|
+|
+|
+|
+432 |
+7 900,00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+,00 |
+Calculated Factors: |
+Total Cost: |
+1 184 950 080 C-Bills |
+Battle Value: |
+18 125 |
+Cost per BV: |
+65 376,56 |
+Weapon Value: |
+14 335 (Ratio = ,79) |
+Damage Factors:     |
+SRDmg = 845; MRDmg = 542; LRDmg = 130; ERDmg = 1 |
+Maintenance Point Value:     |
+MPV = 111 157 (70 728 Structure, 29 340 Life Support, 11 089 Weapons) |
+Support Points: |
+SP = 105 525 (95% of MPV) |
+BattleForce2: |
+MP: 4N,    Armor/Structure: 21 / 21 |
+|
+Damage PB/M/L: 57/49/32,    Overheat: 0 |
+|
+Class: DL,    Point Value: 181 |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Knightmare |
+0 |
+4/27/2004 |
+|
+Yeah, it's called the Halberd! Lol.... =)
+cheers mate, Excellent work as usual! |
+|

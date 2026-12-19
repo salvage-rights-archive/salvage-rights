@@ -1,0 +1,214 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9017
+WAYBACK CAPTURE: 20071011153212
+FILE: pages/solaris7/s7_design_battlemech_9017.html
+TITLE: Little John LTJ-3H
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9017
+THURSDAY, SEPTEMBER 20, 2007
+UPDATE: 9/24/2007
+27 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9017]
+|
+Little John LTJ-3H |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Reaper |
+Armory: |
+Industrial Republic Armory |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Kurita |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+Star League |
+Star League |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE APRIL 6, 2749 |
+** FOR MI2 USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 175 |
+7T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+4 MP |
+Standard Heat Sinks: |
+10  |
+0T |
+|
+7 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+2 |
+5 |
+Head |
+3 |
+9 |
+Center Torso |
+11 |
+11/6 |
+L/R Torso |
+8 |
+7/3 |
+L/R Arm |
+6 |
+6 |
+L/R Leg |
+8 |
+11 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+1 |
+Heat Sink |
+LT |
+1 |
+1 |
+1 |
+Heat Sink |
+RT |
+1 |
+1 |
+1 |
+Heat Sink |
+H |
+1 |
+1 |
+1 |
+Autocannon/2 |
+CT |
+1 |
+6 |
+1 |
+Ammo (Autocannon/2) 45 |
+CT |
+1 |
+1 |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+2 |
+Medium Laser |
+RA |
+2 |
+2 |
+1 |
+Recon Pod |
+LT |
+1 |
+0.5 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Machine Gun |
+LT |
+1 |
+0.5 |
+1 |
+Ammo (Machine Gun) 200 |
+LT(R) |
+1 |
+1 |
+2 |
+Heat Sink |
+RT |
+2 |
+2 |
+|
+Totals |
+|
+19 |
+18 |
+|
+Overview: |
+The result of an SLDF requirement for a scout 'Mech capable of operating on its own without support, the Little John fits that bill like a glove. A good top speed, coupled with the mobility of Jump Jets and five tons armor ensure that it will be able to fulfill its primary role and survive. |
+Capabilities: |
+A generalized scout unit, it packs heavy firepower for its size, and is capable of defending itself against heavier units long enough to extricate itself from the battle. |
+Configuration / Variants: |
+No other variants exist besides the primary model. |
+Battle History: |
+The Little John entered military service in time to witness the death of First Lord Cameron, and the Amaris Wars. |
+Deployment: |
+Deployed with SLDF scout units, not many Little Johns survived the fall of the Star League. Those that did were taken with the remaining SLDF forces on their Exodus from the Inner Sphere. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/25/2007 |
+|
+I still do not know what a Recon Pod is.
+Because of that, this 'Mech is lvl 3 or at least lvl 2 because of the Endo Steel.
+A really long range but not enough heat sinks to use its firepower at close range.
+By dropping the AC/2 and the Machine Gun, you could get enough heat sinks to alphastrike but then your design would still be low on armor.
+I would suggest you to drop one Medium Laser, put maximum armor, 5 jump jets and 17 heat sinks.
+This way you would have a decent mobility but a good protection and firepower. |
+|

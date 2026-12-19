@@ -1,0 +1,156 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=5
+WAYBACK CAPTURE: 20071012185440
+FILE: pages/solaris7/s7_design_battle-armor_5.html
+TITLE: Gladiator Powered Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #5
+TUESDAY, MAY 04, 2004
+753 DOWNLOADS
+Gladiator Powered Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+Marian Hegemony |
+Periphery |
+|
+BATTLEROM IMAGE APRIL 7, 3067 |
+** FOR MI2 USE ONLY ** |
+|
+|
+Type/Model: |
+Gladiator Powered Armor |
+Tech: |
+Inner Sphere / 3065 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+32.4 km/h |
+Armor Type: |
+Standard |
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+The origins of the Gladitor class of powered armor are unknown, though many signs point to the Marian Hegemony.   When and how the Hegemony acquired the skills and facilities to produce their own form of battle armor is open to intense debate, but odds are the Word of Blake had a large hand in helping them.   Though we have been unable to study a suit of Gladiator armor up close, what follows is a fair assumption of the suit's capabilities based on what we do know and have seen in action.
+Capabilities:
+Classified as a medium suit, the Gladiator masses a full ton of man, armor, and weapons standing two and a quarter meters tall.   The chassis appears to be similar to that of the basic Inner Sphere suit of powered armor, though the external appearance has been vastly reworked, appearing like a gladiator from the history tri-vids.   By all accounts, the Gladiator has slightly less protection then the suits it was modeled on, suggesting a limited supply or production.   The Gladiator lacks jump jets, and while limiting maneuverability does allow for simpler training.   Analysis sugguests that the timing in the myomer contraction/expansion rate has been adjusted, lending itself to easier movements.   In combination with the suit's battery, the operator can use the mymomer-enhanced muscle to move the Gladiator at speeds nearing thirty-three kilometers per hour, 200% the ground speed of comparable medium-weight suits.   Weaponry is fairly simplistic and rugged, with a 12.7mm multi-barrel machine gun attached to the right arm, while a 5-tube single-shot drum of rockets occupies a hardpoint over the right shoulder.   The drum can easily be stored on the back, and once fired can easily be discarded, further enhancing the mobility of this design.   The left arm features a hardpoint for a secondary weapon, typically used for close in work against unarmored infantry.   Each arm ends in a nasty three-talon battle claw, which has been further enhanced by a trio of retractable vibro-blaws.   This allow the Gladiator to rip through flesh and armor with equal ease, and secure themselves when scaling BattleMechs.
+Type/Model: |
+Gladiator Powered Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid |
+0 |
+175 |
+Motive System: |
+Ground Movement (3 MP) |
+0 |
+80 |
+Armor Type: |
+8 Points Standard |
+0 |
+400 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Battle Vibro-Claw |
+0 |
+50 |
+Right Arm: |
+Battle Vibro-Claw |
+0 |
+50 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Support Machine Gun |
+RA |
+100 |
+2 |
+105 |
+|
+Detachable Missile Pack |
+Body |
+|
+0 |
+10 |
+|
+LAW 5 Launcher (OS) |
+Body |
+|
+4 |
+125 |
+|
+Anti-Personnel Weapon Mount |
+RA |
+|
+5 |
+125 |
+|
+Flamer Pistol |
+RA |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+7 |
+1,000 |
+|
+Slots & Mass Left: |
+|
+|
+3 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+324,550 C-Bills |
+Battle Value: |
+35 (140 for 4) |
+Cost per BV: |
+9,273 |
+Weapon Value: |
+19 (Ratio=.54) |
+BattleForce2: |
+Class: IB,   MP: 3,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 9/7/7/6,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 3,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: +1, Running: +2, Sprinting: +3 |
+|
+Attribute Modifiers:   STR: +3,   DEX: -2,   RFL: 0 |
+|
+Equipment Rating: E/D/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+|

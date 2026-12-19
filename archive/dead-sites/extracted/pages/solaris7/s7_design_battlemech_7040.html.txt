@@ -1,0 +1,218 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7040
+WAYBACK CAPTURE: 20071014094002
+FILE: pages/solaris7/s7_design_battlemech_7040.html
+TITLE: Capricorn TLF-4GE
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7040
+WEDNESDAY, SEPTEMBER 06, 2006
+UPDATE: 8/27/2007
+195 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7040]
+|
+Capricorn TLF-4GE |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Cowboy |
+Armory: |
+Garrett-Ericson |
+BMI (BattleMech Designer) File |
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE AUGUST 16, 3071 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion XL 300 |
+9.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+16 [32] |
+6T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+10 |
+19 |
+Head |
+3 |
+9 |
+Center Torso |
+31 |
+46/15 |
+L/R Torso |
+21 |
+31/10 |
+L/R Arm |
+17 |
+34 |
+L/R Leg |
+21 |
+42 |
+|
+|
+Standard |
+Battle Value: |
+2197 |
+|
+C-Bill Cost: |
+22,034,500 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Gauss Rifle |
+RA |
+7 |
+15 |
+1 |
+Gauss Rifle |
+LA |
+7 |
+15 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Large Laser |
+RT |
+2 |
+5 |
+1 |
+Large Laser |
+LT |
+2 |
+5 |
+1 |
+Small Laser |
+CT |
+1 |
+0.5 |
+1 |
+Medium Laser |
+H |
+1 |
+1 |
+2 |
+Ammo (Gauss Rifle) 8 |
+LA |
+2 |
+2 |
+2 |
+Ammo (Gauss Rifle) 8 |
+RA |
+2 |
+2 |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+2 |
+Double Heat Sink |
+LT |
+6 |
+2 |
+1 |
+Ammo (Gauss Rifle) 8 |
+RT |
+1 |
+1 |
+1 |
+Ammo (Gauss Rifle) 8 |
+LT |
+1 |
+1 |
+|
+Totals |
+|
+40 |
+49.5 |
+Overview: |
+The second of four Assault battlemechs in the TLF series, it is easy to see what Field Marshal Qui meant for this battlemech, with the odd shaped cockipt and the medium laser in the head, that almost seems to appear like a horn, it is easy to see that the Capricorn was designed to be astetheticly frightening, as well as being able to handle pretty much any type of combat. It is reported that before his death Field Marshal Redhawk commented on the name of this design, and Field Marshal Qui replied " well it can eat anything" meaning of course that it functioned well at a variety of ranges..
+This design has been compared to the Devistator, however, there are marked differences if nothing more than the look and feel of the battlemech. With the added ammo it can stay in the fight longer, and the choice of large lasers over ppc's gives the pilot a better chance, in close range. Large lasers are much more accurate than ppc's at close range, yet still boast a decent amount of firepower at long range. Furthermore the lack of need to focus on heat build up, allows for pilots to not only stay quite comfortable in the cockpit, but also to focus more on the battle at hand, than riding their heat scale.
+All in all, this mech out performs, the Devistator in field tests, and while not as intimidating as the Atlas, the look and feel of the mech is one that is totally unique and refined.
+( as soon as I can I will be getting a better composite to show the difference in look of the battlemech)
+|
+Capabilities: |
+Sporting 19 tons of armor, it is slightly less maneuverable than some of the other Garret Ericson mechs, but, that fault is quickly made up for by the armament and capabilities of this battlemech. The choice to forego extra weapons, and instead devote two extra tons to Gauss rifle amunition, makes this battlemech quite effective in long term battle. A solid design that runs quite cool under preasure, this battlemech made quite a decent showing in field tests.
+|
+Configuration / Variants: |
+There are none known at this time. |
+Battle History: |
+This battlemech has not made it into battle yet, but has done quite well in testing. |
+Deployment: |
+Offered up to House Davion as a new Assault mech design, Prince Davion has looked into it favourably for some of his higher ranking mechwarriors. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+10/4/2006 |
+|
+Could this be a Marik variant of the Devastator?
+For a similar price, you have a more heat efficient 'Mech and therefore what little you lose in range, you make for it in the firepower department.
+Nice job. |
+Fabrizo |
+0 |
+9/7/2006 |
+|
+I think this one's going to get you in trouble with the boys over at Norse-Storm. It's just a Devestator that traded its PPC's out for Large Laser's and added 2 tons of ammo and 2 heat sinks with the left overs. Even the placement of the big weapons is the same with the Gauss' in the arms and the big energy guns in the torse. Give me some fluff as for why I'd want this over a DVS that pulled the same trick of using LL (or ERLL if I had my way) over PPC's. |
+Cowboy |
+0 |
+9/6/2006 |
+|
+Fixed the sheet, to show the XL Engine it is supposed to have, sorry bout that, also changed the HGR ammo to Standard, again my apologies.. As far as the heat goes, I really like the idea of the mech running cool. Seems something that would come in handy in battle. Heat has always been one of the concerns of Garrett-Ericson when designing battlemechs. It seems better to build up no heat, or run cool if possible, than to build up so much heat.
+Look at the Mad3R for example, one of my favourite mechs of all time, and yet, it builds up a horrendous amount of heat, which is good for making warriors plot their movements, but can be a hindrance on the battlefield.
+Thanks for your input Doc, it was appreciated as always. |
+Doc |
+3 |
+9/6/2006 |
+|
+I see a standard fusion engine but the only way I could get it to work was with a XL. You have more HS than you really need. You get 2 from the Gauss Rifles, 16 from the LLs, 9 from the MLs and 1 from the SL. Thats 28 heat. Running will give you only 2 more, for 30. You could drop 1 or 2 no problems. Fluff is bare. I could see it as a Davion. Strikes me more as a Fafnir predecessor. Oh, and you're showing HGauss Ammo in your RA. |
+|

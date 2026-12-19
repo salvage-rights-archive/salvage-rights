@@ -1,0 +1,409 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<HTML>
+<HEAD>
+<TITLE>Solaris7 Keystone Industrial Technologies Armory</TITLE>
+</HEAD>
+
+
+<meta NAME="description" CONTENT="Solaris7, The Gaming World: Information for Classic Battletech Communities">
+<meta NAME="keywords" CONTENT="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,clan,clans,federation,commonwealth,suns,
+lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,
+periphery,inner,sphere,merc,mercs,mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,myomer,castle,brian,fortress,cache,
+combat,first,lord,,timeline,exodus,breakthrough,consolidation,age,war,imperium,reunification,good,years,crisis,civil,succession,general,aleksandr,terra,
+precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,romano,duke,prince,hanse,victor,tukayyid,sun,tzu,possession,warlord,
+takashi,theodore,wardens,crusaders,dragoons,sharilar,mori,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game">
+<meta NAME="author" CONTENT="George 'Skyhigh' Blouin">
+<link REL="stylesheet" TYPE="text/css" HREF="/Includes/Solaris7.css">
+<script language="JavaScript">
+<!--
+/*HM_Loader.js
+* by Peter Belesis. v4.1 010821
+* Copyright (c) 2001 Peter Belesis. All Rights Reserved.
+*/
+
+   HM_DOM = (document.getElementById) ? true : false;
+   HM_NS4 = (document.layers) ? true : false;
+    HM_IE = (document.all) ? true : false;
+   HM_IE4 = HM_IE && !HM_DOM;
+   HM_Mac = (navigator.appVersion.indexOf("Mac") != -1);
+  HM_IE4M = HM_IE4 && HM_Mac;
+
+//4.1
+ HM_Opera = (navigator.userAgent.indexOf("Opera")!=-1);
+ HM_Konqueror = (navigator.userAgent.indexOf("Konqueror")!=-1);
+
+HM_IsMenu = !HM_Opera && !HM_Konqueror && !HM_IE4M && (HM_DOM || HM_NS4 || HM_IE4);
+
+HM_BrowserString = HM_NS4 ? "NS4" : HM_DOM ? "DOM" : "IE4";
+
+
+if(window.event + "" == "undefined") event = null;
+function HM_f_PopUp(){return false};
+function HM_f_PopDown(){return false};
+popUp = HM_f_PopUp;
+popDown = HM_f_PopDown;
+
+
+HM_GL_MenuWidth          = 200;
+HM_GL_FontFamily         = "Trebuchet MS,Arial";
+HM_GL_FontSize           = 10;
+HM_GL_FontBold           = false;
+HM_GL_FontItalic         = false;
+HM_GL_FontColor          = "#FFFFFF";
+HM_GL_FontColorOver      = "#000000";
+HM_GL_BGColor            = "#444444";
+HM_GL_BGColorOver        = "#D98200";
+HM_GL_ItemPadding        = 2;
+
+HM_GL_BorderWidth        = 1;
+HM_GL_BorderColor        = "#444444";
+HM_GL_BorderStyle        = "solid"; //"inset";
+HM_GL_SeparatorSize      = 1;
+HM_GL_SeparatorColor     = "#666666";
+
+HM_GL_ImageSrc = "/images/HM_Menus/HM_More_black_right.gif";
+HM_GL_ImageSrcLeft = "/images/HM_Menus/HM_More_black_left.gif";
+
+HM_GL_ImageSrcOver = "/images/HM_Menus/HM_More_white_right.gif";
+HM_GL_ImageSrcLeftOver = "/images/HM_Menus/HM_More_white_left.gif";
+
+HM_GL_ImageSize          = 5;
+HM_GL_ImageHorizSpace    = 5;
+HM_GL_ImageVertSpace     = 5;
+
+HM_GL_KeepHilite         = false;
+HM_GL_ClickStart         = true;
+HM_GL_ClickKill          = 0;
+HM_GL_ChildOverlap       = 0;
+HM_GL_ChildOffset        = 0;
+HM_GL_ChildPerCentOver   = null;
+HM_GL_TopSecondsVisible  = .2;
+HM_GL_ChildSecondsVisible = .2;
+HM_GL_StatusDisplayBuild = 0;
+HM_GL_StatusDisplayLink  = 1;
+HM_GL_UponDisplay        = null;
+HM_GL_UponHide           = null;
+
+//HM_GL_RightToLeft      = true;
+HM_GL_CreateTopOnly      = HM_NS4 ? true : false;
+HM_GL_ShowLinkCursor     = true;
+
+// the following function is included to illustrate the improved JS expression handling of
+// the left_position and top_position parameters
+// you may delete if you have no use for it
+
+function HM_f_CenterMenu(topmenuid) {
+	var MinimumPixelLeft = 0;
+	var TheMenu = HM_DOM ? document.getElementById(topmenuid) : HM_IE4 ? document.all(topmenuid) : eval("window." + topmenuid);
+	var TheMenuWidth = HM_DOM ? parseInt(TheMenu.style.width) : HM_IE4 ? TheMenu.style.pixelWidth : TheMenu.clip.width;
+	var TheWindowWidth = HM_IE ? document.body.clientWidth : window.innerWidth;
+	//return Math.max(parseInt((TheWindowWidth-TheMenuWidth) / 2),MinimumPixelLeft);
+	return parseInt(TheWindowWidth / 2 - 495 + 150);
+	//return Math.max(parseInt((TheWindowWidth/2-385) + 150),MinimumPixelLeft);
+}
+
+if(HM_IsMenu) {
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Arrays.js' TYPE='text/javascript'><\/SCR" + "IPT>");
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Script"+ HM_BrowserString +".js' TYPE='text/javascript'><\/SCR" + "IPT>");
+}
+
+//-->
+</script>
+<body background="/images/website/specback.gif" link="#00FF00" vlink="#33CC33" alink="#009900" text="#FFFFFF" bgcolor="#000000" marginheight="0" marginwidth="0" leftmargin="0" topmargin="0">
+<table border="0" cellpadding="0" cellspacing="0" width="990" align="center">
+  <tr>
+    <td colspan="2" align="center"><a HREF="/"><img SRC="/images/website/HeaderLeft2.gif" WIDTH="145" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderCenter.gif" WIDTH="480" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderRight2.gif" WIDTH="145" HEIGHT="100" BORDER="0"></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+	<table width="100%" BORDER="0" CELLPADDING="1" CELLSPACING="0" ALIGN="CENTER">
+    <form method="post" action="/Search.asp" id="form1" name="form1">
+      <tr>
+        <td><input TYPE="TEXT" NAME="SearchString" VALUE SIZE="15" STYLE="	WIDTH:100;
+						BACKGROUND:#444444;
+						BORDER-RIGHT:#222222 thin solid;
+						BORDER-LEFT:#222222 thin solid;
+						BORDER-TOP:#222222 thin solid;
+						BORDER-BOTTOM:#222222 thin solid;
+						FONT-FAMILY:Verdana;
+						HEIGHT:20px;
+						COLOR: #009900;">&nbsp;
+			<input TYPE="SUBMIT" VALUE="Go!" CLASS="Button" STYLE="	FONT-SIZE:8pt;
+						WIDTH:30px; 
+						HEIGHT:20px;" id="SUBMIT1" name="SUBMIT1"></td>
+      </tr>
+    </form>
+    </table>
+    <img border="0" src="/images/website/Nav-Top.gif" WIDTH="150" HEIGHT="25"><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu1',event)" onMouseOut="HM_f_PopDown('elMenu1')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Members.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu4',event)" onMouseOut="HM_f_PopDown('elMenu4')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Communications.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu6',event)" onMouseOut="HM_f_PopDown('elMenu6')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Armory.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu5',event)" onMouseOut="HM_f_PopDown('elMenu5')" onClick="return false">
+    <img border="0" src="/images/website/Nav-TechReadout.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu2',event)" onMouseOut="HM_f_PopDown('elMenu2')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Fiction.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu8',event)" onMouseOut="HM_f_PopDown('elMenu8')" onClick="return false">
+    <!--<a HREF="/Planets/PlanetList.asp">-->
+    <img border="0" src="/images/website/Nav-Planet.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu3',event)" onMouseOut="HM_f_PopDown('elMenu3')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Links.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Gallery/ImageList.asp">
+    <img border="0" src="/images/website/Nav-Gallery.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Files/Downloads/">
+    <img border="0" src="/images/website/Nav-Downloads.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/NewAdditions.asp">
+    <img border="0" src="/images/website/Nav-NewAdditions.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Projects/ProjectList.asp">
+    <img border="0" src="/images/website/Nav-Project.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu7',event)" onMouseOut="HM_f_PopDown('elMenu7')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Ladder.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <img border="0" src="/images/website/Nav-Bottom.gif" WIDTH="150" HEIGHT="25"><br>
+    
+    <br>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_new">
+	<input type="hidden" name="cmd" value="_xclick">
+	<input type="hidden" name="business" value="e-mail-removed">
+	<input type="hidden" name="no_note" value="1">
+	<input type="hidden" name="currency_code" value="USD">
+	<input type="hidden" name="tax" value="0">
+	<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but04.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">
+	</form>
+    <!--    <br>	<a HREF="http://www.fanpro.com" TARGET="_new"><img SRC="/images/Sites/fanprologosm.jpg" BORDER="0"></a>    <br>	<a HREF="http://www.battlecorps.com" TARGET="_new"><img SRC="/images/Sites/BattleCorps_Weblink.gif" BORDER="0"></a>	<br>	<a HREF="http://www.ironwindmetals.com" TARGET="_new"><img SRC="/images/Sites/IWM_Banner2.gif" BORDER="0"></a>-->
+    </td>
+    <td valign="top" align="left">
+    
+    <a NAME="TopOfPage"></a><br>
+
+<!--<body bgcolor="#808080" leftmargin="0" topmargin="0"><table border="0" cellpadding="2" cellspacing="0" width="100%">  <tr>    <td valign="top" width="150">      <table border="0" cellpadding="0" cellspacing="0">        <tr>          <td valign="top" colspan="2" align="center"><a HREF="/"><img border="0" src="/images/Website/S7_Logo23.jpg" width="152" height="152" BORDER="0"></a></td>        </tr>        <tr>          <td valign="top" width="150" align="center">			<br>			<a HREF onMouseOver="HM_f_PopUp('elMenu1',event)" onMouseOut="HM_f_PopDown('elMenu1')" onClick="return false">			<img border="0" src="/images/Website/btn_Access.jpg" width="145" height="27"></a><br>            <a HREF onMouseOver="HM_f_PopUp('elMenu4',event)" onMouseOut="HM_f_PopDown('elMenu4')" onClick="return false">            <img border="0" src="/images/Website/btn_Messaging.jpg" width="145" height="27"></a><br>            <a HREF onMouseOver="HM_f_PopUp('elMenu6',event)" onMouseOut="HM_f_PopDown('elMenu6')" onClick="return false">            <img border="0" src="/images/Website/btn_Armory.jpg" width="145" height="27"></a><br>            <a HREF onMouseOver="HM_f_PopUp('elMenu5',event)" onMouseOut="HM_f_PopDown('elMenu5')" onClick="return false">            <img border="0" src="/images/Website/btn_TRO.jpg" width="145" height="27"></a><br>            <a HREF onMouseOver="HM_f_PopUp('elMenu2',event)" onMouseOut="HM_f_PopDown('elMenu2')" onClick="return false">            <img border="0" src="/images/Website/btn_Fiction.jpg" width="145" height="27"></a><br>            <a HREF="/Planets/PlanetList.asp"><img border="0" src="/images/Website/btn_Planet.jpg" width="145" height="27"></a><br>            <a HREF onMouseOver="HM_f_PopUp('elMenu3',event)" onMouseOut="HM_f_PopDown('elMenu3')" onClick="return false">            <img border="0" src="/images/Website/btn_Links.jpg" width="145" height="27"></a><br>            <a HREF="/Gallery/ImageList.asp">            <img border="0" src="/images/Website/btn_Image.jpg" width="145" height="27"></a><br>			<a HREF="/Files/Downloads/">            <img border="0" src="/images/Website/btn_Download.jpg" width="145" height="27"></a><br>			<a HREF="/NewAdditions.asp">            <img border="0" src="/images/Website/btn_NewAdditions.jpg" width="145" height="27"></a><br>            <a HREF="/Projects/ProjectList.asp">            <img border="0" src="/images/Website/btn_PRojects.jpg" width="145" height="27"></a><br>			<br>			            <br>			<a HREF="http://www.fanpro.com" TARGET="_new"><img SRC="/images/Sites/fanprologosm.jpg" BORDER="0"></a>            <br>			<a HREF="http://www.battlecorps.com" TARGET="_new"><img SRC="/images/Sites/BattleCorps_Weblink.gif" BORDER="0"></a>			<br>			<a HREF="http://www.ironwindmetals.com" TARGET="_new"><img SRC="/images/Sites/IWM_Banner2.gif" BORDER="0"></a>          </td>        </tr>      </table>    </td>    <td VALIGN="TOP">    <img SRC="/images/Website/Topper.jpg" HEIGHT="30" WIDTH="620">        <a NAME="TopOfPage"></a><br>-->
+<table border="0" cellpadding="2" cellspacing="0" width=800>
+
+  <TR>
+    <TD ALIGN="CENTER"><IMG SRC="http://www.solaris7.com/files/members/119/KEYSTONEII.gif" BORDER=0></TD>
+  </TR>
+</TABLE>
+
+<br>
+<table border="1" cellpadding="2" cellspacing="0" width="800" bordercolorlight="#000000" bordercolordark="#333333">
+
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="Header">Keystone Industrial Technologies</TD>
+  </TR>
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="ColumnHeader">
+    <TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0 WIDTH=100%>
+      <TR>
+        <TD>
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Company President: </TD>
+		    <TD CLASS="ColumnHeader"><A HREF="/Members/MemberProfile.asp?ID=119">User P.G.</A></TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Planetary Location: </TD>
+		    <TD CLASS="ColumnHeader"><A CLASS="NewsLink" HREF="../Planets/PlanetInfo.asp?ID=1058">Kittery</A></TD>
+		  </TR>
+		</TABLE></TD>
+		<TD VALIGN="TOP" WIDTH=50% ALIGN="RIGHT">
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Date Founded: </TD>
+		    <TD CLASS="ColumnHeader">12/23/2002</TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Last Update: </TD>
+		    <TD CLASS="ColumnHeader">12/22/2003</TD>
+		  </TR>
+		</TABLE></TD>
+	  </TR>
+	</TABLE></TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=2>
+    <TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 BGCOLOR="#000000"
+  
+<P ALIGN="CENTER"><FONT COLOR="CYAN"><FONT SIZE="5" FACE="SteelWolf-Medium">Keystone
+Industrial Technologies</font></p><P><FONT FACE="Techno"><FONT COLOR="CYAN">Located on
+Kittery, in the Federated Commonwealth (Davion), The company was 
+founded
+in 3048, just prior to the Clan invasion. Its President, User P.G.,
+had spent time with the Davion Heavy Guard, until his aging father
+handed Keystone Tech, a producer of Armor and Heat sinks, over to him 
+as
+a living bequest.</font></p>
+
+<P><FONT FACE="Techno"><FONT COLOR="CYAN">Gibbens soon moved the company from its home on
+Royalston to Kittery, to assist in refitting Mechs on the planetary
+garrison. With the money made in doing so, he was able to hire a larger
+staff, and begin a full production Mech facility.</font></p>
+
+<P><FONT FACE="Techno"><FONT COLOR="CYAN">The first two years were spent refitting 
+existing
+mechs with Star League Technology gleaned from the Gray Death Legion
+core. With profits in the hundreds of millions, he was able to bring a
+full production plant online within the first two years of operation.
+With various mercenary groups vying for security detail, he hired the
+Stampede, then just returned from Clan Space. The new unit signed an
+agreement to protect the companies investments for as long as the Unit
+existed, in return for first production runs on any machine made there,
+and with a hefty discount. The company also created a clause in which
+the Stampede was to test all products made by Keystone, with attention
+to detail to make new mechs more reliable. </font></p>
+
+<P><FONT FACE="Techno"><FONT COLOR="CYAN">All aspects of Mech building are done at
+Keystone. Parts from a variety of corporations are used. Lasers from
+Martelli and SunGlow. Targeting and tracking systems from Garret and
+Wasat Watchdog, as well as Dalban Communications gear, along with 
+Beagle
+Active Probes and a variety of other suppliers, keep the company not
+only busy, but able to supply and obtain parts from various locations 
+in
+the Inner Sphere.</font></p>
+
+<P><FONT FACE="Techno"><FONT COLOR="CYAN">With Industrial Espionage rampant, Keystone
+relies on the security of the Stampede to keep its secrets. The 
+Stampede
+Garrison force keeps not only the tightest security available on the
+company, but relentlessly pursues those that would obtain information
+from Keystone illegaly. To Date, no industrial spy has gotten off 
+world,
+and no government agency has been able to penetrate security. There is
+speculation that MIIO or some other organization within the Davion 
+house
+is also using its clout to keep it safe from prying eyes. No evidence 
+is
+available, however, that this is happening.</font></p>
+
+<P><FONT FACE="Techno"><FONT COLOR="CYAN">Keystone employs over 1000 people, and with the
+majority of the technicians and engineers they employ earning top pay,
+it is no wonder the company is offering new mech designs. They also
+employ Mech Pilots to assist in design and Research and Development
+</font></p>
+
+<P><FONT FACE="Techno"><FONT COLOR="CYAN">The production line currently has refits for
+several models, and new designs as well. At last count, there were 25
+designs, with 10 of them being completely new designs. For more
+information, see our Catalogue</font></a></td>
+  </tr>
+</table></TD>
+  </TR>
+</TABLE>
+<BR>
+<br>
+<table border="1" cellpadding="2" cellspacing="0" width="800" bordercolorlight="#000000" bordercolordark="#333333">
+
+  <TR>
+    <TD COLSPAN=6 CLASS="Header">BattleMech</TD>
+  </TR>
+
+  <TR>
+    <TD CLASS="ColumnHeader">BattleMech Name</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Tonnage</TD>
+    <TD CLASS="ColumnHeader">Technology</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Level</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">TRO</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rvw</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=218')">
+    Cheetah-CTH-1XM</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>30</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3055</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="AltRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=3458')">
+    Scorpion 2-SCP-7E</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>55</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3055</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=3453')">
+    Hurricane-HRC-3N</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>75</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3057</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=3455')">
+    Hurricane-HRC-8N</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>75</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3057</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=3456')">
+    Tornado-TOR-2-DO</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>75</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3057</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="AltRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=3457')">
+    Tornado-TOR-3-DO</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>75</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3057</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+</table>
+
+<BR>

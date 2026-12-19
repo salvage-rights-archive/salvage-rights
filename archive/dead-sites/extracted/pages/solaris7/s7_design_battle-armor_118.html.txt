@@ -1,0 +1,178 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=118
+WAYBACK CAPTURE: 20061217121236
+FILE: pages/solaris7/s7_design_battle-armor_118.html
+TITLE: MJOLNIR II
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #118
+WEDNESDAY, JANUARY 05, 2005
+UPDATE: 1/31/2006
+1274 DOWNLOADS
+MJOLNIR II |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere PA(L) Humanoid |
+Designer: |
+User S.D. |
+Armory: |
+Quantum-Tech Industries |
+MJOLNIR HMB (Heavy Metal Battle Armor) File |
+Faction Availability |
+|
+Star League |
+Star League |
+|
+Terran Hegemony |
+Star League |
+|
+BATTLEROM IMAGE FEBRUARY 3, 2552 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+Classic BattleTech Battle Armor Technical
+Readout
+VALIDATED
+Type/Model:    Mjolnir II
+Tech/Era:      Inner Sphere / 2750
+Chassis Type:  Humanoid
+Weight Class:  PA(L)/Exoskeleton (0 - 400 kg)
+Rules:         Level 2, Custom design
+Ground Speed:  32.4 km/h
+Jump Capacity: 90 meters
+Armor Type:    Improved Stealth
+R&D Start Date:  2511
+Prototype Design and Production:  2550
+Standard Production:  2552
+==Overview:==
+Very little is know about the Mjolnir-II battle armour, over
+than it was developed as past of the ultra-top secret ORION
+program at a SLDF R&R centre on Epsilon Eridani. Very few were
+ever made, and they where assigned to the Elite Spartan II
+solders, the most successfully and most highly decorated SLDF unit
+ever.
+==Capabilities:==
+A work of technical and scientific excellence unlike anything
+that can be produced today, the Mjolnir II armour contained in its
+thick shell some of the most advanced computer systems ever
+developed. These systems, when linked to bionic implants, aloud
+its user to move with unparallel speed and agility, and increased
+their natural strength tenfold.
+The armour used was a mix of experimental flexible-titanium
+and reinforced ceramic plating capable of absorbing both kinetic
+and laser energy, reducing the damage done to the occupant. The
+armour was also capable of generating its own electro-magnetic
+field, protecting both its delicate electronics and user from
+radiation.
+Increased capacity in the computer systems memory allowed
+addition of a revolutionary Artificial Intelligence. Although the
+AI was not self-aware, it was capable of over-ride electronic
+locks and braking encrypted communications, allowing the user
+access to enemy interrelations and tactical data.
+==Notable Battle Armor & Warriors:==
+Master Chief Spartan-117:
+Although his real name is lost to the ages, this one member
+of the Spartan unit is notable as one of the most highly decorated
+solders of the Reunification War, having been awarded every medal
+for bravery and gallantry the SLDF bestowed, including the SLDF
+Medal of Honour.
+==Deployment==
+Only ever deployed among the members of the Spartan core, the
+last surviving suit of its type is believed to have been lost
+during the take over of Terra by Stephan Armies. The last Spartan
+Team had joined up with the Royal Black Watch, and was wiped out
+when the First Lords personal bodyguard were incinerated by a
+nuclear blast.
+No one, not even the Clans or ComStar, has the necessary
+technological know-how to recreate the ORION program.
+------------------------------------------------------------------
+Type/Model:    Mjolnir II
+Equipment:                                          Slots    Mass
+Chassis Type:  PA(L) Class Humanoid                   0        80
+Motive System: Ground Movement (3 MP)                 0        50
+Jump Jets       (3 MP)                 0        75
+Armor Type:    2 Points Improved Stealth              5       120
+Manipulators:
+Left Arm:    Armored Glove                          0         0
+Right Arm:   Armored Glove                          0         0
+Weapons and Equipment                Loc     Shots  Slots    Mass
+------------------------------------------------------------------
+(Anti-Personnel Weapon Space)        Lf Hand          0         0
+(Anti-Personnel Weapon Space)        Rt Hand          0         0
+Improved Sensors                     Body             1        65
+------------------------------------------------------------------
+TOTALS:                                               6       390
+Slots & Mass Left:                                    0        10
+Calculated Factors:
+Total Cost:     480,000 C-Bills, Including Trooper
+Training Costs of 150,000 C-bills
+Battle Value:   9 (36 for 4)  Weapon Value: 2 (Ratio=.22)
+Cost per BV:    36,666.67 (w/o Trooper Training costs)
+Damage Factors: SRDmg = 0   MRDmg = 0   LRDmg = 0
+BattleForce2:   Class: IB   MP: 3J   Armor/Structure: 1 / 0
+Damage PB/M/L: -/-/-   Overheat: 0
+Point Value: 0    Specials: mec, srs, car4
+CBT:RPG Data:   Armor Value (M/B/E/X): 4/5/6/5    Coverage: Full
+IR: +6,  ECM: +6,  Camo: 0
+Melee AP: 0,  Target Size Modifier: -1
+Movement Modifiers:
+Walking: +4,  Running: +8,  Sprinting: +12
+Jump:  90 m/turn
+Attribute Modifiers:  STR: 0,  DEX: 0,  RFL: 0
+Equipment Rating:  E/E/E
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Griffon-9 |
+4 |
+9/11/2006 |
+|
+Really?
+So John was awarded the "Prisoner of War" medal?
+:p
+Nice conversion, by the way. :3 |
+ForeverZero |
+5 |
+9/8/2006 |
+|
+This is a decent conversion for battletech, Hats off! |
+Jamo |
+4 |
+4/14/2006 |
+4/14/2006 |
+HIS NAME IS NOT LOST IT IS JHON.As curent in the halo story line there is a Mjolnir VI. He receved EVERY medal he is right Jhon EVERY medal. The Mjolnir armor when Jhon was wering it he wighs 1 and 1/2 tons. The shiled isent electro megnetic it uses controled plasma tech stolen from the covenant :) and finaly Arbiter suck s**t compared to MC 'jhon' Other than those mistakes nite work som of it i dont know might be intetional for battletech buts that the corect stuff acording to the books.
+(Edit) Batletech is farther into the futer so they would win. |
+Nightstalker666 |
+5 |
+3/23/2006 |
+|
+Dude this is cool! I wanna copy it and play it in one of my CBT game's. I might change a few thing's though. and I think you should to.
+Master chief SPARTAN 117 was soppsed to weigh 1/2 a ton while wearing the armor. also I would include all the genetic engineering and bionic implant (plus surgery) cost's in addition to what the suit itself cost's because Mjolnir II just wouldn't be the same without all the storyline behind it. and readin the book's would be a great way to make a really good storyline for this awesome piece of art. |
+Connjurus |
+2 |
+2/25/2006 |
+|
+Yeah, okay, this is cool, I like Halo as much as the next guy....but....EVERY SINGLE MEDAL? More medals than ANY OTHER UNIT? I'm sorry, but I get into debates with my friends about Haloverse vs Battletechverse, and when going human versus human, Battletech wins every time, even in space. AND they have a better chance versus Covenant. Oh, and Arbiter pwns MC >> |
+Iron Wolf |
+4 |
+6/12/2005 |
+|
+Artificial Inelegancy? check your spelling |
+BobCat |
+4 |
+1/13/2005 |
+|
+Now, this is one that breaks the rules, but it's really fun in the process. Check some of your spelling, it's breaking, not braking. Otherwise, it's a top notch adopting of Halo for Battletech.
+I'm disapointed, though. I really wanted to do this first.
+Also, for effect, I'd find a pic of the master chief online and put that in instead of the Ares or whatever armor that is. |
+Warhawk |
+0 |
+1/5/2005 |
+|
+Nice HALO mod here.
+Fits in pretty nicely with the story line. If you really want to learn more about the whole Spartan project, I would suggest reading the novels based off of the games. Those would provide a bit more insight. |
+|

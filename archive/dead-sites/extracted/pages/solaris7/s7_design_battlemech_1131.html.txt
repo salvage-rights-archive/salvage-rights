@@ -1,0 +1,437 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1131
+WAYBACK CAPTURE: 20050513010457
+FILE: pages/solaris7/s7_design_battlemech_1131.html
+TITLE: Flail FLL-O
+
+Flail - FLL-O : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1131
+THURSDAY, MAY 13, 2004
+UPDATE: 12/9/2004
+59 DOWNLOADS
+Flail FLL-O |
+Level: |
+Custom Level 2 / 3057 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+30 Tons |
+Designer: |
+Warhawk |
+Armory: |
+Dionysus Light Industries (DLI) |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Steiner-Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE MARCH 4, 3057 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 210 |
+4.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+7 MP |
+Run: |
+11 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+8 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+1.5 |
+6.5 |
+Head |
+3 |
+9 |
+Center Torso |
+10 |
+14/5 |
+L/R Torso |
+7 |
+10/4 |
+L/R Arm |
+5 |
+10 |
+L/R Leg |
+7 |
+14 |
+|
+Prime |
+Battle Value: |
+1020 |
+|
+C-Bill Cost: |
+6,155,175 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+TAG |
+RT |
+1 |
+1 |
+1 |
+Beagle Active Probe |
+CT |
+2 |
+1.5 |
+1 |
+ER PPC |
+LT |
+3 |
+7 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+28 |
+11.5 |
+A |
+Battle Value: |
+726 |
+|
+C-Bill Cost: |
+6,239,675 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+2 |
+Medium Laser |
+RA |
+2 |
+2 |
+1 |
+Beagle Active Probe |
+CT |
+2 |
+1.5 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Guardian ECM |
+LT |
+2 |
+1.5 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Narc Missile Beacon |
+LA |
+2 |
+3 |
+2 |
+Ammo (Narc Missile Beacon) 6 |
+LA |
+2 |
+2 |
+|
+Totals |
+|
+32 |
+11.5 |
+B |
+Battle Value: |
+948 |
+|
+C-Bill Cost: |
+5,954,650 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+1 |
+Hatchet |
+RA |
+2 |
+2 |
+3 |
+Jump Jets |
+RT |
+3 |
+1.5 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+3 |
+Jump Jets |
+LT |
+3 |
+1.5 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+4 |
+Small Laser |
+LA |
+4 |
+2 |
+|
+Totals |
+|
+37 |
+11.5 |
+C |
+Battle Value: |
+936 |
+|
+C-Bill Cost: |
+6,043,375 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+Beagle Active Probe |
+CT |
+2 |
+1.5 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+3 |
+Medium Laser |
+LA |
+3 |
+3 |
+|
+Totals |
+|
+31 |
+11.5 |
+D |
+Battle Value: |
+759 |
+|
+C-Bill Cost: |
+5,913,212 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+2 |
+Ammo (LRM-15) 8 |
+LT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+LRM-15 |
+LA |
+3 |
+7 |
+1 |
+Artemis IV FCS |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+28 |
+11.5 |
+E |
+Battle Value: |
+757 |
+|
+C-Bill Cost: |
+5,596,175 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Autocannon/2 |
+CT |
+1 |
+6 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Ammo (Autocannon/2) 45 |
+LT |
+1 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+27 |
+11.5 |
+|
+Overview: |
+Following the success of the prototype Ogre, designers at Dionysus Light Industries decided to go ahead with a production model OmniMech. The new Flail is intended to replace light scouts in many of the regiments of the Federated Commonwealth. Damages suffered at the hands of the "Red Corsair" was also another impetus for the project. It was noted by several analysts that 'Mechs with better scouting capability was needed along the Falcon OZ to help hunt down Clan raiding parties.
+Top executives at DLI have high hopes for their new OmniMech as does the DQ of the F-C. |
+Capabilities: |
+The lessons learned from the trials of the Ogre have been applied with the new Flail. The difficulties in using the endo steel material for the 'Mech's chassis has been overcome with a new bonding agent and multiple redundant structural members. The successful use of an XL-engine on the Ogre convinced several members of the Flail's design team to also use the expensive XL engine in their project. A brand new GM 210 XL engine gives the Flail excellent speed for its size and the added maneuverability of the Flail also helps to offset the higher cost of the 'Mech's engine. The successful use of double heat sinks on the Ogre has allowed the design team to place them on the Flail as well. The Flail carries close to the maximum possible armor plating that the 'Mech's chassis can accommodate. As with the Ogre, CASE can be mounted as needed.
+The pod connectors have been simplified from the large, ungainly ones used on the Ogre. The one unique feature of the Flail's connectors is their "universal" aspect; meaning that even captured Clan-tech can be used on the Flail. This added flexibility has already excited the DQ and it is likely to become the standard on all new OmniMechs produced within the Federated Commonwealth.
+11.5 tons of pod space available |
+Configuration / Variants: |
+The most common configuration of the Flail is configured as a hunter design. A sophisticated Beagle Active Probe allows the Flail's pilot to hunt down an enemy. To take advantage of the Flail's high speed a new ER PPC has been mounted providing excellent firepower at all ranges. Backing up the ER PPC is a pair of arm-mounted medium lasers. A TAG unit has also been mounted on the Prime configuration of the Flail allowing it to spot for heavier artillery units and those units carrying Arrow IV artillery missiles.
+Alternate configuration A is configured as a quintessential scout 'Mech. The electronics carried by this configuration consists of a Beagle Active Probe along with a Guardian ECM suite. To aid in its spotting role a NARC missile beacon was added. The only defensive equipment carried by this model is a trio of medium lasers.
+Alternate configuration B is a close combat specialist model. A hatchet is carried in the 'Mech's right hand, a holdover from the Ogre. A total of eight lasers split evenly between medium and small types gives the Flail excellent close-in firepower. A total of seven jump jets were added giving the 'Mech a total jump capacity of 210-meters, which allows the B configuration to close with the enemy more quickly.
+The C configuration is modeled closely after the primary configuration in that it also is intended for use as a hunter. An ER large laser along with four medium lasers provide much of the firepower of this model. A Beagle Active Probe is also mounted to help hunt down the enemy.
+In a similar configuration to the Federated Commonwealth's principle light 'Mech, the Valkyrie, alternate D is set-up as a missile carrying 'Mech. A massive LRM 15 along with an Artemis fire control system provides much of the firepower of this configuration. A single medium laser is carried as a back-up in case the enemy closes or the 'Mech runs out of ammunition. Unlike the other configurations, alternate D requires the aid of other models making relatively rare.
+Alternate configuration E is a rare attempt at mounting a light autocannon for use as a harrassment unit. The high speed of the Flail along with its heavy armor protection quickly made it a test bed for new tactics. Backing up the the light autocannon is a quartet of medium lasers making this 'Mech deadly at close range. |
+Battle History: |
+The largest number of Flails that have been deployed have gone to units stationed along the Clan border with first preference going to former and current scout pilots. Oddly enough, the first combat use of the Flail has occurred on the Capellan border near the Sarna March.
+Elements of the Syrtis Fusillers and the 1st FedSuns Armored Cavalry have had a number of engagements with Capellan forces for several years. The deployment of Flails to both units have allowed them to be used against Capellan Raven scout 'Mechs. A notable engagement featuring the Flail was against a Capellan counter-raid mounted in reprisal against Sarna. The Armored Cavalry Flails were used to find the Ravens. The greater mobility of the Flails along with their heavier weapon complement made short work of the several of the Raven lances that they encountered. Several Prime model Flails were then used to hunt down the rest of the Capellan light 'Mechs. The critical loss of too many light 'Mechs harmed the Capellans attempts to gather intelligence and led to the failure of their mission. |
+Deployment: |
+First preference for pilots of the Flail have gone primarily to Dispossessed pilots of light or medium 'Mech with scout pilots getting the largest number of spots. The practise of allowing Dispossessed pilots first shot at the Flail has given the F-C a large number of experienced pilots for a very small cost. The first Flails have been stationed along the Falcon and Wolf OZs. A small number of Flails have also been seen stationed along the Capellan border where they have come up against their rival design, the Raven, on a number of occassions. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+5/14/2004 |
+|
+No need for a contest: this 'Mech is clearly better than the Raven.
+This light 'Mech will be a nasty surprise for any Clanner that underestimate IS designs.
+Configuration Prime and C are clearly my favored one due to their long range firepower and their ammo independence.
+As could be expected, DLI is on the good learning curve for Omnis and the progress on connectivity with technologies from the Clans is only one more example. |
+|

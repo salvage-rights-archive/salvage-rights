@@ -1,0 +1,226 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=19376
+WAYBACK CAPTURE: 20150321103026
+FILE: pages/solaris7/s7_design_battlemech_19376.html
+TITLE: Shadow Hawk I (Snowjeepney Style)
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #19376
+MONDAY, DECEMBER 15, 2014
+171 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=19376 ]
+Shadow Hawk I (Snowjeepney Style)
+Level: Custom Level 2 / 3050
+Era [Rules]: Succession Wars [Tournament Legal]
+Technology: Clan  Biped
+Tonnage: 80 Tons
+Designer: Snowjeepney
+Armory: Drunk Dragon Industries
+Shadow Hawk I (Snowjeepney Style)
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Clan |
+Chassis Config: |
+Biped |
+Production Year: |
+2853 |
+Extinct By: |
+Never |
+Chassis: |
+Unknown Endo-Steel |
+Power Plant: |
+Unknown 400 Fusion XL Engine |
+Cruising Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+Unknown |
+Jump Capacity: |
+150 meters |
+Armor: |
+Unknown Ferro-Fibrous |
+Armament: |
+1 Gauss Rifle |
+1 LRM-15 |
+3 ER Medium Lasers |
+1 Streak SRM-4 |
+Manufacturer: |
+Unknown |
+Primary Factory: |
+Unknown |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+Overview
+Stumbled upon this design called "Shadow Hawk I", which was made by ammoman.
+(www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5745)
+posted: Thursday, February 23, 2006
+It was classified as "senseless", and I can see a lot of reasons why; but then again, ammoman did not use SSW or HMP from the looks of it. However, the design was bad enough that it galvanized JadeWolf into creating two variants of this 'Mech; one was an attempt to rework ammoman's design while utilizing a standard engine, while the other was more of how Jadewolf would interpret ammoman's "Shadow Hawk I", which also has a standard engine.
+However, I felt that JadeWolf's variants, although good on their own merits, do not give it the "Shadow Hawk" feel on an assault chassis. So I decided to give reworking the "Shadow Hawk I" a try, that retains the feeling of its 55-ton original, albeit as an assault-class 'Mech.
+Capabilities
+For my attempt at reworking this 'Mech, I based the design on the much-maligned Phoenix Hawk IIC; hence, my version would weigh five tons less than the original. In order to give the "Shadow Hawk I" the same mobility as the 55-ton original version, the whole enchilada of weight-savings would be needed; Endo-Steel, Ferro-Fibrous, and of course, XL engine. And just like the original, the "Shadow Hawk I" mounts 5 jump jets.
+Like the 55-ton Shadow Hawk, the primary long-range weapons would consist of one ballistic weapon, and one missile weapon. Hence, the "Shadow Hawk I" has a Gauss Rifle in the left torso, and an LRM-15 launcher in the right torso, with both weapons having enough ammo for 16 salvos. For close-range, the 'Mech has 3 ER Medium Lasers, and a Streak SRM-4 launcher, supplied with a ton of ammo. The base ten double heat sinks should be able to handle the waste heat, provided that weapons are fired in proper brackets.
+And there you have it! My version of the "Shadow Hawk I", which is basically a Shadow Hawk on steroids, though it costs a whopper. Anyways, reviews are always welcome.
+Technology Base: |
+Clan |
+80.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+21,832,440 C-Bills |
+BV2: |
+2,843 |
+Tech Rating/Era Availability: |
+F/X-D-D |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Endo-Steel |
+4.00 |
+Internal Locations: 2 RT, 2 LA, 1 RA, 1 LL, 1 RL |
+Engine: |
+400 |
+XL Fusion Engine |
+26.50 |
+Walking MP: |
+5 |
+Running MP: |
+8 |
+Jumping MP: |
+5 Standard |
+Jump Jet Locations: 1 CT, 1 LT, 1 RT, 1 LL, 1 RL |
+5.00 |
+Heat Sinks: |
+10 (20) - Double (10 in engine) |
+0.00 |
+Gyro: |
+Standard |
+4.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+230 points - Ferro-Fibrous |
+12.00 |
+Armor Locations: 1 LT, 2 RT, 1 LA, 3 RA |
+CASE Locations: LT, RT |
+0.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+25 |
+36 |
+Center Torso (rear): |
+|
+9 |
+R/L Torso: |
+17 |
+25 |
+R/L Torso (rear): |
+|
+9 |
+R/L Arm: |
+13 |
+24 |
+R/L Leg: |
+17 |
+30 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+ER Medium Laser |
+RA |
+5 |
+1 |
+1.00 |
+ER Medium Laser |
+LA |
+5 |
+1 |
+1.00 |
+LRM-15 |
+RT |
+5 |
+2 |
+3.50 |
+Gauss Rifle |
+LT |
+1 |
+6 |
+12.00 |
+ER Medium Laser |
+CT |
+5 |
+1 |
+1.00 |
+Streak SRM-4 |
+HD |
+3 |
+1 |
+2.00 |
+@LRM-15 (16) |
+RT |
+-- |
+2 |
+2.00 |
+@Streak SRM-4 (25) |
+RT |
+-- |
+1 |
+1.00 |
+@Gauss Rifle (16) |
+LT |
+-- |
+2 |
+2.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 8 |
+Points: 28 |
+5j |
+5 |
+5 |
+2 |
+0 |
+4 |
+0 |
+Structure: 4 |
+|
+Special Abilities: CASE, SRCH, ES, SEAL, SOA, IF 1 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+12/16/2014
+Snowjeepney
+Fixed the typo on the link.
+12/16/2014
+Ice Hellion
+An interesting idea (the link is not right) even if it is quite expensive but it is worth several Shadow Hawks.
+You could use an Artemis IV to have a more precise LRM system.
+12/16/2014
+Donteras
+Meh, 400XL.
+I think this design would probably be better if it was smaller, or slower.
+12/15/2014
+Ogre4Hire
+It's like the Zeus X from 3145, only this one doesn't suck.

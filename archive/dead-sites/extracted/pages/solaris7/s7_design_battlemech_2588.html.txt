@@ -1,0 +1,197 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2588
+WAYBACK CAPTURE: 20071014040801
+FILE: pages/solaris7/s7_design_battlemech_2588.html
+TITLE: Event Horizon EHZ-1N
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2588
+SATURDAY, JULY 03, 2004
+UPDATE: 1/4/2005
+309 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2588]
+|
+Event Horizon EHZ-1N |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Quad |
+Tonnage: |
+100 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 26, 2974 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+16  |
+6T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+10 |
+19 |
+Head |
+3 |
+9 |
+Center Torso |
+31 |
+40/19 |
+L/R Torso |
+21 |
+30/12 |
+L/R Arm |
+17 |
+38 |
+L/R Leg |
+21 |
+38 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Autocannon/20 |
+RT |
+10 |
+14 |
+2 |
+Ammo (Autocannon/20) 5 |
+RT |
+2 |
+2 |
+1 |
+LRM-15 |
+LT |
+3 |
+7 |
+2 |
+Ammo (LRM-15) 8 |
+LT |
+2 |
+2 |
+2 |
+Ammo (Autocannon/20) 5 |
+LT |
+2 |
+2 |
+2 |
+Ammo (SRM-6) 15 |
+LT |
+2 |
+2 |
+2 |
+Heat Sink |
+LT |
+2 |
+2 |
+1 |
+SRM-6 |
+RA |
+2 |
+3 |
+1 |
+SRM-6 |
+LA |
+2 |
+3 |
+1 |
+SRM-4 |
+RL |
+1 |
+2 |
+1 |
+Heat Sink |
+RL |
+1 |
+1 |
+1 |
+SRM-4 |
+LL |
+1 |
+2 |
+1 |
+Heat Sink |
+LL |
+1 |
+1 |
+1 |
+Ammo (SRM-4) 25 |
+CT |
+1 |
+1 |
+|
+Totals |
+|
+32 |
+40 |
+|
+Overview: |
+The Wandering scientist Harry Guinn was excavating an old Star League research facility, when he came across the plans for the Event Horizon. The Lyran Commonwealth was interested in testing the design that dated back to the First Succession War. It was noted to have been designed as a compeditor to the Atlas, and King Crab, although it never saw production. Unfortunately, at the time they were only able to construct a small handfull of these designs, for the ability to mass produce new designs had been lost over the past three Succession Wars. |
+Capabilities: |
+With only an LRM Rack for long-range strikes, the Event Horizon shows its bite within 300 meters when ALL of its other weapons come to light. A massive AC/20 is housed in the right torso as its primary short-range weapon while an array of SRM Racks protect the Event Horizon from all angles. The only major drawback to this design is when it comes to extended campaigns where it takes a full crew of techs over an hour to reload the extensive number of ammo bins. |
+Deployment: |
+Currently, the limited number of Event Horizons are only available to Lyran Units. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+7/4/2004 |
+|
+Impressive quad assault design.
+It has some light troubles with heat management (especially since it can only fire most of its weapons at short range).
+You are right that it falls short in middle range fights. Maybe you should exchange the SRM-4 for a Large Laser. The problem would then be that you have no real rear firing weapon (maybe putting a SRM-6 in the rear would do it). This way, you might be able to better manage the heat. |
+Lonely Coyote |
+0 |
+7/3/2004 |
+|
+The SRM 4 racks are supposed to be protecting the rear. I didn't see a way to designate this in construction. |
+|

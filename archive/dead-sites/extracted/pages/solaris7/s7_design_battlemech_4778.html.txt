@@ -1,0 +1,422 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=4778
+WAYBACK CAPTURE: 20071013121903
+FILE: pages/solaris7/s7_design_battlemech_4778.html
+TITLE: Glowworm GLM-1W
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #4778
+MONDAY, NOVEMBER 07, 2005
+UPDATE: 5/13/2006
+288 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=4778]
+|
+Glowworm GLM-1W |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+truegrit |
+Armory: |
+ViMH Designs |
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE FEBRUARY 2, 3066 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+COMSTAR NEWS CHANNEL - #0458392124
+...solaris.solarisvii.solariscity.solaranspectator
+Title: Gemini Burns the Competition
+Date: July 10, 3066
+Abstract: Gemini Stables newcomer, Kathleen Briggs, successfully debuts a new BattleMech against Zellbrigen Stables.
+[caption: The Glowworm closes in] [ access image archive ]
+Full Text:
+Gemini Burns the Competition
+Solaris City - Another exciting summer night in Solaris City has come and gone, but for this reporter's money, the Kobe district was the place to be. Gemini Stables and Zellbrigen met each other in the tunnels of the Ishiyama arena for what amounted to an extremely tense and exciting fight. Although Zellbrigen's martial prowess has never come under question, they have suffered from debilitating financial difficulties. However, in recent months that no longer appears to be the case as those Clan warriors have racked up win after win. No surprise then, that MechWarrior Creon Jade Falcon (13-1-1) went into battle as the favorite.
+Against the Clan warrior's Black Hawk, Gemini Stable's Kathleen Briggs (6-2-0) piloted a never before seen ride that appeared to be a customized Orion. A fresh face to Solaris audiences, Briggs caught the public eye at last year's Noisiel Summer Games, where she contributed to her team's gold medal lacrosse win and where Gemini promptly snatched her up. As with many newcomers, her inexperience with arena combat led to early losses, but it's safe to say that she has found her stride.
+As with most fights inside the claustrophobic Ishiyama, a good five minutes went by as the combatants sought each other out. With dead ends and close calls aplenty, the tension built to a nearly tangible level. When both Briggs and Creon finally appeared across from each other in the large central chamber, the crowd's roar was deafening.
+Initially, Briggs, apparently short on long-range weaponry, had trouble closing the gap as Creon filled the cavern with laser fire. But when she did - hoo-boy. In the dim light of the tunnel, a miniature sun erupted from the arm of her machine. Displaying some brilliant piloting, Creon dodged most of the fiery salvo, but the tide had turned. Fighting defensively, the Clanner led Briggs on a merry chase. A well-placed strike caused her to falter momentarily, but she never let up on the pressure. Eventually, flamer hit after flamer hit, with an occasional inferno thrown in for good measure, caused the Black Hawk to succumb to spiking heat levels, allowing Briggs to pick him apart at her leisure.
+After the match, a flushed and exuberant Briggs had nothing but praise for the new 'Mech. "We're calling it the Glowworm, for obvious reasons," she revealed. "Worked like a dream, but my ears are still ringing from the heat warning klaxons. Have to remember to turn them off next time!" she added, with an impish grin.
+The O'Bannon sisters, co-owners of Gemini, were "very pleased" with the showing. "We had a lot of capital tied up in this monstrosity, so of course, we're happy it came through," Elizabeth O'Bannon said. "The surprise factor is gone, but we're pretty sure it can still hold its own. Plus, we had a little wager going with the Clanners on this match, or 'trial' as they like to call it, so you might see a couple new toys, next time around."
+Overview:
+The Glowworm takes advantage of a spacious Orion 1N-K chassis, filling it to the brim with the latest in advanced technology and Solaris flair. A pet project of Gemini Stables, the Glowworm development process was led by the O'Bannon sisters themselves. Traditionally, Gemini MechWarriors are much more comfortable than others in letting their machines run hot. The Glowworm represents their first attempt to build this preference directly into a BattleMech. Despite its specific nature, the Glowworm is frightningly effective, and does not skimp on style. Its armament allows for just as much showboating as other designs found on the gaming world, as all pilots know that spectator support is often the best advantage. Although it is currently a unique customization, Gemini is reportedly looking for a manufacturer that can produce more, as back-ups and replacements for other 'Mechs that they currently field.
+Capabilities:
+Heat is the Glowworm's greatest weapon and its biggest asset. Five arm-mounted heavy flamers and an SRM 6 launcher packed with Infernos allow it to send most 'Mechs to around 180% of their engines' operational heat capacity. Although fuel-dependent, the flamers have double the range of traditional versions. Very few opponents can stand much of the fiery onslaught before automatic safety locks cause them to shut down. At the very least, the increase in heat hampers mobility and degrades fire controls, making opponents prime targets for the Glowworm's other weapons.
+An ER PPC and two medium pulse lasers give the Glowworm quite a punch even without the flamers. To enhance the lethality of its energy weapons, the Gemini techs have augmented the PPC with a capacitor and added x-pulse components to the lasers. On top of that, the SRM has an extra ammo bin, so the pilot can opt to carry explosive warheads or even heat-seeking SRMs for when the Infernos are gone. Although the 'Mech does not have enough heat sinks to cope with the staggering amount of heat it generates, that fact actually works to its advantage. By keeping its temperature high, it can activate the potent triple-strength myomer, allowing it to reach speeds of over 85 kph. In addition, the special myomer bundles lend extra strength for wielding the Solaris-style lance jutting from its right arm. Indeed, when so-powered, a successful strike has the potential to core even a medium 'Mech.
+Although running hot is useful, the Glowworm pilot must remain alert, since the 'Mech is more than capable of reaching dangerous temperature levels itself. Fortunately, the torso houses two single-use coolant pods. When activated, a pod can boost the cooling system's dissipation ability to one-and-a-half times normal.
+Deployment:
+The only Glowworm currently in existence is piloted by Kathleen Briggs, a recent Gemini recruit who has talent in abundance. Briggs piloted it in the best debut the stable could hope for, defeating one of the Clan warriors of Zellbrigen Stables. Since then it has won once and lost once, but its reputation is still surfing the admiration garnered at its first appearance.
+Variants:
+Obviously, no variants exist, but an inside source at Gemini Stables reported that Zellbrigen had agreed to a Trial of Possession before that initial match. Supposedly, the victory netted Gemini a set of experimental laser heat sinks from Clan Jade Falcon as well as a working Clan version of the CASE II system. So far, no Gemini 'Mechs have competed using either of these technologies, but most analysts agree that the Glowworm is the most likely candidate.
+Type: GLM-1W Glowworm |
+|
+|
+|
+|
+|
+|
+|
+|
+Technology Base: Inner Sphere |
+|
+|
+|
+|
+|
+|
+|
+Movement Type: Biped |
+|
+|
+|
+|
+|
+|
+|
+|
+Tonnage: 75 |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+|
+|
+|
+Mass |
+|
+|
+|
+|
+Internal Structure: |
+|
+|
+|
+7.5 |
+|
+|
+|
+|
+Engine: |
+|
+|
+300 XL |
+|
+9.5 |
+|
+|
+|
+|
+Walking MP: |
+|
+|
+4 (5) |
+|
+|
+|
+|
+|
+|
+Running MP: |
+|
+|
+6 (8) |
+|
+|
+|
+|
+|
+|
+Jumping MP: |
+|
+|
+0 |
+|
+|
+|
+|
+|
+|
+Heat Sinks: |
+|
+|
+15 (30) |
+|
+5 |
+|
+|
+|
+|
+Gyro: |
+|
+|
+|
+|
+3 |
+|
+|
+|
+|
+Cockpit: |
+|
+|
+|
+|
+3 |
+|
+|
+|
+|
+Armor Factor: |
+|
+208 |
+|
+13 |
+|
+|
+|
+|
+|
+|
+|
+Internal Structure |
+Armor Value |
+|
+|
+|
+|
+|
+Head |
+|
+|
+3 |
+9 |
+|
+|
+|
+|
+|
+Center Torso |
+|
+|
+23 |
+29 |
+|
+|
+|
+|
+|
+Center Torso (rear) |
+|
+|
+12 |
+|
+|
+|
+|
+|
+R/L Torso |
+|
+|
+16 |
+24/24 |
+|
+|
+|
+|
+|
+R/L Torso (rear) |
+|
+|
+8/8 |
+|
+|
+|
+|
+|
+R/L Arm |
+|
+|
+12 |
+22/22 |
+|
+|
+|
+|
+|
+R/L Leg |
+|
+|
+16 |
+25/25 |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Weapons and Ammo |
+|
+Location |
+|
+Tonnage |
+|
+Ammo |
+|
+Tonnage |
+ER PPC+Capacitor |
+|
+RT |
+|
+8 |
+|
+|
+|
+|
+2 X-Pulse Laser (Medium) |
+|
+RT |
+|
+4 |
+|
+|
+|
+|
+Triple-Strength Myomer |
+|
+|
+|
+|
+|
+|
+|
+|
+SRM 6 |
+|
+|
+LT |
+|
+3 |
+|
+30 |
+|
+2 |
+Lance |
+|
+|
+RA |
+|
+4 |
+|
+|
+|
+|
+5 Heavy Flamers |
+|
+LA |
+|
+5 |
+|
+50 |
+|
+5 |
+2 Coolant Pods |
+|
+CT |
+|
+2 |
+|
+|
+|
+|
+CASE II |
+|
+LT |
+|
+1 |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Prince of Darkness |
+5 |
+3/27/2007 |
+|
+All I can say is- BURNINATION!!!!!!! |
+Ice Hellion |
+0 |
+11/16/2005 |
+|
+A 'Mech perfectly suited for fighting in arenas. I would probably drop the ER PPC for some more close range punch but that's just me.
+The addition of a firing picture is a nice idea. |
+Warhawk |
+5 |
+11/8/2005 |
+|
+This is becoming a scary contest as another well written entrant has come forward.
+The image gallery is just plain cool. |
+Knightmare |
+5 |
+11/8/2005 |
+|
+Great work here, and the image gallery was a serious touch! Well done.
+cheers |
+|

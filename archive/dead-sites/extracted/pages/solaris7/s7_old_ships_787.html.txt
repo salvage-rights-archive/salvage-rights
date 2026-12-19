@@ -1,0 +1,344 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=787
+WAYBACK CAPTURE: 20010521074608
+FILE: pages/solaris7/s7_old_ships_787.html
+TITLE: Dreadnought-class Class Warship
+
+|
+Dreadnought-class Class Warship |
+|
+Basic Information |
+Designer: |
+e-mail-removed |
+Tech: |
+Star League |
+Introduced: |
+N/A |
+Mass: |
+2,500,000 tons |
+Length: |
+2,460 meters |
+Width: |
+400 meters |
+Height: |
+100 meters |
+Sail Diameter: |
+2,700 meters |
+Fuel: |
+5,000 tons tons |
+Tons/Burn-day: |
+39.52 |
+Safe Thrust: |
+5 |
+Maximum Thrust: |
+8 |
+Sail Integrity: |
+8 |
+KF Drive Integrity: |
+45 |
+Heat Sinks: |
+2,580 |
+Structural Integrity: |
+150 |
+Dropship Capacity: |
+10 |
+Grav Deck: |
+3 |
+Escape Pods: |
+400 |
+Life Boats: |
+400 |
+Crew: |
+650 |
+Armor |
+Fore: |
+1365 |
+Fore-Sides: |
+1265 |
+Aft-Sides: |
+1265 |
+Aft: |
+1165 |
+|
+Cargo: 188,524 tons tons |
+Bay 1: |
+Fighters
+(18)
+|
+6 Door(s) |
+Bay 2: |
+Small Craft
+(4)
+|
+2 Door(s) |
+Bay 3: |
+Cargo
+(ALL)
+|
+2 Door(s) |
+|
+|
+Weapons |
+Range Values |
+Qty |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+5 |
+Nose |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+2 |
+Nose |
+NAC |
+135 |
+400 |
+400 |
+- |
+- |
+- |
+6 |
+FL |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+4 |
+FL |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+4 |
+FR |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+6 |
+FR |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+2 |
+LBS |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+2 |
+RBS |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+6 |
+AL |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+6 |
+AL |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+6 |
+AR |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+6 |
+AR |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+Armament |
+35 Heavy Naval Gauss Cannons
+3,500 rounds H. NGauss Ammunition(1,750 tons)
+2 NAC/40 Naval Autocannons
+200 rounds NAC Ammunition(240 tons)
+20 NL/55 Naval Lasers
+8 Screen Launchers
+160 Screen Canisters(1,600 tons)
+|
+|
+Notes |
+Includes Lithium-Fusion Battery &
+7,500 tons Lamellor Ferro-Carbide
+Armor. Damage values given in standard
+scale. Armor values given in capital
+scale. AT2 design. |
+History |
+With independant ventures for house
+fleets creating mammoth WarShips
+capable of destroying entire fleets,
+and word filtering in from the Clans
+about similar such vessels, the SLDF
+Admirality ordered NND to create a
+vessel that would be on par with such
+vessels, if not surpassing them.
+Designers first choose to make the
+vessel, known as the Dreadnought-class,
+the largest a WarShip could be under
+current technological restraints:
+2,500,000 tons. The drive engine,
+which itself weighs as much as a small
+WarShip, is capable of generating
+2.5G's of sustained thrust, and a
+maximum of 4G's; unprecented for such a
+large vessel. Next, to make the vessel
+resilient as possible, they reinforced
+the structural frame to the maximum,
+and provided maximum armor protection.
+7,500 tons of Lamellor Ferro-Carbide
+protect the vessel, which is more then
+such impressive vessels as the McKenna-
+class Battleship. Next, designers
+turned to the armament. Sketchy
+reports indicated that the other
+vessels were centering on an energy
+armament of Naval Particle Projection
+Cannons and Naval Lasers. While such
+weaponry can do immense damage, they
+also generate a fair amount of heat.
+For the Dreadnought-class of WarShips,
+designers decided to go instead with an
+armament comprimised of Heavy Naval
+Gauss Cannons. Though Heavy Naval
+Gauss Cannons weigh more then Naval
+PPC's, and require ammunition, they do
+more damage, and generate less heat,
+requiring fewer overall heatsinks.
+While the collective damage of the
+Dreadnought's thirty-five Heavy Naval
+Gauss Cannons might not do as much as
+the armament found on the energy-based
+ships, it is sufficent to destroy the
+other vessels, due to their lighter
+armor. Assuming the Naval Gauss
+Cannons don't destroy the target, and
+the Dreadnought moves in close enough,
+a pair of nose mounted Series-40 Naval
+Autocannons can finish off whatever is
+left. Twenty Series-55 Naval Lasers
+provides main defense against
+DropShips, while eight screen launchers
+provides defensive countermeasures.
+Each Dreadnought-class WarShip also
+carries a complete SLDF AeroRegiment of
+eighteen fighters, four small craft,
+and has ten docking collars for
+carrying Dropships(typically Assault
+Ships). While the Dreadnought-class is
+impressive enough, it is not without
+drawbacks. The lack of a sufficent
+anti-fighter layer of weaponry, and the
+lack of any point defense weapons,
+could prove to be a serious drawback to
+the Dreadnought-class. Like all NND
+designs, the Dreadnought-class of
+WarShip has a Lithium-Fusion Battery,
+and crew quarters equivalent to that of
+First Class Passengers. While the
+Dreadnought-class is an impressive
+design, it is not to dissimilar to the
+Colossus-class Battleship, and so its
+chances of entering production are
+slim. |
+Warrior Reviews |
+Post Review |
+|
+User W.S.
+5/7/2001 2:06:35 AM |
+Rating 2
+|
+|
+This is a little munchy with all those "powerful" weapons,
+borderline munchy. As usual your fluff is decent. And I
+know about overkill on weapons, since I have done it myself. |
+|
+|
+Doc
+5/3/2001 8:33:40 PM |
+|
+|
+Weapons are listed by FIRING ARC, and not by FIRING BAY. |
+|
+|
+Sand_Dragon
+5/3/2001 8:21:27 PM |
+Rating 3
+|
+|
+Sorry, it's not quite legal. Capital ship bays are limited
+to 70 points of damage each. I guess you can divide up the
+weapons into more bays like the Mckenna. With 2,580
+heatsinks, why weren't a few standard weapon bays added for
+fighter/small craft protection? Armor protection is
+excellent BTW, decent ship. |
+|
+|
+DrMeatballs
+5/3/2001 12:12:56 PM |
+Rating 5
+|
+|
+Very good m8 a legal warship with some decent fluff *bows
+to your greatness* |
+|
+|
+Doc
+5/1/2001 10:31:22 AM |
+|
+|
+Well, It didn't post the 8 Screen Launchers. There's one
+in each arc(Nose, FR/FL, RBS/LBS, AR/AL, & Aft) |
+|
+|
+|
+Overall Rating
+3   |

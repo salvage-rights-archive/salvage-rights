@@ -1,0 +1,204 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=15109
+WAYBACK CAPTURE: 20110513034643
+FILE: pages/solaris7/s7_design_battlemech_15109.html
+TITLE: Protector PRT-14X
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15109
+SATURDAY, MAY 07, 2011
+100 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15109 ]
+Protector PRT-14X
+Level: Custom Level 3 / 2750
+Era [Rules]: Age of War/Star League [Introductory]
+Technology: Inner Sphere  Biped
+Tonnage: 90 Tons
+Designer: Vidar
+Armory: Lord of Silence Industry
+Protector PRT-14X
+Rules Level: |
+Experimental Tech |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3025 |
+Earliest Production Year: |
+2801 |
+Extinct By: |
+Never |
+Chassis: |
+Unknown Standard |
+Power Plant: |
+Unknown 270 Fusion Engine |
+Cruising Speed: |
+32.25 km/h |
+Maximum Speed: |
+53.75 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Unknown Standard Armor |
+Armament: |
+2 PPCs
+|
+4 Medium Lasers |
+2 Small Lasers
+or
+2  Binary Laser Cannons
+2  Small Lasers
+|
+Manufacturer: |
+Unknown |
+Primary Factory: |
+Unknown |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+Overview
+Protector type 14x and type 14XX are the experinaltal trials of the Protector. The frist try was with the new PPC. Replacing the LRM with the PPCs made blance issues a miniun. But the new heat burden nessitated the removeal of AC/5 for the new heat managnet system. The Mediun Lasers were moved out ward to the arms for close defence. Being almost heat netrual this has become a direct fire zomibe, slow, armored, and allmost unkillable. And just to round out the weapon a pair of Small lasers were add.
+The next try was even more expaimental. Stripped of everthing but the Small Lasers it is an even more exterm brutal close assult mech. With only two big experinmatal weapons it was meant to close and kill with the Blazer Dual Core Laser Canon. Nasty, hot, and brutal this mech is a gate crasher, door kicker, line breacker.
+Technology Base: |
+Inner Sphere |
+90.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+7,744,210 C-Bills |
+BV2: |
+1,783 |
+Tech Rating/Era Availability: |
+D/X-E-D |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+9.00 |
+Engine: |
+270 |
+Fusion Engine |
+14.50 |
+Walking MP: |
+3 |
+Running MP: |
+5 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+34 - Single (10 in engine) |
+24.00 |
+Heat Sink Locations: 2 CT, 8 LT, 8 RT, 2 LA, 2 RA, 1 LL, 1 RL |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+279 points - Standard Armor |
+17.50 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+29 |
+44 |
+Center Torso (rear): |
+|
+14 |
+R/L Torso: |
+19 |
+29 |
+R/L Torso (rear): |
+|
+9 |
+R/L Arm: |
+15 |
+30 |
+R/L Leg: |
+19 |
+38 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+2 Medium Lasers |
+RA |
+6 |
+2 |
+2.00 |
+2 Medium Lasers |
+LA |
+6 |
+2 |
+2.00 |
+Small Laser |
+RT |
+1 |
+1 |
+0.50 |
+PPC |
+RT |
+10 |
+3 |
+7.00 |
+Small Laser |
+LT |
+1 |
+1 |
+0.50 |
+PPC |
+LT |
+10 |
+3 |
+7.00 |
+or
+Small Laser                                  RA        1         1         0.50
+Small Laser                                  LA        1         1         0.50
+Binary Laser Cannon                          RT        16        4         9.00
+Binary Laser Cannon                          LT        16        4         9.00
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 9 |
+Points: 18 |
+3 |
+5 |
+4 |
+2 |
+0 |
+4 |
+0 |
+Structure: 7 |
+|
+Special Abilities: ENE, SRCH, EEE, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+5/8/2011
+Ice Hellion
+Interesting approach.
+5/7/2011
+Lafie
+You know, blasers are among the few level 3 tech items that I am actually okay with..(in no small part due to the fact there are several level 2 items that do the job better)
+Not bad at all^^
+Design Updated on 5/7/2011 12:30:39 PM

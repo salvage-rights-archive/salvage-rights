@@ -1,0 +1,36 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Vehicle&ID=1877
+WAYBACK CAPTURE: 20101217174652
+FILE: pages/solaris7/s7_design_vehicle_1877.html
+TITLE: Scorpion Light Tank (RL)
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1877
+WEDNESDAY, DECEMBER 15, 2010
+57 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1877 ]
+Scorpion Light Tank (RL)
+Level: Custom Level 2 / 3067
+Technology: Inner Sphere  Tracked
+Tonnage: 25 Tons
+Designer: Nova Captain Daniel
+Armory: Those Damned Scallywags!!!
+Scorpion Light Tank (RL)
+IS Tournament Level
+25 tons
+BV: 325
+Cost: 359,583 C-bills
+Like most periphery minor powers, garrison units and even mercenaries, the Damned Scallywags make use of the Scorpion Light Tank.  This was not until recently when Ian felt it was necessary to have some kind of Tank in his roster.  The Scorpion itself is an old, common and reliable design.
+The specifications remain almost exactly the same as the original Scorpion Light Tank with one exception.  The machine gun was torn out and the remaining tonnage was used for a class 15 rocket launcher.  Anti-infantry tactics are already covered by the Attack Buggies, Cycles, Trucks and other infantry.  The Damned Scallywags needed something more powerful and cheap to give these units support.
+Movement: 4/6 (Tracked)
+Engine: 25 ICE
+Armor: 64 Internal: 15
+Front and Turret:  16/3
+Right:  11/3
+Left:  11/3
+Rear:  10/3
+Weapons
+1 Rocket Launcher 15, FR
+1 Autocannon 5, TU
+1 Autocannon 5 Ammo (20), BD
+User Reviews
+Design Updated on 12/15/2010 11:45:55 AM
+Design Updated on 12/15/2010 11:44:36 AM

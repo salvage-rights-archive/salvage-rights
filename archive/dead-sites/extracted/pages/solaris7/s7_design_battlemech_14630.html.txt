@@ -1,0 +1,88 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=14630
+WAYBACK CAPTURE: 20101127195422
+FILE: pages/solaris7/s7_design_battlemech_14630.html
+TITLE: Hatamoto-Chi IIC
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14630
+WEDNESDAY, NOVEMBER 24, 2010
+77 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14630 ]
+Hatamoto-Chi IIC
+Level: Custom Level 2 / 3055
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Clan  Biped
+Tonnage: 80 Tons
+Designer: JadeWolf
+Armory: Developement Archive
+Hatamoto-Chi IIC
+Rules Level: | Tournament Legal |
+Technology Base: | Clan |
+Chassis Config: | Biped |
+Production Year: | 3070 |
+Earliest Production Year: | 3054 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 320 Fusion Engine |
+Cruising Speed: | 43,2 km/h |
+Maximum Speed: | 64,8 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Unknown Ferro-Fibrous |
+Armament: |
+2 ER PPCs |
+2 ATM-6s |
+1 Active Probe |
+1 ECM Suite |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+Idea of a clan version for the hatamoto-chi. Maybe it is a bit undergunned, but it could be interesting as something like a heavy scout or fire support. Additional short and long range abilities are granted by the atm-system (which maybe makes this machine a bit costly, but at that point I don't care ;o)).
+Technology Base: | Clan | 80,00 tons |
+Chassis Config: | Biped | Cost: | 9.729.120 C-Bills |
+BV2: | 2.439 | Tech Rating/Era Availability: | F/X-X-D |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 4,00 |
+Internal Locations: 1 HD, 2 LT, 1 RT, 2 LA, 1 RA |
+Engine: | 320 | Fusion Engine | 22,50 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 0 |
+Heat Sinks: | 19 (38) - Double (12 in engine) | 9,00 |
+Heat Sink Locations: 1 CT, 2 LA, 2 RA, 1 LL, 1 RL |
+Gyro: | Standard | 4,00 |
+Cockpit: | Standard | 3,00 |
+Actuators: L: SH+UA+LA    R: SH+UA+LA+H |
+Armor: | 240 points - Ferro-Fibrous | 12,50 |
+Armor Locations: 3 LT, 3 RT, 1 LA |
+CASE Locations: LT, RT | 0,00 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 25 | 39 |
+Center Torso (rear): | | 10 |
+R/L Torso: | 17 | 25 |
+R/L Torso (rear): | | 9 |
+R/L Arm: | 13 | 25 |
+R/L Leg: | 17 | 32 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+ATM-6 | RT | 4 | 3 | 3,50 |
+Active Probe | RT | 0 | 1 | 1,00 |
+ATM-6 | LT | 4 | 3 | 3,50 |
+ECM Suite | LT | 0 | 1 | 1,00 |
+ER PPC | RA | 15 | 2 | 6,00 |
+ER PPC | LA | 15 | 2 | 6,00 |
+@ATM-6 (20) | RT | -- | 2 | 2,00 |
+@ATM-6 (20) | LT | -- | 2 | 2,00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 8 | Points: 24 |
+4 | 6 | 5 | 4 | 0 | 4 | 0 | Structure: 6 | |
+Special Abilities: PRB, RCN, ECM, CASE, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+11/26/2010
+Ogre4Hire
+Congratulations, you've reinvented the Warhammer IIC 4

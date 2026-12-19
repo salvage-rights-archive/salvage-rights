@@ -1,0 +1,105 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=14617
+WAYBACK CAPTURE: 20101125065653
+FILE: pages/solaris7/s7_design_battlemech_14617.html
+TITLE: Sky high SKY
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14617
+THURSDAY, NOVEMBER 18, 2010
+113 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14617 ]
+Sky high SKY
+Level: Custom Level 3 / 3075
+Era [Rules]: Age of War/Star League [Introductory]
+Technology: Mixed  Biped
+Tonnage: 90 Tons
+Designer: Vidar
+Armory: Lord of Silence Industry
+Sky high SKY
+Rules Level: | Experimental Tech |
+Technology Base: | Mixed |
+Chassis Config: | Biped |
+Production Year: | 0 |
+Extinct By: | Unknown |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 360 Fusion XL Engine |
+Cruising Speed: | 43.0 km/h |
+Maximum Speed: | 64.5 km/h |
+Jump Jets: | Unknown |
+Jump Capacity: | 120 meters |
+Armor: | Unknown Standard Armor |
+Armament: |
+2 (CL) ER PPCs |
+1 Salvage Arm |
+1 C3 Boosted Computer (Master) |
+1 Angel ECM |
+1 Bloodhound Active Probe |
+1 Cargo, Liquid (1.5 tons) |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+OK here is a mech for Sky High. Now can Any one tell why Its got
+A C3 master?
+PPC?
+Angle ECM?
+Blood Hound?
+Liquid cargo?
+Salvage Arm?
+Technology Base: | Mixed | 90.00 tons |
+Chassis Config: | Biped | Cost: | 31,647,065 C-Bills |
+BV2: | 2,479 | Tech Rating/Era Availability: | X/X-X-X |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 4.50 |
+Internal Locations: 2 LT, 2 LA, 1 RA, 1 LL, 1 RL |
+Engine: | 360 | XL Engine | 16.50 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 4 Standard |
+Jump Jet Locations: 2 LT, 2 RT | 8.00 |
+Heat Sinks: | 17 (34) - Double (14 in engine) | 7.00 |
+Heat Sink Locations: 1 LT, 1 RT, 1 LA |
+Gyro: | Standard | 4.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA    R: SH+UA+LA+H |
+Armor: | 279 points - Standard Armor | 17.50 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 29 | 44 |
+Center Torso (rear): | | 14 |
+R/L Torso: | 19 | 29 |
+R/L Torso (rear): | | 9 |
+R/L Arm: | 15 | 30 |
+R/L Leg: | 19 | 38 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Cargo, Liquid (1.5 tons) | RA | 0 | 2 | 1.50 |
+(CL) ER PPC | RA | 15 | 2 | 6.00 |
+Salvage Arm | LA | 0 | 2 | 3.00 |
+(CL) ER PPC | LA | 15 | 2 | 6.00 |
+C3 Boosted Computer (Master) | RT | 0 | 6 | 6.00 |
+Bloodhound Active Probe | LT | 0 | 3 | 2.00 |
+Angel ECM | CT | 0 | 2 | 2.00 |
+Command Console | HD | -- | 1 | 3.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 9 | Points: 25 |
+4j | 3 | 3 | 3 | 0 | 4 | 0 | Structure: 5 | |
+Special Abilities: C3BSM, TAG, AECM, ECM, BH, PRB, RCN, ENE, SRCH, EEE, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+11/24/2010
+Donteras
+ok. We give up. What is the meaning behind all the stuff on this 'mech?
+11/18/2010
+Ice Hellion
+:D
+11/18/2010
+Lonely Coyote
+I can take a shot at some of them:
+-C3 Master (and command console): As the owner and chief techie, he's the "Master" of this site (and a few others)
+-Bloodhound Active Probe: When a problem comes up, he hunts until he finds it, and the solution.
+-Salvage Arm: After "THE CRASH" (before my time here, but from what I hear, it deserves caps-lock) he successfully "salvaged" the site, and I'm very happy for that.
+PPC, Angel ECM and Liquid Storage, I'd only be making vague guesses at, so I defer to the more knowledgeable.
+:)

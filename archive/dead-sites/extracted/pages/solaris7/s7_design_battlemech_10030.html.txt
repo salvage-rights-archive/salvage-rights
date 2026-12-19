@@ -1,0 +1,254 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10030
+WAYBACK CAPTURE: 20080531172116
+FILE: pages/solaris7/s7_design_battlemech_10030.html
+TITLE: Harconen ll
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10030
+WEDNESDAY, MAY 28, 2008
+UPDATE: 5/28/2008
+43 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10030]
+Harconen ll |
+Level: |
+Custom
+Level 2
+/ 3067 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+40
+Tons |
+Designer: |
+Tigershark
+|
+Armory: |
+American Arms Incorparated
+|
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JULY
+16, 3067 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Harconen ll |
+Tech: |
+Inner Sphere / 3067 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+40 tons |
+Chassis: |
+Standard |
+Power Plant: |
+280 GM XL Fusion |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+3 Hellsing special Standard Jump Jets |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Ferro-fibrous Ferro-Fibrous |
+Armament:
+1 Exostar Small Pulse Laser
+1 Mydron Excel 5SG LB 5-X AC
+2 BlazeFire Longshot ER Medium Lasers
+Manufacturer:    American Arms Incorperated
+Location:    Terra
+Communications System:    Hellespont TiteBeam
+Targeting & Tracking System: Cyclops
+Overview:
+The harconen l while succesfull it lacked staying power and speed so we decied to design a operational partner to the Harconen by producing the harconen ll.
+Capabilities:
+Though not as powerful as the first in the series it certanly is faster and more agile. The only drawback being the XL powerplant. To protect the delicate engine the machine is coverd in 8.00 tons of ferro fibrous armro more then enough for the speedy mech. The primary amrament is the LBX autocannon 5 supported by 2 ER medium laser and a small pulse laser.
+Type/Model: |
+Harconen ll |
+Mass: |
+40 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+67 pts Standard |
+0 |
+4.00 |
+Engine: |
+280 XL |
+12 |
+8.00 |
+Walking MP: |
+7 |
+|
+|
+Running MP: |
+11 |
+|
+|
+Jumping MP: |
+3 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+137 pts Ferro-Fibrous |
+14 |
+8.00 |
+(Armor Crit Loc: 1 HD, 2 LA, 2 RA, 2 LT, 2 RT, 1 CT, 2 LL, 2 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+12 |
+18 |
+|
+Center Torso (Rear): |
+|
+6 |
+|
+L/R Side Torso: |
+10 |
+15/15 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+6 |
+12/12 |
+|
+L/R Leg: |
+10 |
+20/20 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Small Pulse Laser |
+RA |
+2 |
+|
+1 |
+1.00 |
+1 LB 5-X AC |
+LA |
+1 |
+20 |
+6 |
+9.00 |
+(Ammo Loc: 1 LT) |
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+3 Standard Jump Jets: |
+|
+|
+|
+3 |
+1.50 |
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT) |
+TOTALS: |
+|
+13 |
+|
+64 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+14 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,190,494 C-Bills |
+Battle Value: |
+977 |
+Cost per BV: |
+7,359.77 |
+Weapon Value: |
+696 / 696 (Ratio = .71 / .71) |
+Damage Factors:     |
+SRDmg = 13; MRDmg = 7; LRDmg = 2 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/2 |
+|
+Damage PB/M/L: 3/2/1,    Overheat: 0 |
+|
+Class: MM,    Point Value: 10 |
+Created with HeavyMetal Pro
+|
+User Reviews
+5/28/2008
+Prince of Darkness
+I can only follow what Ice Hellion and Prime have stated- it is really just an overpriced blah.
+Design Updated on 5/28/2008 4:33:58 PM
+5/29/2008
+Prime
+I see it with the autocannon motif as related to the Harconen I, but Ice has a point. As designed, this is a very expensive mech with little firepower. A 2750 Sentinel does pretty much the same job (with a bit less speed and armor), weighs 10 tons less, and is less than 1/3 the price in c-Bills.
+EDIT - I see you've dropped it 10 tons, which was proably a good move costwise, since it lets you use a smaller engine. (An XL engine is 4 times the price of a regular engine and is most of the cost of the mech.)
+One note on armor... you're sitting at 8 tons of ferro fibrous. That last half ton is only worth 3 points because the mech maxxes out at 137 points. You could save a half ton by removing 3 points of armor, which is worth another jump jet. ALTERNATELY, you could use Endo Steel instead of Ferro Fibrous, which would force you to add a half ton of armor to stay at maximum, but since you'd save 2 tons on the internal structure weight, you'd come out ahead... which gets you lots more jump jets, or perhaps another ER Medium Laser.
+5/28/2008
+Tigershark
+Ice hellion unfoutunatly if i did what you ask the name would not fit the mech so sorry.
+5/28/2008
+Ice Hellion
+It is fast but not mobile and I find it a bit undergunned.
+I would drop all its weapons for a PPC, 2 Medium Lasers, another Heat Sink and 7 Jump Jets.
+This way you would have firepower at a decent range and mobility.

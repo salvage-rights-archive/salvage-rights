@@ -1,0 +1,491 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=496
+WAYBACK CAPTURE: 20050905183004
+FILE: pages/solaris7/s7_design_ship_496.html
+TITLE: Dragonfly Military Dropship DFLY-100M
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #496
+SATURDAY, MARCH 26, 2005
+UPDATE: 7/31/2005
+120 DOWNLOADS
+Dragonfly Military Dropship DFLY-100M |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Spheroid Dropship |
+Tonnage: |
+4,800 Tons |
+Designer: |
+James the Dark |
+Armory: |
+Cuthbert Commonality Defence Force |
+|
+Faction Availability |
+|
+Taurian Concordat |
+Periphery |
+|
+BATTLEROM IMAGE NOVEMBER 25, 2700 |
+** FOR LOKI USE ONLY ** |
+|
+|
+|
+|
+Dragon Fly
+Dropship Schematics
+Developed By Aerotech Shipyard
+Vessel Name/Class: |
+Dragon Fly |
+Technology Base: |
+Inner Sphere - Level 1 |
+Vessel Classification: |
+Spheroid Dropship |
+Vessel Hull: |
+(Unknown) |
+Mission Profile: |
+Multi-Role |
+Mass: |
+4800 tons |
+|
+Engine: |
+Nissan Fusion |
+Movement: |
+Safe Thrust: |
+4 |
+Maximum Thrust: |
+6 |
+Armour Type: |
+Durallex Super Standard |
+Armament:
+1x Cuthbert Heavy Munitions Autocannon/20
+2x Remmington Wide-Bore Autocannon/10
+25x Nietzsche 100 Large Laser
+19x Nietzsche 43 Medium Laser
+8x Quicksilver Missiletech LRM 20
+4x Quicksilver Missiletech LRM 5
+Manufacturer:    Cuthbert-Vanosza Aerotech
+Location:    New Columbia
+Communications System:    Sony MSF-21
+Targeting & Tracking System: Cuthbert Heavy Arms Multitrac
+OVERVIEW:
+In the aftermath of the Nietzschean Wars, it became painfully obvious
+that the dropship fleet of the Commonality was direly wanting. Depending
+entirely upon outsider Dropships to ferry vehicles and Battlemechs to and
+from the feild was a shot to the prides of Cuthbert, and they sought to
+rectify it in whatever way was possible. To do so, they drew up a
+schematic, basing its structure and design rather heavily on a number of
+Spheroid Dropships that Faith Cuthbert had brought with her when she
+landed on the Spur. This design, which would be the largest craft ever
+produced in its time on Ringworld soil, would usher in the new age in the
+Commonality, even if it did so painfully.
+The plans for the Dragonfly were not completed until the end of the
+twenty seventh century, and production began in the beginning of the
+next. A great boon to the design was the arrival of Janet Cuthbert, who
+poured great sums of money into the facilities, in order to properly outfit
+herself. So swiftly did the new Dragonflys be produced that by the time
+Vanosza staged his popular rebellion in 2714, there were already thirty
+completed ships in service with the CCDF. The Dragonfly slowly became
+more popular than the aging Firefly ships, mainly due to their increadibly
+thick armor covering and the fact that they are armed well enough to swat
+down any Aerofighters they will encounter.
+One of the only problems with the Dragonfly chassis is although it sturdy
+enough, any damage to its structural integrity was considered permanent,
+as the technicians in CCDF/A lacked the expertise and understanding to
+repair this critical damage. When Janet was deposed, the rate of
+Dragonfly production slowed to a crawl, and to this day, less than one
+hundred exist in the Cuthbert Commonality.
+CAPABILITITES:
+The Dragonfly was designed to pick up where the Firefly left off. Mounting
+100 tonnes of armor, it far outclasses its closest Inner Sphere rival, the
+Union. As well, a set of Nietszche lasers and Quicksilver LRMs were fitted
+into the outer hull to give the ship a strong punch against any who
+thought to bring it down, as well as a brutal punch provided by a set of
+three large-bore Autocannon. The massive lift unit, weighing half as much
+as the old Firefly in total, gives the Dragonfly a sustainable pace of 2 G's
+of acceleration, with bursts of up to 3 G's.
+This speed is called, by some, unnecessary, but the crews say otherwise;
+in the Dragonfly, the air can often become stale, at times even foul, due
+to the poorly designed atmosphere recycling system present in all of the
+first generation Dragonflys and some of the seconds. The Dragonfly was
+designed to outperform its smaller sibling, but in comfort, failed miserably
+for fifty years.
+Like the in the Firefly, in the Dragonfly, cargo is king. The hold is capable
+of carrying almost 2 kilotonnes of cargo, which makes it a superiour
+hauler. It must make sacrifices to achieve this, though. The standard
+version of the Dragonfly houses enough Battlemech gantries to service
+an entire dilance. As most of the folk who use this craft have no access
+to 'Mechs, these are easily removable, a process that requires less than a
+day. Forward of these gantries are the ports used to hold two lances of
+Aerofighters. These bays, built into the structure of the ship, cannot be
+removed without severely compromising the integrity of the craft. As such,
+most Dragonflys carry at least one Aerofighter, if simply to justify the mass.
+This 'lost mass' has been the bain of many cargo-jocks, who froth at the
+mouth at the loss of six hundred tonnes of room simply to carry fighters.
+DEPLOYMENT:
+Since the beginning of manufacture in the early twenty eighth century, the
+Dragon Fly has swiftly come to outnumber the smaller Fire Fly, which
+ceased production in 2731. Dragon Flys can be found almost anywhere in
+the Ring Worlds, the Spur, or even as far afield as the Taurian Concordat.
+VARIANTS:
+The Dragonfly has a number of variants, but most of them are released to
+consumers as kits rather than assembled chassis. This inspired protests,
+and rightfully so as the people had to first purchase the craft than the kit,
+and socket the kit into the craft. This usually left eight 'Mech gantries
+laying on the tarmac, so they were often transported to the Spur first to
+drop the gantries where they could do the most good; in underfunded
+militia posts.
+The most common variant is the Cargo variant, which strips the gantries
+out for nothing but space and size, quadrupaling the cargo capacity of
+the Dragonfly and making it a highly viable trade vessal.
+The next is a troop transport vessal, which replaces Battlemech bays with
+long, spartan bunkers that run in rings down the edge of the craft. These
+compartments, which are outfitted to suit any military infantry force, are
+cited as cramped and dreadfully uncomfortable, and the smell simply
+atrocious, but as the sole troop transport in the Ring Worlds, it has found
+its niche.
+Also popular is the vehicular transport craft, which replaces a dilance of
+Battlemechs with a company of heavy and assault vehicles, or two
+companies of light vehicles. As vehicular combat in the Commonality is still
+very much the norm, this version will likely see use for a very long time.
+The weapons were upgraded in three Dragonflys when Teresa Cuthbert
+and James Nietzsche purchased House Cameron's scientific and
+technical manuals to create the Commonality's very first Cruise liner, fully
+armed and capable of carrying 100 passengers relative comfort. The
+amount of food is vastly increased, as is the fuel capacity and amount of
+armament. By the time this version came about, the atmosphere recyclers
+had been fixed, so the passenger liner was the first of the Dragonflys that
+did not suffer from persevering malignant aromas.
+Vessel Name/Class: |
+Dragon Fly |
+Mass: |
+4800 Tons |
+Vessel Details: |
+|
+|
+Mass |
+Drive: |
+Fusion |
+|
+1248 |
+Structural Integrity: |
+28 |
+|
+269 |
+Thrust: |
+Safe Thrust: |
+4 MP |
+|
+|
+Maximum Thrust: |
+6 MP |
+|
+|
+Heat Sinks: |
+213 - Single |
+|
+0 |
+Fuel & Pumps: |
+1500 Fuel Points |
+|
+51 |
+Bridge and Controls: |
+|
+|
+36 |
+Fire Control Computers: |
+|
+|
+0 |
+|
+|
+|
+|
+Crew & Passengers: |
+|
+|
+|
+Officers: |
+4 |
+|
+40 |
+Crew: |
+10 |
+|
+70 |
+Gunnery Crew: |
+10 |
+|
+70 |
+Steerage Passengers: |
+20 |
+|
+100 |
+Food & Supplies: |
+30 days |
+|
+10.5 |
+Escape Pods: |
+4 |
+|
+28 |
+Life Boats: |
+4 |
+|
+28 |
+|
+|
+|
+|
+Cargo Bays: |
+|
+|
+|
+Bay 1 |
+8 Battlemechs - 2 door/s |
+|
+1200 |
+Bay 2 |
+4 Aerospace Fighters - 1 door/s |
+|
+600 |
+Bay 3 |
+480.5 Cargo Space - 1 door/s |
+|
+480.5 |
+|
+|
+|
+|
+Armor: |
+1600 points Standard |
+|
+100 |
+|
+-Standard Scale- |
+|
+|
+|
+|
+|
+Armor |
+|
+Front: |
+|
+531 |
+|
+Left / Right: |
+|
+434 / 434 |
+|
+Rear: |
+|
+313 |
+|
+|
+|
+|
+|
+|
+Standard Weapons and Equipment: |
+Loc |
+Ammo |
+Heat |
+SRV |
+MRV |
+LRV |
+ERV |
+Mass |
+1 Autocannon/20 |
+Nose |
+20 |
+7 |
+20 |
+- |
+- |
+- |
+18 |
+1 Autocannon/10 |
+LS |
+30 |
+3 |
+10 |
+10 |
+- |
+- |
+15 |
+1 Autocannon/10 |
+RS |
+30 |
+3 |
+10 |
+10 |
+- |
+- |
+15 |
+5 Large Laser |
+Nose |
+* |
+40 |
+40 |
+40 |
+- |
+- |
+25 |
+5 Large Laser |
+LS |
+* |
+40 |
+40 |
+40 |
+- |
+- |
+25 |
+5 Large Laser |
+RS |
+* |
+40 |
+40 |
+40 |
+- |
+- |
+25 |
+5 Large Laser |
+LS(A) |
+* |
+40 |
+40 |
+40 |
+- |
+- |
+25 |
+5 Large Laser |
+RS(A) |
+* |
+40 |
+40 |
+40 |
+- |
+- |
+25 |
+5 Medium Laser |
+Aft |
+* |
+15 |
+25 |
+- |
+- |
+- |
+5 |
+5 Medium Laser |
+LS(A) |
+* |
+15 |
+25 |
+- |
+- |
+- |
+5 |
+5 Medium Laser |
+RS(A) |
+* |
+15 |
+25 |
+- |
+- |
+- |
+5 |
+4 Medium Laser |
+Nose |
+* |
+12 |
+20 |
+- |
+- |
+- |
+4 |
+2 LRM 20 |
+LS |
+24 |
+12 |
+24 |
+24 |
+24 |
+- |
+24 |
+2 LRM 20 |
+RS |
+24 |
+12 |
+24 |
+24 |
+24 |
+- |
+24 |
+2 LRM 20 |
+LS(A) |
+24 |
+12 |
+24 |
+24 |
+24 |
+- |
+24 |
+2 LRM 20 |
+RS(A) |
+24 |
+12 |
+24 |
+24 |
+24 |
+- |
+24 |
+2 LRM 5 |
+Nose |
+48 |
+4 |
+6 |
+6 |
+6 |
+- |
+6 |
+2 LRM 5 |
+Aft |
+48 |
+4 |
+6 |
+6 |
+6 |
+- |
+6 |
+1.00 % Spare Parts |
+Body |
+N/A |
+- |
+- |
+- |
+- |
+- |
+48 |
+|
+|
+|
+|
+|
+|
+Tonnage Left: |
+|
+|
+|
+|
+|
+|
+|
+0 |
+Vessel Cost: |
+645,321,600 C-Bills
+Battle Value: |
+7450 |
+|
+|
+|
+|
+|

@@ -1,0 +1,455 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5076
+WAYBACK CAPTURE: 20071013122222
+FILE: pages/solaris7/s7_design_battlemech_5076.html
+TITLE: Snake Charmer I
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #5076
+WEDNESDAY, DECEMBER 28, 2005
+UPDATE: 1/3/2006
+246 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5076]
+|
+Snake Charmer I |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Biped |
+Tonnage: |
+25 Tons |
+Designer: |
+truegrit |
+Armory: |
+ViMH Designs |
+|
+Faction Availability |
+|
+Clan Cloud Cobra |
+Clan |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JANUARY 29, 3066 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+Overview:
+After the fall of Clan Smoke Jaguar, and their subpar performance in the aftermath, Clan Cloud Cobra realized it had much to do in order to stay competitive with its peers in the homeworlds. In addition to the appearance of ProtoMechs among their ranks, the Cloud Cobras also had to bulk up their more traditional 'Mech forces. Years of aerospace and naval bias began to show as MechWarriors, depressingly even Trueborns, failed to display the prowess possessed by other Clans. The solution was drastic, but consistent with the Cobra's tendency to favor the long-term view. In the mid-3060s, Cloud Cobra scientists introduced the Snake Charmer, the Clan equivalent to the vintage Chameleon training 'Mech.
+Capabilities:
+The comparison between the Chameleon and the Snake Charmer is apt. The new 'Mech was designed with a similar sensibility. Even though it's primary function is to serve as a training 'Mech for warriors in assignments early in their careers, the scientists fully intended for it to be capable in combat as well. Standard for a second-line 'Mech, the Snake Charmer uses a standard engine, to cut down on costs more than anything else. Although it is mobile compared to heavier machines, for a Clan design, it definitely sits on the slow end for its size.
+Interestingly though, the 'Mech has a long jump capability. Based on its function as a training 'Mech, this would seem to imply that the Cobras intend to make jumping movement a staple of their touman. This development is not terribly unexpected, given their airborne strength.
+Its weaponry was chosen to give new warriors experience with the range of new weapons appearing on the modern battlefield. The medium-class heavy laser was a very deliberate choice. Given the electromagnetic disturbance caused by the lasers output, the sooner warrriors can learn to adapt their fighting style to this effect, the better. As befits its status as a technologically advanced Clan, the Snake Charmer also mounts a small ATM launcher as well as two separate ammunition bins. Although, it may seem wasteful on a light design, the main goal is to expose warriors to the tactical choices involved in switching ammunition types.
+Deployment:
+Since its debut, the Snake Charmer has found its way into each of the reserve units of each Galaxy. Although its purpose is evident, little stigma has been attached, so far, to the design. The thought that went into it, and the advanced technology used for its construction seem to elevate its reputation somewhat.
+Type: Snake Charmer   |
+|
+|
+|
+|
+|
+|
+|
+Technology Base: Clan   |
+|
+|
+|
+|
+|
+|
+|
+Movement Type: Biped   |
+|
+|
+|
+|
+|
+|
+|
+Tonnage: 25     |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+|
+|
+|
+Mass
+|
+|
+|
+|
+|
+Internal Structure: |
+|
+Endo Steel
+|
+|
+1.5
+|
+|
+|
+|
+|
+Engine: |
+|
+|
+150
+|
+|
+5.5
+|
+|
+|
+|
+|
+Walking MP:     |
+6
+|
+|
+|
+|
+|
+|
+|
+Running MP:     |
+9
+|
+|
+|
+|
+|
+|
+|
+Jumping MP:     |
+6
+|
+|
+|
+|
+|
+|
+|
+Heat Sinks: |
+|
+|
+|
+|
+10
+|
+|
+|
+|
+|
+Gyro: |
+|
+|
+|
+|
+2
+|
+|
+|
+|
+|
+Cockpit: |
+|
+|
+|
+|
+3
+|
+|
+|
+|
+|
+Armor Factor: |
+|
+86
+|
+|
+4.5
+|
+|
+|
+|
+|
+|
+|
+|
+Internal Structure
+|
+Armor Value
+|
+|
+|
+|
+|
+|
+Head |
+|
+|
+3
+|
+8
+|
+|
+|
+|
+|
+|
+Center Torso |
+|
+|
+8
+|
+10
+|
+|
+|
+|
+|
+|
+Center Torso (rear) |
+|
+|
+6
+|
+|
+|
+|
+|
+|
+R/L Torso |
+|
+|
+6
+|
+8
+|
+|
+|
+|
+|
+|
+R/L Torso (rear) |
+|
+|
+4
+|
+|
+|
+|
+|
+|
+R/L Arm |
+|
+|
+4
+|
+8
+|
+|
+|
+|
+|
+|
+R/L Leg |
+|
+|
+6
+|
+11
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Weapons and Ammo |
+|
+Location
+|
+|
+Tonnage |
+|
+|
+|
+|
+Heavy Laser (Medium)   |
+RT
+|
+|
+1
+|
+|
+|
+|
+|
+ATM 3 |
+|
+|
+LA
+|
+|
+1.5
+|
+|
+|
+|
+|
+ER Laser (Small) |
+|
+CT
+|
+|
+0.5
+|
+|
+|
+|
+|
+ER Laser (Small) |
+|
+CT
+|
+|
+0.5
+|
+|
+|
+|
+|
+3 Jump
+Jet |
+|
+|
+RT
+|
+|
+|
+|
+|
+|
+|
+3 Jump
+Jet |
+|
+|
+LT
+|
+|
+|
+|
+|
+|
+|
+Ammo (ATM)
+40     |
+LT
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+OdMagnus |
+0 |
+1/15/2006 |
+|
+What they said, nice image as well. |
+Ice Hellion |
+0 |
+12/30/2005 |
+|
+A nice intent that makes something different and rather unique.
+Good job. |
+Gauntlet |
+4 |
+12/29/2005 |
+|
+Okay, this I like. You explain why it's slow, what it does, AND made it a decent and fairly dangeous mech! Good job! |
+Knightmare |
+0 |
+12/29/2005 |
+|
+Same with what WH said. Jump Jets and an ATM launcher certainly does provide this machine with a variety of tactical options. Fluff, short and sweet. Well done.
+cheers |
+Warhawk |
+0 |
+12/29/2005 |
+|
+An interesting training 'Mech in the same vein as the Falcon's Spirit. Nice bit of fluff also. |
+|

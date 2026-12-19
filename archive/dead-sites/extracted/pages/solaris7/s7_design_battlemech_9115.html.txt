@@ -1,0 +1,264 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9115
+WAYBACK CAPTURE: 20071011033630
+FILE: pages/solaris7/s7_design_battlemech_9115.html
+TITLE: Ion ION-2
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9115
+MONDAY, OCTOBER 08, 2007
+UPDATE: 10/9/2007
+51 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9115]
+|
+Ion ION-2 |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Gunblade |
+Armory: |
+Cosby Battlemech Research Firm |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JANUARY 30, 3060 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+ION-2 Ion
+Mass: 35 tons
+Chassis: Luthien DAI Endo Steel
+Power Plant: Magna 175
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Starshield Ferro-Fibrous
+Armament:
+5 Telos PentaCluster LRM 5s
+2 Jurgen ER Medium Class Lasers
+Manufacturer(s):
+Cosby Battlemech Research Firm
+Communications System: Garret T11-A
+Targeting & Tracking System: Garret D5j
+Overview:
+The ION-2 Ion was designed as a fire-support 'Mech for
+scout lances, particularly mimicking the Clan Jade Falcon
+Howler design. While the ION-1 Ion focused around its
+namesake ER PPC, with five Telos PentaCluster LRMs,
+the ION-2 Ion packs more long-range firepower. Six
+and a half tons of Starshield Ferro-Fibrous armor and two
+full tons of Cellular Ammunition Storage Equipment
+protected ammunition for the launchers give the Ion good
+staying power. If the Mechwarrior does manage to
+exhaust the Ion's ammunition supply, however, two Jurgen
+ER Medium Class Lasers can be brought to bear on
+weakened targets. A popular tactic with Ion pilots is to
+blast an assaulting 'Mech with its lasers and hot-loaded
+LRMs, which the Ion's double heat sinks can handle.
+This "Alpha Strike" works well against light and even
+some medium 'Mechs which try to close with the LRM
+carrying Ion. The downside is that Ion pilots tend to
+become cocky and attempt to hold their ground against
+heavier designs. Pilots who make this error, therefore,
+quickly catch their error or are eliminated.
+Type: ION-2 Ion
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 35
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+Mass |
+Internal Structure: |
+ES |
+|
+|
+2.0 |
+Engine: |
+175 |
+|
+|
+7.0 |
+|
+Walking MP: |
+5 |
+|
+Running MP: |
+8 |
+|
+Jumping MP: |
+0 |
+Heat Sinks: |
+10 [20] |
+|
+|
+0.0 |
+Gyro: |
+|
+|
+|
+2.0 |
+Cockpit: |
+|
+|
+|
+3.0 |
+Armor Factor: |
+116 FF |
+|
+|
+6.5 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+11 |
+17 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+R/L Torso: |
+8 |
+12 |
+|
+R/L Torso (Rear): |
+|
+4 |
+|
+R/L Arm: |
+6 |
+11 |
+|
+R/L Leg: |
+8 |
+16 |
+BV : 919 Cost : 2841661
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+LRM-5 |
+|
+RA |
+1 |
+2 |
+2.0 |
+LRM-5 |
+|
+LA |
+1 |
+2 |
+2.0 |
+LRM-5 |
+|
+CT |
+1 |
+2 |
+2.0 |
+LRM-5 |
+|
+RT |
+1 |
+2 |
+2.0 |
+LRM-5 |
+|
+LT |
+1 |
+2 |
+2.0 |
+@LRM-5 (48) |
+|
+LT |
+2 |
+0 |
+2.0 |
+ER Medium Laser |
+|
+CT |
+1 |
+5 |
+1.0 |
+ER Medium Laser |
+|
+H |
+1 |
+5 |
+1.0 |
+CASE |
+|
+LT |
+1 |
+0 |
+0.5 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ironraven |
+0 |
+10/9/2007 |
+|
+Inexpensive, relatively swift fire support platform. I'd like to see jumps or more speed on this though, even it means pulling a missile rack, but that's a personal preference. It feels more like an 3025-era machine, that got upgraded. Over all, decent design, but nothing that shines.
+Timeline issue on the ERML though. |
+Queek One-Eye |
+0 |
+10/9/2007 |
+|
+I know that this design works OK when facing assault mechs and heavies...but yeah, any thing lighter than that you start having problems (*cough* Springsteen *cough*) |
+Ice Hellion |
+0 |
+10/9/2007 |
+|
+Good armor, good long range firepower for a light fire support design.
+However, it lacks mobility and/or speed (the Valkyrie is 5/8/5 and the Howler is 7/11/0).
+Also, if I remember well the ER Medium Lasers did not exist in 3055.
+A decent light fire support 'Mech but that could come into problems when facing speedy designs. |
+Prince of Darkness |
+0 |
+10/9/2007 |
+|
+Considering it's name, I expected it to carry a slew of PPC's.
+I agree with Doc; it's "alright", but there isn't really anything to make it stand out in a crowd. While 5 LRM 5's can be quite dangerous, especially against 'mechs of similar weight and tonnage...to me, it is still iffy, as it's useage really drops off when the battlemech is pushing over 50 tons. |
+Doc |
+0 |
+10/9/2007 |
+|
+I dunno. Its got the firepower. And decent secondaries. Speed is similar to the Valk, and its got better speed than a Panther. I might forgo the DHS though, since you probably won't be needing them too much. I would prefer something like 6/9, but 5/8 shouldn't be too bad. Overall a decent design. |
+Cowboy |
+3 |
+10/9/2007 |
+|
+it's kinda like a baboon... I kinda like it, but then again, I kinda don't. I have trouble seeing something this small as an effective fire support design, but that may be a problem with me in general, I tend to put smaller mechs as scout units.
+*shrugs* not a personal fav, but the design is sound. Very baboonish though.. maybe you could work that into the fluff or something.. |
+|

@@ -1,0 +1,163 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9016
+WAYBACK CAPTURE: 20071011153127
+FILE: pages/solaris7/s7_design_battlemech_9016.html
+TITLE: Pathfinder PTH-2F
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9016
+MONDAY, SEPTEMBER 17, 2007
+UPDATE: 9/24/2007
+14 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9016]
+|
+Pathfinder PTH-2F |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+20 Tons |
+Designer: |
+Reaper |
+Armory: |
+Industrial Republic Armory |
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE FEBRUARY 3, 3028 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 120 |
+4T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+6 MP |
+Run: |
+9 MP |
+Jump: |
+3 MP |
+Standard Heat Sinks: |
+10  |
+0T |
+|
+4 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+2 |
+2 |
+Head |
+3 |
+9 |
+Center Torso |
+6 |
+5/2 |
+L/R Torso |
+5 |
+2/1 |
+L/R Arm |
+3 |
+2 |
+L/R Leg |
+4 |
+3 |
+|
+Standard |
+Battle Value: |
+987 |
+|
+C-Bill Cost: |
+5,470,032 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Jump Jets |
+RL |
+1 |
+0.5 |
+1 |
+Jump Jets |
+LL |
+1 |
+0.5 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+3 |
+Heat Sink |
+LT |
+3 |
+3 |
+3 |
+Heat Sink |
+RT |
+3 |
+3 |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+1 |
+SRM-2 |
+LT |
+1 |
+1 |
+1 |
+Ammo (SRM-2) 50 |
+LT |
+1 |
+1 |
+|
+Totals |
+|
+13 |
+8.5 |
+|
+Overview: |
+Designed as a standard scout 'Mech, the Pathfinder is also capable of engaging 'Mechs of equal weight or light vehicles. Its primary purpose is operate as part of a vanguard scout lance. |
+Capabilities: |
+Not suited for heavy 'Mech-to-'Mech combat, the PTH-2F's weapons and mobility leave it better suited for its main role of scouting, or a secondary role as a hit-and-run guerilla 'Mech. |
+Configuration / Variants: |
+Only the primary configuration has managed to survive the brutalities of the Succession Wars, although some unofficial custom configurations have been reported to exist. |
+Battle History: |
+Federated Suns Pathfinders fought against the Draconis Combine during the First Succession War, and against the Capellan Confederation in the Second Succession War. Lyran Alliance Pathfinders also fought against the Draconis Combine, and a few even managed to go toe-to-toe with heavier 'Mechs without being destroyed. |
+Deployment: |
+Pathfinders have been found in the TO&E of various Inner Sphere factions, including several mercenary units. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+MechRat |
+0 |
+9/27/2007 |
+9/27/2007 |
+Interesting design. I like that it has punch with the Large Laser, but with the paper-thin armor, any hit with any weapon is likely to take out the 'Mech. Maybe replace the SRM2 with 2 tons armor or 1 ton armor and a Medium Laser?
+The fluff is short but it at least explains the purpose of the 'Mech. |
+|

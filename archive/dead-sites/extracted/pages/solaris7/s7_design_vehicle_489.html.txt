@@ -1,0 +1,141 @@
+SOURCE: http://solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=489
+WAYBACK CAPTURE: 20050214173121
+FILE: pages/solaris7/s7_design_vehicle_489.html
+TITLE: Spada Mk-1
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #489
+FRIDAY, JANUARY 07, 2005
+24 DOWNLOADS
+Spada Mk-1 |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Hover |
+Tonnage: |
+45 Tons |
+Designer: |
+Undertaker |
+Armory: |
+Armored System's Technologies |
+Spada HMV (Heavy Metal Vee) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JUNE 13, 3008 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+|
+|
+BattleTech Vehicle Technical Readout
+VALIDATED
+Type/Model: Spada Mk-1(CRR)
+Tech: Inner Sphere / 3004
+Config: Hovercraft
+Rules: Level 1, Standard design
+Mass: 45 tons
+Power Plant: 170 Generic Fusion
+Cruise Speed: 97.2 km/h
+Maximum Speed: 151.2 km/h
+Armor Type: Simple Armor Plate Standard
+Armament:
+1 Donal Technologies PPC
+2 ChisComp 32 Small Lasers
+1 SkyLight Model 5 Flamer
+Manufacturer: Armored Systems Technologies(Novo Franklin)
+Location: Novo Franklin(Periphery)=
+Communications System: Armored Systems Technologies Multi-12 Comm Sys(Novo Franklin)=
+Targeting & Tracking System: Various
+------------------------------------------------------------------------------
+==Overview:==
+Introduced on 23 May, 3008 the Spada Mk-1, Spada is Italion for sword, was
+Armored System's Technologie's, or AST, first production armored vehicle. The
+Spada Mk-1 was Armored System's Technologie's first attempt to break into the
+armored vehicle market with a design that would be both viable, and
+inexpensive enough to garner almost instant attention from both buyers in the
+Inner-Sphere, and the Preiphery. Designed with speed, maneuverability, long
+range striking power, and an inexpensive price tage in mind the Spada Mk-1 met
+all that had been required.
+==Capabilities:==
+With a cruising speed of 97.2kph and a flank speed of 151.2kph the Spada Mk-1
+makes for an ideal fast flanking vehicle for main amored assault's or as fast,
+hard hitting scout/raider unit's. For world's that can't afford garrison
+forces that are equipped with BattleMechs the Spada Mk-1 offers a fairly well
+armored and armed fast attack vehicle with excellent maneuver characteristics.
+==Battle History:==
+The first true combat test of the Spada Mk-1 came on 20 June, 3011 when a
+nearby 'duke' on Novo Franklin let it be known that he was planning on
+teaching some local 'rebels' a lesson about teaching their 'brat's' knowledge
+that was above their normal station in life. He sent out a battalion's worth
+of infantry which was surprised to find a company of Spada Mk-1's conducting
+maneuver's around the small town. After two of the Spada Mk-1's vaporized
+several enroaching squads of infantry the force withdrew and the 'duke'
+decided that his presence was needed elsewhere. The small town, situated some
+20 klicks from the AST plant, petitioned for protection. The president of AST
+accepted and built a school immediately thereafter as it's first step in
+improving the people's live's. With that AST found itself in possession of an
+almost unlimited supply of unskilled laborers and with teaching a good supply
+of skilled labor as well.
+==Deployment==
+It didn't take too long after the Spada Mk-1's initial introduction for all
+the Periphery power's, and more than a couple of the Inner-Sphere's great
+houses to put in orders. ComStar, the Outworld's Alliance, and the Taurian
+Concordat surprisingly were the one's with the largest order's. Armored
+Systems Technologies were quick to equip their security forces with a sizable
+force of Spada Mk-1's to be used as a fast-action response unit in defense of
+both the factory and AST land holding's on Novo Franklin.
+--------------------------------------------------------
+Type/Model: Spada Mk-1(CRR)
+Mass: 45 tons
+Equipment: Items Mass
+Int. Struct.: 25 pts Standard 0 4.50
+Engine: 170 Fusion 0 6.00
+Shielding & Transmission Equipment: 0 3.00
+Cruise MP: 9
+Flank MP: 14
+Heat Sinks: 15 Single 0 5.00
+Cockpit & Controls: 0 2.50
+Crew: 3 Members 0 .00
+Lift Equipment: 0 4.50
+Turret Equipment: 0 1.00
+Armor Factor: 152 pts Standard 0 9.50
+Internal Armor
+Structure Value
+Front: 5 31
+Left / Right Sides: 5 29/29
+Rear: 5 29
+Turret: 5 34
+Weapons and Equipment Loc Heat Ammo Items Mass
+--------------------------------------------------------
+1 PPC Turret 10 1 7.00
+1 Small Laser Turret 1 1 .50
+1 Small Laser Front 1 1 .50
+1 Flamer Turret 3 1 1.00
+--------------------------------------------------------
+TOTALS: 15 4 45.00
+Items & Tons Left: 10 .00
+Calculated Factors:
+Total Cost: 1,919,000 C-Bills
+Battle Value: 570
+Cost per BV: 3,366.67
+Weapon Value: 475 / 475 (Ratio = .83 / .83)
+Damage Factors: SRDmg = 10; MRDmg = 6; LRDmg = 2
+BattleForce2: MP: 9H, Armor/Structure: 0 / 6
+Damage PB/M/L: 2/1/1, Overheat: 0
+Class: GM; Point Value: 6
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Modok |
+4 |
+1/8/2005 |
+|
+nice level one design , a would have used machine guns instead of the sm lasers and a vehicle flamer instead of a mech version. this would have save you some tonage on heat sinks and would have allowed you to place more MGs and Flamers even withthe ammo consideration.
+But it would have mede it a nice fire trap. |
+|

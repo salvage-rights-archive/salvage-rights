@@ -1,0 +1,85 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2593
+WAYBACK CAPTURE: 20010601000637
+FILE: pages/solaris7/s7_old_weapons_2593.html
+TITLE: Battlemech Mine Thrower
+
+|
+Custom Weaponry |
+Battlemech Mine Thrower |
+BattleMech |
+|
+Father Chaos has come up with a theory; the light mechs on the combat fields usually do their best whenever they close in on an enemy and, by either jumping or fast movement, somehow get directly behind a mech. This means the larger mech will not only be exposed to his or her back armor, but the larger mech will also be very restricted with which weapons can be fired at the enemy. So, Father Chaos has decided to come up with a weapon that can possibly prevent the light mechs from doing this, and named it the Battlemech Mine Thrower. What this is is a large box that is attached to the leg of a battlemech that, when prompted, will fire a series of mines out behind the mech to flood the ground around an enemy. How this works: during the Weapons Phase of a turn, anyone using this weapon announces it, but does not designate a target. Instead, the unit designates a hex on the board that is either to its rear, to its rear left, or its rear right. The mines will then be thrown into that hex. Any unit that is directly in the hex is hit by the mines with a 2d6 roll of 7+. The damage is split into two 5-point clusters, and you use the kicking chart to determine location. Once used, the Battlemech Mine Thrower is useless, as it only has one shot. If the mines are thrown, but no target is struck by them, they remain in the hex until another unit wanders into it and detonates them, which is a roll of 2d6 at 7+. However, all units on the field with active radar will know the location of any of these mine fields. More than one Mine Thrower may be fired in a single Weapons phase.
+|
+|
+Notes:  Can only be placed in the leg
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+- |
+- |
+- |
+|
+|
+Weight: |
+3 |
+|
+Damage: |
+10 |
+Heat: |
+4 |
+|
+Criticals: |
+1 |
+Ammo: |
+1 |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+User R.K. (2)
+5/15/2001 12:06:50 PM |
+Rating 2
+|
+|
+I used to run up against some guys who like the back shot
+stuff. Put an SRM 6 or SRM 2 Infernos fireing rear and they
+will stop. Also quick mechs are fine and can get behind you
+so pair your guys up and use pulse lasers. Light mechs go
+away quickly. But as for throwing mines.. behind me. Sorry
+no way. No retreat, No surrender EH? |
+|
+|
+Thunder
+2/28/2001 1:26:50 PM |
+Rating 3
+|
+|
+It looks good, but I'm not sure about practicle aplications. It would
+probably be better if you just use some rear mounted weapons
+instead of laying a mine field behind you. |
+|
+|
+|
+Overall Rating
+2.5   |

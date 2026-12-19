@@ -1,0 +1,228 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9048
+WAYBACK CAPTURE: 20071014095041
+FILE: pages/solaris7/s7_design_battlemech_9048.html
+TITLE: Felis Domesticus CT-IIC
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9048
+FRIDAY, SEPTEMBER 28, 2007
+14 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9048]
+|
+Felis Domesticus CT-IIC |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Queek One-Eye |
+Armory: |
+Northwind Armour Solutions |
+|
+Faction Availability |
+All Factions |
+Tags |
+quad |
+scout |
+Clan |
+|
+BATTLEROM IMAGE MAY 9, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+CT-IIC Felis Domesticus
+Mass: 35 tons
+Chassis: NAS-401ES
+Power Plant: Clan 315 XL
+Cruising Speed: 97.2 km/h
+Maximum Speed: 151.2 km/h
+Jump Jets: 6x Lexington Ltd. Lifters
+Jump Capacity: 180 meters
+Armor: SAW-C Fero Fiberous
+Armament:
+2x Jurgen LongshotMC
+Manufacturer(s):
+Northwind Armour Solutions
+Strelkovy Armour Works
+Communications System: GRPNTR Groundpainter 5
+Targeting & Tracking System: Cat's Eyes 5
+Overview:
+Well freinds, Old Man Stryker wanted to have an updated
+design of the popular CT-003 Felis Domesticus and heard
+that Strelkovy was looking to add a quad design for thier
+Gvardeyskiy Strelkovy program for their customers that
+live on mountainous worlds. This upgraded design
+replaced the old Jurgen PulsarMs with the new Jurgen
+LongshotMCs purchased by the Old Man himself from
+Clan Diamond Shark, as well as giving the Felis
+Domesticus clantech internal structure and armour
+provided, made expertly by Strelkovy Armour Works, the
+only other manufacturer of the IIC variant of the Felis
+Domesticus. The tonnage freed up by these refinements
+made it so that the IIC would have a better electronics
+suite than the old CT-003 design. There was also tonnage
+free for a design feature requested by some of the
+purchasers of the CT-003 design: Jump Jets. These
+upgrades make it so the CT-IIC design is fast and lethal,
+so back off, Kitty's got some new claws. And the IIC
+variant is only 300,000 c-bills more expensive than the
+original so why don't we upgrade that old CT-003 you
+have to a IIC and call it a deal.
+-Kentaro Yabuki, Draconis Combine Office
+Type: CT-IIC Felis Domesticus
+Technology Base: Clan Custom
+Tonnage: 35
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+Mass |
+Internal Structure: |
+ES |
+|
+|
+2.0 |
+Engine: |
+315 XL |
+|
+|
+11.0 |
+|
+Walking MP: |
+9 |
+|
+Running MP: |
+14 [18] |
+|
+Jumping MP: |
+6 |
+Heat Sinks: |
+10 [20] |
+|
+|
+0.0 |
+Gyro: |
+|
+|
+|
+4.0 |
+Cockpit: |
+|
+|
+|
+3.0 |
+Armor Factor: |
+115 FF |
+|
+|
+6.0 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+11 |
+14 |
+|
+Center Torso (Rear): |
+|
+5 |
+|
+R/L Torso: |
+8 |
+11 |
+|
+R/L Torso (Rear): |
+|
+3 |
+|
+R/L Arm: |
+8 |
+13 |
+|
+R/L Leg: |
+8 |
+13 |
+BV : 1253 Cost : 8089200
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+ER Medium Laser |
+|
+LT |
+1 |
+5 |
+1.0 |
+ER Medium Laser |
+|
+RT |
+1 |
+5 |
+1.0 |
+ECM Suite |
+|
+RT |
+1 |
+0 |
+1.0 |
+Active Probe |
+|
+LT |
+1 |
+0 |
+1.0 |
+Target Acquisition Gear |
+|
+LT |
+1 |
+0 |
+1.0 |
+3 Jump Jet(s) |
+|
+LT |
+3 |
+0 |
+1.5 |
+3 Jump Jet(s) |
+|
+RT |
+3 |
+0 |
+1.5 |
+MASC |
+|
+RT |
+1 |
+0 |
+1.0 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Queek One-Eye |
+0 |
+9/30/2007 |
+|
+By the way this mech is posted in two armouries both of them mine so please do not waste any breath on saying that the person who posted it stole it from one armoury or the other. Other than that, feel free to say anything about the mech. |
+|

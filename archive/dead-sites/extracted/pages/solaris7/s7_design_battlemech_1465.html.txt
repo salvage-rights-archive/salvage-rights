@@ -1,0 +1,441 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1465
+WAYBACK CAPTURE: 20050915064945
+FILE: pages/solaris7/s7_design_battlemech_1465.html
+TITLE: Rager RGR-2E
+
+Rager - RGR-2E : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1465
+SATURDAY, SEPTEMBER 20, 2003
+UPDATE: 12/11/2004
+110 DOWNLOADS
+Rager RGR-2E |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+85 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+BMI (BattleMech Designer) File |
+Faction Availability |
+|
+ComStar |
+Inner Sphere |
+|
+BATTLEROM IMAGE FEBRUARY 2, 3064 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 255 |
+13T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+4.5 |
+16.5 |
+Head |
+3 |
+9 |
+Center Torso |
+27 |
+41/13 |
+L/R Torso |
+18 |
+27/9 |
+L/R Arm |
+14 |
+28 |
+L/R Leg |
+18 |
+36 |
+|
+Standard |
+Battle Value: |
+2042 |
+|
+C-Bill Cost: |
+8,426,010 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+RA |
+3 |
+7 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Gauss Rifle |
+LT |
+7 |
+15 |
+1 |
+Gauss Rifle |
+RT |
+7 |
+15 |
+3 |
+Ammo (Gauss Rifle) 8 |
+LT |
+3 |
+3 |
+3 |
+Ammo (Gauss Rifle) 8 |
+RT |
+3 |
+3 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+40 |
+45 |
+2K |
+Battle Value: |
+1885 |
+|
+C-Bill Cost: |
+8,616,560 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+RA |
+3 |
+7 |
+1 |
+Medium Laser |
+H |
+1 |
+1 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Medium Pulse Laser |
+RA |
+1 |
+2 |
+1 |
+Rotary AC/5 |
+LT |
+6 |
+10 |
+4 |
+Ammo (Rotary AC/5) 20 |
+LT |
+4 |
+4 |
+1 |
+Gauss Rifle |
+RT |
+7 |
+15 |
+3 |
+Ammo (Gauss Rifle) 8 |
+RT |
+3 |
+3 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+29 |
+45 |
+2L |
+Battle Value: |
+1635 |
+|
+C-Bill Cost: |
+8,954,925 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+Medium Pulse Laser |
+RA |
+1 |
+2 |
+2 |
+Medium Pulse Laser |
+LA |
+2 |
+4 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+1 |
+LRM-20 |
+LT |
+5 |
+10 |
+1 |
+LRM-20 |
+RT |
+5 |
+10 |
+1 |
+Artemis IV FCS |
+LT |
+1 |
+1 |
+1 |
+Artemis IV FCS |
+RT |
+1 |
+1 |
+4 |
+Ammo (LRM-20) 6 |
+LT |
+4 |
+4 |
+4 |
+Ammo (LRM-20) 6 |
+RT |
+4 |
+4 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+2 |
+Double Heat Sink |
+RA |
+6 |
+2 |
+|
+Totals |
+|
+37 |
+46 |
+2M |
+Battle Value: |
+1864 |
+|
+C-Bill Cost: |
+8,198,275 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+Medium Pulse Laser |
+LA |
+1 |
+2 |
+1 |
+Gauss Rifle |
+RT |
+7 |
+15 |
+1 |
+MRM-40 |
+LT |
+7 |
+12 |
+2 |
+Ammo (Gauss Rifle) 8 |
+LT |
+2 |
+2 |
+1 |
+Ammo (Gauss Rifle) 8 |
+CT |
+1 |
+1 |
+4 |
+Ammo (MRM-40) 6 |
+RT |
+4 |
+4 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+2 |
+Double Heat Sink |
+RA |
+6 |
+2 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+|
+Totals |
+|
+37 |
+45.5 |
+|
+Overview: |
+As the assault-class production lines in the new Tukayyid factory were finished, the newly assembled Tukayyid Design Office immediately began to design an assault 'Mech, cooperating with ComStar in the process.
+Being the first assault design of Celsius, the team decided
+to wait with the super-heavies and make an 85-tonner, 10
+tons heavier than any previous Celsius-manufactured
+design.
+The weapons profile of the first Rager is heavily inspired by the Devastator. It uses a dual Gauss Rifle setup, in addition to the single arm-mounted ER PPC these weapons allow frightful long-range direct firepower.
+Only one other weapon is mounted on this configuration; the left-arm Medium Laser.
+Featuring poor mobility but good durability, the Rager is a capable defensive assault-class 'Mech, apt at long-range fighting but leaving the close-range fights for its lancemates. |
+Configuration / Variants: |
+Note: 2L has 1t and 5M has 0.5t less armor, thus the overweight in the variant display.
+The 2K has a shorter damage curve, as it replaces one of
+the Gauss-rifles with a RAC/5 and four tons of ammo.
+Along with three MLs and a MPL, the short-range
+capabilities of this 'Mech are much better than with the 2E.
+The third variant, 2L, is an LRM-boat, sporting dual
+Artemis IV-enhanced LRM-20s with four tons of ammo
+each.
+An ER LL supports the two missile racks in long-range
+combat, while 13 double heatsinks sink the waste
+heat.
+Lastly, three MPLs and one ML takes over for the
+LRMs if a target gets within the minimum range.
+This variant is a good alternative for those lacking the
+funds to buy the newer Longbows.
+The 2M is an experimental variant, still in testing. Thanks
+to the cooperation between CE and the Combine in their
+aid to the Outworlds Alliance, Celsius has received a
+number of MRM-launchers. The 2M mounts a large rack,
+capable of firing 40 missiles at once.
+A Gauss Rifle and an ER LL provide a hefty long-range
+punch, while a lone MPL adds to the close-range
+firepower.
+The ammo compartments hold four tons of missiles and
+three tons of slugs, and fourteen double heatsinks work to
+keep the 'Mech cool
+There is also a jump variant of the 2M, the 2N. This
+variant removes the MPL and a DHS to allow for the three
+jumpjets. |
+Deployment: |
+The 2E and 2K varaints have been in constant production
+since the Tukayyid factory's founding in 3064, and roughly
+two companies of Ragers have entered service with
+various ComGuard units on Tukayyid.
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+OdMagnus |
+0 |
+1/4/2004 |
+|
+All the overweight problems of my posted 'Mechs here are explained in the fluff. In this case, it is because the variants have less armor. In other cases, it might be because the variants have less heatsinks than the original variant. |
+Anubis |
+0 |
+1/4/2004 |
+|
+Pretty nice mech man I really like it. But you have (again) some weight problems... easily fixed though |
+Warhawk |
+0 |
+9/20/2003 |
+|
+A little on the slow side, but a nice design. Its nice to see that I'm not the only one who carries a lot of ammo for my Gauss'. |
+|

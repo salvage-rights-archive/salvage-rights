@@ -1,0 +1,221 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=14628
+WAYBACK CAPTURE: 20101127194341
+FILE: pages/solaris7/s7_design_battlemech_14628.html
+TITLE: Intruder CP-4-M
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14628
+TUESDAY, NOVEMBER 23, 2010
+157 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14628 ]
+Intruder CP-4-M
+Level: Custom Level 1 / 3025
+Era [Rules]: Succession Wars [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 90 Tons
+Designer: lucho
+Armory: Ill Will Incorporated
+Intruder SSW (Solaris Skunk Werks) File
+Faction Availability
+Intruder CP-4-M
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3017 |
+Extinct By: |
+Never |
+Chassis: |
+Stormvanger HV-7 Standard |
+Power Plant: |
+Hermes 360 Fusion Engine |
+Cruising Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Valiant Lamellor Standard Armor |
+Armament: |
+1 Kali-Yama Class 10 Autocannon/10 |
+1 Hovertec Six-Pack SRM-6 |
+4 Diverse Optics Type 20 Medium Lasers |
+Manufacturer: |
+Kali-Yama Weapons Industries |
+Primary Factory: |
+Kendall |
+Communications System: |
+Tek BattleCom |
+Targeting and Tracking System: |
+Wasat Aggresor Type 5 |
+Overview
+The sheer viciousness of the Succession Wars ravaged the industrial base of all five nations of the Inner Sphere, but no one felt the economic havoc as keenly as the traders and merchants of the Free Worlds League. Even so, the League stubbornly held firm against its enemies, both internal and external. The cruel revolt of the Captain-General's brother Anton in 3014 compounded matters with the destruction wrought upon several manufacturing centers. Never boasting excess capacity even in the best of times, the shattered facilities directly threatened the military readiness of FWL forces.
+As part of the rebuilding process, the LCCC directed the major battlemech firms to submit bids for a production contract to shore up the assault lances, which had suffered disproportionately during Anton's revolt, to say nothing of the inability of several units to contain the Lyran incursions during that period. The Generals had realized the FLWM's lighter regimental weight had resulted in greater than usual casualties, which was bad news in an age of reduced resources. To their dismay, Irian Battlemechs, Earthwerks, and Corean Enterprises effectively snubbed the licitation by only offering to ramp up production of existing models. Only Kali-Yama Weapons Industries submitted a bid for a new model assault mech.
+Capabilities
+At its core, the new mech is simply an upgrade of an existing design. During the early Succession Wars, Kali-Yama Weapons Industries had obtained much of the intellectual property of the Stormvanger facilities on Caph after that firm's destruction. For the duration of the wars, Kali-Yama had done nothing with the property, as market tendencies always seemed to argue against it. After Anton's revolt, the plans for reconstruction caused many investors to go pale; several suppliers had been destroyed, and many more would see themselves starved of liquidity due to the costs of reestablishing production. Seeing the spiralling costs of development, the engineers decided to call up the old Stormvanger plans. The CP chassis seemed to be the solution, as it required little in the way of retooling at the Kendall plant. In fact, many of the subsystems could be replaced by versions produced onsite, which made the project extremely attractive to the company's boardmembers.
+The engineers at the Kendall site based their redesign of the venerable Cyclops on the experience gained from the recent conflicts. FWLM tactical doctrine places heavy emphasis on maneuver, which has always formed the core of its success against the plodding Lyran regiments. Capellan forces have never been easily manipulated, but the relative weakness of their forces in offensive operations leave them frequently on the defensive when facing League units. Thus the Cyclops, with its massive Hermes engine, was a natural fit for the new redesign. While most value the assault mech only for its sophisticated communication suite, it also boasts a large and versatile warload. Unfortunately, the notoriously thin armor quickly discouraged prolonged combat.
+The new model streamlines the weapon bays, leaving a mix very similar to the popular Battlemaster. The huge Zeus autocannon was replaced with a Kali-Yama class 10 gun; long associated with the Orion heavy mech, the cannon boasts a new munition feed system that resolves the jamming issues, mostly by taking advantage of the roomy old Stormvanger chassis. Replacing the Quad rack is a Hovertec Six-Pack missile rack, moved to the side torso bay to facilitate access during maintenence. In the newly-vacated space just below the gyroscope the team mounted an additional pair of Diverse Optics Type 20 Medium Lasers for extra firepower close in. Two extra heatsinks were added to keep the thermal output under control. More importantly, the chassis received five more tons of armor, all of it the reputable Valiant Lamellor, a level of protection that rivals the Awesome and exceeds the Battlemaster. Later battleROMs would attest to the wisdom of this decision, as the mech frequently found itself at the forefront of enemy attention.
+The electronics package used by the new assault mech was selected as much for its robustness as it was for availability. Unable to guarantee a reliable supply of the venerable Tacticon B-2000 suite, the Kali-Yama team opted for a system that could stand up to the adverse conditions of the modern battlefield. Although it must be purchased from Earthwerks Inc's Keystone manufacturing center, the Tek BattleCom is hardened against most battlefield interference and uses multichannel relays to facilitate forward operations. It is no longer a command mech, but the new mech is better adapted to the harsh battlefields of the thirty-first century. The Tek BattleCom also combines very well with the Wasat Aggresor fire control system; produced onsite for the Orion heavy mech- and more recent versions of the Stalker assault mech- the Wasat Aggresor is able to track both airborne and groundborne targets simultaneously, a valuable trait in light of the rising use of combined arms among Davion and Steiner units. With all of the major systems, with the sole exception of the CommSuite, produced at the Kendall facility, the mech can be fabricated quickly and cheaply. Such economy of scale made the design extremely attractive to the LCCC. Awarded the moniker of Intruder, the mech was promptly approved for field testing in select federal units.
+Battle History
+Initially derided by armchair generals and other pundits from across League space- who, perhaps unsuprisingly hail primarily from the Principality of Regulus- as a lazy copy of the Battlemaster and Orion mechs, the Intruder was heavily politicised from the outset. These naysayers, though, failed to see that the mech was a boon to the battered FWLM. After the devastation of Anton's revolt, the cheaply produced and easily maintained mech greatly shortened the refit cycles of key units, just in time for Hanse Davion's offensive against the Capellans. Operation Dagger was the first large-scale deployment of the Intruder.
+During Operation Dagger, FWL units clashed with the LCAF on several worlds. In every case, the battles bogged down into gruesome brawls. In one case, a lance of Intruders from the Marik Militia engaged a mixed company from the Donegal Guards. The Lyran commandos and Zeus were pushed back as the lighter mechs lacked the armor to sustain the Marik pressure. Such opportunities became less and less common as the war progressed, and League forces were ultimately withdrawn in order to rationalize defensive lines.
+During Hanse Davion's naked aggresion against the Draconis Combine, busosenshi of the Dieron Regulars used the nascent AFFC's unfamiliarity with the design to good effect on Athenry against the Blue Star Irregulars. As the grinding campaign that later became known as the 'materialschlact' among the LCAF high command wore down both sides, the Intruders of the Twelfth Dieron Regulars were at the forefront of the offensive, where their heavy armor kept them in the fight far longer than the Irregulars' Marauders and Crusaders. As the struggle for the world wound down due to utter exhaustion on both sides, all eleven of the Intruders were still functional despite being at the forefront of the heaviest fighting.
+Deployment
+After successful field tests with the Marik Militia were concluded in the last quarter of 3016, the Intruder began full-scale production. Assigned to the Sixth Marik Militia, the upgraded CP further stiffened the lines of the aptly-named Death Watch Brigade. As part of the rebuilding following Anton Marik's revolt, Twelfth Atrean Dragoons received a battalion of Intruders. Despite grumbling from both the Marik Militia and the Free Worlds Guards, Captain-General Janos Marik made a shrewd call in his choice of Julia Langsdorf, who dispersed the assault mech in lance strength to each of the command companies. Another shrewd decision by the Captain-General was the approval for deployment to the Fusiliers of Oriente for their performance in the uprising. The Fifth Brigade used the Intruder to rebuild the third battalion.
+A few years later, the treaty of the Concord of Kapteyn would come to dominate foreign policy. Along with the (partial, in the case of the Capellan border) reduction of hostilities, the Free Worlds League began to loosen controls on exports to the Draconis Combine and the Capellan Confederation. A practical result of this was the sale of a battalion of Intruders to the DCMS in 3023. The Coordinator was impressed with the mech's blend of speed and toughness, and who used it to good effect in a raid against the world of Severn in 3024. The Capellan Confederation was always less than keen on the design, both because it comes from an ancient enemy, but also because of the reliance of the Strategios on the homegrown Vindicator and Cataphract battlemechs.
+In the decades since then, Kali-Yama has continued low-level production of the Intruder. New designs in the wake of the clan invasion and the subsequent economic boom in the FWL have pushed the assault design to the back burner. The darling of many a technical support crew, the mech is a familiar model to mechwarriors all over Marik and Kurita space, even if there are still those who snub it as a cheap Battlemaster knockoff.
+Known Variants
+Prior to the arrival of the children of Kerensky, many of the FWL's manufacturers had begun the process of modernization and reintroduction of advanced technologies. The Intruder, in low-level production for more than three decades by that point, was initially passed over for upgrades. Kali-Yama made the decision to not upgrade the old CP model, preferring instead to market the battlemech unmodified as a cost-effective, low-maintenece choice for bulk purchases. The shock of the clan invasion forced a revision of those plans. Although the mech would still be sold as is, the engineering teams at Kendall designed a refit package for pre-existing units.
+The Kendall team decided to stick to the Intruder's core strengths, namely its durability and its ease of repair. An imperator Code Red LB-10X replaces the Kali-Yama autocannon, while an Extended Range Large Laser occupies the central torso weapon bay. One Medium laser was removed to make room, while the other was moved to mech's head, riding sidecar with the cockpit. Four heatsinks are removed, but the remaining ten are upgraded to double strength freezers. Likewise, the armor is upgraded to a superior ferro-fibrous weave, significantly improving protection without increasing its weight. Finally, the ammo magazines are CASE-packed as an extra safety measure. The full kit was made available in late 3052, with most shipments going out early the next year. Special provisions stemming from the Outreach conference placed special priority on units in Combine space, who received their refit kits at the same time as federal units in the FWL.
+Technology Base: |
+Inner Sphere |
+90.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+8,945,960 C-Bills |
+BV2: |
+1,521 |
+Tech Rating/Era Availability: |
+D/X-E-D |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+9.00 |
+Engine: |
+360 |
+Fusion Engine |
+33.00 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+14 - Single (14 in engine) |
+4.00 |
+Gyro: |
+Standard |
+4.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+240 points - Standard Armor |
+15.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+29 |
+38 |
+Center Torso (rear): |
+|
+9 |
+R/L Torso: |
+19 |
+30 |
+R/L Torso (rear): |
+|
+8 |
+R/L Arm: |
+15 |
+24 |
+R/L Leg: |
+19 |
+30 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Medium Laser |
+RA |
+3 |
+1 |
+1.00 |
+Medium Laser |
+LA |
+3 |
+1 |
+1.00 |
+Autocannon/10 |
+RT |
+3 |
+7 |
+12.00 |
+SRM-6 |
+LT |
+4 |
+2 |
+3.00 |
+2 Medium Lasers |
+CT |
+6 |
+2 |
+2.00 |
+@AC/10 (20) |
+RT |
+-- |
+2 |
+2.00 |
+@SRM-6 (15) |
+LT |
+-- |
+1 |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 8 |
+Points: 15 |
+4 |
+4 |
+4 |
+0 |
+0 |
+4 |
+1 |
+Structure: 7 |
+|
+Special Abilities: SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+11/26/2010
+4   TechWarrior
+One of the best Mech's of this time period I have seen in a while. Fluff was great (of course being House Marik is a Plus.)
+11/24/2010
+jadedtoxicpixie
+*Excellent* fluff, and a nicely set up SSW era assault. Might be a bit over powered engine wise & a bit undergunned in turn, but then that's all part of the parcel :)
+11/23/2010
+Ice Hellion
+Nice job.
+11/23/2010
+5   Warhawk
+Very nicely fluffed 'Mech. The Clan upgrade is also nicely done as well with a clean upgrade that doesn't reduce the combat capability like the S-Hawk's unfortunate upgrade.
+Well done.
+Design Updated on 11/23/2010 6:12:12 AM
+Design Updated on 11/23/2010 6:02:12 AM

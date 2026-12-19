@@ -1,0 +1,136 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2066
+WAYBACK CAPTURE: 20010531234935
+FILE: pages/solaris7/s7_old_weapons_2066.html
+TITLE: 'Mech shield
+
+|
+Custom Weaponry |
+'Mech shield |
+BattleMech |
+|
+This shield is the final product of an idea formed by Mechwarrior Symon. He got the idea when he saw an Innersphere battlemech use a sword for the first time. He went to the scientists of the cast and had them produce a working modle of a large shield. The shield uses a super dense ferro-weave that is denser than heavy ferro armor. Far too heavy to mount normally, the shield breathed new life into it. The shield may only be placed in an arm and the hand actuator is removed. The weight of the shield is determined by how much armor is used (for simplisities sake, I have deemed to use the modifiers for standard armor). For every 16 points of armor, add one ton and one critical slot. May only be placed in 1-ton increments. The advantage to the shield is that it can absorb certain types of attacks. If a physical weapon is used, the defending player with a shield may attempt to roll against his/her own piloting skill with a +4 modifier to deflect the blow. If successful, the physical weapon deals half of its normal damage to the shield and the remaining damage is deflected. The shield can also deflect direct fire weapons (only autocannons, machine guns, and gauss rifles may be blocked in this manner). If the weapon is fired at the defending 'mech with a shield, the range at which the weapon was fired from determins the modifier, which must then be roled against the defending mechwarriors piloting skill. Note that this attack must be anticipated and declared in advance to the attack (defending mechwarrior declares to defend him/her self from an attack from a specific 'mech). If the weapon was fired from long range, the modifier is +2. If the weapon is fired from medium range, the modifier is +3, and if the weapon is fired from short range, the modifier is +4. If the block is successful, the shield takes the full damage. If it was not successful, roll normally on the to hit table. If the shield recieves a critical hit, rerout the internal damage from that attack (if any) to the shield and multiply it by 2.
+|
+|
+Notes:  * : takes up 1 ton and 1 critical per 16 points.
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+- |
+- |
+- |
+|
+|
+Weight: |
+* |
+|
+Damage: |
+0 |
+Heat: |
+0 |
+|
+Criticals: |
+* |
+Ammo: |
+0 |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+Symon
+5/10/2001 11:58:09 AM |
+|
+|
+This is to clear up some confusion about the shield. Yes,
+you may mount weapons in an arm with a shield, but they are
+mounted under the shield to give added protection. You may
+not mount physical weapons in an arm that has a
+shield.
+The weight is determind by choice because the shield has
+it's own Armor Rating. These points are determined by the
+weight of the armor in the shield. Using 'mech weight to
+determin this would give an unfair advantage to
+heavier 'mechs.
+The size of the shield is directly proportionate to the
+size of the battlemech. If the shield were held at waist
+level (where the center of the shield is at waist level),
+the shield would cover down below the knee joints and up to
+the center torso, not covering the head. Although this is
+rather large, it is posible to make them smaller. But, by
+doing this, you reduce the benefit of the shield.
+Remember, the lower arm actuator in the arm with the shield
+IS covered. |
+|
+|
+Grayson
+4/17/2001 11:05:19 AM |
+Rating 5
+|
+|
+excellent concept onje question though what about
+mounting weaponry in same arm as the shield? well alright
+another one actually a suggestion... why not make it
+weigh like the swords and hatchets? determined by mech
+tonnage? |
+|
+|
+User R.K. (2)
+3/6/2001 11:02:23 AM |
+Rating 4
+|
+|
+I like it but how big is it? Does it cover the legs to or
+what. Good idea though. |
+|
+|
+Low Life
+10/13/2000 11:47:14 AM |
+Rating 4
+|
+|
+This seems very usefull, espcially for the hevier mechs.
+This would be useful when you see that pesky 50 tonner with
+triple strenght myomer and a mace. |
+|
+|
+Alucard
+10/5/2000 12:54:57 PM |
+Rating 3
+|
+|
+Well thought of, very cool idea, system could use a little
+work though. |
+|
+|
+J-doomferret-dragon
+8/21/2000 9:17:04 AM |
+Rating 4
+|
+|
+Cool. But a little too heavy. Still, a 'mech with a
+sheild might be nice. |
+|
+|
+|
+Overall Rating
+4   |

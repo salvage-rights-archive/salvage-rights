@@ -1,0 +1,91 @@
+SOURCE: http://www.solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18795
+WAYBACK CAPTURE: 20140113080216
+FILE: pages/solaris7/s7_design_battlemech_18795.html
+TITLE: Hollander 2C
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18795
+FRIDAY, JANUARY 10, 2014
+60 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18795 ]
+Hollander 2C
+Level: Custom Level 1 / 3085
+Era [Rules]: All Eras (non-canon) [Experimental Tech]
+Technology: Clan  Biped
+Tonnage: 35 Tons
+Designer: boomboom517
+Armory: Clan Vengeful Wolverine
+Faction Availability
+Hollander 2C 1
+Mass: 35 tons
+Tech Base: Clan
+Chassis Config: Biped
+Rules Level: Experimental Tech
+Era: All Eras (non-canon)
+Tech Rating/Era Availability: F/X-X-F-A
+Production Year: 0
+Cost: 2,891,610 C-Bills
+Battle Value: 1,077
+Chassis: Unknown Endo-Steel
+Power Plant: Unknown 175 Fusion Engine
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Unknown Ferro-Fibrous
+Armament:
+1  Gauss Rifle
+2  Small Pulse Lasers
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel                    58 points                2.00
+Internal Locations: 1 CT, 5 LA, 1 LL
+Engine:             Fusion Engine                175                       7.00
+Walking MP: 5
+Running MP: 8
+Jumping MP: 0
+Heat Sinks:         Single Heat Sink             10                        0.00
+Heat Sink Locations: 1 HD, 1 LL, 1 RL
+Gyro:               Standard                                               2.00
+Cockpit:            Standard                                               3.00
+Actuators:      L: SH+UA+LA+H    R: SH+UA+LA+H
+Armor:              Ferro-Fibrous                AV -  86                  4.50
+Armor Locations: 1 CT, 5 RA, 1 RL
+CASE Locations: LT                                                     0.00
+CASE II Locations: 1 LT                                                0.50
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     11           12
+Center Torso (rear)                  3
+L/R Torso     8            10
+L/R Torso (rear)                  3
+L/R Arm     6            8
+L/R Leg     8            10
+================================================================================
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+2 Small Pulse Lasers                         RT        4         2         2.00
+Gauss Rifle                                  LT        1         6        12.00
+@Gauss Rifle (16)                            LT        -         2         2.00
+Free Critical Slots: 19
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      3    Points: 11
+5          2       3       2       0      1     0   Structure:  3
+Special Abilities: CASEII, CASE, SRCH, ES, SEAL, SOA
+Fluff to come. Constructed with stolen plans
+User Reviews
+1/10/2014
+Donteras
+I've always thought the Hollander would be good for pack tactics. Of course, the Pack Hunter seems like it would be better for that job.
+1/10/2014
+boomboom517
+Why does anyone build a hollander?
+1/10/2014
+Ice Hellion
+Stolen plans? Why waste precious ressources on such a 'Mech?
+And I am not that impressed by the upgrade to Clan tech.

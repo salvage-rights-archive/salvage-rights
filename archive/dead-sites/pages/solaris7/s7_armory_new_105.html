@@ -1,0 +1,327 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=500");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=500");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<HTML>
+<HEAD>
+<TITLE>Solaris7 : Reborn Swift Intruders Armory</TITLE>
+</HEAD>
+
+
+<meta NAME="description" CONTENT="Solaris7, The Gaming World: Information for Classic Battletech Communities">
+<meta NAME="keywords" CONTENT="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,clan,clans,federation,commonwealth,suns,
+lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,
+periphery,inner,sphere,merc,mercs,mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,myomer,castle,brian,fortress,cache,
+combat,first,lord,,timeline,exodus,breakthrough,consolidation,age,war,imperium,reunification,good,years,crisis,civil,succession,general,aleksandr,terra,
+precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,romano,duke,prince,hanse,victor,tukayyid,sun,tzu,possession,warlord,
+takashi,theodore,wardens,crusaders,dragoons,sharilar,mori,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game">
+<meta NAME="author" CONTENT="George 'Skyhigh' Blouin">
+<link REL="stylesheet" TYPE="text/css" HREF="/Includes/Solaris7.css">
+<script language="JavaScript">
+<!--
+/*HM_Loader.js
+* by Peter Belesis. v4.1 010821
+* Copyright (c) 2001 Peter Belesis. All Rights Reserved.
+*/
+
+   HM_DOM = (document.getElementById) ? true : false;
+   HM_NS4 = (document.layers) ? true : false;
+    HM_IE = (document.all) ? true : false;
+   HM_IE4 = HM_IE && !HM_DOM;
+   HM_Mac = (navigator.appVersion.indexOf("Mac") != -1);
+  HM_IE4M = HM_IE4 && HM_Mac;
+
+//4.1
+ HM_Opera = (navigator.userAgent.indexOf("Opera")!=-1);
+ HM_Konqueror = (navigator.userAgent.indexOf("Konqueror")!=-1);
+
+HM_IsMenu = !HM_Opera && !HM_Konqueror && !HM_IE4M && (HM_DOM || HM_NS4 || HM_IE4);
+
+HM_BrowserString = HM_NS4 ? "NS4" : HM_DOM ? "DOM" : "IE4";
+
+
+if(window.event + "" == "undefined") event = null;
+function HM_f_PopUp(){return false};
+function HM_f_PopDown(){return false};
+popUp = HM_f_PopUp;
+popDown = HM_f_PopDown;
+
+
+HM_GL_MenuWidth          = 200;
+HM_GL_FontFamily         = "Trebuchet MS,Arial";
+HM_GL_FontSize           = 10;
+HM_GL_FontBold           = false;
+HM_GL_FontItalic         = false;
+HM_GL_FontColor          = "#FFFFFF";
+HM_GL_FontColorOver      = "#000000";
+HM_GL_BGColor            = "#444444";
+HM_GL_BGColorOver        = "#D98200";
+HM_GL_ItemPadding        = 2;
+
+HM_GL_BorderWidth        = 1;
+HM_GL_BorderColor        = "#444444";
+HM_GL_BorderStyle        = "solid"; //"inset";
+HM_GL_SeparatorSize      = 1;
+HM_GL_SeparatorColor     = "#666666";
+
+HM_GL_ImageSrc = "/images/HM_Menus/HM_More_black_right.gif";
+HM_GL_ImageSrcLeft = "/images/HM_Menus/HM_More_black_left.gif";
+
+HM_GL_ImageSrcOver = "/images/HM_Menus/HM_More_white_right.gif";
+HM_GL_ImageSrcLeftOver = "/images/HM_Menus/HM_More_white_left.gif";
+
+HM_GL_ImageSize          = 5;
+HM_GL_ImageHorizSpace    = 5;
+HM_GL_ImageVertSpace     = 5;
+
+HM_GL_KeepHilite         = false;
+HM_GL_ClickStart         = true;
+HM_GL_ClickKill          = 0;
+HM_GL_ChildOverlap       = 0;
+HM_GL_ChildOffset        = 0;
+HM_GL_ChildPerCentOver   = null;
+HM_GL_TopSecondsVisible  = .2;
+HM_GL_ChildSecondsVisible = .2;
+HM_GL_StatusDisplayBuild = 0;
+HM_GL_StatusDisplayLink  = 1;
+HM_GL_UponDisplay        = null;
+HM_GL_UponHide           = null;
+
+//HM_GL_RightToLeft      = true;
+HM_GL_CreateTopOnly      = HM_NS4 ? true : false;
+HM_GL_ShowLinkCursor     = true;
+
+// the following function is included to illustrate the improved JS expression handling of
+// the left_position and top_position parameters
+// you may delete if you have no use for it
+
+function HM_f_CenterMenu(topmenuid) {
+	var MinimumPixelLeft = 0;
+	var TheMenu = HM_DOM ? document.getElementById(topmenuid) : HM_IE4 ? document.all(topmenuid) : eval("window." + topmenuid);
+	var TheMenuWidth = HM_DOM ? parseInt(TheMenu.style.width) : HM_IE4 ? TheMenu.style.pixelWidth : TheMenu.clip.width;
+	var TheWindowWidth = HM_IE ? document.body.clientWidth : window.innerWidth;
+	//return Math.max(parseInt((TheWindowWidth-TheMenuWidth) / 2),MinimumPixelLeft);
+	return Math.max(parseInt((TheWindowWidth/2-375) + 128),MinimumPixelLeft);
+}
+
+if(HM_IsMenu) {
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='../../../includes/HM_Arrays.js' TYPE='text/javascript'><\/SCR" + "IPT>");
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='../../../includes/HM_Script"+ HM_BrowserString +".js' TYPE='text/javascript'><\/SCR" + "IPT>");
+}
+
+//-->
+</script>
+<body bgcolor="#808080" leftmargin="0" topmargin="0">
+<table border="0" cellpadding="2" cellspacing="0" width="100%">
+  <tr>
+    <td valign="top" width="150">
+      <table border="0" cellpadding="0" cellspacing="0">
+        <tr>
+          <td valign="top" colspan="2" align="center"><a HREF="/"><img border="0" src="/images/Website/S7_Logo20.jpg" width="152" height="152" BORDER="0"></a></td>
+        </tr>
+        <tr>
+          <td valign="top" width="150" align="center">
+			<br>
+			<a HREF onMouseOver="HM_f_PopUp('elMenu1',event)" onMouseOut="HM_f_PopDown('elMenu1')" onClick="return false">
+			<img border="0" src="/images/Website/btn_Access.jpg" width="145" height="27"></a><br>
+            <a HREF onMouseOver="HM_f_PopUp('elMenu4',event)" onMouseOut="HM_f_PopDown('elMenu4')" onClick="return false">
+            <img border="0" src="/images/Website/btn_Messaging.jpg" width="145" height="27"></a><br>
+            <a HREF onMouseOver="HM_f_PopUp('elMenu6',event)" onMouseOut="HM_f_PopDown('elMenu6')" onClick="return false">
+            <img border="0" src="/images/Website/btn_Armory.jpg" width="145" height="27"></a><br>
+            <a HREF onMouseOver="HM_f_PopUp('elMenu5',event)" onMouseOut="HM_f_PopDown('elMenu5')" onClick="return false">
+            <img border="0" src="/images/Website/btn_TRO.jpg" width="145" height="27"></a><br>
+            <a HREF onMouseOver="HM_f_PopUp('elMenu2',event)" onMouseOut="HM_f_PopDown('elMenu2')" onClick="return false">
+            <img border="0" src="/images/Website/btn_Fiction.jpg" width="145" height="27"></a><br>
+            <a HREF="/Planets/PlanetList.asp"><img border="0" src="/images/Website/btn_Planet.jpg" width="145" height="27"></a><br>
+            <a HREF onMouseOver="HM_f_PopUp('elMenu3',event)" onMouseOut="HM_f_PopDown('elMenu3')" onClick="return false">
+            <img border="0" src="/images/Website/btn_Links.jpg" width="145" height="27"></a><br>
+            <a HREF="/Gallery/ImageList.asp">
+            <img border="0" src="/images/Website/btn_Image.jpg" width="145" height="27"></a><br>
+			<a HREF="/Files/Downloads/">
+            <img border="0" src="/images/Website/btn_Download.jpg" width="145" height="27"></a><br>
+			<a HREF="/NewAdditions.asp">
+            <img border="0" src="/images/Website/btn_NewAdditions.jpg" width="145" height="27"></a><br>
+            <a HREF="/Projects/ProjectList.asp">
+            <img border="0" src="/images/Website/btn_PRojects.jpg" width="145" height="27"></a><br>
+			<br>
+			
+			<br>
+			<a HREF="http://www.battlecorps.com" TARGET="_new"><img SRC="/images/Website/BattleCorps_Weblink.gif" BORDER="0"></a>
+			<br>
+            
+          </td>
+        </tr>
+      </table>
+    </td>
+    <td VALIGN="TOP">
+    <img SRC="/images/Website/Topper.jpg" HEIGHT="30" WIDTH="620">
+    
+    <a NAME="TopOfPage"></a><br>
+<TABLE WIDTH=630 BORDER=0 CELLPADDING=0 CELLSPACING=0>
+  <TR>
+    <TD ALIGN="CENTER"><IMG SRC="http://angelfire.com/scifi/lordcrazymike/aaskull.gif" BORDER=0></TD>
+  </TR>
+</TABLE>
+
+<br>
+<table border="0" cellpadding="2" cellspacing="1" bgcolor="#000000" width=620>
+
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="Header">Swift Intruders</TD>
+  </TR>
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="ColumnHeader">
+    <TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0 WIDTH=100%>
+      <TR>
+        <TD>
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Company President: </TD>
+		    <TD CLASS="ColumnHeader"><A HREF="/Members/MemberProfile.asp?ID=245">Narciuss</A></TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Planetary Location: </TD>
+		    <TD CLASS="ColumnHeader"><A CLASS="NewsLink" HREF="../Planets/PlanetInfo.asp?ID=439">Circinus</A></TD>
+		  </TR>
+		</TABLE></TD>
+		<TD VALIGN="TOP" WIDTH=50% ALIGN="RIGHT">
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Date Founded: </TD>
+		    <TD CLASS="ColumnHeader">1/2/2003</TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Last Update: </TD>
+		    <TD CLASS="ColumnHeader">2/8/2003</TD>
+		  </TR>
+		</TABLE></TD>
+	  </TR>
+	</TABLE></TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=2>
+    We are building a Jumpship, we are building it bigger
+We are widening the corridors and adding more lanes
+We are building a Battlemech - a limited edition
+We are now accepting callers for these Double Heat Sinks
+To resist it is useless, it is useless to resist it
+Our cigarettes are burning, but they never seem to ash
+We are arming our Madcat, we are living comfort eagle
+You can meet us at our jump point but you better come with cash
+
+Now, our hat is on backwards, we can show you our tattoos
+we are in the merc business, we are calling you dude
+
+Now, today is tomorrow, and tomorrow today
+And yesterday is weaving in and out
+And the fluffy white lines that the Missile leaves behind
+Are drifting right in front of the waning of the moon
+We arehandling the money, We are crushing the fools
+we know about your party, and We're calling you dude
+
+Yeah, do you believe in the one big sign?
+The double-wide shine on the boot heels of your prime
+Doesn't matter if you're a warrior, doesn't matter if you're fat
+You can dress up like a Clanner in your onion head hat
+
+We are building an Omnimech, we are making a brand
+We're the only ones to turn to when your castles turn to sand
+Take a bite of this apple Mr. Inner Sphere Events
+Take a walk through the jungle of Battle Armor shanties and tents
+
+Some people Drink PPCs, some people drink Coke
+The wacky morning DJ says the Inner Sphere's a joke
+He says, "now do you believe in the one big song?"
+He's now accepting callers who would like to sing along
+He says, "do you believe in the one true edge?"
+By fastening your safetybelts and stepping towards the ledge
+
+We wil take al your money, We'll be taking the food
+we are not accepting callers, please stop calling us dude
+
+Do you believe in the one big sign?
+The double-wide shine on the boot heels of your prime
+There's no need to ask directions if you ever lose your mind
+We're behind you, we're behind you, and let us please remind you
+We can send a Lance to find you if you ever lose your way
+
+We are building a religion we are building it bigger
+We are building a religion - a limited edition
+We are now accepting callers for these beautiful Double Heatsinks
+
+<p><i><font color="red">YEEHAA! Everything is Broken!</font></i>-Lord Crazy Mike's Last Words<p>
+<marquee><a href="http://www.angelfire.com/scifi/lordcrazymike">http://www.angelfire.com/scifi/lordcrazymike: VISIT US!!! CAUSE OUR DEAD LEADER SEZ SO!!!</a></marquee></TD>
+  </TR>
+</TABLE>
+<BR>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" bgcolor="#000000" width=620>
+
+  <TR>
+    <TD COLSPAN=6 CLASS="Header">BattleMech</TD>
+  </TR>
+
+  <TR>
+    <TD CLASS="ColumnHeader">BattleMech Name</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Tonnage</TD>
+    <TD CLASS="ColumnHeader">Technology</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Level</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">TRO</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rvw</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=129')">
+    Darth-001</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>50</TD>
+    <TD NOWRAP>Clan</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=223')">
+    Iguana-PO-9</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>35</TD>
+    <TD NOWRAP>Clan</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+</table>

@@ -1,0 +1,130 @@
+SOURCE: http://solaris7.com:80/TRO/Aerospace/FighterInfo.asp?ID=262
+WAYBACK CAPTURE: 20050214173248
+FILE: pages/solaris7/s7_design_fighter_262.html
+TITLE: Nachtjager Strike-Fighter 1st
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #262
+SUNDAY, JANUARY 09, 2005
+42 DOWNLOADS
+Nachtjager Strike-Fighter 1st |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere Aerospace |
+Tonnage: |
+100 Tons |
+Designer: |
+Undertaker |
+Armory: |
+Portland Aerospace Research Technologies Inc. |
+Nachtjager Strike-Fighter HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE FEBRUARY 3, 3005 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Nachtjager Strike-Fighter(CRR)
+Tech: Inner Sphere / 3005
+Vessel Type: Aerospace Fighter
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 100 tons
+Power Plant: 300 Fusion
+Safe Thrust: 5
+Maximum Thrust: 8
+Armor Type: Standard
+Armament:
+6 Large Laser
+2 Medium Laser
+------------------------------------------------------------------------------
+==Overview:==
+-11 November, 3002: PART Inc. receives first contract from ComStar for a heavy
+strike-Fighter. Research and developement begin on the 100-ton
+Nachtjäger(German for Night Hunter) Strike-Fighter.
+-6 March, 3005: Prototype 100-ton Nachtjager Strike-Fighter makes first
+flight.
+-8 September, 3005: Having worked out various structural and flight
+characteristic's problems the Nachtjager Strike-Fighter is approved for
+production.
+-Though some fighters in the same weight class carried more weapons few had
+the ability to fire them all at once, consistently, without fear of
+overheating. 27 double heat-sinks keep the Nachtjager Strike-Fighter running
+cool, even at peak operating levels. The Nachtjager Strike-Fighter was
+designed using the Shilone as a model to work off of. ComStar had wanted a
+fighter that not only could replace some of their older fighter design's.
+ComStar wanted a fighter that carried heavier firepower and armor protection,
+but didn't want a fighter with an astronomical price tag. PART Inc. delivered
+what was asked for in the 100-ton Nachtjager Strike-Fighter.
+==Capabilities:==
+-The 100-ton Nachtjager Strike-Fighter is well equipped for a multitude of
+mission profiles from standard interceptor dutie's to strike missions against
+hardened targets. No less than six large laser's make up the Nachtjager's
+forward firing firepower with two medium laser's protecting the craft's aft
+quarter. With it's weapon's loadout, coupled with 19-tons of armor and 10-tons
+of fuel the Nachtjager Strike-Fighter can both absorb a lot of damage while
+inflicting it as well.
+-One final note of interest is the fact that the Nachtjager Strike-Fighter's
+wing's fold allowing for compact stowage aboard dropships. This allows for the
+possible carrying of more spare parts and equipment as well.
+==Deployment==
+Initially the Nachtjager Strike-Fighter was only sold to Com Guard force's,
+but in 3030 the ban on non-ComStar approved customer's was lifted and the
+Nachtjager Strike-Fighter began to appear in regular House units and a number
+of mercenary command's as well.
+------------------------------------------------------------------------------
+Class/Model/Name: Nachtjager Strike-Fighter(CRR)
+Mass: 100 tons
+Equipment: Mass
+Power Plant: 300 Fusion 19.00
+Thrust: Safe Thrust: 5
+Maximum Thrust: 8
+Structural Integrity: 10 .00
+Total Heat Sinks: 27 Double 17.00
+Fuel: 10.00
+Cockpit & Attitude Thrusters: 3.00
+Armor Type: Standard (304 total armor pts) 19.00
+Standard Scale Armor Pts
+Location: L / R
+Nose: 85
+Left/Right Wings: 73/73
+Aft: 73
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+2 Large Laser Nose 8 8 -- -- 16 10.00
+2 Large Laser RW 8 8 -- -- 16 10.00
+2 Large Laser LW 8 8 -- -- 16 10.00
+2 Medium Laser Aft 5 -- -- -- 6 2.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 54 100.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 6,015,000 C-Bills
+Battle Value: 2,042
+Cost per BV: 2,945.64
+Weapon Value: 2,598 (Ratio = 1.27)
+Damage Factors: SRV = 53; MRV = 35; LRV = 0; ERV = 0
+BattleForce2: MP: 5, Armor/Structure: 8 / 0
+Damage PB/M/L: 5/5/-, Overheat: 0
+Class: FH; Point Value: 20
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Knightmare |
+0 |
+1/10/2005 |
+|
+A heavier, slightly meaner version of the famed Transgressor.
+Well done. |
+|

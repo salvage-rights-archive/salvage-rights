@@ -1,0 +1,391 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8297
+WAYBACK CAPTURE: 20090105090034
+FILE: pages/solaris7/s7_design_battlemech_8297.html
+TITLE: Lamia LMA-3
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8297
+MONDAY, APRIL 16, 2007
+487 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=8297 ]
+Lamia LMA-3
+Level: Custom Level 1 / 2750
+Technology: Inner Sphere  Biped
+Tonnage: 35 Tons
+Designer: Kit
+Armory: Kit's Nuts and Bolts Armory
+Lamia HMP (Heavy Metal Pro) File
+Faction Availability
+BattleMech Technical Readout
+Type/Model: |
+Lamia LMA-3 |
+Tech: |
+Inner Sphere / 2750 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 1, Standard design |
+|
+|
+Mass: |
+35 tons |
+Chassis: |
+Kallon Light Type Standard |
+Power Plant: |
+210 GTEM Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Livingston Ceramics Standard |
+Armament:
+4 Omicron 3000 Medium Lasers
+6 Magna Mk I Small Lasers
+Manufacturer:    Kendall Solutions, Inc.
+Location:    Kendall
+Communications System:    Irian E.A.R.
+Targeting & Tracking System: Wasat Aggressor
+Overview:
+Behold, I show you a mystery; we shall not all sleep, but we shall all be changed, in a moment, in the twinkling of an eye...
+~Corinthians
+-----   * * * Begin Transcript Log * * * -----
+"Jodie!   Hey Jodie, where the heck are you?"
+"Were the 'ell else would I be, Tom?   Working on the damn hangar queen.   That blasted arm actuator is sticking again!   I swear to god, sometimes I wish they would throw the garrison some more money so we could actually buy new parts for them rather than just patching up the broken 'uns."
+"Never mind that right now, I got news..."
+"You always do."
+Tom pulled out a crumpled piece of paper from his pocket and started to smooth it back out, getting some of the grease from his hands all over it in the process.   "Says here that the Star League is accepting prototypes for their next-gen light 'Mech."
+"That's really great.   Maybe the new trash will break less often than the current trash.   Sometimes I wish that the big producers..."
+"You arn't listening!" Tom said, and then went back to reading, "Contrary to established policy the SLDF will be accepting designs from any company that is willing to accept the challenge..."
+"And as with most offers like this all the little guys will be buried by the sheer amount of money the Big Five can throw at a single design," Jodie scoffed.
+Tom glared at his long time partner good and hard before continuing.   "In order to keep the playing field level for all participants several guide lines have been established:
+1) A cap has been set on how much any design can spend in R&D costs, and any participants that lack the funds to develop a new design will have the cost paid for by the Star League.
+2) For initial trials no prototype may make use of controlled Star League technology.   Designs which are then proven to be capable will be permitted a second design phase where they may be outfitted with more advanced tech, provided by the SLDF.
+3) Only designs that are submitted directly to Mike Bolleros and Steve Brierson of the Star League Quartermaster Command, without passing through an intervening third party, shall be accepted for consideration."
+Jodie laughed; a rich rolling sound.   "The Big Five are gonna have kittens," he said, and gave his side a hard smack, "Hell, they are gonna make sure the House Lords have kittens too."
+"I knew you would like that," Tom said, "That's why I entered us this morning."
+Jodie stopped laughing suddenly, and begun to sputter angrily.   "For... gah!   My... Damn it Tom, don't you work me hard enough as is?   For the love of The Almighty, Tom, this Wasp ain't gonna fix itself!"
+"Jodie listen..."
+"And after that I need to fix up several Flea s as well..."
+"Jodie!"
+"AND THEN I need to get to work on a whole pile of broken Urbies, Tom!   What the..."
+"JODIE!   For the love of God, SHUT UP!"
+Jodie snapped his mouth shut and glared at his boss.   "I have that worked out.   I called up the Jones' earlier today and they will take our work load for us, and lend us their son to help.   I want you two to come up with a base design, then show it to me so I can tell you why it sucks and make you start over.   Understand?"
+"Tom," Jodie said, trying to calm down, "You don't understand.   This don't matter one wit.   The Big Five have people that been doing this their whole lives!"
+"And how many of them have actually seen a 'Mech in action, Jodie?   How many of them have the same feel for a 'Mech's movement systems that you do?   Or the eye for what weapons are worth a spit, like me?   How many of them could do what we do here every day, with better materials and five times the budget?"
+Jodie considered for a moment, and then smiled.   "Not a god damned one."
+"Damn straight."
+-----   * * * End Transcript Log * * * -----
+Kendall Solutions, Inc. is a small 'Mech repair bay located on the planet of Kendall.   It mostly serviced the BattleMechs of the local garrison.   The firm was owned by Tom Irion who, although lacking an official education in 'Mech design, had grown up helping his father in the shop by working on 'Mech weapon systems.   His partner Jodie McGranger was also self taught, and had gained a firm understanding of 'Mech myomer, actuator, and gyro systems.
+When the Star League announced that they would be accepting bids from every corner of the Inner Sphere around the 2750's, it sent a shockwave through the BattleMech industry.   Suddenly the Big Five would be unable to protect their interests using their usual tactics of bribery, coercion, and political connections.   Now the oligopoly would find itself subjected to the same fierce competition usually reserved to smaller businesses, and against many competitors that had much less to lose.
+It was early in this charged atmosphere that Kendall Solutions, Inc. announced that they would be making a bid in order to "show those filthy pigs how to do things right for a change."   They teamed up with another local 'Mech shop, borrowing Jimmy Jones who specialized in BattleMech power distribution systems.
+Due to the lack of simulators of any sort, the team resorted to live fire combat trials to prove their design and continually refined their techniques with each successive generation of the 'Mech.   Eventually they came up with something they felt could show off what the little guys could do.   They named the fruits of their labor the Lamia BattleMech after a child eating monster from Greek mythology.
+Capabilities:
+-----   * * * Begin Transcript Log * * * -----
+"Jodie, Jimmy, what the hell are you two thinking?   I mean, I know your first try is gonna be a bit shaky... but... this is worse trash."
+"What are you talking about?   We have everything in it!   Jump Jets, armor, lots of heat sinks for cooling," Jimmy said.
+"That's the problem, you knuckle head; with the tools we got trying to be good at everything will just make us suck at everything," Tom said, "I mean, what the hell are these for?"
+"They're jump jets," Jodie answered, "I'm sure you remember they are for jumping."
+"And how is a 90 meter jump distance going to help this thing?   I suppose it would be a good way to run hot, but that ain't exactly my idea of 'good' if you catch my drift.   Take 'em off."
+"Then how is this thing supposed to stay alive?   Without the jump jets it has extremely hampered maneuverability," Jimmy said, scratching his head.
+"Cuz you have too small of an engine on it.   Where did you even find a 175 Fusion?   Those are for 25 tonners, much too small for our needs.   Get rid of that crap and put in a nice, reliable, GTEM 210.   Give us some speed, we can add in jump jet ports after we pass the preliminaries."
+"That means we won't have enough space for secondary weapons, Tom," Jodie said.
+"Wrong, means we won't have room for that BFG you want me to put in there.   That is fine; I have a plan for that."
+"BFG?" asked Jimmy.
+"Big [expletive deleted] gun."
+-----   * * * End Transcript Log * * * -----
+The Lamia earned its name when Jodie McGranger commented early in the project that the new design looked ugly enough that a child would worry about being eaten.   Everyone agreed, and so the BattleMech was named after a mythical child eating monster.   Ultimately the Lamia evolved into a streamlined and capable BattleMech, following the mantra of "durability, durability, durability" that both Jodie McGranger and Tom Irion had adopted during their time repairing garrison equipment.
+Central to the Lamia 's capabilities is the 210 GTEM Fusion reactor that pushes the 35 ton chassis to just under 100 km/h.   Although this is only considered average for a light 'Mech, Kendall Solutions, Inc. doubted that they had the materials capable of producing something faster.   They found that each time they attempted to make the design reach higher speeds there was an unacceptable level of wear and tear on the leg actuators from the stress.
+This reactor was mounted into a custom home grown Kallon Light Type chassis in order to keep Earthwerks, one of the Big Five, out of the deal.   Tom decided to protect the internals with 7.5 tons of Livingston Ceramics distributed thickly over the honeycombed skeleton.   As a result the Lamia carried more armor than any light 'Mech design currently in use.
+The weapons the Lamia mounts take a cue from the recently developed Mercury of the SLDF.   Four Omicron 3000 Medium Lasers were mounted in the arms and torso of the BattleMech to provide a solid base of fire.   These are backed up by a startling 6 Magna Mk I Small Lasers for point blank combat, making the Lamia a nightmare up close.   This also allows the design to easily control its offensive firepower to alternate between providing a maintainable base of fire, releasing a devastating alpha strike up close, or opting for a lighter attack to permit cooling.
+Because of the large number of weapons the targeting system for the 'Mech was pushed to its very limits.   Early on there were problems with the Wasat Aggressor Targeting/Tracking Computer overheating then crashing in the middle of combat, usually without rebooting properly.   This would leave a pilot with the problem of targeting manually and so a solution needed to be found.   Ultimately the designers mounted a heat sink right in the head, next to the targeting system to keep it "cool as a cucumber."
+The Lamia has a second potential flaw.   Unlike most light BattleMech designs, jump jets are noticeably absent.   Some experts have commented that this will clearly hamper the Lamia in urban or mountain environments; however Kendall Solutions, Inc. has taken the gamble that the Lamia will be a suitable entry without any jump capabilities, which can be added in later if needed.
+Battle History:
+-----   * * * Begin Transcript Log * * * -----
+"Tom!   I 'ave wonderful news!"
+"Tom's out right now, Jodie," Jimmy yelled out from the back room, "told me he had some important stuff to do."
+Jimmy swaggered out of the back room, hair matted with reactor coolant.   "'Important stuff?'   What happened, I thought we had everything set up."
+"Some suits from Earthwerks were swaggerin' around here earlier..."
+"Oh Jesus..."
+"Didn't understand what they were here for, but they got into an argument with Tom.   Lots of yellin' and cussin'.   After Tom said he needed to go send some message to the boys at Star League Quartermaster Command.   What's the news?"
+As Jimmy spoke the older man slowly fell into brooding for a moment, but quickly shook himself out to answer the question.   "Oh!   Our newest live fire combat trials are in."
+"Great, how much do we need to fix now?"
+Jodie waved his hand at the question.   "A few sheets of armor.   We beat the snot out of the Stinger and Locust ."
+"Big surprise."
+"Then we went up against one of those Mercury 99's that that the SLDF just got," Jodie continued, "caught and tore the thing apart, MASC or no."
+"Jesus, what happened?" Jimmy asked.
+"Our pilot caught it in a stand of trees.   Before the guy could do anything to get away, BOOM, laser cuts right into his Gyro and he gets thrown to the ground."
+"Aw, that's just luck.   Probably just hit a joint in the armor or some such."
+"Is it?   After we went against a Hussar with one of those new extended range lasers.   Blew the thing straight to hell."
+"Now you have to be kidding me.   Those things have the speed to keep us at range and a weapon that can hit us out there."
+Jodie laughed.   "I ain't kidding.   Our guy was able to pin him against a hill and catch up.   Almost the same story as the first guy.   Couple lasers hit the Center Torso, knocked out that damn ER Large Laser, and burned away a good amount of engine shielding to boot!"
+"Christ..."
+"Still think this is luck?"
+-----   * * * End Transcript Log * * * -----
+Because Kendall Solutions, Inc. did not have the resources available to run simulations all testing was done in a live fire environment with battlefields picked at random.   The test pilot for these trials was one Matthew Smith, a member of the local militia that had been refused entrance into the SLDF.
+Methods used to find opponents were somewhat unorthodox.   One of the most common was to walk into a popular MechWarrior bar, buy everyone a round of drinks, than begin bragging about the new "unbeatable" 'Mech that they had made.   Almost always an ambitious pilot would bet he could take anything out there.   Once the bet was placed (more often than not using some of the money the Star League had provided for R&D on the Lamia ) the participants would agree on the time and place for a duel.
+Early on the Lamia only went up against designs fielding comparable technology.   Stinger s, Locust s, and Flea s were the first foes, and each was dispatched with ease.   Although this did not surprise Kendall Solutions, Inc. it did serve a very important role: gaining the new Lamia some notoriety.
+Before long new MechWarriors started to come forward and they brought with them MCY-99's, HSR-200-D's, MON-66's, and even a single Assassin ASN-21.   With each fight Kendall Solutions, Inc. gained additional data for use in refining the design by using the experiences Matthew relayed to them and the damage the Lamia had gathered during the course of the battle.
+News of the combat trials gradually spread across Kallon, and eventually to other near by planets.   The battle reports (and later actual battle footage) became a popular source of entertainment and gave the small firm some much needed publicity.   Only rarely did the new Lamia get defeated by its opponents, and the few who did manage to defeat the Lamia were quickly able to use this fact as a mark of distinction.   In total only four pilots were able to bring down the Lamia during combat trials.
+It is perhaps because of this that Earthwerks approached Kendall Solutions, Inc. with an offer to buy the design.   Tom Irion refused, and told them he wasn't going to take easy money when there was a chance for much more when the Lamia was accepted as an official SLDF design.
+Trial Report: Lamia vs. Flea s
+Trial Report: Lamia vs. Assassin
+Trial Report: Official Lamia Trial
+Variants:
+-----   * * * Begin Transcript Log * * * -----
+"Jimmy, I need you to completely redo the power distribution system," Tom called out from the 'Mech bay, his voice followed shortly by the CRASH of something landing unceremoniously on the ground.
+"What the hell are you doing?" Jimmy said, quickly running back to see what was going on.   He was greeted with the sight of two Coventry Five-Tube LRM launchers lying in a heap on the ground under the Lamia .
+"I'm redoing the weapons.   Need you to make a complete redesign of the power distribution... thingy," Tom grunted, struggling to rip out some ruined coolant tubing.
+"Redesign it for what?   I thought you wanted a pair of missile systems, did you decide to go over to something for shorter ranges?   Or maybe some sort of cannon?"
+"Nope, gonna need to completely redo things from the ground up," Tom answered, "Got my hands on a pile of the Omicron 3000's and Manga Mk1's.   Gonna go with that."
+"You are insane!"
+"Who's insane?" asked Jodie, returning from his lunch break.
+"He wants me to redesign this thing for all energy weapons!"
+"You're insane," Jodie echoed, "this thing is gonna run hotter than..."
+"Quiet you two," Tom said, finally ripping the ruined coolant tubes out, "It will work just fine.   Three or four of those Omicron 3000's and a whole pile of the Manga Mk1's.   Not many light 'Mechs carry a main weapon with a range over 270 meters, and if we can get em in that close we sure as hell better be able to get em to 90 meters for the Manga Mk1's."
+"Do you have any idea how much of a load that will put on the reactor?" Jimmy complained.
+"Not a clue," Tom admitted, "but that is why I have you.   I don't care how you do it.   Get some of those capacitor things to hold a charge until we need it, or work some other trick of yours.   Just get it done."
+-----   * * * End Transcript Log * * * -----
+The Lamia LMA-3 was the third major attempt at the design, with the previous two attempts being deemed failures that were abandoned.
+LMA-1 mounted a slower 175 Fusion reactor and had a 90 meter jumping capability.   This was deemed to be too slow, however, and the head of Kendall Solutions, Inc. demanded a complete overhaul of the 'Mech.   He said that it ran too hot and moved too slowly, a sure death for any light BattleMech.   This version was scrapped before it even had weapons assigned.
+The LMA-2 was much closer to the finally accepted design.   It carried a pair of LRM5 racks in the center torso which were backed up by a pair of arm mounted medium lasers.   This did prove to make a versatile light fire support unit, however ultimately Tom Irion decided that the Lamia was still too slow to get away from many other light 'Mechs and suffered from a lack of close range firepower.   There was also a worry that the ammunition needs for the LRM launchers would be a hindrance in the field.   Although the base chassis was kept, the power redistribution systems would need to be completely reworked to handle the weapon load out of the LMA-3.
+Notable 'Mechs & MechWarriors:
+-----   * * * Begin Transcript Log * * * -----
+"I don't know much about what I like," Matthew Smith admitted.
+"Well, you sure seem to enjoy putting pilots that have served the SLDF in their place," Tom said, grinning as he looked over the ruins of what used to be a Mercury 99.
+"Naw, I just know what I hate.   And I hate fools who think they are the best there is just cuz they got in and I didn't."
+"That's rather close minded of you."
+Matthew spit at the ground, and scowled.   "They started it."
+Tom glanced over at Matthew then turned to look over at the Lamia ; its armor blackened here and there enemy weapons fire.   The pilot of the Mercury was looking over the design, seeming impressed by it for the first time today.   "What about the Lamia ?"
+"Huh?   What do you mean?"
+"Do you hate it?"
+"Not sure yet... it is a beauty on the ground, but it feels weird not having those Jump Jets."
+"You seem to have gotten used to it."
+"True 'nuff.   But I think some Jump Jets would really make the thing better.   Able to fill a lot more roles, and do it better too."
+"Well, after we pass the preliminaries, we will see what I can do, ok?"
+"Fair 'nuff."
+-----   * * * End Transcript Log * * * -----
+Matthew Smith, the test pilot for the Lamia , is currently the MechWarrior with the most time logged in the design.   Having piloted it for more than 300 hours in just 2 months, Matthew spent at least 5 hours per day running the Lamia s through various trials in a crash program.   At the completion of the trials the 'Mech would have its black box data analyzed and Matthew would relate his impressions to Jodie, Tom, and Jimmy.   This would then allow them to work on the 'Mech over night to make changes for the next day's trials.
+At age 27, Matthew Smith has been an active member of the Kendall militia for roughly 5 years.   Initially he had ambitions to become a pilot in the SLDF; however with the competitive atmosphere his application wasn't even given serious consideration.   As a result he instead joined the militia for his home planet, Kendall, and quickly proved himself an able 'Mech pilot.
+During the early live fire combat trials held on Kendall he got especially competitive when facing off against a pilot that had any experience in the SLDF.   He is apparently eager to 'show up' the people who were accepted over him.   It is not clear if this is motivated by the simple need to get revenge or to perhaps gain entrance to the SLDF through another path.   Whatever the case, those who have admitted some connection to the SLDF have found he hits hard, fast, and ruthlessly until either their 'Mech or his has been put out of action.
+Deployment
+-----   * * * Begin Transcript Log * * * -----
+"Got all five of 'em complete it seems," Jodie said, looking a little ragged around the edges.
+"Sure did.   Now for a nice ride to Solaris so they can put them through the official trials."
+"Any clue what those are gonna be?" Jimmy asked.
+For a moment Tom considered.   "Well, the specifications said any 'Mech would need to be able to operate in a multitude of environments and probably fill several roles.   I figure they will have it run in extremely hot and cold conditions.   Put it through live fire, possible in different situations."
+"We're gonna take a hit in the hot environments," Jimmy said.
+"Yep," agreed Jodie, "But it should be fine.   We can down regulate the 'Mech activity to help with that.   Tell Matthew to not shoot quite so much, even if that will make him angry."
+Tom nodded.   "And we will pass any cold conditions they throw at us with flying colors.   Hell, our design actually performs better in the cold.   Plus, unlike those gits at Earthwerks, we remembered that water expands when it freezes."
+-----   * * * End Transcript Log * * * -----
+A total of five Lamia LMA-3 BattleMechs were created for the trials that would be conducted by the Star League Quartermaster Command.   A sixth Lamia was also built, however was so beaten up by the end of the Kendall Solutions, Inc. live fire tests that it was instead broken down to help provide spare parts to repair the damage the five prototypes would no doubt sustain during the trials.
+The design was billed as heavy recon unit that would be fully capable of performing either solo scouting operations or patrols in force where heavy enemy contact was expected.   It was also claimed that the Lamia was able to perform acceptably in urban environments with the proper infantry accompaniment despite its lack of Jump Jets.
+It was further promised that the design's capabilities would be greatly enhanced with access to more advanced technology; assuming the Lamia was deemed successful enough to pass on to phase two of the trials.   A list of improvements that might be done were given to the Star League Quartermaster Command, and included obvious improvements such as Jump Jets as well as some other ideas that might greatly alter the intended role of the Lamia .
+Although the Lamia has yet to be approved for use in the SLDF, there has already been interest expressed from other venues.   Mercenary units have been especially attracted to the 'Mech due to its sturdy construction and minimal supply needs coupled with the apparent versatility.   The Free Worlds League has also expressed some interest in the design for many of the same reasons.
+NOTES:
+Built for Nuts and Bolts MKII light BattleMech competition. Submitted 4/16/2007.
+Official Trial Held 5/07/2007. Total of 6 points earned.
+Type/Model: |
+Lamia LMA-3 |
+Mass: |
+35 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+58 pts Standard |
+0 |
+3.50 |
+Engine: |
+210 |
+6 |
+9.00 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+12 Single |
+4 |
+2.00 |
+(Heat Sink Loc: 1 HD, 1 LT, 1 RT, 1 CT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA+LA |
+14 |
+.00 |
+Armor Factor: |
+119 pts Standard |
+0 |
+7.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+11 |
+17 |
+|
+Center Torso (Rear): |
+|
+5 |
+|
+L/R Side Torso: |
+8 |
+12/12 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+6 |
+12/12 |
+|
+L/R Leg: |
+8 |
+16/16 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Medium Laser |
+RA |
+3 |
+|
+1 |
+1.00 |
+2 Small Lasers |
+RA |
+2 |
+|
+2 |
+1.00 |
+1 Medium Laser |
+LA |
+3 |
+|
+1 |
+1.00 |
+2 Small Lasers |
+LA |
+2 |
+|
+2 |
+1.00 |
+1 Small Laser |
+RT |
+1 |
+|
+1 |
+.50 |
+1 Medium Laser |
+RT |
+3 |
+|
+1 |
+1.00 |
+1 Medium Laser |
+LT |
+3 |
+|
+1 |
+1.00 |
+1 Small Laser |
+LT |
+1 |
+|
+1 |
+.50 |
+TOTALS: |
+|
+18 |
+|
+43 |
+35.00 |
+Crits & Tons Left: |
+|
+|
+|
+35 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+2,882,925 C-Bills |
+Battle Value: |
+702 |
+Cost per BV: |
+4,106.73 |
+Weapon Value: |
+551 / 551 (Ratio = .78 / .78) |
+Damage Factors:     |
+SRDmg = 18; MRDmg = 2; LRDmg = 0 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 3/2/-,    Overheat: 2 |
+|
+Class: ML,    Point Value: 7 |
+Created with HeavyMetal Pro
+User Reviews
+4/22/2007
+5   Ice Hellion
+Great fluff and an impressive alley cat.
+In open grounds it might have difficult times because of its lack of jump jets (like the Thorn) but since light have to come close to shoot, this would not be a real problem.
+Good job.
+4/17/2007
+5   Tigershark
+Very impressive!
+4/17/2007
+5   .Dragon
+Nice little dark alley mugger you've got here, Kit. I like the formatting of your fluff with the quotes interspersed with TRO-style writing.
+4/16/2007
+Ironraven
+Thus it begins. Your fluff is wonderful, I like these guys. As the first, yours is the fluff to be beaten, which is good.
+The mech itself is a nasty little mugger even without jumps. While I had my concerns about the use of SLs this heavily, I I have to agree that at point blank range, what this will lack in hand to hand with it's weight it will gain in weapons fire. An alpha strike will be a little hard on it, but I figure you can get in three before you have to shut down or just run away. By that point, anything else is going to be too hurt maul you while you are cooling off. And in the arena, against an opponent up to 50% heavier that doesn't have jumps, this is where I'd put my money.
+4/16/2007
+5   Knightmare
+The first post...*shudders* Always a scary proposition. But you certainly rose to the challenge my friend. Well done. Fantastic fluff. Great work.
+cheers
+4/16/2007
+5   Warhawk
+Not much to add on to the rest of the reviews. Good speed and heavy firepower in close. Fluff is good as well, setting the bar high here.
+4/16/2007
+5   Prince of Darkness
+Oh god the fluff!!!!
+The FLUFF!!!!
+4/16/2007
+Fabrizo
+Effective as any other L1 'Mech out there, not much I can really say about it. You have a nice balance of speed, armor, and weapons, but the fluff, that is were this design really shines. Nice work.
+4/16/2007
+5   Cypher Himura
+Oh yes...very nicely done. Excellent fluff and design, with good armor and speed.

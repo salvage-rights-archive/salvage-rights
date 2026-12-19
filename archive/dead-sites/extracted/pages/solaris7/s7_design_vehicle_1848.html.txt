@@ -1,0 +1,1378 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=1848
+WAYBACK CAPTURE: 20101014222036
+FILE: pages/solaris7/s7_design_vehicle_1848.html
+TITLE: Chiron Hover
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1848
+THURSDAY, OCTOBER 07, 2010
+83 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1848 ]
+Chiron Hover
+Level: Custom Level 3 / 3050
+Technology: Clan  Hover
+Tonnage: 35 Tons
+Designer: master arminas
+Armory: Kerensky Cluster Design and Engineering
+Chiron HMV (Heavy Metal Vee) File
+Faction Availability
+Type/Model: |
+Chiron Base |
+Tech: |
+Clan / 3050 |
+Config: |
+Hovercraft Omni |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+35 tons |
+Power Plant: |
+210 XL Fusion |
+Cruise Speed: |
+118.8 km/h |
+Maximum Speed: |
+183.6 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+None
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+The Chiron is the newest hover pursuit tank of Clans Goliath Scorpion and Hell's Horses.   Developed jointly between the two Clans, this light vehicle nonetheless packs a powerful punch and an impressive turn of speed in a package that can traverse most types of terrain with few difficulties.   The advanced Clan control systems even allow this hovercraft to handle oceanic wave heights of up to ten feet before experiencing any noticeable loss of control or air cushion.   Prudent commanders--not that there are many among the Clans--restrict their warriors to operating on open seas or lakes only when waves are at a more reasonable height of five feet or less.
+Named after the Centaur mentor of Hercules from Greek myth, the Khans of both Clans approved of the symbolism in granting that name to what is--perhaps--the finest cavalry vehicle ever constructed by any of humanities divergent cultures and societies.
+Capabilities:
+The second new OmniVehicle developed by the Scorpion-Horse design team was a fast hover pursuit tank, similar in many respects to the old Epona series.   The new Chiron, however, was lighter by fifteen tons as well as capable of top speeds of 183.6 kilometers per hour compared to the Epona max speed of 151.2 kph.   Both designs carried the same level of armor protection (five tons of ferro-fibrous plating), although the actual armor itself was arranged slightly differently.   The Chiron featured heavier layers of armor on both the turret and forward section, at the expense of protection to the rear and sides. although the sides remain thick enough to resist a hit from an ER PPC or Gauss Rifle and the rear can absorb the damage from two seperate ER Medium Laser hits.
+The major difference between the two designs was in the available pod space:   only fourteen tons for the Chiron versus seventeen for the Epona.   Crew requirements were also reduced from four to three.
+In order to ease logistical constraints--an exercise seldom practiced among the Clans of Kerensky--the designers utilized the same 210-rate extra-light fusion engine installed on the Hecate class VTOL, and made certain that both engines and both chassis featured the same exact power connections, locking lugs, electrical paths, heat transfer conduits, and dozens of other vital pieces of the engines machinery that had to be connected to the main chassis and turret.   In doing so, the design team allowed field techs working on a Chiron to pull a damaged or malfunctioning engine and replace it with one originally intended for a Hecate--or vice versa.
+The three-warrior crew consisted of a driver, a gunner, and a vehicle commander.   The driver's station was isolated in the main hull, just forward of the weapons turret and directly beneath the turret overhang.   Drivers of Chiron likened the experience to wearing the tank, as the driver sat in a seat designed to slide into the interior in a reclined posistion.   Surrounded by banks of instrumentation and display panels--as well as the heavy armor sheath of the forward section--this warrior had little room to move about.   Even with the seat fully elevated so that the driver's head emerged from his hatch, his body remained in an almost supine posistion.   Combined with the physical isolation from other members of his crew, this snug station required warriors assigned to the post to be carefully evaluated for claustrophobia and seperation anxiety.
+The remaining two crew members were housed in the weapons turret, along with all installed weapons, additional heat sinks, and the primary and secondary targeting and fire control computers.   Rather than use conventional omni-pod technology, the Horses and Scorpions designed the entire turret as a single piece unit that could be removed and a replacement installed in under half an hour, given the proper technical support team and field equipment.   Each individual configuration had its own individual turret built specifically for that weapons arrangement.   While requiring more storage space than conventional omni-pod packages (with each component turret massing approx sixteen tons), this fairly unique procedure allowed design engineers to remove interior waste space from the turret and utilize the entire volume for vital equipment.   Detractors from other Clans have pointed out--repeatedly--that the system limits the flexibility of the vehicle to handle custom weapon configurations.   However, given the small mass of the Chiron and limited space for installing some of the larger and bulkier Clan weapons, the majority of Horse and Scorpion warriors alike seem to prefer the semi-fixed Omni configuration packages.
+Variants:
+[Editor's note:   Once again, there has been a dearth of information on specific Horse configurations.   One piece of information gained, however, was that all of them seem to remove the onboard targeting computer and instead use that space for additional weaponry and heat sinks.   Rumor abounds that several Horse configurations use an array of pulse lasers--both large and medium--combined with both standard and streak missile racks.   Other possible configurations include the use of medium-heavy ultra autocannon and the lighter hyper-assault guns recently developed.]
+The Chiron Prime carries two weapons in its turret:   an ER Large Laser is the principle gun, while a ten-tube LRM launcher equipped with Artemis V and a two-ton missile magazine containing twenty-four missile salvoes provides support.   The ER Large Laser is tied into the integral targeting computer allowing for precision aiming at hostile units.
+Configuration A utilizes a single weapon system, a Clan ER PPC; primarily due to the high heat production and need to add an additional five tons of heat sinks.   The weapon itself is one of the most feared Clan guns, with its heavy damage and long-range capabilities.   It is also networked with the onboard targeting computer.
+Configuration B is a general purpose design, featuring a mix of lasers and missiles for engagements against almost any target type at short, medium, and long ranges.   The long range battery consists of a ten-tube LRM launcher with Artemis V fed from a two-ton magazine that contains twenty-four missile salvoes.   At mid-range, a pair of extended-range Medium Lasers join in; both of these guns are linked to the central targeting computer and are capable of delivering highly accurate and precise fire.   A six-tube SRM launcher, also equipped with Artemis V, and fed from a one-ton missile magazine that contains fifteen missile salvoes completes the weapons package, covering the Chiron at short-range.
+The Chiron C uses an Ultra autocannon as its main gun, a Class 5 in this case.   Supplied from a two-ton magazine with forty bursts of fire onboard, the autocannon can use precision targeting information from the main fire-control and targeting computer in single-shot mode, although not in double-shot mode.   At mid-range, a pair of ER Medium Lasers chime in, increasing the average damage this vehicle can unleash by more than 200%.
+The Chion D features another pair of ER Medium Lasers tied into the targeting computer.   In this case, however, the lasers are mere afterthoughts to the primary weapon:   a twelve-tube Advanced Tactical Missile Launcher fed from a three-ton missile magazine containing fifteen salvoes.   Normal magazine loadout consists of five salvoes each of extended-range, armor-piercing, and high-explosive.
+Finally, the Chiron E was uses a variety of direct-fire energy and ballistic weapons all tied into the targeting computer.   The main gun is an ER Large Laser, while four AP Gauss fed from a two-ton ammunition magazine with sufficient capacity for 80 total bursts of fire make this configuration much feared by enemy infantry and Elementals.   To aid in the task of locating hidden infantry on the battlefield, the Chiron E also mounts an Active Probe in the turret; this system requires a spherical sensor array   fitted atop a one-meter tall mast to be added to the turret roof, making this configuration easily identified with a simple visual inspection of the turret.   An alternate version, the -E2, was developed five years after the introduction of the Chiron, replacing the Active Probe with an ECM Suite to provide electronic warfare support to its starmates.
+Deployment
+The high per-unit cost in resources of this OmniVehicle have prevented the Scorpions from fielding as many as they might have originally desired, especially given the major upgrades in other--more important--pieces of equipment.     However, they have managed to field slightly more than one hundred Chirons in five seperate Provisional Garrison Clusters deployed on five of the six worlds that have Scorpion enclaves (only the newly acquired region of the Continent Abysmal on Huntress does not yet have a fully modernized PGC).
+Among the Horses, the Chiron has become a war-machine of choice that has nearly replaced the venerable Epona in their hearts.   The speed, protection, and firepower of this design ensures that nearly every Horse formation will field at least a few of these pursuit tanks.
+While they may not allow vehicles in their front-line units, the Hellions have become very impressed with the speed and mobility of this design.   Several dozen have been acquired to serve in the second-line Flurries that this Clan uses to garrison its worlds.
+The Star Adders as well as the Wolves have also expressed interest in acquiring examples of the Chiron, although neither have yet to issue a batchall.   Both Clans feel that the new OmniVehicle may turn out to make a superior recon and light strike unit, although the high cost has made both Clans wary of committing themselves to production.
+Although they do use vehicles in every front-line Cluster, the Blood Spirits have not indicated that they have any interest in the light-weight Chiron.   Relying on solely on VTOLs and OmniMechs for recon and scout roles, the Spirits prefer to field heavy and assault class vehicles that can deliver massive amounts of firepower to the battlefield.   The Chiron's high-speed and light armor and armament does not reflect the Spirits doctrine of tank use on the modern battlefield.
+Almost every other Clan has rejected the Chiron as too expensive and high-tech for garrison forces--or even second-line formations.   And since those Clans do not use vehicles in front-line service, they have chosen to pass on the newest Clan pursuit tank.
+Type/Model: |
+Chiron Base |
+Mass: |
+35 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+20 pts Standard |
+0 |
+3.50 |
+Engine: |
+210 XL Fusion |
+1 |
+4.50 |
+Shielding & Trans Equip: |
+|
+0 |
+2.50 |
+Cruise MP: |
+11 |
+|
+|
+Flank MP: |
+17 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Cockpit & Controls:
+0 |
+2.00 |
+Crew: |
+3 Members |
+0 |
+.00 |
+Lift Equipment: |
+|
+0 |
+3.50 |
+Armor Factor: |
+96 pts Ferro-Fibrous |
+1 |
+5.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+4 |
+24 |
+|
+Left / Right Sides: |
+4 |
+17/17 |
+|
+Rear: |
+4 |
+14 |
+|
+Turret: |
+4 |
+24 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+0 |
+|
+2 |
+21.00 |
+Items & Tons Left: |
+|
+|
+|
+10 |
+14.00 |
+Calculated Factors: |
+Total Cost: |
+4,749,375 C-Bills |
+Battle Value: |
+89 |
+Cost per BV: |
+53,363.76 |
+Weapon Value: |
+0 / 0 (Ratio = .00 / .00) |
+Damage Factors:     |
+SRDmg = 0; MRDmg = 0; LRDmg = 0 |
+BattleForce2: |
+MP: 11H,    Armor/Structure: 0 / 4 |
+|
+Damage PB/M/L: -/-/-,    Overheat: 0 |
+|
+Class: GL,    Point Value: 1 |
+|
+Specials: omni |
+Created with HeavyMetal Vee
+Type/Model: |
+Chiron Config Prime |
+Tech: |
+Clan / 3050 |
+Config: |
+Hovercraft Omni |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+35 tons |
+Power Plant: |
+210 XL Fusion |
+Cruise Speed: |
+118.8 km/h |
+Maximum Speed: |
+183.6 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 ER Large Laser
+1 LRM 10 w/ Artemis V
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Chiron Config Prime |
+Mass: |
+35 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+20 pts Standard |
+0 |
+3.50 |
+Engine: |
+210 XL Fusion |
+1 |
+4.50 |
+Shielding & Trans Equip: |
+|
+0 |
+2.50 |
+Cruise MP: |
+11 |
+|
+|
+Flank MP: |
+17 |
+|
+|
+Heat Sinks: |
+12 Single |
+0 |
+2.00 |
+Cockpit & Controls:
+0 |
+2.00 |
+Crew: |
+3 Members |
+0 |
+.00 |
+Lift Equipment: |
+|
+0 |
+3.50 |
+Turret Equipment: |
+|
+0 |
+1.00 |
+Armor Factor: |
+96 pts Ferro-Fibrous |
+1 |
+5.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+4 |
+24 |
+|
+Left / Right Sides: |
+4 |
+17/17 |
+|
+Rear: |
+4 |
+14 |
+|
+Turret: |
+4 |
+24 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 ER Large Laser |
+Turret |
+12 |
+|
+1 |
+4.00 |
+1 LRM 10 w/ Artemis V |
+Turret |
+0 |
+24 |
+2 |
+6.00 |
+1 Targeting Computer |
+|
+0 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+12 |
+|
+6 |
+35.00 |
+Items & Tons Left: |
+|
+|
+|
+6 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,596,000 C-Bills |
+Battle Value: |
+1,298 |
+Cost per BV: |
+5,081.66 |
+Weapon Value: |
+612 / 561 (Ratio = .47 / .43) |
+Damage Factors:     |
+SRDmg = 17; MRDmg = 14; LRDmg = 10 |
+BattleForce2: |
+MP: 11H,    Armor/Structure: 0 / 4 |
+|
+Damage PB/M/L: 2/2/2,    Overheat: 0 |
+|
+Class: GL,    Point Value: 13 |
+|
+Specials: omni |
+Created with HeavyMetal Vee
+Type/Model: |
+Chiron Config A |
+Tech: |
+Clan / 3050 |
+Config: |
+Hovercraft Omni |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+35 tons |
+Power Plant: |
+210 XL Fusion |
+Cruise Speed: |
+118.8 km/h |
+Maximum Speed: |
+183.6 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 ER PPC
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Chiron Config A |
+Mass: |
+35 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+20 pts Standard |
+0 |
+3.50 |
+Engine: |
+210 XL Fusion |
+1 |
+4.50 |
+Shielding & Trans Equip: |
+|
+0 |
+2.50 |
+Cruise MP: |
+11 |
+|
+|
+Flank MP: |
+17 |
+|
+|
+Heat Sinks: |
+15 Single |
+0 |
+5.00 |
+Cockpit & Controls:
+0 |
+2.00 |
+Crew: |
+3 Members |
+0 |
+.00 |
+Lift Equipment: |
+|
+0 |
+3.50 |
+Turret Equipment: |
+|
+0 |
+1.00 |
+Armor Factor: |
+96 pts Ferro-Fibrous |
+1 |
+5.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+4 |
+24 |
+|
+Left / Right Sides: |
+4 |
+17/17 |
+|
+Rear: |
+4 |
+14 |
+|
+Turret: |
+4 |
+24 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 ER PPC |
+Turret |
+15 |
+|
+1 |
+6.00 |
+1 Targeting Computer |
+|
+0 |
+|
+1 |
+2.00 |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+15 |
+|
+4 |
+35.00 |
+Items & Tons Left: |
+|
+|
+|
+8 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,461,250 C-Bills |
+Battle Value: |
+1,365 |
+Cost per BV: |
+4,000.92 |
+Weapon Value: |
+534 / 534 (Ratio = .39 / .39) |
+Damage Factors:     |
+SRDmg = 15; MRDmg = 12; LRDmg = 9 |
+BattleForce2: |
+MP: 11H,    Armor/Structure: 0 / 4 |
+|
+Damage PB/M/L: 2/2/2,    Overheat: 0 |
+|
+Class: GL,    Point Value: 14 |
+|
+Specials: omni |
+Created with HeavyMetal Vee
+Type/Model: |
+Chiron Config B |
+Tech: |
+Clan / 3050 |
+Config: |
+Hovercraft Omni |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+35 tons |
+Power Plant: |
+210 XL Fusion |
+Cruise Speed: |
+118.8 km/h |
+Maximum Speed: |
+183.6 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 ER Medium Lasers
+1 LRM 10 w/ Artemis V
+1 SRM 6 w/ Artemis V
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Chiron Config B |
+Mass: |
+35 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+20 pts Standard |
+0 |
+3.50 |
+Engine: |
+210 XL Fusion |
+1 |
+4.50 |
+Shielding & Trans Equip: |
+|
+0 |
+2.50 |
+Cruise MP: |
+11 |
+|
+|
+Flank MP: |
+17 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Cockpit & Controls:
+0 |
+2.00 |
+Crew: |
+3 Members |
+0 |
+.00 |
+Lift Equipment: |
+|
+0 |
+3.50 |
+Turret Equipment: |
+|
+0 |
+1.00 |
+Armor Factor: |
+96 pts Ferro-Fibrous |
+1 |
+5.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+4 |
+24 |
+|
+Left / Right Sides: |
+4 |
+17/17 |
+|
+Rear: |
+4 |
+14 |
+|
+Turret: |
+4 |
+24 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 ER Medium Laser |
+Turret |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+Turret |
+5 |
+|
+1 |
+1.00 |
+1 LRM 10 w/ Artemis V |
+Turret |
+0 |
+24 |
+2 |
+6.00 |
+1 SRM 6 w/ Artemis V |
+Turret |
+0 |
+15 |
+2 |
+4.00 |
+1 Targeting Computer |
+|
+0 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+10 |
+|
+9 |
+35.00 |
+Items & Tons Left: |
+|
+|
+|
+3 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,490,625 C-Bills |
+Battle Value: |
+1,412 |
+Cost per BV: |
+5,304.98 |
+Weapon Value: |
+817 / 730 (Ratio = .58 / .52) |
+Damage Factors:     |
+SRDmg = 28; MRDmg = 17; LRDmg = 5 |
+BattleForce2: |
+MP: 11H,    Armor/Structure: 0 / 4 |
+|
+Damage PB/M/L: 3/3/1,    Overheat: 0 |
+|
+Class: GL,    Point Value: 14 |
+|
+Specials: omni, if |
+Created with HeavyMetal Vee
+Type/Model: |
+Chiron Config C |
+Tech: |
+Clan / 3050 |
+Config: |
+Hovercraft Omni |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+35 tons |
+Power Plant: |
+210 XL Fusion |
+Cruise Speed: |
+118.8 km/h |
+Maximum Speed: |
+183.6 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 Ultra AC/5
+2 ER Medium Lasers
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Chiron Config C |
+Mass: |
+35 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+20 pts Standard |
+0 |
+3.50 |
+Engine: |
+210 XL Fusion |
+1 |
+4.50 |
+Shielding & Trans Equip: |
+|
+0 |
+2.50 |
+Cruise MP: |
+11 |
+|
+|
+Flank MP: |
+17 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Cockpit & Controls:
+0 |
+2.00 |
+Crew: |
+3 Members |
+0 |
+.00 |
+Lift Equipment: |
+|
+0 |
+3.50 |
+Turret Equipment: |
+|
+0 |
+1.00 |
+Armor Factor: |
+96 pts Ferro-Fibrous |
+1 |
+5.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+4 |
+24 |
+|
+Left / Right Sides: |
+4 |
+17/17 |
+|
+Rear: |
+4 |
+14 |
+|
+Turret: |
+4 |
+24 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 Ultra AC/5 |
+Turret |
+0 |
+40 |
+2 |
+9.00 |
+1 ER Medium Laser |
+Turret |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+Turret |
+5 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+|
+0 |
+|
+1 |
+2.00 |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+10 |
+|
+7 |
+35.00 |
+Items & Tons Left: |
+|
+|
+|
+5 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,605,750 C-Bills |
+Battle Value: |
+1,216 |
+Cost per BV: |
+4,609.99 |
+Weapon Value: |
+604 / 604 (Ratio = .50 / .50) |
+Damage Factors:     |
+SRDmg = 20; MRDmg = 16; LRDmg = 5 |
+BattleForce2: |
+MP: 11H,    Armor/Structure: 0 / 4 |
+|
+Damage PB/M/L: 2/2/1,    Overheat: 0 |
+|
+Class: GL,    Point Value: 12 |
+|
+Specials: omni |
+Created with HeavyMetal Vee
+Type/Model: |
+Chiron Config D |
+Tech: |
+Clan / 3050 |
+Config: |
+Hovercraft Omni |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+35 tons |
+Power Plant: |
+210 XL Fusion |
+Cruise Speed: |
+118.8 km/h |
+Maximum Speed: |
+183.6 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 ER Medium Lasers
+1 Adv. Tact. Msl. 12
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Chiron Config D |
+Mass: |
+35 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+20 pts Standard |
+0 |
+3.50 |
+Engine: |
+210 XL Fusion |
+1 |
+4.50 |
+Shielding & Trans Equip: |
+|
+0 |
+2.50 |
+Cruise MP: |
+11 |
+|
+|
+Flank MP: |
+17 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Cockpit & Controls:
+0 |
+2.00 |
+Crew: |
+3 Members |
+0 |
+.00 |
+Lift Equipment: |
+|
+0 |
+3.50 |
+Turret Equipment: |
+|
+0 |
+1.00 |
+Armor Factor: |
+96 pts Ferro-Fibrous |
+1 |
+5.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+4 |
+24 |
+|
+Left / Right Sides: |
+4 |
+17/17 |
+|
+Rear: |
+4 |
+14 |
+|
+Turret: |
+4 |
+24 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 ER Medium Laser |
+Turret |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+Turret |
+5 |
+|
+1 |
+1.00 |
+1 Adv. Tact. Msl. 12 |
+Turret |
+0 |
+15 |
+2 |
+10.00 |
+1 Targeting Computer |
+|
+0 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+10 |
+|
+7 |
+35.00 |
+Items & Tons Left: |
+|
+|
+|
+5 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,343,125 C-Bills |
+Battle Value: |
+1,723 |
+Cost per BV: |
+3,681.44 |
+Weapon Value: |
+733 / 733 (Ratio = .43 / .43) |
+Damage Factors:     |
+SRDmg = 24; MRDmg = 19; LRDmg = 2 |
+BattleForce2: |
+MP: 11H,    Armor/Structure: 0 / 4 |
+|
+Damage PB/M/L: 5/4/1,    Overheat: 0 |
+|
+Class: GL,    Point Value: 17 |
+|
+Specials: omni |
+Created with HeavyMetal Vee
+Type/Model: |
+Chiron Config E |
+Tech: |
+Clan / 3050 |
+Config: |
+Hovercraft Omni |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+35 tons |
+Power Plant: |
+210 XL Fusion |
+Cruise Speed: |
+118.8 km/h |
+Maximum Speed: |
+183.6 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 ER Large Laser
+4 AP Gausss*
+1 Active Probe
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Chiron Config E |
+Mass: |
+35 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+20 pts Standard |
+0 |
+3.50 |
+Engine: |
+210 XL Fusion |
+1 |
+4.50 |
+Shielding & Trans Equip: |
+|
+0 |
+2.50 |
+Cruise MP: |
+11 |
+|
+|
+Flank MP: |
+17 |
+|
+|
+Heat Sinks: |
+12 Single |
+0 |
+2.00 |
+Cockpit & Controls:
+0 |
+2.00 |
+Crew: |
+3 Members |
+0 |
+.00 |
+Lift Equipment: |
+|
+0 |
+3.50 |
+Turret Equipment: |
+|
+0 |
+1.00 |
+Armor Factor: |
+96 pts Ferro-Fibrous |
+1 |
+5.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+4 |
+24 |
+|
+Left / Right Sides: |
+4 |
+17/17 |
+|
+Rear: |
+4 |
+14 |
+|
+Turret: |
+4 |
+24 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 ER Large Laser |
+Turret |
+12 |
+|
+1 |
+4.00 |
+2 AP Gausss* |
+Turret |
+0 |
+40 |
+3 |
+2.00 |
+2 AP Gausss* |
+Turret |
+0 |
+40 |
+2 |
+2.00 |
+1 Active Probe |
+Turret |
+0 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+|
+0 |
+|
+1 |
+2.00 |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+12 |
+|
+10 |
+35.00 |
+Items & Tons Left: |
+|
+|
+|
+2 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,758,750 C-Bills |
+Battle Value: |
+1,166 |
+Cost per BV: |
+4,938.89 |
+Weapon Value: |
+642 / 642 (Ratio = .55 / .55) |
+Damage Factors:     |
+SRDmg = 20; MRDmg = 11; LRDmg = 6 |
+BattleForce2: |
+MP: 11H,    Armor/Structure: 0 / 4 |
+|
+Damage PB/M/L: 2/2/1,    Overheat: 0 |
+|
+Class: GL,    Point Value: 12 |
+|
+Specials: omni, prb |
+Created with HeavyMetal Vee
+Type/Model: |
+Chiron Config E2 |
+Tech: |
+Clan / 3050 |
+Config: |
+Hovercraft Omni |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+35 tons |
+Power Plant: |
+210 XL Fusion |
+Cruise Speed: |
+118.8 km/h |
+Maximum Speed: |
+183.6 km/h |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 ER Large Laser
+4 AP Gausss*
+1 ECM Suite
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Chiron Config E2 |
+Mass: |
+35 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+20 pts Standard |
+0 |
+3.50 |
+Engine: |
+210 XL Fusion |
+1 |
+4.50 |
+Shielding & Trans Equip: |
+|
+0 |
+2.50 |
+Cruise MP: |
+11 |
+|
+|
+Flank MP: |
+17 |
+|
+|
+Heat Sinks: |
+12 Single |
+0 |
+2.00 |
+Cockpit & Controls:
+0 |
+2.00 |
+Crew: |
+3 Members |
+0 |
+.00 |
+Lift Equipment: |
+|
+0 |
+3.50 |
+Turret Equipment: |
+|
+0 |
+1.00 |
+Armor Factor: |
+96 pts Ferro-Fibrous |
+1 |
+5.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+4 |
+24 |
+|
+Left / Right Sides: |
+4 |
+17/17 |
+|
+Rear: |
+4 |
+14 |
+|
+Turret: |
+4 |
+24 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 ER Large Laser |
+Turret |
+12 |
+|
+1 |
+4.00 |
+2 AP Gausss* |
+Turret |
+0 |
+40 |
+3 |
+2.00 |
+2 AP Gausss* |
+Turret |
+0 |
+40 |
+2 |
+2.00 |
+1 ECM Suite |
+Turret |
+0 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+|
+0 |
+|
+1 |
+2.00 |
+CASE Equipment: |
+Body |
+|
+|
+0 |
+.00 |
+TOTALS: |
+|
+12 |
+|
+10 |
+35.00 |
+Items & Tons Left: |
+|
+|
+|
+2 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,758,750 C-Bills |
+Battle Value: |
+1,187 |
+Cost per BV: |
+4,851.52 |
+Weapon Value: |
+642 / 642 (Ratio = .54 / .54) |
+Damage Factors:     |
+SRDmg = 20; MRDmg = 11; LRDmg = 6 |
+BattleForce2: |
+MP: 11H,    Armor/Structure: 0 / 4 |
+|
+Damage PB/M/L: 2/2/1,    Overheat: 0 |
+|
+Class: GL,    Point Value: 12 |
+|
+Specials: omni, ecm |
+Created with HeavyMetal Vee
+User Reviews
+10/8/2010
+5   Tigershark
+Though never a fan of the clans this is good.

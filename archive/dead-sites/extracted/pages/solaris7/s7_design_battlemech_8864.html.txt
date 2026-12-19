@@ -1,0 +1,176 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8864
+WAYBACK CAPTURE: 20071014093632
+FILE: pages/solaris7/s7_design_battlemech_8864.html
+TITLE: King Warlord KGW-2E
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8864
+MONDAY, AUGUST 27, 2007
+UPDATE: 8/27/2007
+37 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8864]
+|
+King Warlord KGW-2E |
+Level: |
+Custom Level 2 / 3026 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Cowboy |
+Armory: |
+Garrett-Ericson |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE AUGUST 16, 3026 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 300 |
+9.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+12 [24] |
+2T |
+|
+2 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+10 |
+19 |
+Head |
+3 |
+9 |
+Center Torso |
+31 |
+52/9 |
+L/R Torso |
+21 |
+32/9 |
+L/R Arm |
+17 |
+34 |
+L/R Leg |
+21 |
+42 |
+|
+|
+Standard |
+Battle Value: |
+1481 |
+|
+C-Bill Cost: |
+22,026,500 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Autocannon/20 |
+RA |
+10 |
+14 |
+1 |
+Autocannon/20 |
+LA |
+10 |
+14 |
+1 |
+Autocannon/20 |
+LT/CT |
+9/1 |
+14 |
+1 |
+Large Laser |
+RT |
+2 |
+5 |
+1 |
+Small Laser |
+H |
+1 |
+0.5 |
+1 |
+Ammo (Autocannon/20) 5 |
+RT |
+1 |
+1 |
+2 |
+Ammo (Autocannon/20) 5 |
+RL |
+2 |
+2 |
+2 |
+Ammo (Autocannon/20) 5 |
+LL |
+2 |
+2 |
+1 |
+Ammo (Autocannon/20) 5 |
+CT |
+1 |
+1 |
+|
+Totals |
+|
+39 |
+53.5 |
+Overview: |
+Shortly after sinking every bit of money left to him by the death of his parents into a small, under equipped and under manned battlemech factory on Northwind. User A.E. (2) produced his first ever fully functional battlemech. While the workers of his plant complained about his constant nagging during the creation of this mech, it carries with it his fingerprint if you will, in the very weapons he chose to put on it. Arthur a large, powerful man himself, wanted that to be exrpessed in his first ever fully functional battlemech. Using some newly discovered experimental lostech, this battlemech performed quite well in standard tests, and although only one of this particular variant was ever produced, it did serve as a starting point for Ericson Enterprises. |
+Capabilities: |
+With nearly no long range firepower this battlemech is meant to be a close in, brawler of a mech. Heralding it's look to a chunky warhammer, this battlemech surely does surprise when it gets close enough. A large laser fired at a distance, while it closes in " hunting down it's prey" and then a surprising wallop of three massive autocannons make this mech a force to be reckoned with for the unsuspecting enemy pilot. The drawback is the battlemech relies so heavily on Ammunition that, repairs and re-supply can be quite costly. Meant to server more near supply lines, in hopes of protecting them from enemy raiders. This battlmech has performed admirably in most field positions. |
+Configuration / Variants: |
+There are no variants of this Battlemech. It was considered a prototype design, with only one in ever in production. |
+Battle History: |
+Gene Carlos in her KGW-2E defended the city of Blackstock on the long forgotten planet of Voltar in 3026 against a company of Kurtia mechs. Her biggest problem with the design was it's major need for ammunition resupply which forced her to fight and run away. Not an easy thing to do in such a lumbering giant of a mech. Still the battlemech did the job it was meant to do. The Battle turned in her favour when the Last Lance, a Heavy Assault lance, two Marauders, an Awesome, and an Atlas came at the barracks. Gene, running low on ammunition took a chance and fired at the Atlast first. All three of her Ac20's hit home, and all three hit the center torso. twenty seconds later the battle was over as her last bit of ammunition sent three more salvos of Autocannon Ammo at the Atlas. Hitting first the Left Torso and then slamming into the center and right torso's . A lucky shot and a kink in the Armor later the Atlas fell as it's engines shut down. The rest of the battlemechs fled. Their pilots scared to fight on after watching the most fearsome machine on any battlefield taken down in 20 seconds. Repairs from that battle took nearly 6 months, and drained Ericson Enterprises of nearly all the money it had made on the sell of the Battlemech. |
+Deployment: |
+Only one of these battlmechs ever made it off the assembly line before the line itself broke, and nearly took the small factory with it. Still the design was purchased by a wealthy family and given to their only daughter on the day she graduated the mechwarrior academy. Gene Carlos aka Rogue, of the 18th RCT was the first pilot to ever step foot on the battlefield weilding the powerful King Warlord. It has remained her battlemech of choice in any fighting condition since this very early model. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/8/2007 |
+|
+Really nice firepower at close range: this is the big brother of the Hunchback and the near perfect defender of cities.
+It only lacks Jump Jets to perform well in this role.
+Drop the Lasers and 0.5 tons of armor and it will be able to jump making it a really good gladiator or city defender. |
+ArcAngel |
+0 |
+8/27/2007 |
+|
+3 AC20s! If this mech gets close, it murder its opponents. Unfortunately, it has an XL engine, several tonnes of ammo, and very few heat sinks considering the combined heat of the AC20s and the LL. I'm not sure how it would fare it heavy combat, but it will dominate short and close engagements. |
+|

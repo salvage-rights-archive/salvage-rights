@@ -1,0 +1,216 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9035
+WAYBACK CAPTURE: 20071011131903
+FILE: pages/solaris7/s7_design_battlemech_9035.html
+TITLE: Bandersnatch BNDR-03G
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9035
+THURSDAY, SEPTEMBER 27, 2007
+25 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9035]
+|
+Bandersnatch BNDR-03G |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE DECEMBER 28, 3067 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+BNDR-03G Bandersnatch
+Chassis: Bander Custom 1
+Power Plant: Hermes 300 XL
+Cruising Speed: 43
+Maximum Speed: 64.5
+Jump Jets: none
+Jump Capacity: none
+Armor: Valiant Chainmail with CASE
+Armament:
+2 Imperator Automatic Weaponry Light Gauss Rifles
+2 Diverse Optics ER Medium Lasers
+2 Holly LRM 5s
+Manufacturer: Bander BattleMechs
+Primary Factory: Terra Firma
+Communications System: Wilson Silicon Siren with Guardian ECM Suite
+Targeting and Tracking System: Winston Sidewinder with C3
+Overview:
+Not being too distand from one another, Tactical Equipment And
+Munitions and Bander BattleMechs occasionally ran into each other
+during technical forums and such. Shortly after acquiring the Light
+Gauss Rifle technology from the FWL during legal licensing trials,
+both Bander and Wallace-Stone ran into each other. A thought of
+combining the Bandersnatch and the Light Gauss was bandered about but
+simmered for a while before plans moved forward.
+Felifious Bander made a trip to Basalt to visit the
+Wallace-Stone complex at the time TEAM was testing the first
+prototype of their reverse engineered stealth armor. When Jerico and
+Felifious started discussing the new version of the Bandersnatch, he
+asked if the new stealth armor could be utilized on it. After much
+discussion, they decided the extreme range capability, along with the
+low heat buildup, of both the Gauss and LRM systems would make this
+the ideal Ghost Sniper.
+Capabilities:
+The overall look and feel of the Bandersnatch is not very
+different in the 03G model. The primary change was to replace the LB
+10-X autocannons with the Light Gauss Rifles recently acquired. One
+of the medium lasers was removed from each arm to accomadate the
+increased tonnage needed for the upgrade. The remaining laser was
+upgraded to an extended range version to give a longer reach but at
+the cost of increased heat.
+The dual medium lasers in the center torso that faced the rear
+were replaced by a Guardian ECM suite and the extra halfton was
+allocated to armor coverage. This piece of equipment was vital to the
+operation of the stealth armor and was also a good defensive measure
+to be had on a BattleMech. Although not likely to be standard on a
+production run, this model features a C3 slave in the head in lieu of
+the third LRM5 launcher. The extra ton gained is also added to the
+armor protecting the newest Bandersnatch version. The C3 slave will
+most likely be replaced with either TAG or another ER Medium,
+possibly facing the rear since the center torso lasers were
+removed.
+Light Gauss Rifles change the operation profile of this
+Bandersnatch greatly from previous versions. Range is over 40%
+greater than the LB autocannon and almost as powerful. The loss of
+Cluster ammunition is felt but not as urgently in its new mission
+parameters. The remaining two LRM-5 have a range of 630 meters and
+the Light Gauss 750 meters. This version of the BNDR has incredible
+range and a fairly potent damage profile. The secondary ER Medium
+Lasers provide additional punch at closer ranges or when preserving
+ammunition.
+The two ton autocannon ammunition bays were retained allowing the
+BNDR-03G to provide supporting fire for a substantial time. The Light
+Gauss Rifles have a total of 64 rounds to draw from while the two
+LRM-5 launchers have a total of 48 rounds. Each torso is still
+protected by CASE. The Gauss ammo is not dangerous but the Light
+Gauss are explosive when charged during battle plus the long range
+missiles are still a danger if the ammunition is detonated.
+Total armor is increased to 12.5 tons and while not nearly
+maximum it provides significant upgrades to center torso and limb
+coverage. The only areas not well armored, similar to the original
+Marauder the Bandersnatch is modeled after, are the legs especially
+around the knee joints. Along with the Guardian ECM providing additional
+protection from the various electronic warfare items on the
+battlefield, this Bandersnatch is better protected. All this is
+true even before the stealth armor is installed on the chassis.
+When the stealth armor is activated, the BNDR-03G Bandersnatch
+becomes a near Ghost on the field. When you look at the extreme
+ranges the Light Gauss and LRM have combined with the target
+acquisition scrambling the stealth armor creates for distant
+opponents, it spells trouble for its foes. The low heat of its long
+range weapons allows the BNDR-03G to maintain a full and steady
+barrage at long range while moving at maximum speeds even with the
+armor turned on. It basically becomes nigh unhittable like a Clemens,
+Ryan or Hasimoto fastball. If possible, the Bandersnatch can even
+find a location providing partial cover and protect its weaker
+armored legs.
+If the stealth armor is not on, usually when battle is joined and
+it takes up a supporting position on a hill, the C3 slave allows it
+to provide good support fire with minimal exposure to itself.
+Overall, this version needs to be used a little differently
+than versions created before it. Its combination of hitting at
+extreme ranges and being extremely hard to hit back makes it a
+demoralizing factor on the battlefield. That is even more so if its
+foes do not have weapons with the range to strike back. The stealth
+armor also forces opponents to focus on the Bandersnatch or ignore it
+completely. The scambling effect does not allow any split shot
+opportunities.
+Deployment:
+First version has been built in small numbers so far and
+deployment is limited. A fire lance known as the Ghost Rifles has two
+03G in it. Most do not have a C3 slave but replace it with a forward
+facing ER Medium to supplement midrange fights.
+Battle History:
+The Ghost Rifles are an independent fire lance, unusual in itself
+but very formidable it appears. They consist of a modified Cerberus,
+two Bandersnatch 03G and an armored infantry and VTOL spotter team.
+Not verified but the Cerberus is believed to have both stealth armor
+and a C3 Master installed.
+Used to support an attack force on (planet name deleted), they
+proved quite a force of their own. Taking a position in the hills
+surrounding the battle they provided highly accurate fire during an
+attack on one of the population centers. It was this battle that
+lends to the credence they use C3 enhanced accuracy. Either that or
+they are some of the best gunners or possibly both. Obliterating a
+light lance attempting to flank the main force, they finally drew
+enough attention that a group was sent out to remove them from their
+perch.
+They then switched on their stealth armor, throwing the
+approaching force in slight dissarray. The unit obviously had not
+experienced stealth armor and were baffled by their weapons target
+locking problems. This attacking force was then intercepted by a
+small screening force of the Ghost Rifles allies and had a bigger
+surprise when they could not fire long range secondary shots at the
+Ghost Rifles. The force was forced to retreat and the city was taken
+shortly after when the defenders abandoned it.
+Known Variants:
+As said before, the C3 slave is usually removed for a third ER
+medium laser but one has been modified to accept a TAG system. No
+other changes are forseen in the near future.
+BNDR-03G Bandersnatch
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: 7.5
+Engine: 300 XL 9.5
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks: 10(20) - Double 0
+Gyro: 3
+Cockpit: 3
+Armor Factor: 200 - Stealth 12.5
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 23 30
+Center Torso(rear) 11
+R/L Torso 16 23
+R/L Torso(rear) 8
+R/L Arm 12 22
+R/L Leg 16 22
+Weapons and Ammo Location Critical Tonnage
+ER Medium Laser LA 1 1
+Light Gauss Rifle LA 5 12
+LRM 5 LT 1 2
+LRM 5 Ammo LT 1 1
+Light Gauss Rifle Ammo LT 2 2
+CASE LT 1 0.5
+LRM 5 RT 1 2
+LRM 5 Ammo RT 1 1
+Light Gauss Rifle Ammo RT 2 2
+CASE RT 1 0.5
+ER Medium Laser RA 1 1
+Light Gauss Rifle RA 5 12
+Guardian ECM Suite CT 2 1.5
+C3 Slave H 1 1
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+10/2/2007 |
+|
+The Bandersnatch,one of the most versatile (per fluff) 3055 'Mech.
+Good long range firepower but I do miss the close range firepower of the original version (although this is no more the name of the game) and the Stealth Armor is a good idea.
+It is a good job but still, it does not feel like a Bandersnatch anymore. There is just something that is not right about it. |
+Prince of Darkness |
+0 |
+9/28/2007 |
+|
+Honestly, with 2 LGR's, I do not think you need the LRM 5's. Especially with 32 shots for each. I'd remove the LRM 5's for another 2 ER Mediums and maybe some jump jets or another double heat sink. |
+|

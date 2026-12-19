@@ -1,0 +1,163 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=310
+WAYBACK CAPTURE: 20050911181701
+FILE: pages/solaris7/s7_design_ship_310.html
+TITLE: Maine Battleship
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #310
+WEDNESDAY, JULY 07, 2004
+206 DOWNLOADS
+Maine Battleship  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Warship |
+Tonnage: |
+1,900,000 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Maine Battleship HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE SEPTEMBER 19, 3067 |
+** FOR ISF USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Maine Battleship
+Tech: Inner Sphere / 3067
+Vessel Type: WarShip
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 1,900,000 tons
+K-F Drive System: (Unknown)
+Power Plant: Standard
+Safe Thrust: 3
+Maximum Thrust: 5
+Armor Type: Standard
+Armament:
+48 Heavy NPPC
+36 NL55
+12 AR10 Launcher
+16 AMS
+12 ER PPC
+8 NAC/30
+4 NAC/10
+6 NAC/40
+8 Heavy N-Gauss
+2 Killer Whale
+------------------------------------------------------------------------------
+==Overview:==
+THe maine is an older battleship produced as an emergency by the NTR. In
+response to thier San poula battleship.
+==Capabilities:==
+A massive warshp her firepower is measured in the craters she produces. Her
+weaponary is so heavy her energy weapons alone light up space around it as she
+fires on enemy warships. Her firepower is centered around heavy anti-ship
+combat with little in the way of anti-fighter weapons. She does carry 4
+squarsonf of fighters and 2 of bombers plus 6 small craft as well as 20
+dropships. A typical battleship she carries the new (at the time) Heavy Naval
+gauss rifle. 8 of them line her broadsides. Her AR-10's provide good long
+range firepower as well.
+==Battle History:==
+During the Final battle of the line the 10 Maine battleships used thier
+eneroumous firepower to decimate 20 enemy battleships alone. No Maines were
+destroyed but 3 were disabled.
+==Deployment==
+only 100 were built most were built after the war was over but 10 were built
+during the middle of the war. Today 2 exist fully repaired while another 12
+are awaiting parts for thier KF drives. Today though the Iowa II is the main
+battleship of the fleet and is slowly replacing the Maine though the maine
+will forever be remembred with honor.
+------------------------------------------------------------------------------
+Class/Model/Name: Maine Battleship
+Mass: 1,900,000 tons
+Equipment: Mass
+Power Plant, Drive & Control: 342,000.00
+Thrust: Safe Thrust: 3
+Maximum Thrust: 5
+Kearny-Fuchida Hyperdrive: Compact (Integrity = 36) 859,750.00
+Jump Sail: No Sail (Fusion-Charged K-F) .00
+Structural Integrity: 130 247,000.00
+Total Heat Sinks: 8,200 Double 7,328.00
+Fuel & Fuel Pumps: 10,200.00
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 4,750.00
+Fire Control Computers: .00
+Food & Water: (176 days supply) 1,590.75
+Armor Type: Standard (2,054 total armor pts) 4,939.00
+Capital Scale Armor Pts
+Location: L / R
+Fore: 378
+Fore-Left/Right: 342/342
+Aft-Left/Right: 342/342
+Aft: 308
+Cargo:
+Bay 1: BattleMechs (48) with 6 doors 7,200.00
+Small Craft (30) with 2 doors 6,000.00
+Cargo (1) with 20 doors 44,615.25
+DropShip Capacity: 20 Docking Hardpoints 20,000.00
+Grav Decks #1 - 6: (150-meter diameter) 600.00
+Life Boats: 130 (7 tons each) 910.00
+Escape Pods: 130 (7 tons each) 910.00
+Crew and Passengers:
+227 Officers (227 minimum) 2,270.00
+1,006 Crew (198 minimum) 7,042.00
+129 Gunners (129 minimum) 903.00
+200 Marines 1,000.00
+246 Bay Personnel .00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+4 Heavy NPPC Nose 60 60 60 60 900 12,000.00
+6 NL55 Nose 33 33 33 33 510 6,600.00
+3 AR10 (10 KW, 10 WS, 10 B)Nose * * * * 60 1,950.00
+4 AMS(48 rounds) Nose -- -- -- -- 4 6.00
+3 ER PPC Nose 3(30) 3(30) 3(30) -- 45 21.00
+4 Heavy NPPC FL/R 60 60 60 60 1800 24,000.00
+6 NL55 FL/R 33 33 33 33 1020 13,200.00
+3 AR10 (10 KW, 10 WS, 10 B)FL/R * * * * 120 3,900.00
+2 NAC/30(20 rounds) FL/R 70 70 70 -- 400 14,032.00
+1 NAC/10(10 rounds) 60 4,004.00
+1 NAC/40(10 rounds) L/RBS 40 40 -- -- 270 9,024.00
+1 NAC/40(10 rounds) L/RBS 40 40 -- -- 270 9,024.00
+1 NAC/40(10 rounds) L/RBS 40 40 -- -- 270 9,024.00
+2 Heavy N-Gauss(20 rounds) L/RBS 60 60 60 60 72 28,020.00
+2 Heavy N-Gauss(20 rounds) L/RBS 60 60 60 60 72 28,020.00
+4 Heavy NPPC L/RBS 60 60 60 60 1800 24,000.00
+4 Heavy NPPC L/RBS 60 60 60 60 1800 24,000.00
+4 Heavy NPPC L/RBS 60 60 60 60 1800 24,000.00
+1 Killer Whale(10 msls) L/RBS 4 4 4 4 40 1,300.00
+4 Heavy NPPC AL/R 60 60 60 60 1800 24,000.00
+6 NL55 AL/R 33 33 33 33 1020 13,200.00
+2 NAC/30(20 rounds) AL/R 70 70 70 -- 400 14,032.00
+1 NAC/10(10 rounds) 60 4,004.00
+3 ER PPC AL/R 3(30) 3(30) 3(30) -- 90 42.00
+4 AMS(48 rounds) AL/R -- -- -- -- 8 12.00
+4 Heavy NPPC Aft 60 60 60 60 900 12,000.00
+6 NL55 Aft 33 33 33 33 510 6,600.00
+3 AR10 (10 KW, 10 WS, 10 B)Aft * * * * 60 1,950.00
+3 ER PPC Aft 3(30) 3(30) 3(30) -- 45 21.00
+4 AMS(48 rounds) Aft -- -- -- -- 4 6.00
+1 Lot Spare Parts (1.00%) 19,000.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 16,210 1,900,000.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 20,785,792,000 C-Bills
+Battle Value: 301,588
+Cost per BV: 68,921.15
+Weapon Value: 163,400 (Ratio = .54)
+Damage Factors: SRV = 16,049; MRV = 15,982; LRV = 12,557; ERV = 4,291
+Maintenance: Maintenance Point Value (MPV) = 1,332,232
+(278,335 Structure, 518,375 Life Support, 535,522 Weapons)
+Support Points (SP) = 1,558,355 (117% of MPV)
+BattleForce2: Not applicable
+|
+|
+|
+|
+|

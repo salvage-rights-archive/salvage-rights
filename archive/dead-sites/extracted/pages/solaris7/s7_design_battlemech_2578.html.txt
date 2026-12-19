@@ -1,0 +1,170 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2578
+WAYBACK CAPTURE: 20071014040726
+FILE: pages/solaris7/s7_design_battlemech_2578.html
+TITLE: Lancer LNC-3R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2578
+SUNDAY, APRIL 11, 2004
+UPDATE: 1/4/2005
+155 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2578]
+|
+Lancer LNC-3R |
+Level: |
+Custom Level 2 / 3055 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+30 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Marik |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE DECEMBER 27, 3053 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 210 |
+4.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+7 MP |
+Run: |
+11 [14] MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+8 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+1.5 |
+5.5 |
+Head |
+3 |
+8 |
+Center Torso |
+10 |
+12/6 |
+L/R Torso |
+7 |
+8/3 |
+L/R Arm |
+5 |
+10 |
+L/R Leg |
+7 |
+10 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Hatchet |
+LA |
+2 |
+2 |
+1 |
+ER Large Laser |
+CT |
+2 |
+5 |
+2 |
+Small Pulse Laser |
+RA |
+2 |
+2 |
+1 |
+Beagle Active Probe |
+LT |
+2 |
+1.5 |
+1 |
+MASC |
+RT |
+2 |
+2 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+|
+Totals |
+|
+30 |
+12.5 |
+|
+Overview: |
+Adapted from the old Star League Mongoose Design, this fast 'Mech was intended to hunt down other light mecha, on its own, as the old Bounty Hunters used to do. |
+Capabilities: |
+To fulfill its "Bounty Hunter" role, the mech packs quite a bit of electronics into the small frame. The most striking feature is the triangle-shaped "hatchet" wielded in the left hand. The 'Mech is agile, and fast, making it a deadly opponent on the field. With only energy weapons , and the Hatchet, this 'Mech can stay out in the field indeffinately. The Active Probe allows it to ferrit out hidden enemy units, and protects this 'Mech from most ambushes. |
+Configuration / Variants: |
+The most likely variant we expect to see, is one that switches out the Active Probe for an ECM Suite. Another easy refit, would be to replace the Small Pulse Lasers, with standard, Medium Lasers. The slight increase in heat output, would be greatly countered by the increased damage potential at short to medium ranges. Conflicting reports plagued our investigation of this 'Mech before the final production model was released. These reports suggest alternate variant models that vary from this production model as much as exchanging the engine for a larger design, inclusion of Jump Jets, and the alternate use of TSM instead of the MASK in the current design. None of these "alternate" test models have shown themselves. The engineers on Shiro III deny having ever tested anything of the sort, and with the speed that this 'Mech has been brought from concept to production, I would tend to believe them. The money, and resources involved in the testing, and production of the current LNC-3R Lancer would have been tremendous enough. |
+Battle History: |
+The only recorded "official" battle the Lancer has been involved in, is on it's home planet of Shiro III, where it helped defend it's own production facilities against a riot inspired within the population by a radical. The Mech was able to keep the mob away from the factory, until the radical leader showed up, in a Cicada. The battle between the two mecha covered much of the city, and the surrounding terrain, as each attempted to out-maneuver the other. The final blow landed with the Lancer, on-top, and the radical leader, dead, in his crushed cockpit. |
+Deployment: |
+Currently only deployed in Marik space, although rumors have the third production run heading up to the Clan Front, under Stiener Control. Sketchy reports also place multiple unassembled Lancer chasis in Liao space on the planet of Betelgeuse, which produces the main brunt of Cappellan vehicles. What these were doing there, and if House Liao has recieved permission to produce their own Lancers, is not yet known. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+4/13/2004 |
+|
+The combo of ER LL with a hatchet and some SPL is rather interesting.
+However as pointed out by Warhawk and as suggested by one of your variants, I would drop the SPL for some JJ, a must for any hunter of light 'Mechs. |
+Lonely Coyote |
+0 |
+4/13/2004 |
+4/13/2004 |
+My thought was that, since you were already there... why not take the easy hit? It is true, that medium lasers would make for an effective variant. The 'Mech still couldn't over-heat if it wanted to, and the potential damage would increase for ranges when the Hatchet could not be used. I will add it above. Thanks for the review. |
+Warhawk |
+0 |
+4/12/2004 |
+|
+I question the effectiveness of the IS pulse lasers that you have mounted, but overall this is a pretty nice Headhunter design. Another possible variant would be to replace the SPLs with a pair of MLs for a small heat increase. |
+|

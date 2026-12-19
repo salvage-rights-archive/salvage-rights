@@ -1,0 +1,240 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7836
+WAYBACK CAPTURE: 20071014041426
+FILE: pages/solaris7/s7_design_battlemech_7836.html
+TITLE: Great Bird ks1-3y
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7836
+FRIDAY, JANUARY 26, 2007
+UPDATE: 1/26/2007
+92 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7836]
+|
+Great Bird ks1-3y |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+Ark Royal Defense Cordom |
+Inner Sphere |
+|
+Chainelane Isles |
+Inner Sphere |
+|
+ComStar |
+Inner Sphere |
+|
+Hanseatic League |
+Inner Sphere |
+|
+House Allard-Liao |
+Inner Sphere |
+|
+House Davion |
+Inner Sphere |
+|
+House Davion |
+Inner Sphere |
+|
+House Kurita |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Magnusson |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JANUARY 31, 3067 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Torso-Mounted |
+4T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+2 MP |
+Double Heat Sinks: |
+13 [26] |
+3T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+10 |
+18.5 |
+Head |
+3 |
+9 |
+Center Torso |
+31 |
+50/9 |
+L/R Torso |
+21 |
+29/9 |
+L/R Arm |
+17 |
+34 |
+L/R Leg |
+21 |
+42 |
+|
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+PPC |
+LA |
+3 |
+7 |
+1 |
+Autocannon/5 |
+RA |
+4 |
+8 |
+1 |
+LRM-20 |
+LT |
+5 |
+10 |
+1 |
+Streak SRM-6 |
+RT |
+2 |
+4.5 |
+1 |
+Jump Jets |
+LL |
+1 |
+2 |
+1 |
+Jump Jets |
+RL |
+1 |
+2 |
+4 |
+Ammo (LRM-20) 6 |
+LT |
+4 |
+4 |
+1 |
+Ammo (Streak SRM-6) 15 |
+RT |
+1 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+3 |
+Ammo (Autocannon/5) 20 |
+LT |
+3 |
+3 |
+|
+Totals |
+|
+27 |
+42.5 |
+Overview: |
+when a salavaged kodiak came in it was modified into the Great bird. it being a relativley new design was put to a test recently to see its strength. i excelled at that well.
+|
+Capabilities: |
+IT has the speed of a dashi but the ferocity as well it has 3 heavy hitting weapons.the LRMs provide some range of firepower but run when it comes to melee fighting the streak srm 6 comes into play.
+|
+Configuration / Variants: |
+a new variant is in production. right now this is the only produced variant this variant being a mixed platform of long range and short range mixed.
+|
+Battle History: |
+it is just been deployed on january 22 of 3067 nad has excelled well in urban situations  nad pretty much any situation given it is not severely outnumbered.
+|
+Deployment: |
+it is deployed commonly by many of the inner spere factions primarily Marik as support to the Albatross.
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ironraven |
+0 |
+1/28/2007 |
+|
+Most people generally feel that my review of L3 mechs involves a boot in a sensative location, but this one is pretty good. There are few usages of the torso cockpit that I like, but I do here.
+Rather than adding more jump jets as IH suggested, I'd probably take them off. Since you have L3, I might have gone with the LB-X cannon for battle armour hunting, but that's just becuase every time I use an ultra, its double tap jams (bad luck). OR a large pulse. I would go with the ERPPC as WH suggested, particularly with the pulse laser.In either case, I'd would definantly want to add Artimis.
+And I very much like the picture. I'd try to engage at range. :) |
+Ice Hellion |
+0 |
+1/28/2007 |
+|
+I would agree with Warhawk's comments on the firepower (although I am more reserved about the AC/5) and the torso mounted cockpit.
+As for the third jump jets, the only way to bring it in is to change the ammo split.
+As it is right now, it reminds me of a strange mix between the Banshee and the BattleMaster from TRO 3025. |
+Warhawk |
+0 |
+1/27/2007 |
+|
+Why go with the torso-mounted cockpit? You lose out on a ton and the center torso for additional weaponry.
+The firepower is decent, but the ammunition loads are a bit odd. I would drop a ton of LRM ammo for Artemis to make the rest more accurate. I would also recommend switching out the standard AC/5 for an Ultra model. You would still have 2 tons of ammo and a bit more range and firepower.
+I would also suggest changing out the PPC for an ER version, you have the heat sinks to do it.
+The minimal jump isn't all that useful, though it's tough to find an extra ton of space to offset the ton gained by switching to a standard cockpit to mount a third jump jet. |
+|

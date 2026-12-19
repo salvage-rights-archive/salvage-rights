@@ -1,0 +1,266 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9084
+WAYBACK CAPTURE: 20071011132101
+FILE: pages/solaris7/s7_design_battlemech_9084.html
+TITLE: Catapult CPLT-8C
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9084
+WEDNESDAY, OCTOBER 03, 2007
+33 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9084]
+|
+Catapult CPLT-8C |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+65 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MAY 10, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+CPLT-8C Catapult
+Chassis: Hollis Mark VI - Alpha (Endo Steel)
+Power Plant: Magna 260 Light
+Cruising Speed: 43
+Maximum Speed: 64.5
+Jump Jets: Anderson Propulsion 30
+Jump Capacity: 120 meters
+Armor: Durallex Heavy with CASE
+Armament:
+2 Holly LRM 15s
+4 Martell Mk V ER Medium Lasers
+Manufacturer: Hollis Incorporated
+Primary Factory: Corey
+Communications System: O/P 300 COMSET
+Targeting and Tracking System: O/P 1500 ARB with Special Targeting Computer
+Overview:
+The Catapult is a mech that is only really seen in great numbers
+within the Capellan Confederation. Its not that the other Successor
+States do not have any, just that they were manufactured only for a
+few years (2561-2563) on Corey. Many dissappeared with Kerensky
+during the Exodus and House Liao gobbled the most of the rest up
+since Corey and the Hollis Incorporated plant was located in their
+realm.
+With so much new technology available, many new designs have been
+released in the past 20 plus years leaving many of the staple mechs
+of the Succession War areas to languish in garrison duty or backwater
+locations. The CPLT-C1 was a solid support mech capable of offering
+both close range or long range support. It had its disadvantages but
+has served its pilots well throughout the centuries.
+At Tactical Equipment And Munitions, a special team was updating
+old designs. This group was designated TEAM Refit Development. The
+TRD division was focused on using the primary output of the company,
+equipment and weaponry, to revitalize older designs. TEAM had
+created, been involved in the creation or traded for much of the
+newer technologies available to the Inner Sphere. Dr. User J.W. has partnered with such illuminaries as Dr. B. Banzai
+and Feliferous Bander. The Catapult CPLT-8C is one of TRDs' most
+recent successes.
+Capabilities:
+The Catapult is not one of the romantic Battlemechs associated
+with warfare throughout the centuries. The Warhammer, Crusader and
+Shadow Hawk usually got the front page in the days gone by. Its gawky
+looks, non humanoid shape and designation as a support mech do not
+lend to a gallant image. Yet its blend of abilities make it very
+capable of fulfilling many roles on the battlefield. That is even
+more so with the newly designated CPLT-8C Catapult.
+The TRD group of engineers set about changing every aspect of the
+Catapult to make it better yet without changing more than
+superficially the look and feel of the mech. It is similar to the
+effect many rebuilders take with creating aircar "hot rods" or even
+the ancient ICE powered "hot rods" of mid-20th century Terra. Improve
+anything and everything but make sure the admirers know what they are
+looking at when they see it.
+Many weight saving techniques were used in the creation of the
+CPLT-8C. Rebuilding the internal structure with Hollis Mk VI
+endosteel saved three tons over the older Hollis Mk II skeleton. The
+260 Magna engine was removed and a Steiner built 260 Magna Light
+along with double heatsink technology saved another seven tons since
+all but one extra heat sink was eliminated. This extra tonnage was
+used to improve many of the other features of the Catapult.
+Armor protection was considered adequate on the Catapult since
+most of its missions did not require direct confrontation with the
+enemy in a front line capacity. Even though this is still the
+situation, weight savings allowed designers to add an extra two tons
+of armor making the Catapult have protection equivalent to the
+Crusader of old. Distribution of protection leans more to rear
+coverage and additional leg armor over fully armored arms. The use of
+CASE in both torsos and the Light engine give the C8 great
+survivability numbers.
+The old Anderson Propulsion 21 jump jets, which could vent into
+the chassis ande cause overheating problems, are relaced with the
+much more advanced Anderson Propulsion 30 models. More reliable and
+actually a little cooler as well, these give the Catapult mobility on
+the battlefield most heavy designs lack. Useful for escaping flanking
+foes or finding that perfect perch to rain down missiles on the
+enemy.
+Weaponry is so identical to the Catapult built centuries ago, it
+would take much more than a cursory examination of the C8 to notice
+the difference. So expert was this model built by the engineers, it
+could quite possibly fool some of the older tactical IFF computers in
+many military units today. The Holly LRM-15 launchers on the arms,
+although newer, are very similar to the ones put on the very first
+Catapult. The big difference in the Artemis IV fire control systems
+improving the accuracy of the missiles during the flight to the
+target. The Artemis system makes the Holly launchers strike with the
+same damage groupings as an unassisted LRM-20 would typically hit
+with; on average.
+Ammunition supply was tripled enabling the CPLT-8C stay on the
+battlefield and support its unit much longer before needing resupply.
+The side torsos house two bays each with the third placed in the arm
+next to each launcher. The Catapult usually carries special Artemis
+ammunition to make use of the fire control system but the large ammo
+capacity leaves room for other special ammunition to be also
+allocated. Thunder ammunition enables the Catapult to lay down an
+impromptu minefield or Swarm munitions for tightly grouped foes. The
+new Semi-Guided missiles are a good choice if swift TAG equipped
+associates target enemies for accurate indirect fire. The large ammo
+supply can be dangerous but also opens up many options to a wily
+pilot.
+The laser battery was not neglected either. Relatively new ER
+Medium lasers acquired from our Free World League partners give the
+Catapult the same firepower but with a range increase of over 33%.
+Extra heat is compensated well enough by the eleven double heat
+sinks. In addition, the O/P 1500 ARB system is linked directly with
+our own inhouse developed targeting computer. Small enough to mount
+in the cockpit, the LeSabre Targeting Computer gives the limited
+laser weaponry of the Catapult impressive accuracy. It can even be
+used to assist in pinpoint targeting of damaged areas on enemy mechs
+ravaged by previous missile fire.
+As you can see, this "hot rod" of a Catapult looks the same,
+feels the same but definitely is not your grandfathers Old Catapult.
+It has the same speed and manueverability, stronger protection,
+better heat control and improved accuracy with all its weapons. In
+our humble, and biased, opinion this is a BattleMech worth having. At
+little over 11 million C-bills and a desirable battle value of 1582,
+order your rebuilt CPLT-8C today!
+Deployment:
+As a refit project, and the relatively few Catapults, this is not
+really a Mech to be seen in a widespread number of theatres. The
+public release of its test runs has created very positive publicity
+for the TRD team and further projects are being looked at with strong
+interest.
+Nevertheless, the TRD group has been known to complete at least
+half a dozen refits so far and all the clients appear quite pleased
+with their "new" mechs.
+Battle History:
+Deborah Crom is a third generation Catapult pilot and was chosen
+to be in the mysterious and newly created unit known as the
+Lionhearts. Most of the Lionhearts were chosen for special reasons,
+not the least of which is that nearly all of them were dispossessed
+and no longer had mechs of their own. Deborah recently lost her
+family Catapult in heavy fighting and was unable to acquire a new
+mech. The Lionhearts, associated quite strongly with TEAM, rebuilt
+one for her to use.
+Deborah, part of the Fire lance in the Command company, came into
+some heavy fire in mountainous terrain. Using her mobility, she was
+able to stay ahead of her foes. Known to carry one ton of Augmented
+Thunder ammunition, she layed an ambush of her own in a canyon.
+Faking a hip actuator failure, she placed herself at the opposite end
+of the canyon mouth. The scout lance looking for her discovered her
+and charged her position. Unfortunately for them, she had layed
+minefields just inside the canyon and many took leg damage. She then
+ignited her jump jets to get to a higher position and began lancing
+her damaged foes legs with targeting computer assisted laser fire and
+powerful LRM strikes.
+She maimed several mechs and others were hurt enough to not risk
+jumping up to her position. She eventually escaped and joined the
+rest of her lance.
+Known Variants:
+Deborah Crom has a model nearly identical to the 8C standard
+refit. Her assignment required her to have a C3 slave
+module.Designers could of replaced the targeting computer with a
+slave but they chose the slightly more difficult procedure of
+removing the only non engine-internal heatsink in the left torso
+instead. Knowing this would cause a little more of a heat problem,
+they began replacing all the myomer bundles with military grade
+triple strength myomers.
+The missile pods may have the advantage of
+flipping to the rear for some tactical flexibility but are of nearly
+no use in a close brawl. The Catapult does have powerful legs though,
+and when the TSM are charged properly this model can move quickly and
+strike with a kick more criplling than an Atlas. Not originally
+designed for TSM use, the Catapult can heat the myomers to the ideal
+activating temperature relatively easily but cannot maintain that level
+at all unless it remains motionless.
+(Creators Note: Fire all but one weapon, does not matter
+which since heat is the same, and jump maximum distance of 120
+meters; heat built equals 29-20 (one less heatsink than the standard
+model) = 9).
+CPLT-8C Catapult
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: - EndoSteel 3.5
+Engine: 260 Light 10.5
+Walking MP: 4
+Running MP: 6
+Jumping MP: 4
+Heat Sinks: 11(22) - Double 1
+Gyro: 3
+Cockpit: 3
+Armor Factor: 192 12
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 21 30
+Center Torso(rear) 11
+R/L Torso 15 22
+R/L Torso(rear) 8
+R/L Arm 10 18
+R/L Leg 15 23
+Weapons and Ammo Location Critical Tonnage
+LRM 15 LA 3 7
+LRM 15 Ammo - Artemis IV LA 1 1
+Artemis IV LA 1 1
+ER Medium Laser LT 1 1
+LRM 15 Ammo - Artemis IV LT 2 2
+CASE LT 1 0.5
+Jump Jet LT 2 1
+ER Medium Laser RT 1 1
+LRM 15 Ammo - Artemis IV RT 2 2
+CASE RT 1 0.5
+Jump Jet RT 2 1
+LRM 15 RA 3 7
+LRM 15 Ammo - Artemis IV RA 1 1
+Artemis IV RA 1 1
+ER Medium Laser CT 1 1
+ER Medium Laser CT 1 1
+Targeting Computer H 1 1
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+10/4/2007 |
+|
+Good and clean upgrade of the classical Catapult.
+For me, it is better than the original and than the Arrow IV upgrade.
+My only complain is the Targeting Computer. It does not really fit with the fire support role. You could drop it for another Double Heat Sink (allowing you to jump and fire all 4 ER Medium Lasers).
+Nice job. |
+Cowboy |
+5 |
+10/4/2007 |
+|
+Well, I like it.. and If I didn't before I read your fluff, I did after wards.
+Great job on this mech! |
+Ironraven |
+0 |
+10/3/2007 |
+|
+Nice upgrade. I like the expanded ammo bays, those open up a lot of possibilities. And the improved laser suite is a good call- better range on the defense. My only head scratch is the the TC- for a fire support mech that uses its lasers defensively, I'm not sure if I like the cost when what you should be doing if you are out of ammo is bugging out; I'd rather see another half ton scrounged from somewhere and an AMS or ECM in here for defense.
+Only grumble is the spacing issues in the readout. The HTML is pretty easy- look at the source of other's readouts, that will show you what you need. HTML is pretty much plug and chug- either that, or at least use the pre tag. |
+|

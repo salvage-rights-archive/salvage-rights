@@ -1,0 +1,183 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=14505
+WAYBACK CAPTURE: 20101014221935
+FILE: pages/solaris7/s7_design_battlemech_14505.html
+TITLE: Top Fuel TPF-1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14505
+WEDNESDAY, OCTOBER 06, 2010
+144 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14505 ]
+Top Fuel TPF-1
+Level: Custom Level 2 / 3075
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 25 Tons
+Designer: Cuchulainn
+Armory: Star League Archives: N&B + Others
+Top Fuel SSW (Solaris Skunk Werks) File
+Faction Availability
+Technical Readout
+Type/Model: |
+Top Fuel; TPF-1 |
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+25 tons |
+Chassis: |
+Marsh Customs Light |
+Power Plant: |
+Nissan 275 Extralight Fusion |
+Walking Speed: |
+118.8 km/h |
+Maximum Speed: |
+183.6 |
+Jump Jets: |
+None |
+Jump Capacity: |
+|
+Armor Type: |
+Starshield Light Standard |
+Armament:
+4 Agra 3L Medium Lasers
+Manufacturer:    Marsh Customs
+Communications System:    Sipher Security Plus
+Targeting & Tracking System: Matabushi Sentinel
+Overview:
+For LC's WAKAMOLE Tourney
+The succession Wars had not been good to the Marsh and McQuillen families. After the fall of the Star League, they moved together to the game world of Solaris VII. Top flight talent is always needed to support the arenas, and through the years the two families stayed close. The fall of the League had erased almost all record of the Open Trials held on Solaris VII, but the Marshs guarded closely the record and legend of their progenitor's brush with fame. Through the upheavals of the intervening centuries, time dimmed those memories, but somehow never put them out completely. The Wobbie temper tantrum inspired the current keeper of that history, Aileen Marsh, to once again hit the design drafting board and use her arena inspired ideas to fight the zealots. The first design to come of that is the Top Fuel , and it's designed to do two things. "Go fast and shoot s**t"
+Capabilities:
+The Top Fuel has one design philosophy, and that is "speed is life". With a top speed in excess of 200 kph (with the MASC system engaged), this mech moves faster than many VTOL aircraft. With four medium lasers and all that speed, the Top Fuel excels at working into advantageous angles and coring the relatively light rear armor on most mech's.
+The trade off is the mech's thin armor shell surrounding the fragile XL engine. In fact, it might be said that the Top Fuel is a walking crater looking for a time and a place to happen.
+Notable Personalities:
+Aileen Marsh , Head Technician
+Ms. Marsh is an extremely skilled scrounger and a mechanical genius. As one of the most sought after firms for low-cost, high quality reapirs, her company Marsh Customs is known throughout the game world's lower rated stables for keeping their mech's fighting when no one else could. Ms. Marsh takes great pride in keeping the family tradition alive, and operates under the motto It ain't pretty, but it gets the job done.
+Horatio "Skeeter" Marsh , Marsh Customs Test Pilot
+Cousin to the Marsh Family, Horatio is a failed arena fighter whose father got him a job with his cousin testing the designs no one else wanted to test. He is a fairly skilled pilot, but he has an infatutation with motorsports. Horatio is very superstitious, and insists on cluttering his cockpit with good luck charms and talismans. You can always tell when a 'Mech that belongs to the Skeeter is on the field, because of the over the top, completely uneccesary wing he bolts to the back of his mech. His current ride, christened by him the Top Fuel, might actually need it.
+Technology Base: |
+Inner Sphere |
+25.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+4,540,417 C-Bills |
+BV2: |
+1,025 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Endo-Steel |
+1.50 |
+Internal Locations: 1 HD, 1 CT, 2 LT, 2 RT, 2 LA, 2 RA, 2 LL, 2 RL |
+Engine: |
+275 |
+XL Fusion Engine |
+8.00 |
+Walking MP: |
+11 |
+Running MP: |
+17 (22) |
+Jumping MP: |
+0 |
+Heat Sinks: |
+10 - Single (10 in engine) |
+0.00 |
+Gyro: |
+GyroStandard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+72 points - Standard Armor |
+4.50 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+8 |
+11 |
+Center Torso (rear): |
+|
+2 |
+R/L Torso: |
+6 |
+10 |
+R/L Torso (rear): |
+|
+2 |
+R/L Arm: |
+4 |
+5 |
+R/L Leg: |
+6 |
+8 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+MASC |
+CT |
+0 |
+1 |
+1.00 |
+2 Medium Lasers |
+RT |
+6 |
+2 |
+2.00 |
+2 Medium Lasers |
+LT |
+6 |
+2 |
+2.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 2 |
+Points: 10 |
+14 |
+2 |
+2 |
+0 |
+0 |
+1 |
+0 |
+Structure: 1 |
+|
+Special Abilities: ENE, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+10/7/2010
+Ice Hellion
+A nice fast Light 'Mech for those able to afford it.
+10/7/2010
+5   Commander J.
+This is a best you can do with a light 'Mech. I also would build a 'Mech like this.
+Is there a reason not to use ferro-fibrous armor and add some more of it? Or double heat sinks on year 3070? They are not costing much more...
+Design Updated on 10/6/2010 6:02:11 PM
+Design Updated on 10/6/2010 5:57:59 PM

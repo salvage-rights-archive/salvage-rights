@@ -1,0 +1,151 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8375
+WAYBACK CAPTURE: 20071014042830
+FILE: pages/solaris7/s7_design_battlemech_8375.html
+TITLE: Tenchi THL-3P
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8375
+SATURDAY, MAY 05, 2007
+60 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8375]
+|
+Tenchi THL-3P |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+30 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 24, 3060 |
+** FOR LOKI USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model:    Tenchi THL-3P
+Tech:  Inner Sphere / 3060
+Config:        Biped BattleMech
+Rules: Level 2, Standard design
+Mass:  30 tons
+Chassis:       Endo Steel
+Power Plant:   270 GM XL Fusion
+Walking Speed: 97.2 km/h
+Maximum Speed: 151.2 [162.0] km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+1 Medium Laser
+1 ER Large Laser
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+------------------------------------------------------------------------------
+==Overview:==
+A more interesting mech of its purpose, the Tenchi has a sniper capability nad
+a high top speed plus a sword making the Tenchi a feared enemy to be seen. of
+its use it is commonly seen as a mobile sniper mech that is hard to hit and
+carries a wide variety of weapons at its disposal. its main weapon a ER large
+laser is the Main weapon that allows it to shoot at targets that are at a
+distance while its sword topped with a triple strength Myomer allows it to
+punch twice as hard as well as making the sword a feared weapon as well.
+the Tenchi is also able  run near as fast as the Fire moth allowing it to
+pursue most anything with ease.  it is wndered why its not a infighter but it
+is explained by giving theTenchi a long range weapon the pilot will use it
+until  a good amount is done then a group of 3 will run up and shoot at backup
+while one goes and attacks the target with its sword.
+==Capabilities:==
+The tenchi has a high top speed and varied weapons, giving  it a varied punch
+at different ranges. it also contains  a backup weapon in case of its main
+weapons are destroyed.
+its main advantage comes from its speed and its ability to adapt to the
+situation in case what was reported wasn't there or  it has a weapon
+destroyed.
+its incursion of a triple strength myomer gives it a good advantage when
+combined with the sword givingthe sword twice the power of a regular sword and
+gives it a faster speed than regular when engaged.
+==Battle History:==
+THe Tenchi is relativley a good mech with some flaws in  combat bbut overall
+gets the job done fast. its fast speed can give it cover while its sword
+protects it up close, giving this a devastating combo of damage in farther
+ranges as well as up close.
+==Variants:==
+there  is really only one variant but some other variants are rumored to be
+produced on luthien.
+==Deployment==
+these mechs are commonly deployed with two other mechs called the Wendigo and
+the Talos.
+--------------------------------------------------------
+Type/Model:    Tenchi THL-3P
+Mass:  30 tons
+Equipment: Crits    Mass
+Int. Struct.:  51 pts Endo Steel    14      1.50
+(Endo Steel Loc: 3 LA, 3 RA, 3 LT, 3 RT, 1 LL, 1 RL)
+Engine:        270 XL Fusion        12      7.50
+Walking MP:   9 [10]
+Running MP:  14 [15]
+Jumping MP:   0
+Heat Sinks:     10 Double [20]       0       .00
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Triple Strength Myomer:      6       .00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       .00
+Armor Factor:  104 pts Standard      0      6.50
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     10 14
+Center Torso (Rear):  5
+L/R Side Torso:    7      10/10
+L/R Side Torso (Rear):      4/4
+L/R Arm:   5      10/10
+L/R Leg:   7      14/14
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Medium Laser   LT      3   1      1.00
+1 ER Large Laser CT     12   2      5.00
+1 C³ Slave Unit  HD      0   1      1.00
+1 Sword  RH  2      1.50
+--------------------------------------------------------
+TOTALS: 15  63     30.00
+Crits & Tons Left:  15       .00
+Calculated Factors:
+Total Cost:        5,931,640 C-Bills
+Battle Value:      883  (+73 for C³)
+Cost per BV:       6,717.6
+Weapon Value:      536 / 536 (Ratio = .61 / .61)
+Damage Factors:    SRDmg = 12;  MRDmg = 6;  LRDmg = 2
+BattleForce2:      MP: 9,  Armor/Structure: 3/1
+Damage PB/M/L: 2/1/1,  Overheat: 0
+Class: ML;  Point Value: 9
+Specials: c3s |
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Tigershark |
+3 |
+5/6/2007 |
+|
+I think this mech is a custom mech on megamech rechs mech pack except its a heavy Draconis mech. |
+Ice Hellion |
+0 |
+5/6/2007 |
+|
+The only trouble I have with this 'Mech is the TSM. It is hard to activate and hard to keep working.
+Instead of going for Double Heat Sinks, try something with simple ones. |
+|

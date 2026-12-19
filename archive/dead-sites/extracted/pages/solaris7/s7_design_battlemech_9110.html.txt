@@ -1,0 +1,350 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9110
+WAYBACK CAPTURE: 20071011033712
+FILE: pages/solaris7/s7_design_battlemech_9110.html
+TITLE: Stinger RF-2
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9110
+SATURDAY, OCTOBER 06, 2007
+UPDATE: 10/6/2007
+27 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9110]
+|
+Stinger RF-2 |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+20 Tons |
+Designer: |
+TechWarrior |
+Armory: |
+Skilpadde Armory Inc. |
+|
+Faction Availability |
+|
+Outworlds Alliance |
+Periphery |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE APRIL 7, 2880 |
+** FOR MI2 USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model:      Stinger RF-2
+Tech:  Inner Sphere / 2750
+Config:       Biped BattleMech
+Rules: Level 2, Modified design
+Mass: 20 tons
+Chassis:     Standard
+Power Plant:     120 Nissan Fusion
+Walking Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets: 4 Pitban LFT-20 Standard Jump Jets
+Jump Capacity: 120 meters
+Armor Type: Ferro-fivrous
+Armament:
+1 Defiance B3M Medium Laser
+1 Federated 2-Shot SRM 2
+Manufacturer: Skilpadde Armory Inc.
+Location: Ferris
+Communications System: Sony MST-15
+Targeting & Tracking System: Begal Active Probe
+==Overview:==
+2892: This is the upgrade to the Stringer RF-1. The RF-1 did not have Jump
+Jets, FF armor, or case. As armor had to be dropped in order to make these
+modifications some MechWarriors were concerned, while others were quite
+excited even with the lose of one medium laser and half the armor. Now they
+would have better maneuverability and case for the ammo.
+Most Inner Sphere Stingers have six jump jets; this is not an option in the
+Outworlds Alliance in most armories due to the cost of importing them or the
+manufacturing ability to produce jump jets. Most armories have limited
+facilities at this time. With the continuous Succession Wars Mech parts and
+weapons are at a premium much of the time, not to mention the Federated Suns
+and the Kuritans have made agreements not to supply the Outworlds Alliance so
+as not to tip the balance in one or the others favor.
+Ferris does have contacts in the Taurian Coordinate that are useful but they
+also have supply issues.
+==Capabilities:==
+The RF-2 was designed to assist in its primary role of reconnaissance. It has
+the same speed as the RF-1, but with the addition of four jump jets it is much
+more capable of fulfilling the role of a reconnaissance in areas that jump
+capability is either necessary or would enhance the probability of success.
+Loss of armor between the two Mechs was a major concern but the addition of
+case for the SRM-2 ammo mollified some of the detractors.
+As the warriors become accustomed to the new design they are becoming very
+adapt at using the jump jets. While the DFA is not a recommended maneuver the
+warriors are practicing when they believe they are not being observed.
+Unfortunately many trees and cactus in training areas or rural areas have been
+found flattened with burn marks and Stinger foot prints in the area. This is
+upsetting some of the locals and certain green peace groups (though small in
+number.)
+As older models are brought in for overhauls or refits most will be modified,
+as equipment is available. Not all the RF-1's will be able to be refit due to
+lack of equipment. It was thought to modify some with two jump jets, the new
+FF armor, and case for the ammo but it was decided that a minimum of four JJ
+was really the minimum that should be used. All extra jump jets would be used
+for spare parts for the time being.
+With one Medium Laser, an SRM-2 with case, FF armor, and new Jump Jets this
+Mech is now the new Model of Stinger for the planet Ferris.
+Many combat simulations against known Mechs of similar capabilities and weight
+have been used. Eventually it is pilot skill that normally wins the day, in
+that light and with the new training facilities on Ferris it has been
+determined that MechWarriors will be given extensive training similar to
+Aerospace pilot training. Training periods will now be extended six months
+before cadets are given the title MechWarrior.
+==Battle History:==
+This was thought to be a minor skirmish with raiders in which this model would
+be involved. Unfortunately this was with novice MechWarriors at the controls.
+Though giving a good accounting of themselves, they had to learn the hard way
+that the Stinger RF-2 is still only a light Mech. Even with its enhanced
+capabilities it is still no match for some of the newer, or heavier designs.
+Especially when piloted by raiders. Raiders generally have some battlefield
+experience.
+These raiders seemed to be attempting to loot a winery; wine is becoming a
+major export of the planet Ferris with a few of its wines becoming quite
+renowned even outside the Outworlds Alliance.
+The raiders must have planned that the winery wouldn't be heavily guarded.
+They brought a dozen transports with cages mounted on the beds, so wine was
+not their only item of procurement. As hundreds of people work at the wineries
+and in the fields it would seem slaves was also on their mind,
+The 23rd Recon Lance was alerted to the raiders presence when they saw a small
+village on fire close to their patrol route. They moved into an area close to
+the village and took note of the village in the final moments of destruction.
+They reported to headquarters that two Locust, one Wasp, and two Griffins with
+supporting infantry were ransacking the village. The lance was spotted while
+reporting to headquarters, the two Locusts moved to engage with the Wasp
+moving to circle from the west. The Griffins seemed to ignore them staying
+with the infantry.
+The lance leader decided to pull back a bit before engaging the three light
+Mechs putting a large hill between his lance and the Griffins. This was a
+mistake. As the three raiders moved to keep them occupied the two fifty-five
+ton Mechs used the hill for cover while closing the distance. By the time the
+Griffin's sprang their trap the two Locusts were in a bad way with a lot of
+armor melted off. Just as the Wasp took two hits in the right leg that froze
+an actuator the Griffin's moved in to assist.
+With both Griffins firing their PPC's at nominal range the Stingers were at a
+great disadvantage. These were seasoned warriors in the Griffins they had the
+upper hand and showed their battle experience in combining their firepower on
+one Stinger at a time going for disabling shots to arms and legs. Once they
+had one of the Stingers off balance they would fire their LRM-10s destroying
+more armor as they approached. The tide turned quickly in the raiders favor.
+In minutes one of the Stingers was down though the pilot ejected safely.
+The lance leader called for a withdrawal hoping to put distance between his
+lance and the Griffins, this was not to be as the Griffins had maneuvered the
+lance so that they now had the Griffins in the middle of their escape route
+with the other three Mechs now with supporting infantry closing on the other
+side. There was a large lake to the east blocking their path. Knowing that if
+they tried to wade out through the lake it would slow them down making them
+excellent targets for the Griffins. It was during these few seconds of
+indecision that the lance leader died from a combined headshot from both
+Griffins.
+The last two Stingers made a break for the last avenue of escape their speed
+wasn't enough to get away clean as both Griffins decided to send them both
+parting PPC gifts.
+By this time enough armor had been lost that both Stingers were damaged to the
+point of being combat inefficient. One Stinger had its SRM-2 the other had its
+Medium laser neither had all their jump jets operational any longer.
+Fortunately the raiders decided not to push on to the winery instead they took
+prisoners from the village and drug off what they believed was salvageable
+from the two downed Stingers.
+The worst was yet to come after all the battle reports were reviewd. The
+raiders were not seen landing or leaving even though it was confirmed that
+they had used a medium sized dropship. This is of much concern.
+==Variants:==
+There are no plans for any variants at this time do to lack of parts.
+==Deployment==
+Currently this variant of Stinger is only being produced in limited numbers
+for the planet Ferris armed forces.
+--------------------------------------------------------
+Type/Model: Stinger RF-2
+Mass: 20 tons
+Equipment: |
+Crits |
+Mass |
+Int. Struct.: 33pts Standard |
+0 |
+2.00 |
+Engine: 120 Fusion |
+|
+|
+Walking MP:        6 |
+|
+|
+Running MP:       9 |
+|
+|
+Jumping MP:       4 |
+|
+|
+Heat Sinks: 10 Double [20] |
+18 |
+.00 |
+(Heat Sink Loc: 1 LA, 2 RA, 2 LT, 2 RT) |
+|
+|
+Gyro: |
+4 |
+2.00 |
+Cockpit, Life Supt., Sensors: |
+5 |
+3.00 |
+Actuators: L: Sh+UA+LA+H  R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: 63 pts Ferro-Fibrous |
+14 |
+3.50 |
+(Armor Crit Loc: 1HD, 2 LA, 3 RA, 3 LT, 3 RT, 2 CT |
+|
+|
+Equipment:
+Crits Mass
+Int. Struct.:
+Engine:
+Walking MP: 6
+Running MP: 9
+Jumping MP: 4
+Heat Sinks:
+(Heat Sink Loc: 1 LA, 1 RA, 2 LT, 2 RT)
+Gyro:
+Cockpit, Life Supt., Sensors:
+Actuators:
+Armor Factor:
+(Armor Crit Loc: 1 HD, 2 LA, 3 RA, 3 LT, 3 RT, 2 CT)
+|
+Internal
+Structure |
+Armor
+Value |
+Head: |
+3 |
+9 |
+Center Torso: |
+6 |
+8 |
+Center Torso (Rear): |
+2 |
+|
+L/R Side Torso: |
+5 |
+7/7 |
+L/R Side Torso (Rear): |
+|
+2/2 |
+L/R Arm: |
+3 |
+6/6 |
+|
+L/R Leg: |
+4 |
+7/7 |
+|
+Internal Armor
+Structure Value
+Head: 3 9
+Center Torso: 6 8
+Center Torso (Rear): 2
+L/R Side Torso: 5 7/7
+L/R Side Torso (Rear): 2/2
+L/R Arm: 3 6/6
+L/R Leg: 4 7/7
+Weapons and Equipment |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+|
+1 Medium Laser |
+RA |
+3 |
+|
+1 |
+1.00 |
+|
+1SRM-2 |
+LA |
+2 |
+50 |
+2 |
+2.00 |
+|
+(Ammo Locations: 1 LT) |
+|
+|
+|
+|
+|
+|
+Case Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+|
+4 Standard Jump Jets: |
+LL/RL |
+|
+|
+4 |
+2.00 |
+|
+TOTALS: |
+|
+5 |
+|
+71 |
+20.00 |
+|
+Crits & Tons Left: |
+|
+|
+|
+7 |
+.00 |
+|
+--------------------------------------------------------
+7     .00
+Calculated Factors:
+Total Cost: 1,730,640 C-Bills
+Battle Value 2: 441 (old BV = 396)
+Cost per BV2: 3,924.35
+Weapon Value: 105 / 105 (Ratio = .24 / .24)
+Damage Factors: SRDmg = 6; MRDmg = 1; LRDmg = 0
+BattleForce2: MP: 6, Armor/Structure: 2/2
+Damage PB/M/L: 1/1/-, Overheat: 0
+Class: ML; Point Value: 4
+5       71  20.00
+63 pts Ferro-Fibrous 14 3.50 L: Sh+UA+LA+H R: Sh+UA+LA+H 16 .00 5 3.00 4 2.00 10 Double [20] 18 .00 120 Fusion 6 4.00 33 pts Standard 0 2.00 20 tons Stinger RF-2
+Beagle Active Probe Sony MST-15 Ferris Skilpadde Armory Inc. Ferro-fibrous Ferro-Fibrous 120 meters 4 Pitban LFT-20 Standard Jump Jets 97.2 km/h 64.8 km/h 120 Nissan Fusion Standard 20 tons Level 2, Modified design Biped BattleMech Inner Sphere / 2750 Stinger RF-2 |
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+TechWarrior |
+0 |
+10/10/2007 |
+|
+In the Outworlds Alliance there are three prominent light mechs, Locust, Stinger, Wasp. I have not read of any planet in the Outworlds Alliance that can produce or afford more than one design. Following the armory history on Ferris they were able to procure a Stinger they use this a the standard light mech design until the Mongoose arrived. I believe the "Overview" section on this page explains the rest. (Just trying to stay with the story line of the armory.) |
+Ironraven |
+0 |
+10/9/2007 |
+|
+Interesting upgrade, but with the Wasp, it very existence is a bit of a head scratcher. The loss of mobility by removing jump jets doesn't make up for the CASE, in all honesty- rather than dieing all at once in an ammunition explosion, you get your mech cut out from under you in little pieces. Mech this light, speed is life.
+|
+Ice Hellion |
+0 |
+10/6/2007 |
+|
+This is not a Stinger but nearly a Wasp.
+I would drop the Double Heat Sinks as you do not get to use them and it seems a bit too much high tech for the era and the place.
+The use of Ferro-Fibrous is plausible as for the CASE I am unsure.
+An interesting job that slightly increase the efficiency of this light 'Mech.
+And the fluff was nice to read. |
+|

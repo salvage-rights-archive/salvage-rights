@@ -1,0 +1,113 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2618
+WAYBACK CAPTURE: 20010531235854
+FILE: pages/solaris7/s7_old_weapons_2618.html
+TITLE: Blow-Chunks Armor
+
+|
+Custom Weaponry |
+Blow-Chunks Armor |
+BattleMech |
+|
+Blow-Chunks Armor was originally something a friend of mine was talking about, so I converted it to fit a mechs armor system.
+Blow-Chunks Armor is a silver liquid that has an extremly high ability to congeal to itself (surface tention). It sticks over the external armor of a mech to provide additional defence. The inertia of a projectile is channeled through the armor (around the exterior of the mech) and discharges off the opposite end of the mech.
+In laymens term, if you get shot, it "Blows-Chunks" off the exterior of the armor.
+To those who skip to the important parts, it halves impact damage (getting shot, hit by physical attacks, etc.)- at the cost of limited heat dissapation due to inabling the heatsinks from funtioning proporly. Also, due to the laser reflective tendancies of the Blow-Chunks Armor, 25% of laser damage is reduced. Explosive damage is unaffected.
+After damage equal to half the mech's basic armor is dealt, the Blow-Chunks Armor is blown off. (Removing all bonuses and allowing all heatsinks in the area to work proporly, and the weight is removed)
+Personal Notes:
+- for all munchkins seeing an easy rip-off, everyone remember that this is the "Blow-Chunks Armor" and flame the hell outta anyone who rips it off inappropriately.
+- constructive comments are requested, this system needs proper balanceing and alterations.
+- this is a prototype, alterations are standard to new development.
+- if believed unappropriate for current development, give your opinion.
+- the personal notes are mostly smartass comments, ignore them if you please.
+|
+|
+Notes:  *Take base armor weight, add 50% for Blow-Chunks*
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+N/A |
+N/A |
+N/A |
+N/A |
+|
+|
+Weight: |
+* |
+|
+Damage: |
+N/A |
+Heat: |
++50% |
+|
+Criticals: |
+N/A |
+Ammo: |
+N/A |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+Symon
+5/27/2001 2:31:05 PM |
+|
+|
+This system has merit, but needs quite a bit of work. It
+seems that you based this system off of reactive armor
+plating. That system "blows back" when struck by a
+projectile, giving it better armor. I would incorperate
+that into this system. Also, I don't think that an energy
+weapon would be affected by this system, and that should
+also be reflected in the design. As for explosive rounds,
+I would direct hits as solid rounds, and indirect hits as
+you have posted here. The name is... interesting... but
+needs work. |
+|
+|
+DrMeatballs
+3/30/2001 5:52:30 AM |
+|
+|
+Just out of interest how do you differentiate between
+explosive and impact weapons you would need to just say
+ballistic attacks as normal AC rounds are explosive(High
+Explosive Armor Peircing) this would also save a lot of
+trouble with epople with both normal and cluster rounds in
+ther lbx acs. |
+|
+|
+thunder
+3/7/2001 1:17:59 PM |
+|
+|
+Taking this seriously instead of instantly flaming it as
+munchkin, It has merit and it does need work (Fluff, Lots
+of Fluff). I see it as to advanced for the near future
+battle tech 3070ish. Right now the biggest thing that
+annoys me is the name. Right now the name is in the
+bathroom humor range instead of the name of a serious
+weapon. |
+|
+|
+|
+Overall Rating
+|

@@ -1,0 +1,230 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9010
+WAYBACK CAPTURE: 20071014093500
+FILE: pages/solaris7/s7_design_battlemech_9010.html
+TITLE: Intruder INT-1GE
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9010
+MONDAY, SEPTEMBER 24, 2007
+UPDATE: 9/29/2007
+37 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9010]
+|
+Intruder INT-1GE |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+85 Tons |
+Designer: |
+Cowboy |
+Armory: |
+Garrett-Ericson |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE DECEMBER 27, 3063 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 340 |
+27T |
+Gyro: |
+Standard |
+4T |
+Walk: |
+4 [5] MP |
+Run: |
+6 [8] MP |
+Jump: |
+4 MP |
+Double Heat Sinks: |
+16 [32] |
+6T |
+|
+13 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+4.5 |
+16.5 |
+Head |
+3 |
+9 |
+Center Torso |
+27 |
+41/13 |
+L/R Torso |
+18 |
+27/9 |
+L/R Arm |
+14 |
+28 |
+L/R Leg |
+18 |
+36 |
+|
+|
+Standard |
+Battle Value: |
+2028 |
+|
+C-Bill Cost: |
+11,385,394 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Laser |
+LT |
+2 |
+5 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Large Laser |
+RT |
+2 |
+5 |
+2 |
+Medium Laser |
+RT |
+2 |
+2 |
+2 |
+Medium Laser |
+CT |
+2 |
+2 |
+1 |
+Medium Laser |
+H |
+1 |
+1 |
+1 |
+Targeting Computer |
+LT |
+4 |
+4 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+2 |
+Jump Jets |
+LT |
+2 |
+2 |
+2 |
+Jump Jets |
+RT |
+2 |
+2 |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+2 |
+Triple-Strength Myomer |
+RA |
+2 |
+0 |
+2 |
+Triple-Strength Myomer |
+LA |
+2 |
+0 |
+1 |
+Triple-Strength Myomer |
+LL |
+1 |
+0 |
+1 |
+Triple-Strength Myomer |
+RL |
+1 |
+0 |
+|
+Totals |
+|
+47 |
+24 |
+Overview: |
+Garrett-Ericsons design team was troubled with one flaw that we have had over the course of our production line models. It has appeared from our past endeavors we have been unable to produce an assault line battlemech that is capable of full speed. Our design team went to work, first deciding which tonnage would best suit a fast moving assault battlemech, and then what armament and armor we could put on such a beast. We coupled this with a desire for survivability away from supply lines, and a decent ratio of heat to dissipation.
+We finally settled on the 85 ton battlemech which we couldn't help but name the "Intruder" .
+|
+Capabilities: |
+At first glance you might notice this battlemech doesn't carry any of our usual large weapons. We did not add a Gauss Rifle, nor did we add a massive autocannon. Instead we went for pure survivability away from supply lines. The array of laser weaponry that we have added to the battlemech, give it an easy surviveability far from supply lines.
+Of course with almost any laser design you are going to have some massive heat build up, and we did do a decent job of taking care of this problem. However, in the unlikely event that an alpha strike is needed, while jumping through the air, we did add tripple strength myomer so that the pilot can easily continue to battle.
+|
+Configuration / Variants: |
+There are no known variants of this battlemech at this time. |
+Battle History: |
+On the backwater planet of Tergia, the Intruder was instrumental in the eventual defeat of the mercenary unit assaulting the planet. Even though the Mercenary unit was attacking they were completely unprepared for several battlemechs that did not rely on ammunition.
+The original plan was to cut the defending units off from supply lines and then slowly but surely weed them out. The attacking mercenary unit was completely not ready to fight something that did not need continued re-loading of it's ammunition bays.
+|
+Deployment: |
+Deployed exclusively by House Davion most of these units have been sent to shore up units who are typically farther away from supply lines, and in need of a larger battlemech that can sustain for a longer time away from supply lines.
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Cowboy |
+0 |
+9/29/2007 |
+9/29/2007 |
+Updated it to a 3060 design, When I originally entered it I had the production year as 3063 anyway.. I don't know why it read 3050 I guess I forgot to click that..
+( probably makes Ice Hellion's remark about it fitting the era moot. )
+POD- I couldn't figure a way to keep the heat management decent with er lasers, or to add small lasers. I realize it is a short range fighter, with only 2 decent ( and that is relative) ranged weapons.. However, getting up close, and punching with both arms.. is a deadly combination which is why the extra speed is needed... Tell ya what though, download the file, work out how the ER's would work and you can upload it to your armory as a variant employed by your armory :-). Might be able to make up some interesting fluff.. So just like a standard mech, ( example the thunderbolt) some other house has salvaged one and made their own variant.
+Thanks for all your reviews. |
+Ice Hellion |
+0 |
+9/28/2007 |
+|
+Nice laser boat for the period.
+Ironraven is right: you cannot have a Targeting Computer in 3050, it was invented in the Inner Sphere several years later. This means you have some free tons to deal with.
+Managing to activate the TSM would be a little tricky but still possible.
+A decent laser boat for the 3050 era (which means not a lot of ER Lasers).
+|
+Ironraven |
+0 |
+9/25/2007 |
+|
+As a 3050 mech, I'm not sure if you're able to get the TC yet.
+Other than that... another always alpha laser boat with TSM. *shrugs* Not the most inspired, but the the fluff is better than most of its ilk. |
+Prince of Darkness |
+0 |
+9/24/2007 |
+|
+If you run 5 and alpha strike, you can bump the heat up to where it needs to be...and you basically need to do the same thing, but fire three less medium lasers to keep it running. After that, I cannot see an easy way to use the extra speed.
+I'd suggest some small lasers and to switch some of the lasers to their ER coursins, as you are too short-ranged in this configuration. |
+|

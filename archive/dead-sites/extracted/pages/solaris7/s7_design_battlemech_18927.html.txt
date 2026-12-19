@@ -1,0 +1,102 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18927
+WAYBACK CAPTURE: 20140404004716
+FILE: pages/solaris7/s7_design_battlemech_18927.html
+TITLE: Fireburst CLP-1G
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18927
+SATURDAY, FEBRUARY 08, 2014
+56 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18927 ]
+Fireburst CLP-1G
+Level: Custom Level 2 / 3058
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 75 Tons
+Designer: Quickdraw Crobat
+Armory: Drakefire Company Armory
+Fireburst CLP-1G
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3056 |
+Extinct By: | Never |
+Chassis: | Drakefire Bismuth I Endo-Steel |
+Power Plant: | Aptera 300 Fusion XL Engine |
+Cruising Speed: | 43.2 km/h |
+Maximum Speed: | 64.8 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Pinnacle Whelp Scale Standard Armor |
+Armament: |
+2 Drakefire Jonquil II ER Large Lasers |
+3 Drakefire Puncture LRM-15s |
+1 Northop Grumman Formicida C3 Computer (Slave) |
+1 Northop Grumman Bumbershoot Guardian ECM Suite |
+Manufacturer: | Drakefire |
+Primary Factory: | Stoop |
+Communications System: | Drakefire Blackbuck |
+Targeting and Tracking System: | Northop Grumman Catfish |
+QKD-CR0's Note: The secondary (1F) variant of this 'mech is nearly a carbon copy of the Fireburst loadout I use in my Orion V in Mechwarrior Online. The locations of some equipment (mostly the LRM racks) has changed, but the 'mech is otherwise identical.
+Overview
+Missile support 'mechs are popular. This is true regardless of whether or not anybody wishes to believe it- otherwise designs such as the Catapult, Longbow, and Dervish simply wouldn't exist to begin with. However, all of these 'mechs have various issues- perhaps their backup firepower can't operate at the same range as the 'mech is intended to stand at. Perhaps the armor is paper-thin. Perhaps there just isn't any backup weaponry at all.
+The Fireburst is intended to address these issues, and does so with varying degrees of success. It cannot be denied that this machine is a deadly provider of fire support, though, with which the Drakefire Company is quite satisfied.
+Capabilities
+As a fire-support 'mech, the Fireburst is not intended to expose itself to heavy fire when it can be avoided. With this in mind, the machine was granted a massive 300 XL power plant. This has saved tonnage while leaving it at the typical speed of such machines- and that tonnage was immediately put to use bulking up its long range firepower.
+Most heavy-class missile support 'mechs mount only two missile launchers, to a maximum of 40 missiles per volley. The Fireburst breaks that limitation by carrying a triad of LRM-15 racks, for a 45-missile strike size. Four full tons of ammunition give the pilot roughly ten volleys of missiles to play with- not the largest ammunition bins available, but certainly plenty for most single encounters.
+This is where the Fireburst greatly deviates from the norm. Rather than the go-to medium lasers, this 'mech carries around a pair of Drakefire Jonquil ER Large Lasers. Not only can these weapons expose internal components to missile fire at the same range as the LRM racks are intended to be used, but they can also be used after the machine's ammunition bins have run dry to finish off crippled opponents or just keep the 'mech as a factor in a battle without bringing it into close range and exposing it to heavy return fire. As with most Drakefire machines that carry heavy energy weapons in the arm, the ER lasers' emitters are encased in their own dedicated heat sinks.
+To help improve performance, a C3 computer is mounted in the head, allowing the pilot to both increase the accuracy of their own support fire and make it easier for allies to support the pilot in the event a faster enemy bum-rushes them.
+Finally, just to make things difficult on any enemy attempting to target the Fireburst for retributive bombardment and allow it a chance to bombard from hidden positions, the center torso of the machine mounts a Guardian-type ECM suite.
+Deployment
+The Fireburst is only found within the Drakefire Company itself. That said, it is the go-to heavy missile support 'mech, and often paired with lighter missile support 'mechs.
+Known Variants
+The CLP-1F Fireburst drops the C3 computer in the head and a half-ton of armor from throughout the 'mech in order to mount an anti-missile system in the right shoulder. This is not a terribly popular variant, but it has been fielded now and then.
+Technology Base: | Inner Sphere | 75.00 tons |
+Chassis Config: | Biped | Cost: | 16,177,000 C-Bills |
+BV2: | 1,727 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 4.00 |
+Internal Locations: 1 LT, 1 RT, 4 LA, 4 RA, 2 LL, 2 RL |
+Engine: | 300 | XL Fusion Engine | 9.50 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 0 |
+Heat Sinks: | 14 (28) - Double (12 in engine) | 4.00 |
+Heat Sink Locations: 1 LA, 1 RA |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA    R: SH+UA+LA |
+Armor: | 224 points - Standard Armor | 14.00 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 8 |
+Center Torso: | 23 | 34 |
+Center Torso (rear): | | 12 |
+R/L Torso: | 16 | 22 |
+R/L Torso (rear): | | 10 |
+R/L Arm: | 12 | 22 |
+R/L Leg: | 16 | 31 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+ER Large Laser | RA | 12 | 2 | 5.00 |
+ER Large Laser | LA | 12 | 2 | 5.00 |
+2 LRM-15s | RT | 10 | 6 | 14.00 |
+LRM-15 | LT | 5 | 3 | 7.00 |
+Guardian ECM Suite | CT | 0 | 2 | 1.50 |
+C3 Computer (Slave) | HD | 0 | 1 | 1.00 |
+@LRM-15 (16) | RT | -- | 2 | 2.00 |
+@LRM-15 (16) | LT | -- | 2 | 2.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 7 | Points: 17 |
+4 | 2 | 2 | 2 | 0 | 3 | 0 | Structure: 3 | |
+Special Abilities: C3S, ECM, MHQ1, SRCH, ES, SEAL, SOA, LRM 1/2/2, IF 2 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+2/8/2014
+3   User D.W.
+I like the combination of ER largess with LRM's... Sorta brings to mind a MadCat variant. I am a personal NON fan of the C3 in any way since I cant find a good use for it and ECM sorta makes it wasted tons ( in my opinion). The only critical thing I see missing is some shorter range stuff. this is as stated a fire-support design but as we all know that usually doesn't work out as planned.
+2/8/2014
+Ice Hellion
+You could write in the fluff some connexions with the Timber Wolf or the Rakshasa.
+Good job (if the 'MechWarrior don't try to push it too hard alphastriking).
+Design Updated on 2/8/2014 2:45:54 AM

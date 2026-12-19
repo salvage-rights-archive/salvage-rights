@@ -1,0 +1,162 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=177
+WAYBACK CAPTURE: 20050908015231
+FILE: pages/solaris7/s7_design_battlemech_177.html
+TITLE: Griffin GRF-4D
+
+Griffin - GRF-4D : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #177
+MONDAY, NOVEMBER 24, 2003
+UPDATE: 10/22/2004
+137 DOWNLOADS
+Griffin GRF-4D |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Warhawk |
+Armory: |
+All about Griffins |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE OCTOBER 24, 2985 |
+** FOR LOKI USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 275 |
+15.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Standard Heat Sinks: |
+12  |
+2T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+5.5 |
+9.5 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+20/7 |
+L/R Torso |
+13 |
+20/6 |
+L/R Arm |
+9 |
+14 |
+L/R Leg |
+13 |
+18 |
+|
+Standard |
+Battle Value: |
+1048 |
+|
+C-Bill Cost: |
+4,918,356 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+1 |
+LRM-15 |
+RT |
+3 |
+7 |
+2 |
+Ammo (LRM-15) 8 |
+RT |
+2 |
+2 |
+1 |
+Heat Sink |
+H |
+1 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+|
+Totals |
+|
+13 |
+16.5 |
+|
+Overview: |
+The -4D variant of the Griffin was developed by Steiner engineers working with several MechWarriors of the Donegal Guards. While they liked the firepower of the -4C variant, they felt that it lacked enough firepower especially after the ammo was expended. Using both BattleROMs and first hand testimonials from Warriors that piloted the Griffin, Steiner engineers came up with the -4D variant. |
+Capabilities: |
+Rather than building the -4D from the ground-up as a new 'Mech, the Steiner engineers decided to simply modify existing -1N Griffins to this version. As such the only thing that really has changed with the design is the reallocated armor protection and the revised weapons suite.
+The main weapon no longer is a PPC, but has been replaced with a large laser in a similar mounting. The shoulder mounted LRM 10 has been upgraded to a larger LRM 15 with a similar ammunition storage bay. Visually the -4D is very similar to the -1N often confusing the battlecomputers on opposing 'Mechs. The new weapons mix also makes the Griffin feared as a scout hunter/killer. |
+Configuration / Variants: |
+Another odd variant of the Griffin only House Steiner makes use of it. One of the few lighter designs in constant use by Steiner forces, the Griffin is well regarded by many of its pilots. As such there are few variants of this particular variant. |
+Battle History: |
+One note worthy battle that involved the -4D Griffin took place during a raid by elements of House Marik's Ducal Guard. The elite unit was sent in a reprisal raid against several border worlds in Steiner space. The Ducal Guard didn't encounter any resistance until about five days after their dropships grounded when they ran into a scouting party of the 12th Lyran Guard. The Lyran scouting party was able to hold off the larger Marik force for several hours until reinforcements could arrive.
+Several Griffins of the -4C type were spotted with the Marik force so the Steiner commander sent her small number of -4Ds to neutralize them. At first the LRM barrages proved to be rather deadly for both sides, at least until the -4Ds came within range of their heavy lasers. Repeated hits from several heavy lasers sent several of the Marik 'Mechs to their graves. The battered Steiner force was able to neutralize the fire support element of the Ducal Guard. Because of their similar profile to the -4C, several -4Ds were able to inflitrate the Marik supply area and were able to destroy most of the supplies for the Ducal Guard. |
+Deployment: |
+House Steiner is the only Great House that makes full use of the -4D Griffin. Its strong showing against House Marik has raised its stock in the eyes of many commanders in the Steiner military. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Darkone2 |
+0 |
+11/25/2003 |
+|
+I like this better then the -4C. |
+|

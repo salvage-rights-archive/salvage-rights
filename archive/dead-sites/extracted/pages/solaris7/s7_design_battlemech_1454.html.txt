@@ -1,0 +1,213 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1454
+WAYBACK CAPTURE: 20050926033721
+FILE: pages/solaris7/s7_design_battlemech_1454.html
+TITLE: Triad TRI-A3D
+
+Triad - TRI-A3D : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1454
+THURSDAY, SEPTEMBER 18, 2003
+UPDATE: 12/11/2004
+124 DOWNLOADS
+Triad TRI-A3D |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+65 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+BMI (BattleMech Designer) File |
+Faction Availability |
+|
+House Liao |
+Inner Sphere |
+|
+Magistracy of Canopus |
+Periphery |
+|
+Taurian Concordat |
+Periphery |
+|
+BATTLEROM IMAGE JANUARY 31, 3063 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 260 |
+13.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+12 [24] |
+2T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Ferro-Fibrous |
+Tons |
+3.5 |
+11.5 |
+Head |
+3 |
+9 |
+Center Torso |
+21 |
+31/10 |
+L/R Torso |
+15 |
+22/7 |
+L/R Arm |
+10 |
+20 |
+L/R Leg |
+15 |
+29 |
+|
+Standard |
+Battle Value: |
+1543 |
+|
+C-Bill Cost: |
+6,299,151 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+LA |
+2 |
+5 |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+Gauss Rifle |
+RT |
+7 |
+15 |
+3 |
+Ammo (Gauss Rifle) 8 |
+RT |
+3 |
+3 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+2 |
+Double Heat Sink |
+LT |
+6 |
+2 |
+|
+Totals |
+|
+49 |
+28.5 |
+TRI-A4J |
+Battle Value: |
+1790 |
+|
+C-Bill Cost: |
+6,578,826 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+LA |
+3 |
+7 |
+1 |
+ER Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Gauss Rifle |
+RT |
+7 |
+15 |
+3 |
+Ammo (Gauss Rifle) 8 |
+RT |
+3 |
+3 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+LL |
+2 |
+2 |
+2 |
+Jump Jets |
+RL |
+2 |
+2 |
+|
+Totals |
+|
+19 |
+30.5 |
+|
+Overview: |
+Variant overweight note; the A4J has two less heatsinks, and will show up as overweight.
+The Triad is a recent Taurian take on the Cestus-6Y. While it uses a standard fusion engine, advanced construction materials concerning internals and armour allows the trio of main weapons to be retained - however, the two medium lasers are discarded, further specializing this design in the fire-support field.
+As with the CTS-6Y, the Triad uses twelve double heatsinks and carries three tons of ferro-aluminium slugs for the Gauss Rifle. The massive rifle is mounted in a special weapons housing, directing the force away from the centre of the BattleMech in case the Rifle explodes.
+In short, the cost is decreased while durability and range is increased. However, versatility is lost with the loss of the two medium lasers, and field commanders would be wise not to deploy the Triad without any close-range support. |
+Configuration / Variants: |
+The A4J is a jump variant, losing two heatsinks and switching the dual lasers with an ER PPC and an ER ML.
+While it loses some ranged punch, the increased mobility has made this variant very popular, and it has completely replaced the original in the production lines. |
+Deployment: |
+The Triad production runs commenced Taurus in 3065, and the fresh 'Mechs were primarily deployed within the Concordat Jaegers. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Quetzalcoatl |
+0 |
+1/29/2004 |
+|
+I like this mech. It almost looks undergunned, but the fact that it likes the dangerous XL or Light engine makes me look at it again. It's fairly low BV would make me pick this fairly often. |
+|

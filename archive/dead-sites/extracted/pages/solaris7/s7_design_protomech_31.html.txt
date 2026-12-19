@@ -1,0 +1,148 @@
+SOURCE: http://www.solaris7.com/TRO/ProtoMech/ProtoMechInfo.asp?ID=31
+WAYBACK CAPTURE: 20071013225948
+FILE: pages/solaris7/s7_design_protomech_31.html
+TITLE: Gnoll Proto
+
+SOLARIS7: PROTOMECH TECHNICAL READOUT: ARCHIVE ID #31
+TUESDAY, JULY 11, 2006
+UPDATE: 7/17/2006
+398 DOWNLOADS
+Gnoll Proto |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan |
+Tonnage: |
+8 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+Clan Wolf |
+Clan |
+|
+BATTLEROM IMAGE NOVEMBER 25, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: PROTOMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+500 kg |
+Engine: |
+Fusion 75 |
+2000 kg |
+Walk: |
+6 MP |
+Run: |
+9 MP |
+Jump: |
+5 MP |
+Heat Sinks: |
+0 |
+0 kg |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Location |
+800 kg |
+1900 kg |
+Head |
+2 |
+6 |
+Torso |
+8 |
+13 |
+L/R Arm |
+2 |
+4 |
+Legs |
+5 |
+8 |
+Main Gun |
+1 |
+3 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+kg |
+1 |
+LRM 3 |
+Torso |
+600 |
+1 |
+12 Shots LRM 3 |
+Torso |
+300 |
+1 |
+Streak SRM 2 |
+Torso |
+1000 |
+1 |
+5 Shots Streak SRM 2 |
+Torso |
+100 |
+1 |
+Machine Gun |
+Main Gun |
+250 |
+1 |
+10 Shots MG |
+Main Gun |
+50 |
+5 |
+Jump Jets |
+Torso |
+500 |
+|
+Total |
+|
+2800 kg |
+|
+Overview: |
+The ProtoMech was a new and radical discovery by the Star League Forces, as they annihilated Clan Smoke Jaguar. Little new information about these unorthadox designs has filtered back from Clan space about new developments within the ranks of these "Mini-Mechs".
+Recently, a new ProtoMech design has been seen by raiders into Clan Wolf territory. Originally mistaken as the smaller Centaur , the newly discovered Gnoll has a very similar weapons load with a much higer survival rate. |
+Capabilities: |
+The Gnoll weighs in two Tons heavier than the similar Centuar design. It is fast and Maneuverable, able to leap around, making it a difficult target even in open terrain. With a heavy load of Armor, it is a difficult target to take down.
+Like the Centaur , the Gnoll sports an "over the shoulder" array of missiles, including an LRM 3, for pegging targets at range, and a highly efficient Streak SRM Rack for mixing it up at closer ranges. Initial estimates would consider the limited ammunition for the SRM a vulnerability, but as the Gnoll is Jump-Capable, the 5 Rounds of Ammunition for the Launcher is usually pleanty due to the innacuracy of getting a target-lock while in the air. The Streak system conserves the Ammo for just the right time.
+The only other weapon on the Gnoll is an Anti-Infantry Machine Gun with enough Ammo to keep unarmored units at bay.
+Individually, the Gnoll Might not look like much of a threat, but as they are deployed in "Points" of five units, their "Plink-a-Dink" damage adds up quickly against standard Inner Sphere Medium 'Mechs. |
+Deployment: |
+With Clan Wolf's shift to the Crusader viewpoint, we expected to see ProtoMechs eventually being deployed. The introduction of a new design was unexpected, seeing as it is still rebuilding from its clash with Clan Jade Falcon. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Prince of Darkness |
+0 |
+3/23/2007 |
+|
+I like it. the lack of a laser weapon is a hinderance, but it carries enough ammunition for it's job.
+Good work. |
+Lonely Coyote |
+0 |
+7/17/2006 |
+|
+Edit: Increased speed from 5/8/5 to 6/9/5 because I just noticed it's still a 2 Ton engine.
+|
+|

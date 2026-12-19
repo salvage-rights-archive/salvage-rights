@@ -1,0 +1,90 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=15079
+WAYBACK CAPTURE: 20110726090330
+FILE: pages/solaris7/s7_design_battlemech_15079.html
+TITLE: Nightmare Prime
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15079
+WEDNESDAY, APRIL 20, 2011
+161 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15079 ]
+Nightmare Prime
+Level: Custom Level 2 / 3075
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Clan  Biped
+Tonnage: 100 Tons
+Designer: MechWarriorfreak
+Armory: Arc-Royal Mech Industries
+Nightmare Prime
+Rules Level: | Tournament Legal |
+Technology Base: | Clan |
+Chassis Config: | Biped |
+Production Year: | 3100 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 400 Fusion XL Engine |
+Cruising Speed: | 43.2 km/h |
+Maximum Speed: | 64.8 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Unknown Standard Armor |
+Armament: |
+1 ER PPC |
+1 Gauss Rifle |
+1 ER Large Laser |
+3 Heavy Medium Lasers |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Technology Base: | Clan | 100.00 tons |
+Chassis Config: | Biped | Cost: | 28,583,333 C-Bills |
+BV2: | 3,079 | Tech Rating/Era Availability: | F/X-X-D |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 5.00 |
+Internal Locations: 2 LT, 3 RT, 1 LA, 1 RA |
+Engine: | 400 | XL Fusion Engine | 26.50 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 0 |
+Heat Sinks: | 20 (40) - Double (16 in engine) | 10.00 |
+Heat Sink Locations: 1 CT, 1 RA, 1 LL, 1 RL |
+Gyro: | Standard | 4.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA    R: SH+UA+LA |
+Armor: | 307 points - Standard Armor | 19.50 |
+CASE Locations: LA | 0.00 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 31 | 47 |
+Center Torso (rear): | | 15 |
+R/L Torso: | 21 | 32 |
+R/L Torso (rear): | | 10 |
+R/L Arm: | 17 | 34 |
+R/L Leg: | 21 | 42 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+ER Large Laser | HD | 12 | 1 | 4.00 |
+Targeting Computer | RT | -- | 5 | 5.00 |
+3 Heavy Medium Lasers | RA | 21 | 6 | 3.00 |
+Gauss Rifle | LA | 1 | 6 | 12.00 |
+ER PPC | LA | 15 | 2 | 6.00 |
+@Gauss Rifle (16) | LT | -- | 2 | 2.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 10 | Points: 31 |
+4 | 7 | 7 | 4 | 0 | 4 | 1 | Structure: 5 | |
+Special Abilities: CASE, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+Design Updated on 4/21/2011 2:16:30 PM
+4/21/2011
+Ice Hellion
+Perhaps, you should optimise Heat Management in order to increase the overall firepower.
+4/21/2011
+Thunder
+Damage output is decent, you may want to upgrade to improved Heavy lasers depending on the era you're working in. Heat Balance is kinda lopsided at closer ranges. There isn't anything you wouldn't want to fire, but the heat spike is a bit extreme. Once again ER Medium lasers may be the answer, loss of damage is made up in extended range and being fired more often. The movement profile though somewhat quick is not the best solution. What you gain in defensive tonnage is lost in potential offensive capability. This effect is even more extreme when you consider the other alternative of dropping the engine tonnage. It's the choice of another point of movement, which does not allow the unit to achieve a higher defensive to hit modifier (Though it does allow for the highest common potential modifier to be achieved more often.), Or a complete extra suite of weapons. (Just saw the Vega posted. which covers most of the points about this mech. So don't mind me.)
+And Fluff. Is there a story behind your mechs? Or are you simply experimenting looking for a best design? Anything to help these postings be more then a pile of numbers which I will happily demolish with my bigger pile of numbers in orbit.
+4/20/2011
+3   Greywolf79
+It is a nice looking bunch of stats... But no fluff...

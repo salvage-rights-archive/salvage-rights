@@ -1,0 +1,93 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=215
+WAYBACK CAPTURE: 20000419222023
+FILE: pages/solaris7/s7_old_ships_215.html
+TITLE: Civilan Class Jumpship
+
+Civilan Class Jumpship
+Designer: e-mail-removed
+Tech: Standard
+Introduced: 2750
+Mass: 100 tons
+Length: 200 meters
+Width: 50 meters
+Height: 50 meters
+Sail Diameter: 50 meters
+Fuel: jump fuel tons
+Tons/Burn-day: 100
+Safe Thrust: 100
+Maximum Thrust:
+Sail Integrity: 50
+KF Drive Integrity: 50
+Heat Sinks: 60
+Structural Integrity: 50
+Armor
+Fore: 20
+Fore-Sides: 20
+Aft-Sides: 20
+Aft: 10
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Nose |
+PPC |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+PPC |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+PPC |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+PPC |
+- |
+- |
+- |
+- |
+- |
+- |
+Cargo: 150 tons
+Bay 1:
+Cargo
+()
+10
+Door(s)
+Bay 2:
+Cargo
+()
+10 Door(s)
+Bay 3:
+Cargo
+()
+10 Door(s)
+Dropship Capacity: 1
+Grav Deck: 0
+Escape Pods: 100
+Life Boats: 10
+Crew: 1000
+Armament
+4 ppc
+Notes: This is not a millitary ship and is
+less advanced.
+History:

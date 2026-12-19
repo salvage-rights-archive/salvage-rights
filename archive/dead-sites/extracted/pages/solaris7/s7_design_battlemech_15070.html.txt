@@ -1,0 +1,90 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=15070
+WAYBACK CAPTURE: 20110726090346
+FILE: pages/solaris7/s7_design_battlemech_15070.html
+TITLE: Saber
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15070
+MONDAY, APRIL 18, 2011
+142 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15070 ]
+Saber
+Level: Custom Level 3 / 3075
+Era [Rules]: Clan Invasion [Advanced Rules]
+Technology: Clan  Biped
+Tonnage: 65 Tons
+Designer: MechWarriorfreak
+Armory: Arc-Royal Mech Industries
+Saber
+Rules Level: | Advanced Rules |
+Technology Base: | Clan |
+Chassis Config: | Biped |
+Production Year: | 3070 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 325 Fusion XL Engine |
+Cruising Speed: | 54.0 km/h |
+Maximum Speed: | 86.4 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Unknown Ferro-Fibrous |
+Armament: |
+1 Heavy Large Laser |
+1 LB 20-X AC |
+3 ER Medium Lasers |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Technology Base: | Clan | 65.00 tons |
+Chassis Config: | Biped | Cost: | 14,847,250 C-Bills |
+BV2: | 2,439 | Tech Rating/Era Availability: | F/X-X-D |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 3.50 |
+Internal Locations: 1 HD, 2 CT, 2 LL, 2 RL |
+Engine: | 325 | XL Fusion Engine | 12.00 |
+Walking MP: | 5 |
+Running MP: | 8 |
+Jumping MP: | 0 |
+Heat Sinks: | 16 (32) - Double (13 in engine) | 6.00 |
+Heat Sink Locations: 3 LA |
+Gyro: | Standard | 4.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA    R: SH+UA+LA |
+Armor: | 201 points - Ferro-Fibrous | 10.50 |
+Armor Locations: 5 LT, 2 RT |
+CASE Locations: RT | 0.00 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 21 | 32 |
+Center Torso (rear): | | 8 |
+R/L Torso: | 15 | 22 |
+R/L Torso (rear): | | 8 |
+R/L Arm: | 10 | 20 |
+R/L Leg: | 15 | 26 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Targeting Computer | RT | -- | 4 | 4.00 |
+3 ER Medium Lasers | LT | 15 | 3 | 3.00 |
+LB 20-X AC | RA | 6 | 9 | 12.00 |
+Heavy Large Laser | LA | 18 | 3 | 4.00 |
+@LB 20-X (Cluster) (15) | RT | -- | 3 | 3.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 7 | Points: 24 |
+5 | 5 | 5 | 0 | 0 | 3 | 1 | Structure: 4 | |
+Special Abilities: CASE, SRCH, ES, SOA, FLK 2/2/0 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+4/19/2011
+Ice Hellion
+Some real long range firepower would give it the flexibility it needs.
+4/19/2011
+Observer
+I support switching to an ERLarge instead of the Heavy. Better range and accuracy, and it'll reduce the heat burden to where you can use the full force of the mech's firepower once things get up close and personal. Decent speed for its size, pretty expensive but likely to pay for itself if used right.
+4/19/2011
+jadedtoxicpixie
+I might be tempted to switch the H-LL for an ER model, to give some accurate long range fire. Would help the heat burden too!
+4/18/2011
+Thunder
+Reminds me of a champion. Though mixing the LB20x and a Tcom can be a bit odd.

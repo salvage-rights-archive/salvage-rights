@@ -1,0 +1,184 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9077
+WAYBACK CAPTURE: 20071011153027
+FILE: pages/solaris7/s7_design_battlemech_9077.html
+TITLE: Stormcat STR-2M
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9077
+TUESDAY, OCTOBER 02, 2007
+UPDATE: 10/2/2007
+34 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9077]
+|
+Stormcat STR-2M |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+25 Tons |
+Designer: |
+Reaper |
+Armory: |
+Industrial Republic Armory |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE AUGUST 19, 3027 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 125 |
+4T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Standard Heat Sinks: |
+12  |
+2T |
+|
+5 in Engine |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+2.5 |
+4 |
+Head |
+3 |
+8 |
+Center Torso |
+8 |
+7/3 |
+L/R Torso |
+6 |
+7/3 |
+L/R Arm |
+4 |
+6 |
+L/R Leg |
+6 |
+7 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+SRM-4 |
+CT |
+1 |
+2 |
+1 |
+Ammo (SRM-4) 25 |
+LT |
+1 |
+1 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+3 |
+Heat Sink |
+LT |
+3 |
+3 |
+4 |
+Heat Sink |
+RT |
+4 |
+4 |
+|
+Totals |
+|
+16 |
+7.5 |
+|
+Overview: |
+The second 'Mech in the Stormcat series, the STR-2M shares the same armament as its twenty-ton counterpart. The stats are also mostly the same; the only difference between the STR-1M and this design is that the STR-2M Stormcat is equipped with Jump Jets. While this worsens the heat index, the trade-off is considered worth the increased mobility. When the STR-2M rolled off the production line in 3027, it was sold to both House Steiner and House Davion for the remainder of the year. In 3028, when the two nations were joined together into the Federated Commonwealth, the IRA renewed the production contract of the Stormcat-series with the new supernation. |
+Capabilities: |
+Its performance is the same as the STR-1M, except for the increased mobility provided by the Jump Jets. |
+Configuration / Variants: |
+The original STR-1M, as well as the progressively heavier subsequent Stormcat models. |
+Battle History: |
+Working in tandem with their five-ton counterparts, STR-2M Stormcats proved to be excellent scouting counterparts for the STR-1Ms. With the same performance and profile, as well as the same height, many Kuritan warriors mistook them for the STR-1M-and found out otherwise when the 25-ton Jump-capable STR-2Ms maneuvered behind them and penetrated their weaker rear armor. |
+Deployment: |
+Like the STR-1M, the STR-2Ms are deployed with Davion and Steiner units stationed on the Kuritan, Liao, and Marik borders. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+10/4/2007 |
+|
+A good improvement over the Stormcat 1M.
+It is a good alternative to the classical Commando and Javelin.
+Nice job. |
+Cowboy |
+3 |
+10/3/2007 |
+|
+It's a decent design for the period. The fluff is good! Good job. |
+|

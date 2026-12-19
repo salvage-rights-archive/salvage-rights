@@ -1,0 +1,237 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=17944
+WAYBACK CAPTURE: 20130202091733
+FILE: pages/solaris7/s7_design_battlemech_17944.html
+TITLE: War Elephant JBM-WE6
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #17944
+SATURDAY, JANUARY 26, 2013
+112 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=17944 ]
+War Elephant JBM-WE6
+Level: Custom Level 2 / 3075
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 100 Tons
+Designer: Snowjeepney
+Armory: New Messengers of Shiva
+War Elephant JBM-WE6
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3100 |
+Extinct By: |
+Never |
+Chassis: |
+WE Standard Standard |
+Power Plant: |
+Jalastar GM 300 Fusion XL Engine |
+Cruising Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Starguard III Ferro-Fibrous w/ CASE |
+Armament: |
+2 Johnston Parti-Cannon PPCs |
+2 Zeus Light Gauss Rifles |
+2 Telos TargetLok-4 Streak SRM-4s |
+2 Valiant Ruby Dart Medium Pulse Lasers |
+Manufacturer: |
+Basantapur Fine Metals |
+Primary Factory: |
+Basantapur |
+Communications System: |
+Garret T10B |
+Targeting and Tracking System: |
+Dynatec 128C |
+My 100-ton submission for Mekslayer's "Rebuilding the House" Challenge.
+Overview
+The War Elephant is built by Jalastar Aerospace, in partnership with Basantapur Fine Metals. At 100 tons, it is the biggest battlemech that Jalastar Aerospace has ever created.
+Capabilities
+The War Elephant has a well-rounded plethora of weapons. Its main guns are a pair of Light Gauss Rifles, one on each arm, with each one supplied with its own 2-ton ammo. This gives the battlemech an extremely long reach, making it useful as a direct fire support mech. A pair of PPCs could then be brought to bear for intermediate-range combat, as well as to back up the Light Gauss Rifles, while a pair of Streak SRM-4 launchers and a pair of Medium Pulse Lasers could then be used for close-range combat. Twelve Double Heat Sinks are installed to keep the battlemech relatively cool.
+The War Elephant makes use of Jalastar's GM 300 XL engine to power the battlemech, giving the mech a top speed of 54 km/h. Seventeen-and-a-half tons of Ferro-Fibrous armor protects the battlemech.
+Deployment
+The War Elephants are currently being used primarily for garrison and defense purposes. However, the commanders of the New Messengers of Shiva do have strategies that involve the use of the 100-ton battlemechs for offensive purposes as well, if the situation calls for it.
+Technology Base: |
+Inner Sphere |
+100.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+22,924,000 C-Bills |
+BV2: |
+2,124 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+10.00 |
+Engine: |
+300 |
+XL Fusion Engine |
+9.50 |
+Walking MP: |
+3 |
+Running MP: |
+5 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+12 (24) - Double (12 in engine) |
+2.00 |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA    R: SH+UA+LA |
+Armor: |
+307 points - Ferro-Fibrous |
+17.50 |
+Armor Locations: 3 LT, 3 RT, 2 LA, 2 RA, 2 LL, 2 RL |
+CASE Locations: 1 LT, 1 RT |
+1.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+31 |
+47 |
+Center Torso (rear): |
+|
+15 |
+R/L Torso: |
+21 |
+32 |
+R/L Torso (rear): |
+|
+10 |
+R/L Arm: |
+17 |
+34 |
+R/L Leg: |
+21 |
+42 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Medium Pulse Laser |
+HD |
+4 |
+1 |
+2.00 |
+Medium Pulse Laser |
+CT |
+4 |
+1 |
+2.00 |
+PPC |
+RT |
+10 |
+3 |
+7.00 |
+Streak SRM-4 |
+RT |
+3 |
+1 |
+3.00 |
+PPC |
+LT |
+10 |
+3 |
+7.00 |
+Streak SRM-4 |
+LT |
+3 |
+1 |
+3.00 |
+Light Gauss Rifle |
+RA |
+1 |
+5 |
+12.00 |
+Light Gauss Rifle |
+LA |
+1 |
+5 |
+12.00 |
+@Streak SRM-4 (25) |
+RT |
+-- |
+1 |
+1.00 |
+@Streak SRM-4 (25) |
+LT |
+-- |
+1 |
+1.00 |
+@Light Gauss Rifle (32) |
+RA |
+-- |
+2 |
+2.00 |
+@Light Gauss Rifle (32) |
+LA |
+-- |
+2 |
+2.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 10 |
+Points: 21 |
+3 |
+4 |
+5 |
+3 |
+0 |
+4 |
+2 |
+Structure: 4 |
+|
+Special Abilities: CASE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+1/30/2013
+4   mobiusguy
+I agree with Don on the ammo. Also, with a name like War Elephant, I expected this to be a Quad (just sayin :P)
+1/27/2013
+5   Ice_Lion
+I havent kept up with the "Challenge", been too buried with work past few weeks, so not sure what your load out limits were Snow, but looks good here.
+@ Jade and Don: for Mekslayer's "Rebuilding the House" Challenge. Has to use a 300XL engine, a light Engine isnt an option... And sorry Don, I was getting yours and Jade's comments mixed up from some earlier reads...
+1/27/2013
+4   JadeWolf
+I give it a 4. It could be a real good unit. I tried to make some improvements on it. I called it the JBM-WE7 (hope you don't mind that I use a similar name...;o)). Like Donteras comment, you don't need that much ammo esspecially for the l-gauss and the streak-4 (one ton per cannon and one ton for the two missle-launcher should be more than enough). You get three tons to play. And if you're using endo instead of ferro, you'll get some more tons. That allows using a light engine which increases the durability... Just some ideas for you ;o)
+1/27/2013
+Donteras
+In my opinion, it has about twice as much ammo as it needs. Other than that, it seems like it would perform well.
+@Ice_Lion: I don't know why you pointed that statement at me. I am aware that it's for the challenge. It says so in the fluff.
+Design Updated on 1/26/2013 9:53:42 PM

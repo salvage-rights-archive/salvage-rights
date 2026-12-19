@@ -1,0 +1,188 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=129
+WAYBACK CAPTURE: 20071012184355
+FILE: pages/solaris7/s7_design_battle-armor_129.html
+TITLE: Warden Heavy Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #129
+MONDAY, JANUARY 24, 2005
+577 DOWNLOADS
+Warden Heavy Battle Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Heavy Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE MAY 9, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+Type/Model: |
+Warden Heavy Battle Armor |
+Tech: |
+Inner Sphere / 3065 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Heavy Battle Armor (1,001 - 1,500 kg) |
+Rules: |
+Level 2, Custom design / CBT Rules |
+Ground Speed: |
+10.8 km/h |
+Propulsion System: |
+Duracell C8 Battery |
+Armor Type: |
+Dupont Special Standard Stealth |
+Armament:
+1 Mark II "Sticky" Magnetic Clamps
+2 M9 "Master Blaster" Medium Recoilless Rifles
+2 M7 Standard Laser Rifles
+Manufacturer:    Infantry Armament Systems
+Location:    Outreach
+Overview:
+Infantry Armament Systems has long been at the fore front of independent battle armor design, leading the way with such designs as the Gunslinger, Fusilier, and Grenadier designs.   The explosion of new battle armor designs, both among the Inner Sphere and Clan has lead to suits for various roles, from general-purpose combat suits to environment-specialized combat suits, all in an effort to out do one another and retain the "edge".
+With hopes of retaining their superiority, Infantry Armament Systems began working on a new suit with a different role.   The role envisioned by IAS was that of a body guard for BattleMechs and Vehicles, such as "LRM Boats" or Command Units.
+Capabilities:
+The Warden is a heavy suit of battle armor, topping out at 1.5 tons.   Though this prevents the Warden from using the classic swarming tactics for which battle armor is reknown for, it does allow for an impressive armament and armor over the standard suit.     As the Warden is intended for protecting, it was decided that weapons with short range and high damage were in order.   In the end, engineers selected a pair of M9 "Master Blaster" Recoilless Rifles, each with a twenty-round magazine.   The Recoilless Rifles were selected due to their ability to make use of various ammunition types, such as anti-infantry, -vehicle, high explosive, etc... giving the Warden much utility.   Initial attempts saw the rifles in the arms, but their recoil often unbalance the suit and threw of the aim.   To provide for more stability, both were moved to the body, designed to fire over the shoulders.   Though this has proven to provide a more stable firing platform, it required additional dampers in the helmet to prevent the trooper from going deaf.   Secondary weapons consist of a pair of laser rifles fixed to the left, for "ranged" work.   As the Warden was intended to protect, it needed to be able to keep up with its charges.   As most battle armor alone aren't swift enough to keep up with 'Mechs and vehicles on their own, engineers had to devise other solutions.   Though battle armor can ride OmniMechs with little problem, they are not widespread.   To increase the viability of the design, the Warden was fitted with a series of magnetic clamps, patterned after the ones found on the Fa Shih.   This allows the Warden to ride not only OmniMechs, but regular 'Mechs and vehicles as well.   Instead of claws, the Warden features a pair of basic manipulators, allowing for the trooper to easily latch on.   For protection, the Warden uses Dupont's Special Armor plating, which provides standard stealth capabilities.   This allows a squad of Wardens to deploy around their charge, and then wait in ambush.   The Warden carries enough armor to stop a direct hit from a PPC or AC/10, which is considered the benchmark for armor protection in battle armor designs.   Though the Warden has impressive capabilities, it does not come without a price.   The Warden is only as fast as an unarmored man, with no jump ability.   This however was not deemed terrible given the fact that Wardens would most often ride into battle and then deploy not far from the one they are to be protecting.
+Type/Model: |
+Warden Heavy Battle Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Heavy Class Humanoid |
+0 |
+300 |
+Motive System: |
+Ground Movement (1 MP) |
+0 |
+0 |
+Armor Type: |
+11 Points Standard Stealth |
+4 |
+660 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Basic Manipulator |
+0 |
+0 |
+Right Arm: |
+Basic Manipulator |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Magnetic Clamps |
+Body |
+|
+2 |
+30 |
+|
+Medium Recoilless Rifle |
+Body |
+20 |
+2 |
+250 |
+|
+(with High-Explosive Ammo) |
+Body |
+|
+|
+|
+|
+Medium Recoilless Rifle |
+Body |
+20 |
+2 |
+250 |
+|
+(with Anti-Personnel Ammo) |
+Body |
+|
+|
+|
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+1 |
+5 |
+|
+Laser Rifle |
+LA |
+|
+0 |
+0 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+1 |
+5 |
+|
+Laser Rifle |
+LA |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+12 |
+1,500 |
+|
+Slots & Mass Left: |
+|
+|
+0 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+538,200 C-Bills, Including Trooper Training Costs of 150,000 C-bills |
+Battle Value: |
+49 (147 for 3) |
+Cost per BV: |
+7,922 (without Trooper Training costs) |
+Weapon Value: |
+48 (Ratio=.98) |
+Mechanized: |
+Travels on 'Mechs, OmniMechs & Vehicles |
+Attacks: |
+Can not perform Swarm or Leg attacks |
+BattleForce2: |
+Class: IB,   MP: 1,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 1/1/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: xmec, car3 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/8/8/8,   Coverage: Full |
+|
+IR: +6,   ECM: +6,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: -4, Running: -8, Sprinting: -12 |
+|
+Attribute Modifiers:   STR: +2,   DEX: 0,   RFL: -2 |
+|
+Equipment Rating: E/D/E |
+Created by HeavyMetal Battle Armor
+|
+|
+|

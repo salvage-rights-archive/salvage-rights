@@ -1,0 +1,280 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6928
+WAYBACK CAPTURE: 20071012225059
+FILE: pages/solaris7/s7_design_battlemech_6928.html
+TITLE: Atlas AS7-PSW
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #6928
+SUNDAY, AUGUST 27, 2006
+331 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6928]
+|
+Atlas AS7-PSW |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Mixed Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Samak |
+Armory: |
+PyroTechNix Skunk Works |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE DECEMBER 28, 3067 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Atlas AS7-PSW |
+Tech: |
+Mixed Tech / 3050 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 3, Standard design |
+|
+|
+Mass: |
+100 tons |
+Chassis: |
+Foundation Type 10X Standard (IS) |
+Power Plant: |
+300 Clan Model XT4 XL Fusion (C) |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Durallex Special Heavy with CASE Standard |
+Armament:
+1 Clan Diamond Shark Type 3 Heavy RAC Rotary AC/10 (UK)(C)
+1 Series XIV ER Large Laser (C)
+1 Defiance Hammerfist Heavy Gauss Rifle(IS)
+1 Type 1 Cross-Pattern SRM 4 (C)
+Manufacturer:    PyroTechNix Skunk Works
+Location:    Terra
+Communications System:    Sipher Security Plus
+Targeting & Tracking System: Matabushi Sentinel
+Overview:
+"Who brought this hunk of scrap metal to my shop?"   Senior Tech Christof Givinio boomed across the bay.
+"It came in with this morning's shipment, Sir.   Our Custom shop on Solaris sent it in.   Apparently, it belongs Kelsey Whats'er'Name."   A Loading Tech replied.
+"Kelsey Vokenhelm.   The new hotshot on the Unlimited Assault Circuit.   Who thought that putting an XL in an Assault was a good idea?"   He looked down at charred carcass of a 'Mech.   "What are we supposed to do with it?   Atlases may have once been the king of the Battlefield, but newer designs are more efficient, and cheaper."
+"The work order says 'Fix it.   Cost is no Option' sounds like a plan to me, Sir."   The Loading Tech answered, looking over the sheets that PyroTechNix Solaris Office had sent them.   "Hmmmm says if we can figure out how to graft Clan parts on, it would be greatly appreciated."
+"Guess she never heard of the Claymore program.   But, this is my shop, and I hope that we're better than the College Boys on Outreach.   Lets see what the Sharkies have brought us today"
+"The Rotary Assault Cannons are not cheap, how many did you say you wanted?"   The Clansman asked the PSW purchasing agent.
+"All of lots 54A and 43G.   Also, the Engines in lot 3R and the entire selection of Heat Sinks.   Seems that the Inner Sphere can't get enough of Clan Tech Freezers."   Came the reply.
+"You are not reselling these wholesale Quineg?   Remember our agreement."
+"No, we're not.   But most of our custom orders specify Clan Freezers.   Also, those Laser Heat Sinks give most people the willies.   Don't worry, your profit margin is safe."   The Purchasing agent answered as he scanned the data list.   "I need weapons lots 34A-Tango, and 36C-Epsilon."
+"Anything else?"
+"No that's it for this run.   See you next month."
+Capabilities:
+"Do I even want to know where this Heavy Gauss Rifle came from?"   Weaponry Tech Second Class Demitri Zukov asked Christof.
+"Probably not.   Is it going to fit?"
+"Yeah, it'll fit.   Switching that IS XL out for a Clanner one was a stroke of genius.   Are you sure that the power relays are going to work this time?"   Zukov asked worming his way into an access hatch on the Atlas's chest.
+"We've run every test we can think of.   The wiring harness is totally different than the one they used on the Claymore.   It's closer to the Igor, although there it was a Standard engine, they're closer to ours than the XLs."
+"Yeah, but I don't wanna blow another Converter.   If it goes while the HGR is charging, we could be in a world of trouble." Zukov responded, closing the hatch as he climbed out.
+"How is that Rotary-10 we installed?   I still don't like the idea of that big of gun on an arm.   Sustained high-rate fire could be a pain to control."   Christof said as he connected a scanner to the SRM launcher.   "And I really don't like this much ammo in the Right torso, CASE or no, its a cook off waiting to happen."
+"The RAC is fine, although at full speed it does track to the right.   I don't like the ammo location either, but there isn't much room left once we get the Gauss and RAC-10 loaded.   You have 11 tons of ammo, 2 SRM, which I hear will be half Inferno and half standard, 4 tons Gauss, and 5 tons AC.   Where do you want us to put them?   In the Head?"   Zukov asked, his temper already thin on the subject.   The lack of a better alternative had been eating at him for the last 3 days.   A ton of ammo in each arm, and 9 tons in the torso was a disaster waiting to happen.   Even with the Chassis maximum armour load, it was dangerous.
+"The ER Large Laser checks out, Sir!"   A yell came from the cockpit.   Weaponry Tech 4th Class Gregory Peters sat there, excited to be working with Clan Tech.   Like all the younglings here, he grew up in a time when the Clans were just there, not when it seemed like the unknown hordes would destroy the Inner Sphere.
+"Good, finish the last check on the Laser heat sinks, and we should be good.   This HGR is the last we need connected.   Assuming it doesn't blow, this old Atlas will see combat again."   Christof said climbing down the ladder.
+"Sir, do laser sinks really make the mech glow?"   Peters asked.
+"Lets put it this way, when the Falcons dropped those Damnable Night Gyrs onto Coventry, we thought a Mythical Ghost army had invaded.   I saw Veterans that had faced down Diashis and Highlanders break and run before them."   Zukov said as he climbed back into the chest.   "Ok, when I give the signal, start up the Gauss charger."
+Battle History:
+"One little, two little, three dead 'mechs."   Kelsey thought to herself as she thundered through the Factory.   Her first kill had been simple, the poor fool in the Banshee stepped out in front of her, giving her a clear shot at his back, and never knew she was there.   A split second later, the Heavy Gauss and Clan built ERLL tore through its armour and engine, ending the pilot's day.   Her second on was just as easy, an almost stock Kodiak charged her, and she let loose with the RAC-10 on full fire, opening the Snake mech like a shotgun opens a can of soda.   The Sagi was more of a fight, mauling her bad, but its lack of Battle fists finished it, the Atlas smashing it to a pile of scrap.   Now, someplace out there was a Balrog.   If she could finish it, she would win the match.
+"You looking for me Kelsey?"   Her challenger called over the comset.   "You always were second best."
+"Stick your head out, and we'll see how good you are."   She snap fired at an already wounded Sunder, its left torso sparking where it had taken a hit from the Balrog's hatchet.   It stumbled and fell when the ER large laser touched its head, but struggled to stand.   When it didn't return fire, Kelsey let it go.   She could finish it later; Henry and the Balrog were still out there.
+Suddenly the wall to her left disintegrated as a hail of laser struck it from the other side, and she got a clear sensor lock on the Balrog, he had used the Sunder for bait, and now had that thrice cursed TSM charged.   She looked at her sites and lined up the Gauss and RAC, she would only get one shot at this...
+Variants:
+Based on a Clan Invasion vintage AS7-K, the AS7-PSW is a PyroTechNix Skunk Works custom design.   Built specifically for Kelsey Vokenhelm for Solaris VII, it has built up quiet a record of kills.   Soon after it debuted, several requests where made for similar mechs, but so far no orders have been filled.
+Notable 'Mechs & MechWarriors:
+Kelsey Vokenhelm:   An up and comer in the Unlimited Assault circuit, Kelsey has faced off against some of the biggest names on Solaris.   Her Atlas was originally owned by her father who fought against the Smoke Jaguars during the Clan Invasion.   He was killed during the Battle of Luthian, and she received the mech, damaged but repairable.   After she had it customized, she set out for Solaris, instead of the DCMS like her family expected her too.   Several Merc units have attempted to hire her, although she has refused them all.
+Deployment
+The AS7-PSW is currently on Solaris VII.
+Type/Model: |
+Atlas AS7-PSW |
+Mass: |
+100 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+152 pts Standard (IS) |
+0 |
+10.00 |
+Engine: |
+300 XL |
+10 |
+9.50 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+16 Laser (C) [32] |
+8 |
+6.00 |
+(Heat Sink Loc: 4 LA, 2 LL, 2 RL)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+(IS) |
+0 |
+19.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+31 |
+46 |
+|
+Center Torso (Rear): |
+|
+16 |
+|
+L/R Side Torso: |
+21 |
+32/32 |
+|
+L/R Side Torso (Rear): |
+|
+10/10 |
+|
+L/R Arm: |
+17 |
+34/34 |
+|
+L/R Leg: |
+21 |
+42/42 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Rotary AC/10 (UK)(C) |
+RA |
+3 |
+50 |
+12 |
+19.00 |
+(Ammo Loc: 5 RT)
+1 ER Large Laser (C) |
+LA |
+12 |
+|
+1 |
+4.00 |
+1 Heavy Gauss Rifle (IS) |
+LT |
+2 |
+16 |
+15 |
+22.00 |
+(Ammo Loc: 1 LA, 3 RT)
+1 SRM 4 (C) |
+HD |
+3 |
+50 |
+3 |
+3.00 |
+(Ammo Loc: 1 RA, 1 RT)
+CASE Equipment (IS): |
+LT RT |
+|
+|
+2 |
+1.00 |
+TOTALS: |
+|
+35 |
+|
+76 |
+100.00 |
+Crits & Tons Left: |
+|
+|
+|
+2 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+23,422,000 C-Bills |
+Battle Value: |
+2,713 |
+Cost per BV: |
+8,633.25 |
+Weapon Value: |
+4,137 / 4,137 (Ratio = 1.52 / 1.52) |
+Damage Factors:     |
+SRDmg = 55; MRDmg = 46; LRDmg = 18 |
+BattleForce2: |
+MP: 3,    Armor/Structure: 8/4 |
+|
+Damage PB/M/L: 9/7/6,    Overheat: 0 |
+|
+Class: MA,    Point Value: 27 |
+Created with HeavyMetal Pro
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/17/2006 |
+|
+Apart from what has already been said, I would add that the feeding of those ammunitions is probably going to be a real nightmare: one hit in them and you can say goodbye to most of your firepower. Maybe a word about this in the fluff would be needed.
+Another interesting design but one that does not have Atlas painted on it. |
+Gauntlet |
+4 |
+8/28/2006 |
+|
+HAH! So it takes level 3 tech to take down the 'Rog huh? LOL. Well, on to stats. Like Thunder said, it dosn't seem Atlas like at all, except mabye as a shell to stuff weapons into. The L3 equippment bugs me, but it's probably just because I'm not familiar with level 3 tech. Asside from that, the mech has potential, but like you said in your fluff, it's a fireworks display waiting to happen with all that ammo, but with the clan XL, it might survive a little longer than an IS equivalent. Asside from that, great fluff, and I really like how you are STILL trying to squable with me. Don't you get it, the Balrog is KING! C'mon, say it, I know you can! LOL! |
+Thunder |
+0 |
+8/27/2006 |
+|
+Well, two things offend me. First the blatent use of mixed level 3 non kosher technology also known as the Clan RAC-10 (UK) on an "Inner Sphere" design. Second the minor detail of when I look at the pure stats in no way shape or form do I think "Atlas"
+All that being said, the fluff is thouroghly enjoyable. I especially enjoyed the Balrog showing up, and wish the best of luck to Kelsey Vokenhelm. She's gonna need it. |
+|

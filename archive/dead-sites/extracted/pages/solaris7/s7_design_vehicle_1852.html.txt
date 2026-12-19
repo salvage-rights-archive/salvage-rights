@@ -1,0 +1,463 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=1852
+WAYBACK CAPTURE: 20101014222957
+FILE: pages/solaris7/s7_design_vehicle_1852.html
+TITLE: Stag STAG-02-1
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1852
+SATURDAY, OCTOBER 09, 2010
+89 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1852 ]
+Stag STAG-02-1
+Level: Custom Level 1 / 3025
+Technology: Inner Sphere  Wheeled
+Tonnage: 10 Tons
+Designer: master arminas
+Armory: Taurus Military Industries
+Stag HMV (Heavy Metal Vee) File
+Faction Availability
+Type/Model: |
+Stag STAG-02-1 |
+Tech: |
+Inner Sphere / 3025 |
+Config: |
+Wheeled Vehicle |
+Rules: |
+Level 1-FA, Custom design |
+|
+|
+Mass: |
+10 tons |
+Power Plant: |
+60 Dassault Class C Lightweight Turbine I.C.E. |
+Cruise Speed: |
+86.4 km/h |
+Maximum Speed: |
+129.6 km/h |
+Armor Type: |
+Renault Composites Light 24 Standard |
+Armament:
+1 Aurora Missiliers Foxglove SRM 4
+1 Hyades Weapons Consortium Reaper Machine Gun
+Manufacturer:    Vandenberg Mechanized Industries
+Location:    New Vandenberg
+Communications System:    Wintershaven Comm Mk III
+Targeting & Tracking System: Bell & Sun Phalanx Bronze
+Overview:
+In 3023, execs of Vandenberg Mechanized Industries invited Protector Thomas Calderon and senior officers of the Taurian Defense Force to attend a weapons demonstration at a proving range just hours away from Samantha City on Taurus.   The corporate officers informed the Protector and his officers that VMI had developed and tested a new and revolutionary vehicle concept for planetary defense.   Intrigued by the offer, Thomas accepted.
+Four days later, at the DeLancy Proving Grounds--a Defense Force Reserves base that conducts field trials of all new Concordat weapon systems and war machines--the Protector, the Senior Marshall, and ranking officers of the TDF arrived, greeted by Defense Force troopers and VMI corporate executives.   After being seated in the reviewing stands, one of the senior Vice-Presidents of VMI took the podium and began to introduce his audience to the STAG-02-1 Stag.
+STAG was an acronym for Single-person Tactical-assault Armored Guncar, the VP explained.   Intended for use by local planetary defense forces and for export to friendly interstellar governments, the Stag was a light-weight, cost-effective vehicle that could nonetheless provide an efficient means of quickly enhancing militias and security forces--both corporate and mercenary.
+Designed to be operated by a single crewman, this six-wheeled vehicle used components that were simple enough to be easily maintained in even the lowest-tech backwater of the Periphery or Inner Sphere.   Massing a mere ten tons, and utilizing steering, brakes, and acclerator pedals copied from civilian cargo trucks, a local militia or security force could train a crewman in a matter of days to handle the simple electronics and weapon systems.   Plus, the average cost of the various Stag configurations meant that for the price of a single STG-3R Stinger, a defense force could purchase a dozen Stags.
+Finishing his initial presentation with a flourish, the VP extended his arm to the parade grounds as a trio of six-wheeled vehicles made high-speed turns around a hanger and fishtailed to a stop thirty meters away from the dignitaries.
+Protector Thomas, Marshall Grenadine, and others throughly examined the vehicles and interviewed the crew.   Later that afternoon, the group observed--from the safety of an underground bunker--live-fire excercises conducted by the Stags on the Proving Grounds Tactial Assault Range.   Overall, the Protector and his men were impressed with the Stag and its performance, and VMI left DeLancy that evening with signed contracts to provide the TDF with one hundred and fifty units for further testing--along with Protector Thomas's authorization to sell the Stag on both local and export markets.
+Over the past two years, while the TDF has been evaluating the design, VMI has launched an extensive marketing campaign that has resulted in nearly six hundred units sold to various planetary militias and corporate security forces.   The Stag is certain to remain a constant source of revenue for the manufacturing giant for the forseeable future.
+Capabilities:
+At a mere 10 tons, the Stag is one of the lightest ground combat vehicles ever constructed.   Only the Swiftwind Scout Car (which, is, however, unarmed in its primary recon configuration) is lighter in weight [Editors note:   the authors of this TRO entry were unfamilar with the Savannah Master at the time the article was penned], although the Darter is a mere three tons heavier.   Compared to the Darter, the Stag is faster, more mobile, and carries a far heavier array of weaponry, although the Darter does carry an additional half-ton of armor plating.
+VMI used a Dassault Class C Lightweight Turbine 60-rate I.C.E. engine as the Stag's source of power.   This efficient and cost-effective three-ton motor can operate from a variety of liquid fuels, from jet aviation compounds to gasoline to diesel to wood-grain alcohol.   Two one-hundred and fifty liter seal-sealing armored fuel tanks give the Stag a range of approximately 1,200 kilometers on JP fuels and over 400 on alcohols.   Maximum speed on level open ground was 129.6 kilometers per hour; over rugged or forested terrain, the crewman was often limited to speeds of 86.4 km/hr or less.
+Although not classified as amphibious, the transmission, motor, and electronics are all sealed, and the air intakes for the I.C.E. engine are located along the upper surface of the vehicle.   As such, the Stag can cross water obstacles up to three meters in depth without difficulty.
+Six solid-rubber tires are the motive source of the Stag, placed three each along the right and left side.   Although VMI originally designed the Stag with lightly armored plates that protected the tires from hostile fire, crews and techs in the field would remove these as soon as the vehicle completed its first field trials.   The small amount of protection the plates provided was offset by their tendacy to collect mud and vegetation in the wheel well, restricting the turning angle of the wheels and sometimes even causing a loss of traction.   Later VMI production models deleted the plates all together.   All six wheels are independently powered and have their own suspension systems, giving the Stag excellent perfomance over rough terrain.   Ground clearance beneath the main hull is slightly more than 1.25 meters, which allows the Stag to literally drive over many low-lying obstacles with ease.
+Unlike many ground vehicles, the single crewman of the Star was provided with an aircraft style cockpit, complete with a retractable canopy for maximum visibility.   While snug, the cockpit contained all sensors, electronics, and weapons controls, as well as a steering wheel and acceleration/bracking pedals that would not have been out of place in a commerical semi truck.   To the right hand side of the crewman was posistioned a nine-speed (six forward and three reverse) gear-shift for manual operation of the transmission.   Under normal operating conditions, the transmission was automatic in nature, but the crewman could disengage the automatic system to switch gears manually.
+Only basic sensors and electronics were included on the Stag, with the radio little more than the standard Concordat infantry field communication system normally carried on the back of an infantry trooper.   Barely able to carry a useable signal for more than seventy-five kilometers, the radio system did include basic encryption; VMI, of course, offered more elaborate upgrades of the comm gear for additional cost.
+The sensors were quite basic in nature as well, with the primary system being a low-band radar with a maximum range of approximately two kilometers.   No thermographic or passive night vision gear was installed, but VMI did market a crew helmet with both night-vision and thermo-sensors; once again at a price greater than the standard basic model.   VMI did include a capable array of head-lights, spot-lights, and flood-lights on the exterior surface, however, although many crew disable these systems before undergoing night operations.
+While it too was a basic bare-bones system, the targeting and fire control computers and aiming guides were carefully calibrated and quite effective when properly used.   A heads-up projection on the forward canopy wind-screen showed the crewman where his shots would land, and a rudimentary targeting program would track a selected enemy unit, relaying range and bearing to the fire-control system to acheive a positive weapons lock.
+The standard STAG-02-1 was armed with two weapon systems:   an Aurora Missiliers Foxglove four-tube SRM launcher on the left side of the crewman provided the main anti-vehicle and anti-BattleMech weapon, while a Hyades Weapons Consortium Reaper machine-gun to the right gave the Stag anti-personnel capability.   The Foxglove was fed from a one-ton missile magazine that contained twenty-five salvoes of short-range missiles, while the Reaper used a half-ton ammunition magazine that held sufficient munitions for one hundred bursts of fire.   Both weapons were fixed to fire forward and were incapable of tracking more than fifteen degrees in any other direction.
+One and one-half tons of Renault Composites Light 24 armor plating gave the Stag a limited ability to deal with hostile fire; although the forward section could absorb a bolt from a PPC hit without suffering through-armor penetration.   The sides featured only half the armor plating, and the rear just 40% that of the nose.
+Battle History:
+Barely three years in production, the Stag has yet to see combat within the Concordat.   If any of the exported units have engaged hostile forces, no reports have been forwarded to VMI at the current time.
+Variants:
+The STAG-02-2 is the fire support model, replacing the Aurora Missiliers Foxglove SRM launcher with a five-tube Aurora Missiliers Privet LRM launcher.   With twenty-four missile salvoes available, this variant provides much needed long range firepower to local governments.
+The STAG-02-3 is a very popular model among more aggressive field commanders.   The Aurora Missiliers Foxglove has been down-graded to a two-tube Oleander and the missile magazine cut in half (although that still gives the -02-3 twenty-five missile salvoes).   An additional three Hyades Weapons Consortium Reaper machine-guns have been fitted to the design, for a total battery of four.   Devastating against hostile infantry, the -02-3 can also be deadly against enemy vehicles or BattleMechs, if it can get within range.
+Notable Vehicles & Crews:
+VMI Security Team Gordan originally consisted of a platoon of fast-response rifle infantry.   Charged with defending one of the conglomerates outlying research facilities, Team Gordan was one of the first VMI units to receive shipments of the Stag.
+Contrary to normal doctrine, Lieutenant Gordan arranged for each man in his platoon to receive his very own Stag, for a total of twenty-eight vehicles to defend the facility.   Operating in four seven-vehicle squads, this security team is now confident of their ability to fend off any reasonably sized assault upon the facility to which they are assigned.
+Reports of Team Gordan and the effectiveness of their Stags have reached the TDF.   Rumor suggests that senior officers in the Defense Force are considering adopting a similar deployment scheme for several elite and veteran infantry units on Taurus and other vital Concordat worlds.
+Deployment
+Several hundred Stags of all models are distributed across the Concordat; nearly all belong to Noble's Regiments and planetary militia.   VMI has several dozen assigned to guard its major facilities on New Vandenberg as well.
+Export sales have been heavy, with many poorer Periphery and Inner Sphere worlds buying the Stag like popcorn to provide some defense against raiders and pirates.   Cheap enough to be purchased en masse, the Stag is an effective force multiplier when these backwaters remember to spend more funds to properly train the crews.   Unfortunately, many of these worlds do not conduct live-fire Field Training Excercises (FTX) which would allow the crew to learn the quirks of the vehicle.
+Type/Model: |
+Stag STAG-02-1 |
+Mass: |
+10 tons |
+Const. Options: |
+Fractional Accounting |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+4 pts Standard |
+0 |
+1.00 |
+Engine: |
+60 I.C.E. |
+0 |
+3.00 |
+Cruise MP: |
+8 |
+|
+|
+Flank MP: |
+12 |
+|
+|
+Heat Sinks: |
+0 Single |
+0 |
+.00 |
+Cockpit & Controls:
+0 |
+.50 |
+Crew: |
+1 Members |
+0 |
+.00 |
+Armor Factor: |
+24 pts Standard |
+0 |
+1.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+1 |
+10 |
+|
+Left / Right Sides: |
+1 |
+5/5 |
+|
+Rear: |
+1 |
+4 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 SRM 4 |
+Front |
+0 |
+25 |
+2 |
+3.00 |
+1 Machine Gun |
+Front |
+0 |
+100 |
+2 |
+1.00 |
+TOTALS: |
+|
+0 |
+|
+4 |
+10.00 |
+Items & Tons Left: |
+|
+|
+|
+3 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+139,125 C-Bills |
+Battle Value: |
+119 |
+Cost per BV: |
+1,169.12 |
+Weapon Value: |
+19 / 19 (Ratio = .16 / .16) |
+Damage Factors:     |
+SRDmg = 5; MRDmg = 1; LRDmg = 0 |
+BattleForce2: |
+MP: 8W,    Armor/Structure: 0 / 1 |
+|
+Damage PB/M/L: 1/1/-,    Overheat: 0 |
+|
+Class: GL,    Point Value: 1 |
+Created with HeavyMetal Vee
+Type/Model: |
+Stag STAG-02-2 |
+Tech: |
+Inner Sphere / 3025 |
+Config: |
+Wheeled Vehicle |
+Rules: |
+Level 1-FA, Custom design |
+|
+|
+Mass: |
+10 tons |
+Power Plant: |
+60 Dassault Class C Lightweight Turbine I.C.E. |
+Cruise Speed: |
+86.4 km/h |
+Maximum Speed: |
+129.6 km/h |
+Armor Type: |
+Renault Composites Light 24 Standard |
+Armament:
+1 Aurora Missiliers Privet LRM 5
+1 Hyades Weapons Consortium Reaper Machine Gun
+Manufacturer:    Vandenberg Mechanized Industries
+Location:    New Vandenberg
+Communications System:    Wintershaven Comm Mk III
+Targeting & Tracking System: Bell & Sun Phalanx Bronze
+Type/Model: |
+Stag STAG-02-2 |
+Mass: |
+10 tons |
+Const. Options: |
+Fractional Accounting |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+4 pts Standard |
+0 |
+1.00 |
+Engine: |
+60 I.C.E. |
+0 |
+3.00 |
+Cruise MP: |
+8 |
+|
+|
+Flank MP: |
+12 |
+|
+|
+Heat Sinks: |
+0 Single |
+0 |
+.00 |
+Cockpit & Controls:
+0 |
+.50 |
+Crew: |
+1 Members |
+0 |
+.00 |
+Armor Factor: |
+24 pts Standard |
+0 |
+1.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+1 |
+10 |
+|
+Left / Right Sides: |
+1 |
+5/5 |
+|
+Rear: |
+1 |
+4 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 LRM 5 |
+Front |
+0 |
+24 |
+2 |
+3.00 |
+1 Machine Gun |
+Front |
+0 |
+100 |
+2 |
+1.00 |
+TOTALS: |
+|
+0 |
+|
+4 |
+10.00 |
+Items & Tons Left: |
+|
+|
+|
+3 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+110,775 C-Bills |
+Battle Value: |
+132 |
+Cost per BV: |
+839.2 |
+Weapon Value: |
+19 / 19 (Ratio = .14 / .14) |
+Damage Factors:     |
+SRDmg = 2; MRDmg = 2; LRDmg = 1 |
+BattleForce2: |
+MP: 8W,    Armor/Structure: 0 / 1 |
+|
+Damage PB/M/L: -/-/-,    Overheat: 0 |
+|
+Class: GL,    Point Value: 1 |
+Created with HeavyMetal Vee
+Type/Model: |
+Stag STAG-02-3 |
+Tech: |
+Inner Sphere / 3025 |
+Config: |
+Wheeled Vehicle |
+Rules: |
+Level 1-FA, Custom design |
+|
+|
+Mass: |
+10 tons |
+Power Plant: |
+60 Dassault Class C Lightweight Turbine I.C.E. |
+Cruise Speed: |
+86.4 km/h |
+Maximum Speed: |
+129.6 km/h |
+Armor Type: |
+Renault Composites Light 24 Standard |
+Armament:
+1 Aurora Missiliers Oleander SRM 2
+4 Hyades Weapons Consortium Reaper Machine Guns
+Manufacturer:    Vandenberg Mechanized Industries
+Location:    New Vandenberg
+Communications System:    Wintershaven Comm Mk III
+Targeting & Tracking System: Bell & Sun Phalanx Bronze
+Type/Model: |
+Stag STAG-02-3 |
+Mass: |
+10 tons |
+Const. Options: |
+Fractional Accounting |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+4 pts Standard |
+0 |
+1.00 |
+Engine: |
+60 I.C.E. |
+0 |
+3.00 |
+Cruise MP: |
+8 |
+|
+|
+Flank MP: |
+12 |
+|
+|
+Heat Sinks: |
+0 Single |
+0 |
+.00 |
+Cockpit & Controls:
+0 |
+.50 |
+Crew: |
+1 Members |
+0 |
+.00 |
+Armor Factor: |
+24 pts Standard |
+0 |
+1.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+1 |
+10 |
+|
+Left / Right Sides: |
+1 |
+5/5 |
+|
+Rear: |
+1 |
+4 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 SRM 2 |
+Front |
+0 |
+25 |
+2 |
+1.50 |
+4 Machine Guns |
+Front |
+0 |
+100 |
+5 |
+2.50 |
+TOTALS: |
+|
+0 |
+|
+7 |
+10.00 |
+Items & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+88,200 C-Bills |
+Battle Value: |
+107 |
+Cost per BV: |
+824.3 |
+Weapon Value: |
+13 / 13 (Ratio = .12 / .12) |
+Damage Factors:     |
+SRDmg = 5; MRDmg = 0; LRDmg = 0 |
+BattleForce2: |
+MP: 8W,    Armor/Structure: 0 / 1 |
+|
+Damage PB/M/L: 1/-/-,    Overheat: 0 |
+|
+Class: GL,    Point Value: 1 |
+Created with HeavyMetal Vee
+User Reviews
+10/11/2010
+5   jadedtoxicpixie
+Dirt cheap, effective and capable against infantry? Marvellous! Really nicely fluffed, too.
+10/9/2010
+5   Tigershark
+Its cheap as chips and with enough of them they could be realy nasty.

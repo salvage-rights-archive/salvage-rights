@@ -1,0 +1,273 @@
+SOURCE: http://www.solaris7.com:80/TRO/BattleMech/BattleMechInfo.asp?ID=1309
+WAYBACK CAPTURE: 20030727023032
+FILE: pages/solaris7/s7_design_battlemech_1309.html
+TITLE: Locust  LCT-2SW
+
+Locust-LCT-2SW : Solaris7 BattleMech Technical Readout
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1309
+MONDAY, JUNE 09, 2003
+30 DOWNLOADS
+Locust  LCT-2SW |
+Level: |
+Custom Level 2 / 3050 |
+Role: |
+Scout |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+25 Tons |
+Designer: |
+Orochi Cavalcanti |
+Armory: |
+Shadowhispers Junkyards |
+Locust HMP (Heavy Metal Pro) File
+|
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 200 |
+8.5T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+8 MP |
+Run: |
+12 [16] MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+8 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Ferro-Fibrous |
+Tons |
+1.5 |
+5 |
+Head |
+3 |
+9 |
+Center Torso |
+8 |
+12/4 |
+L/R Torso |
+6 |
+9/3 |
+L/R Arm |
+4 |
+8 |
+L/R Leg |
+6 |
+12 |
+|
+BATTLEROM IMAGE SEPTEMBER 20, 3050 |
+** FOR ISF USE ONLY ** |
+|
+|
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+|
+New Star League |
+Inner Sphere |
+|
+Standard |
+Battle Value: |
+746 |
+|
+C-Bill Cost: |
+2,332,291 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Medium Laser |
+LT |
+2 |
+2 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+2 |
+Medium Laser |
+RT |
+2 |
+2 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+MASC |
+CT |
+1 |
+1 |
+VALIDATED |
+Totals |
+|
+39 |
+5 |
+|
+Overview: |
+In 3050, the Davion Military Command asks for a cheap Battlemech to be used against the superior clan weaponry, mainly in one-to-one combat tactics favored by them. Another important item of the proposal is which they want a machine that could be manufactured at Davion space using existents equipments and infrastructure, which limits the available tonnage up to 75 Ton.
+At the time that this Davion request for proposals (RFP) came to Solaris VII, the brothers Shadowhisper were working with two Achernar Battlemechs designs salvaged from the arenas recent combats, a 45 Ton Phoenix Hawk PXH-1 and a 20 Ton Locust LCT-1V.
+With three facilities in Davion space, including one in New Avalon, the Achernar Battlemechs is an important Davion manufacturer and both designs are very common in Davion units, which complains with the terms of the current RFP.
+The Locust was one of the most produced and common Battlemechs of the fallen Star League. Bergan Industries began production of the 'Mech at eight of their facilities in 2499, and was still in peak production when the Star League fell several years later.
+Using the old LCT-1V as start point, they developed two new models: the LCT-1SW and the LCT-2SW. The first was developed as a modernization patch to the Locusts in operation and the second, five Tons heavier, as a brand new variant using the same concepts.
+|
+Capabilities: |
+Cheaper and robust, the Locust is one of the most reliable Mech ever constructed. Originally designed as a light and fast recon vehicle, a role it has fulfilled well for both the old Star League and the later Successor States, its original version is lightly armed but very mobile and normally used to close firefights or in Mech-to-Mech combat, which complains with the actual Davion needs.
+With a full production cost of 2.33 million C-Bills, the LCT-2SW variant was developed with the same concepts of the LCT-1SW, to try to maximize those known characteristics of the Locust in the close combat role: speed, toughness and firepower.
+Using a heavier new endo-steel chassis, allowing 5 more Tons in the total tonnage, and a 200 GM fusion engine (in place of the original 160 LTV) it maintains the good walking speed from the previous version and the MASC powered sprint of more than 170 Kph of the LCT-1SW.
+Its Johnston Duraweave 6000 Ferro-Fibrous armor, used in the LCT-1SW, was increased by 25%, increasing the survival expectative of the mech into the battlefield.
+The three Johnston Industries Medium Lasers linked with the same Garret T-19G Targeting & Tracking System used in the LCT-1SW was used in the LCT-2SW variant too, but with the realocation of that ML into the center torso to the left torso and with the addition of a fourth Medium Laser into the right torso.
+At the end, the Locust LCT-2SW is faster, tougher and have more firepower that almost all previous versions of the standard fusion engines equipped Locusts. Unfortunately, the tonnage increment and the engine substitution make the upgrade cost excessive to be usefull to the existents standard 20 tons units.
+|
+Configuration / Variants: |
+Type/Model : Locust LCT-2SW
+Tech : Inner Sphere / 3050
+Config : Biped BattleMech
+Rules : Level 2, Standard design
+BV : 746
+Cost : 2.332.291
+Mass : 25 tons
+Chassis : Achernar Endo Steel
+Power Plant : 200 GM Fusion
+Walking Speed : 86,4 km/h
+Maximum Speed : 129,6 [172,8] km/h
+Heat Sinks : 10 Double
+Jump Jets : None
+Jump Capacity : 0 meters
+Armor Type : Johnston Duraweave 6000 Ferro-Fibrous
+Communications System : Garret T-19G
+Targeting & Tracking System : Garret T-19G
+Equipments :
+1 MASC
+Armament :
+4 Johnston Industries Medium Lasers
+Manufacturer : Shadowhispers Junkyards
+Location : Solaris VII
+|
+Deployment: |
+Obs: Developed to the challenge proposed by .Dragon in the S7 Message Board
+|
+Critical Hit Table |
+Left Arm
+1. Shoulder
+2. Upper Arm Actuator
+3. Endo-Steel
+4. Endo-Steel
+5. Endo-Steel
+6. Endo-Steel
+1. Endo-Steel
+2. Endo-Steel
+3. Endo-Steel
+4. Roll Again
+5. Roll Again
+6. Roll Again
+|
+Head
+1. Life Support
+2. Sensors
+3. Cockpit
+4. Roll Again
+5. Sensors
+6. Life Support
+|
+Right Arm
+1. Shoulder
+2. Upper Arm Actuator
+3. Ferro Fibrous
+4. Ferro Fibrous
+5. Ferro Fibrous
+6. Ferro Fibrous
+1. Ferro Fibrous
+2. Ferro Fibrous
+3. Ferro Fibrous
+4. Roll Again
+5. Roll Again
+6. Roll Again
+|
+Left Torso
+1. Medium Laser
+2. Medium Laser
+3. Double Heat Sink
+4. Double Heat Sink
+5. Double Heat Sink
+6. Endo-Steel
+1. Endo-Steel
+2. Endo-Steel
+3. Endo-Steel
+4. Endo-Steel
+5. Endo-Steel
+6. Endo-Steel
+|
+Center Torso
+1. Fusion Engine
+2. Fusion Engine
+3. Fusion Engine
+4. Gyro
+5. Gyro
+6. Gyro
+1. Gyro
+2. Fusion Engine
+3. Fusion Engine
+4. Fusion Engine
+5. MASC
+6. Roll Again
+|
+Right Torso
+1. Medium Laser
+2. Medium Laser
+3. Double Heat Sink
+4. Double Heat Sink
+5. Double Heat Sink
+6. Ferro Fibrous
+1. Ferro Fibrous
+2. Ferro Fibrous
+3. Ferro Fibrous
+4. Ferro Fibrous
+5. Ferro Fibrous
+6. Ferro Fibrous
+|
+Left Leg
+1. Hip
+2. Upper Leg Actuator
+3. Lower Leg Actuator
+4. Foot Actuator
+5. Roll Again
+6. Roll Again
+|
+|
+Right Leg
+1. Hip
+2. Upper Leg Actuator
+3. Lower Leg Actuator
+4. Foot Actuator
+5. Roll Again
+6. Roll Again
+|

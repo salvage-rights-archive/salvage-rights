@@ -1,0 +1,196 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=450
+WAYBACK CAPTURE: 20050824222110
+FILE: pages/solaris7/s7_design_battlemech_450.html
+TITLE: ThunderStrike TD-S
+
+ThunderStrike - TD-S : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #450
+FRIDAY, SEPTEMBER 19, 2003
+UPDATE: 10/30/2004
+143 DOWNLOADS
+ThunderStrike TD-S |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Biped |
+Tonnage: |
+80 Tons |
+Designer: |
+Cypher Himura |
+Armory: |
+Apharmd Industries |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Clan Ghost Bear |
+Clan |
+|
+BATTLEROM IMAGE NOVEMBER 24, 3065 |
+** FOR LOKI USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 320 |
+11.5T |
+Gyro: |
+Standard |
+4T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+C Double Heat Sinks: |
+18 [36] |
+8T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+C Endo-Steel |
+C Ferro-Fibrous |
+Tons |
+4 |
+13 |
+Head |
+3 |
+9 |
+Center Torso |
+25 |
+40/10 |
+L/R Torso |
+17 |
+26/8 |
+L/R Arm |
+13 |
+26 |
+L/R Leg |
+17 |
+34 |
+|
+Standard |
+Battle Value: |
+2268 |
+|
+C-Bill Cost: |
+19,338,601 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+C Double Heat Sink |
+RA |
+4 |
+2 |
+1 |
+C ER PPC |
+RA |
+2 |
+6 |
+2 |
+C Double Heat Sink |
+LA |
+4 |
+2 |
+1 |
+C ER PPC |
+LA |
+2 |
+6 |
+2 |
+C ER Medium Laser |
+LT |
+2 |
+2 |
+2 |
+C Medium Pulse Laser |
+LT |
+2 |
+4 |
+2 |
+Ammo (LRM-15) 8 |
+LT |
+2 |
+2 |
+1 |
+C Double Heat Sink |
+LT |
+2 |
+1 |
+1 |
+C LRM-15 |
+CT |
+2 |
+3.5 |
+1 |
+C Ultra AC/10 |
+RT |
+4 |
+10 |
+3 |
+Ammo (Ultra AC/10) 10 |
+RT |
+3 |
+3 |
+1 |
+C Double Heat Sink |
+RT |
+2 |
+1 |
+|
+Totals |
+|
+45 |
+36.5 |
+|
+Overview: |
+Clan Ghost Bear has always enjoyed a heavier than average Touman compared to most of the Clans. When they relocated to the Inner Sphere in the late 3060s, Khan Jorgensson initiated a program to produce a new machine, so as to better deal with incurions by either Clan or Inner Sphere opponents seeking to disrupt the Clan's way of life. The result of the program ? The ThunderStrike. |
+Capabilities: |
+Based around a 340 rated extralight fusion engine, ferro fiberous armor and endo steel construction, the Thunderstrike is a sturdy and well armored assault class machine, capable of a decent top speed of 64.8kph, enabling it to keep up with most assault mechs.
+The use of such weight sparing materials have enabled Clan Ghost Bear designers to mount a impressive array of weapons on the Thunderstrike. 2 arm mounted Clan Mk XVII ER PPCs provide a deadly and ammo independent form of attack. A retractable Type XV LRM 15 missile rack mounted in the centerline of the Battlemech supplements the ER PPCs and has enough ammunition to sustain fire for almost 3 minutes. When not in use or when the rack has fully expended its ammunition, the launcher is retracted back and kept hidden away from view.
+A massive Type DL Ultra class 10 autocannon rests on the right shoulder. Loaded with some 3 tons of ammunition, it also has enough ammunition to sustain fire at double rates for nearly 3 mins, there by creating a deadly hail of armor shredding projectiles when used in conjunction with the LRM rack.
+Rounding up the array of weapons are 2 pairs of Clan medium grade lasers, which are mounted on the left shoulder. Should anything survive the hail of missiles, ballistic projectiles and energy bolts, the opponent will be savaged by the laser array into scrap metal, fit for only the scrap yard.
+|
+Configuration / Variants: |
+None |
+Battle History: |
+None |
+Deployment: |
+Currently, the limited availability of the Thunderstrike has prevented much of the Touman from receiving the new battlemech. However production is expected to pick up once the facilities have been been retooled to produce the ThunderStrike |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/20/2003 |
+|
+I think this is a typical Bear design with increasing firepower as you come closer and closer.
+I understand that this is not your creation but would it be possible to put ATM instead of LRM?
+I think that it would only be fitted by second line galaxies as it is not an Omni-Mech. |
+Cypher Himura |
+0 |
+9/19/2003 |
+9/19/2003 |
+I do not in anyway claim any credit for the actual design, artwork and stats of the machine, which was done by someone else. I felt i just had to share this with the rest of you guys. |
+|

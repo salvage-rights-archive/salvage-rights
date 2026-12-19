@@ -1,0 +1,95 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=201
+WAYBACK CAPTURE: 20000622235330
+FILE: pages/solaris7/s7_old_ships_201.html
+TITLE: Wings of the Falcon Class Jumpship
+
+Wings of the Falcon Class Jumpship
+Designer: e-mail-removed
+Tech: Clan
+Introduced: 3045
+Mass: 5067 tons
+Length: 5000 meters
+Width: 3400 meters
+Height: 928 meters
+Sail Diameter: 500 meters
+Fuel: 50000 tons
+Tons/Burn-day: 300
+Safe Thrust: 10
+Maximum Thrust:
+Sail Integrity: 20
+KF Drive Integrity: 30
+Heat Sinks: 500
+Structural Integrity: 50
+Armor
+Fore: 56
+Fore-Sides: 34
+Aft-Sides: 34
+Aft: 56
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+PPC |
+3 |
+43 |
+4 |
+674 |
+6 |
+43 |
+Aft |
+NPPC |
+36 |
+3 |
+6 |
+3 |
+2 |
+7 |
+Nose |
+PPC |
+5 |
+3 |
+6 |
+34 |
+7 |
+5 |
+Nose |
+NPPC |
+32 |
+5 |
+3 |
+2 |
+57 |
+3 |
+Cargo: 2500 tons
+Bay 1:
+Fighters
+(15)
+3
+Door(s)
+Bay 2:
+BattleMechs
+(30)
+5 Door(s)
+Bay 3:
+Fighters
+(5)
+1 Door(s)
+Dropship Capacity: 15
+Grav Deck: 2
+Escape Pods: 35
+Life Boats: 45
+Crew: 250
+Armament
+It has a very light armant.*REQUIRES ESCORT*
+Notes: Its a jumpship,it carries thing,what
+else do you need to know?
+History: Well,first they took the steel,and the
+melded it and shaped it,and they made a
+frame...and they...

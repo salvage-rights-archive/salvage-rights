@@ -1,0 +1,64 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=229
+WAYBACK CAPTURE: 20060607013025
+FILE: pages/solaris7/s7_design_battle-armor_229.html
+TITLE: ice streak v5.0
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #229
+THURSDAY, NOVEMBER 10, 2005
+172 DOWNLOADS
+ice streak v5.0 |
+Level: |
+Custom Level 1 / 3067 |
+Technology: |
+Inner Sphere Light Humanoid |
+Designer: |
+ghosts |
+Armory: |
+wackozachos assassins |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JUNE 12, 3061 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+Ice Streak
+As the “Speed Freaks” of the Clans, the Ice Hellions had never made extensive use of Elementals, even going so far as to try and modify the basic Elemental Phenotype to emphasis speed and agility over strength and endurance. Previous attempts to create a speedier Battle Armor for these troops had ended in failure, but in 3058 the Hellion scientist caste made a major breakthrough.
+Developing a more powerful jump system, similar in many respects to that employed by the Grey Death Legion in their specialized scout armor, the Hellions were able to produce a unit that could jump greater distances than any previous Clan design.
+The extra performance comes at a heavy cost however, as the Ice Steak is limited to a single Miicro Pulse Laser supported by an anti-personnel weapon for offensive weaponry. While the armor is adequate for battle against an Inner Sphere opponent, the Ice Hellons have never faced such opponents, and their Clan foes regularly carry weapons that are more than capable of penetrating the armor carried by the design. Nevertheless, the Ice Hellions have started to deploy the unit and have been able to surprise a number of opponents with their speedy new Elementals and several have expressed in interest in acquiring the technology.
+Mass: 750kg
+Chassis: Light
+Tech Base: Clan
+Ground Speed: 54.0 kph.
+VTOL Speed: N/A
+UMU Speed: N/A
+Jump Capability: 90 meters
+Armor: Standard
+Armament:
+1 Micro Pulse Laser
+1 AP Weapon
+Manufacturer: Clan Ice Hellion
+Primary Factory: Hector
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+R&D Start Date: 3059
+Prototype Design and Production: 3061
+Standard Production: 3062
+Location Component Slots Mass(kg)
+Chassis Light 250
+Armor 6+1 150
+Ground 1 MP Body 0
+Jump 3[4] MP Body 3 75
+Micro Pulse Laser RA 1 60
+Heat Sinks 2 (1 Extra) Body 1 100
+Jump Booster Body 1 85
+Battle Claw LA 1 15
+AP Weapon Mount LA 1 10
+Searchlight Body 1 5
+Can operate as Mechanised Battle Armor and perform Leg and Swarm Attacks.
+Cost (C-Bills/Suit): 427,250
+Star BV: 180
+|
+|
+|

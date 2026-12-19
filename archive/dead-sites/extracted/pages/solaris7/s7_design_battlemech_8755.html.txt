@@ -1,0 +1,163 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8755
+WAYBACK CAPTURE: 20071011132314
+FILE: pages/solaris7/s7_design_battlemech_8755.html
+TITLE: Gecko GEK-6A
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8755
+SATURDAY, AUGUST 04, 2007
+17 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8755]
+|
+Gecko GEK-6A |
+Level: |
+Custom Level 2 / 3055 |
+Technology: |
+Inner Sphere Quad |
+Tonnage: |
+30 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE DECEMBER 29, 3055 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+GEK-6A Gecko
+Chassis: Chariot Type II
+Power Plant: Icarus 300 XL
+Cruising Speed: 107.5
+Maximum Speed: 161.25
+Jump Jets: Chilton 365
+Jump Capacity: 300 meters
+Armor: Armorscale
+Armament:
+1 Medium Laser
+2 Small Lasers
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Garret Supremesound with Guardian ECM Suite
+Targeting and Tracking System: TRSS Eagle Eye
+Overview:
+The Gecko is the first quad type BattleMech developed by Tactical
+Equipment and Munitions. Built for one purpose, the Gecko was
+designed to get anywhere and everywhere it wanted. It is specifically
+and solely a reconnaissance mech but of the first degree. So named
+the Gecko because like a lizard on the wall or through a crack, this
+mech can find itself in places others cannot travel. Released in
+limited numbers in 3054 as part of a test run, the Gecko has proven
+at least to be a fun ride.
+Capabilities:
+Designed for recon use as its primary and only function, the
+GEK-4C surpasses nearly all expectations. The engineers at TEAM used
+an endosteel strengthed quad legged structure built around the large
+Icarus 300 engine to create a mech of impressive speed and stability.
+In addition, the Chilton 365 jump jets placed on the Gecko allow the
+pilot to jump an extraordinary 300 meters! Double strength heatsinks
+were installed just to compensate for the massive heat buildup from
+using the jump jet system to its fullest.
+The Garret Supremesound communication system gives the Gecko top
+notch electronics to report findings to anywhere on the planet with
+little chance of jamming. The TRSS Eagle Eye matched with the Beagle
+Active Probe allows for an astounding ability to pinpoint activity
+along all known targeting methods. Target Acquisition Gear was added
+to enable the Gecko to serve as a forward observer, a duty its speed
+and manueverability allow it to perform with unparallelled quickness.
+The entire electronics suite was a key factor in the design for the
+Gecko and they spared no expense and they interact flawlessly with
+each other.
+Combatwise, the Gecko falls flat on the battlefield as anything
+but a recon mech. Its twin medium lasers are barely a threat to
+anything but the smallest BattleMech or vehicle. The armor of the
+Gecko is under four tons and any location is breached by nearly any
+larger weapon system
+Deployment:
+Dispersed throughout the Clan lines, the Gecko is showing itself
+a very capable reconnaissance Mech. It low slung chassis makes it
+hard to spot and its speed allows it to outrun some hovercraft and
+VTOLS much less BattleMechs. On the otherhand, its electronics suite
+is proving even more impressive than hoped in actual practice and has
+caught many a foe napping when thought to be hidden. The Quad chassis
+is still trying to toss off its bad reputation but hopefully the
+Gecko will show its inherrent strengths, if used in the right
+situation, can make a useful design.
+Battle History:
+During a raid to a Clan held world, a Gecko discovered a Clan
+force staging area but was spotted. In a daring tactical plan, the
+pilot allowed the pursuing force to just keep it in range while
+reporting his vector to his superiors. The Gecko pilot allowed his
+pursuers to force him into a canyon that was apparently a dead end
+and inescapable with walls that were over 250 meters high. As the
+pilot "struggled" to stay ahead of his pursuers, he suddenly jumped
+out of the inescapable area while the rest of his unit struck out
+from the top of the walls. The ambush nearly annihilated the force
+and the pilot was given an accomadation for his bravery and quick
+thinking.
+Known Variants:
+The Gecko was built with such a specific purpose in mind that
+modification would not truly make it effective in any other role. The
+only modification seen as being useful without disrupting the
+assigned role is changing the electronics to fit a particular need.
+This need was forseen by the design team and both the head and center
+torso electronics are easily swapped out for a C3 slave unit or
+Guardian ECM Suite respectively by any qualified technician.
+Another change, done reluctantly, is putting small lasers in
+place of the torso medium lasers while removing the TAG system
+entirely for a medium laser head mount taking its place. This allows
+an additional ton of armor to protect the Gecko. It does allow
+greater firepower at close range versus infantry and vehicles but the
+Gecko was designed to find not fight. This variant is known as the
+GEK-6A and usually mounts a ECM suite.
+GEK-6A Gecko
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: - EndoSteel 1.5
+Engine: 300 XL 9.5
+Walking MP: 10
+Running MP: 15
+Jumping MP: 10
+Heat Sinks: 10(20) - Double 0
+Gyro: 3
+Cockpit: 3
+Armor Factor: 72 4.5
+Internal Armor
+Structure Value
+Head 3 7
+Center Torso 10 10
+Center Torso(rear) 3
+R/L Torso 7 8
+R/L Torso(rear) 2
+R/L Arm 7 8
+R/L Leg 7 8
+Weapons and Ammo Location Critical Tonnage
+Jump Jet FLL 1 0.5
+Small Laser LT 1 0.5
+Jump Jet LT 3 0.5
+Jump Jet RLL 1 0.5
+Jump Jet RRL 1 0.5
+Small Laser RT 1 0.5
+Jump Jet RT 3 0.5
+Jump Jet FRL 1 0.5
+Guardian ECM Suite CT 2 1.5
+Medium Laser H 1 1
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+8/6/2007 |
+|
+More armor but I do not think that its twin Small Lasers will be of a great help.
+To use them efficiently, it would have to get really close to its opponent, which might end the career of the Gecko.
+However, you might sell this as a way of discouraging pilots to engage combats. |
+|

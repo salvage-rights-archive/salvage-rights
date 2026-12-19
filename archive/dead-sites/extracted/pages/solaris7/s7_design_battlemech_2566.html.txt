@@ -1,0 +1,170 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2566
+WAYBACK CAPTURE: 20071013230000
+FILE: pages/solaris7/s7_design_battlemech_2566.html
+TITLE: Vixen-I (mod)
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2566
+MONDAY, MAY 03, 2004
+UPDATE: 1/4/2005
+154 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2566]
+|
+Vixen-I (mod) |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+30 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JANUARY 30, 3067 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Light 240 |
+9T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+8 MP |
+Run: |
+12 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+9 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Ferro-Fibrous |
+Tons |
+1.5 |
+6 |
+Head |
+3 |
+9 |
+Center Torso |
+10 |
+15/5 |
+L/R Torso |
+7 |
+10/4 |
+L/R Arm |
+5 |
+10 |
+L/R Leg |
+7 |
+14 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Medium Laser |
+RT |
+1 |
+1 |
+1 |
+ER Medium Laser |
+LT |
+1 |
+1 |
+2 |
+Machine Gun |
+RT |
+2 |
+1 |
+2 |
+Machine Gun |
+LT |
+2 |
+1 |
+1 |
+Machine Gun |
+H |
+1 |
+0.5 |
+1 |
+Ammo (Machine Gun) 100 |
+CT |
+1 |
+0.5 |
+1 |
+CASE |
+CT |
+1 |
+0.5 |
+1 |
+Hatchet |
+RA |
+2 |
+2 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+|
+Totals |
+|
+42 |
+7.5 |
+|
+Overview: |
+A surprise entry into the LightWeights, Hauptmann Jaden Clouse of the Lyran Guard has brought his captured Vixen to the arenas of Solaris VII. |
+Capabilities: |
+Having to replace nearly every system due to the intense conditions of atena combat, this design is almost an entirely new 'Mech. Jaden has been able to keep the ER Medium Lasers and Machine Guns of the origional design, although they have now ben replaced with Inner Sphere equivalents. The Clan XL engine proved too difficult to upkeep, and has been replaced with a Lyran-built 240 Light. In order to keep repair costs down, the Endo Steel, and Ferro Fibrous of the origional design are now Inner Sphere Standard, as well. The arm-mounted Large Pulse Laser has been left behind, proving too heat intensive for arena combat. In its place is a Light Hatchet, a popular weapon in the gladitorial arenas of Solaris VII. |
+Configuration / Variants: |
+This Vixen is a one-of-a-kind, being a variant of a small, fast Clan 'Mech. |
+Battle History: |
+Jaden Clouse has proven himself a capable pilot and is able to earn enopugh through his winnings to keep his modified Vixen in good repair. |
+Deployment: |
+Hauptmann Clouse has started his own stable of MechWarriors on Solaris VII. His Vixen is the show-piece of the three mecha owned by Clouse's Musketeers. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+5/4/2004 |
+|
+I think this little devil would be nice for an arena fight.
+I would just try to give it some JJ for added mobility and for the cheers of the crowd when looking at a DfA. Also due to the close range of most combat, I would exchange the ER ML for Pulse versions and the MG for some SL. |
+|

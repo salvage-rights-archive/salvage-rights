@@ -1,0 +1,187 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=51
+WAYBACK CAPTURE: 20071012185502
+FILE: pages/solaris7/s7_design_battle-armor_51.html
+TITLE: Sidhe Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #51
+THURSDAY, JUNE 17, 2004
+UPDATE: 12/12/2004
+698 DOWNLOADS
+Sidhe Battle Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+Clan Snow Raven |
+Clan |
+|
+BATTLEROM IMAGE APRIL 7, 3067 |
+** FOR MI2 USE ONLY ** |
+|
+|
+Type/Model: |
+Sidhe Battle Armor |
+Tech: |
+Clan / 3064 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+10.8 km/h |
+VTOL Speed: |
+54.0 km/h |
+Armor Type: |
+Standard |
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+The disturbance of the "status quo" by the invasion of the Inner Sphere led the Clans to re-evaluate their own staple suit of battle armor, the Elemental.   To counter new Inner Sphere designs, the Clans began fielding new suits of their own such as the Gnome, Salamander, Nemesis, Udine, and Sylph.   Created by Clan Cloud Cobra, the Sylph reflected their aerospace heavy touman.   However, the Sylph's perfomance was lackluster in anything but a reconnassiance role, and even then the lack of advanced sensors limited its role.   Clan Snow Raven, another aerospace heavy Clan, became intrigued with the Sylph design, and after fighting   a Trial of Possession, won several suits.   Finding the Sylph to limited for their tastes but interested in the idea of a fully airborne suit of battle armor, Snow Raven scientists began a full overhaul of the Sylph design.
+Capabilities:
+Intended to be a strike suit, Snow Raven scientists started by first identifying the flaws with the Sylph design.   Though highly mobile, the Sylph lacked serious armament, with one of the new Micro Pulse Lasers in the right arm and a primitive cluster of micro-bombs.   The Sylph's shoulder mounted VTOL jets also made the design top heavy, which proved troublesome one the ground for even the best of Elemental warriors, and in flight if the warrior was not careful would cause him to nosedive into the ground.   The final flaw was the armor protection, capable of stopping a medium grade laser and nothing more.
+Having identified these problems, the scientists stripped the Sylph down to the basic chassis and myomer muscle, which they would redesign from the ground up.   The massive jets were kept, but repositioned more onto the back, overing a much more stablized flight and balance on the ground.   Instead of the Micro Pulse Laser and bomb rack, the Sidhe features a underslung Machine Gun affixed to the right arm.   Though not as damaging as the Micro Pulse Laser, the Machine Gun has equal range and superior ammunition capacity, making it one of the ideal battle armor weapons.   Its lightweight nature also allowed scientists to devote more mass to armor on the Sidhe.   Secondary armament consists of a pair of triple tube one-shot SRM Launchers.   Originally intended to be mounted over the shoulders like on the Gnome or basic Elemental, it was found that these also caused the design to be top heavy, seeing similar problems has the Sylph.   The problem was corrected by moving the missile racks to the hips on detachable mounts.   This allowed the warrior to drop the racks once all three missiles have been fired, either singlely, in pairs, or volley fired.   The final addition to the armament is a hardpoint on the left arm for an anti-personnel weapon.   Each arm features a basic, strength enhancing manipulator instead of the single left arm claw, increasing the utility of the Sidhe design.   For protection, the Sidhe carries slightly more than 50% armor than the Sylph.
+Type/Model: |
+Sidhe Battle Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid with HarJel |
+0 |
+250 |
+Motive System: |
+Ground Movement (1 MP) |
+0 |
+0 |
+|
+VTOL Equipment (5 MP) |
+0 |
+300 |
+Armor Type: |
+8 Points Standard |
+0 |
+200 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Basic Manipulator |
+0 |
+0 |
+Right Arm: |
+Basic Manipulator |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Support Machine Gun |
+RA |
+100 |
+2 |
+105 |
+|
+Detachable Missile Pack |
+Body |
+|
+0 |
+10 |
+|
+SRM 3 Launcher (OS) |
+Body |
+|
+2 |
+60 |
+|
+Detachable Missile Pack |
+Body |
+|
+0 |
+10 |
+|
+SRM 3 Launcher (OS) |
+Body |
+|
+2 |
+60 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+1 |
+5 |
+|
+(Anti-Personnel Weapon Space) |
+LA |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+7 |
+1,000 |
+|
+Slots & Mass Left: |
+|
+|
+3 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+801,500 C-Bills |
+Battle Value: |
+45 (225 for 5) |
+Cost per BV: |
+17,811 |
+Weapon Value: |
+27 (Ratio=.60) |
+BattleForce2: |
+Class: IB,   MP: 5V,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 2,   Specials: mec, car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 9/7/7/7,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: -1, Running: -2, Sprinting: -3 |
+|
+VTOL: 250 m/turn |
+|
+Attribute Modifiers:   STR: +4,   DEX: -1,   RFL: -1 |
+|
+Equipment Rating: F/D/E |
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Thunder |
+0 |
+6/17/2004 |
+|
+I would use it. I find the OS SRM's to be a nice touch. |
+|

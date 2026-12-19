@@ -1,0 +1,545 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=797
+WAYBACK CAPTURE: 20010521074126
+FILE: pages/solaris7/s7_old_ships_797.html
+TITLE: Invincible-class Battlecruiser Class Warship
+
+|
+Invincible-class Battlecruiser Class Warship |
+|
+Basic Information |
+Designer: |
+e-mail-removed |
+Tech: |
+Star League |
+Introduced: |
+N/A |
+Mass: |
+950,000 tons |
+Length: |
+987 meters |
+Width: |
+300 meters |
+Height: |
+60 meters |
+Sail Diameter: |
+1,000 meters |
+Fuel: |
+4,000 tons tons |
+Tons/Burn-day: |
+39.52 |
+Safe Thrust: |
+4 |
+Maximum Thrust: |
+6 |
+Sail Integrity: |
+7 |
+KF Drive Integrity: |
+19 |
+Heat Sinks: |
+1,860 |
+Structural Integrity: |
+70 |
+Dropship Capacity: |
+4 |
+Grav Deck: |
+4 |
+Escape Pods: |
+200 |
+Life Boats: |
+150 |
+Crew: |
+400+ |
+Armor |
+Fore: |
+285 |
+Fore-Sides: |
+295 |
+Aft-Sides: |
+295 |
+Aft: |
+285 |
+|
+Cargo: 40,498.5 tons |
+Bay 1: |
+Fighters
+(18)
+|
+4 Door(s) |
+Bay 2: |
+Small Craft
+(4)
+|
+4 Door(s) |
+Bay 3: |
+Marines
+(448)
+|
+0 Door(s) |
+|
+|
+Weapons |
+Range Values |
+Qty |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+4 |
+Nose |
+Point |
+2 |
+3 |
+- |
+- |
+- |
+- |
+6 |
+Nose |
+Point |
+1 |
+3* |
+- |
+- |
+- |
+- |
+2 |
+Nose |
+NL |
+70 |
+45 |
+45 |
+45 |
+45 |
+- |
+5 |
+Nose |
+LBX |
+2 |
+6 |
+6 |
+- |
+- |
+- |
+3 |
+FL |
+LBX |
+2 |
+6 |
+6 |
+- |
+- |
+- |
+3 |
+FL |
+Point |
+2 |
+3 |
+- |
+- |
+- |
+- |
+2 |
+FL |
+Point |
+1 |
+3* |
+- |
+- |
+- |
+- |
+3 |
+FL |
+NL |
+70 |
+45 |
+45 |
+45 |
+45 |
+- |
+2 |
+FL |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+2 |
+FL |
+NAC |
+85 |
+250 |
+250 |
+250 |
+- |
+- |
+5 |
+FL |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+3 |
+FR |
+Point |
+2 |
+3 |
+- |
+- |
+- |
+- |
+2 |
+FR |
+Point |
+1 |
+3* |
+- |
+- |
+- |
+- |
+3 |
+FR |
+NL |
+70 |
+45 |
+45 |
+45 |
+45 |
+- |
+2 |
+FR |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+2 |
+FR |
+NAC |
+85 |
+250 |
+250 |
+250 |
+- |
+- |
+5 |
+FR |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+3 |
+FR |
+LBX |
+2 |
+6 |
+6 |
+- |
+- |
+- |
+7 |
+LBS |
+LBX |
+2 |
+6 |
+6 |
+- |
+- |
+- |
+2 |
+LBS |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+6 |
+LBS |
+NAC |
+85 |
+250 |
+250 |
+250 |
+- |
+- |
+7 |
+RBS |
+LBX |
+2 |
+6 |
+6 |
+- |
+- |
+- |
+2 |
+RBS |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+6 |
+RBS |
+NAC |
+85 |
+250 |
+250 |
+250 |
+- |
+- |
+4 |
+AL |
+LBX |
+2 |
+6 |
+6 |
+- |
+- |
+- |
+3 |
+AL |
+Point |
+2 |
+3 |
+- |
+- |
+- |
+- |
+2 |
+AL |
+Point |
+1 |
+3* |
+- |
+- |
+- |
+- |
+3 |
+AL |
+NL |
+70 |
+45 |
+45 |
+45 |
+45 |
+- |
+1 |
+AL |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+2 |
+AL |
+NAC |
+85 |
+250 |
+250 |
+250 |
+- |
+- |
+5 |
+AL |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+4 |
+AR |
+LBX |
+2 |
+6 |
+6 |
+- |
+- |
+- |
+3 |
+AR |
+Point |
+2 |
+3 |
+- |
+- |
+- |
+- |
+2 |
+AR |
+Point |
+1 |
+3* |
+- |
+- |
+- |
+- |
+3 |
+AR |
+NL |
+70 |
+45 |
+45 |
+45 |
+45 |
+- |
+1 |
+AR |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+2 |
+AR |
+NAC |
+85 |
+250 |
+250 |
+250 |
+- |
+- |
+5 |
+AR |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+7 |
+Aft |
+LBX |
+2 |
+6 |
+6 |
+- |
+- |
+- |
+4 |
+Aft |
+Point |
+2 |
+3 |
+- |
+- |
+- |
+- |
+6 |
+Aft |
+Point |
+1 |
+3* |
+- |
+- |
+- |
+- |
+2 |
+Aft |
+NL |
+70 |
+45 |
+45 |
+45 |
+45 |
+- |
+Armament |
+10 Heavy Naval Gauss Cannons
+400 Rounds H. NGauss Ammunition(200 tons)
+20 NAC/25 Naval Autocannons
+800 Rounds NAC Ammunition(480 tons)
+20 NL/45 Naval Lasers
+40 LB 10-X Autocannons
+200 tons LB-X Ammunition
+20 ER PPCs
+20 Anti-Missile Systems
+160 tons AMS Ammunition
+20 Small Pulse Lasers
+|
+|
+Notes |
+AT2 Design. Crew of 400+ means plus
+Pilots & Techs. Includes Lithium-
+Fusion Battery and 1,330 tons Lamellor
+Ferro-Carbide Armor. All values given
+as standard.
+|
+History |
+The Invicible-class Battlecruiser is
+designed by Norfolk Naval Designs for
+the new Star League Defense Force
+Navy. Weighing in at 950,000 tons, the
+Invincible is an incrediable vessel.
+While weighing more then any known
+Battlecruiser(such as the Cameron), it
+can generate an amazing amount of
+thrust that most WarShips of this size
+lack. Like most of the other designs
+to come out of NND, the Invincible-
+class is to be the workhorse of the
+SLDF Navy for its class. The
+Invincible carries a formidable weapons
+array, including ten Heavy Naval Gauss
+Cannons and twenty Class 25 Naval
+Autocannons. Twenty Class 35 Naval
+Lasers, while effective against
+WarShips, are primarily for anti-
+DropShip work. And unlike most
+Battlecruisers, the Invicible-class is
+not lacking in close-in weaponry.
+Class 10 LB-X Autocannons and Extended
+Range Particle Projection Cannons
+provide good Anti-Fighter defenses,
+while Small Pulse Lasers and Anti-
+Missile Systems provide point defense.
+1,330 tons of Lamellor Ferro-Carbide
+Armor protect the Invincible. The
+Invincible-class carries enough heat
+sinks to fire every weapon in every arc
+(another NND trait). A Lithium-Fusion
+Battery provides second-jump
+capabilities, while it carries its own
+escort of eighteen fighters and four
+DropShips(typically assault). The
+Invincible-class works well in Battle
+Lines, and its purpose is to make high
+speed passes against the enemy(or drive
+right down the middle of the enemy
+fleet). Like other NND designs, the
+Invincible-class has crew comfort in
+mind. Officers have their own
+stateroom with wash facilities(size
+depending on grade), while enlisted
+bunk two to a cabin, each cabin also
+having their own wash facilities.
+Passengers likewise bunk two to a room,
+except for officers which have their
+own quarters. Even the marine
+Battalion has comfortable bunking. |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |

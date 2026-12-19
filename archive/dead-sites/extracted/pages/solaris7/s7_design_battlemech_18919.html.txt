@@ -1,0 +1,242 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18919
+WAYBACK CAPTURE: 20140404004707
+FILE: pages/solaris7/s7_design_battlemech_18919.html
+TITLE: Mammut MAUT-3E
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18919
+FRIDAY, FEBRUARY 07, 2014
+133 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18919 ]
+Mammut MAUT-3E
+Level: Custom Level 2 / 3085
+Era [Rules]: Dark Ages [Tournament Legal]
+Technology: Inner Sphere  Quad
+Tonnage: 90 Tons
+Designer: Stormwind
+Armory: Stormwind Armor Works
+Faction Availability
+Mammut MAUT-3E
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Quad |
+Production Year: |
+3105 |
+Extinct By: |
+Never |
+Chassis: |
+QUAD-M-EX-1 Standard |
+Power Plant: |
+Vlar 270 Fusion Engine |
+Cruising Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Durallex Special Heavy Standard Armor w/ CASE |
+Armament: |
+2 Grizzard 210 Gauss Rifles |
+1 Diverse Optics Sunbeam ER Medium Laser |
+2 Doombud MML-5s |
+Manufacturer: |
+Stormwind Armor Works |
+Primary Factory: |
+New Hope |
+Communications System: |
+Angst Clear Channel 3G |
+Targeting and Tracking System: |
+Angst Clear View 2A |
+Overview
+Envisioned by Stormwind Armor Works as a cheap direct fire support mech. The Mammut does it job as advertised. Also, it had the unique opportunity to be the SAW first Quad design and SAW first assault class Quad mech.
+Capabilities
+As a budget class assault quad, SAW did not spend much time messing around with expensive construction materials. However The lack of advanced construction does mean that it greatly cuts down the maintenance time and that makes a technician job a hell lot easier.
+Trotting along at a rather sedate pace of 54 kilometers per hour means the Mammut isn't going to win any races. But that is not it's intention anyway. The Mammut was meant for direct fire support and it is well equipped for the task.
+The main meat of it's firepower is it's twin Grizzard 210 Gauss rifle. Both which are protected by a Guardian Cellular Ammo Storage Equipment. The twin Gauss allows the Mammut to reach out and hit someone. And rather hard to boot.
+However the Gauss rifles are both it's strength and greatest weakness. The Mammut only carries 16 reloads per rifle. After which it only has a pair of Doombud MML-5s and a single chin mounted Diverse Optic Sunbeam extended range medium laser for defence.
+The Battlemech itself is adequtely protected by a hefty 16.5 tons of Durallex Special Heavy armor which provides roughly 90% protection for it's weight class. Coupled with the design being a quad, it is inherently more stable and can still maintain a decent footing even whiile under heavy fire.
+However SAW again strongly recommend pilots who have expended their Gauss ammo bins to retreat as quickly as possible or at least have a secure supply line. Because while it is tempting to brawl with the Mammut, it should not be done as the Battlemech has a complete lack of rear firing weapons and plenty of blind spots.
+Deployment
+While having a reputation of being an incredible ammo hog did put off a few potential buyers. Nevertheless the Mammut still continued to see modest sales, the secret of success is that it cost under 9 million C-bills.
+For that price, it ensured that the Mammut will continue to have a spot for any cash strapped command or main line unit fire support lances. After all when it is working in a lance, it's team mates can provide support for this glorified siege vehicle.
+Known Variants
+MAUT-1E.
+The original protoype. It carried a Donal PPC, a Defiance Killer Type-T AC-10 and a Luxor 3R LRM-10 as it's primary armament.
+The weapon array is backed up by 4 Martell Medium lasers of which 1 is facing the rear.  An extra 11 heat sinks let's the pilot fire his PPC, LRM and autocannon without fear of overheating. 17.5 tons of armor rounds out the design.
+MAUT-2E.
+An attempt to make the Mammut a more well rounded design. It boast a pair of Doombud LRM-15s slaved to an Artemis IV system. For short range support, a pair of Fusigon Smart Tooth Snub Nose PPC and a chin mounted Victory Heartbeat Medium Pulse laser gives it adequate close combat performance and better endurance. 2 additional double heatsinks battle to keep the heat under control.
+The design sports 18 tons of armor and adds on a Norse Storm Guardian ECM suite further augments its defensive abilities. And finally the 2E has 4 Anti-Battle armor pods around it's 4 legs. A nasty and often fatal surprise to any infantry or Battlearmor around the mech.
+MAUT-4E
+A more balanced attempt to the 3E. This variant uses a compact gyro to free up more space.
+For firepower, a Magna Hellfire Heavy PPC replaces one of the Gauss rifles. While lacking range, this gives the 4E much needed endurance on the field.  The remaining Gauss rifle is now supplied with 24 reloads. The extra weight saved allows the Doombud MML-5s to be upgraded with Artemis systems with another ton of ammo.
+Lastly, a single double heat sink is placed in the chest while still having enough space and tonnage for an additional rear firing medium laser. The original chin mounted laser and armor levels remain unchanged.
+Technology Base: |
+Inner Sphere |
+90.00 tons |
+Chassis Config: |
+Quad |
+Cost: |
+8,449,300 C-Bills |
+BV2: |
+2,163 |
+Tech Rating/Era Availability: |
+E/X-X-E-A |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+9.00 |
+Engine: |
+270 |
+Fusion Engine |
+14.50 |
+Walking MP: |
+3 |
+Running MP: |
+5 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+10 (20) - Double (10 in engine) |
+0.00 |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: H+UL+LL+F    R: H+UL+LL+F |
+Armor: |
+264 points - Standard Armor |
+16.50 |
+CASE Locations: 1 LT, 1 RT |
+1.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+29 |
+42 |
+Center Torso (rear): |
+|
+11 |
+R/L Torso: |
+19 |
+28 |
+R/L Torso (rear): |
+|
+10 |
+R/L Front Leg: |
+19 |
+28 |
+R/L Rear Leg: |
+19 |
+35 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Gauss Rifle |
+RT |
+1 |
+7 |
+15.00 |
+MML-5 |
+RT |
+3 |
+3 |
+3.00 |
+Gauss Rifle |
+LT |
+1 |
+7 |
+15.00 |
+MML-5 |
+LT |
+3 |
+3 |
+3.00 |
+ER Medium Laser |
+HD |
+5 |
+1 |
+1.00 |
+@Gauss Rifle (16) |
+FRL |
+-- |
+2 |
+2.00 |
+@Gauss Rifle (16) |
+FLL |
+-- |
+2 |
+2.00 |
+@MML-5 (LRM) (24) |
+RT |
+-- |
+1 |
+1.00 |
+@MML-5 (SRM) (20) |
+LT |
+-- |
+1 |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 9 |
+Points: 22 |
+3 |
+5 |
+5 |
+4 |
+0 |
+4 |
+0 |
+Structure: 7 |
+|
+Special Abilities: CASE, SRCH, ES, SEAL, SOA, IF 1 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+2/8/2014
+4   Quickdraw Crobat
+At this tonnage anywhere after about 3040, 8.5 million actually is pretty cheap. Assault 'mechs have huge price tags.
+Definitely an interesting dedicated fire-support (nearly artillery) quad.
+2/8/2014
+Donteras
+Not sure if Artemis systems are going to be of much benefit for the MML-5s on the -4E.
+I'm very impressed with the pic. Well done on that.
+2/7/2014
+Lycaon
+MMLs with SRM loads cover minimum range pretty easily.
+2/7/2014
+4   Blood Rose
+Its not bad, but at just under 8.5 million i would not call it cheap. Also, it lacks any coverage within its minumum range. That said, at its ideal range, this will dominate the field. Nice job :)
+2/7/2014
+Ice Hellion
+A mix between the Goliath and the Sirocco.
+Nice job.
+Design Updated on 2/7/2014 11:32:22 AM
+Design Updated on 2/7/2014 11:28:44 AM
+Design Updated on 2/7/2014 11:23:54 AM

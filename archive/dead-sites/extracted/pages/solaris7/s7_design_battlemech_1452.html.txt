@@ -1,0 +1,785 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1452
+WAYBACK CAPTURE: 20050909090416
+FILE: pages/solaris7/s7_design_battlemech_1452.html
+TITLE: Cuirassier CRR1-O
+
+Cuirassier - CRR1-O : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1452
+SUNDAY, MARCH 14, 2004
+UPDATE: 12/11/2004
+108 DOWNLOADS
+Cuirassier CRR1-O |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE FEBRUARY 2, 3066 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 275 |
+8T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+3 |
+11 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+27/8 |
+L/R Torso |
+13 |
+20/5 |
+L/R Arm |
+9 |
+18 |
+L/R Leg |
+13 |
+23 |
+|
+Base |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+11,064,739 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+|
+Totals |
+|
+14 |
+0 |
+A |
+Battle Value: |
+1248 |
+|
+C-Bill Cost: |
+12,861,092 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Autocannon/5 |
+LT |
+4 |
+8 |
+1 |
+LRM-15 |
+RT |
+3 |
+7 |
+1 |
+Artemis IV FCS |
+RT |
+1 |
+1 |
+1 |
+Ammo (Autocannon/5) 20 |
+LT |
+1 |
+1 |
+1 |
+Ammo (Autocannon/5) 20 |
+RT |
+1 |
+1 |
+3 |
+Ammo (LRM-15) 8 |
+RT |
+3 |
+3 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+1 |
+ER Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Targeting Computer |
+LT |
+3 |
+3 |
+|
+Totals |
+|
+34 |
+27 |
+B |
+Battle Value: |
+1139 |
+|
+C-Bill Cost: |
+13,009,989 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+RA |
+3 |
+7 |
+1 |
+LB 5-X AC |
+LT |
+5 |
+8 |
+1 |
+LB 5-X AC |
+RT |
+5 |
+8 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Ammo (LB 5-X AC) 20 |
+LT |
+1 |
+1 |
+1 |
+Ammo (LB 5-X AC) 20 |
+RT |
+1 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+32 |
+27 |
+C |
+Battle Value: |
+1935 |
+|
+C-Bill Cost: |
+12,862,739 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Rotary AC/5 |
+RA |
+6 |
+10 |
+4 |
+Ammo (Rotary AC/5) 20 |
+RT |
+4 |
+4 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+ER Large Laser |
+LT |
+2 |
+5 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Targeting Computer |
+LT |
+4 |
+4 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+|
+Totals |
+|
+37 |
+27 |
+D |
+Battle Value: |
+1691 |
+|
+C-Bill Cost: |
+13,376,176 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+RA |
+3 |
+7 |
+1 |
+ER Large Laser |
+LT |
+2 |
+5 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Targeting Computer |
+RT |
+4 |
+4 |
+1 |
+Guardian ECM |
+RT |
+2 |
+1.5 |
+2 |
+Double Heat Sink |
+LT |
+6 |
+2 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+|
+Totals |
+|
+43 |
+27 |
+E |
+Battle Value: |
+1068 |
+|
+C-Bill Cost: |
+12,362,864 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Autocannon/10 |
+RT |
+7 |
+12 |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+Ammo (Autocannon/10) 10 |
+RT |
+1 |
+1 |
+3 |
+Ammo (Autocannon/10) 10 |
+LT |
+3 |
+3 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Targeting Computer |
+LT |
+5 |
+5 |
+|
+Totals |
+|
+34 |
+27 |
+F |
+Battle Value: |
+1272 |
+|
+C-Bill Cost: |
+13,622,724 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+RA |
+3 |
+7 |
+2 |
+SRM-6 |
+RT |
+4 |
+6 |
+1 |
+Narc Missile Beacon |
+LT |
+2 |
+3 |
+1 |
+Beagle Active Probe |
+LT |
+2 |
+1.5 |
+1 |
+TAG |
+CT |
+1 |
+1 |
+1 |
+ER Small Laser |
+LA |
+1 |
+0.5 |
+2 |
+Ammo (Narc Missile Beacon) 6 |
+LT |
+2 |
+2 |
+3 |
+Ammo (SRM-6) 15 |
+RT |
+3 |
+3 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+|
+Totals |
+|
+38 |
+27 |
+Watts |
+Battle Value: |
+1813 |
+|
+C-Bill Cost: |
+12,934,426 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Gauss Rifle |
+LT |
+7 |
+15 |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+3 |
+Ammo (Gauss Rifle) 8 |
+RT |
+3 |
+3 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+|
+Totals |
+|
+33 |
+27 |
+LaSalle |
+Battle Value: |
+1465 |
+|
+C-Bill Cost: |
+13,531,176 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LB 20-X AC |
+RT |
+11 |
+14 |
+1 |
+ER Large Laser |
+LT |
+2 |
+5 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+4 |
+Ammo (LB 20-X AC) 5 |
+LT |
+4 |
+4 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+|
+Totals |
+|
+38 |
+27 |
+|
+Overview: |
+Towards the end of the Federated Commonwealth Civil War, Kallon Industries' massive
+Talon section had retooled parts of their medium-class facilities to produce OmniMechs,
+allowing them to create a follow-up to the successful Templar.
+Taking design elements from the Griffins and Enforcers produced on Talon, Kallon
+created a medium OmniMech primarily intended for support duties in Templar-equipped
+units, granting those units even more tactical flexibility.
+The Cuirassier weighs the same and uses the same engine 275-rated XL-Fusion
+engine as the GRF-1DS - along with 11 tons of armour, this 'Mech has good speed
+and protection for a medium 'Mech, while the Endo-Steel skeleton is able to
+support 27 tons of equipment pods.
+|
+Configuration / Variants: |
+Eight standard configurations exist in the latest updated Field Manual. The
+design started out with four, but two more were later added by Kallon while
+the two most popular pilot loadouts were added to the Manual.
+The A config uses two primary weapon systems. The left torso combines a GM
+Whirlwind loaded with advanced Precision (and/or other special ammunition types
+depending on the impending mission, such as Armour-Piercing or Incendiary shots)
+with enhanced targeting systems to provide dead-on accuracy with the Autocannon.
+The other torso hosts fifteen Long-Range Missile tubes, aided by an Artemis
+IV fire control system. 360 missiles are held in the cellular ammunition storage,
+enough for 24 full salvos.
+These two weapons enables the pilot to alternate between sniping with the autocannon
+and firing missile salvos with the missile rack, giving him/her two varied firing
+options. For close-range fighting, one Extended-Range Medium Laser - also benefiting
+from the targeting computer - is fitted to each arm.
+After a short while, Kallon received positive feedback from FS MechWarriors about the combination
+of Precision ammo and a Targeting Computer. However, the Whirlwind's lack of
+punch put a limit on the effectiveness of this system, and thus the "E"
+config was conceived by Kallon.
+Focusing on medium-range combat, it upgrades the autocannon to a Mydron Model
+B while retaining the Targeting Computer and increasing the ammo supply to four
+tons. While the Mydron Model B has less range compared to the GM Whirlwind,
+it can inflict double the damage. An Extended-Range Large Laser is its only
+companion, however, so while the E does have accurate, powerful medium-range
+firepower its lack of backup weapons can prove to be fatal. Thus, it will probably
+only be useful when it has lancemates that can take care of the long and short
+ranges.
+The second original support configuration "B" did not utilize a Targeting
+Computer, instead providing critical-seeking at range with its twin torso-mounted
+Mydron Excel 5SG autocannons, able to fire advanced Cluster rounds as well as
+regular slugs.
+An Extended-Range Particle Cannon is mounted on the right arm, providing a good,
+concentrated long-range punch while a lone ER Medium Laser comes to play at
+shorter ranges.
+This configuration benefits from being deployed with long-ranged direct-fire
+lancemates as it can assist with slugs and PPC-bolts to wear down opposing units,
+switching to Cluster munitions to capitalize on any cracks and holes that might
+appear in their armour.
+While the abovementioned configurations carry potent weapons, they were lacking
+in mobility. Before soon, a popular configuration began to spread among Cuirassier-equipped
+units, combining the ranged firepower of a Gauss Rifle and an Extended-Range
+Large Laser with the mobility of five jumpjets. This setup is credited to Elvira
+Watts, a young MechWarrior in the Donegal Guards. The massive Poland Main Model
+A can draw upon three tons of ferro-aluminium slugs, and upon the left arm sits
+an ER Medium Laser.
+That this mobile weapon platform become so popular that it was included in the
+official Technical Readouts of the Suns' Field Manual in such a short time is
+a testament to the newly promoted Watts' tactical prowess, and the future does
+indeed look bright for the young Leftenant.
+Kallon did not neglect to provide general combat configurations with the initial
+four configs; these were the C and D.
+The C puts the two main technological advances of the NAIS in the sixties to
+use - the class-5 Rotary Autocannon and the advanced Targeting Computer. These
+two systems can work together to damage an opponent with series of slugs at
+medium ranges or pour a deadly stream of slugs at short range in to a single
+location, also adding a Medium Laser to the mix. Four tons of ammo keeps the
+ammo-hungry autocannon well-fed for a while.
+An ER Large Laser in the right arm does not do much to offset the fact that
+the Cuirassier C needs to get up close and personal to live up to its potential.
+Five jumpjets should help it to traverse terrain between itself and its opponent,
+and they also will allow swift repositioning in short-range fights - sorely
+needed if the Rotary would jam.
+The D uses an all-energy loadout, very handy if it is believed that opportunities
+to resupply will be few and far between.
+The two main weapons consist of two Extended-Range versions of the Particle
+Cannon and Large Laser, providing good, ranged firepower. For close-range fighting,
+four Medium Lasers take over for one of the two larger weapons, doing well to
+increase the damage potential. Three additional double heatsinks struggle to
+keep the 'Mech cool under operational conditions - heat management will be necessary.
+As with the C, a Targeting Computer enhances the accuracy of all the direct-fire
+weapons, giving the 'Mech an edge that well may prove to be crucial.
+As this config was initially planned to be used as a raider, a Guardian ECM
+suite was included to keep the 'Mech and its companions hidden from enemy eyes.
+For regular unit actions, this is commonly replaced with Small Laser and Targeting
+Acqusition Gear (if the unit has artillery support), able to direct artillery
+strikes with pinpoint precision.
+Lastly, five jumpjets grant good mobility to this allrounder.
+As the abovementioned Targeting Acquisition Gear became heavily used in Cuirassiers,
+Kallon began to look into making an electronics-based design, later devising
+the "F" configuration.
+In addition to TAG, the F carries a Beagle Active Probe and a Narc Beacon launcher
+with two tons of ammo. These three pieces of equipment will allow the Cuirassier
+to rain down deadly arty upon its opponents, detect ambushes before they are
+sprung and mark enemies with Missile Beacons, turning them in to tasty targets
+for missile carriers. Carrying a total of twelve Short-Range Missile tubes with
+three tons of ammunition in cellular ammunition storage, the Cuirassier F is
+able to reap the benefits of its Narc Launcher, thus not solely relying on companions
+with missile systems. In addition, these launchers can be loaded with inferno
+rounds, making this Cuirassier into a competent vehicle killer.
+An ER Particle Projection Cannon on the right arm, enables this design to be
+somewhat useful general combat situations, while an ER Small Laser tries its
+best to be a backup-weapon for the SRM launchers. Five jumpjets gives much needed
+mobility for this electronics-heavy design. Indeed, this loadout carries so
+much supporting equipment and so little effective weaponry that it is only useful
+in collaboration with massed missile backup.
+Lastly, a second MechWarrior-conceived loadout soon surfaced. Michael LaSalle,
+hailing from the Syrtis Fusiliers, had his technicians mount a massive, salvaged,
+Defiance Disintegrator class-20 Autocannon. It feeds on four tons of ammunition
+and it is common to load a mix of Cluster-munitions and Slugs - the gun can
+first punch big holes in an enemy's armour, allowing the following cluster ammo
+to completely shower the opponent with submunitions, wreaking havoc in a 'Mech's
+internals or knocking pilots out by hitting the cockpit. In addition, weapon
+pods holding a Blazefire ER Large Laser and a Medium Laser are mounted on the
+chassis, making up a healthy amount of backup weaponry.
+Using its five jumpjets to effect, this Cuirassier should hopefully be able
+to position itself well to use the autocannon to good effect; many reports tell
+of LaSalle headcapping his opponents, earning him the nickname "Bloody-Tooth"
+and eventually resulting in him painting red streaks and splotches on the autocannon
+barrel.
+|
+Deployment: |
+As the first Cuirassiers just became to come off the assembly lines towards
+the very end of the war, they have not seen much action to this date. Enough
+action, however, to have spawned the two custom loadouts and to generate positive
+field reports. As mentioned, Watts and LaSalle have been very successful with
+their Cuirassiers, both of them using their skills and weaponry to become serious
+threats to even heavy-class Lyran 'Mechs. Still, the Cuirassier should not be
+deployed in single action due to the XL-engines' vulnerability; the support
+configurations should be used as such, while the short-ranged configs should
+be used in flanking maneuvers and quickly finish off damaged, heavier opponents
+rather than head-on charges and last-man-standing fights.
+It is too early to say if the Cuirassier will be truly accepted by the Davion
+MechWarriors, but it seems to have got a good start. A steady stream of 'Mechs
+are being shipped out of Talon, and while the Cuirassier will probably never
+be a mainstay of Davion units, it will not take many years before seeing Cuirassiers
+trudging behind and alongside Templars becomes a not uncommon sight.
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+KC-Nicoli |
+0 |
+3/16/2004 |
+|
+Great mech though is there an option to use the new Light class Fusion engine in the works. i'm thinking it is tech not frequintly used or know about yet. its an IS engine that has the clans XL criticals at 75% of a standard Fusions weight. this case it would sacrifice 4 tons but it would give it the survivability of sticking through the loss of armor on a torso side. it would also stay at tech Lvl 2. |
+Ice Hellion |
+0 |
+3/14/2004 |
+|
+Well if Davion's Mechwarriors do not accept it, they are crazy.
+First, it has more configurations than anything else I have seen with each of them giving it a specific edge on the battlefield. This means that any situation or combat style can be handle by this design (just look how easy Watts and LaSalle made their own designs).
+Second, it carries really weapons and electronics appealling to every Davion.
+Third, it is mobile and well armored.
+What else could they ask for? |
+Warhawk |
+0 |
+3/14/2004 |
+|
+A pretty nice medium OmniMech. Kind of reminds me of an Omni-Griffin that I've been playing around with, but haven't posted yet. The only bad thing that I can say about this design is the reliance on the XL engine.
+Otherwise a pretty deadly OmniMech in a truly Davion fashion. |
+|

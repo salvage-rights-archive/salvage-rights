@@ -1,0 +1,496 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8346
+WAYBACK CAPTURE: 20071014041932
+FILE: pages/solaris7/s7_design_battlemech_8346.html
+TITLE: Hell Hammer Omni
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8346
+FRIDAY, APRIL 27, 2007
+UPDATE: 4/27/2007
+69 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8346]
+|
+Hell Hammer Omni |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+45 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE DECEMBER 27, 3060 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model:    Hell Hammer Base
+Tech:  Inner Sphere / 3060
+Config:        Biped BattleMech
+Rules: Level 2, Standard design
+Mass:  45 tons
+Chassis:       Endo Steel
+Power Plant:   225 VOX Fusion
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:      None
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+------------------------------------------------------------------------------
+==Overview:==
+As  a premeir  medium attack  omni mech mech, the Hellhammer gets its job done
+relativley easily and fast. developed as a recon mech it was too powerful for
+the role, so they changed it to a Medium attack mech able to dish out alot of
+damage while able  to keep at a low cost plementing the role as a attacker.
+It also has a good heat dissipation system that allows for a constant stream
+of damage that can erupt from most configurations allowing it to Deal  alot of
+damage to Opposing enemys when in great number.
+==Capabilities:==
+All omni variants have a good amount of weaponry and revolve around a certain
+firepoint, allowing the Variants to support each other Dignintly as a multi-
+role omnimech.
+There is even a utility version carrying few weapons but has a C3 Master
+Computer allowing it to cooperate with a C3 lance of mechs that have C3 slaves
+with it.
+Most of these variants have a specific goal on what to do and When to use it
+but some have been very odd to some.
+==Battle History:==
+This a relative new mech and being deployed at the moment (i'll work on this
+section later)
+==Variants:==
+there is up to 5 variants on this mech making the Hell Hammer a Versitale omni
+that can work together as a lance or with a salvatorises.
+==Notable 'Mechs & MechWarriors:==
+Clayton Oller: a friend of mine who  took on a Grand Crusader solitude and
+Destroyed it by blowing off its upper torso and partial amounts of the Left
+leg.
+--------------------------------------------------------
+Type/Model:    Hell Hammer Base
+Mass:  45 tons
+Equipment: Crits    Mass
+Int. Struct.:  75 pts Endo Steel    14      2.50
+(Endo Steel Loc: 2 LA, 2 RA, 2 LT, 4 RT, 2 LL, 2 RL)
+Engine:        225 Fusion    6     10.00
+Walking MP:   5
+Running MP:   8
+Jumping MP:   0
+Heat Sinks:     10 Double [20]       3       .00
+(Heat Sink Loc: 1 RT)
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       .00
+Armor Factor:  144 pts Standard      0      9.00
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     14 19
+Center Torso (Rear):  6
+L/R Side Torso:   11      16/16
+L/R Side Torso (Rear):      5/5
+L/R Arm:   7      13/13
+L/R Leg:  11      21/21
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+--------------------------------------------------------
+TOTALS:  0  48     27.50
+Crits & Tons Left:  30     17.50
+Calculated Factors:
+Total Cost:        3,304,840 C-Bills
+Battle Value:      579
+Cost per BV:       5,707.84
+Weapon Value:      0 / 0 (Ratio = .00 / .00)
+Damage Factors:    SRDmg = 1;  MRDmg = 0;  LRDmg = 0
+BattleForce2:      MP: 5,  Armor/Structure: 4/4
+Damage PB/M/L: 1/-/-,  Overheat: 0
+Class: MM;  Point Value: 6
+---------------------------------------------------------------------------
+Type/Model:    Hell Hammer LVT-4
+Tech:  Inner Sphere / 3060
+Config:        Biped BattleMech
+Rules: Level 2, Standard design
+Mass:  45 tons
+Chassis:       Endo Steel
+Power Plant:   225 VOX Fusion
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+2 Medium Lasers
+1 MRM 30
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+--------------------------------------------------------
+Type/Model:    Hell Hammer LVT-4
+Tech:  Inner Sphere / 3060
+Config:        Biped BattleMech
+Rules: Level 2, Standard design
+Mass:  45 tons
+Chassis:       Endo Steel
+Power Plant:   225 VOX Fusion
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+2 ER Medium Lasers
+1 MRM 30
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+--------------------------------------------------------
+Type/Model:    Hell Hammer LVT-4
+Mass:  45 tons
+Equipment: Crits    Mass
+Int. Struct.:  75 pts Endo Steel    14      2.50
+(Endo Steel Loc: 2 LA, 2 RA, 2 LT, 4 RT, 2 LL, 2 RL)
+Engine:        225 Fusion    6     10.00
+Walking MP:   5
+Running MP:   8
+Jumping MP:   0
+Heat Sinks:     10 Double [20]       3       .00
+(Heat Sink Loc: 1 RT)
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       .00
+Armor Factor:  144 pts Standard      0      9.00
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     14 19
+Center Torso (Rear):  6
+L/R Side Torso:   11      16/16
+L/R Side Torso (Rear):      5/5
+L/R Arm:   7      13/13
+L/R Leg:  11      21/21
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 ER Medium Laser        RA      5   1      1.00
+1 ER Medium Laser        LA      5   1      1.00
+1 MRM 30 RT     10   32      9     14.00
+(Ammo Locations: 4 LT)
+1 C³ Slave Unit  HD      0   1      1.00
+CASE Equipment:  LT  1       .50
+--------------------------------------------------------
+TOTALS: 20  61     45.00
+Crits & Tons Left:  17       .00
+Calculated Factors:
+Total Cost:        4,327,090 C-Bills
+Battle Value:      1,058  (+102 for C³)
+Cost per BV:       4,089.88
+Weapon Value:      864 / 864 (Ratio = .82 / .82)
+Damage Factors:    SRDmg = 21;  MRDmg = 10;  LRDmg = 1
+BattleForce2:      MP: 5,  Armor/Structure: 4/4
+Damage PB/M/L: 4/2/-,  Overheat: 0
+Class: MM;  Point Value: 11
+Specials: c3s
+------------------------------------------------------------
+Type/Model:    Hell Hammer LVT-5
+Tech:  Inner Sphere / 3060
+Config:        Biped BattleMech
+Rules: Level 2, Standard design
+Mass:  45 tons
+Chassis:       Endo Steel
+Power Plant:   225 VOX Fusion
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+3 ER Medium Lasers
+1 LB 10-X AC
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+--------------------------------------------------------
+Type/Model:    Hell Hammer LVT-5
+Mass:  45 tons
+Equipment: Crits    Mass
+Int. Struct.:  75 pts Endo Steel    14      2.50
+(Endo Steel Loc: 2 LA, 2 RA, 2 LT, 4 RT, 2 LL, 2 RL)
+Engine:        225 Fusion    6     10.00
+Walking MP:   5
+Running MP:   8
+Jumping MP:   0
+Heat Sinks:     10 Double [20]       3       .00
+(Heat Sink Loc: 1 RT)
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       .00
+Armor Factor:  144 pts Standard      0      9.00
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     14 19
+Center Torso (Rear):  6
+L/R Side Torso:   11      16/16
+L/R Side Torso (Rear):      5/5
+L/R Arm:   7      13/13
+L/R Leg:  11      21/21
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+3 ER Medium Lasers       RT     15   3      3.00
+1 LB 10-X AC     LT      2   20      8     13.00
+(Ammo Locations: 2 LT)
+1 C³ Slave Unit  HD      0   1      1.00
+CASE Equipment:  LT  1       .50
+--------------------------------------------------------
+TOTALS: 17  61     45.00
+Crits & Tons Left:  17       .00
+Calculated Factors:
+Total Cost:        4,702,640 C-Bills
+Battle Value:      1,089  (+117 for C³)
+Cost per BV:       4,318.31
+Weapon Value:      1,013 / 1,013 (Ratio = .93 / .93)
+Damage Factors:    SRDmg = 22;  MRDmg = 11;  LRDmg = 2
+BattleForce2:      MP: 5,  Armor/Structure: 4/4
+Damage PB/M/L: 3/3/1,  Overheat: 0
+Class: MM;  Point Value: 11
+Specials: c3s
+------------------------------------------------------
+Type/Model:    Hell Hammer LVT-6
+Tech:  Inner Sphere / 3060
+Config:        Biped BattleMech
+Rules: Level 2, Standard design
+Mass:  45 tons
+Chassis:       Endo Steel
+Power Plant:   225 VOX Fusion
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+1 LRM 20 w/ Artemis IV
+1 Small Pulse Laser
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+--------------------------------------------------------
+Type/Model:    Hell Hammer LVT-6
+Mass:  45 tons
+Equipment: Crits    Mass
+Int. Struct.:  75 pts Endo Steel    14      2.50
+(Endo Steel Loc: 2 LA, 2 RA, 1 LT, 4 RT, 1 CT, 2 LL, 2 RL)
+Engine:        225 Fusion    6     10.00
+Walking MP:   5
+Running MP:   8
+Jumping MP:   0
+Heat Sinks:     10 Double [20]       3       .00
+(Heat Sink Loc: 1 RT)
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       .00
+Armor Factor:  144 pts Standard      0      9.00
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     14 19
+Center Torso (Rear):  6
+L/R Side Torso:   11      16/16
+L/R Side Torso (Rear):      5/5
+L/R Arm:   7      13/13
+L/R Leg:  11      21/21
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 LRM 20 w/ Artemis IV   LT      6   24     10     15.00
+(Ammo Locations: 4 LT)
+1 Small Pulse Laser      CT      2   1      1.00
+1 C³ Slave Unit  HD      0   1      1.00
+CASE Equipment:  LT  1       .50
+--------------------------------------------------------
+TOTALS:  8  61     45.00
+Crits & Tons Left:  17       .00
+Calculated Factors:
+Total Cost:        4,618,540 C-Bills
+Battle Value:      1,019  (+80 for C³)
+Cost per BV:       4,532.42
+Weapon Value:      548 / 461 (Ratio = .54 / .45)
+Damage Factors:    SRDmg = 5;  MRDmg = 11;  LRDmg = 6
+BattleForce2:      MP: 5,  Armor/Structure: 4/4
+Damage PB/M/L: 2/2/2,  Overheat: 0
+Class: MM;  Point Value: 10
+Specials: if, c3s
+------------------------------------------------------------
+Type/Model:    Hell Hammer LVT-7
+Tech:  Inner Sphere / 3060
+Config:        Biped BattleMech
+Rules: Level 2, Standard design
+Mass:  45 tons
+Chassis:       Endo Steel
+Power Plant:   225 VOX Fusion
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+1 Medium Laser
+1 Ultra AC/2
+1 PPC
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+--------------------------------------------------------
+Type/Model:    Hell Hammer LVT-7
+Mass:  45 tons
+Equipment: Crits    Mass
+Int. Struct.:  75 pts Endo Steel    14      2.50
+(Endo Steel Loc: 2 LA, 2 RA, 2 LT, 4 RT, 2 LL, 2 RL)
+Engine:        225 Fusion    6     10.00
+Walking MP:   5
+Running MP:   8
+Jumping MP:   0
+Heat Sinks:     10 Double [20]       3       .00
+(Heat Sink Loc: 1 RT)
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       .00
+Armor Factor:  144 pts Standard      0      9.00
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     14 19
+Center Torso (Rear):  6
+L/R Side Torso:   11      16/16
+L/R Side Torso (Rear):      5/5
+L/R Arm:   7      13/13
+L/R Leg:  11      21/21
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Medium Laser   RA      3   1      1.00
+1 Ultra AC/2     RT      1   45      4      8.00
+(Ammo Locations: 1 LT)
+1 PPC    LT     10   3      7.00
+1 C³ Slave Unit  HD      0   1      1.00
+CASE Equipment:  LT  1       .50
+--------------------------------------------------------
+TOTALS: 15  58     45.00
+Crits & Tons Left:  20       .00
+Calculated Factors:
+Total Cost:        4,263,290 C-Bills
+Battle Value:      970  (+97 for C³)
+Cost per BV:       4,395.14
+Weapon Value:      722 / 722 (Ratio = .74 / .74)
+Damage Factors:    SRDmg = 12;  MRDmg = 9;  LRDmg = 4
+BattleForce2:      MP: 5,  Armor/Structure: 4/4
+Damage PB/M/L: 2/2/1,  Overheat: 0
+Class: MM;  Point Value: 10
+Specials: c3s
+Type/Model:    Hell Hammer LVT-8
+Tech:  Inner Sphere / 3060
+Config:        Biped BattleMech
+Rules: Level 2, Standard design
+Mass:  45 tons
+Chassis:       Endo Steel
+Power Plant:   225 VOX Fusion
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+2 ER Medium Lasers
+1 MRM 20
+1 C³ Master Computer
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+--------------------------------------------------------
+Type/Model:    Hell Hammer LVT-8
+Mass:  45 tons
+Equipment: Crits    Mass
+Int. Struct.:  75 pts Endo Steel    14      2.50
+(Endo Steel Loc: 2 LA, 2 RA, 2 LT, 4 RT, 2 LL, 2 RL)
+Engine:        225 Fusion    6     10.00
+Walking MP:   5
+Running MP:   8
+Jumping MP:   0
+Heat Sinks:     10 Double [20]       3       .00
+(Heat Sink Loc: 1 RT)
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       .00
+Armor Factor:  144 pts Standard      0      9.00
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     14 19
+Center Torso (Rear):  6
+L/R Side Torso:   11      16/16
+L/R Side Torso (Rear):      5/5
+L/R Arm:   7      13/13
+L/R Leg:  11      21/21
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 ER Medium Laser        RA      5   1      1.00
+1 ER Medium Laser        LA      5   1      1.00
+1 MRM 20 RT      6   24      5      9.00
+(Ammo Locations: 2 LT)
+1 C³ Master Computer     LT      0   5      5.00
+CASE Equipment:  LT  1       .50
+--------------------------------------------------------
+TOTALS: 16  61     44.00
+Crits & Tons Left:  17      1.00
+Calculated Factors:
+Total Cost:        5,980,090 C-Bills
+Battle Value:      941  (+83 for C³)
+Cost per BV:       6,355.04
+Weapon Value:      730 / 730 (Ratio = .78 / .78)
+Damage Factors:    SRDmg = 17;  MRDmg = 7;  LRDmg = 1
+BattleForce2:      MP: 5,  Armor/Structure: 4/4
+Damage PB/M/L: 3/2/-,  Overheat: 0
+Class: MM;  Point Value: 9
+Specials: c3m
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+4/28/2007 |
+|
+I would disagree with Warhawk.
+It is true they work well in a team but some of these configurations can operate away of them (although if Warhawk is speaking a non C3 configuration, I would agree).
+You have configurations for nearly every role on the battlefield, except direct assault or long fight.
+The only one able to do so is the Hell Hammer LVT-7 but it has an UAC/2 (a rather strange weapon to field). Maybe you could change it for something with more firepower.
+Just a fluff point, UAC/2 only became available in the Draconis Combine in 3061.
+Interesting approach. |
+Warhawk |
+0 |
+4/28/2007 |
+|
+An interesting concept for an Omni, but it just fails to stand out in my opinion. While all of the versions fight well as a team, there really is no one version that can operate on its own without having lance mates there. That would increase the utility of the design considerably to have at least one or two versions that could operate independently from a lance structure. |
+|

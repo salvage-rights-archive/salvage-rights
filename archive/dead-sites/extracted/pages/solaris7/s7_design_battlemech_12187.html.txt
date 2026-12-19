@@ -1,0 +1,1647 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=12187
+WAYBACK CAPTURE: 20090905012501
+FILE: pages/solaris7/s7_design_battlemech_12187.html
+TITLE: Goliath Scorpion Omni
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #12187
+TUESDAY, AUGUST 25, 2009
+126 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=12187 ]
+Goliath Scorpion Omni
+Level: Custom Level 3 / 3050
+Technology: Clan  Biped
+Tonnage: 70 Tons
+Designer: master arminas
+Armory: Kerensky Cluster Design and Engineering
+Goliath Scorpion HMP (Heavy Metal Pro) File
+Faction Availability
+Type/Model: |
+Goliath Scorpion Prime |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+70 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+350 XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+3 ER PPCs
+1 ER Small Laser
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+The Goliath Scorpion of Babylon was one of the twenty animals or concepts that Nicolas Kerensky used as the totems of his Clan.   He was struck by the creatures almost suicidal defense of its nest--and wanted one of his Clans to embody the ideal that, in defense of others or your home, one must fight to the death.
+The Scorpion is also a patient hunter, often sitting motionless for hours at a time.   But when prey comes within range, it strikes with blinding speed and lethal poison.   Both of ideals were also adopted by the Clan of the Scorpion.
+While not the heaviest of their new Omnis, this 70-ton Omni balances toughness, mobility, and firepower to the point where the Khans of the Clan chose it to be their namesake.
+Capabilities:
+The Goliath Scorpion masses 70 tons and can attain a maximum sustained ground speed of 86.4 kilometers per hour.   Eleven tons of ferro-fibrous armor give this heavy Omni 97% of its maximum armor theoretical armor protection, while keeping pod space at a hefty 33.5 tons.
+Unlike many Clan OmniMechs, the Scorpions did not use any fixed heat sinks in the base chassis, beyond the initial ten that comes with every 'Mech.   Though this severely crimps available space for weapons, it also allows the warriors of this Clan to efficiently and ably configure their 'Mechs for maximum possible efficency when using low heat weapons.
+Like all of the new Goliath Scorpion Omnis, this 'Mech is equipped with an integral targeting computer in the right torso that is capable of accepting modular expansions as needed for any particular configuration.
+The Prime Configuration carries three ER PPCs--mounted one in each arm and one in the center torso.   A head-mounted ER Small Laser completes the weapons of this machine.   Twenty-one double heats allow Clan Warriors to fire their weapons in a 3-2-3 pattern without severaly overstressing the machine.
+Configuration A pairs a left arm ER PPC with a right arm Gauss Rifle and 16 shots.   An ER Medium Laser is mounted beneath the left-arm ER PPC.     The left torso mounts an LRM-20 with Artemis V and a dozen missile salvoes.
+Configuration B mounts three SRM-4 launchers, each with Artemis V and a ton of ammo.   Two launchers are in the left torso, while the third is in the left arm, alongside two ER Medium Lasers.   A third ER Medium is in the left arm, beneath a massive LB-20X autocannon with twenty shots.   Eleven double heatsinks help with the overheat problems of this configuration.
+The C Configuration mounts an LB-10X with 20 shots and an ER Medium Laser in the right arm, while the left arm is fitted with an ER PPC and a second ER Medium Laser in an over/under mount.   The left torso is fitted with an SRM-6 launcher with Artemis V and a ton of ammunition for additional close-in firepower.   To deal with the high heat, fourteen double heat sinks are also mounted.
+Configuration D carries two ER PPC (one in each arm) and four medium pulse (two per arm).   An anti-missile system with 24 shots is fitted to the left torso, while the center torso holds both an active probe and an ECM Suite.   Sixteen double heat sinks are also fitted to this model.
+Configuration E mounts paired Heavy Large Lasers in the left arm, while the right carries a Gauss Rifle and sixteen shots.   A head-mounted flamer provides some measure of anti-personnel capacity.   Seventeen double heat sinks allow a Warrior to fire his Heavy lasers in a 2-1-2 pattern without creating too much overheat.
+The F Configuration features an LB-10X with twenty shots and an ER Medium Laser in the right arm.   The left arm carries an ER PPC and a Heavy Medium Laser.   A second ER Medium is fitted to the head, while another Heavy Medium has been added to the center torso.   An AMS with 24 shots is installed in the left torso and sixteen double heats provide adequete cooling.
+Configuration G adds five jump jets, giving the Goliath Scorpion a jump capacity of 150 meters.   Each arm mounts an ER PPC and two ER Medium Lasers, while a fifth ER Medium is fitted to the center torso.   A head-mounted ER Small seems almost like an afterthought for this model.   To deal with the heat build-up, seventeen double strength heat sinks have been added to the chassis.
+Battle History:
+As detailed in the TRO entry for the Desert Tiger, the Goliath Scorpion has already proved itself in battle against the Jaguars.   Additional trials have been placed on hold as all fifteen of the surviving Clans of Kerensky ready themselves to launch Operation Revival.
+Deployment
+With 310 Golaith Scorpion class OmniMechs among their toumen, the Clan Goliath Scorpion has the tools at its disposal to prove themselve worthy of bearing the title 'Warriors of Kerensky'.
+Both of the command Keshiks field 8 Goliath Scorpions each, while the heavy Cuirassier Clusters can boast of 14 each.   The lighter Dragoon Clusters are each assigned 8, while the Hussars lack any heavy machines.   The sole Scorpion Shock Cluster is organized differently than any other Scorpion Cluster--and it deploys no less than 30 of these deadly Clan OmniMechs.
+Though they are disdainful of the Scorpions, the Falcons are impressed with their new heavy OmniMech design.   Most within Clan Goliath Scorpion expect them to issue a batchall sometime in the near future for the design.
+Type/Model: |
+Goliath Scorpion Prime |
+Mass: |
+70 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+107 pts Endo Steel |
+7 |
+3.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+350 XL |
+10 |
+15.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+21 Double [42] |
+22 |
+11.00 |
+(Heat Sink Loc: 3 LA, 3 RA, 3 LT, 2 RT) |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+211 pts Ferro-Fibrous |
+7 |
+11.00 |
+(Armor Crit Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+22 |
+30 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+15 |
+24/24 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+11 |
+22/22 |
+|
+L/R Leg: |
+15 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+2 |
+6.00 |
+1 ER PPC |
+LA |
+15 |
+|
+2 |
+6.00 |
+1 ER PPC |
+CT |
+15 |
+|
+2 |
+6.00 |
+1 ER Small Laser |
+HD |
+2 |
+|
+1 |
+.50 |
+1 Targeting Computer |
+RT |
+|
+|
+4 |
+4.00 |
+TOTALS: |
+|
+47 |
+|
+78 |
+70.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+20,688,114 C-Bills |
+Battle Value: |
+2,685 |
+Cost per BV: |
+7,705.07 |
+Weapon Value: |
+4,173 / 4,173 (Ratio = 1.55 / 1.55) |
+Damage Factors:     |
+SRDmg = 43; MRDmg = 35; LRDmg = 24 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 5/4 |
+|
+Damage PB/M/L: 6/5/5,    Overheat: 1 |
+|
+Class: MH,    Point Value: 27 |
+|
+Specials: omni |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Goliath Scorpion Config A |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+70 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+350 XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 Gauss Rifle
+1 ER PPC
+1 LRM 20 w/ Artemis V
+1 ER Medium Laser
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Goliath Scorpion Config A |
+Mass: |
+70 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+107 pts Endo Steel |
+7 |
+3.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+350 XL |
+10 |
+15.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+211 pts Ferro-Fibrous |
+7 |
+11.00 |
+(Armor Crit Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+22 |
+30 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+15 |
+24/24 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+11 |
+22/22 |
+|
+L/R Leg: |
+15 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Gauss Rifle |
+RA |
+1 |
+16 |
+8 |
+14.00 |
+(Ammo Loc: 2 RA) |
+1 ER PPC |
+LA |
+15 |
+|
+2 |
+6.00 |
+1 LRM 20 w/ Artemis V |
+LT |
+6 |
+12 |
+8 |
+8.50 |
+(Ammo Loc: 2 CT) |
+1 ER Medium Laser |
+HD |
+5 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+RT |
+|
+|
+4 |
+4.00 |
+TOTALS: |
+|
+27 |
+|
+68 |
+70.00 |
+Crits & Tons Left: |
+|
+|
+|
+10 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+22,053,957 C-Bills |
+Battle Value: |
+2,324 |
+Cost per BV: |
+9,489.65 |
+Weapon Value: |
+3,247 / 3,059 (Ratio = 1.40 / 1.32) |
+Damage Factors:     |
+SRDmg = 39; MRDmg = 31; LRDmg = 22 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 5/4 |
+|
+Damage PB/M/L: 5/5/4,    Overheat: 2 |
+|
+Class: MH,    Point Value: 23 |
+|
+Specials: omni |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Goliath Scorpion Config B |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+70 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+350 XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 LB 20-X AC
+3 ER Medium Lasers
+3 SRM 4s w/ Artemis V
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Goliath Scorpion Config B |
+Mass: |
+70 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+107 pts Endo Steel |
+7 |
+3.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+350 XL |
+10 |
+15.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+11 Double [22] |
+2 |
+1.00 |
+(Heat Sink Loc: 1 LA) |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+211 pts Ferro-Fibrous |
+7 |
+11.00 |
+(Armor Crit Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+22 |
+30 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+15 |
+24/24 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+11 |
+22/22 |
+|
+L/R Leg: |
+15 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 LB 20-X AC |
+RA |
+6 |
+20 |
+13 |
+16.00 |
+(Ammo Loc: 4 RT) |
+2 ER Medium Lasers |
+LA |
+10 |
+|
+2 |
+2.00 |
+1 SRM 4 w/ Artemis V |
+LA |
+3 |
+75 |
+6 |
+5.50 |
+(Ammo Loc: 1 LA, 2 CT) |
+2 SRM 4s w/ Artemis V |
+LT |
+6 |
+|
+6 |
+5.00 |
+1 ER Medium Laser |
+HD |
+5 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+RT |
+|
+|
+3 |
+3.00 |
+TOTALS: |
+|
+30 |
+|
+78 |
+70.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+23,713,582 C-Bills |
+Battle Value: |
+1,803 |
+Cost per BV: |
+13,152.29 |
+Weapon Value: |
+2,707 / 2,575 (Ratio = 1.50 / 1.43) |
+Damage Factors:     |
+SRDmg = 41; MRDmg = 23; LRDmg = 2 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 5/4 |
+|
+Damage PB/M/L: 6/5/-,    Overheat: 2 |
+|
+Class: MH,    Point Value: 18 |
+|
+Specials: omni |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Goliath Scorpion Config C |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+70 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+350 XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 LB 10-X AC
+2 ER Medium Lasers
+1 ER PPC
+1 SRM 6 w/ Artemis V
+1 Anti-Missile System
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Goliath Scorpion Config C |
+Mass: |
+70 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+107 pts Endo Steel |
+7 |
+3.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+350 XL |
+10 |
+15.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+14 Double [28] |
+8 |
+4.00 |
+(Heat Sink Loc: 1 LA, 1 LT, 2 RT) |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+211 pts Ferro-Fibrous |
+7 |
+11.00 |
+(Armor Crit Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+22 |
+30 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+15 |
+24/24 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+11 |
+22/22 |
+|
+L/R Leg: |
+15 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 LB 10-X AC |
+RA |
+2 |
+20 |
+7 |
+12.00 |
+(Ammo Loc: 2 RA) |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 ER PPC |
+LA |
+15 |
+|
+2 |
+6.00 |
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 SRM 6 w/ Artemis V |
+LT |
+4 |
+15 |
+4 |
+4.00 |
+(Ammo Loc: 1 LT) |
+1 Anti-Missile System |
+CT |
+1 |
+24 |
+2 |
+1.50 |
+(Ammo Loc: 1 CT) |
+1 Targeting Computer |
+RT |
+|
+|
+4 |
+4.00 |
+TOTALS: |
+|
+32 |
+|
+74 |
+70.00 |
+Crits & Tons Left: |
+|
+|
+|
+4 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+22,064,582 C-Bills |
+Battle Value: |
+2,155 |
+Cost per BV: |
+10,238.79 |
+Weapon Value: |
+3,439 / 3,352 (Ratio = 1.60 / 1.56) |
+Damage Factors:     |
+SRDmg = 41; MRDmg = 30; LRDmg = 13 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 5/4 |
+|
+Damage PB/M/L: 7/5/3,    Overheat: 0 |
+|
+Class: MH,    Point Value: 22 |
+|
+Specials: omni |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Goliath Scorpion Config D |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+70 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+350 XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 ER PPCs
+4 Medium Pulse Lasers
+1 Anti-Missile System
+1 Active Probe
+1 ECM Suite
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Goliath Scorpion Config D |
+Mass: |
+70 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+107 pts Endo Steel |
+7 |
+3.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+350 XL |
+10 |
+15.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+16 Double [32] |
+12 |
+6.00 |
+(Heat Sink Loc: 1 LA, 1 RA, 2 LT, 2 RT) |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+211 pts Ferro-Fibrous |
+7 |
+11.00 |
+(Armor Crit Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+22 |
+30 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+15 |
+24/24 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+11 |
+22/22 |
+|
+L/R Leg: |
+15 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+2 |
+6.00 |
+2 Medium Pulse Lasers |
+RA |
+8 |
+|
+2 |
+4.00 |
+1 ER PPC |
+LA |
+15 |
+|
+2 |
+6.00 |
+2 Medium Pulse Lasers |
+LA |
+8 |
+|
+2 |
+4.00 |
+1 Anti-Missile System |
+LT |
+1 |
+24 |
+2 |
+1.50 |
+(Ammo Loc: 1 LT) |
+1 Active Probe |
+CT |
+0 |
+|
+1 |
+1.00 |
+1 ECM Suite |
+CT |
+0 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+RT |
+|
+|
+4 |
+4.00 |
+TOTALS: |
+|
+47 |
+|
+73 |
+70.00 |
+Crits & Tons Left: |
+|
+|
+|
+5 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+21,645,957 C-Bills |
+Battle Value: |
+2,611 |
+Cost per BV: |
+8,290.29 |
+Weapon Value: |
+3,858 / 3,858 (Ratio = 1.48 / 1.48) |
+Damage Factors:     |
+SRDmg = 42; MRDmg = 32; LRDmg = 18 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 5/4 |
+|
+Damage PB/M/L: 6/5/2,    Overheat: 3 |
+|
+Class: MH,    Point Value: 26 |
+|
+Specials: omni, ecm, prb |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Goliath Scorpion Config E |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+70 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+350 XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 Gauss Rifle
+2 Heavy Large Lasers
+1 Flamer
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Goliath Scorpion Config E |
+Mass: |
+70 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+107 pts Endo Steel |
+7 |
+3.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+350 XL |
+10 |
+15.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+17 Double [34] |
+14 |
+7.00 |
+(Heat Sink Loc: 1 LA, 3 LT, 2 RT, 1 CT) |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+211 pts Ferro-Fibrous |
+7 |
+11.00 |
+(Armor Crit Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+22 |
+30 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+15 |
+24/24 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+11 |
+22/22 |
+|
+L/R Leg: |
+15 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Gauss Rifle |
+RA |
+1 |
+16 |
+8 |
+14.00 |
+(Ammo Loc: 2 RA) |
+2 Heavy Large Lasers |
+LA |
+36 |
+|
+6 |
+8.00 |
+1 Flamer |
+HD |
+3 |
+|
+1 |
+.50 |
+1 Targeting Computer |
+RT |
+|
+|
+4 |
+4.00 |
+TOTALS: |
+|
+40 |
+|
+78 |
+70.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+20,607,895 C-Bills |
+Battle Value: |
+2,034 |
+Cost per BV: |
+10,131.71 |
+Weapon Value: |
+2,680 / 2,680 (Ratio = 1.32 / 1.32) |
+Damage Factors:     |
+SRDmg = 39; MRDmg = 28; LRDmg = 11 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 5/4 |
+|
+Damage PB/M/L: 6/5/1,    Overheat: 0 |
+|
+Class: MH,    Point Value: 20 |
+|
+Specials: omni |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Goliath Scorpion Config F |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+70 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+350 XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 LB 10-X AC
+2 ER Medium Lasers
+1 ER PPC
+2 Heavy Medium Lasers
+1 Anti-Missile System
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Goliath Scorpion Config F |
+Mass: |
+70 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+107 pts Endo Steel |
+7 |
+3.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+350 XL |
+10 |
+15.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+16 Double [32] |
+12 |
+6.00 |
+(Heat Sink Loc: 2 LA, 2 LT, 2 RT) |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+211 pts Ferro-Fibrous |
+7 |
+11.00 |
+(Armor Crit Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+22 |
+30 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+15 |
+24/24 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+11 |
+22/22 |
+|
+L/R Leg: |
+15 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 LB 10-X AC |
+RA |
+2 |
+20 |
+7 |
+12.00 |
+(Ammo Loc: 2 RA) |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 ER PPC |
+LA |
+15 |
+|
+2 |
+6.00 |
+1 Heavy Medium Laser |
+LA |
+7 |
+|
+2 |
+1.00 |
+1 Anti-Missile System |
+LT |
+1 |
+24 |
+2 |
+1.50 |
+(Ammo Loc: 1 LT) |
+1 Heavy Medium Laser |
+CT |
+7 |
+|
+2 |
+1.00 |
+1 ER Medium Laser |
+HD |
+5 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+RT |
+|
+|
+4 |
+4.00 |
+TOTALS: |
+|
+42 |
+|
+78 |
+70.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+21,420,707 C-Bills |
+Battle Value: |
+2,190 |
+Cost per BV: |
+9,781.14 |
+Weapon Value: |
+3,333 / 3,333 (Ratio = 1.52 / 1.52) |
+Damage Factors:     |
+SRDmg = 43; MRDmg = 30; LRDmg = 13 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 5/4 |
+|
+Damage PB/M/L: 7/5/2,    Overheat: 2 |
+|
+Class: MH,    Point Value: 22 |
+|
+Specials: omni |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Goliath Scorpion Config G |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+70 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+350 XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+5 Standard Jump Jets |
+Jump Capacity: |
+150 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 ER PPCs
+5 ER Medium Lasers
+1 ER Small Laser
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Goliath Scorpion Config G |
+Mass: |
+70 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+107 pts Endo Steel |
+7 |
+3.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+350 XL |
+10 |
+15.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+5 |
+|
+|
+Heat Sinks: |
+17 Double [34] |
+14 |
+7.00 |
+(Heat Sink Loc: 2 LA, 2 RA, 2 LT, 1 RT) |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+211 pts Ferro-Fibrous |
+7 |
+11.00 |
+(Armor Crit Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+22 |
+30 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+15 |
+24/24 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+11 |
+22/22 |
+|
+L/R Leg: |
+15 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+2 |
+6.00 |
+2 ER Medium Lasers |
+RA |
+10 |
+|
+2 |
+2.00 |
+1 ER PPC |
+LA |
+15 |
+|
+2 |
+6.00 |
+2 ER Medium Lasers |
+LA |
+10 |
+|
+2 |
+2.00 |
+1 ER Medium Laser |
+CT |
+5 |
+|
+1 |
+1.00 |
+1 ER Small Laser |
+HD |
+2 |
+|
+1 |
+.50 |
+1 Targeting Computer |
+RT |
+|
+|
+4 |
+4.00 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+5.00 |
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT) |
+TOTALS: |
+|
+57 |
+|
+78 |
+70.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+21,593,364 C-Bills |
+Battle Value: |
+3,232 |
+Cost per BV: |
+6,681.12 |
+Weapon Value: |
+3,586 / 3,586 (Ratio = 1.11 / 1.11) |
+Damage Factors:     |
+SRDmg = 43; MRDmg = 30; LRDmg = 18 |
+BattleForce2: |
+MP: 5J,    Armor/Structure: 5/4 |
+|
+Damage PB/M/L: 5/5/2,    Overheat: 4 |
+|
+Class: MH,    Point Value: 32 |
+|
+Specials: omni |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+User Reviews
+8/25/2009
+5   Konehead677
+I'm liking the D setup. Has that classic, balanced medium/long punch.
+With a name like Goliath Scorpion, you would think they just build quads ;)
+8/25/2009
+Knightmare
+Agreed. I like the allusion produced by the 3 ER PPCs.
+8/25/2009
+Ice Hellion
+In nearly every configurations, I can see the sting and the claws of the Scorpion waiting to strike.
+However, beware because Totem 'Mechs were never that efficient.
+Nice job.

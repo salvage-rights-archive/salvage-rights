@@ -1,0 +1,209 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2596
+WAYBACK CAPTURE: 20071014040829
+FILE: pages/solaris7/s7_design_battlemech_2596.html
+TITLE: Pack Hunter PKT-3R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2596
+WEDNESDAY, JUNE 23, 2004
+UPDATE: 1/4/2005
+167 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2596]
+|
+Pack Hunter PKT-3R |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+50 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+ComStar |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MAY 8, 3065 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 250 |
+6.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Double Heat Sinks: |
+12 [24] |
+2T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+2.5 |
+9.5 |
+Head |
+3 |
+9 |
+Center Torso |
+16 |
+18/9 |
+L/R Torso |
+12 |
+16/8 |
+L/R Arm |
+8 |
+16 |
+L/R Leg |
+12 |
+18 |
+|
+Standard |
+Battle Value: |
+1390 |
+|
+C-Bill Cost: |
+10,619,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+3 |
+ER Medium Laser |
+LA |
+3 |
+3 |
+1 |
+Streak SRM-4 |
+RT |
+1 |
+3 |
+1 |
+Ammo (Streak SRM-4) 25 |
+RT |
+1 |
+1 |
+1 |
+Guardian ECM |
+RT |
+2 |
+1.5 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Beagle Active Probe |
+LT |
+2 |
+1.5 |
+1 |
+Targeting Computer |
+LT |
+2 |
+2 |
+1 |
+C3i |
+LT |
+2 |
+2.5 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+1 |
+TAG |
+H |
+1 |
+1 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+|
+Totals |
+|
+42 |
+23.5 |
+|
+Overview: |
+The Pack Hunter Project was started after Precentor Martial Victor Steiner-Davion "apropriated" the Targeting Computer Technologies from Davion loyalists in NAIS. |
+Capabilities: |
+Built to be a Medium Hunter 'Mech, the Pack Hunter combines an impressive array of electronics in the 50 ton frame.
+Starting with an advanced Targeting Computer, tied through ComStar's C3i network, the Pack Hunter is capable at a multitude of ranges. Using the ER Large Laser to snipe, at long range, the Pack Hunter can strike other mecha while its companions close. As the enemy draws near, the Pack Hunter can add or exchange a tripple array of ER Medium Lasers with the ER Large. When the enemy is severely damaged, the Pack Hunter has the speed, and maneuverability to close, and search out criticals with its accurate, and efficient Streak Four-Missile Launcher. Along with nearly maximum Armor coverage, CASE protects the Pack Hunter from an unfortunate ammunition chain-reaction from reducing this expensive piece of equipment to so much rubble.
+Behind the weapons, is an impressive selection of electronics. An Active Probe searches for hidden units, while the ECM Suite protects the Pack Hunter from advanced enemy targeting systems. Rounding out the electronics suite, the TAG System can call down a rain of artillery on an unsuspecting enemy. |
+Deployment: |
+Com Star has placed a number of Level II units composed of only Pack Hunters along the Clan Borders. Pack Hunters have also been spotted within the Chaos Region surrounding Terra. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+6/23/2004 |
+|
+Nice headhunter.
+Can't the C3i be used as a TAG also? If so, then you could change it for something else.
+Another though I had was to drop the SSRM-4 in favor maybe of an upgrade of the Laser weapons (since you have such a precise fire, you should try to stay out of range). |
+Cestusrex |
+0 |
+6/23/2004 |
+|
+Looks like somebody royally hopped up a Raven and added 15 or so tons. Nice, just wouldn't want to loose too many of them if I'm on a tight budget. |
+Warhawk |
+0 |
+6/23/2004 |
+|
+Impressive 'Mech. Good firepower and the addition of the TC makes it deadly at all ranges. Throw in the electronics suite and the 'Mech is worth its high price tag. |
+|

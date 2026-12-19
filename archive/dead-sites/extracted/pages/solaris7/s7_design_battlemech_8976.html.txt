@@ -1,0 +1,239 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8976
+WAYBACK CAPTURE: 20071011131837
+FILE: pages/solaris7/s7_design_battlemech_8976.html
+TITLE: Barghest BGS-7T
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8976
+MONDAY, SEPTEMBER 17, 2007
+37 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8976]
+|
+Barghest BGS-7T |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Quad |
+Tonnage: |
+70 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MAY 10, 3060 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+BGS-7T Barghest
+Chassis: Chariot Type IV with Endo Steel
+Power Plant: Magna 350 XL
+Cruising Speed: 53.75
+Maximum Speed: 86
+Jump Jets: Norse Industries 3S
+Jump Capacity: 120 meters
+Armor: PanzerSlab Type 5
+Armament:
+3 Defiance B3L Large Lasers
+3 Defiance P5M Medium Pulse Lasers
+2 Defiance E7M ER Medium Lasers
+Manufacturer: TharHes Industries
+Primary Factory: Tharkad
+Communications System: TharHes Muse 54-58K
+Targeting and Tracking System: TharHes Star Shark
+Overview:
+Long was the quad design left to languish on the backshelf of the
+battlefield. The much maligned design has seen a recent resurgence of
+late especially within the FWL and Draconis Combine. This particular
+variant was created to be a spotter for a C3 equipped company. Part
+of its all jump capable Striker lance, it and its lancemates (2
+Nightskys with ER PPC and a C3 Master Griffin) close with the enemy
+(from ambush hopefully) to provide targeting telemetry to the rest of
+the company.
+As a strike and raiding unit, the BGS-7T serves well in that it
+has an all energy complement of weapons plus above average mobility
+including a jump range of 120 meters. The advantages of four legs are
+also apparent when the Barghest is in rough terrain, running in the
+city or slogging through shallow water. Projecting good medium range
+firepower and devastatingly accurate power up close, the Barghest can
+literally tear an opponent gradually apart while "howling" out to its
+supporting friends where to aim their gauss rifles and long range
+missiles.
+Capabilities:
+The 7T version of the Barghest was a redesign to be part of a low
+supply raiding and strike lance within a C3 equipped company. The
+ammunition dependent and incredibly heavy LB 20-X autocannon was
+removed since it did not fit the mission goals. This of course freed
+up a lot of weight and space within the chassis; quad chassis are
+already tight on space because of the design anyway. The two extended
+large lasers, along with the entire large weapons array on top were
+also taken off the chassis leaving just the sleek Barghest main
+body.
+Designers immediately set about refitting the entire skeleton
+with the lighter endosteel construction materials. This would present
+space issues on the already limited Barghests' quad chassis but the
+engineers focused over half the reinforcement in the legs. They then
+used the extra weight gained to install twin jump jets on the
+underside of each side torso.These jump jets gives this Barghest
+model amazing agility along with its already superior ground
+manueverability. Maximum jump distance is 120 meters. The endosteel
+strengthened legs provided an incredibly stable landing after using
+the new jump jets. Special absorbers were installed, similar to the
+FWL Tarantula, to give extra cushion upon landing. The 350 Magna
+engine was also removed and fitted with 4 extra internal double heat
+sinks and then reinstalled into the BattleMech. This greatly improved
+heat management even with jump jets.
+Movement was taken care of but now the choice of weapons was to
+be determined. Wanting to keep the generally sleek lines intact,
+designers adopted a form and function mentality. The removal of the
+entire weapons array from the "back" of the Barghest truly made the
+design look sleek and deadly. The use of endosteel also left
+engineers with a limited amount of space in eack torso with which to
+work. Energy weapons and a C3 slave were all that were required for
+the teams goals so the space issue, although problematic, was not as
+big a hurdle as on other designs.
+The 1T had two extended range large lasers for long range
+firepower but together they taxed the heat dissapation ability of the
+debut model. The LB 20-X and one ER Large laser could be fired while
+travelling at maximum speed with no heat buildup giving the 1T
+excellent and sustainable firepower upclose. Biggest drawback was the
+reliance on ammunition and heat issues. The Barghest 7T is a
+different beast alltogether but effective nonetheless.
+Three large lasers were placed evenly across each upper torso
+of the Barghest and partially embedded to maintain the sleekness of
+the design. These are neither pulse or extended range versions but
+the kind seen since before the BattleMech walked the battlefield
+centuries ago. This allowed ease of maintenance and replacement
+nearly anywhere in the Inner Sphere. They also provides the Barghest
+with impressive medium range firepower with no heat buildup even with
+full jump jet use.
+Underneath the big brother large lasers, three medium pulse
+lasers give the Barghest 7T highly accurate secondary weapons when
+ranges get up close and personal. All the lasers are placed in such a
+way to fully integrate the sleek and powerful canine visage of the
+Barghest into its functional aspect as seemless as possible. The side
+laser packages are build to look like the bulging shoulder of
+clavicle of the front legs. Even the middle pulse laser in the head
+assembly was installed in the "mouth" area to give the appearance of
+breathing fire. The designers say this now appears as a "hound from
+hell".
+Inside each side torso, the electronic needs of the refit were
+fulfilled. A Command/Communication/Control slave module is in the
+left torso while Target Acquisition Gear is in the right torso. The
+slave allows the C3 circuit members to share targeting info,
+improving each others accuracy. The TAG allows the Barghest to call
+upon friendly supporting fire whether from Arrow batteries or
+indirect fire from Semi-Guided missile-armed friends. The final touch
+was the extra half-ton of armor reinforcing the legs and side torso
+areas.
+All together, the Barghest BGS-7T is not like its heavier armed
+forebear but more like an energetic child that won't stop moving and
+being annoying. Truthfully, its mobility and firepower allow it to
+harrass foes to no end. Its fourteen double heatsinks allow it to
+keep up a good volume of fire at any range. The C3 slave provides
+targeting information for its more distant company mates or allows
+the Barghest to nip forcefully from middle to long ranges. On top of
+all that, it has the armor to stay on the battlefield and the quad
+design is hard to knock down. Lastly, a charge or death from above
+attack from a heavy quad can really ruin someones day.
+Deployment:
+This model was originally developed as a custom unit. It has
+proven successful and the production model of the BGS-7T with the
+rear lasers has recently begun production. Garrison duty and raiding
+parties are being given priority on worlds that may be primed for
+invasion. This Mech is ideally suited for a guerilla style war
+similar to Hohiro Kurita waged against the Clan invaders he faced.
+Battle History:
+The first Barghest BGS-7T fielded has seen action and proven to
+be a wily foe. Whether because of the Mech or the pilot, it is
+anyones guess but we think it is a combination of both. The
+sturdiness of the quad chassis comes into its own in both the city
+and wet terrain.
+Alistair Sherlock pilots his Barghest for the Lionhearts C3
+Company. He has used the quads ability to go hull down to great
+effect in the marsh lands of (planet name deleted for security).
+Popping up to ambush opponents then slinking away or jumping to
+strike were the hallmark of his tactics. In some recent city combat,
+his steady hand allowed the Barghest to quickly run through the city
+while most opponents in normal bipedal BattleMechs were regularly
+flanked. Two memorable occasions that occurred during the city
+fighting were his, quite literally, running over a surprised Panther
+without missing a beat and a bone-crunching Barghest Burial performed
+on a prone Dragon. These situations actually vividly demonstrate some
+of the advantages of the stability of a quad platform.
+Known Variants:
+As production was ramped up, a standard version is now being
+steadily being produced. It differs from the prototype in that both
+the C3 slave and TAG electronics are removed. Since the electronics
+bays were both towards the rear quarter of the Barghests torso,
+designers were able to install a twin pair of ER Medium Lasers
+covering the aft section. The inability to torso twist is common to
+all quadrepedal designs so this is seen as an excellent use of the
+tonnage.
+BGS-7T Barghest
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: - EndoSteel 3.5
+Engine: 350 XL 15
+Walking MP: 5
+Running MP: 8
+Jumping MP: 4
+Heat Sinks: 14(28) - Double 4
+Gyro: 4
+Cockpit: 3
+Armor Factor: 216 13.5
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 22 30
+Center Torso(rear) 9
+R/L Torso 15 22
+R/L Torso(rear) 6
+R/L Arm 15 28
+R/L Leg 15 28
+Weapons and Ammo Location Critical Tonnage
+ER Medium Laser LT (R) 1 1
+Large Laser LT 2 5
+Medium Pulse Laser LT 1 2
+Jump Jets LT 2 2
+ER Medium Laser RT (R) 1 1
+Large Laser RT 2 5
+Medium Pulse Laser RT 1 2
+Jump Jets RT 2 2
+Large Laser CT 2 5
+Medium Pulse Laser H 1 2
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Wallace-Stone |
+0 |
+9/24/2007 |
+|
+Ironraven: I was speaking of the original version. As for the C3 and TAG, the "standard" version has the rear lasers but the first prototype has the C3 and TAG. |
+Cowboy |
+3 |
+9/24/2007 |
+|
+I think.. I'd take a standard Barghest over this one..
+still good work.. and yeah.. what Ironraven and Ice Hellion said.. but I understand.. I made mistakes like that before
+|
+Ice Hellion |
+0 |
+9/23/2007 |
+|
+You are missing the TAG and C3 mentioned in the fluff.
+A powerful bite (and one that could be used in long deep operations) but this Barghest is lacking the punch provided by the big guns it usually carries. |
+Ironraven |
+0 |
+9/17/2007 |
+|
+You mention an LB-20, TAG and C3 in the fluff... but where are they in the stats? Did I miss something? |
+|

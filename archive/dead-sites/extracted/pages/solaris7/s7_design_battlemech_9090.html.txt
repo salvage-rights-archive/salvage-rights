@@ -1,0 +1,306 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9090
+WAYBACK CAPTURE: 20071011034017
+FILE: pages/solaris7/s7_design_battlemech_9090.html
+TITLE: Blood Asp Wraith
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9090
+THURSDAY, OCTOBER 04, 2007
+UPDATE: 10/4/2007
+53 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9090]
+|
+Blood Asp Wraith |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Clan Biped |
+Tonnage: |
+90 Tons |
+Designer: |
+StarColonel |
+Armory: |
+StarCorp Advanced Battlemech Division |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Clan Snow Raven |
+Clan |
+|
+Clan Star Adder |
+Clan |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JANUARY 29, 3060 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Blood Asp Wraith |
+Tech: |
+Clan / 3060 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Modified design |
+|
+|
+Mass: |
+90 tons |
+Chassis: |
+Type MAES-90 Light Endo Steel |
+Power Plant: |
+360 Consolidated XL Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+4 Standard Jump Jets |
+Jump Capacity: |
+120 meters |
+Armor Type: |
+Forging ZZ7 Ceramic Plate Standard |
+Armament:
+2 Large Pulse Lasers
+2 Medium Pulse Lasers
+1 Light Active Probe
+4 Heavy Medium Lasers
+1 Anti-Missile System
+1 ECM Suite
+Manufacturer:    Sheridan LM-TA 8-10
+Location:    (Unknown)
+Communications System:    Series D8 CC-25X
+Targeting & Tracking System: "Hermes" CT-42 Mk. II
+Overview:
+Clan Star Adder Constructed the Wraith Variant with some of the most advanced Technology, including Heavy Laser Technology.
+The Wraith Variant is loaded with two Large Pulse Lasers, two Medium Pulse Lasers tied in to a advanced Targeting Computer(Located it the Right and Left Arms). To complement   this weapons load is Quad Medium Heavy Lasers two in the left and right torso, again tied into the Advanced Targeting Computer. As for its defensive capabilities the wraith was give four POD mounted Jump Jets located in the left and right torso, in the center torso is found the Ajax Anti-Missile System, combined with a ECM this mech is a highly defended machine.
+Battle History:
+As little as we can tell this variant has yet to see combat.
+Deployment
+Little as we can tell the Wraith Variant is secretly being filtered into all front line units, and it is said some of these Wraith variants have been sold to Clan Snow Raven.
+Type/Model: |
+Blood Asp Wraith |
+Mass: |
+90 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+138 pts Endo Steel |
+7 |
+4.50 |
+(Endo Steel Loc: 4 LA, 3 RA) |
+Engine: |
+360 XL |
+10 |
+16.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+4 |
+|
+|
+Heat Sinks: |
+21 Double [42] |
+14 |
+11.00 |
+(Heat Sink Loc: 1 LA, 2 RA, 2 LT, 1 LL, 1 RL) |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+256 pts Standard |
+0 |
+16.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+29 |
+40 |
+|
+Center Torso (Rear): |
+|
+13 |
+|
+L/R Side Torso: |
+19 |
+24/24 |
+|
+L/R Side Torso (Rear): |
+|
+11/11 |
+|
+L/R Arm: |
+15 |
+28/28 |
+|
+L/R Leg: |
+19 |
+34/34 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Large Pulse Laser |
+RA |
+10 |
+|
+2 |
+6.00 |
+1 Medium Pulse Laser |
+RA |
+4 |
+|
+1 |
+2.00 |
+1 Large Pulse Laser |
+LA |
+10 |
+|
+2 |
+6.00 |
+1 Medium Pulse Laser |
+LA |
+4 |
+|
+1 |
+2.00 |
+1 Light Active Probe |
+LA |
+0 |
+|
+1 |
+.50 |
+2 Heavy Medium Lasers |
+RT |
+14 |
+|
+4 |
+2.00 |
+2 Heavy Medium Lasers |
+LT |
+14 |
+|
+4 |
+2.00 |
+1 Anti-Missile System |
+CT |
+1 |
+24 |
+2 |
+1.50 |
+(Ammo Loc: 1 CT) |
+1 ECM Suite |
+HD |
+0 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+RT |
+|
+|
+4 |
+4.00 |
+4 Standard Jump Jets: |
+|
+|
+|
+4 |
+8.00 |
+(Jump Jet Loc: 2 LT, 2 RT) |
+TOTALS: |
+|
+57 |
+|
+78 |
+90.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+30,069,875 C-Bills |
+Battle Value: |
+2,698 |
+Cost per BV: |
+11,145.25 |
+Weapon Value: |
+4,752 / 4,752 (Ratio = 1.76 / 1.76) |
+Damage Factors:     |
+SRDmg = 51; MRDmg = 29; LRDmg = 14 |
+BattleForce2: |
+MP: 4J,    Armor/Structure: 6/5 |
+|
+Damage PB/M/L: 8/6/2,    Overheat: 3 |
+|
+Class: MA,    Point Value: 27 |
+|
+Specials: omni, ecm |
+Created with HeavyMetal Pro
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Cypher Himura |
+0 |
+10/8/2007 |
+|
+Not too shabby,I guess. The accuracy will make up for the loss in power at range, while the electronics will help flush stuff out. All in all, I would say its not bad. |
+Cowboy |
+4 |
+10/8/2007 |
+|
+looks like he has all the endo allocated to the arms..
+On to the mech though, great job on this mech.. I like it.. the targeting computer and AMS, make it near a must to own. Good job. |
+Ironraven |
+0 |
+10/4/2007 |
+|
+It's a good, solid configuration. Love seeing the AMS, they don't get used enough. But it just didn't grab me. |
+Ice Hellion |
+0 |
+10/4/2007 |
+|
+A 'Mech with good layers of firepower for all ranges (and although it has a bit less firepower than the Primary Configuration, I would say it is equivalent to it in terms of overall efficiency).
+When you add to this, the precision provided by the Targeting Computer and the protection of the AMS, you get a good Assault 'Mech.
+However, you should be more careful with your critics: you are putting things on the Endo Steel critics in the Head and in the Right Torso.
+This could be avoided by putting things in a different place.
+Nice job. |
+|

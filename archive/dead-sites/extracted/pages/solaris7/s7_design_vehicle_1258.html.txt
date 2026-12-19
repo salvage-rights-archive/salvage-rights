@@ -1,0 +1,118 @@
+SOURCE: http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1258
+WAYBACK CAPTURE: 20071014094345
+FILE: pages/solaris7/s7_design_vehicle_1258.html
+TITLE: Red Cross Mash-1
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1258
+THURSDAY, JULY 26, 2007
+UPDATE: 7/26/2007
+34 DOWNLOADS
+Red Cross Mash-1 |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Tracked |
+Tonnage: |
+25 Tons |
+Designer: |
+TechWarrior |
+Armory: |
+Skilpadde Armory Inc. |
+|
+Faction Availability |
+|
+Outworlds Alliance |
+Periphery |
+|
+BATTLEROM IMAGE DECEMBER 28, 2575 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+|
+BATTLEROM IMAGE July 26, 2575 |
+** Ferris Millitary Command** |
+|
+|
+Overview:
+(2575) The original design for this vehicle was a GM model. A twenty
+ton converted model was found on Alpheratz were it was purchased
+and brought to the planet Ferris. This model had an I.C.E. power plant.
+After testing it was decided to upgrade this model to a twenty-five ton
+model with a Nissan fusion engine. The government of Praxton was
+very interested in this MASH unit and made arrangements with Nissan
+for the necessary power plants. Praxton ordered fifty of the units after
+they approved the testing.
+With a 150 Nissan to power this vehicle it was found that a new style
+of track was needed. Drivers had the bad habit of gunning the engine
+in soft dirt or sand and spinning the tracks off or ruining the guide links
+in between the sprockets. The problem was resolved in short order by
+putting a governor on the accelerator until it was out of what is termed
+low gear.
+Capabilities:
+This is a tracked vehicle capable of transverseing most terrain. With a
+Nissan 150 power plant and an eighteen-inch ground clearance it can
+climb any mountain that has a pathway large enough. Sand dunes are
+less of an obstacle to this vehicle than to its brethren armor as it is
+lighter and doesn’t sink into to soft ground or sand as easily.
+It carries one small Mash Unit for instant deployment or two small on
+board Mash surgery areas on board. Of course the Mash-1 can deliver
+a Mobile field unit than stay and act as a surgery area, while the rest of
+the equipment can be set up for triage and patient care.
+Deployment:
+One hundred of these vehicles are now in service, Fifty on the planet
+of Praxton and fifty on the planet Ferris both in military service. It has
+been used during the last two pirate raids on the planet Ferris to
+recover the gallant soldiers that protect the general population.
+These vehicles also have proven invaluable in emergency deployment
+during natural disasters being able to transverse terrain that wheeled
+vehicles could not.
+Variants:
+Do to the pirates not respecting the Red Cross insignia on the vehicle
+a heavier model that is armed will be in production soon. Most likely it
+will be a 30 to 40 ton model.
+These new models will be issued to the regular military units. Reserve
+units will be given the current model.
+Notable Crews:
+Sergeant Tanner of the 8th Mash was the first medic to be awarded a
+commendation for Action Above and Beyond his normal duty. When
+his driver was wounded and unconscious while they were recovering
+a downed aero pilot in the foothills of the Red Hills mountain range.
+After recovering the pilot from a ledge that the pilot was laying on with
+a broken leg and arm and transverseing the terrain to the mobile Mash
+Unit. He set the pilots broken bones, than was following his vitals as
+the driver started to return to base.
+They were approximately two miles out of the foothills when they were
+ambushed three pirates on hover bikes using small arms.
+The driver had his bulletproof window back and a bullet pierced his
+helmet. Sergeant Tanner was able to climb into the pilots seat just as
+the pirates moved to climb into the vehicle. Tanner put the unit in
+reverse running over one of pirates and all three of their hover bikes.
+After driving what he considered a safe distance he than stopped the
+vehicle and administered first aid to the driver. It was deemed later that
+due to his fast action he saved the driver from going into a comma. He
+than left as fast as possible calling in for support, the two pirates were
+found a few hours later.
+|
+Type/Model:  Mash-1  |
+Tech:   Inner Sphere / 2775  |
+Config:   Track    |
+Rules: Level 1, Custom Design |
+|
+Mass:     25 Tons  |
+Power Plant:    Nissan 150  |
+Cruise Speed:   6    |
+Max Speed:       9    |
+Armor Type:   Livingstone Ceramics |
+Armament:     None |
+Manufacture: Skillpadde Armory Inc. |
+Communications:   Sony MST-15 |
+Armor: |
+Front:   24  |
+L/R:      19  |
+Rear:   18   |
+|
+Total Cost: 575,000 C-Bills   |
+Battle Value: 89 |
+|
+|
+|

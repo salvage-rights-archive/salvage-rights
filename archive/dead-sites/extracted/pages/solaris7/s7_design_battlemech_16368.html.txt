@@ -1,0 +1,93 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=16368
+WAYBACK CAPTURE: 20111221055146
+FILE: pages/solaris7/s7_design_battlemech_16368.html
+TITLE: Ostscout OTT-PR
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #16368
+THURSDAY, NOVEMBER 24, 2011
+84 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=16368 ]
+Ostscout OTT-PR
+Level: Custom Level 2 / 3075
+Era [Rules]: All Eras (non-canon) [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 35 Tons
+Designer: Breetai
+Armory: Project Phoenix Rising
+Ostscout OTT-PR
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3075 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 245 Light Fusion Engine |
+Cruising Speed: | 75.6 km/h |
+Maximum Speed: | 118.8 km/h |
+Jump Jets: | Unknown |
+Jump Capacity: | 300 meters |
+Armor: | Unknown Standard Armor |
+Armament: |
+1 Improved C3 Computer |
+1 TAG |
+Manufacturer: | Black Hawk Mechworks |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+The decision made by Vicore Industries to revive, revamp, and retool centuries-old designs through their much-vaunted Project Phoenix was an inspired one, which led to both a tidy profit and to the re-introduction of designs to the modern battlefield that had been practically unseen for decades. Part of the reason why this was so successful was that the range of 'Mechs that were released formed a very coherent spread of battlefield roles and responsibilities: 'Mechs of all weights, speeds, and mission profiles were developed, allowing for the potential to build up an entire armed force from the Project Phoenix 'Mechs on offer while maintaining balanced capabilities. In the early 3070's, Black Hawk Mechworks performed somewhat of a coup when it 'poached' a number of executives from Vicore; namely those who were responsible for the implementation of Project Phoenix. Since the development of C3i technology, the availability of a robust C3 network that did not rely on highly specialised and expensive Master Units made a very good case for the universal adoption of C3i units in armed forces of virtually any size. The hiring of the individuals responsible for the original Project Phoenix was undertaken so that they could use their expertise and attempt to capture lightning in a bottle for a second time: Project Phoenix Rising, as the initiative was eventually called, was an attempt to build a coherent, universally-applicable force of Battlemechs that also happened to all mount C3i tech. Using the same designs that made the original Project Phoenix a success, Project Phoenix Rising includes a number of both budget, and high-performance models that seek to cover all battlefield roles.
+Capabilities
+The Ostscout has always been a highly-specialised 'Mech; a mobile all-terrain scout that has traditionally been able to outpace practically every other landbound unit of its time over difficult ground. The OTT-PR takes its inspiration from the earlier OTT-7K, in that it is a dedicated artillery spotter, but aims to further push the boundaries of manoeuvrability and jumping capacity by mounting no less than 10 Improved Jumpjets. Able to leap 300 meters in a single bound, and travel through the air at a staggering 100kmph, the Ostscout-PR is the epitome of hard-to-hit, and is extremely effective at closing in on its target to direct artillery fire. While the 'Mech does carry a number of expensive components that make it quite fragile - an XL Gyro, Light Fusion Engine and Small Cockpit - its blinding speed and rather impressive coating of 7 full tons of armour (near the most a 35 ton chassis can mount) makes putting one down a difficult prospect - further complicated by the fact that it can at any time disengage from battle and retreat faster than practically any other 'Mech. Like the OTT-7K, the OTT-PR lacks any form of offensive weaponry, and is very much a team player by design. Nevertheless, it can still contribute to a battle by transmitting to a C3i network, and its manoeuvrability allows it to survive in such a role far better than most light spotters.
+Deployment
+The Ostscout-PR, being rather expensive, specialised, and reliant on the presence of friendly artillery, tends to be deployed in far fewer numbers than other scout 'Mechs in the Project Phoenix Rising range such as the Locust-PR, or C3i spotters such as the Phoenix Hawk-PR. It can, however, be deployed rather effectively on missions to take out designated targets or key enemy commanders. It is also sometimes used in scout lances, with one Ostscout-PR per several Locust-PRs; the Locusts swarm ahead and fan out over a large area to use their active probes to find mission targets, and the Ostscout closes in, directs artillery fire, and leaps away to safety when the target is destroyed.
+Technology Base: | Inner Sphere | 35.00 tons |
+Chassis Config: | Biped | Cost: | 8,075,160 C-Bills |
+BV2: | 598 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 2.00 |
+Internal Locations: 5 LA, 8 RA, 1 LL |
+Engine: | 245 | Light Fusion Engine | 9.00 |
+Walking MP: | 7 |
+Running MP: | 11 |
+Jumping MP: | 10 Improved |
+Jump Jet Locations: 5 LT, 5 RT | 10.00 |
+Heat Sinks: | 10 (20) - Double (9 in engine) | 0.00 |
+Heat Sink Locations: 1 LA |
+Gyro: | XL | 1.50 |
+Cockpit: | Small | 2.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: | 112 points - Standard Armor | 7.00 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 8 |
+Center Torso: | 11 | 17 |
+Center Torso (rear): | | 5 |
+R/L Torso: | 8 | 13 |
+R/L Torso (rear): | | 3 |
+R/L Arm: | 6 | 9 |
+R/L Leg: | 8 | 16 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Improved C3 Computer | HD | 0 | 2 | 2.50 |
+TAG | LL | 0 | 1 | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 4 | Points: 6 |
+7/10j | 0 | 0 | 0 | 0 | 1 | 0 | Structure: 2 | |
+Special Abilities: C3I, TAG, ENE, MHQ2, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+12/6/2011
+Ice Hellion
+A jumping Ostscout :D
+11/24/2011
+LordGrayson
+Just wondering why is it slower then a normal ost. Other then that its really specialised for limited missions profiles should do nice as a tagger. Don't get the jump 10 on mech that normally has a jump 8 those buggers are hard to hit at 8 not really sure the +2 to jump makes them that much harder to hit.
+11/26/2011
+jadedtoxicpixie
+*booooooooooooooooooing*
+Bit over specialised for my tastes but it does make a fine TAGger/C3i point man that's hellishly hard to put down. You'll likely need a really good gunner to connect much with the TAG though, if you're bouncing around all the time.
+Edit: @Lord Grayson - it's a 7/11 so you can fit 10 IJJs on it, which gives you a +5 to hit mod against incoming fire instead of a +3 (+4 move 10-17 hexes & +1 for jumping) :)
+11/24/2011
+Breetai
+Before anyone asks why DHS when it can only generate 5 heat at full capacity: engine crits/torso loss.

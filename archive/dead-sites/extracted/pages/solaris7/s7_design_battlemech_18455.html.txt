@@ -1,0 +1,84 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18455
+WAYBACK CAPTURE: 20131208081558
+FILE: pages/solaris7/s7_design_battlemech_18455.html
+TITLE: Sha Yu SYU-5B
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18455
+MONDAY, JULY 15, 2013
+118 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18455 ]
+Sha Yu SYU-5B
+Level: Custom Level 2 / 3075
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 40 Tons
+Designer: JadeWolf
+Armory: Developement Archive
+Sha Yu SYU-5B
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3075 |
+Extinct By: | Never |
+Chassis: | Hellespont Type T Endo-Steel |
+Power Plant: | VOX 280 Fusion XL Engine |
+Cruising Speed: | 75,6 km/h |
+Maximum Speed: | 118,8 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Hellespont Lite Stealth Armor Stealth Armor |
+Armament: |
+2 Dragontooth Light PPCs |
+2 Martell ER Medium Lasers |
+1 Martell Small Pulse Laser |
+1 Olympus Flamer |
+1 TAG |
+1 Ceres Metals Model 666 w. Guardian ECM Guardian ECM Suite |
+1 DeTec Beagle Active Probe |
+Manufacturer: | Hellespont Industrials |
+Primary Factory: | Sian |
+Communications System: | Ceres Metals Model 666 |
+Targeting and Tracking System: | Apple Churchill 2000 |
+Technology Base: | Inner Sphere | 40,00 tons |
+Chassis Config: | Biped | Cost: | 8.128.633 C-Bills |
+BV2: | 1.352 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 2,00 |
+Internal Locations: 2 LT, 2 RT, 5 LA, 5 RA |
+Engine: | 280 | XL Fusion Engine | 8,00 |
+Walking MP: | 7 |
+Running MP: | 11 |
+Jumping MP: | 0 |
+Heat Sinks: | 12 (24) - Double (11 in engine) | 2,00 |
+Heat Sink Locations: 1 RT |
+Gyro: | Standard | 3,00 |
+Cockpit: | Standard | 3,00 |
+Actuators: L: SH+UA+LA    R: SH+UA+LA |
+Armor: | 128 points - Stealth Armor | 8,00 |
+Armor Locations: 2 LT, 2 RT, 2 LA, 2 RA, 2 LL, 2 RL |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 12 | 18 |
+Center Torso (rear): | | 5 |
+R/L Torso: | 10 | 16 |
+R/L Torso (rear): | | 4 |
+R/L Arm: | 6 | 12 |
+R/L Leg: | 10 | 16 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Guardian ECM Suite | CT | 0 | 2 | 1,50 |
+TAG | RT | 0 | 1 | 1,00 |
+ER Medium Laser | RT | 5 | 1 | 1,00 |
+Beagle Active Probe | LT | 0 | 2 | 1,50 |
+Flamer | LT | 3 | 1 | 1,00 |
+ER Medium Laser | LT | 5 | 1 | 1,00 |
+Small Pulse Laser | LT | 2 | 1 | 1,00 |
+Light PPC | RA | 5 | 2 | 3,00 |
+Light PPC | LA | 5 | 2 | 3,00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 4 | Points: 14 |
+7 | 2 | 2 | 1 | 0 | 2 | 0 | Structure: 2 | |
+Special Abilities: ECM, STL, TAG, PRB, RCN, ENE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here

@@ -1,0 +1,109 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=78
+WAYBACK CAPTURE: 20000613190323
+FILE: pages/solaris7/s7_old_ships_78.html
+TITLE: Chimeisho Class Jumpship
+
+Chimeisho Class Jumpship
+Designer: e-mail-removed
+Tech: Star League
+Introduced: 3056
+Mass: 245,000 tons
+Length: 645 meters
+Width: N/A meters
+Height: N/A meters
+Sail Diameter: 1,070 meters
+Fuel: 600 (600) tons
+Tons/Burn-day: 39.52
+Safe Thrust: 0.1G
+Maximum Thrust:
+Sail Integrity: 4
+KF Drive Integrity: 5
+Heat Sinks: 122
+Structural Integrity: 1
+Armor
+Fore: 7
+Fore-Sides: 5
+Aft-Sides: 5
+Aft: 6
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+Laser |
+24 |
+2 |
+2 |
+2 |
+- |
+- |
+AL |
+Pulse |
+10 |
+1 |
+1 |
+- |
+- |
+- |
+AR |
+Pulse |
+10 |
+1 |
+1 |
+- |
+- |
+- |
+FL |
+Pulse |
+10 |
+1 |
+1 |
+- |
+- |
+- |
+FR |
+Pulse |
+10 |
+1 |
+1 |
+- |
+- |
+- |
+Nose |
+Laser |
+24 |
+2 |
+2 |
+2 |
+- |
+- |
+Cargo: 726 tons
+Bay 1:
+Small Craft
+(4)
+2
+Door(s)
+Bay 2:
+Cargo
+()
+1 Door(s)
+Bay 3:
+Cargo
+()
+1 Door(s)
+Dropship Capacity: 2
+Grav Deck: 1
+Escape Pods: 0
+Life Boats: 5
+Crew: 30
+Armament
+4 ER large lasers
+4 large pulse lasers
+Notes: Equipped with a LI-F battery.
+History:

@@ -1,0 +1,245 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8880
+WAYBACK CAPTURE: 20071014093847
+FILE: pages/solaris7/s7_design_battlemech_8880.html
+TITLE: Hunchback HBK-6GE
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8880
+WEDNESDAY, AUGUST 29, 2007
+UPDATE: 8/30/2007
+73 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8880]
+|
+Hunchback HBK-6GE |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+50 Tons |
+Designer: |
+Cowboy |
+Armory: |
+Garrett-Ericson |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 25, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 150 |
+5.5T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+3 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+6 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+2.5 |
+11 |
+Head |
+3 |
+9 |
+Center Torso |
+16 |
+24/8 |
+L/R Torso |
+12 |
+18/6 |
+L/R Arm |
+8 |
+16 |
+L/R Leg |
+12 |
+24 |
+|
+|
+Standard |
+Battle Value: |
+1225 |
+|
+C-Bill Cost: |
+3,789,375 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Autocannon/20 |
+RT |
+10 |
+14 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+1 |
+Small Laser |
+H |
+1 |
+0.5 |
+5 |
+Ammo (Autocannon/20) 5 |
+LT |
+5 |
+5 |
+1 |
+Ammo (Autocannon/20) 5 |
+RT |
+1 |
+1 |
+2 |
+Double Heat Sink |
+LT |
+6 |
+2 |
+1 |
+Double Heat Sink |
+RA |
+3 |
+1 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+RL |
+1 |
+0.5 |
+1 |
+Jump Jets |
+LL |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+|
+Totals |
+|
+51 |
+26 |
+Overview: |
+Garrett-Ericson's Version of the Hunchback. While marketed to House Davion Troops, several of these designs were bought by Marshal Storm Redhawk JR. To be outfitted to the 18th RCT. The battlemech while slower than the normal hunchback proved it could outlast and out perform the more accepted versions of the HBK.
+A crown Jewel of the Garrett-Ericson 3060 line. This Hunchback has been called a walking ammunition explosion. I guess the pilots lucky enough to get one should thank their higher powers for the Cellular ammunition storage.
+|
+Capabilities: |
+While Devistating on the field the AC20 mounted by the Huncback has been plaqued with one problem. Lack of ammunition for it's most venerable weapon. Seen as a close in head hunting mech, there seemed to be no way around this.
+A chasis built from the ground up with Endo Steel armor seemed to do the job quite nicely of giving us all the extra tonnage, if not space we needed to fill the void left in other hunchback versions. While most hunchbacks at best can withstand firing their big weapon for less than two minutes, the Garrett-Ericson design can last a full five minutes in combat. With most skirmishes over long before that time, the pilots of these mechs seem to be ok with the high risk of an ammunition explosion.
+|
+Configuration / Variants: |
+One Field modification of this battlemech is seen replacing the AutoCannon 20, with a Clan UAC20, dubbed Shank's machine. This field modification has performed admirably despite a possibility of explosion due to the battlemechs unstable salvaged clan UAC.
+Further reports about this variant will be posted when available.
+The Variant 6GES7 will also be posted as soon as more information on it becomes available, as it seems marked improvement in movement, at the expense of quite a bit of ammunition.
+Another Variant the 6GES7POD seeks to replace the standard AC with energy weapons, although we are not sure how this is concieved just yet our design team is working on it.
+|
+Battle History: |
+The best recorded battle history of this battlemech is of Sargent Richard Tovey. Who commanded the 4th lance of the 18th RCT's Delta company. He was mocked by his lancemates for having "a medium mech that moved like an assault" until he personally felled a full lance of mechs in one skirmish.
+Sargent Tovey showed the willingness of a mechwarrior to overcome maneuverability problems by laying in wait for unsuspecting mechwarriors using terrain to cover his movements, until the last possible moment. A blast from a heavily forested area to the back of an unsuspecting mech with an Autocannon of the massive proportions of the HBK-6GE can be quite a shock.
+|
+Deployment: |
+Deployed by the 18th RCT on several missions against rogue mercenary units, along the Lyran Alliance border. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/9/2007 |
+|
+Since everybody complained about the excessive ammo, I will not do that, even if I might agree (see how twisted I am :P).
+What annoys me more is the lack of combat fists (just in case) and to perform the described missions, I would prefer to have a Guardian ECM.
+Another interesting approach. |
+ArcAngel |
+0 |
+8/29/2007 |
+|
+Hmm.
+A Hunchback capable of fighting in an extended combat situation. A good idea fluffwise, but I think you went a little bit over board with the ammo. I'd drop 2 tonnes of ammo, a medium laser, and a half tonne of armour, and upgrade to walking speed and jump capacity to 4. Doubles the ammo load of the 3025 Hunchback, with a lot more armour, heat dis, and mobility. |
+Cypher Himura |
+0 |
+8/29/2007 |
+|
+Personally, I feel the ammo is a little too excessive. 4-5 tons of ammo should suffice for most needs. I ran the design on HMP and I realize that there really is still room for tweaking, to be honest. |
+Cowboy |
+0 |
+8/29/2007 |
+8/29/2007 |
+My other response was harsh, and overbearing. So I will put this in different words. Kit, you are right, I did come off like an ass. To be honest, I'll blame the lack of sleep. I knew that POD would post a bad review of atleast one of my mechs as soon as he saw the review I left on his Mouser, or whatever the 20 ton mech that is slow and carries only one weapon was.
+I do apologize for my earlier rant.
+I would like to say to every one now that I do appreciate your insight into the battlemechs design. While your variants do seem plausible for something like a mech factory to do ( and as such they might make it into a variant of this battlemech) I'll not change this version though, other than the field modification seen in the hbk-6GECX.. Because I am currently using this version in a table top game that I have ran in for the past year.
+117 kills and still counting.. Granted only 67 of those were before the field modification, but still. This particular design has served me -as in me personally- well so far.
+Your ideas are workable, and, I don't see much harm they could do right at this moment, other than running me out of ammo very quickly. ( especially since there have been moments when this mech really has been down to three shots) GM has not ran many AC20 mechs against us. Ammo is kinda hard to salvage if it isn't there.. and re-supply of ammo is not easy to come by on a war ravaged planet.
+Again, thank you very much for your suggestions. I appreciate them. I will take them into advisement.
+|
+Kit |
+0 |
+8/29/2007 |
+|
+I am going to agree with POD on this. You have WAY too much ammo. You should need maybe 3 tons at most (I usually say 2T is plenty for the AC20). Other than that the 'Mech looks really good.
+The best suggestion I can give is to go from 6T of AC20 ammo to 2T and upgrade the engine to 4/6 movement. You will have enough mass left over for an extra JJ, and have a half ton left over as well. Since you only have 2T of ammo you could remove one of the CASE's and up that to a full ton, and then either put on another ML, or strip off the SL in exchange for an Active Probe or an GECM like POD suggested.
+|
+Prince of Darkness |
+0 |
+8/29/2007 |
+|
+Way too solw and too much ammo. You should probably have half of what you have now, upgrade the speed to 4/6/4 so it has a chance, and, with ES, consider GECM with several Medium Lasers. |
+|

@@ -1,0 +1,147 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2498
+WAYBACK CAPTURE: 20010527075718
+FILE: pages/solaris7/s7_old_weapons_2498.html
+TITLE: ShadowCamo Paint
+
+|
+Custom Weaponry |
+ShadowCamo Paint |
+BattleMech |
+|
+Shadowcamo paint was designed by a group of scientists to give a unit a virtually undetectable presence on the battlefield. Shadowcamo paint does not weigh a significant amount since it replaces the paint already on the unit. Any unit may use Shadowcamo paint. Shadowcamo paint is applied to all locations of the unit which prevents the unit from being painted in any other color. Any attack against a unit that has Shadowcamo paint applied in all locations suffers an additional +1 to-hit modifier at short range, an additional +2 modifier at medium range, and an additional +3 to-hit modifier at long range. Shadowcamo paint can be applied to blend in with one surrounding terrain/atmospheric conditions such as: woods, jungle, desert, sand, water, nighttime, daytime, dawn, dusk. If any unit with functioning Shadowcamo paint designed for one of those conditions is in (not on top of) one of those conditions, then any attack against that unit receives a +1 to-hit modifier at all ranges in addition to the additional modifier mentioned earlier. A unit equipped with Shadowcamo paint set for nighttime, dawn, or dusk that is illuminated loses the previous +1 modifier benefit. Any time a unit using Shadowcamo paint comes in contact with and/or moves into a hex of an asteroid, blowing sand, damaging shots, debris, fire, geyser, hail, magma, flak/flamer/fletchette/fragmentation/inferno shots, the Shadowcamo paint on that unit is immediately destroyed and all its benefits no longer occur. Any unit using Shadowcamo paint that takes damage to any of its locations automatically loses all the benefits of the Shadowcamo paint. Shadowcamo paint cannot be combined with other stealth equipment such as the Null Signature System. Units using seismic sensors are unaffected by Shadowcamo paint. To figure the Battle Value for Shadowcamo paint, simply add 0.5 to the Defensive Movement Factor.
+|
+|
+Notes:  This is a paint like substance applied to unit
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+0 |
+0 |
+0 |
+|
+|
+Weight: |
+0 |
+|
+Damage: |
+0 |
+Heat: |
+0 |
+|
+Criticals: |
+0 |
+Ammo: |
+0 |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+Explorer
+5/22/2001 3:36:11 PM |
+Rating 5
+|
+|
+Allen, I'm gonna go ahead and give this a 5 because the
+short range modifier reminds me of the Advanced Stealth
+Suit used on the Free Worlds League Achileus Battle Armor
+(it too has a short range modifier). The thing is,
+something like this shadowcamo paint could actually be
+developed in real life -- there are of course camoflauge
+color paints and Radar Absorbent Materials. I agree that
+it's balanced since when it takes damage, it's no longer
+useful. I suppose if you're playing with MaxTech's blowing
+sand rules and you know your opponent likes to use this
+paint, it might be a good idea to have some sand blow
+around. |
+|
+|
+User A.T. (3)
+5/17/2001 3:20:09 PM |
+Rating 4
+|
+|
+I actually like this idea, especially since having damage
+removes the effects of it. Nice balance. I would have
+tossed a five, but at short range there should be no
+modifier.
+Much better than that silly super-duper-laser-heat-
+sink.
+I am, and shall remain,
+User A.T. (3)
+President & CEO
+Bucket of Blood Industries/
+Wing Fu Technologies
+|
+|
+|
+Valiant
+5/13/2001 12:46:04 PM |
+|
+|
+Black Talon, this paint has disability, it gets destroyed
+if it hits weather stuff like sand. i gave it a 4 because
+range modifier rules are too complex, better to just add +2
+modifier at all ranges. |
+|
+|
+airpirate
+5/12/2001 11:10:58 PM |
+Rating 2
+|
+|
+The proper spelling is 'technically', and if you're still
+playing with triple laser heat sinks from 3115...it's not
+too advanced for the BT universe. I doubt that this paint
+could hide a 'mech from IR or MagScan sensors...it would
+provide a modifier against visual detection or radar
+units.....no reason not to be used with Null Signature
+System, though the original paint job on the
+Exterminator 'mech was of much better quality. Readjust
+modifiers and it would be a decent addition to the BT
+universe. |
+|
+|
+Black Talon
+1/26/2001 5:05:49 AM |
+Rating 2
+|
+|
+This is like modern day [21st century] radar absorbent
+paint. But unlike the current paint, this has no
+disability. This is why i give it a 2. |
+|
+|
+Thunder
+1/25/2001 8:24:59 AM |
+Rating 2
+|
+|
+To technicly advanced for the battle Tech universe. And
+there is no real draw back. The Question becomes why isnt
+everyone using this already? |
+|
+|
+|
+Overall Rating
+3   |

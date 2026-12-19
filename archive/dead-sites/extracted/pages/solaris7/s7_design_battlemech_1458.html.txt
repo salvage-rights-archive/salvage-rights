@@ -1,0 +1,481 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1458
+WAYBACK CAPTURE: 20050908083417
+FILE: pages/solaris7/s7_design_battlemech_1458.html
+TITLE: Knightmare KN-5-MAE
+
+Knightmare - KN-5-MAE : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1458
+TUESDAY, OCTOBER 12, 2004
+UPDATE: 9/5/2005
+269 DOWNLOADS
+Knightmare KN-5-MAE |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+ComStar |
+Inner Sphere |
+|
+Word of Blake |
+Inner Sphere |
+|
+BATTLEROM IMAGE AUGUST 18, 2749 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 300 |
+9.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+12 [24] |
+2T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+4 |
+14 |
+Head |
+3 |
+9 |
+Center Torso |
+23 |
+34/11 |
+L/R Torso |
+16 |
+25/6 |
+L/R Arm |
+12 |
+24 |
+L/R Leg |
+16 |
+30 |
+|
+Standard |
+Battle Value: |
+1197 |
+|
+C-Bill Cost: |
+15,446,375 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Autocannon/20 |
+RA |
+10 |
+14 |
+4 |
+Ammo (Autocannon/20) 5 |
+RT |
+4 |
+4 |
+1 |
+Ammo (SRM-4) 25 |
+RT |
+1 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Large Laser |
+CT |
+2 |
+5 |
+1 |
+Large Laser |
+LT |
+2 |
+5 |
+1 |
+SRM-4 |
+LT |
+1 |
+2 |
+1 |
+Artemis IV FCS |
+LT |
+1 |
+1 |
+1 |
+PPC |
+LA |
+3 |
+7 |
+|
+Totals |
+|
+25 |
+39.5 |
+KN-5-MAE (Tranche 2) |
+Battle Value: |
+1588 |
+|
+C-Bill Cost: |
+15,312,938 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Gauss Rifle |
+RA |
+7 |
+15 |
+3 |
+Ammo (Gauss Rifle) 8 |
+RA |
+3 |
+3 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Large Laser |
+CT |
+2 |
+5 |
+1 |
+Large Laser |
+LT |
+2 |
+5 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+PPC |
+LA |
+3 |
+7 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+23 |
+39 |
+Knightmare (refit) |
+Battle Value: |
+1528 |
+|
+C-Bill Cost: |
+15,154,125 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Gauss Rifle |
+RA |
+7 |
+15 |
+3 |
+Ammo (Gauss Rifle) 8 |
+RA |
+3 |
+3 |
+2 |
+Medium Laser |
+RT |
+2 |
+2 |
+1 |
+Large Laser |
+CT |
+2 |
+5 |
+3 |
+Medium Laser |
+LT |
+3 |
+3 |
+1 |
+PPC |
+LA |
+3 |
+7 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+27 |
+36 |
+KN-7-MAE |
+Battle Value: |
+1320 |
+|
+C-Bill Cost: |
+15,815,188 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Sword |
+RA |
+5 |
+4 |
+1 |
+PPC |
+RT |
+3 |
+7 |
+1 |
+Large Laser |
+CT |
+2 |
+5 |
+1 |
+Large Laser |
+LT |
+2 |
+5 |
+4 |
+Ammo (LB 20-X AC) 5 |
+LT |
+4 |
+4 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+LB 20-X AC |
+LA |
+11 |
+14 |
+|
+Totals |
+|
+28 |
+39.5 |
+KN-8-MAE |
+Battle Value: |
+1510 |
+|
+C-Bill Cost: |
+15,511,125 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Gauss Rifle |
+RA |
+7 |
+15 |
+2 |
+Ammo (Gauss Rifle) 8 |
+RA |
+2 |
+2 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+Large Laser |
+CT |
+2 |
+5 |
+1 |
+Large Laser |
+LT |
+2 |
+5 |
+1 |
+Streak SRM-4 |
+LT |
+1 |
+3 |
+1 |
+Ammo (Streak SRM-4) 25 |
+LT |
+1 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+PPC |
+LA |
+3 |
+7 |
+|
+Totals |
+|
+22 |
+39.5 |
+|
+Overview: |
+Perhaps the most prominent avatar of the SLDF's prowess, the Black Knight offered a powerful mix of energy weapons and proved itself over and over again on the battlefield as well as in duels between SLDF Gunslingers and Kuritan warriors.
+In 2747 a project was initiated to create an upgraded version of the Black Knight to be awarded the elite of the Gunslingers. Team Sigma, having recently finished their work on the Mortequis Heavy Cavalry 'Mech, were assigned to this project. No costs were spared and modern production techniques were used to make a 'Mech powerful enough to become a very deadly tool in the hands of the SLDF's crack warriors.
+This project was also intended to further prove to House and SLDF troops alike that the Star League did not intend to rest on its laurels but to keep its forces updated and on the cutting edge. Of course, the Knightmare was too expensive to be produced in large numbers, and in this regard it was almost a propaganda ‘mech to be showcased in tournaments.
+To further this purpose, the new ‘mech was not kept secret at all and technical readouts from the design team were circulated in the press – this resulted in large features in esteemed military magazines such as the Interstellar Waffen-Journal and The Armourer.
+One of the brand-new construction methods that were going to be used on the Knightmare was a new kind of ammunition storage, superior to previous CASE technology. The ammunition bin for the SRM-rack was planned to be constructed with rear-facing blowout panels; in the event of storage penetration or ammunition cookoff, the panels would explode outwards and vent the blast away from the internals, including the bulky XL-class fusion engine.
+However, several problems occured during live tests with this technology. The storage walls had to be reinforced in order to not collapse from the blast of one ton's worth of short-range missiles exploding, resulting in a noticeable weight increase.
+In addition, the blast panels turned out to be very vulnerable when being shot at with ballistic weaponry. Tests with basic infantry-launched rockets showed that although these rockets wouldn't penetrate the panels, they would sometimes cause them to collapse inwardly and expose the ammunition to enemy fire.
+Though the Knightmare brochures claimed that the design would use this new feature, the initial production models would use standard CASE while the problems with the new tech were being worked out.
+With the use of a weight-saving but bulky XL engine as well as Endo-Steel internals and double heatsinks, the weaponry was naturally going to be greatly increased. The question was what to upgrade, and the only easy decision made was to fit 14 tons of armour on the 'Mech to protect its fragile innards.
+After a drawn-out design process, Sigma finally decided to keep the tried and true mid- and long-range weaponry of the Black Knight, seeing as the 'Mech would fight mostly at medium and short ranges. This would also result in a degree of familiarity for any ex-Black Knight pilots, and the Hellstar PPC teamed with the twin Trontel III-Lasers were undeniably a powerful mid-range trio now that the cooling cirquit was upgraded and able to cope with the heat from the large energy weapons.
+As for short-range firepower, Sigma went all-out and mounted a Tomodzuru Type 20 Autocannon on the left arm. Though the quartet of Medium Lasers on the Black Knight offer the same damage potential, the autocannon has a massive concentrated punch and better heat efficiency.
+To exploit any holes the Tomodzuru would punch through enemy armour, Sigma mounted a MkIII Cloudkill SRM launcher along with the new wire-guided Eryx SRAAW, linked to a night-capable FCS. Its tandem-charge warhead has proven very effective at penetrating armored targets and destroying internal systems, and the missile is accurate if the pilot manages to keep his crosshairs on the target (there is also a dumb-fire mode).
+As problems had previously encountered with the supply of these missiles, there was also going to be a variant with three Medium Lasers and an extra heatsink replacing the missile system. This would also make the 'Mech less ammunition-dependant in the field.
+HRAD personnel on Terra testing the portable infantry version of the Eryx. The Battlemech-mounted version uses a larger missile with a more powerful rocket engine for quicker acceleration, resulting in a very short minimum effective range.
+Along with the twin Large Lasers, this combination of concentrated and scattered firepower was believed to become a success on the battlefield.
+Finally, twelve double heatsinks allow for fairly continuous use of either the twin Lasers with the PPC or the Lasers along with the short-range weaponry, without the PPC.
+The mainstay of the Black Knight's advanced electronical equipment was kept on board, with the exception of the massive active sensor suite as a weapons loadout was more important for the intended mission of the Knightmare.
+It should be noted that this variant was the "flashy" publicity/duel version; the press announcements made a big deal of the Atlas-like close-range brutality as well as the construction technologies. Though not exactly helpless in a real combat situation, the majority of people in the design team agreed that it was too short-ranged and slow should it come up against well-equipped range fighters in the right terrain.
+Only a few Tranche 1 variants were to be produced, and the majority of delivered Knightmares was to be the Tranche 2 Knightmares, slated for more versatile weaponry. In addition, the future Tranche 3 was planned to include future tech in-the-works such as the fire-and-forget Brimstone missile, C4i battlefield networking, advanced multi-role fire control systems and new types of active armor and defense systems.
+Unlike the T1s, the T2 introduced some technological advances in the communication- and battlefield awareness systems - due to this, the T2 was kept secret.
+Two of the weapon systems were replaced. The autocannon was switched with a Gauss Rifle and three tons of ammo, and the removal of the missile launcher and the CASE allowed for a slightly heavier armour load and a trio of Medium Lasers, replacing the PPC in short-range combat. One extra heatsink is also added which somewhat lessens the need to rotate energy weaponry out of the firing circuit to dump excessive heat.
+With this inreased ranged capability and less dependency on ammunition, it was much better suited for battle outside the arena walls.
+Unfortunately, Amaris the Usurper's Coup was initiated shortly following the completion of the final design phase. Preparations for taking a Black Knight production line offline for retooling were about to begin as the Republican forces struck, and the design didn't even reach the prototype stage.
+The closest thing this 'Mech came to seeing life was a handful of old 75-ton designs in the SLDF that were upgraded by receiving an XL engine along with weapons and systems similar (full spec was not possible due to the use of older, heavier materials in the framework of these old designs) to that of the T2 spec, and with the armour and heatsink fittings of the standard variant. Mainly a service provided for a few rising Gunslinger stars piloting old machines, the weapons would be equal to the T2 with the exception of the left torso Large Laser which was replaced with a twin-Medium Laser mount.
+These few 'Mechs were summarily lost in the chaos that would soon follow.
+During a routine data retrieval conducted in HMSL facilities on Terra by ComStar technicians in 3061, the
+project documents for this 'Mech were revealed. It was a timely discovery as
+the New Star League were in the process of evaluating the need for an entirely
+new "mascot" 'Mech.
+As the readout made its way up through the ranks, it was eventually
+designated to become the new SLDF's flagship design. Finally it seemed that the
+centuries old design would walk real ground.
+However, a few changes were made, incorporating new House technology to
+better display the unity of the New Star League.
+The old Tomodzuru was quickly replaced with a Defiance Disintegrator,
+bringing the excellent damage spread capacity that Team Sigma missed in the
+original design. It also has a much longer reach, allowing it to work with the
+Large Lasers throughout almost their entire range envelope.
+Furthermore, the SRM-4 rack was removed while a four-ton Katana was placed
+in the right hand. Though arguably not really an improvement, it does result in
+better heat efficiency for the design at short range as well as a visual
+display of martial prowess.
+However, yet again a war for the seat of power prevented the design from
+seeing the light of the day. The turmoil that followed the FedCom civil war
+resulted in the project being put on the shelf. Unless ComStar decides to
+produce the design, with the state of the Inner Sphere following the end of the
+war it seems that this design will yet again be forgotten in the dust of war.
+ComStar ROM File Class Rho (7/A/2L)
+We have recently gained evidence that the Word of Blake have gained the
+technical readout detailed in document 8C942/3321, and are preparing to put it
+in production at Mitchell Vehicles on Terra.
+Surveillance photos of the prototypes seem to show that because of having
+limited access to the Disintegrator autocannon, they have replaced it with a
+Gauss Rifle, increasing the versatility of the design in the process. Also, the
+pattern of some scorchmarks on the left torso-armour indicate a small missile
+launcher.
+It is unfortunate that this document leak has led to the Blakists gaining
+access to a new design. We will now find out how effective it is -
+unfortunately from the other side of its weapons. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Warhawk |
+5 |
+9/5/2005 |
+|
+Nice bit of fluff and a pretty cool anime/Macross like image. A serious contender for the heavy challenge. |
+Plutonium_239 |
+5 |
+2/10/2005 |
+|
+This is indeed a good mech. I believe it is an excellent reflection of the upgrades in IS technology. I like the loadout and all the variants look quite great. I guess I'm prejudiced against the use of swords--why would you need it on a mech whose opponent is already dead by the time you reach point-blank range? You've got a GREAT mech here. The Katana variant would make an excellent coalition "banner mech" for the new Star League. Keep up the good work! |
+Cypher Himura |
+0 |
+10/14/2004 |
+|
+Intriguing design, with a excellent background. |
+Ice Hellion |
+0 |
+10/13/2004 |
+|
+Another design for our friend Knightmare?
+A good job done by catching the spirit of different factions and trying to make each upgrade unique. The way of presenting the different variants is also well done.
+My only critic is that I would have prefered a AC/10 and the original short range weapons of the Black Knight but you know me by now :P
+|
+Knightmare |
+5 |
+10/12/2004 |
+11/7/2004 |
+Many thanks...
+Especially the 7 Variant and its wicked sword. |
+Lycaon |
+0 |
+10/12/2004 |
+10/12/2004 |
+Nice machine, one suggestion perhaps a Streak system of the same size instead of the SRM and Artemis? Looks like a really dangerous opponent at all ranges.
+UPDATE: Ok im blind first varient is WAY before Streaks came back to the IS.... |
+|

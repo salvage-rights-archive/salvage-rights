@@ -1,0 +1,198 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2334
+WAYBACK CAPTURE: 20050824025658
+FILE: pages/solaris7/s7_design_battlemech_2334.html
+TITLE: Guillotine GLT-6M
+
+Guillotine - GLT-6M : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2334
+MONDAY, DECEMBER 27, 2004
+UPDATE: 12/27/2004
+75 DOWNLOADS
+Guillotine GLT-6M |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+70 Tons |
+Designer: |
+Cypher Himura |
+Armory: |
+Apharmd Industries |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+House Marik |
+Inner Sphere |
+|
+BATTLEROM IMAGE MARCH 4, 3051 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 280 |
+16T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+4 MP |
+Double Heat Sinks: |
+17 [34] |
+7T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+3.5 |
+12 |
+Head |
+3 |
+9 |
+Center Torso |
+22 |
+28/9 |
+L/R Torso |
+15 |
+20/7 |
+L/R Arm |
+11 |
+19 |
+L/R Leg |
+15 |
+27 |
+|
+Standard |
+Battle Value: |
+1532 |
+|
+C-Bill Cost: |
+6,626,884 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Large Laser |
+LA |
+4 |
+10 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+1 |
+Double Heat Sink |
+RA |
+3 |
+1 |
+2 |
+Double Heat Sink |
+LT |
+6 |
+2 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Jump Jets |
+LT |
+1 |
+1 |
+1 |
+SRM-6 |
+CT |
+2 |
+3 |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Jump Jets |
+RT |
+1 |
+1 |
+1 |
+Ammo (SRM-6) 15 |
+RT |
+1 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+LL |
+1 |
+1 |
+1 |
+Jump Jets |
+RL |
+1 |
+1 |
+|
+Totals |
+|
+48 |
+25.5 |
+|
+Overview: |
+The early 3050s proved to be a chaotic yet profitable time for the armorers of the Inner Sphere. Be it the Clan invasion or the rediscovery of the data core by the Grey Death Legion, arms manufacturers were having a field day developing new machines incorporating recovered technology or bringing back designs thought lost to the mists of time and war.
+In early November 3050, the LCCC convertly contacted Apharmd Ind for designs to aid in the defence of the League, and since their own manufacturing and production facilites were fully utilised in the helping the Drac Com and AFFC war efforts, the League had to outsource for designs using native components to defend its realm in case the DC and AFFC failed to contain the Clan invaders and their strange machines.
+After some bargaining, the various engineering crews converged into one room and promptly set to work on the design. Their choice ? the GLT-4L Guillotine. Commissioned in 2499, the 'Mech saw action in every major Star League Defense Forces action and every major Successor State conflict. The Guillotine was the standard heavy 'Mech for generations, working with companies of Griffins to provide heavy firepower. As time passed, however, technological improvements made bigger 'Mechs possible, and today the Guillotine is no longer as common as it was in the past. Few of the newer, heavier 'Mechs can match the Guillotine's maneuverability, but the Guillotine's firepower is no longer exceptional. Consequently, its role on the modern battlefield has changed. Instead of serving as a front-line BattleMech, the GLT-4L Guillotine now serves almost exclusively as a raider.
+|
+Capabilities: |
+Built around a Crusis-II Deluxe Endo Steel frame from Irian Battlemechs Unlimited on Irian, the bulky, but light chassis spares extra weight for equipment at the expense of space. A Vox 280 standard fusion engine from the same manufacturer powers the Guillotine. While a extralight version could have been installed, the added cost and vulnerability was not acceptable. In keeping with the mobility of the parent design, 4 Anderson 398 jumpjets are installed, one on each leg and rear of the torso, thereby allowing the Guillotine to leap about on the battlefield.
+Weaponry wise, the designers elected to replace the arm mounted weaponry with 3 Manga Mk II large lasers. While ER models could be mounted, it was felt that the extra heat generation from all 3 lasers would over burden the heat exchange system and affect the performance of the machine while in the heat of battle. While the choice of not using ER weapons reduces the engagment range of the Gullotine, it makes for a potent medium range attacker. The close range array consists of the ever reliable Magna Mk II medium lasers and a Irian Weapons Works 60mm short range missile rack.
+The Irian's Weapons Works SRM rack replaces the quirky and somewhat unreliable Conventry-6 rack, whose arming regulator has a serious glitch of sometimes failing to arm missiles five and 6. The cause of the failure has never been traced despite a complete redesign of the arming system and countless hours of computer diagnoses. Hence it was decided that it was better to completely replace the missile launcher than risk it malfunctioning in the heat of battle and rendering a potent weapon useless.
+Given the primarily laser based armament generates quite a bit fo heat, the installation of 17 double heat sinks allows the Guillotine to operate quite comfortably. It allows the machine to leap about the battlefield, while firing the triple large lasers at range, without any heat build up. In close quarters, the entire complement, minus 1 large laser, can be fired with impunity, while leaping about.
+To protect the internals, some 12 tons of Durallex Heavy Special standard plate cover the entire chassis. While armor coverage is only 88%, design crews felt that it was acceptable since the Guillotine would not operate on a solo basis. The 90 missile reloads for the SRM are stored in a CASEd location to protect the pilot from any untimely explosions.
+|
+Configuration / Variants: |
+As this revision of the Guillotine is fairly new, Apharmd Ind loathes to tamper with the configuration unless there is a need to do so. However there are ideas which involve radically refitting the machine with extended range weaponry at the expense of close range fire, but the excessive heat output may prove to be counterproductive. Undoubly, there may be other configs waiting to be explored. |
+Battle History: |
+The Guillotines have yet to receive any actual combat experience, but that is expected to change once the LCCC receives the design. It is expected that the design will be put through every conceivable battle scenario that the LCCC crew can figure out to properly evaluate the design. |
+Deployment: |
+Currently a lance of the new Guillotines have been sent for testing. And while the results are not expected to be known for sometime, the crews state that the machine performs best when mixed into a lance with other machines of similar characteristics. In any case, the Guillotine is currently deployed primarily on the Apharmd Ind facility, until some buyer takes notice of the design. |
+|
+|
+|
+|
+|

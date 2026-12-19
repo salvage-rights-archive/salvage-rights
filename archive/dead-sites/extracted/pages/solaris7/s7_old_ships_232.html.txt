@@ -1,0 +1,432 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=232
+WAYBACK CAPTURE: 20000623183354
+FILE: pages/solaris7/s7_old_ships_232.html
+TITLE: Carrack Class Class Jumpship
+
+Carrack Class Class Jumpship
+Designer: e-mail-removed
+Tech: Clan
+Introduced: 2950
+Mass: 300,000 tons
+Length: 830 meters
+Width: n/a meters
+Height: n/a meters
+Sail Diameter: 880 meters
+Fuel: 1000 tons
+Tons/Burn-day: 39.52
+Safe Thrust: 3
+Maximum Thrust:
+Sail Integrity: 3
+KF Drive Integrity: 7
+Heat Sinks: 747
+Structural Integrity: 15
+Armor
+Fore: 10
+Fore-Sides: 8
+Aft-Sides: 6
+Aft: 9
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+Laser |
+24 |
+2 |
+2 |
+2 |
+2 |
+Y |
+Aft |
+Point |
+4 |
+2 |
+- |
+- |
+- |
+Y |
+Aft |
+Pulse |
+40 |
+4 |
+4 |
+4 |
+- |
+Y |
+Aft |
+NL |
+104 |
+7 |
+7 |
+7 |
+- |
+- |
+Aft |
+NAC |
+30 |
+10 |
+10 |
+10 |
+- |
+- |
+AL |
+Laser |
+24 |
+2 |
+2 |
+2 |
+2 |
+Y |
+AL |
+Point |
+4 |
+2 |
+- |
+- |
+- |
+Y |
+AL |
+Pulse |
+40 |
+4 |
+4 |
+4 |
+- |
+Y |
+AL |
+NL |
+104 |
+7 |
+7 |
+7 |
+- |
+- |
+AL |
+NAC |
+30 |
+10 |
+10 |
+10 |
+- |
+- |
+AR |
+Laser |
+24 |
+2 |
+2 |
+2 |
+2 |
+Y |
+AR |
+Point |
+4 |
+2 |
+- |
+- |
+- |
+Y |
+AR |
+Pulse |
+40 |
+4 |
+4 |
+4 |
+- |
+Y |
+AR |
+NL |
+104 |
+7 |
+7 |
+7 |
+- |
+- |
+AR |
+NAC |
+30 |
+10 |
+10 |
+10 |
+- |
+- |
+FL |
+Laser |
+24 |
+2 |
+2 |
+2 |
+2 |
+Y |
+FL |
+Point |
+4 |
+2 |
+- |
+- |
+- |
+Y |
+FL |
+Pulse |
+40 |
+4 |
+4 |
+4 |
+- |
+Y |
+FL |
+NL |
+104 |
+7 |
+7 |
+7 |
+- |
+- |
+FL |
+NAC |
+30 |
+10 |
+10 |
+10 |
+- |
+- |
+FR |
+Laser |
+24 |
+2 |
+2 |
+2 |
+2 |
+Y |
+FR |
+Point |
+4 |
+2 |
+- |
+- |
+- |
+Y |
+FR |
+Pulse |
+40 |
+4 |
+4 |
+4 |
+- |
+Y |
+FR |
+NL |
+104 |
+7 |
+7 |
+7 |
+- |
+- |
+FR |
+NAC |
+30 |
+10 |
+10 |
+10 |
+- |
+- |
+LBS |
+Laser |
+24 |
+2 |
+2 |
+2 |
+2 |
+Y |
+LBS |
+Point |
+4 |
+2 |
+- |
+- |
+- |
+Y |
+LBS |
+Point |
+40 |
+4 |
+4 |
+4 |
+- |
+Y |
+LBS |
+NL |
+104 |
+7 |
+7 |
+7 |
+- |
+- |
+LBS |
+NAC |
+60 |
+20 |
+20 |
+20 |
+- |
+- |
+Nose |
+Laser |
+24 |
+2 |
+2 |
+2 |
+2 |
+Y |
+Nose |
+Point |
+4 |
+2 |
+- |
+- |
+- |
+Y |
+Nose |
+Pulse |
+40 |
+4 |
+4 |
+4 |
+- |
+Y |
+Nose |
+NL |
+104 |
+7 |
+7 |
+7 |
+- |
+- |
+Nose |
+NAC |
+60 |
+20 |
+20 |
+20 |
+- |
+- |
+RBS |
+Laser |
+24 |
+2 |
+2 |
+2 |
+2 |
+Y |
+RBS |
+Point |
+4 |
+2 |
+- |
+- |
+- |
+Y |
+RBS |
+Pulse |
+40 |
+4 |
+4 |
+4 |
+- |
+Y |
+RBS |
+NL |
+104 |
+7 |
+7 |
+7 |
+- |
+- |
+RBS |
+NAC |
+60 |
+20 |
+20 |
+20 |
+- |
+- |
+Cargo: n/a tons
+Bay 1:
+Small Craft
+(2)
+2
+Door(s)
+Bay 2:
+Cargo
+(1)
+10 Door(s)
+Bay 3:
+Small Craft
+(2)
+2 Door(s)
+Dropship Capacity: 2
+Grav Deck: 1
+Escape Pods: 4
+Life Boats: 4
+Crew: 43
+Armament
+32 Large Pulse Lasers
+16 Extended-Range Large Lasers
+32 Anti-Missile systems
+5 NAC/10s
+2 NAC/20s
+16 Naval Laser 35s
+1,000 tons of AMS ammunition
+200 tons of NAC/10 ammunition
+200 tons of NAC/20 ammunition
+Notes: Based on a Star League-era transport
+ship of the same, the modern Clan
+Carrack military transport first entered
+service a little more than 100 years
+ago. However, Comstar analysts have been
+unable to determine how many of the
+Carracks currently in service are
+upgraded Star League vessels and how
+many are new Clan-built ships.
+Carracks server with all Clans, but the
+mercent castes of Clans Diamond Shark
+and Nova Cat seem to possess the largest
+numbers of these vessels. These two
+Clans commonlyuse Carracks in their Deep
+Periphery and Occupation Zone trading
+operations, particularly in potentially
+troublesome areas such as the Hanseatic
+League. (Clan Ghost Bear's recent fleet
+movements also included that Clan's
+smallest fleet of Carracks, which
+implies that the Ghost Bear convoy was
+transporting cargo of considerable
+value. However, Comstar intelligence
+agents have been unable to determine the
+nature of the cargo.)
+Based on information gathered after the
+Wayside V operation, Comstar analysts
+have concluded that the Clan Carrack
+differs little from the original Star
+League design. Unlike most Clan
+re-designed and upgraded jump vessels,
+the Carrack is not equipped with a
+lithium-fusion battery or advanced
+armor. However, the Clan Carrack does
+feature hull-sealant technology.
+The Carrack's massive cargo hold
+occupies an area amid-ships. The cargo
+hold surrounds the vessel's compact K-F
+drive core and is flanked, in turn, by
+two small-craft bays. Most frequently,
+these bays house a pair or aerospace
+fighters and a pair of shuttlecraft, but
+the exact compisition of the small-craft
+complement appears to depend on each
+individual vessel's captain.
+History:

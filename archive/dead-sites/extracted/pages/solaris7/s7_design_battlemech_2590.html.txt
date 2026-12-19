@@ -1,0 +1,342 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2590
+WAYBACK CAPTURE: 20071013230555
+FILE: pages/solaris7/s7_design_battlemech_2590.html
+TITLE: Maverik MVR-1K
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2590
+FRIDAY, APRIL 09, 2004
+UPDATE: 1/4/2005
+125 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2590]
+|
+Maverik MVR-1K |
+Level: |
+Custom Level 2 / 3055 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+65 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JUNE 12, 3055 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 260 |
+7T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+4 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+3.5 |
+13 |
+Head |
+3 |
+9 |
+Center Torso |
+21 |
+28/11 |
+L/R Torso |
+15 |
+22/8 |
+L/R Arm |
+10 |
+20 |
+L/R Leg |
+15 |
+30 |
+|
+MVR-1K |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Small Laser |
+RA |
+1 |
+0.5 |
+1 |
+Small Laser |
+LA |
+1 |
+0.5 |
+1 |
+LRM-5 |
+RT |
+1 |
+2 |
+1 |
+SRM-6 |
+RT |
+2 |
+3 |
+1 |
+Large Laser |
+RT |
+2 |
+5 |
+2 |
+Jump Jets |
+RT |
+2 |
+2 |
+1 |
+LRM-5 |
+LT |
+1 |
+2 |
+1 |
+SRM-6 |
+LT |
+2 |
+3 |
+1 |
+Large Laser |
+LT |
+2 |
+5 |
+2 |
+Jump Jets |
+LT |
+2 |
+2 |
+1 |
+Ammo (LRM-5) 24 |
+CT |
+1 |
+1 |
+1 |
+Ammo (SRM-6) 15 |
+CT |
+1 |
+1 |
+1 |
+SRM-4 |
+RL |
+1 |
+2 |
+1 |
+Ammo (SRM-4) 25 |
+RL |
+1 |
+1 |
+1 |
+SRM-4 |
+LL |
+1 |
+2 |
+1 |
+Beagle Active Probe |
+RT |
+2 |
+1.5 |
+1 |
+Guardian ECM |
+LT |
+2 |
+1.5 |
+1 |
+Small Laser |
+H(R) |
+1 |
+0.5 |
+|
+Totals |
+|
+40 |
+35.5 |
+MVR-1H |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Small Laser |
+RA |
+1 |
+0.5 |
+1 |
+Small Laser |
+LA |
+1 |
+0.5 |
+1 |
+LRM-10 |
+RT |
+2 |
+5 |
+1 |
+Ammo (LRM-10) 12 |
+RT |
+1 |
+1 |
+1 |
+Large Laser |
+RT |
+2 |
+5 |
+1 |
+Beagle Active Probe |
+RT |
+2 |
+1.5 |
+1 |
+Jump Jets |
+RT |
+1 |
+1 |
+1 |
+SRM-4 |
+RT |
+1 |
+2 |
+1 |
+LRM-10 |
+LT |
+2 |
+5 |
+1 |
+Ammo (LRM-10) 12 |
+LT |
+1 |
+1 |
+1 |
+Large Laser |
+LT |
+2 |
+5 |
+1 |
+Guardian ECM |
+LT |
+2 |
+1.5 |
+1 |
+Jump Jets |
+LT |
+1 |
+1 |
+1 |
+SRM-4 |
+LT |
+1 |
+2 |
+1 |
+Ammo (SRM-4) 25 |
+CT |
+1 |
+1 |
+1 |
+Jump Jets |
+RL |
+1 |
+1 |
+1 |
+Jump Jets |
+LL |
+1 |
+1 |
+1 |
+Small Laser |
+H(R) |
+1 |
+0.5 |
+|
+Totals |
+|
+38 |
+35.5 |
+|
+Overview: |
+This 'Mech was being designed on Luthien at the same time as the much larger Mauler. Designed as a static defense unit, prototypes served well in defending the capital city durring the clan invasion. |
+Capabilities: |
+Designed from the start, to fill a defensive roll, the heavy reliance on ammunition was never considered a deffecit. For Long Range attack and defense, the Holly Long Range 5 Missile Racks and the Magna Mark III Heavy Lasers strike advancing units durring their approach. When the enemy is within 200 meters, however, the Maverik has a healthy assortment of SRM's to unleash on unwarey opponents. It's Chilton 460 Jump Jets give this design unequaled versatility for a 'Mech of this size, something it can put to good use in the tight confines of the city, or heavily forested/broken terrain. The electronic suites make this 'Mech a useful in the defense of supply convoys, where it can watch from the front for ambushes.
+The New -1H Model packs a stronger long-range punch, and its ammunition is better ballanced for a sustained fight. The only problem with this varient is that it is more prone to overheating than the origional MVR-1K Maverik, but as long as the pilot keeps an eye on his heat guage, he shouldn't have too much difficulty "keeping his cool". |
+Configuration / Variants: |
+The first Variant, is the MVR-1S which exchanges the Leg mounted SRM's for four-rack torpedo launchers. This Variant has seen limited service to the 348th Reserve Detachment of the Skye Militia. A second Varient has appeared recently to appease those who felt that the leg mounted weapons were too restricting. By removing the SRM 6 racks, and upgrading the LRM launchers to 10-racks, the SRM 4's have been able to be moved to the torsos. An additional ton of LRM ammunition has been added to make sure that the launchers are able to hold out, in a sustained fight. Two of the Jump Jets have been moved to the Legs, in order to make room for the additional ammo. |
+Battle History: |
+Only four prototypes were available when Clan Smoke Jaguar attacked Luthien. Although only one battered prototype survived the assault, the mecha served well, and the real-time battle footage helped the techs further refine the design. |
+Deployment: |
+The first two shipments of Maveriks have been placed in, and around the capital City on Luthien. Only four of the -1S Variant have been produced, and shipped to the 248th on Skye. The -1H Varient is being sold, in limited quantities, to an unknown, patron. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+4/13/2004 |
+|
+Pretty impresive design.
+Apart from its role as a militia 'Mech and the cost of XL engine, I would say that the LRM-5 are a bit too light for it. Why don't you exchange the SRM-4 and LRM-5 for LRM 10? This would give your 'Mech a bigger long range punch and solve the problems of having SRM in your legs. |
+Warhawk |
+0 |
+4/11/2004 |
+|
+Not that bad of a design, but one thing jumps out at me: its a militia 'Mech. The use of normal weaponry is standard on most militia designs, but the XL engine makes the 'Mech way too expensive for the normal militia unit.
+A nice conversion of the Female Battle Armor, but just not a militia design with the tech that you're using. |
+Lonely Coyote |
+0 |
+4/9/2004 |
+|
+Personally, I'm not an ammo person, myself. I have lost too many mecha because of ammo ANYWHERE on the 'Mech. This 'Mech was an experiment on the effective use of SRM's, along with the use of SRT's on water rich planets.
+(My origional incarnation was the -1S model and proved quite a surprise, but once the enemy knows to stay out of the water, the torpedoes become innefective.)
+This is the way the 'Mech has been built. If people don't want to use it, because of the ammo (or the location there of) then there are many other mecha to choose from.
+I appreciate the review. |
+Quetzalcoatl |
+0 |
+4/9/2004 |
+|
+Never put ammo in the CT, it's just a bad idea. How bout moving the LRM-5s into the torso and puttign the ammo in the left and right torsoes. Also, I'd reccomend moving the ammo and weapons out of the legs (they have horrible fields of fire and that ammo is a bad idea if your opponent gets a floating crit). Otherwise, it's got a nice mix of weaponry and a nice load of armor, decent mech. |
+|

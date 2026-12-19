@@ -1,0 +1,452 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5968
+WAYBACK CAPTURE: 20071013121836
+FILE: pages/solaris7/s7_design_battlemech_5968.html
+TITLE: Ouroboros I
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #5968
+FRIDAY, MARCH 31, 2006
+UPDATE: 4/3/2006
+218 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5968]
+|
+Ouroboros I |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Biped |
+Tonnage: |
+95 Tons |
+Designer: |
+truegrit |
+Armory: |
+ViMH Designs |
+|
+Faction Availability |
+|
+Clan Cloud Cobra |
+Clan |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MAY 11, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+Star Captain Tarquin Grey sipped his tea and gazed intently through the thick glass down to the factory floor. As he watched, technicians swarmed over the metal skin of the giant warmachine that stood before him. Disconnecting cables, closing hatches, the techs prepared the newly minted 'Mech for its final test run. Grey could not help but feel thanks for the path that brought him here. Was it only five years since he came into the Cloud Cobra fold as a cynical bondsman? As a warrior in Clan Fire Mandrill, he rose through the ranks with distinction, and he embraced the Crusader mindset, but as he grew older, he began to feel a nameless frustration in his life.
+Captured during the Mandrill raid on the Babylon Diet of 3062, his servitude to a foreign Clan initially compounded the confusion he felt about his convictions. Gradually, as he went through the necessary motions to regain his warrior status, he opened his ears and truly heard the words that surrounded him. The unifying philosophical and theological underpinnings of the Cobras worked like a salve on his beliefs, long-influenced by the fractious, political squabbling of the Mandrills. He delved into writings and speech transcripts, learning more about his adoptive culture. Seeing his conversion, the Cobras welcomed him into their fold, and the affirmation only spurred him on.
+Now, a Star Captain and, according to some, a possibility for an ecKhanship someday, he shares his learnings with others, always a proponent of the Cobras' all-embracing religion, always looking for new ways to educate his community. Not only that but the discovery of purpose in his life motivated him to spread his presence whereever it would be accepted. As a result, he found himself working as a consultant on the latest in-Clan 'Mech project, the Ouroboros . An assault-class vehicle, it had the brawn and technology to dominate a battlefield. And if all went well, he would pilot one as a member of the guard for the upcoming 3067 Diet, where he would also speak. Priest, teacher, warrior all rolled into one, Grey had found his place. This was his Way.
+Overview:
+Fashioned to show the continuing technological superiority of Clan Cloud Cobra, the timeline for the development of the Ouroboros coincided with the 3067 Babylon Diet held by the Cobras for a number of other religious representatives from across known space, Clan and Inner Sphere. Named after the self-devouring snake, the Ouroboros stands for unity and comprehensive knowledge, both hallmarks of Cobra thinking.
+Capabilities:
+A surprising feature in a front-line machine, the Ouroboros actually lacks an extra-light fusion engine. However, its movement profile still equals many of its peers, and the survivability of the design increases without out the vulnerable bulky shielding needed for the lighter engines. Knowing that the 'Mech lacked speed, the Clan scientists were thoughtful enough to layer a thick hide of ferro-fibrous over the giant frame. Even though assault-class machines draw a disproportionate amount of fire on the battlefield, the Ouroboros can shrug most of it off with ease.
+Living up to its name, the Ouroboros can strike effectively at any range. The extended range of its gauss cannon and large laser is made deadlier by the addition of the sophisticated Clan targeting computer. Capable of bringing down light 'Mechs with ease, the Ouroboros can also engage heavier 'Mechs at range with the help of its twin ATM launchers. Usually though, technicians load a mix of HE and normal ammunition for the missile launchers, leaving the long-distance fighting to the 'Mech's lasers and gauss. 3 tons of gauss slugs guarantee that Ouroboros still has a considerable punch by the time it has closed with its opponent.
+Deployment:
+The initial run of Ouroboros 'Mechs, with the exception of one or two held in reserve, have been moved into front-line units. Most notably, they will be included in the contingent sent to guard the hosts and guests of the 3067 Babylon Diet.
+Variants:
+No variants exist at this time.
+Type: Ouroboros |
+|
+|
+|
+|
+|
+|
+|
+|
+Technology Base: Clan   |
+|
+|
+|
+|
+|
+|
+|
+Movement Type: Biped   |
+|
+|
+|
+|
+|
+|
+|
+Tonnage: 95 |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+|
+|
+|
+Mass
+|
+|
+|
+|
+|
+Internal Structure: |
+|
+|
+|
+9.5
+|
+|
+|
+|
+|
+Engine: |
+|
+|
+285
+|
+|
+16.5
+|
+|
+|
+|
+|
+Walking MP:     |
+3
+|
+|
+|
+|
+|
+|
+|
+Running MP:     |
+5
+|
+|
+|
+|
+|
+|
+|
+Jumping MP:     |
+0
+|
+|
+|
+|
+|
+|
+|
+Heat Sinks: |
+|
+|
+16 [32]
+|
+|
+6
+|
+|
+|
+|
+|
+Gyro: |
+|
+|
+|
+|
+3
+|
+|
+|
+|
+|
+Cockpit: |
+|
+|
+|
+|
+3
+|
+|
+|
+|
+|
+Armor Factor: |
+|
+278
+|
+|
+14.5
+|
+|
+|
+|
+|
+|
+|
+|
+Internal Structure
+|
+Armor Value
+|
+|
+|
+|
+|
+|
+Head |
+|
+|
+3
+|
+9
+|
+|
+|
+|
+|
+|
+Center Torso     |
+30
+|
+40
+|
+|
+|
+|
+|
+|
+Center Torso (rear) |
+|
+|
+19
+|
+|
+|
+|
+|
+|
+R/L Torso |
+|
+|
+20
+|
+30/30
+|
+|
+|
+|
+|
+|
+R/L Torso (rear) |
+|
+|
+10/10
+|
+|
+|
+|
+|
+|
+R/L Arm |
+|
+|
+16
+|
+30/30
+|
+|
+|
+|
+|
+|
+R/L Leg |
+|
+|
+20
+|
+35/35
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Weapons and Ammo |
+|
+Location
+|
+|
+Tonnage
+|
+|
+Ammo
+|
+|
+Tonnage
+|
+Gauss Rifle     |
+LA
+|
+|
+12
+|
+|
+24
+|
+|
+3
+|
+Pulse Laser (Large) |
+|
+RA
+|
+|
+6
+|
+|
+|
+|
+|
+ATM 6 |
+|
+|
+LT
+|
+|
+3.5
+|
+|
+30
+|
+|
+3
+|
+ATM 6 |
+|
+|
+RT
+|
+|
+3.5
+|
+|
+|
+|
+|
+ER Laser (Large) |
+|
+RT
+|
+|
+4
+|
+|
+|
+|
+|
+ER Laser (Medium) |
+|
+RA
+|
+|
+1
+|
+|
+|
+|
+|
+ER Laser (Medium) |
+|
+CT
+|
+|
+1
+|
+|
+|
+|
+|
+ER Laser (Small) |
+|
+CT
+|
+|
+0.5
+|
+|
+|
+|
+|
+Targeting Computer |
+|
+LT
+|
+|
+5
+|
+|
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Warhawk |
+5 |
+4/1/2006 |
+|
+The fluff is good, the 'Mech looks about right to me. As Ice Hellion said, it does have impressive firepower that just gets nastier at close range.
+Nice work. |
+Ice Hellion |
+0 |
+4/1/2006 |
+4/1/2006 |
+Impressive firepower at all ranges.
+Apart from the lack of fluff and the problem of the TC, you are also a bit too heavy.
+A promising job, let us know when it is updated with fluff.
+* Update *
+A short but well in the spirit fluff. It is not usual to see something linked to the Cloud Cobras (but the Mandrills might not be the optimum choice because of their peculiar nature).
+Now that it is upgraded, it is a nice job (but the factions are still not right :P). |
+Ironraven |
+0 |
+3/31/2006 |
+4/4/2006 |
+No fluff, unusual TRO design (clumsy, but that is the formating), and the TC placement is illegal. Not a horrible concept, looking at the numbers, but it's a stat-pile, not a mech, not yet.
+One big thing- the Capellans were never invaded, so they wouldn't ahve been able to salvage clan tech. Why would they be fielding this? Better question is how?
+::update:: Oh, fixed. Shiny. Nasty, to. Should have good survivability with the regular engine, but the armour is a little light. But that is a trade off, it needs to be blooded to say for sure. Glad to see the change of factions, makes more sense to me, but IH is a better judge than I on the Clans. The only change I might have made was would be to pull the ERSL for a MPSL for anti-infantry work, but I have nightmares about guys with suction cups and satchel charges.
+As for thinking it was set for the Cobras, I've posted then checked and found the thing screwed up the faction a few times. Check it when you post, that is the only way to know. |
+Takaun |
+0 |
+3/31/2006 |
+|
+Besides the lack of fluff, one other things is very glaring in the discription. The targeting computer has to be in one section only, not in four. Otherwise, it's a very good mech.
+Try out one of the many free downloads to help you put your mechs together.
+|
+|

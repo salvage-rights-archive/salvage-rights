@@ -1,0 +1,96 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18924
+WAYBACK CAPTURE: 20140404012040
+FILE: pages/solaris7/s7_design_battlemech_18924.html
+TITLE: Thresher THS-3R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18924
+SATURDAY, FEBRUARY 08, 2014
+43 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18924 ]
+Thresher THS-3R
+Level: Custom Level 2 / 3067
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 70 Tons
+Designer: Quickdraw Crobat
+Armory: Drakefire Company Armory
+Thresher THS-3R
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3065 |
+Extinct By: | Never |
+Chassis: | Caudal I Endo-Steel |
+Power Plant: | Aptera 280 Light Fusion Engine |
+Cruising Speed: | 43.2 km/h |
+Maximum Speed: | 64.8 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Pinnacle Whelp Scale Standard Armor w/ CASE |
+Armament: |
+2 Drakefire Jonquil III ER Large Lasers |
+1 Drakefire Rummer Light Gauss Rifle |
+4 Drakefire Flame III Medium Lasers |
+1 Drakefire Nemesis Anti-Missile System |
+Manufacturer: | Drakefire Company |
+Primary Factory: | Stoop |
+Communications System: | Drakefire Walkeri Soundcrest |
+Targeting and Tracking System: | Northop Grumman Peregrine |
+QKD-CR0's Note: This 'mech's base variant (the 1R) is near-exactly the Thresher loadout I use on my Cataphract 1X in the Mechwarrior Online game. Some tweaks have been made to account for differences in system (like the heat load and engine rating restrictions) but it is in most respects the same machine.
+Overview
+It would be difficult to claim any sort of real improvement over the original 1R Thresher. While slow, the 'mech has always been alarmingly durable and plenty well-armed, with a penchant for surviving firefights that it perhaps should not have gotten into to begin with.
+The 3R Thresher does not aim to change that- instead, it is intended to provide an alternative to the original model of the machine. Some cues were taken from the failed design of the 2R Thresher, which used an extralight engine instead of endo-steel construction, but overall the result is a 'mech with a much different nature and purpose- the 3R Thresher is a fire-support beast, not at all the any-ranges combatant that the original machine is touted as.
+Capabilities
+The introduction of Light Fusion engines to the Inner Sphere provided an excellent increase in flexibility of 'mech design- machines where an extralight engine was too much of a risk but a standard engine weighed simply too much became possible. In the case of the Thresher, the Light Fusion engine is used alongside endo-steel construction to reduce the core weight of the 'mech even further, freeing up weight for weaponry that is heavier but more compact than that carried by the original 'mech.
+Each arm of the 3R Thresher carries an extended-range large laser, with the 'sink-wrapped emitter' design that has become a standing characteristic of Drakefire 'mechs.
+While the large lasers provide the mainstay of the 3R Thresher's loadout, it has replaced the LB-X autocannon with a light gauss rifle, substituting incredible range for the effectively improved accuracy of the autocannon. Together, the set of three long-range weapons is capable of knocking down nearly any 'mech, should the pilot connect properly with the whole salvo. Thirty-two slugs are provided to the rifle as well, ensuring that it does not run 'dry' at a critical moment.
+The same four medium lasers as in the original Thresher are provided for close-in work, and while the anti-missile system is also retained, it is moved to the same side as the gauss rifle, allowing the machine to be protected by only a single instance of CASE, rather than requiring an installation in each side of the torso.
+Deployment
+The 3R Thresher is considerably less common than the original Thresher, which has stood the test of time and repeated ammo bin explosions. It is, however, a successful enough design that House Kurita has invested in a few for some of its forces.
+Technology Base: | Inner Sphere | 70.00 tons |
+Chassis Config: | Biped | Cost: | 11,461,400 C-Bills |
+BV2: | 1,733 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 3.50 |
+Internal Locations: 1 CT, 2 LT, 3 LA, 4 RA, 2 LL, 2 RL |
+Engine: | 280 | Light Fusion Engine | 12.00 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 0 |
+Heat Sinks: | 15 (30) - Double (11 in engine) | 5.00 |
+Heat Sink Locations: 2 LT, 1 LA, 1 RA |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA    R: SH+UA+LA |
+Armor: | 216 points - Standard Armor | 13.50 |
+CASE Locations: 1 RT | 0.50 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 8 |
+Center Torso: | 22 | 32 |
+Center Torso (rear): | | 12 |
+R/L Torso: | 15 | 20 |
+R/L Torso (rear): | | 10 |
+R/L Arm: | 11 | 22 |
+R/L Leg: | 15 | 30 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+ER Large Laser | RA | 12 | 2 | 5.00 |
+ER Large Laser | LA | 12 | 2 | 5.00 |
+Anti-Missile System | RT | 1 | 1 | 0.50 |
+Light Gauss Rifle | RT | 1 | 5 | 12.00 |
+2 Medium Lasers | LT | 6 | 2 | 2.00 |
+Medium Laser | CT | 3 | 1 | 1.00 |
+Medium Laser | HD | 3 | 1 | 1.00 |
+@Anti-Missile System (12) | RT | -- | 1 | 1.00 |
+@Light Gauss Rifle (32) | RT | -- | 2 | 2.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 7 | Points: 17 |
+4 | 4 | 4 | 3 | 0 | 3 | 0 | Structure: 4 | |
+Special Abilities: AMS, CASE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+2/8/2014
+Ice Hellion
+why not keep the PPC/ER Large Laser combo of your previous Tresher? I know you don't have enough weight to do so but it was a nice touch.

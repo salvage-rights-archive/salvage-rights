@@ -1,0 +1,202 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=499
+WAYBACK CAPTURE: 20050825213426
+FILE: pages/solaris7/s7_design_battlemech_499.html
+TITLE: Bombardier BMB-11D
+
+Bombardier - BMB-11D : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #499
+MONDAY, NOVEMBER 08, 2004
+UPDATE: 11/8/2004
+42 DOWNLOADS
+Bombardier BMB-11D |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+65 Tons |
+Designer: |
+Cypher Himura |
+Armory: |
+Apharmd Industries |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Davion |
+Inner Sphere |
+|
+House Kurita |
+Inner Sphere |
+|
+House Magnusson |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE OCTOBER 23, 2750 |
+** FOR LOKI USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 260 |
+13.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+14  |
+4T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+6.5 |
+13 |
+Head |
+3 |
+9 |
+Center Torso |
+21 |
+29/10 |
+L/R Torso |
+15 |
+22/8 |
+L/R Arm |
+10 |
+20 |
+L/R Leg |
+15 |
+30 |
+|
+Standard |
+Battle Value: |
+1073 |
+|
+C-Bill Cost: |
+5,620,011 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LRM-15 |
+LT |
+3 |
+7 |
+2 |
+Ammo (LRM-15) 8 |
+LT |
+2 |
+2 |
+2 |
+Heat Sink |
+LT |
+2 |
+2 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+2 |
+Medium Laser |
+CT |
+2 |
+2 |
+1 |
+LRM-15 |
+RT |
+3 |
+7 |
+2 |
+Ammo (LRM-15) 8 |
+RT |
+2 |
+2 |
+2 |
+Heat Sink |
+RT |
+2 |
+2 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+|
+Totals |
+|
+18 |
+22 |
+|
+Overview: |
+Often regarded as a inferior missile support mech to the Archers and
+Catapults, the newest revision of the Bombardier by Apharmd Industries not
+only improves on the 10Ds inadequacies, the 11D should also once again prove
+to be a valuable addition to any lance. |
+Capabilities: |
+While much of components of the 10D was retained in the 11D, the primary
+modification was made in its weaponry. While the LRM 20 had a bigger missile
+capacity, its effectiveness is severely handicapped by the number of reloads
+it carried. The decision to downgrade to a LRM 15 rack was made on following
+reasons. Namely the choice of a smaller LRM launcer would free up tonnage for
+replacement weapons, ammo and armor. Also the minor reduction in launcher size
+would not significantly reduce the primary capability of the 11D.
+As such, 2 LRM 15s, well stocked with some 2 tons of ammo form the main
+capability of the 11D. With nearly thrice the original ammo load, the
+Bombardier enjoys a longer battlefield lifespan. With respect to the tonnage
+spared, the design crew was able to completely replace the SRM 4 and MG with 4
+medium lasers, 4 extra heat sinks and a extra half ton of armor. 4 medium
+lasers ensure that the Bombardier pilot will have something useful in a
+brawling match, where the LRMs would be ineffective, and the installation of
+extra heat sinks allow the pilot to fire all the lasers with impunity. All in
+all, the 11D is clearly a superior model to the 10D |
+Configuration / Variants: |
+None as of this point in time |
+Battle History: |
+None |
+Deployment: |
+Because the 11D has a slightly lower price tag, Apharmd Industries is clearly
+getting ready for a 1 for 1 exchange, where the newer 11D will be given in
+exchange for any 10D brought in. These old machines will be refurnished to
+the 11D configuration and traded off. So far response has been heartening. |
+|
+|
+|
+|
+|

@@ -1,0 +1,200 @@
+SOURCE: http://www.solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18805
+WAYBACK CAPTURE: 20140113082310
+FILE: pages/solaris7/s7_design_battlemech_18805.html
+TITLE: Omoi heishi OHI-H4
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18805
+SATURDAY, JANUARY 11, 2014
+46 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18805 ]
+Omoi heishi OHI-H4
+Level: Custom Level 1 / 2750
+Era [Rules]: Succession Wars [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 60 Tons
+Designer: Einherjar
+Armory: TRO: Infamous (Pirate 'Mechs)
+Omoi heishi SSW (Solaris Skunk Werks) File
+Omoi heishi OHI-H4
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3025 |
+Earliest Production Year: |
+2801 |
+Extinct By: |
+Never |
+Chassis: |
+Unknown Standard |
+Power Plant: |
+Unknown 300 Fusion Engine |
+Cruising Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Unknown Standard Armor |
+Armament: |
+1 Large Laser |
+2 Medium Lasers |
+2 SRM-4s |
+Manufacturer: |
+Unknown |
+Primary Factory: |
+Unknown |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+Overview
+Omoi heishi = heavy soldier
+Designed to bring the pain, up close and personal.
+Technology Base: |
+Inner Sphere |
+60.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+4,965,760 C-Bills |
+BV2: |
+1,262 |
+Tech Rating/Era Availability: |
+D/X-E-D |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+6.00 |
+Engine: |
+300 |
+Fusion Engine |
+19.00 |
+Walking MP: |
+5 |
+Running MP: |
+8 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+15 - Single (12 in engine) |
+5.00 |
+Heat Sink Locations: 1 HD, 1 LT, 1 RT |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+176 points - Standard Armor |
+11.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+20 |
+26 |
+Center Torso (rear): |
+|
+7 |
+R/L Torso: |
+14 |
+22 |
+R/L Torso (rear): |
+|
+6 |
+R/L Arm: |
+10 |
+17 |
+R/L Leg: |
+14 |
+22 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Large Laser |
+CT |
+8 |
+2 |
+5.00 |
+SRM-4 |
+RT |
+3 |
+1 |
+2.00 |
+Medium Laser |
+RT |
+3 |
+1 |
+1.00 |
+SRM-4 |
+LT |
+3 |
+1 |
+2.00 |
+Medium Laser |
+LT |
+3 |
+1 |
+1.00 |
+@SRM-4 (25) |
+RT |
+-- |
+1 |
+1.00 |
+@SRM-4 (Inferno) (25) |
+LT |
+-- |
+1 |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 6 |
+Points: 13 |
+5 |
+2 |
+2 |
+0 |
+0 |
+3 |
+0 |
+Structure: 5 |
+|
+Special Abilities: SRCH, ES, SEAL, SOA, SRM 1/1/0 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+1/12/2014
+Ice Hellion
+If you want to be close and personal, don't forget to add some Jump Jets and Machine Guns.
+Against 'Mechs, it could work and as this SRM/speed feeling that you find in lighter Kuritan designs.
+Design Updated on 1/11/2014 7:19:04 PM
+Design Updated on 1/11/2014 7:16:40 PM
+Design Updated on 1/11/2014 7:16:09 PM
+Design Updated on 1/11/2014 7:14:05 PM

@@ -1,0 +1,270 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=4461
+WAYBACK CAPTURE: 20071012030824
+FILE: pages/solaris7/s7_design_battlemech_4461.html
+TITLE: Tyr TR-275
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #4461
+TUESDAY, SEPTEMBER 06, 2005
+UPDATE: 9/8/2005
+256 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=4461]
+|
+Tyr TR-275 |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+Spartan |
+Armory: |
+Valhalla Battlemech Inc. |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Star League |
+Star League |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE APRIL 7, 2745 |
+** FOR MI2 USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Tyr TR-2 |
+Tech: |
+Inner Sphere / 2750 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+75 tons |
+Chassis: |
+Standard |
+Power Plant: |
+300 Vlar Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+2 ER PPCs
+9 Medium Lasers
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Tyr TR-2 |
+Mass: |
+75 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+114 pts Standard |
+0 |
+7.50 |
+Engine: |
+300 |
+6 |
+19.00 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+15 Double [30] |
+9 |
+5.00 |
+(Heat Sink Loc: 1 RA, 1 LT, 1 RT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+231 pts Standard |
+0 |
+14.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+23 |
+34 |
+|
+Center Torso (Rear): |
+|
+12 |
+|
+L/R Side Torso: |
+16 |
+24/24 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+12 |
+24/24 |
+|
+L/R Leg: |
+16 |
+32/32 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+3 |
+7.00 |
+1 Medium Laser |
+RA |
+3 |
+|
+1 |
+1.00 |
+1 ER PPC |
+LA |
+15 |
+|
+3 |
+7.00 |
+1 Medium Laser |
+LA |
+3 |
+|
+1 |
+1.00 |
+2 Medium Lasers |
+RT |
+6 |
+|
+2 |
+2.00 |
+2 Medium Lasers |
+LT |
+6 |
+|
+2 |
+2.00 |
+2 Medium Lasers |
+CT |
+6 |
+|
+2 |
+2.00 |
+1 Medium Laser |
+HD |
+3 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+57 |
+|
+55 |
+75.00 |
+Crits & Tons Left: |
+|
+|
+|
+23 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,458,500 C-Bills |
+Battle Value: |
+1,412 |
+Cost per BV: |
+5,282.22 |
+Weapon Value: |
+2,188 / 2,188 (Ratio = 1.55 / 1.55) |
+Damage Factors:     |
+SRDmg = 32; MRDmg = 15; LRDmg = 8 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 6/6 |
+|
+Damage PB/M/L: 4/4/1,    Overheat: 4 |
+|
+Class: MH,    Point Value: 14 |
+Created with HeavyMetal Pro
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Toodles |
+5 |
+7/22/2007 |
+|
+a really nasty laser boat. though no alpha strike you cacn snipe and defend yourself. a excellent mech that is to be feared. |
+Lancehead |
+0 |
+9/9/2005 |
+|
+Nasty all-energy heavy Mech. Enemy pilots should stay away from this one. |
+Spartan |
+0 |
+9/8/2005 |
+|
+I just realized I forgot to post fluff. I have it somewhere, but I'm having computer problems, so it could be awhile. Sorry about that! |
+Ice Hellion |
+0 |
+9/7/2005 |
+|
+It is just lacking something in the middle range but the firepower it can display is quite impressive (no alpha strike but salvo shot).
+Nice job. |
+Cypher Himura |
+5 |
+9/6/2005 |
+|
+Now this is just plain mean...But I goddamm like it ! |
+|

@@ -1,0 +1,187 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8294
+WAYBACK CAPTURE: 20071014043218
+FILE: pages/solaris7/s7_design_battlemech_8294.html
+TITLE: Makak MKD-1A
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8294
+SUNDAY, APRIL 15, 2007
+UPDATE: 4/15/2007
+72 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8294]
+|
+Makak MKD-1A |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MARCH 4, 3061 |
+** FOR MI2 USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 280 |
+8T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+8 MP |
+Run: |
+12 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+3.5 |
+7 |
+Head |
+3 |
+9 |
+Center Torso |
+11 |
+11/6 |
+L/R Torso |
+8 |
+11/5 |
+L/R Arm |
+6 |
+12 |
+L/R Leg |
+8 |
+15 |
+|
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LRM-5 |
+LT |
+1 |
+2 |
+1 |
+LRM-5 |
+RT |
+1 |
+2 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+1 |
+Small Laser |
+CT |
+1 |
+0.5 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Ammo (LRM-5) 24 |
+LT |
+1 |
+1 |
+1 |
+Ammo (LRM-5) 24 |
+RT |
+1 |
+1 |
+1 |
+Artemis IV |
+LT |
+1 |
+1 |
+1 |
+Artemis IV |
+RT |
+1 |
+1 |
+|
+Totals |
+|
+10 |
+10.5 |
+Overview: |
+The Makak is a field based sniper mech able to also defend itself incase of close range combat situations as well. The makak is a mech based off theclan jade falcons baboon mech wielding 3 lrm 5's but is ammo dependant but is fast and has a low profile. after a encounter with a baboon we built a prototype of the Makak that wields 2 lrms that have artemis IV making them more accurate than just salvos of missles. although the lack of a C3 slave unit hinders the Makak it was made in place of more protection if ammo runs out making the makak a little less efficient as a ammo based sniper but has protection incase of ammo shortages and for close in protection. even not as efficient without the C3 slave it has its uses as a attack mech and a light sniper. |
+Capabilities: |
+it has twin lrm 5 with artemis IV maknig the Lrms mroe accurate allowing more accurate firepower making fit for a role that requires long range firepower and has close in firepower not enough to defend itself but is good enough for exterminating battle armor. the Makak also is relativley fast almost to the point of the White Shark. it also is a useful recon mech that can take a hit in the back but lack jump jets hindering the role. |
+Configuration / Variants: |
+only one variant exists. but there is a rumor that there is a variant that has 2 srm 6's in place of the 2 lrms. but a design is in testing that has 3 srms 4's making it a good brawler. |
+Battle History: |
+they are constantly deployed as first on recons and light snipers occasionally with mechs such as the shrike or the white shark. they are also seem occasionally as guards that assault from distances. |
+Deployment: |
+only found in the draconis combine though they are rarely seen in the free worlds league. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+4/22/2007 |
+|
+An Inner Sphere Baboon? A good idea.
+However, on such small racks, Artemis IV are not that efficient and their tonnage would be better used by giving one more LRM to the Makak. |
+Warhawk |
+0 |
+4/16/2007 |
+|
+Nice light fire-support `Mech. I could see it getting a bit better if you drop the Artemis and add in another missile rack. It would give you comparable firepower to the Baboon (nice image play here) and it would allow you to keep at range since Artemis is really a waste with the LRM-5. Volume of fire would be better than the minimal accuracy you would get. |
+Prince of Darkness |
+4 |
+4/16/2007 |
+|
+Hmmm...nice harasser. Would benifit from a run through a spell-checker, but I guess I am not one to talk :(.
+With all that armor, it will fire for a long while, and Artemis IV FCS, it will be one hell of a problem if ignored. If I were you, though, I'd lower the engine- it does not need to go that fast. You may also want to think about Jump jets for finding better firing positions. You also do not need DHS.
+Nice though. |
+|

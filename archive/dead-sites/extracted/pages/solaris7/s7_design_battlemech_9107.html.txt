@@ -1,0 +1,234 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9107
+WAYBACK CAPTURE: 20071011032936
+FILE: pages/solaris7/s7_design_battlemech_9107.html
+TITLE: Vindicator IIC
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9107
+FRIDAY, OCTOBER 05, 2007
+UPDATE: 10/5/2007
+42 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9107]
+|
+Vindicator IIC |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Biped |
+Tonnage: |
+45 Tons |
+Designer: |
+Ironraven |
+Armory: |
+Miscellanious UnJunk |
+BMC (BattleMech Designer) File |
+Faction Availability |
+|
+Clan Ghost Bear |
+Clan |
+Tags |
+Refit |
+mystery |
+|
+BATTLEROM IMAGE NOVEMBER 24, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Vindicator IIC
+Mass: 45 tons
+Chassis: Ceresplex IV or copy
+Power Plant: GM 225
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: Unknown
+Jump Capacity: 120 meters
+Armor: standard
+Armament:
+Unknown
+Manufacturer(s):
+Ceres Metals Industries
+Communications System: Unknown
+Targeting & Tracking System: Unkown
+Overview:
+This machine is a mystery.
+While only one machine has been confirmed, rumors of several of these machines have swirled out of the remaining anti-Clan movements trapped in the Ghost Bear Dominion. Clearly armed with Clan technology, this is just as clearly the Capellan compromise, a Vindicator. It is unknown if this is one mech, seen on several worlds, that is a retrofitted captured machine, or if it is a newly produced one. If the former, it is an oddity due to the the lack of Vindicators found outside of the Capellan Confederation, although it possible that it was captured by FedCom forces during the Fourth War and had percolated to the Lyran Clan front. If a new production machine, the question is much simpler- why?
+It is possible that the Ghost Bears have suffered more damage to it's forces than current information indicates, and in their haste to rebuild they have settled on a general purpose mech. Even if that is the case, why the Vindicator? There are better designs. And how? It is widely belived that the Capellans may be preparing to replace the Vindicator with a more advanced machine, or possibly just an update version with an endosteel chassis. If those rumors prove true, then the CeresMetals own tooling would be surplus- was it sold? If so, to who- a dealer who resold it to a front organized by the Bears, to a dealer who sold openly to the Bears, to Diamond Shark, or even directly to Clan Ghost Bear? In the latter two cases, neighboring intelligence agencies are undoubtedly in a sweat trying to figure out how and how much the Confederation was paid. Or did the Ghost Bears duplicate the relatively simple and quick to produce design on their own based on the intelligence that Wolf's Dragoons had provided to the Clans? That all assumes that it is a new production mech, rather than a captured and rebuilt machine.
+And that can not be ruled out. Seismic sensors indicate that the mech is certainly a forty five ton machine, and the maximum distance on the jump jets that has been observed is in keeping with the origional's movement profile. It is 25% faster, but that could be relatively easily explained as a machine that was captured. Except that this performance requires a 225-class engine, which while not a part used by the Clan inventory could have been easily enough procured from a captured machine. But even then it is still an odd engine for Kurita, Lyrian or Magnusson mechs prior 3055, even considering the use of Davion-produced machines by the Lyran side of the FedCom and ComStar's sale of second-line machines to the Combine and the Republic after the Fourth War. Other than the engine, there are no real mysteries to the mech. The armour is a standard alloy, while the weapons are pure Clan. An extended range particle cannon rides in the right arm, still shrouded in a Laio-style cooling jacket, giving a heavy punch at long range. It is backed up by an extended range medium laser in the head, a relatively simple upgrade from the CeresArms model. The left arm's upgrade is a little more radical, using a medium pulse laser that combines decent range and damage with excellent anti-infantry and anti-battle armour potential due to it's spread. Oddly enough, the Ghost Bears have continued to mount an LRM-5, undoubtedly for indirect fire.
+This machine was observed during a raids on a number of Draconis worlds, were it performed well, but these are the only confirmed sightings. While these worlds were visited by separate Glaxies, there was enough time between the raids to allow the mech to have been transfered between the units between each sighting. Rumors of at least one machine that is otherwise identical, but carrying a large pulse laser rather than the particle cannon, started to appear shortly after this raid. A poor image showing not this model, but one armed with a pentagonal array of extended range medium lasers, was smuggled out to Draconis intelligence, but it has numerous consistency issues which make its authenticity questionable. Some analysts have gone so far as to wonder if maybe this is a new OmniMech, or at least a semi-Omni with only the right arm being modular (something similiar to the Victor IIC that has been seen only occasionally and with a wide variety of weapons fits), while others have dismissed the rumors and the bad image as nothing more than the Ghost Bear's intelligence system playing mind games built around a single retrofitted machine. Or some combination of all these possibilities.
+The very best, this is one machine has created concerns far greater than it deserves; but it is also possible less than it deserves- if the Capellans received plans and/or chemical processes for certain pieces of Clan technology it could alter the balance of power when combined with their recent alliance with resurgent Periphery states. Just as disturbing is possibility that every raw material and industry in this machine could be found in the Dominion. Particularly when combined with the Capellans historically being able to turn these out at a rate of over thirty per year even when a great many components had to be hand machined due to the lack of advanced industrial equipment; if these are being built, the Ghost Bear's industrial automation was almost fully evacuated from the Clan homeworlds. They could be preparing a radical expansion of their touman, or possibly sales to parties unknown.
+Type: Vindicator IIC
+Technology Base: Clan 3025
+Tonnage: 45
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+Mass |
+Internal Structure: |
+|
+|
+|
+4.5 |
+Engine: |
+225 |
+|
+|
+10.0 |
+|
+Walking MP: |
+5 |
+|
+Running MP: |
+8 |
+|
+Jumping MP: |
+4 |
+Heat Sinks: |
+12 [24] |
+|
+|
+2.0 |
+Gyro: |
+|
+|
+|
+3.0 |
+Cockpit: |
+|
+|
+|
+3.0 |
+Armor Factor: |
+152 |
+|
+|
+9.5 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+14 |
+18 |
+|
+Center Torso (Rear): |
+|
+9 |
+|
+R/L Torso: |
+11 |
+16 |
+|
+R/L Torso (Rear): |
+|
+6 |
+|
+R/L Arm: |
+7 |
+14 |
+|
+R/L Leg: |
+11 |
+22 |
+BV : 1740 Cost : 4252270
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+ER PPC |
+|
+RA |
+2 |
+15 |
+6.0 |
+ER Medium Laser |
+|
+H |
+1 |
+5 |
+1.0 |
+Medium Pulse Laser |
+|
+LA |
+1 |
+4 |
+2.0 |
+LRM-5 |
+|
+LT |
+1 |
+2 |
+1.0 |
+@LRM-5 (24) |
+|
+LT |
+1 |
+0 |
+1.0 |
+2 Jump Jet(s) |
+|
+RL |
+2 |
+0 |
+1.0 |
+2 Jump Jet(s) |
+|
+LL |
+2 |
+0 |
+1.0 |
+Double Heat Sink |
+|
+RA |
+2 |
+0 |
+0 |
+2 Double Heat Sinks |
+|
+RT |
+4 |
+0 |
+0 |
+I loathe analytical projects when I don't have enough information to make solid conclusion. One possibility missed is that the Diamond Sharks could be making and selling these things.
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Doc |
+3 |
+10/7/2007 |
+|
+Its a rather average design stats wise, but then most IICs are. Not much can be done about that. Fluff is interesting, and as an exercise in "Take a iconic mech from the opposite side of the Clan OZs, make it a IIC, and then try to justify it" its pretty sound. My personal opinion though is that it seems just like a easy-out to make a IIC 'Mech. I also find it a bit much about how its appearing on raids. Perhaps raids by the Combine, but I would see this more like something that would stay behind, while the "real" 'Mechs carry out their raids. I just feel like there are better and more plausible candidates for a IIC 'Mech. Well written fluff though. |
+LostInSpace |
+0 |
+10/7/2007 |
+|
+I really enjoyed your fluff, excellent writing, great work!
+Unfortunately, this mech really doesn't do it for me. Then again, I've never really liked the Vindicator, so it's probably a case of bad predisposition. |
+Ice Hellion |
+0 |
+10/6/2007 |
+|
+Interesting thoughts for a clean IIC upgrade.
+I might have gone for an ER PPC, a LRM 10, one ER Medium Laser and 5 Jump Jets. Such a variant would pack a little more punch at long range and less at close one.
+I guess it would depend on the preferences of the Mechwarrior inside it.
+Nice job. |
+|

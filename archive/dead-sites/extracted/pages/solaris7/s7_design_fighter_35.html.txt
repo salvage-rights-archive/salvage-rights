@@ -1,0 +1,103 @@
+SOURCE: http://www.solaris7.com:80/TRO/Aerospace/FighterInfo.asp?ID=35
+WAYBACK CAPTURE: 20050915150431
+FILE: pages/solaris7/s7_design_fighter_35.html
+TITLE: Falcon F-16A/C/D 1
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #35
+TUESDAY, APRIL 20, 2004
+127 DOWNLOADS
+Falcon F-16A/C/D 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Aerospace |
+Tonnage: |
+45 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Falcon F-16A/C/D HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JULY 15, 3067 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Falcon F-16A/C/D
+Tech: Inner Sphere / 3067
+Vessel Type: Aerospace Fighter
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 45 tons
+Power Plant: 180 Fusion
+Safe Thrust: 6
+Maximum Thrust: 9
+Armor Type: Standard
+Armament:
+1 Large Pulse Laser
+2 Streak SRM 6
+2 Medium Pulse Laser
+1 Small Pulse Laser
+------------------------------------------------------------------------------
+==Overview:==
+The F-16 A/C/D is a high performance fighter designed for dog fighting and
+attack missions.
+==Capabilities:==
+Designed for carrier use she is a medium fighter with heavy firepower. Her
+Streak SRM-6's give her heavy close range stopping power while the lasers
+provide a good way to finsih off a target. To protect her rear she has a small
+pulse laser that can make you think twice about attacking her butt.
+==Battle History:==
+The 124th squadron used her 12 F-16A's to escort bombers and to perform cap
+missions for the 9th division.
+==Deployment==
+360 have been built. Its fast becoming the standard medium fighter.
+------------------------------------------------------------------------------
+Class/Model/Name: Falcon F-16A/C/D
+Mass: 45 tons
+Equipment: Mass
+Power Plant: 180 Fusion 7.00
+Thrust: Safe Thrust: 6
+Maximum Thrust: 9
+Structural Integrity: 6 .00
+Total Heat Sinks: 11 Double 1.00
+Fuel: 4.00
+Cockpit & Attitude Thrusters: 3.00
+Armor Type: Standard (112 total armor pts) 7.00
+Standard Scale Armor Pts
+Location: L / R
+Nose: 37
+Left/Right Wings: 28/28
+Aft: 19
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+1 Large Pulse Laser Nose 9 9 -- -- 10 7.00
+1 Streak SRM 6 RW 12 -- -- -- 4 4.50
+1 Streak SRM 6 LW 12 -- -- -- 4 4.50
+Ammo (Streak 6) 30 --- 2.00
+1 Medium Pulse Laser RW 6 -- -- -- 4 2.00
+1 Medium Pulse Laser LW 6 -- -- -- 4 2.00
+1 Small Pulse Laser Aft 3 -- -- -- 2 1.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 28 45.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 2,583,831 C-Bills
+Battle Value: 906
+Cost per BV: 2,851.91
+Weapon Value: 1,276 (Ratio = 1.41)
+Damage Factors: SRV = 36; MRV = 6; LRV = 0; ERV = 0
+BattleForce2: MP: 6, Armor/Structure: 3 / 0
+Damage PB/M/L: 5/1/-, Overheat: 0
+Class: FL; Point Value: 9
+|
+|
+|
+|
+|

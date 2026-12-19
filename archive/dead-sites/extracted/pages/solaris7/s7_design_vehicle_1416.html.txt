@@ -1,0 +1,125 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=1416
+WAYBACK CAPTURE: 20080531182648
+FILE: pages/solaris7/s7_design_vehicle_1416.html
+TITLE: Zephyr ZY-1R
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1416
+FRIDAY, MAY 30, 2008
+14 DOWNLOADS
+Zephyr ZY-1R |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere Hover |
+Tonnage: |
+40 Tons |
+Designer: |
+Teufelhund |
+Armory: |
+Combined Armaments Manufacturing Inc. |
+Zephyr HMV (Heavy Metal Vee) File |
+Faction Availability |
+|
+ComStar |
+Inner Sphere |
+|
+New Star League |
+Inner Sphere |
+|
+Word of Blake |
+Inner Sphere |
+|
+BATTLEROM IMAGE JANUARY 31, 3049 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+VALIDATED
+Type/Model: Zephyr ZY-1R(CRR)
+Tech: Inner Sphere / 2750
+Config: Hovercraft
+Rules: Level 2, Standard design
+Mass: 40 tons
+Power Plant: 185 Various Fusion
+Cruise Speed: 97.2 km/h
+Maximum Speed: 151.2 km/h
+Armor Type: CAM Inc. Series-1 Ferro-Plate Ferro-Fibrous
+Armament:
+3 Blankenburg Technologies Medium Lasers
+1 Apple Churchill 442x TAG TAG
+1 Valiant Pilum SRM 6 w/ Artemis IV
+1 Apple Churchill Guardian Guardian ECM
+Manufacturer: Combined Armaments Manufacturing Inc.
+Location: Portland/Periphery
+Communications System: ComStar Rover w/Guardian ECM
+Targeting & Tracking System: ComStar Test-2 w/TAG
+------------------------------------------------------------------------------
+==Overview:==
+11 February, 3049: CAM Inc. introduces their second AFV upgrade for use
+with both the ComGuards and the Portland Security Forces, the 40-ton Zephyr
+ZY-1R. The original Zephyr was introduced in 2620, and like the Chaparral
+found itself in the hand's of ComStar's ComGuard's after the fall of the
+old-Star League and the disappearance of the Star League Defense Forces.
+Once again ComStar turned to CAM Inc. in an attempt to see if the vehicle
+could be made more survivable in combat, especially in regards to crew safety.
+CAM Inc. set to work with the end result being the Zephyr ZY-1R.
+==Capabilities:==
+Though officialy listed on ComGuard and PSF TO&E's as a heavy hover-tank
+the Zephyr ZY-1R is actually listed as a 'screening' vehicle on individual
+unit rosters within both commands. ComGuard and PSF commander's alike quickly
+recognize the vehicle's forte as that of a high speed, very maneuverable
+jamming unit, able to screen their unit's 'electronically' with it's powerful
+Guardian ECM suite.
+Offensively and defensively the Zephyr ZY-1R's main strength is it's
+speed and maneuverability, not firepower though the three Blankenburg
+Technologies medium lasers and one, Artemis IV FCS assisted, 70mm Valiant
+Pilum SRM-6 can prove particularly devastating to opponents out to ranges of
+360 meters at extreme engagement range though a range of 270 meters is the
+best maximum range for optimum performance.
+==Deployment==
+Pre-3052: ComGuards, Portland Security Forces
+Post-3052: ComGuards, Portland Security Forces, WoB, merecenary commands,
+some Inner-Sphere House units
+--------------------------------------------------------
+Type/Model: Zephyr ZY-1R(CRR)
+Mass: 40 tons
+Equipment: Items Mass
+Int. Struct.: 20 pts Standard 0 4.00
+Engine: 185 Fusion 0 7.50
+Shielding & Transmission Equipment: 0 4.00
+Cruise MP: 9
+Flank MP: 14
+Heat Sinks: 10 Single 0 .00
+Cockpit & Controls: 0 2.00
+Crew: 3 Members 0 .00
+Lift Equipment: 0 4.00
+Turret Equipment: 0 .50
+Armor Factor: 125 pts Ferro-Fibrous 2 7.00
+Internal Armor
+Structure Value
+Front: 4 29
+Left / Right Sides: 4 24/24
+Rear: 4 19
+Turret: 4 29
+Weapons and Equipment Loc Heat Ammo Items Mass
+--------------------------------------------------------
+3 Medium Lasers Turret 9 3 3.00
+1 TAG Turret 0 1 1.00
+1 SRM 6 w/ Artemis IV Front 0 15 2 5.00
+1 Guardian ECM Body 0 1 1.50
+1 C.A.S.E. Equipment Body 1 .50
+--------------------------------------------------------
+TOTALS: 9 10 40.00
+Items & Tons Left: 3 .00
+Calculated Factors:
+Total Cost: 2,573,700 C-Bills
+Battle Value 2: 905 (old BV = 631)
+Cost per BV: 2,843.87
+Weapon Value: 512 / 484 (Ratio = .57 / .53)
+Damage Factors: SRDmg = 19; MRDmg = 3; LRDmg = 0
+BattleForce2: MP: 9H, Armor/Structure: 0 / 5
+Damage PB/M/L: 3/3/-, Overheat: 0
+Class: GM; Point Value: 9
+Specials: ecm, tag
+|
+|
+|

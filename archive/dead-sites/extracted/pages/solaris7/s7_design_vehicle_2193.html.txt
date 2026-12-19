@@ -1,0 +1,190 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Vehicle&ID=2193
+WAYBACK CAPTURE: 20140404001833
+FILE: pages/solaris7/s7_design_vehicle_2193.html
+TITLE: S-Series Hovertank
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #2193
+SATURDAY, FEBRUARY 08, 2014
+57 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=2193 ]
+S-Series Hovertank
+Level: Custom Level 2 / 3067
+Technology: Inner Sphere  Hover
+Tonnage: 50 Tons
+Designer: JoeBlak
+Armory: Blaksmythe Industries
+Faction Availability
+S-Series Hovertank
+Mass: 50 tons
+Tech Base: Inner Sphere
+Motive Type: Hovercraft OmniVehicle
+Rules Level: Tournament Legal
+Era: Clan Invasion
+Tech Rating/Era Availability: E/X-X-E-A
+Production Year: 3070
+Cost: 9,914,583 C-Bills
+Battle Value: 481
+Power Plant:  265 Fusion XL Engine
+Cruise Speed: 108.0 km/h
+Flanking Speed: 162.0 km/h
+Armor:  Heavy Ferro-Fibrous
+Armament:
+17.0 tons of pod space.
+Manufacturer:
+Primary Factory:
+Communications System:
+Targeting and Tracking System:
+Overview:
+The S-Series Hovertank is the brainchild of one Angus MacLeod, a technician and
+engineer with the 12th Star Guards. Seeing how many different hovercraft that
+were in use by the unit, he decided that one design that could be used for
+multiple different missions with but a change of equipment. Seeing the
+proliferation of Saladin, Saracen and Scimitar of hovercraft he based his
+design on them, though he upped the tonnage by 15 tons and also made it faster
+than any of the original designs. All this came at a price though, as it now
+uses an 265 XL Engine, increasing the cost of the design, but giving it a top
+speed of 162 kph. The naming convention used for the S-Series also followed a
+different plan than normal, using the names for the designs they are based off
+of. Utilizing 8 tons of Heavy Ferro-Fibrous armor give it tremendous armor
+ptotection for the tonnage devoted. It has a devoted turret capable of holding
+up to 15 tons of armament.
+The Saladin variant is a straight forward upgrade of the original Saladin,
+using a LB 20-X Autocannon with 3 tons of ammunition.
+The Saracen variant carries  an Artemis equipped LRM 15 and a Streak SRM 6. For
+added defense it carries an Guardian ECM device.
+The Scimitar variant carries an Ultra AC/5 and dual Streak SRM 2 launchers. For
+close in support, it has dual Small Pulse Lasers to fend off infantry,
+unsurprisingly this variant is not very common at all.
+The Pegasus variant is a jack of all trades, capable of scouting like nearly no
+other craft. It carries dual Streak SRM 4 launchers, dual ER Medium Lasers and
+a LRM 5 for armament. It's electronics suite is even more impressive as it has
+an Beagle Active Probe for finding hidden enemies, an GUardian ECM Device to
+help keep it hidden and disrupt C3 communications, and TAG for spotting for
+lancemates. It is truly a jack of all trades and master of none.
+Capabilities:
+The Saladin is the main version used, as it packs a LB-20 X AC and coupled with
+it's speed it a fearsome foe, able to close with many foes and hit it hard and
+within the optimal range for it's main gun. The Saracen variant duplicates
+parent design extremely well, adding Aretmis IV to the LRM system, upping it to
+15 tubes and making the SRM 6 a Streak system, and a Guardian ECM system for
+disrupting enemy formations. The Scimitar version has an Ultra AC/5, dual
+Streak SRM2 launchers and a Small Pulse Laser.  The Pegasus variant is a scouts
+dream, carrying an electronics suite tthat rivals any recon mech, it carries
+dual Streak SRM4's, dual ER Medium Lasers and a LRM 5. The Regulator version is
+a deadly stand off opponent, capable of harrassing and killing foes much bigger
+than it, though it only carries 2 tons of ammo for it's Gauss Rifle. The last
+version detailed, the Maxim, is an extremely effective infantry transport,
+capable of moving 2 squads of Medium Battle Armor into a battlefield and it can
+defend itself rather well with dual ER Medium Lasers, dual SRM4 launchers and a
+TAG system for calling in Artillery support.
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard                      25 points                5.00
+Engine:             XL Fusion Engine             265                      10.50
+Cruise MP:  10
+Flank MP:   15
+Heat Sinks:         Single Heat Sink             10                        0.00
+Control Equipment:                                                         2.50
+Lift Equipment:                                                            5.00
+Turret:                                                                    1.50
+Armor:              Heavy Ferro-Fibrous          AV - 158                  8.00
+Armor
+Factor
+Front     39
+Left/Right   31/31
+Turret     32
+Rear     25
+================================================================================
+Equipment                                 Location    Heat     Spaces     Mass
+--------------------------------------------------------------------------------
+CASE                                         BD        -         1         0.50
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      5    Points: 5
+10h        0       0       0       0      2     0   Structure:  3
+Special Abilities: OMNI, ENE, TUR()
+================================================================================
+Loadout Name: Saladin                                        Cost: 11,414,583
+Tech Rating/Era Availability: E/X-X-E-A                       BV2: 1,233
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Equipment                                 Location    Heat     Spaces     Mass
+--------------------------------------------------------------------------------
+LB 20-X AC                                   T         6         1        14.00
+CASE                                         BD        -         1         0.50
+@LB 20-X (Cluster) (10)                      BD        -         0         2.00
+@LB 20-X (Slug) (5)                          BD        -         0         1.00
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      5    Points: 12
+10h        2       2       0       0      2     0   Structure:  3
+Special Abilities: OMNI, CASE, TUR(2/2/0, FLK 1/1/0), FLK 1/1/0
+================================================================================
+Loadout Name: Saracen                                        Cost: 11,402,083
+Tech Rating/Era Availability: E/X-X-E-A                       BV2: 1,225
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Equipment                                 Location    Heat     Spaces     Mass
+--------------------------------------------------------------------------------
+LRM-15                                       T         5         1         7.00
+Artemis IV FCS                           T         -         0         1.00
+Streak SRM-6                                 T         4         1         4.50
+CASE                                         BD        -         1         0.50
+Guardian ECM Suite                           BD        0         1         1.50
+@LRM-15 (Artemis) (16)                       BD        -         0         2.00
+@Streak SRM-6 (15)                           BD        -         0         1.00
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      5    Points: 12
+10h        2       3       2       0      2     0   Structure:  3
+Special Abilities: OMNI, CASE, ECM, TUR(2/3/2, IF 1/1/1), IF 1
+================================================================================
+Loadout Name: Scimitar                                       Cost: 10,569,583
+Tech Rating/Era Availability: E/X-X-E-A                       BV2: 1,006
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Equipment                                 Location    Heat     Spaces     Mass
+--------------------------------------------------------------------------------
+Ultra AC/5                                   T         1         1         9.00
+2 Streak SRM-2s                              T         4         2         3.00
+2 Small Pulse Lasers                         T         4         2         2.00
+CASE                                         BD        -         1         0.50
+@Ultra AC/5 (40)                             BD        -         0         2.00
+@Streak SRM-2 (50)                           BD        -         0         1.00
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      5    Points: 10
+10h        3       2       1       0      2     0   Structure:  3
+Special Abilities: OMNI, CASE, TUR(3/2/1)
+================================================================================
+Loadout Name: Pegasus                                        Cost: 11,964,583
+Tech Rating/Era Availability: E/X-X-E-A                       BV2: 1,257
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Equipment                                 Location    Heat     Spaces     Mass
+--------------------------------------------------------------------------------
+2 Streak SRM-4s                              T         6         2         6.00
+2 ER Medium Lasers                           T         10        2         2.00
+LRM-5                                        T         2         1         2.00
+TAG                                          T         0         1         1.00
+CASE                                         BD        -         1         0.50
+Beagle Active Probe                          BD        0         1         1.50
+Guardian ECM Suite                           BD        0         1         1.50
+@LRM-5 (24)                                  BD        -         0         1.00
+@Streak SRM-4 (50)                           BD        -         0         2.00
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      5    Points: 13
+10h        3       3       1       0      2     0   Structure:  3
+Special Abilities: OMNI, TAG, CASE, PRB, RCN, ECM, TUR(3/3/1)
+================================================================================
+Loadout Name: Regulator                                      Cost: 10,664,583
+Tech Rating/Era Availability: E/X-X-E-A                       BV2: 1,401
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Equipment                                 Location    Heat     Spaces     Mass
+--------------------------------------------------------------------------------
+Gauss Rifle                                  T         1         1        15.00
+CASE                                         BD        -         1         0.50
+@Gauss Rifle (16)                            BD        -         0         2.00
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      5    Points: 14
+10h        2       2       2       0      2     0   Structure:  3
+Special Abilities: OMNI, CASE, TUR(2/2/2)
+================================================================================

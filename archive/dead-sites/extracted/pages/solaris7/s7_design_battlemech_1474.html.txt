@@ -1,0 +1,281 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1474
+WAYBACK CAPTURE: 20050923062456
+FILE: pages/solaris7/s7_design_battlemech_1474.html
+TITLE: Reaver RVR-1L
+
+Reaver - RVR-1L : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1474
+MONDAY, AUGUST 02, 2004
+UPDATE: 12/11/2004
+110 DOWNLOADS
+Reaver RVR-1L |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Liao |
+Inner Sphere |
+|
+BATTLEROM IMAGE AUGUST 17, 3028 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+4 MP |
+Standard Heat Sinks: |
+15  |
+5T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+7.5 |
+13.5 |
+Head |
+3 |
+9 |
+Center Torso |
+23 |
+33/10 |
+L/R Torso |
+16 |
+23/6 |
+L/R Arm |
+12 |
+24 |
+L/R Leg |
+16 |
+29 |
+|
+Standard |
+Battle Value: |
+1311 |
+|
+C-Bill Cost: |
+7,082,250 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+LRM-15 |
+LT |
+3 |
+7 |
+2 |
+Ammo (LRM-15) 8 |
+LT |
+2 |
+2 |
+3 |
+Heat Sink |
+LT |
+3 |
+3 |
+2 |
+Medium Laser |
+CT |
+2 |
+2 |
+1 |
+PPC |
+RT |
+3 |
+7 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+2 |
+Jump Jets |
+LL |
+2 |
+2 |
+2 |
+Jump Jets |
+RL |
+2 |
+2 |
+|
+Totals |
+|
+19 |
+24 |
+3N |
+Battle Value: |
+1226 |
+|
+C-Bill Cost: |
+6,723,500 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+1 |
+Autocannon/10 |
+RT |
+7 |
+12 |
+2 |
+Ammo (Autocannon/10) 10 |
+RT |
+2 |
+2 |
+2 |
+Heat Sink |
+RT |
+2 |
+2 |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+2 |
+Jump Jets |
+LL |
+2 |
+2 |
+2 |
+Jump Jets |
+RL |
+2 |
+2 |
+|
+Totals |
+|
+19 |
+25 |
+|
+Overview: |
+Created in 3028, the Reaver was a Liao attempt at combining the medium-range firepower
+of the Cataphract with the mobility of the Grasshopper and Guillotine, while retaining
+the sturdiness of these designs - necessitating the total tonnage to be brought up with
+5 tons.
+The initial design seemed like a mix between the CTF-1X and the Catapult. Making use
+of a PPC and an LRM rack, it brings two different but effective support weapons to the
+battlefield. It is, however, a somewhat hot duo and five heatsinks were added to cope
+with their excess heat.
+As both weapons are severely hampered at close range, the LRM-rack was downsized
+from the projected 20-tube to a 15-tube launcher. Along with the remaining weight, this
+allowed for a quartet of Medium Lasers to be added to the design, more suited than a
+split SRM/Laser setup due to the Reaver's extensive cooling system.
+This resulted in what many viewed as a somewhat overgrown Catapult - however, it's
+sturdiness and close-range weapons did make it popular among its pilots. It performed
+well as a mobile fire support platform, especially in mountainous regions as it was
+built with fully articulated hands.
+However, this did not quite adhere to the initial request, which was for a
+medium-range fighter. To this end, the RVR-1N was created, basically a CTF-2X without
+its SRM-rack. The Large Laser and Autocannon replacing the PPC and LRM-rack shortens the
+effective range of the design, but the two weapons along with twin Medium Lasers make up
+a heavier and more concentrated short-range punch - though caution is advised as alpha-striking will be quite taxing on the fourteen heatsinks in this variant. |
+Capabilities: |
+*Note:* The 3N has 14 HS, thus the overweight. |
+Battle History: |
+Lieutenant Moon-saeng Kim, a well respected lance commander in the 4th MAC, once led her
+short lance of her Reaver-L and two Wolverines against a Davion mixed lance. She
+initially use her long-range firepower to cripple a Phoenix Hawk and destroy a Hunchback
+in concerto with the Wolverines' large lasers.
+When an Ostsol managed to flank the
+MAC lance and engage Lieutenant Kim in close-range combat, she ordered her damaged
+Wolverines to hunt and corner a Valkyrie in order to silence its missiles before
+returning to aid her against the Ostsol.
+Hoping that her armor would hold up against the heavy laser array of the Ostsol, the
+Davion pilot unfortunately turned out to be an excellent shot, hitting her with almost
+every salvo.
+However, his piloting skills proved to be lacking - after they had exchanged a
+handful of laser shots, she used her jumpjets to move to point-blank range and bring her
+heavier, stronger limbs to bear. Unable to keep his balance during the melee, he fell
+forwards, towards the body of the Reaver. Grasping the Reaver with both hands, the
+Davion pilot fired all his lasers in to the torso of the Reaver, removing all of the
+armor on the side torsos and damaging the missile launcher. Luckily for Moon-saeng Kim,
+the ammunition bin was unharmed, and she then replied by crushing the Ostsol's head with
+a two-handed smash.
+|
+Deployment: |
+The Reaver, late entry as it was, was created in relatively few numbers, and saw action
+mostly in the Chaos March and on the Davion border. As various recovered technology
+became more and more common around the 3050's, the Reaver was soon manufactured in an
+upgraded version. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Knightmare |
+0 |
+8/11/2004 |
+|
+An excellent upgrade/variant here. The mostly energy weapons based mix is perfect for longevity and stamina in the field. Even with the LRM 15 depleted, the combat capability of this machine is hardly effected. Although I miss the AC/10 of the original, the Jump Jets more than make up for it.
+cheers |
+Ice Hellion |
+0 |
+8/3/2004 |
+|
+Nice idea to mix all these designs into one. Both variants have a good mix of different ranges weapons, enabling the Reaver to be a good fighter in all surroundings (even more with the jumping capacity).
+My personal preference would be for the slightly longer range of the standard version but the 3N is a nice reminder of the Liao Cataphract.
+|
+Warhawk |
+0 |
+8/2/2004 |
+|
+Interesting design to say the least. I like the weapons spread of this model as compared to that of the Cataphract, though at close range the Cataphract is a bit deadlier.
+Overall a pretty good design. |
+|

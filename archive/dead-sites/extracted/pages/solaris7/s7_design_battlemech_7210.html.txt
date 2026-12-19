@@ -1,0 +1,249 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7210
+WAYBACK CAPTURE: 20071013074508
+FILE: pages/solaris7/s7_design_battlemech_7210.html
+TITLE: Gurin GUR-1R2
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7210
+TUESDAY, SEPTEMBER 26, 2006
+87 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7210]
+|
+Gurin GUR-1R2 |
+Level: |
+Custom Level 2 / 3058 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+User J.V. |
+Armory: |
+Vanaheim Industries |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE AUGUST 17, 3058 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Gurin GUR-1R2 |
+Tech: |
+Inner Sphere / 3058 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+100 tons |
+Chassis: |
+VInd SXR10 Tornado Endo Steel |
+Power Plant: |
+300 Vlar Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+VInd SXR5 Stormplate Standard |
+Armament:
+2 M-7 Gauss Rifles
+4 Diverse Optics ER Medium Lasers
+2 LongFire LRM 5s
+Manufacturer:    Vanaheim Industries
+Location:    Terra
+Communications System:    VInd MilComm v1.0
+Targeting & Tracking System: VInd KillFinder v0.5
+Overview:
+The premiere assault 'mech from Vanaheim Industries. The Gurin is the first machine to roll off the assembly lines. This 'mech prides itself on the phrase: "More bang for your buck."
+Enough armor to rival an Atlas this 'mech can take punishment and dish it out with it's twin gauss rifles. LRMs and ER Medium lasers follow up this devestating arsenal.
+Perfect for those on a tight budget or needing to fill in a quick spot on that roster. The Gurin will deliver the goods time and time again.
+Contact your local Vanaheim Industries Sales Rep for details on ordering.
+Capabilities:
+Designed for governments and mercenaries on a tight budget while delivering good long range firepower. Great armor coverage and decent heat efficiency mixed with good firepower. While not the fastest assault 'mech it can still move at a good pace for 100 tons.
+Variants:
+No variants have been developed yet but some clients have modified theirs to better suit their needs.
+Type/Model: |
+Gurin GUR-1R2 |
+Mass: |
+100 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+152 pts Endo Steel |
+14 |
+5.00 |
+(Endo Steel Loc: 1 HD, 4 LT, 5 RT, 2 LL, 2 RL)
+Engine: |
+300 |
+6 |
+19.00 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+0 |
+2.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+307 pts Standard |
+0 |
+19.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+31 |
+46 |
+|
+Center Torso (Rear): |
+|
+16 |
+|
+L/R Side Torso: |
+21 |
+32/32 |
+|
+L/R Side Torso (Rear): |
+|
+10/10 |
+|
+L/R Arm: |
+17 |
+34/34 |
+|
+L/R Leg: |
+21 |
+42/42 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Gauss Rifle |
+RA |
+1 |
+48 |
+13 |
+21.00 |
+(Ammo Loc: 3 LT, 3 RT)
+1 Gauss Rifle |
+LA |
+1 |
+|
+7 |
+15.00 |
+4 ER Medium Lasers |
+RT |
+20 |
+|
+4 |
+4.00 |
+2 LRM 5s |
+CT |
+4 |
+96 |
+6 |
+8.00 |
+(Ammo Loc: 4 LT)
+CASE Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+26 |
+|
+76 |
+100.00 |
+Crits & Tons Left: |
+|
+|
+|
+2 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+10,726,000 C-Bills |
+Battle Value: |
+2,221 |
+Cost per BV: |
+4,829.36 |
+Weapon Value: |
+3,619 / 3,619 (Ratio = 1.63 / 1.63) |
+Damage Factors:     |
+SRDmg = 38; MRDmg = 31; LRDmg = 16 |
+BattleForce2: |
+MP: 3,    Armor/Structure: 8/8 |
+|
+Damage PB/M/L: 7/6/4,    Overheat: 0 |
+|
+Class: MA,    Point Value: 22 |
+Created with HeavyMetal Pro
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+10/12/2006 |
+|
+An inexpensive assault 'Mech. Probably not the most impressive weapon payload but that is well protected and with enough endurance to stay on the battlefield. I think itt would perform its job well.
+I would just drop 3 tons of ammo for the LRM-5 for two more heat sinks and a TAG/C3 slave.
+This way, you will increase its efficiency both direct and indirect.
+Nice job. |
+Warhawk |
+0 |
+9/26/2006 |
+|
+The ammo for the Gauss Rifles is nice, but 4 tons for a pair of LRM-5s seems a bit excessive for me. Unless you're planning on using alternate ammo types (something to mention in the fluff), I don't see why you would need that much.
+Its a pretty inexpensive assault 'Mech, but I don't see why it should be purchased since there are other lighter 'Mechs with a similar payload that can be purchased for less. |
+|

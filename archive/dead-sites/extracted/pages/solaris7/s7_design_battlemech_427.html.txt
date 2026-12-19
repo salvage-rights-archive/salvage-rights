@@ -1,0 +1,222 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=427
+WAYBACK CAPTURE: 20050825124426
+FILE: pages/solaris7/s7_design_battlemech_427.html
+TITLE: Tarantula II LQ-1
+
+Tarantula II - LQ-1 : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #427
+FRIDAY, OCTOBER 01, 2004
+UPDATE: 10/27/2004
+71 DOWNLOADS
+Tarantula II LQ-1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Quad |
+Tonnage: |
+35 Tons |
+Designer: |
+Lycaon |
+Armory: |
+Starleage Defense Industries |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+ComStar |
+Inner Sphere |
+|
+House Davion |
+Inner Sphere |
+|
+House Kurita |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+New Star League |
+Inner Sphere |
+|
+Word of Blake |
+Inner Sphere |
+|
+BATTLEROM IMAGE NOVEMBER 24, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 245 |
+6T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+7 MP |
+Run: |
+11 MP |
+Jump: |
+7 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+9 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+3.5 |
+7.5 |
+Head |
+3 |
+8 |
+Center Torso |
+11 |
+16/4 |
+L/R Torso |
+8 |
+12/4 |
+L/R Arm |
+6 |
+15 |
+L/R Leg |
+8 |
+15 |
+|
+Standard |
+Battle Value: |
+953 |
+|
+C-Bill Cost: |
+6,260,248 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Jump Jets |
+LA |
+1 |
+0.5 |
+1 |
+Jump Jets |
+RA |
+1 |
+0.5 |
+1 |
+Jump Jets |
+LL |
+1 |
+0.5 |
+1 |
+Jump Jets |
+RL |
+1 |
+0.5 |
+1 |
+Jump Jets |
+LT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+RT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+1 |
+ER Medium Laser |
+LT |
+1 |
+1 |
+1 |
+ER Medium Laser |
+RT |
+1 |
+1 |
+1 |
+SRM-6 |
+RT |
+2 |
+3 |
+1 |
+Ammo (SRM-6) 15 |
+RT |
+1 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+Beagle Active Probe |
+LT |
+2 |
+1.5 |
+1 |
+ER Small Laser |
+H |
+1 |
+0.5 |
+|
+Totals |
+|
+19 |
+12 |
+|
+Overview: |
+When the Tarantula was built it was the first new quad design in some time to enter service into the successor state militaries. Despite being a solid light mech it lacked a roll in mind, and it amounted to basicly a fourlegged target on the battlefield. SDI engineers thought to improve on the design by focusing it into a top notch recon machine. After purchasing the blueprints from Corean Enterprises, designers locked themselves in a room until they cam up with a workable solution to the problem. |
+Capabilities: |
+Being a full 40% heavier then the Tarantula, the next generation model is slightly slower with a top speed of around 110 kph. However with the slight reduction in speed comes greater firepower and electronics packaging. Upgrading the Medium lasers to ER models, gives the Tarantula II a better range profile, while the Streak 2 System was upgraded to a Standard SRM-6. The exclusion of the streak technology was considered acceptable as the missle rack is for emergency use only in the unlikely event this model gets ambushed thanks to the newly mounted Beagle active probe. Pilots are also much happier that this design includes a CASE system should the Tarantula end up on the unlucky side of a skirmish, as even the majority of the most fanatical Pilots would rather be captured then killed in a fight. |
+Configuration / Variants: |
+One configuration is available for production upon request, replacing the SRM-6 with a Streak -4, this would allow for a longer operational field life, at the cost of slightly more expsenive launchers and ammo. |
+Battle History: |
+For far the Tarantula II has been deployed in areas dealing with heavy pirate raiding. Field reports coming back to SDI are showing good review for the new sturdy recon machine. |
+Deployment: |
+When the SLDF chose to turn done purchase of this machine, SDI then proceeded to offer the new recon quad to all interested parties. A few have been sold all over the innerspherem SDI is hoping that impressed parties will place substantial orders in the near future. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+10/2/2004 |
+|
+Nice version II of the Tarantula. It has mobility, some firepower useful when it get sighted and some armor.
+I would also use a GECM variant of this one with one scouting and one shielding, this could make a powerful recon team. |
+|

@@ -1,0 +1,200 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1184
+WAYBACK CAPTURE: 20050507065514
+FILE: pages/solaris7/s7_design_battlemech_1184.html
+TITLE: Vanguard VH-930
+
+Vanguard - VH-930 : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1184
+WEDNESDAY, OCTOBER 20, 2004
+UPDATE: 12/9/2004
+73 DOWNLOADS
+Vanguard VH-930 |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+Enigma |
+Armory: |
+Armington Munitions |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Davion |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+|
+New Star League |
+Inner Sphere |
+|
+BATTLEROM IMAGE FEBRUARY 2, 3059 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+14 [28] |
+4T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Ferro-Fibrous |
+Tons |
+7.5 |
+12.5 |
+Head |
+3 |
+9 |
+Center Torso |
+23 |
+32/13 |
+L/R Torso |
+16 |
+21/10 |
+L/R Arm |
+12 |
+23 |
+L/R Leg |
+16 |
+31 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+1 |
+Ultra AC/5 |
+RA |
+5 |
+9 |
+1 |
+Ammo (Ultra AC/5) 20 |
+RT |
+1 |
+1 |
+1 |
+LRM-10 |
+LT |
+2 |
+5 |
+1 |
+Ammo (LRM-10) 12 |
+LT |
+1 |
+1 |
+1 |
+ER Large Laser |
+CT |
+2 |
+5 |
+2 |
+ER Medium Laser |
+LA |
+2 |
+2 |
+1 |
+ER Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Artemis IV FCS |
+LT |
+1 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+37 |
+26 |
+|
+Overview: |
+In the history of warfare, there has always been a need for the front line. The Vanguard was designed to fulfill these duties. The design teams went over all aspects of the modern combat setting. Items that were considered were effective range to enemy units, resilence to enemy fire, and overall combat speed. In the end the design teams at Armington Munitions came up with what they thought was the best solution. A rugged fighter that increases the damage the closer you are to it. |
+Capabilities: |
+The Vanguard unit mounts a 125mm Ultra cannon in its' right arm and a 2.75" LRM-10 slaved to an Artimis fire control system in the left torso. These two weapon systems give the Vanguard its' long range punch. As enemy units get closer to the Vanguard, the pilot can switch to the extended range laser array. The large laser is capable of 125Megajoules of energy output, while the three mediums are capable of 41 Megajoules each. This provides excellent striking power for the unit at closer ranges. |
+Configuration / Variants: |
+No production variants are being produced currently, though rumours hint to a similar model to be produced for all buyers. If rumours are true, these units will not have the more advanced weaponry of the true Vanguard. |
+Battle History: |
+Lt. Max "Stormhammer" Srtyker, in his Vanguard "Big Mama" was told to hold his position during a raid. His position, a lonely barren hill in the middle of nowhere, provided him a view of the valley below, and only paved road. As he was waiting for new orders and replacement by standard foot infantry, his position came under attack by a lance of medium mechs. Standing his ground and managing his heat well, Lt Srtyker fought a half hour battle without any relief. When the relief forces arrived at his position, Lt Srtyker was out of ammo, badly damaged and standing over the remains of four enemy mechs. |
+Deployment: |
+Current deployment is state secret,but most units are believed to be assigned to hot spots away from the clan space. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Lord Cain |
+0 |
+10/25/2004 |
+|
+Good call on the alterations, this unit can project damage quite well. If you intend this mech to serve independent action then the Artemis IV system is fine to squeeze as much damage out of the rack as possible. But if you intend it to serve as part of the 'front line' more ammo or a larger rack if possible is better and don't we all want a larger 'rack' on our lancemates? |
+Ice Hellion |
+0 |
+10/23/2004 |
+|
+A nice jack of all trades heavy 'Mech.
+I would however question the use of an Artemis IV system on a LRM-10. For me they are only effective with bigger LRM. This would allow you to increase the number of ammo for your weapons (something the design seems to need). With the change of side for the UAC/5, the saving of one CASE and 0.5 tons of armor, you would even be able to increase the number of ammo for both weapons quite easily. |
+|

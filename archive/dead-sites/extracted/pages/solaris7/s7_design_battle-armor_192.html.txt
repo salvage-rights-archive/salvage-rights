@@ -1,0 +1,193 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=192
+WAYBACK CAPTURE: 20061217121202
+FILE: pages/solaris7/s7_design_battle-armor_192.html
+TITLE: Light Infantry Suit LIS-X
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #192
+MONDAY, AUGUST 15, 2005
+693 DOWNLOADS
+Light Infantry Suit LIS-X |
+Level: |
+Custom Level 2 / 3058 |
+Technology: |
+Clan PA(L) Humanoid |
+Designer: |
+Prometheus Fire |
+Armory: |
+Prometheus Armory |
+Light Infantry Suit BAC (Battle Armour Construction) File |
+Faction Availability |
+|
+House Allard-Liao |
+Inner Sphere |
+|
+House Davion |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+|
+New Star League |
+Inner Sphere |
+|
+BATTLEROM IMAGE SEPTEMBER 19, 3059 |
+** FOR ISF USE ONLY ** |
+|
+|
+Light Infantry SuitLIS-X
+BATTLE ARMOUR FACTORY CONSTRUCTION REPORT
+Battle Armour Name: |
+Light Infantry Suit LIS-X |
+Tech Base: |
+Clan |
+Chassis Design: |
+Humanoid |
+Chassis Weight: |
+PA(L) : Chassis Weight 0 - 400kg |
+Chassis Movement: |
+Ground Movement: |
+32.4 km/h |
+|
+|
+Power Plant: |
+(Unknown) |
+Armour Type: |
+(Unknown) Standard |
+Armament:
+1 x Unknown Heavy Machine Gun
+1 x Unknown Assault Rifle
+Manufacturer:
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targetting and Tracking System:    (Unknown)
+OVERVIEW:
+It was well known that replacements would be needed for the combat
+attrition of the Prometheus Elemental warriors and the solution was to
+train new infantry soldiers - however, new armor was needed to equip
+them as the Elemental armor was too large and bulky for soldiers with
+an average build.
+In 3055, the engineers and infantry commanders of the Prometheus
+Project met and worked up equipment solutions to outfit the raising
+numbers on infantrymen that were being trained by the Prometheus
+Elemental warriors.
+In order to improve on the original Clan Elemental battlearmor 4
+designs of varying weight classes were conceived to give flexibility
+and lethality to infantry operations. It was felt that with this variety
+infantry commanders would have multiple options to support and
+affect battlemech and conventional warfare.
+In addition to the battlearmor designs, a heavy infantry combat vehicle
+was designed for the rapid transport of those armored troops into
+combat.
+Led by Clan Elemental warriors, this equipment was to make the over
+1000 infantrymen of the Prometheus military a force to be reckoned
+with.
+CAPABILITITES:
+Light, quick and agile this is the staple for the Light Fighter squads of
+the Prometheus military. Outfitted with a heavy machine gun with
+hardened anti-armor ammunition and carrying an assault rifle these
+suits give troopers multiple battlefield roles from infantry combat to light
+anti-battlemech operations.
+Easy to manufacture in large quantities, this suit is the lowest level of
+armament for infantry soldiers in the Prometheus military. Although
+lightly armored, especially against battlemech class weaponry, it gives
+suited infantry a distinct advantage over standard infantry troops.
+Using armored gloves, the suit can be used in anti-battlemech swarm
+and leg attacks provided it can survive long enough to close and
+execute those attacks.
+DEPLOYMENT:
+The standard deployment scheme for the Light Infantry Suit is no less
+than 8 troopers to a squad. Heavy APC's are generally enough to
+transport a squad of these troopers.
+The Prometheus military currently deploys these squads in mass
+formations in order to bring their firepower to bear. Standard heavy
+APC's (20-40 tons) are easily able to transport these squads and
+ultra-heavy APC's (50-70 tons) are usually able to transport 2 squads
+of this useful troopers.
+-- DETAILED REPORT --
+Type/Model: |
+Light Infantry Suit LIS-X |
+Chassis Details: |
+|
+Slots |
+Mass |
+Chassis Class: |
+PA(L) Humanoid |
+0 |
+130 |
+Motive Systems: |
+Ground Movement: |
+3 MP |
+0 |
+50 |
+Armor Type: |
+2 points Standard |
+0 |
+50 |
+Chassis Manipulators: |
+Left Arm: |
+Armored Glove |
+0 |
+0 |
+Right Arm: |
+Armored Glove |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass |
+Heavy Machine Gun |
+Right Arm |
+200 |
+2 |
+165 |
+Assault Rifle |
+Right Arm |
+15 |
+1 |
+5 |
+|
+|
+|
+|
+|
+|
+|
+|
+Chassis Totals: |
+3 |
+400 |
+Slots and Mass Left: |
+3 |
+0 |
+|
+|
+|
+Battle Armour BV: 29 (Squad of 5 BV: 145) |
+|
+|
+Battle Armour Cost: 531,578 C-Bills (731,578 With Trooper) |
+|
+|
+Battle Armour Mechanised: Omni-Mechs |
+|
+|
+Battle Armour Attacks: Swarm and Leg Attacks |
+|
+|
+|
+|
+|
+Battle Armour Factory ver 2.0.0.8 |
+|
+|
+Battletech(R) is a trademark of WizKids, LLC. |
+|
+|
+|
+|
+|

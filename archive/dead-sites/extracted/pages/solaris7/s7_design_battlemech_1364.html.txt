@@ -1,0 +1,223 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1364
+WAYBACK CAPTURE: 20050130053827
+FILE: pages/solaris7/s7_design_battlemech_1364.html
+TITLE: Highlander IIC
+
+Highlander - IIC : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1364
+FRIDAY, DECEMBER 10, 2004
+UPDATE: 12/10/2004
+92 DOWNLOADS
+Highlander IIC |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Clan Biped |
+Tonnage: |
+90 Tons |
+Designer: |
+Highlander IIC |
+Armory: |
+Northwind Technologies inc. |
+|
+Faction Availability |
+|
+Clan Blood Spirit |
+Clan |
+|
+Clan Star Adder |
+Clan |
+|
+Clan Wolf |
+Clan |
+|
+BATTLEROM IMAGE JANUARY 29, 3060 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 270 |
+14.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+3 MP |
+C Double Heat Sinks: |
+13 [26] |
+3T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+C Endo-Steel |
+Standard |
+Tons |
+4.5 |
+17.5 |
+Head |
+3 |
+9 |
+Center Torso |
+29 |
+44/14 |
+L/R Torso |
+19 |
+27/9 |
+L/R Arm |
+15 |
+30 |
+L/R Leg |
+19 |
+37 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C ER Large Laser |
+LA |
+1 |
+4 |
+1 |
+C ER Medium Laser |
+LA |
+1 |
+1 |
+3 |
+C Double Heat Sink |
+LA |
+6 |
+3 |
+1 |
+C LRM-20 |
+LT |
+4 |
+5 |
+2 |
+Ammo (LRM-20) 6 |
+LT |
+2 |
+2 |
+1 |
+Jump Jets |
+LL |
+1 |
+2 |
+1 |
+Jump Jets |
+CT(R) |
+1 |
+2 |
+1 |
+C Gauss Rifle |
+RA |
+6 |
+12 |
+2 |
+Ammo (Gauss Rifle) 8 |
+RA |
+2 |
+2 |
+1 |
+C Ultra AC/2 |
+RT |
+2 |
+5 |
+2 |
+Ammo (Ultra AC/2) 45 |
+RT |
+2 |
+2 |
+1 |
+Jump Jets |
+LL |
+1 |
+2 |
+|
+Totals |
+|
+36 |
+39 |
+|
+Overview: |
+The Highlander initially served as the mobile assault backbone of many clan militaries. Even after the emergence of new clan designs, cornerstone battlemechs like the Highlander continued to serve faithfully. Now new Highlanders have been produced and this is one of them. This Highlander was made in Northwind Technologies inc. It is just a prototype and the role for it has not been decided yet. This is Northwind Tech's first mech. |
+Capabilities: |
+Despite it's IIC designation, little has changed on the Highlander. This type is most likely to be classified as a fire support 'mech. With superb armor, this 'mech can take a load of damage and in return, cause a load of damage. |
+Battle History: |
+The Highlander IIC-2 has no battle history because it was never sold. It will be however; released soon enough if the tests and pilot reviews go well. |
+Deployment: |
+As said in the battle history, it is not being used right now, but it might be in the future. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Kaji |
+0 |
+12/13/2004 |
+|
+apart fomr the obvious comments of a IS company building clan tech equip...i could see it possible that what is refered to as clan tech are merely experimental prototypes of the various weapon systems that your company could make and thus use this as company sign bearer...
+anyhoo, nice design, i would of personally throw on a srm6 in place of the ultra ac2 and perhaps another ermedium or dhs into the left arm (not sure about crits there) |
+Knightmare |
+0 |
+12/12/2004 |
+|
+Nothing I could say hasn't already been said. The UCAC/2 is something different. Especially for a Highlander. Dropping the AC for a Streak System or two, would keep the design more in line with the original and more hit for weight. |
+Fabrizo |
+0 |
+12/11/2004 |
+12/11/2004 |
+Well, if you switch back to the Standard internal structure that the Cannon Highlander IIC uses, you will be left with only 1 ton of that 5.5 free tons free. Ice Hellion is right about the UAC/2, they have great range, but the damage isnt even much to a light Mech. Ill spare the boring details, but I did a bit more playing around and came up with this. STD Structure, 14.5t FF armor, Stock IIC uses FF anyways. Drop'd the UAC/2 and ammo and added a ATM-9 with 3 tons of ammo. Added a Artemis IV FCS to the LRM-20 and added 2 more DHS. The ATM delivers more DMG than the UAC, and with its different types of ammo, can be used effectivly at all ranges. The Arty IV on the LRM-20 also boosts the average number of missile hits from 12 to 16. Other than the minor weight issue though, nice Mech for a newby. No munchy equipment and it's weapons load was well tought out for the intended role. |
+Ice Hellion |
+0 |
+12/11/2004 |
+|
+An interesting design although it has two major flaws:
+One, you are lighter than you should be by 5.5 tons. This would allow you to improve it even more.
+Second, the UAC/2 is not the good weapon for such a 'Mech. This is good for light 'Mechs or anti aircraft 'Mechs but on such a 'Mech it is a bit too light (in terms of firepower). You should drop it and make a choice about the role of the 'Mech: go for a pure support 'Mech (then try a second Gauss Rifle or another LRM) or try to give it a more close range punch (then try an UAC/10).
+|
+Cypher Himura |
+0 |
+12/10/2004 |
+|
+Well, IMO, this version seems geared towards long range combat. While i can't really say whether i like it or not, this IIC can surely use a bit more close range weapons, cause not every battle is always fought at long range. |
+Taurian Bull |
+0 |
+12/10/2004 |
+|
+Nice design, but I have to agree with Wolfshadow. How are the Highlanders building clan equipment. |
+Wolfshadow |
+0 |
+12/10/2004 |
+|
+The Mech is alright, but it would take some convincing to see how a Mech such as this would be sold by an IS company? Its entirely clan level 2 equipment... |
+|

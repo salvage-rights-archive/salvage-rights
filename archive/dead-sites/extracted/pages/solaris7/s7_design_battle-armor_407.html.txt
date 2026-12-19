@@ -1,0 +1,144 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=BattleArmor&ID=407
+WAYBACK CAPTURE: 20130202091959
+FILE: pages/solaris7/s7_design_battle-armor_407.html
+TITLE: Grine  M2
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #407
+THURSDAY, JANUARY 24, 2013
+60 DOWNLOADS
+[ http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=407 ]
+Grine  M2
+Level: Custom Level 2 / 2750
+Technology: Inner Sphere Medium Humanoid
+Designer: Apo
+Armory: Apex LTD
+Grine HMB (Heavy Metal BA) File
+This third incarnation of the Grine was specifically design for anti-clan actions. In order to survive a medium laser blast what seems like a large sacrifice is made. The light recoilless cannon is replaced by the less powerful David Riffle.
+However, what first appears as a deficiency may actually be a benefit. The David Riffle has a better firing range then many battle armor weapons. While its maximal damage output is low, in many situations it's accuracy can result in more damage on average. When you take into account that stealth armor makes the unit harder to hit this value is more profound.
+Only units carrying pulse weapons cause a concern because they nullify many of the benefits of the stealth armor. Also of concern is scenarios where the the Grine is not able to control the distance of the battle. However these scenarios do fall outside the grine's main purpose of catching mechs and conducting swarm and leg attacks.
+Type/Model: |
+Grine m2 |
+Tech: |
+Inner Sphere / 3067 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Standard design / CBT Rules |
+Ground Speed: |
+10.8 km/h |
+Jump Capacity: |
+120 meters |
+Armor Type: |
+Improved Stealth |
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+The Grine Base was built as light armor. In testing and simulation it accomplished it's role to be very mobile and have anti-mech capabilities. The base design was short on firepower, mounting only a single David Light Rifle.
+After engineers determined that it was still possible to provide the 120 meter jump capability on a medium suit they abandoned notion that the design must be a light armor.
+By increasing to a medium class armor designers were able to outfit the unit with the light recoilless riffle like the original afreet had. Now the unit is not at a large disadvantage against other infantry types in the firepower category.
+The upgrade to a medium unit did sacrifice the Vibro-claw for a standard battle-claw, however the design features one more point of armor going from 5 to 6. This now allows the unit to survive a hit from a mech medium pulse laster, a weaon it is very likely to encounter on the battlefield.
+Variants:
+The extra armor point greatly limited what the design could do, without it engineers considered adding another non-jumping ground movement point or possibly reverting back the vibro-claw and adding more ammunition. However in the end most people agree that the survivability from the armor point is paramount.
+Type/Model: |
+Grine m2 |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid |
+0 |
+175 |
+Motive System: |
+Ground Movement (1 MP) |
+0 |
+0 |
+|
+Jump Jets (3 MP) |
+0 |
+150 |
+|
+Jump Booster (Body, +1 Jump MP) |
+2 |
+125 |
+Armor Type: |
+7 Points Improved Stealth |
+5 |
+420 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Battle Claw |
+0 |
+15 |
+Right Arm: |
+Armored Glove |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+David Lt Gauss Rifle |
+LA |
+40 |
+2 |
+115 |
+|
+Sub-Machine Gun, Rugan |
+Rt Hand |
+80 |
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+9 |
+1,000 |
+|
+Slots & Mass Left: |
+|
+|
+1 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+725,608 C-Bills, Including Trooper Training Costs of 150,000 C-bills |
+Battle Value: |
+36 (144 for 4) |
+Cost per BV: |
+15,989 (without Trooper Training costs) |
+Weapon Value: |
+12 (Ratio=.33) |
+Mechanized: |
+Can travel on OmniMechs and OmniVehicles |
+Attacks: |
+Can perform Swarm and Leg attacks |
+BattleForce2: |
+Class: IB,   MP: 4J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/7/6/6,   Coverage: Full |
+|
+IR: +6,   ECM: +6,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: -1, Running: -2, Sprinting: -3 |
+|
+Jump: 120 m/turn |
+|
+Attribute Modifiers:   STR: +3,   DEX: -2,   RFL: -1 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor

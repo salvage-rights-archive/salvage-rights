@@ -1,0 +1,270 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9111
+WAYBACK CAPTURE: 20071011033936
+FILE: pages/solaris7/s7_design_battlemech_9111.html
+TITLE: Vimes VIM-X42
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9111
+SATURDAY, OCTOBER 06, 2007
+31 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9111]
+|
+Vimes VIM-X42 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+70 Tons |
+Designer: |
+Queek One-Eye |
+Armory: |
+Northwind Armour Solutions |
+|
+Faction Availability |
+All Factions |
+Tags |
+melee specialist |
+|
+BATTLEROM IMAGE FEBRUARY 2, 3067 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+VIM-X42 Vimes
+Mass: 70 tons
+Chassis: NAS-V1M
+Power Plant: VOX 280
+Cruising Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: 4x Swingline X-1000
+Jump Capacity: 120 meters
+Armor: NAS-EX Ferro-Fibrous
+Armament:
+DW412-F Hatchet
+ARBI-7312 Sword
+2x T3H-6P4CK Streak Launchers
+2x Jurgen PulsarM
+Jurgen LongshotS
+Manufacturer(s):
+Northwind Armour Solutions
+Communications System: COP P3R Comm Unit
+Targeting & Tracking System: COP R2D T&T
+Overview:
+The Vimes...one of the premier melee 'mechs ever to enter
+the heavy circuit. Armed with both a sword and a hatchet,
+the Vimes could switch between accurate sword strikes or
+brutal hatchet ones. The design also carries two Streak
+missile launchers and a pair of Jurgen PulsarMs for when
+its opponents kindly sit just outside of the reach of his twin
+blades. The design features Jump Jets and is able to out
+maneuver other heavy designs. The design is credited to
+the Old Man himself, who, according to stories heard
+trickling back to us from the Northwind Armour Solutions
+Offices, named it after a character from 20th century
+Terran literature, once again proving the Old man's love
+of everything from the period.
+Type: VIM-X42 Vimes
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 70
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+Mass |
+Internal Structure: |
+|
+|
+|
+7.0 |
+Engine: |
+280 |
+|
+|
+16.0 |
+|
+Walking MP: |
+4 |
+|
+Running MP: |
+6 |
+|
+Jumping MP: |
+4 |
+Heat Sinks: |
+10 |
+|
+|
+0.0 |
+Gyro: |
+|
+|
+|
+3.0 |
+Cockpit: |
+|
+|
+|
+3.0 |
+Armor Factor: |
+215 FF |
+|
+|
+12.0 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+22 |
+33 |
+|
+Center Torso (Rear): |
+|
+11 |
+|
+R/L Torso: |
+15 |
+20 |
+|
+R/L Torso (Rear): |
+|
+9 |
+|
+R/L Arm: |
+11 |
+22 |
+|
+R/L Leg: |
+15 |
+30 |
+BV : 1186 Cost : 6713499
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+Hatchet |
+|
+RA |
+5 |
+0 |
+5.0 |
+2 Jump Jet(s) |
+|
+LT |
+2 |
+0 |
+2.0 |
+2 Jump Jet(s) |
+|
+RT |
+2 |
+0 |
+2.0 |
+Sword |
+|
+LA |
+5 |
+0 |
+3.5 |
+Streak SRM-6 |
+|
+RT |
+2 |
+4 |
+4.5 |
+Streak SRM-6 |
+|
+LT |
+2 |
+4 |
+4.5 |
+@Streak SRM-6 (15) |
+|
+LT |
+1 |
+0 |
+1.0 |
+@Streak SRM-6 (15) |
+|
+RT |
+1 |
+0 |
+1.0 |
+Medium Pulse Laser |
+|
+RT |
+1 |
+4 |
+2.0 |
+Medium Pulse Laser |
+|
+LT |
+1 |
+4 |
+2.0 |
+ER Small Laser |
+|
+H |
+1 |
+2 |
+0.5 |
+CASE |
+|
+RT |
+1 |
+0 |
+0.5 |
+CASE |
+|
+LT |
+1 |
+0 |
+0.5 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ironraven |
+0 |
+10/9/2007 |
+|
+Depending on your point of view, three and a half or five tons are wasted on this. If you get your your hatchet shot up, just don't dance close- I don't really see the point of needing a back up, becuase if you are too surrounded to get out you're going down any way. Options are good, but for the weight I'd rather have an ERML or two in this era. |
+Cowboy |
+4 |
+10/8/2007 |
+|
+I like it.. as an Arena fighter, I REALLY like it.
+Good job.
+I'm a decent supporter of the dual melee weapons as in the case you said it needs to switch accuracy for damage or vice versa, or in the case of simply one of them gets blown off.
+Good job! Interesting design. |
+Queek One-Eye |
+0 |
+10/7/2007 |
+|
+As it says in the fluff...options. Because sometimes you need to sacrifice damage for accuracy or accuracy for damage. And I could have sworn I upgraded the heat sinks to doubles....oh well. |
+Ice Hellion |
+0 |
+10/6/2007 |
+|
+I do not really see the use of having two close combat weapons as you can use only one at a time.
+I would rather use the weight saved by dropping one to add a MASC to allow this 'Mech to get in the right range quicker.
+The heat management is okay: if you can fire one of your Streak by round and you walk, you should gain only 3 points of heat. However, if you are planning on jumping and firing at will, I would upgrade the Heat Sinks to Double ones. |
+|

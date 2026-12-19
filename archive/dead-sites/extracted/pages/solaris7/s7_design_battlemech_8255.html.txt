@@ -1,0 +1,166 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8255
+WAYBACK CAPTURE: 20071014042313
+FILE: pages/solaris7/s7_design_battlemech_8255.html
+TITLE: Rouge RG9-NT
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8255
+SATURDAY, APRIL 07, 2007
+UPDATE: 4/7/2007
+51 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8255]
+|
+Rouge RG9-NT |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+65 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE AUGUST 16, 3060 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 325 |
+23.5T |
+Gyro: |
+Standard |
+4T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+6.5 |
+12 |
+Head |
+3 |
+9 |
+Center Torso |
+21 |
+32/7 |
+L/R Torso |
+15 |
+20/7 |
+L/R Arm |
+10 |
+18 |
+L/R Leg |
+15 |
+27 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+RA |
+3 |
+7 |
+1 |
+LRM-10 |
+LT |
+2 |
+5 |
+1 |
+C3 Slave |
+H |
+1 |
+1 |
+1 |
+Artemis IV FCS |
+LT |
+1 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Small Laser |
+RA |
+1 |
+0.5 |
+1 |
+Ammo (LRM-10) 12 |
+LT |
+1 |
+1 |
+|
+Totals |
+|
+10 |
+16 |
+|
+Overview: |
+The Rouge is a excellent long range fight meant to work alongside the Reaver who's fate is its Close range firepower. although absolutley no short range firepower they have been occasionally seen with Fire Panzers and Red Caps as a support mech for its long range sieges. what makes this mech popular is its cheap price and usefulness as a siege mech when up against something like a bliztkrieg. the Inclusion of a C3 slave heightens its use as a sniper by making it more accurate. it also has seen heightend use against Word of black mechs like the buccaneer where it can only use short range weapons for the most part. |
+Capabilities: |
+It is a extremely accurate sniping mech wher ethe C3 slave combined with a Artemis IV makes its LRM 10 rack a dangerous weapon to use. it is also cheap allowing the rouge to come in great numbers. allthough not very powerful it is very hard to get near. the onlty problem recorded is that once you get near the rouge it can barely defend itself. |
+Configuration / Variants: |
+only one long range variant recorded. a new short range variant is being discussed. |
+Battle History: |
+although relativley new it has had succesful reports as a sniper mech thats hard to get near. on other occasions its a great fire support mech able to provide excellent cover fire. |
+Deployment: |
+only in use by the draconis combine |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+4/21/2007 |
+|
+An upgrade of the Griffin. Not a bad 'Mech that would perform well with your Reaver but as Ironraven said, you are not developing the complete C3 network.
+If I were you, I would drop the Small Laser for a little armor, this would be more useful. |
+Ironraven |
+0 |
+4/8/2007 |
+|
+A good partner for the Reaver, you'll probably want to have them in an even mix. Overall, a decent design, I'd put it solidly in with the the Wolverine and Griffin variants but with better armour possible due to the weight class.
+Problems- the C3 is superfluous in the designed role because the close-up partner for it doesn't have one. Everyone has to have one and someone has to have a master unit, or it's just wasted space. That, the mentioned lack of defense at close range. |
+|

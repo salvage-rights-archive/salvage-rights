@@ -1,0 +1,94 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=17946
+WAYBACK CAPTURE: 20130202091342
+FILE: pages/solaris7/s7_design_battlemech_17946.html
+TITLE: War Elephant JBM-WE7
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #17946
+SUNDAY, JANUARY 27, 2013
+72 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=17946 ]
+War Elephant JBM-WE7
+Level: Custom Level 2 / 3075
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 100 Tons
+Designer: JadeWolf
+Armory: Developement Archive
+War Elephant JBM-WE7
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3070 |
+Earliest Production Year: | 3062 |
+Extinct By: | Never |
+Chassis: | WE Mk.-II Endo-Steel |
+Power Plant: | Jalastar 300 Light Fusion Engine |
+Cruising Speed: | 32,4 km/h |
+Maximum Speed: | 54,0 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Starguard Standard Armor w/ CASE |
+Armament: |
+2 Johnston Parti-Cannon PPCs |
+2 Zeus Light Gauss Rifles |
+1 Telos SRM-6 |
+1 Valiant Ruby Dart Medium Pulse Laser |
+6 B3M Medium Lasers |
+1 Shadow-II Guardian ECM Suite |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Garret T10B |
+Targeting and Tracking System: | Dynatec 128C |
+Overview
+The War Elephant (created by Snowjeepney) is really impressive. But with a few simple changes it could be made more effective concerning its firepower (shortrange), its pricetag and durability (using a light-engine instead of a xl-engine - the mech is now able to fight on or retreat in case of an ammo-explosion). You simply don't need that much ammo on the light-gaussrifles - one ton per cannon should be enough ;o).
+Technology Base: | Inner Sphere | 100,00 tons |
+Chassis Config: | Biped | Cost: | 19.294.000 C-Bills |
+BV2: | 2.282 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 5,00 |
+Internal Locations: 4 LT, 6 RT, 2 LL, 2 RL |
+Engine: | 300 | Light Fusion Engine | 14,50 |
+Walking MP: | 3 |
+Running MP: | 5 |
+Jumping MP: | 0 |
+Heat Sinks: | 12 (24) - Double (12 in engine) | 2,00 |
+Gyro: | Standard | 3,00 |
+Cockpit: | Standard | 3,00 |
+Actuators: L: SH+UA+LA    R: SH+UA+LA |
+Armor: | 296 points - Standard Armor | 18,50 |
+CASE Locations: 1 RT | 0,50 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 31 | 49 |
+Center Torso (rear): | | 12 |
+R/L Torso: | 21 | 31 |
+R/L Torso (rear): | | 11 |
+R/L Arm: | 17 | 31 |
+R/L Leg: | 21 | 40 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Medium Laser | HD | 3 | 1 | 1,00 |
+Medium Laser | CT | 3 | 1 | 1,00 |
+Medium Pulse Laser | CT | 4 | 1 | 2,00 |
+SRM-6 | RT | 4 | 2 | 3,00 |
+Guardian ECM Suite | LT | 0 | 2 | 1,50 |
+4 Medium Lasers | LT | 12 | 4 | 4,00 |
+PPC | RA | 10 | 3 | 7,00 |
+Light Gauss Rifle | RA | 1 | 5 | 12,00 |
+PPC | LA | 10 | 3 | 7,00 |
+Light Gauss Rifle | LA | 1 | 5 | 12,00 |
+@SRM-6 (15) | RT | -- | 1 | 1,00 |
+@Light Gauss Rifle (16) | RA | -- | 1 | 1,00 |
+@Light Gauss Rifle (16) | LA | -- | 1 | 1,00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 10 | Points: 23 |
+3 | 4 | 5 | 2 | 0 | 4 | 2 | Structure: 5 | |
+Special Abilities: ECM, CASE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+1/27/2013
+Ice_Lion
+Jade, the original was ment for Mekslayer's "Rebuilding the House" Challenge, and had the 300XL required, plus Snow was restricted to what weapons hadnt been used on the other 5 Mech designs. Out side of that, it's a nice rebuild, though I miss the Streaks...
+Respectfully, Ice_Lion

@@ -1,0 +1,260 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=16358
+WAYBACK CAPTURE: 20111221055004
+FILE: pages/solaris7/s7_design_battlemech_16358.html
+TITLE: Crockett CRK-5003-1C
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #16358
+MONDAY, NOVEMBER 21, 2011
+101 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=16358 ]
+Crockett CRK-5003-1C
+Level: Custom Level 2 / 3075
+Era [Rules]: All Eras (non-canon) [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 85 Tons
+Designer: Falkwulf
+Armory: Serpents castaways
+Crockett CRK-5003-1C
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3076 |
+Extinct By: |
+Never |
+Chassis: |
+Geometric 530 Hard Core Standard |
+Power Plant: |
+Strand 255 Light Fusion Engine |
+Cruising Speed: |
+32.46 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+Geotec 300 |
+Jump Capacity: |
+90 meters |
+Armor: |
+CarbonStrand 30 Weight AS Standard Armor w/ CASE |
+Armament: |
+2 Magna Firestar ER PPCs |
+2 Battle Magic 7 Shot MML-7s w/ Artemis IV FCS |
+4 Magna Mk II Medium Lasers |
+1 Magna 200P Small Pulse Laser |
+1 Angel Industries Guardian ECM Suite |
+Manufacturer: |
+Serpants Castaways |
+Primary Factory: |
+Alkaleurops |
+Communications System: |
+GRPNTR Groundpainter 5 |
+Targeting and Tracking System: |
+Scope 30 RNDST |
+Overview
+(Second Posting from Android Phone.)
+This is a modernized version of the CRK-5003-1
+For a great many years the Crocket has been one of the most reconized battlemechs. Its classic shape presents a unique profile on the battlefield. Used primarily as a training mech due to its heavy armament and its heavy armor. We here at the castaways decided to take this old girl and turn her into something that would modernize the chassis and give it a new modern battlefield presence.
+While Totally rearmed and modernized this girl utilized new weapons donated completely to us from the good folks at Magna. they were the first to purchase this new Crockett and currently has a lance assigned as corporate security forces. wit hthe lance usually standing gaurd over the grounds at thier home offices on the planet Lopez.
+Capabilities
+Only minor adjustments have taken place to make this old girl shine.
+First no major structural changes were made. We kept with the original skeleton and armor. We did however change out the old Strand 255 engine. We orderd another Strand 255 but this time it was a light fusion engine. with the increased weight savings wich we used to boost the armament and electronics warfare capabilities.
+Primary armament was scrapped and replaced with more modern systems. The first thing was to change the original Blankenburg 25 large laser. Replaced by a new set of Magna Firestar ER PPCs.
+Next was the original Holly SRM racks wich were scrapped in favor of a new Battle Magic MML-7 with Artemis IV giving the Crockett some more teeth at long and short range and presenting the pilot some interesting fireing solutions. Most pilots hold thier LRMs back and use the hard hitting PPCs to do the dirty work. Most pilots only fire thier LRMs while jumping while holding one of thier PPCs back to keep the heat curve low.
+The original small lasers were removed as well as the Blankenburg heavy autocannon.
+A foursome of magna medium lasers seem to be an ample and fitting replacement. As the sole ap weapon a small pulse laser was leg mounted in a special housing allowing it to rotate a full 360 degrees for maximum AP supression.
+For the electronics warefare department a Angel Industries Gaurdian ECM and with the modular design of the head mounted medium laser can be pulled and a powerful C3 slave unit mounted in its place. Giving our version of the Crockett a powerful EW capability that it never had before.
+Deployment
+Only deployment officially is the lance we provided to Magna Armaments for thier corporate offices on Lopez.
+Known Variants
+Only one wich replaces the head mounted modular medium laser. For a permanantly fixed C3 slave unit.
+Technology Base: |
+Inner Sphere |
+85.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+14,392,075 C-Bills |
+BV2: |
+2,073 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+8.50 |
+Engine: |
+255 |
+Light Fusion Engine |
+10.00 |
+Walking MP: |
+3 |
+Running MP: |
+5 |
+Jumping MP: |
+3 Standard |
+Jump Jet Locations: 1 CT, 1 LL, 1 RL |
+3.00 |
+Heat Sinks: |
+15 (30) - Double (10 in engine) |
+5.00 |
+Heat Sink Locations: 1 LT, 2 LA, 2 RA |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: |
+263 points - Standard Armor |
+16.50 |
+CASE Locations: 1 RT |
+0.50 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+27 |
+41 |
+Center Torso (rear): |
+|
+13 |
+R/L Torso: |
+18 |
+27 |
+R/L Torso (rear): |
+|
+9 |
+R/L Arm: |
+14 |
+28 |
+R/L Leg: |
+18 |
+36 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Medium Laser |
+HD |
+3 |
+1 |
+1.00 |
+Medium Laser |
+CT |
+3 |
+1 |
+1.00 |
+MML-7 |
+RT |
+4 |
+4 |
+4.50 |
+Artemis IV FCS |
+RT |
+-- |
+1 |
+1.00 |
+Guardian ECM Suite |
+LT |
+0 |
+2 |
+1.50 |
+MML-7 |
+LT |
+4 |
+4 |
+4.50 |
+Artemis IV FCS |
+LT |
+-- |
+1 |
+1.00 |
+ER PPC |
+RA |
+15 |
+3 |
+7.00 |
+Medium Laser |
+RA |
+3 |
+1 |
+1.00 |
+ER PPC |
+LA |
+15 |
+3 |
+7.00 |
+Medium Laser |
+LA |
+3 |
+1 |
+1.00 |
+Small Pulse Laser |
+RL |
+2 |
+1 |
+1.00 |
+@MML-7 (SRM Art-IV) (28) |
+RT |
+-- |
+2 |
+2.00 |
+@MML-7 (LRM Art-IV) (34) |
+RT |
+-- |
+2 |
+2.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 9 |
+Points: 21 |
+3j |
+4 |
+4 |
+2 |
+0 |
+4 |
+2 |
+Structure: 5 |
+|
+Special Abilities: ECM, CASE, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+11/29/2011
+Ice Hellion
+Upgraded with increased flexibility as a result.
+Nice idea.
+11/22/2011
+Donteras
+Not sure about the LRM since firing the PPCs will tend to cause overheat.
+11/22/2011
+jadedtoxicpixie
+Well, looks like you've correct the two things I'd spotted, and I can't see anything else so looks good to me!
+Designwise, I like it (again). You can crack holes at range then exploit them, and close up there's a lot of scouring & crit seeking going on.
+Heavy armour+jump and a sensible speed come together to make a decently sturdy frame even with the Light, so thumbs up :)
+Design Updated on 11/21/2011 10:05:06 PM
+11/21/2011
+Falkwulf
+Sorry still getting some of the posting boo boos fixed. Still working the bugs out of the Android version of SSW but at least its posting.

@@ -1,0 +1,187 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10023
+WAYBACK CAPTURE: 20080531172041
+FILE: pages/solaris7/s7_design_battlemech_10023.html
+TITLE: Mini Marauder MAD-2R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10023
+MONDAY, MAY 26, 2008
+UPDATE: 5/26/2008
+63 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10023]
+Mini Marauder MAD-2R |
+Level: |
+Custom
+Level 2
+/ 3067 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+50
+Tons |
+Designer: |
+Grimnahr
+|
+Armory: |
+Whittington Mech Works
+|
+|
+Faction Availability |
+|
+House Marik |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JUNE
+12, 3067 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 200 |
+8.5T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+17  |
+7T |
+|
+8 in Engine |
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA+LA |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Ferro-Fibrous |
+Tons |
+5 |
+6 |
+Head |
+3 |
+9 |
+Center Torso |
+16 |
+16/5 |
+L/R Torso |
+12 |
+10/4 |
+L/R Arm |
+8 |
+11 |
+L/R Leg |
+12 |
+14 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+1 |
+Large Laser |
+LA |
+2 |
+5 |
+1 |
+ER Medium Laser |
+RA |
+1 |
+1 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Rotary AC/2 |
+RT |
+3 |
+8 |
+1 |
+Ammo (Rotary AC/2) 45 |
+LT |
+1 |
+1 |
+2 |
+Heat Sink |
+RT |
+2 |
+2 |
+2 |
+Heat Sink |
+LT |
+2 |
+2 |
+2 |
+Heat Sink |
+RL |
+2 |
+2 |
+2 |
+Heat Sink |
+LL |
+2 |
+2 |
+1 |
+Small Laser |
+CT(R) |
+1 |
+0.5 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+|
+Totals |
+|
+20 |
+22 |
+|
+Overview: |
+Just because i thought i couldn't make a 50 ton marauder look alike :P |
+Capabilities: |
+its got armor and guns prolly more like a Marik maching |
+Battle History: |
+use it and gic me feed back
+|
+|
+User Reviews
+5/27/2008
+Ice Hellion
+A bit too heavy.
+I agree with Prince of Darkness: I went for my own Mini Marauder and ended with a 45 tons going 5/8 with a Light Engine, Single Heat Sinks, Ferro Fibrous and only energy weapons (2 Medium Lasers, 2 Medium Pulse ones and 1 Large Laser).
+5/27/2008
+Prince of Darkness
+I like playing around with "Mini-mechs" myself, just to see if one can keep the original spirit alive within a new incarnation of a design. Of course there are problems, and this one carries all of the problems mini's possess. The heat effeciency is very low, and most of the weapons probably would go on a standard Marauder anyway.
+I think that if you wanted a "mini-mad", you might want to go for paired MPL-ER ML in the arms, and use either an Ultra AC/5 or Rotarty AC/5 (the latter might be too hard to do) while keeping the speed up (try 5/8), or use light PPC's.
+The low armor I wonder about; on one hand, it links it to the Marauder. On another, it degrades battle preformance. Maybe an extra 2.5 tons, if posssible? Then it would still be low, but not too terrbile.

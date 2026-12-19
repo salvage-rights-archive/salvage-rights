@@ -1,0 +1,517 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8358
+WAYBACK CAPTURE: 20071013122052
+FILE: pages/solaris7/s7_design_battlemech_8358.html
+TITLE: Skirmish SKM-5H
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8358
+SUNDAY, APRIL 29, 2007
+UPDATE: 6/22/2007
+227 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8358]
+|
+Skirmish SKM-5H |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+truegrit |
+Armory: |
+ViMH Designs |
+|
+Faction Availability |
+|
+Star League |
+Star League |
+|
+Terran Hegemony |
+Star League |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE DECEMBER 27, 2751 |
+** FOR LOKI USE ONLY ** |
+|
+|
+Mass: 35 tons
+Chassis: Lucellian Original Light
+Power Plant: Omni 175
+Cruising Speed: 54 kph
+Maximum Speed: 86 kph
+Jump Jets: Northrup 750
+Jump Capacity: 150 meters
+Armor: Valiant Lamellor
+Armament:
+1 RAMTech 1200 Large Laser
+2 Holly-5 LRM Launchers
+Manufacturer: Lucellian Weapons Co.
+Primary Factory: Unknown
+Communications System: Wideband Comm7
+Targeting System: FindersKeepers Maximum
+Overview:
+The newest Hegemony-wide RFP for 'Mechs could not have come at a better time for Lucellian Weapons Co. A smaller, privately-owned defense contractor, it started as a licensee for a useful APV design in the earlier years of the Hegemony. Thanks to being in the right part of space, it took advantage of the technological advances within the Hegemony as it grew its own business, first in developing production lines for a stripped down versions of its mainstay vehicle to more advanced weapon systems to completely new designs. Although the Lucella family has always been intensely passionate about keeping the business growing, Howard Lucella, the current CEO's father, was a poor judge of character and made unfortunate deals with backers that eventually forced the company to scale back its operations considerably. Never a powerhouse, it began a slow descent as the bigger companies consolidated, passing it up for juicier fare.
+The Lucellas' dream was always to produce a proprietary BattleMech. The lean years that the slipping assets produced made the survival of the company itself in doubt, let along make one of the most capital-intensive products on the market. But the ray of light came when the Star League began to gear up for military ventures. With all proposals welcome, James Lucella has nothing to lose. This one contract could bring his company back into the game, so he had to take the risk. Focusing for months, his engineers finally produced a light 'Mech entrant, the Skirmish
+Capabilities
+Seeing the market for scouts fairly heavily saturated by other manufacturers and limited by resources, Lucella knew he could not compete with the likes of the Wasp, Mongoose or Mercury. Instead he ordered his team to focus on the other uses for a light unit, harrassment and skirmishing. With the only speed requirement being enough mobility to hit-and-run, the Skirmish has a noticeable slower ground speed than many of its contemporaries. However, a 150-meter jump radius, allows it to quickly move itself out of harm's way. That ability comes in handy as it is meant to accompany frontline units into battle, closing in to the enemy in advance to separate their lines before fading back and using terrain to corral the opponents into disadvantaged positions.
+To that end, the Skirmish also mounts a hard-hitting large laser, a formidable weapon for its size. Able to menace the armor of common medium units, and even some heavies, it can open up holes before an enemy knows what's happening. The left torso placement makes the unit look quite unbalanced, but a unique engine configuration allows the conduits and cooling appatus to branch out on the other side, keeping the 'Mech solid and steady.
+In its secondary role, the Skirmish is used to stop the enemy from using similar tactics against its allies. The punch of the laser will stop most fast strikers in their place. The addition of two Holly missile launchers also enables the Skirmish to accurately pick lights apart from afar, safely out of the range of the small calibers usually carried by the likes of the Stinger, etc.
+Variants
+After the prototype was salvaged from its trial by fire, Lucella had time to asses its capabilities. Since he had to rebuild the Skirmish anyway, he decided to go ahead and make some minor adjustments. As as pleasant surprise, the Star League opened up its technology stores and offered support in implementing some of the more advanced materials and equipment. Although the changes were small, the overall performance of the improved Skirmish, dubbed the SKM-5I, are quite noticeable.
+Type: Skirmish SKM-5I |
+|
+|
+Technology Base: Inner Sphere |
+|
+|
+|
+Movement Type: Biped |
+|
+|
+|
+|
+Tonnage: 35 |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+|
+|
+|
+Mass
+|
+Internal Structure: |
+|
+|
+|
+3.5
+|
+Engine: |
+|
+|
+175
+|
+|
+7
+|
+Walking MP: |
+|
+|
+5
+|
+|
+|
+Running MP: |
+|
+|
+8
+|
+|
+|
+Jumping MP: |
+|
+|
+5
+|
+|
+|
+Heat Sinks: |
+|
+|
+11 [22]
+|
+|
+1
+|
+Gyro: |
+|
+|
+|
+|
+2
+|
+Cockpit: |
+|
+|
+|
+|
+3
+|
+Armor Factor: |
+|
+108
+|
+|
+6
+|
+|
+|
+|
+Internal Structure
+|
+Armor Value
+|
+|
+Head |
+|
+|
+3
+|
+8
+|
+|
+Center Torso |
+|
+|
+11
+|
+15
+|
+|
+Center Torso (rear) |
+|
+|
+5
+|
+|
+R/L Torso |
+|
+|
+8
+|
+12/12
+|
+|
+R/L Torso (rear) |
+|
+|
+4/4
+|
+|
+R/L Arm |
+|
+|
+6
+|
+10/10
+|
+|
+R/L Leg |
+|
+|
+8
+|
+14/14
+|
+|
+|
+|
+|
+|
+|
+|
+Weapons and Ammo |
+|
+Location
+|
+Critical
+|
+Tonnage
+|
+LRM 5 |
+|
+|
+RA
+|
+1
+|
+2
+|
+LRM 5 |
+|
+|
+LA
+|
+1
+|
+2
+|
+ER Large Laser |
+|
+|
+LT
+|
+2
+|
+5
+|
+Ammo (Swarm LRM 5) 24 |
+|
+CT
+|
+1
+|
+1
+|
+Type: Skirmish SKM-5H |
+|
+|
+Technology Base: Inner Sphere |
+|
+|
+|
+Movement Type: Biped |
+|
+|
+|
+|
+Tonnage: 35 |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+|
+|
+|
+Mass
+|
+Internal Structure: |
+|
+|
+|
+3.5
+|
+Engine: |
+|
+|
+175
+|
+|
+7
+|
+Walking MP: |
+|
+|
+5
+|
+|
+|
+Running MP: |
+|
+|
+8
+|
+|
+|
+Jumping MP: |
+|
+|
+5
+|
+|
+|
+Heat Sinks: |
+|
+|
+11
+|
+|
+1
+|
+Gyro: |
+|
+|
+|
+|
+2
+|
+Cockpit: |
+|
+|
+|
+|
+3
+|
+Armor Factor: |
+|
+96
+|
+|
+6
+|
+|
+|
+|
+Internal Structure
+|
+Armor Value
+|
+|
+Head |
+|
+|
+3
+|
+8
+|
+|
+Center Torso |
+|
+|
+11
+|
+13
+|
+|
+Center Torso (rear) |
+|
+|
+5
+|
+|
+R/L Torso |
+|
+|
+8
+|
+11/11
+|
+|
+R/L Torso (rear) |
+|
+|
+4/4
+|
+|
+R/L Arm |
+|
+|
+6
+|
+9/9
+|
+|
+R/L Leg |
+|
+|
+8
+|
+11/11
+|
+|
+|
+|
+|
+|
+|
+|
+Weapons and Ammo |
+|
+Location
+|
+Critical
+|
+Tonnage
+|
+LRM 5 |
+|
+|
+RA
+|
+1
+|
+2
+|
+LRM 5 |
+|
+|
+LA
+|
+1
+|
+2
+|
+Large Laser |
+|
+|
+LT
+|
+2
+|
+5
+|
+Ammo (LRM 5) 24 |
+|
+CT
+|
+1
+|
+1
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Fabrizo |
+0 |
+6/26/2007 |
+|
+Nice fire support Light. The same missile power as a Valkyrie and a ERLL to boot. The Swarm's will be a nasty surprise for an unwary foe. |
+Samak |
+5 |
+5/2/2007 |
+|
+I like this little 'Mech, it would make a good harrasser. While it lacks the close range weaponry common on lights, it is a good design that fills a need. Good job |
+Ice Hellion |
+4 |
+5/1/2007 |
+|
+Nice armor, an average mobility for the class but quite a heavy firepower.
+It has more firepower than the Valkyrie while being equal to it in the other departments.
+Nice job. |
+Lonely Coyote |
+5 |
+4/30/2007 |
+|
+Be daring! Put the LRM Ammo in the Head, so that you have room in the CT for the Large Laser! (j/k) :P
+This would make a nice support 'Mech for a scouting Lance. As a harrasser, it shouldn't have too much difficulty keeping its distance from the heavier 'Mechs that it is intended to see. Decent armor allows it to take a couple of hits, and survive to retreat to harrass another day. |
+Warhawk |
+0 |
+4/30/2007 |
+|
+Interesting indeed. Good armor and a good armament as well. Things could get very interesting, especially if you get ambushed by the "evil" Big 5's `Mechs, but the LL makes that dicey.
+Nice job. |
+Ironraven |
+0 |
+4/29/2007 |
+|
+Slick! The weapons fit might not be optimal at close range but it is effective, while it is devistating at range. Decent speed and armour. My only concern is that it will run hot, but if it does well, that can be improved in the future. Not perfect, but it has great promise. |
+Cypher Himura |
+0 |
+4/29/2007 |
+|
+Hmm, mobile fire support. Interesting concept...and with good armor to boot. Interesting fluff as well.
+|
+|

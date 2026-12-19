@@ -1,0 +1,545 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=342
+WAYBACK CAPTURE: 20050906145942
+FILE: pages/solaris7/s7_design_battlemech_342.html
+TITLE: Heimin HMN-K1
+
+Heimin - HMN-K1 : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #342
+SATURDAY, JUNE 21, 2003
+UPDATE: 10/24/2004
+80 DOWNLOADS
+Heimin HMN-K1 |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+50 Tons |
+Designer: |
+Orochi Cavalcanti |
+Armory: |
+Orochi Teppo - Marshdale |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+BATTLEROM IMAGE DECEMBER 29, 3060 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+ICE 100 |
+6T |
+Gyro: |
+Standard |
+1T |
+Walk: |
+2 MP |
+Run: |
+3 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+10  |
+10T |
+|
+0 in Engine |
+|
+Internal Structure |
+Armor |
+|
+UtilityMech |
+Standard |
+Tons |
+10 |
+4 |
+Head |
+3 |
+7 |
+Center Torso |
+16 |
+8/3 |
+L/R Torso |
+12 |
+7/2 |
+L/R Arm |
+8 |
+6 |
+L/R Leg |
+12 |
+8 |
+|
+HMN-K1 |
+Battle Value: |
+322 |
+|
+C-Bill Cost: |
+2,040,874 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Small Laser |
+LA |
+1 |
+0.5 |
+1 |
+CASE |
+LA |
+1 |
+0.5 |
+2 |
+Rocket Launcher/10 |
+LT |
+2 |
+1 |
+1 |
+Lift Hoist |
+LT |
+3 |
+3 |
+3 |
+Coolant Pod |
+LT |
+3 |
+3 |
+1 |
+Machine Gun |
+RA |
+1 |
+0.5 |
+1 |
+Ammo (Machine Gun) 100 |
+RA |
+1 |
+0.5 |
+1 |
+LRM-5 |
+RT |
+1 |
+2 |
+3 |
+Ammo (LRM-5) 24 |
+RT |
+3 |
+3 |
+4 |
+Heat Sink |
+RT |
+4 |
+4 |
+1 |
+Flamer |
+H |
+1 |
+1 |
+2 |
+Heat Sink |
+CT |
+2 |
+2 |
+2 |
+Heat Sink |
+LL |
+2 |
+2 |
+2 |
+Heat Sink |
+RL |
+2 |
+2 |
+|
+Totals |
+|
+27 |
+15 |
+HMN-K2 |
+Battle Value: |
+380 |
+|
+C-Bill Cost: |
+1,949,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+CASE |
+LA |
+1 |
+0.5 |
+1 |
+Hatchet |
+RA |
+4 |
+4 |
+1 |
+Machine Gun |
+RA |
+1 |
+0.5 |
+1 |
+Ammo (Machine Gun) 100 |
+RA |
+1 |
+0.5 |
+1 |
+Flamer |
+H |
+1 |
+1 |
+3 |
+Rocket Launcher/10 |
+RT |
+3 |
+1.5 |
+3 |
+Coolant Pod |
+LT |
+3 |
+3 |
+1 |
+Lift Hoist |
+LT |
+3 |
+3 |
+4 |
+Heat Sink |
+RT |
+4 |
+4 |
+2 |
+Heat Sink |
+CT |
+2 |
+2 |
+2 |
+Heat Sink |
+LL |
+2 |
+2 |
+2 |
+Heat Sink |
+RL |
+2 |
+2 |
+|
+Totals |
+|
+28 |
+15 |
+HMN-K3 |
+Battle Value: |
+339 |
+|
+C-Bill Cost: |
+2,010,874 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Small Laser |
+LA |
+1 |
+0.5 |
+1 |
+CASE |
+LA |
+1 |
+0.5 |
+1 |
+Machine Gun |
+RA |
+1 |
+0.5 |
+1 |
+Ammo (Machine Gun) 100 |
+RA |
+1 |
+0.5 |
+1 |
+Logger Chainsaw |
+RA |
+5 |
+5 |
+1 |
+Flamer |
+H |
+1 |
+1 |
+1 |
+Lift Hoist |
+LT |
+3 |
+3 |
+3 |
+Coolant Pod |
+LT |
+3 |
+3 |
+2 |
+Rocket Launcher/10 |
+RT |
+2 |
+1 |
+4 |
+Heat Sink |
+RT |
+4 |
+4 |
+2 |
+Heat Sink |
+CT |
+2 |
+2 |
+2 |
+Heat Sink |
+LL |
+2 |
+2 |
+2 |
+Heat Sink |
+RL |
+2 |
+2 |
+|
+Totals |
+|
+28 |
+15 |
+HMN-K4 |
+Battle Value: |
+368 |
+|
+C-Bill Cost: |
+1,994,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+CASE |
+LA |
+1 |
+0.5 |
+1 |
+Machine Gun |
+RA |
+1 |
+0.5 |
+1 |
+Ammo (Machine Gun) 100 |
+RA |
+1 |
+0.5 |
+1 |
+Flamer |
+H |
+1 |
+1 |
+1 |
+Lift Hoist |
+LT |
+3 |
+3 |
+3 |
+Rocket Launcher/10 |
+LT |
+3 |
+1.5 |
+3 |
+Coolant Pod |
+LT |
+3 |
+3 |
+4 |
+Cargo Pod |
+RT |
+4 |
+4 |
+4 |
+Heat Sink |
+RT |
+4 |
+4 |
+2 |
+Heat Sink |
+CT |
+2 |
+2 |
+2 |
+Heat Sink |
+LL |
+2 |
+2 |
+2 |
+Heat Sink |
+RL |
+2 |
+2 |
+|
+Totals |
+|
+28 |
+15 |
+|
+Overview: |
+After the liberation of Marshdale from Smoke Jaguars domain in 3059, the Draconis Combine found the planet nearly destroyed. As their main objective was to maintain the warrior caste ready to combat, the conquered planet was only a resource of material for the war, then everything absolutely not necessary was salvaged, destroyed or converted into war supplies. Formal economy no more existed and the citizens were plagued by misery and food shortages.
+The farm products were mainly shipped off to their troops. The heavy Industries of the planet that could be modified for the Jaguars purposes so were, the others were salvaged or destroyed. At the end, Orochi Teppo complex was the only working major industry of the planet and some of its lines were rebuilt to produce clan mechs.
+After helping the DCMS troops to seize the control of the complex with only minor causalities, Orochi's technicians managed to put its main lines in production. Their primary goals were:
+Rebuild the trade routes to get external resources
+Help the planet reconstruction
+Orochi began the process sending some of its teams to other industrial complexes to help their reconstructions. Sometimes these teams had to work in hostile neighborhoods because the hand weapons that helped DCMS attack are now in the hands of hungry citizens. With the government agencies being rebuilt, riots and urban warfare were common and those were destroying some of the rebuilding work.
+Orochi Teppo’s answer to this problem was the Heimin. It was designed as a cheap mech to be used in reconstruction work and as a police force against riots if necessary. Their main function is to be the strong hand of the reconstruction teams, salvaging usable items, transporting equipment, building structures and demolishing those badly damaged.
+The result design was a bulk, multifunction, 50 Ton Mech. That was not so cheap as intended at first, but it uses only resources and equipment Orochi already has in its depots and junkyards, always because the clanners classified them as archaic or third class.
+|
+Capabilities: |
+Designed as a multifunction Utility Mech, the Heimin has the abilities and tools necessaries to help a government with everyday labor and riot control. It has an impressive tonnage for a Utility Mech, which allows it to lift and transport up to 25 Ton of equipments or cargo.
+Its standard hand actuators in the hands of an able jock controller could be very useful in constructions or working with big structures.
+One big problem in every reconstruction process is the cleaning at the beginning. Badly damaged structures, gas leaks, fire and other dangerous things need to be taken care of before you could do anything. Then, three standard coolant pods and a specially designed exhaustion nozzle allow its use in the firefight role, mainly at open areas or great buildings. More resistant or weighted pieces could be destroyed at low costs with a Diverse Optics Laser assembled in the left arm.
+Those characteristics are sufficient to make the Heimin a good work mech, but it has to do more than that, it has to help the government in dealing with crowds and riots. When its 50 Ton is not sufficient, the Heimin can use two deadly and much feared anti-infantry arguments to make the crowd think twice, an Orochi Teppo Gattling Machine Gun and a Zippo Flamer. But if a less lethal approach is desired, the Heimin has resources to deal with it too, as it could use smoke or some moral effect grenades to disperse them.
+The Heimin was not designed to a combat field, and it has neither the mobility nor the armor necessaries to be there. But if it was really necessary, it could be used as a support element to the assault mechs or as an infantry light protection. But its better use is behind the friend lines, dealing with the destruction caused by the combat, helping fallen units and scavenging.
+Obs 1 : It is 1 ton underweight because the S7 engine is not including the Power Amplificator tonnage for UtilityMechs.
+Obs 2 : The Rocket Launcher/10 represents a standard grenade launcher.
+Obs 3 : The 0.5 Ton CASE into the left arm represents the Orochi Teppo Pod Exhaustor Extinguisher.
+Orochi Teppo Pod Exhaustor Extinguisher
+Cost : 5.000,00 CBills
+Criticals : 1
+Weight : 0.5 Ton
+Level : 2
+Overview
+The Pod Exhaustor Extinguisher is just a pressure valve to control the exhaustion process of a Coolant Pod, allowing its the use as a heavy fire extinguisher.
+The equipment has no other use than fire combat.
+History
+The system was developed for the Heimin, an 50 ton UtilityMech developed by Orochi Teppo Armories in 3060 to help the reconstruction process of the words battered by the Clan invasion.
+Game Notes
+The pilot could use it to spray a pod content over an area or building. Each pod allows the control of one fire hex. The extinguisher could be used as a spray or as jet pressure that could reach 60 meters. |
+Configuration / Variants: |
+All Heimin variants were designed over the same 50 Ton Utility Mech chassis and a 10 Magna Classic I.C.E. Three coolant pods with a specifically designed exhaustor and a Zippo Flamer allow the Heimin to act as a firefighter.
+One cargo lift hoister to transport up to 25 Tons and a standard Machine Gun complete the base configuration.
+Type/Model : Heimin HMN-K
+Tech : Inner Sphere / 3060
+Config : Biped BattleMech
+Rules : Level 3, Standard design
+Mass : 50 tons
+Manufacturer : Orochi Teppo
+Location : Marshdale
+Chassis : Orochi Teppo Utility 'Mech
+Power Plant : 100 GM Classic I.C.E.
+Walking Speed : 21,6 km/h
+Maximum Speed : 32,4 km/h
+Jump Jets : None
+Jump Capacity : 0 meters
+Armor Type : Durallex Standard
+Heat Sinks : 10 Single (2 RL, 2 LL, 6 RT)
+Communications System : Sipher CommSys 1
+Targeting & Tracking System : Matabushi Citizen
+Equipment :
+1 Orochi Teppo Pod Exhaustor Extinguisher* (LA)
+1 Orochi Teppo Cargo Lift Hoist (LT)
+1 Zippo Flamer (H)
+3 Coolant Pod (LT)
+Armament :
+1 Orochi Teppo Gattling Machine Gun (RA)
+0,5 Ton Machine Gun Ammo (RA)
+The first Heimin design, HMN-K1, was assembled to deal with large riots equipped with anti-mech weapons. It mixes one Small Laser to deal with heavy demolition without dispending ammunition, two Grenade Launchers to deal with crowd control, and a Shigunga LRM 5 with three Tons of ammunition and a pilot control to choose the ammo type at each reload.
+The LRM 5 allows the Heimin to deal with anti-mech armed riots at distance and with city gangs running in fast civilian vehicles. Loaded with special ammunition, like flare or smoke, it could be useful in night missions.
+Variant HMN-K1
+Total Cost : 2.040.874 C-Bills
+Battle Value : 322
+Armament :
+1 Diverse Optics Type 10 Small Laser (LA)
+1 Shigunga LRM 5 (RT)
+3 Ton LRM 5 Ammo (RT)
+2 Orochi Teppo Grenade Launchers (LT)
+After the riots and armed hot-tempered gangs were controlled, the heavy “crowd control” capabilities of the HMN-K1 showed to be excessive. At the same time, Marshdales authorities ask for a better demolition capability in the Heimin.
+Orochi technicians solved these problems with a new variant of the Heimin, the HMN-K2, where the LRM 5 was changed for a hatchet designed to be used against hardened ruins and rock structures. With the tonnage left, they added another Grenade Launcher and changed the Small Laser for a medium version.
+The result was a Heimin that lost only its long-range capabilities, but that is better fit to the heavy demolition function.
+Variant HMN-K2
+Total Cost : 1.949.000 C-Bills
+Battle Value : 380
+Armament :
+1 Diverse Optics Medium Laser (LA)
+1 Hatchet (RA)
+3 Orochi Teppo Grenade Launchers (RT)
+When the Heimin began to be sold to other worlds, Orochi was asked to modify it to deal with forests. That modification was named Heimin HMN-K3.
+Looking at the HMN-K1 and the modifications done to reach the HMN-K2, Orochi´s technicians chose the simple approach to that new alteration: they just changed the LRM 5 for another hand device, more adaptable to deal with forests, an old logger chainsaw design produced in the factory 20 or more years before.
+The modification was so simple that they could begin the production of the HMN-K3 less than a month after the request.
+Variant HMN-K3
+Total Cost : 2.010.874 C-Bills
+Battle Value : 339
+Armament :
+1 Diverse Optics Type 10 Small Laser (LA)
+1 Logger Chainsaw (RA)
+2 Orochi Teppo Grenade Launchers (RT)
+The HMN-K4 was another variant designed by a customer request. A world not attacked by the clanners wanted some Heimin to help its workers to deal with hostile environments. But they wanted some cargo capability and did not like the hatchet design.
+This modification was easier than that of the HMN-K3. The techs used a HMN-K2 variant as a base, removed the hatchet and included a 4 Ton cargo bay in the space left in the right torso by the LRM 5.
+The world agent could see the first prototype before he returned home, a few days later.
+Variant HMN-K4
+Total Cost : 1.994.000 C-Bills
+Battle Value : 368
+Armament :
+1 Diverse Optics Medium Laser (LA)
+4 Orochi Teppo Cargo Bay(RT)
+3 Orochi Teppo Grenade Launchers (LT)
+|
+Battle History: |
+Meaning commoner or citizen in Japanese, the Heimin could be found in all reconstruction camps after 3060, protecting and helping the foot workers with the hard jobs.
+Every Marshdale citizen who worked in the reconstruction has a tale with this bulky mech. Their relation with it is stronger as ever planned. One tale was about a Heimin supporting a falling structure while all work team goes out there. After the fall, with no victims, the team worked together for nearly 40 hours until the Heimin was liberated from the junk pile and sent to repairs.
+He is one of them, and they know it.
+|
+Deployment: |
+Theodore Kurita himself allowed Orochi Cavalcanti to create a special loan line to help the battered planets, liberated from Smoke Jaguars in Operation Bulldog, to buy this design to their reconstruction teams. Then, a great number of Heimin was shipped mainly to those worlds. Other planet requests for Heimin units were made after its success in this role.
+After 3062, Orochi got a special permission from ISF to sell civilian designs to all others Houses in an effort to improve the Draconis Combine commerce and economy. The Heimin was one of his designs classified as civilian and allowed to be exported.
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Lars |
+0 |
+6/21/2003 |
+|
+That fluff was incredible. The 'Mech itself, looks like something out of Mechwarrior Dark Age, but the whole concept was incredible. I salute you. |
+MajorTom |
+0 |
+6/21/2003 |
+|
+You have entirely to much time on to write that much fluff =). Onto the mech: For a utility mech, I guess its alright, I dunno much about em. For its intended role as part construction mech, part police mech, seems pretty ok. Maybe a little slow, but that's jus me. |
+|

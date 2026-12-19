@@ -1493,6 +1493,14 @@ if os.path.exists(_SOLARIS7_PAGES_PATH):
     PAGES.extend(_s7_data['pages'])
     FAN_CONTENT.extend(_s7_data['fan'])
 
+# The old Solaris7 armories, harvested from the Wayback Machine (2026-12-19)
+_S7_ARMORY_PAGES_PATH = os.path.join(ROOT, 'data', 'solaris7_armory_pages.json')
+if os.path.exists(_S7_ARMORY_PAGES_PATH):
+    with open(_S7_ARMORY_PAGES_PATH, encoding='utf-8') as _s7a_file:
+        _s7a_data = json.load(_s7a_file)
+    PAGES.extend(_s7a_data['pages'])
+    FAN_CONTENT.extend(_s7a_data['fan'])
+
 _FAN_FILES_PAGES_PATH = os.path.join(ROOT, 'data', 'fan_files_pages.json')
 if os.path.exists(_FAN_FILES_PAGES_PATH):
     with open(_FAN_FILES_PAGES_PATH, encoding='utf-8') as _ff_file:

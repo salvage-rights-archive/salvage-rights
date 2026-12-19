@@ -1,0 +1,205 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=17951
+WAYBACK CAPTURE: 20130202091434
+FILE: pages/solaris7/s7_design_battlemech_17951.html
+TITLE: OSPREY II  OSP-31M
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #17951
+SUNDAY, JANUARY 27, 2013
+109 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=17951 ]
+OSPREY II  OSP-31M
+Level: Custom Level 2 / 3085
+Era [Rules]: Clan Invasion [Advanced Rules]
+Technology: Inner Sphere  Biped
+Tonnage: 75 Tons
+Designer: Kokanee
+Armory: Kokanee Consolidated Mechworks
+OSPREY II SSW (Solaris Skunk Werks) File
+Faction Availability
+OSPREY II OSP-31M
+Rules Level: |
+Advanced Rules |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3134 |
+Extinct By: |
+Never |
+Chassis: |
+Hollis Mk III Endo-Steel |
+Power Plant: |
+DAV 300 Fusion XL Engine |
+Cruising Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Durallex Heavy Standard Standard Armor w/ CASE |
+Armament: |
+2 Yankee Weapons Systems LRM-20s |
+6 Martell ER Medium Lasers |
+1 Chaff Pod |
+Manufacturer: |
+Kokanee Consolidated Mechworks |
+Primary Factory: |
+Corey |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+Technology Base: |
+Inner Sphere |
+75.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+15,684,375 C-Bills |
+BV2: |
+1,832 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Endo-Steel |
+4.00 |
+Internal Locations: 6 LA, 4 RA, 2 LL, 2 RL |
+Engine: |
+300 |
+XL Fusion Engine |
+9.50 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+13 (26) - Double (12 in engine) |
+3.00 |
+Heat Sink Locations: 1 RA |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: |
+231 points - Standard Armor |
+14.50 |
+CASE Locations: 1 LT, 1 RT |
+1.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+23 |
+35 |
+Center Torso (rear): |
+|
+11 |
+R/L Torso: |
+16 |
+24 |
+R/L Torso (rear): |
+|
+8 |
+R/L Arm: |
+12 |
+24 |
+R/L Leg: |
+16 |
+32 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Targeting Computer |
+CT |
+-- |
+2 |
+2.00 |
+LRM-20 |
+RT |
+6 |
+5 |
+10.00 |
+LRM-20 |
+LT |
+6 |
+5 |
+10.00 |
+3 ER Medium Lasers |
+RA |
+15 |
+3 |
+3.00 |
+3 ER Medium Lasers |
+LA |
+15 |
+3 |
+3.00 |
+Chaff Pod |
+LA |
+0 |
+1 |
+1.00 |
+@LRM-20 (Semi-G) (18) |
+RT |
+-- |
+3 |
+3.00 |
+@LRM-20 (Semi-G) (18) |
+LT |
+-- |
+3 |
+3.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 8 |
+Points: 18 |
+4 |
+3 |
+3 |
+0 |
+0 |
+3 |
+0 |
+Structure: 3 |
+|
+Special Abilities: CASE, SRCH, ES, SEAL, SOA, LRM 1/2/2, IF 2 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+Design Updated on 2/1/2013 6:28:41 AM
+Design Updated on 1/27/2013 5:32:15 PM
+1/27/2013
+Donteras
+The Art-IV seems wasted if you're going to spend so much time launching semi-g missiles. Perhaps requisitions some units with Narc launchers and trade the Art-IV for something else, perhaps another MPL.
+It also seems a little overcooled since it will probably never fire its LRMs and MPLs at the same time.
+1/27/2013
+Kokanee
+Lost the Art-IV, added two extra ER Med Lasers, a Targeting computer and a chaff pod with the extra tonnage.

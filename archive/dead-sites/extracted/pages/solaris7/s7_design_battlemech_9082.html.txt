@@ -1,0 +1,187 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9082
+WAYBACK CAPTURE: 20071011153110
+FILE: pages/solaris7/s7_design_battlemech_9082.html
+TITLE: Stormcat STR-4M
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9082
+WEDNESDAY, OCTOBER 03, 2007
+UPDATE: 10/3/2007
+27 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9082]
+|
+Stormcat STR-4M |
+Level: |
+Custom Level 1 / 3026 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Reaper |
+Armory: |
+Industrial Republic Armory |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JUNE 13, 3030 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 175 |
+7T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Standard Heat Sinks: |
+15  |
+5T |
+|
+7 in Engine |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+3.5 |
+7 |
+Head |
+3 |
+9 |
+Center Torso |
+11 |
+14/5 |
+L/R Torso |
+8 |
+11/5 |
+L/R Arm |
+6 |
+12 |
+L/R Leg |
+8 |
+14 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+SRM-4 |
+CT |
+1 |
+2 |
+1 |
+Ammo (SRM-4) 25 |
+LT |
+1 |
+1 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+5 |
+Heat Sink |
+RT |
+5 |
+5 |
+3 |
+Heat Sink |
+LT |
+3 |
+3 |
+|
+Totals |
+|
+17 |
+7.5 |
+|
+Overview: |
+Developed soon after the first STR-3M rolled off the assembly line, the STR-4M Stormcat is probably the best variant of the Light-class designs in the series. Although the first STR-4M didn't enter into production until late 3030, with the first one reaching an AFFC unit on 28 December 3030, it soon proved itself a good investment by the Federated Commonwealth. |
+Capabilities: |
+The heaviest of the Light-class Stormcats at 35 tons, the STR-4M has the same speed as the other Light Stormcats, but it brings back the mobility of the STR-2M. Mounting a total of five Jump Jets (as compared to the 4 carried by the STR-3M), it also adds two more Heat Sinks to handle the increased heat, as well as mounting a half-ton more armor than the STR-3M, giving it slightly superior protection and a slightly increased battlefield longevity. |
+Configuration / Variants: |
+STR-1M (Original 20-ton variant)
+STR-2M (25-ton Jump-capable variant)
+STR-3M (30-ton Jump-capable variant/w 2.5 tons more armor)
+STR-4M (35-ton Jump-capable variant/w 7 tons total armor) |
+Battle History: |
+Once the STR-4M began reaching border units, Stormcat lances were reorganized to contain one of each of the 4 variants, with the STR-4M becoming the lance leader's 'Mech. Since its mobility matches that of the STR-2M, the two variants often operate together. Combine scout 'Mechs would see one Stormcat and move to attack it, only to be ambushed by the three Jump-capable variants. Capellan scout 'Mechs would only return to their main force in pieces, if at all. |
+Deployment: |
+AFFC units stationed along the Combine, Capellan, and FWL borders. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+10/4/2007 |
+|
+I do agree with ArcAngel on the overcooling and the replacement of one Heat Sink for another Medium Laser.
+This would give this 'Mech some more firepower (something that it needs if it wants to compete in the 35 tons category).
+Maybe you could explain a bit more why all these Stormcat versions are getting heavier. |
+ArcAngel |
+0 |
+10/3/2007 |
+|
+Hmm. I Like this Stromcat better than the other ones you have posted. It has decent mobility, good armour and good armament, but it is over-cooled; literally, it cannot produce the 15 heat it can cool (2 ML=6, SRM4=3, JJ=5, total=14). I'd lose a single heat sinks for another medium laser. This would give you a heat potential of 17 when jumping, and 12 when running, which is quite good for a lv1 mech. |
+|

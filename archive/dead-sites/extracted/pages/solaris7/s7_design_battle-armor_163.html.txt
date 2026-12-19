@@ -1,0 +1,130 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=163
+WAYBACK CAPTURE: 20061217121259
+FILE: pages/solaris7/s7_design_battle-armor_163.html
+TITLE: Peacemaker PA SWAT
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #163
+SUNDAY, FEBRUARY 20, 2005
+915 DOWNLOADS
+Peacemaker PA SWAT |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere PA(L) Humanoid |
+Designer: |
+User M.T. |
+Armory: |
+New Syrtis Armor Works |
+Peacemaker PA HMB (Heavy Metal Battle Armor) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE DECEMBER 27, 3069 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+Classic BattleTech Battle Armor Technical Readout
+VALIDATED
+Type/Model: Peacemaker PA SWAT
+Tech/Era: Inner Sphere / 3067 / CBT Rules
+Chassis Type: Humanoid
+Weight Class: PA(L)/Exoskeleton (0 - 400 kg)
+Rules: Level 2, Standard design
+Ground Speed: 32.4 km/h
+Jump Capacity: 90 meters
+Armor Type: Standard Stealth
+R&D Start Date: October 3069
+Prototype Design and Production: January 3070
+Standard Production: March 3070
+==Overview:==
+With the success of their Crimson Fist, and Commando light battle
+armor DHHI was approached by several law enforcement agencies
+inquiring about an even lighter design.
+There are limitations to what the human body can do, and so DHHI
+began experimenting with several Exoskeleton prototypes. After a
+relatively short period, they were able to come up with a working
+chassis.
+The Peacemaker gets it's name from the legendary weapon used on
+terra's wild north american frontiers. This named proved
+particularly apt given the design's primary mission.
+==Capabilities:==
+DHHI wanted to create a specialized SWAT model so they started
+with a standard stealth armor package. The exact make up of the
+armor plating is classified, but consists of heat supression
+technology as well as RAM. Designers worked furiourly on reducing
+the design's audible signature as well. Over a month was spent on
+removing any chance a target might hear the approaching design.
+Given that a SWAT team would need to act swiftly should they need
+to use force, the design team gave it one of the most impressive
+ground speed currently available. They also mounted a jump pack
+on the rear and legs of the design, and a self deploying parafoil
+should the tactical situation call for it.
+Once a team reaches the target, they would employ anything from
+stun grenades to door breaching charges, and standard manipulators
+were too clumsy to handle these devices. So the design equipped
+the Peacemaker with armored gloves, improving the design's manual
+dexterity.
+A primary weapon can be carried in the right hand, which is
+usually some sort of heavily modified (i.e. silenced) carbine or
+sub-machine gun. There is space on the chassis for a secondary
+weapon to be carried, which is usually a back-up weapon should the
+primary become unusable.
+There is little room on the Peacemaker for it to carry ammunition
+internally, so spare clips, flashlights, stun grenades, are
+usually carried on a web-harness on the design's torso.
+The Peacemaker's helmet is where the real technology lies. It's
+intergrated night vision/IR/Thermal imaging viewer is integrated
+into a HUD. Comms are all funneled through the AT-90 encrypted
+radio. This short range frequency hopping device has proven
+effective in even the most adverse of conditions.
+SWAT personnel from several large law enforcement agencies were
+called in at various stages to provide valuable feedback on the
+design.
+==Deployment==
+The cost is what will limit this design from becoming widespread.
+Small municipalities would not be able to afford the price tag of
+a squad of these machines.
+------------------------------------------------------------------
+Type/Model: Peacemaker PA SWAT
+Equipment: Slots Mass
+Chassis Type: PA(L) Class Humanoid                 0 80
+Motive System: Ground Movement (3 MP)               0 50
+Jump Jets (3 MP)               0 75
+Parafoil (Body)                      1 35
+Armor Type:    2 Points Standard Stealth            4 120
+Manipulators:
+Left Arm:    Armored Glove                        0 0
+Right Arm:   Armored Glove                        0 0
+Weapons and Equipment Loc Shots Slots Mass
+------------------------------------------------------------------
+(Anti-Personnel Weapon Space)        Rt Hand          0 0
+Anti-Personnel Weapon Mount          Body           1 5
+(Anti-Personnel Weapon Space)       Body             0 0
+------------------------------------------------------------------
+TOTALS:                                      6 365
+Slots & Mass Left:                                   0 35
+Calculated Factors:
+Total Cost: 438,500 C-Bills, Including Trooper
+Training Costs of 150,000 C-bills
+Battle Value: 8 (32 for 4) Weapon Value: 2 (Ratio=.25)
+Cost per BV: 36,062.5 (w/o Trooper Training costs)
+Damage Factors: SRDmg = 0 MRDmg = 0 LRDmg = 0
+Mechanized: Travels on OmniMechs
+Attacks: Can perform Swarm and Leg attacks
+BattleForce2: Class: IB MP: 3J Armor/Structure: 1 / 0
+Damage PB/M/L: -/-/- Overheat: 0
+Point Value: 0 Specials: mec, car4
+CBT:RPG Data: Armor Value (M/B/E/X): 4/5/6/5 Coverage: Full
+IR: +6, ECM: +6, Camo: 0
+Melee AP: 0, Target Size Modifier: 0
+Movement Modifiers:
+Walking: +4, Running: +8, Sprinting: +12
+Jump: 90 m/turn
+Attribute Modifiers: STR: 0, DEX: 0, RFL: 0
+Equipment Rating: E/E/E
+Created by HeavyMetal Battle Armor
+|
+|
+|

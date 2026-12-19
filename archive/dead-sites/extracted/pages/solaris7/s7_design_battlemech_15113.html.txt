@@ -1,0 +1,354 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=15113
+WAYBACK CAPTURE: 20110513034648
+FILE: pages/solaris7/s7_design_battlemech_15113.html
+TITLE: Hussar IIC
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15113
+SUNDAY, MAY 08, 2011
+119 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15113 ]
+Hussar IIC
+Level: Custom Level 2 / 3058
+Era [Rules]: Clan Invasion [Era Specific]
+Technology: Clan  Biped
+Tonnage: 30 Tons
+Designer: godmoo
+Armory: Trans Universal Exports
+Level:Custom Level 3 / 3055
+Era [Rules]:Clan Invasion [Introductory]
+Technology:Clan Biped
+Tonnage:30 Tons
+Designer: godmoo
+Armory: Trans Universal Exports
+After the Refusal war between the Wolfs and Jade falcons the losses were so sever that both toumans began looking to alternative methods to restock and regain strength before the other clans moved in for the kill. The Clans began working with the secret organization of TransUniversal in a secret agreement Trans-Universal agreed to refit the  mothball cache of old Starleague mechs left over after the wars that brought about the Clans. One platform that survived in atleast moderate numbers was the StarLeague Hussar HSR 200-D. TransUniversal set about upgrading the mechs to a Clan level Technology Mech after 2 yrs they came up with the, Hussar IC the platform was fairly successful but more in the form of a ruse than a actual useful Mech system. The sucessful plans of the Hussar IC inspired Transunion to come up with the Hussar IIC though the upgrades were so substantial that TransUnion was forced to simply start a new production line this caused serious delays in production and delivery. By the time the first units arrived in Clan toumans Both the Wolfs and Jade Falcons were no longer in need. However they have found other buyers in the clans. Though Exact numbers are unknown it is known that several have found thier way to the dezgra units of the clans and may have even found its way to clan pirates, This has not gone over well with the grand counsil but currently they are preoccupied with other matters so have not confronted TransUnion about the matter.   Given Transunions indiscriminant sales it will be most intresting to see if they begin selling to other pirate units across the Periphery and Inner Sphere,  If they do pirate groups could become much more successful much to they annoyance of the Clans and Innersphere houses.
+The Mech is very quick and a very good hit and run platform which is why the dezgra units and pirate units have been so keen to get thier hands on the mech. With the ability to run/walk 180 km/h atleast for short time frames the mechs have been used several times race upto a warehouse blast an opening in the walls shoot up the guards grab supply pods and dash out before anyone can respond. In a battlefield form it works quite well as a recon mech but is only lightly armed, though its armor protection is better than average and its speed is fast enough to avoid most heavy weapons mechs.   Though some have commented on the fact that the mech can't jump the designers respond by reminding the commentors that the Hussars speed is fast enough that it really doesnt need them and jumpjets would not fit  given the endosteel and ferrofiberous armor. Little own the fact that they would have to strip the mechs weapons down to a unusable level.
+Rules Level:
+|
+Introductory
+|
+Technology Base:
+|
+Mixed
+|
+Chassis Config:
+|
+Biped
+|
+Production Year:
+|
+3066
+|
+Extinct By:
+|
+Never
+|
+Chassis:
+|
+Benztrov-Clan Ultralight refit
+|
+Power Plant:
+|
+Hunter 270 XL Fusion Engine Clan Tech level
+|
+Cruising Speed:
+|
+96.0 km/h
+|
+Maximum Speed:
+|
+150.5 km/h (198.2km/h)
+|
+Jump Jets:
+|
+None
+|
+Jump Capacity:
+|
+0 meters
+|
+Armor:
+|
+Victory Anchor 2 FF/ Retrofit
+|
+Armament:
+|
+|
+1 Large Pulse Laser
+|
+|
+2 SRM 2 Streak / W 1 ton of Ammo
+|
+|
+1 Machine Gun/ W .5 ton of Ammo
+|
+|
+|
+|
+Manufacturer:
+|
+Trans Universal Exports
+|
+Primary Factory:
+|
+Unkown
+|
+Communications System:
+|
+Privateer 2
+|
+Targeting and Tracking System:
+|
+Dash and Grab Alpha
+|
+Technology Base:
+|
+Clan
+|
+|
+30.00
+|
+Chassis Config:
+|
+Biped
+|
+Cost:
+|
+C-Bills
+|
+BV2:
+|
+|
+Tech Rating/Era Availability:
+|
+D/C-E-D
+|
+|
+|
+|
+|
+Equipment
+|
+|
+|
+Mass
+|
+Internal Structure:
+|
+Endo
+|
+|
+1.50
+|
+Engine:
+|
+270
+|
+XL Fusion Engine Clan Tech
+|
+7.50
+|
+Walking MP:
+|
+9
+|
+|
+|
+Running MP:
+|
+14 (18)
+|
+|
+|
+Jumping MP:
+|
+0
+|
+|
+|
+Heat Sinks:
+|
+10- Double (10 in engine)
+|
+|
+2.00
+|
+|
+|
+|
+|
+Gyro:
+|
+Standard
+|
+|
+3.00
+|
+Cockpit:
+|
+Standard
+|
+|
+3.00
+|
+Actuators: L: SH+UA R: SH+UA LLA LRA RH LH
+|
+|
+|
+|
+Armor:
+|
+86 points FF
+|
+|
+4.50
+|
+|
+|
+Internal
+|
+Armor
+|
+|
+|
+Structure
+|
+Factor
+|
+Head:
+|
+|
+3
+|
+9
+|
+Center Torso:
+|
+|
+10
+|
+12
+|
+Center Torso (rear):
+|
+|
+|
+7
+|
+R/L Torso:
+|
+|
+7
+|
+9
+|
+R/L Torso (rear):
+|
+|
+|
+3
+|
+R/L Arm:
+|
+|
+5
+|
+7
+|
+R/L Leg:
+|
+|
+7
+|
+10
+|
+Weapons and Ammo
+|
+Location
+|
+Heat
+|
+Criticals
+|
+Tonnage
+|
+Large Pulse Laser
+|
+CT
+|
+10
+|
+2
+|
+6.00
+|
+SRM-2 Streak
+|
+LT
+|
+1
+|
+1
+|
+1.00
+|
+SRM-2 Streak
+|
+RT
+|
+1
+|
+1
+|
+1.00
+|
+Machine Gun
+|
+LA
+|
+0
+|
+1
+|
+.25
+|
+SRM-2 Streak Ammo (50)
+|
+RT
+|
+0
+|
+1
+|
+1.00
+|
+Machine gun Ammo (100)
+|
+LT
+|
+0
+|
+1
+|
+.50
+|
+Hussar IIC
+Level:Standard Level 1 / 3055
+Era [Rules]: 3067 +[Introductory]
+Technology: Clan Biped
+Tonnage: 30 Tons
+Designer:Godmoo
+Armory:Trans Universal
+Capabilites
+Overview
+Hussar IIC
+User Reviews
+5/8/2011
+Donteras
+Aren't IIC units supposed to be second line? If so, then the XL seems out of place here.
+5/8/2011
+Ice Hellion
+I would either go for more speed or a targeting computer.
+Such are the ways of the Hussar :D
+*Edit*
+Most of the time yes but I guess that for the Hussar, the best model to upgrade would be the Royal one (with a XL Engine).
+Design Updated on 5/8/2011 3:50:05 AM

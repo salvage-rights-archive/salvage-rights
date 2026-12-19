@@ -1,0 +1,1576 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=12182
+WAYBACK CAPTURE: 20090905010149
+FILE: pages/solaris7/s7_design_battlemech_12182.html
+TITLE: Sand Devil  Omni
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #12182
+MONDAY, AUGUST 24, 2009
+106 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=12182 ]
+Sand Devil  Omni
+Level: Custom Level 3 / 3050
+Technology: Clan  Biped
+Tonnage: 40 Tons
+Designer: master arminas
+Armory: Kerensky Cluster Design and Engineering
+Sand Devil HMP (Heavy Metal Pro) File
+Faction Availability
+Type/Model: |
+Sand Devil Prime |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+40 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+280 XL Fusion |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 ER Large Laser
+1 LRM 15 w/ Artemis V
+3 ER Medium Lasers
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+The first of two new medium-weight Omnis in Scorpion service, the Sand Devil is a potent and fast-moving machine.   Designed to provide heavy fire support for lighter Scorpion units, this is a task it performs well.   Nearly every Sand Devil configuration generates far too much heat to risk firing all weapons simultaneously, so Warriors are encouraged to use bracketed fire to their advantage.
+The Sand Devils of Roche are monstrous insects that resemble the ant-lions of ancient Earth--but the Devils can reach a length of two meters and mass up to seventy kilograms.   Ambush predators, they slowly dig deep pits in loose sand, concealing themselves at the bottom, and then waiting for prey to enter their trap.   When something does slide down to the bottom, the Sand Devil explodes into action, using its sixty-centimeter long razor-sharp mandible to inflict crippling damage.   Confirmed reports show that these creatures can piece even ballistic armor to rip into the flesh and bone beneath.
+When selecting a name for their newest medium, the Scorpion Council chose to honor this patient and deadly animal.
+Capabilities:
+At 40 tons in mass, the Sand Devil can none-the-less achieve a sustained land-speed of 118.8 kilometers per hour.   Carrying seven tons of ferro-fibrous armor, this war machine is more than adequetely protected with 97% of the theoretical maximum available for its weight.   Despite the speed and armor, the Sand Devil still has seventeen tons available for pod space, along with an integral center-torso mounted targeting computer.
+The Prime Configuration mounts an ER Large Laser in the right arm, along with an LRM-15 launcher with Artemis V and 24 shots in the right torso for long-range engagements.   Three ER Medium Lasers in the left torso round out the design.
+Configuration A features two ER Large Lasers (one per arm) along with an LRM-10 launcher with Artemis V and 12 shots.   Twelve double heat sinks are fitted to deal with high levels of heat output.
+Configured for short-range engagements, the Sand Devil B has 3 ER Medium Lasers (left torso), an SRM-6 launcher with Artemis V and 15 shots (right torso), and 2 AP Gauss with 40 shots (left torso) to deal with enemies up close.   To handle those farther away, a powerful ER PPC is mounted in the right arm.
+The C Configuration is also mostly used for short-range urban engagements.   Four AP Gauss, mounted two each in the right and left torso, with each torso also carrying a ton of ammunition, are backed up by two SRM-6 launchers, each with Artemis V and one ton of ammunition, also mounted one each in the right and left torsos.   Three ER Medium Lasers seem little more than an afterthought, but they are mounted one in each arm and in the center torso.   Finally, this version includes a head-mounted active probe.
+Configuration D wields an ER PPC in the right arm, an LRM-15 launcher with Artemis V and 16 shots in the left torso, an ECM Suite in the left torso, and an Active Probe in the head.
+Configuration E uses an LRM-15 with Artemis V and two tons of ammunition in the right torso for its long-range punch.   Short-range firepower is provided by three ER Medium Lasers in the left torso.   But the real joker in the deck for this model is the right-arm mounted Heavy Large Laser.   Eleven double heat sinks are mounted to help deal with the heat output of this config.
+Brutal at close-range, the Sand Devil F uses a right-arm mounted ER Large Laser and a right-torso LRM-15 with Artemis V and two tons of ammunition in the right torso as it closes.   But once it does, three Heavy Medium Lasers in the left torso can savage any foe.   Like the Sand Devil E, the F also carries eleven double heat sinks.
+Finally, the Sand Devil G adds seven jump jets to the design, giving this Omni the mobility of the ancient Assassin class BattleMech.   Three ER Medium Lasers (two in the right arm and one in the head) are the primary weapons.   In close, a right-torso mounted SRM-4 launcher with Artemis V and 25 shots provides additional firepower.   To cover this machine as it closes, an LRM-10 w/A5 with two tons of ammunition are carried in the left arm.
+Battle History:
+Having not yet seen battle, the Sand Devil is still an unknown factor in how well Goliath Scorpion will perform in the soon to be launched Operation Revival.
+Deployment
+Three hundred and twenty-four Sand Devils are in service with Clan Goliath Scorpion.   Each Hussar Cluster has 14 assigned--a full third of their total 'Mech complement--while the Dragoon and Cuirassier Clusters each have ten.
+Clan Wolf has expressed quite a bit of interest in the Sand Devil.   Though just slightly slower than their own Ice Ferret, the Sand Devil is nearly as well protected and carries almost twice the pod space.   The Scorpion Khans are expecting a batchall to be announced at any time.
+Type/Model: |
+Sand Devil Prime |
+Mass: |
+40 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+67 pts Endo Steel |
+7 |
+2.00 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+280 XL |
+10 |
+8.00 |
+Walking MP: |
+7 |
+|
+|
+Running MP: |
+11 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+134 pts Ferro-Fibrous |
+7 |
+7.00 |
+(Armor Crit Loc: 1 LA, 1 RA, 1 LT, 2 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+12 |
+19 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+10 |
+16/16 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+6 |
+12/12 |
+|
+L/R Leg: |
+10 |
+19/19 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Large Laser |
+RA |
+12 |
+|
+1 |
+4.00 |
+1 LRM 15 w/ Artemis V |
+RT |
+5 |
+24 |
+7 |
+8.00 |
+(Ammo Loc: 3 RT) |
+3 ER Medium Lasers |
+LT |
+15 |
+|
+3 |
+3.00 |
+1 Targeting Computer |
+CT |
+|
+|
+2 |
+2.00 |
+TOTALS: |
+|
+32 |
+|
+62 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+16 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+10,486,118 C-Bills |
+Battle Value: |
+1,786 |
+Cost per BV: |
+5,871.29 |
+Weapon Value: |
+1,781 / 1,688 (Ratio = 1.00 / .95) |
+Damage Factors:     |
+SRDmg = 28; MRDmg = 20; LRDmg = 12 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 4/3/2,    Overheat: 1 |
+|
+Class: MM,    Point Value: 18 |
+|
+Specials: omni, if |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Sand Devil Config A |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+40 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+280 XL Fusion |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 ER Large Lasers
+1 LRM 10 w/ Artemis V
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Sand Devil Config A |
+Mass: |
+40 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+67 pts Endo Steel |
+7 |
+2.00 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+280 XL |
+10 |
+8.00 |
+Walking MP: |
+7 |
+|
+|
+Running MP: |
+11 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+4 |
+2.00 |
+(Heat Sink Loc: 1 LT, 1 RT) |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+134 pts Ferro-Fibrous |
+7 |
+7.00 |
+(Armor Crit Loc: 1 LA, 1 RA, 1 LT, 2 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+12 |
+19 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+10 |
+16/16 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+6 |
+12/12 |
+|
+L/R Leg: |
+10 |
+19/19 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Large Laser |
+RA |
+12 |
+|
+1 |
+4.00 |
+1 ER Large Laser |
+LA |
+12 |
+|
+1 |
+4.00 |
+1 LRM 10 w/ Artemis V |
+RT |
+4 |
+12 |
+4 |
+5.00 |
+(Ammo Loc: 1 RT) |
+1 Targeting Computer |
+CT |
+|
+|
+2 |
+2.00 |
+TOTALS: |
+|
+28 |
+|
+61 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+17 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+9,780,868 C-Bills |
+Battle Value: |
+1,688 |
+Cost per BV: |
+5,794.35 |
+Weapon Value: |
+1,764 / 1,676 (Ratio = 1.05 / .99) |
+Damage Factors:     |
+SRDmg = 24; MRDmg = 20; LRDmg = 14 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 4/3/3,    Overheat: 0 |
+|
+Class: MM,    Point Value: 17 |
+|
+Specials: omni |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Sand Devil Config B |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+40 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+280 XL Fusion |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 ER PPC
+1 SRM 6 w/ Artemis V
+3 ER Medium Lasers
+2 AP Gauss Rifles*
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Sand Devil Config B |
+Mass: |
+40 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+67 pts Endo Steel |
+7 |
+2.00 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+280 XL |
+10 |
+8.00 |
+Walking MP: |
+7 |
+|
+|
+Running MP: |
+11 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA |
+14 |
+.00 |
+Armor Factor: |
+134 pts Ferro-Fibrous |
+7 |
+7.00 |
+(Armor Crit Loc: 1 LA, 1 RA, 1 LT, 2 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+12 |
+19 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+10 |
+16/16 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+6 |
+12/12 |
+|
+L/R Leg: |
+10 |
+19/19 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+2 |
+6.00 |
+1 SRM 6 w/ Artemis V |
+RT |
+4 |
+15 |
+4 |
+4.00 |
+(Ammo Loc: 1 RT) |
+3 ER Medium Lasers |
+LT |
+15 |
+|
+3 |
+3.00 |
+2 AP Gauss Rifles* |
+LT |
+2 |
+40 |
+3 |
+2.00 |
+(Ammo Loc: 1 LT) |
+1 Targeting Computer |
+CT |
+|
+|
+2 |
+2.00 |
+TOTALS: |
+|
+36 |
+|
+61 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+17 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+10,062,268 C-Bills |
+Battle Value: |
+1,781 |
+Cost per BV: |
+5,649.79 |
+Weapon Value: |
+1,721 / 1,679 (Ratio = .97 / .94) |
+Damage Factors:     |
+SRDmg = 30; MRDmg = 18; LRDmg = 10 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 2 |
+|
+Class: MM,    Point Value: 18 |
+|
+Specials: omni |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Sand Devil Config C |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+40 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+280 XL Fusion |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+3 ER Medium Lasers
+2 SRM 6s w/ Artemis V
+4 AP Gauss Rifles*
+1 Active Probe
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Sand Devil Config C |
+Mass: |
+40 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+67 pts Endo Steel |
+7 |
+2.00 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+280 XL |
+10 |
+8.00 |
+Walking MP: |
+7 |
+|
+|
+Running MP: |
+11 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+134 pts Ferro-Fibrous |
+7 |
+7.00 |
+(Armor Crit Loc: 1 LA, 1 RA, 1 LT, 2 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+12 |
+19 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+10 |
+16/16 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+6 |
+12/12 |
+|
+L/R Leg: |
+10 |
+19/19 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 SRM 6 w/ Artemis V |
+RT |
+4 |
+30 |
+5 |
+5.00 |
+(Ammo Loc: 1 LT, 1 RT) |
+2 AP Gauss Rifles* |
+RT |
+2 |
+80 |
+4 |
+3.00 |
+(Ammo Loc: 1 LT, 1 RT) |
+1 SRM 6 w/ Artemis V |
+LT |
+4 |
+|
+3 |
+3.00 |
+2 AP Gauss Rifles* |
+LT |
+2 |
+|
+2 |
+1.00 |
+1 ER Medium Laser |
+CT |
+5 |
+|
+1 |
+1.00 |
+1 Active Probe |
+HD |
+0 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+CT |
+|
+|
+1 |
+1.00 |
+TOTALS: |
+|
+27 |
+|
+68 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+10 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+10,732,868 C-Bills |
+Battle Value: |
+1,477 |
+Cost per BV: |
+7,266.67 |
+Weapon Value: |
+1,855 / 1,743 (Ratio = 1.26 / 1.18) |
+Damage Factors:     |
+SRDmg = 36; MRDmg = 17; LRDmg = 2 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 5/5/-,    Overheat: 1 |
+|
+Class: MM,    Point Value: 15 |
+|
+Specials: omni, prb |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Sand Devil Config D |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+40 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+280 XL Fusion |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 ER PPC
+1 ECM Suite
+1 LRM 15 w/ Artemis V
+1 Active Probe
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Sand Devil Config D |
+Mass: |
+40 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+67 pts Endo Steel |
+7 |
+2.00 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+280 XL |
+10 |
+8.00 |
+Walking MP: |
+7 |
+|
+|
+Running MP: |
+11 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA |
+14 |
+.00 |
+Armor Factor: |
+134 pts Ferro-Fibrous |
+7 |
+7.00 |
+(Armor Crit Loc: 1 LA, 1 RA, 1 LT, 2 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+12 |
+19 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+10 |
+16/16 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+6 |
+12/12 |
+|
+L/R Leg: |
+10 |
+19/19 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+2 |
+6.00 |
+1 ECM Suite |
+LT |
+0 |
+|
+1 |
+1.00 |
+1 LRM 15 w/ Artemis V |
+LT |
+5 |
+16 |
+6 |
+7.00 |
+(Ammo Loc: 2 LT) |
+1 Active Probe |
+HD |
+0 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+CT |
+|
+|
+2 |
+2.00 |
+TOTALS: |
+|
+20 |
+|
+59 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+19 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+10,669,518 C-Bills |
+Battle Value: |
+1,888 |
+Cost per BV: |
+5,651.23 |
+Weapon Value: |
+1,642 / 1,504 (Ratio = .87 / .80) |
+Damage Factors:     |
+SRDmg = 26; MRDmg = 21; LRDmg = 14 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 4/3/3,    Overheat: 0 |
+|
+Class: MM,    Point Value: 19 |
+|
+Specials: omni, ecm, prb |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Sand Devil Config E |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+40 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+280 XL Fusion |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 Heavy Large Laser
+1 LRM 15 w/ Artemis V
+3 ER Medium Lasers
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Sand Devil Config E |
+Mass: |
+40 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+67 pts Endo Steel |
+7 |
+2.00 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+280 XL |
+10 |
+8.00 |
+Walking MP: |
+7 |
+|
+|
+Running MP: |
+11 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+11 Double [22] |
+2 |
+1.00 |
+(Heat Sink Loc: 1 LT) |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+134 pts Ferro-Fibrous |
+7 |
+7.00 |
+(Armor Crit Loc: 1 LA, 1 RA, 1 LT, 2 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+12 |
+19 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+10 |
+16/16 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+6 |
+12/12 |
+|
+L/R Leg: |
+10 |
+19/19 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Heavy Large Laser |
+RA |
+18 |
+|
+3 |
+4.00 |
+1 LRM 15 w/ Artemis V |
+RT |
+5 |
+16 |
+6 |
+7.00 |
+(Ammo Loc: 2 RT) |
+3 ER Medium Lasers |
+LT |
+15 |
+|
+3 |
+3.00 |
+1 Targeting Computer |
+CT |
+|
+|
+2 |
+2.00 |
+TOTALS: |
+|
+38 |
+|
+65 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+13 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+10,321,618 C-Bills |
+Battle Value: |
+1,687 |
+Cost per BV: |
+6,118.33 |
+Weapon Value: |
+1,635 / 1,549 (Ratio = .97 / .92) |
+Damage Factors:     |
+SRDmg = 29; MRDmg = 19; LRDmg = 6 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 2 |
+|
+Class: MM,    Point Value: 17 |
+|
+Specials: omni, if |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Sand Devil Config F |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+40 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+280 XL Fusion |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 ER Large Laser
+1 LRM 15 w/ Artemis V
+3 Heavy Medium Lasers
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Sand Devil Config F |
+Mass: |
+40 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+67 pts Endo Steel |
+7 |
+2.00 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+280 XL |
+10 |
+8.00 |
+Walking MP: |
+7 |
+|
+|
+Running MP: |
+11 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+11 Double [22] |
+2 |
+1.00 |
+(Heat Sink Loc: 1 RA) |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+134 pts Ferro-Fibrous |
+7 |
+7.00 |
+(Armor Crit Loc: 1 LA, 1 RA, 1 LT, 2 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+12 |
+19 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+10 |
+16/16 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+6 |
+12/12 |
+|
+L/R Leg: |
+10 |
+19/19 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Large Laser |
+RA |
+12 |
+|
+1 |
+4.00 |
+1 LRM 15 w/ Artemis V |
+RT |
+5 |
+16 |
+6 |
+7.00 |
+(Ammo Loc: 2 RT) |
+3 Heavy Medium Lasers |
+LT |
+21 |
+|
+6 |
+3.00 |
+1 Targeting Computer |
+CT |
+|
+|
+2 |
+2.00 |
+TOTALS: |
+|
+38 |
+|
+66 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+12 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+10,339,118 C-Bills |
+Battle Value: |
+1,540 |
+Cost per BV: |
+6,713.71 |
+Weapon Value: |
+1,457 / 1,371 (Ratio = .95 / .89) |
+Damage Factors:     |
+SRDmg = 28; MRDmg = 17; LRDmg = 11 |
+BattleForce2: |
+MP: 7,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 2 |
+|
+Class: MM,    Point Value: 15 |
+|
+Specials: omni, if |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+Type/Model: |
+Sand Devil Config G |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+40 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+280 XL Fusion |
+Walking Speed: |
+75.6 km/h |
+Maximum Speed: |
+118.8 km/h |
+Jump Jets: |
+7 Standard Jump Jets |
+Jump Capacity: |
+210 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+3 ER Medium Lasers
+1 LRM 10 w/ Artemis V
+1 SRM 4 w/ Artemis V
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Sand Devil Config G |
+Mass: |
+40 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+67 pts Endo Steel |
+7 |
+2.00 |
+(Endo Steel Loc: 1 LA, 1 RA, 2 LT, 1 RT, 1 LL, 1 RL) |
+Engine: |
+280 XL |
+10 |
+8.00 |
+Walking MP: |
+7 |
+|
+|
+Running MP: |
+11 |
+|
+|
+Jumping MP: |
+7 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+134 pts Ferro-Fibrous |
+7 |
+7.00 |
+(Armor Crit Loc: 1 LA, 1 RA, 1 LT, 2 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+12 |
+19 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+10 |
+16/16 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+6 |
+12/12 |
+|
+L/R Leg: |
+10 |
+19/19 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 ER Medium Lasers |
+RA |
+10 |
+|
+2 |
+2.00 |
+1 LRM 10 w/ Artemis V |
+LA |
+4 |
+24 |
+5 |
+6.00 |
+(Ammo Loc: 2 LA) |
+1 SRM 4 w/ Artemis V |
+RT |
+3 |
+25 |
+4 |
+3.50 |
+(Ammo Loc: 1 RT) |
+1 ER Medium Laser |
+HD |
+5 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+CT |
+|
+|
+1 |
+1.00 |
+7 Standard Jump Jets: |
+|
+|
+|
+7 |
+3.50 |
+(Jump Jet Loc: 3 LT, 3 RT, 1 CT) |
+TOTALS: |
+|
+22 |
+|
+69 |
+40.00 |
+Crits & Tons Left: |
+|
+|
+|
+9 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+11,277,118 C-Bills |
+Battle Value: |
+1,885 |
+Cost per BV: |
+5,982.56 |
+Weapon Value: |
+1,483 / 1,374 (Ratio = .79 / .73) |
+Damage Factors:     |
+SRDmg = 30; MRDmg = 21; LRDmg = 5 |
+BattleForce2: |
+MP: 7J,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 1 |
+|
+Class: MM,    Point Value: 19 |
+|
+Specials: omni, if |
+Created with HeavyMetal Pro
+BattleMech Technical Readout
+User Reviews
+8/25/2009
+Ice Hellion
+I know your positions about Artemis V and Clan Goliath Scorpion so I will not go against that.
+A mini Thunderbolt and then a mini Warhammer and then another beast.
+A nice job (although Lycaon is right but the use of Lasers is so Goliath Scorpion).
+8/24/2009
+Lycaon
+This is a very solid heavy scout/flanking unit.
+The one thing that I would say takes away from the design is the large similarities between most of the configs. ER Larges LRM 15s and Er mediums are in multiple configs often together, it left me with the feeling these were refit variants of a standard mech rather then Omni mech pods.
+8/24/2009
+4   Ice_Lion
+A fairly solid design, though I question the use of an SRM4 w/Artemis FCS in place of a Streak SRM4, same weight, better range, ammo effeciency. Hmmm, at what time do clans get access to Streak LRM tech?

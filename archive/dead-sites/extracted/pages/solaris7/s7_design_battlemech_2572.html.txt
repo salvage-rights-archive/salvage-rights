@@ -1,0 +1,185 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2572
+WAYBACK CAPTURE: 20071014041105
+FILE: pages/solaris7/s7_design_battlemech_2572.html
+TITLE: Drakkhen DRK-3N
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2572
+WEDNESDAY, APRIL 28, 2004
+UPDATE: 1/4/2005
+125 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2572]
+|
+Drakkhen DRK-3N |
+Level: |
+Custom Level 2 / 3055 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+90 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE FEBRUARY 1, 3054 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 270 |
+14.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+15 [30] |
+5T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+9 |
+15 |
+Head |
+3 |
+9 |
+Center Torso |
+29 |
+35/12 |
+L/R Torso |
+19 |
+25/10 |
+L/R Arm |
+15 |
+25 |
+L/R Leg |
+19 |
+32 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Arrow IV System |
+RA |
+15 |
+15 |
+1 |
+PPC |
+RT |
+3 |
+7 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+PPC |
+LT |
+3 |
+7 |
+2 |
+Double Heat Sink |
+LT |
+6 |
+2 |
+2 |
+Ammo (Arrow IV) 5 |
+LT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Ammo (Arrow IV) 5 |
+CT |
+1 |
+1 |
+1 |
+PPC |
+LA |
+3 |
+7 |
+2 |
+Double Heat Sink |
+LA |
+6 |
+2 |
+1 |
+TAG |
+CT |
+1 |
+1 |
+|
+Totals |
+|
+44 |
+40.5 |
+|
+Overview: |
+When the call went out for an artillery vehicle that could defend itself against a lance of medium mecha, Luthien Armor Works jumped to the front of the pack with a surprise entry in the form of an assault-class 'Mech called the Drakkhen. Its ability to go anywhere, anytime helped to win it the contract over stiff vehicular competition. The Drakkhen was commissioned into the DCMS in 3054 as the Combine's first step into the realm of new mobile support units. |
+Capabilities: |
+While slow, compared to other mecha, a top speed of 54 kph is considered sufficient for the role that the Drakkhen was designed for. The goal was to provide enough artillery for at least one engagement, and enough firepower to defend itself, while remaining affordable and easy to repair. To achieve this, the Drakkhen was constructed from common, battle-tested, components. The engine, structural components, and armor are all standard components, used with other mecha within the Draconis Combine for over 300 years. The 'Mech's overall squat shape makes it both a small target for weapons and a difficult opponent to knock to the ground in a brawl. The 'Mech's thick-armored torso, especially its back, also gives the Drakkhen the ability to take punishment when surrounded by the enemy, and expected occurrence if an enemy hunter-lance, breaks through to attack the artillery line. Carrying 15 shots for its Shigunga Artillery Launcher, the Drakkhen is amply supplied to add support to any engagement. Its "backup" weapon systems are formitable in their own right, consisting of a tripple array of Lord's Thunder PPC's kept cool with a respectable allotment of Double Heat Sinks. The Drakkhen has proven itself as an assault unit, as well. One pilot was seen, in a training ecercise, launching an artillery shell almost straight up, into the air while discharging his shoulder-mounted PPC's at his opponent. Timing the PPC recycle time, with the shell, he was able to crush his opponent eight seconds later with a tripple-shot of blue-white plasma, while "TAG-ing" the other 'Mech with the 200-kilo shell, crippling it in under 15 seconds. The only problem the Drakkhen has come across is in the feed mechanism for the artillery cannon. Although the engineers installed a Durallex CASE system with the ammunition, the distance that the ammo-feed has to transport each shell has proven to be problematic. On two separate occasions, a severely damaged Drakkhen has been lost due to catastrophic failure of the CASE system, completely vaporizing the 'Mech and its pilot. Luthien Armor Works engineers are currently looking into the problem to determine weather it is a design, or a manufacturing problem. |
+Configuration / Variants: |
+The only concern Drakkhen pilots have reported, is the lack of short-range weaponry. LAW engineers are looking into the possibility of replacing one of the particle cannons with a tripple array of Medium Pulse Lasers. |
+Battle History: |
+The Drakkhen has only seen combat in training maneuvers. Its performance is prommissing, and the price makes it easy to field enough of these to make a difference. |
+Deployment: |
+The Draconis Combine is placing a number Drakkhen in strategic locations along their border with Clan space. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+4/29/2004 |
+|
+A good Assault and a decent artillery 'Mech, rather impressive.
+It is slow, armoured heavily, carrying a heavy punch and has a name that sounds German, are you sure the DC designed it? |
+Warhawk |
+0 |
+4/28/2004 |
+|
+A pretty nice design. Good fluff, and I can see where that ton of ammo in the CT could be pretty bad to deal with. |
+|

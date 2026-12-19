@@ -1,0 +1,92 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=178
+WAYBACK CAPTURE: 20000622105130
+FILE: pages/solaris7/s7_old_ships_178.html
+TITLE: Primus Class Jumpship
+
+Primus Class Jumpship
+Designer: Adm e-mail-removed
+Tech: Star League
+Introduced: 2965
+Mass: 100000 tons
+Length: 300 meters
+Width: 150 meters
+Height: 280 meters
+Sail Diameter: 1200 meters
+Fuel: 1000 tons tons
+Tons/Burn-day: 10
+Safe Thrust:
+Maximum Thrust:
+Sail Integrity:
+KF Drive Integrity:
+Heat Sinks:
+Structural Integrity:
+Armor
+Fore:
+Fore-Sides:
+Aft-Sides:
+Aft:
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+PPC |
+- |
+- |
+- |
+- |
+- |
+- |
+FL |
+PPC |
+- |
+- |
+- |
+- |
+- |
+- |
+LW |
+PPC |
+- |
+- |
+- |
+- |
+- |
+- |
+RW |
+PPC |
+- |
+- |
+- |
+- |
+- |
+- |
+Cargo: 50000 tons
+Bay 1:
+BattleMechs
+(2)
+2
+Door(s)
+Bay 2:
+BattleMechs
+()
+0 Door(s)
+Bay 3:
+N/A
+()
+0 Door(s)
+Dropship Capacity: 3
+Grav Deck: 5
+Escape Pods: 70
+Life Boats: 55
+Crew: 150
+Armament
+This ship has good, strong armorment, but had (in some parts) to be taken off to make this ship faster and lighter.
+Notes: This is a fast ship but it has had 1 problam, it has problams obpning doors, but I have fixed it!
+History: Desing by Kerensky's staff on Terra, but was not found (plans) untill 2900's. It was found by a soilder of Com Star and sold to my family, and is a good ship!

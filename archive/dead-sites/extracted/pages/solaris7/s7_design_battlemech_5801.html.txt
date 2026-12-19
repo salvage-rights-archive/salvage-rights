@@ -1,0 +1,281 @@
+SOURCE: http://www.solaris7.com:80/TRO/BattleMech/BattleMechInfo.asp?ID=5801
+WAYBACK CAPTURE: 20050824173035
+FILE: pages/solaris7/s7_design_battlemech_5801.html
+TITLE: DR5-G43 Dirge  1
+
+DR5-G43 Dirge-1 : Solaris7 BattleMech Technical Readout
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #5801
+FRIDAY, SEPTEMBER 10, 2004
+395 DOWNLOADS
+DR5-G43 Dirge  1 |
+Level: |
+Custom Level 3 / 3067 |
+Role: |
+Prototype |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+95 Tons |
+Designer: |
+Ballista |
+Armory: |
+Highlander Star Battlemechs Ltd. |
+|
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Light 380 |
+31T |
+Gyro: |
+Extra-Light |
+2T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Stealth |
+Tons |
+5 |
+16 |
+Head |
+3 |
+9 |
+Center Torso |
+30 |
+40/20 |
+L/R Torso |
+20 |
+20/13 |
+L/R Arm |
+16 |
+30 |
+L/R Leg |
+20 |
+30 |
+|
+BATTLEROM IMAGE OCTOBER 22, 3075 |
+** FOR ISF USE ONLY ** |
+|
+|
+|
+Faction Availability |
+All Factions |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Light Gauss Rifle |
+LA |
+5 |
+12 |
+1 |
+Light Gauss Rifle |
+RA |
+5 |
+12 |
+1 |
+MRM-10 |
+LT |
+2 |
+3 |
+1 |
+MRM-10 |
+RT |
+2 |
+3 |
+2 |
+Ammo (MRM-10) 24 |
+LT |
+2 |
+2 |
+2 |
+Ammo (MRM-10) 24 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Ammo (Light Gauss Rifle) 16 |
+LT |
+1 |
+1 |
+1 |
+Ammo (Light Gauss Rifle) 16 |
+RT |
+1 |
+1 |
+1 |
+ER Small Laser |
+LT |
+1 |
+0.5 |
+1 |
+ER Small Laser |
+RT |
+1 |
+0.5 |
+VALIDATED |
+Totals |
+|
+24 |
+38 |
+|
+Overview: |
+Designed as a test of captured specifications on Capellan stealth armor. After aquiring the design the technicians also aquired the burned out hulk of a Clan Mad Cat. After figuring out how to design a lighter engine, the techs flashed out the idea for an assault class mech that was capable of sneak attacks. In order to get space for the weapons, the technicians were forced to rely on an Extra-Light gyro. |
+Capabilities: |
+With twin light gauss rifles, the Dirge carries a heavy punch. Twin MRM pods provide a deadly punch and two ER small lasers. The armor can withstand weaponsfire far after all of the weapons have been neutralized. |
+Configuration / Variants: |
+A light gauss rifle mounted on each arm. The MRM pods are mounted as per the style with primary variants of Mad Cats and the ER lasers are mounted right next to them. No other variants have been produced. |
+Battle History: |
+This mech has not fought in any conflict except for the simulated ones in Highlander Star testing grounds. |
+Deployment: |
+The LAAF are the first unit to get these mechs when produced. |
+Critical Hit Table |
+Left Arm
+1. Shoulder
+2. Upper Arm Actuator
+3. Lower Arm Actuator
+4. Light Gauss Rifle
+5. Light Gauss Rifle
+6. Light Gauss Rifle
+1. Light Gauss Rifle
+2. Light Gauss Rifle
+3. Roll Again
+4. Roll Again
+5. Roll Again
+6. Roll Again
+|
+Head
+1. Life Support
+2. Sensors
+3. Cockpit
+4. Roll Again
+5. Sensors
+6. Life Support
+|
+Right Arm
+1. Shoulder
+2. Upper Arm Actuator
+3. Lower Arm Actuator
+4. Light Gauss Rifle
+5. Light Gauss Rifle
+6. Light Gauss Rifle
+1. Light Gauss Rifle
+2. Light Gauss Rifle
+3. Roll Again
+4. Roll Again
+5. Roll Again
+6. Roll Again
+|
+Left Torso
+1. Light Engine
+2. Light Engine
+3. MRM-10
+4. MRM-10
+5. Ammo (MRM-10) 24
+6. Ammo (MRM-10) 24
+1. CASE
+2. Ammo (Light Gauss Rifle) 16
+3. ER Small Laser
+4. Roll Again
+5. Roll Again
+6. Roll Again
+|
+Center Torso
+1. Light Engine
+2. Light Engine
+3. Light Engine
+4. XL Gyro
+5. XL Gyro
+6. XL Gyro
+1. XL Gyro
+2. XL Gyro
+3. XL Gyro
+4. Light Engine
+5. Light Engine
+6. Light Engine
+|
+Right Torso
+1. Light Engine
+2. Light Engine
+3. MRM-10
+4. MRM-10
+5. Ammo (MRM-10) 24
+6. Ammo (MRM-10) 24
+1. CASE
+2. Ammo (Light Gauss Rifle) 16
+3. ER Small Laser
+4. Roll Again
+5. Roll Again
+6. Roll Again
+|
+Left Leg
+1. Hip
+2. Upper Leg Actuator
+3. Lower Leg Actuator
+4. Foot Actuator
+5. Roll Again
+6. Roll Again
+|
+|
+Right Leg
+1. Hip
+2. Upper Leg Actuator
+3. Lower Leg Actuator
+4. Foot Actuator
+5. Roll Again
+6. Roll Again
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/11/2004 |
+|
+Also you do not have enough critics free for everything with the 12 critics for the Stealth armor and the 14 for the Endo Steel.
+Plus for range consideration, I would rather use LRM than MRM. They are a much better match for the range of the LGR.
+Also the ER SL are not really worth anything for the fire support missions this 'Mech will carry.
+|
+Warhawk |
+0 |
+9/10/2004 |
+|
+Just one thing if you want to use stealth armor on your 'Mech, it requires that you carry a Guardian ECM suite along with it. Otherwise the stealth armor does not work. |

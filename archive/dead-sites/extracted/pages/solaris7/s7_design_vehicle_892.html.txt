@@ -1,0 +1,376 @@
+SOURCE: http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=892
+WAYBACK CAPTURE: 20071013121955
+FILE: pages/solaris7/s7_design_vehicle_892.html
+TITLE: Yojimbo Patrol
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #892
+FRIDAY, DECEMBER 30, 2005
+UPDATE: 8/21/2007
+170 DOWNLOADS
+Yojimbo Patrol |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere Wheeled |
+Tonnage: |
+50 Tons |
+Designer: |
+truegrit |
+Armory: |
+ViMH Designs |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+BATTLEROM IMAGE JULY 16, 2598 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+Mass: 50 tons
+Movement Type: Wheeled
+Power Plant: GM 180
+Cruising Speed: 43 kph
+Flank Speed: 65 kph
+Armor: ProtoTech Light Standard
+Armament:
+1 Amdecker 300 Large Laser
+1 Blankenburg LB 10-X Autocannon
+Manufacturer: Alshain Weapons
+Primary Factory: Tok Do
+Communications System: Teledon 19
+Target and Tracking System: Lynx RM
+Overview:
+When valuable deposits were discovered in the Micanos star system, the Draconis Combine was quick to establish colonies there. The necessity for cheap labor on those lifeless worlds led the Combine to resort to a practice often seen throughout history: political prisoners and enemies of the state were sent to work the mines. In effect, the Combine had resurrected the chain gang.
+Although the material being brought out of the Micanos mines proved to be a tempting target for bandits and pirates, the remote location and natural defenses of the worlds made them hard to raid. For a surprisingly long time, the Combine actually relied on these factors alone. Many of the "workers" agitated for additional protection as it was only time before an entrepreneurial pirate discovered an efficient way to storm the mines. Although the lives of the prisoners was not truly a concern, House Kurita did not want to risk a costly rebellion. To placate the demands, a new vehicle was commissioned, sparing any precious BattleMechs from being placed far away from use.
+Capabilities:
+The Yojimbo or "bodyguard" wheeled tank that appeared on the mining worlds, courtesy of Alshain, was a sturdy, if uninspired vehile. The most notable feature of the tank is that, unlike many of its peers, environmental sealing to protect it from cold and vacuum was native to its construction, instead of being an aftermarket revision. It also carried a self-contained power source in the form of a fusion engine. This allowed it to patrol well outside the terranium domes set up for the miner population and to stand guard over the mines whenever labor was idle.
+Even though the DCMS foresaw very little conflict on the Micanos worlds, the Yojimbo packed a considerable punch. Afterall, if it fared poorly in the event of combat, more money might be needed to produce yet another solution to the protection issue. A front-mounted laser and a swiveling autocannon gave it a punch that not even a 'Mech could ignore. The autocannon deserves some note, as it was a newer Blankenburg model capable of firing cluster munitions. This alternate firing mode made for excellent anti-air flak, so the Alshain engineers took care to enable a considerable vertical traverse in addition to the 360 degree field of fire. The turret gun can be positioned almost straight up, enabling it track enemy craft even if they fly right overhead.
+The armor was adequate for its intended role, but the tires were exceptional. Made of solid synthetic composites, many of the engineers liked to joke that they were tougher than the vehicle itself. Indeed, in several of the stress tests, the wheels would remain intact after the chassis had either crumbled or burned.
+Deployment:
+The Yojimbo was put to use immediately, and quelled that particular grumbling of the workers. On the other hand, the DCMS soldiers who were forced to relocate to the far-flung worlds were less than happy. Often, the soldiers were chosen for some slight or infraction. Most used the disdainful nickname "moon patrol" to refer to the undesirable assignment.
+Variants:
+The Yojimbo did not change much throughout its years of production. Mainly, upgrades were only made for evolving electronic components or as a result of assembly line streamlining. One major variant did appear in 2665. Many drivers had complained that the wheeled construction of the tank was often stymied by hazardous terrain. Inspired by the appearance of the Kanga hovertank, Alshain engineers reworked the frame and computer systems to support dual jump jets, at the expense of armor coverage.
+[Editors Note: The notation for environmental sealing refers to the preparations made to allow the Yojimbo to operate in an airless environment. We have also recently uncovered an lost battle ROM of the Yojimbo during its test run. ROM Link ]
+Type: Yojimbo |
+|
+|
+|
+|
+|
+|
+|
+|
+Technology Base: Inner Sphere |
+|
+|
+|
+|
+|
+|
+|
+Movement Type: Wheeled   |
+|
+|
+|
+|
+|
+|
+|
+Tonnage: 50 |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+|
+|
+|
+Mass
+|
+|
+|
+|
+|
+Internal Structure: |
+|
+|
+|
+5
+|
+|
+|
+|
+|
+Engine: |
+|
+|
+180
+|
+|
+9
+|
+|
+|
+|
+|
+Type: |
+|
+|
+Fusion
+|
+|
+|
+|
+|
+|
+|
+Cruising MP: |
+|
+4
+|
+|
+|
+|
+|
+|
+|
+Flank MP: |
+|
+6
+|
+|
+|
+|
+|
+|
+|
+Heat Sinks: |
+|
+|
+|
+10
+|
+|
+|
+|
+|
+Control Equipment: |
+|
+|
+|
+2.5
+|
+|
+|
+|
+|
+Lift Equipment: |
+|
+|
+|
+0
+|
+|
+|
+|
+|
+Power Amplifier: |
+|
+|
+|
+0
+|
+|
+|
+|
+|
+Turret: |
+|
+|
+|
+|
+1.5
+|
+|
+|
+|
+|
+Armor Factor: |
+|
+|
+|
+7.5
+|
+|
+|
+|
+|
+|
+|
+|
+Armor Value
+|
+|
+|
+|
+|
+|
+|
+Front: |
+|
+|
+28
+|
+|
+|
+|
+|
+|
+|
+R/L Side: |
+|
+|
+24/24
+|
+|
+|
+|
+|
+|
+|
+Rear: |
+|
+|
+20
+|
+|
+|
+|
+|
+|
+|
+Turret: |
+|
+|
+24
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Weapons and Ammo |
+Location
+|
+|
+Tonnage
+|
+|
+Ammo
+|
+|
+Tonnage
+|
+Large Laser |
+|
+Front
+|
+|
+5
+|
+|
+|
+|
+|
+LB 10-X AC |
+|
+Turret
+|
+|
+11
+|
+|
+20
+|
+|
+2
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Misc |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Environmenal Sealing   |
+Body
+|
+|
+5
+|
+|
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Orochi Cavalcanti |
+4 |
+1/2/2006 |
+|
+You exchanged speed for firepower ... not a problem, just an option (I normally go to the opposite) ... and beat me for the "Yojimbo" name (I was planing it to a BA) ... :-)
+It is not clear what you are naming "enviromental sealing", because I think every vee has it ... and 5 Ton is too much if only for a 3 men crew, because it is sufficient to a 28 men compartment in a spaceship.
+I agree with Knightmare about the Kanga ... you should mention it failed ... :-) |
+Knightmare |
+0 |
+1/1/2006 |
+|
+Well done Grit. A nice piece you've written here, and a great custom pic of the vehicle for show. I especially enjoyed the connection to the Kanga, (although you should mention it failed!)
+cheers |
+|

@@ -1,0 +1,436 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<HTML>
+<HEAD>
+<TITLE>Solaris7 Steel Research and Arms Fabrication Enterprises(STRAFE) Armory</TITLE>
+</HEAD>
+
+<meta NAME="description" CONTENT="Solaris7, The Gaming World: Information for Classic Battletech Communities">
+<meta NAME="keywords" CONTENT="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,clan,clans,federation,commonwealth,suns,
+lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,
+periphery,inner,sphere,merc,mercs,mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,myomer,castle,brian,fortress,cache,
+combat,first,lord,,timeline,exodus,breakthrough,consolidation,age,war,imperium,reunification,good,years,crisis,civil,succession,general,aleksandr,terra,
+precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,romano,duke,prince,hanse,victor,tukayyid,sun,tzu,possession,warlord,
+takashi,theodore,wardens,crusaders,dragoons,sharilar,mori,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game">
+<meta NAME="author" CONTENT="George 'Skyhigh' Blouin">
+<link REL="stylesheet" TYPE="text/css" HREF="/Includes/Solaris7.css">
+<script language="JavaScript">
+<!--
+/*HM_Loader.js
+* by Peter Belesis. v4.1 010821
+* Copyright (c) 2001 Peter Belesis. All Rights Reserved.
+*/
+
+   HM_DOM = (document.getElementById) ? true : false;
+   HM_NS4 = (document.layers) ? true : false;
+    HM_IE = (document.all) ? true : false;
+   HM_IE4 = HM_IE && !HM_DOM;
+   HM_Mac = (navigator.appVersion.indexOf("Mac") != -1);
+  HM_IE4M = HM_IE4 && HM_Mac;
+
+//4.1
+ HM_Opera = (navigator.userAgent.indexOf("Opera")!=-1);
+ HM_Konqueror = (navigator.userAgent.indexOf("Konqueror")!=-1);
+
+HM_IsMenu = !HM_Opera && !HM_Konqueror && !HM_IE4M && (HM_DOM || HM_NS4 || HM_IE4);
+
+HM_BrowserString = HM_NS4 ? "NS4" : HM_DOM ? "DOM" : "IE4";
+
+
+if(window.event + "" == "undefined") event = null;
+function HM_f_PopUp(){return false};
+function HM_f_PopDown(){return false};
+popUp = HM_f_PopUp;
+popDown = HM_f_PopDown;
+
+
+HM_GL_MenuWidth          = 200;
+HM_GL_FontFamily         = "Trebuchet MS,Arial";
+HM_GL_FontSize           = 10;
+HM_GL_FontBold           = false;
+HM_GL_FontItalic         = false;
+HM_GL_FontColor          = "#FFFFFF";
+HM_GL_FontColorOver      = "#000000";
+HM_GL_BGColor            = "#444444";
+HM_GL_BGColorOver        = "#D98200";
+HM_GL_ItemPadding        = 2;
+
+HM_GL_BorderWidth        = 1;
+HM_GL_BorderColor        = "#444444";
+HM_GL_BorderStyle        = "solid"; //"inset";
+HM_GL_SeparatorSize      = 1;
+HM_GL_SeparatorColor     = "#666666";
+
+HM_GL_ImageSrc = "/images/HM_Menus/HM_More_black_right.gif";
+HM_GL_ImageSrcLeft = "/images/HM_Menus/HM_More_black_left.gif";
+
+HM_GL_ImageSrcOver = "/images/HM_Menus/HM_More_white_right.gif";
+HM_GL_ImageSrcLeftOver = "/images/HM_Menus/HM_More_white_left.gif";
+
+HM_GL_ImageSize          = 5;
+HM_GL_ImageHorizSpace    = 5;
+HM_GL_ImageVertSpace     = 5;
+
+HM_GL_KeepHilite         = false;
+HM_GL_ClickStart         = true;
+HM_GL_ClickKill          = 0;
+HM_GL_ChildOverlap       = 0;
+HM_GL_ChildOffset        = 0;
+HM_GL_ChildPerCentOver   = null;
+HM_GL_TopSecondsVisible  = .2;
+HM_GL_ChildSecondsVisible = .2;
+HM_GL_StatusDisplayBuild = 0;
+HM_GL_StatusDisplayLink  = 1;
+HM_GL_UponDisplay        = null;
+HM_GL_UponHide           = null;
+
+//HM_GL_RightToLeft      = true;
+HM_GL_CreateTopOnly      = HM_NS4 ? true : false;
+HM_GL_ShowLinkCursor     = true;
+
+// the following function is included to illustrate the improved JS expression handling of
+// the left_position and top_position parameters
+// you may delete if you have no use for it
+
+function HM_f_CenterMenu(topmenuid) {
+	var MinimumPixelLeft = 0;
+	var TheMenu = HM_DOM ? document.getElementById(topmenuid) : HM_IE4 ? document.all(topmenuid) : eval("window." + topmenuid);
+	var TheMenuWidth = HM_DOM ? parseInt(TheMenu.style.width) : HM_IE4 ? TheMenu.style.pixelWidth : TheMenu.clip.width;
+	var TheWindowWidth = HM_IE ? document.body.clientWidth : window.innerWidth;
+	//return Math.max(parseInt((TheWindowWidth-TheMenuWidth) / 2),MinimumPixelLeft);
+	return parseInt(TheWindowWidth / 2 - 495 + 150);
+	//return Math.max(parseInt((TheWindowWidth/2-385) + 150),MinimumPixelLeft);
+}
+
+if(HM_IsMenu) {
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Arrays.js' TYPE='text/javascript'><\/SCR" + "IPT>");
+	document.write("<SCR" + "IPT LANGUAGE='JavaScript1.2' SRC='/includes/HM_Script"+ HM_BrowserString +".js' TYPE='text/javascript'><\/SCR" + "IPT>");
+}
+
+//-->
+</script>
+<body background="/images/website/specback.gif" link="#00FF00" vlink="#33CC33" alink="#009900" text="#FFFFFF" bgcolor="#000000" marginheight="0" marginwidth="0" leftmargin="0" topmargin="0">
+<table border="0" cellpadding="0" cellspacing="0" width="990" align="center">
+  <tr>
+    <td colspan="2" align="center"><a HREF="/"><img SRC="/images/website/HeaderLeft3.gif" WIDTH="145" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderCenter.gif" WIDTH="480" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderRight2.gif" WIDTH="145" HEIGHT="100" BORDER="0"></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+	<table width="100%" BORDER="0" CELLPADDING="1" CELLSPACING="0" ALIGN="CENTER">
+    <form method="post" action="/Search.asp" id="form1" name="form1">
+      <tr>
+        <td><input TYPE="TEXT" NAME="SearchString" VALUE SIZE="15" STYLE="	WIDTH:100;
+						BACKGROUND:#444444;
+						BORDER-RIGHT:#222222 thin solid;
+						BORDER-LEFT:#222222 thin solid;
+						BORDER-TOP:#222222 thin solid;
+						BORDER-BOTTOM:#222222 thin solid;
+						FONT-FAMILY:Verdana;
+						HEIGHT:20px;
+						COLOR: #009900;">&nbsp;
+			<input TYPE="SUBMIT" VALUE="Go!" CLASS="Button" STYLE="	FONT-SIZE:8pt;
+						WIDTH:30px; 
+						HEIGHT:20px;" id="SUBMIT1" name="SUBMIT1"></td>
+      </tr>
+    </form>
+    </table>
+    <img border="0" src="/images/website/Nav-Top.gif" WIDTH="150" HEIGHT="25"><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu1',event)" onMouseOut="HM_f_PopDown('elMenu1')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Members.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu4',event)" onMouseOut="HM_f_PopDown('elMenu4')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Communications.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu6',event)" onMouseOut="HM_f_PopDown('elMenu6')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Armory.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu5',event)" onMouseOut="HM_f_PopDown('elMenu5')" onClick="return false">
+    <img border="0" src="/images/website/Nav-TechReadout.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu2',event)" onMouseOut="HM_f_PopDown('elMenu2')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Fiction.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu8',event)" onMouseOut="HM_f_PopDown('elMenu8')" onClick="return false">
+    <!--<a HREF="/Planets/PlanetList.asp">-->
+    <img border="0" src="/images/website/Nav-Planet.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu3',event)" onMouseOut="HM_f_PopDown('elMenu3')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Links.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Gallery/ImageList.asp">
+    <img border="0" src="/images/website/Nav-Gallery.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Files/Downloads/">
+    <img border="0" src="/images/website/Nav-Downloads.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/NewAdditions.asp">
+    <img border="0" src="/images/website/Nav-NewAdditions.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF="/Projects/ProjectList.asp">
+    <img border="0" src="/images/website/Nav-Project.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <a HREF onMouseOver="HM_f_PopUp('elMenu7',event)" onMouseOut="HM_f_PopDown('elMenu7')" onClick="return false">
+    <img border="0" src="/images/website/Nav-Ladder.gif" WIDTH="150" HEIGHT="25"></a><br>
+    <img border="0" src="/images/website/Nav-Bottom.gif" WIDTH="150" HEIGHT="25"><br>
+    
+    <br>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_new">	<input type="hidden" name="cmd" value="_xclick">	<input type="hidden" name="business" value="e-mail-removed">	<input type="hidden" name="no_note" value="1">	<input type="hidden" name="currency_code" value="USD">	<input type="hidden" name="tax" value="0">	<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but04.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">	</form>
+    <!--    <br>	<a HREF="http://www.fanpro.com" TARGET="_new"><img SRC="/images/Sites/fanprologosm.jpg" BORDER="0"></a>    <br>	<a HREF="http://www.battlecorps.com" TARGET="_new"><img SRC="/images/Sites/BattleCorps_Weblink.gif" BORDER="0"></a>	<br>	<a HREF="http://www.ironwindmetals.com" TARGET="_new"><img SRC="/images/Sites/IWM_Banner2.gif" BORDER="0"></a>-->
+    </td>
+    <td valign="top" align="left">
+    
+    <a NAME="TopOfPage"></a><br>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="Header">Steel Research and Arms Fabrication Enterprises(STRAFE)</TD>
+  </TR>
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="ColumnHeader">
+    <TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0 WIDTH=100%>
+      <TR>
+        <TD>
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Company President: </TD>
+		    <TD CLASS="ColumnHeader"><A HREF="/Members/MemberProfile.asp?ID=678">User N.S. (2)</A></TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Planetary Location: </TD>
+		    <TD CLASS="ColumnHeader"><A CLASS="NewsLink" HREF="../Planets/PlanetInfo.asp?ID=463">Columbus</A></TD>
+		  </TR>
+		</TABLE></TD>
+		<TD VALIGN="TOP" WIDTH=50% ALIGN="RIGHT">
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Date Founded: </TD>
+		    <TD CLASS="ColumnHeader">11/19/2004</TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Last Update: </TD>
+		    <TD CLASS="ColumnHeader">11/30/2004</TD>
+		  </TR>
+		</TABLE></TD>
+	  </TR>
+	</TABLE></TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=2>
+    Armory Name:<BR>Steel Research and Arms Fabrication Enterprises(STRAFE)<BR>Founded: <BR>27 April, 2998.<BR>Founder Biography:<BR>Name: Precentor Josiah Lee Steel, Ret., Com Guards.<BR>Born: Josiah Schutze Stahl<BR>DOB: 2 July, 2942.<BR>Place of Birth: Stuttgart in the Federal Republic of Germany. Immigrated with parents to Alexandria, Virginia, United States, North America on 17 February, 2945 at age of 3. Father had family name legally changed from Stahl to it's English version, Steel, sometime that same year. <BR>Died: 17 March, 3032 at the age of 90 on Columbus at Steel Research and Arms Fabrication  Enterprises headquarter's.<BR>Father: William Benjamin Stahl(Founder/CEO of Steel Interstellar Transport Manufacturing). DOB: 12 Oct, 2914. Died: 7 March, 3002. <BR>Mother: Justine Schutze Stahl(1st daughter of Eric William Stein, CEO/President of Stein Armaments, Lienz, Austria) DOB: 9 May, 2915. Died: 12 May, 3002.<BR>Education: Started school at the early age of 4, in 2946 in Alexandria, Virginia. Graduated high school at the age of 15 in 2957 with honors. Attended Oxford University in England at 16 in 2958. Graduated in 2961 at the age of 19 with a Masters in Nuclear Engineering.<BR>Military Service: Joined ComStar at the age of 20 on 12 Semptember, 2962 and graduated as an Adept from Officer Candidate School at Sandhurst Royal Military College on 11 November, 2965 at the age of 23. Served 28 years and retired at the rank of Precentor on 2 December, 2990 at the age of 48.    <BR>Military Occupational Specialties(MOS's): <BR>BattleMech Pilot MOS<BR>Required: Gunnery/BattleMech, Medtech, Piloting/BattleMech, Small Arms.<BR>Electives: SI: Military History, SI: Writings of Jerome Blake, Protocol, Strategy, Survival, Tactics, Technician/BattleMech, Unarmed Combat. <BR>Married: 9 November, 2967 to Rebecca Lorena Dresseck.<BR>Wife: Rebecca Lorena Dresseck Steel. Rebecca Loreen Dresseck Steel's family founded and owned the international banking/brokerage firm of Dresseck, Heinlynn, and Meer's headquartered in Berlin, Republic of Germany. <BR>DOB: 11 March, 2947 in Dresden, Republic of Germany.<BR>Died: 7 December, 3033 at the age of 86 on Columbus at Steel Research and Arms Fabrication Enterprises headquarter's. <BR>Children: <BR>Josiah and Rebecca had four children, all born on Nova Scotia, Terra: Thomas Lee Steel born 14 January, 2968; Tristyn Annette Steel born 2 January, 2970; Andrew Trevor Steel born 17 June, 2973; and Madeline Lynn Steel born 3 August, 2977.<BR>Civilian Occupation:<BR>Assumed leadership of family business, Steel Interstellar Transport Manufacturing, as Owner/CEO at the age of 48 on 3 January, 2991 at Steel Interstellar Transport Manufacturing Headquarters, Alexandria, Virginia, United States, North America.<BR> <BR>Armory History:<BR>-As of 1 January, 3060-<BR>	Within 2 years of assuming leadership of the family business Josiah had increased the yearly profits by some 27% and had increased R&D spending by some 30%. The most significant change Josiah made in the company was the increased hiring of engineers and designers; all of whom either specialized in BattleMech, Aerospace, or conventional armored vehicle designing and engineering. Many assumed this was the result of a desire to expand the company, and it's profits, but unknown to all but a Josiah himself and a few trusted advisors, it was for something much bigger in scope. Sometime during his 28 years with ComStar and the Com Guards, talk in the Steel family places the incident as happening in either 2968 or 2970, Josiah came across an old file while in charge of a inventory detail in one of ComStar's data storage warehouses on Nova Scotia, Terra. <BR><BR>	The file, an actual old-style typed hardcopy dating from 1 January, 2780 contained old Star League Defense Force documents detailing a now long abandoned base codenamed; Columbus Base that containing barracks, crew recreation areas, dry dock repair yards, both planetary and orbital, dropship landing facilities and spaceports, and even a small scale naval manufacturing/repair facility located in the excavated interior of Columbus' small orbiting moon, Amor. The file even contained the final orders, signed by a SLDF Major who'd left with the famous General Kerensky in the Exodus, ordering the abandonment of the base in 18 October, 2780. Further careful, detailed, and extremely discrete, checking over the next 6 months revealed to Josiah that he had the only remaining physical proof of the base's existence. Josiah had already decided that Com Star was already becoming too arrogant as to it's own sense of importance, and much too secularized in it's acceptance of any new ideas not conceived within ComStar's reclusive community, and that ComStar's leader's were wrong about the inability of the people's of the Inner-Sphere to decide on any course of action that would benefit themselve's or their respective nation's. So with those thought's in mind Josiah did the only thing he could do, he told no one of the file, and managed to secret it back at his familie's business headquarter's. Though he never mentioned the existence of the file to anyone, not even his wife, he never forgot it and from that day forward he began formulating plans on how to best use the information he now possessed. Every career choice, and friendship garnered, by Josiah was geared towards his plan's for Columbus Base. <BR><BR><BR>	Starting within days of his assuming leadership of Steel Interstellar Transport Manufacturing on 3 January, 2991 Josiah set about gathering the people, equipment, and vessels, neccessary for his planned venture. He disguised the buildup of personnel and equipment at his company headquarters, and in the skie's over Terra, as buildup for business expansion into foreign markets throughout the Inner-Sphere. Josiah even went further in disguising his plan's by authorizing company representatives to set up contracts and company owned sub-contractors in the territories of all the Great Houses of the Inner-Sphere. This also had the favorable effect of accruing even more financial and political clout for the company, both of which would be neccessary for it's future survival. On 23 March, 2996 with everything finally ready and in place Josiah announced that he was personaly leading an exploration mission into the coreward regions of the Periphery beyond the borders of the Lyran Commonwealth. <BR><BR><BR>	On 29 March, 2996 Josiah, aboard the Starlord-class jumpship "Carson's Will"  lead a flotilla of three other jumpships, 1 more Starlord-class and 2 250,000-ton Invader-class, out of known space and into the periphery, stating that he planned on returning to Terra within the next two years. On 27 April, 2997 the Steel Interstellar Transport Manufacturing flotilla jumped into the Columbus system and arrived at their new home. 18 Intruder-class dropships detached from the four jumpships and landed on Columbus carrying with them some 10,000 employees of Steel Interstellar Transport Manufacturing, amongst them Josiah Steel's entire immediate family and relatives, and the beginning's of Steel Research and Arms Fabrication Enterprises which was officialy formed a year later on 27 April, 2998. One of the Invader-class jumpships was dispatched back to the Inner-Sphere by a circular route arriving at the planet Steelton just inside the Lyran Commonwealth. When the jumpship was ready to jump back out of the system a volunteer aboard an escape pod was jettisoned with a volunteer aboard. The volunteer was subsequently picked up later by another jumpship arriving in-system and was taken to a nearby world where he was offered sanctuary with a concerned freight company who happened to be a subsidiary company of Steel Interstellar Transport Manufacturing. The volunteer 'survivor' told a horror story of the Steel Interstellar Transport Manufacturing flotilla being attacked and taken by a band of marauders known as the Belt Pirates. <BR><BR><BR>	Hearing news of the 'tragic' event Steel Interstellar Transport Manufacturing officers at the various company locations throughout the Inner-Sphere stepped in to 'take over' as stewards in place of their lost leadership. Then, on 20 March, 2999, much to the surprise of everyone, a 250,000-ton Invader-class jumpship the "Strafe" , commanded by the third child of Josiah and Rebecca Steel, Andrew Trevor Steel, jumped in-system at Terra with survivors of the 'lost' Steel Interstellar Transport Manufacturing flotilla announcing that he wished to speak directly to a ComStar representative about a re-discovered abandoned base. The news of the 'rediscovered' abandoned base was of such importance to ComStar that Allen Rusenstein, ComStar's 11th Primus, himself chose to attend the meeting. At the meeting that followed Andrew disclosed that the flotilla's astounding re-discovered abandoned base was actually an abandoned Star League Defense Forces base on Columbus some 208 light years, or 7 jumps, out in the deep Periphery beyond the borders of the Draconis Combine. Andrew told Primus Rusenstein of how the base had runways and landing pads for both aerodyne and spheroid dropships, permanent accommodations for both base personnel and visiting ship's crew's, and that it even had recreation facilities. More importantly he told how the base also had two small, though fully functional BattleMech and ground vehicle production facilities as well. He further surprised Primus Rusenstein by telling him that the base also had fully equipped orbiting dry-dock repair yards, maintenance facilities big enough to handle dropships, jumpships, and possibly even warships, with the nearby orbiting moon of Amor having several zero-g factories capable of producing BattleMech, Aerospace, and ground vehicle components inside it's excavated interior, and one naval yard in orbit around it. <BR><BR><BR>	As the Primus was contemplating the implications of the information he'd just been given Andrew informed him that his father, Baron Josiah Lee Steel, former Precentor in the Com Guards and formally elected ruler of Columbus had impowered him to act as the negotiator for a formal alliance between ComStar and Columbus and that he, Captain Andrew Trevor Steel, commanding officer of Alpha Company, 1st Battalion, 1st CDFR(Columbus Defense Forces Regiment) would convey the Primus' answer to his father, Baron Steel. At first Primus Rusenstein was shocked and angered, quickly pointing out to Andrew how his father was still bound by his oath both as a member of ComStar, and as a former Com Guard's officer, and that he should hasten to secure the base, and the world of Columbus, in the name of ComStar. When an attending legal aide on Primus Rusenstein's staff quietly informed the Primus that since the world of Columbus lay outside any recognized, formal national bounderies it clearly fell under the guidelines lay down under Interstellar Law which stated that any such world's, material, and or items, discovered by independant parties, outside internationaly recognized national boundarie's, was legally their property, to govern and dispense with as they saw fit. Though still angry Primus Rusenstein was no idiot either, his mind already working on ways to turn this news to ComStar's benefit. <BR><BR><BR>	Two months later on 7 June, 2999 the Columbus Treaty was signed, sealing a formal trade and military alliance between the world of Columbus and ComStar and signifying ComStar's official recognition of Baron Steel's title and rulership over Columbus. This began a period of unparalleled developement for Columbus, the Steel family, and Steel Research and Arms Fabrication Enterprises in general which was to not only survive the later coming of the Clan's, but the ComStar schism as well. On 6 April, 3001 the official government of Columbus was formed with a parliament of 100 members and 4 Head Minister's. Any law has to be passed with a three-fourth's majority vote of the Parliament and a three-fourths majority vote of the Head Minister's. Any vote resulting in a tie is decided by the Baron Steel's tie breaking vote. At current STRAFE and Columbus is run and governed by Baron User N.S. (2), grandson of Baron Josiah Steel.    <BR><BR><BR><BR>The Columbus Treaty arranged for the following;<BR>1) Trade of both trade goods and technologies between Columbus and the newly formed company of Steel Research and Arms Fabrication Enterprises(STRAFE) and ComStar. <BR>2) Technologie's developed by either of the original signing parties of the Columbus Treaty to other third partie's should commence only upon the agreement of both original signing parties of the Columbus Treaty. <BR>3) Both signing parties of the Columbus Treaty will freely, and fully, disclose all researched, and or, developed technologie's to all other concerned signing parties in the Columbus Treaty. Both signing parties of the Columbus Treaty will also arrange for the exchange of technical personel for training at either partie's technical facilitie's. <BR>4) ComStar will maintain a garrison force composed of a Com Guards Phi Division of 36 BattleMechs, 48 Armor, 224 Mechanized Infantry, and 36 Aerospace fighters to Columbus on permanent garrison duty. Said garrison force will also include sufficient personel for maintaining and operating all hyperpulse generator stations located on Columbus. <BR>5) The Columbus Defense Forces(CDF) will be responsible for building and maintaining at least two regiments minimum, or CDFR's, and transport neccessary to transport for them. 6) Additionaly, according to treaty stipulations, ComStar would provide it's garrison force with both dropship and jumpship support when the situation dictated.<BR>7) The Steel family would build, and provide for the continued maintainence of, training facilities for the continual training of all ComStar garrison forces and CDF troops as well.   <BR>8) Columbus and Steel Research and Arms Fabrication Enterprises, or STRAFE, would also be tasked with providing material, and labor, for the construction of a Class-A and B Hyperpulse Generator station on Columbus allowing for communication between Columbus and other points throughout the Inner-Sphere via Class-B Hyperpulse stations that ComStar would establish, and maintain, on the closest adjacent suitable stellar bodie's.<BR>9) ComStar would also provide all neccessary personel, technical expertise, and direction needed to complete the total refurbishment of any and all planetary and orbital manufacturing facilities.<BR>10) ComStar was to receive a yearly .5% trade incentive. In return for the yearly trade incentive ComStar would accept one member of the Steel family, and one citizen of Columbia, to any and all ComStar operated, owned, or sub-contracted, centers of learning of either military or civilian nature. The afore mentioned individuals would have to meet any and all ComStar requirements for attending such institutions.<BR>11) Any and all future amendments to the Columbus Treaty would require ratification by both the ruling government of Columbus and ComStar. <BR><BR> <BR>Columbus<BR>System Name: Columbus<BR>Capital: Stahlburg(Pop: 11500)<BR>Coordinates: X 414.00, Y 608.00<BR>Star Type: G2V<BR>Position in System: 4<BR>Time to Jump Point: 18hrs(0.75 days)<BR>Nearest World: Gravenhage 208 LY(7 Jumps)<BR>Population: <BR>Percentage and Level of Native Life: 70% Mammals.<BR>Description: <BR>Though the planet is still in the latest stages of a planetwide ice age the original Star League base at Stahlburg and a majority of all settlements are located near the planet's equator compensating greatly for the generally cool to severly cold climate. Native mammilian life on the planet consisted of three main species of mammals. The most numerous specie's are a rodent resembling the Terran rat, named the Colat by the first settlers of Columbus in honor of the planets Star League endowed name, which seemed to survive on nothing but the planets hardy equatorial plant life. The second most numerous mammilian species is what appears to be a very territorial bovine type animal named the Diablo Cattle by the first settlers for it's massive horn's, sharp teeth, and cloven hooves. The Diablo Cattle also got their name for the fact that when they feel that their their young or territory is being threatened they charge, in mass, whatever seems to be threatening them. Their charge's are hellishly destructive giving rise to their name. Both the bull and cow of the Diablo Cattle are massive in size with both possessing horns that sometimes span two, two and a half meters in width, and an average full growth weight of 2,500kilos, or 5,500lbs. plus. <BR><BR><BR>	The most dominant mammal was found to be a species of great cat resembling a Terran tiger which the first settlers named the Gatto Grande Del Ghiaccio, or Great Ice Cat, in difference to the beast size, color, and tendancy to live in the ice and snow fields of the planet's glacier's. The Great Ice Cat, or Ice Cat as most on Columbus soon came to call the species, resembles a Terran tiger, but with a coat of almost blue-white fur, and startling green eyes. It's been found that one has to exercise the utmost patience, and caution, in order to catch a glimpse of these elusive creatures who only seem to leave their beloved snow and ice field's to hunt their preferred food the Diablo Cattle. There are a surprising number of species of birds, insects, and smaller rodents which the people of Columbus have simply labled with familiar Terran name for both simplicity and convenience. <BR><BR><BR>	The same has been done with the rather surprising abundant ocean life who's only real predator seem's to be a species of shark named the Rüstung Haifisch, or Armor Shark, due to the armored plates that cover it's body. The Armor Shark grows to around 5 to 7 meters, or 16.4 to 22.9 feet, in length and to an average weight of around 500 to 1000kilos, or 1102.31 to 2204.62 pounds, and eats anything it can kill. Fortunately for the ocean life on Columbus, and more importantly the people of Columbus, the Armor Shark has a fairly short life span of only around 10 to 25 years max, and a mated pair will only produce offspring, usually no more than one infant, once every two years. Though pretty much restricted as is the animal life, on land anyway, to the areas surrounding the planetary equatorial region Columbus' plant life seems to be remeniscent of Terra's primordial era's with massive conifers and hardy scrub in the colder regions around the glacier's, and redwood like hardwoods and flowering ferns in the cool to temperate regions closer to the equator.  <BR>                           <BR>-Spaceports: <BR>Columbus and STRAFE have use of 2 spaceports, one in each of the planet's hemisphere's. The main spaceport is Columbiad spaceport located in the capital of Stahlburg which is on the continent of Columbia in the Western Hemisphere. The secondary spaceport, New Trenton spaceport, is located in New Trenton(c16) on the continent of Mittelhaus, German for Center Home,. <BR>-Communities:<BR>There are currently 35 communities, or towns, located on Columbus with some 80% of the population being decendants of the first Steel Research and Arms Fabrication Enterprises employees to settle Columbus and the other 20% being decendants of original ComStar members who settled on Columbus after 3000. The following are the communities established around Columbus and their respective population's;<BR>c1) Weather Station Alpha-West North: 450<BR>c2) Carsontown: 3400<BR>c3) Pickens: 2375<BR>c4) North Cape: 2500<BR>c5) Centreville: 3900<BR>c6) Louiston: 3655<BR>c7) Anderson: 3590<BR>c8) Hampton: 2560<BR>c9) Weather Station Alpha-West South: 402<BR>c10) Southpoint: 1235<BR>c11) Weather Station Bravo-East North: 400<BR>c12) Nord Anchor: 2000<BR>c13) Westfold: 3700<BR>c14) Haversham: 4100<BR>c15) Montepilier: 3000<BR>c16) New Trenton: 5000<BR>c17) Grierton: 1980<BR>c18) Westfalia: 2200<BR>c19) Southorn: 977<BR>c20) Plainsmonte: 2366<BR>c21) Enders: 1160<BR>c22) Ellison: 5241<BR>c23) Eastfalia: 1941  <BR><BR>Still working on the armory so bear with any inconsistencies and incompleteness you might find. I'm wanting to do this one right. <BR><BR>                                            Undertaker<BR>                                            :>p(cheesy smile)   <BR></TD>
+  </TR>
+</TABLE>
+<BR>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=6 CLASS="Header">BattleMech</TD>
+  </TR>
+
+  <TR>
+    <TD CLASS="ColumnHeader">BattleMech Name</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Tonnage</TD>
+    <TD CLASS="ColumnHeader">Technology</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Level</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">TRO</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rvw</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=6246')">
+    Light Scout-LGT-SCT1</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>35</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>2750</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=6248')">
+    Crab-CRB-A1</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>50</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>2750</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/BattleMech/BattleMechInfo.asp?ID=6247')">
+    Thug-THG-A1</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>80</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>2750</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+</table>
+<BR>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=6 CLASS="Header">Vehicle</TD>
+  </TR>
+
+  <TR>
+    <TD CLASS="ColumnHeader">Vehicle Name</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Tonnage</TD>
+    <TD CLASS="ColumnHeader">Technology</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Level</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">TRO</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rvw</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/Vehicle/VehicleInfo.asp?ID=445')">
+    SV-1A-Tractor</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>15</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+    <TD ALIGN="CENTER" NOWRAP>3025</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="AltRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/Vehicle/VehicleInfo.asp?ID=438')">
+    Pathfinder LMBT-1st</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>20</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+    <TD ALIGN="CENTER" NOWRAP>2750</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/Vehicle/VehicleInfo.asp?ID=446')">
+    SV-1A-Trailer</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>20</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+    <TD ALIGN="CENTER" NOWRAP>3025</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="AltRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/Vehicle/VehicleInfo.asp?ID=449')">
+    Panzer Mk-1A-1st</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>100</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+    <TD ALIGN="CENTER" NOWRAP>2750</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/Vehicle/VehicleInfo.asp?ID=450')">
+    Panzer Mk-2A-1st</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>100</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3058</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+</table>
+<BR>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=6 CLASS="Header">Spaceships</TD>
+  </TR>
+
+  <TR>
+    <TD CLASS="ColumnHeader">Spaceship Name</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Tonnage</TD>
+    <TD CLASS="ColumnHeader">Technology</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Level</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">TRO</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rvw</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=446')">
+    Quantrell -1st</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>3,200</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+    <TD ALIGN="CENTER" NOWRAP>3026</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=444')">
+    Stahlburg Class-1st</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>400,000</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+    <TD ALIGN="CENTER" NOWRAP>2750</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=443')">
+    Alpha Class Naval Yard-1st</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>2,500,000</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>2750</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+</table>
+
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD CLASS="Header" COLSPAN=4>User Reviews</TD>
+  </TR>
+  <TR>
+    <TD CLASS="ColumnHeader">User</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rating</TD>
+    <TD CLASS="ColumnHeader" ALIGN="RIGHT">Posted</TD>
+    <TD CLASS="ColumnHeader" ALIGN="RIGHT">Updated</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="mailto:e-mail-removed">Stormwind</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>0</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>11/28/2004</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="MainRow">
+    <TD COLSPAN=4>Very nice and in depth background :)<BR>My only gripe is there are too few paragrahs. Make more for br tags for easier reading please. :)<BR></TD>
+  </TR>
+</TABLE>
+<BR>

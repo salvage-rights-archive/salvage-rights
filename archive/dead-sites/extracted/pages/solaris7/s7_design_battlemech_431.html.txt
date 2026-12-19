@@ -1,0 +1,206 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=431
+WAYBACK CAPTURE: 20071013225633
+FILE: pages/solaris7/s7_design_battlemech_431.html
+TITLE: Mauler MLR-1LG
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #431
+MONDAY, OCTOBER 25, 2004
+UPDATE: 10/27/2004
+238 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=431]
+|
+Mauler MLR-1LG |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+90 Tons |
+Designer: |
+Lycaon |
+Armory: |
+Mech Origins Database |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER 22, 3067 |
+** FOR ISF USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Light 270 |
+11T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+4.5 |
+16.5 |
+Head |
+3 |
+9 |
+Center Torso |
+29 |
+42/13 |
+L/R Torso |
+19 |
+26/9 |
+L/R Arm |
+15 |
+30 |
+L/R Leg |
+19 |
+35 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Light Gauss Rifle |
+LA |
+5 |
+12 |
+1 |
+Ammo (Light Gauss Rifle) 16 |
+LA |
+1 |
+1 |
+1 |
+Light Gauss Rifle |
+RA |
+5 |
+12 |
+1 |
+Ammo (Light Gauss Rifle) 16 |
+RA |
+1 |
+1 |
+1 |
+Ammo (Light Gauss Rifle) 16 |
+H |
+1 |
+1 |
+1 |
+LRM-15 |
+LT |
+3 |
+7 |
+1 |
+Artemis IV FCS |
+LT |
+1 |
+1 |
+2 |
+Ammo (LRM-15) 8 |
+LT |
+2 |
+2 |
+2 |
+Medium Laser |
+LT |
+2 |
+2 |
+1 |
+LRM-15 |
+RT |
+3 |
+7 |
+1 |
+Artemis IV FCS |
+RT |
+1 |
+1 |
+2 |
+Ammo (LRM-15) 8 |
+RT |
+2 |
+2 |
+2 |
+Medium Laser |
+RT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+31 |
+52 |
+|
+Overview: |
+See 3050 TRO for Mauler.
+EDIT: SInce this design runs much cooler then the original model of the Mauler, it just generaly performs better in the field then the standard config. The more inexpensive Light engine technology also helps make this design a more attractive buy for potential customers |
+Capabilities: |
+The Light engine technology and and endo steel chassis, provide a cheaper, sturdier, and less bulky frame for the new weapons load out on this model of Mauler. The internal changes are so drastic that this "refit" can only be done for new models pre existing models are unable to handle the needed amount of change.
+Twin Light Gauss rifles replace the ER large lasers of the original model, while the LRM racks are enhanced with Artemis IV FCS, and paired lasers fire from the originals smoothie AC housings. THe overall appearance is almost identical to the Maulers unique profile, while the significant increase in Firepower and range is deadly to underestimate. |
+Configuration / Variants: |
+This is a Factory grade refit of the original Mauler MLR-1R. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+10/27/2004 |
+|
+Nice idea. I really like the use of LRG instead of the ER LL. I would have liked to retain also the AC/2 but this would have been probably too difficult or impossible. |
+Warhawk |
+0 |
+10/26/2004 |
+|
+Regardless of the fluff, a pretty impressive refit of the Mauler. The LGRs provide the same damage potential as the LLs, but at a great range and far less heat. Better accuracy and the old AC/2s were limited and probably mounted because of the lack of internal space on the canon model.
+Good job. |
+Lycaon |
+0 |
+10/25/2004 |
+|
+Fluff is incomplete and half assed at the moment.... will get back to it tommorow |
+|

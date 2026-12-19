@@ -1,0 +1,417 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10036
+WAYBACK CAPTURE: 20080531173005
+FILE: pages/solaris7/s7_design_battlemech_10036.html
+TITLE: Perigrine Falcon PGFL-1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10036
+THURSDAY, MAY 29, 2008
+UPDATE: 5/29/2008
+33 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10036]
+Perigrine Falcon PGFL-1 |
+Level: |
+Custom
+Level 3
+/ 3067 |
+Technology: |
+Inner Sphere
+LAM |
+Tonnage: |
+55
+Tons |
+Designer: |
+User B.
+|
+Armory: |
+Anti-Clan Technologies
+|
+|
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE DECEMBER
+27, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Compact (Small) |
+2T |
+Engine: |
+XXL 385 |
+14.5T |
+Gyro: |
+Standard |
+4T |
+LAM Conversion Equipment: |
+5.5T |
+Walk: |
+7 MP |
+Run: |
+11 MP |
+Jump: |
+11 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Stealth |
+Tons |
+3 |
+11.5 |
+Head |
+3 |
+8 |
+Center Torso |
+18 |
+26/10 |
+L/R Torso |
+13 |
+20/6 |
+L/R Arm |
+9 |
+18 |
+L/R Leg |
+13 |
+26 |
+|
+|
+Base |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+5 |
+Improved Jump Jets |
+RT |
+10 |
+5 |
+5 |
+Improved Jump Jets |
+LT |
+10 |
+5 |
+1 |
+Improved Jump Jets |
+CT |
+2 |
+1 |
+1 |
+Guardian ECM |
+H |
+2 |
+1.5 |
+|
+Totals |
+|
+45 |
+12.5 |
+Laser |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+5 |
+Improved Jump Jets |
+RT |
+10 |
+5 |
+5 |
+Improved Jump Jets |
+LT |
+10 |
+5 |
+1 |
+Improved Jump Jets |
+CT |
+2 |
+1 |
+1 |
+Guardian ECM |
+H |
+2 |
+1.5 |
+1 |
+ER Medium Laser |
+RA |
+1 |
+1 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+47 |
+14.5 |
+Thunderbird |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+5 |
+Improved Jump Jets |
+RT |
+10 |
+5 |
+5 |
+Improved Jump Jets |
+LT |
+10 |
+5 |
+1 |
+Improved Jump Jets |
+CT |
+2 |
+1 |
+1 |
+Guardian ECM |
+H |
+2 |
+1.5 |
+1 |
+Thunderbolt (OS) |
+RA |
+1 |
+1 |
+1 |
+Thunderbolt (OS) |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+47 |
+14.5 |
+Anti-Tank |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+5 |
+Improved Jump Jets |
+RT |
+10 |
+5 |
+5 |
+Improved Jump Jets |
+LT |
+10 |
+5 |
+1 |
+Improved Jump Jets |
+CT |
+2 |
+1 |
+1 |
+Guardian ECM |
+H |
+2 |
+1.5 |
+1 |
+SRM-2 |
+RA |
+1 |
+1 |
+1 |
+Ammo (SRM-2) 50 |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+47 |
+14.5 |
+Spotter |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+5 |
+Improved Jump Jets |
+RT |
+10 |
+5 |
+5 |
+Improved Jump Jets |
+LT |
+10 |
+5 |
+1 |
+Improved Jump Jets |
+CT |
+2 |
+1 |
+1 |
+Guardian ECM |
+H |
+2 |
+1.5 |
+1 |
+TAG |
+RA |
+1 |
+1 |
+1 |
+C3 Slave |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+47 |
+14.5 |
+Strafer |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+5 |
+Improved Jump Jets |
+RT |
+10 |
+5 |
+5 |
+Improved Jump Jets |
+LT |
+10 |
+5 |
+1 |
+Improved Jump Jets |
+CT |
+2 |
+1 |
+1 |
+Guardian ECM |
+H |
+2 |
+1.5 |
+1 |
+Medium X-Pulse Laser |
+RA |
+1 |
+2 |
+|
+Totals |
+|
+46 |
+14.5 |
+Elemental Slayer |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+5 |
+Improved Jump Jets |
+RT |
+10 |
+5 |
+5 |
+Improved Jump Jets |
+LT |
+10 |
+5 |
+1 |
+Improved Jump Jets |
+CT |
+2 |
+1 |
+1 |
+Guardian ECM |
+H |
+2 |
+1.5 |
+1 |
+Small X-Pulse Laser |
+RA |
+1 |
+1 |
+1 |
+Small X-Pulse Laser |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+47 |
+14.5 |
+Overview: |
+Just wanted to create a munchy-fast LAM. |
+|
+User Reviews
+Design Updated on 5/29/2008 2:18:11 PM
+5/29/2008
+Ice Hellion
+I guess the Base version is not meant to be played (too light).
+I would say too costly for being anything else than an one shot prototype.

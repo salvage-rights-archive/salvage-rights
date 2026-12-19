@@ -1,0 +1,133 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3715
+WAYBACK CAPTURE: 20071013225345
+FILE: pages/solaris7/s7_design_battlemech_3715.html
+TITLE: Vapor Eagle II
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3715
+TUESDAY, MAY 10, 2005
+212 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3715]
+|
+Vapor Eagle II |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Lycaon |
+Armory: |
+Mech Origins Database |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Clan Steel Viper |
+Clan |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE AUGUST 17, 3062 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+Type/Model: Vapor Eagle II
+Tech: Clan / 3055
+Config: Biped BattleMech
+Rules: Level 2, Standard design
+Mass: 55 tons
+Chassis: Endo Steel
+Power Plant: 275 Fusion
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: 5 Standard Jump Jets
+Jump Capacity: 150 meters
+Armor Type: Ferro-Fibrous
+Armament:
+1 Large Pulse Laser
+1 Streak SRM 4
+3 Medium Pulse Lasers
+Manufacturer: (Unknown)
+Location: (Unknown)
+Communications System: (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+in the late 3050s Leading scientists amoung the Steel Vipers were charged with finding a way to the Steel Viper army more cost effective and durable. Khans ordered that secondline machines fielding advanced materials, especialy XL engines should be tested to find a less costly option with as little field performance loss as possible. The Vapor Eagle II is the most successful redisgn todate following those guidelines. The XL engine has been removed, though ferro fiberous and endo steel have been used, the overall cost of producing a Vapor Eagle II is less then 1/2 or producing the original.
+Capabilities:
+Removing the XL engine meant downgrading the land speed of the Vapor eagle to 85.6 kph, still a very respectable speed for high end medium class mech. Jump capability was also lowered by 30 meters due to the power differential in the smaller engine. Nine tons of composite armor provide a near unmatched armor plating for a mech its size. The weapons and electronics suite is mostly unchanged. an Arm mounted Large pusle laser and 3 torso mounted medium pulse lasers tied to a targeting computer provide unearthly accurate fire and the longest of ranges and fastest of speeds. The arrangement of the medium pulse lasers has been spread evenly throughout the torsos as to not cripple the mechs firepower, as was to often the case when the original lost its right torso region. The dual streak 2s and four machine guns have been traded for an arm mounted Streak 4 launcher. The loss of the Machine guns lowers this mechs machine against soft targets but otherwise is barely noticable in battlefield performance.
+Battle History:
+Steel Viper unvailed the first star of Vapor eagle IIs, against a Goliath Scorpian Nova raiding Viper facilities on Marshall. The Scorpians thinking these facilities were only guarded by Trinary of Battle armor, quickly found thier own battle armor vastly overmatched. The star of Vapor eagle IIs accounted for three kills, while losing none of thier number.
+Variants:
+Currently no varients have been produced of the Vapor Eagle II.
+Deployment
+Steel Viper is deploying the Vapor Eagle II to replace battle field losses amoung garison clusters and a few frontline clusters lacking in mobility.
+--------------------------------------------------------------------------------
+Type/Model: Vapor Eagle II
+Mass: 55 tons
+Equipment: Crits Mass
+Internal Structure: 91 pts Endo Steel 7 3.00
+(Endo Steel Loc: 1 HD, 2 LA, 2 LT, 1 LL, 1 RL)
+Engine: 275 6 15.50
+Walking MP: 5
+Running MP: 8
+Jumping MP: 5
+Heat Sinks: 11 Double [22] 0 1.00
+Gyro: 4 3.00
+Cockpit, Life Support: 5 3.00
+Actuators: L: Sh+UA, R: Sh+UA 12 .00
+Armor Factor: 173 pts Ferro-Fibrous 7 9.00
+(Armor Crit Loc: 1 LA, 2 RA, 2 RT, 1 LL, 1 RL)
+--------------------------------------------------------------------------------
+Internal Armor
+Structure Value
+Head: 3 9
+Center Torso: 18 29
+Center Torso (Rear): 5
+L/R Side Torso: 13 20/20
+L/R Side Torso (Rear): 5/5
+L/R Arm: 9 17/17
+L/R Leg: 13 23/23
+--------------------------------------------------------------------------------
+Weapons & Equipment: Loc Heat Ammo Crits Mass
+1 Large Pulse Laser RA 10 2 6.00
+1 Streak SRM 4 LA 3 25 2 3.00
+(Ammo Loc: 1 LA)
+1 Medium Pulse Laser RT 4 1 2.00
+1 Medium Pulse Laser LT 4 1 2.00
+1 Medium Pulse Laser CT 4 1 2.00
+1 Targeting Computer RT 3 3.00
+5 Standard Jump Jets: 5 2.50
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS: 25 56 55.00
+Crits & Tons Left: 22 .00
+--------------------------------------------------------------------------------
+Calculated Factors:
+Total Cost: 5,604,541 C-Bills
+Battle Value: 2,100
+Cost per BV: 2,668.83
+Weapon Value: 2,367 / 2,272 (Ratio = 1.13 / 1.08)
+Damage Factors: SRDmg = 34; MRDmg = 23; LRDmg = 7
+BattleForce2: MP: 5J, Armor/Structure: 4/5
+Damage PB/M/L: 5/4/1, Overheat: 1
+Class: MM, Point Value: 21
+--------------------------------------------------------------------------------
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+5/11/2005 |
+|
+A bit less mobile but with a slightly better firepower at short range. The greatest part of this is the price of it.
+A good job. |
+Warhawk |
+4 |
+5/10/2005 |
+|
+A very nice conversion of the Vapor Eagle. Almost scary what can be done with "traditional" Clan equipment on an almost standard chassis. Very little is lost with the removal of the MGs.
+Nicely done. |
+|

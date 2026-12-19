@@ -1,0 +1,291 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2576
+WAYBACK CAPTURE: 20071013225931
+FILE: pages/solaris7/s7_design_battlemech_2576.html
+TITLE: Xiangua XNG-V1N
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2576
+SUNDAY, MAY 02, 2004
+UPDATE: 1/4/2005
+150 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2576]
+|
+Xiangua XNG-V1N |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JUNE 13, 3060 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 275 |
+8T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+4 MP |
+Double Heat Sinks: |
+13 [26] |
+3T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Stealth |
+Tons |
+5.5 |
+9.5 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+20/9 |
+L/R Torso |
+13 |
+15/7 |
+L/R Arm |
+9 |
+15 |
+L/R Leg |
+13 |
+20 |
+|
+XNG-V1N |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+1 |
+Large Laser |
+LA |
+2 |
+5 |
+1 |
+MRM-10 |
+RT |
+2 |
+3 |
+1 |
+Ammo (MRM-10) 24 |
+RT |
+1 |
+1 |
+1 |
+SRM-4 |
+LT |
+1 |
+2 |
+1 |
+Ammo (SRM-4) 25 |
+LT |
+1 |
+1 |
+1 |
+Beagle Active Probe |
+LT |
+2 |
+1.5 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Double Heat Sink |
+RA |
+3 |
+1 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+1 |
+Guardian ECM |
+CT |
+2 |
+1.5 |
+|
+Totals |
+|
+37 |
+23 |
+XNG-V1K |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+ER Large Laser |
+LA |
+2 |
+5 |
+1 |
+MRM-10 |
+RT |
+2 |
+3 |
+1 |
+Ammo (MRM-10) 24 |
+RT |
+1 |
+1 |
+1 |
+SRM-4 |
+LT |
+1 |
+2 |
+1 |
+Ammo (SRM-4) 25 |
+LT |
+1 |
+1 |
+1 |
+Beagle Active Probe |
+LT |
+2 |
+1.5 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Double Heat Sink |
+RA |
+3 |
+1 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+1 |
+C3 Slave |
+CT |
+1 |
+1 |
+1 |
+ER Small Laser |
+CT |
+1 |
+0.5 |
+|
+Totals |
+|
+25 |
+23 |
+|
+Overview: |
+In the process of re-taking the St. Ives and "Chaos March" regions, lost durring the Fourth Succession War, the Capellan Confederation realized that they did not have a reliable 'Mech design for defending the flanks of an advancing attack force. The Xiangua was designed to fill this role. |
+Capabilities: |
+As a quick reaction flank defender, and a patrol craft, the Xiangua fills the role that many other houses fill with Shadow Hawks, and Wolverines. The paired Firmir MaxiLase Large lasers, its primary weapon, was chosen over the more popular ER models due to reports from Sha Yu pilots of difficulty managing the heat of its paired ER Lasers with the Stealth system. The MRM 10 was designed from the origional Kuritan specifications. The Hovertec Quad Launcher is usually loaded with NARC compatable ammunition, when "lanced-out" with Ravens, even though the NARC signal is lost when the Stealth system is activated. Both secondary missile systems are loaded with enough ammunition for extended missions, protected with Durallex CASE. Although an ammo explosion still cripples the 'Mech, it saves the Capellan Confederation from having to replace the entire 'Mech when heavy fighting breaks out. |
+Configuration / Variants: |
+The Kuritan version (XNG-V1K) does not mount Stealth Armor, replacing the ECM with a C3 Slave, and an ER Small Laser. The arm-mounted Large lasers have also been upgraded to ER. |
+Battle History: |
+Both House Liao, and Kurita seem to be baiting House Davion with the placement of these new mecha, although no significant fighting has yet erupted. Near the Chaos-region, Capellan Xianguas have faced off against pirates, and outlaws. Its heat management is excellent, and while in confined terrain, such as hills, forests, and city-scapes, the Xiangua performs admirably. Its only drawback, thus far, is its range in open terrain, where Long Range Missiles, and many of the newer technologies out-distance it. |
+Deployment: |
+House Liao is selling the modified -V1K versions to House Kurita, with the space in the Center Torso left open for the installment of the C3 Slave unit. Official statements released by Liao governmental leaders say that the sales of the Xiangua to Kuritan military units are only for the boost of the Capellan economy, and nothing more. In the Capellan Confederation, Xianguas have been deployed within the chaos region, and along the Davion border. Draconis Combine Xianguas are also being deployed near the Davion border. This is either a message to the Federated Commonwealth to "back off", or a preemptive buildup for a combined strike into Davion space. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+5/3/2004 |
+|
+Nice 'Mech. I really like the mix of close, medium and "long" range weapons.
+An impressive job that with the new Stealth armor will be hard to detect and perfect for remaining undecteted while protecting the advancing troops.
+I would gladly buy a couple of these guys for flanking my unit (too bad I am not in 3060 yet). |
+|

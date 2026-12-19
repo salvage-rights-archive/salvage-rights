@@ -1,0 +1,58 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=76
+WAYBACK CAPTURE: 20000613150448
+FILE: pages/solaris7/s7_old_ships_76.html
+TITLE: Magellan Class Jumpship
+
+Magellan Class Jumpship
+Designer: e-mail-removed
+Tech: Star League
+Introduced: 2960
+Mass: 175,000 tons
+Length: 590 meters
+Width: N/A meters
+Height: N/A meters
+Sail Diameter: 1,080 meters
+Fuel: 1200 (1200) tons
+Tons/Burn-day: 19.75
+Safe Thrust: 0.1G
+Maximum Thrust:
+Sail Integrity: 4
+KF Drive Integrity: 4
+Heat Sinks: 110
+Structural Integrity: 1
+Armor
+Fore: 8
+Fore-Sides: 8
+Aft-Sides: 7
+Aft: 7
+No Weapons
+Cargo: 434 tons
+Bay 1:
+Small Craft
+(1)
+1
+Door(s)
+Bay 2:
+Cargo
+()
+1 Door(s)
+Bay 3:
+Cargo
+()
+1 Door(s)
+Dropship Capacity: 1
+Grav Deck: None
+Escape Pods: 0
+Life Boats: 8
+Crew: 20
+Armament
+Notes: These ships are used primarily in the
+Explorer Corps. Each has a miniature HPG
+on board capable of sending messages up
+to 50 light years away. If these ships
+are being used in a campaign that takes
+place BEFORE the Successor States is
+given the knowledge of HPG tech, the
+ship's captain will self-destruct the
+vessel to avoid having the HPG captured.
+History:

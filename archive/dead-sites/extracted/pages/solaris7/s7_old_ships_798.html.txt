@@ -1,0 +1,429 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=798
+WAYBACK CAPTURE: 20010521074505
+FILE: pages/solaris7/s7_old_ships_798.html
+TITLE: Kitty Hawk-class Battle Carrier Class Warship
+
+|
+Kitty Hawk-class Battle Carrier Class Warship |
+|
+Basic Information |
+Designer: |
+e-mail-removed |
+Tech: |
+Star League |
+Introduced: |
+N/A |
+Mass: |
+1,500,000 tons |
+Length: |
+1,450 meters |
+Width: |
+500 meters |
+Height: |
+90 meters |
+Sail Diameter: |
+1,600 meters |
+Fuel: |
+15,000 tons |
+Tons/Burn-day: |
+39.52 |
+Safe Thrust: |
+4 |
+Maximum Thrust: |
+6 |
+Sail Integrity: |
+6 |
+KF Drive Integrity: |
+29 |
+Heat Sinks: |
+3,150 |
+Structural Integrity: |
+90 |
+Dropship Capacity: |
+8 |
+Grav Deck: |
+6 |
+Escape Pods: |
+200 |
+Life Boats: |
+100 |
+Crew: |
+400+ |
+Armor |
+Fore: |
+4690 |
+Fore-Sides: |
+4540 |
+Aft-Sides: |
+4540 |
+Aft: |
+4690 |
+|
+Cargo: 135,095 tons |
+Bay 1: |
+Fighters
+(108)
+|
+36 Door(s) |
+Bay 2: |
+Fighters
+(108)
+|
+36 Door(s) |
+Bay 3: |
+Small Craft
+(16)
+|
+4 Door(s) |
+|
+|
+Weapons |
+Range Values |
+Qty |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+5 |
+Nose |
+Laser |
+5 |
+5 |
+5 |
+- |
+- |
+- |
+6 |
+Nose |
+AR10 |
+* |
+* |
+* |
+* |
+* |
+- |
+2 |
+Nose |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+5 |
+Nose |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+5 |
+FL |
+Laser |
+5 |
+5 |
+5 |
+- |
+- |
+- |
+1 |
+FL |
+NAC |
+135 |
+400 |
+400 |
+- |
+- |
+- |
+2 |
+FL |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+3 |
+FL |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+5 |
+FL |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+1 |
+FR |
+NAC |
+135 |
+400 |
+400 |
+- |
+- |
+- |
+2 |
+FR |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+3 |
+FR |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+5 |
+FR |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+5 |
+FR |
+Laser |
+5 |
+5 |
+5 |
+- |
+- |
+- |
+5 |
+LBS |
+Laser |
+5 |
+5 |
+5 |
+- |
+- |
+- |
+2 |
+LBS |
+NAC |
+85 |
+250 |
+250 |
+250 |
+- |
+- |
+5 |
+LBS |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+2 |
+RBS |
+NAC |
+85 |
+250 |
+250 |
+250 |
+- |
+- |
+5 |
+RBS |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+5 |
+RBS |
+Laser |
+5 |
+5 |
+5 |
+- |
+- |
+- |
+5 |
+AL |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+5 |
+AL |
+Laser |
+5 |
+5 |
+5 |
+- |
+- |
+- |
+2 |
+AL |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+2 |
+AL |
+NAC |
+85 |
+250 |
+250 |
+250 |
+- |
+- |
+2 |
+AR |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+2 |
+AR |
+NAC |
+85 |
+250 |
+250 |
+250 |
+- |
+- |
+5 |
+AR |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+5 |
+AR |
+Laser |
+5 |
+5 |
+5 |
+- |
+- |
+- |
+2 |
+Aft |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+5 |
+Aft |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+5 |
+Aft |
+Laser |
+5 |
+5 |
+5 |
+- |
+- |
+- |
+Armament |
+8 NL/55 Naval Lasers
+2 NAC/40 Naval Autocannons
+200 Rounds NAC/40 Ammunition(240 tons)
+6 AR-10 Multi-Missile Launchers
+42 Killer Whale Missiles(2,100 tons)
+54 White Shark Missiles(2,160 tons)
+72 Barracuda Missiles(2,160 tons)
+8 NAC/25 Naval Autocannons
+800 Rounds NAC/25 Ammunition(480 tons)
+4 Medium Naval PPCs
+10 Heavy Naval Gauss Cannons
+1,000 Rounds H. NGauss Ammunition(500 tons)
+40 ER Large Lasers
+40 ER Medium Lasers
+|
+|
+Notes |
+Includes Lithium-Fusion Battery & 2,700
+tons Lamellor Ferro-Carbide Armor.
+Fighters may use Small Craft Doors.
+All values given in standard scale. For
+the WordPad file E-mail me.
+|
+History |
+Norfolk Naval Designs has been busy,
+creating ships of every sort for the
+new SLDF to choose from. Having
+designed vessels for almost every
+class, the people at NND decided to
+combine some vessel classes. The first
+is the Kitty Hawk-class Battle
+Carrier. The Kitty Hawk-class Battle
+Carrier is designed to be a cross
+between a Carrier and a Battleship.
+The Kitty Hawk-class carries four SLDF
+Fighter Wings, for a total of 216
+Fighters, and sixteen Small Craft.
+Eight Docking collars allows the Kitty
+Hawk to carry its own DropShip escort.
+Armament comes in the form of Naval
+Lasers, Particle Projection Cannons,
+Missiles, Autocannons, and Gauss
+Cannons. Extended Range Large and
+Medium Lasers provides Anti-Fighter
+defenses. The Kitty Hawk has 2,700
+tons of Lamellor Ferro-Carbide Armor
+for protection. The massive engine is
+capable of providing 2G's of sustained
+thrust, and 3Gs maximum. Like all NND
+designs, the Kitty Hawk has a Lithium-
+Fusion Battery and above average crew
+comforts. The large fuel and cargo
+capacity makes the Kitty Hawk-class
+ideal for independent/extended
+operations. |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |

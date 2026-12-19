@@ -1,0 +1,525 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9068
+WAYBACK CAPTURE: 20071011152706
+FILE: pages/solaris7/s7_design_battlemech_9068.html
+TITLE: Razvedchiki SAW-005
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9068
+MONDAY, OCTOBER 01, 2007
+35 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9068]
+|
+Razvedchiki SAW-005 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Biped |
+Tonnage: |
+30 Tons |
+Designer: |
+Queek One-Eye |
+Armory: |
+Strelkovy Armour Works |
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE SEPTEMBER 20, 3067 |
+** FOR ISF USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+SAW-005 Razvedchiki
+Mass: 30 tons
+Chassis: SAW-OLS01
+Power Plant: Clan 210 XL
+Cruising Speed: 75.6 km/h
+Maximum Speed: 118.8 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: SAW-C Ferro-Fiberous
+Armament:
+Varies by configuration
+Manufacturer(s):
+Strelkovy Armour Works
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+Overview:
+The Razvedchiki, Strelkovy's newest light mech, looks
+very similar to the Razvedki. Well that is because the
+Razvedvchiki is pretty much just that. In response to the
+demand from smaller worlds for the Razvedki that didn't
+warant medium mechs under the "Gvardeyski Strelkovy"
+program, Mosin chalenged the engineering team behind
+the Razvedki to achive a similar design with a lighter
+mech. The team rose to the chalenge and within two
+months of the initial assignment completed the
+Razvedchiki under budget. The only real difference
+between the two designs besides total tonage is that the
+Razvedchiki lacks the Jump Jets standard on the
+Razvedki. This was an attempt to shave the price of this
+design by a few million c-bills and one of the most common
+things for mech' jocks to do is to create a couple personal
+variants that are equiped with jump jets.
+But enough with the design history, now we move onto
+the stock configurations. The primary configuration is built
+as a sniper with an ER-PPC equiped with enhanced
+targeting software to provide extreme acuracy at long
+range. The primary config also carries a BM-S2 pack for
+when the enemy gets to close for comfort.
+Alt A is designed along similar lines, but with a ZIS-5RF
+autocannon in place of the ER PPC and a small pulse
+laser as back up.
+Alt B is the missile support configuration. It's primary
+armament is two BM-10IV packs. The -IV variant packs
+are more acurate and ammunition efficent than the
+standard BM-10s so warheads aren't wasted. The alt B
+also carries a pair of ER Small lasers for when the two
+tons of BM-10 ammo run out.
+Alt C is an infantry killer. Equiped with 4 FL obr. 3060 and
+12 Maksim GPMGs, the alt C can anihalate two entire
+platoons of infantry in under 10 seconds. The alt C also
+carries a single SAW-K MPL for taking out light vehicles.
+Alt D is the recee variant, armed with only a single 32mm
+F-34L laser and carrying an electronics suite comprable to
+a mobile HQ. It also carries a Narc launcher to allow
+nearby LRM carriers to hit with more warheads, increasing
+ammo efficency. It is also one of the two stock
+configurations with jump jets.
+Type: SAW-005 Razvedchiki
+Technology Base: Clan Custom
+Tonnage: 30
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+Mass |
+Internal Structure: |
+|
+|
+|
+3.0 |
+Engine: |
+210 XL |
+|
+|
+4.5 |
+|
+Walking MP: |
+7 |
+|
+Running MP: |
+11 [14] |
+|
+Jumping MP: |
+0 |
+Heat Sinks: |
+10 [20] |
+|
+|
+0.0 |
+Gyro: |
+|
+|
+|
+3.0 |
+Cockpit: |
+|
+|
+|
+3.0 |
+Armor Factor: |
+106 FF |
+|
+|
+5.5 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+10 |
+15 |
+|
+Center Torso (Rear): |
+|
+5 |
+|
+R/L Torso: |
+7 |
+11 |
+|
+R/L Torso (Rear): |
+|
+3 |
+|
+R/L Arm: |
+5 |
+10 |
+|
+R/L Leg: |
+7 |
+14 |
+Fixed Configuration
+BV : 416 Cost : 5487300
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+MASC |
+|
+CT |
+1 |
+0 |
+1.0 |
+Primary Configuration
+BV : 1436 Cost : 6194338
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+ER PPC |
+|
+RA |
+2 |
+15 |
+6.0 |
+Targeting Computer |
+|
+RT |
+2 |
+0 |
+2.0 |
+Streak SRM-2 |
+|
+LT |
+1 |
+2 |
+1.0 |
+@Streak SRM-2 (50) |
+|
+LT |
+1 |
+0 |
+1.0 |
+Alternate Configuration A
+BV : 751 Cost : 5948800
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+Ultra AC/5 |
+|
+RT |
+3 |
+1 |
+7.0 |
+@Ultra AC/5 (40) |
+|
+RT |
+2 |
+0 |
+2.0 |
+Small Pulse Laser |
+|
+LT |
+1 |
+2 |
+1.0 |
+Alternate Configuration B
+BV : 1081 Cost : 6433863
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+LRM-10 |
+|
+LT |
+1 |
+4 |
+2.5 |
+LRM-10 |
+|
+RT |
+1 |
+4 |
+2.5 |
+Artemis IV FCS |
+|
+RT |
+1 |
+0 |
+1.0 |
+Artemis IV FCS |
+|
+LT |
+1 |
+0 |
+1.0 |
+@LRM-10 (12) |
+|
+LT |
+1 |
+0 |
+1.0 |
+@LRM-10 (12) |
+|
+RT |
+1 |
+0 |
+1.0 |
+ER Small Laser |
+|
+RT |
+1 |
+2 |
+0.5 |
+ER Small Laser |
+|
+LT |
+1 |
+2 |
+0.5 |
+Alternate Configuration C
+BV : 895 Cost : 6051175
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+Flamer |
+|
+RA |
+1 |
+3 |
+0.5 |
+Flamer |
+|
+RA |
+1 |
+3 |
+0.5 |
+Flamer |
+|
+LA |
+1 |
+3 |
+0.5 |
+Flamer |
+|
+LA |
+1 |
+3 |
+0.5 |
+Machine Gun |
+|
+LA |
+1 |
+0 |
+0.3 |
+Machine Gun |
+|
+RA |
+1 |
+0 |
+0.3 |
+Machine Gun |
+|
+RA |
+1 |
+0 |
+0.3 |
+Machine Gun |
+|
+LA |
+1 |
+0 |
+0.3 |
+Machine Gun |
+|
+RT |
+1 |
+0 |
+0.3 |
+Machine Gun |
+|
+RT |
+1 |
+0 |
+0.3 |
+Machine Gun |
+|
+LT |
+1 |
+0 |
+0.3 |
+Machine Gun |
+|
+LT |
+1 |
+0 |
+0.3 |
+Machine Gun |
+|
+LT |
+1 |
+0 |
+0.3 |
+Machine Gun |
+|
+LT |
+1 |
+0 |
+0.3 |
+Machine Gun |
+|
+RT |
+1 |
+0 |
+0.3 |
+Machine Gun |
+|
+RT |
+1 |
+0 |
+0.3 |
+@Machine Gun (100) |
+|
+LT |
+1 |
+0 |
+0.5 |
+@Machine Gun (100) |
+|
+RT |
+1 |
+0 |
+0.5 |
+2 Jump Jet(s) |
+|
+LT |
+2 |
+0 |
+1.0 |
+2 Jump Jet(s) |
+|
+RT |
+2 |
+0 |
+1.0 |
+Medium Pulse Laser |
+|
+H |
+1 |
+4 |
+2.0 |
+Alternate Configuration D
+BV : 910 Cost : 6953050
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+Target Acquisition Gear |
+|
+H |
+1 |
+0 |
+1.0 |
+Active Probe |
+|
+LT |
+1 |
+0 |
+1.0 |
+ECM Suite |
+|
+RT |
+1 |
+0 |
+1.0 |
+3 Jump Jet(s) |
+|
+RT |
+3 |
+0 |
+1.5 |
+3 Jump Jet(s) |
+|
+LT |
+3 |
+0 |
+1.5 |
+Narc Beacon |
+|
+RA |
+1 |
+0 |
+2.0 |
+@Narc Beacon (6) |
+|
+RT |
+1 |
+0 |
+1.0 |
+ER Medium Laser |
+|
+LT |
+1 |
+5 |
+1.0 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+4 |
+10/4/2007 |
+|
+Primary is a nice harasser and light striker.
+A seems to be designed to harass other 'Mechs but lacks a little something (probably a set of secondary weapons).
+B is a surprising fire support 'Mech (speedy and with a decent level of long range firepower).
+C is a good infantry/vehicle hunter (especially with its nice speed).
+D is a scouting configuration and a team player, things alien to the Clans.
+Good overall job. |
+Cowboy |
+5 |
+10/3/2007 |
+|
+I prefer Alt Conf. C..
+The design is pretty awesome. good job. |
+LostInSpace |
+4 |
+10/1/2007 |
+|
+I like it! Prime carries a loadout I love, very similar to the Ice Ferret (my favorite Clan mech). Really don't like A, but you can't have everything. B is a decent light support platform, D could lose the Narc and pick up a more offensive weapon. The C config is downright awesome, but I would do it a little different (I fit twenty MG's with a TC and two more JJ's in favor of the "extraneous" armament).
+Your fluff has an "armament encyclopedia" feel that I enjoy. It's a little short, but once again, you can't have everything. It's very readable and quite suitable for scanning while at work.
+Good work! |
+|

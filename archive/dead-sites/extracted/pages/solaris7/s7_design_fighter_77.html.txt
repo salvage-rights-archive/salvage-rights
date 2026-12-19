@@ -1,0 +1,258 @@
+SOURCE: http://www.solaris7.com:80/TRO/Aerospace/FighterInfo.asp?ID=77
+WAYBACK CAPTURE: 20050930015041
+FILE: pages/solaris7/s7_design_fighter_77.html
+TITLE: Chasseur CHS-5R
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #77
+SATURDAY, MAY 08, 2004
+115 DOWNLOADS
+Chasseur CHS-5R |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Aerospace |
+Tonnage: |
+65 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+Chasseur HMA (Heavy Metal Aero) File |
+Faction Availability |
+|
+Taurian Concordat |
+Periphery |
+|
+BATTLEROM IMAGE JANUARY 31, 3067 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Chasseur CHS-5R |
+Tech: |
+Inner Sphere / 3067 |
+Vessel Type: |
+Aerospace Fighter |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+65 tons |
+Power Plant: |
+260 Fusion |
+Safe Thrust: |
+6 |
+Maximum Thrust: |
+9 |
+Armor Type: |
+Ferro-aluminum |
+Armament:
+1 LRM 15+Artemis IV
+4 Medium Laser
+2 ER Large Laser
+Manufacturer:    Taurus Territorial Industries
+Location:    Taurus
+Overview:
+As it became clear that no more Troikas from the Detroit facilities were going to be sent to Taurian units, the Taurian Defence Force began to look for other means to bolster their aerospace forces. Disappointed by the outcome of their heavy investments in this Trinity cooperation, they instead contracted the help of the Outworlds Alliance.
+Happy with the performance of the few Troikas they did have, TDF wished for a fighter with similar characteristics. However, the expensive Troika project had taxed the limited war chest of the Taurian aerospace forces, and so a regular fusion engine would have to be used.
+Another cost factor was that the Taurus Territorial's LTN-G15 production lines would have to be retooled and upgraded to allow for the production of a heavier craft.
+As the AeroSpace engineers arrived from the Alliance they cooperated with the Alliance fighter instructors already in place in the Concordat. Working within the TDF's terms - the 65-ton frame was already limited by Taurus Territorial, and the thrust would have to be equal to that of the Troika - they quickly lined out the needed downgrades.
+First of all, the ER PPCs were swapped with ER Large Lasers while the ER Medium Lasers were downgraded to the regular-range versions. While decreasing range and damage, the smaller weapons and cooling circuit granted much of the needed weight reduction.
+The massive LRM rack was replaced with an Artemis IV-controlled rack with 15 launch tubes. The increased accuracy given by the advanced fire control system does well to minimize the damage difference to the Troika's LRM-20. It is, however, not able to deliver the same, large amount of Thunder submunitions. (The Artemis IV would have to be disabled for the use of the Capellan special missiles.)
+Sixteen double heatsinks don't allow for 100% cooling efficiency, but the heat output from the forward-facing weaponry is pretty much manageable.
+Lastly, two Medium Lasers were added to the aft, giving the Chasseur rear-fire capabilities that the Troika doesn't have.
+Variants:
+While the TDF suggested a Rocket-Launcher variant similar to the Troika 4U, the Outworlds engineers and pilots advised against this. However, it is expected to see a few field refits with Rocket-Launchers in place of the LRM-rack.
+Also, the fuel capacity in the Chasseur was reduced to five tons from the six tons in the Troika. While this is a not uncommon amount of fuel in various fighters, the engineers suggested that the Artemis IV or one of the rear lasers be replaced with a ton of fuel if a mission or pilot should require it.
+Deployment
+Ready for production in mid-3067,   the initial Chasseurs are earmarked for the Second Velites Air Division and the Red Chasseurs, as the Troika was.
+To compensate for the help rendered, the Concordat has shipped a number of Thunderbolts and Warhammers to the Outworlds Alliance. While not many enough to make a real difference, command lances in the Avellar Guards and Alliance Grenadiers will be happy to receive even a small number of such venerable designs.
+Class/Model/Name: |
+Chasseur CHS-5R |
+Mass: |
+65 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+260 Fusion |
+13,50 |
+Engine Shielding: |
+|
+,00 |
+Structural Integrity: |
+6 |
+,00 |
+Safe Thrust: |
+6 |
+|
+Maximum Thrust: |
+9 |
+|
+Heat Sinks: |
+16 Double |
+6,00 |
+Fuel: |
+|
+5,00 |
+Cockpit & Attitude Thrusters: |
+|
+3,00 |
+Armor Factor: |
+233 Ferro-aluminum |
+13,00 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Nose: |
+|
+78 |
+|
+|
+|
+|
+|
+Left / Right Wings: |
+|
+58 / 58 |
+|
+|
+|
+|
+|
+Aft: |
+|
+39 |
+|
+|
+|
+|
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+1 LRM 15+Artemis IV |
+Nose |
+12 |
+12 |
+12 |
+-- |
+5 |
+8,00 |
+Ammo (LRM 15) 16 |
+--- |
+|
+|
+|
+|
+|
+2,00 |
+1 Medium Laser |
+LW |
+5 |
+-- |
+-- |
+-- |
+3 |
+1,00 |
+1 Medium Laser |
+RW |
+5 |
+-- |
+-- |
+-- |
+3 |
+1,00 |
+1 ER Large Laser |
+LW |
+8 |
+8 |
+8 |
+-- |
+12 |
+5,00 |
+1 ER Large Laser |
+RW |
+8 |
+8 |
+8 |
+-- |
+12 |
+5,00 |
+2 Medium Laser |
+Aft |
+5 |
+-- |
+-- |
+-- |
+6 |
+2,00 |
+C.A.S.E. System |
+Body |
+|
+|
+|
+|
+|
+,50 |
+TOTALS: |
+|
+|
+|
+|
+|
+41 |
+65,00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+,00 |
+Calculated Factors: |
+Total Cost: |
+4 232 470 C-Bills |
+Battle Value: |
+1 540 |
+Cost per BV: |
+2 748,36 |
+Weapon Value: |
+2 180 (Ratio = 1,42) |
+Damage Factors:     |
+SRDmg = 34; MRDmg = 16; LRDmg = 6; ERDmg = 0 |
+BattleForce2: |
+MP: 6N,    Armor/Structure: 6 / 0 |
+|
+Damage PB/M/L: 4/3/3,    Overheat: 0 |
+|
+Class: FM,    Point Value: 15 |
+|
+|
+|
+|
+|

@@ -1,0 +1,80 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=17950
+WAYBACK CAPTURE: 20130202091858
+FILE: pages/solaris7/s7_design_battlemech_17950.html
+TITLE: Griffin IIC M1-C
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #17950
+SUNDAY, JANUARY 27, 2013
+62 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=17950 ]
+Griffin IIC M1-C
+Level: Custom Level 2 / 2750
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Clan  Biped
+Tonnage: 40 Tons
+Designer: ACE
+Armory: Clan Garrison Project
+Griffin IIC M1-C
+Rules Level: | Tournament Legal |
+Technology Base: | Clan |
+Chassis Config: | Biped |
+Production Year: | 3059 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 280 Fusion Engine |
+Cruising Speed: | 75.6 km/h |
+Maximum Speed: | 118.8 km/h |
+Jump Jets: | Unknown |
+Jump Capacity: | 180 meters |
+Armor: | Unknown Ferro-Fibrous |
+Armament: |
+1 ER Medium Laser |
+1 Heavy Medium Laser |
+2 Small Pulse Lasers |
+1 Heavy Small Laser |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+The Griffin IIC M1-C was designed as a simple, cheap, and effective garrison mech to defend worlds captured that by the Clans in the Inner Sphere.
+Technology Base: | Clan | 40.00 tons |
+Chassis Config: | Biped | Cost: | 4,069,893 C-Bills |
+BV2: | 1,398 | Tech Rating/Era Availability: | F/X-X-D |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 2.00 |
+Internal Locations: 7 LT |
+Engine: | 280 | Fusion Engine | 16.00 |
+Walking MP: | 7 |
+Running MP: | 11 |
+Jumping MP: | 6 Standard |
+Jump Jet Locations: 1 LT, 1 RT, 2 LL, 2 RL | 3.00 |
+Heat Sinks: | 10 (20) - Double (10 in engine) | 0.00 |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: | 136 points - Ferro-Fibrous | 7.50 |
+Armor Locations: 7 RT |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 12 | 17 |
+Center Torso (rear): | | 6 |
+R/L Torso: | 10 | 15 |
+R/L Torso (rear): | | 5 |
+R/L Arm: | 6 | 12 |
+R/L Leg: | 10 | 20 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Small Pulse Laser | RA | 2 | 1 | 1.00 |
+Small Pulse Laser | LA | 2 | 1 | 1.00 |
+Heavy Small Laser | RT | 3 | 1 | 0.50 |
+Targeting Computer | LT | -- | 1 | 1.00 |
+Heavy Medium Laser | CT | 7 | 2 | 1.00 |
+ER Medium Laser | HD | 5 | 1 | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 5 | Points: 14 |
+7/4j | 4 | 3 | 0 | 0 | 2 | 0 | Structure: 3 | |
+Special Abilities: ENE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here

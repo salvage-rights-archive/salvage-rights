@@ -1,0 +1,69 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=238
+WAYBACK CAPTURE: 20060607012825
+FILE: pages/solaris7/s7_design_battle-armor_238.html
+TITLE: Archangel ABA-01
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #238
+TUESDAY, JANUARY 17, 2006
+142 DOWNLOADS
+Archangel ABA-01 |
+Level: |
+Custom Level 3 / 3060 |
+Technology: |
+Mixed Medium Humanoid |
+Designer: |
+Lord Cain |
+Armory: |
+Inclusive Technologies Warworks |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JUNE 13, 3060 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+Name: Archangel Battlearmor
+Model: ABA-01
+Chassis: Bipedal Medium (1000Kg)
+Tech Base: Mixed
+Ground Speed: 32.4 Km/H
+Jump Capability: 90 Meters
+VTOL Speed: N/A
+Underwater Speed: N/A
+Armor:
+Type: Standard
+Points: 10
+Weight: 400Kg
+Equipment:
+Body:
+Ground Movement
+Ground Movement
+Ground Movement
+Jump Jets
+Jump Jets
+Jump Jets
+Space Operations Adaptation
+(IS) Flamer Ammo
+Mission Equipment
+Mission Equipment
+Mission Equipment
+Mission Equipment
+Right Arm:
+Heavy Battle Claw
+(IS) Flamer
+Space Operations Adaptation
+Left Arm:
+Heavy Battle Claw
+Space Operations Adaptation
+Heat Sensor
+Unequipped:
+Heat Sink
+History:
+Designed off of Clan and Draconis Combine powerarmor suits, the Archangel Class Battlearmor was first released for use as a prototype suit using a mix of equipment. The Anti mech/anti-personell suit was intended for actions against a variety of enemies however it's most notable use was made on the grounds at ITW on Kentares IV. The pilot of the new suit was a regular soldier serving under the flag of Davion during the Civil War. The RCT he belonged to paid for a full repair and upgrade of it's equipment with a massive store of battlefield salvage. During their stay on Kentares IV a group of terrorists from the Word Of Blake disguised themselves as a Kurita strikeforce and attacked the Integrated Technologies Warworks main compound. The intervention of the Archangel pilot saved the lives of several dozen key personell and engineers at the factory and the new suit of armor earned its fearsome reputation.
+Using Clan Ferro Fiberous armor and a pioneering suit sealant to protect the pilot from damage equal to a Clan ER Large Laser, the suit puts a premium on pilot safety. With a battlecomputer drawn off of Clan designs, the suit systems also contain records on different mech and vehicle speeds along with identification profiles on enemy powerarmor. The guide frame was built off of advanced composite materials from the NAIS and wrapped in Triple Strength Myomer. The TSM gives tremendous power to the pair of battleclaws and body of the suit. When it is heated from the body of the pilot and weapons fire, the suit becomes more powerfull and pilots state that the suit suddenly cools nearly 15 degrees when the TSM kicks in. The overall ground speed of the suit has been clocked at 44kph, a good 10kph over its expected top ground speed during the TSM "supercharge". This same amalgamation of technologies gave the suit very effective weight to power ratio's when using the suit's jump jets. The overall design of the jump jets were inspired by the Goshawk Battlemech. The suit forms it's jetpack and "wings" from the shoulder armor and coolant veins to protect the body from excess heat during flight. The extra control surfaces allow for much better control while in flight. While not a true glider, the Archangel can often extend it's jump distance an extra 30 meters in many cases. Pilots have argued over the weapon payload as they claim the flamer is not enough to effectively damage an enemy battlemech. A series of leg mounted shaped charges and "blast chains" have been added to the payload. These weapons are used by pilots to cripple the mech or gain quick access to the pilot of the machine. The raw strength of the TSM has allowed several pilots to literally rip open hatches and punch their way through the armored cockpit windows on battlemechs to insert their flamer port and burn the control systems and pilot alive.
+All Weapons - Combined Damage: 2
+Cost: 608200 C-Bills
+Estimated Battle Value: 242 |
+|
+|

@@ -1,0 +1,140 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8522
+WAYBACK CAPTURE: 20071012003125
+FILE: pages/solaris7/s7_design_battlemech_8522.html
+TITLE: Atlas (Lawinforcer) 01
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8522
+TUESDAY, MAY 29, 2007
+84 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8522]
+|
+Atlas (Lawinforcer) 01 |
+Level: |
+Custom Level 1 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+70 Tons |
+Designer: |
+Tigershark |
+Armory: |
+American Arms Incorparated |
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE SEPTEMBER 19, 3067 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+Atlas (Lawinforcer)
+Chassis: Standard
+Power Plant: Ford 210
+Cruising Speed: 32.25
+Maximum Speed: 53.75
+Jump Jets: Rawlings 95
+Jump Capacity: 90 meters
+Armor: Standard with CASE
+Armament:
+2 ChrisComp 39 Medium Lasers
+2 Flame Tech Flamers
+4 SperryBrowning Machine Guns
+2 Diverse Optics ER Small Lasers
+1 Holly LRM 5
+1 Holly SRM 4
+Manufacturer: American Arms Incorperated
+Primary Factory: Terra
+Communications System: Sony MSF-21
+Targeting and Tracking System: Omicron VII with Special Targeting Computer
+Overview:
+Bagrain net:
+American Arms has produced a Atlas aimed for police
+duty and cost a Mear 5,000,000 c-bills is able to be afordable to
+most big city law inforcement. intended to scare the lawbreakers who
+have light mechs or exoskelotons that are too much for the polices
+light security mechs. Though some may consider the mech an insult to
+the orignal atlas but we say screw them we don;t care.
+Capabilities:
+This atlas not only can serve as lawenforcement but as a militia
+unit with its mix of shorrange weapons it should perform well in the
+urban enviorment. With all its short range weapons and the need to
+not kill all eniemes in the law enforcement role a targeting computer
+is included to target points to disable the enemy. The 2 flamers and
+four machine guns each with a ton of amo alow a perfect anti infantry
+mech and the SRM4,LRM5, and 2 medium  and 2 er small lasers provide
+antimech firepower.
+Deployment:
+The Atlas has seen deployment in large cities and many militas .
+Battle History:
+It has proven well against armored vehicles and light to medium
+mechs effectivly with minmal damage and heavy mechs with modification
+Known Variants:
+A variant in the works is were the machineguns and amo are
+removed and 2 small pulse lasers are added and a large  laser is
+added.
+Atlas (Lawinforcer)
+cost-5,453,090
+Battle Value- 1,156
+Technology Base: - Inner Sphere - Level 2
+Equipment        Mass
+Internal Structure:        7
+Engine:        210 9
+Walking MP: 3
+Running MP: 5
+Jumping MP: 3
+Heat Sinks:    22 12
+Gyro:      3
+Cockpit:   3
+Armor Factor:  217        14
+Internal  Armor
+Structure  Value
+Head    3        9
+Center Torso   22       33
+Center Torso(rear)      11
+R/L Torso      15       23
+R/L Torso(rear)  7
+R/L Arm        11       22
+R/L Leg        15       30
+Weapons and Ammo     Location   Critical  Tonnage
+Medium Laser    LA  1        1
+ER Small Laser  LT  1      0.5
+LRM 5   LT  1        2
+LRM 5 Ammo      LT  1        1
+Machine Gun     LT  1      0.5
+Machine Gun     LT  1      0.5
+Machine Gun Ammo        LT  2        2
+CASE    LT  1      0.5
+Jump Jet        LL  1        1
+Jump Jet        RL  1        1
+ER Small Laser  RT  1      0.5
+Machine Gun     RT  1      0.5
+Machine Gun     RT  1      0.5
+Machine Gun Ammo        RT  2        2
+SRM 4   RT  1        2
+SRM 4 Ammo      RT  1        1
+CASE    RT  1      0.5
+Targeting Computer      RT  1        1
+Medium Laser    RA  1        1
+Flamer  CT  1        1
+Jump Jet        CT  1        1
+Flamer   H  1        1 |
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ironraven |
+0 |
+6/3/2007 |
+|
+When police need an Atlas, of any varient, it's well past the point that the military should have been called in. Too expensive, too specialized, and way too destructive for law enforcement, sorry. A cop mech, if such a thing existed, would be a light, more likely BA or a proto. |
+Ice Hellion |
+0 |
+5/30/2007 |
+|
+A little overspecialised. At 70 tons and 5.45 millions, I would expect something else. And what police unit could afford such a beast?
+Against Light 'Mechs and endoskeleton, it might do wonders but I think a Light 'Mech could do the same for less money. |
+|

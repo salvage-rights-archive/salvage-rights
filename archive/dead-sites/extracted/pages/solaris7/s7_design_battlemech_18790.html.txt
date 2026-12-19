@@ -1,0 +1,98 @@
+SOURCE: http://www.solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18790
+WAYBACK CAPTURE: 20140113075800
+FILE: pages/solaris7/s7_design_battlemech_18790.html
+TITLE: Mackie 2C
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18790
+FRIDAY, JANUARY 10, 2014
+57 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18790 ]
+Mackie 2C
+Level: Custom Level 3 / 3085
+Era [Rules]: All Eras (non-canon) [Experimental Tech]
+Technology: Clan  Biped
+Tonnage: 100 Tons
+Designer: boomboom517
+Armory: Clan Vengeful Wolverine
+Faction Availability
+Mackie 2C
+Mass: 100 tons
+Tech Base: Clan
+Chassis Config: Biped
+Rules Level: Experimental Tech
+Era: All Eras (non-canon)
+Tech Rating/Era Availability: F/X-X-F-A
+Production Year: 0
+Cost: 11,118,000 C-Bills
+Battle Value: 2,914
+Chassis: Unknown Standard
+Power Plant: Unknown 300 Fusion Engine
+Walking Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Unknown Standard Armor
+Armament:
+2  ER PPCs
+1  Ultra AC/20
+4  Medium Pulse Lasers
+1  Small Pulse Laser
+2  ER Micro Lasers
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard                     152 points               10.00
+Engine:             Fusion Engine                300                      19.00
+Walking MP: 3
+Running MP: 5
+Jumping MP: 0
+Heat Sinks:         Double Heat Sink             18(36)                    8.00
+Heat Sink Locations: 2 RT, 2 RA, 1 LL, 1 RL
+Gyro:               Standard                                               3.00
+Cockpit:            Standard                                               3.00
+Actuators:      L: SH+UA    R: SH+UA
+Armor:              Standard Armor               AV - 304                 19.00
+CASE Locations: LT                                                     0.00
+CASE II Locations: 1 LT                                                0.50
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     31           50
+Center Torso (rear)                  9
+L/R Torso     21           35
+L/R Torso (rear)                  7
+L/R Arm     17           34
+L/R Leg     21           42
+================================================================================
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+2 ER PPCs                                    RA        30        4        12.00
+Ultra AC/20                                  LA        7         8        12.00
+Medium Pulse Laser                           RT        4         1         2.00
+ER Micro Laser                               RT        1         1         0.25
+Medium Pulse Laser                           LT        4         1         2.00
+ER Micro Laser                               LT        1         1         0.25
+2 Medium Pulse Lasers                        CT        8         2         4.00
+Small Pulse Laser                            HD        2         1         1.00
+@Ultra AC/20 (20)                            LT        -         4         4.00
+Free Critical Slots: 15
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:     10    Points: 29
+3          6       6       2       0      4     4   Structure:  8
+Special Abilities: CASEII, CASE, SRCH, ES, SEAL, SOA
+Fluff to come.
+User Reviews
+1/10/2014
+boomboom517
+Thanks Thunder and as a preview it involves spys, word of blake defectors and fleeing society scientists.
+1/10/2014
+Thunder
+Well the technical fluff is going to be interesting on the mechs from this armory. You have to combine the wolverine storyline, with the production year for the mechs, and the equipment you're adding onto the mechs. Fortunately I don't pay enough attention to such things. But others will, which leaves you with the burden of telling the story.
+1/10/2014
+Ice Hellion
+Rather logical upgrade of the MSK-9H to Clan standards.
+I would try to keep it as a Standard technology platform.

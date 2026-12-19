@@ -1,0 +1,267 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7216
+WAYBACK CAPTURE: 20071013074445
+FILE: pages/solaris7/s7_design_battlemech_7216.html
+TITLE: Gurin GUR-1NC
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7216
+TUESDAY, SEPTEMBER 26, 2006
+49 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7216]
+|
+Gurin GUR-1NC |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+User J.V. |
+Armory: |
+Vanaheim Industries |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE SEPTEMBER 20, 3062 |
+** FOR ISF USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Gurin GUR-1NC |
+Tech: |
+Inner Sphere / 3062 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+100 tons |
+Chassis: |
+VI Tornado EC100is Endo Steel |
+Power Plant: |
+300 VI Plasmastorm S300is Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+VI Hurricane CS100 Standard |
+Armament:
+2 Vanaheim GR200 Gauss Rifles
+1 Vanaheim Beehive Anti-Missile System
+1 Vanaheim Warboss C³ Master Computer
+4 Vanaheim XTM60 ER Medium Lasers
+2 Vanaheim AP5 Anti-Personnel Pods
+Manufacturer:    Vanaheim Industries
+Location:    Terra
+Communications System:    VI CmdLink C39
+Targeting & Tracking System: VI Stalker TTS-100
+Overview:
+In 3062, Vaneheim Industries decided to revamp the Gurin design. After customer feedback about that question that actual usefulness of the LRM5s, Vanaheim Industries decided to rework the existing chassis into a formidable command 'mech.
+They started with removing the hand actuators, 2 tons of ammo for the gauss rifle, and the problematic LRM5s. They then installed a C3 Master, AMS, and A-pods which served as more of a filler for the odd leftover space than anything else. The result was the GUR-1NC.
+Capabilities:
+Designed for governments and mercenaries on a tight budget while delivering good long range firepower. Great armor coverage and decent heat efficiency mixed with good firepower. While not the fastest assault 'mech it can still move at a good pace for 100 tons.
+The GUR-1NC is the command variant of the original ditching some of the less important things in favor of a C3 and an AMS.
+Variants:
+This is the first of two redesigns, the other is a jump capable version.
+Deployment
+All over the Inner Sphere as Vanaheim Industries has very open customer policies and ships anywhere.
+Type/Model: |
+Gurin GUR-1NC |
+Mass: |
+100 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+152 pts Endo Steel |
+14 |
+5.00 |
+(Endo Steel Loc: 1 HD, 2 LA, 2 RA, 5 RT, 2 CT, 1 LL, 1 RL)
+Engine: |
+300 |
+6 |
+19.00 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+0 |
+2.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA+LA |
+14 |
+.00 |
+Armor Factor: |
+307 pts Standard |
+0 |
+19.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+31 |
+46 |
+|
+Center Torso (Rear): |
+|
+16 |
+|
+L/R Side Torso: |
+21 |
+32/32 |
+|
+L/R Side Torso (Rear): |
+|
+10/10 |
+|
+L/R Arm: |
+17 |
+34/34 |
+|
+L/R Leg: |
+21 |
+42/42 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Gauss Rifle |
+RA |
+1 |
+32 |
+11 |
+19.00 |
+(Ammo Loc: 2 LT, 2 RT)
+1 Gauss Rifle |
+LA |
+1 |
+|
+7 |
+15.00 |
+1 Anti-Missile System |
+RT |
+1 |
+36 |
+4 |
+3.50 |
+(Ammo Loc: 3 RT)
+1 C³ Master Computer |
+LT |
+0 |
+|
+5 |
+5.00 |
+4 ER Medium Lasers |
+LT |
+20 |
+|
+4 |
+4.00 |
+1 Anti-Personnel Pod |
+LL |
+0 |
+|
+1 |
+.50 |
+1 Anti-Personnel Pod |
+RL |
+0 |
+|
+1 |
+.50 |
+CASE Equipment: |
+LT RT |
+|
+|
+2 |
+1.00 |
+TOTALS: |
+|
+23 |
+|
+78 |
+100.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+13,572,000 C-Bills |
+Battle Value: |
+2,222 (+312 for C³) |
+Cost per BV: |
+6,108.01 |
+Weapon Value: |
+3,378 / 3,378 (Ratio = 1.52 / 1.52) |
+Damage Factors:     |
+SRDmg = 40; MRDmg = 28; LRDmg = 14 |
+BattleForce2: |
+MP: 3,    Armor/Structure: 8/8 |
+|
+Damage PB/M/L: 7/5/3,    Overheat: 0 |
+|
+Class: MA,    Point Value: 22 |
+|
+Specials: c3m |
+Created with HeavyMetal Pro
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+10/12/2006 |
+|
+Another low budget command 'Mech.
+I think it has everything needed to hit the market: armor, heat efficiency, decent firepower (not overwhelming but you have to select things) and a good price.
+Nice job. |
+|

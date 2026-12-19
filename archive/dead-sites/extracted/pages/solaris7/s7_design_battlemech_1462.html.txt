@@ -1,0 +1,203 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1462
+WAYBACK CAPTURE: 20051001192736
+FILE: pages/solaris7/s7_design_battlemech_1462.html
+TITLE: Dawn Hawk DNK-3T
+
+Dawn Hawk - DNK-3T : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1462
+FRIDAY, JANUARY 09, 2004
+UPDATE: 12/11/2004
+132 DOWNLOADS
+Dawn Hawk DNK-3T |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE JUNE 13, 3063 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Light 245 |
+9T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+7 MP |
+Run: |
+11 [14] MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+9 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Ferro-Fibrous |
+Tons |
+2 |
+6 |
+Head |
+3 |
+9 |
+Center Torso |
+11 |
+14/5 |
+L/R Torso |
+8 |
+11/4 |
+L/R Arm |
+6 |
+11 |
+L/R Leg |
+8 |
+14 |
+|
+Standard |
+Battle Value: |
+977 |
+|
+C-Bill Cost: |
+5,496,660 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+CT |
+2 |
+5 |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+1 |
+MASC |
+LT |
+2 |
+2 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+|
+Totals |
+|
+9 |
+12 |
+DNK-3NAIS |
+Battle Value: |
+1089 |
+|
+C-Bill Cost: |
+5,621,738 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+RT |
+3 |
+7 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Targeting Computer |
+LT |
+2 |
+2 |
+1 |
+MASC |
+RT |
+2 |
+2 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+|
+Totals |
+|
+11 |
+12 |
+|
+Overview: |
+Though originally derived from the Night Hawk, the Dawn Hawk implements advanced Endo-Steel internals and Ferro-Fibrous armour, allowing it to keep the major weaponry of the Night Hawk while increasing speed and durability.
+Replacling the XL-engine with a new Light Engine, the Dawn Hawk affords to lose one full side torso without losing the engine, as long as the engine has been otherwise unharmed.
+Featuring comparable armor to the Night Hawkand a higher top speed (potentially enhanced by the MASC system), the loss of the Medium Pulselaser is acceptable.
+As with the Night Hawk, the Large Laser and the Extended-Range Large Laser offers good long and mid-range firepower for a BattleMech this size, making it a competent raider. However, its close-range and finishing firepower are lacking, and lancemates will have to provide the missiles and medium lasers necessary for those tasks.
+Mountain Wolf BattleMechs were quick to upgrade this design after they received a batch of Light engines and upgraded their Light 'Mech production lines to be able to create Endo-Steel internals.
+|
+Configuration / Variants: |
+About a third of the Dawn Hawks are created as the 3J variant, with a 210-rated Light engine instead of the 240-rated in the 3T. The speed of this variant is similar to that of the Night Hawk, but a Medium Laser and six Jump-Jets are added, greatly increasing the mobility of the Dawn Hawk in rugged terrain.
+A late entry in the Lyran forces, few Dawn Hawks saw action in the Civil War. However, two were captured by User V.D.'s forces, sending them to the labs of NAIS. One of the 'Mechs was refitted with an Extended-Range Particle Projection Cannon and an Extended-Range Medium Laser linked to a Targeting Computer, resulting in very accurate long-range firepower. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+User T.W. |
+4 |
+12/29/2004 |
+|
+Very nice, and both versions are very nasty to go up aginst. I agree with this being a nice upgrade of the Night Hawk. However, I like the standard version better. And this is the reason why.
+With the ER Large Laser and Large Laser, paired with the MASC, that the standard version has that, means there is no weapon min. that must be counted for (ER PPC). And a Large Laser is alot like a clan ER Medium Laser. The Large Laser is just heaver and causes more heat. But both weapons have the same range and do one point of damage apart from each other.
+LT. GEN Methos Coldsteel, Coldsteel Services |
+Quetzalcoatl |
+0 |
+1/29/2004 |
+|
+I agree with warhawk that the PPC version is very nasty. I like the nighthawk by itself, but this is a good upgrade. |
+Warhawk |
+0 |
+1/9/2004 |
+|
+A pretty nice upgrade of the Night Hawk. The added speed more than makes up for the loss of the MPL. The version with the TC is incredibly nasty.
+Good job on both models. |
+|

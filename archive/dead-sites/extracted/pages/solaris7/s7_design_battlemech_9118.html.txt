@@ -1,0 +1,274 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9118
+WAYBACK CAPTURE: 20071011033456
+FILE: pages/solaris7/s7_design_battlemech_9118.html
+TITLE: Ivan SAW-006
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9118
+TUESDAY, OCTOBER 09, 2007
+UPDATE: 10/9/2007
+22 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9118]
+|
+Ivan SAW-006 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Biped |
+Tonnage: |
+45 Tons |
+Designer: |
+Queek One-Eye |
+Armory: |
+Strelkovy Armour Works |
+|
+Faction Availability |
+All Factions |
+Tags |
+pyro |
+fire |
+burning senation |
+|
+BATTLEROM IMAGE DECEMBER 27, 3067 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+SAW-006 Ivan
+Mass: 45 tons
+Chassis: SAW-MS02
+Power Plant: Clan 315 XL
+Cruising Speed: 75.6 km/h
+Maximum Speed: 118.8 km/h
+Jump Jets: 7x SAW-J001
+Jump Capacity: 210 meters
+Armor: SAW-C Ferro-Fibrous
+Armament:
+6x FL obr 3060
+2x BM-I2 Pack
+2x Tankdoyetski Battlemech Protection Charges
+Manufacturer(s):
+Strelkovy Armour Works
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+Overview:
+The nastiest mech on the Strelkovy Armour Works roster
+is the Ivan...at least to the poor bloody infantry. Designed
+as a chemical warfare/anti-soft target mech, the Ivan was
+voted by Modern Warfare as the mech most likely to be
+used in a crime against humanity. Strelkovy's aim when
+designing this mech however was not to horribly maim and
+burn infantry but create hot-spots all over the battlefield,
+igniting mechs and ground with equal abandon. The mech
+costs slightly more than a Firestarter but has a sight more
+"fire" power than it's Inner Sphere cousin. It also carries
+both MASC and Jump Jets to ensure that this mech is not
+a victim of it's own success.
+Type: SAW-006 Ivan
+Technology Base: Clan Custom
+Tonnage: 45
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+Mass |
+Internal Structure: |
+|
+|
+|
+4.5 |
+Engine: |
+315 XL |
+|
+|
+11.0 |
+|
+Walking MP: |
+7 |
+|
+Running MP: |
+11 [14] |
+|
+Jumping MP: |
+7 |
+Heat Sinks: |
+13 [26] |
+|
+|
+3.0 |
+Gyro: |
+|
+|
+|
+4.0 |
+Cockpit: |
+|
+|
+|
+3.0 |
+Armor Factor: |
+154 FF |
+|
+|
+8.0 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+14 |
+21 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+R/L Torso: |
+11 |
+17 |
+|
+R/L Torso (Rear): |
+|
+5 |
+|
+R/L Arm: |
+7 |
+14 |
+|
+R/L Leg: |
+11 |
+22 |
+BV : 811 Cost : 9904515
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+3 Jump Jet(s) |
+|
+LT |
+3 |
+0 |
+1.5 |
+3 Jump Jet(s) |
+|
+RT |
+3 |
+0 |
+1.5 |
+2 MASC |
+|
+RT |
+2 |
+0 |
+2.0 |
+AP Pod |
+|
+RL |
+1 |
+0 |
+0.5 |
+AP Pod |
+|
+LL |
+1 |
+0 |
+0.5 |
+SRM-2 |
+|
+LA |
+1 |
+2 |
+0.5 |
+@Inferno SRM-2 (50) |
+|
+RT |
+1 |
+0 |
+1.0 |
+Jump Jet(s) |
+|
+CT |
+1 |
+0 |
+0.5 |
+SRM-2 |
+|
+RA |
+1 |
+2 |
+0.5 |
+Flamer |
+|
+RA |
+1 |
+3 |
+0.5 |
+Flamer |
+|
+RA |
+1 |
+3 |
+0.5 |
+Flamer |
+|
+LA |
+1 |
+3 |
+0.5 |
+Flamer |
+|
+LA |
+1 |
+3 |
+0.5 |
+Flamer |
+|
+RA |
+1 |
+3 |
+0.5 |
+Flamer |
+|
+LA |
+1 |
+3 |
+0.5 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+10/10/2007 |
+|
+Probably too specialised for its own good (no real anti 'Mech weapon).
+From a pure Clan view, this is probably not really honorable (and this 'Mech would have trouble defending itself in a one against one fight) and as such I do not see it being used that often. |
+Prince of Darkness |
+0 |
+10/10/2007 |
+|
+Makes me think of the Russian Czar Ivan the Terrible :p
+Like Ironraven, this thing is far too specialized- it is only really effective against Infantry and some level 1 battlemechs, and the clans allready have something that fills these roles- the Pirhanna. |
+Ironraven |
+0 |
+10/9/2007 |
+|
+Not horrible, but even more specialized than the Firestarter- too specialized. It would have major problems with any threat other than infantry. I'd probably take off two of the flamers for medium lasers so this can defend itself well. |
+|

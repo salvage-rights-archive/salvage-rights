@@ -1,0 +1,459 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=1167
+WAYBACK CAPTURE: 20090905010225
+FILE: pages/solaris7/s7_design_ship_1167.html
+TITLE: Defiance MK VII Class (Destroyer)
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #1167
+TUESDAY, AUGUST 25, 2009
+134 DOWNLOADS
+[ http://www.solaris7.com/TRO/Spaceship/ShipInfo.asp?ID=1167 ]
+Defiance MK VII Class (Destroyer)
+Level: Custom Level 2 / 2750
+Technology: Inner Sphere  Warship
+Tonnage: 370,000 Tons
+Designer: Kit
+Armory: Custom Naval TRO
+Defiance MK VII Class (Destroyer) HMA (Heavy Metal Aero) File
+Faction Availability
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Defiance Mk VII Class Destroyer |
+Tech: |
+Inner Sphere / 2750 |
+Vessel Type: |
+WarShip |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+370,000 tons |
+Inner Sphere / 2750: |
+Aerosteel Heavy |
+K-F Drive System: |
+KF King I |
+Length: |
+515 meters |
+Sail Diameter: |
+975 meters |
+Power Plant: |
+Star Chaser IV Standard |
+Safe Thrust: |
+4 |
+Maximum Thrust: |
+6 |
+Armor Type: |
+Durallex Heavy Standard |
+Armament:
+18 Starglo NL45
+12 Ship Buster NAC/20
+10 Sunglow Type 2 Large Laser
+10 Martell Medium Laser
+7 Pontiac UH 500 NAC/10
+Manufacturer:    Taurus Territorial Industries
+Location:    Taurus
+Communications System:    Communicator
+Targeting & Tracking System: FireScan with IndirecTrack
+Overview:
+The Taurian Concordat has long been an extremely xenophobic nation, although it prefers the term fiercely independent.   Settled by refugees driven out by the conflicts which erupted across the Inner Sphere as the Great Houses established their initial boarders the nation started out as little more than a mutual defense pact formed in order to defend against the perceived threat of the nearby Federated Suns.
+It was only when fighting between House Davion and House Liao spilled over into Taurian space in 2368 that the Taurian military encountered outside forces.   Although initially they managed to destroy two Davion WarShips and captured a third for the next two years the Federated Suns pressed the smaller nation into a series of costly naval battles before returning their focus to House Liao.
+The knowledge that the feared Federated Suns had discovered their location caused intense fear that there was an impending invasion, however when the next battle came it was from House Liao.   Seeking an easy victory over a weaker power, House Liao completely discounted the Taurian Defense Force and was unpleasantly surprised at the brutal battles they were faced with.
+In a desperate attempt to end the resistance House Liao began to use increasingly brutal tactics, slaughtering whole civilian populations and poor treatment of POW's were commonly used in an attempt to quell the resistance.   These excessive tactics only spurred on the resistance, however, and the Taurians only offered greater resistance until the Confederation was forced to accept a Pyrrhic victory.
+The fallout from these battles reinforced the Taurian Concordat's isolationist tenancies and they immediately sought to rebuild their military base in order to resist future offensives that they were certain would be coming in the near future.   In the process of rebuilding they also sought to modernize their naval forces.   The Defiance Class Destroyer was the first product of these modernizing efforts and became so successful it was ultimately retained and upgraded through the Age of War.
+The most recent version of the Defiance Class is presented here.
+Capabilities:
+The Defiance Class is a strikingly powerful WarShip giving its modest mass of just 370,000 tons - 40,000 tons lighter than even the Terran Hegemony's Vincent Class Corvettes.   Even more surprising is that each of the Defiance Class Destroyer versions proved to be so successful despite making use of such basic weaponry.
+Key to the Defiance's success is the initial attempt to design the chassis so it would be easy to amend construction in the future.   Although not quite as flexible as the Vincent Corvette's smart modularity this made it extremely easy to adapt the base chassis to accept future developments with numerous points that could serve as potential weapon mounts and a spacious interior   hull construction that made design modification much easier.
+As the technology for propulsion and compact Kearny-Fuchida drives was reduced in size the Defiance production specifications were gradually modified to take advantage of the freed mass.   In this way the Taurian navy was kept reasonably modern without the exorbitant costs associated with complete refits to older craft or the introduction of completely new craft.
+Unlike ships of the Terran Hegemony or the Great Houses, which often featured large cargo bays to better cope with interstellar travel, the Defiance Class holds only modest cargo.   More interested in defense rather than military expansion and serving a small nation that could easily be crossed in just a couple of jumps there was little need to include a massive cargo capacity.   As a defensive ship it would always be operating near a resupply point and would never be too far from friendly support.
+Because of this low cargo capacity the designers were able to provide a much more robust hull - a feature that was further reinforced in later versions until the Mk. VII ultimately carried armor equivalent to the Lola Class Destroyers used by the Terran Hegemony that weighed in at nearly 300,000 tons heavier.
+Equally impressive is the offensive armament.   Centered around the traditional Naval Class Autocannons that had been the mainstay of WarShip weapons since their introduction, the Defiance Class carried no fewer than twelve Ship Buster NAC/20's spread across the forward arcs and broad sides.   Protecting the aft were seven Pontiac UH 500 NAC/10's ensuring that the destroyer had a nearly 360 degree field of fire.   Backing these powerful main guns up were the newly deployed Starglo NL45's, primarily mounted in the nose and front sides to ensure that even while closing with enemies at extreme ranges the destroyer would be able to deal significant damage.
+Pride of the WarShip, however, was the advanced cooling system.   A total of four cooling fins, three smaller ventral ones and a fourth main fin mounted on the dorsal side that ran the length of the Defiance, were connected to an extensive coolant network that ran heat from the ship systems and climate control to their massive radiation surfaces.   This made the destroyer an exceptionally cool running ship, able to handle nearly 70% of all potential heat generated by its weapons.
+Battle History:
+When a Taurian naval squadron "mistakenly" strayed into a neutral system jointly administered by the Federated Suns and the Concordat in 2573 it was accompanied by two Defiance Mk VII Class Destroyers, the Illustrious and the Steadfast .   In reality the trespass was a deliberate attempt to test Davion resolve out of concern that the larger nation was planning to take advantage of its weaker neighbor.   Unsurprisingly House Davion used as an excuse to spark an armed conflict by launching an assault that nearly destroyed the squadron.
+During the fighting both the Illustrious and the Intemperate acted as the rear guard for the majority of the Taurian attempt to withdraw.   Although more maneuverable and with more modern systems than the ships which served as part of House Davion's intergalactic taxi service the two destroyers were none the less at a sharp disadvantage, facing down a superior number of cruisers and heavy cruisers.
+Realizing how dire the situation was the crews for both destroyers managed to close to within 30 kilometers of the enemy WarShips, using their powerful drives to make the most of their superior mobility as they got into a short range knife fight with the heavier combatants.   This last ditch suicide charge bought enough time for the few ships which still survived to reach the nearest jump point and escape the system.   Unfortunately the two destroyers, both already heavily damaged during the retreat, were completely outmatched and even their heavily reinforced hulls quickly buckled under the enemy's heavy guns.
+Faced with this defeat the Protector backpedaled and attempted to explain while offering to make amends, however the Federated Suns was unconvinced and used it as one of the fundamental arguments for the Pollux Proclamation.   In effect, hounded by their "Davion bogeyman complex" the Taurian Concordat handed their enemies everything they needed to justify an invasion.
+During the ensuing war the Defiance Class Destroyers were instrumental to the defense of the Concordat.   Nearly one third were deployed for Case Amber in 2577, preemptively striking the building Star League invasion force and dealing an embarrassing blow to the Federated Suns.   After faking a withdraw to their ships they managed to lure the Federated Suns into an early strike which was quickly cut off by a blockade which consisted of many Defiance Destroyers.   In the ensuing battles where the Federated Suns attempted to regain control of its own space they lost over two dozen of their WarShips however the Concordat took no losses thanks to the ability of the Defiance to absorb damage, with only three ships suffering serious systems damage.
+Over the next 13 years the Taurans fought a spirited defense against the invading SLDF and House Davion forces.   The goal was to make every enemy victory so costly that ultimately they would be forced to end the invasion, preserving the Concordat's independence.   While the Taurian Defense Force was quite successful in dealing heavy losses to their enemies the toll it took on the Concordat itself was far from light.   Just 7 years after Case Amber was initiated the Defiance Mk VII Destroyers had lost nearly half their number to destruction and salvageable mission kills.   This rate of loss only accelerated as the SLDF gradually identified the Taurian navy's supply dumps for the Defiance Destroyers, destroying them and increasing the supply difficulties the class faced.
+By 2590 only one Defiance Class Destroyer, the Intemperate , remained combat worthy and the Taurian Defense Force had exhausted itself.   Withdrawing back into the nebula which hid the Hyades Cluster, the Intemperate was given the task of maintaining mine fields among the cluster's protective asteroid belt.   The task became increasingly difficult as the SLDF gradually intensified its actions to pierce the final line of defense.   It wasn't until 2595 that the Intemperate finally found itself caught by SLDF ships, and by then was no longer in shape to put up much of a fight due to a full seventeen years of nearly non-stop combat.   The Intemperate was captured and scuttled after being deemed unfit for future operations.
+The SLDF finally successfully pierced the nebula in 2596, forcing the capitulation of the Taurian Concordat which was faced with the possibility of complete destruction at the hands of its now bitter opponents.
+Notable Vessels & Crews:
+TCN Intemperate
+The Intemperate was the 14th Defiance MK VII Class Destroyer to be launched by the Taurian Concordat and the only ship of its class to survive long enough to retreat into the Haydes Nebula in 2590.   For the next five years it patrolled this final line of defense alone, maintaining mine fields and launching ambushes against unwary SLDF WarShips.   It was only finally captured when, while low on supplies, it experienced a serious sensor malfunction and blundered into a sizable SLDF armada.   Although it fought valiantly it was critically low on ammunition and was quickly disabled.   Shortly after the crew was captured it was deemed unsafe for salvage and scuttled.
+Deployment
+The Defiance Mk. VII Class Destroyers were first introduced in 2483 with a total of 30 ships produced before the Reunification War.   Deployed along side other heavier craft they helped form the backbone of the Taurian naval forces.   Often the surprising strength of their reinforced hulls coupled with the shocking amount of firepower was used to the advantage of the Taurian navy, with the destroyers acting as ambush forces at system jump points.
+It was not uncommon for a pair of Defiance Class Destroyers to be teamed up with a cruiser, acting in cooperation to take out heavier ships the smaller nation could not afford to field itself.   These three ship combat units were always temporary and never became officially recognized fleet structures, however they were a favorite tactic for dealing with enemy battleships and came to be colloquially known as "Fists."
+One of the major flaws of the Defiance Class was the difficulty in resupply.   Designed before the advent of DropShips and lacking its own on-board craft the destroyers required a significant amount of assistance in replenishing their supplies.   This fact was made even more problematic due to the fairly small cargo bays.   In order to cope with the problem the Concordat ultimately created a network of hidden supply stashes complete with local transportation assets to help ease the supply problems.   It was these bases that would prove to be the main weakness of the Defiance Class during the Reunification War.
+Class/Model/Name: |
+Defiance Mk VII Class Destroyer |
+Mass: |
+370,000 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+Standard |
+88,800.00 |
+K-F Hyperdrive: |
+Compact (Integrity = 9) |
+167,425.00 |
+Jump Sail: |
+(Integrity = 3) |
+48.00 |
+Structural Integrity: |
+78 |
+28,860.00 |
+Safe Thrust: |
+4 |
+|
+Maximum Thrust: |
+6 |
+|
+Heat Sinks: |
+1,596 Single |
+1,130.00 |
+Fuel & Fuel Pumps: |
+|
+2,372.00 |
+Bridge & Controls: |
+|
+925.00 |
+Food & Water: |
+(98 days supply) |
+84.50 |
+Armor Factor: |
+279 Standard |
+576.50 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Capital Scale) |
+|
+|
+|
+|
+|
+Fore: |
+|
+47 |
+|
+|
+|
+|
+|
+Fore Left / Right: |
+|
+50 / 50 |
+|
+|
+|
+|
+|
+Aft Left / Right: |
+|
+46 / 46 |
+|
+|
+|
+|
+|
+Aft: |
+|
+40 |
+|
+|
+|
+|
+Equipment & Options: |
+|
+|
+|
+|
+|
+|
+|
+Cargo: |
+|
+|
+Bay 1: |
+Cargo (1) with 1 door |
+6,000.00 |
+Bay 2: |
+Fighters (6) with 3 doors |
+900.00 |
+|
+|
+|
+Grav Decks: |
+|
+|
+Grav Decks #1 - 2: |
+(65-meter diameter) |
+100 |
+Escape Pods: |
+15 (7 tons each) |
+105 |
+Crew and Passengers: |
+|
+|
+28 Officers (28 minimum) |
+|
+0.00 |
+91 Crew (91 minimum) |
+|
+0.00 |
+41 Gunners (41 minimum) |
+|
+0.00 |
+12 Bay Personnel |
+|
+0.00 |
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+2 NL45 |
+Nose |
+9 |
+9 |
+9 |
+9 |
+140 |
+1,800.00 |
+2 NL45 |
+Nose |
+9 |
+9 |
+9 |
+9 |
+140 |
+1,800.00 |
+2 NL45 |
+Nose |
+9 |
+9 |
+9 |
+9 |
+140 |
+1,800.00 |
+2 NL45 |
+FL/R |
+9 |
+9 |
+9 |
+9 |
+280 |
+3,600.00 |
+2 NL45 |
+FL/R |
+9 |
+9 |
+9 |
+9 |
+280 |
+3,600.00 |
+1 NAC/20(10 rounds) |
+FL/R |
+20 |
+20 |
+20 |
+-- |
+120 |
+5,008.00 |
+1 NAC/20(10 rounds) |
+FL/R |
+20 |
+20 |
+20 |
+-- |
+120 |
+5,008.00 |
+1 NAC/20(10 rounds) |
+FL/R |
+20 |
+20 |
+20 |
+-- |
+120 |
+5,008.00 |
+2 Large Laser |
+FL/R |
+3(26) |
+2(16) |
+-- |
+-- |
+32 |
+20.00 |
+2 Medium Laser |
+|
+|
+|
+|
+|
+12 |
+4.00 |
+2 NL45 |
+L/RBS |
+9 |
+9 |
+9 |
+9 |
+280 |
+3,600.00 |
+1 NAC/20(10 rounds) |
+L/RBS |
+20 |
+20 |
+20 |
+-- |
+120 |
+5,008.00 |
+1 NAC/20(10 rounds) |
+L/RBS |
+20 |
+20 |
+20 |
+-- |
+120 |
+5,008.00 |
+1 NAC/20(10 rounds) |
+L/RBS |
+20 |
+20 |
+20 |
+-- |
+120 |
+5,008.00 |
+1 NAC/10(10 rounds) |
+AL/R |
+10 |
+10 |
+10 |
+-- |
+60 |
+4,004.00 |
+1 NAC/10(10 rounds) |
+AL/R |
+10 |
+10 |
+10 |
+-- |
+60 |
+4,004.00 |
+2 Large Laser |
+AL/R |
+3(26) |
+2(16) |
+-- |
+-- |
+32 |
+20.00 |
+2 Medium Laser |
+|
+|
+|
+|
+|
+12 |
+4.00 |
+1 NAC/10(10 rounds) |
+Aft |
+10 |
+10 |
+10 |
+-- |
+30 |
+2,002.00 |
+1 NAC/10(10 rounds) |
+Aft |
+10 |
+10 |
+10 |
+-- |
+30 |
+2,002.00 |
+1 NAC/10(10 rounds) |
+Aft |
+10 |
+10 |
+10 |
+-- |
+30 |
+2,002.00 |
+2 Large Laser |
+Aft |
+3(26) |
+2(16) |
+-- |
+-- |
+16 |
+10.00 |
+2 Medium Laser |
+|
+|
+|
+|
+|
+6 |
+2.00 |
+1 Lot Spare Parts (3.00%) |
+|
+|
+|
+|
+|
+|
+11,100.00 |
+TOTALS: |
+|
+|
+|
+|
+|
+2,300 |
+370,000.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+1,829,271,776 C-Bills |
+Battle Value: |
+71,362 |
+Cost per BV: |
+25,633.7 |
+Weapon Value: |
+35,412 (Ratio = .50) |
+Damage Factors:     |
+SRDmg = 2,570; MRDmg = 2,527; LRDmg = 1,960; ERDmg = 760 |
+Maintenance Point Value:     |
+MPV = 433,433 (119,381 Structure, 202,942 Life Support, 111,110 Weapons) |
+Support Points: |
+SP = 355,500 (82% of MPV) |
+BattleForce2: |
+(Not applicable) |
+Orloff Military Academy
+User Reviews
+8/26/2009
+Lafie
+Edit: That is a very valdid point indeed, worries about her cargo space withdrawn. In light of her raison d'etre, she should do the TCN well.
+Design Updated on 8/25/2009 3:06:37 PM

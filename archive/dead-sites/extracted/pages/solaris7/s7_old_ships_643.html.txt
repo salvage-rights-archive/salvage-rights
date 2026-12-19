@@ -1,0 +1,103 @@
+SOURCE: http://solaris7.com:80/ships/shipinfo.asp?ID=643
+WAYBACK CAPTURE: 20010601000030
+FILE: pages/solaris7/s7_old_ships_643.html
+TITLE: Draco Class Warship
+
+|
+Draco Class Warship |
+|
+Basic Information |
+Designer: |
+e-mail-removed |
+Tech: |
+Star League |
+Introduced: |
+3058 |
+Mass: |
+1500000 tons |
+Length: |
+1292 meters |
+Width: |
+meters |
+Height: |
+meters |
+Sail Diameter: |
+1345 meters |
+Fuel: |
+10000 tons |
+Tons/Burn-day: |
+39.52 |
+Safe Thrust: |
+3 |
+Maximum Thrust: |
+5 |
+Sail Integrity: |
+6 |
+KF Drive Integrity: |
+31 |
+Heat Sinks: |
+2800 |
+Structural Integrity: |
+100 |
+Dropship Capacity: |
+20 |
+Grav Deck: |
+5 |
+Escape Pods: |
+640 |
+Life Boats: |
+440 |
+Crew: |
+1132 |
+Armor |
+Fore: |
+420 |
+Fore-Sides: |
+560 |
+Aft-Sides: |
+560 |
+Aft: |
+400 |
+|
+Cargo: 120000 tons |
+Bay 1: |
+Fighters
+(180)
+|
+10 Door(s) |
+Bay 2: |
+Fighters
+(180)
+|
+10 Door(s) |
+Bay 3: |
+Small Craft
+(40)
+|
+6 Door(s) |
+|
+|
+Weapons |
+Range Values |
+Qty |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Armament |
+|
+|
+Notes |
+You can add you own weapons |
+History |
+It is a projected project for the year
+3060. only the prototipe is in use by
+my organisation. |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |

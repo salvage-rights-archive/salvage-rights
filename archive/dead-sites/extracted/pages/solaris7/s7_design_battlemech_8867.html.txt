@@ -1,0 +1,174 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8867
+WAYBACK CAPTURE: 20071014093722
+FILE: pages/solaris7/s7_design_battlemech_8867.html
+TITLE: King Warlord KGW-4E
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8867
+MONDAY, AUGUST 27, 2007
+UPDATE: 8/27/2007
+41 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8867]
+|
+King Warlord KGW-4E |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Cowboy |
+Armory: |
+Garrett-Ericson |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER 22, 3058 |
+** FOR ISF USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 300 |
+9.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+11 [22] |
+1T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Ferro-Fibrous |
+Tons |
+10 |
+17 |
+Head |
+3 |
+9 |
+Center Torso |
+31 |
+44/16 |
+L/R Torso |
+21 |
+30/12 |
+L/R Arm |
+17 |
+34 |
+L/R Leg |
+21 |
+42 |
+|
+Standard |
+Battle Value: |
+2145 |
+|
+C-Bill Cost: |
+22,642,500 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Gauss Rifle |
+RA |
+7 |
+15 |
+1 |
+Gauss Rifle |
+LA |
+7 |
+15 |
+1 |
+Ultra AC/10 |
+LT |
+7 |
+13 |
+1 |
+PPC |
+RT |
+3 |
+7 |
+1 |
+Small Laser |
+H |
+1 |
+0.5 |
+2 |
+Ammo (Gauss Rifle) 8 |
+RA |
+2 |
+2 |
+2 |
+Ammo (Gauss Rifle) 8 |
+LA |
+2 |
+2 |
+2 |
+Ammo (Autocannon/10) 10 |
+LT |
+2 |
+2 |
+|
+Totals |
+|
+45 |
+56.5 |
+|
+Overview: |
+The First production line model of the King Warlord. While the other designatiosn were made as a one time battlemech this vairant seemed to the company to be one that was marketable. Even to House Davion. While still very dependant on Ammunition for the bulk of it's fire power. The parts, with the exception of the twin Gauss Rifles are easy enough to come buy. Which makes this battlemech an easy fix in the field. ( if not for the ferro-fibrous) the lack of close in weaponry is easily explained with the recognition that instead of being a head hunting battlemech this battlemech is a Fire support meant. Meant to stay at long range near supply lines and send salvos of ballistic death over the shoulders of faster, close in fighters.
+It is said that inspiration for this battlemech came from a Refit to the KGW-3GE that was done in the field in 3056. |
+Capabilities: |
+With no minimum on the AC, which has changed from a 20 to a 10 for this variant. This battlemech can still close in and fire off the ultra cannon. While Ultra technology was still largely untested during the first run of these battlemechs, Garrett-Ericson felt confident they would perform well. And they have.
+The Increased range of the Ac-10 as opposed to the 20 was probably the highlight of the design for the administration at Garrett-Ericson enterprises. Even though some potential damage is lost, the extended range and longer sustained rate of the AC allows this battlemech to compensate easily for the loss of damage output.
+This also seems to cure some of the problem of supply line refills for ammunition as Garrett-Ericson did place extra ammunition for the Gauss rifles. Doubling their 80 second firing life to a full 2 and 1/2 minutes of firing. Still not a sustained rate by any means, but the overpowering physique of this battlemech gives it it's shining edge. |
+Configuration / Variants: |
+it appears that this might be a production line variant model of the KGW-3GEX which performed admirably in several combat situations. |
+Battle History: |
+There is no recorded battlehistory for these battlemechs at this time. Whatever House Davion has done with them, has not seen fit to find it's way into our hands. |
+Deployment: |
+The first 100 of these battlemechs to see the field were fielded by House Davion troops, although their exact location is at this moment a secret, even to the company that built them. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/8/2007 |
+|
+A longer reach and more ammo.
+However, it lacks the spirit of the other King Warlord (the all or nothing approach :P).
+Still a nice variant. |
+ArcAngel |
+4 |
+8/27/2007 |
+|
+Clearly the best King Warlord. The replacement of the AC20 with a UAC10 maintains the offensive capability, while freeing enough tonnage to solve any ammo or heat problems. It should be a match for most of the cannon assault mechs. I'd love to see what would happen if my MAC-2 Monster fought one of these. (Only 4 because of the fragility of the IS XL engine) |
+|

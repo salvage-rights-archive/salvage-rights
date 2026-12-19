@@ -1,0 +1,186 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Vehicle&ID=1869
+WAYBACK CAPTURE: 20101127194237
+FILE: pages/solaris7/s7_design_vehicle_1869.html
+TITLE: Diopter RC
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1869
+THURSDAY, NOVEMBER 25, 2010
+60 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1869 ]
+Diopter RC
+Level: Custom Level 3 / 3076
+Technology: Clan  Wheeled
+Tonnage: 10 Tons
+Designer: Thunder
+Armory: Clan New Technology Forum
+Diopter HMV (Heavy Metal Vee) File
+Type/Model: |
+Diopter |
+Tech: |
+Clan / 3099 |
+Config: |
+Wheeled Vehicle |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+10 tons |
+Power Plant: |
+30 Fusion |
+Cruise Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Armor Type: |
+Laser Reflective |
+Armament:
+1 ECM Suite
+1 Heavy Medium Laser
+1 LRM 5
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+The Dark Caste war almost broke the Clans.   Historians within the Inner Sphere point to this war as an uprising against a tyranical authority.   Clan Loremasters record a different story in the Remembrance.   They Sing of how the way of the warrior stood upto and prevailed against inhuman technology and greedy cowards who would see Kerensky's vision annialated.   As is the way of such things, Both sides are right.
+Capabilities:
+A major part of the "inhuman" technology was the introduction of robotic battle assets en mass.     Historically the use of such units was curtailed by the twin demons of their own ineffectiveness through poor piloting and gunnery skills, and the ease with which they could be disrupted via ECM effects.   Both issues were addressed by the Rouge Scientists caste assisting the Dark caste.   Issues with ECM were limited by extensive use of ECCM modules in the robotic vehicles construction.   This protection was not fool proof, it could be burnt through with the right technologies, but it allowed the robotic driven craft to operate in a moderately hostile ECM environment.   The second and more damning issue of effective combat skills for a robot was negated by the scientist castes own skills and experience in programing for a combat environment.   Say what you will about the Clans, But their technology is far beyond the Star League's.   In most cases they simply choose not to use that technology.   The United Freemen with the help of their rouge clan allies did not have that luxury if they wanted to live in peace.
+A prime or perhaps the prime example of the robotic combat unit was the Diopter.   A small and relatively cheap combat chassis, the Diopter was the most widely produced of it's robotic brethren.   Fully intended to embrace material based warfare the advantages of roboticly controlled vehicles was their very lack of crews.   Without crews the only limiting factor in deployment was how fast they could be constructed and moved into position.   Wasted time and effort on training and maintaining crews was eliminated, the skill of every robotic brain being equal to the most elite master scientist and programmers the United freemen had to offer.   How could the Clan warrior caste hope to compete against such simplistic perfection?   To start it would of helped if a warrior was involved with the Diopter's design process.
+The Origin of the Diopter can be somewhat inferred by it's naming convention.   For whatever reason the naming convention for robotic vehicles was based on scientific units of measurement.   Given that the Clans have no robotic vehicles this convention must be a hold over from the rouge scientist castes own clan origins.   Its the pervasive influence of scientists that hampered the Diopter.   It was so focused on being a cheap expendable unit that its combat effectiveness was neutered.   The biggest flaw is the use of a wheels rather then the more popular and robust tracked or Hover motive types.   The only advantage of wheels is their slightly lower expense, but the cost in mobility on a combat vehicle almost always makes them unfavored.   Expendability is the other great weakness of the Diopter.   At only 10 tons the armor coverage is only able to take the lightest of hits.   Only the fact that laser reflective armor was used allowed Diopters to survive the occasional glancing blow.   In Ideal a swarm of small units can be devastating, but in practice fewer better protected and Repairable unit are more effective.
+What the Scientists who designed the Diopter did get right was the weapons.   Given their limited mass budget, the Improved Heavy Medium lasers gave impressive punch, while massed   formation fire from the LRM rack could whittle away unwary Clan mechs.
+Battle History:
+During the Dark Caste war Diopters primarily saw use defensively.   It's small mass and individual combat effectiveness made it a poor choice to load onto a dropship making a combat run.   When the war finally turned against the United freemen the Diopter initially showed great returns against Clan Warriors as they attempted to land on Dark caste worlds.   As time progressed however the predictable nature of the Diopters programing, as well as increased use of battle Assets other then mechs attrited the Diopter's numerical advantages.   Patches to improve their battlefield tactics could enhance   their tactical response, but reduced their effective skills as a consequence.   Meanwhile Clan warriors became experts at baiting Diopters into fire traps.   The most extreme example being the reduction of nearly a Cluster of Diopters at the Naval PPC's of the Cage's Pride participating in orbital fire support missions.   Less extreme was the increased use of artillery actually prompting Nagas to be taken out of mothballs.   Rather then use direct bombardment, FASCAM rounds would be spread taking advantage of the Diopters limited mobility whenever possible to bottleneck them.   Heavy use of Battle Armor also proved to be highly effective at reducing formations of Diopters.   The best known case was a Star of the Ebon Keshik eliminating a Trinary of Diopters in less then 20 seconds.   The Victory was not one sided however, the Diopters did manage to take 15 of the most elite warriors the Clans have with them.
+Type/Model: |
+Diopter |
+Mass: |
+10 tons |
+Equipment: |
+|
+Items |
+Mass |
+Internal Structure: |
+5 pts Standard |
+0 |
+1.00 |
+Engine: |
+30 Fusion |
+0 |
+1.00 |
+Shielding & Trans Equip: |
+|
+0 |
+.50 |
+Cruise MP: |
+5 |
+|
+|
+Flank MP: |
+8 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Cockpit & Controls: |
+0 |
+.50 |
+Crew: |
+0 Members |
+0 |
+.00 |
+Turret Equipment: |
+|
+0 |
+.50 |
+Armor Factor: |
+32 pts Laser Reflective |
+1 |
+2.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Front: |
+1 |
+7 |
+|
+Left / Right Sides: |
+1 |
+7/7 |
+|
+Rear: |
+1 |
+4 |
+|
+Turret: |
+1 |
+7 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Items |
+Mass |
+1 ECM Suite |
+Body |
+0 |
+|
+1 |
+1.00 |
+1 Improved Heavy Medium Laser |
+Turret |
+7 |
+|
+1 |
+1.00 |
+1 LRM 5 |
+Turret |
+0 |
+24 |
+2 |
+2.00 |
+Smart Robotic Control System |
+Body |
+0 |
+|
+1 |
+.50 |
+TOTALS: |
+|
+7 |
+|
+6 |
+10.00 |
+Items & Tons Left: |
+|
+|
+|
+1 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+532,875 C-Bills |
+Battle Value: |
+374 |
+Cost per BV: |
+1,372.5 |
+Weapon Value: |
+54 / 54 (Ratio = .15 / .15) |
+Damage Factors:     |
+SRDmg = 9; MRDmg = 3; LRDmg = 1 |
+BattleForce2: |
+MP: 5W,    Armor/Structure: 0 / 1 |
+|
+Damage PB/M/L: 1/1/-,    Overheat: 0 |
+|
+Class: GL,    Point Value: 4 |
+|
+Specials: ecm |
+Jihad Conspiracies. Bringing the Robot menace to a Battlefield near you.

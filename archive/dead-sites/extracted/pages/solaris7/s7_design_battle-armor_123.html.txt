@@ -1,0 +1,156 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=123
+WAYBACK CAPTURE: 20071012184921
+FILE: pages/solaris7/s7_design_battle-armor_123.html
+TITLE: Polizei PA(L) Suit
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #123
+TUESDAY, JANUARY 11, 2005
+1022 DOWNLOADS
+Polizei PA(L) Suit  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere PA(L) Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE AUGUST 16, 3067 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+Type/Model: |
+Polizei PA(L) |
+Tech: |
+Inner Sphere / 3066 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+PA(L)/Exoskeleton (0 - 400 kg) |
+Rules: |
+Level 2, Custom design / CBT Rules |
+Ground Speed: |
+32.4 km/h |
+Armor Type: |
+Basic Stealth |
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+The Lyran Police Force, continually finding themselves facing better armed and armored opponents, issued a Sphere wide call for a new suit of powered armor to issue their officers with.   Security Concepts, Ltd. having already worked on such a suit for their own marketing purposes, made some slight modifications to their Tactical Powered Armor, and renaming it the Polizei
+PA(L) submitted it to the authorities.
+Capabilities:
+The Polizei PA(L) suit is based upon Security Concepts, Ltd.'s own Tactical Powered Armor suits, which were designed for the same purpose.   Indeed, the only major changes are in terms of armor, armament, and cosmetics.   The Polizei is a 295 kg PA(L) suit, with built in load bearing equipment for another 105 kg of equipment.   Each arm ends in a basic, strength enhancing manipulator instead of a typical armored glove.   Though these preclude the use of carried weapons, engineers were able to deliver a mild electrical charge through the gloves, to disable assaliants.   The manipulators also have increased sensistivity typically not found on similiar suits.   The main armament for the Polizei is the new Firedrake Support Needler, fed from a thirty-round box magazine.     Though considered overkill by some, the Firedrake has proven deadly against unarmored and lightly armored individuals.   The Firedrake slips over the right hand for use, and can be stored on a back hardpoint allowing the officer to use both hands.   The left arm features a modular hardpoint for a secondary weapon, such as shotgun, submachinegun, or hand flamer, or other weapon.   To keep the learning curve low, engineers removed the jump pack, but left the hardpoints allowing for easy re-attachment for elite SWAT and STARS units.   The enhanced leg myomers allow the Polizei to run three times as fast as a normal man on foot, allowing the officer to run down the accused.   For protection, the Polizei makes use of Kevlar Special Protection plating, which offers capabilities similar to basic stealth armor.   This has proven advantageous, as many of the criminal elements are coming into possession of advanced sensors and detection equipment.   Though unable to stand up to the heaviest of weaponry, it has proven effective at stopping small arms fire, and can even stop hits from support grade machineguns.
+Variants:
+The Polizei can be fitted with a jump pack, giving the ability to leap up to 90 meters at a time.   Such equipped suits are often issued to elite S.W.A.T. or S.T.A.R. teams, and will reduce the available kit to 30 kg.   As the Polizei is a mere modification of the Tactical Powered Armor suit, some preceints and units opt instead to replace the Firedrake Needler with a Type 3 Pattern Automatic Grenade Launcher.   This allows the use of a variety of grenades, from smoke and gas, to anti-personnel and high explosive.
+Type/Model: |
+Polizei PA(L) |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+PA(L) Class Humanoid |
+0 |
+80 |
+Motive System: |
+Ground Movement (3 MP) |
+0 |
+50 |
+Armor Type: |
+2 Points Basic Stealth |
+3 |
+110 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Basic Manipulator |
+0 |
+0 |
+Right Arm: |
+Basic Manipulator |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Firedrake Support Needler |
+RA |
+30 |
+1 |
+50 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+1 |
+5 |
+|
+(Anti-Personnel Weapon Space) |
+LA |
+|
+0 |
+0 |
+|
+Mission Equipment (105kg Capy) |
+Body |
+|
+1 |
+0 |
+|
+TOTALS: |
+|
+|
+6 |
+295 |
+|
+Slots & Mass Left: |
+|
+|
+0 |
+105 |
+|
+Calculated Factors: |
+Total Cost: |
+286,100 C-Bills, Including Trooper Training Costs of 150,000 C-bills |
+Battle Value: |
+10 (30 for 3) |
+Cost per BV: |
+13,610 (without Trooper Training costs) |
+Weapon Value: |
+3 (Ratio=.30) |
+Mechanized: |
+Travels on OmniMechs |
+Attacks: |
+Can perform Swarm and Leg attacks |
+BattleForce2: |
+Class: IB,   MP: 3,   Armor/Structure: 1 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 0,   Specials: mec, car3 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 4/5/5/5,   Coverage: Full |
+|
+IR: +6,   ECM: +6,   Camo: 0 |
+|
+Melee AP: 1,   Target Size Modifier: 0 |
+|
+Movement Modifiers: Walking: +4, Running: +8, Sprinting: +12 |
+|
+Attribute Modifiers:   STR: 0,   DEX: 0,   RFL: 0 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+|
+|
+|

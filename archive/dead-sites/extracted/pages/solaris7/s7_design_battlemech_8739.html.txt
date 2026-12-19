@@ -1,0 +1,143 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8739
+WAYBACK CAPTURE: 20071011132438
+FILE: pages/solaris7/s7_design_battlemech_8739.html
+TITLE: Volunteer VLT-7R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8739
+WEDNESDAY, AUGUST 01, 2007
+26 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8739]
+|
+Volunteer VLT-7R |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+40 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE AUGUST 18, 3067 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+VLT-7R Volunteer
+Chassis: Whitworth Type I
+Power Plant: Nissan 200
+Cruising Speed: 53.75
+Maximum Speed: 86
+Jump Jets: Rawlings 50
+Jump Capacity: 150 meters
+Armor: Durallex Light
+Armament:
+2 Diverse Optics Type 18 Medium Lasers
+1 Harpoon SRM 4
+1 RapidRifle RR-3 Rotary AC/2
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: OmniComm 3
+Targeting and Tracking System: Optisight-12
+Overview:
+The Volunteer was seen as an affordable mech useful in a variety
+of roles. The new production model coming out is a minor update of
+this widespread design. Now costing slightly over three million, the
+Volunteer can still be purchased by nearly any interested party be it
+a major House, mercenary unit, personal nobles militia or Periphery
+state. Its perfect for those volunteers one needs to fill the ranks
+of any military organization. Not as quick as some lighter mechs, the
+Volunteer does support around twice the armor found on most scout
+mechs manufactured today.
+Capabilities:
+The new Volunteer is still a jack of all trades bbut has a little
+more "jack" in it. Choosing not to use XL technology, they kept the
+movement characteristics the same. FerroFibrous armor and newer
+endosteel construction now are employed on the Volunteer. The latest
+version replaces the LongRifle LR-7 with the new RapidRifle RR-3
+Rotary Autocannon Class 2. The double capacity magazine is still used
+but this was only done by removing the machine gun and ammo from the
+left arm.
+The RR-3 is an impressive weapon given its size and abilities.
+The rotary function allows the autocannon to be fired at up to six
+times the rate of more traditional single barrel designs. There is a
+small chance of the cannon jamming, especially at higher fire rates,
+but it does allow the Volunteers firepower to be greatly increased
+when needed. The range of the RR-3 is significantly less than the
+LongRifle but it also does not have difficulty aiming at point blank
+targets.
+Overall, the Volunteer is an efficient and effective BattleMech
+for the investment. Whether harassing scouts or vehicles or ranging
+ahead supporting its own reconnaisance forces, the Volunteer always
+steps up to do the job.
+Deployment:
+The affordability of the Volunteer, along with its versatility,
+are causing it to sell quite well especially in cost concience
+markets. The Volunteer was not designed to take down opponents
+quickly but play a supporting role. Buyers see its capabilities and
+therefore the Volunteer is serving in many units in multiple
+capacities.
+Battle History:
+The design does not lend to a flashy history. The Volunteer
+serves well as support but does not single itself out - its a team
+mech more than a Solaris duelist. Many reports are available
+attesting to its abilities as a support and sniper unit causing
+problems for units that have difficulty striking back. Its mobility
+and decent armor coverage allow it to survive on the battlefield as
+well.
+Known Variants:
+The LongRifle has been replaced with a large laser or PPC by some
+in field refit situations and even a medium sized LRM launcher. Most
+of these variants have critical heat issues the Volunteer does not
+face on a regular basis.
+VLT-7R Volunteer
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: - EndoSteel 2
+Engine: 200 8.5
+Walking MP: 5
+Running MP: 8
+Jumping MP: 5
+Heat Sinks: 10 0
+Gyro: 2
+Cockpit: 3
+Armor Factor: 126 - Ferro-Fibrous 7
+Internal Armor
+Structure Value
+Head 3 8
+Center Torso 12 18
+Center Torso(rear) 6
+R/L Torso 10 15
+R/L Torso(rear) 4
+R/L Arm 6 12
+R/L Leg 10 16
+Weapons and Ammo Location Critical Tonnage
+Medium Laser LT 1 1
+Jump Jet LT 2 0.5
+Medium Laser RT 1 1
+Jump Jet RT 2 0.5
+Rotary AC/2 RA 3 8
+Rotary AC/2 Ammo RA 2 2
+SRM 4 Ammo CT 1 1
+Jump Jet CT 1 0.5
+SRM 4 H 1 2
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+8/3/2007 |
+|
+The obvious improvement over the other Volunteers: dropping the MG for more ammo was a nice idea and the use of a RAC/2 gives this design more firepower.
+Nice job |
+|

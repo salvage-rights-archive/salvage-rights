@@ -1,0 +1,170 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1696
+WAYBACK CAPTURE: 20050416172225
+FILE: pages/solaris7/s7_design_battlemech_1696.html
+TITLE: Pulsar PLS-1R
+
+Pulsar - PLS-1R : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1696
+SUNDAY, NOVEMBER 23, 2003
+UPDATE: 2/15/2005
+83 DOWNLOADS
+Pulsar PLS-1R |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+20 Tons |
+Designer: |
+Gremlin |
+Armory: |
+Crater MechWorks Ltd. |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+BATTLEROM IMAGE FEBRUARY 3, 3067 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 120 |
+4T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+6 MP |
+Run: |
+9 MP |
+Jump: |
+6 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+4 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+1 |
+4.5 |
+Head |
+3 |
+9 |
+Center Torso |
+6 |
+8/4 |
+L/R Torso |
+5 |
+7/3 |
+L/R Arm |
+3 |
+6 |
+L/R Leg |
+4 |
+8 |
+|
+Standard |
+Battle Value: |
+530 |
+|
+C-Bill Cost: |
+1,809,540 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Medium Laser |
+RA |
+1 |
+1 |
+3 |
+ER Small Laser |
+LT |
+3 |
+1.5 |
+3 |
+Double Heat Sink |
+RT |
+9 |
+3 |
+3 |
+Double Heat Sink |
+LT |
+9 |
+3 |
+2 |
+Jump Jets |
+CT |
+2 |
+1 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+|
+Totals |
+|
+42 |
+5.5 |
+|
+Overview: |
+After the Word of Blake incursions of 3063,The Nelson IV Protectorate needed a reliable light mech to re-equip it's Militia's. Crater Mechworks volunteered it's time and services for this task, and came up with the Pulsar concept.
+Given that the average experience of Militia Mech pilots could not be considered greater than regular rated, CMW decided that the Mech would have to compensate for the pilots lack of experience.
+The Chassis is made out of Endo-Steel to allow for extra tonnage to be used elsewhere, though the armour is standard. A standard fusion engine was fitted to increase survivability of the Mech and pilot. Into this base 10 Double Heat Sinks were fitted, this would help with over zealous or in experienced pilots running too hot. It was reasoned that it would be better to let them roast a little and live to fight another day, than suffer a massive heat shut down with the most probable reault of one dead or captured pilot.
+The initial design concept plumped for ER type lasers [after much heated debate], as they gave the pilot slightly less to worry about. With no ammo concerns and slightly more punch and range than standard lasers, the designers reasoned that even a green pilot should be able to cope with the weapons setup.
+Jump Jets were also added to allow for improved manoeuvrability and possibly, the only thing that would guarantee a Green Militia Pilot would be too fearful to use frequently.
+On this last point, the CMW design team thought that would not be the case. |
+Capabilities: |
+With a top speed of 97.2 km/h and a maximum jump range of 180 metres, the Pulsar may not be the fastest Light Mech around, however it does have a measure of flexibility that would allow the pilot to get himself out of harms way fairly rapidly.
+The maximum amount of armour this weight class can carry, has been fitted to help improve Mech/Pilot survivability. Though it is hoped that the pilot would not be foolish enough to try and go head to head with anything packing more punch than this Mech.
+On the offensive side, the Pulsar has been fitted with a single Diverse Optics Type ER Medium Laser and 3 Diverse Optics Type ER Small Lasers . These should allow the pilot to hold his own against similar weight class Mechs and at the same time discourage him from hanging around in a fire fight for too long. The Double Heat Sinks allow the pilot to jump and fire all his weapons without the fear of serious heat build up. |
+Configuration / Variants: |
+It is the intention of the design team to use this chassis as the basis for further improvements and variants.
+One such version that has been considered, has the Jump Jets removed and a larger engine fitted. This would give the Mech a top speed of 151.2 km/h, and would probably be better suited to the scout role. This version would only be assigned to more experienced pilots however.
+Another version that is being considered, also has it's Jump Jets removed and a larger engine fitted, giving it a top speed of 118.8 km/h. The Heat Sinks would be replaced with Single capacity type and the lasers changed to 1 Medium Type Pulse and 2 Small Type Pulse Lasers. |
+Battle History: |
+Non as yet. |
+Deployment: |
+Militia Units within the Nelson IV Protectorate should start receiving the Pulsar Mech sometime in 3070. An initial run of 72 has been ordered, with an option on future versions. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+11/23/2003 |
+|
+A really state of the art militia scout 'Mech. It is rather cheap, reliable and can be on the field for hours.
+My only critic is in the choice of weapons. I would exchange two ER SL for 1 ER ML more since it gives you a longer range (when you are in a light 'Mech the further you are the better). |
+|

@@ -1,0 +1,89 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=98
+WAYBACK CAPTURE: 20060607012835
+FILE: pages/solaris7/s7_design_battle-armor_98.html
+TITLE: Zealot vers-1
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #98
+SUNDAY, NOVEMBER 14, 2004
+685 DOWNLOADS
+Zealot vers-1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Mixed Medium Humanoid |
+Designer: |
+Spectre |
+Armory: |
+S.P.E.C.T.R.E. Armories |
+|
+Faction Availability |
+|
+Word of Blake |
+Inner Sphere |
+|
+BATTLEROM IMAGE NOVEMBER 26, 3065 |
+** FOR LOKI USE ONLY ** |
+|
+|
+>>>>
+Name: Zealot
+Tech Base: Mixed
+Tech Level: 2
+Chassis Type: Humanoid
+Chassis Weight: Medium (clan chassis)
+Manufacturer: Word of Blake
+Ground Movement: 2 MP
+Jump-Jet Movement: N/A
+Underwater Maneuvering Unit Movement: N/A
+Vertical Take-off/Landing (VTOL) Movement: 5 MP
+Armor Type: Mimetic
+Armor Weight: 5 points
+Armor Value: 7/7/6/6
+>>>>
+LA:
+Heavy Battle Vibro Claws
+RA:
+Heavy Battle Vibro Claws
+>>>>
+LA:
+AP-mount (W. Gyroslug carbine)
+RA:
+-
+Body:
+Parafoil
+>>>>
+Weight left: 0
+Slots left: 1
+Cost: 841,500 c-bills
+>>>>
+Overview:
+Information on the Zealot is extremely limited. All that could be recorded can be seen in this report from Director Indraha of the ISF:
+“On March 2nd, 3065, I committed two hundred and fifty DEST infantry to combat with the Word of Blake forces residing In the Benjamin District of Draconis Combine. Kurita’s personal guard backed these units. We had intended to drive the Blakists off our worlds without severe, urban devastation. Unfortunately for Kurita, the Word of Blake operatives were well prepared for the counter-attack. Within hours of the initial beachhead, both of our forces were cut by fifty percent.
+Most of the combat was held on a door to door basis, which gave my DEST insurmountable odds at surviving. To add to the humility, the Word of Blake had found a way to develop battle armour half the size of House-faction equivalents. In fact, it was this armour that had caused so much ruin.
+One record, clearly noted by a couple of my troops, depicts a group of invisible, medium weight armour, the size of a light suit, slicing their comrades to shreds prior to jumping into and hovering in the air.
+I can only visualize that these suits are stolen Sylph suits that have been modified to equip the new mimetic armour. If this is true, then the Word of Blake may have an unlikely edge over the counter-terrorist forces of the Inner Sphere.”
+Capabilities:
+Data is extremely limited, which means that the following description may or may no be exact.
+The Zealot is armed with twin, heavy-battle-vibro claws as its main weapon. Coupled with its mimetic armour and hovering capability, the Zealot is privileged to jump on targets and commence cutting slabs of armour off. Such aptitude is even more deadly against other battle armour and infantry.
+Deployment:
+This unit has only been seen in the Word of Blake combat groups. It is still unclear what other terrorist organizations have the Zealot.
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Knightmare |
+0 |
+11/15/2004 |
+|
+Nor were your choice of combatants. DEST troopers would laugh in the face of a BA with Vibro Claws. DEST troopers are specifically trained to engage enemies in close quarters combat. They would make mince out of this BA.
+However, it's a good concept and has some unique flavor.
+cheers |
+Doc |
+2 |
+11/14/2004 |
+|
+Its a Mixteched design which is typically not a good sign. Now, its a a medium design, with full movement for VTOL, which will make it legal in both sets. But the armor, even mimetic, and the nonexistant armament.....its not very attractive. |
+|

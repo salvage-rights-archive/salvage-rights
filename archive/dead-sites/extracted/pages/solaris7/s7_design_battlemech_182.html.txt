@@ -1,0 +1,207 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=182
+WAYBACK CAPTURE: 20050825022643
+FILE: pages/solaris7/s7_design_battlemech_182.html
+TITLE: Griffin GRF-3AC2
+
+Griffin - GRF-3AC2 : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #182
+FRIDAY, OCTOBER 08, 2004
+UPDATE: 10/22/2004
+70 DOWNLOADS
+Griffin GRF-3AC2 |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Warhawk |
+Armory: |
+All about Griffins |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Allard-Liao |
+Inner Sphere |
+|
+House Kurita |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE OCTOBER 22, 3051 |
+** FOR ISF USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 275 |
+8T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Standard Heat Sinks: |
+10  |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+3 |
+10.5 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+24/7 |
+L/R Torso |
+13 |
+20/6 |
+L/R Arm |
+9 |
+18 |
+L/R Leg |
+13 |
+20 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+10,845,556 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LB 10-X AC |
+RA |
+6 |
+11 |
+2 |
+Ammo (LB 10-X AC) 10 |
+RA |
+2 |
+2 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+1 |
+LRM-10 |
+RT |
+2 |
+5 |
+1 |
+Artemis IV FCS |
+RT |
+1 |
+1 |
+2 |
+Ammo (LRM-10) 12 |
+RT |
+2 |
+2 |
+1 |
+Ammo (LB 10-X AC) 10 |
+RT |
+1 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+1 |
+Guardian ECM |
+LT |
+2 |
+1.5 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+37 |
+27.5 |
+|
+Overview: |
+The Griffin has remained a popular 'Mech in the armies of the Successor Lords. Host to countless variants, the Griffin was once thought of as an assault 'Mech until heavier designs became available in the Successor States. The flexibility of the Griffin along with its heavy armor for its size made it a popular design used throughout the Succession Wars. One of the odder variants used by all of the Great Houses replaced almost all of the original armament with older, surplus weaponry in an attempt to reduce the Griffins dependance on high technology like the PPC that it carried as its primary weapon system. The new variant, dubbed the GRF-3AC, replaced the arm mounted PPC with a House-specific AC/10. The massive weapon proved to be popular with many of its pilots, though its reliance on ammunition reduced the combat endurance of the Griffin and made it more dependent on resupply on the battlefield. The reduction in size of the original model's LRM rack also hampered the -3AC's in-direct fire capabilities, though the plentiful ammunition available to the smaller rack did make it slightly more popular because of the reduced ammunition load. The biggest addition of the -3AC was the fact that it carried a medium laser as its secondary weapon system, which provided many pilots with a back-up weapon so lacking on the original -1N model.
+The decade leading up to the Clan Invasion was heralded as a true age of discovery. As the Grey Death Memory Core was studied and many of the achievements found in it was finally put into production again, many BattleMechs were once again able to be produced again and countless others were slated for upgrading and improvement. Several of the Great Houses scrambled in a race to see who could quickly upgrade their 'Mechs before their neighbors could. The Draconis Combine and the Federated Commonwealth both had an advantage over the other Great Houses simply because they both had copies of the Grey Death Memory Core and their researchers had unlocked much of it already.
+Of the many designs upgraded during this period of frenzied development, the Griffin was chosen for a substantial upgrade to its capabilities. Out of all the upgrades planned for the Griffin, it is interesting to note that the radical GRF-3AC was chosen for an upgrade to it's systems by several of the Great Houses who had access to the advanced construction techniques and the technology necessary to upgrade the 'Mech. |
+Capabilities: |
+One of the first pieces of LosTech generally available in the rebuilding IS was the reintroduction of Zero-G industries. The production of endo steel for 'Mech internal structures was finally made possible again thanks to the rennaissance in Zero-G manufacturing. The decision to build a prototype of the GRF-3AC2 out of endo steel made the 'Mech far more sturdy than any other model and it soon proved to be a worthy test-bed for several new pieces of technology. The amazingly powerful CoreTek 275 XL engine gives the Griffin the same ground speed, but with an incredible reduction in mass thanks to some subtle shifting of internal components and several advances in shielding. It is interesting to note that the original jump jets have been retained, though they have been upgraded slightly with a more efficient fuel mixture. The original heat sinks have been removed in favor of a comparable system, though they do use about 30% fewer chambers which helps to reduce the overall cost of the system. The heavy armor protection, which has been a hallmark of the Griffin, has been made even heavier with additional armor plating. The reintroduction of ferro fibrous armor has allowed for the reintroduction of CASE to protect against ammunition explosions. While the GRF-3AC2 is still somewhat vulnerable to ammunition explosions, the pilot does not need fear for his life with CASE used on his 'Mech.
+The main weapon used by the GRF-3AC was the massive AC/10, on the upgraded model, it has been replaced with the Star League original LB-10X autocannon. The lighter and more heat efficient LB-10X boasts increased range equal to that of the original Griffin's PPC, but with a heat signature 90% smaller. A whopping three tons of ammunition is carried by the -3AC2, with the ammo divided between the 'Mech's arm and side torso. Both sections are protected by the Cellular Ammunition Storage Equipment mounted in the right torso. One of the biggest changes to this Griffin model is that the original LRM rack has been re-added to the 'Mech and has been made even more accurate. The inclusion of an Artemis IV FCS gives the Griffin a more accurate missile rack and the addition of two tons of ammunition in the CASE-protected bay gives it longevity on the battlefield.
+Rounding out the weaponry of the GRF-3AC2 is the same medium laser used on the original model. It remains the only energy weapon used by this model. The biggest fanfare given to this design is centered around the inclusion of the newly rediscovered Guardian ECM suite carried in the 'Mech's left torso. The broadband jammer gives the Griffin additional protection within the minimum range of its LRM rack and can be used to shield its lance mates as well in combat. |
+Configuration / Variants: |
+A number of upgrades have been planned by most of the Successor States who have access to the technology needed for refitting the various Griffin variants. The ComStar produced Technical Readout for 3050 lists only the most common variant of the Griffin. A few other variants of the more popular designs can be found here in "All About Griffins," though this is far from the most exhaustible source for information about the Griffin. |
+Battle History: |
+The upgraded GRF-3AC2 was used sparingly in only a few regiments near the initial Clan Invasion border. The vast amount of high technology used in the few prototypes built made them rare on all but the most interior worlds. Following the meeting with Wolf's Dragoons following the death of the ilKhan, production facilities throughout the IS were devoted only to the standard model of the Griffin, relegating the GRF-3AC2 only to the history books and a few interior border worlds garrison forces. |
+Deployment: |
+Deployed with all of the Great Houses following the summit on Outreach, though many were later scrapped to provide essential parts for other upgraded Griffins. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+10/9/2004 |
+|
+Nice to see that All about Griffins is back in business.
+I like the concept of this variant but I think you miss the capacity to use the holes made by the LRM and the cluster ammo with one big shot to destroy your opponent. |
+Lycaon |
+0 |
+10/8/2004 |
+|
+Sold refit. I really like the large amounts of ammo for both the LRM and LBX cannon, will still have plenty of round left by the time most other ammo dependent designs have run dry. |
+|

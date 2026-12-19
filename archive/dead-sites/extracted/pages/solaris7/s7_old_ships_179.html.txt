@@ -1,0 +1,148 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=179
+WAYBACK CAPTURE: 20000622141008
+FILE: pages/solaris7/s7_old_ships_179.html
+TITLE: Vancus Class Jumpship
+
+Vancus Class Jumpship
+Designer: Adm e-mail-removed
+Tech: Standard
+Introduced: 3050
+Mass: 250000 tons
+Length: 500 meters
+Width: 250 meters
+Height: 100 meters
+Sail Diameter: 1000 meters
+Fuel: 20000 tons tons
+Tons/Burn-day: 1000
+Safe Thrust:
+Maximum Thrust:
+Sail Integrity:
+KF Drive Integrity:
+Heat Sinks:
+Structural Integrity:
+Armor
+Fore:
+Fore-Sides:
+Aft-Sides:
+Aft:
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+PPC |
+- |
+- |
+- |
+- |
+- |
+- |
+AL |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+AR |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+FL |
+LRM |
+- |
+- |
+- |
+- |
+- |
+- |
+FR |
+LRM |
+- |
+- |
+- |
+- |
+- |
+- |
+LBS |
+SRM |
+- |
+- |
+- |
+- |
+- |
+- |
+LW |
+NPPC |
+- |
+- |
+- |
+- |
+- |
+- |
+LWA |
+Whale |
+- |
+- |
+- |
+- |
+- |
+- |
+RBS |
+SRM |
+- |
+- |
+- |
+- |
+- |
+- |
+RW |
+NPPC |
+- |
+- |
+- |
+- |
+- |
+- |
+RWA |
+Barracuda |
+- |
+- |
+- |
+- |
+- |
+- |
+Cargo: 10000 tons
+Bay 1:
+BattleMechs
+(4)
+1
+Door(s)
+Bay 2:
+Vehicles
+(6)
+1 Door(s)
+Bay 3:
+Marines
+(1000)
+1 Door(s)
+Dropship Capacity: 4
+Grav Deck: 7
+Escape Pods: 170
+Life Boats: 150
+Crew: 300
+Armament
+This ship has really strong metal, but were the reactor is, we put in a new type metal incase of accidents (there wont be but it is better to be safe then sorry).
+Notes: This is really, really, really big ship!
+History:

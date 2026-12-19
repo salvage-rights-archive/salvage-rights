@@ -1,0 +1,233 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=87
+WAYBACK CAPTURE: 20071012184951
+FILE: pages/solaris7/s7_design_battle-armor_87.html
+TITLE: Champion Assault Battle Armor CHP-X
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #87
+FRIDAY, OCTOBER 29, 2004
+926 DOWNLOADS
+Champion Assault Battle Armor CHP-X |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Assault Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE MAY 10, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+Type/Model: |
+Champion Assault Battle Armor CHP-X |
+Tech: |
+Inner Sphere / 3063 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Assault Battle Armor (1,501 - 2,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+10.8 km/h |
+Armor Type: |
+Standard |
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+The Federated Commonwealth was one of the first Houses to create working battle armor for their infantry.   Unlike the Combine, which had captured clan Elemental suits to study, the FedCom made do with bits and pieces from salvaged suits and several rare, Star League vintage, Nighthawk suits from the Grey Death Legion.   Though the suits were ultimately destroyed, they provided valuable insight, propelling scientists at the NAIS towards completion.   The X Project as it was known, was the NAIS's first Battle Armor project.   It consisted of the unusual Quad SLH-X Sloth, the stealthly INF-X Infiltrator, and the CHP-X Champion, a massive assault suit.   Despite the advances made, technological innovations were still rather crude.   Coupled with the massive size of the AFFC which had to be outfitted with Battle Armor, scientists shelved the Champion suit, in favor of perfecting the other two.   Scientists resumed work on the Champion right before Operations Serpent and Bulldog, but no prototypes were completed until after Victor returned to the Inner Sphere.
+Capabilities:
+The CHP-X Champion is a massive design, rivaling the Combine's Kanazuchi, the Lyran's Juggernaught, and the League's Myrmidon designs.   The Champion, like the later suits, are worn like normal battle armor and not piloted like the Kanazuchi.   This forced engineers to triple the myomer, allowing the trooper inside to move the two ton suit.   Unlike many battle armor suits, the Champion is fitted with two basic manipulators, whose sensitivity has been fine tuned, giving a surprisingly amount of dexterity for a suit this size.   Engineers also modified the contraction/expansion rate, making the Champion more flexible and responsive.   For armament, primary weapons consist of twin recoilless rifles over the shoulders, with a Magshot Gauss Rifle in the right arm for long range sniping.   Like the Puma, the Gauss Rifle slips over the hand, and can be stored in a special mount on the back.   Secondary armament consists of a battery of anti-personnel weapons.   Submachineguns are mounted coaxially with the Recoilless Rifles, with a Laser Rifle mounted in the right arm.   The left arm sports an Automatic Shotgun and Hand-Flamer.   For protection, the Champion has 750 kg of plating, allowing it to survive a hit from a Gauss Rifle.   The only drawback to the Champion is its limited mobility, able to move only as fast as an unarmored infantryman.
+Variants:
+Initial production runs of the Champion found a shortage of Magshot Gauss Rifles, as their production when to other suits, primarily the Infiltrator Mk. II and Staghound.   This lead to a series of modifications to the weapon hardpoint, being fitted with a Light Recoilless Rifle instead. Following the Civil War, the budget for developing new designs was reduced.   To keep the AFFS on the cutting edge of battle armor design, engineers went back to the Champion.   The CHP-X2 removes both Recoilless Rifles for a single medium-grade laser over the right shoulder.   The -X3 makes use of a SRM 5 Rack instead of the twin Recoillless Rifles.   The -X4 Champion removes the recoilless rifles for a heavy mortar with 40 rounds, allowing for some indirect fire support.   The final variant, the -X6, uses a detachable one-shot SRM 6 Rack.
+Type/Model: |
+Champion Assault Battle Armor CHP-X |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Assault Class Humanoid |
+0 |
+550 |
+Motive System: |
+Ground Movement (1 MP) |
+0 |
+0 |
+Armor Type: |
+15 Points Standard |
+0 |
+750 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Basic Manipulator |
+0 |
+0 |
+Right Arm: |
+Basic Manipulator |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Magshot Gauss Rifle |
+RA |
+20 |
+3 |
+175 |
+|
+Medium Recoilless Rifle |
+Body |
+20 |
+2 |
+250 |
+|
+(with High-Explosive Ammo) |
+Body |
+|
+|
+|
+|
+Medium Recoilless Rifle |
+Body |
+20 |
+2 |
+250 |
+|
+(with Anti-Personnel Ammo) |
+Body |
+|
+|
+|
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+1 |
+5 |
+|
+Shotgun, Automatic |
+LA |
+48 |
+0 |
+0 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+1 |
+5 |
+|
+Flamer Pistol |
+LA |
+|
+0 |
+0 |
+|
+Anti-Personnel Weapon Mount |
+RA |
+|
+1 |
+5 |
+|
+Laser Rifle |
+RA |
+|
+0 |
+0 |
+|
+Anti-Personnel Weapon Mount |
+Body |
+|
+1 |
+5 |
+|
+Sub-Machine Gun |
+Body |
+200 |
+0 |
+0 |
+|
+Anti-Personnel Weapon Mount |
+Body |
+|
+1 |
+5 |
+|
+Sub-Machine Gun |
+Body |
+200 |
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+12 |
+2,000 |
+|
+Slots & Mass Left: |
+|
+|
+2 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+729,918 C-Bills, Including Trooper Training Costs of 150,000 C-bills |
+Battle Value: |
+60 (240 for 4) |
+Cost per BV: |
+9,665 (without Trooper Training costs) |
+Weapon Value: |
+87 (Ratio=1.45) |
+BattleForce2: |
+Class: IB,   MP: 1,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 2/2/-,   Overheat: 0 |
+|
+Point Value: 2,   Specials: car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 9/9/9/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2+2D6,   Target Size Modifier: -2 |
+|
+Movement Speed: Half Normal |
+|
+Movement Speed: Half Normal |
+|
+Attribute Modifiers:   STR: +4,   DEX: 0,   RFL: -2 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Queek One-Eye |
+0 |
+10/2/2007 |
+10/2/2007 |
+My only comment is....the guns, the guns! |
+|

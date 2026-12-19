@@ -1,0 +1,213 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8919
+WAYBACK CAPTURE: 20071011152418
+FILE: pages/solaris7/s7_design_battlemech_8919.html
+TITLE: Rakshasa Lord MDG-5C
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8919
+MONDAY, SEPTEMBER 10, 2007
+49 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8919]
+|
+Rakshasa Lord MDG-5C |
+Level: |
+Custom Level 2 / 3058 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+95 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 24, 3058 |
+** FOR LOKI USE ONLY ** |
+|
+|
+MDG-5C Rakshasa Lord
+Chassis: GM Marauder Special MD
+Power Plant: GM 380 XL
+Cruising Speed: 43
+Maximum Speed: 64.5
+Jump Jets: none
+Jump Capacity: none
+Armor: Starshield Special with CASE
+Armament:
+2 ExoStar ER Large Lasers
+2 Martel Model 5 Medium Lasers
+2 Federated LRM 15s
+2 Martell Small Pulse Lasers
+Manufacturer: General Motors
+Primary Factory: Kathil
+Communications System: Dalban Micronics
+Targeting and Tracking System: Sync Tracker (39-42071) with C3 Computer
+Overview:
+The Rakshasa has proven to be an exceptional Mech in its own
+right but Inner Sphere technology just is not up to snuff when trying
+to recreate the Mad Cat (or Timber Wolf as the Clans designate it).
+The recent surge in demand for lance command mechs using the C3
+Master computer systems made GM think about offering a C3 equipped
+Battlemech of their own.
+Choosing the Rakshasa chassis and design was a controversial move
+to say the least. No simple modification would allow the MDG series
+accomadate a C3 Master. The Rakshasa tested the limits of the NAIS
+team and they barely fit all the components for the original design
+on the chassis. Believing a command mech of this magnitude needed
+weight behind it, and because they needed the extra weight, they
+beefed up the chassis to support 95 tons worth of equipment making it
+one of the heavier Battlemechs on the battlefield.
+Capabilities:
+The MDG-5C Rakshasa Lord differs very little in appearance from
+its smaller cousin. It still maintains the same weapon profile but
+with a more powerful long range punch and slightly better heat
+dissapation capabilities. It is the C3 Master Computer that sets it
+apart from the smaller MDG-1A. The increased mass does reduce its
+maximum speed to just over 65 kph but for its size this is still
+exceptional. Lets look at each category individually.
+ARMAMENT: The Rakshasa Lord actually mounts the same weaponry
+loadout on both arms that the original Rakshasa still uses. The
+paired Extended Range Large Lasers give impressive damage at great
+range with no worry about ammunition yet are still effective up
+close. The sidecar medium lasers further improve firepower in close
+infighting. Although not having hands, the lasers are well protected
+in the forearm sleeves to enable hand to hand fighting without undue
+risk to the sensitive electronics.
+The primary long range punch comes from the upgraded Federated
+LRM-15 launchers mated to the Artemis IV fire control system. The
+Artemis system gives much tighter missile groupings to the LRM
+missiles making each salvo that hits the intended target much more
+damaging. The Rakshasa Lord, due to the C3 Master, has all 480
+missiles stored in the right torso but the ammo bays are equipped
+with Cellular Ammunition Storage Equipment.
+Although the original MDG-1A has a single medium pulse laser in
+the left torso, the redesign to create the Rakshasa Lord incorporates
+dual small pulse lasers in the center torso. The vacant space for the
+medium pulse laser now holds sensor and transceiver equipment for the
+C3 computer. Standard configuration has both small pulse lasers
+facing forward but the directional configuration is actually
+relatively easy to modify due to the turret like mounting beneath the
+main body assemblage. These small pulse lasers provide some infantry
+suppression ability to the MDG-5C.
+PROTECTION: The MDG-1A Rakshasa has eleven and a half tons of
+ferrofibrous armor. Additional space was needed for the C3 Master and
+since no space was left, it meant ferrofibrous armor was out. Better
+protection was definitely required not only to make up for the less
+protective standard armor plate but as a command mech heavier armor
+was a given. After much deliberation, seventeen tons of armor were
+used to blanket the Rakshasa Lord.
+All areas of the MDG-5C are covered in the maximum armor coverage
+they can support with the exception of the legs and interestingly,
+the head. While switching out from ferrofibrous to standard armor
+plate and installing the new Command/Communication/Control interfaces
+in the cockpit, engineers discovered the standard cockpit armor level
+used on most heavy mechs created unacceptable stress problems.
+Although not fully correcting the situation, they were able to use
+larger armorplast window ports to reduce the amount of heavier armor
+plate needed around the cockpit. This has the added benefit of
+providing the pilot with significantly more area to visually check
+the battlefield but decreases the cockpit armor by approximately
+11%.
+SPEED: The excellent 380 GM is used in the Rakshasa Lord. This
+engine is very near in size to the 375 GM and caused little to no
+problem during the project. The much heavier Rakshasa Lord is fast
+for its size with a maximum speed of 65 kph. Though not as nimble as
+the Rakshasa, the Lord can keep up with most heavy class designs and
+even outmanuever the majority of assault class on the ground.
+HEAT: The Rakshasa Lord, like the Rakshasa, needs to be
+carefully monitored in battle with its weapon usage. Removal of the
+ferro fibrous armor did provide room for one additional heatsink but
+firing all the weapons, or Alpha Striking, is not recommended and
+will cause dangerous heat buildup. Wise pilots will use volley fire
+to maximize the firepower of the MDG-5C. Both ER Large and both LRM
+launchers can be fired continuously from a stationary barrage
+position for over half a minute before heat levels create targeting
+problems. Laying off one launcher every other firing sequence
+eliminates heat buildup and preserves ammo and extends fire support
+duration. In assault situations, the Rakshasa Lord can fire all arm
+weaponry while maintaining maximum speed with negligible heat
+buildup. The increased speed, formidable size and good firepower make
+this advance very intimidating to opponents.
+The MDG-5C has formidable long range firepower, excellent armor
+protection and impressive heat venting ability. Along with all of
+this, the C3 Master enables the Rakshasa Lord to direct his vassals
+and have unprecedented accuracy. Standard doctrine has the MDG-5C
+support its lancemates from afar while they close with the enemy. It
+is commonly placed in lances with a modified Rakshasa, the MDG-2C,
+which replaces the medium pulse laser with a C3 slave and adds
+another ton of ferrofibrous armor. Together, they can provide steady
+fire support for the remaining two lancemates.
+Deployment:
+Currently, the Rakshasa Lord is being sent to units being
+converted to C3 dependent. It has taken some time for production to
+get up to speed but all the kinks appear to be worked out. Special
+care is being taken to provide a Lord for previous pilots of the
+MDG-1A or variants that are officers or recently promoted. They are
+felt to have the least problems assimilating to C3 usage since they
+are already acclimated to the Mechs' capabilities.
+Battle History:
+New to the field, no specific history is known at this time.
+Known Variants:
+Still new in the field, designers have no standard variants
+except of modifications to the "turret" direction for the small pulse
+lasers in the center torso.
+MDG-5C Rakshasa Lord
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: - EndoSteel 5
+Engine: 380 XL 20.5
+Walking MP: 4
+Running MP: 6
+Jumping MP: 0
+Heat Sinks: 16(32) - Double 6
+Gyro: 4
+Cockpit: 3
+Armor Factor: 272 17
+Internal Armor
+Structure Value
+Head 3 8
+Center Torso 30 45
+Center Torso(rear) 15
+R/L Torso 20 30
+R/L Torso(rear) 10
+R/L Arm 16 32
+R/L Leg 20 30
+Weapons and Ammo Location Critical Tonnage
+ER Large Laser LA 2 5
+Medium Laser LA 1 1
+C3 Computer LT 5 5
+LRM 15 LT 3 7
+Artemis IV LT 1 1
+LRM 15 RT 3 7
+LRM 15 Ammo - Artemis IV RT 4 4
+Artemis IV RT 1 1
+CASE RT 1 0.5
+ER Large Laser RA 2 5
+Medium Laser RA 1 1
+Small Pulse Laser CT 1 1
+Small Pulse Laser CT 1 1
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/12/2007 |
+|
+A nice bigger Rakshasa and a good command version.
+The only real problem I have is in the concentration of the ammo in one location. I would rather split it between both torsos.
+An interesting job. |
+Toodles |
+0 |
+9/10/2007 |
+|
+this resembles a bigger rakshasa that solves most of its porblems. unfortunatley due to the XL its quite expensive. other than that i really view this as a rich mans rakshasa. other than that very decent i would be complaining about that XL if it were a Melee fighter but who am i to say change it now to anyone?
+nice job. |
+|

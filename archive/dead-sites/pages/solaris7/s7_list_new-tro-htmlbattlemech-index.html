@@ -1,0 +1,335 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+	<title>
+		BattleMech Technical Readout Search Form
+	</title>
+	<meta name="description" content="Solaris7, The Gaming World: Information for Classic Battletech Communities" />
+	<meta name="keywords" content="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,
+	clan,clans,federation,commonwealth,suns,lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,
+	draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,periphery,inner,sphere,merc,mercs,
+	mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+	solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,
+	myomer,castle,brian,first,lord,exodus,civil,succession,general,aleksandr,terra,
+	precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,hanse,victor,tukayyid,sun,tzu,
+	warlord,wardens,crusaders,dragoons,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game," />
+	<meta name="author" content="George 'Skyhigh' Blouin" />
+
+	<script src="http://code.jquery.com/jquery-1.8.3.min.js" type="text/javascript"></script>
+	<script src="http://code.jquery.com/ui/1.8.24/jquery-ui.min.js" type="text/javascript"></script>
+	<script src="/includes/jquery/jquery.bgiframe.pack.js" type="text/javascript"></script>
+	<script src="/includes/jquery/jquery.tooltip.pack.js" type="text/javascript"></script>
+	<script src="/includes/jquery/jquery.idTabs.pack.js" type="text/javascript"></script>
+	<!--<script src="/includes/jquery/jquery.corner.js" type="text/javascript"></script>-->
+	<script src="/includes/jquery/jquery-calendar.pack.js" type="text/javascript"></script>
+	<script src="/includes/jquery/jquery.wresize.js" type="text/javascript"></script>
+	<!--<script src="/includes/jquery/ui.core.js" type="text/javascript"></script>
+	<script src="/includes/jquery/ui.tabs.js" type="text/javascript"></script>-->
+	<script src="/includes/jquery/jquery.fancybox-1.3.4.pack.js" type="text/javascript"></script>
+
+	<script type="text/javascript" src="/includes/js/sidebar.js"></script>
+	<script type="text/javascript" src="/Includes/js/Solaris7.js"></script>
+	<script type="text/javascript" src="/Includes/Menu/milonic_src.js"></script>
+	<script type="text/javascript" src="/Includes/Menu/mmenudom.js"></script>
+	<script type="text/javascript" src="/Includes/Menu/menu_data.js"></script>
+	<!--[if lt IE 7.]>
+	<script defer type="text/javascript" src="/Includes/JS/pngfix.js"></script>
+	<![endif]-->
+
+	<link href="/Includes/css/Solaris7.css" type="text/css" rel="stylesheet" />
+	<link href="/Includes/css/jquery-calendar.css" type="text/css" rel="stylesheet" />
+	<link href="http://code.jquery.com/ui/1.8.24/themes/black-tie/jquery-ui.css" type="text/css" rel="stylesheet" />
+	<link href="/Includes/css/solaris7-ui-theme.css" type="text/css" rel="stylesheet" />
+	<link href="/includes/css/jquery.fancybox-1.2.6.css" type="text/css" rel="Stylesheet" />
+	<script type="text/javascript">
+		var _gaq = _gaq || [];
+		_gaq.push(['_setAccount', 'UA-50063-2']);
+		_gaq.push(['_trackPageview']);
+
+		(function () {
+			var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+			ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+			var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+		})();
+	</script>
+</head>
+
+<body onload="drawMenus(); urchinTracker('/BattleMech_Technical_Readout_Search_Form.asp');">
+
+<table border="0" cellpadding="0" cellspacing="0" width="990" style="margin: 5px 0 0 0;">
+	<thead id="Site">
+	<tr>
+		<td valign="top">
+			<div class="Left">
+				<form method="post" action="/Search.asp" id="form1" name="form1">
+				<input type="text" id="EngineString" name="SearchString" value="" /><br />
+				<input type="submit" id="EngineBtn" value="Site Search" class="Button" name="EngineBtn" />
+				</form>
+			</div>
+		</td>
+		<td valign="top" width="840">
+			<div style="z-index:10; position:absolute; left:910px;">
+				<form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+				<input type="hidden" name="cmd" value="_s-xclick" />
+				<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but11.gif" name="submit" alt="Make payments with PayPal - it's fast, free and secure!" />
+				<input type="hidden" name="encrypted" value="-----BEGIN PKCS7-----MIIHFgYJKoZIhvcNAQcEoIIHBzCCBwMCAQExggEwMIIBLAIBADCBlDCBjjELMAkGA1UEBhMCVVMxCzAJBgNVBAgTAkNBMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtQYXlQYWwgSW5jLjETMBEGA1UECxQKbGl2ZV9jZXJ0czERMA8GA1UEAxQIbGl2ZV9hcGkxHDAaBgkqhkiG9w0BCQEWDXJlQHBheXBhbC5jb20CAQAwDQYJKoZIhvcNAQEBBQAEgYCIpqjH3PpRJOd+5Ay71teLKg5xo5yjRJhLwG3RVYAqnG6GdjVn8yLOxaYtsetncy1t9g+8vaEZT+V7WUayYhTbniSwX4hf9MBqtByMFZ3QDCeHhJaUfUoa2Oh0QyocxOENxWZdUxDBU8/+nzitvDw64GYYAM2HKHZ1v85FcHpG6DELMAkGBSsOAwIaBQAwgZMGCSqGSIb3DQEHATAUBggqhkiG9w0DBwQIBOryL2D32gCAcBZOvxlt1JiT9aPmJrNoJkRFLOuXyeg/FNgkqLNk/YFryd3XyHiQD8KLoVoYtOqdJxdMF7+cxfZFgGyaGixBh4VWMA6VCCi/2TROEhidkSpYKZehwRqtpbEC+SE4UNc8HtGhl9PaDOde8v/pGxnQalegggOHMIIDgzCCAuygAwIBAgIBADANBgkqhkiG9w0BAQUFADCBjjELMAkGA1UEBhMCVVMxCzAJBgNVBAgTAkNBMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtQYXlQYWwgSW5jLjETMBEGA1UECxQKbGl2ZV9jZXJ0czERMA8GA1UEAxQIbGl2ZV9hcGkxHDAaBgkqhkiG9w0BCQEWDXJlQHBheXBhbC5jb20wHhcNMDQwMjEzMTAxMzE1WhcNMzUwMjEzMTAxMzE1WjCBjjELMAkGA1UEBhMCVVMxCzAJBgNVBAgTAkNBMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtQYXlQYWwgSW5jLjETMBEGA1UECxQKbGl2ZV9jZXJ0czERMA8GA1UEAxQIbGl2ZV9hcGkxHDAaBgkqhkiG9w0BCQEWDXJlQHBheXBhbC5jb20wgZ8wDQYJKoZIhvcNAQEBBQADgY0AMIGJAoGBAMFHTt38RMxLXJyO2SmS+Ndl72T7oKJ4u4uw+6awntALWh03PewmIJuzbALScsTS4sZoS1fKciBGoh11gIfHzylvkdNe/hJl66/RGqrj5rFb08sAABNTzDTiqqNpJeBsYs/c2aiGozptX2RlnBktH+SUNpAajW724Nv2Wvhif6sFAgMBAAGjge4wgeswHQYDVR0OBBYEFJaffLvGbxe9WT9S1wob7BDWZJRrMIG7BgNVHSMEgbMwgbCAFJaffLvGbxe9WT9S1wob7BDWZJRroYGUpIGRMIGOMQswCQYDVQQGEwJVUzELMAkGA1UECBMCQ0ExFjAUBgNVBAcTDU1vdW50YWluIFZpZXcxFDASBgNVBAoTC1BheVBhbCBJbmMuMRMwEQYDVQQLFApsaXZlX2NlcnRzMREwDwYDVQQDFAhsaXZlX2FwaTEcMBoGCSqGSIb3DQEJARYNcmVAcGF5cGFsLmNvbYIBADAMBgNVHRMEBTADAQH/MA0GCSqGSIb3DQEBBQUAA4GBAIFfOlaagFrl71+jq6OKidbWFSE+Q4FqROvdgIONth+8kSK//Y/4ihuE4Ymvzn5ceE3S/iBSQQMjyvb+s2TWbQYDwcp129OPIbD9epdr4tJOUNiSojw7BHwYRiPh58S1xGlFgHFXwrEBb3dgNbMUa+u4qectsMAXpVHnD9wIyfmHMYIBmjCCAZYCAQEwgZQwgY4xCzAJBgNVBAYTAlVTMQswCQYDVQQIEwJDQTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEUMBIGA1UEChMLUGF5UGFsIEluYy4xEzARBgNVBAsUCmxpdmVfY2VydHMxETAPBgNVBAMUCGxpdmVfYXBpMRwwGgYJKoZIhvcNAQkBFg1yZUBwYXlwYWwuY29tAgEAMAkGBSsOAwIaBQCgXTAYBgkqhkiG9w0BCQMxCwYJKoZIhvcNAQcBMBwGCSqGSIb3DQEJBTEPFw0wNjAxMTgwNDM0NDZaMCMGCSqGSIb3DQEJBDEWBBQ0fo3k5L9hzUJ5vyto4eY1r5t5GDANBgkqhkiG9w0BAQEFAASBgMB2TqWe/kMwB7rnMSf87j0fpprjaAVChKniVA1LWFcObuhEPY4siqvnPcHYHH6woz5SXaq1GHOWo4KxSTYJD74km78qq7YEi50INKXXQ7nW/ICYjDo3nWlAvm5qZZoJBGEw/lkKsITFE+wWCJgg6o61VsIMqC92bsL2hHjfK4hz-----END PKCS7-----
+				" />
+				<a href="/Donations.asp"><img src="/images/icons/16/help.png" height="16" width="16" alt="Donate" title="Why Donate to Solaris7" border="0" /></a>
+				</form>
+			</div>
+			<a href="/"><img src="/images/website/HeaderLeft1.gif" width="145" height="100" border="0" alt="" />
+			<img src="/images/website/HeaderCenter2.jpg" width="480" height="100" border="0" alt="" />
+			<img src="/images/website/HeaderRight1.gif" width="145" height="100" border="0" alt="" /></a>
+			<div>
+				<ul id="Nav">
+					<li><a href="/NewAdditions.asp">Additions</a></li>
+					<li><a href="/Boards/">Comms</a></li>
+					<li><a href="/Armory/">Armories</a></li>
+					<li><a href="/TRO/HTMLBattleMech/">TROs</a></li>
+					<li><a href="/Fiction/">Fiction</a></li>
+					<li><a href="/Planets/">Planetary</a></li>
+					<li><a href="/Links/">Websites</a></li>
+					<li><a href="/Gallery/">Gallery</a></li>
+					<li><a href="/Files/Downloads/">Downloads</a></li>
+					<li><a href="/Members/">Members</a></li>
+				</ul>
+			</div>
+		</td>
+	</tr>
+	</thead>
+	<tbody>
+  <tr>
+    <td align="center" valign="top" width="150">
+    <img border="0" src="/images/website/Nav-Top.gif" width="150" height="25" alt="" /><br />
+    <img src="/images/website/Nav-Members.gif" id="Members" name="Members" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Members1', 'Members', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Communications.gif" id="Comm" name="Comm" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Communications4', 'Comm', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Armory.gif" id="Armory" name="Armory" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Armory5', 'Armory', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-TechReadout.gif" id="TRO" name="TRO" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Technical Readouts32', 'TRO', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Fiction.gif" id="Fiction" name="Fiction" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Fiction33', 'Fiction', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Planet.gif" id="Planet" name="Planet" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Planetary Database34', 'Planet', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Links.gif" id="Link" name="Link" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Website Links35', 'Link', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Gallery.gif" id="Image" name="Image" border="0" height="25" width="150" alt=""
+	    onmouseover="popup('Image Gallery36', 'Image', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Downloads.gif" id="Download" name="Download" border="0" height="25" width="150" alt=""
+	    onmouseover="popup('Downloads37', 'Download', -20, 150);" onmouseout="popdown();" /><br />
+	<a href="/NewAdditions.asp"><img src="/images/website/Nav-NewAdditions.gif" border="0" height="25" width="150" alt="" /></a><br />
+	<!--<img src="/images/website/Nav-Ladder.gif" id="Ladder" name="Ladder" border="0" height="25" width="150" alt=""
+		onmouseover="popup('MegaMek Ladder40', 'Ladder', -20, 150);" onmouseout="popdown();" /><br />-->
+    <!--
+    <script>
+    
+    </script>
+    
+	<noscript>
+	
+	</noscript>
+	-->
+
+    <img border="0" src="/images/website/Nav-Bottom.gif" width="150" height="25" alt="" />
+    <div class="CurUsers">	<b><a href="/Members/MemberProfile.asp?ID=4422">Mediocrates</a></b> @ 03:24:35</div>
+    <a href="http://www.classicbattletech.com/" target="_new"><img src="/Images/Sites/CBT.gif" border="0" alt="" /></a>
+	<br /><br />
+    <a href="http://www.battlecorps.com/" target="_new"><img src="/Images/Sites/Battlecorps.gif" border="0" alt="" /></a>
+    <br /><br />
+    <a href="http://www.catalystgamelabs.com/" target="_new"><img src="/Images/Sites/catalyst_logo.png" border="0" alt="" /></a>
+    <br /><br />
+    </td>
+    <td valign="top" align="left" width="840">
+    <div>
+		<div class="RightFloat"></div>
+		<div class="RightFloat">
+			
+		</div>
+		<div class="LeftFloat">
+			<a href="/Printable.asp?Page=/TRO/HTMLBattleMech/index.asp&amp;QS="><img src="/Boards/images/icon_print.gif" width="16" height="17" border="0" alt="" /></a>
+		</div>
+		<div class="LeftFloat" style="margin-left: 10px;">
+			<a class="Chat" href="http://widget.mibbit.com/?settings=af659df681a97151db2ddc7b015cf83b&server=irc.Mibbit.Net&channel=%23Solaris7" target="_blank">Chat Now!</a>
+		</div>
+    </div>
+    <a name="TopOfPage"></a><br />
+    <img src="/images/website/trans.gif" width="840" height="1" border="0" alt="" />
+<h1>BattleMech Technical Readout Search Form</h1>
+
+<h4>Use any combination of the following fields to search for the items that you are looking for. To retrieve the entire list select <strong>Search</strong> without entering any data.</h4>
+
+<script type="text/javascript">$(document).ready(function(){setupSearchForm();});</script>
+<div id="Search">
+	<div id="SearchBtn" style="display: block;"><a href="#" onclick="return false;">Search Form</a></div>
+	<div id="SearchFrm" style="display: block;">
+		<form method="post" action="/TRO/HTMLBattleMech/index.asp">
+			<input type="hidden" name="Action" value="Search" />
+			<div class="LeftFloat">
+				<div class="PadMe">
+					<div class="Label" title="Any part of the Name or Version of the BattleMech">Name or Version</div>
+					<div><input type="text" name="Name" value="" size="20" class="Text" /></div>
+				</div>
+				<div class="PadMe">
+					<div class="Label" title="Any part of the Designers name">Designer</div>
+					<div><input type="text" name="Designer" value="" size="20" class="Text" /></div>
+				</div>
+			</div>
+			<div class="LeftFloat">
+			   <div class="PadMe">
+					<div class="Label"
+						title="Select if the Name you entered should be found in the whole name, the beginning of the name, or the end of the name">Search Type</div>
+					<div>
+						<input type="radio" name="NameType" value="Contains"  /> Contains&nbsp;<br /><input type="radio" name="NameType" value="StartsWith"  /> Starts With&nbsp;<br /><input type="radio" name="NameType" value="EndsWith"  /> Ends With&nbsp;<br />
+					</div>
+				</div>
+			</div>
+			<div class="LeftFloat">
+				<div class="Left PadMe">
+					<div class="Label">Chassis</div>
+					<div><select name="Chassis" size="1">
+							<option value="">All</option>
+							<option value="Biped" >Biped</option><option value="Quad" >Quad</option><option value="LAM" >LAM</option>
+						 </select></div>
+				</div>
+				<div class="Left PadMe">
+					<div class="Label">Tags</div>
+					<div><input type="text" name="Tag" value="" size="12" class="Text" /></div>
+				</div>
+				<br clear="all" />
+				<div class="PadMe">
+					<div class="Label" title="Attempts to find your entry in the HTML or Text of the unit">Weapon or Equipment</div>
+					<div><input type="text" name="Weapon" value="" size="25" class="Text" /></div>
+				</div>
+			</div>
+			<div class="LeftFloat">
+				<div class="PadMe">
+					<div class="Label" title="Please enter the lowest and highest tonnage you would like to see">Tonnage</div>
+					<div><select id="fromTonnage" name="fromTonnage" size="1" onchange="formDropDownReset('fromTonnage', 'toTonnage');">
+							<option value="">All</option>
+							<option value="10" >10</option><option value="15" >15</option><option value="20" >20</option><option value="25" >25</option><option value="30" >30</option><option value="35" >35</option><option value="40" >40</option><option value="45" >45</option><option value="50" >50</option><option value="55" >55</option><option value="60" >60</option><option value="65" >65</option><option value="70" >70</option><option value="75" >75</option><option value="80" >80</option><option value="85" >85</option><option value="90" >90</option><option value="95" >95</option><option value="100" >100</option>
+						</select></div>
+					<div class="Label PadMe">To</div>
+					<div><select id="toTonnage" name="toTonnage" size="1">
+							<option value="">All</option>
+							<option value="10" >10</option><option value="15" >15</option><option value="20" >20</option><option value="25" >25</option><option value="30" >30</option><option value="35" >35</option><option value="40" >40</option><option value="45" >45</option><option value="50" >50</option><option value="55" >55</option><option value="60" >60</option><option value="65" >65</option><option value="70" >70</option><option value="75" >75</option><option value="80" >80</option><option value="85" >85</option><option value="90" >90</option><option value="95" >95</option><option value="100" >100</option>
+						</select></div>
+				</div>
+			</div>
+			<div class="LeftFloat">
+				<div class="PadMe">
+					<div class="Label" title="Please enter the earliest and lastest year you would like to see">Year</div>
+					<div><select id="fromYear" name="fromYear" size="1" onchange="formDropDownReset('fromYear', 'toYear');">
+							<option value="">All</option>
+							<option value="2750" >2750</option><option value="3025" >3025</option><option value="3026" >3026</option><option value="3039" >3039</option><option value="3050" >3050</option><option value="3055" >3055</option><option value="3057" >3057</option><option value="3058" >3058</option><option value="3060" >3060</option><option value="3067" >3067</option><option value="3075" >3075</option><option value="3076" >3076</option><option value="3085" >3085</option>
+						</select></div>
+					<div class="Label PadMe">To</div>
+					<div><select id="toYear" name="toYear" size="1">
+							<option value="">All</option>
+							<option value="2750" >2750</option><option value="3025" >3025</option><option value="3026" >3026</option><option value="3039" >3039</option><option value="3050" >3050</option><option value="3055" >3055</option><option value="3057" >3057</option><option value="3058" >3058</option><option value="3060" >3060</option><option value="3067" >3067</option><option value="3075" >3075</option><option value="3076" >3076</option><option value="3085" >3085</option>
+						</select></div>
+				</div>
+			</div>
+			<div class="LeftFloat">
+				<div class="PadMe">
+					<div class="Label" title="Please select the lowest and highest ratings you would like to see">Rating</div>
+					<div><select id="fromRating" name="fromRating" size="1" onchange="formDropDownReset('fromRating', 'toRating');">
+							<option value="">All</option>
+							<option value="0" >0</option><option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option>
+						</select></div>
+					<div class="Label PadMe">To</div>
+					<div><select id="toRating" name="toRating" size="1">
+							<option value="">All</option>
+							<option value="0" >0</option><option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option>
+						</select></div>
+				</div>
+			</div>
+			<div class="LeftFloat">
+				<div class="PadMe">
+					<div class="Label">Posted</div>
+					<div>
+<input type="text" name="fromDateCreated" id="fromDateCreated" value="" size="10" class="Text" onchange="formDropDownReset('fromDateCreated', 'toDateCreated');"  />
+<script type="text/javascript">$("#fromDateCreated").calendar({autoPopUp: 'both', buttonImage: '/includes/calendar/cal.gif', buttonImageOnly: true, buttonText: 'Calendar', dateFormat: 'MDY/'});</script>
+</div>
+					<div class="Label PadMe">To</div>
+					<div>
+<input type="text" name="toDateCreated" id="toDateCreated" value="" size="10" class="Text"  />
+<script type="text/javascript">$("#toDateCreated").calendar({autoPopUp: 'both', buttonImage: '/includes/calendar/cal.gif', buttonImageOnly: true, buttonText: 'Calendar', dateFormat: 'MDY/'});</script>
+</div>
+				</div>
+			</div>
+			<div class="LeftFloat">
+				<div class="PadMe">
+					<div class="Label">Technology</div>
+					<div><input type="checkbox" name="Technology" value="4"  />Inner Sphere<br /><input type="checkbox" name="Technology" value="5"  />Clan<br /><input type="checkbox" name="Technology" value="6"  />Mixed<br /></div>
+				</div>
+			</div>
+			<br clear="all" />
+			<div class="LeftFloat">
+				<div class="PadMe">
+					<div class="Label">Rules Level</div>
+					<div><input type="checkbox" name="RulesLevel" value="169"  />Introductory<br /><input type="checkbox" name="RulesLevel" value="170"  />Tournament Legal<br /><input type="checkbox" name="RulesLevel" value="171"  />Advanced Rules<br /><input type="checkbox" name="RulesLevel" value="172"  />Experimental Tech<br /><input type="checkbox" name="RulesLevel" value="173"  />Era Specific<br /></div>
+				</div>
+			</div>
+			<div class="LeftFloat">
+				<div class="PadMe">
+					<div class="Label">Era</div>
+					<div><input type="checkbox" name="Era" value="174"  />Age of War/Star League<br /><input type="checkbox" name="Era" value="175"  />Succession Wars<br /><input type="checkbox" name="Era" value="176"  />Clan Invasion<br /><input type="checkbox" name="Era" value="177"  />Dark Ages<br /><input type="checkbox" name="Era" value="178"  />All Eras (non-canon)<br /></div>
+				</div>
+			</div>
+			<!--
+			<div class="LeftFloat">
+				<div class="PadMe">
+					<div class="Label">Level</div>
+					<div><input type="checkbox" name="TechnologyLevel" value="1"  />1<br /><input type="checkbox" name="TechnologyLevel" value="2"  />2<br /><input type="checkbox" name="TechnologyLevel" value="3"  />3<br /></div>
+				</div>
+			</div>
+			-->
+			<div class="LeftFloat">
+				<div class="PadMe">
+					<div class="Label" title="How many reviews would you like to see">Reviews</div>
+					<div><select name="Reviews" size="1">
+							<option value="">All</option>
+							<option value="= 0" >No Reviews</option><option value="&gt; 0" >Has Reviews</option><option value="&lt; 5" >Less then 5</option>
+						</select></div>
+				</div>
+			</div>
+			<div class="LeftFloat">
+				<div class="PadMe">
+					<br />
+					<div style="text-align: right"><input type="submit" value="Search" class="Button" /></div>
+				</div>
+			</div>
+		</form>
+		<br clear="all" />
+	</div>
+</div>
+<br clear="all" />
+		<br />
+    </td>
+  </tr>
+  </tbody>
+  <tfoot>
+  <tr>
+    <td align="center"><a href="#TopOfPage"><img src="/Boards/images/icon_go_up.gif" border="0" alt="" /></a></td>
+    <td><span class="Copyright">Copyright &copy; 2015 Solaris7 Industries.&nbsp; All Rights Reserved</span></td>
+  </tr>
+  <tr>
+    <td colspan="2">
+    <br /><span class="Copyright">WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video 
+    and/or any proprietary material used in connection with the game <b><i>Classic BattleTech</i></b>. WizKids, LLC has granted permission to 
+    Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but 
+    does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever.</span></td>
+  </tr>
+  </tfoot>
+</table>
+<a href="http://www.milonic.com" class="Milonic">http://www.milonic.com</a>
+<script src="http://www.google-analytics.com/urchin.js" type="text/javascript"></script>
+<script type="text/javascript">
+_uacct = "UA-50063-2";
+//urchinTracker();
+</script>
+</body>
+</html>

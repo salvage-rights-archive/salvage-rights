@@ -1,0 +1,418 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6461
+WAYBACK CAPTURE: 20071013225037
+FILE: pages/solaris7/s7_design_battlemech_6461.html
+TITLE: Mastiff MTF-3F
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #6461
+TUESDAY, JUNE 20, 2006
+286 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6461]
+|
+Mastiff MTF-3F |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Gauntlet |
+Armory: |
+SLDF Desgin and Drafting Board |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Star League |
+Star League |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MARCH 5, 2750 |
+** FOR MI2 USE ONLY ** |
+|
+|
+BattleMech
+Technical Readout
+Type/Model: |
+Mastiff
+MTF-3F |
+Tech: |
+Inner Sphere 2750  |
+Configuration: |
+Biped BattleMech |
+Rules: |
+Level 2 Custom
+Design |
+Mass: |
+55 tons |
+Chassis: |
+Earthwerks MTF Endo Steel
+|
+Power Plant: |
+275 Core Tek Fusion
+|
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets |
+5 Rawlings 55 Standard
+Jump Jets |
+Jump
+Capacity: |
+150 meters |
+Armor Type: |
+Krupp 155 Standard
+|
+Armament: |
+|
+1
+Imperator Ultra AC/5
+1 Irian Weapon Works Class 4 SRM 4 w/Artemis IV
+1 Blankenburg Technologies Medium Laser |
+|
+Manufacturer: |
+Earthwerks Ltd.
+|
+Location: |
+Terra
+|
+Communications System: |
+Exeter Longscan 200
+|
+Targeting & Tracking
+System: |
+Garret T12A
+|
+Overview:
+Developed for use by the Royal regiments of the SLDF
+by
+Earthwerks Ltd. of Terra, in the Terran Hegemony, the Mastiff
+battlemech has a long history with the Star League. Built to operate in
+any environment, and fill many different roles, the Mastiff was built
+using advanced structural materials and cutting edge weapons
+technology. At the time of it's production it was a well respected mech
+that became an oft requested mech for many regiments.
+One of the most interesting facts surrounding the Mastiff,
+was that it was the specific target of an almost
+perfectly executed industrial espionage operation by Kallon
+Industries. Suffering from a lack of funding, Kallon had gotten word
+that Earthwerks was developing a multi-role mech for the SLDF. Lacking
+a design that they felt would garner a contract from the SLDF
+Quartermaster's Command, Kallon Industries set out to acquire the
+design specifications of the Earthwerks mech design.
+On 31 May, 2637, just as Earthwerks was about to begin physical
+construction on the prototype Mastiff, Kallon Industries bank-rolled
+industrial spies penetrated the Earthwerks technical mainframe and
+downloaded the design schematics and component list for the Mastiff
+battlemech. Utilizing the relatively new hyper pulse generators, the
+spies sent the information packet to the Kallon Industries facility on
+Thermopolis, where production of the Mastiff was begun immediately.
+This new mech was marketed to the SLDF Quartermaster's Command at
+almost the same time as the Mastiff. There were a few glaring
+discrepancies however, between the two mechs. Most notably was the
+price. The Kallon Industries mech was nearly 500 thousand SL-bills less
+expensive than the Earthwerks' Mastiff. It was soon apparent why.
+Attempting to be as unobtrusive as possible, the Kallon hackers on site
+at the Earthwerks facility knew that speed was a key factor in
+performing their mission without notice.  As such, they were
+unaware that they stole a completed prototype file that was developed
+for low-cost, high-efficiency, utilizing "simple" technologies. The
+production model of the Mastiff was developed using advanced weapon
+systems, and cutting-edge structural technologies.
+The Kallon Industries designated Wolverine
+WVR-6R was the wrong
+mech. Embarrassed and financially hurting, Kallon Industries
+offered the first
+production run of their stolen design to the SLDF at a significantly
+discounted price. Later combat actions in the Martial Olympiads proved
+the value of the Wolverine, and the mech was purchased on a grand scale
+and distributed among the regular army regiments of the SLDF. The
+more advanced Mastiff mechs were distributed among the Royal regiments.
+|
+Capabilities:
+Most notable of the Mastiff's design features is the endo steel
+internal structure. Considered state-of-the-art at the time of it's
+first construction, the chassis weighs in at only 3.0 tons, allowing
+the mech to carry a significant weapons payload.
+The Core Tek 275 fusion engine, produced on Terra by Blankenburg
+Technologies provides the mech with a respectable land speed of 54.0
+km/h, and a running speed of 86.4 km/h. Combined with the torso mounted
+Rawlings 55 jump jets, the Mastiff is quite mobile for a mech of it's
+size. Wrapped in 10.5 tons of Krupp 155 armor, the Mastiff carries 90%
+of the
+maximum armor load for a mech of it's weight class. What makes the mech
+so durable on the field however is not the armor coverage, though that
+helps, but the Cellular Ammunition Storage Equipment. The CASE provides
+a level of protection to the mech and pilot that most machines of the
+age do not share.
+To keep the Mastiff in close contact with the rest of its regiment,
+Earthwerks equipped the mech with the Exeter Longscan 200
+communications suite. Also from Krupp Armaments is the reliable and
+trusted Garret T12A target and tracking system, known for it's accuracy.
+Providing the Mastiff with it's firepower is an Imperator Ultra AC/5
+autocannon. Carrying two tons of CASE protected ammunition allows the
+Mastiff to perform for long periods of time without resupply. For close
+range combat the Mastiff carries a Blankenburg Technologies medium
+laser and an Irian Weapon Works Class 4 SRM 4, carrying a ton of CASE
+protected ammunition, and made more accurate by the advanced Artemis IV
+fire control system.
+|
+Battle History:
+First seeing combat in the Martial Olympiad of 2640, the superior
+performance of the Mastiff immediately ingratiated the mech with the
+command structure of the SLDF. Over the course of it's history with the
+SLDF the mech was involved in almost every combat action that the Royal
+regiments fought, up to and including the Terran Hegemony Campaign
+through to the Exodus of Kerensky.
+|
+Variants:
+The WVR-6R Wolverine is the only known variant of the Mastiff
+battlemech. More successful than the Mastiff due to it's "simple"
+technology components, the Wolverine has lasted through the ages. Since
+the fall of the Star League, and the Succession Wars, the
+durable
+and reliable Wolverine has spawned several variants, and it has
+become a favored mech of nearly all the militaries of the Inner Sphere.
+The irony of the success of a stolen
+design over that of it's predecessor is not subtle.
+|
+Notable 'Mechs & Warriors:
+Sgt.
+Harald Brocken:
+The most decorated of all mechwarriors who piloted a Mastiff if the
+first seven Martial Olympiads, Sgt. Brocken was a quiet man of German
+decent. He fought hard for the SLDF, and was a trusted lance commander.
+He possessed an excellent tactical mind and served the SLDF with
+distinction. He died at the age of 117, of
+natural causes.
+|
+Deployment:
+Deployed among all the Royal regiments of the SLDF,
+the
+Mastiff was regarded as an excellent medium battlmech, and one of the
+most commonly requested mechs among commanders of medium battalions.
+Some Mastiffs went with General Kerensky during the Exodus. No known
+Mastiffs have been found in any Brian Caches since the return of the
+Clans.
+|
+Type/Model: |
+Mastiff MTF-3F |
+Mass: |
+55 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+91 pts Endo Steel |
+14 |
+3.00 |
+(Endo
+Steel Loc: 1 HD, 3 LA, 2 RA, 2 LT, 2 RT, 2 LL, 2 RL) |
+Engine: |
+275 |
+6 |
+15.50 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+5 |
+|
+|
+Heat Sinks: |
+11 Single |
+0 |
+1.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support,
+Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+168 pts Standard |
+0 |
+10.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+18 |
+23 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+13 |
+18/18 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+9 |
+16/16 |
+|
+L/R Leg: |
+13 |
+24/24 |
+Weapons
+& Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Ultra AC/5 |
+RA |
+1 |
+40 |
+7 |
+11.00 |
+(Ammo
+Loc: 2 RT) |
+1 SRM 4 w/ Artemis IV |
+LT |
+3 |
+25 |
+3 |
+4.00 |
+(Ammo
+Loc: 1 RT) |
+1 Medium Laser |
+CT |
+3 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+2.50 |
+(Jump
+Jet Loc: 2 LT, 2 RT, 1 CT) |
+TOTALS: |
+|
+8 |
+|
+62 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+16 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,322,906 C-Bills |
+Battle Value: |
+1,118 |
+Cost per BV: |
+4,761.1 |
+Weapon Value: |
+632 / 602 (Ratio = .57 / .54) |
+Damage Factors:     |
+SRDmg = 15; MRDmg = 6; LRDmg = 3 |
+BattleForce2: |
+MP: 5J,    Armor/Structure:
+4/5 |
+|
+Damage PB/M/L:
+3/2/1,    Overheat: 0 |
+|
+Class:
+MM,    Point Value: 11 |
+Editor's Note: special
+thanks go out to MajorTom on this one.  He was a huge
+contributor
+of information and inspiration for this mech.  Thanks MajorTom
+for
+all your help!
+Also, a big thank you to Stolen_Thunder for his help with this thing's
+head, and the UAC/5.  Thanks Stolen_Thunder, I'd still be
+fighting with it if not for your help!
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+MechRat |
+5 |
+9/11/2006 |
+|
+Nice design and fluff! The Wolverine is one of my favorites.
+This may not be the correct forum, but how were the pictures made? I've wanted to do this for my designs, but I lack the hand drawing skills and I don't know how to do it on the computer. |
+OdMagnus |
+0 |
+7/4/2006 |
+|
+Fantastic pictures! Very nice fluff as well. |
+Lord Cain |
+5 |
+6/25/2006 |
+|
+A fine example of the "Full Monty" here on Solaris VII: Custom picture, solid design principals, and the text material is in line with both cannon material with an actual story. This is one of the 'Great Ones' on this site. We all have that one mech we saw from someone that fits this bill. We should do something to set this type of work apart from the rest on the site. |
+Stolen_Thunder |
+5 |
+6/22/2006 |
+|
+wow. thats some serious fluff. really makes it feel like it's a part of history. |
+DethOkay |
+5 |
+6/21/2006 |
+|
+I might have gone with a pair of SSRM2's its the same mass as a Artmis SRM 4 and Canon with SL tech for that era.
+LOVE THE PICS, and the fluff, the design is a solid SL varient of the Wolverine "5" just for the fluff |
+Ice Hellion |
+5 |
+6/21/2006 |
+|
+Now I see it...
+Really great. The fluff is outstanding and if looks like a natural ancestor to the Wolverine.
+The spying part is also nicely written (do I need to mention the pictures?).
+Good job |
+Warhawk |
+5 |
+6/21/2006 |
+|
+Impressive fluff, the whole industrial espionage part was very nicely done. A far better design than the 3050 "upgrade" of the Wolvie.
+I could definetly see it as a standard fighting alongside the Crab and Kintaro.
+Very nicely done. |
+|

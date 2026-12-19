@@ -1,0 +1,267 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10027
+WAYBACK CAPTURE: 20080531172102
+FILE: pages/solaris7/s7_design_battlemech_10027.html
+TITLE: Kittsune Ryuu RYU-2
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10027
+TUESDAY, MAY 27, 2008
+UPDATE: 5/27/2008
+47 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10027]
+Kittsune Ryuu RYU-2 |
+Level: |
+Custom
+Level 2
+/ 3067 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+85
+Tons |
+Designer: |
+Toodles
+|
+Armory: |
+Catalyst industries
+|
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JULY
+16, 3070 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Kittsune Ryuu RYU-2
+|
+Tech: |
+Inner Sphere / 3070 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+85 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+340 VOX XL Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+1 Ultra AC/10
+1 Heavy PPC*
+2 Medium Lasers
+1 ER PPC
+1 C³ Slave Unit
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+the Draconis Combine, facing continous problems with the Word Of Blake, sent out and commisioned Catalyst industrie to develop an In-Fighting mech able of taking on target from a medium range.   With that Goal in mind, Catalyst displayed the Blue Prints of the Kittsune Ryuu to the draconis combine, who was happy about the loadout of the mech, and its name, which stood for Fox Dragon in japanese.
+With the Approval of the design, catalyst industries set out to produce the Kittsune ryuu, exclusivley for Draconis combine sales.
+Capabilities:
+By increasing the Capacitator sizes in Regular PPC's Catalyst industries effectively created a Heavy PPC, a variation over the standard PPC's the House armies are used to. By adding such a powerful weapon, designers efficiently can say that this indeed rivals much larger mechs in the area of firepower,   including the Dubioulsly known Atlas.   By adding such a powerful weapon, catalyst industries took no time in deciding to add a Ultra Autocannon 10. unlike regular AC or LB-X cannons, it has a dual rotating barrel design, and can fire up to 2 rounds per 10 seconds.by giving the weapon such a dubious advantage Came one Weakness: the worry of it jamming. if it were to jam. Pilots would lose almost half of the present firepower on the Kittsune Ryuu, A fatal flaw if in the heat of combat.
+As a more Unusual Manuver of the Kittsune ryuu is a center torso mounted   ER PPC, possible through the mounting of a Compact Gyro. Gaining Almost a huge range Advantage over   the Heavy PPC and UAC 10, it allows the Kittsune ryuu to fight, even if its primary weapons are out of range. As a backup plan if the mech is overheated( which occurs quite frequently), 2 Medium lasers are added for backup weapons, to be used if the mech overheats.
+Another primary advantage that the kittsune ryuu Has is 100% of armor coverage, a great advantage in combat.
+with all these   advantages comes 2 huge disadvantages. the Huge heat Buildup. Because of it, it is difficult to alpha strike, but even then, is a move of desperation. the last is a huge Price tag.although difficult to afford, its still cheaper than a lot of larger mechs, which have more armor, but are rivaled by the Kittsune Ryuu.
+Battle History:
+none, cause i don' feel like writing it :P
+Variants:
+As of now one variant exists. it exchanges the Heavy PPC for a ER PPC and sacrifices the   C3 slave for a Snub Nosed PPC, making this mech a widely known "PPC Boat"
+Notable 'Mechs & MechWarriors:
+Pyotr Rasputin; an Refugee from the Taurian Concordat, he found his way to Solaris VII, where he Hid for almost 3 years. Upon the discovery of his location, he Snuck aboard a   DCMS Cargo vessel where he was found and made a Deal he couldn't refuse. If he were to accept, he would be drafted in the Draconis Army. If he declined on the other hand, he would be executed. upon being dropped into Battle, he was commisioned a Kittsune Ryuu, Within 3 hours of combat against marauding Word Of Blake Forces, he accounted for at least   2 lances of Destroyed Mechs.When the Battle was finished, he claimed at least 14 kills. after the battle he was commisioned the Kittsune Ryuu, which he has named the 'Kouryuu".
+Deployment
+So far, the Draconis Combine is the only one to Commision the Kittsune Ryuu into service,   where 2 lances are currently deployed on luthien.
+Type/Model: |
+Kittsune Ryuu RYU-2
+|
+Mass: |
+85 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+130 pts Endo Steel |
+14 |
+4.50 |
+(Endo Steel Loc: 1 LA, 2 RA, 3 LT, 3 RT, 1 CT, 2 LL, 2 RL) |
+Engine: |
+340 XL |
+12 |
+13.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+15 Double [30] |
+6 |
+5.00 |
+(Heat Sink Loc: 1 LA, 1 LT) |
+Compact Gyro: |
+|
+2 |
+6.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA |
+15 |
+.00 |
+Armor Factor: |
+263 pts Standard |
+0 |
+16.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+27 |
+40 |
+|
+Center Torso (Rear): |
+|
+14 |
+|
+L/R Side Torso: |
+18 |
+27/27 |
+|
+L/R Side Torso (Rear): |
+|
+9/9 |
+|
+L/R Arm: |
+14 |
+28/28 |
+|
+L/R Leg: |
+18 |
+36/36 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Ultra AC/10 |
+RA |
+4 |
+30 |
+10 |
+16.00 |
+(Ammo Loc: 3 RT) |
+1 Heavy PPC* |
+LA |
+15 |
+|
+4 |
+10.00 |
+2 Medium Lasers |
+LT |
+6 |
+|
+2 |
+2.00 |
+1 ER PPC |
+CT |
+15 |
+|
+3 |
+7.00 |
+1 C³ Slave Unit |
+HD |
+0 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+44 |
+|
+75 |
+85.00 |
+Crits & Tons Left: |
+|
+|
+|
+3 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+22,968,614 C-Bills |
+Battle Value: |
+1,457 (+263 for C³) |
+Cost per BV: |
+15,764.32 |
+Weapon Value: |
+2,560 / 2,560 (Ratio = 1.76 / 1.76) |
+Damage Factors:     |
+SRDmg = 28; MRDmg = 20; LRDmg = 9 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 7/3 |
+|
+Damage PB/M/L: 5/4/3,    Overheat: 1 |
+|
+Class: MA,    Point Value: 15 |
+|
+Specials: c3s |
+Created with HeavyMetal Pro
+|
+User Reviews
+5/28/2008
+Ice Hellion
+Heavy heat? I looked at it and you can fire your Ultra AC/10 and one of your PPC all the time.
+A heavy firepower to throw at your enemy already.
+Interesting idea (even if I do not really like things like compact gyro).
+5/28/2008
+Prince of Darkness
+Huge heat buildup? Not really. I don't expect you to fire the ER PPC every turn, and firing everything else and walking generates squat. Plus, even with the XL engine, you are throwing down a huge level of firepower while keeping -some- speed.
+My only gripe is the placement of the C3 slave. If you really want to take advantage of the Compact gyro's ability, then I think it should be mounted in the center torso along with the ER PPC.
+Design Updated on 5/27/2008 6:08:17 PM

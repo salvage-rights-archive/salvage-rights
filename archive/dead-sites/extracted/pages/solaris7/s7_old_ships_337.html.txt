@@ -1,0 +1,185 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=337
+WAYBACK CAPTURE: 20000610180832
+FILE: pages/solaris7/s7_old_ships_337.html
+TITLE: Juper Class Jumpship
+
+Juper Class Jumpship
+Designer: e-mail-removed
+Tech: Star League
+Introduced: 2750
+Mass: 500,000 tons
+Length: 400 meters
+Width: 300 meters
+Height: 40 meters
+Sail Diameter: 200 meters
+Fuel: 1000 tons
+Tons/Burn-day: 10
+Safe Thrust: 5
+Maximum Thrust:
+Sail Integrity: 100
+KF Drive Integrity: 200
+Heat Sinks: 255
+Structural Integrity: 100
+Armor
+Fore: 50
+Fore-Sides: 50
+Aft-Sides: 50
+Aft: 50
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+Aft |
+Laser |
+- |
+- |
+- |
+- |
+- |
+- |
+FL |
+AC |
+- |
+- |
+- |
+- |
+- |
+- |
+FR |
+LRM |
+- |
+- |
+- |
+- |
+- |
+- |
+LBS |
+Whale |
+- |
+- |
+- |
+- |
+- |
+- |
+LW |
+Point |
+- |
+- |
+- |
+- |
+- |
+- |
+LWA |
+Shark |
+- |
+- |
+- |
+- |
+- |
+- |
+LWA |
+NAC |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+PPC |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+NGauss |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+NPPC |
+- |
+- |
+- |
+- |
+- |
+- |
+RBS |
+Whale |
+- |
+- |
+- |
+- |
+- |
+- |
+RW |
+Point |
+- |
+- |
+- |
+- |
+- |
+- |
+RWA |
+Shark |
+- |
+- |
+- |
+- |
+- |
+- |
+RWA |
+NAC |
+- |
+- |
+- |
+- |
+- |
+- |
+Cargo: 1000 tons
+Bay 1:
+BattleMechs
+(20)
+4
+Door(s)
+Bay 2:
+Elementals
+(10)
+10 Door(s)
+Bay 3:
+Fighters
+(2)
+4 Door(s)
+Dropship Capacity: 5
+Grav Deck: 10
+Escape Pods: 5
+Life Boats: 10
+Crew: 100
+Armament
+10 ER PPCs, 10 medium pulse lasers, 2 LRM 20s, 10 ER Large Lasers, 5 Medium pulse lasers, 2 flamers, 5 AMS, and 30 ER Medium lasers.
+Notes: This was a jumpship capable of
+destroying carriers. It was origionaly
+designed to destroy carriers. It
+closesly resembles the Jumpship Justice
+of the Ghost bear.
+History: Destroyed escaping wolf dropships when
+they fled to the space platform.

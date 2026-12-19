@@ -1,0 +1,113 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18463
+WAYBACK CAPTURE: 20131208074100
+FILE: pages/solaris7/s7_design_battlemech_18463.html
+TITLE: Ballista BL-1T
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18463
+WEDNESDAY, JULY 17, 2013
+324 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18463 ]
+Ballista BL-1T
+Level: Custom Level 1 / 2750
+Era [Rules]: Age of War/Star League [Introductory]
+Technology: Inner Sphere  Biped
+Tonnage: 65 Tons
+Designer: Prince of Darkness
+Armory: The Ghosts of the SLDF- The Extinct and Prototypical
+Ballista BL-1T
+Rules Level: | Introductory |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 2750 |
+Extinct By: | Never |
+Chassis: | Unknown Standard |
+Power Plant: | Unknown 260 Fusion Engine |
+Cruising Speed: | 43.0 km/h |
+Maximum Speed: | 64.5 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Unknown Standard Armor |
+Armament: |
+2 LRM-20s |
+2 LRM-5s |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+Quirks: Obselete/2815, No/Minimal Arms
+Easy to Reload, Improved targeting/Long
+U WANT AN LRM?
+U WANT A MINEFIELD?
+NO, HERE BOMB. FAK U
+I HAVE NO FLUFF BECAUSE I DONT CARE LOLOLOLOLOLOL
+Technology Base: | Inner Sphere | 65.00 tons |
+Chassis Config: | Biped | Cost: | 5,565,410 C-Bills |
+BV2: | 1,209 | Tech Rating/Era Availability: | D/C-E-D |
+|
+Equipment | | | Mass |
+Internal Structure: | Standard | 6.50 |
+Engine: | 260 | Fusion Engine | 13.50 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 0 |
+Heat Sinks: | 12 - Single (10 in engine) | 2.00 |
+Heat Sink Locations: 1 LL, 1 RL |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: | 128 points - Standard Armor | 8.00 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 21 | 22 |
+Center Torso (rear): | | 7 |
+R/L Torso: | 15 | 20 |
+R/L Torso (rear): | | 7 |
+R/L Arm: | 10 | 2 |
+R/L Leg: | 15 | 16 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+LRM-20 | RT | 6 | 5 | 10.00 |
+LRM-20 | LT | 6 | 5 | 10.00 |
+2 LRM-5s | CT | 4 | 2 | 4.00 |
+@LRM-20 (12) | RT | -- | 2 | 2.00 |
+@LRM-20 (12) | LT | -- | 2 | 2.00 |
+@LRM-5 (24) | HD | -- | 1 | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 4 | Points: 12 |
+4 | 0 | 0 | 0 | 0 | 2 | 0 | Structure: 5 | |
+Special Abilities: SRCH, EEE, ES, SOA, LRM 1/3/3, IF 3 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+7/24/2013
+Divine Dragoon
+well if you are throwing in your mech fine lets look at my Yeoman II :p
+reminds me of a Cat missing its jump jets and Lasers, now that I think about it this could have been a mech that predated the Catapult.
+7/18/2013
+jadedtoxicpixie
+Feels like a Longbow (Lightbow?!) to me, with the two sizes of LRMs.
+I'd definitely go for a 75 tonner, as with the same armour & Heat Sinks you still get 3.5 extra tons to play with which would let you add a ML battery, more armour, more ammo etc.
+I'd also second rationalising the LRM racks. Possibly into just two -20's for more concentrated damage, or if you're wanting the general sand paper/crit seeking as many -5's as possible to get max chances to hit vulnerable points with the little clusters!
+Other than that, it's solid damage output but needs screening. Just hope those Lights/Mediums don't break through and mug you :D
+7/18/2013
+Snowjeepney
+I guess that's why it was classified as "Extinct and Prototypical".
+7/19/2013
+Katana
+Looks like the smaller, more retarded sibling to my armory's Yumi Mech. Personally I think I'll stick with my Yumi
+@Thunder very true when you look at the two designs, this one actually has very little in common with my Yumi. The LongBow and Viking are closer but the Yumi is deadly when you factor in that it was designed specifically to work as a team rather than solo. Facing 2 Yumi's would make anyone cringe
+7/17/2013
+master arminas
+It is for Nuts & Bolts, gentlemen.
+POD: man, it can put some LRMs down range, but I have three worries: (a) the light armor (less than the terrible trio of 55-tonners, I'll note), (b) lack of adequate cooling (you are looking at being at plus 4 + movement heat if you shoot all of the launchers), and (c) the utter lack of secondary weapons for when the enemy closes. Salvoes of 50 LRMs is great, but this design worries me.
+7/17/2013
+JadeWolf
+It is not that uninteresting, it just needs some adjustement. Change the launcher and take 4 lrm-10. Though you have 10 tubes less, you would need only one kind of ammo. the unit is pretty cheap and easy to maintain. Also the heatmanagement could be slightly improved by that change. All in all: There are better mechs but there are definitely also worse ones... (@Thunder: Some insults are not necessary)
+7/18/2013
+Thunder
+Then why bother to post. It's a thoroughly uninteresting design. I expect better of you. Never let your younger siblings steal your account again.
+@JadeWolf: Surely you're not implying that everyone knows that Prince of Darkness is so childish as that the terrible failure of fluff is just what should be expected of him by everyone. And as such there is no reason for me to state my dire distress at the fluff and only logical conclusion for it based on my high regard for him.
+It's still a boring design. Look an LRM boat! Without an explanation of the constraints that make this an ideal design it's too easy to come up with adjustments to make it "Better" (It would be better if... It weighted 2.5 Million tons, and had capital weapons. And lots of armor. And...) Or I can just accept it as it is. His goal for phase 2 might be more interesting.
+@Master Arminas: As I said on the forums. Not too worried. The Cain Boys have gained considerable experience using such glass cannons. Only if Lord Cain decides to break character is it likely to suffer a mishap.
+@Katana: Its more akin to a relative to the catapult, or perhaps the Bombardier. Your Yumi would have to look to longbows and Vikings for it's closer relatives. (or my Thunder Demon)

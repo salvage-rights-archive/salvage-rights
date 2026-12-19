@@ -1,0 +1,60 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2011
+WAYBACK CAPTURE: 20010531233931
+FILE: pages/solaris7/s7_old_weapons_2011.html
+TITLE: Heavy Pulse Laser (S)
+
+|
+Custom Weaponry |
+Heavy Pulse Laser (S) |
+BattleMech |
+|
+A mesh of technologies, these weapons are not heat efficient and the range has suffered. On the plus side, damage has been increased and there are no side effects.
+|
+|
+Notes:  Prototype weapon.
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+justin_strother |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+1-2 |
+3 |
+4-5 |
+|
+|
+Weight: |
+1 |
+|
+Damage: |
+5 |
+Heat: |
+5 |
+|
+Criticals: |
+2 |
+Ammo: |
+0 |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |

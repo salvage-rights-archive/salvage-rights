@@ -1,0 +1,8093 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+	<title>
+		Armory Search Results
+	</title>
+	<meta name="description" content="Solaris7, The Gaming World: Information for Classic Battletech Communities" />
+	<meta name="keywords" content="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,
+	clan,clans,federation,commonwealth,suns,lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,
+	draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,periphery,inner,sphere,merc,mercs,
+	mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+	solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,
+	myomer,castle,brian,first,lord,exodus,civil,succession,general,aleksandr,terra,
+	precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,hanse,victor,tukayyid,sun,tzu,
+	warlord,wardens,crusaders,dragoons,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game," />
+	<meta name="author" content="George 'Skyhigh' Blouin" />
+
+	<script src="http://code.jquery.com/jquery-1.8.3.min.js" type="text/javascript"></script>
+	<script src="http://code.jquery.com/ui/1.8.24/jquery-ui.min.js" type="text/javascript"></script>
+	<script src="/includes/jquery/jquery.bgiframe.pack.js" type="text/javascript"></script>
+	<script src="/includes/jquery/jquery.tooltip.pack.js" type="text/javascript"></script>
+	<script src="/includes/jquery/jquery.idTabs.pack.js" type="text/javascript"></script>
+	<!--<script src="/includes/jquery/jquery.corner.js" type="text/javascript"></script>-->
+	<script src="/includes/jquery/jquery-calendar.pack.js" type="text/javascript"></script>
+	<script src="/includes/jquery/jquery.wresize.js" type="text/javascript"></script>
+	<!--<script src="/includes/jquery/ui.core.js" type="text/javascript"></script>
+	<script src="/includes/jquery/ui.tabs.js" type="text/javascript"></script>-->
+	<script src="/includes/jquery/jquery.fancybox-1.3.4.pack.js" type="text/javascript"></script>
+
+	<script type="text/javascript" src="/includes/js/sidebar.js"></script>
+	<script type="text/javascript" src="/Includes/js/Solaris7.js"></script>
+	<script type="text/javascript" src="/Includes/Menu/milonic_src.js"></script>
+	<script type="text/javascript" src="/Includes/Menu/mmenudom.js"></script>
+	<script type="text/javascript" src="/Includes/Menu/menu_data.js"></script>
+	<!--[if lt IE 7.]>
+	<script defer type="text/javascript" src="/Includes/JS/pngfix.js"></script>
+	<![endif]-->
+
+	<link href="/Includes/css/Solaris7.css" type="text/css" rel="stylesheet" />
+	<link href="/Includes/css/jquery-calendar.css" type="text/css" rel="stylesheet" />
+	<link href="http://code.jquery.com/ui/1.8.24/themes/black-tie/jquery-ui.css" type="text/css" rel="stylesheet" />
+	<link href="/Includes/css/solaris7-ui-theme.css" type="text/css" rel="stylesheet" />
+	<link href="/includes/css/jquery.fancybox-1.2.6.css" type="text/css" rel="Stylesheet" />
+	<script type="text/javascript">
+		var _gaq = _gaq || [];
+		_gaq.push(['_setAccount', 'UA-50063-2']);
+		_gaq.push(['_trackPageview']);
+
+		(function () {
+			var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+			ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+			var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+		})();
+	</script>
+</head>
+
+<body onload="drawMenus(); urchinTracker('/Armory_Search_Results.asp');">
+
+<table border="0" cellpadding="0" cellspacing="0" width="990" style="margin: 5px 0 0 0;">
+	<thead id="Site">
+	<tr>
+		<td valign="top">
+			<div class="Left">
+				<form method="post" action="/Search.asp" id="form1" name="form1">
+				<input type="text" id="EngineString" name="SearchString" value="" /><br />
+				<input type="submit" id="EngineBtn" value="Site Search" class="Button" name="EngineBtn" />
+				</form>
+			</div>
+		</td>
+		<td valign="top" width="840">
+			<div style="z-index:10; position:absolute; left:910px;">
+				<form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+				<input type="hidden" name="cmd" value="_s-xclick" />
+				<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but11.gif" name="submit" alt="Make payments with PayPal - it's fast, free and secure!" />
+				<input type="hidden" name="encrypted" value="-----BEGIN PKCS7-----MIIHFgYJKoZIhvcNAQcEoIIHBzCCBwMCAQExggEwMIIBLAIBADCBlDCBjjELMAkGA1UEBhMCVVMxCzAJBgNVBAgTAkNBMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtQYXlQYWwgSW5jLjETMBEGA1UECxQKbGl2ZV9jZXJ0czERMA8GA1UEAxQIbGl2ZV9hcGkxHDAaBgkqhkiG9w0BCQEWDXJlQHBheXBhbC5jb20CAQAwDQYJKoZIhvcNAQEBBQAEgYCIpqjH3PpRJOd+5Ay71teLKg5xo5yjRJhLwG3RVYAqnG6GdjVn8yLOxaYtsetncy1t9g+8vaEZT+V7WUayYhTbniSwX4hf9MBqtByMFZ3QDCeHhJaUfUoa2Oh0QyocxOENxWZdUxDBU8/+nzitvDw64GYYAM2HKHZ1v85FcHpG6DELMAkGBSsOAwIaBQAwgZMGCSqGSIb3DQEHATAUBggqhkiG9w0DBwQIBOryL2D32gCAcBZOvxlt1JiT9aPmJrNoJkRFLOuXyeg/FNgkqLNk/YFryd3XyHiQD8KLoVoYtOqdJxdMF7+cxfZFgGyaGixBh4VWMA6VCCi/2TROEhidkSpYKZehwRqtpbEC+SE4UNc8HtGhl9PaDOde8v/pGxnQalegggOHMIIDgzCCAuygAwIBAgIBADANBgkqhkiG9w0BAQUFADCBjjELMAkGA1UEBhMCVVMxCzAJBgNVBAgTAkNBMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtQYXlQYWwgSW5jLjETMBEGA1UECxQKbGl2ZV9jZXJ0czERMA8GA1UEAxQIbGl2ZV9hcGkxHDAaBgkqhkiG9w0BCQEWDXJlQHBheXBhbC5jb20wHhcNMDQwMjEzMTAxMzE1WhcNMzUwMjEzMTAxMzE1WjCBjjELMAkGA1UEBhMCVVMxCzAJBgNVBAgTAkNBMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtQYXlQYWwgSW5jLjETMBEGA1UECxQKbGl2ZV9jZXJ0czERMA8GA1UEAxQIbGl2ZV9hcGkxHDAaBgkqhkiG9w0BCQEWDXJlQHBheXBhbC5jb20wgZ8wDQYJKoZIhvcNAQEBBQADgY0AMIGJAoGBAMFHTt38RMxLXJyO2SmS+Ndl72T7oKJ4u4uw+6awntALWh03PewmIJuzbALScsTS4sZoS1fKciBGoh11gIfHzylvkdNe/hJl66/RGqrj5rFb08sAABNTzDTiqqNpJeBsYs/c2aiGozptX2RlnBktH+SUNpAajW724Nv2Wvhif6sFAgMBAAGjge4wgeswHQYDVR0OBBYEFJaffLvGbxe9WT9S1wob7BDWZJRrMIG7BgNVHSMEgbMwgbCAFJaffLvGbxe9WT9S1wob7BDWZJRroYGUpIGRMIGOMQswCQYDVQQGEwJVUzELMAkGA1UECBMCQ0ExFjAUBgNVBAcTDU1vdW50YWluIFZpZXcxFDASBgNVBAoTC1BheVBhbCBJbmMuMRMwEQYDVQQLFApsaXZlX2NlcnRzMREwDwYDVQQDFAhsaXZlX2FwaTEcMBoGCSqGSIb3DQEJARYNcmVAcGF5cGFsLmNvbYIBADAMBgNVHRMEBTADAQH/MA0GCSqGSIb3DQEBBQUAA4GBAIFfOlaagFrl71+jq6OKidbWFSE+Q4FqROvdgIONth+8kSK//Y/4ihuE4Ymvzn5ceE3S/iBSQQMjyvb+s2TWbQYDwcp129OPIbD9epdr4tJOUNiSojw7BHwYRiPh58S1xGlFgHFXwrEBb3dgNbMUa+u4qectsMAXpVHnD9wIyfmHMYIBmjCCAZYCAQEwgZQwgY4xCzAJBgNVBAYTAlVTMQswCQYDVQQIEwJDQTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEUMBIGA1UEChMLUGF5UGFsIEluYy4xEzARBgNVBAsUCmxpdmVfY2VydHMxETAPBgNVBAMUCGxpdmVfYXBpMRwwGgYJKoZIhvcNAQkBFg1yZUBwYXlwYWwuY29tAgEAMAkGBSsOAwIaBQCgXTAYBgkqhkiG9w0BCQMxCwYJKoZIhvcNAQcBMBwGCSqGSIb3DQEJBTEPFw0wNjAxMTgwNDM0NDZaMCMGCSqGSIb3DQEJBDEWBBQ0fo3k5L9hzUJ5vyto4eY1r5t5GDANBgkqhkiG9w0BAQEFAASBgMB2TqWe/kMwB7rnMSf87j0fpprjaAVChKniVA1LWFcObuhEPY4siqvnPcHYHH6woz5SXaq1GHOWo4KxSTYJD74km78qq7YEi50INKXXQ7nW/ICYjDo3nWlAvm5qZZoJBGEw/lkKsITFE+wWCJgg6o61VsIMqC92bsL2hHjfK4hz-----END PKCS7-----
+				" />
+				<a href="/Donations.asp"><img src="/images/icons/16/help.png" height="16" width="16" alt="Donate" title="Why Donate to Solaris7" border="0" /></a>
+				</form>
+			</div>
+			<a href="/"><img src="/images/website/HeaderLeft1.gif" width="145" height="100" border="0" alt="" />
+			<img src="/images/website/HeaderCenter2.jpg" width="480" height="100" border="0" alt="" />
+			<img src="/images/website/HeaderRight1.gif" width="145" height="100" border="0" alt="" /></a>
+			<div>
+				<ul id="Nav">
+					<li><a href="/NewAdditions.asp">Additions</a></li>
+					<li><a href="/Boards/">Comms</a></li>
+					<li><a href="/Armory/">Armories</a></li>
+					<li><a href="/TRO/HTMLBattleMech/">TROs</a></li>
+					<li><a href="/Fiction/">Fiction</a></li>
+					<li><a href="/Planets/">Planetary</a></li>
+					<li><a href="/Links/">Websites</a></li>
+					<li><a href="/Gallery/">Gallery</a></li>
+					<li><a href="/Files/Downloads/">Downloads</a></li>
+					<li><a href="/Members/">Members</a></li>
+				</ul>
+			</div>
+		</td>
+	</tr>
+	</thead>
+	<tbody>
+  <tr>
+    <td align="center" valign="top" width="150">
+    <img border="0" src="/images/website/Nav-Top.gif" width="150" height="25" alt="" /><br />
+    <img src="/images/website/Nav-Members.gif" id="Members" name="Members" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Members1', 'Members', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Communications.gif" id="Comm" name="Comm" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Communications4', 'Comm', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Armory.gif" id="Armory" name="Armory" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Armory5', 'Armory', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-TechReadout.gif" id="TRO" name="TRO" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Technical Readouts32', 'TRO', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Fiction.gif" id="Fiction" name="Fiction" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Fiction33', 'Fiction', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Planet.gif" id="Planet" name="Planet" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Planetary Database34', 'Planet', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Links.gif" id="Link" name="Link" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Website Links35', 'Link', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Gallery.gif" id="Image" name="Image" border="0" height="25" width="150" alt=""
+	    onmouseover="popup('Image Gallery36', 'Image', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Downloads.gif" id="Download" name="Download" border="0" height="25" width="150" alt=""
+	    onmouseover="popup('Downloads37', 'Download', -20, 150);" onmouseout="popdown();" /><br />
+	<a href="/NewAdditions.asp"><img src="/images/website/Nav-NewAdditions.gif" border="0" height="25" width="150" alt="" /></a><br />
+	<!--<img src="/images/website/Nav-Ladder.gif" id="Ladder" name="Ladder" border="0" height="25" width="150" alt=""
+		onmouseover="popup('MegaMek Ladder40', 'Ladder', -20, 150);" onmouseout="popdown();" /><br />-->
+    <!--
+    <script>
+    
+    </script>
+    
+	<noscript>
+	
+	</noscript>
+	-->
+
+    <img border="0" src="/images/website/Nav-Bottom.gif" width="150" height="25" alt="" />
+    <div class="CurUsers">	<b><a href="/Members/MemberProfile.asp?ID=3721">Ice_Lion</a></b> @ 02:46:39</div><div class="CurUsers">	<b><a href="/Members/MemberProfile.asp?ID=3020">Rooks</a></b> @ 02:43:12</div><div class="CurUsers">	<b><a href="/Members/MemberProfile.asp?ID=4422">Mediocrates</a></b> @ 02:34:20</div>
+    <a href="http://www.classicbattletech.com/" target="_new"><img src="/Images/Sites/CBT.gif" border="0" alt="" /></a>
+	<br /><br />
+    <a href="http://www.battlecorps.com/" target="_new"><img src="/Images/Sites/Battlecorps.gif" border="0" alt="" /></a>
+    <br /><br />
+    <a href="http://www.catalystgamelabs.com/" target="_new"><img src="/Images/Sites/catalyst_logo.png" border="0" alt="" /></a>
+    <br /><br />
+    </td>
+    <td valign="top" align="left" width="840">
+    <div>
+		<div class="RightFloat"></div>
+		<div class="RightFloat">
+			
+		</div>
+		<div class="LeftFloat">
+			<a href="/Printable.asp?Page=/Armory/index.asp&amp;QS=Ltr%3DS%26Action%3DSearch"><img src="/Boards/images/icon_print.gif" width="16" height="17" border="0" alt="" /></a>
+		</div>
+		<div class="LeftFloat" style="margin-left: 10px;">
+			<a class="Chat" href="http://widget.mibbit.com/?settings=af659df681a97151db2ddc7b015cf83b&server=irc.Mibbit.Net&channel=%23Solaris7" target="_blank">Chat Now!</a>
+		</div>
+    </div>
+    <a name="TopOfPage"></a><br />
+    <img src="/images/website/trans.gif" width="840" height="1" border="0" alt="" />
+<h1>Armory Search Results</h1>
+
+<h4>Below are the results of your search.  To conduct a new search or filter your results click the <strong>Search Form</strong> link below and change your search critera.</h4>
+
+<script type="text/javascript">$(document).ready(function(){setupSearchForm();});</script>
+<div id="Search">
+	<div id="SearchBtn" style="display: none;"><a href="#" onclick="return false;">Search Form</a></div>
+	<div id="SearchFrm" style="display: none;">
+		<div class="Right">&nbsp;<a href="/Armory/index.asp?Ltr=A&amp;Action=Search">A</a>&nbsp;<a href="/Armory/index.asp?Ltr=B&amp;Action=Search">B</a>&nbsp;<a href="/Armory/index.asp?Ltr=C&amp;Action=Search">C</a>&nbsp;<a href="/Armory/index.asp?Ltr=D&amp;Action=Search">D</a>&nbsp;<a href="/Armory/index.asp?Ltr=E&amp;Action=Search">E</a>&nbsp;<a href="/Armory/index.asp?Ltr=F&amp;Action=Search">F</a>&nbsp;<a href="/Armory/index.asp?Ltr=G&amp;Action=Search">G</a>&nbsp;<a href="/Armory/index.asp?Ltr=H&amp;Action=Search">H</a>&nbsp;<a href="/Armory/index.asp?Ltr=I&amp;Action=Search">I</a>&nbsp;<a href="/Armory/index.asp?Ltr=J&amp;Action=Search">J</a>&nbsp;<a href="/Armory/index.asp?Ltr=K&amp;Action=Search">K</a>&nbsp;<a href="/Armory/index.asp?Ltr=L&amp;Action=Search">L</a>&nbsp;<a href="/Armory/index.asp?Ltr=M&amp;Action=Search">M</a>&nbsp;<a href="/Armory/index.asp?Ltr=N&amp;Action=Search">N</a>&nbsp;<a href="/Armory/index.asp?Ltr=O&amp;Action=Search">O</a>&nbsp;<a href="/Armory/index.asp?Ltr=P&amp;Action=Search">P</a>&nbsp;<a href="/Armory/index.asp?Ltr=Q&amp;Action=Search">Q</a>&nbsp;<a href="/Armory/index.asp?Ltr=R&amp;Action=Search">R</a>&nbsp;S&nbsp;<a href="/Armory/index.asp?Ltr=T&amp;Action=Search">T</a>&nbsp;<a href="/Armory/index.asp?Ltr=U&amp;Action=Search">U</a>&nbsp;<a href="/Armory/index.asp?Ltr=V&amp;Action=Search">V</a>&nbsp;<a href="/Armory/index.asp?Ltr=W&amp;Action=Search">W</a>&nbsp;<a href="/Armory/index.asp?Ltr=X&amp;Action=Search">X</a>&nbsp;<a href="/Armory/index.asp?Ltr=Y&amp;Action=Search">Y</a>&nbsp;<a href="/Armory/index.asp?Ltr=Z&amp;Action=Search">Z</a></div><br clear="all" />
+		<form method="post" action="/Armory/index.asp" id="ArmoryForm" class="SearchForm">
+			<input type="hidden" name="Action" value="Search" />
+			<div class="LeftFloat">
+				<div class="Left PadMe">
+					<div class="Label" title="Any portion of the Armory name">Name</div>
+					<div><input type="text" name="Name" value="" size="15" class="Text" style="width:100px;" /></div>
+				</div>
+				<div class="Left PadMe">
+					<div class="Label" title="Any portion of the CEO name or the Members Callsign">CEO/Member</div>
+					<div><input type="text" name="CEO" value="" size="15" class="Text" style="width:100px;" /></div>
+				</div>
+				<br clear="all" />
+				<div class="PadMe">
+					<div class="Label"
+						title="Select if the Name you entered should be found in the whole name, the beginning of the name, or the end of the name">Name/CEO/Member Search Type</div>
+					<div>
+						<input type="radio" name="NameType" value="Contains"  checked="checked" /> Contains&nbsp;<input type="radio" name="NameType" value="StartsWith"  /> Starts With&nbsp;<input type="radio" name="NameType" value="EndsWith"  /> Ends With&nbsp;
+					</div>
+				</div>
+			</div>
+			<div class="LeftFloat">
+				<div class="PadMe">
+					<div class="Label" title="Standard TRO's only?">Standard</div>
+					<div><select name="Standard" size="1" title="Standard TRO's only?">
+							<option value=""  selected="selected">No</option><option value="True" >Yes</option>
+						 </select></div>
+				</div>
+			</div>
+			<div class="LeftFloat">
+				<div class="PadMe">
+					<div class="Label" title="Select the designs you would like the Armory to have">Has</div>
+					<div><input type="text" name="HasNum" value="" size="3" maxlength="3" class="Text" /> or more<br />
+						<select name="hasDesign" size="2" multiple="multiple" title="Select the designs you would like the Armory to have">
+							<option value="BattleMechCount" >BattleMechs</option><option value="VehicleCount" >Vehicles</option><option value="FighterCount" >Fighters</option><option value="ShipCount" >Spaceships</option><option value="BattleArmorCount" >Battle Armor</option><option value="ProtomechCount" >Protomechs</option><option value="MiniCount" >Miniatures</option>
+						</select>
+					</div>
+				</div>
+			</div>
+			<div class="LeftFloat">
+				<div class="PadMe">
+					<div class="Label" title="Select the range of Ratings that you would like to see">Rating</div>
+					<div><select name="fromRating" size="1">
+							<option value="">All</option>
+							<option value="0" >0</option><option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option>
+						</select></div>
+					<div class="Label">To</div>
+					<div><select name="toRating" size="1">
+							<option value="">All</option>
+							<option value="0" >0</option><option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option>
+						</select></div>
+				</div>
+			</div>
+			<div class="LeftFloat">
+				<div class="PadMe">
+					<div class="Label" title="How many reviews would you require?">Reviews</div>
+					<div><select name="Reviews" size="1" title="How many reviews would you require?">
+							<option value="">All</option>
+							<option value="= 0" >No Reviews</option><option value="&gt; 0" >Has Reviews</option><option value="&lt; 5" >Less then 5</option>
+						</select></div>
+				</div>
+			</div>
+			<div class="LeftFloat">
+				<div class="PadMe">
+					<div class="Label" title="Select the date range you would like to see entries from">Posted</div>
+					<div>
+<input type="text" name="fromDateCreated" id="fromDateCreated" value="" size="10" class="Text"  />
+<script type="text/javascript">$("#fromDateCreated").calendar({autoPopUp: 'both', buttonImage: '/includes/calendar/cal.gif', buttonImageOnly: true, buttonText: 'Calendar', dateFormat: 'MDY/'});</script>
+</div>
+					<div class="Label">To</div>
+					<div>
+<input type="text" name="toDateCreated" id="toDateCreated" value="" size="10" class="Text"  />
+<script type="text/javascript">$("#toDateCreated").calendar({autoPopUp: 'both', buttonImage: '/includes/calendar/cal.gif', buttonImageOnly: true, buttonText: 'Calendar', dateFormat: 'MDY/'});</script>
+</div>
+				</div>
+			</div>
+			<div class="LeftFloat">
+				<div class="PadMe">
+					<br />
+					<input type="submit" value="Search" class="Button" />
+				</div>
+			</div>
+		</form>
+		<br clear="all" />
+	</div>
+</div>
+<br clear="all" />
+
+	<div class="Left PagingText">1 - 109 of 109</div>
+	<br clear="all" />
+<table class="tablesorter" cellpadding="2" cellspacing="1" border="0" width="100%">
+<thead>
+<tr>
+<th 	class="ColumnHeader" 	align="left" >
+<a class="ColumnHeader" href="?Sort=Name&amp;Direction=DESC&amp;Table=Armory&Ltr=S&Action=Search" > 
+Name
+</a>
+</th>
+<th 	class="ColumnHeader" 	align="left" >
+<a class="ColumnHeader" href="?Sort=CEOName&amp;Direction=DESC&amp;Table=Armory&Ltr=S&Action=Search" > 
+CEO
+</a>
+</th>
+<th 	class="ColumnHeader" 	align="center" >
+<a class="ColumnHeader" href="?Sort=BattleMechCount&amp;Direction=DESC&amp;Table=Armory&Ltr=S&Action=Search" > 
+B
+</a>
+</th>
+<th 	class="ColumnHeader" 	align="center" >
+<a class="ColumnHeader" href="?Sort=VehicleCount&amp;Direction=DESC&amp;Table=Armory&Ltr=S&Action=Search" > 
+V
+</a>
+</th>
+<th 	class="ColumnHeader" 	align="center" >
+<a class="ColumnHeader" href="?Sort=FighterCount&amp;Direction=DESC&amp;Table=Armory&Ltr=S&Action=Search" > 
+F
+</a>
+</th>
+<th 	class="ColumnHeader" 	align="center" >
+<a class="ColumnHeader" href="?Sort=ShipCount&amp;Direction=DESC&amp;Table=Armory&Ltr=S&Action=Search" > 
+S
+</a>
+</th>
+<th 	class="ColumnHeader" 	align="center" >
+<a class="ColumnHeader" href="?Sort=BattleArmorCount&amp;Direction=DESC&amp;Table=Armory&Ltr=S&Action=Search" > 
+BA
+</a>
+</th>
+<th 	class="ColumnHeader" 	align="center" >
+<a class="ColumnHeader" href="?Sort=ProtomechCount&amp;Direction=DESC&amp;Table=Armory&Ltr=S&Action=Search" > 
+P
+</a>
+</th>
+<th 	class="ColumnHeader" 	align="center" >
+<a class="ColumnHeader" href="?Sort=MiniCount&amp;Direction=DESC&amp;Table=Armory&Ltr=S&Action=Search" > 
+M
+</a>
+</th>
+<th 	class="ColumnHeader" 	align="center" >
+<a class="ColumnHeader" href="?Sort=Rating&amp;Direction=DESC&amp;Table=Armory&Ltr=S&Action=Search" > 
+Rtg
+</a>
+</th>
+<th 	class="ColumnHeader" 	align="center" >
+<a class="ColumnHeader" href="?Sort=Reviews&amp;Direction=DESC&amp;Table=Armory&Ltr=S&Action=Search" > 
+Rvw
+</a>
+</th>
+<th 	class="ColumnHeader" 	align="right" >
+<a class="ColumnHeader" href="?Sort=DateCreated&amp;Direction=DESC&amp;Table=Armory&Ltr=S&Action=Search" > 
+Posted
+</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=7';" 
+
+>
+
+<td
+ align="left" 
+>
+Skunkworz Engineering, a Division of M.I.S.F.I.T.
+</td>
+<td
+ align="left" 
+>
+WildWeasel
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+12/17/2002
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=14';" 
+
+>
+
+<td
+ align="left" 
+>
+Seibert & Marinkovic Mechworks
+</td>
+<td
+ align="left" 
+>
+Jack Burton
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+14
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+12/18/2002
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=28';" 
+
+>
+
+<td
+ align="left" 
+>
+Sons of the Dragon R&D
+</td>
+<td
+ align="left" 
+>
+ketsuen ryu
+</td>
+<td
+ align="center" 
+>
+72
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+12/18/2002
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=33';" 
+
+>
+
+<td
+ align="left" 
+>
+Sovereign 
+</td>
+<td
+ align="left" 
+>
+Wolfshadow
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+12/18/2002
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=194';" 
+
+>
+
+<td
+ align="left" 
+>
+S.P.E.C.T.R.E. Armories
+</td>
+<td
+ align="left" 
+>
+DeepThroat
+</td>
+<td
+ align="center" 
+>
+63
+</td>
+<td
+ align="center" 
+>
+16
+</td>
+<td
+ align="center" 
+>
+3
+</td>
+<td
+ align="center" 
+>
+7
+</td>
+<td
+ align="center" 
+>
+23
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+3
+</td>
+<td
+ align="right" 
+>
+2/14/2003
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=222';" 
+
+>
+
+<td
+ align="left" 
+>
+Shadowhispers Junkyards
+</td>
+<td
+ align="left" 
+>
+Users L.S. and A.S.
+</td>
+<td
+ align="center" 
+>
+12
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+3/6/2003
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=235';" 
+
+>
+
+<td
+ align="left" 
+>
+Steel Panzer Elite Shadow Legion
+</td>
+<td
+ align="left" 
+>
+Black Panther
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="right" 
+>
+3/14/2003
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=310';" 
+
+>
+
+<td
+ align="left" 
+>
+Skye Underground, Unincorporated
+</td>
+<td
+ align="left" 
+>
+Sean Wells
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+5/8/2003
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=495';" 
+
+>
+
+<td
+ align="left" 
+>
+Sunset Pleasure Craft
+</td>
+<td
+ align="left" 
+>
+Warhawk
+</td>
+<td
+ align="center" 
+>
+18
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+3
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+10/17/2003
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=603';" 
+
+>
+
+<td
+ align="left" 
+>
+Steele Industries
+</td>
+<td
+ align="left" 
+>
+Ian Steele
+</td>
+<td
+ align="center" 
+>
+3
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+12/25/2003
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=677';" 
+
+>
+
+<td
+ align="left" 
+>
+Savage Entertainment Stables
+</td>
+<td
+ align="left" 
+>
+Eric Savage
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="right" 
+>
+1/30/2004
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=723';" 
+
+>
+
+<td
+ align="left" 
+>
+Slade's 'Mechworks
+</td>
+<td
+ align="left" 
+>
+Slade Deleportas
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+30
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="right" 
+>
+3/1/2004
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=797';" 
+
+>
+
+<td
+ align="left" 
+>
+StarLine Industries
+</td>
+<td
+ align="left" 
+>
+User A.K.
+</td>
+<td
+ align="center" 
+>
+4
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+4/21/2004
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=799';" 
+
+>
+
+<td
+ align="left" 
+>
+Saiph Heavy Industries
+</td>
+<td
+ align="left" 
+>
+Angus Drummond
+</td>
+<td
+ align="center" 
+>
+13
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+4/23/2004
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=915';" 
+
+>
+
+<td
+ align="left" 
+>
+Stargate Construction
+</td>
+<td
+ align="left" 
+>
+Jack O'Neill
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="right" 
+>
+8/29/2004
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=917';" 
+
+>
+
+<td
+ align="left" 
+>
+Specialized Armoured Works
+</td>
+<td
+ align="left" 
+>
+User S.I.
+</td>
+<td
+ align="center" 
+>
+3
+</td>
+<td
+ align="center" 
+>
+8
+</td>
+<td
+ align="center" 
+>
+5
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+5
+</td>
+<td
+ align="center" 
+>
+3
+</td>
+<td
+ align="right" 
+>
+8/30/2004
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=937';" 
+
+>
+
+<td
+ align="left" 
+>
+Starleage Defense Industries
+</td>
+<td
+ align="left" 
+>
+Lycaon
+</td>
+<td
+ align="center" 
+>
+19
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+9/26/2004
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=948';" 
+
+>
+
+<td
+ align="left" 
+>
+Stormwind Heavy Industries. (Destroyed 3075)
+</td>
+<td
+ align="left" 
+>
+Stormwind
+</td>
+<td
+ align="center" 
+>
+47
+</td>
+<td
+ align="center" 
+>
+12
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+10/7/2004
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=951';" 
+
+>
+
+<td
+ align="left" 
+>
+SDI Thunder Horses' Testing Stables
+</td>
+<td
+ align="left" 
+>
+User A.S.
+</td>
+<td
+ align="center" 
+>
+4
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+10/10/2004
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1097';" 
+
+>
+
+<td
+ align="left" 
+>
+Stormwind's High Tech redesigns (Destroyed 3075)
+</td>
+<td
+ align="left" 
+>
+Stormwind
+</td>
+<td
+ align="center" 
+>
+12
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+3/3/2005
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1136';" 
+
+>
+
+<td
+ align="left" 
+>
+Star League Phoenix Shipyards
+</td>
+<td
+ align="left" 
+>
+Admiral Marko Ramius
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+8
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+5
+</td>
+<td
+ align="center" 
+>
+3
+</td>
+<td
+ align="right" 
+>
+4/14/2005
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1167';" 
+
+>
+
+<td
+ align="left" 
+>
+Shadowsword Mech and Combat Vehicle Group
+</td>
+<td
+ align="left" 
+>
+Nick Shadowsword (Deceased)
+</td>
+<td
+ align="center" 
+>
+12
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+6/1/2005
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1243';" 
+
+>
+
+<td
+ align="left" 
+>
+Striking Claw Industries (SCI)
+</td>
+<td
+ align="left" 
+>
+Ghost_Bear
+</td>
+<td
+ align="center" 
+>
+19
+</td>
+<td
+ align="center" 
+>
+7
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+8/10/2005
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1244';" 
+
+>
+
+<td
+ align="left" 
+>
+Stewart Weapons Development Inc.
+</td>
+<td
+ align="left" 
+>
+Chimera
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+8/11/2005
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1311';" 
+
+>
+
+<td
+ align="left" 
+>
+SLATE Armories
+</td>
+<td
+ align="left" 
+>
+David Loren
+</td>
+<td
+ align="center" 
+>
+20
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+3
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="right" 
+>
+10/19/2005
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1392';" 
+
+>
+
+<td
+ align="left" 
+>
+SynTek Industries
+</td>
+<td
+ align="left" 
+>
+Skuggi
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+2/1/2006
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1477';" 
+
+>
+
+<td
+ align="left" 
+>
+Shock and A.W.E. Custom Mechworks, LTD.
+</td>
+<td
+ align="left" 
+>
+Don Terrace
+</td>
+<td
+ align="center" 
+>
+74
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+6/3/2006
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1493';" 
+
+>
+
+<td
+ align="left" 
+>
+Shuran Industries
+</td>
+<td
+ align="left" 
+>
+Cybress Shuran
+</td>
+<td
+ align="center" 
+>
+10
+</td>
+<td
+ align="center" 
+>
+6
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="right" 
+>
+7/5/2006
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1564';" 
+
+>
+
+<td
+ align="left" 
+>
+Shadow Hound. Yards
+</td>
+<td
+ align="left" 
+>
+Suiko
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+10/4/2006
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1634';" 
+
+>
+
+<td
+ align="left" 
+>
+Some Random Designs (+Minis!)
+</td>
+<td
+ align="left" 
+>
+Nova Captain Daniel
+</td>
+<td
+ align="center" 
+>
+58
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+14
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="right" 
+>
+2/13/2007
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1644';" 
+
+>
+
+<td
+ align="left" 
+>
+StarCorp Advanced Battlemech Division
+</td>
+<td
+ align="left" 
+>
+User C.N.
+</td>
+<td
+ align="center" 
+>
+25
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="right" 
+>
+3/14/2007
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1725';" 
+
+>
+
+<td
+ align="left" 
+>
+Shadow Wolf
+</td>
+<td
+ align="left" 
+>
+Unknown
+</td>
+<td
+ align="center" 
+>
+3
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+6/2/2007
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1744';" 
+
+>
+
+<td
+ align="left" 
+>
+Skilpadde Armory Inc. 
+</td>
+<td
+ align="left" 
+>
+User D.B. (2)
+</td>
+<td
+ align="center" 
+>
+16
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+4
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+7/3/2007
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1752';" 
+
+>
+
+<td
+ align="left" 
+>
+Shadow's Junk Pile
+</td>
+<td
+ align="left" 
+>
+Shadow
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+7/16/2007
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1795';" 
+
+>
+
+<td
+ align="left" 
+>
+Spartan 'Mech Systems Inc.
+</td>
+<td
+ align="left" 
+>
+User H.A.
+</td>
+<td
+ align="center" 
+>
+3
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+4
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="right" 
+>
+9/17/2007
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1798';" 
+
+>
+
+<td
+ align="left" 
+>
+Strelkovy Armour Works
+</td>
+<td
+ align="left" 
+>
+User M.K. (2)
+</td>
+<td
+ align="center" 
+>
+11
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="right" 
+>
+9/19/2007
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1800';" 
+
+>
+
+<td
+ align="left" 
+>
+Sovereign Battle Designs
+</td>
+<td
+ align="left" 
+>
+Director Ramus Marsell
+</td>
+<td
+ align="center" 
+>
+3
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+9/20/2007
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1823';" 
+
+>
+
+<td
+ align="left" 
+>
+snake custom chop shop
+</td>
+<td
+ align="left" 
+>
+Akakiza
+</td>
+<td
+ align="center" 
+>
+21
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+10/25/2007
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1831';" 
+
+>
+
+<td
+ align="left" 
+>
+Sony Corporation
+</td>
+<td
+ align="left" 
+>
+Micheal Ritter
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="right" 
+>
+11/7/2007
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1834';" 
+
+>
+
+<td
+ align="left" 
+>
+SLDF field recognition guide/ Rim Worlds Republic 2765
+</td>
+<td
+ align="left" 
+>
+SlDF intelligence service 
+</td>
+<td
+ align="center" 
+>
+11
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+11/13/2007
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1844';" 
+
+>
+
+<td
+ align="left" 
+>
+Star League Archives: N&B + Others
+</td>
+<td
+ align="left" 
+>
+Cuchulainn
+</td>
+<td
+ align="center" 
+>
+13
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+11/26/2007
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1856';" 
+
+>
+
+<td
+ align="left" 
+>
+Searchers Research Company
+</td>
+<td
+ align="left" 
+>
+Searcher
+</td>
+<td
+ align="center" 
+>
+49
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="right" 
+>
+12/24/2007
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1868';" 
+
+>
+
+<td
+ align="left" 
+>
+Skilpadde Armory
+</td>
+<td
+ align="left" 
+>
+Hal Carlson
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+1/9/2008
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1870';" 
+
+>
+
+<td
+ align="left" 
+>
+Star Core Archives 
+</td>
+<td
+ align="left" 
+>
+Star League Memory Core
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+1/11/2008
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1884';" 
+
+>
+
+<td
+ align="left" 
+>
+Serpents castaways
+</td>
+<td
+ align="left" 
+>
+Terry Codding
+</td>
+<td
+ align="center" 
+>
+55
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="right" 
+>
+1/30/2008
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1931';" 
+
+>
+
+<td
+ align="left" 
+>
+Screaming Eagle Machines
+</td>
+<td
+ align="left" 
+>
+User R.R.
+</td>
+<td
+ align="center" 
+>
+3
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+5/31/2008
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1940';" 
+
+>
+
+<td
+ align="left" 
+>
+Stormwind "Get-it-fix" Mech bay
+</td>
+<td
+ align="left" 
+>
+Alfred "Iffy" Bladewind
+</td>
+<td
+ align="center" 
+>
+6
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+6/25/2008
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1944';" 
+
+>
+
+<td
+ align="left" 
+>
+Stonkin Mechs Inc and The Horde
+</td>
+<td
+ align="left" 
+>
+John Stonkin
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+6/26/2008
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1946';" 
+
+>
+
+<td
+ align="left" 
+>
+Sorensson 'Mech Tech'
+</td>
+<td
+ align="left" 
+>
+Lars Sorensson
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+7/1/2008
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1955';" 
+
+>
+
+<td
+ align="left" 
+>
+Skye Mechworks
+</td>
+<td
+ align="left" 
+>
+KlavoHunter
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+7/16/2008
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=1961';" 
+
+>
+
+<td
+ align="left" 
+>
+Sturm's Alternate Universe Project TRO
+</td>
+<td
+ align="left" 
+>
+Sturmkrahe
+</td>
+<td
+ align="center" 
+>
+65
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+5
+</td>
+<td
+ align="center" 
+>
+5
+</td>
+<td
+ align="right" 
+>
+8/10/2008
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2010';" 
+
+>
+
+<td
+ align="left" 
+>
+Seriously lost in space
+</td>
+<td
+ align="left" 
+>
+Me
+</td>
+<td
+ align="center" 
+>
+9
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+11/11/2008
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2013';" 
+
+>
+
+<td
+ align="left" 
+>
+Schaar's Folly Militia Compound
+</td>
+<td
+ align="left" 
+>
+Captain Adriano Tarssen
+</td>
+<td
+ align="center" 
+>
+13
+</td>
+<td
+ align="center" 
+>
+8
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+11/16/2008
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2055';" 
+
+>
+
+<td
+ align="left" 
+>
+Solarian Metallurgical Group
+</td>
+<td
+ align="left" 
+>
+Toby
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+1/8/2009
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2069';" 
+
+>
+
+<td
+ align="left" 
+>
+Sgian Dubh War Machines
+</td>
+<td
+ align="left" 
+>
+Victoria McTines
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+2/5/2009
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2071';" 
+
+>
+
+<td
+ align="left" 
+>
+Stickerburr Technologies
+</td>
+<td
+ align="left" 
+>
+Nathaniel Hinkley
+</td>
+<td
+ align="center" 
+>
+21
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="right" 
+>
+2/12/2009
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2075';" 
+
+>
+
+<td
+ align="left" 
+>
+Smoking Gun Customs
+</td>
+<td
+ align="left" 
+>
+Demarco Gracie
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+2/19/2009
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2129';" 
+
+>
+
+<td
+ align="left" 
+>
+Shemesh Metal Works, Inc.
+</td>
+<td
+ align="left" 
+>
+Zball
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+7/11/2009
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2132';" 
+
+>
+
+<td
+ align="left" 
+>
+Silverstone BattleMechWorks
+</td>
+<td
+ align="left" 
+>
+Thomas Narance
+</td>
+<td
+ align="center" 
+>
+4
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+7/14/2009
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2139';" 
+
+>
+
+<td
+ align="left" 
+>
+Spartan Industries
+</td>
+<td
+ align="left" 
+>
+Frank Stuart
+</td>
+<td
+ align="center" 
+>
+7
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+8/4/2009
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2140';" 
+
+>
+
+<td
+ align="left" 
+>
+Solaris Duel Stables
+</td>
+<td
+ align="left" 
+>
+Kit
+</td>
+<td
+ align="center" 
+>
+5
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+8/6/2009
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2159';" 
+
+>
+
+<td
+ align="left" 
+>
+Sword of Fire
+</td>
+<td
+ align="left" 
+>
+Crystal Cougar
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+9/18/2009
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2169';" 
+
+>
+
+<td
+ align="left" 
+>
+S.t. Mekanics
+</td>
+<td
+ align="left" 
+>
+Conamin
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+10/12/2009
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2171';" 
+
+>
+
+<td
+ align="left" 
+>
+Solaris Data Storage Facility Theta
+</td>
+<td
+ align="left" 
+>
+Grand Master Liam "Wild Bill" Hicock
+</td>
+<td
+ align="center" 
+>
+8
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+10/14/2009
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2187';" 
+
+>
+
+<td
+ align="left" 
+>
+SLDF Bureau of Naval Research
+</td>
+<td
+ align="left" 
+>
+R. Adm. Patrick Campbell (ret.)
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+12/15/2009
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2202';" 
+
+>
+
+<td
+ align="left" 
+>
+Shattered Dawn Mech and Vee
+</td>
+<td
+ align="left" 
+>
+serack
+</td>
+<td
+ align="center" 
+>
+11
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+1/14/2010
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2219';" 
+
+>
+
+<td
+ align="left" 
+>
+Surefire Solutions
+</td>
+<td
+ align="left" 
+>
+William Wallace
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="right" 
+>
+2/18/2010
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2226';" 
+
+>
+
+<td
+ align="left" 
+>
+Specialty Mech's
+</td>
+<td
+ align="left" 
+>
+Phantaskippy
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+2/28/2010
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2234';" 
+
+>
+
+<td
+ align="left" 
+>
+Steel Golem Stables
+</td>
+<td
+ align="left" 
+>
+Stable Master Jerome Perian 
+</td>
+<td
+ align="center" 
+>
+5
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+5
+</td>
+<td
+ align="center" 
+>
+3
+</td>
+<td
+ align="right" 
+>
+3/10/2010
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2239';" 
+
+>
+
+<td
+ align="left" 
+>
+S. & A.W.E. Empire Company
+</td>
+<td
+ align="left" 
+>
+Don Terrace
+</td>
+<td
+ align="center" 
+>
+14
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+3/20/2010
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2240';" 
+
+>
+
+<td
+ align="left" 
+>
+Shock and A.W.E. Custom Industrialmechs, LTD.
+</td>
+<td
+ align="left" 
+>
+Don Terrace
+</td>
+<td
+ align="center" 
+>
+10
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+3/20/2010
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2241';" 
+
+>
+
+<td
+ align="left" 
+>
+S. & A.W.E. Intelligence Reports
+</td>
+<td
+ align="left" 
+>
+Don Terrace
+</td>
+<td
+ align="center" 
+>
+21
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="right" 
+>
+3/20/2010
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2242';" 
+
+>
+
+<td
+ align="left" 
+>
+Stoopid Fantasymechs
+</td>
+<td
+ align="left" 
+>
+Donteras
+</td>
+<td
+ align="center" 
+>
+23
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+3/20/2010
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2246';" 
+
+>
+
+<td
+ align="left" 
+>
+StandardDeviations
+</td>
+<td
+ align="left" 
+>
+StandardDeviation
+</td>
+<td
+ align="center" 
+>
+14
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="right" 
+>
+3/29/2010
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2248';" 
+
+>
+
+<td
+ align="left" 
+>
+Succession Wars Historical Archive
+</td>
+<td
+ align="left" 
+>
+Sturm-Krahe
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+4/4/2010
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2267';" 
+
+>
+
+<td
+ align="left" 
+>
+SLDF "Lost" and "Found"
+</td>
+<td
+ align="left" 
+>
+Adept XIII-Tau James Russell
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+3
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+5
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="right" 
+>
+4/27/2010
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2288';" 
+
+>
+
+<td
+ align="left" 
+>
+Snow Raven Customs
+</td>
+<td
+ align="left" 
+>
+GreyGriffin
+</td>
+<td
+ align="center" 
+>
+8
+</td>
+<td
+ align="center" 
+>
+3
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+6/17/2010
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2298';" 
+
+>
+
+<td
+ align="left" 
+>
+Simplified Design Company
+</td>
+<td
+ align="left" 
+>
+Xavier and Fiona Sanderson
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+7/4/2010
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2301';" 
+
+>
+
+<td
+ align="left" 
+>
+Sturm's Random Crazy Stuff... and Contest entries
+</td>
+<td
+ align="left" 
+>
+Sturm
+</td>
+<td
+ align="center" 
+>
+6
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="right" 
+>
+7/9/2010
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2303';" 
+
+>
+
+<td
+ align="left" 
+>
+Strana Mechty Mili Tech
+</td>
+<td
+ align="left" 
+>
+Tinman
+</td>
+<td
+ align="center" 
+>
+3
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+7/12/2010
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2347';" 
+
+>
+
+<td
+ align="left" 
+>
+Steeles Engineering Inc.
+</td>
+<td
+ align="left" 
+>
+"Hex" Walker
+</td>
+<td
+ align="center" 
+>
+4
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+8/29/2010
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2394';" 
+
+>
+
+<td
+ align="left" 
+>
+Steel Typoon Defence Inc.
+</td>
+<td
+ align="left" 
+>
+Roy Davion-Falo
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+2/28/2011
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2425';" 
+
+>
+
+<td
+ align="left" 
+>
+Shadow Bot
+</td>
+<td
+ align="left" 
+>
+Hotagi
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+6/22/2011
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2429';" 
+
+>
+
+<td
+ align="left" 
+>
+Symphony War Works
+</td>
+<td
+ align="left" 
+>
+Jase Harmony
+</td>
+<td
+ align="center" 
+>
+22
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="right" 
+>
+7/1/2011
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2439';" 
+
+>
+
+<td
+ align="left" 
+>
+Sorano's Mech Designs
+</td>
+<td
+ align="left" 
+>
+James "Dr. Jekyll" Sorano
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+7/26/2011
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2446';" 
+
+>
+
+<td
+ align="left" 
+>
+sunbird
+</td>
+<td
+ align="left" 
+>
+crush
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+8/5/2011
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2455';" 
+
+>
+
+<td
+ align="left" 
+>
+Serren Pirate Inventory
+</td>
+<td
+ align="left" 
+>
+Vector Lazarus
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+8/19/2011
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2456';" 
+
+>
+
+<td
+ align="left" 
+>
+Star Adder Armory
+</td>
+<td
+ align="left" 
+>
+N/A
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+8/25/2011
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2458';" 
+
+>
+
+<td
+ align="left" 
+>
+Sphere Chucker
+</td>
+<td
+ align="left" 
+>
+Anathema
+</td>
+<td
+ align="center" 
+>
+3
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+8/31/2011
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2475';" 
+
+>
+
+<td
+ align="left" 
+>
+S.E.I.
+</td>
+<td
+ align="left" 
+>
+Nurya Phyrohs
+</td>
+<td
+ align="center" 
+>
+16
+</td>
+<td
+ align="center" 
+>
+3
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="right" 
+>
+9/28/2011
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2490';" 
+
+>
+
+<td
+ align="left" 
+>
+Sun Transports
+</td>
+<td
+ align="left" 
+>
+Qun QI'yaH
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+11/15/2011
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2508';" 
+
+>
+
+<td
+ align="left" 
+>
+Solus Irae
+</td>
+<td
+ align="left" 
+>
+Osric Lancaster
+</td>
+<td
+ align="center" 
+>
+14
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+1/8/2012
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2529';" 
+
+>
+
+<td
+ align="left" 
+>
+Sarif Warworks and Industries
+</td>
+<td
+ align="left" 
+>
+Adam Jensen
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+3/18/2012
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2536';" 
+
+>
+
+<td
+ align="left" 
+>
+solkanar skunkworks
+</td>
+<td
+ align="left" 
+>
+solkanar
+</td>
+<td
+ align="center" 
+>
+13
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+3/28/2012
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2547';" 
+
+>
+
+<td
+ align="left" 
+>
+Scorpion's Nest
+</td>
+<td
+ align="left" 
+>
+Khan Arminas
+</td>
+<td
+ align="center" 
+>
+10
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+5
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="right" 
+>
+5/5/2012
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2553';" 
+
+>
+
+<td
+ align="left" 
+>
+Sova Industries
+</td>
+<td
+ align="left" 
+>
+Albert Sova
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+5/22/2012
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2572';" 
+
+>
+
+<td
+ align="left" 
+>
+Siemens Mechbau GmbH
+</td>
+<td
+ align="left" 
+>
+Lutz Bertling
+</td>
+<td
+ align="center" 
+>
+5
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="right" 
+>
+7/3/2012
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2574';" 
+
+>
+
+<td
+ align="left" 
+>
+Scorpion WAKAMOLE Expeditionary Force
+</td>
+<td
+ align="left" 
+>
+Seeker Vladimir Elam
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+7/9/2012
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2582';" 
+
+>
+
+<td
+ align="left" 
+>
+Sarao Steelworks
+</td>
+<td
+ align="left" 
+>
+Domingo Monumento
+</td>
+<td
+ align="center" 
+>
+29
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+9/2/2012
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2587';" 
+
+>
+
+<td
+ align="left" 
+>
+Sarao Steelworks - Emporia
+</td>
+<td
+ align="left" 
+>
+Domingo Monumento
+</td>
+<td
+ align="center" 
+>
+6
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+9/22/2012
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2603';" 
+
+>
+
+<td
+ align="left" 
+>
+Soaring Eagle
+</td>
+<td
+ align="left" 
+>
+Gryphon
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+11/15/2012
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2658';" 
+
+>
+
+<td
+ align="left" 
+>
+Star League Redux
+</td>
+<td
+ align="left" 
+>
+Breetai
+</td>
+<td
+ align="center" 
+>
+23
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+4/18/2013
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2659';" 
+
+>
+
+<td
+ align="left" 
+>
+SLTAD Prototype Armories
+</td>
+<td
+ align="left" 
+>
+Knight Cain
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+4/28/2013
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2665';" 
+
+>
+
+<td
+ align="left" 
+>
+Steel Talons Labs
+</td>
+<td
+ align="left" 
+>
+Josh Mitchell
+</td>
+<td
+ align="center" 
+>
+8
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+5/17/2013
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2685';" 
+
+>
+
+<td
+ align="left" 
+>
+Stormwind Armor Works 
+</td>
+<td
+ align="left" 
+>
+David Tessa 
+</td>
+<td
+ align="center" 
+>
+5
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+5
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="right" 
+>
+10/14/2013
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2688';" 
+
+>
+
+<td
+ align="left" 
+>
+Sarao Steelworks - Streator
+</td>
+<td
+ align="left" 
+>
+Solomon Ortigas-Monumento
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+11/1/2013
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2714';" 
+
+>
+
+<td
+ align="left" 
+>
+Shadows Dancing
+</td>
+<td
+ align="left" 
+>
+Lux Tenebraeque
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+3/2/2014
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2727';" 
+
+>
+
+<td
+ align="left" 
+>
+Strategic Systems Incorporated
+</td>
+<td
+ align="left" 
+>
+Carl Steinmann
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="right" 
+>
+4/27/2014
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Armory/ArmoryInfo.asp?ID=2728';" 
+
+>
+
+<td
+ align="left" 
+>
+Sheol Forge
+</td>
+<td
+ align="left" 
+>
+Komyrrik
+</td>
+<td
+ align="center" 
+>
+21
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+4/29/2014
+</td>
+</tr>
+</tbody>
+</table>
+
+	<div class="Left PagingText">1 - 109 of 109</div>
+	<br clear="all" />
+		<br />
+    </td>
+  </tr>
+  </tbody>
+  <tfoot>
+  <tr>
+    <td align="center"><a href="#TopOfPage"><img src="/Boards/images/icon_go_up.gif" border="0" alt="" /></a></td>
+    <td><span class="Copyright">Copyright &copy; 2014 Solaris7 Industries.&nbsp; All Rights Reserved</span></td>
+  </tr>
+  <tr>
+    <td colspan="2">
+    <br /><span class="Copyright">WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video 
+    and/or any proprietary material used in connection with the game <b><i>Classic BattleTech</i></b>. WizKids, LLC has granted permission to 
+    Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but 
+    does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever.</span></td>
+  </tr>
+  </tfoot>
+</table>
+<a href="http://www.milonic.com" class="Milonic">http://www.milonic.com</a>
+<script src="http://www.google-analytics.com/urchin.js" type="text/javascript"></script>
+<script type="text/javascript">
+_uacct = "UA-50063-2";
+//urchinTracker();
+</script>
+</body>
+</html>

@@ -1,0 +1,275 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10031
+WAYBACK CAPTURE: 20080531172121
+FILE: pages/solaris7/s7_design_battlemech_10031.html
+TITLE: Security mech a
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10031
+WEDNESDAY, MAY 28, 2008
+50 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10031]
+Security mech a |
+Level: |
+Custom
+Level 2
+/ 3067 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+30
+Tons |
+Designer: |
+Tigershark
+|
+Armory: |
+American Arms Incorparated
+|
+|
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE AUGUST
+17, 3067 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Security mech l |
+Tech: |
+Inner Sphere / 3067 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+30 tons |
+Chassis: |
+Standard |
+Power Plant: |
+120 Ford Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+3 McCloud Specials Standard Jump Jets |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+6 M100 Heavy Machine Guns
+2 Aberdovey Mk III Medium Lasers
+1 Marklin Mini Missile Pack SRM 2 (OS)
+Manufacturer:    American Arms Incorperated
+Location:    Terra
+Communications System:    CurtissComm Mk I
+Targeting & Tracking System: Army Corporation Type 29K
+Overview:
+a cheap garrison or security mech was needed to round out American Artms's noticicbly high medium and assault class mech production. The mech would have to be in the 20 to 30ton class and rely mainly on machine guns to do its job. The resulting machine while slow for its weight class was still acceptalbe given the urban eniviorment it would be performing in.
+Capabilities:
+This machine if fairly lightly armed with six machine guns for anti-infantry operations as well as a oneshot SRM2. Two medium lasers provide the heavy firepower of this design. Jumjets alow for more flexablility in urban combat.
+Variants:
+A pulse laser variant with double heatsinks is in the works.
+Type/Model: |
+Security mech l |
+Mass: |
+30 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+51 pts Standard |
+0 |
+3.00 |
+Engine: |
+120 |
+6 |
+4.00 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+3 |
+|
+|
+Heat Sinks: |
+10 Single |
+6 |
+.00 |
+(Heat Sink Loc: 1 LA, 1 RA, 2 LT, 2 RT) |
+Gyro: |
+|
+4 |
+2.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+105 pts Ferro-Fibrous |
+14 |
+6.00 |
+(Armor Crit Loc: 2 LA, 3 RA, 4 LT, 3 RT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+10 |
+15 |
+|
+Center Torso (Rear): |
+|
+5 |
+|
+L/R Side Torso: |
+7 |
+10/10 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+5 |
+10/10 |
+|
+L/R Leg: |
+7 |
+14/14 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 Machine Guns |
+RA |
+0 |
+600 |
+5 |
+4.00 |
+(Ammo Loc: 1 LT, 2 RT) |
+2 Machine Guns |
+LA |
+0 |
+|
+2 |
+1.00 |
+1 Medium Laser |
+LA |
+3 |
+|
+1 |
+1.00 |
+1 SRM 2 (OS) |
+RT |
+2 |
+|
+1 |
+1.50 |
+1 Machine Gun |
+LT |
+0 |
+|
+1 |
+.50 |
+1 Machine Gun |
+CT |
+0 |
+|
+1 |
+.50 |
+1 Medium Laser |
+HD |
+3 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+LT RT |
+|
+|
+2 |
+1.00 |
+3 Standard Jump Jets: |
+|
+|
+|
+3 |
+1.50 |
+(Jump Jet Loc: 1 CT, 1 LL, 1 RL) |
+TOTALS: |
+|
+6 |
+|
+68 |
+30.00 |
+Crits & Tons Left: |
+|
+|
+|
+10 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+2,143,440 C-Bills |
+Battle Value: |
+573 |
+Cost per BV: |
+3,740.73 |
+Weapon Value: |
+287 / 287 (Ratio = .50 / .50) |
+Damage Factors:     |
+SRDmg = 14; MRDmg = 2; LRDmg = 0 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 3/1/-,    Overheat: 0 |
+|
+Class: ML,    Point Value: 6 |
+Created with HeavyMetal Pro
+|
+User Reviews
+5/28/2008
+Prince of Darkness
+For it's proposed role, it is extremely overpriced. I'd take LIS's idea but turn it down to level 1- 100 MG bullets, SRM 2 with infernos, 3 machine guns, another Jump jet, and remove all the level 2 tech for standard stuff. I'd then try for a large laser.
+5/28/2008
+LostInSpace
+I'll echo everyone else. 600 rounds for six MGs is way too much. You could get away with a half-ton lot (100 rounds, 16 shots each) for all six and have plenty to last until this thing is destroyed or the battle is over. You'll then have plenty of tonnage to play around with, maybe remove one of the CASE systems and replace it with the other half-ton to make the SRM-2 a non-OS launcher? Add more armor? Up to you.
+5/28/2008
+Toodles
+if it is an security mech you are wanting to make, then go with an ICE to reduce costs, plus a utilitymech structure to shave off some more of the cost. since it is an urban enviroment, i think a suitable speeed would be about 3/5 to 4/6, and not much higher above that.
+5/28/2008
+Prime
+If you're looking for a cheap mech, Ferro-Fibrous and CASE are expensive. You'd be better off dropping them. you can also afford to cut back on the MG ammo, say 1.5 tons instead of 3. This gives you enough tonnage to add a jump jet, upgrade to 6.5 tons regular armor, and upgrade the SRM2 Oneshot to a standard SRM4. All this, and the mech is slightly cheaper.
+5/28/2008
+Ice Hellion
+A cheap 'Mech? It costs around 1.5 UrbanMech.
+Why is it carrying 600 rounds of ammo for the Machine Guns? This is not a good thing to have when things are heating up.

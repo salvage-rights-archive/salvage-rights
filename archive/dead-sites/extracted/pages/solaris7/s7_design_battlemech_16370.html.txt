@@ -1,0 +1,86 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=16370
+WAYBACK CAPTURE: 20111221055151
+FILE: pages/solaris7/s7_design_battlemech_16370.html
+TITLE: Cicada CDA-4A
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #16370
+THURSDAY, NOVEMBER 24, 2011
+77 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=16370 ]
+Cicada CDA-4A
+Level: Custom Level 2 / 3050
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 40 Tons
+Designer: master arminas
+Armory: The REAL TRO 3050
+Cicada CDA-4A
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3050 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 320 Fusion Engine |
+Cruising Speed: | 86.4 km/h |
+Maximum Speed: | 129.6 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Unknown Ferro-Fibrous |
+Armament: |
+3 Medium Lasers |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+The Cicada was an experimental BattleMech that was intended to make a double-sized Locust: just as fast, carrying similar weaponry, and possessing heavier armor. In that regard, it was widely seen as a failure, having the same armor and less weapons, but with a price tag more twice that of the older Locust.
+Still, the 'Mech was reasonably effective in the scout role, and has remained in limited production to this day in the Free Worlds League and the Capellan Confederation.
+The Free Worlds League CDA-4A model uses endo-steel internal structure and 5.5 tons of ferro-fibrous armor plating (71.53% of maximum) to correct many of the original flaws in the design. The weight savings gained through the use of these materials allowed the design team to increase overall armor protection by nearly 50% and finally manage to acheive the same weapons payload as the LCT-series Locust. The small laser was replaced with a third medium laser, giving the new Cicada a solid punch for such a fast-moving BattleMech.
+Final cost is 3,910,667 C-bills with a BV of 848.
+Technology Base: | Inner Sphere | 40.00 tons |
+Chassis Config: | Biped | Cost: | 3,910,667 C-Bills |
+BV2: | 848 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 2.00 |
+Internal Locations: 3 LT, 3 RT, 3 LA, 3 RA, 1 LL, 1 RL |
+Engine: | 320 | Fusion Engine | 22.50 |
+Walking MP: | 8 |
+Running MP: | 12 |
+Jumping MP: | 0 |
+Heat Sinks: | 10 - Single (10 in engine) | 0.00 |
+Gyro: | Standard | 4.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: | 98 points - Ferro-Fibrous | 5.50 |
+Armor Locations: 3 LT, 3 RT, 3 LA, 3 RA, 1 LL, 1 RL |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 12 | 12 |
+Center Torso (rear): | | 5 |
+R/L Torso: | 10 | 10 |
+R/L Torso (rear): | | 4 |
+R/L Arm: | 6 | 10 |
+R/L Leg: | 10 | 12 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Medium Laser | RA | 3 | 1 | 1.00 |
+Medium Laser | LA | 3 | 1 | 1.00 |
+Medium Laser | CT | 3 | 1 | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 3 | Points: 8 |
+8 | 2 | 2 | 0 | 0 | 2 | 0 | Structure: 3 | |
+Special Abilities: ENE, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+12/6/2011
+Ice Hellion
+A bigger, more expensive Locust.
+11/26/2011
+Donteras
+With a standard engine, the best size for this speed is 30 tons.
+11/25/2011
+jadedtoxicpixie
+It's still an over weight, over expensive Locust but at least it's now got bite and a thicker skin!

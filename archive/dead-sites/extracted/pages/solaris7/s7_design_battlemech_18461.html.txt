@@ -1,0 +1,194 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18461
+WAYBACK CAPTURE: 20131208080938
+FILE: pages/solaris7/s7_design_battlemech_18461.html
+TITLE: Marksman MRK-L
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18461
+TUESDAY, JULY 16, 2013
+261 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18461 ]
+Marksman MRK-L
+Level: Custom Level 1 / 2750
+Era [Rules]: Age of War/Star League [Introductory]
+Technology: Inner Sphere  Biped
+Tonnage: 60 Tons
+Designer: DeepEcho
+Armory: LCAF Historical Archives
+Faction Availability
+Marksman MRK-L
+Rules Level: |
+Introductory |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+2700 |
+Extinct By: |
+2800s |
+Chassis: |
+MRK4 Standard |
+Power Plant: |
+Pitban 240 Fusion Engine |
+Cruising Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+Various |
+Jump Capacity: |
+120 meters |
+Armor: |
+Various Standard Armor |
+Armament: |
+1 Parti-Kill Heavy Cannon PPC |
+1 Armstrong J11 Autocannon/5
+|
+2 Machine Guns (Various) |
+Manufacturer: |
+Various |
+Primary Factory: |
+Various |
+Communications System: |
+Various |
+Targeting and Tracking System: |
+Various |
+Overview
+For additional information, see Marksman MRK-U entry.
+Reference: Star League Quartermaster Technology Assessment Department 2722 Marksman Performance Report
+Archivist's Note: "Nuts and Bolts" Heavy competition Phase I entrant
+Technology Base: |
+Inner Sphere |
+60.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+4,954,560 C-Bills |
+BV2: |
+1,200 |
+Tech Rating/Era Availability: |
+D/C-E-D |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+6.00 |
+Engine: |
+240 |
+Fusion Engine |
+11.50 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 2 LT, 2 RT |
+4.00 |
+Heat Sinks: |
+13 - Single (9 in engine) |
+3.00 |
+Heat Sink Locations: 2 CT, 1 LL, 1 RL |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+192 points - Standard Armor |
+12.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+20 |
+34 |
+Center Torso (rear): |
+|
+5 |
+R/L Torso: |
+14 |
+22 |
+R/L Torso (rear): |
+|
+5 |
+R/L Arm: |
+10 |
+18 |
+R/L Leg: |
+14 |
+27 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Autocannon/5 |
+RT |
+1 |
+4 |
+8.00 |
+PPC |
+LT |
+10 |
+3 |
+7.00 |
+Machine Gun |
+RA |
+0 |
+1 |
+0.50 |
+Machine Gun |
+LA |
+0 |
+1 |
+0.50 |
+@AC/5 (20) |
+HD |
+-- |
+1 |
+1.00 |
+@MG (1/2) (100) |
+RA |
+-- |
+1 |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 6 |
+Points: 12 |
+4j |
+2 |
+2 |
+2 |
+0 |
+3 |
+0 |
+Structure: 5 |
+|
+Special Abilities: SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+7/16/2013
+Warhawk
+Solid design, though the ammo placement in the head is a bit unconventional. Certainly not a 'Mech that will overheat easily though.
+Design Updated on 7/16/2013 1:00:09 AM
+Design Updated on 7/16/2013 12:44:56 AM

@@ -1,0 +1,79 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponlist.asp?CompanyID=178
+WAYBACK CAPTURE: 20001010171746
+FILE: pages/solaris7/s7_list_old-weapons-weaponlist-companyid-178.html
+TITLE: Solaris7 list: old weapons weaponlist companyid 178
+
+|
+|
+|
+|
+|
+|
+Name |
+Heat |
+Damage |
+Type |
+Rating |
+45mm Chain Gun |
+3 |
+3 |
+BattleMech |
+|
+Firebolt Missile Launcher |
+4 |
+8 |
+BattleMech |
+|
+MicroMissile LRM-10 |
+6 |
+1/m |
+BattleMech |
+|
+MicroMissile LRM-15 |
+7 |
+1/m |
+BattleMech |
+|
+MicroMissile LRM-20 |
+9 |
+1/m |
+BattleMech |
+|
+MicroMissile LRM-5 |
+3 |
+1/m |
+BattleMech |
+|
+Multihead Rocket Launcher |
+3 |
+2/missile |
+BattleMech |
+|
+Pulse Cannon |
+8 |
+12 |
+BattleMech |
+|
+Sniper Rifle |
+5 |
+3 |
+BattleMech |
+|
+|
+Fire Blossom (Large) |
+0 |
+20/grenade |
+Naval |
+5 |
+Fire Blossom (Small) |
+0 |
+10/grenade |
+Naval |
+5 |
+|
+|
+|
+|
+|
+|
+|

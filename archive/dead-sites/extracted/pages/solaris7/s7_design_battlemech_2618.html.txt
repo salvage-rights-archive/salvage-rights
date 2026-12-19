@@ -1,0 +1,160 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2618
+WAYBACK CAPTURE: 20050507065518
+FILE: pages/solaris7/s7_design_battlemech_2618.html
+TITLE: Scorpion AN SCP-1N-AN
+
+Scorpion AN - SCP-1N-AN : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2618
+WEDNESDAY, JANUARY 05, 2005
+66 DOWNLOADS
+Scorpion AN SCP-1N-AN |
+Level: |
+Custom Level 1 / 3026 |
+Technology: |
+Inner Sphere Quad |
+Tonnage: |
+55 Tons |
+Designer: |
+Enigma |
+Armory: |
+Armington Munitions |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE FEBRUARY 1, 3026 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+|
+|
+Scorpin SCP-1N-AN
+BattleMech Technical Readout
+Scorpin SCP-1N-AN
+Mass: 55 tons
+Chassis: Standard
+Power Plant: Vault Fusecore 275
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Armington Bastion Mdm
+Armament:
+2 Armington 66mm Six-shot SRM
+1 Magna MK III Large Laser
+2 Magna MK II Medium Lasers
+6 Armington 20mm Falconet
+Manufacturer(s):
+Armington Munitions
+Communications System: GRPNTR Groundpainter 5
+Targeting & Tracking System: Garret GRNDTRK 9
+Overview:
+The Scorpion is an unpopular design that has few
+proponents. During the early 3020's House Stiener began
+scrapping it's supply of Scorpions for spare parts. It was
+during this time Armington Munitions was approached by
+Captian Adam Neevil. In order to save his family mech
+from the scrap pile, he opted to resign his commision and
+started a combat engineering mercenary company.
+One of the features that he wanted incorporated into his
+mech was the ability to get down next to his men. To this
+end, Armington Munitions engineers designed a special
+hydrolic system for the mechs' legs. When engaged the
+mech will lower the its' body to half a meter above the
+ground. These special hydrolics will only work when the
+mech is at a complete stop and when engaged do not
+allow any movement of the mech.
+Next thing on the list of modifications was a change in
+speed and weapon loadout. Since he was to work with
+the engineers, Captian Neevil wanted weapons that could
+be used in the mission objectives. So the PPC was
+removed and replaced with the Magna MKIII large laser.
+Next, he thought the top speed of the mech would leave
+his engineers exposed. So he wanted to drop the top
+speed. This was done by the installation of the locally
+produced Vault Fusecore 275. With the extra space this
+created, Armington Munitions was able to increase the
+amount of firepower of the mech. Installation of a second
+SRM 6 rack and 2 Magna MKII medium laser proceded.
+To keep enemy infantry at bay, Captian Neevil requested
+the addition of machine guns. Armington Munitions
+provided him with six of the 20mm Falconets. This
+provides the mech with extreme close in firepower.
+Currently, Captian Neevil and his engineering company are
+in the employ of House Davion. Working on clearing up
+rubble from the recent battles between House Laio and
+House Davion. His mech has seen many close combat
+missions in built up areas, surprising many enemys when
+they clsoe the gap. No plans for mass production of this
+model are planned by Armington Munitions.
+Type: Scorpin SCP-1N-AN
+Technology Base: Inner Sphere Level 1 Custom
+Tonnage: 55
+| | | | | |
+Equipment | | Mass |
+Internal Structure: | | | | 5.5 |
+Engine: | 275 | | | 15.5 |
+| Walking MP: | 5 |
+| Running MP: | 8 |
+| Jumping MP: | 0 |
+Heat Sinks: | 10 | | | 0.0 |
+Gyro: | | | | 3.0 |
+Cockpit: | | | | 3.0 |
+Armor Factor: | 112 | | | 7.0 |
+| | Internal | Armor |
+| | Structure | Value |
+| Head: | 3 | 9 |
+| Center Torso: | 18 | 14 |
+| Center Torso (Rear): | | 5 |
+| R/L Torso: | 13 | 11 |
+| R/L Torso (Rear): | | 3 |
+| R/L Arm: | 13 | 14 |
+| R/L Leg: | 13 | 14 |
+BV : 716 Cost : 4690818
+Weapons and Ammo | | Location | Critical | Heat | Mass |
+Large Laser | | RT | 2 | 8 | 5.0 |
+SRM-6 | | RT | 2 | 4 | 3.0 |
+@SRM-6 (30) | | RT | 2 | 0 | 2.0 |
+SRM-6 | | LT | 2 | 4 | 3.0 |
+@SRM-6 (30) | | LT | 2 | 0 | 2.0 |
+Machine Gun | | RT | 1 | 0 | 0.5 |
+Machine Gun | | RT | 1 | 0 | 0.5 |
+Machine Gun | | RT | 1 | 0 | 0.5 |
+Machine Gun | | LT | 1 | 0 | 0.5 |
+Machine Gun | | LT | 1 | 0 | 0.5 |
+Machine Gun | | LT | 1 | 0 | 0.5 |
+@Machine Gun (200) | | CT | 1 | 0 | 1.0 |
+Medium Laser | | RT | 1 | 3 | 1.0 |
+Medium Laser | | LT | 1 | 3 | 1.0 |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Lord Cain |
+0 |
+1/10/2005 |
+|
+I hate the Mechwarrior PC games that make the MG appear to be the greatest weapons you can load onto some poor mech thinking you can rush up and 'plink' an enemy to death. If you want that kind of firepower, just scrap the other weapons and install the LL and four (4) SRM 6 launchers instead. Yes it will create 16 points of heat but you can ditch the LL to make up for it. Way more damage from the SRM's than the LL and the MG combined. More reliable too. That 3 hex maximum range looks ok on paper but when you try and manouver next to some enemy and they don't want to just sit still and take their bullet bath, the idea of six machineguns drops out due to the range. If this thing moved 6-9 or 7-11 they might be okey-dokey. Otherwise it won't be able to close fast enough to bring the pop-guns into play.
+Cain |
+Modok |
+2 |
+1/8/2005 |
+|
+Its not an efficent design. 2 tons of ammo per SSrm! a walking bomb with all that ammo, I would drop the ammo to each srm 6 to one ton each, change the Mg ammo to 1/2 ton and add ARMOR.
+I disagree with changin out the mg's for flamers any gain in tonnage would be lost in trying to add heat sinks. |
+Ice Hellion |
+0 |
+1/6/2005 |
+|
+A bit too slow for a Scorpion but why not?
+The fluff has some interesting things in it (I like the potential of lowering to the level of the engineers).
+However, I think that you are wasting your Medium Lasers since you cannot efficiently fire them. Maybe you should drop them for two tons more of armor, which is lacking on this design, especially if you are going to support engineers.
+You could also use flamer(s) to increase the ratio MG/ammo and provide a helping "hand" when needed. |
+|

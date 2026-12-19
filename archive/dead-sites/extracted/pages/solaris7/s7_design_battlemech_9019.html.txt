@@ -1,0 +1,488 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9019
+WAYBACK CAPTURE: 20071011152722
+FILE: pages/solaris7/s7_design_battlemech_9019.html
+TITLE: Razvedki SAW-004
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9019
+MONDAY, SEPTEMBER 24, 2007
+UPDATE: 9/24/2007
+34 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9019]
+|
+Razvedki SAW-004 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Biped |
+Tonnage: |
+50 Tons |
+Designer: |
+Queek One-Eye |
+Armory: |
+Strelkovy Armour Works |
+|
+Faction Availability |
+All Factions |
+Tags |
+Omni |
+|
+BATTLEROM IMAGE SEPTEMBER 20, 3067 |
+** FOR ISF USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+SAW-004 Razvedki
+Mass: 50 tons
+Chassis: SAW-OME01
+Power Plant: Clan 350 XL
+Cruising Speed: 75.6 km/h
+Maximum Speed: 118.8 km/h
+Jump Jets: 7x Il2m
+Jump Capacity: 210 meters
+Armor: SAW-C Ferro-Fibrous
+Armament:
+Various
+Manufacturer(s):
+Strelkovy Armour Works
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+Overview:
+User M.K. (2) demanded from our scientists an omni
+design for Strelkovy's growing catalouge and that is what
+he got. The SAW-004 Razvedki is built to accept
+standard clan omni-equipments and the standard
+configurations provide the buyer with a variety of different
+weapons. The primary configuration is built as a fast
+raiding mech, putting as much fire on a target as possible
+and then getting out of there, much like a Cossack. Alt A
+is also fairly similar to the primary config but is primarily an
+energy based design. Alt B is meant to provide anti-
+infantry support, with the BM-10 pack usually loaded with
+fragmentation rounds and is the most common variant
+with Homeguard units using the "Gvardetskiy Strelkovy"
+program. Alt C is a missile boat with a mix of BM-10 and
+BM-S4 launchers and a pair of lasers as backup. Alt D is a
+scout design equiped with superior coms and sensors. Alt
+D carries only one weapon, a 76mm F-34L equiped with
+superior targeting software to provide maximum accuracy.
+All these variants are available for under 17,000,000 c-bills
+and are available under the "Gvardeyskiy Strelkovy"
+program.
+Type: SAW-004 Razvedki
+Technology Base: Clan Custom
+Tonnage: 50
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+Mass |
+Internal Structure: |
+ES |
+|
+|
+2.5 |
+Engine: |
+350 XL |
+|
+|
+15.0 |
+|
+Walking MP: |
+7 |
+|
+Running MP: |
+11 [14] |
+|
+Jumping MP: |
+7 |
+Heat Sinks: |
+10 [20] |
+|
+|
+0.0 |
+Gyro: |
+|
+|
+|
+4.0 |
+Cockpit: |
+|
+|
+|
+3.0 |
+Armor Factor: |
+173 FF |
+|
+|
+9.0 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+24 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+R/L Torso: |
+12 |
+18 |
+|
+R/L Torso (Rear): |
+|
+6 |
+|
+R/L Arm: |
+8 |
+16 |
+|
+R/L Leg: |
+12 |
+24 |
+Fixed Configuration
+BV : 674 Cost : 14783751
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+Jump Jet(s) |
+|
+CT |
+1 |
+0 |
+0.5 |
+3 Jump Jet(s) |
+|
+LT |
+3 |
+0 |
+1.5 |
+3 Jump Jet(s) |
+|
+RT |
+3 |
+0 |
+1.5 |
+2 MASC |
+|
+RT |
+2 |
+0 |
+2.0 |
+Primary Configuration
+BV : 1695 Cost : 15531876
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+Ultra AC/5 |
+|
+LT |
+3 |
+1 |
+7.0 |
+@Ultra AC/5 (20) |
+|
+LT |
+1 |
+0 |
+1.0 |
+Medium Pulse Laser |
+|
+RT |
+1 |
+4 |
+2.0 |
+ER Medium Laser |
+|
+RT |
+1 |
+5 |
+1.0 |
+Alternate Configuration A
+BV : 2020 Cost : 15298439
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+Medium Pulse Laser |
+|
+RA |
+1 |
+4 |
+2.0 |
+Medium Pulse Laser |
+|
+RA |
+1 |
+4 |
+2.0 |
+Medium Pulse Laser |
+|
+LA |
+1 |
+4 |
+2.0 |
+Medium Pulse Laser |
+|
+LA |
+1 |
+4 |
+2.0 |
+ER Small Laser |
+|
+RT |
+1 |
+2 |
+0.5 |
+ER Small Laser |
+|
+RT |
+1 |
+2 |
+0.5 |
+Dbl Heat Sink(s) |
+|
+LT |
+2 |
+0 |
+1.0 |
+Dbl Heat Sink(s) |
+|
+LT |
+2 |
+0 |
+1.0 |
+Alternate Configuration B
+BV : 1755 Cost : 15798126
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+LRM-10 |
+|
+LT |
+1 |
+4 |
+2.5 |
+LRM-10 |
+|
+RT |
+1 |
+4 |
+2.5 |
+@LRM-10 (12) |
+|
+RT |
+1 |
+0 |
+1.0 |
+@LRM-10 (12) |
+|
+LT |
+1 |
+0 |
+1.0 |
+Machine Gun |
+|
+RA |
+1 |
+0 |
+0.3 |
+Machine Gun |
+|
+RA |
+1 |
+0 |
+0.3 |
+Machine Gun |
+|
+LA |
+1 |
+0 |
+0.3 |
+Machine Gun |
+|
+LA |
+1 |
+0 |
+0.3 |
+@Machine Gun (100) |
+|
+LA |
+1 |
+0 |
+0.5 |
+@Machine Gun (100) |
+|
+RA |
+1 |
+0 |
+0.5 |
+Medium Pulse Laser |
+|
+LT |
+1 |
+4 |
+2.0 |
+Alternate Configuration C
+BV : 1692 Cost : 15806096
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+Streak SRM-4 |
+|
+LT |
+1 |
+3 |
+2.0 |
+Streak SRM-4 |
+|
+RT |
+1 |
+3 |
+2.0 |
+@Streak SRM-4 (25) |
+|
+RT |
+1 |
+0 |
+1.0 |
+@Streak SRM-4 (25) |
+|
+LT |
+1 |
+0 |
+1.0 |
+LRM-10 |
+|
+LT |
+1 |
+4 |
+2.5 |
+@LRM-10 (12) |
+|
+LT |
+1 |
+0 |
+1.0 |
+Small Pulse Laser |
+|
+RA |
+1 |
+2 |
+1.0 |
+ER Small Laser |
+|
+RA |
+1 |
+2 |
+0.5 |
+Alternate Configuration D
+BV : 1734 Cost : 16313751
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+ECM Suite |
+|
+RT |
+1 |
+0 |
+1.0 |
+Active Probe |
+|
+RT |
+1 |
+0 |
+1.0 |
+Target Acquisition Gear |
+|
+RA |
+1 |
+0 |
+1.0 |
+Narc Beacon |
+|
+LT |
+1 |
+0 |
+2.0 |
+@Narc Beacon (6) |
+|
+LT |
+1 |
+0 |
+1.0 |
+ER Large Laser |
+|
+LT |
+1 |
+12 |
+4.0 |
+Targeting Computer |
+|
+LT |
+1 |
+0 |
+1.0 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+3 |
+9/29/2007 |
+|
+Nice speedy design.
+Configuration D is not really suited to the way the Clans are waging war but one can think that in 3067, you would be able to find some Clanners thinking differently.
+The Primary Configuration is not really convincing. It lacks a real knocking weapon for me.
+Since you said Configuration B was an infantry killer, I would suggest you to use some SRM systems loaded with Inferno ammo.
+Good job (a bit more fluff and it would have been really great). |
+Queek One-Eye |
+0 |
+9/28/2007 |
+|
+Well seeing as the name sake for this design, the Motorcycle battalions of the RKKA, it should behave rather like modern cavalry...fast and packing one hell of a punch or being fast and seeing everything the enemy is up to. |
+Cowboy |
+4 |
+9/25/2007 |
+|
+Jesus at the speed on this thing. I think it might be it's most redeeming quality. I couldn't read your flavour text so I won't comment on that, but as a straight design. I like pretty much every variant you have here.
+I am concerned about Alt Config B. It has the two long range weaponry which is something very few of your other variants have in abundance, but it is followed by extreme short range weaponry.. and one medium range.. It's probably not the variant I would run.
+I like the severe electronics suite on Alt. D however, I feel that getting close enough to use the ecms active probes, tag and narc. It might be better to go ahead and replace the large laser with some medium lasers or some such.
+Meh.. either way a good solid set of designs. Great mech indeed.
+Good work. |
+|

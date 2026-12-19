@@ -1,0 +1,93 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=51
+WAYBACK CAPTURE: 20000308102025
+FILE: pages/solaris7/s7_old_ships_51.html
+TITLE: Dark Star Class Jumpship
+
+Dark Star Class Jumpship
+Designer: e-mail-removed
+Tech: Standard
+Introduced: 2631
+Mass: 1,000 tons
+Length: 250 meters
+Width: 190 meters
+Height: 100 meters
+Sail Diameter: 10 meters
+Fuel: 1,000 tons
+Tons/Burn-day: 10.5
+Safe Thrust: 5
+Maximum Thrust:
+Sail Integrity: 5
+KF Drive Integrity: 10
+Heat Sinks: 3434
+Structural Integrity: 9
+Armor
+Fore: 12
+Fore-Sides: 10
+Aft-Sides: 10
+Aft: 11
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+FL |
+PPC |
+15 |
+1 |
+1 |
+1 |
+- |
+- |
+FL |
+PPC |
+15 |
+1 |
+1 |
+1 |
+- |
+- |
+FR |
+Laser |
+48 |
+3 |
+3 |
+3 |
+- |
+Y |
+FR |
+Laser |
+48 |
+3 |
+3 |
+3 |
+- |
+Y |
+Cargo: 300 tons
+Bay 1:
+Small Craft
+(2)
+2
+Door(s)
+Bay 2:
+Cargo
+()
+3 Door(s)
+Bay 3:
+Marines
+(35)
+1 Door(s)
+Dropship Capacity: 0
+Grav Deck: 1
+Escape Pods: 2
+Life Boats: 3
+Crew: 10
+Armament
+2 ER PPCs
+2 ER Large Lazers
+Notes:
+History:

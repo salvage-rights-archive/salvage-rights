@@ -1,0 +1,174 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9014
+WAYBACK CAPTURE: 20071011153343
+FILE: pages/solaris7/s7_design_battlemech_9014.html
+TITLE: Hatchetman II-C HCT-IS-C
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9014
+TUESDAY, SEPTEMBER 11, 2007
+UPDATE: 9/24/2007
+10 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9014]
+|
+Hatchetman II-C HCT-IS-C |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Mixed Biped |
+Tonnage: |
+50 Tons |
+Designer: |
+Reaper |
+Armory: |
+Industrial Republic Armory |
+|
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 24, 3068 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 250 |
+6.5T |
+Gyro: |
+Standard |
+2.5T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+4 MP |
+C Double Heat Sinks: |
+12 [24] |
+2T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Light Ferro-Fibrous |
+Tons |
+5 |
+7.5 |
+Head |
+3 |
+9 |
+Center Torso |
+16 |
+21/9 |
+L/R Torso |
+12 |
+12/5 |
+L/R Arm |
+8 |
+9 |
+L/R Leg |
+12 |
+18 |
+|
+Standard |
+Battle Value: |
+1234 |
+|
+C-Bill Cost: |
+14,873,750 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Hatchet |
+LA |
+4 |
+4 |
+1 |
+Hatchet |
+RA |
+4 |
+4 |
+1 |
+C Heavy Large Laser |
+RT |
+3 |
+4 |
+1 |
+C Active Probe |
+H |
+1 |
+1 |
+1 |
+C Angel ECM |
+LT |
+2 |
+1.5 |
+1 |
+C Light TAG |
+LT |
+1 |
+0.5 |
+1 |
+Improved Jump Jets |
+LL |
+2 |
+1 |
+1 |
+Improved Jump Jets |
+RL |
+2 |
+1 |
+1 |
+Improved Jump Jets |
+LT(R) |
+2 |
+1 |
+1 |
+Improved Jump Jets |
+RT(R) |
+2 |
+1 |
+1 |
+Supercharger |
+CT |
+1 |
+1 |
+1 |
+C MASC |
+RT |
+2 |
+2 |
+|
+Totals |
+|
+26 |
+22 |
+|
+Overview: |
+The first BattleMech produced by the Industrial Republic Armory, this Hatchetman isn't a true 'C' variant. Since it retains the hatchet carried by the original, it is rejected by the Clans, whose MechWarriors disdain physical combat between 'Mechs. Being five tons heavier than its predecessor allowed IRA engineers to change it around. Adding a second hatchet may same pointless, but this 'Mech is designed to be a powerful brawler 'Mech. The use of Light Ferro-Fibrous armor instead of Standard increases its armor protection. The use of an XL engine on this design allows for a slightly higher maximum speed than the HCT-5S Hatchetman it was based upon, and the use of MASC, a supercharger, and Improved Jump Jets give it superior maneuverability and a short-term increase in speed. |
+Capabilities: |
+The use of Light TAG, a Clan-built Angel ECM Suite, and a Clan-built Active Probe allow this unit to operate as a spotter unit for missile-boat 'Mechs. A Clan Large Heavy Laser is its only ranged offensive weapon; its primary weapons are hatchets carried in both its left and right hands. The Improved Jump Jets on the HCT-IS-C give it superior mobility and maneuverability when compared with its predecessor. It has a slighlty superior speed to the HCT-5S over the long-term, but the use of MASC equipment and a supercharger increase its speed temporarily, giving it a chance to escape from better-armed units. The twin hatchets make it a deadly opponent in close-combat, so it is better-suited for urban or heavily wooded environments. |
+Configuration / Variants: |
+A prototype variant-located at the Industrial Republic Armory's main testing facility, swaps out the left arm hatchet for a pair of Clan-built Extended Range Medium Pulse Lasers. This version has yet to undergo extensive testing. |
+Battle History: |
+A lance of 1st Cavalry Hatchetman II-Cs engaged a Clan Jade Falcon unit on the world of Blair Atholl. A company of the 1st Cavarly Regiment was on Blair Atholl to undergo combat testing. Drawing a trinary of Falcons into a large city, the company's Hatchetman II-Cs managed to decimate them due to the use of their Active Probes, ECMs, and their trademark twin hatchets. |
+Deployment: |
+Currenlty, the only HCT-IS-C Hatchetman II-Cs in operation are with the First Cavalry Regiment of the First Industrial Republic Division Combat Team. However, the Federated Suns has an expressed an interest in procuring at least a lance of HCT-IS-Cs for testing purposes. |
+|
+|
+|

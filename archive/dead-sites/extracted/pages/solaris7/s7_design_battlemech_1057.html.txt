@@ -1,0 +1,235 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1057
+WAYBACK CAPTURE: 20050501043652
+FILE: pages/solaris7/s7_design_battlemech_1057.html
+TITLE: Shadow SCC-2
+
+Shadow - SCC-2 : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1057
+TUESDAY, DECEMBER 07, 2004
+UPDATE: 12/7/2004
+64 DOWNLOADS
+Shadow SCC-2 |
+Level: |
+Custom Level 3 / 3060 |
+Technology: |
+Mixed Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Lando |
+Armory: |
+影の鬼 Industries |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+Clan Nova Cat |
+Clan |
+|
+House Kurita |
+Inner Sphere |
+|
+BATTLEROM IMAGE JUNE 11, 3060 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Enhanced Imaging |
+3T |
+Engine: |
+XXL 385 |
+14.5T |
+Gyro: |
+Standard |
+4T |
+Walk: |
+7 [8] MP |
+Run: |
+11 [12] MP |
+Jump: |
+0 MP |
+C Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Composite |
+C Ferro-Fibrous |
+Tons |
+3 |
+9.64 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+27/9 |
+L/R Torso |
+13 |
+20/6 |
+L/R Arm |
+9 |
+18 |
+L/R Leg |
+13 |
+26 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Null-Signature System |
+CT |
+7 |
+0 |
+1 |
+C Large Pulse Laser |
+RT |
+2 |
+6 |
+1 |
+C Medium Pulse Laser |
+CT |
+1 |
+2 |
+1 |
+C Medium Pulse Laser |
+LT |
+1 |
+2 |
+1 |
+Triple-Strength Myomer |
+RA |
+1 |
+0 |
+1 |
+Triple-Strength Myomer |
+LA |
+1 |
+0 |
+1 |
+Triple-Strength Myomer |
+RL |
+1 |
+0 |
+1 |
+Triple-Strength Myomer |
+LL |
+1 |
+0 |
+1 |
+Triple-Strength Myomer |
+RT |
+1 |
+0 |
+1 |
+Triple-Strength Myomer |
+LT |
+1 |
+0 |
+1 |
+C Angel ECM |
+LT |
+2 |
+1.5 |
+1 |
+Sword |
+RA |
+4 |
+3 |
+1 |
+Sword |
+LA |
+4 |
+3 |
+1 |
+Null-Signature System |
+LT |
+7 |
+0 |
+1 |
+Null-Signature System |
+RT |
+7 |
+0 |
+1 |
+Null-Signature System |
+LA |
+7 |
+0 |
+1 |
+Null-Signature System |
+RA |
+7 |
+0 |
+1 |
+Null-Signature System |
+LL |
+7 |
+0 |
+1 |
+Null-Signature System |
+RL |
+7 |
+0 |
+|
+Totals |
+|
+76 |
+17.5 |
+|
+Overview: |
+The Shadow is a heavily armored Mech for its weight class, necessary due to the fragility of the Mech's internal structure. While it is reasonably well armed with a Clan-tech Large Pulse Laser and a pair of Clan-tech Medium Pulse Lasers, this Mech does not seek a shooting war. It is assigned only to Mechwarriors skilled in Mech close combat. Upon initial inspection, it appears to have a significant heat problem, however, this is intentional. |
+Capabilities: |
+With the combination of the Null Signature System and the Angel ECM Suite, this Mech is virtually invisible in the hands of a trained operative. The use of Triple Strength Myomer capitalizes on the Mech's tendency to run hot, significantly increasing its close combat damage capabilities. The Enhanced Imaging Cockpit allows the pilot to execute precision strikes with the Mech's dual Swords, allowing the pilot to incapacitate an enemy Mech before the opponent is even aware his presence, and far outweighing the drawbacks of the system. |
+Configuration / Variants: |
+As of yet there are no known variants. |
+Battle History: |
+Little is known about this mech's battle history, though a number of command mechs belonging to factions opposing the DCMS have been found decapitated on the battlefield. |
+Deployment: |
+This Mech is primarily deployed to DEST trained mechwarriors, who make full use of its stealth capabilities for infiltration and assassination missions. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+12/11/2004 |
+|
+What is the point in mixing so many advanced tech?
+Plus sometimes you use fractional accounting and sometimes not: shouldn't you decide which side you stand? |
+Lando |
+0 |
+12/9/2004 |
+|
+Read the section in Maximum Tech about duelling rules.
+Also... with 18 points of armor and internal that takes double damage... wouldn't you want a backup? |
+Silent_Coyote |
+0 |
+12/9/2004 |
+|
+you can only use 1 melee weapon at a time... so having 2 swords is worthless. |
+|

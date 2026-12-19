@@ -1,0 +1,96 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=14629
+WAYBACK CAPTURE: 20101127194453
+FILE: pages/solaris7/s7_design_battlemech_14629.html
+TITLE: Akuma IIC
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14629
+WEDNESDAY, NOVEMBER 24, 2010
+97 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14629 ]
+Akuma IIC
+Level: Custom Level 2 / 3067
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Clan  Biped
+Tonnage: 90 Tons
+Designer: JadeWolf
+Armory: Developement Archive
+Akuma IIC
+Rules Level: | Tournament Legal |
+Technology Base: | Clan |
+Chassis Config: | Biped |
+Production Year: | 3070 |
+Earliest Production Year: | 3068 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 270 Fusion Engine |
+Cruising Speed: | 32,4 km/h |
+Maximum Speed: | 54,0 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Unknown Standard Armor |
+Armament: |
+1 HAG-20 |
+1 Large Pulse Laser |
+1 ATM-12 |
+2 Streak SRM-6s |
+2 Medium Pulse Lasers |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+This variant of the Akuma exists only as a file. Scientists of Clan Nova Cat tried to improve an existing Akuma IIC. Several changes - though they are minor - had been made. So they used some advanced weapon systems. They traded some firepower of the "huge" missle-rack for tactical flexibility. The other change has been made with the the view on the AC. Now there is a new HAG-20 on the frame. It means less heat and no danger of explosive ammo. Also this system provides an increased range.
+Technology Base: | Clan | 90,00 tons |
+Chassis Config: | Biped | Cost: | 9.648.580 C-Bills |
+BV2: | 2.695 | Tech Rating/Era Availability: | F/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 4,50 |
+Internal Locations: 1 HD, 1 LT, 1 RT, 1 LA, 3 RA |
+Engine: | 270 | Fusion Engine | 14,50 |
+Walking MP: | 3 |
+Running MP: | 5 |
+Jumping MP: | 0 |
+Heat Sinks: | 17 (34) - Double (10 in engine) | 7,00 |
+Heat Sink Locations: 1 CT, 1 RT, 1 LA, 2 RA, 1 LL, 1 RL |
+Gyro: | Standard | 3,00 |
+Cockpit: | Standard | 3,00 |
+Actuators: L: SH+UA+LA    R: SH+UA+LA+H |
+Armor: | 272 points - Standard Armor | 17,00 |
+CASE Locations: LT, RT, LA | 0,00 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 29 | 44 |
+Center Torso (rear): | | 11 |
+R/L Torso: | 19 | 28 |
+R/L Torso (rear): | | 10 |
+R/L Arm: | 15 | 29 |
+R/L Leg: | 19 | 37 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+HAG-20 | RT | 4 | 6 | 10,00 |
+ATM-12 | LT | 8 | 5 | 7,00 |
+Streak SRM-6 | LT | 4 | 2 | 3,00 |
+Medium Pulse Laser | RA | 4 | 1 | 2,00 |
+Streak SRM-6 | LA | 4 | 2 | 3,00 |
+Large Pulse Laser | LA | 10 | 2 | 6,00 |
+Medium Pulse Laser | LA | 4 | 1 | 2,00 |
+@HAG-20 (18) | RT | -- | 3 | 3,00 |
+@ATM-12 (15) | LT | -- | 3 | 3,00 |
+@Streak SRM-6 (15) | LT | -- | 1 | 1,00 |
+@Streak SRM-6 (15) | LA | -- | 1 | 1,00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 9 | Points: 27 |
+3 | 9 | 8 | 3 | 0 | 4 | 0 | Structure: 7 | |
+Special Abilities: CASE, SRCH, ES, SOA, FLK 2/2/2 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+11/24/2010
+JadeWolf
+Change to full ATM could be interesting. On the other hand, I'm a real fan of the Streak System ;o). At the point of heat management you're right. Anyway, the problem of red-line-riding should not be imminent: weapons are configured for bracket-fire, not for alphas. But thank-you for the feedback
+11/24/2010
+Ice Hellion
+Why not go for a full ATM system or two of them?
+Apart from that, it is a rather clean Clan upgrade of the Akuma.
+Heat management can perhaps be a little more optimised to slightly increase the firepower.

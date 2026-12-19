@@ -1,0 +1,169 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8756
+WAYBACK CAPTURE: 20071011132409
+FILE: pages/solaris7/s7_design_battlemech_8756.html
+TITLE: Gecko GEK-8C
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8756
+SATURDAY, AUGUST 04, 2007
+28 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8756]
+|
+Gecko GEK-8C |
+Level: |
+Custom Level 2 / 3057 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+30 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 26, 3057 |
+** FOR LOKI USE ONLY ** |
+|
+|
+GEK-8C Gecko
+Chassis: Chariot Type II
+Power Plant: General Mechanics 270 XL
+Cruising Speed: 96.75
+Maximum Speed: 150.5
+Jump Jets: Chilton 365
+Jump Capacity: 270 meters
+Armor: Choutaka Armorscale, Limited
+Armament:
+1 Martell Small Pulse Laser
+3 Harmon Starclass Medium Lasers
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Garret Supremesound
+Targeting and Tracking System: TRSS Eagle Eye
+Overview:
+The Gecko has served well but many critics pointed out its lack
+of armor and offensive punch. TEAM insisted that it should be
+perceived as the Ostscout once was as a premier recon unit. In fact,
+the current Gecko is faster, more mobile, as protected but with equal
+if not superior electronics. In the right hands and used properly,
+the GEK-4C serves military leaders as a vital part of intelligence
+gathering. The right MechWarrior with the right mindset can
+appreciate the Gecko for what it is and utilize it correctly. The
+strongest fight against it is from the Steiner doctrine fuddy-dudies
+that do not understand how to use a light BattleMech properly. Yet,
+to continue sales to certain parties, the new GEK-8C was developed
+and is manufactured alongside its brother at the same time.
+Capabilities:
+The GEK-8C is more heavily armed and armored than its sibling but
+still is capable of incredible manuevers on the battlefield.
+Engineers replaced the 300 Icarus XL engine and went with the General
+Mechanics 270 XL. It still provides enough power for the Gecko to
+leave nearly anything in its dust and the loss of one jump jet only
+reduces the jump capacity to 270 meters.
+The Gecko GEK-8C now carries 6.5 tons of the newer Armorscale
+Limited armor on its squat four legged frame. This is nearly twice
+that offered on the original GEK-4C and allows this Gecko to get
+involved more deeply in battle. In addition, the armament has been
+upgraded to include three Harmon Starclass medium lasers for
+impressive firepower on a very mobile platform. The addition of a
+small pulse laser gives the Gecko very accurate fire against soft
+targets. Even with the jump jets on full and a complete Alpha Strike
+the heat dissapation provided by the "freezers" installed allow full
+venting in seconds.
+The new Gecko is not the electronic wonder that the first edition
+was applauded for in the beginning. It is best served as a deep
+raiding unit especially with its properly equipped brothers also
+along for the ride. Its improved firepower and armor plus still
+incredible mobility make it a tough opponent to pin down.
+Deployment:
+The new Gecko has been given accolades for its new capabilities
+especially by MechWarriors more concerned with kills than gathering
+data or intelligence. Its cost is also lower than the original design
+making it slightly more affordable. This version is seeing greater
+sales to those that did not or could not use such a specialized
+design.
+Battle History:
+A special mercenary lance was formed recently by a Captain Jeremy
+Geico known as Geico's Geckos. They consist of four of TEAMs Geckos.
+They purchased a GEK-4C, GEC-6A and two GEK-8C. Unknown where they
+got the funds nor where their customized Leopard dropship came from.
+They quite obviously specialize in raids and reconnassaince and have
+proven extremely successful in both. Their dropship, the Iguana, is
+upgraded with a powerful engine and advanced equipment including a
+special Arrow IV delivery system.
+Jeremy already had a reputation as a raiding specialist but lost
+his Spider early in 3055. He returned from the periphery with the
+dropship and shortly thereafter was seen with plenty of money. None
+can doubt his skill nor the effectiveness of his force. Twice they
+have performed raids for the FedComs and once for House Kurita; both
+were fully successful and all escaped with only minor damage. This
+small unit is not hired for firepower but for their light unit
+expertise - expect to hear more about them in the future.
+Known Variants:
+This version is superior to its predessessor in the obvious ways
+but lacks greatly in any role the GEK-4C was created to accomplish.
+Without special electronics, the GEK-8C cannot provide an ECM screen,
+help discover ambushes or either spot with TAG or assist a C3
+network. The GEK-8C is a superior BattleMech when it comes to battle,
+though. Removing the still modular design in the head can provide
+space for a C3 slave or TAG. The small pulse can even be replaced by
+a fourth (third) medium laser in either configuration providing even
+more firepower. Unfortunately the structural restrictions make it
+difficult to install larger electronics into the GEC-8C. This is not
+seen as detrimental since the original Gecko serves its purpose while
+the GEC-8C was designed specifically for combat.
+GEK-8C Gecko
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: - EndoSteel 1.5
+Engine: 270 XL 7.5
+Walking MP: 9
+Running MP: 14
+Jumping MP: 9
+Heat Sinks: 10(20) - Double 0
+Gyro: 3
+Cockpit: 3
+Armor Factor: 104 6.5
+Internal Armor
+Structure Value
+Head 3 8
+Center Torso 10 16
+Center Torso(rear) 4
+R/L Torso 7 12
+R/L Torso(rear) 2
+R/L Arm 7 12
+R/L Leg 7 12
+Weapons and Ammo Location Critical Tonnage
+Jump Jet FLL 1 0.5
+Medium Laser LT 1 1
+Jump Jet LT 2 0.5
+Jump Jet RLL 1 0.5
+Jump Jet RRL 1 0.5
+Medium Laser RT 1 1
+Jump Jet RT 2 0.5
+Jump Jet FRL 1 0.5
+Small Pulse Laser CT 1 1
+Jump Jet CT 1 0.5
+Medium Laser H 1 1
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Cypher Himura |
+0 |
+8/7/2007 |
+|
+Impressive little bugger.I'm sure it would perform admirably, given its mobility. |
+Ice Hellion |
+0 |
+8/6/2007 |
+|
+A nice fast harasser. It should work well with the other Gecko protecting it with GECM. |
+|

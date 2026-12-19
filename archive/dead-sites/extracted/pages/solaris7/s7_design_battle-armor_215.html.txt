@@ -1,0 +1,75 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=215
+WAYBACK CAPTURE: 20060607013042
+FILE: pages/solaris7/s7_design_battle-armor_215.html
+TITLE: Star Raven
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #215
+SUNDAY, OCTOBER 23, 2005
+199 DOWNLOADS
+Star Raven  |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Clan Light Humanoid |
+Designer: |
+Dark Moon |
+Armory: |
+Clan Productions |
+|
+Faction Availability |
+|
+Clan Snow Raven |
+Clan |
+|
+BATTLEROM IMAGE JULY 15, 3063 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+Star Raven
+Clan Snow Raven became interested in developing their own Battle Armor design after successfully acquiring the rights to the Sylph from Clan Cloud Cobra. Always fanatical about their space superiority, it was only natural that the Ravens should develop a suit that is ideally adapted to that environment.
+The Star Raven design incorporates advanced thrusters and magnetic grappling equipment that aid the trooper in operations on and around the hulls of Dropships, Jumpships and Warships in space. The extra reserve fuel carried for the suits thrusters and the sophisticated self-sealing systems that are even more advanced than the standard type used with Battle Armor further enhances performance. These adaptations come at a price, with the Star Raven being somewhat slow and unwieldy when
+operating in confined locations where it cannot rely on the suit thrusters.
+The Snow Raven have also included a sophisticated Salvage Arm which, although has no direct application to combat, is an invaluable item of equipment for when the Battle Armor is deployed as part of a Snow Raven R-team.
+The inclusion of the special equipment limited the armor protection somewhat, but the impressive ER Micro Laser is an ideal weapon and is supported by a mount for an anti-personnel weapon. A Battle Claw allows the trooper to perform anti-BattleMech attacks, operate as Mechanised Battle Armor, and secure a hold on the surface of a ship in Zero-G operations.
+The new design has just entered service and is being deployed to R-teams and Elementals stationed on Snow Raven Assault Dropships where they have already proven effective in harassing Jade Falcon and Steel Viper mercantile shipping.
+Mass: 750kg
+Chassis: Light
+Tech Base: Clan
+Ground Speed: 10.8 kph.
+VTOL Speed: N/A
+UMU Speed: N/A
+Jump Capability: 90 meters
+Armor: Standard
+Armament:
+1 ER Micro Laser
+1 AP Weapon
+1 Salvage Arm
+Manufacturer: Clan Snow Raven
+Primary Factory: Lum
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+R&D Start Date: 3061
+Prototype Design and Production: 3062
+Standard Production: 3063
+Location Component Slots Mass(kg)
+Chassis Light 250
+Armor 5+1 125
+Ground 1MP Body 0 0
+Jump 3MP Body 3 75
+ER Micro Laser RA 1 50
+Heat Sinks 1 Body 0 0
+Space Operations
+Adaptation
+RA/LA/Body 1/1/1 100
+Fuel Tank Body 1 50
+Battle Claw RA 1 15
+Salvage Arm LA 2 35
+AP Weapon Mount LA 1 10
+Extended Life Support Body 1 10
+Searchlight Body 1 5
+Power Pack Body 1 25
+Can operate as Mechanised Battle Armor and perform Leg and Swarm Attacks.
+Cost (C-Bills/Suit): 333,750 + Weapons
+Star BV: 193 |
+|
+|

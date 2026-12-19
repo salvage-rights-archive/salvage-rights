@@ -1,0 +1,197 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1183
+WAYBACK CAPTURE: 20050507065452
+FILE: pages/solaris7/s7_design_battlemech_1183.html
+TITLE: Huntsman 923-HT
+
+Huntsman - 923-HT : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1183
+THURSDAY, SEPTEMBER 23, 2004
+UPDATE: 12/9/2004
+66 DOWNLOADS
+Huntsman 923-HT |
+Level: |
+Custom Level 2 / 3058 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Enigma |
+Armory: |
+Armington Munitions |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE OCTOBER 23, 3058 |
+** FOR LOKI USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 175 |
+7T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Standard Heat Sinks: |
+11  |
+1T |
+|
+7 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Ferro-Fibrous |
+Tons |
+3.5 |
+5.5 |
+Head |
+3 |
+9 |
+Center Torso |
+11 |
+13/5 |
+L/R Torso |
+8 |
+9/4 |
+L/R Arm |
+6 |
+10 |
+L/R Leg |
+8 |
+13 |
+|
+Standard |
+Battle Value: |
+698 |
+|
+C-Bill Cost: |
+3,007,711 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Heat Sink |
+LL |
+2 |
+2 |
+2 |
+Heat Sink |
+RL |
+2 |
+2 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+2 |
+Machine Gun |
+LA |
+2 |
+1 |
+2 |
+Machine Gun |
+RA |
+2 |
+1 |
+1 |
+Ammo (Machine Gun) 100 |
+LT |
+1 |
+0.5 |
+1 |
+Ammo (Machine Gun) 100 |
+RT |
+1 |
+0.5 |
+2 |
+Medium Laser |
+RA |
+2 |
+2 |
+1 |
+SRM-4 |
+LA |
+1 |
+2 |
+1 |
+Ammo (SRM-4) 25 |
+LT |
+1 |
+1 |
+1 |
+Beagle Active Probe |
+RT |
+2 |
+1.5 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+37 |
+13 |
+|
+Overview: |
+Designed for engagements in cities and wooded area, the Huntsman can deliver effective firepower to any point. The primary purpose of this mech is to take on and defeat infantry and light armor. The designers looked at combat reports to give the mech a balance of range and firepower. The mechs speed is matched with reliable jump jets, to give the mech all round movement. |
+Capabilities: |
+For engaging lightly armored targets the Huntsman is equipped with four 20mm chain guns. A pair of these killing machines are located in the arms of the unit, with the ammo for each being stored in the respective torso. For heavier units the Huntsman can use either the quad 66mm SRM launcher or the twin linked 750 Megajoule medium lasers. Either of these weapon systems can cripple an opponent, when used together the results are even more spectacular. Topping off this units firepower, is the ability to find enemy units with its' Beagle Active probe. A natural close in fighter, equipped for the city and woods. |
+Configuration / Variants: |
+The only variants of this mech are altered weapons configurations. These are made by Techs to fit the combat style of the individual pilot. |
+Battle History: |
+Minor battles thoughout the lifespan of this mech, but no major engagements. The main purpose of this mech relegates it to second line units and militias. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/25/2004 |
+|
+A good hunter of infantry and armored vehicles.
+I would just suggest to exchange the SRM-4 for a SSRM-4 and downgrade the armor to 7 tons of normal one. You will be able to achieve this by dropping one MG (moving the other one to the head), one CASE (and move all the ammo to one place) and switching your internal structure to ES. You will be left with a more dangerous design for only a slight increase in price. |
+|

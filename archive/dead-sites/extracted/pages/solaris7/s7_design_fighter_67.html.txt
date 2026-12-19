@@ -1,0 +1,114 @@
+SOURCE: http://www.solaris7.com:80/TRO/Aerospace/FighterInfo.asp?ID=67
+WAYBACK CAPTURE: 20050926232528
+FILE: pages/solaris7/s7_design_fighter_67.html
+TITLE: Nighthawk F-1117 1
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #67
+MONDAY, APRIL 26, 2004
+UPDATE: 4/26/2004
+159 DOWNLOADS
+Nighthawk F-1117 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Aerospace |
+Tonnage: |
+70 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Nighthawk F-1117 HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE AUGUST 17, 3067 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Nighthawk F-1117
+Tech: Inner Sphere / 3067
+Vessel Type: Aerospace Fighter
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 70 tons
+Power Plant: 280 XL Fusion
+Safe Thrust: 6
+Maximum Thrust: 9
+Armor Type: Ferro-aluminum
+Armament:
+1 Large Pulse Laser
+1 Guardian ECM
+1 Beagle Active Probe
+1 TAG
+2 Streak SRM 6
+4 Medium Pulse Laser
+------------------------------------------------------------------------------
+Class/Model/Name: Nighthawk F-1117
+Mass: 70 tons
+Equipment: Mass
+Power Plant: 280 XL Fusion 8.00
+Thrust: Safe Thrust: 6
+Maximum Thrust: 9
+Structural Integrity: 7 .00
+Total Heat Sinks: 20 Double 10.00
+Fuel: 5.00
+Cockpit & Attitude Thrusters: 3.00
+Armor Type: Ferro-aluminum (179 total armor pts) 10.00
+Standard Scale Armor Pts
+Location: L / R
+Nose: 62
+Left/Right Wings: 44/44
+Aft: 29
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+1 Large Pulse Laser Nose 9 9 -- -- 10 7.00
+1 Guardian ECM Nose -- -- -- -- 0 1.50
+1 Beagle Active Probe Nose -- -- -- -- 0 1.50
+1 TAG Nose -- -- -- -- 0 1.00
+1 Streak SRM 6 RW 12 -- -- -- 4 4.50
+1 Streak SRM 6 LW 12 -- -- -- 4 4.50
+Ammo (Streak 6) 30 --- 2.00
+1 Medium Pulse Laser RW 6 -- -- -- 4 2.00
+1 Medium Pulse Laser LW 6 -- -- -- 4 2.00
+1 Medium Pulse Laser RW 6 -- -- -- 4 2.00
+1 Medium Pulse Laser LW 6 -- -- -- 4 2.00
+1 Targeting Computer 4.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 34 70.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 10,360,395 C-Bills
+Battle Value: 1,453
+Cost per BV: 7,130.35
+Weapon Value: 1,766 (Ratio = 1.22)
+Damage Factors: SRV = 55; MRV = 9; LRV = 0; ERV = 0
+BattleForce2: MP: 6, Armor/Structure: 4 / 0
+Damage PB/M/L: 6/1/-, Overheat: 0
+Class: FM; Point Value: 15
+Specials: ecm, tag, prb
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ajac |
+0 |
+5/10/2004 |
+|
+not worthless on a stealth :) hence the name stealth fighter guardian needed to make it stealthy till I feel like developing my own stealth tech for aerospace lol |
+Knightmare |
+0 |
+4/26/2004 |
+|
+The Beagle Probe and Guardian ECM are worthless on Aerospace Fighters. Drop them and use the additional tonnage on either weapons or more armor for your heavy fighter. Good design, and an excellent pic!
+cheers mate |
+|

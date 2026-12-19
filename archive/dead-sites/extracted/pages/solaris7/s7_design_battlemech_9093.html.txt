@@ -1,0 +1,280 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9093
+WAYBACK CAPTURE: 20071011033526
+FILE: pages/solaris7/s7_design_battlemech_9093.html
+TITLE: Fire Panzer PR2-S
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9093
+THURSDAY, OCTOBER 04, 2007
+UPDATE: 10/5/2007
+29 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9093]
+|
+Fire Panzer PR2-S |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+65 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MARCH 4, 3067 |
+** FOR MI2 USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Fire Panzer PR2-S |
+Tech: |
+Inner Sphere / 3067 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+65 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+260 Magna Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 [86.4] km/h |
+Jump Jets: |
+4 Standard Jump Jets |
+Jump Capacity: |
+120 meters |
+Armor Type: |
+Standard |
+Armament:
+1 Medium Laser
+2 ER Medium Lasers
+1 LB 20-X AC
+1 C³ Slave Unit
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+The PR2-S version of the Fire panzer has relativley done nothing to the Firepower of this mech, it has only Added a Masc and Decreased the Ammo. Around the Release of the Fire Panzer the Dcms took a liking to the Mech; manuverable and Cheap, the newest fire panzer has had a staggering increase of price for a New Endo Steel structure and a MASC.
+The Newest fire panzer is noteable at end. formerly exclusive to the Dcms Army the new version has been favored by many pilots and   has even had a Debut in Isyama.
+In a Fight against Kelly Metz the Fire Panzer Manuvered through the Artificial Cave wall until Kelly Metz Hit the Fire Panzer in the Left arm with her Tis,Tsangs hatchet severing off the Right Arm in return the Fire Panzer Fired a LBX Cluster round at the Tis Ts'angs Left Torso opening a Crit and destroying it with a Slug round effectivley Defeating Kelly Metz.
+The Most Terrifying addition to this mech is a new ammo type the cluster round, effectivley spreading out like a Shotgun i opens criticals on the mech which are then destroyed with a standard round.
+Capabilities:
+the Newest Fire Panzer  Has 2 ER mediums and a C3 slave unit along with a masc at the expense of firepower. the new Masc system is accompanied by a LB-20X autocannon and 2 ER medium lasers giving the mech a Suitable role as a medium hunter.  at a full jumping capability the Fire panzer has been made an almost overnight favorite to soldiers of the Dcms armys.
+the most scary bit of this new fire panzer is the Mobility of it and the firepower compared to the Hunchback.
+Variants:
+The PR2-T variant has a SRM 4 in place of the Masc. the next variant has downgraded the LB-20X and Sacrificed the Jump jets for a LB-10X and a Heavy PPC.
+Notable Mechwarriors:
+Tracy Stillglas: she has a Firepanzer with a MRM 40 with 4 tons of ammo and a added Medium Pulse laser.
+Deployment:
+the Newest Fire panzer has seen Action with Refits of the PikeMan and the Recap. in addition the Fire panzer is also Deployed with the Mardkhora and occasionally the Drake.
+Type/Model: |
+Fire Panzer PR2-S |
+Mass: |
+65 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+104 pts Endo Steel |
+14 |
+3.50 |
+(Endo Steel Loc: 5 LA, 5 RA, 1 LT, 2 RT, 1 CT) |
+Engine: |
+260 |
+6 |
+13.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 [8] |
+|
+|
+Jumping MP: |
+4 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+MASC: |
+|
+3 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+200 pts Standard |
+0 |
+12.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+21 |
+28 |
+|
+Center Torso (Rear): |
+|
+9 |
+|
+L/R Side Torso: |
+15 |
+22/22 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+10 |
+19/19 |
+|
+L/R Leg: |
+15 |
+29/29 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Medium Laser |
+RT |
+3 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 LB 20-X AC |
+LT |
+6 |
+20 |
+15 |
+18.00 |
+(Ammo Loc: 4 RT) |
+1 ER Medium Laser |
+CT |
+5 |
+|
+1 |
+1.00 |
+1 C³ Slave Unit |
+HD |
+0 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+4 Standard Jump Jets: |
+|
+|
+|
+4 |
+4.00 |
+(Jump Jet Loc: 2 LL, 2 RL) |
+TOTALS: |
+|
+19 |
+|
+72 |
+65.00 |
+Crits & Tons Left: |
+|
+|
+|
+6 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+8,363,961 C-Bills |
+Battle Value: |
+1,635 (+142 for C³) |
+Cost per BV: |
+5,115.57 |
+Weapon Value: |
+1,537 / 1,537 (Ratio = .94 / .94) |
+Damage Factors:     |
+SRDmg = 30; MRDmg = 11; LRDmg = 0 |
+BattleForce2: |
+MP: 4J,    Armor/Structure: 5/5 |
+|
+Damage PB/M/L: 5/4/-,    Overheat: 0 |
+|
+Class: MH,    Point Value: 16 |
+|
+Specials: c3s |
+Created with HeavyMetal Pro
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Cowboy |
+4 |
+10/8/2007 |
+|
+Nice! |
+Ice Hellion |
+0 |
+10/6/2007 |
+10/6/2007 |
+A mix between Steiner philosophy and Kurita one, also a mix between the Solitaire and the Hollander.
+A nice concept and the addition of a MASC will add to its potential on the open ground.
+Nice job (maybe you could drop the Medium Laser for one ton more of armor). |
+Toodles |
+0 |
+10/4/2007 |
+|
+Also this Fire Panzer has 2 cluster rounds and 2 Slug rounds!
+|
+|

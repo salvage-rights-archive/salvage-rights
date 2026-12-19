@@ -1,0 +1,432 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+
+function adminAlertPopUp(url)
+{
+    if (confirm('Do you want to report this design to the Moderators?'))
+    {
+    alert = window.open(url, "Alert", "width=200,height=200");
+    window.alert.focus();
+    }
+}
+
+function updateFloat(element, add_y)
+{
+    var y = 0;
+    var floater = Get_Object(element);
+    if (document.body.scrollTop) { y=document.body.scrollTop; }
+    if (document.documentElement.scrollTop) {y=document.documentElement.scrollTop; }
+    floater.style.top = y + add_y;
+}
+
+function Get_Object(name) {
+  var fobj
+  if (document.getElementById) {
+    fobj = document.getElementById(name);
+  } else if (document.all) {
+    fobj = document.all[name];
+  } else if (document.layers) {
+    if (document.layers[name]) {
+      fobj = document.layers[name];
+    } else {
+      fobj = document.layers.testP.layers[name];
+    }
+  }
+  return fobj
+}
+
+var ns6 = (document.getElementById)? true:false;
+var ns4 = (document.layers)? true:false;
+var ie4 = (document.all)? true:false;
+
+function getPageCoords (element) {
+  var coords = {x: 0, y: 0};
+  while (element) {
+    coords.x += element.offsetLeft;
+    coords.y += element.offsetTop;
+    element = element.offsetParent;
+  }
+  return coords;
+}
+
+function ShowPopup(sDivName){
+	var Marker;
+	var DivToShow;
+	var MarkerPos;
+
+	if (ns4) DivToShow=document.layers[sDivName]
+		else if (ie4) DivToShow=document.all[sDivName]
+	else if (ns6) DivToShow=document.getElementById(sDivName);
+
+	if (ns4) Marker=document.layers["DivMarker"]
+		else if (ie4) Marker=document.all["DivMarker"]
+	else if (ns6) Marker=document.getElementById("DivMarker");
+
+	MarkerPos=getPageCoords(Marker);
+
+	//DivToShow.style.top = MarkerPos.y;
+	//DivToShow.style.left = MarkerPos.x;
+
+	if (ns4) {
+		getStyleRef(sDivName).top = MarkerPos.y + 230;
+		getStyleRef(sDivName).left = MarkerPos.x + 520;
+	}
+	else {
+		DivToShow.style.top = MarkerPos.y;
+		DivToShow.style.left = MarkerPos.x;
+	}
+
+	if (ns4) DivToShow.visibility = "show"
+		else if (ie4) DivToShow.style.visibility = "visible"
+	else if (ns6) DivToShow.style.visibility="visible";
+
+}
+
+function getStyleRef(id)
+{
+  var value = false;
+
+  if(document.layers)
+    value = document.layers[id];
+  else
+  {
+    if(document.all)
+      value = document.all[id];
+    else
+    {
+      if(document.getElementById)
+        value = document.getElementById(id);
+    }
+    if(value)
+      value = value.style;
+  }  //  end else
+
+  return value;
+}  //  end function
+
+function HidePopup(sDivName){
+	if (ns4) document.layers[sDivName].visibility = "hidden"
+	else if (ie4) document.all[sDivName].style.visibility = "hidden"
+	else if (ns6) document.getElementById(sDivName).style.visibility="hidden";
+}
+//-->
+</script>
+<link REL="stylesheet" TYPE="text/css" HREF="/TRO/Includes/TRO.css">
+<body onscroll="updateFloat('floatingDiv', 5);">
+
+<div class="UpperRightFloat" id="floatingDiv">
+
+<a href="javascript:window.print();"><img src="/Boards/images/icon_print.gif" border="0" alt="Print" title="Print" /></a>&nbsp;
+<a href="javascript:window.close();"><img src="/images/icons/window_delete.png" border="0" alt="Close Window" title="Close Window" /></a>
+</div>
+
+<center><font class="SmallText">
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #118<br>
+WEDNESDAY, JANUARY 05, 2005<BR>UPDATE: 1/31/2006<BR>
+1274 DOWNLOADS<BR><BR></font></center>
+<table WIDTH="675" CELLPADDING="0" CELLSPACING="0" BORDER="0">
+  <tr>
+    <td valign="top">
+	<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+	  <tr>
+	    <td COLSPAN="2" ALIGN="CENTER" Class="Header"><b>MJOLNIR&nbsp;II</b></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Level:</td>
+	    <td>
+	    Custom Level 2 / 2750</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Technology:</td>
+	    <td>
+	    Inner Sphere&nbsp;PA(L)&nbsp;Humanoid</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td><font FACE="" SIZE="2">Designer: </td>
+	    <td>
+	    <a href="" onClick="window.opener.location.href='/Members/MemberProfile.asp?ID=1676'; return false;">User S.D.</a></td>
+	  </tr>
+	  <tr Class="AltRow">
+	    <td><font FACE="" SIZE="2">Armory: </td>
+		<td>
+		<a href="" onClick="window.opener.location.href='/Armory/ArmoryInfo.asp?ID=818';window.opener.focus(); return false;">Quantum-Tech Industries</a></td>
+	  </tr>
+		
+		 <tr Class="MainRow">
+		   <td colspan="2" align="center"><font SIZE="1" FACE=""><A HREF='/Files/TRO/BattleArmor/MJOLNIR118.hmb'>MJOLNIR HMB (Heavy Metal Battle Armor) File</A></font></td>
+		 </tr>
+		
+	</table>
+	
+<br>
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+  <TR>
+    <TD COLSPAN=3 CLASS="Header">Faction Availability</TD>
+  </TR>
+</table>
+<div class="FactionList" id="FactionList">
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+
+  <TR CLASS="MainRow">
+	
+	<TD ALIGN="CENTER"><IMG SRC='/Images/Logos/StarLeague.jpg' BORDER=0 HEIGHT=20 WIDTH=24></TD>
+    <TD>Star League</TD>
+    <TD CLASS="SmallText">Star League</TD>
+
+  </TR>
+
+  <TR CLASS="AltRow">
+	
+	<TD ALIGN="CENTER"><IMG SRC='/Images/Logos/TerranHegemony.jpg' BORDER=0 HEIGHT=20 WIDTH=20></TD>
+    <TD>Terran Hegemony</TD>
+    <TD CLASS="SmallText">Star League</TD>
+
+  </TR>
+
+</table>
+</div>
+</td>
+    <td VALIGN="TOP" ALIGN="RIGHT">
+    <table WIDTH="325" HEIGHT="100%" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+      <tr>
+        <td ALIGN="CENTER" Class="Header"><font class="SmallText">BATTLEROM IMAGE FEBRUARY&nbsp;3, 2552</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><font class="SmallText">** FOR THE WATCH USE ONLY **</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><IMG SRC='/Files/Members/1676/Spartan.jpg' HEIGHT='416' WIDTH='300'></td>
+      </tr>
+    </table>
+    </td>
+  </tr>
+  <tr>
+    <td COLSPAN="2"><BR>
+    
+
+<p><font face="Courier New">&nbsp; &nbsp; &nbsp; &nbsp; Classic BattleTech Battle Armor Technical 
+Readout <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; VALIDATED <br>
+<br>
+Type/Model:&nbsp; &nbsp; Mjolnir II <br>
+Tech/Era:&nbsp; &nbsp; &nbsp; Inner Sphere / 2750 <br>
+Chassis Type:&nbsp; Humanoid <br>
+Weight Class:&nbsp; PA(L)/Exoskeleton (0 - 400 kg) <br>
+Rules:&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Level 2, Custom design <br>
+<br>
+Ground Speed:&nbsp; 32.4 km/h <br>
+Jump Capacity: 90 meters <br>
+Armor Type:&nbsp; &nbsp; Improved Stealth <br>
+R&amp;D Start Date:&nbsp; 2511 <br>
+Prototype Design and Production:&nbsp; 2550 <br>
+Standard Production:&nbsp; 2552 <br>
+<br>
+==Overview:== <br>
+&nbsp; &nbsp; &nbsp;Very little is know about the Mjolnir-II battle armour, over <br>
+than it was developed as past of the ultra-top secret ORION <br>
+program at a SLDF R&amp;R centre on Epsilon Eridani. Very few were <br>
+ever made, and they where assigned to the Elite Spartan II <br>
+solders, the most successfully and most highly decorated SLDF unit <br>
+ever. <br>
+<br>
+==Capabilities:== <br>
+&nbsp; &nbsp; &nbsp;A work of technical and scientific excellence unlike anything <br>
+that can be produced today, the Mjolnir II armour contained in its <br>
+thick shell some of the most advanced computer systems ever <br>
+developed. These systems, when linked to bionic implants, aloud <br>
+its user to move with unparallel speed and agility, and increased <br>
+their natural strength tenfold. <br>
+&nbsp; &nbsp; &nbsp;The armour used was a mix of experimental flexible-titanium <br>
+and reinforced ceramic plating capable of absorbing both kinetic <br>
+and laser energy, reducing the damage done to the occupant. The <br>
+armour was also capable of generating its own electro-magnetic <br>
+field, protecting both its delicate electronics and user from <br>
+radiation. <br>
+&nbsp; &nbsp; &nbsp;Increased capacity in the computer systems memory allowed <br>
+addition of a revolutionary Artificial Intelligence. Although the <br>
+AI was not self-aware, it was capable of over-ride electronic <br>
+locks and braking encrypted communications, allowing the user <br>
+access to enemy interrelations and tactical data. <br>
+<br>
+==Notable Battle Armor &amp; Warriors:== <br>
+Master Chief Spartan-117: <br>
+&nbsp; &nbsp; &nbsp;Although his real name is lost to the ages, this one member <br>
+of the Spartan unit is notable as one of the most highly decorated <br>
+solders of the Reunification War, having been awarded every medal <br>
+for bravery and gallantry the SLDF bestowed, including the SLDF <br>
+Medal of Honour. <br>
+<br>
+==Deployment== <br>
+&nbsp; &nbsp; &nbsp;Only ever deployed among the members of the Spartan core, the <br>
+last surviving suit of its type is believed to have been lost <br>
+during the take over of Terra by Stephan Armies. The last Spartan <br>
+Team had joined up with the Royal Black Watch, and was wiped out <br>
+when the First Lords personal bodyguard were incinerated by a <br>
+nuclear blast. <br>
+&nbsp; &nbsp; &nbsp;No one, not even the Clans or ComStar, has the necessary <br>
+technological know-how to recreate the ORION program. <br>
+<br>
+------------------------------------------------------------------ <br>
+Type/Model:&nbsp; &nbsp; Mjolnir II <br>
+Equipment:&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Slots&nbsp; &nbsp; Mass <br>
+Chassis Type:&nbsp; PA(L) Class Humanoid&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;0&nbsp; &nbsp; &nbsp; &nbsp; 80 <br>
+Motive System: Ground Movement (3 MP)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;0&nbsp; &nbsp; &nbsp; &nbsp; 50 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Jump Jets&nbsp; &nbsp; &nbsp; &nbsp;(3 MP)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;0&nbsp; &nbsp; &nbsp; &nbsp; 75 <br>
+Armor Type:&nbsp; &nbsp; 2 Points Improved Stealth&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 5&nbsp; &nbsp; &nbsp; &nbsp;120 <br>
+<br>
+Manipulators: <br>
+&nbsp; Left Arm:&nbsp; &nbsp; Armored Glove&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;0 <br>
+&nbsp; Right Arm:&nbsp; &nbsp;Armored Glove&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;0 <br>
+<br>
+Weapons and Equipment&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Loc&nbsp; &nbsp; &nbsp;Shots&nbsp; Slots&nbsp; &nbsp; Mass <br>
+------------------------------------------------------------------ <br>
+(Anti-Personnel Weapon Space)&nbsp; &nbsp; &nbsp; &nbsp; Lf Hand&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;0 <br>
+(Anti-Personnel Weapon Space)&nbsp; &nbsp; &nbsp; &nbsp; Rt Hand&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;0 <br>
+Improved Sensors&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Body&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1&nbsp; &nbsp; &nbsp; &nbsp; 65 <br>
+------------------------------------------------------------------ <br>
+TOTALS:&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;6&nbsp; &nbsp; &nbsp; &nbsp;390 <br>
+Slots &amp; Mass Left:&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0&nbsp; &nbsp; &nbsp; &nbsp; 10 <br>
+<br>
+Calculated Factors: <br>
+Total Cost:&nbsp; &nbsp; &nbsp;480,000 C-Bills, Including Trooper <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Training Costs of 150,000 C-bills <br>
+Battle Value:&nbsp; &nbsp;9 (36 for 4)&nbsp; Weapon Value: 2 (Ratio=.22) <br>
+Cost per BV:&nbsp; &nbsp; 36,666.67 (w/o Trooper Training costs) <br>
+Damage Factors: SRDmg = 0&nbsp; &nbsp;MRDmg = 0&nbsp; &nbsp;LRDmg = 0 <br>
+BattleForce2:&nbsp; &nbsp;Class: IB&nbsp; &nbsp;MP: 3J&nbsp; &nbsp;Armor/Structure: 1 / 0 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Damage PB/M/L: -/-/-&nbsp; &nbsp;Overheat: 0 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Point Value: 0&nbsp; &nbsp; Specials: mec, srs, car4 <br>
+<br>
+CBT:RPG Data:&nbsp; &nbsp;Armor Value (M/B/E/X): 4/5/6/5&nbsp; &nbsp; Coverage: Full <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; IR: +6,&nbsp; ECM: +6,&nbsp; Camo: 0 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Melee AP: 0,&nbsp; Target Size Modifier: -1 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Movement Modifiers: <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Walking: +4,&nbsp; Running: +8,&nbsp; Sprinting: +12 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Jump:&nbsp; 90 m/turn <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Attribute Modifiers:&nbsp; STR: 0,&nbsp; DEX: 0,&nbsp; RFL: 0 <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Equipment Rating:&nbsp; E/E/E <br>
+<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Created by HeavyMetal Battle Armor <br>
+<br>
+&nbsp;</font></p>
+
+</body>
+</td>
+  </tr>
+  <tr>
+	  <td HEIGHT="15"></td>
+  </tr>
+  <tr>
+    <td colspan=2 align="center">
+
+<br>
+<table WIDTH="100%" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+
+  <TR>
+    <TD CLASS="Header" COLSPAN=4>User Reviews</TD>
+  </TR>
+  <TR>
+    <TD CLASS="ColumnHeader">User</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rating</TD>
+    <TD CLASS="ColumnHeader" ALIGN="RIGHT">Posted</TD>
+    <TD CLASS="ColumnHeader" ALIGN="RIGHT">Updated</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=2202">Griffon-9</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>4</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>9/11/2006</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="MainRow">
+    <TD COLSPAN=4>Really?<BR><BR>So John was awarded the &quot;Prisoner of War&quot; medal?<BR><BR>:p<BR><BR>Nice conversion, by the way. :3</TD>
+  </TR>
+
+  <TR CLASS="AltRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=2755">ForeverZero</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>5</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>9/8/2006</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=4>This is a decent conversion for battletech, Hats off!</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=2822">Jamo</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>4</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>4/14/2006</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>4/14/2006</TD>
+  </TR>
+  <TR CLASS="MainRow">
+    <TD COLSPAN=4>HIS NAME IS NOT LOST IT IS JHON.As curent in the halo story line there is a Mjolnir VI. He receved EVERY medal he is right Jhon EVERY medal. The Mjolnir armor when Jhon was wering it he wighs 1 and 1/2 tons. The shiled isent electro megnetic it uses controled plasma tech stolen from the covenant :) and finaly Arbiter suck s**t compared to MC 'jhon' Other than those mistakes nite work som of it i dont know might be intetional for battletech buts that the corect stuff acording to the books.<BR>(Edit) Batletech is farther into the futer so they would win.</TD>
+  </TR>
+
+  <TR CLASS="AltRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=2297">Nightstalker666</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>5</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>3/23/2006</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=4>Dude this is cool! I wanna copy it and play it in one of my CBT game's. I might change a few thing's though. and I think you should to. <BR>Master chief SPARTAN 117 was soppsed to weigh 1/2 a ton while wearing the armor. also I would include all the genetic engineering and bionic implant (plus surgery) cost's in addition to what the suit itself cost's because Mjolnir II just wouldn't be the same without all the storyline behind it. and readin the book's would be a great way to make a really good storyline for this awesome piece of art.</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=2928">Connjurus</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>2</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>2/25/2006</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="MainRow">
+    <TD COLSPAN=4>Yeah, okay, this is cool, I like Halo as much as the next guy....but....EVERY SINGLE MEDAL? More medals than ANY OTHER UNIT? I'm sorry, but I get into debates with my friends about Haloverse vs Battletechverse, and when going human versus human, Battletech wins every time, even in space. AND they have a better chance versus Covenant. Oh, and Arbiter pwns MC &gt;&gt;</TD>
+  </TR>
+
+  <TR CLASS="AltRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=2429">Iron Wolf</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>4</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>6/12/2005</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=4>Artificial Inelegancy? check your spelling</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=2117">BobCat</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>4</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>1/13/2005</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="MainRow">
+    <TD COLSPAN=4>Now, this is one that breaks the rules, but it's really fun in the process.  Check some of your spelling, it's breaking, not braking.  Otherwise, it's a top notch adopting of Halo for Battletech.  <BR><BR>I'm disapointed, though.  I really wanted to do this first.<BR><BR>Also, for effect, I'd find a pic of the master chief online and put that in instead of the Ares or whatever armor that is.</TD>
+  </TR>
+
+  <TR CLASS="AltRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=251">Warhawk</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>0</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>1/5/2005</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=4>Nice HALO mod here.  <BR>Fits in pretty nicely with the story line.  If you really want to learn more about the whole Spartan project, I would suggest reading the novels based off of the games.  Those would provide a bit more insight.</TD>
+  </TR>
+</TABLE>
+	</td>
+  </tr>
+</table>

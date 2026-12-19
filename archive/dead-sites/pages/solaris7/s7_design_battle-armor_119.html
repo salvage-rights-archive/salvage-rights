@@ -1,0 +1,253 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+
+function adminAlertPopUp(url)
+{
+    if (confirm('Do you want to report this design to the Moderators?'))
+    {
+    alert = window.open(url, "Alert", "width=200,height=200");
+    window.alert.focus();
+    }
+}
+
+function updateFloat(element, add_y)
+{
+    var y = 0;
+    var floater = Get_Object(element);
+    if (document.body.scrollTop) { y=document.body.scrollTop; }
+    if (document.documentElement.scrollTop) {y=document.documentElement.scrollTop; }
+    floater.style.top = y + add_y;
+}
+
+function Get_Object(name) {
+  var fobj
+  if (document.getElementById) {
+    fobj = document.getElementById(name);
+  } else if (document.all) {
+    fobj = document.all[name];
+  } else if (document.layers) {
+    if (document.layers[name]) {
+      fobj = document.layers[name];
+    } else {
+      fobj = document.layers.testP.layers[name];
+    }
+  }
+  return fobj
+}
+
+var ns6 = (document.getElementById)? true:false;
+var ns4 = (document.layers)? true:false;
+var ie4 = (document.all)? true:false;
+
+function getPageCoords (element) {
+  var coords = {x: 0, y: 0};
+  while (element) {
+    coords.x += element.offsetLeft;
+    coords.y += element.offsetTop;
+    element = element.offsetParent;
+  }
+  return coords;
+}
+
+function ShowPopup(sDivName){
+	var Marker;
+	var DivToShow;
+	var MarkerPos;
+
+	if (ns4) DivToShow=document.layers[sDivName]
+		else if (ie4) DivToShow=document.all[sDivName]
+	else if (ns6) DivToShow=document.getElementById(sDivName);
+
+	if (ns4) Marker=document.layers["DivMarker"]
+		else if (ie4) Marker=document.all["DivMarker"]
+	else if (ns6) Marker=document.getElementById("DivMarker");
+
+	MarkerPos=getPageCoords(Marker);
+
+	//DivToShow.style.top = MarkerPos.y;
+	//DivToShow.style.left = MarkerPos.x;
+
+	if (ns4) {
+		getStyleRef(sDivName).top = MarkerPos.y + 230;
+		getStyleRef(sDivName).left = MarkerPos.x + 520;
+	}
+	else {
+		DivToShow.style.top = MarkerPos.y;
+		DivToShow.style.left = MarkerPos.x;
+	}
+
+	if (ns4) DivToShow.visibility = "show"
+		else if (ie4) DivToShow.style.visibility = "visible"
+	else if (ns6) DivToShow.style.visibility="visible";
+
+}
+
+function getStyleRef(id)
+{
+  var value = false;
+
+  if(document.layers)
+    value = document.layers[id];
+  else
+  {
+    if(document.all)
+      value = document.all[id];
+    else
+    {
+      if(document.getElementById)
+        value = document.getElementById(id);
+    }
+    if(value)
+      value = value.style;
+  }  //  end else
+
+  return value;
+}  //  end function
+
+function HidePopup(sDivName){
+	if (ns4) document.layers[sDivName].visibility = "hidden"
+	else if (ie4) document.all[sDivName].style.visibility = "hidden"
+	else if (ns6) document.getElementById(sDivName).style.visibility="hidden";
+}
+//-->
+</script>
+<link REL="stylesheet" TYPE="text/css" HREF="/TRO/Includes/TRO.css">
+<body onscroll="updateFloat('floatingDiv', 5);">
+
+<div class="UpperRightFloat" id="floatingDiv">
+
+<a href="javascript:window.print();"><img src="/Boards/images/icon_print.gif" border="0" alt="Print" title="Print" /></a>&nbsp;
+<a href="javascript:window.close();"><img src="/images/icons/window_delete.png" border="0" alt="Close Window" title="Close Window" /></a>
+</div>
+
+<center><font class="SmallText">
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #119<br>
+WEDNESDAY, JANUARY 05, 2005<BR>
+711 DOWNLOADS<BR><BR></font></center>
+<table WIDTH="675" CELLPADDING="0" CELLSPACING="0" BORDER="0">
+  <tr>
+    <td valign="top">
+	<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+	  <tr>
+	    <td COLSPAN="2" ALIGN="CENTER" Class="Header"><b>Crimson Wrath&nbsp;</b></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Level:</td>
+	    <td>
+	    Custom Level 2 / 3060</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Technology:</td>
+	    <td>
+	    Clan&nbsp;PA(L)&nbsp;Humanoid</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td><font FACE="" SIZE="2">Designer: </td>
+	    <td>
+	    <a href="" onClick="window.opener.location.href='/Members/MemberProfile.asp?ID=1676'; return false;">User S.D.</a></td>
+	  </tr>
+	  <tr Class="AltRow">
+	    <td><font FACE="" SIZE="2">Armory: </td>
+		<td>
+		<a href="" onClick="window.opener.location.href='/Armory/ArmoryInfo.asp?ID=818';window.opener.focus(); return false;">Quantum-Tech Industries</a></td>
+	  </tr>
+		
+		 <tr Class="MainRow">
+		   <td colspan="2" align="center"><font SIZE="1" FACE="">&nbsp;</font></td>
+		 </tr>
+		
+	</table>
+	
+<br>
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+  <TR>
+    <TD COLSPAN=3 CLASS="Header">Faction Availability</TD>
+  </TR>
+</table>
+<div class="FactionList" id="FactionList">
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+
+  <TR CLASS="MainRow">
+	
+	<TD ALIGN="CENTER"><IMG SRC='/Images/Logos/CWolverine.gif' BORDER=0 HEIGHT=20 WIDTH=22></TD>
+    <TD>Clan Wolverine</TD>
+    <TD CLASS="SmallText">Clan</TD>
+
+  </TR>
+
+  <TR CLASS="AltRow">
+	
+	<TD ALIGN="CENTER"><IMG SRC='/Images/Logos/StarLeague.jpg' BORDER=0 HEIGHT=20 WIDTH=24></TD>
+    <TD>Star League</TD>
+    <TD CLASS="SmallText">Star League</TD>
+
+  </TR>
+
+</table>
+</div>
+</td>
+    <td VALIGN="TOP" ALIGN="RIGHT">
+    <table WIDTH="325" HEIGHT="100%" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+      <tr>
+        <td ALIGN="CENTER" Class="Header"><font class="SmallText">BATTLEROM IMAGE OCTOBER&nbsp;23, 3055</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><font class="SmallText">** FOR LOKI USE ONLY **</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><IMG SRC='/images/TRO/BattleArmor/Gray Death Light Scout LT.jpg' HEIGHT='392' WIDTH='325'></td>
+      </tr>
+    </table>
+    </td>
+  </tr>
+  <tr>
+    <td COLSPAN="2"><BR>
+            Classic BattleTech Battle Armor Technical Readout<BR>                            VALIDATED<BR><BR>Type/Model:    Crimson Wrath Armor <BR>Tech/Era:      Clan / 3060<BR>Chassis Type:  Humanoid<BR>Weight Class:  PA(L)/Exoskeleton (0 - 400 kg)<BR>Rules:         Level 2, Standard design<BR><BR>Ground Speed:  21.6 km/h<BR>Armor Type:    Standard Stealth<BR><BR>==Overview:==<BR>The distinctive personal body armour of the Elite personal<BR>bodyguards to the members of the Council of Eleven, the Crimson<BR>Wrath is designed to be both intimidating and functional.<BR><BR>==Capabilities:==<BR>This distinctive red, black and silver armour encases its wearer<BR>in stealth armor, allowing them to move undetected through the<BR>shadows. The light recoilless rifle fitted to its right arm<BR>normally carries anti-personal ammunition, but this can easily be<BR>changed for anti-armor rounds as needed.<BR><BR>A pair of rifles, one Gyroslug and one standard automatic, are<BR>normally slung over the shoulder for close in work, but the suits<BR>design allows its user to easy pick up and use any standard<BR>infantry weapon if needed.<BR><BR>==Battle History:==<BR>Classified.<BR><BR>==Variants:==<BR>Classified.<BR><BR>==Deployment==<BR>Used only by the Crimson Wraths, the armor that bares their name<BR>is a common sight around the major cities of the Outer Colonies,<BR>especially near government buildings.<BR><BR>Membership of the Wraths is limited to the best of the best,<BR>soldiers who have displayed both courage in the line of duty and<BR>unquestionable loyalty to the government they serve. Many members<BR>are descended from SLDF officers who served under General Kerensky<BR>before the fall of the Star League, and they guard their charges<BR>with fanatical devotion.<BR><BR>------------------------------------------------------------------<BR>Type/Model:    Crimson Wrath Armor <BR>Equipment:                                          Slots    Mass<BR>Chassis Type:  PA(L) Class Humanoid with HarJel       0       130<BR>Motive System: Ground Movement (2 MP)                 0        25<BR>Armor Type:    2 Points Standard Stealth              4        70<BR><BR>Manipulators:<BR>  Left Arm:    Armored Glove                          0         0<BR>  Right Arm:   Armored Glove                          0         0<BR><BR>Weapons and Equipment                Loc     Shots  Slots    Mass<BR>------------------------------------------------------------------<BR>Light Recoilless Rifle               RA        20     2       175<BR>  (with High-Explosive Ammo)<BR>Gyroslug Rifle                       Rt Hand   50     0         0<BR>Rifle, Automatic                     Lf Hand   30     0         0<BR>------------------------------------------------------------------<BR>TOTALS:                                               6       400<BR>Slots & Mass Left:                                    0         0<BR><BR>Calculated Factors:<BR>Total Cost:     323,502 C-Bills, Including Trooper<BR>                Training Costs of 200,000 C-bills<BR>Battle Value:   22 (110 for 5)  Weapon Value: 6 (Ratio=.27)<BR>Cost per BV:    5,613.73 (w/o Trooper Training costs)<BR>Damage Factors: SRDmg = 1   MRDmg = 0   LRDmg = 0<BR>BattleForce2:   Class: IB   MP: 2   Armor/Structure: 2 / 0<BR>                Damage PB/M/L: 1/1/-   Overheat: 0<BR>                Point Value: 1    Specials: mec, car5<BR><BR>CBT:RPG Data:   Armor Value (M/B/E/X): 5/5/6/5    Coverage: Full<BR>                IR: +6,  ECM: +6,  Camo: 0<BR>                Melee AP: 0,  Target Size Modifier: 0<BR>                Movement Modifiers:<BR>                  Walking: +2,  Running: +4,  Sprinting: +6<BR>                Attribute Modifiers:  STR: +1,  DEX: 0,  RFL: 0<BR>                Equipment Rating:  F/D/E<BR><BR>                Created by HeavyMetal Battle Armor<BR></td>
+  </tr>
+  <tr>
+	  <td HEIGHT="15"></td>
+  </tr>
+  <tr>
+    <td colspan=2 align="center">
+
+<br>
+<table WIDTH="100%" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+
+  <TR>
+    <TD CLASS="Header" COLSPAN=4>User Reviews</TD>
+  </TR>
+  <TR>
+    <TD CLASS="ColumnHeader">User</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rating</TD>
+    <TD CLASS="ColumnHeader" ALIGN="RIGHT">Posted</TD>
+    <TD CLASS="ColumnHeader" ALIGN="RIGHT">Updated</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=2117">BobCat</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>0</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>1/13/2005</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="MainRow">
+    <TD COLSPAN=4>This armor makes me curious.  It's well designed and well armed, as a guard unit should be.  I'm also a bit curious as to how a Periphery power got such power high tech.  I'm going to have to follow this to your armory.  You clever devil you.  </TD>
+  </TR>
+</TABLE>
+	</td>
+  </tr>
+</table>

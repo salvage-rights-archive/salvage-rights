@@ -1,0 +1,305 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=4309
+WAYBACK CAPTURE: 20071013225442
+FILE: pages/solaris7/s7_design_battlemech_4309.html
+TITLE: Copperhead Omni
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #4309
+THURSDAY, AUGUST 18, 2005
+278 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=4309]
+|
+Copperhead Omni |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Lycaon |
+Armory: |
+Mech Origins Database |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Clan Steel Viper |
+Clan |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 26, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: Copperhead base
+Tech: Clan / 3059
+Config: Biped OmniMech
+Rules: Level 2, Standard design
+Mass: 35 tons
+Chassis: Hellion Light V5 Endo Steel
+Power Plant: 245 XL Fusion
+Walking Speed: 75.6 km/h
+Maximum Speed: 118.8 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor Type: Compound Gamma Ferro-Fibrous
+Armament:
+None
+Manufacturer: Hector MechWorks Facility Alpha
+Location: Hector
+Communications System: HCFA 3035 3.0
+Targeting & Tracking System: HCFA 3047 1.5
+Overview:
+My Khan. Steel viper has long been needing a new addition to thier light mech assets to present a new tactical face to show our enemies on the battlefield, it is a poor sign that second line forces are among are top performers. While designs such as the Incubus are effective they lack versitility needed by our front line clusters. As such our Scientist caste showing some initiative of thier own went about review battle roms of some of the clans newest additions to the light mech category, namely the Cougar and Hellion as compared to the venerable Adder. Their research showed an interesting trend with both designs, while the cougar often fields the firepower equal to many medium class mechs it is slow and extremely vulnerable to mechs in the medium category because it hasnt the speed to spare it from damage. The Hellion on the other hand has the opposite problem, it carries the typical assortment of light mech weaponry and can overwhelm opponents with its speed allowing it to avaoid much damage. However one or two plae shots quickly puts the mech out of commision.
+The proposal i recieved from the scientist caste is an interesting blend of the size of the cougar, and adder and the speed of the hellion. They decided on making a modified adder chasis faster, increaseing its land speed to a very respectiable 118kph with little effect to the weapon bay alotments the adder carried. as this is to be a frontline machine XL engines were utilized of course as were an Endo steel chasis and 6 tons of Ferro slab armor. Leaving a full 15 tons of pod space for weapon systems and equipement.
+Capabilities:
+The Primary configuration very much resembles the adder prime in appearance and function. Each arm houses an Er large and Er medium class lasser all tied to a targeting computer. This design mounts enough heatsinks to consistantly run at full speed and snipe with its large lasers, or switching out one large for two medium lasers at closer ranges.
+Alpha Varient, yet again copies the adder prime in mounting a massive LRM 20 rack in each arm, with two tons of ammo apiece. a single head mounted Er medium laser provide backup firepower.
+Beta Varient, departed from the adder B slightly because it couldnt handle the weight of the Lb class autocannon. instead designers mounted an ATM-9 with two tons of ammuntion in the left arm, the right mounts a Large Pulse laser while teh side torsos mount er medium lasers for backup firepower at closer ranges.
+Charlie varient departs from the adder varient again in that it lacks the Narc missle beacon launcher. instead designers added a second medium pulse laser to suplement the LRM-15s mounted in each arm.
+Delta varient is a near perfect copy of the adder D. Arm mounted Er Large and Ultra Ac 5, provide long range firepower and twin Streak -2 systems one mounted in each side torso give support firepower at close range.
+Epsilon Varient downgrades the ATM missle racks of teh adder to ATM-6 with two tons of ammo in each arm. Standard practive is to mount two tons of ER ammo, one standard, one HE. each torso mounts an ER medium and Small pulse laser.
+H varient departs from teh adder in that it chooses not to mount a second Heavy large laser. Instead it mounts a trio of heavy medium lasers opposite the Large laser, all tied to a targeting computer. as with most heavy laser designs firing all weapons can quickly lead to performance decrease due to access heat build up.warriors are cautioned to only fire two medium lasers in support of the Large laser until an opponent is ready for the final blow.
+Deployment
+Given permission Khan, the scientist believe they can retool our light mech factories on New Kent and produce a cluster worth of this new design in nearly no time at all due to the similarities between it and the Adder. All of our front line galaxies would be recieving at least a stars worth withing three months from begining of the retooling process.
+--------------------------------------------------------------------------------
+Type/Model: Copperhead base
+Mass: 35 tons
+Equipment: Crits Mass
+Internal Structure: 58 pts Endo Steel 7 2.00
+(Endo Steel Loc: 1 RA, 3 LT, 2 RT, 1 RL)
+Engine: 245 XL 10 6.00
+Walking MP: 7
+Running MP: 11
+Jumping MP: 0
+Heat Sinks: 10 Double [20] 2 .00
+(Heat Sink Loc: 1 RT)
+Gyro: 4 3.00
+Cockpit, Life Support, Sensors: 5 3.00
+Actuators: L: Sh+UA, R: Sh+UA 12 .00
+Armor Factor: 115 pts Ferro-Fibrous 7 6.00
+(Armor Crit Loc: 2 LA, 2 RA, 2 LL, 1 RL)
+--------------------------------------------------------------------------------
+Internal Armor
+Structure Value
+Head: 3 9
+Center Torso: 11 17
+Center Torso (Rear): 5
+L/R Side Torso: 8 11/11
+L/R Side Torso (Rear): 5/5
+L/R Arm: 6 12/12
+L/R Leg: 8 14/14
+--------------------------------------------------------------------------------
+Weapons & Equipment: Loc Heat Ammo Crits Mass
+TOTALS: 0 47 20.00
+Crits & Tons Left: 31 15.00
+--------------------------------------------------------------------------------
+Calculated Factors:
+Total Cost: 6,487,032 C-Bills
+Battle Value: 462
+Cost per BV: 14,041.19
+Weapon Value: 0 / 0 (Ratio = .00 / .00)
+Damage Factors: SRDmg = 0; MRDmg = 0; LRDmg = 0
+BattleForce2: MP: 7, Armor/Structure: 3/2
+Damage PB/M/L: 1/-/-, Overheat: 0
+Class: ML, Point Value: 5
+Specials: omni
+Primary Configuration
+Equipment: Crits Mass
+Heat Sinks: 13 Double [26] 8 3.00
+(Heat Sink Loc: 2 LT, 2 RT)
+Actuators: L: Sh+UA, R: Sh+UA 12 .00
+Weapons & Equipment: Loc Heat Ammo Crits Mass
+1 ER Large Laser RA 12 1 4.00
+1 ER Medium Laser RA 5 1 1.00
+1 ER Large Laser LA 12 1 4.00
+1 ER Medium Laser LA 5 1 1.00
+1 Targeting Computer CT 2 2.00
+TOTALS: 34 59 35.00
+Crits & Tons Left: 19 .00
+--------------------------------------------------------------------------------
+Calculated Factors:
+Total Cost: 7,496,157 C-Bills
+Battle Value: 1,691
+Cost per BV: 4,432.97
+Weapon Value: 1,647 / 1,647 (Ratio = .97 / .97)
+Damage Factors: SRDmg = 26; MRDmg = 20; LRDmg = 13
+BattleForce2: MP: 7, Armor/Structure: 3/2
+Damage PB/M/L: 4/3/2, Overheat: 0
+Class: ML, Point Value: 17
+Specials: omni
+Configuration A
+Equipment: Crits Mass
+Heat Sinks: 10 Double [20] 2 .00
+(Heat Sink Loc: 1 RT)
+Actuators: L: Sh+UA, R: Sh+UA 12 .00
+Weapons & Equipment: Loc Heat Ammo Crits Mass
+1 LRM 20 RA 6 24 8 9.00
+(Ammo Loc: 2 LA, 2 RA)
+1 LRM 20 LA 6 4 5.00
+1 ER Medium Laser HD 5 1 1.00
+TOTALS: 17 60 35.00
+Crits & Tons Left: 18 .00
+--------------------------------------------------------------------------------
+Calculated Factors:
+Total Cost: 7,837,032 C-Bills
+Battle Value: 1,617
+Cost per BV: 4,846.65
+Weapon Value: 1,287 / 1,287 (Ratio = .80 / .80)
+Damage Factors: SRDmg = 29; MRDmg = 22; LRDmg = 11
+BattleForce2: MP: 7, Armor/Structure: 3/2
+Damage PB/M/L: 4/3/2, Overheat: 0
+Class: ML, Point Value: 16
+Specials: omni, if
+Configuration B
+Equipment: Crits Mass
+Heat Sinks: 10 Double [20] 2 .00
+(Heat Sink Loc: 1 RT)
+Actuators: L: Sh+UA, R: Sh+UA 12 .00
+Weapons & Equipment: Loc Heat Ammo Crits Mass
+1 Large Pulse Laser RA 10 2 6.00
+1 Adv. Tact. Msl. 9 LA 6 14 6 7.00
+(Ammo Loc: 2 LA)
+1 ER Medium Laser RT 5 1 1.00
+1 ER Medium Laser LT 5 1 1.00
+TOTALS: 26 57 35.00
+Crits & Tons Left: 21 .00
+--------------------------------------------------------------------------------
+Calculated Factors:
+Total Cost: 7,769,532 C-Bills
+Battle Value: 1,462
+Cost per BV: 5,314.32
+Weapon Value: 1,216 / 1,216 (Ratio = .83 / .83)
+Damage Factors: SRDmg = 21; MRDmg = 18; LRDmg = 7
+BattleForce2: MP: 7, Armor/Structure: 3/2
+Damage PB/M/L: 4/3/2, Overheat: 1
+Class: ML, Point Value: 15
+Specials: omni
+Configuration C
+Equipment: Crits Mass
+Heat Sinks: 10 Double [20] 2 .00
+(Heat Sink Loc: 1 RT)
+Actuators: L: Sh+UA, R: Sh+UA 12 .00
+Weapons & Equipment: Loc Heat Ammo Crits Mass
+1 LRM 15 RA 5 32 6 7.50
+(Ammo Loc: 2 LA, 2 RA)
+1 LRM 15 LA 5 2 3.50
+1 Medium Pulse Laser RT 4 1 2.00
+1 Medium Pulse Laser LT 4 1 2.00
+TOTALS: 18 57 35.00
+Crits & Tons Left: 21 .00
+--------------------------------------------------------------------------------
+Calculated Factors:
+Total Cost: 7,651,407 C-Bills
+Battle Value: 1,578
+Cost per BV: 4,848.8
+Weapon Value: 1,394 / 1,394 (Ratio = .88 / .88)
+Damage Factors: SRDmg = 31; MRDmg = 21; LRDmg = 8
+BattleForce2: MP: 7, Armor/Structure: 3/2
+Damage PB/M/L: 4/3/2, Overheat: 0
+Class: ML, Point Value: 16
+Specials: omni, if
+Configuration D
+Equipment: Crits Mass
+Heat Sinks: 10 Double [20] 2 .00
+(Heat Sink Loc: 1 RT)
+Actuators: L: Sh+UA, R: Sh+UA 12 .00
+Weapons & Equipment: Loc Heat Ammo Crits Mass
+1 ER Large Laser RA 12 1 4.00
+1 Ultra AC/5 LA 1 20 4 8.00
+(Ammo Loc: 1 LA)
+1 Streak SRM 2 RT 2 50 2 2.00
+(Ammo Loc: 1 LT)
+1 Streak SRM 2 LT 2 1 1.00
+TOTALS: 18 55 35.00
+Crits & Tons Left: 23 .00
+--------------------------------------------------------------------------------
+Calculated Factors:
+Total Cost: 7,487,720 C-Bills
+Battle Value: 1,293
+Cost per BV: 5,790.97
+Weapon Value: 988 / 924 (Ratio = .76 / .71)
+Damage Factors: SRDmg = 22; MRDmg = 15; LRDmg = 8
+BattleForce2: MP: 7, Armor/Structure: 3/2
+Damage PB/M/L: 3/3/2, Overheat: 0
+Class: ML, Point Value: 13
+Specials: omni
+Configuration E
+Equipment: Crits Mass
+Heat Sinks: 10 Double [20] 2 .00
+(Heat Sink Loc: 1 RT)
+Actuators: L: Sh+UA, R: Sh+UA 12 .00
+Weapons & Equipment: Loc Heat Ammo Crits Mass
+1 Adv. Tact. Msl. 6 RA 4 40 7 7.50
+(Ammo Loc: 2 LA, 2 RA)
+1 Adv. Tact. Msl. 6 LA 4 3 3.50
+1 ER Medium Laser RT 5 1 1.00
+1 Small Pulse Laser RT 2 1 1.00
+1 ER Medium Laser LT 5 1 1.00
+1 Small Pulse Laser LT 2 1 1.00
+TOTALS: 22 61 35.00
+Crits & Tons Left: 17 .00
+--------------------------------------------------------------------------------
+Calculated Factors:
+Total Cost: 7,907,907 C-Bills
+Battle Value: 1,367
+Cost per BV: 5,784.86
+Weapon Value: 1,181 / 1,181 (Ratio = .86 / .86)
+Damage Factors: SRDmg = 22; MRDmg = 16; LRDmg = 2
+BattleForce2: MP: 7, Armor/Structure: 3/2
+Damage PB/M/L: 6/4/1, Overheat: 0
+Class: ML, Point Value: 14
+Specials: omni
+Configuration F
+Equipment: Crits Mass
+Heat Sinks: 15 Double [30] 12 5.00
+(Heat Sink Loc: 1 LA, 2 LT, 3 RT)
+Actuators: L: Sh+UA, R: Sh+UA 12 .00
+Weapons & Equipment: Loc Heat Ammo Crits Mass
+3 Heavy Medium Lasers RA 21 6 3.00
+1 Heavy Large Laser LA 18 3 4.00
+1 Targeting Computer CT 2 2.00
+TOTALS: 39 68 34.00
+Crits & Tons Left: 10 1.00
+--------------------------------------------------------------------------------
+Calculated Factors:
+Total Cost: 7,499,532 C-Bills
+Battle Value: 1,247
+Cost per BV: 6,014.06
+Weapon Value: 1,187 / 1,187 (Ratio = .95 / .95)
+Damage Factors: SRDmg = 30; MRDmg = 11; LRDmg = 1
+BattleForce2: MP: 7, Armor/Structure: 3/2
+Damage PB/M/L: 5/4/-, Overheat: 1
+Class: ML, Point Value: 12
+Specials: omni
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Knightmare |
+0 |
+12/9/2005 |
+|
+A good 'Mech, that is well written with a great variety of variants for tactical flexibility. A good job all around! Well done.
+cheers |
+Lycaon |
+0 |
+8/20/2005 |
+8/20/2005 |
+I was unaware that there was a mech with the name Copperhead already, at least it wasnt a clan mech as well :p
+And Yea i realize A and C are really similar, i was trying to keep with the feeling of the Adder varients as part of fluff for easy of production. For Varient D i basicaly off the same explaination its a copy of the adder D(minus one ton of streak ammo). And is a great for hunting Battlearmor on the field |
+Ice Hellion |
+0 |
+8/20/2005 |
+|
+A nasty surprise (by the way, Copperhead is also the name for a light 'Mech from Solaris The Reaches).
+It has speed, rather good armor and is not really subject to heat problems (at least not for Clanners).
+However, I have troubles with some of your configurations: A, C and D. I find that A and C are nearly the same and given the problems of the Clans with the fire support part of the military job, I find them a bit surprising.
+D seems a bit undergunned and with not enough ammo (maybe you should drop one SSRM-2 for one ton more of ammo for the UAC/5).
+My prefered configuration is the B one with a nice firepower at all ranges.
+A good job. |
+|

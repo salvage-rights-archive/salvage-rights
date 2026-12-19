@@ -1,0 +1,93 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18920
+WAYBACK CAPTURE: 20140404002055
+FILE: pages/solaris7/s7_design_battlemech_18920.html
+TITLE: Singe S1N-J
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18920
+SATURDAY, FEBRUARY 08, 2014
+49 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18920 ]
+Singe S1N-J
+Level: Custom Level 2 / 3055
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 40 Tons
+Designer: Quickdraw Crobat
+Armory: Drakefire Company Armory
+Singe S1N-J
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3055 |
+Extinct By: | Never |
+Chassis: | Drakefire Incendius I Endo-Steel |
+Power Plant: | Aptera 280 Fusion XL Engine |
+Cruising Speed: | 75.6 km/h |
+Maximum Speed: | 118.8 km/h |
+Jump Jets: | Drakefire Glider |
+Jump Capacity: | 210 meters |
+Armor: | Pinnacle Dragon Scale Ferro-Fibrous |
+Armament: |
+1 Drakefire Jonquil I ER Large Laser |
+5 Drakefire Flame I Medium Lasers |
+1 Northop Grumman Discerner I Beagle Active Probe |
+1 Northop Grumman Formicida C3 Computer (Slave) |
+Manufacturer: | Drakefire Company |
+Primary Factory: | Stoop |
+Communications System: | Drakefire Bullhead |
+Targeting and Tracking System: | Northop Grumman Snaketongue |
+The Singe is based on my personal loadout for a Cicada 2A in the game Mechwarrior Online. It has an additional medium laser, Beagle, C3 computer and jump jets that are not on the original, but also uses a slightly smaller engine- a conversion I'm quite happy with.
+Overview
+Created to provide a combination spotter/skirmisher 'mech, the Singe is intended to operate far from supply lines when necessary. With its high speed, mobility, and a link to a C3 network, the machine can provide support to any number of different lance configurations in any number of situations.
+Capabilities
+Traveling at over 100 kph, the Singe can generally roam as far as the pilot likes while still being reasonably quick to respond to the needs of its allies. A full seven jump jets ensure that terrain is rarely an issue, and improve the machine's ability to handle cliffs- some pilots have been known to specifically engage enemies near canyons and pitfalls, knowing that they can duck into and emerge from cover more or less at will.
+The primary armament of the Singe are the five medium lasers mounted around and on its head. These give the 'mech plenty of punch at close range, and as they aren't ammunition-dependent, the pilot can fire as frequently as they like- within the limits imposed by the heat sinks.
+For further-distant enemies and harrassment purposes, the center torso of the 'mech holds a single extended-range large laser. While this cannot be fired concurrently with the medium lasers unless the pilot is willing to risk a shutdown, it provides an excellent way to distract enemies that are being engaged by allied 'mechs- particularly if something else closer in is linked to the 'mech's C3 computer.
+In addition to the C3 slave computer mounted in the chassis to allow the Singe to operate as a forward spotter, a Beagle Active Probe enhances its sensor capability. Because of this, the Singe can operate as an ersatz scout, though its cost makes treating it as one on a regular basis rather prohibitive.
+Deployment
+The Singe is found in and produced by the Drakefire Company, and while it is for sale, the price tag attached to it is prohibitive enough to prevent many potential buyers from taking the offer. It has made some appearances in Kuritan space, particularly in the employ of forces stationed permanently on colder planets, where the potential heat-management issues the 'mech can face are smaller.
+Technology Base: | Inner Sphere | 40.00 tons |
+Chassis Config: | Biped | Cost: | 8,202,133 C-Bills |
+BV2: | 1,482 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 2.00 |
+Internal Locations: 7 LA, 7 RA |
+Engine: | 280 | XL Fusion Engine | 8.00 |
+Walking MP: | 7 |
+Running MP: | 11 |
+Jumping MP: | 7 Standard |
+Jump Jet Locations: 4 LT, 3 RT | 3.50 |
+Heat Sinks: | 10 (20) - Double (10 in engine) | 0.00 |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: | 137 points - Ferro-Fibrous | 8.00 |
+Armor Locations: 2 LT, 2 RT, 3 LA, 3 RA, 2 LL, 2 RL |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 12 | 16 |
+Center Torso (rear): | | 8 |
+R/L Torso: | 10 | 14 |
+R/L Torso (rear): | | 6 |
+R/L Arm: | 6 | 12 |
+R/L Leg: | 10 | 20 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+2 Medium Lasers | RT | 6 | 2 | 2.00 |
+Beagle Active Probe | RT | 0 | 2 | 1.50 |
+2 Medium Lasers | LT | 6 | 2 | 2.00 |
+C3 Computer (Slave) | LT | 0 | 1 | 1.00 |
+ER Large Laser | CT | 12 | 2 | 5.00 |
+Medium Laser | HD | 3 | 1 | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 5 | Points: 15 |
+7j | 3 | 3 | 1 | 0 | 2 | 0 | Structure: 2 | |
+Special Abilities: PRB, RCN, C3S, ENE, MHQ1, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+2/8/2014
+Ice Hellion
+A kind of better thought Hussar.
+Design Updated on 2/8/2014 12:40:15 AM

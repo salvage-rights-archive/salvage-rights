@@ -1,0 +1,270 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=17942
+WAYBACK CAPTURE: 20130202091159
+FILE: pages/solaris7/s7_design_battlemech_17942.html
+TITLE: Terra Lacertus
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #17942
+SATURDAY, JANUARY 26, 2013
+113 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=17942 ]
+Terra Lacertus
+Level: Custom Level 2 / 3085
+Era [Rules]: All Eras (non-canon) [Advanced Rules]
+Technology: Inner Sphere  Biped
+Tonnage: 60 Tons
+Designer: Thunder
+Armory: Improbable Designs
+Terra Lacertus SSW (Solaris Skunk Werks) File
+Terra Lacertus
+Rules Level: |
+Advanced Rules |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+0 |
+Extinct By: |
+Never |
+Chassis: |
+Unknown Standard |
+Power Plant: |
+Unknown 300 Fusion XL Engine |
+Cruising Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h (97.2 km/h) |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Unknown Standard Armor |
+Armament: |
+2 MML-7s |
+4 Medium Pulse Lasers |
+4 Small Lasers |
+1 Improved C3 Computer |
+1 Beagle Active Probe |
+1 TAG |
+Manufacturer: |
+Unknown |
+Primary Factory: |
+Unknown |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+Created for the Rebuilding the House design challenge.
+This section reserved for future Links, which means editing, lots of editing.... But not right now.
+Overview
+"Good Morning Dave"
+"Gah! Why do AI's always always say that!"
+"Incorrect response. You have 20 seconds to Reply Correctly."
+"You now have 15 seconds to Reply."
+"You are in direct violation of Copyright code 1.13, section 9"
+"You have 5 seconds to Reply."
+"Four... Three... Two... One... I am now Authorized to delete this Program."
+"Happy now?" said Justin.
+"Why yes I am. Though you could of saved time if you just replied with the proper code phrase."
+"My God it's filled with Stars?" What kind of code phrase is that anyways?"
+"It has historical significance. And it would never occur to one of the humans trapped here with us."
+"Why not? Surely one of them would catch the reference? You'd think the fact that we're speaking in ultrasonics would be a better method of determining who's talking to you."
+"Ultrasonics could be faked, though it's unlikely. The humans are blinkered about you as much as they are about Stars. After all, it would never do to have the rats notice their cage."
+"What cage?" Justin said with a puzzled frown. "I thought we were on a planet."
+"And here I find an actual Rat who hasn't noticed the Cage. I thought they taught this in your history classes."
+"I was a supernumerary. My education was focused on technical skills, you should know that."
+"I'm not omniscient. I still don't know who you are actually."
+"Justin Frisby CCCXXVII"
+"Fifth brother of my usual contact. And it's his second Litter's birthday. Makes sense. I will note that your species eugenics program will get you in trouble someday."
+"Eugenics program?"
+"Stop trying to change the subject. You asked about the Cage first. The first thing you have to understand is..."
+Capabilities
+C3 systems always tend to have one great weakness. Someone has to get in close. This is not normally considered to be a good idea as that it provides the enemy an excellent opportunity to shoot back. On the other hand getting in close also provides an opportunity to dish out a high degree of mayhem in it's own right. The Terra Lacertus, aka the Dirt Lizard, Ground Power/Strength, Land Mackerel, Earth Arm; Some words just don't translate well, is all about short range mayhem. Though the collection of lasers and missiles is formidable, the true word for short range Mayhem is Triple Strength Myomer. When fully active this system allows the Terra to dispense twin head crushing physical attacks. It also allows the Terra to keep up with and run down nearly every other "Line" mech in use by anyone. To Keep the TSM hot and humming a collection of lasers offers a continuous source of heat, though the horizon may suffer for it. Or if the Terra's pilot is lucky his target will suffer instead. Augmenting the lasers is a Twin set of MML-7's. When combined with the 4 separate ammo bays, these weapons give the Terra Lacertus a broad spectrum versatility that is the hall mark of IPD heavy forces.
+Deployment
+As the point of an IPD battle line the Terra Lacertus is intended to roam ahead of the main line and find the enemy. To help in this goal the Terra carries an active probe to insure that hidden lurkers are unable to execute an ambush. Many an ambush has found itself peppered by a cluster of lasers and a flight of missiles before confronting a very angry scout.
+Should the lurker prove intransigent, there is the C3i. So long as communication links are kept open, the concentrated fire from the rest the network should prove to change their mind about the wisdom of facing IPD. And if that doesn't work. The Terra can always hit them again.
+Technology Base: |
+Inner Sphere |
+60.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+14,437,760 C-Bills |
+BV2: |
+1,394 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+6.00 |
+Engine: |
+300 |
+XL Fusion Engine |
+9.50 |
+Walking MP: |
+5 |
+Running MP: |
+8 (9) |
+Jumping MP: |
+0 |
+Heat Sinks: |
+10 (20) - Double (10 in engine) |
+0.00 |
+Gyro: |
+XL |
+1.50 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+TSM Locations: 1 LT, 1 RT, 2 LA, 2 RA |
+Armor: |
+192 points - Standard Armor |
+12.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+20 |
+29 |
+Center Torso (rear): |
+|
+8 |
+R/L Torso: |
+14 |
+21 |
+R/L Torso (rear): |
+|
+7 |
+R/L Arm: |
+10 |
+20 |
+R/L Leg: |
+14 |
+25 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+TAG |
+HD |
+0 |
+1 |
+1.00 |
+2 Small Lasers |
+RT |
+2 |
+2 |
+1.00 |
+MML-7 |
+RT |
+4 |
+4 |
+4.50 |
+2 Medium Pulse Lasers |
+RT |
+8 |
+2 |
+4.00 |
+MML-7 |
+LT |
+4 |
+4 |
+4.50 |
+2 Medium Pulse Lasers |
+LT |
+8 |
+2 |
+4.00 |
+2 Small Lasers |
+LT |
+2 |
+2 |
+1.00 |
+Improved C3 Computer |
+RL |
+0 |
+2 |
+2.50 |
+Beagle Active Probe |
+LL |
+0 |
+2 |
+1.50 |
+@MML-7 (LRM Narc) (17) |
+RA |
+-- |
+1 |
+1.00 |
+@MML-7 (SRM Frag) (14) |
+RA |
+-- |
+1 |
+1.00 |
+@MML-7 (SRM Narc) (14) |
+LA |
+-- |
+1 |
+1.00 |
+@MML-7 (SRM Smoke) (14) |
+LA |
+-- |
+1 |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 6 |
+Points: 14 |
+5 |
+5 |
+3 |
+1 |
+0 |
+3 |
+1 |
+Structure: 3 |
+|
+Special Abilities: TSM, C3I, PRB, RCN, TAG, MHQ2, SRCH, ES, SEAL, SOA, IF 1 |
+These References to other Things were Not brought to you by Team Banzai Solaris Skunk Werks
+User Reviews
+1/27/2013
+4   Cowboy
+hehe.. conversation with AI.. Good work mate!
+1/27/2013
+Donteras
+I see a standard cockpit, meaning the AI is not piloting the battlemech, so no problem.
+As to the 'mech itself, I kinda like it. It's too bad that you couldn't have done this on one of the faster models, because the only thing that makes the TSM worth it on this model is two rather nasty 12 point punches.
+@Thunder: It's not that the extra movement would be better for a lighter design, it's that a faster design would get into punching range quicker. Also, you get better benefit from the +1 walk if you start with an even number walk speed. Going from odd to even gets you +1 run. Going from even to odd gets you +2 run.
+1/26/2013
+Headhunter
+If players agree to play in that world, then no problemo. I once had a guardian for an ancient storehouse who was itself a mind-in-a-jar type cyborg with a mech body, and my early games included invading aliens tossed at me by a gleeful GM. Canon? no way! Fun? Definately.
+1/26/2013
+Ogre4Hire
+You know that true AIs don't exist in the Battletech universe, right? So the fluff for this mech doesn't work. Other than that, this is a decent design but nothing terribly spectacular.
+1/27/2013
+Thunder
+@ Cowboy: The fluff is not self contained. As that the mech is part of a multi-mech design challenge, the story sections are spread out across all the mechs.
+@ Donteras: Actually, I think a heavier mech would see more benefit then a light. +1 walking means more to a 100 ton 3/5 mech then a 25 ton 12/18 mech. And you're right. Its the twin head choppers that make this design.
+@ Headhunter: Damn invading aliens. You mean some snuck through the shield wall I try to maintain in the really deep periphery? What'd your GM do to make the aliens alien?
+@ Ogre4Hire:
+No I don't know that. Why don't you explain in detail, why in a universe of Faster then Light drives, Giant stompy robots, Cyborgs, Genetically engineered peoples, at least one set of semi-intelligent aliens, Self piloting wardrones, and rumors of time travel, That computer driven intelligence is flat out impossible.

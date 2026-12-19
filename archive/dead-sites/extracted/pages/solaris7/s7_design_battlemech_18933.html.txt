@@ -1,0 +1,189 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18933
+WAYBACK CAPTURE: 20140404011138
+FILE: pages/solaris7/s7_design_battlemech_18933.html
+TITLE: Sluggy ( Sniper ) SL-6Y
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18933
+SATURDAY, FEBRUARY 08, 2014
+102 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18933 ]
+Sluggy ( Sniper ) SL-6Y
+Level: Custom Level 3 / 3055
+Era [Rules]: All Eras (non-canon) [Experimental Tech]
+Technology: Clan  Biped
+Tonnage: 90 Tons
+Designer: User D.W.
+Armory: Ronco
+Sluggy SL-6Y
+Rules Level: |
+Experimental Tech |
+Technology Base: |
+Clan |
+Chassis Config: |
+Biped |
+Production Year: |
+0 |
+Earliest Production Year: |
+2645 |
+Extinct By: |
+Never |
+Chassis: |
+Unknown Standard |
+Power Plant: |
+Unknown 270 Fusion XL Engine |
+Cruising Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+Unknown |
+Jump Capacity: |
+90 meters |
+Armor: |
+Unknown Standard Armor |
+Armament: |
+2 Snipers |
+Manufacturer: |
+Unknown |
+Primary Factory: |
+Unknown |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+Technology Base: |
+Clan |
+90.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+17,677,600 C-Bills |
+BV2: |
+1,382 |
+Tech Rating/Era Availability: |
+E/X-E-E-A |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+9.00 |
+Engine: |
+270 |
+XL Fusion Engine |
+7.50 |
+Walking MP: |
+3 |
+Running MP: |
+5 |
+Jumping MP: |
+3 Standard |
+Jump Jet Locations: 1 CT, 1 LL, 1 RL |
+6.00 |
+Heat Sinks: |
+10 (20) - Double (10 in engine) |
+0.00 |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: |
+279 points - Standard Armor |
+17.50 |
+CASE Locations: HD, CT, LL, RL |
+0.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+29 |
+44 |
+Center Torso (rear): |
+|
+14 |
+R/L Torso: |
+19 |
+29 |
+R/L Torso (rear): |
+|
+9 |
+R/L Arm: |
+15 |
+30 |
+R/L Leg: |
+19 |
+38 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Sniper |
+RT/RA |
+10 |
+10/10 |
+20.00 |
+Sniper |
+LT/LA |
+10 |
+10/10 |
+20.00 |
+@Sniper (Cprhead) (10) |
+CT |
+-- |
+1 |
+1.00 |
+@Sniper (FASCAM) (10) |
+HD |
+-- |
+1 |
+1.00 |
+@Sniper (Cluster) (10) |
+RL |
+-- |
+1 |
+1.00 |
+@Sniper (Flechette) (10) |
+LL |
+-- |
+1 |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 9 |
+Points: 14 |
+3j |
+4 |
+0 |
+0 |
+0 |
+4 |
+0 |
+Structure: 5 |
+|
+Special Abilities: ARTS, CASE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+2/8/2014
+Ice Hellion
+I still have troubles with 'Mechs carrying artillery guns.
+I think Vehicles are much better suited to perform this job at a lower cost, allowing any army to devoid its most advanced technologies to something else.
+Design Updated on 2/8/2014 10:48:24 AM

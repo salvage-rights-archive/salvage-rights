@@ -1,0 +1,58 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=82
+WAYBACK CAPTURE: 20000614020115
+FILE: pages/solaris7/s7_old_ships_82.html
+TITLE: Monolith Class Jumpship
+
+Monolith Class Jumpship
+Designer: e-mail-removed
+Tech: Standard
+Introduced: 2776
+Mass: 380,000 tons
+Length: 750 meters
+Width: N/A meters
+Height: N/A meters
+Sail Diameter: 1,270 meters
+Fuel: 60 (30) tons
+Tons/Burn-day: 39.52
+Safe Thrust: 0.1G
+Maximum Thrust:
+Sail Integrity: 5
+KF Drive Integrity: 7
+Heat Sinks: 140
+Structural Integrity: 1
+Armor
+Fore: 11
+Fore-Sides: 10
+Aft-Sides: 11
+Aft: 8
+No Weapons
+Cargo: 37 tons
+Bay 1:
+Cargo
+()
+1
+Door(s)
+Bay 2:
+Small Craft
+(6)
+2 Door(s)
+Bay 3:
+Cargo
+()
+1 Door(s)
+Dropship Capacity: 9
+Grav Deck: 2
+Escape Pods: 5
+Life Boats: 0
+Crew: 30
+Armament
+None.
+Notes: This ship has a unique docking system
+that has 9 standard docking collars
+mounted on arms - 3 docking collars per
+arm. These arms are arranged in 3 groups
+that form rings around the ship's cargo
+section. These arms enable the Monolith
+to hold even the largest dropships. The
+Clans also use the Monolith.
+History:

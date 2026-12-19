@@ -1,0 +1,246 @@
+SOURCE: http://www.solaris7.com:80/TRO/Aerospace/FighterInfo.asp?ID=289
+WAYBACK CAPTURE: 20050908195639
+FILE: pages/solaris7/s7_design_fighter_289.html
+TITLE: Marionette MRN-0T
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #289
+THURSDAY, MARCH 24, 2005
+UPDATE: 6/28/2005
+64 DOWNLOADS
+Marionette MRN-0T |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Aerospace |
+Tonnage: |
+40 Tons |
+Designer: |
+James the Dark |
+Armory: |
+Cuthbert Commonality Defence Force |
+|
+Faction Availability |
+|
+Taurian Concordat |
+Periphery |
+|
+BATTLEROM IMAGE JULY 14, 2407 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+|
+|
+MarionetteMRN-0T
+FIGHTER BLUEPRINTS
+Developed By Aerotech Shipyard
+Vessel Name/Class: |
+Marionette MRN-0T |
+Technology Base: |
+Inner Sphere - Level 1 |
+Vessel Classification: |
+Aerospace Fighter |
+Vessel Hull: |
+(Unknown) |
+Mission Profile: |
+Strike Fighter |
+Mass: |
+40 tons |
+|
+Engine: |
+200 Nissan Fusion |
+Movement: |
+Safe Thrust: |
+7 |
+Maximum Thrust: |
+11 |
+Armour Type: |
+Durallex Light Standard |
+Armament:
+1x Quicksilver Missiletech LRM 15
+2x Nietzsche 43 Medium Laser
+1x Nietzsche 10 Small Laser
+Manufacturer:    Nietzsche Aerotech
+Location:    New Columbia
+Communications System:    Sony MST-15
+Targeting & Tracking System: Nietzsche Hardtrac System
+OVERVIEW:
+The Marionette was the first Aerospace fighter produced in the
+Commonality. Based around the readily produced 200 rated Nissan Fusion
+engine, it gives the CCDF a cheap planetary defence force. The
+Marionette actually predates the conglomeration of the Cuthbert
+Commonality, and it was first produced in 2347 on the planet of Macht,
+House Nietzsche's cold capitol planet.
+Problems with the chassis were somewhat plentiful in the beginning, as
+the producers for the weapons could not supply them in great enough
+quantity. This was especially true of the Marionette's main weapon,
+intended to be a 15 missile LRM unit. Only with Nietzsche's aid did a
+producer come forward, Quicksilver Missiletech. Quicksilver gained the
+contract to supply the RWCM with missile launchers, and with the profit it
+gained from this arrangement, bought out and consumed all of its
+competitors.
+CAPABILITITES:
+Intended for defending planetary systems against all comers, the
+Marionette carries inexpensive weaponry that can both attack targets at
+great range, and do respectable damage. The LRM system can fire a
+swarm of missiles at a target almost 380 kilometers distant before the
+contained fuel is totally expended and the weapon's accuracy drops to
+zero. While this weapon can is quite deadly, it carries very limited
+ammunition, and it is expended very quickly.
+To give the design some close in punch, especially when it inevitably runs
+out of ammunition, a locally produced Nietzsche Lasers Class 43 Medium
+Laser can be found in each wing. Five tonnes of fuel are stored in the
+main body of the craft, which is covered in 11 tonnes of armor. The rather
+high armor amount was considered necessary, not only because the
+Marionette is one of the slowest Aerofighters in the Light Fighter catagory,
+but also since the Marionette has a rather large blind spot to its aft. Only a
+single Nietzsche 10 Light Laser is mounted in the rear, so to defeat a
+dog-tail situation, the Marionette must either outmaneuver its foe, or seek
+outside help.
+Vessel Name/Class: |
+Marionette MRN-0T |
+Mass: |
+40 Tons |
+Vessel Details: |
+|
+|
+Mass |
+Engine: |
+200 Fusion |
+|
+8.5 |
+Structural Integrity: |
+7 |
+|
+0 |
+Thrust: |
+Safe Thrust: |
+7 MP |
+|
+|
+Maximum Thrust: |
+11 MP |
+|
+|
+Heat Sinks: |
+10 - Single |
+|
+0 |
+Fuel Capacity: |
+400 Fuel Points |
+|
+5 |
+Cockpit and Controls: |
+|
+|
+3 |
+|
+|
+|
+|
+Crew: |
+1 |
+|
+0 |
+|
+|
+|
+|
+Armor: |
+176 points Standard |
+|
+11 |
+|
+-Standard Scale- |
+|
+|
+|
+|
+|
+Armor |
+|
+Front: |
+|
+56 |
+|
+Left / Right: |
+|
+37 / 37 |
+|
+Rear: |
+|
+46 |
+|
+|
+|
+|
+|
+|
+Standard Weapons and Equipment: |
+Loc |
+Ammo |
+Heat |
+SRV |
+MRV |
+LRV |
+ERV |
+Mass |
+1 LRM 15 |
+Nose |
+24 |
+5 |
+9 |
+9 |
+9 |
+- |
+10 |
+1 Medium Laser |
+LW |
+* |
+3 |
+5 |
+- |
+- |
+- |
+1 |
+1 Medium Laser |
+RW |
+* |
+3 |
+5 |
+- |
+- |
+- |
+1 |
+1 Small Laser |
+Aft |
+* |
+1 |
+3 |
+- |
+- |
+- |
+0.5 |
+|
+|
+|
+|
+|
+|
+Tonnage Left: |
+|
+|
+|
+|
+|
+|
+|
+0 |
+Vessel Cost: |
+2,071,181 C-Bills
+Battle Value: |
+892 |
+|
+|
+|
+|
+|

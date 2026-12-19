@@ -1,0 +1,138 @@
+SOURCE: http://solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=517
+WAYBACK CAPTURE: 20050214173117
+FILE: pages/solaris7/s7_design_vehicle_517.html
+TITLE: Mk-1 Lee 1st
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #517
+SATURDAY, JANUARY 22, 2005
+37 DOWNLOADS
+Mk-1 Lee 1st |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere Tracked |
+Tonnage: |
+95 Tons |
+Designer: |
+Undertaker |
+Armory: |
+Armored System's Technologies |
+Mk-1 Lee HMV (Heavy Metal Vee) File |
+Faction Availability |
+|
+ComStar |
+Inner Sphere |
+|
+Word of Blake |
+Inner Sphere |
+|
+BATTLEROM IMAGE SEPTEMBER 19, 3015 |
+** FOR ISF USE ONLY ** |
+|
+|
+|
+|
+BattleTech Vehicle Technical Readout
+VALIDATED
+Type/Model: Mk-1 Lee(CRR)
+Tech: Inner Sphere / 2750
+Config: Tracked Vehicle
+Rules: Level 2, Standard design
+Mass: 95 tons
+Power Plant: 285 Generic Fusion
+Cruise Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Armor Type: Armored Systems Technologies A-Series Ferro-Fibrous
+Armament:
+1 Grizzard Model 200 Gauss Rifle
+1 Sunglow Large Laser
+1 General Motors Nova-5 Ultra AC/5
+1 Holly-4 SRM 4
+Manufacturer: Armored Systems Technologies(Novo Franklin)
+Location: Novo Franklin(Periphery)
+Communications System: ComStar Equipment
+Targeting & Tracking System: Armored Systems Technologies FasTrac-7 Series(Novo Franklin)
+------------------------------------------------------------------------------
+==Overview:==
+-Introduced on 11, June 3015 the 95-ton Mk-1 Lee was the result of a request
+by ComStar that Armored Systems Technologie's(AST) design an armored infantry
+support vehicle within the 90 to 100-ton range. ComStar also requested that
+the vehicle have the capacity to not only eliminate other armored vehicles,
+but the capacity to, at the very least, severely damage, if not destroy, many
+of the 'Mech's being fielded should the opportunity present itself. This would
+be the fifth armored vehicle introduced by AST.
+-Concentrating on the Mk-1 Lee's primary role as that of a heavy infantry
+support vehicle the Mk-1 Lee is armed with a turret mounted Sunglow large
+laser, a 75mm General Motors Class-5 Ultra autocannon, and a 90mm Holly-4 SRM
+4-pack launcher. All three turret mounted weapon system's are excellent
+choices for dealing with hostile infantry, and all three together possess more
+than enough firepower to threaten even Battle Armor. The Mk-1 Lee's real long
+range firepower is the 155mm Grizzard Model 200 gauss rifle. The gauss rifle
+is what gives the Mk-1 Lee th ability to pose a possible threat to a 'Mech
+should the opportunity to do so arise.
+==Capabilities:==
+Though the Mk-1 Lee's primary role is that of an heavy infantry support
+vehicle it's weapons configuration lend's itself also to the role of a long
+range fire-support vehicle in supporting assault's in general*.
+-*Note*: AST stipulates that though the Mk-1 Lee is extremely well armored,
+and armed, it is best suited for any of it's intended role's when suported by
+faster, more maneuverable unit's that can protect both it's flanks and rear
+area.
+==Deployment==
+Initially the Mk-1 Lee saw service with only the Com Guards/Militia. After
+3052 most of the Inner-Sphere nations and a surprising number of mercenary
+commands purchased the design as well.
+--------------------------------------------------------
+Type/Model: Mk-1 Lee(CRR)
+Mass: 95 tons
+Equipment: Items Mass
+Int. Struct.: 50 pts Standard 0 9.50
+Engine: 285 Fusion 0 16.50
+Shielding & Transmission Equipment: 0 8.50
+Cruise MP: 3
+Flank MP: 5
+Heat Sinks: 10 Single 0 .00
+Cockpit & Controls: 0 5.00
+Crew: 7 Members 0 .00
+Turret Equipment: 0 2.00
+Armor Factor: 287 pts Ferro-Fibrous 2 16.00
+Internal Armor
+Structure Value
+Front: 10 59
+Left / Right Sides: 10 57/57
+Rear: 10 56
+Turret: 10 58
+Weapons and Equipment Loc Heat Ammo Items Mass
+--------------------------------------------------------
+1 Gauss Rifle Front 0 24 2 18.00
+1 Large Laser Turret 8 1 5.00
+1 Ultra AC/5 Turret 0 40 2 11.00
+1 SRM 4 Turret 0 25 2 3.00
+1 C.A.S.E. Equipment Body 1 .50
+--------------------------------------------------------
+TOTALS: 8 10 95.00
+Items & Tons Left: 14 .00
+Calculated Factors:
+Total Cost: 6,035,250 C-Bills
+Battle Value: 1,041
+Cost per BV: 5,797.55
+Weapon Value: 1,367 / 1,367 (Ratio = 1.31 / 1.31)
+Damage Factors: SRDmg = 30; MRDmg = 21; LRDmg = 10
+BattleForce2: MP: 3T, Armor/Structure: 0 / 11
+Damage PB/M/L: 3/4/2, Overheat: 0
+Class: GA; Point Value: 10
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Darkone2 |
+3 |
+2/4/2005 |
+|
+Intresting concept. |
+|

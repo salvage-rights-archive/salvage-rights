@@ -1,0 +1,728 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=16
+WAYBACK CAPTURE: 20071012184027
+FILE: pages/solaris7/s7_design_battle-armor_16.html
+TITLE: Ull Heavy Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #16
+TUESDAY, MAY 04, 2004
+UPDATE: 12/12/2004
+1188 DOWNLOADS
+Ull Heavy Battle Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Heavy Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+Clan Hell's Horse |
+Clan |
+|
+BATTLEROM IMAGE MAY 9, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+Type/Model: |
+Ull Heavy Battle Armor(Hell's Horses) (10 Configurations) |
+Tech: |
+Clan / 3050 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Heavy Battle Armor (1,001 - 1,500 kg) |
+Rules: |
+Level 2, Standard design |
+Ground Speed: |
+21.6 km/h |
+Jump Capacity: |
+60 meters |
+Armor Type: |
+Standard |
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+Though capable, the Gnome wasn't really a brillant design.   Carrying more firepower, it also had a reduced jumping capacity and unlike the widely used Elemental, was unable to perform swarming attacks against the enemy.   This leant the Gnome to a support role, but one that was close in nature.   Clan Hell's Horses, long a principle user of vehicles and infantry, decided that they needed a true support Battle Armor suit.   Using the Gnome as a base, Hell's Horses scientists created the Ull, which featured a
+LRM 4 Rack, allowing the Ull to provide long range fire support while the Elementals and Gnomes close in.
+Capabilities:
+Hell's Horses' scientists started by stripping the Gnome down to the chassis, removing weapons and armor.   Taking advantage of new myomer research, scientists were able to increase the length mymomers allowing for a 100% in ground speed, making it faster then the basic Elemental while on the ground. The Ull retains the ability to jump sixty-meters, just like the Gnome.     Instead of the fixed advanced SRM Rack, clan scientists instead fitted the Ull with a 4-Tube LRM Rack, two tubes firing over each shoulder in an over/under configuration.   Enough missiles are carried for three vollies at four missiles each.   Instead of the fixed laser in the right arm, the Ull features a modular weapon mount like the Elemental, which can support up to 200 kg worth of weaponry.   The left arm features the standard battle claw, with the addition of the hardpoint for an Anti-personal Weapon, a feature the Gnome lacks.
+Variants:
+Currently there are ten configurations undergoing trials.
+The configuration most seen is the Small Laser on the right arm.   Alternate configurations which are popular are the Machine Gun and Flamer, both which can be fitted with larger ammunition bins.   Weapons also capable of being mounted are the Light and Heavy Machine Guns, Micro Pulse and ER Lasers, the Heavy Grenade Launcher, a single-tube SRM Launcher with a four round magazine, and the Light Recoilless Rifle, which the Hell's Horses are learning is a potent weapon against unarmored infantry.
+The more popular of Anti-Personnel weapons are the flamer pistol, combat shotgun, and pulse laser rifle, though just about any modern infantry weapon can be adapted and fitted to the Ull's hardpoint.
+Configuration: |
+[Base] |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Heavy Class Humanoid with HarJel |
+0 |
+400 |
+Motive System: |
+Ground Movement (2 MP) |
+0 |
+80 |
+|
+Jump Jets (2 MP) |
+0 |
+250 |
+Armor Type: |
+12 Points Standard |
+0 |
+300 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Battle Claw |
+0 |
+15 |
+Right Arm: |
+None |
+0 |
+0 |
+Fixed Weapons & Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Missile-Capable Modular Weapon Mount |
+RA |
+|
+1 |
+10 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+1 |
+5 |
+|
+LRM 4 Launcher |
+Body |
+3 |
+4 |
+240 |
+|
+TOTALS: |
+|
+|
+6 |
+1,300 |
+|
+Slots & Mass Available for Configurations: |
+|
+|
+6 |
+200 |
+|
+Configuration: |
+Laser |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Support Laser |
+RA/MWM-M |
+30 |
+1 |
+200 |
+|
+Flamer, Man-Pack |
+LA/APWM |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+7 |
+1,500 |
+|
+Slots & Mass Left: |
+|
+|
+5 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+758,352 C-Bills |
+Battle Value: |
+64 (320 for 5) |
+Cost per BV: |
+11,849 |
+Weapon Value: |
+82 (Ratio=1.28) |
+BattleForce2: |
+Class: IB,   MP: 2J,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 2/1/1,   Overheat: 0 |
+|
+Point Value: 3,   Specials: mec, car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 10/9/8/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: -1, Running: -2, Sprinting: -3 |
+|
+Jump: 60 m/turn |
+|
+Attribute Modifiers:   STR: +4,   DEX: -1,   RFL: -3 |
+|
+Equipment Rating: F/D/E |
+Configuration: |
+Flamer |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Heavy Flamer |
+RA/MWM-M |
+50 |
+2 |
+170 |
+|
+Shotgun, Combat |
+LA/APWM |
+32 |
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+8 |
+1,470 |
+|
+Slots & Mass Left: |
+|
+|
+4 |
+30 |
+|
+Calculated Factors: |
+Total Cost: |
+754,684 C-Bills |
+Battle Value: |
+62 (310 for 5) |
+Cost per BV: |
+12,172 |
+Weapon Value: |
+77 (Ratio=1.24) |
+BattleForce2: |
+Class: IB,   MP: 2J,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 2/1/1,   Overheat: 0 |
+|
+Point Value: 3,   Specials: mec, car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 10/9/8/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: -1, Running: -2, Sprinting: -3 |
+|
+Jump: 60 m/turn |
+|
+Attribute Modifiers:   STR: +4,   DEX: -1,   RFL: -3 |
+|
+Equipment Rating: F/D/E |
+Configuration: |
+Machine Gun |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Support Machine Gun |
+RA/MWM-M |
+250 |
+2 |
+120 |
+|
+Pulse Laser Rifle |
+LA/APWM |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+8 |
+1,420 |
+|
+Slots & Mass Left: |
+|
+|
+4 |
+80 |
+|
+Calculated Factors: |
+Total Cost: |
+760,000 C-Bills |
+Battle Value: |
+62 (310 for 5) |
+Cost per BV: |
+12,258 |
+Weapon Value: |
+76 (Ratio=1.23) |
+BattleForce2: |
+Class: IB,   MP: 2J,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 2/1/1,   Overheat: 0 |
+|
+Point Value: 3,   Specials: mec, car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 10/9/8/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: -1, Running: -2, Sprinting: -3 |
+|
+Jump: 60 m/turn |
+|
+Attribute Modifiers:   STR: +4,   DEX: -1,   RFL: -3 |
+|
+Equipment Rating: F/D/E |
+Configuration: |
+LMG |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Semi-Portable Machine Gun |
+RA/MWM-M |
+300 |
+2 |
+100 |
+|
+Flamer Pistol |
+LA/APWM |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+8 |
+1,400 |
+|
+Slots & Mass Left: |
+|
+|
+4 |
+100 |
+|
+Calculated Factors: |
+Total Cost: |
+755,060 C-Bills |
+Battle Value: |
+62 (310 for 5) |
+Cost per BV: |
+12,178 |
+Weapon Value: |
+76 (Ratio=1.23) |
+BattleForce2: |
+Class: IB,   MP: 2J,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 1/1/1,   Overheat: 0 |
+|
+Point Value: 3,   Specials: mec, car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 10/9/8/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: -1, Running: -2, Sprinting: -3 |
+|
+Jump: 60 m/turn |
+|
+Attribute Modifiers:   STR: +4,   DEX: -1,   RFL: -3 |
+|
+Equipment Rating: F/D/E |
+Configuration: |
+HMG |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Semi-Portable Autocannon |
+RA/MWM-M |
+250 |
+2 |
+170 |
+|
+Laser Rifle |
+LA/APWM |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+8 |
+1,470 |
+|
+Slots & Mass Left: |
+|
+|
+4 |
+30 |
+|
+Calculated Factors: |
+Total Cost: |
+760,750 C-Bills |
+Battle Value: |
+62 (310 for 5) |
+Cost per BV: |
+12,270 |
+Weapon Value: |
+77 (Ratio=1.24) |
+BattleForce2: |
+Class: IB,   MP: 2J,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 2/1/1,   Overheat: 0 |
+|
+Point Value: 3,   Specials: mec, car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 10/9/8/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: -1, Running: -2, Sprinting: -3 |
+|
+Jump: 60 m/turn |
+|
+Attribute Modifiers:   STR: +4,   DEX: -1,   RFL: -3 |
+|
+Equipment Rating: F/D/E |
+Configuration: |
+SRM |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+SRM 1 Launcher |
+RA/MWM-M |
+4 |
+2 |
+75 |
+|
+Pulse Laser Rifle |
+LA/APWM |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+8 |
+1,375 |
+|
+Slots & Mass Left: |
+|
+|
+4 |
+125 |
+|
+Calculated Factors: |
+Total Cost: |
+756,080 C-Bills |
+Battle Value: |
+68 (340 for 5) |
+Cost per BV: |
+11,119 |
+Weapon Value: |
+91 (Ratio=1.34) |
+BattleForce2: |
+Class: IB,   MP: 2J,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 1/1/1,   Overheat: 0 |
+|
+Point Value: 3,   Specials: mec, car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 10/9/8/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: -1, Running: -2, Sprinting: -3 |
+|
+Jump: 60 m/turn |
+|
+Attribute Modifiers:   STR: +4,   DEX: -1,   RFL: -3 |
+|
+Equipment Rating: F/D/E |
+Configuration: |
+Recoilless Rifle |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Light Recoilless Rifle |
+RA/MWM-M |
+20 |
+2 |
+175 |
+|
+Flamer Pistol |
+LA/APWM |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+8 |
+1,475 |
+|
+Slots & Mass Left: |
+|
+|
+4 |
+25 |
+|
+Calculated Factors: |
+Total Cost: |
+748,460 C-Bills |
+Battle Value: |
+66 (330 for 5) |
+Cost per BV: |
+11,340 |
+Weapon Value: |
+86 (Ratio=1.30) |
+BattleForce2: |
+Class: IB,   MP: 2J,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 2/2/1,   Overheat: 0 |
+|
+Point Value: 3,   Specials: mec, car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 10/9/8/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: -1, Running: -2, Sprinting: -3 |
+|
+Jump: 60 m/turn |
+|
+Attribute Modifiers:   STR: +4,   DEX: -1,   RFL: -3 |
+|
+Equipment Rating: F/D/E |
+Configuration: |
+Grenade Launcher |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Heavy Grenade Launcher |
+RA/MWM-M |
+100 |
+2 |
+160 |
+|
+Pulse Laser Rifle |
+LA/APWM |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+8 |
+1,460 |
+|
+Slots & Mass Left: |
+|
+|
+4 |
+40 |
+|
+Calculated Factors: |
+Total Cost: |
+755,000 C-Bills |
+Battle Value: |
+60 (300 for 5) |
+Cost per BV: |
+12,583 |
+Weapon Value: |
+71 (Ratio=1.18) |
+BattleForce2: |
+Class: IB,   MP: 2J,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 1/1/1,   Overheat: 0 |
+|
+Point Value: 3,   Specials: mec, car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 10/9/8/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: -1, Running: -2, Sprinting: -3 |
+|
+Jump: 60 m/turn |
+|
+Attribute Modifiers:   STR: +4,   DEX: -1,   RFL: -3 |
+|
+Equipment Rating: F/D/E |
+Configuration: |
+SP ER Laser |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+ER Semi-Portable Support Laser |
+RA/MWM-M |
+330 |
+2 |
+200 |
+|
+Needler Rifle |
+LA/APWM |
+80 |
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+8 |
+1,500 |
+|
+Slots & Mass Left: |
+|
+|
+4 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+757,085 C-Bills |
+Battle Value: |
+63 (315 for 5) |
+Cost per BV: |
+12,017 |
+Weapon Value: |
+79 (Ratio=1.25) |
+BattleForce2: |
+Class: IB,   MP: 2J,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 2/2/1,   Overheat: 0 |
+|
+Point Value: 3,   Specials: mec, car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 10/9/8/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: -1, Running: -2, Sprinting: -3 |
+|
+Jump: 60 m/turn |
+|
+Attribute Modifiers:   STR: +4,   DEX: -1,   RFL: -3 |
+|
+Equipment Rating: F/D/E |
+Configuration: |
+SP Pulse Laser |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Semi-Portable Support Pulse Laser |
+RA/MWM-M |
+153 |
+2 |
+200 |
+|
+Gyroslug Rifle |
+LA/APWM |
+200 |
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+8 |
+1,500 |
+|
+Slots & Mass Left: |
+|
+|
+4 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+760,620 C-Bills |
+Battle Value: |
+66 (330 for 5) |
+Cost per BV: |
+11,525 |
+Weapon Value: |
+86 (Ratio=1.30) |
+BattleForce2: |
+Class: IB,   MP: 2J,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 2/1/1,   Overheat: 0 |
+|
+Point Value: 3,   Specials: mec, car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 10/9/8/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: -1, Running: -2, Sprinting: -3 |
+|
+Jump: 60 m/turn |
+|
+Attribute Modifiers:   STR: +4,   DEX: -1,   RFL: -3 |
+|
+Equipment Rating: F/D/E |
+Created by HeavyMetal Battle Armor
+|
+|
+|

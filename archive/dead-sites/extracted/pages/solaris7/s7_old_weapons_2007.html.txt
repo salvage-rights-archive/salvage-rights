@@ -1,0 +1,82 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2007
+WAYBACK CAPTURE: 20010601000011
+FILE: pages/solaris7/s7_old_weapons_2007.html
+TITLE: Ram-Kick Power-Kick (RKPK)
+
+|
+Custom Weaponry |
+Ram-Kick Power-Kick (RKPK) |
+BattleMech |
+|
+A powerful frontal kick option. This weapon my only be placed in the leg, and may only be used in a reversed joint leg design.
+Using the same basic principals of the jump jet, it instead launches a huge piston forward, which acts like a kick. The weight is double that of a normal jump jet for the mech. The damage is double that of a normal kick attack. If the RKPK is used in both legs, add 1 JMP to the 'mech.
+The most devastating attack is a death from above. The RKPK may not have been used to initiate the jump, and the attack is used only if declared. Upon the impact into the target, one or both may be fired to double the damage for each leg fired (if each leg would do 20 damage, and each leg fired a RKPK, then each leg would do 40 damage). No matter what, after the attack with the RKPK, the attacking 'Mech falls and the deffending 'Mech is toppled into the next hex. Damage to the attacking 'mechs legs is also double.
+|
+|
+Notes:  Only usable by reversed leg 'mechs.
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+- |
+- |
+- |
+|
+|
+Weight: |
+Special |
+|
+Damage: |
+Special |
+Heat: |
+1 |
+|
+Criticals: |
+2 |
+Ammo: |
+- |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+lyden
+8/9/2000 12:32:00 AM |
+Rating 1
+|
+|
+I just don't approve of 30+ damage physical attacks.
+Smells of munchkinitis. |
+|
+|
+Symon
+8/6/2000 5:02:19 PM |
+|
+|
+This weapon was taken and revised from the old mechwarrior
+RPG. Its original name was the Ram-fist Power-punch. I'll
+add a 'mech sized one later. |
+|
+|
+|
+Overall Rating
+1   |

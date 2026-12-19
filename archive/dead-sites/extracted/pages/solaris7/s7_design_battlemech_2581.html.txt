@@ -1,0 +1,165 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2581
+WAYBACK CAPTURE: 20071014040710
+FILE: pages/solaris7/s7_design_battlemech_2581.html
+TITLE: HellHound II-S HLH-2S
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2581
+FRIDAY, APRIL 30, 2004
+UPDATE: 1/4/2005
+274 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2581]
+|
+HellHound II-S HLH-2S |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+50 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 26, 3060 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Light 300 |
+14.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+6 MP |
+Run: |
+9 MP |
+Jump: |
+6 MP |
+Double Heat Sinks: |
+12 [24] |
+2T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+2.5 |
+10.5 |
+Head |
+3 |
+9 |
+Center Torso |
+16 |
+24/7 |
+L/R Torso |
+12 |
+19/5 |
+L/R Arm |
+8 |
+16 |
+L/R Leg |
+12 |
+24 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+2 |
+ER Medium Laser |
+RT |
+2 |
+2 |
+2 |
+Streak SRM-2 |
+LT |
+2 |
+3 |
+1 |
+Ammo (Streak SRM-2) 50 |
+LT |
+1 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+2 |
+Jump Jets |
+CT |
+2 |
+1 |
+|
+Totals |
+|
+28 |
+14.5 |
+|
+Overview: |
+Light by most Lyran standards, the HellHound's heavy armor and strong strike capability is impressive. With its speed, the HellHound quickly out-maneuvered the slower Lyran designs. Unable to beat the Clan's range advantage, one group decided it was time to match their design, to protect the flanks of their main fighting units. |
+Capabilities: |
+Nearly matching Clan Jade Falcon's design, point-for-point, this Inner Sphere refit is an impressive achievement. Starting with the exchange of the Clan HellHound's standard engine for an InnerSphere 300 Light, Lyran techs were certain that they had gained enough weight to counter the clan's lighter equipment. The Inner Sphere versions of the ER Medium Lasers, and Streaks were easily installed into the bulkier Endo Steel chasis. The Jump Jets were next, and slid into place without a problem. When it came to matching the Clan's arm-mounted Large Pulse Laser, the techs had a choice: install an Inner Sphere Large Pulse, with its stunted range, or go with an ER Large Laser to match the Clan range, at a cost in heat generated. As the Clan, range advantage, had plagued the InnerSphere Fighting Forces throughout the invasion, the Lyran techs went with the ER Large Laser for its range. To counter the added heat output of the new weapon, over the origional design, two extra Freezers were installed into the engine. As the origional prototype neared completion, the Lyran techs realized that they had enough weight allocation remaining to match the Clan version, without having to resort to the expensive, and bulky Ferro-Fibrous. |
+Configuration / Variants: |
+No official variants are currently being produced, although some pilots have replaced the paired Streak Launchers with an MRM 10 in an attempt to increase the HellHound II-S's effective combat range. |
+Battle History: |
+Initial field trials proved that the HLH-2S is a solid design, filling the role that it was designed for. Unfortunately, then it comes to range, and damage potential, the Inner Sphere weapons are still only at 75 percent of Clan capacity. |
+Deployment: |
+LAAF units are receiving limited numbers of the refitted HellHound throughout the Alliance, although most are going to the Clan border. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+4/30/2004 |
+|
+Nice conversion of the Hellhound. Not as efficient as the Clan version but nearly.
+If I were you I would surely go for the version with MRM 10. The SSRM-2 is too weak and its range is really to short. With the MRM 10, you will increase the damage and the range at long-medium range. |
+|

@@ -1,0 +1,153 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2080
+WAYBACK CAPTURE: 20080421064533
+FILE: pages/solaris7/s7_design_battlemech_2080.html
+TITLE: Jenner JR7-FF
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2080
+FRIDAY, JANUARY 23, 2004
+UPDATE: 12/21/2004
+218 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2080]
+Jenner JR7-FF |
+Level: |
+Custom
+Level 2
+/ 3050 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+35
+Tons |
+Designer: |
+Darkone2
+|
+Armory: |
+Coventry LAAF Depot
+|
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+Tags |
+Clan War |
+Refits |
+|
+BATTLEROM IMAGE MARCH
+6, 3051 |
+** FOR MI2 USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 245 |
+12T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+7 MP |
+Run: |
+11 MP |
+Jump: |
+6 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+9 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Ferro-Fibrous |
+Tons |
+3.5 |
+6.5 |
+Head |
+3 |
+9 |
+Center Torso |
+11 |
+17/4 |
+L/R Torso |
+8 |
+12/3 |
+L/R Arm |
+6 |
+12 |
+L/R Leg |
+8 |
+16 |
+|
+Standard |
+Battle Value: |
+970 |
+|
+C-Bill Cost: |
+3,387,375 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+2 |
+Jump Jets |
+CT |
+2 |
+1 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+2 |
+Medium Laser |
+RA |
+2 |
+2 |
+|
+Totals |
+|
+27 |
+7 |
+|
+Overview: |
+With the coming of the Clan Invation it caught most militaries in the inner sphere off guard. As the Waves of the Clan Invation wore on more and more the old mechs proved obsolete. So the AFFC in order to keep more units at the front instructed their Depots to repair and retrofit as much new tech into existing battlemechs as soon as possible. Coventry which was being used as a rallying point against the Jade Falcon Clan and was thought to be the a target started to refit what ever mechs were on planet. The AFFC Depot on planet kept it quick and simple limiting the refits to basic electriconics, heat sinks, some weapons, and upgrading the armor to ferro-fiberous. |
+Capabilities: |
+The Jenner JR-7FF (F for Field Refit) is the refit for the so called Fire Jenner, or Raiding Jenner. Luthein Armor Works brought this refit to the DCMS as part of a technology exchange agreement. The change is basic as with most light mechs, Double Heatsinks were fitted and Ferro-Fiberous Armor was added. |
+Configuration / Variants: |
+The Jenner JR7-DF is the refit for the Jenner JR7-D. |
+Battle History: |
+Has seen fighting against Clans Jade Falcon, Steel Viper, Ghost Bear and Smoke Jagaur.
+|
+Deployment: |
+Deployed in all AFFC Regiments that salvaged them and DCMS Regiments that have the Luthein Armored Works refit kits. |
+|

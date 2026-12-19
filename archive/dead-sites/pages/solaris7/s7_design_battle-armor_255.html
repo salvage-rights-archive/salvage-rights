@@ -1,0 +1,549 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+
+function adminAlertPopUp(url)
+{
+    if (confirm('Do you want to report this design to the Moderators?'))
+    {
+    alert = window.open(url, "Alert", "width=200,height=200");
+    window.alert.focus();
+    }
+}
+
+function updateFloat(element, add_y)
+{
+    var y = 0;
+    var floater = Get_Object(element);
+    if (document.body.scrollTop) { y=document.body.scrollTop; }
+    if (document.documentElement.scrollTop) {y=document.documentElement.scrollTop; }
+    floater.style.top = y + add_y;
+}
+
+function Get_Object(name) {
+  var fobj
+  if (document.getElementById) {
+    fobj = document.getElementById(name);
+  } else if (document.all) {
+    fobj = document.all[name];
+  } else if (document.layers) {
+    if (document.layers[name]) {
+      fobj = document.layers[name];
+    } else {
+      fobj = document.layers.testP.layers[name];
+    }
+  }
+  return fobj
+}
+
+var ns6 = (document.getElementById)? true:false;
+var ns4 = (document.layers)? true:false;
+var ie4 = (document.all)? true:false;
+
+function getPageCoords (element) {
+  var coords = {x: 0, y: 0};
+  while (element) {
+    coords.x += element.offsetLeft;
+    coords.y += element.offsetTop;
+    element = element.offsetParent;
+  }
+  return coords;
+}
+
+function ShowPopup(sDivName){
+	var Marker;
+	var DivToShow;
+	var MarkerPos;
+
+	if (ns4) DivToShow=document.layers[sDivName]
+		else if (ie4) DivToShow=document.all[sDivName]
+	else if (ns6) DivToShow=document.getElementById(sDivName);
+
+	if (ns4) Marker=document.layers["DivMarker"]
+		else if (ie4) Marker=document.all["DivMarker"]
+	else if (ns6) Marker=document.getElementById("DivMarker");
+
+	MarkerPos=getPageCoords(Marker);
+
+	//DivToShow.style.top = MarkerPos.y;
+	//DivToShow.style.left = MarkerPos.x;
+
+	if (ns4) {
+		getStyleRef(sDivName).top = MarkerPos.y + 230;
+		getStyleRef(sDivName).left = MarkerPos.x + 520;
+	}
+	else {
+		DivToShow.style.top = MarkerPos.y;
+		DivToShow.style.left = MarkerPos.x;
+	}
+
+	if (ns4) DivToShow.visibility = "show"
+		else if (ie4) DivToShow.style.visibility = "visible"
+	else if (ns6) DivToShow.style.visibility="visible";
+
+}
+
+function getStyleRef(id)
+{
+  var value = false;
+
+  if(document.layers)
+    value = document.layers[id];
+  else
+  {
+    if(document.all)
+      value = document.all[id];
+    else
+    {
+      if(document.getElementById)
+        value = document.getElementById(id);
+    }
+    if(value)
+      value = value.style;
+  }  //  end else
+
+  return value;
+}  //  end function
+
+function HidePopup(sDivName){
+	if (ns4) document.layers[sDivName].visibility = "hidden"
+	else if (ie4) document.all[sDivName].style.visibility = "hidden"
+	else if (ns6) document.getElementById(sDivName).style.visibility="hidden";
+}
+//-->
+</script>
+<link REL="stylesheet" TYPE="text/css" HREF="/TRO/Includes/TRO.css">
+<body onscroll="updateFloat('floatingDiv', 5);">
+
+<div class="UpperRightFloat" id="floatingDiv">
+
+<a href="javascript:window.print();"><img src="/Boards/images/icon_print.gif" border="0" alt="Print" title="Print" /></a>&nbsp;
+<a href="javascript:window.close();"><img src="/images/icons/window_delete.png" border="0" alt="Close Window" title="Close Window" /></a>
+</div>
+
+<center><font class="SmallText">
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #255<br>
+MONDAY, NOVEMBER 06, 2006<BR>UPDATE: 11/6/2006<BR>
+61 DOWNLOADS<BR><BR></font></center>
+<table WIDTH="675" CELLPADDING="0" CELLSPACING="0" BORDER="0">
+  <tr>
+    <td valign="top">
+	<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+	  <tr>
+	    <td COLSPAN="2" ALIGN="CENTER" Class="Header"><b>Pan&nbsp;</b></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Level:</td>
+	    <td>
+	    Custom Level 2 / 3060</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Technology:</td>
+	    <td>
+	    Inner Sphere&nbsp;PA(L)&nbsp;Humanoid</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td><font FACE="" SIZE="2">Designer: </td>
+	    <td>
+	    <a href="" onClick="window.opener.location.href='/Members/MemberProfile.asp?ID=1378'; return false;">Gauntlet</a></td>
+	  </tr>
+	  <tr Class="AltRow">
+	    <td><font FACE="" SIZE="2">Armory: </td>
+		<td>
+		<a href="" onClick="window.opener.location.href='/Armory/ArmoryInfo.asp?ID=849';window.opener.focus(); return false;">Phalanx Armories Inc.</a></td>
+	  </tr>
+		
+		 <tr Class="MainRow">
+		   <td colspan="2" align="center"><font SIZE="1" FACE="">&nbsp;</font></td>
+		 </tr>
+		
+	</table>
+	
+<br>
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+  <TR>
+    <TD COLSPAN=3 CLASS="Header">Faction Availability</TD>
+  </TR>
+</table>
+<div class="FactionList" id="FactionList">
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+
+  <TR CLASS="MainRow">
+    <TD COLSPAN=3>All Factions</TD>
+  </TR>
+
+</table>
+</div>
+</td>
+    <td VALIGN="TOP" ALIGN="RIGHT">
+    <table WIDTH="325" HEIGHT="100%" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+      <tr>
+        <td ALIGN="CENTER" Class="Header"><font class="SmallText">BATTLEROM IMAGE JUNE&nbsp;13, 3065</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><font class="SmallText">** FOR WOLF'S DRAGOONS USE ONLY **</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><IMG SRC='/Files/Members/1378/btech8.jpg' HEIGHT='496' WIDTH='325'></td>
+      </tr>
+    </table>
+    </td>
+  </tr>
+  <tr>
+    <td COLSPAN="2"><BR>
+    <!--CTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//E-->
+<meta http-equiv="content-type" content="text/html; charset=ISO-8859-1" /><font style="FONT-FAMILY: Arial" face="Arial" size="5"><center><small><strong></strong></small></center><br />
+</font><font style="FONT-FAMILY: Arial" face="Arial" size="3">
+<table style="WIDTH: 506px; HEIGHT: 289px" border="0">
+    <tbody>
+        <tr align="left">
+            <th style="WIDTH: 198px">Type/Model:</th>
+            <th style="WIDTH: 225px">Pan Battle Armor </th>
+        </tr>
+        <tr>
+            <td style="WIDTH: 198px"><strong>Tech:</strong></td>
+            <td style="WIDTH: 225px">Inner Sphere / 3050</td>
+        </tr>
+        <tr>
+            <td style="WIDTH: 198px"><strong>Chassis Type:</strong></td>
+            <td style="WIDTH: 225px">Humanoid</td>
+        </tr>
+        <tr>
+            <td style="WIDTH: 198px"><strong>Weight Class:</strong></td>
+            <td style="WIDTH: 225px">Light Battle Armor (401 - 750 kg)</td>
+        </tr>
+        <tr>
+            <td style="WIDTH: 198px"><strong>Rules:</strong></td>
+            <td style="WIDTH: 225px">Level 2, Standard design / CBT Rules</td>
+        </tr>
+        <tr>
+            <td style="WIDTH: 198px"><strong>Ground Speed:</strong></td>
+            <td style="WIDTH: 225px">32.4 km/h</td>
+        </tr>
+        <tr>
+            <td style="WIDTH: 198px">&nbsp;&nbsp;&nbsp;<strong>Propulsion System:</strong></td>
+            <td style="WIDTH: 225px"><font style="FONT-FAMILY: Arial" size="2">Ever Ready</font></td>
+        </tr>
+        <tr>
+            <td style="WIDTH: 198px"><strong>Jump Capacity:</strong></td>
+            <td style="WIDTH: 225px">90 meters</td>
+        </tr>
+        <tr>
+            <td style="WIDTH: 198px">&nbsp;&nbsp;&nbsp;<strong>Jump System:</strong></td>
+            <td style="WIDTH: 225px"><font style="FONT-FAMILY: Arial" size="2">Jaggar-77 Jump Pack</font></td>
+        </tr>
+        <tr>
+            <td style="WIDTH: 198px"><strong>Armor Type:</strong></td>
+            <td style="WIDTH: 225px">P.A.I. Basilisk Basic Stealth</td>
+        </tr>
+        <tr>
+            <td style="WIDTH: 198px"><span style="FONT-WEIGHT: bold">Armament:<br />
+            &nbsp; &nbsp;<span style="FONT-WEIGHT: bold"><span style="FONT-WEIGHT: bold"></span></span></span>1 GM Minigun Machin Gun<br />
+            &nbsp; &nbsp;1 Apple Churchill ECM<span style="FONT-WEIGHT: bold"><span style="FONT-WEIGHT: bold"><span style="FONT-WEIGHT: bold"></span></span></span></td>
+            <td style="WIDTH: 225px">&nbsp;</td>
+        </tr>
+    </tbody>
+</table>
+<dt><strong>Manufacturer: </strong>Phalanx Armories Inc. </dt><dt><strong>&nbsp;&nbsp;&nbsp;Location: </strong>Mica VII </dt><dt><strong>Communications System: </strong><font style="FONT-FAMILY: Arial" size="3">P.A.I. BattleCom J-29</font> </dt><dt><strong>Targeting &amp; Tracking System: </strong><font style="FONT-FAMILY: Arial" size="3">P.A.I. Sure Fire</font> <br />
+<span style="FONT-WEIGHT: bold">Overview</span>: <br />
+<br />
+First developed in 3065, the Pan Battle Armor quickly became a favorite among the ever-busy infantry of the Army of the Mican Protectorate.&nbsp; Developed by PAI to be used by the AMP's Special Forces against pirate insurgents, the Pan quickly saw combat after its initial release.&nbsp; The numerous &quot;bells and whistles&quot; that it incorporated made it highly effective and extremely dangerous. <br />
+<br />
+<span style="FONT-WEIGHT: bold">Capabilities</span>: <br />
+<br />
+Already in possession of the heavier Ares Battle Armor, the Pan was developed for a much different combat role than its predecessor.&nbsp; A light Battle Armor from its inception, the Pan was created to infiltrate enemy fortifications undetected, and eliminate enemy personnel.&nbsp; <br />
+<br />
+To make the Pan as effective as possible, many features were combined within the confines of the light 'Armor's frame.&nbsp; First was the newly developed Basilisk basic stealth armor.&nbsp; Capable of partially masking the Battle Armor's heat/radar signature, the stealth armor, combined with the state-of-the-art Apple Churchill electronic counter measures suite, allows the Pan to sneak undetected through enemy pickets.&nbsp; Sadly, the Pan only mounts 275 kilos of the Basilisk armor, making it highly susceptible to damage from anything heavier than a 'Mech grade medium laser.&nbsp; Against unarmored infantry however, the Battle Armor can withstand sustained small arms fire without much fear of an armor breach.<br />
+<br />
+Since most penetration missions were time-sensitive, a fast movement profile was essential.&nbsp; Under normal circumstances, PAI would simply equip the Pan with a full series of jump jets, the most efficient method of increasing a BA's movement capabilities.&nbsp; The Pan's mission profile however, was one of stealth, and it was to be used primarily under cover of darkness.&nbsp; The use of jump jets would be a bright, ion jet-fed disclaimer to the enemy of the Pan's approach.&nbsp; To allow the Pan to fulfill its mission profile fully, PAI elected to equip the 'Armor not only with a full compliment of Jaggar-77 jump jets, but also a powerful Ever Ready propulsion system and a higher compliment of myomer-muscle bundles.&nbsp; The use of the more powerful drive system and heavier myomer load allows the Pan to run at land speeds in excess 30 km/h, which, when combined with the 30 meter jump capability provided by the Jaggar jump jets, makes the Pan a highly mobile and versatile Battle Armor.<br />
+<br />
+In addition to its stealth and motive systems, the Pan is equipped with a pair powerful mechanical hand manipulators.&nbsp; Capable of tremendous crushing force the Pan&rsquo;s hands can make short work of any door that is not blast-fortified.&nbsp; In addition, the powerful manipulators allow the Pan to make swarm and leg attacks on enemy &lsquo;Mechs should the trooper need to, as well as hitch a ride on a Nestor Omni-Mech, the AMP&rsquo;s only Omni. <br />
+<br />
+<span style="FONT-WEIGHT: bold">Battle History</span>:<br />
+<br />
+The Pan was first deployed in late October 3065 to the Spartan Tagma.&nbsp; The tagma as a whole was a Battle Armor unit, and the Gamma Company specifically was used primarily for actions behind enemy lines.&nbsp; Due to this fact, it was without surprise that the troopers of Spartan Tagma&rsquo;s Gamma Company suddenly found themselves equipped a very new piece of specialized hardware.<br />
+<br />
+The first combat action that the Pan was used in was on Hiwanee in late November of 3065, against a pirate band attempting to raid the harsh planet&rsquo;s few supply stores.&nbsp; Apparently eager to crush the local Theban and Athenian Tagmas on planet, the pirates actually announced their approach and intent.&nbsp; At first, Antisyntagmatarchis Leilani Kamakele and Tagmatarchis Anthony Gaithesburgher thought they were under attack from Clan forces because of the way the pirates announced themselves.<br />
+<br />
+The pirates came well escorted by fighters, and the small fighter screen that Kamakele scrambled quickly returned to the planet, opting to let the &ldquo;ground-pounders&rdquo; fight it out themselves.&nbsp; Whatever else said about the pirates, they came well prepared for a drawn out battle, arriving with a near flotilla of small, fast Dropships.<br />
+<br />
+After six days of heavy fighting, Antisyntagmatarchis Kamakele had had enough of the fight-and-run tactics of the pirates, who were using their smaller Dropships to move &lsquo;Mech units from one location to another quickly.&nbsp; Determined to put a stop to the &ldquo;jumping ticks&rdquo;, Kamakele assigned the Gamma Company to capture as many of the pirate Dropships as possible.&nbsp; Having been temporarily attached to the Athenian Tagma for training and maneuvers, Lochanos Gouve and the rest of his troops from Spartan Tagma were eager to accomplish their goal.&nbsp; <br />
+<br />
+In a series of &ldquo;probing&rdquo; scout actions, several squads of Pan &lsquo;Armor units were deployed a short distance outside the pirate pickets, astride a group of Nestor OmniMechs.&nbsp; Utilizing their impressive land speed, the troopers of Gamma Company moved into their assigned landing zones for their enemy spacecraft.&nbsp; <br />
+<br />
+Unseen by the brazen pirates, eight of the twelve squads of Gamma Company succeeded in boarding their Dropships.&nbsp; The Battle Armor troopers infiltrated four Dropships, and captured a total of three.<br />
+<br />
+This occurred in two more &ldquo;anti-raids&rdquo;, though with less success.&nbsp; Regardless, having lost a series of Dropships to the efficiency of the well-trained Battle Armor troopers, the pirates&rsquo; confidence began to fracture, and they began making mistakes.&nbsp; Veterans both, Kamakele and Gaithesburgher took advantage of the discord sewn by Gamma Company, and quickly concluded the ground battle for Hiwanee.<br />
+<br />
+<span style="FONT-WEIGHT: bold">Variants</span>:<br />
+<br />
+Currently there are no variants of the Pan Battle Armor.<br />
+<br />
+<span style="FONT-WEIGHT: bold">Notable Battle Armor &amp; Warriors</span>:<br />
+<br />
+<span style="TEXT-DECORATION: underline">Epherdros Iochias</span>:&nbsp; Constantine Wolfe<br />
+<br />
+Equivalent to a Sergeant amongst most other armed forces of the Inner Sphere, Ephedros Iochias Wolfe is the only Battle Armor trooper of Gamma Company, Spartan Tagma to have a confirmed &lsquo;Mech kill.&nbsp; Hard men all, the soldiers of the Spartan Tagma are a special breed of fierce, independent warriors.&nbsp; Much like the Spartans of ancient Greece for who they are named, they are expert fighters, and Constantine Wolfe is a Spartan among Spartans.<br />
+<br />
+Born a child of the Mican Protectorate, Wolfe grew up hearing tales from his parents about how hard life had been before User G.A. arrived in the Mican system, and turned a series of former penal planets into a proud nation.&nbsp; Raised in relative luxury compared to how his parents had grown up, Wolfe was raised to respect User G.A. and the Mican Protectorate.&nbsp; <br />
+<br />
+Always a fighter, Constantine enlisted in the AMP as soon as he graduated secondary school.&nbsp; He showed a knack for leadership, and was an expert at nearly everything a &ldquo;grunt&rdquo; would need to know after being taught only once.&nbsp; As soon as Phalanx Armories Inc. developed the Ares Battle Armor, Wolfe was among the first infantry soldiers trained in its use.<br />
+<br />
+Sitting on the leading edge of the performance curve among the soldiers of any infantry unit within the AMP, Wolfe was once again among the first troopers to be assigned to the newly classified &ldquo;special forces&rdquo; of the Spartan Tagma&rsquo;s Gamma Company, at the same time being issued a Pan Battle Armor suit.&nbsp; He received his first &lsquo;Mech kill on his squad&rsquo;s first deployment against the pirates who raided Hiwanee in November of 3065.&nbsp; <br />
+<br />
+Wolfe and his squad were about to make the dash for the Dropship they had been assigned to capture when they were found by an enemy Urbanmech, left behind to protect the spacecraft.&nbsp; Caught by surprise by the Urbanmech&rsquo;s autocannon fire, two troopers of Wolf&rsquo;s squad were killed instantly.&nbsp; He himself was able to avoid being hit, and leapt straight for the pirate &lsquo;Mech.<br />
+<br />
+Faster and more agile than the Urbanmech, Wolfe again dodged the pirate&rsquo;s fire.&nbsp; Working quickly, Wolfe climbed the &lsquo;Mech, using the strength of his &lsquo;Armor&rsquo;s powerful hands, and took his place behind the access hatch in the rear of the Urbanmech&rsquo;s head.&nbsp; Once there, Wolfe unleashed his &lsquo;Mech-grade GM Minigun&rsquo;s fury into the armor of the &lsquo;Mech&rsquo;s head.&nbsp; Though the pirate worked hard to dislodge Wolfe, ultimately it was only a matter of time before the stubborn trooper managed to breach the &lsquo;Mech&rsquo;s entry hatch.&nbsp; The last thing the pirate Mechwarrior ever saw was Wolfe&rsquo;s faceplate as he opened fire.<br />
+<br />
+<span style="FONT-WEIGHT: bold">Deployment</span>:<br />
+<br />
+The Pan Battle Armor is only issued to the Spartan Tagma&rsquo;s Gamma Company.&nbsp; Under command of Lochanos Phillip Gouve, Gamma Company is the official &ldquo;special forces&rdquo; unit of the AMP.&nbsp; The entire tagma is comprised of Battle Armor troopers, and is officially assigned to Mica VII, but they have seen combat on all the worlds of the Protectorate.&nbsp; Gamma Company specifically has even made jaunts into the Tortuga Dominion aboard the Protectorate&rsquo;s only Warship, Athena, thanks to the company&rsquo;s mission profile of penetration / elimination and counter insurgency.<br />
+<br />
+<br />
+</dt></font><hr style="FONT-FAMILY: Arial" />
+<table style="FONT-FAMILY: Arial" border="0">
+    <tbody>
+        <tr align="left">
+            <th width="180">Type/Model:</th>
+            <th width="380">Pan Battle Armor </th>
+        </tr>
+    </tbody>
+</table>
+<table style="FONT-FAMILY: Arial" border="0">
+    <tbody>
+        <tr align="center">
+            <th align="left" width="180">Equipment:</th>
+            <th width="250">&nbsp;</th>
+            <th align="right" width="50">Slots</th>
+            <th align="right" width="70">Mass, kg</th>
+        </tr>
+        <tr>
+        </tr>
+        <tr>
+            <td><strong>Chassis Type:</strong></td>
+            <td>Light Class Humanoid</td>
+            <td align="right">0</td>
+            <td align="right">100</td>
+        </tr>
+        <tr>
+            <td><strong>Motive System:</strong></td>
+            <td>Ground Movement (3 MP)</td>
+            <td align="right">0</td>
+            <td align="right">60</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>Jump Jets (3 MP)</td>
+            <td align="right">0</td>
+            <td align="right">75</td>
+        </tr>
+        <tr>
+            <td><strong>Armor Type:</strong></td>
+            <td>5 Points Basic Stealth</td>
+            <td align="right">3</td>
+            <td align="right">275</td>
+        </tr>
+        <tr>
+            <td><strong>Manipulators:</strong></td>
+            <td>&nbsp;</td>
+            <td align="right">&nbsp;</td>
+            <td align="right">&nbsp;</td>
+        </tr>
+        <tr>
+            <td>&nbsp;&nbsp;&nbsp;Left Arm:</td>
+            <td>Basic Manipulator</td>
+            <td align="right">0</td>
+            <td align="right">0</td>
+        </tr>
+        <tr>
+            <td>&nbsp;&nbsp;&nbsp;Right Arm:</td>
+            <td>Basic Manipulator</td>
+            <td align="right">0</td>
+            <td align="right">0</td>
+        </tr>
+    </tbody>
+</table>
+<hr style="FONT-FAMILY: Arial" />
+<table style="FONT-FAMILY: Arial" border="0">
+    <tbody>
+        <tr>
+            <th align="left" width="300">Weapons and Equipment:</th>
+            <th align="left" width="80">Loc</th>
+            <th align="right" width="50">Shots</th>
+            <th align="right" width="50">Slots</th>
+            <th align="right" width="70">Mass, kg</th>
+        </tr>
+        <tr>
+            <td>Extended Life Support</td>
+            <td>Body</td>
+            <td align="right">&nbsp;</td>
+            <td align="right">1</td>
+            <td align="right">25</td>
+            <td align="right">&nbsp;</td>
+        </tr>
+        <tr>
+            <td>Machine Gun</td>
+            <td>LA</td>
+            <td align="right">150</td>
+            <td align="right">2</td>
+            <td align="right">110</td>
+            <td align="right">&nbsp;</td>
+        </tr>
+        <tr>
+            <td>ECM Suite</td>
+            <td>Body</td>
+            <td align="right">&nbsp;</td>
+            <td align="right">1</td>
+            <td align="right">100</td>
+            <td align="right">&nbsp;</td>
+        </tr>
+        <tr>
+            <td>Searchlight</td>
+            <td>Body</td>
+            <td align="right">&nbsp;</td>
+            <td align="right">1</td>
+            <td align="right">5</td>
+            <td align="right">&nbsp;</td>
+        </tr>
+        <tr>
+            <td><strong>TOTALS:</strong></td>
+            <td>&nbsp;</td>
+            <td align="right">&nbsp;</td>
+            <td align="right">8</td>
+            <td align="right">750</td>
+            <td align="right">&nbsp;</td>
+        </tr>
+        <tr>
+            <td>Slots &amp; Mass Left:</td>
+            <td>&nbsp;</td>
+            <td align="right">&nbsp;</td>
+            <td align="right">0</td>
+            <td align="right">0</td>
+            <td align="right">&nbsp;</td>
+        </tr>
+    </tbody>
+</table>
+<font style="FONT-FAMILY: Arial" face="Arial" size="3"><br />
+<table border="0">
+    <tbody>
+        <tr align="left">
+            <th>Calculated Factors:</th>
+        </tr>
+        <tr>
+            <td><strong>Total Cost:</strong></td>
+            <td>538,500 C-Bills, Including Trooper Training Costs of 150,000 C-bills</td>
+        </tr>
+        <tr>
+            <td><strong>Battle Value:</strong></td>
+            <td>25 (100 for 4)</td>
+        </tr>
+        <tr>
+            <td><strong>Cost per BV:</strong></td>
+            <td>15,540 (without Trooper Training costs)</td>
+        </tr>
+        <tr>
+            <td><strong>Weapon Value:</strong></td>
+            <td>8 (Ratio=.32)</td>
+        </tr>
+        <tr>
+            <td><strong>Mechanized:</strong></td>
+            <td>Can travel on OmniMechs and OmniVehicles</td>
+        </tr>
+        <tr>
+            <td><strong>Attacks:</strong></td>
+            <td>Can perform Swarm and Leg attacks</td>
+        </tr>
+        <tr>
+            <td><strong>BattleForce2:</strong></td>
+            <td>Class: IB,&nbsp;&nbsp;&nbsp;MP: 3J,&nbsp;&nbsp;&nbsp;Armor/Structure: 2 / 0</td>
+        </tr>
+        <tr>
+            <td>&nbsp;&nbsp;&nbsp;</td>
+            <td>Damage PB/M/L: 1/-/-,&nbsp;&nbsp;&nbsp;Overheat: 0</td>
+        </tr>
+        <tr>
+            <td>&nbsp;&nbsp;&nbsp;</td>
+            <td>Point Value: 1,&nbsp;&nbsp;&nbsp;Specials: mec, mecm, car4</td>
+        </tr>
+        <tr>
+            <td><strong>CBT:RPG Data:</strong></td>
+            <td>Armor Value (M/B/E/X): 7/7/6/6,&nbsp;&nbsp;&nbsp;Coverage: Full</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>IR: +6,&nbsp;&nbsp;&nbsp;ECM: +6,&nbsp;&nbsp;&nbsp;Camo: 0</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>Melee AP: 1,&nbsp;&nbsp;&nbsp;Target Size Modifier: 0</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>Movement Modifiers: Walking: +4, Running: +8, Sprinting: +12</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>Jump: 90 m/turn</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>Attribute Modifiers:&nbsp;&nbsp;&nbsp;STR: +2,&nbsp;&nbsp;&nbsp;DEX: -1,&nbsp;&nbsp;&nbsp;RFL: -1</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>Equipment Rating: E/E/E</td>
+        </tr>
+    </tbody>
+</table>
+</font><hr style="FONT-FAMILY: Arial" />
+<hr style="FONT-FAMILY: Arial" />
+<center style="FONT-FAMILY: Arial"><font size="3"><font size="-1"><a href="http://www.heavymetalpro.com">Created by HeavyMetal Battle Armor</a></font></font></center><font style="FONT-FAMILY: Arial" face="Arial" size="3"><font size="-1"><br />
+</font><br />
+</font></td>
+  </tr>
+  <tr>
+	  <td HEIGHT="15"></td>
+  </tr>
+  <tr>
+    <td colspan=2 align="center">
+
+<br>
+<table WIDTH="100%" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+
+  <TR>
+    <TD CLASS="Header" COLSPAN=4>User Reviews</TD>
+  </TR>
+  <TR>
+    <TD CLASS="ColumnHeader">User</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rating</TD>
+    <TD CLASS="ColumnHeader" ALIGN="RIGHT">Posted</TD>
+    <TD CLASS="ColumnHeader" ALIGN="RIGHT">Updated</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=2347">Stolen_Thunder</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>0</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>11/12/2006</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="MainRow">
+    <TD COLSPAN=4>&quot;Antisyntagmatarchis&quot;, and how do you pronounce that? very neat little dude, except i dont know squat about BA. </TD>
+  </TR>
+</TABLE>
+	</td>
+  </tr>
+</table>

@@ -1,0 +1,98 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2290
+WAYBACK CAPTURE: 20010531234312
+FILE: pages/solaris7/s7_old_weapons_2290.html
+TITLE: Gigas AC/5
+
+|
+Custom Weaponry |
+Gigas AC/5 |
+BattleMech |
+|
+This weapon was loosly based on the UAC design. This weapon has the extremly useful ability to fire at triple rate, delivering 3 rounds in a single turn! The dowsides are similar to that of a UAC (such as each round generates heat, uses more ammo on the higher shot rate setings, so on and so on). The only addition is the problem with triple rate fire. If the to-hit roll is a 2, and the weapon was being fired at triple rate, one of the rounds has jamed in the barel. Roll 1D6. On a 1 or 2, the first round jamed and the second 2 have exploded in the chamber (the weapon can not be salvaged and the 'mech takes the damage of all three rounds to whatever location the weapon was mounted in). On a 3 or 4, the second round has jamed, and the weapon is again destroyed (can not be salvaged and the 'mech takes the 2 round damage), but the last shot has made it (roll to hit normally for the first round only). On a 5 or 6, only the last shot has jamed and the warrior has lucked out (the weapon has taken 1 critical hit and is unusable untill fixed and the 'mech takes no damage), plus, the other 2 rounds have left the barel (roll to hit normally for the first 2 rounds. This weapon is compatable with the T-comp (use standard UAC rules with the addition of the following: If the firing unit is using a Clan targeting computer to aim at a specific location, and all 3 shots hit, all three shots hit the targeted location.). This weapon can be fired at single, double, or triple rate, and the pilot must anounce which setting he is using befor he rolls for the attack. Uses modified UAC rounds (They are slightly longer).
+|
+|
+Notes:  Prototype weapon.
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+1-7 |
+8-14 |
+15-21 |
+|
+|
+Weight: |
+8 |
+|
+Damage: |
+5 |
+Heat: |
+1 |
+|
+Criticals: |
+4 |
+Ammo: |
+20 |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+DrMeatballs
+5/28/2001 7:18:52 AM |
+|
+|
+Well i can't see any gigas ac/2 listed for the entire month
+of may, are you shure you posted it? |
+|
+|
+User R.K. (2)
+3/6/2001 11:06:32 AM |
+Rating 3
+|
+|
+I like the ideas but you need more fluff. |
+|
+|
+Symon
+11/25/2000 8:10:06 PM |
+|
+|
+For anyone else who doesn't understand, the rest of the
+fluff is on the Gigas AC/2. I had a one week gap between
+these two weapons and didn't feel like repeating myself.
+If you really must have me repeat myself endlessly, just
+ask and I'll spend time on it. Thnx. |
+|
+|
+lyden
+11/11/2000 9:09:49 AM |
+Rating 3
+|
+|
+A little more fluff would make this a design worth
+reviewing. |
+|
+|
+|
+Overall Rating
+3   |

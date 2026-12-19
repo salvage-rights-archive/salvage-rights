@@ -1,0 +1,123 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=96
+WAYBACK CAPTURE: 20061217121150
+FILE: pages/solaris7/s7_design_battle-armor_96.html
+TITLE: Lifesaver PA(L)
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #96
+WEDNESDAY, NOVEMBER 03, 2004
+660 DOWNLOADS
+Lifesaver PA(L) |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere PA(L) Humanoid |
+Designer: |
+.Dragon |
+Armory: |
+MadDragon Modifications |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+|
+Star League |
+Star League |
+|
+BATTLEROM IMAGE JULY 16, 2592 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+Mass: 400 kilograms |
+Ground Speed: 10.8 kph |
+Jump Capacity: 60 meters |
+Armor: Light Use Composite |
+Armament: |
+| 1 No-Fire Flame/Foam-Thrower |
+| 1 Krypton Searchlight |
+Manufacturer: Lifesaver Firefighting Equipment |
+Communications System: Lifesaver Communicator |
+T&T/Sensor System: Lifesaver Peoplefinder |
+----------------------------------------------
+Overview
+The Lifesaver Firefighter Armor was common on rich worlds in the Star League. The armor,
+although not fully flame-retardant due to the technology of the day, could resist
+temperatures far higher than conventionally suited men. In addition, the armor improved
+communications, sensors, and endurance over standard firefighting equipment. However, the
+armor's initial rarity, its presence on worlds most devestated by the Succession Wars, and a
+few attempts at adaption by some enterprising armies has essentially eliminated the armor
+from all existence. However, with the recovery of much of the Star League's lost technology
+and greater prosperity after the Clan invasion (at least in some states), the Lifesaver has
+begun making an appearance at airfields, military bases, and in capital cities in the
+Draconis Combine and Free Worlds League.
+Capabilities
+The Lifesaver is the most versatile firefighting equipment ever designed. Its small stature
+and size (only 400 kilograms and barely over two meters) improves its agility within
+buildings over any other equipment. A back-mounted jump pack with supplementary leg
+steering jets provides thrust for leaps up to 12 meters vertically or 60 meters
+horizontally. Notably, this also gives the Lifesaver air-deploy capabilities, as several
+times firefighters bailed out of high-speed helicopters to land directly in front of the
+target building. Each arm ends in a basic manipulator. Although not quite deft enough to
+use most equipment, the manipulators are driven by the strength of the suit which makes the
+trade-off very much worth it when dragging around support beams. An arm-mounted searchlight
+supplements the internal sensors and aids visibility for any victims trying to find a
+rescuer. However, the most effective tool that the Lifesaver mounts is a flame/foam
+thrower. Adapted from support heavy flamers, this right-arm "weapon" can spray firefighting
+foam at a tremendous rate, quenching all but the most raging fires. The flamer has a built
+-in capacity for 100 seconds of firing time and the suit has an additional tank carrying
+enough foam for 30 more seconds of constant firing. Although this sounds very limited, most
+firefighters cannot even enter a burning building with heavy firefighting equipment and the
+foam is adapted from foam-style Battlemech coolant, which makes it a very potent fire
+suppressant. The armor for the Lifesaver is primitive by modern standards, massing four
+times as much as Clan armor for a given protection and twice as much as the armor now in use
+on most Inner Sphere Battle Armor, but it was highly advanced for the time and suffices well
+enough for its task.
+Variants
+The Lifesaver has a single variant designated the "Command" or "Rescue" suit. This suit
+replaces the flamer and its ammunition with an active probe and 20 kilograms of mission
+equipment space (such as air masks, medical supplies, or the like). This configuration uses
+its advanced sensor suite to both analyze the structure of the building for especially
+dangerous areas and locate any people that might be trapped inside. However, this suit
+cannot carry any fire suppression equipment other than fire blankets or hand-held fire
+extinguishers, which dramatically limits its effectiveness alone. Most Star League units
+had squads of four Lifesavers on-call with a mix of three standard Lifesavers and one Rescue
+suit.
+----------------------------------------------
+Type: Lifesaver Firefighter Armor |
+Technology Base: Inner Sphere |
+Armor Class: Personal Armor (Light) |
+Tonnage: 400kg |
+|
+Equipment | Mass (kg) |
+Chassis: | 80.0 |
+Movement: | 50.0 |
+| Ground MP: | 1 |   |
+| Jump MP: | 2 |   |
+Armor Factor: | 1+1 | 100.0 |
+Weapons and
+Ammo | Location | Slots | Mass (kg) |
+Basic Manipulator | Right Arm | 0 | 0.0 |
+Basic Manipulator | Left Arm | 0 | 0.0 |
+Flamer | Right Arm | 1 | 150.0 |
+Additional Ammo (Flamer) 3 | Right
+Arm | 0 | 15.0 |
+Searchlight | Right Arm | 1 | 5.0 |
+Prototype Armor | Body/Left Arm | 4 | ** |
+|
+Cost: 178,000 c-bills + training costs |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Doc |
+0 |
+11/3/2004 |
+|
+I'll give you props for the Non-Combat Role and the use of Prototype Armor. However, there are some problems, but with fluff and rules. Fluff wise, I don't see this being used by the Star League. If so, the Nighthawks wouldnt be such a big deal. Now, for the slightly more serious issues. While legal in BT, it is illegal in the RPG forms, where such a suit would have more use. Jumping Must be FULL, so for a PA(L) it would be 3 at 75 kg. Additional Ammo for any weapon requires a slot. So, if you want extra ammo for your flamer, you're going to need to devote another slot to the Right Arm. This means you'll have to lose the searchlight. Or lose the extra ammo. I also think that at 1 Pt, the armor is really light. I just don't think it would be enough for the rigors of firefighting efforts. I also think increasing the ground MPs would be a good choice. |
+|

@@ -1,0 +1,210 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2575
+WAYBACK CAPTURE: 20071014040617
+FILE: pages/solaris7/s7_design_battlemech_2575.html
+TITLE: Shocker SHK-6L
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2575
+MONDAY, APRIL 19, 2004
+UPDATE: 1/4/2005
+129 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2575]
+|
+Shocker SHK-6L |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+80 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Liao |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 26, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 320 |
+11.5T |
+Gyro: |
+Extra-Light |
+2T |
+Walk: |
+4 [5] MP |
+Run: |
+6 [8] MP |
+Jump: |
+6 MP |
+Double Heat Sinks: |
+12 [24] |
+2T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+8 |
+15.5 |
+Head |
+3 |
+9 |
+Center Torso |
+25 |
+35/15 |
+L/R Torso |
+17 |
+24/10 |
+L/R Arm |
+13 |
+26 |
+L/R Leg |
+17 |
+34 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+RT |
+2 |
+5 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Small Laser |
+RT |
+1 |
+0.5 |
+1 |
+ER Large Laser |
+LT |
+2 |
+5 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Small Laser |
+LT |
+1 |
+0.5 |
+1 |
+Medium Laser |
+H |
+1 |
+1 |
+1 |
+Hatchet |
+RA |
+6 |
+6 |
+1 |
+Hatchet |
+LA |
+6 |
+6 |
+2 |
+Improved Jump Jets |
+RT |
+4 |
+4 |
+2 |
+Improved Jump Jets |
+LT |
+4 |
+4 |
+1 |
+Improved Jump Jets |
+RL |
+2 |
+2 |
+1 |
+Improved Jump Jets |
+LL |
+2 |
+2 |
+1 |
+Triple-Strength Myomer |
+RT |
+1 |
+0 |
+1 |
+Triple-Strength Myomer |
+LT |
+1 |
+0 |
+2 |
+Triple-Strength Myomer |
+RA |
+2 |
+0 |
+2 |
+Triple-Strength Myomer |
+LA |
+2 |
+0 |
+|
+Totals |
+|
+39 |
+38 |
+|
+Overview: |
+Seen here with the late Robert "Hacksaw" McGee, the Shocker was developed in a joint Taurian/Liao venture to replace their ill-loved Chargers. This "Fast-n-Nimble" ASSAULT 'Mech has been built off of a modified Marauder chasis, and is seeing limited production on the Taurian planet of Pinard. [There seems to be a striking difference between the Shocker that is being sold (and has been seen), and the Shocker that House Liao is using in their own armies. For every Shocker sold to other forces, House Liao seems to be constructing two more. We have reason to believe that there are also other secrets hiding within the shadows of the Capellan Confederation. What this meens to the stability of the Star League remains to be seen.] |
+Capabilities: |
+A close-quarters fighter, this 'Mech runs hot, and prefers to stay that way, using its Jump Jets as its primary form of movement. The Shocker prefers to get into the middle of a heavy lance and just start swinging. The Diverse Optics Type 27P Lasers serve it well in close-quarters, while the paired hatchets, supplied by the Liao factory on Capella, make sure that this 'Mech will keep "swinging", even after sustaining damage that would send most mecha to the repair-bays. [This new design, seems to bring an entirely new weapons package to the battlefield. Able to strike at range, and manage its heat, the loss in mobility is a small price to pay. The -6L is MUCH more dangerous than its predacessor.]
+|
+Configuration / Variants: |
+This 'Mech fixes many of the problems that people had with the -3R model. 1) Price: By lowering the rating of the 400 XXL engine to a 320 XL, the techs were able to cut the price to less than half of the origional. The removal of an improved Jump Jet was the only casualty, as the -6L has nearly the same mobility as the -3R. 2) Range: The weight saved from the engine conversion was put to good use towards the addition of an entirely new weapons array. Lasers of all sizes were added to make sure that the 'Mech would be effective at all ranges. 3) Heat Management: The variety of weapons allows the pilot to manage his 'Mech around the "sweet spot" on his heat gauge. 4) Pilot Control: The biggest complaint about the -3R was the controls. The cockpit was so cramped, it made piloting a chore, which made the "Hatchets" less of a threat than they should have been. |
+Battle History: |
+The SHK-3R saw limited use along the Clan border within the Star League Army. It proved an addequate design, when the commanders kept the 'Mech in territory that complimented short-range combat. (Hills, Forests, City Scapes...) When hearded out into the open, they were usually nothing more than a target. [Although, reports still favor the performance, because of its speed, it was a difficult target, and it still packed quite a punch, it just wasn't cost effective to repace.] |
+Deployment: |
+Currently we have detected over two companies sparatically laced through the Capellan Military, and about the same number in storage. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Lonely Coyote |
+0 |
+4/19/2004 |
+|
+I still kept the two hatchets, not because of the look, but because there is better than a one in four chance that an Internal hit on an arm will "silence" a hatchet. The weapons spread, while offering more than the SHK-3R, still doesn't stand up to "current" standards, all on its own. |
+|

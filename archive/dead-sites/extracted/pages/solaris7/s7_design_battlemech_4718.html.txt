@@ -1,0 +1,266 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=4718
+WAYBACK CAPTURE: 20080421064901
+FILE: pages/solaris7/s7_design_battlemech_4718.html
+TITLE: Sasha SIGB-SSH
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #4718
+WEDNESDAY, OCTOBER 19, 2005
+UPDATE: 10/19/2005
+233 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=4718]
+Sasha SIGB-SSH |
+Level: |
+Custom
+Level 2
+/ 3060 |
+Technology: |
+Clan
+Biped |
+Tonnage: |
+30
+Tons |
+Designer: |
+Lord_Crazy_Mike
+|
+Armory: |
+The Swift Intruder Ghost Bear Galaxy
+|
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Clan Ghost Bear |
+Clan |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE SEPTEMBER
+19, 3065 |
+** FOR ISF USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Sasha SIGB-SSH |
+Tech: |
+Clan / 3025 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+30 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+300 XL Fusion |
+Walking Speed: |
+108.0 km/h |
+Maximum Speed: |
+162.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+6 Machine Guns
+1 Heavy Large Laser
+Manufacturer: (Unknown)
+Location: (Unknown)
+Communications System: (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+Due to Lord Crazy Mike's Preference for manueverability warfare (which contrasts sharply with the Ghost Bears Preference for stand up combat) A light mech program was put into action to create a standard battlmech that would bridge the gap between LCM's style of warfare and the Ghost Bear's preferred combat style.
+Named after a beautiful warrior Crazy mike met among the ranks of his Mercanaraies-turned-Ghost Bear Knights, the Sasha is the first mech in this series.
+Capabilities:
+Once again turning to the disgraced nova Cats, The Swift and Ghost Bear technicians based the Sasha around the Large Double out put Laser Cannon. This marvel of optical technology increases the amount of energy released to twice that of the standard inner sphere laser. Unfortunatly the side effects of such energy out-put causes some interference with the on board tracking and targeting systems.
+The Ghost Bears then put forward a simple solution: add the clan targeting computer to the mech. this once again reminded the intruders why they shouldnt cross the ghost bears for any reason.
+as back up armament, they added 6 machine guns onto the mech and gave all 6 one ton of ammo to feed off of.
+Battle History:
+Barely meeting Production at this time, none have seen battle yet however if hostilities continue between house kurita and the Ghost Bears, it is most likely that the Sasha will see action in border skirmishes within the next few months
+Variants:
+SIGB-SSHC Custom: it removes the Machine guns and replaces them with a single ATM 3 pack missile luancher with one ton of high explosive ammo. Only one has been produced.
+Notable 'Mechs & MechWarriors:
+The Warrior in which it was named after Pilots the Custom. Painted in the same fashion as every mech in the swift intruders, Sasha's mech has one very distinctive feature: instead of the midnight blue highlights favored by non-command units, Sasha highlights her mech with bone white tiger stripes with purple splatter patterns on them.
+Her variant fits her fierce in their face combat style, packing an ATM 3 missile instead of the machine guns.
+Type/Model: |
+Sasha SIGB-SSH |
+Mass: |
+30 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+51 pts Endo Steel |
+7 |
+1.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 1 LT, 1 RT, 1 CT, 1 LL, 1 RL)
+Engine: |
+300 XL |
+10 |
+9.50 |
+Walking MP: |
+10 |
+|
+|
+Running MP: |
+15 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+105 pts Ferro-Fibrous |
+7 |
+5.50 |
+(Armor Crit Loc: 1 LA, 1 RA, 1 LT, 1 RT, 1 CT, 1 LL, 1 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+10 |
+15 |
+|
+Center Torso (Rear): |
+|
+5 |
+|
+L/R Side Torso: |
+7 |
+10/10 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+5 |
+10/10 |
+|
+L/R Leg: |
+7 |
+14/14 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 Machine Guns |
+RA |
+0 |
+200 |
+3 |
+1.50 |
+(Ammo Loc: 1 LT)
+2 Machine Guns |
+LA |
+0 |
+|
+2 |
+.50 |
+1 Heavy Large Laser |
+RT |
+18 |
+|
+3 |
+4.00 |
+2 Machine Guns |
+LT |
+0 |
+|
+2 |
+.50 |
+1 Targeting Computer |
+HD |
+|
+|
+1 |
+1.00 |
+TOTALS: |
+|
+18 |
+|
+60 |
+30.00 |
+Crits & Tons Left: |
+|
+|
+|
+18 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,542,940 C-Bills |
+Battle Value: |
+1,158 |
+Cost per BV: |
+4,786.65 |
+Weapon Value: |
+733 / 733 (Ratio = .63 / .63) |
+Damage Factors: |
+SRDmg = 17; MRDmg = 9; LRDmg = 1 |
+BattleForce2: |
+MP: 10, Armor/Structure: 3/2 |
+|
+Damage PB/M/L: 4/2/-, Overheat: 0 |
+|
+Class: ML, Point Value: 12 |
+|
+User Reviews
+1/24/2008
+5   User B.
+Mech killer weapon: Check
+Anti-personnel weapon: Check
+Anti-Battle Armor weapon: Check
+Anti-Proto-Mech weapon: Check
+Definitely multi-purpose.
+5/26/2007
+Darkwarrior
+All I have to say is ouchies.
+1/30/2006
+5   DethOkay
+fast little mech with a devestating punch, the TC makes the Heavy Laser effective and its hell on infantry
+10/21/2005
+5   Cain "Mordred" Arthur
+you sure your not a Hellion in the making?? would hate to see them in "pack" attacks, nice job !
+10/20/2005
+Knightmare
+Agreed. Mean little bugger you have here! I'd hate to see what a Trinary of these machine would do to a conventional armor and infantry battalion! (Shudders)
+cheers
+10/20/2005
+Ice Hellion
+A strange mix between the heavy large laser and the machine guns.
+I think this 'Mech would shine in most combat as it can engage, punish and disengage at will without any use of a dangerous MASC system.
+It is something the Clan Ice Hellion could also use efficiently.

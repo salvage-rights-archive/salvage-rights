@@ -1,0 +1,507 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=14
+WAYBACK CAPTURE: 20071012184226
+FILE: pages/solaris7/s7_design_battle-armor_14.html
+TITLE: Poseidon Hardsuit
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #14
+TUESDAY, MAY 04, 2004
+717 DOWNLOADS
+Poseidon Hardsuit  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE DECEMBER 27, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+Type/Model: |
+Poseidon Hardsuit (5 Configurations) |
+Tech: |
+Clan / 2842 |
+Chassis Type: |
+Humanoid, CGS/Titanium-A2 |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+10.8 km/h |
+Propulsion System: |
+Clan Type 8 |
+UMU Speed: |
+43.2 km/h |
+UMU System: |
+Caterpillar-UM 900 |
+Armor Type: |
+Titanium-A HARDSHELL Standard |
+R&D Start Date: October 2840
+Prototype Design and Production: September 2841
+Standard Production: May 2842
+Manufacturer:    Clan Goliath Scorpion
+Location:    Dagda, Golaith Scorpion Enclave
+Communications System:    S3R Alpha Series Communications
+Targeting & Tracking System: Ferret-220 Ore Tracker
+Overview:
+The world of Dagda in Clan space was rich in resources.   Unfortunetly, the majority of the deposits laid beneath the surface of turbulent waters, surrounded by jagged rock formations and teaming with hostile aquatic animals.   Clan Goliath Scorpion scientists began working on a new form of exoskeleton, which would be able to withstand the rigors of Dagda's environment and mine those valuable deposits.   The result was a fully enclosed exoskeleton capable of maneuvering in water like a fish, a monstrously shaped hulls, and arms ending in drills and grasping claws.   The new suit was officially named the Poseidon but more commonly referred to as "water elementals".
+Capabilities:
+The Poseidon Hardsuit is a massive one-ton suit of titanium hull and armor, protecting the delicate but necessary myomer and hydraulics for movement, along with the frail laborer operator. Fitted to the back and upper torso is the Caterpillar-UM Propulsion system, which intakes water and pushes it out the back.   The Caterpillar system can move the Poseidon at speeds of 23 knots or 43 kph.   While out of the water, the Poseidon can still move around unassisted, with a top speed of 11 kph.     The suit is fitted with additional life support, giving the enclosed environment a lifespan of twenty-four hours.   Fitted to the bulbous "head" is a high powered searchlight, with UV/IR Lamps, and capable of illuminating out to 270 meters.   To protect the Poseidon against the hostile lifeforms and other hazards, the suit carries one-fourth of its mass in Titanium plating.   The suit's tracking HUD includes Magscan and Thermal settings, allowing the Poseidon to see in the dark depths, and spot volatile magma pockets and rich ore deposits.   Originally, each arm had fixed equipment.   Laborers and scientists soon realized the benefits of modularity, and fitted each arm with what was called a modular equipment adaptor, built around a basic armored glove.   Capable of supporting 30 kg of equipment, the adapters allowed for a wider variety of manipulators such as claws and drills to be carried, and made replacing damaged ones all that much easier.   The insulated armored gloves allowed the operator to use normal tools and make normal repairs, either to suits already in the field or the underwater mining stations.   Each Poseidon has numerous eyebolts and hardshell pockets for storing up to 60 kg of extra tools and equipment.   The right arm is fitted with a retractable cutting/welding torch, useful in repairing.
+Variants:
+Having existed for centuries, the Poseidon has undergone numerous upgrades and modifications, to make it a more effective suit.   Though not a direct variant, the Poseidon is the forerunner to the Elemental, which Clan Wolf designed after receiving the specifications for the Poseidon.
+Deployment
+The largest concentrations of Poseidons are on Dagda, with the Scorpion's mining efforts.   Through trade and trial other Clans have also fielded the Poseidon, though never with the frequency of the Scorpions.   It is rumored that Clan Diamond Shark is selling the Poseidon to Inner Sphere interests, which need such a suit for underwater activity.
+Configuration: |
+[Base] |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid with HarJel |
+0 |
+250 |
+Motive System: |
+Ground Movement (1 MP) |
+0 |
+0 |
+|
+UMU Equipment (4 MP) |
+0 |
+340 |
+Armor Type: |
+10 Points Standard |
+0 |
+250 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Modular Equipment Adapter |
+2 |
+10 |
+Right Arm: |
+Modular Equipment Adapter |
+2 |
+10 |
+Fixed Weapons & Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Cutting Torch |
+RA |
+|
+1 |
+5 |
+|
+Extended Life Support |
+Body |
+|
+1 |
+25 |
+|
+Searchlight |
+Body |
+|
+1 |
+5 |
+|
+Mission Equipment Compartment |
+Body |
+|
+1 |
+0 |
+|
+TOTALS: |
+|
+|
+8 |
+895 |
+|
+Slots & Mass Available for Configurations: |
+|
+|
+2 |
+105 |
+|
+Configuration: |
+Basic |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Manipulators: |
+|
+|
+|
+105 |
+|
+Left Arm: |
+Armored Glove |
+|
+0 |
+0 |
+|
+Right Arm: |
+Armored Glove |
+|
+0 |
+0 |
+|
+Mission Equipment (105kg Capy) |
+Body |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+8 |
+895 |
+|
+Slots & Mass Left: |
+|
+|
+2 |
+105 |
+|
+Calculated Factors: |
+Total Cost: |
+589,000 C-Bills |
+Battle Value: |
+22 (110 for 5) |
+Cost per BV: |
+26,773 |
+Weapon Value: |
+0 (Ratio=.00) |
+BattleForce2: |
+Class: IB,   MP: 4S,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/8/8/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 0,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: -2, Running: -4, Sprinting: -6 |
+|
+Underwater Maneuvering Unit (UMU): 120 m/turn |
+|
+Attribute Modifiers:   STR: +5,   DEX: 0,   RFL: -1 |
+|
+Equipment Rating: F/D/E |
+Configuration: |
+Alternate A |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Manipulators: |
+|
+|
+|
+105 |
+|
+Left Arm: |
+Battle Claw |
+|
+0 |
+15 |
+|
+Right Arm: |
+Industrial Drill |
+|
+0 |
+30 |
+|
+Mission Equipment (60kg Capy) |
+Body |
+|
+0 |
+30 |
+|
+TOTALS: |
+|
+|
+8 |
+940 |
+|
+Slots & Mass Left: |
+|
+|
+2 |
+60 |
+|
+Calculated Factors: |
+Total Cost: |
+597,250 C-Bills |
+Battle Value: |
+22 (110 for 5) |
+Cost per BV: |
+27,148 |
+Weapon Value: |
+0 (Ratio=.00) |
+BattleForce2: |
+Class: IB,   MP: 4S,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/8/8/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 1,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: -2, Running: -4, Sprinting: -6 |
+|
+Underwater Maneuvering Unit (UMU): 120 m/turn |
+|
+Attribute Modifiers:   STR: +6,   DEX: -5,   RFL: -1 |
+|
+Equipment Rating: F/D/E |
+Configuration: |
+Alternate B |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Manipulators: |
+|
+|
+|
+60 |
+|
+Left Arm: |
+Heavy Battle Claw |
+|
+0 |
+20 |
+|
+Right Arm: |
+Heavy Battle Claw |
+|
+0 |
+20 |
+|
+Mission Equipment (65kg Capy) |
+Body |
+|
+0 |
+20 |
+|
+TOTALS: |
+|
+|
+8 |
+935 |
+|
+Slots & Mass Left: |
+|
+|
+2 |
+65 |
+|
+Calculated Factors: |
+Total Cost: |
+638,500 C-Bills |
+Battle Value: |
+22 (110 for 5) |
+Cost per BV: |
+29,023 |
+Weapon Value: |
+0 (Ratio=.00) |
+BattleForce2: |
+Class: IB,   MP: 4S,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/8/8/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 1,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: -2, Running: -4, Sprinting: -6 |
+|
+Underwater Maneuvering Unit (UMU): 120 m/turn |
+|
+Attribute Modifiers:   STR: +6,   DEX: -2,   RFL: -1 |
+|
+Equipment Rating: F/D/E |
+Configuration: |
+Alternate C |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Manipulators: |
+|
+|
+|
+65 |
+|
+Left Arm: |
+Industrial Drill |
+|
+0 |
+30 |
+|
+Right Arm: |
+Industrial Drill |
+|
+0 |
+30 |
+|
+Mission Equipment (45kg Capy) |
+Body |
+|
+0 |
+30 |
+|
+TOTALS: |
+|
+|
+8 |
+955 |
+|
+Slots & Mass Left: |
+|
+|
+2 |
+45 |
+|
+Calculated Factors: |
+Total Cost: |
+589,000 C-Bills |
+Battle Value: |
+22 (110 for 5) |
+Cost per BV: |
+26,773 |
+Weapon Value: |
+0 (Ratio=.00) |
+BattleForce2: |
+Class: IB,   MP: 4S,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/8/8/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 0,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: -2, Running: -4, Sprinting: -6 |
+|
+Underwater Maneuvering Unit (UMU): 120 m/turn |
+|
+Attribute Modifiers:   STR: +6,   DEX: -5,   RFL: -1 |
+|
+Equipment Rating: F/D/E |
+Configuration: |
+Alternate D |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Manipulators: |
+|
+|
+|
+45 |
+|
+Left Arm: |
+Cargo Lifter |
+|
+0 |
+30 |
+|
+Right Arm: |
+Cargo Lifter |
+|
+0 |
+30 |
+|
+|
+(0.5 Tons Capacity Total for both manipulators) |
+|
+0 |
+30 |
+|
+Mission Equipment (45kg Capy) |
+Body |
+|
+0 |
+30 |
+|
+TOTALS: |
+|
+|
+8 |
+955 |
+|
+Slots & Mass Left: |
+|
+|
+2 |
+45 |
+|
+Calculated Factors: |
+Total Cost: |
+584,600 C-Bills |
+Battle Value: |
+22 (110 for 5) |
+Cost per BV: |
+26,573 |
+Weapon Value: |
+0 (Ratio=.00) |
+BattleForce2: |
+Class: IB,   MP: 4S,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/8/8/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 0,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: -4, Running/Sprinting: Not Possible
+|
+|
+Underwater Maneuvering Unit (UMU): 120 m/turn |
+|
+Attribute Modifiers:   STR: +10,   DEX: -4,   RFL: -3 |
+|
+Equipment Rating: F/D/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+|

@@ -1,0 +1,671 @@
+SOURCE: http://www.solaris7.com/Armory/ArmoryInfo.asp?ID=475
+WAYBACK CAPTURE: 20071011063826
+FILE: pages/solaris7/s7_armory_new_475.html
+TITLE: TRO 3060
+
+|
+|
+Get Firefox Plugin |
+Why Donate?
+|
+Chat Now!
+TRO 3060
+CEO: FASA
+Location: Terra
+Founded: 9/28/2003
+Data Updated: 10/4/2007
+Description
+BattleMechs (56)
+Vehicles (34)
+Fighters (0)
+Spaceships (0)
+Battle Armor (0)
+ProtoMechs (8)
+Miniatures (0)
+The Great Houses of the Inner Sphere have created a new Star League to end the clan threat, launching an all-out attack against the most powerful Clan, Smoke Jaguar. During this campaign, the Inner Sphere was assaulted by a new and deadly creation: the ProtoMech. Swift and deadly, these half-size 'Mechs proved agile and difficult to destroy. Now other Clans will quickly field this potent new weapon against the Inner Sphere, hoping to once more tip the balance of power in their favor.
+BattleTech Technical Readout: 3060 provides descriptions, game statistics and complete rules for using the Clans' newest weapon in your BattleTech game: the ProtoMech. Armed with new BattleMechs and weapons, the Inner Sphere takes the fight to the Clans by striking at the Clan homeworlds. But the Clan forces they face also have new BattleMechs, as well as vehicles constructed with the Clans' vastly superior technology, and some other surprises. Technical Readout: 3060 contains illustrations and complete game statistics for the latest Inner Sphere and Clan BattleMechs, tanks, hovercraft, VTOLs and more.
+All mechs and vehicles contained within are official versions and may be used in any tournament and/or sanctioned matches.
+FINISHED
+WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video and/or any proprietary material used in connection with the game Classic BattleTech .
+BattleMech |
+BattleMech Name |
+Tonnage |
+Technology |
+Level |
+TRO |
+Rvw |
+Snow Fox-2nd Line |
+20 |
+Clan |
+2 |
+3060 |
+0 |
+Commando-IIC |
+25 |
+Clan |
+2 |
+3060 |
+1 |
+Icestorm-2nd Line |
+25 |
+Clan |
+2 |
+3060 |
+0 |
+Mandrill-2nd Line |
+30 |
+Clan |
+2 |
+3060 |
+1 |
+Pack Hunter-2nd Line |
+30 |
+Clan |
+2 |
+3060 |
+3 |
+Urbanmech-IIC |
+30 |
+Clan |
+2 |
+3060 |
+0 |
+Cougar-Omni |
+35 |
+Clan |
+2 |
+3060 |
+2 |
+Arctic Wolf-2nd Line |
+40 |
+Clan |
+2 |
+3060 |
+0 |
+Clint-IIC |
+40 |
+Clan |
+2 |
+3060 |
+1 |
+Corvis-2nd Line |
+40 |
+Clan |
+2 |
+3060 |
+0 |
+Great Wyrm-2nd Line |
+45 |
+Clan |
+2 |
+3060 |
+0 |
+Wyvern-IIC |
+45 |
+Clan |
+2 |
+3060 |
+0 |
+Stalking Spider-2nd Line |
+50 |
+Clan |
+2 |
+3060 |
+0 |
+Ursus-2nd Line |
+50 |
+Clan |
+2 |
+3060 |
+0 |
+Stooping Hawk-Omni |
+55 |
+Clan |
+2 |
+3060 |
+0 |
+Matador-2nd Line |
+60 |
+Clan |
+2 |
+3060 |
+0 |
+Predator-2nd Line |
+60 |
+Clan |
+2 |
+3060 |
+0 |
+Fire Scorpion-2nd Line |
+65 |
+Clan |
+2 |
+3060 |
+0 |
+Ha Otoko-2nd Line |
+65 |
+Clan |
+2 |
+3060 |
+0 |
+Guillotine-IIC |
+70 |
+Clan |
+2 |
+3060 |
+0 |
+Nova Cat-Omni |
+70 |
+Clan |
+2 |
+3060 |
+0 |
+Orion-IIC |
+75 |
+Clan |
+2 |
+3060 |
+1 |
+Canis-2nd Line |
+80 |
+Clan |
+2 |
+3060 |
+1 |
+Thunder Stallion-2nd Line |
+85 |
+Clan |
+2 |
+3060 |
+0 |
+Blood Asp-Omni |
+90 |
+Clan |
+2 |
+3060 |
+0 |
+Highlander-IIC |
+90 |
+Clan |
+2 |
+3060 |
+0 |
+Cossack-C-SK1 |
+20 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Kabuto-KBO-7A |
+20 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Duan Gung-D9-G9 |
+25 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Eagle-EGL-2M |
+25 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Arctic Fox-AF1 |
+30 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Garm-GRM-01A |
+35 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Initiate-INI-02 |
+40 |
+Inner Sphere |
+2 |
+3060 |
+2 |
+Sentry-SNT-04 |
+40 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Beowulf-BEO-12 |
+45 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Bishamon-BSN-3K |
+45 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Cobra-CBR-02 |
+45 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Blitzkrieg-BTZ-3F |
+50 |
+Inner Sphere |
+2 |
+3060 |
+3 |
+Enforcer III-ENF-6M |
+50 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Buccaneer-BCN-3R |
+55 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Marshal-MHL-X1 |
+55 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Men Shen-MS1-O |
+55 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Helios-HEL-3D |
+60 |
+Inner Sphere |
+2 |
+3060 |
+2 |
+Ti Ts'ang-TSG-9H |
+60 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Yeoman-YMN-6Y |
+60 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+JagerMech III-JM6-D3 |
+65 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Jinggau-JN-G8A |
+65 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Barghest-BGS-1T |
+70 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Shugenja-SJA-7D |
+75 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Toyama-TYM-1A |
+75 |
+Inner Sphere |
+2 |
+3060 |
+2 |
+Black Watch-BKW-7R |
+85 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Tai-sho-TSH-7S |
+85 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Viking-VKG-2F |
+90 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Yu Huang-Y-H9G |
+90 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Hauptmann-HA1-O |
+95 |
+Inner Sphere |
+2 |
+3060 |
+2 |
+Sirocco-SRC-3C |
+95 |
+Inner Sphere |
+2 |
+3060 |
+1 |
+Vehicle |
+Vehicle Name |
+Tonnage |
+Technology |
+Level |
+TRO |
+Rvw |
+Shamash Reconnaissance Vehicle-[3060] |
+11 |
+Clan |
+2 |
+3060 |
+0 |
+Asshur Artillery Spotter-[3060] |
+20 |
+Clan |
+2 |
+3060 |
+0 |
+Odin Scout Tank-[3060] |
+20 |
+Clan |
+2 |
+3060 |
+0 |
+Donar Assault Helicopter-[3060] |
+21 |
+Clan |
+2 |
+3060 |
+1 |
+Mithras Light Tank-[3060] |
+25 |
+Clan |
+2 |
+3060 |
+1 |
+Anhur Transport-[3060] |
+30 |
+Clan |
+2 |
+3060 |
+0 |
+Indra Infantry Transport-[3060] |
+35 |
+Clan |
+2 |
+3060 |
+0 |
+Svantovit Infantry Fighting Vehicle-[3060] |
+35 |
+Clan |
+2 |
+3060 |
+0 |
+Zorya Light Tank-[3060] |
+35 |
+Clan |
+2 |
+3060 |
+0 |
+Ares Medium Tank-[3060] |
+40 |
+Clan |
+2 |
+3060 |
+0 |
+Epona Pursuit Tank-[3060] |
+50 |
+Clan |
+2 |
+3060 |
+0 |
+Hachiman Fire Support Tank-[3060] |
+50 |
+Clan |
+2 |
+3060 |
+0 |
+Ku Wheeled Assault Tank-[3060] |
+50 |
+Clan |
+2 |
+3060 |
+0 |
+Oro Heavy Tank-[3060] |
+60 |
+Clan |
+2 |
+3060 |
+0 |
+Ishtar Heavy Fire Support Tank-[3060] |
+65 |
+Clan |
+2 |
+3060 |
+0 |
+Athena Combat Vehicle-[3060] |
+75 |
+Clan |
+2 |
+3060 |
+0 |
+Huitzilopochtli Assault Tank-[3060] |
+85 |
+Clan |
+2 |
+3060 |
+1 |
+Mars Assault Vehicle-[3060] |
+100 |
+Clan |
+2 |
+3060 |
+0 |
+Flatbed Truck-[3060] |
+10 |
+Inner Sphere |
+1 |
+3060 |
+0 |
+Mantis Light Attack VTOL-[3060] |
+15 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Heavy Armored Personnel Carrier-Hover |
+20 |
+Inner Sphere |
+2 |
+3060 |
+1 |
+Heavy Armored Personnel Carrier-Tracked |
+20 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Heavy Armored Personnel Carrier-Wheeled |
+20 |
+Inner Sphere |
+2 |
+3060 |
+1 |
+Hawk Moth Gunship-[3060] |
+25 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Chevalier Light Tank-[3060] |
+30 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Pinto Attack VTOL-[3060] |
+30 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Gladius Medium Hovertank-[3060] |
+40 |
+Inner Sphere |
+1 |
+3060 |
+0 |
+Light SRM Carrier-[3060] |
+40 |
+Inner Sphere |
+1 |
+3060 |
+0 |
+Myrmidon Medium Tank-[3060] |
+40 |
+Inner Sphere |
+1 |
+3060 |
+0 |
+BattleMech Recovery Vehicle-[3060] |
+50 |
+Inner Sphere |
+1 |
+3060 |
+0 |
+Heavy BattleMech Recovery Vehicle-[3060] |
+70 |
+Inner Sphere |
+1 |
+3060 |
+0 |
+Heavy LRM Carrier-[3060] |
+80 |
+Inner Sphere |
+1 |
+3060 |
+0 |
+Schiltron-[3060] |
+80 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+Demolisher II Heavy Tank-[3060] |
+100 |
+Inner Sphere |
+2 |
+3060 |
+0 |
+ProtoMech |
+ProtoMech Name |
+Tonnage |
+Technology |
+Level |
+TRO |
+Rvw |
+Harpy-[3060] |
+2 |
+Clan |
+2 |
+3060 |
+0 |
+Siren-[3060] |
+3 |
+Clan |
+2 |
+3060 |
+0 |
+Satyr-[3060] |
+4 |
+Clan |
+2 |
+3060 |
+0 |
+Centaur-[3060] |
+5 |
+Clan |
+2 |
+3060 |
+0 |
+Hydra-[3060] |
+6 |
+Clan |
+2 |
+3060 |
+0 |
+Roc-[3060] |
+7 |
+Clan |
+2 |
+3060 |
+0 |
+Gorgon-[3060] |
+8 |
+Clan |
+2 |
+3060 |
+0 |
+Minotaur-[3060] |
+9 |
+Clan |
+2 |
+3060 |
+0 |
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+C.C. Comet |
+5 |
+9/21/2005 |
+|
+Great transcription. Spectacular. Awesome work. |
+Spectre |
+5 |
+5/6/2005 |
+|
+This is the most helpful armoury I have ever seen |
+Knightmare |
+0 |
+1/15/2005 |
+|
+I promise, I'll never forget where this is ever again... |
+Wolfshadow |
+0 |
+1/2/2005 |
+|
+Another monumental task undertaken. wow! |
+|
+|
+Copyright © 2007 Solaris7 Industries.  All Rights Reserved |
+WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video
+and/or any proprietary material used in connection with the game Classic BattleTech . WizKids, LLC has granted permission to
+Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but
+does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever. |
+http://www.milonic.com

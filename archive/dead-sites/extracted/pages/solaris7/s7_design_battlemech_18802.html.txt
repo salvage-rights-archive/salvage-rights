@@ -1,0 +1,185 @@
+SOURCE: http://www.solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18802
+WAYBACK CAPTURE: 20140113080646
+FILE: pages/solaris7/s7_design_battlemech_18802.html
+TITLE: Sogeki-hei SGH-1I
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18802
+SATURDAY, JANUARY 11, 2014
+71 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18802 ]
+Sogeki-hei SGH-1I
+Level: Custom Level 1 / 2750
+Era [Rules]: Succession Wars [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 60 Tons
+Designer: Einherjar
+Armory: TRO: Infamous (Pirate 'Mechs)
+Sogeki-hei SSW (Solaris Skunk Werks) File
+Sogeki-hei SGH-1I
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3025 |
+Earliest Production Year: |
+2801 |
+Extinct By: |
+Never |
+Chassis: |
+Unknown Standard |
+Power Plant: |
+Unknown 240 Fusion Engine |
+Cruising Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Unknown Standard Armor |
+Armament: |
+1 PPC |
+1 LRM-15 |
+2 Medium Lasers |
+Manufacturer: |
+Unknown |
+Primary Factory: |
+Unknown |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+Overview
+For Cowboy's design challenge.
+A 'lil bit o'Dragon, with a touch of Rhino skin, well...and slower.
+Technology Base: |
+Inner Sphere |
+60.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+4,849,280 C-Bills |
+BV2: |
+1,336 |
+Tech Rating/Era Availability: |
+D/X-E-D |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+6.00 |
+Engine: |
+240 |
+Fusion Engine |
+11.50 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+16 - Single (9 in engine) |
+6.00 |
+Heat Sink Locations: 1 LT, 6 RT |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA |
+Armor: |
+200 points - Standard Armor |
+12.50 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+20 |
+31 |
+Center Torso (rear): |
+|
+8 |
+R/L Torso: |
+14 |
+21 |
+R/L Torso (rear): |
+|
+7 |
+R/L Arm: |
+10 |
+20 |
+R/L Leg: |
+14 |
+28 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+2 Medium Lasers |
+CT |
+6 |
+2 |
+2.00 |
+LRM-15 |
+LT |
+5 |
+3 |
+7.00 |
+PPC |
+RA |
+10 |
+3 |
+7.00 |
+@LRM-15 (16) |
+LT |
+-- |
+2 |
+2.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 13 |
+4 |
+2 |
+3 |
+2 |
+0 |
+3 |
+0 |
+Structure: 5 |
+|
+Special Abilities: SRCH, ES, SEAL, SOA, IF 1 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+1/11/2014
+Ice Hellion
+Or a Dragon but with more Armour, a bigger Missile rack and more endurance.
+The only downside is the decrease in speed but in that era, you can't have it all.
+Design Updated on 1/11/2014 7:15:26 PM
+1/11/2014
+Snowjeepney
+Kinda like a Merlin....only without jump jets

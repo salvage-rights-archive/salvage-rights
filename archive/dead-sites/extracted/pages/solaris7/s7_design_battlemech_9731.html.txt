@@ -1,0 +1,166 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9731
+WAYBACK CAPTURE: 20080421064554
+FILE: pages/solaris7/s7_design_battlemech_9731.html
+TITLE: Fiery Rose GZT-FRR-3D
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9731
+FRIDAY, FEBRUARY 08, 2008
+UPDATE: 2/26/2008
+76 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9731]
+Fiery Rose GZT-FRR-3D |
+Level: |
+Custom
+Level 2
+/ 3060 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+25
+Tons |
+Designer: |
+Fang
+|
+Armory: |
+Ground Zero Salvage and Technology
+|
+|
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER
+24, 3065 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 250 |
+6.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+10 MP |
+Run: |
+15 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Ferro-Fibrous |
+Tons |
+1.5 |
+3.5 |
+Head |
+3 |
+9 |
+Center Torso |
+8 |
+12/4 |
+L/R Torso |
+6 |
+5/2 |
+L/R Arm |
+4 |
+4 |
+L/R Leg |
+6 |
+8 |
+|
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Flamer |
+LT |
+1 |
+1 |
+1 |
+Flamer |
+RT |
+1 |
+1 |
+1 |
+Guardian ECM |
+CT |
+2 |
+1.5 |
+1 |
+Flamer |
+RA |
+1 |
+1 |
+1 |
+Medium Pulse Laser |
+RA |
+1 |
+2 |
+|
+Totals |
+|
+36 |
+7.5 |
+Overview: |
+Many of Ground Zero's clients tend to engage in actions of espionage and subterfuge with sabotage thrown in for good measure. A request was put forth for a mech that could get behind enemy lines and possibly disrupt supply routes and harass storage depots and enemy caches. After months of planning, the Fiery Rose was the result. |
+Capabilities: |
+The Rose is faster than most mechs its size. It is a on the expensive side, but there is a reason for all the advanced tech in its construction. The XL engine allows it to obtain insane speed. The endo steel chassis and ferro armor allow for added weight for weapons and equipment. The Rose carries a Guardian ECM to allow it to slip past enemy lines fairly unnoticed. The original plans called for Stealth armor and an Angel ECM, but these were deemed impractical and the easier to obtain ferro armor and Guardian unit were used instead. Once embedded and unseen, the pilot can then start the job of harrassing and demolition. The Rose sports weapons ideal for this profile in the form of three reactor driven mech flamers with a medium laser and medium pulse laser to help it deal with any mechanized resistance. |
+Configuration / Variants: |
+No variants are planned at this time, though there is talk of removing the Guardian unit and down grading the pulse laser to a standard model. The changes in weight would be used to mount a STREAK SRM 2 module and one ton of Inferno ammunition. |
+Battle History: |
+none as of yet. |
+Deployment: |
+The Fiery Rose is currently deployed with the merc unit Stonkin Mechs Inc as well as with several other mercenary units who have asked they not be identified at this time. Currently, only House Liao and Steiner have expressed significant interest in the design. |
+|
+User Reviews
+Design Updated on 2/26/2008 9:21:51 AM
+Design Updated on 2/18/2008 9:45:52 AM
+2/12/2008
+4   LostInSpace
+A nice little guerilla unit. Nice top-speed keeps it out of trouble. This could easily support a few variants replacing the flamers, but the basic loadout is great for what it's intended for.
+Design Updated on 2/11/2008 7:34:31 AM
+Design Updated on 2/11/2008 4:55:03 AM
+Design Updated on 2/11/2008 4:52:36 AM
+2/11/2008
+Ice Hellion
+Just as a side note, stealth armour was not available in 3055.
+A fine guerilla trooper with no needs for long range weapons (thanks to its speed).
+Probably a bit too costly but for House units, it should be okay.
+Edit:
+The time period is okay now.

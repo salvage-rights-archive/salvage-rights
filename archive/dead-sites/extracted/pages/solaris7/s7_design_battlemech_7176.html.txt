@@ -1,0 +1,99 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7176
+WAYBACK CAPTURE: 20110423100838
+FILE: pages/solaris7/s7_design_battlemech_7176.html
+TITLE: Mindflayer MND-8A LAM
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7176
+FRIDAY, SEPTEMBER 22, 2006
+257 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=7176 ]
+Mindflayer MND-8A LAM
+Level: Custom Level 3 / 3058
+Era [Rules]: Age of War/Star League [Experimental Tech]
+Technology: Clan  LAM
+Tonnage: 50 Tons
+Designer: Nightstalker666
+Armory: odd's an' ends
+MND-8A Mindflayer LAM
+Chassis: NanoGlaz Carbon-matrix Limited
+Power Plant: Chevrolette 250 XL
+Cruising Speed: 53.75
+Maximum Speed: 86
+Jump Jets: Pratt & Whitney F135 LAM-jets
+Jump Capacity: 150 meters
+Armor: StarSlab/9.5 Mk II
+Armament:
+4 LRM 5s
+2 ER Medium Lasers
+Manufacturer: Nightstalker Specialists Limited
+Primary Factory: Sirius V
+Communications System: Tek BattleCom
+Targeting and Tracking System: Tek Tru-Trak with C3 Computer
+Overview:
+Built using only the best componants available, the MND-8A
+Mindflayer was made as a replacement for the venerable Pheonix Hawk
+LAM. Filling it's role as a scout command mech this mech has ample
+arms and armorment for it's size, capable of sending twenty missiles
+downrange every 3.76 second's this mech can make almost any light
+mech pilot wanna shit his pants. although the LRM can provide
+devastating support fir for it's teamates it only has enough for six
+full rloads because this mech was not designed for longterm
+confrontations and because the main porpose for the LRM's is to lay
+FASCAM's before a major battle or as supplement to a get away plan.
+To help the mech fullfill it's role as a scout lance commander,
+it is equipped with the C3 master computer.
+by linking up with up
+to three other C3-copatable mech's the Mindflayer can use closer
+mech's as spotters for it's (effective) LRM-20 or for any other
+mech's weapons that has LOF to increase hit probability to maximum
+potential.
+MND-8A Mindflayer LAM
+Technology Base: - Inner Sphere - Level 2 (Land-Air Mech)
+Equipment        Mass
+Internal Structure: - EndoSteel  2.5
+Engine:        250 XL    6.5
+Walking MP: 5
+Running MP: 8
+Jumping MP: 5
+Heat Sinks:    10(20) - Double     0
+Gyro:      3
+Cockpit:   3
+Armor Factor:  168      10.5
+Internal  Armor
+Structure  Value
+Head    3        9
+Center Torso   16       22
+Center Torso(rear)       9
+R/L Torso      12       16
+R/L Torso(rear)  8
+R/L Arm 8       16
+R/L Leg        12       24
+Weapons and Ammo     Location   Critical  Tonnage
+ER Medium Laser LA  1        1
+LRM 5   LA  1        2
+LRM 5   LA  1        2
+LRM 5 Ammo - Thunder    LA  1        1
+C3 Computer     LT  5        5
+Jump Jet        LL  2      0.5
+Jump Jet        RL  2      0.5
+ER Medium Laser RA  1        1
+LRM 5   RA  1        2
+LRM 5   RA  1        2
+LRM 5 Ammo      RA  1        1
+Jump Jet        CT  1      0.5
+User Reviews
+4/22/2011
+Thunder
+Oh I don't know... maybe for the same reasons I would carry Precision Autocannon Ammo without mounting a precision autocannon...
+In addition, dedicated fire support mechs can not A: move at 15/23 and B: act as a close in spotter. Which is an advantage of putting the C3 master on the front unit. May not be the best of Ideas granted, Those things are expensive to lose, but the master does act as more then just the central node of the network.
+4/23/2011
+dunerat
+The difference though is that standard LRM launchers cannot fire Thunder-LRM ammunition. Dedicated fire-support mechs don't _need_ to move that fast, they stay back and use their own lack of movement as an aid to aiming. Moving at that speed this unit would at best lay down some suppression fire, assuming it can be even that accurate. As for the C3 master, no, actually, it's only purpose is coordinating the data between the mechs in its network. It does not add any other benefits beyond that.
+10/9/2006
+Nightstalker666
+since when are LAM's useful in space, and why would I not change out FASCAM munitions for regular if I were to take this to space. look at the fluff, that is the use of the thunder shots, and it explains the C3 master as well, if U'd read more U'd ask less stupid questions and start asking more reasnable ones.
+10/8/2006
+Ice Hellion
+LRM 20? Where did you see that on this 'Mech? Using a C3 network to provide input for 4 LRM-5 is not really efficient.
+Also I do not think that Thunder ammo are that efficient in space or in aerofighter mode.
+Using a LAM as a spotter for a C3 network, yes but using it as the center of such network seems a rather strange idea.

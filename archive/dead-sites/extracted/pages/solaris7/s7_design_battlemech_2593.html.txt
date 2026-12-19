@@ -1,0 +1,190 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2593
+WAYBACK CAPTURE: 20071013230340
+FILE: pages/solaris7/s7_design_battlemech_2593.html
+TITLE: Shocker SHK-3R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2593
+SATURDAY, APRIL 17, 2004
+UPDATE: 1/4/2005
+144 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2593]
+|
+Shocker SHK-3R |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+80 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Liao |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MARCH 3, 3066 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Compact (Small) |
+2T |
+Engine: |
+XXL 400 |
+17.5T |
+Gyro: |
+Standard |
+4T |
+Walk: |
+5 [6] MP |
+Run: |
+8 [9] MP |
+Jump: |
+7 MP |
+Standard Heat Sinks: |
+10  |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+8 |
+14.5 |
+Head |
+3 |
+9 |
+Center Torso |
+25 |
+33/10 |
+L/R Torso |
+17 |
+25/9 |
+L/R Arm |
+13 |
+26 |
+L/R Leg |
+17 |
+30 |
+|
+Standard |
+Battle Value: |
+1259 |
+|
+C-Bill Cost: |
+48,061,467 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Medium Pulse Laser |
+RT |
+2 |
+4 |
+2 |
+Medium Pulse Laser |
+LT |
+2 |
+4 |
+1 |
+Hatchet |
+RA |
+6 |
+6 |
+1 |
+Hatchet |
+LA |
+6 |
+6 |
+2 |
+Improved Jump Jets |
+RT |
+4 |
+4 |
+2 |
+Improved Jump Jets |
+LT |
+4 |
+4 |
+1 |
+Improved Jump Jets |
+CT |
+2 |
+2 |
+1 |
+Improved Jump Jets |
+RL |
+2 |
+2 |
+1 |
+Improved Jump Jets |
+LL |
+2 |
+2 |
+2 |
+Triple-Strength Myomer |
+RA |
+2 |
+0 |
+2 |
+Triple-Strength Myomer |
+LA |
+2 |
+0 |
+2 |
+Triple-Strength Myomer |
+H |
+2 |
+0 |
+|
+Totals |
+|
+36 |
+34 |
+|
+Overview: |
+Seen here with the late Robert "Hacksaw" McGee, the Shocker was developed in a joint Taurian/Liao venture to replace their ill-loved Chargers. This "Fast-n-Nimble" ASSAULT 'Mech has been built off of a modified Marauder chasis, and is seeing limited production on the Taurian planet of Pinard. |
+Capabilities: |
+A close-quarters fighter, this 'Mech runs hot, and prefers to stay that way, using its Jump Jets as its primary form of movement. The Shocker prefers to get into the middle of a heavy lance and just start swinging. The Diverse Optics Type 27P Lasers serve it well in close-quarters, while the paired hatchets, supplied by the Liao factory on Capella, make sure that this 'Mech will keep "swinging", even after sustaining damage that would send most mecha to the repair-bays. |
+Configuration / Variants: |
+With the compact nature of the design, it is unlikely that modifications will be easily made to this 'Mech. |
+Battle History: |
+Having been tested on Solaris, "Hacksaw" McGee rose, nearly, into the top-ten before he died at the hands of an opposing Axeman. Up to that point, it served well, as a brawler, especially when it was out-numbered by mecha who would normally be able to out-maneuver a 'Mech as massive as this. The Capellan models have not seen enough significant service, on the open field of combat, to tell weather the 'Mech's performance is worth the extra cost of the advanced components. |
+Deployment: |
+The Capellan owned Shockers have been deployed across the Davian front. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Warhawk |
+0 |
+4/17/2004 |
+|
+The speed is kind of nice, but you're only set-up for short ranged combat. Its almost pointless to put that much cost into a 'Mech that is only effective at close ranges. A medium 'Mech would be much more effective and you could build at least a lance of heavies for the cost of this single 'Mech.
+The only redeeming factor of this 'Mech is that its not the typical super-Munch design with lots of Clan tech and no explanation about it at all. |
+Lonely Coyote |
+0 |
+4/17/2004 |
+4/18/2004 |
+1) Yes, I realize that you cannot attack with both "Hatchets" in the same round, but... does it really need to? Call it "Insurance" against a freak critical blowing off an arm, and leaving this 'Mech a big fuzzy target. . . 2) Yes, a lance of heavies, or two lances of militia (possibly a full company). I have designed in the range weakness, along with the dual-hatchet "waste" in weight, and critical usage, on purpose. With a decent pilot, this would be fairly effective against slower IS designs, but Clan mecha would deffinately be able to rip this appart (especially the lighter/faster models). -There is still the question of weather it can take out its own cost in mecha before it goes down.- |
+|

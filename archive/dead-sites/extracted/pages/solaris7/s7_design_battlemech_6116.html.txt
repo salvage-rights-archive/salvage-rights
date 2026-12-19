@@ -1,0 +1,131 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6116
+WAYBACK CAPTURE: 20071011131558
+FILE: pages/solaris7/s7_design_battlemech_6116.html
+TITLE: Iron Raven prototype
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #6116
+MONDAY, MAY 08, 2006
+255 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6116]
+|
+Iron Raven prototype |
+Level: |
+Custom Level 3 / 3058 |
+Technology: |
+Mixed Biped |
+Tonnage: |
+80 Tons |
+Designer: |
+Ironraven |
+Armory: |
+Miscellanious UnJunk |
+|
+Faction Availability |
+All Factions |
+Tags |
+create you a mech |
+Munchkin |
+|
+BATTLEROM IMAGE JANUARY 30, 3058 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Iron Raven
+Mass: 80 tons
+Chassis: Standard
+Power Plant: 320 Clan XL
+Cruising Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Standard
+Armament:
+Clan ER Large Laser
+Clan LB-20X Autocannon (15 rounds)
+2 Inner Sphere Medium Lasers
+Inner Sphere SRM-4 (47 salvos; mixed, usually 25 general purpose, 12 each anti-personnel and smoke)
+Clan ECM Suite
+Clan Active Probe
+Inner Sphere Improved C 3 Computer
+Clan Targetting Computer
+Clan TAG
+custom computer equipment package
+Manufacturer(s):
+None
+Designed by RavenWolf Engineering
+Communications System: modified Ranger LAF
+Targeting & Tracking System: Custom
+Overview:
+The Iron Raven is not yet a mech; it probably never will be. It is, instead, a simulator exercise. Using a mix of Inner Sphere and mostly Clan technology, it is a proposed electronic and psychological warfare mech. Built around an 80 ton frame of standard construction, and sheathed in 14 tons of conventional plate, it is much heavier than most EW mechs. It is also much, much more heavily armed.
+The main weapon is a large laser of Clan design, selected as the best compromise of range and damage out of all energy weapons contemplated. This is backed up by a wide assortment of secondary weapons. The most obvious of these is the LB 20-X autocannon. Rarely considered a "secondary" weapon, in this case it is; mounted under and co-axially the large laser, it is dubbed a "universal lockpick". The cluster munitions are carried for thier excellent anti-infantry effects, but the real "keys" are slugs which can punch through most fortifications with ease with thier heavy cases, shattering even the strongest locking mechanisms in a matter of seconds. The arm mounted Inner Sphere medium lasers were selected over the other, similiar weapons as they provide what RavenWolf engineers feel is the best balance of range, heat and damage. The Inner Sphere short range missile rack was selected for one, simple reason- versatility. The Clan's launchers are lighter, but the Inner Sphere has developed a much wider range of munitions for various missile types. In a typical scenario, the main ammunition bay would be loaded with 100 dual purpose missiles, while the two secondary bays would by loaded with 48 missiles each of smoke and anti-personnel shells. Other missions could see the secondary bays being loaded with inferno, NARC, tandem-charge and special purpose cannister rounds. With all of this firepower available, one would think that the mech would be part of a line assault unit, but there it would be underutilized.
+The electronics suite is where this machine shines. For defense, it carries Clan-designed ECM and active sensing suites. A Clan-type target designation pod is snugged between the two medium lasers, allowing the pilot of this mech to summon fire from on high in the form of artillery and air strikes. An advanced targetting computer is tied to the weapons systems, greatly improving the hit probability of the energy weapons. It also carries a battefield data sharing system built on a distributed system, allowing it to share data with other mechs, ranging from sensor feeds to communications. Along with standard tactical communications, the Iron Raven also carries surface-to-space communications package, allowing the data of this mech and it's unitmates to be shared with orbital commanders, and to integrate tactical and operational observation satellite data with thier own sensor feeds. These are all linked together to a custom computer system. While capable of a wide array of functions, the main purpose of this computer package is to intercept, record and decrypt enemy communications, and modify those communications. Using the active probe's "in cockpit simulator" mode, along with the various sensor feeds and the computer generated data, it is able to send erronous information to the enemy units at all levels. It can also create "news broadcasts" for disinformation purposes, which are broadcast on civilian frequencies after the normal transmitter is destroyed or captured.
+A special purpose mech harkening back to the old days of the Star League, this mech posses only average manuverability. Best attached to a regimental or brigade headquarters, it is able to provide a commander with resources normally only available in a fixed location. However, the pilot of the Iron Raven must be more than just a mech warrior. He must intimately familiar with scores of computer programs and communications protocals, programming, and a half dozen other skills. As a result, this mech will probably never be built, as there will never be a way to predict when a person will exist who can use this mech to it's fullest.
+Type: RW-359d Iron Raven
+Technology Base: MexedTech Level 3
+Tonnage: 80
+| | | | | |
+Equipment | | Mass |
+Internal Structure: | | | | 8.0 |
+Engine: | 320XL (C) | | | 11.5 |
+| Walking MP: | 4 |
+| Running MP: | 6 |
+| Jumping MP: | 0 |
+Heat Sinks: | 18 (28) (C) | | | 4.0 |
+Gyro: | | | | 4.0 |
+Cockpit: | | | | 3.0 |
+Armor Factor: | 224 | | | 14.0 |
+| | Internal | Armor |
+| | Structure | Value |
+| Head: | 3 | 9 |
+| Center Torso: | 25 | 33 |
+| Center Torso (Rear): | | 16 |
+| R/L Torso: | 17 | 22 |
+| R/L Torso (Rear): | | 12 |
+| R/L Arm: | 13 | 26 |
+| R/L Leg: | 17 | 23 |
+Weapons and Ammo | | Location | Critical | Heat | Mass |
+(C) ER Large Laser | | LA | 1 | 12 | 4.0 |
+(C) LB 20-X AC | | LA | 9 | 6 | 12.0 |
+@LC 20-X (15)
+typically 10 Cluster, 5 Slug | | LT | 3 | 0 | 3.0 |
+(IS) Medium Laser | | RA | 1 | 3 | 1.0 |
+(IS) Medium Laser | | RA | 1 | 3 | 1.0 |
+(C) Target Acquisition Gear | | RA | 1 | 0 | 1.0 |
+(IS) SRM-4 | | RT | 1 | 3 | 2.0 |
+@SRM-4 (25) Standard | | LT | 1 | 0 | 1.0 |
+@SRM-4 (12) Anti-Personnel | | LT | 1 | 0 | 0.5 |
+@SRM-4 (12) Smoke | | LT | 1 | 0 | 0.5 |
+(C) Active Probe | | RT | 1 | 0 | 1.0 |
+(C) ECM Suite | | RT | 1 | 0 | 1.0 |
+(C) Targetting Computer | | RT | 4 | 0 | 4.0 |
+(IS) C3i Computer | | CT | 2 | 0 | 2.5 |
+Communications and Computer Equipment | | H | 1 | 0 | 1.0 |
+(C) Dbl Heat Sink | | LL | 2 | 0 | 1.0 |
+(C) Dbl Heat Sink | | RL | 2 | 0 | 1.0 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+5/14/2006 |
+|
+Interesting approach. I guess it means you are big, slow and always eager to play with big guns :P
+To be honnest, I really laughed at the LB 20-X being used as a secondary weapon.
+Nice job. |
+Gauntlet |
+5 |
+5/9/2006 |
+|
+Big, slow, lots of techie toys and a smattering of BFGs! What's not to like. I don't think you forgot to add any of the coolest toys on the block, so, great job there. Even though I'm not an LB-X cannon fan, it has a good deal of firepower, so it's hard to argue with! Bottom line, you managed to squeeze in all the best electronics onto this sucker, and keep some punch, so BRAVO! |
+Warhawk |
+0 |
+5/8/2006 |
+|
+This is an interesting design, nothing too wrong with being a Munchkin. The firepower is interesting, though I do wonder about the C3i system, but it is explained away in your fluff.
+|
+|

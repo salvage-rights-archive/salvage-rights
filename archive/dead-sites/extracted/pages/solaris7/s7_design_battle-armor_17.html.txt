@@ -1,0 +1,166 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=17
+WAYBACK CAPTURE: 20071012185027
+FILE: pages/solaris7/s7_design_battle-armor_17.html
+TITLE: Juggernaught Assault Battle Armor Lyran
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #17
+TUESDAY, MAY 04, 2004
+1432 DOWNLOADS
+Juggernaught Assault Battle Armor Lyran |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Assault Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE MAY 11, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+Type/Model: |
+Juggernaught Battle Armor Lyran |
+Tech: |
+Inner Sphere / 3064 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Assault Battle Armor (1,501 - 2,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+10.8 km/h |
+Armor Type: |
+Standard |
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+The Lyran designed Juggernaught takes a page from the Combine Kanazuchi, and is the second Battle Armor designed to make use of the Alliance's new Goliath Gauss Rifle.   The Juggernaught is different the Kanazuchi Assault suit, in that it is actually worn rather than piloted.   The Juggernaught is truly a Lyran design, being slow, armored, and heavily armed.
+Capabilities:
+The Juggernaught is one of the largest Battle Armor suits found in both Inner Sphere and Clan Space, rivaled only by the Draconis Combine's Kanazuchi assault suit.   Having limited experience in designing humanoid assault suits, the Lyran engineers assigned to the project "requisitioned" some of the Combine's Kanazuchi suits for study and evaluation.   The cockpit of the Kanazuchi was small and cramped to begin with, even for the small stature of most Combine operators.   This required the Lyrans to devise a new method of operation, with the obvious being worn like a light or medium suit.   This required altering the chassis and motive system.   As the immense weight of the Juggernaught made mobility limited, engineers had to reinforce the legs with extra myomer, giving thick, armored legs.   Despite the advances made, the Juggernaught had the same speed as the Kanazuchi, which wasn't any faster than an unarmored infantryman.   Each arm ends in a massive four-taloned vibro-claw, with a 36cm blade ejecting from the palm.   Mounted on each arm is the new Goliath Gauss Rifle, each with a twenty round magazine.   As the recoil from the Goliath proved to be too much for medium suits such as the Kampfer, the arms with reinforced with extra myomer and hydraulics, allowing for a stable firing platform.   For close in protection against infantry, a pair of Gunther MP-20 Submachineguns were mounted on the torso in tiny ball turrets.   Ingress/Egress is provided through a hatch on the back torso, and can be worn over a standard jumpsuit of fatigues.   For arm protection, the Juggernaught carries an impressive 800 kg of plating, allowing it to stop a gauss slug and still keep moving.
+Deployment
+Due to the slow nature of the Juggernaught, ideal deployment would be defensive operations, or as a support unit for regular infantry.   By the time of the Civil War, only a few Juggernaughts had been produced.
+Type/Model: |
+Juggernaught Battle Armor Lyran |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Assault Class Humanoid |
+0 |
+550 |
+Motive System: |
+Ground Movement (1 MP) |
+0 |
+0 |
+Armor Type: |
+16 Points Standard |
+0 |
+800 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Heavy Battle Vibro-Claw |
+0 |
+60 |
+Right Arm: |
+Heavy Battle Vibro-Claw |
+0 |
+60 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Goliath Gauss Rifle* |
+RA |
+20 |
+4 |
+260 |
+|
+Goliath Gauss Rifle* |
+LA |
+20 |
+4 |
+260 |
+|
+Anti-Personnel Weapon Mount |
+Body |
+|
+5 |
+260 |
+|
+Sub-Machine Gun, Gunther MP-20 |
+Body |
+120 |
+0 |
+0 |
+|
+Anti-Personnel Weapon Mount |
+Body |
+|
+5 |
+0 |
+|
+Sub-Machine Gun, Gunther MP-20 |
+Body |
+120 |
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+10 |
+2,000 |
+|
+Slots & Mass Left: |
+|
+|
+4 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+657,292 C-Bills |
+Battle Value: |
+44 (176 for 4) |
+Cost per BV: |
+14,938 |
+Weapon Value: |
+35 (Ratio=.80) |
+BattleForce2: |
+Class: IB,   MP: 1,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 2/-/-,   Overheat: 0 |
+|
+Point Value: 2,   Specials: car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 10/10/9/9,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 3+2D6,   Target Size Modifier: -2 |
+|
+Movement Speed: Half Normal |
+|
+Movement Speed: Half Normal |
+|
+Attribute Modifiers:   STR: +5,   DEX: -3,   RFL: -4 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+|

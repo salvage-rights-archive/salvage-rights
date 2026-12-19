@@ -1,0 +1,71 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2067
+WAYBACK CAPTURE: 20010531235311
+FILE: pages/solaris7/s7_old_weapons_2067.html
+TITLE: Plasma Ejector
+
+|
+Custom Weaponry |
+Plasma Ejector |
+BattleMech |
+|
+A modified variant of the awesome Gauss Rifle. Instead of just accelerating the mass to supersonic velocity, the mass is also superheated into Plasma before being ejected.
+|
+|
+Notes:  Uses Gauss rifle slugs
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+3 |
+5 |
+10 |
+15 |
+|
+|
+Weight: |
+20 tons |
+|
+Damage: |
+25 |
+Heat: |
+30 |
+|
+Criticals: |
+8 |
+Ammo: |
+8 |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+Doc
+11/20/2000 1:06:23 PM |
+Rating 2
+|
+|
+Give more fluff on how the slug goes from solid to plasma,
+and how this increases damage. |
+|
+|
+|
+Overall Rating
+2   |

@@ -1,0 +1,517 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2603
+WAYBACK CAPTURE: 20050507065903
+FILE: pages/solaris7/s7_design_battlemech_2603.html
+TITLE: Huskey II MOM-4T-
+
+Huskey II - MOM-4T- : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2603
+THURSDAY, AUGUST 05, 2004
+UPDATE: 1/4/2005
+63 DOWNLOADS
+Huskey II MOM-4T- |
+Level: |
+Custom Level 2 / 3058 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+40 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+AHML-K9 Design Innovations |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE DECEMBER 28, 3056 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 200 |
+8.5T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+8 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Ferro-Fibrous |
+Tons |
+2 |
+7.5 |
+Head |
+3 |
+9 |
+Center Torso |
+12 |
+16/7 |
+L/R Torso |
+10 |
+12/7 |
+L/R Arm |
+6 |
+12 |
+L/R Leg |
+10 |
+20 |
+|
+Base Frame |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+|
+Totals |
+|
+34 |
+0 |
+MOM-4T-1 |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+1 |
+Large Laser |
+RA |
+2 |
+5 |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+1 |
+SRM-4 |
+RT |
+1 |
+2 |
+1 |
+Ammo (SRM-4) 25 |
+RT |
+1 |
+1 |
+1 |
+SRM-4 |
+LT |
+1 |
+2 |
+1 |
+Guardian ECM |
+LT |
+2 |
+1.5 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+51 |
+17 |
+MOM-4T-2 |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+1 |
+LRM-5 |
+RT |
+1 |
+2 |
+1 |
+Ammo (LRM-5) 24 |
+RT |
+1 |
+1 |
+1 |
+LRM-5 |
+LT |
+1 |
+2 |
+1 |
+Guardian ECM |
+LT |
+2 |
+1.5 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+51 |
+17 |
+MOM-4T-3 |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+2 |
+Medium Laser |
+RA |
+2 |
+2 |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+1 |
+ER Large Laser |
+RT |
+2 |
+5 |
+1 |
+ER Large Laser |
+LT |
+2 |
+5 |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+|
+Totals |
+|
+51 |
+17 |
+MOM-4T-4 |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+2 |
+Medium Laser |
+RA |
+2 |
+2 |
+2 |
+Medium Laser |
+LA |
+2 |
+2 |
+1 |
+Streak SRM-4 |
+RT |
+1 |
+3 |
+1 |
+Ammo (Streak SRM-4) 25 |
+RT |
+1 |
+1 |
+1 |
+Streak SRM-4 |
+LT |
+1 |
+3 |
+1 |
+Beagle Active Probe |
+RT |
+2 |
+1.5 |
+1 |
+Guardian ECM |
+LT |
+2 |
+1.5 |
+3 |
+Jump Jets |
+RT |
+3 |
+1.5 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+51 |
+17 |
+MOM-4T-5 |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+1 |
+Large Pulse Laser |
+RA |
+2 |
+7 |
+1 |
+Medium Pulse Laser |
+LA |
+1 |
+2 |
+1 |
+Flamer |
+LA |
+1 |
+1 |
+1 |
+SRM-2 |
+RT |
+1 |
+1 |
+1 |
+Ammo (SRM-2) 50 |
+RT |
+1 |
+1 |
+1 |
+SRM-2 |
+LT |
+1 |
+1 |
+1 |
+Machine Gun |
+RT |
+1 |
+0.5 |
+1 |
+Ammo (Machine Gun) 100 |
+RT |
+1 |
+0.5 |
+1 |
+Machine Gun |
+LT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+49 |
+17 |
+|
+Overview: |
+In an attempt to increase the popularity of her "Huskey" design in the face of a plethora of shiney new 'Mechs being fielded by all of the Houses, User H.G. dove into the realm of Omni-Technology.
+To gain rights to the reletively new technology (in the commercial sector) Heather invited Thomas Marik, himself, to tour her refurbished facility. He was impressed with the progress such a small company had made, and after an informal interview with her AHML-K9 design team (and requisite background checks) he sent a representative from Kali Yama Weapons Industries Incorporated on Kalidasa to form a joint venture to produce the first Marik-constructed OmniMech.
+With the help of Senior Engineer Greg Whitfield, from KYWII, Heather found the conversion of her Huskey design much easier than she had anticipated. The most difficult task, in the entire endevour, was retooling her meager factory for the production of an Omni-Grade chasis. |
+Capabilities: |
+A capable design, to begin with, the "Huskey II" allows for a much more varied role within the units it is deployed. |
+Configuration / Variants: |
+The first two designs (MOM-4T-1 and MOM-4T-2) are direct replicas of the existing "Huskey" design. The MOM-4T-1 is a general purpose design, most at home in confined terrain, while the MOM-4T-2 is a light support 'Mech.
+The third design finds its home in Assault Lances, featuring Paired Hellion-X III Extended Range Large Lasers over dual paired Magna Mk II Medium Lasers in the arms. While this version lacks the Jump Jets of other variants, the increase in firepower available to the pilot is substantial.
+The fourth design brings out the true brawler in the "Huskey" with paired Magna Mk II Medium Lasers in each arm, paired Guided Technologies 2nd Generation Streak Four Launchers (The rights to produce, purchased from the Draconis Combine... for a cut of the profits, and first dibs on purchasing of the new design for the first three years.) and a full electronics suit consisting of the proven Garret/Guardian Interface Model 2B ECM Suite, complimented with the Irian Beagle Active Probe. A full Jump Capasity rounds out this design.
+The final design is more of an infantry support 'Mech, sporting a Diverse Optics Type 20 Large Pulse Laser in the Right Arm, and a single Diverse Optics Medium Pulse Laser and Olympian Flamer in an over/under on the opposite arm. These are complimented by paired 20 mm Gatling Guns for anti-infantry, and paired Irian Weapons Works Class 2 Missile Launchers loaded exclusively with Inferno Ammunition. The standard jump capasity allows this version to opperate in the same tight confines that infantry are used to.
+(This final varient is known as the "Hot Dog".) |
+Battle History: |
+The Draconis Combine was moderately impressed with the efficiency of the "Husky II" design, and has distributed a full company of the "Husky II" design throughout its garrison forces along the Ghost Bear Front for further testing and user reviews.
+The Marik Military is also running the "Husky II" design through its paces. Further sales on the home front, to local Millitias and Mercenaries will hinge on the reviews of these two great Houses. |
+Deployment: |
+Portions of the first run has been swallowed up by the Draconis Combine, for further testing against their more expensive, and capable Omni-Designs. The Marik government is currently fielding the remainder of the first production run. Further runs are now being allowed to be purchased by local governments and mercenaries.
+Needless to say, this has been a profitable venture for User H.G. who, not so long ago, struggled to bring her "Phantom" design into the public light. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+8/5/2004 |
+|
+An interesting Militia Omnimech with rather specialised variants (like it should be).
+I am sure that lots of local militia will be dying to get their hands on this solid and nicely done (even if rather classical in its approach) 'Mech. |
+|

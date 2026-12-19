@@ -1,0 +1,143 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=BattleArmor&ID=406
+WAYBACK CAPTURE: 20130202091142
+FILE: pages/solaris7/s7_design_battle-armor_406.html
+TITLE: Zippy z3
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #406
+THURSDAY, JANUARY 24, 2013
+55 DOWNLOADS
+[ http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=406 ]
+Zippy z3
+Level: Custom Level 2 / 3075
+Technology: Inner Sphere Medium Quad
+Designer: Apo
+Armory: Apex LTD
+Zippy HMB (Heavy Metal BA) File
+The original zippy was built to be fast and have a potent short range arsenal. It carried 4 machine guns designed to decimate conventional infantry, and battle suits alike. However its short comings were long range ability and not having enough armor to withstand clan medium lasers.
+First, and extra point or armor was added to the design. This called for sacrifices to be made, but reducing speed was not going to be one of them. Thus the design swaps two of it's four machine guns for a David light riffle and a Firedrake Needler. This lowers the maximum short range damage capabilities somewhat, however it gives the unit an option to fight at long range using its manuverablity and its light riffle.
+Type/Model: |
+Zippy z3 |
+Tech: |
+Inner Sphere / 3067 |
+Chassis Type: |
+Quad |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Standard design / CBT Rules |
+Ground Speed: |
+54.0 km/h |
+Armor Type: |
+Standard |
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Type/Model: |
+Zippy z3 |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Quad |
+0 |
+175 |
+Motive System: |
+Ground Movement (5 MP) |
+0 |
+120 |
+Armor Type: |
+7 Points Standard |
+0 |
+350 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+None |
+0 |
+0 |
+Right Arm: |
+None |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Machine Gun |
+Body |
+50 |
+1 |
+100 |
+|
+Machine Gun |
+Body |
+50 |
+1 |
+100 |
+|
+David Lt Gauss Rifle |
+Body |
+20 |
+1 |
+100 |
+|
+Firedrake Support Needler |
+Body |
+30 |
+1 |
+50 |
+|
+Searchlight |
+Body |
+|
+1 |
+5 |
+|
+TOTALS: |
+|
+|
+5 |
+1,000 |
+|
+Slots & Mass Left: |
+|
+|
+2 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+431,850 C-Bills, Including Trooper Training Costs of 150,000 C-bills |
+Battle Value: |
+38 (152 for 4) |
+Cost per BV: |
+7,417 (without Trooper Training costs) |
+Weapon Value: |
+19 (Ratio=.50) |
+Mechanized: |
+Cannot travel on any 'Mechs or Vehicles |
+Attacks: |
+Can not perform Swarm or Leg attacks |
+BattleForce2: |
+Class: IB,   MP: 5,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 2/-/-,   Overheat: 0 |
+|
+Point Value: 2,   Specials: car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/7/6/6,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 1,   Target Size Modifier: 0 |
+|
+Movement Speed: 60 m/turn |
+|
+Movement Speed: 60 m/turn |
+|
+Attribute Modifiers:   STR: +2,   DEX: -4,   RFL: 0 |
+|
+Equipment Rating: E/E/E |

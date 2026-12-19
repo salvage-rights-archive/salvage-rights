@@ -1,0 +1,176 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=208
+WAYBACK CAPTURE: 20061217121251
+FILE: pages/solaris7/s7_design_battle-armor_208.html
+TITLE: Sentinel SNT-1
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #208
+THURSDAY, SEPTEMBER 29, 2005
+UPDATE: 9/30/2005
+501 DOWNLOADS
+Sentinel SNT-1 |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Mixed PA(L) Humanoid |
+Designer: |
+Iron Wolf |
+Armory: |
+Hyperion Armour Works |
+|
+Faction Availability |
+|
+Magistracy of Canopus |
+Periphery |
+|
+BATTLEROM IMAGE OCTOBER 22, 3045 |
+** FOR ISF USE ONLY ** |
+|
+|
+SentinalSNT-1
+BATTLE ARMOUR FACTORY CONSTRUCTION REPORT
+Battle Armour Name: |
+Sentinel SNT-1 |
+Tech Base: |
+Clan |
+Chassis Design: |
+Humanoid |
+Chassis Weight: |
+PA(L) : Chassis Weight 0 - 400kg |
+Chassis Movement: |
+Ground Movement: |
+10.8 km/h |
+V.T.O.L Speed: |
+64.8 km/h |
+|
+|
+Power Plant: |
+PlasFire |
+V.T.O.L Engine: |
+|
+Armour Type: |
+PlasSlab Light Standard |
+Armament:
+1 x RoboLauncher Gyrojet
+Manufacturer:    Hyperion Armour Works
+Location:    Stewart
+Communications System:    CommandMatrix Uplink
+Targetting and Tracking System:    RoboTrac 3
+OVERVIEW:
+The Sentinel is not a clan invention, but instead the product of a war
+on the planet Zion. Specially commissioned, it is fat and powerful, and
+capable of VTOL flight. This is the story of the SNT-Sentinel, one of
+the smallest anti-personnel killing machines ever devised.
+CAPABILITITES:
+The Sentinel is not battle armour, but instead a computer controlled
+robot that looks more like an octopus than actual battle armour.
+Designed specifically to counter the human's APUs (see also: APU
+TRO, the history of Hyperion Armour Works) it is designed with cutting
+claws in order to cut them up into small pieces. For anti-armour, it is
+armed with a gyrojet. A strategy used by the robots is to cut up the
+humans in their under protected APU cockpits, and while they are on
+the ground. A note should be made that a sentinel should not get
+within sixty meters of an ECM source, as this will cut off the link to the
+central AI and cause instant shut down.
+The sentinels preformed admirably, killing off almost all the humans
+before a cease-fire was called.
+SPECIAL RLUES:
+If a Sentinel comes with in one hex of an ECM source, it is immobilized
+for as long as the ECM is active or as long as it is in the ECM's range
+A sentinel can attack a mech with it's claws. To do so, treat the attack as a normal meele attack, execpt for the fact it can use both claws at once and that all claw attacks do one damage to the head ONLY, no matter what you roll.
+DEPLOYMENT:
+The sentinel is only available to the AI-controlled machines on Zion. At
+their highest count, there was over 950,000 Sentinels in service
+VARIANTS:
+The only existing variant is a robot equipped with an advanced sensor
+package.
+NOTABLE WARRIORS:
+Since the Sentinels are AI-controlled, there are no notable warriors
+-- DETAILED REPORT --
+Type/Model: |
+Sentinal SNT-1 |
+Chassis Details: |
+|
+Slots |
+Mass |
+Chassis Class: |
+PA(L) Humanoid |
+0 |
+130 |
+Motive Systems: |
+Ground Movement: |
+1 MP |
+0 |
+0 |
+V.T.O.L Speed: |
+64.8 km/h MP |
+0 |
+30 |
+Armor Type: |
+2 points Standard |
+0 |
+50 |
+Chassis Manipulators: |
+Left Arm: |
+Battle Claw |
+0 |
+15 |
+Right Arm: |
+Battle Claw |
+0 |
+15 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass |
+Cutting Torch |
+Body |
+N/A |
+1 |
+5 |
+Gyrojet |
+Body |
+10 |
+1 |
+5 |
+|
+|
+|
+|
+|
+|
+|
+|
+Chassis Totals: |
+2 |
+400 |
+Slots and Mass Left: |
+4 |
+0 |
+|
+|
+|
+Battle Armour BV: 7 (Squad of 5 BV: 35) |
+|
+|
+Battle Armour Cost: 431,850 C-Bills (631,850 With Trooper) |
+|
+|
+Battle Armour Mechanised: Omni-Mechs |
+|
+|
+Battle Armour Attacks: Swarm and Leg Attacks |
+|
+|
+|
+|
+|
+Battle Armour Factory ver 2.0.0.8 |
+|
+|
+Battletech(R) is a trademark of WizKids, LLC. |
+|
+|
+|
+|
+|

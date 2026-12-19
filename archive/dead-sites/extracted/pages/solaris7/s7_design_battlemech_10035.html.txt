@@ -1,0 +1,266 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10035
+WAYBACK CAPTURE: 20080531172144
+FILE: pages/solaris7/s7_design_battlemech_10035.html
+TITLE: Flag 1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10035
+WEDNESDAY, MAY 28, 2008
+UPDATE: 5/28/2008
+47 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10035]
+Flag 1 |
+Level: |
+Custom
+Level 3
+/ 3067 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+55
+Tons |
+Designer: |
+Tigershark
+|
+Armory: |
+American Arms Incorparated
+|
+|
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE DECEMBER
+29, 3067 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Flag |
+Tech: |
+Inner Sphere / 3067 |
+Config: |
+Land Air BattleMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+55 tons |
+Chassis: |
+Standard |
+Power Plant: |
+275 GM Light Light Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+5 Swingline X-1200 Standard Jump Jets |
+Jump Capacity: |
+150 meters [450 meters in AirMech mode] |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 ER Large Laser
+2 ER Medium Lasers
+1 Small Pulse Laser
+Manufacturer:    American Arms Incorperated
+Location:    Terra
+Communications System:    Army Comm. Class 5
+Targeting & Tracking System: BlazeFire Sightlock
+Overview:
+THis is Our greatest leap the LAM type mech. We solved one of the LAM's greatist problems the vulnerability of the conversion mechanisms which we are happy to say are all internal and not visable from the outside, but a sereis of access panels alow for ease of matinence on such systems. Though exspensive the caoability of such a machine far out weighs the cost.
+Capabilities:
+The mech is very streamlined and futureistic its main weapon is the   ER large Laser and is supplemented by the sword carried on the left wrist of the mechand is retractable. A modest speed alowing for closing in on an oppent and jump jets add to the mechs already impresive manuverability. When other weapons are needed 2 ER medium lasers and a small pulse laser   complete the impresive aresnal. The flag is powerd by a light fusion engine and is protected by 10 tons of ferro-fibrous armor. The Flag is a rapid response unit able to hold the line until renforcements can arrive. Its capable of aircombat in both fighter and mech modes.
+Variants:
+A ER large laser and autocannon version are in developement
+Type/Model: |
+Flag |
+Mass: |
+55 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+91 pts Standard |
+0 |
+5.50 |
+Engine: |
+275 Light |
+10 |
+12.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+5 [15] |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+3 |
+2.00 |
+(Heat Sink Loc: 1 RA) |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+185 pts Ferro-Fibrous |
+14 |
+10.50 |
+(Armor Crit Loc: 3 LA, 3 RA, 3 LT, 2 RT, 1 CT, 1 LL, 1 RL) |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+18 |
+27 |
+|
+Center Torso (Rear): |
+|
+9 |
+|
+L/R Side Torso: |
+13 |
+20/20 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+9 |
+18/18 |
+|
+L/R Leg: |
+13 |
+26/26 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Large Laser |
+RA |
+12 |
+|
+2 |
+5.00 |
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+1 Small Pulse Laser |
+HD |
+2 |
+|
+1 |
+1.00 |
+1 Sword: |
+LA |
+|
+|
+4 |
+3.00 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+2.50 |
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT, 1 LL, 1 RL) |
+LAM Conversion Equipment: |
+|
+|
+|
+0 |
+5.50 |
+TOTALS: |
+|
+24 |
+|
+66 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+12 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+14,766,308 C-Bills |
+Battle Value: |
+1,724 |
+Cost per BV: |
+8,565.14 |
+Weapon Value: |
+1,061 / 1,061 (Ratio = .62 / .62) |
+Damage Factors:     |
+SRDmg = 18; MRDmg = 9; LRDmg = 2 |
+BattleForce2: |
+MP: 5J,    Armor/Structure: 5/3 |
+|
+Damage PB/M/L: 4/2/1,    Overheat: 0 |
+|
+Class: MM,    Point Value: 17 |
+Created with HeavyMetal Pro
+|
+User Reviews
+5/29/2008
+Ice Hellion
+An interesting idea: a mix between long range lasers and short range weapons.
+I think that right now this LAM is split in two. You did not decide where to go. In a normal 'Mech, this would not be a problem but on a specialised 'Mech like a LAM, it is.
+And a LAM with a sword? Why not? It is a lot in the anime spirit but this could be interesting.
+Design Updated on 5/28/2008 6:32:32 PM
+5/28/2008
+Prime
+What's imagination got to do with it? I _IMAGINE_ that if you spent another half ton on a jump jet that you'd get 3 more hexes of jump in LAM mode.
+What I don't understand is the machine gun. An LAM doesn't typically need an anti-infantry weapon. Swap it for a small laser, and you can lose the CASE too.
+The sword is a rather unique choice for an LAM as well. Most of them concentrate on not getting close enough to get hurt, but this one seems to be a short range fighter. Odd.
+5/29/2008
+Tigershark
+Thanks ice hellion at least someone understands my concept at least a little bit.
+Mission tactic:
+The main tactic is to swoop down and cut an opposing mech's head off or at least an arm
+5/28/2008
+Prince of Darkness
+LAM's are supposed to be fast attack vehicles. This goes against it. The Large Pulse laser, small laser, machine gun, and ESPECIALLY the sword serve no purpose. And having a speed of 5/8/4 really detracts from it's ability as a LAM- you lose 3 hexes of a jump; so why did you sacrifice it?

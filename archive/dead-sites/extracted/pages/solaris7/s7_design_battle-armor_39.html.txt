@@ -1,0 +1,632 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=39
+WAYBACK CAPTURE: 20071012184241
+FILE: pages/solaris7/s7_design_battle-armor_39.html
+TITLE: Zhan Shi Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #39
+SATURDAY, MAY 15, 2004
+608 DOWNLOADS
+Zhan Shi Battle Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+House Liao |
+Inner Sphere |
+|
+BATTLEROM IMAGE JANUARY 30, 3067 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+Type/Model: |
+Zhan Shi Battle Armor (8 Configurations) |
+Tech: |
+Inner Sphere / 3050 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+10.8 km/h |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Standard |
+R&D Start Date: April 3058
+Prototype Design and Production: July 3060
+Standard Production: August 3065
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+The Zhan Shi (Warrior) Battle Armor was originally conceived by scientists and engineers of the St. Ives Compact, who after study several suits of basic Inner Sphere Battle Armor began to configure the model to a design to suit their tastes, both functionally and asthetically.   Unfortunetly, the invasion of the Compact by the Capellan Confederation stopped all research, and as the province was again fell under Confederation control the Zhan Shi project was locked away.   It wasn't long however before engineers were once again working on the Zhan Shi, as Chancellor Sun-Tzu Liao learned of the design and ordered its completion.   Taking what they had learned on the Fa Shih and applying it to the Zhan Shi, the Confederation was able to turn out its second suit of battle armor by 3064.
+Capabilities:
+The Zhan Shi is a medium-weight suit, and despite its original origins as standard Inner Sphere Battle Armor, shares a lot of traits with the Capellan's first design, the Fa Shih, especially in physical appearance.   The medium-weight chassis gives the Zhan Shi the ability to mass a full ton fully kitted, allowing the suit to utilize a 200kg weapon payload.   Instead of manipulators enhanced with mine detecting equipment, the Zhan Shi uses a pair of basic manipulators.   The dexterity of the manipulators has been fine-tuned, allowing the Zhan Shi to perform many normal functions that regular battle armor cannot or has trouble doing.   The Zhan Shi has slightly more protection than the Fa Shih, consisting of 400 kg of Ceramic Armor plating.   This is still slightly less than comparable designs such as the Federated Suns' Cavalier.   Mounted on the right forearm is a modular weapon mount with "plug and play" capabilities.   The Zhan Shi can utilize the normal weapon loadouts such as Lasers, Flamers, SRMs, and Machine Guns, along with more exotic weapons such as Recoilless Rifles and Gauss Rifles, including the Light TAG.   The left arm features a hardpoint for a secondary anti-personnel weapon, typically a submachinegun.   Other popular weapons include hand-flamers, laser rifles, and combat/automatic shotguns.   Some Zhan Shi's also carry the Ceres Arms Crowdbuster sonic blaster.   Light the Fa Shih, the Zhan Shi uses the new magnetic clamps, allowing the suit to ride normal BattleMechs and conventional vehicles with ease.   A searchlight is built into the center of the helmet, and like many designs seen across the Inner Sphere has   multi-spectrum capabilities and shines out to 270 meters.   The Zhan Shi also is fitted with extra life support, extending the time to 24 hours. The extra life support would prove useful during the Jihad, when the Word of Blake unleashed nuclear and chemical hell upon the Inner Sphere.
+Variants:
+The Zhan Shi-A carries a Support Laser.   The Zhan Shi-B mounts a Flamer.   The -C configuration uses a Support Machine Gun, while the -D uses a Light Recoilless Rifle, which some squads have designated "Ghetto Blasters".   The Zhan Shi-E uses a Light TAG system, while the -F mounts a single tube SRM launcher with a four round magazine.   The -G configuration carries a double-shot LAW Launcher, while the -H configuration makes use of a Grand Mauler Gauss Rifle.   Few squads use the -H configuration, as acquring the Grand Mauler can be difficult.   Those the CCAF does posses were typically captured during assilimation of the St. Ives Compact.
+Deployment
+Zhan Shi's first entered the CCAF in late 3065, and are being deployed in the same manner as the Fa Shih.   During the Jihad, Zhan Shi's proved themselves well.   Following the Jihad and the formation of the Republic of the Sphere, the Zhan Shi became one of the more popular suits of battle armor, much in part to its magnetic clamps.   As the number of BattleMechs in service declined, fewer OmniMechs remained.   This made the Zhan Shi especially useful, as it could ride mechanized on conventional battlemechs and on the outside of vehicles, without worrying about being tied down.
+Configuration: |
+[Base] |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid |
+0 |
+175 |
+Motive System: |
+Ground Movement (1 MP) |
+0 |
+0 |
+|
+Jump Jets (3 MP) |
+0 |
+150 |
+Armor Type: |
+8 Points Standard |
+0 |
+400 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Basic Manipulator |
+0 |
+0 |
+Right Arm: |
+Basic Manipulator |
+0 |
+0 |
+Fixed Weapons & Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Missile-Capable Modular Weapon Mount |
+RA |
+|
+10 |
+|
+|
+Magnetic Clamps |
+Body |
+|
+2 |
+30 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+5 |
+30 |
+|
+Searchlight |
+Body |
+|
+1 |
+5 |
+|
+Extended Life Support |
+Body |
+|
+1 |
+25 |
+|
+TOTALS: |
+|
+|
+6 |
+800 |
+|
+Slots & Mass Available for Configurations: |
+|
+|
+4 |
+200 |
+|
+Configuration: |
+A |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Support Laser |
+RA/MWM-M |
+30 |
+1 |
+200 |
+|
+Gyroslug Carbine |
+LA/APWM |
+80 |
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+7 |
+1,000 |
+|
+Slots & Mass Left: |
+|
+|
+3 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+441,570 C-Bills |
+Battle Value: |
+36 (144 for 4) |
+Cost per BV: |
+12,266 |
+Weapon Value: |
+16 (Ratio=.44) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: xmec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/7/6/7,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: -3, Running: -6, Sprinting: -9 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +3,   DEX: 0,   RFL: 0 |
+|
+Equipment Rating: E/E/E |
+Configuration: |
+B |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Heavy Flamer |
+RA/MWM-M |
+10 |
+1 |
+150 |
+|
+Shotgun, Combat |
+LA/APWM |
+32 |
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+7 |
+950 |
+|
+Slots & Mass Left: |
+|
+|
+3 |
+50 |
+|
+Calculated Factors: |
+Total Cost: |
+437,184 C-Bills |
+Battle Value: |
+31 (124 for 4) |
+Cost per BV: |
+14,103 |
+Weapon Value: |
+13 (Ratio=.42) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: xmec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/7/6/7,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: -3, Running: -6, Sprinting: -9 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +3,   DEX: 0,   RFL: 0 |
+|
+Equipment Rating: E/E/E |
+Configuration: |
+C |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Support Machine Gun |
+RA/MWM-M |
+100 |
+2 |
+105 |
+|
+Flamer Pistol |
+LA/APWM |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+8 |
+905 |
+|
+Slots & Mass Left: |
+|
+|
+2 |
+95 |
+|
+Calculated Factors: |
+Total Cost: |
+436,050 C-Bills |
+Battle Value: |
+29 (116 for 4) |
+Cost per BV: |
+15,036 |
+Weapon Value: |
+11 (Ratio=.38) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: xmec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/7/6/7,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: -3, Running: -6, Sprinting: -9 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +3,   DEX: 0,   RFL: 0 |
+|
+Equipment Rating: E/E/E |
+Configuration: |
+D |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Light Recoilless Rifle |
+RA/MWM-M |
+20 |
+2 |
+175 |
+|
+Ceres Arms Crowdbuster |
+LA/APWM |
+8 |
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+8 |
+975 |
+|
+Slots & Mass Left: |
+|
+|
+2 |
+25 |
+|
+Calculated Factors: |
+Total Cost: |
+431,050 C-Bills |
+Battle Value: |
+40 (160 for 4) |
+Cost per BV: |
+10,776 |
+Weapon Value: |
+19 (Ratio=.48) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 1/1/-,   Overheat: 0 |
+|
+Point Value: 2,   Specials: xmec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/7/6/7,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: -3, Running: -6, Sprinting: -9 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +3,   DEX: 0,   RFL: 0 |
+|
+Equipment Rating: E/E/E |
+Configuration: |
+E |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Light TAG |
+RA/MWM-M |
+180 |
+2 |
+45 |
+|
+Shotgun, Automatic |
+LA/APWM |
+48 |
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+8 |
+845 |
+|
+Slots & Mass Left: |
+|
+|
+2 |
+155 |
+|
+Calculated Factors: |
+Total Cost: |
+469,708 C-Bills |
+Battle Value: |
+22 (88 for 4) |
+Cost per BV: |
+21,350 |
+Weapon Value: |
+6 (Ratio=.27) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: xmec, tag, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/7/6/7,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: -3, Running: -6, Sprinting: -9 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +3,   DEX: 0,   RFL: 0 |
+|
+Equipment Rating: E/E/E |
+Configuration: |
+F |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+SRM 1 Launcher |
+RA/MWM-M |
+4 |
+2 |
+100 |
+|
+Laser Rifle |
+LA/APWM |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+8 |
+900 |
+|
+Slots & Mass Left: |
+|
+|
+2 |
+100 |
+|
+Calculated Factors: |
+Total Cost: |
+436,330 C-Bills |
+Battle Value: |
+33 (132 for 4) |
+Cost per BV: |
+13,222 |
+Weapon Value: |
+23 (Ratio=.70) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: xmec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/7/6/7,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: -3, Running: -6, Sprinting: -9 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +3,   DEX: 0,   RFL: 0 |
+|
+Equipment Rating: E/E/E |
+Configuration: |
+G |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+LAW 2 Launcher (OS) |
+RA/MWM-M |
+|
+2 |
+50 |
+|
+Flamer Pistol |
+LA/APWM |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+8 |
+850 |
+|
+Slots & Mass Left: |
+|
+|
+2 |
+150 |
+|
+Calculated Factors: |
+Total Cost: |
+431,050 C-Bills |
+Battle Value: |
+25 (100 for 4) |
+Cost per BV: |
+17,242 |
+Weapon Value: |
+10 (Ratio=.40) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: xmec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/7/6/7,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: -3, Running: -6, Sprinting: -9 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +3,   DEX: 0,   RFL: 0 |
+|
+Equipment Rating: E/E/E |
+Configuration: |
+H |
+Config Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Grand Mauler Gauss Cannon |
+RA/MWM-M |
+5 |
+2 |
+125 |
+|
+Sub-Machine Gun |
+LA/APWM |
+200 |
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+8 |
+925 |
+|
+Slots & Mass Left: |
+|
+|
+2 |
+75 |
+|
+Calculated Factors: |
+Total Cost: |
+435,120 C-Bills |
+Battle Value: |
+31 (124 for 4) |
+Cost per BV: |
+14,036 |
+Weapon Value: |
+13 (Ratio=.42) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: xmec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/7/6/7,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: -3, Running: -6, Sprinting: -9 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +3,   DEX: 0,   RFL: 0 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Thunder |
+0 |
+3/25/2006 |
+|
+Something went wrong with the posting of this design. The main example of such is the Anti personal weapons mount, taking up 5 slots and 30 kg. |
+|

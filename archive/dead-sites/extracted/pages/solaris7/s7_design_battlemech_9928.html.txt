@@ -1,0 +1,261 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9928
+WAYBACK CAPTURE: 20080531173025
+FILE: pages/solaris7/s7_design_battlemech_9928.html
+TITLE: Dervish DV-6A
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9928
+SUNDAY, APRIL 27, 2008
+UPDATE: 5/28/2008
+82 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9928]
+Dervish DV-6A |
+Level: |
+Custom
+Level 2
+/ 2750 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+55
+Tons |
+Designer: |
+Molossian Dog
+|
+Armory: |
+Chair of Military History
+|
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Rim Worlds Republic |
+Star League |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JUNE
+13, 2768 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Dervish DV-6A |
+Tech: |
+Inner Sphere / 2750 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Modified design |
+|
+|
+Mass: |
+55 tons |
+Chassis: |
+Dorwinion 55T Standard |
+Power Plant: |
+275 Core Tek Fusion |
+Walking Speed: |
+54,0 km/h |
+Maximum Speed: |
+86,4 km/h |
+Jump Jets: |
+5 Swingline X-1000 Standard Jump Jets |
+Jump Capacity: |
+150 meters |
+Armor Type: |
+Maximillian 105 Standard |
+Armament:
+2 Medium Lasers
+4 Machine Guns
+2 LRM 10s
+Manufacturer:    Achernar BattleMechs (originally)
+Location:    unknown
+Communications System:    Achernar Electronics HID-21
+Targeting & Tracking System: Federated Hunter Mk II
+Overview:
+See the entry for the DV-6U Dervish for details.
+Variants:
+DV-6M     The standard series, still in production on New Avalon in the Federated Suns.
+DV-6U     The modified 6M chassis for deployment in volunteer garrison units.
+Designer: Molossian Dog
+Type/Model: |
+Dervish DV-6A |
+Mass: |
+55 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+91 pts Standard |
+0 |
+5,50 |
+Engine: |
+275 |
+6 |
+15,50 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+5 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+,00 |
+Gyro: |
+|
+4 |
+3,00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3,00 |
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA+LA |
+14 |
+,00 |
+Armor Factor: |
+136 pts Standard |
+0 |
+8,50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+18 |
+21 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+L/R Side Torso: |
+13 |
+16/16 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+9 |
+11/11 |
+|
+L/R Leg: |
+13 |
+15/15 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Medium Laser |
+RA |
+3 |
+|
+1 |
+1,00 |
+2 Machine Guns |
+RA |
+0 |
+200 |
+3 |
+2,00 |
+(Ammo Loc: 1 CT) |
+1 Medium Laser |
+LA |
+3 |
+|
+1 |
+1,00 |
+2 Machine Guns |
+LA |
+0 |
+|
+2 |
+1,00 |
+1 LRM 10 |
+RT |
+4 |
+24 |
+4 |
+7,00 |
+(Ammo Loc: 1 LT, 1 RT) |
+1 LRM 10 |
+LT |
+4 |
+|
+2 |
+5,00 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+2,50 |
+(Jump Jet Loc: 1 CT, 2 LL, 2 RL) |
+TOTALS: |
+|
+14 |
+|
+47 |
+55,00 |
+Crits & Tons Left: |
+|
+|
+|
+31 |
+,00 |
+Calculated Factors: |
+Total Cost: |
+4.923.316 C-Bills |
+Battle Value: |
+952 |
+Cost per BV: |
+5.171,55 |
+Weapon Value: |
+566 / 566 (Ratio = ,59 / ,59) |
+Damage Factors:     |
+SRDmg = 10; MRDmg = 9; LRDmg = 5 |
+BattleForce2: |
+MP: 5J,    Armor/Structure: 3/5 |
+|
+Damage PB/M/L: 2/1/1,    Overheat: 2 |
+|
+Class: MM,    Point Value: 10 |
+|
+Specials: if |
+Created with HeavyMetal Pro
+|
+User Reviews
+Design Updated on 5/28/2008 3:41:27 PM
+4/28/2008
+TechWarrior
+Looking at cost, avaliability of of weapons systems, and overall combat usage. A nice Mech anyone should be happy to pilot. The jump jets alone will make most happy.
+4/27/2008
+ArcAngel
+Hmm, replacing the SRMs with machine gun? You still have the overloaded rounds problem, but the lower heat will allow the mech to be more combat effective. I second Ice; an excellent garrison mech.
+4/27/2008
+Ice Hellion
+I did not read the fluff of the DV-6U yet but this looks like a fine upgrade of the Dervish making it suited for garrison duty.
+It has long range firepower before the enemy gets into the city and then it has Machine Guns to deal with light opponents (vehicles and infantry) and Medium Lasers to deal with other 'Mechs.
+Nice job.

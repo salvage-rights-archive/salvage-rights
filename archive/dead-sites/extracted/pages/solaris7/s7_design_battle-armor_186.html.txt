@@ -1,0 +1,193 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=186
+WAYBACK CAPTURE: 20061217121143
+FILE: pages/solaris7/s7_design_battle-armor_186.html
+TITLE: Nighthawk MK-1
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #186
+THURSDAY, AUGUST 04, 2005
+548 DOWNLOADS
+Nighthawk MK-1 |
+Level: |
+Custom Level 2 / 3055 |
+Technology: |
+Inner Sphere PA(L) Humanoid |
+Designer: |
+Spectre |
+Armory: |
+Novatech Industries |
+|
+Faction Availability |
+|
+ComStar |
+Inner Sphere |
+|
+BATTLEROM IMAGE MARCH 5, 3055 |
+** FOR MI2 USE ONLY ** |
+|
+|
+NighthawkMK-1
+BATTLE ARMOUR FACTORY CONSTRUCTION REPORT
+Battle Armour Name: |
+Nighthawk MK-1 |
+Tech Base: |
+Inner Sphere |
+Chassis Design: |
+Humanoid |
+Chassis Weight: |
+PA(L) : Chassis Weight 0 - 400kg |
+Chassis Movement: |
+Ground Movement: |
+21.6 km/h |
+Jump Distance: |
+90m |
+|
+|
+Power Plant: |
+(Unknown) |
+Jump Jets: |
+(Unknown) |
+Armour Type: |
+(Unknown) Basic Stealth |
+Armament:
+Heat Sensors x N/A Body
+Laser Rifle x N/A Hands
+Extended Life Support x N/A Left Arm
+Extended Life Support x N/A Right Arm
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targetting and Tracking System:    (Unknown)
+OVERVIEW:
+The Nighthawk MK-1 is the first of five in the Nightawk series, built by
+Matrix Arms and Armour for Raytheon's special forces division.
+The MK-1 was designed off of the dated Mark XXV powered armor. It
+was first fielded in 3058, after the clans showed the Arians how battle
+armour was supposed to be.
+Raytheon fields this unit as the smallest, lightest, and most agile of the
+five units. Efectively used as an assassin, the MK-1 is only seen
+during operations where stealth is the most prime of objectives.
+CAPABILITITES:
+COvered in an advanced basic stealth armor, the MK-1 is concealed
+from sight thanks to the imbedded buffers in the compound. Armed
+with a single laser rifle and plenty of life support, the operator of the
+MK-1 can remain dormant ofr very long periods of time, waiting for his
+target to come out of hiding. A heat sensor placed in the back
+enhances the trooper's ability to find enemies at night and the high
+mobility of the armour aids in quick escapes, whether by foot or by
+jump pack, the louder of the two.
+Lastly, the MK-1 is noted for being ten kilos heavier than the Mark
+XXV predecessor.
+DEPLOYMENT:
+Raytheon's Paramilitary division is the only agency within the Iner
+Sphere that fields this special power armor.
+-- DETAILED REPORT --
+Type/Model: |
+Nighthawk MK-1 |
+Chassis Details: |
+|
+Slots |
+Mass |
+Chassis Class: |
+PA(L) Humanoid |
+0 |
+80 |
+Motive Systems: |
+Ground Movement: |
+2 MP |
+0 |
+25 |
+Jump Distance: |
+3 MP |
+0 |
+75 |
+Armor Type: |
+2 points Basic Stealth |
+3 |
+110 |
+Chassis Manipulators: |
+Left Arm: |
+Armored Glove |
+0 |
+0 |
+Right Arm: |
+Armored Glove |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass |
+Heat Sensors |
+Body |
+N/A |
+1 |
+20 |
+Laser Rifle |
+Hands |
+N/A |
+0 |
+0 |
+Extended Life Support |
+Left Arm |
+N/A |
+1 |
+25 |
+Extended Life Support |
+Right Arm |
+N/A |
+1 |
+25 |
+|
+|
+|
+|
+|
+Chassis Totals: |
+|
+|
+6 |
+360 |
+Slots and Mass Left: |
+|
+|
+0 |
+40 |
+|
+|
+|
+|
+|
+Battle Armour BV: 8 (Squad of 4 BV: 32) |
+|
+|
+|
+|
+Battle Armour Cost: 290,250 C-Bills (440,250 With Trooper Costs) |
+|
+|
+|
+|
+Battle Armour Mechanised: Omni-Mechs |
+|
+|
+|
+|
+Battle Armour Attacks: Swarm and Leg Attacks |
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Doc |
+3 |
+3/19/2006 |
+|
+Its ok ok suit. Heat Sensors, nice. 2 pts Basic Stealth, nice. Extended life support nice. My only complaint really is the placement of the life support. It seems odd to be to have life support in the arms.
+Fluff could also be a bit more complete. Overall not bad though. |
+|

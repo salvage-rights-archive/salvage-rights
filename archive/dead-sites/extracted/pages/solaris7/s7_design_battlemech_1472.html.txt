@@ -1,0 +1,506 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1472
+WAYBACK CAPTURE: 20050929193828
+FILE: pages/solaris7/s7_design_battlemech_1472.html
+TITLE: Marauder MAD-6C
+
+Marauder - MAD-6C : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1472
+SATURDAY, JULY 26, 2003
+UPDATE: 12/11/2004
+234 DOWNLOADS
+Marauder MAD-6C |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+75 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+|
+Faction Availability |
+|
+ComStar |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+Magistracy of Canopus |
+Periphery |
+|
+Taurian Concordat |
+Periphery |
+|
+BATTLEROM IMAGE JUNE 12, 3063 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+15 [30] |
+5T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+4 |
+13.5 |
+Head |
+3 |
+9 |
+Center Torso |
+23 |
+32/11 |
+L/R Torso |
+16 |
+23/7 |
+L/R Arm |
+12 |
+22 |
+L/R Leg |
+16 |
+30 |
+|
+6C |
+Battle Value: |
+1462 |
+|
+C-Bill Cost: |
+7,707,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+RA |
+3 |
+7 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+ER Large Laser |
+LA |
+2 |
+5 |
+1 |
+LB 10-X AC |
+RT |
+6 |
+11 |
+3 |
+Ammo (LB 10-X AC) 10 |
+RT |
+3 |
+3 |
+3 |
+Double Heat Sink |
+LT |
+9 |
+3 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+39 |
+27.5 |
+6D |
+Battle Value: |
+1451 |
+|
+C-Bill Cost: |
+7,463,750 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+LA |
+2 |
+5 |
+1 |
+Medium Pulse Laser |
+LA |
+1 |
+2 |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+Medium Pulse Laser |
+RA |
+1 |
+2 |
+1 |
+ER PPC |
+RT |
+3 |
+7 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+4 |
+Double Heat Sink |
+LT |
+12 |
+4 |
+3 |
+Double Heat Sink |
+RT |
+9 |
+3 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+|
+Totals |
+|
+47 |
+27 |
+6R |
+Battle Value: |
+1457 |
+|
+C-Bill Cost: |
+7,497,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+LA |
+3 |
+7 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+ER PPC |
+RA |
+3 |
+7 |
+1 |
+Ultra AC/5 |
+RT |
+5 |
+9 |
+2 |
+Ammo (Ultra AC/5) 20 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+4 |
+Double Heat Sink |
+LT |
+12 |
+4 |
+|
+Totals |
+|
+41 |
+27.5 |
+6S |
+Battle Value: |
+1642 |
+|
+C-Bill Cost: |
+7,635,250 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+LA |
+2 |
+5 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+Gauss Rifle |
+RT |
+7 |
+15 |
+3 |
+Ammo (Gauss Rifle) 8 |
+RT |
+3 |
+3 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+|
+Totals |
+|
+20 |
+30.5 |
+6T |
+Battle Value: |
+1504 |
+|
+C-Bill Cost: |
+7,605,500 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+LA |
+2 |
+5 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+LRM-20 |
+RT |
+5 |
+10 |
+1 |
+Artemis IV FCS |
+RT |
+1 |
+1 |
+3 |
+Ammo (LRM-20) 6 |
+RT |
+3 |
+3 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+4 |
+Double Heat Sink |
+LT |
+12 |
+4 |
+|
+Totals |
+|
+28 |
+27.5 |
+6Y |
+Battle Value: |
+1678 |
+|
+C-Bill Cost: |
+7,400,750 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+ER Large Laser |
+LA |
+2 |
+5 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Rotary AC/5 |
+RT |
+6 |
+10 |
+4 |
+Ammo (Rotary AC/5) 20 |
+RT |
+4 |
+4 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+4 |
+Double Heat Sink |
+LT |
+12 |
+4 |
+|
+Totals |
+|
+29 |
+27.5 |
+|
+Overview: |
+On Variant overweight: 6D has 0.5t more armor, 6S has 12.5t FF-armor (224 points) 2 less heatsinks, thus the unvalidation in the variants screens.
+Celsius Engineering has refitted many old Taurian Marauders, Warhammers and Thunderbolts with double heatsinks, new weaponry and electronic systems, and
+ferro-fibrous armor. As the Marauder was an old favourite of the Celsius Engineering team as well as the TDF, it did not take long before an updated version began to come off the Taurus factory lines.
+The MAD-6 series is based on the MAD-3 refits, but is built from the bone and up, allowing for the use of endo-steel internals.
+All variants pretty much continue the Marauder tradition of a large laser or PPC coupled with an underslung medium laser (pulse or regular) in one or both arms, and a single, large
+torso-mounted weapon. In addition, they have more armor than the old Marauders.
+This revamp of an old Concordat favourite has naturally become quite popular with the Taurian Defence Force, as the old Marauders were. |
+Configuration / Variants: |
+The C variant uses an ERLL coupled with an ML in the left and an ERPPC in
+the right arm.
+Mounted on the familiar torso actuator, one can find an
+LB10X-AC, fed with two tons slug and one ton cluster
+ammo.
+15 double heatsinks sink most of the waste heat in
+long-medium range fighting, though heat management is
+will be necessary in after an alpha-strike.
+The D variant is an all-energy configuration, with
+ERLLs and MPLs in the arms. In the torso, an ER PPC
+and a lone ML are mounted.
+20 double heatsinks lets the pilot fire his long-range energy
+weapons with little concerns for heat. For close-range
+fighting, the three smaller weapons are heat-efficient
+alternatives.
+The R variant builds on the old MAD-3R, the AC/5
+replaced with its Ultra-speed counterpart, and the cellular
+ammo compartment holds 2 tons of ammo.
+Two ERPPCs are mounted on the arms, but only one of
+the arms mount the complementary ML.
+16 double heatsinks sink almost all waste heat at most
+ranges for this variant.
+The S variant is based on the MAD-5S, a common sight in
+the Inner Sphere armies.
+ERLL's and and one ML are housed in the armsand a Gauss rifle
+is mounted on an actuator on the back of the 'Mech. It
+can draw on 3 tons of ammo, and 13 double heatsinks are
+installed in this variant.
+The T variant is something as unusual as a Marauder with
+missiles. ERLLs with underslung MLs are found in both arms.
+The right torso mounts an LRM-20 launcher, similar to that
+of the Archer's.
+The rack is controlled by an Artemis IV FCS, and can
+feed upon 3 tons of ammo for eighteen full-blown salvos.
+16 double heatsinks are needed to keep this variant cool.
+The Y variant is a ComGuard-exclusive variant. The 'Mech
+is built on Celsius' plant on Tukayyid, while the rotary
+autocannon is fitted later on by ComStar techs.
+The arms house ERLL and ML's and there is enough
+ammo space to hold four tons.
+16 double heatsinks work to keep the 'Mech in full operation, even
+when the autocannon fires at full speed together with both ERLLs.
+This variant does not exist in large numbers, but it is
+somewhat popular amongst some of the "old-school"
+ComGuard pilots, fans of the Marauder but disliking
+XL-engines. |
+Deployment: |
+The 6C, S and R are scattered around in various TDF units. A small amount of 6S and Y variants exist in the ComGuards. Liao military officials are currently reviewing the 'Mech, and a contract from them is possible in the near future. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Menelaus |
+0 |
+7/26/2003 |
+|
+I like your 6R varient for its resemblence to an awesome it also would pack a powerful punch and with double heat sinks in addition to the AC-5 heat would barely be a problem |
+|

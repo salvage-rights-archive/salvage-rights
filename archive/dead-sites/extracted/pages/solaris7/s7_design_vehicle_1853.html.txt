@@ -1,0 +1,243 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=1853
+WAYBACK CAPTURE: 20101014223021
+FILE: pages/solaris7/s7_design_vehicle_1853.html
+TITLE: Epona IS EPT-O
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1853
+SUNDAY, OCTOBER 10, 2010
+63 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1853 ]
+Epona IS EPT-O
+Level: Custom Level 2 / 3067
+Technology: Inner Sphere  Hover
+Tonnage: 50 Tons
+Designer: Lycaon
+Armory: Mech Origins Database
+Faction Availability
+VALIDATED
+Type/Model:    Epona EPT-O
+Tech:  Inner Sphere / 3060
+Config:        Hovercraft Omni
+Rules: Level 2, Standard design
+Mass:  50 tons
+Power Plant:   215 Core Tek Fusion
+Cruise Speed:  97.2 km/h
+Maximum Speed: 151.2 km/h
+Armor Type:    Ferro-Fibrous
+Armament:
+4 Medium Pulse Lasers
+1 Guardian ECM
+1 Beagle Active Probe
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+------------------------------------------------------------------------------
+==Overview:==
+With the Horse's appearance in the Wolf OZ a new set of clan tactics and
+equipment was brought to the Inner Sphere. While vehicles have been seen
+among
+clan forces they were always second rate and in many cases of poorer quality
+then what IS commanders could bring to the field. The Hell Horses radically
+changed that concept, no machine was more top of the line then the Epona seen
+among their front lines forces. Fast and agile and imminently flexible the
+Epona was a match for any tank and many mechs for that matter.
+Once field commanders became failure with its capabilities they began
+clamoring for a machine with the same capabilities. Lucky for them the simple
+nature of vehicle construction made this much more feasible then what is
+possible when trying to match Clan battlemech construction.
+==Capabilities:==
+With an identical 152kph top speed to the clan model, the EPT-O is an
+excellent scout tank. A matched 5 tons of IS ferro grade armor provides 8%
+less protection then the clan equivalent. Leaving an identical 17 tons of pod
+space for weapons with an allowable 10 tons in the turret.
+The most seen version of the EPT-O is the scout specialist. Mounting advanced
+ECM and Probe equipment to remain undetected while searching out enemy
+locations. An identical quad mount of medium pulse lasers give this scout an
+amazing hard bite should it have to fight. No SRMs are mounted in this
+version of the EPT compared to the clan in favor of giving this machine more
+of a scout role as evidenced by the equipment it does carry.
+==Variants:==
+Alpha is a fire support version, mounting twin LRM 10s in the turret, each
+with
+a magazine of 12 salvos. Twin ER medium lasers and a TAG laser are mounted
+forward. Lastly an ECM suite allows for this fire support specialist to
+remain
+hidden until the time it is needed to direct A4 munitions on target.
+Bravo is a close support variant often seen working with battle armor assets.
+A 50MM rotary AC provides substantial firepower and range, supported by an
+ammo conserving forward firing 4 tube streak  SRM. An er small laser provides
+forward point defense.
+Charlie is often seen in support of light mech assets. A massive Heavy PPC
+provides what is often crippling damage to most light mechs, with any given
+direct hit. Mech recon assets have been greatly please to see a group of
+EPT-OC's become attached to their strike group of late.
+==Deployment==
+==Deployment==
+First developed by the DCMS and Nova cat forces for joint deployment, it has
+since been seen operating among GBD Kungsarme forces. It is not believed any
+sort trade agreement was reached rather that a few models fell into the GBD's
+hands during boarder skirmishes. Subsequently seeing an opportunity to
+increase
+moral and effectiveness of its FRR born warriors the EPT's were reverse
+engineered for production and deployment among Kungsarme and second line GBD
+clusters.
+--------------------------------------------------------
+Type/Model:    Epona EPT-O
+Mass:  50 tons
+Equipment: Items    Mass
+Int. Struct.:  25 pts Standard       0      5.00
+Engine:        215 Fusion    0      9.50
+Shielding & Transmission Equipment:  0      5.00
+Cruise MP:   9
+Flank MP:  14
+Heat Sinks:     16 Single    0      6.00
+Cockpit & Controls:  0      2.50
+Crew: 4 Members      0       .00
+Lift Equipment:      0      5.00
+Turret Equipment (Locked):   0      1.00
+Armor Factor:   90 pts Ferro-Fibrous 2      5.00
+Internal    Armor
+Structure   Value
+Front:     5 21
+Left / Right Sides:        5      17/17
+Rear:      5 14
+Turret:    5 21
+Weapons and Equipment    Loc  Heat  Ammo   Items    Mass
+--------------------------------------------------------
+4 Medium Pulse Lasers    Turret  16  4      8.00
+1 Guardian ECM   Body     0  1      1.50
+1 Beagle Active Probe    Body     0  1      1.50
+--------------------------------------------------------
+TOTALS:  16  8     50.00
+Items & Tons Left:   7       .00
+Calculated Factors:
+Total Cost:        4,121,667 C-Bills
+Battle Value 2:    796 (old BV = 560)
+Cost per BV:       5,177.97
+Weapon Value:      300 / 300 (Ratio = .38 / .38)
+Damage Factors:    SRDmg = 18;  MRDmg = 0;  LRDmg = 0
+BattleForce2:      MP: 9H,  Armor/Structure: 0 / 4
+Damage PB/M/L: 3/3/-,  Overheat: 0
+Class: GM;  Point Value: 8
+Specials: omni, ecm, prb
+--------------------------------------------------------
+Type/Model:    Epona EPT-OA
+Mass:  50 tons
+Equipment: Items    Mass
+Int. Struct.:  25 pts Standard       0      5.00
+Engine:        215 Fusion    0      9.50
+Shielding & Transmission Equipment:  0      5.00
+Cruise MP:   9
+Flank MP:  14
+Heat Sinks:     10 Single    0       .00
+Cockpit & Controls:  0      2.50
+Crew: 4 Members      0       .00
+Lift Equipment:      0      5.00
+Turret Equipment (Locked):   0      1.00
+Armor Factor:   90 pts Ferro-Fibrous 2      5.00
+Internal    Armor
+Structure   Value
+Front:     5 21
+Left / Right Sides:        5      17/17
+Rear:      5 14
+Turret:    5 21
+Weapons and Equipment    Loc  Heat  Ammo   Items    Mass
+--------------------------------------------------------
+2 LRM 10s        Turret   0   24     3     12.00
+1 TAG    Front    0  1      1.00
+2 ER Medium Lasers       Front   10  2      2.00
+1 Guardian ECM   Body     0  1      1.50
+1 C.A.S.E. Equipment     Body        1       .50
+--------------------------------------------------------
+TOTALS:  10 10     50.00
+Items & Tons Left:   5       .00
+Calculated Factors:
+Total Cost:        4,291,667 C-Bills
+Battle Value 2:    1,075 (old BV = 842)
+Cost per BV:       3,992.25
+Weapon Value:      490 / 490 (Ratio = .46 / .46)
+Damage Factors:    SRDmg = 15;  MRDmg = 13;  LRDmg = 5
+BattleForce2:      MP: 9H,  Armor/Structure: 0 / 4
+Damage PB/M/L: 2/2/1,  Overheat: 0
+Class: GM;  Point Value: 11
+Specials: omni, if, ecm, tag
+--------------------------------------------------------
+Type/Model:    Epona EPT-OB
+Mass:  50 tons
+Equipment: Items    Mass
+Int. Struct.:  25 pts Standard       0      5.00
+Engine:        215 Fusion    0      9.50
+Shielding & Transmission Equipment:  0      5.00
+Cruise MP:   9
+Flank MP:  14
+Heat Sinks:     10 Single    0       .00
+Cockpit & Controls:  0      2.50
+Crew: 4 Members      0       .00
+Lift Equipment:      0      5.00
+Turret Equipment (Locked):   0      1.00
+Armor Factor:   90 pts Ferro-Fibrous 2      5.00
+Internal    Armor
+Structure   Value
+Front:     5 21
+Left / Right Sides:        5      17/17
+Rear:      5 14
+Turret:    5 21
+Weapons and Equipment    Loc  Heat  Ammo   Items    Mass
+--------------------------------------------------------
+1 Rotary AC/5    Turret   0   40     2     12.00
+1 Streak SRM 4   Front    0   25     2      4.00
+1 ER Small Laser Front    2  1       .50
+1 C.A.S.E. Equipment     Body        1       .50
+--------------------------------------------------------
+TOTALS:   2  8     50.00
+Items & Tons Left:   7       .00
+Calculated Factors:
+Total Cost:        3,752,292 C-Bills
+Battle Value 2:    1,158 (old BV = 933)
+Cost per BV:       3,240.32
+Weapon Value:      436 / 396 (Ratio = .38 / .34)
+Damage Factors:    SRDmg = 25;  MRDmg = 12;  LRDmg = 1
+BattleForce2:      MP: 9H,  Armor/Structure: 0 / 4
+Damage PB/M/L: 3/3/-,  Overheat: 0
+Class: GM;  Point Value: 12
+Specials: omni
+--------------------------------------------------------
+Type/Model:    Epona EPT-OC
+Mass:  50 tons
+Equipment: Items    Mass
+Int. Struct.:  25 pts Standard       0      5.00
+Engine:        215 Fusion    0      9.50
+Shielding & Transmission Equipment:  0      5.00
+Cruise MP:   9
+Flank MP:  14
+Heat Sinks:     15 Single    0      5.00
+Cockpit & Controls:  0      2.50
+Crew: 4 Members      0       .00
+Lift Equipment:      0      5.00
+Turret Equipment (Locked):   0      1.00
+Armor Factor:   90 pts Ferro-Fibrous 2      5.00
+Internal    Armor
+Structure   Value
+Front:     5 21
+Left / Right Sides:        5      17/17
+Rear:      5 14
+Turret:    5 21
+Weapons and Equipment    Loc  Heat  Ammo   Items    Mass
+--------------------------------------------------------
+1 Heavy PPC*     Turret  15  1     10.00
+1 Guardian ECM   Body     0  1      1.50
+1 C.A.S.E. Equipment     Body        1       .50
+--------------------------------------------------------
+TOTALS:  15  5     50.00
+Items & Tons Left:  10       .00
+Calculated Factors:
+Total Cost:        3,641,667 C-Bills
+Battle Value 2:    1,056 (old BV = 822)
+Cost per BV:       3,448.55
+Weapon Value:      375 / 375 (Ratio = .36 / .36)
+Damage Factors:    SRDmg = 12;  MRDmg = 10;  LRDmg = 4
+BattleForce2:      MP: 9H,  Armor/Structure: 0 / 4
+Damage PB/M/L: 1/2/2,  Overheat: 0
+Class: GM;  Point Value: 11
+Specials: omni, ecm

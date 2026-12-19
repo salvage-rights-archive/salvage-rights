@@ -1,0 +1,270 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3639
+WAYBACK CAPTURE: 20050503144201
+FILE: pages/solaris7/s7_design_battlemech_3639.html
+TITLE: Kommandant KMD-3S
+
+Kommandant - KMD-3S : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3639
+FRIDAY, APRIL 29, 2005
+UPDATE: 4/29/2005
+21 DOWNLOADS
+Kommandant KMD-3S |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+85 Tons |
+Designer: |
+MajorTom |
+Armory: |
+Robertson Mechworks |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE AUGUST 18, 3064 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Kommandant KMD-3S |
+Tech: |
+Inner Sphere / 3067 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 3, Custom design |
+|
+|
+Mass: |
+85 tons |
+Chassis: |
+RMW Type-A1 Standard |
+Power Plant: |
+255 LTV Compact Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Star Slab Heavy Ferro-Fibrous |
+Armament:
+2 Doombud LRM 15s w/ Artemis IV
+2 Ramtech 1500Z ER Medium Lasers
+1 Matabushi Coordinator C³ Master Computer
+1 RAMTech 1200X ER Large Laser
+Manufacturer:    Robertson Mechworks
+Location:    New Kyoto
+Communications System:    O/P 3000 COMSET w/C3 Master
+Targeting & Tracking System: O/P 1500 ARB
+Overview:
+Designed and drafted by the same team that made the VCS-1S Vicious, the KMD-3S Kommandant is an attempt to utilize new technology and techniques to make the modern command 'mech much more resilient and thus more able to coordinate and control the battlefield.
+Capabilities:
+At the heart of this new 'mech lie the two intregral peices of technology that are key in the 'mechs design purpose. The Compact Engine and Compact Gyro, while expensive, combine to free up tremendouse ammounts of space in the center torso. Their small size and area make them difficult to hit with enemy fire, with destroying the entire center torso often being the only way to ensure their destruction. They do weigh more, however, than standard models of the same size, and so the 'mechs speed was kept to a near crawl in order to prevent considerable tonnage being devoted to these technolgies.
+For weapons, the Kommandant is armed with primarily long range weapons, as would be expected. A Large ER Laser supplemented with twin LRM-15 launchers with Artemis IV provide the main source of firepower. For close work, twin Medium ER Lasers keep annoying elementals at bay and the smaller hunter-killer 'mechs at a respectable distance. While this may not seem like much overall, in the space freed by the compact engine and gyro is installed the massive C3 Master computer. This allows lancemates to provide targeting information at any range and improves accuracy by over 60%.
+For armor, the 'mech carries 12.5 tons of the bulky Heavy Ferro Fibrouse, an equivelant to that of that of the vaunted Battlemaster and more than any Heavy class 'mech. The heavy protection is suplemented by a standard CASE system in each side torso housing the 4 tons of LRM ammunition. Finally, 14 Double Heat Sinks keep the 'mech cool in all but the fiercest fights or hottest environments.
+Battle History:
+In the same way as the Naginata serves the DCMS, the Kommandant serves as the default command 'mech for C3 capable units. The 'mechs unique engine and gyro, combined with the heavy armor load, have proven time and time again to be the main reason for the 'mechs survival in normally crippling situations, and the 'mech has become regarded as a "tough kill" amongst it's opponents. Word of Blake forces found this out the hard way during the assault on Coventry, during which several prototype's were deployed. Realizing that the 'mech was a command model, the WoB 'mechs poured fire into the new 'mechs, but to no avail. Eventually, this resiliance combined with it's command abilities carried the day, and the Kommandant proved itself in a trial by fire.
+Deployment
+As with the Vicious, the Kommandant is almost soley deployed with the Royal Guard due to it's unique maintenance requirements. House Kurita has purchased a handful to compare with their Naginata and supplement their own C3 capable forces. The exact location of the DCMS-owned 'mechs is unknown.
+Type/Model: |
+Kommandant KMD-3S |
+Mass: |
+85 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+130 pts Standard |
+0 |
+8.50 |
+Engine: |
+255 Compact |
+6 |
+19.50 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+14 Double [28] |
+12 |
+4.00 |
+(Heat Sink Loc: 2 LT, 2 RT)
+Compact Gyro: |
+|
+2 |
+4.50 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+248 pts Heavy Ferro-Fibrous |
+21 |
+12.50 |
+(Armor Crit Loc: 1 HD, 4 LA, 4 RA, 4 LT, 4 RT, 2 LL, 2 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+27 |
+41 |
+|
+Center Torso (Rear): |
+|
+12 |
+|
+L/R Side Torso: |
+18 |
+26/26 |
+|
+L/R Side Torso (Rear): |
+|
+9/9 |
+|
+L/R Arm: |
+14 |
+26/26 |
+|
+L/R Leg: |
+18 |
+32/32 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 LRM 15 w/ Artemis IV |
+RA |
+5 |
+32 |
+8 |
+12.00 |
+(Ammo Loc: 2 LA, 2 RA)
+1 LRM 15 w/ Artemis IV |
+LA |
+5 |
+|
+4 |
+8.00 |
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+1 C³ Master Computer |
+CT |
+0 |
+|
+5 |
+5.00 |
+1 ER Large Laser |
+CT |
+12 |
+|
+2 |
+5.00 |
+CASE Equipment: |
+LT RT |
+|
+|
+2 |
+1.00 |
+TOTALS: |
+|
+32 |
+|
+78 |
+85.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+15,793,450 C-Bills |
+Battle Value: |
+1,516 (+215 for C³) |
+Cost per BV: |
+10,417.84 |
+Weapon Value: |
+2,129 / 1,958 (Ratio = 1.40 / 1.29) |
+Damage Factors:     |
+SRDmg = 19; MRDmg = 23; LRDmg = 12 |
+BattleForce2: |
+MP: 3,    Armor/Structure: 6/7 |
+|
+Damage PB/M/L: 4/4/3,    Overheat: 1 |
+|
+Class: MA,    Point Value: 15 |
+|
+Specials: c3m |
+Created with HeavyMetal Pro
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+5/1/2005 |
+|
+A bit less firepower than the Naginata but increased protection and resiliance.
+It all depends on your style of commanding but I really think it is worth a try.
+Good job. |
+Warhawk |
+4 |
+4/30/2005 |
+|
+Nice use of lvl 3 tech. I'm fond of using the compact engine also. Nice command 'Mech, easily on par with the Naginata. |
+|

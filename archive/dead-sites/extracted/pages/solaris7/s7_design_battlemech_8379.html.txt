@@ -1,0 +1,124 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8379
+WAYBACK CAPTURE: 20071014042149
+FILE: pages/solaris7/s7_design_battlemech_8379.html
+TITLE: Karhu KAH-2
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8379
+SATURDAY, MAY 05, 2007
+UPDATE: 5/6/2007
+63 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8379]
+|
+Karhu KAH-2 |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE APRIL 7, 3062 |
+** FOR MI2 USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model:    Karhu KAH-2
+Tech:  Inner Sphere / 3062
+Config:        Biped BattleMech
+Rules: Level 2, Standard design
+Mass:  55 tons
+Chassis:       Endo Steel
+Power Plant:   275 Core Tek XL Fusion
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+1 Autocannon/20
+1 PPC
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+------------------------------------------------------------------------------
+==Overview:==
+the Karhu in its years of sevice has earned a savage repuatation as the "perfect mech hunter."
+the weapon combination is somthing expected of a 65 tonner while it keeps good heat management as well a high top speed allowing it to bring its weapons to near every front.  the most noteable feat of this mechs is where a karhu  brought down  a phoenix hawk IIC after running behind it and shooting it in the back with a AC 20 shot.  the most noteable feature of this mech is its arnament. it contains a AC 20 nad a PPc, giving it a bit of a sniping capability and a in range fighting capability.  the combination was proved to be fatal in  a solaris match where a karhu took down near every opponet, and finished off the remaining bombardthrough a alpha strike.(which according to my predictions causes 17 heat and i have double heat sinks giving this mech 20 points of cooling keeping this mech from shutting down)
+there is a rumored variant that has a gauss rifle in place of the AC 20 giving it a sniping capability and  a better heat management system as well.
+this mech has had  a wealth of succesful reports wherever it has gone, making this mech one of the most bought mechs in the draconis combine.
+--------------------------------------------------------
+Type/Model:    Karhu KAH-2
+Mass:  55 tons
+Equipment: Crits    Mass
+Int. Struct.:  91 pts Endo Steel    14      3.00
+(Endo Steel Loc: 4 LA, 4 RA, 1 LT, 1 CT, 2 LL, 2 RL)
+Engine:        275 XL Fusion        12      8.00
+Walking MP:   5
+Running MP:   8
+Jumping MP:   0
+Heat Sinks:     10 Double [20]       0       .00
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       .00
+Armor Factor:  184 pts Standard      0     11.50
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     18 26
+Center Torso (Rear):  9
+L/R Side Torso:   13      20/20
+L/R Side Torso (Rear):      6/6
+L/R Arm:   9      18/18
+L/R Leg:  13      26/26
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Autocannon/20  RT      7   20     14     18.00
+(Ammo Locations: 4 LT)
+1 PPC    LT     10   3      7.00
+1 C³ Slave Unit  HD      0   1      1.00
+CASE Equipment:  LT  1       .50
+--------------------------------------------------------
+TOTALS: 17  70     55.00
+Crits & Tons Left:   8       .00
+Calculated Factors:
+Total Cost:        10,183,706 C-Bills
+Battle Value:      1,129  (+124 for C³)
+Cost per BV:       9,020.11
+Weapon Value:      1,148 / 1,148 (Ratio = 1.02 / 1.02)
+Damage Factors:    SRDmg = 22;  MRDmg = 9;  LRDmg = 2
+BattleForce2:      MP: 5,  Armor/Structure: 5/2
+Damage PB/M/L: 4/3/1,  Overheat: 0
+Class: MM;  Point Value: 11
+Specials: c3s |
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Prince of Darkness |
+0 |
+5/6/2007 |
+|
+Yeah...needs more fluff.
+But otherwise...BOOM! |
+Ice Hellion |
+0 |
+5/6/2007 |
+|
+A nice combo: beware of the split of critics in the RT for the AC/20.
+I will wait for the fluff to come. |
+|

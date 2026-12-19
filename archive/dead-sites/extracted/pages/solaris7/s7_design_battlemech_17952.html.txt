@@ -1,0 +1,178 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=17952
+WAYBACK CAPTURE: 20130202091139
+FILE: pages/solaris7/s7_design_battlemech_17952.html
+TITLE: Oaf oaf-0o
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #17952
+SUNDAY, JANUARY 27, 2013
+84 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=17952 ]
+Oaf oaf-0o
+Level: Custom Level 2 / 2750
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 100 Tons
+Designer: Apo
+Armory: Apex LTD
+Oaf oaf-0o
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3070 |
+Extinct By: | Never |
+Chassis: | Unknown Standard |
+Power Plant: | Unknown 200 Fusion Engine |
+Cruising Speed: | 21.6 km/h |
+Maximum Speed: | 32.4 km/h |
+Jump Jets: | Unknown |
+Jump Capacity: | 0 meters |
+Armor: | Unknown Standard Armor |
+Armament: |
+58.00 tons of pod space. |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+Originally the oaf was designed to have the minimal movement capability of any mech. Desigers found that double heat sinks caused issues with space requirements, and since a small engine upgrade did not cost the design much pod space they went to the 2/3 engine.
+The Oafs speed obviously inibits its ability to be used for anything but static defence and ambush, however the mech was designed to pack a punch both at long range and far.
+The running joke about the Oaf goes like this, "There was was an oaf headed to battle durin the succession wars, it made it just in time for the clan invasion"
+Known Variants
+The D configuration was fitted with jump jets, the plan was that it could be hover dropped into combat.
+Technology Base: | Inner Sphere | 100.00 tons |
+Chassis Config: | Biped | Cost: | 7,395,833 C-Bills |
+BV2: | 1,194 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Standard | 10.00 |
+Engine: | 200 | Fusion Engine | 8.50 |
+Walking MP: | 2 |
+Running MP: | 3 |
+Jumping MP: | 0 |
+Heat Sinks: | 10 (20) - Double (8 in engine) | 0.00 |
+Heat Sink Locations: 2 RA |
+Gyro: | Standard | 2.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: | 295 points - Standard Armor | 18.50 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 31 | 47 |
+Center Torso (rear): | | 15 |
+R/L Torso: | 21 | 30 |
+R/L Torso (rear): | | 10 |
+R/L Arm: | 17 | 32 |
+R/L Leg: | 21 | 40 |
+Configuration PRIME | Cost: | 10,895,833 C-Bills |
+BV2: | 2,327 | Tech Rating/Era Availability: | E/X-X-E |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Heavy PPC | RA | 15 | 4 | 10.00 |
+Rotary AC/5 | LA | 1 /shot (6.0 max) | 6 | 10.00 |
+Heavy Gauss Rifle | RT | 2 | 11 | 18.00 |
+Rotary AC/5 | LT | 1 /shot (6.0 max) | 6 | 10.00 |
+@Rotary AC/5 (20) | LA | -- | 1 | 1.00 |
+@Rotary AC/5 (100) | LT | -- | 5 | 5.00 |
+@Heavy Gauss Rifle (8) | CT | -- | 2 | 2.00 |
+@Heavy Gauss Rifle (4) | HD | -- | 1 | 1.00 |
+Equipment | | | Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: | 10 (20) | 0.00 |
+Heat Sink Locations: 2 RA |
+CASE Locations: 1 LT, 1 RT | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 10 | Points: 23 |
+2 | 6 | 6 | 2 | 0 | 4 | 2 | Structure: 8 | |
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA |
+Configuration ALPHA | Cost: | 11,037,083 C-Bills |
+BV2: | 2,197 | Tech Rating/Era Availability: | E/X-X-E |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+2 Light PPCs | RA | 10 | 4 | 6.00 |
+Rotary AC/5 | LA | 1 /shot (6.0 max) | 6 | 10.00 |
+Heavy Gauss Rifle | RT | 2 | 11 | 18.00 |
+LRM-15 | LT | 5 | 3 | 7.00 |
+MML-7 | LT | 4 | 4 | 4.50 |
+A-Pod | LL | 0 | 1 | 0.50 |
+@Rotary AC/5 (80) | LA | -- | 4 | 4.00 |
+@LRM-15 (8) | LT | -- | 1 | 1.00 |
+@MML-7 (LRM) (17) | LT | -- | 1 | 1.00 |
+@MML-7 (SRM) (14) | LT | -- | 1 | 1.00 |
+@Heavy Gauss Rifle (4) | LT | -- | 1 | 1.00 |
+@Heavy Gauss Rifle (8) | CT | -- | 2 | 2.00 |
+@Heavy Gauss Rifle (4) | HD | -- | 1 | 1.00 |
+Equipment | | | Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: | 10 (20) | 0.00 |
+Heat Sink Locations: 2 RA |
+CASE Locations: 1 LT, 1 RT | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 10 | Points: 22 |
+2 | 5 | 6 | 3 | 0 | 4 | 1 | Structure: 8 | |
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA, IF 1 |
+Configuration BETA | Cost: | 10,245,833 C-Bills |
+BV2: | 1,955 | Tech Rating/Era Availability: | E/X-X-E |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Heavy PPC | RA | 15 | 4 | 10.00 |
+2 MML-5s | LA | 6 | 6 | 6.00 |
+2 Light Gauss Rifles | RT | 2 | 10 | 24.00 |
+Targeting Computer | LT | -- | 9 | 9.00 |
+@MML-5 (LRM) (48) | LA | -- | 2 | 2.00 |
+@Light Gauss Rifle (16) | RT | -- | 1 | 1.00 |
+@MML-5 (SRM) (40) | LT | -- | 2 | 2.00 |
+@Light Gauss Rifle (32) | CT | -- | 2 | 2.00 |
+@Light Gauss Rifle (16) | HD | -- | 1 | 1.00 |
+Equipment | | | Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: | 10 (20) | 0.00 |
+Heat Sink Locations: 2 RA |
+CASE Locations: 1 LT, 1 RT | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 10 | Points: 20 |
+2 | 4 | 5 | 4 | 0 | 4 | 0 | Structure: 8 | |
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA, IF 1 |
+Configuration DELTA | Cost: | 11,503,333 C-Bills |
+BV2: | 1,997 | Tech Rating/Era Availability: | E/X-X-E |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+2 Medium Pulse Lasers | RA | 8 | 2 | 4.00 |
+ER Large Laser | RA | 12 | 2 | 5.00 |
+ER Large Laser | LA | 12 | 2 | 5.00 |
+Large Pulse Laser | LA | 10 | 2 | 7.00 |
+ER Large Laser | RT | 12 | 2 | 5.00 |
+Medium Pulse Laser | RT | 4 | 1 | 2.00 |
+3 Medium Pulse Lasers | LT | 12 | 3 | 6.00 |
+Medium Pulse Laser | HD | 4 | 1 | 2.00 |
+2 Medium Pulse Lasers | RL | 8 | 2 | 4.00 |
+Guardian ECM Suite | LL | 0 | 2 | 1.50 |
+Equipment | | | Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: | 18 (36) | 8.00 |
+Heat Sink Locations: 3 LT, 3 RT, 2 LA, 2 RA |
+Jumping MP: | 2 Standard |
+Jump Jet Locations: 2 CT | 4.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 10 | Points: 20 |
+2j | 5 | 5 | 2 | 0 | 4 | 2 | Structure: 8 | |
+Special Abilities: OMNI, ECM, ENE, SRCH, ES, SEAL, SOA |
+Configuration C | Cost: | 10,195,833 C-Bills |
+BV2: | 1,651 | Tech Rating/Era Availability: | E/X-X-E |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Ultra AC/2 | RA | 1 /shot (2.0 max) | 3 | 7.00 |
+Ultra AC/2 | LA | 1 /shot (2.0 max) | 3 | 7.00 |
+ER PPC | LA | 15 | 3 | 7.00 |
+2 Ultra AC/2s | RT | 1 /shot (4.0 max) | 6 | 14.00 |
+2 Ultra AC/2s | LT | 1 /shot (4.0 max) | 6 | 14.00 |
+@Ultra AC/2 (180) | RT | -- | 4 | 4.00 |
+@Ultra AC/2 (180) | LT | -- | 4 | 4.00 |
+Equipment | | | Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: | 10 (20) | 0.00 |
+Heat Sink Locations: 2 RA |
+CASE Locations: 1 LT, 1 RT | 1.00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 10 | Points: 17 |
+2 | 2 | 3 | 3 | 0 | 4 | 0 | Structure: 8 | |
+Special Abilities: OMNI, CASE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+Design Updated on 1/27/2013 5:03:55 PM

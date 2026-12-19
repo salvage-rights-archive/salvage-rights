@@ -1,0 +1,1264 @@
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+	<title>
+		BattleMech Technical Readout
+	</title>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+	<meta name="description" content="Solaris7, The Gaming World: Information for Classic Battletech Communities">
+	<meta name="keywords" content="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,
+	clan,clans,federation,commonwealth,suns,lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,
+	draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,periphery,inner,sphere,merc,mercs,
+	mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+	solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,
+	myomer,castle,brian,first,lord,exodus,civil,succession,general,aleksandr,terra,
+	precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,hanse,victor,tukayyid,sun,tzu,
+	warlord,wardens,crusaders,dragoons,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game,BattleMech Technical Readout">
+	<meta name="author" content="George 'Skyhigh' Blouin">
+	
+	<script src="/includes/jquery/jquery-1.1.3.1.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.bgiframe.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.overlabel.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.dimensions.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.tooltip.pack.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.validate.pack.js" type="text/javascript" language="javascript"></script>
+	<script src="/includes/jquery/jquery.idTabs.pack.js" type="text/javascript" language="javascript"></script>
+		
+	<script type="text/javascript" src="/Includes/Solaris7.js" language="javascript"></script>
+	<!--[if lt IE 7.]>
+	<script defer type="text/javascript" src="/Includes/JS/pngfix.js"></script>
+	<![endif]-->
+	<link href="/Includes/Solaris7.css" type="text/css" rel="stylesheet" />
+	<script src="/includes/calendar/CalendarPopup.js" type="text/javascript" language="javascript"></script>
+	<link href="/includes/calendar/calendarPopup.css" type="text/css" rel="stylesheet" />
+
+</head>
+
+<script type="text/javascript">
+var jq = jQuery.noConflict();
+</script>
+
+<script type="text/javascript" src="/Includes/Menu/milonic_src.js"></script>
+<script type="text/javascript">
+if(ns4)_d.write("<scr"+"ipt type=text/javascript src='/Includes/Menu/mmenuns4.js'><\/scr"+"ipt>");		
+  else _d.write("<scr"+"ipt type=text/javascript src='/Includes/Menu/mmenudom.js'><\/scr"+"ipt>"); 
+</script>
+<script type="text/javascript" src="/Includes/Menu/menu_data.js"></script>
+
+<body onload="drawMenus(); urchinTracker('/BattleMech_Technical_Readout.asp');">
+<div id="calDiv" 
+	style="	position: absolute; 
+			visibility: hidden; 
+			background-color: #444444;
+			z-index: 10;"></div>
+<iframe id="calDivFrm"
+	style="	visibility: hidden; 
+			position: absolute;
+			width:154px;
+			height:164px;
+			z-index: 8;" 
+	src="javascript:false;" 
+	frameborder="0" scrolling="no"></iframe>
+
+<table border="0" cellpadding="0" cellspacing="0" width="990" align="center">
+  <tr>
+    <td colspan="2" align="center" width="990">
+    <span class="LeftFloat"><img src="/images/widow-black.png" border="0" alt="" /></span>
+    <a HREF="/"><img SRC="/images/website/HeaderLeft6.gif" width="145" height="100" BORDER="0"><img SRC="/images/website/HeaderCenter.gif" width="480" height="100" BORDER="0"><img SRC="/images/website/HeaderRight6.gif" width="145" height="100" BORDER="0"></a></td>
+  </tr>
+  <!--<tr>
+	<td colspan="2">
+	<div class="LeftFloat" style="padding: 4px;"><img src="/images/website/logo.gif" alt="" /></div>
+	<div class="RightFloat">
+		
+			<a class="TopNav" href="/Login.asp">Login</a>
+			<a class="TopNav" href="/Members/NewMember.asp">Sign Up</a>
+			<a class="TopNav" href="/FAQ/FAQ.asp">New User FAQ</a>
+		
+	</div>
+	</td>
+  </tr>-->
+  <tr>
+    <td align="center" valign="top" width="150">
+	<table width="150" BORDER="0" CELLPADDING="1" CELLSPACING="0" ALIGN="CENTER">
+    <form method="post" action="/Search.asp" id="form1" name="form1">
+      <tr>
+        <td><input TYPE="TEXT" NAME="SearchString" VALUE SIZE="15" STYLE="	width:100;
+						BACKGROUND:#444444;
+						BORDER-RIGHT:#222222 thin solid;
+						BORDER-LEFT:#222222 thin solid;
+						BORDER-TOP:#222222 thin solid;
+						BORDER-BOTTOM:#222222 thin solid;
+						FONT-FAMILY:Verdana;
+						height:20px;
+						COLOR: #009900;">&nbsp;
+			<input TYPE="SUBMIT" VALUE="Go!" CLASS="Button" STYLE="	FONT-SIZE:8pt;
+						width:30px; 
+						height:20px;" id="SUBMIT1" name="SUBMIT1"></td>
+      </tr>
+      <tr>
+		<td><a href="javascript:addEngine('Solaris7','png','Web',0)" style="font-size:8pt">Get Firefox Plugin</a></td>
+      </tr>
+    </form>
+    </table>
+	<script type="text/javascript">
+	<!--
+	function errorMsg()
+	{
+	  alert("Netscape 6 or Mozilla is needed to install a sherlock plugin");
+	}
+	function addEngine(name,ext,cat,type)
+	{
+	  if ((typeof window.sidebar == "object") && (typeof
+	  window.sidebar.addSearchEngine == "function"))
+	  {
+	    //cat="Web";
+	    //cat=prompt('In what category should this engine be installed?','Web')
+	    window.sidebar.addSearchEngine(
+	      "http://www.solaris7.com/files/firefox/"+name+".src",
+	      "http://www.solaris7.com/files/firefox/"+name+"."+ext,
+	      name,
+	      cat );
+	  }
+	  else
+	  {
+	    errorMsg();
+	  }
+	}
+	//-->
+	</script>
+    <img border="0" src="/images/website/Nav-Top.gif" width="150" height="25" alt="" /><br />
+    <img src="/images/website/Nav-Members.gif" id="Members" name="Members" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Members1', 'Members', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Communications.gif" id="Comm" name="Comm" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Communications4', 'Comm', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Armory.gif" id="Armory" name="Armory" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Armory5', 'Armory', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-TechReadout.gif" id="TRO" name="TRO" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Technical Readouts32', 'TRO', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Fiction.gif" id="Fiction" name="Fiction" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Fiction33', 'Fiction', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Planet.gif" id="Planet" name="Planet" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Planetary Database34', 'Planet', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Links.gif" id="Link" name="Link" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Website Links35', 'Link', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Gallery.gif" id="Image" name="Image" border="0" height="25" width="150" alt=""
+	    onmouseover="popup('Image Gallery36', 'Image', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Downloads.gif" id="Download" name="Download" border="0" height="25" width="150" alt=""
+	    onmouseover="popup('Downloads37', 'Download', -20, 150);" onmouseout="popdown();" /><br />
+	<a href="/NewAdditions.asp"><img src="/images/website/Nav-NewAdditions.gif" border="0" height="25" width="150" alt="" /></a><br />
+	<a href="/Projects/ProjectList.asp"><img src="/images/website/Nav-Project.gif" border="0" height="25" width="150" alt="" /></a><br />
+	<img src="/images/website/Nav-Ladder.gif" id="Ladder" name="Ladder" border="0" height="25" width="150" alt=""
+		onmouseover="popup('MegaMek Ladder40', 'Ladder', -20, 150);" onmouseout="popdown();" /><br />
+    <!--
+    <script>
+    
+    </script>
+    
+	<noscript>
+	
+	</noscript>
+	-->
+	
+    <img border="0" src="/images/website/Nav-Bottom.gif" width="150" height="25" /><br />
+    
+    <br>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+    <input type="hidden" name="cmd" value="_s-xclick">
+    <input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but04.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">
+    <input type="hidden" name="encrypted" value="-----BEGIN PKCS7-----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-----END PKCS7-----
+    ">
+    </form>
+    <a href="/Donations.asp">Why Donate?</a>
+    <br /><br />
+    <a href="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/CBT.gif" border=0></a>
+	<br><br>
+    <A HREF="http://www.battlecorps.com" target="_new"><img src="/Images/Sites/Battlecorps.gif" border=0></a>
+    <br><br>
+    <A HREF="http://www.catalystgamelabs.com" target="_new"><img src="/Images/Sites/catalyst_logo.png" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/cbt20.gif" border=0></a>
+    <br /><br />
+    </td>
+    <td valign="top" align="left" width="840">
+    <div>
+		<div class="RightFloat">
+			
+		</div>
+		<div class="LeftFloat">
+			<a href="/Printable.asp?Page=/TRO/HTMLBattleMech/BattleMechList.asp&QS="><img src="/Boards/images/icon_print.gif" width="16" height="17" border="0" /></a>
+		</div>
+		<div class="LeftFloat" style="margin-left: 10px;">
+			<a class="Chat" href="http://www.meebo.com/room/solaris7/" target="_blank">Chat Now!</a>
+		</div>
+    </div>
+    <a NAME="TopOfPage"></a><br>
+    <img src="/images/website/trans.gif" width="840" height="1" border="0"/>
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+
+function adminAlertPopUp(url)
+{
+    if (confirm('Do you want to report this design to the Moderators?'))
+    {
+    alert = window.open(url, "Alert", "width=200,height=200");
+    window.alert.focus();
+    }
+}
+
+function updateFloat(element, add_y)
+{
+    var y = 0;
+    var floater = Get_Object(element);
+    if (document.body.scrollTop) { y=document.body.scrollTop; }
+    if (document.documentElement.scrollTop) {y=document.documentElement.scrollTop; }
+    floater.style.top = y + add_y;
+}
+
+function Get_Object(name) {
+  var fobj
+  if (document.getElementById) {
+    fobj = document.getElementById(name);
+  } else if (document.all) {
+    fobj = document.all[name];
+  } else if (document.layers) {
+    if (document.layers[name]) {
+      fobj = document.layers[name];
+    } else {
+      fobj = document.layers.testP.layers[name];
+    }
+  }
+  return fobj
+}
+
+var ns6 = (document.getElementById)? true:false;
+var ns4 = (document.layers)? true:false;
+var ie4 = (document.all)? true:false;
+
+function getPageCoords (element) {
+  var coords = {x: 0, y: 0};
+  while (element) {
+    coords.x += element.offsetLeft;
+    coords.y += element.offsetTop;
+    element = element.offsetParent;
+  }
+  return coords;
+}
+
+function ShowPopup(sDivName){
+	var Marker;
+	var DivToShow;
+	var MarkerPos;
+
+	if (ns4) DivToShow=document.layers[sDivName]
+		else if (ie4) DivToShow=document.all[sDivName]
+	else if (ns6) DivToShow=document.getElementById(sDivName);
+
+	if (ns4) Marker=document.layers["DivMarker"]
+		else if (ie4) Marker=document.all["DivMarker"]
+	else if (ns6) Marker=document.getElementById("DivMarker");
+
+	MarkerPos=getPageCoords(Marker);
+
+	//DivToShow.style.top = MarkerPos.y;
+	//DivToShow.style.left = MarkerPos.x;
+
+	if (ns4) {
+		getStyleRef(sDivName).top = MarkerPos.y + 230;
+		getStyleRef(sDivName).left = MarkerPos.x + 520;
+	}
+	else {
+		DivToShow.style.top = MarkerPos.y;
+		DivToShow.style.left = MarkerPos.x;
+	}
+
+	if (ns4) DivToShow.visibility = "show"
+		else if (ie4) DivToShow.style.visibility = "visible"
+	else if (ns6) DivToShow.style.visibility="visible";
+
+}
+
+function getStyleRef(id)
+{
+  var value = false;
+
+  if(document.layers)
+    value = document.layers[id];
+  else
+  {
+    if(document.all)
+      value = document.all[id];
+    else
+    {
+      if(document.getElementById)
+        value = document.getElementById(id);
+    }
+    if(value)
+      value = value.style;
+  }  //  end else
+
+  return value;
+}  //  end function
+
+function HidePopup(sDivName){
+	if (ns4) document.layers[sDivName].visibility = "hidden"
+	else if (ie4) document.all[sDivName].style.visibility = "hidden"
+	else if (ns6) document.getElementById(sDivName).style.visibility="hidden";
+}
+//-->
+</script>
+<table BORDER="0" WIDTH="800" CELLPADDING="2">
+	<tr>
+	    <td ALIGN="LEFT" WIDTH="150" NOWRAP><b>
+			</b></td>
+		<td WIDTH="320" NOWRAP ALIGN="CENTER"><b>
+		
+<FORM METHOD="POST" ACTION="BattleMechList.asp?blank=" NAME="thePageIt">Page 
+<SELECT NAME="page" SIZE=1 onChange="window.location.href='BattleMechList.asp?blank=&page='+this[this.selectedIndex].value;" CLASS="DarkSelect">
+	<OPTION VALUE=1 SELECTED>1
+<OPTION VALUE=2>2
+<OPTION VALUE=3>3
+<OPTION VALUE=4>4
+<OPTION VALUE=5>5
+<OPTION VALUE=6>6
+<OPTION VALUE=7>7
+<OPTION VALUE=8>8
+<OPTION VALUE=9>9
+<OPTION VALUE=10>10
+<OPTION VALUE=11>11
+<OPTION VALUE=12>12
+<OPTION VALUE=13>13
+<OPTION VALUE=14>14
+<OPTION VALUE=15>15
+<OPTION VALUE=16>16
+<OPTION VALUE=17>17
+<OPTION VALUE=18>18
+<OPTION VALUE=19>19
+<OPTION VALUE=20>20
+<OPTION VALUE=21>21
+<OPTION VALUE=22>22
+<OPTION VALUE=23>23
+<OPTION VALUE=24>24
+<OPTION VALUE=25>25
+<OPTION VALUE=26>26
+<OPTION VALUE=27>27
+<OPTION VALUE=28>28
+<OPTION VALUE=29>29
+<OPTION VALUE=30>30
+<OPTION VALUE=31>31
+<OPTION VALUE=32>32
+<OPTION VALUE=33>33
+<OPTION VALUE=34>34
+<OPTION VALUE=35>35
+<OPTION VALUE=36>36
+<OPTION VALUE=37>37
+<OPTION VALUE=38>38
+<OPTION VALUE=39>39
+<OPTION VALUE=40>40
+<OPTION VALUE=41>41
+<OPTION VALUE=42>42
+<OPTION VALUE=43>43
+<OPTION VALUE=44>44
+<OPTION VALUE=45>45
+<OPTION VALUE=46>46
+<OPTION VALUE=47>47
+<OPTION VALUE=48>48
+<OPTION VALUE=49>49
+<OPTION VALUE=50>50
+<OPTION VALUE=51>51
+<OPTION VALUE=52>52
+<OPTION VALUE=53>53
+<OPTION VALUE=54>54
+<OPTION VALUE=55>55
+<OPTION VALUE=56>56
+<OPTION VALUE=57>57
+<OPTION VALUE=58>58
+<OPTION VALUE=59>59
+<OPTION VALUE=60>60
+<OPTION VALUE=61>61
+<OPTION VALUE=62>62
+<OPTION VALUE=63>63
+<OPTION VALUE=64>64
+<OPTION VALUE=65>65
+<OPTION VALUE=66>66
+<OPTION VALUE=67>67
+<OPTION VALUE=68>68
+<OPTION VALUE=69>69
+<OPTION VALUE=70>70
+<OPTION VALUE=71>71
+<OPTION VALUE=72>72
+<OPTION VALUE=73>73
+<OPTION VALUE=74>74
+<OPTION VALUE=75>75
+<OPTION VALUE=76>76
+<OPTION VALUE=77>77
+<OPTION VALUE=78>78
+<OPTION VALUE=79>79
+<OPTION VALUE=80>80
+<OPTION VALUE=81>81
+<OPTION VALUE=82>82
+<OPTION VALUE=83>83
+<OPTION VALUE=84>84
+<OPTION VALUE=85>85
+<OPTION VALUE=86>86
+<OPTION VALUE=87>87
+<OPTION VALUE=88>88
+<OPTION VALUE=89>89
+<OPTION VALUE=90>90
+<OPTION VALUE=91>91
+<OPTION VALUE=92>92
+<OPTION VALUE=93>93
+<OPTION VALUE=94>94
+<OPTION VALUE=95>95
+<OPTION VALUE=96>96
+<OPTION VALUE=97>97
+<OPTION VALUE=98>98
+<OPTION VALUE=99>99
+<OPTION VALUE=100>100
+<OPTION VALUE=101>101
+<OPTION VALUE=102>102
+<OPTION VALUE=103>103
+<OPTION VALUE=104>104
+<OPTION VALUE=105>105
+<OPTION VALUE=106>106
+<OPTION VALUE=107>107
+<OPTION VALUE=108>108
+<OPTION VALUE=109>109
+<OPTION VALUE=110>110
+<OPTION VALUE=111>111
+<OPTION VALUE=112>112
+<OPTION VALUE=113>113
+<OPTION VALUE=114>114
+<OPTION VALUE=115>115
+<OPTION VALUE=116>116
+<OPTION VALUE=117>117
+<OPTION VALUE=118>118
+<OPTION VALUE=119>119
+<OPTION VALUE=120>120
+<OPTION VALUE=121>121
+<OPTION VALUE=122>122
+<OPTION VALUE=123>123
+<OPTION VALUE=124>124
+<OPTION VALUE=125>125
+<OPTION VALUE=126>126
+<OPTION VALUE=127>127
+<OPTION VALUE=128>128
+<OPTION VALUE=129>129
+<OPTION VALUE=130>130
+<OPTION VALUE=131>131
+<OPTION VALUE=132>132
+<OPTION VALUE=133>133
+<OPTION VALUE=134>134
+<OPTION VALUE=135>135
+<OPTION VALUE=136>136
+<OPTION VALUE=137>137
+<OPTION VALUE=138>138
+<OPTION VALUE=139>139
+<OPTION VALUE=140>140
+<OPTION VALUE=141>141
+<OPTION VALUE=142>142
+<OPTION VALUE=143>143
+<OPTION VALUE=144>144
+<OPTION VALUE=145>145
+<OPTION VALUE=146>146
+<OPTION VALUE=147>147
+<OPTION VALUE=148>148
+<OPTION VALUE=149>149
+<OPTION VALUE=150>150
+<OPTION VALUE=151>151
+<OPTION VALUE=152>152
+<OPTION VALUE=153>153
+<OPTION VALUE=154>154
+<OPTION VALUE=155>155
+<OPTION VALUE=156>156
+<OPTION VALUE=157>157
+<OPTION VALUE=158>158
+<OPTION VALUE=159>159
+<OPTION VALUE=160>160
+<OPTION VALUE=161>161
+<OPTION VALUE=162>162
+<OPTION VALUE=163>163
+<OPTION VALUE=164>164
+<OPTION VALUE=165>165
+<OPTION VALUE=166>166
+<OPTION VALUE=167>167
+<OPTION VALUE=168>168
+<OPTION VALUE=169>169
+<OPTION VALUE=170>170
+<OPTION VALUE=171>171
+<OPTION VALUE=172>172
+<OPTION VALUE=173>173
+<OPTION VALUE=174>174
+
+</SELECT><!--&nbsp;<INPUT TYPE=SUBMIT VALUE="Go" CLASS="Button">--> of 174
+		</b></font></td></FORM>
+		<td ALIGN="RIGHT" WIDTH="150" NOWRAP><b>
+			
+				<a HREF="BattleMechList.asp?blank=&page=2">Next 30 >></A>
+			</b></td>
+	</tr>
+</table>
+
+<table border="0" cellpadding="2" cellspacing="1" width="100%" class="S7Table">
+
+  <tr>
+    <td Class="Header">Solaris7 BattleMech Technical Readout</td>
+	<td Class="Header" COLSPAN="8" ALIGN="CENTER" NOWRAP>&nbsp;</td>
+  </tr>
+  <tr>
+    <td Class="ColumnHeader"><A HREF="BattleMechList.asp?blank=&Sort=Name&Direction=DESC">BattleMech Name</td>
+    <td Class="ColumnHeader" ALIGN="RIGHT"><A HREF="BattleMechList.asp?blank=&Sort=Tech&Direction=DESC">Tech</td>
+    <td Class="ColumnHeader" ALIGN="RIGHT"><A HREF="BattleMechList.asp?blank=&Sort=Tonnage&Direction=DESC">Tons</td>
+    <td Class="ColumnHeader" ALIGN="CENTER"><A HREF="BattleMechList.asp?blank=&Sort=TechLevel&Direction=DESC">Level</td>
+    <td Class="ColumnHeader" ALIGN="CENTER"><A HREF="BattleMechList.asp?blank=&Sort=Year&Direction=DESC">Year</td>
+    <td Class="ColumnHeader" ALIGN="CENTER">File</td>
+    <td Class="ColumnHeader" ALIGN="CENTER"><A HREF="BattleMechList.asp?blank=&Sort=Rating&Direction=DESC">R</td>
+    <td Class="ColumnHeader" ALIGN="CENTER"><A HREF="BattleMechList.asp?blank=&Sort=ReviewCount&Direction=DESC">#</td>
+    <td Class="ColumnHeader" ALIGN="CENTER"><A HREF="BattleMechList.asp?blank=&Sort=DateCreated&Direction=DESC">Posted</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=8678');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=8678')">Armored Camel&nbsp;AC-5-DT</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">10T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3060</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP>&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">2</td>
+	<td WIDTH="10%" ALIGN="CENTER">7/14/2007</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=5986');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=5986')">CHB-S1&nbsp;Cherub</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">10T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3060</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP><A HREF='/Files/TRO/BattleMechs/CHB-S1[5986].dbm'>dbm</A></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">3</td>
+	<td WIDTH="10%" ALIGN="CENTER">4/8/2006</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=5987');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=5987')">CHB2-1&nbsp;CherubII</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">10T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3060</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP><A HREF='/Files/TRO/BattleMechs/CHB2-1[5987].dbm'>dbm</A></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">2</td>
+	<td WIDTH="10%" ALIGN="CENTER">4/8/2006</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=5988');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=5988')">CHB2-2&nbsp;Cherub II</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">10T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3050</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP><A HREF='/Files/TRO/BattleMechs/CHB2-2[5988].dbm'>dbm</A></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">2</td>
+	<td WIDTH="10%" ALIGN="CENTER">4/8/2006</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=2364');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=2364')">Emu&nbsp;EMU-1</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">10T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3025</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP>&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">4</td>
+	<td WIDTH="10%" ALIGN="CENTER">11/7/2003</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=3994');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=3994')">Maniac&nbsp;MA-I-11</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">10T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3067</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP><A HREF='/Files/TRO/BattleMechs/Maniac[3994].dbm'>dbm</A></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">1</td>
+	<td WIDTH="10%" ALIGN="CENTER">6/18/2005</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=436');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=436')">Micromech&nbsp;MRM-1</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">10T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3060</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP>&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">1</td>
+	<td WIDTH="10%" ALIGN="CENTER">10/26/2004</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=7188');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=7188')">MITE&nbsp;MTE-12C</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">10T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">1</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">2750</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP>&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">2</td>
+	<td WIDTH="10%" ALIGN="CENTER">9/23/2006</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=7190');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=7190')">Mole&nbsp;MOL-7a</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">10T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">2</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3026</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP>&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">1</td>
+	<td WIDTH="10%" ALIGN="CENTER">9/23/2006</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=7193');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=7193')">Pocket Rocket&nbsp;XG-11</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">10T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3067</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP>&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">1</td>
+	<td WIDTH="10%" ALIGN="CENTER">9/23/2006</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=8767');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=8767')">Termite&nbsp;1</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">10T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">1</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3026</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP>&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">2</td>
+	<td WIDTH="10%" ALIGN="CENTER">8/7/2007</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=5264');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=5264')">Untouchable&nbsp;ENESS</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">10T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3067</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP><A HREF='/Files/TRO/BattleMechs/Untouchable[5264].hmp'>hmp</A></td>
+	<td ALIGN="CENTER">5</td>
+	<td ALIGN="CENTER">6</td>
+	<td WIDTH="10%" ALIGN="CENTER">1/11/2006</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=3945');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=3945')"> Wasp &nbsp;MK I</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">15T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">2</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3067</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP>&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">1</td>
+	<td WIDTH="10%" ALIGN="CENTER">6/10/2005</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=7189');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=7189')">Agent&nbsp;AGE-11a</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">15T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">2</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3050</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP>&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">1</td>
+	<td WIDTH="10%" ALIGN="CENTER">9/23/2006</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=4650');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=4650')">APU&nbsp;J-77</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">15T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3025</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP><A HREF='/Files/TRO/BattleMechs/APU[4650].dbm'>dbm</A></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">4</td>
+	<td WIDTH="10%" ALIGN="CENTER">9/29/2005</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=8768');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=8768')">Chigger&nbsp;1</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">15T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">1</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3025</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP>&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">1</td>
+	<td WIDTH="10%" ALIGN="CENTER">8/7/2007</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=8509');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=8509')">COP&nbsp;CP-1</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">15T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">1</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3025</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP>&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">2</td>
+	<td WIDTH="10%" ALIGN="CENTER">5/27/2007</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=7927');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=7927')">Fox's Luck&nbsp;7 Alpha</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">15T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3060</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP>&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">2</td>
+	<td WIDTH="10%" ALIGN="CENTER">2/12/2007</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=1398');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=1398')">Guard Dog&nbsp;GDG-1</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">15T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">2750</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP><A HREF='/Files/TRO/BattleMechs/Guard_Dog[1398].bmi'>bmi</A></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">2</td>
+	<td WIDTH="10%" ALIGN="CENTER">9/5/2003</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=147');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=147')">Hornet&nbsp;VIF-1X</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">15T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3050</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP>&nbsp;</td>
+	<td ALIGN="CENTER">4</td>
+	<td ALIGN="CENTER">5</td>
+	<td WIDTH="10%" ALIGN="CENTER">12/14/2003</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=6692');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=6692')">Kammwalze&nbsp;KMW-ITW-01</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">15T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3060</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP>&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">2</td>
+	<td WIDTH="10%" ALIGN="CENTER">7/31/2006</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=3187');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=3187')">Rabbit&nbsp;RAB-X</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">15T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3025</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP><A HREF='/Files/TRO/BattleMechs/Rabbit[3187].dbm'>dbm</A></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">1</td>
+	<td WIDTH="10%" ALIGN="CENTER">6/22/2004</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=5385');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=5385')">Rat&nbsp;R-1-T</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">15T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">1</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3025</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP>&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">3</td>
+	<td WIDTH="10%" ALIGN="CENTER">1/22/2006</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=1311');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=1311')">Sokorr&nbsp;BI-SKR-15</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">15T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3060</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP>&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">1</td>
+	<td WIDTH="10%" ALIGN="CENTER">6/2/2004</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=1301');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=1301')">Sokorr&nbsp;BI-SKR-16</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">15T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3060</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP>&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">1</td>
+	<td WIDTH="10%" ALIGN="CENTER">6/2/2004</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=8387');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=8387')">Urban Tyrant&nbsp;UT-00</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">15T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3060</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP>&nbsp;</td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">4</td>
+	<td WIDTH="10%" ALIGN="CENTER">5/8/2007</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=1752');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=1752')">XLF-1S&nbsp;---</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">15T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">3</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">2750</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP>&nbsp;</td>
+	<td ALIGN="CENTER">5</td>
+	<td ALIGN="CENTER">2</td>
+	<td WIDTH="10%" ALIGN="CENTER">8/30/2004</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=6681');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=6681')">"Rebel"&nbsp;XX-1X</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">20T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">1</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3025</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP>&nbsp;</td>
+	<td ALIGN="CENTER">5</td>
+	<td ALIGN="CENTER">3</td>
+	<td WIDTH="10%" ALIGN="CENTER">7/29/2006</td>
+  </tr>
+
+  <tr class="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=3675');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=3675')">Antlion&nbsp;AAT-1X</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">20T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">1</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3026</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP><A HREF='/Files/TRO/BattleMechs/Antlion[3675].dbm'>dbm</A></td>
+	<td ALIGN="CENTER"><FONT COLOR='#666666'>0</FONT></td>
+	<td ALIGN="CENTER">1</td>
+	<td WIDTH="10%" ALIGN="CENTER">5/4/2005</td>
+  </tr>
+
+  <tr class="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick = "startPopUp('BattleMechInfo.asp?ID=4714');">
+    <td WIDTH="64%">
+    
+    <a HREF="javascript:startPopUp('BattleMechInfo.asp?ID=4714')">B-2000&nbsp;Light Mech</a></font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">IS</font></td>
+	<td NOWRAP ALIGN="RIGHT" WIDTH="6%">20T</font></td>
+	<td NOWRAP ALIGN="CENTER" WIDTH="6%">1</font></td>
+    <td NOWRAP ALIGN="CENTER" WIDTH="8%">3025</font></td>
+	<td WIDTH="6%" ALIGN="CENTER" NOWRAP><A HREF='/Files/TRO/BattleMechs/B-2000[4714].hmp'>hmp</A></td>
+	<td ALIGN="CENTER">5</td>
+	<td ALIGN="CENTER">3</td>
+	<td WIDTH="10%" ALIGN="CENTER">10/19/2005</td>
+  </tr>
+
+	</td>
+  </tr>
+</table>
+
+<table BORDER="0" WIDTH="800" CELLPADDING="2">
+	<tr>
+	    <td ALIGN="LEFT" WIDTH="150" NOWRAP><b>
+			</b></td>
+		<td WIDTH="320" NOWRAP ALIGN="CENTER"><b>
+		
+<FORM METHOD="POST" ACTION="BattleMechList.asp?blank=" NAME="thePageIt">Page 
+<SELECT NAME="page" SIZE=1 onChange="window.location.href='BattleMechList.asp?blank=&page='+this[this.selectedIndex].value;" CLASS="DarkSelect">
+	<OPTION VALUE=1 SELECTED>1
+<OPTION VALUE=2>2
+<OPTION VALUE=3>3
+<OPTION VALUE=4>4
+<OPTION VALUE=5>5
+<OPTION VALUE=6>6
+<OPTION VALUE=7>7
+<OPTION VALUE=8>8
+<OPTION VALUE=9>9
+<OPTION VALUE=10>10
+<OPTION VALUE=11>11
+<OPTION VALUE=12>12
+<OPTION VALUE=13>13
+<OPTION VALUE=14>14
+<OPTION VALUE=15>15
+<OPTION VALUE=16>16
+<OPTION VALUE=17>17
+<OPTION VALUE=18>18
+<OPTION VALUE=19>19
+<OPTION VALUE=20>20
+<OPTION VALUE=21>21
+<OPTION VALUE=22>22
+<OPTION VALUE=23>23
+<OPTION VALUE=24>24
+<OPTION VALUE=25>25
+<OPTION VALUE=26>26
+<OPTION VALUE=27>27
+<OPTION VALUE=28>28
+<OPTION VALUE=29>29
+<OPTION VALUE=30>30
+<OPTION VALUE=31>31
+<OPTION VALUE=32>32
+<OPTION VALUE=33>33
+<OPTION VALUE=34>34
+<OPTION VALUE=35>35
+<OPTION VALUE=36>36
+<OPTION VALUE=37>37
+<OPTION VALUE=38>38
+<OPTION VALUE=39>39
+<OPTION VALUE=40>40
+<OPTION VALUE=41>41
+<OPTION VALUE=42>42
+<OPTION VALUE=43>43
+<OPTION VALUE=44>44
+<OPTION VALUE=45>45
+<OPTION VALUE=46>46
+<OPTION VALUE=47>47
+<OPTION VALUE=48>48
+<OPTION VALUE=49>49
+<OPTION VALUE=50>50
+<OPTION VALUE=51>51
+<OPTION VALUE=52>52
+<OPTION VALUE=53>53
+<OPTION VALUE=54>54
+<OPTION VALUE=55>55
+<OPTION VALUE=56>56
+<OPTION VALUE=57>57
+<OPTION VALUE=58>58
+<OPTION VALUE=59>59
+<OPTION VALUE=60>60
+<OPTION VALUE=61>61
+<OPTION VALUE=62>62
+<OPTION VALUE=63>63
+<OPTION VALUE=64>64
+<OPTION VALUE=65>65
+<OPTION VALUE=66>66
+<OPTION VALUE=67>67
+<OPTION VALUE=68>68
+<OPTION VALUE=69>69
+<OPTION VALUE=70>70
+<OPTION VALUE=71>71
+<OPTION VALUE=72>72
+<OPTION VALUE=73>73
+<OPTION VALUE=74>74
+<OPTION VALUE=75>75
+<OPTION VALUE=76>76
+<OPTION VALUE=77>77
+<OPTION VALUE=78>78
+<OPTION VALUE=79>79
+<OPTION VALUE=80>80
+<OPTION VALUE=81>81
+<OPTION VALUE=82>82
+<OPTION VALUE=83>83
+<OPTION VALUE=84>84
+<OPTION VALUE=85>85
+<OPTION VALUE=86>86
+<OPTION VALUE=87>87
+<OPTION VALUE=88>88
+<OPTION VALUE=89>89
+<OPTION VALUE=90>90
+<OPTION VALUE=91>91
+<OPTION VALUE=92>92
+<OPTION VALUE=93>93
+<OPTION VALUE=94>94
+<OPTION VALUE=95>95
+<OPTION VALUE=96>96
+<OPTION VALUE=97>97
+<OPTION VALUE=98>98
+<OPTION VALUE=99>99
+<OPTION VALUE=100>100
+<OPTION VALUE=101>101
+<OPTION VALUE=102>102
+<OPTION VALUE=103>103
+<OPTION VALUE=104>104
+<OPTION VALUE=105>105
+<OPTION VALUE=106>106
+<OPTION VALUE=107>107
+<OPTION VALUE=108>108
+<OPTION VALUE=109>109
+<OPTION VALUE=110>110
+<OPTION VALUE=111>111
+<OPTION VALUE=112>112
+<OPTION VALUE=113>113
+<OPTION VALUE=114>114
+<OPTION VALUE=115>115
+<OPTION VALUE=116>116
+<OPTION VALUE=117>117
+<OPTION VALUE=118>118
+<OPTION VALUE=119>119
+<OPTION VALUE=120>120
+<OPTION VALUE=121>121
+<OPTION VALUE=122>122
+<OPTION VALUE=123>123
+<OPTION VALUE=124>124
+<OPTION VALUE=125>125
+<OPTION VALUE=126>126
+<OPTION VALUE=127>127
+<OPTION VALUE=128>128
+<OPTION VALUE=129>129
+<OPTION VALUE=130>130
+<OPTION VALUE=131>131
+<OPTION VALUE=132>132
+<OPTION VALUE=133>133
+<OPTION VALUE=134>134
+<OPTION VALUE=135>135
+<OPTION VALUE=136>136
+<OPTION VALUE=137>137
+<OPTION VALUE=138>138
+<OPTION VALUE=139>139
+<OPTION VALUE=140>140
+<OPTION VALUE=141>141
+<OPTION VALUE=142>142
+<OPTION VALUE=143>143
+<OPTION VALUE=144>144
+<OPTION VALUE=145>145
+<OPTION VALUE=146>146
+<OPTION VALUE=147>147
+<OPTION VALUE=148>148
+<OPTION VALUE=149>149
+<OPTION VALUE=150>150
+<OPTION VALUE=151>151
+<OPTION VALUE=152>152
+<OPTION VALUE=153>153
+<OPTION VALUE=154>154
+<OPTION VALUE=155>155
+<OPTION VALUE=156>156
+<OPTION VALUE=157>157
+<OPTION VALUE=158>158
+<OPTION VALUE=159>159
+<OPTION VALUE=160>160
+<OPTION VALUE=161>161
+<OPTION VALUE=162>162
+<OPTION VALUE=163>163
+<OPTION VALUE=164>164
+<OPTION VALUE=165>165
+<OPTION VALUE=166>166
+<OPTION VALUE=167>167
+<OPTION VALUE=168>168
+<OPTION VALUE=169>169
+<OPTION VALUE=170>170
+<OPTION VALUE=171>171
+<OPTION VALUE=172>172
+<OPTION VALUE=173>173
+<OPTION VALUE=174>174
+
+</SELECT><!--&nbsp;<INPUT TYPE=SUBMIT VALUE="Go" CLASS="Button">--> of 174
+		</b></font></td></FORM>
+		<td ALIGN="RIGHT" WIDTH="150" NOWRAP><b>
+			
+				<a HREF="BattleMechList.asp?blank=&page=2">Next 30 >></A>
+			</b></td>
+	</tr>
+</table>
+		<!--</td>	  </tr>	</table>--><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a HREF="#TopOfPage"><img SRC="/Boards/images/icon_go_up.gif" BORDER="0"></a></td>
+    <td><span class="Copyright">Copyright © 2007 Solaris7 Industries.&nbsp; All Rights Reserved</span></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+    <br><span class="Copyright">WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video 
+    and/or any proprietary material used in connection with the game <b><i>Classic BattleTech</i></b>. WizKids, LLC has granted permission to 
+    Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but 
+    does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever.</span></td>
+  </tr>
+</table>
+<a href="http://www.milonic.com" class="Milonic">http://www.milonic.com</a>
+<script src="http://www.google-analytics.com/urchin.js" type="text/javascript">
+</script>
+<script type="text/javascript">
+_uacct = "UA-50063-2";
+//urchinTracker();
+</script>
+</body>
+</html>
+</body>
+</html>

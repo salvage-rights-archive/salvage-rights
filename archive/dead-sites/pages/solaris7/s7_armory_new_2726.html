@@ -1,0 +1,1593 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+	<title>
+		Tartarus Station Armory
+	</title>
+	<meta name="description" content="Solaris7, The Gaming World: Information for Classic Battletech Communities" />
+	<meta name="keywords" content="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,
+	clan,clans,federation,commonwealth,suns,lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,
+	draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,periphery,inner,sphere,merc,mercs,
+	mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+	solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,
+	myomer,castle,brian,first,lord,exodus,civil,succession,general,aleksandr,terra,
+	precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,hanse,victor,tukayyid,sun,tzu,
+	warlord,wardens,crusaders,dragoons,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game," />
+	<meta name="author" content="George 'Skyhigh' Blouin" />
+
+	<script src="http://code.jquery.com/jquery-1.8.3.min.js" type="text/javascript"></script>
+	<script src="http://code.jquery.com/ui/1.8.24/jquery-ui.min.js" type="text/javascript"></script>
+	<script src="/includes/jquery/jquery.bgiframe.pack.js" type="text/javascript"></script>
+	<script src="/includes/jquery/jquery.tooltip.pack.js" type="text/javascript"></script>
+	<script src="/includes/jquery/jquery.idTabs.pack.js" type="text/javascript"></script>
+	<!--<script src="/includes/jquery/jquery.corner.js" type="text/javascript"></script>-->
+	<script src="/includes/jquery/jquery-calendar.pack.js" type="text/javascript"></script>
+	<script src="/includes/jquery/jquery.wresize.js" type="text/javascript"></script>
+	<!--<script src="/includes/jquery/ui.core.js" type="text/javascript"></script>
+	<script src="/includes/jquery/ui.tabs.js" type="text/javascript"></script>-->
+	<script src="/includes/jquery/jquery.fancybox-1.3.4.pack.js" type="text/javascript"></script>
+
+	<script type="text/javascript" src="/includes/js/sidebar.js"></script>
+	<script type="text/javascript" src="/Includes/js/Solaris7.js"></script>
+	<script type="text/javascript" src="/Includes/Menu/milonic_src.js"></script>
+	<script type="text/javascript" src="/Includes/Menu/mmenudom.js"></script>
+	<script type="text/javascript" src="/Includes/Menu/menu_data.js"></script>
+	<!--[if lt IE 7.]>
+	<script defer type="text/javascript" src="/Includes/JS/pngfix.js"></script>
+	<![endif]-->
+
+	<link href="/Includes/css/Solaris7.css" type="text/css" rel="stylesheet" />
+	<link href="/Includes/css/jquery-calendar.css" type="text/css" rel="stylesheet" />
+	<link href="http://code.jquery.com/ui/1.8.24/themes/black-tie/jquery-ui.css" type="text/css" rel="stylesheet" />
+	<link href="/Includes/css/solaris7-ui-theme.css" type="text/css" rel="stylesheet" />
+	<link href="/includes/css/jquery.fancybox-1.2.6.css" type="text/css" rel="Stylesheet" />
+	<script type="text/javascript">
+		var _gaq = _gaq || [];
+		_gaq.push(['_setAccount', 'UA-50063-2']);
+		_gaq.push(['_trackPageview']);
+
+		(function () {
+			var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+			ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+			var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+		})();
+	</script>
+</head>
+
+<body onload="drawMenus(); urchinTracker('/Tartarus_Station_Armory.asp');">
+
+<table border="0" cellpadding="0" cellspacing="0" width="990" style="margin: 5px 0 0 0;">
+	<thead id="Site">
+	<tr>
+		<td valign="top">
+			<div class="Left">
+				<form method="post" action="/Search.asp" id="form1" name="form1">
+				<input type="text" id="EngineString" name="SearchString" value="" /><br />
+				<input type="submit" id="EngineBtn" value="Site Search" class="Button" name="EngineBtn" />
+				</form>
+			</div>
+		</td>
+		<td valign="top" width="840">
+			<div style="z-index:10; position:absolute; left:910px;">
+				<form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+				<input type="hidden" name="cmd" value="_s-xclick" />
+				<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but11.gif" name="submit" alt="Make payments with PayPal - it's fast, free and secure!" />
+				<input type="hidden" name="encrypted" value="-----BEGIN PKCS7-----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-----END PKCS7-----
+				" />
+				<a href="/Donations.asp"><img src="/images/icons/16/help.png" height="16" width="16" alt="Donate" title="Why Donate to Solaris7" border="0" /></a>
+				</form>
+			</div>
+			<a href="/"><img src="/images/website/HeaderLeft2.gif" width="145" height="100" border="0" alt="" />
+			<img src="/images/website/HeaderCenter2.jpg" width="480" height="100" border="0" alt="" />
+			<img src="/images/website/HeaderRight2.gif" width="145" height="100" border="0" alt="" /></a>
+			<div>
+				<ul id="Nav">
+					<li><a href="/NewAdditions.asp">Additions</a></li>
+					<li><a href="/Boards/">Comms</a></li>
+					<li><a href="/Armory/">Armories</a></li>
+					<li><a href="/TRO/HTMLBattleMech/">TROs</a></li>
+					<li><a href="/Fiction/">Fiction</a></li>
+					<li><a href="/Planets/">Planetary</a></li>
+					<li><a href="/Links/">Websites</a></li>
+					<li><a href="/Gallery/">Gallery</a></li>
+					<li><a href="/Files/Downloads/">Downloads</a></li>
+					<li><a href="/Members/">Members</a></li>
+				</ul>
+			</div>
+		</td>
+	</tr>
+	</thead>
+	<tbody>
+  <tr>
+    <td align="center" valign="top" width="150">
+    <img border="0" src="/images/website/Nav-Top.gif" width="150" height="25" alt="" /><br />
+    <img src="/images/website/Nav-Members.gif" id="Members" name="Members" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Members1', 'Members', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Communications.gif" id="Comm" name="Comm" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Communications4', 'Comm', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Armory.gif" id="Armory" name="Armory" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Armory5', 'Armory', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-TechReadout.gif" id="TRO" name="TRO" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Technical Readouts32', 'TRO', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Fiction.gif" id="Fiction" name="Fiction" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Fiction33', 'Fiction', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Planet.gif" id="Planet" name="Planet" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Planetary Database34', 'Planet', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Links.gif" id="Link" name="Link" border="0" height="25" width="150" alt=""
+		onmouseover="popup('Website Links35', 'Link', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Gallery.gif" id="Image" name="Image" border="0" height="25" width="150" alt=""
+	    onmouseover="popup('Image Gallery36', 'Image', -20, 150);" onmouseout="popdown();" /><br />
+	<img src="/images/website/Nav-Downloads.gif" id="Download" name="Download" border="0" height="25" width="150" alt=""
+	    onmouseover="popup('Downloads37', 'Download', -20, 150);" onmouseout="popdown();" /><br />
+	<a href="/NewAdditions.asp"><img src="/images/website/Nav-NewAdditions.gif" border="0" height="25" width="150" alt="" /></a><br />
+	<!--<img src="/images/website/Nav-Ladder.gif" id="Ladder" name="Ladder" border="0" height="25" width="150" alt=""
+		onmouseover="popup('MegaMek Ladder40', 'Ladder', -20, 150);" onmouseout="popdown();" /><br />-->
+    <!--
+    <script>
+    
+    </script>
+    
+	<noscript>
+	
+	</noscript>
+	-->
+
+    <img border="0" src="/images/website/Nav-Bottom.gif" width="150" height="25" alt="" />
+    <div class="CurUsers">	<b><a href="/Members/MemberProfile.asp?ID=3721">Ice_Lion</a></b> @ 23:38:58</div><div class="CurUsers">	<b><a href="/Members/MemberProfile.asp?ID=12">Thunder</a></b> @ 23:31:31</div><div class="CurUsers">	<b><a href="/Members/MemberProfile.asp?ID=2161">ammoman</a></b> @ 23:31:17</div>
+    <a href="http://www.classicbattletech.com/" target="_new"><img src="/Images/Sites/CBT.gif" border="0" alt="" /></a>
+	<br /><br />
+    <a href="http://www.battlecorps.com/" target="_new"><img src="/Images/Sites/Battlecorps.gif" border="0" alt="" /></a>
+    <br /><br />
+    <a href="http://www.catalystgamelabs.com/" target="_new"><img src="/Images/Sites/catalyst_logo.png" border="0" alt="" /></a>
+    <br /><br />
+    </td>
+    <td valign="top" align="left" width="840">
+    <div>
+		<div class="RightFloat"></div>
+		<div class="RightFloat">
+			
+		</div>
+		<div class="LeftFloat">
+			<a href="/Printable.asp?Page=/Armory/ArmoryInfo.asp&amp;QS=ID%3D2726"><img src="/Boards/images/icon_print.gif" width="16" height="17" border="0" alt="" /></a>
+		</div>
+		<div class="LeftFloat" style="margin-left: 10px;">
+			<a class="Chat" href="http://widget.mibbit.com/?settings=af659df681a97151db2ddc7b015cf83b&server=irc.Mibbit.Net&channel=%23Solaris7" target="_blank">Chat Now!</a>
+		</div>
+    </div>
+    <a name="TopOfPage"></a><br />
+    <img src="/images/website/trans.gif" width="840" height="1" border="0" alt="" />
+<script type="text/javascript">
+	$(document).ready(function() {
+		switch ('') {
+			case "TRO_BattleMech_HTML":
+				$("#Tabs > ul").tabs("select", 1);
+				break;
+			case "TRO_Vehicle":
+				$("#Tabs > ul").tabs("select", 2);
+				break;
+			case "TRO_AerospaceFighter":
+				$("#Tabs > ul").tabs("select", 3);
+				break;
+			case "TRO_Spaceship":
+				$("#Tabs > ul").tabs("select", 4);
+				break;
+			case "TRO_BattleArmor":
+				$("#Tabs > ul").tabs("select", 5);
+				break;
+			case "TRO_Protomech":
+				$("#Tabs > ul").tabs("select", 6);
+				break;
+			case "Miniature":
+				$("#Tabs > ul").tabs("select", 7);
+				break;
+		}
+	});
+</script>
+
+<h1>Tartarus Station</h1>
+<div class="PadSmall">CEO: <a href="/Members/MemberProfile.asp?ID=1676">User S.D.</a></div>
+<div class="PadSmall">Location: <a class="NewsLink" href="/Planets/PlanetInfo.asp?ID=1394">New Avalon</a></div>
+<div class="PadSmall">Founded: 4/24/2014</div>
+<div class="PadSmall">Data Updated: 5/13/2014</div>
+<br clear="all" />
+<img class="Right" style="padding:2px; display: inline;" src="http://www.sarna.net/wiki/images/6/65/Federated_Suns_Logo.png" border="0" alt="" /><p><em>&nbsp;    &nbsp; &nbsp; &nbsp;I love a good mystery story. Some of you might be surprised to hear that, but it's true; I love stories of strange happenings and unexplained disappearances. I guess that in my line of work you see enough strange things cross your desk that it starts to bleed into the rest of your life. I like everything from locked-room murder mysteries to classic tales of hard-boiled, pre-Diaspora private detectives. I love trying to work out the mystery before the final chapter, testing my wits against some often long-dead writer; helps keep my mind in shape. So yes, I have heard the stories about </em>Tartarus Station<em>, although I'd bet good money that many if not most of you haven't.<br />
+&nbsp;    &nbsp; &nbsp; &nbsp;If the stories are to be believed, </em>Tartarus Station<em> is the code-name for a secret anchorage that the Armed Forces of the Federated Suns has maintained somewhere in the Crucis March since before the fall of the original Star League that plays home to a so-called 'Ghost Fleet' of badly damaged but possibly repairable warships that the Davion's have been hoarding down the centuries in the hopes that they might one day be repairable, as well as discarded prototypes and secret-builds.<br />
+&nbsp;    &nbsp; &nbsp; &nbsp;So grab your favourite magnifying glass, pipe and deerstalker hat as we delve into yet another mystery...</em><br />
+-Starling&nbsp;</p>
+<br clear="all" />
+<br />
+	<div id="Spaceships" class="Armory"><table class="tablesorter" cellpadding="2" cellspacing="1" border="0" width="100%">
+<thead>
+<tr><td colspan="9" class="Header">Spaceship</td></tr>
+<tr>
+<th 	class="ColumnHeader text-left" 	align="left" >
+<a class="ColumnHeader text-left" href="?Sort=Name&amp;Direction=DESC&amp;Table=TRO_Spaceship&ID=2726" > 
+Name
+</a>
+</th>
+<th 	class="ColumnHeader text-left text-right" 	align="right" >
+<a class="ColumnHeader text-left text-right" href="?Sort=vTechnology&amp;Direction=DESC&amp;Table=TRO_Spaceship&ID=2726" > 
+Technology
+</a>
+</th>
+<th 	class="ColumnHeader text-left text-right text-right" 	align="right" >
+<a class="ColumnHeader text-left text-right text-right" href="?Sort=Tonnage&amp;Direction=DESC&amp;Table=TRO_Spaceship&ID=2726" > 
+Tonnage
+</a>
+</th>
+<th 	class="ColumnHeader text-left text-right text-right text-center" 	align="center" >
+<a class="ColumnHeader text-left text-right text-right text-center" href="?Sort=TechLevel&amp;Direction=DESC&amp;Table=TRO_Spaceship&ID=2726" > 
+Level
+</a>
+</th>
+<th 	class="ColumnHeader text-left text-right text-right text-center text-center" 	align="center" >
+<a class="ColumnHeader text-left text-right text-right text-center text-center" href="?Sort=vTROYear&amp;Direction=DESC&amp;Table=TRO_Spaceship&ID=2726" > 
+Year
+</a>
+</th>
+<th 	class="ColumnHeader text-left text-right text-right text-center text-center text-center" 	align="center" >
+<a class="ColumnHeader text-left text-right text-right text-center text-center text-center" href="?Sort=Rating&amp;Direction=DESC&amp;Table=TRO_Spaceship&ID=2726" > 
+R
+</a>
+</th>
+<th 	class="ColumnHeader text-left text-right text-right text-center text-center text-center text-center" 	align="center" >
+<a class="ColumnHeader text-left text-right text-right text-center text-center text-center text-center" href="?Sort=ReviewCount&amp;Direction=DESC&amp;Table=TRO_Spaceship&ID=2726" > 
+#
+</a>
+</th>
+<th 	class="ColumnHeader text-left text-right text-right text-center text-center text-center text-center text-right" 	align="right" >
+<a class="ColumnHeader text-left text-right text-right text-center text-center text-center text-center text-right" href="?Sort=DateCreated&amp;Direction=DESC&amp;Table=TRO_Spaceship&ID=2726" > 
+Posted
+</a>
+</th>
+<th 	class="ColumnHeader text-left text-right text-right text-center text-center text-center text-center text-right text-right" 	align="right" >
+<a class="ColumnHeader text-left text-right text-right text-center text-center text-center text-center text-right text-right" href="?Sort=Views&amp;Direction=DESC&amp;Table=TRO_Spaceship&ID=2726" > 
+Views
+</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=1600');" 
+
+>
+
+<td
+ align="left" 
+>
+Confederate class Habitat&nbsp;
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+1900T
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+3057
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+4/24/2014
+</td>
+<td
+ align="right" 
+>
+129
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=1606');" 
+
+>
+
+<td
+ align="left" 
+>
+Belfast class Corvette&nbsp;
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+190000T
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+3057
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="right" 
+>
+5/13/2014
+</td>
+<td
+ align="right" 
+>
+137
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=1599');" 
+
+>
+
+<td
+ align="left" 
+>
+Star Lord class Station&nbsp;
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+274000T
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="center" 
+>
+3057
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+4/24/2014
+</td>
+<td
+ align="right" 
+>
+127
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=1604');" 
+
+>
+
+<td
+ align="left" 
+>
+Renown class Battle Carrier&nbsp;
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+300000T
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+3057
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+4/24/2014
+</td>
+<td
+ align="right" 
+>
+140
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=1605');" 
+
+>
+
+<td
+ align="left" 
+>
+Renown II class Assault Carrier &nbsp;
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+300000T
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+3085
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+4/24/2014
+</td>
+<td
+ align="right" 
+>
+187
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=1597');" 
+
+>
+
+<td
+ align="left" 
+>
+Ajax class Destroyer&nbsp;
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+450000T
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+3057
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+4/24/2014
+</td>
+<td
+ align="right" 
+>
+110
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=1614');" 
+
+>
+
+<td
+ align="left" 
+>
+Lionheart class Destroyer &nbsp;
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+580000T
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+3075
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+8/29/2014
+</td>
+<td
+ align="right" 
+>
+259
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=1602');" 
+
+>
+
+<td
+ align="left" 
+>
+Conestoga class Light Cruiser &nbsp;
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+600000T
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+3057
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+4/24/2014
+</td>
+<td
+ align="right" 
+>
+125
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=1601');" 
+
+>
+
+<td
+ align="left" 
+>
+Chamberlain class Frigate&nbsp;
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+650000T
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+3057
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+4/24/2014
+</td>
+<td
+ align="right" 
+>
+111
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=1622');" 
+
+>
+
+<td
+ align="left" 
+>
+Star Knight class Heavy Cruiser&nbsp;
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+750000T
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+3085
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="right" 
+>
+11/19/2014
+</td>
+<td
+ align="right" 
+>
+152
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=1608');" 
+
+>
+
+<td
+ align="left" 
+>
+Longbow class Cruiser&nbsp;
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+760000T
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+3067
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+5/14/2014
+</td>
+<td
+ align="right" 
+>
+181
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=1615');" 
+
+>
+
+<td
+ align="left" 
+>
+Anson class Heavy Frigate&nbsp;
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+780000T
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+3085
+</td>
+<td
+ align="center" 
+>
+5
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="right" 
+>
+11/7/2014
+</td>
+<td
+ align="right" 
+>
+203
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=1607');" 
+
+>
+
+<td
+ align="left" 
+>
+Nike class Cruiser &nbsp;
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+780000T
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+3057
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+5/13/2014
+</td>
+<td
+ align="right" 
+>
+136
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=1598');" 
+
+>
+
+<td
+ align="left" 
+>
+Federation class Battlecruiser&nbsp;
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+800000T
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+3057
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+4/24/2014
+</td>
+<td
+ align="right" 
+>
+144
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=1624');" 
+
+>
+
+<td
+ align="left" 
+>
+Argo class Shipyard&nbsp;Argo Station
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+1000000T
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+3076
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+11/28/2014
+</td>
+<td
+ align="right" 
+>
+118
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=1595');" 
+
+>
+
+<td
+ align="left" 
+>
+Tartarus Station&nbsp;
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+1000000T
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+2750
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+4/24/2014
+</td>
+<td
+ align="right" 
+>
+133
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=1596');" 
+
+>
+
+<td
+ align="left" 
+>
+Columbia class Battleship&nbsp;
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+1530000T
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+3057
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="right" 
+>
+4/24/2014
+</td>
+<td
+ align="right" 
+>
+174
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=1621');" 
+
+>
+
+<td
+ align="left" 
+>
+Duke class Battleship&nbsp;FSS Maharaja of Basantapur
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+1560000T
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+3085
+</td>
+<td
+ align="center" 
+>
+5
+</td>
+<td
+ align="center" 
+>
+1
+</td>
+<td
+ align="right" 
+>
+11/14/2014
+</td>
+<td
+ align="right" 
+>
+379
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=1623');" 
+
+>
+
+<td
+ align="left" 
+>
+Arcology class Space Station&nbsp;
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+2000000T
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+3085
+</td>
+<td
+ align="center" 
+>
+4
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="right" 
+>
+11/20/2014
+</td>
+<td
+ align="right" 
+>
+191
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=1620');" 
+
+>
+
+<td
+ align="left" 
+>
+Brahma class Foundry Ship&nbsp;SLS Brahma
+</td>
+<td
+ align="right" 
+>
+Inner Sphere
+</td>
+<td
+ align="right" 
+>
+2300000T
+</td>
+<td
+ align="center" 
+>
+2
+</td>
+<td
+ align="center" 
+>
+3085
+</td>
+<td
+ align="center" 
+>
+4
+</td>
+<td
+ align="center" 
+>
+4
+</td>
+<td
+ align="right" 
+>
+11/14/2014
+</td>
+<td
+ align="right" 
+>
+380
+</td>
+</tr>
+</tbody>
+</table>
+</div><div id="Miniatures" class="Armory"><table class="tablesorter" cellpadding="2" cellspacing="1" border="0" width="100%">
+<thead>
+<tr><td colspan="5" class="Header">Miniature</td></tr>
+<tr>
+<th 	class="ColumnHeader text-left" 	align="left" >
+<a class="ColumnHeader text-left" href="?Sort=&amp;Direction=DESC&amp;Table=Miniature&ID=2726" > 
+Preview
+</a>
+</th>
+<th 	class="ColumnHeader text-left text-left" 	align="left" >
+<a class="ColumnHeader text-left text-left" href="?Sort=&amp;Direction=DESC&amp;Table=Miniature&ID=2726" > 
+Info
+</a>
+</th>
+<th 	class="ColumnHeader text-left text-left text-center" 	align="center" >
+<a class="ColumnHeader text-left text-left text-center" href="?Sort=Views&amp;Direction=DESC&amp;Table=Miniature&ID=2726" > 
+V
+</a>
+</th>
+<th 	class="ColumnHeader text-left text-left text-center text-center" 	align="center" >
+<a class="ColumnHeader text-left text-left text-center text-center" href="?Sort=Rating&amp;Direction=DESC&amp;Table=Miniature&ID=2726" > 
+R
+</a>
+</th>
+<th 	class="ColumnHeader text-left text-left text-center text-center text-center" 	align="center" >
+<a class="ColumnHeader text-left text-left text-center text-center text-center" href="?Sort=ReviewCount&amp;Direction=DESC&amp;Table=Miniature&ID=2726" > 
+#
+</a>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Miniature/MiniatureInfo.asp?ID=891';" 
+
+>
+
+<td
+ align="left" 
+>
+<img src="/files/members/1676/32nd_Pursuit_Squadron.jpg" width="100" border="0" alt="32nd Pursuit Squadron, Third Fleet, SLDF" />
+</td>
+<td
+ align="left" 
+>
+32nd Pursuit Squadron, Third Fleet, SLDF (Custom Miniature)<br />SLS William Halsey (Texas class Battleship)
+SLS Port Hope (Black Lion class Battlecruiser)
+SLS River Plate (Black Lion class Battlecruiser)
+
+     Perhaps the biggest surprise supposedly hidden at Tartarus Station, the 32nd Pursuit Squadron (also known as the The Battle of Surigao Strait Squadron), was at the time the Star League fell assigned to guard the shipyards in orbit of New Rhodes III. These ships and their crews decided to remain on station even as the Star League fell, hoping to protect the critical important world in the hope that the Terran Hegemony might somehow recover and survive.
+
+     Unfortunately for them, it didn't, and the chaos and brutality of the First Succession War saw New Rhodes III attacked multiple times by the navies of the Successor States and independent, pirate factions. With the shipyards lost, the survivors of the 32nd Pursuit Squadron gathered as many JumpShips and DropShips as they could and fled the system, taking their dependants and other former SLDF personnel and civilians with them as they could. Staging a fighting retreat, these survivors found themselves pushed out of the former Terran Hegemony and deeper into the Federated Suns, further and further away from Terra. It was then that Captain Constanza Stark of the SLS Port Hope realised that they were within a few jumps of Tartarus Station, where she had served as a young Ensign. Expecting to find little more than an abandoned station that might provide some spare parts, the 32nd Pursuit Squadron and their attendant flotilla of transports slowly made their way to the hidden system.
+
+     It is hard to say who was more surprised at their arrival; the members of the 32nd or the SLDF crew still manning Tartarus Station. There was a tense stand-off that lasted almost three days, with neither side sure if they could fully trust the other, but in the end the common bond of being former officers in the Star League Defense Force won out. The agreement between the remaining Star League personnel on Tartarus Station was extended to include the new arrivals, and they integrated with their fellow expatriates. Part of the agreement between the crew of Tartarus Station and the Federated Suns meant that the ships of the 32nd were to be treated as units of an allied power, outside of the normal chain of command, free to operate as they saw fit. As such, none of the surviving ships has left the system in three centuries, instead limiting themselves to short in-system jumps and sub-light transits to keep their crews trained. Over the years questions have been raised by the AFFS about the true combat readiness levels of the 32nd, but given the lack of operational warships amongst any of the other Great Houses, the Davions seemed content to just accept and file away the reports they were given.
+
+     All this changed in 3050, with the arrival in the Inner Sphere of the Clans, and for the first time in over two centuries, the Federated Suns faced the very real risk of facing hostile warships invading their territory. An urgent survey of the ships in the Ghost Fleet was ordered, at the same time that questions were raised as to the loyalty of the inhabitants of Tartarus Station; if it was true that the Clans were indeed the descendants of General Kerensky's army, possible inheritors of the SLDF mantel, would the descendants of the 32nd switch their loyalties?
+
+     While fears as to the loyalty of Tartarus Station proved unfounded, fears as to the combat readiness of the 32nd were not; without access to certain key replacement parts, the engineering crews had been canonicalising many of the other ships just to keep the 32nd running. None of the ships had left the system since their arrival, and it had been almost forty years since any of them had performed even an in-system jump. The AFFS felt a certain betrayal of trust, but pledged to provide as much help and support as they could, using technology and knowledge recovered from the Helm Memory Core to start a crash-program of upgrades and repairs.
+
+     By 3055, the three surviving ships of the 32nd Pursuit Squadron were declared fully operational for the first time since the fall of the Star League. Despite their new status, and the raw concentration of naval fire-power each ship represented, their crews still refused to leave Tartarus Station. Instead they pointed to the clause in their ancestors original agreement with the Federated Suns that stated that they were to be treated as units of an allied power, outside of the normal chain of command and free to operate as they saw fit. There were some in the AFFS High Command who felt that this was a case of rules-lawyering, but were in no position to try and force the matter while Tartarus Station remained the only shipyard capable of repairing the warships stationed there.
+
+     The 32nd remained in the Tartarus System through the Clan War, and a select few AFFS officers slated to command the new warships being built were taken there to experience a real warship in operation, a rare honour that came with a strict oath of secrecy. Less than a dozen officers were allowed aboard the ships of the 32nd before the start of the FedCom Civil War.
+
+     Both Victor and Katherine Steiner-Davion attempted to sway the 32nd and Tartarus Station to their cause, but neither succeeded. Indeed, the 32nd moved to stop the reactivated warships from departing the Tartarus System out of fear that their existence and location might become more widely known. Some within both of the warring factions claimed that this was a sign of treason on the part of the 32nd, but again it was pointed out that they were neither FedCom citizens nor members of its military. Unable to sway the 32nd or amass a large enough force to take Tartarus Station, both sides in the Civil War simply did their best to impede the shipment of supplies and parts to the Tartarus System. Partly this was to limit the damage that would be done if they went over to the other side, and partly to punish the 32nd and Tartarus Station for refusing their call to arms. This in turn lead to a sowing of relations between the inhabitants of the Tartarus System and the Federated Commonwealth, which lead to an unofficial work-slow program that threatened to bring the reactivation of the ships in the Ghost Fleet to a grinding halt.
+
+     Perversely enough, it was the Word of Blake and their Jihad that remedied the situation; the officers and crew of the 32nd had all grown up on stories of the atrocities their ancestors had witnessed during the fall of the Star League, including graphic videos and first-hand testimonials of survivors. Realising that they'd be just as much at risk as the rest of the now reborn Federated Suns, the 32nd re-avowed to defend the Ghost Fleet, while work on repairing them went from almost non-existent to round-the-clock shifts. While it is true that the 32nd never left the Tartarus System through the Jihad, and indeed that their existence officially remains a secret, they did help train the command crews for the reactivated warships. There are many amongst the AFFS Navy who have spoken of working alongside crew-members who were unusually tight lipped about where they were from, spoke with an unusual accent and seemed to know a lot more about warship operations than was the norm at the time...
+</td>
+<td
+ align="center" 
+>
+50
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+</tr>
+<tr 
+	class="AltRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'AltRow';" 
+
+	onclick="window.location.href='/Miniature/MiniatureInfo.asp?ID=890';" 
+
+>
+
+<td
+ align="left" 
+>
+<img src="/files/members/1676/Covenant_02.jpg" width="100" border="0" alt="FSS Ascendant (Covenant class Cruiser)" />
+</td>
+<td
+ align="left" 
+>
+FSS Ascendant (Covenant class Cruiser) (Custom Miniature)<br />Along with the gifting of the Kirishima class Cruiser that became known as the FSS Covenant to the Federated Commonwealth, the DCMS also handed over the classes full design specifications to the New Syrtis Shipyards to allow them to maintain the vessel. It should be of no surprise that the Department of Military Intelligence was a potential advantage at building a secret Covenant class warship that could be potentially used in False Flag operations. Thus the FSS Ascendant was commissioned at one of the more isolated satellite yards attached to the New Syrtis Shipyards. The Ascendant had a somewhat troubled birth; the need for secrecy meant that DMI had to go to extraordinary lengths to cover their tracks in acquiring the parts needed, and the ship took twice as long the build as a standard Kirishima. Indeed, the Ascendant had been launched just days before the start of the Jihad, and was still undergoing top secret acceptance trials in the outer system when the fighting started. Deciding that New Syrtis was too exposed, the Ascendant joined the Morgan Hasek-Davion on its journey to Tartarus Station for completion and commissioning.
+
+What followed remains highly contentious to this day, at least in part because the Federated Suns has never openly admitted it happened: Operation BLUE DRAGON.
+
+With a warship of a type designed and used by the Draconis Combine, and with open hostility along their boarder with that nation, DMI devised a series of False Flag raids to be carried out against Clan Snow Raven forces in the Outworlds Alliance. The Ascendant was repainted in DCMS colours and markings, her transponder reprogrammed to broadcast DCMS codes. Her fighter bays were loaded with aerospace fights commonly used by the DCMS, and she was assigned a trio of Achilles class Assault DropShip that had been acquired from the Combine during Operation BULLDOG. Thus equipped, the Ascendant was moved to the boarder world of Haynesville, which was selected as a forward staging ground. From there the Ascendant stuck at Crestoblus, Dormandaine and Ramora, attacking merchant shipping and military transports, before crossing over into the Draconis Combine at Niles.
+
+The second phase of Operation BLUE DRAGON saw them strike at shipping around Kinkaid II and Sevon, before attempting to strike at Mitchella in a bid to make it look like the Combine was aiming to attack Alpheratz itself. Unfortunately they encountered much stiffer resistance than expected, and two of the Achilles' were lost. Unable to pick up survivors, and under strict order to not allow anyone to be taken prisoner, the Ascendant was forced to fire upon the handful of escape pods that had managed to get away before the Snow Raves could pick them up. Having helped to stir up tension between the Draconis Combine and the Snow Raven forces in the Outworlds Alliance, the battle damaged Ascendant returned to Haynesville before making the journey back to Tartarus Station for repair and refit.
+
+The Ascendant continued to be operated by DMI through out most of the Jihad, making several False Flag attacks to keep the DCMS off balance, before the 'newly built' cruiser was unveiled during the lead-up to the Liberation of Terra in 3078. While the Ascendant did take part in the assault on the Sol system itself, it did take part in taking the Blakist fleet anchorage Ross 248 and the second attack on Luyten 68-28. She suffered extensive damage during the assault on Luyten 68-28, and withdrew back to Tartarus Station for an extensive period of and refit. It was during this time that the DCMS and Raven Alliance started making enquiries into the ships origins and exact date of completion.
+</td>
+<td
+ align="center" 
+>
+36
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+</tr>
+<tr 
+	class="MainRow" 
+
+	onmouseover="this.className = 'Highlight';" 
+	onmouseout="this.className = 'MainRow';" 
+
+	onclick="window.location.href='/Miniature/MiniatureInfo.asp?ID=889';" 
+
+>
+
+<td
+ align="left" 
+>
+<img src="/files/members/1676/Fox_03.jpg" width="100" border="0" alt="FSS Nikolai Rostov (Fox class Corvette)" />
+</td>
+<td
+ align="left" 
+>
+FSS Nikolai Rostov (Fox class Corvette) (Custom Miniature)<br />The Nikolai Rostov was built in secret at the Port Simon Naval Shipyards in orbit of Galax. The Department of Military Intelligence managed to keep her existence hidden even from most who worked on building her by playing a complicated shell game that involved moving ships around between different parts of the Galax Megaplex, changing hull-number, falsifying paperwork and ultimately having the ship removed from the yards and jumped out of the system by way of a secure pirate point during a public holiday, when all non-essential staff at the shipyard had the day off.
+
+The Nikolai Rostov is assigned to Tartarus Station as part of the 1st Independent Security Squadron.
+</td>
+<td
+ align="center" 
+>
+34
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+<td
+ align="center" 
+>
+0
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<br />
+
+<h3>User Reviews</h3>
+
+<div class="MainRow Margin PadMe" style="width: 99%;">
+	<div class="Right">4/25/2014</div>
+	<div class="Left">
+		
+		<span class="Rating"></span> &nbsp;<a href="/Members/MemberProfile.asp?ID=3772">Captain Wulfson</a></div>
+	<br clear="all" />
+	<div class="Margin">@Donteras:<br />Battletech tends to play fast and loose with ship classifications:<br />Samarkand-class carrier: 350,000 tons<br />Essex-class destroyer: 620,000 tons<br />Congress-class frigate: 760,000 tons<br /></div>
+</div>
+
+<div class="AltRow Margin PadMe" style="width: 99%;">
+	<div class="Right">4/25/2014</div>
+	<div class="Left">
+		
+		<span class="Rating"></span> &nbsp;<a href="/Members/MemberProfile.asp?ID=3104">Donteras</a></div>
+	<br clear="all" />
+	<div class="Margin">I'm not sure you have the ship classes right.  A frigate is usually a small(ish) fast ship, typically smaller than a destroyer.  Also, a destroyer is not typically bigger than a carrier, which in the modern navy, is the biggest ship we have.</div>
+</div>
+		<br />
+    </td>
+  </tr>
+  </tbody>
+  <tfoot>
+  <tr>
+    <td align="center"><a href="#TopOfPage"><img src="/Boards/images/icon_go_up.gif" border="0" alt="" /></a></td>
+    <td><span class="Copyright">Copyright &copy; 2015 Solaris7 Industries.&nbsp; All Rights Reserved</span></td>
+  </tr>
+  <tr>
+    <td colspan="2">
+    <br /><span class="Copyright">WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video 
+    and/or any proprietary material used in connection with the game <b><i>Classic BattleTech</i></b>. WizKids, LLC has granted permission to 
+    Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but 
+    does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever.</span></td>
+  </tr>
+  </tfoot>
+</table>
+<a href="http://www.milonic.com" class="Milonic">http://www.milonic.com</a>
+<script src="http://www.google-analytics.com/urchin.js" type="text/javascript"></script>
+<script type="text/javascript">
+_uacct = "UA-50063-2";
+//urchinTracker();
+</script>
+</body>
+</html>

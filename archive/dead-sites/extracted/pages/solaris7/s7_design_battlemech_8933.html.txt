@@ -1,0 +1,251 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8933
+WAYBACK CAPTURE: 20071014094930
+FILE: pages/solaris7/s7_design_battlemech_8933.html
+TITLE: Bartheon BAR-139
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8933
+WEDNESDAY, SEPTEMBER 12, 2007
+48 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8933]
+|
+Bartheon BAR-139 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Queek One-Eye |
+Armory: |
+Northwind Armour Solutions |
+|
+Faction Availability |
+All Factions |
+Tags |
+hunter-killer |
+|
+BATTLEROM IMAGE NOVEMBER 25, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+BAR-139 Bartheon
+Mass: 100 tons
+Chassis: GM Marauder II
+Power Plant: Vlar 300 XL
+Cruising Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Leopard V
+Armament:
+Wazkull DFM-40 Pack
+Thunderer Gauss Rifle
+2x Staghorn Extended Range Particle Cannons
+2x Jurgen PulsarM
+Manufacturer(s):
+Northwind Armour Solutions
+Communications System: StarLink 955G
+Targeting & Tracking System: Dwyerson Mark XII
+Overview:
+Northwind Armour Solution's premier assault mech design,
+the Bartheon is built as a flexible hunter killer. Its weapons
+loadout gives it the ability to engage the enemy at almost
+any range. The only disadvantage to this design is its
+massive heat curve. A wise pilot would be cautioned not
+to fire all of this mech's impressive arsenal at once as it will
+likely cause you to over heat. But if you do, you will likely
+take out your target with a single shot.
+(Taken from a Northwind Armour Solutions Brochure)
+Type: BAR-139 Bartheon
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 100
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+Mass |
+Internal Structure: |
+|
+|
+|
+10.0 |
+Engine: |
+300 XL |
+|
+|
+9.5 |
+|
+Walking MP: |
+3 |
+|
+Running MP: |
+5 |
+|
+Jumping MP: |
+0 |
+Heat Sinks: |
+14 [28] |
+|
+|
+4.0 |
+Gyro: |
+|
+|
+|
+3.0 |
+Cockpit: |
+|
+|
+|
+3.0 |
+Armor Factor: |
+312 |
+|
+|
+19.5 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+31 |
+47 |
+|
+Center Torso (Rear): |
+|
+15 |
+|
+R/L Torso: |
+21 |
+32 |
+|
+R/L Torso (Rear): |
+|
+10 |
+|
+R/L Arm: |
+17 |
+34 |
+|
+R/L Leg: |
+21 |
+42 |
+BV : 1700 Cost : 22898000
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+Gauss Rifle |
+|
+RT |
+7 |
+1 |
+15.0 |
+@Gauss Rifle (8) |
+|
+RT |
+1 |
+0 |
+1.0 |
+@Gauss Rifle (8) |
+|
+RT |
+1 |
+0 |
+1.0 |
+ER PPC |
+|
+LA |
+3 |
+15 |
+7.0 |
+Medium Pulse Laser |
+|
+H |
+1 |
+4 |
+2.0 |
+MRM-40 |
+|
+LT |
+7 |
+12 |
+12.0 |
+@MRM-40 (6) |
+|
+LT |
+1 |
+0 |
+1.0 |
+@MRM-40 (6) |
+|
+LT |
+1 |
+0 |
+1.0 |
+Medium Pulse Laser |
+|
+LA |
+1 |
+4 |
+2.0 |
+ER PPC |
+|
+RA |
+3 |
+15 |
+7.0 |
+Medium Pulse Laser |
+|
+RA |
+1 |
+4 |
+2.0 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/16/2007 |
+|
+Maybe you should exchange the ER PPC for standard ones and the Medium Pulse Lasers for standard ones with Double Heat Sinks.
+This is mostly because the problem number 1 of this 'Mech is heat, this makes it a difficult 'Mech to use in spite of its protection and heavy firepower. |
+Prince of Darkness |
+0 |
+9/13/2007 |
+|
+You added another 0.5 tons of armor that you cannot have- 100 tonners can only have 307 points total.
+Use it for the much needed CASE to protect that MRM ammo. Personally, i'd downgrage one of the ER PPC's to either an ER Large Laser or Standard PPC for better heat control...probably the standard PPC. |
+Ironraven |
+0 |
+9/12/2007 |
+|
+I like it. A hard core bug stomper focusing on long range fire, it feels like one of mine. Not a fan of the MRMs, but someone has to be or they would have stayed L3. :) But I will comment on the fluff designation that this is a MADII chassis- is it modified? Or is it a custom frame?
+Better fluff. This monster wants to say something to us- let us hear its words. Make it real, give it life and fire. Good machines are built on their stats; great machines are born from their tales. |
+Cypher Himura |
+0 |
+9/12/2007 |
+|
+Quite the potent design, although I might consider downgrading the 40 rack to a 30, just so you can add enough heat sinks for your ER PPCs and gauss to fire on the move. A C3s unit would also work wonderfully for this as well. |
+|

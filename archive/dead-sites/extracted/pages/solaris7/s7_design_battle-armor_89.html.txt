@@ -1,0 +1,146 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=89
+WAYBACK CAPTURE: 20071012184455
+FILE: pages/solaris7/s7_design_battle-armor_89.html
+TITLE: Bloodhound Quad Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #89
+SATURDAY, OCTOBER 30, 2004
+663 DOWNLOADS
+Bloodhound Quad Battle Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Medium Quad |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE MAY 10, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+Type/Model: |
+Bloodhound Quad Battle Armor |
+Tech: |
+Inner Sphere / 3061 |
+Chassis Type: |
+Quad |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+54.0 km/h |
+Armor Type: |
+Standard Stealth |
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+One of the first battle armor designs was the SLH-X Sloth.   This design was unusual due to the fact that it was a quad design, much like a Quad BattleMech.   While the other Great Houses developed bipedal forms of battle armor, the Lyrans kept with the Quad, with their researching culminating in the Fenrir Assault Battle Armor.   Even with successful designs such as the Kampfer, Stormtrooper, and Juggernaught the Lyran's still held an affinity for the quad design.
+Capabilities:
+The Bloodhound is a compact design, relying on   speed, stealth, and electronics to survive.   Appearance wise the Bloodhound resembles the Sloth, giving a low profile.   The Bloodhound can hunch down, requiring only a meter of clearance, allowing it to tranverse a wide variety of terrain.   Enhanced myomer in the legs gives the Bloodhound tremendous speed, moving at 54 kph.   Special features include a retractable periscope, giving the Bloodhound the ability to look over obstacles or when in the "hull down" position.   420 kg of Stealth Armor makes the Bloodhound harder to detect and hit.   The Active Probe can detect out to 120 meters, and is specially tuned to detect active ECM bubbles and determine its shape.   The final addition is a Light TAG, which is fitted to a telescoping mount, allowing the Bloodhound to spot targets even while hidden.
+Type/Model: |
+Bloodhound Quad Battle Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Quad |
+0 |
+175 |
+Motive System: |
+Ground Movement (5 MP) |
+0 |
+120 |
+Armor Type: |
+7 Points Standard Stealth |
+4 |
+420 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+None |
+0 |
+0 |
+Right Arm: |
+None |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Active Probe |
+Body |
+|
+2 |
+250 |
+|
+Light TAG |
+Body |
+60 |
+1 |
+35 |
+|
+TOTALS: |
+|
+|
+7 |
+1,000 |
+|
+Slots & Mass Left: |
+|
+|
+0 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+595,000 C-Bills, Including Trooper Training Costs of 150,000 C-bills |
+Battle Value: |
+24 (96 for 4) |
+Cost per BV: |
+18,542 (without Trooper Training costs) |
+Weapon Value: |
+0 (Ratio=.00) |
+BattleForce2: |
+Class: IB,   MP: 5,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: tag, prb, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/7/6/6,   Coverage: Full |
+|
+IR: +6,   ECM: +6,   Camo: 0 |
+|
+Melee AP: 1,   Target Size Modifier: 0 |
+|
+Movement Speed: 60 m/turn |
+|
+Movement Speed: 60 m/turn |
+|
+Attribute Modifiers:   STR: +2,   DEX: -4,   RFL: 0 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+|

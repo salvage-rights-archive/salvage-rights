@@ -1,0 +1,139 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7756
+WAYBACK CAPTURE: 20071012002948
+FILE: pages/solaris7/s7_design_battlemech_7756.html
+TITLE: Falcon FLA
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7756
+TUESDAY, JANUARY 16, 2007
+UPDATE: 1/16/2007
+78 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7756]
+|
+Falcon FLA |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Tigershark |
+Armory: |
+American Arms Incorparated |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Marik |
+Inner Sphere |
+|
+Nothwind Highlanders |
+Mercenary |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE DECEMBER 28, 3066 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+FLA  Falcon
+Chassis: Endo Steel
+Power Plant: GM 210 Light
+Cruising Speed: 64.5
+Maximum Speed: 96.75
+Jump Jets: PRS-60
+Jump Capacity: 180 meters
+Armor: Standard with CASE
+Armament:
+2 Diverse Optics Type 2 Medium Lasers
+3 Diverse Optics ER Small Lasers
+1 Diverse Optics ER Medium Laser
+1 Holly LRM 5
+1 Omicron 1000 Small Laser
+Manufacturer: American Arms Incorparated
+Primary Factory: Terra
+Communications System: Unknown
+Targeting and Tracking System: Apple Churchill 2000
+Overview:
+My brother am fanatic war historian always  took long trips
+thruoghout the Inner sphere hoping to find old battle mechs and data
+cores of old bombed out or abandoned factories. Then my brother came
+to me with a core that contained plans of a very old light mech he
+thought I would be interested in and a few others to boot. Then me
+and my techs took a look and decided to chose to manufacture the
+vertualy exstinct Falcon battle mech ,but not without using advanced
+technology to rebuild the onece proud mech. Our techs argued and
+argued on the weapons configurations until finally decideding on a
+plethora of lasers coupled with a Holy LRM5 missle rack. The Falcon
+looks to fill a role similar to the popular Wolfhound but more
+exspensive.
+Capabilities:
+The falcon is ment to destroy light to medium opponets and
+possibly damage larger opponents. the Falcon can run hot and that is
+whay alternating laser fire and the LRM rack is advised to
+mechwarriors. The small laser is a Omicron because my brother was
+able to save over 200 of the type of laser from the same location of
+the datacore. the faclon boasts a mix of ER Mediums and small and
+standard smalls and medium lasers  and a LRM 5 for long range.
+Deployment:
+The Northwind Highlanders have at least 50 for the time being and
+has feilded them in most of their new green units to test its
+effectivesness with unseasond mechwarrors. House Marik is interested
+in the mech and pirchesed about 60 of the type or testing aginst its
+intended prey.
+Battle History:
+Falcon has performed well in hunting down light mechs such as the
+wasp and stinger and even the newer Osiris.
+Known Variants:
+A beagle active probe variant is in the works but no defenant
+chance as of now
+FLA  Falcon
+Cost - 4,812,210 C-bills
+Battle Value- 976
+Technology Base: - Inner Sphere - Level 2
+Equipment        Mass
+Internal Structure: - EndoSteel    2
+Engine:        210 Light   7
+Walking MP: 6
+Running MP: 9
+Jumping MP: 6
+Heat Sinks:    11(22) - Double     1
+Gyro:      3
+Cockpit:   3
+Armor Factor:  119       7.5
+Internal  Armor
+Structure  Value
+Head    3        9
+Center Torso   11       17
+Center Torso(rear)       5
+R/L Torso       8       12
+R/L Torso(rear)  4
+R/L Arm 6       12
+R/L Leg 8       16
+Weapons and Ammo     Location   Critical  Tonnage
+ER Small Laser  LA  1      0.5
+ER Small Laser  LA  1      0.5
+LRM 5   LT  1        2
+LRM 5 Ammo      LT  1        1
+CASE    LT  1      0.5
+Jump Jet        LT  3      0.5
+Jump Jet        RT  3      0.5
+Medium Laser    RA  1        1
+Medium Laser    RA  1        1
+ER Small Laser  CT  1      0.5
+Small Laser     CT  1      0.5
+ER Medium Laser  H  1        1 |
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+1/20/2007 |
+|
+Quite powerful but it does not look like a Falcon anymore.
+To me, it is more akin to a Firefly than a Falcon.
+I would also try to mix the weapons in the arms so that a lucky shoot in the right one does not let this 'Mech without most of its middle range firepower.
+Nice job anyway. |
+|

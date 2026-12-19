@@ -1,0 +1,232 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=15072
+WAYBACK CAPTURE: 20110726090258
+FILE: pages/solaris7/s7_design_battlemech_15072.html
+TITLE: Doppelganger DPL-5GR
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15072
+MONDAY, APRIL 18, 2011
+182 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15072 ]
+Doppelganger DPL-5GR
+Level: Custom Level 2 / 3058
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 70 Tons
+Designer: Myrmidon
+Armory: Weapons by Maserati Design
+Faction Availability
+DPL-5GR Doppelganger
+Chassis: StarCorp 100
+Power Plant: VOX 350 XL
+Cruising Speed: 53.75 kph
+Maximum Speed: 86 kph
+Jump Jets: none
+Jump Capacity: none
+Armor: Durallex Heavy Special with CASE
+Armament:
+2 ER PPCs
+1 SRM 6
+3 Medium Lasers
+1 AMS
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: O/P 3000 COMSET with Guardian ECM Suite
+Targeting and Tracking System: O/P 1500 ARB with Beagle Active Probe
+Overview:
+The Doppelganger was commissioned by the Lyran half of the
+Federated Commonwealth, after one of their officers encountered and
+named the Loki OmniMech. In spite of the Lyran love of big 'Mechs and
+even bigger guns, the potential in a large, powerful electronic
+warfare machine that was too good to pass up. Tactical battle-cam
+footage was hastily collected together and the target machine was
+analyzed in great detail. With the wealth of data, though, they could
+not forge a working model out of the technology available at the
+time, and so it languished for years until after the battle of
+Tukayyid. Maserati acquired copies of the design documents, and
+proceeded to embarrass the Lyrans by fielding a prototype just four
+months after they had begun study of the design. The now-Alliance R&D
+department has cried foul, but few observers in the Inner Sphere
+think that the Lyrans have much ground to stand on, based solely on
+how Maserati had approached construction of the Doppelganger .
+Capabilities:
+The Doppelganger superficially resembles the primary
+configuration of the Loki OmniMech, carrying a pair of extended range
+PPCs in its arms, a trio of lasers tucked into one side of its chest,
+and an SRM launcher on the opposite shoulder. An array of defensive
+equipment is also present, including a Guardian ECM suite to disable
+advanced targeting electronics, a Beagle active probe to deter
+ambushes, and an AMS mounted just below the cockpit to provide some
+degree of protection from missile fire, no matter how temporary. This
+array handily recreates a good portion of the Loki 's capabilities,
+giving it strong long-range punch, a solid close-combat array, and
+even the same speed as its parent design. The Doppelganger is
+actually superior to its progenitor in one are--armor. Where the Loki
+mounted a rather miserly eight tons of standard armor, the
+Doppelganger carries half again as much protection, and installs CASE
+to safeguard its ammunition stores. An extralight engine and Endo
+Steel construction allow such possibilities. However, Maserati's
+design staff had to increase the weight of the machine by five tons
+to accomodate the naturally less-efficient Inner Sphere technologies,
+and therein lies the secret to their success. As opposed to the Lyran
+approach, which sought to shoehorn in every possible function into a
+standard chassis identical to the Loki 's, the Maserati team instead
+decided to simply take the frame of a new Warhammer -7A and build
+their Loki clone on the machine that the Loki itself was no doubt
+created from itself. By taking effort to disguise its origins, the
+net visual effect is essentially that of a slightly larger Loki .
+Doing this saved the company untold time, effort, and cost.
+Deployment:
+The Doppelganger has been sold back to Lyran interests, but some
+have also wandered into Federated Commonwealth space due to its
+general utility and strong heritage as a mobile direct-fire machine.
+The lack of advanced electronics in both Lyran and Davion TO&E
+arrangements have made the Doppelganger a useful, if expensive, 'Mech
+due to its ability to serve in heavy scout, sniper, and front-line
+battle duties.
+Known Variants:
+One variant, the -4GR, removes the AMS for a pair of small lasers
+and more armor, opting for something more of a direct combat
+approach. Another, the -3GR, switches the AMS for a pair of machine
+guns and half a ton of ammo, providing some protection against
+infantry and ending with a result not unlike the base Warhammer . In a
+unit that has homing artillery on hand, however, the -6GR-TAG is
+prized due to its decision to change out the AMS for Target
+Acquisition Gear and some more armor. The other alternative, the
+-6GR-C3, installs a C3 slave instead of the TAG laser. This last
+model has seen passing interest from the Draconis Combine, though
+their current interest in OmniMechs means that the Doppelganger is
+currently not high on their list of priority purchases.
+“There is something incredibly appropriate about naming a clone of an enemy BattleMech after the concept of an evil twin, when the enemy 'Mech in question is named for the trickster god to end all trickster gods. I suspect someone, somewhere, is quite pleased with the amount of trickery and deceit that goes into this thing's creation and operation. ...Okay, that someone might be me, but I'll presume there's others too.” - Chief Designer Jun
+DPL-5GR Doppelganger
+Technology Base: - Inner Sphere - Level 2
+Equipment
+|
+Mass
+|
+Internal Structure: Endo-Steel
+Engine: Magna 350 XL
+Walking MP: 5
+Running MP: 8
+Jumping MP: 0
+Heat Sinks: 16 (32) Double
+Gyro:
+Cockpit
+Armor Factor: 200
+|
+3.5
+15
+6
+4
+3
+12.5
+|
+|
+Internal
+Structure
+|
+Armor
+Value
+|
+Head
+Center Torso
+Center Torso (rear)
+R/L Torso
+R/L Torso (rear)
+R/L Arm
+R/L Leg
+|
+3
+22
+15
+11
+15
+|
+9
+32
+9
+20
+9
+20
+26
+|
+Weapons and Ammo
+|
+Location
+|
+Critical
+|
+Tonnage
+|
+|
+ER PPC
+ER PPC
+Medium Laser
+Medium Laser
+Medium Laser
+SRM 6
+SRM 6 Ammo
+AMS
+AMS Ammo
+Guardian ECM
+Beagle Active Probe
+CASE
+|
+LA
+RA
+LT
+LT
+LT
+RT
+RT
+H
+RT
+CT
+LT
+RT
+|
+3
+3
+1
+1
+1
+2
+1
+1
+1
+2
+2
+1
+|
+7
+7
+1
+1
+1
+3
+1
+0.5
+1
+1.5
+1.5
+0.5
+|
+|
+User Reviews
+4/29/2011
+Prince of Darkness
+It's a nice rebuild of the Warhammer/Hellbringer 'mechs. My only issue being the use of so many electronics, but with it's speed and armor it could function well as the pointman for a heavy lance.
+4/26/2011
+Myrmidon
+Thank you all for your reviews.
+@jadedtoxicpixie: I actually kept the XL to copy the Loki's speed, the better to look all the more like the real thing if the T&T computer complains that 'Hammer is going too fast to be a 'Hammer. ;)
+4/19/2011
+Ice Hellion
+Nice Doppelganger both for the Loki and the Warhammer.
+5/3/2011
+jadedtoxicpixie
+Would make a sensible upgraded 'Hammer build, which makes me happy!
+As always I'd be tempted to drop the speed & go for a SFE - but that's my dislike of XLs talking.
+@Myrmidon - yeah, you couldn't do that without it; I'm just really wary about IS XL, especially when on slower designs intended for slugging things out!
+4/19/2011
+4   Greywolf79
+Interesting fluff and a nice design. I like it. Good job.

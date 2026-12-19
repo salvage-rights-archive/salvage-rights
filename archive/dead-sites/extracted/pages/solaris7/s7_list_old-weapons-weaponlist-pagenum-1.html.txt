@@ -1,0 +1,147 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponlist.asp?rs_PagingMove=PageNum&PageNum=1&Action=Move&CompanyID=&Update=
+WAYBACK CAPTURE: 20001026183542
+FILE: pages/solaris7/s7_list_old-weapons-weaponlist-pagenum-1.html
+TITLE: Solaris7 list: old weapons weaponlist pagenum 1
+
+|
+|
+|
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+...
+|
+Next 20 >>
+|
+|
+Name |
+Heat |
+Damage |
+Type |
+Rating |
+" 1 " |
+10 |
+50 |
+BattleMech |
+2 |
+" AIES Anti Infantry System of Discharges |
+2* |
+10 |
+BattleMech |
+1 |
+"'Mech Drill" |
+5 |
+4* |
+BattleMech |
+4 |
+"Amber" Missile Ammo |
+2 |
+see text |
+BattleMech |
+2 |
+"Armor Plate" |
+0 |
+0 |
+BattleMech |
+3 |
+"BIG BAD BOA" |
+2 |
+15 |
+BattleMech |
+1 |
+"Chainshot" AC Ammo |
+- |
+* |
+BattleMech |
+3 |
+"Event Horizon" Cannon |
+10 |
+32/3D6 |
+BattleMech |
+1 |
+"Fire Punch" |
+0 |
+* |
+BattleMech |
+3 |
+"Force" Hypercharge module |
+10 |
+* |
+BattleMech |
+1 |
+"Hellfire" Photon Torpedo |
+2-20 |
+10-100 |
+BattleMech |
+2 |
+"Probe" Missiles |
+* |
+0 |
+BattleMech |
+2 |
+"Quick"Cannon |
+5 |
+9.50 |
+BattleMech |
+1 |
+"Tracker" Autocannon System |
+* |
+Standard |
+BattleMech |
+4 |
+'FarShot' PPC |
+15 |
+10 |
+BattleMech |
+3 |
+'Firing Line' ERPPC |
+14 |
+14 |
+BattleMech |
+4 |
+'Lightning' PPC |
+10 |
+15 |
+BattleMech |
+1 |
+'Mech Disruptor |
+5 |
+12 |
+BattleMech |
+1 |
+'mech main gun |
+- |
+- |
+BattleMech |
+2 |
+'Mech Needler |
+3 |
+10 |
+BattleMech |
+3 |
+|
+|
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+...
+|
+Next 20 >>
+|
+|
+|
+|

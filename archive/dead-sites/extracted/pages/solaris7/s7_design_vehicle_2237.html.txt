@@ -1,0 +1,115 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Vehicle&ID=2237
+WAYBACK CAPTURE: 20150320221628
+FILE: pages/solaris7/s7_design_vehicle_2237.html
+TITLE: PanzerIV PZKF-F
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #2237
+SUNDAY, DECEMBER 14, 2014
+136 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=2237 ]
+PanzerIV PZKF-F
+Level: Custom Level 1 / 2750
+Technology: Inner Sphere  Tracked
+Tonnage: 24 Tons
+Designer: Blood Rose
+Armory: Tyrian Ironworks
+PanzerIV PZKF-F
+Mass: 24 tons
+Tech Base: Inner Sphere
+Motive Type: Tracked
+Rules Level: Experimental Tech
+Era: Age of War/Star League
+Tech Rating/Era Availability: D/C-F-X-A
+Production Year: 0
+Cost: 267,220 C-Bills
+Battle Value: 250
+Power Plant:  100 I.C.E.
+Cruise Speed: 43.2 km/h
+Flanking Speed: 64.8 km/h
+Armor:  Industrial
+Armament:
+1  Medium Rifle
+2  Machine Guns
+Manufacturer: Tyrian Ironworks
+Primary Factory:
+Communications System:
+Targeting and Tracking System:
+Overview:
+Built by Tyrian Ironworks as a cheap and affordable tank for garrison units and
+the Periphery nations the PanzerIV was based upon an updated version of the
+German tank of the same name from the 20th century. The PanzerIV was designed
+for a time before Battlemechs where widely available, a time when Tanks where
+still the kings of the battlefields. However, as the age of the Battlemech grew
+so did the tactics of the Panzer crews adapt as they learned how to fight this
+deadly new foe.
+Capabilities:
+The primary weapon of the PanzerIV is its 75mm Medium Rifle, a cheap but
+powerful cannon that is capable of punching holes in comparable tanks at decent
+ranges. Coaxial with this is a Machine Gun, and another is mounted within the
+front of the hull.
+The PanzerIV is powered by an ICE engine rated at 100, giving a respectable top
+speed of 64KPH whilst 4.5 tons of Primitive Armour protect the AFV from hostile
+fire.
+Battle History:
+At the time of release the PanzerIV was a decent gun tank, capable of engaging
+enemy Tanks and fighting in most enviroments.
+However after proving themselves countless times the PanzerIV crews where to be
+shocked by the arrival of the first Battlemechs. After several engagements
+tactics where swiftly revised, the old creeping advance and overwatch methods
+being replaced by ambush tactics with the crews sometimes literally waiting
+till the target was at point blank before fireing.
+As new technology became available the PanzerIV's where upgraded again and
+again, extending the lives of these tanks expodentially.
+Variants:
+PZKF-D: An early variant weighing only 20 tons, only 2.5 tons of armour
+protected this variant making it unpopular.
+PZKF-G: A mid SL variant, the ausf-G model upgrades the armour to modern
+standard armour, increasing the crews protection.
+PZKF-H:A late SL variant and upgrade of the ausf-G, the engine is upgraded to a
+120 Fusion plant, ncreasing the top speed by nearly 22KPH
+PZKF-G2: A close support variant, the turret mounted cannon is replaced with a
+pair of SRM6's and a ton of ammunition.
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard                      15 points                2.50
+Engine:             I.C.E. Engine                100                       6.00
+Cruise MP:  4
+Flank MP:   6
+Heat Sinks:         Single Heat Sink             0                         0.00
+Control Equipment:                                                         1.50
+Lift Equipment:                                                            0.00
+Turret:                                                                    1.00
+Armor:              Industrial                   AV -  48                  4.50
+Armor
+Factor
+Front     12
+Left/Right    9/9
+Turret     11
+Rear     7
+================================================================================
+Equipment                                 Location    Heat     Spaces     Mass
+--------------------------------------------------------------------------------
+Machine Gun                                  FR        0         1         0.50
+Medium Rifle                                 T         2         1         5.00
+Machine Gun                                  T         0         1         0.50
+@Medium Rifle (18)                           BD        -         0         2.00
+@MG (1/2) (100)                              BD        -         0         0.50
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      2    Points: 3
+4t         1       1       0       0      1     0   Structure:  2
+Special Abilities: EE, TUR(1/1/0)
+User Reviews
+12/18/2014
+4   jadedtoxicpixie
+As with the Pzr3 interpretation, it's a very credible Primitive Tech MBT. Or "Main Blowing-up Tank" ;)
+Light, cheap, acceptable punch and protection within a Primitive Tech period :)
+12/16/2014
+Orochi Cavalcanti
+It is a bit slow for a light. But sufficient cheap to be deployed in substantive numbers ... Ofc, expect heavy causalities ...
+12/16/2014
+Blood Rose
+:D
+12/15/2014
+Ogre4Hire
+Panzer vor!

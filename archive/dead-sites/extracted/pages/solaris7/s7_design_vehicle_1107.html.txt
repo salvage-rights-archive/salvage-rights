@@ -1,0 +1,240 @@
+SOURCE: http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1107
+WAYBACK CAPTURE: 20071013073959
+FILE: pages/solaris7/s7_design_vehicle_1107.html
+TITLE: Patrol Boat River PBR-17M
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1107
+TUESDAY, OCTOBER 03, 2006
+124 DOWNLOADS
+Patrol Boat River PBR-17M |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Naval |
+Tonnage: |
+15 Tons |
+Designer: |
+Kit |
+Armory: |
+Custom Naval TRO |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE DECEMBER 27, 2750 |
+** FOR LOKI USE ONLY ** |
+|
+|
+Patrol Boat RiverPBR-17M
+VEHICLE CONSTRUCTION REPORT
+Vehicle: |
+Patrol Boat River PBR-17M |
+Tech Base: |
+Inner Sphere - Level 1 |
+Chassis Design: |
+Surface Vessel |
+Vehicle Mass: |
+15 tons |
+|
+Engine: |
+90 Generic Fusion |
+Vehicle Movement: |
+Cruise Speed: |
+86.4 km/h |
+Flank Speed: |
+129.6 km/h |
+Armour Type: |
+Aldis Standard |
+Armament:
+2x Martell Small Laser
+1x Holly-4 SRM 4
+1x Swordfish SR Torpedo 2
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: 650 RND
+OVERVIEW:
+The invention of Fusion power led to many groups trying to find ways
+to adapt it to current technology. One early development was an
+addaption of River Patrol Boats, or PBR's, that were used by navies
+as cheap ways to secure vast sections of river land.
+A first (and consequently only) attempt at this was the PBR-17M.
+While hailed as a new era for the use of smaller ships which could
+carry more firepower then their I.C.E. counterparts, the design
+ultimately fell into disfavor since the (then) rare fusion technology could
+provide much greater benifits on larger ships.
+Oddly, production of the PBR-17M was started once more as humanity
+started to spread across the universe. The boats were favored by
+merchants on newly colonized planets because they could quickly
+move cargo and were armed well enough to fend off pirates that might
+try to take advantage of a water way.
+CAPABILITITES:
+The PBR-17M was built around the 90 Fusion reactor that is in place
+just above the water line near the aft of the ship. A primitive design,
+early models had a tendancy to loose power because of a coolant
+valve that would stick open on occasion, causing the fusion reaction
+to be drowned out. More recently produced PBR-17M's have had this
+problem remidied by making use of more reliable reactors.
+A meager 3 tons of armor protects the design, since PBR ships have
+traditionally relied on speed rather than plates of metal to keep
+themselves in one piece. Armor is distributed evenly across the hull
+and turret, except for the aft section which had to make
+accomidations for the propultion systems. In all, the armor is only
+sufficent to safely sustain a couple hits before the PBR is forced to
+return to port.
+Armorment for the ship relies heavily on the Holly-4 SRM-4 mounted on
+the turret, choosen for its capability to deal with both vehicles and
+infantry effectively. A pair of small lasers was also mounted in the
+turret, improving the threat it could present to both vehicles and other
+ships.
+A pair of torpedo launchers were mounted on the front to further
+augment ship to ship combat abilities. The orrignal swordfish torpedos
+used a sophistocated sonar system to make them detonate under a
+target ship, causing a pressure wave that often made the target's
+structure fail. This ability was slowly replaced with dumbfire torpedos
+because of the lower cost. Even so, the torpedo tubes have made
+the PBR-17M fairly adept at escorting ships in ports and shallow
+waters.
+DEPLOYMENT:
+The PBR-17M was primiarly deployed in rivers systems where
+suspected pirate and smuggling rings operated. For such a task its
+weapons were more then formidible, and often times smuggling ships
+would surrender rather than risk becoming a target of the PBR's
+torpedos or short range missile launcher.
+In times of war the PBR-17M would continue to patrol rivers, however
+this time in order to detect enemy attempts to force a river crossing.
+For this job the PBR-17M's realitively thin armor sometimes proved to
+be a boon, because explosive rounds would sometimes punch straight
+through the ship and detonate on the opposite shore, unable to detect
+the impact with the ship's thin armor plating.
+Currently the PBR-17M is used mostly by private merchants looking for
+an economical vessile to move goods while still packing enough
+firepower to discourage pirates. Although the PBR-17M is a bit pricy
+for this job, its high speed makes up for it by allowing merchants to
+quickly deliver goods long distances.
+Type/Model: |
+Patrol Boat River PBR-17M |
+Mass: |
+15 tons |
+Vehicle Details: |
+|
+Crits |
+Mass |
+Internal Structure: |
+10 |
+0 |
+1.5 |
+Engine: |
+90 Fusion |
+0 |
+4.5 |
+Engine Shielding: |
+|
+0 |
+1.5 |
+Cruise: |
+8 MP |
+|
+|
+Flank: |
+12 MP |
+|
+|
+Heat Sinks: |
+10 |
+0 |
+0 |
+Cockpit and Controls: |
+|
+0 |
+1 |
+Vehicle Crew: |
+1 |
+0 |
+0 |
+Turret Equipment: |
+|
+0 |
+0.5 |
+|
+|
+|
+|
+Armor: |
+24 points Standard |
+0 |
+1.5 |
+|
+|
+I.S |
+Armor |
+|
+Front: |
+2 |
+5 |
+|
+Left / Right: |
+2 / 2 |
+5 / 5 |
+|
+Rear: |
+2 |
+3 |
+|
+Turret |
+2 |
+6 |
+Weapons and Equipment: |
+Loc |
+Heat |
+Shots |
+Slots |
+Mass |
+2 Small Laser |
+Turret |
+2 |
+N/A |
+2 |
+1 |
+1 SRM 4 |
+Turret |
+0 |
+25 |
+2 |
+3 |
+1 SR Torpedo 2 |
+Front |
+0 |
+50 |
+2 |
+2 |
+|
+|
+|
+|
+|
+|
+Crits and Tons Left: |
+|
+|
+|
+2 |
+0 |
+Vehicle Cost: |
+299,925 C-Bills
+Battle Value: |
+183 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Orochi Cavalcanti |
+5 |
+10/9/2006 |
+|
+It is a good PT Boat with a fine fluff.
+Well done. |
+|

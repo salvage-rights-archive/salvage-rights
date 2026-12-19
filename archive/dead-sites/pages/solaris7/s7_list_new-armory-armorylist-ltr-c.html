@@ -1,0 +1,1865 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+
+function adminAlertPopUp(url)
+{
+    if (confirm('Do you want to report this design to the Moderators?'))
+    {
+    alert = window.open(url, "Alert", "width=200,height=200");
+    window.alert.focus();
+    }
+}
+
+function updateFloat(element, add_y)
+{
+    var y = 0;
+    var floater = Get_Object(element);
+    if (document.body.scrollTop) { y=document.body.scrollTop; }
+    if (document.documentElement.scrollTop) {y=document.documentElement.scrollTop; }
+    floater.style.top = y + add_y;
+}
+
+function Get_Object(name) {
+  var fobj
+  if (document.getElementById) {
+    fobj = document.getElementById(name);
+  } else if (document.all) {
+    fobj = document.all[name];
+  } else if (document.layers) {
+    if (document.layers[name]) {
+      fobj = document.layers[name];
+    } else {
+      fobj = document.layers.testP.layers[name];
+    }
+  }
+  return fobj
+}
+
+var ns6 = (document.getElementById)? true:false;
+var ns4 = (document.layers)? true:false;
+var ie4 = (document.all)? true:false;
+
+function getPageCoords (element) {
+  var coords = {x: 0, y: 0};
+  while (element) {
+    coords.x += element.offsetLeft;
+    coords.y += element.offsetTop;
+    element = element.offsetParent;
+  }
+  return coords;
+}
+
+function ShowPopup(sDivName){
+	var Marker;
+	var DivToShow;
+	var MarkerPos;
+
+	if (ns4) DivToShow=document.layers[sDivName]
+		else if (ie4) DivToShow=document.all[sDivName]
+	else if (ns6) DivToShow=document.getElementById(sDivName);
+
+	if (ns4) Marker=document.layers["DivMarker"]
+		else if (ie4) Marker=document.all["DivMarker"]
+	else if (ns6) Marker=document.getElementById("DivMarker");
+
+	MarkerPos=getPageCoords(Marker);
+
+	//DivToShow.style.top = MarkerPos.y;
+	//DivToShow.style.left = MarkerPos.x;
+
+	if (ns4) {
+		getStyleRef(sDivName).top = MarkerPos.y + 230;
+		getStyleRef(sDivName).left = MarkerPos.x + 520;
+	}
+	else {
+		DivToShow.style.top = MarkerPos.y;
+		DivToShow.style.left = MarkerPos.x;
+	}
+
+	if (ns4) DivToShow.visibility = "show"
+		else if (ie4) DivToShow.style.visibility = "visible"
+	else if (ns6) DivToShow.style.visibility="visible";
+
+}
+
+function getStyleRef(id)
+{
+  var value = false;
+
+  if(document.layers)
+    value = document.layers[id];
+  else
+  {
+    if(document.all)
+      value = document.all[id];
+    else
+    {
+      if(document.getElementById)
+        value = document.getElementById(id);
+    }
+    if(value)
+      value = value.style;
+  }  //  end else
+
+  return value;
+}  //  end function
+
+function HidePopup(sDivName){
+	if (ns4) document.layers[sDivName].visibility = "hidden"
+	else if (ie4) document.all[sDivName].style.visibility = "hidden"
+	else if (ns6) document.getElementById(sDivName).style.visibility="hidden";
+}
+//-->
+</script>
+<html>
+<head>
+	<title>
+		Solaris7 Armory List
+	</title>
+	<meta name="description" content="Solaris7, The Gaming World: Information for Classic Battletech Communities">
+	<meta name="keywords" content="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,
+	clan,clans,federation,commonwealth,suns,lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,
+	draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,periphery,inner,sphere,merc,mercs,
+	mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+	solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,
+	myomer,castle,brian,first,lord,exodus,civil,succession,general,aleksandr,terra,
+	precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,hanse,victor,tukayyid,sun,tzu,
+	warlord,wardens,crusaders,dragoons,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game,Solaris7 Armory List">
+	<meta name="author" content="George 'Skyhigh' Blouin">
+	<link rel="stylesheet" type="text/css" href="/Includes/Solaris7.css">
+</head>
+<script type="text/javascript" src="/Includes/Menu/milonic_src.js"></script>
+
+<script type="text/javascript">
+if(ns4)_d.write("<scr"+"ipt type=text/javascript src='/Includes/Menu/mmenuns4.js'><\/scr"+"ipt>");		
+  else _d.write("<scr"+"ipt type=text/javascript src='/Includes/Menu/mmenudom.js'><\/scr"+"ipt>"); 
+</script>
+
+<body onLoad="drawMenus(); urchinTracker('/Solaris7_Armory_List.asp');" marginheight="0" marginwidth="0" leftmargin="0" topmargin="0">
+
+
+<table border="0" cellpadding="0" cellspacing="0" width="990" align="center">
+  <tr>
+    <td colspan="2" align="center" width="990">
+    <span class="LeftFloat"><img src="/images/widow-black.png" border="0" alt="" /></span>
+    <a HREF="/"><img SRC="/images/website/HeaderLeft4.gif" WIDTH="145" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderCenter.gif" WIDTH="480" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderRight4.gif" WIDTH="145" HEIGHT="100" BORDER="0"></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="150">
+	<table width="150" BORDER="0" CELLPADDING="1" CELLSPACING="0" ALIGN="CENTER">
+    <form method="post" action="/Search.asp" id="form1" name="form1">
+      <tr>
+        <td><input TYPE="TEXT" NAME="SearchString" VALUE SIZE="15" STYLE="	WIDTH:100;
+						BACKGROUND:#444444;
+						BORDER-RIGHT:#222222 thin solid;
+						BORDER-LEFT:#222222 thin solid;
+						BORDER-TOP:#222222 thin solid;
+						BORDER-BOTTOM:#222222 thin solid;
+						FONT-FAMILY:Verdana;
+						HEIGHT:20px;
+						COLOR: #009900;">&nbsp;
+			<input TYPE="SUBMIT" VALUE="Go!" CLASS="Button" STYLE="	FONT-SIZE:8pt;
+						WIDTH:30px; 
+						HEIGHT:20px;" id="SUBMIT1" name="SUBMIT1"></td>
+      </tr>
+      <tr>
+		<td><a href="javascript:addEngine('Solaris7','png','Web',0)" style="font-size:8pt">Get Firefox Plugin</a></td>
+      </tr>
+    </form>
+    </table>
+	<script type="text/javascript">
+	<!--
+	function errorMsg()
+	{
+	  alert("Netscape 6 or Mozilla is needed to install a sherlock plugin");
+	}
+	function addEngine(name,ext,cat,type)
+	{
+	  if ((typeof window.sidebar == "object") && (typeof
+	  window.sidebar.addSearchEngine == "function"))
+	  {
+	    //cat="Web";
+	    //cat=prompt('In what category should this engine be installed?','Web')
+	    window.sidebar.addSearchEngine(
+	      "http://www.solaris7.com/files/firefox/"+name+".src",
+	      "http://www.solaris7.com/files/firefox/"+name+"."+ext,
+	      name,
+	      cat );
+	  }
+	  else
+	  {
+	    errorMsg();
+	  }
+	}
+	//-->
+	</script>
+    <img border="0" src="/images/website/Nav-Top.gif" WIDTH="150" HEIGHT="25"><br>
+    <img src="/images/website/Nav-Members.gif" id="Members" name="Members" border="0" height="25" width="150"
+		onMouseOver="popup('members1', 'Members', -20, 150);" onMouseout="popdown();"><br>
+	<img src="/images/website/Nav-Communications.gif" id="Comm" name="Comm" border="0" height="25" width="150"
+		onMouseOver="popup('Communications4', 'Comm', -20, 150);" onMouseout="popdown();"><br>
+	<img src="/images/website/Nav-Armory.gif" id="Armory" name="Armory" border="0" height="25" width="150"
+		onMouseOver="popup('Armory5', 'Armory', -20, 150);" onMouseout="popdown();"><br>
+	<img src="/images/website/Nav-TechReadout.gif" id="TRO" name="TRO" border="0" height="25" width="150"
+		onMouseOver="popup('Technical Readouts32', 'TRO', -20, 150);" onMouseout="popdown();"><br>
+	<img src="/images/website/Nav-Fiction.gif" id="Fiction" name="Fiction" border="0" height="25" width="150"
+		onMouseOver="popup('Fiction33', 'Fiction', -20, 150);" onMouseout="popdown();"><br>
+	<img src="/images/website/Nav-Planet.gif" id="Planet" name="Planet" border="0" height="25" width="150"
+		onMouseOver="popup('Planetary Database34', 'Planet', -20, 150);" onMouseout="popdown();"><br>
+	<img src="/images/website/Nav-Links.gif" id="Link" name="Link" border="0" height="25" width="150"
+		onMouseOver="popup('Website Links35', 'Link', -20, 150);" onMouseout="popdown();"><br>
+	<img src="/images/website/Nav-Gallery.gif" id="Image" name="Image" border="0" height="25" width="150"
+	    onMouseOver="popup('Image Gallery36', 'Image', -20, 150);" onMouseout="popdown();"><br>
+	<img src="/images/website/Nav-Downloads.gif" id="Download" name="Download" border="0" height="25" width="150"
+	    onMouseOver="popup('Downloads37', 'Download', -20, 150);" onMouseout="popdown();"><br>
+	<a href="/NewAdditions.asp"><img src="/images/website/Nav-NewAdditions.gif" border="0" height="25" width="150"></a><br>
+	<a href="/Projects/ProjectList.asp"><img src="/images/website/Nav-Project.gif" border="0" height="25" width="150"></a><br>
+	<img src="/images/website/Nav-Ladder.gif" id="Ladder" name="Ladder" border="0" height="25" width="150"
+		onMouseOver="popup('MegaMek Ladder40', 'Ladder', -20, 150);" onMouseout="popdown();"><br>
+    <script>
+    _menuCloseDelay=200;
+_menuOpenDelay=0;
+_subOffsetTop=0;
+_subOffsetLeft=2;
+with(MainMenuStyle=new mm_style()){
+	fontfamily="Verdana";
+	fontsize="8pt";
+	fontstyle="normal";
+	headerbgcolor="#ffffff";
+	headercolor="#000000";
+	offbgcolor="#444444";
+	offcolor="#00CC00";
+	onbgcolor="#666666";
+	oncolor="#EEEEEE";
+	outfilter="randomdissolve(duration=0.3);";
+	overfilter="Fade(duration=0.2);Alpha(opacity=100);";
+	padding=0;
+	separatorcolor="#111111";
+	separatorsize=1;
+	subimage="";
+	subimagepadding=0;
+}
+with(menuStyle=new mm_style()){
+	fontfamily="Verdana";
+	fontsize="8pt";
+	fontstyle="normal";
+	offbgcolor="#333333";
+	offcolor="#00CC00";
+	onbgcolor="#006600";
+	oncolor="#EEEEEE";
+	outfilter="randomdissolve(duration=0.3);";
+	overfilter="Fade(duration=0.2);Alpha(opacity=100);";
+	padding=4;
+	pagebgcolor="#444444";
+	pagecolor="#FFFFFF";
+	separatorcolor="#111111";
+	separatorsize=1;
+	subimage="/Includes/Menu/arrow.gif";
+	subimagepadding=4;	onsubimage="/Includes/Menu/arrow-on.gif";
+}
+
+
+
+with(milonic=new menuname("Blah")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Members;showmenu=Members1;");
+	aI("status=Communications;showmenu=Communications4;");
+	aI("status=Armory;showmenu=Armory5;");
+	aI("status=Technical Readouts;showmenu=Technical Readouts32;");
+	aI("status=Fiction;showmenu=Fiction33;");
+	aI("status=Planetary Database;showmenu=Planetary Database34;");
+	aI("status=Website Link;showmenu=Website Links35;");
+	aI("status=Image Gallery;showmenu=Image Gallery36;");
+	aI("status=Downloads;showmenu=Downloads37;");
+	aI("status=New Additions;url=/NewAdditions.asp;");
+	aI("status=Solaris7 Projects;url=/Projects/ProjectList.asp;");
+	aI("status=MegaMek Ladder;showmenu=MegaMek Ladder40;");
+}
+
+with(milonic=new menuname("Members1")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=My Account;text=My Account;url=/Members/MyAccount.asp;showmenu=My Account2;");
+	aI("status=Frequently Asked Questions;text=FAQ;url=/FAQ/FAQ.asp;");
+	aI("status=Member List;text=Member List;url=/Members/MemberList.asp;");
+	aI("status=Find Player(s);text=Find Player;url=/Members/FindPlayer.asp;");
+	aI("status=My Messages;text=My Messages;url=/IM/InternalMessageList.asp;");
+	aI("status=Current Users;text=Current Users;url=/Members/CurrentUsers.asp;");
+	aI("status=Top Posters;text=Top Posters;url=/Members/TopPosters.asp;");
+	aI("status=Register New Member;text=Register New Member;url=/Members/NewMember.asp;");
+}
+
+with(milonic=new menuname("My Account2")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Sections;text=Sections;showmenu=Sections185;");
+	aI("status=Manage My Files;text=Manage My Files;url=/Files/MyFiles.asp;");
+	aI("status=View Messages;text=View Messages;url=/IM/InternalMessageList.asp;");
+	aI("status=FAQs;text=FAQs;url=/FAQ/FAQ.asp;");
+	aI("status=Edit Profile;text=Edit Profile;url=/Members/EditMember.asp;");
+}
+
+with(milonic=new menuname("Sections185")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Armories;text=Armories;url=/Members/MyAccount.asp;showmenu=Armories175;");
+	aI("status=Bank Accounts;text=Bank Accounts;url=/Members/MyAccount.asp?S=Account;");
+	aI("status=Fiction;text=Fiction;url=/Members/MyAccount.asp?S=Fiction;showmenu=Fiction177;");
+	aI("status=Links;text=Links;url=/Members/MyAccount.asp?S=Link;showmenu=Links178;");
+	aI("status=Images;text=Images;url=/Members/MyAccount.asp?S=Image;showmenu=Images179;");
+	aI("status=Units;text=Units;url=/Members/MyAccount.asp?S=Unit;showmenu=Units180;");
+}
+
+with(milonic=new menuname("Armories175")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Create Armory;text=Create Armory;url=/Armory/NewArmory.asp;");
+}
+
+with(milonic=new menuname("Fiction177")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Create Fiction;text=Create Fiction;url=/Fiction/NewFiction.asp;");
+}
+
+with(milonic=new menuname("Links178")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Create Link;text=Create Link;url=/Links/NewLink.asp;");
+}
+
+with(milonic=new menuname("Images179")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Create Image;text=Create Image;url=/Gallery/ImageAdmin.asp;");
+}
+
+with(milonic=new menuname("Units180")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Create Unit;text=Create Unit;url=/TRO/Unit/NewUnit.asp;");
+}
+
+with(milonic=new menuname("Communications4")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Message Boards;text=Message Boards;url=/Boards/Default.asp;showmenu=Message Boards10;");
+	aI("status=My Messages;text=My Messages;url=/IM/InternalMessageList.asp;");
+	aI("status=IRC Chat;text=IRC Chat;url=/Chat/Chat.asp;");
+	aI("status=IRC Chat (Framed);text=IRC Chat (Framed);url=/Frame.asp;");
+	aI("status=IM Skyhigh (Framed);text=IM Skyhigh (Framed);url=/Frame.asp?Page=/Chat/IM.asp;");
+	aI("status=Contact Management;text=Contact Management;url=/Members/Contact.asp;");
+}
+
+with(milonic=new menuname("Message Boards10")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Active Topics;text=Active Topics;url=/boards/active.asp;");
+	aI("status=Solaris7;text=Solaris7;url=/Boards/default.asp?CAT_ID=2;");
+	aI("status=Classic Battletech;text=Classic Battletech;url=/Boards/default.asp?CAT_ID=3;");
+	aI("status=Alternative Battletech;text=Alternative Battletech;url=/Boards/default.asp?CAT_ID=5;");
+	aI("status=Crash and Burn Lounge;text=Crash and Burn Lounge;url=/Boards/default.asp?CAT_ID=4;");
+}
+
+with(milonic=new menuname("Armory5")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Top Rated Armories;text=Top Rated;url=/Armory/ArmoryList.asp?Action=TopRated;");
+	aI("status=All Armories;text=All Armories;url=/Armory/ArmoryList.asp;");
+	aI("status=New Armories;text=New Armories;url=/Armory/ArmoryList.asp?Ltr=New;");
+	aI("status=Armories with BattleMechs;text=Armories with BattleMechs;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML;showmenu=Armories with BattleMechs13;");
+	aI("status=Armories with Vehicles;text=Armories with Vehicles;url=/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle;showmenu=Armories with Vehicles23;");
+	aI("status=Armories with Fighters;text=Armories with Fighters;url=/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter;showmenu=Armories with Fighters24;");
+	aI("status=Armories with Spaceships;text=Armories with Spaceships;url=/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship;showmenu=Armories with Spaceships25;");
+	aI("status=Armories with Battle Armor;text=Armories with Battle Armor;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor;showmenu=Armories with Battle Armor26;");
+	aI("status=Armories with Protomechs;text=Armories with Protomechs;url=/Armory/ArmoryList.asp?A=C&D=TRO_Protomech;");
+	aI("status=Armories with Ratings;text=Armories with Ratings;url=/Armory/ArmoryList.asp?A=Rate;");
+	aI("status=Standard TRO's;text=Standard TRO's;url=/Armory/ArmoryList.asp?A=TRO;");
+}
+
+with(milonic=new menuname("Armories with BattleMechs13")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Armories with Inner Sphere BattleMechs;text=Inner Sphere;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML&T=4;");
+	aI("status=Armories with Clan BattleMechs;text=Clan;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML&T=5;");
+	aI("status=Armories with Mixed BattleMechs;text=Mixed;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML&T=6;");
+}
+
+with(milonic=new menuname("Armories with Vehicles23")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Armories with Inner Sphere Vehicles;text=Inner Sphere;url=/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle&T=4;");
+	aI("status=Armories with Clan Vehicles;text=Clan;url=/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle&T=5;");
+	aI("status=Armories with Mixed Vehicles;text=Mixed;url=/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle&T=6;");
+}
+
+with(milonic=new menuname("Armories with Fighters24")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Armories with Inner Sphere Fighters;text=Inner Sphere;url=/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter&T=4;");
+	aI("status=Armories with Clan Fighters;text=Clan;url=/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter&T=5;");
+	aI("status=Armories with Mixed Fighters;text=Mixed;url=/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter&T=6;");
+}
+
+with(milonic=new menuname("Armories with Spaceships25")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Armories with Inner Sphere Spaceships;text=Inner Sphere;url=/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship&T=4;");
+	aI("status=Armories with Clan Spaceships;text=Clan;url=/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship&T=5;");
+	aI("status=Armories with Mixed Spaceships;text=Mixed;url=/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship&T=6;");
+}
+
+with(milonic=new menuname("Armories with Battle Armor26")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Armories with Inner Sphere Battle Armor;text=Inner Sphere;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor&T=4;");
+	aI("status=Armories with Clan Battle Armor;text=Clan;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor&T=5;");
+	aI("status=Armories with Mixed Battle Armor;text=Mixed;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor&T=6;");
+}
+
+with(milonic=new menuname("Technical Readouts32")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=BattleMechs;text=BattleMechs;url=/TRO/HTMLBattleMech/BattleMechList.asp;showmenu=BattleMechs64;");
+	aI("status=Vehicles;text=Vehicles;url=/TRO/Vehicle/VehicleList.asp;showmenu=Vehicles65;");
+	aI("status=Aerospace Fighters;text=Aerospace Fighters;url=/TRO/Aerospace/FighterList.asp;showmenu=Aerospace Fighters66;");
+	aI("status=Spaceships;text=Spaceships;url=/TRO/Spaceship/ShipList.asp;showmenu=Spaceships67;");
+	aI("status=Battle Armor;text=Battle Armor;url=/TRO/BattleArmor/BattleArmorList.asp;showmenu=Battle Armor68;");
+	aI("status=Protomechs;text=Protomechs;url=/TRO/Protomech/ProtomechList.asp;");
+	aI("status=Miniatures;text=Miniatures;url=/Miniature/MiniatureList.asp;showmenu=Miniatures70;");
+	aI("status=Faction Specific Units;text=Faction Specific Units;url=/TRO/FSL/UnitGeneration.asp;showmenu=Faction Specific Units71;");
+	aI("status=Custom Units;text=Custom Units;url=/TRO/Unit/UnitList.asp;");
+}
+
+with(milonic=new menuname("BattleMechs64")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=By Technology;text=By Technology;showmenu=By Technology73;");
+	aI("status=By Tech Level;text=By Tech Level;showmenu=By Tech Level74;");
+	aI("status=Top Rated;text=Top Rated;url=/TRO/HTMLBattleMech/BattleMechList.asp?Action=TopRated;");
+	aI("status=Top Viewed;text=Top Viewed;url=/TRO/HTMLBattleMech/BattleMechList.asp?Action=TopViewed;");
+}
+
+with(milonic=new menuname("By Technology73")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Inner Sphere;text=Inner Sphere;url=/TRO/HTMLBattleMech/BattleMechList.asp?Type=4;");
+	aI("status=Clan;text=Clan;url=/TRO/HTMLBattleMech/BattleMechList.asp?Type=5;");
+	aI("status=Mixed;text=Mixed;url=/TRO/HTMLBattleMech/BattleMechList.asp?Type=6;");
+}
+
+with(milonic=new menuname("By Tech Level74")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Level 1;text=Level 1;url=/TRO/HTMLBattleMech/BattleMechList.asp?L=1;");
+	aI("status=Level 2;text=Level 2;url=/TRO/HTMLBattleMech/BattleMechList.asp?L=2;");
+	aI("status=Level 3;text=Level 3;url=/TRO/HTMLBattleMech/BattleMechList.asp?L=3;");
+}
+
+with(milonic=new menuname("Vehicles65")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=By Technology;text=By Technology;showmenu=By Technology82;");
+	aI("status=By Tech Level;text=By Tech Level;showmenu=By Tech Level83;");
+	aI("status=Top Rated;text=Top Rated;url=/TRO/Vehicle/VehicleList.asp?Action=TopRated;");
+}
+
+with(milonic=new menuname("By Technology82")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Inner Sphere;text=Inner Sphere;url=/TRO/Vehicle/VehicleList.asp?Type=4;");
+	aI("status=Clan;text=Clan;url=/TRO/Vehicle/VehicleList.asp?Type=5;");
+	aI("status=Mixed;text=Mixed;url=/TRO/Vehicle/VehicleList.asp?Type=6;");
+}
+
+with(milonic=new menuname("By Tech Level83")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Level 1;text=Level 1;url=/TRO/Vehicle/VehicleList.asp?L=1;");
+	aI("status=Level 2;text=Level 2;url=/TRO/Vehicle/VehicleList.asp?L=2;");
+	aI("status=Level 3;text=Level 3;url=/TRO/Vehicle/VehicleList.asp?L=3;");
+}
+
+with(milonic=new menuname("Aerospace Fighters66")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=By Technology;text=By Technology;showmenu=By Technology91;");
+	aI("status=By Tech Level;text=By Tech Level;showmenu=By Tech Level92;");
+	aI("status=Top Rated;text=Top Rated;url=/TRO/Aerospace/FighterList.asp?Action=TopRated;");
+}
+
+with(milonic=new menuname("By Technology91")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Inner Sphere;text=Inner Sphere;url=/TRO/Aerospace/FighterList.asp?Type=4;");
+	aI("status=Clan;text=Clan;url=/TRO/Aerospace/FighterList.asp?Type=5;");
+	aI("status=Mixed;text=Mixed;url=/TRO/Aerospace/FighterList.asp?Type=6;");
+}
+
+with(milonic=new menuname("By Tech Level92")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Level 1;text=Level 1;url=/TRO/Aerospace/FighterList.asp?L=1;");
+	aI("status=Level 2;text=Level 2;url=/TRO/Aerospace/FighterList.asp?L=2;");
+	aI("status=Level 3;text=Level 3;url=/TRO/Aerospace/FighterList.asp?L=3;");
+}
+
+with(milonic=new menuname("Spaceships67")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=By Technology;text=By Technology;showmenu=By Technology100;");
+	aI("status=By Tech Level;text=By Tech Level;showmenu=By Tech Level101;");
+	aI("status=Top Rated;text=Top Rated;url=/TRO/Spaceship/ShipList.asp?Action=TopRated;");
+}
+
+with(milonic=new menuname("By Technology100")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Inner Sphere;text=Inner Sphere;url=/TRO/Spaceship/ShipList.asp?Type=4;");
+	aI("status=Clan;text=Clan;url=/TRO/Spaceship/ShipList.asp?Type=5;");
+	aI("status=Mixed;text=Mixed;url=/TRO/Spaceship/ShipList.asp?Type=6;");
+}
+
+with(milonic=new menuname("By Tech Level101")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Level 1;text=Level 1;url=/TRO/Spaceship/ShipList.asp?L=1;");
+	aI("status=Level 2;text=Level 2;url=/TRO/Spaceship/ShipList.asp?L=2;");
+	aI("status=Level 3;text=Level 3;url=/TRO/Spaceship/ShipList.asp?L=3;");
+}
+
+with(milonic=new menuname("Battle Armor68")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=By Technology;text=By Technology;showmenu=By Technology109;");
+	aI("status=By Weight Class;text=By Weight Class;showmenu=By Weight Class110;");
+	aI("status=Top Rated;text=Top Rated;url=/TRO/BattleArmor/BattleArmorList.asp?Action=TopRated;");
+}
+
+with(milonic=new menuname("By Technology109")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Inner Sphere;text=Inner Sphere;url=/TRO/BattleArmor/BattleArmorList.asp?Type=4;");
+	aI("status=Clan;text=Clan;url=/TRO/BattleArmor/BattleArmorList.asp?Type=5;");
+	aI("status=Mixed;text=Mixed;url=/TRO/BattleArmor/BattleArmorList.asp?Type=6;");
+}
+
+with(milonic=new menuname("By Weight Class110")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=PA(L);text=PA(L);url=/TRO/BattleArmor/BattleArmorList.asp?V=157;");
+	aI("status=Light;text=Light;url=/TRO/BattleArmor/BattleArmorList.asp?V=158;");
+	aI("status=Medium;text=Medium;url=/TRO/BattleArmor/BattleArmorList.asp?V=159;");
+	aI("status=Heavy;text=Heavy;url=/TRO/BattleArmor/BattleArmorList.asp?V=160;");
+	aI("status=Assault;text=Assault;url=/TRO/BattleArmor/BattleArmorList.asp?V=161;");
+}
+
+with(milonic=new menuname("Miniatures70")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Top Rated;text=Top Rated;url=/Miniature/MiniatureList.asp?Action=TopRated;");
+	aI("status=By Artist;text=By Artist;url=/Miniature/MiniatureListUser.asp;");
+	aI("status=By Type;text=By Type;showmenu=By Type122;");
+	aI("status=By Rating;text=By Rating;url=/Miniature/MiniatureList.asp?Sort=Rating&Direction=DESC;");
+}
+
+with(milonic=new menuname("By Type122")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=BattleMech;text=BattleMech;url=/Miniature/MiniatureList.asp?Type=Mech;");
+	aI("status=Vehicle;text=Vehicle;url=/Miniature/MiniatureList.asp?Type=Vehicle;");
+	aI("status=Aerospace Fighter;text=Aerospace Fighter;url=/Miniature/MiniatureList.asp?Type=Aero;");
+	aI("status=Battle Armor;text=Battle Armor;url=/Miniature/MiniatureList.asp?Type=BA;");
+	aI("status=Protomech;text=Protomech;url=/Miniature/MiniatureList.asp?Type=Proto;");
+	aI("status=Infantry;text=Infantry;url=/Miniature/MiniatureList.asp?Type=Infantry;");
+}
+
+with(milonic=new menuname("Faction Specific Units71")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=FSL Unit List;text=FSL Unit List;url=/TRO/FSL/UnitGeneration.asp;");
+	aI("status=FSL Random Unit Generator;text=FSL Random Unit Generator;url=/TRO/FSL/RandomUnitGeneration.asp;");
+	aI("status=FSL Unit Search;text=FSL Unit Search;url=/TRO/FSL/UnitSearch.asp;");
+	aI("status=TRO Unit Search;text=TRO Unit Search;url=/TRO/Faction/UnitSearch.asp;");
+}
+
+with(milonic=new menuname("Fiction33")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Top Rated;text=Top Rated;url=/Fiction/FictionList.asp?Action=TopRated;");
+	aI("status=PDF Attached;text=PDF Attached;url=/Fiction/FictionList.asp?Action=PDF;");
+	aI("status=New Fiction;text=New Fiction;url=/Fiction/FictionList.asp;");
+	aI("status=Articles;text=Articles;url=/Fiction/FictionList.asp?CID=952;");
+	aI("status=Short Stories;text=Short Stories;url=/Fiction/FictionList.asp?CID=950;");
+	aI("status=Novellas;text=Novellas;url=/Fiction/FictionList.asp?CID=951;");
+	aI("status=Rants;text=Rants;url=/Fiction/FictionList.asp?CID=953;");
+	aI("status=House Rules;text=House Rules;url=/Fiction/FictionList.asp?CID=984;");
+}
+
+with(milonic=new menuname("Planetary Database34")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Search Planetary Database;text=Search Planetary Database;url=/Planets/PlanetList.asp;");
+	aI("status=Planets with Armories;text=Planets with Armories;url=/Planets/PlanetList.asp?Action=Search&T=A&Sort=ArmoryCount&Direction=DESC;");
+	aI("status=View 3025 Map;text=View 3025 Map;url=/Planets/Map.asp;");
+}
+
+with(milonic=new menuname("Website Links35")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=New Website Links;text=New Website Links;url=/Links/LinkList.asp;");
+	aI("status=Official Website Links;text=Official Website Links;url=/Links/LinkList.asp?CID=948;");
+	aI("status=Community Website Links;text=Community Website Links;url=/Links/LinkList.asp?CID=949;");
+}
+
+with(milonic=new menuname("Image Gallery36")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Member Gallery;text=Member Gallery;url=/gallery/ImageList.asp?Action=FileList&CategoryID=979;showmenu=Member Gallery147;");
+	aI("status=BattleMechs;text=BattleMechs;url=/gallery/ImageList.asp?Action=FileList&CategoryID=954;");
+	aI("status=Aerospace Fighters;text=Aerospace Fighters;url=/gallery/ImageList.asp?Action=FileList&CategoryID=985;");
+	aI("status=Vehicles;text=Vehicles;url=/gallery/ImageList.asp?Action=FileList&CategoryID=955;");
+	aI("status=Logos;text=Logos;url=/gallery/ImageList.asp?Action=FileList&CategoryID=956;");
+	aI("status=Cover Art;text=Cover Art;url=/gallery/ImageList.asp?Action=FileList&CategoryID=957;");
+	aI("status=Spaceships;text=Spaceships;url=/gallery/ImageList.asp?Action=FileList&CategoryID=958;");
+	aI("status=BattleArmor;text=BattleArmor;url=/gallery/ImageList.asp?Action=FileList&CategoryID=974;");
+	aI("status=Maps;text=Maps;url=/gallery/ImageList.asp?Action=FileList&CategoryID=976;");
+}
+
+with(milonic=new menuname("Member Gallery147")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Top Rated;text=Top Rated;url=/gallery/ImageList.asp?Action=FileList&CategoryID=979&Type=TopRated;");
+	aI("status=By Tag;text=By Tag;url=/gallery/ImageListByTag.asp;");
+}
+
+with(milonic=new menuname("Downloads37")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Aerospace Editors;text=Aerospace Editors;url=/Files/Downloads/?Action=FileList&CategoryID=969;");
+	aI("status=BattleMech Editors;text=BattleMech Editors;url=/Files/Downloads/?Action=FileList&CategoryID=959;");
+	aI("status=Game Utilities;text=Game Utilities;url=/Files/Downloads/?Action=FileList&CategoryID=965;");
+	aI("status=Map Editors;text=Map Editors;url=/Files/Downloads/?Action=FileList&CategoryID=964;");
+	aI("status=Mechwarrior PC Utilities;text=Mechwarrior PC Utilities;url=/Files/Downloads/?Action=FileList&CategoryID=968;");
+	aI("status=MegaMek Files;text=MegaMek Files;url=/Files/Downloads/?Action=FileList&CategoryID=981;");
+	aI("status=Miscellaneous;text=Miscellaneous;url=/Files/Downloads/?Action=FileList&CategoryID=967;");
+	aI("status=ProtoMech Editors;text=ProtoMech Editors;url=/Files/Downloads/?Action=FileList&CategoryID=963;");
+	aI("status=Scenarios;text=Scenarios;url=/Files/Downloads/?Action=FileList&CategoryID=975;");
+	aI("status=The Drawing Board;text=The Drawing Board;url=/Files/Downloads/?Action=FileList&CategoryID=961;");
+	aI("status=Vehicle Editors;text=Vehicle Editors;url=/Files/Downloads/?Action=FileList&CategoryID=962;");
+}
+
+with(milonic=new menuname("MegaMek Ladder40")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=MegaMek Ladder Home;text=MegaMek Ladder Home;url=/MegaMek/index.asp;");
+	aI("status=My Profile;text=My Profile;url=/MegaMek/Profile.asp;");
+	aI("status=Member List;text=Member List;url=/MegaMek/MemberList.asp;");
+	aI("status=Ladder Rules;text=Ladder Rules;url=/MegaMek/FAQ.asp?Category=Rules;");
+	aI("status=Chat Room (Find Games);text=Chat Room (Find Games);url=/Chat/Chat.asp;");
+	aI("status=Chat Room (Framed);text=Chat Room (Framed);url=/Frame.asp;");
+	aI("status=Create Character;text=Create Character;url=/MegaMek/NewCharacter.asp;");
+}
+
+drawMenus();
+    </script>
+	<NOSCRIPT>
+	<UL>
+  <LI><A HREF="">Members</A>
+<UL>
+  <LI><A HREF="/Members/MyAccount.asp">My Account</A>
+<UL>
+  <LI><A HREF="">Sections</A>
+<UL>
+  <LI><A HREF="/Members/MyAccount.asp">Armories</A>
+<UL>
+  <LI><A HREF="/Armory/NewArmory.asp">Create Armory</A>
+</UL>
+  <LI><A HREF="/Members/MyAccount.asp?S=Account">Bank Accounts</A>
+
+  <LI><A HREF="/Members/MyAccount.asp?S=Fiction">Fiction</A>
+<UL>
+  <LI><A HREF="/Fiction/NewFiction.asp">Create Fiction</A>
+</UL>
+  <LI><A HREF="/Members/MyAccount.asp?S=Link">Links</A>
+<UL>
+  <LI><A HREF="/Links/NewLink.asp">Create Link</A>
+</UL>
+  <LI><A HREF="/Members/MyAccount.asp?S=Image">Images</A>
+<UL>
+  <LI><A HREF="/Gallery/ImageAdmin.asp">Create Image</A>
+</UL>
+  <LI><A HREF="/Members/MyAccount.asp?S=Unit">Units</A>
+<UL>
+  <LI><A HREF="/TRO/Unit/NewUnit.asp">Create Unit</A>
+</UL></UL>
+  <LI><A HREF="/Files/MyFiles.asp">Manage My Files</A>
+
+  <LI><A HREF="/IM/InternalMessageList.asp">View Messages</A>
+
+  <LI><A HREF="/FAQ/FAQ.asp">FAQs</A>
+
+  <LI><A HREF="/Members/EditMember.asp">Edit Profile</A>
+</UL>
+  <LI><A HREF="/FAQ/FAQ.asp">FAQ</A>
+
+  <LI><A HREF="/Members/MemberList.asp">Member List</A>
+
+  <LI><A HREF="/Members/FindPlayer.asp">Find Player</A>
+
+  <LI><A HREF="/IM/InternalMessageList.asp">My Messages</A>
+
+  <LI><A HREF="/Members/CurrentUsers.asp">Current Users</A>
+
+  <LI><A HREF="/Members/TopPosters.asp">Top Posters</A>
+
+  <LI><A HREF="/Members/NewMember.asp">Register New Member</A>
+</UL>
+  <LI><A HREF="">Communications</A>
+<UL>
+  <LI><A HREF="/Boards/Default.asp">Message Boards</A>
+<UL>
+  <LI><A HREF="/boards/active.asp">Active Topics</A>
+
+  <LI><A HREF="/Boards/default.asp?CAT_ID=2">Solaris7</A>
+
+  <LI><A HREF="/Boards/default.asp?CAT_ID=3">Classic Battletech</A>
+
+  <LI><A HREF="/Boards/default.asp?CAT_ID=5">Alternative Battletech</A>
+
+  <LI><A HREF="/Boards/default.asp?CAT_ID=4">Crash and Burn Lounge</A>
+</UL>
+  <LI><A HREF="/IM/InternalMessageList.asp">My Messages</A>
+
+  <LI><A HREF="/Chat/Chat.asp">IRC Chat</A>
+
+  <LI><A HREF="/Frame.asp">IRC Chat (Framed)</A>
+
+  <LI><A HREF="/Frame.asp?Page=/Chat/IM.asp">IM Skyhigh (Framed)</A>
+
+  <LI><A HREF="/Members/Contact.asp">Contact Management</A>
+</UL>
+  <LI><A HREF="">Armory</A>
+<UL>
+  <LI><A HREF="/Armory/ArmoryList.asp?Action=TopRated">Top Rated</A>
+
+  <LI><A HREF="/Armory/ArmoryList.asp">All Armories</A>
+
+  <LI><A HREF="/Armory/ArmoryList.asp?Ltr=New">New Armories</A>
+
+  <LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML">Armories with BattleMechs</A>
+<UL>
+  <LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML&T=4">Inner Sphere</A>
+
+  <LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML&T=5">Clan</A>
+
+  <LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML&T=6">Mixed</A>
+</UL>
+  <LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle">Armories with Vehicles</A>
+<UL>
+  <LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle&T=4">Inner Sphere</A>
+
+  <LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle&T=5">Clan</A>
+
+  <LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle&T=6">Mixed</A>
+</UL>
+  <LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter">Armories with Fighters</A>
+<UL>
+  <LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter&T=4">Inner Sphere</A>
+
+  <LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter&T=5">Clan</A>
+
+  <LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter&T=6">Mixed</A>
+</UL>
+  <LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship">Armories with Spaceships</A>
+<UL>
+  <LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship&T=4">Inner Sphere</A>
+
+  <LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship&T=5">Clan</A>
+
+  <LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship&T=6">Mixed</A>
+</UL>
+  <LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor">Armories with Battle Armor</A>
+<UL>
+  <LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor&T=4">Inner Sphere</A>
+
+  <LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor&T=5">Clan</A>
+
+  <LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor&T=6">Mixed</A>
+</UL>
+  <LI><A HREF="/Armory/ArmoryList.asp?A=C&D=TRO_Protomech">Armories with Protomechs</A>
+
+  <LI><A HREF="/Armory/ArmoryList.asp?A=Rate">Armories with Ratings</A>
+
+  <LI><A HREF="/Armory/ArmoryList.asp?A=TRO">Standard TRO's</A>
+</UL>
+  <LI><A HREF="">Technical Readouts</A>
+<UL>
+  <LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp">BattleMechs</A>
+<UL>
+  <LI><A HREF="">By Technology</A>
+<UL>
+  <LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp?Type=4">Inner Sphere</A>
+
+  <LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp?Type=5">Clan</A>
+
+  <LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp?Type=6">Mixed</A>
+</UL>
+  <LI><A HREF="">By Tech Level</A>
+<UL>
+  <LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp?L=1">Level 1</A>
+
+  <LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp?L=2">Level 2</A>
+
+  <LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp?L=3">Level 3</A>
+</UL>
+  <LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp?Action=TopRated">Top Rated</A>
+
+  <LI><A HREF="/TRO/HTMLBattleMech/BattleMechList.asp?Action=TopViewed">Top Viewed</A>
+</UL>
+  <LI><A HREF="/TRO/Vehicle/VehicleList.asp">Vehicles</A>
+<UL>
+  <LI><A HREF="">By Technology</A>
+<UL>
+  <LI><A HREF="/TRO/Vehicle/VehicleList.asp?Type=4">Inner Sphere</A>
+
+  <LI><A HREF="/TRO/Vehicle/VehicleList.asp?Type=5">Clan</A>
+
+  <LI><A HREF="/TRO/Vehicle/VehicleList.asp?Type=6">Mixed</A>
+</UL>
+  <LI><A HREF="">By Tech Level</A>
+<UL>
+  <LI><A HREF="/TRO/Vehicle/VehicleList.asp?L=1">Level 1</A>
+
+  <LI><A HREF="/TRO/Vehicle/VehicleList.asp?L=2">Level 2</A>
+
+  <LI><A HREF="/TRO/Vehicle/VehicleList.asp?L=3">Level 3</A>
+</UL>
+  <LI><A HREF="/TRO/Vehicle/VehicleList.asp?Action=TopRated">Top Rated</A>
+</UL>
+  <LI><A HREF="/TRO/Aerospace/FighterList.asp">Aerospace Fighters</A>
+<UL>
+  <LI><A HREF="">By Technology</A>
+<UL>
+  <LI><A HREF="/TRO/Aerospace/FighterList.asp?Type=4">Inner Sphere</A>
+
+  <LI><A HREF="/TRO/Aerospace/FighterList.asp?Type=5">Clan</A>
+
+  <LI><A HREF="/TRO/Aerospace/FighterList.asp?Type=6">Mixed</A>
+</UL>
+  <LI><A HREF="">By Tech Level</A>
+<UL>
+  <LI><A HREF="/TRO/Aerospace/FighterList.asp?L=1">Level 1</A>
+
+  <LI><A HREF="/TRO/Aerospace/FighterList.asp?L=2">Level 2</A>
+
+  <LI><A HREF="/TRO/Aerospace/FighterList.asp?L=3">Level 3</A>
+</UL>
+  <LI><A HREF="/TRO/Aerospace/FighterList.asp?Action=TopRated">Top Rated</A>
+</UL>
+  <LI><A HREF="/TRO/Spaceship/ShipList.asp">Spaceships</A>
+<UL>
+  <LI><A HREF="">By Technology</A>
+<UL>
+  <LI><A HREF="/TRO/Spaceship/ShipList.asp?Type=4">Inner Sphere</A>
+
+  <LI><A HREF="/TRO/Spaceship/ShipList.asp?Type=5">Clan</A>
+
+  <LI><A HREF="/TRO/Spaceship/ShipList.asp?Type=6">Mixed</A>
+</UL>
+  <LI><A HREF="">By Tech Level</A>
+<UL>
+  <LI><A HREF="/TRO/Spaceship/ShipList.asp?L=1">Level 1</A>
+
+  <LI><A HREF="/TRO/Spaceship/ShipList.asp?L=2">Level 2</A>
+
+  <LI><A HREF="/TRO/Spaceship/ShipList.asp?L=3">Level 3</A>
+</UL>
+  <LI><A HREF="/TRO/Spaceship/ShipList.asp?Action=TopRated">Top Rated</A>
+</UL>
+  <LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp">Battle Armor</A>
+<UL>
+  <LI><A HREF="">By Technology</A>
+<UL>
+  <LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?Type=4">Inner Sphere</A>
+
+  <LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?Type=5">Clan</A>
+
+  <LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?Type=6">Mixed</A>
+</UL>
+  <LI><A HREF="">By Weight Class</A>
+<UL>
+  <LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?V=157">PA(L)</A>
+
+  <LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?V=158">Light</A>
+
+  <LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?V=159">Medium</A>
+
+  <LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?V=160">Heavy</A>
+
+  <LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?V=161">Assault</A>
+</UL>
+  <LI><A HREF="/TRO/BattleArmor/BattleArmorList.asp?Action=TopRated">Top Rated</A>
+</UL>
+  <LI><A HREF="/TRO/Protomech/ProtomechList.asp">Protomechs</A>
+
+  <LI><A HREF="/Miniature/MiniatureList.asp">Miniatures</A>
+<UL>
+  <LI><A HREF="/Miniature/MiniatureList.asp?Action=TopRated">Top Rated</A>
+
+  <LI><A HREF="/Miniature/MiniatureListUser.asp">By Artist</A>
+
+  <LI><A HREF="">By Type</A>
+<UL>
+  <LI><A HREF="/Miniature/MiniatureList.asp?Type=Mech">BattleMech</A>
+
+  <LI><A HREF="/Miniature/MiniatureList.asp?Type=Vehicle">Vehicle</A>
+
+  <LI><A HREF="/Miniature/MiniatureList.asp?Type=Aero">Aerospace Fighter</A>
+
+  <LI><A HREF="/Miniature/MiniatureList.asp?Type=BA">Battle Armor</A>
+
+  <LI><A HREF="/Miniature/MiniatureList.asp?Type=Proto">Protomech</A>
+
+  <LI><A HREF="/Miniature/MiniatureList.asp?Type=Infantry">Infantry</A>
+</UL>
+  <LI><A HREF="/Miniature/MiniatureList.asp?Sort=Rating&Direction=DESC">By Rating</A>
+</UL>
+  <LI><A HREF="/TRO/FSL/UnitGeneration.asp">Faction Specific Units</A>
+<UL>
+  <LI><A HREF="/TRO/FSL/UnitGeneration.asp">FSL Unit List</A>
+
+  <LI><A HREF="/TRO/FSL/RandomUnitGeneration.asp">FSL Random Unit Generator</A>
+
+  <LI><A HREF="/TRO/FSL/UnitSearch.asp">FSL Unit Search</A>
+
+  <LI><A HREF="/TRO/Faction/UnitSearch.asp">TRO Unit Search</A>
+</UL>
+  <LI><A HREF="/TRO/Unit/UnitList.asp">Custom Units</A>
+</UL>
+  <LI><A HREF="">Fiction</A>
+<UL>
+  <LI><A HREF="/Fiction/FictionList.asp?Action=TopRated">Top Rated</A>
+
+  <LI><A HREF="/Fiction/FictionList.asp?Action=PDF">PDF Attached</A>
+
+  <LI><A HREF="/Fiction/FictionList.asp">New Fiction</A>
+
+  <LI><A HREF="/Fiction/FictionList.asp?CID=952">Articles</A>
+
+  <LI><A HREF="/Fiction/FictionList.asp?CID=950">Short Stories</A>
+
+  <LI><A HREF="/Fiction/FictionList.asp?CID=951">Novellas</A>
+
+  <LI><A HREF="/Fiction/FictionList.asp?CID=953">Rants</A>
+
+  <LI><A HREF="/Fiction/FictionList.asp?CID=984">House Rules</A>
+</UL>
+  <LI><A HREF="">Planetary Database</A>
+<UL>
+  <LI><A HREF="/Planets/PlanetList.asp">Search Planetary Database</A>
+
+  <LI><A HREF="/Planets/PlanetList.asp?Action=Search&T=A&Sort=ArmoryCount&Direction=DESC">Planets with Armories</A>
+
+  <LI><A HREF="/Planets/Map.asp">View 3025 Map</A>
+</UL>
+  <LI><A HREF="">Website Links</A>
+<UL>
+  <LI><A HREF="/Links/LinkList.asp">New Website Links</A>
+
+  <LI><A HREF="/Links/LinkList.asp?CID=948">Official Website Links</A>
+
+  <LI><A HREF="/Links/LinkList.asp?CID=949">Community Website Links</A>
+</UL>
+  <LI><A HREF="">Image Gallery</A>
+<UL>
+  <LI><A HREF="/gallery/ImageList.asp?Action=FileList&CategoryID=979">Member Gallery</A>
+<UL>
+  <LI><A HREF="/gallery/ImageList.asp?Action=FileList&CategoryID=979&Type=TopRated">Top Rated</A>
+
+  <LI><A HREF="/gallery/ImageListByTag.asp">By Tag</A>
+</UL>
+  <LI><A HREF="/gallery/ImageList.asp?Action=FileList&CategoryID=954">BattleMechs</A>
+
+  <LI><A HREF="/gallery/ImageList.asp?Action=FileList&CategoryID=985">Aerospace Fighters</A>
+
+  <LI><A HREF="/gallery/ImageList.asp?Action=FileList&CategoryID=955">Vehicles</A>
+
+  <LI><A HREF="/gallery/ImageList.asp?Action=FileList&CategoryID=956">Logos</A>
+
+  <LI><A HREF="/gallery/ImageList.asp?Action=FileList&CategoryID=957">Cover Art</A>
+
+  <LI><A HREF="/gallery/ImageList.asp?Action=FileList&CategoryID=958">Spaceships</A>
+
+  <LI><A HREF="/gallery/ImageList.asp?Action=FileList&CategoryID=974">BattleArmor</A>
+
+  <LI><A HREF="/gallery/ImageList.asp?Action=FileList&CategoryID=976">Maps</A>
+</UL>
+  <LI><A HREF="">Downloads</A>
+<UL>
+  <LI><A HREF="/Files/Downloads/?Action=FileList&CategoryID=969">Aerospace Editors</A>
+
+  <LI><A HREF="/Files/Downloads/?Action=FileList&CategoryID=959">BattleMech Editors</A>
+
+  <LI><A HREF="/Files/Downloads/?Action=FileList&CategoryID=965">Game Utilities</A>
+
+  <LI><A HREF="/Files/Downloads/?Action=FileList&CategoryID=964">Map Editors</A>
+
+  <LI><A HREF="/Files/Downloads/?Action=FileList&CategoryID=968">Mechwarrior PC Utilities</A>
+
+  <LI><A HREF="/Files/Downloads/?Action=FileList&CategoryID=981">MegaMek Files</A>
+
+  <LI><A HREF="/Files/Downloads/?Action=FileList&CategoryID=967">Miscellaneous</A>
+
+  <LI><A HREF="/Files/Downloads/?Action=FileList&CategoryID=963">ProtoMech Editors</A>
+
+  <LI><A HREF="/Files/Downloads/?Action=FileList&CategoryID=975">Scenarios</A>
+
+  <LI><A HREF="/Files/Downloads/?Action=FileList&CategoryID=961">The Drawing Board</A>
+
+  <LI><A HREF="/Files/Downloads/?Action=FileList&CategoryID=962">Vehicle Editors</A>
+</UL>
+  <LI><A HREF="/NewAdditions.asp">New Additions</A>
+
+  <LI><A HREF="/Projects/ProjectList.asp">Solaris7 Projects</A>
+
+  <LI><A HREF="">MegaMek Ladder</A>
+<UL>
+  <LI><A HREF="/MegaMek/index.asp">MegaMek Ladder Home</A>
+
+  <LI><A HREF="/MegaMek/Profile.asp">My Profile</A>
+
+  <LI><A HREF="/MegaMek/MemberList.asp">Member List</A>
+
+  <LI><A HREF="/MegaMek/FAQ.asp?Category=Rules">Ladder Rules</A>
+
+  <LI><A HREF="/Chat/Chat.asp">Chat Room (Find Games)</A>
+
+  <LI><A HREF="/Frame.asp">Chat Room (Framed)</A>
+
+  <LI><A HREF="/MegaMek/NewCharacter.asp">Create Character</A>
+</UL></UL>
+	</NOSCRIPT>
+	
+    <img border="0" src="/images/website/Nav-Bottom.gif" WIDTH="150" HEIGHT="25"><br>
+    
+    <br>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+    <input type="hidden" name="cmd" value="_s-xclick">
+    <input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but04.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">
+    <input type="hidden" name="encrypted" value="-----BEGIN PKCS7-----MIIHFgYJKoZIhvcNAQcEoIIHBzCCBwMCAQExggEwMIIBLAIBADCBlDCBjjELMAkGA1UEBhMCVVMxCzAJBgNVBAgTAkNBMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtQYXlQYWwgSW5jLjETMBEGA1UECxQKbGl2ZV9jZXJ0czERMA8GA1UEAxQIbGl2ZV9hcGkxHDAaBgkqhkiG9w0BCQEWDXJlQHBheXBhbC5jb20CAQAwDQYJKoZIhvcNAQEBBQAEgYCIpqjH3PpRJOd+5Ay71teLKg5xo5yjRJhLwG3RVYAqnG6GdjVn8yLOxaYtsetncy1t9g+8vaEZT+V7WUayYhTbniSwX4hf9MBqtByMFZ3QDCeHhJaUfUoa2Oh0QyocxOENxWZdUxDBU8/+nzitvDw64GYYAM2HKHZ1v85FcHpG6DELMAkGBSsOAwIaBQAwgZMGCSqGSIb3DQEHATAUBggqhkiG9w0DBwQIBOryL2D32gCAcBZOvxlt1JiT9aPmJrNoJkRFLOuXyeg/FNgkqLNk/YFryd3XyHiQD8KLoVoYtOqdJxdMF7+cxfZFgGyaGixBh4VWMA6VCCi/2TROEhidkSpYKZehwRqtpbEC+SE4UNc8HtGhl9PaDOde8v/pGxnQalegggOHMIIDgzCCAuygAwIBAgIBADANBgkqhkiG9w0BAQUFADCBjjELMAkGA1UEBhMCVVMxCzAJBgNVBAgTAkNBMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtQYXlQYWwgSW5jLjETMBEGA1UECxQKbGl2ZV9jZXJ0czERMA8GA1UEAxQIbGl2ZV9hcGkxHDAaBgkqhkiG9w0BCQEWDXJlQHBheXBhbC5jb20wHhcNMDQwMjEzMTAxMzE1WhcNMzUwMjEzMTAxMzE1WjCBjjELMAkGA1UEBhMCVVMxCzAJBgNVBAgTAkNBMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtQYXlQYWwgSW5jLjETMBEGA1UECxQKbGl2ZV9jZXJ0czERMA8GA1UEAxQIbGl2ZV9hcGkxHDAaBgkqhkiG9w0BCQEWDXJlQHBheXBhbC5jb20wgZ8wDQYJKoZIhvcNAQEBBQADgY0AMIGJAoGBAMFHTt38RMxLXJyO2SmS+Ndl72T7oKJ4u4uw+6awntALWh03PewmIJuzbALScsTS4sZoS1fKciBGoh11gIfHzylvkdNe/hJl66/RGqrj5rFb08sAABNTzDTiqqNpJeBsYs/c2aiGozptX2RlnBktH+SUNpAajW724Nv2Wvhif6sFAgMBAAGjge4wgeswHQYDVR0OBBYEFJaffLvGbxe9WT9S1wob7BDWZJRrMIG7BgNVHSMEgbMwgbCAFJaffLvGbxe9WT9S1wob7BDWZJRroYGUpIGRMIGOMQswCQYDVQQGEwJVUzELMAkGA1UECBMCQ0ExFjAUBgNVBAcTDU1vdW50YWluIFZpZXcxFDASBgNVBAoTC1BheVBhbCBJbmMuMRMwEQYDVQQLFApsaXZlX2NlcnRzMREwDwYDVQQDFAhsaXZlX2FwaTEcMBoGCSqGSIb3DQEJARYNcmVAcGF5cGFsLmNvbYIBADAMBgNVHRMEBTADAQH/MA0GCSqGSIb3DQEBBQUAA4GBAIFfOlaagFrl71+jq6OKidbWFSE+Q4FqROvdgIONth+8kSK//Y/4ihuE4Ymvzn5ceE3S/iBSQQMjyvb+s2TWbQYDwcp129OPIbD9epdr4tJOUNiSojw7BHwYRiPh58S1xGlFgHFXwrEBb3dgNbMUa+u4qectsMAXpVHnD9wIyfmHMYIBmjCCAZYCAQEwgZQwgY4xCzAJBgNVBAYTAlVTMQswCQYDVQQIEwJDQTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEUMBIGA1UEChMLUGF5UGFsIEluYy4xEzARBgNVBAsUCmxpdmVfY2VydHMxETAPBgNVBAMUCGxpdmVfYXBpMRwwGgYJKoZIhvcNAQkBFg1yZUBwYXlwYWwuY29tAgEAMAkGBSsOAwIaBQCgXTAYBgkqhkiG9w0BCQMxCwYJKoZIhvcNAQcBMBwGCSqGSIb3DQEJBTEPFw0wNjAxMTgwNDM0NDZaMCMGCSqGSIb3DQEJBDEWBBQ0fo3k5L9hzUJ5vyto4eY1r5t5GDANBgkqhkiG9w0BAQEFAASBgMB2TqWe/kMwB7rnMSf87j0fpprjaAVChKniVA1LWFcObuhEPY4siqvnPcHYHH6woz5SXaq1GHOWo4KxSTYJD74km78qq7YEi50INKXXQ7nW/ICYjDo3nWlAvm5qZZoJBGEw/lkKsITFE+wWCJgg6o61VsIMqC92bsL2hHjfK4hz-----END PKCS7-----
+    ">
+    </form>
+    <a href="/Donations.asp">Why Donate?</a>
+    <br /><br />
+    <a href="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/CBT.gif" border=0></a>
+	<br><br>
+    <A HREF="http://www.battlecorps.com" target="_new"><img src="/Images/Sites/Battlecorps.gif" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/b_fix_fanpro.png" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/cbt20.gif" border=0></a>
+    <br /><br />
+    <a href="http://del.icio.us/post?title=Solaris7&url=http://www.solaris7.com/">
+	<img src="/images/website/delicious.gif" border="0" alt="Add to Del.icio.us" /></a><br /><br />
+    </td>
+    <td valign="top" align="left" width="840">
+    
+    <a NAME="TopOfPage"></a><br>
+    <img src="/images/website/trans.gif" width="840" height="1" border="0"/>
+<table border="0" cellpadding="2" cellspacing="0" width=800>
+
+  <TR>
+    <TD ALIGN="CENTER"><A HREF='ArmoryList.asp'>NEW</A>&nbsp;<A HREF='ArmoryList.asp?Ltr=ALL'>ALL</A> <A HREF='ArmoryList.asp?Ltr=A'>A</A> <A HREF='ArmoryList.asp?Ltr=B'>B</A> C <A HREF='ArmoryList.asp?Ltr=D'>D</A> <A HREF='ArmoryList.asp?Ltr=E'>E</A> <A HREF='ArmoryList.asp?Ltr=F'>F</A> <A HREF='ArmoryList.asp?Ltr=G'>G</A> <A HREF='ArmoryList.asp?Ltr=H'>H</A> <A HREF='ArmoryList.asp?Ltr=I'>I</A> <A HREF='ArmoryList.asp?Ltr=J'>J</A> <A HREF='ArmoryList.asp?Ltr=K'>K</A> <A HREF='ArmoryList.asp?Ltr=L'>L</A> <A HREF='ArmoryList.asp?Ltr=M'>M</A> <A HREF='ArmoryList.asp?Ltr=N'>N</A> <A HREF='ArmoryList.asp?Ltr=O'>O</A> <A HREF='ArmoryList.asp?Ltr=P'>P</A> <A HREF='ArmoryList.asp?Ltr=Q'>Q</A> <A HREF='ArmoryList.asp?Ltr=R'>R</A> <A HREF='ArmoryList.asp?Ltr=S'>S</A> <A HREF='ArmoryList.asp?Ltr=T'>T</A> <A HREF='ArmoryList.asp?Ltr=U'>U</A> <A HREF='ArmoryList.asp?Ltr=V'>V</A> <A HREF='ArmoryList.asp?Ltr=W'>W</A> <A HREF='ArmoryList.asp?Ltr=X'>X</A> <A HREF='ArmoryList.asp?Ltr=Y'>Y</A> <A HREF='ArmoryList.asp?Ltr=Z'>Z</A></TD>
+  </TR>
+</TABLE>
+
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="100%" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=12 CLASS="Header">Solaris7 Armory List</TD>
+  </TR>
+  <TR>
+    <TD CLASS="ColumnHeader"><A ALT="Armory Name" CLASS="ColumnHeader_Link" HREF="?Ltr=C&Sort=Name&Direction=DESC">Armory Name</TD>
+    <TD CLASS="ColumnHeader"><A ALT="CEO Name" CLASS="ColumnHeader_Link" HREF="?Ltr=C&Sort=CEOName&Direction=DESC">Owner</TD>
+    <TD CLASS="ColumnHeader"><A ALT="Battlemechs" CLASS="ColumnHeader_Link" HREF="?Ltr=C&Sort=BattleMechCount&Direction=DESC">B</TD>
+    <TD CLASS="ColumnHeader"><A ALT="Vehicles" CLASS="ColumnHeader_Link" HREF="?Ltr=C&Sort=VehicleCount&Direction=DESC">V</TD>
+    <TD CLASS="ColumnHeader"><A ALT="Aerospace Fighters" CLASS="ColumnHeader_Link" HREF="?Ltr=C&Sort=FighterCount&Direction=DESC">F</TD>
+    <TD CLASS="ColumnHeader"><A ALT="Spaceships" CLASS="ColumnHeader_Link" HREF="?Ltr=C&Sort=ShipCount&Direction=DESC">S</TD>
+    <TD CLASS="ColumnHeader"><A ALT="Spaceships" CLASS="ColumnHeader_Link" HREF="?Ltr=C&Sort=BattleArmorCount&Direction=DESC">BA</TD>
+    <TD CLASS="ColumnHeader"><A ALT="ProtoMechs" CLASS="ColumnHeader_Link" HREF="?Ltr=C&Sort=ProtomechCount&Direction=DESC">P</TD>
+    <TD CLASS="ColumnHeader"><A ALT="Miniatures" CLASS="ColumnHeader_Link" HREF="?Ltr=C&Sort=MiniCount&Direction=DESC">M</TD>
+    <TD CLASS="ColumnHeader"><A ALT="Rating" CLASS="ColumnHeader_Link" HREF="?Ltr=C&Sort=Rating&Direction=DESC">R</TD>
+    <TD CLASS="ColumnHeader"><A ALT="Rating" CLASS="ColumnHeader_Link" HREF="?Ltr=C&Sort=Reviews&Direction=DESC">#</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER"><A CLASS="ColumnHeader_Link" HREF="?Ltr=C&Sort=DateCreated&Direction=DESC">Created</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=1573"><B>C&C Applied Technologies</B></A></TD>
+    <TD>Phinneas Drake</TD>
+    <TD>1</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">10/19/2006</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=63"><B>Camadeirre Arms Manuacturing inc.</B></A></TD>
+    <TD>Chur</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>2</TD>
+    <TD>1</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">12/19/2002</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=765"><B>Canopian Retrofitted Designs</B></A></TD>
+    <TD>User B. (2)</TD>
+    <TD>18</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>2</TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">4/1/2004</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=1622"><B>CARD</B></A></TD>
+    <TD>card1234</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">2/3/2007</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=1137"><B>Carthage Mechworks</B></A></TD>
+    <TD>Matthew Watson</TD>
+    <TD>60</TD>
+    <TD>2</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">4/17/2005</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=800"><B>CAT/Komatsu Heavy Industries</B></A></TD>
+    <TD>User M.S. (3)</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>5</TD>
+    <TD>2</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>1</TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">4/23/2004</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=3"><B>Caterpillar Heavy Industries</B></A></TD>
+    <TD>User J.D. (4)</TD>
+    <TD>8</TD>
+    <TD>11</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>3</TD>
+    <TD>5</TD>
+    <TD>4</TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">12/17/2002</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=400"><B>Celsius Engineering</B></A></TD>
+    <TD>User O.M.</TD>
+    <TD>29</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>2</TD>
+    <TD>3</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>5</TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">7/25/2003</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=1282"><B>Chapman Armory</B></A></TD>
+    <TD>Sean E. Chapman</TD>
+    <TD>4</TD>
+    <TD>1</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>2</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">9/12/2005</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=1110"><B>Chasing Ghosts</B></A></TD>
+    <TD>Lonely Coyote</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>1</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">3/15/2005</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=1315"><B>Chibba Hut</B></A></TD>
+    <TD>Natasha Kerensky</TD>
+    <TD>1</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">10/26/2005</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=1588"><B>Chimeric Constructions</B></A></TD>
+    <TD>Christoph Hudson</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">11/17/2006</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=576"><B>Clan Box Zone</B></A></TD>
+    <TD>Silent_Coyote</TD>
+    <TD>1</TD>
+    <TD>3</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>1</TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">12/5/2003</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=47"><B>Clan Coyote Military Engineering</B></A></TD>
+    <TD>Saint AJ</TD>
+    <TD>13</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>8</TD>
+    <TD>1</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>1</TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">12/18/2002</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=1284"><B>Clan Coyote Supplementary Experimental Development Systems</B></A></TD>
+    <TD>Star Captain Fitzpatrick Steele</TD>
+    <TD>25</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">9/13/2005</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=1081"><B>Clan Demon Rhino</B></A></TD>
+    <TD>Khan Taliana Rowan</TD>
+    <TD>5</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>2</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">2/9/2005</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=1285"><B>CLAN IRON LOCUST FACILITY A6</B></A></TD>
+    <TD>HEATHER GRIMMER</TD>
+    <TD>3</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">9/14/2005</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=1050"><B>Clan Land Shrike</B></A></TD>
+    <TD>User H.F.</TD>
+    <TD>7</TD>
+    <TD>9</TD>
+    <TD>1</TD>
+    <TD>2</TD>
+    <TD>3</TD>
+    <TD>1</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>1</TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">1/20/2005</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=58"><B>Clan New Technology Forum</B></A></TD>
+    <TD>Thunder</TD>
+    <TD>8</TD>
+    <TD>4</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>1</TD>
+    <TD>10</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>1</TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">12/19/2002</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=1626"><B>Clan Storm Tiger</B></A></TD>
+    <TD>Khan Sullivan</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">2/9/2007</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=1062"><B>Clan Willow Moth</B></A></TD>
+    <TD>Lonely Coyote</TD>
+    <TD>5</TD>
+    <TD>3</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>1</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">1/29/2005</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=763"><B>Clanner@work</B></A></TD>
+    <TD>I.B.Clanner</TD>
+    <TD>4</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">3/31/2004</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=657"><B>ClanSource Inc.</B></A></TD>
+    <TD>Fred </TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>1</TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">1/16/2004</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=1607"><B>CMOT Shipyards</B></A></TD>
+    <TD>Lobsang Dibbler</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>1</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">1/9/2007</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=1515"><B>Coburn Defensive Initiatives</B></A></TD>
+    <TD>Angelo Coburn</TD>
+    <TD>3</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>2</TD>
+    <TD>2</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>2</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">8/6/2006</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=1486"><B>Company Wrench</B></A></TD>
+    <TD>Wrench52</TD>
+    <TD>12</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">6/24/2006</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=1094"><B>Comstar Intelligence Manual: 3067</B></A></TD>
+    <TD>Demi-Precentor Conrad Collins</TD>
+    <TD>3</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>7</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>3</TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">2/26/2005</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=248"><B>ComStar ROM Archives</B></A></TD>
+    <TD>Janus</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">3/23/2003</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=1431"><B>Corporate Nexus</B></A></TD>
+    <TD>ComStar</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">4/2/2006</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=86"><B>Corte Incorporated</B></A></TD>
+    <TD>Cornelius Corte</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">12/23/2002</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=529"><B>Coventry LAAF Depot</B></A></TD>
+    <TD>Kommandant Johannes Diesel</TD>
+    <TD>210</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>4</TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">11/3/2003</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=890"><B>Coventry Research Facility</B></A></TD>
+    <TD>Graf Von Silber</TD>
+    <TD>19</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>4</TD>
+    <TD>4</TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">7/24/2004</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=813"><B>Coyote MechWorks Distributors</B></A></TD>
+    <TD>Lonely Coyote</TD>
+    <TD>3</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>1</TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">5/7/2004</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=664"><B>Coyotes Cache</B></A></TD>
+    <TD>Silent_Coyote</TD>
+    <TD>13</TD>
+    <TD>1</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>3</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">1/20/2004</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=102"><B>Crater MechWorks Ltd.</B></A></TD>
+    <TD>User M.L.</TD>
+    <TD>6</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">1/1/2003</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=975"><B>Crown Heavy Industries</B></A></TD>
+    <TD>User K.S.</TD>
+    <TD>6</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">11/8/2004</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=1262"><B>Crusher MechWerks</B></A></TD>
+    <TD>M.K. Bains</TD>
+    <TD>1</TD>
+    <TD>1</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">8/25/2005</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=1374"><B>Cuplotis</B></A></TD>
+    <TD>Jamo</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>2</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>1</TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">1/5/2006</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=1562"><B>Custom Naval TRO</B></A></TD>
+    <TD>Kit</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>5</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>2</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">10/3/2006</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';">
+    <TD WIDTH=40%><A HREF="ArmoryInfo.asp?ID=1100"><B>Cuthbert Commonality Defence Force</B></A></TD>
+    <TD>User A.C. (2)</TD>
+    <TD>8</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>6</TD>
+    <TD>6</TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD><FONT COLOR='#666666'>0</FONT></TD>
+    <TD>4</TD>
+    <TD>1</TD>
+    <TD CLASS="SmallText" ALIGN="CENTER">3/5/2005</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD COLSPAN=12 ALIGN=RIGHT>40 Registered Armories</TD>
+  </TR>
+
+</table>
+		<!--</td>	  </tr>	</table>--><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a HREF="#TopOfPage"><img SRC="/Boards/images/icon_go_up.gif" BORDER="0"></a></td>
+    <td><span class="Copyright">Copyright © 2007 Solaris7 Industries.&nbsp; All Rights Reserved</span></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+    <br><span class="Copyright">WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video 
+    and/or any proprietary material used in connection with the game <b><i>Classic BattleTech</i></b>. WizKids, LLC has granted permission to 
+    Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but 
+    does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever.</span></td>
+  </tr>
+</table>
+<a href="http://www.milonic.com" class="Milonic">http://www.milonic.com</a>
+<script src="http://www.google-analytics.com/urchin.js" type="text/javascript">
+</script>
+<script type="text/javascript">
+_uacct = "UA-50063-2";
+//urchinTracker();
+</script>
+</body>
+</html>

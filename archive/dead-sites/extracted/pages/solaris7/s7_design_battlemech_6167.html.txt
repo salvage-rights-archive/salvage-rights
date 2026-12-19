@@ -1,0 +1,347 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6167
+WAYBACK CAPTURE: 20071013121939
+FILE: pages/solaris7/s7_design_battlemech_6167.html
+TITLE: Shikra SH-K-X
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #6167
+WEDNESDAY, MAY 17, 2006
+UPDATE: 7/27/2006
+150 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=6167]
+|
+Shikra SH-K-X |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+truegrit |
+Armory: |
+ViMH Designs |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+LAM |
+solaris |
+Draconis Combine |
+|
+BATTLEROM IMAGE JULY 15, 3065 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+Tokawa felt the sweat forming on his back, and fanned his shirt to keep it from sticking. As he peered around the room formed by the shoddy lean-to, he noticed no one else seemed bothered by the summer heat that clung to the air, even as evening slid into dusk. No, the other patrons of this Solaris dive had their heads down, intent on the odd combination of Rasalhagian and Combine fare. His own Swedish meatball ramen lay untouched, his stomach too tense to take it in.
+"Here ya go, amigo." Tokawa drew his attention back to the company at hand. The stocky man across from him put the folder on the table between the plates, heedless of the stains from sauces and booze. Although his brick-flat face and buzz-cut grey made him look the picture-perfect military man, Dr. Aaron Brant was actually an engineer through and through. An expert on ambient radiation's effect on myomer conductivity, he held a senior position with VEST, possibly the most prominent weapons R&D shop on the planet. "I gotta say, if you let me know why you wanted these simulations..."
+Tokawa's associate cut him off. "I thought I made myself clear, doctor, your involvement does not extend past what we've already asked." Shinzo Geffen, a thin, somber man, spoke loudly and authoritatively. Tokawa had to refrain from starting and resisted the nervous urge to look around to see if anyone heard. Geffen had the idea to meet here, hiding in plain sight. The clatter from the kitchen and the smoke and steam from the grills certainly made detection seem unlikely. Plus, most voyeurs would probably assume the triad in the corner had some run-of-the-mill illegal transaction to complete.
+"Hey, amigo, you paid a lot, so I gotta tell you," Brant remained undeterred. "Those specs are my best guess. Magshots are still relatively new on a 'Mech scale, and those coils could cause minute contractions. You got dense myomer; you got guns that don't aim. All I'm asking is you tell me where they'll sit, and..."
+"What I'll tell you is that your only concern at this point is how to forget everything we've talked about. It would be a shame for your employers to find out what role you played in the whole Sasquatch debacle. And let's not forget those "rest stops" in the Magistry."
+"None of that was illegal!"
+"I doubt your wife really cares...amigo."
+Brant sat back and glowered. "I hope the damn thing blows up in your face."
+-----------
+Out on the street, Geffen lit a cigarette, his face momentarily blending in with the haze of neon. His long exhalation drifted on the faint breeze, hitting Tokawa right in the face, forcing a cough. They headed down a side street, away from the crowds.
+"You know, they make'em so they don't smell now."
+"Where's the fun in that? You know me. I like to make my mark in the world. You made the drop?"
+"Yeah...he'll find out sometime next week, I figure."
+"Good, good. And then he'll have nothing to lose by telling. That should be enough pieces for our colleagues to put the puzzle together."
+"I gotta say. It's a dangerous game we're playing. I mean if we've misjudged the Cats..."
+"That's where you're wrong, my friend."
+"What? That it's not dangerous?"
+Geffen took one more drag before flicking the butt away, a brief orange arc lighting the darkness. "This isn't a game."
+*****
+Overview:
+In 3065, the Draconis Combine uncovered yet another threat to its continued prosperity from the Black Dragon Society. Although the ISF had purged itself of most infiltrators in the late '50s, it would never manage to wipe out the Kokuryukai influence completely. However, thanks to Ripley Tokawa, a double agent loyal to the Coordinator, the ISF successfully prevented a plot that would have caused problems within the Irece Prefecture.
+The Black Dragons' latest scheme centered on a convincing piece of vaporware, code-named the Shikra. By falsifying reports coming from joint research teams between the Nova Cats and the Combine and feeding information to Nova Cat military intelligence, the Black Dragons created a convincing case for suspecting that the DCMS had perverted several Nova Cat resources in pursuit of bringing back, to the Clans at least, an abomination: the LAM. Hoping to spark enough anger to stop any chance of diplomacy, the Black Dragons had planned to let the Nova Cats discover the "plant" for the Shikra project, leading to strikes on Combine soil.
+By gaining the good graces of an instrumental member of the plot, Tokawa managed to put together substantial proof of Black Dragons' intent. Working together with the Nova Cats, the ISF rounded up the most recent batch of traitors and fast-tracked them through the judicial system.
+Capabilities:
+For a machine that would never have seen production, the Shikra had many strong design elements. Of course, to keep the ruse convincing the Black Dragons had to do their homework. The most notable feature of the 'Mech, and the most important one, is the LAM equipment that would have been installed, allowing the 'Mech to change from bipedal movement to a space-capable craft. With conversion time measured in seconds, the Shikra would have had unmatched mobility on the modern battlefield
+The Shikra also had a number of advanced technological elements added to it. Traditionally, LAMs suffered from problems of fragility, the delicate conversion equipment an asset and a liability. According to its specifications, the Shikra had an integral shield mounted on the right arm, giving it the means to protect a good deal of the torso/wing assembly. Its 6.5 tons of standard armor, while not exceptional, kept it on par with other designs in its weight-class.
+For armament, the Shikra would have carried two of the now-common ER medium laser, both in torso mounts. Two magshots serve as back-up, delivering machine gun-like damage at three times the range. Lightly armed, to be sure, but by taking advantage of the machine's extreme agility, a Shikra pilot would be able to put that firepower where it would do the most damage.
+Deployment:
+Naturally, the Shikra never went into production. The Combine officially stated to Clan Nova Cat that the ISF has destroyed almost all of the Shikra research and documentation, but the ISF had to retain some for intelligence purposes and the ongoing struggle with the Black Dragons. The explanation placated the Nova Cats, and for now, the Combine co-exists peacefully with its Clan neighbors.
+Type: SH-K-X Shikra |
+|
+|
+|
+|
+Technology Base: Inner Sphere |
+|
+|
+|
+Movement Type: Biped   |
+|
+|
+|
+Tonnage: 35     |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+|
+|
+|
+Mass
+|
+Internal Structure: |
+|
+|
+|
+3.5
+|
+Engine: |
+|
+|
+245 XL
+|
+|
+6
+|
+Walking MP:   |
+|
+7
+|
+|
+|
+Running MP:   |
+|
+11
+|
+|
+|
+Jumping MP:   |
+|
+7
+|
+|
+|
+Heat Sinks: |
+|
+|
+10 [20]
+|
+|
+0
+|
+Gyro: |
+|
+|
+|
+|
+3
+|
+Cockpit: |
+|
+|
+|
+|
+3
+|
+Armor Factor: |
+|
+104
+|
+|
+6.5
+|
+|
+|
+|
+Internal Structure
+|
+Armor Value
+|
+|
+Head |
+|
+|
+3
+|
+8
+|
+|
+Center Torso   |
+|
+11
+|
+15
+|
+|
+Center Torso (rear) |
+|
+|
+5
+|
+|
+R/L Torso |
+|
+|
+8
+|
+12/12
+|
+|
+R/L Torso (rear) |
+|
+|
+4/4
+|
+|
+R/L Arm |
+|
+|
+6
+|
+10/10
+|
+|
+R/L Leg |
+|
+|
+8
+|
+12/12
+|
+|
+|
+|
+|
+|
+|
+|
+Weapons and Ammo |
+|
+Location
+|
+|
+Tonnage
+|
+Magshot |
+|
+|
+LA
+|
+|
+0.5
+|
+Magshot |
+|
+|
+LA
+|
+|
+0.5
+|
+Shield, Small   |
+|
+RA
+|
+|
+1
+|
+ER Medium Laser |
+|
+LT
+|
+|
+1
+|
+ER Medium Laser |
+|
+RT
+|
+|
+1
+|
+Ammo (Magshot) 50   |
+|
+LA
+|
+|
+1
+|
+Jump Jet
+|
+|
+|
+LT
+|
+|
+0.5
+|
+Jump Jet |
+|
+|
+RT
+|
+|
+0.5
+|
+Jump Jet |
+|
+|
+CT
+|
+|
+0.5
+|
+Jump Jets |
+|
+|
+LL
+|
+|
+1
+|
+Jump Jets |
+|
+|
+RL
+|
+|
+1
+|
+LAM Conversion Equipment     |
+|
+|
+3.5
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Prince of Darkness |
+0 |
+3/8/2007 |
+|
+What is a Magshot? A sort of gauss rifle/machine gun hybrid? |
+Ice Hellion |
+0 |
+5/20/2006 |
+|
+Interesting approach for an elite unit (and then only for the richest guys in town). I am waiting for the fluff. |
+Ironraven |
+0 |
+5/17/2006 |
+|
+Very much waiting on the fluff. The Magshots are an interesting selection, but that can be answered easily enough. Not always fond of XLs and lights in a LAM, but this has better armour than a lot of normal mechs heavier than it.
+The only thing I would want to see is some faction specification. This is going to be someone's commando unit. |
+Warhawk |
+0 |
+5/17/2006 |
+|
+Very sweet illustration, though I do await the fluff to go along with the 'Mech. |
+|

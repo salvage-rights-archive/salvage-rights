@@ -1,0 +1,181 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Vehicle&ID=2021
+WAYBACK CAPTURE: 20111221055058
+FILE: pages/solaris7/s7_design_vehicle_2021.html
+TITLE: Vedette (Refit)
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #2021
+THURSDAY, NOVEMBER 24, 2011
+125 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=2021 ]
+Vedette (Refit)
+Level: Custom Level 2 / 3058
+Technology: Inner Sphere  Tracked
+Tonnage: 50 Tons
+Designer: l3lackhorse
+Armory: Peterbilt
+Faction Availability
+VEHICLE CONSTRUCTION REPORT
+Vehicle: |
+Vedette (Refit 1) |
+Tech Base: |
+Inner Sphere - Level 2 |
+Chassis Design: |
+Tracked |
+Vehicle Mass: |
+50 tons |
+|
+Engine: |
+250 Magna Fusion |
+Vehicle Movement: |
+Cruise Speed: |
+54 km/h |
+Flank Speed: |
+86.4 km/h |
+Armour Type: |
+Durallex Super Medium Ferro Fibrous w/CASE |
+Armament:
+1x Armstrong J11 Autocannon/5
+2x RCHI "Starfire" ER Medium Laser
+1x PRC M370 Light Machine Gun
+Manufacturer:    New Earth Trading Company
+Location:    New Earth
+Communications System:    ComStar Rover
+Targeting & Tracking System: ComStar Test-2
+OVERVIEW:
+At the time of its introduction, the Vedette became a standard unit of "measure" among military crews. Vehicle crewmen would ask of a new tank, "How many Vedettes do you figure that thing is equal to?" Mounting only one main weapon and one secondary weapon, the Vedette is considered to be a "typical" tank.
+Once NETC's Myrmidon entered production, many Vedette owners began to trade in their vehicles, regulating the Vedette to Militia inventories or selling to surplus salvage yards to be snatched up by cash strapped mercenary or smaller militia units. As usual... Peterbilt procured many of these "phased" out Vedette's and "tinkered".
+CAPABILITIES:
+The Vedette's main selling point is its speed, which Peterbilt retained but exchanged the original Internal Combustion Engine for an equal rated Magna Fusion power pack. Most tank manufacturers ignore high speed for vehicles over 35 tons, because 150+ rated engines are very inefficient. The Vedette can use its speed to great effect by moving into optimum range, opening fire and then retreating as fast as possible to another firing position. Most modern tanks, especially medium to heavy, do not use mobility as their main defense, relying on heavy armor and firepower to win the battle. The addition of increased armament serves to make Peterbilts' refitted Vedette more deadly and potent in its assigned role.
+VARIANTS:
+Peterbilt techs, after the installation of a fusion engine, decided to retain the standard autocannon but, increased the ammuntion storage to three tons to take advantage of various specialty ammunitions available
+To cover the ninety meter dead zone of the AC, a pair of RCHI produced "Starfire" mid-grade extended range lasers are mounted co-axially to the main gun, along with an RCHI M370 Light Machine Gun, trading a longer engagement range for lesser damage. The original mini-ball mounted ScatterGun was removed, freeing the driver to concentrate on driving.
+Peterbilt upgraded the meager armor protection by two tons and added Durallex Super Medium Ferro Fibrous.
+NOTABLE CREW/VEHICLE:
+The "Loose Floozie"
+Sgt Jennifer Zang, Pam Burch, Robin Graham, Shawna Graham
+This refitted Vedette is manned by an all female crew, all of them former cheerleaders from the same school, now members of the "Synic's Legion" Combat Support Group. The "Loose Floozie" and crew earned their refitting after repelling a pirate attack against their Groups' Tactical Operations Center. The tank was disabled by the end in the ensuing melee but not before two Medium mechs, one apparently the pirate commander and four vehicles were left immobile.
+Type/Model: |
+Vedette (Refit 1) |
+Mass: |
+50 tons |
+Vehicle Details: |
+|
+Crits |
+Mass |
+Internal Structure: |
+25 |
+0 |
+5 |
+Engine: |
+250 Fusion |
+0 |
+19 |
+|
+|
+|
+|
+Cruise: |
+5 MP |
+|
+|
+Flank: |
+8 MP |
+|
+|
+Heat Sinks: |
+10 |
+0 |
+0 |
+Cockpit and Controls: |
+|
+0 |
+2.5 |
+Vehicle Crew: |
+4 |
+0 |
+0 |
+Turret Equipment: |
+|
+0 |
+1 |
+|
+|
+|
+|
+Armor: |
+143 points Ferro Fibrous |
+2 |
+8 |
+|
+|
+I.S |
+Armor |
+|
+Front: |
+5 |
+30 |
+|
+Left / Right: |
+5 / 5 |
+28 / 28 |
+|
+Rear: |
+5 |
+25 |
+|
+Turret |
+5 |
+32 |
+Weapons and Equipment: |
+Loc |
+Heat |
+Shots |
+Slots |
+Mass |
+1 Autocannon/5 |
+Turret |
+0 |
+60 |
+2 |
+11 |
+2 ER Medium Laser |
+Turret |
+10 |
+N/A |
+2 |
+2 |
+1 Machine Gun |
+Turret |
+0 |
+100 |
+2 |
+1 |
+C.A.S.E |
+Body |
+0 |
+N/A |
+1 |
+0.5 |
+|
+|
+|
+|
+|
+|
+Crits and Tons Left: |
+|
+|
+|
+9 |
+0 |
+Battle Value: |
+472 |
+User Reviews
+Design Updated on 12/2/2011 6:27:51 AM
+Design Updated on 11/27/2011 9:04:35 PM
+11/25/2011
+jadedtoxicpixie
+Very capable, and I like the big ammo bay for special munitions :) Could you squeeze the speed up if you went with a LAC-5...
+11/25/2011
+LordGrayson
+nice refit ,just wondering what a Fuel Cell Refit would be on this guy

@@ -1,0 +1,212 @@
+SOURCE: http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1111
+WAYBACK CAPTURE: 20071013073912
+FILE: pages/solaris7/s7_design_vehicle_1111.html
+TITLE: Sawtooth Class Attack Sub SSF-Sawtooth
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1111
+THURSDAY, OCTOBER 05, 2006
+97 DOWNLOADS
+Sawtooth Class Attack Sub SSF-Sawtooth |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Submarine |
+Tonnage: |
+80 Tons |
+Designer: |
+Kit |
+Armory: |
+Custom Naval TRO |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE FEBRUARY 1, 2750 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+VEHICLE CONSTRUCTION REPORT
+Vehicle: |
+Sawtooth Class Attack Sub |
+Tech Base: |
+Inner Sphere - Level 1 |
+Chassis Design: |
+Submarine |
+Vehicle Mass: |
+80 tons |
+|
+Engine: |
+290 Generic Fusion |
+Vehicle Movement: |
+Cruise Speed: |
+43.2 km/h |
+Flank Speed: |
+64.8 km/h |
+Armour Type: |
+Aldis Standard |
+Armament:
+1x BlazeFire Systems Large Laser
+1x Mk-60 SR Torpedo 4
+1x Mk-55 LR Torpedo 10
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    1 Drivion 300
+Targeting & Tracking System: 650 RND
+OVERVIEW:
+The Sawtooth Class Attack Sub is another attempt by traditional
+navies to integrate new fusion reactor technology into their designs.
+Able to carry enough supplies to keep its crew out at sea for
+respectable durations, the Sawtooth was a breakthrough that was
+quickly overshadowed by newer submarine classes to that followed.
+CAPABILITITES:
+The Sawtooth Class Attack Sub was apparently based off of the
+Akula Class submarine used by the old USSR and makes use of a
+double hull that and thick outer armor. The inner hull serves to
+withstand the water pressure at depth, while the outer hull protects
+the craft from dammage and provides a favorable hydrodynamic
+shape. At the time of its initial deployment, these features allowed it to
+dive deeper than any other submarine while also providing impressive
+durability under enemy fire.
+Making use of the new fusion technology, the Sawtooth is able to
+reach an impressive top speed of 34.8 knots (64.5 km/h) and still run
+silent, a significant improvement over the mere 27 knots of the Akula
+Class Submarine it takes after. Its 290 fusion reactor powers a total of
+3 screws, an approach that helps significantly reduce the ammount of
+cavitation (and thus noise) the Sawtooth makes while underway.
+Armorment of the Sawtooth is still based primiarly around torpedo's.
+Across the front it mounts an array of tubes capable of firing long
+range torpedo's. In the rear the design has a couple tubes for short
+range missiles, helping ensure that even if an enemy slips into its
+baffles it can continue to fight back.
+The most notable feature on the Sawtooth, however, is its single
+forward facing Large Laser. An attempt to harness the energy a fusion
+reactor could produce for more than just propultion, this addition was a
+massive innovation. It allowed the submarine to engage enemy units
+while keeping quiet, and unlike torpedos the laser system was
+impossible to trace by sonar. Unfortunately the early design was
+slightly flawed, and while firing the Large Laser it was impossible for
+the Sawtooth Class Attack Sub travel at flank speed.
+A
+DEPLOYMENT:
+The Sawtooth Class Attack Subs only saw limited action during their
+orrignal production run. Quickly overshadowed by other attack subs
+that made use of much faster speeds and had a lower reliance on
+munitions, the Sawtooth managed to remain a mainstay in many fleets
+up until humans started to move away from Terra.
+Because current travel rarely needs to make use of water ways, the
+Sawtooth has since been relegated to a simple merchant escort on
+planets with large ammounts of water. In addition, Perephery states
+continue to use a variant of this aging design to help secure costal
+operations.
+A few rare variations have been made which gut the interior of the
+ship to create a cargo bay. This modification has produced a
+transport vessle that is difficult to detect and can slip into enemy
+controled water ways, either to diliver supplies or drop off a strike
+team.
+Type/Model: |
+Sawtooth Class Attack Sub |
+Mass: |
+80 tons |
+Vehicle Details: |
+|
+Crits |
+Mass |
+Internal Structure: |
+32 |
+0 |
+8 |
+Engine: |
+290 Fusion |
+0 |
+26.5 |
+Engine Shielding: |
+|
+0 |
+9 |
+Cruise: |
+4 MP |
+|
+|
+Flank: |
+6 MP |
+|
+|
+Heat Sinks: |
+10 |
+0 |
+0 |
+Cockpit and Controls: |
+|
+0 |
+4 |
+Vehicle Crew: |
+6 |
+0 |
+0 |
+|
+|
+|
+|
+Armor: |
+296 points Standard |
+0 |
+18.5 |
+|
+|
+I.S |
+Armor |
+|
+Front: |
+8 |
+86 |
+|
+Left / Right: |
+8 / 8 |
+77 / 77 |
+|
+Rear: |
+8 |
+56 |
+Weapons and Equipment: |
+Loc |
+Heat |
+Shots |
+Slots |
+Mass |
+1 Large Laser |
+Front |
+8 |
+N/A |
+1 |
+5 |
+1 SR Torpedo 4 |
+Right |
+0 |
+25 |
+2 |
+3 |
+1 LR Torpedo 10 |
+Front |
+0 |
+24 |
+2 |
+7 |
+|
+|
+|
+|
+|
+|
+Crits and Tons Left: |
+|
+|
+|
+17 |
+0 |
+Vehicle Cost: |
+6,132,534 C-Bills |
+Battle Value: |
+501 |
+|
+|
+|

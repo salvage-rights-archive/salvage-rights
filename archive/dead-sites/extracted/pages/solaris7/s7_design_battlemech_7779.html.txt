@@ -1,0 +1,176 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7779
+WAYBACK CAPTURE: 20071014041716
+FILE: pages/solaris7/s7_design_battlemech_7779.html
+TITLE: Brigandier BR-1R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7779
+THURSDAY, JANUARY 18, 2007
+UPDATE: 1/20/2007
+78 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7779]
+|
+Brigandier BR-1R |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+95 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 25, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Torso-Mounted |
+4T |
+Engine: |
+Light 285 |
+12.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 [6] MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+18 [36] |
+8T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+9.5 |
+18 |
+Head |
+3 |
+9 |
+Center Torso |
+30 |
+46/9 |
+L/R Torso |
+20 |
+31/9 |
+L/R Arm |
+16 |
+32 |
+L/R Leg |
+20 |
+40 |
+|
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Thunderbolt 20 |
+LA |
+5 |
+15 |
+1 |
+Small Laser |
+LT |
+1 |
+0.5 |
+1 |
+Large Laser |
+RT |
+2 |
+5 |
+1 |
+LRM-10 |
+LA |
+2 |
+5 |
+6 |
+Ammo (THUNDERBOLT-20) 1 |
+LT |
+6 |
+6 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+MASC |
+LT |
+5 |
+5 |
+1 |
+SRM-2 |
+LA |
+1 |
+1 |
+1 |
+Ammo (SRM-2) 50 |
+LT |
+1 |
+1 |
+1 |
+Ammo (LRM-10) 12
+|
+LT |
+1 |
+1 |
+|
+Totals |
+|
+22 |
+35.5 |
+Overview: |
+After the capture of a bowman we at the draconis mechworks redesigned the whole mech and added a extra 25 tons to equal the 95 ton brigandier. like the bowman it was designed to assault targets with a Thunderbolt 20. |
+Capabilities: |
+it has extreme artillery use |
+Configuration / Variants: |
+this is the only variant. |
+Battle History: |
+it is just being deployed |
+Deployment: |
+it is deployed as guards or heavy assault |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+1/20/2007 |
+|
+Strange weapon mix for a support 'Mech: why put so many direct fire weapons on it and small missile racks?
+Just two remarks: the 3 tons of ammo weighs 3 tons and not 1.5 and your design is 3 tons underweight. |
+|

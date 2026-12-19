@@ -1,0 +1,158 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Vehicle&ID=2172
+WAYBACK CAPTURE: 20131208081639
+FILE: pages/solaris7/s7_design_vehicle_2172.html
+TITLE: Bannock (Turretless Variant) BNC-V-3C
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #2172
+SUNDAY, JULY 14, 2013
+131 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=2172 ]
+Bannock (Turretless Variant) BNC-V-3C
+Level: Custom Level 2 / 2750
+Technology: Inner Sphere  VTOL
+Tonnage: 30 Tons
+Designer: Kosmonaut
+Armory: [B:DS] 2728: The Persei Cluster
+Bannock (Turretless Variant) BNC-V-3C
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+VTOL |
+Production Year: |
+2718 |
+Extinct By: |
+2840 |
+Chassis: |
+Standard |
+Power Plant: |
+100 Fusion Engine |
+Cruising Speed: |
+86.4 km/h |
+Maximum Speed: |
+129.6 km/h |
+Armor: |
+Standard Armor |
+Armament: |
+1 PPC |
+2 LRM-5s |
+1 Unknown CASE |
+Manufacturer: |
+|
+Primary Factory: |
+|
+Communications System: |
+|
+Targeting and Tracking System: |
+|
+Overview
+Faction: Cygni Coalition
+Role: Gunship
+This is a non-canon variant that doesn't have the chin turret included in the stats. This could be useful if you need it for MegaMek or something. The extra half-ton goes to armor to help make up for not having as wide a firing arc for the main gun.
+Technology Base: |
+Inner Sphere |
+30.00 tons |
+Chassis Config: |
+VTOL |
+Cost: |
+1,460,000 C-Bills |
+BV2: |
+797 |
+Tech Rating/Era Availability: |
+D/C-F-D |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+3.00 |
+Engine: |
+100 |
+Fusion Engine |
+4.50 |
+Cruise MP: |
+8 |
+Flank MP: |
+12 |
+Heat Sinks: |
+10 - Single (4 in engine) |
+0.00 |
+Control Equipment: |
+|
+1.5 |
+Lift Equipment: |
+|
+3.0 |
+Armor: |
+88 points - Standard Armor |
+5.50 |
+|
+|
+|
+Armor |
+|
+|
+Factor |
+Front: |
+|
+27 |
+Left/Right: |
+|
+21/21 |
+Rotor: |
+|
+2 |
+Rear: |
+|
+17 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+PPC |
+FR |
+10 |
+3 |
+7.00 |
+2 LRM-5s |
+FR |
+4 |
+2 |
+4.00 |
+CASE |
+BD |
+-- |
+1 |
+0.50 |
+@LRM-5 (24) |
+BD |
+-- |
+1 |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 3 |
+Points: 8 |
+8 |
+2 |
+2 |
+2 |
+0 |
+1 |
+0 |
+Structure: 1 |
+|
+Special Abilities: CASE, IF 1 |
+Created using Solaris Armor Werks Downloadable here
+User Reviews
+Design Updated on 7/14/2013 2:41:01 PM

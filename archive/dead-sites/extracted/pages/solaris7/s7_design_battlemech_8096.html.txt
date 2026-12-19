@@ -1,0 +1,229 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8096
+WAYBACK CAPTURE: 20071011131543
+FILE: pages/solaris7/s7_design_battlemech_8096.html
+TITLE: Venom SRD-10K
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8096
+THURSDAY, MARCH 22, 2007
+UPDATE: 3/24/2007
+73 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8096]
+|
+Venom SRD-10K |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Ironraven |
+Armory: |
+Miscellanious UnJunk |
+BMI (BattleMech Designer) File |
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE AUGUST 18, 3059 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+SDR-10K Venom
+Mass: 35 tons
+Chassis: Crucis-II, Newhart refit
+Power Plant: VOX 280 XL
+Cruising Speed: 86.4 km/h
+Maximum Speed: 129.6 km/h
+Jump Jets: Rawlings 75
+Jump Capacity: 240 meters
+Armor: Kallon FWL Special Ferro-Fibrous
+Armament:
+Diverse Optics Sunbeam ER Large Laser
+4 Aberdovey Mk III Medium Lasers
+Manufacturer(s):
+Nimakachi Fusion Products Ltd.
+Communications System: Omicron 4002 Networking Channel
+Targeting & Tracking System: TRSS Eagle Eye
+Overview:
+Responding to initial complaints about the lack of range inherient with the medium pulse laser, Nimakachi responded with the SDR-10K Venom. While the DCMS was initially reluctant to fund this project, when a pair of -9K Venoms were destroyed by a pirate raiding party composed of a Locust and two Wasps, the need was clear.
+By switching to more modern cooling units, two tons of mass were saved and a 66% increase in heat disipation, while there was no appreciable increase in bulk of the engine assembly. An additional ton of Kallon Special was applied, further improving the survivability of this mech on the modern battlefield.
+The left arm has been modified with an extended range large laser in a rifle-like housing similiar to that used by the Pheonix Hawk. This greatly improved range combined with the usual Spider/Venom mobility means that few light and most medium mechs can survive against the rebuilt Venom. Secondary weapons take the form of a quad of medium lasers, improving the close-in range envelope of this mech.
+To date, only a small number of these mechs have been produced. With the limited production facilities available, each of these have been varients of eachother. Approximately half of the -10K Venoms have differed from the basic model in one way or another. Among the known versions that have been reported are:
+The medium lasers replaced with a pair of medium pulse lasers, along with the regular large laser.
+An extended range particle cannon with a pair of medium lasers as secondaries.
+Two of the medium lasers exchanged for two flamers, and an extended range large laser in the arm.
+A large pulse laser in the arm mount, while a pair of medium lasers are in the chest.
+The lower pair of medium lasers replaced with small pulse lasers for anti-infantry applications.
+Uncomfirmed rumors of a model with the extended range large laser and a pair of standard medium lasers have circulated along the Steiner border. This version is belived to be equipped with an electronic warfare package of undetermined type along with slightly improved armour.
+As well as this improved Venom performs, its production is hampered by the need to import the ferro-fiberous armour from the Free Worlds League. While the political relations between the League and Combine remain positive, these will undoubtedly change. Since this mech began to appear in the military press, it is belived that at least some, if not all, of the Venoms produced in the FWL have been equipped with the newer cooling system and much improved armour, but the origional weapons system.
+Type: SDR-10K Venom
+Technology Base: Inner Sphere Level 2 3055
+Tonnage: 35
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+Mass |
+Internal Structure: |
+|
+|
+|
+3.5 |
+Engine: |
+280 XL |
+|
+|
+8.0 |
+|
+Walking MP: |
+8 |
+|
+Running MP: |
+12 |
+|
+Jumping MP: |
+8 |
+Heat Sinks: |
+10 [20] |
+|
+|
+0.0 |
+Gyro: |
+|
+|
+|
+3.0 |
+Cockpit: |
+|
+|
+|
+3.0 |
+Armor Factor: |
+81 FF |
+|
+|
+4.5 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+11 |
+9 |
+|
+Center Torso (Rear): |
+|
+5 |
+|
+R/L Torso: |
+8 |
+8 |
+|
+R/L Torso (Rear): |
+|
+5 |
+|
+R/L Arm: |
+6 |
+8 |
+|
+R/L Leg: |
+8 |
+8 |
+BV : 1073 Cost : 6501511
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+ER Large Laser |
+|
+LA |
+2 |
+8 |
+5.0 |
+Medium Laser |
+|
+RT |
+1 |
+3 |
+1.0 |
+Medium Laser |
+|
+RT |
+1 |
+3 |
+1.0 |
+Medium Laser |
+|
+LT |
+1 |
+3 |
+1.0 |
+Medium Laser |
+|
+LT |
+1 |
+3 |
+1.0 |
+4 Jump Jet(s) |
+|
+RT |
+4 |
+0 |
+2.0 |
+4 Jump Jet(s) |
+|
+LT |
+4 |
+0 |
+2.0 |
+Designer's note: I've actually had the 2-on-3 that was mentioned above. It sucked, and it is part of why I have very little use for MPLs. A week later, the rematch had my oponent laughing out the otherside of his neurohelmet. *grins*
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+4 |
+3/24/2007 |
+|
+A nice improvement over the Venom.
+It is near perfect with mobility, firepower and armor (at least more than the original).
+Good job (however, there is a slight mistake in the description of the weapons, the Medium Lasers cannot be Tronel XII Medium Pulse Lasers). |
+Toodles |
+0 |
+3/22/2007 |
+|
+a nice devastating mech with a good top speed. i am jsut worried about the heat build up.
+nice job |
+Bri |
+0 |
+3/22/2007 |
+|
+Love the speed and jump ability on this mech, armor is pretty light on it though, so a couple of decent hits to any one location and youre into the internals. Nice armament on it though I wouod think it would have heat problems. Overall, an excellent scout I would think. |
+|

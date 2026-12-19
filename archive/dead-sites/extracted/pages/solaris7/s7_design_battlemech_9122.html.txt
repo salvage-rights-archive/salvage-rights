@@ -1,0 +1,175 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9122
+WAYBACK CAPTURE: 20071011033431
+FILE: pages/solaris7/s7_design_battlemech_9122.html
+TITLE: Dredge IDR-42
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9122
+WEDNESDAY, OCTOBER 10, 2007
+UPDATE: 10/10/2007
+9 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9122]
+|
+Dredge IDR-42 |
+Level: |
+Custom Level 3 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+Terran Hegemony |
+Star League |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER 22, 3060 |
+** FOR ISF USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 165 |
+6T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+10  |
+0T |
+|
+6 in Engine |
+Actuators: |
+L: Sh+UA
+R: Sh+UA+LA+H
+|
+|
+Internal Structure |
+Armor |
+|
+UtilityMech |
+Standard |
+Tons |
+11 |
+5 |
+Head |
+3 |
+8 |
+Center Torso |
+18 |
+8/6 |
+L/R Torso |
+13 |
+8/6 |
+L/R Arm |
+9 |
+7 |
+L/R Leg |
+13 |
+8 |
+|
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Lift Hoist |
+RA |
+3 |
+3 |
+1 |
+Logger Chainsaw |
+LA |
+5 |
+5 |
+1 |
+Machine Gun |
+RT |
+1 |
+0.5 |
+1 |
+Ammo (Machine Gun) 100 |
+RT |
+1 |
+0.5 |
+1 |
+Machine Gun |
+LT |
+1 |
+0.5 |
+1 |
+Beagle Active Probe |
+LT |
+2 |
+1.5 |
+1 |
+Flamer |
+CT |
+1 |
+1 |
+8 |
+Cargo Pod |
+RT |
+8 |
+8 |
+8 |
+Cargo Pod |
+LT |
+8 |
+8 |
+2 |
+Heat Sink |
+RL |
+2 |
+2 |
+2 |
+Heat Sink |
+LL |
+2 |
+2 |
+|
+Totals |
+|
+34 |
+28 |
+Overview: |
+The Dredge is a multi-purpose Industrial 'Mech. It was heavily used by the Terran Hegemony for construction, clearing and mining operations throughout the 2500's. |
+Capabilities: |
+A Heavy Chainsaw, along with a Lift-Hoist and plenty of Cargo space allows the Dredge to fulill its primary role of clearing terrain for new construction. During construction operations, it continues to serve by moving heavy equipment and positioning materials for the construction crews.
+An Industrial Flamer allows the Dredge to clear large swaths of forest, while a pair of Chain-Guns can be used to break up rocks and debris that are too hard for the Chainsaw to handle.
+Alternately, the Dredge serves mining and surveying operations. An advanced Sensor Suite can be calibrated to detect a wide variety of minerals and ores up to 30 meters below ground.
+The low-slung Chassis and wide footprint of the Dredge helps it remain stable in wetlands and marshes that make movement difficult for other types of machines. Even so, a thin layer of Armor covers the sensitive internals, on the off chance that there is some sort of accident.
+|
+Battle History: |
+During the Reunification War, many Dredges served in the Rear Lines, transporting volatile materials, clearing airstrips and removing disabled 'Mechs from the battlefields. Unfortunately, the Dredge acquired a bad reputation after the war, when it was found to be used in a number of strip-mining operations on periphery planets. A number of ecosystems are still attempting to recover from the wide-spread scarring caused by these machines. |
+Deployment: |
+The Terran Hegemony abandoned the Dredge design in an attempt to distance itself from the environmental disasters that it created on a number of periphery worlds. They discontinued the design, selling the rights to Tao 'Mechwerks on the planet Styk. Unfortunately, the continued negative reputation keeps them from doing more than selling replacement parts for the Dredges still in operation throughout the Inner Sphere. The Terran Hegemony has yet to release the rights for the advanced electronics, so more and more Dredges are finding themselves without the specialized Sensor Suite. |
+|
+|
+|

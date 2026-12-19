@@ -1,0 +1,223 @@
+SOURCE: http://www.solaris7.com/TRO/Aerospace/FighterInfo.asp?ID=315
+WAYBACK CAPTURE: 20071013225723
+FILE: pages/solaris7/s7_design_fighter_315.html
+TITLE: JackHammer JKH-K1
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #315
+SATURDAY, JULY 09, 2005
+231 DOWNLOADS
+JackHammer JKH-K1 |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Conventional |
+Tonnage: |
+50 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+BATTLEROM IMAGE APRIL 10, 3060 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+JackHammer
+FIGHTER BLUEPRINTS
+Developed By Aerotech Shipyard
+Vessel Name/Class: |
+JackHammer |
+Technology Base: |
+Inner Sphere - Level 2 |
+Vessel Classification: |
+Conventional Fighter |
+Vessel Hull: |
+(Unknown) |
+Mission Profile: |
+(Unknown) |
+Mass: |
+50 tons |
+|
+Engine: |
+200 (Unknown) Fusion |
+Movement: |
+Safe Thrust: |
+4 |
+Maximum Thrust: |
+6 |
+Armour Type: |
+(Unknown) Standard w/CASE |
+Armament:
+1x Unknown MRM 20
+2x Unknown LRM 10
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview: |
+Developed as an experiment in Mine Clearing and Infantry Deployment strategies, the JackHammer is a new Conventional Fighter that breaks the ice on future developments in non-standard technologies. |
+Capabilities: |
+Featuring VSTOL capabilities, the JackHammer is able to bring its compliment of four Battle Armor Suits to nearly any location on the field of battle.
+With the Nose-mounted MRM 20, the JackHammer can easily fulfill its primary role, as a Mine-Clearing unit. After dropping off the Battle Armor to a suspected minefield, the JackHammer can take to the air, and monitor the surounding terrain for enemy activity. As mined areas are found, it can easily dive-in and take care of the threat.
+Backing up the MRM system are a pair of LRM 10s, one in each wing. The reach of the LRMs, along with their uncanny ability to strike at the internal systems of most Fighters gives the JackHammer the ability to scare-off many air-born agressors. Unfortunately, its reletively thin armor cover means that it cannot stick around if enemy units persist to threaten it.
+The interesting choice to include of CASE on the Conventional Fighter was due to the large number of missiles that have to be loaded into the Fighter. Because the Battle Armor take up so much room inside of the Fighter, the crossfeed mechanisms for the LRM racks had to be awkwardly strung between the Pilot compartment and the Infantry Bay. Jamming was frequent in the early design stages. Many JackHammers were lost when jammed ammunition suddenly exploded, destroying the fighter and instantly killing all who were on board. The easiest solution, that kept the development process going, was to add blast baffles to funnel the explosion out of the bottom of the craft, away from all personnel. This gave everyone the chance to survive and eject from the doomed craft. While the jamming problem has been solved, CASE remains as an integral part of the design. |
+Battle History: |
+The JackHammer has undergone extensive field testing against periphery bandits on Draconis worlds near the edge of the Inner Sphere.
+On many occasions, it has performed its duties well. On one more noteable engagement, the JackHammer went to work on an enemy minefield loaded with bombs. After the coordinated removal of the minefield, it dropped its payload to construct a new minefield. The Draconis units then tricked the bandits into chasing them into their own trap. Half of the enemy 'Mechs and vehicles were quickly disabled before the bandits knew what hit them. |
+Deployment: |
+The JKH-K1 has recently graduated to more extensive field testing, closer to the heart of the Inner Sphere. |
+Vessel Name/Class: |
+JackHammer |
+Mass: |
+50 Tons |
+Vessel Details: |
+|
+|
+Mass |
+Engine: |
+200 Fusion |
+|
+13 |
+Structural Integrity: |
+5 |
+|
+0 |
+Thrust: |
+Safe Thrust: |
+4 MP |
+|
+|
+Maximum Thrust: |
+6 MP |
+|
+|
+VSTOL |
+|
+|
+2.5 |
+Heat Sinks: |
+10 - Single |
+|
+0 |
+Fuel Capacity: |
+320 Fuel Points |
+|
+2 |
+Cockpit and Controls: |
+|
+|
+5 |
+|
+|
+|
+|
+Crew: |
+1 |
+|
+0 |
+|
+|
+|
+|
+Armor: |
+48 points Standard |
+|
+3 |
+|
+-Standard Scale- |
+|
+|
+|
+|
+|
+Armor |
+|
+Front: |
+|
+12 |
+|
+Left / Right: |
+|
+12 / 12 |
+|
+Rear: |
+|
+12 |
+|
+|
+|
+|
+|
+|
+Standard Weapons and Equipment: |
+Loc |
+Ammo |
+Heat |
+SRV |
+MRV |
+LRV |
+ERV |
+Mass |
+1 MRM 20 |
+Nose |
+12 |
+0 |
+12 |
+12 |
+- |
+- |
+8 |
+1 LRM 10 |
+LW |
+24 |
+0 |
+6 |
+6 |
+6 |
+- |
+6 |
+1 LRM 10 |
+RW |
+24 |
+0 |
+6 |
+6 |
+6 |
+- |
+6 |
+C.A.S.E |
+Body |
+N/A |
+- |
+- |
+- |
+- |
+- |
+0.5 |
+|
+|
+|
+|
+|
+|
+Tonnage Left: |
+|
+|
+|
+|
+|
+|
+|
+4 |
+Vessel Cost: |
+2,978,209 C-Bills
+Battle Value: |
+367 |
+|
+|
+|

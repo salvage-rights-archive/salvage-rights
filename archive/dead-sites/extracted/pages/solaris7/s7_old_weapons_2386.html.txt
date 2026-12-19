@@ -1,0 +1,93 @@
+SOURCE: http://solaris7.com:80/weapons/weaponinfo.asp?ID=2386
+WAYBACK CAPTURE: 20010531234852
+FILE: pages/solaris7/s7_old_weapons_2386.html
+TITLE: Outrider Recon Gear
+
+|
+Custom Weaponry |
+Outrider Recon Gear |
+BattleMech |
+|
+You can't hit what you can't see. Now you can see enemy units through that EM clutter caused by jamming unit, Guardian ECM. Using a multi-phasic broad spectrum scanning system, our unit delivers a clear picture of the surrounding terrain and enemy units. This unit scans a broad section of the EM field to break through the electromagnetic clutter sent out by modern day countermeasures. Our unit will scan from microwave to UV spectrum every 20 seconds. Then will lock onto the clearest picture to display, giving range, speed, and mass of the target.
+Game Terms: Will negate the use of clan ECM and Guardian ECM. But is not compatable with Streak or Artemis tech as these have their own targeting systems.
+Cost: 250,000 C Bills
+Use against Angel ECM reduces the coverage area by 25%. This system can not be linked, as of yet, to either of the active probe systems. But both of the probe systems can detect the use of the outrider system as it creates a large EM field, increasing the ability of units equiped with the probes to detect the unit with the outrider by an extra 60 meters.
+|
+|
+Notes:  Milti-phasic Scanning Equipment
+|
+|
+|
+Weapon Information |
+|
+|
+Designer:  |
+e-mail-removed |
+|
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+0 |
+0 |
+9 |
+|
+|
+Weight: |
+3.5 |
+|
+Damage: |
+0 |
+Heat: |
+0 |
+|
+Criticals: |
+4 |
+Ammo: |
+0 |
+|
+|
+|
+|
+|
+|
+|
+|
+Warrior Reviews |
+Post Review |
+|
+User R.K. (2)
+2/27/2001 1:05:48 PM |
+Rating 4
+|
+|
+WOW I like it. What happens when someone has Angel ECM
+though? Good job. |
+|
+|
+Lyden
+1/5/2001 7:48:31 PM |
+Rating 4
+|
+|
+Good idea. Interesting presentation. Please update it:
+what happens when it encounters a beagle active probe? an
+angel ecm suite? and other electronics systems? |
+|
+|
+noman
+1/1/2001 10:49:47 AM |
+|
+|
+nice system but i refuse to rate this due to the reviews
+that will come also what effect does the angle ecm unit
+have on it. good concept though... an unnoffical 4 |
+|
+|
+|
+Overall Rating
+4   |

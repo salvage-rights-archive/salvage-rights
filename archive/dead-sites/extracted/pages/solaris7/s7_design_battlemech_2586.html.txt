@@ -1,0 +1,213 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2586
+WAYBACK CAPTURE: 20071013230233
+FILE: pages/solaris7/s7_design_battlemech_2586.html
+TITLE: Shunt 540-NT
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2586
+THURSDAY, APRIL 29, 2004
+UPDATE: 1/4/2005
+92 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2586]
+|
+Shunt 540-NT |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+30 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 24, 3060 |
+** FOR LOKI USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 180 |
+3.5T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+6 MP |
+Run: |
+9 MP |
+Jump: |
+6 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+7 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+1.5 |
+5.5 |
+Head |
+3 |
+8 |
+Center Torso |
+10 |
+10/6 |
+L/R Torso |
+7 |
+9/4 |
+L/R Arm |
+5 |
+9 |
+L/R Leg |
+7 |
+10 |
+|
+Standard |
+Battle Value: |
+897 |
+|
+C-Bill Cost: |
+3,813,400 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+LRM-5 |
+RT |
+1 |
+2 |
+1 |
+Artemis IV FCS |
+RT |
+1 |
+1 |
+1 |
+Ammo (LRM-5) 24 |
+RT |
+1 |
+1 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+LRM-5 |
+LT |
+1 |
+2 |
+1 |
+Artemis IV FCS |
+LT |
+1 |
+1 |
+1 |
+ER Medium Laser |
+RA |
+1 |
+1 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+ER Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+2 |
+Jump Jets |
+CT |
+2 |
+1 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+1 |
+Double Heat Sink |
+RA |
+3 |
+1 |
+1 |
+Double Heat Sink |
+LA |
+3 |
+1 |
+|
+Totals |
+|
+39 |
+14.5 |
+|
+Overview: |
+A Light Raider/Support 'Mech developed by Curtiss Militech, in the Free Worlds League. |
+Capabilities: |
+With a top speed of 97 kph, and the ability to jump 180 meters, this is a mobile 'Mech, able to opperate in both open, and confined terrain. Its weapon selection allows it to strike at just about any distance. The paired Long Range Missile Launchers, supported by Artemis Fire-Control Systems let the Shunt hit from affar, while the arm-mounted Lasers serve the Shunt well in medium and short ranges. By mounting Double Heat Sinks, Shunt Pilots are able to manage the variety of weapons in any situation. |
+Configuration / Variants: |
+The current version of the Shunt mounts two different types of Medium Lasers (one "ER", the other "Standard"), although the design origionally came with all ER Lasers. The change was made on request of just about every pilot, this helps keep management of the heat curve easier, with little loss in damage potential. Some of the origional design may still be found. |
+Battle History: |
+[Pending] |
+Deployment: |
+Currently being sold on the open market, the only thing holding this light 'Mech back is its price-tag, although the added survivability, due to the CASE system is a redeaming factor. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+OpFor |
+0 |
+4/30/2004 |
+|
+Or use a larger launcher, you'll have fewer Artemis tons/crit. |
+MajorTom |
+0 |
+4/30/2004 |
+|
+Not to shabby for a Light 'Mech, though I agree with Ice, the Artemis is kind of a waste on a launcher so small. Maybe trade them in for another ton of armor and more ammo (so you could carry special munitions for them, etc...). |
+Ice Hellion |
+0 |
+4/30/2004 |
+|
+Nice light 'Mech. It has decent speed and can fire at all ranges quite efficiently.
+My only question is on the use of Artemis IV for LRM-5, I think they are not worth their weight here. You could change it for more armor, ammo and another CASE system. |
+|

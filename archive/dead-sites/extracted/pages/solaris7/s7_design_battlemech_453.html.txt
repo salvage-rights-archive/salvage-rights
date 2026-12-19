@@ -1,0 +1,216 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=453
+WAYBACK CAPTURE: 20050825193846
+FILE: pages/solaris7/s7_design_battlemech_453.html
+TITLE: Apocalypse Mk II APO-02
+
+Apocalypse Mk II - APO-02 : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #453
+TUESDAY, MAY 11, 2004
+UPDATE: 10/30/2004
+168 DOWNLOADS
+Apocalypse Mk II APO-02 |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Clan Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Cypher Himura |
+Armory: |
+Apharmd Industries |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JANUARY 31, 3060 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 300 |
+9.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+C Double Heat Sinks: |
+27 [54] |
+17T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+10 |
+19.5 |
+Head |
+3 |
+9 |
+Center Torso |
+31 |
+46/16 |
+L/R Torso |
+21 |
+32/10 |
+L/R Arm |
+17 |
+34 |
+L/R Leg |
+21 |
+42 |
+|
+Standard |
+Battle Value: |
+2644 |
+|
+C-Bill Cost: |
+23,030,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+4 |
+C Double Heat Sink |
+LA |
+8 |
+4 |
+1 |
+C Large Pulse Laser |
+LA |
+2 |
+6 |
+4 |
+C Double Heat Sink |
+RA |
+8 |
+4 |
+1 |
+C Large Pulse Laser |
+RA |
+2 |
+6 |
+3 |
+C Medium Pulse Laser |
+LT |
+3 |
+6 |
+1 |
+Ammo (Streak SRM-4) 25 |
+LT |
+1 |
+1 |
+2 |
+C Streak SRM-4 |
+LT |
+2 |
+4 |
+2 |
+C Double Heat Sink |
+LT |
+4 |
+2 |
+1 |
+C ER Large Laser |
+H |
+1 |
+4 |
+1 |
+C Double Heat Sink |
+CT |
+2 |
+1 |
+3 |
+C Medium Pulse Laser |
+RT |
+3 |
+6 |
+1 |
+Ammo (Streak SRM-4) 25 |
+RT |
+1 |
+1 |
+2 |
+C Streak SRM-4 |
+RT |
+2 |
+4 |
+2 |
+C Double Heat Sink |
+RT |
+4 |
+2 |
+1 |
+C Double Heat Sink |
+LL |
+2 |
+1 |
+1 |
+C Double Heat Sink |
+RL |
+2 |
+1 |
+|
+Totals |
+|
+47 |
+38 |
+|
+Overview: |
+The original APO-00 Apocalyse raised quite a stir when it first appeared in the late 3058s. Packing firepower and armor into a assault package, it was truely one of the more rare 'Mechs seen in either IS or Clan space. Released to only certain armory owners for various reasons, the Apocalypse was a rare blend of Inner Sphere creativity and Clan engineering. |
+Capabilities: |
+The Apocalypse Mk II relies on a large collection of energy weapons as a major part of its arsenal. In order to accommodate its large energy drain, a Heavy Force 300 extralight engine powers the massive behemoth.
+2 Kolibri Delta large pulse lasers and a series 7W extended range large laser provide most of the Mk II's long range capabilites. While the ER laser has a significant range advantage, the large pulse lasers are highly accurate and enable the Mk II to open up holes in the opponents armor.
+Its short range arsenal is noting to be scoffed at. 6 Kolibri Delta medium pulse lasers and 4 Pattern JX Streak SRM launchers are mountd on the main body to provide a devastating short range barrage that few mechs can survive. Well stocked with 2 tons of ammo in CASEd bins, the missile launchers have little fear of running out of ammo in battle. Even when they do run out of ammo, the Apocalypse Mk II still has its complement of energy weapons to rely on.
+Now, with all those energy weapons, the Mk ii is bound to run hot, but 27 double strength heatsinks do their best to enable a continous fire pattern in the heat of battle. A unique feature of the Apocalypse is that its missile launchers are hidden behind fire doors when open up when the weapon is use, thereby allowing a element of surprise for the initial contact.
+|
+Configuration / Variants: |
+As this is a unique design, there are no plans for any immediate variants. |
+Battle History: |
+Since the Apocalypse Mk II is rather new, there are no notes or details on its battlefield abilites |
+Deployment: |
+Classified |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+5/12/2004 |
+|
+Costly, offering a nice set of weapons for all ranges (which correctly managed allows the pilot to efficiently manage the heat) and able to stay for long periods on the field.
+An impressive design that will surely shine in the Clans (a bit too low for me but who ever heard of assault designs going well with Hellions? [:P])
+|
+Lonely Coyote |
+0 |
+5/12/2004 |
+|
+23 million?!? Ouch!
+... but HEY, if you can melt a small army, you're gonna cost about the same.
+Nice, straight-forward weapons selection, and efficient use of space. (And an extra half ton of armor for those last three points of protection ta-boot!) cool! |
+|

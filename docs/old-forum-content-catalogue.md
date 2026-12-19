@@ -1537,7 +1537,12 @@ one vehicle; that page was not captured.
 - **On Mordel.** None of the designs is there under the same name, model and tonnage. The Hollander II BZK-F5 is listed at 35 tons; the official one weighs 45.
 - **Not used.** `aerobuild.txt` on the GeoCities site is a forwarded mailing-list post by other people and prints their names and addresses.
 
-### What is left of the old armory database
+### The old armory database
 
-The Internet Archive's index, read on 18 December 2026, has far more than we saved: 499 different armory pages from 2003 on and 370 from 2000 to 2002, 1,095 BattleMech pages, 210 vehicle pages,
-93 ship pages, 90 fighter pages, 81 battle armor pages, 85 unit pages, 13 ProtoMech pages and 241 weapon pages. These are counts from the index, not pages we have opened; some will be error pages or canon units.
+Harvested on 19 December 2026: every page the Internet Archive's index lists, except 5 that could not be fetched. Member profiles were not collected.
+
+- **Saved.** 2,776 pages and files in `archive/dead-sites/pages/solaris7/`: 949 armory pages (353 from 2000 to 2002, 596 from 2003 on) and 1,255 custom designs (711 BattleMech, 231 Weapon, 117 Ship, 85 Battle armor, 73 Vehicle, 33 Fighter, 5 ProtoMech).
+  E-mail addresses were removed.
+- **Only listed.** 823 pages of official units are in `data/solaris7_designs.csv` without a copy.
+- **Builder files.** 389 captured design files were fetched (12 more failed) and 318 custom ones saved (`data/solaris7_design_files.csv`). They hold exact builds, so they are the first candidates to build.
+- **In the app.** 629 armories with 8,469 designs by name, all with the orange X. Most of those designs have no page of their own; only the armory's line is left.

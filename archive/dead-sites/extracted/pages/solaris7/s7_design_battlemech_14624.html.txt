@@ -1,0 +1,99 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=14624
+WAYBACK CAPTURE: 20101125065726
+FILE: pages/solaris7/s7_design_battlemech_14624.html
+TITLE: Lonely Coyote LC-1
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14624
+FRIDAY, NOVEMBER 19, 2010
+138 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14624 ]
+Lonely Coyote LC-1
+Level: Custom Level 3 / 3058
+Era [Rules]: Age of War/Star League [Introductory]
+Technology: Inner Sphere  Quad
+Tonnage: 70 Tons
+Designer: Vidar
+Armory: Lord of Silence Industry
+Lonely Coyote LC-1
+Rules Level: | Experimental Tech |
+Technology Base: | Inner Sphere |
+Chassis Config: | Quad |
+Production Year: | 3070 |
+Earliest Production Year: | 3064 |
+Extinct By: | Never |
+Chassis: | Unknown Standard |
+Power Plant: | Unknown 280 Light Fusion Engine |
+Cruising Speed: | 43.0 km/h |
+Maximum Speed: | 64.5 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Unknown Standard Armor |
+Armament: |
+2 Bombast Lasers |
+2 Medium Lasers |
+1 Sprayer |
+1 Improved C3 Computer |
+3 Cargo, Liquid (1.0 tons)s |
+1 Cargo, Liquid (0.5 tons) |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+OK for LC here is a mech just for him to ride.
+First speed LC is not a speed demon, and any one who can make a squegee of death is not addicted to fire power either. So avarge speed.
+The quad chassis was picked becuase LC often outside the box, way outside.
+So we also know the LC has children, and felxablity to deal with them. So I added some fexalbe fire power two Bomdblast Lasers. Just the thing to light the way for his children. The back up medium lasers are becuase like any good father he keep a back up.
+To keep in contact with his children he has a improved C3 installed. He seem to keep them inforened in his life and they take interest in his hobbies.
+The Sprayer and liquid are for LC drawing habbits. He can indulge them when ever he wants, any thing can be his canvis. Buildings, hills, and other large object have been "improved" but LC drawings and poetry.
+Technology Base: | Inner Sphere | 70.00 tons |
+Chassis Config: | Quad | Cost: | 11,859,795 C-Bills |
+BV2: | 1,484 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Standard | 7.00 |
+Engine: | 280 | Light Fusion Engine | 12.00 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 0 |
+Heat Sinks: | 14 (28) - Double (11 in engine) | 4.00 |
+Heat Sink Locations: 2 LT, 1 RT |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: H+UL+LL+F    R: H+UL+LL+F |
+Armor: | 232 points - Standard Armor | 14.50 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 22 | 34 |
+Center Torso (rear): | | 9 |
+R/L Torso: | 15 | 22 |
+R/L Torso (rear): | | 8 |
+R/L Front Leg: | 15 | 30 |
+R/L Rear Leg: | 15 | 30 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Medium Laser | FRL | 3 | 1 | 1.00 |
+Medium Laser | FLL | 3 | 1 | 1.00 |
+Bombast Laser | RT | 12 | 3 | 7.00 |
+Targeting Computer | RT | -- | 4 | 4.00 |
+Bombast Laser | LT | 12 | 3 | 7.00 |
+Improved C3 Computer | CT | 0 | 2 | 2.50 |
+Sprayer | HD | 0 | 1 | 0.50 |
+2 Cargo, Liquid (1.0 tons)s | RRL | 0 | 2 | 2.00 |
+Cargo, Liquid (1.0 tons) | RLL | 0 | 1 | 1.00 |
+Cargo, Liquid (0.5 tons) | RLL | 0 | 1 | 0.50 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 8 | Points: 15 |
+4 | 4 | 4 | 0 | 0 | 3 | 0 | Structure: 4 | |
+Special Abilities: C3I, ENE, MHQ2, SRCH, EEE, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+11/23/2010
+Ice Hellion
+Another interesting point of view on one of us.
+11/20/2010
+Lonely Coyote
+O_O I have a 'Mech?
+Cool.
+:)

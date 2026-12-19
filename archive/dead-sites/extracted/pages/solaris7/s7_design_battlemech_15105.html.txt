@@ -1,0 +1,223 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=15105
+WAYBACK CAPTURE: 20110513034627
+FILE: pages/solaris7/s7_design_battlemech_15105.html
+TITLE: Grenadier GND-3R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15105
+FRIDAY, MAY 06, 2011
+139 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15105 ]
+Grenadier GND-3R
+Level: Custom Level 2 / 3075
+Era [Rules]: Age of War/Star League [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 60 Tons
+Designer: Lonely Coyote
+Armory: Fox's Foxes
+Grenadier GND-3R
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+2644 |
+Extinct By: |
+2850 |
+Chassis: |
+Generation 2 Endo-Steel |
+Power Plant: |
+Hermes 240 Fusion XL Engine |
+Cruising Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Ryerson 150 Standard Armor |
+Armament: |
+2 Delta Dart LRM-15 LRM-15s w/ Artemis IV FCS |
+1 Diverse Optics Type 30X ER Large Laser |
+4 Diverse Optics Type 18 Medium Lasers |
+Manufacturer: |
+Eathwerks Incorporated |
+Primary Factory: |
+Keystone |
+Communications System: |
+Neil 8000 |
+Targeting and Tracking System: |
+RCA Instatrac Mark X |
+Overview
+When it came to the role of "Fire-Support", The Archer and Catapult reigned supreme. The Terran Hegemony knew that they could do better, and was looking for something that their Royal Army could stand behind. They wanted something new. What they got was the Grenadier; a fire-support 'Mech that was lighter than either the Archer or Catapult, but could stand against both.
+Capabilities
+The Grenadier's base chassis is a Generation 2 Endo Steel frame, mounted with an Extra Light engine, and double efficiency freezers. These weight-saving technologies leave plenty of tonnage for a superior array of weaponry.
+Starting at long-range, the Grenadier blows away the competition with a pair of Artemis-supported LRM 15 racks that match the ammo efficiency of the Catapult, while shelling out damage similar to the Archer. Adding to the pain, at range, is a central ER Large Laser. Together, these weapons strip away two tons of an opponent's armor with every weapon cycle.
+The Grenadier is not only built for range, though. When rushed, a quartet of Medium Lasers flash to life. These combine well with the ER Large, with only a slight reduction in damage output, when compared to the long-range weapons. Where the Grenadier truely shines though, is in the intermediate ranges. An opponent is trtuely in trouble, if caught between 100 and 200 meters away from a Grenadier, where the LRMs and Medium Lasers optimally combine for a staggering increase in damage.
+Still, superior design comes with a price. The maneuverability of the Grenadier is average, at best. Any tech will say that problems with maneuverability pales in comparison with the difficulty of actually working on a Grenadier. The internals are so cramped, that maintenence is a hastle. In addition, replacing damaged components is nearly impossible, without first strtipping the lication down to the skeleton.
+Battle History
+Wolf's Dragoons Fox Company had a pair that made short work of Capellan Catapults, and Kuritan Archers, during the Dragoons' first contract with House Davion. MechWarriors Staci Cole and Trisha Early made sure to target Fire Support Lances, usually tending to take them all on their own. Once, the pair even tag-teamed an Atlas. This duo survived the Wolf's Dragoons' rounds through the Inner Sphere, until the Battle of Misery, in 3028. The two were lost, while covering a flanking maneuver against the superior number of Kuritan forces. Due to their sacrifice, the maneuver successfully confused and scattered them across the icy wastes, where they became lost in the coming snow storm.
+Deployment
+While the Grenadier served well in the Royal Armies of the SLDF, it didn't really make a name for itself. The complexity of the design saw Grenadiers stripped for tech during the ravages of the First Succession War. The Grenadier was lost to history until it was reintroduced in the 30-aughts by the Wolf's Dragoons.
+Notable 'Mechs and Mechwarriors
+Coyote Jane and the ArctiCat
+Jane is a young trueborn Warrior of Clan Coyote who "defected" to Clan Jade Falcon, in order to see action in the Inner Sphere. She was delighted, when her unit was chosen to take part in the latest Falcon assault on Coventry. Delighted, that is, until she was defeated and taken bondsman by Davion forces. She was forced into service, maintaining Davion 'Mechs during the FedCom Civil War. She was unwittingly released from same service, when the Cheif fired her for mechanical ineptitude. Without a place to go, Jane made her way to the game world of Solaris VII. She has signed on with Fox's Foxes, and has been granted exclusive use of the Stable's lone Grenadier.
+Coyote Jane's first bout in the arenas baffled onlookers with the rare design. The announcers dubbed her 'Mech the ArctiCat, for its resemblence to the Archer and Catapult. This confused Jane, because she distinctly remembered penning "Grenadier" on the enttrance form. (and what is up with the Inner Sphere's obsession with the Catapult, anyway? These things have names, you know. Say it with me... Gren-a-dier... Tim-ber-Wolf... It is not that hard, people!) Still, she went with the name, showing up to her next arena battle with her Grenadier painted in snow cammo grays.
+Technology Base: |
+Inner Sphere |
+60.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+10,371,200 C-Bills |
+BV2: |
+1,477 |
+Tech Rating/Era Availability: |
+E/E-F-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Endo-Steel |
+3.00 |
+Internal Locations: 1 HD, 3 LT, 3 LA, 3 RA, 2 LL, 2 RL |
+Engine: |
+240 |
+XL Fusion Engine |
+6.00 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+12 (24) - Double (9 in engine) |
+2.00 |
+Heat Sink Locations: 1 LT, 2 RT |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: |
+192 points - Standard Armor |
+12.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+20 |
+29 |
+Center Torso (rear): |
+|
+8 |
+R/L Torso: |
+14 |
+21 |
+R/L Torso (rear): |
+|
+7 |
+R/L Arm: |
+10 |
+20 |
+R/L Leg: |
+14 |
+25 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+LRM-15 |
+RA |
+5 |
+3 |
+7.00 |
+Artemis IV FCS |
+RA |
+-- |
+1 |
+1.00 |
+LRM-15 |
+LA |
+5 |
+3 |
+7.00 |
+Artemis IV FCS |
+LA |
+-- |
+1 |
+1.00 |
+2 Medium Lasers |
+RT |
+6 |
+2 |
+2.00 |
+2 Medium Lasers |
+LT |
+6 |
+2 |
+2.00 |
+ER Large Laser |
+CT |
+12 |
+2 |
+5.00 |
+@LRM-15 (Artemis) (24) |
+RA |
+-- |
+3 |
+3.00 |
+@LRM-15 (Artemis) (24) |
+LA |
+-- |
+3 |
+3.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 6 |
+Points: 15 |
+4 |
+3 |
+4 |
+3 |
+0 |
+3 |
+2 |
+Structure: 3 |
+|
+Special Abilities: SRCH, ES, SOA, IF 2 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+5/6/2011
+5   Ice_Lion
+It's a nice design even with the XL engine. The ammo ammount can outlast 2 archers or three catapults!! If your looking at extended ops, then it's great as is, can even switch out a ton or two of ammo Thunder or Swarm. As a variant, perhaps drop two tons of ammo for an extra DHS and CASE to both torso's. If you can get ahold of some clanner salvage, try and squeeze in a TC to make it evil!!
+5/6/2011
+Ice Hellion
+Coyote Jane? :D and I understand her as the people of the Inner Sphere never seemed to understand how to properly pronounce some names.
+A good competitor of the Archer and the Catapult.
+5/6/2011
+Warhawk
+Nice design. Only real complaint is lack of CASE for so much ammo, though the it really is only there for more salvageable equipment really.
+Can certainly see it doing some hurt on Archers and Catapults in Royal commands.

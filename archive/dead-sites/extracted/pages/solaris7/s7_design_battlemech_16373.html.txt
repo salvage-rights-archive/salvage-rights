@@ -1,0 +1,191 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=16373
+WAYBACK CAPTURE: 20111221055217
+FILE: pages/solaris7/s7_design_battlemech_16373.html
+TITLE: Soviet SVT-01
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #16373
+THURSDAY, NOVEMBER 24, 2011
+114 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=16373 ]
+Soviet SVT-01
+Level: Custom Level 1 / 3025
+Era [Rules]: Succession Wars [Introductory]
+Technology: Inner Sphere  Biped
+Tonnage: 100 Tons
+Designer: AlexKrycek
+Armory: Giovanni Corporation
+Soviet SVT-01
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3040 |
+Extinct By: |
+Never |
+Chassis: |
+Unknown Standard |
+Power Plant: |
+Unknown 300 Fusion Engine |
+Cruising Speed: |
+32.25 km/h |
+Maximum Speed: |
+53.75 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Unknown Standard Armor |
+Armament: |
+4 PPCs |
+Manufacturer: |
+Giovanni Corp. |
+Primary Factory: |
+Unknown |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+(Note..I had posted this mech back in 2004 or 2005 and
+since then it had been deleted. Most of the fluff has been
+forgotten since its been such a long time. Those if any who orginally posted reviews on this mech are still active
+after all this time ty for giving my machine all of its praise
+that I remember)
+Overview
+The Soviet was a custom design by Alex Krycek of the
+mercenary group Turok. It was built off the Awesome by
+Kryceks pals at Giovanni corp after the war of 3039.
+Capabilities
+The Soviet is able to fire 3 of its PPCs on a normal basis
+without any worry of breaking a sweat. For max efficiency
+the Soviet can fire in volleys of 4 and 2.
+Technology Base: |
+Inner Sphere |
+100.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+9,368,000 C-Bills |
+BV2: |
+1,858 |
+Tech Rating/Era Availability: |
+D/X-E-D |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+10.00 |
+Engine: |
+300 |
+Fusion Engine |
+19.00 |
+Walking MP: |
+3 |
+Running MP: |
+5 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+32 - Single (12 in engine) |
+22.00 |
+Heat Sink Locations: 1 HD, 2 CT, 3 LT, 4 RT, 3 LA, 3 RA, 2 LL, 2 RL |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA    R: SH+UA+LA |
+Armor: |
+240 points - Standard Armor |
+15.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+31 |
+30 |
+Center Torso (rear): |
+|
+19 |
+R/L Torso: |
+21 |
+24 |
+R/L Torso (rear): |
+|
+10 |
+R/L Arm: |
+17 |
+24 |
+R/L Leg: |
+21 |
+33 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+PPC |
+RA |
+10 |
+3 |
+7.00 |
+PPC |
+LA |
+10 |
+3 |
+7.00 |
+PPC |
+RT |
+10 |
+3 |
+7.00 |
+PPC |
+LT |
+10 |
+3 |
+7.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 8 |
+Points: 19 |
+3 |
+3 |
+4 |
+4 |
+0 |
+4 |
+0 |
+Structure: 8 |
+|
+Special Abilities: ENE, SRCH, EEE, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+Design Updated on 12/11/2011 11:56:37 PM
+Design Updated on 12/11/2011 11:22:53 PM
+12/11/2011
+AlexKrycek
+I do believe when I first made this mech I only had it set up with with a heat dissipation of 30. Proably had it tweaked so I had a tad bit more armor. I clearly remember firing it in that fashion to remove the extra heat to volley another 4 at a time. Like I said it was a long time ago ><
+12/6/2011
+Ice Hellion
+A bigger, meaner Awesome.
+I am just curious about your fire pattern as 4*10+1-32=9 and then 9+2*10+1-32=0.

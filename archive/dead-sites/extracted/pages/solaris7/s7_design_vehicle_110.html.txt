@@ -1,0 +1,96 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=110
+WAYBACK CAPTURE: 20050904051451
+FILE: pages/solaris7/s7_design_vehicle_110.html
+TITLE: Sheridan M551TAR 1
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #110
+TUESDAY, APRIL 20, 2004
+93 DOWNLOADS
+Sheridan M551TAR 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Tracked |
+Tonnage: |
+35 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Sheridan M551TAR HMV (Heavy Metal Vee) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE MARCH 4, 3067 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+BattleTech Vehicle Technical Readout
+VALIDATED
+Type/Model: Sheridan M551TAR
+Tech: Inner Sphere / 3060
+Config: Tracked Vehicle
+Rules: Level 2, Standard design
+Mass: 35 tons
+Power Plant: 140 Light Fusion
+Cruise Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Armor Type: Standard
+Armament:
+1 Gauss Rifle
+1 Machine Gun
+Manufacturer: (Unknown)
+Location: (Unknown)
+Communications System: (Unknown)
+Targeting & Tracking System: (Unknown)
+==Overview:==
+The Sheridan is a light tank wtih a special surprise. She carries a Massive Gauss rifle in her turret.
+==Capabilities:==
+The Sheridan is a light tank wtih light armor and is wel suited to be air dropped . She carries heavy firepower in the way of her Gauss rifle. The gauss Rifle is so big that it almost looks like more gun then tank. The gauss rifle gives her heavy long range fighting power. A machine provies close range anti-infantry back up.
+==Battle History:==
+The 9th divisions 90th light tank brigade has 80 sherridans and used them to decimate an enemy tank regiment.
+==Deployment==
+2000 are in use.
+--------------------------------------------------------
+Type/Model: Sheridan M551TAR
+Mass: 35 tons
+Equipment: Items Mass
+Int. Struct.: 20 pts Standard 0 3.50
+Engine: 140 Light Fusion 1 4.00
+Shielding & Transmission Equipment: 0 2.00
+Cruise MP: 4
+Flank MP: 6
+Heat Sinks: 10 Single 0 .00
+Cockpit & Controls: 0 2.00
+Crew: 3 Members 0 .00
+Turret Equipment: 0 1.50
+Armor Factor: 64 pts Standard 0 4.00
+Internal Armor
+Structure Value
+Front: 4 14
+Left / Right Sides: 4 13/13
+Rear: 4 12
+Turret: 4 12
+Weapons and Equipment Loc Heat Ammo Items Mass
+--------------------------------------------------------
+1 Gauss Rifle Turret 0 16 2 17.00
+1 Machine Gun Front 0 100 2 1.00
+--------------------------------------------------------
+TOTALS: 0 5 35.00
+Items & Tons Left: 7 .00
+Calculated Factors:
+Total Cost: 1,927,800 C-Bills
+Battle Value: 520
+Cost per BV: 3,707.31
+Weapon Value: 172 / 172 (Ratio = .33 / .33)
+Damage Factors: SRDmg = 14; MRDmg = 11; LRDmg = 7
+BattleForce2: MP: 4T, Armor/Structure: 0 / 3
+Damage PB/M/L: 1/2/2, Overheat: 0
+Class: GL; Point Value: 5
+|
+|
+|
+|
+|

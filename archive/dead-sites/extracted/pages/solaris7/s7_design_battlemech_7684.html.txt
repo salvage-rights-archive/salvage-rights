@@ -1,0 +1,144 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7684
+WAYBACK CAPTURE: 20071012003019
+FILE: pages/solaris7/s7_design_battlemech_7684.html
+TITLE: Clone Commander CE-01
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7684
+WEDNESDAY, JANUARY 03, 2007
+UPDATE: 1/3/2007
+103 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7684]
+|
+Clone Commander CE-01 |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+60 Tons |
+Designer: |
+Tigershark |
+Armory: |
+American Arms Incorparated |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 26, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+Clone Commander
+Chassis: Endo Steel
+Power Plant: GM 300 XL
+Cruising Speed: 53.75
+Maximum Speed: 86
+Jump Jets: none
+Jump Capacity: none
+Armor: Standard with CASE
+Armament:
+2 Diverse Optics Type 18 Medium Lasers
+1 Holly LRM 10
+1 LindBlad Shotgun AMS
+1 Tiegart PPC
+1 Diverse Optics ER Medium Laser
+1 Diverse Optics Small X-Pulse Laser
+1 Diverse Optics ER Small Laser
+Manufacturer: American Arms incorparated
+Primary Factory: Terra
+Communications System: Army Comm. Class 5
+Targeting and Tracking System: Apple Churchill 2000
+Overview:
+After seeing battle footage of the Clone battlemech it was
+evident it needed a command version to command the bulk of the the
+city defence clones. Designers decided to make a commamd version to
+improve the existing clone mechs effectiveness on the battlefield.
+Production has been slow because our production space in  the moutain
+is small due to our construction crews being slowed down by mineral
+deposites that could be valuable to the company and thus creating a
+production deficet.
+Capabilities:
+The Clone Commander is a heavy mech though it is essentially a
+much larger towering version of the Clone mech. Saddly to say no jump
+jets again but its still a good heavy hitter and despite its size it
+still retains its speed to a degree.
+Their is one thing that was
+included and that was an emphisis on medium to long range firepower
+to compentsate for the clones lack of long range punch that is why a
+ppc is included and a LRM 10 is equiped into the design. Heat is an
+issue but a coolant pod is included to compensate for the problem.
+The main liability is the XL engine that is suceptable to a lucky
+hit. The Clone Commander is wraped in 13tons of standard armor and a
+endo-steel chassis gives the machine some lasting time in combat.
+Deployment:
+Deployement is to the main customers of the Clone battlemech
+though with small numbers do production difficulties.
+Battle History:
+it has distingwished its self in leading the clone battle mech in
+combat on many occasion against heavly armed bandits.
+Clone Commander
+Cost- 12,270,480 C-bills
+Battle Value- 1,438
+Technology Base: - Inner Sphere - Level 3
+Equipment        Mass
+Internal Structure: - EndoSteel    3
+Engine:        300 XL    9.5
+Walking MP: 5
+Running MP: 8
+Jumping MP: 0
+Heat Sinks:    12(24) - Double     2
+Gyro:      3
+Cockpit: - Command Console 6
+Armor Factor:  201        13
+Internal  Armor
+Structure  Value
+Head    3        9
+Center Torso   20       30
+Center Torso(rear)      10
+R/L Torso      14       21
+R/L Torso(rear)  7
+R/L Arm        10       20
+R/L Leg        14       28
+Weapons and Ammo     Location   Critical  Tonnage
+Coolant Pod     LA  1        1
+PPC     LA  3        7
+AMS Ammo        LT  2        2
+Coolant Pod     LT  1        1
+LRM 10 Ammo     LT  2        2
+CASE    LT  1      0.5
+AMS     RT  1      0.5
+ER Small Laser  RT  1      0.5
+LRM 10  RT  2        5
+ER Medium Laser RA  1        1
+Small X-Pulse Laser     RA  1        1
+Medium Laser    CT  1        1
+Medium Laser    CT  1        1 |
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+1/7/2007 |
+1/7/2007 |
+I do wonder about this use of so much advanced tech on this 'Mech (I would agree with the Command Console but that is all).
+The lack of jump jets is the main problem on this 'Mech that could compete with the Griffin. |
+Knightmare |
+0 |
+1/3/2007 |
+|
+Fluff, fluff, fluff. Where is it?
+cheers |
+|

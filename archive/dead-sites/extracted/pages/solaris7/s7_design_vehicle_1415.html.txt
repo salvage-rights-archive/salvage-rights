@@ -1,0 +1,161 @@
+SOURCE: http://www.solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=1415
+WAYBACK CAPTURE: 20080531182643
+FILE: pages/solaris7/s7_design_vehicle_1415.html
+TITLE: Chaparral CHP-1A1
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1415
+FRIDAY, MAY 30, 2008
+16 DOWNLOADS
+Chaparral CHP-1A1 |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere Tracked |
+Tonnage: |
+50 Tons |
+Designer: |
+Teufelhund |
+Armory: |
+Combined Armaments Manufacturing Inc. |
+Chaparral HMV (Heavy Metal Vee) File |
+Faction Availability |
+|
+ComStar |
+Inner Sphere |
+|
+New Star League |
+Inner Sphere |
+|
+Word of Blake |
+Inner Sphere |
+|
+BATTLEROM IMAGE JULY 16, 3047 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+VALIDATED
+Type/Model: Chaparral CHP-1A1(CRR)
+Tech: Inner Sphere / 2750
+Config: Tracked Vehicle
+Rules: Level 2, Standard design
+Mass: 50 tons
+Power Plant: 200 Various Fusion
+Cruise Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Armor Type: CAM Inc. Series-1 Ferro-Plate Ferro-Fibrous
+Armament:
+1 Valiant Catapult Arrow IV System
+4 Blankenburg Technologies Medium Lasers
+Manufacturer: Combined Armaments Manufacturing Inc.
+Location: Portland/Periphery
+Communications System: ComStar Rover
+Targeting & Tracking System: ComStar Test-2
+------------------------------------------------------------------------------
+==Overview:==
+20 May, 3047: CAM Inc. introduces it's first armored fighting
+vehicle(AFV) upgrade, the tracked 50-ton Chaparral CHP-1A1. First introduced
+in 2611 the Chaparral was intended to provide long range, indirect support to
+other mobil units when operating in areas where other such support units, like
+the Long Tom and the Sniper, couldn't operate.
+Though not possessing nearly the range as the other well known artillery
+units, and having to operate within a fairly close proximity to the
+battlefield, the Arrow IV system does strike with more force and accuracy than
+the Thumper and Sniper systems, and equals the Long Tom in striking power.
+With the collapse of the Star League ComStar found itself in possession
+of a fairly large number of Star League installations and arms caches and
+within more than a few of these installations and arms caches they found quite
+a number of the last remaining Chaparral missile-tanks in existence.
+Rumors abounded that a few were in possession of certain Inner-Sphere
+parties, but as to date ROM has been unable to substantiate those rumors
+leading ComStar to believe that they do in fact possess the only working
+examples of the valuable missile-tank.
+Banking on their already well established reputation for success in
+researching and developing old Star League-era technology ComStar once again
+turned to CAM Inc. on Portland in hopes of upgrading an already potent design.
+Though clearly not designed for direct combat in any sense of the word
+ComStar still wanted to see if the vehicle could be made more combat
+survivable.
+==Capabilities:==
+Upon close inspection of the vehicle CAM Inc. scientist and engineer's
+decided that only a few improvements could be made to the Chaparral design due
+to both space and weight constraints brought about by the vehicle using the
+Arrow IV missile system as it's primary armament.
+First the vehicle's armor was redistributed, allocating more frontal
+protection. The original designers of the Chaparral had reasoned that the
+vehicle should only have to fight while in retreat, and thusly had armored the
+rear of the vehicle more than the front and they had also allocated a majority
+of the vehicles defensive firepower in that firing arc as well. CAM Inc.
+engineers stipulated that the vehicle should operate with the premise of being
+long gone before any approaching hostiles got within effective striking range,
+but never the less accorded the vehicle with better frontal defensive
+firepower in the unlikely event that light, fast moving hostile elements
+should do just that.
+To this end the Chaparral CHP-1A1 had the SRM-6 removed and replaced with
+one rear firing medium laser while a fourth medium laser was installed in the
+front. Removal of the SRM-6 also helped to eliminate a major source of
+possible internal explosion threat to the vehicle; above that already in
+evidence with the presence of onboard Arrow IV ammunition stores of course.
+Perhaps the biggest improvement found on the Chaparral CHP-1A1 was the
+use of CASE with the unit's armor package. Capable of directing the force of
+an internal ammo explosion away from the vehicle the crew could survive such
+an occurence while the vehicle was rendered inoperable.
+As with the original Chaparral the Chaparral CHP-1A1 can utilize both the
+Homing version of the Arrow IV that utilizes the signal from Target
+Acquisition, TAG, and the HE version that spreads it's damage over a general,
+wider area than the Homing version.
+ComStar's ComGuards plan on using the Chaparral CHP-1A1 in conjunction
+with both mechanized infantry and light armor unit's where it's closer
+proximity to the battlefield than other more common artillery units means a
+more timely delivery of artillery support for those units in need of such.
+==Battle History:==
+To date the ComGuards and Portland Security Forces have only used the
+Chaparral CHP-1A1 in support of city garrison unit's where ample security can
+be provided for the hi-tech piece of equipment. Never the less the devastation
+wrought on attacking units has been shown to be both extremely accurate and
+lethal.
+==Notable Vehicles & Crew:==
+Pre-3052: ComGuards, Portland Security Forces
+Post-3052: ComGuards, Portland Security Forces, WoB, merecenary commands,
+some Inner-Sphere House units
+--------------------------------------------------------
+Type/Model: Chaparral CHP-1A1(CRR)
+Mass: 50 tons
+Equipment: Items Mass
+Int. Struct.: 20 pts Standard 0 5.00
+Engine: 200 Fusion 0 8.50
+Shielding & Transmission Equipment: 0 4.50
+Cruise MP: 4
+Flank MP: 6
+Heat Sinks: 12 Single 0 2.00
+Cockpit & Controls: 0 2.50
+Crew: 4 Members 0 .00
+Armor Factor: 90 pts Ferro-Fibrous 2 5.00
+Internal Armor
+Structure Value
+Front: 5 24
+Left / Right Sides: 5 22/22
+Rear: 5 22
+Weapons and Equipment Loc Heat Ammo Items Mass
+--------------------------------------------------------
+1 Arrow IV System Front 0 15 2 18.00
+1 Medium Laser Front 3 1 1.00
+1 Medium Laser Left 3 1 1.00
+1 Medium Laser Right 3 1 1.00
+1 Medium Laser Rear 3 1 1.00
+1 C.A.S.E. Equipment Body 1 .50
+--------------------------------------------------------
+TOTALS: 12 9 50.00
+Items & Tons Left: 6 .00
+Calculated Factors:
+Total Cost: 2,303,500 C-Bills
+Battle Value 2: 712 (old BV = 505)
+Cost per BV: 3,235.25
+Weapon Value: 520 / 520 (Ratio = .73 / .73)
+Damage Factors: SRDmg = 27; MRDmg = 14; LRDmg = 12
+BattleForce2: MP: 4T, Armor/Structure: 0 / 4
+Damage PB/M/L: 3/3/2, Overheat: 0
+Class: GM; Point Value: 7
+Specials: artA
+|
+|
+|

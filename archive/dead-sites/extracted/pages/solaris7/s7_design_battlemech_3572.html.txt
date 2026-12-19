@@ -1,0 +1,169 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3572
+WAYBACK CAPTURE: 20050513010509
+FILE: pages/solaris7/s7_design_battlemech_3572.html
+TITLE: Kickboxer KBR-1K
+
+Kickboxer - KBR-1K : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3572
+MONDAY, APRIL 25, 2005
+UPDATE: 5/9/2005
+41 DOWNLOADS
+Kickboxer KBR-1K |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+30 Tons |
+Designer: |
+Gauntlet |
+Armory: |
+Phalanx Armories Inc. |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+BATTLEROM IMAGE JUNE 12, 3060 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+|
+|
+KBR-1K Kickboxer
+Chassis: P.A.I. Endo-Steel
+Power Plant: VOX Standard 210 Mk II
+Cruising Speed: 75.25
+Maximum Speed: 118.25
+Jump Jets: none
+Jump Capacity: none
+Armor: Durralex
+Armament:
+3 Diverse Optics Type 20 Small Lasers
+4 Diverse Optics ER Medium Lasers
+Manufacturer: Phalanx Armories Inc.
+Primary Factory: Mica VII
+Communications System: P.A.I. Mk III
+Targeting and Tracking System: Violet Storm with C3
+Overview:
+In February of 3060, the DCMS issued a general submission bid for
+a new mech design to all the Combine mech factories. The parameters
+were for a light mech design with a good movement rate, high
+survivability, C3 compatibility and relative low cost. The bid was
+issued in order to fill the ranks of the DCMS's light mechs that were not
+completely fulfilling their roles as a scout/spotter for the rest of
+their linked lance.
+The survivability factor was of high importance since the light
+mechs that the Combine was using as scout units for the C3 lances
+died very quickly. The destruction of the C3 lance's light mech
+eliminated the edge the C3 network offered. Cost efficiency was also
+an issue since the combine could not afford to mass-produce a light
+mech whose cost outweighed its battlefield value.
+Though not part of the Combine, User G.A. and his Phalanx
+Armories Inc. got wind of the contract offered and immediately set to
+work designing a machine to fulfill the role the Combine needed. In
+just eight months, the engineering experts at P.A.I. had finished the
+prototype of the Kickboxer.
+Focusing first on cost and survivability, it was decided that a
+standard fusion power plant would be the most efficient and durable
+choice. Choosing the VOX 210 for its 118.25 kph movement
+capability, the team next focused on the custom endo-steel chassis.
+A bi-pedal chassis was decided upon, primarily due to the ease of
+maintenance in comparison to a reverse joint chassis.
+With the chassis and engine chosen and designed, the engineers
+next had to focus on the weapon systems. Considering the role the
+mech was required to fill, short to medium range weapons were
+considered optimal for range, and energy weapons ideal in order to
+maximize survivability.
+Capabilities:
+With its design concept focusing on medium and short-range energy
+weapons, the design team at P.A.I. wondered what else they could do
+to enhance the Kickboxer's combat capacity. It possessed high speed
+and as always, maximum armor for its weight class. Drawing
+inspiration from the mech's very name, Gavel suggested equipping the
+mech with triple strength myomer and maximizing the weapons load
+out.
+It was decided to equip the mech with a quartet of Diverse Optics
+extended range medium lasers, followed by a trio of Diverse Optics
+Type 20 small lasers. When inside melee range, the 30-ton mech was
+possessed of damage delivery potential equal to a mech twice its
+size.
+It was discovered that at a full run, it would take two
+volleys of weapons fire to reach peak heat, and activate the
+TSM. Gavel and his team determied that a cooling unit bypass should be
+included, so that the mech would be capable of reaching peak heat in one
+turn. At the flip of a switch the Kickboxer pilot can shut down one, two,
+or a maximum of three of the mechs cooling units, allowing it to reach its
+peak performance as quickly as possible.
+Preliminary testing showed that the mech was very durable. It's
+standard engine was not as susceptible to dangerous hits from weapons
+fire after an armor breach. The triple strength myomer, once
+activated gave the Kickboxer the punching and kicking power of a
+60-ton mech.
+Its physical attacks, coupled with its energy weapons and the C3
+slave node make the Kickboxer a real threat on the battlefield.
+Of note, one favorite tactic of the primary test pilot was to
+run the Kickboxer into a wooded area where she then grabbed a tree to
+use as a club. The damage delivered by a tree smashing into a mech,
+propelled by triple strength myomer is no small thing!
+Deployment:
+As yet there is no deployment scheduled for the Kickboxer. Gavel
+hopes that the DSMS will purchase the design, but if not, it is
+likely that P.A.I. will produce one full run of the mech and then
+sell them to whomever wanted them.
+Battle History:
+Having only passed the prototype stage, the Kickboxer design has
+little battle history. It tested well in all areas, but has yet to
+be purchased by the DSMS.
+Known Variants:
+No known variants exist at this time.
+KBR-1K Kickboxer
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: - EndoSteel/ 1.5
+Engine: 210/ 9
+Walking MP: 7
+Running MP: 11
+Jumping MP: 0
+Heat Sinks: 10(20) - Double/ 0
+Gyro: 3
+Cockpit: 3
+Armor Factor: 105/ 7
+Internal Armor
+Structure Value
+Head/ 3/ 9
+Center Torso/ 10/ 15
+Center Torso(rear)/ 5
+R/L Torso/ 7/ 10
+R/L Torso(rear)/ 4
+R/L Arm/ 5/ 10
+R/L Leg/ 7/ 14
+Weapons and Ammo/ Location/ Critical/ Tonnage
+TSM/ LA/ 3/ 0
+ER Medium Laser/ LT/ 1/ 1
+ER Medium Laser/ LT/ 1/ 1
+Small Laser/ LT/ 1/ 0.5
+ER Medium Laser/ RT/ 1/ 1
+ER Medium Laser/ RT/ 1/ 1
+Small Laser/ RT/ 1/ 0.5
+TSM / RA/ 3/ 0
+Small Laser// CT/ 1/ 0.5
+C3 Slave/ H/ 1/ 1
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+4/30/2005 |
+|
+A nice 'Mech that looks impressive and seems rather dangerous even without the C3 slave.
+A nice fluff also (the idea of a Kckboxer rushing with a tree to smash is really nice).
+Good job. |
+|

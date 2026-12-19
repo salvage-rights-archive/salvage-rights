@@ -1,0 +1,133 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8529
+WAYBACK CAPTURE: 20071014043106
+FILE: pages/solaris7/s7_design_battlemech_8529.html
+TITLE: Charon CHAR-2
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8529
+FRIDAY, JUNE 01, 2007
+UPDATE: 6/1/2007
+52 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8529]
+|
+Charon CHAR-2 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+95 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JUNE 12, 3071 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model:    Charon CHAR-2
+Tech:  Inner Sphere / 3025
+Config:        Biped BattleMech
+Rules: Level 2, Standard design
+Mass:  95 tons
+Chassis:       Endo Steel
+Power Plant:   285 Pitban Fusion
+Walking Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:
+2 Gauss Rifles
+1 Large Pulse Laser
+1 Large Laser
+1 Guardian ECM
+1 C³ Slave Unit
+Manufacturer:  (Unknown)
+Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+------------------------------------------------------------------------------
+==Overview:==
+Im Busy with Buying starcraft right now( Prince of darkness i challenge you
+over the internet :P so fluff right now is minimal.)
+After several failures occured in the Gunslinger it was decided to remake this
+model increasing the weight and giving it a new weapon loadout. Although more
+expensive,  the Charon Is still formidable enough to cause fear in several
+targets. originally built at the rise of the Jihad  to stop word of blake
+forces, this being done by using the guardian ECM to hide themselves from
+Radar and giving supressive Gauss rifle fire to fend off enemys. it is also
+Well protected if ammo runs out too. its the farthest thing from defenseless
+when ammo runs out increasing its use.
+these mechs are also notorious for destroying battle armor making these
+mechs even more useful. The Hand articulators also give it the ability to physically attack Opponents
+as well incresing its protection even more so.
+There is also increasing speculations of a Second melee variant too which is now being discussed.
+--------------------------------------------------------
+Type/Model:    Charon CHAR-2
+Mass:  95 tons
+Equipment: Crits    Mass
+Int. Struct.:  145 pts Endo Steel   14      5.00
+(Endo Steel Loc: 5 LA, 5 RA, 2 LL, 2 RL)
+Engine:        285 Fusion    6     16.50
+Walking MP:   3
+Running MP:   5
+Jumping MP:   0
+Heat Sinks:     10 Double [20]       0       .00
+Gyro:        4      3.00
+Cockpit, Life Supt., Sensors:        5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       .00
+Armor Factor:  272 pts Standard      0     17.00
+Internal    Armor
+Structure   Value
+Head:      3  9
+Center Torso:     30 41
+Center Torso (Rear): 14
+L/R Side Torso:   20      28/28
+L/R Side Torso (Rear):      9/9
+L/R Arm:  16      30/30
+L/R Leg:  20      37/37
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Gauss Rifle    RT      1   48     13     21.00
+(Ammo Locations: 3 LT, 3 RT)
+1 Large Pulse Laser      RT     10   2      7.00
+1 Gauss Rifle    LT      1   7     15.00
+1 Large Laser    LT      8   2      5.00
+1 Guardian ECM   CT      0   2      1.50
+1 C³ Slave Unit  HD      0   1      1.00
+--------------------------------------------------------
+TOTALS: 20  72     95.00
+Crits & Tons Left:   6       .00
+Calculated Factors:
+Total Cost:        10,280,790 C-Bills
+Battle Value:      2,098  (+310 for C³)
+Cost per BV:       4,900.28
+Weapon Value:      2,970 / 2,970 (Ratio = 1.42 / 1.42)
+Damage Factors:    SRDmg = 39;  MRDmg = 29;  LRDmg = 14
+BattleForce2:      MP: 3,  Armor/Structure: 7/7
+Damage PB/M/L: 6/5/3,  Overheat: 0
+Class: MA;  Point Value: 21
+Specials: ecm, c3s |
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+6/5/2007 |
+|
+A little more armor and a C3 slave but less overall firepower and mobility.
+I am not that convinced that this is a true upgrade of the Gunslinger.
+It is a nice 'Mech but I would still take a Gunslinger against it. |
+|

@@ -1,0 +1,142 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5392
+WAYBACK CAPTURE: 20071013225237
+FILE: pages/solaris7/s7_design_battlemech_5392.html
+TITLE: King Snake KSE
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #5392
+MONDAY, JANUARY 23, 2006
+UPDATE: 1/29/2006
+190 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5392]
+|
+King Snake KSE |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Lycaon |
+Armory: |
+Mech Origins Database |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Clan Cloud Cobra |
+Clan |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER 22, 3067 |
+** FOR ISF USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: King Snake
+Tech: Clan / 3050
+Config: Biped BattleMech
+Rules: Level 2, Standard design
+Mass: 55 tons
+Chassis: Standard
+Power Plant: 275 Fusion
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor Type: Standard
+Armament:
+1 LRM 15 w/ Artemis IV
+3 ER Medium Lasers
+2 Streak SRM 6s
+Manufacturer: (Unknown)
+Location: (Unknown)
+Communications System: (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+3067, Clan Steel Viper had long since been forced out from thier shared occupation zone with the Jade Falcons of the Innersphere. During their occupation time the Steel Viper Leadership realized that they lacked a cheap effective secondline machine. While the Steel Vipers made heavy use of and actualy originated many designs such as the Vapor Eagle and Black Python, they were some of the most expensive and technologicaly exhaustive designs emplyed by any clan including omni mechs. Khan Zalman implemented a scientific directive to study battle roms and base a new medium mech off a Omni mech that excels at all types of operations offensive and defensive using a little advanced construction material as possible.
+Ambitious: Was the word of choice for scientists when trying to describe their work on a machine that many would be considered impossible, to lunatic. Thousands of hours of Battle Rom and first hand reports were reviewed of hundreds of battles fought in the Innersphere and Clan space with designers looking for the creme of the all around machines to base a new model off of. Slowly designs were narrowed down, and crossed off Vipers, Iceferrets, Novas, Grendels, Shadowcats, were all deemed to technology reliant to feasably based a solid design off one of thier specs using little to no of that same advanced construction material. Likewise Vapor Eagles, were ruled out as well as many other secondline machines. Designers finaly settled on the Stormcrow as the ideal platform to rework into thier new machine. Many of the configurations were excellent all around designs giving the engineers a good field of weapons platforms to test out. Left out were every advanced construstion material, this is a design that the Innersphere could easily duplicate its technologies are so basic. Aside from clan grade weapon systems the only advanced peice of technology is the double strength heatsinks carried in the engine. Amazingly a top speed of 85 kph was kept, while not fast by clan medium mech standards it is fast enough to participate in in offensive actions and leaves enough tonnage available for weapons that it can be a stalwart defender.
+Designers were so happy with thier finished product, and with how well it mimiced the Crow A. They decided to name the machine after a terran snake that was known for its color imitation of the very deadly Coral Snake... The King Snake.
+Capabilities:
+With a top Speed only 10kph slower then the Stormcrow the Kingsnake is capable of getting to nearly any battlefield it needs to for defense or offense. Providing the long range punch is a large arm mounted LRM rack, which is enhanced with a artemis fire control system. Designer chose the smaller missle rack over teh full sized rack on the Crow A primarily because ammo would be conserved nearly 50% longer using the small flight size. the added accuracy of the artemis insures a near identical damage potential to the larger missle flights.
+The opposite arm mounts a trio of Er medium lasers, weight considerations made this a requirement over mounting the quad medium pulse lasers on the Crow A. The added range is a considerable bonus in in defensive operations. Just like the Crow A, the King Snake mounts paired Streak-6 missle racks, fed by one ton of munitions located just centerline of the shoulder actuator carrying the Lrm missle system. Designers felt the placement of the ammuntion in this manner was the best recourse due to a freak ammunition explosion this mech would still carry a considerable amount of bit with the trio of medium lasers located in the other arm.
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Type/Model: King Snake
+Mass: 55 tons
+Equipment: Crits Mass
+Internal Structure: 91 pts Standard 0 5.50
+Engine: 275 6 15.50
+Walking MP: 5
+Running MP: 8
+Jumping MP: 0
+Heat Sinks: 11 Double [22] 0 1.00
+Gyro: 4 3.00
+Cockpit, Life Support, Sensors: 5 3.00
+Actuators: L: Sh+UA, R: Sh+UA 12 .00
+Armor Factor: 168 pts Standard 0 10.50
+--------------------------------------------------------------------------------
+Internal Armor
+Structure Value
+Head: 3 9
+Center Torso: 18 28
+Center Torso (Rear): 5
+L/R Side Torso: 13 18/18
+L/R Side Torso (Rear): 5/5
+L/R Arm: 9 17/17
+L/R Leg: 13 23/23
+--------------------------------------------------------------------------------
+Weapons & Equipment: Loc Heat Ammo Crits Mass
+1 LRM 15 w/ Artemis IV RA 5 16 5 6.50
+(Ammo Loc: 2 RA)
+3 ER Medium Lasers LA 15 3 3.00
+1 Streak SRM 6 RT 4 15 3 4.00
+(Ammo Loc: 1 RT)
+1 Streak SRM 6 LT 4 2 3.00
+TOTALS: 28 40 55.00
+Crits & Tons Left: 38 .00
+--------------------------------------------------------------------------------
+Calculated Factors:
+Total Cost: 5,657,241 C-Bills
+Battle Value: 1,691
+Cost per BV: 3,345.5
+Weapon Value: 2,299 / 1,950 (Ratio = 1.36 / 1.15)
+Damage Factors: SRDmg = 40; MRDmg = 23; LRDmg = 6
+BattleForce2: MP: 5, Armor/Structure: 4/5
+Damage PB/M/L: 5/4/1, Overheat: 1
+Class: MM, Point Value: 17
+Specials: if
+--------------------------------------------------------------------------------
+Created with HeavyMetal Pro
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Knightmare |
+5 |
+1/31/2006 |
+|
+A good solid range of options for this machine. As Ice wrote, the versatility of the LRM/Streak combination can not be denied. We'll have to see whether the ammunition load can hold up to the strain of extended combat, or whether a lack of specialized equipment will hamper its effectiveness. Still, well written and well done.
+cheers |
+Ice Hellion |
+0 |
+1/27/2006 |
+|
+A rather versatil 'Mech which seems efficient in every aspect: a bit like the Vindicator but much more efficient.
+The only missing things are a big gun and some jump jets.
+A nice job. |
+Prometheus Fire |
+4 |
+1/25/2006 |
+|
+Good, solid load-out of standard weapons. It has a classic mech feel but with excellent clan tech involved which kicks it up a notch.
+Looks to be a well-balanced machine that's going to have a strong showing in battle. |
+Lycaon |
+0 |
+1/23/2006 |
+|
+Fluff will be forth coming, given my muse kicking me in the ass with a good idea :D |
+|

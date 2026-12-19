@@ -1,0 +1,231 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=408
+WAYBACK CAPTURE: 20001001155231
+FILE: pages/solaris7/s7_old_ships_408.html
+TITLE: Fire Hawk Class Jumpship
+
+Fire Hawk Class Jumpship
+Designer: e-mail-removed
+Tech: Clan
+Introduced: 3040
+Mass: 750000 tons
+Length: 900 meters
+Width: 550 meters
+Height: 450 meters
+Sail Diameter: 1500 meters
+Fuel: 900 tons
+Tons/Burn-day: 30
+Safe Thrust: 4
+Maximum Thrust:
+Sail Integrity: 40
+KF Drive Integrity: 15
+Heat Sinks: 40
+Structural Integrity: 80
+Armor
+Fore: 500
+Fore-Sides: 500
+Aft-Sides: 400
+Aft: 350
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+Aft |
+NPPC |
+- |
+- |
+- |
+- |
+- |
+- |
+Aft |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+Aft |
+Pulse |
+- |
+- |
+- |
+- |
+- |
+- |
+LBS |
+Laser |
+- |
+- |
+- |
+- |
+- |
+- |
+LW |
+NGauss |
+- |
+- |
+- |
+- |
+- |
+- |
+LW |
+NAC |
+- |
+- |
+- |
+- |
+- |
+- |
+LW |
+Whale |
+- |
+- |
+- |
+- |
+- |
+- |
+LW |
+Whale |
+- |
+- |
+- |
+- |
+- |
+- |
+LWA |
+Laser |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+NPPC |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+NGauss |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+NPPC |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+NPPC |
+- |
+- |
+- |
+- |
+- |
+- |
+Nose |
+Laser |
+- |
+- |
+- |
+- |
+- |
+- |
+RBS |
+Laser |
+- |
+- |
+- |
+- |
+- |
+- |
+RW |
+Whale |
+- |
+- |
+- |
+- |
+- |
+- |
+RW |
+NGauss |
+- |
+- |
+- |
+- |
+- |
+- |
+RW |
+NAC |
+- |
+- |
+- |
+- |
+- |
+- |
+RW |
+Whale |
+- |
+- |
+- |
+- |
+- |
+- |
+RWA |
+Laser |
+- |
+- |
+- |
+- |
+- |
+- |
+Cargo: 375000 tons
+Bay 1:
+Fighters
+(20)
+15
+Door(s)
+Bay 2:
+Cargo
+()
+3 Door(s)
+Bay 3:
+N/A
+()
+5 Door(s)
+Dropship Capacity: 8
+Grav Deck: 4
+Escape Pods: 15
+Life Boats: 40
+Crew: 250
+Armament
+One Navel PPC
+One Navel Pulse laser
+Two Navel Laser
+Not a Warship but will back down any enemy nessiary tocomplete its mission
+Notes: One of the most advanced tech Jumpships Can use a smaller crew than other ships its size.
+History: Seen Action only once Came out on top.

@@ -1,0 +1,196 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5852
+WAYBACK CAPTURE: 20071011131352
+FILE: pages/solaris7/s7_design_battlemech_5852.html
+TITLE: Victor IIC 2nd Line
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #5852
+MONDAY, MARCH 06, 2006
+UPDATE: 3/6/2006
+156 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5852]
+|
+Victor IIC 2nd Line |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Clan Biped |
+Tonnage: |
+80 Tons |
+Designer: |
+Ironraven |
+Armory: |
+Miscellanious UnJunk |
+BMC (BattleMech Designer) File |
+Faction Availability |
+|
+All Clan Factions |
+Clan |
+Tags |
+ER Large |
+ERLL |
+AMS |
+Probe |
+ECM |
+hunter killer |
+4/6/4 |
+|
+BATTLEROM IMAGE JULY 14, 2990 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+Victor IIC
+BattleMech Technical Readout
+Victor IIC
+Mass: 80 tons
+Chassis: Standard
+Power Plant: 320 XL
+Cruising Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: Unknown
+Jump Capacity: 120 meters
+Armor: Standard
+Armament:
+3 ER Large Lasers
+2 Medium Pulse Lasers
+Streak SRM-4 (25 salvos)
+Anti-missile System (48 bursts)
+Unknown
+Manufacturer(s):
+Unknown
+Communications System: Clan, specific model unknown
+Targeting & Tracking System: Clan, specific model unknown
+Overview:
+Roger that, Razorback Lead, I have the enemy on
+my sensors now. Analysis indicates it is an old Victor; they probably captured it.
+Remember, Razor Two, don't get close to it, your
+launchers have more than twice his range. We'll be there
+in a 40 seconds.
+Thank's, mom. I'm begining my- Lead, Lead! This isn't a
+normal Victor. The pipe's too big, it looks like an artillery
+piece. I say again, this thing appears to be armed with a
+Long T-
+Two, repeat that last.... Two, report!
+Razorback Lead, this is Razor Two. Three is down
+and smoking. I have no PLB signal, and no chute. I'm 700 meters from
+the Victor, and engaging....
+One of the more powerful hunter-killer mechs of the SLDF, hundreds of Victor
+pilots joined with Kerensky as he abandonned the Star League. A well built,
+robust mech, the Victor's long service history makes it popular among both
+warriors and technicians. But it was never a mech without problems, particularly
+against long ranged foes.
+To counter this weakness, HildCo developed the Stormbringer and Thunderclap
+mechs. Armed with cannon and long range missiles, these mechs were based on the
+Victor. The Stormbringer had plenty of range, but lacked close range weapons.
+Pilots trained on the Victor repeatedly attempted to use it's sibling as a close
+in mech, resulting in the destruction of many Stormbringers. The Thunderclap had plenty of weapons, and plenty of ammo.
+Too much ammo: wise mechwarriors never came within a hundred meters of a
+Thunderclap with heavy torso damage, afraid to be caught in the blast radius of
+that much ammo. Even the handful of gauss-eqquipped Victors produced in the last
+year of the Aramis War were limited, due to thier dependency on ammunition. In
+response, HildCo's engineers created a fifth mech using the Victor frame. This
+energy weapon based platform never went beyond the design phase before much of
+the engineering staff dissapeared in the night, presumably to join in the Exodus.
+All that is know of that mech is from a single line drawing that survied the
+destruction of HildCo's R&D facility during the First Succession War, but it
+wasn't forgotten. Not by the Children of Kerensky.
+The Victor IIC is the evolution of this concept. Nearly independent of
+ammuntion needs, this mech is in the arsenals of every clan, even in frontline
+units. Nearly identical in appearance with the origional model, this 80 ton
+monster retains all of the mobility and superior defensive capabilities to the
+VTR-family. The standard armour plate is easily repaired, while the anti-missile
+system and ECM suite make it a hard nut to hit, much less crack.
+The eye is immediately drawn to the oversize cannon-barrel that is
+the right arm. Resembling a sawn-off Long Tom artillery peice, or perhaps a
+small naval cannon, it is really a cooling jacket. The real weapons are recessed
+almost a meter inside the jacket, a trio of extended range large lasers. The
+three are mounted together, with their focusing mechanisms calibrated so that
+the beams intersect at 750 meter, the weapons' maximum range. The effect of
+these three beams striking so close is 25% more destructive than the shell of a
+class-20 cannon, easily evaporating a 30cm cube of steel in a single combined
+shot. These are tied to the targeting computer and active probe, making the Victor IIC an even mightier
+hunter-killer than other member of it's family tree.
+For closer range targets, a four-tube, streak-type short range missile
+launcher is mounted in the left torso, along with a pair of medium pulse lasers
+in the left arm. However, it is not without it's weaknesses. Despite a large
+cooling system, an over eager pilot can still overheat this mech in a close
+battle, particularly if using the jump jets. And this mech is a poor choice for
+arctic warfare, as extreme cold can crack the triple-focusing lens after firing,
+as can immersion in water immediately after firing.
+Despite the range and power of the tri-laser armament, some choose something
+a little more "sure". A number of varients have been spotted, leading some
+theorise that this mech might have been the bridge between conventional
+Battlemech and Omnimech, as the right arm appears to be semi-modular.
+Alternative weapons fits include a pair ERPPCs or large pulse lasers in the same
+cooling jacket, or a UAC-
+20, LB20-X or gauss rifle, presumably with ammunition bays in the right torso.
+More infrequently, the SRM rack is replaced with an LRM system or removed
+entirely (presumably for extra heatsinks), or the pulse
+lasers are replaced with an array of four ER medium lasers, or three and a TAG.
+Changes made to the torso or left arm are much less common, possibly indicating that
+they require extensive conversion work, perhaps even at the factory. Despite the
+variety of varients, the tri-laser model is certainly the dominant model.
+Men, if you see a Clan Victor, treat it with caution. Do not be lulled into a
+false sense of security from long range cannons or missiles. Unless you are in
+an equally massive mech, fall back until you have your comrades at your side,
+and use proper tactics. Don't try to be a hero. Remember that it has superior range and accuracy to
+anything in our inventory, and it never, ever needs to stop for more ammo.
+Good hunting, and may Blake go with you.
+Type: Victor IIC
+Technology Base: Clan Custom
+Tonnage: 80
+| | | | | |
+Equipment | | Mass |
+Internal Structure: | | | | 8.0 |
+Engine: | 320 XL | | | 11.5 |
+| Walking MP: | 4 |
+| Running MP: | 6 |
+| Jumping MP: | 4 |
+Heat Sinks: | 18 [36] | | | 8.0 |
+Gyro: | | | | 4.0 |
+Cockpit: | | | | 3.0 |
+Armor Factor: | 224 | | | 14.0 |
+| | Internal | Armor |
+| | Structure | Value |
+| Head: | 3 | 9 |
+| Center Torso: | 25 | 28 |
+| Center Torso (Rear): | | 15 |
+| R/L Torso: | 17 | 22 |
+| R/L Torso (Rear): | | 12 |
+| R/L Arm: | 13 | 22 |
+| R/L Leg: | 17 | 30 |
+BV : 2696 Cost : 19211521
+Weapons and Ammo | | Location | Critical | Heat | Mass |
+ER Large Laser | | RA | 1 | 12 | 4.0 |
+ER Large Laser | | RA | 1 | 12 | 4.0 |
+ER Large Laser | | RA | 1 | 12 | 4.0 |
+Medium Pulse Laser | | LA | 1 | 4 | 2.0 |
+Medium Pulse Laser | | LA | 1 | 4 | 2.0 |
+Streak SRM-4 | | LT | 1 | 3 | 2.0 |
+@Streak SRM-4 (25) | | LT | 1 | 0 | 1.0 |
+Targeting Computer | | RT | 4 | 0 | 4.0 |
+Active Probe | | RT | 1 | 0 | 1.0 |
+Anti-Missile System | | LT | 1 | 1 | 0.5 |
+@Anti-Missile System (48) | | LT | 2 | 0 | 2.0 |
+ECM Suite | | H | 1 | 0 | 1.0 |
+2 Jump Jet(s) | | CT | 2 | 0 | 2.0 |
+Jump Jet(s) | | RL | 1 | 0 | 1.0 |
+Jump Jet(s) | | LL | 1 | 0 | 1.0 |
+3 Dbl Heat Sinks | | RA |
+6 | 0 | 3.0 |
+Dbl Heat Sink | | RT | 2 | 0 | 1.0 |
+Dbl Heat Sink | | LT | 2 | 0 | 1.0 |
+Dbl Heat Sink | | LA | 2 | 0 | 1.0 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+3/12/2006 |
+|
+An interesting approach. When I read the characteristics, I said, I am missing the gun of the Victor but your fluff explains it quite well.
+A nice job and one that goes a bit out of the usual approach. |
+|

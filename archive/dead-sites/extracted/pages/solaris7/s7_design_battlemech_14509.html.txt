@@ -1,0 +1,797 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=14509
+WAYBACK CAPTURE: 20101014222936
+FILE: pages/solaris7/s7_design_battlemech_14509.html
+TITLE: Thor THR-1S
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14509
+SATURDAY, OCTOBER 09, 2010
+136 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14509 ]
+Thor THR-1S
+Level: Custom Level 2 / 3058
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 70 Tons
+Designer: Sturm-Krahe
+Armory: Sturm's Alternate Universe Project TRO
+Faction Availability
+Thor THR-1S
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3070 |
+Extinct By: |
+Never |
+Chassis: |
+DI-THR-S Endo-Steel |
+Power Plant: |
+Magna 350 Fusion XL Engine |
+Cruising Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+Unknown |
+Jump Capacity: |
+0 meters |
+Armor: |
+Durallex Standard Armor |
+Armament: |
+32.00 tons of pod space. |
+Manufacturer: |
+Defiance Industries |
+Primary Factory: |
+Hesperus II |
+Communications System: |
+Angst Clear Channel 3 |
+Targeting and Tracking System: |
+Angst Clear View 2A |
+Overview
+After recieving the details on how to produce Omni-Mechs from their allies in the Federated Suns, the Lyran Commonwealth started a crash course Omni Mech program. It was through the help of Davion engineers that Defiance was able to follow through with this ambitious plan, and lay the ground work for the future of the Lyran Commonwealth's military might, one that would soon make heavy use of Omni Mech technology.
+Kallon Industries sold several Hellbringers to the LCAF giving the Lyran Commonwealth their first Omni-Mech, and even though the design was popular with most LCAF commanders, Lyran high command wanted a home built design. Using inspiration from the old Star League era Thunderbolt (much like how Kallon Industries used the Warhammer as a template for thier new design) the design team at Defiance Industries put forth the propasal for the Thor named for the god of Thunder in teutonic mythology.
+The Thor recived much scrutiny from both the Lyran Commonwealth Armed Forces Highcommand and Quartermaster Corps, as the rising cost per unit of the Thors developement was starting to come under fire, however it was the designs overall flexibility to be reconfigured for whatever a mission may call for that may have saved the design from the scrapheap. Finally in late 3057 the first Thor walked off the assembly line of Defiance's main plant of Hesperus II setting a standard for all Omni-mechs designed within the Lyran Commonwealth.
+Capabilities
+The Thor makes use of a 350 Rated Magna XL to give it an impressive top speed of 86 KPH, the speed and mobility of the design definitely shows the Davion influnce of the engineers from Kallon who were "on loan" for technical expertise, however the pod space and weapons layouts definitely have a Steiner flair to them. Rounding out the defensive profile of the Thor is 12.5 tons of Durallex Heavy armor, allowing it to withstand a fair amount of punishment.
+Unloaded the Thor has 32 tons of payload to work with, allowing many different combinations of weapons. Indeed the list of "basic" configurations doesnt do justice to the variety of those that have been created by their own pilots in the field, and those listed should only be thought of as "Common".
+Known Variants
+The Primary configuration is an all around multi-role configuration, and shows the heavy influence that the Kallon Engineers had on the early stages of the design. This configuration makes use of an LB-10X and ER PPC giving it a fair punch at medium range, finally a Streak SRM 6 pack allows it to exploit holes in the enemies armor, finally pod mounted jump jets give the Thor surprising mobility for its weight, allowing it to cross rough terrain.
+The next configuration shows its Lyran roots, especially in the use of a devastating long range Gauss Rifle, backing this up is an accurate Large Pulse laser, Extended Range Medium Laser and SRM 6 pack for short range combat, finally a ECM suite provides some electronic warfare capability.
+The alternate B configuration is designed as a ample fire support platform, the primary armament comes from a pair of LRM 15 launchers slaved to an advanced Fire Control System giving it increased accuracy as a long range bombardment platform, finally a pair Streak SRM 4 packs and Extended Ranged Medium Lasers should the enemy crowd into its minum range.
+The alternate C configuration is a lyran combat unit through and through, it utilizes its greater speed and manuverability to get up close where its class 20 Autocannon and ER Large Laser can come into play, finally an SRM 6 pack mounted under the cockpit allow it to exploit holes in the targets armor.
+The alternate D configuration is built for endurance, where its all energy weapon payload allow it to operate for extended periods on the battlefield or when the supply lines are totally cut off. Its primary weapons are a pair of PPCs, (though sometimes pilots will take Extended Range versions over the standard) can dish out a respectable amount of damage, to cover the minum range of the more primitive PPCs is a quartet of accurate Medium Pulse Lasers, this configuration like the C and Prime makes use of superior mobility giving it an edge in combat.
+The Alternate E configuration is seen mostly in use of those exported to the Federated Suns, and is built around a 9 tube and 5 tube Multi-Missile Launcher each with two tons of ammo, these are backed by an Extended Range PPC, and a pair of Medium Pulse lasers, this firepower is supplemented by superior mobility, allowing it to get up close where the configuration is at its most devastating.
+The final common configuration, is built around a pair of Defiance Industries new Heavy PPCs giving it superior firepower at mid range, at close range it can bring an SRM 6 Pack and paired Medium Lasers to bear allowing it to exploit holes in the targets armor.
+Notable 'Mechs and Mechwarriors
+One of the most famous Thor pilots is undoubtedly Phelan Kell, even though he was kicked out of the Nagelring Academy, his father took him under his wing and groomed him to take over for the elder Morgan Kell upon his retirement. On his 28th birthday his father gifted him a brand new Thor omni mech (which had been selected and pulled off the assembly line by the Archon herself) and Phelan has proven himself more than adept at the controls of the mech.
+Phelan makes use of a custom configuration, which he has layed out similar to the Thunderbolt he piloted after losing his old Wolfhound. Much like the classic Thunderbolt 5SS, this configurations uses a Heavy PPC in the right arm which, next a trio of Medium Pulse lasers was mounted under the cockpit of the mech in the right torso, and to exploit armor damage a Streak SRM 6 pack was mounted over the left torso, and finally much like the old Thunderbolt 5SS, Phelan had a pair of Flamers mounted over the fist of the left arm, these flamers are great for anti-infantry work or to try and add a bit of heat to the target and force a shutdown. It should be noted that this layout has become popular with pilots of old Thunderbolts that had been re-assigned to this new Omni.
+Technology Base: |
+Inner Sphere |
+70.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+18,324,583 C-Bills |
+BV2: |
+896 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Endo-Steel |
+3.50 |
+Internal Locations: 1 HD, 1 CT, 3 LT, 3 RT, 2 RA, 2 LL, 2 RL |
+Engine: |
+350 |
+XL Fusion Engine |
+15.00 |
+Walking MP: |
+5 |
+Running MP: |
+8 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+10 (20) - Double (10 in engine) |
+0.00 |
+Gyro: |
+GyroStandard |
+4.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: |
+200 points - Standard Armor |
+12.50 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+22 |
+31 |
+Center Torso (rear): |
+|
+8 |
+R/L Torso: |
+15 |
+22 |
+R/L Torso (rear): |
+|
+8 |
+R/L Arm: |
+11 |
+20 |
+R/L Leg: |
+15 |
+26 |
+Configuration Primary |
+Cost: |
+20,917,083 C-Bills |
+BV2: |
+1,785 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Streak SRM-6 |
+LT |
+4 |
+2 |
+4.50 |
+ER PPC |
+RA |
+15 |
+3 |
+7.00 |
+LB 10-X AC |
+LA |
+2 |
+6 |
+11.00 |
+@Streak SRM-6 (15) |
+LT |
+-- |
+1 |
+1.00 |
+@LB 10-X (Cluster) (20) |
+LA |
+-- |
+2 |
+2.00 |
+@LB 10-X (Slug) (10) |
+LA |
+-- |
+1 |
+1.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+10 (20) |
+0.00 |
+Jumping MP: |
+5 Standard |
+Jump Jet Locations: 1 CT, 2 LT, 2 RT |
+5.00 |
+CASE Locations: 1 LT |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 18 |
+5j |
+3 |
+3 |
+2 |
+0 |
+3 |
+0 |
+Structure: 3 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SOA, FLK 0/0/0 |
+Configuration Alternate A |
+Cost: |
+20,205,208 C-Bills |
+BV2: |
+1,888 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+ER Medium Laser |
+CT |
+5 |
+1 |
+1.00 |
+Guardian ECM Suite |
+RT |
+0 |
+2 |
+1.50 |
+SRM-6 |
+LT |
+4 |
+2 |
+3.00 |
+Large Pulse Laser |
+RA |
+10 |
+2 |
+7.00 |
+Gauss Rifle |
+LA |
+1 |
+7 |
+15.00 |
+@SRM-6 (15) |
+LT |
+-- |
+1 |
+1.00 |
+@Gauss Rifle (24) |
+LA |
+-- |
+3 |
+3.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+10 (20) |
+0.00 |
+CASE Locations: 1 LT |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 19 |
+5 |
+4 |
+4 |
+2 |
+0 |
+3 |
+0 |
+Structure: 3 |
+|
+Special Abilities: OMNI, ECM, CASE, SRCH, ES, SOA |
+Configuration Alternate B |
+Cost: |
+20,441,083 C-Bills |
+BV2: |
+1,670 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Streak SRM-4 |
+RT |
+3 |
+1 |
+3.00 |
+ER Medium Laser |
+RT |
+5 |
+1 |
+1.00 |
+Streak SRM-4 |
+LT |
+3 |
+1 |
+3.00 |
+ER Medium Laser |
+LT |
+5 |
+1 |
+1.00 |
+LRM-15 |
+RA |
+5 |
+3 |
+7.00 |
+Artemis IV FCS |
+RA |
+-- |
+1 |
+1.00 |
+LRM-15 |
+LA |
+5 |
+3 |
+7.00 |
+Artemis IV FCS |
+LA |
+-- |
+1 |
+1.00 |
+@Streak SRM-4 (25) |
+RT |
+-- |
+1 |
+1.00 |
+@Streak SRM-4 (25) |
+LT |
+-- |
+1 |
+1.00 |
+@LRM-15 (Artemis) (16) |
+RA |
+-- |
+2 |
+2.00 |
+@LRM-15 (Artemis) (16) |
+LA |
+-- |
+2 |
+2.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+11 (22) |
+1.00 |
+Heat Sink Locations: 1 LA |
+CASE Locations: 1 LT, 1 RT |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 17 |
+5 |
+4 |
+5 |
+3 |
+0 |
+3 |
+0 |
+Structure: 3 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SOA, IF 2 |
+Configuration Alternate C |
+Cost: |
+20,513,333 C-Bills |
+BV2: |
+1,678 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+SRM-6 |
+RT |
+4 |
+2 |
+3.00 |
+ER Large Laser |
+RA |
+12 |
+2 |
+5.00 |
+Autocannon/20 |
+LA |
+7 |
+10 |
+14.00 |
+@SRM-6 (15) |
+RT |
+-- |
+1 |
+1.00 |
+@AC/20 (15) |
+LT |
+-- |
+3 |
+3.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+10 (20) |
+0.00 |
+Jumping MP: |
+5 Standard |
+Jump Jet Locations: 1 CT, 2 LT, 2 RT |
+5.00 |
+CASE Locations: 1 LT, 1 RT |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 17 |
+5j |
+2 |
+2 |
+1 |
+0 |
+3 |
+0 |
+Structure: 3 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SOA, AC 2/2/0 |
+Configuration Alternate D |
+Cost: |
+20,492,083 C-Bills |
+BV2: |
+1,838 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Medium Pulse Laser |
+RT |
+4 |
+1 |
+2.00 |
+Medium Pulse Laser |
+LT |
+4 |
+1 |
+2.00 |
+PPC |
+RA |
+10 |
+3 |
+7.00 |
+Medium Pulse Laser |
+RA |
+4 |
+1 |
+2.00 |
+PPC |
+LA |
+10 |
+3 |
+7.00 |
+Medium Pulse Laser |
+LA |
+4 |
+1 |
+2.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+15 (30) |
+5.00 |
+Heat Sink Locations: 1 LT, 1 RT, 2 LA, 1 RA |
+Jumping MP: |
+5 Standard |
+Jump Jet Locations: 1 CT, 2 LT, 2 RT |
+5.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 18 |
+5j |
+4 |
+4 |
+2 |
+0 |
+3 |
+1 |
+Structure: 3 |
+|
+Special Abilities: OMNI, ENE, SRCH, ES, SOA |
+Configuration Alternate E |
+Cost: |
+20,541,490 C-Bills |
+BV2: |
+1,676 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Medium Pulse Laser |
+RT |
+4 |
+1 |
+2.00 |
+Medium Pulse Laser |
+LT |
+4 |
+1 |
+2.00 |
+ER PPC |
+RA |
+15 |
+3 |
+7.00 |
+Small Laser |
+RA |
+1 |
+1 |
+0.50 |
+MML-9 |
+LA |
+5 |
+5 |
+6.00 |
+MML-5 |
+LA |
+3 |
+3 |
+3.00 |
+@MML-5 (LRM) (24) |
+LT |
+-- |
+1 |
+1.00 |
+@MML-5 (SRM) (20) |
+LT |
+-- |
+1 |
+1.00 |
+@MML-9 (LRM) (13) |
+LA |
+-- |
+1 |
+1.00 |
+@MML-9 (SRM) (11) |
+LA |
+-- |
+1 |
+1.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+12 (24) |
+2.00 |
+Heat Sink Locations: 1 RT, 1 RA |
+Jumping MP: |
+5 Standard |
+Jump Jet Locations: 1 CT, 2 LT, 2 RT |
+5.00 |
+CASE Locations: 1 LT |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 17 |
+5j |
+4 |
+3 |
+2 |
+0 |
+3 |
+1 |
+Structure: 3 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SOA |
+Configuration Alternate F |
+Cost: |
+19,803,583 C-Bills |
+BV2: |
+1,930 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Medium Laser |
+CT |
+3 |
+1 |
+1.00 |
+SRM-6 |
+LT |
+4 |
+2 |
+3.00 |
+Heavy PPC |
+RA |
+15 |
+4 |
+10.00 |
+Medium Laser |
+RA |
+3 |
+1 |
+1.00 |
+Heavy PPC |
+LA |
+15 |
+4 |
+10.00 |
+@SRM-6 (15) |
+LT |
+-- |
+1 |
+1.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+16 (32) |
+6.00 |
+Heat Sink Locations: 1 LT, 2 RT, 2 LA, 1 RA |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 19 |
+5 |
+4 |
+5 |
+3 |
+0 |
+3 |
+0 |
+Structure: 3 |
+|
+Special Abilities: OMNI, SRCH, ES, SOA |
+Configuration Kell |
+Cost: |
+20,432,796 C-Bills |
+BV2: |
+1,901 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+3 Medium Pulse Lasers |
+RT |
+12 |
+3 |
+6.00 |
+Streak SRM-6 |
+LT |
+4 |
+2 |
+4.50 |
+Heavy PPC |
+RA |
+15 |
+4 |
+10.00 |
+2 Flamers |
+LA |
+6 |
+2 |
+2.00 |
+@Streak SRM-6 (15) |
+LT |
+-- |
+1 |
+1.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA+LA+H    R: SH+UA |
+Heat Sinks: |
+13 (26) |
+3.00 |
+Heat Sink Locations: 2 LA, 1 RA |
+Jumping MP: |
+5 Standard |
+Jump Jet Locations: 1 CT, 2 LT, 2 RT |
+5.00 |
+CASE Locations: 1 LT |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 19 |
+5j |
+4 |
+4 |
+2 |
+0 |
+3 |
+1 |
+Structure: 3 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+Re-did the Kell configuration to give a classic T-Bolt style layout. Design Updated on 10/10/2010 7:53:03 PM
+10/9/2010
+4   Lycaon
+Its a good rework of your rework. :) I do like that the JJ are not hard mounted now. Never really made since to me that Omnis would eat up pod space by doing that.
+10/9/2010
+Ice Hellion
+Since it was inspired by the Thunderbolt, you could have made a Thunderbolt Configuration. :P
+This project is going on rather nicely.
+10/10/2010
+Sturm-Krahe
+Major revision for the Thor in my alternate universe project, and I honestly think it turned out better than my original rendition. Sorry i couldn't find the 3050U image for the Thor/Summoner, but oh well.
+I had originally thought about making a T-Bolt style configuration, but didnt go through with it, thanks to Ice Hellion, i followed through on the idea, and it is now the new Kell configuration.

@@ -1,0 +1,279 @@
+SOURCE: http://www.solaris7.com:80/TRO/BattleMech/BattleMechInfo.asp?ID=3280
+WAYBACK CAPTURE: 20050825084558
+FILE: pages/solaris7/s7_design_battlemech_3280.html
+TITLE: MilkMech  MILK
+
+MilkMech-MILK : Solaris7 BattleMech Technical Readout
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3280
+SATURDAY, DECEMBER 06, 2003
+370 DOWNLOADS
+MilkMech  MILK |
+Level: |
+Custom Level 3 / 3067 |
+Role: |
+UtilityMech |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+15 Tons |
+Designer: |
+Anubis |
+Armory: |
+Anubis Mech Works: Blue Jaguar Armory |
+MilkMech DBM (The Drawing Board) File
+|
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 90 |
+3T |
+Gyro: |
+Standard |
+1T |
+Walk: |
+6 MP |
+Run: |
+9 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+10  |
+0T |
+|
+3 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Ferro-Fibrous |
+Tons |
+1.5 |
+1.5 |
+Head |
+3 |
+2 |
+Center Torso |
+5 |
+5/0 |
+L/R Torso |
+4 |
+3/0 |
+L/R Arm |
+2 |
+3 |
+L/R Leg |
+3 |
+4 |
+|
+BATTLEROM IMAGE MAY 11, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+1,198,300 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Small Laser |
+LA |
+1 |
+0.5 |
+1 |
+ER Small Laser |
+RA |
+1 |
+0.5 |
+2 |
+Cargo Pod |
+RT |
+2 |
+2 |
+2 |
+Cargo Pod |
+LT |
+2 |
+2 |
+3 |
+Heat Sink |
+RT |
+3 |
+3 |
+3 |
+Heat Sink |
+LT |
+3 |
+3 |
+1 |
+Heat Sink |
+CT |
+1 |
+1 |
+VALIDATED |
+Totals |
+|
+13 |
+5 |
+|
+Overview: |
+what...... you never seen a mech that can deliver 2,000 gallons of milk before....?...... dont look at me like that..... please....! |
+Critical Hit Table |
+Left Arm
+1. Shoulder
+2. Upper Arm Actuator
+3. Lower Arm Actuator
+4. Hand Actuator
+5. ER Small Laser
+6. Roll Again
+1. Roll Again
+2. Roll Again
+3. Roll Again
+4. Roll Again
+5. Roll Again
+6. Roll Again
+|
+Head
+1. Life Support
+2. Sensors
+3. Cockpit
+4. Roll Again
+5. Sensors
+6. Life Support
+|
+Right Arm
+1. Shoulder
+2. Upper Arm Actuator
+3. Lower Arm Actuator
+4. Hand Actuator
+5. ER Small Laser
+6. Roll Again
+1. Roll Again
+2. Roll Again
+3. Roll Again
+4. Roll Again
+5. Roll Again
+6. Roll Again
+|
+Left Torso
+1. Cargo Pod
+2. Cargo Pod
+3. Heat Sink
+4. Heat Sink
+5. Heat Sink
+6. Roll Again
+1. Roll Again
+2. Roll Again
+3. Roll Again
+4. Roll Again
+5. Roll Again
+6. Roll Again
+|
+Center Torso
+1. Fusion Engine
+2. Fusion Engine
+3. Fusion Engine
+4. Gyro
+5. Gyro
+6. Gyro
+1. Gyro
+2. Fusion Engine
+3. Fusion Engine
+4. Fusion Engine
+5. Heat Sink
+6. Roll Again
+|
+Right Torso
+1. Cargo Pod
+2. Cargo Pod
+3. Heat Sink
+4. Heat Sink
+5. Heat Sink
+6. Roll Again
+1. Roll Again
+2. Roll Again
+3. Roll Again
+4. Roll Again
+5. Roll Again
+6. Roll Again
+|
+Left Leg
+1. Hip
+2. Upper Leg Actuator
+3. Lower Leg Actuator
+4. Foot Actuator
+5. Roll Again
+6. Roll Again
+|
+|
+Right Leg
+1. Hip
+2. Upper Leg Actuator
+3. Lower Leg Actuator
+4. Foot Actuator
+5. Roll Again
+6. Roll Again
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+L_Skull_Death2 |
+5 |
+12/24/2004 |
+|
+better idea why dont we load those tanks up with vodka oj and a small amount of cranberry juisce and hit those jump jets someone said to install.
+SCREWDRIVERS FOR THE NEXT MONTH FOR ALL OF S7!!!!!!!!!!!
+|
+Cestusrex |
+0 |
+3/11/2004 |
+|
+Whatever you do don't put baffles in the tanks. They act like churns and you would wind up with butter in the tanks when the mech got to where it was going. And really, who would need that much butter? |
+Verian |
+0 |
+1/28/2004 |
+|
+if you want a beer deliverying unit, go for allen temple's cooler truck...but its only got 3 tons of beer... |
+Saint AJ |
+0 |
+1/27/2004 |
+|
+OOOO....add some refrigerator units for ice cream, and jump jets, and guesss what...
+MILKSHAKE MECH!!! |
+Warlock |
+0 |
+1/23/2004 |
+|
+If you make one that has wisky in it i will buy one ;=) |
+Warhawk |
+0 |
+12/6/2003 |
+|
+I second that, Darkone2. Do you have one that stores rum as well?
+Made me laugh.
+Good job. |
+Darkone2 |
+0 |
+12/6/2003 |
+|
+Intresting. Like the concept, I would like to place a special order for the version, called Beermech.
+Darkone2 |

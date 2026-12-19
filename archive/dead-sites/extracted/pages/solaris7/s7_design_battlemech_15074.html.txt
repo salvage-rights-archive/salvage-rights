@@ -1,0 +1,507 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=15074
+WAYBACK CAPTURE: 20110726090302
+FILE: pages/solaris7/s7_design_battlemech_15074.html
+TITLE: Lao Hu LHU-3L
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15074
+TUESDAY, APRIL 19, 2011
+175 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15074 ]
+Lao Hu LHU-3L
+Level: Custom Level 2 / 3067
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 75 Tons
+Designer: Sturm-Krahe
+Armory: Sturm's Alternate Universe Project TRO
+Faction Availability
+Lao Hu LHU-3L
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3064 |
+Extinct By: |
+Never |
+Chassis: |
+Chariot Type II Endo-Steel |
+Power Plant: |
+GM 375 Fusion XL Engine |
+Cruising Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+Unknown |
+Jump Capacity: |
+0 meters |
+Armor: |
+Star Shell Standard Armor |
+Armament: |
+31.00 tons of pod space. |
+Manufacturer: |
+Ceres Metals |
+Primary Factory: |
+Sian |
+Communications System: |
+Dian-Bao Comm |
+Targeting and Tracking System: |
+O/P 911 |
+Overview
+The Lao Hu was originally designed and put into production by Ceres Metals in 3062 as an overhaul to their previous Thunder design, making it one of the few standard battlemechs to be designed during the time that OmniMechs were taking priority over standard designs. However during the 5th Succession War the weaknesses of the Houyi had become appearent especially in terms of front line combat; while it had some good direct combat configurations, its light armor made it very fragile and susceptible to destruction. With this in mind Ceres Metals redesigned its Lao Hu to make full use of modular construction increasing the designs flexibility and giving the Capellan Confederation Armed Forces a viable front line heavy OmniMech.
+Capabilities
+The Lao Hu was designed to bring heavy firepower onto the field as quickly as possible making a great companion for the more fragile Houyi, and Catapult designs still serving within the Confederation. Powered by a 375 Rated Extra Light fusion engine, the Lao Hu can achieve speeds of nearly 86 KPH giving it the speed it needs to keep pace with most of the designs in the Federated Suns inventory, especially their deadly Hellbringer design. Protecting the Lao Hu is thirteen and a half tons of Star Shell armor, allowing it to take plenty of punishment before failing. Offensively the Lao Hu is far from lacking, with the combination of an advanced Endo-Steel frame, and Extra Light fusion powerplant, the design has 31 tons available for weapons and equipment, giving it a fair payload capacity for its overall speed and armor protection.
+Known Variants
+The Primary Configuration is a generalized designs, not focusing too much on one area, but still deadly enough to be considered a threat in any condition. The primary firepower from this layout comes from a massive Class 20 LBX autocannon capable of firing solid armor penetrating rounds as well as cluster munitions which provide increased chances at finding a weakness in the armor and exploiting it. This weapon system is backed at long range by an Extended Range Large Laser as well as an LRM 15 rack which is supplied with a ton of ammo.
+The next configuration takes the Lao Hu to long range combat, where it can easily out range most opponents using its speed and heavy long range weapons load, which comes in the form of a Gauss Rifle with three tons of ammunition backed by an Extended Range PPC, finally at close range this configuration makes use of a Streak SRM 6 pack allowing it to exploit damage caused by its primary weapons compliment.
+The Alternate B configuration has earned the nickname "Leaping Tiger" by its pilots for its ability to jump 120 meters giving it added mobility especially in an urban environment. The weapons compliment of this configuration is geared towards short-medium range combat where its newly developed Plasma Rifle and Large Pulse laser can dish out plenty of punishment, finally a 9 Tube Multi-Missile launcher gives the unit tactical flexability especially with the ability to make use of specialized munitions, while giving it a small amount of long range firepower.
+The Alternate C configuration is a very popular choice for commanders who expect drawn out combat or those looking for a direct combat mech; This configuration excels at medium range combat where its paired Heavy PPCs allow it to dish out exceptional punishment to its target, however the minimum range and heat issues of this weapon tends to mean the pilot needs to keep an eye on their heat levels, to help remedy the minimum range issue a pair of Medium Pulse lasers and single Medium laser were added for self defense.
+The last of the commonly seen configurations is a fire support unit that is often deployed when the Houyi is unavailable, this configuration makes use of a pair of LRM 15 racks slaved to an advanced fire control system, backing the missile systems is an Extended Range Large Laser giving it some protection should the launchers run out of ammunition, finally jump jets were added to allow the unit to easily get into a decent firing position.
+Technology Base: |
+Inner Sphere |
+75.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+21,071,094 C-Bills |
+BV2: |
+965 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Endo-Steel |
+4.00 |
+Internal Locations: 2 CT, 4 RT, 4 LA, 2 LL, 2 RL |
+Engine: |
+375 |
+XL Fusion Engine |
+19.50 |
+Walking MP: |
+5 |
+Running MP: |
+8 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+10 (20) - Double (10 in engine) |
+0.00 |
+Gyro: |
+Standard |
+4.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: |
+216 points - Standard Armor |
+13.50 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+23 |
+34 |
+Center Torso (rear): |
+|
+9 |
+R/L Torso: |
+16 |
+24 |
+R/L Torso (rear): |
+|
+8 |
+R/L Arm: |
+12 |
+22 |
+R/L Leg: |
+16 |
+28 |
+Configuration Primary |
+Cost: |
+23,422,656 C-Bills |
+BV2: |
+1,768 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+ER Large Laser |
+LA |
+12 |
+2 |
+5.00 |
+LB 20-X AC |
+RT/RA |
+6 |
+1/10 |
+14.00 |
+LRM-15 |
+LT |
+5 |
+3 |
+7.00 |
+@LB 20-X (Cluster) (5) |
+RT |
+-- |
+1 |
+1.00 |
+@LB 20-X (Slug) (10) |
+RT |
+-- |
+2 |
+2.00 |
+@LRM-15 (8) |
+LT |
+-- |
+1 |
+1.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+10 (20) |
+0.00 |
+CASE Locations: 1 LT, 1 RT |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 18 |
+5 |
+3 |
+3 |
+2 |
+0 |
+3 |
+0 |
+Structure: 3 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SOA, IF 1, FLK 2/2/0 |
+Configuration Alternate A |
+Cost: |
+22,755,469 C-Bills |
+BV2: |
+1,990 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Gauss Rifle |
+RA |
+1 |
+7 |
+15.00 |
+ER PPC |
+LA |
+15 |
+3 |
+7.00 |
+Streak SRM-6 |
+LT |
+4 |
+2 |
+4.50 |
+@Gauss Rifle (24) |
+RT |
+-- |
+3 |
+3.00 |
+@Streak SRM-6 (15) |
+LT |
+-- |
+1 |
+1.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+10 (20) |
+0.00 |
+CASE Locations: 1 LT |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 20 |
+5 |
+4 |
+4 |
+3 |
+0 |
+3 |
+0 |
+Structure: 3 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SOA |
+Configuration Alternate B |
+Cost: |
+23,079,219 C-Bills |
+BV2: |
+1,742 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Plasma Rifle |
+RA |
+10 |
+2 |
+6.00 |
+Large Pulse Laser |
+LA |
+10 |
+2 |
+7.00 |
+MML-9 |
+LT |
+5 |
+5 |
+6.00 |
+@Plasma Rifle (20) |
+RA |
+-- |
+2 |
+2.00 |
+@MML-9 (SRM) (11) |
+RT |
+-- |
+1 |
+1.00 |
+@MML-9 (LRM) (13) |
+LT |
+-- |
+1 |
+1.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+13 (26) |
+3.00 |
+Heat Sink Locations: 1 LA, 2 RA |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 2 LT, 2 RT |
+4.00 |
+CASE Locations: 1 LT, 1 RT |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 17 |
+5/3j |
+3 |
+3 |
+1 |
+0 |
+3 |
+0 |
+Structure: 3 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SOA, IF 1 |
+Configuration Alternate C |
+Cost: |
+22,593,594 C-Bills |
+BV2: |
+1,996 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Heavy PPC |
+RA |
+15 |
+4 |
+10.00 |
+Heavy PPC |
+LA |
+15 |
+4 |
+10.00 |
+Medium Laser |
+LA |
+3 |
+1 |
+1.00 |
+2 Medium Pulse Lasers |
+RT |
+8 |
+2 |
+4.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+16 (32) |
+6.00 |
+Heat Sink Locations: 3 LT, 1 RT, 2 RA |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 20 |
+5 |
+4 |
+4 |
+3 |
+0 |
+3 |
+1 |
+Structure: 3 |
+|
+Special Abilities: OMNI, ENE, SRCH, ES, SOA |
+Configuration Alternate D |
+Cost: |
+23,468,594 C-Bills |
+BV2: |
+1,815 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+LRM-15 |
+RA |
+5 |
+3 |
+7.00 |
+Artemis IV FCS |
+RA |
+-- |
+1 |
+1.00 |
+ER Large Laser |
+LA |
+12 |
+2 |
+5.00 |
+LRM-15 |
+LT |
+5 |
+3 |
+7.00 |
+Artemis IV FCS |
+LT |
+-- |
+1 |
+1.00 |
+@LRM-15 (Artemis) (16) |
+RA |
+-- |
+2 |
+2.00 |
+@LRM-15 (Artemis) (16) |
+LT |
+-- |
+2 |
+2.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+11 (22) |
+1.00 |
+Heat Sink Locations: 1 LA |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 2 LT, 2 RT |
+4.00 |
+CASE Locations: 1 LT, 1 RT |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 18 |
+5/3j |
+2 |
+4 |
+4 |
+0 |
+3 |
+0 |
+Structure: 3 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SOA, IF 2 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+Added an MML-9 to Alternate B by removing the paired SRM 6 packs. Design Updated on 4/19/2011 11:50:05 AM
+4/19/2011
+Ice Hellion
+I second Lycaon's idea: some MML could help some Configurations to better survive and thus to better perform their job.
+Nice job.
+4/19/2011
+Lycaon
+good rework. The first few configs have a very Summoner-esque type feel to them.
+Something worth considering if in your Alt-U the Cappies have access to MMLs is to rework any of the first three configs to use them over their respective launchers. Bravo could really benefit from some token long range ability.
+4/19/2011
+Sturm-Krahe
+sorry for the shorter than normal fluff, suffering from writers block at the moment. Anyways the lack of a good front line combat unit for the Capellans spurred me to convert the Lao Hu to an OmniMech.
+Yeah, I did this thing half asleep and forgot that the Cappies did develope the MML system, and should have deployed it. The only other variant that would benefit from the MML system would have been the Primary, however when I convert a standard BattleMech over to OmniMech technology I like to keep the prime the same as the first in the series or very close to it.

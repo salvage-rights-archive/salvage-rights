@@ -1,0 +1,187 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=10
+WAYBACK CAPTURE: 20071012184541
+FILE: pages/solaris7/s7_design_battle-armor_10.html
+TITLE: Hussar Light Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #10
+TUESDAY, MAY 04, 2004
+883 DOWNLOADS
+Hussar Light Battle Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Light Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE JUNE 12, 3067 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+Type/Model: |
+Hussar Light Battle Armor |
+Tech: |
+Inner Sphere / 3091 |
+Chassis Type: |
+Humanoid, IAS/L7-III |
+Weight Class: |
+Light Battle Armor (401 - 750 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+32.4 km/h |
+Propulsion System: |
+Energizer T92 |
+Jump Capacity: |
+90 meters |
+Jump System: |
+SilverWing-90 Jump Jets |
+Armor Type: |
+Kevlar V Standard |
+Armament:
+1 55mm LongShot Missile Launcher Corean FarShot LRM 1 Launcher
+1 M11A1 14mm Chaingun Support Machine Gun
+2 (Anti-Personnel Weapon Space)s
+R&D Start Date: January 1, 3090
+Prototype Design and Production: April 8, 3090
+Standard Production: July 21, 3091
+Manufacturer:    Infantry Armament Systems
+Location:    (Unknown)
+Communications System:    AN/DZT-20 CommNet
+Targeting & Tracking System: ANS-10g T&T Package
+Overview:
+Another trooper design by Infantry Armament Systems, the Hussar class of Battle Armor is essentially a Fusilier, though several differences resulted in a renaming to Hussar.
+Capabilities:
+The Hussar uses a modified IAS/L7-II chassis, designed the L7-III.   Though the same appearance wise, the chassis was reinforced with better shock absorption in the legs to compensate for the jump pack. Just as fast as the Fusilier, the Hussar incorporates jump jets, allowing up to 90 meter jumps.   IAS Engineers have partially solved the unbalancing factor caused by a missile launcher and jumping, resulting in a 60% success rate.   As the gyro balancing system is still unperfect, the LongShot LRM Launcher is equipped on a detachable mount and can quickyl be jettisioned.   Auotmatic warnings will typically sound if the operator tries to jump with the launcher still attached, though they can be overridden.   The LongShot Launcher which fires over the right has a four round magazine, and allows targets to engaged at longer ranges then normal, providing cover for other suits.   When not in use, the launcher retracts down, reducing the profile of the suit.   The Hussar features the same quick replacing armor and coverage, along with senstive manipulators and better reflexes.   Though generating a higher learning curve, the Hussar is still an easy suit to master.   The Hussar features the same M11A1 Chaingun under the right arm, with a secondary weapon hardpoint right next to it.   The left arm, like the Fusilier, also possess a secondary weapon hardpoint.
+Type/Model: |
+Hussar Light Battle Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Light Class Humanoid |
+0 |
+100 |
+Motive System: |
+Ground Movement (3 MP) |
+0 |
+60 |
+|
+Jump Jets (3 MP) |
+0 |
+75 |
+Armor Type: |
+6 Points Standard |
+0 |
+300 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Basic Manipulator |
+0 |
+0 |
+Right Arm: |
+Basic Manipulator |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Detachable Missile Pack |
+Body |
+|
+0 |
+10 |
+|
+Corean FarShot LRM 1 Launcher |
+Body |
+4 |
+3 |
+93 |
+|
+Support Machine Gun |
+Body |
+50 |
+1 |
+100 |
+|
+Anti-Personnel Weapon Mount |
+RA |
+|
+5 |
+100 |
+|
+(Anti-Personnel Weapon Space) |
+RA |
+|
+0 |
+0 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+5 |
+0 |
+|
+(Anti-Personnel Weapon Space) |
+LA |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+6 |
+748 |
+|
+Slots & Mass Left: |
+|
+|
+2 |
+2 |
+|
+Calculated Factors: |
+Total Cost: |
+342,334 C-Bills |
+Battle Value: |
+35 (140 for 4) |
+Cost per BV: |
+9,781 |
+Weapon Value: |
+22 (Ratio=.63) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 7/7/6/6,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 1,   Target Size Modifier: 0 |
+|
+Movement Modifiers: Walking: +2, Running: +4, Sprinting: +6 |
+|
+Jump: 90 m/turn (After dropping missile pack) |
+|
+Attribute Modifiers:   STR: +2,   DEX: 0,   RFL: 0 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+|

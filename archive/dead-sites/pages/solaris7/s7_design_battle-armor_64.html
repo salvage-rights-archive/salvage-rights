@@ -1,0 +1,222 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+
+function adminAlertPopUp(url)
+{
+    if (confirm('Do you want to report this design to the Moderators?'))
+    {
+    alert = window.open(url, "Alert", "width=200,height=200");
+    window.alert.focus();
+    }
+}
+
+function updateFloat(element, add_y)
+{
+    var y = 0;
+    var floater = Get_Object(element);
+    if (document.body.scrollTop) { y=document.body.scrollTop; }
+    if (document.documentElement.scrollTop) {y=document.documentElement.scrollTop; }
+    floater.style.top = y + add_y;
+}
+
+function Get_Object(name) {
+  var fobj
+  if (document.getElementById) {
+    fobj = document.getElementById(name);
+  } else if (document.all) {
+    fobj = document.all[name];
+  } else if (document.layers) {
+    if (document.layers[name]) {
+      fobj = document.layers[name];
+    } else {
+      fobj = document.layers.testP.layers[name];
+    }
+  }
+  return fobj
+}
+
+var ns6 = (document.getElementById)? true:false;
+var ns4 = (document.layers)? true:false;
+var ie4 = (document.all)? true:false;
+
+function getPageCoords (element) {
+  var coords = {x: 0, y: 0};
+  while (element) {
+    coords.x += element.offsetLeft;
+    coords.y += element.offsetTop;
+    element = element.offsetParent;
+  }
+  return coords;
+}
+
+function ShowPopup(sDivName){
+	var Marker;
+	var DivToShow;
+	var MarkerPos;
+
+	if (ns4) DivToShow=document.layers[sDivName]
+		else if (ie4) DivToShow=document.all[sDivName]
+	else if (ns6) DivToShow=document.getElementById(sDivName);
+
+	if (ns4) Marker=document.layers["DivMarker"]
+		else if (ie4) Marker=document.all["DivMarker"]
+	else if (ns6) Marker=document.getElementById("DivMarker");
+
+	MarkerPos=getPageCoords(Marker);
+
+	//DivToShow.style.top = MarkerPos.y;
+	//DivToShow.style.left = MarkerPos.x;
+
+	if (ns4) {
+		getStyleRef(sDivName).top = MarkerPos.y + 230;
+		getStyleRef(sDivName).left = MarkerPos.x + 520;
+	}
+	else {
+		DivToShow.style.top = MarkerPos.y;
+		DivToShow.style.left = MarkerPos.x;
+	}
+
+	if (ns4) DivToShow.visibility = "show"
+		else if (ie4) DivToShow.style.visibility = "visible"
+	else if (ns6) DivToShow.style.visibility="visible";
+
+}
+
+function getStyleRef(id)
+{
+  var value = false;
+
+  if(document.layers)
+    value = document.layers[id];
+  else
+  {
+    if(document.all)
+      value = document.all[id];
+    else
+    {
+      if(document.getElementById)
+        value = document.getElementById(id);
+    }
+    if(value)
+      value = value.style;
+  }  //  end else
+
+  return value;
+}  //  end function
+
+function HidePopup(sDivName){
+	if (ns4) document.layers[sDivName].visibility = "hidden"
+	else if (ie4) document.all[sDivName].style.visibility = "hidden"
+	else if (ns6) document.getElementById(sDivName).style.visibility="hidden";
+}
+//-->
+</script>
+<link REL="stylesheet" TYPE="text/css" HREF="/TRO/Includes/TRO.css">
+<body onscroll="updateFloat('floatingDiv', 5);">
+
+<div class="UpperRightFloat" id="floatingDiv">
+
+<a href="javascript:window.print();"><img src="/Boards/images/icon_print.gif" border="0" alt="Print" title="Print" /></a>&nbsp;
+<a href="javascript:window.close();"><img src="/images/icons/window_delete.png" border="0" alt="Close Window" title="Close Window" /></a>
+</div>
+
+<center><font class="SmallText">
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #64<br>
+SATURDAY, SEPTEMBER 11, 2004<BR>
+567 DOWNLOADS<BR><BR></font></center>
+<table WIDTH="675" CELLPADDING="0" CELLSPACING="0" BORDER="0">
+  <tr>
+    <td valign="top">
+	<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+	  <tr>
+	    <td COLSPAN="2" ALIGN="CENTER" Class="Header"><b>Stalker&nbsp;MK-1</b></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Level:</td>
+	    <td>
+	    Custom Level 2 / 3060</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Technology:</td>
+	    <td>
+	    Inner Sphere&nbsp;PA(L)&nbsp;Humanoid</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td><font FACE="" SIZE="2">Designer: </td>
+	    <td>
+	    <a href="" onClick="window.opener.location.href='/Members/MemberProfile.asp?ID=488'; return false;">Spectre</a></td>
+	  </tr>
+	  <tr Class="AltRow">
+	    <td><font FACE="" SIZE="2">Armory: </td>
+		<td>
+		<a href="" onClick="window.opener.location.href='/Armory/ArmoryInfo.asp?ID=194';window.opener.focus(); return false;">S.P.E.C.T.R.E. Armories</a></td>
+	  </tr>
+		
+		 <tr Class="MainRow">
+		   <td colspan="2" align="center"><font SIZE="1" FACE="">&nbsp;</font></td>
+		 </tr>
+		
+	</table>
+	
+<br>
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+  <TR>
+    <TD COLSPAN=3 CLASS="Header">Faction Availability</TD>
+  </TR>
+</table>
+<div class="FactionList" id="FactionList">
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+
+  <TR CLASS="MainRow">
+	
+	<TD ALIGN="CENTER"><IMG SRC='/Images/Logos/ClanNovaCat(old).jpg' BORDER=0 HEIGHT=20 WIDTH=20></TD>
+    <TD>Clan Nova Cat</TD>
+    <TD CLASS="SmallText">Clan</TD>
+
+  </TR>
+
+</table>
+</div>
+</td>
+    <td VALIGN="TOP" ALIGN="RIGHT">
+    <table WIDTH="325" HEIGHT="100%" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+      <tr>
+        <td ALIGN="CENTER" Class="Header"><font class="SmallText">BATTLEROM IMAGE AUGUST&nbsp;16, 3063</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><font class="SmallText">** FOR WORD OF BLAKE USE ONLY **</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><IMG SRC='/images/TRO/BattleArmor/Kage LT.jpg' HEIGHT='288' WIDTH='325'></td>
+      </tr>
+    </table>
+    </td>
+  </tr>
+  <tr>
+    <td COLSPAN="2"><BR>
+    Type/model: Stalker Exoskeleton battle armor<BR>Tech: Inner Sphere<BR>Weight Class: PA (L)<BR>Rules: Level 2, custom<BR><BR>Ground speed: 3 MP<BR>Jump capacity: 3<BR>UMU movement: -<BR>VTOL movement: -<BR><BR>Armor Type: Standard @ 2 pts.<BR>Manufacturer: Terran Commonwealth<BR>Location: Irece<BR><BR>Overview:<BR>The Stalker is the first power armor designed by the Terran Commonwealth.  This suit started off as a standard PA used by the DEST troops.  When Zane decided that something more potent and more maneuverable would be needed for the intense battles against the Lyran Commonwealth and the Federated Suns, Spectre Armories began to design a battle armor that could match the capabilities of a Light BA while retaining the qualities of an exoskeleton system.  The result was more impressive than most believed.  <BR><BR>The Stalker, as it had become known as, was an assassin of sorts.  Outfitted with both anti-personnel weapons and an anti-battlemech weapon, the operator can easily ‘stalk’ its prey without the bulkiness of a full-fledged piece of armor.  The Terran Commonwealth tested their new design against the DEST troops in a training exercise on the planet of Luthien but the stalker failed to attain victory.  Partly because of the elite troops they were facing and partly because of the lack of long ranged weapons.  This problem was remedied with the addition of a single shot SRM/2 launcher.  While designed for the AP role, the Stalker can easily swarm and down a mech<BR><BR>Capabilities:<BR>This design has its quirks from the lack of true firepower but it makes up for it with its amazing agility.  With a quick ground speed and a jump-jet height of 90 meters, the Stalker can outrun most BA while able to scale almost every building it faces.  <BR><BR>Quad pulse laser rifles allow the use to easily silence human targets and small class Battle armor while an SRM/2 launcher with a single shot permits limited anti-mech abilities.<BR>In addition to the rifles, a single anti-personnel gauss rifle is always carried in the Armored Gloves of the user.  Sniping makes its presence with this weapon.<BR><BR>Deployment:<BR>The Stalker is currently only available to the Terran Commonwealth.<BR><BR>Variants:<BR>At the moment, an upgrade to the Stalker is in production.  It will surpass the Stalker in anti-mech capabilities while augmenting the anti-personnel weapons.<BR><BR>________________________________________________________________________<BR><BR>MANIPULATORS:<BR><BR>LEFT ARM:<BR>Armored Glove<BR><BR>RIGHT ARM:<BR>---------Armored Glove<BR>________________________________________________________________________<BR><BR>WEAONS/EQUIPMENT PLACEMNETS:<BR><BR>LEFT ARM:<BR>AP weapons mount x2 (W.  Pulse Laser rifles on each mount)<BR><BR>RIGHT ARM:<BR>AP weapons mount x2 (W.  Pulse Laser rifles on each mount)<BR><BR>BODY:<BR>OS SRM/2 launcher<BR><BR>________________________________________________________________________<BR><BR>TOTAL COST: 317,500 c-bills<BR>SLOTS LEFT: 0<BR>WEIGHT LEFT: 0<BR></td>
+  </tr>
+  <tr>
+	  <td HEIGHT="15"></td>
+  </tr>
+  <tr>
+    <td colspan=2 align="center">
+
+	</td>
+  </tr>
+</table>

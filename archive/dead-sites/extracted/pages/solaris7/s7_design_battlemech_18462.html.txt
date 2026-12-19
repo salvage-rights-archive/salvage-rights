@@ -1,0 +1,101 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18462
+WAYBACK CAPTURE: 20131208073020
+FILE: pages/solaris7/s7_design_battlemech_18462.html
+TITLE: Marksman MRK-L2
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18462
+WEDNESDAY, JULY 17, 2013
+214 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18462 ]
+Marksman MRK-L2
+Level: Custom Level 1 / 3025
+Era [Rules]: Age of War/Star League [Introductory]
+Technology: Inner Sphere  Biped
+Tonnage: 60 Tons
+Designer: JadeWolf
+Armory: Developement Archive
+Marksman MRK-L2
+Rules Level: | Introductory |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 2750 |
+Earliest Production Year: | 2471 |
+Extinct By: | Never |
+Chassis: | Unknown Standard |
+Power Plant: | Unknown 240 Fusion Engine |
+Cruising Speed: | 43,2 km/h |
+Maximum Speed: | 64,8 km/h |
+Jump Jets: | Unknown |
+Jump Capacity: | 120 meters |
+Armor: | Unknown Standard Armor |
+Armament: |
+1 PPC |
+3 Medium Lasers |
+1 SRM-4 |
+1 Flamer |
+2 Machine Guns |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+Though I'm not informed about the criterias of the "nut's and bolt's" thing, I was curious what would be possible with the "Marksman"-design (created by DeepEcho). I called my variant -L2. The ac5 was skipped, I added some short-range abilities (3x med-laser and one 4srm-launcher). The med-laser and the srm cover the minimum range of the ppc and they provide critseeking. Beside the dual mg I added a flamer which makes short work with infantry and can also be used to start a tactical fire. Two more heatsinks provide an ideal work with the shortrange weapons.
+Technology Base: | Inner Sphere | 60,00 tons |
+Chassis Config: | Biped | Cost: | 5.060.960 C-Bills |
+BV2: | 1.319 | Tech Rating/Era Availability: | D/C-E-D |
+|
+Equipment | | | Mass |
+Internal Structure: | Standard | 6,00 |
+Engine: | 240 | Fusion Engine | 11,50 |
+Walking MP: | 4 |
+Running MP: | 6 |
+Jumping MP: | 4 Standard |
+Jump Jet Locations: 2 LT, 2 RT | 4,00 |
+Heat Sinks: | 15 - Single (9 in engine) | 5,00 |
+Heat Sink Locations: 2 CT, 2 LL, 2 RL |
+Gyro: | Standard | 3,00 |
+Cockpit: | Standard | 3,00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: | 192 points - Standard Armor | 12,00 |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 20 | 29 |
+Center Torso (rear): | | 8 |
+R/L Torso: | 14 | 21 |
+R/L Torso (rear): | | 7 |
+R/L Arm: | 10 | 20 |
+R/L Leg: | 14 | 25 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+2 Medium Lasers | RT | 6 | 2 | 2,00 |
+Flamer | RT | 3 | 1 | 1,00 |
+PPC | LT | 10 | 3 | 7,00 |
+SRM-4 | RA | 3 | 1 | 2,00 |
+Medium Laser | LA | 3 | 1 | 1,00 |
+2 Machine Guns | LA | 0 | 2 | 1,00 |
+@SRM-4 (25) | RA | -- | 1 | 1,00 |
+@MG (1/2) (100) | LA | -- | 1 | 0,50 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 6 | Points: 13 |
+4j | 3 | 2 | 1 | 0 | 3 | 2 | Structure: 5 | |
+Special Abilities: SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+7/18/2013
+DeepEcho
+Nice redesign of the Marksman; threatening at-range and up-close. Where the MRK-L will encounter some trouble engaging inside 3 hexes the L2 will excel. Will require a pilot that knows not to Alpha every turn however.
+The MRK-L the L2 is based on is rather weak for its class, and in comparison to every other Nuts and Bolts Heavy round entrant, though it should come into its own with straight-forward Phase II upgrades. Fiction considerations also drove much of the design process.
+As for the Machine Guns, I keep expecting Lord Cain to roll out the waves of infantry sooner or later, and I've noticed a considerable lack of burst fire weapons among other entrants thus far. That, and I like idea of 'mech-mounted mini-guns.
+7/18/2013
+jadedtoxicpixie
+Solid trooper mech, leaning to a close in brawler with that tasty suite of secondary weaponry. Reminds me a T-bolt/Merlin cross, two mechs that I like just for their solid meatyness :)
+7/17/2013
+Donteras
+Maybe you should go to the N&B part of the forum and read up on it. I think you would really enjoy getting into it.
+7/17/2013
+Ogre4Hire
+Reminds me of one of the Thunderbolt variants.
+7/17/2013
+Ice_Lion
+You almost turned it into a Merlin LOL!

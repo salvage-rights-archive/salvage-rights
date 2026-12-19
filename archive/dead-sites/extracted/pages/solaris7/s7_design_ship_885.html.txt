@@ -1,0 +1,404 @@
+SOURCE: http://www.solaris7.com/TRO/Spaceship/ShipInfo.asp?ID=885
+WAYBACK CAPTURE: 20071013073856
+FILE: pages/solaris7/s7_design_ship_885.html
+TITLE: Trojan Class
+
+Checking for Trojan_Class885.hma
+Checking for 885.hma
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #885
+SUNDAY, MARCH 25, 2007
+110 DOWNLOADS
+Trojan Class  |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Spheroid Dropship |
+Tonnage: |
+11,200 Tons |
+Designer: |
+Kit |
+Armory: |
+Custom Naval TRO |
+Trojan Class HMA (Heavy Metal Aero) File |
+Faction Availability |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+|
+Star League |
+Star League |
+|
+BATTLEROM IMAGE MARCH 3, 2750 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Trojan Class |
+Tech: |
+Inner Sphere / 2643 |
+Vessel Type: |
+Spheroid DropShip |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+11,200 tons |
+Length: |
+158 meters |
+Power Plant: |
+Standard |
+Safe Thrust: |
+3 |
+Maximum Thrust: |
+5 |
+Armor Type: |
+Standard |
+Armament:
+2 Barracuda
+12 Rand PPC
+12 Martell Large Laser
+24 Defiance B3M Medium Laser
+10 Defiance 'Mech Hunter Autocannon/20
+Overview:
+The large Mule Class DropShip is one of the most common civilian vessels. The Mule carries a generous amount of weapons and armor for a merchant vessel, boasting an arsenal that rivals those of some small military DropShips. The popular spheroid cargo transport was designed at the height of the Star League and has a cargo capacity of just under 8,500 tons.
+These same factors make the Mule a common pirate target.   Larger designs are rarely unprotected and typically only travel along well established and safe trade routs.   Smaller designs barely have enough cargo to make a job worthwhile.   Mule DropShips, however, are large enough to carry ample cargo yet small enough that they travel almost everywhere within the Inner Sphere, even if it may be risky.
+During the height of the Star League House Cameron decided that perhaps a new approach to fighting piracy would be effective.   The project was pushed through over the protests of the SLDF Admiralty, which feared that the 'new' Trojan DropShip was the first step in heavy budget cuts.
+Capabilities:
+The Trojan is not a new DropShip as such, but rather a military modification of the commercially available Mule DropShip.   Hull shape and design are almost completely unchanged, and both the engine and electronics are just slightly modified from what would be typically seen on a civilian Mule DropShip.
+Only several major differences are present on the Trojan.   First is that it mounts much thicker armor; a full 20 tons more.   This gives the warship the necessary protection to survive combat against pirate groups.   The armor is equiped with weapon ports that can be covered up, hiding the heavy weapons mounted by the Trojan until pirates are too close to get away.
+The cargo bay of the Trojan has been significantly reduced, with some space going to the fighter bays and the rest having been dedicated to the improved military grade fire control systems.   The fire control computers were a necessary addition to deal with the increased number of weapons and the addition of two Barracuda missile tubes in the nose.
+Amazingly, space was made for nearly 200 crew, including a full compliment of 112 marines.   This does not even include the prisoner block section of the ship.   The result is a design that is extreamly cramped for the crew, a problem that captains of the DropShip would commonly have to contend with.
+Deployment
+The Trojan DropShips first offically started being produced in 2643.   In reality there was no plant that produced the Trojan design, but rather created by after factory modifications of existing Mule DropShips.   Although this was a costly proceedure, it had the advantage of being much faster than producing a completely new hull design and enabled the Trojan DropShip's to quickly be deployed in significant numbers.
+Typically the Trojan design was sent on a voyage that would mimic a common trade rout in areas reporting problems with piracy.   Sometimes the Trojan would voyage alone, and other times as part of a larger civilian convoy (which was usually unaware of the true nature of the DropShip).
+Common tactics employed by captains of the Trojan Class depended on the number of enemies and if there were any other merchants close by.   One favorate tactic was to allow pirates to board the ship, only to have a "who's boarding who" exchange once the pirates had docked.   Alternately, the captain might opt to use his own small craft to send a boarding party to capture a pirate ship.   Another popular tactic was to allow a pirate ship to get close before opening the hidden weapon ports and launching the fighters in an attempt to overwhelm the enemy with surprise before too much fighting had happened.
+During the Amaris Coup the Trojan Class was one of the few combat craft that did not suffer from devistating losses, because of its specialized role more than from any combat prowess.   Unfortunately it was nearly completely whiped out in the following Succession Wars as militaries were forced to turn toward less advanced technology to project power during the bitter fighting.
+Today every remaining Trojan DropShip (a mere 6 in total) are controled by House Steiner.   There has been some talk of raising funds to update to more modern technology, or of reviving the design entirely.   A spin off idea that has also been suggested is a completely new version of the Trojan which would pose as a merchant in the territory of other nations, but equip it with a large sensor package to moniter enemy troop movements.
+Class/Model/Name: |
+Trojan Class |
+Mass: |
+11,200 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+Standard |
+2,184.00 |
+Structural Integrity: |
+10 |
+224.00 |
+Safe Thrust: |
+3 |
+|
+Maximum Thrust: |
+5 |
+|
+Heat Sinks: |
+254 Single |
+133.00 |
+Fuel & Fuel Pumps: |
+|
+422.00 |
+Bridge & Controls: |
+|
+84.00 |
+Food & Water: |
+(100 days supply) |
+129.50 |
+Armor Factor: |
+616 Standard |
+36.00 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Fore: |
+|
+160 |
+|
+|
+|
+|
+|
+Left / Right Sides: |
+160 / 160 |
+|
+|
+|
+|
+|
+Aft: |
+|
+136 |
+|
+|
+|
+|
+Equipment & Options: |
+|
+|
+|
+|
+|
+|
+|
+Cargo: |
+|
+|
+Bay 1: |
+Fighters (12) with 6 doors |
+1,800.00 |
+|
+Small Craft (4) with 2 doors |
+800.00 |
+Bay 2: |
+Cargo (1) with 1 door |
+2,519.50 |
+|
+|
+|
+Life Boats: |
+15 (7 tons each) |
+105 |
+Escape Pods: |
+20 (7 tons each) |
+140 |
+Crew and Passengers: |
+|
+|
+5 Officers (4 minimum) |
+|
+0.00 |
+10 Crew (1 minimum) |
+|
+0.00 |
+13 Gunners (12 minimum) |
+|
+0.00 |
+112 Marines |
+|
+0.00 |
+75 Prisoner Block |
+|
+0.00 |
+44 Bay Personnel |
+|
+0.00 |
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+2 Barracuda(20 msls) |
+Nose |
+4 |
+4 |
+4 |
+4 |
+20 |
+780.00 |
+2 PPC |
+Nose |
+2(20) |
+2(20) |
+-- |
+-- |
+20 |
+14.00 |
+2 Large Laser |
+Nose |
+2(16) |
+2(16) |
+-- |
+-- |
+16 |
+10.00 |
+4 Medium Laser |
+Nose |
+2(20) |
+-- |
+-- |
+-- |
+12 |
+4.00 |
+2 PPC |
+FL/R |
+2(20) |
+2(20) |
+-- |
+-- |
+40 |
+28.00 |
+2 Large Laser |
+FL/R |
+2(16) |
+2(16) |
+-- |
+-- |
+32 |
+20.00 |
+4 Medium Laser |
+FL/R |
+2(20) |
+-- |
+-- |
+-- |
+24 |
+8.00 |
+2 Autocannon/20(20 rounds) |
+FL/R |
+4(40) |
+-- |
+-- |
+-- |
+28 |
+64.00 |
+2 PPC |
+AL/R |
+2(20) |
+2(20) |
+-- |
+-- |
+40 |
+28.00 |
+2 Large Laser |
+AL/R |
+2(16) |
+2(16) |
+-- |
+-- |
+32 |
+20.00 |
+4 Medium Laser |
+AL/R |
+2(20) |
+-- |
+-- |
+-- |
+24 |
+8.00 |
+2 Autocannon/20(20 rounds) |
+AL/R |
+4(40) |
+-- |
+-- |
+-- |
+28 |
+64.00 |
+2 PPC |
+Aft |
+2(20) |
+2(20) |
+-- |
+-- |
+20 |
+14.00 |
+2 Large Laser |
+Aft |
+2(16) |
+2(16) |
+-- |
+-- |
+16 |
+10.00 |
+4 Medium Laser |
+Aft |
+2(20) |
+-- |
+-- |
+-- |
+12 |
+4.00 |
+2 Autocannon/20(20 rounds) |
+Aft |
+4(40) |
+-- |
+-- |
+-- |
+14 |
+32.00 |
+1 Lot Spare Parts (4.00%) |
+|
+|
+|
+|
+|
+|
+448.00 |
+TOTALS: |
+|
+|
+|
+|
+|
+378 |
+11,138.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+62.00 |
+Calculated Factors: |
+Total Cost: |
+422,942,464 C-Bills |
+Battle Value: |
+6,495 |
+Cost per BV: |
+65,118.16 |
+Weapon Value: |
+8,118 (Ratio = 1.25) |
+Damage Factors:     |
+SRDmg = 357; MRDmg = 132; LRDmg = 25; ERDmg = 15 |
+Maintenance Point Value:     |
+MPV = 57,897 (25,901 Structure, 23,870 Life Support, 8,126 Weapons) |
+Support Points: |
+SP = 32,749 (57% of MPV) |
+BattleForce2: |
+MP: 3N,    Armor/Structure: 11 / 10 |
+|
+Damage PB/M/L: 19/7/-,    Overheat: 0 |
+|
+Class: DL,    Point Value: 65 |
+|
+Specials: sph |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Bri |
+0 |
+3/26/2007 |
+|
+Nice design, with a good concept. This would be incredibly useful as it's name suggests, to infiltrate aerospace fighters and troops onto a planet before beginning the main attack, then when the attack begins, launch everything, and take the ground facilities using air bombardments and special forces while they are still focused on the threat from above. |
+|

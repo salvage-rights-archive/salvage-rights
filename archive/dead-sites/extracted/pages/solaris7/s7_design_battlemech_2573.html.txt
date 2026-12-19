@@ -1,0 +1,187 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2573
+WAYBACK CAPTURE: 20071013230049
+FILE: pages/solaris7/s7_design_battlemech_2573.html
+TITLE: Blade SWT-5H
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2573
+MONDAY, APRIL 12, 2004
+UPDATE: 1/4/2005
+226 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2573]
+|
+Blade SWT-5H |
+Level: |
+Custom Level 2 / 3058 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+30 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MAY 9, 3056 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 240 |
+6T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+8 [9] MP |
+Run: |
+12 [14] MP |
+Jump: |
+8 MP |
+Standard Heat Sinks: |
+10  |
+0T |
+|
+9 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+1.5 |
+5 |
+Head |
+3 |
+8 |
+Center Torso |
+10 |
+10/4 |
+L/R Torso |
+7 |
+8/3 |
+L/R Arm |
+5 |
+9 |
+L/R Leg |
+7 |
+9 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+2 |
+Small Laser |
+RA |
+2 |
+1 |
+1 |
+Hatchet |
+LA |
+2 |
+2 |
+1 |
+Medium Laser |
+H |
+1 |
+1 |
+2 |
+Medium Laser |
+CT |
+2 |
+2 |
+1 |
+Beagle Active Probe |
+LT |
+2 |
+1.5 |
+1 |
+Heat Sink |
+RT |
+1 |
+1 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+2 |
+Jump Jets |
+RL |
+2 |
+1 |
+2 |
+Jump Jets |
+LL |
+2 |
+1 |
+3 |
+Triple-Strength Myomer |
+RT |
+3 |
+0 |
+3 |
+Triple-Strength Myomer |
+LT |
+3 |
+0 |
+|
+Totals |
+|
+38 |
+11.5 |
+|
+Overview: |
+Origionally conflicting reports to the capabilities of the LNC-3R Lancer blinded us to the astonishing discovery of a joint Marik/Liao venture, into mecha design. Unfortunately, this venture was short lived, creating a schism within the engineering staff of what exactly the final capabilities of the 'Mech should be. The Marik wanted long range striking power, while the Liao side was looking for the most solid short-range hit available. This had lead to the confusing reports, and the split of the design team to produce this 'Mech, which, outwardly, looks the same as the Lancer, but performs very differently. |
+Capabilities: |
+Knowm as the SWT-5H Blade, this "Variant" of the Lancer design sports an almost complete rebuild of the basic chasis. Using a larger Cappellan built engine supporting only single heat sinks, along with the addition of Jump Jets, this 'Mech has proven that the effective use of TSM in a light 'Mech is possible. Our simulations show the very possiblility of this design being able to shear the head off of nearly any 'Mech currently in use. Weather this happens in practical use, will be seen. An interesting coincidence, is that, both the Lancer, and the Blade have the same top speed, but achieve it in a completely different manner. |
+Configuration / Variants: |
+While the Lancer is technically a completely different design, it is probably safe to note, that with these two mecha, sharing in eachother's beginning design stages, many of the basic parts should be interchangable with little modification. |
+Battle History: |
+[Pending] |
+Deployment: |
+Currently, SWT-5H Blades are being produced in Cappellan factories, and shipped directly to the Clan front within Draconis space. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+4/13/2004 |
+|
+This one is pretty nice too with an efficient use of TSM to increase the speed. However, I miss the long range firepower and I do not think that you will be able to get close enough to use efficiently your weapons without being noticed. |
+|

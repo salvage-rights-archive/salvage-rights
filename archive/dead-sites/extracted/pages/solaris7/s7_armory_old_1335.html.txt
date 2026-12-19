@@ -1,0 +1,526 @@
+SOURCE: http://solaris7.com:80/armory/armoryinfo.asp?ID=1335
+WAYBACK CAPTURE: 20010527070723
+FILE: pages/solaris7/s7_armory_old_1335.html
+TITLE: Improbable designs
+
+|
+|
+|
+|
+Improbable designs |
+President:
+Thunder
+Location:
+Unknown
+Opened:
+9/17/2000
+|
+|
+Welcome To Improbable Designs. For those of you who know a little bit of our history You should be informed that we are no longer mostly a consultant company. After many years of rebuilding we are once again up to our full production capabilities. Our main production line, The Bolo Division, is of course producing Bolo's and a few other designs. Secondary factories in the Bolo Division are also producing the many other designs that are have so much use in this battlefield we call the Universe. Our Mech production plants are still coming online, but a few designs are running. Weapons Research is busier then ever these days, long years of research are finally paying off. Our advanced Naval project is begining to tool up for preliminary construction of our dry docks. You can see the design specks for several of our concept ships in their offices. Fighter Production is still fairly shaky, but we think it will get off the ground soon. Archives is also rather busy bringing some of our older designs out of storage. If you see any you like I am sure we could find a way to get a production line going for you if you make it worth our while.
+|
+|
+BattleMechs - NEW |
+BattleMech Name |
+Tons |
+Files |
+Review? |
+|
+T.D.F.T. FTASB |
+20T |
+bmi |
+4 |
+Plasma Ball RKS-76d |
+25T |
+|
+|
+omni Jenner prime |
+35T |
+bmi |
+4.67 |
+Omni Jenner G-M |
+35T |
+|
+|
+Puck SAP-1 |
+40T |
+|
+|
+Valor Omni |
+50T |
+bmi |
+|
+Confusion SAP-2 |
+50T |
+|
+|
+Hit Man ouch 75 |
+50T |
+bmi |
+|
+Urban Master UWT2 |
+50T |
+bmi |
+3.33 |
+Close Assualt LAM CSP-1 |
+55T |
+dbm |
+|
+IS Black Hawk Copy BH-7 |
+55T |
+|
+|
+Dragon Fire LAM Omega |
+55T |
+dbm |
+3 |
+Mech of the Line MotL-1 |
+60T |
+dbm |
+4 |
+Catapult Stealth |
+65T |
+|
+|
+Laughing Devil Omni |
+75T |
+bmi |
+|
+Annialator Variant unknown |
+100T |
+|
+4.5 |
+War Walker 2 Beta |
+100T |
+bmi |
+4 |
+War Walker Alpha 4 |
+100T |
+bmi |
+4 |
+War Walker 3 Alpha |
+100T |
+|
+4 |
+|
+Fighters |
+Fighter Name |
+Version |
+Tons |
+Review? |
+|
+Blue Jay |
+CASF-1 |
+25T |
+4 |
+Blue Jay II |
+CASF-2 |
+25T |
+|
+Night Hawk |
+CTF-1 |
+50T |
+4 |
+Trident |
+SSF-2 |
+50T |
+4 |
+Jackalope |
+P-227 |
+50T |
+5 |
+Night Hawk II |
+CTF-2 |
+50T |
+|
+Hell Spawn |
+Omni |
+50T |
+|
+Boxer |
+ADF-2 |
+100T |
+3 |
+Yaeger Ship Killer |
+TBWB-1 |
+100T |
+4.5 |
+Sledge Hammer |
+HAF-783 |
+100T |
+5 |
+|
+Vehicles |
+Vehicle Name |
+Version |
+Tons |
+Review? |
+|
+Gnat |
+AntiVTOL2 |
+5T |
+4.25 |
+Urban Defence Unit |
+UDU-RL |
+10T |
+|
+Search and Rescue/Special Ops. |
+SAR/SO |
+10T |
+3 |
+Urban Defence Unit |
+UDU-ML |
+10T |
+3 |
+Star Striker |
+HEV-1 |
+10T |
+|
+Shrew |
+V1.0 |
+15T |
+4 |
+Hammer Head |
+ORC-02 |
+15T |
+5 |
+Orca |
+IDO-1 |
+15T |
+|
+Redneck AA platform |
+RR |
+20T |
+3.5 |
+Raptor Eater |
+Alpha 1 |
+25T |
+5 |
+Swordfish |
+TDH-03 |
+25T |
+|
+Stymphalian |
+S-5x Omni |
+30T |
+|
+Panzer Wagon Prime |
+omni |
+30T |
+|
+Stymphalian |
+S-2x |
+30T |
+|
+Stymphalian |
+S-1x |
+30T |
+|
+Mighty Mouse |
+MM-3.7/R |
+30T |
+4 |
+Plink |
+DCV-1 |
+30T |
+3.33 |
+Felix Light excort Vehicle |
+CAT-9 |
+30T |
+4 |
+Stymphalian |
+S-3x |
+30T |
+|
+Stymphalian |
+S-4x |
+30T |
+5 |
+Skylift Mrk II |
+SkLft-8 |
+30T |
+|
+Sky Lift |
+SkLft-7 |
+30T |
+|
+Paris Class Seige Unit |
+PSU-97 |
+45T |
+4 |
+Ender Prime |
+omni |
+45T |
+3 |
+Thor's Hammer |
+Prototype |
+50T |
+|
+Bolo N |
+omni |
+50T |
+|
+Bolo O |
+Omni |
+50T |
+|
+Bolo P |
+Omni |
+50T |
+|
+Bolo Q |
+Omni |
+50T |
+|
+Bolo Prime |
+omni |
+50T |
+4 |
+Bolo A |
+omni |
+50T |
+4 |
+Bolo C |
+omni |
+50T |
+4 |
+Bolo D |
+omni |
+50T |
+|
+Bolo E |
+omni |
+50T |
+|
+Bolo F |
+Omni |
+50T |
+5 |
+Bolo G |
+omni |
+50T |
+|
+retribution |
+RVX-39 |
+50T |
+4 |
+AquaMaster |
+prototype |
+50T |
+4 |
+Bolo H |
+Omni |
+50T |
+|
+Bolo I |
+omni |
+50T |
+5 |
+Bolo J |
+omni |
+50T |
+|
+Bolo K |
+omni |
+50T |
+|
+Bezerker Prime |
+Omni |
+50T |
+|
+Bolo L |
+Omni |
+50T |
+|
+Bolo M |
+Omni |
+50T |
+|
+Otter Prime |
+Omni |
+50T |
+|
+Shai'tan Wheeled Tank |
+Omni |
+50T |
+5 |
+Pi-Hsi Prime |
+Omni |
+50T |
+|
+Baal |
+MBLT-27b |
+50T |
+4 |
+Bolo B |
+omni |
+50T |
+4 |
+Slammer |
+FAHT |
+50T |
+|
+Hammer |
+FAHT |
+50T |
+|
+Space Invader Prime |
+Omni |
+60T |
+4 |
+Raju |
+Tndrr-9 |
+75T |
+3.5 |
+Demolisher |
+III |
+100T |
+5 |
+Garfield |
+CAT |
+100T |
+3.67 |
+|
+Spaceships |
+Ship Name |
+Version |
+Tech |
+|
+Porcupine |
+PQ-7 |
+Standard |
+Ballista |
+Missle Frigrate |
+Standard |
+Pocket Dreadnaught |
+AT2 |
+Standard |
+DefenseSat |
+Mark 5 |
+Standard |
+Beholder Class Picket Destroyer |
+AT2 |
+Standard |
+Shiven Strike Corvette |
+Production Run Alpha |
+Standard |
+|
+Weapons |
+Weapon Name |
+Usage |
+Review? |
+|
+RAC Optional Rules |
+BattleMech |
+5 |
+Anti Missle Chaff |
+BattleMech |
+4 |
+Infinite Repeater |
+BattleMech |
+5 |
+GyroJet AutoCannon Ammo |
+BattleMech |
+3.5 |
+MASER |
+BattleMech |
+3 |
+Medium Gauss Rifle |
+BattleMech |
+4 |
+Steel Rain Artillery Ammo Type |
+BattleMech |
+4.33 |
+"Buckshot" Submuntioned Artillery Ammo |
+BattleMech |
+5 |
+iFerro Fibrous Armor |
+BattleMech |
+4.67 |
+"apocalypse" Naval Gauss Cannon |
+Naval |
+5 |
+Dolittle Anti-Ship Torpedo |
+Naval |
+4.67 |
+Argus Class Battle Armor |
+Personal |
+|
+|
+Warrior Reviews |
+Post Review |
+|
+User A.T. (3)
+5/21/2001 10:54:11 AM |
+Rating 4
+|
+|
+OUTSTANDING
+However, I had to knock off a point for the fluff
+inconsistencies.
+I am, and shall remain,
+User A.T. (3)
+President and CEO
+Bucket of Blood Industries/
+Wing Fu Technologies
+|
+|
+|
+Doctor Love
+3/6/2001 6:45:03 PM |
+Rating 5
+|
+|
+Well, I find your WarShips to be munchy(THAT IS MY PERSONAL
+OPINION), But having seen this Armory before, and now
+after, you've got some good designs. And I feel like
+tossing out some 5's...so here go you. Enjoy! |
+|
+|
+White Raven
+1/21/2001 9:18:40 PM |
+Rating 4
+|
+|
+A good armoy with good designs in it. Klinshai Enterprises
+is honored to have met this truly worthy foe of the
+marketplace. Our design teams have worked together on some
+projects with outstanding success and competition with this
+firm has kept Klinshai Enterprises sharp. |
+|
+|
+Doc
+12/1/2000 11:36:24 AM |
+|
+|
+This is just a suggestion on your Armory. Stick to only a
+few things. i.e. exclusively 'mechs, 'mechs and vehicles,
+or maybe some fighters, 'mechs, and vehicles. I just find
+Armories not be as realistic when they build everything
+('mechs, vehicles, fighters, and starships). |
+|
+|
+Thunder
+11/13/2000 12:23:37 PM |
+|
+|
+I never said anything about weapons. We just lease the clan
+some facilities for them to use and we let them use our
+people for their labor force. In exchange we get some
+technical help on some projects. and we get first hand
+looks at their new designs on the testing range. |
+|
+|
+Doc
+11/11/2000 9:09:14 PM |
+Rating 3
+|
+|
+I know some of the Clans are creating closer ties to the
+Inner Sphere....but contracting out their weapons? Wolves
+(in exile) hadn't even let Kell Hounds full access to their
+equipment last I knew. Still, lots of designs. |
+|
+|
+|
+Overall Rating
+4   |

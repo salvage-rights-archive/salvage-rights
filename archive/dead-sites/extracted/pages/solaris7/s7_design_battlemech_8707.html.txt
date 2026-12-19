@@ -1,0 +1,170 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8707
+WAYBACK CAPTURE: 20071011152034
+FILE: pages/solaris7/s7_design_battlemech_8707.html
+TITLE: Tattletale TT-6L
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8707
+TUESDAY, JULY 24, 2007
+42 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8707]
+|
+Tattletale TT-6L |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE DECEMBER 27, 3050 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+TT-6L Tattletale
+Chassis: Hollis Mark VI - Alpha (Endo Steel)
+Power Plant: Pitban 245 XL
+Cruising Speed: 75.25
+Maximum Speed: 118.25
+Jump Jets: Lexington Lifters
+Jump Capacity: 210 meters
+Armor: Riese-350
+Armament:
+3 Magna II Medium Lasers
+2 Martell Small Lasers
+1 Martell Small Pulse Laser
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Johnston Wide Band with Guardian ECM Suite
+Targeting and Tracking System: Sturmfeur Highlight with BlindFire Radar with TAG, Beagle Active Probe
+Overview:
+The Tattletale is the brainchild of Dr. User J.W., CEO
+and cheif engineer at TEAM. He wanted to create a light class
+BattleMech that could perform any and all duties required within the
+parameters of recon and scouting. This was to be the ideal Mech for
+any command lance, especially at Battalion level and above. This was
+to free up the other spots in the lance for other purposes - combat
+in particular. In the Tattletale, TEAM packed in every available
+technological edge available including active probes, ecm, target
+acquisition, endosteel, and an XL engine.
+Capabilities:
+Primarily designed to function as a recon and spotting unit, the
+Tattletale can provide other services along the same vein. It is
+fairly well armed and armored although it does not sport anything
+with a knockout punch, size withstanding. Dr. Wallace-Stone tried to
+balance all the necessary aspects of a successful recon mech. He
+tried to give the TT-6L a good blend of speed, protection and
+firepower while still providing all the electronic equipment needed
+to fulfill the job.
+First and foremost, the Tattletale has excellent speed and
+manueverability. A cruising speed of 75 kph allows it to pace most
+light mechs while the running speed of nearly 120 kph gives anything
+but a Locust/Spider class Mech the slip. If that is not fast enough,
+the Tattletale can boost its speed to almost 150 kph with the MASC
+installed for short periods of time. Jump jets further increase the
+Mechs mobility allowing jumps of up to 210 meters or 8 stories with a
+single reaction mass charge.
+The name of the Mech is derived from all of its electronic gear.
+Like the Capellan Raven, the Tattletale is packed to the rim with
+gear to assist it in the duties a recon mech must perform. A fully
+capable Beagle sensor and probe system is installed to allow the
+Tattletale to detect hidden or even shutdown BattleMechs. The
+excellent Guardian ECM suite protects not only the Tattletale but the
+nearby lance as well. This reduces or eliminates the effectiveness of
+enemy electronics such as Artemis or Narc beacon systems. The TT-6L
+also has a TAG system to call in distant artillery fire with an great
+deal more accuracy. Combined, these three items make the Tattletale
+exactly what its name suggests - someone you cannot keep anything
+from.
+Armor coverage is above average but combat is not the primary
+purpose of the Tattletale. It is provided with a trio of medium
+lasers as its primary combat weapons. Small lasers are installed in
+the arms plus a small pulse laser in the head for anti infantry duty.
+Double heat sinks are included to help dissapate the multiple lasers
+heat along with the above average heat generated from full
+utilization of the jump jets.
+Deployment:
+The demand for the Tattletale currently is beyond the capability
+of TEAM to keep up. Light Mech losses have been great during the Clan
+conflict. The simple fact is the Tattletale was not designed to be a
+front line Mech. Its cost is prohibitive since it is from two to
+three times more than many of the other light Mechs. It is even more
+costly than the famed Raven it attempts to emulate.[HARD
+RETURN]Nevertheless, need apparently outweighs logic in this case.
+Sales of the Tattletale are broad and are finding their way to nearly
+any unit that has fought the clans.
+Battle History:
+Tattletales have been spotted in few battles so far. The
+specialist nature and cost means pilots and commanders alike are
+keeping an eye on where they use them. Many are used as advance
+scouts and screens for Command Headquarter lances, as it was
+originally designed to do. Necessity has caused real life to step in
+though.
+Lieutenant Forstead, a member of a Lyran HQ lance prevented the
+unit from stumbling into a trap laid for them. Using its electronics
+to locate the shutdown mechs, the Lieutenant proceded to TAG them.
+After a few initial barages and eliminating one of the heavy Mechs,
+he was able to leap up a nearby cliff and elude his pursuers with
+nary a scratch.
+Known Variants:
+None at this time in the field.
+TT-6L Tattletale
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: - EndoSteel 2
+Engine: 245 XL 6
+Walking MP: 7[14]
+Running MP: 11
+Jumping MP: 7
+Heat Sinks: 10(20) - Double 0
+Gyro: 3
+Cockpit: 3
+Armor Factor: 104 6.5
+Internal Armor
+Structure Value
+Head 3 8
+Center Torso 11 15
+Center Torso(rear) 5
+R/L Torso 8 12
+R/L Torso(rear) 3
+R/L Arm 6 8
+R/L Leg 8 15
+Weapons and Ammo Location Critical Tonnage
+Small Laser LA 1 0.5
+Guardian ECM Suite LT 2 1.5
+Medium Laser LT 1 1
+TAG LT 1 1
+Jump Jet LT 2 0.5
+MASC LT 2 2
+Jump Jet LL 1 0.5
+Jump Jet RL 1 0.5
+Beagle Active Probe RT 2 1.5
+Medium Laser RT 1 1
+Jump Jet RT 2 0.5
+Small Laser RA 1 0.5
+Medium Laser CT 1 1
+Jump Jet CT 1 0.5
+Small Pulse Laser H 1 1
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+7/25/2007 |
+|
+More costly but with more firepower, armor, endurance and mobility. I think I would prefer it over the Raven (the only thing it does not have is a Narc Beacon but I do not use them so I would not miss it).
+I would have exchanged the twin Small Lasers for another Small Pulse Laser to deal with minor threats.
+Nice job. |
+|

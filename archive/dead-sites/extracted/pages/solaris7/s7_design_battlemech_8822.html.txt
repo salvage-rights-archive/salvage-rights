@@ -1,0 +1,264 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8822
+WAYBACK CAPTURE: 20071011132045
+FILE: pages/solaris7/s7_design_battlemech_8822.html
+TITLE: Mountaineer MNT-7R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8822
+THURSDAY, AUGUST 16, 2007
+40 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8822]
+|
+Mountaineer MNT-7R |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+70 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER 22, 3050 |
+** FOR ISF USE ONLY ** |
+|
+|
+MNT-7R Mountaineer
+Chassis: Technicron Type G
+Power Plant: VOX 280
+Cruising Speed: 43
+Maximum Speed: 64.5
+Jump Jets: Lexington Lifters
+Jump Capacity: 120 meters
+Armor: Durallex Super Medium Ferro-Fibrous with CASE
+Armament:
+2 Diplan M3 Medium Lasers
+2 Sutel Precision Line Medium Pulse Lasers
+1 Sutel Precision Line Large Pulse Laser
+3 Delta Dagger LRM 5s
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Field Ranger Sightseer
+Targeting and Tracking System: TharHes Ares-7i
+Overview:
+The Mountaineer is a familiar design to anyone who knows anything
+about BattleMechs. Its name may not be familiar, yet, but its
+appearance will definitely bring images to the mind. This recent
+design is a reinvention of the Grasshopper close attack Battlemech
+first built during the end of the Star League in the late 2700's. At
+the time, it was built with the building materials available commonly
+everywhere in the Inner Sphere. This allowed the Grasshopper to be
+manufactured throughout the era of technical decline. It was decided
+with the recent surge in recovered Star League era technology that it
+could be reworked with new tech. Similar in appearance and
+performance, the new Mountaineer is one tough man when in the
+mountains.
+Capabilities:
+Built for close range battle, the Mountaineer needs to rely on
+surprise and mobility to defeat its foes. As the name implies, the
+Mountaineer was designed specifically for fighting in rough terrain
+such as mountains where its mobility and close range weaponry would
+serve it well. This could also translate to similar areas like heavy
+forest but the long range missile launchers lose some of their
+effectiveness.
+Survivability on the battlefield is drastically impacted once
+armor is breached and this is doubly so when a Battlemech is equipped
+with an extra light engine design. In order to make the Mountaineer
+as tough as the Grasshopper, it also uses the rugged but heavy 280
+VOX commonly seen for centuries in the Grasshopper and among other
+designs like the WarHammer and Archer. This maintains a speed profile
+to similarly heavy classed Battlemechs without the worry of an engine
+breach created by side torso penetration.
+Mobility is provided by the stellar Lexington Lifters installed
+throughout the Mountaineer. Unlike the Grasshopper, the jump jet
+system is equally distributed around the mechs' sides and legs
+instead of being focused in just the legs. This was brought about by
+the new armor protection used on the Mountaineer.
+Armor coverage was actually reduced by one ton in order to place
+the Cellular Ammunition Storage Equipment in both of the side torsos.
+The installation of CASE further increases the survivability of the
+Mountaineer protecting it should the ammunition bays be struck during
+combat. Engineers decided that upgrading the Durallex Heavy Standard
+to Durallex Super Medium Ferro Fibrous would compensate for the loss
+of one ton of armor. Protection actually increased marginally but the
+greater mass displacement of the ferrofibrous caused a few minor
+issues. There was no longer enough room in the legs for installation
+of dual jump jets and the head armor coverage was slightly impacted.
+Other than those two issues, armor factors are identical to the old
+Grasshopper with the legs now having maximum coverage. This allows
+the Mountaineer to perform a jumping attack referred to when done by
+a MNT-7R as a "Mountain Man Mash" with the strengthened legs
+surviving.
+Offensively, the Mountaineer performs very favorably when faced
+with situations the Grasshopper handled during battle. Since the
+MNT-7R uses double efficiency heatsinks, known to many as "freezers",
+the tonnage allocated to heat sinks has been reduced by 75% to only
+three tons. The remaining tonnage was allocated to upgrading or
+adding weapon systems. Four tons were used to mount twin Delta Dagger
+LRM-5 systems, one to each arm, as well as replacing the now rare
+Conan/S in the head with a Delta Dagger. These three LRM-5 systems
+provide the long range firepower for the Mountaineer. The arm mounts
+give a wide field of fire, reduce the likelyhood of having the LRM
+systems wiped out by one hit plus the three LRM's give a slightly
+higher damage profile than the Grasshopper even if not as
+concentrated.
+Upgrading the long range missile capability was required because
+the torso mounted lasers were all upgraded to the newer pulse
+technology. The center torso large pulse and side torso medium pulse
+lasers are more powerful and significantly more accurate than the
+lasers they replaced. The drawback is the higher heat output and a
+range that is fully one third shorter than the equivalent standard
+versions. It is believed that the Mountaineer mission profile
+justifies the weapon choices decided on during construction. Using
+terrain for cover and its mobility, along with long range support if
+available, the Mountaineer can close upon its opponents. Once up
+close, the jump jets will allow it to continually threaten to flank
+while the accurate laser fire even when jumping begins to take its
+toll.
+The ability to keep up a high rate of fire is one tradition the
+Mountaineer will carry forth into the future since it can fire its
+full laser complement while traveling at maximum speed. It can also
+continue assaults, indirect or not, from its LRM launchers for quite
+a while thanks to its 48 rounds of ammunition. Since the MNT-7R was
+designed to carry ammunition in two separate ammo bays, it can also
+carry different ammunition types such as Narc beacon tracking
+missiles if lancemates are so equipped. A solid Battlemech that is a
+very big threat in environments for which it was created to fight
+within, the Mountaineer will hopefully prove itself everybit as tough
+to defeat on the battlefield as the mech it was designed to replace.
+Deployment:
+Deplyment and purchase of the Mountaineer is an easy choice for
+many because it has a similar profile to the Grasshopper. Its
+mobility and strong laser based weaponry make it ideal for close
+assault and guerrilla fighting while its heavy armor and endurance
+allow it to compete on the front lines.
+Its cost is nearly a million more than a Grasshopper but it is
+believed the CASE and heavier armor protection make it a better
+survivor on the battlefield. It also has greater long range and short
+range firepower while retaining the great heat dissapation qualities
+of its predessessor. The tradeoff of more money seems well in favor
+of purchasing the new Mountaineer.
+Some attack lances have been formed with the Lancer and
+Mountaineer working in strike lances. The high manueverability of the
+Lancer plus its long range firepower work well in covering the
+Mountaineer while it is closing range. Once in the "middle of it",
+the Lancers continue to provide support while the Mountaineers create
+chaos.
+Battle History:
+The Mountaineer is used for many purposes on the battlefield but
+almost all recognize its mobility and "chaos-causing" abilities. It
+can be quite a thorn in the sides of enemy commanders especially when
+it goes to ground in a guerrilla war situation. It was just such an
+occasion that gave Flynn Derringer the notoriety he has today.[HARD
+RETURN]Flynn Derringer was garrisoning, along with his unit, a world
+when the Jade Falcons came knocking at the door. The unit was
+overwhelmed and forced to retreat after a particularly vicious fight
+trying to prevent the Falcons from reaching the nearby factory
+complex. While Flynn and his unit were on a flanking manuever, his
+unit began wholesale retreat and his lance was cutoff from any
+retreat at all. Doing what they felt was their only option, they went
+into the nearby mountains and started a guerilla campaign.[HARD
+RETURN]Flynn, along with his lance, was quite successful. The
+Pathfinder in the group was equipped with Narc Beacon Pods and would
+usually rush in and "pod" an opponent then escape while the
+lancemates would peg the target before closing. This worked well
+especially since his lance had recently set two supply caches in the
+mountains preparing for a battalion war game session scheduled to
+take place just a week later.
+The Jade Falcons attempted to hunt them several times but the
+height advantage and mobility of "Team Derringer" allowed them to
+harrass and then elude the Falcons several times. Eventually, out of
+supplies and getting hungry, the desperate guerilla fighters decided
+to make a final attempt to break through the Jade Falcon line to meet
+up with some of the last dropships preparing to escape when a full
+RCT of reinforcements arrived. Derringer and his force proceeded to
+provide landing information and acted as forward scouts for the
+relief force in a flanking attack forcing the Falcons to abandon the
+planet.
+Captain Flynn Derringer now leads Derringers Daredevils, a highly
+mobile company very capable in both guerilla warfare and field
+repair. Look them up if you ever need to get something done that
+seems "a wee bit crazy".
+Known Variants:
+Unlike the Grasshopper, there are a few variants of the
+Mountaineer. The laser weaponry is left intact in each version
+because they are the heart of the Mountaineer. The variants mostly
+modify the missile launchers in some way while the most radical
+actually replaces the standard engine with a 350 Extra Light
+Magna.
+The MNT-7L keeps the two arm mounted LRM-5 but replaces the head
+launcher with a SRM-4 pack. The left torso ammunition area houses the
+short range launchers ammunition. This gives additional close range
+fire support useful for exploiting breached armor in opponents.[HARD
+RETURN]The MNT-7S does the reverse of the 7S version. Keeping the
+head mounted LRM, it replaces both arm launchers with SRM-4 packs.
+This increases the close range firepower but creates extra heat and
+severely limits the long range firepower of the Battlemech.[HARD
+RETURN]The MNT-8X replaces the standard fusion 280 VOX with the more
+powerful 350 Magna Extra Light. Increasing the maximum speed to
+nearly 90 kph, this version of the Mountaineer is quicker and more
+manueverable. The vulnerability of an extralight is very apparent
+when you look at the type of brawling the Mountaineer was designed to
+perform. This version is more often used in lances where speed is
+more prevalent then the need for mobility. In addition to the dangers
+of an XL engine, this version does cost nearly ten million more than
+the factory standard MNT-7R.
+MNT-7R Mountaineer
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: 7
+Engine: 280 16
+Walking MP: 4
+Running MP: 6
+Jumping MP: 4
+Heat Sinks: 13(26) - Double 3
+Gyro: 3
+Cockpit: 3
+Armor Factor: 215 - Ferro-Fibrous 12
+Internal Armor
+Structure Value
+Head 3 8
+Center Torso 22 30
+Center Torso(rear) 13
+R/L Torso 15 20
+R/L Torso(rear) 10
+R/L Arm 11 22
+R/L Leg 15 30
+Weapons and Ammo Location Critical Tonnage
+LRM 5 LA 1 2
+Medium Laser LA 1 1
+LRM 5 Ammo - Narc LT 1 1
+Medium Pulse Laser LT 1 2
+CASE LT 1 0.5
+Jump Jet LT 1 1
+Jump Jet LL 1 1
+Jump Jet RL 1 1
+LRM 5 Ammo RT 1 1
+Medium Pulse Laser RT 1 2
+CASE RT 1 0.5
+Jump Jet RT 1 1
+LRM 5 RA 1 2
+Medium Laser RA 1 1
+Large Pulse Laser CT 2 7
+LRM 5 H 1 2
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/3/2007 |
+|
+I like the concept and the not so costly upgrade of the Grasshopper you came with.
+I would just try to drop the LRM-5 to increase its close range punch with 2 Streak SRM-2, a TAG or C3 Slave and some more heat sinks.
+Nice job. |
+|

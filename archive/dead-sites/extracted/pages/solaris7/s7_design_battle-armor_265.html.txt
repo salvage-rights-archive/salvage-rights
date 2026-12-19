@@ -1,0 +1,237 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=265
+WAYBACK CAPTURE: 20071013122014
+FILE: pages/solaris7/s7_design_battle-armor_265.html
+TITLE: Tengu MWDA
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #265
+SUNDAY, MARCH 11, 2007
+UPDATE: 3/11/2007
+134 DOWNLOADS
+Tengu MWDA |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Light Humanoid |
+Designer: |
+truegrit |
+Armory: |
+ViMH Designs |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+BATTLEROM IMAGE MAY 9, 3100 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+With strife once again becoming a constant in the Inner Sphere, the DCMS has set its sights on rebuilding its armed forces to prepare for war. Along with the new 'Mechs that have rolled off the assembly lines, the Combine has also looked at ways to revamp their decades-old battle armor. Along with the Federated Suns, the Combine has traditionally been an innovator in the realm of armored infantry. From the hulking Kanazuchi to the flexible Void, the DCMS have always had a technological edge. Knowing about this heritage has pushed modern-day Combine engineers to explore unconventional paths.
+One advantage they had was the presence of the Nova Cats in Kuritan space. Although the relationship between the House and former Clan have cooled, the Combine still retained quite a bit of information on Clan technology and production processes. These advanced stores of data allowed the engineers to pursue one of the less common avenues available for battle armor, VTOL-equipped suits. Of course, these days the DCMS fields many of the old Sylph suits, but the design team wanted to create agile and fast infantry armor that was more useful in combat that just as a scout. The result was the Tengu.
+Starting with the basic Sylph frame and systems, the engineers managed to eke out quite a bit of firepower while still retaining a high defensive capability. Only slightly slower than the Sylph, the Tengu mounts the same amount of armor and adds stealth technology to the mix. Instead of hard-wiring a weapon, the modular mount nestled between the flight equipment allows the suit to carry an array of weapons depending on the situation, even a powerful recoilless rifle. Although the cost of the new armor is directly proportional to its high level of performance, the DCMS only intended the Tengu for elite units. As an indicator of status, the Tengu actually has a built-in sheath, intended to house a katana of the normal or vibro variety, so a warrior, like the samurai of yore, could wield the symbolic weapon on the battlefield.
+Type:
+Tengu |
+|
+|
+|
+|
+Tech
+Base: Clan |
+|
+|
+|
+|
+Chassis
+Type: Humanoid |
+|
+|
+|
+Weight
+Class: Light |
+|
+|
+|
+|
+Maximum
+Weight: 750 |
+|
+|
+|
+|
+Swarm/Leg
+Attack/Mechanized/AP: Yes/Yes/Yes/No |
+|
+|
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+|
+|
+Slots
+|
+Mass
+|
+Chassis |
+|
+|
+|
+|
+150
+kg
+|
+Motive
+System: |
+|
+|
+|
+|
+Ground
+MP: |
+|
+|
+1
+|
+|
+0
+kg
+|
+VTOL
+MP: |
+|
+|
+4
+|
+|
+160
+kg
+|
+Manipulators: |
+|
+|
+|
+|
+Left
+Arm: |
+|
+|
+Armored
+Glove
+|
+|
+0
+kg
+|
+Right
+Arm: |
+|
+|
+Armored
+Glove
+|
+|
+0
+kg
+|
+Armor: |
+|
+|
+Stealth
+(Standard)
+|
+4
+|
+175
+kg
+|
+Armor
+Value: |
+|
+5
++ 1 (Trooper)
+|
+|
+|
+Weapons
+and Equipment |
+|
+|
+|
+|
+(Mount
+Capacity) |
+|
+Location
+|
+Slots
+|
+|
+Mission
+Equipment (0–30/5/95 kg) |
+LA
+|
+1
+|
+|
+Modular
+Weapon Mount (2) |
+|
+Body
+|
+1
+|
+10
+kg
+|
+SRM 3 (4 shots)
+|
+|
+|
+|
+225
+kg
+|
+Medium Recoilless
+Rifle |
+|
+|
+|
+250
+kg
+|
+Micro Pulse Laser
+|
+|
+|
+|
+160
+kg
+|
+*The mission equipment is most often used to hold a vibrokatana. When
+wielding the a vibrokatana, Tengu-equipped infantry are capable of anti-personnel
+and normal attacks, with the following statistics: |
+weapon type |
+Range in Hexes (To-Hit Modifier) |
+No. of Troopers (Damage) |
+|
+0 |
+1 |
+2 |
+3 |
+4 |
+5 |
+|
+vibrokatana |
+-2 |
+0 |
+0 |
+1 |
+1 |
+1 |
+|
+|
+|

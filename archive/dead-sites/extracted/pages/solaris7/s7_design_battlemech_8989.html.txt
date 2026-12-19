@@ -1,0 +1,257 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8989
+WAYBACK CAPTURE: 20071011152904
+FILE: pages/solaris7/s7_design_battlemech_8989.html
+TITLE: Kazachya SAW-001
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8989
+WEDNESDAY, SEPTEMBER 19, 2007
+UPDATE: 9/19/2007
+38 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8989]
+|
+Kazachya SAW-001 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Biped |
+Tonnage: |
+40 Tons |
+Designer: |
+Queek One-Eye |
+Armory: |
+Strelkovy Armour Works |
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MAY 10, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+SAW-001 Kazachya
+Mass: 40 tons
+Chassis: SAW-SME01
+Power Plant: Clan 200 XL
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: SAW-C Ferro-Fibrous
+Armament:
+4x SAW-K MPL
+SAW BM-15 "Katyuska"
+SAW BM-S4
+Manufacturer(s):
+Strelkovy Armour Works
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+Overview:
+Ah...greeetings friend. I'm User M.K. (2) and I'm here
+with the first design from Strelkovy Armour Works. The
+workers and the engineers are obviously quite proud of
+this design as it is a mech built with price in mind. Costing
+less than most comparable Inner Sphere designs, the
+Kazachya provides the purchaser with a flexible mid-range
+design that carries a Clan LRM system to provide indirect
+fire support. The designs main armament is the quartet of
+SAW-K MPLs with a supporting BM-S4 pack The ability of
+the Kazachya to gain sudden bursts of speed with the
+integrated MASC, it can get in close and deal damage
+and get away with a sudden burst of speed. The
+Kazanchya is available to any and all interested parties for
+around 6,600,000 c-bills. PDF groups can contact us for
+our information on our "Gvardeyskiy Strelkovy"
+program.
+-From a Strelkovy ad in an issue of Modern Warfare
+Type: SAW-001 Kazachya
+Technology Base: Clan Custom
+Tonnage: 40
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+Mass |
+Internal Structure: |
+ES |
+|
+|
+2.0 |
+Engine: |
+200 XL |
+|
+|
+4.5 |
+|
+Walking MP: |
+5 |
+|
+Running MP: |
+8 [10] |
+|
+Jumping MP: |
+0 |
+Heat Sinks: |
+12 [24] |
+|
+|
+2.0 |
+Gyro: |
+|
+|
+|
+2.0 |
+Cockpit: |
+|
+|
+|
+3.0 |
+Armor Factor: |
+134 FF |
+|
+|
+7.0 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+12 |
+17 |
+|
+Center Torso (Rear): |
+|
+6 |
+|
+R/L Torso: |
+10 |
+14 |
+|
+R/L Torso (Rear): |
+|
+5 |
+|
+R/L Arm: |
+6 |
+12 |
+|
+R/L Leg: |
+10 |
+20 |
+BV : 1679 Cost : 6558628
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+Medium Pulse Laser |
+|
+RA |
+1 |
+4 |
+2.0 |
+Medium Pulse Laser |
+|
+RA |
+1 |
+4 |
+2.0 |
+Medium Pulse Laser |
+|
+LA |
+1 |
+4 |
+2.0 |
+Medium Pulse Laser |
+|
+LA |
+1 |
+4 |
+2.0 |
+Streak SRM-4 |
+|
+RT |
+1 |
+3 |
+2.0 |
+@Streak SRM-4 (25) |
+|
+RT |
+1 |
+0 |
+1.0 |
+LRM-15 |
+|
+LT |
+2 |
+5 |
+3.5 |
+@LRM-15 (8) |
+|
+LT |
+1 |
+0 |
+1.0 |
+Artemis IV FCS |
+|
+LT |
+1 |
+0 |
+1.0 |
+@LRM-15 (8) |
+|
+LT |
+1 |
+0 |
+1.0 |
+2 MASC |
+|
+RT |
+2 |
+0 |
+2.0 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/25/2007 |
+|
+I would go a little further in the flexibility and replace both missile systems by two ATM-6 with two tons of ammo.
+This would allow you to chose before each battle if you are going to fight at long range or close one.
+Obviously, this will have an effect on the heat sinks "problem".
+The only problem I have with my suggestion is that I have 0.5 tons free and I could not think about anything to do with them. |
+Cowboy |
+3 |
+9/24/2007 |
+|
+Well.. I do see the requirement for the LRM and the MPULSE being able to alpha strike if need be. The design is a clan battlemech, and that means the LRM can fire effectively in short range. So I will not say that the mech is over cooled. I rather like the design. Even if it is clan tech.
+Decent. |
+Ironraven |
+0 |
+9/20/2007 |
+|
+Not bad. Your rear armour is a little light for the XL, but that is personal taste and risks. Overcooled, but most of the mechs that kids are making today are.
+You don't need to be able to fire everything, every turn, that's bad tactics. Break your weapons up by ranges- you don't need to remember you even have the LRM rack once they are in range of the lasers and Streaks. 4xMPL + SSRM4 = 19 points of heat; 10 DHS would have served you fine. The other two tons could have gone into EW suites or an AMS or jumps.
+Remember why you selected different weapons, know how they work. And then, you can make a better mech. And fight it better to. And when you can do that, your mech will tell you what it wants for fluff. |
+|

@@ -1,0 +1,185 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7760
+WAYBACK CAPTURE: 20071014041731
+FILE: pages/solaris7/s7_design_battlemech_7760.html
+TITLE: Millitaire MLT-1R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7760
+WEDNESDAY, JANUARY 17, 2007
+UPDATE: 2/15/2007
+67 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7760]
+|
+Millitaire MLT-1R |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+50 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+|
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Magnusson |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JUNE 12, 3061 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 200 |
+8.5T |
+Gyro: |
+Standard |
+2T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10  |
+0T |
+|
+8 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+5 |
+10.5 |
+Head |
+3 |
+9 |
+Center Torso |
+16 |
+24/7 |
+L/R Torso |
+12 |
+19/5 |
+L/R Arm |
+8 |
+16 |
+L/R Leg |
+12 |
+24 |
+|
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Gauss Rifle |
+LT |
+7 |
+15 |
+3 |
+Ammo (Gauss Rifle) 8 |
+LT |
+3 |
+3 |
+1 |
+Machine Gun |
+LA |
+1 |
+0.5 |
+1 |
+Machine Gun |
+RA |
+1 |
+0.5 |
+1 |
+Medium Laser |
+CT |
+1 |
+1 |
+1 |
+CASE
+|
+LT |
+1 |
+0.5 |
+1 |
+Ammo (Machine Gun) 100 |
+RA |
+1 |
+0.5 |
+|
+Totals |
+|
+15 |
+21 |
+Overview: |
+the Millitaire was made to support groups of mechs or as guards in a effort to thwart off mechs like the dasher and hunchmack IIC
+|
+Capabilities: |
+it has a gauss rifle and heavy firepower plus a good amount of armor to make up for slow speeds |
+Configuration / Variants: |
+the only known variant is this one a new variant is in designing
+|
+Battle History: |
+it has had mixed reports over the years of use it being useful in most situations but inneffective at melee ranges.
+|
+Deployment: |
+it is heavily deployed by house marik and the Draconis combine
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+1/20/2007 |
+|
+I can see this 'Mech working with other slow Medium 'Mechs like the Hunchback, providing the needed long range support while they get in range or protecting them from infantry traps (with the Machine Guns).
+My only problem with that 'Mech is that the picture is not in line with the way you put the weapons: the Gauss Rifle should be in the right torso.
+Nice job. |
+Toodles |
+0 |
+1/17/2007 |
+|
+okay its done. glad too see no one complaining about the speed. |
+Warhawk |
+0 |
+1/17/2007 |
+|
+Way too much MG ammo, especially without CASE. That's just waiting for a TAC to set it off and the 'Mech. Drop half a ton of ammo (even in long games you rarely use more than 20 or 30 shots anyway) and add in CASE. |
+|

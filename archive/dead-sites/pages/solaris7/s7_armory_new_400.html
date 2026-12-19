@@ -1,0 +1,1464 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+//-->
+</script>
+<HTML>
+<HEAD>
+<TITLE>Solaris7 Celsius Engineering Armory</TITLE>
+</HEAD>
+
+<meta NAME="description" CONTENT="Solaris7, The Gaming World: Information for Classic Battletech Communities">
+<meta NAME="keywords" CONTENT="classic,battletech,btech,fasa,mechwarrior,2,two,house,steiner,davion,liao,marik,clan,clans,federation,commonwealth,suns,
+lyran,free,worlds,league,capellan,confederation,rasalhague,republic,kurita,draconis,combine,star,comstar,word,blake,maps,mech,mechs,pictures,history,
+periphery,inner,sphere,merc,mercs,mercenary,units,unit,jade,falcon,wolf,smoke,jaguar,diamond,shark,nova,cat,steel,viper,minnesota,tribe,kerensky,amaris,
+solaris,solaris7,archive,states,successor,chaos,march,history,battlemech,defense,force,sldf,ian,cameron,coordinator,myomer,castle,brian,fortress,cache,
+combat,first,lord,,timeline,exodus,breakthrough,consolidation,age,war,imperium,reunification,good,years,crisis,civil,succession,general,aleksandr,terra,
+precentor,martial,comguards,anastasius,focht,khan,ilkhan,ilclan,trial,new,avalon,romano,duke,prince,hanse,victor,tukayyid,sun,tzu,possession,warlord,
+takashi,theodore,wardens,crusaders,dragoons,sharilar,mori,nicholas,sibko,genes,trueborn,freebirth,mini,miniature,terrain,game">
+<meta NAME="author" CONTENT="George 'Skyhigh' Blouin">
+<link REL="stylesheet" TYPE="text/css" HREF="/Includes/Solaris7.css">
+
+<script type="text/javascript" src="/Includes/Menu/milonic_src.js"></script>	
+<script	type="text/javascript">
+if(ns4)_d.write("<scr"+"ipt type=text/javascript src='/Includes/Menu/mmenuns4.js'><\/scr"+"ipt>");		
+  else _d.write("<scr"+"ipt type=text/javascript src='/Includes/Menu/mmenudom.js'><\/scr"+"ipt>"); 
+</script>
+
+<body onLoad="drawMenus()"bx background="/images/website/specback.gif" link="#00FF00" vlink="#33CC33" alink="#009900" text="#FFFFFF" bgcolor="#000000" marginheight="0" marginwidth="0" leftmargin="0" topmargin="0">
+<table border="0" cellpadding="0" cellspacing="0" width="990" align="center">
+  <tr>
+    <td colspan="2" align="center"><a HREF="/"><img SRC="/images/website/HeaderLeft3.gif" WIDTH="145" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderCenter.gif" WIDTH="480" HEIGHT="100" BORDER="0"><img SRC="/images/website/HeaderRight3.gif" WIDTH="145" HEIGHT="100" BORDER="0"></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+	<table width="100%" BORDER="0" CELLPADDING="1" CELLSPACING="0" ALIGN="CENTER">
+    <form method="post" action="/Search.asp" id="form1" name="form1">
+      <tr>
+        <td><input TYPE="TEXT" NAME="SearchString" VALUE SIZE="15" STYLE="	WIDTH:100;
+						BACKGROUND:#444444;
+						BORDER-RIGHT:#222222 thin solid;
+						BORDER-LEFT:#222222 thin solid;
+						BORDER-TOP:#222222 thin solid;
+						BORDER-BOTTOM:#222222 thin solid;
+						FONT-FAMILY:Verdana;
+						HEIGHT:20px;
+						COLOR: #009900;">&nbsp;
+			<input TYPE="SUBMIT" VALUE="Go!" CLASS="Button" STYLE="	FONT-SIZE:8pt;
+						WIDTH:30px; 
+						HEIGHT:20px;" id="SUBMIT1" name="SUBMIT1"></td>
+      </tr>
+    </form>
+    </table>
+    
+    <img border="0" src="/images/website/Nav-Top.gif" WIDTH="150" HEIGHT="25"><br>
+    <SCRIPT>
+    <!--
+    _menuCloseDelay=200;
+_menuOpenDelay=0;
+_subOffsetTop=0;
+_subOffsetLeft=2;
+with(MainMenuStyle=new mm_style()){
+	fontfamily="Verdana";
+	fontsize="8pt";
+	fontstyle="normal";
+	headerbgcolor="#ffffff";
+	headercolor="#000000";
+	offbgcolor="#444444";
+	offcolor="#00CC00";
+	onbgcolor="#666666";
+	oncolor="#EEEEEE";
+	outfilter="randomdissolve(duration=0.3);";
+	overfilter="Fade(duration=0.2);Alpha(opacity=100);";
+	padding=0;
+	separatorcolor="#111111";
+	separatorsize=1;
+	subimage="";
+	subimagepadding=0;
+}
+with(menuStyle=new mm_style()){
+	fontfamily="Verdana";
+	fontsize="8pt";
+	fontstyle="normal";
+	offbgcolor="#333333";
+	offcolor="#00CC00";
+	onbgcolor="#006600";
+	oncolor="#EEEEEE";
+	outfilter="randomdissolve(duration=0.3);";
+	overfilter="Fade(duration=0.2);Alpha(opacity=100);";
+	padding=4;
+	pagebgcolor="#444444";
+	pagecolor="#FFFFFF";
+	separatorcolor="#111111";
+	separatorsize=1;
+	subimage="/Includes/Menu/arrow.gif";
+	subimagepadding=4;	onsubimage="/Includes/Menu/arrow-on.gif";
+}
+
+
+
+with(milonic=new menuname("Main Menu")){
+	overflow="scroll";
+	style=MainMenuStyle;
+
+	top=10;
+	left=10;
+	alwaysvisible=1;
+	orientation="vertical";
+	position="relative";
+	aI("status=Members;image=/images/website/Nav-Members.gif;showmenu=Members;");
+	aI("status=Communications;image=/images/website/Nav-Communications.gif;showmenu=Communications;");
+	aI("status=Armory;image=/images/website/Nav-Armory.gif;showmenu=Armory;");
+	aI("status=Technical Readouts;image=/images/website/Nav-TechReadout.gif;showmenu=Technical Readouts;");
+	aI("status=Fiction;image=/images/website/Nav-Fiction.gif;showmenu=Fiction;");
+	aI("status=Planetary Database;image=/images/website/Nav-Planet.gif;showmenu=Planetary Database;");
+	aI("status=Website Link;image=/images/website/Nav-Links.gif;showmenu=Website Links;");
+	aI("status=Image Gallery;image=/images/website/Nav-Gallery.gif;url=/Gallery/ImageList.asp;");
+	aI("status=Downloads;image=/images/website/Nav-Downloads.gif;url=/Files/Downloads/;");
+	aI("status=New Additions;image=/images/website/Nav-NewAdditions.gif;url=/NewAdditions.asp;");
+	aI("status=Solaris7 Projects;image=/images/website/Nav-Project.gif;url=/Projects/ProjectList.asp;");
+	aI("status=MegaMek Ladder;image=/images/website/Nav-Ladder.gif;showmenu=MegaMek Ladder;");
+}
+
+with(milonic=new menuname("Members")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=My Account;text=My Account;url=/Members/MyAccount.asp;");
+	aI("status=Frequently Asked Questions;text=FAQ;url=/FAQ/FAQ.asp;");
+	aI("status=Member List;text=Member List;url=/Members/MemberList.asp;");
+	aI("status=Find Player(s);text=Find Player;url=/Members/FindPlayer.asp;");
+	aI("status=My Messages;text=My Messages;url=/IM/InternalMessageList.asp;");
+	aI("status=Current Users;text=Current Users;url=/Members/CurrentUsers.asp;");
+	aI("status=Register New Member;text=Register New Member;url=/Members/NewMember.asp;");
+}
+
+with(milonic=new menuname("Communications")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Message Boards;text=Message Boards;url=/Boards/Default.asp;");
+	aI("status=My Messages;text=My Messages;url=/IM/InternalMessageList.asp;");
+	aI("status=IRC Chat;text=IRC Chat;url=/Chat/Chat.asp;");
+	aI("status=IRC Chat (Framed);text=IRC Chat (Framed);url=/Frame.asp;");
+	aI("status=Contact Management;text=Contact Management;url=/Members/Contact.asp;");
+}
+
+with(milonic=new menuname("Armory")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Top Rated Armories;text=Top Rated;url=/Armory/ArmoryList.asp?Action=TopRated;");
+	aI("status=All Armories;text=All Armories;url=/Armory/ArmoryList.asp?Ltr=A;");
+	aI("status=New Armories;text=New Armories;url=/Armory/ArmoryList.asp?Ltr=New;");
+	aI("status=Armories with BattleMechs;text=Armories with BattleMechs;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML;showmenu=Armories with BattleMechs;");
+	aI("status=Armories with Vehicles;text=Armories with Vehicles;url=/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle;showmenu=Armories with Vehicles;");
+	aI("status=Armories with Fighters;text=Armories with Fighters;url=/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter;showmenu=Armories with Fighters;");
+	aI("status=Armories with Spaceships;text=Armories with Spaceships;url=/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship;showmenu=Armories with Spaceships;");
+	aI("status=Armories with Battle Armor;text=Armories with Battle Armor;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor;showmenu=Armories with Battle Armor;");
+	aI("status=Armories with Protomechs;text=Armories with Protomechs;url=/Armory/ArmoryList.asp?A=C&D=TRO_Protomech;");
+	aI("status=Armories with Ratings;text=Armories with Ratings;url=/Armory/ArmoryList.asp?A=Rate;");
+	aI("status=Standard TRO's;text=Standard TRO's;url=/Armory/ArmoryList.asp?A=TRO;");
+}
+
+with(milonic=new menuname("Armories with BattleMechs")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Armories with Inner Sphere BattleMechs;text=Inner Sphere;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML&T=4;");
+	aI("status=Armories with Clan BattleMechs;text=Clan;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML&T=5;");
+	aI("status=Armories with Mixed BattleMechs;text=Mixed;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleMech_HTML&T=6;");
+}
+
+with(milonic=new menuname("Armories with Vehicles")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Armories with Inner Sphere Vehicles;text=Inner Sphere;url=/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle&T=4;");
+	aI("status=Armories with Clan Vehicles;text=Clan;url=/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle&T=5;");
+	aI("status=Armories with Mixed Vehicles;text=Mixed;url=/Armory/ArmoryList.asp?A=C&D=TRO_Vehicle&T=6;");
+}
+
+with(milonic=new menuname("Armories with Fighters")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Armories with Inner Sphere Fighters;text=Inner Sphere;url=/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter&T=4;");
+	aI("status=Armories with Clan Fighters;text=Clan;url=/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter&T=5;");
+	aI("status=Armories with Mixed Fighters;text=Mixed;url=/Armory/ArmoryList.asp?A=C&D=TRO_AerospaceFighter&T=6;");
+}
+
+with(milonic=new menuname("Armories with Spaceships")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Armories with Inner Sphere Spaceships;text=Inner Sphere;url=`/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship&T=4;");
+	aI("status=Armories with Clan Spaceships;text=Clan;url=/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship&T=5;");
+	aI("status=Armories with Mixed Spaceships;text=Mixed;url=/Armory/ArmoryList.asp?A=C&D=TRO_Spaceship&T=6;");
+}
+
+with(milonic=new menuname("Armories with Battle Armor")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Armories with Inner Sphere Battle Armor;text=Inner Sphere;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor&T=4;");
+	aI("status=Armories with Clan Battle Armor;text=Clan;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor&T=5;");
+	aI("status=Armories with Mixed Battle Armor;text=Mixed;url=/Armory/ArmoryList.asp?A=C&D=TRO_BattleArmor&T=6;");
+}
+
+with(milonic=new menuname("Technical Readouts")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=BattleMechs;text=BattleMechs;url=/TRO/HTMLBattleMech/BattleMechList.asp;showmenu=BattleMechs;");
+	aI("status=Vehicles;text=Vehicles;url=/TRO/Vehicle/VehicleList.asp;showmenu=Vehicles;");
+	aI("status=Aerospace Fighters;text=Aerospace Fighters;url=/TRO/Aerospace/FighterList.asp;showmenu=Aerospace Fighters;");
+	aI("status=Spaceships;text=Spaceships;url=/TRO/Spaceship/ShipList.asp;showmenu=Spaceships;");
+	aI("status=Battle Armor;text=Battle Armor;url=/TRO/BattleArmor/BattleArmorList.asp;showmenu=Battle Armor;");
+	aI("status=Protomechs;text=Protomechs;url=/TRO/Protomech/ProtomechList.asp;");
+	aI("status=Miniatures;text=Miniatures;url=/Miniature/MiniatureList.asp;showmenu=Miniatures;");
+	aI("status=Faction Specific Units;text=Faction Specific Units;url=/TRO/FSL/UnitGeneration.asp;showmenu=Faction Specific Units;");
+	aI("status=Custom Units;text=Custom Units;url=/TRO/Unit/UnitList.asp;");
+}
+
+with(milonic=new menuname("BattleMechs")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=By Technology;text=By Technology;showmenu=By Technology;");
+	aI("status=By Tech Level;text=By Tech Level;showmenu=By Tech Level;");
+	aI("status=Top Rated;text=Top Rated;url=/TRO/HTMLBattleMech/BattleMechList.asp?Action=TopRated;");
+}
+
+with(milonic=new menuname("By Technology")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Inner Sphere;text=Inner Sphere;url=/TRO/HTMLBattleMech/BattleMechList.asp?Type=4;");
+	aI("status=Clan;text=Clan;url=/TRO/HTMLBattleMech/BattleMechList.asp?Type=5;");
+	aI("status=Mixed;text=Mixed;url=/TRO/HTMLBattleMech/BattleMechList.asp?Type=6;");
+}
+
+with(milonic=new menuname("By Tech Level")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Level 1;text=Level 1;url=/TRO/HTMLBattleMech/BattleMechList.asp?L=1;");
+	aI("status=Level 2;text=Level 2;url=/TRO/HTMLBattleMech/BattleMechList.asp?L=2;");
+	aI("status=Level 3;text=Level 3;url=/TRO/HTMLBattleMech/BattleMechList.asp?L=3;");
+}
+
+with(milonic=new menuname("Vehicles")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=By Technology;text=By Technology;showmenu=By Technology;");
+	aI("status=By Tech Level;text=By Tech Level;showmenu=By Tech Level;");
+	aI("status=Top Rated;text=Top Rated;url=/TRO/Vehicle/VehicleList.asp?Action=TopRated;");
+}
+
+with(milonic=new menuname("By Technology")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Inner Sphere;text=Inner Sphere;url=/TRO/Vehicle/VehicleList.asp?Type=4;");
+	aI("status=Clan;text=Clan;url=/TRO/Vehicle/VehicleList.asp?Type=5;");
+	aI("status=Mixed;text=Mixed;url=/TRO/Vehicle/VehicleList.asp?Type=6;");
+}
+
+with(milonic=new menuname("By Tech Level")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Level 1;text=Level 1;url=/TRO/Vehicle/VehicleList.asp?L=1;");
+	aI("status=Level 2;text=Level 2;url=/TRO/Vehicle/VehicleList.asp?L=2;");
+	aI("status=Level 3;text=Level 3;url=/TRO/Vehicle/VehicleList.asp?L=3;");
+}
+
+with(milonic=new menuname("Aerospace Fighters")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=By Technology;text=By Technology;showmenu=By Technology;");
+	aI("status=By Tech Level;text=By Tech Level;showmenu=By Tech Level;");
+	aI("status=Top Rated;text=Top Rated;url=/TRO/Aerospace/FighterList.asp?Action=TopRated;");
+}
+
+with(milonic=new menuname("By Technology")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Inner Sphere;text=Inner Sphere;url=/TRO/Aerospace/FighterList.asp?Type=4;");
+	aI("status=Clan;text=Clan;url=/TRO/Aerospace/FighterList.asp?Type=5;");
+	aI("status=Mixed;text=Mixed;url=/TRO/Aerospace/FighterList.asp?Type=6;");
+}
+
+with(milonic=new menuname("By Tech Level")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Level 1;text=Level 1;url=/TRO/Aerospace/FighterList.asp?L=1;");
+	aI("status=Level 2;text=Level 2;url=/TRO/Aerospace/FighterList.asp?L=2;");
+	aI("status=Level 3;text=Level 3;url=/TRO/Aerospace/FighterList.asp?L=3;");
+}
+
+with(milonic=new menuname("Spaceships")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=By Technology;text=By Technology;showmenu=By Technology;");
+	aI("status=By Tech Level;text=By Tech Level;showmenu=By Tech Level;");
+	aI("status=Top Rated;text=Top Rated;url=/TRO/Spaceship/ShipList.asp?Action=TopRated;");
+}
+
+with(milonic=new menuname("By Technology")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Inner Sphere;text=Inner Sphere;url=/TRO/Spaceship/ShipList.asp?Type=4;");
+	aI("status=Clan;text=Clan;url=/TRO/Spaceship/ShipList.asp?Type=5;");
+	aI("status=Mixed;text=Mixed;url=/TRO/Spaceship/ShipList.asp?Type=6;");
+}
+
+with(milonic=new menuname("By Tech Level")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Level 1;text=Level 1;url=/TRO/Spaceship/ShipList.asp?L=1;");
+	aI("status=Level 2;text=Level 2;url=/TRO/Spaceship/ShipList.asp?L=2;");
+	aI("status=Level 3;text=Level 3;url=/TRO/Spaceship/ShipList.asp?L=3;");
+}
+
+with(milonic=new menuname("Battle Armor")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=By Technology;text=By Technology;showmenu=By Technology;");
+	aI("status=By Weight Class;text=By Weight Class;showmenu=By Weight Class;");
+	aI("status=Top Rated;text=Top Rated;url=/TRO/BattleArmor/BattleArmorList.asp?Action=TopRated;");
+}
+
+with(milonic=new menuname("By Technology")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Inner Sphere;text=Inner Sphere;url=/TRO/BattleArmor/BattleArmorList.asp?Type=4;");
+	aI("status=Clan;text=Clan;url=/TRO/BattleArmor/BattleArmorList.asp?Type=5;");
+	aI("status=Mixed;text=Mixed;url=/TRO/BattleArmor/BattleArmorList.asp?Type=6;");
+}
+
+with(milonic=new menuname("By Weight Class")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=PA(L);text=PA(L);url=/TRO/BattleArmor/BattleArmorList.asp?V=157;");
+	aI("status=Light;text=Light;url=/TRO/BattleArmor/BattleArmorList.asp?V=158;");
+	aI("status=Medium;text=Medium;url=/TRO/BattleArmor/BattleArmorList.asp?V=159;");
+	aI("status=Heavy;text=Heavy;url=/TRO/BattleArmor/BattleArmorList.asp?V=160;");
+	aI("status=Assault;text=Assault;url=/TRO/BattleArmor/BattleArmorList.asp?V=161;");
+}
+
+with(milonic=new menuname("Miniatures")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Top Rated;text=Top Rated;url=/Miniature/MiniatureList.asp?Action=TopRated;");
+	aI("status=By Artist;text=By Artist;url=/Miniature/MiniatureListUser.asp;");
+	aI("status=By Type;text=By Type;showmenu=By Type;");
+	aI("status=By Rating;text=By Rating;url=/Miniature/MiniatureList.asp?Sort=Rating&Direction=DESC;");
+}
+
+with(milonic=new menuname("By Type")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=BattleMech;text=BattleMech;url=/Miniature/MiniatureList.asp?Type=Mech;");
+	aI("status=Vehicle;text=Vehicle;url=/Miniature/MiniatureList.asp?Type=Vehicle;");
+	aI("status=Aerospace Fighter;text=Aerospace Fighter;url=/Miniature/MiniatureList.asp?Type=Aero;");
+	aI("status=Battle Armor;text=Battle Armor;url=/Miniature/MiniatureList.asp?Type=BA;");
+	aI("status=Protomech;text=Protomech;url=/Miniature/MiniatureList.asp?Type=Proto;");
+	aI("status=Infantry;text=Infantry;url=/Miniature/MiniatureList.asp?Type=Infantry;");
+}
+
+with(milonic=new menuname("Faction Specific Units")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=FSL Unit List;text=FSL Unit List;url=/TRO/FSL/UnitGeneration.asp;");
+	aI("status=FSL Random Unit Generator;text=FSL Random Unit Generator;url=/TRO/FSL/RandomUnitGeneration.asp;");
+	aI("status=FSL Unit Search;text=FSL Unit Search;url=/TRO/FSL/UnitSearch.asp;");
+	aI("status=TRO Unit Search;text=TRO Unit Search;url=/TRO/Faction/UnitSearch.asp;");
+}
+
+with(milonic=new menuname("Fiction")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Top Rated;text=Top Rated;url=/Fiction/FictionList.asp?Action=TopRated;");
+	aI("status=New Fiction;text=New Fiction;url=/Fiction/FictionList.asp;");
+	aI("status=Articles;text=Articles;url=/Fiction/FictionList.asp?CID=952;");
+	aI("status=Short Stories;text=Short Stories;url=/Fiction/FictionList.asp?CID=950;");
+	aI("status=Novellas;text=Novellas;url=/Fiction/FictionList.asp?CID=951;");
+	aI("status=Rants;text=Rants;url=/Fiction/FictionList.asp?CID=953;");
+	aI("status=House Rules;text=House Rules;url=/Fiction/FictionList.asp?CID=984;");
+}
+
+with(milonic=new menuname("Planetary Database")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=Search Planetary Database;text=Search Planetary Database;url=/Planets/PlanetList.asp;");
+	aI("status=View 3025 Map;text=View 3025 Map;url=/Planets/Map.asp;");
+}
+
+with(milonic=new menuname("Website Links")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=New Website Links;text=New Website Links;url=/Links/LinkList.asp;");
+	aI("status=Official Website Links;text=Official Website Links;url=/Links/LinkList.asp?CID=948;");
+	aI("status=Community Website Links;text=Community Website Links;url=/Links/LinkList.asp?CID=949;");
+}
+
+with(milonic=new menuname("MegaMek Ladder")){
+	overflow="scroll";
+	style=menuStyle;
+
+	aI("status=MegaMek Ladder Home;text=MegaMek Ladder Home;url=/MegaMek/index.asp;");
+	aI("status=My Profile;text=My Profile;url=/MegaMek/Profile.asp;");
+	aI("status=Member List;text=Member List;url=/MegaMek/MemberList.asp;");
+	aI("status=Ladder Rules;text=Ladder Rules;url=/MegaMek/FAQ.asp?Category=Rules;");
+	aI("status=Chat Room (Find Games);text=Chat Room (Find Games);url=/Chat/Chat.asp;");
+	aI("status=Chat Room (Framed);text=Chat Room (Framed);url=/Frame.asp;");
+	aI("status=Create Character;text=Create Character;url=/MegaMek/NewCharacter.asp;");
+}
+
+drawMenus();
+    //-->
+	</SCRIPT>
+    <img border="0" src="/images/website/Nav-Bottom.gif" WIDTH="150" HEIGHT="25"><br>
+    
+    <br>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_new">	<input type="hidden" name="cmd" value="_xclick">	<input type="hidden" name="business" value="e-mail-removed">	<input type="hidden" name="no_note" value="1">	<input type="hidden" name="currency_code" value="USD">	<input type="hidden" name="tax" value="0">	<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-but04.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">	</form>
+    <br>
+    <a href="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/CBT.gif" border=0></a>
+	<br><br>
+    <A HREF="http://www.battlecorps.com" target="_new"><img src="/Images/Sites/Battlecorps.gif" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/b_fix_fanpro.png" border=0></a>
+    <br><br>
+    <A HREF="http://www.classicbattletech.com" target="_new"><img src="/Images/Sites/cbt20.gif" border=0></a>
+    </td>
+    <td valign="top" align="left">
+    
+    <a NAME="TopOfPage"></a><br>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="Header">Celsius Engineering</TD>
+  </TR>
+  <TR>
+    <TD COLSPAN=2 ALIGN="CENTER" CLASS="ColumnHeader">
+    <TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0 WIDTH=100%>
+      <TR>
+        <TD>
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Company President: </TD>
+		    <TD CLASS="ColumnHeader"><A HREF="/Members/MemberProfile.asp?ID=881">User O.M.</A></TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Planetary Location: </TD>
+		    <TD CLASS="ColumnHeader"><A CLASS="NewsLink" HREF="../Planets/PlanetInfo.asp?ID=957">Jamestown</A></TD>
+		  </TR>
+		</TABLE></TD>
+		<TD VALIGN="TOP" WIDTH=50% ALIGN="RIGHT">
+		<TABLE BORDER=0 CELLPADDING=2 CELLSPACING=0>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Date Founded: </TD>
+		    <TD CLASS="ColumnHeader">7/25/2003</TD>
+		  </TR>
+		  <TR>
+		    <TD CLASS="ColumnHeader">Last Update: </TD>
+		    <TD CLASS="ColumnHeader">7/20/2004</TD>
+		  </TR>
+		</TABLE></TD>
+	  </TR>
+	</TABLE></TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=2>
+    <table width="100%" border="0" table bgcolor="#000000">
+   <tr>
+    <td>
+      <div align="center"><font face="Verdana, Arial, Helvetica, sans-serif" size="-1"><img src="http://www.home.no/slacker/ceimg/logo2.gif" width="800" height="200" alt="3066 - Jamestown - (Light &amp; Medium BattleMechs), Taurus (Heavy BattleMechs), Tukayyid (BattleMechs, R&amp;D, Design), Lushann (Medium BattleMechs), Victoria (R&amp;D)"></font></div>
+    </td>
+  </tr>
+  <tr> 
+    <td> 
+      <div align="left"><font face="Verdana, Arial, Helvetica, sans-serif" size="-1"> 
+      <br>
+        <p align=center><b><font color="#AE0900">Introduction </font></b></p>
+        <font color="#C0C0C0">Welcome to Celsius Engineering Inc. We design Battlemechs 
+        of all classes, and also strive to make 'Mechs for all kinds of wallets.</font> 
+        <p> 
+        <p align=center><font color="#AE0900"><b>Facilities</b></font></p>
+        <font color="#C0C0C0">We have two light/medium Mech plants on Jamestown 
+        and Tukayyid, able to produce a combined average of 24 'Mechs a year. 
+        In addition, a heavy plant on Taurus and a heavy/assault plant on Tukayyid 
+        producing a combined average of 18 'Mechs a year. Also, we are currently 
+        - with the gracious help of the Draconis Combine - setting up a plant 
+        on Lushann in the Outworlds Alliance. <br>
+        CE&#146;s potent facilities and highly qualified techs ensure no manufacturing 
+        errors.<br>
+        For a small fee of 30% of the Mech's cost, it will be placed first in 
+        the production queue and techs will work overtime to construct the mech 
+        ASAP.</font> 
+        <p> 
+        <p align=center><font color="#AE0900"><b>Components, Trade Agreements, 
+          Research</b></font></p>
+        </font> 
+        <p><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0">CE 
+          harbors its own electronics- and weapons plants, producing top-notch 
+          solutions at a more reasonable cost. For the components currently not 
+          made at our own plants, we have trade agreements with companies of the 
+          highest grade, to ensure you get high-quality products.<br>
+          We also have a prominent research division. More &quot;home-made&quot; 
+          components means lower prices for our customers. </font></p>
+        <font face="Verdana, Arial, Helvetica, sans-serif" size="-1"> 
+        <p> 
+        <p align=center><font color="#AE0900"><b>Discretion</b></font></p>
+        <font color="#C0C0C0">100% discretion of your location and name is guaranteed, 
+        if you wish. Only the President, Vice President and the Secretary of Transportation 
+        will know who and where you are. You decide how we will transport the 
+        Mechs to you, and we will send your Battlemechs with the most trustworthy 
+        logistics companies only. </font> 
+        <p> 
+        <p align=center><font color="#AE0900"><b>Our Employees</b></font></p>
+        <font color="#C0C0C0">Our teams of designers, techs, scientists and pilots 
+        are all handpicked, mostly leftovers from annihilated mercenary units 
+        and ex-government employees.<br>
+        The administration employees have top-grades from economic colleges. We 
+        can&#146;t always guarantee a friendly hello or smile when we communicate 
+        with you, but after all we aren&#146;t selling kitchen accessories.</font> 
+        <p> 
+        <p align=center><font color="#AE0900"><b>Designs</b></font></p>
+        </font> 
+        <p><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0">As 
+          much as we would like to, we don&#146;t make &#145;Mechs of all sorts, 
+          but we try to make designs that work well in their particular role, 
+          as well as well-balanced all-round designs. Here's an assorted selection 
+          of our 'Mechs.<br>
+          <br>
+<a href="http://www.solaris7.com/TRO/BattleMech/
+BattleMechInfo.asp?ID=2385">MG-M31 Mangudai:</a> Kill your enemies from afar with this PPC-toting lightweight.<br>
+<a href="http://www.solaris7.com/TRO/BattleMech/
+BattleMechInfo.asp?ID=1824">UM-R90 TwinUrban:</a> Militia units have always suffered from having 
+          lightweight units. No more, with this cheap solution.<br>
+        <a href="http://www.solaris7.com/TRO/BattleMech/
+BattleMechInfo.asp?ID=3678">SHD-5L Shadow Hawk:</a>  Catering to your electronics needs and featuring an effective array of weaponry.<br>
+          <a href="http://www.solaris7.com/TRO/BattleMech/
+BattleMechInfo.asp?ID=1825">MAD-6C Marauder:</a> Varied, cheap updates based on our refits of old Marauders.<br>
+               <a href="http://www.solaris7.com/TRO/BattleMech/
+BattleMechInfo.asp?ID=2459">RGR-2E Rager</a>,             <a href="http://www.solaris7.com/TRO/BattleMech/
+BattleMechInfo.asp?ID=2423">TRI-A3D Triad:</a> Lots of bang 
+          per buck.</font></p>
+        <p>&nbsp;</p>
+      </div>
+      <hr size=2 width="80%" align=center>
+      <blockquote> 
+        <p><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0"> 
+          <font size="-2"><i><b><font color="#99CCFF">ComStar File Classification 
+          III</font></b></i><font color="#99CCFF"><b>.<span
+style="mso-spacerun: yes"> </span></b><span
+style="mso-spacerun: yes">                                    </span> Document 
+          ID: 3251245-AD-25B-544236<br>
+          <font color="#FFFFFF">Filed 03-10-3063</font></font></font></font></p>
+      </blockquote>
+      <p align=center><font face="Verdana, Arial, Helvetica, sans-serif" color="#FFFFFF"><b>ComStar 
+        ROM File: Celsius Engineering Inc.</b></font><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#FFFFFF"><br>
+        Defined as: BattleMech Design and Mfg.<br>
+        <br>
+        <b><font size="-2">Report by Adept III-rho Jared Al-Absi. <br>
+        Topic: Industrial Espionage.</font></b></font><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#9999FF"><br>
+        </font><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0"> 
+        </font></p>
+      <blockquote> 
+        <p><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0">We 
+          have been observing Celsius Engineering (from now on referred to as 
+          &#147;CE&#148;) for almost a year now, a standard security check. Our 
+          efforts have so far been undetected.<br>
+          One month ago we acquired a new inside source. The information the source 
+          provided indicates that CE conducts industrial espionage on a few Inner 
+          Sphere manufacturers.<br>
+          CE has an disproportionately large research division on Victoria in 
+          the Capellan Confederation, and we think that 75% of the employees in 
+          &quot;research&quot; in fact work with intelligence.<br>
+          If this is true - which we believe it is - it would explain why CE can 
+          manufacture several of their needed weapons and electronics. We find 
+          it hard to believe that they have researched their own missile fire 
+          control, communications- and targeting systems in so short time. All 
+          of the equipment they get their hands on is obviously reverse-engineered 
+          as well.</font></p>
+        <p><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0">To 
+          be updated as we gain more information on this. (If our superiors deem 
+          it necessary to divert resources to this.)&nbsp;</font> </p>
+      </blockquote>
+      <hr size=2 width="80%" align=center>
+      <blockquote> 
+        <p><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0"> 
+          <font size="-2"><b><i><font color="#99CCFF">ComStar File Classification 
+          I.</font></i></b><font color="#99CCFF"><span
+style="mso-spacerun: yes">                                      </span></font></font></font><font face="Verdana, Arial, Helvetica, sans-serif" size="-2" color="#99CCFF">Document 
+          ID: 4156204-HC-47B-446015<br>
+          <font color="#FFFFFF">Filed 15-02-3066&nbsp;</font></font><font face="Verdana, Arial, Helvetica, sans-serif" size="-2" color="#C0C0C0">&nbsp;</font> 
+        </p>
+      </blockquote>
+      <p align=center><font face="Verdana, Arial, Helvetica, sans-serif" color="#C0C0C0"><b><font color="#FFFFFF">ComStar 
+        ROM File: Celsius Engineering Inc.</font></b></font><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#FFFFFF"><br>
+        Defined as: BattleMech Design and Mfg.<br>
+        <b><br>
+        <font size="-2">Report by Demi-Precentor IV-rho Siria Weir. <br>
+        Topic: Overview, history, capabilities, guard forces.</font></b></font><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0"><br>
+        </font></p>
+      <blockquote> 
+        <div align="left"><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0">While 
+          having has a mediocre design division at best, Celsius Engineering's 
+          techs are rather skilled. Their plants are of good quality and the R&amp;D 
+          division is pretty competent, (in more than one way, if we&#146;ve guessed 
+          right) as their products are of about the same quality as some of the 
+          more renowned companies around. They claim to provide 100% discretion 
+          if wished for &#150; this is laughable. If anyone believes this they&#146;ll 
+          have themselves to blame. <br>
+          Some of the components for their Concordat plants that they cannot make 
+          themselves come from Taurian companies, such as Magna fusion engines, 
+          StarSlab armor from Taurus Majoris Mining and Durallex Ferro-Fibrous 
+          armor from Taurus Territorial Industries. Other components come from 
+          trade with Capellan companies, through their Victoria office. Regarding 
+          their Tukayyid plants, components are acquired through our blessed order.<br>
+          <br>
+          </font> </div>
+      </blockquote>
+      <div align="left"> 
+        <p align=center><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#FFFFFF"><b>History</b></font></p>
+      </div>
+      <blockquote> 
+        <div align="left"><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0"><i><font color="#FFFFFF">3030</font></i> 
+          - Celsius Engineering was formed on Jamestown by a weapons manufacturer 
+          (Sunbeam Weapons), and a vehicle assembly corporation (Circle Engineering). 
+          They wanted to take a step up in the armory world by combining their 
+          efforts and try their hands at mech manufacturing.<br>
+         The owners of a small 'Mech factory on Jamestown (Verboek Heavy Industry) 
+          were looking 
+          for investors and new blood, finding that they were falling behind in comparison to other armories. Circle Engineering sold their vehicle 
+          plant on Sterope to Taurus Territorial Industries, and the Jamestown 
+          plant was acquired from VHI.
+</font></div>
+        <div align="left"> <font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0">The 
+          facilities were retooled, and a few Griffins and Stingers were produced. 
+          This, along with Sunbeam's weapon manufacturing and the new electronics 
+          production (started in 3033), gave them some profit. Various mercenary 
+          units and the Taurian Defence Force were their customers.</font></div>
+        <div align="left"> </div>
+        <div align="left"><font color="#C0C0C0"><i></i></font> </div>
+        <div align="left"> <font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0"></font><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0"><br>
+          <br>
+          <br>
+          </font></div>
+        <div align="left"> 
+          <p><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0"><i><font color="#FFFFFF">3042</font></i> 
+            - In early 3042 the first self-designed Mech (two early Mangudai and 
+            an Apex design) came off the assembly lines.<br>
+            CE-employed pilots conducted non-combat field trials on Jamestown 
+            for several weeks. After testing various electronics systems and weapons, 
+            CE struck a deal with a minor mercenary unit. The three mechs and 
+            their pilots would accompany the mercs in a periphery operation, providing 
+            free reinforcements for the mercenaries and real combat tests for 
+            the CE Mechs. The Apex was nearly lost, (the pilot died) but the two 
+            Mangudai did relatively well, scoring 1 kill each. Upon return to 
+            CE, some fine-tuning was done and the final versions were complete.<br>
+            CE has been dealing with various mercenaries in this way ever since 
+            to test their prototypes.</font></p>
+          <p><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0"><i><br>
+            <font color="#FFFFFF">3056</font> -</i> Celsius forged a permanent 
+            contract in 3056 with the Tantrum Raiders, the company-sized mercenary 
+            unit they had been using most of the time for testing their prototypes. 
+            The unit is frequently heading out for pirate-hunts in the periphery 
+            for the TDF, trying out new Celsius designs in the process.</font></p>
+        </div>
+        <p><font color="#C0C0C0"><i><font face="Verdana, Arial, Helvetica, sans-serif" size="-1"><br>
+          <font color="#FFFFFF">3060-62</font> </font></i><font face="Verdana, Arial, Helvetica, sans-serif" size="-1">- 
+          Celsius had in the past got access to some of the Concordat's recovered 
+          Star League cache, and in 3060 they began to familiarize themselves 
+          (through trading with Capellan companies) with some of the newly recovered 
+          high-tech systems, such as extended-range lasers and PPC's. At this 
+          time, an extensive engineer and technician recruitment program was also 
+          executed.<br>
+          Some Marshals had been produced by Celsius, but new technology did not 
+          really come in to use in the production lines before the Trinity alliance 
+          was entered in 3062. Celsius promptly set up an R&amp;D (and espionage, 
+          as we've uncovered) office on Victoria, a prominent Capellan world. 
+          Shengli Arms and Trellis Electronics are located here, as well as the 
+          Victoria Academy of Arms and Technology and an old Star League research 
+          centre.</font></font></p>
+        <p><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0"><br>
+          <i><font color="#FFFFFF">3062</font></i> - At this time, Celsius were 
+          also looking to expand their production capabilities. It was decided 
+          that the new facilities would be built on Taurus, the Concordat capital 
+          and home of the &Eacute;cole Militaire. Celsius hoped that they would 
+          be able to headhunt some of the rising stars of the engineering universities 
+          and collaborate with the army academy when designing BattleMechs. Using 
+          lots of resources in the process (again, aided by the Taurian authorities) 
+          and working together with Shengli arms, the new plant with its heavy-class 
+          production line was completed within a year, and began to produce Warhammers. 
+          The legacy of this design can be clearly seen in Celsius' current designs.</font></p>
+        <div align="left"> 
+          <p><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0"><i><br>
+            <font color="#FFFFFF">3063-64</font> - </i> By now, Celsius was beginning 
+            to be well-known on Taurus, and the design division had slowly but 
+            surely grown with new recruits from the Taurian universities. The 
+            influx of new technology also triggered the creation of several new 
+            Celsius designs. <br>
+            In 3064, the Jamestown plant had been retooled for the new technology 
+            while old Warhammers and Thunderbolts were being refitted on Taurus. 
+            The new MAD-6 series was also in the works, and soon began to come 
+            off the assembly lines.</font></p>
+        </div>
+        <div align="left"> 
+          <p><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0">At 
+            the same time as they were retooling the Jamestown plant, Celsius 
+            began to look for opportunities to expand in to other parts of the 
+            Sphere. The founders were multinational businessmen and engineers, 
+            some of them from as far-off places like Andurien and Altair, and 
+            felt little need to confine themselves within the Trinity alliance. 
+            We also believe that they may have wanted to minimize the risk of 
+            losing control over the entire organization to armed conflict. Whether 
+            they feared the Federated Suns, Capellans, Civil War or all three 
+            is unknown.<br>
+            The prospect of selling Battlemechs to the ComGuards and the reborn 
+            FRR was indeed bright. Build sites on Grumium, Orestes and Tukayyid 
+            were toured, and the latter planet was chosen, after receiving the 
+            blessing of our blessed order.<br>
+            The Tukayyid factory was completed in late 3064. With our help, component 
+            contracts with various manufacturers were forged.<br>
+            Soon, the entire Design Division and part of the R&amp;D/Intel office 
+            on Victoria relocated to Tukayyid. We have since collaborated with 
+            Celsius Engineering in making some of their many designs that came 
+            out of this move, and some of the variants are exclusive to the ComGuards.</font></p>
+          <p><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0"><br>
+            <i><font color="#FFFFFF">3065</font> - </i>As a part of the Kuritan 
+            aid to the Outworld Alliance, they allowed and helped Celsius set 
+            up a small dedicated Dune Rider and Prowler-plant on Lushann. Draconis 
+            engineers are currently building the plant for Celsius, and will in 
+            return take a hefty portion of the income from 'Mech sales.</font><font color="#C0C0C0"><br>
+            <br>
+            <font face="Verdana, Arial, Helvetica, sans-serif" size="-1">All this 
+            retooling and expansion has strained Celsius' resources, though. The 
+            Tukayyid lines produce no more than about 20 'Mechs a year. Their 
+            Concordat production, also an average of 20 'Mechs, amounts to about 
+            8-9% of the TC's total Battlemech output. The Lushann factory will 
+            be capable of something similar.</font></font></p>
+        </div>
+      </blockquote>
+      <div align="left"> 
+        <p> <br>
+        <p align=center><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#FFFFFF"><b>Section 
+          Heads, Founders</b></font></p>
+      </div>
+      <blockquote> 
+        <div align="left"> <font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0"> 
+          </font> </div>
+        <div align="left"> 
+          <p><img src="http://www.home.no/slacker/ceimg/magnus.jpg" alt="User O.M., Celsius Engineering CEO - &quot;You made a WHAT?&quot;" align="right" width="92" height="135"><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#FFFFFF">User O.M.</font><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0">, 
+            current Celsius CEO. Nephew of Jermaine Magnus, the Circle Engineering 
+            CEO, and later joint Celsius CEO with Aaron Sollieux. Jermaine Magnus 
+            died in 3060, passing on the position to his nephew. </font> </p>
+        </div>
+        <p align=center>&nbsp;</p>
+        <p align=center>&nbsp;</p>
+        <p align=center>&nbsp;</p>
+        <img src="http://www.home.no/slacker/ceimg/sollieux.jpg" alt="Aaron Sollieux, Celsius Engineering CEO/Weapons Division Head  - &quot;What the hell is that four-legged thing in our courtyard?&quot;" align="left" width="92" height="126"> 
+        <p align=left><font size="-1" face="Verdana, Arial, Helvetica, sans-serif" color="#FFFFFF">Aaron 
+          Sollieux</font><font size="-1" face="Verdana, Arial, Helvetica, sans-serif" color="#CCCCCC"> 
+          was the Sunbeam Weapons CEO. He became joint Celsius CEO, and also continued 
+          to supervise the weapons manufacturing.<br>
+          Circle and Sunbeam had good vehicle- and weapons expertise, but lacked 
+          experience with BattleMechs, as most of Verboek HI's employees had been 
+          recruited by Vandenberg Mechanized and Pinard Ltd. Sollieux travelled 
+          to Solaris VII in 3029 and returned with Frederick Greylock, Niho Nakamura 
+          and a handful of Techs.</font><font size="-1" face="Verdana, Arial, Helvetica, sans-serif" color="#CCCCCC"><br>
+          Retired in 3058.</font></p>
+        <p align=center>&nbsp;</p>
+        <p align=center>&nbsp;</p>
+        <font size="-1" face="Verdana, Arial, Helvetica, sans-serif" color="#CCCCCC"><img src="http://www.home.no/slacker/ceimg/fedwick.jpg" alt="Arian Tarek, Marketing Chief - &quot;Frankly, I don't think there're big market possiblities for that.&quot;" align="right" width="97" height="128"> 
+        </font> 
+        <p align=left><font size="-1" face="Verdana, Arial, Helvetica, sans-serif" color="#FFFFFF">Arian 
+          Tarek</font><font size="-1" face="Verdana, Arial, Helvetica, sans-serif" color="#CCCCCC">, 
+          Tukayyid Section Head. His mother, Annah Tarek, was a wandering trader, 
+          originally of Andurien. She had been doing some business with Sunbeam 
+          Weapons, and when she heard of the expansion plans in 3030 she decided 
+          to settle down, as she was coming to age. She invested in Celsius and 
+          also headed the Marketing division, before retiring in 3050. Arian, 
+          then forty years old, took the position.<br>
+          When Celsius set up on Tukayyid, Tarek became the local plant chief.</font></p>
+        <p align=center>&nbsp;</p>
+        <p align=center>&nbsp;</p>
+        <font size="-1" face="Verdana, Arial, Helvetica, sans-serif" color="#CCCCCC"><img src="http://www.home.no/slacker/ceimg/greylock.jpg" alt="Benjamin Greylock, Design Division Head - &quot;It's a TwinUrban, Aaron.&quot;" align="left" width="88" height="171"> 
+        </font> 
+        <p align=left><font size="-1" face="Verdana, Arial, Helvetica, sans-serif" color="#FFFFFF">Benjamin 
+          Greylock</font><font size="-1" face="Verdana, Arial, Helvetica, sans-serif" color="#CCCCCC">, 
+          BattleMech Design Divisional Head. His older brother Frederick was the 
+          son of a Vining Engineering and Salvage Team (on Solaris VII) engineer. 
+          A talented young hotshot, he had a falling-out with his father. Looking 
+          for new grounds, he was recruited by Sollieux, excited at the prospect 
+          of working at a military 'Mech facility, rather than the arena-specialized 
+          VEST. He became the Master Tech, and in 3045 headed the new Design Division. 
+          <br>
+          In 3059 he went back to Solaris VII to find his younger brother and 
+          get him to join Celsius. After convincing Benjamin, they both travelled 
+          to Taurus. Frederick retired in 3063, while Benjamin was chosen to head 
+          the Tukayyid Design Division. Later on, the entire Design Division relocated 
+          to Tukayyid.</font></p>
+        <p align=center>&nbsp;</p>
+        <p align=center>&nbsp;</p>
+        <p><font size="-1" face="Verdana, Arial, Helvetica, sans-serif" color="#CCCCCC"><img src="http://www.home.no/slacker/ceimg/nakamura.jpg" alt="Hidetoshi Nakamura, R&amp;D/Intel Chief -&quot;The Capellans are going to love this.&quot;" align="right" width="94" height="121"> 
+          <font color="#FFFFFF">Hidetoshi Nakamura</font>, Research &amp; Development/Intelligence 
+          Chief. His father, Niho Nakamura, was an electronics engineer at Kurita 
+          Combine Munitions Corporations on Altair. In 3029 he had an affair with 
+          the plant chief's wife. After his boss found out, he barely escaped 
+          and eventually wound up on Solaris VII. Recruited by Sollieux in 3030. 
+          Started CE's electronics division in 3032, later became chief of the 
+          R&amp;D/Intel section on Victoria. Married on Jamestown in 3033, Hidetoshi 
+          Nakamura was born one year later. Grew up in the company, climbed the 
+          ranks, and was eventually chosen to be the R&amp;D chief on Tukayyid.<br>
+          </font> </p>
+        <p align=center>&nbsp;</p>
+        <p align=center>&nbsp;</p>
+        <font size="-1" face="Verdana, Arial, Helvetica, sans-serif" color="#CCCCCC"><img src="http://www.home.no/slacker/ceimg/shannon.jpg" alt="Telvira Shannon, Field Consultant/Guard Commander -&quot;Well, it's not bad for a garrison mech. You're not hopeless after all, Ben.&quot;" align="left" width="97" height="115"> 
+        </font> 
+        <p align=left><font size="-1" face="Verdana, Arial, Helvetica, sans-serif" color="#FFFFFF">Telvira 
+          Shannon</font><font size="-1" face="Verdana, Arial, Helvetica, sans-serif" color="#CCCCCC">, 
+          Guard Force Commander. Has risen through the ranks through her skill 
+          (and the early deaths of her superiors) to eventually take command over 
+          the Tantrum Raiders. The Guard Force/prototype testers have always been 
+          working closely with the Design Division, but this has been difficult 
+          in latter years since all of the new designs are produced at the Tukayyid 
+          plant only. It is possible that the unit will relocate once the current 
+          contract with the TDF expires.</font></p>
+        <p align=center>&nbsp;</p>
+        <p align=center>&nbsp;</p>
+        <p align=center><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0"><b><font color="#FFFFFF">Guard 
+          Force </font></b></font></p>
+        <div align="left"> 
+          <p><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0">&quot;The 
+            Tantrum Raiders&quot;<br>
+            CO: Major Telvira Shannon.<br>
+            XO: Captain Shido Lanfair.<br>
+            Force strength: 1 Light Co, 1 Medium/Heavy Co, 1 Light/Medium Vehicle 
+            Co<br>
+            </font> </p>
+        </div>
+        <div align="left"><font face="Verdana, Arial, Helvetica, sans-serif" size="-1" color="#C0C0C0"> 
+          The Tantrum Raiders are not really a guard force, as they are out on 
+          periphery missions most of the time. Celsius need not worry too much 
+          about raids hitting the Hyades cluster or Tukayyid, and have only stationary 
+          defences and a few light vehicles at each plant.<br>
+          They primarily use fast &#145;Mechs, and are frequently sent on force 
+          recon missions against pirates in the the new colony region. This unit 
+          has, since their founding in 3036, operated solely in this sector of 
+          the sphere, and has relied on using dropships of the TDF, or larger 
+          mercenary units. The unit was refitted with new technology in 3063 by 
+          Celsius, and the unit as a whole has regular battle experience.</font></div>
+      </blockquote>
+      <p> 
+      <p> 
+      <hr size=2 width="80%" align=center>  <br><div align="left"><font color="#FFFFFF" size="-2" face="Verdana, Arial, Helvetica, sans-serif">Note that this is also my catch-all armory. 
+	      One will find OmniMechs from three different houses, Star League conventional fighters and a WoB Heavy Cruiser. In fact, do not expect 
+	      many designs connected to the armory. (There are already rather many considering the relatively short lifespan of some of Celsius'
+      facilities.)</font></div>
+    </td>
+  </tr>
+</table></TD>
+  </TR>
+</TABLE>
+<BR>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=6 CLASS="Header">BattleMechs</TD>
+  </TR>
+
+  <TR>
+    <TD CLASS="ColumnHeader">BattleMech Name</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Tonnage</TD>
+    <TD CLASS="ColumnHeader">Technology</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Level</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">TRO</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rvw</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1463');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1463')">
+    Tiermes-TES-1M</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>35</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+    <TD ALIGN="CENTER" NOWRAP>3025</TD>
+    <TD ALIGN="CENTER" NOWRAP>4</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1462');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1462')">
+    Dawn Hawk-DNK-3T</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>35</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1453');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1453')">
+    Mangudai-MG-M31</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>35</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3060</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1470');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1470')">
+    Hermes IV-H1</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>40</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1455');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1455')">
+    Ripper-RI-2C</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>40</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3060</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1475');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1475')">
+    Trebuchet-TBT-7N</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>50</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+    <TD ALIGN="CENTER" NOWRAP>3025</TD>
+    <TD ALIGN="CENTER" NOWRAP>4</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1460');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1460')">
+    Dune Rider-DNR-3DE</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>50</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3060</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1464');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1464')">
+    Mongrel-MGR-7N</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>50</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>4</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1452');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1452')">
+    Cuirassier-CRR1-O</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>55</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1467');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1467')">
+    Silenus-SL-5N</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>55</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1451');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1451')">
+    Shadow Hawk-SHD-5L</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>55</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3055</TD>
+    <TD ALIGN="CENTER" NOWRAP>5</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1459');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1459')">
+    TwinUrban-UM-R90</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>60</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+    <TD ALIGN="CENTER" NOWRAP>3026</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1466');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1466')">
+    Frost Wyrm-FW8-A</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>60</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3060</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1469');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1469')">
+    Jagdhund-JH-5D</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>60</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1471');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1471')">
+    Arquebuseur-ARQ-5D</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>60</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1454');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1454')">
+    Triad-TRI-A3D</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>65</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3060</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1457');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1457')">
+    Mortequis-MTQ-1A</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>65</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>2750</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1476');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1476')">
+    Warhammer-WHM2-OKP</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>70</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1474');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1474')">
+    Reaver-RVR-1L</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>75</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+    <TD ALIGN="CENTER" NOWRAP>3025</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1468');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1468')">
+    Ling Guan-LG1-O</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>75</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1478');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1478')">
+    Reaver-RVR-3L</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>75</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3050</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1477');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1477')">
+    Marauder-MAD-4S</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>75</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3050</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1472');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1472')">
+    Marauder-MAD-6C</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>75</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3060</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1458');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1458')">
+    Knightmare-KN-5-MAE</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>75</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>2750</TD>
+    <TD ALIGN="CENTER" NOWRAP>6</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1473');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1473')">
+    Diomedes-D1</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>85</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1465');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1465')">
+    Rager-RGR-2E</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>85</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3060</TD>
+    <TD ALIGN="CENTER" NOWRAP>3</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1456');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1456')">
+    Templar (Mods)-TLR1-O</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>85</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1461');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1461')">
+    Kisai-KSA-2A</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>85</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3055</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+  </TR>
+
+</table>
+<BR>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=6 CLASS="Header">Fighter</TD>
+  </TR>
+
+  <TR>
+    <TD CLASS="ColumnHeader">Fighter Name</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Tonnage</TD>
+    <TD CLASS="ColumnHeader">Technology</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Level</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">TRO</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rvw</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/Aerospace/FighterInfo.asp?ID=21');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/Aerospace/FighterInfo.asp?ID=21')">
+    Harrier-IX</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>20</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+    <TD ALIGN="CENTER" NOWRAP>2750</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/Aerospace/FighterInfo.asp?ID=22');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/Aerospace/FighterInfo.asp?ID=22')">
+    Hawkeye-F/R</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>30</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/Aerospace/FighterInfo.asp?ID=77');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/Aerospace/FighterInfo.asp?ID=77')">
+    Chasseur-CHS-5R</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>65</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>0</TD>
+  </TR>
+
+</table>
+<BR>
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD COLSPAN=6 CLASS="Header">Spaceships</TD>
+  </TR>
+
+  <TR>
+    <TD CLASS="ColumnHeader">Spaceship Name</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Tonnage</TD>
+    <TD CLASS="ColumnHeader">Technology</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Level</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">TRO</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rvw</TD>
+  </TR>
+
+  <TR CLASS="MainRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'MainRow';"
+		onClick =	"startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=4');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=4')">
+    Gepard-Mk.I</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>7,900</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+  <TR CLASS="AltRow"
+		onMouseOver = "this.className = 'Highlight';"
+		onMouseOut =  "this.className = 'AltRow';"
+		onClick =	"startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=51');">
+    <TD WIDTH=60%><A HREF="javascript:startPopUp('/TRO/Spaceship/ShipInfo.asp?ID=51')">
+    Claimh Solais Class Heavy Cruiser-Mk.I</A></TD>
+    <TD ALIGN="CENTER" NOWRAP>950,000</TD>
+    <TD NOWRAP>Inner Sphere</TD>
+    <TD ALIGN="CENTER" NOWRAP>2</TD>
+    <TD ALIGN="CENTER" NOWRAP>3067</TD>
+    <TD ALIGN="CENTER" NOWRAP>1</TD>
+  </TR>
+
+</table>
+
+<br>
+<table border="0" cellpadding="2" cellspacing="1" width="800" Class="S7Table">
+
+  <TR>
+    <TD CLASS="Header" COLSPAN=4>User Reviews</TD>
+  </TR>
+  <TR>
+    <TD CLASS="ColumnHeader">User</TD>
+    <TD CLASS="ColumnHeader" ALIGN="CENTER">Rating</TD>
+    <TD CLASS="ColumnHeader" ALIGN="RIGHT">Posted</TD>
+    <TD CLASS="ColumnHeader" ALIGN="RIGHT">Updated</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=2114">Hawk Reaper</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>0</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>1/7/2005</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="MainRow">
+    <TD COLSPAN=4>I'd like to know how you did all that formatting stuff for the Armory description, (mostly so I could employ it but...)</TD>
+  </TR>
+
+  <TR CLASS="AltRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=1925">Lycaon</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>0</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>10/12/2004</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=4>Wow nice armory you got here, i see im a bit late to the party but what do you expect im new. = )Have a bunch of really solid unique designs keep'em comin.</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=408">Ice Hellion</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>0</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>7/21/2004</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="MainRow">
+    <TD COLSPAN=4>Impressive designs coming from a well documented armory.<BR>Keep up the good work (I hope mine would be as much documented as this one).</TD>
+  </TR>
+
+  <TR CLASS="AltRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=1157">Knightmare</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>0</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>4/27/2004</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="AltRow">
+    <TD COLSPAN=4>This armory is like many of its designs, a pure work of Art! Keep the good stuff coming my friend!<BR>cheers <BR><BR>Knightmare</TD>
+  </TR>
+
+  <TR CLASS="MainRow">
+    <TD CLASS="SmallText" WIDTH=80%><A HREF="/Members/MemberProfile.asp?ID=828">Lars</A></TD>
+	<TD CLASS="SmallText" ALIGN="CENTER" NOWRAP>0</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>11/11/2003</TD>
+    <TD CLASS="SmallText" ALIGN="RIGHT" NOWRAP>&nbsp;</TD>
+  </TR>
+  <TR CLASS="MainRow">
+    <TD COLSPAN=4>Well written armory. With this much information (ala whos who in the company) a GM could easily integrate this company in a MW roleplaying campaign.</TD>
+  </TR>
+</TABLE>
+<BR>

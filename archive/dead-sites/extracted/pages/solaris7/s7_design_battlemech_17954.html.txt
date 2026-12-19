@@ -1,0 +1,155 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=17954
+WAYBACK CAPTURE: 20130202091906
+FILE: pages/solaris7/s7_design_battlemech_17954.html
+TITLE: Fathom FAH-1m
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #17954
+SUNDAY, JANUARY 27, 2013
+134 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=17954 ]
+Fathom FAH-1m
+Level: Custom Level 2 / 3060
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 30 Tons
+Designer: Apo
+Armory: Apex LTD
+Fathom FAH-1m
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3070 |
+Earliest Production Year: | 3067 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 240 Light Fusion Engine |
+Cruising Speed: | 86.4 km/h |
+Maximum Speed: | 129.6 km/h |
+Jump Jets: | Unknown |
+Jump Capacity: | 0 meters |
+Armor: | Unknown Light Ferro-Fibrous |
+Armament: |
+7.00 tons of pod space. |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+Every army needs a recon/electronic mech and the Fathom is just that.
+The staple of Apex designs is to be survivable and the unit aims to do that. It mounts the maximum armor possible for a 30 ton mech. It is fast, allowing it to engage and disengage quickly and it has a decent amount of pod space.
+Each loadout is designed for a different type of use probe, assault, firesupport, extended operation.
+Technology Base: | Inner Sphere | 30.00 tons |
+Chassis Config: | Biped | Cost: | 4,781,563 C-Bills |
+BV2: | 526 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 1.50 |
+Internal Locations: 4 LT, 2 RT, 4 LA, 4 RA |
+Engine: | 240 | Light Fusion Engine | 9.00 |
+Walking MP: | 8 |
+Running MP: | 12 |
+Jumping MP: | 0 |
+Heat Sinks: | 10 (20) - Double (9 in engine) | 0.00 |
+Heat Sink Locations: 1 RT |
+Gyro: | Standard | 3.00 |
+Cockpit: | Standard | 3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: | 105 points - Light Ferro-Fibrous | 6.50 |
+Armor Locations: 2 LT, 1 RT, 1 LA, 1 RA, 1 LL, 1 RL |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 10 | 15 |
+Center Torso (rear): | | 5 |
+R/L Torso: | 7 | 11 |
+R/L Torso (rear): | | 3 |
+R/L Arm: | 5 | 10 |
+R/L Leg: | 7 | 14 |
+Configuration PRIME | Cost: | 5,687,988 C-Bills |
+BV2: | 885 | Tech Rating/Era Availability: | E/X-X-E |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Medium Pulse Laser | RA | 4 | 1 | 2.00 |
+ER Medium Laser | LA | 5 | 1 | 1.00 |
+Guardian ECM Suite | RT | 0 | 2 | 1.50 |
+Targeting Computer | LT | -- | 1 | 1.00 |
+Beagle Active Probe | CT | 0 | 2 | 1.50 |
+Equipment | | | Mass |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Heat Sinks: | 10 (20) | 0.00 |
+Heat Sink Locations: 1 RT |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 4 | Points: 9 |
+8 | 2 | 2 | 0 | 0 | 1 | 0 | Structure: 2 | |
+Special Abilities: OMNI, PRB, RCN, ECM, ENE, SRCH, ES, SEAL, SOA |
+Configuration ALPHA | Cost: | 5,275,400 C-Bills |
+BV2: | 958 | Tech Rating/Era Availability: | E/X-X-E |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+ER PPC | RA | 15 | 3 | 7.00 |
+Equipment | | | Mass |
+Actuators: L: SH+UA+LA+H    R: SH+UA |
+Heat Sinks: | 10 (20) | 0.00 |
+Heat Sink Locations: 1 RT |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 4 | Points: 10 |
+8 | 1 | 1 | 1 | 0 | 1 | 0 | Structure: 2 | |
+Special Abilities: OMNI, ENE, SRCH, ES, SEAL, SOA |
+Configuration BETA | Cost: | 5,281,738 C-Bills |
+BV2: | 1,081 | Tech Rating/Era Availability: | E/X-X-E |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+2 Medium Lasers | RA | 6 | 2 | 2.00 |
+2 Medium Lasers | LA | 6 | 2 | 2.00 |
+ER Medium Laser | RT | 5 | 1 | 1.00 |
+Medium Pulse Laser | LT | 4 | 1 | 2.00 |
+Equipment | | | Mass |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Heat Sinks: | 10 (20) | 0.00 |
+Heat Sink Locations: 1 RT |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 4 | Points: 11 |
+8 | 4 | 4 | 0 | 0 | 1 | 0 | Structure: 2 | |
+Special Abilities: OMNI, ENE, SRCH, ES, SEAL, SOA |
+Configuration DELTA | Cost: | 5,320,738 C-Bills |
+BV2: | 654 | Tech Rating/Era Availability: | E/X-X-E |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Medium Pulse Laser | RA | 4 | 1 | 2.00 |
+Light Machine Gun | LA | 0 | 1 | 0.50 |
+Light Machine Gun | LT | 0 | 1 | 0.50 |
+Beagle Active Probe | CT | 0 | 2 | 1.50 |
+B-Pod | RL | 0 | 1 | 1.00 |
+A-Pod | LL | 0 | 1 | 0.50 |
+@LMG (1/2) (100) | LT | -- | 1 | 0.50 |
+Equipment | | | Mass |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Heat Sinks: | 10 (20) | 0.00 |
+Heat Sink Locations: 1 RT |
+CASE Locations: 1 LT | 0.50 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 4 | Points: 7 |
+8 | 1 | 1 | 0 | 0 | 1 | 0 | Structure: 2 | |
+Special Abilities: OMNI, PRB, RCN, CASE, SRCH, ES, SEAL, SOA |
+Configuration C | Cost: | 5,187,813 C-Bills |
+BV2: | 843 | Tech Rating/Era Availability: | E/X-X-E |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+MML-3 | RA | 2 | 2 | 1.50 |
+ER Medium Laser | RA | 5 | 1 | 1.00 |
+MML-3 | LA | 2 | 2 | 1.50 |
+ER Medium Laser | LA | 5 | 1 | 1.00 |
+@MML-3 (LRM) (40) | RT | -- | 1 | 1.00 |
+@MML-3 (SRM) (33) | LT | -- | 1 | 1.00 |
+Equipment | | | Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: | 10 (20) | 0.00 |
+Heat Sink Locations: 1 RT |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 4 | Points: 8 |
+8 | 2 | 2 | 1 | 0 | 1 | 0 | Structure: 2 | |
+Special Abilities: OMNI, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+1/28/2013
+Donteras
+I would have preferred a little more in the way of explanations about the intended use of the configs. One is a probe. One is for assault. One is for fire support. One is for extented operation, even tho the ones with ammo have quite a lot. So which is which and what is the fifth config meant for? I know that I could figure it out for myself, but I dislike doing that since I tend to think differently from other people.
+1/28/2013
+Ogre4Hire
+Not mounting a TAG in any of its configurations is a bit of a liability. And it's got something of an overabundance of medium lasers throughout its configs- a little more diversity would be nice, it's kind of boring right now.

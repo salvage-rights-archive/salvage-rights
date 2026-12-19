@@ -1,0 +1,303 @@
+SOURCE: http://www.solaris7.com:80/TRO/BattleMech/BattleMechInfo.asp?ID=5416
+WAYBACK CAPTURE: 20050122044454
+FILE: pages/solaris7/s7_design_battlemech_5416.html
+TITLE: Red Cobra  RDC-989
+
+Red Cobra-RDC-989 : Solaris7 BattleMech Technical Readout
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #5416
+WEDNESDAY, JUNE 30, 2004
+UPDATE: 7/3/2004
+139 DOWNLOADS
+Red Cobra  RDC-989 |
+Level: |
+Custom Level 2 / 3060 |
+Role: |
+Command |
+Technology: |
+Clan Biped |
+Tonnage: |
+85 Tons |
+Designer: |
+Jordan |
+Armory: |
+Spectre Mechworks |
+Red Cobra DBM (The Drawing Board) File
+|
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 255 |
+13T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+2 MP |
+C Double Heat Sinks: |
+13 [26] |
+3T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+8.5 |
+14 |
+Head |
+3 |
+9 |
+Center Torso |
+27 |
+38/16 |
+L/R Torso |
+18 |
+22/9 |
+L/R Arm |
+14 |
+17 |
+L/R Leg |
+18 |
+32 |
+|
+BATTLEROM IMAGE FEBRUARY 1, 3058 |
+** FOR THE WATCH USE ONLY ** |
+|
+|
+|
+Faction Availability |
+All Factions |
+|
+Standard |
+Battle Value: |
+2409 |
+|
+C-Bill Cost: |
+8,908,860 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C Gauss Rifle |
+RA |
+6 |
+12 |
+2 |
+Ammo (Gauss Rifle) 8 |
+RA |
+2 |
+2 |
+1 |
+C Gauss Rifle |
+LA |
+6 |
+12 |
+2 |
+Ammo (Gauss Rifle) 8 |
+LA |
+2 |
+2 |
+1 |
+C Heavy Medium Laser |
+RT |
+2 |
+1 |
+1 |
+C Heavy Medium Laser |
+LT |
+2 |
+1 |
+1 |
+C Double Heat Sink |
+RT |
+2 |
+1 |
+1 |
+Jump Jets |
+RT |
+1 |
+1 |
+1 |
+Jump Jets |
+LT |
+1 |
+1 |
+1 |
+C LRM-15 |
+RT |
+2 |
+3.5 |
+1 |
+Ammo (LRM-15) 8 |
+RT |
+1 |
+1 |
+1 |
+C Streak SRM-6 |
+LT |
+2 |
+3 |
+1 |
+Ammo (Streak SRM-6) 15 |
+LT |
+1 |
+1 |
+1 |
+C Double Heat Sink |
+RT |
+2 |
+1 |
+1 |
+C Double Heat Sink |
+LT |
+2 |
+1 |
+VALIDATED |
+Totals |
+|
+34 |
+40.5 |
+|
+Overview: |
+The Red Cobra is a New Mech, designed by clan Steel Viper and Stolen by Spectre Mechworks. Seeing production in the early 3050's, the Red Cobra is a Deadly and Fierce Opponent to all mechs. This 85-ton man-walker can annihalate mechs larger than it in seconds flat, and proves useful as a command Mech. It's Small Triangular head is a small target indeed, and it's imposing posture can strike fear in most pilots. It's 2 Heavy Medium Laser Cannons in the Chest are a fright to see, and it dominates from both Long- and Short - ranges, optimizing it's lethality on the battlefield. Truly, the Red Cobra is a sight to behold - for the time being, that is. |
+Capabilities: |
+The Red Cobra is an all-ranges mech that can dominate from close up and far away. It's 2 Gauss Rifles are potent from afar, and it's Heavy Medium Lasers dominate up close, while the 2 missile systems support accordingly. The mech has jump jets, making it a maneuverable assault that has a thing for getting in an out of a fight quickly. |
+Configuration / Variants: |
+Though the Clan Gauss, Heavy Medium Laser, and LRM15 and SSRM6 variants are popular, some rogue models have been outfitted with Lighter Luxor Ballistic Autocannons, 2 LRM Launchers, or larger lasers. The most Popular of these alternatives is the Quadruple Extended Long Range Laser Variant, paired with Double Streak Short Range Missiles and double Machine Gun Arrays. The arm Guns were changed into a different sense on these models, making them look slightly different. |
+Battle History: |
+The Red Cobra is known moreover as a command mech, and since Generals and leaders in the armies it's deployed in are the ones usually seen piloting it, the Red Cobra has a reputation for heralding more forces to it's name. Used prominantly in the FedCom civil war, it's been known to get on the nerves of some Lyran commanders and Steiner forces altogether. Though it's not used for a frequent fighter, it does show toughness when it does. |
+Deployment: |
+The Red Cobra is deployed almost exclusivley among Red Spectre, a Mercenary unit in the Inner Sphere, especially to the esteemed leader. Though taken by the Word of Blake in earlier fights, it also makes a prominent appearance in the ranks of ComStar forces. It's been rumored that the Lyran Alliance is warming up to this design also. |
+Critical Hit Table |
+Left Arm
+1. Shoulder
+2. Upper Arm Actuator
+3. Lower Arm Actuator
+4. Hand Actuator
+5. Gauss Rifle
+6. Gauss Rifle
+1. Gauss Rifle
+2. Gauss Rifle
+3. Gauss Rifle
+4. Gauss Rifle
+5. Ammo (Gauss Rifle) 8
+6. Ammo (Gauss Rifle) 8
+|
+Head
+1. Life Support
+2. Sensors
+3. Cockpit
+4. Roll Again
+5. Sensors
+6. Life Support
+|
+Right Arm
+1. Shoulder
+2. Upper Arm Actuator
+3. Lower Arm Actuator
+4. Hand Actuator
+5. Gauss Rifle
+6. Gauss Rifle
+1. Gauss Rifle
+2. Gauss Rifle
+3. Gauss Rifle
+4. Gauss Rifle
+5. Ammo (Gauss Rifle) 8
+6. Ammo (Gauss Rifle) 8
+|
+Left Torso
+1. Heavy Medium Laser
+2. Heavy Medium Laser
+3. Jump Jets
+4. Streak SRM-6
+5. Streak SRM-6
+6. Ammo (Streak SRM-6) 15
+1. Double Heat Sink
+2. Double Heat Sink
+3. Roll Again
+4. Roll Again
+5. Roll Again
+6. Roll Again
+|
+Center Torso
+1. Fusion Engine
+2. Fusion Engine
+3. Fusion Engine
+4. Gyro
+5. Gyro
+6. Gyro
+1. Gyro
+2. Fusion Engine
+3. Fusion Engine
+4. Fusion Engine
+5. Roll Again
+6. Roll Again
+|
+Right Torso
+1. Heavy Medium Laser
+2. Heavy Medium Laser
+3. Double Heat Sink
+4. Double Heat Sink
+5. Jump Jets
+6. LRM-15
+1. LRM-15
+2. Ammo (LRM-15) 8
+3. Double Heat Sink
+4. Double Heat Sink
+5. Roll Again
+6. Roll Again
+|
+Left Leg
+1. Hip
+2. Upper Leg Actuator
+3. Lower Leg Actuator
+4. Foot Actuator
+5. Roll Again
+6. Roll Again
+|
+|
+Right Leg
+1. Hip
+2. Upper Leg Actuator
+3. Lower Leg Actuator
+4. Foot Actuator
+5. Roll Again
+6. Roll Again
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+MajorTom |
+0 |
+7/6/2004 |
+|
+James, Clan mechs come with CASE automatically, and it doesn't take up any crit spaces so it's kinda pointless to list it.
+Overall, not bad. The arm armor is quite light though to protect those volatile Gauss Rifles, you should move some from the legs to the arms to better protect them. Otherwise this is a nice design, and the std engine is a nice touch on a Clan mech. |
+James the Dark |
+0 |
+7/3/2004 |
+|
+Why X-tech? Why not simply Clan? It would simplify things...
+My biggest concern is your very present lack of CASE equipment (You have to list it in your armament when X-teching), meaning if you take a critical hit on that gauss rifle, you're 'Mech is dead (transfer damage to torso, touch off ammo, bye-bye).
+Standard heat sinks AND heavy lasers? What were you thinking? |
+Jordan |
+0 |
+6/30/2004 |
+|
+Note: Do NOT download the DBM File, it is Incorrect. I will find some way of taking that off. |

@@ -1,0 +1,265 @@
+SOURCE: http://www.solaris7.com:80/TRO/Aerospace/FighterInfo.asp?ID=552
+WAYBACK CAPTURE: 20080531171648
+FILE: pages/solaris7/s7_design_fighter_552.html
+TITLE: Revenant RVM-TR
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #552
+MONDAY, MAY 26, 2008
+33 DOWNLOADS
+Revenant RVM-TR |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Aerospace |
+Tonnage: |
+65 Tons |
+Designer: |
+Toodles |
+Armory: |
+Catalyst industries |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Davion |
+Inner Sphere |
+|
+House Kurita |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Magnusson |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+House Steiner-Davion |
+Inner Sphere |
+|
+JarnFolk |
+Inner Sphere |
+|
+New Star League |
+Inner Sphere |
+|
+Nueva Castile |
+Inner Sphere |
+|
+Word of Blake |
+Inner Sphere |
+|
+BATTLEROM IMAGE MAY 10, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Revenant RVM-TR |
+Tech: |
+Inner Sphere / 3067 |
+Vessel Type: |
+Aerospace Fighter |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+65 tons |
+Length: |
+18 meters |
+Power Plant: |
+325 Fusion |
+Safe Thrust: |
+7 |
+Maximum Thrust: |
+11 |
+Armor Type: |
+Ferro-aluminum |
+Armament:
+1 ER PPC
+2 Large Laser
+2 Medium Pulse Laser
+Overview:
+One of the First produced Aircraft on the Catalyst industries site, the Revenant is Easy to Manufacture, and keep in repair, Despite its Elegant Appearance. First Manufactured around 3060, the Revenant has shown Many improvements over its original Version, which mount 10 medium lasers a wing, Plus the ER PPC, which gave it scattered firepower, plus insane heat. upon seeing that Dubious issue, the entire craft has been refitted to support long range engagements and Hunt down Mechs, even though it has unsuperior firepower to some.
+Capabilities:
+By Mounting a ER PPC in the Nose, Designers are able to provide a Logn range punch only rivaled by the Tremendous Gauss rifle, a loss if put on the Design. Since the ER PPC has such a long range, it has difficulty being used in close quarters. to solve this, dual Large Lasers are placed in the wings to provide a fall back weapon if such a situation ever happens. Having less firepower than the PPC system itself, it gains a bonus from not generating as much heat, and being able to be used in close quarters. As a final measue of Close quarters combat, 2 Medium Pulse lasers are added for in air combat or to remove infantry from the Battlefield, or as a last resort weapon.
+Although somewhat light on weapons, it is heavily armored and boasts 106% of armor, which allows to withstand the Heat of combat for a while before going back for repairs. a top speed of   110 kilometers an hour is present on the Revenant, which allows it to get from Point A to Point B almost as fast as lighter designs.
+Battle History:
+Currently numerous Deployments of the Revenant have occured, But none are important enough to record.
+Variants:
+So far one variants exists. it exchanges the Wing mounted large lasers And Pulse lasers for dual Large Pulse lasers, one in each wing, which gives it incredible firepower in close range combat.
+Being mentioned Earlier, the prototype variant mounted 4 medium lasers and 6 ER medium lasers, plus the Nose Mounted ER PPC. this variant quickly became unpopular with pilots, because it had high heat and firepower that was too scattered around. after 3 or so deployments, this variant was decomissioned because of lack of sales to generally anyone.
+A last Variant mounts 4 Wing rmounted ER Large Lasers, plus a nose mounted Medium laser, gives this variant incredible medium range firepower, at the cost of heat efficiency.
+Notable Vessels & Crews:
+Classified, due to the safety of the pilots.
+Deployment
+Almost immediately, several were shipped out to both the Lyran alliance and the Federated Suns for use,   as well as some mercenary units, who can afford these   due to the Relative low cost of the Revenant. as the Sales of the Revenant increased, so did its deployments, and as such its reputation began to grow to new level, reaching such that to the point that near every great house has a least 2 lances of Revenants in service.
+It is common to see groups of these aerospace fighter in packs of 3 or more,   and encouters where Revenants take on lances of mechs succesfully are becoming more common, suggesting the use of More Anti Aircraft Batteries, which have been reapearring at a fast rate.
+Class/Model/Name: |
+Revenant RVM-TR |
+Mass: |
+65 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+325 Fusion |
+23.50 |
+Engine Shielding: |
+|
+.00 |
+Structural Integrity: |
+7 |
+.00 |
+Safe Thrust: |
+7 |
+|
+Maximum Thrust: |
+11 |
+|
+Heat Sinks: |
+12 Double |
+2.00 |
+Fuel: |
+|
+4.00 |
+Cockpit & Attitude Thrusters: |
+|
+3.00 |
+Armor Factor: |
+206 Ferro-aluminum |
+11.50 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Nose: |
+|
+70 |
+|
+|
+|
+|
+|
+Left / Right Wings: < td> |
+|
+51 / 51 |
+|
+|
+|
+|
+|
+Aft: |
+|
+34 |
+|
+|
+|
+|
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+1 ER PPC |
+Nose |
+10 |
+10 |
+10 |
+-- |
+15 |
+7.00 |
+1 Large Laser |
+LW |
+8 |
+8 |
+-- |
+-- |
+8 |
+5.00 |
+1 Large Laser |
+RW |
+8 |
+8 |
+-- |
+-- |
+8 |
+5.00 |
+1 Medium Pulse Laser |
+LW |
+6 |
+-- |
+-- |
+-- |
+4 |
+2.00 |
+1 Medium Pulse Laser |
+RW |
+6 |
+-- |
+-- |
+-- |
+4 |
+2.00 |
+TOTALS: |
+|
+|
+|
+|
+|
+39 |
+65.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+4,089,988 C-Bills |
+Battle Value: |
+1,351 |
+Cost per BV: |
+3,027.38 |
+Weapon Value: |
+1,831 (Ratio = 1.36) |
+Damage Factors:     |
+SRDmg = 22; MRDmg = 12; LRDmg = 2; ERDmg = 0 |
+BattleForce2: |
+MP: 7N,    Armor/Structure: 5 / 0 |
+|
+Damage PB/M/L: 3/2/1,    Overheat: 1 |
+|
+Class: FM,    Point Value: 14 |
+|

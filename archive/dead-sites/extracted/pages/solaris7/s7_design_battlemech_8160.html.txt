@@ -1,0 +1,121 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8160
+WAYBACK CAPTURE: 20071014043550
+FILE: pages/solaris7/s7_design_battlemech_8160.html
+TITLE: Harbinger Alpha II
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8160
+TUESDAY, MARCH 27, 2007
+110 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8160]
+|
+Harbinger Alpha II |
+Level: |
+Custom Level 3 / 3055 |
+Technology: |
+Clan Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+StarColonel |
+Armory: |
+StarCorp Advanced Battlemech Division |
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER 25, 3055 |
+** FOR LOKI USE ONLY ** |
+|
+|
+Alpha II Harbinger
+Chassis: Endo Steel
+Power Plant: 400 XXL
+Cruising Speed: 43
+Maximum Speed: 64.5
+Jump Jets: none
+Jump Capacity: none
+Armor: Hardened
+Armament:
+4 ER Large Lasers
+Manufacturer: StarCorp Industries
+Primary Factory: Son Hoa
+Communications System: Unknown
+Targeting and Tracking System: Unknown with Special Targeting Computer
+Overview:
+The Harbinger AlphaII is the forerunner and announcer of what is
+to come of the New Star League Defence Force.
+There movement is the call to War, there mechwarriors are a
+Beacon to the faithful, and there Presence is the DOOM of Heretics
+and Unbelievers.
+A Harbinger is the true prophet of the Star League with the Power
+of Destruction. As the forerunner of the Star League, they burn away
+the impurities of any heretic who dares to gaze upon them. Sent forth
+to cleans out evil and corruption. these mechs are to be the building
+blocks of the true Star League Defence Force.
+Capabilities:
+Mounting only long range weapons with a targeting computer, this
+menacing assault mech was built as a long range assault platform.
+inconjuction with its longrange weapons the harbinger also carries 38
+tons of hardened armor, making it one of the most heavily armoured
+assault mechs in production. Slow moving but still agile, the
+harbinger counts on longrange weapons to destroy its enemy's before
+they can take advantage of its slower mobility. but even when the
+enemy closes the distance, the harbinger is still highly protected.
+Taking full advantage of its hardened armor. This mech was built to
+remain on the battle field long after most mechs are destroyed or
+removed from battle for repairs or resupply. With only energy weapons
+the harbinger can last longer in battle before it has to be repaired.
+Deployment:
+Both variants are currently deployed in the frosthound
+protectorate on the plant Son Hoa. as far as it is known these were
+the only two units to be produced...
+Variants:
+Only one other variant is known and that is the harbinger A
+Alpha II Harbinger
+Technology Base: - Clan - Level 3
+Equipment        Mass
+Internal Structure: - EndoSteel    5
+Engine:        400 XXL  17.5
+Walking MP: 4
+Running MP: 5
+Jumping MP: 0
+Heat Sinks:    22(44) - Double    12
+Gyro:      4
+Cockpit:   3
+Armor Factor:  307 - Hardened  38.38
+Internal  Armor
+Structure  Value
+Head    3        9
+Center Torso   31       47
+Center Torso(rear)      15
+R/L Torso      21       32
+R/L Torso(rear) 10
+R/L Arm        17       34
+R/L Leg        21       42
+Weapons and Ammo     Location   Critical  Tonnage
+ER Large Laser  LA  1        4
+ER Large Laser  LA  1        4
+ER Large Laser  RA  1        4
+ER Large Laser  RA  1        4
+Targeting Computer      RT  4        4
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Prince of Darkness |
+1 |
+4/27/2007 |
+|
+Not worth it at all. Bad; it has no reason to the Level 3 tech, the power is low...not good at all. |
+Ice Hellion |
+0 |
+4/4/2007 |
+|
+Decent firepower but it lacks a bit in diversity or in character.
+Reverting to lvl 2 tech might help you to provide what is lacking. |
+|

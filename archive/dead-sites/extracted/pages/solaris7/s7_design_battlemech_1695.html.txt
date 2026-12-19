@@ -1,0 +1,207 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1695
+WAYBACK CAPTURE: 20050416172334
+FILE: pages/solaris7/s7_design_battlemech_1695.html
+TITLE: Morrigan MRG-1AN
+
+Morrigan - MRG-1AN : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1695
+TUESDAY, OCTOBER 21, 2003
+UPDATE: 1/22/2005
+47 DOWNLOADS
+Morrigan MRG-1AN |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+70 Tons |
+Designer: |
+Gremlin |
+Armory: |
+Crater MechWorks Ltd. |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE AUGUST 18, 3061 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 280 |
+8T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+18 [36] |
+8T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+7 |
+14 |
+Head |
+3 |
+9 |
+Center Torso |
+22 |
+32/12 |
+L/R Torso |
+15 |
+20/10 |
+L/R Arm |
+11 |
+22 |
+L/R Leg |
+15 |
+30 |
+|
+Standard |
+Battle Value: |
+1328 |
+|
+C-Bill Cost: |
+13,697,184 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+RA |
+3 |
+7 |
+2 |
+Double Heat Sink |
+RA |
+6 |
+2 |
+1 |
+ER PPC |
+LA |
+3 |
+7 |
+2 |
+Double Heat Sink |
+LA |
+6 |
+2 |
+1 |
+ER Small Laser |
+RT(R) |
+1 |
+0.5 |
+2 |
+ER Medium Laser |
+RT |
+2 |
+2 |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+1 |
+ER Small Laser |
+LT(R) |
+1 |
+0.5 |
+1 |
+MRM-10 |
+LT |
+2 |
+3 |
+1 |
+Ammo (MRM-10) 24 |
+LT |
+1 |
+1 |
+1 |
+Ammo (Streak SRM-6) 15 |
+LT |
+1 |
+1 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Streak SRM-6 |
+CT |
+2 |
+4.5 |
+|
+Totals |
+|
+38 |
+27 |
+|
+Overview: |
+Crater Mechworks wanted to design a general purpose heavy mech that could operate effectively at most ranges.
+The Morrigan is the concept that they came up with.
+Having toyed with various ideas, the R&D team decided that mixed firepower would have to outweigh heat dissipation concerns.
+It has always been a maxim of Crater Mechworks that no weapons fit would outstrip heatsink capacity.
+With the inclusion of ER PPC's, that very maxim was going to bite the dust. The mix of weapons was chosen so that pilots had the option of being able to pick their range and manage the Mech's heat reasonably well.
+The MRM's were included at the last minute and partially as an experiment in this "new" technology. It was decided that missiles without guidance systems was better than the pilot worrying about minimum weapon lock ranges.
+The ER Medium lasers and Streak SRM give a reasonable short range option.
+The decision was made to fit an XL engine so that the maximum weight was availanle for weapons, heats sinks and armour. |
+Capabilities: |
+"With this Battlemech, you can fire all of your weapons , and watch the pretty red lights that come on afterwards." Was the rumoured comment of one test pilot.
+Ultimately, this IS an optional extras Mech. You have the option of what to fire and in which combination, and you are able to fight at any range. Something that is quite important in modern warfare. The Morrigan allows you a degree of flexibilty that you might not always have.
+The weapons fit gives you a fairly effective weapons range overlap. Though it could be said that the Morrigan is deadlier at the Medium to Short ranges, by virtue of its missiles and lasers.
+The removal of the hand and lower arm actuators, allows the PPC's to be "flipped"over to the rear firing arc whilst still allowing the Morrigan to deliver fire to targets in the front arc.
+13.56 Tons of armour ensure the pilot has the maximum protection available for this weight class. |
+Configuration / Variants: |
+There is one other in the pipeline that removes the XL engine and has an Endo Steel chassis. Customer modifications can be made for an extra 20% of the Mechs cost. |
+Battle History: |
+This mech is a working concept, and as such will only find the battlefield if customers like it and decide to buy it.
+Simulations have shown the Morrigan to have potential and a chance at being as popular as the venerable Warhammer.
+Addendum: With Kellie's Marauders recent conflict with elements ofWord of Blake, the mercenaries have taken 5 of these Mechs to replace combat losses. So far, they have performed well. |
+Deployment: |
+Currently deployed with Gremlin's Marauders |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+10/21/2003 |
+|
+A nice general 'Mech designed for long battles. It is rather intented to engage ennemy at long ranges but it will also stand at medium and short range.
+A good general Inner Sphere design inspired by the Warhammer |
+|

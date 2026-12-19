@@ -1,0 +1,191 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=58
+WAYBACK CAPTURE: 20071012184628
+FILE: pages/solaris7/s7_design_battle-armor_58.html
+TITLE: Gremlin Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #58
+THURSDAY, JULY 01, 2004
+UPDATE: 12/12/2004
+953 DOWNLOADS
+Gremlin Battle Armor  |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Clan Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+Clan Snow Raven |
+Clan |
+|
+BATTLEROM IMAGE JULY 14, 3060 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+Type/Model: |
+Gremlin Battle Armor Clan Snow Raven |
+Tech: |
+Clan / 3060 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+10.8 km/h |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Basic Stealth |
+Manufacturer:    Clan Snow Raven
+Location:    (Unknown)
+Overview:
+Clan Snow Raven has always gotten the short end of the stick when it comes to resources.   To compensate, the Raven's deploy specialized Reclaimation or R-Teams, which go in during a battle any strip anything of value.   These R-Teams feature a mix of 'Mechs, Elementals, and specially trained technicians.   It was found however that the Technicians lacked the mobility and flexibility of the 'Mechs and Elementals, which could hinder the time table.   These technicians were initially issued a variety of powered exoskeletons, and while the offered greater protection and use in recoverly, didn't fully solve the problem.   The technicians in these R-Teams began clamoring for battle armor suits of their own.   Unwilling to waste resources though on something frivilous as a technician suit, the Snow Raven Khans refused.   However, they did allow a few teams to be issued with modified suits of Elemental armor.   After seeing the increase in effectiveness of these R-Teams, the Raven Khans relented, and ordered a specialized suit of battle armor for these technicians.   The result is the Gremlin, named after the mythological creature that would often disrupt the workings of man's machines.
+Capabilities:
+The Gremlin can be likened to several engineering suits which have appeared in the Inner Sphere, such as the Sapper and Pioneer.   A medium-weight suit, the Gremlin differs from other Clan suits in that its not intended to be worn by Elementals.   Instead, the Gremlin is optimized and fitted to Clan Technicians, which go in and recover salvage during a battle.   The left arm features a modular equipment adapter, which can be fitted with numerous tools such as drills, powered saws, and salvage arms.   Such tools are stored either on utility hooks or in the Gremlin's back-mounted tool locker, and slip right over the basic manipulator.   The right arm also features a basic manipulator, with both having their dexterity increased allowing the technician and Gremlin to perform many of the same actions as an unarmored individual.   The left arm features a standard cutting/welding torch, which is retractable.   The right arm features a hardpoint build around the wrist for a specially modified support-class laser.   Capable of being used as a normal laser, it features a reinforced housing, allowing it to be used as a battering ram.   A special hook mounted at the muzzle not only makes a formidable close-combat weapon, but also allows the Laser to be used as a prybar.   The laser also features adjustable beam settings, allowing it to be used as an oversized welder or cutter.   The Gremlin features a standard highpowered searchlight, allowing it to work as well at night as in day.   A second battery which is detachable can be used to power the computers or systems of 'Mechs and Vehicles to recover data.   115 kg of parts, salvage, and tools can be carried in a special back-mounted locker, and various hip, waist, and chest pockets.   Mobility is provided by jump jets similar to those of the Elemental.   For protection, The Gremlin carries only 240 kg of armor, which is less than the Elemental.   The protection levels are compensated however by the use of Basic Stealth, making the Gremlin harder to hit.
+Deployment
+The Gremlin has become standard issue for all technicians assigned to R-Teams.   It is not uncommon to see a team of Technicians in their Gremlins swarm an enemy 'Mech, down it, then strip it of anything useful.
+Type/Model: |
+Gremlin Battle Armor Clan Snow Raven |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid with HarJel |
+0 |
+250 |
+Motive System: |
+Ground Movement (1 MP) |
+0 |
+0 |
+|
+Jump Jets (3 MP) |
+0 |
+150 |
+Armor Type: |
+8 Points Basic Stealth |
+3 |
+240 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Modular Equipment Adapter |
+2 |
+10 |
+|
+Basic Manipulator |
+0 |
+0 |
+Right Arm: |
+Basic Manipulator |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Support Laser |
+RA |
+30 |
+1 |
+200 |
+|
+Cutting Torch |
+LA |
+|
+1 |
+5 |
+|
+Searchlight |
+Body |
+|
+1 |
+5 |
+|
+Mission Equipment (115kg Capy) |
+Body |
+|
+1 |
+0 |
+|
+Power Pack |
+Body |
+|
+1 |
+25 |
+|
+TOTALS: |
+|
+|
+10 |
+885 |
+|
+Slots & Mass Left: |
+|
+|
+0 |
+115 |
+|
+Calculated Factors: |
+Total Cost: |
+498,850 C-Bills |
+Battle Value: |
+38 (190 for 5) |
+Cost per BV: |
+13,128 |
+Weapon Value: |
+16 (Ratio=.42) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 2,   Specials: mec, car5 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/6/7/7,   Coverage: Full |
+|
+IR: +6,   ECM: +6,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: 0, Running: 0, Sprinting: 0 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +4,   DEX: 0,   RFL: 0 |
+|
+Equipment Rating: F/D/E |
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Rogue |
+0 |
+8/29/2004 |
+|
+i can see it now... mech is walking downtown detroit. stops for a few seconds at an intersection to get his bearings... next thing the pilot knows is that his mech has been stripped bare & the cockpit is sitting on the ferrocrete looking at whats left of the mechs skeleton.. which for some reason is up on cinderblocks. lol |
+Knightmare |
+0 |
+7/3/2004 |
+|
+Another amazing BA design from Doc...keep them coming I say!
+cheers |
+Warhawk |
+0 |
+7/1/2004 |
+|
+That's just scary, you gave technicians anti-'Mech armor. Pretty innovative, though. |
+|

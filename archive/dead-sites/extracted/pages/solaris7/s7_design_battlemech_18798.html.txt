@@ -1,0 +1,223 @@
+SOURCE: http://www.solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18798
+WAYBACK CAPTURE: 20140113082545
+FILE: pages/solaris7/s7_design_battlemech_18798.html
+TITLE: King Slayer
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18798
+FRIDAY, JANUARY 10, 2014
+66 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18798 ]
+King Slayer
+Level: Custom Level 3 / 3085
+Era [Rules]: All Eras (non-canon) [Experimental Tech]
+Technology: Clan  Biped
+Tonnage: 65 Tons
+Designer: boomboom517
+Armory: Clan Vengeful Wolverine
+Faction Availability
+King Slayer
+Mass: 65 tons
+Tech Base: Clan
+Chassis Config: Biped Omnimech
+Rules Level: Experimental Tech
+Era: All Eras (non-canon)
+Tech Rating/Era Availability: E/X-E-E-A
+Production Year: 0
+Cost: 16,487,281 C-Bills
+Battle Value: 986
+Chassis: Unknown Endo-Steel
+Power Plant: Unknown 325 Fusion XL Engine
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: Unknown
+Jump Capacity: 120 meters
+Armor: Unknown Ferro-Fibrous
+Armament:
+27.5 tons of pod space.
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Endo-Steel                   104 points                3.50
+Internal Locations: 1 CT, 2 RT, 2 RA, 2 RL
+Engine:             XL Fusion Engine             325                      12.00
+Walking MP: 5
+Running MP: 8
+Jumping MP: 4 Standard
+Jump Jet Locations: 2 LT, 2 RT                                         4.00
+Heat Sinks:         Double Heat Sink             10(20)                    0.00
+Gyro:               Standard                                               4.00
+Cockpit:            Standard                                               3.00
+Actuators:      L: SH+UA    R: SH+UA
+Armor:              Ferro-Fibrous                AV - 211                 11.00
+Armor Locations: 1 CT, 2 LT, 2 LA, 2 LL
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     21           35
+Center Torso (rear)                  7
+L/R Torso     15           25
+L/R Torso (rear)                  5
+L/R Arm     10           20
+L/R Leg     15           30
+================================================================================
+Loadout Name: Prime                                          Cost: 18,545,656
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,137
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 4  (Standard)
+Jump Jet Locations: 2 LT, 2 RT                                         0.00
+Heat Sinks:         Double Heat Sink             18(36)                    8.00
+Heat Sink Locations: 3 LT, 3 RT, 1 LA, 1 RA
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER Large Pulse Laser                         RA        13        3         6.00
+2 ER Small Pulse Lasers                      RA        6         2         3.00
+ER Large Pulse Laser                         LA        13        3         6.00
+2 ER Small Pulse Lasers                      LA        6         2         3.00
+ER Small Pulse Laser                         HD        3         1         1.50
+Free Critical Slots: 2
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      7    Points: 21
+5/3j       5       5       3       0      3     0   Structure:  4
+Special Abilities: OMNI, ENE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: Configuration A                                Cost: 18,133,156
+Tech Rating/Era Availability: F/X-X-E-A                       BV2: 2,564
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 4  (Standard)
+Jump Jet Locations: 2 LT, 2 RT                                         0.00
+Heat Sinks:         Double Heat Sink             18(36)                    8.00
+Heat Sink Locations: 3 LT, 3 RT, 1 LA, 1 RA
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ER PPC                                       RA        15        2         6.00
+2 ER Small Pulse Lasers                      RA        6         2         3.00
+ER PPC                                       LA        15        2         6.00
+2 ER Small Pulse Lasers                      LA        6         2         3.00
+ER Small Pulse Laser                         HD        3         1         1.50
+Free Critical Slots: 4
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      7    Points: 26
+5/3j       5       5       3       0      3     1   Structure:  4
+Special Abilities: OMNI, ENE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: Configuration B                                Cost: 20,394,687
+Tech Rating/Era Availability: F/X-X-F-A                       BV2: 3,255
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 4  (Standard)
+Jump Jet Locations: 2 LT, 2 RT                                         0.00
+CASE Locations: LT, RT                                                 0.00
+CASE II Locations: 1 LT, 1 RT                                          1.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+iATM-12                                      RA        8         5         7.00
+Small Pulse Laser                            RA        2         1         1.00
+iATM-12                                      LA        8         5         7.00
+Small Pulse Laser                            LA        2         1         1.00
+Micro Pulse Laser                            HD        1         1         0.50
+@iATM-12 (10)                                RT        -         2         2.00
+@iATM-12 (HE) (5)                            RT        -         1         1.00
+@iATM-12 (ER) (10)                           RT        -         2         2.00
+@iATM-12 (10)                                LT        -         2         2.00
+@iATM-12 (HE) (5)                            LT        -         1         1.00
+@iATM-12 (ER) (10)                           LT        -         2         2.00
+Free Critical Slots: 4
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      7    Points: 33
+5/3j       9       6       3       0      3     0   Structure:  4
+Special Abilities: OMNI, CASEII, CASE, SRCH, ES, SEAL, SOA
+================================================================================
+Loadout Name: Configuration C                                Cost: 19,173,687
+Tech Rating/Era Availability: F/X-X-F-A                       BV2: 2,231
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 4  (Standard)
+Jump Jet Locations: 2 LT, 2 RT                                         0.00
+CASE Locations: LA, RA                                                 0.00
+CASE II Locations: 1 LA, 1 RA                                          1.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+HAG-20                                       RA        4         6        10.00
+ER Small Laser                               RA        2         1         0.50
+HAG-20                                       LA        4         6        10.00
+ER Small Laser                               LA        2         1         0.50
+ER Small Pulse Laser                         HD        3         1         1.50
+@HAG-20 (12)                                 RT        -         2         2.00
+@HAG-20 (12)                                 LT        -         2         2.00
+Free Critical Slots: 8
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      7    Points: 22
+5/3j       5       4       3       0      3     0   Structure:  4
+Special Abilities: OMNI, CASEII, CASE, SRCH, ES, SEAL, SOA, FLK 3/2/2
+================================================================================
+Loadout Name: Configuration D                                Cost: 19,008,687
+Tech Rating/Era Availability: F/X-X-F-A                       BV2: 1,876
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 4  (Standard)
+Jump Jet Locations: 2 LT, 2 RT                                         0.00
+CASE Locations: LT, RT                                                 0.00
+CASE II Locations: 1 LT, 1 RT                                          1.00
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Ultra AC/10                                  RA        3         4        10.00
+ER Small Laser                               RA        2         1         0.50
+LB 10-X AC                                   LA        2         5        10.00
+ER Small Laser                               LA        2         1         0.50
+ER Small Pulse Laser                         HD        3         1         1.50
+@Ultra AC/10 (20)                            RT        -         2         2.00
+@LB 10-X (Cluster) (10)                      LT        -         1         1.00
+@LB 10-X (Slug) (10)                         LT        -         1         1.00
+Free Critical Slots: 11
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      7    Points: 19
+5/3j       4       4       3       0      3     0   Structure:  4
+Special Abilities: OMNI, CASEII, CASE, SRCH, ES, SEAL, SOA, FLK 1/1/1
+================================================================================
+Loadout Name: Configuration E                                Cost: 18,861,219
+Tech Rating/Era Availability: F/X-X-F-A                       BV2: 2,220
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Jumping MP: 4  (Standard)
+Jump Jet Locations: 2 LT, 2 RT                                         0.00
+Heat Sinks:         Double Heat Sink             15(30)                    5.00
+Heat Sink Locations: 3 LT, 1 RT, 1 LA
+CASE Locations: RT                                                     0.00
+CASE II Locations: 1 RT                                                0.50
+Actuators:      L: SH+UA    R: SH+UA
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+Ultra AC/20                                  RA        7         8        12.00
+ER Large Pulse Laser                         LA        13        3         6.00
+Small Pulse Laser                            HD        2         1         1.00
+@Ultra AC/20 (15)                            RT        -         3         3.00
+Free Critical Slots: 3
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      7    Points: 22
+5/3j       5       5       2       0      3     0   Structure:  4
+Special Abilities: OMNI, CASEII, CASE, SRCH, ES, SEAL, SOA
+Fluff to come
+User Reviews
+1/11/2014
+Divine Dragoon
+I agree with Don.
+why wait to post such important information after the machine?
+seems you are just cranking them out before you fluff them and most just feel a little rushed.
+1/11/2014
+Ice Hellion
+It seems like a lighter version of your Apocolypse.
+1/10/2014
+Donteras
+Just curious, why do you post a 'mech before it is fluffed?
+Design Updated on 1/10/2014 1:57:18 PM

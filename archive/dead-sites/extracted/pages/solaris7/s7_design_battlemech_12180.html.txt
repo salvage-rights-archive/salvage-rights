@@ -1,0 +1,115 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=12180
+WAYBACK CAPTURE: 20090905011021
+FILE: pages/solaris7/s7_design_battlemech_12180.html
+TITLE: Li T''ien L1-T10
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #12180
+MONDAY, AUGUST 24, 2009
+105 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=12180 ]
+Li T''ien L1-T10
+Level: Custom Level 2 / 2750
+Technology: Inner Sphere  Biped
+Tonnage: 55 Tons
+Designer: Feor
+Armory: Hellion Highlander's Tactical Dossier
+Li T'ien L1-T10
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3070 |
+Extinct By: | Never |
+Chassis: | Titan Super TZ-5EA |
+Power Plant: | Magna 220 Fusion Engine |
+Cruising Speed: | 43.0 km/h |
+Maximum Speed: | 64.5 km/h (86.0 km/h) |
+Jump Jets: | Rodan 90s |
+Jump Capacity: | 120 meters |
+Armor: | Starslab Light Ferro-Fibrous |
+Armament: |
+2 Shengli Flametongue Plasma Rifles |
+3 Hotshot Flamers |
+Manufacturer: | Shengli Arms/McCarron's Trading Company |
+Primary Factory: | Menke/Victoria |
+Communications System: | Telestar Model XTD-67B3 |
+Targeting and Tracking System: | Starlight Seeker LX-5L |
+Overview
+The Li T'ien, named for an ancient god of fire, was initially
+designed in 3069 as a cooperative effort between
+Shengli Arms and McCarron's Trading Company who found
+themselves in an unusual position of being cut off from
+essentially every production firm in the Confederation
+except for each other. Shortly before the Word of Blake
+whiteout Shengli had recieved basic design schematics for
+the Throne's new Plasma Rifle weapon, and had begun
+developing their own model.
+With components produced on Menke and Victoria they
+produced a mech imagined to function as an anti-infantry
+design. While tests had shown that even a high calibre
+machine gun round might not stop a Manei Dominei,
+incineration had always proven effective, and so the mech
+was armed with 3 Hotshot flamers, which, while not initially
+produced on either of the two manufacturer's worlds, the
+technology is sufficiently well known that tooling up to
+produce them was a minor annoyance. The Plasma-Rifles
+were included to provide it anti-mech and anti-vehicle
+firepower.
+A limited production run was done in early 3070, but the
+one weak spot in the mech's supply chain was its Magna
+engine. Being used from stockpiles imported from the
+Taurian Concordant. McCarron's was attempting to setup
+a production line for these engines, but it took much longer
+to develop than predicted, and when existing supplies
+dried up production ground to halt for nearly 6 years while
+McCarron's finally got the engine into production.
+Technology Base: | Inner Sphere | 55 tons |
+Chassis Config: | Biped | Cost: | 6,291,099 C-Bills |
+BV2: | 1,827 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | | 5.5 |
+Engine: | 220 | Fusion Engine | 10.0 |
+Walking MP: | 4 |
+Running MP: | 6 (8) |
+Jumping MP: | 4 Standard |
+Jump Jet Locations: 2 LT, 2 RT | 2.0 |
+Heat Sinks: | 12 (24) - Double (8 in engine) | 2.0 |
+Heat Sink Locations: 6 LT, 6 RT |
+Gyro: | Standard | 3.0 |
+Cockpit: | Standard | 3.0 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+TSM Locations: 2 LT, 2 RT, 1 LA, 1 RA |
+Armor: | 185 points - Ferro-Fibrous | 10.5 |
+Armor Locations: 2 CT, 2 LT, 2 RT, 2 LA, 2 RA, 2 LL, 2 RL |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 18 | 27 |
+Center Torso (rear): | | 9 |
+R/L Torso: | 13 | 20 |
+R/L Torso (rear): | | 6 |
+R/L Arm: | 9 | 18 |
+R/L Leg: | 13 | 26 |
+Weapons and Ammo | Location | Criticals | Tonnage |
+Flamer | HD | 1 | 1.0 |
+Plasma Rifle | RA | 2 | 6.0 |
+Flamer | RA | 1 | 1.0 |
+Plasma Rifle | LA | 2 | 6.0 |
+Flamer | LA | 1 | 1.0 |
+@Plasma Rifle (10) | RA | 1 | 1.0 |
+@Plasma Rifle (10) | RA | 1 | 1.0 |
+@Plasma Rifle (10) | LA | 1 | 1.0 |
+@Plasma Rifle (10) | LA | 1 | 1.0 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+8/24/2009
+Ice Hellion
+Nice 'Mech to use against stubborn infantry units.
+8/24/2009
+Feor
+Why do you say heat management would be hard? I put the TSM in because the heat management made itself. Alpha + jump = +9 heat, Plasma + Jump = 0 heat. So Alpha, then just stick to the Plasma, and you'll keep the TSM on forever.
+8/24/2009
+Donteras
+I realize it's still faster than it's intended target, but it's really slow. The TSM seems an unnecessary expense, too, as heat control will be very difficult. It would be easier if you remove a heat sink in favor of 2 small lasers.
+@Feor: Jump forever? Say goodbye to hitting your target. And what benefit to you get from it? 2 more running MP and double punch damage. Against your intended target that kinda sucks.

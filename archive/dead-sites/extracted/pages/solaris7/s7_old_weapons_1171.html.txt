@@ -1,0 +1,71 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=1171
+WAYBACK CAPTURE: 20000616212145
+FILE: pages/solaris7/s7_old_weapons_1171.html
+TITLE: Naval Rail Gun
+
+|
+Custom Weaponry |
+Naval Rail Gun |
+Naval |
+|
+The Rail Gun in an extremely powerful weapon. They fire Kinetic-Damage projectiles enveloped in a plasma shell at velocities of up to 12 Kilometers per second. Talk about damage! At a rate of fire of 6 round's per minute, the damage racks up. Sonce they are so large, only one Rail Giun may be placed in a bay at a time, and you can only have 2 Rail Gun bays per arc due to structural limitations, limiting the number of Rail Guns you can mount on a Warship to 16 ( 8 arcs, 2 per arc).
+|
+|
+Notes:  Cannot fire into minimum range. FOR WARSHIPS ONLY
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+16 |
+32 |
+64 |
+128 |
+|
+Weight: |
+80,000 Tons |
+Heat: |
+160 |
+Damage: |
+800 |
+Criticals: |
+N/A |
+Ammo: |
+8 |
+Warrior Reviews |
+Post Review |
+|
+StoneRain
+6/5/00 8:28:41 PM |
+Rating 1
+|
+|
+Sorry to rain on your parade, but a rail gun is just a low-
+tech coil gun. Naval gauss rifles are coil guns. How does a
+low-tech version of the naval gauss rifle magically do so
+much more damage? |
+|
+|
+Marc Jagdson
+11/1/99 9:28:50 PM |
+Rating 1
+|
+|
+The tremendous range is a nice feature, but BattleSpace
+rules list 26+ hexes as beyond firing range. Also, the
+limitation on the number that may be carried is a straw-man
+argument, since 16 of these weapons would weigh more than a
+Nightlord-class battleship. |
+|
+|
+|
+Overall Rating
+1   |

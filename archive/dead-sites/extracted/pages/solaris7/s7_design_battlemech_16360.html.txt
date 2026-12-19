@@ -1,0 +1,96 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=16360
+WAYBACK CAPTURE: 20111221054801
+FILE: pages/solaris7/s7_design_battlemech_16360.html
+TITLE: Locust LCT-PR
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #16360
+MONDAY, NOVEMBER 21, 2011
+122 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=16360 ]
+Locust LCT-PR
+Level: Custom Level 2 / 3075
+Era [Rules]: All Eras (non-canon) [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 20 Tons
+Designer: Breetai
+Armory: Project Phoenix Rising
+Locust LCT-PR
+Rules Level: | Tournament Legal |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 3075 |
+Extinct By: | Never |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 160 Fusion Engine |
+Cruising Speed: | 86.4 km/h |
+Maximum Speed: | 129.6 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Unknown Heavy Ferro-Fibrous |
+Armament: |
+1 Medium Laser |
+2 Flamers |
+1 Improved C3 Computer |
+1 Beagle Active Probe |
+Manufacturer: | Black Hawk Mechworks |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+The decision made by Vicore Industries to revive, revamp, and retool centuries-old designs through their much-vaunted Project Phoenix was an inspired one, which led to both a tidy profit and to the re-introduction of designs to the modern battlefield that had been practically unseen for decades. Part of the reason why this was so successful was that the range of 'Mechs that were released formed a very coherent spread of battlefield roles and responsibilities: 'Mechs of all weights, speeds, and mission profiles were developed, allowing for the potential to build up an entire armed force from the Project Phoenix 'Mechs on offer while maintaining balanced capabilities. In the early 3070's, Black Hawk Mechworks performed somewhat of a coup when it 'poached' a number of executives from Vicore; namely those who were responsible for the implementation of Project Phoenix. Since the development of C3i technology, the availability of a robust C3 network that did not rely on highly specialised and expensive Master Units made a very good case for the universal adoption of C3i units in armed forces of virtually any size. The hiring of the individuals responsible for the original Project Phoenix was undertaken so that they could use their expertise and attempt to capture lightning in a bottle for a second time: Project Phoenix Rising, as the initiative was eventually called, was an attempt to build a coherent, universally-applicable force of Battlemechs that also happened to all mount C3i tech. Using the same designs that made the original Project Phoenix a success, Project Phoenix Rising includes a number of both budget, and high-performance models that seek to cover all battlefield roles.
+Capabilities
+The Project Phoenix Rising variant of the Locust was designed as a strategic scout, whose battlefield remit includes establishing contact with, yet not actually engaging, the enemy. With a standard engine it is a relatively cheap design; its weight savings come primarily from its armour, gyro, internal structure, and shrunk-down cockpit. It also takes the unusual step of mounting standard heatsinks only, purely from a practical standpoint; with the vast array of bulky components that make up the Locust's chassis, double-strength heatsinks simply wouldn't fit.
+On top of the C3i computer the Locust-PR carries advanced electronics in the form of an Active Probe. This allows it to effectively scout wide tracts of land, acting as protection against ambush for its friendly forces. The addition of a pair of Flamers gives the Locust another strategic function; by starting fires when it has penetrated deep into enemy territory, it is capable of causing chaos for opposing emergency services and producing diversions. The sole Medium Laser mounted in the Centre Torso was added almost as an afterthought in order to give it some measure of self-defence against enemy units, although pilots are cautioned that while it mounts a respectable amount of armour for its size, the Locust should not be used in head-to-head armoured combat unless all methods of escape are cut off.
+The Locust-PR tends to see more use before a battle than during; while it can be used as a close-in spotter for the C3i network in a pinch, its fragility makes it too inviting a target and as such only the most desperate - or reckless - of pilots use it as such. It can, however, contribute to the integrity of the network of its Lancemates; by hanging back behind the main line of battle and using its superior movement capacity to reach high vantage points or critical locations on the battlefield, the Locust-PR can be used to maintain a link between Lancemates that would ordinarily be broken by intervening terrain or the intrusion of ECM onto the battlefield.
+Technology Base: | Inner Sphere | 20.00 tons |
+Chassis Config: | Biped | Cost: | 2,878,000 C-Bills |
+BV2: | 429 | Tech Rating/Era Availability: | E/X-X-E |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 1.00 |
+Internal Locations: 4 LT, 4 RT, 4 LA, 2 RA |
+Engine: | 160 | Fusion Engine | 6.00 |
+Walking MP: | 8 |
+Running MP: | 12 |
+Jumping MP: | 0 |
+Heat Sinks: | 10 - Single (6 in engine) | 0.00 |
+Heat Sink Locations: 1 HD, 1 LT, 2 RT |
+Gyro: | XL | 1.00 |
+Cockpit: | Small | 2.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: | 59 points - Heavy Ferro-Fibrous | 3.00 |
+Armor Locations: 5 LT, 4 RT, 5 LA, 7 RA |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 6 | 10 |
+Center Torso (rear): | | 2 |
+R/L Torso: | 5 | 8 |
+R/L Torso (rear): | | 1 |
+R/L Arm: | 3 | 3 |
+R/L Leg: | 4 | 7 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Flamer | RA | 3 | 1 | 1.00 |
+Flamer | LA | 3 | 1 | 1.00 |
+Medium Laser | HD | 3 | 1 | 1.00 |
+Improved C3 Computer | RL | 0 | 2 | 2.50 |
+Beagle Active Probe | LL | 0 | 2 | 1.50 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 2 | Points: 4 |
+8 | 1 | 1 | 0 | 0 | 1 | 0 | Structure: 2 | |
+Special Abilities: C3I, PRB, RCN, ENE, MHQ2, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+11/29/2011
+Ice Hellion
+A bit too slow in the modern era to run away from Hunter/Killers and lacking a bit in firepower to take them down.
+11/22/2011
+Limerickcot
+Or a TAG instead of a flamer.
+C3i is going to be a very good reason to keep those specialist recon Hunter-killers out there - and this mech won't be capable of fending them off.
+11/22/2011
+jadedtoxicpixie
+I'm not sure 8/12 speed actually quite cuts it as a fast striker-scout in the Jihad era... I know it's more expensive and takes more crits but could you shoe horn a Light or XL engine in and knock up the speed by a bracket or two?
+I'd also rather a single Flamer and duel MLs, would give a bit more bite against hard targets as you're not likely to be toasting two infantry Platoons or need to set two fires a turn, every turn :)
+Other than that, it's a nice C3i point man/flanker/scout!

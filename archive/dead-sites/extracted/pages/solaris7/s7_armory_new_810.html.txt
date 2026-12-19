@@ -1,0 +1,322 @@
+SOURCE: http://www.solaris7.com/Armory/ArmoryInfo.asp?ID=810
+WAYBACK CAPTURE: 20071011064127
+FILE: pages/solaris7/s7_armory_new_810.html
+TITLE: Technical Readout: Battle Armor
+
+|
+|
+Get Firefox Plugin |
+Why Donate?
+|
+Chat Now!
+Technical Readout: Battle Armor
+CEO: User J.R.
+Location: Terra
+Founded: 5/4/2004
+Data Updated: 10/4/2007
+Description
+BattleMechs (0)
+Vehicles (0)
+Fighters (0)
+Spaceships (0)
+Battle Armor (41)
+ProtoMechs (0)
+Miniatures (0)
+Someday I hope to get some fluff up. But with the new BA TRO, I needed a special place for all my BA designs.
+*****Work in Progress*****
+It has been over half a century since the Clans invaded the Inner Sphere, and introduced the concept of battle armor in the form of the Elemental. Encased within an armored shell capable of withstanding the firepower of 'Mechs and armed with light 'Mech-grade weapons, the Elemental suit gave unsurpassed mobility and capability over conventional infantry forces. The Great Houses were quick to copy this new weapon, though initial results faired poorly, and even mass produced models were inferior. House Davion was the first to field their own battle armor, with House Kurita not far behind, having captured examples to reverse engineer. Soon all five houses were fielding the basic suit of battle armor, and further developing their own for special uses. This drove the Clans to re-evaluate their own battle armor, producing new models for new environments. Since that time, dozens of variations and new designs have appeared for all manner of uses, including civilian.
+Though this publication was initially slated for release in 3069, the Jihad launched by the Word of Blake caused a shift in priorities. The subsequent rebuilding efforts again caused a delay. This delay though has given us plenty of time to refine this readout, and has allowed us to include new entries.
+EDIT: Yes I know some of the outputs are wacky. The AP Weapon Mount will show up heavier than it is, normally whatever the mass of the item above it. The suits are all legal, the outputs just messed up. I'll correct when I can.
+Battle Armor |
+Battle Armor Name |
+Weight |
+Technology |
+Level |
+TRO |
+Rvw |
+Elemental Mk. II |
+Medium |
+Clan |
+2 |
+3055 |
+1 |
+Erinyes Battle Armor  |
+Medium |
+Clan |
+2 |
+3067 |
+1 |
+Gremlin Battle Armor  |
+Medium |
+Clan |
+2 |
+3060 |
+3 |
+Headhunter Battle Armor  |
+Medium |
+Clan |
+2 |
+3067 |
+1 |
+Kobold Battle Armor  |
+Medium |
+Clan |
+2 |
+3067 |
+1 |
+Nemesis Battle Armor A |
+Medium |
+Clan |
+2 |
+3067 |
+0 |
+Poseidon Hardsuit  |
+Medium |
+Clan |
+2 |
+3067 |
+0 |
+Sidhe Battle Armor  |
+Medium |
+Clan |
+2 |
+3067 |
+1 |
+Vodyany Battle Armor   |
+Medium |
+Clan |
+2 |
+3067 |
+1 |
+Ull Heavy Battle Armor  |
+Heavy |
+Clan |
+2 |
+3067 |
+0 |
+Polizei PA(L) Suit  |
+PA(L) |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Ranger PA(L)  |
+PA(L) |
+Inner Sphere |
+2 |
+2750 |
+0 |
+Corsair Battle Armor  |
+Light |
+Inner Sphere |
+2 |
+3067 |
+2 |
+Fallschirmjäger Battle Armor FJ-X |
+Light |
+Inner Sphere |
+2 |
+3067 |
+1 |
+Fusilier Battle Armor  |
+Light |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Hussar Light Battle Armor  |
+Light |
+Inner Sphere |
+2 |
+3067 |
+0 |
+P-class SAR Powered Armor Upgraded |
+Light |
+Inner Sphere |
+2 |
+3067 |
+1 |
+Bloodhound Quad Battle Armor  |
+Medium |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Fa Shih Mk. II |
+Medium |
+Inner Sphere |
+2 |
+3067 |
+1 |
+Gladiator Powered Armor  |
+Medium |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Grenadier Battle Armor  |
+Medium |
+Inner Sphere |
+2 |
+3067 |
+2 |
+Gunslinger Battle Armor  |
+Medium |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Kämpfer Medium Battle Armor  |
+Medium |
+Inner Sphere |
+2 |
+3067 |
+1 |
+Krieghund Quad Battle Armor Stealth |
+Medium |
+Inner Sphere |
+2 |
+3067 |
+2 |
+Mousquetaire Battle Armor   |
+Medium |
+Inner Sphere |
+2 |
+3067 |
+1 |
+Musketeer Battle Armor  |
+Medium |
+Inner Sphere |
+2 |
+3067 |
+1 |
+Nachtjaeger Battle Armor  |
+Medium |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Panzerjaeger Battle Armor  |
+Medium |
+Inner Sphere |
+2 |
+3067 |
+2 |
+Predator Stalker Battle Armor   |
+Medium |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Raider Battle Armor  |
+Medium |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Stormtrooper Battle Armor  |
+Medium |
+Inner Sphere |
+2 |
+3067 |
+1 |
+Zhan Shi Battle Armor  |
+Medium |
+Inner Sphere |
+2 |
+3067 |
+1 |
+Wildfire Smoke Jumper Powered Armor  |
+Medium |
+Inner Sphere |
+3 |
+3067 |
+2 |
+Grizzly Heavy Battle Armor  |
+Heavy |
+Inner Sphere |
+2 |
+3067 |
+1 |
+Staghound Heavy Quad Battle Armor  |
+Heavy |
+Inner Sphere |
+2 |
+3067 |
+1 |
+Warden Heavy Battle Armor  |
+Heavy |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Zha Kuang Heng Xing Battle Armor   |
+Heavy |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Champion Assault Battle Armor CHP-X |
+Assault |
+Inner Sphere |
+2 |
+3067 |
+1 |
+Juggernaught Assault Battle Armor Lyran |
+Assault |
+Inner Sphere |
+2 |
+3067 |
+0 |
+Kanazuchi Assault Battle Armor Mk. II |
+Assault |
+Inner Sphere |
+2 |
+3067 |
+2 |
+Myrmidon Assault Battle Armor  |
+Assault |
+Inner Sphere |
+2 |
+3067 |
+1 |
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Nightstalker666 |
+5 |
+6/9/2005 |
+6/9/2005 |
+I'll just say this: wow!! that's a lot of Battle Armor.
+Great work. |
+Steelfang |
+0 |
+12/25/2004 |
+|
+After seeing how many designs you have, Doc, I have to wonder if I should even bother posting any of mine in the future. I have about 150 designs (including configurations) already done on my new HMBA proggie, but after seeing what you have done with them. It almosts seems a waste, especially since I haven't even fluffed most of my stuff yet. |
+Knightmare |
+0 |
+7/3/2004 |
+|
+Outstanding work as always....thank you |
+Honcho |
+0 |
+6/18/2004 |
+6/18/2004 |
+Doc your Battle Armor alone makes me want to explore lvl2-3 rules just to use them. |
+DethOkay |
+0 |
+5/15/2004 |
+|
+I reconize the standard units but some of these units seem to be non canon customs?
+If so they could you identify non canon units as such... |
+|
+|
+Copyright © 2007 Solaris7 Industries.  All Rights Reserved |
+WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video
+and/or any proprietary material used in connection with the game Classic BattleTech . WizKids, LLC has granted permission to
+Solaris7.com to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but
+does not endorse, and is not affiliated with, Solaris7.com in any official capacity whatsoever. |
+http://www.milonic.com

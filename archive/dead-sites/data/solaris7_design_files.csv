@@ -1,0 +1,390 @@
+file,type,solaris7_id,design,state,local_path,bytes,source_url,capture_timestamp
+Acer938.bmc,BattleMech,938,Acer,saved,pages/solaris7/s7_file_acer938.bmc,582,http://www.solaris7.com:80/files/Acer938.bmc,20010531225333
+851.mek,BattleMech,,,"design not identified, not saved",,530,http://www.solaris7.com:80/files/851.mek,20000528162037
+Ant6447.bmi,BattleMech,6447,Ant ANT-1,saved,pages/solaris7/s7_file_ant6447.bmi,1085,http://www.solaris7.com:80/files/Ant6447.bmi,20010531230550
+Aoi6608.mek,BattleMech,6608,Aoi,saved,pages/solaris7/s7_file_aoi6608.mek,530,http://www.solaris7.com:80/files/Aoi6608.mek,20010531230704
+Arrowstorm5914.dbm,BattleMech,5914,Arrowstorm ARS-4M,saved,pages/solaris7/s7_file_arrowstorm5914.dbm,3290,http://www.solaris7.com:80/files/Arrowstorm5914.dbm,20010531225147
+Arvel3350.bmc,BattleMech,3350,Arvel,saved,pages/solaris7/s7_file_arvel3350.bmc,678,http://www.solaris7.com:80/files/Arvel3350.bmc,20010531230156
+Arrowstorm5914.mek,BattleMech,5914,Arrowstorm ARS-4M,saved,pages/solaris7/s7_file_arrowstorm5914.mek,530,http://www.solaris7.com:80/files/Arrowstorm5914.mek,20010531225954
+Apoc3781.dbm,BattleMech,3781,Apoc,saved,pages/solaris7/s7_file_apoc3781.dbm,19372,http://www.solaris7.com:80/files/Apoc3781.dbm,20010531224741
+AS7-DX3802.bmi,BattleMech,3802,AS7-DX Atlas,saved,pages/solaris7/s7_file_as7-dx3802.bmi,559,http://www.solaris7.com:80/files/AS7-DX3802.bmi,20010527074957
+Arvel3350.dbm,BattleMech,3350,Arvel,saved,pages/solaris7/s7_file_arvel3350.dbm,3213,http://www.solaris7.com:80/files/Arvel3350.dbm,20010531230810
+Atlas2268.dbm,BattleMech,,,"has the name of an official unit, not saved",,3835,http://www.solaris7.com:80/files/Atlas2268.dbm,20010531224940
+Backfire6445.bmi,BattleMech,6445,Backfire,saved,pages/solaris7/s7_file_backfire6445.bmi,586,http://www.solaris7.com:80/files/Backfire6445.bmi,20010527073447
+Baatzu3608.dbm,BattleMech,3608,Baatzu,saved,pages/solaris7/s7_file_baatzu3608.dbm,3326,http://www.solaris7.com:80/files/Baatzu3608.dbm,20010531230019
+Bantam1538.dbm,BattleMech,1538,Bantam BNT-1M,saved,pages/solaris7/s7_file_bantam1538.dbm,6237,http://www.solaris7.com:80/files/Bantam1538.dbm,20010531230743
+Barrow-Wight6368.dbm,BattleMech,6368,Barrow-Wight WGHT-3B,saved,pages/solaris7/s7_file_barrow-wight6368.dbm,3225,http://www.solaris7.com:80/files/Barrow-Wight6368.dbm,20010531230810
+Badger6531.dbm,BattleMech,,,"has the name of an official unit, not saved",,3279,http://www.solaris7.com:80/files/Badger6531.dbm,20010527073654
+Bahamut5933.dbm,BattleMech,5933,Bahamut BHMT-1,saved,pages/solaris7/s7_file_bahamut5933.dbm,3329,http://www.solaris7.com:80/files/Bahamut5933.dbm,20010527074417
+BattleMaster3353.dbm,BattleMech,3353,BattleMaster BLR-3A,saved,pages/solaris7/s7_file_battlemaster3353.dbm,5492,http://www.solaris7.com:80/files/BattleMaster3353.dbm,20010527074641
+Bioroid4162.dbm,BattleMech,4162,Bioroid,saved,pages/solaris7/s7_file_bioroid4162.dbm,2890,http://www.solaris7.com:80/files/Bioroid4162.dbm,20000712214557
+Battlehammer4096.dbm,BattleMech,4096,Battlehammer 2,saved,pages/solaris7/s7_file_battlehammer4096.dbm,22788,http://www.solaris7.com:80/files/Battlehammer4096.dbm,20010523112744
+Blaze2438.dbm,BattleMech,2438,Blaze BLZ-092c,saved,pages/solaris7/s7_file_blaze2438.dbm,3369,http://www.solaris7.com:80/files/Blaze2438.dbm,20010527071851
+Breakneck4049.mek,BattleMech,4049,Breakneck Primary,saved,pages/solaris7/s7_file_breakneck4049.mek,530,http://www.solaris7.com:80/files/Breakneck4049.mek,20000612122234
+Blooddrinker424.dbm,BattleMech,424,Blooddrinker,saved,pages/solaris7/s7_file_blooddrinker424.dbm,3674,http://www.solaris7.com:80/files/Blooddrinker424.dbm,20010531224458
+Butcher6333.dbm,BattleMech,6333,Butcher BTC-2X,saved,pages/solaris7/s7_file_butcher6333.dbm,3403,http://www.solaris7.com:80/files/Butcher6333.dbm,20010531225919
+Buzzsaw1841.mek,BattleMech,1841,Buzzsaw,saved,pages/solaris7/s7_file_buzzsaw1841.mek,530,http://www.solaris7.com:80/files/Buzzsaw1841.mek,20010527071929
+BRD-8S2203.bmi,BattleMech,2203,BRD-8S Broadsword,saved,pages/solaris7/s7_file_brd-8s2203.bmi,530,http://www.solaris7.com:80/files/BRD-8S2203.bmi,20010527073533
+Carnifex3822.dbm,BattleMech,3822,Carnifex CFX-03,saved,pages/solaris7/s7_file_carnifex3822.dbm,4869,http://www.solaris7.com:80/files/Carnifex3822.dbm,20010527073802
+Capek1982.mek,BattleMech,1982,Capek,saved,pages/solaris7/s7_file_capek1982.mek,530,http://www.solaris7.com:80/files/Capek1982.mek,20010527073708
+CFN-2A6331.bmi,BattleMech,6331,CFN-2A,saved,pages/solaris7/s7_file_cfn-2a6331.bmi,620,http://www.solaris7.com:80/files/CFN-2A6331.bmi,20010527072500
+Cannonman5835.mek,BattleMech,5835,Cannonman CNM-34,saved,pages/solaris7/s7_file_cannonman5835.mek,530,http://www.solaris7.com:80/files/Cannonman5835.mek,20010531230759
+Charger3926.dbm,BattleMech,3926,Charger CGR-DB6,saved,pages/solaris7/s7_file_charger3926.dbm,5775,http://www.solaris7.com:80/files/Charger3926.dbm,20010527074215
+Cherub3094.bmi,BattleMech,3094,Cherub CHB-2,saved,pages/solaris7/s7_file_cherub3094.bmi,439,http://www.solaris7.com:80/files/Cherub3094.bmi,20010531224458
+Cherub3060.bmi,BattleMech,3060,Cherub CHB-1,saved,pages/solaris7/s7_file_cherub3060.bmi,506,http://www.solaris7.com:80/files/Cherub3060.bmi,20010531230556
+Cherub3097.bmi,BattleMech,3097,Cherub CHB-4,saved,pages/solaris7/s7_file_cherub3097.bmi,517,http://www.solaris7.com:80/files/Cherub3097.bmi,20010531225959
+Cherub3096.bmi,BattleMech,3096,Cherub CHB-3,saved,pages/solaris7/s7_file_cherub3096.bmi,489,http://www.solaris7.com:80/files/Cherub3096.bmi,20010531225523
+Colt4156.bmc,BattleMech,4156,Colt Primary,saved,pages/solaris7/s7_file_colt4156.bmc,2961,http://www.solaris7.com:80/files/Colt4156.bmc,20000523205003
+Comanche6588.bmi,BattleMech,6588,Comanche CCH-1A,saved,pages/solaris7/s7_file_comanche6588.bmi,969,http://www.solaris7.com:80/files/Comanche6588.bmi,20010531230343
+Chi-i6188.dbm,BattleMech,6188,Chi-i CHI-K,saved,pages/solaris7/s7_file_chi-i6188.dbm,3160,http://www.solaris7.com:80/files/Chi-i6188.dbm,20010523114043
+Cougar3034.bmi,BattleMech,3034,Cougar CGR-1,saved,pages/solaris7/s7_file_cougar3034.bmi,593,http://www.solaris7.com:80/files/Cougar3034.bmi,20010531225506
+Coyote3782.dbm,BattleMech,3782,Coyote,saved,pages/solaris7/s7_file_coyote3782.dbm,18347,http://www.solaris7.com:80/files/Coyote3782.dbm,20010531225543
+CTL-2A2192.bmi,BattleMech,2192,CTL-2A Cutlass,saved,pages/solaris7/s7_file_ctl-2a2192.bmi,470,http://www.solaris7.com:80/files/CTL-2A2192.bmi,20010527073453
+Cujo3682.bmc,BattleMech,3682,Cujo OmniMech,saved,pages/solaris7/s7_file_cujo3682.bmc,3163,http://www.solaris7.com:80/files/Cujo3682.bmc,20010527071653
+Crusader1627.dbm,BattleMech,1627,Crusader CRD-7M,saved,pages/solaris7/s7_file_crusader1627.dbm,5980,http://www.solaris7.com:80/files/Crusader1627.dbm,20010531230824
+Deadeye532.dbm,BattleMech,532,Deadeye TVS-3E,saved,pages/solaris7/s7_file_deadeye532.dbm,3232,http://www.solaris7.com:80/files/Deadeye532.dbm,20010531225311
+Dauntless6529.bmi,BattleMech,6529,Dauntless,saved,pages/solaris7/s7_file_dauntless6529.bmi,529,http://www.solaris7.com:80/files/Dauntless6529.bmi,20010527071853
+Defender5934.dbm,BattleMech,5934,Defender DFND-1,saved,pages/solaris7/s7_file_defender5934.dbm,3211,http://www.solaris7.com:80/files/Defender5934.dbm,20010527072420
+Demolisher561.bmc,BattleMech,,,"has the name of an official unit, not saved",,602,http://www.solaris7.com:80/files/Demolisher561.bmc,20010531233748
+Diamondback2208.dbm,BattleMech,2208,Diamondback DMD-1K,saved,pages/solaris7/s7_file_diamondback2208.dbm,3361,http://www.solaris7.com:80/files/Diamondback2208.dbm,20010531234150
+Defender5969.bmi,BattleMech,,,"has the name of an official unit, not saved",,1352,http://www.solaris7.com:80/files/Defender5969.bmi,20010531232736
+Endeavour2433.dbm,BattleMech,2433,Endeavour EN-223,saved,pages/solaris7/s7_file_endeavour2433.dbm,3539,http://www.solaris7.com:80/files/Endeavour2433.dbm,20010527073029
+dogfish4241.bmc,BattleMech,4241,dogfish,saved,pages/solaris7/s7_file_dogfish4241.bmc,482,http://www.solaris7.com:80/files/dogfish4241.bmc,20010531233003
+Ferropecker4884.dbm,BattleMech,4884,Ferropecker,saved,pages/solaris7/s7_file_ferropecker4884.dbm,3157,http://www.solaris7.com:80/files/Ferropecker4884.dbm,20000601151557
+Flanker6446.bmi,BattleMech,6446,Flanker,saved,pages/solaris7/s7_file_flanker6446.bmi,586,http://www.solaris7.com:80/files/Flanker6446.bmi,20010527075020
+Fireraider6357.dbm,BattleMech,6357,Fireraider EI,saved,pages/solaris7/s7_file_fireraider6357.dbm,3274,http://www.solaris7.com:80/files/Fireraider6357.dbm,20010531232750
+Flogger6527.bmi,BattleMech,6527,Flogger,saved,pages/solaris7/s7_file_flogger6527.bmi,727,http://www.solaris7.com:80/files/Flogger6527.bmi,20010527071258
+Forger6510.bmi,BattleMech,6510,Forger,saved,pages/solaris7/s7_file_forger6510.bmi,548,http://www.solaris7.com:80/files/Forger6510.bmi,20010527071702
+db1_1_8.zip,BattleMech,,,"design not identified, not saved",,3353495,http://www.solaris7.com/Files/Downloads/TDB/db1_1_8.zip,20140907071550
+Foxbat6509.bmi,BattleMech,6509,Foxbat,saved,pages/solaris7/s7_file_foxbat6509.bmi,546,http://www.solaris7.com:80/files/Foxbat6509.bmi,20010527072419
+Frogfoot6513.bmi,BattleMech,6513,Frogfoot,saved,pages/solaris7/s7_file_frogfoot6513.bmi,549,http://www.solaris7.com:80/files/Frogfoot6513.bmi,20010527073028
+Fulcrum1920.dbm,BattleMech,,,"has the name of an official unit, not saved",,15890,http://www.solaris7.com:80/files/Fulcrum1920.dbm,20010531234048
+Furey2951.dbm,BattleMech,2951,Furey AIH,saved,pages/solaris7/s7_file_furey2951.dbm,3398,http://www.solaris7.com:80/files/Furey2951.dbm,20010527073522
+Gant6514.bmi,BattleMech,6514,Gant,saved,pages/solaris7/s7_file_gant6514.bmi,490,http://www.solaris7.com:80/files/Gant6514.bmi,20010527073610
+Grasshopper6139.dbm,BattleMech,6139,Grasshopper GHR-6K,saved,pages/solaris7/s7_file_grasshopper6139.dbm,3375,http://www.solaris7.com:80/files/Grasshopper6139.dbm,20010523115558
+Griffin3366.dbm,BattleMech,3366,Griffin GRF-4A,saved,pages/solaris7/s7_file_griffin3366.dbm,5301,http://www.solaris7.com:80/files/Griffin3366.dbm,20010527074834
+Gat2932.dbm,BattleMech,2932,Gat Akira,saved,pages/solaris7/s7_file_gat2932.dbm,3156,http://www.solaris7.com:80/files/Gat2932.dbm,20010527074434
+Gunner1834.dbm,BattleMech,1834,Gunner,saved,pages/solaris7/s7_file_gunner1834.dbm,18704,http://www.solaris7.com:80/files/Gunner1834.dbm,20010531233055
+Grifter1754.dbm,BattleMech,1754,Grifter GRF-T4,saved,pages/solaris7/s7_file_grifter1754.dbm,3314,http://www.solaris7.com:80/files/Grifter1754.dbm,20010531233053
+Havoc-Alpha6296.mek,BattleMech,6296,Havoc-Alpha HVC-N1,saved,pages/solaris7/s7_file_havoc-alpha6296.mek,530,http://www.solaris7.com:80/files/Havoc-Alpha6296.mek,20010517153946
+Hawk2938.dbm,BattleMech,2938,Hawk LAM-Akira,saved,pages/solaris7/s7_file_hawk2938.dbm,3369,http://www.solaris7.com:80/files/Hawk2938.dbm,20010527072158
+Harricane6429.bmi,BattleMech,6429,Harricane,saved,pages/solaris7/s7_file_harricane6429.bmi,612,http://www.solaris7.com:80/files/Harricane6429.bmi,20010527071246
+Ima6612.mek,BattleMech,6612,Ima,saved,pages/solaris7/s7_file_ima6612.mek,530,http://www.solaris7.com:80/files/Ima6612.mek,20010531233653
+Inferno5935.dbm,BattleMech,5935,Inferno INFR-1,saved,pages/solaris7/s7_file_inferno5935.dbm,3011,http://www.solaris7.com:80/files/Inferno5935.dbm,20010527072600
+Indigo3505.bmc,BattleMech,3505,Indigo Prime,saved,pages/solaris7/s7_file_indigo3505.bmc,2855,http://www.solaris7.com:80/files/Indigo3505.bmc,20010517153812
+Jack1885.mek,BattleMech,1885,Jack,saved,pages/solaris7/s7_file_jack1885.mek,530,http://www.solaris7.com:80/files/Jack1885.mek,20010527073230
+Invader2884.bmi,BattleMech,,,"has the name of an official unit, not saved",,1710,http://www.solaris7.com:80/files/Invader2884.bmi,20010531233912
+Jackal3035.bmi,BattleMech,3035,Jackal JCK-1A,saved,pages/solaris7/s7_file_jackal3035.bmi,590,http://www.solaris7.com:80/files/Jackal3035.bmi,20010531231614
+Jasper2960.bmi,BattleMech,2960,Jasper JSP-1,saved,pages/solaris7/s7_file_jasper2960.bmi,557,http://www.solaris7.com:80/files/Jasper2960.bmi,20010531232706
+Jupiter4195.dbm,BattleMech,4195,Jupiter JPT-1D,saved,pages/solaris7/s7_file_jupiter4195.dbm,3265,http://www.solaris7.com:80/files/Jupiter4195.dbm,20010527073013
+Kittie330.dbm,BattleMech,330,Kittie KTT-1E,saved,pages/solaris7/s7_file_kittie330.dbm,3271,http://www.solaris7.com:80/files/Kittie330.dbm,20010531231740
+Intruder6525.bmi,BattleMech,,,"has the name of an official unit, not saved",,649,http://www.solaris7.com:80/files/Intruder6525.bmi,20010527072819
+Kojac2679.dbm,BattleMech,2679,Kojac Prime,saved,pages/solaris7/s7_file_kojac2679.dbm,19379,http://www.solaris7.com:80/files/Kojac2679.dbm,20010527073720
+Legionnaire4331.dbm,BattleMech,4331,Legionnaire LGN-mk1b,saved,pages/solaris7/s7_file_legionnaire4331.dbm,3353,http://www.solaris7.com:80/files/Legionnaire4331.dbm,20010527074602
+Legionnaire4330.dbm,BattleMech,4330,Legionnaire LGN-mk1a,saved,pages/solaris7/s7_file_legionnaire4330.dbm,3516,http://www.solaris7.com:80/files/Legionnaire4330.dbm,20010527074229
+Leviathan1897.dbm,BattleMech,1897,Leviathan LVN-4C,saved,pages/solaris7/s7_file_leviathan1897.dbm,3334,http://www.solaris7.com:80/files/Leviathan1897.dbm,20010531233836
+Kronos1705.dbm,BattleMech,1705,Kronos KRM-1M,saved,pages/solaris7/s7_file_kronos1705.dbm,8085,http://www.solaris7.com:80/files/Kronos1705.dbm,20010531232730
+Leviathan1842.dbm,BattleMech,1842,Leviathan LVN-2B,saved,pages/solaris7/s7_file_leviathan1842.dbm,3191,http://www.solaris7.com:80/files/Leviathan1842.dbm,20010531232721
+Longbow6087.bmi,BattleMech,,,"has the name of an official unit, not saved",,817,http://www.solaris7.com:80/files/Longbow6087.bmi,20010531231014
+LORD4239.bmc,BattleMech,4239,LORD,saved,pages/solaris7/s7_file_lord4239.bmc,883,http://www.solaris7.com:80/files/LORD4239.bmc,20010531232834
+Longbow6135.dbm,BattleMech,,,"has the name of an official unit, not saved",,17521,http://www.solaris7.com:80/files/Longbow6135.dbm,20010531231809
+Magpie2961.bmi,BattleMech,2961,Magpie MGP-1A,saved,pages/solaris7/s7_file_magpie2961.bmi,519,http://www.solaris7.com:80/files/Magpie2961.bmi,20010531234118
+Marksman440.bmi,BattleMech,440,Marksman MK1,saved,pages/solaris7/s7_file_marksman440.bmi,1310,http://www.solaris7.com:80/files/Marksman440.bmi,20010531231727
+Majano926.mek,BattleMech,926,Majano MAJ-25G,saved,pages/solaris7/s7_file_majano926.mek,530,http://www.solaris7.com:80/files/Majano926.mek,20010527075022
+Mirage1547.dbm,BattleMech,1547,Mirage,saved,pages/solaris7/s7_file_mirage1547.dbm,9185,http://www.solaris7.com:80/files/Mirage1547.dbm,20010531234127
+meganova309.bmc,BattleMech,309,meganova,saved,pages/solaris7/s7_file_meganova309.bmc,690,http://www.solaris7.com:80/files/meganova309.bmc,20010531233957
+Moray925.mek,BattleMech,925,Moray HB-205,saved,pages/solaris7/s7_file_moray925.mek,530,http://www.solaris7.com:80/files/Moray925.mek,20010527071802
+Muertos1548.dbm,BattleMech,1548,Muertos,saved,pages/solaris7/s7_file_muertos1548.dbm,21518,http://www.solaris7.com:80/files/Muertos1548.dbm,20010531231817
+Nomad625.dbm,BattleMech,625,Nomad NM-K-3M,saved,pages/solaris7/s7_file_nomad625.dbm,6212,http://www.solaris7.com:80/files/Nomad625.dbm,20010527071929
+Neko573.dbm,BattleMech,573,Neko NK-5,saved,pages/solaris7/s7_file_neko573.dbm,3239,http://www.solaris7.com:80/files/Neko573.dbm,20010531233439
+Necron788.dbm,BattleMech,788,Necron NECRO-998,saved,pages/solaris7/s7_file_necron788.dbm,3509,http://www.solaris7.com:80/files/Necron788.dbm,20010531232732
+Obliterator562.bmc,BattleMech,562,Obliterator,saved,pages/solaris7/s7_file_obliterator562.bmc,643,http://www.solaris7.com:80/files/Obliterator562.bmc,20010531230853
+Oni1224.mek,BattleMech,,,"has the name of an official unit, not saved",,530,http://www.solaris7.com:80/files/Oni1224.mek,20010531234016
+Oni1221.mek,BattleMech,,,"has the name of an official unit, not saved",,530,http://www.solaris7.com:80/files/Oni1221.mek,20010531233836
+Osprey2962.bmi,BattleMech,2962,Osprey OPY-1,saved,pages/solaris7/s7_file_osprey2962.bmi,485,http://www.solaris7.com:80/files/Osprey2962.bmi,20010531233035
+Otomat3578.bmi,BattleMech,3578,Otomat OMT-1,saved,pages/solaris7/s7_file_otomat3578.bmi,560,http://www.solaris7.com:80/files/Otomat3578.bmi,20010531233359
+Painter6270.mek,BattleMech,6270,Painter PTR-J1,saved,pages/solaris7/s7_file_painter6270.mek,530,http://www.solaris7.com:80/files/Painter6270.mek,20010517154458
+Panther3764.dbm,BattleMech,3764,Panther PNT-IIC,saved,pages/solaris7/s7_file_panther3764.dbm,3229,http://www.solaris7.com:80/files/Panther3764.dbm,20010527073228
+Pepper6326.bmi,BattleMech,6326,Pepper PPR-K3,saved,pages/solaris7/s7_file_pepper6326.bmi,688,http://www.solaris7.com:80/files/Pepper6326.bmi,20010517155031
+Petrolus2963.bmi,BattleMech,2963,Petrolus PT-1,saved,pages/solaris7/s7_file_petrolus2963.bmi,590,http://www.solaris7.com:80/files/Petrolus2963.bmi,20010531233816
+Phoenix1036.dbm,BattleMech,1036,Phoenix PHN-1X,saved,pages/solaris7/s7_file_phoenix1036.dbm,3414,http://www.solaris7.com:80/files/Phoenix1036.dbm,20010531231000
+Osprey6515.bmi,BattleMech,,,"has the name of an official unit, not saved",,492,http://www.solaris7.com:80/files/Osprey6515.bmi,20010527072223
+Prowler3179.bmc,BattleMech,3179,Prowler OmniMech,saved,pages/solaris7/s7_file_prowler3179.bmc,3279,http://www.solaris7.com:80/files/Prowler3179.bmc,20010527073426
+Pulsator581.dbm,BattleMech,581,Pulsator,saved,pages/solaris7/s7_file_pulsator581.dbm,3177,http://www.solaris7.com:80/files/Pulsator581.dbm,20010531232816
+Pulsator581.bmc,BattleMech,581,Pulsator,saved,pages/solaris7/s7_file_pulsator581.bmc,682,http://www.solaris7.com:80/files/Pulsator581.bmc,20010531231703
+Pirahna6556.dbm,BattleMech,6556,Pirahna,saved,pages/solaris7/s7_file_pirahna6556.dbm,3248,http://www.solaris7.com:80/files/Pirahna6556.dbm,20010531231719
+Pulsator583.dbm,BattleMech,583,Pulsator,saved,pages/solaris7/s7_file_pulsator583.dbm,3209,http://www.solaris7.com:80/files/Pulsator583.dbm,20010531234312
+Pulsator583.bmc,BattleMech,583,Pulsator,saved,pages/solaris7/s7_file_pulsator583.bmc,688,http://www.solaris7.com:80/files/Pulsator583.bmc,20010531233334
+Puma4062.dbm,BattleMech,4062,Puma 1,saved,pages/solaris7/s7_file_puma4062.dbm,16020,http://www.solaris7.com:80/files/Puma4062.dbm,20010523111713
+Rapier2228.dbm,BattleMech,2228,Rapier RP-24M,saved,pages/solaris7/s7_file_rapier2228.dbm,3319,http://www.solaris7.com:80/files/Rapier2228.dbm,20010531233241
+Punisher6332.dbm,BattleMech,6332,Punisher PNS-6R,saved,pages/solaris7/s7_file_punisher6332.dbm,3438,http://www.solaris7.com:80/files/Punisher6332.dbm,20010531231704
+Raptor624.dbm,BattleMech,624,Raptor RPT-8M,saved,pages/solaris7/s7_file_raptor624.dbm,6531,http://www.solaris7.com:80/files/Raptor624.dbm,20010527074102
+Runner6611.bmi,BattleMech,6611,Runner RNR-1,saved,pages/solaris7/s7_file_runner6611.bmi,2100,http://www.solaris7.com:80/files/Runner6611.bmi,20010531232814
+Runt3507.bmi,BattleMech,3507,Runt Prime,saved,pages/solaris7/s7_file_runt3507.bmi,2760,http://www.solaris7.com:80/files/Runt3507.bmi,20010517155512
+Shard3709.dbm,BattleMech,3709,Shard,saved,pages/solaris7/s7_file_shard3709.dbm,21563,http://www.solaris7.com:80/files/Shard3709.dbm,20010531233146
+Samurai6168.dbm,BattleMech,6168,Samurai SMR-1K,saved,pages/solaris7/s7_file_samurai6168.dbm,3217,http://www.solaris7.com:80/files/Samurai6168.dbm,20010523113213
+Spy2452.dbm,BattleMech,2452,Spy,saved,pages/solaris7/s7_file_spy2452.dbm,3078,http://www.solaris7.com:80/files/Spy2452.dbm,20010527072025
+Stirge1683.dbm,BattleMech,1683,Stirge STR-1M,saved,pages/solaris7/s7_file_stirge1683.dbm,3290,http://www.solaris7.com:80/files/Stirge1683.dbm,20010531233145
+Stinger2811.dbm,BattleMech,2811,Stinger SG-099,saved,pages/solaris7/s7_file_stinger2811.dbm,3248,http://www.solaris7.com:80/files/Stinger2811.dbm,20010527071952
+Spitfire6431.bmi,BattleMech,6431,Spitfire,saved,pages/solaris7/s7_file_spitfire6431.bmi,626,http://www.solaris7.com:80/files/Spitfire6431.bmi,20010527071616
+Storm2925.dbm,BattleMech,2925,Storm JF-Akira,saved,pages/solaris7/s7_file_storm2925.dbm,3265,http://www.solaris7.com:80/files/Storm2925.dbm,20010527072610
+Stormtrooper3480.bmi,BattleMech,3480,Stormtrooper STM-1,saved,pages/solaris7/s7_file_stormtrooper3480.bmi,668,http://www.solaris7.com:80/files/Stormtrooper3480.bmi,20010531233447
+Streak6244.mek,BattleMech,6244,Streak S-1,saved,pages/solaris7/s7_file_streak6244.mek,530,http://www.solaris7.com:80/files/Streak6244.mek,20010517160302
+Stormfalcon2636.dbm,BattleMech,2636,Stormfalcon SFCN-1A1,saved,pages/solaris7/s7_file_stormfalcon2636.dbm,3275,http://www.solaris7.com:80/files/Stormfalcon2636.dbm,20010527072518
+Sulon2934.dbm,BattleMech,2934,Sulon 1-5M,saved,pages/solaris7/s7_file_sulon2934.dbm,3283,http://www.solaris7.com:80/files/Sulon2934.dbm,20010527073321
+Suki1190.mek,BattleMech,1190,Suki,saved,pages/solaris7/s7_file_suki1190.mek,530,http://www.solaris7.com:80/files/Suki1190.mek,20010531231542
+Talos3333.bmi,BattleMech,3333,Talos TLS-1,saved,pages/solaris7/s7_file_talos3333.bmi,663,http://www.solaris7.com:80/files/Talos3333.bmi,20010531233210
+Swift1201.dbm,BattleMech,,,"has the name of an official unit, not saved",,3152,http://www.solaris7.com:80/files/Swift1201.dbm,20010531233037
+Teisatsu3151.dbm,BattleMech,3151,Teisatsu TSU-8NG,saved,pages/solaris7/s7_file_teisatsu3151.dbm,3136,http://www.solaris7.com:80/files/Teisatsu3151.dbm,20010531233741
+Thunderbolt4337.hmp,BattleMech,,,"has the name of an official unit, not saved",,815,http://www.solaris7.com:80/files/Thunderbolt4337.hmp,20010531232636
+Tormentor6433.bmi,BattleMech,6433,Tormentor,saved,pages/solaris7/s7_file_tormentor6433.bmi,650,http://www.solaris7.com:80/files/Tormentor6433.bmi,20010527071933
+Thunderstrike6312.dbm,BattleMech,6312,Thunderstrike TDS-1A,saved,pages/solaris7/s7_file_thunderstrike6312.dbm,3449,http://www.solaris7.com:80/files/Thunderstrike6312.dbm,20010523113824
+Tomi1225.mek,BattleMech,1225,Tomi,saved,pages/solaris7/s7_file_tomi1225.mek,530,http://www.solaris7.com:80/files/Tomi1225.mek,20010531233354
+Tornado6434.bmi,BattleMech,,,"has the name of an official unit, not saved",,593,http://www.solaris7.com:80/files/Tornado6434.bmi,20010527072419
+Triceratops3039.bmi,BattleMech,3039,Triceratops,saved,pages/solaris7/s7_file_triceratops3039.bmi,3733,http://www.solaris7.com:80/files/Triceratops3039.bmi,20010527072824
+Tredegar6477.bmi,BattleMech,6477,Tredegar TGR-1A,saved,pages/solaris7/s7_file_tredegar6477.bmi,1584,http://www.solaris7.com:80/files/Tredegar6477.bmi,20010531233959
+B-1_Lancer_B-1TAR36.hma,Fighter,36,B-1 Lancer B-1TAR-1,saved,pages/solaris7/s7_file_b-1_lancer_b-1tar36.hma,2485,http://www.solaris7.com:80/Files/TRO/Aerospace/B-1_Lancer_B-1TAR36.hma,20051208210148
+Falcon_F-16ACD35.hma,Fighter,35,Falcon F-16A/C/D 1,saved,pages/solaris7/s7_file_falcon_f-16acd35.hma,2295,http://www.solaris7.com:80/Files/TRO/Aerospace/Falcon_F-16ACD35.hma,20051208221932
+Banshee_685.hma,Fighter,685,Banshee ASF,saved,pages/solaris7/s7_file_banshee_685.hma,10476,http://solaris7.com/Files/TRO/Aerospace/Banshee_685.hma,20101127202808
+_Cutlas_82.hma,Fighter,82,Cutlas  F-1TAR,saved,pages/solaris7/s7_file__cutlas_82.hma,2092,http://www.solaris7.com:80/Files/TRO/Aerospace/_Cutlas_82.hma,20050914152329
+Harrier21.hma,Fighter,21,Harrier IX,saved,pages/solaris7/s7_file_harrier21.hma,3616,http://www.solaris7.com:80/Files/TRO/Aerospace/Harrier21.hma,20051208221055
+Hammer-Schlag_1269.hma,Fighter,269,Hammer-Schlag 1-1st,saved,pages/solaris7/s7_file_hammer-schlag_1269.hma,3986,http://solaris7.com:80/Files/TRO/Aerospace/Hammer-Schlag_1269.hma,20050221231355
+AC104158.dbm,BattleMech,,,"has the name of an official unit, not saved",,3520,http://www.solaris7.com:80/Files/TRO/BattleMechs/AC104158.dbm,20050506051305
+Kobaya181.hma,Fighter,181,Kobaya-KBY-K1,saved,pages/solaris7/s7_file_kobaya181.hma,8044,http://www.solaris7.com:80/Files/TRO/Aerospace/Kobaya181.hma,20050414153623
+Abomination2033.hmp,BattleMech,2033,Abomination,saved,pages/solaris7/s7_file_abomination2033.hmp,726,http://www.solaris7.com:80/Files/TRO/BattleMechs/Abomination2033.hmp,20050503055230
+Advanced_AMS_Pod6708.dbm,BattleMech,6708,Advanced AMS Pod,saved,pages/solaris7/s7_file_advanced_ams_pod6708.dbm,7087,http://www.solaris7.com:80/Files/TRO/BattleMechs/Advanced_AMS_Pod6708.dbm,20050506051530
+Apocalypse_Mk_II_453_.hmp,BattleMech,453,Apocalypse Mk II APO-02,saved,pages/solaris7/s7_file_apocalypse_mk_ii_453_.hmp,2851,http://www.solaris7.com:80/Files/TRO/BattleMechs/Apocalypse_Mk_II[453].hmp,20051208223329
+AMS_Pod6700.dbm,BattleMech,,,"has the name of an official unit, not saved",,6193,http://www.solaris7.com:80/Files/TRO/BattleMechs/AMS_Pod6700.dbm,20050506051354
+Arbalest1138.dbm,BattleMech,,,"has the name of an official unit, not saved",,3587,http://www.solaris7.com:80/Files/TRO/BattleMechs/Arbalest1138.dbm,20050506051406
+Annihilator1957.dbm,BattleMech,,,"has the name of an official unit, not saved",,3295,http://www.solaris7.com:80/Files/TRO/BattleMechs/Annihilator1957.dbm,20050503055149
+Atlas1958.dbm,BattleMech,,,"has the name of an official unit, not saved",,3332,http://www.solaris7.com:80/Files/TRO/BattleMechs/Atlas1958.dbm,20050503055210
+Atlas21.dbm,BattleMech,,,"has the name of an official unit, not saved",,11904,http://www.solaris7.com:80/Files/TRO/BattleMechs/Atlas21.dbm,20050506051314
+Atlas2440.dbm,BattleMech,,,"has the name of an official unit, not saved",,3418,http://www.solaris7.com:80/Files/TRO/BattleMechs/Atlas2440.dbm,20050506051330
+Arquebuseur_1471_.dbm,BattleMech,1471,Arquebuseur ARQ-5D,saved,pages/solaris7/s7_file_arquebuseur_1471_.dbm,4955,http://www.solaris7.com:80/Files/TRO/BattleMechs/Arquebuseur[1471].dbm,20050413163358
+Archangel449.dbm,BattleMech,,,"has the name of an official unit, not saved",,3409,http://www.solaris7.com:80/Files/TRO/BattleMechs/Archangel449.dbm,20050506051242
+Bahamut1871.dbm,BattleMech,1871,Bahamut,saved,pages/solaris7/s7_file_bahamut1871.dbm,5224,http://www.solaris7.com:80/Files/TRO/BattleMechs/Bahamut1871.dbm,20050506051234
+Attila1288.bmi,BattleMech,1288,Attila,saved,pages/solaris7/s7_file_attila1288.bmi,556,http://www.solaris7.com:80/Files/TRO/BattleMechs/Attila1288.bmi,20050506051246
+Banshee_819_.hmp,BattleMech,819,Banshee-BNC-4S,saved,pages/solaris7/s7_file_banshee_819_.hmp,2569,http://www.solaris7.com:80/Files/TRO/BattleMechs/Banshee[819].hmp,20051201012223
+Banshee6236.hmp,BattleMech,,,"has the name of an official unit, not saved",,2569,http://www.solaris7.com:80/Files/TRO/BattleMechs/Banshee6236.hmp,20050506051254
+Battlemaster_445_.hmp,BattleMech,445,Battlemaster BLR-3S2,saved,pages/solaris7/s7_file_battlemaster_445_.hmp,3788,http://www.solaris7.com:80/Files/TRO/BattleMechs/Battlemaster[445].hmp,20051208223126
+Banshee2958.dbm,BattleMech,,,"has the name of an official unit, not saved",,5310,http://www.solaris7.com:80/Files/TRO/BattleMechs/Banshee2958.dbm,20050506051358
+BattleMaster_5B9114_5D.dbm,BattleMech,9114,BattleMaster BLR-8D,saved,pages/solaris7/s7_file_battlemaster_5b9114_5d.dbm,13053,http://www.solaris7.com/Files/TRO/BattleMechs/BattleMaster%5B9114%5D.dbm,20071011065623
+Black_Python__viper_6711.hmp,BattleMech,,,"has the name of an official unit, not saved",,3723,http://www.solaris7.com:80/Files/TRO/BattleMechs/Black_Python_(viper)6711.hmp,20050506051538
+Berserker_5B9113_5D.dbm,BattleMech,9113,Berserker BRZ-A7,saved,pages/solaris7/s7_file_berserker_5b9113_5d.dbm,15828,http://www.solaris7.com/Files/TRO/BattleMechs/Berserker%5B9113%5D.dbm,20071011065650
+Black_Widow1139.dbm,BattleMech,,,"has the name of an official unit, not saved",,3116,http://www.solaris7.com:80/Files/TRO/BattleMechs/Black_Widow1139.dbm,20050506051458
+Battle_Lord4867.bmi,BattleMech,,,"has the name of an official unit, not saved",,655,http://www.solaris7.com:80/Files/TRO/BattleMechs/Battle_Lord4867.bmi,20050506051454
+Black_Python__viper_6712.hmp,BattleMech,,,"has the name of an official unit, not saved",,3723,http://www.solaris7.com:80/Files/TRO/BattleMechs/Black_Python_(viper)6712.hmp,20050506051542
+Blackguard_3236_.bmi,BattleMech,3236,Blackguard-BG7-A,saved,pages/solaris7/s7_file_blackguard_3236_.bmi,696,http://www.solaris7.com:80/Files/TRO/BattleMechs/Blackguard[3236].bmi,20050414153637
+Cataphract6254.dbm,BattleMech,,,"has the name of an official unit, not saved",,3642,http://www.solaris7.com:80/Files/TRO/BattleMechs/Cataphract6254.dbm,20050506051442
+Blood_Asp_5B9090_5D.hmp,BattleMech,9090,Blood Asp Wraith,saved,pages/solaris7/s7_file_blood_asp_5b9090_5d.hmp,2016,http://www.solaris7.com/Files/TRO/BattleMechs/Blood_Asp%5B9090%5D.hmp,20071011070235
+Cave_Bear6703.dbm,BattleMech,,,"has the name of an official unit, not saved",,17385,http://www.solaris7.com:80/Files/TRO/BattleMechs/Cave_Bear6703.dbm,20050506051430
+Clan_AMS_Pod6709.dbm,BattleMech,,,"has the name of an official unit, not saved",,6365,http://www.solaris7.com:80/Files/TRO/BattleMechs/Clan_AMS_Pod6709.dbm,20050506051522
+Clint2738.dbm,BattleMech,,,"has the name of an official unit, not saved",,3547,http://www.solaris7.com:80/Files/TRO/BattleMechs/Clint2738.dbm,20041015043334
+Commando_II4961.bmi,BattleMech,,,"has the name of an official unit, not saved",,459,http://www.solaris7.com:80/Files/TRO/BattleMechs/Commando_II4961.bmi,20050506051502
+Covenant_3315_.bmi,BattleMech,3315,Covenant-CUVN-1C,saved,pages/solaris7/s7_file_covenant_3315_.bmi,892,http://www.solaris7.com:80/Files/TRO/BattleMechs/Covenant[3315].bmi,20050414153358
+Crab_IIC6704.dbm,BattleMech,,,"has the name of an official unit, not saved",,4388,http://www.solaris7.com:80/Files/TRO/BattleMechs/Crab_IIC6704.dbm,20050506051410
+Daishi2271.dbm,BattleMech,,,"has the name of an official unit, not saved",,19628,http://www.solaris7.com:80/Files/TRO/BattleMechs/Daishi2271.dbm,20050506051306
+Dawn_Hawk_1462_.dbm,BattleMech,1462,Dawn Hawk-DNK-3T,saved,pages/solaris7/s7_file_dawn_hawk_1462_.dbm,5124,http://www.solaris7.com:80/Files/TRO/BattleMechs/Dawn_Hawk[1462].dbm,20050413163459
+Cuirassier_1452_.dbm,BattleMech,1452,Cuirassier CRR1-O,saved,pages/solaris7/s7_file_cuirassier_1452_.dbm,24411,http://www.solaris7.com:80/Files/TRO/BattleMechs/Cuirassier[1452].dbm,20050413163350
+Demon_Killer2000.bmi,BattleMech,,,"has the name of an official unit, not saved",,554,http://www.solaris7.com:80/Files/TRO/BattleMechs/Demon_Killer2000.bmi,20050503055242
+Defender_3235_.bmi,BattleMech,3235,Defender-DWD-8A1,saved,pages/solaris7/s7_file_defender_3235_.bmi,656,http://www.solaris7.com:80/Files/TRO/BattleMechs/Defender[3235].bmi,20050414154109
+Destroyer_3641_.hmp,BattleMech,3641,Destroyer DEST-2A,saved,pages/solaris7/s7_file_destroyer_3641_.hmp,4232,http://www.solaris7.com:80/Files/TRO/BattleMechs/Destroyer[3641].hmp,20050506051510
+Dharaaona6714.dbm,BattleMech,6714,Dharaaona,saved,pages/solaris7/s7_file_dharaaona6714.dbm,3092,http://www.solaris7.com:80/Files/TRO/BattleMechs/Dharaaona6714.dbm,20050506051434
+Disciple_3233_.bmi,BattleMech,3233,Disciple CHM-1,saved,pages/solaris7/s7_file_disciple_3233_.bmi,715,http://www.solaris7.com:80/Files/TRO/BattleMechs/Disciple[3233].bmi,20050414153641
+Divine_Faith_14751.ssw,BattleMech,14751,Divine Faith DF-1A,saved,pages/solaris7/s7_file_divine_faith_14751.ssw,8183,http://solaris7.com/Files/TRO/BattleMechs/Divine_Faith_14751.ssw,20101217180205
+Dragon_Fire_446_.hmp,BattleMech,446,Dragon Fire-DGR-5F,saved,pages/solaris7/s7_file_dragon_fire_446_.hmp,2110,http://www.solaris7.com:80/Files/TRO/BattleMechs/Dragon_Fire[446].hmp,20051201012428
+Diomedes_1473_.dbm,BattleMech,1473,Diomedes D1,saved,pages/solaris7/s7_file_diomedes_1473_.dbm,26225,http://www.solaris7.com:80/Files/TRO/BattleMechs/Diomedes[1473].dbm,20050413163650
+Dune_Rider_1460_.bmi,BattleMech,1460,Dune Rider DNR-3DE,saved,pages/solaris7/s7_file_dune_rider_1460_.bmi,1375,http://www.solaris7.com:80/Files/TRO/BattleMechs/Dune_Rider[1460].bmi,20050413163259
+Ebon_Jaguar__Cauldron-Born__3291.ssw,BattleMech,3291,Ebon Jaguar (Cauldron-Born),"official design, not saved",,28865,http://www.solaris7.com/Files/TRO/BattleMechs/Ebon_Jaguar__Cauldron-Born__3291.ssw,20110716105323
+Erinyes2165.dbm,BattleMech,,,"has the name of an official unit, not saved",,15239,http://www.solaris7.com:80/Files/TRO/BattleMechs/Erinyes2165.dbm,20050506051402
+Fafnir_Devastator1126.dbm,BattleMech,,,"has the name of an official unit, not saved",,3233,http://www.solaris7.com:80/Files/TRO/BattleMechs/Fafnir_Devastator1126.dbm,20050506051534
+Fafnir1438.hmp,BattleMech,,,"has the name of an official unit, not saved",,3364,http://www.solaris7.com:80/Files/TRO/BattleMechs/Fafnir1438.hmp,20050506051338
+Fafnir4017.dbm,BattleMech,,,"has the name of an official unit, not saved",,7279,http://www.solaris7.com:80/Files/TRO/BattleMechs/Fafnir4017.dbm,20050506051322
+Flare_Baseline2217.dbm,BattleMech,2217,Flare Baseline,saved,pages/solaris7/s7_file_flare_baseline2217.dbm,3455,http://www.solaris7.com:80/Files/TRO/BattleMechs/Flare_Baseline2217.dbm,20050506051526
+Farseer873.dbm,BattleMech,873,Farseer,saved,pages/solaris7/s7_file_farseer873.dbm,8227,http://www.solaris7.com:80/Files/TRO/BattleMechs/Farseer873.dbm,20050506051342
+Falchion_5B9101_5D.dbm,BattleMech,9101,Falchion FLC-4N,saved,pages/solaris7/s7_file_falchion_5b9101_5d.dbm,3455,http://www.solaris7.com/Files/TRO/BattleMechs/Falchion%5B9101%5D.dbm,20071011044745
+Frost_Wyrm_1466_.bmi,BattleMech,1466,Frost Wyrm FW8-A,saved,pages/solaris7/s7_file_frost_wyrm_1466_.bmi,8283,http://www.solaris7.com:80/Files/TRO/BattleMechs/Frost_Wyrm[1466].bmi,20050413162422
+Gauzilla3095.dbm,BattleMech,3095,Gauzilla,saved,pages/solaris7/s7_file_gauzilla3095.dbm,5934,http://www.solaris7.com:80/Files/TRO/BattleMechs/Gauzilla3095.dbm,20050506051230
+Fox_Fire_3638_.hmp,BattleMech,3638,Fox Fire-FXF-3R,saved,pages/solaris7/s7_file_fox_fire_3638_.hmp,3743,http://www.solaris7.com:80/Files/TRO/BattleMechs/Fox_Fire[3638].hmp,20050506051446
+Gaussome6287.mek,BattleMech,6287,Gaussome,saved,pages/solaris7/s7_file_gaussome6287.mek,530,http://www.solaris7.com:80/Files/TRO/BattleMechs/Gaussome6287.mek,20050506051418
+Grasshopper_5B9091_5D.dbm,BattleMech,9091,Grasshopper-GHR-6P,saved,pages/solaris7/s7_file_grasshopper_5b9091_5d.dbm,10856,http://www.solaris7.com/Files/TRO/BattleMechs/Grasshopper%5B9091%5D.dbm,20071011045903
+Griffin_170_.dbm,BattleMech,170,Griffin GRF-2A,saved,pages/solaris7/s7_file_griffin_170_.dbm,3420,http://www.solaris7.com:80/Files/TRO/BattleMechs/Griffin[170].dbm,20050510021854
+Griffin_171_.dbm,BattleMech,171,Griffin-GRF-2B,saved,pages/solaris7/s7_file_griffin_171_.dbm,3357,http://www.solaris7.com:80/Files/TRO/BattleMechs/Griffin[171].dbm,20051208221713
+Gishi1876.dbm,BattleMech,1876,Gishi,saved,pages/solaris7/s7_file_gishi1876.dbm,5306,http://www.solaris7.com:80/Files/TRO/BattleMechs/Gishi1876.dbm,20050503055214
+Griffin_177_.dbm,BattleMech,177,Griffin-GRF-4D,saved,pages/solaris7/s7_file_griffin_177_.dbm,3352,http://www.solaris7.com:80/Files/TRO/BattleMechs/Griffin[177].dbm,20051201012249
+Griffin_175_.dbm,BattleMech,175,Griffin GRF-4B,saved,pages/solaris7/s7_file_griffin_175_.dbm,3541,http://www.solaris7.com:80/Files/TRO/BattleMechs/Griffin[175].dbm,20051208221738
+Griffin_180_.dbm,BattleMech,180,Griffin GRF-4D2,saved,pages/solaris7/s7_file_griffin_180_.dbm,3405,http://www.solaris7.com:80/Files/TRO/BattleMechs/Griffin[180].dbm,20051208212523
+Gunsmoke2467.dbm,BattleMech,2467,Gunsmoke,saved,pages/solaris7/s7_file_gunsmoke2467.dbm,4195,http://www.solaris7.com:80/Files/TRO/BattleMechs/Gunsmoke2467.dbm,20050506051423
+HeadStrong1304.dbm,BattleMech,1304,HeadStrong,saved,pages/solaris7/s7_file_headstrong1304.dbm,3295,http://www.solaris7.com:80/Files/TRO/BattleMechs/HeadStrong1304.dbm,20050506051450
+Hauptmann_Kommandant1336.hmp,BattleMech,,,"has the name of an official unit, not saved",,3314,http://www.solaris7.com:80/Files/TRO/BattleMechs/Hauptmann_Kommandant1336.hmp,20050506051548
+Gunter1129.dbm,BattleMech,1129,Gunter,saved,pages/solaris7/s7_file_gunter1129.dbm,3345,http://www.solaris7.com:80/Files/TRO/BattleMechs/Gunter1129.dbm,20050506051346
+Heimin_342_.hmp,BattleMech,342,Heimin-HMN-K1,saved,pages/solaris7/s7_file_heimin_342_.hmp,10084,http://www.solaris7.com:80/Files/TRO/BattleMechs/Heimin[342].hmp,20050414154047
+Hellfire2211.dbm,BattleMech,,,"has the name of an official unit, not saved",,3456,http://www.solaris7.com:80/Files/TRO/BattleMechs/Hellfire2211.dbm,20050506051426
+Hippogriff_14632.ssw,BattleMech,14632,Hippogriff HGF-3-IPD,saved,pages/solaris7/s7_file_hippogriff_14632.ssw,5830,http://solaris7.com/Files/TRO/BattleMechs/Hippogriff_14632.ssw,20101127205239
+Hunchback_5B9123_5D.dbm,BattleMech,9123,Hunchback-HBK-11J,saved,pages/solaris7/s7_file_hunchback_5b9123_5d.dbm,13751,http://www.solaris7.com/Files/TRO/BattleMechs/Hunchback%5B9123%5D.dbm,20071011045543
+Hyperion13.dbm,BattleMech,13,Hyperion,saved,pages/solaris7/s7_file_hyperion13.dbm,3812,http://www.solaris7.com:80/Files/TRO/BattleMechs/Hyperion13.dbm,20050506051350
+Hermes_IV_1470_.dbm,BattleMech,1470,Hermes IV-H1,saved,pages/solaris7/s7_file_hermes_iv_1470_.dbm,31581,http://www.solaris7.com:80/Files/TRO/BattleMechs/Hermes_IV[1470].dbm,20050413162739
+Iai_341_.hmp,BattleMech,341,Iai-IAI-2G,saved,pages/solaris7/s7_file_iai_341_.hmp,6949,http://www.solaris7.com:80/Files/TRO/BattleMechs/Iai[341].hmp,20050414153751
+Imp1959.dbm,BattleMech,,,"has the name of an official unit, not saved",,3249,http://www.solaris7.com:80/Files/TRO/BattleMechs/Imp1959.dbm,20050503055222
+InSinerator6213.dbm,BattleMech,6213,InSinerator,saved,pages/solaris7/s7_file_insinerator6213.dbm,4106,http://www.solaris7.com:80/Files/TRO/BattleMechs/InSinerator6213.dbm,20050506051518
+Intruder_14628.ssw,BattleMech,14628,Intruder CP-4-M,saved,pages/solaris7/s7_file_intruder_14628.ssw,15058,http://solaris7.com/Files/TRO/BattleMechs/Intruder_14628.ssw,20101127204140
+Iron_Duke1651.dbm,BattleMech,,,"has the name of an official unit, not saved",,3619,http://www.solaris7.com:80/Files/TRO/BattleMechs/Iron_Duke1651.dbm,20050506051438
+Ironclad6713.dbm,BattleMech,6713,Ironclad,saved,pages/solaris7/s7_file_ironclad6713.dbm,7288,http://www.solaris7.com:80/Files/TRO/BattleMechs/Ironclad6713.dbm,20050506112430
+Jagdhund_1469_.dbm,BattleMech,1469,Jagdhund-JH-5D,saved,pages/solaris7/s7_file_jagdhund_1469_.dbm,5973,http://www.solaris7.com:80/Files/TRO/BattleMechs/Jagdhund[1469].dbm,20050413162750
+Kisai_1461_.dbm,BattleMech,1461,Kisai KSA-2A,saved,pages/solaris7/s7_file_kisai_1461_.dbm,3299,http://www.solaris7.com:80/Files/TRO/BattleMechs/Kisai[1461].dbm,20050413163455
+Knightmare_1458_.dbm,BattleMech,1458,Knightmare-KN-5-MAE,saved,pages/solaris7/s7_file_knightmare_1458_.dbm,3703,http://www.solaris7.com:80/Files/TRO/BattleMechs/Knightmare[1458].dbm,20050413163638
+Launcher507.bmc,BattleMech,507,Launcher,saved,pages/solaris7/s7_file_launcher507.bmc,665,http://www.solaris7.com:80/Files/TRO/BattleMechs/Launcher507.bmc,20050506112414
+Ling_Guan_1468_.dbm,BattleMech,1468,Ling Guan LG1-O,saved,pages/solaris7/s7_file_ling_guan_1468_.dbm,29092,http://www.solaris7.com:80/Files/TRO/BattleMechs/Ling_Guan[1468].dbm,20050413163030
+Leviathan335.dbm,BattleMech,,,"has the name of an official unit, not saved",,4040,http://www.solaris7.com:80/Files/TRO/BattleMechs/Leviathan335.dbm,20050506112434
+Launcher503.bmc,BattleMech,503,Launcher,saved,pages/solaris7/s7_file_launcher503.bmc,737,http://www.solaris7.com:80/Files/TRO/BattleMechs/Launcher503.bmc,20050506112410
+Lupus5871.dbm,BattleMech,,,"has the name of an official unit, not saved",,21598,http://www.solaris7.com:80/Files/TRO/BattleMechs/Lupus5871.dbm,20050506112403
+Mangler485.bmi,BattleMech,485,Mangler,saved,pages/solaris7/s7_file_mangler485.bmi,544,http://www.solaris7.com:80/Files/TRO/BattleMechs/Mangler485.bmi,20050506112047
+Mangudai_1453_.bmi,BattleMech,1453,Mangudai-MG-M31,saved,pages/solaris7/s7_file_mangudai_1453_.bmi,1557,http://www.solaris7.com:80/Files/TRO/BattleMechs/Mangudai[1453].bmi,20050413163705
+Marauder6186.dbm,BattleMech,,,"has the name of an official unit, not saved",,3624,http://www.solaris7.com:80/Files/TRO/BattleMechs/Marauder6186.dbm,20050506112438
+Manta404.dbm,BattleMech,,,"has the name of an official unit, not saved",,3899,http://www.solaris7.com:80/Files/TRO/BattleMechs/Manta404.dbm,20050506112139
+Marauder_II1960.dbm,BattleMech,,,"has the name of an official unit, not saved",,3223,http://www.solaris7.com:80/Files/TRO/BattleMechs/Marauder_II1960.dbm,20050503055159
+Masakari2269.dbm,BattleMech,,,"has the name of an official unit, not saved",,13033,http://www.solaris7.com:80/Files/TRO/BattleMechs/Masakari2269.dbm,20050131033619
+MilkMech3280.dbm,BattleMech,3280,MilkMech  MILK,saved,pages/solaris7/s7_file_milkmech3280.dbm,3475,http://www.solaris7.com:80/Files/TRO/BattleMechs/MilkMech3280.dbm,20050506112442
+Mini_Marauder437.hmp,BattleMech,437,Mini Marauder,saved,pages/solaris7/s7_file_mini_marauder437.hmp,820,http://www.solaris7.com:80/Files/TRO/BattleMechs/Mini_Marauder437.hmp,20050506112043
+Mongrel_1464_.dbm,BattleMech,1464,Mongrel-MGR-7N,saved,pages/solaris7/s7_file_mongrel_1464_.dbm,6952,http://www.solaris7.com:80/Files/TRO/BattleMechs/Mongrel[1464].dbm,20050413163618
+Manta-Ray_5B9097_5D.dbm,BattleMech,9097,Manta-Ray-MNTR-1GE,saved,pages/solaris7/s7_file_manta-ray_5b9097_5d.dbm,9601,http://www.solaris7.com/Files/TRO/BattleMechs/Manta-Ray%5B9097%5D.dbm,20071011070126
+Mortequis_1457_.dbm,BattleMech,1457,Mortequis-MTQ-1A,saved,pages/solaris7/s7_file_mortequis_1457_.dbm,3580,http://www.solaris7.com:80/Files/TRO/BattleMechs/Mortequis[1457].dbm,20050413162429
+Mosquito681.dbm,BattleMech,,,"has the name of an official unit, not saved",,3297,http://www.solaris7.com:80/Files/TRO/BattleMechs/Mosquito681.dbm,20050506112420
+Muscle922.dbm,BattleMech,922,Muscle,saved,pages/solaris7/s7_file_muscle922.dbm,3310,http://www.solaris7.com:80/Files/TRO/BattleMechs/Muscle922.dbm,20050506112111
+Naginata_C_447_.hmp,BattleMech,447,Naginata C NG-11C,saved,pages/solaris7/s7_file_naginata_c_447_.hmp,4059,http://www.solaris7.com:80/Files/TRO/BattleMechs/Naginata_C[447].hmp,20051208222125
+Pale_Master_3234_.bmi,BattleMech,3234,Pale Master-PLM-5A,saved,pages/solaris7/s7_file_pale_master_3234_.bmi,721,http://www.solaris7.com:80/Files/TRO/BattleMechs/Pale_Master[3234].bmi,20050414154113
+Pilot_Killer2002.bmc,BattleMech,2002,Pilot Killer,saved,pages/solaris7/s7_file_pilot_killer2002.bmc,985,http://www.solaris7.com:80/Files/TRO/BattleMechs/Pilot_Killer2002.bmc,20050503055219
+Moonwolf_5B9117_5D.dbm,BattleMech,9117,Moonwolf-MNW-5L,saved,pages/solaris7/s7_file_moonwolf_5b9117_5d.dbm,9679,http://www.solaris7.com/Files/TRO/BattleMechs/Moonwolf%5B9117%5D.dbm,20071011065321
+Rain_of_Fire2001.bmc,BattleMech,2001,Rain of Fire,saved,pages/solaris7/s7_file_rain_of_fire2001.bmc,1245,http://www.solaris7.com:80/Files/TRO/BattleMechs/Rain_of_Fire2001.bmc,20050503055207
+Raichu2010.dbm,BattleMech,2010,Raichu,saved,pages/solaris7/s7_file_raichu2010.dbm,3932,http://www.solaris7.com:80/Files/TRO/BattleMechs/Raichu2010.dbm,20050503055238
+Ram5913.hmp,BattleMech,5913,Ram,saved,pages/solaris7/s7_file_ram5913.hmp,806,http://www.solaris7.com:80/Files/TRO/BattleMechs/Ram5913.hmp,20050506112119
+Reaver_1474_.dbm,BattleMech,1474,Reaver RVR-1L,saved,pages/solaris7/s7_file_reaver_1474_.dbm,3604,http://www.solaris7.com:80/Files/TRO/BattleMechs/Reaver[1474].dbm,20050413163343
+Reaver_1478_.dbm,BattleMech,1478,Reaver RVR-3L,saved,pages/solaris7/s7_file_reaver_1478_.dbm,3529,http://www.solaris7.com:80/Files/TRO/BattleMechs/Reaver[1478].dbm,20050413163407
+Rager_1465_.bmi,BattleMech,1465,Rager-RGR-2E,saved,pages/solaris7/s7_file_rager_1465_.bmi,2935,http://www.solaris7.com:80/Files/TRO/BattleMechs/Rager[1465].bmi,20050413163026
+Ripper_1455_.bmi,BattleMech,1455,Ripper-RI-2C,saved,pages/solaris7/s7_file_ripper_1455_.bmi,4920,http://www.solaris7.com:80/Files/TRO/BattleMechs/Ripper[1455].bmi,20050413163503
+Retsnom2603.dbm,BattleMech,2603,Retsnom,saved,pages/solaris7/s7_file_retsnom2603.dbm,4660,http://www.solaris7.com:80/Files/TRO/BattleMechs/Retsnom2603.dbm,20050506112422
+Red_Cobra5416.dbm,BattleMech,5416,Red Cobra-RDC-989,saved,pages/solaris7/s7_file_red_cobra5416.dbm,3362,http://www.solaris7.com:80/Files/TRO/BattleMechs/Red_Cobra5416.dbm,20041111053320
+Shadow_5B9104_5D.dbm,BattleMech,9104,Shadow-SDW-1,saved,pages/solaris7/s7_file_shadow_5b9104_5d.dbm,10391,http://www.solaris7.com/Files/TRO/BattleMechs/Shadow%5B9104%5D.dbm,20071011065609
+Shadow_Flare_14625.ssw,BattleMech,14625,Shadow Flare BHKU-55E,saved,pages/solaris7/s7_file_shadow_flare_14625.ssw,7958,http://solaris7.com/Files/TRO/BattleMechs/Shadow_Flare_14625.ssw,20101127204558
+Shadow_Flare_14633.ssw,BattleMech,14633,Shadow Flare BHKU-55DK,saved,pages/solaris7/s7_file_shadow_flare_14633.ssw,4887,http://solaris7.com/Files/TRO/BattleMechs/Shadow_Flare_14633.ssw,20101127205301
+Ryoken1985.dbm,BattleMech,,,"has the name of an official unit, not saved",,16810,http://www.solaris7.com:80/Files/TRO/BattleMechs/Ryoken1985.dbm,20041111043247
+Shadowdancer_3232_.bmi,BattleMech,3232,Shadowdancer-SD9-4A,saved,pages/solaris7/s7_file_shadowdancer_3232_.bmi,703,http://www.solaris7.com:80/Files/TRO/BattleMechs/Shadowdancer[3232].bmi,20050414233318
+Shadow_Hawk_1451_.dbm,BattleMech,1451,Shadow Hawk SHD-5L,saved,pages/solaris7/s7_file_shadow_hawk_1451_.dbm,6232,http://www.solaris7.com:80/Files/TRO/BattleMechs/Shadow_Hawk[1451].dbm,20050413163340
+Soviet4505.dbm,BattleMech,4505,Soviet,saved,pages/solaris7/s7_file_soviet4505.dbm,3092,http://www.solaris7.com:80/Files/TRO/BattleMechs/Soviet4505.dbm,20050506112115
+Spartan_5B9106_5D.dbm,BattleMech,9106,Spartan SPT-N3A,saved,pages/solaris7/s7_file_spartan_5b9106_5d.dbm,12604,http://www.solaris7.com/Files/TRO/BattleMechs/Spartan%5B9106%5D.dbm,20071011050418
+Silenus_1467_.dbm,BattleMech,1467,Silenus SL-5N,saved,pages/solaris7/s7_file_silenus_1467_.dbm,7244,http://www.solaris7.com:80/Files/TRO/BattleMechs/Silenus[1467].dbm,20050413163310
+Stinger_507_.dbm,BattleMech,507,Stinger STG-3R,"official design, not saved",,3367,http://www.solaris7.com:80/Files/TRO/BattleMechs/Stinger[507].dbm,20090819032225
+Stingray_5B9095_5D.dbm,BattleMech,9095,Stingray-STR-1GE,saved,pages/solaris7/s7_file_stingray_5b9095_5d.dbm,7985,http://www.solaris7.com/Files/TRO/BattleMechs/Stingray%5B9095%5D.dbm,20071011065410
+Shifter_3231_.bmi,BattleMech,3231,Shifter-SHF-00,saved,pages/solaris7/s7_file_shifter_3231_.bmi,636,http://www.solaris7.com:80/Files/TRO/BattleMechs/Shifter[3231].bmi,20050414233737
+Swarm_Bishop_339_.hmp,BattleMech,339,Swarm Bishop SWM-2B,saved,pages/solaris7/s7_file_swarm_bishop_339_.hmp,6495,http://www.solaris7.com:80/Files/TRO/BattleMechs/Swarm_Bishop[339].hmp,20050414233713
+Swarm_Fly_335_.hmp,BattleMech,335,Swarm Fly SWM-3F,saved,pages/solaris7/s7_file_swarm_fly_335_.hmp,3874,http://www.solaris7.com:80/Files/TRO/BattleMechs/Swarm_Fly[335].hmp,20050414233824
+Swarm_Drone_336_.hmp,BattleMech,336,Swarm Drone SWM-2D,saved,pages/solaris7/s7_file_swarm_drone_336_.hmp,4805,http://www.solaris7.com:80/Files/TRO/BattleMechs/Swarm_Drone[336].hmp,20050414233834
+Swarm_Knight_338_.hmp,BattleMech,338,Swarm Knight SWM-2K,saved,pages/solaris7/s7_file_swarm_knight_338_.hmp,6290,http://www.solaris7.com:80/Files/TRO/BattleMechs/Swarm_Knight[338].hmp,20050414232957
+Suicide181.hmp,BattleMech,181,Suicide,saved,pages/solaris7/s7_file_suicide181.hmp,730,http://www.solaris7.com:80/Files/TRO/BattleMechs/Suicide181.hmp,20050506112406
+Swarm_Locust_334_.hmp,BattleMech,334,Swarm Locust-SWM-2L,saved,pages/solaris7/s7_file_swarm_locust_334_.hmp,4033,http://www.solaris7.com:80/Files/TRO/BattleMechs/Swarm_Locust[334].hmp,20050414233519
+Swarm_Queen_340_.hmp,BattleMech,340,Swarm Queen SWM-2Q,saved,pages/solaris7/s7_file_swarm_queen_340_.hmp,7555,http://www.solaris7.com:80/Files/TRO/BattleMechs/Swarm_Queen[340].hmp,20050414233400
+Templar__Mods_1456_.dbm,BattleMech,1456,Templar (Mods)-TLR1-O,saved,pages/solaris7/s7_file_templar__mods_1456_.dbm,26164,http://www.solaris7.com:80/Files/TRO/BattleMechs/Templar_(Mods)[1456].dbm,20050413163130
+Swarm_Tower_337_.hmp,BattleMech,337,Swarm Tower-SWM-2T,saved,pages/solaris7/s7_file_swarm_tower_337_.hmp,8201,http://www.solaris7.com:80/Files/TRO/BattleMechs/Swarm_Tower[337].hmp,20050414233756
+Tiermes_1463_.dbm,BattleMech,1463,Tiermes TES-1M,saved,pages/solaris7/s7_file_tiermes_1463_.dbm,8404,http://www.solaris7.com:80/Files/TRO/BattleMechs/Tiermes[1463].dbm,20050413163252
+Thunder1955.bmi,BattleMech,,,"has the name of an official unit, not saved",,1042,http://www.solaris7.com:80/Files/TRO/BattleMechs/Thunder1955.bmi,20050503055153
+Trebuchet_1475_.dbm,BattleMech,1475,Trebuchet TBT-7N,saved,pages/solaris7/s7_file_trebuchet_1475_.dbm,8172,http://www.solaris7.com:80/Files/TRO/BattleMechs/Trebuchet[1475].dbm,20050413163244
+Vindicator_5B9107_5D.bmc,BattleMech,9107,Vindicator-IIC,saved,pages/solaris7/s7_file_vindicator_5b9107_5d.bmc,6154,http://www.solaris7.com/Files/TRO/BattleMechs/Vindicator%5B9107%5D.bmc,20071011045201
+Warhammer_1476_.dbm,BattleMech,1476,Warhammer-WHM2-OKP,saved,pages/solaris7/s7_file_warhammer_1476_.dbm,19379,http://www.solaris7.com:80/Files/TRO/BattleMechs/Warhammer[1476].dbm,20050413163248
+Warhammer_IIC_4857_.hmp,BattleMech,4857,Warhammer IIC 4,"official design, not saved",,4933,http://www.solaris7.com:80/Files/TRO/BattleMechs/Warhammer_IIC[4857].hmp,20070113153234
+Triad_1454_.bmi,BattleMech,1454,Triad TRI-A3D,saved,pages/solaris7/s7_file_triad_1454_.bmi,1713,http://www.solaris7.com:80/Files/TRO/BattleMechs/Triad[1454].bmi,20050413162945
+Zeus2698.dbm,BattleMech,,,"has the name of an official unit, not saved",,3992,http://www.solaris7.com:80/Files/TRO/BattleMechs/Zeus2698.dbm,20050506112123
+Zeus1947.dbm,BattleMech,,,"has the name of an official unit, not saved",,3186,http://www.solaris7.com:80/Files/TRO/BattleMechs/Zeus1947.dbm,20050506112103
+Zeus3089.dbm,BattleMech,,,"has the name of an official unit, not saved",,3896,http://www.solaris7.com:80/Files/TRO/BattleMechs/Zeus3089.dbm,20050506112143
+Zeus2699.dbm,BattleMech,,,"has the name of an official unit, not saved",,3726,http://www.solaris7.com:80/Files/TRO/BattleMechs/Zeus2699.dbm,20050506112059
+Zeus3186.hmp,BattleMech,86,Zeus-ZEU-8ST,saved,pages/solaris7/s7_file_zeus3186.hmp,2876,http://www.solaris7.com:80/Files/TRO/BattleMechs/Zeus3186.hmp,20050506112051
+Zeus3214.dbm,BattleMech,,,"has the name of an official unit, not saved",,3878,http://www.solaris7.com:80/Files/TRO/BattleMechs/Zeus3214.dbm,20050506112107
+Zeus3293.hmp,BattleMech,,,"has the name of an official unit, not saved",,7904,http://www.solaris7.com:80/Files/TRO/BattleMechs/Zeus3293.hmp,20050506112055
+Zeus4793.dbm,BattleMech,,,"has the name of an official unit, not saved",,3507,http://www.solaris7.com:80/Files/TRO/BattleMechs/Zeus4793.dbm,20050506112131
+Zeus3439.dbm,BattleMech,,,"has the name of an official unit, not saved",,3664,http://www.solaris7.com:80/Files/TRO/BattleMechs/Zeus3439.dbm,20050506112128
+Zeus5549.dbm,BattleMech,,,"has the name of an official unit, not saved",,3617,http://www.solaris7.com:80/Files/TRO/BattleMechs/Zeus5549.dbm,20050506112135
+Zeus_II4231.hmp,BattleMech,4231,Zeus II-ZEU-10T,saved,pages/solaris7/s7_file_zeus_ii4231.hmp,2610,http://www.solaris7.com:80/Files/TRO/BattleMechs/Zeus_II4231.hmp,20050506112426
+Zeus_Ranger__ZEU-7R500.bmi,BattleMech,500,Zeus Ranger ZEU-7R-I,saved,pages/solaris7/s7_file_zeus_ranger__zeu-7r500.bmi,527,http://www.solaris7.com:80/Files/TRO/BattleMechs/Zeus_Ranger__ZEU-7R500.bmi,20050506180202
+Zeus_III1175.hmp,BattleMech,,,"has the name of an official unit, not saved",,2530,http://www.solaris7.com:80/Files/TRO/BattleMechs/Zeus_III1175.hmp,20050506180342
+Zombie3817.dbm,BattleMech,3817,Zombie,saved,pages/solaris7/s7_file_zombie3817.dbm,3816,http://www.solaris7.com:80/Files/TRO/BattleMechs/Zombie3817.dbm,20050506180258
+Zoomer689.hmp,BattleMech,689,Zoomer,saved,pages/solaris7/s7_file_zoomer689.hmp,723,http://www.solaris7.com:80/Files/TRO/BattleMechs/Zoomer689.hmp,20050506180302
+Zyheyic252.hmp,BattleMech,252,Zyheyic,saved,pages/solaris7/s7_file_zyheyic252.hmp,830,http://www.solaris7.com:80/Files/TRO/BattleMechs/Zyheyic252.hmp,20050506180306
+Zues817.hmp,BattleMech,817,Zues,saved,pages/solaris7/s7_file_zues817.hmp,826,http://www.solaris7.com:80/Files/TRO/BattleMechs/Zues817.hmp,20050506180230
+_Ipiros__Corvettepicket38.hma,Ship,38,Ipiros Corvette/picket-1,saved,pages/solaris7/s7_file__ipiros__corvettepicket38.hma,2490,http://www.solaris7.com:80/Files/TRO/Spaceship/_Ipiros__Corvettepicket38.hma,20051201013000
+_Essex_Fleet_Carrier34.hma,Ship,34,Essex Fleet Carrier 1,saved,pages/solaris7/s7_file__essex_fleet_carrier34.hma,3474,http://www.solaris7.com:80/Files/TRO/Spaceship/_Essex_Fleet_Carrier34.hma,20050414122001
+_Lutjens__Destroyer202.hma,Ship,202,Lutjens  Destroyer,saved,pages/solaris7/s7_file__lutjens__destroyer202.hma,3544,http://www.solaris7.com:80/Files/TRO/Spaceship/_Lutjens__Destroyer202.hma,20050414122117
+_Damnger-Missile_Light_defense_station90.hma,Ship,90,Damnger-Missile Light defense station-1,saved,pages/solaris7/s7_file__damnger-missile_light_defense_station90.hma,2703,http://www.solaris7.com:80/Files/TRO/Spaceship/_Damnger-Missile_Light_defense_station90.hma,20050414233448
+Baby_Escort_Carrier37.hma,Ship,37,Baby Escort Carrier 1,saved,pages/solaris7/s7_file_baby_escort_carrier37.hma,3384,http://www.solaris7.com:80/Files/TRO/Spaceship/Baby_Escort_Carrier37.hma,20050413162733
+Bismark_II_Battleship86.hma,Ship,86,Bismark II Battleship-1,saved,pages/solaris7/s7_file_bismark_ii_battleship86.hma,3053,http://www.solaris7.com:80/Files/TRO/Spaceship/Bismark_II_Battleship86.hma,20050414233030
+concatenation_Mech_carrier36.hma,Ship,36,concatenation Mech carrier 1,saved,pages/solaris7/s7_file_concatenation_mech_carrier36.hma,2118,http://www.solaris7.com:80/Files/TRO/Spaceship/concatenation_Mech_carrier36.hma,20050414121925
+Constellation_Medium_Carrier54.hma,Ship,54,Constellation Medium Carrier-1,saved,pages/solaris7/s7_file_constellation_medium_carrier54.hma,2494,http://www.solaris7.com:80/Files/TRO/Spaceship/Constellation_Medium_Carrier54.hma,20050414233025
+Claimh_Solais_Class_Heavy_Cruiser51.hma,Ship,51,Claimh Solais Class Heavy Cruiser-Mk.I,saved,pages/solaris7/s7_file_claimh_solais_class_heavy_cruiser51.hma,7758,http://www.solaris7.com:80/Files/TRO/Spaceship/Claimh_Solais_Class_Heavy_Cruiser51.hma,20050414233541
+Fletcher_Destroyer28.hma,Ship,28,Fletcher Destroyer-1,saved,pages/solaris7/s7_file_fletcher_destroyer28.hma,2941,http://www.solaris7.com:80/Files/TRO/Spaceship/Fletcher_Destroyer28.hma,20050413162434
+Damnger_Light_defense_station89.hma,Ship,89,Damnger Light defense station-1,saved,pages/solaris7/s7_file_damnger_light_defense_station89.hma,2601,http://www.solaris7.com:80/Files/TRO/Spaceship/Damnger_Light_defense_station89.hma,20050414233143
+Gepard4.hma,Ship,4,Gepard-Mk.I,saved,pages/solaris7/s7_file_gepard4.hma,7185,http://www.solaris7.com:80/Files/TRO/Spaceship/Gepard4.hma,20050413163154
+Halifax_Battlecruiser85.hma,Ship,85,Halifax Battlecruiser-1,saved,pages/solaris7/s7_file_halifax_battlecruiser85.hma,3160,http://www.solaris7.com:80/Files/TRO/Spaceship/Halifax_Battlecruiser85.hma,20050414233609
+Iowa_II_Battleship27.hma,Ship,27,Iowa II Battleship-1,saved,pages/solaris7/s7_file_iowa_ii_battleship27.hma,3288,http://www.solaris7.com:80/Files/TRO/Spaceship/Iowa_II_Battleship27.hma,20050413163137
+Indepdence_Light_Carrier15.hma,Ship,15,Indepdence Light Carrier-1,saved,pages/solaris7/s7_file_indepdence_light_carrier15.hma,2851,http://www.solaris7.com:80/Files/TRO/Spaceship/Indepdence_Light_Carrier15.hma,20050413162929
+IWO_JIMA_class_12.hma,Ship,12,IWO JIMA class -1,saved,pages/solaris7/s7_file_iwo_jima_class_12.hma,2712,http://www.solaris7.com:80/Files/TRO/Spaceship/IWO_JIMA_class_12.hma,20050413163507
+Leyte_Gulf_Battlecruiser48.hma,Ship,48,Leyte Gulf Battlecruiser-1,saved,pages/solaris7/s7_file_leyte_gulf_battlecruiser48.hma,2960,http://www.solaris7.com:80/Files/TRO/Spaceship/Leyte_Gulf_Battlecruiser48.hma,20050414233049
+Klinkin_Destroyer13.hma,Ship,13,Klinkin Destroyer-1,saved,pages/solaris7/s7_file_klinkin_destroyer13.hma,2822,http://www.solaris7.com:80/Files/TRO/Spaceship/Klinkin_Destroyer13.hma,20050413163511
+Maine_Battleship310.hma,Ship,310,Maine Battleship-,saved,pages/solaris7/s7_file_maine_battleship310.hma,3615,http://www.solaris7.com:80/Files/TRO/Spaceship/Maine_Battleship310.hma,20050414122207
+Monterey_Cruiser47.hma,Ship,47,Monterey Cruiser-1,saved,pages/solaris7/s7_file_monterey_cruiser47.hma,3174,http://www.solaris7.com:80/Files/TRO/Spaceship/Monterey_Cruiser47.hma,20050414122406
+Night_Wing_II_Survelliance177.hma,Ship,177,Night Wing II Survelliance-,saved,pages/solaris7/s7_file_night_wing_ii_survelliance177.hma,3752,http://www.solaris7.com:80/Files/TRO/Spaceship/Night_Wing_II_Survelliance177.hma,20050414121149
+Panther_CV_Carrier20.hma,Ship,20,Panther CV Carrier 1,saved,pages/solaris7/s7_file_panther_cv_carrier20.hma,2115,http://www.solaris7.com:80/Files/TRO/Spaceship/Panther_CV_Carrier20.hma,20050414121443
+Maggot_Assault50.hma,Ship,50,Maggot Assault-1,saved,pages/solaris7/s7_file_maggot_assault50.hma,2431,http://www.solaris7.com:80/Files/TRO/Spaceship/Maggot_Assault50.hma,20050414233009
+Pointless945.hma,Ship,945,Pointless-PTL-01A,saved,pages/solaris7/s7_file_pointless945.hma,1586,http://www.solaris7.com/Files/TRO/Spaceship/Pointless945.hma,20071011044719
+Quantrell_Class464.hma,Ship,464,Quantrell Class 1st,saved,pages/solaris7/s7_file_quantrell_class464.hma,4446,http://solaris7.com:80/Files/TRO/Spaceship/Quantrell_Class464.hma,20050221231359
+Taylor_Frigate46.hma,Ship,46,Taylor Frigate 1,saved,pages/solaris7/s7_file_taylor_frigate46.hma,3305,http://www.solaris7.com:80/Files/TRO/Spaceship/Taylor_Frigate46.hma,20050414121502
+Predator_assault21.hma,Ship,21,Predator assault 1,saved,pages/solaris7/s7_file_predator_assault21.hma,2629,http://www.solaris7.com:80/Files/TRO/Spaceship/Predator_assault21.hma,20050414122038
+Zhukov465.hma,Ship,465,Zhukov-1st,saved,pages/solaris7/s7_file_zhukov465.hma,2913,http://solaris7.com:80/Files/TRO/Spaceship/Zhukov465.hma,20050221231223
+_MLRS_M270TAR107.hmv,Vehicle,107,MLRS M270TAR-1,saved,pages/solaris7/s7_file__mlrs_m270tar107.hmv,965,http://www.solaris7.com:80/Files/TRO/Vehicles/_MLRS_M270TAR107.hmv,20050414233701
+Abrams_M1A10109.hmv,Vehicle,109,Abrams M1A10-1,saved,pages/solaris7/s7_file_abrams_m1a10109.hmv,1257,http://www.solaris7.com:80/Files/TRO/Vehicles/Abrams_M1A10109.hmv,20050414233459
+Avenger_112.hmv,Vehicle,112,Avenger  1,saved,pages/solaris7/s7_file_avenger_112.hmv,919,http://www.solaris7.com:80/Files/TRO/Vehicles/Avenger_112.hmv,20050414233455
+Banisher_BH-1TRA244.hmv,Vehicle,244,Banisher BH-1TRA 1,saved,pages/solaris7/s7_file_banisher_bh-1tra244.hmv,1681,http://www.solaris7.com:80/Files/TRO/Vehicles/Banisher_BH-1TRA244.hmv,20050414233109
+Apache_II_AH-64124.hmv,Vehicle,124,Apache II AH-64 1,saved,pages/solaris7/s7_file_apache_ii_ah-64124.hmv,1110,http://www.solaris7.com:80/Files/TRO/Vehicles/Apache_II_AH-64124.hmv,20050414233721
+Behemoth_II_Assault_Tank186.hmv,Vehicle,186,Behemoth II Assault Tank-1,saved,pages/solaris7/s7_file_behemoth_ii_assault_tank186.hmv,1378,http://www.solaris7.com:80/Files/TRO/Vehicles/Behemoth_II_Assault_Tank186.hmv,20050414233125
+Bradley_2_M2A4108.hmv,Vehicle,108,Bradley 2 M2A4-1,saved,pages/solaris7/s7_file_bradley_2_m2a4108.hmv,1094,http://www.solaris7.com:80/Files/TRO/Vehicles/Bradley_2_M2A4108.hmv,20050414233214
+Kortenaer_monitor103.hma,Ship,103,Kortenaer monitor 1,saved,pages/solaris7/s7_file_kortenaer_monitor103.hma,2812,http://www.solaris7.com:80/Files/TRO/Spaceship/Kortenaer_monitor103.hma,20050905231816
+Bradley_Fighting_Vehicle682.hmv,Vehicle,682,Bradley Fighting Vehicle-M-88,saved,pages/solaris7/s7_file_bradley_fighting_vehicle682.hmv,3163,http://www.solaris7.com:80/Files/TRO/Vehicles/Bradley_Fighting_Vehicle682.hmv,20050506180434
+Buffel_APC495.hmv,Vehicle,495,Buffel APC-1st,saved,pages/solaris7/s7_file_buffel_apc495.hmv,2702,http://solaris7.com:80/Files/TRO/Vehicles/Buffel_APC495.hmv,20050221231311
+Chevalier_Escroc516.hmv,Vehicle,516,Chevalier Escroc-1st,saved,pages/solaris7/s7_file_chevalier_escroc516.hmv,2834,http://solaris7.com:80/Files/TRO/Vehicles/Chevalier_Escroc516.hmv,20050221231407
+Cougar_Link_tank15.hmv,Vehicle,15,Cougar Link tank-VS 1,saved,pages/solaris7/s7_file_cougar_link_tank15.hmv,1060,http://www.solaris7.com:80/Files/TRO/Vehicles/Cougar_Link_tank15.hmv,20050414233717
+Flakker__Flak_Tank19.hmv,Vehicle,19,Flakker Flak Tank-SRM,saved,pages/solaris7/s7_file_flakker__flak_tank19.hmv,1020,http://www.solaris7.com:80/Files/TRO/Vehicles/Flakker__Flak_Tank19.hmv,20050414233549
+Diopter_1869.hmv,Vehicle,1869,Diopter RC,saved,pages/solaris7/s7_file_diopter_1869.hmv,5796,http://solaris7.com/Files/TRO/Vehicles/Diopter_1869.hmv,20101127203918
+Flamberge520.hmv,Vehicle,520,Flamberge-1st,saved,pages/solaris7/s7_file_flamberge520.hmv,2120,http://solaris7.com:80/Files/TRO/Vehicles/Flamberge520.hmv,20050221231209
+Gadfly509.hmv,Vehicle,509,Gadfly 1st,saved,pages/solaris7/s7_file_gadfly509.hmv,2494,http://solaris7.com:80/Files/TRO/Vehicles/Gadfly509.hmv,20050221230627
+Hinin382.hmv,Vehicle,382,Hinin-Drone,saved,pages/solaris7/s7_file_hinin382.hmv,8699,http://www.solaris7.com:80/Files/TRO/Vehicles/Hinin382.hmv,20050414233900
+Keru523.hmv,Vehicle,523,Keru-APC,saved,pages/solaris7/s7_file_keru523.hmv,4791,http://www.solaris7.com:80/Files/TRO/Vehicles/Keru523.hmv,20051208220250
+Hotaru411.hmv,Vehicle,411,Hotaru-HTU-M1,saved,pages/solaris7/s7_file_hotaru411.hmv,2609,http://www.solaris7.com:80/Files/TRO/Vehicles/Hotaru411.hmv,20051208220750
+M110_Heavy_Artillery_105.hmv,Vehicle,105,M110 Heavy Artillery -1,saved,pages/solaris7/s7_file_m110_heavy_artillery_105.hmv,774,http://www.solaris7.com:80/Files/TRO/Vehicles/M110_Heavy_Artillery_105.hmv,20050414233330
+Kiowa_123.hmv,Vehicle,123,Kiowa -1,saved,pages/solaris7/s7_file_kiowa_123.hmv,878,http://www.solaris7.com:80/Files/TRO/Vehicles/Kiowa_123.hmv,20050414233158
+Metsuke383.hmv,Vehicle,383,Metsuke-Scout,saved,pages/solaris7/s7_file_metsuke383.hmv,3678,http://www.solaris7.com:80/Files/TRO/Vehicles/Metsuke383.hmv,20050414233557
+Mk-1_Lee517.hmv,Vehicle,517,Mk-1 Lee 1st,saved,pages/solaris7/s7_file_mk-1_lee517.hmv,2394,http://solaris7.com:80/Files/TRO/Vehicles/Mk-1_Lee517.hmv,20050221231019
+Metsuke384.hmv,Vehicle,384,Metsuke-Civilian,saved,pages/solaris7/s7_file_metsuke384.hmv,5952,http://www.solaris7.com:80/Files/TRO/Vehicles/Metsuke384.hmv,20050414233347
+Pegasus_River_Patrol_boat245.hmv,Vehicle,245,Pegasus River Patrol boat-1,saved,pages/solaris7/s7_file_pegasus_river_patrol_boat245.hmv,1854,http://www.solaris7.com:80/Files/TRO/Vehicles/Pegasus_River_Patrol_boat245.hmv,20050414233338
+Patton_II_M488111.hmv,Vehicle,111,Patton II M488 1,saved,pages/solaris7/s7_file_patton_ii_m488111.hmv,1672,http://www.solaris7.com:80/Files/TRO/Vehicles/Patton_II_M488111.hmv,20050414233601
+Pershing_2_M24TAR120.hmv,Vehicle,120,Pershing 2 M24TAR 1,saved,pages/solaris7/s7_file_pershing_2_m24tar120.hmv,1211,http://www.solaris7.com:80/Files/TRO/Vehicles/Pershing_2_M24TAR120.hmv,20050414233154
+Staghound_199.hmv,Vehicle,199,Staghound -Assault ve,saved,pages/solaris7/s7_file_staghound_199.hmv,1467,http://www.solaris7.com:80/Files/TRO/Vehicles/Staghound_199.hmv,20050414233801
+Spada489.hmv,Vehicle,489,Spada-Mk-1,saved,pages/solaris7/s7_file_spada489.hmv,2969,http://solaris7.com:80/Files/TRO/Vehicles/Spada489.hmv,20050221230555
+Walker_183.hmv,Vehicle,183,Walker -Light Airm,saved,pages/solaris7/s7_file_walker_183.hmv,1394,http://www.solaris7.com:80/Files/TRO/Vehicles/Walker_183.hmv,20050414233605
+Sheridan_M551TAR110.hmv,Vehicle,110,Sheridan M551TAR 1,saved,pages/solaris7/s7_file_sheridan_m551tar110.hmv,902,http://www.solaris7.com:80/Files/TRO/Vehicles/Sheridan_M551TAR110.hmv,20050414233308
+Typhoon6437.bmi,BattleMech,,,"has the name of an official unit, not saved",,598,http://www.solaris7.com:80/files/Typhoon6437.bmi,20010527073755
+TROWeapons.txt,BattleMech,,TROWeapons,saved,pages/solaris7/s7_file_troweapons.txt,1477,http://www.solaris7.com:80/Files/TROWeapons.txt,20041029042349
+Victor3877.dbm,BattleMech,3877,Victor VTR-10D,saved,pages/solaris7/s7_file_victor3877.dbm,5639,http://www.solaris7.com:80/files/Victor3877.dbm,20010527074543
+Vap2930.dbm,BattleMech,2930,Vap Ik-Akira,saved,pages/solaris7/s7_file_vap2930.dbm,3523,http://www.solaris7.com:80/files/Vap2930.dbm,20010527074115
+Wallaby6516.bmi,BattleMech,6516,Wallaby,saved,pages/solaris7/s7_file_wallaby6516.bmi,466,http://www.solaris7.com:80/files/Wallaby6516.bmi,20010527071956
+Warhammer657.dbm,BattleMech,657,Warhammer WHM-13JC,saved,pages/solaris7/s7_file_warhammer657.dbm,19865,http://www.solaris7.com:80/files/Warhammer657.dbm,20010531231006
+Warlock6292.mek,BattleMech,6292,Warlock WRL-K1,saved,pages/solaris7/s7_file_warlock6292.mek,530,http://www.solaris7.com:80/files/Warlock6292.mek,20010517154206
+Warhorse6517.bmi,BattleMech,6517,Warhorse,saved,pages/solaris7/s7_file_warhorse6517.bmi,552,http://www.solaris7.com:80/files/Warhorse6517.bmi,20010527072253
+Whirlwind6530.bmi,BattleMech,,,"has the name of an official unit, not saved",,481,http://www.solaris7.com:80/files/Whirlwind6530.bmi,20010527073350
+Whiplash3317.bmi,BattleMech,3317,Whiplash WH-1PL,saved,pages/solaris7/s7_file_whiplash3317.bmi,3587,http://www.solaris7.com:80/files/Whiplash3317.bmi,20010527073352
+Whizer780.bmc,BattleMech,780,Whizer,saved,pages/solaris7/s7_file_whizer780.bmc,2958,http://www.solaris7.com:80/files/Whizer780.bmc,20010531231638
+Whizer780.dbm,BattleMech,780,Whizer,saved,pages/solaris7/s7_file_whizer780.dbm,3101,http://www.solaris7.com:80/files/Whizer780.dbm,20010531232724
+Wight6367.dbm,BattleMech,6367,Wight WGHT-1A,saved,pages/solaris7/s7_file_wight6367.dbm,3132,http://www.solaris7.com:80/files/Wight6367.dbm,20010531233811
+Wildfire6382.dbm,BattleMech,6382,Wildfire Prime,saved,pages/solaris7/s7_file_wildfire6382.dbm,37862,http://www.solaris7.com:80/files/Wildfire6382.dbm,20010531231648
+Windrunner4041.dbm,BattleMech,4041,Windrunner 1,saved,pages/solaris7/s7_file_windrunner4041.dbm,3536,http://www.solaris7.com:80/files/Windrunner4041.dbm,20010523120200
+WLD-1T2194.bmi,BattleMech,2194,WLD-1T Wildcat,saved,pages/solaris7/s7_file_wld-1t2194.bmi,648,http://www.solaris7.com:80/files/WLD-1T2194.bmi,20010527071345
+Yorei1210.mek,BattleMech,1210,Yorei,saved,pages/solaris7/s7_file_yorei1210.mek,530,http://www.solaris7.com:80/files/Yorei1210.mek,20010531233041
+Zoroaster2873.dbm,BattleMech,2873,Zoroaster ZRS1-A,saved,pages/solaris7/s7_file_zoroaster2873.dbm,3494,http://www.solaris7.com:80/files/Zoroaster2873.dbm,20010527074056
+Widowmaker5971.bmi,BattleMech,5971,Widowmaker,saved,pages/solaris7/s7_file_widowmaker5971.bmi,1471,http://www.solaris7.com:80/files/Widowmaker5971.bmi,20010531233459
+Yellowjacket2635.dbm,BattleMech,2635,Yellowjacket YJC-Mk1,saved,pages/solaris7/s7_file_yellowjacket2635.dbm,3215,http://www.solaris7.com:80/files/Yellowjacket2635.dbm,20010527073606

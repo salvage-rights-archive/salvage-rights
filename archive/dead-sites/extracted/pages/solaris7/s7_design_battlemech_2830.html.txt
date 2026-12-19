@@ -1,0 +1,226 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=2830
+WAYBACK CAPTURE: 20050826003226
+FILE: pages/solaris7/s7_design_battlemech_2830.html
+TITLE: Cadaver CAD-1-AL
+
+Cadaver - CAD-1-AL : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #2830
+SUNDAY, NOVEMBER 14, 2004
+UPDATE: 1/31/2005
+113 DOWNLOADS
+Cadaver CAD-1-AL |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+80 Tons |
+Designer: |
+Santander |
+Armory: |
+Abakar Unlimited |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE APRIL 7, 3027 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 240 |
+11.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+3 MP |
+Standard Heat Sinks: |
+24  |
+14T |
+|
+9 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+8 |
+12.5 |
+Head |
+3 |
+9 |
+Center Torso |
+25 |
+30/7 |
+L/R Torso |
+17 |
+23/5 |
+L/R Arm |
+13 |
+21 |
+L/R Leg |
+17 |
+28 |
+|
+Standard |
+Battle Value: |
+1333 |
+|
+C-Bill Cost: |
+6,846,840 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Laser |
+LA |
+2 |
+5 |
+1 |
+Large Laser |
+LA |
+2 |
+5 |
+1 |
+SRM-4 |
+LL |
+1 |
+2 |
+1 |
+SRM-4 |
+RL |
+1 |
+2 |
+1 |
+Ammo (SRM-4) 25 |
+CT |
+1 |
+1 |
+1 |
+LRM-15 |
+RA |
+3 |
+7 |
+1 |
+Ammo (LRM-15) 8 |
+RA |
+1 |
+1 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+1 |
+1 |
+Jump Jets |
+LL |
+1 |
+1 |
+1 |
+Jump Jets |
+RL |
+1 |
+1 |
+8 |
+Heat Sink |
+LT |
+8 |
+8 |
+6 |
+Heat Sink |
+RT |
+6 |
+6 |
+|
+Totals |
+|
+30 |
+28 |
+|
+Overview: |
+The first creation of Shateri Al-Abakar, the Cadaver was a one of a kind mech that was produced directly for Reichter's Renegades; a largely unknown stable based out of Solaris City upon the gaming world. Designed and built from a hodgepodge collection of spare parts it was ungainly looking, slow of foot and exceptionatly bulky, three facts that led opponents to underestimate the mobility that was provided by the unit's jump jets. Time and time again the Cadaver's only pilot, Helga Reichter used these to permit herself to stand off and allow the 'mech's paired large lasers and long range missiles to go to work upon the target before closing to wipe it out with massed laser and SRM volleys.
+This tactic was brutally effective and catapulted Helga Reichter to the number nine slot in her mech class ranking. It is possible she would have gone even higher if it were not for a lucky PPC shot that entered the mech through the muzzles of the right arm LRM launcher and caused a catastrophic ammunition detonation that destroyed both pilot and machine.
+|
+Capabilities: |
+The Cadaver can only be described as a made-for-arena battlemech. It is highly unlikely given it's particular weapons configuration that it would have been truly functional outside of the arena itself although there has been a considerable amount of debate over this very subject.
+Nonetheless, all arguments aside the Cadaver was extremely effective for what it did. As an Arena mech it had to properly encompass all ranges of potential engagement and it did this via an extremely eclectic and varied weapon loadout.
+It began at long range with a Coventry Starfire LRM system that was salvaged from a destroyed ZEU-6S Zeus. In fact, Al-Abakar went so far as to use the Zeus' entire right arm; complete with rounded shoulder actuator and the unique punching apparatus that it uses in place of a right hand. This was backed up at medium and short range with a mismatched pair of heavy lasers. A Sunglow Type 2 from a destroyed Thunderbolt and a Diplan HD from a Grasshopper respectively, they occupied a heavily modified Maruader weapons pod on the left arm. The combination of Maruader and Zeus arms gave the Cadaver an exceptionatly odd appearance, contributing muchly to the 'frakenstein' reputation that it quickly gained.
+At first, Helga Reichter argued against the placing of both large lasers in one arm. It was, she insisted equivelant to putting all your eggs in one basket -- loose that arm and loose much of your striking power. In the machine's third battle however, a Jenner jumped point blank behind the Cadaver. Reichter responded by twisting her machine's torso all the way to the left and taking aim directly behind the mech with both large lasers -- both shots taking the light mech through the center torso and destroying it's gyro. Never again did she complain about it, realizing that the placement of the weapons provided a powerful form of rear defense.
+The fifteen tube LRM system and paired large lasers were backed up at close range by a pair of common martell medium lasers, available just about anywhere on Solaris. They typically worked alongside a pair of hip-mounted quad short-range missile launchers. The idea behind this was to have the short range missiles seek holes in armour that had been opened by the long range missiles and large lasers. It all proved to be a devastating combination, especially when coupled with the unexpected mobility that the jump jets provided, themselves ironically salvaged from the same Grasshopper as one of the large lasers.
+The only true disadvantage to the Cadaver was the tremendous amount of heat that the weapons generated. Though well protected by twelve and a half tons of armour plating the occasional pauses or holding back of some weaponry that were required to permit the machine's twenty four heat sinks to cool the beast. Nonetheless, it was capable of firing both large lasers and the lrm system and still cooling off, or both large lasers, the short range missiles and a medium laser without building any applicable heat. It was only when the jump jets were introduced in combination with full-salvo firing that heat problems began to emerge. Ammunition was fairly short as well, but was not a problem in the short and brutal arena battles that the 'mech was designed for.
+Interestingly as well, Al-Abakar chose to mount the ammunition for the Coventry Starfire in a modified housing immediatly behind the launcher. This ment that the reloads only had to travel a few feet to reach the weapon and thus signifigantly shortened reload times. At first, Helga Reichter complained about this as well but silenced herself when Al-Abakar pointed out that in the arm or the torso, ammunition is no more likely to be hit in either case. Furthermore if she did loose the right arm, did she want to be stuck with a useless ton of ammunition or have it go with the launcher? Once again, she silenced herself.
+|
+Configuration / Variants: |
+There are no variants of the Cadaver as the machine was one of a kind. |
+Battle History: |
+Piloted by Helga Reichter, the Cadaver was her personal mount in her eight month rise to the number nine position on Solaris, with the machine proving itself against any and all comers. The lucky shot that killed her and the Cadaver is largely regarded as a freak incident and one of the risks that those who fight on Solaris take. |
+Deployment: |
+The Cadaver saw action on Solaris in 3027 and whilst destroyed by an ammunition explosion, it is considered the beginning of Abakar Unlimited's rise to fame. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Stormwind |
+0 |
+11/28/2004 |
+|
+i just loved the name and the fluff. It might look like a doomed machine but its still pretty potent. |
+Ice Hellion |
+0 |
+11/25/2004 |
+|
+Nice job done in the concept and in the writing.
+I still feel odd about having all the lasers on one side of the 'Mech and I would move both ML to the Right Torso in case someone tried to sneak by that side. |
+OdMagnus |
+0 |
+11/19/2004 |
+|
+Great writing. |
+Warhawk |
+0 |
+11/15/2004 |
+|
+I agree with Knightmare, excellent fluff. A true "Frankenstein" 'Mech worthy of its name.
+A possible modification and it would be over the placement of both MLs in the same torso. A split to cover both side torsos would seem to be a better placement.
+Overall a good design. |
+Knightmare |
+0 |
+11/15/2004 |
+|
+Again, excellent fluff for a uniquely "doomed" machine. A welcomed addition here at S7. Keep up the great work.
+cheers |
+|

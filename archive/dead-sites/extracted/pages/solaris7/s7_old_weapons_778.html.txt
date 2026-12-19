@@ -1,0 +1,60 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=778
+WAYBACK CAPTURE: 20001009224220
+FILE: pages/solaris7/s7_old_weapons_778.html
+TITLE: Overheater
+
+|
+Custom Weaponry |
+Overheater |
+Naval |
+|
+Overheater SpaceStation:
+An Overheater SpaceStation has range of 25 BattleSpace hexes. Overheaters can't be cummulatively used to raise a target's heat level. Docking: Four Battlemechs or Low tech 'Mechs are required to assist it and this takes 30 BattleSpace turns. An Overheater costs 40E9 C-Bills. Overheaters are only available to Inner Sphere forces. Any unit equipped with Max Tech's reflec armor isn't affected by this weapon.
+Overheater to ship combat Rules: The lens's beam will stop at the first item it hits except glass. Combat: For every meter of length a ship is, an Overheater will raise the heat of that target by three. This overheating has a max of 900. Overheaters don't emit anything but photons and IR signatures.
+Overheater to planetary combat rules: An Overheater only targets planetary hexes obeying daytime rules. The lens's beam will not affects units in non-gaseous areas except water. The lens cannot fire through clouds or smoke filled hexes. The center hex creates 90 heat points during the heat phase on any target(s) hit. Each hex extending from it (maximum of 10 in each direction), the beam loses 5 heat points. Any hex containing woods, or any other type of plant automatically catches on fire. For each depth a target is in water reduce the heat by 10. This is in addition to any heat points that can be dissipated by heat sinks in submerged in water. An Overheater's light beam is colored blue so that units can see it easier.
+|
+|
+Notes:  This is a SpaceStation
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+all |
+all |
+all |
+|
+Weight: |
+6,000 |
+Heat: |
+0 |
+Damage: |
+NA |
+Criticals: |
+3 |
+Ammo: |
+0 |
+Warrior Reviews |
+Post Review |
+|
+U dont want to know
+10/4/00 12:36:20 AM |
+Rating 3
+|
+|
+interesting. Totally made up, but there is potential for
+improvment. |
+|
+|
+|
+Overall Rating
+3   |

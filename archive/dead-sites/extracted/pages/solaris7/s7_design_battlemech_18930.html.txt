@@ -1,0 +1,182 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18930
+WAYBACK CAPTURE: 20140404003824
+FILE: pages/solaris7/s7_design_battlemech_18930.html
+TITLE: Nip N-1P
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18930
+SATURDAY, FEBRUARY 08, 2014
+77 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18930 ]
+Nip N-1P
+Level: Custom Level 3 / 3055
+Era [Rules]: All Eras (non-canon) [Tournament Legal]
+Technology: Clan  Biped
+Tonnage: 40 Tons
+Designer: User D.W.
+Armory: Dreamworks Inc.
+Nip N-1P
+Rules Level: |
+Experimental Tech |
+Technology Base: |
+Clan |
+Chassis Config: |
+Biped |
+Production Year: |
+0 |
+Extinct By: |
+Never |
+Chassis: |
+Unknown Endo-Steel |
+Power Plant: |
+Unknown 240 Fusion XL Engine |
+Cruising Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+Unknown |
+Jump Capacity: |
+180 meters |
+Armor: |
+Unknown Ferro-Fibrous |
+Armament: |
+2 Large Pulse Lasers |
+2 Medium Pulse Lasers |
+Manufacturer: |
+Unknown |
+Primary Factory: |
+Unknown |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+Technology Base: |
+Clan |
+40.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+6,913,760 C-Bills |
+BV2: |
+1,847 |
+Tech Rating/Era Availability: |
+F/X-D-D-A |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Endo-Steel |
+2.00 |
+Internal Locations: 2 LT, 2 RT, 1 LA, 2 RA |
+Engine: |
+240 |
+XL Fusion Engine |
+6.00 |
+Walking MP: |
+6 |
+Running MP: |
+9 |
+Jumping MP: |
+6 Standard |
+Jump Jet Locations: 1 LT, 1 RT, 2 LL, 2 RL |
+3.00 |
+Heat Sinks: |
+10 (20) - Double (9 in engine) |
+0.00 |
+Heat Sink Locations: 1 CT |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+134 points - Ferro-Fibrous |
+7.00 |
+Armor Locations: 1 HD, 2 LT, 1 RT, 2 LA, 1 RA |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+12 |
+17 |
+Center Torso (rear): |
+|
+6 |
+R/L Torso: |
+10 |
+15 |
+R/L Torso (rear): |
+|
+5 |
+R/L Arm: |
+6 |
+12 |
+R/L Leg: |
+10 |
+19 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Medium Pulse Laser |
+RA |
+4 |
+1 |
+2.00 |
+Medium Pulse Laser |
+LA |
+4 |
+1 |
+2.00 |
+Large Pulse Laser |
+RT |
+10 |
+2 |
+6.00 |
+Large Pulse Laser |
+LT |
+10 |
+2 |
+6.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 4 |
+Points: 18 |
+6j |
+3 |
+3 |
+2 |
+0 |
+2 |
+1 |
+Structure: 2 |
+|
+Special Abilities: ENE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+2/8/2014
+Thunder
+Between the Bud and Nip. (Still looking for the "Wise" "Er" and "Tuck") They seem Ideal for consolidation into an omni-mech.
+And fluff. The one thing you will always hear on Solaris7 is "Add fluff" It doesnt even have to be a story, just a statement on what you intend the design to do. As is, this is the worst assault Babysitter design I've ever seen. There isn't even a rattle nor one of those cute hanging animal thingies. How do you intend to keep small children entertained with this? (See.. a simple explanation on its intended use could of prevented that rant.)
+2/8/2014
+Ice Hellion
+I would try to give it more speed to allow it to harass its opponents or some electronics to make it a hunter-killer in urban settings.
+Design Updated on 2/8/2014 10:54:34 AM

@@ -1,0 +1,71 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=246
+WAYBACK CAPTURE: 20061217121255
+FILE: pages/solaris7/s7_design_battle-armor_246.html
+TITLE: Ranger Battle Suit Light
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #246
+TUESDAY, JULY 04, 2006
+384 DOWNLOADS
+Ranger Battle Suit Light |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere PA(L) Humanoid |
+Designer: |
+Firebat990 |
+Armory: |
+Titan Advanced infantry Research division |
+Ranger Battle Suit BAC (Battle Armour Construction) File |
+Faction Availability |
+|
+ComStar |
+Inner Sphere |
+|
+BATTLEROM IMAGE JUNE 11, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+BATTLE ARMOUR FACTORY CONSTRUCTION REPORT
+Battle Armour Name: Ranger Battle Suit Light
+Tech Base: Inner Sphere
+Chassis Design: Humanoid
+Chassis Weight: PA(L) : Chassis Weight 0 - 400kg
+Chassis Movement
+Ground Movement : 32.4 km/h
+Jump Distance : 60m
+Power Plant: Ceres
+Jump Jets: Rawlings Mini Lifte
+Armour Type: Valiant Standard
+Armament:
+1 x Ripper Needler Shredder Heavy Needler
+Manufacturer: Talon Vehicles
+Location: Titan City ,Gideon
+Communications System: Ranger Series 7 Battlecom
+Targetting and Tracking System: GroundTracker FE-4
+-- DETAILED REPORT --
+Slots Mass
+Chassis Model: Ranger Battle Suit Light
+Chassis System: PA(L) - Humanoid 0 80
+Chassis Movement Systems
+Ground Movement : 3 MP 0 50
+Jump Distance : 2 MP 0 50
+Armour Type : 2 points Standard 0 100
+Chassis Manipulators
+Left Arm : Armored Glove 0 0
+Right Arm : Armored Glove 0 0
+_________________________________________________________________
+Chassis Equipment Loc Ammo Slots Mass
+Shredder Heavy Needler Hands 40 0 0
+_________________________________________________________________
+Chassis Totals: 0 -130
+Chassis Slots/Mass Remaining: 0 530
+_________________________________________________________________
+Battle Armour BV : 7 (Squad of 4 BV: 28)
+Battle Armour Cost: 448,965 C-Bills (598,965 With Trooper Costs)
+Battle Armour Mechanised: Omni-Mechs
+Battle Armour Attacks: Swarm and Leg Attacks
+Battle Armour Factory ver 2.0.0.8
+Battletech(R) is a trademark of WizKids, LLC.
+|
+|
+|

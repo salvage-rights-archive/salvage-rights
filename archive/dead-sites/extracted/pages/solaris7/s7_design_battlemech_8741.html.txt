@@ -1,0 +1,187 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8741
+WAYBACK CAPTURE: 20071011152100
+FILE: pages/solaris7/s7_design_battlemech_8741.html
+TITLE: Hobgoblin HBGB-5N
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8741
+WEDNESDAY, AUGUST 01, 2007
+UPDATE: 8/2/2007
+33 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8741]
+|
+Hobgoblin HBGB-5N |
+Level: |
+Custom Level 2 / 3057 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Wallace-Stone |
+Armory: |
+Tactical Equipment And Munitions |
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE APRIL 7, 3057 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+HBGB-5N Hobgoblin
+Chassis: Titan H1
+Power Plant: Vlar 300 XL
+Cruising Speed: 32.25
+Maximum Speed: 53.75
+Jump Jets: none
+Jump Capacity: none
+Armor: Lexington Limited with CASE
+Armament:
+1 M-9 Gauss Rifle
+1 Victory Nickel Alloy ER Large Laser
+3 Diverse Optics Type 20 Medium Lasers
+2 Deadeye LRM 15s
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Achernar Electronics HID-21
+Targeting and Tracking System: Apple Churchill 2000 with C3 Computer
+Overview:
+The Hobgoblin is the creation of the TEAM engineering corp
+working on C3 compatibility. The use of the
+command/control/communication network greatly increases the accuracy
+of a unit up to a maximum of twelve. The success of the Lionheart
+created a capable company command BattleMech but TEAM wanted to make
+a BattleMech intended to specifically lead assault or fire lances as
+a complement to the Lionheart. The Hobgoblin is the result of that
+teams work.
+Capabilities:
+The Hobgoblin may be a little mishapen in appearance but that in
+no way reflects on its abilities on the field. Mission objectives for
+the project entailed lance command in C3 unit and long range
+supporting fire. After allocating the five tons for the required C3
+Master Computer Unit, they chose several long ranged weapon systems
+to attempt to meet the mission objective. Upon final prototype stage,
+the Hobgoblin was armed with four weapon systems capable of accurate
+fire at over 540 meters. Used within the interlinked network, using
+closer friendly units for targeting vectors, allows the Hobgoblin to
+lay a withering amount of fire without being directly endangered in a
+conflict.
+The first primary weapon systems are the twin FarFire LRM-20
+launchers. These systems are mounted on the right torso and left arm
+respectively. Each launcher is allocated three tons of ammunition in
+dedicated torso bays along with CASE. Artemis was not used in order
+to provide the extra missile reloads and was deemed excessive because
+indirect fire does not benefit from Artemis nor the C3 network.
+The secondary primary weapon, if you could call it that, is
+one of the massive Gauss Rifles. Taking up the entire right arm
+assembly, this large weapon provides impressive range and firepower
+with nearly no heat. The three tons for this weapon are located
+directly in the arm necessitating the removal of both the hand and
+lower actuator subsystems. This setup does provide the MechWarrior
+with 24 rounds so the impact of the actuator removal is seen as
+minor.
+The backup energy weapons include an extended range laser on the
+left arm, slung below the LRM launcher, and two medium lasers in the
+center torso. The ER laser and LRM-20 in the left arm allows the
+combo to be fired within a large cone of attack in the case of
+flanking by opponents.
+The pilot must be aware of heat buildup as only 11 double
+efficiency heatsinks are installed. Staggering the fire of the LRM
+with the ER large laser is recognized as the most efficient since the
+laser is the most inefficient weapon; heat wise. Armor is considered
+more than sufficient for a BattleMech that can fight from such long
+distances. Used within its mission parameters, and with teammates
+working to provide good targeting information, the Hobgoblin can be a
+nightmare to its opponents and a dream to its friends.
+Deployment:
+As the C3 networks became more mainstream, even with the expense
+and refitting, units were looking for ready-made designs for
+commanding the networks lances. The Hobgoblin has even been purchased
+by units not intending it for C3 use. Removal, and selling, of the C3
+Master and adding an SRM-6 launcher with Artemis and ammunition seems
+to be the most common change.
+Currently several units have the Hobgoblin or are waiting for
+theirs to be delivered. A few affluential mercenary units also own
+one or two of the design. At nearly 26 million C-bills, it is quite a
+costly investment.
+Battle History:
+The most memorable story from the relatively short history
+concerns a unit in Kurita. They had a Hobgoblin and Gunslinger in the
+fire lance atop a small ridgeline. The incredible fire from these two
+mechs alone, along with the spotting mechs in the fray, caused quite
+a bit of havoc in the ambush on the Smoke Jaguar garrison force.
+Although both units were mauled in the end, many of the Kuritan
+warriors attributed their survival from the "two guardian angels" on
+the cliff.
+Known Variants:
+The specialty nature of the design leaves little room for field
+modifications. As mentioned before, removing the integral C3 Master
+is time consuming but some have replaced it with additional weapon
+systems.
+A recent variant just being built is the HBGB-5N. This revamp of
+the original design removes the large FarFire LRM-20 and replaces
+them with the Deadeye LRM-15 racks. The six tons freed up are
+allocated to Artemis IV fire control systems for the long range
+missile racks, additional armor, extra heat sinks and an added medium
+laser in the right torso. The Artemis system makes the missiles track
+better to the target therefore making the smaller fifteen racks as
+efficient as the replaced twenties. The Deadeye racks also use
+missiles at a slower rate enabling the Hobgoblin to have as many LRM
+barrages as shells for the mighty Gauss Rifle creating a more even
+firing pattern. The added heatsinks along with the reduced heat from
+the long range missile racks allows the Hobgoblin to keep up a
+steadier barrage without heat becoming a problem.
+HBGB-5N Hobgoblin
+Technology Base: - Inner Sphere - Level 2
+Equipment Mass
+Internal Structure: 10
+Engine: 300 XL 9.5
+Walking MP: 3
+Running MP: 5
+Jumping MP: 0
+Heat Sinks: 13(26) - Double 3
+Gyro: 3
+Cockpit: 3
+Armor Factor: 280 17.5
+Internal Armor
+Structure Value
+Head 3 9
+Center Torso 31 42
+Center Torso(rear) 17
+R/L Torso 21 30
+R/L Torso(rear) 12
+R/L Arm 17 32
+R/L Leg 21 32
+Weapons and Ammo Location Critical Tonnage
+ER Large Laser LA 2 5
+LRM 15 LA 3 7
+Artemis IV LA 1 1
+C3 Computer LT 5 5
+LRM 15 Ammo - Artemis IV LT 3 3
+CASE LT 1 0.5
+LRM 15 RT 3 7
+LRM 15 Ammo - Artemis IV RT 3 3
+Medium Laser RT 1 1
+Artemis IV RT 1 1
+CASE RT 1 0.5
+Gauss Rifle RA 7 15
+Gauss Rifle Ammo RA 3 3
+Medium Laser CT 1 1
+Medium Laser CT 1 1
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+8/3/2007 |
+|
+Nice "improvement" over the initial Hobgoblin.
+It might still miss some defensive gear but this is probably a minor point.
+Nice job. |
+|

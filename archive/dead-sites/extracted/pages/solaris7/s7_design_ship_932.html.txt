@@ -1,0 +1,474 @@
+SOURCE: http://www.solaris7.com/TRO/Spaceship/ShipInfo.asp?ID=932
+WAYBACK CAPTURE: 20071013074200
+FILE: pages/solaris7/s7_design_ship_932.html
+TITLE: Aetos Class Destroyer Ephialtes
+
+Checking for Aetos_Class_Destroyer932.hma
+Checking for 932.hma
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #932
+SATURDAY, JULY 14, 2007
+57 DOWNLOADS
+Aetos Class Destroyer Ephialtes |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Warship |
+Tonnage: |
+450,000 Tons |
+Designer: |
+Kit |
+Armory: |
+Custom Naval TRO |
+|
+Faction Availability |
+|
+Word of Blake |
+Inner Sphere |
+|
+BATTLEROM IMAGE APRIL 8, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Aetos Class Destroyer Ephialtes |
+Tech: |
+Inner Sphere / 2750 |
+Vessel Type: |
+WarShip |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+450,000 tons |
+Inner Sphere / 2750: |
+Imstar Heavy |
+K-F Drive System: |
+Unknown |
+Length: |
+571 meters |
+Sail Diameter: |
+1,005 meters |
+Power Plant: |
+Unknown Standard
+|
+Safe Thrust: |
+4 |
+Maximum Thrust: |
+6 |
+Armor Type: |
+Kallon Unity Weave Ferro-carbide |
+Armament:
+8 Diverse Optics Sunbeam ER Large Laser
+8 Kali Yama Weapons Industries LB 10-X AC
+8 Imperator Automatic Ultra AC/10
+6 Barracuda
+8 Doombud LRM 20
+8 Irian Weapons Works Class 6 SRM 6
+6 Kraken-T
+8 NL45
+2 NL35
+4 White Shark
+8 NAC/30
+Manufacturer:    Illium Shipyards
+Location:    Ionus
+Communications System:    CurtissComm Mk I
+Targeting & Tracking System: Dynatec 12B
+Overview:
+When the Free Worlds League started reviving their WarShip industry after the descovery of the Helm Core it initiated a series of surveys on the two remaining Aetos Class Destroyers, the Ephialtes and the Thermopylae, to determine if they could be reactivated for use in the new Free Worlds Navy.
+Over the course of about a year different teams worked their way over every system in both ships, checking for damage and carefully activating what they could to determine the functionality.   The report filed gave mixed results.   Structurally, both the Thermopylae and Ephialtes were completely sound.   Many of the electronic systems would need to be replaced, however, and both the K-F Drive and the engines would need to be completely replaced.   While repairing the ships would be cheaper than constructing something new from scratch, it would require quite an investement of time.
+After some deliberation the decision was made to go ahead with repairs on both WarShips, and to alter their weapon systems to reflect current technology and naval doctrine.   The project was considered ideal for training the newly budding WarShip programs of the Free Worlds League, and getting two servicable WarShips out of the program made it an attractive deal.
+The Ephialtes went through the most extreme alterations, and had the project aided heavily by the Word of Blake.   The design was ment to serve in battle formations in actions against other WarShips.   Many of the systems would need to be overhauled to reflect this change in role, however the result was a deadly and efficent hunter.
+Capabilities:
+Alterations to the Ephialtes were so massive that the project was put on hold until the Word of Blake was able to begin aiding in the project.   This set the program behind schedual initially, but although the Thermopylae would be completed first the Ephialtes would be considered the far superior refit.
+The project started by completely removing all the armor plating that covered the Ephialtes.   With the hull exposed it was then possible to make the alterations necessary for the WarShip to carry additional turrets for anti-fighter weapons.   Additionally, changes were made to the main turrets so they would be suitable for housing their new weapons.
+Due to the Free Worlds League's continuing PPC shortage they could not spare the resources to produce Naval class PPC's.   This forced the design team to switch over to Naval Lasers.   While this resulted in a great reduction of the Energy Weapon damage capabilities of the Ephialtes it served as a suitable stop gap.
+Another major alteration to the WarShip's Naval Grade weapons was a switch from the tripple NAC20 turrets to a more efficent dual NAC30 turret design suggested by the Word of Blake engineers.   This change alone freed up a significant ammount of weight for use in anti-fighter weapon systems.
+It was the six Kraken missile tubes, however, that made the Ephialtes a fearsome opponet against any target.   The new Kraken missiles were the largest naval class missiles ever developed with a new type of warhead that had been proven capable of penetrating even the thickest armor plating to cause critical damage with a 40% success rate.   In addition, the new missiles were Tele-operated which allowed for the deadly missiles to make make several runs against enemy WarShips and thereby increase the likelyhood of a hit.
+In order to fend off fighters the Ephialtes was fitted with a selection of different weapons.   The fore and aft sides mounted both LRM and SRM launchers capable of saturating an area with deadly swarms of missiles.   Augmenting the missile systems was ER Large Lasers, Ultra AC10's, and LB 10-X AC's fitted into nose, aft, and broadside turrets.   Any enemy fighters that managed to survive this gauntlet would still have to compete with the on-board fighter squadron carried by the Ephialtes.
+The final major change the WarShip underwent was a switch from the Kallon AeroWeave Standard armor plates.   While the Thermopylae was forced to settle for Improved Ferro-aluminum the Ephialtes was able to make use of Kallon UnityWeave Ferro-Carbide.   This nearly doubled the protection afforded to the Ephialtes.
+Deployment
+The Ephialtes launched in 3067, shortly before the Word of Blake Jihad would sunder the Inner Sphere.   Because of the role that WoB had in the refit of the Ephialtes they were able to exert consederable influence on the crew selection process.   This resulted in a crew with loyalties to WoB, and when the Jihad was finally launched the Ephialtes was taken over and recomissioned as a Blakist WarShip.
+As its first duty under the Word of Blake banner the Ephialtes was tasked with the persuit and capture or destruction of the FWLS Thermopylae which remained loyal to the Free Worlds League.   The new captain of the Ephialtes undertook this duty with surprising zeal, apparently eager to show up the captain of the Thermopylae who had been his rival at the naval academy.
+The first encounter between the Ephialtes and the Thermopylae almost resulted in the destruction of the other WarShip.   With its armor belt compromised in several locations and heavy critical damage from Kraken-T missiles the captain of the Thermopylae managed to get his ship to limp away.   Knowing that the other WarShip was crippled the Ephialtes gave chase in a running series of battles that would span the entire length of the Free Worlds League.
+Class/Model/Name: |
+Aetos Class Destroyer Ephialtes |
+Mass: |
+450,000 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+Standard |
+108,000.00 |
+K-F Hyperdrive: |
+Compact (Integrity = 10) |
+203,625.00 |
+Jump Sail (Detachable): |
+(Integrity = 4) |
+52.00 |
+Structural Integrity: |
+70 |
+31,500.00 |
+Safe Thrust: |
+4 |
+|
+Maximum Thrust: |
+6 |
+|
+Heat Sinks: |
+833 Double |
+324.00 |
+Fuel & Fuel Pumps: |
+|
+7,114.00 |
+Bridge & Controls: |
+|
+1,125.00 |
+Food & Water: |
+(360 days supply) |
+560.00 |
+Armor Factor: |
+546 Ferro-carbide |
+629.50 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Capital Scale) |
+|
+|
+|
+|
+|
+Fore: |
+|
+100 |
+|
+|
+|
+|
+|
+Fore Left / Right: |
+91 / 91 |
+|
+|
+|
+|
+|
+Aft Left / Right: |
+|
+91 / 91 |
+|
+|
+|
+|
+|
+Aft: |
+|
+82 |
+|
+|
+|
+|
+Equipment & Options: |
+|
+|
+|
+|
+|
+|
+|
+Cargo: |
+|
+|
+Bay 1: |
+Cargo (1) with 2 doors |
+20,000.00 |
+Bay 2: |
+Fighters (6) with 3 doors |
+900.00 |
+|
+|
+|
+DropShip Capacity: |
+2 Docking Hardpoints |
+2,000 |
+Grav Decks: |
+|
+|
+Grav Decks #1 - 2: |
+(90-meter diameter) |
+100 |
+Life Boats: |
+30 (7 tons each) |
+210 |
+Escape Pods: |
+22 (7 tons each) |
+154 |
+Crew and Passengers: |
+|
+|
+50 Officers (45 minimum) |
+|
+0.00 |
+175 Crew (85 minimum) |
+|
+0.00 |
+50 Gunners (41 minimum) |
+|
+0.00 |
+24 Marine Battle Armor Troopers/Elementals |
+|
+0.00 |
+12 Bay Personnel |
+|
+0.00 |
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+2 ER Large Laser |
+Nose |
+2(16) |
+2(16) |
+2(16) |
+-- |
+24 |
+10.00 |
+2 LB 10-X AC(20 rounds) |
+Nose |
+1(12) |
+1(12) |
+-- |
+-- |
+4 |
+24.00 |
+2 Ultra AC/10(40 rounds) |
+Nose |
+3(30) |
+3(30) |
+-- |
+-- |
+16 |
+30.00 |
+2 Barracuda(20 msls) |
+Nose |
+4 |
+4 |
+4 |
+4 |
+20 |
+780.00 |
+2 LRM 20(36 rounds) |
+FL/R |
+2(24) |
+2(24) |
+2(24) |
+-- |
+24 |
+52.00 |
+2 SRM 6(60 rounds) |
+FL/R |
+2(16) |
+-- |
+-- |
+-- |
+16 |
+20.00 |
+3 Kraken-T(30 msls) |
+FL/R |
+30 |
+30 |
+30 |
+30 |
+300 |
+7,320.00 |
+2 NL45 |
+FL/R |
+13 |
+13 |
+13 |
+9 |
+280 |
+3,600.00 |
+1 NL35 |
+|
+|
+|
+|
+|
+104 |
+1,400.00 |
+2 ER Large Laser |
+L/RBS |
+2(16) |
+2(16) |
+2(16) |
+-- |
+48 |
+20.00 |
+2 LB 10-X AC(20 rounds) |
+L/RBS |
+1(12) |
+1(12) |
+-- |
+-- |
+8 |
+48.00 |
+2 Ultra AC/10(40 rounds) |
+L/RBS |
+3(30) |
+3(30) |
+-- |
+-- |
+32 |
+60.00 |
+2 White Shark(20 msls) |
+L/RBS |
+6 |
+6 |
+6 |
+6 |
+60 |
+2,080.00 |
+2 NAC/30(30 rounds) |
+L/RBS |
+60 |
+60 |
+60 |
+-- |
+400 |
+14,048.00 |
+2 NAC/30(30 rounds) |
+L/RBS |
+60 |
+60 |
+60 |
+-- |
+400 |
+14,048.00 |
+2 LRM 20(36 rounds) |
+AL/R |
+2(24) |
+2(24) |
+2(24) |
+-- |
+24 |
+52.00 |
+2 SRM 6(60 rounds) |
+AL/R |
+2(16) |
+-- |
+-- |
+-- |
+16 |
+20.00 |
+2 Barracuda(20 msls) |
+AL/R |
+4 |
+4 |
+4 |
+4 |
+40 |
+1,560.00 |
+2 NL45 |
+AL/R |
+9 |
+9 |
+9 |
+9 |
+280 |
+3,600.00 |
+2 ER Large Laser |
+Aft |
+2(16) |
+2(16) |
+2(16) |
+-- |
+24 |
+10.00 |
+2 LB 10-X AC(20 rounds) |
+Aft |
+1(12) |
+1(12) |
+-- |
+-- |
+4 |
+24.00 |
+2 Ultra AC/10(40 rounds) |
+Aft |
+3(30) |
+3(30) |
+-- |
+-- |
+16 |
+30.00 |
+1 Lot Spare Parts (5.00%) |
+|
+|
+|
+|
+|
+|
+22,484.50 |
+TOTALS: |
+|
+|
+|
+|
+|
+2,140 |
+450,000.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+3,620,535,512 C-Bills |
+Battle Value: |
+109,707 |
+Cost per BV: |
+33,001.86 |
+Weapon Value: |
+46,692 (Ratio = .43) |
+Damage Factors:     |
+SRDmg = 2,907; MRDmg = 2,811; LRDmg = 2,116; ERDmg = 829 |
+Maintenance Point Value:     |
+MPV = 345,871 (67,575 Structure, 143,912 Life Support, 134,384 Weapons) |
+Support Points: |
+SP = 323,550 (94% of MPV) |
+BattleForce2: |
+(Not applicable) |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Kit |
+0 |
+7/14/2007 |
+|
+Just a draft. I will post the finished version sometime later this weekend. Just realized that I had never got around to posting this ship (or its sister ship) as I had intended.
+Will post the HMA file once I post the final draft. |
+|

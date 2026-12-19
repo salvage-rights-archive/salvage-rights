@@ -1,0 +1,152 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=15
+WAYBACK CAPTURE: 20071012184822
+FILE: pages/solaris7/s7_design_battle-armor_15.html
+TITLE: Stormtrooper Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #15
+TUESDAY, MAY 04, 2004
+1384 DOWNLOADS
+Stormtrooper Battle Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE MAY 9, 3067 |
+** FOR COMSTAR USE ONLY ** |
+|
+|
+Type/Model: |
+Stormtrooper Medium Battle Armor |
+Tech: |
+Inner Sphere / 3065 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+32.4 km/h |
+Armor Type: |
+Standard |
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+The first suit of Battle Armor was the Kampfer, the Lyran's signature medium suit, like the Cavalier for the Federated Suns.   However, due to the complex nature of the Goliath such as massive recoil and limited ammunition, made the Kampfer a poor choice.   Lyran scientists immediately began working on a new suit of Battle Armor, with the specific role of being a platform for the Goliath.   This new suit of armor began the Stormtrooper.
+Capabilities:
+In creating the Stormtrooper, scientists started with the basic Kampfer.   Instead of mounting the Goliath in the arm, scientists found that by mounting it over the shoulder provided for a much more stable firing platform.   The Goliath Gauss Rifle and ammunition bin are mounted on a frame which attaches to the back.   The Goliath Gauss Rifle fires over the right shoulder, with the ammunition bin appearing over the left.   The new mounting allows the Goliath to carry more ammunition, with a full twenty rounds.   Initial testing revealed the the position of the Goliath would unbalance the Stormtrooper while jumping.   This lead to the complete removal of the jump jets.   To provide additional mobility, scientists increased the myomer musculature in the legs, allowing the Stormtrooper to cover the same distance as a jumping Kampfer.   The left arm retains the Anti-Personnel weapon mount, giving the Stormtrooper some light secondary firepower.   As the right arm no longer mounted anything, engineers fitted it with another claw.   Though the new mounting is more stable than the Kampfer, the recoil can still prove troublesome.   To limit the effects, operators can shutdown their motive systems, effectively freezing their suit into whatever position they want.   Typically by crouching and shutting down, a stable platform can be created.   For further stability, the operator can dig his claws into the ground, rock, or whatever is present.   To protect the Stormtrooper, the same armor composites and positioning are used as the Kampfer.
+Type/Model: |
+Stormtrooper Medium Battle Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid |
+0 |
+175 |
+Motive System: |
+Ground Movement (3 MP) |
+0 |
+80 |
+Armor Type: |
+9 Points Standard |
+0 |
+450 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Battle Claw |
+0 |
+15 |
+Right Arm: |
+Battle Claw |
+0 |
+15 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Goliath Gauss Rifle* |
+Body |
+20 |
+4 |
+260 |
+|
+Anti-Personnel Weapon Mount |
+LA |
+|
+5 |
+260 |
+|
+(Anti-Personnel Weapon Space) |
+LA |
+|
+0 |
+0 |
+|
+TOTALS: |
+|
+|
+5 |
+1,000 |
+|
+Slots & Mass Left: |
+|
+|
+5 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+328,000 C-Bills |
+Battle Value: |
+37 (148 for 4) |
+Cost per BV: |
+8,865 |
+Weapon Value: |
+17 (Ratio=.46) |
+BattleForce2: |
+Class: IB,   MP: 3,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 1/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 9/8/7/7,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: +3, Running: +6, Sprinting: +9 |
+|
+Attribute Modifiers:   STR: +3,   DEX: -2,   RFL: -1 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Shin Fenris |
+5 |
+9/22/2005 |
+|
+This is a great design, and one which would defly see play on my tabletop anytime. |
+|

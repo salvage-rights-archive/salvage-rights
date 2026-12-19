@@ -1,0 +1,96 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Vehicle&ID=1871
+WAYBACK CAPTURE: 20101127193611
+FILE: pages/solaris7/s7_design_vehicle_1871.html
+TITLE: Rampant MBT
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #1871
+SATURDAY, NOVEMBER 27, 2010
+17 DOWNLOADS
+[ http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1871 ]
+Rampant MBT
+Level: Custom Level 2 / 3055
+Technology: Inner Sphere  Tracked
+Tonnage: 100 Tons
+Designer: User S.W.
+Armory: Wallace Metalworks
+Faction Availability
+VALIDATED
+Type/Model:    Rampant MBT
+Tech:  Inner Sphere / 3055
+Config:        Tracked Vehicle
+Rules: Level 2, Standard design
+Mass:  100 tons
+Power Plant:   300 DAV Fusion
+Cruise Speed:  32.4 km/h
+Maximum Speed: 54.0 km/h
+Armor Type:    Aldis X Ferro-Fibrous
+Armament:
+1 Poland Main Model A Gauss Rifle
+1 Pontiac 50 Autocannon/10
+3 ChisComp 39 Medium Lasers
+2 ChisComp 32 Small Lasers
+1 Apple Churchill Guardian Guardian ECM
+Manufacturer:  Wallace Metalworks
+Location:    Northwind
+Communications System:  Sipher CommSys 1
+Targeting & Tracking System:  TargiTrack 717
+--------------------------------------------------------
+Type/Model:    Rampant MBT
+Mass:  100 tons
+Equipment: Items    Mass
+Int. Struct.:  50 pts Standard       0     10.00
+Engine:        300 Fusion    0     19.00
+Shielding & Transmission Equipment:  0      9.50
+Cruise MP:   3
+Flank MP:   5
+Heat Sinks:     11 Single    0      1.00
+Cockpit & Controls:  0      5.00
+Crew: 7 Members      0       .00
+Turret Equipment:    0      3.00
+Armor Factor:  278 pts Ferro-Fibrous 2     15.50
+Internal    Armor
+Structure   Value
+Front:    10 83
+Left / Right Sides:       10      56/56
+Rear:     10 37
+Turret:   10 46
+Weapons and Equipment    Loc  Heat  Ammo   Items    Mass
+--------------------------------------------------------
+1 Gauss Rifle    Turret   0   16     2     17.00
+1 Autocannon/10  Turret   0   20     2     14.00
+1 Medium Laser   Turret   3  1      1.00
+1 Medium Laser   Front    3  1      1.00
+1 Medium Laser   Front    3  1      1.00
+1 Small Laser    Left     1  1       .50
+1 Small Laser    Right    1  1       .50
+1 Guardian ECM   Turret   0  1      1.50
+1 C.A.S.E. Equipment     Body        1       .50
+--------------------------------------------------------
+TOTALS:  11 13    100.00
+Items & Tons Left:  12       .00
+Calculated Factors:
+Total Cost:        6,843,000 C-Bills
+Battle Value:      1,054
+Cost per BV:       6,492.41
+Weapon Value:      1,477 / 1,477 (Ratio = 1.40 / 1.40)
+Damage Factors:    SRDmg = 35;  MRDmg = 18;  LRDmg = 8
+BattleForce2:      MP: 3T,  Armor/Structure: 0 / 11
+Damage PB/M/L: 4/4/2,  Overheat: 0
+Class: GA;  Point Value: 11
+Specials: ecm
+Overview:
+With the lull in fighting on the Clan front in early 3051, Wallace Metalworks was able to clear many of their urgent refit commissions in order to open a new production line. Rather than rush a new battlemech into the field as many competitors where doing, WM's executive board decided to create a similar, but more cost effective counterpart to the new Challenger X MBT being produced by Kallon Industries and General Motors.
+Capabilities:
+The Challenger X MBT is a fine machine but it is crammed with very expensive technology, particularly its XL fusion engine, that drives its price upwards of 15 million C-Bills. In comparison, the Rampant MBT that emerged from Wallace Metalworks in mid 3051 manages to accomplish a similar profile while retaining greater protection at less than half the cost, a mere 6.8 million C-Bils. Unfortunately these safety features necessitate an increase in size from 90 to 100 tons. A standard DAV 300 fusion engine permits the Rampant to lumber across the battlefield at a respectable 50 kph while reducing the risk of the engine taking a critical hit in the midst of battle before the armor is shredded. An impressive 15.5 tons of Aldis X ferro-fibrous armor and a CASE system give superior protection to the Rampant's crew of 7 while keeping costs relatively low.
+With the increased protection of more armor and the better survivability of a standard engine, the Rampant does not have as much remaining space to fit weaponry, however it is far from helpless. A Poland A gauss rifle provides excellent range and power to reach out and touch someone. It is backed up by a reliable Pontiac AC 10, proven veteran of the Succession Wars. The two main guns are backed up by an assortment of lasers. Two front mounted ChisComp 39 Medium Lasers, backed up by a third in the turret, provide solid mid-range firepower to worry any opponents that get too close. A pair of ChisComp 32 Small Lasers, one mounted on each side, cover those arcs and seek to discourage infantry from attempting to circle around to the rear. A Apple Churchill Guardian ECM permits the Rampant to secret itself around the edge of the battlefield to snipe, or to hide itself in terrain favorable for ambushing unsuspecting Clan advances.
+Deployment:
+Like its hover-cousin Destrier, the Rampant is currently being deployed to Home Guard units of the Highlanders and to refill the gaping holes in the 12th Star Guards from their failed attempts to stop the Clan juggernaut. It is expected to see combat in mid 3052 when the Guards redeploy and once again lend their strength to fighting the Clans.
+User Reviews
+11/27/2010
+Warhawk
+Another possible refit would be to drop the turret mounted ML and replace it with a SL. That would give you back 1.5 tons of extra equipment since you don't need the extra HS. Throw in another SL to the rear arc and use the final ton for either more armor or some more GR ammo to really make your vee a deadly hunter.
+Nice fluff and a very capable design.
+11/27/2010
+5   Ice_Lion
+As an optional field refit package, replace the AC/10 with an LB-10X and TAG(C3 Slave if available) or extra ammo if running far from supply. Looks like a solid design with CASE as a nice addition. Given the lack of LRM's for support fire, C3 network or TAG would expand on tactical options.
+Design Updated on 11/27/2010 8:44:25 AM

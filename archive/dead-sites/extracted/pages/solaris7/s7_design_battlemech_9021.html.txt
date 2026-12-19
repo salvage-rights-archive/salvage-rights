@@ -1,0 +1,200 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9021
+WAYBACK CAPTURE: 20071011153042
+FILE: pages/solaris7/s7_design_battlemech_9021.html
+TITLE: Hell Wolf HLW-3F
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9021
+TUESDAY, SEPTEMBER 25, 2007
+UPDATE: 9/25/2007
+33 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9021]
+|
+Hell Wolf HLW-3F |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Mixed Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Reaper |
+Armory: |
+Industrial Republic Armory |
+|
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER 22, 3068 |
+** FOR ISF USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Compact (Small) |
+2T |
+Engine: |
+XL 175 |
+3.5T |
+Gyro: |
+Compact |
+3T |
+Walk: |
+5 [6] MP |
+Run: |
+8 [9] MP |
+Jump: |
+4 MP |
+C Double Heat Sinks: |
+10 [20] |
+0T |
+|
+7 in Engine |
+|
+Internal Structure |
+Armor |
+|
+C Endo-Steel |
+C Ferro-Fibrous |
+Tons |
+2 |
+5 |
+Head |
+3 |
+9 |
+Center Torso |
+11 |
+15/6 |
+L/R Torso |
+8 |
+9/4 |
+L/R Arm |
+6 |
+7 |
+L/R Leg |
+8 |
+13 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C ER PPC |
+RT |
+2 |
+6 |
+1 |
+C Targeting Computer |
+LT |
+2 |
+2 |
+1 |
+C ECM Suite |
+H |
+1 |
+1 |
+1 |
+C Active Probe |
+CT |
+1 |
+1 |
+1 |
+C Light TAG |
+CT |
+1 |
+0.5 |
+1 |
+Improved Jump Jets |
+LL |
+2 |
+1 |
+1 |
+Improved Jump Jets |
+RL |
+2 |
+1 |
+1 |
+Improved Jump Jets |
+RT |
+2 |
+1 |
+1 |
+Improved Jump Jets |
+LT |
+2 |
+1 |
+2 |
+Triple-Strength Myomer |
+RA |
+2 |
+0 |
+2 |
+Triple-Strength Myomer |
+LA |
+2 |
+0 |
+1 |
+C Double Heat Sink |
+LT |
+2 |
+1 |
+2 |
+C Double Heat Sink |
+RT |
+4 |
+2 |
+1 |
+Medium X-Pulse Laser |
+LA |
+1 |
+2 |
+1 |
+C ER Medium Laser |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+27 |
+17.5 |
+|
+Overview: |
+When Clan Wolf-in-Exile unveiled its 2nd Line Pack Hunter BattleMech, the Industrial Republic Armory was greatly impresse4d by the utter simplicity of the design. As the IRA was beginning its 'Lupine Series' of BattleMech designs, they decided to start it off with a design similar to the Pack Hunter. While bearing an almost identical appearance to the Clan design, the Hell Wolf is a completely different machine. Instead of the Ripper-series ER PPC the Pack Hunter carries, this 35-ton machine (5 tons heavier than its inspiration) mounts an IRA-built Extended Range Particle Projection Cannon with a capacitator to boost power and damage. While this also increases heat produced, the use of Triple-Strength Myomer in this design turns that into an advantage. It mounts Improved Jump Jets as well as MASC and a supercharger, giving it unprecedented speed. A Clan-built targeting computer means the HLW-3F will rarely miss its target. The addition of an active probe and an ECM suite means that the Hell Wolf can better function in its primary role as a hunter-killer machine, or a secondary role as a long-range scout. |
+Capabilities: |
+The HLW-3F, in its primary role as a hunter-killer, is capable of sneaking up on its target utilizing its ECM suite, dealing devastating damage with its capacitated ER PPC, and escaping at an unbelievably high speed. The active probe gives this design a secondary role of scout. Its targeting computer gives it high accuracy and makes it more effective as a hunter-killer, allowing a pilot to target a specific location and destroy/disable specific components of an enemy machine. This opens up a third role as a light sniper. |
+Configuration / Variants: |
+Currently, only the primary variant is available. |
+Battle History: |
+Outside of simulations and live-fire exercises, the HLW-3F is untested. |
+Deployment: |
+Currently, there are only four HLW-3F designs built, and all four are deployed for testing with the First Industrial Republic Division Combat Team. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+9/29/2007 |
+|
+This design is by no means simple.
+It is two tons too light but its main weakness is that it is too slow (5/8/4 is hardly a high speed in 3067 for light designs).
+Even with the TSM, it would hardly be able to escape the wrath of its opponents. And this is if you can make the TSM last but you cannot. The 9 points of heat are there but then I did not manage to find a way to produce 0 heat in excess.
+A design that needs a little more work. |
+|

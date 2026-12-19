@@ -1,0 +1,192 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8849
+WAYBACK CAPTURE: 20071011130104
+FILE: pages/solaris7/s7_design_battlemech_8849.html
+TITLE: Jenner (Nova Cat refit) JR7-NC
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8849
+TUESDAY, AUGUST 21, 2007
+49 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8849]
+|
+Jenner (Nova Cat refit) JR7-NC |
+Level: |
+Custom Level 2 / 3060 |
+Technology: |
+Mixed Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Ironraven |
+Armory: |
+Miscellanious UnJunk |
+|
+Faction Availability |
+|
+Clan Nova Cat |
+Clan |
+Tags |
+Refit |
+|
+BATTLEROM IMAGE JULY 15, 3061 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+JR7-NC Jenner
+BattleMech Technical Readout
+JR7-NC Jenner
+Mass: 35 tons
+Chassis: Diplan Scout-A
+Power Plant: GM 210
+Cruising Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets: Smithson Lifters
+Jump Capacity: 180 meters
+Armor: Ferro-Fibrous
+Armament:
+Clan Streak SRM-4
+2 Clan ER Medium Lasers
+2 Argra 3L Medium Lasers
+Manufacturer(s):
+Diplan Luthien Corporation
+Rebuilt by Clan Nova Cat
+Communications System: Dawson III
+Targeting & Tracking System: Bk-309
+Overview:
+In reference to your communications on the 16th of last
+month, I am grateful my Khan that our Draconis allies have
+decided to assist us with rebuilding our touman. The first
+shipment of mechs arrived here ten days ago. I would have confirmed their delivery earlier but for
+some minor details with the shipment. Sir, I must protest
+the condition of these mechs. Not a single one of them
+posses any but the most basic technology, nor are any of
+them in battle ready condition. Those that have engines
+have been totally stripped of weapons. I've discussed this
+with my DCMS counterpart and he assures me that these
+are the mechs that we had agreed to in our bargaining.
+These mechs are in no way, shape or form ready to be
+assigned to one of our warriors, but given time we can
+have them ready.
+I believe that this error has resulted from a
+miscommunication somewhere along the Draconis military
+hierarchy rather than an intentional insult. I would respectfully ask you inquire into this, as, as I said, my counterpart was apparently led to believe that this was the proper state for these mechs.
+However, as I have told my staff, there are many obstacles and distractions
+along the Path, and it is up to each of us to find our Way
+around them. We have been able to certify that what we
+received is serviceable, just needing work. I shall approach each class of mech in turn, for clarity, in terms of what we have proposed doing to
+make them fully serviceable. I have assigned sufficient
+technicians to this project that we should be able to
+activate a mech a day for the next month, once you've
+signed off on the proposals. I know this is unusual, but please keep in mind that these are not OmniMechs, but rather simpler machines with fixed components. The original computer estimate was two mechs every three days, but one of our bondsman techs has proven invaluable in reorganizing the facility were this work is being done; now that we are the enemies of the other Clans, he's been a man driven. All he'll say on the topic is "we fix it, we break it".
+Jenner
+The most numerous of the mechs we received were JR7-D
+Jenners. However, not a single mech contained an
+engine, and some of them are lacking certain structural
+components. Fortunately, among the spare parts we were
+able to bring with us during the Abjuration included
+a number of 210-class engines. With this, we should be
+able to assemble fourteen of what one of our bondsmen
+perversely calls JR-7NCs, with NC standing for Nova Cat. I
+have already discussed proper nomenclature with this
+young man, but I fear the name has stuck with the
+technicians.
+While slower than engines originally used by the DCMS,
+these still give us a usable 64.8 kph cruising speed. While
+the speed of the Jenner is one it's hallmarks, this
+"hobbling" has opened the design up a little bit, allowing
+to increase the number of jump jets by 20%.
+Using a mix of parts that we brought with us and procured
+locally, the weaponry has also been enhanced. Each
+arm mounts one of our longer ranged medium lasers along
+with one of those originally found on the mech. As we
+had to move the jump jet nozzle from the center torso, we
+were able to replace the simple SRM system with one of
+our Streak-class, six cell launchers. The ammunition for
+the launcher has been moved slightly lower in the torso,
+with added protection provided by the use of one of our
+spare ammo bays by placing a heat sink (unfortunately of
+the Star League-era design) between the missiles and the
+jump jets.
+To further build the confidence and survivability of the
+warriors who will pilot these machines, we've replace the
+armour with some of the ferro-fibrous material we
+received last month and was unfortunately incompatible
+with our material. This gives the Jenner more armour by simple mass
+than before, and is significantly improved over the
+original.
+While certainly not up to the standards of the designs we
+are accustomed to, these Jenners will certainly not be
+unequipped.
+Two alternative configurations were proposed. One was to
+replace the missile system with one of our lighter and more
+compact ten cell long range launchers equipped with a fire
+control system at the loss of some armour. Should you
+recommend this over the main proposal, we can implement
+them on the same time frame. The other is unfortunately not
+feasible at this time as it calls for a ATM-3 system and a
+second ammunition bay. It would give these
+mechs some more flexibility if and when the ATM system is
+available to us again.
+As always, my Khan, I serve you and accept your
+guidence along the Path.
+Type: JR7-NC Jenner
+Technology Base: Inner Sphere Level 2, mixed
+Tonnage: 35
+| | | | | |
+Equipment | | Mass |
+Internal Structure: | | | | 3.5 |
+Engine: | 210 | | | 9.0 |
+| Walking MP: | 6 |
+| Running MP: | 9 |
+| Jumping MP: | 6 |
+Heat Sinks: | 10 [20] | | | 0.0 |
+Gyro: | | | | 3.0 |
+Cockpit: | | | | 3.0 |
+Armor Factor: | 81 FF | | | 4.5 |
+| | Internal | Armor |
+| | Structure | Value |
+| Head: | 3 | 9 |
+| Center Torso: | 11 | 10 |
+| Center Torso (Rear): | | 6 |
+| R/L Torso: | 8 | 9 |
+| R/L Torso (Rear): | | 4 |
+| R/L Arm: | 6 | 7 |
+| R/L Leg: | 8 | 8 |
+BV : 1255 Cost : 3638925
+Weapons and Ammo | | Location | Critical | Heat | Mass |
+(C) Streak SRM-6 | | CT | 2 | 4 | 3.0 |
+(C) @Streak SRM-6 (30) | | RT | 2 | 0 | 2.0 |
+(C) ER Medium Laser | | LA | 1 | 5 | 1.0 |
+(C) ER Medium Laser | | RA | 1 | 5 | 1.0 |
+Medium Laser | | LA | 1 | 3 | 1.0 |
+Medium Laser | | RA | 1 | 3 | 1.0 |
+3 Jump Jet(s) | | LT | 3 | 0 | 1.5 |
+3 Jump Jet(s) | | RT | 3 | 0 | 1.5 |
+Double Heat Sink | | LT | 9 | 0 | 0 |
+Double Heat Sink | | RT | 6 | 0 | 0 |
+Ferro-Fiberous | | LA | 4 | 0 | 0.0 |
+Ferro-Fiberous | | RA | 4 | 0 | 0.0 |
+Ferro-Fiberous | | LT | 1 | 0 | 0.0 |
+Ferro-Fiberous | | RT | 1 | 0 | 0.0 |
+Ferro-Fiberous | | LL | 2 | 0 | 0.0 |
+Ferro-Fiberous | | RL | 2 | 0 | 0.0 |
+*Please note that the ammunition bay is of clan design
+and as such includes CASE.
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Prince of Darkness |
+0 |
+8/24/2007 |
+|
+I really like it; makes me feel what the poor Nova Cats would have to do to get their touman started back up. |
+Toodles |
+0 |
+8/23/2007 |
+|
+really sticks with you no alpha strike idea. i really like this mech stays in line with the original jenner and better than that IIC version.
+good job. |
+|

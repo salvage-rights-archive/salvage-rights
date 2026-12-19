@@ -1,0 +1,102 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=17955
+WAYBACK CAPTURE: 20130202093111
+FILE: pages/solaris7/s7_design_battlemech_17955.html
+TITLE: Devastator DVS-7
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #17955
+MONDAY, JANUARY 28, 2013
+216 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=17955 ]
+Devastator DVS-7
+Level: Custom Level 3 / 3075
+Era [Rules]: All Eras (non-canon) [Experimental Tech]
+Technology: Inner Sphere  Biped
+Tonnage: 100 Tons
+Designer: JadeWolf
+Armory: Developement Archive
+Devastator DVS-7
+Rules Level: | Experimental Tech |
+Technology Base: | Inner Sphere |
+Chassis Config: | Biped |
+Production Year: | 0 |
+Earliest Production Year: | 3067 |
+Extinct By: | Never |
+Chassis: | Unknown Standard |
+Power Plant: | Unknown 300 Light Fusion Engine |
+Cruising Speed: | 32,4 km/h |
+Maximum Speed: | 54,0 km/h |
+Jump Jets: | None |
+Jump Capacity: | 0 meters |
+Armor: | Unknown Light Ferro-Fibrous |
+Armament: |
+2 Enhanced ER PPCs |
+2 Light Gauss Rifles |
+4 ER Medium Lasers |
+1 Angel ECM |
+1 Laser Anti-Missile System |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Technology Base: | Inner Sphere | 100,00 tons |
+Chassis Config: | Biped | Cost: | 20.922.000 C-Bills |
+BV2: | 2.434 | Tech Rating/Era Availability: | F/X-X-X |
+|
+Equipment | | | Mass |
+Internal Structure: | Standard | 10,00 |
+Engine: | 300 | Light Fusion Engine | 14,50 |
+Walking MP: | 3 |
+Running MP: | 5 |
+Jumping MP: | 0 |
+Heat Sinks: | 16 (32) - Double (12 in engine) | 6,00 |
+Heat Sink Locations: 1 LT, 1 RT, 1 LA, 1 RA |
+Gyro: | Standard | 3,00 |
+Cockpit: | Small | 2,00 |
+Actuators: L: SH+UA+LA    R: SH+UA+LA |
+Armor: | 288 points - Light Ferro-Fibrous | 17,00 |
+Armor Locations: 1 CT, 1 LT, 1 RT, 2 LL, 2 RL |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 31 | 45 |
+Center Torso (rear): | | 12 |
+R/L Torso: | 21 | 31 |
+R/L Torso (rear): | | 11 |
+R/L Arm: | 17 | 30 |
+R/L Leg: | 21 | 39 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+ER Medium Laser | HD | 5 | 1 | 1,00 |
+ER Medium Laser | CT | 5 | 1 | 1,00 |
+ER Medium Laser | RT | 5 | 1 | 1,00 |
+Enhanced ER PPC | RT | 15 | 3 | 7,00 |
+Laser Anti-Missile System | RT | 7 | 2 | 1,50 |
+ER Medium Laser | LT | 5 | 1 | 1,00 |
+Enhanced ER PPC | LT | 15 | 3 | 7,00 |
+Angel ECM | LT | 0 | 2 | 2,00 |
+Light Gauss Rifle | RA | 1 | 5 | 12,00 |
+Light Gauss Rifle | LA | 1 | 5 | 12,00 |
+@Light Gauss Rifle (16) | RA | -- | 1 | 1,00 |
+@Light Gauss Rifle (16) | LA | -- | 1 | 1,00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 10 | Points: 24 |
+3 | 4 | 4 | 3 | 0 | 4 | 1 | Structure: 5 | |
+Special Abilities: AECM, AMS, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+1/29/2013
+Myrmidon
+Hm... I can see some inversions of the original (essentially making the E-ER-PPC the heavy hitters instead of the GRs, or rather LGRs here), but at the same time the mix of equipment makes me wonder which groups would be able to make the most of this design. I want to say it feels Marik, but the Angel ECM and E-ER-PPC throw me for a loop, especially since the latter is technically 'obsolete' Clantech. Also looks like a bit of a hot ride, judging by the available cooling factor.
+1/29/2013
+Ice Hellion
+Something akin to the Devastator but slightly different and much more advanced.
+1/28/2013
+Thunder
+maybe a dark ageish design Donteras. Something that represents the inner sphere closing the gap to clan tech.
+1/29/2013
+Donteras
+This design is a little weird. Enhanced ER PPCs are post-StarLeague/Pre-Clan. Light Gauss Rifles, Light Engines and Light Ferro Fibrous are in an entirely different era altogether. All in all, this seems very slapped together.
+@Thunder: Some sort of explanation would be nice.
+1/28/2013
+Ogre4Hire
+Light Gauss Rifles? BOOO!!!

@@ -1,0 +1,152 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=202
+WAYBACK CAPTURE: 20050913152741
+FILE: pages/solaris7/s7_design_ship_202.html
+TITLE: Lutjens  Destroyer
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #202
+TUESDAY, JUNE 08, 2004
+UPDATE: 6/8/2004
+104 DOWNLOADS
+Lutjens Destroyer  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Warship |
+Tonnage: |
+600,000 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+Lutjens Destroyer HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE AUGUST 18, 3067 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: Lutjens destroyer
+Tech: Inner Sphere / 3067
+Vessel Type: WarShip
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 600,000 tons
+K-F Drive System: (Unknown)
+Power Plant: Standard
+Safe Thrust: 4
+Maximum Thrust: 6
+Armor Type: Improved Ferro-aluminum
+Armament:
+4 Heavy N-Gauss
+30 Machine Gun
+6 Screen Launcher
+10 Heavy NPPC
+2 Kraken-T
+------------------------------------------------------------------------------
+==Overview:==
+The Lutjens is a destroyer built by Kiel shipyards. Its thier latest entry
+into the getting crowded area of warship production.
+==Capabilities:==
+The Lutjens is designed to destroy other warships and carries limited in
+anti-aerospace weapons. Her over 1430 tons of armor give her good protection
+from all but the strongest of weapons. As a destroyer her main goal is to
+escort the carriers and battleships into battle. As an escort for carriers she
+keeps the carriers safe from other warshiips. As a friend to the battleship
+she uses her manuverability to deal heavy damage to enemy forces. She carries
+3 squadrons of fighters and one of bombers. She also has 4 dropships onboard
+as well.
+==Battle History:==
+THe fledging Hapsburges new union was attacled by free worlds league forces
+in an attempt to take over a small newly formed empire. The mariks through a
+battleship into the battle escorting elements of the 12th dragoon guards
+division. They were greated by the 4 newly acquired lutjens. The fast pitch
+battle started. The destroyers broke formation and engaged the enemy
+battleship from multiple angels. After an hour of fighting the marik forces
+withdrew and before they could muster more ships to help in the conquest the
+Terran republic brought a resoluation to the Star league to protect small
+governments from larger ones foring the Mariks to give up thier campaign or
+face Starleague forces in battle.
+==Deployment==
+20 have been built. The Terran republic has shown little intrest in the
+destroyer and has none in service. The fledging Hapsburges New union (a
+small group of 5 systems on the freeworlds league/lyran alliance border) has
+purchased 4 for thier navy. These 4 patrol the 5 star systems. The remaining
+16 8 belong to the lyran alliance and the remaining 8 belong to the federated
+commonwealth.
+------------------------------------------------------------------------------
+Class/Model/Name: Lutjens destroyer
+Mass: 600,000 tons
+Equipment: Mass
+Power Plant, Drive & Control: 144,000.00
+Thrust: Safe Thrust: 4
+Maximum Thrust: 6
+Kearny-Fuchida Hyperdrive: Compact (Integrity = 13) 271,500.00
+Lithium Fusion Battery 6,000.00
+Jump Sail: (Integrity = 4) 60.00
+Structural Integrity: 120 72,000.00
+Total Heat Sinks: 1,250 Double 669.00
+Fuel & Fuel Pumps: 14,513.00
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 1,500.00
+Fire Control Computers: .00
+Food & Water: (360 days supply) 637.25
+Armor Type: Improved Ferro-aluminum (936 total armor pts) 1,439.50
+Capital Scale Armor Pts
+Location: L / R
+Fore: 172
+Fore-Left/Right: 156/156
+Aft-Left/Right: 156/156
+Aft: 140
+Cargo:
+Bay 1: Fighters (36) with 8 doors 5,400.00
+Small Craft (12) 2,400.00
+Cargo (1) with 12 doors 6,201.25
+DropShip Capacity: 4 Docking Hardpoints 4,000.00
+Grav Decks #1 - 6: (90-meter diameter) 300.00
+Life Boats: 30 (7 tons each) 210.00
+Escape Pods: 30 (7 tons each) 210.00
+Crew and Passengers:
+33 Officers (33 minimum) 330.00
+138 Crew (132 minimum) 966.00
+27 Gunners (27 minimum) 189.00
+12 Marines 60.00
+12 Marine Battle Armor Troopers/Elementals 84.00
+132 Bay Personnel .00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+2 Heavy N-Gauss(20 rounds) Nose 60 60 60 60 36 14,010.00
+5 Machine Gun(500 rounds) Nose 1(10) -- -- -- 0 5.50
+1 Screen Launcher(10 scrns)Nose -- -- -- -- 10 140.00
+4 Heavy NPPC FL/R 60 60 60 60 1800 24,000.00
+1 Kraken-T(10 msls) FL/R 10 10 10 10 100 2,440.00
+5 Machine Gun(500 rounds) FL/R 1(10) -- -- -- 0 11.00
+1 Screen Launcher(10 scrns)FL/R -- -- -- -- 20 280.00
+1 Heavy NPPC AL/R 15 15 15 15 450 6,000.00
+5 Machine Gun(500 rounds) AL/R 1(10) -- -- -- 0 11.00
+1 Screen Launcher(10 scrns)AL/R -- -- -- -- 20 280.00
+2 Heavy N-Gauss(20 rounds) Aft 60 60 60 60 36 14,010.00
+5 Machine Gun(500 rounds) Aft 1(10) -- -- -- 0 5.50
+1 Screen Launcher(10 scrns)Aft -- -- -- -- 10 140.00
+1 Lot Spare Parts (1.00%) 6,000.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 2,482 600,000.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 14,973,217,024 C-Bills
+Battle Value: 98,812
+Cost per BV: 151,532.37
+Weapon Value: 58,031 (Ratio = .59)
+Damage Factors: SRV = 2,713; MRV = 2,658; LRV = 2,094; ERV = 839
+Maintenance: Maintenance Point Value (MPV) = 383,102
+(86,802 Structure, 188,850 Life Support, 107,450 Weapons)
+Support Points (SP) = 226,545 (59% of MPV)
+BattleForce2: Not applicable
+|
+|
+|
+|
+|

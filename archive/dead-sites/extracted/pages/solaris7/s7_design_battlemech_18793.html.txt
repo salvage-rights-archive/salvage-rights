@@ -1,0 +1,96 @@
+SOURCE: http://www.solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18793
+WAYBACK CAPTURE: 20140113074132
+FILE: pages/solaris7/s7_design_battlemech_18793.html
+TITLE: Catapult 2C
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18793
+FRIDAY, JANUARY 10, 2014
+49 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18793 ]
+Catapult 2C
+Level: Custom Level 3 / 3085
+Era [Rules]: All Eras (non-canon) [Experimental Tech]
+Technology: Clan  Biped
+Tonnage: 65 Tons
+Designer: boomboom517
+Armory: Clan Vengeful Wolverine
+Faction Availability
+Catapult 2C 1
+Mass: 65 tons
+Tech Base: Clan
+Chassis Config: Biped
+Rules Level: Experimental Tech
+Era: All Eras (non-canon)
+Tech Rating/Era Availability: F/X-X-F-A
+Production Year: 0
+Cost: 6,796,625 C-Bills
+Battle Value: 2,027
+Chassis: Unknown Standard
+Power Plant: Unknown 260 Fusion Engine
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: Unknown
+Jump Capacity: 120 meters
+Armor: Unknown Standard Armor
+Armament:
+1  ER Large Laser
+2  ATM-9s
+Manufacturer: Unknown
+Primary Factory: Unknown
+Communications System: Unknown
+Targeting and Tracking System: Unknown
+================================================================================
+Equipment           Type                         Rating                   Mass
+--------------------------------------------------------------------------------
+Internal Structure: Standard                     104 points                6.50
+Engine:             Fusion Engine                260                      13.50
+Walking MP: 4
+Running MP: 6
+Jumping MP: 4 Standard
+Jump Jet Locations: 2 LT, 2 RT                                         4.00
+Heat Sinks:         Double Heat Sink             10(20)                    0.00
+Gyro:               Standard                                               3.00
+Cockpit:            Standard                                               3.00
+Actuators:      L: SH+UA    R: SH+UA
+Armor:              Standard Armor               AV - 208                 13.00
+CASE Locations: LT, RT                                                 0.00
+CASE II Locations: 1 LT, 1 RT                                          1.00
+Internal       Armor
+Structure      Factor
+Head     3            9
+Center Torso     21           34
+Center Torso (rear)                  5
+L/R Torso     15           25
+L/R Torso (rear)                  5
+L/R Arm     10           20
+L/R Leg     15           30
+================================================================================
+Equipment                                 Location    Heat    Critical    Mass
+--------------------------------------------------------------------------------
+ATM-9                                        RA        6         4         5.00
+ATM-9                                        LA        6         4         5.00
+ER Large Laser                               CT        12        1         4.00
+@ATM-9 (14)                                  RT        -         2         2.00
+@ATM-9 (ER) (7)                              RT        -         1         1.00
+@ATM-9 (HE) (7)                              RT        -         1         1.00
+@ATM-9 (7)                                   LT        -         1         1.00
+@ATM-9 (ER) (7)                              LT        -         1         1.00
+@ATM-9 (HE) (7)                              LT        -         1         1.00
+Free Critical Slots: 29
+BattleForce Statistics
+MV      S (+0)  M (+2)  L (+4)  E (+6)   Wt.   Ov   Armor:      7    Points: 20
+4j         6       4       3       0      3     0   Structure:  5
+Special Abilities: CASEII, CASE, SRCH, ES, SEAL, SOA
+Fluff to come.
+User Reviews
+1/10/2014
+Donteras
+I think it would be worthwhile to trade the CASE IIs and a ton of ammo for 2 more heat sinks.
+Arms would be nice, too.
+1/10/2014
+boomboom517
+No timber wolves as the wolverines are exiles after all.
+1/10/2014
+Ice Hellion
+Why make a Catapult and a Marauder retrofit when you have the Timber Wolf and other designs? Your fluff should address this issue.
+You added flexibility to the Catapult thanks to the use of the ATM-9.

@@ -1,0 +1,583 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1476
+WAYBACK CAPTURE: 20051001011557
+FILE: pages/solaris7/s7_design_battlemech_1476.html
+TITLE: Warhammer WHM2-OKP
+
+Warhammer - WHM2-OKP : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1476
+TUESDAY, MARCH 16, 2004
+UPDATE: 12/11/2004
+179 DOWNLOADS
+Warhammer WHM2-OKP |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+70 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE JANUARY 30, 3062 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 280 |
+16T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+4 MP |
+Run: |
+6 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+10  |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+3.5 |
+13.5 |
+Head |
+3 |
+9 |
+Center Torso |
+22 |
+33/10 |
+L/R Torso |
+15 |
+23/7 |
+L/R Arm |
+11 |
+22 |
+L/R Leg |
+15 |
+30 |
+|
+Base |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+6,601,668 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+|
+Totals |
+|
+14 |
+0 |
+1-A |
+Battle Value: |
+1707 |
+|
+C-Bill Cost: |
+8,777,668 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+LA |
+3 |
+7 |
+1 |
+ER PPC |
+RA |
+3 |
+7 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Medium Laser |
+H |
+1 |
+1 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Targeting Computer |
+RT |
+5 |
+5 |
+2 |
+Jump Jets |
+LL |
+2 |
+2 |
+2 |
+Jump Jets |
+RL |
+2 |
+2 |
+3 |
+Double Heat Sink |
+LT |
+9 |
+3 |
+2 |
+Double Heat Sink |
+RT |
+6 |
+2 |
+|
+Totals |
+|
+47 |
+31 |
+1-B |
+Battle Value: |
+1481 |
+|
+C-Bill Cost: |
+8,814,323 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Large Pulse Laser |
+LA |
+2 |
+7 |
+1 |
+Large Pulse Laser |
+RA |
+2 |
+7 |
+1 |
+ER Large Laser |
+LT |
+2 |
+5 |
+1 |
+ER Small Laser |
+H |
+1 |
+0.5 |
+1 |
+Targeting Computer |
+RT |
+5 |
+5 |
+1 |
+Guardian ECM |
+LT |
+2 |
+1.5 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+2 |
+Jump Jets |
+LL |
+2 |
+2 |
+2 |
+Jump Jets |
+RL |
+2 |
+2 |
+|
+Totals |
+|
+35 |
+31 |
+1-C |
+Battle Value: |
+1609 |
+|
+C-Bill Cost: |
+8,319,198 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+PPC |
+LA |
+3 |
+7 |
+1 |
+ER Large Laser |
+RA |
+2 |
+5 |
+1 |
+Rotary AC/5 |
+LT |
+6 |
+10 |
+1 |
+ER Small Laser |
+H |
+1 |
+0.5 |
+4 |
+Ammo (Rotary AC/5) 20 |
+LT |
+4 |
+4 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+4 |
+Double Heat Sink |
+RT |
+12 |
+4 |
+|
+Totals |
+|
+43 |
+31 |
+2-A |
+Battle Value: |
+1490 |
+|
+C-Bill Cost: |
+8,420,668 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Autocannon/5 |
+LA |
+4 |
+8 |
+1 |
+Autocannon/5 |
+RA |
+4 |
+8 |
+1 |
+ER PPC |
+RT |
+3 |
+7 |
+2 |
+Medium Laser |
+LT |
+2 |
+2 |
+2 |
+Ammo (Autocannon/5) 20 |
+LT |
+2 |
+2 |
+2 |
+Ammo (Autocannon/5) 20 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Double Heat Sink |
+LT |
+3 |
+1 |
+|
+Totals |
+|
+36 |
+31 |
+2-B |
+Battle Value: |
+1320 |
+|
+C-Bill Cost: |
+8,344,168 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Rotary AC/2 |
+LA |
+3 |
+8 |
+1 |
+Rotary AC/2 |
+RA |
+3 |
+8 |
+1 |
+Streak SRM-4 |
+RT |
+1 |
+3 |
+1 |
+Medium Laser |
+H |
+1 |
+1 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Targeting Computer |
+RT |
+5 |
+5 |
+1 |
+Ammo (Streak SRM-4) 25 |
+RT |
+1 |
+1 |
+3 |
+Ammo (Rotary AC/2) 45 |
+LT |
+3 |
+3 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+34 |
+31 |
+2-C |
+Battle Value: |
+1450 |
+|
+C-Bill Cost: |
+8,569,418 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+LA |
+2 |
+5 |
+1 |
+Autocannon/5 |
+RA |
+4 |
+8 |
+1 |
+LRM-15 |
+RT |
+3 |
+7 |
+1 |
+Artemis IV FCS |
+RT |
+1 |
+1 |
+1 |
+Targeting Computer |
+LT |
+4 |
+4 |
+2 |
+Ammo (Autocannon/5) 20 |
+LT |
+2 |
+2 |
+3 |
+Ammo (LRM-15) 8 |
+RT |
+3 |
+3 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+|
+Totals |
+|
+35 |
+31 |
+|
+Overview: |
+As the OmniMech wave began to take off within Kallon and parts of their Talon
+facilities were being upgraded to OmniMech capability, several OmniMech projects
+were researched by the Kallon engineers. The WHM2-OKP was one of the earlier of
+these, a prototype design created while Kallon still struggled with making full-fledged
+OmniMechs.
+Two prototypes of this Warhammer exist - the first one features full modularity
+in its torso only, carrying solely energy weapons in its arms. Feeding ammunition
+to arm pods couldn't be performed without frequent jams at the time, but this
+problem did not take long to be solved, and the second prototype was soon finished
+- only using light ballistic weapons in its arms as the feed system was currently
+being adapted to larger munitions.
+Because the process of fitting armor to omnis was still under testing, the
+engineers strapped on nearly as much as they could to the endo-steel frame for
+research purposes. A regular 280-rated fusion engine - leaving the side torsos
+with much space for experimentation with the arrangement of equipment pods -
+propels this Warhammer at the same speed as the venerable original.
+|
+Configuration / Variants: |
+The first of the three configurations on the initial prototype was fondly called
+"PPC on the rocks" by its designers. Fielding the two familiar Particle
+Projection Cannons on its arms, it emulates the WHM-9D by using Extended-Range
+versions tied to a Targeting Computer. It also features jump capability with
+four jumpjet pods on the legs, while five additional heatsinks do well to keep
+this design cold enough.
+While the jumpjet pods would at first occasionally detach themselves and fly
+off in to the blue (or a group of unlucky ammunition bins), the technicians
+were quick to devise sturdier mounting arrangements. Modifications were also
+necessary on the initially leaky coolant tube connections to the external heatsinks.
+Three Medium Lasers - also tied to the targeting computer - were added as close-range
+backup weapons. All of these factors created an agile, accurate weapons platform
+with no worries pertaining to ammunition supply, and the 1-A quickly became
+a favourite in the 'Mech simulators.
+The B configuration was an attempt to create the most accurate short-range
+configuration in the Davion arsenal to date. This trait is induced by the twin
+Large Pulse-Lasers and the Targeting Computer, combining their efforts to provide
+dead-on laser fire once the 'Mech has closed to effective range.
+Enhancing the "Urbie-Whammie's" city- and short-range fighting capabilities,
+four jumpjets and an ECM suite (now and then suffering from system failures
+due to bad electrical connections and poor ventilation in the first revision
+of the ECM-hosting equipment pod) were fitted to the frame, adding excellent
+agility and a some ability to jam enemy sensors.
+Not completely neglecting ranged firepower, one ER Large Laser is housed in
+the 1-B's torso while a double heatsink and an ER Small Laser fills out the remaining tonnage.
+1-C incorporates a Mydron Tornado Autocannon, currently the pride of Davion
+armories with its somewhat hazardous but very rapid firing speeds. One of the
+original Particle Cannons were retained, while the other one was replaced with
+an ER Large Laser.
+These weapons form a powerful medium-range trio - the Autocannon able to in
+the fight for a reasonably long time as it feeds on four tons of ammunition
+in cellular-type storage pods.
+A lone ER Small Laser sits on the head, while four additional double heatsinks
+have proved to be adequate in almost all combat situations for this configuration.
+A similar variant used an older but more reliable Mydron Excel with two tons of ammo, usually one ton of slugs and one ton of cluster munitions, specializing in finding cracks in enemy armor and exploiting them. The remaining tonnage, the ER Small Laser and two of the double heatsinks are converted to two Medium Lasers and a Guardian ECM suite.
+As the second prototype introduced ammo-fed arm weapons, the first configuration
+(2-A) utilizes two arm-mounted autocannons, namely two of class-5 GM Whirlwinds.
+These old weapon designs use advanced state-of-the art ammunition to good effect;
+the Precision ammo normally loaded in to the four cellular storage pods allow
+for very accurate fire. Along with the torso-mounted ER PPC, this config works
+well in the support role. One extra heatsink and two Medium Lasers round out
+the design.
+Further working to enhance the arm ammo-feeding, Kallon was eventually able
+to mount class-2 Rotary Autocannons on the arms of the 2-B config. A Targeting
+Computer was calibrated for these two weapons, allowing them to pour streams
+of autocannon rounds in to selected areas of an enemy unit. A critical-seeking
+quad Streak-SRM rack on the right shoulder brings back thoughts of the old SRM-packing
+Warhammers while two Medium Lasers add to the close-range firepower.
+Finally, the 2-C config attempts to incorporate three different weapons systems
+with advanced targeting and fire control systems. These systems do their best
+to aid the pilot in firing the medium Autocannon, the ER Large Laser and the
+LRM-15 rack.
+With this loadout, the pilot has three very different weapons to control - the
+extremely accurate sniper shots from the Autocannon, the slightly less accurate
+but slightly more powerful laser beams from the Laser, and the battering hail
+of missiles from the LRM rack. As the 1-A and the 2-A, the 2-C is a competent
+fire support platform.
+|
+Deployment: |
+The WHM2-OKP was never intended to move past the prototype stage, as it paved
+the way for future designs such as the Templar. However, the two prototypes
+performed relatively well in a good deal of their combat and simulator trials,
+and being recognized for their potential, they were recently shipped off to
+the Davion Heavy Guards.
+|
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+OdMagnus |
+0 |
+3/17/2004 |
+3/17/2004 |
+Thanks for the reviews Pol and Ice Hellion. Ice, you're right about the AC/10 though, lol, wrote a small addendum to the RAC/5 variant fluff. |
+Ice Hellion |
+0 |
+3/17/2004 |
+|
+The idea of creating two different Omni Mechs based on the capacity of feeding weapons in the arms is really a great one.
+Most of your configurations are centered around typical Davion system and they give a second life to a venerable design.
+My only complaint is the lack of a configuration centered around a AC/10, which for me is the weapon of the Federated Suns. |
+Pol |
+0 |
+3/16/2004 |
+|
+I like the first two designs. JJs are a nice touch, and they carry lots of very punishing weapons. The third design is nice, however, I think the last 2 designs are a bit lacking (I am a little biased. I HATE missiles). I am assuming you made them intentionally that way? I like the mech as a whole. Your fluff is supperb. It would be pretty easy to drop one, if not all, of your mechs in a campaign. Nice job. |
+|

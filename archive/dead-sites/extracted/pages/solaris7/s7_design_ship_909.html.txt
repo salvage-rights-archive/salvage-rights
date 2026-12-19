@@ -1,0 +1,417 @@
+SOURCE: http://www.solaris7.com/TRO/Spaceship/ShipInfo.asp?ID=909
+WAYBACK CAPTURE: 20071013073930
+FILE: pages/solaris7/s7_design_ship_909.html
+TITLE: Aetos Class Destroyer
+
+Checking for Aetos_Class_Destroyer909.hma
+Checking for 909.hma
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #909
+SUNDAY, APRIL 29, 2007
+UPDATE: 4/30/2007
+114 DOWNLOADS
+Aetos Class Destroyer  |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Warship |
+Tonnage: |
+450,000 Tons |
+Designer: |
+Kit |
+Armory: |
+Custom Naval TRO |
+Aetos Class Destroyer HMA (Heavy Metal Aero) File |
+Faction Availability |
+|
+House Marik |
+Inner Sphere |
+|
+BATTLEROM IMAGE JANUARY 30, 2500 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Aetos Class Destroyer |
+Tech: |
+Inner Sphere / 2750 |
+Vessel Type: |
+WarShip |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+450,000 tons |
+Inner Sphere / 2750: |
+Imstar Heavy |
+K-F Drive System: |
+Modified KF Mark III-c |
+Length: |
+571 meters |
+Sail Diameter: |
+1,005 meters |
+Power Plant: |
+Second Generation Apollo Standard
+|
+Safe Thrust: |
+4 |
+Maximum Thrust: |
+6 |
+Armor Type: |
+Kallon AeroWeave Standard |
+Armament:
+6 Barracuda
+4 White Shark
+8 Medium NPPC
+4 Killer Whale
+12 NAC/20
+Manufacturer:    Illium Shipyards
+Location:    Ionus
+Communications System:    CurtissComm Mk I
+Targeting & Tracking System: Dynatec 12B
+Overview:
+The Royal Navy of England hath ever been its greatest defense and ornament; it is its ancient and natural strength; the floating bulwark of the island.
+-William Blackstone
+**********
+The Free Worlds League had managed to grow gradually more powerful and wealthy during the Age of War.   The ability to produce Aerospace fighters as well as larger vessels had earned it the reputation of "Gateway to the Stars" and gave it the advantage of a sizable WarShip and merchant fleet with the proper supporting assets.   In addition, it was one of the first nations to gain BattleMechs after the Lyran's had stolen the technology from Terra.   These factors, combined with the usually successful leadership of House Marik, ensured that by the 2470's the power of the Free Worlds League rivaled that of the Terran Hegemony.
+Many citizens of the Free Worlds League both feared and despised the Terrans.   It was believed that House Cameron wanted to establish the dominance of Terra over all humanity once more, a goal that would make the Free Worlds League an obvious stumbling block.     This paranoia reached to the highest levels of government, and was especially prevalent in House Marik.
+In 2475, a large naval force had gathered at Oriente.   Its target was initially the Capellan Confederation.   While still being readied in the summer of that year, however, the target was suddenly changed to the Terran Hegemony; an alteration that coincides with Captain-General Simone Marik being replaced by the more unstable Carlos Marik.
+The instability of the new Captain-General would spell disaster for the Free Worlds League.   A Terran Hegemony spy managed to find out about the planed invasion from a highly placed aide, and notified his superiors.   In order to prevent it the Terran's determined that the preparing fleet would need to be destroyed.   In 2476 the Terran fleet jumped into the Oriente System while the Free Worlds Fleet was still at anchor, crushing it in a lightening strike.
+This debacle would have several effects.   First was the replacement of Carlos Marik by his brother Brion .   What remained of the Free Worlds Navy ultimately abandoned Carlos in support of Brion ; however it was a shadow of its former self and would take many years to recover fully.
+Fortunately for the Free Worlds League, in 2478 Theodore Cameron offered a peace treaty that ended the conflict without another shot being fired.   Brion Marik understood the restraint the Terran Hegemony had shown, and made it a priority to improve relations with the Hegemony.   With the threat of invasion lifted, the Fee Worlds League was able to begin rebuilding its navy.
+Although the Free Worlds Navy would look to already established designs for this rebuild, Brion Marik took the opportunity to start research on a new WarShip for the League's naval forces.   He called for the new design to be a completely new class of destroyer, well armed and highly maneuverable for patrol and in hunter/killer roles.   These specifications resulted in the creation of the Aetos destroyer class.
+Capabilities:
+The Aetos Class Destroyer was designed to incorporate the lessons that had been learned during the embarrassing defeat at Oriente.   Although the result of the battle had been humiliating to the Free Worlds League, the encounter had supplied the navy with accurate data on the capabilities of several Hegemony WarShip designs, including the early Essex and Lola I destroyers as well as the Vincent Mk 39 corvette.
+Going off the observed combat performance of these Hegemony WarShips, and the problems encountered by the Free Worlds Fleet, the designers at the Illium Shipyards at Ionus set out to create an improved destroyer class to fulfill Brion Marik's wishes in late 2479.
+One major improvement would have to deal with the time it took a conventional WarShip to get underway.   During the battle of Oriente the Free Worlds Fleet was caught while still at anchor.   Many ships were lost to the swift strike before they could get fully underway, providing easy targets to their Hegemony counterparts.   Analysts were forced to conclude that if even a fraction of the Free Worlds Fleet had managed to meet the Hegemony strike force when it first jumped into the system the outcome of the battle could have been very different.
+As a result the Aetos Class was outfitted with explosive charges at each of the 16 primary anchor points for the ship, allowing it to quickly launch with little notice and only minor damage.   In addition the WarShip can accommodate nearly 50% more crew than is required to ensure combat effectiveness, allowing it to leave behind a significant percentage of the crew in an emergency to launch and face an incoming enemy force.
+In order to allow the new destroyer to compete with its Hegemony counterparts, the Essex and Lola I , which had a significant weight advantage (approximately 200,000T), the Aetos Class was heavily protected for a craft of its size.   A full 629 tons of Kallon AeroWeave armor cover the hull of the WarShip, giving the Destroyer an armor thickness usually seen on much larger craft.
+The weapons provided constituted the best the Free Worlds League could make at the time, and feature a balance of energy, missile, and ballistic weapon systems.   Perhaps the most advanced systems on the Aetos are its 8 Medium NPPC's that cover the fore and aft sides of the ship and were mounted in turrets that provide the maximum firing arc possible.   In addition, they are capable of striking a target at ranges previously reserved for less powerful lasers.
+Central to the Aetos ' weapon systems, however, were the more conventional naval class autocannons.   Located on each side of the ship were two massive turrets, each mounting 3 NAC20's.   These turrets are capable of simply destroying a smaller target in a single strike or can quickly hammer through even the thickest armor carried on any WarShip of the day.   In addition, the turrets had an impressive range, giving them an advantage over WarShips that favored the much heavier NAC35 and NAC40 weapons.
+Rounding out the defenses of the new destroyer was an array of missile systems, placed across the hull of the ship for maximum effectiveness.   Accurate Barracuda missile tubes were located in the nose, to provide accurate long range firepower, and the aft sides, to discourage Aerospace fighters from engaging the light protected aft sections.   Heavier White Shark tubes were placed in the front sides due to their ability to penetrate WarShip armor for the chance to disable enemy systems while an Aetos is still closing.   The heaviest missile tubes, Killer Whales, were placed in the broadsides.
+Without a DropShip collar, excluded because it did not fit into the mission profile of the WarShip, the Aetos Class relied smaller craft to carry out re-supply operations.   These same small craft could be refitted to allow boarding operations, although the Aetos Destroyers rarely carried a large enough marine compliment to the risk worth while.
+A Second Generation Apollo Interplanetary Drive completed the capabilities of the Aetos .   This engine was the evolution of the first Apollo Interplanetary Drive that was already in use on several Free Worlds League Ships at the time.   The second generation of the Apollo boasted an improved safe burn rate, allowing for up to 3G bursts of thrust for combat maneuvers.
+The first draft of the design was completed in 2492 and submitted for approval.   It would take two more drafts before the Aetos Class was accepted for use in the Free Worlds Navy in 2496.   Construction on the first Aetos began early the next year, and the Aetos slipped her moorings just in time for the turn of a new century.
+Battle History:
+Because the class survived to participate in the Reunification War and the First and Second Succession Wars, the Aetos Class has had a long and prestigious history.   Probably the defining moment of the class happened in the First Succession War, however, while defending against the vicious attacks being launched by House Liao.
+The fighting for Calloway IV was especially brutal, and marked turning point in the battle against the Capellans.   After the slaughter on New Delos, the Free Worlds knew it was only a matter of time before Chancellor Barbara's blood lust would make her launch another attack.   These suspicions were confirmed when SAFE agents got wind that a major offensive was being planned, although they were unable to discover the target.
+Taking a huge risk, the Free Worlds League split its naval forces in two.   One group was placed at Holt, with the remainder of the reaction troops sent to Oriente.   It was the troops placed near Oriente, consisting of four regiments of veteran BattleMechs that would prove to be the decisive factor at Calloway IV.   In addition, smaller WarShips were placed in likely systems to guard the jump points.   At Calloway IV the FWLS Aetos and FWLS Hydra were among those chosen to perform the task.
+No sooner had the 80 ship Capellan fleet jumped into Calloway IV than they were in turn jumped by the smaller flotilla of Marik WarShips.   While the Capellan's were still relatively vulnerable the FWLS Hydra , along with several corvettes, struck.
+Capital missiles fired from the Hydra crippled DropShips while the NPPC batteries tore at smaller Capellan corvettes.   Although the Capellan's launched their fighters the moment the attack started, several DropShips and corvettes had been completely disabled or destroyed before the swarms of fighters could intervene.   The Capellan pilots initiated savage bombing runs against the Hydra after sweeping aside the Aerospace squadron carried by the destroyer.   Without any conventional weapons to defend itself, the destroyer had to rely on the missile tubes that dotted its hull, however there were simply too many targets for this to be effective.   By the time the Capellans discovered the lightly defended rear of the ship, it was all but over for the FWLS Hydra .
+At about the same time the FWLS Aetos made a tactical jump, managing to appear almost exactly in the center of the invading fleet.   The moment the jump had been completed the Aetos began to fire all of its weapon bays as fast as the systems would permit, dealing out brutal damage to anything that fell in its sights.   Because of the heat caused by the jump compounded by the intense weapon fire both the drive and targeting systems failed, leaving the Aetos drifting in space to rely entirely on targeting data provided by other WarShips in the battle.   When the communication system was damaged by enemy weapon fire the Aetos was left completely helpless.   To prevent capture the captain ordered an evacuation and then set the reactor to go critical.
+In all the battle took a brief 30 minutes, however the damage inflicted on the Capellan fleet was surprising.   The delicate time-table of the invasion was upset by the necessary repairs that had to be conducted to some ships in order for them to get underway, several WarShips and DropShips lay in smoldering ruins while others had sustained heavy damage.   The delay gave the planetary defenders the time they needed to prepare a determined defense.
+Ten days of inconclusive fighting wore down the Capellan forces due to the personal presence of the Chancellor.   This hampered the operation because she refused to stay in a safe location, requiring that vital forces be diverted to protect her.   More than once she was forced to make a hasty retreat to prevent being captured or killed by the defenders.   Finally Chancellor Barbara ordered a withdraw... right into the Marik relief force from Oriente.
+The FWLS Aspis and FWLS Aegeon were members of the relief fleet and eager to avenge the loss of the Hydra and Aetos .   Their task was to target the Capellan flag ship, the location Barbara would most likely be found.   They literally blasted their way toward their target through a veritable wall of DropShips and combat JumpShips, taking heavy damage in the process.   The heavy NAC and NPPC turrets mounted in the front and broadsides gutted smaller ships while the capital class missiles were dedicated to fending off enemy fighters.
+By the time the Aspis and Aegeon had reached their target their damage rendered them incapable of completing their mission.   Even so they inflicted heavy damage upon the flag ship.   Both were destroyed as the entire Capellan fleet made the destroyers priority targets.   Barbara would live to see another day after an undignified retreat.
+Notable Vessels & Crews:
+FWLS Aetos - Launched 2500, Abandoned and Scuttled 2790 over Calloway IV to avoid capture
+FWLS Spetsai - Launched 2502, Defected to SLDF 2774, Destroyed over Terra 2778
+FWLS Peter - Launched 2504, Destroyed 2789 over New Delos
+FWLS Peter II - Launched 2505, Captured by Lyrans 2789 over Hesperus II, Destroyed 2838 over Chandler
+FWLS Hydra - Launched 2507, Destroyed 2790 over Calloway IV
+FWLS Brion - Launched 2510, Destroyed 2839 over Graham IV
+FWLS Aspis - Launched 2511, Destroyed 2790 over Calloway IV
+FWLS Ephialtes - Launched 2512, Mothballed 2816 over Iorun due to damage, pending reactivation 3060
+FWLS Thyella - Launched 2515, Destroyed 2653 by mis-jump
+FWLS Aegeon - Launched 2520, Destroyed 2790 over Calloway IV
+FWLS Thermopylae - Launched 2520, Mothballed 2838 over Iorun due to damage, pending reactivation 3060
+Deployment
+The Aetos was first launched in summer 2499.   Shortly after, Illium Shipyards discovered that Brion Marik had expected construction to last late into 2499 so he could hold a special ceremony on the eve of the New Year for the "Destroyer of the new century."   News of these plans had failed to reach the shipyards due to bureaucratic red tape.   As a result, when the Free Worlds Navy learned of the launch of the Aetos they demanded Illium Shipyards find a way to "undo the launch," worried the mistake would embarrass them and possibly result in funds being diverted from the rebuilding the fleet to another branch of military service.
+Although it was impossible to actually undo the launch, Illium Shipyards tried their best just the same.   All records were destroyed (although the event would later be written up in several memoirs of the original crew) and the staff of the shipyard was paid to keep quiet about the mistake.   The WarShip would be launched a second time early on New Year's Eve that same year.
+After the official launch of the Aetos , Illium Shipyards produced an additional Aetos Class Destroyer at an average rate of one destroyer every two years until 2520 when parliament canceled the contract.   In all, just 11 of the Aetos Class would be produced.   Although this would never make the class a prominent feature in the Free Worlds Navy, it still managed to fill several important, and much needed, roles.
+The most thankless job the class would ever carry out was patrol duty.   Often the class would be sent to border worlds where enemy intrusions were predicted.   If contact with enemy forces occoured the proper course of action was left up to the captain of the destroyer; although usually they were encouraged to engage any enemy DropShips if possible.
+A second mission the Aetos Class was often tasked with was the escort of other, damaged, WarShips to friendly lines.   The new destroyers were well suited for this duty, with their heavy armor and impressive weapon battery permitting them to fend off nearly any threat that may be encountered during the operation.   In the rare cases where an attack was launched at the damaged ships, the Aetos Class would interpose itself between the attackers and their target to shield, literally, the damaged craft.
+Perhaps the most important tasks given to the class were hunter/killer missions.   A pair of Aetos Class Destroyers would be assigned to destroy a single target that could range from a flotilla of DropShips to a single Cruiser or Battleship.   There were few large craft that could outrun an Aetos Class Destroyer at the time of their construction, and fewer still that could survive for long under the fire of the twin naval grade autocannon turrets mounted in the broadsides.   By the same token the thick armor sheath of the class allowed it to survive under the fire of heavier WarShips.
+During the Reunification War, FWLS Spetsai and FWLS Aegeon would become famous for their actions in hampering the Magistracy of Canopus by subduing a large chunk of the admittedly small navy of the periphery nation.   Not a great achievement in itself, the two ships managed to do so without destroying many Magistracy naval assets (one JumpShip and 3 DropShips).   This was accomplished by hiding in a crucial system near the jump points, and overwhelming their targets during the brief period of vulnerability experienced after completing a jump.
+After the Reunification War the class did little of note.   The Edict of 2650 saw most of the Aetos class get mothballed.   Three short years later the FWLS Thyella would be destroyed during a mis-jump caused by improper maintenance from budget cuts.   While this event did spark an internal investigation, nothing ever came of it.   It would need be over 100 years before they were needed again.
+The Aetos Class was reactivated shortly after Stefan Amaris launched his coup in 2766 when Kenyon Marik refused to recognize the usurper as the new First Lord.   The class was not re-commissioned to go to war with Amaris, however, but rather to secure the Free Worlds League's boarders and prepare for the collapse of the Star League.
+To this end the FWLS Spetsai had been stationed in the Oriente system to guard against an intrusion by the SLDF.   To Kenyon Marik's dismay, the Spetsai did not perform this duty but instead defected to the SLDF the moment the first ship arrived in the system.   The crew of the Spetsai was immediately made ex-patriots, although the move proved to be empty when the WarShip was later destroyed in the fighting over Terra by the Space Defense System.
+What happened following Kerensky's Exodus was unavoidable.   Unable to agree on who should be First Lord, the Star League was disbanded.   Shortly after the horrors of the First Succession War engulfed the Inner Sphere.   The conflict would take a heavy toll on the Aetos Class, almost completely wiping it out.
+The worst losses were seen on the Capellan front, over both New Delos and Calloway IV.   In total, half of the remaining Aetos Class Destroyers were reduced to scrap while bravely defending the citizens of the Free Worlds League from Chancellor Barbara's attacks.
+On the Lyran front things were more forgiving, although not without their problems.   In a botched bid to destroy the 'Mechworks on Hesperus II the FWLS Peter II was captured.   Embarrassing enough on its own, Jennifer Steiner added insult to injury by sending detailed schematics of the WarShip to Kenyon Marik.
+The three remaining Aetos Class Destroyers would survive to see the Second Succession War.   One of these would be destroyed over the planet of Graham IV while fending off a Steiner assault on the planet.   The other two were eventually mothballed, damaged so heavily they were no longer combat ready and impossible to repair due to the loss of technology the Succession Wars had caused.
+---*** Update: 3050 ***---
+Following the discovery of the Helm Core by the Grey Death Legion and the dissemination of the information it contained, House Marik has began a program to survey the derelict WarShips FWLS Ephialtes and FWLS Thermopylae to decide if they could be returned to service.   Although it was determined that such an action would take a great amount of time, the cost was significantly less than what would be required to design and build a completely new type of WarShip.
+Starting in 3055 the Free Worlds League started to refurbish the remaining two Aetos Class Destroyers, seeing them as an opportunity to help train personnel for their slowly reviving WarShip programs.   The task was destined to be a difficult one since the PPC shortage the Free Worlds League had suffered under meant that the impressive Medium NPPC's would need to be replaced with something else.   In addition, there was a wish to bring the class up to date with the lessons that had been learned during the Succession Wars, namely the fact that fighters posed a real threat to even the largest WarShips.
+Class/Model/Name: |
+Aetos Class Destroyer |
+Mass: |
+450,000 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+Standard |
+108,000.00 |
+K-F Hyperdrive: |
+Compact (Integrity = 10) |
+203,625.00 |
+Jump Sail (Detachable): |
+(Integrity = 4) |
+52.00 |
+Structural Integrity: |
+70 |
+31,500.00 |
+Safe Thrust: |
+4 |
+|
+Maximum Thrust: |
+6 |
+|
+Heat Sinks: |
+1,385 Single |
+876.00 |
+Fuel & Fuel Pumps: |
+|
+7,114.00 |
+Bridge & Controls: |
+|
+1,125.00 |
+Food & Water: |
+(360 days supply) |
+558.00 |
+Armor Factor: |
+294 Standard |
+629.00 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Capital Scale) |
+|
+|
+|
+|
+|
+Fore: |
+|
+54 |
+|
+|
+|
+|
+|
+Fore Left / Right: |
+50 / 50 |
+|
+|
+|
+|
+|
+Aft Left / Right: |
+|
+50 / 50 |
+|
+|
+|
+|
+|
+Aft: |
+|
+40 |
+|
+|
+|
+|
+Equipment & Options: |
+|
+|
+|
+|
+|
+|
+|
+Cargo: |
+|
+|
+Bay 1: |
+Cargo (1) with 2 doors |
+18,206.00 |
+Bay 2: |
+Fighters (6) with 3 doors |
+900.00 |
+|
+Small Craft (4) with 2 doors |
+800.00 |
+|
+|
+|
+Grav Decks: |
+|
+|
+Grav Decks #1 - 2: |
+(90-meter diameter) |
+100 |
+Life Boats: |
+30 (7 tons each) |
+210 |
+Escape Pods: |
+22 (7 tons each) |
+154 |
+Crew and Passengers: |
+|
+|
+50 Officers (40 minimum) |
+|
+0.00 |
+150 Crew (85 minimum) |
+|
+0.00 |
+50 Gunners (34 minimum) |
+|
+0.00 |
+28 Marines |
+|
+0.00 |
+32 Bay Personnel |
+|
+0.00 |
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+2 Barracuda(20 msls) |
+Nose |
+4 |
+4 |
+4 |
+4 |
+20 |
+780.00 |
+2 White Shark(20 msls) |
+FL/R |
+6 |
+6 |
+6 |
+6 |
+60 |
+2,080.00 |
+3 Medium NPPC |
+FL/R |
+27 |
+27 |
+27 |
+27 |
+810 |
+10,800.00 |
+2 Killer Whale(20 msls) |
+L/RBS |
+8 |
+8 |
+8 |
+8 |
+80 |
+2,600.00 |
+3 NAC/20(30 rounds) |
+L/RBS |
+60 |
+60 |
+60 |
+-- |
+360 |
+15,024.00 |
+3 NAC/20(30 rounds) |
+L/RBS |
+60 |
+60 |
+60 |
+-- |
+360 |
+15,024.00 |
+2 Barracuda(20 msls) |
+AL/R |
+4 |
+4 |
+4 |
+4 |
+40 |
+1,560.00 |
+1 Medium NPPC |
+AL/R |
+9 |
+9 |
+9 |
+9 |
+270 |
+3,600.00 |
+1 Lot Spare Parts (5.00%) |
+|
+|
+|
+|
+|
+|
+22,500.00 |
+TOTALS: |
+|
+|
+|
+|
+|
+2,000 |
+450,000.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+1,874,168,512 C-Bills |
+Battle Value: |
+73,599 |
+Cost per BV: |
+25,464.59 |
+Weapon Value: |
+31,976 (Ratio = .43) |
+Damage Factors:     |
+SRDmg = 2,241; MRDmg = 2,241; LRDmg = 1,777; ERDmg = 708 |
+Maintenance Point Value:     |
+MPV = 316,828 (68,156 Structure, 143,862 Life Support, 104,810 Weapons) |
+Support Points: |
+SP = 303,850 (96% of MPV) |
+BattleForce2: |
+(Not applicable) |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Warhawk |
+0 |
+4/29/2007 |
+|
+Good fluff, a nice historical take on the 1st War.
+A decent overall design and I'm looking forward to the remainder of the fluff to be posted. |
+Ice Hellion |
+0 |
+4/29/2007 |
+4/30/2007 |
+As a Destroyer, it seems to be fast enough and to pack well rounded weapons allowing it to have firepower in all directions (from what I can understand from space warfare).
+The fluff is nice (I liked the emergency exploding devices and the extra crew) and the battles are a good use of a little known part of the First Succession War.
+Nice job. |
+Kit |
+0 |
+4/29/2007 |
+4/30/2007 |
+Editing finished, will be working on the refurbished FWLS Thermopylae and FWLS Ephialtes next. It will probably take a couple days to finish them both (they will each be posted as an individual design) and I want to post them at the same time.
+Oh, and yes, I did get some help from Knightmare on this one. He helped me place the house and time when it would have been built. |
+|

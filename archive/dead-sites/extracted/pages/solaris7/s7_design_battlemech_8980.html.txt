@@ -1,0 +1,276 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8980
+WAYBACK CAPTURE: 20071014095010
+FILE: pages/solaris7/s7_design_battlemech_8980.html
+TITLE: Suka ISU-152
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8980
+MONDAY, SEPTEMBER 17, 2007
+33 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8980]
+|
+Suka ISU-152 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+65 Tons |
+Designer: |
+Queek One-Eye |
+Armory: |
+Northwind Armour Solutions |
+|
+Faction Availability |
+All Factions |
+Tags |
+hunter-killer |
+tank destroyer |
+Soviet inspired |
+|
+BATTLEROM IMAGE DECEMBER 29, 3067 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+ISU-152 Suka
+Mass: 65 tons
+Chassis: NAS-034 Endo Steel
+Power Plant: Magna 260
+Cruising Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor: Starshield Light
+Armament:
+4x Jurgen LongshotM
+152mm AC-10S
+BM-13 S4 Pack
+NW41 L15 Pack
+Manufacturer(s):
+Northwind Armour Solutions
+Communications System: ON-5
+Targeting & Tracking System: Bk-309
+Overview:
+Ah...welcome friend. So I hear you come calling after
+Northwind Armour newest creation, da? Some call it the
+Rhodina's Fury on Legs, but I personally call it what any
+good son of Mother Russia would...the Suka. She is built
+to destroy all lesser mech designs and she reigns as
+queen of the battlefield. The thunder of her main gun...a
+mighty 152mm autocannon that can be either loaded with
+slug or shot ammunition, lights up the battlefield. No less
+furious is her quartet of Extended Range lasers. And when
+the enemy prays for death it will come streaking across the
+battlefield from of the Suka's two missile packs. It can
+achieve speeds of over 80 km/h and has several inches
+of armour plate surrounding the incredibly robust internal
+systems. She truly is a mighty hunter...so comrade, how
+many do you need? ONLY ONE....well I suppose we
+could work something out, da?
+-Maksim Radoslav Negodiev, Chief Salesman for
+Northwind Armour Solutions in the Cappelan
+Confederation
+Type: ISU-152 Suka
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 65
+|
+|
+|
+|
+|
+|
+Equipment |
+|
+Mass |
+Internal Structure: |
+ES |
+|
+|
+3.5 |
+Engine: |
+260 |
+|
+|
+13.5 |
+|
+Walking MP: |
+4 |
+|
+Running MP: |
+6 |
+|
+Jumping MP: |
+0 |
+Heat Sinks: |
+10 [20] |
+|
+|
+0.0 |
+Gyro: |
+|
+|
+|
+3.0 |
+Cockpit: |
+|
+|
+|
+3.0 |
+Armor Factor: |
+192 |
+|
+|
+12.0 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+21 |
+29 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+R/L Torso: |
+15 |
+20 |
+|
+R/L Torso (Rear): |
+|
+7 |
+|
+R/L Arm: |
+10 |
+18 |
+|
+R/L Leg: |
+15 |
+27 |
+BV : 1268 Cost : 6733019
+Weapons and Ammo |
+|
+Location |
+Critical |
+Heat |
+Mass |
+Streak SRM-4 |
+|
+LT |
+1 |
+3 |
+3.0 |
+@Streak SRM-4 (25) |
+|
+LT |
+1 |
+0 |
+1.0 |
+LRM-15 |
+|
+RT |
+3 |
+5 |
+7.0 |
+@LRM-15 (8) |
+|
+RT |
+1 |
+0 |
+1.0 |
+@LB 10-X AC (10) |
+|
+RT |
+1 |
+0 |
+1.0 |
+@LB 10-X AC (10) |
+|
+RT |
+1 |
+0 |
+1.0 |
+ER Medium Laser |
+|
+H |
+1 |
+5 |
+1.0 |
+LB 10-X AC |
+|
+RA |
+6 |
+2 |
+11.0 |
+ER Medium Laser |
+|
+LA |
+1 |
+5 |
+1.0 |
+ER Medium Laser |
+|
+LA |
+1 |
+5 |
+1.0 |
+ER Medium Laser |
+|
+LA |
+1 |
+5 |
+1.0 |
+CASE |
+|
+RT |
+1 |
+0 |
+0.5 |
+CASE |
+|
+LT |
+1 |
+0 |
+0.5 |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Cowboy |
+4 |
+9/24/2007 |
+|
+I'd change the weapons allotment around.. Other wise I like the design. Good job.. ( did you know there was an Aerospace fighter named the Suka?) either way.. Decent Design..
+Keep up the good work! |
+Ice Hellion |
+0 |
+9/23/2007 |
+|
+A bit short on ammo and the location of your lasers in the left arm is a bit adventurous.
+For a hunter killer, it is a bit too slow for the lighter designs and a bit light on weapons for the bigger design.
+For a tank destroyer, it might lack some flamers (although the rules might have changed under Total Warfare). |
+Ironraven |
+0 |
+9/17/2007 |
+|
+Decent design. I'm not thrilled to see all the energy weapons in one location, though- too easy to cripple them, particularly if it is a drawn out battle you're almost out of ammunition. Not too much advanced technology, armour is decent.
+It is a keeper. |
+Queek One-Eye |
+0 |
+9/17/2007 |
+9/25/2007 |
+Just to head off any WWII nuts...yes this mech is named after a Soviet Assault gun. And if you will also notice the LB 10-X is named after the main weapon of this design. And yes the salesman is speaking like a stereotypical Soviet...so sue. (on an unrelated note...do not work on your Flames of War army while designing mechs...you might end up with a mech like this). And Cowboy, the fighter is called the Stuka, after the German dive bomber during WWII. |
+|

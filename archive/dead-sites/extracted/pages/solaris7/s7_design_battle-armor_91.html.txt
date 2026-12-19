@@ -1,0 +1,160 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=91
+WAYBACK CAPTURE: 20071012183912
+FILE: pages/solaris7/s7_design_battle-armor_91.html
+TITLE: Staghound Heavy Quad Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #91
+SATURDAY, OCTOBER 30, 2004
+655 DOWNLOADS
+Staghound Heavy Quad Battle Armor  |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Heavy Quad |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE OCTOBER 22, 3067 |
+** FOR ISF USE ONLY ** |
+|
+|
+Type/Model: |
+Staghound Heavy Quad Battle Armor |
+Tech: |
+Inner Sphere / 3062 |
+Chassis Type: |
+Quad |
+Weight Class: |
+Heavy Battle Armor (1,001 - 1,500 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+43.2 km/h |
+Armor Type: |
+Standard |
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+The Staghound Heavy Quad Battle Armor is House Davion's premiere quad suit.   Research on the Staghound began shortly after the development of the SLH-X Sloth.   Despite the twin lasers and mine, the Sloth was a rather inferior design, with poor maneuverability and light armor.   Problems that scientists and engineers planned on correcting with their next generation suit.   Following the Sloth, scientists and engineers began testing a variety of weapon configurations, and different weight classes, resulting in a split into several smaller projects such as the Foxhound and Staghound.   Development began smoothly, but soon other battle armor projects and the costs of new 'Mechs created many stumbling blocks for both, with the Staghound suffering the most.
+Capabilities:
+The Staghound is similar in weight to the Sloth, but its appearance is remarkly similar to that of the Fenrir.   Despite being a half-ton less than the Fenrir, the Staghound features a much roomier cockpit, which occupies the majority of the belly.   The Staghound is one-third faster than the Sloth, putting it on par with the Fenrir.   Unlike the other two prominent quad designs, the Staghound carries over a half ton of plating, allowing it to stop hits from Inner Sphere PPCs.Engineers were unable to find a suitable weapon loadout, testing various missile and laser configurations.   It wasn't until the Magshot was developed that engineers found the weapon they wanted.   The Staghound features two of the mighty weapons in a turret, each with a twenty-round magazine.   Engineers opted to not make the weapons configurable like the Fenrir, reducing its utility slighty.
+Deployment
+The first Staghounds were deployed in early 3062.   However, production was limited, as the primary weapon was used predominately on the Infiltrator Mk. II design.   During the FedCom Civil War, the Staghound often fooled units on both sides, with its close resemblence to the Lyran Fenrir.   Often times those loyal to Katherine would think it was a Fenrir, only to come under attack by the Staghound's twin Magshot Rifles.   The Staghound was a double-edged sword however, with numerous friendly-fire incidents logged.
+Type/Model: |
+Staghound Heavy Quad Battle Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Heavy Class Quad |
+0 |
+300 |
+Motive System: |
+Ground Movement (4 MP) |
+0 |
+160 |
+Armor Type: |
+12 Points Standard |
+0 |
+600 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+None |
+0 |
+0 |
+Right Arm: |
+None |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Modular Turret Mount (6 slots) |
+Body |
+7 |
+90 |
+|
+|
+Magshot Gauss Rifle |
+Body |
+20 |
+(3) |
+175 |
+|
+Magshot Gauss Rifle |
+Body |
+20 |
+(3) |
+175 |
+|
+TOTALS: |
+|
+|
+7 |
+1,500 |
+|
+Slots & Mass Left: |
+|
+|
+2 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+452,020 C-Bills |
+Battle Value: |
+54 (216 for 4) |
+Cost per BV: |
+8,371 |
+Weapon Value: |
+45 (Ratio=.83) |
+BattleForce2: |
+Class: IB,   MP: 4,   Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 1/1/-,   Overheat: 0 |
+|
+Point Value: 2,   Specials: car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 8/9/9/8,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 1,   Target Size Modifier: -1 |
+|
+Movement Speed: 45 m/turn |
+|
+Movement Speed: 45 m/turn |
+|
+Attribute Modifiers:   STR: +3,   DEX: -4,   RFL: -1 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Spectre |
+0 |
+11/3/2004 |
+|
+he heh.
+I like this design DOC.
+I will create a variant of this BA that would be for the FED SUNS and would definitely improve on its weaknesses. |
+|

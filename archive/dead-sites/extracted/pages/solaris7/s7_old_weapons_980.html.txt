@@ -1,0 +1,65 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=980
+WAYBACK CAPTURE: 20001120125300
+FILE: pages/solaris7/s7_old_weapons_980.html
+TITLE: "Hellfire" Photon Torpedo
+
+|
+Custom Weaponry |
+"Hellfire" Photon Torpedo |
+BattleMech |
+|
+This biggest, nastiest energy weapon is similar to a PPC, but has some bizzare qualities. The weapon is extremely unpredictable, as it focuses tremendous quantities of energy on a single target. To reflect this, when the weapon fires, roll 2D6, rerolling results of 2. If the result is 3, the weapon generates 2 points of heat. Increase this value by 2 for every number higher that is rolled. When the weapon hits, roll 1D6, to see which direction the attack hit from, as the beam surrounds the target in energy. Use 1 as direction 1 (Plyer 1's home edge) and 6 as direction 6. Then, roll 2D6 to see how much whack this baby packs. If the result is 2, the weapon generates 4 points of heat. If the result is 3 or higher, the weapon does 10 points of damage, increasing by 10s for every number higher.
+Because the weapon drains so much power, it may only be fired once every two turns. This weapon automatically sets fire to woods, and is just as effective as any other energy weapon under water. This weapon may not be combined with Clan targeting computers. Inner Sphere units may not use the Hellfire.
+|
+|
+Notes:  May only fire every other turn.
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+6 |
+10 |
+20 |
+30 |
+|
+Weight: |
+12tons |
+Heat: |
+2-20 |
+Damage: |
+10-100 |
+Criticals: |
+6 |
+Ammo: |
+- |
+Warrior Reviews |
+Post Review |
+|
+Hellion
+6/17/00 4:11:33 PM |
+Rating 2
+|
+|
+It is a tad powerful, and the range is a bit extreme |
+|
+|
+Black Foot
+4/8/00 1:09:51 PM |
+Rating 2
+|
+|
+decent, but it seems a bit strong to mount on a 'mech |
+|
+|
+|
+Overall Rating
+2   |

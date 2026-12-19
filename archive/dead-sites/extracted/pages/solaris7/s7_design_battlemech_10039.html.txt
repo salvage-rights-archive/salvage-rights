@@ -1,0 +1,158 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10039
+WAYBACK CAPTURE: 20080531173015
+FILE: pages/solaris7/s7_design_battlemech_10039.html
+TITLE: Bel Air BA-S7
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #10039
+FRIDAY, MAY 30, 2008
+UPDATE: 5/30/2008
+20 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10039]
+Bel Air BA-S7 |
+Level: |
+Custom
+Level 1
+/ 3025 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+35
+Tons |
+Designer: |
+LogicBomb
+|
+Armory: |
+PÜG Heavy Industries
+|
+DBM (The Drawing Board) File |
+Faction Availability |
+All Factions |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER
+22, 3048 |
+** FOR ISF USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 210 |
+9T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+6 MP |
+Run: |
+9 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+11  |
+1T |
+|
+8 in Engine |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+3.5 |
+7.5 |
+Head |
+3 |
+9 |
+Center Torso |
+11 |
+17/5 |
+L/R Torso |
+8 |
+12/4 |
+L/R Arm |
+6 |
+12 |
+L/R Leg |
+8 |
+16 |
+|
+|
+Standard |
+Battle Value: |
+664 |
+|
+C-Bill Cost: |
+2,923,560 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Medium Laser |
+H |
+1 |
+1 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+Medium Laser |
+RA |
+1 |
+1 |
+1 |
+SRM-6 |
+CT |
+2 |
+3 |
+2 |
+Ammo (SRM-6) 15 |
+LT |
+2 |
+2 |
+3 |
+Heat Sink |
+LT |
+3 |
+3 |
+|
+Totals |
+|
+10 |
+8 |
+Overview: |
+If one looked at the Bel Air, they would probably pass it off as a mercury retrofitted with an SRM rack. In reality, it is so much more. The Bel Air started with a Bergan MXII frame, the same one used by the Mercury. PÜG was given the assignment to use it and create a capable Solaris BattleMech. The frame was reinforced so that it could carry 35 tons, the class maximum, and the maximum amount of armor the frame could carry was also added. |
+Capabilities: |
+Armed to combat other Light BattleMechs in Class II Solaris matches, the Bel Air has three medium lasers, capable of easily melting the armor of its competitors , and a SRM-6 system for extra damage and criticals. It also has two fully functional hands for more Melee ability. |
+Configuration / Variants: |
+The Bel Air is a One-Off, and thus has no variants. |
+Battle History: |
+The Bel Air has fought in many Class II Solaris Matches, and has won a large percentage. |
+Deployment: |
+The only Bel Air in existince is owned by Randall, a veteran MechJock.
+MechJock Randall
+Gunnery: 2
+Piloting: 2 |
+|
+User Reviews
+5/31/2008
+Ice Hellion
+Not a bad design: a slight tendency to run hot but with lvl 1 tech, this is usual.
+What I find lacking in this design (and even more for Solaris VII) are Jump Jets.
+By dropping the SRM-6 for a SRM-4 with one ton of ammo, you could partly solve this problem.
+Fixing minor formatting error Design Updated on 5/30/2008 5:28:15 PM

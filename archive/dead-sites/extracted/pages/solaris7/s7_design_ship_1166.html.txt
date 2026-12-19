@@ -1,0 +1,426 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=1166
+WAYBACK CAPTURE: 20090905011017
+FILE: pages/solaris7/s7_design_ship_1166.html
+TITLE: Space Ball One
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #1166
+MONDAY, AUGUST 24, 2009
+203 DOWNLOADS
+[ http://www.solaris7.com/TRO/Spaceship/ShipInfo.asp?ID=1166 ]
+Space Ball One
+Level: Custom Level 2 / 3067
+Technology: Inner Sphere  Warship
+Tonnage: 2,500,000 Tons
+Designer: Konehead677
+Armory: KoneHead's Klunkers
+AeroTech 2 Vessel Technical Readout
+Class/Model/Name:    |
+Space Ball One |
+Tech: |
+Inner Sphere / 3067 |
+Vessel Type: |
+WarShip |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+2,500,000 tons |
+Power Plant: |
+Standard |
+Safe Thrust: |
+6 |
+Maximum Thrust: |
+9 |
+Armor Type: |
+Standard |
+Armament:
+2 Kraken-T
+2 Killer Whale
+5 NL55
+Class/Model/Name: |
+Space Ball One |
+Mass: |
+2,500,000 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+Standard |
+900,000.00 |
+K-F Hyperdrive: |
+Compact (Integrity = 47) |
+1,131,250.00 |
+Jump Sail:  (Detachable): |
+(Integrity = 9) |
+155.00 |
+Structural Integrity: |
+65 |
+155.00 |
+Safe Thrust: |
+6 |
+155.00 |
+Maximum Thrust: |
+9 |
+155.00 |
+Heat Sinks: |
+1,777 Double |
+391.00 |
+Fuel & Fuel Pumps: |
+|
+10,000.00 |
+Bridge & Controls: |
+|
+6,250.00 |
+Hyperpulse Generator: |
+|
+50.00 |
+Armor Factor: |
+1,342 Standard |
+3,249.00 |
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Capital Scale) |
+|
+|
+|
+|
+|
+Fore: |
+|
+249 |
+|
+|
+|
+|
+|
+Fore Left / Right: |
+|
+223 / 223 |
+|
+|
+|
+|
+|
+Aft Left / Right: |
+|
+223 / 223 |
+|
+|
+|
+|
+|
+Aft: |
+|
+201 |
+|
+|
+|
+|
+Equipment & Options: |
+|
+|
+|
+|
+|
+|
+|
+Cargo: |
+|
+|
+Bay 1: |
+Cargo (1) |
+50.00 |
+|
+Parking Garage (1) |
+225.00 |
+|
+Cargo (1) |
+50.00 |
+|
+|
+|
+Escape Pods: |
+9999 (7 tons each) |
+69,993 |
+Crew and Passengers: |
+|
+|
+110 Officers (109 minimum) |
+|
+0.00 |
+535 Crew (435 minimum) |
+|
+0.00 |
+10 Gunners (9 minimum) |
+|
+0.00 |
+1 Gunner's Mate First Class Phillip Asshole |
+|
+0.00 |
+1 Major Asshole |
+|
+0.00 |
+1 COL. SANDURZ |
+|
+0.00 |
+1 Dark Helmet |
+|
+0.00 |
+1 Funny Radar Operator |
+|
+0.00 |
+1 President Scroob |
+|
+0.00 |
+10,000 Assholes |
+|
+0.00 |
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRM |
+ERV |
+Heat |
+Mass |
+2 Kraken-T(20 msls) |
+Nose |
+28 |
+28 |
+28 |
+28 |
+100 |
+2,440.00 |
+2 Kraken-T(20 msls) |
+|
+|
+|
+|
+|
+40 |
+1,300.00 |
+5 NL55 |
+Nose |
+28 |
+28 |
+28 |
+28 |
+425 |
+5,500.00 |
+10 Shops in the mall |
+|
+|
+|
+|
+|
+|
+100.00 |
+1 Three Ring Circus |
+|
+|
+|
+|
+|
+|
+10.00 |
+1 Captured Mercedes Limo/Shuttle |
+|
+|
+|
+|
+|
+|
+10.00 |
+1 Ludacrious Drive |
+|
+|
+|
+|
+|
+|
+10.00 |
+1 Copy of Spaceballs the Movie |
+|
+|
+|
+|
+|
+|
+10.00 |
+1 Mr Coffee |
+|
+|
+|
+|
+|
+|
+10.00 |
+1 Mr Radar |
+|
+|
+|
+|
+|
+|
+10.00 |
+1 Bumper Sticker " We Brake for Nobody" |
+|
+|
+|
+|
+|
+|
+10.00 |
+1 Tractor Beam |
+|
+|
+|
+|
+|
+|
+10.00 |
+1 Mega Maid Conversion Equipment |
+|
+|
+|
+|
+|
+|
+100,000.00 |
+1 Manual Overide (broken) |
+|
+|
+|
+|
+|
+|
+10.00 |
+1 Witty Computer |
+|
+|
+|
+|
+|
+|
+10.00 |
+1 Fat Bearded Bitch |
+|
+|
+|
+|
+|
+|
+10.00 |
+1 Zoo |
+|
+|
+|
+|
+|
+|
+50,000.00 |
+1 Self Destruct System (only if you really really really mean it) |
+|
+|
+|
+|
+|
+|
+1,232.00 |
+1 New Equipment |
+|
+|
+|
+|
+|
+|
+10.00 |
+TOTALS: |
+|
+|
+|
+|
+|
+565 |
+2,500,000.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,785,316,000 C-Bills |
+Battle Value: |
+55,708 |
+Cost per BV: |
+103,850.72 |
+Weapon Value: |
+39,092 (Ratio = .70) |
+Damage Factors:     |
+SRDmg = 509; MRDmg = 509; LRDmg = 401; ERDmg = 161 |
+Maintenance Point Value:     |
+MPV = 1,765,040 (173,550 Structure, 1,546,175 Life Support, 45,315 Weapons) |
+Support Points: |
+SP = 751,210 (43% of MPV) |
+BattleForce2: |
+(Not applicable) |
+Overview:
+The Spaceballs' weapon of conquest, Spaceball One, is a powerful spaceship. The Spaceballs' attitude toward others is expressed by the ship's large bumper sticker: "We brake for nobody."
+The ship's absurd size is a frequent point of references:
+The ship is so large that it contains a shopping mall, a zoo, and a three-ring circus (complete with a freak show).
+The ship takes about 1 minute and 47 seconds to cross the screen at the beginning of the film. This is emphasized by the music theme (based on the musical theme from Jaws) which stops and resumes again several times, each time growing louder and louder, implying that the orchestra is getting frustrated with the ship's seemingly endless length.
+President Skroob is once forced to jog to the bridge in order to arrive before the end of the film. He references this by saying "This ship is too big. If I walked, the movie would be over."
+Spaceball One is capable of traveling at four different speeds: sub-light speed, light speed, ridiculous speed, and ludicrous speed. When going into ludicrous speed all crew members must use a seat belt for their own safety. Ludicrous speed results in the ship leaving a trail of plaid, parodying the "warp trail" seen in the first few Star Trek films and 2001.
+Spaceball One's secret weapon is its ability to transform into Mega Maid, a colossal cleaning woman holding a gigantic vacuum cleaner used to extract air from other planets and take it back to planet Spaceball. It can also reverse that process, expelling air, going from suck to blow.
+Battle History:
+Spaceball One, upon arriving at Planet Druidia, transforms into Mega Maid with a vacuum cleaner, which starts to extract the air from the planet. Lone Starr uses his Schwartz ring to reverse the procedure, and sneaks through Mega Maid's ear to the central brain area of the ship to activate the self-destruct button. As he is about to press the button, Dark Helmet appears and challenges him to fight. They proceed to duel using lightsaber-like weapons emanating from their Schwartz rings, until Dark Helmet tricks Lone Starr into losing his ring. Yogurt then speaks to Lone Starr, convincing him he doesn't need the ring to use the Schwartz. Using this advice, Lone Starr summons a mirror to reflect Dark's attack and inadvertently press the self-destruct button, causing chaos aboard the ship as Mega Maid counts down to self-destruction. The heroes then escape as Dark Helmet, President Skroob and Col. Sandurz, failing to make it to any of the escape pods in time, look on in horror. The resulting explosion causes the three along with parts of Mega Maid to crash-land on a neighboring planet, much to the horror of its residents.
+Notable Officers:
+Dark Helmet:   The Space Balls' second-in-command, is an obvious parody of Darth Vader. He resembles Darth Vader in appearance, but is much shorter, has a much larger helmet, and wears a tie. (However, he changes into a khaki uniform and an equally oversized pith helmet during the desert scene.) He speaks in a deep bass voice and breathes audibly, as the helmet hinders his breathing. This often causes him to lift his visor, revealing his bespectacled face and his intentionally normal voice. Helmet is the commander of the Spaceballs' "Imperious Forces" , and commands the flagship Spaceball One . He uses The Schwartz to discipline his subordinates, not by force grip (as with Darth Vader) but by crushing their testicles with the Schwartz. He enjoys playing with Spaceballs dolls, taking special pleasure in acting out a scenario in which he seduces Princess Vespa, but is embarrassed when anyone notices his playing. Helmet declared himself Lone Starr's "father's brother's nephew's cousin's former roommate." which he sums up as making them "absolutely nothing".
+User Reviews
+8/28/2009
+5   Beowulf
+Very nice! Now where'd I put that raspberry jam?
+8/26/2009
+5   TheMagister
+Well done, sir. Well done. (chuckle)
+8/26/2009
+5   Foxcoon
+My 5 says it all.
+8/25/2009
+5   Lafie
+Ow my aching sides. For making me laugh so hard as to wake up the neighbours on early tuesday morning, you sure get a 5.
+8/24/2009
+5   Knightmare
+You get one of these...
+8/24/2009
+Donteras
+A 10 ton copy of Spaceballs the Movie? Holy Crap!
+Design Updated on 8/24/2009 8:53:14 PM
+8/24/2009
+5   Deadwood
+She's gone from suck to blow!
+Design Updated on 8/24/2009 8:00:40 PM
+Design Updated on 8/24/2009 6:28:13 PM
+Design Updated on 8/24/2009 6:09:14 PM
+8/24/2009
+5   Ice_Lion
+I'm missing the fluff here....
+Eeegawd!! They have the movie with all the fluff!!!
+I guess we arent recovering this one!!!
+Well, maybe, if Saucy Sam and the rest of the fleet returns!!
+Ack!!! it's been fluffed!! Mega Maid has a feathered Boa now!!!

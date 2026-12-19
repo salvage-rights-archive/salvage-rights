@@ -1,0 +1,159 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=300
+WAYBACK CAPTURE: 20120528214644
+FILE: pages/solaris7/s7_design_battlemech_300.html
+TITLE: sprinter SPR-03
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #300
+WEDNESDAY, JANUARY 28, 2004
+290 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=300 ]
+sprinter SPR-03
+Level: Custom Level 3 / 3067
+Era [Rules]: Clan Invasion [Experimental Tech]
+Technology: Mixed  Biped
+Tonnage: 35 Tons
+Designer: Spectre
+Armory: S.P.E.C.T.R.E. Armories
+Faction Availability
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Dual Cockpit |
+0T |
+Engine: |
+XL 280 |
+8T |
+Gyro: |
+Extra-Light |
+1.5T |
+Walk: |
+8 MP |
+Run: |
+12 MP |
+Jump: |
+0 MP |
+C Double Heat Sinks: |
+14 [28] |
+4T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Reinforced |
+Stealth |
+Tons |
+7 |
+5.5 |
+Head |
+6 |
+9 |
+Center Torso |
+22 |
+14/3 |
+L/R Torso |
+16 |
+11/3 |
+L/R Arm |
+12 |
+5 |
+L/R Leg |
+16 |
+12 |
+|
+Standard |
+Battle Value: |
+1290 |
+|
+C-Bill Cost: |
+11,836,575 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C ER Medium Laser |
+LA |
+1 |
+1 |
+1 |
+C ER Medium Laser |
+RT |
+1 |
+1 |
+1 |
+C Targeting Computer |
+RT |
+1 |
+1 |
+1 |
+C ER Small Laser |
+LT |
+1 |
+0.5 |
+2 |
+C ER Micro Laser |
+LT |
+2 |
+0.5 |
+1 |
+C ER Small Laser |
+RT |
+1 |
+0.5 |
+2 |
+C ER Micro Laser |
+RT |
+2 |
+0.5 |
+1 |
+Supercharger |
+LT |
+1 |
+1 |
+1 |
+C Angel ECM |
+LT |
+2 |
+1.5 |
+1 |
+C Double Heat Sink |
+LT |
+2 |
+1 |
+1 |
+C Active Probe |
+RT |
+1 |
+1 |
+2 |
+C Double Heat Sink |
+RA |
+4 |
+2 |
+|
+Totals |
+|
+31 |
+8.5 |
+|
+Overview: |
+The Sprinter is yet another of my scout mechs. First produced in 3067, the Sprinter was not a very popular design. Many considered it to be too light for a scout, while other rebuked its short ranged weapons. What they didn't understand was it was armed for Deep-recon missions, and not for field scouting. The armor was stealth, it had many lasers, it was completely invisible to the enemy and, on top of that, it was exceedingly fast. The supercharger was definitely a well thout of implement. The dual cockpit was required for the mission. There was a gunner/pilot and there was a navigator/data collector. The latter was used to do the job of watching the radars and as such, left the pilot free to consentrate on maneuvering. A targeting computer rounds out its arsenal and gives the pilot an extra bonus to hit unwary targets.
+Overall, the design was a very well built mech and can sustain much more damage than most 35 tonners. This is due to the reinforced internal structure that was installed. |
+Capabilities: |
+This design is capable of moving deep into enemy territory and collecting data without the enemy knowing of their presence. The spped in increased for escaping and the weapons are chosen for taking out small tagets. Encounters with mechs heavier than it are very rare. |
+Configuration / Variants: |
+This is the only Config for this design. |
+Battle History: |
+The Sprinter has been in service for about 3 years and still han't been outdated. |
+Deployment: |
+It has been deployed in well over 30 planets and many more nations are plannin to get it. |
+User Reviews
+1/24/2008
+2   Vidar
+seem like an exercise in much. Try with out the mixed tech

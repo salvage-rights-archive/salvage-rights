@@ -1,0 +1,297 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=762
+WAYBACK CAPTURE: 20010521074042
+FILE: pages/solaris7/s7_old_ships_762.html
+TITLE: Ajax-class Escort Destroyer(revised) Class Warship
+
+|
+Ajax-class Escort Destroyer(revised) Class Warship |
+|
+Basic Information |
+Designer: |
+e-mail-removed |
+Tech: |
+Star League |
+Introduced: |
+N/A |
+Mass: |
+650,000 tons |
+Length: |
+720 meters |
+Width: |
+96 meters |
+Height: |
+22 meters |
+Sail Diameter: |
+840 meters |
+Fuel: |
+4,000 tons |
+Tons/Burn-day: |
+39.52 |
+Safe Thrust: |
+5 |
+Maximum Thrust: |
+8 |
+Sail Integrity: |
+4 |
+KF Drive Integrity: |
+14 |
+Heat Sinks: |
+3,318 |
+Structural Integrity: |
+80 |
+Dropship Capacity: |
+2 |
+Grav Deck: |
+2 |
+Escape Pods: |
+35 |
+Life Boats: |
+19 |
+Crew: |
+225 |
+Armor |
+Fore: |
+1480 |
+Fore-Sides: |
+1480 |
+Aft-Sides: |
+1480 |
+Aft: |
+1400 |
+|
+Cargo: 28,843.5 tons |
+Bay 1: |
+Fighters
+(18)
+|
+6 Door(s) |
+Bay 2: |
+Small Craft
+(2)
+|
+2 Door(s) |
+Bay 3: |
+Cargo
+(ALL)
+|
+2 Door(s) |
+|
+|
+Weapons |
+Range Values |
+Qty |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+2 |
+Nose |
+NL |
+52 |
+35 |
+35 |
+35 |
+- |
+- |
+14 |
+Nose |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+8 |
+FL |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+4 |
+FL |
+NL |
+70 |
+45 |
+45 |
+45 |
+45 |
+- |
+2 |
+FL |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+8 |
+FR |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+4 |
+FR |
+NL |
+70 |
+45 |
+45 |
+45 |
+45 |
+- |
+2 |
+FR |
+NGauss |
+18 |
+300 |
+300 |
+300 |
+300 |
+- |
+12 |
+LBS |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+2 |
+LBS |
+NL |
+52 |
+35 |
+35 |
+35 |
+- |
+- |
+2 |
+LBS |
+NL |
+70 |
+45 |
+45 |
+45 |
+45 |
+- |
+12 |
+RBS |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+2 |
+RBS |
+NL |
+52 |
+35 |
+35 |
+35 |
+- |
+- |
+2 |
+RBS |
+NL |
+70 |
+45 |
+45 |
+45 |
+45 |
+- |
+8 |
+AL |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+4 |
+AL |
+NL |
+70 |
+45 |
+45 |
+45 |
+45 |
+- |
+8 |
+AR |
+Laser |
+12 |
+8 |
+8 |
+8 |
+- |
+- |
+4 |
+AR |
+NL |
+70 |
+45 |
+45 |
+45 |
+45 |
+- |
+16 |
+Aft |
+PPC |
+15 |
+10 |
+10 |
+10 |
+- |
+- |
+4 |
+Aft |
+NL |
+85 |
+55 |
+55 |
+55 |
+55 |
+- |
+Armament |
+32 ER Large Lasers
+54 ER PPCs
+4 NL/55 Naval Lasers
+20 NL/45 Naval Lasers
+6 NL/35 Naval Lasers
+4 Heavy Naval Gauss Cannons
+800 rounds H. N-Gauss Ammunition(400 tons)
+|
+|
+Notes |
+Has Lithium-Fusion Battery and 1,040
+tons of Ferro-Carbide Armor. All
+values given in standard scale.
+Designed using AT2. For .doc file,
+E-mail me. |
+History |
+When the Star League Defense Force High
+Command first saw the initial specs for
+the Ajax-class Escort Destroyer, they
+were quite pleased. Its engine allowed
+it to generate 2.5G's of sustained
+thrust, and had a bigger |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |

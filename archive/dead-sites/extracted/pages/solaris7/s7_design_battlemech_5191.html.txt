@@ -1,0 +1,133 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5191
+WAYBACK CAPTURE: 20071013225153
+FILE: pages/solaris7/s7_design_battlemech_5191.html
+TITLE: Succubus ICS-IS
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #5191
+SUNDAY, JANUARY 08, 2006
+154 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5191]
+|
+Succubus ICS-IS |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+30 Tons |
+Designer: |
+Lycaon |
+Armory: |
+Mech Origins Database |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Clan Wolf in Exile |
+Clan |
+|
+Ark Royal Defense Cordom |
+Inner Sphere |
+|
+Kell Hounds |
+Mercenary |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JULY 15, 3070 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: Succubus ICS-IS
+Tech: Inner Sphere / 3062
+Config: Biped BattleMech
+Rules: Level 2, Custom design
+Mass: 30 tons
+Chassis: Endo Steel
+Power Plant: 270 GM XL Fusion
+Walking Speed: 97.2 km/h
+Maximum Speed: 151.2 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor Type: Ferro-Fibrous
+Armament:
+1 ER Large Laser
+2 Medium Lasers
+1 ER Small Laser
+Manufacturer: (Unknown)
+Location: (Unknown)
+Communications System: (Unknown)
+Targeting & Tracking System: (Unknown)
+Overview:
+Always looking for the most effective way to counter the clan threat that lies just a hop away, the kell houds were looking for a more effective way to counter the use of one of the most feared 2ndline units amoung the clans touman, the Incubus. With a blazing speed of near 150kph at a run and deadly accurate firepower in the arm mounted large pulse laser, the Incubus was the ultimate harasser machine. Designers started thier attempt to counter the Incubus by matching the weight and speed, and saving weght in the construction with XL engine, Endo Steel, and Ferro Fibrous technologies. Kell Hound High command knew that though this machine was built with one opponent in mind, if it completed its mission it would be a very deadly unit at thier disposal for many years to come.
+Capabilities:
+The Succubus as the Prototype machine has been dubbed is looking like it will be a very deadly head hunting unit if deployed in packs. Weghing in at 30 tons, and a top speed of 150 Kph it can be rapidly deployed to reinforce any battlefront or hunt down any tank or infantry unit, armored or otherwise. Designers knew they would not be able to meet the effectiveness of the clan grade pulse weapons system, they decided to match the range, then in order to give the weaponsystem an accuracy boost added a targeting computer. The overall effect is a weapon that is much more comparable to a clan grade large pulse laser then anything the innersphere could produce in any one piece. Each torso also mounts a medium laser and a head mounted Er small laser round out the weapons suite.
+Battle History:
+The Kell hounds have been using a lance worth of Succubus mechs in training operations along side the Wolf in Exile. Reports coming back are very strong, perhaps if a bit more geared toward anit Elemental tactics.
+Deployment
+Currently only the Kellhounds deploy the Succubus, with a few machines on loan to the WiE which are helping them battletest the new design and helping work out any final quirks.
+--------------------------------------------------------------------------------
+Type/Model: Succubus ICS-IS
+Mass: 30 tons
+Equipment: Crits Mass
+Internal Structure: 51 pts Endo Steel 14 1.50
+(Endo Steel Loc: 3 LA, 3 RA, 3 LT, 1 RT, 2 LL, 2 RL)
+Engine: 270 XL 12 7.50
+Walking MP: 9
+Running MP: 14
+Jumping MP: 0
+Heat Sinks: 10 Double [20] 0 .00
+Gyro: 4 3.00
+Cockpit, Life Support: 5 3.00
+Actuators: L: Sh+UA, R: Sh+UA 12 .00
+Armor Factor: 99 pts Ferro-Fibrous 14 5.50
+(Armor Crit Loc: 4 LA, 4 RA, 3 LT, 3 RT)
+--------------------------------------------------------------------------------
+Internal Armor
+Structure Value
+Head: 3 9
+Center Torso: 10 15
+Center Torso (Rear): 3
+L/R Side Torso: 7 10/10
+L/R Side Torso (Rear): 3/3
+L/R Arm: 5 10/10
+L/R Leg: 7 13/13
+--------------------------------------------------------------------------------
+Weapons & Equipment: Loc Heat Ammo Crits Mass
+1 ER Large Laser RA 12 2 5.00
+1 Medium Laser RT 3 1 1.00
+1 Medium Laser LT 3 1 1.00
+1 ER Small Laser HD 2 1 .50
+1 Targeting Computer CT 2 2.00
+TOTALS: 20 68 30.00
+Crits & Tons Left: 10 .00
+--------------------------------------------------------------------------------
+Calculated Factors:
+Total Cost: 5,182,125 C-Bills
+Battle Value: 1,032
+Cost per BV: 5,021.44
+Weapon Value: 827 / 827 (Ratio = .80 / .80)
+Damage Factors: SRDmg = 18; MRDmg = 8; LRDmg = 3
+BattleForce2: MP: 9, Armor/Structure: 2/1
+Damage PB/M/L: 3/2/1, Overheat: 0
+Class: ML, Point Value: 10
+--------------------------------------------------------------------------------
+Created with HeavyMetal Pro
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Gauntlet |
+0 |
+1/9/2006 |
+|
+I have to echo IH's comments. Not really much more to say. Nice machine, and an asset to the Hounds. |
+Ice Hellion |
+0 |
+1/9/2006 |
+|
+Nearly as efficient as the Vixen/Incubus for a similar price and using only Inner Sphere technologies: this is really a good job. |
+|

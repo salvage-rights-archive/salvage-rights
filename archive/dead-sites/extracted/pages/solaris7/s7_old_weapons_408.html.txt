@@ -1,0 +1,59 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=408
+WAYBACK CAPTURE: 20001120031700
+FILE: pages/solaris7/s7_old_weapons_408.html
+TITLE: Antimatter Cannon
+
+|
+Custom Weaponry |
+Antimatter Cannon |
+BattleMech |
+|
+A cannon that shoots anti-protons. Anti-protons are particles with a negative charge and spin. When a particle of antimatter and normal matter are combined, there implies a mutual annihilation. Since it is a very powerfull explosive, It shuold only be used against targets that have nothing around them for at least 4 hexes (hence the minimum range).
+|
+|
+Notes:  Never use near your units
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+9 |
+10 |
+20 |
+30 |
+|
+Weight: |
+12 tons |
+Heat: |
+10 |
+Damage: |
+30/20/10 |
+Criticals: |
+8 |
+Ammo: |
+3 |
+Warrior Reviews |
+Post Review |
+|
+StoneRain
+8/18/00 1:25:16 PM |
+Rating 1
+|
+|
+You ARE aware that antimatter can't come into contact with
+normal matter, right? If it does, it explodes. So how do
+you get the anti-matter over to the target zone without
+touching the air? Magic? |
+|
+|
+|
+Overall Rating
+1   |

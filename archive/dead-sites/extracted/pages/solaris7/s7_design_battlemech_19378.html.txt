@@ -1,0 +1,278 @@
+SOURCE: http://solaris7.com/TRO/Design.asp?Type=Battlemech&ID=19378
+WAYBACK CAPTURE: 20150320095327
+FILE: pages/solaris7/s7_design_battlemech_19378.html
+TITLE: Metal Gear MG-REX
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #19378
+TUESDAY, DECEMBER 16, 2014
+186 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=19378 ]
+Metal Gear MG-REX
+Level: Custom Level 2 / 3067
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Clan  Biped
+Tonnage: 100 Tons
+Designer: Mechwarrior Hajime Saito
+Armory: Wolfsbane Mechworks
+Metal Gear MG-REX
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Clan |
+Chassis Config: |
+Biped |
+Production Year: |
+3062 |
+Extinct By: |
+Never |
+Chassis: |
+Custom Jonathan Wolf Model Endo-Steel |
+Power Plant: |
+Vlar 300 Fusion Engine |
+Cruising Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+ProtecTech 5 Standard Armor |
+Armament: |
+2 Gauss Rifles |
+1 ER Large Laser |
+2 Streak SRM-4s |
+2 ATM-3s |
+2 Heavy Machine Guns |
+Manufacturer: |
+Wolfsbane Mechworks |
+Primary Factory: |
+Outreach |
+Communications System: |
+Pauley-Bronson Z |
+Targeting and Tracking System: |
+Omicron X |
+Overview
+One thing that's fascinated Jonathan Wolf since he arrived in the Inner Sphere is pre-Battlemech, fictional robotic designs.
+Hundreds of years before the MCK Mackie was introduced and changed the face of warfare forever, authors and artists had their own ideas of what bipedal war machines might look like, and Wolf has discovered many interesting examples of such art during his time in the Inner Sphere.
+One day, he decided to set about drawing up schematics for such mechs, trying to make them a combat-worthy reality in the modern day. The first one he set to work on was Metal Gear , an attempt to re-create the fearsome war machine named Metal Gear Rex, featured in a 20th-century video game. After scrounging together enough Clan technology (through salvage and black market channels), he was finally able to build the machine he had admired for so long.
+Capabilities
+Metal Gear 's weapon profile makes it an ideal long-range support Battlemech. Twin Gauss Rifles and an extended-range large laser, coupled with a targeting computer, give it devestating long-range firepower that can be delivered with pinpoint accuracy. Wolf chose to add the second gauss rifle, the only deviation from Metal Gear Rex's design, because he felt that the device in its other arm, whose best analog would be a Beagle Active Probe, was too out of place on an assault mech.
+Advanced Tactical Missile launchers, mounted in the legs and loaded with high-explosive ammo, in addition to twin Streak SRM-4s give the mech some close-range firepower should an enemy mech get too close, and twin anti-personnel autocannons (Clan Heavy Machine Guns) give the mech some defense against infantry that might try to place satchel charges on the mech's legs.
+Metal Gear 's maximum armor protection, combined with its use of a standard engine, make it as tough as an assault mech can be, keeping this design true to Wolfsbane Mechworks' design credo.
+Deployment
+Currently, only one Metal Gear exists, in the hangar bay at Wolfsbane Mechworks' headquarters. Jonathan Wolf, seeing the machine as a one-of-a-kind work of art, has been loathe to risk it in combat, and has not even taken it out for field tests (though he has run simulations in it). Unless Wolf can somehow gain regular access to Clan technology (unlikely even with his connections to Wolf's Dragoons), it's unlikely that more Metal Gears will be produced.
+Technology Base: |
+Clan |
+100.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+10,820,000 C-Bills |
+BV2: |
+2,949 |
+Tech Rating/Era Availability: |
+F/X-X-D-A |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Endo-Steel |
+5.00 |
+Internal Locations: 6 LT, 1 RT |
+Engine: |
+300 |
+Fusion Engine |
+19.00 |
+Walking MP: |
+3 |
+Running MP: |
+5 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+10 (20) - Double (10 in engine) |
+0.00 |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: |
+307 points - Standard Armor |
+19.50 |
+CASE Locations: LT, RT, LA, RA |
+0.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+31 |
+47 |
+Center Torso (rear): |
+|
+15 |
+R/L Torso: |
+21 |
+32 |
+R/L Torso (rear): |
+|
+10 |
+R/L Arm: |
+17 |
+34 |
+R/L Leg: |
+21 |
+42 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+Gauss Rifle |
+RA |
+1 |
+6 |
+12.00 |
+Gauss Rifle |
+LA |
+1 |
+6 |
+12.00 |
+Heavy Machine Gun |
+RT |
+0 |
+1 |
+0.50 |
+Streak SRM-4 |
+RT |
+3 |
+1 |
+2.00 |
+Targeting Computer |
+RT |
+-- |
+6 |
+6.00 |
+Heavy Machine Gun |
+LT |
+0 |
+1 |
+0.50 |
+Streak SRM-4 |
+LT |
+3 |
+1 |
+2.00 |
+ER Large Laser |
+CT |
+12 |
+1 |
+4.00 |
+ATM-3 |
+RL |
+2 |
+2 |
+1.50 |
+ATM-3 |
+LL |
+2 |
+2 |
+1.50 |
+@Gauss Rifle (16) |
+RA |
+-- |
+2 |
+2.00 |
+@Gauss Rifle (16) |
+LA |
+-- |
+2 |
+2.00 |
+@ATM-3 (HE) (20) |
+RT |
+-- |
+1 |
+1.00 |
+@Streak SRM-4 (25) |
+RT |
+-- |
+1 |
+1.00 |
+@HMG (1/2) (50) |
+LT |
+-- |
+1 |
+0.50 |
+@ATM-3 (HE) (20) |
+LT |
+-- |
+1 |
+1.00 |
+@Streak SRM-4 (25) |
+LT |
+-- |
+1 |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 10 |
+Points: 29 |
+3 |
+7 |
+7 |
+5 |
+0 |
+4 |
+0 |
+Structure: 8 |
+|
+Special Abilities: CASE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+OOC note: I posted this design a few years ago; this is a re-working of it to make it both better and a bit closer to the source material.
+User Reviews
+Design Updated on 12/18/2014 6:04:01 PM
+12/17/2014
+Orochi Cavalcanti
+I agree with Ice ...
+From http://metalgear.wikia.com/wiki/Metal_Gear_REX
+Armament:
+2 nose mounted MG
+3 (2 knee mounted and 1 shoulder mounted) Missile Launcher (in information says anti-tank, but in behind the scenes says anti-troops)
+2 Rotary cannons
+1 Railgun
+Your design have not the same weaponry "taste" ...
+<updated>
+you are right on the LL, the wiki talks about it ... The free-electron laser cannon mounted on REX's belly was capable of generating almost 100 megawatts of energy, ten times greater than any other laser at that time.
+... and the rotary guns are over the railgun on the right side. I would put 2 RAC/5 and 1 Gauss instead of the HMGs and 2 Gauss.
+12/17/2014
+Ice Hellion
+I think the look is not right (or I mixed the different Metal Gear).
+Perhaps you could try to harmonize the different Missile Launchers so as to have bigger racks and make use of the specialised and flexible ammo.
+Design Updated on 12/17/2014 7:47:51 AM
+12/17/2014
+Mechwarrior Hajime Saito
+I'm going by the on-screen things I remember from when I played the game:
+-Railgun (right arm one mentioned by Otacon; added the left arm one for reasons I mentioned earlier) (Gauss Rifles)
+-Two Vulcan guns (when they were firing at me, they sure looked like they were mounted in the side torsos) (HMGs)
+-Laser (underslung in what looks like the center torso; saw that when it was trying to slice me in half while fighting it) (ER Large Laser)
+-Two leg-mounted missile launchers (Every once in a while Rex stopped and fired missiles; when I switched to first-person view it looked like they were being launched from the legs) (ATMs)
+-Backpack module that carries up to eight missiles (mentioned by Otacon) (Streak SRMs)

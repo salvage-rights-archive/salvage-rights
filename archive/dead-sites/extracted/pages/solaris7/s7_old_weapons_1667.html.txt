@@ -1,0 +1,68 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=1667
+WAYBACK CAPTURE: 20001119141700
+FILE: pages/solaris7/s7_old_weapons_1667.html
+TITLE: "Tracker" Autocannon System
+
+|
+Custom Weaponry |
+"Tracker" Autocannon System |
+BattleMech |
+|
+The Tracker systems is composed of two parts. First, the tracker sensors. Second, the tracker shells. The Tracker sensors are add ons that can be fitted to any type of autocannon the consist of 1.5 tons of servomotors, myomers, and AI controll links. The systems servos and myomers are placed on the autocannon to adjust the trajectory of the shells fired based on input from the 'Mechs sensors. The AI links mount to the 'Mechs sensor suite and gyro converting this information into micro-corrections for the autocannons aiming subroutines. These corrections are based on the Tracker shells. Tracker shells are specialty ammunitian that contained a special gel and a micro-transiver. When the shell hits a target (tank, 'Mech, fighter, or fortification) the gel cushions the transiver and hardens to attack the transiver to the target. When the warrior aimes at the target again and the battle computer obtaines a lock on the AI links scan that target for any emmisions from the transiver. If such a lock on is made the targeting subroutines make micro-corrections to the autocannons aim based on information from the gyro to increase the chances of other shells hitting the same location or with extreem movement simply the chances of hitting the target. The system is very rugged and reliable though expensive. The boost achieved in targeting however makes up for this increased cost.
+If an tracker autocannon is fired at a tagged unit the firer recieves a -2 to hit bonus. If neither target or firer moved faster than a walk roll 1D6, 4-6 the shells hit the tagget location of the 'Mech.
+The micro-transiever has a limited power supply any will only last for two turns following the turn in which it was deployed.
+|
+|
+Notes:  NARC for an autocannon
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+variable |
+variable |
+variable |
+|
+Weight: |
+1.5 tons |
+Heat: |
+* |
+Damage: |
+Standard |
+Criticals: |
+2 |
+Ammo: |
+* |
+Warrior Reviews |
+Post Review |
+|
+Jason
+10/7/00 12:58:18 PM |
+Rating 4
+|
+|
+Like he said, it's kind of like a Narc for an AC.. |
+|
+|
+Symon
+9/28/00 1:16:17 PM |
+Rating 4
+|
+|
+Great fluff. This device seems to work like the NARC
+missle becon, but for AC's. I still don't understand the
+targeting bonuses, however. |
+|
+|
+|
+Overall Rating
+4   |

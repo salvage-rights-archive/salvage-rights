@@ -1,0 +1,174 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=173
+WAYBACK CAPTURE: 20050903163732
+FILE: pages/solaris7/s7_design_battlemech_173.html
+TITLE: Griffin GRF-3AC
+
+Griffin - GRF-3AC : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #173
+SUNDAY, NOVEMBER 23, 2003
+UPDATE: 10/22/2004
+144 DOWNLOADS
+Griffin GRF-3AC |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Warhawk |
+Armory: |
+All about Griffins |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Kurita |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE JULY 16, 2890 |
+** FOR WORD OF BLAKE USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 275 |
+15.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+10  |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+5.5 |
+10 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+20/7 |
+L/R Torso |
+13 |
+20/6 |
+L/R Arm |
+9 |
+16 |
+L/R Leg |
+13 |
+20 |
+|
+Standard |
+Battle Value: |
+931 |
+|
+C-Bill Cost: |
+4,458,006 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Autocannon/10 |
+RA |
+7 |
+12 |
+1 |
+LRM-5 |
+RT |
+1 |
+2 |
+1 |
+Ammo (LRM-5) 24 |
+RT |
+1 |
+1 |
+2 |
+Ammo (Autocannon/10) 10 |
+RT |
+2 |
+2 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+|
+Totals |
+|
+12 |
+18 |
+|
+Overview: |
+Another specialty configuration created during the Succession Wars, the GRF-3AC represents another modification made to the Griffin due to the loss of high technology. A slightly more radical modification of the Griffin than that of the -2AC variant, the -3AC mounts a single small energy weapon as a back-up to the heavier autocannon. The biggest concession made was the removal of the Griffin's jump jets. |
+Capabilities: |
+Based around the original Griffin chassis, the -3AC variant only makes small changes to it. The massive CoreTek engine still powers the Griffin, though the jump jets have been removed to free up more of the 'Mech's mass for more equipment. The heat dissipation circuit has also been decreased to the standard engine loadout because of the reduced heat signature of the Griffin. Another element that has been changed with the Griffin is that it now supports an additional half ton of armor beefing up the legs and the arms.
+The weaponry of the -3AC variant of the Griffin has been changed with ballistic weaponry replacing the original energy ones. The arm mounted PPC has been replaced with an AC 10, a comparable trade-off with range and heat being reduced but damage remaining about the same. The distinctive shoulder-mounted LRM launcher has been reduced to a smaller LRM 5 rack. Both tons of ammunition for the AC and the single ton of ammo for the LRM rack is now stored in the right torso. A single medium laser has been added to the left arm, though the mounting is not quite the same as a factory refit. The control and power cables have been attached to the underside of the arm and spot-welded into place. As a consequence of this mounting, few pilots trust the laser and only use it when they are retreating or out of ammo. |
+Configuration / Variants: |
+There are countless variants of the Griffin that were made over the centuries of the Succession Wars, though only the stranger variants have been found by researchers working for House Davion. |
+Battle History: |
+Unlike some of the other variants of the Griffin, the -3AC has not been used as heavily as the others. Most of the time they are deployed as guards for dropships or as close combat 'Mechs during raids. The only place where the -3AC has appeared in recent years is in the gladiatorial arenas of Solaris VII. The heavy autocannon and the laser provided heavy firepower in close and the small LRM rack allowed the warrior to cut off an opponents escape. |
+Deployment: |
+Only seen in low numbers with a number of individual warriors on Solaris VII, the -3AC is extremely rare everywhere else in the IS and even in the Periphery. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Darkwolf |
+0 |
+11/26/2003 |
+|
+This I like even more, it reminds me of the Wolverine design I just posted, of course I kept the jets at cost of the launcher, but I think your system might work better. Seriously though, I'd use it. |
+Darkone2 |
+0 |
+11/25/2003 |
+|
+I'll buy this one for a dollar, LOL. Warhawk seriously I like and I would use it in tight quarters. |
+Ice Hellion |
+0 |
+11/24/2003 |
+|
+I really like this one. It is fast, has a AC/10 and some complementary weapons. I do not think that the JJ are missed in this one.
+What else can a Davion ask for? |
+|

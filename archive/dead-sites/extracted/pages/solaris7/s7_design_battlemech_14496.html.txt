@@ -1,0 +1,710 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=14496
+WAYBACK CAPTURE: 20101016205922
+FILE: pages/solaris7/s7_design_battlemech_14496.html
+TITLE: Executioner EXC-1S
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #14496
+SATURDAY, OCTOBER 02, 2010
+205 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=14496 ]
+Executioner EXC-1S
+Level: Custom Level 2 / 3060
+Era [Rules]: Clan Invasion [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 95 Tons
+Designer: Sturm-Krahe
+Armory: Sturm's Alternate Universe Project TRO
+Faction Availability
+Executioner EXC-1S
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3060 |
+Extinct By: |
+Never |
+Chassis: |
+Defiance Series EXC Standard |
+Power Plant: |
+Edasich Motors 380 Fusion XL Engine |
+Cruising Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+Unknown |
+Jump Capacity: |
+0 meters |
+Armor: |
+Longanecker PlastiSteel Standard Armor |
+Armament: |
+43.00 tons of pod space. |
+Manufacturer: |
+Defiance Industries |
+Primary Factory: |
+Hesperus II |
+Communications System: |
+Angst Clear Channel 3 |
+Targeting and Tracking System: |
+Defiance Special W/Quick Swap |
+Overview
+Construction of the Thor proved one thing, especially once it entered full scale production, and that was the truth that utilizing a chassis that can be re-configured on the fly could actually free up strain on production, and when focusing on a specific design, can actually streamline it to the point where mass production of a battlemech was almost feasible. It was with these realizations that the Lyran Commonwealth drafted an order for a range of new Omni Mech designs, the Executioner is one of those designs drafted.
+The Banshee BNC-5S design showed that an assault mech that could move at moderate speeds could still carry enough firepower to be a deadly adversary, and it was exactly this design that the engineers at Defiance Industries looked to for inspiration with their newest Omni-Mech design. The Executioner has a frightening head style reminiscent of the old Banshee, it is also capable at maintaining a similar pace, and the weapons load is equally similar.
+It is also speculated that the Warhawk, fielded by the Free Worlds League, a long time rival of the Lyran Commonwealth, brought this design to life. Many speculate, that the Executioner looks to solely overpower the new emblem of Marik might, and it truely does a good job of this, however it should be noted that as of yet, the two designs have yet to face eachother on the field of battle.
+Capabilities
+The Executioner is a deadly adversary, and one that the Free Worlds League military would do well not to ignore. In all of its configurations, it shows the Lyran philosophy of putting as much firepower on target as possible, and bringing your opponent down as quickly as possible, and its 43 tons of weaponry allow it to do just that.
+Many who transitioned from the Banshee BNC-5S to the Executioner have noticed the similar performance between the two mechs. The speed profile is identical thanks to the same 380 rated Edasich Motors Extra Light fusion powerplant. The armor layout is also very similar, encased in the same 15 tons of Longanecker PlastiSteel armor, and to go yet a step further, the team at Defiance industries gave the machine a similar control layout to make the warriors feel a bit at home with it, even if the mech itself was built a bit differently.
+Known Variants
+The Primary configuration is a deadly opponent, geared for fighting at medium and short ranges, where its Gauss Rifle, and paired Large Lasers are at their most effective. Backing these weapons up is a Streak SRM 6 pack used to exploit the damage caused by these two weapons, as well as a Medium Pulse laser, and paired Medium lasers. Finally a TAG system was added to allow the pilot (usually an officer) to direct artillary fire as needed.
+The first alternate configuration is geared for urban combat, where its paired Large Pulse Lasers, and Class 20 LBX autocannon can come into play, the other thing that makes this configuration particularly deadly, is the pod mounted jumpjets, allowing the 95 ton behemoth to jump up to 120 meters, giving it superior mobility in the tight confines of a city.
+The alternate B configuration is an attempt to make the A configuration more of a multi-role platform. This layout makes use of a pair of Extended Range PPCs to give it respectable punch at long range, while up close a Class 20 Autocannon, and a pair of Medium Pulse lasers allow the pilot to tear its opponents apart. This configuration also makes use of a TAG system, as well as an ECM suite, providing it protection from certain electronic warfare units.
+The Alternate C configuration is a fire support layout with a bit of a Lyran twist. The primary firepower of the mech comes from a pair of Extended Ranged PPCs while an LRM 20 system with accompanying Artemis IV Fire Control system allow it both direct and indirect firesupport capabilities, again like the Primary and Alternate B configurations this one too carries a TAG system.
+The Alternate D configuration is one that has been seen in use by pilots of the Executioner within the Federated Suns, this one makes use of a brutal close range energy layout, that allows it to operate well in raids and situations where supplylines have been cut. The primary firepower comes in the form of an accurate Large Pulse Laser, backed by a trio of Medium Pulse lasers mounted in one arm, while the other weilds 5 Medium Lasers, finally a pair of Streak SRM 6 packs allow this configuration to exploit holes in the enemies armor. This configuration also carries pod mounted jumpjets giving it greater manuverability, especially in confined areas.
+The Alternate E configuration has also been seen primarily in units operating within the Federated Suns, this one makes use of the new 9 Tube Multi-Missile launcher supplied by four tons of ammo and slaved to an Artemis IV Fire Control System. This is backed by a pair of Extended Range Large Lasers, and a quartet of Medium Pulse Lasers, giving the design great operational endurance. Adding to these features are pod mounted Jumpjets allowing the pilot to make the most use out of these weapon systems, and like most of the other configurations, this one also carries a TAG system, allowing the pilot to spot for artillary strikes.
+The final configuration, has recently become one of the most popular alternate layouts, and it truly emphasises the Lyran design philosophy of taking your opponent down as fast as possible. This layout makes use of the newly developed Heavy PPC, this in conjunction with the Class 20 Autocannon allow it to devastate most mechs in a single salvo. This configuration also carries a Large Pulse Laser, as well as a pair of Medium Pulse Lasers giving it accurate but deadly firepower at extremely close ranges.
+Technology Base: |
+Inner Sphere |
+95.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+28,738,531 C-Bills |
+BV2: |
+1,014 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+9.50 |
+Engine: |
+380 |
+XL Fusion Engine |
+20.50 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+10 (20) - Double (10 in engine) |
+0.00 |
+Gyro: |
+GyroStandard |
+4.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: |
+240 points - Standard Armor |
+15.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+30 |
+37 |
+Center Torso (rear): |
+|
+10 |
+R/L Torso: |
+20 |
+32 |
+R/L Torso (rear): |
+|
+8 |
+R/L Arm: |
+16 |
+23 |
+R/L Leg: |
+20 |
+29 |
+Configuration Primary |
+Cost: |
+30,923,384 C-Bills |
+BV2: |
+2,025 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+TAG |
+HD |
+0 |
+1 |
+1.00 |
+Streak SRM-6 |
+RT |
+4 |
+2 |
+4.50 |
+Medium Laser |
+RT |
+3 |
+1 |
+1.00 |
+Medium Pulse Laser |
+LT |
+4 |
+1 |
+2.00 |
+Medium Laser |
+LT |
+3 |
+1 |
+1.00 |
+2 Large Lasers |
+RA |
+16 |
+4 |
+10.00 |
+Gauss Rifle |
+LA |
+1 |
+7 |
+15.00 |
+@Streak SRM-6 (15) |
+RT |
+-- |
+1 |
+1.00 |
+@Gauss Rifle (24) |
+LA |
+-- |
+3 |
+3.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA+LA+H |
+Heat Sinks: |
+14 (28) |
+4.00 |
+Heat Sink Locations: 2 LT, 1 RT, 1 RA |
+CASE Locations: 1 RT |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 8 |
+Points: 20 |
+4 |
+6 |
+6 |
+2 |
+0 |
+4 |
+0 |
+Structure: 4 |
+|
+Special Abilities: OMNI, TAG, CASE, SRCH, ES, SOA |
+Configuration Alternate A |
+Cost: |
+31,988,328 C-Bills |
+BV2: |
+1,781 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+ER Small Laser |
+HD |
+2 |
+1 |
+0.50 |
+LB 20-X AC |
+LT/LA |
+6 |
+1/10 |
+14.00 |
+2 Large Pulse Lasers |
+RA |
+20 |
+4 |
+14.00 |
+@LB 20-X (Cluster) (10) |
+LT |
+-- |
+2 |
+2.00 |
+@LB 20-X (Slug) (5) |
+LT |
+-- |
+1 |
+1.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+13 (26) |
+3.00 |
+Heat Sink Locations: 1 LT, 2 RT |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 2 LL, 2 RL |
+8.00 |
+CASE Locations: 1 LT |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 8 |
+Points: 18 |
+4j |
+4 |
+4 |
+0 |
+0 |
+4 |
+0 |
+Structure: 4 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SOA, FLK 1/1/0 |
+Configuration Alternate B |
+Cost: |
+32,029,156 C-Bills |
+BV2: |
+1,873 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+TAG |
+HD |
+0 |
+1 |
+1.00 |
+Guardian ECM Suite |
+CT |
+0 |
+2 |
+1.50 |
+2 Medium Pulse Lasers |
+LT |
+8 |
+2 |
+4.00 |
+2 ER PPCs |
+RA |
+30 |
+6 |
+14.00 |
+Autocannon/20 |
+LA |
+7 |
+10 |
+14.00 |
+@AC/20 (15) |
+LT |
+-- |
+3 |
+3.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+15 (30) |
+5.00 |
+Heat Sink Locations: 1 LT, 3 RT, 1 RA |
+CASE Locations: 1 LT |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 8 |
+Points: 19 |
+4 |
+3 |
+3 |
+2 |
+0 |
+4 |
+2 |
+Structure: 4 |
+|
+Special Abilities: OMNI, TAG, ECM, CASE, SRCH, ES, SOA, AC 1/1/0 |
+Configuration Alternate C |
+Cost: |
+32,004,781 C-Bills |
+BV2: |
+2,003 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+TAG |
+HD |
+0 |
+1 |
+1.00 |
+2 ER PPCs |
+RA |
+30 |
+6 |
+14.00 |
+LRM-20 |
+LA |
+6 |
+5 |
+10.00 |
+Artemis IV FCS |
+LA |
+-- |
+1 |
+1.00 |
+@LRM-20 (18) |
+LA |
+-- |
+3 |
+3.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+16 (32) |
+6.00 |
+Heat Sink Locations: 3 LT, 3 RT |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 2 LL, 2 RL |
+8.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 8 |
+Points: 20 |
+4j |
+3 |
+4 |
+4 |
+0 |
+4 |
+0 |
+Structure: 4 |
+|
+Special Abilities: OMNI, TAG, SRCH, ES, SOA, IF 1 |
+Configuration Alternate D |
+Cost: |
+31,681,447 C-Bills |
+BV2: |
+1,868 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+ER Small Laser |
+HD |
+2 |
+1 |
+0.50 |
+Streak SRM-6 |
+RT |
+4 |
+2 |
+4.50 |
+Streak SRM-6 |
+LT |
+4 |
+2 |
+4.50 |
+Large Pulse Laser |
+RA |
+10 |
+2 |
+7.00 |
+3 Medium Pulse Lasers |
+RA |
+12 |
+3 |
+6.00 |
+5 Medium Lasers |
+LA |
+15 |
+5 |
+5.00 |
+@Streak SRM-6 (30) |
+LT |
+-- |
+2 |
+2.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA |
+Heat Sinks: |
+15 (30) |
+5.00 |
+Heat Sink Locations: 1 LT, 2 RT, 1 LA, 1 RA |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 2 LL, 2 RL |
+8.00 |
+CASE Locations: 1 LT |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 8 |
+Points: 19 |
+4j |
+6 |
+6 |
+0 |
+0 |
+4 |
+3 |
+Structure: 4 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SOA |
+Configuration Alternate E |
+Cost: |
+31,813,072 C-Bills |
+BV2: |
+1,778 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+TAG |
+HD |
+0 |
+1 |
+1.00 |
+2 Medium Pulse Lasers |
+RT |
+8 |
+2 |
+4.00 |
+2 Medium Pulse Lasers |
+LT |
+8 |
+2 |
+4.00 |
+2 ER Large Lasers |
+RA |
+24 |
+4 |
+10.00 |
+MML-9 |
+LA |
+5 |
+5 |
+6.00 |
+Artemis IV FCS |
+LA |
+-- |
+1 |
+1.00 |
+@MML-9 (LRM) (26) |
+LA |
+-- |
+2 |
+2.00 |
+@MML-9 (SRM) (22) |
+LA |
+-- |
+2 |
+2.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA+LA+H |
+Heat Sinks: |
+15 (30) |
+5.00 |
+Heat Sink Locations: 2 LT, 2 RT, 1 RA |
+Jumping MP: |
+4 Standard |
+Jump Jet Locations: 2 LL, 2 RL |
+8.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 8 |
+Points: 18 |
+4j |
+4 |
+4 |
+2 |
+0 |
+4 |
+2 |
+Structure: 4 |
+|
+Special Abilities: OMNI, TAG, SRCH, ES, SOA |
+Configuration Alternate F |
+Cost: |
+30,991,391 C-Bills |
+BV2: |
+1,791 |
+Tech Rating/Era Availability: |
+E/X-X-E |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+ER Small Laser |
+HD |
+2 |
+1 |
+0.50 |
+Large Pulse Laser |
+RT |
+10 |
+2 |
+7.00 |
+2 Medium Pulse Lasers |
+RT |
+8 |
+2 |
+4.00 |
+Heavy PPC |
+RA |
+15 |
+4 |
+10.00 |
+Autocannon/20 |
+LA |
+7 |
+10 |
+14.00 |
+@AC/20 (20) |
+LT |
+-- |
+4 |
+4.00 |
+Equipment |
+|
+|
+Mass |
+Actuators: L: SH+UA    R: SH+UA |
+Heat Sinks: |
+13 (26) |
+3.00 |
+Heat Sink Locations: 1 LT, 1 RT, 1 RA |
+CASE Locations: 1 LT |
+0.50 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 8 |
+Points: 18 |
+4 |
+3 |
+3 |
+1 |
+0 |
+4 |
+3 |
+Structure: 4 |
+|
+Special Abilities: OMNI, CASE, SRCH, ES, SOA, AC 1/1/0 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+edited the rules level Design Updated on 10/5/2010 9:55:09 PM
+10/2/2010
+Warhawk
+Really enjoyable fluff. Only real complaint that I have is the lack of variety in the configs. Too many have the same ER PPC used again and again, ditto for the AC/20. They are devastating weapons, but it doesn't really fit in with the whole Omni flexibility to have the same gear used over again.
+10/2/2010
+Lycaon
+Really like the alternate backstory for your line of mechs, I would echo some of the comments about the armor but its really only light in the arms and legs, the torsos are fully armored.
+10/2/2010
+Ice_Lion
+Placing 5 DHS in the engine will go a long way, and for the space used you can fit in Endo-Steel, making total weight lost only a half ton.
+10/2/2010
+Ice Hellion
+It might need a little more armour but when you look at the original one, the fluff states that its armour was below average for its class.
+Another interesting design of yours.
+10/3/2010
+Mediocrates
+Personally, the low armor is something of a disappointment. It seems to me that an extra 3 tons of pod space isn't really worth the rather poor survivability. I think that the original Lyran omni in the canon timeline, the Hauptmann, balances survivability and firepower much more effectively.
+Also, something worth mentioning when creating omnimechs is that if you include heat sinks in the base chassis, then you can conceivably fit more in the engine. For all of your configurations you have at least another 3 heats sinks that could be in the engine if they were a part of the base chassis. This isn't as useful for the clans, considering all their stuff is rather small in terms of crits, but for IS omnis it can really help with internal space.
+Edit:
+The Banshee 5S had 15 tons of armor because the 3S and 3E did, they left the armor completely untouched for that mod. But it's worth remembering that although the 5S was a marked improvement over the 3S and 3E it was still a 3050 design at heart. It was made when the Lyrans, like everyone else, still had a poor understanding of the tech they were dealing with and what it would do to the pace of a fight. As a result, even though it's better than the original Banshee, the Succession Wars era armor holds it back. As deadly as it can be, the lower armor makes it less so, not more so.
+A new mech is a new mech, even if it's based off a prior design it still represents a chance to go back and correct past mistakes, and the main one that the Lyrans did recognize with the 5S was the lack of armor. Their preferred 3055+ designs show this realization. When examining the newer assault mechs that the Lyrans started pumping out once they had more advanced tech to play with, such as the Hauptmann, Fafnir, Thunder Hawk, Nightstar, Salamander, Berserker etc. one tends to find near maximum armor. And even with mechs such as the Banshee and Zeus, which traditionally had substandard armor, later versions such as the Banshee 8S and 9S and the Zeus 9T featured significantly more armor than prior versions.
+The farther you get from the low tech cripple fight of the Succession Wars, the more the Lyrans emphasize armor. It's the wall part of the wall of Gauss tactics that they settle into. 15 tons of armor might have been typical for 3025, or even 3050, but by 3060 it's an oddity.
+10/5/2010
+Sturm-Krahe
+Here is the Executioner for my Alternate Universe project, and to be honest the mech always screamed Lyran to me for some reason, probably the use of devastating weapons.
+@Mediocrates, dont forget that the Banshee 5S which in my alternate universe was the inspiration for this design, also only managed 15 tons of armor, and it still manages to be quite deadly.
+On a side note, if you look at most Canon designs they are flawed, these flaws are intentional, it is a way to maintain balance and give it a bit of flavor. I am trying to maintain that with these re-designs, and not to mention I am keeping the design on par with the original.
+With the non-existence of the clans, the armor flaw wont be as apparent to the Lyrans since everyone is on the same technological ground.

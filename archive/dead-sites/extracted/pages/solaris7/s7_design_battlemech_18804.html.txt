@@ -1,0 +1,186 @@
+SOURCE: http://www.solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18804
+WAYBACK CAPTURE: 20140113073916
+FILE: pages/solaris7/s7_design_battlemech_18804.html
+TITLE: Blazer BLZ-3R
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18804
+SATURDAY, JANUARY 11, 2014
+52 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18804 ]
+Blazer BLZ-3R
+Level: Custom Level 1 / 2750
+Era [Rules]: Succession Wars [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 75 Tons
+Designer: Einherjar
+Armory: TRO: Infamous (Pirate 'Mechs)
+Blazer SSW (Solaris Skunk Werks) File
+Blazer BLZ-3R
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3025 |
+Earliest Production Year: |
+2801 |
+Extinct By: |
+Never |
+Chassis: |
+Unknown Standard |
+Power Plant: |
+Unknown 300 Fusion Engine |
+Cruising Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Unknown Standard Armor |
+Armament: |
+2 PPCs |
+4 Medium Lasers |
+Manufacturer: |
+Unknown |
+Primary Factory: |
+Unknown |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+Overview
+For Cowboy's design challeng.
+Rifleman on 'roids. Sorry, couldn't think of a better name.
+Technology Base: |
+Inner Sphere |
+75.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+6,587,875 C-Bills |
+BV2: |
+1,531 |
+Tech Rating/Era Availability: |
+D/X-E-D |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+7.50 |
+Engine: |
+300 |
+Fusion Engine |
+19.00 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+21 - Single (12 in engine) |
+11.00 |
+Heat Sink Locations: 1 HD, 3 LT, 3 RT, 1 LA, 1 RA |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA    R: SH+UA |
+Armor: |
+216 points - Standard Armor |
+13.50 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+23 |
+34 |
+Center Torso (rear): |
+|
+9 |
+R/L Torso: |
+16 |
+24 |
+R/L Torso (rear): |
+|
+8 |
+R/L Arm: |
+12 |
+22 |
+R/L Leg: |
+16 |
+28 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+2 Medium Lasers |
+CT |
+6 |
+2 |
+2.00 |
+PPC |
+RA |
+10 |
+3 |
+7.00 |
+Medium Laser |
+RA |
+3 |
+1 |
+1.00 |
+PPC |
+LA |
+10 |
+3 |
+7.00 |
+Medium Laser |
+LA |
+3 |
+1 |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 7 |
+Points: 15 |
+4 |
+3 |
+3 |
+2 |
+0 |
+3 |
+0 |
+Structure: 6 |
+|
+Special Abilities: ENE, SRCH, ES, SEAL, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+1/12/2014
+Ice Hellion
+Why does it look like more like a Warhammer or Marauder than a Rifleman?
+A solid 'Mech that should be named after the thunder because of its energy weapons.
+Design Updated on 1/11/2014 7:19:50 PM

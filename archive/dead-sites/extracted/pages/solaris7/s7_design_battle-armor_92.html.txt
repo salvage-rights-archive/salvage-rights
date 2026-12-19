@@ -1,0 +1,174 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=92
+WAYBACK CAPTURE: 20071012184112
+FILE: pages/solaris7/s7_design_battle-armor_92.html
+TITLE: Zha Kuang Heng Xing Battle Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #92
+SATURDAY, OCTOBER 30, 2004
+UPDATE: 10/30/2004
+583 DOWNLOADS
+Zha Kuang Heng Xing Battle Armor   |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Heavy Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+|
+House Liao |
+Inner Sphere |
+|
+BATTLEROM IMAGE DECEMBER 28, 3067 |
+** FOR HEIMDAL USE ONLY ** |
+|
+|
+Type/Model: |
+Zha Kuang Heng Xing Battle Armor |
+Tech: |
+Inner Sphere / 3066 |
+Chassis Type: |
+Humanoid |
+Weight Class: |
+Heavy Battle Armor (1,001 - 1,500 kg) |
+Rules: |
+Level 2, Custom design |
+Ground Speed: |
+21.6 km/h |
+Armor Type: |
+Standard |
+R&D Start Date: May 3057
+Prototype Design and Production: June 3065
+Standard Production: July 3066
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Overview:
+Originally, the Capellans began working on three new and different suits of Battle Armor; a light, medium, and heavy suit.   However, the unfamilarity Liao scientists and engineers had with battle armor technology prompted them to condense their efforts into producing a single suit.   After acquiring several copies of the standard Inner Sphere Battle Armor, they produced the Fa Shih.   After the absorption of the St. Ives Compact, Liao engineers were able to continue research, producing the Zhan Shi suit.   Having gained experience with this two suits, engineers once again turned to the original three, concentrating their efforts on a new heavy suit.   Whether on purpose or accident, the new suit acquired the name Zha Kuang Heng Xing, which roughly translates into "Blasty McNasty".   Despite its oddity, it was a fitting name.
+Capabilities:
+The Zha Kuang Heng Xing was a radicate departure from normal Inner Sphere battle armor.   Whereas there were light, medium, and assault suits, Liao engineers went with a new heavy chassis, making the Zha Kuang Heng Xing a full 1.5 tons, on par with the Hell's Horses' Gnome design.   Unlike the Gnome however, the Zha Kuang Heng Xing lacks the ability to jump, instead focusing its energy into strengthed leg myomer muscles, allowing the Zha Kuang Heng Xing to move at speeds nearing 22 kph.   For armament, the Zha Kuang Heng Xing carries an impressive array of weaponry, intended for close and personal combat.   Mounted over each shoulder is a "Ghetto Blaster" Light Recoilless Rifle, each with twenty rounds in an autoloading magazine.   Typically one rifle will be armed with standard high explosive rounds, while the second carries a different ammunition type.   Fitted under the right arm is a powerful Flamer, while the left fits a standard machine gun.   Each arm ends in a fully functional five-fingered hand, though lack of dexterity coupled with their size prevents the Zha Kuang Heng Xing from using normal infantry weapons.   To assist the Zha Kuang Heng Xing in urban operations, a heat sensor was installed giving better "vision."   The Zha Kuang Heng Xing is not without its own share of flaws however.   the lack of jump jets can prove detremental, especially in built up urban environments.   And the armor, while capable of stopping an Inner Sphere PPC and on par with standard Elemental, is thin for its size.   The Zha Kuang Heng Xing also suffers from a lack of mobility, lacking the magnetic clamps of the Fa Shih and Zhan Shi designs.
+Deployment
+Very few Zha Kuang Heng Xings were produced.   A few squads some action with Warrior Houses during the Jihad, where they engaged Blakist forces in urban environments.   Zha Kuang Heng Xings proved to be the death of numerous unagumented infantry.
+Type/Model: |
+Zha Kuang Heng Xing Battle Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Heavy Class Humanoid |
+0 |
+300 |
+Motive System: |
+Ground Movement (2 MP) |
+0 |
+80 |
+Armor Type: |
+10 Points Standard |
+0 |
+500 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Basic Manipulator |
+0 |
+0 |
+Right Arm: |
+Basic Manipulator |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Light Recoilless Rifle |
+Body |
+20 |
+2 |
+175 |
+|
+(with High-Explosive Ammo) |
+Body |
+|
+|
+|
+|
+Light Recoilless Rifle |
+Body |
+20 |
+2 |
+175 |
+|
+(with Anti-Personnel Ammo) |
+Body |
+|
+|
+|
+|
+Heavy Flamer |
+RA |
+10 |
+1 |
+150 |
+|
+Support Machine Gun |
+LA |
+50 |
+1 |
+100 |
+|
+Heat Sensor |
+Body |
+|
+1 |
+20 |
+|
+TOTALS: |
+|
+|
+7 |
+1,500 |
+|
+Slots & Mass Left: |
+|
+|
+5 |
+0 |
+|
+Calculated Factors: |
+Total Cost: |
+391,300 C-Bills |
+Battle Value: |
+44 (176 for 4) |
+Cost per BV: |
+8,893 |
+Weapon Value: |
+40 (Ratio=.91) |
+BattleForce2: |
+Class: IB,   MP: 2,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: 2/1/-,   Overheat: 0 |
+|
+Point Value: 2,   Specials: mec, car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 9/8/8/7,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 2,   Target Size Modifier: -2 |
+|
+Movement Modifiers: Walking: -1, Running: -2, Sprinting: -3 |
+|
+Attribute Modifiers:   STR: +3,   DEX: -1,   RFL: -3 |
+|
+Equipment Rating: E/E/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+|

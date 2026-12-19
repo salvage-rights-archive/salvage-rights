@@ -1,0 +1,176 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5975
+WAYBACK CAPTURE: 20071011131311
+FILE: pages/solaris7/s7_design_battlemech_5975.html
+TITLE: Sandfox SDF-0X
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #5975
+SATURDAY, APRIL 01, 2006
+UPDATE: 5/12/2006
+154 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=5975]
+|
+Sandfox SDF-0X |
+Level: |
+Custom Level 2 / 2750 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+Ironraven |
+Armory: |
+Miscellanious UnJunk |
+BMI (BattleMech Designer) File |
+Faction Availability |
+|
+Rim Worlds Republic |
+Star League |
+|
+Star League |
+Star League |
+|
+Terran Hegemony |
+Star League |
+Tags |
+recon |
+scout |
+6/9/6 |
+fire support |
+SLDF |
+Aramis |
+|
+BATTLEROM IMAGE JUNE 12, 2720 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+Sandfox SDF-0X
+BattleMech Technical Readout
+Sandfox SDF-0X
+Mass: 35 tons
+Chassis: Endo Steel
+Power Plant: GM 210 XL
+Cruising Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets: HildCo Model 10
+Jump Capacity: 180 meters
+Armor: Durallex Light
+Armament:
+1 Delta Dart 15 w/ Artemis FCS (16 salvos)
+2 Sorenstein V Medium Lasers
+Manufacturer(s):
+HildCo Interplanetary
+Communications System: Opus I Ultrabeam
+Targeting & Tracking System: MaLandry 41
+Overview:
+In 2718, the Star League Defense Force announced a
+trial for a new reconnaissance mech. Dubbed "Recon Leader
+XXVIII", the parameters were many. While the majority of
+these requirements were standard (environmental systems,
+communications systems compatibility, et al), several were
+key:
+Able to provide fire support for lance mates.
+Requires no special ammunition. Advanced weapons with
+the option of utilizing standard ammunition (as per SLDF
+reg 1278.93.414) are allowed.
+Must have at least an emergency ground speed of 86 kph
+and be jump capable, OR an emergency ground speed of
+120 kph without jump capability. This should not require
+the use of MASC.
+Mass no less than 30 tons and no more than 45 tons.
+The requirements further specified that the mech had to
+be suitable for the following roles: high-risk scout, flanker,
+forward screen commander (scout leader), head hunter,
+rapid reaction support. All of these roles had been filled for
+generations by a variety of mechs, including the Cicada
+and Phoenix Hawk, but the SLDF was growing
+increasingly unhappy with its arsenal of options.
+The trial had an uncompromising deadline, requiring that
+all entrants be ready for the first round of testing no later
+than January 1, 2720. With slightly less than two years to
+prepare, most manufacturers were forced to modify existing
+designs. Newhart Industries entered the HSR-250, an up
+armoured and down engined version of the speedy
+Hussar. Orguss entered an updated version of the classic
+Phoenix Hawk, armed with an ER large laser, two medium
+lasers, and a pair of pulse lasers, designated the PHX-1X.
+HartfordCo re-entered their CDA-2F design, recycling an
+entry for a previous trial. Kallon Industries entered their
+Fisher Cat, a 45-ton mech best described as a
+mini-Wolverine. And finally, HildoCo debuted their Sandfox
+prototype at the test site, having it literally walk down the
+drop ship ramp on December 29, 2719.
+The trials were overseen by Colonel Hapstead Morris, a career SLDF officer with long experience as a light mech leader and commander, having served prior to this posting as the commanding officer of the Third Regimental Combat Team. Col. Morris' committee would spend the next two years beating, banging and abusing these four mechs. The very rigorousness of the trials brought howls of protest from several subcontractors and in particular, Newhart Industries. The typical selection process involved several long, drawn out phases, where huge technical staffs could fine tune the mechs between tests and adjust them for the climates of the new test facilities. Instead, Col. Morris instead allowed a three person team to be provided by each manufacturer for each of the prototypes, with another ten technicians assigned to the team. These techs were selected by computer randomization from Star League, and only from those with experience in active operations. Many of the engineers were scandalized when these techs would open an access panel, pull out a piece of equipment, and hurl it from a maintenance gantry, declaring it "junk" (and other similar terms). General maintenance between phases was done in a proper repair facility, while those done between actual tests were done in the field more often than not, with standard SLDF equipment. Any fine tuning of the mech for a new location's environment had to be conducted while in the cradles of a dropship while enroute. Sufficient time was provided to simulate transit to and from a standard jump point. These practices and others raised the ire of the manufacturers time and again.
+First to be disqualified was the the HSR-250. With it's turreted extended range large laser, and high speed, it was the one of two non-jump capable mech in the trial. The general obstacle courses that was part of the early stages cost it many points when compared against the greater vertical mobility of the others. Newhart left the trial after an incident on Luna, in which the cockpit's environmental seal failed. Newhart claimed that the death of their pilot was caused by the negligence and carelessness of the SLDF techs. The investigation showed that the failure was due to the design of the cockpit hatch, with the ordering a temporary withdrawal from service of the entire Hussar fleet until the problem was corrected. This "grounding" lasted only five weeks, with several, higher ranked officials ordering the withdrawal of the safety order. The hatch later failed during testing on Mercury, and a third time on Pluto, both times killing the pilot, after the design had been re certified for operation. Several of the officers who had overridden the safety order were later found to be guilty of taking bribes from Newhart Industries, but not before the Recon Leader trial resumed.
+[Editor's note: The "Hussar Hatch" investigation would find that these failures were responsible for the deaths of nineteen mechwarriors, resulting in the sealing system for the cockpit access to be redesigned while the Hussar was again withdrawn from service, this time for 23 months. After the redesign, there was no further loss of life due to failure of this seal, but any Hussars found in a long term storage depot in this era should tested before hazardous environment operations.}
+Lagging equally behind in points was the Cicada -2F, an LRM-armed varient of HartfordCo's Locust follow-on. The fastest mech after the withdrawal of the Hussar, this mech still suffered on the more vertical portions of the evaluation. During testing in the taiga of northern Asia, it quickly became bogged down in the thick forest. After a second day of "dancing with pine trees", the pilot removed the safety interlock from the incinerator his mech was equipped with, and burned a path through the forest with a blast of plasma every second or so. A brutal and privative solution, it was also effective. But the damage done to the test facility was so extensive after only thirty minutes of this, Colonel Morris ordered the pilot removed from the trial. By the same token, he was required to order the deactivation of the jumpjets of the other mechs, as they similarly drew plasma from the fusion reactors, and had been scorching and burning the local flora. This segment was considered by most of the pilots be the worst part of the testing, even worse than the space-based phases. During this period, and those trials conducted in the Gobi and on the Martian Ice Cap, the Cicada's greater native running speed evened the tables. It would eventually be eliminated from the competition during testing in the Venusian Badlands, where the Cicada took an 800m fall while attempting to negotiate a canyon wall. There was a great deal of upset from various factions in and outside of the SLDF over this, as armless, jumpless mechs of the "bird" or "semi-biped" pattern were considered inappropriate for such terrain. Col. Morris countered by pointing out that two of the three Hussars that had been destroyed on Wotan in the 2630s had fallen victim to such terrain, one by falling in the same manner the Cicada had, and the other in an explosives triggered rock slide that had buried and crushed the mech. In the Colonel's words, "You don't wait a month for reenforcement while the enemy hides in the hills when they aren't in some town sniping or bombing citizens."
+These incidents were the most painful of the trial, with the remaining three designs. In the combat simulations, the Fisher Cat proved to be an early favorite, heavily armed and armoured. But the use of an extralight engine resulted in several simulated "deaths" of the mech, along with the Sandfox, as the extra bulk of the engine behind armour this light was higher than that of the Phoenix Hawk X, but with the heaviest armour of the three, the Fisher Cat had the lowest number of through-and-through armour penetrations. The addition of the active probe contributed to it's performance, but ultimately were one of the two things that cause this mech to be denied service within the SLDF. During combat trials with live weapons against remote controlled vehicles and mechs, the particle cannon was found to cause a great deal of interference with the probe's operation, twice overloading it's electrical protection and destroying the module. This, and the use of the Streak-type SRMs, which couldn't be guaranteed to be in all of the storage caches that the SLDF had prepared over the centuries removed this powerful mech from consideration.
+[Editor's note: The FSH-1R would later be reexamined for a similar role in a trial that began in the fall of 2769, and was interrupted by the Aramis Coup. The prototype would serve in the Terran Militia, an armed group raised from Aramis sympathizers who were all supposedly Terran volunteers. Many of their number were actually recruited from the Io Penal Facility, the most secure military prison facility available to the HAF and SLDF, including the man who's corpse would later be found in the cockpit of this mech.]
+In the final stages, the Sandfox and Phoenix Hawk X faced numerous combat trials, usually using simulated weapons against both an opposing force and each other. These three sided battles often continued off the proving grounds, with Col. Morris eventually requesting a military police detachment to keep the two groups of test pilots apart. This unusual measure was the direct result of series of escalating pranks and fist fights that bordered on the realm of sabotage and outright brawls. At this point, each team had a full lance of each mech. The versatility of the Sandfox's long range missile system when used with modern munitions frustrated the Phoenix Hawk X pilots, but the limited capacity of the ammunition racks forced the Sandfox lance to complete their contacts early. Without an ammunition dependency, this short coming only lasted as long as the Sandfox's had missiles. Once the Swarm munitions had been expended, the Phoenix Hawk pilots were able to close for a laser kill. Even these duels were long, drawn out affairs, as the two designs had equal mobility.
+In the end, the SLDF selected the Phoenix Hawk X over the Sandfox, due primarily to it's battlefield endurance and heavier armour. Not ones to admit defeat completely, HildCo attempted to marked the Sandfox to the various Houses for their own forces, but it saw only limited sales. The single largest client was the guard units of the Rim Worlds Republic, who used it in conjunction with Stingers and Wasps in reconnaissance and raiding forces. Others would be pressed into service during the Civil War by forces loyal the Star Leauge and served alongside Thorns and other light support mechs. A bare handful survived the War, as HildCo had turned their zero-gee fabrication facilities over to the production of enhanced Victors and Stormbringers starting in the late 2740s; those Sandfox's that had served in the SLDF were largely liquidated inventory that had been gathering dust for years.
+It was one of these that would stand out in history. Sargent Jacob Marlow was attached to Pryde's Company, a reinforced mech unit that served in the Battles of Colorado Springs and Denver, where he served as the leader of their reconnaissance element. Dubbed Little Brother in unit made up mostly of other, much larger HildCo mechs, Sgt Marlow frequently took advantage of his mech's jump jets, firing his missiles at the top of a jump to gain just a little bit more range. Credited with single handedly killing over forty VTOLs during the two week operation, Little Brother was last seen physically shielding his company leader's mech from the fire of an Aramis Awesome while she attempted to disarm the nuclear demolitions package that had been left there by retreating rebel forces. His mech was almost completely destroyed by the wounded assault mech, which had only two PPCs left functional, but they were sufficient to savage the much lighter mech before Marlow's companymates could neutralize the enemy.
+Very few modifications were ever made to the Sandfox design. The one known varient was a close assault model, equipped with a pair of Holly SRM-6s. A second prototype removed the Artemis FCS and replaced the single LRM-15 with a quad of LRM-5s. These models were never produced outside of prototype form, and surviving documentation indicated that in both cases the targeting system was overwhelmed by the number of missiles and/or launchers. The only significant version reduced the long range missile rack to a ten cell model, and added a artillery targeting system and a more complete communications suite. This version, designated SDF-0F, also added an active probe and another ton of LRM ammunition. This model was adopted by the SLDF as a forward observer for artillery and air-/spacestrikes, and was largely lost in the first years of the Civil War. One mech of this profile has been seen twice in ComGuard white; it is believed to be the same mech due to a distinctive scar on the rear right torso.
+The plans were sold in 2764 to Corean Enterprises, who would modify it into the Valkyrie. The 30 ton frame was necessitated by their lack of zero-gee facilities, and the size constraints of the machinery in their fabrication facility. The resulting smaller mech is slightly less than half the cost of the Sandfox, and can be produced with even the most privative of mech production facilities. Less than three hundred years after it was introduced, the Sandfox has been lost to history, but it's legacy survives.
+Type: Sandfox SDF-0X
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 35
+| | | | | |
+Equipment | | Mass |
+Internal Structure: | ES | | | 2.0 |
+Engine: | 210 XL | | | 4.5 |
+| Walking MP: | 6 |
+| Running MP: | 9 |
+| Jumping MP: | 6 |
+Heat Sinks: | 10 | | | 0.0 |
+Gyro: | | | | 3.0 |
+Cockpit: | | | | 3.0 |
+Armor Factor: | 112 | | | 7.0 |
+| | Internal | Armor |
+| | Structure | Value |
+| Head: | 3 | 8 |
+| Center Torso: | 11 | 17 |
+| Center Torso (Rear): | | 5 |
+| R/L Torso: | 8 | 12 |
+| R/L Torso (Rear): | | 4 |
+| R/L Arm: | 6 | 12 |
+| R/L Leg: | 8 | 13 |
+BV : 824 Cost : 5580360
+Weapons and Ammo | | Location | Critical | Heat | Mass |
+LRM-15 | | LT | 3 | 5 | 7.0 |
+@LRM-15 (16) | | LT | 2 | 0 | 2.0 |
+Artemis IV FCS | | LT | 1 | 0 | 1.0 |
+Medium Laser | | RA | 1 | 3 | 1.0 |
+Medium Laser | | RA | 1 | 3 | 1.0 |
+2 Jump Jet(s) | | RL | 2 | 0 | 1.0 |
+2 Jump Jet(s) | | LL | 2 | 0 | 1.0 |
+2 Jump Jet(s) | | CT | 2 | 0 | 1.0 |
+CASE | | LT | 1 | 0 | 0.5 |
+Heat Sinks | | RA | 2 | 0 | 2.0 |
+Endo Steel | | RA | 4 | 0 | 0.0 |
+Endo Steel | | RT | 2 | 0 | 0.0 |
+Endo Steel | | LA | 8 | 0 | 0.0 |
+Author's notes: This went in the wrong armoury. This should have gone into the RavenWolf Archives, but since it is here, here it stays to keep the reviews.
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Gauntlet |
+4 |
+4/6/2006 |
+|
+Again, like it's bigger partner in crime, the PHX X, I like it. So what if you recycled fluff, bottom line it's a good story! Keep it up! |
+Warhawk |
+5 |
+4/2/2006 |
+|
+A very nicely fluffed light 'Mech that has the "feel" of a canon SLDF 'Mech. |
+Ice Hellion |
+5 |
+4/2/2006 |
+|
+Really nice fluff (the testing and this Colonel are something to read about) and a nice light 'Mech on its own (you can sense the Valkyrie within it).
+My only "critic" is for the picture. I would have rather selected the VLK-QD3 with its twin lasers and its LRM-5 pod (another possible problem in a combat with once in a while some shots that would not work) but then you would have to change the side of your weapons.
+Overall a good job. |
+|

@@ -1,0 +1,231 @@
+SOURCE: http://www.solaris7.com/TRO/Aerospace/FighterInfo.asp?ID=491
+WAYBACK CAPTURE: 20071014094419
+FILE: pages/solaris7/s7_design_fighter_491.html
+TITLE: Sparrowhawk AF-1
+
+SOLARIS7: AEROSPACE FIGHTER TECHNICAL READOUT: ARCHIVE ID #491
+SATURDAY, AUGUST 18, 2007
+50 DOWNLOADS
+Sparrowhawk AF-1 |
+Level: |
+Custom Level 1 / 2750 |
+Technology: |
+Inner Sphere Aerospace |
+Tonnage: |
+30 Tons |
+Designer: |
+TechWarrior |
+Armory: |
+Skilpadde Armory Inc. |
+|
+Faction Availability |
+|
+All Inner Sphere Factions |
+Inner Sphere |
+|
+Outworlds Alliance |
+Periphery |
+|
+BATTLEROM IMAGE NOVEMBER 24, 2533 |
+** FOR LOKI USE ONLY ** |
+|
+|
+Class/Model/Name:    |
+Sparrowhawk AF-1 |
+Tech: |
+Inner Sphere / 3025 |
+Vessel Type: |
+Aerospace Fighter |
+Rules: |
+Level 1, Standard design |
+|
+|
+Mass: |
+30 tons |
+Planet Ferris/ 2533: |
+Skilpadde Armory Inc. |
+K-F Drive System: |
+(Unknown) |
+Power Plant: |
+Nissan 240 Fusion |
+Safe Thrust: |
+10 |
+Maximum Thrust: |
+15 |
+Armor Type: |
+Standard |
+Armament:
+2  Medium Laser
+2  Small Laser
+Manufacturer:     Skillpadde Armory Inc.   Location:   Ferris
+Communications System:    Unknown
+Targeting & Tracking System:  Ferrit TT2 based on the Rander TA4
+Class/Model/Name: |
+Sparrowhawk AF-1 |
+Mass: |
+30 tons |
+Equipment: |
+|
+|
+|
+|
+|
+|
+Mass |
+Power Plant: |
+240 Fusion |
+11.50 |
+Engine Shielding: |
+|
+.00 |
+Structural Integrity: |
+10 |
+.00 |
+Safe Thrust: |
+10 |
+|
+Maximum Thrust: |
+15 |
+|
+Heat Sinks: |
+10 Single |
+.00 |
+Fuel: |
+|
+5.00 |
+Cockpit & Attitude Thrusters: |
+|
+3.00 |
+Armor Factor: |
+120 Standard |
+7.50 |
+Overview:
+First built in 2520, the small Sparrowhawk was designed to provide a fast, maneuverable fighter escort for larger attack craft. This fighter was brought to the planet Ferris as part of Laura Davion Loyalists contingent that have lost the war in the Federated Suns and escaped with some of their equipment.
+Once settled on Ferris a coop was formed with Skilpadde Armory Inc. In this way the new comers not only were given land and housing but would recieve a portion of the profits. In trade they gave Skilpadde the designs of the Sparrowhawk along with the two lance's that arrived with them.
+In 2533 the first new Sparrowhawk AF-1 lances were complete. These were copies of the original SPR-H5 using local technology in place of the original technology that the Davions wouldn't sell to the Outworlds Alliance.
+Capabilities:
+The Sparrowhawk's SPR-H5 and the AF-1 have ample armor allows the craft to remain in combat for longer periods of time as well as protecting the pilot. If any of the armor plating is sufficiently damaged to inhibit atmospheric re-entry, the pilot has a manual release system for most of the armor. The Sparrowhawk's Rander 100 communications system is one of the most reliable in any aerospace fighter.
+The Sparrowhawk is armed with two small and two medium lasers. The wing-mounted lasers are the least accurate, as they lose fire control if the wing is damaged. The fighter's relatively light wing armor only aggravates this problem.
+The Sparrowhawk's high rate of thrust makes it a perfect first-response craft. Even when compared to other fighters of its weight class, it has a remarkably fast launch speed into space, though its launch speed from a DropShip is slightly slower. The Sparrowhawk's swiftness often makes it the first fighter to engage attacking craft.
+(Above capabilities information from Major Tom Sparrowhawk SPR-H5 page with AF-1 added. Also used his stats for information on the SPR-H5.)
+2534 saw the development of the AF-2. This was a 35 ton version. With an Autocannon/5 in the nose, with 2 tons of ammo, and a medium laser in the tail. It had the same speed, fuel capacity, and heat sinks as the AF-1. With 9 tons of armor. The cost was 1,636,500. (The cost was less than the Sparrowhawks made in the Federated Suns due in part to the cost of labor.) This was an advantage but pilots prefered the AF-1 due to the limited supply of ammunition. They did like the medium rear laser for its extra range compared to the two small lasers normaly mounted in the rear.
+Deployment :
+The original Sparrowhawk SPR-H5 was deployed immediately with its pilots. These were veterans. Other pilots had arrived with that didn’t have their fighters with them due to the lack of room as they had escaped the Federated Suns. They would be given the new AF-1 as they were produced. In the interim they would serve as instructors.
+The AF-2 was designed due to a lack of medium lasers being produced; Battle Mechs had priority at this time. The AF-2 was 5 tons heavier but was a duplicate to the AF-1 in design. It was produced with an Autocannon/5 in the nose and a medium laser in the rear.(Cost 1,636,500 c-bills.)
+All three versions were used against pirate raids. The AF-2 turned out to be especially useful against pirate dropships that were normally armed with older technology. The AF-2 was a surprise to many of the raiding pirates.
+Both versions were eventually sold to other planets within the Outworlds Alliance.
+|
+|
+|
+Armor Value |
+|
+|
+|
+(Standard Scale) |
+|
+|
+|
+|
+|
+Nose: |
+|
+38 |
+|
+|
+|
+|
+|
+Left / Right Wings: |
+|
+24 / 24 |
+|
+|
+|
+|
+|
+Aft: |
+|
+34 |
+|
+|
+|
+|
+Weapons & Equipment: |
+Loc |
+SRV |
+MRV |
+LRV |
+ERV |
+Heat |
+Mass |
+1 Medium Laser |
+Nose |
+5 |
+-- |
+-- |
+-- |
+3 |
+1.00 |
+1 Medium Laser |
+Nose |
+5 |
+-- |
+-- |
+-- |
+3 |
+1.00 |
+1 Small Laser |
+LW |
+3 |
+-- |
+-- |
+-- |
+1 |
+0.50 |
+1 Small Laser |
+RW |
+3 |
+-- |
+-- |
+-- |
+1 |
+0.50 |
+TOTALS: |
+|
+|
+|
+|
+|
+8 |
+30.00 |
+Tons Left: |
+|
+|
+|
+|
+|
+|
+.00 |
+Calculated Factors: |
+Total Cost: |
+1,636,500 C-Bills |
+Battle Value: |
+634 |
+Cost per BV: |
+2,745.85 |
+Weapon Value: |
+922 (Ratio = 1.45) |
+Damage Factors:     |
+SRDmg = 15; MRDmg = 0; LRDmg = 0; ERDmg = 0 |
+BattleForce2: |
+MP: 10N,    Armor/Structure: 3 / 0 |
+|
+Damage PB/M/L: 2/-/-,    Overheat: 0 |
+|
+Class: FL,    Point Value: 6 |
+|
+|
+|
+|
+|
+|

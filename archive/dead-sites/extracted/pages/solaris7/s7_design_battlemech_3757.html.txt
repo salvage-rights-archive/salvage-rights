@@ -1,0 +1,210 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3757
+WAYBACK CAPTURE: 20071013230324
+FILE: pages/solaris7/s7_design_battlemech_3757.html
+TITLE: Griffin GRF-WB
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3757
+THURSDAY, MAY 12, 2005
+UPDATE: 5/12/2005
+113 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3757]
+|
+Griffin GRF-WB |
+Level: |
+Custom Level 2 / 3057 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Lonely Coyote |
+Armory: |
+Lonely Coyote Stables |
+|
+Faction Availability |
+|
+House Marik |
+Inner Sphere |
+|
+Word of Blake |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MARCH 5, 3057 |
+** FOR MI2 USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 275 |
+8T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Double Heat Sinks: |
+12 [24] |
+2T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+3 |
+10 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+24/7 |
+L/R Torso |
+13 |
+20/6 |
+L/R Arm |
+9 |
+16 |
+L/R Leg |
+13 |
+18 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+PPC |
+RA |
+3 |
+7 |
+1 |
+ER Large Laser |
+LA |
+2 |
+5 |
+1 |
+LRM-5 |
+RT |
+1 |
+2 |
+1 |
+Medium Laser |
+RT |
+1 |
+1 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+1 |
+LRM-5 |
+LT |
+1 |
+2 |
+1 |
+Medium Laser |
+LT |
+1 |
+1 |
+1 |
+Ammo (LRM-5) 24 |
+LT |
+1 |
+1 |
+1 |
+Ammo (Streak SRM-2) 50 |
+LT |
+1 |
+1 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+1 |
+Streak SRM-2 |
+RL |
+1 |
+1.5 |
+1 |
+Streak SRM-2 |
+LL |
+1 |
+1.5 |
+|
+Totals |
+|
+22 |
+27 |
+|
+Overview: |
+As the houses became more familiar with the rediscovered technologies, newer designs began to replace more traditional models. As a result, the older 'Mech companies began approving more dramatic upgrades of their designs. The Griffin "WB" is just one attempt of a dying company attempting to compete with the newer/shinier 'Mechs of the era. |
+Capabilities: |
+In an attempt to satisfy their younger customers, who wanted both agility AND firepower, they kept the XL engine of the standard "3050-era" Griffin. Adding to this, they also now include an Endo Steel Chassis to provide even more weight-savings to the design.
+The weapons of the original were tweaked to include not only both the traditional PPC/LRM layout, but also added an ER Large Laser for an added long-range bite. In order to keep the LRMs firing, the traditional 10-shot drum design was replaced by a sleaker pair of 5-tube launchers over each shoulder. This guarentees that even if one launcher is hit by enemy fire, the remaining ammunition will not become an issue.
+For close-in fighting, an area where the Griffin has always had trouble, the company added a pair of Medium Lasers and a pair of hip-mounted Streak-2 Launchers. These weapons are easily exchanged for the PPC at closer ranges, and compliment each other well.
+To protect the pilot from losing his investment, CASE has been included to make sure the machine is repairable in the unlikely event of lucky enemy fire. |
+Configuration / Variants: |
+This is a standard variant, included to compete with more modern designs. |
+Battle History: |
+We are compiling data as you read this. Please be patient, as there are, few of these currently in the field.
+What we can tell you, is that all of the pilots who have purchassed this model have been pleased with the handling and the ease of heat management. Initial surveys are positive. Please see our data-site for customer reviews.
+Thank you. |
+Deployment: |
+This model is currently for sale in the Free World's League. The first production runs are mainly for house military units, although we are gauging our production runs so that private customers and mercenaries will be able to purchase these with little delay on delivery. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+5/12/2005 |
+|
+A nice mix between the Shadow Hawk and the Griffin.
+This is really a stand alone 'Mech able to adapt to all situations and perform well.
+It might be a bit too costly for my own tastes but you cannot have it all.
+A nice job and the fluff is well thought. |
+|

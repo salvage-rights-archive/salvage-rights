@@ -1,0 +1,182 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=34
+WAYBACK CAPTURE: 20071012184522
+FILE: pages/solaris7/s7_design_battle-armor_34.html
+TITLE: Wildfire Smoke Jumper Powered Armor
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #34
+MONDAY, MAY 10, 2004
+UPDATE: 6/18/2004
+625 DOWNLOADS
+Wildfire Smoke Jumper Powered Armor  |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere Medium Humanoid |
+Designer: |
+Doc |
+Armory: |
+Technical Readout: Battle Armor |
+|
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE OCTOBER 23, 3067 |
+** FOR LOKI USE ONLY ** |
+|
+|
+Type/Model: |
+Wildfire Smoke Jumper Powered Armor |
+Tech: |
+Inner Sphere / 3085 |
+Chassis Type: |
+Humanoid, R1A-D |
+Weight Class: |
+Medium Battle Armor (751 - 1,000 kg) |
+Rules: |
+Level 3, Custom design |
+Ground Speed: |
+21.6 km/h |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+E-composite Flame Resistant(IS)* |
+Manufacturer:    Paradise Industries
+Location:    Paradise
+Communications System:    TexComm Rover 12
+Targeting & Tracking System: Hawkeye Epsilon-series
+Overview:
+The Wildfire Smoke Jumper Powered Armor is the descendant of the R-class Smoke Jumper.   PI Engineers had been hard at work creating armor composites which were capable of withstanding the high temperatures and flames of the wildfire.   In early 3080, they succeeded.
+Capabilities:
+The Wildfire-class Smoke Jumper Powered Armor uses the basic R-class SAR Suit as a basis.   The suit uses a R2A-D chassis, wrapped in myomer musculature.   The inner layer of the suit is identical to that of the latest generation P-class Suits, with a fully climate controlled body glove and hydro-reclamation unit, which purifies and stores water in a series of bladders.   Protecting the Wildfire are sheathes of new E-composite Fire Resistant Armor.   Massing as much as standard armor plating on a kilogram per kilogram basis, the E-composite is slightly bulkier.   The helmet features a multi-spectrum searchlight, capable of illuminating in the visible, IR, and UV ranges, and includes red, blue, and green filters.   The helmet also includes a filter, which can purify up to Type III containmented atmospheres for twelve hours.   The HUD includes laser rangefinder, compass, and GPS abilities.   The suit also debuts the new AutoMap, for worlds without GPS capabilities.   As long as a single polar orbit has been made and the information downloaded to the Wildfire, the AutoMap can accurately map the operator's movements within 10 to 100 meters, depending on the accuracy of the data inputed.   The suit retains the 90 meter jump capability, and hardpoints for a parafoil.   The suit also makes use of the rescue handle on the upper back, so that should a smoke jumper become injured and unconscience his comrades will have an easier time of rescuing him.   The suit has enough power and life support for twenty-four hours of continuous operation, and like all Paradise designs uses quick changing ring locks allowing switchouts in less then five minutes.   The suit also has a seperate emergency battery and life support system, which is good for fifteen minutes.   The suit also uses the standard buddy life-line system allowing two suits to share a single power/life support system.   Unlike the R-class, the Wildfire has only a single Modular Equipment Adapter(MEA), on the right arm.   The left arm is fitted with a basic manipulator, which can take advantage of the suits increased strength.   The MEA can accept all manner of tools, such as claws, drills, trenchers, logging saws, powered shovels, line casters, and many more.   A simple chuck attachment allows for the use of non-powered tools, such as regular shovels, axes, and picks.   The attachments just slide over the armored gloved hand, and can be switched out in five to ten minutes.   The suit can carry slightly less equipment then the R-class, only 210 kg scattered across the backpack and pockets on the suit.   Hardpoints for a parafoil allow for safer and more accurate high altitude and orbital drops.
+Battle History:
+Paradise Smoke Jumpers have seen much action, battling wildfires all across their world.   In 3081, the northern regions experienced a hot, dry season.   Ignoring warnings on proper camp fire procedures, a group of tourist-campers created a fire, but failed to build a retaining wall around it.   When they went to bed, they also failed to put it out.   The flames soon spread, engulfing the entire region.   The dry timber went up like a powder keg, and prevailing winds started the massive fire on its westward journey into the thick forests.   Though deadly, the fire was moving away from the Northern Resort.   All that changed though when the wind shifted, and the fire picked up amazing speed, with the Resort only a mere twenty miles away.   Smoke Jumpers from Detachment 7 with their new Wildfire Powered Armor immediately dropped in between the fire and the Resort, and quickly created a fire line along the six kilometer front.
+Variants:
+There are several variants of the Wildfire, some official some not.   The Wildfire-2 lacks the parafoil, but features MEA's on each arm.   The Wildfire-4 lacks MEA's completely, instead featuring basic manipulators on each arm.
+Deployment
+Deployment of the Wildfire is limited, as PI handmakes all of their suits and the E-composite armor is difficult to make.   Never-the-less, a dozen suits operate with Smoke Jumpers on Paradise, while an additional two dozen have found their ways off world to planets with high forest concentrations.
+Type/Model: |
+Wildfire Smoke Jumper Powered Armor |
+Equipment: |
+|
+Slots |
+Mass, kg |
+Chassis Type: |
+Medium Class Humanoid |
+0 |
+175 |
+Motive System: |
+Ground Movement (2 MP) |
+0 |
+40 |
+|
+Jump Jets (3 MP) |
+0 |
+150 |
+|
+Parafoil (Body) |
+1 |
+35 |
+Armor Type: |
+7 Points Flame Resistant(IS)* |
+3 |
+350 |
+Manipulators: |
+|
+|
+|
+Left Arm: |
+Basic Manipulator |
+0 |
+0 |
+Right Arm: |
+Modular Equipment Adapter |
+2 |
+10 |
+|
+Armored Glove |
+0 |
+0 |
+Weapons and Equipment: |
+Loc |
+Shots |
+Slots |
+Mass, kg |
+Mission Equipment (210kg Capy) |
+Body |
+|
+1 |
+0 |
+|
+Searchlight |
+Body |
+|
+1 |
+5 |
+|
+Extended Life Support |
+Body |
+|
+1 |
+25 |
+|
+TOTALS: |
+|
+|
+9 |
+790 |
+|
+Slots & Mass Left: |
+|
+|
+1 |
+210 |
+|
+Calculated Factors: |
+Total Cost: |
+486,000 C-Bills |
+Battle Value: |
+19 (76 for 4) |
+Cost per BV: |
+25,579 |
+Weapon Value: |
+0 (Ratio=.00) |
+BattleForce2: |
+Class: IB,   MP: 3J,   Armor/Structure: 2 / 0 |
+|
+Damage PB/M/L: -/-/-,   Overheat: 0 |
+|
+Point Value: 1,   Specials: car4 |
+CBT:RPG Data: |
+Armor Value (M/B/E/X): 7/7/7/6,   Coverage: Full |
+|
+IR: 0,   ECM: 0,   Camo: 0 |
+|
+Melee AP: 1,   Target Size Modifier: -1 |
+|
+Movement Modifiers: Walking: 0, Running: 0, Sprinting: 0 |
+|
+Jump: 90 m/turn |
+|
+Attribute Modifiers:   STR: +4,   DEX: 0,   RFL: -1 |
+|
+Equipment Rating: E/D/E |
+Created by HeavyMetal Battle Armor
+Created by HeavyMetal Battle Armor
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+User M.T. |
+0 |
+8/8/2004 |
+|
+Likewise, cool CSAR design....good work on the fluff too. |
+Sturm-Krähe |
+0 |
+5/14/2004 |
+|
+Cool concept, dont think ive seen anything like this. |
+|

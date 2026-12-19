@@ -1,0 +1,139 @@
+SOURCE: http://www.solaris7.com:80/TRO/Spaceship/ShipInfo.asp?ID=36
+WAYBACK CAPTURE: 20050913120300
+FILE: pages/solaris7/s7_design_ship_36.html
+TITLE: concatenation Mech carrier 1
+
+SOLARIS7: SPACESHIP TECHNICAL READOUT: ARCHIVE ID #36
+MONDAY, APRIL 26, 2004
+200 DOWNLOADS
+concatenation Mech carrier 1 |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Aerodyne Dropship |
+Tonnage: |
+6,000 Tons |
+Designer: |
+Ajac |
+Armory: |
+New Terran Republic Military forces |
+concatenation Mech carrier HMA (Heavy Metal Aero) File |
+Faction Availability |
+All Factions |
+|
+BATTLEROM IMAGE MARCH 5, 3067 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+AeroTech 2 Vessel Technical Readout
+VALIDATED
+Class/Model/Name: concatenation Mech carrier
+Tech: Inner Sphere / 3067
+Vessel Type: Aerodyne DropShip
+Rules: Level 2, Standard design
+Rules Set: AeroTech2
+Mass: 6,000 tons
+Power Plant: Standard
+Safe Thrust: 4
+Maximum Thrust: 6
+Armor Type: Standard
+Armament:
+8 Heavy Gauss Rifle
+3 Streak SRM 6
+1 Killer Whale-T
+30 Small Pulse Laser
+5 ER Large Laser
+4 Large Pulse Laser
+2 LRM 20+ArtIV
+2 Autocannon/20
+1 ER PPC
+------------------------------------------------------------------------------
+==Overview:==
+The concatenation is the standard company carrying dropshp in use.
+==Capabilities:==
+She is a mech carrying vessel and isnt ment to be in battle. But if she is
+engaded in battle she has the weapons to defend herself as well as 2
+fighters.She can deploy 12 mechs into battle.
+==Deployment==
+over 500 are in use. most are directly assigned to units.
+------------------------------------------------------------------------------
+Class/Model/Name: concatenation Mech carrier
+Mass: 6,000 tons
+Equipment: Mass
+Power Plant, Drive & Control: 1,560.00
+Thrust: Safe Thrust: 4
+Maximum Thrust: 6
+Structural Integrity: 10 300.00
+Total Heat Sinks: 100 Double 22.00
+Fuel & Fuel Pumps: 408.00
+Bridge, Controls, Radar, Computer & Attitude Thrusters: 45.00
+Fire Control Computers: 26.00
+Food & Water: (31 days supply) 7.25
+Armor Type: Standard (670 total armor pts) 45.00
+Standard Scale Armor Pts
+Location: L / R
+Fore: 225
+Left/Right Wings: 167/167
+Aft: 111
+Cargo:
+Bay 1: BattleMechs (12) with 6 doors 1,800.00
+Fighters (2) with 2 doors 300.00
+Cargo (1) with 5 doors 236.25
+Life Boats: 4 (7 tons each) 28.00
+Escape Pods: 4 (7 tons each) 28.00
+Crew and Passengers:
+3 Officers (3 minimum) 30.00
+5 Crew (2 minimum) 35.00
+11 Gunners (11 minimum) 77.00
+28 Bay Personnel .00
+Weapons and Equipment Loc SRV MRV LRV ERV Heat Mass
+------------------------------------------------------------------------------
+4 Heavy Gauss Rifle(48 rounNose 10(100) 8(80) 4(40) -- 8 84.00
+3 Streak SRM 6(45 rounds) Nose 4(36) -- -- -- 12 16.50
+1 Killer Whale-T(10 msls) Nose 4 4 4 4 20 660.00
+5 Small Pulse Laser Nose 2(15) -- -- -- 10 5.00
+2 ER Large Laser L/RW 2(16) 2(16) 2(16) -- 48 20.00
+2 Large Pulse Laser L/RW 2(18) 2(18) -- -- 40 28.00
+2 Heavy Gauss Rifle(24 rounL/RW 5(50) 4(40) 2(20) -- 8 84.00
+1 LRM 20+ArtIV(12 rounds) L/RW 2(16) 2(16) 2(16) -- 12 26.00
+5 Small Pulse Laser L/RW 2(15) -- -- -- 20 10.00
+1 Autocannon/20(10 rounds) L/RW(A) 2(20) -- -- -- 14 32.00
+5 Small Pulse Laser L/RW(A) 2(15) -- -- -- 20 10.00
+1 ER Large Laser Aft 1(8) 1(8) 1(8) -- 12 5.00
+1 ER PPC Aft 1(10) 1(10) 1(10) -- 15 7.00
+5 Small Pulse Laser Aft 2(15) -- -- -- 10 5.00
+1 Lot Spare Parts (1.00%) 60.00
+------------------------------------------------------------------------------
+TOTALS: Heat: 249 6,000.00
+Tons Left: .00
+Calculated Factors:
+Total Cost: 524,613,600 C-Bills
+Battle Value: 8,189
+Cost per BV: 64,063.21
+Weapon Value: 7,911 (Ratio = .97)
+Damage Factors: SRV = 394; MRV = 196; LRV = 59; ERV = 9
+Maintenance: Maintenance Point Value (MPV) = 58,937
+(32,597 Structure, 17,950 Life Support, 8,390 Weapons)
+Support Points (SP) = 41,850 (71% of MPV)
+BattleForce2: MP: 4, Armor/Structure: 11 / 11
+Damage PB/M/L: 43/30/18, Overheat: 0
+Class: DM; Point Value: 82
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Knightmare |
+0 |
+4/26/2004 |
+|
+The Armor is a little weak for 'Mech Transport/Assault Vessel, which would limit its survivability in comabt. It's something easily fixed if you either upgrade the armor, or drop some weapons to free up tonnage. Either way, this is a great assault version of what a Union should be, but isn't. Nice job!
+cheers mate
+(You might want to change the pic to reflect an Aerodyne instead of a Spheroid ship class.) |
+|

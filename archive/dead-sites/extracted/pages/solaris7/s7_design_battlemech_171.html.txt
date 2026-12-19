@@ -1,0 +1,190 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=171
+WAYBACK CAPTURE: 20050903214107
+FILE: pages/solaris7/s7_design_battlemech_171.html
+TITLE: Griffin GRF-2B
+
+Griffin - GRF-2B : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #171
+FRIDAY, NOVEMBER 14, 2003
+UPDATE: 10/22/2004
+144 DOWNLOADS
+Griffin GRF-2B |
+Level: |
+Custom Level 1 / 3025 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+55 Tons |
+Designer: |
+Warhawk |
+Armory: |
+All about Griffins |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Kurita |
+Inner Sphere |
+|
+House Liao |
+Inner Sphere |
+|
+House Marik |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE MARCH 5, 3017 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 275 |
+15.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+5 MP |
+Standard Heat Sinks: |
+14  |
+4T |
+|
+11 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+5.5 |
+9.5 |
+Head |
+3 |
+9 |
+Center Torso |
+18 |
+20/7 |
+L/R Torso |
+13 |
+18/5 |
+L/R Arm |
+9 |
+15 |
+L/R Leg |
+13 |
+20 |
+|
+Standard |
+Battle Value: |
+1063 |
+|
+C-Bill Cost: |
+4,854,806 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Heat Sink |
+RA |
+1 |
+1 |
+1 |
+PPC |
+RA |
+3 |
+7 |
+2 |
+Jump Jets |
+RT |
+2 |
+1 |
+2 |
+LRM-5 |
+RT |
+2 |
+4 |
+1 |
+Ammo (LRM-5) 24 |
+RT |
+1 |
+1 |
+1 |
+Heat Sink |
+RL |
+1 |
+1 |
+1 |
+Heat Sink |
+LL |
+1 |
+1 |
+1 |
+Jump Jets |
+CT |
+1 |
+0.5 |
+2 |
+Jump Jets |
+LT |
+2 |
+1 |
+|
+Totals |
+|
+14 |
+14.5 |
+|
+Overview: |
+Another variant of the venerable Griffin used by all of the Great Houses, the -2B version represents a shift in the design philosphy of the Griffin. Meant to complement the more close range oriented -2A variant, the -2B carries enough firepower to make it deadly at most ranges. |
+Capabilities: |
+Using the original chassis and powerplant of the original GRF-1N, the -2B has a familiar signature. The main upgrading of the design is in its heat dissipation system. The increase in the heat dissipation system allows the Griffin to move at a higher rate and to fire its weaponry more often without too many more restraints than the original configuration. The armor has also been redistributed to better protect the arms and the legs.
+The weaponry used by the -2B is not like that used by the -2A variant. The main weapon is the original rifle-mounted PPC. The biggest change is that the larger LRM 10 has been broken into a pair of smaller LRM 5 launchers with a single ton of ammo supporting both of them. Taking the role of the original Griffin as an overwatch design, the GRF-2B still provides the same volume of fire, but is able to keep up its barrage for a longer time period. |
+Configuration / Variants: |
+One configuration mainly used by House Steiner as a supplement to the many -2A variants used by them carries a LL in place of the PPC. A single ML provides additional firepower at close range and an additional ton of ammo for the LRM 5s prolongs the missile barrages launched by the Griffin. |
+Battle History: |
+One a raid into Liao territory by a pair of Davion companies. One of the companies was composed of -2A variants and the other was composed of the -2B variants. While the -2Bs provided long range missile fire and concentrated blasts from their PPCs, the other company closed into the killing ground where their weaponry was most effective. In the end the combined long and short range firepower of the refitted Griffins allowed the Davion forces to decimate the Liao garrison. |
+Deployment: |
+All of the Great Houses and several faction within the Periphery make use of the -2B Griffin. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+11/15/2003 |
+|
+I would say the firepower remains the same but I am unsure about the probability to hit with the same amount of missiles (I'll have to check this).
+Otherwise the increase in the number of Heat Sinks is nicely done and I am pretty impressed by this version of the Griffin.
+I am waiting to see what will come out of your armory next. |
+Darkone2 |
+0 |
+11/14/2003 |
+|
+A good level one mech. Also a classic way to add endurance with the same amount of Fire Power. I did the same thing with my Lionsgate Design Jayhawker JH-2. Keep up the good work. |
+|

@@ -1,0 +1,93 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=16369
+WAYBACK CAPTURE: 20111221054714
+FILE: pages/solaris7/s7_design_battlemech_16369.html
+TITLE: Ostscout OTT-PR Mk. II
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #16369
+THURSDAY, NOVEMBER 24, 2011
+71 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=16369 ]
+Ostscout OTT-PR Mk. II
+Level: Custom Level 3 / 3075
+Era [Rules]: All Eras (non-canon) [Era Specific]
+Technology: Mixed  Biped
+Tonnage: 35 Tons
+Designer: JadeWolf
+Armory: Developement Archive
+Ostscout OTT-PR Mk. II
+Rules Level: | Era Specific |
+Technology Base: | Mixed |
+Chassis Config: | Biped |
+Production Year: | 0 |
+Extinct By: | Unknown |
+Chassis: | Unknown Endo-Steel |
+Power Plant: | Unknown 280 Fusion XL Engine |
+Cruising Speed: | 86,4 km/h |
+Maximum Speed: | 129,6 km/h |
+Jump Jets: | Unknown |
+Jump Capacity: | 300 meters |
+Armor: | Unknown Ferro-Fibrous |
+Armament: |
+1 (CL) ER Medium Laser |
+1 Improved C3 Computer |
+1 TAG |
+1 Beagle Active Probe |
+Manufacturer: | Unknown |
+Primary Factory: | Unknown |
+Communications System: | Unknown |
+Targeting and Tracking System: | Unknown |
+Overview
+Even if the Ostscout, which was made by Breetai, is maybe too specialized, I was really impressed. So I decided to try, what is possible to advance it. I had to use every single part of clan-tech which was availible (the price is still higher, but that should not the point in this moment).
+The result is a mech, which is even a bit faster on ground, which has some additional electronics and one weapon for self defense. It is not build for any fight, but in case of emergency it can deliever a certain bite before leaving the area.
+Technology Base: | Mixed | 35,00 tons |
+Chassis Config: | Biped | Cost: | 9.719.910 C-Bills |
+BV2: | 857 | Tech Rating/Era Availability: | X/X-X-X |
+|
+Equipment | | | Mass |
+Internal Structure: | Endo-Steel | 2,00 |
+Internal Locations: 3 LA, 4 RA |
+Engine: | 280 | XL Engine | 8,00 |
+Walking MP: | 8 |
+Running MP: | 12 |
+Jumping MP: | 10 Improved |
+Jump Jet Locations: 4 LT, 4 RT, 1 LL, 1 RL | 10,00 |
+Heat Sinks: | 10 (20) - Double Heat Sink (10 in engine) | 0,00 |
+Gyro: | XL | 1,50 |
+Cockpit: | Small | 2,00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: | 105 points - Ferro-Fibrous | 5,50 |
+Armor Locations: 4 LA, 3 RA |
+|
+| Internal | Armor |
+| Structure | Factor |
+Head: | 3 | 9 |
+Center Torso: | 11 | 14 |
+Center Torso (rear): | | 4 |
+R/L Torso: | 8 | 13 |
+R/L Torso (rear): | | 3 |
+R/L Arm: | 6 | 10 |
+R/L Leg: | 8 | 13 |
+Weapons and Ammo | Location | Heat | Criticals | Tonnage |
+Beagle Active Probe | RT | 0 | 2 | 1,50 |
+Improved C3 Computer | LT | 0 | 2 | 2,50 |
+TAG | HD | 0 | 1 | 1,00 |
+(CL) ER Medium Laser | HD | 5 | 1 | 1,00 |
+BattleForce Statistics |
+MV | S (+0) | M (+2) | L (+4) | E (+6) | Wt. | OV | Armor: 4 | Points: 9 |
+8/10j | 1 | 1 | 0 | 0 | 1 | 0 | Structure: 2 | |
+Special Abilities: C3I, TAG, PRB, RCN, ENE, MHQ2, SRCH, ES, SOA |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+12/6/2011
+Ice Hellion
+Why go for a Clan ER Medium Laser?
+A variation over the always popular Scout 'Mech concept.
+11/24/2011
+LordGrayson
+Ah very nice rebuild , Still not getting the +10 jump over the +8 but :) thats me.
+11/26/2011
+jadedtoxicpixie
+Y'see, this is a fine example of Clantech and its application. You can bump the speed, give it a real gun, keep it as sturdy AND add a BAP!
+Twenty years on, and I still find its very existence drives my blood pressure up unreasonably :)
+(Good reworking, btw!)
+@Lord Grayson - it's an extra to hit modifier just make it even more difficult to hit :)

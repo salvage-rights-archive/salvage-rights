@@ -1,0 +1,275 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8177
+WAYBACK CAPTURE: 20071014043649
+FILE: pages/solaris7/s7_design_battlemech_8177.html
+TITLE: Malefic XK-6
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8177
+WEDNESDAY, MARCH 28, 2007
+UPDATE: 3/28/2007
+169 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8177]
+|
+Malefic XK-6 |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Clan Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+StarColonel |
+Armory: |
+StarCorp Advanced Battlemech Division |
+|
+Faction Availability |
+|
+Clan Snow Raven |
+Clan |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER 23, 3050 |
+** FOR LOKI USE ONLY ** |
+|
+|
+Type/Model: Malefic XK-6
+Tech: Clan / 3067
+Config: Biped BattleMech
+Rules: Level 2, Custom design
+Mass: 100 tons
+Chassis: Standard
+Power Plant: 300 Fusion
+Walking Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Jump Jets: None
+Jump Capacity: 0 meters
+Armor Type: Ferro-Fibrous
+Armament:
+4 Large Pulse Lasers
+2 Medium Pulse Lasers
+Manufacturer: Malefic Production Facility
+Location: Brim
+Communications System: (Unknown)
+Targeting & Tracking System: (Unknown)
+--------------------------------------------------------
+Type/Model: Malefic XK-6
+Mass: 100 tons
+Equipment: Crits Mass
+Int. Struct.: 152 pts Standard 0 10.00
+Engine: 300 Fusion 6 19.00
+Walking MP: 3
+Running MP: 5
+Jumping MP: 0
+Heat Sinks: 25 Double [50] 26 15.00
+(Heat Sink Loc: 3 LA, 3 RA, 3 LT, 1 RT, 1 CT, 1 LL, 1 RL)
+Gyro: 4 3.00
+Cockpit, Life Supt.: 5 3.00
+Actuators: L: Sh+UA+LA R: Sh+UA+LA 14 .00
+Armor Factor: 307 pts Ferro-Fibrous 7 16.00
+(Armor Crit Loc: 1 HD, 1 LA, 1 RA, 3 LT, 1 RT)
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 MP |
+Jump: |
+0 MP |
+C Double Heat Sinks: |
+25 [50] |
+15T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+C Ferro-Fibrous |
+Tons |
+10 |
+16 |
+Head |
+3 |
+9 |
+Center Torso |
+31 |
+47/15 |
+L/R Torso |
+21 |
+32/10 |
+L/R Arm |
+17 |
+34 |
+L/R Leg |
+21 |
+42 |
+|
+|
+Overview:  Created by the Raven Claw Advanced Battlemech Division on Brim.
+Project:  Malefic  XK-6
+During Development of the Behemoth, Plans were found in the Star League Memory Core took by Alexsandr Kerensky of a battlemech project that datimg back to 2760. The project was called Malefic and by all indications the behemoth was created bassed off of the Malefic Construction Manual that was found in the Star League memory core. Seeing the potentel in the over all design, Raven Claw Battlemech Division reopened the project under the Malefic XK-6. Seeing as how Clan Snow Ravin's Battlemech Divisions are the smallest out of all the clans, the design project was quickly rushed into production with the help of newer clan technology. With limited production capablity's Clan Snow Raven Proceeded to build the Malefic Production Facility on Brim were they were hoping to boost the battlemech production prosses. When the first Malefic came off the production line, it was quickly rushed into service with only minor field testing. This was a risk do to the fact that if a major design flaw occured on the battle field many units could be lost. Clan Snow Raven, seeing as how there battlemech force was at a all time low procceded with construction. the first few units were intragated into the 1st Raven Regulars(Gallaxy)'s - Trinary Assault-Stars: Alpha assault, Beta Assault and Gamma Assault under Star Colonel User C.N.. By all indications the Malefic's combat capabilities exceed all current clan assault mechs, even the Daishi omni mech. For the past three years the malefic has sat dormet, waiting in the shadows to unleash its terror upon any who dare.
+On 27Feb3052 the malefic XK-6 was unleashed upon the Known worlds, starting with its Birth place, Brim... Under Command of Star Colonel User C.N. a Malefic Assault group was sent to sucure and hold the Malefic Production Facility, Under General Order 137.....
+Chonnie seeing the true power of the Malefic used it to wage her privite war with Clan Snow Raven, making the first assault on the 1st Raven Regulars garrison unit gaurding the Malefic Production Facility....
+Com-link: *Star Commander* to all points....I am detecting one star from Trinary Battle... its Gamma Striker.... comprised of a timberwolf prime, two Hankyu A's, a Viper A and a Stormcrow D.... I'll take the lead, the Timberwolf is mine all points declare your targets....
+*Point Commander* I've got the Stormcrow
+*Point 2* Hankyu is mine designating it as prime....
+*Point 3*Hankyu alpha got him....
+*Point 4* guess i get the Viper.... shouldn't be that tough....
+Open Com-link: *Gamma Strikers this is Malefic lead.... you are ordered to stand down or be destroyed under General Order 137.... comply.....*
+Open Com-link: *Malefic lead under who's order....*
+*Secure link*    All units, attack, attack, attack...
+the Star Commander cycled his cross hairs over the timberwolfs center torso, but the timberwolf was already making a hard break left... Scoring one hit to the center torso and two to the right arm of the timbetwolf rocked under the impact... in response the timberwolf snap shotted two LRM-20 missile racks and its right arm ERLL.... the Star Commander just laughed as the first bits of armor melted away from his right leg as the ERLL hit home and a dosen missles specled his paint job... Again he droped the cross hairs over the center torso of the timberwolf, but this time he had a good lock from the advanced targeting computer, so he activated alpha strike and dropped the hammer....all six lasers hit home rocking the timberwolf.... *on board the timberwolf*
+Armor Breach:  Critical Center Torso
+Fusion Power Plant: Critical Recommend emergancy shut-down
+Gyro: Critical   Sability 65%
+As the mechwarrior fought to keep the timberwolf Upright it lanched its own alpha strike that Overloaded the gyro bringing it to the ground.... again the timberwolds shots went wide peppering the Malefic with just a few random missile impacts....
+Walking the 100ton giant up to the fallen timberwolf the Star Commander targeted the cockpit with two LPL's and fired.... burning a hole through the head killing the pilot enstently....Servaing the battle field stood all four of his star mates with smoking reckage under there feet....
+*Open Com-link:* All unit's procced to the target.....if were lucky they didn't get a chance to warn the rest of Trinary Battle....
+Standard |
+Battle Value: |
+2,669 |
+|
+C-Bill Cost: |
+10,080,000 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+C Large Pulse Laser |
+LA |
+2 |
+6 |
+1 |
+C Large Pulse Laser |
+LT |
+2 |
+6 |
+1 |
+C Large Pulse Laser |
+RA |
+2 |
+6 |
+1 |
+C Large Pulse Laser |
+RT |
+2 |
+6 |
+1 |
+C Medium Pulse Laser |
+LT |
+1 |
+2 |
+1 |
+C Medium Pulse Laser |
+RT |
+1 |
+2 |
+1 |
+C Targeting Computer |
+RT |
+6 |
+6 |
+1 |
+C Double Heat Sink |
+LA |
+2 |
+1 |
+5 |
+C Double Heat Sink |
+LT |
+10 |
+5 |
+1 |
+C Double Heat Sink |
+RT |
+2 |
+1 |
+2 |
+C Double Heat Sink |
+RA |
+4 |
+2 |
+1 |
+C Double Heat Sink |
+LL |
+2 |
+1 |
+1 |
+C Double Heat Sink |
+RL |
+2 |
+1 |
+1 |
+C Double Heat Sink |
+CT |
+2 |
+1 |
+|
+Totals |
+|
+40 |
+34 |
+Calculated Factors:
+Total Cost: 10,080,000 C-Bills
+Battle Value: 2,669
+Cost per BV: 3,776.7
+Weapon Value: 7,859 / 7,859 (Ratio = 2.94 / 2.94)
+Damage Factors: SRDmg = 54; MRDmg = 48; LRDmg = 29
+BattleForce2: MP: 3, Armor/Structure: 8/8
+Damage PB/M/L: 9/7/5, Overheat: 0
+Class: MA; Point Value: 27
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Fahrertuer |
+0 |
+7/28/2007 |
+|
+*cringes in fear*
+TAKE IT AWAY!!! ;)
+This thing is only funif you are on it's side - but then you are truly happy. |
+Ice Hellion |
+0 |
+4/4/2007 |
+|
+It reminds me of a mix between the Stone Rhino and the Bane.
+A 'Mech with a heavy and precise firepower (and one that it can use). Good protection and a normal speed.
+Nice job. |
+MajorTom |
+0 |
+3/29/2007 |
+|
+Targeting Comps+Pulse Lasers do get the -1 but do not get to make "called shots" using the TC (+3). And yes, you can quite easily expect to be called a Munchkin when you whip this thing out =P. |
+Kit |
+0 |
+3/29/2007 |
+|
+I thought that recent rule updates to the game stated that pulse lasers did not get the TC bonus. If I am right about that (I do not have any books here with me, I usually borrow a friend's) than there is very little reason to have any TC on this design, which would free up quite a bit weight for you. |
+Prince of Darkness |
+0 |
+3/28/2007 |
+5/2/2007 |
+Powerful and legal, but do not be surprised that by taking advantage of the -2 the Pulse Lasers give and the clan TC that many of the others will call you a munchkin :(. Use a Speel Checker next time, too.
+Just warning you.
+Otherwise, good job.
+-PoD |
+|

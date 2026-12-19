@@ -1,0 +1,166 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8128
+WAYBACK CAPTURE: 20071014043625
+FILE: pages/solaris7/s7_design_battlemech_8128.html
+TITLE: SnowLord SL-1PTP
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #8128
+MONDAY, MARCH 26, 2007
+UPDATE: 3/27/2007
+124 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=8128]
+|
+SnowLord SL-1PTP |
+Level: |
+Custom Level 3 / 3060 |
+Technology: |
+Mixed Biped |
+Tonnage: |
+20 Tons |
+Designer: |
+StarColonel |
+Armory: |
+StarCorp Advanced Battlemech Division |
+|
+Faction Availability |
+|
+Star League |
+Star League |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE OCTOBER 21, 3057 |
+** FOR ISF USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Compact (Small) |
+2T |
+Engine: |
+XXL 300 |
+6.5T |
+Gyro: |
+Extra-Light |
+1.5T |
+Walk: |
+15 MP |
+Run: |
+23 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+10 [20] |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Composite |
+Heavy Ferro-Fibrous |
+Tons |
+1 |
+3.5 |
+Head |
+3 |
+9 |
+Center Torso |
+6 |
+9/3 |
+L/R Torso |
+5 |
+8/2 |
+L/R Arm |
+3 |
+6 |
+L/R Leg |
+4 |
+8 |
+|
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+1 |
+tag |
+Lt |
+1 |
+.5 |
+1 |
+C Heavy Large Laser |
+RT |
+3 |
+4 |
+1 |
+Null-Signature System |
+FRSide |
+7 |
+0 |
+1 |
+C Active Probe |
+Front |
+1 |
+1 |
+1 |
+C ER Micro Laser |
+LT |
+1 |
+0.5 |
+|
+Totals |
+|
+13 |
+5.5 |
+Overview: |
+built in conjuction with the havick and the eclipse, this mech rounds off the unit with pure speed. again blending clan and inner sphere technology to create a master piece. |
+Capabilities: |
+relying on its speed to stay alive, the snowlord seems to be on of the fastest mechs in production. using its speed allows it to infulltrate enemy holding and leave befor most can even understand what just happened. |
+Configuration / Variants: |
+none |
+Battle History: |
+none |
+Deployment: |
+currently deployed with the 207th nightstockers on Son Hoa. |
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Prince of Darkness |
+1 |
+4/27/2007 |
+|
+No. This is bad. The XXL is the first problem- you should be focusing on level 1 and not 3. First thing is simple- the Null Sig system cannot be made. All houses have lost the ability. The next problem is- You do NOT have anywhere near the required heat sinks. Just STANDING with the XXL generates 2 points of heat, and at most, running (which generates 6), firing the HLL, and activiating the Null Sig, you generate about 50+ points of heat. You only dissapate 20.
+This is a very bad design. Not thought out at all. Remove it and learn level 1. |
+Ice Hellion |
+0 |
+3/27/2007 |
+|
+Nice speed but at a heavy cost.
+Rather then having heavy firepower, I would use it with ECM and TAG.
+Also, I do not think that the Null Signature System has enough room for it (and what is a FRSide?). |
+Toodles |
+0 |
+3/26/2007 |
+|
+wow i like this one. ts fast and happens to be well armed.
+it might be on the expensive side though.
+mice job. |
+Show Time |
+0 |
+3/26/2007 |
+|
+inventive. Thats a crazy fast mech! A little more fluff would go a long way. For the history you could put field testing or what not. You have the star legue as your factions, but I don't believe that there were your clan weapons at that time.
+nice little speedy gonzales
+|
+|

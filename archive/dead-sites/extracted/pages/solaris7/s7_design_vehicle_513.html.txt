@@ -1,0 +1,243 @@
+SOURCE: http://solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=513
+WAYBACK CAPTURE: 20050214173420
+FILE: pages/solaris7/s7_design_vehicle_513.html
+TITLE: Burke IIC
+
+SOLARIS7: VEHICLE TECHNICAL READOUT: ARCHIVE ID #513
+THURSDAY, JANUARY 20, 2005
+UPDATE: 2/7/2005
+41 DOWNLOADS
+Burke IIC |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Clan Tracked |
+Tonnage: |
+75 Tons |
+Designer: |
+BobCat |
+Armory: |
+Clan Land Shrike |
+|
+Faction Availability |
+|
+Clan Hell's Horse |
+Clan |
+|
+BATTLEROM IMAGE NOVEMBER 24, 3064 |
+** FOR LOKI USE ONLY ** |
+|
+|
+|
+|
+Burke IIC
+VEHICLE CONSTRUCTION REPORT
+Vehicle: |
+Burke IIC |
+Tech Base: |
+Clan - Level 2 |
+Chassis Design: |
+Tracked |
+Vehicle Mass: |
+75 tons |
+|
+Engine: |
+225 Clan Model XT4 Fusion |
+Vehicle Movement: |
+Cruise Speed: |
+32.4 km/h |
+Flank Speed: |
+54 km/h |
+Armour Type: |
+9R Ferro Fibrous |
+Armament:
+2x Lord's Lightning ER PPC
+1x Type X Short BowLRM 10
+Manufacturer:    Eden Facility Gamma
+Location:    Eden
+Communications System:    2SH C3
+Targeting & Tracking System: Able-Seven Sensor Suite + Targetting Computer
+OVERVIEW:
+The recent bouts in Inter-Clan fighting were unique due to their scale
+and the number of Clans involved. Diputes over territories vacated by
+the Ghost Bears, Smoke Jaguars and Nova Cats continue to this day.
+Although the main battles have subsided, there are still numerous
+Trials being fought over these holdings, and Clans that sought to
+expand their land are being forced to defend it by all comers.
+User H.F. of Clan Land Shrike quickly recognized the
+need for units to bolster their defenses in the hostile atmosphere. Even
+before the last Ghost Bear had left Clan Space, Khan Fitzgerald
+authorized the opening of two Brian Caches on Eden, and ordered an
+immediate refit of whatever was found inside. The first contained a
+number of Guillotines, which were quickly converted to the IIC model
+common among the Star Adders. The second was more of a surprise,
+as it had numerous Burke Heavy Tanks and spare parts. The Scientist
+Caste went to work and quickly brought the Burkes up to par with
+modern Clan warfare.
+CAPABILITITES:
+The great strength of the Burke has always been its firepower.
+However, that was also its only strength. The first thing that the Land
+Shrike technicians did was to upgrade its engine to a 225 model,
+giving it enough speed to outrun elementals. The armor protection was
+upgraded to Clan model ferro fibrous and increased by two and a half
+tons. The Burke can now take 50% more damage.
+These changes required a small sacrifice to the tank's firepower. One
+of the PPC's needed to be removed. This was deemed acceptable, as
+the two Clan model PPC's matched the old design's firepower and
+surpassed its range. To further compensate for the lost particle
+cannon, a targetting computer was mounted, granting the Burke IIC
+uncanning accuracy. The old LRM-10 was swapped for a new Clan
+model, freeing up more tonnage for the other changes.
+DEPLOYMENT:
+The newly refitted tanks and mechs were not ready in time to
+participate the first round of fighting. They were given to the 39th
+Garrison Cluster when they were deployed to secure the Shrikes'
+newly acquired territory on Dagda. The Jade Falcons, who had lost
+the territory without a shot being fired, attempted to retake the holding,
+but were repulsed by two stars of entrenched Burke IIC's. After losing
+five mechs, the Falcons withdrew from the battle. Unfortunately for the
+Falcons, the Burkes were moved to nearly every attempt at retaking
+their enclave. After losing a more than a Trinary of mechs, the Falcons
+were forced to abandon their efforts to retake Dagda, if only for the
+moment. They attempted to get their revenge in the Grand Council
+chamber, claiming that the Burke IIC flies in the face of Clan uniform
+naming standards. The Land Shrikes argued that the design is a Star
+League refit and is therefore grandfathered in. The Council sided with
+the Shrikes, chiding the Falcons for whining like Ice Hellions. Since
+then, the Burke IIC's have been instrumental in keeping that portion of
+Dagda in Land Shrike hands, and have even allowed them to expand
+their territories at the expense of the Goliath Scorpions.
+The Hell's horses have expressed interest in the design, and several
+of their Burkes are currently being refitted by the Land Shrikes. The
+Land Shrikes have also begun work on a new factory devoted to
+producing the new Burkes, and it is expected to become a mainstay of
+their garrison clusters.
+Type/Model: |
+Burke IIC |
+Mass: |
+75 tons |
+Vehicle Details: |
+|
+Crits |
+Mass |
+Internal Structure: |
+40 |
+0 |
+7.5 |
+Engine: |
+225 Fusion |
+0 |
+10.00 |
+Engine Shielding: |
+|
+0 |
+5 |
+Cruise: |
+3 MP |
+|
+|
+Flank: |
+5 MP |
+|
+|
+Heat Sinks: |
+30 |
+0 |
+20 |
+Cockpit and Controls: |
+|
+0 |
+4 |
+Vehicle Crew: |
+5 |
+0 |
+0 |
+Turret Equipment: |
+|
+0 |
+1.5 |
+|
+|
+|
+|
+Armor: |
+163 points Ferro Fibrous |
+1 |
+8.5 |
+|
+|
+I.S |
+Armor |
+|
+Front: |
+8 |
+40 |
+|
+Left / Right: |
+8 / 8 |
+30 / 30 |
+|
+Rear: |
+8 |
+23 |
+|
+Turret |
+8 |
+40 |
+Weapons and Equipment: |
+Loc |
+Heat |
+Shots |
+Slots |
+Mass |
+2 ER PPC |
+Turret |
+30 |
+N/A |
+2 |
+12 |
+1 LRM 10 |
+Front |
+0 |
+12 |
+2 |
+3.5 |
+Targetting Computer |
+Body |
+0 |
+N/A |
+1 |
+3 |
+|
+|
+|
+|
+|
+|
+Crits and Tons Left: |
+|
+|
+|
+14 |
+0 |
+Vehicle Cost: |
+3,880,625 C-Bills
+Battle Value: |
+1287 |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Modok |
+0 |
+1/21/2005 |
+|
+Fair clan design, A lot of the vehicles mas is used on heat sinks where I would have used more AC's, and or missle. the dont require heat sinks.
+the Hells horses canon vehicle the Enyo mounts more missle weapons, and is more bases for anti infantry work.
+|
+|

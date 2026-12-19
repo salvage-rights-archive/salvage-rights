@@ -1,0 +1,101 @@
+SOURCE: http://www.solaris7.com/TRO/BattleArmor/BattleArmorInfo.asp?ID=198
+WAYBACK CAPTURE: 20061217121352
+FILE: pages/solaris7/s7_design_battle-armor_198.html
+TITLE: Roughneck power armour MI
+
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #198
+THURSDAY, SEPTEMBER 01, 2005
+829 DOWNLOADS
+Roughneck power armour MI |
+Level: |
+Custom Level 2 / 3058 |
+Technology: |
+Inner Sphere PA(L) Humanoid |
+Designer: |
+User S.D. |
+Armory: |
+Quantum-Tech Industries |
+|
+Faction Availability |
+|
+Clan Wolverine |
+Clan |
+|
+Star League |
+Star League |
+|
+BATTLEROM IMAGE APRIL 7, 2890 |
+** FOR MI2 USE ONLY ** |
+|
+|
+Classic BattleTech Battle Armor Technical Readout
+VALIDATED
+Type/Model: Roughneck power armour
+Tech/Era: Inner Sphere / 2895
+Chassis Type: Humanoid
+Weight Class: PA(L)/Exoskeleton (0 - 400 kg)
+Rules: Level 2, Custom design
+Ground Speed: 32.4 km/h
+Jump Capacity: 90 meters
+Armor Type: Standard
+R&D Start Date: 2875
+Prototype Design and Production: 2880
+Standard Production: 2890
+==Overview:==
+Quantum Tech Industries developed Roughneck power armour for
+use by police and militia units.
+==Capabilities:==
+Built to engage lightly armoured infantry, Roughneck power
+armour is armed with anti-infantry weapons, and are all but
+ineffective against BattleMechs and vehicles. The armor is however
+capable of operating in a vacuum or inhospitable atmospheres. The
+backpack is equipped with a pair of jump jets on extendable arms,
+allowing the operator to jump considerably distances, or drop to
+the ground from a low-flying DropShip.
+The Roughneck is equipped with improved sensors, extended
+life support and a searchlight.
+==Deployment==
+Still the backbone of the OCDF Militia, Roughneck power
+armour is also still used by riot police and the Hostage Rescue
+Teams.
+------------------------------------------------------------------
+Type/Model: Roughneck power armour
+Equipment: Slots Mass
+Chassis Type: PA(L) Class Humanoid 0 80
+Motive System: Ground Movement (3 MP) 0 50
+Jump Jets (3 MP) 0 75
+Armor Type: 2 Points Standard 0 100
+Manipulators:
+Left Arm: Armored Glove 0 0
+Right Arm: Armored Glove 0 0
+Weapons and Equipment Loc Shots Slots Mass
+------------------------------------------------------------------
+(Anti-Personnel Weapon Space) Lf Hand 0 0
+(Anti-Personnel Weapon Space) Rt Hand 0 0
+Improved Sensors Body 1 65
+Extended Life Support Body 1 25
+Searchlight RA 1 5
+------------------------------------------------------------------
+TOTALS: 3 400
+Slots & Mass Left: 3 0
+Calculated Factors:
+Total Cost: 470,500 C-Bills, Including Trooper
+Training Costs of 150,000 C-bills
+Battle Value: 7 (28 for 4) Weapon Value: 2 (Ratio=.29)
+Cost per BV: 45,785.71 (w/o Trooper Training costs)
+Damage Factors: SRDmg = 0 MRDmg = 0 LRDmg = 0
+BattleForce2: Class: IB MP: 3J Armor/Structure: 1 / 0
+Damage PB/M/L: -/-/- Overheat: 0
+Point Value: 0 Specials: mec, srs, car4
+CBT:RPG Data: Armor Value (M/B/E/X): 4/5/6/5 Coverage: Full
+IR: 0, ECM: 0, Camo: 0
+Melee AP: 0, Target Size Modifier: 0
+Movement Modifiers:
+Walking: +4, Running: +8, Sprinting: +12
+Jump: 90 m/turn
+Attribute Modifiers: STR: 0, DEX: 0, RFL: 0
+Equipment Rating: E/E/E
+Created by HeavyMetal Battle Armor
+|
+|
+|

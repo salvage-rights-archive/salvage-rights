@@ -1,0 +1,226 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=1471
+WAYBACK CAPTURE: 20050904001337
+FILE: pages/solaris7/s7_design_battlemech_1471.html
+TITLE: Arquebuseur ARQ-5D
+
+Arquebuseur - ARQ-5D : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #1471
+SUNDAY, NOVEMBER 23, 2003
+UPDATE: 12/11/2004
+134 DOWNLOADS
+Arquebuseur ARQ-5D |
+Level: |
+Custom Level 2 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+60 Tons |
+Designer: |
+OdMagnus |
+Armory: |
+Celsius Engineering |
+DBM (The Drawing Board) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+BATTLEROM IMAGE JUNE 13, 3067 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Light 300 |
+14.5T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+15 [30] |
+5T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Endo-Steel |
+Standard |
+Tons |
+3 |
+12.5 |
+Head |
+3 |
+9 |
+Center Torso |
+20 |
+29/10 |
+L/R Torso |
+14 |
+21/7 |
+L/R Arm |
+10 |
+20 |
+L/R Leg |
+14 |
+28 |
+|
+Standard |
+Battle Value: |
+1619 |
+|
+C-Bill Cost: |
+9,696,960 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER PPC |
+RA |
+3 |
+7 |
+1 |
+ER PPC |
+LT |
+3 |
+7 |
+1 |
+Targeting Computer |
+RT |
+4 |
+4 |
+1 |
+TAG |
+LA |
+1 |
+1 |
+1 |
+Double Heat Sink |
+RT |
+3 |
+1 |
+2 |
+Double Heat Sink |
+LT |
+6 |
+2 |
+|
+Totals |
+|
+34 |
+19 |
+ARQ-5K |
+Battle Value: |
+1815 |
+|
+C-Bill Cost: |
+9,796,800 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+ER Large Laser |
+CT |
+2 |
+5 |
+1 |
+Rotary AC/5 |
+RA |
+6 |
+10 |
+4 |
+Ammo (Rotary AC/5) 20 |
+RT |
+4 |
+4 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Targeting Computer |
+LT |
+4 |
+4 |
+1 |
+Medium Laser |
+LA |
+1 |
+1 |
+1 |
+TAG |
+H |
+1 |
+1 |
+|
+Totals |
+|
+19 |
+25.5 |
+|
+Overview: |
+Overweight: The K variant only has 10DHS, and uses 11t FF-armor, thus the overweight.
+When Robinson Standard BattleWorks received a fraction of the Light engines shipped from Outreach to the Suns, they immediately began several new BattleMech projects to utilize the new engines.
+Along with a light sniper and a force recon 'Mech, a heavy cavalry design was conceived by the Robinson engineering team.
+The new design had a similar frame to the Argus 4D, which Robinson was currently producing. However, the the different mission specs totally changed the loadout - now consisting of two ER PPCs residing in the right arm and left torso. A Targeting Computer (similar to the one in the Warhammer 9D) gives the pilot a distinctive edge wih these two weapons.
+The new, fully actuated left arm has an easily modifiable hardpoint able to fit a flamer, a medium laser, or targeting aquisitioning gear.
+Lastly, 12.5 tons of armor is fitted to the chassis.
+|
+Capabilities: |
+Featuring two very capable direct-fire long-range weapons (and the heatsinks to fire them regularly) linked to an advanced targeting computer, this 'Mech will be able to apply concentrated firepower where needed.
+Also, when operating in units with artillery support, an Arquebuseur mounting target aquisitioning gear will be able to call down deadly accurate artillery fire.
+The weakness of this design, however, is its speed. While barely qualifying in to the "Heavy Cav" category, and certainly pushing the limits of the Dragoon engine in such a heavy design, it is hardly a fast design compared to other cavalry 'Mechs. Thus, its reaction time to crisis situations on a vast battlefield will be long, perhaps too long. |
+Configuration / Variants: |
+ARQ-5E:
+The ARQ-5E simply replaces the right-arm ER PPC with an ER LL, and adds a quad Streak-SRM rack to the left torso, with one ton of ammo in cellular storage.
+By losing one heatsink and most of the arm actuators, this factory variant was able to use 11 tons of Ferro-Fibrous armour.
+While this change still allows the ARQ to still have good ranged firepower, it adds to the design's close-range finishing capabilities.
+ARQ-5K:
+The K variant has quite a different damage curve, focusing on the medium and short ranges. Tied to the targeting computer, we now find a Rotary Autocannon 5, a Medium Laser and an ER Large Laser.
+Where the ARQ-5D would stay back and snipe with its PPCs, this variant is tailored for the slightly more gung-ho pilot, rushing in with guns blazing.
+As the E variant, the K has no lower arm actuators, and uses 11 tons of ferro-fibrous armour, while the heatsinks are reduced to 10 double. |
+Deployment: |
+The first Arquebuseurs are rolling off the production lines as this report is written, the first few lances slated for the 1st Robinson Rangers. |
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+OdMagnus |
+0 |
+12/15/2003 |
+1/25/2004 |
+If anyone wonders what Ice Hellion is talking about, I intially fluffed this 'Mech for a different challenge.
+Thanks for the review, Ice Hellion :) |
+Ice Hellion |
+0 |
+11/23/2003 |
+|
+I do not know if the Eraser will work well with this one but it is impressive on its one. He should be able to snipe from extreme ranges with the help of the Targeting Computer and the TAG and destroy most medium 'Mechs before they run away. |
+|

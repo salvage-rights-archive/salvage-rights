@@ -1,0 +1,186 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7723
+WAYBACK CAPTURE: 20071014041700
+FILE: pages/solaris7/s7_design_battlemech_7723.html
+TITLE: Orm XX-1M
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #7723
+FRIDAY, JANUARY 12, 2007
+UPDATE: 1/13/2007
+96 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=7723]
+|
+Orm XX-1M |
+Level: |
+Custom Level 3 / 3067 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+100 Tons |
+Designer: |
+Toodles |
+Armory: |
+Draconis mech works |
+MEK (Mekworks) File |
+Faction Availability |
+|
+House Kurita |
+Inner Sphere |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE JUNE 12, 3067 |
+** FOR WOLF'S DRAGOONS USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+Fusion 300 |
+19T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+3 MP |
+Run: |
+5 [6] MP |
+Jump: |
+0 MP |
+Double Heat Sinks: |
+13 [26] |
+3T |
+|
+12 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+10 |
+19 |
+Head |
+3 |
+9 |
+Center Torso |
+31 |
+52/9 |
+L/R Torso |
+21 |
+32/10 |
+L/R Arm |
+17 |
+34 |
+L/R Leg |
+21 |
+41 |
+|
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+PPC |
+RA |
+3 |
+7 |
+1 |
+Gauss Rifle |
+RT |
+7 |
+15 |
+1 |
+Small Laser |
+H |
+1 |
+0.5 |
+1 |
+Sword |
+LA |
+7 |
+7 |
+1 |
+MASC |
+LL |
+5 |
+5 |
+1 |
+Medium Pulse Laser |
+RA |
+1 |
+2 |
+1 |
+Small Pulse Laser |
+CT |
+1 |
+1 |
+2 |
+Small Laser |
+RT |
+2 |
+1 |
+2 |
+Ammo (Gauss Rifle) 8 |
+LT |
+2 |
+2 |
+2 |
+Ammo (Gauss Rifle) 8 |
+RT |
+2 |
+2 |
+|
+Totals |
+|
+31 |
+42.5 |
+Overview: |
+The Orm finished in testing had a redesign to s uit a changing need for melee ranged attacking needs
+|
+Capabilities: |
+the hatchet is the new main melee weapon. one gauss rifle was removed to make way for a ppc and a variety of other weapons. because of the resuit it is uselessat long range only the gauss rifle is capable of long range siege.
+|
+Configuration / Variants: |
+the only know variant is the XX-1M a new design for long range is being designed. |
+Battle History: |
+it is just being deployed at the moment it has had sucessful uses as a close range attacking.
+|
+Deployment: |
+currently only in use by Draconis combine
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Toodles |
+0 |
+1/13/2007 |
+|
+oops sorry new to battletech. |
+Ice Hellion |
+0 |
+1/13/2007 |
+|
+An interesting cheap close combat design and a good picture (it reminds me of works I have seen on Lords of the Battlefield).
+However, I do wonder about your selection of weapons: why pack so many short ranged weapons (the Pulse Lasers and the Small ones) when you would need something for middle to close range?
+Also a sword would be more in line with the samurai mentality of the Draconis Combine than a hatchet.
+And why did you put lvl 3 tech? I did not see anything that was lvl 3 here. |
+|

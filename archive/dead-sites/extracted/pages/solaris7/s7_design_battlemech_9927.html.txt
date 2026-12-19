@@ -1,0 +1,299 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9927
+WAYBACK CAPTURE: 20080531173020
+FILE: pages/solaris7/s7_design_battlemech_9927.html
+TITLE: Dervish DV-6U
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #9927
+SUNDAY, APRIL 27, 2008
+UPDATE: 5/28/2008
+97 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=9927]
+Dervish DV-6U |
+Level: |
+Custom
+Level 2
+/ 2750 |
+Technology: |
+Inner Sphere
+Biped |
+Tonnage: |
+55
+Tons |
+Designer: |
+Molossian Dog
+|
+Armory: |
+Chair of Military History
+|
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+Star League |
+Star League |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE NOVEMBER
+26, 2767 |
+** FOR LOKI USE ONLY ** |
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Dervish DV-6U |
+Tech: |
+Inner Sphere / 2750 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Modified design |
+|
+|
+Mass: |
+55 tons |
+Chassis: |
+Dorwinion 55T Standard |
+Power Plant: |
+275 Core Tek Fusion |
+Walking Speed: |
+54,0 km/h |
+Maximum Speed: |
+86,4 km/h |
+Jump Jets: |
+5 Swingline X-1000 Standard Jump Jets |
+Jump Capacity: |
+150 meters |
+Armor Type: |
+Maximillian 105 Standard |
+Armament:
+2 ChisComp 39 Medium Lasers
+2 Kicker Machine Guns
+2 Federated 10-shot LRM 10s
+1 Burow Anti-Missile System
+1 Firestorm Flamer
+Manufacturer:    Achernar BattleMechs (originally)
+Location:    various periphery worlds
+Communications System:    Achernar Electronics HID-21
+Targeting & Tracking System: Federated Hunter Mk II
+Overview:
+The most common association of the era, that is refered to as "Amaris-Coup" nowadays, is that of clashing legions of hundreds of BattleMechs and war ships. Conflicts of an inconceivable scale, which no other war has been on par with, before or since. While not off the mark, often this characterisation ecplises the fact, that the majority of the Inner Sphere´s inhabitants was not to witness such titanic battles, but was subject to a type of warfare, that is much more familiar to the modern observer. Besides the worlds, which weren´t in the path of the multi-pronged thrust of the SLDF into the Hegemony, the whole initial phase of the struggle was dominated by operations, that had the purpose of gathering strenght and testing the opponent´s intentions and capabilities. Raids, reconnaissance, probing attacks and supply retrieval missions eventually set the stage for the apocalyptic battles, that were the mortal agony of the Star League. A common target of these operations were the well equipped bases and depots of the SLDF. These housed huge stocks of war material that would be channeled from the core worlds to the regiments, which fought in the periphery. Additionally to handling the immensive logistic challange, they served as stores for replacement BatteMechs, among them many older, mothballed variants, which were considered as second line machines by the standards of these times. As a workhorse of the Regular Army, the Dervish BattleMech had always been produced in great numbers and especially the DV-6M variant made a good part of the stored BattleMechs. Although outdated by the high standards of the lavishly funded state troops, they and their antagonists put into service, whatever they could lay their hands on.
+This development put both sides in the strange situation to have more `Mechs than trained pilots. Fortunately for General Kerensky, soon after the hostilities started his recruitment officers reported a surprisingly high amount of volunteers, who flocked to the League´s banner in droves. Given the low reputation of the gouverment in the years before, which resulted from the power vacuum preceding the last First Lord´s ascendency and his eccentric way of ruling to no small extent, this could not have been taken for granted. With time pressing this motley crew of people had to be incorporated in the loyalists´ forces. While most were simply integrated in the infantry, those with military training were given vehicles or `Mechs, among them a remarkably high amount of dispossessed Mechwarriors, who seemingly jumped at the chance to turn their fortunes for the better. All but the veteran pilots were organized in garrison and second line units and equiped with older models, that had been retrieved from the caches and reactivated. Slightly modified, so they could easily be supported with local means, the DV-6Us, also called "Urban Dervishes", were a common sight in these ad-hoc units and would play a prominent role in the eventual failure of the Usurper´s ambitions.
+Capabilities:
+Commonly refered to as "downgraded", the DV-6U was indeed not a showpiece of design ingenuity, but a prime example of the difficulties a sophisticated and extensive military-industrial complex, like the SLDF´s, had to overcame during the Amaris crisis. Cut off from most suppliers of advanced components in the Hegemony and facing ambiguous promises of support from the League´s member states, the techs´ options were more than limited. To do justice to the intended role as a garrison unit, which would be deployed with other branches of service, they took up the age old concept of an infantry support vehicle again.
+The changes to the original 6M have been remarkably few. The whole chassis, the interior systems and literally the whole frame were retained, which ensured that the entity could be quickly distributed to its places of assigment. With an adequate work crew the exchange of the secondary weaponry and the adjusting of the cockpit electronics could be finished in no more than a few days, often less, if one accepted a few fractions of a second in the delay of target acquisition. This evidently happened on a regular basis in the later stages of the civil war when even substandard designs were ferried to contested planets.
+In the absence of regular artillery formations, which was the case on many of the garrisoned planets and in cities of less than top priority on more heavily populated worlds, the ability to provide indirect fire support for tank and infantry elements proved invaluable time and again. When contacted by dedicated mechanized or infantry artillery spotters, pilots with combat experience often relied on bending the Dervish´s torso slightly backwards in order to achieve something similar to high-angle fire. This reduced the chances, that the missile barrage of their two Federated 10-shot rackets would collide with the upper parts of multi story buildings and explode harmlessly over the heads of their targets.
+Although short range missiles have always been a popular and effective way of dealing with combat vehicles, the officer corps felt that keeping the weapons would unreasonably increase the need for ammunition transport for a `Mech, that would most likely be facing hostile infantry and opted for replacing them with cheaper machine guns. The roomy paddle-like hands of the Dervish made this conversion an easy one, as the techs simply bolted the mini-ball turret attachement into one of the now defunct missile tubes and trailed the feed system for most of its lenght through the SRM´s autoloader. With minor alterations the Kicker Machine Guns could even accept different calibres and hereby ensured, that the MechWarrior would always find plenty of ammunition, even on the most remotely situated worlds. Although tales of using bullets from infantry rifles are most likely modern fairy tales, these weapons nevertheless made the Dervish a deadly opponent to infantry. Coupled with a Fire Storm flamer mounted in the back of the machine´s left hip, they would spell trouble for one of the most common dangers to artillery assets in the tenacious and static combat in an urban enviroment: Infiltrating infantry.
+Regularly such strike forces would use the ample cover in an built-up area to sneak through their enemies´ lines and interrupt supply lines or destroy fire support assets. The widely known weakness of the Dervish´s back armour often lured ambushing troops into a trap. Some of the more experienced Volunteer Companies resorted to assign a single squad of infantry scouts to every 6U, who would shadow its every move for exactly that purpose. As a sidenote, the unusual placement of the flamer´s exhaust port ensured that the `Mech, its accompaning infantrymen and the way it dispatched outflanking enemies were subject to a plethora of imaginative appellations.
+Another key component was the Burrow Anti-Missile-System placed on the right shoulder. Again, this part was primarily installed with hostile infantry in mind. Since strategical analys had revealed, that hand held rocket launchers were among the weapon systems, that caused most losses to BattleMech forces in urban combat, this addition was expected to considerably increase the Dervish´s survivability. That a couple of popular combat vehicles also made extensive use of missile rackets certainly upvalued this modification. That the first modificated 6Ms sported the more popular Buzzsaw AMS is of note. Commonly installed on static hardpionts for base defense, the average performance of the Burrow system is about 5% inferior in comparison to its counterpart. Still, it is much less dependant on data exchange with a sophisticated targeting system, which had made it a popular choice for mobile anti-aircraft systems, that were mounted on regular civilian trucks, a widespread method in the periphery at this time. Essentially the engineers just stripped the Burrow from local bases and vehicles, molded armour plates to house the system and its suitcase-sized electronics and connected it with the energy circuit and the ammunition bin inside the torso. Without being wired up to the rest of the BattleMech´s system, the replacement in case of battle damadge was a astonishingly simple and quick process, which correlated conveniently with the assignment parameters of the 6U.
+Variants:
+DV-6M     The standard series, still in production on New Avalon in the Federated Suns.
+DV-6A
+After action reports from units, that had fought on Saffel, Thorin and Imbros III during the civil war, proof, that the forces of the Rim Worlds Republic fielded a Dervish variant, that was very similar to the 6U. Although the exact specifications are lost in history, eye-witness accounts and salvage analys by the SLDF give a satisfying summary of its capabilities. For the sake of this work, the institue decided to name it DV-6A (Amaris) to avoid a lack of clarity when refering to the model. Seemingly a copy of the 6U, which the rebels most likely encountered during punitive raids and counter attacks, the 6A only differentiates from the original by leaving out the Burrow Anti Missile System and the Fire Storm Flamer. Instead an additional machine gun was installed in both arms, while the ammunition storage was doubled in size. As the frame and movement system could cope with another ton and the changes in the payload left a blind spot in the Dervish´s rearward firing arc, it is a fair assumption, that additional armour plates were distributed to the back.
+Deployment
+After initial expirements with transnational training units on periphery worlds, which were firmly in the hands of the SLDF at this time, like Apollo or Circinus, the instructors on-site realized just how diverse the quality, discipline and reliability of their new recruits was. After weeding out those elements, which either had a reputable record or had served in one of the prestigeous house units, they abandoned any effort to integrate the rest into first line formations. With neither the material or the time to let these recruits undergo the usual extensive training programs, the persons in charge decided to combine them in auxiliary units and use them as garrisons for cities and bases, that had recently been reconquered. Originally they were to be supervised by a few selected regular officers, but skyrocketing losses in the later phases of the civil war made the transfer of these to the front lines indespensable and left the units on their own authority more often than not. Additionally, the comparatively innocuous assignments and the general strategic situation outweighed any desire for uniformity in equipment and structure and resulted in a ragtag mix of conventional forces and BattleMech assets.
+The creation of these units, formed purely from volunteers, also underlined how much antipathy Stefan Amaris caused across the whole Inner Sphere. On the other hand reoccuring discipline problems in the training units also served as an indicator of how much tension existed between the citizens of the different member states. A glimpse of what would lead to 300 years of constant war. The problems grew so severe, that the SLDF strictly seperated them by nationality and preferably deployed them in regions of analouge cultural background. Generally this limited the conflicts although not entirely, as is evident in two historically handed down cases, when virtual battles erupted between units, that were assigned to the same locations. Such sensational occurrences are not doing justice to the majority of volunteer formations, which served to the limit of their abilities and in some cases above and beyond the call of duty. The 136th, 138th and 231th Garrison Battalions reportedly took part in the assault on the Shenzen-Megaplex on Terra itself and a few others even got official recognition as regular Star League units and would eventually follow Kerensky into the Exodus. But for every valiant knight of the Star League there was a coward or soldier of fortune, who exploited the situation to the fullest. Incidents, in which pilots knowingly endangered or outright terrorized civilians and demanded ransom to leave are not unheard of. There were cases when whole units of formerly dispossessed or discarded MechWarriors deserted to the enemy or simply took their valuable instruments of war with them, murdered their officers and carved out their own petty pirate kingdom. The recent emergence of an ancient 6U Dervish, that was destroyed during a raid in the Oberon Confederation, although no impeachable proof on its own, lends crebility to these stories.
+Though rugged and simple in design, the Urban Dervish was soon phased out of the Inner Sphere militaries after the civil war and the dissolution of the volunteer formations. Many were replaced by more specialized infantry support models, like the Vulcan, which made its first appearance at the end of the Amaris Coup. Others were destroyed in the first and second Succession Wars or simply scrapped for spare parts. The converted chassises had already been in use for decades or even centuries before the struggle for Terra had even started and subject to considerable wear and tear. Current estimations put the number of DV-6Us in the whole Inner Sphere and Periphery at twelve.
+Designer: Molossian Dog
+Type/Model: |
+Dervish DV-6U |
+Mass: |
+55 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+91 pts Standard |
+0 |
+5,50 |
+Engine: |
+275 |
+6 |
+15,50 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+5 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+,00 |
+Gyro: |
+|
+4 |
+3,00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3,00 |
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA+LA |
+14 |
+,00 |
+Armor Factor: |
+120 pts Standard |
+0 |
+7,50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+8 |
+|
+Center Torso: |
+18 |
+20 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+13 |
+15/15 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+9 |
+10/10 |
+|
+L/R Leg: |
+13 |
+15/15 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Medium Laser |
+RA |
+3 |
+|
+1 |
+1,00 |
+1 Machine Gun |
+RA |
+0 |
+100 |
+2 |
+1,00 |
+(Ammo Loc: 1 CT) |
+1 Medium Laser |
+LA |
+3 |
+|
+1 |
+1,00 |
+1 Machine Gun |
+LA |
+0 |
+|
+1 |
+,50 |
+1 LRM 10 |
+RT |
+4 |
+24 |
+4 |
+7,00 |
+(Ammo Loc: 1 LT, 1 RT) |
+1 Anti-Missile System |
+RT |
+1 |
+12 |
+2 |
+1,50 |
+(Ammo Loc: 1 RT) |
+1 LRM 10 |
+LT |
+4 |
+|
+2 |
+5,00 |
+1 Flamer |
+LT(R) |
+3 |
+|
+1 |
+1,00 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+2,50 |
+(Jump Jet Loc: 1 CT, 2 LL, 2 RL) |
+TOTALS: |
+|
+18 |
+|
+48 |
+55,00 |
+Crits & Tons Left: |
+|
+|
+|
+30 |
+,00 |
+Calculated Factors: |
+Total Cost: |
+5.061.266 C-Bills |
+Battle Value: |
+927 |
+Cost per BV: |
+5.459,83 |
+Weapon Value: |
+427 / 427 (Ratio = ,46 / ,46) |
+Damage Factors:     |
+SRDmg = 9; MRDmg = 9; LRDmg = 5 |
+BattleForce2: |
+MP: 5J,    Armor/Structure: 3/5 |
+|
+Damage PB/M/L: 2/1/1,    Overheat: 2 |
+|
+Class: MM,    Point Value: 9 |
+|
+Specials: if |
+Created with HeavyMetal Pro
+|
+User Reviews
+Design Updated on 5/28/2008 3:40:07 PM
+Design Updated on 5/8/2008 10:49:44 AM
+Design Updated on 4/28/2008 9:15:33 AM
+4/28/2008
+TechWarrior
+Not a fan of flamers, believe those are specialized weapons of limited usage. Prefer the A model to this one. Also believe that if it jumps it should never have a flamer on board.
+Have to agree with the master of SLDF affairs on the fluff, he has caught me to many times on accuracy. You could change it to advance local major depots. Could actually make some great story writing if you are of that train of thought.
+4/27/2008
+Vidar
+Just a different take on Dervish's as urban defense, Try SRM pack for the LRMs and the MG ML combo in the hands.
+4/27/2008
+Ice Hellion
+Another interesting idea (even if I prefer the DV-6A).
+I also liked the way you introduced the Volunteers but I think you darkened a bit too much the picture: they knew the SLDF would fight to death against Amaris, they believed in the values of the Star League and I doubt that that much black sheep came or that cultural troubles might have really risen (do not forget the SLDF was also recruiting that way).
+I am not sure that AMS can take down improvised Rocket Launchers (Propelled Rockets) but LRM and SRM from infantry, why not.
+I have also some doubts about the "A main target of these missions were the numerous well equipped bases and depots of the SLDF. These were spread all over the Inner Sphere and housed huge stocks of war material and `Mechs, both replacement machines and mothballed older variants." part.
+The bases outside of the Terran Hegemony territory have been stripped to foster the war effort against the Periphery and within the Terran Hegemony, they are destroyed or in the hands of Amaris or for a few of them fighting for survival.
+4/28/2008
+Molossian Dog
+@ Ice Hellion
+In regards to the depots i suppose i expressed myself badly. What i meant were the rearward logistic services for the SLDF units fighting in the periphery. Canon sources imply, that on the worlds, that are on the border between two house territories (for instance Holt, Vanra, Fletcher etc between FWL and CF) supply chains run through SLDF installations to the front. I´ll edit the paragraph.
+@All Thanks for the critic

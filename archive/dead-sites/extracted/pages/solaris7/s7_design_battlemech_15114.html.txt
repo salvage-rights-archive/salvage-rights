@@ -1,0 +1,381 @@
+SOURCE: http://www.solaris7.com:80/TRO/Design.asp?Type=Battlemech&ID=15114
+WAYBACK CAPTURE: 20110513034404
+FILE: pages/solaris7/s7_design_battlemech_15114.html
+TITLE: Stealth Rifleman Mk 3
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #15114
+SUNDAY, MAY 08, 2011
+185 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=15114 ]
+Stealth Rifleman Mk 3
+Level: Custom Level 2 / 3067
+Era [Rules]: Clan Invasion [Era Specific]
+Technology: Inner Sphere  Biped
+Tonnage: 65 Tons
+Designer: godmoo
+Armory: Trans Universal Exports
+Level:Custom Level 3 / 3058
+Era [Rules]:Clan Invasion [Introductory]
+Technology: Inner Sphere Biped
+Tonnage: 65 Tons
+Designer: godmoo
+Armory: Trans Universal Exports
+After the qualifed success of the Rifleman IIIC TransUnion developed a Innersphere version The Stealth rifleman but the design was not a success after testing the designers found that thier plan to take the RAC/5 and match them with stealth tech the plan did not go according to plan so the designers devloped the Mk3 Stealth Rifleman. Removing the RAC's and replacing them with Light Guass Rifles and reducing the ammount of ammo accordingly. The designers kept the speed the same as the origninal, Testing of the new platform show a much better tactical and battlefield victory ratio.
+Using the mechs twin Light Guass Rifles the mech can keep its opponent at a long range its speed is enough stay at long distance from heavy and assualt mechs while shooting its primary guns it carries enough ammo to last on the field for atleast a desent amount of time. If a light mech decided to get in close the mech can bring up its medium pulse lasers to discourage them from getting to close to override the mechs stealth advantages. The mech has enough heat dissapation to walk and fire all weapons while using stealth without building up any heat. Or run and fire everything but the small rear defence laser and still not build heat. The designers and test pilots seem to be quite happy with the design. But only time will tell if the mech takes off with House militaries so far only a moderate number of orders have been placed mostly by Mercanary units.
+Rules Level:
+|
+Introductory
+|
+Technology Base:
+|
+Inner Sphere
+|
+Chassis Config:
+|
+Biped
+|
+Production Year:
+|
+3072
+|
+Extinct By:
+|
+Never
+|
+Chassis:
+|
+Kallon Rifler
+|
+Power Plant:
+|
+GM 260 XL Fusion Engine Tech level
+|
+Cruising Speed:
+|
+46.0 km/h
+|
+Maximum Speed:
+|
+68.5 km/h
+|
+Jump Jets:
+|
+None
+|
+Jump Capacity:
+|
+0 meters
+|
+Armor:
+|
+Hammerfist
+|
+Armament:
+|
+|
+2 Light Gauss Rifles
+|
+|
+2 Medium Pulse Lasers
+|
+|
+1 Small Laser
+|
+|
+Guardian Stealth
+|
+|
+Manufacturer:
+|
+Trans Universal Exports
+|
+Primary Factory:
+|
+Unkown
+|
+Communications System:
+|
+Joint ops 3
+|
+Targeting and Tracking System:
+|
+Gamma Hyper
+|
+Technology Base:
+|
+Inner sphere
+|
+|
+65.00
+|
+Chassis Config:
+|
+Biped
+|
+Cost:
+|
+C-Bills
+|
+BV2:
+|
+|
+Tech Rating/Era Availability:
+|
+D/C-E-D
+|
+|
+|
+|
+|
+Equipment
+|
+|
+|
+Mass
+|
+Internal Structure:
+|
+Standard
+|
+|
+6.5
+|
+Engine:
+|
+260
+|
+XL Fusion Engine Tech
+|
+7.50
+|
+Walking MP:
+|
+4
+|
+|
+|
+Running MP:
+|
+6
+|
+|
+|
+Jumping MP:
+|
+0
+|
+|
+|
+Heat Sinks:
+|
+12- Double (10 in engine)
+|
+|
+2.00
+|
+HS location
+|
+1 RT, 1 LT
+|
+|
+|
+Gyro:
+|
+Standard
+|
+|
+3.00
+|
+Cockpit:
+|
+Standard
+|
+|
+3.00
+|
+Actuators: L: SH+UA R: SH+UA
+|
+|
+|
+|
+Armor:
+|
+168 points Standard
+|
+|
+10.50
+|
+|
+|
+Internal
+|
+Armor
+|
+|
+|
+Structure
+|
+Factor
+|
+Head:
+|
+|
+3
+|
+9
+|
+Center Torso:
+|
+|
+21
+|
+25
+|
+Center Torso (rear):
+|
+|
+|
+10
+|
+R/L Torso:
+|
+|
+15
+|
+19
+|
+R/L Torso (rear):
+|
+|
+|
+7
+|
+R/L Arm:
+|
+|
+10
+|
+14
+|
+R/L Leg:
+|
+|
+15
+|
+23
+|
+|
+|
+|
+|
+Weapons and Ammo
+|
+Location
+|
+Heat
+|
+Criticals
+|
+Tonnage
+|
+Light Gauss Rifle
+|
+RA
+|
+1
+|
+7
+|
+12.00
+|
+Light Gauss Rifle
+|
+LA
+|
+1
+|
+7
+|
+12.00
+|
+Medium Pulse Laser
+|
+RA
+|
+4
+|
+1
+|
+2.00
+|
+Medium Pulse Laser
+|
+LA
+|
+4
+|
+1
+|
+2.00
+|
+Small Laser
+|
+H (r)
+|
+1
+|
+1
+|
+.50
+|
+Ammo Guass Rifle (48rnds)
+|
+1 LT, 2 RT
+|
+0
+|
+3
+|
+3.00
+|
+Guardian ECM/ w Stealth
+|
+LT / Special
+|
+0/10
+|
+2 + 12
+|
+1.50
+|
+Mk 3 Stealth Rifleman
+Level:Standard Level 1 / 3067
+Era [Rules]: 3067 +[Introductory]
+Technology: InnerSphere Biped
+Tonnage: 65 Tons
+Designer:Godmoo
+Armory:Trans Universal
+Capabilites
+Overview
+Mk 3 Stealth Rifleman
+User Reviews
+5/11/2011
+Donteras
+Since medium pulse lasers only have a range of 6, the accuracy benefit is really only felt at the ranges of 1 and 2. Being that close means that you won't be getting any benefit from stealth armor. With range that bad, you might as well remove the two heat sinks since you won't be using the MPLs that often. If you take the heat sinks and the small laser out you can bring the armor protection up to 98%.
+macross_green and Ice Hellion are probably just concerned about how such short ranged weapons will tempt pilots to get in close.
+Design Updated on 5/8/2011 4:17:37 PM
+5/8/2011
+godmoo
+followup-- the reason i used pulse weaponry is two fold, First Er weaponry generates to much heat to be used regulary while still using stealth protection and 2nd pulse weaponry can use its better accuracy to help offset the hit modifires of mechs using high speed runs trying to get in close to negate the stealth protection and pulse weaponry is also more effective against battle armor and infantry stabotage squads.
+Macross Stealth armor generates 10 units of heat per round used but gives you a +3 hit modifier at medium range and +6 at long range making you very hard to hit
+5/8/2011
+jadedtoxicpixie
+Got the basis of a good Rifleman build there - stealth & the LGR synergise really well, and it still feels very RFL :)
+5/8/2011
+macross_green
+I have to agree with Ice Hellion here. I'd recommend something with a bit more range than the medium pulses there- maybe even ER versions, since they'd be available. You don't need the extra heat sinks at all, either (though I'm not familiar with Stealth Armor). Keep the DHS at 10, that'll give you two more tons to play with. Besides, it's not like you can ammo explode Gauss rounds...
+5/8/2011
+Ice Hellion
+I guess there are some typos with the Clan tech and the 30 tons design.
+It is really something else but I am unsure if I like it or not.
+It is stealthy and has the typical arms weapons typical of the Rifleman but the Medium Pulse Lasers might be a bit too short in range.

@@ -1,0 +1,301 @@
+SOURCE: http://solaris7.com:80/Armory/ArmoryInfo.asp?ID=492
+WAYBACK CAPTURE: 20050221150654
+FILE: pages/solaris7/s7_armory_new_492.html
+TITLE: Red Skye Armament Inc.
+
+|
+|
+|
+|
+Red Skye Armament Inc. |
+Company President: |
+User A.D. (3) |
+Planetary Location: |
+Skye |
+|
+Date Founded: |
+10/11/2003 |
+Last Update: |
+12/9/2004 |
+|
+|
+First founded on Skye by members of the Donaldson family (a relatively minor noble house in the Isle of Skye) in 2760, Red Skye Technologies Inc. began as a simple supply firm manufacturing myomers, electronics, and heat sinks, relatively low-tech supplies which had both military and civilian applications. Over the years of the Star League the company continued to prosper and grow, though did not expand its operations into other materials.
+In many ways Red Skye’s lack of diversification was the reason for its survival. During the hell of the First Succession War, Red Skye’s factories were ignored in favor of more tempting technological targets. The company managed to capitalize on the war, and, during the brief lull between the First and Second Succession Wars, the company expanded its operations yet again and constructed several foundries with which it began to produce aligned crystal steel, foamed titanium and various armament.
+As such the recently renamed Red Skye Armament became a target of the Successor Lord’s armies. The company survived, barely, do to the intervention of a mercenary regiment, Tchernov’s Legacy (named for its founder, Colonel Andrea Tchernov, who gave her life to ensure the unit and factory’s survival). This led to one of the more unique business deals in Inner Sphere history, Red Skye Armaments and Tchernov’s Legacy merged into a single corporate entity. This was considered a good deal for both sides, Red Skye obtained a dedicated defense unit and the Legacy secured a source of ammunition and spare parts.
+At the end of the Second War, and the shift in tactical thinking, such a large defense force was no longer strictly needed (Skye itself was well guarded and the boarder had shifted), thus the Legacy gained a certain degree of independence and was allowed to hire out to the various Successor States, though was obligated to leave at least a company of ‘Mechs and a battalion of armor and infantry to guard the factory complex. This had the added bonus of helping to defray the cost of operating the unit.
+Before the turn of the 31st century Red Skye had already began expanding its complex and retooling its lines to begin producing BattleMechs, a decision Legacy commanders whole-heartedly endorced, but that idea would end up taking interesting directions. In 3018 the Legacy, under contract to the Lyran Commonwealth, sparred with Delta Regiment of Wolf’s Dragoons along the Marik/Steiner boarder. By all accounts the Legacy MechWarriors gave a good accounting of themselves until the Independent Special Forces Company, the Black Widows, joined the game. It proved to be just enough to shift the balance and the Legacy was mauled, its commanding officer, Lieutenant Colonel Brian Tchernov (like the custom later developed among the Kell Hounds, every Legacy commander has refused to take the rank of colonel) was killed.
+After unit XO, Major Johnathan Kiesel, brought the unit home to Skye for refit, he established a new program that would tie in closely with Red Skye’s new BattleMech construction facilities. With Red Skye’s support he rebuilt the unit and expanded it by forming a special forces company of his own, recognizing a good idea when he saw it. The hardest part, in his own words, was, “Finding someone crazy enough to lead it.” This unit, the Darkstar Marauders, would also serve as a testbed for the new ‘Mechs produced by Red Skye. In fact many of Red Skye’s first production models were based on discussions between Marauders MechWarriors and Red Skye engineers.
+By the beginning of the Fourth Succession War in 3028 Red Skye had built up considerable construction capacity and offered dozens different BattleMech designes. In truth, though, Red Skye engineers opted not to design totally new ‘Mechs but rather upgraded existing designes. While this earned them no marks for originality, it cut devolpment times to a minimun and ensured at least some market for the new ‘Mechs. Although not all of the refits are useful, and many are not even very innovative, by and large most have been successfully combat tested with the Marauders or the Legacy, and carved out a niche among the Inner Sphere BattleMech markets. Whether or not Red Skye will continue to expand its production is unknown, but design teams have begun to work on more ambitious projects with completely new ‘Mech designs, so only time will truly tell.
+Darkstar Marauders TO&E
+CO: Captain Adria Moreau
+XO: Lieutenant Dominique Eietenberg
+Command Lance:
+EXT-4A Exterminator: Captain Adria Moreau
+MAD-3R Marauder: Corporal Eric Kitchel
+GLT-5L Guillotine: Lance Sergeant Kathryn DeChevers
+ON2-K Orion: Corporal Van Yarlow
+Striker Lance:
+LNC25-03 Lancelot: Lieutenant Austin Gyrr
+ENF-5R Enforcer: Lance Sergeant Benjamin Erikson
+WVE-5N Wyvern: Corporal Cassandra Walters
+GFR-2N Griffin: Corporal Lauren Ricci
+HTC-4F Hatchetman: Corporal Daniel McDonald
+Recon Lance:
+HSR-301-D Hussar: Lieutenant Dominique Eietenberg
+MON-67 Mongoose: Corporal Brian Marks
+SDR-5V Spider: Corporal Nikita Sudanik
+COM-3D Commando: Lance Sergeant Tristan Sereven
+|
+BattleMechs |
+BattleMech Name |
+Tonnage |
+Technology |
+Level |
+TRO |
+Rvw |
+Arquebus-ARQ-1A |
+20 |
+Inner Sphere |
+1 |
+3025 |
+1 |
+Shade-SHD-128A |
+20 |
+Inner Sphere |
+1 |
+3025 |
+2 |
+Commando-COM-3D |
+25 |
+Inner Sphere |
+1 |
+3025 |
+2 |
+Jackrabbit-JKR-1L |
+25 |
+Inner Sphere |
+1 |
+3025 |
+2 |
+Snow Dragon-SND-8A |
+30 |
+Inner Sphere |
+1 |
+3025 |
+4 |
+Hussar-HSR-301-D |
+30 |
+Inner Sphere |
+1 |
+3025 |
+0 |
+Hydra-HDR-4J |
+35 |
+Inner Sphere |
+1 |
+3025 |
+2 |
+Bombard-BAR-1A |
+35 |
+Inner Sphere |
+1 |
+3025 |
+4 |
+Sentinel-STN-2K |
+40 |
+Inner Sphere |
+1 |
+3025 |
+1 |
+Clint-CLBT-3-2T |
+40 |
+Inner Sphere |
+1 |
+3025 |
+2 |
+Hermes II-HER-4S |
+40 |
+Inner Sphere |
+1 |
+3025 |
+0 |
+Assassin-ASN-121 |
+40 |
+Inner Sphere |
+1 |
+3025 |
+1 |
+Vulcan-VL-3T |
+40 |
+Inner Sphere |
+1 |
+3025 |
+0 |
+Hatchetman-HTC-4F |
+45 |
+Inner Sphere |
+1 |
+3025 |
+0 |
+Vindicator-VND-2R |
+45 |
+Inner Sphere |
+1 |
+3025 |
+1 |
+Succubus-SCB-2-16L |
+45 |
+Inner Sphere |
+1 |
+3025 |
+2 |
+Wyvern-WVE-5N |
+45 |
+Inner Sphere |
+1 |
+3025 |
+2 |
+Trebuchet-TBT-6N |
+50 |
+Inner Sphere |
+1 |
+3025 |
+1 |
+Chameleon-CLN-5V |
+50 |
+Inner Sphere |
+1 |
+3025 |
+1 |
+Enforcer-ENF-5R |
+50 |
+Inner Sphere |
+1 |
+3025 |
+3 |
+Centurion-CN8-A |
+50 |
+Inner Sphere |
+1 |
+3025 |
+0 |
+Griffin-GFR-2N |
+55 |
+Inner Sphere |
+1 |
+3025 |
+0 |
+Shadow Hawk-SHD-4H |
+55 |
+Inner Sphere |
+1 |
+3025 |
+0 |
+Wolverine-WVR-7R |
+55 |
+Inner Sphere |
+1 |
+3025 |
+3 |
+Wolverine-WVR-8R |
+55 |
+Inner Sphere |
+1 |
+3025 |
+2 |
+Dervish-DV-7M |
+55 |
+Inner Sphere |
+1 |
+3025 |
+1 |
+Scarlet Ibis-SCR-T6-2S |
+65 |
+Inner Sphere |
+1 |
+3025 |
+3 |
+Bombardier-BMB-11D |
+65 |
+Inner Sphere |
+1 |
+3025 |
+1 |
+Lancelot-LNC25-03 |
+65 |
+Inner Sphere |
+1 |
+3025 |
+1 |
+Shootist-ST-6A |
+70 |
+Inner Sphere |
+1 |
+3025 |
+1 |
+Guillotine-GLT-5L |
+70 |
+Inner Sphere |
+1 |
+3025 |
+0 |
+Orion-ON2-K |
+75 |
+Inner Sphere |
+1 |
+3025 |
+0 |
+Sky Wolf-SWL-1N |
+75 |
+Inner Sphere |
+1 |
+3025 |
+1 |
+Marauder-MAD-4R |
+75 |
+Inner Sphere |
+1 |
+3025 |
+2 |
+Black Knight-BL-6-KNT |
+75 |
+Inner Sphere |
+1 |
+3025 |
+2 |
+Spartan-SPT-N1 |
+80 |
+Inner Sphere |
+1 |
+3025 |
+2 |
+Charger-CRG-1A2 |
+80 |
+Inner Sphere |
+1 |
+3025 |
+1 |
+Tyr-TY-5-R1 |
+85 |
+Inner Sphere |
+1 |
+3025 |
+4 |
+Banshee-BNC-3F |
+95 |
+Inner Sphere |
+1 |
+3025 |
+2 |
+Atlas-AS6-D |
+100 |
+Inner Sphere |
+1 |
+3025 |
+0 |
+King Crab-KGC-0001 |
+100 |
+Inner Sphere |
+1 |
+3025 |
+1 |

@@ -1,0 +1,230 @@
+
+<script LANGUAGE="Javascript">
+<!--
+function startPopUp(url) {
+    remote = window.open(url, "Remote", "resizable,toolbar,status,scrollbars,width=700,height=700");
+    window.remote.focus();
+}
+
+function varPopUp(url, height, width, options) {
+    theremote = window.open(url, "theremote", options + ",width=" + width + ",height=" + height);
+    window.theremote.focus();
+}
+
+function MyImagePopUp(url) {
+	preview = window.open(url, "Preview", "scrollbars,resizable=yes,width=350,height=300");
+	window.preview.focus();
+}
+
+function adminAlertPopUp(url)
+{
+    if (confirm('Do you want to report this design to the Moderators?'))
+    {
+    alert = window.open(url, "Alert", "width=200,height=200");
+    window.alert.focus();
+    }
+}
+
+function updateFloat(element, add_y)
+{
+    var y = 0;
+    var floater = Get_Object(element);
+    if (document.body.scrollTop) { y=document.body.scrollTop; }
+    if (document.documentElement.scrollTop) {y=document.documentElement.scrollTop; }
+    floater.style.top = y + add_y;
+}
+
+function Get_Object(name) {
+  var fobj
+  if (document.getElementById) {
+    fobj = document.getElementById(name);
+  } else if (document.all) {
+    fobj = document.all[name];
+  } else if (document.layers) {
+    if (document.layers[name]) {
+      fobj = document.layers[name];
+    } else {
+      fobj = document.layers.testP.layers[name];
+    }
+  }
+  return fobj
+}
+
+var ns6 = (document.getElementById)? true:false;
+var ns4 = (document.layers)? true:false;
+var ie4 = (document.all)? true:false;
+
+function getPageCoords (element) {
+  var coords = {x: 0, y: 0};
+  while (element) {
+    coords.x += element.offsetLeft;
+    coords.y += element.offsetTop;
+    element = element.offsetParent;
+  }
+  return coords;
+}
+
+function ShowPopup(sDivName){
+	var Marker;
+	var DivToShow;
+	var MarkerPos;
+
+	if (ns4) DivToShow=document.layers[sDivName]
+		else if (ie4) DivToShow=document.all[sDivName]
+	else if (ns6) DivToShow=document.getElementById(sDivName);
+
+	if (ns4) Marker=document.layers["DivMarker"]
+		else if (ie4) Marker=document.all["DivMarker"]
+	else if (ns6) Marker=document.getElementById("DivMarker");
+
+	MarkerPos=getPageCoords(Marker);
+
+	//DivToShow.style.top = MarkerPos.y;
+	//DivToShow.style.left = MarkerPos.x;
+
+	if (ns4) {
+		getStyleRef(sDivName).top = MarkerPos.y + 230;
+		getStyleRef(sDivName).left = MarkerPos.x + 520;
+	}
+	else {
+		DivToShow.style.top = MarkerPos.y;
+		DivToShow.style.left = MarkerPos.x;
+	}
+
+	if (ns4) DivToShow.visibility = "show"
+		else if (ie4) DivToShow.style.visibility = "visible"
+	else if (ns6) DivToShow.style.visibility="visible";
+
+}
+
+function getStyleRef(id)
+{
+  var value = false;
+
+  if(document.layers)
+    value = document.layers[id];
+  else
+  {
+    if(document.all)
+      value = document.all[id];
+    else
+    {
+      if(document.getElementById)
+        value = document.getElementById(id);
+    }
+    if(value)
+      value = value.style;
+  }  //  end else
+
+  return value;
+}  //  end function
+
+function HidePopup(sDivName){
+	if (ns4) document.layers[sDivName].visibility = "hidden"
+	else if (ie4) document.all[sDivName].style.visibility = "hidden"
+	else if (ns6) document.getElementById(sDivName).style.visibility="hidden";
+}
+//-->
+</script>
+<link REL="stylesheet" TYPE="text/css" HREF="/TRO/Includes/TRO.css">
+<body onscroll="updateFloat('floatingDiv', 5);">
+
+<div class="UpperRightFloat" id="floatingDiv">
+
+<a href="javascript:window.print();"><img src="/Boards/images/icon_print.gif" border="0" alt="Print" title="Print" /></a>&nbsp;
+<a href="javascript:window.close();"><img src="/images/icons/window_delete.png" border="0" alt="Close Window" title="Close Window" /></a>
+</div>
+
+<center><font class="SmallText">
+SOLARIS7: BATTLE ARMOR TECHNICAL READOUT: ARCHIVE ID #198<br>
+THURSDAY, SEPTEMBER 01, 2005<BR>
+829 DOWNLOADS<BR><BR></font></center>
+<table WIDTH="675" CELLPADDING="0" CELLSPACING="0" BORDER="0">
+  <tr>
+    <td valign="top">
+	<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+	  <tr>
+	    <td COLSPAN="2" ALIGN="CENTER" Class="Header"><b>Roughneck power armour&nbsp;MI</b></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Level:</td>
+	    <td>
+	    Custom Level 2 / 3058</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td>Technology:</td>
+	    <td>
+	    Inner Sphere&nbsp;PA(L)&nbsp;Humanoid</font></td>
+	  </tr>
+	  <tr Class="MainRow">
+	    <td><font FACE="" SIZE="2">Designer: </td>
+	    <td>
+	    <a href="" onClick="window.opener.location.href='/Members/MemberProfile.asp?ID=1676'; return false;">User S.D.</a></td>
+	  </tr>
+	  <tr Class="AltRow">
+	    <td><font FACE="" SIZE="2">Armory: </td>
+		<td>
+		<a href="" onClick="window.opener.location.href='/Armory/ArmoryInfo.asp?ID=818';window.opener.focus(); return false;">Quantum-Tech Industries</a></td>
+	  </tr>
+		
+		 <tr Class="MainRow">
+		   <td colspan="2" align="center"><font SIZE="1" FACE="">&nbsp;</font></td>
+		 </tr>
+		
+	</table>
+	
+<br>
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+  <TR>
+    <TD COLSPAN=3 CLASS="Header">Faction Availability</TD>
+  </TR>
+</table>
+<div class="FactionList" id="FactionList">
+<table WIDTH="300" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+
+  <TR CLASS="MainRow">
+	
+	<TD ALIGN="CENTER"><IMG SRC='/Images/Logos/CWolverine.gif' BORDER=0 HEIGHT=20 WIDTH=22></TD>
+    <TD>Clan Wolverine</TD>
+    <TD CLASS="SmallText">Clan</TD>
+
+  </TR>
+
+  <TR CLASS="AltRow">
+	
+	<TD ALIGN="CENTER"><IMG SRC='/Images/Logos/StarLeague.jpg' BORDER=0 HEIGHT=20 WIDTH=24></TD>
+    <TD>Star League</TD>
+    <TD CLASS="SmallText">Star League</TD>
+
+  </TR>
+
+</table>
+</div>
+</td>
+    <td VALIGN="TOP" ALIGN="RIGHT">
+    <table WIDTH="325" HEIGHT="100%" BORDER="0" CELLPADDING="2" CELLSPACING="1" BGCOLOR="#808080">
+      <tr>
+        <td ALIGN="CENTER" Class="Header"><font class="SmallText">BATTLEROM IMAGE APRIL&nbsp;7, 2890</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><font class="SmallText">** FOR MI2 USE ONLY **</font></td>
+      </tr>
+      <tr Class="MainRow">
+        <td ALIGN="CENTER"><IMG SRC='/images/TRO/BattleArmor/Gray Death Light Scout LT.jpg' HEIGHT='392' WIDTH='325'></td>
+      </tr>
+    </table>
+    </td>
+  </tr>
+  <tr>
+    <td COLSPAN="2"><BR>
+            Classic BattleTech Battle Armor Technical Readout<BR>                            VALIDATED<BR><BR>Type/Model:    Roughneck power armour<BR>Tech/Era:      Inner Sphere / 2895<BR>Chassis Type:  Humanoid<BR>Weight Class:  PA(L)/Exoskeleton (0 - 400 kg)<BR>Rules:         Level 2, Custom design<BR><BR>Ground Speed:  32.4 km/h<BR>Jump Capacity: 90 meters<BR>Armor Type:    Standard<BR>R&D Start Date: 2875<BR>Prototype Design and Production: 2880<BR>Standard Production: 2890<BR><BR>==Overview:==<BR>     Quantum Tech Industries developed Roughneck power armour for<BR>use by police and militia units.<BR><BR>==Capabilities:==<BR>     Built to engage lightly armoured infantry, Roughneck power<BR>armour is armed with anti-infantry weapons, and are all but<BR>ineffective against BattleMechs and vehicles. The armor is however<BR>capable of operating in a vacuum or inhospitable atmospheres. The<BR>backpack is equipped with a pair of jump jets on extendable arms,<BR>allowing the operator to jump considerably distances, or drop to<BR>the ground from a low-flying DropShip.<BR>     The Roughneck is equipped with improved sensors, extended<BR>life support and a searchlight.<BR><BR>==Deployment==<BR>     Still the backbone of the OCDF Militia, Roughneck power<BR>armour is also still used by riot police and the Hostage Rescue<BR>Teams.<BR><BR>------------------------------------------------------------------<BR>Type/Model:    Roughneck power armour <BR>Equipment:                                          Slots    Mass<BR>Chassis Type:  PA(L) Class Humanoid                   0        80<BR>Motive System: Ground Movement (3 MP)                 0        50<BR>               Jump Jets       (3 MP)                 0        75<BR>Armor Type:    2 Points Standard                      0       100<BR><BR>Manipulators:<BR>  Left Arm:    Armored Glove                          0         0<BR>  Right Arm:   Armored Glove                          0         0<BR><BR>Weapons and Equipment                Loc     Shots  Slots    Mass<BR>------------------------------------------------------------------<BR>(Anti-Personnel Weapon Space)        Lf Hand          0         0<BR>(Anti-Personnel Weapon Space)        Rt Hand          0         0<BR>Improved Sensors                     Body             1        65<BR>Extended Life Support                Body             1        25<BR>Searchlight                          RA               1         5<BR>------------------------------------------------------------------<BR>TOTALS:                                               3       400<BR>Slots & Mass Left:                                    3         0<BR><BR>Calculated Factors:<BR>Total Cost:     470,500 C-Bills, Including Trooper<BR>                Training Costs of 150,000 C-bills<BR>Battle Value:   7 (28 for 4)  Weapon Value: 2 (Ratio=.29)<BR>Cost per BV:    45,785.71 (w/o Trooper Training costs)<BR>Damage Factors: SRDmg = 0   MRDmg = 0   LRDmg = 0<BR>BattleForce2:   Class: IB   MP: 3J   Armor/Structure: 1 / 0<BR>                Damage PB/M/L: -/-/-   Overheat: 0<BR>                Point Value: 0    Specials: mec, srs, car4<BR><BR>CBT:RPG Data:   Armor Value (M/B/E/X): 4/5/6/5    Coverage: Full<BR>                IR: 0,  ECM: 0,  Camo: 0<BR>                Melee AP: 0,  Target Size Modifier: 0<BR>                Movement Modifiers:<BR>                  Walking: +4,  Running: +8,  Sprinting: +12<BR>                Jump:  90 m/turn<BR>                Attribute Modifiers:  STR: 0,  DEX: 0,  RFL: 0<BR>                Equipment Rating:  E/E/E<BR><BR>                Created by HeavyMetal Battle Armor<BR><BR></td>
+  </tr>
+  <tr>
+	  <td HEIGHT="15"></td>
+  </tr>
+  <tr>
+    <td colspan=2 align="center">
+
+	</td>
+  </tr>
+</table>

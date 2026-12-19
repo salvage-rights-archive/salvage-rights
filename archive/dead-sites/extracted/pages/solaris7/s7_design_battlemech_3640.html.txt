@@ -1,0 +1,242 @@
+SOURCE: http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3640
+WAYBACK CAPTURE: 20050503144205
+FILE: pages/solaris7/s7_design_battlemech_3640.html
+TITLE: Wildcat WDC-2R
+
+Wildcat - WDC-2R : Solaris7 BattleMech TRO
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3640
+FRIDAY, APRIL 29, 2005
+23 DOWNLOADS
+Wildcat WDC-2R |
+Level: |
+Custom Level 2 / 3055 |
+Technology: |
+Inner Sphere Biped |
+Tonnage: |
+35 Tons |
+Designer: |
+MajorTom |
+Armory: |
+Robertson Mechworks |
+HMP (Heavy Metal Pro) File |
+Faction Availability |
+|
+House Davion |
+Inner Sphere |
+|
+House Steiner |
+Inner Sphere |
+|
+BATTLEROM IMAGE APRIL 7, 3056 |
+** FOR MI2 USE ONLY ** |
+|
+|
+|
+|
+BattleMech Technical Readout
+Type/Model: |
+Wildcat WDC-2R |
+Tech: |
+Inner Sphere / 3055 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Custom design |
+|
+|
+Mass: |
+35 tons |
+Chassis: |
+RMW Type L2 Endo Steel |
+Power Plant: |
+210 GM XL Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Star Slab Standard |
+Armament:
+1 Defiance 1001 ER PPC
+4 RAMTech 800 Medium Lasers
+Manufacturer:    Robertson Mechworks
+Location:    New Kyoto
+Communications System:    O/P 3000 COMSET
+Targeting & Tracking System: O/P 1500 ARB
+Overview:
+Along with the Destroyer and Storm, the Wildcat is one of the main reasons RMW enjoys it's current success. Only the third 'mech ever produced by RMW, it was introduced in early 3056 as an alternative to the Wolfhound and Panther. Sales soard soon thereafter, making the viciouse light 'mech a common site in not only Lyran ranks, but throughout the Inner Sphere.
+Capabilities:
+One of the few light 'mechs of it's time to mount an XL engine, the Wildcat was initially balked at by many field commanders who felt that the 'mech would not be able to withstand enough punishment to protect the larger (in size) engine. They were soon proven wrong, though, as field tests and actual combat experience showed the Wildcat to be remarkably resilient. This is thanks to it's 7.5 tons of armor, the most a 'mech it's size can carry and allow's it to withstand a direct hit from a PPC or even Gauss Rifle and continue to function.
+For weaponry, the Wildcat is also ahead of it's peers. The main weapon, a Defiance 1001 ER PPC has enough punch to severely damage other light 'mechs and many mediums. For secondary weaponry, four RAMtech Medium Lasers provide a whithering array of firepower at close range. These systems combine to make the Wildcat deadly at near any range. Plenty of heat sinks, fourteen in all, were also mounted to aleviate any and all concerns about heat buildup. The heat buildup on the Wildcat is so small, it can fire constantly for over a minute with only minor side effects.
+Battle History:
+As with all early RMW designs, the Wildcat has seen signifigant service in the past dozen years. It is the favored 'mech of light lance commanders, displacing even the popular Wolfhound for units that can afford it. Though most pilots are now familiar with the Wildcat's capabilities, in it's first few years of deployment many pilots were able to gain the upperhand in combat because few expected a 'mech outside of the Clans to be so deadly. Today, enemy pilots tend to keep a healthy distance from the 'mech if possible, and as a result Wildcat pilots often find themselves fighting against heavier opponents. The small 'mech still is able to hold it's own on most occasions, and when it can't it can still use it's high rate of speed to escape.
+Variants:
+The most common variant is known as the 2U, and replaces the ER PPC with a Large Pulse Laser. Three double heat sinks are also dropped to make room for a full set of jump jets.
+Deployment
+The Wildcat is primarily deployed by the LAAF and the AFFS, a result of the joined militaries as the AFFC. House Steiner-Davion kept tight reigns on the deployment of the "Panther-killer" for years, and it is only just now beginning to reach the farther corners of the Inner Sphere.
+Type/Model: |
+Wildcat WDC-2R |
+Mass: |
+35 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+58 pts Endo Steel |
+14 |
+2.00 |
+(Endo Steel Loc: 1 HD, 3 LA, 2 RA, 2 LT, 2 RT, 2 LL, 2 RL)
+Engine: |
+210 XL |
+12 |
+4.50 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+14 Double [28] |
+18 |
+4.00 |
+(Heat Sink Loc: 1 LA, 1 RA, 2 LT, 2 RT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+119 pts Standard |
+0 |
+7.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+11 |
+15 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+8 |
+11/11 |
+|
+L/R Side Torso (Rear): |
+|
+5/5 |
+|
+L/R Arm: |
+6 |
+12/12 |
+|
+L/R Leg: |
+8 |
+16/16 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+3 |
+7.00 |
+1 Medium Laser |
+RT |
+3 |
+|
+1 |
+1.00 |
+1 Medium Laser |
+LT |
+3 |
+|
+1 |
+1.00 |
+2 Medium Lasers |
+CT |
+6 |
+|
+2 |
+2.00 |
+TOTALS: |
+|
+27 |
+|
+76 |
+35.00 |
+Crits & Tons Left: |
+|
+|
+|
+2 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,353,560 C-Bills |
+Battle Value: |
+1,014 |
+Cost per BV: |
+5,279.64 |
+Weapon Value: |
+1,080 / 1,080 (Ratio = 1.07 / 1.07) |
+Damage Factors:     |
+SRDmg = 25; MRDmg = 10; LRDmg = 4 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 3/1 |
+|
+Damage PB/M/L: 4/3/1,    Overheat: 0 |
+|
+Class: ML,    Point Value: 10 |
+Created with HeavyMetal Pro
+|
+|
+|
+|
+User Reviews |
+User |
+Rating |
+Posted |
+Updated |
+Ice Hellion |
+0 |
+5/1/2005 |
+|
+A clear upgrade over the Wolfhound (more firepower, more range and the capacity to fire with nearly no problem).
+Now Kurita has really something to think about.
+Good job. |
+|

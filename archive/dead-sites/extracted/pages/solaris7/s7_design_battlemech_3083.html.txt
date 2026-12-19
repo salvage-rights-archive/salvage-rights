@@ -1,0 +1,149 @@
+SOURCE: http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3083
+WAYBACK CAPTURE: 20071012065658
+FILE: pages/solaris7/s7_design_battlemech_3083.html
+TITLE: CW-1A Command Wolf
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #3083
+TUESDAY, FEBRUARY 22, 2005
+UPDATE: 2/22/2005
+203 DOWNLOADS
+[http://www.solaris7.com/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=3083]
+|
+CW-1A Command Wolf |
+Level: |
+Custom Level 2 / 3050 |
+Technology: |
+Inner Sphere Quad |
+Tonnage: |
+55 Tons |
+Designer: |
+Ek chuah |
+Armory: |
+NOIDS R&D Facility |
+|
+Faction Availability |
+|
+Terran Alliance |
+Star League |
+Tags |
+No Tags posted |
+|
+BATTLEROM IMAGE MARCH 5, 3050 |
+** FOR MI2 USE ONLY ** |
+|
+|
+SOLARIS7: BATTLEMECH TECHNICAL READOUT
+Equipment |
+|
+Mass |
+Cockpit: |
+Standard |
+3T |
+Engine: |
+XL 275 |
+8T |
+Gyro: |
+Standard |
+3T |
+Walk: |
+5 MP |
+Run: |
+8 MP |
+Jump: |
+0 MP |
+Standard Heat Sinks: |
+10  |
+0T |
+|
+10 in Engine |
+|
+Internal Structure |
+Armor |
+|
+Standard |
+Standard |
+Tons |
+5.5 |
+11 |
+Head |
+3 |
+8 |
+Center Torso |
+18 |
+28/8 |
+L/R Torso |
+13 |
+20/6 |
+L/R Arm |
+9 |
+20 |
+L/R Leg |
+13 |
+20 |
+|
+Standard |
+Battle Value: |
+0 |
+|
+C-Bill Cost: |
+0 |
+|
+Qty |
+Weapons and Equipment |
+Location |
+Critical |
+Tonnage |
+1 |
+Ultra AC/5 |
+RT |
+5 |
+9 |
+2 |
+Ammo (Ultra AC/5) 20 |
+RT |
+2 |
+2 |
+1 |
+CASE |
+RT |
+1 |
+0.5 |
+1 |
+Ultra AC/5 |
+LT |
+5 |
+9 |
+2 |
+Ammo (Ultra AC/20) 5 |
+LT |
+2 |
+2 |
+1 |
+CASE |
+LT |
+1 |
+0.5 |
+1 |
+Guardian ECM |
+CT |
+2 |
+1.5 |
+|
+Totals |
+|
+18 |
+24.5 |
+|
+Overview: |
+N/A |
+Capabilities: |
+N/A |
+Configuration / Variants: |
+N/A |
+Battle History: |
+N/A |
+Deployment: |
+N/A |
+|
+|
+|

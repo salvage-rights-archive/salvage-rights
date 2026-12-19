@@ -1,0 +1,197 @@
+SOURCE: http://www.solaris7.com/TRO/Design.asp?Type=Battlemech&ID=18803
+WAYBACK CAPTURE: 20140113075756
+FILE: pages/solaris7/s7_design_battlemech_18803.html
+TITLE: Sandan ju SJU-1A
+
+SOLARIS7: BATTLEMECH TECHNICAL READOUT: ARCHIVE ID #18803
+SATURDAY, JANUARY 11, 2014
+47 DOWNLOADS
+[ http://www.solaris7.com/TRO/HTMLBattleMech/BattlemechInfo.asp?ID=18803 ]
+Sandan ju SJU-1A
+Level: Custom Level 1 / 2750
+Era [Rules]: Succession Wars [Tournament Legal]
+Technology: Inner Sphere  Biped
+Tonnage: 65 Tons
+Designer: Einherjar
+Armory: TRO: Infamous (Pirate 'Mechs)
+Sandan ju SSW (Solaris Skunk Werks) File
+Sandan j? SJU-1A
+Rules Level: |
+Tournament Legal |
+Technology Base: |
+Inner Sphere |
+Chassis Config: |
+Biped |
+Production Year: |
+3025 |
+Earliest Production Year: |
+2801 |
+Extinct By: |
+Never |
+Chassis: |
+Unknown Standard |
+Power Plant: |
+Unknown 260 Fusion Engine |
+Cruising Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor: |
+Unknown Standard Armor |
+Armament: |
+2 Large Lasers |
+2 SRM-6s |
+Manufacturer: |
+Unknown |
+Primary Factory: |
+Unknown |
+Communications System: |
+Unknown |
+Targeting and Tracking System: |
+Unknown |
+Overview
+Sandan j? = shotgun
+For Cowboy's design competition. Crusader-ish, but meaner up close.
+Technology Base: |
+Inner Sphere |
+65.00 tons |
+Chassis Config: |
+Biped |
+Cost: |
+5,171,210 C-Bills |
+BV2: |
+1,252 |
+Tech Rating/Era Availability: |
+D/X-E-D |
+|
+Equipment |
+|
+|
+Mass |
+Internal Structure: |
+Standard |
+6.50 |
+Engine: |
+260 |
+Fusion Engine |
+13.50 |
+Walking MP: |
+4 |
+Running MP: |
+6 |
+Jumping MP: |
+0 |
+Heat Sinks: |
+18 - Single (10 in engine) |
+8.00 |
+Heat Sink Locations: 1 HD, 4 LT, 3 RT |
+Gyro: |
+Standard |
+3.00 |
+Cockpit: |
+Standard |
+3.00 |
+Actuators: L: SH+UA+LA+H    R: SH+UA+LA+H |
+Armor: |
+192 points - Standard Armor |
+12.00 |
+|
+|
+Internal |
+Armor |
+|
+Structure |
+Factor |
+Head: |
+3 |
+9 |
+Center Torso: |
+21 |
+29 |
+Center Torso (rear): |
+|
+8 |
+R/L Torso: |
+15 |
+24 |
+R/L Torso (rear): |
+|
+6 |
+R/L Arm: |
+10 |
+19 |
+R/L Leg: |
+15 |
+24 |
+Weapons and Ammo |
+Location |
+Heat |
+Criticals |
+Tonnage |
+SRM-6 |
+RT |
+4 |
+2 |
+3.00 |
+SRM-6 |
+LT |
+4 |
+2 |
+3.00 |
+Large Laser |
+RA |
+8 |
+2 |
+5.00 |
+Large Laser |
+LA |
+8 |
+2 |
+5.00 |
+@SRM-6 (15) |
+RT |
+-- |
+1 |
+1.00 |
+@SRM-6 (Inferno) (15) |
+RT |
+-- |
+1 |
+1.00 |
+@SRM-6 (15) |
+LT |
+-- |
+1 |
+1.00 |
+BattleForce Statistics |
+MV |
+S (+0) |
+M (+2) |
+L (+4) |
+E (+6) |
+Wt. |
+OV |
+Armor: 6 |
+Points: 13 |
+4 |
+2 |
+2 |
+0 |
+0 |
+3 |
+0 |
+Structure: 5 |
+|
+Special Abilities: SRCH, ES, SEAL, SOA, SRM 1/1/0 |
+Created using Solaris Skunk Werks Downloadable here
+User Reviews
+1/11/2014
+Ice Hellion
+Interesting choice of weapons turning this Sandan ju into the close-combat 'Mech the Crusader was supposed to be.
+It only lacks a little bit of extra mobility to do its job in some difficult grounds.
+Design Updated on 1/11/2014 7:17:35 PM
+Design Updated on 1/11/2014 7:17:15 PM
