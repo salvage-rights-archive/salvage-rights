@@ -46,7 +46,7 @@ guys at The Dragon Tears have
 developed these lists to aid in playing a more accurate game when choosing a
 faction.
 Please feel free to use them and if there
-are any comments about them please e-mail me at SIMON.HOWARD@FLAMES-OF-VENGENCE.CO.UK
+are any comments about them please e-mail me at e-mail-removed
 INNER
 SPHERE FACTIONS |
 CLAN
@@ -120,7 +120,7 @@ developed these lists to aid in playing a more accurate game when choosing a
 faction.
 Please feel free to use them and if there
 are any comments about them please e-mail me at
-SIMON.HOWARD@FLAMES-OF-VENGENCE.CO.UK
+e-mail-removed
 
 ## Membership
 
@@ -131,7 +131,7 @@ SIMON.HOWARD@FLAMES-OF-VENGENCE.CO.UK
 Currently the 'Flames of Vengence' group stands at 9 full members but is always
 looking to recruit more (and not just in the Crawley area).
 If you wish to contact us about joining please e-mail us at
-MEMBERSHIP@FLAMES-OF-VENGENCE.CO.UK
+e-mail-removed
 Group
 Leader |
 |
@@ -216,7 +216,7 @@ If there are any
 amongst the visitors to this site that wish to challenge the group as a whole
 or a specific individual to a game then please get in contact with us at the
 following e-mail address
-CHALLENGE@FLAMES-OF-VENGENCE.CO.UK
+e-mail-removed
 
 ## Contacts
 
@@ -227,30 +227,30 @@ CHALLENGE@FLAMES-OF-VENGENCE.CO.UK
 If anyone wishes to get in contact with 'Flames of Vengence' or one of it's
 members please e-mail us at one of the addresses below.
 The main addresses to contact 'Flames of Vengence' on are as follows
-CHALLENGE@FLAMES-OF-VENGENCE.CO.UK
-MEMBERSHIP@FLAMES-OF-VENGENCE.CO.UK
-REVIEWS@FLAMES-OF-VENGENCE.CO.UK
-FLAMESOFVENGENCE@HOTMAIL.COM
+e-mail-removed
+e-mail-removed
+e-mail-removed
+e-mail-removed
 You can contact the following members at the addresses
 below
 Simon Howard |
-SIMON.HOWARD@FLAMES-OF-VENGENCE.CO.UK |
+e-mail-removed |
 |
-FLAMESOFVENGENCE@HOTMAIL.COM
+e-mail-removed
 ( Also MS Messenger )  |
 |
 ICQ: 84856663 |
 |
 |
 Ben Musselbrook |
-BENMUSSELBROOK@FREEMAIL.EUROBELL.CO.UK |
+e-mail-removed |
 |
-BIGBENNY73@HOTMAIL.COM
+e-mail-removed
 (Also MS Messenger) |
 |
 |
 David Cook |
-BURNING.PHOENIX@VIRGIN.NET |
+e-mail-removed |
 |
 ICQ: (e-mail him to get this) |
 |
@@ -19596,7 +19596,7 @@ looks like and with any luck, and a bit of help from any visitors to this site,
 I intend to post a review of as many products as I can.
 If you wish to review a product (even one
 that has already been done) then please do so. The only rules are that the
-review be done as a .TXT file and be e-mailed to REVIEWS@FLAMES-OF-VENGENCE.CO.UK
+review be done as a .TXT file and be e-mailed to e-mail-removed
 . If there are any corrections to the spelling I'll do them when I post
 them to the website.
 I WILL NOT ACCEPT ANY REVIEWS
@@ -21037,7 +21037,7 @@ The
 Heat Of Battle
 If you want to send in any of your own
 scenarios please send them to me at
-SIMON.HOWARD@FLAMES-OF-VENGENCE.CO.UK
+e-mail-removed
 
 ## Flames of Vengence file: battletech/scenarios/brian%20cache.pdf
 
@@ -30318,7 +30318,7 @@ C3i, iNarc, Arrow IV.
 The following are allowed LBX cluster, standard Narc
 (only the 'Mech that is equipped with it) Artemis IV (you must declare what ammo
 bins have what ammo in).
-For more information contact paul@highdown52.freeserve.co.uk
+For more information contact e-mail-removed
 
 ## Flames of Vengence file: battletech/tournament/21st%20september%202002%20tournament%20rules%20run%20by%20the%20flames%20of%20vengence.doc
 
@@ -30587,7 +30587,7 @@ Lunar Crater Maps, the Box Canyon Maps, the map set 6 City Maps &  the  Deep
 Canyon Maps.
 The following are allowed LBX cluster, standard Narc (only  the  'Mech  that
 is equipped with it) Artemis IV (you must declare what ammo bins  have  what
-ammo in). For more information contact Paul@highdown52.freeserve.co.uk
+ammo in). For more information contact e-mail-removed
 
 
 ## Trades
@@ -30602,7 +30602,7 @@ having a really bad time finding we have decided to advertise here  what we
 have for trade. If you want any of the following items  then please contact me at the following address with a list of what you
 want and what you are looking to trade or pay for it. I will accept most reasonable
 offers.
-SIMON.HOWARD@FLAMES-OF-VENGENCE.CO.UK
+e-mail-removed
 PRODUCT No. AND NAME |
 HOW
 MANY WE HAVE |
@@ -30677,7 +30677,7 @@ having a really bad time finding we have decided to advertise here for what we
 are looking for. If you have any of the following items in a reasonable state
 then please contact me at the following address with a list of what you have and
 what you are looking to get for it in money or in trade.
-SIMON.HOWARD@FLAMES-OF-VENGENCE.CO.UK
+e-mail-removed
 PRODUCT No. AND NAME |
 HOW
 BADLY DO I WANT IT (1-10, 1 BEING NEED IT NOW) |
@@ -30963,7 +30963,7 @@ If there are any
 amongst the visitors to this site that wish to challenge the Chapter as a whole
 or a specific individual to a game then please get in contact with us at the
 following e-mail address
-CHALLENGE@FLAMES-OF-VENGENCE.CO.UK
+e-mail-removed
 
 ## Contacts
 
@@ -30974,37 +30974,37 @@ CHALLENGE@FLAMES-OF-VENGENCE.CO.UK
 If anyone wishes to get in contact with 'Flames of Vengence' or one of it's
 members please e-mail us at one of the addresses below.
 The main addresses to contact 'Flames of Vengence' on are as follows
-CHALLENGE@FLAMES-OF-VENGENCE.CO.UK
-MEMBERSHIP@FLAMES-OF-VENGENCE.CO.UK
-REVIEWS@FLAMES-OF-VENGENCE.CO.UK
-FLAMESOFVENGENCE@HOTMAIL.COM
+e-mail-removed
+e-mail-removed
+e-mail-removed
+e-mail-removed
 You can contact the following members at the addresses
 below
 Simon Howard |
-SIMON.HOWARD@FLAMES-OF-VENGENCE.CO.UK
+e-mail-removed
 ( Use this for NetMeeting) |
 |
-SIMON_HOWARD42@HOTMAIL.COM
+e-mail-removed
 ( Also MS Messenger ) |
 |
 ICQ: 84856663 |
 |
 |
 Ben Musselbrook |
-BENMUSSELBROOK@FREEMAIL.EUROBELL.CO.UK |
+e-mail-removed |
 |
 |
 David Cook |
-BURNING.PHOENIX@VIRGIN.NET |
+e-mail-removed |
 |
 ICQ: (e-mail him to get this) |
 |
 |
 Paul Darling |
-PSunTzuLiao@aol.com
+e-mail-removed
 |
 |
-Paul.Darling@hanscom.af.mil
+e-mail-removed
 |
 |
 |
@@ -31728,7 +31728,7 @@ List (Excel spreadsheet)
 Currently the 'Flames of Vengence' group stands at 9 full members but is always
 looking to recruit more (and not just in the Crawley area).
 If you wish to contact us about joining please e-mail us at
-MEMBERSHIP@FLAMES-OF-VENGENCE.CO.UK
+e-mail-removed
 Group
 Leader |
 |
@@ -32875,7 +32875,7 @@ looks like and with any luck, and a bit of help from any visitors to this site,
 I intend to post a review of as many products as I can.
 If you wish to review a product (even one
 that has already been done) then please do so. The only rules are that the
-review be done as a .TXT file and be e-mailed to REVIEWS@FLAMES-OF-VENGENCE.CO.UK
+review be done as a .TXT file and be e-mailed to e-mail-removed
 . If there are any corrections to the spelling I'll do them when I post
 them to the website.
 I WILL NOT ACCEPT ANY REVIEWS
@@ -36086,7 +36086,7 @@ The
 Heat Of Battle
 If you want to send in any of your own
 scenarios please send them to me at
-SIMON.HOWARD@FLAMES-OF-VENGENCE.CO.UK
+e-mail-removed
 
 ## Tournaments
 
@@ -36216,7 +36216,7 @@ The
 Lunar, Heavy woods, Canyon maps, Box canyon, Desert sinkholes and Large
 Mountain map-sheets are also not allowed.
 For
-more information contact Paul@highdown52.freeserve.co.uk
+more information contact e-mail-removed
 
 ## Wants
 
@@ -36232,7 +36232,7 @@ actively looking for that item but may be willing to trade for it if I can then
 trade on whatever you are offering. If you have any of the following items in a reasonable state
 then please contact me at the following address with a list of what you have and
 what you are looking to get for it in money or in trade.
-SIMON.HOWARD@FLAMES-OF-VENGENCE.CO.UK
+e-mail-removed
 PRODUCT No. AND NAME |
 HOW
 MANY WANTED |

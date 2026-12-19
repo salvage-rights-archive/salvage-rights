@@ -9,7 +9,7 @@ Introduction                                                              A Fuzi
 
 The Mekton Plug-In for Fuzion is widely regarded as sub-                  by Christian Conkle
 standard and poorly thought out. I have designed an
-alternative that, although simple, is perfectly aligned with             (conkle@europa.com, http://www.europa.com/~conkle)
+alternative that, although simple, is perfectly aligned with             (e-mail-removed, http://www.europa.com/~conkle)
 existing Mekton Zeta material. This plug-in will design
 simple humanoid powersuits and is not intended to                    Disclaimers
 approach it's parent, Mekton Zeta Plus, in complexity or

@@ -80,7 +80,7 @@ other players, there came The Clans...but a first              strengths (what t
 encounter with 'THEM'....that's a tale for another             The Rifleman was designed as a support mech, and thus
 day......                                                      its biggest asset is its ability to strike foes at range.
 (Got a memorable first game you'd like to share? Drop
-me a line at jeffkwrb@iserv.net and I'll see it gets put               While it lacks the heat sinks to fire its two most
+me a line at e-mail-removed and I'll see it gets put               While it lacks the heat sinks to fire its two most
 here in Opening Shots! sometime in the future.)                powerful weapons, the large lasers, in tandem, it still
                                                                maintains a descent damage profile out to 15 hex range
 BATTLE-TALK (A Battletech Forum)                               with paired AC/5's and a large laser thrown in. That's a
@@ -641,7 +641,7 @@ naturally grouped together, began comparing
       two-point ammo per turn. The Marauder had          [Thanks for contributing, John.]
       an AC/20 "installed" in its torso in the same
       manner as my large laser had been "installed."     (Got a memorable first game you'd like to share? Drop
-      And since they won initiative every turn, "for     me a line at jeffkwrb@iserv.net and I'll see it gets put
+      And since they won initiative every turn, "for     me a line at e-mail-removed and I'll see it gets put
       having bigger 'mechs," they dealt damage           here in Opening Shots! sometime in the future.)
       before we did, or so we were told.
                                                          BATTLE-TALK (A Battletech Forum)
@@ -2902,7 +2902,7 @@ Warrior series and have a computer or can use         after every movement phase
 FASA printed 'Mech sheets. Anyway, that's it          totally free, comes with a chat log, and makes
 for me for now (@2000 words). Any comments?           cheating dice rolls next to impossible. If anyone
                                                       has any questions, email me at
-PARTING SHOTS:                                        jeffkwrb@iserv.net.
+PARTING SHOTS:                                        e-mail-removed.
 
   Well, the issue has certainly grown. Does
 anyone out there have some good stories lying
@@ -2989,7 +2989,7 @@ publication is to raise the level of popularity, and awareness of Battletech
 I kept getting a message saying that the page                                                                   2
 could not be displayed. I would be ever so
 grateful it you could send me a copy. I don't         Robert Brim
-know if you got a copy of Keith's article "Hi-        (longwlkr@maxgaming.net)
+know if you got a copy of Keith's article "Hi-        (e-mail-removed)
 Tech Battletech" that I transcribed, so I've
 attached a copy. Thanks                               P.S. I have a personal site at
                                                       http://www.mercs3055.com/~atticus that I feel
@@ -6648,7 +6648,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
                                                                                                                          2
@@ -6722,7 +6722,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
 Tom weapon system. Even greater of a problem,                                                                  3
@@ -6785,7 +6785,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
   Idle hovercraft could get their fans frozen in                                                               4
@@ -6850,7 +6850,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
                                                                                                                          5
@@ -6916,7 +6916,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
 mech is the fastest of all Clan designs, capable of                                                            6
@@ -6983,7 +6983,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
                                                                                                                          7
@@ -7049,7 +7049,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
 Campaign CORNER:                                                                                                8
@@ -7115,7 +7115,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
   Thus, the consternated woman allowed hatred                                                                  9
@@ -7183,7 +7183,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
                                                                                                                 10
@@ -7261,7 +7261,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
 Running MP: 9                                                                                         11
@@ -7344,7 +7344,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
 the hard-hitting long-range support weapon from                                                               12
@@ -7408,7 +7408,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
                                                                                           13
@@ -7501,7 +7501,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
 Length: 775 meters                                                                                       14
@@ -7566,7 +7566,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
 Lightning ten Scarborough-30 Series Naval                                                               15
@@ -7630,7 +7630,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
 Nose                                                                                               16
@@ -7702,7 +7702,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
                                                                                          17
@@ -7768,7 +7768,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
 AR-10 (10 Barracuda, 10 White Shark, 10                                                                     18
@@ -7834,7 +7834,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
   "You and I have a duty to protect the ST. IVES                                                              19
@@ -7895,7 +7895,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
 Mech Warrior To Gan Chao (3/4) CTF-3L Cataphract                                                                      20
@@ -7963,7 +7963,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
 with no possible obstacles to hide behind, a                                                                 21
@@ -8028,7 +8028,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
                                                                                               22
@@ -8070,7 +8070,7 @@ Tonnage: 60                                   The following rules should be cons
 
                                             system in action are available with an email to me at
 
-                                            jeffkwrb@iserv.net . A sample screen shot can be
+                                            e-mail-removed . A sample screen shot can be
 
 Equipment                 Mass              found                                                                        at
                           3.0
@@ -8116,7 +8116,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
                                                                                                           23
@@ -8253,7 +8253,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
                                                                              24
@@ -8321,7 +8321,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
                                                                                                  25
@@ -8385,7 +8385,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
 B) It must have a movement rate of at least 5                                                                  26
@@ -8448,7 +8448,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
 the probe unit will know it is blocked. At the star                                                           27
@@ -8514,7 +8514,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
                                                                                        28
@@ -8584,7 +8584,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
 Pursued Unit has an ECM Suite: -2                                                                             29
@@ -8651,7 +8651,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
 vehicles in battle (with appropriate skill levels),                                                            30
@@ -8715,7 +8715,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
 3) The supply/repair unit's player can destroy                                                                 31
@@ -8779,7 +8779,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
 1) All objectives are secure, and both parties                                                                  32
@@ -8847,7 +8847,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
 withdraws, it is considered to have retreated as                                                             33
@@ -8912,7 +8912,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
                                                                                                           34
@@ -8996,7 +8996,7 @@ BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech ma
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 
                                                                               35
@@ -9052,14 +9052,14 @@ there's no exact time table for getting these issues out, though a two month wai
 is the minimum to be expected. We all know life (and great new computer
 games) ruin a lot of our plans, so bear with me as I get ready to tackle Issue #7.
 Anyone out there got an idea or two for the grand event, Issue #10? Email me at
-jeffkwrb@iserv.net with some thoughts. 'Till next time, readers...'keep your back to
+e-mail-removed with some thoughts. 'Till next time, readers...'keep your back to
 the wind, your eye on the horizon, and keep your powder dry'.
 
 BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech material Copyright by FASA
 Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or
 trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this
 publication is to raise the level of popularity, and awareness of BattleTech. E-mail any submissions to me at
-jeffkwrb@iserv.net
+e-mail-removed
 
 ## Fanzine Battletech Issue 07
 
@@ -9096,7 +9096,7 @@ http://geocities.com/battletecezine any help from the community is greatly appre
 
          In other news Web RPG disappointed us all when it announced that it would be
 charging for use of its service. Anyone with on-line Battletech alternatives should e-mail
-them to me Apo@programmer.net so I can compile a list.
+them to me e-mail-removed so I can compile a list.
 
 Future Tech
 
@@ -9742,7 +9742,7 @@ futuretech together the scenario called Shaping the World. The response to playi
 battletech yielded four ways to play online. Last month I did not put much thought in the
 battletalk questions. After re reading them they sound like essay questions on a test. If
 any one of them catches your eye make sure you send your opinions to
-EdwardCapriolo@msn.com
+e-mail-removed
 
 Online Battletech
 
@@ -9839,7 +9839,7 @@ highly recommended.
 
                                                         Weapon Information
 
-         Designer: madixmh4@hotmail.com
+         Designer: e-mail-removed
          Armory: Corps Manufacturing Arm
 
                 Min  Short       Med             Long
@@ -10898,7 +10898,7 @@ large is up to you if you write. See the submission guidelines just below.
 be released until I've written an article for each section, and that's going to come as I put
 the Armageddon Unlimited Field Manual together. So, once you have this, you'll know
 that the AU FM is well on it's way. Good luck with your writing, and please submit your
-work when you have them ready. argentfire@wolvesau.net is where you can send them.
+work when you have them ready. e-mail-removed is where you can send them.
 
 Submissions
 
@@ -11054,7 +11054,7 @@ believe something can really be made of this E-Zine, but it has to be with your 
 contributions.
 
           I'll need formatting and authoring tips, graphics as well as setup options and
-suggestions. I will welcome them all at argentfire@wolvesau.net . Thank you, ahead of
+suggestions. I will welcome them all at e-mail-removed . Thank you, ahead of
 time, for participating in this E-Zine, even if it's just as a loyal reader and fan.
 
           ~The Wolf
@@ -11205,7 +11205,7 @@ especially in the section Intro to the Intro from page two of this E-Zine. If yo
 
 know anything else, if questions need to be answered, please feel free to email me at
 
-argentfire@wolvesau.net and I will answer as promptly as I am able.
+e-mail-removed and I will answer as promptly as I am able.
 
 Hopefully, Argent Fire will become a great resource for the on-line, and off-line,
 
@@ -13201,7 +13201,7 @@ UNIT/RESOURCE LISTINGS
           This is the place we list all of the unit
 web pages in existence. If you have a web page
 to submit here, please feel free to email them to
-argentfire@wolvesau.net and we'll get you taken
+e-mail-removed and we'll get you taken
 care of by the next issue.
 
 MechWarrior: Dark Age
@@ -13371,7 +13371,7 @@ now.
           So, if you have any formatting
 ideas, any images to use, or anything
 you would like to see, please feel free to
-contact us at argentfire@wolvesau.net
+contact us at e-mail-removed
 and we'll see what we can do to get you
 taken care of.
 
@@ -14755,7 +14755,7 @@ UNIT/RESOURCE LISTINGS                                BattleTech News & Reviews
           This is the place we list all of the unit   http://btechnewsandreview.tripod.com/
 web pages in existence. If you have a web page
 to submit here, please feel free to email them to     BattleTech - Until Your Cannon Glows
-argentfire@wolvesau.net and we'll get you taken
+e-mail-removed and we'll get you taken
 care of by the next issue.                            http://www.antishaft.com/battletech/
 
           Note that links are listed by category and  Lords of the Battlefield
@@ -14996,7 +14996,7 @@ really designed to support more than exists at present.
           Alright, the submission guidelines for this E-Zine are changing as well, hopefully
 for the better, and you can find those guidelines at the back of this E-Zine, just before the
 standard advertisements and page links. Speaking of page links, if you don't find yours
-there, feel free to email it to argentfire@wolvesau.net and we'll get it, put it in the next
+there, feel free to email it to e-mail-removed and we'll get it, put it in the next
 issue. On top of the submission guidelines, the E-Zine itself is going to change to
 become more free-form, less rigid; oh, the familiar articles are going to be there as they
 have been, and will likely stay in following issues. However, we will be fitting articles in
@@ -15385,7 +15385,7 @@ especially among older table-top Tech players. After that is an interview with R
 IS3025/Project Jenner fame, who will give us a run-down on how the game, and the league, are
 being designed best with BattleTech intent and players in mind. Finally, take a look over some of
 the adjusted rules and regulations of my own unit, Armageddon Unlimited and drop us a line at
-argentfire@wolvesau.net to let us know what you think about anything in this E-Zine.
+e-mail-removed to let us know what you think about anything in this E-Zine.
 
                           The Mech Warfare League
                                        MegaMek
@@ -16971,7 +16971,7 @@ I'll be writing this coming week; if you don't, come up with better, hehe. Oh, a
 
 forget to subscribe to the new mailing list by sending your email address and the name
 
-you want to go by to argentfire@wolvesau.net. Don't forget, also, you can find this
+you want to go by to e-mail-removed. Don't forget, also, you can find this
 
 information also posted at http://www.wolvesau.net/ArgentFire.
 
@@ -17147,7 +17147,7 @@ UNIT/RESOURCE LISTINGS                                     Maps & Missions
           This is the place we list all of the unit web
 pages in existence. If you have a web page to submit       missions
 here, please feel free to email them to                    http://www.alpha-strike.net/
-argentfire@wolvesau.net and we'll get you taken care
+e-mail-removed and we'll get you taken care
 of by the next issue.                                      MercStorm - Community based support for
 
           Note that links are listed by category and then  MechWarrior 4: Mercenaries
@@ -17383,7 +17383,7 @@ could better be served by additional help from you!                 nouncements 
 to be involved with Argent Fire. Whether you're a Battletech        Fire that you may have missed.
 site or another Mecha site, we would like to work with you in
 promoting your cause, and get you to help promote ours.                 If you have anything that you want to contribute to Argent
-                                                                    Fire, please send an email to editor@argentfire.com. I will
+                                                                    Fire, please send an email to e-mail-removed. I will
     One way that this can be done is by offering up content         read each and every email that comes through. I look forward
 that we can use each issue. If you hold contests, let us know!      to you or your site wanting to work with Argent Fire to continue
 We can showcase your winners. If your members write qual-           the spread of our favorite Mecha universes!
@@ -17400,7 +17400,7 @@ ARGENT F IRE                                                                    
            These submission guidelines apply to all content submit-     MechAssault and Halo. I so much enjoyed this game, that I
       ted to Argent Fire for publication. Please briefly read through   felt we should spotlight it for this issue. We start off with an
       this section before submitting any content. For all content,      interview with the CEO of Third Wave Games, the software de-
-      please send your submissions to editor@argentfire.com             veloper of War World, and follow it up with a full-fledged game
+      please send your submissions to e-mail-removed             veloper of War World, and follow it up with a full-fledged game
                                                                         review of the War World PC game. To coincide with the launch
            Fiction                                                      of this issue, a giveaway contest is also underway.
            Please include your personal contact information and a
@@ -17442,7 +17442,7 @@ pictures/screenshots.                                                   about th
     We are always interested in hearing about other ideas that
 the fans have that benefits the Battletech community. If you
 have other kinds of content that you feel deserves publication,
-please contact me at editor@argentfire.com to discuss it with
+please contact me at e-mail-removed to discuss it with
 me. I would be glad to work with you to include other kinds of
 appropriate content.
 
@@ -17615,7 +17615,7 @@ EARTHCON Central
 during the months of June through August. This section will be       table-top RPGs, Live-Action, card games, miniatures games, as
 updated as new information on Events are received. Most of these     well as PC and Console gaming. We've also have had a Gam-
 CONS feature Mecha or Wargames of some sort. If I have missed        ing Guest of Honor for several years now. Contact David Doub:
-anyone, it is not intentional. Please feel free to send in your CON  ex_mutants@hotmail.com
+anyone, it is not intentional. Please feel free to send in your CON  e-mail-removed
 or Gaming Event information for future listing to: matahari@
                                                                      06/16-18: Sci Fi Summer - Atlanta, GA
 battletechuniverse.org. If anyone is participating, or visiting any  http://sfscon.tripod.com/
@@ -17624,7 +17624,7 @@ of the listed CONS, please contact "Matahari" (at above listed
 email) as I am in need of reporters at these various events. ARE         Kick off the summer with Sci Fi Summer. Sci Fi Summer in-
 YOU UP FOR THE CHALLENGE?                                            cludes all the great aspects of a con including: Gamming, An Ar-
                                                                      cade, Movies, Music, A Dealers Room, A Con Suite, Great Panels,
-June 2006                                                            Parties and More!! Contact Greg LoCurto: glocurto@yahoo.com
+June 2006                                                            Parties and More!! Contact Greg LoCurto: e-mail-removed
 
 UNITED STATES (USA)                                                  06/23-24: Wizard Fest 2006 - Stamford, CT
                                                                      http://www.wizardcards.net/
@@ -17638,7 +17638,7 @@ gaming con in the St. Louis metro area. Events include historical,   net for reg
 sci-fi and fantasy miniatures; a Spycraft interactive RPG; board     online at www.wizardcards.com. Contact Ken Fisher: wizard5@
 games; family games; collectable card games;a Command Op-            globalserve.net
 erations Center event plus dealers. Registration is $18 until April
-15; $25 after that. Contact Jon Bancroft dieconhq@diecon.com         06/23-25: ApolloCon 2005 - Houston, TX
+15; $25 after that. Contact Jon Bancroft e-mail-removed         06/23-25: ApolloCon 2005 - Houston, TX
                                                                      DoubleTree Hotel Houston Intercontinental Airport
 06/02-03: Snake River Game Convention 2006                           (formerly Hyatt Regency Houston Airport)
 Idaho Falls, Idaho                                                   15747 John F. Kennedy Blvd.,Houston, TX 77032
@@ -17653,7 +17653,7 @@ movie theaters, fine dining, and hotels set in a rustic western      tion come t
 atmosphere. Come down to meet new friends, participate and           apollocon.org
 learn to play new games, and network with hundreds of others
 concerning the game community of eastern Idaho! Contact Mi-          06/28-02: Origins International Game Expo
-chael Offutt: kavrik@ida.net                                         Columbus, Ohio
+chael Offutt: e-mail-removed                                         Columbus, Ohio
                                                                      http://www.originsgames.com/
 06/09-11: Project A-Kon 17 - Dallas, Texas                           Greater Columbus Convention Center
 http://www.a-kon.com/
@@ -17676,12 +17676,12 @@ ARGENT F IRE                                                                    
        the world come to Origins to compete and to share their love of      http://www.spillfestival.no/
        games with a fellowship of players the likes of which they simply    Universitetet i Oslo, Blindern
        won't find anywhere else. Contact Sean Fannon: events@gama.
-       org or Jodie Panzeri: ops@gama.org                                       ARCON is a con for gaming enthusiasts from all over Norway.
+       org or Jodie Panzeri: e-mail-removed                                       ARCON is a con for gaming enthusiasts from all over Norway.
                                                                             The con is arranged yearly and collects creative and imaginative
        06/30-02: PortConMaine - South Portland, Maine                       people from all over Norway to play boardgames, role-playing
        http://www.portconmaine.com/                                         games, collectible card games, miniature games, see movies,
        Sheraton by the Maine Mall                                           participate in debates, exchange ideas, and have a good time.
-                                                                            Contact Jo-Herman Haugholt: johannes@huyderman.com
+                                                                            Contact Jo-Herman Haugholt: e-mail-removed
            Welcome to PortConMaine 2006: Revenge of the Pirates!
        YAR!! PortConMaine is Maine's biggest and best Anime & Gam-          AUSTRALIA, NEW ZEALAND
        ing Convention! Fan run and for fans, the convention has suc-
@@ -17697,7 +17697,7 @@ ARGENT F IRE                                                                    
                                                                             Vinge, editor Jim Frenkel,and Fan GoH Kevin McLean. Check the
     UNITED KINGDOM                                                          rest of the site for further details, or let us know if you have any
                                                                             questions. We'll be updating the site frequently over the coming
-       06/16-18: Q-Con XIII - Belfast, Northern Ireland                     year. Contact enquiries@conclave.sf.org.nz
+       06/16-18: Q-Con XIII - Belfast, Northern Ireland                     year. Contact e-mail-removed
        http://www.q-con.org.uk/
        Queen's University Student's Union                                   06/08-12: ConFlux - Canberra, Australia
                                                                             http://www.conflux.org.au/
@@ -17737,32 +17737,32 @@ ARGENT F IRE                                                                    
            Multi-genre convention featuring webcomics, console gam-       in Durham, North Carolina. We support the exploration of the sci-
        ing, LAN gaming, Japanese animation (anime), board games,          ence fields, their related technologies, and celebrates those cre-
        card games, roleplaying games, and other geeky goodness =)         ative arts that strive to answer the great \"What if?\". Trinoc*coN
-       Contact Mathew Daigle: m.daigle@ConnectiCon.org                    is dedicated to the promotion of imaginative inquiry into all as-
+       Contact Mathew Daigle: e-mail-removed                    is dedicated to the promotion of imaginative inquiry into all as-
                                                                           pects of speculative fiction and scientific exploration -- its past,
        07/07-09: M.O.O.N. CON - Richland Center, Wisconsin                its present, and especially its future. Contact Huey Hoague: lof-
-       http://www.mooncon.bravehost.com/                                  huey@nc.rr.com
+       http://www.mooncon.bravehost.com/                                  e-mail-removed
        Ramada Inn/White House Conferrence Center
        1450 Veteran's Drive                                               07/27-30: PHOENIX CON GAMES - Mesa, AZ
                                                                           http://www.conevents.com/
            General Science Fiction Fan Convention with Gaming, First      Hilton Phoenix East on the 60 Fwy & Alma School Rd.
        time ever in this community, first time ever for this convention.  1101 W. Holmes Ave. Mesa 85210
-       Contact Robert H. Poole: rpoole@mwt.net
+       Contact Robert H. Poole: e-mail-removed
                                                                               This year's Con Games convention has 24 hour gaming with
        07/12-16: DEXCON 9 - East Brunswick, NJ                            all of your favorite stuff. Come play Magic against Peter Adki-
        http://www.dexposure.com/dexcon9.html                              son, or do Roleplaying with The Dead Gentlemen! You'll find the
        The Hilton East Brunswick Hotel                                    MIB's and all of your favorite Steve Jackson Games there. We
        3 Tower Center Boulevard                                           have White Wolf sanctioned events, as well as a Live Action Old
                                                                           West Poker Tournament and much more. Contact Mary Erickson:
-           96 HOURS OF GAMING including RPGs, Board and card              mary@icehouseproductions.com
+           96 HOURS OF GAMING including RPGs, Board and card              e-mail-removed
        games, war and strategy games, CCGs, fantasy and historical
        miniatures, LAN and console games, and more than 60 LARPs          07/28-30: OGC - Manchester, NH
        as part of INTERCON NORTHEAST! Over 40 National Champion-          http://www.ogc-con.com/
        ships! RPGA and NAGA campaigns! SUGARFEST 2006 and choc-
        olate fondue! $2,500 Badge Puzzle! NO PER GAME FEES! Come              Radisson Hotel on Elm Street across from Verizon Arena.
-       and play! Contact Rebecca Badurina: becca@dexposure.com            Three day gaming convention with SJG, RPGs, CCGs, board
+       and play! Contact Rebecca Badurina: e-mail-removed            Three day gaming convention with SJG, RPGs, CCGs, board
                                                                           games, miniature games(BT, CAV, Warhammer (40K and Fan-
        07/14: Aurora-Con - Anchorage, Alaska                              tasy), Hordes, WM),LARP, RPGA, and much more!
-       http://www.auroracon.org/                                          Contact Lisa Sussenberger: OGCcon@yahoo.com
+       http://www.auroracon.org/                                          Contact Lisa Sussenberger: e-mail-removed
        William A. Egan Civic & Convention Center
        555 W. 5th Avenue                                                  EUROPE (WESTERN / EASTERN)
 
@@ -17774,7 +17774,7 @@ ARGENT F IRE                                                                    
        a warm and friendly setting to learn more about the culture of     velop bonds between the multiple groups of roleplayers in the
        Japan and to share in the experience that is the anime fan cul-    area of Valencia. We try not only to make tournaments and play
        ture. Easily accessible and conveniently located in the heart of   rpgs, we're trying to make friends with the same interests.
-       downtown Anchorage on 5th Avenue, Aurora-Con welcomes an-          Contact Alfredo Tarancon: req.staff@gmail.com
+       downtown Anchorage on 5th Avenue, Aurora-Con welcomes an-          Contact Alfredo Tarancon: e-mail-removed
        ime fans and Asian cultural enthusiasts across the north to join
        us for this special inaugural day. Mercedes Totman: information@   07/29-30: MittsommernachtsCon
        auroracon.org                                                      Laimering/Augsburg/Munich, Germany
@@ -17795,7 +17795,7 @@ ARGENT F IRE                                                                    
     UNITED STATES (USA)                                                     a guest of honor no less than Jacqueline Carey, Voltaire as musi-
                                                                             cal guest, and two rooms of gaming, Pi-Con will have all the fun
        08/01-06: World Boardgaming Championship                             of a sci-fi convention and a gaming convention under the same
-       Lancaster, PA                                                        roof. Contact Michael Whitehouse: chair@pi-con.org
+       Lancaster, PA                                                        roof. Contact Michael Whitehouse: e-mail-removed
        http://www.boardgamers.org/
        Lancaster Host Resort                                                08/18-20: Bubonicon 38 - Albuquerque, New Mexico
        2300 Lincoln Highway East (Route 30)                                 http://www.bubonicon.com/
@@ -17806,15 +17806,15 @@ ARGENT F IRE                                                                    
        open gaming. Junior Program for children through age 12. Qual-       querque since 1969. It is held on the last full weekend of August
        ity competition. No experience necessary; demos scheduled            before Labor Day weekend. Thus, it usually is the weekend be-
        throughout the week. Admission all inclusive. No event fees. Con-    fore Worldcon (unless Worldcon dates change like in 2005 and
-       tact Kaarin Engelmann: kaarin@boardgamers.org                        2006). The convention is focused primarily on literary authors
+       tact Kaarin Engelmann: e-mail-removed                        2006). The convention is focused primarily on literary authors
                                                                             and artists with a dedicated gaming area and an anime/media
-                                                                            room. Contact Dante Stewart: dmstewa@gmail.com
+                                                                            room. Contact Dante Stewart: e-mail-removed
 
 08/04-06: Fandemonium - Nampa, Idaho                                        08/23-27: 64th World Science Fiction Convention
 http://www.fandemonium.org                                                  Anaheim, California
 Nampa Civic Center                                                          http://www.laconiv.org/
 311 3rd St S, Nampa, ID 83651                                               Anaheim Convention Center/Anaheim Hilton/Anaheim Marriott
-                                                                            Contact Ira Ham: iraham@aol.com
+                                                                            Contact Ira Ham: e-mail-removed
     Fandemonium is a three-day celebration of Media Cul-
 ture and Fandom, with many events throughout the weekend.                   08/26-27: Battle for the Cure - Ballston Spa, NY
 [Screenings]: Sci-Fi, Fantasy, Anime, Horror & more, movies and             Table Top Games 82 Milton
@@ -17825,7 +17825,7 @@ ing]: Console, PC & Arcade. [Contests]: Fan Film, Fan Music Video           and 
 more. [Learning & Participation]: Panels, Workshops & Demon-                er goes to the Children's Hospital in Albany NY. We have been
 strations. You can also meet and talk with a wide variety of In-            steadily growing in size and looking to become bigger and better
 dustry and Genre Guests of Honor. Contact Chad Walker: harold.              every time. Contact Person: Nicholas Malinowski: Mournelyth@
-walker@mountainhome.af.mil                                                  hotmail.com
+e-mail-removed                                                  hotmail.com
 
 08/10-13 GenCon Indy 2006 - Indianapolis, Indiana                           EUROPE (WESTERN / EASTERN)
 http://www.gencon.com
@@ -17834,7 +17834,7 @@ Indiana Convention Center                                                   08/1
     Gen Con Indy is non-stop pedal to the metal action - RPG's,             B�rgerhaus Pfersee in Augsburg
 TCG's miniatures, board and electronic games, over 5000 events
 and hundreds of exhibitors. It is is the original, longest running,             Roleplay, tabletop, trading cards...gaming whatever you want
-best attended, gaming convention in the world. Last year, more              Contact Dominic Niederhoff: info@spielespieler.de
+best attended, gaming convention in the world. Last year, more              Contact Dominic Niederhoff: e-mail-removed
 than 26,000 unique attendees experienced Gen Con Indy. The
 biggest complaint we hear is that there is simply too much to
 do, see, and experience. Contact Stacia Kirby: stacia@speakeasy.
@@ -18575,7 +18575,7 @@ ARGENT F IRE                                                                    
       get until you basically become a one-man wrecking crew              War World web site at http://www.warworld.net. The price of
       for whom money is no longer an object. For me that oc-              the game is a very low $29.95. Pick up your copy today! If you
       curred right around the 78th round, but your mileage                have any feedback you would like to add about War World
-      may vary. Future upgrades to the game should include                or this review, please send them to feedback@argentfire.com
+      may vary. Future upgrades to the game should include                or this review, please send them to e-mail-removed
       more combat variety, especially in single-player mode.
 
     Another area of improvement is in the variety of maps
@@ -19007,7 +19007,7 @@ Blood Red and GW Fiery Orange.
                                                                                           If you have a how-to article involving assembly, painting,
                                                                                       custom work, etc for game pieces such as miniatures, build-
                                                                                       ings, terrain, scenes or any other related assembly item you
-                                                                                     can think of, you may submit them to editor@argentfire.com.
+                                                                                     can think of, you may submit them to e-mail-removed.
                                                                                       Your article must be thorough, providing plenty of pictures of
                                                                                      each step, and being detailed in description of assembly.
                                                                                       Please also provide your personal and contact information
@@ -19082,7 +19082,7 @@ on the battlefield!
 
    Stay tuned next issue for another miniature assembly guide. If you have any questions or comments
    concerning this Spider assembly guide, feel free to contact Jason "Lawgiver" Klotz, owner and operator
-   of Exodus-Road Hobbies, at lawgiver@exodus-road.com
+   of Exodus-Road Hobbies, at e-mail-removed
 
                                                                                                                                                     www.argentfire.com 37
 
@@ -19304,7 +19304,7 @@ at last perfected this science as a most                                        
 lethal handheld weapon known in exis-          "But we are the most advanced sol-       relating to the Battletech Universe
 tence."                                    diers of all time. You yourself had said     that you would like to see pub-
                                            that we are the pinnacle of science!"        lished, please send in your request
-    With a flick of my wrist, I activated  The young man would not be silenced.         to fiction@argentfire.com
+    With a flick of my wrist, I activated  The young man would not be silenced.         to e-mail-removed
 the wand, letting loose a twisting beam
 of black matter that swayed and curled         I remembered his name now.                                              www.argentfire.com 41
 with the movements of my wrist.
@@ -19662,7 +19662,7 @@ ARGENT F IRE                                                            a battle
 We provide a continually updated list of product offerings for FanPro/CBT, WizKids/MWDA and other Mecha Universes. While we will not
 advertise for a particular company or entity that would like to promote their business for personal gain, we will promote products for as many
 Mecha-related universes as possible in an effort to spread the popularity of all of them. If we are currently not listing products for FanPro/CBT,
-WizKids/MWDA or other Mecha Universes that you would like to see, please send an email to editor@argentfire.com. NOTE: All release dates
+WizKids/MWDA or other Mecha Universes that you would like to see, please send an email to e-mail-removed. NOTE: All release dates
 are set by the product manufacturer and are subject to change. Argent Fire has no control over any changes in release dates.
 
                                Total Warfare                                        Coming Soon
@@ -20796,7 +20796,7 @@ From wmarples on the Lords of the Battlefield Forum, 02.15.04:
           Alright, folks, that's it for this issue's Bio-Feedback. I want to send a hearty thank you,
 again, to everyone who commented and everyone who has enjoyed this E-Zine. I hope we can
 continue the positive influx of articles, emails, and healthy posts that are displayed here. Simply
-send your comments, compliments, or disturbances with this E-Zine to argentfire@wolvesau.net.
+send your comments, compliments, or disturbances with this E-Zine to e-mail-removed.
 
           ~The Wolf
 
@@ -21601,7 +21601,7 @@ likely to lose more than you'll make on the movie, and it'll go to video before 
 string you up for producing a flop. Classic is the ONLY way to go because over 2/3rds of the multi-
 million fan community is still based on Classic BattleTech. Dark Age is too new an enterprise, and
 you will lose with it. In all honesty I don't believe I'm the only one with that opinion. I would dare
-you to contact me, Mr. Devlin, at argentfire@wolvesau.net and obtain a listing of the sites and
+you to contact me, Mr. Devlin, at e-mail-removed and obtain a listing of the sites and
 forums I have found to visit which, I believe, is all of them, and then you search for BattleTech
 Movie on any of those sites, and you will find, I believe, more detractors than supporters. Just my
 two cents.
@@ -22696,7 +22696,7 @@ UNIT/RESOURCE LISTINGS                                         DropShip Command 
           This is the place we list all of the unit web pages  and Reviews and Forums area
 in existence. If you have a web page to submit here,           http://www.dropshipcommand.com/
 please feel free to email them to
-argentfire@wolvesau.net and we'll get you taken care           Galleries
+e-mail-removed and we'll get you taken care           Galleries
 of by the next issue.                                          Dak's BattleTech Miniatures Gallery
 
           Note that links are listed by category and then      http://www.luckshire.com/flealord/dakgallery/DakGall
@@ -28946,23 +28946,23 @@ Registration # 887203-00391-62A.              The need for surplus equipment is 
                                               3045 Model. Like new interior.         offering a 100% money back
                                               Many custom upgrades. Virtual          guarantee.
                                               walkthrough available!
-                                                                                     laser@straightstar.harmony.fwl.comnet
-                                                88974anon@MRBC.outreach.la.comnet
+                                                                                     e-mail-removednet
+                                                e-mail-removednet
 overhaul, and moderate armor
                                               Awesome 9M BattleMech
 repair.                                       3055 Model. Good condition,
                                               single owner. Wanted to trade for
-78820204anon@MRBC.outreach.la.comnet          like year Warhammer - 6D, or will
+e-mail-removednet          like year Warhammer - 6D, or will
                                               consider sale for the right price.
 Wanted!
-Company strength mercenary unit                 bill.hawkins@alex.dewitt.fs.comnet
+Company strength mercenary unit                 e-mail-removednet
 with Dragoon C rating or higher for
 garrison duty and light raiding               Enhance Your ER PPC
 activity. Pay depending upon                  Tired of mediocre performance
 experience. Standard contract                 from your high tech equipment?
 terms apply.                                  Straight Star Incorporated has
                                               been manufacturing OEM quality
-strikeforce@melissagov.melissa.la.comnet      focusing lenses and particle
+e-mail-removednet      focusing lenses and particle
 
 Tech's Needed                                                                        Transport Available
 The Third Wolf Hunters need
@@ -28972,13 +28972,13 @@ ER PPC's, and ER Laser weapons                                                  
 a must! Experience with Garret
 DJ2 tracking system a plus!                                                          missions only.         Employer
 
-twhr@twhr.outreach.la.comnet                                                         responsible for all damages to
+e-mail-removednet                                                         responsible for all damages to
 
                                                                                      ship. Security deposit required
 
                                                                                      prior to embarkation.
 
-                                                                                     saving.grace@merc.galatea.la.comnet
+                                                                                     e-mail-removednet
 
 Clan Salvage!                                                                        Reward!
                                                                                      Centarus Transportation will pay a
@@ -28990,18 +28990,18 @@ acquired       Clan  Salvage.                                                   
                                                                                      center on Keeling. No questions
 Experience with non-standard                                                         asked.
 
-transit points necessary. Potential                                                  reward@centarus.keeling.fwl.comnet
+transit points necessary. Potential                                                  e-mail-removednet
 
 for light combat.
 
-ashook.deka@tek.luthien.dc.comnet
+e-mail-removednet
 
  FREE SKYE!                                                                          Advertise!
                                                                                      Advertise in Trading Shots. Fee
 Surplus Equipment                                                                    based upon circulation and
 Learn how you can make millions                                                      duration of ad.
 selling surplus equipment. Your
-introductory kit contains all the                                                    ads@cq.solarisvii.la.comnet
+introductory kit contains all the                                                    e-mail-removednet
 
 
 The Official Classic BattleTech Fanzine
@@ -29063,7 +29063,7 @@ when I feel up to it.
 
                                 Every month we get thousands of e-mails from subscribers
                        and readers alike. We've decided it's time to start printing them.
-                       Please send your comments to cqletters@cq.solarisvii.la.comnet
+                       Please send your comments to e-mail-removednet
 
          Dear CQ:                                CQ Staff:
          I'm writing to thank you for your
@@ -31300,11 +31300,11 @@ from Jade Falcon stockpile!                 (wargames), and festivities.      ad
 
 We have every type of ammo you          Reserve your tickets now!             Auction to take place on Galatea.
 need to outfit your entire regiment!                                          Terran Standard Calendar Date:
-                                        gathering@nwhl.northwind.cm.comnet    October 7th, 3068.
-ammoguy@ammoinc.sommerset.la.comnet
+                                        e-mail-removednet    October 7th, 3068.
+e-mail-removednet
                                         Mercenary Alliance    high-risk       Interested parties contact:
 Battle Armor Clearance!                 Tired of low-paying,
-                                        missions?                             clansalvage@csi.galatea.la.comnet
+                                        missions?                             e-mail-removednet
 Longinus Battle Armor 20% off
 retail!                                 Join the Mercenary Alliance, and      Interstellar Correspondence
                                                                               Courses
@@ -31321,7 +31321,7 @@ retail!                                 Join the Mercenary Alliance, and      In
                                         One year memberships begin as
                                         low as 100,000 Cb.                    Aerospace Combat
                                                                               Battlefield Tactics
-                                        mercs@ma.galatea.la.comnet            Objective Raids
+                                        e-mail-removednet            Objective Raids
                                                                               Special Operations
                                         Mail Order Ammo                       Tactical Assaults
                                         Don't pay retail ever again!          Withdrawing Under Fire
@@ -31329,21 +31329,21 @@ retail!                                 Join the Mercenary Alliance, and      In
                                         In stock now ATM ER ammo taken        Or get your specialized degree in
                                         from Jade Falcon stockpile!           Mercenary Command!
 
-battlearmor@armsdeal.atreus.fwl.comnet  We have every type of ammo you        For free (no obligation) information
+e-mail-removednet  We have every type of ammo you        For free (no obligation) information
                                         need to outfit your entire regiment!  contact:
 Experienced  Security  Tech
-Needed!                                 ammoguy@ammoinc.sommerset.la.comnet   icc@icc.bordon.fwl.comnet
+Needed!                                 e-mail-removednet   e-mail-removednet
 
                                         Upgraded Maxim Transport              Advertise!
                                                                               Advertise in Trading Shots. Fee
 The Tau Ceti Rangers are in need                                              based upon circulation and
 of experienced security techs. Pay                                            duration of ad.
 commiserate with experience.
-                                                                              ads@cq.solarisvii.la.comnet
+                                                                              e-mail-removednet
 Forward your resume to:                 Low miles! All battle damage
                                         expertly repaired. Best offer.
-hr@tcr.tauceti.la.comnet
-                                        812232anon@MRBC.outreach.la.comnet
+e-mail-removednet
+                                        e-mail-removednet
 Imported Clan Tech
 Straight to you from behind enemy       Riot Duty
 lines. We have a limited stock of       Experienced mercenary company
@@ -31354,7 +31354,7 @@ Tech.
 
 Forward your anonymous bid to:          Previous experience with civil
                                         unrest is a must. Experience with
-madcat2@clanrunner.sommerset.la.comnet  guerilla warfare a plus.
+e-mail-removednet  guerilla warfare a plus.
 
 Northwind Highlanders Annual            Transport           reimbursement
 Gathering Of The Clans
@@ -31365,7 +31365,7 @@ Of The Clans.                           also negotiable.
 
                                         Send resume and references to
 
-                                        86776anon@MRBC.outreach.la.comnet
+                                        e-mail-removednet
 
 
 The Official Classic BattleTech Fanzine
@@ -31729,7 +31729,7 @@ EVENT HAPPENINGS
 NECRONOMICON                      U�CON                                DREAMATION 2006
 
 www.stonehill.org/necmain.htm     www.ucon-gaming.org                  www.dexposure.com/d2006.html
-Email: grendel@stonehill.org      Email: ucon-info@ucon-gaming.org     Email: dreamation@dexposure.com
+Email: e-mail-removed      Email: e-mail-removed     Email: e-mail-removed
 Where: Tampa, Florida             Voice-Mail: (734) 930-6363           Where: East Brunswick, New Jersey
 Dates: October 28 -- October 30   Where: Ann Arbor, Michigan           Dates: January 19 -- January 22
 Location: Hyatt Regency Downtown  Dates: November 4 -- November 6      Location: The East Brunswick Hilton
@@ -31738,10 +31738,10 @@ FanPro Games: Classic Battletech  Location: Student Union at UoM       FanPro Ga
 PENTACON XXI                                                           TEMPLECON 2006
                                     ShadowRun.
 www.pentacongames.com                                                  www.templecon.com
-Email: games@pentacongames.com    GENCON SO CAL                        Email: Questions@templecon.com
+Email: e-mail-removed    GENCON SO CAL                        Email: e-mail-removed
 Where: Fort Wayne, Indiana                                             Where: Providence, Rhode Island
 Dates: November 4 -- November 6   www.gencon.com                       Dates: January 27 -- January 29
-Location: Grand Wayne Center      Email: events@gencon.com             Location: Holiday Inn on Atwells Avenue
+Location: Grand Wayne Center      Email: e-mail-removed             Location: Holiday Inn on Atwells Avenue
 FanPro Games: Classic Battletech  Phone: (800) 529-EXPO (3976)         FanPro Games: Classic Battletech
                                   Where: Anaheim, California
                                   Dates: November 17 -- November 20
@@ -31758,69 +31758,69 @@ FIREBASE                                                          LISTINGS
 UNITED STATES                   Lucy's Hobbys                     The Dragon's Den                  Dragon's Lair Games
                                 300 S. Court St
 ARIZONA                         Alturas, CA 96101                 605 W. 29th Street                5118 South State Road 7
-                                lucerhob@hdo.net                  Pueblo, CO 81008                  Ft. Lauderdale, FL 33314
-The Game Den Games & Gifts      Commando:                         Stormwolf3000@hotmail.com         dragonslairgames@aol.com
+                                e-mail-removed                  Pueblo, CO 81008                  Ft. Lauderdale, FL 33314
+The Game Den Games & Gifts      Commando:                         e-mail-removed         e-mail-removed
                                 Robin "JT Havoc" Brush            Commando:                         Commando: Ray "Gideon" Arrastia
                                                                   John "Taz_Term" Tiffany
 1239 E. McKellips RD
                                                                                                     Sanctuary Games & Books
 Mesa, AZ 85203                  Riverview Hobby Shop              Alternate Universe                1200 Edgewood Ave S.
                                                                                                     Jacksonville, FL 32205
-Mesaman22@aol.com               215 Robert Lane                   410 W. 24th                       emip@attglobal.net
+e-mail-removed               215 Robert Lane                   410 W. 24th                       e-mail-removed
 Commando: Joel "Joel47" Agee    Bakersfield, CA 93308             Pueblo, CO 81003                  Commando:
-                                Commando: Mark "Marius" Reindl    altuni3@tokyo.com                 Douglas "Silvermane Wolf" Riley
+                                Commando: Mark "Marius" Reindl    e-mail-removed                 Douglas "Silvermane Wolf" Riley
                                                                   Commando:                         Stephen "s514" Meyer
 Game Depot                      Scenario Game                     John "Taz_Term" Tiffany
 3136 S McClintock DR            & Hobby Shoppe
 Suite 13                        37120 Fremont Boulevard           Valhalla's Game Center            Sci-Fi City
 Tempe, AZ 85282-8001            Fremont, CA 94536-3606            6161 W. 44th Ave                  6006 East Colonial Dr.
-morfeld@visitalk.com            chuckkw@pacbell.net               Wheatridge, CO 80033              Orlando, FL 32807
-Commando: Joel "Joel47" Agee    Commandos:                        Loki@valhallas.com                Commando: Ray "Gideon" Arrastia
+e-mail-removed            e-mail-removed               Wheatridge, CO 80033              Orlando, FL 32807
+Commando: Joel "Joel47" Agee    Commandos:                        e-mail-removed                Commando: Ray "Gideon" Arrastia
                                 Robert "Hardcase" Owens           Commando:
 Game Nightz                     Frank "BT_Snipe" Diaz             Joel "Septicemia" Steverson       Sunshine Roleplayers
 9617 N. Metro Parkway W.                                                                            7921 Bird Road
 (MetroCenter Mall)              COLORADO                          CONNECTICUT                       Miami, FL 33155
-Phoenix, AZ 85051                                                                                   rpgs@bellsouth.net
+Phoenix, AZ 85051                                                                                   e-mail-removed
 Commando: Joel "Joel47" Agee    Hobbytown - South                 Citadel Game Store                Commando: Ray "Gideon" Arrastia
                                 839 N. Academy Blvd.              537 Long Hill Rd.
 CALIFORNIA                      Colo. Springs, CO 80909           Groton Ct. 06430                  TATE'S Gaming Satellite
-                                spitfire05@adelphia.net           860-445-0641                      4554 North University Drive
-Frontline Games                 Commandos:                        citadel.games@sbcgobal.neth       Lauderhill, FL 33351
-905 West Texas Street           Mike "Archangel" Wheaton          Commando:                         alanleipzig@yahoo.com
+                                e-mail-removed           860-445-0641                      4554 North University Drive
+Frontline Games                 Commandos:                        e-mail-removedh       Lauderhill, FL 33351
+905 West Texas Street           Mike "Archangel" Wheaton          Commando:                         e-mail-removed
 Fairfield, CA 94509             George "Skyhigh" Blouin           Anthony "Shadhawk" Hardenburgh    Commando: Ray "Gideon" Arrastia
-Edge1945@aol.com
+e-mail-removed
 Commando: Scott "Edge" Duncan   Complete Games and Hobbies        Omni Comics and Cards             War Dogs Game Center
                                 326 N. Tejon St.                  732 Silas Deane Highway           2777 University Blvd W
 Game Empire                     Colo. Springs, CO 80903           Wethersfield, CT 06109            Jacksonville, FL 32217
-7051 Clairemont Mesa Blvd       gamer326@rmi.net                  adeptus@ribhus.com                devin@sgtsniff.com
+7051 Clairemont Mesa Blvd       e-mail-removed                  e-mail-removed                e-mail-removed
 Suite 306                       Commando:                         Commando: Doug "Stray Cat" Smith  Commando:
 San Diego, CA 92111             Mike "Archangel" Wheaton                                            Douglas "Sislvermane Wolf" Riley
 Commando: Alex "Grendel" Lam                                      FLORIDA                           Stephen "s514" Meyer
                                 Gamer's Haven
 Game Towne                      5640 N. Academy                   Brooms And Books                  GEORGIA
 3954 Harney St                  Colo. Springs, CO 80918           8120 121st Ave East
-San Diego, CA 92110             xen3@hotmail.com                  Parrish, FL 34219                 Georgia Tech Student Center
-GameTowne@yahoo.com             Commando:                         sales@broomsandbooks.com          350 Ferst Drive NW
+San Diego, CA 92110             e-mail-removed                  Parrish, FL 34219                 Georgia Tech Student Center
+e-mail-removed             Commando:                         e-mail-removed          350 Ferst Drive NW
 Commandos:                      Mike "Archangel" Wheaton          Commando: James "Bear I" Brown    http://www.studentcenter.gatech.edu/
 Alex "Grendel" Lam                                                                                  Atlanta, GA 30332-0458
-Larry "Senior GM" White         Bonnie Brae                       Borderlands Comics                immaculateimage@hotmail.com
+Larry "Senior GM" White         Bonnie Brae                       Borderlands Comics                e-mail-removed
                                 Hobby Shop                        and Games                         Commando:
 Great Escape Games              3421 S Broadway                   10230-11 Atlantic Blvd            Russell "Toecutter" Timm
 1537 Howe Ave Suite #200        Englewood, CO 80110               Jacksonville, FL 32244
-Sacramento, CA 95825            Commando:                         osohok@attbi.com                  The War Room
-gartl1@pacbell.net              Joel "Septicemia" Steverson       Commando:                         5950 State Bridge Rd
+Sacramento, CA 95825            Commando:                         e-mail-removed                  The War Room
+e-mail-removed              Joel "Septicemia" Steverson       Commando:                         5950 State Bridge Rd
 Commando:                                                         Douglas "Silvermane Wolf" Riley   Suite 130
 Robin "JT Havoc" Brush          Marshak's House of Fantasy        Stephen "s514" Meyer              Duluth, GA 30097
-                                256 Linden Street                                                   store@thewarroom.com
+                                256 Linden Street                                                   e-mail-removed
                                 Fort Collins, CO 80524-2424       Dragon Star                       Commandos:
-                                marshaks@frii.com                 1607-D North Nova Rd              John "Pacer" Nelson
+                                e-mail-removed                 1607-D North Nova Rd              John "Pacer" Nelson
                                 Commando: Kevin "Joskney" Roof    Holly Hill, FL 2117               T.J. "Halcyon" Austin
-                                                                  dragonstargames@bellsouth.net     Thomas "Fusion Gun" Ricks
+                                                                  e-mail-removed     Thomas "Fusion Gun" Ricks
 Hobbytown USA                   The Dragon's Eye                  Commando:                         Mark "Wolf Clan" Ruppert
                                 412 Grand Mesa                    Douglas "Silvermane Wolf" Riley   Russell "Toecutter" Timm
 3069 W. Bullard Ave             Unit One
 Fresno, CA 93712                Grand Junction, CO 81503
-mreindl@attbi.com               katylainsae@yahoo.com
+e-mail-removed               e-mail-removed
 Commando: Mark "Marius" Reindl  Commando: Harry "Truhart" Oxford
 
 8 The Commando Quarterly
@@ -31829,67 +31829,67 @@ Commando: Mark "Marius" Reindl  Commando: Harry "Truhart" Oxford
 IDAHO                              Patch and Crow's Nest            MechJock                                       Firebase Listings
                                    1800 Claflin Ste. 202            5671 North Westnedge
 Dark Horse Games                   Manhattan, KS 66502              Kalamazoo, MI 49004              MISSOURI
-2226 W Main                        products@patchandcrowsnest.com   propwash@mechjock.com
+2226 W Main                        e-mail-removed   e-mail-removed
 Boise, ID 83702                    Commando:                        Commandos:                       Above & Beyond Games,
 Commando: Chad "loki" Walker       William "incrdibil" Pennington   Charles "IronSphinx" Wilson      Miniatures
                                                                     Glenn "Lobsterback" Hopkins      2314 N.W Vivion Road
 ILLINOIS                           LOUISIANA                                                         Northmore, MO 64150
-                                                                    Pandemonium                      sims_1o1@hotmail.com
+                                                                    Pandemonium                      e-mail-removed
 Castle Perilous Games              Tom's Triple Play                1858 Middlebelt                  Commandos:
 715 S. University Ave              170 Old Minden Road              Garden City, MI 48135            Jeffery "Vladimir Jorgensson" Smith
-carbondale, IL 62901               Suite 19 B                       brandonp@gr-lakes.com            Michael "hellhound" Gebert
-castlep@AOL.com                    Bossier City, LA 71111           Commando:
-Commando: Kevin "Corsair" Collier  esavell@sport.rr.com             Timothy "Khan Joseph Mallan"     The Chess Club
+carbondale, IL 62901               Suite 19 B                       e-mail-removed            Michael "hellhound" Gebert
+e-mail-removed                    Bossier City, LA 71111           Commando:
+Commando: Kevin "Corsair" Collier  e-mail-removed             Timothy "Khan Joseph Mallan"     The Chess Club
                                    Commando: Jonathan               Piazzi                           2300 N.W. Vivion Road
 Dizzy Dugout                       "MadDogMaddux" Andrus                                             Riverside, MO 64150
-Highway 159 and Main St.                                            Riders Hobby                     vladimir@discoverynet.net
+Highway 159 and Main St.                                            Riders Hobby                     e-mail-removed
 Collinsville, IL 62234             MASSACHUSETTES                   42011 Ford Rd                    Commando:
 Commando:                                                           Canton, MI 48187                 Jeffery "Vladimir Jorgensson" Smith
-Michael "Tikibelly" Kehoe          The Compleat Strategist          inefficiency@aol.com
+Michael "Tikibelly" Kehoe          The Compleat Strategist          e-mail-removed
                                    201 Mass Avenue                  Commando:                        Comic City
 The Fantasy Shop-                  Boston, MA 02115                 Timothy "Khan Joseph Mallan"     8336 Watson Rd
-Fairview Heights                   lsanto@rcn.com                   Piazzi                           Saint Louis, MO 63119
+Fairview Heights                   e-mail-removed                   Piazzi                           Saint Louis, MO 63119
 10850 Lincoln Trail                Commando:                                                         Commando:
 Fairview Heights, IL 62208         Brian "Pimp Daddy B." Guarnieri  R.I.W. Hobbies                   Michael "Tikibelly" Kehoe
 Commando:                                                           29116 Five Mile Rd.
 Michael "Tikibelly" Kehoe          Danger Planet Games              Livonia, MI 48154                The Fantasy Shop - Affton
-                                   36 Spruce Street                 riwhobbies1@aol.com              9030 Gravois Rd.
+                                   36 Spruce Street                 e-mail-removed              9030 Gravois Rd.
 INDIANA                            Waltham, MA 02453                Commandos:                       Affton , MO 63123
-                                   swordbrethren@yahoo.com          Glenn "Lobsterback" Hopkins      Commando:
+                                   e-mail-removed          Glenn "Lobsterback" Hopkins      Commando:
 GameCon South Bend                 Commando:                        Robert "Bostwick" Strathmann     Michael "Tikibelly" Kehoe
 Century Center                     Brian "Pimp Daddy B." Guarnieri  Joseph "Frater Innominatus"
 120 South Saint Joseph Street                                       Whittington                      Fantasy Shop- Florissant
 South Bend, IN 46601               MAINE                                                             8232 N. Lindbergh Blvd.
-info@gameconsouthbend.com                                           TC Paintball                     Florissant, MO 63031
+e-mail-removed                                           TC Paintball                     Florissant, MO 63031
 Commando: Aaron "Bear" Gregory     Greenhouse Games                 132 West Main Street             Commando:
                                    269 Water Street                 Gaylord, MI 49735                Michael "Tikibelly" Kehoe
-Game Preserve - Greenwood          Gardiner, ME 04345               wberry@tcpaintball.com
-1551 E. Stop 12 Road               thecancerman@hotmail.com         Commando:                        NEBRASKA
+Game Preserve - Greenwood          Gardiner, ME 04345               e-mail-removed
+1551 E. Stop 12 Road               e-mail-removed         Commando:                        NEBRASKA
 Indianapolis, IN 46227             Commando:                        Tom "Steelpimp" Heath
-gwstore@gamepreserve.com           Robert "Ranger" Marden                                            Dragon's Lair Comics
+e-mail-removed           Robert "Ranger" Marden                                            Dragon's Lair Comics
 Commando: Jason "Banzai" Byers                                      Titan Games                      8316 Blondo St.
                                    MICHIGAN                         637 Capitol Ave SW               Omaha, NE 68134
-Game Preserve -                                                     Battle Creek, MI 49015           lair@dragons-lair.com
-West Lafayette                     21st Century Comics              orders@titangames.com            Commando:
+Game Preserve -                                                     Battle Creek, MI 49015           e-mail-removed
+West Lafayette                     21st Century Comics              e-mail-removed            Commando:
 On the Levee in Wabash Landing     and Games                        Commandos:                       Andrew "Earl of Omaha" Hall
 305 Brown Street                   515 East Grand River             Charles "IronSphinx" Wilson
 West Lafayette, IN 47906           East Lansing, MI 48823           Aaron "Gravedigger" Pollyea      Ground Zero Hobby
-tmstore@gamepreserve.com           willi558@msu.edu                                                  794 Fort Crook Rd S
+e-mail-removed           e-mail-removed                                                  794 Fort Crook Rd S
 Commando: Jason "Banzai" Byers     Commandos:                                                        Bellevue, NE 68005
-                                   Charles "IronSphinx" Wilson                                       www.smd1877@aol.com
-The Keep                           Aaron "Gravedigger" Pollyea                                       gzhobby@cox.net
+                                   Charles "IronSphinx" Wilson                                       e-mail-removed
+The Keep                           Aaron "Gravedigger" Pollyea                                       e-mail-removed
 4734 Parnell Ave                                                                                     Commandos:
 Fort Wayne, IN 46825               Blue Dragon                      MINNESOTA                        John "Deacon Blues" Scheibeler
-carynus@verizon.net                45581 Mound Road                                                  Andrew "Earl of Omaha" Hall
+e-mail-removed                45581 Mound Road                                                  Andrew "Earl of Omaha" Hall
 Commando: Aaron "Bear" Gregory     Shelby Twp., MI 48317            Source Comics & Games            Michael "hellhound" Gebert
-                                   sarrath@bluedragongames.com      1601 West Larpenteur Ave.
+                                   e-mail-removed      1601 West Larpenteur Ave.
 KANSAS                             Commando:                        Falcon Heights, MN 55113         NEW HAMPSHIRE
-                                   Robert "Bostwick" Strathmann     bobsource@aol.com
+                                   Robert "Bostwick" Strathmann     e-mail-removed
 Dreamcatcher                                                        Commando: Greg "Mauler" Mueller  Elite Hobbies & Models
 1016 North Washington              Fortress Games                                                    90 Washington St.
 Junction City, KS 66441            425 Albert Ave.                  Village Games                    Unit 334
-drmchr@oz-online.net               East Lansing, MI 48823           300 East Main Street             Dover, NH 03820
-Commando:                          Commando:                        Anoka, MN 55303                  elitehobby@aol.com
+e-mail-removed               East Lansing, MI 48823           300 East Main Street             Dover, NH 03820
+Commando:                          Commando:                        Anoka, MN 55303                  e-mail-removed
 William "incrdibil" Pennington     Joseph "Frater Innominatus"      Commando: Greg "Mauler" Mueller  Commando:
                                    Whittington                                                       P. David "Ogawa" Baughman
 
@@ -31901,69 +31901,69 @@ COMMANDO [QUARTERLY]
 The Game Castle                       Grasshopper's Comics             Underground Games                  R&B Hobby
                                                                        8316 Pineville-Matthews Rd         178 S Main St
 123 Nashua Road #9                    76 Hillside Ave                  (Close to Carolina Place Mall)     Bowling Green Ohio, OH 43402
-                                                                       Charlotte, NC 28226                rbgames@aol.com
-Londonderry, NH 03053                 Williston Park, NY 11596         undergroundgames@bellsouth.net     Commando:
+                                                                       Charlotte, NC 28226                e-mail-removed
+Londonderry, NH 03053                 Williston Park, NY 11596         e-mail-removed     Commando:
                                                                        Commando: Doug "Irishman" Foley    Thomas "Marauder" Carter
-custserv@thegamecastle.com            GHOPCOM@AOL.COM
+e-mail-removed            e-mail-removed
                                                                        OHIO                               Star Gaming
 Commando:                             Commando:                                                           290 West Avenue, Suite A
 P. David "Ogawa" Baughman             Anthony "Shadhawk" Hardenburgh   Armoury Games                      Tallmadge, OH 44278
-                                                                       479 Hill Road North, Pickerington  strgaming@cs.com
+                                                                       479 Hill Road North, Pickerington  e-mail-removed
 The Jumpgate                          Kings Games                      Pickerington, OH 43147-8985        Commando:
-2800 Lafayette Road                   1724 East 12th Street            bruce@armourygames.com             Chuck "Zerorunner" Rankine
+2800 Lafayette Road                   1724 East 12th Street            e-mail-removed             Chuck "Zerorunner" Rankine
 Portsmouth, NH 03801                  Brooklyn, NY 11229               Commando: Paul "Neuro" Elswick
-connect@jumpgatelink.com              ashv@kingsgames.com                                                 Warzone-Matrix
+e-mail-removed              e-mail-removed                                                 Warzone-Matrix
 Commando:                             Commando:                        Black Swamp Games                  4704 Rocky River Drive
 P. David "Ogawa" Baughman             Jason "Panzerfaust 150" Weiser   4125 Monroe St.                    Cleveland, OH 44100
                                                                        Toledo, OH 43606                   Commandos:
-The Paperback Bazaar                  Men-At-Arms Hobbies              Blackswampgames@yahoo.com          Brian "Sarge" Huss
+The Paperback Bazaar                  Men-At-Arms Hobbies              e-mail-removed          Brian "Sarge" Huss
 120 Tri-City Plaza                    134 Middle Country Road          Commandos:                         John "Mephisto" Dunn
 Somersworth, NH 03878                 Middle Island, NY 11953          Jeffrey "WhiteRhino" Flowers
-bazaar@pbbz.com                       Arelendil@aol.com                Thomas "Marauder" Carter           Wexford Hill Hobbies
+e-mail-removed                       e-mail-removed                Thomas "Marauder" Carter           Wexford Hill Hobbies
 Commando:                             Commando:                        Tracy "BadKarma" Higgins           1217 East Stroop Rd
 P. David "Ogawa" Baughman             John "Bleusman" Hudson           Greg "Hedgehog" Bushroe            Kettering, OH 45429
-                                                                                                          Theguys@wexfordhillhobbies.com
+                                                                                                          e-mail-removed
 Toys from the Attic                   Millennium Games & Hobbies       Comic Heaven                       Commando:
 93 Main Street                        3047 West Henrietta Rd.          4829 Robinhood Drive               Brian "Dragonskull" Stull
 Somersworth, NH 03878                 Rochester, NY 14623              Willoughby, OH 44094
-DNTB2001@aol.com                      MillenniumGames@hotmail.com      Commando: Brian "Sarge" Huss       OKLAHOMA
+e-mail-removed                      e-mail-removed      Commando: Brian "Sarge" Huss       OKLAHOMA
 Commando:
 P. David "Ogawa" Baughman             Monkey Head Games                EAC Games                          Wizards Asylum
                                       1244 Route 25                    2562 Detroit                       749 Jenkins
 Wizards Tower                         Selden, NY 11784                 Maumee, OH 43537                   Norman, OK 73069
-49 Kinsley Road                       Arelendil@aol.com                Earnie@Eacgames.com                wizardsgames@cox.net
+49 Kinsley Road                       e-mail-removed                e-mail-removed                e-mail-removed
 Nashua, NH 03060                      Commando:                        Commandos:                         Commando: Ross "Ross" Hines
 Commando:                             John "Bleusman" Hudson           Greg "Hedgehog" Bushroe
 Brian "Pimp Daddy B." Guarnieri                                        Jeffrey "WhiteRhino" Flowers       The Original Game Shop
                                       Neutral Ground                                                      6524 East 51st St.
 NEW JERSEY                            122 West 26th Street, 4th Floor  The Game Room                      In The Farm Shopping Center
                                       New York, NY 10001               3131 W. Sylvania Ave.              Tulsa, OK 74145
-Comics Plus                           editor@neutralground.net         Toledo, OH 43613                   Commando:
-1690 Route 38                         Commando:                        GEcomics@aol.com                   Kevin "BearClaw_Leader" Kyrouac
+Comics Plus                           e-mail-removed         Toledo, OH 43613                   Commando:
+1690 Route 38                         Commando:                        e-mail-removed                   Kevin "BearClaw_Leader" Kyrouac
 Armory Plaza                          Jason "Panzerfaust 150" Weiser   Commandos:
 Mt. Holly , NJ 0860                                                    Tracy "BadKarma" Higgins           OREGON
-highlanderburial@juno.com             The Strategy Game Corner         Jeffrey "WhiteRhino" Flowers
+e-mail-removed             The Strategy Game Corner         Jeffrey "WhiteRhino" Flowers
 Commando:                             1200 Jericho Tpk                 Thomas "Marauder" Carter           Beyond Comics
 Todd "Highlanderburial" Wardwell      Huntington, NY 11743                                                322 East Main St.
                                       Commando:                        GameQuest                          Medford, OR 97501
-                                      Anthony "Shadhawk" Hardenburgh   4030 Lincoln Way East              brushclan@frontiernet.net
+                                      Anthony "Shadhawk" Hardenburgh   4030 Lincoln Way East              e-mail-removed
                                                                        Suite A                            Commando:
    NEW MEXICO                         Zombie Planet                    Massillon, OH 44646                Robin "JT Havoc" Brush
-                                      1238 Central Avenue              gamequest@myexcel.com
+                                      1238 Central Avenue              e-mail-removed
       Active Imagination              Albany, NY 12205                 Commando:                          Gamestorm 6 Convention
-      11200 Montgomery Blvd NE        zombiekhan@aol.com               Chuck "Zerorunner" Rankine         Double Tree Hotel Portland-
+      11200 Montgomery Blvd NE        e-mail-removed               Chuck "Zerorunner" Rankine         Double Tree Hotel Portland-
       Albuquerque, NM 87111           Commandos:                                                          Columbia River
-      rbergstrom@aigamestore.com      Louis "Nukeloader" Myers         Matrix Games and Diversions        PO Box 764
+      e-mail-removed      Louis "Nukeloader" Myers         Matrix Games and Diversions        PO Box 764
       Commando: Jeff "BaronJ" Phipps  Eric "Bombtech" Lautenschalger   5384 East Lake Road                Portland, OR 97207
-                                                                       Sheffield Lake, OH 44054           aaroncurtis@attbi.com
-   NEW YORK                           NORTH                            Matrix@Centurytel.net              Commando:
+                                                                       Sheffield Lake, OH 44054           e-mail-removed
+   NEW YORK                           NORTH                            e-mail-removed              Commando:
                                                                        Commando: John "Mephisto" Dunn     George "Giskard" Paresa
      Flights of Fantasy               CAROLINA
       488 Albany-Shaker Road                                           Midgard
       Loudonville, NY 12205           Game Masters                     5541 Westerville Rd
-      fof@nycap.rr.com                1612 E. Ozark Rd                 Westerville, OH 43081
-      Commandos:                      Gastonia, NC 28054               jzgauntlet@yahoo.com
-      Louis "Nukeloader" Myers        kaytman@hotmail.com              Commando: Paul "Neuro" Elswick
+      e-mail-removed                1612 E. Ozark Rd                 Westerville, OH 43081
+      Commandos:                      Gastonia, NC 28054               e-mail-removed
+      Louis "Nukeloader" Myers        e-mail-removed              Commando: Paul "Neuro" Elswick
       Eric "Bombtech" Lautenschalger  Commando:
                                       Greg "Y2Krankor" Gershowitz
 10 The Commando Quarterly
@@ -31973,16 +31973,16 @@ PENNSYLVANIA                        OwlCon                           Shardz     
                                     Rice University                  9555 King's Charter Drive
 Games Only Emporium                 6100 Main Street                 Suite E                        The Last Square
 230 South 8th Street                Houston, TX 77005-1892           Ashland, VA 23005              5944 Odana Road
-Lemoyne, PA 17043                   mjcasav@RICE.EDU                 shardz@comcast.net             Madison, WI 53719
-maygam@ptdprolog.net                Commando:                        Commando:                      Chad@Lastsquare.com
+Lemoyne, PA 17043                   e-mail-removed                 e-mail-removed             Madison, WI 53719
+e-mail-removed                Commando:                        Commando:                      e-mail-removed
 Commando: Mark "speck" Yingling     Jon "Grimmwitt" Wooldridge       Chuck "Metal Carnage" Stocky   Commando:
                                                                                                     Robin "Shooter" Powers
 Game Masters                        Thor's Hammer                    WASHINGTON
                                     12636 Research Blvd                                             Misty Mountain
 3439 Babcock Blvd.                  Suite C-109                      Amazing Stories                1922 S Stoughton Rd
 Pittsburgh (North Hills), PA 15237  Austin, TX 78759                 2101 E Fourth Plain Blvd       Madison, WI 53716
-Commando:                           James55-45@yahoo.com             Vancouver, WA 98661            steve@mistymountaingames.com
-Robert "MacCarter" Jackson          Commando: Robert "Pidge" Pigeon  kommandoprime@yahoo.com        Commando:
+Commando:                           e-mail-removed             Vancouver, WA 98661            e-mail-removed
+Robert "MacCarter" Jackson          Commando: Robert "Pidge" Pigeon  e-mail-removed        Commando:
                                                                      Commando:                      Robin "Shooter" Powers
 RHODE ISLAND                        VIRGINIA                         George "Giskard" Paresa
                                                                                                     WYOMING
@@ -31990,50 +31990,50 @@ Tactics Games                       Coyote's Den                     Genesis Gam
 505 Waterman Avenue                 90 Lee Jackson Hwy               8912 161st Ave. NE             Level 12
 East Providence , RI 02914          Suite B-19                       Redmond, WA 98052              114 West 2nd
 Commando: Doug "Stray Cat" Smith    Staunton, VA 24401               Commando:                      Casper, WY 82601
-                                    coyotesden@rica.net              Larry "Senior GM" White        mark@level12.net
+                                    e-mail-removed              Larry "Senior GM" White        e-mail-removed
 TENNESSEE                           Commando:                                                       Commando: Kevin "Joskney" Roof
                                     Al "Coyote" Kraus                Merlyn's
 Round Table                                                          19 W. Main                          CANADA
 2800 Sutherland Ave                 The Dragon's Hoard               Spokane, WA 99201
-Knoxville, TN 37919                 17 East Johnson Street           goribob@aol.com                ALBERTA
-ATN082268@aol.com                   Staunton, VA 24401               Commando:
-Commando: Andrew "Andrew" Norris    harry@thedragonshoard.com        Brian "JadeHellbringer" Bunch  Sentry Box
+Knoxville, TN 37919                 17 East Johnson Street           e-mail-removed                ALBERTA
+e-mail-removed                   Staunton, VA 24401               Commando:
+Commando: Andrew "Andrew" Norris    e-mail-removed        Brian "JadeHellbringer" Bunch  Sentry Box
                                     Commando:                                                       1835 - 10th Ave. S.W.
 TEXAS                               Jon "AngelRipper" Frideres       Table Top Games                Calgary, AB T3C 0K2
                                                                      Lakewood Cinema Plaza          events@sentrybox.com
 Dragon's Lair Comics                The Dragon's Hoard               2510 S. 84th St., Suite D-22   Commando:
 and Fantasy                         (Harrisonburg)                   Lakewood, WA 98499             Nathaniel "Sledge" Olsen
-7959 Fredericksburg #129            Valley Mall                      chris@www.tabletopgames.net
+7959 Fredericksburg #129            Valley Mall                      e-mail-removed
 San Antonio, TX 78229               1925 E. Market Street            Commandos:                     Warp 2
-david@dlair.net                     Harrisonburg, VA 22801           Larry "Senior GM" White        12863 97 Street
-Commando: Robert "Pidge" Pigeon     harry@thedragonshoard.com        Kevin "Ace" Cox                Edmonton, AB T5E 4C3
-                                    Commando:                                                       daveb22@telusplanet.net
+e-mail-removed                     Harrisonburg, VA 22801           Larry "Senior GM" White        12863 97 Street
+Commando: Robert "Pidge" Pigeon     e-mail-removed        Kevin "Ace" Cox                Edmonton, AB T5E 4C3
+                                    Commando:                                                       e-mail-removed
 GamesMasters Unlimited              Jon "AngelRipper" Frideres       WISCONSIN                      Commando: Rod "Warrior" Klatt
 8660 Hwy. 6 North
 Houston, TX 77095-2201              Game Parlor                      Adventure Games Plus           Gamer's Lair
-rpinkerton@gamesmasters.com         (Chantilly Location)             735 South 108th Street         3528 137th Avenue
+e-mail-removed         (Chantilly Location)             735 South 108th Street         3528 137th Avenue
 Commando:                           13936 Metrotech Drive            West Allis, WI 53214           Edmonton, AB T5Y 2X5
-Jon "Grimmwitt" Wooldridge          Chantilly, VA 20151              staff@agpweb.com               play@gamespace.ca
-                                    elerfald@gameparlor.com          Commando:                      Commando: Rod "Warrior" Klatt
+Jon "Grimmwitt" Wooldridge          Chantilly, VA 20151              e-mail-removed               e-mail-removed
+                                    e-mail-removed          Commando:                      Commando: Rod "Warrior" Klatt
                                     Commandos:                       Rick "Rick Steele" Remer
                                     Buster "Banshee" McCall                                         Dave's Fun & Games
                                     Chad "UrbieMech" Derrenbacker    Fortress Games                 4907 50 Avenue (Basement)
                                                                      N78 W14579 Appleton Ave.       Red Deer, AB T4N 4A6
-Horizon Games - South               Game Parlor                      Menomonee Falls, WI 53051      davedave2001@hotmail.com
-                                    (Woodbridge Location)            panamon@wi.rr.com              Commando: Rod "Warrior" Klatt
+Horizon Games - South               Game Parlor                      Menomonee Falls, WI 53051      e-mail-removed
+                                    (Woodbridge Location)            e-mail-removed              Commando: Rod "Warrior" Klatt
 349 El Dorado                       14400 Smoketown Road             Commando:
 Webster, TX 77598                   Woodbridge, VA 22192             Paul "Cyberserfer" Buss        Mission: Fun And Games
-woodlands@horizongames.com          elerfald@gameparlor.com                                         8636 McKenney Avenue
+e-mail-removed          e-mail-removed                                         8636 McKenney Avenue
 Commando:                           Commandos:                       Game Universe                  St. Albert, AB T8N 2G4
-Todd "BlueWeasel" Thrash            Buster "Banshee" McCall          4631 S 108th St                missionfun@telusplanet.net
+Todd "BlueWeasel" Thrash            Buster "Banshee" McCall          4631 S 108th St                e-mail-removed
                                     Darrell "FlailingDeath" Myers    Greenfield, WI 53228-2508      Commando: Rod "Warrior" Klatt
-Midnight Comics                                                      james@game-universe.com
+Midnight Comics                                                      e-mail-removed
 & Games, LLC                        One Eyed Jaques                  Commando:                      NEWFOUNDLAND
 13711 Westheimer                    3104 W Cary Street               Rick "Rick Steele" Remer
 Ste Q                               Richmond, VA 23221               Stephen "Mostfoul" Gabriel     Timemasters Inc.
-Houston, TX 77077                   oneeyedjaques@hotmail.com                                       33 Kenmount Road
-sandman@midnightcomics.com          Commando:                        Hobbytown USA - Brookfield     St.John's, NL A1B 1W1
-Commando:                           Chuck "Metal Carnage" Stocky     17115-C West Bluemound Rd.     geoffSeymour@nf.sympatico.ca
+Houston, TX 77077                   e-mail-removed                                       33 Kenmount Road
+e-mail-removed          Commando:                        Hobbytown USA - Brookfield     St.John's, NL A1B 1W1
+Commando:                           Chuck "Metal Carnage" Stocky     17115-C West Bluemound Rd.     e-mail-removed
 Jon "Grimmwitt" Wooldridge                                           Brookfield, WI 53005           Commando:
                                                                      Commando:                      Ron "Steel Hawk" Barter
                                                                      Rick "Rick Steele" Remer
@@ -32045,71 +32045,71 @@ COMMANDO [QUARTERLY]
 ONTARIO                       Worlds Collide                   Paradigm Infinitum                 Damage-Unlimited
                               88 Simcoe St                     220 Orchard Road #03-01            Theobaldgasse 20
 Bayshore Hobbies              Oshawa, ON L1C 4R5               Midpoint Orchard                   Vienna, A-1060
-529 Concession Street         N/A@NA.com                       Singapore, 258852                  Austria
-Hamilton, ON L8V 1A7          Commando:                        Singapore                          stadthalter@damage-town.com
-bayshore@interlynx.net        Scott "Crimson Marauder"         info@pi.com.sg                     Commando:
+529 Concession Street         N/e-mail-removed                       Singapore, 258852                  Austria
+Hamilton, ON L8V 1A7          Commando:                        Singapore                          e-mail-removed
+e-mail-removed        Scott "Crimson Marauder"         e-mail-removed                     Commando:
 Commandos:                    Whitmarsh                        Commando:                          Johann "Eddie" Haderer
                                                                Jia Tian "Wobbly Guy" Yeo
 Shaun "Ostwar" Clough                                                                             Spielerei
                                                                Settlers' Cafe                     Mariahilfer Stra�e 88a
 Martin "Scum" Plut            INTERNATIONAL                    39, North Canal Road               Vienna, A-1070
                                                                Singapore, 059295                  Austria
-Crossed Swords                Questing Knight Games            Singapore                          office@spielerei.at
-722 Annette Street,           6 Old Bakery Row, The Parade     info@settlerscafe.com              Commando:
+Crossed Swords                Questing Knight Games            Singapore                          e-mail-removed
+722 Annette Street,           6 Old Bakery Row, The Parade     e-mail-removed              Commando:
 Toronto, ON M6S 2E2           Wellington                       Commando:                          Johann "Eddie" Haderer
-info@crossedswords.com        Telford , Shropshire , TF11PS    Jia Tian "Wobbly Guy" Yeo
+e-mail-removed        Telford , Shropshire , TF11PS    Jia Tian "Wobbly Guy" Yeo
 Commando: Martin "Scum" Plut  United Kingdom                                                      Untouchables
-                              qkg@btconnect.com                Solaris 7                          Schulgasse 7
+                              e-mail-removed                Solaris 7                          Schulgasse 7
 Fandom II                     Commandos:                       Vtoraya Kabelnaya street 10-2      Vienna, A-1180
 162 Laurier Ave. West         Alan "Fox1" Davies               Moscow, 121601                     Austria
-Ottawa, ON K1P 5J4            Mark "Red Lancer" Wallace        Russian Federation                 jhaderer@hotmail.com
-rpippus@cyberus.ca                                             choam@choam.ru                     Commando:
+Ottawa, ON K1P 5J4            Mark "Red Lancer" Wallace        Russian Federation                 e-mail-removed
+e-mail-removed                                             e-mail-removed                     Commando:
 Commandos:                    Role n Play                      Commando: Ivan "Vano" Kozlov       Johann "Eddie" Haderer
 Nicholas "Wendigo" Charland   21 Broad Street
 Andrew "RAM" McBride          Wolverhampton, WV1 1HZ           Libreria Ouroboros                 Canberra Games Days
                               United Kingdom                   Via Marino Mazzacurati 74/76       Australian National University
-GamezClub                     orders@role-n-play.co.uk         Roma, 00148                        Canberra, 2600
+GamezClub                     e-mail-removed         Roma, 00148                        Canberra, 2600
 980 Coxwell Ave               Commando:                        Italy                              Australia
-Toronto, ON M4C 3G5           R Grant "Digital Mage" Erswell   woodygreve@virgilio.it             mark.somers@netspeed.com.au
-info@gamezclub.com                                             Commando:                          Commando: Mark "Trance" Somers
+Toronto, ON M4C 3G5           R Grant "Digital Mage" Erswell   e-mail-removed             e-mail-removed
+e-mail-removed                                             Commando:                          Commando: Mark "Trance" Somers
 Commandos:                    Wallace Games & Hobbies          Alessandro "WoodyGreve" Piroddi
 David "Abatka" Leaver         Centro Comercial La Belize                                          Tactics
 Andrew "RAM" McBride          frente Mercadona, Cabo de Palos  Trollbarlang                       Basement London Court
 Martin "Scum" Plut            Cartagena (Murcia), 30370        Andr�ssy �t 33.                    St George's Terrace end
                               Spain                            Budapest, 1061                     Perth, 6000
-Hairy Tarantula               mark@online1.co.uk               Hungary                            Australia
-354 Yonge St                  Commando:                        info@trollbarlang.hu               TACTICSWA@aol.com
+Hairy Tarantula               e-mail-removed               Hungary                            Australia
+354 Yonge St                  Commando:                        e-mail-removed               e-mail-removed
 Second Floor                  Mark "Red Lancer" Wallace        Commando:                          Commando:
 Toronto, ON M5B1S5                                             Endreffy "Endrosz" J�nos           Adam "Ivoryskull" Jones
-Us@hairyt.com                 Confederaci�n
+e-mail-removed                 Confederaci�n
 Commandos:                    Pasaje de los Tilos, n� 30       Kapocs                             The Hall of Heroes
 James "White Knight" Miller   M�laga, 29007                    VII. Wessel�nyi u. 17. 4. emelet.  & Heroines Inc.
 Nicholas "Wendigo" Charland   Spain                            Ki�t egyes�let                     5 Mackie Street
-David "Abatka" Leaver         raptors@confederacion.com        Budapest, 1077                     Victoria Park
+David "Abatka" Leaver         e-mail-removed        Budapest, 1077                     Victoria Park
                               Commando:                        Hungary                            Perth, 6100
-                              Salvador "Salvitas" Perez        bbbandi@yahoo.com                  Australia
-                                                               Commando:                          denis1975@iinet.net.au
+                              Salvador "Salvitas" Perez        e-mail-removed                  Australia
+                                                               Commando:                          e-mail-removed
 The Loft (Wyldstar)           Sol Negro                        Endreffy "Endrosz" J�nos           Commando:
                               Barriada de la Luz,                                                 Adam "Ivoryskull" Jones
 19 Simcoe St N                Calle Miguel �ngel, M�laga       Fuchs
 Oshawa, ON L1H 6W7            Local al lado del Portal n�5     Haupplatz 14                       The Gamers Guild
 n/a@N/a.com                   M�laga, 29004                    Schwechat, A-2320                  Rod Evans S.C.C
 Commando:                     Spain                            Austria                            160 Hay Street
-Scott "Crimson Marauder"      solnegroaj@hotmail.com           alexander.fuchs@aon.at             Perth, 6000
+Scott "Crimson Marauder"      e-mail-removed           e-mail-removed             Perth, 6000
 Whitmarsh                     Commando:                        Commando:                          Australia
-                              Salvador "Salvitas" Perez        Johann "Eddie" Haderer             vargr@iinet.net.au
+                              Salvador "Salvitas" Perez        Johann "Eddie" Haderer             e-mail-removed
                                                                                                   Commando:
 NEXUS                         TWT                              World of Warhammer WOW             Adam "Ivoryskull" Jones
 122 Princess St               C/Mel�ndez Vald�s, 14            Pulverturmgasse 18
 Kingston, ON K7L 1A7          Madrid, AE 28015                 Vienna, A-1090
-doesnothave@email.address     Spain                            Austria
-Commando:                     master@twt.es                    jhaderer@hotmail.com
+e-mail-removed     Spain                            Austria
+Commando:                     e-mail-removed                    e-mail-removed
 Andrew "RAM" McBride          Commando:                        Commando:
                               David "David" Mota               Johann "Eddie" Haderer
 Series X
 4848 Yonge Street             Ludoteca El Conclave
 Toronto, ON M2N 5N2           Calle Calvo Asensio n� 12
-marktourigny@rogers.com       Madrid, RI 28224
+e-mail-removed       Madrid, RI 28224
 Commando:                     Spain
 James "White Knight" Miller   Commando: David "David" Mota
 
@@ -34668,7 +34668,7 @@ have to say about what we are doing and                                         
 would like to know what you want to see. You                                                     out in `05. These new rules bring
 can also send any questions, suggestions,                                                        Shadowrun into a new direction but also
 ideas, or "letters to the editor" to                                                             keep the flavor of the previous Shadowrun
-editor@commandohq.com.                                                                           systems history. I have seen the new SR4
+e-mail-removed.                                                                           systems history. I have seen the new SR4
                                                                                                  book and so far have liked what I have seen.
      To start with we have a yearend review                                                      Now all I need is some time to play.
 for you. We have many things that are from
@@ -34854,7 +34854,7 @@ COMMANDO [QUARTERLY]
 DREAMATION 2006                          CON OF THE NORTH                           OBERCON 2006
 
 www.dexposure.com/d2006.html             www.conofthenorth.com                      www.oberlin.edu/stuorg/OGRE/obercon/
-Email: dreamation@dexposure.com          Email: info@conofthenorth.org              Email: ogre@oberlin.edu
+Email: e-mail-removed          Email: e-mail-removed              Email: e-mail-removed
 Where: East Brunswick, New Jersey        Where: St. Paul, Minnesota                 Where: Oberlin, Ohio
 Dates: January 19 -- January 22          Dates: February 17 - February 19           Dates: March 10 - March 12
 Location: The East Brunswick Hilton      Location: Holiday Inn St. Paul East        Location: Wilder Building
@@ -34863,7 +34863,7 @@ FanPro Games: Classic Battletech         FanPro Games: Classic Battletech       
 TEMPLECON 2006                           BASHCON XXI                                MARMALADE DOG 11
 
 www.templecon.com                        utbash.utoledo.edu/index.php?s=bashcon     www.marmaladedog.org
-Email: Questions@templecon.com           Email: Terry.Biel@Gmail.com                Email: friarbacon@gmail.com
+Email: e-mail-removed           Email: e-mail-removed                Email: e-mail-removed
 Where: Providence, Rhode Island          Where: Toledo, Ohio                        Phone: (269) 387-2292
 Dates: January 27 -- January 29          Dates: February 24 -- February 26          Where: Kalamazoo, Michigan
 Location: Holiday Inn on Atwells Avenue  Location: University of Toledo Student     Dates: March 24 -- March 26
@@ -34874,9 +34874,9 @@ TRICENTRIC                               FanPro Games: Classic Battletech,
 www.concentricconventioncompany.com        ShadowRun                                 CANADIAN BAYCON
 Email:
                                          MEGACON                                    www.greatcanadianbaycon.com
-  info@ConcentricConventionCompany.com                                              Email: baycon@interlynx.net
+  e-mail-removed                                              Email: e-mail-removed
 Where: Fort Wayne, Indiana               www.megaconvention.com                     Phone: (905) 516-4904
-Dates: February 10 - February 12         Email: info@megaconvention.com             Where: Hamilton, Ontario
+Dates: February 10 - February 12         Email: e-mail-removed             Where: Hamilton, Ontario
 Location: Grand Wayne Convention Center  Where: Orlando, Florida                    Dates: April 28 - April 30
 FanPro Games: Classic Battletech         Dates: February 24 - February 26           Location: Ramada Plaza Hotel, 150 King St. E
                                          Location: Orange County Convention Center  FanPro Games: Classic Battletech
@@ -34894,7 +34894,7 @@ CALIFORNIA
 Brookhurst Hobbies
 12188 Brookhurst St.
 Garden Grove, CA 92840
-highlanderburial@juno.com
+e-mail-removed
 Commando:
                                    ILLINOIS                         MICHIGAN                           Grand Adventures
                                                                                                        Comics and Games
@@ -34902,7 +34902,7 @@ Commando:
                                                                     425 Albert Ave.                    803 N. Thompson Ln
                                    4 Club Center Circle             East Lansing, MI 48823             Suite 102A
                                    Suite E                          Commando:                          Murfreesboro, TN 37129
-                                   Edwardsville, IL 62025           John "Mephisto" Dunn               grant@grandadventurescomics.com
+                                   Edwardsville, IL 62025           John "Mephisto" Dunn               e-mail-removed
                                    Commando:                                                           Commando:
                                    Chuck "Zerorunner" Rankine                                          Lloyd "Enigma Nostra" Houk
 
@@ -34911,44 +34911,44 @@ Todd "Highlanderburial" Wardwell   Tomorrow is Yesterday, Inc       NEBRASKA
 Endgame                            5600 N 2nd St                    Ground Zero Comics                      CANADA
 921 Washington                     Loves Park, IL 61111             4601 S 50th St.
 Oakland, CA 94607                  Commando:Nathanael "Doc" Dolan   Suite 301                          ONTARIO
-chris@endgameoakland.com                                            Omaha , NE 68117
-Commando: Jeston "FyreMoth" Lam    INDIANA                          gzhobby@cox.net                    The Comic Stop and Toy Cave
+e-mail-removed                                            Omaha , NE 68117
+Commando: Jeston "FyreMoth" Lam    INDIANA                          e-mail-removed                    The Comic Stop and Toy Cave
                                                                     Commandos:                         2949 Dundas Street West
 The Gaming Expierience             Game Preserve                    Michael "hellhound" Gebert         Toronto, ON M6P 1Z2
-3208 Stine Road                    305 brown st                     John "Deacon Blues" Scheibeler     comicstop@rogers.ca
+3208 Stine Road                    305 brown st                     John "Deacon Blues" Scheibeler     e-mail-removed
 Bakersfield, CA 93309              on the levee                                                        Commando:
 www.thegxp.com                     West Lafayette, IN 47906         NEW HAMPSHIRE                      David "Abatka" Leaver
-Commando:                          customercare@gamepreserve.com
+Commando:                          e-mail-removed
 Robert "Hawkeye" Frank II          Commando:                        Wizards Tower                      INTERNATIONAL
                                    Robert "Gunner" Reynolds         49 Kinsley Street
 HobbyTown USA
 
 3915 Fremont Hub                   Gamerz                           Nashua, NH 03060                   Questing Knight Games
 Fremont, CA 94538                  7749 South Meridian St.          United States                      6 Old Bakery Row
-htuFremontCa@yahoo.com             Indianapolis, IN 46217           wizardstower@verizon.net           The Parade, Wellington
+e-mail-removed             Indianapolis, IN 46217           e-mail-removed           The Parade, Wellington
 Commando: Frank "BT_Snipe" Diaz    Commados:                        Commando:                          Telford , Shropshire , TF11PS
                                    Jason "Banzai" Byers             Douglas "Pryde" Akin               United Kingdom
-Matchplay                          Rick "Mattlov" Martin                                               qkg@btconnect.com
+Matchplay                          Rick "Mattlov" Martin                                               e-mail-removed
 560 Showers Dr # 4                 Ronald "Black Knight" Ralston    OHIO                               Commandos:
 Mountain View, CA 94040                                                                                Carl "JadePhoenix" Evans
-conan@matchplay.com                MASSACHUSETTES                   Ahzz'z Arena
+e-mail-removed                MASSACHUSETTES                   Ahzz'z Arena
 Commando: Frank "BT_Snipe" Diaz                                     3202 Whipple NW                    NAS Keflavik Community
                                    Hobby Bunker                     Canton, OH 44718                   Center
-COLORADO                           33 Exchange Street               ahzz@sssnet.com                    US Naval Air Station Keflavik
+COLORADO                           33 Exchange Street               e-mail-removed                    US Naval Air Station Keflavik
                                    Malden, MA 02148                 Commando:                          Bldg. 932
-Digital Dungeon                    matt@hobbybunker.com             Chuck "Zerorunner" Rankine         FPO, AE 09728
+Digital Dungeon                    e-mail-removed             Chuck "Zerorunner" Rankine         FPO, AE 09728
 1705 9th                           Commando:                                                           Iceland
-Greeley, CO 80631                  Brian "Pimp Daddy B." Guarnieri  Mind Games                         nas_famhsg@naskef.navy.mil
-ddungeon@qwest.net                                                  2115 N. Renolds Rd.                Commando:
+Greeley, CO 80631                  Brian "Pimp Daddy B." Guarnieri  Mind Games                         e-mail-removed
+e-mail-removed                                                  2115 N. Renolds Rd.                Commando:
 Commando: Matt "Joker" Langford    Pandemonium                      Toledo, OH 43615                   Buster "Banshee" McCall
-                                   Books & Games                    Larryknoke@aol.com
+                                   Books & Games                    e-mail-removed
 CONNECTICUT                        Harvard Square (The Garage)      Commando:                          Haupplatz 14
                                    36 JFK St.                       Greg "HedgeHog" Bushroe            Schwechat, A-2320
 Citadel Game Store                 Cambridge, MA 02138                                                 Austria
-537 Long Hill Rd.                  werther@hilander.com             TENNESSEE                          alexander.fuchs@aon.at
+537 Long Hill Rd.                  e-mail-removed             TENNESSEE                          e-mail-removed
 Groton Ct. 06430                   Commando:                                                           Commando:Johann "Eddie" Haderer
 860-445-0641                       Brian "Pimp Daddy B." Guarnieri
-citadel.games@sbcgobal.neth                                                                            White Dwarf Books
+e-mail-removedh                                                                            White Dwarf Books
 Commando: Matthew "Rogue
 Commander" Cahoon
 
@@ -34956,7 +34956,7 @@ FLORIDA                            Your Move Games                  Armchair War
                                                                                                        Perth CBD
 Hobbytown USA                      389 Highland Avenue              2026 Ft. Campbell Blvd.            Perth, 6000
 11727 N Dale Mabry Hwy             Somerville,, MA 02144            Clarksville, TN 37042              Australia
-Tampa, FL 33618                    ben@yourmovegames.com            awfury@bellsouth.net               tim@whitedwarfbooks.com
+Tampa, FL 33618                    e-mail-removed            e-mail-removed               e-mail-removed
 Commando: Larry "Highball" Leslie  Commando:                        Commando:                          Commando:
                                    Brian "Pimp Daddy B." Guarnieri  Joseph "G.I.Journalist" Bicchieri  Adam "Ivoryskull" Jones
 
@@ -35164,7 +35164,7 @@ is greater than before. Can I have my copy of    -- dioramas of this size and sc
                                                                                                      the editors, suggestions of the kind of
                                                      10. Sni       Clan Cloud Cobra 244              articles you'd like to see, or even submis-
                                                                                                      sions you'd like us to consider. Please email
-                                                          Congratulations to Jeyar! Many people      us ar editor@commandohq.com.
+                                                          Congratulations to Jeyar! Many people      us ar e-mail-removed.
                                                      have expressed an interest in the details of
                                                      the games he participated in, so briefly, here
                                                      they are:
@@ -41523,8 +41523,8 @@ EVENT HAPPENINGS
 THE GREAT                                     RISING PHOENIX CON                     OASIS
  CANADIAN BAYCON
                                               www.willworkfordice.com                www.warhorn.net/oasis19/
-www.greatcanadianbaycon.com                   Email: AndrewV@WILLWORKFORDICE.COM     Email: GRuiz6@cfl.rr.com
-Email: baycon@interlynx.net                   Where: West Allis, Wisconsin           Where: Orlando, Florida
+www.greatcanadianbaycon.com                   Email: e-mail-removed     Email: e-mail-removed
+Email: e-mail-removed                   Where: West Allis, Wisconsin           Where: Orlando, Florida
 Phone: (905) 516-4904                         Dates: May 6 -- May 7                  Dates: May 26 -- May 28
 Where: Hamilton, Ontario                      Location: Tommy Thompson Youth Center  Location: Sheraton World Resort
 Dates: April 28 -- April 30                   FanPro Games: Classic Battletech
@@ -41533,9 +41533,9 @@ FanPro Games: Classic Battletech              DRUMS ALONG                       
                                                THE MAUMEE #7
 CLEVELAND                                                                            ORIGINS
  GAMERS GAME DAY                              www.hmgsgl.com/drums.htm
-                                              Email: Drums@hmgsgl.com                www.originsgames.com
+                                              Email: e-mail-removed                www.originsgames.com
 www.warhorn.net/clevelandgamers               Where: Toledo, Ohio                    Where: Columbus, OH
-Email: jmd15@cwru.edu                         Dates: May 19 -- May 20                6/29-7/2/06
+Email: e-mail-removed                         Dates: May 19 -- May 20                6/29-7/2/06
 Where: Cleveland, Ohio                        Location: The Toledo Plaza             Location: Greater Columbus
 Dates: April 22
 Location: Warzone Matrix                        2340 South Reynolds Road               Convention Center
@@ -41546,7 +41546,7 @@ FanPro Games: Shadowrun                       MARCON                            
 RECON                                         www.marcon.org
                                               Where: Columbus, Ohio                    Iron Wind Metals
 www.hmgs-south.com                            Dates: May 26 -- May 28
-Email: chuck@hmgs-south.com                   Location: Hyatt Regency                DEXCON 9
+Email: e-mail-removed                   Location: Hyatt Regency                DEXCON 9
 Where: Tampa, Florida
 Dates: April 28 -- April 30                     350 North High Street                www.dexposure.com
 Location: Busch Gardens Comfort Inn           FanPro Games: Shadowrun                Where: East Brunswick, New Jersey
@@ -41568,44 +41568,44 @@ ALABAMA                      Avalon                         The Compleat Strateg
 Legion Comics                Bloomington, IN 47408          Falls Church, VA 22044        Commando:
 3248 Cahaba Heights Rd       Commando:                      Commando:                     Bruce "Horsemen" Ford
 Birmingham, AL 35243         Ronald "Black Knight" Ralston  Eric "Mendrugo" Salzman
-BhamCBTCommando@aol.com                                                                   Vesivus
+e-mail-removed                                                                   Vesivus
 Commando: Edwin "Psycho      MARYLAND                       Game Parlor                   7515 Mount Lawn Rd.
 Chihuahua" Thompson                                         13936 Metrotech Drive         1st Floor
                              HobbyTown USA                  Chantilly, VA 20151           Edmonton, AB T5B 4J1
-CALIFORNIA                   919C N. East Street            webmaster@gameparlor.com      john@vesivus.com
+CALIFORNIA                   919C N. East Street            e-mail-removed      e-mail-removed
                              Frederick, MD 21701            Commando:                     Commando:
-Dark Crossroads              arsoles@hotmail.com            Eric "Mendrugo" Salzman       Rod "Warrior" Klatt
+Dark Crossroads              e-mail-removed            Eric "Mendrugo" Salzman       Rod "Warrior" Klatt
 2401 N. Lake Ave.            Commando:
 Altadena, CA 91101           Allen "Papoose" Soles          Game Parlor                   ONTARIO
-anthony@giambastiani.com                                    14400 Smoketown Road
+e-mail-removed                                    14400 Smoketown Road
 Commando:                    OHIO                           Woodbridge, VA 22192          Worlds Collide
-Brent "Rolande" Buckalew                                    webmaster@gameparlor.com      80 Simcoe Street N
+Brent "Rolande" Buckalew                                    e-mail-removed      80 Simcoe Street N
                              Elite Sports Cards             Commando:                     Oshawa, ON L1G4S2
-Game Kastle                  and Gaming                     Eric "Mendrugo" Salzman       tim@worlds-collide.com
+Game Kastle                  and Gaming                     Eric "Mendrugo" Salzman       e-mail-removed
 19 Washington Street         110 s prospect avenue                                        Commando:
 Santa Clara, CA 95050        Hartville , OH 44632           WASHINGTON                    Jason "Insomniac" Mallory
-matt@gamekastle.com          Commando:
+e-mail-removed          Commando:
 Commando:                    Matt "aremis" Lemke            Discordia Games               INTERNATIONAL
 Robert "Hardcase" Owens                                     810 6th St.
                              Freaks and Geeks               Bremerton, WA 98337           Games Paradise -- Shop 2
 The Game Zone                Comics and Games               Commando:                     343-357 Pitt St
 2302 E. Colorado Blvd.       2725 Hudson Drive              Chris "Fate's Toy" Snider     Sydney, NSW, 2000
-Pasadena, CA 91101           Cuyahoga Falls, OH 44221                                     taiwanmissionman@hotmail.com
-www.thegamezone.net          mot@magicmot.com               Fantastic                     Commando:
+Pasadena, CA 91101           Cuyahoga Falls, OH 44221                                     e-mail-removed
+www.thegamezone.net          e-mail-removed               Fantastic                     Commando:
 Commando:                    Commando:                      Games & Hobbies               Brett "Helaman" Thistlethwaite
 Brent "Rolande" Buckalew     Chuck "Zerorunner" Rankine     19715 Scriber Lake Road
                                                             Lynnwood, WA 98036
-COLORADO                     JAC Games                      Fantastichobby@aol.com
+COLORADO                     JAC Games                      e-mail-removed
                              1101 W. Portage Trail          Commando:
 Alternate Universe           Akron, OH 44313                Chris "Fate's Toy" Snider
-410 W. 24th                  sjans50@yahoo.com
+410 W. 24th                  e-mail-removed
 Pueblo, CO 81003             Commando:                      Gary's Games
-altuni3@tokyo.com            Chuck "Zerorunner" Rankine     and Hobbies
+e-mail-removed            Chuck "Zerorunner" Rankine     and Hobbies
 Commando:                                                   8539 Greenwood Ave. N
 John "Taz_Term" Tiffany      Land of Cran                   Seattle, WA 98103
-                             4631 Whipple Ave. NW           mail@garysgamesandhobbies.co
+                             4631 Whipple Ave. NW           e-mail-removed
 Bonnie Brae Hobby Shop       Canton, OH 44718               m
-3421 S Broadway              landofcrancomics@gmail.com     Commando:
+3421 S Broadway              e-mail-removed     Commando:
 Englewood, CO 80110          Commando:                      Chris "Fate's Toy" Snider
 Commando:                    Chuck "Zerorunner" Rankine
 Joel "Septicemia" Steverson                                     CANADA
@@ -41613,9 +41613,9 @@ Joel "Septicemia" Steverson                                     CANADA
 Valhalla's Game Center                                      ALBERTA
 6161 W. 44th Ave             Round Table
 Wheatridge, CO 80033         2800 Sutherland Ave            GZ Games
-Loki@valhallas.com           Knoxville, TN 37919            10521 Kingsway Ave
-Commando:                    ATN082268@aol.com              Edmonton, AB T5H 4K1
-Joel "Septicemia" Steverson  Commando:                      JJTC@shaw.ca
+e-mail-removed           Knoxville, TN 37919            10521 Kingsway Ave
+Commando:                    e-mail-removed              Edmonton, AB T5H 4K1
+Joel "Septicemia" Steverson  Commando:                      e-mail-removed
                              Andrew "Andrew" Norris         Commando:
                                                             Rod "Warrior" Klatt
 
@@ -50701,15 +50701,15 @@ FASA BOOTH; COME AND MEET US. HAVE ANY FASA GIFT CERTIFICATES? YOU
 
 DATE           CONVENTION LOCATION                        CONTACT
 
-June 18-20     Blister Con             San Antonio, TX    210-655-8030 � astrocreep@usacomm.com
+June 18-20     Blister Con             San Antonio, TX    210-655-8030 � e-mail-removed
 
 Events: BattleTech Regional , Grand Melee, Gunslinger, Trial of Bloodright (NOT MechForce Sanctioned).
 
-June 17-20     Thunder Con             Kansas City, MO    jhinkle@kumc.edu
+June 17-20     Thunder Con             Kansas City, MO    e-mail-removed
 
 Events: BattleTech Gunslinger (MechForce Sanctioned) .
 
-June 25-27     Conestoga               Tulsa, OK          918-663-5525 � kqve20d@prodigy.com
+June 25-27     Conestoga               Tulsa, OK          918-663-5525 � e-mail-removed
 
 Events: BattleTech Regional (MechForce Sanctioned) .
 
@@ -52863,7 +52863,7 @@ Discontinued 'Mech Miniatures List, p. 6                               When the 
 Find out which 'Mechs you need to have!                          members will receive passcodes for the site. If you are
                                                                  currently active on-line, you can help us send your pass-
 Quantum Bandits, by Mark "Jaeger" Garlauskas, p. 7               word bye-mailing your full name and MNA# to
-Let's take a fresh look at an old MechForce chapter.             fasamna@aol.com.
+Let's take a fresh look at an old MechForce chapter.             e-mail-removed.
 
 Origins and Gen Con Conventions, p. 10                           ATTENTION MAIL ORDER
 Take a look at the winners of these tournaments!                       The VWE-produced patches are no longer avai lable for
@@ -53244,7 +53244,7 @@ you've ever done with the Quantum Bandits?                               Jaeger:
                                                                          manj index. htm. The page contains a wealth of inform ation on
 Jaeger: I once game-mastered a re ally fun training battle               the QB. We welcome all MechForce members to stop by and
 between our 2nd and 3rd Battalions on IRC. We used a system              check us out, even if they're not interested in joining.
-loosely based on BattleForce, with each player commanding a              Applications can be directed to me at JaegerQB@aol.com or to
+loosely based on BattleForce, with each player commanding a              Applications can be directed to me at e-mail-removed or to
 lance of their battalion. To add realism and an element of the           our Executive Officer, lceman@ida .net.
 chaos, I ran it as a double-blind game, and kept it moving as
 fast as possible . Players were forced to make decisions rapidly,
@@ -54583,7 +54583,7 @@ the ,~ist. It contains the MMC Pilots' Registry and lists all the              I
 custom 'Mechs used by the MMC. The majority of the 'Mechs                everyone for the e-mail comments. I apologize for any inconve-
 listed here weigh 40 tons or less. Several of the 'Mech designs          nience caused by my change of e-mail address. I would appre-
 have extensive statistics provided , along with graphics.                ciate any comments you might have on this or future columns .
-                                                                         Contact me at seasys@popd.ix.netcom.com . See you next
+                                                                         Contact me at e-mail-removed . See you next
       The tendency toward light and ultra-light designs should           time .
 tell you something about the tactics used by the Myopsian
 Mecha Corps. Does the world "swarm" mean anything? It would              Colony World Myops:
@@ -56234,7 +56234,7 @@ famous mercenary units of the Inner Sphere, and also include             ple cre
 complete, concise and playable rules for building and managing
 your own mere unit.                                                           Mail your suggestions to FASA (address on page 3 of this
                                                                          book), to the attention of BattleTech Advanced Rules. You
-BattleForce, Second Edition                                              can also email your suggestions to <fasainfo@aol.com>.
+BattleForce, Second Edition                                              can also email your suggestions to <e-mail-removed>.
      This all-new game will allow you to play large-scale                Include as the subject of the email "Advanced Rulebook
                                                                          Suggestions." Try to get your suggestions in before the end of
 engagements easily, from company-on-company raids to all-out             October, 1996, for the best chance at being heard. I hope to
@@ -56585,7 +56585,7 @@ MechWarrior!                                                          PWL-R6 Pro
       For more information about the BattleTech TCG , contact
 Wizards of the Coast. You can visit their web site at                 BattleTech Contest- 26
 http://www.wizards .com, e-mail questions to
-CUSTSERV@Wizards.com , call them at (206) 624-0933, or                From the Pages of the Gallent Defense of Mankind
+e-mail-removed , call them at (206) 624-0933, or                From the Pages of the Gallent Defense of Mankind
 mail them at P.O. Box 707 , Renton, WA 98057-0707.                    by Precentor Martial Randall Bills- 27
 
                                                                       Widow's Web by Mike Nelson - 28
@@ -58236,7 +58236,7 @@ he faced in comba~                                                     comments 
 
       Third, many players expressed concern about the fact that              If you have suggestions or comments on these topics ,
 there was no grading of Piloting and Gunnery Skills for lighter        please contact me. You can write FASA directly-ATTN .
-'Mechs . In years gone by, an Assault 'Mech was given 6/5              Randall Bills-or e-mail me at FASAinfo@aol.com. Hope to
+'Mechs . In years gone by, an Assault 'Mech was given 6/5              Randall Bills-or e-mail me at e-mail-removed. Hope to
 Piloting and Gunnery Skills respectively, grading down each            hear from you soon!
 level to give a light 'Mech 3/2 Piloting and Gunnery Skills. My
 concern over this-and the reason I removed skill grading from
@@ -60421,7 +60421,7 @@ should the first variants be-feel free to contact Ral Partha at
        Cincinnati, OH 45212-1197 USA, (800)543-0272 I
    Fax (513)631-0028, Website: http://www.ralpartha.com 1                                              staff member.
                                                                             For more information contact Quarter Staff Games at
-                     Email: rparth19@mail.eos.net
+                     Email: e-mail-removed
                                                                                                       (802) 863-3666
 
                    MECHFORCE�                                            Bulk Rate
@@ -63857,7 +63857,7 @@ clean out a little infestation.                                 Conventions, Bat
 Precentor Epsilon 1: Beryl J. Turner Ill, Designer & Layout                AeroTech�, and 'Mech� are Registered Trademarks of FASA Corporation.
                                                                             All Rights Reserved. �1997 FASA Corporation.
                          Primus: Bryan Nystul                               FASA Corporation , 1100 W Cermak, Suite 8305, Chicago , IL 60608
-                  Precentor Martial: Randall Bills                          E-mail us at FASAMNA@AOL.com or visit us on the World Wide Web at:
+                  Precentor Martial: Randall Bills                          E-mail us at e-mail-removed or visit us on the World Wide Web at:
                                                                            http://www. FASA.com
                       Cover Art: Doug Chaffee                              GENCON� Game Fair is a registered trademark of TSR
 
@@ -65382,7 +65382,7 @@ CNET Resources          http://www.cnet.com/Resources/                          
                                                                             has to have BattleTech content. The column will contain a brief
       With shareware, you get to use the software before you pay            description of each site, probably around a paragraph or so in
 for it. That way you can see if it meets your needs. I found the            length. So, if you would like to be included, let me know! My
-program that I write my web pages with at one of these sites. I             email address is seeaweed@earthlink.net--hope to
+program that I write my web pages with at one of these sites. I             email address is e-mail-removed--hope to
 also picked up my first copy of Paint Shop Pro on a trial basis             hear from you .
 from the Tucows site. The trial time is usually thirty days, after
 which time the developer of the software asks that you pay for
@@ -76351,13 +76351,13 @@ I OTICES and                                            ANNOUNCEMENTS
 
 Convention and Tournament Listing:                                    Gateway '98- September 4-7, Los Angeles, CA
 3rd Quarter-'98: End of Season.                                        BT events scheduled. No list available at time of this printing.
-                                                                       (818)848-1748 or ctbrien@earthlink.net
+                                                                       (818)848-1748 or e-mail-removed
 
 Special tournaments and guests will be listed under the con Shorecon '98-September 17-20, Cherry Hill, NJ
 
 that is hosting them. For more info, contact the individual BT events are scheduled. No list available at time of this printing.
 
-convention or location, please. Asterisks indicate conven- (732)657-3311 or info@multigenre.com
+convention or location, please. Asterisks indicate conven- (732)657-3311 or e-mail-removed
 
 tions where FASA will be in attendance.                                RoleCon '98- September 18-20, Socorro, NM
 
@@ -76366,7 +76366,7 @@ tions where FASA will be in attendance.                                RoleCon '
 July                                                                   getalife@ nmt.edu
 lnconjunction- July 3-5, Indianapolis, IN                              Mad Media 5- September 25-27, Madison, WI
 Open and Gunslinger Tournament                                         BT Events are scheduled. No list availiable at time of this printing.
-PO Box 19776, Indianapolis, IN 46219 incon@indy.net                    (608)836-11 03 or madmedia@ Aol.com
+PO Box 19776, Indianapolis, IN 46219 e-mail-removed                    (608)836-11 03 or madmedia@ Aol.com
 
 Origins@ '98- July 2-5, Columbus, OH *
 
@@ -76384,7 +76384,7 @@ Skirmishes '98- July 10-12, Kansas City, MO                            inal edit
 
 BattleTech events scheduled-                                           wanted for MechWarrior/ BT Clan campaign and ranked battles.
 
-(816)505-2014 or Skirmishes@Aol.com                                    Contact: William A. Ransdale, 75 West St. Trenton, NJ. 08611-
+(816)505-2014 or e-mail-removed                                    Contact: William A. Ransdale, 75 West St. Trenton, NJ. 08611-
 
 Wizard World Chicago '98July 17-19, Rosemont, IL *                     1145 or phone (609)392-2542
 
@@ -76396,7 +76396,7 @@ River-Con-July 31-August 2, Louisville, KY                             and see w
 
 BattleTech Battle Royal and another tournament(non-MF)                 (Tony Bauer)8251 S. Roberts Rd . Apt 2E, Bridgeview, IL 60455 or
 
-(502)524-7477 or mlnunn@blue.net                                       e-mail realms3@juno.com
+(502)524-7477 or e-mail-removed                                       e-mail e-mail-removed
 
 August                                                                       Items Wanted , willing to negotiate on prices:
 GEN CON� Game Fair August 6-9, Milwaukee, WI*                                1606-The Fox's Teeth, 1614-Cranston Snord's Irregulars,
@@ -76409,16 +76409,16 @@ to stop by the FASA booth.                                                   It 
 (614)856-3976 or www.andonunlimited.com                                BattleTech World Championships that we had scheduled for last
 Comic-Con International- August 13-16, San Diego, CA                   year and rescheduled for this year, are going to be posponed
 Gunslinger and other BT events to be scheduled.                        indefin itely.
-(619)491-2475 or cgigames@home.com
+(619)491-2475 or e-mail-removed
 Corpse-Con IV/'98-August 21-23, Corpus Christi, TX                           There were two factors in this decision . First, due to GEN
 BT events are scheduled. No list available at time of this printing .  CON's move this year, we expect some small amount of confusion.
-(512)814-2806 or Peloquin@Aol.com                                      This is in no way meant to slight the hard-working staff of Andon
+(512)814-2806 or e-mail-removed                                      This is in no way meant to slight the hard-working staff of Andon
 Con-Bat '98- August 28-30, Clarksville, TN                             Unlimited, but as in all transitions to new territory, there are bound
 BT events are scheduled. No list available at time of this printing.   to be some bugs. We wou ld want such issues worked out before
 WarRoomTN@ Aol .com                                                    we began a grand undertaking as a world championship tourney.
 Dragonflight '98-August 28-30, Seattle,WA
 BT tournament is scheduled (non-MF)                                          The second reason is simple. We don't have enough qualified
-(206)781-0047 or info@dragonflight.org                                 competitors for the event. To compete , you have to be a winner of
+(206)781-0047 or e-mail-removed                                 competitors for the event. To compete , you have to be a winner of
                                                                        that year's regional tournament or a winner of a major event, like
 September                                                              the Origins Open or the GEN CON Open . Counting in the winners
 Dragon*Con- September 3-6, Atlanta, GA *                               of this and last year's regionals and the major tournaments, we
@@ -76622,7 +76622,7 @@ Brown).
 
     And last but not least, we have a special treat: fan art! If you'd
 like us to showcase your BattleTech fan art in future issues of
-Shrapnel, send it to us here: fanart@catalystgamelabs.com.
+Shrapnel, send it to us here: e-mail-removed.
 
     Regardless of how or what you celebrate during this holiday
 season, whether it be reindeers on rooftops or the fall of the largest
@@ -112915,7 +112915,7 @@ Brown).
 
     And last but not least, we have a special treat: fan art! If you'd
 like us to showcase your BattleTech fan art in future issues of
-Shrapnel, send it to us here: fanart@catalystgamelabs.com.
+Shrapnel, send it to us here: e-mail-removed.
 
     Regardless of how or what you celebrate during this holiday
 season, whether it be reindeers on rooftops or the fall of the largest
@@ -129716,7 +129716,7 @@ sourcebook, the first BattleTech sourcebook set in the new ilClan era.
 
     As always, we thank you for your continuing support as we move into
 our second year of Shrapnel! Keep those submissions and fan art pieces
-(fanart@catalystgamelabs.com) coming in!
+(e-mail-removed) coming in!
 
 
 Philip A. Lee, Managing Editor
@@ -158076,7 +158076,7 @@ articles on some oftheir stuff as well.
 
  If anyone wants to contact us via E-mail. we are active on GEnie. Send E-Mail to G.Dieckhaus, or A.Phelps3.
 
-To use internet, send mail to G.DIECKHAUS@GENIE.GEIS.COM.
+To use internet, send mail to e-mail-removed.
 
 Tech Factory Staff: Gregg Dieckhaus: Editor. Kent Logsdon, Jay Clendenny. Allen Phelps
 Special Assistance: Dick Herbert
@@ -163796,7 +163796,7 @@ system. Unlike a series of boring                       fingertips � � �
 
 rectangles or one off hills that limit your     . . 2126 NORTH LfWII PORTLAND, OR 97227
 
-possibilities, the GEO-HEX� system is                tel: 503 288 4805 fax: 503 288 8992 e-mail: GfOHfX@aol.com
+possibilities, the GEO-HEX� system is                tel: 503 288 4805 fax: 503 288 8992 e-mail: e-mail-removed
 
 comprised of seven shapes engineered to                                                       BATTLETECH STRUCTURES
 
@@ -165238,7 +165238,7 @@ the name was very similar and hopefully we would not lose our name recognition. 
 want more Battletech, I apologize, this is much as we can do. For those of you who picked us up because of
 Star Fleet Battles or Legions of Steel- welcome aboard! If anyone wants to contact us via E-mail. we are active
 on GEnie. Send E-Mail to G.Dieckhaus. or A.Phelps3. To use internet, send mail to
-G.DIECKRAUS@GENIE.GEIS.COM.
+e-mail-removed.
 T ech Factory Staff: Gregg Dieckbaus: Editor, Kent Logsdon, Jay Clendenny, Allen Phelps
 S pecial Auistance: Dick Herbert
 C over Art- Legions of Steel, Pioneer Commando: Tom Frank (used with permission of Global Games)
@@ -167750,7 +167750,7 @@ squadron of Raiders, as seen in one memorably episode)      Details and updates 
 or with ships against ships only.                           Gaming web page: http://members.gnn.com/agent1/
 
 Movement in the game uses an inertial system.               aog.htm. Questions about B5W can be directed to AOG
-                                                            at this email address: agentl@gnn.com.
+                                                            at this email address: e-mail-removed.
 
 
  BABYLON 5 WARS                                   Earth Alliance Omega De!i'troger
@@ -169372,7 +169372,7 @@ rectangles or one off hills that limit your                     t
 
 possibilities, the GEO-HEX� system is           . . 2126 NORTH lfWIS PORTLAND, OR 97227
 
-comprised of seven shapes engineered to              tel: 503 288 4805 fax: 503 288 8992 e-mail: GfOHfX@aol.com
+comprised of seven shapes engineered to              tel: 503 288 4805 fax: 503 288 8992 e-mail: e-mail-removed
 
 simulate any portion of the earth's surface                                                    BRTTLETECH STRUCTURES
 
@@ -172013,7 +172013,7 @@ system. Unlike a series of boring                      fingertips � � �
 
 rectangles or one off hills that limit your     . . 2126 NORIH LPI/IS PORTLAND, OR 97227
 
-possibilities, the GEO-HEX� system is                tel: 503 288 4805 fax: 503 288 8992 e-mail: GfOHfX@aol.com
+possibilities, the GEO-HEX� system is                tel: 503 288 4805 fax: 503 288 8992 e-mail: e-mail-removed
 
 comprised of seven shapes engineered to                Check out our web site at: www.geohex.com
 
@@ -175495,7 +175495,7 @@ system. Unlike a series of boring                      fingertips � � �
 
 rectangles or one off hills that limit your     . . 2126 NORTH LPIIIS PORTLAND, OR 97227
 
-possibilities, the GEO-HEX� system is                tel: 503 288 4805 fax: 503 288 8992 e-mail: GfOHfX@aol.com
+possibilities, the GEO-HEX� system is                tel: 503 288 4805 fax: 503 288 8992 e-mail: e-mail-removed
 
 comprised of seven shapes engineered to                                                       BATTLETECH STRUCTURES
 
@@ -177053,7 +177053,7 @@ speeds. In this respect, think of it as an airplane at high         great game. 
 
  crashed 'Mech, and a pair of elementals jumping into battle. I apologize again, but please contact me as soon as you can.
 
-  . � 1have changed E-mail addresses. My new E-mail Address is gdieck@anet-stl.com (News Flash: As ofthis writing, I have
+  . � 1have changed E-mail addresses. My new E-mail Address is e-mail-removed (News Flash: As ofthis writing, I have
 
  put up a basic web 'page. It is located at: http://webusers.anet-stl.com/-gdieck/tfhome) ANET is an internet provider in the St.
   Louis area. They will have local sites in St.Louis, Dallas, and Fort Worth, and soon will have local sites in Chicago. Basic
@@ -185211,7 +185211,7 @@ System Reference Document Copyright 2000-2003, Wizards of the Coast, Inc.; Autho
    Gary Gygax and Dave Arneson.
 DragonMech Copyright 2006, Goodman Games
 Almanac of the Endless Traders, by Neal Gamache, Lee Hammock, Adrian Pommier, Martin Ralya, Wes Schneider, Matt Sprengeler, Dieter Zimmerman, Copyright 2006 Goodman
-   Games, contact info@goodman-games.com or www.goodmangames.com
+   Games, contact e-mail-removed or www.goodmangames.com
 
 
 WANDER THE WHOLE WORLD
@@ -201253,7 +201253,7 @@ Product Identity in accordance with Section   maps and cartography, likenesses, 
 The terms DragonMech, clockwork ranger,       such elements that already appear in the        Joseph Goodman, Copyright 2004, Good-
 coglayer, mech jockey, steamborg, the         d20 System Reference Document and are           man Games; for more information, see
 assimilated, gearwright, mech devil, steam    already OGC by virtue of appearing there.       www.goodman-games.com, or contact
-mage, Dotrak, gearstride, Seroficitacit,      The above Product Identity is not Open          info@goodman-games.com." All contents
+mage, Dotrak, gearstride, Seroficitacit,      The above Product Identity is not Open          e-mail-removed." All contents
 College of Constructors, steam powerAn-       Game Content.                                   of this book, regardless of designation,
 dakakilogitat, Erefiviviasta, bar-                 Designation of Open Game Con-              are copyrighted year 2004 by G o o d -
 bagula, Janzeter, rodwalker,                                                                  man Games. All
@@ -201328,7 +201328,7 @@ System Reference Document Copyright 2000-2003, Wizards of the Coast, Inc.; Autho
 Book of Templates, Copyright 2002, Silverthorne Games; author Ian Johnston.
 DragonMech Copyright 2004, Goodman Games
 The Shardsfall Quest by Joseph Goodman, Copyright 2004, Goodman Games; for more information, see www.goodman-games.com, or contact
-   info@goodman-games.com
+   e-mail-removed
 
 
 68 0CHPT.
@@ -205386,7 +205386,7 @@ Product Identity in accordance with Section   maps and cartography, likenesses, 
 The terms DragonMech, clockwork ranger,       such elements that already appear in the        Joseph Goodman, Copyright 2004, Good-
 coglayer, mech jockey, steamborg, the         d20 System Reference Document and are           man Games; for more information, see
 assimilated, gearwright, mech devil, steam    already OGC by virtue of appearing there.       www.goodman-games.com, or contact
-mage, Dotrak, gearstride, Seroficitacit,      The above Product Identity is not Open          info@goodman-games.com." All contents
+mage, Dotrak, gearstride, Seroficitacit,      The above Product Identity is not Open          e-mail-removed." All contents
 College of Constructors, steam powerAn-       Game Content.                                   of this book, regardless of designation,
 dakakilogitat, Erefiviviasta, bar-                 Designation of Open Game Con-              are copyrighted year 2004 by G o o d -
 bagula, Janzeter, rodwalker,                                                                  man Games. All
@@ -205461,7 +205461,7 @@ System Reference Document Copyright 2000-2003, Wizards of the Coast, Inc.; Autho
 Book of Templates, Copyright 2002, Silverthorne Games; author Ian Johnston.
 DragonMech Copyright 2004, Goodman Games
 The Shardsfall Quest by Joseph Goodman, Copyright 2004, Goodman Games; for more information, see www.goodman-games.com, or contact
-   info@goodman-games.com
+   e-mail-removed
 
 
 68 0CHPT.
@@ -207235,7 +207235,7 @@ Some portions of this book that are delineated OGC originate from the System Ref
 2000, 2001, 2002, 2003 Wizards of the Coast, Inc. The remainder of these OGC portions of this book is hereby added
 to Open Game Content, and if so used, should bear the COPYRIGHT NOTICE "Rumors & Lies by Michael Hammes
 and Philip Reed, Copyright 2005, Ronin Arts, based on material by Goodman Games; for more information, see
-www.goodman-games.com, or contact info@goodman-games.com." All contents of this book, regardless of designation,
+www.goodman-games.com, or contact e-mail-removed." All contents of this book, regardless of designation,
 are copyrighted year 2005 by Ronin Arts. All rights reserved. Reproduction or use without the written permission of the
 publisher is expressly forbidden, except for the purpose of review or use of OGC consistent with the OGL.
 
@@ -207321,7 +207321,7 @@ must clearly indicate which portions of the work that you
 are distributing are Open Game Content.                              Rumors & Lies by Michael Hammes and Philip Reed,
                                                                      Copyright 2005, Ronin Arts, based on material by Goodman
                                                                      Games; for more information, see www.goodman-
-                                                                     games.com, or contact info@goodman-games.com.
+                                                                     games.com, or contact e-mail-removed.
 
 ## Dragonmech Mech Schematic Sheet.pdf
 
@@ -212908,7 +212908,7 @@ System Reference Document Copyright 2000-2003, Wizards of the Coast, Inc.; Autho
    Gary Gygax and Dave Arneson.
 DragonMech Copyright 2006, Goodman Games
 Almanac of the Endless Traders, by Neal Gamache, Lee Hammock, Adrian Pommier, Martin Ralya, Wes Schneider, Matt Sprengeler, Dieter Zimmerman, Copyright 2006 Goodman
-   Games, contact info@goodman-games.com or www.goodmangames.com
+   Games, contact e-mail-removed or www.goodmangames.com
 
 
 WANDER THE WHOLE WORLD
@@ -235374,7 +235374,7 @@ Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
 System Reference Document Copyright 2000-2003, Wizards of the Coast, Inc.; Authors Jonathan Tweet, Monte Cook, Skip Williams, Bruce R. Cordell, based on original material by E.
    Gary Gygax and Dave Arneson.
 DragonMech Copyright 2005, Goodman Games
-The Last City, by Lee Hammock, Matthew Sprengeler, Christina Stiles, Patrick Younts, Copyright 2005 Goodman Games, contact info@goodman-games.com or www.goodmangames.com
+The Last City, by Lee Hammock, Matthew Sprengeler, Christina Stiles, Patrick Younts, Copyright 2005 Goodman Games, contact e-mail-removed or www.goodmangames.com
 
 
   The Surface World is Wasted
@@ -285032,8 +285032,8 @@ Total Carry  Lift              Push
 
 SYNCHRONIZATION RATIO
 
-FROM:sama.chadrahan@sci.nervnet.org
-TO: ALL@LISTSERV.sci.nervnet.org
+FROM:e-mail-removed
+TO: e-mail-removed
 
          I would appreciate it if the more conspiratorial members of our
 staff could stop spreading these ridiculous rumors about so-called
@@ -285071,8 +285071,8 @@ shown that it is in fact what you simpletons are being paid for.
                                                95
 
 
-FROM: sama.chadrahan@sci.nervnet.org
-TO: gordon.hertz@adm.nervnet.org
+FROM: e-mail-removed
+TO: e-mail-removed
 If you aren't going to approve reopening the synchronization trials,
 at least replicate this event in-field. I can't work with such sparse
 data and the sooner I know why it happened the sooner I can stop it.
@@ -289510,9 +289510,9 @@ PHASE 1: STATIC DEFENSE
 
 Rounds: 3
 
-FROM: dale.walters@mil.nervnet.org
+FROM: e-mail-removed
 
-TO: gordon.hertz@adm.nervnet.org
+TO: e-mail-removed
 
          Sir, I'm one of the last old-school military on the base. I know
 sometimes men have to die to get things done, and that I'm going to be
@@ -297567,9 +297567,9 @@ Roll Result  Plot Hook
 
      pilots.
 
-FROM: gordon.hertz@adm.nervnet.org
+FROM: e-mail-removed
 
-TO: ALL@LISTSERV.Nerv.org
+TO: e-mail-removed
 
 In reference to recent suggestions regarding the content of the
 scheduled inter-NERV contest between our branch and NERV Berlin, the

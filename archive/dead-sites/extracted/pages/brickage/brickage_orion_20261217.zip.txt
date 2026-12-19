@@ -22,7 +22,7 @@ ZIP archive with 14 entries:
 --- Preview: OrionTorso.dat ---
 0 Name: OrionTorso.dat
 0 Unofficial Model
-0 WRITE By David Kerber, davidk1302@aol.com
+0 WRITE By David Kerber, e-mail-removed
 1 7 -50 8 0 0 0 -1 0 1 0 1 0 0 3832.DAT
 1 7 -10 8 110 1 0 0 0 1 0 0 0 1 3666.DAT
 1 7 -10 8 -110 1 0 0 0 1 0 0 0 1 3666.DAT

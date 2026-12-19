@@ -47,7 +47,7 @@ QUESTIONS AND DOWNLOADS
 
 BattleTech: Outworlds Wastes is online at https://outworlds-wastes.jeremylt.org. The BattleTech:
 Outworlds Wastes GitHub repository is at https://github.com/Eudicods/outworlds-wastes. You can
-post feedback or ask questions as GitHub Issues or email outworlds-wastes@jeremylt.org.
+post feedback or ask questions as GitHub Issues or email e-mail-removed.
 
 ACKNOWLEDGMENTS
 
@@ -2424,7 +2424,7 @@ countries.
 Questions and Downloads
 BattleTech: Outworlds Wastes is online at https://outworlds-wastes.jeremylt.org . The BattleTech: Outworlds Wastes GitHub
 repository is at https://github.com/Eudicods/outworlds-wastes . You can post feedback or ask questions as GitHub Issues or
-email outworlds-wastes@jeremylt.org .
+email e-mail-removed .
 Acknowledgments
 BattleTech: Outworlds Wastes would not have been possible without hours of discussion and editing on the Colorado
 BattleTech Discord server or the months of gameplay and testing.
@@ -2547,7 +2547,7 @@ countries.
 Questions and Downloads
 BattleTech: Outworlds Wastes: Chaos Campaign is available online at https://outworlds-chaos.jeremylt.org . The BattleTech:
 Outworlds Wastes: Chaos Campaign GitHub repository is at https://github.com/Eudicods/outworlds-chaos . You can post
-feedback or ask questions as GitHub Issues or email outworlds-chaos@jeremylt.org .
+feedback or ask questions as GitHub Issues or email e-mail-removed .
 Acknowledgments
 BattleTech: Outworlds Wastes would not have been possible without hours of discussion and editing on the Colorado
 BattleTech Discord server or the months of gameplay and testing.
@@ -5292,7 +5292,7 @@ Vehicle Primer
 12.6 Succession Wars Eras
 Additional sample initial forces are provided below. These forces can be used as given or modified as desired to suit the
 lore and composition of forces that commanders want to run.
-This is a comunity contributed list of forces. To suggest a force for this list, email outworlds-wastes@jeremylt.org .
+This is a comunity contributed list of forces. To suggest a force for this list, email e-mail-removed .
 12.1 ilClan Era
 12.1.1 Fox Patrol - ilClan Era Mercenary Force
 Fox Patrol is an ilClan era mercenary force lead by Captain Katie Ferraro. This list pairs the Fox Patrol with local militia
@@ -14106,7 +14106,7 @@ BV Adjustments
 14.6 Succession Wars Eras
 Additional sample initial forces are provided below. These forces can be used as given or modified as desired to suit the
 lore and composition of forces that commanders want to run.
-This is a comunity contributed list of forces. To suggest a force for this list, email outworlds-wastes@jeremylt.org .
+This is a comunity contributed list of forces. To suggest a force for this list, email e-mail-removed .
 14.1 ilClan Era
 14.1.1 Fox Patrol - ilClan Era Mercenary Force
 Fox Patrol is an ilClan era mercenary force lead by Captain Katie Ferraro. This list pairs the Fox Patrol with local militia
@@ -20523,7 +20523,7 @@ QUESTIONS AND DOWNLOADS
 
 BattleTech: Outworlds Wastes is online at https://outworlds-wastes.jeremylt.org. The BattleTech:
 Outworlds Wastes GitHub repository is at https://github.com/Eudicods/outworlds-wastes. You can
-post feedback or ask questions as GitHub Issues or email outworlds-wastes@jeremylt.org.
+post feedback or ask questions as GitHub Issues or email e-mail-removed.
 
 ACKNOWLEDGMENTS
 
@@ -21282,7 +21282,7 @@ QUESTIONS AND DOWNLOADS
 
 BattleTech: Outworlds Wastes is online at https://outworlds-wastes.jeremylt.org. The BattleTech:
 Outworlds Wastes GitHub repository is at https://github.com/Eudicods/outworlds-wastes. You can
-post feedback or ask questions as GitHub Issues or email outworlds-wastes@jeremylt.org.
+post feedback or ask questions as GitHub Issues or email e-mail-removed.
 
 ACKNOWLEDGMENTS
 
@@ -23927,7 +23927,7 @@ QUESTIONS AND DOWNLOADS
 BattleTech: Outworlds Wastes: Chaos Campaign is available online at https://outworlds-
 chaos.jeremylt.org. The BattleTech: Outworlds Wastes: Chaos Campaign GitHub repository is at
 https://github.com/Eudicods/outworlds-chaos. You can post feedback or ask questions as GitHub Issues
-or email outworlds-chaos@jeremylt.org.
+or email e-mail-removed.
 ACKNOWLEDGMENTS
 BattleTech: Outworlds Wastes would not have been possible without hours of discussion and editing
 on the Colorado BattleTech Discord server or the months of gameplay and testing at the Denver Team

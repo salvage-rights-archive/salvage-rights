@@ -272,7 +272,7 @@ CT |
 |
 109664116 |
 |
-thejokerguy@hotmail.com
+e-mail-removed
 |
 |
 |
@@ -282,7 +282,7 @@ CT |
 |
 21921264 |
 |
-BMJ3781@aol.com
+e-mail-removed
 |
 |
 |
@@ -292,7 +292,7 @@ CT |
 |
 1146342 |
 |
-jwwheat@angelfire.com
+e-mail-removed
 |
 |
 |
@@ -302,7 +302,7 @@ CT |
 |
 109623265 |
 |
-Haberill@home.com
+e-mail-removed
 |
 |
 |
@@ -496,19 +496,19 @@ Position |
 E-mail |
 Viper_FC |
 Falconer Commander |
-vipermech@yahoo.com |
+e-mail-removed |
 Circuit_SQ |
 Falconer |
-circuitbrnr@hotmail.com |
+e-mail-removed |
 Playa_MW1 |
 Falconer |
-dcs_9@hotmail.com |
+e-mail-removed |
 Yugi_MW2 |
 Falconer |
-mattknauf@gundamwing.org |
+e-mail-removed |
 UltraMek_MW1 |
 Falconer |
-Skinnykid116@aol.com |
+e-mail-removed |
 Training Schedule
 All Times are Eastern Standard Time
 T hese

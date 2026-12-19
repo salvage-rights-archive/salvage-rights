@@ -1,0 +1,47 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=364
+WAYBACK CAPTURE: 20001026112048
+FILE: pages/solaris7/s7_lionel_weapon_multihead-rocket-launcher.html
+TITLE: Multihead Rocket Launcher
+
+|
+Custom Weaponry |
+Multihead Rocket Launcher |
+BattleMech |
+|
+The multihead rocket launcher (MRL) is an attempt to combine a homing warhead with bus, or multihead, for a more accurate delivery system than current systems. The bus rocket is fired at a target and, approximately 180 meters from the target, breaks open to launch six homing missiles which hit with a 93% accuracy rate.
+Game Use: MRL is equipped with Streak guidance, and is treated as Streak in all respects. Anti-missile systems may be used against the six homing missiles as normal.
+|
+|
+Notes:  Bus missile: rocket carrying several warheads.
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+4 |
+8 |
+12 |
+16 |
+|
+Weight: |
+3 tons |
+Heat: |
+3 |
+Damage: |
+2/missile |
+Criticals: |
+2 |
+Ammo: |
+6 |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |

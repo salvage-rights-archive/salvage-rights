@@ -1,0 +1,48 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=363
+WAYBACK CAPTURE: 20001026104115
+FILE: pages/solaris7/s7_lionel_weapon_pulse-cannon.html
+TITLE: Pulse Cannon
+
+|
+Custom Weaponry |
+Pulse Cannon |
+BattleMech |
+|
+The pulse cannon works on the principal of neutral particle pulses with electromagnetism used for cohesion. A large coil is used to help generate and form the energy pulse. Projection of the pulse is accomplished by shifting the electromagnetic field holding it in place to the rear of the pulse, propelling it at enormous speeds towards the target. The pulse has been known to vaporize armor upon contact. An unexpected beneficial side-effect that came up during field tests was that a Battlemech hit by the pulse had it's sensors scrambled for several seconds.
+There are drawbacks to this system however. The pulse cannon is large and heavy, costly to build, and has to charge for ten seconds before it is ready to fire. Despite the drawbacks, this weapon is considered overall to be a dependable system.
+Game Use: The pulse cannon must charge for one turn before firing. Any 'Mech hit by the pulse cannon must take a +3 modifier to an Gunnery roll in the next turn.
+|
+|
+Notes:  Prototype; later versions may be forthcoming.
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+7 |
+16 |
+24 |
+|
+Weight: |
+8 tons |
+Heat: |
+8 |
+Damage: |
+12 |
+Criticals: |
+5 |
+Ammo: |
+0 |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |

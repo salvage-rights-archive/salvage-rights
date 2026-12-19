@@ -148,7 +148,7 @@ higher must be used.</b></p>
 <p>I hope you enjoy it as much as I liked writing it.&nbsp; If you see an MM on
 the field and you use this script, you might consider not beheading me :-)</p>
 <p>Any comments, suggestions and bug reports should be sent to MM through +mail
-on about any Btech Mux, or email <a href="mailto:grenardm@bigfoot.com">grenardm@bigfoot.com</a></p>
+on about any Btech Mux, or email <a href="mailto:e-mail-removed">e-mail-removed</a></p>
 <hr>
 <p>Some Triggers in ZHUD have sounds that will be played.&nbsp; Not having them
 will not hurt, but if you wish to try them just copy the sounds from the archive

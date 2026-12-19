@@ -1673,7 +1673,7 @@ Gundamtech: Rules Prototype 1
 Battletech Resources
 Home
 by professorheyteen
-flanaganrandr@battletechfuture.com
+e-mail-removed
 19 April 2024
 0
 3 yrs
@@ -1793,7 +1793,7 @@ Gundamtech: Rules Prototype 1
 Battletech Homebrew Rules
 Home
 by professorheyteen
-flanaganrandr@battletechfuture.com
+e-mail-removed
 19 April 2024
 0
 3 yrs
@@ -5300,7 +5300,7 @@ CAZ-series Cazador (IS)
 Home
 Battletech Homebrew Rules
 by professorheyteen
-flanaganrandr@battletechfuture.com
+e-mail-removed
 15 May 2024
 0
 3 yrs
@@ -5425,7 +5425,7 @@ Home
 December
 3
 by professorheyteen
-flanaganrandr@battletechfuture.com
+e-mail-removed
 3 December 2026
 0
 2 mins 2 weeks
@@ -5543,7 +5543,7 @@ Home
 December
 2
 by professorheyteen
-flanaganrandr@battletechfuture.com
+e-mail-removed
 2 December 2026
 0
 14 mins 2 weeks
@@ -5857,7 +5857,7 @@ Home
 December
 6
 by professorheyteen
-flanaganrandr@battletechfuture.com
+e-mail-removed
 6 December 2026
 0
 3 mins 1 week

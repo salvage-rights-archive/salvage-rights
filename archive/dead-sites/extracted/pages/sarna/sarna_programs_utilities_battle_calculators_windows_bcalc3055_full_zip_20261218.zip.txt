@@ -51,7 +51,7 @@ The uninstall routine can be accessed from the Control Panel: Add/Remove Program
 
 This software is offered 'as is' and without warranty of any kind. The author takes no responsibility for damages resulting from use or performance of this software.
 
-Reasonable efforts were made to ensure that all calculations were correct and the rules of play accurately reflected. Constructive comments and bug reports can be sent via e-mail to "madcat1@geocities.com" It is suggested that users verify settings and calculations if they have concerns and prior to submitting a bug report.
+Reasonable efforts were made to ensure that all calculations were correct and the rules of play accurately reflected. Constructive comments and bug reports can be sent via e-mail to "e-mail-removed" It is suggested that users verify settings and calculations if they have concerns and prior to submitting a bug report.
 
 Installation and use were tested on multiple Win9x PCs. The author accepts no responsibility for unforeseen impact on systems, applications, or data. 
 
@@ -110,7 +110,7 @@ Disclaimer:
 
 Some concepts and terms used in this application may be associated with the BattleTech board game, published by FASA Corporation. BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech material Copyright FASA Corporation. Any use of FASA Corporation's copyrighted material or trademarks in this application should not be viewed as a challenge to those copyrights or trademarks.
 
-Constructive comments, enhancement requests, and bug reports can be submitted on-line at http://www.geocities.com/Area51/Shadowlands/8686/ or via e-mail to <madcat1@geocities.com>
+Constructive comments, enhancement requests, and bug reports can be submitted on-line at http://www.geocities.com/Area51/Shadowlands/8686/ or via e-mail to <e-mail-removed>
 
 The author can be found on #battleforceIRC, /nick peteMoss 
 

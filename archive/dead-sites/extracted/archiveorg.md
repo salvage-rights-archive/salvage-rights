@@ -12066,7 +12066,7 @@ FAX: +44-141-226-5333                      FAX: +33-1-43-96-52-53
 
                                            Customer Service
                                            Tek +33-1-43-96-35-65
-`uk@wizords.com (ollcustomer service)jdeEENY | * --                Rulebook
+`e-mail-removed (ollcustomer service)jdeEENY | * --                Rulebook
 
 
 E                                   ene

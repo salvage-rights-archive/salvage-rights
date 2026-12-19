@@ -14,10 +14,10 @@ criticals of the mech that you're designing.  If there is enough interest in
 this spreadsheet I will think about writing a Windows 3.x based program for 
 the construction.  If you distribute this file please include both the text 
 and the excel files.  It you wish to edit the spreadsheet (it is locked up 
-right now) please send me email <hooverbw@cs.purdue.edu> and indicate which 
+right now) please send me email <e-mail-removed> and indicate which 
 sheet you have (Innersphere or Clan) and I will send you the unprotecting password.  
 This program was designed by Brian W. Hoover and David Hoover.  When you 
 load the speadsheet it might give you a "Update reference to unopened 
 documents?" question.  If this comes up just answer "yes".  If you have any 
-comments or suggestions please send them to <hooverbw@cs.purdue.edu>  If 
+comments or suggestions please send them to <e-mail-removed>  If 
 anyone tries this in Excel 5.0 or Excel '95 please tell me how it worked. 

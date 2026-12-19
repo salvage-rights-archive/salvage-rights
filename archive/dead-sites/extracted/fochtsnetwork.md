@@ -59,7 +59,7 @@ Johnathan Sum
 Events Team
 FOCHT'S NETWORK
 CONTACT
-Email info@fochtsnetwork.com
+Email e-mail-removed
 Mailing List
 NAVIGATION
 This is BattleTech
@@ -131,7 +131,7 @@ Breakout 2022
 See Events
 FOCHT'S NETWORK
 CONTACT
-Email info@fochtsnetwork.com
+Email e-mail-removed
 Mailing List
 NAVIGATION
 This is BattleTech
@@ -205,7 +205,7 @@ GAME LABS
 Learn More
 FOCHT'S NETWORK
 CONTACT
-Email info@fochtsnetwork.com
+Email e-mail-removed
 Mailing List
 NAVIGATION
 This is BattleTech

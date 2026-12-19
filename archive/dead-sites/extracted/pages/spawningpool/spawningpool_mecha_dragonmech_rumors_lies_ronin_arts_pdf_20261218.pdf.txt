@@ -1639,7 +1639,7 @@ Some portions of this book that are delineated OGC originate from the System Ref
 2000, 2001, 2002, 2003 Wizards of the Coast, Inc. The remainder of these OGC portions of this book is hereby added
 to Open Game Content, and if so used, should bear the COPYRIGHT NOTICE "Rumors & Lies by Michael Hammes
 and Philip Reed, Copyright 2005, Ronin Arts, based on material by Goodman Games; for more information, see
-www.goodman-games.com, or contact info@goodman-games.com." All contents of this book, regardless of designation,
+www.goodman-games.com, or contact e-mail-removed." All contents of this book, regardless of designation,
 are copyrighted year 2005 by Ronin Arts. All rights reserved. Reproduction or use without the written permission of the
 publisher is expressly forbidden, except for the purpose of review or use of OGC consistent with the OGL.
 
@@ -1725,4 +1725,4 @@ must clearly indicate which portions of the work that you
 are distributing are Open Game Content.                              Rumors & Lies by Michael Hammes and Philip Reed,
                                                                      Copyright 2005, Ronin Arts, based on material by Goodman
                                                                      Games; for more information, see www.goodman-
-                                                                     games.com, or contact info@goodman-games.com.
+                                                                     games.com, or contact e-mail-removed.

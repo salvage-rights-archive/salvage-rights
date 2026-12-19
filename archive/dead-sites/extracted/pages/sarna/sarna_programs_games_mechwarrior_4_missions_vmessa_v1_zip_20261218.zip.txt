@@ -12,7 +12,7 @@ ZIP archive with 5 entries:
 
 --- Preview: readme-vmessa.txt ---
 MISSION: Volcanic Messa ( VMessa )
-AUTHOR: Solarmech@aol.com
+AUTHOR: e-mail-removed
 HOMEPAGE: http://www.mektek.net
 VERSION: 2.0 (Error correction for mission only. Mission is the same. If you have an old version, delete the mission files and install these)
 Two different files are needed to play this mission. The Mission zip: vmessa-v1.zip / The Terrain zip: vmessa-tex1.zip

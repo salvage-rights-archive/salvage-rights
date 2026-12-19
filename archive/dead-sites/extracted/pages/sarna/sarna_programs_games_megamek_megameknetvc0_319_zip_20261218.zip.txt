@@ -489,7 +489,7 @@ ZIP archive with 1288 entries:
 <h1>NFC Flash Chat</h1>
 
 <P>
-While I am not a big "chatter," building a chat application was a nice way to play with some of the new Flash 5 features and prototype some new ideas I've had about designing applications with Flash. This framework can be used to build other real-time, multiuser Flash applications. I'm interested to hear what you think of all this and am happy to answer questions. Send email to <a href="mailto:alon@ajdigital.com">alon@ajdigital.com</a>.
+While I am not a big "chatter," building a chat application was a nice way to play with some of the new Flash 5 features and prototype some new ideas I've had about designing applications with Flash. This framework can be used to build other real-time, multiuser Flash applications. I'm interested to hear what you think of all this and am happy to answer questions. Send email to <a href="mailto:e-mail-removed">e-mail-removed</a>.
 </p>
 
 <table border=0>

@@ -55,9 +55,9 @@ ZIP archive with 25 entries:
 --- Preview: 10034.dat ---
 0 Wedge  8 x  6 (in progress)
 0 Name: 10034rsm.dat
-0 Author: thomas burger (tburger666@aol.com)
+0 Author: thomas burger (e-mail-removed)
 0 WRITE Author: Ronald Scott Moody
-0 WRITE Email: RonaldScottMoody@netscape.net
+0 WRITE Email: e-mail-removed
 0 Unofficial element (in progress)
 0 ROTATION CENTER 0 0 0 1 "Custom" 
 0 ROTATION CONFIG 0 0

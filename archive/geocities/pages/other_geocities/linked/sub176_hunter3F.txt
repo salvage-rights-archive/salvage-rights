@@ -1,0 +1,88 @@
+HTR-3F Hunter
+Mass: 40 tons
+Chassis: LI/H1 Framework
+Power Plant: Pitban 240 XL
+Cruising Speed: 68 kph
+Maximum Speed: 94 kph
+Jump Jets: None
+  Jump Capacity: None
+Armor: Scaletex/2
+Armament:
+  1 Nightwind Large Laser
+  2 Lionel Mk. II Medium Lasers
+  3 Shigunga MRM-10 Launchers
+Manufacturer: Lionel Industries
+  Primary Factory: Kiesen
+Communications System: Extel-2a
+Targeting and Tracking System: L/I 010
+
+Overview:
+  One of our advisors from the DCMS once asked about escorts for heavy
+and assault lances.  He wished to know what we had that could be used 
+for such a role.  Eventually, the Badger was decided on for escort
+duty.  Still, that wasn't exactly what it was built for so was only
+purchased in limited numbers.  A concerted effort was put into designing
+a new 'Mech to replace the Badgers.  After two years of planning and
+testing, the first of the Hunters walked off of the production lines
+at Kiesen.
+
+Capabilities:
+  Many pilots have remarked how the Hunter resembles a fire support
+'Mech rather than an escort for assault lances.  Still, many more pilots
+like the ability to fire up to 30 missiles at once towards a target.
+Despite this, the Hunter's armor is too thin to keep company with heavy
+'Mechs.  Any area of the armor can be breached by a Clan ER PPC hit,
+and a hit to the arms by such a weapon will slag the arm.
+  The most damaging weapon the Hunter has is the large laser in the
+right arm.  While it is a good weapon, it does not have enough punch
+against heavier 'Mechs.  The Shigunga MRM-10 launchers are the main
+weapons, used for peppering a target with many missiles.  Later, some
+of the original designers admitted that the Hunter was designed to be
+a vehicle hunter rather than an escort for heavy 'Mechs.
+
+Deployment:
+  One production run of the Hunter has made it into the DCMS.  Since
+then, the mediocre performance of the 'Mech at its intended role
+convinced DCMS officials to rotate all of the Hunters to second-line
+units and planetary garrisons.  Several Hunters have also found their
+way into the Free Worlds League.
+
+Variants:
+  Despite the drawbacks of the Hunter, or because of them, a couple of
+field variants have appeared.  One of the variants remove the MRM launchers
+and uses an LRM-20.  This 3G variant performs well at both fire support
+and close support for its lancemates.  The 3H variant also removes the
+MRM launchers, this time for three SRM-6 racks and two tons of ammo.
+
+
+Type: HTR-3F Hunter
+Technology Base: Inner Sphere
+Tonnage: 40
+Battle Value: 775
+Cost: 6,250,000 C-bills
+
+Equipment                                                      Mass
+Internal Structure:                                              4
+Engine:                           Pitban 240 XL                  6
+  Walking MP:                        6
+  Running MP:                        9
+  Jumping MP:                        0
+Heat Sinks:                        10(20)                        0
+Gyro:                                                            3
+Cockpit:                                                         3
+Armor:                               96                          6
+ Head:                 3                         9
+ Center Torso:        12                        12
+ Center Torso (rear):                            9
+ R/L Torso:           10                        10
+ R/L Torso (rear):                               5
+ R/L Arm:              6                         7
+ R/L Leg:             10                        11
+Weapons and Ammo                                     Loc. Cri. Mass
+Large Laser                                           RA    2    5
+3 MRM-10s                                             RT    6    9
+Ammo MRM-10 (48)                                      CT    2    2
+2 Medium Lasers                                       LA    2    2
+
+Created by Lone Wolf
+@7/26/99

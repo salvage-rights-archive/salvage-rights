@@ -2280,7 +2280,7 @@ Dies gilt insbesondere f�r Vervielf�ltigungen, �bersetzungen, Mikrover lmu
 Einspeicherung und Verarbeitung in elektronischen Systemen.
 Haftungsausschluss: Alle Inhalte wurden sorgf�ltig recherchiert und nach bestem Wissen erstellt. Der
 Autor �bernimmt jedoch keine Haftung f�r die Vollst�ndigkeit, Richtigkeit oder Aktualit�t der Angaben.
-Kontaktadresse nach EU-Produktsicherheitsverordnung: soeren.spieckermann@web.de
+Kontaktadresse nach EU-Produktsicherheitsverordnung: e-mail-removed
 
                                                                                   Stimmen der Inneren Sph�re
 
@@ -2313,7 +2313,7 @@ Ja, ich möchte per E-Mail über Neuigkeiten informiert werden. Ich stimme der D
 Hier geht es zur Datenschutzerklärung
 Anmelden
 Du kannst dich jederzeit kostenfrei vom Newsletter abmelden. Hierzu findest du am Ende jedes Newsletters einen entsprechenden Link.
-Du kannst deine Einwilligung auch jederzeit auf anderem Weg widerrufen, z.B. per E-Mail an soeren.spieckermann@web.de
+Du kannst deine Einwilligung auch jederzeit auf anderem Weg widerrufen, z.B. per E-Mail an e-mail-removed
 *=Pflichtfeld
 Diese Seite nutzt Affiliate Links zu Amazon. Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.
 © 2026 MechStrategen: BattleTech Alpha Strike & Halo Flashpoint – Taktiken, Kampagnen und Tabletop-Strategien
@@ -2338,7 +2338,7 @@ Ja, ich möchte per E-Mail über Neuigkeiten informiert werden. Ich stimme der D
 Hier geht es zur Datenschutzerklärung
 Anmelden
 Du kannst dich jederzeit kostenfrei vom Newsletter abmelden. Hierzu findest du am Ende jedes Newsletters einen entsprechenden Link.
-Du kannst deine Einwilligung auch jederzeit auf anderem Weg widerrufen, z.B. per E-Mail an soeren.spieckermann@web.de
+Du kannst deine Einwilligung auch jederzeit auf anderem Weg widerrufen, z.B. per E-Mail an e-mail-removed
 *=Pflichtfeld
 Diese Seite nutzt Affiliate Links zu Amazon. Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.
 © 2026 MechStrategen: BattleTech Alpha Strike & Halo Flashpoint – Taktiken, Kampagnen und Tabletop-Strategien
@@ -2363,7 +2363,7 @@ Ja, ich möchte per E-Mail über Neuigkeiten informiert werden. Ich stimme der D
 Hier geht es zur Datenschutzerklärung
 Anmelden
 Du kannst dich jederzeit kostenfrei vom Newsletter abmelden. Hierzu findest du am Ende jedes Newsletters einen entsprechenden Link.
-Du kannst deine Einwilligung auch jederzeit auf anderem Weg widerrufen, z.B. per E-Mail an soeren.spieckermann@web.de
+Du kannst deine Einwilligung auch jederzeit auf anderem Weg widerrufen, z.B. per E-Mail an e-mail-removed
 *=Pflichtfeld
 Diese Seite nutzt Affiliate Links zu Amazon. Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.
 © 2026 MechStrategen: BattleTech Alpha Strike & Halo Flashpoint – Taktiken, Kampagnen und Tabletop-Strategien
@@ -4755,7 +4755,7 @@ Discordnutzer Xinthius bereitgestellt.
 S�ren Spieckermann
 Stauferstrasse 26
 74523 Schw�bisch Hall
-E-Mail: soeren.spieckermann@web.de
+E-Mail: e-mail-removed
 
                                                        51
 
@@ -7078,7 +7078,7 @@ user Xinthius.
 S�ren Spieckermann
 Stauferstrasse 26
 74523 Schw�bisch Hall
-Email: soeren.spieckermann@web.de
+Email: e-mail-removed
 
                                                        51
 
@@ -7166,7 +7166,7 @@ Ja, ich möchte per E-Mail über Neuigkeiten informiert werden. Ich stimme der D
 Hier geht es zur Datenschutzerklärung
 Anmelden
 Du kannst dich jederzeit kostenfrei vom Newsletter abmelden. Hierzu findest du am Ende jedes Newsletters einen entsprechenden Link.
-Du kannst deine Einwilligung auch jederzeit auf anderem Weg widerrufen, z.B. per E-Mail an soeren.spieckermann@web.de
+Du kannst deine Einwilligung auch jederzeit auf anderem Weg widerrufen, z.B. per E-Mail an e-mail-removed
 *=Pflichtfeld
 Diese Seite nutzt Affiliate Links zu Amazon. Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.
 © 2026 MechStrategen: BattleTech Alpha Strike & Halo Flashpoint – Taktiken, Kampagnen und Tabletop-Strategien
@@ -7191,7 +7191,7 @@ Ja, ich möchte per E-Mail über Neuigkeiten informiert werden. Ich stimme der D
 Hier geht es zur Datenschutzerklärung
 Anmelden
 Du kannst dich jederzeit kostenfrei vom Newsletter abmelden. Hierzu findest du am Ende jedes Newsletters einen entsprechenden Link.
-Du kannst deine Einwilligung auch jederzeit auf anderem Weg widerrufen, z.B. per E-Mail an soeren.spieckermann@web.de
+Du kannst deine Einwilligung auch jederzeit auf anderem Weg widerrufen, z.B. per E-Mail an e-mail-removed
 *=Pflichtfeld
 Diese Seite nutzt Affiliate Links zu Amazon. Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.
 © 2026 MechStrategen: BattleTech Alpha Strike & Halo Flashpoint – Taktiken, Kampagnen und Tabletop-Strategien
@@ -9133,7 +9133,7 @@ Discordnutzer Xinthius bereitgestellt.
 S�ren Spieckermann
 Stauferstrasse 26
 74523 Schw�bisch Hall
-E-Mail: soeren.spieckermann@web.de
+E-Mail: e-mail-removed
 
                                                        43
 
@@ -10995,7 +10995,7 @@ user Xinthius.
 S�ren Spieckermann
 Stauferstrasse 26
 74523 Schw�bisch Hall
-Email: soeren.spieckermann@web.de
+Email: e-mail-removed
 
                                                        43
 
@@ -13144,7 +13144,7 @@ Discordnutzer Xinthius bereitgestellt.
 S�ren Spieckermann
 Stauferstrasse 26
 74523 Schw�bisch Hall
-E-Mail: soeren.spieckermann@web.de
+E-Mail: e-mail-removed
 https:\\mechstrategen.de
 
                                                        47
@@ -13992,7 +13992,7 @@ Dies gilt insbesondere f�r Vervielf�ltigungen, �bersetzungen, Mikrover lmu
 Einspeicherung und Verarbeitung in elektronischen Systemen.
 Haftungsausschluss: Alle Inhalte wurden sorgf�ltig recherchiert und nach bestem Wissen erstellt. Der
 Autor �bernimmt jedoch keine Haftung f�r die Vollst�ndigkeit, Richtigkeit oder Aktualit�t der Angaben.
-Kontaktadresse nach EU-Produktsicherheitsverordnung: soeren.spieckermann@web.de
+Kontaktadresse nach EU-Produktsicherheitsverordnung: e-mail-removed
 
                     Die Schlacht um Luthien (3052) -Operation Dragonslayer
 
@@ -14538,7 +14538,7 @@ Dies gilt insbesondere f�r Vervielf�ltigungen, �bersetzungen, Mikrover lmu
 Einspeicherung und Verarbeitung in elektronischen Systemen.
 Haftungsausschluss: Alle Inhalte wurden sorgf�ltig recherchiert und nach bestem Wissen erstellt. Der
 Autor �bernimmt jedoch keine Haftung f�r die Vollst�ndigkeit, Richtigkeit oder Aktualit�t der Angaben.
-Kontaktadresse nach EU-Produktsicherheitsverordnung: soeren.spieckermann@web.de
+Kontaktadresse nach EU-Produktsicherheitsverordnung: e-mail-removed
 
                                     Die Falle von Wolcott
 
@@ -15578,7 +15578,7 @@ Vervielf�ltigungen, �bersetzungen, Mikrover lmungen sowie die Einspeicherung
 Systemen.
 Haftungsausschluss: Alle Inhalte wurden sorgf�ltig recherchiert und nach bestem Wissen erstellt. Der Autor
 �bernimmt jedoch keine Haftung f�r die Vollst�ndigkeit, Richtigkeit oder Aktualit�t der Angaben.
-Kontaktadresse nach EU-Produktsicherheitsverordnung: soeren.spieckermann@web.de
+Kontaktadresse nach EU-Produktsicherheitsverordnung: e-mail-removed
 � 2026 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
 
                            Abspaltung von Andurien (3030-3040)
@@ -16388,7 +16388,7 @@ Dies gilt insbesondere f�r Vervielf�ltigungen, �bersetzungen, Mikrover lmu
 Einspeicherung und Verarbeitung in elektronischen Systemen.
 Haftungsausschluss: Alle Inhalte wurden sorgf�ltig recherchiert und nach bestem Wissen erstellt. Der
 Autor �bernimmt jedoch keine Haftung f�r die Vollst�ndigkeit, Richtigkeit oder Aktualit�t der Angaben.
-Kontaktadresse nach EU-Produktsicherheitsverordnung: soeren.spieckermann@web.de
+Kontaktadresse nach EU-Produktsicherheitsverordnung: e-mail-removed
 
                          DIE SCHLACHT VON NEW AVALON (3066/67)
 
@@ -17231,7 +17231,7 @@ Vervielf�ltigungen, �bersetzungen, Mikrover lmungen sowie die Einspeicherung
 Systemen.
 Haftungsausschluss: Alle Inhalte wurden sorgf�ltig recherchiert und nach bestem Wissen erstellt. Der Autor
 �bernimmt jedoch keine Haftung f�r die Vollst�ndigkeit, Richtigkeit oder Aktualit�t der Angaben.
-Kontaktadresse nach EU-Produktsicherheitsverordnung: soeren.spieckermann@web.de
+Kontaktadresse nach EU-Produktsicherheitsverordnung: e-mail-removed
 � 2025 Mechstrategen.de - Fan-Erweiterung f�r BattleTech Alpha Strike. Nicht o ziell von Catalyst Game Labs.
 
                                       Der Krieg von 3039
@@ -19228,7 +19228,7 @@ user Xinthius.
 S�ren Spieckermann
 Stauferstrasse 26
 74523 Schw�bisch Hall
-Email: soeren.spieckermann@web.de
+Email: e-mail-removed
 https:\\mechstrategen.de
 
                                                        47

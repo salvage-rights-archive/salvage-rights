@@ -5368,7 +5368,7 @@ Timber Wolf
 1 comentario:
 Diego
 dijo...
-Hola, me llamo Diego. Si bien no soy aficionado a los juegos de rol o estrategia, si me gustan las figuras y soy fanático de Battletech. Lo que te queria preguntar era si vendías figuras o en todo caso adonde las conseguís. Me podés escribir a diegohoff@gmail.com
+Hola, me llamo Diego. Si bien no soy aficionado a los juegos de rol o estrategia, si me gustan las figuras y soy fanático de Battletech. Lo que te queria preguntar era si vendías figuras o en todo caso adonde las conseguís. Me podés escribir a e-mail-removed
 Muchas Gracias.
 26 de junio de 2009 a las 2:58
 Publicar un comentario
@@ -6098,7 +6098,7 @@ dijo...
 Hola
 Mi nombre es Tania y soy administradora de un directorio de webs/blogs. Me ha gustado mucho tu blog. Quisiera intercambiar enlaces. Puedo agregar tu blog en mi directorio para que así mis visitantes puedan visitarlo tambien.
 Si te interesa, escribeme al mail:
-tajuancha@gmail.com
+e-mail-removed
 Exitos
 Tania
 21 de enero de 2011 a las 8:02

@@ -97,7 +97,7 @@ STRANAMECHTY
 プロフィール
 名前:ROMantique
 性別:男
-メールアドレス: rom_antique@infoseek.jp
+メールアドレス: e-mail-removed
 一言:ROM…コムスターの諜報員
 antique…仏語で(100年以上昔の)骨董品
 romantique…仏語でロマンス、浪漫
@@ -292,7 +292,7 @@ STRANAMECHTY
 プロフィール
 名前:ROMantique
 性別:男
-メールアドレス: rom_antique@infoseek.jp
+メールアドレス: e-mail-removed
 一言:ROM…コムスターの諜報員
 antique…仏語で(100年以上昔の)骨董品
 romantique…仏語でロマンス、浪漫
@@ -478,7 +478,7 @@ STRANAMECHTY
 プロフィール
 名前:ROMantique
 性別:男
-メールアドレス: rom_antique@infoseek.jp
+メールアドレス: e-mail-removed
 一言:ROM…コムスターの諜報員
 antique…仏語で(100年以上昔の)骨董品
 romantique…仏語でロマンス、浪漫
@@ -638,7 +638,7 @@ STRANAMECHTY
 プロフィール
 名前:ROMantique
 性別:男
-メールアドレス: rom_antique@infoseek.jp
+メールアドレス: e-mail-removed
 一言:ROM…コムスターの諜報員
 antique…仏語で(100年以上昔の)骨董品
 romantique…仏語でロマンス、浪漫
@@ -862,7 +862,7 @@ STRANAMECHTY
 プロフィール
 名前:ROMantique
 性別:男
-メールアドレス: rom_antique@infoseek.jp
+メールアドレス: e-mail-removed
 一言:ROM…コムスターの諜報員
 antique…仏語で(100年以上昔の)骨董品
 romantique…仏語でロマンス、浪漫

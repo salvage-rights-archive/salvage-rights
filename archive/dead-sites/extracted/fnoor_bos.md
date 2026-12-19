@@ -3043,7 +3043,7 @@ Last updated on 1/6/99
 - Wayback capture: 20050310162611
 
 Legal Stuff
-(C)  1997, 1998 by Fnoor@aol.com
+(C)  1997, 1998 by e-mail-removed
 Last updated:  4/10/98 @ 11:15PM
 Items found on this webpage are based in FASA 's Battletech universe.
 Any material used directly from that game universe is copyright by Fasa corporation.
@@ -3062,16 +3062,16 @@ All Rights Reserved.
 - Wayback capture: 19990225074103
 
 Path: harbinger.cc.monash.edu.au!simtel!news.sprintlink.net!newsfeed.internetmci.com!in1.uu.net!newstf01.news.aol.com!newsbf02.news.aol.com!not-for-mail
-From: spyhuntr@aol.com (SpyHuntr)
+From: e-mail-removed (SpyHuntr)
 Newsgroups: rec.games.mecha
 Subject: Re: Bloodnames
 Date: 17 Nov 1995 16:22:18 -0500
 Organization: America Online, Inc. (1-800-827-6364)
 Lines: 140
-Sender: root@newsbf02.news.aol.com
+Sender: e-mail-removed
 Message-ID: <48iuea$eij@newsbf02.news.aol.com>
 References: <48i34a$mgj@epsilon.qmw.ac.uk>
-Reply-To: spyhuntr@aol.com (SpyHuntr)
+Reply-To: e-mail-removed (SpyHuntr)
 NNTP-Posting-Host: newsbf02.mail.aol.com
 
 I compiled a list awhile back, that contains apx. 127 blood names...  I
@@ -5954,7 +5954,7 @@ Jump Jet		CT		1		.5
 - Wayback capture: 19990302081621
 
 HER-1S Hermes
-(typed by lonewolf_e@hotmail.com)
+(typed by e-mail-removed)
 
 Mass: 30 tons
 Chassis: Irian Chassis Class 10
@@ -7692,7 +7692,7 @@ Medium Laser		RA		1		1.0
 - Wayback capture: 19990218084005
 
 MCY-99 Mercury
-(typed by lonewolf_e@hotmail.com)
+(typed by e-mail-removed)
 
 
 Mass: 20 Tons
@@ -7815,7 +7815,7 @@ MASC                    CT         1        1
 - Wayback capture: 19990218100752
 
 MON-66 Mongoose
-(typed up by lonewolf_e@hotmail.com)
+(typed up by e-mail-removed)
 
 
 Mass: 25 tons
@@ -8325,7 +8325,7 @@ Medium Pulse Laser	LA		1		2
 - Wayback capture: 19981203112501
 
 NXS1-A Nexus
-(typed by smithd@ucalgary.ca)
+(typed by e-mail-removed)
 
 Mass: 25 Tons
 Chassis: Skobel 100-ROB Endo Steel
@@ -9800,7 +9800,7 @@ Weapons & Ammo 		Location 	Critical 	Tonnage
 - Wayback capture: 19990219171928
 
 THE-N Thorn
-(typed by lonewolf_e@hotmail.com)
+(typed by e-mail-removed)
 
 Mass: 20 tons
 Chassis: Chariot Type II

@@ -19,7 +19,7 @@ ZIP archive with 9 entries:
 *** MW4 Monitor 1.5.6 open beta, readme file.                               ***
 *** Author: Giovanni "EvilCow" Di Sirio                                     ***
 ***                                                                         ***
-*** E-Mail: herpes@ngi.it ICQ: 1302108                                      ***
+*** E-Mail: e-mail-removed ICQ: 1302108                                      ***
 *** Developed with MekTek contribution: http://www.mektek.net               ***
 *** Homepage: http://mw4.ngi.it/evilbot                                     ***
 *** Open Beta Forum: http://www.mektek.net/forums/index.php?act=SF&f=12     ***
@@ -130,7 +130,7 @@ files:
 - Mapcycle.ini
 - ErrorLog.txt
 
-herpes@ngi.it
+e-mail-removed
 
 ******************************
 *** Versions History       ***

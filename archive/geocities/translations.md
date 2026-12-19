@@ -224,7 +224,7 @@ Wayback capture: 20090830200418 — raw file `pages/other_geocities/og47_geociti
 > Aquí tenéis el FAQ del Battletech Compendium: Las Reglas de la Guerra traducido al español que os recomiendo que leáis dado que es muy interesante y aclara unos cuantos puntos oscuros del Battletech Compendium: Las reglas de la Guerra. Si deseáis ver el original en ingles:
 > www.fasa.com/Battletech/Information/FAQ.html
 > Si no entiendes algo o crees que no esta bien traducido (El Gran Icebot reconoce que se puede haber equivocado en las traducciones), por favor mándame un E-Mail explicando el problema a:
-> icebot2@mailcity.com
+> e-mail-removed
 > Battletech Compendium: Las reglas de la Guerra
 > ¡LAS PREGUNTAS MÁS FRECUENTES (FREQUENTLY ASKED QUESTIONS)!
 > Las respuestas de este FAQ(Frequently Asked Questions) están basadas en las reglas más corrientes de BattleTech que se encuentran en el Battletech Compendium: Las reglas de la Guerra , Tercera Edición (tapa blanda). Cada pregunta aparece bajo el nombre del capitulo que contiene la información más cercana relacionada con la respuesta.
@@ -353,7 +353,7 @@ Wayback capture: 20090830200418 — raw file `pages/other_geocities/og47_geociti
 >
 > If you do not understand something or think it is not translated well (El Gran Icebot admits that he may have made mistakes in the translations), please send me an e-mail explaining the problem to:
 >
-> icebot2@mailcity.com
+> e-mail-removed
 >
 > BattleTech Compendium: The Rules of War
 >

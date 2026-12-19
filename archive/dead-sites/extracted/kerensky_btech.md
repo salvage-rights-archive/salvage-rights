@@ -253,7 +253,7 @@ oremost among the weapons used in this struggle are BattleMechs. Loaded with aut
 BattleTech is a Registered Trademark of FASA Corporation. Original BattleTech material Copyright by FASA Corporation. All Rights Reserved. Used without permission. Any use of FASA Corporation's copyrighted material or trademarks in this file should not be viewed as a challenge to those copyrights or trademarks. The sole purpose of this site is to raise the level of popularity, and awareness of Battletech. I urge everyone to go and buy the Battletech sourcebooks. They are well worth the money.
 [ Home ]
 Send any comments or suggestions to:
-webmaster@kerensky.tierranet.com
+e-mail-removed
 
 ## Patrick's Battletech Archive - Inner Sphere History
 

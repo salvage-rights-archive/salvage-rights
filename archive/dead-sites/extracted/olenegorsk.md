@@ -53,7 +53,7 @@ Universe...
 КАК С НАМИ СВЯЗАТЬСЯ
 184530, Мурманская
 обл., г. Оленегорск. А/Я 223
-anubis_z@mail.ru
+e-mail-removed
 |
 |
 Оптимизировано для просмотра в IE 4.0 800x600, лучше
@@ -301,7 +301,7 @@ Hовую Землю, временную HQ армии Звёздной Лиги
 КАК С НАМИ СВЯЗАТЬСЯ
 184530, Мурманская
 обл., г. Оленегорск. А/Я 223
-anubis_z@mail.ru
+e-mail-removed
 |
 |
 Прорыв
@@ -426,7 +426,7 @@ BATTLETECH®, МЕХ®, БАТЛМЕХ®, и МЕХВОИН® зарегистр
 КАК С НАМИ СВЯЗАТЬСЯ
 184530, Мурманская обл.,
 г. Оленегорск. А/Я 223
-anubis_z@mail.ru
+e-mail-removed
 |
 |
 Оптимизировано для просмотра в IE 4.0 800x600, лучше в 1024x768
@@ -603,7 +603,7 @@ Mech Constructors Assosiation
 КАК С НАМИ СВЯЗАТЬСЯ
 184530, Мурманская
 обл., г. Оленегорск. А/Я 223
-anubis_z@mail.ru
+e-mail-removed
 |
 |
 Форумы
@@ -696,7 +696,7 @@ BattleTech.
 КАК С НАМИ СВЯЗАТЬСЯ
 184530, Мурманская
 обл., г. Оленегорск. А/Я 223
-anubis_z@mail.ru
+e-mail-removed
 |
 |
 Оптимизировано для просмотра в IE 4.0 800x600, лучше
@@ -810,7 +810,7 @@ MW Мercenary
 КАК С НАМИ СВЯЗАТЬСЯ
 184530, Мурманская
 обл., г. Оленегорск. А/Я 223
-anubis_z@mail.ru
+e-mail-removed
 |
 |
 Оптимизировано для просмотра в IE 4.0 800x600, лучше
@@ -1137,7 +1137,7 @@ This is version nuber one off this mech, there is still a little bit work to do 
 
 form Thorin
 
-thorin@mail.cww.de
+e-mail-removed
 
 PS: Basicly I did this job with a 3D modeling software for POV,
     but i brought it to the 3D-Studio format.

@@ -1508,3 +1508,30 @@ Designer and armory corrections posted in the thread:
 5. If the creator says no or does not reply, leave the item out.
 6. Do not ingest TRO: Lords of the Battlefield units until the credited creators answer.
 
+## Solaris7: second check and Mordel (18 December 2026)
+
+Checked against every saved copy of the forum, and against Mordel's whole list of 57,534 units (BattleMechs, vehicles, IndustrialMechs, ProtoMechs; Mordel's API serves no
+aerospace units or battle armor).
+
+- **Contest designs.** The two Nuts and Bolts books hold 177 designs. The authors of 38 are known: 7 from the first book's introductions, 24 from the sheet Fabrizo linked in the thread
+  "List of Other People's Designs", 4 claimed by Madlizardx, 2 by Azkaiel (previously Cypher). The OKS-1 Reaper is Thunder's, from Mordel. The other 139 are credited to the forum, the catalog and the volume.
+- **On Mordel.** 12 references in `data/solaris7-mordel.ts`. A design counts as the same only where the same person holds it and its cost and Battle Value, or its whole build, agree.
+  The Dire Okami rests on its name, author and 200 tons, because the thread prints no other figures.
+- **The 139 without an author.** None is on Mordel as the same build under the same name or model. One lead: Spectre, a writer of the books, has a near variant of the ThunderHawk IIC there (bm 1744).
+- **Not the same.** Units by other designers that only share a model number are different builds: AS7-D3, MAD-4D, UZL-4S, COM-9X, AS9-D, UM-R81, STK-10M, STK-9X, WHM-6AM and the six of the TRO 3050 Refit Guide.
+
+### Lionel Industries (LoneWolf)
+
+Verified on both sides. The armory page of the old Solaris7 (ID 178, captures of 9 January and 7 June 2000) names LoneWolf as its president and links to
+`geocities.com/TimesSquare/Maze/8509`. That site, "Lone Wolf's Battletech Den, Home of Lionel Industries", links back to the armory. The armory index of 2007 has it again as ID 208, with
+one vehicle; that page was not captured.
+
+- **Saved.** `archive/dead-sites/pages/solaris7/s7_lionel_*` (the armory, its lists, 2 ships, 11 weapons) and `archive/geocities/pages/other_geocities/linked/sub173` to `sub179` (7 design files).
+- **In the app.** `data/lionel-industries.ts`, the LoneWolf bay: 105 works. None is built for play yet. The seven GeoCities 'Mechs have enough figures to build.
+- **On Mordel.** None of the designs is there under the same name, model and tonnage. The Hollander II BZK-F5 is listed at 35 tons; the official one weighs 45.
+- **Not used.** `aerobuild.txt` on the GeoCities site is a forwarded mailing-list post by other people and prints their names and addresses.
+
+### What is left of the old armory database
+
+The Internet Archive's index, read on 18 December 2026, has far more than we saved: 499 different armory pages from 2003 on and 370 from 2000 to 2002, 1,095 BattleMech pages, 210 vehicle pages,
+93 ship pages, 90 fighter pages, 81 battle armor pages, 85 unit pages, 13 ProtoMech pages and 241 weapon pages. These are counts from the index, not pages we have opened; some will be error pages or canon units.

@@ -682,7 +682,7 @@ Paul Waite
 Southwick
 West Sussex
 BN42 4QS
-Or email me at paul@highdown52.freeserve.co.uk
+Or email me at e-mail-removed
 
 ## The Dragons Tears - Death Metal May 2000
 
@@ -755,7 +755,7 @@ Paul Waite
 Southwick
 West Sussex
 BN42 4QS
-Or email me at paul@highdown52.freeserve.co.uk
+Or email me at e-mail-removed
 
 ## Events
 

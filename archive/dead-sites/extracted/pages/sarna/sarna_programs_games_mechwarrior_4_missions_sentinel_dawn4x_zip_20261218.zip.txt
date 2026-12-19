@@ -35,7 +35,7 @@ Map Name(s):		Sentinel Dawn A 4X (contains Free For All missions)
 Terrain Required:	Sentinel Dawn 4X Terrain
 Compatibilty:		MechWarrior 4: Vengeance and Black Knight
 Author:			[HJ] Rick 'RedRaven' Burlow
-E-mail:			redraven@bigpond.net.au
+E-mail:			e-mail-removed
 Version:		1.4X Final Release Build
 Build Date:		11th February 2002
 Packed File Name:	SentinelDawn_MissionFinal.zip
@@ -181,7 +181,7 @@ For the fairest team game, choose Teams 1 and 3. To close the gap between bases,
 
 AUTHOR:
 [HJ] Rick 'RedRaven' Burlow
-redraven@bigpond.net.au
+e-mail-removed
 Sydney, Australia
 
 
@@ -199,7 +199,7 @@ _______________________
 _______________________
 Terrain Name:		Sentinel Dawn
 Author:			[HJ] Rick 'RedRaven' Burlow
-E-mail:			redraven@bigpond.net.au
+E-mail:			e-mail-removed
 Version:		1.14X
 Build Date:		17th January 2002
 Packed Filename:	SentinelDawn_Terrain.zip

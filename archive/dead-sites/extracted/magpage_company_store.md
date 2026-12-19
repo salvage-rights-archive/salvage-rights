@@ -83,7 +83,7 @@ t+*(++) !5 !X R(+) tv b+(++) DI+ !D--(---) G e++* h(---) r++(+++)
 y+(+++)
 ------END GEEK CODE BLOCK------
 Michael J. Flynn
-flynnmj@magpage.com
+e-mail-removed
 Last Modified: Tue, Jun 17, 1997
 These pages brought to you by Team SPAM!
 where we believe there is Information in the noise.
@@ -188,7 +188,7 @@ material or trademarks in this file should not be viewed as a challenge
 to those copyrights or trademarks.
 |
 Michael J. Flynn
-flynnmj@magpage.com
+e-mail-removed
 |
 Last Modified: Sun, May 4, 1997
 |
@@ -757,7 +757,7 @@ material or trademarks in this file should not be viewed as a challenge
 to those copyrights or trademarks.
 |
 Michael J. Flynn
-flynnmj@magpage.com
+e-mail-removed
 |
 Last Modified: Sun, May 4, 1997
 |
@@ -2174,7 +2174,7 @@ material or trademarks in this file should not be viewed as a challenge
 to those copyrights or trademarks.
 |
 Michael J. Flynn
-flynnmj@magpage.com
+e-mail-removed
 |
 Last Modified: Sun, May 4, 1997
 |
@@ -3064,7 +3064,7 @@ material or trademarks in this file should not be viewed as a challenge
 to those copyrights or trademarks.
 |
 Michael J. Flynn
-flynnmj@magpage.com
+e-mail-removed
 |
 Last Modified: Sun, May 4, 1997
 |

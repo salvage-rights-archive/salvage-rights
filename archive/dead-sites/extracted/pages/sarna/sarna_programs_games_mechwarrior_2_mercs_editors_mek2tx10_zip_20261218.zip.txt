@@ -38,7 +38,7 @@ ZIP archive with 6 entries:
 
 
 --- Preview: MEK2TXT.TXT ---
-MW2:Mercs MEK2TXT 1.0, by NdR (ender@annex.com) for NAIS
+MW2:Mercs MEK2TXT 1.0, by NdR (e-mail-removed) for NAIS
 
 Come to the NAIS homepage at http://nais.annex.com/ for more toys!
 
@@ -53,7 +53,7 @@ This will create filename.txt, which is the text file for the mech.
 
 
 --- Preview: TXT2MEK.TXT ---
-MW2:Mercs TXT2MEK 1.0 by NdR (ender@annex.com) for NAIS
+MW2:Mercs TXT2MEK 1.0 by NdR (e-mail-removed) for NAIS
 
         Come to the NAIS homepage at http://nais.annex.com/ for more toys!
 ---------------------------------------------------------------------------

@@ -62,7 +62,7 @@ Generic_turret_team2 - Same as generic turret, but adds 500 points to team 1 for
 Sentry - Modified to sense what team the vehicle was on and give the opposite team 100 points.  
 Buildings_team1 - Building ai of sorts.. distro's points via memory cell 0.  It does a switch/case on 0 to tell what building it is.  
 Buildings_team2 - Same as above except this just distros to team1 instead.
-Feel free to mail your comments-questions to mmessina@mindspring.com
+Feel free to mail your comments-questions to e-mail-removed
 
 I will probably not ever touch the map-maker or notepad in regards to this map again, since I have been through total hell and nearly lost my sanity dealing with the ablscript and mw4 editor. Both have more holes than swiss cheese, and it shows as soon as you try to do something simple.
 

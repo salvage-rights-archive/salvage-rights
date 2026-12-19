@@ -788,7 +788,7 @@ Way of the Clans – CBT und AS
 20. – 22.02.2026
 Hamburg-Blankenese
 Infos im MFG Discord
-Anmeldung bei battletech@wtb61.de für Samstag erforderlich
+Anmeldung bei e-mail-removed für Samstag erforderlich
 Hamburger Tactica
 28.2. – 01.03.2026
 Hamburg – Bürgerhaus Wilhelmsburg
@@ -810,7 +810,7 @@ Bremer Tabletoptage
 21.-22.03.2026
 Europaschule Schulzentrum Utbremen
 Meta-Sattler-Str. 33, 28217 Bremen
-team@bremertabletoptage.de
+e-mail-removed
 April
 KlingenCon 58
 um Ostern vll. 11-12 oder 18-19.April
@@ -904,7 +904,7 @@ Veranstaltungen
 Mechkrieger
 Die Piloten der Battlemechs, die Helden, Schurken und Soldaten von BattleTech.
 Mechkrieger.de soll es neuen und alten Spielern sowie Interessierten einfach machen, andere Spieler, Webseiten und Shops zu finden. Zusätzlich sind ein paar Artikel geplant, die den Einstieg in das mehr als 40 Jahre alte BattleTech Universum erleichtern.
-Da heutzutage fast alles auf Englisch publiziert wird, gibt es nicht viele Infoseiten auf Deutsch. Wir wollen dabei helfen, die entsprechenden deutschen Seiten zu finden und somit als erste Anlaufstelle agieren. Kontaktiert uns gerne per E-mail über NebuCat@mechkrieger.de, wenn eure Seite noch fehlt oder ihr andere Wünsche oder Anregungen habt.
+Da heutzutage fast alles auf Englisch publiziert wird, gibt es nicht viele Infoseiten auf Deutsch. Wir wollen dabei helfen, die entsprechenden deutschen Seiten zu finden und somit als erste Anlaufstelle agieren. Kontaktiert uns gerne per E-mail über e-mail-removed, wenn eure Seite noch fehlt oder ihr andere Wünsche oder Anregungen habt.
 Impressum
 Mechkrieger – BattleTech Hub
 Hub für BattleTech und Mechwarrior

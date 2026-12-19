@@ -14,7 +14,7 @@ WizKids, LLC has sole ownership of the names, logos, artwork, marks, photographs
 Cover Art adapted from
 Battletech Record Sheets: 3060. Cover artwork by Kevin McCann
 If you are the controller of intellectual rights (ie. creator, or copyright holder) to any material presented on this website and you were not asked for permission to use your work I apologize. If you email me I will gladly remove your work from this page. I have tried to contact those whom I knew the appropriate route/s to go about.
-email: alexwarner@hotmail.com
+email: e-mail-removed
 Last Updated: 12/5/03
 
 
@@ -1036,7 +1036,7 @@ BD UNITS AND POSITIONS
 LINKS
 DOWNLOADS
 Site last updated: 08/02/03
-email: elbola1@yahoo.com
+email: e-mail-removed
 
 
 # PAGE 16: Lone Wolf's Battletech Den
@@ -1106,7 +1106,7 @@ FILE: pages/other_geocities/og18_geocities.com_battletech_soho_lofts_9639.html
 BattleTech
 Here's quite a few pictures of my minifig scale Masakari B (that's a Warhawk for you Clanners) from the BattleTech universe. This was built in September 1997.
 Another 'Mech, this time the COM-5S Commando . This 25 ton Inner Sphere scout is less than a third the weight and size of the Warhawk--in fact, the biggest challenge was fitting the pilot inside the Commando's head. Built in October 1997.
-derek_schin@yahoo.com
+e-mail-removed
 
 
 # PAGE 19: Ninyu Kerai's Battletech Page
@@ -1550,8 +1550,8 @@ www.geocities.com/Area51/Comet/9487
 Thanks to Dave and the other guys of WotC BattleTech players near VIENNA
 now have a chance to play in the second OUTPOST season !
 If you have any questions feel free to email me at
-r_f_wehringer@teleweb.at
-Stefan BENEDIKT, the owner of MAGICCORNER ( magiccorner@hotmail.com ) ,
+e-mail-removed
+Stefan BENEDIKT, the owner of MAGICCORNER ( e-mail-removed ) ,
 has a very limited access to the internet and we dont want to clog his
 account. His shop ( MAGICCORNER, Porzellangasse 11/12A, A-1090 VIENNA,
 Austria, Europe ) is open from monday til friday 13:00-19:00 and located
@@ -1874,7 +1874,7 @@ Random
 Join
 Everything on this webpage is the intellectual property of their indicated owners.
 If an owner is not indicated then it is the property of Michael Edwards.
-Email me with suggestions/comments/submissions at bedwards@attcanada.net .
+Email me with suggestions/comments/submissions at e-mail-removed .
 
 
 # PAGE 35: 29th Garrison Cluster: Clan Nova Cat
@@ -2426,7 +2426,7 @@ Icebot Desea
 Aqu� ten�is el FAQ del Battletech Compendium: Las Reglas de la Guerra traducido al espa�ol que os recomiendo que le�is dado que es muy interesante y aclara unos cuantos puntos oscuros del Battletech Compendium: Las reglas de la Guerra. Si dese�is ver el original en ingles:
 www.fasa.com/Battletech/Information/FAQ.html
 Si no entiendes algo o crees que no esta bien traducido (El Gran Icebot reconoce que se puede haber equivocado en las traducciones), por favor m�ndame un E-Mail explicando el problema a:
-icebot2@mailcity.com
+e-mail-removed
 Battletech Compendium: Las reglas de la Guerra
 �LAS PREGUNTAS M�S FRECUENTES (FREQUENTLY ASKED QUESTIONS)!
 Las respuestas de este FAQ(Frequently Asked Questions) est�n basadas en las reglas m�s corrientes de BattleTech que se encuentran en el Battletech Compendium: Las reglas de la Guerra , Tercera Edici�n (tapa blanda). Cada pregunta aparece bajo el nombre del capitulo que contiene la informaci�n m�s cercana relacionada con la respuesta.
@@ -3054,7 +3054,7 @@ Battletech 3065 MUX (alternate): btech.betterbox.net:3065
 Battletech 3030 MUX: kurita.ecst.chuchico.edu:3030
 Link here that describes my usual character on these MUSEs......
 Return to my homepage
-If there's anything I missed, email me: skithas@geocities.com
+If there's anything I missed, email me: e-mail-removed
 
 
 # PAGE 63: BattleTech Masters
@@ -5651,7 +5651,7 @@ Sarna.net
 Armorcast
 Contact Information
 Alias: mercanis
-Email: fenexus00@hotmail.com
+Email: e-mail-removed
 <-------------------------------------------------------------------------------------------------------------->
 
 
@@ -6722,17 +6722,17 @@ BATTLETECH GAMES PLAYED
 Carl Boothe
 Ghost Wolf / CO of the Old Guard
 VA, USA
-Clan_Timberwolf@yahoo.com
+e-mail-removed
 BattleTech Board Game, Mechwarrior RPG, and Mechwarrior 3 and 4 PC Games
 Robert Owens
 NovaCatRistar / CO of the Hell's Gatekeepers, 29th Garrison Cluster, Clan Nova Cat
 San Francisco, CA
-NovaCatRistar@onebox.com
+e-mail-removed
 BattleTech Board Game, and MechCommander Gold / 2 PC Games
 Stefan Olson
 NA
 CT, USA
-CampingCarl@aol.com
+e-mail-removed
 BattleTech Board Game
 R5C1
 R5C2
@@ -6896,7 +6896,7 @@ damages resulting from use or performance of this software.
 Reasonable efforts were made to ensure
 that all calculations were correct and the rules of play accurately
 reflected. Constructive comments and bug reports can be sent
-via e-mail to "madcat1@geocities.com" It is suggested
+via e-mail to "e-mail-removed" It is suggested
 that users verify settings and calculations if they have concerns
 and prior to submitting a bug report.
 Installation and use were tested on multiple
@@ -6989,7 +6989,7 @@ Corporation's copyrighted material or trademarks in this application
 should not be viewed as a challenge to those copyrights or trademarks.
 Constructive comments, enhancement
 requests, and bug reports can be submitted on-line at http://www.geocities.com/Area51/Shadowlands/8686/
-or via e-mail to <madcat1@geocities.com>
+or via e-mail to <e-mail-removed>
 The author can be found on #battleforceIRC,
 /nick peteMoss
 This page accessed times
@@ -16740,8 +16740,8 @@ FILE: pages/other_geocities/linked/sub063_aerobuild.txt
 
 Subject: Aerotech
 Date: Tue, 07 Jul 1998 18:33:48 -0400
-From: Halliday Chris <halliday@mergetel.com>
-To: dtwill@frognet.net
+From: Halliday Chris <e-mail-removed>
+To: e-mail-removed
 
 These come from the Black compendium because they have lvl 2 stuff
 also...
@@ -17051,7 +17051,7 @@ Features of the model include a removable top hatch for access to the cockpit, O
 The legs are the poorest part of the design, but all of my better looking ideas simply couldn't handle the load. So these ones are weak in form, but not in function.
 I did finally fix the legs and get them to match the rest of the mech's styling, but I didn't get any pictures before the mech was destroyed. Sorry about that.
 Flee
-� 1997 derek_schin@yahoo.com
+� 1997 e-mail-removed
 This page hosted by
 Get your own Free Home Page
 
@@ -17064,7 +17064,7 @@ FILE: pages/other_geocities/linked/sub079_commando.html
 
 Commando
 Here's a couple of pictures of the Commando, a small Inner Sphere 'Mech. It's not that great, and these pictures aren't too hot either, but it gives the Warhawk something to kill.
-� 1997 derek_schin@yahoo.com
+� 1997 e-mail-removed
 This page hosted by
 Get your own Free Home Page
 
@@ -19733,7 +19733,7 @@ SD-LEV-3B Leviathan , IS, Level 2, 100 tons
 Scenarios [top]
 King of the Hill by Bob "D-Tales" Talbot
 Provocation on Huran a BattleTech campaign by Bob "D-Tales" Talbot
-Please send in any additions you may have to dtales@hotmail.com .
+Please send in any additions you may have to e-mail-removed .
 
 
 # LINKED PAGE: sub101_tools.htm (from page 32, http://geocities.com/TimesSquare/Ring/9928/btech/tools.htm)

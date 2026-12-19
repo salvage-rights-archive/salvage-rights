@@ -4,8 +4,8 @@ FILE: pages/sarna/sarna_programs_games_mechforce_amiga_mfmc_maps_orders_readme_2
 TITLE: mfmc_maps_orders.readme
 
 Short:        MechForce/MechCombat Orders and Maps 2020
-Uploader:     sam.vanratt@gmx.net (Sam van Ratt)
-Author:       Various & sam.vanratt@gmx.net (Sam van Ratt)
+Uploader:     e-mail-removed (Sam van Ratt)
+Author:       Various & e-mail-removed (Sam van Ratt)
 Type:         game/hint
 Version:      2020
 Architecture: m68k-amigaos >= 1.3

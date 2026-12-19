@@ -17,7 +17,7 @@ ZIP archive with 9 entries:
 --- Preview: 6084b.dat ---
 0 Windscreen  8 x  3 & 3/5 x  4 & 1/2 Octagonal Canopy Half
 0 Name: 6084b.dat
-0 Author: Bram Lambrecht <blambrec@student.chuh.org>
+0 Author: Bram Lambrecht <e-mail-removed>
 0 Official LCAD Part - 2000-02 Update
 0 exterior lines (right)
 0 ROTATION CENTER 0 0 0 1 "Custom" 

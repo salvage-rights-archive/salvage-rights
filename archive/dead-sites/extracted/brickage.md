@@ -7220,7 +7220,7 @@ ZIP archive with 18 entries:
 
 --- Preview: BtlMstrURArm.dat ---
 0 Name: BtlMstrURArm.dat
-0 WRITE By David Kerber (davidk1302@aol.com)
+0 WRITE By David Kerber (e-mail-removed)
 1 1 0 0 0 1 0 0 0 1 0 0 0 1 3795.DAT
 1 0 -50 -24 0 0 0 1 0 1 0 -1 0 0 3937.DAT
 0 STEP
@@ -7250,7 +7250,7 @@ ZIP archive with 18 entries:
 
 --- Preview: BtlMstrGyro.dat ---
 0 Name: BtlMstrGyro.dat
-0 WRITE By David Kerber (davidk1302@aol.com)
+0 WRITE By David Kerber (e-mail-removed)
 1 8 30 -8 0 0 0 1 0 1 0 -1 0 0 6069.DAT
 1 8 50 -8 10 0 0 -1 0 1 0 1 0 0 3045.DAT
 1 8 50 -8 -10 1 0 0 0 1 0 0 0 1 3045.DAT
@@ -7261,7 +7261,7 @@ ZIP archive with 18 entries:
 
 --- Preview: BtlMstrHips.dat ---
 0 Name: BtlMstrHips.dat
-0 WRITE By David Kerber (davidk1302@aol.com)
+0 WRITE By David Kerber (e-mail-removed)
 0 Unofficial Model
 1 0 0 0 0 1 0 0 0 1 0 0 0 1 3031.DAT
 0 STEP
@@ -7513,7 +7513,7 @@ ZIP archive with 21 entries:
 --- Preview: 47753.dat ---
 0 Wedge  4 x  4 Triple Curved with No Studs
 0 Name: 47753.dat
-0 Author: Mark Chittenden (legoaddicted@yahoo.com)
+0 Author: Mark Chittenden (e-mail-removed)
 0 Modified from Unofficial Part 43712 authored by Guy Vivan
 0 Unofficial Part
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -8979,7 +8979,7 @@ ZIP archive with 18 entries:
 --- Preview: 41747.dat ---
 0 Wedge  2 x  6 Double Right
 0 Name: 41747.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -9004,7 +9004,7 @@ ZIP archive with 18 entries:
 --- Preview: 41748.dat ---
 0 Wedge  2 x  6 Double Left
 0 Name: 41748.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -9101,7 +9101,7 @@ Put the three files included with the "Subparts" folder into the "S" subdirector
 --- Preview: 41747.dat ---
 0 Wedge  2 x  6 Double Right
 0 Name: 41747.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -9567,7 +9567,7 @@ ZIP archive with 19 entries:
 --- Preview: 41862.dat ---
 0 Plate 2 x  2 With Raised Grilles
 0 Name: 41862.dat
-0 Author: Thomas Burger (tburger34@aol.com)
+0 Author: Thomas Burger (e-mail-removed)
 0 Unofficial Element
 0 KEYWORDS Starwars, Racers
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -10031,7 +10031,7 @@ ZIP archive with 19 entries:
 --- Preview: 30602.dat ---
 0 Slope Brick Curved Top  2 x  2 x  1
 0 Name: 30602.DAT
-0 Author: Chris Dee (chris_w_dee@hotmail.com)
+0 Author: Chris Dee (e-mail-removed)
 0 Unofficial Element
 0 inside
 0 +x
@@ -10698,7 +10698,7 @@ ZIP archive with 16 entries:
 --- Preview: 43719.dat ---
 0 Wedge  4 x  4 Plate
 0 Name: 43719.dat
-0 Author: John Riley  <Rohnjiley@yahoo.com>
+0 Author: John Riley  <e-mail-removed>
 0 Unofficial Model
 0 ROTATION CENTER 0 0 0 1 "Custom" 
 0 ROTATION CONFIG 0 0
@@ -10988,7 +10988,7 @@ ZIP archive with 28 entries:
 --- Preview: 41748.dat ---
 0 Wedge  2 x  6 Double Left
 0 Name: 41748.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -11013,7 +11013,7 @@ ZIP archive with 28 entries:
 --- Preview: 41761.dat ---
 0 Wedge  6 x  8 x  2 Triple Inverted
 0 Name: 41761.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team", windscreen, canopy
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -11491,7 +11491,7 @@ ZIP archive with 22 entries:
 --- Preview: 41747.dat ---
 0 Wedge  2 x  6 Double Right
 0 Name: 41747.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -11516,7 +11516,7 @@ ZIP archive with 22 entries:
 --- Preview: 41748.dat ---
 0 Wedge  2 x  6 Double Left
 0 Name: 41748.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -12352,7 +12352,7 @@ ZIP archive with 21 entries:
 --- Preview: x464.dat ---
 0 Slope Rounded  1 x  6
 0 Name: x464.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial File
 0 KEYWORDS curved, rounded, slope, Alpha Team, Racers
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -13353,7 +13353,7 @@ ZIP archive with 19 entries:
 --- Preview: 41747.dat ---
 0 Wedge  2 x  6 Double Right
 0 Name: 41747.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -13378,7 +13378,7 @@ ZIP archive with 19 entries:
 --- Preview: 41748.dat ---
 0 Wedge  2 x  6 Double Left
 0 Name: 41748.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -13952,7 +13952,7 @@ ZIP archive with 19 entries:
 --- Preview: 2463x1.dat ---
 0 Brick  3 x  3 x  2 Facet Top
 0 Name: 2463x1.dat
-0 Author: Luis E. Fernandez (lfernand@super.zippo.com)
+0 Author: Luis E. Fernandez (e-mail-removed)
 0 Official LCad update 99-03
 0 ROTATION CENTER 0 0 0 1 "Custom" 
 0 ROTATION CONFIG 0 0
@@ -14323,7 +14323,7 @@ ZIP archive with 18 entries:
 --- Preview: 32084.dat ---
 0 Slope Front  6 x  8
 0 Name: 32084.dat
-0 Author: Brent Jackson <bmj813@grics.net>
+0 Author: Brent Jackson <e-mail-removed>
 0 Unofficial Element
 0 CATEGORY Slope
 0 KEYWORDS star wars, windscreen, train
@@ -15236,7 +15236,7 @@ ZIP archive with 17 entries:
 --- Preview: 30602.dat ---
 0 Slope Brick Curved Top  2 x  2 x  1
 0 Name: 30602.DAT
-0 Author: Chris Dee (chris_w_dee@hotmail.com)
+0 Author: Chris Dee (e-mail-removed)
 0 Unofficial Element
 0 inside
 0 +x
@@ -18515,9 +18515,9 @@ ZIP archive with 25 entries:
 --- Preview: 10034.dat ---
 0 Wedge  8 x  6 (in progress)
 0 Name: 10034rsm.dat
-0 Author: thomas burger (tburger666@aol.com)
+0 Author: thomas burger (e-mail-removed)
 0 WRITE Author: Ronald Scott Moody
-0 WRITE Email: RonaldScottMoody@netscape.net
+0 WRITE Email: e-mail-removed
 0 Unofficial element (in progress)
 0 ROTATION CENTER 0 0 0 1 "Custom" 
 0 ROTATION CONFIG 0 0
@@ -19513,7 +19513,7 @@ ZIP archive with 27 entries:
 --- Preview: 30565.dat ---
 0 Plate  4 x  4 Corner Round
 0 Name: 30565.dat
-0 Author: Mark Chittenden <Mdublade@aol.com>, from part 2577.dat
+0 Author: Mark Chittenden <e-mail-removed>, from part 2577.dat
 0 UNOFFICIAL Part
 0 2002-11-02 Hafhead: Fixed origin, protruding bottom studs, and many l3p errors
 0 Top Studs
@@ -19713,7 +19713,7 @@ ZIP archive with 22 entries:
 --- Preview: HataLRArm.dat ---
 0 Name: HataLRArm.dat
 0 Unofficial Model
-0 WRITE By David Kerber, davidk1302@aol.com
+0 WRITE By David Kerber, e-mail-removed
 1 0 0 0 0 0 0 1 0 1 0 -1 0 0 3020.DAT
 0 STEP
 1 0 10 -8 20 1 0 0 0 1 0 0 0 1 3021.DAT
@@ -19777,7 +19777,7 @@ ZIP archive with 22 entries:
 --- Preview: HataGyro.dat ---
 0 Name: HataGyro.dat
 0 Unofficial Model
-0 WRITE By David Kerber, davidk1302@aol.com
+0 WRITE By David Kerber, e-mail-removed
 1 4 0 -8 30 -1 0 0 0 1 0 0 0 -1 3298.DAT
 1 4 -10 -8 10 0 0 1 0 1 0 -1 0 0 6541.DAT
 0 STEP
@@ -19798,7 +19798,7 @@ ZIP archive with 22 entries:
 
 --- Preview: HataHead.dat ---
 0 Name: HataHead.dat
-0 WRITE By David Kerber, davidk1302@aol.com
+0 WRITE By David Kerber, e-mail-removed
 0 Unofficial Model
 1 0 0 8 30 1 0 0 0 1 0 0 0 1 3010.DAT
 0 STEP
@@ -20612,7 +20612,7 @@ ZIP archive with 18 entries:
 --- Preview: 41748.dat ---
 0 Wedge  2 x  6 Double Left
 0 Name: 41748.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -20758,7 +20758,7 @@ ZIP archive with 20 entries:
 --- Preview: 41747.dat ---
 0 Wedge  2 x  6 Double Right
 0 Name: 41747.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -20783,7 +20783,7 @@ ZIP archive with 20 entries:
 --- Preview: 41748.dat ---
 0 Wedge  2 x  6 Double Left
 0 Name: 41748.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -21448,7 +21448,7 @@ ZIP archive with 11 entries:
 
 --- Preview: HunchbackLRArm.dat ---
 0 WRITE Hunchback IIC Lower Right Arm
-0 WRITE created by Burkhard Schloemer (BuS1503@muenster.de)
+0 WRITE created by Burkhard Schloemer (e-mail-removed)
 0 WRITE from a FASA design
 1 7 10 -32 0 1 0 0 0 1 0 0 0 1 3700.DAT
 0 STEP
@@ -21491,7 +21491,7 @@ ZIP archive with 11 entries:
 
 --- Preview: HunchbackHips.dat ---
 0 WRITE Hunchback Hips
-0 WRITE created by Burkhard Schloemer (BuS1503@muenster.de)
+0 WRITE created by Burkhard Schloemer (e-mail-removed)
 0 WRITE from a FASA design
 1 8 0 -40 -30 1 0 0 0 1 0 0 0 1 4855.DAT
 1 8 0 -40 0 0 0 1 0 1 0 -1 0 0 4871.DAT
@@ -21848,7 +21848,7 @@ ZIP archive with 11 entries:
 
 --- Preview: HunchbackHips.dat ---
 0 WRITE HunchbackIIC Hips
-0 WRITE created by Burkhard Schloemer (BuS1503@muenster.de)
+0 WRITE created by Burkhard Schloemer (e-mail-removed)
 0 WRITE from a FASA design
 1 7 0 -40 -30 1 0 0 0 1 0 0 0 1 4855.DAT
 1 7 0 -40 0 0 0 1 0 1 0 -1 0 0 4871.DAT
@@ -21892,7 +21892,7 @@ ZIP archive with 11 entries:
 
 --- Preview: HunchbackFoot+Leg.dat ---
 0 Hunchback IIC Foot + Leg
-0 created by Burkhard Schloemer (BuS1503@muenster.de)
+0 created by Burkhard Schloemer (e-mail-removed)
 0 from a FASA design
 0 Author: MLCad
 1 0 0 0 0 0 0 -1 0 1 0 1 0 0 3034.DAT
@@ -22024,7 +22024,7 @@ ZIP archive with 18 entries:
 --- Preview: 41747.dat ---
 0 Wedge  2 x  6 Double Right
 0 Name: 41747.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -22049,7 +22049,7 @@ ZIP archive with 18 entries:
 --- Preview: 41748.dat ---
 0 Wedge  2 x  6 Double Left
 0 Name: 41748.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -22466,7 +22466,7 @@ ZIP archive with 12 entries:
 --- Preview: ImperialLogo.dat ---
 0 Tile  2 x  2 Round with SW Imperial pattern
 0 Unofficial Part
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 ROTATION CENTER 0 0 0 1 "Custom" 
 0 ROTATION CONFIG 0 1
 3 16 -20 0 0 -16 0 0 -15.862 0 -2.088
@@ -23966,7 +23966,7 @@ ZIP archive with 30 entries:
 --- Preview: 41748.dat ---
 0 Wedge  2 x  6 Double Left
 0 Name: 41748.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -23991,7 +23991,7 @@ ZIP archive with 30 entries:
 --- Preview: 41764.dat ---
 0 Wedge  2 x  6 Double Inverted Right
 0 Name: 41764.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -24131,7 +24131,7 @@ ZIP archive with 13 entries:
 --- Preview: 41761s01.dat ---
 0 ~subpart Wedge  6 x  8 x  2 Triple Inverted
 0 Name: 41761s01.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Subpart
 0 ROTATION CENTER 0 0 0 1 "Custom" 
 0 ROTATION CONFIG 0 0
@@ -24577,7 +24577,7 @@ ZIP archive with 18 entries:
 --- Preview: 41747.dat ---
 0 Wedge  2 x  6 Double Right
 0 Name: 41747.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -24602,7 +24602,7 @@ ZIP archive with 18 entries:
 --- Preview: 41748.dat ---
 0 Wedge  2 x  6 Double Left
 0 Name: 41748.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -25342,7 +25342,7 @@ ZIP archive with 19 entries:
 --- Preview: 41747.dat ---
 0 Wedge  2 x  6 Double Right
 0 Name: 41747.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -25462,7 +25462,7 @@ ZIP archive with 28 entries:
 --- Preview: 41766.dat ---
 0 Slope Brick Round  2 x  8 x  2
 0 Name: 41766.dat
-0 Author: Brent Jackson <bmj813@grics.net>
+0 Author: Brent Jackson <e-mail-removed>
 0 Unofficial Element
 0 CATEGORY Slope
 0 KEYWORDS round, curve, star wars, Jango Fett, Slave I
@@ -25753,7 +25753,7 @@ ZIP archive with 26 entries:
 0 Slope Brick 18  4 x  2 w/ SW Rebel Alliance Pattern
 0 Name: 30363p01.dat
 0 Author: John VanZwieten (part)
-0 WRITE Author: Nathan Wright (pattern only) (ldraw@overlordempire.com)
+0 WRITE Author: Nathan Wright (pattern only) (e-mail-removed)
 0 Unofficial part
 0 WRITE Constructed with: MLCAD v1.99 (pattern only)
 0 WRITE www.overlordempire.com
@@ -26149,7 +26149,7 @@ ZIP archive with 20 entries:
 --- Preview: slope8.dat ---
 0 Brick 2 x 3 x 1 & 2/3 Octagonal Sloped
 0 Name: 6032.dat
-0 Author: Chris Alano (calano@yahoo.com)
+0 Author: Chris Alano (e-mail-removed)
 0 Unofficial Element
 0 CATEGORY Brick
 0 KEYWORDS octagonal, brick, aquazone, pipe, slope
@@ -26487,7 +26487,7 @@ ZIP archive with 15 entries:
 --- Preview: 6085MadCat.dat ---
 0 Cockpit  8 x  5 x  3
 0 Name: 6085MadCat.dat
-0 Author: Bram Lambrecht <blambrec@student.chuh.org>
+0 Author: Bram Lambrecht <e-mail-removed>
 0 Official LCAD Part - 2000-02 Update
 0 KEYWORDS aquazone, aquanauts, aquaraiders, octagonal, base
 0 exterior lines (right)
@@ -27058,7 +27058,7 @@ ZIP archive with 18 entries:
 --- Preview: MasakariRLeg.dat ---
 0 Name: MasakariRLeg.dat
 0 Unofficial Model
-0 WRITE By David Kerber, davidk1302@aol.com
+0 WRITE By David Kerber, e-mail-removed
 1 0 0 24 20 0 0 -1 0 1 0 1 0 0 3034.DAT
 1 8 0 0 90 -1 0 0 0 1 0 0 0 -1 3747.DAT
 0 STEP
@@ -28027,7 +28027,7 @@ ZIP archive with 24 entries:
 --- Preview: 32084.dat ---
 0 Slope Front  6 x  8
 0 Name: 32084.dat
-0 Author: Brent Jackson <bmj813@grics.net>
+0 Author: Brent Jackson <e-mail-removed>
 0 Unofficial Element
 0 CATEGORY Slope
 0 KEYWORDS star wars, windscreen, train
@@ -28642,7 +28642,7 @@ Put the subpart "x464s01.dat" (required by the 1x6 rounded slope) into the "S" s
 --- Preview: x464s01.dat ---
 0 ~subpart Slope Rounded  1 x  6 (Blank Face)
 0 Name: s\x464s01.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial File
 
  1 16    0    0  -10 1 0 0 0 1 0 0 0 1 stud.dat
@@ -29274,7 +29274,7 @@ ZIP archive with 9 entries:
 --- Preview: Subparts/X462s01a.dat ---
 0 ~subpart Wedge  6 x  8 x  2 Triple
 0 Name: X462s01a.ldr
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 ROTATION CENTER 0 0 0 1 "Custom" 
 0 ROTATION CONFIG 0 0
@@ -30217,7 +30217,7 @@ ZIP archive with 15 entries:
 --- Preview: x464s01.dat ---
 0 ~subpart Slope Rounded  1 x  6 (Blank Face)
 0 Name: s\x464s01.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial File
 
  1 16    0    0  -10 1 0 0 0 1 0 0 0 1 stud.dat
@@ -32196,7 +32196,7 @@ ZIP archive with 11 entries:
 --- Preview: Mauler.dat ---
 0 Mauler Battlemech
 0 from a FASA-Design
-0 Author: Peer Risch (peer87@gmx.de) with MLCad
+0 Author: Peer Risch (e-mail-removed) with MLCad
 0 WRITE Edited by Primus BuS
 1 0 0 0 0 1 0 0 0 1 0 0 0 1 MaulerTorso.dat
 0 STEP
@@ -33208,7 +33208,7 @@ ZIP archive with 19 entries:
 --- Preview: 41766.dat ---
 0 Slope Brick Round  2 x  8 x  2
 0 Name: 41766.dat
-0 Author: Brent Jackson <bmj813@grics.net>
+0 Author: Brent Jackson <e-mail-removed>
 0 Unofficial Element
 0 CATEGORY Slope
 0 KEYWORDS round, curve, star wars, Jango Fett, Slave I
@@ -33480,7 +33480,7 @@ ZIP archive with 14 entries:
 --- Preview: OrionTorso.dat ---
 0 Name: OrionTorso.dat
 0 Unofficial Model
-0 WRITE By David Kerber, davidk1302@aol.com
+0 WRITE By David Kerber, e-mail-removed
 1 7 -50 8 0 0 0 -1 0 1 0 1 0 0 3832.DAT
 1 7 -10 8 110 1 0 0 0 1 0 0 0 1 3666.DAT
 1 7 -10 8 -110 1 0 0 0 1 0 0 0 1 3666.DAT
@@ -34551,7 +34551,7 @@ ZIP archive with 20 entries:
 0 Slope Brick 18  4 x  2 w/ SW Rebel Alliance Pattern
 0 Name: 30363p01.dat
 0 Author: John VanZwieten (part)
-0 WRITE Author: Nathan Wright (pattern only) (ldraw@overlordempire.com)
+0 WRITE Author: Nathan Wright (pattern only) (e-mail-removed)
 0 Unofficial part
 0 WRITE Constructed with: MLCAD v1.99 (pattern only)
 0 WRITE www.overlordempire.com
@@ -35782,7 +35782,7 @@ ZIP archive with 18 entries:
 --- Preview: 30602.dat ---
 0 Slope Brick Curved Top  2 x  2 x  1
 0 Name: 30602.DAT
-0 Author: Chris Dee (chris_w_dee@hotmail.com)
+0 Author: Chris Dee (e-mail-removed)
 0 Unofficial Element
 0 inside
 0 +x
@@ -37478,7 +37478,7 @@ ZIP archive with 22 entries:
 --- Preview: 41766.dat ---
 0 Slope Brick Round  2 x  8 x  2
 0 Name: 41766.dat
-0 Author: Brent Jackson <bmj813@grics.net>
+0 Author: Brent Jackson <e-mail-removed>
 0 Unofficial Element
 0 CATEGORY Slope
 0 KEYWORDS round, curve, star wars, Jango Fett, Slave I
@@ -37632,7 +37632,7 @@ ZIP archive with 24 entries:
 --- Preview: 41747.dat ---
 0 Wedge  2 x  6 Double Right
 0 Name: 41747.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -37657,7 +37657,7 @@ ZIP archive with 24 entries:
 --- Preview: 41748.dat ---
 0 Wedge  2 x  6 Double Left
 0 Name: 41748.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -38002,7 +38002,7 @@ ZIP archive with 13 entries:
 0 NOTE: You need to have the latest version
 0 WRITE (December 99) of the LDraw partslist!
 0 WRITE Plz send questions or comments to
-0 WRITE BuS1503@muenster.de
+0 WRITE e-mail-removed
 1 0 0 16 20 1 0 0 0 1 0 0 0 1 Scatpelv.dat
 0 STEP
 1 0 -81 10.1628 101 -1 0 0 0 -0.866025 0.5 0 0.5 0.866025 ScatURL.dat
@@ -39643,7 +39643,7 @@ ZIP archive with 9 entries:
 --- Preview: 6084b.dat ---
 0 Windscreen  8 x  3 & 3/5 x  4 & 1/2 Octagonal Canopy Half
 0 Name: 6084b.dat
-0 Author: Bram Lambrecht <blambrec@student.chuh.org>
+0 Author: Bram Lambrecht <e-mail-removed>
 0 Official LCAD Part - 2000-02 Update
 0 exterior lines (right)
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -39944,7 +39944,7 @@ ZIP archive with 20 entries:
 --- Preview: 41862.dat ---
 0 Plate 2 x  2 With Raised Grilles
 0 Name: 41862.dat
-0 Author: Thomas Burger (tburger34@aol.com)
+0 Author: Thomas Burger (e-mail-removed)
 0 Unofficial Element
 0 KEYWORDS Starwars, Racers
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -41423,7 +41423,7 @@ ZIP archive with 9 entries:
 --- Preview: 30388p01.dat ---
 0 Hinge Brick  1 x  4 Locking with Danger Stripes Black Pattern
 0 Name: 30388p01.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 CMDLINE -C14
 0 KEYWORDS with 1 and 2 fingers on ends
@@ -41697,7 +41697,7 @@ ZIP archive with 17 entries:
 --- Preview: 41862.dat ---
 0 Plate 2 x  2 With Raised Grilles
 0 Name: 41862.dat
-0 Author: Thomas Burger (tburger34@aol.com)
+0 Author: Thomas Burger (e-mail-removed)
 0 Unofficial Element
 0 KEYWORDS Starwars, Racers
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -43144,7 +43144,7 @@ ZIP archive with 22 entries:
 --- Preview: X462a.dat ---
 0 Wedge  6 x  8 x  2 Triple
 0 Name: X462a.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team", windscreen, canopy
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -43438,7 +43438,7 @@ ZIP archive with 23 entries:
 --- Preview: 41747.dat ---
 0 Wedge  2 x  6 Double Right
 0 Name: 41747.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -43463,7 +43463,7 @@ ZIP archive with 23 entries:
 --- Preview: 41748.dat ---
 0 Wedge  2 x  6 Double Left
 0 Name: 41748.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -44182,7 +44182,7 @@ ZIP archive with 24 entries:
 --- Preview: Subparts/x462s01.dat ---
 0 ~subpart Wedge  6 x  8 x  2 Triple
 0 Name: s\x462s01.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 
 
@@ -45084,7 +45084,7 @@ ZIP archive with 14 entries:
 --- Preview: x464inv.dat ---
 0 Slope Rounded Inverted  1 x  6
 0 Name: x464inv.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial File
 0 ROTATION CENTER 0 0 0 1 "Custom" 
 0 ROTATION CONFIG 0 0
@@ -45720,7 +45720,7 @@ ZIP archive with 17 entries:
 --- Preview: 41862.dat ---
 0 Plate 2 x  2 With Raised Grilles
 0 Name: 41862.dat
-0 Author: Thomas Burger (tburger34@aol.com)
+0 Author: Thomas Burger (e-mail-removed)
 0 Unofficial Element
 0 KEYWORDS Starwars, Racers
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -46441,7 +46441,7 @@ ZIP archive with 25 entries:
 --- Preview: 41747.dat ---
 0 Wedge  2 x  6 Double Right
 0 Name: 41747.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -46466,7 +46466,7 @@ ZIP archive with 25 entries:
 --- Preview: 41748.dat ---
 0 Wedge  2 x  6 Double Left
 0 Name: 41748.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -47938,7 +47938,7 @@ ZIP archive with 14 entries:
 --- Preview: x464.dat ---
 0 Slope Rounded  1 x  6
 0 Name: x464.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial File
 0 KEYWORDS curved, rounded, slope, Alpha Team, Racers
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -48154,7 +48154,7 @@ ZIP archive with 21 entries:
 --- Preview: 41862.dat ---
 0 Plate 2 x  2 With Raised Grilles
 0 Name: 41862.dat
-0 Author: Thomas Burger (tburger34@aol.com)
+0 Author: Thomas Burger (e-mail-removed)
 0 Unofficial Element
 0 KEYWORDS Starwars, Racers
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -48273,7 +48273,7 @@ ZIP archive with 16 entries:
 --- Preview: x462.dat ---
 0 Wedge  6 x  8 x  2 Triple
 0 Name: x462.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team", windscreen, canopy
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -48314,7 +48314,7 @@ ZIP archive with 16 entries:
 --- Preview: x462s01.dat ---
 0 ~Wedge  6 x  8 x  2 Triple without Decorated Surfaces
 0 Name: s\x462s01.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 ROTATION CENTER 0 0 0 1 "Custom" 
 0 ROTATION CONFIG 0 0
@@ -49762,7 +49762,7 @@ ZIP archive with 16 entries:
 --- Preview: x464.dat ---
 0 Slope Rounded  1 x  6
 0 Name: x464.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial File
 0 KEYWORDS curved, rounded, slope, Alpha Team, Racers
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -51171,7 +51171,7 @@ ZIP archive with 20 entries:
 --- Preview: 41862.dat ---
 0 Plate 2 x  2 With Raised Grilles
 0 Name: 41862.dat
-0 Author: Thomas Burger (tburger34@aol.com)
+0 Author: Thomas Burger (e-mail-removed)
 0 Unofficial Element
 0 KEYWORDS Starwars, Racers
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -51401,7 +51401,7 @@ ZIP archive with 24 entries:
 --- Preview: 41862.dat ---
 0 Plate 2 x  2 With Raised Grilles
 0 Name: 41862.dat
-0 Author: Thomas Burger (tburger34@aol.com)
+0 Author: Thomas Burger (e-mail-removed)
 0 Unofficial Element
 0 KEYWORDS Starwars, Racers
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -53544,7 +53544,7 @@ ZIP archive with 14 entries:
 --- Preview: 4216dg.dat ---
 0 Brick  1 x  2 with Groove
 0 Name: 4216dg.dat
-0 Author: Christian M. Angele (c.m.angele@t-online.de)
+0 Author: Christian M. Angele (e-mail-removed)
 0 Official LCad update 98-01
 0 Date: 19971211
 0 inner box bottom
@@ -55838,7 +55838,7 @@ ZIP archive with 2 entries:
 0 Sticker 0.8 x 1 with Yellow/Black Stripes Pattern
 0 Name: s8.dat
 0 Author: Marcel Peeters (Pattern)
-0 Author: Steffen <muchelchupser@web.de> (File Prep)
+0 Author: Steffen <e-mail-removed> (File Prep)
 0 Unofficial Part
 0 ROTATION CENTER 0 0 0 1 "Custom" 
 0 ROTATION CONFIG 0 0

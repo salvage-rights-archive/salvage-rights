@@ -4,8 +4,8 @@ FILE: pages/sarna/sarna_programs_games_mechforce_amiga_mechcombat_clan_readme_20
 TITLE: mechcombat-clan.readme
 
 Short:	CLAN Mech's for MC
-Author:	sam.vanratt@gmx.net (Sam van  Ratt)
-Uploader:	sam.vanratt@gmx.net (Sam van  Ratt)
+Author:	e-mail-removed (Sam van  Ratt)
+Uploader:	e-mail-removed (Sam van  Ratt)
 Architecture:	m68k-amigaos
 Date:	2018-07-18
 Type:	game/hint
@@ -22,5 +22,5 @@ experience a lot and took more than a year to create. More
 discription is inside the file 'Discription'.
 
 Sam van  Ratt
-sam.vanratt@gmx.net
+e-mail-removed
 

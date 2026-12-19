@@ -19,7 +19,7 @@ All Rights Reserved
 
 This is the first beta edition of my OS/2 based Battetech Vehicle Designer 
 I am looking for suggestions and comments as well as bug reports.  If you 
-find any problems please report them to me at sjb3@lehigh.edu .  I hope to 
+find any problems please report them to me at e-mail-removed .  I hope to 
 have the entire app finished by the end of May 1994.  You will need to 
 install the VROBJ.DLL file either in the same directory as the program or 
 include the directory it is in in the Libpath.

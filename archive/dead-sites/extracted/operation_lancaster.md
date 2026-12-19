@@ -30,7 +30,7 @@ genuinely enjoy the fictional universe that it entails. Nothing more, nothing le
 making of this project.
 
 Published by Devin Ramsey
-BTOperationLancaster@gmail.com
+e-mail-removed
 17510 Holyoke Ct
 Parker, CO 80134
 Art Credits:
@@ -65276,7 +65276,7 @@ CREDITS                                                          �2017-2024 De
 - Additional Input -                                             during the making of this project.
      Steven Cross
      Daniel Treybig                                              Published by Devin Ramsey
-     "Tiggerr"                                                   BTOperationLancaster@gmail.com
+     "Tiggerr"                                                   e-mail-removed
      Chris "Thunderhead" Wailes                                  17510 Holyoke Ct
      Alice Ramsey                                                Parker, CO 80134
      Brian Crosby

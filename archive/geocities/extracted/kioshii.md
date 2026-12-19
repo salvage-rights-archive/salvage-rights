@@ -1814,7 +1814,7 @@ Terse
 Thanks for stopping by!
 Get Instant Email Details by Sending an Email
 to:
-Kioshi-info@freeyellow.com
+e-mail-removed
 Please give me your opinion!
 Please tell me your name: (Do not hit
 return)
@@ -2391,7 +2391,7 @@ Terse
 Thanks for stopping by!
 Get Instant Email Details by Sending an Email
 to:
-Kioshi-info@freeyellow.com
+e-mail-removed
 Please give me your opinion!
 Please tell me your name: (Do not hit
 return)
@@ -3356,7 +3356,7 @@ Thanks for stopping by!
 �
 Get Instant Email Details by Sending an Email
 to:
-Kioshi-info@freeyellow.com
+e-mail-removed
 �
 Please give me your opinion!
 Please tell me your name: (Do not hit
@@ -3972,7 +3972,7 @@ Terse
 Thanks for stopping by!
 Get Instant Email Details by Sending an Email
 to:
-Kioshi-info@freeyellow.com
+e-mail-removed
 Please give me your opinion!
 Please tell me your name: (Do not hit
 return)
@@ -8321,7 +8321,7 @@ by arep.ishi.hpg (autorepeater[24.231.101.600.7]) with SMTP id WAAAA04579
 for &ltmtanaka@mechwyrks> 1 Jul 3048 14:22:31 -0400 (TST)
 Return-path: <>
 Reply-To: jwolf@wolfnet (Jamie Wolf)
-To: mtanaka@kakuri-yo.mechwyrks.hpg
+To: e-mail-removed
 Date: 1 Jul 3048 11:21:11 -0700
 Message-ID: &lt199707151821.WAAAA04579@wolfnet>
 Subject: Battlemech Production
@@ -8351,7 +8351,7 @@ FROM: Ishitandai Mechwyrks
 COMMUNIQUE SUBMITTED FOR METSUKE APROVAL
 [DECRYPTED]
 To: jwolf@wolfnet (Jamie Wolf)
-From: mtanaka@kakuri-yo.mechwyrks.hpg
+From: e-mail-removed
 Subject: RE: Battlemech Production
 Mr. Wolf,
 Once again, I salute your intelligence network. I apologize for the delay in

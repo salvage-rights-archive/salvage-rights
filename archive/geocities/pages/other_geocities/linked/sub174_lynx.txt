@@ -1,0 +1,74 @@
+LNX-1 Lynx
+Mass: 30 tons
+Chassis: Manx Skeleton-B3
+Power Plant: GM 210
+Cruising Speed: 75 kph
+Maximum Speed: 116 kph
+Jump Jets: None
+  Jump Capacity: None
+Armor: Scaletex/1
+Armament:
+  1 Lionel-6 SRM Rack
+  2 Lionel Mk. II Medium Lasers
+Manufacturer: Lionel Industries
+  Primary Factories: Inside, Alpheratz, Albert Falls, Orion
+Communications System: Lionel-2000
+Targeting and Tracking System: Coolcatcher-5
+
+OVERVIEW
+   A light Mech with speed and firepower?  Impossible!  Well, that is
+what the common thought was before the Lynx came onto the battlefield.
+It took that theory and blasted it.  As fast or faster than the average
+light mech the Lynx still manages to pack a nasty punch at 300 meters
+or less and still live to see another day with it's armor protection.
+
+CAPBILITIES
+   The heart of the Lynx is it's 210 rated Fusion engine. Putting out
+enough power to drive this 30 ton mech pass the 100 kilometers per
+hour mark with ease.  Carrying six tons of armor allows the Lynx to take 
+a hit and still keep fighting.  The Lynx's duel Medium Lasers and Short
+Range Missles all share the same range profile.  This allows the Mech
+to bring all of it's weapons to bear at the same time.  It also gives
+the pilot one goal, Get in range and then Blast'em.  A tactic that works
+well even with a greenie under the neurohelmet.
+
+DEPLOYMENT
+  To date this Mech is only deployed is small numbers.  Manely because
+of the fact that you have to have money to produce mechs.  It is much
+cheaper to simpley fix the old light mech as opposed to diverting
+cash from heavy mech production.  If this mech does ever reach the
+battlefield in any significate numbers the day of the Heavy Mech is
+setting.
+
+
+Type: LNX-1 Lynx
+Technology Base: Inner Sphere
+Tonnage: 30
+Battle Value: 631
+Cost: 2,750,000 C-bills
+
+Equipment                                                      Mass
+Internal Structure:                                              3
+Engine:                            GM 210                        9
+  Walking MP:                        7
+  Running MP:                       11
+  Jumping MP:                        0
+Heat Sinks:                         10                           0
+Gyro:                                                            3
+Cockpit:                                                         3
+Armor Factor:                       96                           6
+ Head:                 3                         8
+ Center Torso:        10                        16
+ Center Torso (rear):                            4
+ R/L Torso:            7                        12
+ R/L Torso (rear):                               2
+ R/L Arm:              5                         8
+ R/L Leg:              7                        12
+Weapons and Ammo                                     Loc. Cri. Mass
+SRM 6                                                 RA    2    3
+Ammo SRM-6 (15)                                       RT    1    1
+Medium Laser                                          LT    1    1
+Medium Laser                                          LA    1    1
+
+Sent by Wyatt S.
+@6/13/99

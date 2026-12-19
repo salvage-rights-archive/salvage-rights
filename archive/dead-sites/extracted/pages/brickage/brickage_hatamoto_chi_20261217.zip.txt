@@ -30,7 +30,7 @@ ZIP archive with 22 entries:
 --- Preview: HataLRArm.dat ---
 0 Name: HataLRArm.dat
 0 Unofficial Model
-0 WRITE By David Kerber, davidk1302@aol.com
+0 WRITE By David Kerber, e-mail-removed
 1 0 0 0 0 0 0 1 0 1 0 -1 0 0 3020.DAT
 0 STEP
 1 0 10 -8 20 1 0 0 0 1 0 0 0 1 3021.DAT
@@ -94,7 +94,7 @@ ZIP archive with 22 entries:
 --- Preview: HataGyro.dat ---
 0 Name: HataGyro.dat
 0 Unofficial Model
-0 WRITE By David Kerber, davidk1302@aol.com
+0 WRITE By David Kerber, e-mail-removed
 1 4 0 -8 30 -1 0 0 0 1 0 0 0 -1 3298.DAT
 1 4 -10 -8 10 0 0 1 0 1 0 -1 0 0 6541.DAT
 0 STEP
@@ -115,7 +115,7 @@ ZIP archive with 22 entries:
 
 --- Preview: HataHead.dat ---
 0 Name: HataHead.dat
-0 WRITE By David Kerber, davidk1302@aol.com
+0 WRITE By David Kerber, e-mail-removed
 0 Unofficial Model
 1 0 0 8 30 1 0 0 0 1 0 0 0 1 3010.DAT
 0 STEP

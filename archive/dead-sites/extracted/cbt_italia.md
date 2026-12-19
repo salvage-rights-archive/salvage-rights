@@ -617,10 +617,10 @@ Per rispondere alle necessità di chi non riesce/vuole partecipare al forum, è 
 La newsletter non è altro che una email periodica che viene mandata dallo staff di Classic Battletech Italia a tutti gli iscritti, cono notizie, update, novità, notifiche di eventi e così via. E' poi possibile trovare ulteriori informazioni sul sito, che a questo punto può essere visitato "a colpo sicuro", essendo certi che contenga novità da leggere ed evitando visite "a vuoto" da chi non può permettersi di stare online per troppo tempo.
 COME CI SI ISCRIVE?
 L'iscrizione è semplice e completamente GRATUITA. Basta mandare un'email vuota (e senza indicare alcun oggetto) a
-classic_battletech_italia-subscribe@yahoogroups.com (notare gli underscore: classic_battletech_italia-subscribe@yahoogroups.com).A questo punto vi arriverà una mail di richiesta di conferma. E' sufficiente che facciate "reply" ("rispondi") a questa e inviate senza aggiungere altro. A questo punto vi arriverà una mail di conferma e siete iscritti.
+e-mail-removed (notare gli underscore: e-mail-removed).A questo punto vi arriverà una mail di richiesta di conferma. E' sufficiente che facciate "reply" ("rispondi") a questa e inviate senza aggiungere altro. A questo punto vi arriverà una mail di conferma e siete iscritti.
 COME CI SI TOGLIE?
 Se volete disiscrivervi per qualunque motivo, potete in qualunque momento mandare una email vuota (e senza indicare alcun oggetto) a
-classic_battletech_italia-unsubscribe@yahoogroups.com (notare gli underscore: classic_battletech_italia-unsubscribe@yahoogroups.com)
+e-mail-removed (notare gli underscore: e-mail-removed)
 La newsletter verrà spedita indicativamente una volta ogni 2 mesi a seconda della quantità di notizie da comunicare, e conterrà informazioni relative al mese precedente. Per iniziare, la prima newsletter verrà inviata a inizio Giugno di quest'anno (2006).
 HOME
 "WizKids LLC has sole ownership of the names, logo, artwork, marks, photographs, sounds, audio, video and/or any proprietary material used in connection with the game Classic BattleTech. WizKids, LLC has granted permission to Classic Battletech Italia to use such names, logos, artwork, marks and/or any written materials for promotional and informational purposes on its website but does not endorse, and is not affiliated with, Classic Battletech Italia in any official capacity whatsoever."

@@ -66,5 +66,5 @@ SETSCANRANG <NUM> to set their ranges, which should be about 20.
 Please feel free to @destroy the mech after you're done since it's saved to
 a file as a template.
 
-Any questions/corrections/etc should goto Slayer (djansma@voyager.net).
+Any questions/corrections/etc should goto Slayer (e-mail-removed).
 

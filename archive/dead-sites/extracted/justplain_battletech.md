@@ -64,9 +64,9 @@ To order, you may print out our Order Form .
 Send orders to: |
 | snail mail - Pacific Rim Publishing, 2533 N Carson St Box P-317, Carson City, NV 89706
 fax 347-521-3110
-E-mail - orders@justplain.com |
+E-mail - e-mail-removed |
 [About PRP] [Current PRP News]
-This site is maintained by Webmaster@justplain.com.
+This site is maintained by e-mail-removed.
 
 ## BattleTechnology
 

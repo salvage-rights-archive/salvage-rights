@@ -5,7 +5,7 @@ TITLE: BattleTech - Mech List v2.4.1.pdf
 
 BattleTech 'Mech Listing, Version 2.4.1
 
-Please EMail any suggestions or corrections to dlow@physics.adelaide.edu.au
+Please EMail any suggestions or corrections to e-mail-removed
 
          Up to date copies may be found buried in Dave's Web homepage, at:
               http://www.physics.adelaide.edu.au/~dlow/Btech/mechlist.html
@@ -14,10 +14,10 @@ Please EMail any suggestions or corrections to dlow@physics.adelaide.edu.au
 
 ---------------------------------------------------------------------------
 
-     * Original concept V1.0 by Carl Hommel (notelrac@world.std.com),
+     * Original concept V1.0 by Carl Hommel (e-mail-removed),
          February 1992 (extracted from MECHEDIT)
 
-     * Major revision V2.0 by David J. Low (dlow@physics.adelaide.edu.au),
+     * Major revision V2.0 by David J. Low (e-mail-removed),
          October 1993 (entries corrected, plus 3055/MechForce/Solaris/...
          'Mechs)
 
@@ -88,7 +88,7 @@ with ammunition loads. The most recent major addition is the C-Bill cost
 column.
 
 HTMLisation was originally suggested by Roqueforte O'Leary
-(rocky@st.nepean.uws.edu.au). I've taken the suggestion to heart, and all
+(e-mail-removed). I've taken the suggestion to heart, and all
 future updates will be in this format.
 
 Ideas for further improvement (once I get my thesis finished!) include

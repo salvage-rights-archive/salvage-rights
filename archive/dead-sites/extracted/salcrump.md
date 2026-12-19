@@ -7,22 +7,22 @@
 - Wayback capture: 20010708130922
 
 Guestbook
-Name - Blue-Thunder    Email - blue-thunder@freakmail.de
+Name - Blue-Thunder    Email - e-mail-removed
 Date --     From - Germany
 |
 Hi very great paint jobs, hope to make also so good paints
 |
-Name - Troy Light    Email - TrekkerTDL@aol.com
+Name - Troy Light    Email - e-mail-removed
 Date --     From - Nokesville, Virginia
 |
 Nice paint jobs on your mechs.
 |
-Name - Janne saranpää AKA TheWyper    Email - wyper@iobox.com
+Name - Janne saranpää AKA TheWyper    Email - e-mail-removed
 Date --     From - Finland
 |
 Yeah yeah.... =)
 |
-Name - Ma    Email - roza.cornelis@pandora.be
+Name - Ma    Email - e-mail-removed
 Date --     From - belgium
 |
 Hey
@@ -30,12 +30,12 @@ Just your mom to congratulate you
 It is a nice webside !
 Love you !
 |
-Name - Christian     Email - katanacat@gmx.de
+Name - Christian     Email - e-mail-removed
 Date --     From - Germany
 |
 Great Webside.I hope we can chat again in the next time
 |
-Name - Wendy Persy    Email - wendy.persy@paxar.be
+Name - Wendy Persy    Email - e-mail-removed
 Date --     From - Belgium
 |
 Hoi bolleken,
@@ -45,7 +45,7 @@ Doe zo voort!
 Groetjes,
 Wendy
 |
-Name - Wolfbite    Email - shar28@planet.eon.net
+Name - Wolfbite    Email - e-mail-removed
 Date --     From - Edmonton, Alberta, Canada
 |
 Awesome. I like the way you paint, I liked the way you added detail. I am very very pleased with the added effects of lasers and missle smoke, etc. I think it looks cool!!
@@ -53,7 +53,7 @@ I wish I had a camera to take pics of my mechs, I see that we use a lot of the s
 Keep up the most excellent work!!
 Stacey "Wolfbite"
 |
-Name - Chris    Email - webmaster@batis.com
+Name - Chris    Email - e-mail-removed
 Date --     From - Germany
 |
 Hello SalCrump,
@@ -62,26 +62,26 @@ Your site is very interesting, the Mechpics are nice (Marauder IIC rulez), pleas
 Many regards from Germany,
 Chris
 |
-Name - T-Bolt    Email - tbolt_irc@yahoo.com
+Name - T-Bolt    Email - e-mail-removed
 Date --     From - California, USA
 |
 Hi Jan, keep them mini pic's coming. They are AWESOME!
 And thanks for the 7th Ghost Mechs. My prize minis.
 -Lee
 |
-Name - Clutch    Email - clutch@bellsouth.net
+Name - Clutch    Email - e-mail-removed
 Date --     From - Savannah, Georgia, USA
 |
 Very, Very good paint schemes my friend. The dropships are true works of art.
 This from one of the Lowcountry Mechwarriors!!
 Clutch
 |
-Name - raphael mecene    Email - bill@sport24.be
+Name - raphael mecene    Email - e-mail-removed
 Date --     From - belguim
 |
 coool
 |
-Name - Buynder    Email - Buynder@angelfire.com
+Name - Buynder    Email - e-mail-removed
 Date --     From - Eur
 |
 hey its me .... just a test for this guest book
@@ -264,7 +264,7 @@ Submit your website to 40
 legal information
 PANKPAGES
 BattleTech and all other material listed on these pages are registered trademarks of FASA Corporation. Copyright ©1998 FASA Corporation. All rights reserved. Used without permission. Any use of these copyrighted materials and/or trademarks at this site should not be viewed as a challenge to those copyrights or trademarks, and no fees are to be charged for the reproduction of the material here. These are fan pages, and are not official, approved, supported, or in any way connected to the FASA Corporation except by theme and content. And thanks to all authors who helped unknowingly to contribute to this disclaimer.
-Thanks for coming, be sure to email me at SalCrump@hotmail.com
+Thanks for coming, be sure to email me at e-mail-removed
 
 ## links1
 
@@ -349,7 +349,7 @@ figures a online gamestore in Europe !!!!
 
 page under construction
 page under construction
-Thanks for coming, be sure to email me at SalCrump@hotmail.com
+Thanks for coming, be sure to email me at e-mail-removed
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 
 ## Comstar
@@ -570,7 +570,7 @@ Its hard for me in Belgium to get Battletech material.
 I tried a few times true the lokal game shop but they didn't realy work with me....
 so the fasted way is send me the stuf you want painted I'll send it back when its finished.
 PAGE-2
-SalCrump@Hotmail.com
+e-mail-removed
 Bushwacker
 Bushwacker and Ellemental
 Crockett or Katana

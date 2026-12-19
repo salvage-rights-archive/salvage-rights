@@ -64,7 +64,7 @@ ZIP archive with 12 entries:
 --- Preview: ImperialLogo.dat ---
 0 Tile  2 x  2 Round with SW Imperial pattern
 0 Unofficial Part
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 ROTATION CENTER 0 0 0 1 "Custom" 
 0 ROTATION CONFIG 0 1
 3 16 -20 0 0 -16 0 0 -15.862 0 -2.088

@@ -12,7 +12,7 @@ banners, like the one above, on your website.
 The Lego Mechwarrior Flash version 2 is online.
 A new version of the HTML Lego Mechwarrior page will soon be online.
 Many links have been removed or updated on the Links page. Send any lego
-or battletech related links you'd like added to c0029923@airmail.net
+or battletech related links you'd like added to e-mail-removed
 |
 Debriefing:
 Do you love the Battletech/Mechwarrior Universe from

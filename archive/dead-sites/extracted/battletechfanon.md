@@ -10756,7 +10756,7 @@ See you at the drop site.
 - the Built for War Team
 
 Website: builtforwar.blogspot.com
-Email: builtforwartro@gmail.com
+Email: e-mail-removed
 
                                                                                                      Yes, we have included two teasers within the teaser. The cover art and this piece
                                                                                                      are for two units that aren't being released yet.
@@ -129861,7 +129861,7 @@ Credits Disclaimer Notes                                         CREDITS
 
                           ringringlingling            Red Pins
                           For my Homies!              If you have a project, I hope
-                          ringringlingling@gmail.com  you'd consider letting me
+                          e-mail-removed  you'd consider letting me
                                                       help, too! You can find me
                                                       on the OF at;
 

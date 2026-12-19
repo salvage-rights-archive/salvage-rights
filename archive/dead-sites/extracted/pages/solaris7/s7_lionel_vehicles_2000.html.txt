@@ -1,0 +1,95 @@
+SOURCE: http://www.solaris7.com:80/vehicles/vehiclelist.asp?CompanyID=178
+WAYBACK CAPTURE: 20001118231100
+FILE: pages/solaris7/s7_lionel_vehicles_2000.html
+TITLE: Lionel Industries vehicles
+
+|
+|
+|
+|
+|
+Custom Inner Sphere |
+Search in upper left corner! |
+Vehicle Name |
+Tons |
+Armory |
+Rating |
+|
+Civil Transport CIV-24 |
+5T |
+Y |
+5 |
+Hovercar CIV-26 |
+10T |
+Y |
+4 |
+Fireclaw Flame Tank FFT-1 |
+15T |
+Y |
+4 |
+Freight Truck CIV-25 |
+15T |
+Y |
+5 |
+Combat Bulldozer CB-1 |
+25T |
+Y |
+3 |
+Cargo Skiff CIV-28 |
+30T |
+Y |
+5 |
+Predator PDT-1 |
+35T |
+Y |
+5 |
+Razorback RZB-1 |
+35T |
+Y |
+3 |
+Rhino RHO-1 |
+35T |
+Y |
+3 |
+Whirlwind WRH-1 |
+35T |
+Y |
+4 |
+Light Armor Vehicle LAV-B1 |
+40T |
+Y |
+5 |
+Aegis AE-4 |
+50T |
+Y |
+5 |
+Aegis AE-4A |
+50T |
+Y |
+5 |
+Aegis AE-5 |
+50T |
+Y |
+5 |
+Demolisher DMR-1 |
+50T |
+Y |
+4 |
+Lionel Pro LPr-1 |
+50T |
+Y |
+5 |
+Hierophant Mortar Carrier HMC-1 |
+70T |
+Y |
+5 |
+Hydra AA Platform HAAP-1 |
+75T |
+Y |
+4 |
+Manticore Missile Carrier MMC-1 |
+75T |
+Y |
+5 |
+|
+|

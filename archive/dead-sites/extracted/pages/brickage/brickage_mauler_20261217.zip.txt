@@ -60,7 +60,7 @@ ZIP archive with 11 entries:
 --- Preview: Mauler.dat ---
 0 Mauler Battlemech
 0 from a FASA-Design
-0 Author: Peer Risch (peer87@gmx.de) with MLCad
+0 Author: Peer Risch (e-mail-removed) with MLCad
 0 WRITE Edited by Primus BuS
 1 0 0 0 0 1 0 0 0 1 0 0 0 1 MaulerTorso.dat
 0 STEP

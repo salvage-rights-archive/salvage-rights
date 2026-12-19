@@ -86,7 +86,7 @@ ZIP archive with 15 entries:
 --- Preview: 6085MadCat.dat ---
 0 Cockpit  8 x  5 x  3
 0 Name: 6085MadCat.dat
-0 Author: Bram Lambrecht <blambrec@student.chuh.org>
+0 Author: Bram Lambrecht <e-mail-removed>
 0 Official LCAD Part - 2000-02 Update
 0 KEYWORDS aquazone, aquanauts, aquaraiders, octagonal, base
 0 exterior lines (right)

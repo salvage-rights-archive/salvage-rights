@@ -43,7 +43,7 @@ FILE: pages/tgsofgc/tg_3025customlights.html
 
 Custom 3025 Light Mechs
 By: The Great Slayer of Gelatinous Cubes
-Email: alexwarner@hotmail.com
+Email: e-mail-removed
 This zipped file is a collection of my custom variants built to be used with 3025 technology. If you have downloaded other files of subsets, such as anti-infantry mechs this may over write some of those files, as they are included in this set as well. I will try to keep this page current with bullets to let you know what mechs were included in other files.
 A list of included mechs is to the right. Note that information pages on all of these mechs may not be available. If the mech is a link the link leads to a sub page with some flavor information on the mech or mech variant.
 All of these designs are made with standard level one technology. Some of the variants are for mech designs either from the star league (in which case the represent stripped, refit, or the final versions created before the factory was destroyed), of mechs mentioned later but of earlier design (such as variants on the star league/ancient clan wolf's dragoon mechs in 3050), or of mechs that entered production between 3025 and 3050 (in which case these are earlier versions lacking the advanced technology that eventually leads to their popularity).
@@ -109,7 +109,7 @@ WAYBACK CAPTURE: 20090830064831
 FILE: pages/tgsofgc/tg_30mivgames.html
 
 30 Most Important Video Games
-By: The Great Slayer of Gelatinous Cubes Email: alexwarner@hotmail.com
+By: The Great Slayer of Gelatinous Cubes Email: e-mail-removed
 Intro:
 I made this list in response to yet another poorly done list of blankety, blankest games ever. (namely ign's Greatest 100 Games Ever) This list is my interpretation of the most important games to the video game industry, released in either the arcade, a home system, or on computer. This list is by no means definitive, yet many people seem to agree with my take on the industry.
 The list is aranged in a decent from #30 at the top of the page to the covetted #1 spot at the absolute bottom. Each game I have tried to include useful links, a description of why the game was so important, as well as basic information such as release date, maker, and system. Please feel free to email me with any questions or comments about the list but please try to keep reason behind your arguements, namely don't send me flames (unless they are funny, or in particularly dense leet speak).
@@ -205,7 +205,7 @@ WAYBACK CAPTURE: 20090830064831
 FILE: pages/tgsofgc/tg_30mivgamesp2.html
 
 30 Most Important Video Games (Part II)
-By: The Great Slayer of Gelatinous Cubes Email: alexwarner@hotmail.com
+By: The Great Slayer of Gelatinous Cubes Email: e-mail-removed
 On to the Next Ten!
 5/12/03 - Till Noted this list is under construction, So far I have rewrote it 2-3 times before even getting to this point.
 #20: Contra
@@ -403,7 +403,7 @@ FILE: pages/tgsofgc/tg_aimechs.html
 
 Anti-Infantry Mechs
 By: The Great Slayer of Gelatinous Cubes
-Email: alexwarner@hotmail.com
+Email: e-mail-removed
 A common practice across the inner sphere especially as the succession wars drew on, seemingly with out end was to refit older light mechs, and scout mechs, to serve as infantry killing mechs.
 These anti-infantry variants are still common through out the inner sphere despite the fact that none of the Great Houses ever issued specific upgrade or refit kits to convert the older mechs. These strange mechs are most common on worlds with little percieved risk where they act as a planetary garrision, occassionally called on to battle bandits and pirate raiders.
 A number of designs remain uncommon among anti-infantry mechs, these are predominantly the most valuable light mechs that have proven themselves capable even in the harsh testing grounds of a frontal assault. To this end Jenners, Panthers, and Mongoose mechs remain virtually unheard of as anti-infantry mechs. Also it is uncommon to find the refit urbanmechs and firestarters, because both proved not only apt at their intended roles, but also decently equipped for anti-infantry service even in their base configurations.
@@ -1875,7 +1875,7 @@ WAYBACK CAPTURE: 20090829113515
 FILE: pages/tgsofgc/tg_battleofolympus.html
 
 The Battle of Olympus
-By: The Great Slayer of Gelatinous Cubes Email: alexwarner@hotmail.com
+By: The Great Slayer of Gelatinous Cubes Email: e-mail-removed
 Released: 1989
 Produced By: Imagineer
 Liscensed: Yes
@@ -1948,7 +1948,7 @@ Battletech CCG
 New Protomechs (Unofficial)
 Fan Fiction
 (This is fan fiction I have written, it is in no way official lore. This section takes alot of different forms including but not limited to, technical readout style info, lore, or stories.)
-By: The Great Slayer of Gelatinous Cubes ( alexwarner@hotmail.com )
+By: The Great Slayer of Gelatinous Cubes ( e-mail-removed )
 Yahoo Group: Battletech Mechwarriors
 Yahoo Group: Battletech Oldschool
 Yahoo Group: Unified Clan Wolf
@@ -2335,7 +2335,7 @@ FILE: pages/tgsofgc/tg_btfanfic.html
 Battletech - Fan Fiction
 Updates:
 7/31/03 - Created this page and posted the first fan fiction. It concerns the first mission of a secret Blood Spirit operation in establishing self sustaining colonies.
-By: The Great Slayer of Gelatinous Cubes ( alexwarner@hotmail.com )
+By: The Great Slayer of Gelatinous Cubes ( e-mail-removed )
 The Alpha Corps:
 Introduction / Mission 1 (.txt)
 Drawing Board Files (.zip)
@@ -6460,7 +6460,7 @@ FILE: pages/tgsofgc/tg_commandoai.html
 
 COM-2Z Commando (Anti-Infantry Variant)
 By: The Great Slayer of Gelatinous Cubes
-email: alexwarner@hotmail.com
+email: e-mail-removed
 The commando has long been the light mech work horse of the Lyran commonwealth, so it shouldn't be surprising that variants exist reffitted to serve in a support role as anti infantry mechs. The commando is relatively rare to find in this alternate variant, which was last used during the third succession war.
 Quite heavily armed in comparision to other specialty infantry killing mechs the majority of the refitted 2Zs surviving have become private property and are often quite treasured by their owners. The 2Z trades out the large srm six pack for a number of smaller weapons. To maintain its medium range punch such that it is still useful as a frontline light mech it adds a second medium laser in its central cavity. It also mounts a single additional heatsink to help with the increase of heat from the second laser. Finally in the left arm it mounts 3 small calibur auto-cannon infantry rifles. These highly modified machine guns give it a strong short range punch and more than ample ability to hunt down and decimate infantry.
 It is important to note that in the refit engineers managed to make this refit virtually indistinguishable from a number of other variants of earlier refits that replaced the left arm's medium laser with an SRM-4 quad pack. This most certainly gives a logistic advantage to 2Z pilots as opponents may unknowingly close the range gap to be hit by an unexpected barage of laser and machine gun fire.
@@ -9240,7 +9240,7 @@ FILE: pages/tgsofgc/tg_firestarterai.html
 
 FS9-H2 Firestarter (Anti-Infantry Variant)
 By: The Great Slayer of Gelatinous Cubes
-email: alexwarner@hotmail.com
+email: e-mail-removed
 Though one of the rarest anti-infqantry mechs, due both to how well it can serve the role with out modification and to its importance as an incendiary mech, this has proven to be one of the most effective.
 The FS9-H2 is capable of killing more infantry at one time than any other known variant. It accomplishes this feat by adding more its trademark plasma flamers. These flamers are added at the expense of the mech's two medium lasers. Unfortunately upping the firestarter's flamer count only helps to compound its heat problems. Many commanders requested this variant solely because they believed the flamers provided sufficient redundant systems to allow this light mech to continue a fight long after most would need to withdraw. Of course this has also contributed to the limited numbers of this variant, as any light mech forced into prolonged battles are increasingly likely to suffer irrepairable damage.
 There are recent reports of a Kurita arms refit company offering H2 refit kits on the open market again. It is unclear whether these kits are new or simply leftovers recently uncovered. Also its questionable if such a venture will truely be profittable as the history of the FS9-H2 seems increasingly tarnished each year (despite the decreased need for incendiary mechs).
@@ -9352,7 +9352,7 @@ WAYBACK CAPTURE: 20090829214107
 FILE: pages/tgsofgc/tg_guerillawar.html
 
 Guerilla War
-By: The Great Slayer of Gelatinous Cubes Email: alexwarner@hotmail.com
+By: The Great Slayer of Gelatinous Cubes Email: e-mail-removed
 Released: 1988
 Produced By: SNK
 Liscensed: Yes
@@ -9393,7 +9393,7 @@ FILE: pages/tgsofgc/tg_hermes2ai.html
 
 HER-2X Hermes II (Anti-Infantry Variant)
 By: The Great Slayer of Gelatinous Cubes
-email: alexwarner@hotmail.com
+email: e-mail-removed
 One of the more odd mechs refitted to serve in anti-infantry support style roles. the hermes II is considerably heavier than most such mechs weighing in at a hefty 40 tons. Still the mech's natural manueverability makes it ideal to serve as an urban infantry hunter.
 The hermes II underwent extensive field testing to settle on an ideal refit to make the most of the mechs speed and durability. The original plan called for 2 large lasers, supported by machine guns, this however proven to produce unacceptably high amounts of heat.
 Eventually engineers settled on an innovative method of replacing the long range ac 5, mech snipe ballistic cannon with a Phase-Right PPC. This freed up a considerable amount of weight, approximately 2 tons, which were immediatly re-invested to ensure propper cooling.
@@ -9418,7 +9418,7 @@ FILE: pages/tgsofgc/tg_hermesai.html
 
 HER-1F Hermes (Anti-Infantry Variant)
 By: The Great Slayer of Gelatinous Cubes
-email: alexwarner@hotmail.com
+email: e-mail-removed
 A strategically strong mech the 1F was made to serve in many of the roles which commanders had attempted to use the earlier Hermes mechs.
 The 1F is a simple modification, especially considering the base mech is from the Star League. The modification only takes about a week due to the ingenuity of Star League designers and simply replaces the HER-1A's medium laser with a flamer.
 The hot shot flamer makes the new mech ideal both as a light infantry fighter and as an incendiary mech, more than capable of torching enemy supply stations and bases. The 1F is approxiamately as common as the HER-1A (the stripped Star League mech), and existing 1As can easily be converted to 1Fs by nearly any mech technician.
@@ -9503,7 +9503,7 @@ FILE: pages/tgsofgc/tg_hussarai.html
 
 HSR-300-X Hussar (Anti-Infantry Variant)
 By: The Great Slayer of Gelatinous Cubes
-email: alexwarner@hotmail.com
+email: e-mail-removed
 Originally commissioned as an infantry escort mech the Hussar totally exceeded expectations providing Star League commanders with a whole new style of mech, the raider.
 The Hussar generally has become far to rare for many owners, including the major houses, to be willing to strip or remodel. However, a number of Hussars were remodelled early in the succession wars and still rarely turn up in long forgotten arms caches.
 This variant trades the heavy large laser common on the stripped Hussars (see HSR-300-D, this is the level one variant of the star league mech) for a pair of flamers and 4 heavy Max-Fire machine guns. These guns are highly durable and have a proven track record in tank combat.
@@ -9530,7 +9530,7 @@ FILE: pages/tgsofgc/tg_index.html
 
 Super-nerd Central
 By: The Great Consumer of Gelatinous Cubes
-comments, praise, rants, questions: alexwarner@hotmail.com
+comments, praise, rants, questions: e-mail-removed
 Updates:
 Well this is my personal homepage website, with sections conserning a number of my intressts and or hobbies that I actually have stuff worth posting about most of these are incrediably geeky, but hopefully someone with really thick classes and slow metabolism will find some of it useful at some point I'm going to "modify" the picture below to better suit my sexual appetites, observe while the GREAT CONSUMER OF GELATINUS CUBES MAKES ONE OF NATURES UGLIES MORE BEATUFILE, THUS PLAYING GOD BWAHAHAHAHHAHAHAHAHHA!!!!!!!!!!!!!!
 Currently I am trying to keep the site picture poor and content rich, I am sorry if this bothers you but perhaps you can still find some useful morsels of food here...
@@ -9625,7 +9625,7 @@ FILE: pages/tgsofgc/tg_javelinai.html
 
 JVN-6N Javelin (Anti-Infantry Variant)
 By: The Great Slayer of Gelatinous Cubes
-email: alexwarner@hotmail.com
+email: e-mail-removed
 The 6N is a mildly popular refit of the more common 10N. This version downgrades both SRM racks from SRM-6s to SRM-4s. This has allowed the 6N to pack more ammunition in its limited stores, now having nearly 25 shots per missle launcher. Also the downgrade from the powerful six racks freed up enough weight to allow engineers to mount a somewhat haphazard right arm gun.
 This gun draws heavily from that carried by the Stinger. This hand held weapon contains 3 machine guns arranged in a triangular barrel. The gun has magnetic clips that attatch it to the ammo which is fed through the shoulder. This was done to allow Javelins that need a free hand to drop the expensive weapon. Unfortunately this magnetic lock system has continually cause problems such as ammo fee troubles.
 The mechs most obvious flaw however is its newly shoulder fed machine gun ammunition. While non-explosive, a single shot can often jam ammunition in the shoulder. Unfortunately due to the Javelin's unique actuator architecture these ammunition jams occassionally cause the entire arm to become inoperable, needing a full tech crew to clear the jam.
@@ -9716,7 +9716,7 @@ FILE: pages/tgsofgc/tg_locustai.html
 
 LCT-1A Locust (Anti-Infantry Variant)
 By: The Great Slayer of Gelatinous Cubes
-email: alexwarner@hotmail.com
+email: e-mail-removed
 The Locust A variant has seen extensive action in the first three succession wars. Of the major territories, the outer rims of the Free Worlds League and the Draconis Combine used this variant extensively. In the Federated Suns and Lyran Commonwealth their own mechs were more popular when refitted, the valkyrie and commando.
 This variant has an excellent combat record and fetches fair prices on Solaris VII where it has earned a reputation as a strong dueling mech. The combination of the 4 machine gunes mounted 2 per arm gives the Locust pilot more flexiability, able to bring a greater percentage of the mechs weapons to bear on a target even while running at full speed. Also the Locust seems to suffer little from its decrease in ranged power, due to the fact that its enormous speed allows it to quickly engage and close with enemies as well as get out of hot zones.
 Like the original V version of the Locust, this variant suffers from amor problems that have lead to rumors of guerillas able to disable these mechs with well placed small arms fire. Though this seems highly unlikely it still puts pause to the decission of any mechwarrior considering a assignment to one of these mechs.
@@ -12680,7 +12680,7 @@ FILE: pages/tgsofgc/tg_spiderai.html
 
 SDR-5K-2A Spider (Anti-Infantry Variant)
 By: The Great Slayer of Gelatinous Cubes
-email: alexwarner@hotmail.com
+email: e-mail-removed
 This variant of the SDR-5K used by house Kurita is rarely deployed, due mainly to how aptly the 5K fills the roll. Some battlefield anaylists however believe that 5K-2A is simply in trial stages for the next widespread spider upgrade.
 The SDR-5K-2A has only been seen in house Kurita and even there it has yet to be seen in signifigant numbers. However there have been a number of occassions where the 5K-2A was seen with large numbers of the olders, standard 5K. The main difference in the two designs is the 5K's lone anti-mech calibur weapon, its Star-Fire medium laser mounted in its center torso. In the 5K-2A this weapon was removed to allow the installation of two additional machine guns (one in each arm). Battlefield engineers have deemed the mech's limited ammunition supplies (1/2 ton) as sufficient to support these additional guns.
 There is also a rumor circulating that the newest 5K-2As actually have a true cockpit ejection system. It has yet to be confirmed by battle data, but this rumor likely started due to the mech's obvious lack of the bulky center torso weapondry. This theory does fail however to account for the added bulk of the ammunition bins which had to be well sheilded to prevent ammunition blockage. Only the future will tell the success of this strange ballistic Spider.
@@ -16303,7 +16303,7 @@ FILE: pages/tgsofgc/tg_urbanmechai.html
 
 UM-R35-10Z Urbanmech (Anti-Infantry Variant)
 By: The Great Slayer of Gelatinous Cubes
-email: alexwarner@hotmail.com
+email: e-mail-removed
 Capellian forces have long been in a precarious position, while controlling only a small state it is incrediablly rich in working manufacturing plants. The result of this is that there is only a limited number of designs available locally. To this end house Liao has constantly been attempting to refit and create variants of these easily obtainable desings, allowing them the variety of the other major houses.
 One of these such redesigns is the UM-R35-10Z built on the venerable Urbanmech chasis. The design has yet to see full scale production, and consequentially there are believed to be fewer than 20 currently in service. The design remains a slow urban fighter but removes the single large ballistic cannon. In its place engineers developed an extremely innovative rotational arm cannon. this cannon basically allows many smaller weapons mounted there to act like a mech sized gattling gun.
 This version uses 10 smaller machine guns in this gattling arm, giving it nearly the attack power of the AC-20 version of the mech with much greater ammo capactity. Unfortunately this comes at a huge cost in range with the small machine guns requiring targets to be nearly adjacent.
@@ -16328,7 +16328,7 @@ FILE: pages/tgsofgc/tg_valkyrieai.html
 
 VLK-QA-2 Valkyrie (Anti-Infantry Variant)
 By: The Great Slayer of Gelatinous Cubes
-email: alexwarner@hotmail.com
+email: e-mail-removed
 The Valkyrie is becoming increasingly common on modern battlefields as a number of undamaged factories have continued to step up production to fill the roles of many older mechs that are no longer in active production.
 One of the rare variants manufactured in limited numbers in the Federated Suns is the QA-2. The mech is a redesign of the common QA base configuration that was meant to preserve the mechs capabilities to act in the role of fire support while also allowing it to actively combat any infantry that may be actively resisting with in an urban environment.
 To accomplish its mission engineers radically restructured the mech's launch systems dividing the ten long range missles between two smaller systems. This allowed them to cut back on the weight of the fire control systems. With the extra weight engineers redesigned the Valkyrie's classic blunt arm laser with a pair of machine guns. unfortunatelly the complicated ammunition feed running through the mechs should is routinely jamming and many feel has caused far too many ammo explosions for the design to be considered feasable.
@@ -16377,7 +16377,7 @@ FILE: pages/tgsofgc/tg_waspai.html
 
 WSP-1Z Wasp (Anti-Infantry Variant)
 By: The Great Slayer of Gelatinous Cubes
-email: alexwarner@hotmail.com
+email: e-mail-removed
 This variant of the extremely common wasp removes the two pack SRM launcher in favor of two lighter machine guns. The damage potential remains nearly the same though pilots of this wasp variant need to realie they must now close to extremely short ranges much faster than before.
 Battlefield analysis has done much to aid in this mechs widespread use. Analysis shows it to be nearly as effective versus mechs and other large vehicles, while becoming far more effective versus infantry. The ammunition stores remains very similar for both thr base and this variant with each able to fire all their ballistic weapons 50 times before needing a reload.
 To maintain the mechs shape and make it an easy adjustment for pilots of older wasps the non explosive machine gun ammunition is stored in a compartment directly under the cockpit. This too has met with widespread approval as it helps to ensure the wasp has ammo until the battle is over, limiting the number of jams due to enemy attack.

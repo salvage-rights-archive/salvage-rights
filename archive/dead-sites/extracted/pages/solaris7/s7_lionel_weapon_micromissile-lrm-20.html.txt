@@ -1,0 +1,47 @@
+SOURCE: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=571
+WAYBACK CAPTURE: 20001026140817
+FILE: pages/solaris7/s7_lionel_weapon_micromissile-lrm-20.html
+TITLE: MicroMissile LRM-20
+
+|
+Custom Weaponry |
+MicroMissile LRM-20 |
+BattleMech |
+|
+New advances in miniturization have yielded the micromissile long-range missile launchers. Miniturized LRMs are 25% smaller than the standard launchers and carry 50% more missiles in the ammo bins. Granted, this is uncovered ground, so there are still some bugs. One of the problems is that the ammo feed can jam at the most inopportune moment. Heat is another problem. It seeps from the launcher moreso than standard launchers due to a lack of efficient heat coolant flow.
+Game Use: MicroMissile LRMs function like standard LRMs except for the possibility of an ammo jam. On a to-hit roll of 2 or less, the reload jams in the launcher and explodes, destroying the launcher. Treat the explosion as an ammo explosion for that load of ammo in the launcher.
+|
+|
+Notes:  Inner Sphere only.
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+6 |
+7 |
+14 |
+21 |
+|
+Weight: |
+7.5 |
+Heat: |
+9 |
+Damage: |
+1/m |
+Criticals: |
+4 |
+Ammo: |
+9 |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |

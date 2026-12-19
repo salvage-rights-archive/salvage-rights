@@ -95,8 +95,8 @@ Reproduzir vídeo
 Qual o BattleMech Ideal para o Seu Estilo de Jogo?
 Venha fazer o Quiz !
 Venha com seus amigos jogar e se divertir!
-campbthist@gmail.com
-campbthist@gmail.com
+e-mail-removed
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -577,7 +577,7 @@ Um piloto com essa habilidade não sofre o -1 inicial para acertar devido às co
 Zweihander
 Custo: 25 XP
 O Mech tem que ter 2 atuadores de mãos. Você pode causar mais dano com ataques físicos com duas mãos, correndo o risco de causar dano a si mesmo. Pode segurar uma arma branca com 2 mãos e causar mais dano. Chance de danificar o braço principal da arma.
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -653,7 +653,7 @@ Não se preocupe! A Campanha BattleTech Histórias foi feita para todos os níve
 O programa tem suas particularidades, mas é fácil aprender jogando com os outros participantes. Durante as partidas, você poderá contar com a ajuda dos Mestres do Jogo (GMs) e também dos próprios colegas de equipe, que estarão prontos para orientar e tirar dúvidas.
 Para começar, basta acessar o site oficial megamek.org e baixar gratuitamente o programa. Com apenas algumas partidas, você já estará familiarizado com os comandos e perceberá como o MegaMek torna a experiência de BattleTech mais dinâmica e estratégica.
 Aprender faz parte da diversão — e a comunidade está aqui para ajudar. Então, monte seu Mech, entre no cockpit e prepare-se para a batalha!
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -705,7 +705,7 @@ Sakhara I (História)
 11/11/2784 - New Samarkand
 02/01/2785 - Gutara V
 03/01/2785 - Gutara V (parte 2)
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -892,7 +892,7 @@ Capítulo 24 - A Primeira Contra-Ofensiva AFFS: Repelindo o Dragão (História)
 2809
 Capítulo 25 - A Ofensiva de Chesterton (História)
 03/03/2809 - Ulan Batar - 01ª Missão
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -973,7 +973,7 @@ Jihad
 3068 - 3080
 Idade das Trevas
 3081 - 3080
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -1034,7 +1034,7 @@ Guerras de Sucessão
 A Hegemonia Terrestre, governada pela Casa Cameron, estava no centro da Esfera Interior, governando uma esfera áspera centrada em torno da Terra. No sentido horário, havia a Conbinado Draconis da Casa Kurita, os Sóis Federados da Casa Davion, a Confederação de Capela da Casa Liao, a Liga dos Mundos Livres da Casa Marik e a Comunidade de Lyran da Casa Steiner. Essas nações podem ter permanecido razoavelmente estáveis, mas estavam incessantemente na garganta umas das outras, buscando todas as vantagens que pudessem encontrar nos campos de batalha. As cinco grandes casas, excluindo a hegemonia terráquea, quase imediatamente embarcaram na maior guerra da história humana. Arrebatando os planetas sem governantes anteriormente da Hegemonia Terrestre, e lutando entre si pela supremacia, a Esfera Interior se transformou na Primeira Guerra de Sucessão. Os incêndios desta guerra causaram estragos na civilização humana e reduziram drasticamente o nível de tecnologia da Esfera Interior com ações como bombardeios orbitais, ataques nucleares, a destruição de JumpShips e fábricas e a morte de cientistas.
 Primeira Guerra de Sucessão
 Sendo a mais brutal das Guerras de Sucessão, a Primeira Guerra foi a que mais fez a humanidade retroceder tecnologicamente. Eventualmente, a Primeira Guerra de Sucessão terminou em um impasse esgotado após 35 anos de guerra, apenas para retomar na Segunda Guerra de Sucessão menos de uma década depois. O evento mais notável desta guerra foi o Massacre de Kentares, no qual as forças do Combinado mataram quase todos os habitantes do planeta Kentares IV dos Sóis Federados. Esta ação genocida desmoralizou os guerreiros com mentalidade do bushido do Combinado e galvanizou o esforço de guerra dos Sóis Federados que lhes permitiu empurrar a invasora Combine de volta à fronteira.
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -1070,7 +1070,7 @@ Quiz
 Criação de Mapas
 More
 Use tab to navigate through the menu items.
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -1119,7 +1119,7 @@ Entrar
 EXODUS: ATO I - Comando Primata
 Público · 4 membros
 Entrar
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -1155,7 +1155,7 @@ Quiz
 Criação de Mapas
 More
 Use tab to navigate through the menu items.
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -1210,7 +1210,7 @@ Evansville - 22ª Missão
 Primeira Guerra da Sucessão
 CBH
 20 de set. 16 min de leitura
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -1372,7 +1372,7 @@ Se for necessário, os jogadores devolvem as unidades que pegaram emprestadas do
 Anote no Registro de Campanha se a unidade SLDF (Capitã Wen) foi destruída ou não nesta Missão.
 Criado por:
 Fernando C. M.
-Sugestões, críticas e elogios enviar e-mail para: campbthist@gmail.com
+Sugestões, críticas e elogios enviar e-mail para: e-mail-removed
 Tags:
 Campanha Battletech Histórias
 MegaMek
@@ -1382,7 +1382,7 @@ Posts recentes
 Ver tudo
 EXODUS: Missão Gutara V - Parte I
 EXODUS: Missão New Samarkand
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -1515,7 +1515,7 @@ Batalha da Companhia S.E.R.A.S.A
 Criado por:
 Rosemberg A. F.
 Sugestões, críticas e elogios enviar e-mail para:
-campbthist@gmail.com
+e-mail-removed
 Tags:
 Campanha Battletech Histórias
 MegaMek
@@ -1526,7 +1526,7 @@ Ver tudo
 Esperando por um Herói (História)
 2ª Missão Styx
 A Morte de Uma Arconte (História)
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -1834,7 +1834,7 @@ Batalha da Companhia SERASA
 Criado por:
 Rosemberg A. F.
 Sugestões, críticas e elogios enviar e-mail para:
-campbthist@gmail.com
+e-mail-removed
 Tags:
 Campanha Battletech Histórias
 MegaMek
@@ -1845,7 +1845,7 @@ Ver tudo
 Fairfax - 8ª Missão
 Bremond - 6ª Missão
 Saginaw - 5ª Missão
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -1928,7 +1928,7 @@ No intervalo entre as missões de Sodus e Kirklin cada MechWarrior podem adquiri
 Traduzido por:
 Rosemberg A. F.
 Sugestões, críticas e elogios enviar e-mail para
-campbthist@gmail.com
+e-mail-removed
 Tags:
 Campanha Battletech Histórias
 MegaMek
@@ -1938,7 +1938,7 @@ Posts recentes
 Ver tudo
 Sodus - 11ª Missão
 Capac - 10ª Missão
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -2235,7 +2235,7 @@ Batalha da Companhia Serasa
 Criado por:
 Rosemberg A. F.
 Sugestões, críticas e elogios enviar e-mail para:
-campbthist@gmail.com
+e-mail-removed
 Tags:
 Campanha Battletech Histórias
 MegaMek
@@ -2245,7 +2245,7 @@ Posts recentes
 Ver tudo
 Cholame - 18ª Missão
 New Valecia - 17ª Missão
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -2390,7 +2390,7 @@ Missão realizada pela Companhia SERASA
 Criado por:
 Rosemberg A. F.
 Sugestões, críticas e elogios enviar e-mail para:
-campbthist@gmail.com
+e-mail-removed
 Tags:
 Campanha Battletech Histórias
 MegaMek
@@ -2401,7 +2401,7 @@ Ver tudo
 A Retomada da Borda (História)
 Unidos em Fúria (História)
 4ª Missão Kentares
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -2672,7 +2672,7 @@ Batalha da Companhia SERASA
 Criado por:
 Rosemberg A. F.
 Sugestões, críticas e elogios enviar e-mail para
-campbthist@gmail.com
+e-mail-removed
 Tags:
 Campanha Battletech Histórias
 MegaMek
@@ -2683,7 +2683,7 @@ Ver tudo
 Tarkio - 5ª Missão
 Arcádia - 4ª Missão
 Strawn - 3ª Missão
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -2952,7 +2952,7 @@ Batalha da Companhia SERASA
 Criado por:
 Rosemberg A. F.
 Sugestões, críticas e elogios enviar e-mail para:
-campbthist@gmail.com
+e-mail-removed
 Tags:
 Campanha Battletech Histórias
 MegaMek
@@ -2963,7 +2963,7 @@ Ver tudo
 Coloma - 2ª Missão
 Ascensão do Príncipe Paul (História)
 1ª Missão Marlette - Retomada
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -3235,7 +3235,7 @@ Batalha da Companhia SERASA
 Criado por:
 Rosemberg A. F.
 Sugestões, críticas e elogios enviar e-mail para
-campbthist@gmail.com
+e-mail-removed
 Tags:
 Campanha Battletech Histórias
 MegaMek
@@ -3246,7 +3246,7 @@ Ver tudo
 Anguilla - 9ª Missão
 Wroxeter - 7ª Missão
 Manteno - 6ª Missão
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -3385,7 +3385,7 @@ Batalha da Companhia S.E.R.A.S.A
 Criado por:
 Rosemberg A. F.
 Sugestões, críticas e elogios enviar e-mail para:
-campbthist@gmail.com
+e-mail-removed
 Tags:
 Campanha Battletech Histórias
 MegaMek
@@ -3396,7 +3396,7 @@ Ver tudo
 1ª Missão Asuncion
 Indústrias Kallon (História)
 Anegasaki (História)
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -3538,7 +3538,7 @@ Batalha da Companhia S.E.R.A.S.A
 Criado por:
 Rosemberg A. F.
 Sugestões, críticas e elogios enviar e-mail para:
-campbthist@gmail.com
+e-mail-removed
 Tags:
 Campanha Battletech Histórias
 MegaMek
@@ -3549,7 +3549,7 @@ Ver tudo
 Cholame (História)
 2ª Missão Calloway VI
 Calloway (História)
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -3838,7 +3838,7 @@ Não há outras recompensas para esta Missão.
 Batalha dos Cadetes
 Criado por:
 Fernando C. M.
-Sugestões, críticas e elogios enviar e-mail para: campbthist@gmail.com
+Sugestões, críticas e elogios enviar e-mail para: e-mail-removed
 Tags:
 Campanha Battletech Histórias
 MegaMek
@@ -3847,7 +3847,7 @@ Exodus
 Posts recentes
 Ver tudo
 Sakhara I (História)
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -4099,7 +4099,7 @@ Os agentes sobreviventes resgatam os caídos e retornam ao transporte antes de s
 Entre feridos e caídos, os personagens dos jogadores são tratados e recuperados para a próxima Missão.
 Criado por:
 Fernando C. M.
-Sugestões, críticas e elogios enviar e-mail para: campbthist@gmail.com
+Sugestões, críticas e elogios enviar e-mail para: e-mail-removed
 Tags:
 Campanha Battletech Histórias
 MegaMek
@@ -4109,7 +4109,7 @@ Posts recentes
 Ver tudo
 EXODUS: Missão Kesai IV
 EXODUS: Missão Axton
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -4247,7 +4247,7 @@ Batalha da Companhia S.E.R.A.S.A
 Criado por:
 Rosemberg A. F.
 Sugestões, críticas e elogios enviar e-mail para:
-campbthist@gmail.com
+e-mail-removed
 Tags:
 Campanha Battletech Histórias
 MegaMek
@@ -4258,7 +4258,7 @@ Ver tudo
 Radostov com Hasseldorf (História)
 Esperando por um Herói (História)
 1ª Missão Styx
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -4404,7 +4404,7 @@ Criado por:
 Rosemberg A. F.
 Fernando C. M.
 Sugestões, críticas e elogios enviar e-mail para:
-campbthist@gmail.com
+e-mail-removed
 Tags:
 Campanha Battletech Histórias
 MegaMek
@@ -4415,7 +4415,7 @@ Ver tudo
 3ª Missão Terra
 2ª Missão Terra
 Terra (História)
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -4558,7 +4558,7 @@ Criado por:
 Rosemberg A. F.
 Fernando C. M.
 Sugestões, críticas e elogios enviar e-mail para:
-campbthist@gmail.com
+e-mail-removed
 Tags:
 Campanha Battletech Histórias
 MegaMek
@@ -4569,7 +4569,7 @@ Ver tudo
 7ª Missão Tyrfing
 6ª Missão Tyrfing
 4ª Missão Tyrfing
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -4784,7 +4784,7 @@ Criado por:
 Rosemberg A. F.
 Fernando C. M.
 Sugestões, críticas e elogios enviar e-mail para:
-campbthist@gmail.com
+e-mail-removed
 Tags:
 Campanha Battletech Histórias
 MegaMek
@@ -4795,7 +4795,7 @@ Ver tudo
 A Guerra de Invasões (História)
 2ª Missão Cholame
 Cholame (História)
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.
@@ -5058,7 +5058,7 @@ Os jogadores agora podem aprimorar seus MechWarriors e reparar seus BattleMechs.
 Criado por:
 Rosemberg A. F.
 Sugestões, críticas e elogios enviar e-mail para:
-campbthist@gmail.com
+e-mail-removed
 Tags:
 Campanha Battletech Histórias
 MegaMek
@@ -5069,7 +5069,7 @@ Ver tudo
 Saginaw - 5ª Missão
 Strawn - 3ª Missão
 Nova Avalon - 1ª Missão
-campbthist@gmail.com
+e-mail-removed
 Campanha Battletech Histórias© - criado em 10/06/2022
 Orgulhosamente desenvolvido por  Rosemberg A. F.
 Com apoio de Fernando C. M.

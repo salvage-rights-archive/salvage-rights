@@ -59,7 +59,7 @@ ZIP archive with 16 entries:
 --- Preview: x462.dat ---
 0 Wedge  6 x  8 x  2 Triple
 0 Name: x462.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team", windscreen, canopy
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -100,7 +100,7 @@ ZIP archive with 16 entries:
 --- Preview: x462s01.dat ---
 0 ~Wedge  6 x  8 x  2 Triple without Decorated Surfaces
 0 Name: s\x462s01.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 ROTATION CENTER 0 0 0 1 "Custom" 
 0 ROTATION CONFIG 0 0

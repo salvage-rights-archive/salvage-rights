@@ -352,7 +352,7 @@ realism, and solid reasons for the existence and use of the full range of 29th-c
 result of that development -- at least, so far!
 
  Feel free to try this out, and any feedback or questions about why I did it the way I did or whatever are welcomed -- e-mail to:
-Danyel Woods (Matryoshka01@gmail.com); please include [RTech] at the start of your subject-line.
+Danyel Woods (e-mail-removed); please include [RTech] at the start of your subject-line.
 
 � 2014 Trace Coburn Gaming Enterprises  Page 5
 
@@ -5328,7 +5328,7 @@ reasons for the existence and use of the full range of 29th-century weaponry. Th
 least, so far!
 
  Feel free to try this out, and any feedback or questions about why I did it the way I did or whatever are welcomed -- e-mail to:
-Danyel Woods (Matryoshka01@gmail.com); please include [RTech] at the start of your subject-line.
+Danyel Woods (e-mail-removed); please include [RTech] at the start of your subject-line.
 
 � 2014 Trace Coburn Gaming Enterprises  Page 4
 
@@ -8681,7 +8681,7 @@ Renegade Tech:
 
 By Francis Greenaway
 
-(fesg@bton.ac.uk)
+(e-mail-removed)
 (http://www.bus.bton.ac.uk/staff/fesg/games/rtech/renegadetech.html)
 
 An alternate damage system for Battletech, based on the game Centurion - part of the Renegade Legion series of games by FASA.
@@ -8695,7 +8695,7 @@ supp1.pdf					Additional rules for use with Maximum Tech
 The latest version can always be found at the above website.
 
 This is version 1.0b6 and contains all rules except for Buildings and Air Support.
-It has been playtested quite extensively, but any comments should be sent to fesg@bton.ac.uk
+It has been playtested quite extensively, but any comments should be sent to e-mail-removed
 
 
 Enjoy!
@@ -14772,7 +14772,7 @@ scenario for the 4th Succession War.
 If you have serious issues with the events described here, I don't care, it's an Alternate Universe, things are different here, if you want canon, read canon, if
 not, I really hope you enjoy this. If, on the other hand, you find general errors, or have ideas, or thoughts about the work, I am more than happy to chat
 away over email and answer your questions and discuss ideas.
-I can be reached at matta@ainsworthheritage.com.au
+I can be reached at e-mail-removed
 SPECIAL THANKS
 Special thanks must go to both Alan Brundage (Jaim_Magnus) and Jon (Takiro - master of the Shattered Dawn site) for there efforts in helping with what we
 have started calling the Kapteyn Universe, a name that I expect will change. Alan has been a great sounding board for future story ideas and to bounce
@@ -28023,7 +28023,7 @@ scenario for the 4th Succession War.
 If you have serious issues with the events described here, I don't care, it's an Alternate Universe, things are different here, if you want canon, read canon, if
 not, I really hope you enjoy this. If, on the other hand, you find general errors, or have ideas, or thoughts about the work, I am more than happy to chat
 away over email and answer your questions and discuss ideas.
-I can be reached at matta@ainsworthheritage.com.au
+I can be reached at e-mail-removed
 SPECIAL THANKS
 Special thanks must go to both Josh Kessler (Knightmare), Bruce Jensen (Kwic) and Jason Weiser (Panzerfaust150) for their efforts in helping with what we
 call the Kapteyn Universe. Knightmare has been of massive help in getting the website up and setting up the forums. Jason has taken on the mantle of co-

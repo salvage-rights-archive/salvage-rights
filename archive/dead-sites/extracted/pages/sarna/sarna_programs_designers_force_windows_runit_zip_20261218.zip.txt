@@ -18,7 +18,7 @@ any changes unless it is declared illegal by FASA corp.
 BattleMech, BattleTech, Mech, and all names contained in Tables.dat are copywritten by FASA
 corp and are used without permission.
 
-If anyone from FASA wishes me to discontiune distribution, contact me at Comport14@AOL.com
+If anyone from FASA wishes me to discontiune distribution, contact me at e-mail-removed
 
 There.  Now I am done with legal stuff.
 
@@ -39,7 +39,7 @@ Known bugs in v1.0:
 	Sometimes a few Mechs will not have a Piloting or Gunnery skill when a regement
 	or galaxy is generated.  Roll for your own.
 
-If you find any bugs not mentioned above please contact me at Comport14@AOL.com as soon as
+If you find any bugs not mentioned above please contact me at e-mail-removed as soon as
 you can.  Thank you.
 
 --- Preview: Tables.dat ---

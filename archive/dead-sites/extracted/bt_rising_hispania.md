@@ -228,7 +228,7 @@ BattleTech Line Editor            Keith Hann
                                                                                                                          Alex Immerzeel                 Franz Vohwinkel
 
 Additional Review and Proofing                                Special Thanks From Keith Hann                             FIND US ONLINE:
-   Doug Buchanan, Rich Cencarik, Joshua M. DeBoe,                To Ray, for a phone call out of the blue that got this     precentor_martial@catalystgamelabs.com
+   Doug Buchanan, Rich Cencarik, Joshua M. DeBoe,                To Ray, for a phone call out of the blue that got this     e-mail-removed
                                                                                                                                (e-mail address for any BattleTech questions)
 Johannes Heidler, Andy Holtkamp, Alex Kaempen,                ball rolling, and for making this baby look beautiful;        http://bg.battletech.com/
 Jan Prowell, Craig Reed, Scott Roberts, Geoff Swift,          to Randall, for trusting some random freelancer                  (official BattleTech web pages)
@@ -8847,7 +8847,7 @@ Miembro de El Ojo Del Terror
 Mensajes: 16
 #1
 • 26/Jul/2019, 21:06 • Editado por Almirante_DeLezo
-Cómo bien ha adelantado Moonspell en otro Post, estamos preparando una campaña para Battletech... A grandes rasgos, puedo deciros que se iniciará en Octubre y la intención es, primeramente, disfrutar del juego que nos apasiona, segundo, compartir conocimientos, trasfondo y solucionar cualquier duda respecto al universo Battletech y por último, llenar las RRSS de fotos de la comunidad española jugando a este maravilloso juego (quizá haciendo ruido, alguien se decida a traducirlo de nuevo). Si estáis interesados en tomar parte en dicha campaña, comentadlo aquí o escribidnos al correo de la Sección (battletechrisinghispania@gmail.com) y os pondremos al día de lo que necesitáis. A día de hoy, somos siete participantes, pero cuántos más mejor... También tenemos intención de usar las nuevas reglas de Alpha Strike Commander's Edition. La fecha de inicio de la misma está prevista para principios de Octubre, cuando se nos pase la resaca de las Freak Wars...😂
+Cómo bien ha adelantado Moonspell en otro Post, estamos preparando una campaña para Battletech... A grandes rasgos, puedo deciros que se iniciará en Octubre y la intención es, primeramente, disfrutar del juego que nos apasiona, segundo, compartir conocimientos, trasfondo y solucionar cualquier duda respecto al universo Battletech y por último, llenar las RRSS de fotos de la comunidad española jugando a este maravilloso juego (quizá haciendo ruido, alguien se decida a traducirlo de nuevo). Si estáis interesados en tomar parte en dicha campaña, comentadlo aquí o escribidnos al correo de la Sección (e-mail-removed) y os pondremos al día de lo que necesitáis. A día de hoy, somos siete participantes, pero cuántos más mejor... También tenemos intención de usar las nuevas reglas de Alpha Strike Commander's Edition. La fecha de inicio de la misma está prevista para principios de Octubre, cuando se nos pase la resaca de las Freak Wars...😂
 Arriba
 Responder
 |
@@ -8949,7 +8949,7 @@ Para aquellos que ya saben de que va el juego y para los veteranos os ofrecemos 
 Tendremos de nuevo concurso de pintura y también un par de actividades nuevas, esperamos poder hacer una demostración de pintura de mechs de la mano de estudios MIG JIMENEZ
 Y esto no es todo, habrá más sorpresas.
 Iremos añadiendo información en breve.
-Para inscripciones y más información podeís remitir correo a infobtrh@gmail.com
+Para inscripciones y más información podeís remitir correo a e-mail-removed
 Reglamento del torneos
 https://elojodelterror.mforos.com/2[....]016742-reglamento-torneo-btrh-2020/
 https://elojodelterror.mforos.com/2[....]nto-de-torneo-lance-commander-2020/
@@ -9052,7 +9052,7 @@ Admin - Directivo del Ojo Del Terror
 Mensajes: 912
 #1
 • 07/Ene/2020, 23:10
-Publicado el reglamento del torneo de Lance Commander de las II Jornadas BTRH, para inscripción y más información escribr a infobtrh@gmail.com
+Publicado el reglamento del torneo de Lance Commander de las II Jornadas BTRH, para inscripción y más información escribr a e-mail-removed
 Arriba
 Responder
 |
@@ -9151,7 +9151,7 @@ Mensajes: 912
 #1
 • 07/Ene/2020, 23:12
 Publicada el reglamento del torneo BTRH 2020 que tendrá lugar en las II Jornadas Battletech Rising Hispania, entre el 29 de Febrero y el 01 de Marzo del 2020
-Para información e inscripciones enviar un correo a infobtrh@gmail.com
+Para información e inscripciones enviar un correo a e-mail-removed
 Arriba
 Responder
 |
@@ -9267,7 +9267,7 @@ La entrega de los trabajos se realizará el viernes 28 de febrero de 19:00 a 20:
 2.- Lugar de celebración
 El presente concurso tendrá lugar el día 28 de febrero en el marco de las II jornadas Battletech Rising Hispania, que tendrá lugar los días 28 de febrero al 01 de marzo de 2020
 3.- Inscripciones
-La inscripción en el concurso podrá hacerse a través del correo electrónico de la organización infobtrh@gmail.com  bien en el propio stand de recepción en el propio evento en los horarios indicados en el punto 1
+La inscripción en el concurso podrá hacerse a través del correo electrónico de la organización e-mail-removed  bien en el propio stand de recepción en el propio evento en los horarios indicados en el punto 1
 La inscripción será 100% gratuita
 4.- Categorías
 El concurso constará de una categoría única, con premios para los tres primeros clasificados
@@ -9752,7 +9752,7 @@ Una vez transcurrido el tiempo indicado se darán por terminadas las partidas in
 -Los ganadores de la primera ronda se enfrentarán entre sí en la segunda ronda y los ganadores de la segunda ronda se enfrentarán entre sí en la tercera ronda. En caso de que no fuesen jugadores pares se enfrentarán con aquel jugador de la ronda precedente que haya perdido y mayor puntuación haya obtenido.
 -Si un jugador se inscribe en el torneo y finalmente no acude al mismo, no se procederá a la devolución de la inscripción y se dará por perdido cualquier regalo por inscripción al que se pudiera optar, quedando este en poder de la organización y se integrará en el pool de premios para el resto de jugadores.
 -Las listas que se utilizarán en el torneo serán las existentes en los TRO oficiales de catalyst. No se aceptarán listas impresas en aplicaciones de terceros como Flech sheets o similares. En el MUL se indica en que TRO aparece cada una de las fichas oficiales. En caso de no tener acceso al mismo, contactar con la organización y está se hará cargo de hacer llegar dicha ficha en formato catalyst.Hacemos esto debido a que hemos detectado que en alguna aplicación los modelos no coinciden con el TRO actual, son casos muy puntuales, pero ante la duda mejor prevenir que curar.
--Para formalizar la inscripción y el envío de listas se contactará con el correo BTRHmedia@gmail.com . Desde donde se indicarán las instrucciones para al abono de la inscripción.
+-Para formalizar la inscripción y el envío de listas se contactará con el correo e-mail-removed . Desde donde se indicarán las instrucciones para al abono de la inscripción.
 -La inscripción y las listas se deberán haberse formalizado mediante el pago y el envío de fichas antes del 05 de Febrero de 2024 a las 23:59. Se recuerda a los jugadores que la organización precisa de tiempo para validar la legalidad de las listas y organizar material necesario para el mejor desarrollo de las distintas actividades.
 -La organización se reserva el derecho de modificar las presentes bases sin previo aviso para eliminar o incluir epígrafes que sirvan para solventar dudas y posibles erratas en el documento.
 -La inscripción al torneo conlleva la aceptación de las presentes bases.

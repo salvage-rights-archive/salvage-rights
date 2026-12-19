@@ -1,0 +1,73 @@
+SOURCE: http://www.geocities.com/TimesSquare/Maze/8509/yellowj.txt
+WAYBACK CAPTURE: 20000109173831
+FILE: pages/other_geocities/linked/sub173_yellowj.txt
+
+YLJ-3 Yellowjacket
+Mass: 25 tons
+Chassis: Sektor-7 Light
+Power Plant: Nissan 200
+Cruising Speed: 84 kph
+Maximum Speed: 126 kph
+Jump Jets: None
+  Jump Capacity: None
+Armor: Scaletex/1
+Armament:
+  2 Lionel Mk II Medium Lasers
+  2 Exar Type A-1 Light Lasers
+  2 Bullpup Miniguns
+Manufacturer: Lionel Industries
+  Primary Factory: Inside
+Communications System: Extel-1
+Targeting and Tracking System: L/I 005
+
+OVERVIEW
+   The Yellow Jacket is the Locust big brother.  As fast and double the
+firepower.  Recon Lances will never be the same.
+
+CAPBILITIES
+   The Yellow Jacket is fast, over 125 kilometers per hour.  That is more
+than fast enough to out run anything it can not out shoot.  Standard light
+Mech designs specifications.  But the Yellow Jacket has to run less than
+most light Mechs.  Armed with duel Medium Lasers, Small Lasers and Machine
+Guns, means that this mech is ideal suited for either anti-infantry or
+anti-armor/mech rolls, albeit light armor/mech.
+
+DEPLOYMENT
+   Used as a Light Mech/Armor hunter as well as anti-infantry roll in
+recon lances across the Inner Sphere.  One day this mech will completely
+replace the Locust.
+
+Type: Yellowjacket
+Technology Base: Inner Sphere
+Tonnage: 25 tons
+Battle Value: 527
+Cost: 1,900,000 C-bills
+
+Equipment                                                      Mass
+Internal Structure                                              2.5
+Engine                           Nissan 200                     8.5
+  Walking MP:                        8
+  Running MP:                       12
+  Jumping MP:                        0
+Heat Sinks:                         10                           0
+Gyro:                                                            2
+Cockpit:                                                         3
+Armor Factor:                       72                          4.5
+  Head:                3                         8
+  Center Torso         8                        10
+  Center Torso (Rear)                            2
+  R/L Torso            6                         9
+  R/L Torso (Rear)                               2
+  R/L Arm              4                         5
+  R/L Leg              6                        10
+Weapons and Ammo                                     Loc. Cri. Mass
+Medium Laser                                          RA    1    1
+Medium Laser                                          LA    1    1
+Small Laser                                           RT    1    .5
+Small Laser                                           LT    1    .5
+Machine Gun                                           RT    1    .5
+Machine Gun                                           LT    1    .5
+Ammo (MG) 100 shots                                   CT    1    .5
+
+Sent by Wyatt S.
+@6/13/99

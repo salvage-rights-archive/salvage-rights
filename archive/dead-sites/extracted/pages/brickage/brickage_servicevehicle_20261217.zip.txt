@@ -109,7 +109,7 @@ ZIP archive with 2 entries:
 0 Sticker 0.8 x 1 with Yellow/Black Stripes Pattern
 0 Name: s8.dat
 0 Author: Marcel Peeters (Pattern)
-0 Author: Steffen <muchelchupser@web.de> (File Prep)
+0 Author: Steffen <e-mail-removed> (File Prep)
 0 Unofficial Part
 0 ROTATION CENTER 0 0 0 1 "Custom" 
 0 ROTATION CONFIG 0 0

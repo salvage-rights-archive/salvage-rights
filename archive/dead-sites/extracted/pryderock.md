@@ -152,7 +152,7 @@ a game. To do this:
 Reporting Bugs
 --------------
 
-Email any bugs you find to dlarson@norsesoft.com. 
+Email any bugs you find to e-mail-removed. 
 
 
 Asking Questions About CyberBoard 
@@ -168,7 +168,7 @@ This way everyone can learn from our discussion. Thanks!
 
 Dale Larson
 http://www.norsesoft.com/cyberboard.html
-dlarson@norsesoft.com
+e-mail-removed
 
 
 
@@ -18902,7 +18902,7 @@ Regards,
 --
 Richard Raisley
 ~~~~~~~~~~~~~~~~~~~~
-HeavyMetal@att.net
+e-mail-removed
 |
 Battletech, MechWarrior, BattleMech and 'Mech are registered trademarks and MechCommander is a Trademark of Wizkids Corporation. Any use of Wizkids' copyrighted material or trademarks in these files should not be viewed as a challenge to those copyrights or trademarks.
 Copyright (c) 2003 P.R.I.. All rights reserved. Reproduction in whole or in part in any form or in any medium without express written permission from P.R.I. is prohibited. The P.R.I. name and P.R.I. logo are trademarks of P.R.I.. All other trademarks and trade names are the properties of their respective owners.

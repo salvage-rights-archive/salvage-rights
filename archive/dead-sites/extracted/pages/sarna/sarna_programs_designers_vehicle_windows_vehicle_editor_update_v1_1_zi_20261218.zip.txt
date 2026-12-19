@@ -42,7 +42,7 @@ While changing the values for armor, tonnage, etc., hitting the Page Up/Page Dow
 -Right now the only thing I can suggest if you'd like to print out your designs would be exporting them to HTML and printing them from whichever browser you are using.  I may be adding TRO and record sheet printouts at a future date, but I cannot guarantee it.</P>
 
 <P><B>Bug reporting:</B><BR>
-Please send bug reports to me at <a href="mailto:Perrin@DropShipCommand.Com">Perrin@DropShipCommand.Com</a>.</P>
+Please send bug reports to me at <a href="mailto:e-mail-removed">e-mail-removed</a>.</P>
 
 <P><B>Warning:</B><BR>
 This program has not been extensively tested on a variety of machines, so I cannot guarantee that it will work perfectly on yours.  Installation and use of this program is at your own risk.</P>
@@ -84,7 +84,7 @@ Things that may be changed in future updates:
 -Right now the only thing I can suggest if you'd like to print out your designs would be exporting them to HTML and printing them from whichever browser you are using.  I may be adding TRO and record sheet printouts at a future date, but I cannot guarantee it.
 
 Bug reporting:
-Please send bug reports to me at Perrin@DropShipCommand.Com.
+Please send bug reports to me at e-mail-removed.
 
 Warning:
 This program has not been extensively tested on a variety of machines, so I cannot guarantee that it will work perfectly on yours.  Installation and use of this program is at your own risk.
@@ -110,4 +110,4 @@ Fixes in 1.1:
 
 
 Brian Brooks
-Perrin@DropShipCommand.Com
+e-mail-removed

@@ -1,0 +1,78 @@
+R-1R Ranger
+Mass: 60 tons
+Chassis: Geronimo Type A1R
+Power Plant: Vlar 300
+Cruising Speed: 54 kph
+Maximum Speed: 88 kph
+Jump Jets: None
+  Jump Capacity: None
+Armor: Scaletex/3
+Armament:
+  2 Nightwind Large Lasers
+  4 Lionel Mk. II Medium Lasers
+Manufacturer: Lionel Industries
+  Primary Factories: Corey, Alpheratz
+Communications System: Extel-3
+Targeting and Tracking System: L/I 055
+
+OVERVIEW
+   A tough Mech that just makes the Heavy class though it's speed
+is more like a medium.  Many have called this Mech the "Little
+Warhammer".  The truth being is that this Mech does handle, act
+and even look like a small Warhammer.  Duel large lasers remind pilots
+of the Warhammer's duel PPCs, the large battery of lasers in the torsos
+is also very similar to the Warhammer.  But this Mech is faster, and
+carries the same amount of armor.  The Ranger on the whole is a lighter
+faster cousin to the Warhammer.
+
+CAPABILITIES
+  The Ranger was designed to fill the gap between the slower heavies
+such as the Warhammer and Orion, and the fast medium like the Cicada
+and Phoenix Hawk.  Faster than the Heavies but slower than the mediums.
+More firepower than the mediums and just slightly less than a heavy.
+Similar armor to a Heavy.  That is why this Mech was called the Ranger,
+a Jack of All trades.  Fast enough to be a medium but armored and
+armed like a heavy.  This Mechs only real weakness is the range on
+it's primary weapons.  Large Lasers are not in the same range class
+as PPCs and LRMs.  If allowed to close however this Mech is quit
+capable of holding it's own against any Heavy or Medium Mech.
+
+DEPLOYMENT
+  As to date the Great Houses of the Inner Sphere prefer to stick to
+the old Star League designs like the Warhammer and Orion.  But with
+the Steiner Hatchetman coming out it is hoped that the First Lords
+will take a look at new designs.  Until then this Mech is used
+mostly by mercenaries and periphery realms.
+
+
+Type: R-1R Ranger
+Technology Base: Inner Sphere
+Tonnage: 60
+Battle Value: 1033
+Cost: 5,200,000 C-bills
+
+Equipment                                                      Mass
+Internal Structure                                               6
+Engine                             Vlar 300                     19
+  Walking MP:                        5
+  Running MP:                        8
+  Jumping MP:                        0
+Heat Sinks:                         15                           5
+Gyro:                                                            3
+Cockpit:                                                         3
+Armor Factor:                       160                         10
+ Head:                 3                         9
+ Center Torso:        20                        26
+ Center Torso (rear):                            9
+ R/L Torso:           14                        18
+ R/L Torso (rear):                               6
+ R/L Arm:             10                        16
+ R/L Leg:             14                        18
+Weapons and Ammo                                     Loc. Cri. Mass
+Large Laser                                           RA    2    5
+Large Laser                                           LA    2    5
+2 Medium Lasers                                       RT    2    2
+2 Medium Lasers                                       LT    2    2
+
+Sent by Wyatt S.
+@6/13/99

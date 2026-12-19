@@ -2288,7 +2288,7 @@ Productions LLC.
 Note: This version is a very early release for general bug testing in public use.
 The final release should be a lot cleaner looking.
 Any questions or comments may be directed to me at:
-RobM1973@sbcglobal.net
+e-mail-removed
 BattleTech is a registered trademark of WizKids, LLC © 2001 All Rights Reserved.
 ClassicBattleTech.com copyright © 2001 Fantasy Productions LLC.
 www.wizkidsgames.com
@@ -2459,7 +2459,7 @@ Note: This version is a very early release for general bug testing in public use
 The final release should be a lot cleaner looking.
 
 Any questions or comments may be directed to me at:
-RobM1973@sbcglobal.net
+e-mail-removed
 
 BattleTech is a registered trademark of WizKids, LLC © 2001 All Rights Reserved.
 ClassicBattleTech.com copyright © 2001 Fantasy Productions LLC.

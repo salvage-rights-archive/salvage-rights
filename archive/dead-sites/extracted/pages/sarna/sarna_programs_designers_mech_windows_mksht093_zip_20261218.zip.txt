@@ -216,7 +216,7 @@ My home address is:
     J4Y 1P4
 
 If you have comments, suggestions or ideas, you can send me electronic mail
-at: ritz@step.polymtl.ca
+at: e-mail-removed
 
 Thank you.
 
@@ -259,7 +259,7 @@ History
 
 
 --- Preview: MECHS/HER-3G.MEK ---
-; .MEK file for use with MechSheet V 0.92 by RiTz@info.polymtl.ca
+; .MEK file for use with MechSheet V 0.92 by e-mail-removed
 
 [Mech Data]
 MechName = HER-3G Hermes III

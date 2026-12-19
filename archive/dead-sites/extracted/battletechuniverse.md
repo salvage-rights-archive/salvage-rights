@@ -1490,7 +1490,7 @@ Time of Change 2: 3050 PBEM - Join the Waiting list for Time of Change 2:
 here . Submitted by
 Speck .
 Submit your own newsworthy updates or events to us at
-admin@battletechuniverse.org and we'll get it posted on here as soon as possible. And if
+e-mail-removed and we'll get it posted on here as soon as possible. And if
 you are a member of our forum, please include your member name so credit is given to you -
 otherwise, your reply email address will be used.
 |

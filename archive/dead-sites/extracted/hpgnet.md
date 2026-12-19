@@ -539,11 +539,11 @@ Mods
 ×
 New threads from the Succession Wars every few days.
 From the archives: classicbattletech.com, from fan site to official home - Read the piece
-Want your project on this list? Write to info@hpgnet.org and we'll add it.
+Want your project on this list? Write to e-mail-removed and we'll add it.
 HPGnet is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by The Topps Company, Microsoft, Catalyst Game Labs or any other rights holder.
 BattleTech is a registered trademark of The Topps Company, Inc. MechWarrior, BattleMech, 'Mech and AeroTech are registered trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC. MechWarrior © Microsoft Corporation. HPGnet was created under Microsoft's Game Content Usage Rules and it is not endorsed by or affiliated with Microsoft.
-Run a project listed here and would rather it were not? Write to info@hpgnet.org and the entry comes down.
-Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler info@hpgnet.org
+Run a project listed here and would rather it were not? Write to e-mail-removed and the entry comes down.
+Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler e-mail-removed
 (opens in a new tab)
 
 ## HPGnet directory: Maps page
@@ -614,11 +614,11 @@ An interactive map of the Inner Sphere in 3025 with a jump route planner, filter
 Maps
 ×
 HPGnet Chatterweb: what the Inner Sphere is posting
-Want your project on this list? Write to info@hpgnet.org and we'll add it.
+Want your project on this list? Write to e-mail-removed and we'll add it.
 HPGnet is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by The Topps Company, Microsoft, Catalyst Game Labs or any other rights holder.
 BattleTech is a registered trademark of The Topps Company, Inc. MechWarrior, BattleMech, 'Mech and AeroTech are registered trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC. MechWarrior © Microsoft Corporation. HPGnet was created under Microsoft's Game Content Usage Rules and it is not endorsed by or affiliated with Microsoft.
-Run a project listed here and would rather it were not? Write to info@hpgnet.org and the entry comes down.
-Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler info@hpgnet.org
+Run a project listed here and would rather it were not? Write to e-mail-removed and the entry comes down.
+Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler e-mail-removed
 (opens in a new tab)
 
 ## HPGnet directory: MapSheets page
@@ -682,11 +682,11 @@ Hex maps for the tabletop by Jim Williamson, made in HeavyMetal Map: coast and h
 MapSheets
 ×
 HPGnet Chatterweb: what the Inner Sphere is posting
-Want your project on this list? Write to info@hpgnet.org and we'll add it.
+Want your project on this list? Write to e-mail-removed and we'll add it.
 HPGnet is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by The Topps Company, Microsoft, Catalyst Game Labs or any other rights holder.
 BattleTech is a registered trademark of The Topps Company, Inc. MechWarrior, BattleMech, 'Mech and AeroTech are registered trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC. MechWarrior © Microsoft Corporation. HPGnet was created under Microsoft's Game Content Usage Rules and it is not endorsed by or affiliated with Microsoft.
-Run a project listed here and would rather it were not? Write to info@hpgnet.org and the entry comes down.
-Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler info@hpgnet.org
+Run a project listed here and would rather it were not? Write to e-mail-removed and the entry comes down.
+Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler e-mail-removed
 (opens in a new tab)
 
 ## HPGnet directory: Tools page
@@ -806,11 +806,11 @@ Free homebrew for Classic BattleTech by one player: Instant Action for quick pic
 Tools
 ×
 HPGnet Chatterweb: what the Inner Sphere is posting
-Want your project on this list? Write to info@hpgnet.org and we'll add it.
+Want your project on this list? Write to e-mail-removed and we'll add it.
 HPGnet is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by The Topps Company, Microsoft, Catalyst Game Labs or any other rights holder.
 BattleTech is a registered trademark of The Topps Company, Inc. MechWarrior, BattleMech, 'Mech and AeroTech are registered trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC. MechWarrior © Microsoft Corporation. HPGnet was created under Microsoft's Game Content Usage Rules and it is not endorsed by or affiliated with Microsoft.
-Run a project listed here and would rather it were not? Write to info@hpgnet.org and the entry comes down.
-Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler info@hpgnet.org
+Run a project listed here and would rather it were not? Write to e-mail-removed and the entry comes down.
+Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler e-mail-removed
 (opens in a new tab)
 
 ## HPGnet directory: Games page
@@ -904,11 +904,11 @@ A turn-based BattleTech game for the browser with player versus player battles, 
 Games
 ×
 HPGnet Chatterweb: what the Inner Sphere is posting
-Want your project on this list? Write to info@hpgnet.org and we'll add it.
+Want your project on this list? Write to e-mail-removed and we'll add it.
 HPGnet is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by The Topps Company, Microsoft, Catalyst Game Labs or any other rights holder.
 BattleTech is a registered trademark of The Topps Company, Inc. MechWarrior, BattleMech, 'Mech and AeroTech are registered trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC. MechWarrior © Microsoft Corporation. HPGnet was created under Microsoft's Game Content Usage Rules and it is not endorsed by or affiliated with Microsoft.
-Run a project listed here and would rather it were not? Write to info@hpgnet.org and the entry comes down.
-Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler info@hpgnet.org
+Run a project listed here and would rather it were not? Write to e-mail-removed and the entry comes down.
+Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler e-mail-removed
 (opens in a new tab)
 
 ## HPGnet directory: Mods page
@@ -988,11 +988,11 @@ A mod for MechWarrior 5: Mercenaries with a fully unlocked mechlab, weapon upgra
 Mods
 ×
 HPGnet Chatterweb: what the Inner Sphere is posting
-Want your project on this list? Write to info@hpgnet.org and we'll add it.
+Want your project on this list? Write to e-mail-removed and we'll add it.
 HPGnet is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by The Topps Company, Microsoft, Catalyst Game Labs or any other rights holder.
 BattleTech is a registered trademark of The Topps Company, Inc. MechWarrior, BattleMech, 'Mech and AeroTech are registered trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC. MechWarrior © Microsoft Corporation. HPGnet was created under Microsoft's Game Content Usage Rules and it is not endorsed by or affiliated with Microsoft.
-Run a project listed here and would rather it were not? Write to info@hpgnet.org and the entry comes down.
-Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler info@hpgnet.org
+Run a project listed here and would rather it were not? Write to e-mail-removed and the entry comes down.
+Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler e-mail-removed
 (opens in a new tab)
 
 ## HPGnet directory: Models page
@@ -1058,11 +1058,11 @@ Retrotech
 Models
 ×
 HPGnet Chatterweb: what the Inner Sphere is posting
-Want your project on this list? Write to info@hpgnet.org and we'll add it.
+Want your project on this list? Write to e-mail-removed and we'll add it.
 HPGnet is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by The Topps Company, Microsoft, Catalyst Game Labs or any other rights holder.
 BattleTech is a registered trademark of The Topps Company, Inc. MechWarrior, BattleMech, 'Mech and AeroTech are registered trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC. MechWarrior © Microsoft Corporation. HPGnet was created under Microsoft's Game Content Usage Rules and it is not endorsed by or affiliated with Microsoft.
-Run a project listed here and would rather it were not? Write to info@hpgnet.org and the entry comes down.
-Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler info@hpgnet.org
+Run a project listed here and would rather it were not? Write to e-mail-removed and the entry comes down.
+Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler e-mail-removed
 (opens in a new tab)
 
 ## HPGnet directory: Papercraft page
@@ -1107,11 +1107,11 @@ Jim Williamson's collection of fan-made BattleTech paper models: 'Mechs, vehicle
 Papercraft
 ×
 HPGnet Chatterweb: what the Inner Sphere is posting
-Want your project on this list? Write to info@hpgnet.org and we'll add it.
+Want your project on this list? Write to e-mail-removed and we'll add it.
 HPGnet is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by The Topps Company, Microsoft, Catalyst Game Labs or any other rights holder.
 BattleTech is a registered trademark of The Topps Company, Inc. MechWarrior, BattleMech, 'Mech and AeroTech are registered trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC. MechWarrior © Microsoft Corporation. HPGnet was created under Microsoft's Game Content Usage Rules and it is not endorsed by or affiliated with Microsoft.
-Run a project listed here and would rather it were not? Write to info@hpgnet.org and the entry comes down.
-Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler info@hpgnet.org
+Run a project listed here and would rather it were not? Write to e-mail-removed and the entry comes down.
+Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler e-mail-removed
 (opens in a new tab)
 
 ## HPGnet directory: Info page
@@ -1253,11 +1253,11 @@ Community
 Retrotech
 ×
 HPGnet Chatterweb: what the Inner Sphere is posting
-Want your project on this list? Write to info@hpgnet.org and we'll add it.
+Want your project on this list? Write to e-mail-removed and we'll add it.
 HPGnet is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by The Topps Company, Microsoft, Catalyst Game Labs or any other rights holder.
 BattleTech is a registered trademark of The Topps Company, Inc. MechWarrior, BattleMech, 'Mech and AeroTech are registered trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC. MechWarrior © Microsoft Corporation. HPGnet was created under Microsoft's Game Content Usage Rules and it is not endorsed by or affiliated with Microsoft.
-Run a project listed here and would rather it were not? Write to info@hpgnet.org and the entry comes down.
-Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler info@hpgnet.org
+Run a project listed here and would rather it were not? Write to e-mail-removed and the entry comes down.
+Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler e-mail-removed
 (opens in a new tab)
 
 ## HPGnet directory: Reading page
@@ -1354,11 +1354,11 @@ Events
 Reading
 ×
 HPGnet Chatterweb: what the Inner Sphere is posting
-Want your project on this list? Write to info@hpgnet.org and we'll add it.
+Want your project on this list? Write to e-mail-removed and we'll add it.
 HPGnet is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by The Topps Company, Microsoft, Catalyst Game Labs or any other rights holder.
 BattleTech is a registered trademark of The Topps Company, Inc. MechWarrior, BattleMech, 'Mech and AeroTech are registered trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC. MechWarrior © Microsoft Corporation. HPGnet was created under Microsoft's Game Content Usage Rules and it is not endorsed by or affiliated with Microsoft.
-Run a project listed here and would rather it were not? Write to info@hpgnet.org and the entry comes down.
-Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler info@hpgnet.org
+Run a project listed here and would rather it were not? Write to e-mail-removed and the entry comes down.
+Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler e-mail-removed
 (opens in a new tab)
 
 ## HPGnet directory: Fiction page
@@ -1412,11 +1412,11 @@ Fiction
 Retrotech
 ×
 HPGnet Chatterweb: what the Inner Sphere is posting
-Want your project on this list? Write to info@hpgnet.org and we'll add it.
+Want your project on this list? Write to e-mail-removed and we'll add it.
 HPGnet is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by The Topps Company, Microsoft, Catalyst Game Labs or any other rights holder.
 BattleTech is a registered trademark of The Topps Company, Inc. MechWarrior, BattleMech, 'Mech and AeroTech are registered trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC. MechWarrior © Microsoft Corporation. HPGnet was created under Microsoft's Game Content Usage Rules and it is not endorsed by or affiliated with Microsoft.
-Run a project listed here and would rather it were not? Write to info@hpgnet.org and the entry comes down.
-Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler info@hpgnet.org
+Run a project listed here and would rather it were not? Write to e-mail-removed and the entry comes down.
+Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler e-mail-removed
 (opens in a new tab)
 
 ## HPGnet directory: Retrotech page
@@ -1451,7 +1451,7 @@ YouTube
 Community
 Retrotech
 Retrotech: BattleTech sites from the early web
-BattleTech sites from the early web, made long before wikis and Discord. Know an old site that belongs here? Write to info@hpgnet.org .
+BattleTech sites from the early web, made long before wikis and Discord. Know an old site that belongs here? Write to e-mail-removed .
 BattleTech (Japanese Version)
 archived No longer updated. Listed for its history.
 A review of the Japanese BattleTech boxed set of 1992 by Group SNE, with the fourteen classic 'Mechs in new manga designs. Rated 3½ Timber Wolves.
@@ -1567,11 +1567,11 @@ Fiction
 Retrotech
 ×
 HPGnet Chatterweb: what the Inner Sphere is posting
-Want your project on this list? Write to info@hpgnet.org and we'll add it.
+Want your project on this list? Write to e-mail-removed and we'll add it.
 HPGnet is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by The Topps Company, Microsoft, Catalyst Game Labs or any other rights holder.
 BattleTech is a registered trademark of The Topps Company, Inc. MechWarrior, BattleMech, 'Mech and AeroTech are registered trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC. MechWarrior © Microsoft Corporation. HPGnet was created under Microsoft's Game Content Usage Rules and it is not endorsed by or affiliated with Microsoft.
-Run a project listed here and would rather it were not? Write to info@hpgnet.org and the entry comes down.
-Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler info@hpgnet.org
+Run a project listed here and would rather it were not? Write to e-mail-removed and the entry comes down.
+Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler e-mail-removed
 (opens in a new tab)
 
 ## HPGnet directory: Community page
@@ -1678,11 +1678,11 @@ A German BattleTech forum with general discussion, news and event threads, reada
 Community
 ×
 HPGnet Chatterweb: what the Inner Sphere is posting
-Want your project on this list? Write to info@hpgnet.org and we'll add it.
+Want your project on this list? Write to e-mail-removed and we'll add it.
 HPGnet is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by The Topps Company, Microsoft, Catalyst Game Labs or any other rights holder.
 BattleTech is a registered trademark of The Topps Company, Inc. MechWarrior, BattleMech, 'Mech and AeroTech are registered trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC. MechWarrior © Microsoft Corporation. HPGnet was created under Microsoft's Game Content Usage Rules and it is not endorsed by or affiliated with Microsoft.
-Run a project listed here and would rather it were not? Write to info@hpgnet.org and the entry comes down.
-Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler info@hpgnet.org
+Run a project listed here and would rather it were not? Write to e-mail-removed and the entry comes down.
+Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler e-mail-removed
 (opens in a new tab)
 
 ## HPGnet directory: Getting Started page
@@ -1779,11 +1779,11 @@ YouTube
 Getting started
 ×
 HPGnet Chatterweb: what the Inner Sphere is posting
-Want your project on this list? Write to info@hpgnet.org and we'll add it.
+Want your project on this list? Write to e-mail-removed and we'll add it.
 HPGnet is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by The Topps Company, Microsoft, Catalyst Game Labs or any other rights holder.
 BattleTech is a registered trademark of The Topps Company, Inc. MechWarrior, BattleMech, 'Mech and AeroTech are registered trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC. MechWarrior © Microsoft Corporation. HPGnet was created under Microsoft's Game Content Usage Rules and it is not endorsed by or affiliated with Microsoft.
-Run a project listed here and would rather it were not? Write to info@hpgnet.org and the entry comes down.
-Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler info@hpgnet.org
+Run a project listed here and would rather it were not? Write to e-mail-removed and the entry comes down.
+Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler e-mail-removed
 (opens in a new tab)
 
 ## HPGnet directory: From the archives page
@@ -1812,11 +1812,11 @@ classicbattletech.com, from fan site to official home
 classicbattletech.com started as a private fan site run by Warner Doles, well known and widely used by the community.
 ×
 HPGnet Chatterweb: what the Inner Sphere is posting
-Want your project on this list? Write to info@hpgnet.org and we'll add it.
+Want your project on this list? Write to e-mail-removed and we'll add it.
 HPGnet is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by The Topps Company, Microsoft, Catalyst Game Labs or any other rights holder.
 BattleTech is a registered trademark of The Topps Company, Inc. MechWarrior, BattleMech, 'Mech and AeroTech are registered trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC. MechWarrior © Microsoft Corporation. HPGnet was created under Microsoft's Game Content Usage Rules and it is not endorsed by or affiliated with Microsoft.
-Run a project listed here and would rather it were not? Write to info@hpgnet.org and the entry comes down.
-Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler info@hpgnet.org
+Run a project listed here and would rather it were not? Write to e-mail-removed and the entry comes down.
+Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler e-mail-removed
 (opens in a new tab)
 
 ## HPGnet directory: Install page
@@ -1869,10 +1869,10 @@ Firefox on the desktop and some other browsers cannot install web apps. A bookma
 To remove HPGnet, delete it like any other app.
 ×
 HPGnet Chatterweb: what the Inner Sphere is posting
-Want your project on this list? Write to info@hpgnet.org and we'll add it.
+Want your project on this list? Write to e-mail-removed and we'll add it.
 HPGnet is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by The Topps Company, Microsoft, Catalyst Game Labs or any other rights holder.
 BattleTech is a registered trademark of The Topps Company, Inc. MechWarrior, BattleMech, 'Mech and AeroTech are registered trademarks of The Topps Company, Inc. All rights reserved. Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC. MechWarrior © Microsoft Corporation. HPGnet was created under Microsoft's Game Content Usage Rules and it is not endorsed by or affiliated with Microsoft.
-Run a project listed here and would rather it were not? Write to info@hpgnet.org and the entry comes down.
-Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler info@hpgnet.org
+Run a project listed here and would rather it were not? Write to e-mail-removed and the entry comes down.
+Browse: Getting started Maps MapSheets Games Mods Tools Models Papercraft Painting Info Events Reading Fiction YouTube Community Retrotech FAQ Install HPGnet Imprint Privacy Crawler e-mail-removed
 (opens in a new tab)
 

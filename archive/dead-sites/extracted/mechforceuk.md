@@ -48,7 +48,7 @@ on joining this webring. |
 FastCounter by LinkExchange
 Any
 material on this site was viewed as public domain and was deemed free. If any copyright
-laws have been infringed then please email me at matt@pavilion73.freeserve.co.uk and it
+laws have been infringed then please email me at e-mail-removed and it
 shall be removed from this site.  This site is the property of MechForce UK.
 MechForce UK is a Registered Trademark.  BattleTech is a
 Registered Trademark of FASA Corporation . Original BattleTech material is copywritten
@@ -556,7 +556,7 @@ Other Items |
 Payment Details [ Try this cool currency converter ]
 Members get a 5% discount on Miniatures and 10% on all other product ONLY if you quote your membership number with the order. Without it, you pay the full price.
 Postage & Packaging: UK add 10% for orders under £55. Orders over £55 are free. Eire and Europe add 15%. USA and rest of known space (including Clan territory) add 20%.
-Credit Cards Postal Orders, Cheques and Banker Drafts are all accepted. Please make cheques payable to MechForce UK. Completed orders should be sent to 18 Canopus Close, Old Church Estate, Old St. Mellons, Cardiff, CF3 1NR. or emailed to orders@mechforceuk.org
+Credit Cards Postal Orders, Cheques and Banker Drafts are all accepted. Please make cheques payable to MechForce UK. Completed orders should be sent to 18 Canopus Close, Old Church Estate, Old St. Mellons, Cardiff, CF3 1NR. or emailed to e-mail-removed
 If using a credit card please include card number, expiry date, card type, issue number (if applicable) and signature if sent by mail.
 Don't forget to include you name and address!! MechForce members please quote your membership number.
 Please make all payments in UK sterling (£). [ Order form ]
@@ -2028,15 +2028,15 @@ Issues a challenge to anyone in the South Coast region to a game of BattleTech (
 Email me or Paul or visit the website
 We are Brighton/ Worthing based (UK).
 Anyone in Dublin interested in playing a game of Battletech can come along to the IERNE club on parnell square(opposite the Rememberance Gardens, and up from the Ambassador cinema) on a Wednesday night from 7pm onwards. Just buzz the bar button in the intercom and ask for the Dublin Games Guild.  Most weeks we run a 3058 era campaign about the Bird Dog raids on Clan Smoke Jaguar pre Twilight of the Clans, but we play other things as well. Anyone is welcome, newbie or veteran. £1 to join the club, and £1 for each subsequent night's gaming.
-Lorcan Nagle - Com20066@itcarlow.ie
+Lorcan Nagle - e-mail-removed
 The Weymouth Warlords. We are based in (if you couldn't guess) Weymouth on the south coast of England and meet every Sunday 10am to 5pm in the Wyke Regis Community Center. We play tabletop only (so far!) and we are a very young chapter but come and join us or fight us either way we'll have a laugh.
 Contact Trevor Horobin
-Marc Sassoon (Jade Falcon player) - looking for players in and around the West of London. Email marc.sassoon@cplus.co.uk
-Neal (cobra2060) Players wanted in the south west (Bath & Bristol or surrounding areas) for board and card game nights and weekends. Please contact cobra2060@aol.com .
-Chris Skar - Looking for players (PC Gaming) in the Wolverhampton area (UK) have B-Tech, and MECH 2 / Mercs on PC. chris.murray@cableinet.co.uk
-Chris McFadden - I'd like to find any warriors willing to try a Play-By-Email/ICQ/whathave you, anywhere in the world, or possible tabletoppers in Colorado Springs, Colorado, USA in the next couple of months. Prefer IS vs IS, but will try IS vs Clan if wanted. Also up to net-based MechCommander/Mechwarrior 3 (and/or Pirate's Moon) combat if wanted. Chu-I Chris McFadden, DCMS ( Miriani_1@yahoo.com or admthorilson@unspacy.org )
-The Lone Star Gunslingers . Based in San Antonio, Texas (USA). Tabletop. You havn't played the best until you've been beat by the Lone Star Gunslingers. Contact Buster at TTigger68@aol.com .
-Stephen Howes . I am looking for opponents to play table top Battletech in the Coventry/ Birmingham/Warwickshire region. So if you fancy a friendly game contact me at stephenhowes@ic24.net .
+Marc Sassoon (Jade Falcon player) - looking for players in and around the West of London. Email e-mail-removed
+Neal (cobra2060) Players wanted in the south west (Bath & Bristol or surrounding areas) for board and card game nights and weekends. Please contact e-mail-removed .
+Chris Skar - Looking for players (PC Gaming) in the Wolverhampton area (UK) have B-Tech, and MECH 2 / Mercs on PC. e-mail-removed
+Chris McFadden - I'd like to find any warriors willing to try a Play-By-Email/ICQ/whathave you, anywhere in the world, or possible tabletoppers in Colorado Springs, Colorado, USA in the next couple of months. Prefer IS vs IS, but will try IS vs Clan if wanted. Also up to net-based MechCommander/Mechwarrior 3 (and/or Pirate's Moon) combat if wanted. Chu-I Chris McFadden, DCMS ( e-mail-removed or e-mail-removed )
+The Lone Star Gunslingers . Based in San Antonio, Texas (USA). Tabletop. You havn't played the best until you've been beat by the Lone Star Gunslingers. Contact Buster at e-mail-removed .
+Stephen Howes . I am looking for opponents to play table top Battletech in the Coventry/ Birmingham/Warwickshire region. So if you fancy a friendly game contact me at e-mail-removed .
 |
 |
 
@@ -2066,8 +2066,8 @@ What is BattleTech? |
 |
 Use this page to find clubs and people in your area who are BattleTech players! To add your club/ name to the list, email me with your contact details. We are looking for BattleTech tabletop players, card players and computer game players - basically anything BattleTech related!
 The Dragons Tears. Based in the Brighton/ Worthing area (UK). Tabletop players - meet most tuesdays and some weekends - see website . Contact Matt or Paul .
-Dublin Games Guild . Anyone in Dublin interested in playing a game of Battletech can come along to the IERNE club on parnell square(opposite the Rememberance Gardens, and up from the Ambassador cinema) on a Wednesday night from 7pm onwards. Just buzz the bar button in the intercom and ask for the Dublin Games Guild. Most weeks we run a 3058 era campaign about the Bird Dog raids on Clan Smoke Jaguar pre Twilight of the Clans, but we play other things as well. Anyone is welcome, newbie or veteran. £1 to join the club, and £1 for each subsequent night's gaming. Contact Lorcan Nagle - Com20066@itcarlow.ie
-Dilbert's Irregulars. MechForce UK chapter. Contact Gareth Smith, 71 Brandon Road, Drimnagh, Dublin 12. Eire. Or email gamersmith@eircom.net
+Dublin Games Guild . Anyone in Dublin interested in playing a game of Battletech can come along to the IERNE club on parnell square(opposite the Rememberance Gardens, and up from the Ambassador cinema) on a Wednesday night from 7pm onwards. Just buzz the bar button in the intercom and ask for the Dublin Games Guild. Most weeks we run a 3058 era campaign about the Bird Dog raids on Clan Smoke Jaguar pre Twilight of the Clans, but we play other things as well. Anyone is welcome, newbie or veteran. £1 to join the club, and £1 for each subsequent night's gaming. Contact Lorcan Nagle - e-mail-removed
+Dilbert's Irregulars. MechForce UK chapter. Contact Gareth Smith, 71 Brandon Road, Drimnagh, Dublin 12. Eire. Or email e-mail-removed
 The Mech Force. Contact Bob Nicholls. 18 Canopus Close, Old Church Estate, Old St. Mellons, Cardiff, CF3 1NR. Email Bob Nicholls
 Decameron Highlanders. Contact Martin Adlem. 9 Bennet Road, Bournemouth, Dorset. BH8 8PR.
 382nd WRG "The Wolfs Whiskers". Contact Jos Williams. 22a Heron Court Road, Charminster, Bournemouth, Dorset. BH9 1DG.
@@ -2082,17 +2082,17 @@ The 13th Warwickshire Wolf Guards. Contact Ian Lyons. 138 Heartland Ave, Wyken, 
 The Lightning Chasers. Contact Detlef Howe. Quellen Strasse 65 45481, Melhiem, Rhur, Germany.
 Tetsubo Grenadiers. Contact Stephen Macrory. 126 Watergate, Old Bawn, Tallaght. Dublin 24. Eire.
 The Weymouth Warlords. Contact Trevor Horobin 35 South Road Weymouth Dorset DT4 9NR. Email Trev Horobin Meet every Sunday 10am to 5pm in the Wyke Regis Community Center, Weymouth.
-Group W RCT (Milwaukee). Contact Bob Kranker. Email contact bobk.gw@grpwrct.com Address: 5859 West Ester Place, Brown Deer, WI 53223. Website: http://www.grpwrct.com Phone: 414-365-9526. We are a Battletech Gaming Group and play miniatures and mechwarrior (not computer) scenarios based in the current universe. We run scenarios at GENCON Game Fair every year. Visit our Website for details.
-Micheal . Looking for players in Holland (Rotterdam). Contact Reality_Check00@hotmail.com
-Breccan Kendall. Looking for tabletop players in Cornwall area. Email: BCKendall@shadowcat.fsnet.co.uk
-Rob West. Looking for players in the Wellingborough area. Email n9801149@hud.ac.uk or mail 24 Poplar Street, Wellingborough, Northants, NN8 4PL.
-The Lone Star Gunslingers . Based in San Antonio, Texas (USA). Tabletop. You havn't played the best until you've been beat by the Lone Star Gunslingers. Contact Buster at TTigger68@aol.com .
-The Knights of the Duchy of Grand Fenwick . The Chapter's location is Fort Lauderdale, Florida. We are board and table top players. Contact gcook2@bellsouth.net . Phone is (954)-572-0194.
-Gordon Smith . Looking for table top players in the Manchester area. Contact gordon.smith3@virgin.net
-Chris 'Skar' Murray Looking for people to play Battletech in the Wolverhampton area. I have just started again, so only have the 4th Edit, Master rules, and the 3025 tech readout. Anyone who wants a game or two, (if I start playing again, I can purchase more stuff) my Email is Chris.murray@cableinet.co.uk and my phone is 01902-835976 (after 8.00pm weekdays).
-James Stevens. Looking for fellow Battletech table top players in the north-west of London. Contact me at elf_hater@hotmail.com
-John S. Any one in the West London area want to meet up and play a few games of battletech or the battletech card game? Contact john_for_real@yahoo.co.uk
-Neil Moulden Looking for players in the Swindon area who like intreasting and challaging games. I play my games at the Swindon and District Wargames club on Wednesday evening from 7pm. We have bar and food facilitys. I also play weekend games so a whole day can be arranged for anyone from another club. Contact neilmoulden@hotmail.com
+Group W RCT (Milwaukee). Contact Bob Kranker. Email contact e-mail-removed Address: 5859 West Ester Place, Brown Deer, WI 53223. Website: http://www.grpwrct.com Phone: 414-365-9526. We are a Battletech Gaming Group and play miniatures and mechwarrior (not computer) scenarios based in the current universe. We run scenarios at GENCON Game Fair every year. Visit our Website for details.
+Micheal . Looking for players in Holland (Rotterdam). Contact e-mail-removed
+Breccan Kendall. Looking for tabletop players in Cornwall area. Email: e-mail-removed
+Rob West. Looking for players in the Wellingborough area. Email e-mail-removed or mail 24 Poplar Street, Wellingborough, Northants, NN8 4PL.
+The Lone Star Gunslingers . Based in San Antonio, Texas (USA). Tabletop. You havn't played the best until you've been beat by the Lone Star Gunslingers. Contact Buster at e-mail-removed .
+The Knights of the Duchy of Grand Fenwick . The Chapter's location is Fort Lauderdale, Florida. We are board and table top players. Contact e-mail-removed . Phone is (954)-572-0194.
+Gordon Smith . Looking for table top players in the Manchester area. Contact e-mail-removed
+Chris 'Skar' Murray Looking for people to play Battletech in the Wolverhampton area. I have just started again, so only have the 4th Edit, Master rules, and the 3025 tech readout. Anyone who wants a game or two, (if I start playing again, I can purchase more stuff) my Email is e-mail-removed and my phone is 01902-835976 (after 8.00pm weekdays).
+James Stevens. Looking for fellow Battletech table top players in the north-west of London. Contact me at e-mail-removed
+John S. Any one in the West London area want to meet up and play a few games of battletech or the battletech card game? Contact e-mail-removed
+Neil Moulden Looking for players in the Swindon area who like intreasting and challaging games. I play my games at the Swindon and District Wargames club on Wednesday evening from 7pm. We have bar and food facilitys. I also play weekend games so a whole day can be arranged for anyone from another club. Contact e-mail-removed
 |
 |
 
@@ -3105,7 +3105,7 @@ Eire, Europe & EEC |
 add £3.50 |
 Rest of World |
 add £5.50 |
-Credit Cards, Postal Orders, Cheques and Banker Drafts are all accepted. Please make cheques payable to MechForce UK. Subscriptions should be sent to MECHFORCE UK, 18 Canopus Street, Old Church Estate, Old St. Mellons, Cardiff, CF3 1NR. or emailed to membership@mechforceuk.org
+Credit Cards, Postal Orders, Cheques and Banker Drafts are all accepted. Please make cheques payable to MechForce UK. Subscriptions should be sent to MECHFORCE UK, 18 Canopus Street, Old Church Estate, Old St. Mellons, Cardiff, CF3 1NR. or emailed to e-mail-removed
 If using a credit card please include card number, expiry date, card type, issue number (if applicable) and signature if sent by mail.
 Don't forget to include you name, address, postcode, telephone number and e-mail address. If joining as a chapter, please include your chapters name and which member is to be the chapter leader. All correspondence will be through the chapter leader. Alternatively, you can use the membership form .
 Please make all payments in UK sterling (£).
@@ -3137,7 +3137,7 @@ What is BattleTech? |
 |
 |
 MechForce UK Membership Form
-In order to join or resub, MechForce will need you to supply the following information. The quickest way is to copy/ paste it into an e-mail. Email should be sent to membership@mechforceuk.org .
+In order to join or resub, MechForce will need you to supply the following information. The quickest way is to copy/ paste it into an e-mail. Email should be sent to e-mail-removed .
 Under the data protection act, MechForce UK guarantees that your personal details will be used soley for our records. Your details will not be passed on to any other company or persons. Your details may be passed on to other MechForce members, ONLY if you indicate your wish for us to do so.
 Name:
 Address:
@@ -3238,7 +3238,7 @@ What is BattleTech? |
 |
 |
 MechForce UK Order Form
-Please print this out to mail it or alternatively, copy/ paste it into an e-mail to orders@mechforceuk.org .
+Please print this out to mail it or alternatively, copy/ paste it into an e-mail to e-mail-removed .
 CODE |
 PRODUCT DESCRIPTION |
 QUANTITY |

@@ -138,7 +138,7 @@ ZIP archive with 28 entries:
 --- Preview: 41748.dat ---
 0 Wedge  2 x  6 Double Left
 0 Name: 41748.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team"
 0 ROTATION CENTER 0 0 0 1 "Custom" 
@@ -163,7 +163,7 @@ ZIP archive with 28 entries:
 --- Preview: 41761.dat ---
 0 Wedge  6 x  8 x  2 Triple Inverted
 0 Name: 41761.dat
-0 Author: Franklin W. Cain (fwcain@yahoo.com)
+0 Author: Franklin W. Cain (e-mail-removed)
 0 Unofficial Part
 0 KEYWORDS curved, rounded, slope, "Star Wars", "Alpha Team", windscreen, canopy
 0 ROTATION CENTER 0 0 0 1 "Custom" 

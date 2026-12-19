@@ -50385,3 +50385,2690 @@ No one online at the moment
 © 2026 - Powered by MVCForum.com
 Close
 
+## Home Defense Meme
+
+- Local file: `pages/solaris7/s7_thread_home-defense-meme.html`
+- Source: http://solaris7.com/thread/home-defense-meme/
+- Live fetch: 20261124175908 UTC
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+TT Battletech
+Fan Fiction
+Home Defense Meme
+Home Defense Meme
+3.2K Views
+Last Post 26 August 2023
+Captain
+posted this
+18 August 2023
+I've seen a few iterations of the "I own a musket for home defense..." meme around the internet, and I decided to adapt it for BattleTech:
+I own an Atlas for home defense, because that's what General Kerensky intended.
+Four pirates break into my hangar. "Curse you, pirate scum!" I yell as I grab my neurohelmet and power up my 'Mech.
+Core the first one with my AC/20; he's dead on the spot.
+Fire my missiles at the second; miss him entirely because they're long-range and nail my lancemate's Wolfhound.
+I have to resort to the booby trap installed in my other lancemate's Stinger. "Surprise, you bastards!" The blast shreds two of them. The explosion and its attendant shrapnel finally set off alarms across the base.
+Charge the last terrified pirate, fists flying, and crush his cockpit. He bleeds out waiting for help that never comes, because he's a pirate, so fuck 'im.
+Ah, just as General Kerensky intended.
+#Permalink
+1
+0
+0
+Liked by
+4 Comments
+Order By:
+Standard |
+Newest |
+Votes
+Warhawk
+posted this
+20 August 2023
+If it were an Orion, then that would for Kerensky... Aaron DeChavelier (?) was the Atlas pilot who opened the way for Kerensky when they assaulted the Usurper's palace.
+#Permalink
+0
+0
+0
+Captain
+posted this
+24 August 2023
+My choice was based on how it was Kerensky, himself, who ordered the creation of the Atlas:
+"A 'Mech as powerful as possible, as impenetrable as possible, and as ugly and foreboding as conceivable, so that fear itself will be our ally."
+#Permalink
+0
+0
+0
+Prince
+posted this
+26 August 2023
+I think it needs more accidental harm or collateral damage to fit the nature of the joke- the OG meme had them firing the cannon loaded with Grapeshot and the shrapnel killing the neighbors dog and blowing out his eardrums if I recall right.
+#Permalink
+0
+0
+0
+Captain
+posted this
+26 August 2023
+- Last edited 26 August 2023
+"...Draw my pistol on the second man. Misses him entirely because it's smoothbore and nail the neighbor's dog..."
+= Fulfilled by the wild LRM flight.
+"...the sound and extra shrapnel set off car alarms..."
+= The booby trap's detonation sets off alarms on the base.
+#Permalink
+0
+0
+0
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close
+
+## Stolen Images
+
+- Local file: `pages/solaris7/s7_thread_stolen-images.html`
+- Source: http://solaris7.com/thread/stolen-images/
+- Live fetch: 20261124175908 UTC
+
+Register
+Log On
+All Categories
+Latest
+Leaderboard
+Activity
+Badges
+Toggle navigation
+Solaris7
+Register
+Log On
+Latest
+Leaderboard
+Activity
+Badges
+Kitchen Sink
+Stolen Images
+Stolen Images
+7.1K Views
+Last Post 03 June 2024
+Thunder
+posted this
+25 June 2018
+- Last edited 25 June 2018
+So the MUL allows you to make custom Alpha strike cards with whatever image you want added in.  But sometimes the link doesn't work.  Thus I shall cheat.  Save the image and repost it here.
+#Permalink
+0
+0
+0
+Attached Files
+20 Comments
+Order By:
+Standard |
+Newest |
+Votes
+Thunder
+posted this
+25 June 2018
+- Last edited 25 June 2018
+Miasma Theme
+#Permalink
+0
+0
+0
+Attached Files
+Prince
+posted this
+30 June 2018
+Great, now that you posted ONE Metal Gear Solid character, all I can think about is putting Big Boss into battletech.
+#Permalink
+0
+0
+0
+Thunder
+posted this
+01 July 2018
+An entire planet of starving artists...  And Google still can't find exactly what I want.
+#Permalink
+0
+0
+0
+icehellion
+posted this
+02 July 2018
+And what do you want?
+#Permalink
+0
+0
+0
+Snowjeepney
+posted this
+02 July 2018
+Beer?
+#Permalink
+0
+0
+0
+Thunder
+posted this
+03 July 2018
+- Last edited 06 July 2018
+Think I was looking for something to represent one of those 100 ton hardened armor monstrosities I tend to drop on people.
+#Permalink
+0
+0
+0
+Attached Files
+Thunder
+posted this
+06 July 2018
+- Last edited 09 July 2018
+And that picture is not as squashed in reality.  That being said...  Light ground support fighter.
+And now to see if I can attach some html files...   Nope
+#Permalink
+0
+0
+0
+Attached Files
+Thunder
+posted this
+15 July 2018
+- Last edited 15 July 2018
+once upon a time my friend decided to port Captain power units into battletech as some form of level 4 force, or as he described it, they are unto the clans as the clans are to the Inner sphere.  Munchin as hell...  Alpha strike gives no shits.  The price is paid....
+#Permalink
+0
+0
+0
+Attached Files
+Thunder
+posted this
+27 July 2018
+- Last edited 27 July 2018
+"Omni tanks"
+#Permalink
+0
+0
+0
+Attached Files
+Thunder
+posted this
+30 July 2018
+- Last edited 30 July 2018
+Badb
+#Permalink
+0
+0
+0
+Attached Files
+Thunder
+posted this
+07 August 2018
+- Last edited 07 August 2018
+Sekhmet
+#Permalink
+0
+0
+0
+Attached Files
+Thunder
+posted this
+19 February 2019
+- Last edited 19 February 2019
+Relentless.  Because flying bricks.
+#Permalink
+0
+0
+0
+Attached Files
+icehellion
+posted this
+26 February 2019
+Because flying bricks.
+Give me enough thrust powers and I will make bricks fly.
+#Permalink
+0
+0
+0
+Thunder
+posted this
+26 February 2019
+Which is very very true in battletech. Spheroid dropships come to mind.
+Though in this case its those 100 ton fighters with near max armor i use. Hell you're one of the few people to actually face them in battle Ice Hellion.
+#Permalink
+0
+0
+0
+icehellion
+posted this
+28 February 2019
+Which is very very true in battletech. Spheroid dropships come to mind. Though in this case its those 100 ton fighters with near max armor i use. Hell you're one of the few people to actually face them in battle Ice Hellion.
+And I am no Aerospace player
+#Permalink
+0
+0
+0
+Thunder
+posted this
+01 March 2019
+You're more experienced then most players.  Plus you won a few games.  I think your fundamentals were better then mine, but I compensate with optimized designs.
+#Permalink
+0
+0
+0
+Thunder
+posted this
+15 May 2019
+- Last edited 15 May 2019
+derived stolen images...  aka alpha strike cards i've been making.
+#Permalink
+0
+0
+0
+Attached Files
+Thunder
+posted this
+20 June 2019
+- Last edited 20 June 2019
+Dropships.  Made the cards about 2 years ago.  Need a source I can link.
+#Permalink
+0
+0
+0
+Attached Files
+Thunder
+posted this
+31 August 2019
+- Last edited 31 August 2019
+More flying things.
+#Permalink
+0
+0
+0
+Attached Files
+Thunder
+posted this
+03 June 2024
+- Last edited 03 June 2024
+#Permalink
+0
+0
+0
+Attached Files
+Change Language
+English (United Kingdom)
+English (United States)
+Categories
+All Categories
+TT Battletech
+General Battletech Discussions
+Unit Design and Development
+Role Playing
+Fan Fiction
+Miniatures Painting and Modeling
+Artwork
+Website
+Bug Reports
+Feature Requests
+Kitchen Sink
+Search
+Go
+Popular Tags
+custom-design 17
+custom-mech 8
+omnimech 6
+project-chihuahua 6
+mech 5
+alpha-strike 5
+armory 5
+primitive 4
+hegemony-armed-forces 3
+battlemech 3
+test 3
+munchtek 3
+solaris-7 2
+clan 2
+tripod 2
+naval 2
+protomech 2
+apc 2
+upgrade 2
+sub-capital 2
+Hot Topics
+1
+Princely Products for your Personal, potential power- Prince's Designs megathread
+2
+Solaris7 Discussion
+3
+If you read, you post!
+4
+Lost all files
+5
+Test Design Post
+Our 137 members have posted 1453 times in 184 discussions
+Latest Members:
+Members Currently Online:
+No one online at the moment
+© 2026 - Powered by MVCForum.com
+Close
+
+## Fabrizo's list of designs from the old Solaris 7
+
+- Local file: `pages/solaris7/s7_fabrizo_design_list_20261218.csv`
+- Source: https://docs.google.com/spreadsheets/d/1Hie0ngdDFOdzvLmcfB3s_ApbrgYy-7a0Gk1mK8H4jV4/export?format=csv
+- Live fetch: 20261219042254 UTC
+
+Inner Sphere,,,,,
+Designer/Armory,,Unit,,Tons,Notes
+Apharmd Industries,,CLGR-19 Challenger,,80,Full Fluff
+Carthage Mechworks (?),,DRD-NGHT-2 Dreadnaught,,100,Full Fluff
+Carthage Mechworks (?),,KR-6Y Kriger,,70,Full Fluff
+Cmdr_Kronos_Riker,,MGTRN2-O Megatron Omni,,80,
+Cumberland Industries (?),,STF-3E Starfire,,60,Full Fluff
+Cypher,,RDC-24 Raydric,,55,Full Fluff
+Cypher (Azkaiel),,MNT-8H Minotaur,,75,Full Fluff
+Cypher (Azkaiel),,STB-7H Stormblade,,95,Full Fluff
+Gauntlet,,BAL-1ROG Balrog,,90,
+Gauntlet,,SFX-2 Silver Fox,,35,
+Ghost Bear,,King Crab X,,100,
+Ghost Bear,,RGN-1 Reign,,50,
+Ice Hellion,,HKA-26 Hoppakontista,,45,
+Ice Hellion,,SK-8 Shere Khan,,35,
+Knightmare,,DNG-1M Dangmar,,50,
+Lonely Coyote,,ECL-P3 Eclipse,,70,
+Lonely Coyote,,EHZ-1N Event Horizon,,100,
+Lonely Coyote,,GHO-5T Phantom,,50,
+Lonely Coyote,,GMB-1T Gambit,,55,
+Lonely Coyote,,PCH-3R Poacher,,25,
+Lycaon,,HR-1 Harrier,,75,Full Fluff
+Lycaon (maybe),,LGR-2G Legionnaire,,75,
+MadlizardX,,C1-TD Citadel,,100,
+MadlizardX,,DST-42 Duster,,75,
+MadlizardX,,MUN-4N3 Mundane,,60,
+MadlizardX,,RO-1K Rook,,100,
+OdMagnus,,JB-X-A5 Moose,,55,
+Prometheus Fire,,DEST_D Destroyer,,55,
+Rage Mage (aka Vilkata),,VMX-1 Barfight,,65,
+Samak,,DK-02C Dirk,,35,
+Samak,,GY-01 Guan-Yu,,100,
+Samak,,ORC-4K Orc,,50,
+Samak,,TBN-03C Tibune,,70,
+Stolen Thunder,,BRD-3E Broadsword,,45,
+Super Pika,,WLAS-1 Weasel,,80,
+Thunder,,BMT-17 Battle Mallet,,40,
+Thunder,,Mk.1 Eviscerator,,95,
+Thunder,,Mk.2 Eviscerator,,95,
+Unknown,,AS-5TR Panesthelia,,100,
+Unknown,,BHT-822 Braveheart,,95,
+Unknown,,BR-2 Bear,,85,
+Unknown,,CVT-1 Civet,,45, 
+Unknown,,DGN-F1R Dragon Fire,,100,
+Unknown,,DrgnKllr St. George,,70,
+Unknown,,FR-7Y Fury,,55,
+Unknown,,GOL-2H Goliath,,100,
+Unknown,,GTH-1 Goth,,30,
+Unknown,,HRC-3N Hurricane,,75,
+Unknown,,HS-9H Hoplomachus,,90,
+Unknown,,JCK-3B Jack,,50,
+Unknown,,KFH-1M Keflah,,75,
+Unknown,,KTSN-PPC Knight That Says Ni,,100,
+Unknown,,LBR-1T Liberator,,65,
+Unknown,,LSHT-1 LongShot,,70,
+Unknown,,LSM-17 Destard,,35,
+Unknown,,LT1 LightHolder,,55,
+Unknown,,LTB-1 Lightbringer,,75,
+Unknown,,MB-1A Mobius,,75,
+Unknown,,MON-69 Mongoose II,,50,"Comment that it was designed for ""SnowMongoose"""
+Unknown,,N-CHS Knight,,55,
+Unknown,,PYT-H5 Pythos,,100,
+Unknown,,RDN-3K Raiden,,85,
+Unknown,,SBR-1HM Stormbringer,,80,
+Unknown,,SDR-7A2 Recluse,,35,
+Unknown,,SHM-1L/P Smoke Hawk,,45,
+Unknown,,SHM-2St.I Smoke Hawk,,45,
+Unknown,,SIMP-1A Simplicity,,30,
+Unknown,,SKL-1 Skylight,,35,
+Unknown,,STC-3V Striker,,80,Full Fluff
+Unknown,,TDR-LX Lux,,65,
+Unknown,,TGG-3R Bengal,,75,
+Unknown,,TRN-C3 Trounce,,35,
+Unknown,,UL-2DE Marzipan,,30,
+Unknown,,V-2AX Vex,,55,
+Unknown,,VPA-2X Vespa,,25,
+Unknown,,WW-04 WW Light,,35,
+Unknown,,ZYH-1X Zyheyic,,30,
+Vejut,,CTH-3N Cthulu,,55,
+Viscount Ernst Wagner,,PXH-1DK-VW Phoenix Hawk,,45,Full Fluff
+Warhawk,,DRG-1D Drake,,45,
+Warhawk,,KN-5MAE Knightmare (Refit),,75,
+Warhawk,,MAD-A20 Invader,,85,
+Warhawk,,QKD-4QD Quickdraw,,65,
+Warhawk,,SCP-1A Scipio,,45,
+,,,,,
+Clan,,,,,
+Designer/Armory,,Unit,,Tons,Notes
+Cypher,,APO-02 Apocalypse Mk II,,100,Some Fluff
+Cypher (Azkaiel),,ThunderStrike,,80,Very Limited Fluff
+Thunder,,Obsidian Idol,,100,Full Fluff. Omni w/ 7 Configs
+Thunder,,OKS Prime,,100,
+Unknown,,Munchy Mechy,,75,
+Unknown,,Munchy Mechy 2,,95,
+Unknown,,Sagittaire C,,95,
+Unknown,,Shadow Hawk Special,,55,
+Unknown,,Snow Owl,,65,
+
+## Lionel Industries (armory of LoneWolf)
+
+- Local file: `pages/solaris7/s7_lionel_armory_20000607.html`
+- Source: http://www.solaris7.com:80/armory/armoryinfo.asp?ID=178
+- Wayback capture: 20000607035006
+
+|
+|
+|
+|
+Lionel Industries |
+President:
+LoneWolf
+Location:
+Unknown |
+|
+Lionel Industries, located in the now-Chaos
+March, was established in 3029 as a small
+civilian-vehicle company. In the following
+years, the company has grown to include many
+lines of military production as well as the
+civilian vehicles. It is our purpose to come
+out with quality designs and cheap units
+(usually not both at the same time). We now
+have a working orbital shipyard for producing
+the various dropships, jumpships, and warships
+that everyone is clamoring for. The ProtoMech
+designs that are available here do not come
+out into production until 3090. I figure that
+the Inner Sphere will have been able to reverse
+engineer the Clan ProtoMechs by that time.
+You can also visit the main offices in the Chaos March.
+As of 12/16/3062, Lionel Industries and Rare
+BattleMechs Unlimited have merged. It has now
+become a subsidiary of Lionel Industries.
+|
+|
+|
+BattleMechs - OLD |
+BattleMech Name |
+Tons |
+Files |
+Review? |
+|
+Flinn FLN-1 |
+20T |
+|
+3 |
+Yellowjacket YLJ-1 |
+20T |
+|
+2 |
+Green Hornet GRH-1 |
+20T |
+|
+3 |
+Scouter SCT-2A |
+25T |
+|
+4 |
+Tocscout TCT-1 |
+30T |
+|
+4 |
+Blackguard BLGD-3 |
+30T |
+|
+3 |
+Gremlin GRM-9 |
+30T |
+|
+2 |
+Hollander II BZK-F5 |
+35T |
+|
+5 |
+Goblin GBL-2 |
+35T |
+|
+4 |
+Brown Spider BOS-1A |
+35T |
+|
+4 |
+Prometheus PRM-1H |
+40T |
+|
+3 |
+Shortbow STB-1 |
+40T |
+|
+3 |
+Taipan TAI-1 |
+40T |
+|
+3 |
+Hempsted HSD-1 |
+40T |
+|
+4 |
+SecurityMech SMT-1B |
+45T |
+|
+4 |
+SkyFalcon SKF-1 |
+45T |
+|
+2 |
+Hobgoblin HBG-2 |
+45T |
+|
+3 |
+Dragon Claw DRC-2L |
+50T |
+|
+4 |
+Seraph TRS-1 |
+50T |
+|
+4 |
+Tocseil TCS-1 |
+50T |
+|
+3 |
+Boomslang BOM-1 |
+50T |
+|
+2 |
+Ringhals RGH-1 |
+50T |
+|
+4 |
+Blitzkrieg BTZ-3G |
+50T |
+|
+3 |
+Killer Bee KLB-1 |
+50T |
+|
+2 |
+Badger BDG-1 |
+50T |
+|
+3 |
+Nova NV-1A |
+50T |
+|
+4 |
+Storm Crow STM-1D |
+55T |
+|
+5 |
+Sphinx SPX-1 |
+55T |
+|
+2 |
+Denko DNO-1 |
+60T |
+|
+4 |
+Sniper SPE-1A |
+60T |
+|
+4 |
+Tiger Fang TGF-1G |
+65T |
+|
+2 |
+Thunderer TND-70 |
+65T |
+|
+3 |
+Onager ONG-3s |
+65T |
+|
+4 |
+Cannoneer CAN-1 |
+65T |
+|
+3 |
+Seraph TRS-2 |
+70T |
+|
+3 |
+Templar TMP-1R |
+70T |
+|
+3 |
+Tockris TCK-1 |
+70T |
+|
+2 |
+Battleaxe BTX-1 |
+70T |
+|
+3 |
+Typhoon TYH-A22 |
+75T |
+|
+4 |
+Mamoru MAR-A1 |
+75T |
+|
+4 |
+Orc OR-2C |
+75T |
+|
+4 |
+Gargoyle GRG-1F |
+80T |
+|
+2 |
+VertiMech VRT-C |
+80T |
+|
+|
+VertiMech VRT-D |
+80T |
+|
+|
+VertiMech VRT-K |
+80T |
+|
+|
+VertiMech VRT-M |
+80T |
+|
+|
+VertiMech VRT-S |
+80T |
+|
+3 |
+Warhawk WAH-1K |
+85T |
+|
+3 |
+Highlander III HGN-741 |
+90T |
+|
+4 |
+Lion Crab LCR-000 |
+90T |
+|
+4 |
+Lion Crab LCR-001 |
+90T |
+|
+3 |
+Seraph TSR-3 |
+90T |
+|
+4 |
+|
+ProtoMechs |
+Protomech Name |
+Version |
+Tons |
+Review? |
+|
+Scout |
+1 |
+2T |
+1 |
+Fire Ant |
+1 |
+3T |
+4 |
+Poison Frog |
+1 |
+5T |
+|
+Little Dragon |
+LD-1 |
+5T |
+5 |
+Termite |
+1 |
+7T |
+|
+Azteca Ant |
+AA-1 |
+8T |
+|
+|
+Fighters |
+Fighter Name |
+Version |
+Tons |
+Review? |
+|
+Flying Pirahna |
+FLP-1 |
+20T |
+|
+Guardian (conv.) |
+GDR-1 |
+20T |
+|
+Alpha class Starfury |
+StF-A |
+35T |
+|
+Delta class Starfury |
+StF-D |
+35T |
+|
+Weller |
+WLR-1A |
+40T |
+|
+Marauder Fighter-Bomber(conv.) |
+MFB-1 |
+50T |
+|
+|
+Vehicles |
+Vehicle Name |
+Version |
+Tons |
+Review? |
+|
+Civil Transport |
+CIV-24 |
+5T |
+5 |
+Hovercar |
+CIV-26 |
+10T |
+4 |
+Freight Truck |
+CIV-25 |
+15T |
+5 |
+Fireclaw Flame Tank |
+FFT-1 |
+15T |
+4 |
+Combat Bulldozer |
+CB-1 |
+25T |
+3 |
+Cargo Skiff |
+CIV-28 |
+30T |
+5 |
+Rhino |
+RHO-1 |
+35T |
+3 |
+Whirlwind |
+WRH-1 |
+35T |
+4 |
+Razorback |
+RZB-1 |
+35T |
+3 |
+Predator |
+PDT-1 |
+35T |
+5 |
+Light Armor Vehicle |
+LAV-B1 |
+40T |
+5 |
+Aegis |
+AE-4 |
+50T |
+5 |
+Aegis |
+AE-4A |
+50T |
+5 |
+Aegis |
+AE-5 |
+50T |
+5 |
+Demolisher |
+DMR-1 |
+50T |
+4 |
+Lionel Pro |
+LPr-1 |
+50T |
+5 |
+Hierophant Mortar Carrier |
+HMC-1 |
+70T |
+5 |
+Hydra AA Platform |
+HAAP-1 |
+75T |
+4 |
+Manticore Missile Carrier |
+MMC-1 |
+75T |
+5 |
+|
+Spaceships |
+Ship Name |
+Version |
+Tech |
+|
+Corianon |
+COR-1 |
+Standard |
+Carivima Bulk Cruiser |
+CRV-1CR |
+Standard |
+|
+Weapons |
+Weapon Name |
+Usage |
+Review? |
+|
+Pulse Cannon |
+BattleMech |
+|
+Multihead Rocket Launcher |
+BattleMech |
+|
+MicroMissile LRM-5 |
+BattleMech |
+|
+MicroMissile LRM-10 |
+BattleMech |
+|
+MicroMissile LRM-15 |
+BattleMech |
+|
+MicroMissile LRM-20 |
+BattleMech |
+|
+Firebolt Missile Launcher |
+BattleMech |
+|
+Sniper Rifle |
+BattleMech |
+|
+45mm Chain Gun |
+BattleMech |
+|
+Fire Blossom (Small) |
+Naval |
+|
+Fire Blossom (Large) |
+Naval |
+|
+|
+Warrior Reviews |
+Post Review |
+|
+sremmos
+12/18/99 1:35:26 AM |
+Rating 3
+|
+|
+One question... Can I buy a train from you? |
+|
+|
+Weasel
+10/6/99 3:47:42 PM |
+Rating 3
+|
+|
+There's some worthwhile equipment here...unfortunately,
+there's a bit of repitition, or in some cases, an exact
+copy of an existing design. No errors to speak of.
+Serviceable fluff, but no valid reasoning for the amount of
+designs. No logo either, but what the heck... |
+|
+|
+|
+Overall Rating
+3   |
+
+## Lionel Industries BattleMechs, page 1
+
+- Local file: `pages/solaris7/s7_lionel_mechs_page1_2000.html`
+- Source: http://www.solaris7.com:80/btech/mechlist.asp?rs_PagingMove=PageNum&PageNum=1&Action=Move&CompanyID=178&Update=
+- Wayback capture: 20001119152700
+
+|
+|
+|
+|
+1
+2
+3
+|
+Next 20 >>
+|
+|
+Custom Inner Sphere |
+Search in upper left corner! |
+BattleMech Name |
+Tons |
+Armory |
+Files |
+Rating |
+|
+Flinn FLN-1 |
+20T |
+Y |
+|
+3 |
+Green Hornet GRH-1 |
+20T |
+Y |
+|
+3 |
+Yellowjacket YLJ-1 |
+20T |
+Y |
+|
+2 |
+Scouter SCT-2A |
+25T |
+Y |
+|
+4 |
+Blackguard BLGD-3 |
+30T |
+Y |
+|
+3 |
+Gremlin GRM-9 |
+30T |
+Y |
+|
+2 |
+Tocscout TCT-1 |
+30T |
+Y |
+|
+4 |
+Brown Spider BOS-1A |
+35T |
+Y |
+|
+4 |
+Goblin GBL-2 |
+35T |
+Y |
+|
+4 |
+Hollander II BZK-F5 |
+35T |
+Y |
+|
+5 |
+Hempsted HSD-1 |
+40T |
+Y |
+|
+4 |
+Prometheus PRM-1H |
+40T |
+Y |
+|
+3 |
+Shortbow STB-1 |
+40T |
+Y |
+|
+3 |
+Taipan TAI-1 |
+40T |
+Y |
+|
+3 |
+Hobgoblin HBG-2 |
+45T |
+Y |
+|
+3 |
+SecurityMech SMT-1B |
+45T |
+Y |
+|
+4 |
+SkyFalcon SKF-1 |
+45T |
+Y |
+|
+2 |
+Badger BDG-1 |
+50T |
+Y |
+|
+3 |
+Blitzkrieg BTZ-3G |
+50T |
+Y |
+|
+3 |
+Boomslang BOM-1 |
+50T |
+Y |
+|
+2 |
+|
+1
+2
+3
+|
+Next 20 >>
+|
+|
+|
+
+## Lionel Industries BattleMechs, page 2
+
+- Local file: `pages/solaris7/s7_lionel_mechs_page2_2000.html`
+- Source: http://www.solaris7.com:80/btech/mechlist.asp?rs_PagingMove=PageNum&PageNum=2&Action=Move&CompanyID=178&Update=
+- Wayback capture: 20001119174700
+
+|
+|
+|
+|
+1
+2
+3
+|
+Next 20 >>
+|
+|
+Custom Inner Sphere |
+Search in upper left corner! |
+BattleMech Name |
+Tons |
+Armory |
+Files |
+Rating |
+|
+Dragon Claw DRC-2L |
+50T |
+Y |
+|
+4 |
+Killer Bee KLB-1 |
+50T |
+Y |
+|
+2 |
+Nova NV-1A |
+50T |
+Y |
+|
+4 |
+Ringhals RGH-1 |
+50T |
+Y |
+|
+4 |
+Seraph TRS-1 |
+50T |
+Y |
+|
+4 |
+Tocseil TCS-1 |
+50T |
+Y |
+|
+3 |
+Sphinx SPX-1 |
+55T |
+Y |
+|
+2 |
+Storm Crow STM-1D |
+55T |
+Y |
+|
+5 |
+Denko DNO-1 |
+60T |
+Y |
+|
+4 |
+Sniper SPE-1A |
+60T |
+Y |
+|
+4 |
+Cannoneer CAN-1 |
+65T |
+Y |
+|
+3 |
+Onager ONG-3s |
+65T |
+Y |
+|
+4 |
+Thunderer TND-70 |
+65T |
+Y |
+|
+3 |
+Tiger Fang TGF-1G |
+65T |
+Y |
+|
+2 |
+Battleaxe BTX-1 |
+70T |
+Y |
+|
+3 |
+Seraph TRS-2 |
+70T |
+Y |
+|
+3 |
+Templar TMP-1R |
+70T |
+Y |
+|
+3 |
+Tockris TCK-1 |
+70T |
+Y |
+|
+3 |
+Mamoru MAR-A1 |
+75T |
+Y |
+|
+4 |
+Orc OR-2C |
+75T |
+Y |
+|
+4 |
+|
+1
+2
+3
+|
+Next 20 >>
+|
+|
+|
+
+## Lionel Industries BattleMechs, page 3
+
+- Local file: `pages/solaris7/s7_lionel_mechs_page3_2000.html`
+- Source: http://www.solaris7.com:80/btech/mechlist.asp?rs_PagingMove=PageNum&PageNum=3&Action=Move&CompanyID=178&Update=
+- Wayback capture: 20001119185700
+
+|
+|
+|
+|
+1
+2
+3
+|
+|
+|
+Custom Inner Sphere |
+Search in upper left corner! |
+BattleMech Name |
+Tons |
+Armory |
+Files |
+Rating |
+|
+Typhoon TYH-A22 |
+75T |
+Y |
+|
+4 |
+Gargoyle GRG-1F |
+80T |
+Y |
+|
+2 |
+VertiMech VRT-C |
+80T |
+Y |
+|
+|
+VertiMech VRT-D |
+80T |
+Y |
+|
+|
+VertiMech VRT-K |
+80T |
+Y |
+|
+|
+VertiMech VRT-M |
+80T |
+Y |
+|
+|
+VertiMech VRT-S |
+80T |
+Y |
+|
+3 |
+Warhawk WAH-1K |
+85T |
+Y |
+|
+3 |
+Highlander III HGN-741 |
+90T |
+Y |
+|
+4 |
+Lion Crab LCR-000 |
+90T |
+Y |
+|
+4 |
+Lion Crab LCR-001 |
+90T |
+Y |
+|
+3 |
+Seraph TSR-3 |
+90T |
+Y |
+|
+4 |
+|
+1
+2
+3
+|
+|
+|
+|
+
+## Lionel Industries vehicles
+
+- Local file: `pages/solaris7/s7_lionel_vehicles_2000.html`
+- Source: http://www.solaris7.com:80/vehicles/vehiclelist.asp?CompanyID=178
+- Wayback capture: 20001118231100
+
+|
+|
+|
+|
+|
+Custom Inner Sphere |
+Search in upper left corner! |
+Vehicle Name |
+Tons |
+Armory |
+Rating |
+|
+Civil Transport CIV-24 |
+5T |
+Y |
+5 |
+Hovercar CIV-26 |
+10T |
+Y |
+4 |
+Fireclaw Flame Tank FFT-1 |
+15T |
+Y |
+4 |
+Freight Truck CIV-25 |
+15T |
+Y |
+5 |
+Combat Bulldozer CB-1 |
+25T |
+Y |
+3 |
+Cargo Skiff CIV-28 |
+30T |
+Y |
+5 |
+Predator PDT-1 |
+35T |
+Y |
+5 |
+Razorback RZB-1 |
+35T |
+Y |
+3 |
+Rhino RHO-1 |
+35T |
+Y |
+3 |
+Whirlwind WRH-1 |
+35T |
+Y |
+4 |
+Light Armor Vehicle LAV-B1 |
+40T |
+Y |
+5 |
+Aegis AE-4 |
+50T |
+Y |
+5 |
+Aegis AE-4A |
+50T |
+Y |
+5 |
+Aegis AE-5 |
+50T |
+Y |
+5 |
+Demolisher DMR-1 |
+50T |
+Y |
+4 |
+Lionel Pro LPr-1 |
+50T |
+Y |
+5 |
+Hierophant Mortar Carrier HMC-1 |
+70T |
+Y |
+5 |
+Hydra AA Platform HAAP-1 |
+75T |
+Y |
+4 |
+Manticore Missile Carrier MMC-1 |
+75T |
+Y |
+5 |
+|
+|
+
+## Lionel Industries fighters
+
+- Local file: `pages/solaris7/s7_lionel_fighters_2000.html`
+- Source: http://www.solaris7.com:80/aero/aerolist.asp?CompanyID=178
+- Wayback capture: 20000415032436
+
+|
+|
+|
+|
+Custom Inner Sphere |
+|
+Flying Pirahna |
+FLP-1 |
+20T |
+|
+Guardian (conv.) |
+GDR-1 |
+20T |
+|
+Alpha class Starfury |
+StF-A |
+35T |
+|
+Delta class Starfury |
+StF-D |
+35T |
+|
+Weller |
+WLR-1A |
+40T |
+|
+Marauder Fighter-Bomber(conv.) |
+MFB-1 |
+50T |
+|
+|
+|
+
+## Lionel Industries protomechs
+
+- Local file: `pages/solaris7/s7_lionel_protomechs_2000.html`
+- Source: http://www.solaris7.com:80/protomechs/protolist.asp?CompanyID=178
+- Wayback capture: 20000419162851
+
+|
+|
+|
+|
+Custom Clan |
+|
+Scout
+|
+1 |
+2T |
+1 |
+Fire Ant
+|
+1 |
+3T |
+4 |
+Little Dragon
+|
+LD-1 |
+5T |
+5 |
+Poison Frog
+|
+1 |
+5T |
+|
+Termite
+|
+1 |
+7T |
+|
+Azteca Ant
+|
+AA-1 |
+8T |
+|
+|
+|
+
+## Lionel Industries ships
+
+- Local file: `pages/solaris7/s7_lionel_ships_2000.html`
+- Source: http://www.solaris7.com:80/ships/shiplist.asp?CompanyID=178
+- Wayback capture: 20001002204120
+
+|
+|
+|
+|
+|
+|
+|
+Jumpships |
+|
+|
+|
+Corianon |
+COR-1 |
+Standard |
+|
+Warships |
+|
+|
+Carivima Bulk Cruiser |
+CRV-1CR |
+Standard |
+|
+|
+
+## Lionel Industries weapons
+
+- Local file: `pages/solaris7/s7_lionel_weapons_2000.html`
+- Source: http://www.solaris7.com:80/weapons/weaponlist.asp?CompanyID=178
+- Wayback capture: 20000417204846
+
+|
+|
+Custom Weapons |
+|
+Name |
+Heat |
+Damage |
+Type |
+|
+45mm Chain Gun |
+3 |
+3 |
+BattleMech |
+|
+|
+Fire Blossom (Large) |
+0 |
+20/grenade |
+Naval |
+|
+Fire Blossom (Small) |
+0 |
+10/grenade |
+Naval |
+|
+|
+Firebolt Missile Launcher |
+4 |
+8 |
+BattleMech |
+|
+MicroMissile LRM-10 |
+6 |
+1/m |
+BattleMech |
+|
+MicroMissile LRM-15 |
+7 |
+1/m |
+BattleMech |
+|
+MicroMissile LRM-20 |
+9 |
+1/m |
+BattleMech |
+|
+MicroMissile LRM-5 |
+3 |
+1/m |
+BattleMech |
+|
+Multihead Rocket Launcher |
+3 |
+2/missile |
+BattleMech |
+|
+Pulse Cannon |
+8 |
+12 |
+BattleMech |
+|
+Sniper Rifle |
+5 |
+3 |
+BattleMech |
+|
+|
+|
+
+## Corianon COR-1
+
+- Local file: `pages/solaris7/s7_lionel_ship_corianon.html`
+- Source: http://www.solaris7.com:80/ships/shipinfo.asp?ID=152
+- Wayback capture: 20000622073036
+
+Corianon Class Jumpship
+Designer: e-mail-removed
+Tech: Standard
+Introduced: 3051
+Mass: 100000 tons
+Length: 313 meters
+Width: 46 meters
+Height: 40 meters
+Sail Diameter: 878 meters
+Fuel: 120 tons tons
+Tons/Burn-day: 11.85
+Safe Thrust: 0.4
+Maximum Thrust:
+Sail Integrity: 3
+KF Drive Integrity: 3
+Heat Sinks: 114
+Structural Integrity: 1
+Armor
+Fore: 13
+Fore-Sides: 11
+Aft-Sides: 11
+Aft: 9
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+PPC |
+60 |
+1 |
+1 |
+- |
+- |
+- |
+AL |
+Laser |
+24 |
+1 |
+1 |
+- |
+- |
+- |
+AL |
+Laser |
+12 |
+1 |
+- |
+- |
+- |
+- |
+AR |
+Laser |
+24 |
+1 |
+1 |
+- |
+- |
+- |
+AR |
+Laser |
+12 |
+1 |
+- |
+- |
+- |
+- |
+FL |
+Laser |
+16 |
+1 |
+1 |
+- |
+- |
+- |
+FL |
+Laser |
+12 |
+1 |
+- |
+- |
+- |
+- |
+FR |
+Laser |
+16 |
+1 |
+1 |
+- |
+- |
+- |
+FR |
+Laser |
+12 |
+1 |
+- |
+- |
+- |
+- |
+Nose |
+NL |
+52 |
+7 |
+7 |
+7 |
+- |
+- |
+Nose |
+PPC |
+30 |
+2 |
+2 |
+2 |
+- |
+- |
+Nose |
+Laser |
+9 |
+1 |
+- |
+- |
+- |
+- |
+Cargo: 274 tons
+Bay 1:
+Cargo
+(2)
+2
+Door(s)
+Bay 2:
+N/A
+()
+0 Door(s)
+Bay 3:
+N/A
+()
+0 Door(s)
+Dropship Capacity: 0
+Grav Deck: 1
+Escape Pods: 0
+Life Boats: 0
+Crew: 0
+Armament
+1 NL/35
+2 ER PPCs
+6 PPCs
+10 Large Lasers
+17 Medium Lasers
+Notes: The Corianon is an attempt to make a Combat Jumpship. This particular model is in the corvette class for warships and is built for anti-fighter/anti-dropship roles for planetary defense, fleet escort, and to accompany warships that do not have anti-fighter capabilities. It carries many different energy weapons for it's anti-fighter role. For dropships and larger targets we were able to fit an NL/35 capital laser onto the nose. This provides it with a formidable armament for it's size.
+History: From 3051 to 3060, 20 of these ships have been finished, with three remaining with our factory center for defense. So far, we are unable to fill out orders for this ship and are planning an extension to the shipyards.
+
+## Carivima Bulk Cruiser CRV-1CR
+
+- Local file: `pages/solaris7/s7_lionel_ship_carivima.html`
+- Source: http://www.solaris7.com:80/ships/shipinfo.asp?ID=175
+- Wayback capture: 20001030070754
+
+Carivima Bulk Cruiser Class Warship
+Designer: e-mail-removed
+Tech: Standard
+Introduced: 3060
+Mass: 850000 tons
+Length: 824 meters
+Width: 240 meters
+Height: 266 meters
+Sail Diameter: 1325 meters
+Fuel: 4000 tons
+Tons/Burn-day: 39.52
+Safe Thrust: 6
+Maximum Thrust: 9
+Sail Integrity: 5
+KF Drive Integrity: 17
+Heat Sinks: 2000
+Structural Integrity: 65
+Armor
+Fore: 164
+Fore-Sides: 151
+Aft-Sides: 140
+Aft: 138
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+NL |
+104 |
+2 |
+2 |
+2 |
+- |
+- |
+Aft |
+NPPC |
+540 |
+4 |
+4 |
+4 |
+4 |
+- |
+Aft |
+Laser |
+80 |
+10 |
+- |
+- |
+- |
+Y |
+AL |
+NAC |
+30 |
+1 |
+1 |
+1 |
+- |
+- |
+AL |
+Barracuda |
+40 |
+4 |
+4 |
+4 |
+4 |
+Y |
+AL |
+NL |
+255 |
+3 |
+3 |
+3 |
+3 |
+- |
+AL |
+Laser |
+80 |
+10 |
+- |
+- |
+- |
+Y |
+AR |
+NAC |
+30 |
+1 |
+1 |
+1 |
+- |
+- |
+AR |
+Barracuda |
+40 |
+4 |
+4 |
+4 |
+4 |
+Y |
+AR |
+NL |
+255 |
+3 |
+3 |
+3 |
+3 |
+- |
+AR |
+Laser |
+80 |
+10 |
+- |
+- |
+- |
+Y |
+FL |
+NL |
+210 |
+2 |
+2 |
+2 |
+- |
+- |
+FL |
+NAC |
+170 |
+2 |
+2 |
+2 |
+- |
+- |
+FL |
+Laser |
+80 |
+10 |
+- |
+- |
+- |
+Y |
+FR |
+NL |
+210 |
+2 |
+2 |
+2 |
+- |
+- |
+FR |
+NAC |
+170 |
+2 |
+2 |
+2 |
+- |
+- |
+FR |
+Laser |
+80 |
+10 |
+- |
+- |
+- |
+Y |
+LBS |
+NL |
+208 |
+4 |
+4 |
+4 |
+- |
+- |
+LBS |
+NPPC |
+210 |
+2 |
+2 |
+2 |
+- |
+- |
+LBS |
+Laser |
+80 |
+10 |
+- |
+- |
+- |
+Y |
+Nose |
+NL |
+340 |
+4 |
+4 |
+4 |
+4 |
+- |
+Nose |
+NPPC |
+225 |
+1 |
+1 |
+1 |
+1 |
+- |
+Nose |
+Shark |
+30 |
+2 |
+2 |
+2 |
+2 |
+Y |
+Nose |
+Laser |
+80 |
+10 |
+- |
+- |
+- |
+Y |
+RBS |
+NL |
+208 |
+4 |
+4 |
+4 |
+- |
+- |
+RBS |
+NPPC |
+210 |
+2 |
+2 |
+2 |
+- |
+- |
+RBS |
+Laser |
+80 |
+10 |
+- |
+- |
+- |
+Y |
+Cargo: 2499.5 tons
+Bay 1:
+Cargo
+(1)
+1
+Door(s)
+Bay 2:
+Small Craft
+(4)
+4 Door(s)
+Bay 3:
+Fighters
+(6)
+2 Door(s)
+Dropship Capacity: 18
+Grav Deck: 3
+Escape Pods: 0
+Life Boats: 50
+Crew: 300
+Armament
+20 NL/35s
+10 NL/55s
+2 NAC/10s
+4 NAC/25s
+8 Barracuda Launchers
+2 White Shark Launchers
+4 Light NPPCs
+4 Medium NPPCs
+1 Heavy NPPC
+80 Large Lasers
+Ammo NAC/10-400 tons(2000 shots)
+Ammo NAC/25-6000 tons(1000 shots)
+Ammo Barracuda-3000 tons(100 shots)
+Ammo White Shark-4000 tons(100 shots)
+Notes: The Carivima Bulk Cruiser is our
+premier warship. It has the capacity to
+destroy ships, be a launching point for
+invasions, carry up to three regiments
+(90 points of marines) on the ship, and
+can travel faster than many other
+warships of it's class. We expect to be
+able to produce two a year from now on.
+History: Currently, there is one assigned to the
+Orion's Belt worlds. It has yet to see
+action.
+
+## Pulse Cannon
+
+- Local file: `pages/solaris7/s7_lionel_weapon_pulse-cannon.html`
+- Source: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=363
+- Wayback capture: 20001026104115
+
+|
+Custom Weaponry |
+Pulse Cannon |
+BattleMech |
+|
+The pulse cannon works on the principal of neutral particle pulses with electromagnetism used for cohesion. A large coil is used to help generate and form the energy pulse. Projection of the pulse is accomplished by shifting the electromagnetic field holding it in place to the rear of the pulse, propelling it at enormous speeds towards the target. The pulse has been known to vaporize armor upon contact. An unexpected beneficial side-effect that came up during field tests was that a Battlemech hit by the pulse had it's sensors scrambled for several seconds.
+There are drawbacks to this system however. The pulse cannon is large and heavy, costly to build, and has to charge for ten seconds before it is ready to fire. Despite the drawbacks, this weapon is considered overall to be a dependable system.
+Game Use: The pulse cannon must charge for one turn before firing. Any 'Mech hit by the pulse cannon must take a +3 modifier to an Gunnery roll in the next turn.
+|
+|
+Notes:  Prototype; later versions may be forthcoming.
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+7 |
+16 |
+24 |
+|
+Weight: |
+8 tons |
+Heat: |
+8 |
+Damage: |
+12 |
+Criticals: |
+5 |
+Ammo: |
+0 |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |
+
+## Multihead Rocket Launcher
+
+- Local file: `pages/solaris7/s7_lionel_weapon_multihead-rocket-launcher.html`
+- Source: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=364
+- Wayback capture: 20001026112048
+
+|
+Custom Weaponry |
+Multihead Rocket Launcher |
+BattleMech |
+|
+The multihead rocket launcher (MRL) is an attempt to combine a homing warhead with bus, or multihead, for a more accurate delivery system than current systems. The bus rocket is fired at a target and, approximately 180 meters from the target, breaks open to launch six homing missiles which hit with a 93% accuracy rate.
+Game Use: MRL is equipped with Streak guidance, and is treated as Streak in all respects. Anti-missile systems may be used against the six homing missiles as normal.
+|
+|
+Notes:  Bus missile: rocket carrying several warheads.
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+4 |
+8 |
+12 |
+16 |
+|
+Weight: |
+3 tons |
+Heat: |
+3 |
+Damage: |
+2/missile |
+Criticals: |
+2 |
+Ammo: |
+6 |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |
+
+## MicroMissile LRM-5
+
+- Local file: `pages/solaris7/s7_lionel_weapon_micromissile-lrm-5.html`
+- Source: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=568
+- Wayback capture: 20001026114349
+
+|
+Custom Weaponry |
+MicroMissile LRM-5 |
+BattleMech |
+|
+New advances in miniturization have yielded the micromissile long-range missile launchers. Miniturized LRMs are 25% smaller than the standard launchers and carry 50% more missiles in the ammo bins. Granted, this is uncovered ground, so there are still some bugs. One of the problems is that the ammo feed can jam at the most inopportune moment. Heat is another problem. It seeps from the launcher moreso than standard launchers due to a lack of efficient heat coolant flow.
+Game Use: MicroMissile LRMs function like standard LRMs except for the possibility of an ammo jam. On a to-hit roll of 2 or less, the reload jams in the launcher and explodes, destroying the launcher. Treat the explosion as an ammo explosion for that load of ammo in the launcher.
+|
+|
+Notes:  Inner Sphere only.
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+6 |
+7 |
+14 |
+21 |
+|
+Weight: |
+1.5 |
+Heat: |
+3 |
+Damage: |
+1/m |
+Criticals: |
+1 |
+Ammo: |
+36 |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |
+
+## MicroMissile LRM-10
+
+- Local file: `pages/solaris7/s7_lionel_weapon_micromissile-lrm-10.html`
+- Source: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=569
+- Wayback capture: 20001026132152
+
+|
+Custom Weaponry |
+MicroMissile LRM-10 |
+BattleMech |
+|
+New advances in miniturization have yielded the micromissile long-range missile launchers. Miniturized LRMs are 25% smaller than the standard launchers and carry 50% more missiles in the ammo bins. Granted, this is uncovered ground, so there are still some bugs. One of the problems is that the ammo feed can jam at the most inopportune moment. Heat is another problem. It seeps from the launcher moreso than standard launchers due to a lack of efficient heat coolant flow.
+Game Use: MicroMissile LRMs function like standard LRMs except for the possibility of an ammo jam. On a to-hit roll of 2 or less, the reload jams in the launcher and explodes, destroying the launcher. Treat the explosion as an ammo explosion for that load of ammo in the launcher.
+|
+|
+Notes:  Inner Sphere only.
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+6 |
+7 |
+14 |
+21 |
+|
+Weight: |
+3.5 |
+Heat: |
+6 |
+Damage: |
+1/m |
+Criticals: |
+1 |
+Ammo: |
+18 |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |
+
+## MicroMissile LRM-15
+
+- Local file: `pages/solaris7/s7_lionel_weapon_micromissile-lrm-15.html`
+- Source: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=570
+- Wayback capture: 20001026130459
+
+|
+Custom Weaponry |
+MicroMissile LRM-15 |
+BattleMech |
+|
+New advances in miniturization have yielded the micromissile long-range missile launchers. Miniturized LRMs are 25% smaller than the standard launchers and carry 50% more missiles in the ammo bins. Granted, this is uncovered ground, so there are still some bugs. One of the problems is that the ammo feed can jam at the most inopportune moment. Heat is another problem. It seeps from the launcher moreso than standard launchers due to a lack of efficient heat coolant flow.
+Game Use: MicroMissile LRMs function like standard LRMs except for the possibility of an ammo jam. On a to-hit roll of 2 or less, the reload jams in the launcher and explodes, destroying the launcher. Treat the explosion as an ammo explosion for that load of ammo in the launcher.
+|
+|
+Notes:  Inner Sphere only.
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+6 |
+7 |
+14 |
+21 |
+|
+Weight: |
+5.5 |
+Heat: |
+7 |
+Damage: |
+1/m |
+Criticals: |
+2 |
+Ammo: |
+12 |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |
+
+## MicroMissile LRM-20
+
+- Local file: `pages/solaris7/s7_lionel_weapon_micromissile-lrm-20.html`
+- Source: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=571
+- Wayback capture: 20001026140817
+
+|
+Custom Weaponry |
+MicroMissile LRM-20 |
+BattleMech |
+|
+New advances in miniturization have yielded the micromissile long-range missile launchers. Miniturized LRMs are 25% smaller than the standard launchers and carry 50% more missiles in the ammo bins. Granted, this is uncovered ground, so there are still some bugs. One of the problems is that the ammo feed can jam at the most inopportune moment. Heat is another problem. It seeps from the launcher moreso than standard launchers due to a lack of efficient heat coolant flow.
+Game Use: MicroMissile LRMs function like standard LRMs except for the possibility of an ammo jam. On a to-hit roll of 2 or less, the reload jams in the launcher and explodes, destroying the launcher. Treat the explosion as an ammo explosion for that load of ammo in the launcher.
+|
+|
+Notes:  Inner Sphere only.
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+6 |
+7 |
+14 |
+21 |
+|
+Weight: |
+7.5 |
+Heat: |
+9 |
+Damage: |
+1/m |
+Criticals: |
+4 |
+Ammo: |
+9 |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |
+
+## Firebolt Missile Launcher
+
+- Local file: `pages/solaris7/s7_lionel_weapon_firebolt-missile-launcher.html`
+- Source: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=572
+- Wayback capture: 20001026142812
+
+|
+Custom Weaponry |
+Firebolt Missile Launcher |
+BattleMech |
+|
+Based on the success of the Thunderbolt launchers, our R&D team looked into the development of single-missile launchers. The best concept was to model a missile launcher from a series 10 Thunderbolt launcher. The warhead was made smaller, giving over room for a better arming mechanism. Some propellant was removed in favor of compactness, shortening the available range.
+Game Use: If the Firebolt missile strikes a target within minimum range, it does half damage. Firebolt missiles can use the indirect fire rules for LRMs.
+|
+|
+Notes:  Inner Sphere only.
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+3 |
+5 |
+11 |
+16 |
+|
+Weight: |
+7 |
+Heat: |
+4 |
+Damage: |
+8 |
+Criticals: |
+2 |
+Ammo: |
+8 |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |
+
+## Sniper Rifle
+
+- Local file: `pages/solaris7/s7_lionel_weapon_sniper-rifle.html`
+- Source: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=611
+- Wayback capture: 20001120075800
+
+|
+Custom Weaponry |
+Sniper Rifle |
+BattleMech |
+|
+A powerful weapon designed specifically for anti-armor duty. The sniper rifle gains its punch from armor piercing explosive shells. The shell penetrates the armor, and explodes within the internal structure. It is a threat to mechs in particular, other armored units in general. High demand for this weapon is expected as this weapon can be used against the Clans.
+Game Use: Once the shell has penetrated, it does 1D6-1 (minimum 1) to the internal structure of Mechs.
+|
+|
+Notes:  Inner Sphere only.
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+2 |
+1-7 |
+8-14 |
+15-22 |
+|
+Weight: |
+7 tons |
+Heat: |
+5 |
+Damage: |
+3 |
+Criticals: |
+2 |
+Ammo: |
+12 |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |
+
+## 45mm Chain Gun
+
+- Local file: `pages/solaris7/s7_lionel_weapon_45mm-chain-gun.html`
+- Source: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=612
+- Wayback capture: 20001026155123
+
+|
+Custom Weaponry |
+45mm Chain Gun |
+BattleMech |
+|
+This larger cousin of the machine gun was developed for better range and armor penetration. This was accomplished by enlarging the weapon, extending the barrel, and adding extra propellant to the shells. The chain gun has superior range, damage potential, and rate of fire over the machine gun.
+Game Use: Tha chain gun can be fired at a rate of 1D6 rounds of ammo per turn.
+|
+|
+Notes:  Inner Sphere only
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+1-2 |
+3-4 |
+5 |
+|
+Weight: |
+1.5 |
+Heat: |
+3 |
+Damage: |
+3 |
+Criticals: |
+1 |
+Ammo: |
+120 |
+Warrior Reviews |
+Post Review |
+|
+There are no reviews yet, POST ONE! |
+
+## Fire Blossom (Small)
+
+- Local file: `pages/solaris7/s7_lionel_weapon_fire-blossom-small.html`
+- Source: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=613
+- Wayback capture: 20001008174746
+
+|
+Custom Weaponry |
+Fire Blossom (Small) |
+Naval |
+|
+A topic that is being reseached at Lionel Industries is the variety and effectiveness of naval armaments. One area that is said to be lacking was fighter defense. Most Star League warships are noted to be lacking almost anything that can target fighters, and must depend on friendly fighters to protect them. Our scientists came up with several interesting devices including the fire blossom. The fire blossom is a blister pack attached to the surface of a ship. Inside the blister is a load of high-explosive grenades. A fire blossom has a small sensor device that can detect when an enemy fighter comes into range, and will release the grenades at high speeds. The grenades detonate on contact with the target, and any that missed will detonate at a preset range. In tests, the fire blossom had a failure rate of 18.2 percent.
+Game Use: The small fire blossom hits on the 10 column of the missile fire chart. The large fire blossom hits on the 20 column of the missile fire chart. Make separate hit location roles for each grenade that hits the fighter. The small type can target fighters of up to 50 tons. The large type can target fighters of 55 tons or more. Both types hit on a 4 from 2D6.
+|
+|
+Notes:  Inner Sphere only
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+1-10 |
+0 |
+0 |
+|
+Weight: |
+15 tons |
+Heat: |
+0 |
+Damage: |
+10/grenade |
+Criticals: |
+0 |
+Ammo: |
+1 |
+Warrior Reviews |
+Post Review |
+|
+Thunder
+10/4/00 8:58:48 PM |
+Rating 5
+|
+|
+a 5 for consitancy for reasoning see the other version for
+this weapon |
+|
+|
+|
+Overall Rating
+5   |
+
+## Fire Blossom (Large)
+
+- Local file: `pages/solaris7/s7_lionel_weapon_fire-blossom-large.html`
+- Source: http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=614
+- Wayback capture: 20001008165828
+
+|
+Custom Weaponry |
+Fire Blossom (Large) |
+Naval |
+|
+A topic that is being reseached at Lionel Industries is the variety and effectiveness of naval armaments. One area that is said to be lacking was fighter defense. Most Star League warships are noted to be lacking almost anything that can target fighters, and must depend on friendly fighters to protect them. Our scientists came up with several interesting devices including the fire blossom. The fire blossom is a blister pack attached to the surface of a ship. Inside the blister is a load of high-explosive grenades. A fire blossom has a small sensor device that can detect when an enemy fighter comes into range, and will release the grenades at high speeds. The grenades detonate on contact with the target, and any that missed will detonate at a preset range. In tests, the fire blossom had a failure rate of 18.2 percent.
+Game Use: The small fire blossom hits on the 10 column of the missile fire chart. The large fire blossom hits on the 20 column of the missile fire chart. Make separate hit location roles for each grenade that hits the fighter. The small type can target fighters of up to 50 tons. The large type can target fighters of 55 tons or more. Both types hit on a 4 from 2D6.
+|
+|
+Notes:  Inner Sphere only
+|
+|
+Weapon Information |
+|
+Designer: |
+e-mail-removed |
+|
+|
+Min |
+Short |
+Med |
+Long |
+Range |
+0 |
+1-10 |
+0 |
+0 |
+|
+Weight: |
+30 tons |
+Heat: |
+0 |
+Damage: |
+20/grenade |
+Criticals: |
+0 |
+Ammo: |
+1 |
+Warrior Reviews |
+Post Review |
+|
+Thunder
+10/4/00 12:21:19 AM |
+Rating 5
+|
+|
+Can we say Star Wars? Besides A slight case of plagerism I
+like the concept, though the range should be short (6). The
+damage needs to be converted to Battle space terms aka
+2points per "gernade" and however many gernades hit a star
+or wing instead of dealing with individual fighters. Also a
+ruling for fighter speeds should be dealt with instead of
+fighter weights, basicly make 1 type of antifighter blister
+that has less chance of hitting fast moving fighters. |
+|
+|
+|
+Overall Rating
+5   |
+

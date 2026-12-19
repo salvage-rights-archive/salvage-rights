@@ -26,7 +26,7 @@ ZIP archive with 18 entries:
 --- Preview: MasakariRLeg.dat ---
 0 Name: MasakariRLeg.dat
 0 Unofficial Model
-0 WRITE By David Kerber, davidk1302@aol.com
+0 WRITE By David Kerber, e-mail-removed
 1 0 0 24 20 0 0 -1 0 1 0 1 0 0 3034.DAT
 1 8 0 0 90 -1 0 0 0 1 0 0 0 -1 3747.DAT
 0 STEP

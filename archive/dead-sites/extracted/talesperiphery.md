@@ -265,7 +265,7 @@ Format: Core Rules and Alpha Strike
 Cost: £15
 Max capacity: 52
 Organiser: Sam ‘Huntsig’ Qaisar (UK Discord), Silver (UK Discord)
-Organiser contact: Contact Huntsig on the BattleTech UK discord, or Whatsapp him on 07827 498 071; Discord – Huntsig, Email – mkmechkon@gmail.com
+Organiser contact: Contact Huntsig on the BattleTech UK discord, or Whatsapp him on 07827 498 071; Discord – Huntsig, Email – e-mail-removed
 Notes: There’s a beginner’s tournament for people who want to try competitive BattleTech in a less pressured environment. This is running alongside a Crown format classic event. The AS event is using the Wolfnet 350 format.
 Periphery Assault: London
 Date: March 6, 2027
@@ -276,7 +276,7 @@ Type: Tournament
 Format: Alpha Strike
 Cost: £15
 Max capacity: 24
-Paypal: Londoniumarmouredcavalry@hotmail.com
+Paypal: e-mail-removed
 Organiser: Sam Hall
 Organiser contact: SamH6287
 Notes: Periphery Assault Tournament using the player packs from Periphery Assault(with thanks to Fleetfoot Mike /TFTP podcast)
@@ -284,7 +284,7 @@ Wolverhampton Crown Tourney
 Date: July 3, 2027
 Time: 12:00 pm - 9:00 pm
 Location: Parish church of St Mathews
-joshuagrantking24@gmail.com
+e-mail-removed
 Region: Midlands
 Type: Tournament
 Format: Classic
@@ -297,7 +297,7 @@ Capital Crown Tourney 2027
 Date: September 11, 2027
 Time: 9:00 am - 7:00 pm
 Location: Enfield Gamers Ponders End URC EN3 4EY
-Londoniumarmouredcavalry@hotmail.com
+e-mail-removed
 Region: South East
 Type: Tournament
 Format: Classic
@@ -375,7 +375,7 @@ rules and the Southern Assault 2025 and 2026 player packs - my thanks to everyon
 with these. They are potentially subject to (hopefully only minor) change up until 1st November:
 we will notify all registered players of any changes (and post on Tales From The Periphery).
 If you have any questions please ping FleetfootMike on Discord or email
-assault@talesfromtheperipery.org.uk.
+e-mail-removed.
 
 fi
 
@@ -405,7 +405,7 @@ for Kill Or Be Killed):
 Submission
 
 Lists must be submitted by email (as a PDF or URL from one of the list builder apps) to
-assault@talesfromtheperiphery.org.uk by Tuesday 3rd November 2026. Please also note which
+e-mail-removed by Tuesday 3rd November 2026. Please also note which
 faction list you have built your force from, which unit is your commander, which if any is a
 salvage unit, and any lore or other info you think we should know. Ideally, please submit as a
 MechBay URL, plus any lore you want to attach to your list.
@@ -1070,7 +1070,7 @@ Format: Core Rules and Alpha Strike
 Cost: £15
 Max capacity: 52
 Organiser: Sam ‘Huntsig’ Qaisar (UK Discord), Silver (UK Discord)
-Organiser contact: Contact Huntsig on the BattleTech UK discord, or Whatsapp him on 07827 498 071; Discord – Huntsig, Email – mkmechkon@gmail.com
+Organiser contact: Contact Huntsig on the BattleTech UK discord, or Whatsapp him on 07827 498 071; Discord – Huntsig, Email – e-mail-removed
 Notes: There’s a beginner’s tournament for people who want to try competitive BattleTech in a less pressured environment. This is running alongside a Crown format classic event. The AS event is using the Wolfnet 350 format.
 Periphery Assault: London
 Date: March 6, 2027
@@ -1081,7 +1081,7 @@ Type: Tournament
 Format: Alpha Strike
 Cost: £15
 Max capacity: 24
-Paypal: Londoniumarmouredcavalry@hotmail.com
+Paypal: e-mail-removed
 Organiser: Sam Hall
 Organiser contact: SamH6287
 Notes: Periphery Assault Tournament using the player packs from Periphery Assault(with thanks to Fleetfoot Mike /TFTP podcast)
@@ -1089,7 +1089,7 @@ Wolverhampton Crown Tourney
 Date: July 3, 2027
 Time: 12:00 pm – 9:00 pm
 Location: Parish church of St Mathews
-joshuagrantking24@gmail.com
+e-mail-removed
 Region: Midlands
 Type: Tournament
 Format: Classic
@@ -1102,7 +1102,7 @@ Capital Crown Tourney 2027
 Date: September 11, 2027
 Time: 9:00 am – 7:00 pm
 Location: Enfield Gamers Ponders End URC EN3 4EY
-Londoniumarmouredcavalry@hotmail.com
+e-mail-removed
 Region: South East
 Type: Tournament
 Format: Classic
@@ -1430,7 +1430,7 @@ Belmont Hall New Street Telford, United Kingdom, TF1 1LU
 Facebook
 Page
 Email
-stags.Telford@gmail.com
+e-mail-removed
 alternate Fridays
 19:00
 –
@@ -1481,7 +1481,7 @@ Knaphill Methodist Church, Broadway, Knaphill, Woking GU21 2DR
 Website
 https://www.grmemeteam.co.uk
 Email
-grmemeteam@gmail.com
+e-mail-removed
 Instagram
 @grmemeteam
 Thu
@@ -2031,7 +2031,7 @@ Post navigation
 Next →
 Randall Bills’ Reunification Tour Dates
 Posted on May 13, 2024 by talesfromtheperiphery
-I have added the UK/Irish dates for this to the Events calendar. Sadly we don’t have exact times for some of the events yet, but you can probably safely assume they are evening events. If your club or store is involved with any of these events, please drop me a line at info@talesfromtheperiphery.org.uk if you have any more details.
+I have added the UK/Irish dates for this to the Events calendar. Sadly we don’t have exact times for some of the events yet, but you can probably safely assume they are evening events. If your club or store is involved with any of these events, please drop me a line at e-mail-removed if you have any more details.
 This entry was posted in Administrivia by talesfromtheperiphery . Bookmark the permalink .
 Leave a Reply Cancel reply
 Your email address will not be published. Required fields are marked *
@@ -3183,7 +3183,7 @@ Subscribe: Amazon | Apple Podcasts | Spotify
 In which Mike gets to interview Jon Reid, honorary member of Peterborough Wargames Club, and we think the Middle East’s only Catalyst Demo Agent! The chat covers a range of stuff including how to draw new players in, as well as a look at the new Core rules for BattleTech.
 Useful links:
 Fortress Miniatures and Games loyalty program is on their website – you can’t miss it, it’s a big red button bottom right once you’ve signed in!
-BattleTech in the UAE: Jon can be reached at battletechuae@gmail.com , and there’s an Instagram page as well.
+BattleTech in the UAE: Jon can be reached at e-mail-removed , and there’s an Instagram page as well.
 Catalyst’s BattleTech Refit page, with links to the new boxes and the core rules update .
 Leave a reply
 Episode 16
@@ -3261,7 +3261,7 @@ Format: Core Rules and Alpha Strike
 Cost: £15
 Max capacity: 52
 Organiser: Sam ‘Huntsig’ Qaisar (UK Discord), Silver (UK Discord)
-Organiser contact: Contact Huntsig on the BattleTech UK discord, or Whatsapp him on 07827 498 071; Discord – Huntsig, Email – mkmechkon@gmail.com
+Organiser contact: Contact Huntsig on the BattleTech UK discord, or Whatsapp him on 07827 498 071; Discord – Huntsig, Email – e-mail-removed
 Notes: There’s a beginner’s tournament for people who want to try competitive BattleTech in a less pressured environment. This is running alongside a Crown format classic event. The AS event is using the Wolfnet 350 format.
 Periphery Assault: London
 Date: March 6, 2027
@@ -3272,7 +3272,7 @@ Type: Tournament
 Format: Alpha Strike
 Cost: £15
 Max capacity: 24
-Paypal: Londoniumarmouredcavalry@hotmail.com
+Paypal: e-mail-removed
 Organiser: Sam Hall
 Organiser contact: SamH6287
 Notes: Periphery Assault Tournament using the player packs from Periphery Assault(with thanks to Fleetfoot Mike /TFTP podcast)
@@ -3280,7 +3280,7 @@ Wolverhampton Crown Tourney
 Date: July 3, 2027
 Time: 12:00 pm - 9:00 pm
 Location: Parish church of St Mathews
-joshuagrantking24@gmail.com
+e-mail-removed
 Region: Midlands
 Type: Tournament
 Format: Classic
@@ -3293,7 +3293,7 @@ Capital Crown Tourney 2027
 Date: September 11, 2027
 Time: 9:00 am - 7:00 pm
 Location: Enfield Gamers Ponders End URC EN3 4EY
-Londoniumarmouredcavalry@hotmail.com
+e-mail-removed
 Region: South East
 Type: Tournament
 Format: Classic
@@ -4151,7 +4151,7 @@ Subscribe: Amazon | Apple Podcasts | Spotify
 In which Mike gets to interview Jon Reid, honorary member of Peterborough Wargames Club, and we think the Middle East’s only Catalyst Demo Agent! The chat covers a range of stuff including how to draw new players in, as well as a look at the new Core rules for BattleTech.
 Useful links:
 Fortress Miniatures and Games loyalty program is on their website – you can’t miss it, it’s a big red button bottom right once you’ve signed in!
-BattleTech in the UAE: Jon can be reached at battletechuae@gmail.com , and there’s an Instagram page as well.
+BattleTech in the UAE: Jon can be reached at e-mail-removed , and there’s an Instagram page as well.
 Catalyst’s BattleTech Refit page, with links to the new boxes and the core rules update .
 This entry was posted by talesfromtheperiphery . Bookmark the permalink .
 Leave a Reply Cancel reply
@@ -4609,7 +4609,7 @@ Type: Tournament
 Format: Alpha Strike
 Cost: £15
 Max capacity: 24
-Paypal: Londoniumarmouredcavalry@hotmail.com
+Paypal: e-mail-removed
 Organiser: Sam Hall
 Organiser contact: SamH6287
 Notes: Periphery Assault Tournament using the player packs from Periphery Assault(with thanks to Fleetfoot Mike /TFTP podcast)
@@ -4669,13 +4669,13 @@ Format: Classic
 Cost: £7.50
 Max capacity: 16
 Organiser: Jimmo
-Organiser contact: Prattletech@gmail.com
+Organiser contact: e-mail-removed
 Notes: Double team event! Bring your best Mech Duo to a One Day Classic event over Three rounds.
 Capital Crown Tourney 2027
 Date: September 11, 2027
 Time: 9:00 am - 7:00 pm
 Location: Enfield Gamers Ponders End URC EN3 4EY
-Londoniumarmouredcavalry@hotmail.com
+e-mail-removed
 Region: South East
 Type: Tournament
 Format: Classic
@@ -4686,7 +4686,7 @@ Wolverhampton Crown Tourney
 Date: July 3, 2027
 Time: 12:00 pm - 9:00 pm
 Location: Parish church of St Mathews
-joshuagrantking24@gmail.com
+e-mail-removed
 Region: Midlands
 Type: Tournament
 Format: Classic
@@ -4733,7 +4733,7 @@ Format: Core Rules and Alpha Strike
 Cost: £15
 Max capacity: 52
 Organiser: Sam ‘Huntsig’ Qaisar (UK Discord), Silver (UK Discord)
-Organiser contact: Contact Huntsig on the BattleTech UK discord, or Whatsapp him on 07827 498 071; Discord – Huntsig, Email – mkmechkon@gmail.com
+Organiser contact: Contact Huntsig on the BattleTech UK discord, or Whatsapp him on 07827 498 071; Discord – Huntsig, Email – e-mail-removed
 Notes: There’s a beginner’s tournament for people who want to try competitive BattleTech in a less pressured environment. This is running alongside a Crown format classic event. The AS event is using the Wolfnet 350 format.
 Periphery Assault: London
 Date: March 6, 2027
@@ -4744,7 +4744,7 @@ Type: Tournament
 Format: Alpha Strike
 Cost: £15
 Max capacity: 24
-Paypal: Londoniumarmouredcavalry@hotmail.com
+Paypal: e-mail-removed
 Organiser: Sam Hall
 Organiser contact: SamH6287
 Notes: Periphery Assault Tournament using the player packs from Periphery Assault(with thanks to Fleetfoot Mike /TFTP podcast)
@@ -4752,7 +4752,7 @@ Wolverhampton Crown Tourney
 Date: July 3, 2027
 Time: 12:00 pm - 9:00 pm
 Location: Parish church of St Mathews
-joshuagrantking24@gmail.com
+e-mail-removed
 Region: Midlands
 Type: Tournament
 Format: Classic
@@ -4765,7 +4765,7 @@ Capital Crown Tourney 2027
 Date: September 11, 2027
 Time: 9:00 am - 7:00 pm
 Location: Enfield Gamers Ponders End URC EN3 4EY
-Londoniumarmouredcavalry@hotmail.com
+e-mail-removed
 Region: South East
 Type: Tournament
 Format: Classic
@@ -6787,7 +6787,7 @@ Location: Ponders End URC Church Hall, High St, Ponders End, Enfield EN3 4EY
 FB Event
 Battle of Luthien, referred to by the Clans as Operation DRAGONSLAYER, was the attempt to conquer Luthien, capital world of the Draconis Combine, by a combined force from Clans Smoke Jaguar and Nova Cat. Beginning on 4 January 3052, the battle was notable as being one of the largest engagements of the Clan Invasion and one of the few major defeats suffered by the Clans prior to the Battle of Tukayyid. It was also the site of the first major cooperation between Houses Kurita and Davion against the invaders, and resulted in the easing of Coordinator Takashi Kurita’s Death to Mercenaries Order thanks to the critical aid of the mercenary Kell Hounds and Wolf’s Dragoons
 500 pv per Player Alpha Strike mass Scenario battle recreating the Battle For Luthien Will be broken into 2x 3/4 hour large scale games, depending on numbers will depend on if we go to 4h
-Cost of £10 per player, payable via PayPal to LondoniumArmouredCavalry@hotmail.com
+Cost of £10 per player, payable via PayPal to e-mail-removed
 This entry was posted by talesfromtheperiphery . Bookmark the permalink .
 Tales From The Periphery is © Mike Whitaker 2024-5, and is released under a  Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license.
 Proudly powered by WordPress
@@ -7455,7 +7455,7 @@ Clan Jade Falcon
 IS Clan General
 Federated Commonwealth/Federated Suns/Lyran Commonwealth
 Mercenary General
-Payments to LondoniumArmouredCavalry@hotmail.com
+Payments to e-mail-removed
 This entry was posted by talesfromtheperiphery . Bookmark the permalink .
 Tales From The Periphery is © Mike Whitaker 2024-5, and is released under a  Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license.
 Proudly powered by WordPress
@@ -7495,7 +7495,7 @@ Location: Dark Sphere Shepherd's Bush Gaming Centre, West 12 Shopping Centre, Sh
 Facebook event
 A Battletech: Alpha Strike event run using the 350 Alpha Strike Tournament Rules by WolfNet.
 The Rules Pack can be found here:  https://wolfsdragoons.com/…/uploads/2024/01/Final-2.3.pdf . This small event will consist of three rounds on preset tables.
-Entry: £5 (to cover venue hire) via PayPal to LondoniumArmouredCavalry@hotmail.com
+Entry: £5 (to cover venue hire) via PayPal to e-mail-removed
 This entry was posted by talesfromtheperiphery . Bookmark the permalink .
 Tales From The Periphery is © Mike Whitaker 2024-5, and is released under a  Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license.
 Proudly powered by WordPress
@@ -7930,7 +7930,7 @@ Time: 10:00 am - 6:00 pm
 Location: Ponders End URC, High St, Ponders End, Enfield EN3 4EY
 FB Event
 500pt Alpha Strike Clan Invasion era narrative event, courtesy of the Enfield Gamers.
-£10 per player payable to LondoniumArmouredCavalry@hotmail.com
+£10 per player payable to e-mail-removed
 Lists may be chosen from the following MUL options:
 Lyran Commonwealth
 Federated Suns
@@ -8846,7 +8846,7 @@ Operation Bulldog/The Great Refusal
 Alpha Strike Mass Battles reenactment of the Great Refusal, taking the fight back to the Clans
 Under the Banner of the 2nd Star League, both Task Force Serpent and additional forces under Archon-Prince Victor Steiner-Davion take the fight all the way back to the Clans, all the way to Strana Mechty itself.
 MUL lists- Any Inner Sphere Force or Any Clan list is permitted from the Clan Invasion Era lists.
-£10 per player payable to LondoniumArmouredCavalry@hotmail.com
+£10 per player payable to e-mail-removed
 Please send lists to the same address no later than 3 days before the event
 This entry was posted by talesfromtheperiphery . Bookmark the permalink .
 Tales From The Periphery is © Mike Whitaker 2024-5, and is released under a  Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license.
@@ -9420,7 +9420,7 @@ Details & Book
 Overview
 Come play Battletech Alpha strike at Wayland Games new venue.
 Clan Invasion Era Narrative Event – Set on Turtle Bay
-Please direct any event related questions to this email – jdevents98@gmail.com
+Please direct any event related questions to this email – e-mail-removed
 Battlech AS Narrative Event Pack – OPERATION: IRON ECLIPSE
 This entry was posted by talesfromtheperiphery . Bookmark the permalink .
 Tales From The Periphery is © Mike Whitaker 2024-5, and is released under a  Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license.
@@ -9502,7 +9502,7 @@ Location: Dark Sphere, Unit 8 W12 Shopping Centre, London W12 8PP
 FB Event
 3 games covering your expedition to locate a rumoured Blakist cache…
 500 PV, any Inner Sphere / IS Clan / Mercenary list during the Dark Age Era.
-£10 (covers venue hire and prize support) via PayPal to LondoniumArmouredCavalry@hotmail.com
+£10 (covers venue hire and prize support) via PayPal to e-mail-removed
 Player Pack linked here .
 This entry was posted by talesfromtheperiphery . Bookmark the permalink .
 Tales From The Periphery is © Mike Whitaker 2024-5, and is released under a  Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license.
@@ -9790,7 +9790,7 @@ Type: Other
 Format: Classic
 Max capacity: 12
 Organiser: Catalyst Demo Team
-Organiser contact: S.hall.6287@gmail.com
+Organiser contact: e-mail-removed
 Notes: All day drop in drop out Grinder plus Alpha Strike Demos
 This entry was posted by talesfromtheperiphery . Bookmark the permalink .
 Tales From The Periphery is © Mike Whitaker 2024-5, and is released under a  Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license.
@@ -9927,7 +9927,7 @@ Cost: £8 day, £5 half day
 Max capacity: 12
 Organiser: Will Iredale
 Notes: We’re running a Grinder session in the morning for all skill levels and mercenary/hot spots campaign session in the afternoon.
-Organiser contact: will.iredale@gmail.com
+Organiser contact: e-mail-removed
 This entry was posted by talesfromtheperiphery . Bookmark the permalink .
 Tales From The Periphery is © Mike Whitaker 2024-5, and is released under a  Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license.
 Proudly powered by WordPress
@@ -9968,7 +9968,7 @@ Enfield Games, Ponders End
 8000 BV
 Jihad Era
 Cost £15 per player
-Paypal payments to londoniumarmouredcavalry@hotmail.com
+Paypal payments to e-mail-removed
 Doors Open 9am- Dice rolls begin at 10am
 This entry was posted by talesfromtheperiphery . Bookmark the permalink .
 Tales From The Periphery is © Mike Whitaker 2024-5, and is released under a  Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license.
@@ -10020,7 +10020,7 @@ Format: Core Rules and Alpha Strike
 Cost: £15
 Max capacity: 52
 Organiser: Sam ‘Huntsig’ Qaisar (UK Discord), Silver (UK Discord)
-Organiser contact: Contact Huntsig on the BattleTech UK discord, or Whatsapp him on 07827 498 071; Discord – Huntsig, Email – mkmechkon@gmail.com
+Organiser contact: Contact Huntsig on the BattleTech UK discord, or Whatsapp him on 07827 498 071; Discord – Huntsig, Email – e-mail-removed
 Notes: There’s a beginner’s tournament for people who want to try competitive BattleTech in a less pressured environment. This is running alongside a Crown format classic event. The AS event is using the Wolfnet 350 format.
 This entry was posted by talesfromtheperiphery . Bookmark the permalink .
 Tales From The Periphery is © Mike Whitaker 2024-5, and is released under a  Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license.
@@ -10064,7 +10064,7 @@ Type: Tournament
 Format: Classic
 Cost: £20
 Organiser: Pete Bee
-Organiser contact: ayrshire.battletech@gmail.com
+Organiser contact: e-mail-removed
 Notes: Open Format, Listing Available via Facebook event page.
 This entry was posted by talesfromtheperiphery . Bookmark the permalink .
 Tales From The Periphery is © Mike Whitaker 2024-5, and is released under a  Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license.
@@ -10145,7 +10145,7 @@ Wolverhampton Crown Tourney
 Date: July 3, 2027
 Time: 12:00 pm - 9:00 pm
 Location: Parish church of St Mathews
-joshuagrantking24@gmail.com
+e-mail-removed
 Region: Midlands
 Type: Tournament
 Format: Classic
@@ -10190,7 +10190,7 @@ Capital Crown Tourney 2027
 Date: September 11, 2027
 Time: 9:00 am - 7:00 pm
 Location: Enfield Gamers Ponders End URC EN3 4EY
-Londoniumarmouredcavalry@hotmail.com
+e-mail-removed
 Region: South East
 Type: Tournament
 Format: Classic
@@ -10474,7 +10474,7 @@ Type: Tournament
 Format: Alpha Strike
 Cost: £15
 Max capacity: 24
-Paypal: Londoniumarmouredcavalry@hotmail.com
+Paypal: e-mail-removed
 Organiser: Sam Hall
 Organiser contact: SamH6287
 Notes: Periphery Assault Tournament using the player packs from Periphery Assault(with thanks to Fleetfoot Mike /TFTP podcast)
@@ -10613,7 +10613,7 @@ Format: Classic
 Cost: £7.50
 Max capacity: 16
 Organiser: Jimmo
-Organiser contact: Prattletech@gmail.com
+Organiser contact: e-mail-removed
 Notes: Double team event! Bring your best Mech Duo to a One Day Classic event over Three rounds.
 This entry was posted by talesfromtheperiphery . Bookmark the permalink .
 Tales From The Periphery is © Mike Whitaker 2024-5, and is released under a  Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license.
@@ -11598,7 +11598,7 @@ Knaphill Methodist Church, Broadway, Knaphill, Woking GU21 2DR
 Website
 https://www.grmemeteam.co.uk
 Email
-grmemeteam@gmail.com
+e-mail-removed
 Instagram
 @grmemeteam
 Thu
@@ -11760,7 +11760,7 @@ Belmont Hall New Street Telford, United Kingdom, TF1 1LU
 Facebook
 Page
 Email
-stags.Telford@gmail.com
+e-mail-removed
 alternate Fridays
 19:00
 –
@@ -12604,7 +12604,7 @@ Discord.
 Please see the end of the document for changes from the season 0 (2025-6) Player Pack.
 
 If you have any questions please message @FleetfootMike on the UK BattleTech Discord or the Tales From
-The Periphery Discord, or email crown@talesfromtheperiphery.org.uk .
+The Periphery Discord, or email e-mail-removed .
 
 The Tournament
 
@@ -13283,7 +13283,7 @@ everyone involved with these. They are potentially subject to (hopefully only mi
 April 2026: we will notify all registered players of any changes (and post on Tales From The Periphery).
 
 If you have any questions please ping FleetfootMike on Discord or email
-crown@talesfromtheperiphery.org.uk .
+e-mail-removed .
 
 The Tournament
 
@@ -13300,7 +13300,7 @@ repeat matchups).
 Submission
 
 Lists must be submitted by email (as a PDF from one of the list builder apps) to
-crown@talesfromtheperiphery.org.uk by Tuesday 28th April 2026. Please also note which faction
+e-mail-removed by Tuesday 28th April 2026. Please also note which faction
 list you have built your force from and any lore or other info you think we should know.
 
 If you fail to submit in time, you will be penalised on your tournament score.
@@ -13394,7 +13394,7 @@ everyone involved with these. They are potentially subject to (hopefully only mi
 April 2026: we will notify all registered players of any changes (and post on Tales From The Periphery).
 
 If you have any questions please ping FleetfootMike on Discord or email
-crown@talesfromtheperiphery.org.uk .
+e-mail-removed .
 
 The Tournament
 
@@ -13411,7 +13411,7 @@ repeat matchups).
 Submission
 
 Lists must be submitted by email (as a PDF from one of the list builder apps) to
-crown@talesfromtheperiphery.org.uk by Tuesday 28th April 2026. Please also note which faction
+e-mail-removed by Tuesday 28th April 2026. Please also note which faction
 list you have built your force from and any lore or other info you think we should know.
 
 If you fail to submit in time, you will be penalised on your tournament score.
@@ -13558,7 +13558,7 @@ STL 3D model (54984 bytes).
 Alpha Strike Matched Play
 
            This is a beta test proposal for BattleTech: Alpha Strike, intended to be used with the Alpha Strike:
-     Commander's Edition rulebook. Feedback should go to NCKestrel at joshuafranklin@catalystgamelabs.com. I'm
+     Commander's Edition rulebook. Feedback should go to NCKestrel at e-mail-removed. I'm
      going to be listening, not trying to convince people, so don't expect a reply. Give your thoughts and feedback.
      Please include the name you would like to be credited as for beta testing as well, with your emailed feedback.
      Thanks.

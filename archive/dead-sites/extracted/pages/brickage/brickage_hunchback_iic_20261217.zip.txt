@@ -18,7 +18,7 @@ ZIP archive with 11 entries:
 
 --- Preview: HunchbackHips.dat ---
 0 WRITE HunchbackIIC Hips
-0 WRITE created by Burkhard Schloemer (BuS1503@muenster.de)
+0 WRITE created by Burkhard Schloemer (e-mail-removed)
 0 WRITE from a FASA design
 1 7 0 -40 -30 1 0 0 0 1 0 0 0 1 4855.DAT
 1 7 0 -40 0 0 0 1 0 1 0 -1 0 0 4871.DAT
@@ -62,7 +62,7 @@ ZIP archive with 11 entries:
 
 --- Preview: HunchbackFoot+Leg.dat ---
 0 Hunchback IIC Foot + Leg
-0 created by Burkhard Schloemer (BuS1503@muenster.de)
+0 created by Burkhard Schloemer (e-mail-removed)
 0 from a FASA design
 0 Author: MLCad
 1 0 0 0 0 0 0 -1 0 1 0 1 0 0 3034.DAT

@@ -7,7 +7,7 @@ ZIP archive with 1 entries:
   mech_struct.txt (778 bytes)
 
 --- Preview: mech_struct.txt ---
-Compiled by Nic Jansma (nicjansma@sarna.net)
+Compiled by Nic Jansma (e-mail-removed)
 
 MUSE Mech Data Structure
 [Tons] [TAC] [LRS] [SCAN] [HS] [RUN SPEED (kph)] [Jump Speed (kph)] [SPECIALS]

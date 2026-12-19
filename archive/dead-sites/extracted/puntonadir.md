@@ -2717,7 +2717,7 @@ Este es hilo para comentar cualquier cosa referente a los Expedientes Punto-Nadi
 Bueno, pues -como podeis ver claramente en el primero publicado- son nuestra propia version de los Battletech Dossier en los que a modo de pequeño expediente de pocas paginas se da a conocer a un Mechwarrior o Personaje del universo de Battletech asi como un breve esbozo de su historial, BattleMech y trasfondo, como si de un "expediente" de personal secreto se tratase.
 ¿Porque hacer nuestros Expedientes Punto-Nadir?
 Bueno...¿Porque no?. Al fin y al cabo todo jugador de BattleTech acaba con uno o varios Mechwarrior a los que les ha cogido cierto cariño. Asi que, ¿por que no sacar su propio Expediente y darlo a conocer?.
-¡Asi que animaos!. Cualquiera que quiera participar y tenga algun Personaje de BattleTech o Mechwarrior del que quiera ver su Expediente publicado, puede mandarnos su propuesta a puntonadir@hotmail.es .
+¡Asi que animaos!. Cualquiera que quiera participar y tenga algun Personaje de BattleTech o Mechwarrior del que quiera ver su Expediente publicado, puede mandarnos su propuesta a e-mail-removed .
 Como podreis ver la extension es libre (desde una página hasta todo lo que se os ocurra escribir). ¡Asi que no teneis excusa si teneis algun Mechwarrior o Personaje, de vuestras partidas o vuestra invencion al que le tengais un especial cariño (u odio), que este cogiendo polvo en algun rincon olvidado de vuetsro armario-hangar, no dudeis en mandarnoslo!. ¡O si simplemente os da una tarde por sufrir una ataque de genialidad creativa y quereis dar rienda suelta a vuestro imaginación con un Mechwarrior!. Recordar tambien que esto esta abierto a todas las epocas del juego (no solo 3025 o 3050) asi que, ¿porque no hacer un Expediente de un Mechwarrior de Dark-Age con sus propias reglas para el juego?.
 |
 Me gusta
@@ -5035,7 +5035,7 @@ Tema: Re: BATTLECAST - Tu podcast de Battletech y MechWarrior    Dom Dic 05, 2
 Hola gente, espero no equivocarme de sitio para lo siguiente. Por circunstancias, no soy de participar en el foro, pero hace poco que estoy haciendo alguna cosita de podcast y solo me paso para ofrecerme a participar en algo relacionado con el foro y Battletech/Mechwarrior en la plataforma ivoox, por ejemplo.
 Se me ocurre que grabar algunos relatos de los que teneis por ahí u otros sitios, retransmitir algunos combates con mas o menos elaboración u otra cosa que se os ocurra, estaría bien. He investigado un poco y no hay demasiado de Battletech en podcast, es un juego un poco nicho, y antiguo (aunque se ha renovado y no se si tiene mucho tirón por ahí ahora mismo), pero el universo es prácticamente inabarcable y las posibilidades muchas.
 Como digo, no tengo apenas idea, pero aprobechando que estoy con otra cosa en los podcast, he pensado que se podría mover el juego y universo un poco por la comunidad podcastera.
-Si alguien se anima me puede contactar en zilus@hotmail.com
+Si alguien se anima me puede contactar en e-mail-removed
 Saludos.
 |
 Me gusta
@@ -25293,7 +25293,7 @@ https://puntonadir.foroactivo.com                                           Los 
                mejorarla!.
 
 �Es muy f�cil!.
-Escr�benos a Perditecnia@gmail.com y m�ndanos todo lo que quieras: cartas,
+Escr�benos a e-mail-removed y m�ndanos todo lo que quieras: cartas,
 dise�os, relatos, historias, escenarios, etc... �Cualquier cosa relacionada con
 BattleTech ser� bien recibida!. Y, si cumple los criterios de calidad de
 la revista, la publicaremos con tu nombre (�por supuesto!).

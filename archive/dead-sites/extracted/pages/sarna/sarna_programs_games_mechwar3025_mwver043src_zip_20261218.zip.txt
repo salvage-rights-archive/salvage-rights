@@ -218,7 +218,7 @@ ZIP archive with 170 entries:
 ------------------------------------------------------------------------------
 MechWar ver.043 Alpha Manual
 April 24th 2001
-contact juton@webave.com
+contact e-mail-removed
 ------------------------------------------------------------------------------
 Sections :
 1.1   What is BattleTech?
@@ -307,7 +307,7 @@ classicbattletech.com, sarna.net or rec.games.mecha.
 1.2 Credits
 
 So far all the programming, webdesign, and graphics where done by :
-Gregg Henry (juton@webave.com)
+Gregg Henry (e-mail-removed)
 
 BattleTech, Mech, BattleMech and MechWarrior are Registered Trademarks of 
 WizKids, LLC.  Original BattleTech material Copyright by  WizKids, LLC.  
@@ -328,7 +328,7 @@ Ben Sisson
 Marc Jones
 Brad Misterek
 Joseph Tyx
-garfy@gmx.net
+e-mail-removed
 Brian Schulz
 
 1.3 About
@@ -362,7 +362,7 @@ take it and run with it. At this point only some bug fixes shoul be needed.
 
 1.4 COPYRIGHT AND LICENSE INFORMATION
 
-MechWar 3025 - Copyright (C) 2002 Gregg Henry (juton@webave.com)
+MechWar 3025 - Copyright (C) 2002 Gregg Henry (e-mail-removed)
   
 This program is free software; you can redistribute it and/or modify it 
 under the terms of the GNU General Public License as published by the Free 

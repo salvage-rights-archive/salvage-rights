@@ -1,0 +1,298 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=175
+WAYBACK CAPTURE: 20001030070754
+FILE: pages/solaris7/s7_lionel_ship_carivima.html
+TITLE: Carivima Bulk Cruiser CRV-1CR
+
+Carivima Bulk Cruiser Class Warship
+Designer: e-mail-removed
+Tech: Standard
+Introduced: 3060
+Mass: 850000 tons
+Length: 824 meters
+Width: 240 meters
+Height: 266 meters
+Sail Diameter: 1325 meters
+Fuel: 4000 tons
+Tons/Burn-day: 39.52
+Safe Thrust: 6
+Maximum Thrust: 9
+Sail Integrity: 5
+KF Drive Integrity: 17
+Heat Sinks: 2000
+Structural Integrity: 65
+Armor
+Fore: 164
+Fore-Sides: 151
+Aft-Sides: 140
+Aft: 138
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+NL |
+104 |
+2 |
+2 |
+2 |
+- |
+- |
+Aft |
+NPPC |
+540 |
+4 |
+4 |
+4 |
+4 |
+- |
+Aft |
+Laser |
+80 |
+10 |
+- |
+- |
+- |
+Y |
+AL |
+NAC |
+30 |
+1 |
+1 |
+1 |
+- |
+- |
+AL |
+Barracuda |
+40 |
+4 |
+4 |
+4 |
+4 |
+Y |
+AL |
+NL |
+255 |
+3 |
+3 |
+3 |
+3 |
+- |
+AL |
+Laser |
+80 |
+10 |
+- |
+- |
+- |
+Y |
+AR |
+NAC |
+30 |
+1 |
+1 |
+1 |
+- |
+- |
+AR |
+Barracuda |
+40 |
+4 |
+4 |
+4 |
+4 |
+Y |
+AR |
+NL |
+255 |
+3 |
+3 |
+3 |
+3 |
+- |
+AR |
+Laser |
+80 |
+10 |
+- |
+- |
+- |
+Y |
+FL |
+NL |
+210 |
+2 |
+2 |
+2 |
+- |
+- |
+FL |
+NAC |
+170 |
+2 |
+2 |
+2 |
+- |
+- |
+FL |
+Laser |
+80 |
+10 |
+- |
+- |
+- |
+Y |
+FR |
+NL |
+210 |
+2 |
+2 |
+2 |
+- |
+- |
+FR |
+NAC |
+170 |
+2 |
+2 |
+2 |
+- |
+- |
+FR |
+Laser |
+80 |
+10 |
+- |
+- |
+- |
+Y |
+LBS |
+NL |
+208 |
+4 |
+4 |
+4 |
+- |
+- |
+LBS |
+NPPC |
+210 |
+2 |
+2 |
+2 |
+- |
+- |
+LBS |
+Laser |
+80 |
+10 |
+- |
+- |
+- |
+Y |
+Nose |
+NL |
+340 |
+4 |
+4 |
+4 |
+4 |
+- |
+Nose |
+NPPC |
+225 |
+1 |
+1 |
+1 |
+1 |
+- |
+Nose |
+Shark |
+30 |
+2 |
+2 |
+2 |
+2 |
+Y |
+Nose |
+Laser |
+80 |
+10 |
+- |
+- |
+- |
+Y |
+RBS |
+NL |
+208 |
+4 |
+4 |
+4 |
+- |
+- |
+RBS |
+NPPC |
+210 |
+2 |
+2 |
+2 |
+- |
+- |
+RBS |
+Laser |
+80 |
+10 |
+- |
+- |
+- |
+Y |
+Cargo: 2499.5 tons
+Bay 1:
+Cargo
+(1)
+1
+Door(s)
+Bay 2:
+Small Craft
+(4)
+4 Door(s)
+Bay 3:
+Fighters
+(6)
+2 Door(s)
+Dropship Capacity: 18
+Grav Deck: 3
+Escape Pods: 0
+Life Boats: 50
+Crew: 300
+Armament
+20 NL/35s
+10 NL/55s
+2 NAC/10s
+4 NAC/25s
+8 Barracuda Launchers
+2 White Shark Launchers
+4 Light NPPCs
+4 Medium NPPCs
+1 Heavy NPPC
+80 Large Lasers
+Ammo NAC/10-400 tons(2000 shots)
+Ammo NAC/25-6000 tons(1000 shots)
+Ammo Barracuda-3000 tons(100 shots)
+Ammo White Shark-4000 tons(100 shots)
+Notes: The Carivima Bulk Cruiser is our
+premier warship. It has the capacity to
+destroy ships, be a launching point for
+invasions, carry up to three regiments
+(90 points of marines) on the ship, and
+can travel faster than many other
+warships of it's class. We expect to be
+able to produce two a year from now on.
+History: Currently, there is one assigned to the
+Orion's Belt worlds. It has yet to see
+action.

@@ -48,7 +48,7 @@ Heavygauss Models and Minis
 (Aug 14, 2018) The site is now https compliant, in case you want to ensure no one can tell what minis you're looking at.
 Please
 send any suggestions or comments to:
-dfanjoy[at]heavygauss.com
+e-mail-removed
 Copyright © Katherine Fanjoy. No portion of this document may be
 reproduced in any medium without expresso permission of the author's coffee.
 Last updated 20240823
@@ -98,7 +98,7 @@ Crimson Hawk
 |
 Please send any
 suggestions or comments to:
-dfanjoy[at]heavygauss.com
+e-mail-removed
 Copyright © Dave Fanjoy. No portion of this document may be reproduced in
 any medium without expresso permission of the author's coffee.
 Last updated 20230406
@@ -151,7 +151,7 @@ Bushwacker
 |
 Please send any
 suggestions or comments to:
-dfanjoy[at]heavygauss.com
+e-mail-removed
 Copyright © Dave Fanjoy. No portion of this document may be reproduced in
 any medium without expresso permission of the author's coffee.
 Last updated 20240818
@@ -200,7 +200,7 @@ Burrock
 |
 Please send any
 suggestions or comments to:
-dfanjoy[at]heavygauss.com
+e-mail-removed
 Copyright © Dave Fanjoy.
 No portion of this document may be reproduced in
 any medium without expresso permission of the author's coffee.
@@ -257,7 +257,7 @@ Bloodkite
 |
 Please send any
 suggestions or comments to:
-dfanjoy[at]heavygauss.com
+e-mail-removed
 Copyright © Dave Fanjoy.
 No portion of this document may be reproduced in
 any medium without expresso permission of the author's coffee.
@@ -299,7 +299,7 @@ Other Early Minis
 |
 Please send any
 suggestions or comments to:
-dfanjoy[at]heavygauss.com
+e-mail-removed
 Copyright © Dave Fanjoy. No portion of this document may be reproduced in
 any medium without expresso permission of the author's coffee.
 Last updated 20200607
@@ -363,7 +363,7 @@ Rusalka
 |
 Please send any
 suggestions or comments to:
-dfanjoy[ at ]heavygauss.com
+e-mail-removed
 Copyright © Dave Fanjoy. No portion of this document may be reproduced in
 any medium without expresso permission of the author's coffee.
 Last updated 20180822
@@ -397,7 +397,7 @@ Dark Horse Robotech
 |
 Please send any
 suggestions or comments to:
-dfanjoy@heavygauss.com
+e-mail-removed
 Copyright © Dave Fanjoy. No portion of this document may be reproduced in
 any medium without expresso permission of the author's coffee.
 Last updated 20201125
@@ -449,7 +449,7 @@ can send it to me. In order to protect my investment of time, payment is expecte
 work is to begin.
 In general, it takes me around 4-6 weeks to complete the work once I have the materials.
 Please email if you have any further questions or would like to request custom work.
-dfanjoy@heavygauss.com
+e-mail-removed
 Last updated 20131201
 
 ## Mech Gallery Page
@@ -483,7 +483,7 @@ Sarna Battletech wiki
 Megamek (online Battletech implmentation)
 Please send any
 suggestions or comments to:
-dfanjoy [at] heavygauss.com
+e-mail-removed
 Copyright © Dave Fanjoy.
 If you copy this document without permission, you
 are really, really lame.
@@ -509,7 +509,7 @@ new How-To documents.
 (Nov 2018) Iron Wind Metals Factory Trip
 Please send any
 suggestions or comments to:
-dfanjoy [at] heavygauss.com
+e-mail-removed
 Copyright © Dave Fanjoy. No portion of this document may be reproduced in
 any medium without expresso permission of the author's coffee.
 Last updated 20181129

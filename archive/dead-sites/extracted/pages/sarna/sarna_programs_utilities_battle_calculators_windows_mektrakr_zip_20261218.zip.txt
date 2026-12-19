@@ -72,7 +72,7 @@ ZIP archive with 64 entries:
 --- Preview: readme.txt ---
 mekTRAKKER© 1998
 
-By Tim Barnett <wulf359@mlc.net>
+By Tim Barnett <e-mail-removed>
 
 -Pre Alpha non-functional release-
 
@@ -125,7 +125,7 @@ If during the run of the program, a user notices that I have
 misinterpreted any rules or even has suggestions to improve the
 interface, please feel free to e-mail me with your comments at:
 
-Tim Barnett <wulf359@mlc.net>
+Tim Barnett <e-mail-removed>
 
 This project has had numerous platform and coding environment changes
 starting way back in 1987 on the Commodore 128 as a text based

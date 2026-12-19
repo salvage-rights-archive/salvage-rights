@@ -28,7 +28,7 @@ Beim Ha Otoko handelt es sich um 2nd Line Mech der Clans und ist bei unserem Par
 C-Scale und TableTop Größe im direkten Vergleich.
 02.10.2026 - Die Geschichte des Golem (Aufruf)
 Wie in der 50. Ausgabe der Terra Post beschrieben, gibt es einen Aufruf an die MechForce Mitglieder sich eine Geschichte zu dem im letzten Jahr erschienenden MechForce Mech Golem einfallen zu lassen. Dieser Aufruf wird hiermit an dieser Stelle wiederholt.
-Wer Interesse hat einen entsprechenden Text im Stile der Hardware Handbücher zu erstellen, diesen gerne an den Arbeitskreis Chapter senden ( chapter@mechforce.de ). Bei Fragen gerne ebenfalls an den AK Chapter wenden.
+Wer Interesse hat einen entsprechenden Text im Stile der Hardware Handbücher zu erstellen, diesen gerne an den Arbeitskreis Chapter senden ( e-mail-removed ). Bei Fragen gerne ebenfalls an den AK Chapter wenden.
 - Artikel zum Golem
 - Download des Infotext inklusive der Record Sheets
 24.09.2026 - Umfrageauswertung
@@ -162,7 +162,7 @@ Inhalt:
       � 15 Inkrafttreten ......................................................................................................... 8
 
                                              MechForce Germany e.V. - Vereinssatzung
-  Internet: www.mechforce.de � Facebook Gruppe MechForce Germany e.V. � eMail: info@mechforce.de
+  Internet: www.mechforce.de � Facebook Gruppe MechForce Germany e.V. � eMail: e-mail-removed
 
                                                                                                                                       Seite 1 von 8
 
@@ -222,7 +222,7 @@ Inhalt:
          jederzeit berechtigt, Einsicht in die Vereinsunterlagen zu nehmen.
 
                                              MechForce Germany e.V. - Vereinssatzung
-  Internet: www.mechforce.de � Facebook Gruppe MechForce Germany e.V. � eMail: info@mechforce.de
+  Internet: www.mechforce.de � Facebook Gruppe MechForce Germany e.V. � eMail: e-mail-removed
 
                                                                                                                                       Seite 2 von 8
 
@@ -281,7 +281,7 @@ Inhalt:
          Deckung eines gr��eren Finanzbedarfs des Vereins, der mit den regelm��igen
 
                                              MechForce Germany e.V. - Vereinssatzung
-  Internet: www.mechforce.de � Facebook Gruppe MechForce Germany e.V. � eMail: info@mechforce.de
+  Internet: www.mechforce.de � Facebook Gruppe MechForce Germany e.V. � eMail: e-mail-removed
 
                                                                                                                                       Seite 3 von 8
 
@@ -339,7 +339,7 @@ Inhalt:
     (1) Mitglieder, die das 18. Lebensjahr vollendet haben, besitzen Stimm- und Wahlrecht.
 
                                              MechForce Germany e.V. - Vereinssatzung
-  Internet: www.mechforce.de � Facebook Gruppe MechForce Germany e.V. � eMail: info@mechforce.de
+  Internet: www.mechforce.de � Facebook Gruppe MechForce Germany e.V. � eMail: e-mail-removed
 
                                                                                                                                       Seite 4 von 8
 
@@ -398,7 +398,7 @@ Inhalt:
          einfachen Mehrheit der stimmberechtigten Anwesenden beantragt wird.
 
                                              MechForce Germany e.V. - Vereinssatzung
-  Internet: www.mechforce.de � Facebook Gruppe MechForce Germany e.V. � eMail: info@mechforce.de
+  Internet: www.mechforce.de � Facebook Gruppe MechForce Germany e.V. � eMail: e-mail-removed
 
                                                                                                                                       Seite 5 von 8
 
@@ -460,7 +460,7 @@ Inhalt:
 
                                              MechForce Germany e.V. - Vereinssatzung
 
-  Internet: www.mechforce.de � Facebook Gruppe MechForce Germany e.V. � eMail: info@mechforce.de
+  Internet: www.mechforce.de � Facebook Gruppe MechForce Germany e.V. � eMail: e-mail-removed
 
                                                                                                                                       Seite 6 von 8
 
@@ -522,7 +522,7 @@ Inhalt:
          vorliegt.
 
                                              MechForce Germany e.V. - Vereinssatzung
-  Internet: www.mechforce.de � Facebook Gruppe MechForce Germany e.V. � eMail: info@mechforce.de
+  Internet: www.mechforce.de � Facebook Gruppe MechForce Germany e.V. � eMail: e-mail-removed
 
                                                                                                                                       Seite 7 von 8
 
@@ -575,7 +575,7 @@ Inhalt:
                                    Vorstand der MechForce Germany e.V.
 
                                              MechForce Germany e.V. - Vereinssatzung
-  Internet: www.mechforce.de � Facebook Gruppe MechForce Germany e.V. � eMail: info@mechforce.de
+  Internet: www.mechforce.de � Facebook Gruppe MechForce Germany e.V. � eMail: e-mail-removed
 
                                                                                                                                       Seite 8 von 8
 
@@ -965,7 +965,7 @@ Um einen ChF werten zu lassen ist es n�tig, das                          Spiel
 aktuelle ChapterFight-Protokoll (zu finden im                            Reaktor zerst�rt, Gyroskop komplett zerst�rt, der
 Downloadbereich der Homepage und ebenfalls in                            Mech nur noch einen Arm als Gliedma�en besitzt).
 der digitalen Mitgliedermappe) auszuf�llen und an
-chapterfightwertung@mechforce.de zu senden.                            Ebenfalls darf der Mech geborgen werden, wenn die
+e-mail-removed zu senden.                            Ebenfalls darf der Mech geborgen werden, wenn die
                                                                        im ,,Mech zerst�rt" angewandte Reaktor-Regelung
 In Testphase ist ebenfalls eine direkte Online-                        greift und der Rettungswurf 9 oder weniger war.
 Wertungseingabe. Diese ist auf der Homepage zu
@@ -987,7 +987,7 @@ tats�chlich zerst�rt, liegt der Wurf darunter ist das                       
 Fahrzeug Bergungs-/ Beutef�hig.
                                                                                 Jeder Spieler kann einmal im Kalenderjahr eine
                 4.1.4 Battle-Armor (BA)                                         komplette Auff�llung seiner Chapter schriftlich �ber
-                                                                                Mail an chapter@mechforce.de unter der Nennung
+                                                                                Mail an e-mail-removed unter der Nennung
 (Zerst�rt/ Bergungs-/ Beutef�hig)                                               seiner Chapter-ID/IDs beantragen.
 Um den Spielspa� in Form von leeren Slots nicht
 unn�tig zu behindern, wird bei BAs nach Definition                              Der Zeitpunkt der Beantragung unterliegt der freien
@@ -1307,8 +1307,8 @@ zu nutzen - hierzu muss vorher mit der Akademieleitung/Vorstand das Szenario bes
 werden! Mit Ausnahme von Pr�fungen die mit "Strategische Planung" und oder Ranggruppe 4/5 kombiniert werden, sind in
 allen Fights vom BV2 her gleichstarke Einheiten einzusetzen. Die Toleranz betr�gt hierbei +/- 2% des verabredeten BV2.
 
-die Protokolle sind an:                                    chapterfightwertung@mechforce.de
-   sowie zus�tzlich an:                                    akademie@mechforce.de zu versenden.
+die Protokolle sind an:                                    e-mail-removed
+   sowie zus�tzlich an:                                    e-mail-removed zu versenden.
 
 Eine bebilderte Dokumentation der Pr�fungs-Fights / Szenario / ToP w�re w�nschenswert.
 
@@ -2140,11 +2140,11 @@ Ordentlichen Vereinsmitgliedern wird die Terra Post grunds�tzlich nur als PDF-
                                   c/o Thorsten ,,Elfe" Elfers
 
                                              Steendammswisch 44 22459 Hamburg
-                                                   eMail: vorstand@mechforce.de
+                                                   eMail: e-mail-removed
 
                                                             Vereinsregister:
                                                  AG Duisburg Registernr. VR 3709
-                                                 Kontakt: terrapost@mechforce.de
+                                                 Kontakt: e-mail-removed
                                                  � 2022 MechForce Germany e.V.
 
           � 2013 The Topps Company, Inc. - all rights reserved. Alpha Strike, Quick Strike, BattleTech, BattleMech,
@@ -4026,7 +4026,7 @@ Die Veranstaltung kann 32 Pl�tze bieten, Tagesg�ste sind nach Absprache grun
 
 Sendet Eure Anmeldung oder Fragen bitte formlos an eine der folgenden eMail Adressen.
 
-lost020280@yahoo.de oder op-thor@mechforce.de
+e-mail-removed oder e-mail-removed
       Wir hoffen, ihr freut Euch genauso wie wir!
 
 LG, die Orga der Operation Thor
@@ -4053,9 +4053,9 @@ Arbeitskreise (AK's) - klicke bitte hier: Arbeitskreise
 
 Homepage - klicke bitte hier: Homepage
 
-                                        ... oder schreibe eine Mail an webmaster@mechforce.de
+                                        ... oder schreibe eine Mail an e-mail-removed
 
-Terra Post - Kontakt �ber terrapost@mechforce.de
+Terra Post - Kontakt �ber e-mail-removed
 
          Allgemeine oder Fragen zum Verein - Siehe bitte unten!
 
@@ -4071,26 +4071,26 @@ darauf achten, dass entsprechende Slots zur Verf�gung stehen! Ansonsten sind f
 zu streichenden Mechs zu benennen.
 
                                         Anfragen bzgl. der Chapter der Classic Battletech (CBT) Zeitschiene an
-                                                                  chapter@mechforce.de
+                                                                  e-mail-removed
 
                                         Anfragen bzgl. der Chapter der Inner Sphere aktuell (ISakt) Zeitschiene an
-                                                                  chapter@mechforce.de
+                                                                  e-mail-removed
 
                                        Anfragen bzgl. der Chapter der Clan- und JIHAD-Zeitschienen,
                                                                              aber auch Regelfragen in Sachen Battletech an
 
-                                                                 clankonklave@mechforce.de oder info@mechforce.de
+                                                                 e-mail-removed oder e-mail-removed
 
                                        ChapterFight-Protokolle aller Zeitschienen bitte an
 
-                                              chapterfightwertung@mechforce.de
+                                              e-mail-removed
 
 Wer ein Szenario zur Wertung bringen m�chte, sende das entsprechende Protokoll bitte an
 
-szenariowertung@mechforce.de (Das Szenariowertungsprotokoll findet sich in der digitalen Mitgliedsmappe, sollte es
+e-mail-removed (Das Szenariowertungsprotokoll findet sich in der digitalen Mitgliedsmappe, sollte es
 sich dabei gleichzeitig um einen ChF handeln, ist dies bitte auf dem Protokoll zu vermerken)
 
-Allgemeine oder Fragen zum Verein bitte an info@mechforce.de Dar�ber hinaus sind wir auch gut in unse-
+Allgemeine oder Fragen zum Verein bitte an e-mail-removed Dar�ber hinaus sind wir auch gut in unse-
 
 rem Forum oder bei Facebook erreichbar, entweder bei der Gruppe Battletech Deutschland oder auf unserer Face-
 bookseite MechForce Germany e.V.
@@ -4099,7 +4099,7 @@ Spieler in der N�he findet man �brigens eventuell hier: Battletech-Spielerka
 
 mfG 11e
 
-         Ach, die LINKS funktionieren nicht? Wenn man an info@mechforce.de schreibt,
+         Ach, die LINKS funktionieren nicht? Wenn man an e-mail-removed schreibt,
          bekommt man die PDF-Datei mit funktionierenden LINKS!
 
                                    60
@@ -4208,12 +4208,12 @@ Ordentlichen Vereinsmitgliedern wird die Terra Post grunds�tzlich nur als PDF-
                                                            c/o Thorsten Elfers
                                              Steendammswisch 44 22459 Hamburg
 
-                                                   eMail: vorstand@mechforce.de
+                                                   eMail: e-mail-removed
 
                                                             Vereinsregister:
 
                                                  AG Duisburg Registernr. VR 3709
-                                                 Kontakt: terrapost@mechforce.de
+                                                 Kontakt: e-mail-removed
                                                  � 2021 MechForce Germany e.V.
 
           � 2013 The Topps Company, Inc. - all rights reserved. Alpha Strike, Quick Strike, BattleTech, BattleMech,
@@ -4279,7 +4279,7 @@ tober mit gro�er Mehrheit beschlossen, bitte denkt            Spielfelder son-
 an die �berweisung Eures Mitgliedsbeitrages.
 Unsere Bankverbindung findet man hier: MFG-                   Atmosph�re drumherum einfangen. Und dann
 Homepage ... man kann aber auch Paypal nutzen:
-mfg.elfe@gmail.com (und bitte immer die Mitglieds-            schreibt er auch noch ausf�hrliche Berichte dazu -
+e-mail-removed (und bitte immer die Mitglieds-            schreibt er auch noch ausf�hrliche Berichte dazu -
 nummer angeben).
                                                               klasse!
 Unsere Beitragsordnung wurde nat�rlich entspre-
@@ -4665,7 +4665,7 @@ Man verabredet sich per Discord mit den entsprechen-
 den Ansprechpartnern und es kann quasi gleich losge-                            Jetzt wird ganz einfach klassisch die erste Ini gew�rfelt.
 legt werden.
 Wer diesbez�glich mehr wissen m�chte, kann an in-                               Der Ziehende gibt
-fo@mechforce.de schreiben und erh�lt entsprechende                              hierbei seinen Mo-
+e-mail-removed schreiben und erh�lt entsprechende                              hierbei seinen Mo-
 Infos und Links.                                                                ve mit Hilfe der
                                                                                 Waben-
 Eine weitere interessante Variante ist                                          Koordinaten an
@@ -6282,7 +6282,7 @@ MFG-ACCESSOIRES
                                                                  und Accessoire haben m�chte,
                                                                  kann er dies an:
 
-                                                                           info@mechforce.de
+                                                                           e-mail-removed
                                                                  ... mailen, wir schauen dann, was
                                                                  da m�glich ist.
                                                                  Dar�ber hinaus gibt es noch unse-
@@ -6646,9 +6646,9 @@ Arbeitskreise (AK's) - klicke bitte hier: Arbeitskreise
 
 Homepage - klicke bitte hier: Homepage
 
-                                        ... oder schreibe eine Mail an webmaster@mechforce.de
+                                        ... oder schreibe eine Mail an e-mail-removed
 
-Terra Post - Kontakt �ber terrapost@mechforce.de
+Terra Post - Kontakt �ber e-mail-removed
 
          Allgemeine oder Fragen zum Verein - Siehe bitte unten!
 
@@ -6664,26 +6664,26 @@ darauf achten, dass entsprechende Slots zur Verf�gung stehen! Ansonsten sind f
 zu streichenden Mechs zu benennen.
 
                                         Anfragen bzgl. der Chapter der Classic Battletech (CBT) Zeitschiene an
-                                                                  chapter@mechforce.de
+                                                                  e-mail-removed
 
                                         Anfragen bzgl. der Chapter der Inner Sphere aktuell (ISakt) Zeitschiene an
-                                                                  chapter@mechforce.de
+                                                                  e-mail-removed
 
                                        Anfragen bzgl. der Chapter der Clan- und JIHAD-Zeitschienen,
                                                                              aber auch Regelfragen in Sachen Battletech an
 
-                                                                 clankonklave@mechforce.de oder info@mechforce.de
+                                                                 e-mail-removed oder e-mail-removed
 
                                        ChapterFight-Protokolle aller Zeitschienen bitte an
 
-                                              chapterfightwertung@mechforce.de
+                                              e-mail-removed
 
   Wer ein Szenario zur Wertung bringen m�chte, sende das entsprechende Protokoll bitte an
 
-   szenariowertung@mechforce.de (Das Szenariowertungsprotokoll findet sich in der digitalen Mitgliedsmappe, sollte
+   e-mail-removed (Das Szenariowertungsprotokoll findet sich in der digitalen Mitgliedsmappe, sollte
    es sich dabei gleichzeitig um einen ChF handeln, ist dies bitte auf dem Protokoll zu vermerken)
 
-Allgemeine oder Fragen zum Verein bitte an info@mechforce.de Dar�ber hinaus sind wir auch gut in unse-
+Allgemeine oder Fragen zum Verein bitte an e-mail-removed Dar�ber hinaus sind wir auch gut in unse-
 
 rem Forum oder bei Facebook erreichbar, entweder bei der Gruppe Battletech Deutschland oder auf unserer Face-
 bookseite MechForce Germany e.V.
@@ -6692,7 +6692,7 @@ Spieler in der N�he findet man �brigens eventuell hier: Battletech-Spielerka
 
 mfG 11e
 
-         Ach, die LINKS funktionieren nicht? Wenn man an info@mechforce.de schreibt,
+         Ach, die LINKS funktionieren nicht? Wenn man an e-mail-removed schreibt,
          bekommt man die PDF-Datei mit funktionierenden LINKS!
 
 ## MechForce Germany file: TerraPost45.pdf
@@ -6786,12 +6786,12 @@ Ordentlichen Vereinsmitgliedern wird die Terra Post grunds�tzlich nur als PDF-
                                                            c/o Thorsten Elfers
                                              Steendammswisch 44 22459 Hamburg
 
-                                                   eMail: vorstand@mechforce.de
+                                                   eMail: e-mail-removed
 
                                                             Vereinsregister:
 
                                                  AG Duisburg Registernr. VR 3709
-                                                 Kontakt: terrapost@mechforce.de
+                                                 Kontakt: e-mail-removed
                                                  � 2020 MechForce Germany e.V.
 
           � 2013 The Topps Company, Inc. - all rights reserved. Alpha Strike, Quick Strike, BattleTech, BattleMech,
@@ -7040,7 +7040,7 @@ Mitspieler!
 
                              Foren und Internetseiten, insbesondere
 
-                             Discord oder info@mechforce.de
+                             Discord oder e-mail-removed
 
 
                                      19.Juli 2020
@@ -7784,9 +7784,9 @@ Arbeitskreise (AK's) - klicke bitte hier: Arbeitskreise
 
 Homepage - klicke bitte hier: Homepage
 
-                                        ... oder schreibe eine Mail an webmaster@mechforce.de
+                                        ... oder schreibe eine Mail an e-mail-removed
 
-Terra Post - Kontakt �ber terrapost@mechforce.de
+Terra Post - Kontakt �ber e-mail-removed
 
          Allgemeine oder Fragen zum Verein - Siehe bitte unten!
 
@@ -7803,27 +7803,27 @@ darauf achten, dass entsprechende Slots zur Verf�gung stehen! Ansonsten sind f
 zu streichenden Mechs zu benennen.
 
                                           Anfragen bzgl. der Chapter der Classic Battletech (CBT) Zeitschiene an
-                                        chapter@mechforce.de oder akira213@gmx.de und phobos8888@web.de
+                                        e-mail-removed oder e-mail-removed und e-mail-removed
 
                                           Anfragen bzgl. der Chapter der Inner Sphere aktuell (ISakt) Zeitschiene an
-                                chapter@mechforce.de oder mpaul@mechforce.de oder hippi4one@gmail.com
+                                e-mail-removed oder e-mail-removed oder e-mail-removed
 
            Anfragen bzgl. der Chapter der Clan- und JIHAD-Zeitschienen,
          aber auch Regelfragen in Sachen Battletech an
-         clankonklave@mechforce.de oder duke-of-northwind@mechforce.de
+         e-mail-removed oder e-mail-removed
 
-                                  oder info@mechforce.de
+                                  oder e-mail-removed
 
                     ChapterFight-Protokolle aller Zeitschienen bitte an
 
-                chapterfightwertung@mechforce.de
+                e-mail-removed
 
   Wer ein Szenario zur Wertung bringen m�chte, sende das entsprechende Protokoll bitte an
 
-   szenariowertung@mechforce.de (Das Szenariowertungsprotokoll findet sich in der digitalen Mitgliedsmappe, sollte
+   e-mail-removed (Das Szenariowertungsprotokoll findet sich in der digitalen Mitgliedsmappe, sollte
    es sich dabei gleichzeitig um einen ChF handeln, ist dies bitte auf dem Protokoll zu vermerken)
 
-Allgemeine oder Fragen zum Verein bitte an info@mechforce.de Dar�ber hinaus sind wir auch gut in unse-
+Allgemeine oder Fragen zum Verein bitte an e-mail-removed Dar�ber hinaus sind wir auch gut in unse-
 
 rem Forum oder bei Facebook erreichbar, entweder bei der Gruppe Battletech Deutschland oder auf unserer Face-
 bookseite MechForce Germany e.V.
@@ -7832,7 +7832,7 @@ Spieler in der N�he findet man �brigens eventuell hier: Battletech-Spielerka
 
 mfG 11e
 
-         Ach, die LINKS funktionieren nicht? Wenn man an info@mechforce.de schreibt,
+         Ach, die LINKS funktionieren nicht? Wenn man an e-mail-removed schreibt,
          bekommt man die PDF-Datei mit funktionierenden LINKS!
 
 ## MechForce Germany file: TerraPost45Chapter.pdf
@@ -8434,7 +8434,7 @@ Ende 2025 kam noch die Variante:
      - 3025: Golem GL-02 OD
 hinzu.
 
-MechForce Germany e.V. - c/o Markus Kerlin - Cesar- Klein-Ring 22 - 22309 Hamburg - info@mechforce.de
+MechForce Germany e.V. - c/o Markus Kerlin - Cesar- Klein-Ring 22 - 22309 Hamburg - e-mail-removed
                                         Vereinsregister VR 3709 - Amtsgericht Duisburg
                                                             www.mechforce.de
                                                                         1
@@ -8443,7 +8443,7 @@ MechForce Germany e.V. - c/o Markus Kerlin - Cesar- Klein-Ring 22 - 22309 Hambur
 Ich habe den Golem im Chapter, wie komme ich an ein Modell?
 Wie oben geschrieben kann man sich die Druckvorlage auf www.hardwarestudios.co kaufen. F�r diejenigen
 unter den Mitgliedern, welche keinen 3D-Drucker zur Verf�gung haben bzw. jemanden, der das Modell f�r
-ihn kauft, wende sich bitte an Christoph Beltz (vorstand@mechforce.de) und kann bei ihm f�r einen kleinen
+ihn kauft, wende sich bitte an Christoph Beltz (e-mail-removed) und kann bei ihm f�r einen kleinen
 Betrag und Versandkosten f�r den Eigenbedarf eine kleine Menge des Mechs bestellen.
 Dieses Angebot richtet sich exklusiv nur an MechForce Mitglieder um bei Chapterfights den Mech
 darstellen zu k�nnen.
@@ -8487,7 +8487,7 @@ Informationen zu den ersten Drei kann man aktuell auf mechforce.de runterladen.
 Vom Vorstand ist perspektivisch geplant alle MechForce Mechs als 3D Drucke zur Verf�gung zu haben.
 Aktuell gibt es nur den Golem. Die ersten beiden Mechs sind in den 2000er Jahren als Zinnfigur erschienen.
 
-       MechForce Germany e.V. - c/o Markus Kerlin - Cesar- Klein-Ring 22 - 22309 Hamburg - info@mechforce.de
+       MechForce Germany e.V. - c/o Markus Kerlin - Cesar- Klein-Ring 22 - 22309 Hamburg - e-mail-removed
                                                 Vereinsregister VR 3709 - Amtsgericht Duisburg
                                                                     www.mechforce.de
                                                                                 2
@@ -8559,7 +8559,7 @@ Sprungd�sen:            Keine
 Sprungreichweite:       0 m
 Panzerung:              Leviathon Plus Standard
 
-MechForce Germany e.V. - c/o Markus Kerlin - Cesar- Klein-Ring 22 - 22309 Hamburg - info@mechforce.de
+MechForce Germany e.V. - c/o Markus Kerlin - Cesar- Klein-Ring 22 - 22309 Hamburg - e-mail-removed
                                         Vereinsregister VR 3709 - Amtsgericht Duisburg
                                                             www.mechforce.de
                                                                         1
@@ -8593,7 +8593,7 @@ Produktion: Jens Koopmann und Casten Fegel
 
                                           Figur und Fotos von Markus Kerlin
 
-MechForce Germany e.V. - c/o Markus Kerlin - Cesar- Klein-Ring 22 - 22309 Hamburg - info@mechforce.de
+MechForce Germany e.V. - c/o Markus Kerlin - Cesar- Klein-Ring 22 - 22309 Hamburg - e-mail-removed
                                         Vereinsregister VR 3709 - Amtsgericht Duisburg
                                                             www.mechforce.de
                                                                         2
@@ -8771,7 +8771,7 @@ MechForce Mitglieder erh�ltlich ist.
 Verantwortlicher f�r den Umbau: Markus Kerlin
 Produktion: Jens Koopmann und Carsten Fegel
 
-       MechForce Germany e.V. - c/o Markus Kerlin - Cesar- Klein-Ring 22 - 22309 Hamburg - info@mechforce.de
+       MechForce Germany e.V. - c/o Markus Kerlin - Cesar- Klein-Ring 22 - 22309 Hamburg - e-mail-removed
                                                 Vereinsregister VR 3709 - Amtsgericht Duisburg
                                                                     www.mechforce.de
                                                                                 1
@@ -8820,7 +8820,7 @@ Reparaturen sehr vereinfacht werden. Da der Nightwatch zum gro�en Teil Energie
 Mit seiner flexiblen Waffenphalanx, hohen Mobilit�t und zuverl�ssigen Panzerung kann der Nightwatch fast
 alle Arten von Bodenzielen angreifen und unter schweres Feuer nehmen. Zur Luftabwehr ist er jedoch nicht
 
-MechForce Germany e.V. - c/o Markus Kerlin - Cesar- Klein-Ring 22 - 22309 Hamburg - info@mechforce.de
+MechForce Germany e.V. - c/o Markus Kerlin - Cesar- Klein-Ring 22 - 22309 Hamburg - e-mail-removed
                                         Vereinsregister VR 3709 - Amtsgericht Duisburg
                                                             www.mechforce.de
                                                                         2
@@ -8875,7 +8875,7 @@ Funksystem:                     Epsilon Eridani
 Ortungs-/Zielerfassungssystem:  Angst Clear Channel 3
                                 RCA Instatrac Mk XII
 
-MechForce Germany e.V. - c/o Markus Kerlin - Cesar- Klein-Ring 22 - 22309 Hamburg - info@mechforce.de
+MechForce Germany e.V. - c/o Markus Kerlin - Cesar- Klein-Ring 22 - 22309 Hamburg - e-mail-removed
                                         Vereinsregister VR 3709 - Amtsgericht Duisburg
                                                             www.mechforce.de
                                                                         3
@@ -8884,7 +8884,7 @@ MechForce Germany e.V. - c/o Markus Kerlin - Cesar- Klein-Ring 22 - 22309 Hambur
 Offizieller deutscher BattleTech-Fanclub
 
                     Deutsche Bank 24 Neuss � BLZ: 300 700 24 � Kto.-Nr.: 903 62 86 � Vorstandsvorsitzender: Jens Mohrmann
-                                                    Internet: http://www.mechforce.de � email: info@mechforce.de
+                                                    Internet: http://www.mechforce.de � email: e-mail-removed
 
 ## MechForce Germany file: MechWarriorKonzept.pdf
 
@@ -9193,7 +9193,7 @@ f�r Szenario 25
                             Arbeitskreisleiter f�r Cons und Turniere
 
 Deutsche Bank 24, Neuss � BLZ: 300 700 24 � Kto.-Nr.: 903 62 86 � Vorstandsvorsitzender: Christian Waidner
-                                 Internet: http://www.mechforce.de � email: info@mechforce.de
+                                 Internet: http://www.mechforce.de � email: e-mail-removed
 
 ## MechForce Germany file: MechWarriorKonzeptAuswertung.pdf
 
@@ -9296,7 +9296,7 @@ MechForce Mech Boomslang Alpha Strike Datenblatt
 Design der Karte: Mike Wilke
 Stand: 2024
 
-       MechForce Germany e.V. - c/o Markus Kerlin - Cesar- Klein-Ring 22 - 22309 Hamburg - info@mechforce.de
+       MechForce Germany e.V. - c/o Markus Kerlin - Cesar- Klein-Ring 22 - 22309 Hamburg - e-mail-removed
                                                 Vereinsregister VR 3709 - Amtsgericht Duisburg
                                                                     www.mechforce.de
                                                                                 1

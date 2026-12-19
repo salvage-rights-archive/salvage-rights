@@ -9,7 +9,7 @@ Introduction                                                           A Fuzion 
 
 The Mekton Plug-In for Fuzion is widely regarded as                    by Christian Conkle
 hastily presented. I have designed an alternative that,
-although simple, is perfectly aligned with existing Mekton            (conkle@europa.com, http://www.europa.com/~conkle)
+although simple, is perfectly aligned with existing Mekton            (e-mail-removed, http://www.europa.com/~conkle)
 Zeta material. This plug-in will design simple Roadstriker-
 scale Vehicles and is not intended to approach it's parent,       current number in half. In every other respect, I have tried
 Mekton Zeta Plus, in complexity or detail.                        to provide both Mekton Zeta and Fuzion statistics for
