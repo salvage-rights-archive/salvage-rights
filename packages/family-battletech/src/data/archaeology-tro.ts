@@ -38,13 +38,28 @@ export interface ArchaeologySite {
   readonly armor?: readonly ArchaeologyArmorMapping[];
   /** Every page of the site we recovered, each with its original address and archive copy. */
   readonly pages?: readonly SampsonPage[];
+  /** What we changed in the site's copied text (the story, the TRO headers, the design descriptions), shown above the story. */
+  readonly editingNote?: string;
   /** The site's own story, as printed, under headings. */
   readonly story?: readonly { readonly heading: string; readonly paragraphs: readonly string[]; readonly credit: string }[];
   /** The designs the site presents, with their own text. */
   readonly designs?: readonly SampsonDesign[];
 }
 
-const SAMPSON_STORY_CREDIT = "By Nic and Chris, from the history page of Sampson Mechanized Industries (samphist.html), as printed.";
+const SAMPSON_STORY_CREDIT = "By Nic and Chris, from the history page of Sampson Mechanized Industries (samphist.html), as printed, with its spelling corrected (see the editing note).";
+
+/** The spelling we corrected in the copied text, and nothing else (2026-12-19). Names, game terms and British spellings stay as printed. */
+const SAMPSON_EDITING_NOTE =
+  "We corrected spelling errors in the site's text, and changed nothing else in it: " +
+  "acheivement to achievement, aggrivates to aggravates, amd to and, auxilary to auxiliary, circutry to circuitry, condusive to conducive, conections to connections, " +
+  "feasable to feasible, lighjt to light, manueverability to maneuverability, manuevers to maneuvers, manufacure to manufacture, millenia to millennia, missle to missile, " +
+  "mouned to mounted, neccessary to necessary, origional to original, outmanuever to outmaneuver, particulairly to particularly, peice(s) to piece(s), regulairly to regularly, " +
+  "replasing to replacing, slitly to slightly, Smapson and Samson to Sampson, snached to snatched, streched to stretched, strenth to strength, sucessful to successful, " +
+  "sucession to succession, unwieldly to unwieldy; the canon names Drillisons to Drillsons and Berzerker to Berserker; it's to its where it means 'of it' (four times); " +
+  "and a stray letter t after a history paragraph is gone. The site's own names (the Brigadeirs, Corean-II Delux, Hellripper, Stoneheart) and British spellings (centre, honour, metres) are kept as printed. " +
+  "The six reader designs whose pages print no description carry text of our own, and each says so. " +
+  "Where a design as printed breaks the construction rules (too much armor for its tons, more parts than its slots hold, too many weapons in a bay), " +
+  "we corrected it under the current rules and the edition each design is built in. Each correction is marked \"Corrected (ours)\" in the unit's notes, with the page's own figure.";
 
 /** The owner's ruling (2026-12-17) on Sampson's pages, and the wording it rests on. */
 export const ARCHAEOLOGY_SAMPSON_SHARING =
@@ -95,6 +110,7 @@ export const ARCHAEOLOGY_SITES: readonly ArchaeologySite[] = [
     rights: `${ARCHAEOLOGY_SAMPSON_SHARING} The original site is dead (DNS fails).`,
     itemIds: SAMPSON_ITEMS,
     pages: SAMPSON_PAGES,
+    editingNote: SAMPSON_EDITING_NOTE,
     story: [
       { heading: "The History of Sampson", paragraphs: SAMPSON_HISTORY, credit: SAMPSON_STORY_CREDIT },
       { heading: "Sampson Design Philosophies", paragraphs: SAMPSON_PHILOSOPHY, credit: SAMPSON_STORY_CREDIT },
@@ -138,12 +154,28 @@ export const ARCHAEOLOGY_SITES: readonly ArchaeologySite[] = [
   },
 ];
 
+// Years (ours, marked `yearsInferred`). The site prints none for its equipment. Its history has the colonists reach the Warhammer
+// system in May 3054, the system only "four years" settled (so the site's present is 3058), and by 3058 the 'Mech, aerospace and
+// DropShip plants running full time. The designs print 3058 (the Arrow II 3059). So every item is in production by 3058, after a
+// prototype year read from its own text:
+// - Grenades: the idea came from a Black Sunshine (a Sampson 'Mech) throwing an ammunition truck at pirates, so after the 'Mech
+//   plants start; simple to make. Prototype 3057, production 3058.
+// - EMP cannons, ground-effect jump jets: no history; R+D work of the colony's first years. Prototype 3056, production 3058.
+// - Medium, Sampson Heavy and Block Clearer flamers, Screamer NARC pods: asked for by Sampson High Command for its own forces
+//   (urban fighting, beacons for Arrow IV). Prototype 3057, production 3058.
+// - Mech Buster cannons and their rounds: "field tests" knocked over the 'Mech that fired them before the vehicle mount and recoil
+//   spades fixed it, a longer programme. Prototype 3056, production 3058.
+// - Ultra PPC: a one-off built as a joke and "only in use with The Wildcards Assault Unit"; the Gunslinger (3058) carries it.
+//   Prototype only, 3058, with no production year (the catalog's convention for a "P" date: the first year, nothing later).
+// - Spider drones and their modules: "a new development". Prototype only, 3058.
+// - Stealth Cloak: "developed for the Arrow II" (introduced 3059) and in "a limited production run of fifty". Prototype 3058,
+//   production 3059.
 const SAMPSON_DEFAULTS = {
   techBase: "inner-sphere" as const,
   credit: ARCHAEOLOGY_SAMPSON_CREDIT,
   checked: "text" as const,
   yearsInferred: true,
-  availability: [{ from: 3025 }],
+  availability: [{ from: 3058 }],
   cite: ARCHAEOLOGY_SAMPSON_BOOK,
 };
 
@@ -181,6 +213,8 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
     items: [
       {
         id: "mini-grenade-is",
+        availability: [{ from: 3058 }],
+        prototypeYear: 3057,
         name: "Mini-Grenade",
         aliases: ["Mini Grenade"],
         tons: 1,
@@ -191,6 +225,8 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
       },
       {
         id: "mech-grenade-is",
+        availability: [{ from: 3058 }],
+        prototypeYear: 3057,
         name: "Mech Grenade",
         aliases: ["'Mech Grenade", "Mech Grenades"],
         tons: 1,
@@ -201,6 +237,8 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
       },
       {
         id: "demolition-charge-is",
+        availability: [{ from: 3058 }],
+        prototypeYear: 3057,
         name: "Demolition Charge",
         aliases: ["'Mech Demolition Charge"],
         tons: 1,
@@ -223,6 +261,8 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
     items: [
       {
         id: "small-emp-cannon-is",
+        availability: [{ from: 3058 }],
+        prototypeYear: 3056,
         name: "Small EMP Cannon",
         aliases: ["Small EMP"],
         tons: 2,
@@ -234,6 +274,8 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
       },
       {
         id: "medium-emp-cannon-is",
+        availability: [{ from: 3058 }],
+        prototypeYear: 3056,
         name: "Medium EMP Cannon",
         aliases: ["Medium EMP"],
         tons: 6,
@@ -245,6 +287,8 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
       },
       {
         id: "large-emp-cannon-is",
+        availability: [{ from: 3058 }],
+        prototypeYear: 3056,
         name: "Large EMP Cannon",
         aliases: ["Large EMP"],
         tons: 8,
@@ -267,6 +311,8 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
     items: [
       {
         id: "ground-effect-jump-jets-is",
+        availability: [{ from: 3058 }],
+        prototypeYear: 3056,
         name: "Ground-Effect Jump Jets",
         aliases: ["GEJJ", "Ground Effect Jump Jets"],
         tons: 0,
@@ -287,6 +333,8 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
     items: [
       {
         id: "ammo-screamer-narc-pods-is",
+        availability: [{ from: 3058 }],
+        prototypeYear: 3057,
         name: "Screamer NARC Pods",
         aliases: ["Screamer NARC Pod", "Screamer Pods"],
         shotsPerTon: 6,
@@ -307,6 +355,8 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
     items: [
       {
         id: "medium-flamer-is",
+        availability: [{ from: 3058 }],
+        prototypeYear: 3057,
         name: "Medium Flamer",
         aliases: ["Medium Heavy Flamer"],
         tons: 3,
@@ -321,6 +371,8 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
         // The site's Heavy Flamer shares only its name with the canon one (1.5 t, 1 slot, 4 damage): it is the middle of Sampson's
         // three flamers, so it is its own row, named for its maker to keep the two apart in the picker.
         id: "sampson-heavy-flamer-is",
+        availability: [{ from: 3058 }],
+        prototypeYear: 3057,
         name: "Sampson Heavy Flamer",
         aliases: ["Heavy Flamer (Sampson)"],
         tons: 9,
@@ -333,6 +385,8 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
       },
       {
         id: "block-clearer-ultra-heavy-flamer-is",
+        availability: [{ from: 3058 }],
+        prototypeYear: 3057,
         name: "\"Block Clearer\" Ultra-Heavy Flamer",
         aliases: ["Block Clearer", "Ultra-Heavy Flamer", "Ultra Heavy Flamer"],
         tons: 11,
@@ -360,6 +414,7 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
     items: [
       {
         id: "ultra-ppc-is",
+        availability: [{ from: 3058 }],
         name: "Ultra PPC",
         aliases: ["Ultra-PPC"],
         tons: 12,
@@ -385,6 +440,8 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
     items: [
       {
         id: "mech-buster-light-is",
+        availability: [{ from: 3058 }],
+        prototypeYear: 3056,
         name: "Light Mech Buster Assault Cannon",
         aliases: ["Light Mech Buster", "Mech Buster Assault Cannon (Light)"],
         tons: 9,
@@ -395,6 +452,8 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
       },
       {
         id: "mech-buster-heavy-is",
+        availability: [{ from: 3058 }],
+        prototypeYear: 3056,
         name: "Heavy Mech Buster Assault Cannon",
         aliases: ["Heavy Mech Buster", "Mech Buster Assault Cannon (Heavy)"],
         tons: 15,
@@ -417,6 +476,8 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
     items: [
       {
         id: "ammo-mech-buster-light-is",
+        availability: [{ from: 3058 }],
+        prototypeYear: 3056,
         name: "Light Mech Buster Ammo",
         aliases: ["Light Mech Buster Assault Cannon Ammo"],
         shotsPerTon: 5,
@@ -424,6 +485,8 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
       },
       {
         id: "ammo-mech-buster-heavy-is",
+        availability: [{ from: 3058 }],
+        prototypeYear: 3056,
         name: "Heavy Mech Buster Ammo",
         aliases: ["Heavy Mech Buster Assault Cannon Ammo"],
         shotsPerTon: 3,
@@ -441,6 +504,7 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
     items: [
       {
         id: "basic-spider-drone-is",
+        availability: [{ from: 3058 }],
         name: "Basic Spider Drone",
         aliases: ["Basic Drone", "Spider Drone (Basic)"],
         tons: 2,
@@ -450,6 +514,7 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
       },
       {
         id: "advanced-spider-drone-is",
+        availability: [{ from: 3058 }],
         name: "Advanced Spider Drone",
         aliases: ["Advanced Drone", "Spider Drone (Advanced)"],
         tons: 2,
@@ -459,6 +524,7 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
       },
       {
         id: "spider-drone-bomb-module-is",
+        availability: [{ from: 3058 }],
         name: "Spider Drone Bomb Module",
         aliases: ["Spider Drone Bomb", "Spider Bomb Drone"],
         tons: 0,
@@ -469,6 +535,7 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
       },
       {
         id: "spider-drone-sensor-module-is",
+        availability: [{ from: 3058 }],
         name: "Spider Drone Sensor Module",
         aliases: ["Spider Drone Sensor"],
         tons: 0,
@@ -478,6 +545,7 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
       },
       {
         id: "spider-drone-courier-module-is",
+        availability: [{ from: 3058 }],
         name: "Spider Drone Courier Module",
         aliases: ["Spider Drone Courier"],
         tons: 0,
@@ -498,6 +566,8 @@ export const ARCHAEOLOGY_EQUIPMENT: EquipmentGroup[] = [
     items: [
       {
         id: "stealth-cloak-is",
+        availability: [{ from: 3059 }],
+        prototypeYear: 3058,
         name: "Stealth Cloak",
         aliases: ["Stealth Cloaking System"],
         printedNote:

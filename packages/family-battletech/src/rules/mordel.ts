@@ -394,6 +394,8 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
     cockpit: mapPart(COCKPIT_WORDS, "cockpit", unit["cockpit"]),
     structure: mapPart(STRUCTURE_WORDS, "structure", unit["structure"]),
     ...(structureTech ? { structureTech } : {}),
+    // A mixed unit's own base (Mordel gives it beside mixed_tech): an Inner Sphere chassis has no automatic CASE, even on a Clan structure (Mordel's reading, taken 2026-12-18).
+    ...(isMixed && unitTech ? { base: unitTech } : {}),
     armorType: mapPart(ARMOR_WORDS, "armor", unit["armor"]),
     myomer: mapPart(MYOMER_WORDS, "myomer", unit["myomer"]),
     heatSinks: { type: mapPart(HEAT_SINK_WORDS, "heat sink", unit["heat_sinks"]), count: heatCount ?? 0 },

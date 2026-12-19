@@ -7,6 +7,24 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-18",
+    kind: "patched",
+    title: "Sampson's designs now build by the rules, and its dates fit its story",
+    text: "Where a Sampson page broke the construction rules, we corrected the design and say so in its notes, beside the page's own figure: too much armor for the tons, parts in slots they do not fit, and the Conqueror's lines of up to 40 guns, cut to the eight a DropShip bay may hold. Spelling slips copied from the pages are corrected, and an editing note on the site page lists every one. The six reader designs with no description carry Technical Readout text of our own, and each says so. The gear's dates now follow the site's story: prototypes from 3056 and production in 3058, four years after the colonists landed.",
+  },
+  {
+    date: "2026-12-18",
+    kind: "added",
+    title: "A Maintenance Point Value for BattleSpace fighters",
+    text: "BattleSpace gives a formula (p. 57) that approximates the Combat Value the Mercenary's Handbook 3055 prints for each canon fighter. Every BattleSpace fighter and small craft now shows that figure and how it was reached. Sampson's four fighters, which never had a Combat Value, get one: the Star Fire comes to 2,685.",
+  },
+  {
+    date: "2026-12-18",
+    kind: "patched",
+    title: "Automatic Clan CASE priced as Mordel prices it",
+    text: "After talking it over with Mordel's maintainer, we price automatic Clan CASE the same way. There is no charge where Inner Sphere CASE or CASE II already protects the location, none for ammunition that cannot explode (Gauss, plasma, nail and rivet rounds), and none on an Inner Sphere chassis built with Clan endo steel. BattleSpace's limit of eight weapons a bay now applies to DropShips only, as the book says; a WarShip's bays may hold any number.",
+  },
+  {
+    date: "2026-12-18",
     kind: "added",
     title: "Sampson in Alpha Strike, and a Sampson page laid out like a TRO",
     text: "The Alpha Strike Companion has no rows for Sampson's weapons and ignores what it does not list, so we wrote each one a row the way the book's own are built: a tenth of the damage in each range its reach covers. The EMP cannons and flamers put heat on their target, the Ultra PPC counts a quarter because it fires once in four turns, and the Stealth Cloak gives Angel ECM and Stealth. Every Sampson 'Mech, tank and fighter now has an Alpha Strike card, the fighters and large craft included. The Ultra PPC can now go on fighters (the Arrow II carries two), the older AeroTech books offer both it and the cloak, and the Master Rules price Sampson gear at our figures. The site's page now has six headers: 'Mechs, Aerospace, Vehicles, Naval, Equipment and Other. Each design's entry holds everything about it: its readout, its story, its units, its sheet and card, its page, and the special gear it carries.",

@@ -31,7 +31,7 @@ import {
   bsMaxThrust,
 } from "../../../rules/battlespace-construction";
 import { bsCostDefaults, bsCostSheet } from "../../../rules/battlespace-cost";
-import { BS_FIGHTER_FUEL_POINTS_PER_TON, bsArmorValueOfPoints, bsFighterFuelPoints, bsFighterMaxThrust, bsFighterWeaponsCost } from "../../../rules/battlespace-fighter";
+import { BS_FIGHTER_FUEL_POINTS_PER_TON, bsArmorValueOfPoints, bsFighterFuelPoints, bsFighterMaxThrust, bsFighterMpv, bsFighterWeaponsCost } from "../../../rules/battlespace-fighter";
 import { BS_COST_REMARKS, BS_LABOR } from "../../../data/battlespace-cost";
 import type { AeroOnEdit } from "../edit";
 import { NumberField, SelectField, TextField, fieldId } from "../fields";
@@ -205,6 +205,27 @@ function FighterCostPart({ record, onEdit }: { record: AeroRecord; onEdit: AeroO
       <div className="bt-grid">
         <Figure record={record} onEdit={onEdit} id="bs-cost" label="Cost (C-bills)" read={(s) => s.cost} write={(s, v) => { if (v === undefined) delete s.cost; else s.cost = v; }} hint="Empty where nothing is printed." />
       </div>
+    </section>
+  );
+}
+
+/** A fighter's or small craft's Maintenance Point Value by the Rulebook's formula (p. 57), which the book gives as an approximation of the Mercenary's Handbook 3055 Combat Value. */
+function FighterMpvPart({ record }: { record: AeroRecord }) {
+  const bs = bsOf(record);
+  if (bs.kind !== "fighter" && bs.kind !== "small-craft") return null;
+  const m = bsFighterMpv(record, bs);
+  const shown = (v: number | undefined): string => (v === undefined ? "not set" : String(v));
+  return (
+    <section className="bt-panel" aria-labelledby="bs-fighter-mpv">
+      <h2 id="bs-fighter-mpv">Maintenance Point Value</h2>
+      <p data-testid="bs-fighter-mpv">
+        {m.mpv === null
+          ? `The MPV needs the heat sinks, the thrust and the Armor Value (heat sinks ${shown(m.heatSinks)}, thrust ${shown(m.thrust)}, Armor Value ${shown(m.armorValue)}).`
+          : `MPV ${m.mpv.toLocaleString("en-US")}: ${String(m.tons)} tons × ${String(m.heatSinks)} heat sinks + ${String(m.tons)} tons × ${String(m.thrust)} thrust + ${String(m.fireFactors)} Fire Factors × 90 + Armor Value ${String(m.armorValue)} × 15.`}
+      </p>
+      <p>
+        {"Rulebook p. 57: the formula approximates the Combat Value the Mercenary’s Handbook 3055 prints for a fighter, and a fighter needs 20 percent of it in maintenance a week. The thrust is the Maximum Thrust and the Fire Factors are each line’s short-range figure (our readings: the book does not say)."}
+      </p>
     </section>
   );
 }
@@ -810,6 +831,7 @@ export default function BattleSpacePanels({ record, onEdit }: { record: AeroReco
       <ConstructionPart record={record} onEdit={onEdit} />
       <CostPart record={record} onEdit={onEdit} />
       <FighterCostPart record={record} onEdit={onEdit} />
+      <FighterMpvPart record={record} />
     </>
   );
 }

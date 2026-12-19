@@ -55,6 +55,9 @@ export interface SampsonLargeSpec extends Omit<BsDesign, "page" | "weapons" | "s
     heatSinkType: "single" | "double";
     /** The page's ammunition as the later books place it: [arc, ammunition row, tons]. */
     ammo?: readonly (readonly [string, string, number])[];
+    /** Our corrections for the later books: equipment rows put in place of those the copy gives, and the crew they ask. */
+    swap?: Readonly<Record<string, string>>;
+    crew?: number;
     /** What the later books' checks report of the conversion, after the general slip. */
     slips: readonly string[];
   };
@@ -69,7 +72,7 @@ const SRM6 = "srm-6-is";
 const at = (arc: string, id: string, n = 1, amount?: number): AeroPlace[] => Array.from({ length: n }, () => (amount === undefined ? [arc, id] : [arc, id, amount]) as AeroPlace);
 
 const SIX_AREAS =
-  "The page prints AeroTech's six armor areas, the cockpit's free ten points among them (AeroTech p. 9; the Compendium p. 117). The current rules have four facings and no free points, so the record carries the areas over by AeroTech 2's Armor Facing Table (p. 50), fractions up, and the armor check reports the points the tons do not buy.";
+  "Corrected (ours): the page prints AeroTech's six armor areas, the cockpit's free ten points among them (AeroTech p. 9; the Compendium p. 117). The later books have four facings and no free points, so the record carries the areas over by AeroTech 2's Armor Facing Table (p. 50), and where that comes to more points than the armor's tons buy, every facing is cut in proportion to what they buy.";
 
 /** The Arrow II as the page prints it; the heavy assault version changes its weapons and sinks. */
 const ARROW: Omit<SampsonFighterSpec, "name" | "model" | "mounts" | "heatSinks" | "slips"> = {
@@ -106,7 +109,8 @@ export const SAMPSON_FIGHTERS: readonly SampsonFighterSpec[] = [
     heatSinks: { type: "double", count: 0 },
     mounts: [...at("NO", "ultra-ac-10-is"), ["NO", "ammo-ultra-ac-10-is", 4], ...at("NO", ML, 2), ...at("LW", ML), ...at("RW", ML), ...at("AF", "stealth-cloak-is")],
     notes: { printed: "Max Thrust 12, interplanetary acceleration 1 G and 1 ton a burn day, Structural Integrity 8, heat sinks 10 (20): read as the engine's ten double heat sinks. Ferro-aluminum armor, 10 tons. The fluff names the Hi-Power 300XL (50 tons at Safe Thrust 8 make the 300) and a Hellripper autocannon in an underbelly pod (the page's UAC 10, read as an Ultra AC/10)." },
-    slips: [SIX_AREAS, ARROW_STEALTH, "With the cloak's 1.5 tons the parts come to 51 of the 50 tons, and the weight check reports the ton over. The print is kept."],
+    armor: { ...ARROW.armor, tons: 9 },
+    slips: [SIX_AREAS, ARROW_STEALTH, "Corrected (ours): with the cloak's 1.5 tons the parts came to 51 of the 50 tons. We took the ton off the armor: 9 tons of ferro-aluminum, where the page prints 10."],
   },
   {
     ...ARROW, name: "Arrow II AV-RO3 Heavy Assault", model: "AV-RO3 Heavy Assault",
@@ -136,22 +140,22 @@ const CONQUEROR_BAYS: BsCargoBay[] = [
 ];
 
 const CONQUEROR_LINES: readonly SampsonLargeLine[] = [
-  line("Nose", "20 ER PPC, Nose, heat 300, Fire Factor 20", [part("is-er-ppc", 20)], 300, 20),
-  line("LW", "20 ER PPC, Left Wing, heat 300, Fire Factor 20", [part("is-er-ppc", 20)], 300, 20),
-  line("RW", "20 ER PPC, Right Wing, heat 300, Fire Factor 20", [part("is-er-ppc", 20)], 300, 20),
-  line("Aft", "20 ER PPC, Aft, heat 300, Fire Factor 20", [part("is-er-ppc", 20)], 300, 20),
-  line("RW (Aft)", "10 ER PPC, Right wing (r), heat 150, Fire Factor 10", [part("is-er-ppc", 10)], 150, 10),
-  line("LW (Aft)", "10 ER PPC, Left wing (r), heat 150, Fire Factor 10", [part("is-er-ppc", 10)], 150, 10),
+  line("Nose", "20 ER PPC, Nose, heat 300, Fire Factor 20", [part("is-er-ppc", 8)], 120, 8),
+  line("LW", "20 ER PPC, Left Wing, heat 300, Fire Factor 20", [part("is-er-ppc", 8)], 120, 8),
+  line("RW", "20 ER PPC, Right Wing, heat 300, Fire Factor 20", [part("is-er-ppc", 8)], 120, 8),
+  line("Aft", "20 ER PPC, Aft, heat 300, Fire Factor 20", [part("is-er-ppc", 8)], 120, 8),
+  line("AR", "10 ER PPC, Right wing (r), heat 150, Fire Factor 10", [part("is-er-ppc", 8)], 120, 8),
+  line("AL", "10 ER PPC, Left wing (r), heat 150, Fire Factor 10", [part("is-er-ppc", 8)], 120, 8),
   line("Nose", "3 UAC/20, Nose, heat 60, Fire Factor 9", [part("clan-ultra-ac-20", 3)], 60, 9),
   line("Aft", "2 UAC/20, Rear, heat 40, Fire Factor 6", [part("clan-ultra-ac-20", 2)], 40, 6),
   line("LW", "2 UAC/20, Left wing, heat 40, Fire Factor 6", [part("clan-ultra-ac-20", 2)], 40, 6),
   line("RW", "2 UAC/20, Right wing, heat 40, Fire Factor 6", [part("clan-ultra-ac-20", 2)], 40, 6),
-  line("Nose", "40 MG, Front, heat 0, Fire Factor 8", [part("is-machine-gun", 40)], 0, 8),
-  line("Aft", "40 MG, Rear, heat 0, Fire Factor 8", [part("is-machine-gun", 40)], 0, 8),
-  line("RW", "30 MG, Right Wing, heat 0, Fire Factor 6", [part("is-machine-gun", 30)], 0, 6),
-  line("LW", "30 MG, Left Wing, heat 0, Fire Factor 6", [part("is-machine-gun", 30)], 0, 6),
-  line("RW (Aft)", "30 MG, Right Wing (R), heat 0, Fire Factor 6", [part("is-machine-gun", 30)], 0, 6),
-  line("LW (Aft)", "30 MG, Left Wing (R), heat 0, Fire Factor 6", [part("is-machine-gun", 30)], 0, 6),
+  line("Nose", "40 MG, Front, heat 0, Fire Factor 8", [part("is-machine-gun", 8)], 0, 2),
+  line("Aft", "40 MG, Rear, heat 0, Fire Factor 8", [part("is-machine-gun", 8)], 0, 2),
+  line("RW", "30 MG, Right Wing, heat 0, Fire Factor 6", [part("is-machine-gun", 8)], 0, 2),
+  line("LW", "30 MG, Left Wing, heat 0, Fire Factor 6", [part("is-machine-gun", 8)], 0, 2),
+  line("AR", "30 MG, Right Wing (R), heat 0, Fire Factor 6", [part("is-machine-gun", 8)], 0, 2),
+  line("AL", "30 MG, Left Wing (R), heat 0, Fire Factor 6", [part("is-machine-gun", 8)], 0, 2),
 ];
 
 const UAC20_SLIP =
@@ -179,15 +183,16 @@ const CONQUEROR: Omit<SampsonLargeSpec, "name" | "designation" | "lines" | "carg
       { kind: "fighter", capacity: 18, doors: 3 },
     ],
     heatSinkType: "double",
+    swap: { "ultra-ac-20-clan": "ultra-ac-20-is" },
     // The page's 45 tons of UAC/20 ammunition and 200 of machine gun ammunition, shared out over the arcs by the shots each arc's guns ask (ours: the page does not place it).
     ammo: [
-      ["NO", "ammo-ultra-ac-20-clan", 15], ["AF", "ammo-ultra-ac-20-clan", 10], ["LW", "ammo-ultra-ac-20-clan", 10], ["RW", "ammo-ultra-ac-20-clan", 10],
+      ["NO", "ammo-ultra-ac-20-is", 15], ["AF", "ammo-ultra-ac-20-is", 10], ["LW", "ammo-ultra-ac-20-is", 10], ["RW", "ammo-ultra-ac-20-is", 10],
       ["NO", "ammo-machine-gun-is", 57], ["AF", "ammo-machine-gun-is", 57], ["LW", "ammo-machine-gun-is", 43], ["RW", "ammo-machine-gun-is", 43],
     ],
     slips: [
       "The page's 45 tons of UAC/20 ammunition and 200 tons of machine gun ammunition are placed by us, shared over the arcs by the shots each arc's guns ask (15, 10, 10 and 10 tons; 57, 57, 43 and 43).",
-      "The armor points read back from the page's BattleSpace values (700 in all) weigh 117 tons, over the 90 tons the later books let the structure of a 35,000-ton DropShip carry; the armor check reports it. The print is kept.",
-      "The Ultra AC/20s are built from the Clan row, as on the BattleSpace section; AeroTech 2 and the current rules warn of Clan equipment on an Inner Sphere ship.",
+      "Corrected (ours): the armor points read back from the page's BattleSpace values (700 in all) weigh 117 tons, over the 90 tons the later books let the structure of a 35,000-ton DropShip carry. We cut the armor to those 90 tons and every facing in proportion: 182 points on the nose and 146 on each wing and the aft.",
+      "Corrected (ours): BattleSpace has only a Clan Ultra AC/20, but the later books' tables have an Inner Sphere one (prototype from 3057, so a ship of 3058 can carry it). The later books build the nine guns and their ammunition from that row, not the Clan one, so the Inner Sphere ship carries no Clan equipment.",
       "The page's 36 'Mech and 18 fighter cubicles get 4 and 3 doors (ours), to stay inside the current rules' limit of 8 doors with the cargo bay's one.",
     ],
   },
@@ -195,9 +200,10 @@ const CONQUEROR: Omit<SampsonLargeSpec, "name" | "designation" | "lines" | "carg
 
 const CONQUEROR_SLIPS = [
   UAC20_SLIP,
+  "The page prints the rear-firing wing lines as \"Right wing (r)\" and \"Left wing (r)\"; BattleSpace calls a DropShip's aft wing an aft side arc (Weapon Location Table, Rulebook p. 78), so the record holds them as AR and AL (our reading), and the later books fire them from the wings, aft.",
   "The page prints 200 tons of fuel and no Thrust Points; BattleSpace gives a DropShip's fuel as Thrust Points beside the tons (Rulebook p. 74), so the record keeps the tons and leaves the points unset.",
-  "The page's ER PPCs number 100 and its machine guns 200, as its text says; its UAC/20s add to nine, as its text says.",
-  "The page puts 10 to 40 weapons in one line; BattleSpace holds at most eight weapons in a bay (Rulebook p. 68), so the bay check warns on each of the twelve ER PPC and machine gun lines. The record keeps the page's lines rather than invent the split.",
+  "The page's ER PPCs number 100 and its machine guns 200, as its text says (cut to 48 of each, see the next note); its UAC/20s add to nine, as its text says.",
+  "Corrected (ours): the page puts 10 to 40 weapons in one line. A BattleSpace DropShip holds at most eight weapons in a bay and one bay of each kind in an arc (Rulebook p. 68), so no split can keep them: each of the twelve ER PPC and machine gun lines is cut to eight, with the heat and Fire Factors eight give. That leaves 48 ER PPCs where the page prints 100 and 48 machine guns where it prints 200. The page's own lines are kept in the notes, and the tons the cut weapons weighed are not given to anything else.",
 ];
 
 export const SAMPSON_LARGE: readonly SampsonLargeSpec[] = [
@@ -228,9 +234,10 @@ export const SAMPSON_LARGE: readonly SampsonLargeSpec[] = [
       ],
       systems: { "docking-hardpoint": 4, "grav-deck-medium": 3, hpg: 2 },
       heatSinkType: "single",
+      crew: 185,
       slips: [
-        "The page's 500 standard points a facing are 50 capital points; 300 capital points weigh 750 tons of standard armor, over the 500 tons the later books let the structure of a 500,000-ton WarShip carry. The armor check reports it. The print is kept.",
-        "The page's crew of 120 is under the 185 the later books ask for a ship of its weapons (145 to run it and 40 gunners); the crew check reports it. The print is kept.",
+        "Corrected (ours): the page's 500 standard points a facing are 50 capital points; 300 capital points weigh 750 tons of standard armor, over the 500 tons the later books let the structure of a 500,000-ton WarShip carry. We cut the armor to those 500 tons and every facing in proportion, free points included: 39 capital points on the nose and the fore left, 38 on each of the others.",
+        "Corrected (ours): the page's crew of 120 is under the 185 the later books ask for a ship of its weapons (145 to run it and 40 gunners), so the later books' record carries a crew of 185.",
         "The page's two hyperpulse generators, three 250-meter grav decks and four DropShip collars are carried as ship systems (the grav decks as the 100-to-250-meter size); its 10 squads of Elementals, 30 escape pods and the HPG's turret are kept in the notes.",
       ],
     },
@@ -259,7 +266,7 @@ export const SAMPSON_LARGE: readonly SampsonLargeSpec[] = [
       "The page prints a heavy naval PPC at 150 heat and Fire Factor 9 (300 and 18 for two); the Master Weapons Table gives it 225 and 15 (Rulebook p. 71), so the built lines carry the table's figures and the page's are kept in the notes (undetermined). The FL line prints 50 heat, where every other single line prints 150.",
       "The page prints ten anti-missile systems at Fire Factor 5; the table gives them 3 (rounded from ten at 0.3). The built lines carry the table's.",
       "The page prints the AR-10 lines \"as missile\", as the table does: an AR-10 takes the figures of the missile it fires, so those lines are kept as printed with no figures, and no bay is built from them.",
-      "The page puts 15 ER PPCs and 10 anti-missile systems in each arc's line; BattleSpace holds at most eight weapons in a bay (Rulebook p. 68), so the bay check warns on each. The record keeps the page's lines rather than invent the split.",
+      "The page puts 15 ER PPCs and 10 anti-missile systems in each arc's line. BattleSpace's limit of eight weapons a bay is a DropShip rule (Rulebook p. 68); a WarShip's standard bay may mount any number of standard weapons (p. 75), so the lines stand as printed.",
       "The page names one HNPPC arc \"RLBS\", read as the left broadside (LBS), the arc the NL-55 and AR-10 lines beside it name.",
       "The page arms every arc with 15 ER PPCs and 10 anti-missile systems, which make the 120 particle beams and 80 anti-missile systems its text counts.",
     ],

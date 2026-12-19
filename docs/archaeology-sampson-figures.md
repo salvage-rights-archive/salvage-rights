@@ -114,3 +114,46 @@ The Alpha Strike Companion lists only canon weapons, and says an item its tables
 Abilities: the Stealth Cloak earns AECM (it acts as an Angel ECM suite even when off) and STL (while on, no weapon may fire at the craft in space, and fire at it in the atmosphere is at +4). The drones and Screamer pods earn nothing: the Companion has no ability for them, and the ground-effect jets change only how the jets move.
 
 With these rows every Sampson 'Mech, vehicle and fighter converts with nothing left unplaced, and each design's entry links its Alpha Strike card (the fighters and large craft too, under the current aerospace rules).
+
+
+## 7. Dates: prototypes and production
+
+The rows used to carry 3025. The site's own story puts them later. The colonists land on the Warhammer system in May 3054, the history speaks of the colony as four years settled, and the plants are running by then, so the site's present is 3058. Each row's first date is read from the text that names it:
+
+| Rows | Prototype | Production |
+| --- | --- | --- |
+| Grenades and demolition charge | 3057 | 3058 |
+| EMP cannons | 3056 | 3058 |
+| Ground-effect jump jets | 3056 | 3058 |
+| Screamer NARC pods | 3057 | 3058 |
+| Medium, Sampson Heavy and Block Clearer flamers | 3057 | 3058 |
+| Mech Busters and their rounds | 3056 | 3058 |
+| Ultra PPC | prototype only, from 3058 | |
+| Spider drones and their modules | prototype only, from 3058 | |
+| Stealth Cloak | 3058 | 3059 |
+
+## 8. Our corrections
+
+The site's spelling is corrected where it is plainly a slip, and its own names and British spellings are kept. The site page's editing note lists every word. The six reader designs whose pages print no description (Night Wolf, Stone Rhino I2, Akuma Y, Pillager-2, Bull Dog, Mamba) carry Technical Readout text of our own, and each entry says so.
+
+Where a design as printed breaks the construction rules, we corrected it. Each correction is marked "Corrected (ours)" in the unit's notes with the page's own figure. Most are armor cut to what the tons allow, or parts moved to where the slots hold them. A few are bigger:
+
+- **Conqueror:** BattleSpace allows a DropShip at most eight weapons in a bay and one bay of each kind in an arc (Rulebook p. 68). The page's lines of 10 to 40 ER PPCs and machine guns are cut to eight each, which leaves 48 of each where the page prints 100 and 200. In the later books its armor is cut to the 90 tons the structure carries, and its Ultra AC/20s come from the Inner Sphere row. The page's rear-wing lines, "(r)", are read as BattleSpace's aft side arcs, AL and AR.
+- **Halifax:** the eight-weapon limit is a DropShip rule. A WarShip's standard bay "may mount any number of standard weapons" (p. 75), so its lines stand. Our BattleSpace check now holds only DropShips to the limit. In the later books its armor is cut to the 500 tons its structure carries and its crew is raised to 185.
+- **Fighters:** the six printed armor areas on four facings are cut in proportion to what the armor's tons buy. The Arrow II AV-RO3 carries 9 tons of armor, not 10, to make room for its cloak.
+- **Night Wolf and Pillager-2:** with their armor at the most the frame carries and every slot that can take a heat sink filled, 2.5 and 4 tons stay unused. The weight check notes it.
+
+## 9. The fighters' Combat Value
+
+The page prints no Combat Value for its fighters, and no errata we hold gives one. BattleSpace (Rulebook p. 57) uses the Combat Value the Mercenary's Handbook 3055 prints for canon fighters, and gives a formula for an approximate one: (tons × heat sinks) + (tons × thrust) + (total Fire Factors × 90) + (Armor Value × 15). The book calls it a Maintenance Point Value; a fighter needs 20 percent of it in maintenance a week.
+
+The book does not say which thrust or which Fire Factors to use. We use the Maximum Thrust, the thrust a BattleSpace fighter prints, and add up each weapon line's short-range Fire Factor, since every weapon in a bay fires at short range. Weapons the Master Weapons Table lacks add nothing: the Arrow II's Ultra AC/10 and the Heavy Assault's Ultra PPC.
+
+| Fighter | Tons | Heat sinks | Thrust | Fire Factors | Armor Value | MPV |
+| --- | --- | --- | --- | --- | --- | --- |
+| Star Fire STR-FR3 | 75 | 15 | 9 | 9 | 5 | 2,685 |
+| Star Scream STR-SCR2 | 30 | 10 | 18 | 4 | 1 | 1,215 |
+| Arrow II AV-RO3 | 50 | 10 | 12 | 3 | 4 | 1,430 |
+| Arrow II AV-RO3 Heavy Assault | 50 | 15 | 12 | 3 | 4 | 1,680 |
+
+The app works the same figure for any BattleSpace fighter or small craft, in its own panel on the BattleSpace record.

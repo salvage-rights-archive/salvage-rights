@@ -166,14 +166,16 @@ describe("the aerospace designs", () => {
     expect(sampsonAeroOf("sampson-no-such-design", catalog)).toBeUndefined();
   });
 
-  it("builds the fighters in the later books as Fan-made units (Unlimited for the heavy assault Arrow II), the six armor areas on four facings, with only the slipped findings", () => {
+  it("builds the fighters in the later books as Fan-made units (Unlimited for the heavy assault Arrow II), the six armor areas on four facings cut to what the armor buys, with no armor or weight finding", () => {
     for (const edition of LATER_AERO) {
       for (const spec of SAMPSON_FIGHTERS) {
         const unit = sampsonFighterRecord(spec, catalog, edition);
         const level = edition === "tw-tm-so" ? (spec.rulesLevel ?? "fan-made") : undefined;
         expect([edition, spec.name, unit.editionId, unit.rulesLevel, unit.official, Object.keys(unit.armor.points).sort()]).toEqual([edition, spec.name, edition, level, undefined, ["AF", "LW", "NO", "RW"]]);
         const found = checkAero(unit, catalog).filter((finding) => finding.level === "error" || finding.level === "warning").map((finding) => finding.check);
-        const expected = [...(spec.name === "Arrow II AV-RO3" ? ["weight"] : []), "armor", ...(spec.name.endsWith("Heavy Assault") && edition !== "tw-tm-so" ? found.filter((check) => check !== "armor") : [])];
+        // Our corrections (facings cut to what the armor buys, the Arrow II's armor a ton lighter) leave no armor or weight finding; the heavy assault Arrow II's Ultra PPC is
+        // a ground unit's row that only the current rules' Unlimited level takes, so the older books name it.
+        const expected = spec.name.endsWith("Heavy Assault") && edition !== "tw-tm-so" ? found.filter((check) => check !== "armor" && check !== "weight") : [];
         expect([edition, spec.name, [...found].sort()]).toEqual([edition, spec.name, [...expected].sort()]);
         expect(unit.notes.slips).toContain("six armor areas");
       }
@@ -206,16 +208,19 @@ describe("the aerospace designs", () => {
     }
   });
 
-  it("copies the large craft out of BattleSpace into the later books: the built lines as weapons, the page's armor, bays, systems and ammunition, and only the errors their slips name", () => {
+  it("copies the large craft out of BattleSpace into the later books: the built lines as weapons, the page's armor cut to the structure's limit, its bays, systems and ammunition, and no error", () => {
     for (const edition of LATER_AERO) {
       for (const spec of SAMPSON_LARGE) {
         const unit = sampsonLargeRecord(spec, catalog, edition);
         expect([edition, spec.name, unit.editionId, unit.bs, unit.official, unit.rulesLevel]).toEqual([edition, spec.name, edition, undefined, undefined, edition === "tw-tm-so" ? "fan-made" : undefined]);
-        expect(unit.mounts.length).toBeGreaterThan(200);
-        expect(unit.armor.points).toEqual(spec.convert.points);
+        const weapons = spec.lines.filter((line) => !line.parts.every((part) => part.weapon.includes("ar-10"))).reduce((sum, line) => sum + line.parts.reduce((n, part) => n + part.count, 0), 0);
+        expect(unit.mounts.length).toBe(weapons + (spec.convert.ammo?.length ?? 0));
+        // The armor read from the page, cut in proportion to what the structure lets the ship carry (our correction): the same facings, none above the page's.
+        expect(Object.keys(unit.armor.points).sort()).toEqual(Object.keys(spec.convert.points).sort());
+        for (const [facing, points] of Object.entries(unit.armor.points)) expect(points).toBeLessThanOrEqual(spec.convert.points[facing] ?? 0);
         expect(unit.bays?.find((bay) => bay.kind === "cargo")?.capacity).toBe(spec.cargoTons);
         const errors = checkAero(unit, catalog).filter((finding) => finding.level === "error").map((finding) => (/tons of armor are over/.test(finding.message) ? "armor" : /^A crew of/.test(finding.message) ? "crew" : finding.message));
-        expect([edition, spec.name, [...new Set(errors)].sort()]).toEqual([edition, spec.name, spec.kind === "warship" ? ["armor", "crew"] : ["armor"]]);
+        expect([edition, spec.name, [...new Set(errors)].sort()]).toEqual([edition, spec.name, []]);
         expect(sampsonAeroListFor(edition).find((row) => row.id === sampsonLargeId(spec))?.slips).toEqual(expect.arrayContaining([...spec.convert.slips]));
       }
     }

@@ -51,7 +51,7 @@ import { CONTROL_SYSTEM_BV_MULTIPLIERS } from "../data/control-systems";
 import { oneShotId } from "../data/equipment/one-shot";
 import { apocryphalIn } from "../data/rulesets";
 import type { BvGroup, BvOptions } from "../data/bv";
-import { clanStructure } from "./case";
+import { automaticCase } from "./case";
 import { physicalDamage, talonsAddedDamage } from "./formulas";
 import { arcLocation, armorTypeAt, armorTypesUsed, industrialRulesOf, mountParts, patchworkActive, superheavyOf, totalHeatSinks, walkMP } from "./mech";
 import type { LocationCode, MechRecord, Mount } from "./mech";
@@ -463,7 +463,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   // A Clan 'Mech with an XXL engine loses points for explosive slots as an Inner Sphere XL does, and so does an Inner Sphere XXL (TO:AUE p. 193).
   // A large engine counts as its kind (TO:AUE p. 120: large engines play as their smaller equivalents).
   const xxl = ["xxl", "xxl-clan", "large-xxl", "large-xxl-clan"].includes(chassis.engine.type);
-  const clanMech = !xxl && clanStructure(record); // automatic CASE comes with a Clan internal structure, not a Clan engine (TM p.210); an explicit Clan CASE elsewhere protects only its own location
+  const clanMech = !xxl && automaticCase(record); // automatic CASE comes with a Clan internal structure, not a Clan engine (TM p.210); an explicit Clan CASE elsewhere protects only its own location
   const xlInnerSphere = chassis.engine.type === "xl" || chassis.engine.type === "large-xl" || xxl;
   const caseAt = (loc: LocationCode | null): number | undefined => {
     const found = items.filter((i) => i.mount.location === loc && own(CASE_ROWS, i.row.id) !== undefined);

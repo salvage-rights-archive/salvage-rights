@@ -61,6 +61,7 @@ const sheetRecord = (spec: PleiadesMechSpec, editionId: string, catalog: Catalog
       sideEngine: spec.engineType === "xl" ? 3 : spec.engineType === "xl-clan" ? 2 : 0, ...arms,
       ...(spec.cells === undefined ? {} : { cells: spec.cells }),
       ...(spec.overflow === undefined ? {} : { overflow: spec.overflow }),
+      ...(spec.splits === undefined ? {} : { split: spec.splits.map(([equipmentId]) => equipmentId) }),
       ...(spec.configuration === "quad" ? { quad: true as const } : {}),
       ...(spec.splits === undefined ? {} : { reserve: reservedBySplits(spec, editionId, catalog) }),
     }),

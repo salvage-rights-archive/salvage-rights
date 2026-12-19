@@ -26,7 +26,7 @@ const BOOK = BS_RULEBOOK;
 
 /**
  * The bays built from single weapons (Master Weapons Table, pp. 69-71) held to the bay rules of pp. 68 and 74: a known weapon of one class, at most eight weapons in
- * a standard bay and 70 Fire Factors in a capital one, one kind of missile in a capital missile bay, one bay of a class in an arc, and figures that still agree with
+ * a DropShip's standard bay (none on a JumpShip or WarShip, p. 75) and 70 Fire Factors in a capital one, one kind of missile in a capital missile bay, one bay of a class in an arc, and figures that still agree with
  * the table. A printed line (no parts) is never held to these: the Sourcebook's ships were not built by the Rulebook's steps.
  */
 function checkBuiltBays(bs: BsSection): AeroFinding[] {
@@ -87,9 +87,9 @@ function checkBuiltBays(bs: BsSection): AeroFinding[] {
           cite: `${BOOK}, p. 78`,
         });
     } else if (
+      // The eight-weapon limit is a DropShip rule (p. 68); a JumpShip's or WarShip's standard bay "may mount any number of standard weapons" (p. 75).
       bsBayWeaponCount(line.parts) > BS_BAY_MAX_WEAPONS &&
-      bs.kind !== "fighter" &&
-      bs.kind !== "small-craft"
+      bs.kind === "dropship"
     ) {
       out.push({
         check: "bs-bay",

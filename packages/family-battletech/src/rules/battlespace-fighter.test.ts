@@ -6,7 +6,7 @@ import { newAeroRecord } from "./aero";
 import { aeroCopyTargets, aeroLacks, copyAeroToEdition } from "./aero-copy";
 import { bsBuiltBay } from "./battlespace-bays";
 import { checkBattleSpace } from "./battlespace-checks";
-import { BS_FIGHTER_FUEL_POINTS_PER_TON, bsArmorValueOfPoints, bsFighterFuelPoints, bsFighterMaxThrust, bsFighterWeaponsCost } from "./battlespace-fighter";
+import { BS_FIGHTER_FUEL_POINTS_PER_TON, bsArmorValueOfPoints, bsFighterFuelPoints, bsFighterMaxThrust, bsFighterMpv, bsFighterWeaponsCost } from "./battlespace-fighter";
 import { bsRecordOf } from "./battlespace-ready-made";
 import { loadCatalog } from "./catalog";
 
@@ -125,5 +125,16 @@ describe("copying a fighter to and from the current edition", () => {
     expect(copy.mounts.map((m) => m.equipmentId)).toEqual(["medium-laser-is", "medium-laser-is"]);
     expect([copy.tons, copy.thrust.safe, copy.fuelTons]).toEqual([25, 11, 5]);
     expect(copy.heatSinks.count).toBe(2);
+  });
+});
+
+describe("the Maintenance Point Value of p. 57", () => {
+  it("is tons x heat sinks + tons x Maximum Thrust + Fire Factors x 90 + Armor Value x 15, and waits for every figure", () => {
+    const record = newAeroRecord({ unitType: "aerospace-fighter", tons: 50, safeThrust: 8 }, "battlespace");
+    const bs = { maxThrust: 12, heatSinks: 10, armorValue: 4, weapons: [bsBuiltBay("Nose", [{ weapon: "is-medium-laser", count: 2 }])] };
+    const fireFactors = bs.weapons.reduce((sum, line) => sum + (typeof line.s === "number" ? line.s : 0), 0);
+    expect(bsFighterMpv(record, bs)).toMatchObject({ mpv: 50 * 10 + 50 * 12 + fireFactors * 90 + 4 * 15, thrust: 12, fireFactors });
+    expect(bsFighterMpv(record, { ...bs, maxThrust: undefined }).thrust).toBe(8);
+    expect(bsFighterMpv(record, { ...bs, armorValue: undefined }).mpv).toBeNull();
   });
 });
