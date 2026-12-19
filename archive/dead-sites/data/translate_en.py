@@ -63,8 +63,10 @@ LANGUAGES = {
     'battletech_ko_dcinside': 'ko',
     'battletech_pt_tribogamer': 'pt',
     'fondationdraco': 'fr',
+    'edgepedia_hi': 'hi',
+    'edgepedia_ar': 'ar',
 }
-LANGUAGE_NAMES = {'ja': 'Japanese', 'de': 'German', 'ru': 'Russian', 'pt': 'Portuguese', 'fr': 'French', 'es': 'Spanish', 'zh': 'Chinese', 'ko': 'Korean'}
+LANGUAGE_NAMES = {'ja': 'Japanese', 'de': 'German', 'ru': 'Russian', 'pt': 'Portuguese', 'fr': 'French', 'es': 'Spanish', 'zh': 'Chinese', 'ko': 'Korean', 'hi': 'Hindi', 'ar': 'Arabic'}
 
 NLLB_MODEL = 'facebook/nllb-200-distilled-600M'
 NLLB_LANG = {
@@ -76,9 +78,11 @@ NLLB_LANG = {
     'pt': ('por_Latn', 'eng_Latn'),
     'zh': ('zho_Hans', 'eng_Latn'),
     'ko': ('kor_Hang', 'eng_Latn'),
+    'hi': ('hin_Deva', 'eng_Latn'),
+    'ar': ('arb_Arab', 'eng_Latn'),
 }
 # character budget per chunk (model input limit is 512 tokens)
-LOCAL_CHUNK = {'ja': 600, 'zh': 350, 'ko': 500}
+LOCAL_CHUNK = {'ja': 600, 'zh': 350, 'ko': 500, 'hi': 1000, 'ar': 900}
 
 
 class LocalTranslator:
@@ -566,7 +570,7 @@ def main():
             f'Source language: {LANGUAGE_NAMES.get(src, src)} ({src})\n'
             f'Method: {method_note}\n'
             f'Coverage: full extracted text ({total} characters)\n'
-            'Translation date: 2026-12-18\n'
+            f'Translation date: {time.strftime("%Y-%m-%d", time.gmtime())}\n'
             '---\n'
         )
         with open(out_path, 'w', encoding='utf-8', newline='\n') as f:
