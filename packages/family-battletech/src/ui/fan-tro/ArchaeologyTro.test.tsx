@@ -26,7 +26,7 @@ describe("The Archaeology-TRO", () => {
       "/battletech/fan-tros/archaeology/site?id=pryderock",
       "/battletech/fan-tros/archaeology/solaris7",
     ]);
-    expect(within(card).getByRole("link", { name: /Solaris7.*46 author bays · 443 works/ })).toBeTruthy();
+    expect(within(card).getByRole("link", { name: /Solaris7.*49 author bays · 443 works/ })).toBeTruthy();
     expect(within(card).queryByText("Ultra PPC")).toBeNull();
     expect(within(card).queryByText("Snowjeepney")).toBeNull();
   });
@@ -113,9 +113,9 @@ describe("The Archaeology-TRO", () => {
 
   it("gives Solaris7 a tile for every author, and no works on that page", () => {
     show(Solaris7Page);
-    const bays = within(screen.getByRole("list", { name: "Author bays (46)" })).getAllByRole("link");
+    const bays = within(screen.getByRole("list", { name: "Author bays (49)" })).getAllByRole("link");
     expect(bays.map((link) => link.getAttribute("href"))).toEqual(SOLARIS7_AUTHOR_BAYS.map((bay) => bayHref(bay.author)));
-    expect(bays).toHaveLength(46);
+    expect(bays).toHaveLength(49);
     expect(screen.getByRole("link", { name: /^Nuts and Bolts catalog/ }).getAttribute("href")).toBe(bayHref("Nuts and Bolts catalog"));
     expect(document.querySelectorAll(".ft-bay-work")).toHaveLength(0);
   });
@@ -133,7 +133,7 @@ describe("The Archaeology-TRO", () => {
 
   it("credits a contest design nobody claimed to the forum, the catalog and its volume, and files the others with their authors", () => {
     show(Solaris7BayPage, bayHref("Nuts and Bolts catalog"));
-    expect(NUTS_AND_BOLTS_BAY.works).toHaveLength(139);
+    expect(NUTS_AND_BOLTS_BAY.works).toHaveLength(109);
     expect(screen.getAllByRole("heading", { level: 3 }).map((node) => node.textContent)).toEqual([
       "Volume I: Star League 'Mechs", "Volume I: Clan 'Mechs", "Volume I: Level 3 'Mechs", "Volume II: Vehicles", "Volume II: Succession Wars 'Mechs", "Volume II: Aerospace",
     ]);

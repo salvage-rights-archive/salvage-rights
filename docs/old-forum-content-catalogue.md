@@ -1513,11 +1513,17 @@ Designer and armory corrections posted in the thread:
 Checked against every saved copy of the forum, and against Mordel's whole list of 57,534 units (BattleMechs, vehicles, IndustrialMechs, ProtoMechs; Mordel's API serves no
 aerospace units or battle armor).
 
-- **Contest designs.** The two Nuts and Bolts books hold 177 designs. The authors of 38 are known: 7 from the first book's introductions, 24 from the sheet Fabrizo linked in the thread
-  "List of Other People's Designs", 4 claimed by Madlizardx, 2 by Azkaiel (previously Cypher). The OKS-1 Reaper is Thunder's, from Mordel. The other 139 are credited to the forum, the catalog and the volume.
+- **Contest designs.** The two Nuts and Bolts books hold 177 designs. The authors of 68 are known: 7 from the first book's introductions, 24 from the sheet Fabrizo linked in the thread
+  "List of Other People's Designs", 4 claimed by Madlizardx, 2 by Azkaiel (previously Cypher). The OKS-1 Reaper is Thunder's, from Mordel. 30 come from the old Solaris7
+  armories (19 December 2026, below). The other 109 are credited to the forum, the catalog and the volume.
 - **On Mordel.** 12 references in `data/solaris7-mordel.ts`. A design counts as the same only where the same person holds it and its cost and Battle Value, or its whole build, agree.
   The Dire Okami rests on its name, author and 200 tons, because the thread prints no other figures.
-- **The 139 without an author.** None is on Mordel as the same build under the same name or model. One lead: Spectre, a writer of the books, has a near variant of the ThunderHawk IIC there (bm 1744).
+- **The 109 without an author.** None is on Mordel as the same build under the same name or model.
+- **Authors from the armories.** A design is credited when an armory of the old site holds one of the same name, kind and weight, and the armory's owner is among the writers the books name.
+  For 16 we also compared the page with the book: the same write-up, the same build or the same maker. Two changes: the ThunderHawk IIC is Cypher Himura's (it was a lead to Spectre), and
+  the Knightmare KN-5-MAE is OdMagnus's, not Warhawk's.
+- **Leads only.** Pasavolante (MacLeod U. Military Technology Dept.), Tailstinger (Akagi), Exiled Wolf (MEMEMEME) and Meerkat (Thunder's Clan New Technology Forum): the armory lists the design, but its
+  owner is not among the books' writers by that name, or the armory may hold other people's designs.
 - **Not the same.** Units by other designers that only share a model number are different builds: AS7-D3, MAD-4D, UZL-4S, COM-9X, AS9-D, UM-R81, STK-10M, STK-9X, WHM-6AM and the six of the TRO 3050 Refit Guide.
 
 ### Lionel Industries (LoneWolf)

@@ -17,7 +17,7 @@ test("the Archaeology-TRO opens site by site and bay by bay, clean in both theme
   await page.getByRole("link", { name: /^Thunder/ }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Thunder" })).toBeVisible();
   await page.getByRole("link", { name: "Solaris7 author bays" }).click();
-  await expect(page.getByRole("heading", { name: "Author bays (46)" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Author bays (49)" })).toBeVisible();
 
   // The sites found but not built yet: every tile has the orange mark, the filters narrow the list, and a found site opens on its own page.
   await page.goto(`${DEV}/battletech/fan-tros/home`);

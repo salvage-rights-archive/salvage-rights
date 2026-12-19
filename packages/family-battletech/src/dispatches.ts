@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-19",
     kind: "found",
+    title: "Nuts and Bolts: 30 more contest designs have their authors back",
+    text: "The armories of the old Solaris7, kept by the Internet Archive, told us who made 30 more designs of the forum's Nuts and Bolts contests. They are now in their authors' bays, and .Dragon, cavalcanti and Ironraven have bays of their own. The Knightmare KN-5-MAE moved from Warhawk to OdMagnus, whose own page had it. That makes 68 of the 177 with a known author. If one of the other 109 is yours, tell us.",
+  },
+  {
+    date: "2026-12-19",
+    kind: "found",
     title: "Archaeology-TRO: 100 more fan sites on the list",
     text: "The Archaeology-TRO now lists 100 more fan sites we found and saved, each with a page of its own. Together they hold 1,584 fan works, from units and maps to scenarios and rules, and each page lists them by title. None of it is built into our games yet, so every one has the orange X.",
   },
