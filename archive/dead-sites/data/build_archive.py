@@ -267,10 +267,10 @@ SITES = [
      'MechForce UK chapter site for Brighton and Worthing; all 29 HTML pages saved from 2001 Wayback captures.'),
     ('flames_of_vengence', 'Flames of Vengence (MechForce UK chapter, Crawley)', 'http://www.flames-of-vengence.co.uk/',
      'dead (domain offline)', 'archived 2026-12-19 (Wayback copies)',
-     'MechForce UK chapter site for Crawley; 461 BattleTech HTML pages and 12 fan files (scenario PDFs, army spreadsheets, tournament Word rules and HeavyMetal Pro designs) saved from 2001-2005 Wayback captures; non-BattleTech sections and 4 Windows EXE updates skipped.'),
+     'MechForce UK chapter site for Crawley; 461 BattleTech HTML pages and 12 fan files (scenario PDFs, army spreadsheets, tournament Word rules and HeavyMetal Pro designs) saved from 2001-2005 Wayback captures; non-BattleTech sections and 4 Windows EXE updates skipped; gallery images were retried slowly and clean downloads are listed in the manifest.'),
     ('salcrump', "SalCrump's Mech Garage (Jan Van Buynder)", 'http://1freespace.com/game/salcrump/',
      'dead (domain offline)', 'archived 2026-12-19 (Wayback copies)',
-     'MechForce UK member Jan Van Buynder miniature gallery and painting pages; 29 HTML pages saved from Wayback captures.'),
+     'MechForce UK member Jan Van Buynder miniature gallery and painting pages; 29 HTML pages saved from Wayback captures and clean gallery-image downloads were added after the slower retry.'),
     ('sillywiz', "Sillywiz's Site (Mark Roberts BattleTech page)", 'http://sillywiz.cjb.net/',
      'dead (redirector offline)', 'archived 2026-12-19 (Wayback copies)',
      'Thin personal BattleTech page by Mark Roberts linked from MechForce UK; 1 HTML page saved from Wayback.'),
@@ -298,6 +298,69 @@ SITES = [
     ('waypointzero', 'WaypointZero - BattleTech scenarios', 'https://waypointzero.co.uk/',
      'live, hobby blog', 'archived 2026-12-19 (live copies)',
      'Hobby blog on a .co.uk domain; 2 BattleTech scenario pages saved (UrbieKombat and BattleTech Olympics); found through Exa MCP search.'),
+    ('arpenteurs', 'Les Arpenteurs de Rêves club forum (Haubourdin, France)', 'https://lesarpenteursdereves.1fr1.net/',
+     'live fan club forum, active', 'archived 2026-12-19 (live copies)',
+     'French club forum in Haubourdin; home and 4 BattleTech campaign and rules threads saved (5 pages) and translated to English; found through Exa MCP search.'),
+    ('ephemere', 'Éphémère association forum (France)', 'https://forum.association-ephemere.org/',
+     'live fan association forum, active', 'archived 2026-12-19 (live copies)',
+     'French association forum; 6 BattleTech campaign and session threads saved and translated to English; found through Exa MCP search.'),
+    ('warmania', 'Warmania French wargaming forum', 'https://warmania.com/forum/showthread.php?tid=225',
+     'live fan forum, active', 'archived 2026-12-19 (live copies)',
+     'French wargaming forum; pages 1 and 2 of the BattleTech presentation thread saved (2 pages) and translated to English; the thread has 15 pages in total; found through Exa MCP search.'),
+    ('mechkrieger', 'Mechkrieger – BattleTech Hub (Germany)', 'https://mechkrieger.de/',
+     'live fan site, active', 'archived 2026-12-19 (live copies)',
+     'German-language BattleTech fan hub; home, blog, links, events and about pages plus 5 blog posts saved (10 pages) and translated to English; found through Exa MCP search.'),
+    ('mechworld', 'Mechworld – German BattleTech League', 'http://battletech.hagelpilot.de/',
+     'live legacy fan league site', 'archived 2026-12-19 (live copies)',
+     'German BattleTech play-by-mail league site; home, service, downloads, player and user lists, rankings, chapter fights, variant and house lists and rules for 3025 and 3067 saved (13 pages) and translated to English; found through Exa MCP search.'),
+    ('strategiespielefreunde', 'Strategiespielefreunde Bad Emstal e.V. forum (Germany)', 'https://www.strategiespielefreunde.de/forum/viewforum.php?f=49',
+     'live club forum, active', 'archived 2026-12-19 (live copies)',
+     'German club forum; BattleTech and Alpha Strike board plus 9 threads saved (10 pages) and translated to English; found through Exa MCP search.'),
+    ('battlepod', 'Battlepod / Der dicke Preuße (Germany)', 'https://battlepod.derdickepreusse.de/',
+     'live fan podcast site, active', 'archived 2026-12-19 (live copies)',
+     'German BattleTech podcast; podcast home, category pages 1 and 2 and 3 episode posts saved (6 pages) and translated to English; audio not downloaded; found through Exa MCP search.'),
+    ('battletech_eu_info', 'BattleTech-EU.info European forum (German-language)', 'http://battletech-eu.info/',
+     'live fan forum, active', 'archived 2026-12-19 (live copies)',
+     'German-language European BattleTech forum; index and 10 public boards saved (11 pages) and translated to English; found through Exa MCP search.'),
+    ('goblins', 'La Tana dei Goblin (Italy)', 'https://www.goblins.net/',
+     'live fan community, active', 'archived 2026-12-19 (live copies)',
+     'Italian games community; BattleTech return article and game family page saved (2 pages) and translated to English; forum threads returned HTTP 403 and were not archived; found through Exa MCP search.'),
+    ('associazioneala', 'Associazione Ludica Apuana – Tana dei Goblin Massa (Italy)', 'https://www.associazioneala.it/battletech/',
+     'live fan club, active', 'archived 2026-12-19 (live copies)',
+     'Italian club BattleTech page saved (1 page) and translated to English; found through Exa MCP search.'),
+    ('cofradiadragon', 'Cofradía del Dragón (Madrid, Spain)', 'https://cofradiadragon.com/',
+     'live fan club, active', 'archived 2026-12-19 (live copies)',
+     'Madrid gaming club; BattleTech tournament, Solaris VII league manual and two Solaris CPP magazine posts saved (4 pages) and translated to English; found through Exa MCP search.'),
+    ('habemusludum', 'HABEMUS LUDUM association forum (Spain)', 'https://habemus-ludum.mforos.com/2122721-battletech/',
+     'live fan club forum, active', 'archived 2026-12-19 (live copies)',
+     'Spanish club forum; BattleTech subforum and 5 threads saved (6 pages) and translated to English; found through Exa MCP search.'),
+    ('barrilungos', 'Barrilungos (Spain)', 'https://barrilungos.com/',
+     'live fan blog, active', 'archived 2026-12-19 (live copies)',
+     'Spanish gaming blog; BattleTech category page and two Tukayyid campaign posts saved (3 pages) and translated to English; found through Exa MCP search.'),
+    ('battletech_eu', 'Battletech Nederland community (Netherlands/Belgium)', 'https://battletech.eu/',
+     'live fan community, active', 'archived 2026-12-19 (live copies)',
+     'Dutch-language BattleTech community; home and 12 threads saved (13 pages) and translated to English; found through Exa MCP search.'),
+    ('amsterdam6shooters', 'Amsterdam 6Shooters Wargame Club (Netherlands)', 'https://amsterdam6shooters.nl/',
+     'live fan club, active', 'archived 2026-12-19 (live copy)',
+     'Dutch wargames club; BattleTech Alpha Strike event page saved (1 page) and translated to English; found through Exa MCP search.'),
+    ('tomsche69', 'An Old Belgian Otaku (Belgium)', 'http://tomsche69.blogspot.com/search/label/battletech',
+     'live hobby blog, active', 'archived 2026-12-19 (live copies)',
+     'Belgian hobby blog; 5 English-language BattleTech posts saved; the mixed label page was skipped; no translation needed; found through Exa MCP search.'),
+    ('battlefieldpilsen', 'BATTLEFIELD PILSEN (Czech Republic)', 'https://battlefieldpilsen.blogspot.com/',
+     'live hobby blog, inactive since 2021', 'archived 2026-12-19 (live copies)',
+     'Czech 6mm and 15mm sci-fi blog; BattleTech label page and 8 posts saved (9 pages) and translated to English; found through Exa MCP search.'),
+    ('powerfist', 'Powerfist.dk (Denmark)', 'https://www.powerfist.dk/forum/',
+     'live fan forum, legacy archive', 'archived 2026-12-19 (live copies)',
+     'Danish wargames forum; archived BattleTech board and 5 thread pages saved (6 pages) and translated to English; found through Exa MCP search.'),
+    ('jedynai', 'Jedyna i Słuszna Wojna o Ciacho (Poland)', 'https://jedyna-i-sluszna.blogspot.com/',
+     'live hobby blog, inactive since 2021', 'archived 2026-12-19 (live copies)',
+     'Polish BattleTech blog; home page and 6 posts saved (7 pages) and translated to English; found through Exa MCP search.'),
+    ('psbwar', 'Borsuczy warsztat (Poland)', 'http://psbwar.blogspot.com/',
+     'live hobby blog, active', 'archived 2026-12-19 (live copies)',
+     'Polish modelling blog; 3 BattleTech scenario and campaign posts saved and translated to English; the empty BattleTech label page was skipped; found through Exa MCP search.'),
+    ('czakiczaki', 'Gloria victis / Czaki (Poland)', 'https://czakiczaki.blogspot.com/',
+     'live hobby blog, inactive since 2013', 'archived 2026-12-19 (live copies)',
+     'Polish wargaming blog; BattleTech label page and 2 BattleTech posts saved (3 pages) and translated to English; found through Exa MCP search.'),
 ]
 
 PAGES = [
@@ -1396,6 +1459,16 @@ if os.path.exists(_UK_PAGES_PATH):
     PAGES.extend(tuple(row) for row in _uk_data['pages'])
     FAN_CONTENT.extend(tuple(row) for row in _uk_data['fan'])
 
+_EU_PAGES_PATH = os.path.join(ROOT, 'data', 'eu_pages.json')
+if os.path.exists(_EU_PAGES_PATH):
+    with open(_EU_PAGES_PATH, encoding='utf-8') as _eu_file:
+        _eu_data = json.load(_eu_file)
+    PAGES.extend(tuple(row) for row in _eu_data['pages'])
+    FAN_CONTENT.extend(tuple(row) for row in _eu_data['fan'])
+
+_flames_images = sum(1 for _p in PAGES if _p[0] == 'flames_of_vengence' and str(_p[1]).lower().endswith(('.jpg', '.gif')))
+_salcrump_images = sum(1 for _p in PAGES if _p[0] == 'salcrump' and str(_p[1]).lower().endswith(('.jpg', '.gif')))
+
 CHECKS = [
     ('battletechuniverse.org', 'https://www.battletechuniverse.org/', '401', 'locked', 'Forum locked; Wayback copy saved.'),
     ('lordsofthebattlefield.com', 'http://lordsofthebattlefield.com/', '200', 'parked lander', 'Domain expired; old forum only in Wayback.'),
@@ -1622,7 +1695,7 @@ CHECKS = [
     ('ralparthaeurope.co.uk', 'http://www.ralparthaeurope.co.uk/', '200', 'live commercial site', 'Ral Partha Europe commercial miniatures shop; not a fan archive and not archived.'),
     ('UK Web Archive mechforceuk.org', 'https://www.webarchive.org.uk/archive/2001/http:/www.mechforceuk.org/', '200', 'replay shell only', 'UK Web Archive replay returns a generic loading frame; no MFUK captures were found.'),
     ('Flames of Vengence non-BattleTech sections', 'http://www.flames-of-vengence.co.uk/', 'Wayback', 'skipped unrelated sections', 'White Dwarf, Warhammer, D&D, Silent Death, Full Thrust, BFG, Dirties II, Dragon Warriors, Lone Wolf, Stargrunt II and Fighting Fantasy sections, 4 Windows EXE updates and non-BattleTech product reviews were skipped.'),
-    ('Flames of Vengence and SalCrump images', 'Wayback', 'Wayback', 'images not downloaded', 'Wayback rate-limited requests (HTTP 429/503) during this pass; 651 Flames of Vengence and 134 SalCrump gallery images were not downloaded. The HTML pages, MFUKMechs design pages and fan files are saved.'),
+    ('Flames of Vengence and SalCrump images', 'Wayback', 'Wayback', 'partial download after slower retry', f'After the slower single-worker retry with 7-second spacing and backoff, {_flames_images} of 651 Flames of Vengence gallery images and {_salcrump_images} of 134 SalCrump gallery images downloaded cleanly and were added (plus the 5 MFUK site images); {651 - _flames_images} Flames and {134 - _salcrump_images} SalCrump images still failed with HTTP 429/503 rate limits and were not downloaded. The HTML pages, MFUKMechs design pages and fan files are saved.'),
     ('OneDrive and Google Drive links on ComStar blog', 'https://1drv.ms/', '200', 'external links not archived', '24 OneDrive links, 1 Google Drive folder and 1 dead Dropbox PDF link on ComStar blog posts were not downloaded; the post pages are saved. One other Dropbox PDF was recovered through dl.dropboxusercontent.com.'),
     ('UK YouTube, Facebook and Discord', 'https://www.youtube.com/', 'none', 'external platforms not archived', 'UK YouTube channels, Facebook group and Discord servers linked from UK community pages were not archived; only public web pages and fan files were saved.'),
     ('MechForce UK ComNet and sourcebooks', 'C:/repo/JBTIICRework/magazines/ComNet', 'local', 'already held elsewhere', 'ComNet issues 1-17 and 25-47 plus Clan Force and Inbound scans are already in JBTIICRework; issues 18-24 are missing.'),
@@ -1631,6 +1704,18 @@ CHECKS = [
     ('Exa leads already held', 'C:/repo/JBTIICRework/magazines/Mektek', 'local', 'already held; not duplicated', 'MekTek issues 1-4 are already in JBTIICRework/magazines/Mektek; MFUK magazine PDFs are already in the Sarna manifest; ComNet issues 1-17 and 25-47 are already in JBTIICRework. None were copied again.'),
     ('Exa commercial and official leads', 'https://www.battletech.com/forums/', '200', 'stores, event listings and official forum threads skipped', 'Dice & A Slice, The Mug and Meeple, GR: Meme Team, AllEvents, official BattleTech forum UK threads and Castbox/podcast listing pages were checked and skipped as commercial, event listing, official forum or platform pages.'),
     ('Exa other leads checked', 'https://www.oldbattletech.de/artikel.php?id=166', '200', 'not added', 'Old BattleTech Fanzeitschriften article (German overview; Old BattleTech is already archived), Vulture\'s Wargaming Blog TftP post, Terminus Omega, The Responsible One, Hrothgar\'s Shed and other generic personal blogs were checked; only the new UK pages listed in SITES were added.'),
+    ('Exa MCP European country searches', 'https://mcp.exa.ai/mcp', '200', '15 countries searched; leads filtered', 'Used web_search_advanced_exa with excludeDomains and country userLocation for France, Germany, Italy, Spain, the Netherlands, Sweden, the Czech Republic, Portugal, Austria, Switzerland, Belgium, Denmark, Norway and Finland; Poland advanced search returned 0, so basic web_search_exa was used and raw SSE results were decoded. Results were checked live and filtered against manifest_pages.csv and local libraries; 21 live fan sites and 126 pages added.'),
+    ('Goblins.net forum threads', 'https://www.goblins.net/', '403', 'blocked; article and family page saved', 'Goblins.net forum threads returned HTTP 403; the accessible BattleTech article and game family page were saved.'),
+    ('mechfan.mastertopforum.eu', 'http://mechfan.mastertopforum.eu/', '403', 'Cloudflare blocked', 'French forum returned HTTP 403 Cloudflare challenge; not archived.'),
+    ('Tapatalk classicbattletech group', 'https://www.tapatalk.com/groups/classicbattletech/', '403', 'blocked', 'Tapatalk group returned HTTP 403; not archived.'),
+    ('okoun.cz BattleTech board', 'https://www.okoun.cz/boards/battletech', '403', 'blocked', 'Czech board returned HTTP 403; not archived.'),
+    ('zatrolene-hry.cz', 'https://www.zatrolene-hry.cz/', '403', 'blocked', 'Czech games site returned HTTP 403; not archived.'),
+    ('gry-planszowe.pl thread 13768', 'https://www.gry-planszowe.pl/viewtopic.php?t=13768', '403', 'Cloudflare blocked', 'Polish forum thread returned Cloudflare challenge; not archived.'),
+    ('Tabletop tournament and event listings', 'https://www.tabletopturniere.de/', '200', 'event listing threads skipped', 'Single event or listing threads on tabletopturniere.de, tablettoptournaments.net, longshanks.org, labsk and darkstone were checked but skipped as event listings.'),
+    ('black-book-editions.fr forum', 'https://www.black-book-editions.fr/', '200', 'commercial publisher forum skipped', 'French BattleTech publisher forum checked and skipped as commercial/official.'),
+    ('seekgo.de, datrollskingdom.de and dreid.nl', 'https://seekgo.de/', '200', 'Wikipedia copy, shop or thin pages skipped', 'seekgo.de is a Wikipedia copy; datrollskingdom.de and dreid.nl are shop or thin pages; none archived.'),
+    ('battletechhq.com', 'https://www.battletechhq.com/', '200', 'Australia; outside Europe pass', 'Australian fan site found in searches; not part of this European pass and not archived.'),
+    ('European label and empty pages', 'http://psbwar.blogspot.com/search/label/Battletech', '200', 'skipped', 'Mixed An Old Belgian Otaku label page (includes unrelated posts) and empty Borsuczy warsztat Battletech label page were skipped; only BattleTech posts and label pages with BattleTech posts were kept.'),
 ]
 
 

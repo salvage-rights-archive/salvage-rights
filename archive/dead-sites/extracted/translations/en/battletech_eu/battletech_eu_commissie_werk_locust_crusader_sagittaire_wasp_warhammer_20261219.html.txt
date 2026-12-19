@@ -1,0 +1,10 @@
+# English translation (machine translation)
+Source file: pages/battletech_eu/battletech_eu_commissie_werk_locust_crusader_sagittaire_wasp_warhammer_20261219.html
+Title: Commissie werk - Locust, Crusader, Sagittaire, Wasp & Warhammer - Miniaturen & schilderwerk - Battletech Nederland
+Source URL: https://battletech.eu/t/commissie-werk-locust-crusader-sagittaire-wasp-warhammer/29
+Source language: Dutch (nl)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (682 characters)
+Translation date: 2026-12-19
+---
+The following is the list of the main types of data that are used in the database:

@@ -70,8 +70,28 @@ LANGUAGES = {
     'cabattletech': 'es',
     'cbtenargentina': 'es',
     'btchile': 'es',
+    'arpenteurs': 'fr',
+    'ephemere': 'fr',
+    'warmania': 'fr',
+    'mechkrieger': 'de',
+    'mechworld': 'de',
+    'strategiespielefreunde': 'de',
+    'battlepod': 'de',
+    'battletech_eu_info': 'de',
+    'goblins': 'it',
+    'associazioneala': 'it',
+    'cofradiadragon': 'es',
+    'habemusludum': 'es',
+    'barrilungos': 'es',
+    'battletech_eu': 'nl',
+    'amsterdam6shooters': 'nl',
+    'battlefieldpilsen': 'cs',
+    'powerfist': 'da',
+    'jedynai': 'pl',
+    'psbwar': 'pl',
+    'czakiczaki': 'pl',
 }
-LANGUAGE_NAMES = {'ja': 'Japanese', 'de': 'German', 'ru': 'Russian', 'pt': 'Portuguese', 'fr': 'French', 'es': 'Spanish', 'zh': 'Chinese', 'ko': 'Korean', 'hi': 'Hindi', 'ar': 'Arabic'}
+LANGUAGE_NAMES = {'ja': 'Japanese', 'de': 'German', 'ru': 'Russian', 'pt': 'Portuguese', 'fr': 'French', 'es': 'Spanish', 'nl': 'Dutch', 'it': 'Italian', 'cs': 'Czech', 'da': 'Danish', 'pl': 'Polish', 'zh': 'Chinese', 'ko': 'Korean', 'hi': 'Hindi', 'ar': 'Arabic'}
 
 NLLB_MODEL = 'facebook/nllb-200-distilled-600M'
 NLLB_LANG = {
@@ -85,6 +105,11 @@ NLLB_LANG = {
     'ko': ('kor_Hang', 'eng_Latn'),
     'hi': ('hin_Deva', 'eng_Latn'),
     'ar': ('arb_Arab', 'eng_Latn'),
+    'nl': ('nld_Latn', 'eng_Latn'),
+    'it': ('ita_Latn', 'eng_Latn'),
+    'cs': ('ces_Latn', 'eng_Latn'),
+    'da': ('dan_Latn', 'eng_Latn'),
+    'pl': ('pol_Latn', 'eng_Latn'),
 }
 # character budget per chunk (model input limit is 512 tokens)
 LOCAL_CHUNK = {'ja': 600, 'zh': 350, 'ko': 500, 'hi': 1000, 'ar': 900}

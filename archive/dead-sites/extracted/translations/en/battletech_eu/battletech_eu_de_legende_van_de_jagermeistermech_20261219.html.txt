@@ -1,0 +1,10 @@
+# English translation (machine translation)
+Source file: pages/battletech_eu/battletech_eu_de_legende_van_de_jagermeistermech_20261219.html
+Title: De legende van de Jagermeistermech - Miniaturen & schilderwerk - Battletech Nederland
+Source URL: https://battletech.eu/t/de-legende-van-de-jagermeistermech/26
+Source language: Dutch (nl)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (609 characters)
+Translation date: 2026-12-19
+---
+The following is the list of the main types of data that are used in the database:

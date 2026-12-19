@@ -1,0 +1,12 @@
+# English translation (machine translation)
+Source file: pages/mechworld/mechworld_rules_3025_20261219.html
+Title: Mechworld - German BattleTech League
+Source URL: http://battletech.hagelpilot.de/?display=public&subdisplay=rules&T_Id=1
+Source language: German (de)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (2574 characters)
+Translation date: 2026-12-19
+---
+♪ ♪ ♪ [G] ♪ ♪♪ ♪ ♪ G### ###♪ ♪♪♪ ♪ [##] ♪ [$##$#] [#] ## # ##$$# #$#$ ##♪♪♪ [#$] # # #$$$ #$%## [#%] #$ # #%%#$%$$ [#~$$] [$$%] [*] #%#%# #%$#%%] ♪ ##%$%%%$ [$]##%"##"#$"# #"#"$"$$" ##"%#" #$"%"$#" $$"* ## "##'##*"#'$" $#"*#" '## '#' ##'%'#'* #'#"'# '$'#$' #'$'$$'* '#"&'# "$'%" #'%#' '# '%' # '#$ '#', '#~ '#,' #' #"$' '$"' #', '$$ '$', '%"' '%s' and '$ '%$' "' #$'' '* '$s' # and '%%' '+ '$ "' '
+
+Support units: APCs, M.A.S.H. Unit, Bridgelayer Final change: 2005-08-03 18:45:12 >> Support units, Heavy Battlemech Recovery Vehicle, Coolant Truck, Mobile Headquarters >> Last change: 2005,-08/03 18:46:23 >> Support Units: Swiftwind, Hi-Scout Drone Carrier, Engineering Vehicle >> J-27 Last change is 2005-08, 03:47:45 >> General rule >> Last modification is 2005/08-03, 18:59:12 >> Planet Lift Units: Last change was 2005-03, 06:59 >> Combined Engineers >> Last update was 2005/08, 20/02, 20/02 and 20/04 and 20/10 and 20/12 and 20/27 and 20/20 and 20/21, 20/12/27 respectively, and 20/12, 20/12/20 and 21/12/21 respectively.

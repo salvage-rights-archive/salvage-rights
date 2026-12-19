@@ -1,0 +1,12 @@
+# English translation (machine translation)
+Source file: pages/goblins/goblins_battletech_family_20261219.html
+Title: BattleTech | La Tana dei Goblin
+Source URL: https://www.goblins.net/giochi-da-tavolo/famiglie/battletech
+Source language: Italian (it)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (1453 characters)
+Translation date: 2026-12-19
+---
+The BattleTech Compendium BattleTech Manual: The Rules of Warfare Classic Battletech: Tech Manual BattleTech: AeroTech BattleTech The Succession Wars Mechwarrior: Dark Age BattleTech CCG BattleTech © 2004 - 2023 Cultural Association - "TdG" Download The Battletech BattleTech C.F./P.IVA: 12082231007 - P.le Clodio 8, 00195 Rome Tax Code and the Code of Rome.
+
+- Any - Affiliate Market Advertising Article Download Event Partner Review Card game video

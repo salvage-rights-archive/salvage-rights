@@ -1,0 +1,10 @@
+# English translation (machine translation)
+Source file: pages/battletech_eu/battletech_eu_steiner_mech_royal_commando_20261219.html
+Title: Steiner 'mech - Royal Commando - Miniaturen & schilderwerk - Battletech Nederland
+Source URL: https://battletech.eu/t/steiner-mech-royal-commando/28
+Source language: Dutch (nl)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (591 characters)
+Translation date: 2026-12-19
+---
+The following is the list of the main types of data that are used in the database:

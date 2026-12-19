@@ -1,0 +1,274 @@
+SOURCE: https://habemus-ludum.mforos.com/2122721/11964379-jugando-a-battletech-paso-a-paso/
+LIVE FETCH: 20261219060000 UTC
+FILE: pages/habemusludum/habemusludum_11964379_jugando-a-battletech-paso-a-paso_20261219.html
+TITLE: HABEMUS LUDUM - jugando a battletech, paso a paso - Battletech
+
+Portal
+Foros
+COMUNIDAD
+General
+Presentaciones
+Off topic
+Mercadillo
+HABEMUS LUDUM
+Actividades, Eventos y demas informacion sobre la asociacion
+Museo de Pintura
+CIENCIA FICCIÓN
+Ligas, Campañas y demás de Infinity
+Torneos, Ligas y Campañas de Warhammer 40000
+Malifaux
+FANTASÍA
+Torneos, Ligas y Campañas de Warhammer
+El Señor de los Anillos (ESDLA)
+Draculas America
+Frostgrave
+HISTÓRICO
+Bolt Action, Flames of War y demás wargames de la IIGM
+Saga y demás juegos de historia antigua
+LVDVS: Gloria y codicia
+CONGO
+ROL, JUEGOS DE MESA Y OTROS
+Discusion General, Torneos y demás eventos
+Juegos de Mesa
+Battletech
+X-Wing / Imperial Assault / Armada
+Krosmaster
+Torneos y Ligas de bloodbowl
+Noticias
+Nuevos mensajes
+Buscar
+Imágenes
+Usuarios
+Entrar Regístrate
+Conectar usuario
+Menú
+Portal
+Foros
+Noticias
+Nuevos mensajes
+Buscar
+Imágenes
+Usuarios
+|
+Inicio
+Foros
+ROL, JUEGOS DE MESA Y OTROS
+Battletech
+|
+jugando a battletech, paso a paso
+Responder
+|
+fb@100002550624396
+Antiguo socio
+Mensajes: 744
+Desde: 07/Oct/2012
+#1
+• 19/May/2016, 14:25
+Battletech paso a paso para iniciados
+La mecánica del juego es muy sencilla siguiendo 4 fases, iniciativa, movimiento, combate y final de turno, y vuelta a empezar. Pero antes unas consideraciones previas:
+-          Las líneas de visión van en función de la distancia, altura y climatología. En las partidas por equipos la líneas de visión se comparten. Si un compañero ve a un enemigo, nosotros lo vemos también, lo que no quiere decir que le podamos disparar.
+- una elevación de nivel 2 cubre por completo un mech por lo que 2 niveles de elevación interpuestos entre 2 mechs cortan la línea de tiro (LDT)
+- 3 niveles o mas de bosque, dispuestos en de cualquier modo (1 bosque denso + 1 bosque ligero, o 3 bosques ligeros, o 2 bosques densos) y que se interpongan entre 2 mechs cortan LDT
+- si al trazar una línea recta entre 2 mechs, para decidir la LDT, esta atraviesa entre 2 hexágonos y hay que elegir por cual a de pasar (con la intención de calcular si existe o no LDT) será el defensor quien elija cual de los hexágonos será aplicado.
+Y empezamos a jugar…
+1- INICIATIVA: Un jugador de cada bando tira 2D6 y suma los resultados para determinar la iniciativa de su equipo. El equipo con el resultado más alto tiene la iniciativa durante el turno. Volved a tirar todos los empates.
+Después del turno 1 a la hora de determinar la iniciativa, el bando que la perdió el turno anterior recibirá un modificador especial de +1 (acumulativo) en su siguiente tirada.
+El bando que perdió la iniciativa será el primero en mover 1 mech e irán alternándose ambos bandos para ir moviendo todos sus mechs, el ganador de la iniciativa siempre será quien mueva el último mech. Si alguno de los bandos dispone de mayor número de mechs que el otro deberá mover los mechs de 2 en 2 hasta que a ambos bandos les resten el mismo número de mechs. Seguiremos el mismo proceso en la fase de combate.
+2- MOVIMIENTO: cuando seleccionamos un mech podremos moverlo según una de las siguientes opciones (no son combinables) permanecer inmóvil, andar, correr, saltar o cargar.
+El movimiento se realiza  pasando de 1 hexágono al adyacente (justo enfrente de nuestro mech) y este movimiento tiene un coste de 1 punto de movimiento (PM) aunque dependiendo del tipo de terreno hacia el que nos movamos el coste de PM puede variar. También podemos realizar un cambio de encaramiento girando nuestro mech hacia una de las caras laterales del frontal y esto siempre cuesta 1 PM (cambiar de encaramiento se considera movimiento aunque el mech no cambie de hexágono). Cada mech tiene un índice de PM que marcan el limite de movimiento andando, corriendo o saltando. Si un mech quiere moverse caminando de espaldas solo podrá ANDAR pero no correr, aunque si podrá hacer cambios de encaramiento. Otro tipo de movimiento es echarse cuerpo a tierra o levantarse, si un mech se tira cuerpo a tierra agota todos sus PM restantes (ya no mueve mas) mientras que ponerse en pie cuesta 2 PM y eliges en que dirección quedas encarado además de seguir moviendo el mech si le restan PM.
+Saltar hace que nuestro mech se desplace directamente desde el hexágono que esta ocupando a otro (dentro del limite de salto que tenga el mech) en el que aterriza encarado hacia donde tu quieras.
+Cargar, este es un tipo de movimiento que nos lleva hasta el mismo hexagono ocupado por un mech enemigo para realizar un ataque de carga (que describiremos en ataques físicos) pero en este turno nuestro mech no podrá realizar ningún otro tipo de ataque físico ni disparo. La carga se puede declarar SOLO contra un mech que ya haya realizado su movimiento y al cual podamos llegar con nuestros PM ANDANDO (ni corriendo ni saltando)
+Mover nuestro mech, andando corriendo o saltando, provoca una serie de efectos que hay que tener en cuenta para las siguientes fases y que se recogen en distintas tablas. Sin embargo moverse en/hacia/desde determinados tipos de terreno o en determinadas circunstancias operativas hacen necesario efectuar inmediatamente chequeos de pilotaje que tendrán como base la propia habilidad de pilotaje del warrior y será modificada por la tabla correspondiente (tabla de chequeos de pilotaje)
+Una vez terminados todos los movimientos y siguiendo de nuevo el proceso de iniciativa podremos si queremos girar los torsos de nuestros mechs (al igual q un cambio de encaramiento giramos hacia uno de los lados contiguos al frontal actual del mech) y de este modo decidimos a quien damos el frente y la espalda de nuestro mech. Este giro no consume PM y en la fase de final de turno devolveremos los mech a la posición que tenían antes del giro de torso.
+3- COMBATE : aquí queríamos llegar…
+DISPAROS. Lo primero que se resuelven son los disparos, eligiendo cada mech  que armas y a que objetivos quiere disparar (objetivo principal y secundario) y de este modo se declaran TODOS los disparos de TODOS los mechs antes de realizar propiamente los disparos (todos los disparos son simultáneos por lo que la resolución de los mismos no tiene que seguir necesariamente el orden en que se declararon). Todos los disparos que se declaran son realizados aunque en el caso de que el objetivo ya haya sido destruido no hará falta comprobar la resolución, pero si habrá que tenerlo en cuenta para modificar en la fase de final de turno la temperatura generada y la munición consumida.
+El disparo se calcula en función de lo que haya movido el que dispara, lo que haya movido el objetivo, los obstáculos y la distancia. Los rangos de disparo van de cercanos, medio y lejano, y cada arma tiene unos valores distintos, pero para todos en general se usan los mismos modificadores (a añadir a la habilidad de disparo del warrior que dispara):
+RANGE
+| |
+Short
+|
+None
+|
+Medium
+|
++2
+|
+Long
+|
++4
+|
+Minimum Range
+|
++1 at minimum range, additional +1 per hex less than minimum range
+|
+Attacker and target on different levels of same building (concealment)
+|
++3
+|
+Secondary target in forward arc
+|
++1
+|
+Secondary target in side or rear arc
+|
++2
+|
+Si un mech se ha movido de alguna manera verá afectado su sistema de puntería de modo que el mech Atacante tendrá los siguientes modificadores (a añadir a la habilidad de disparo del warrior que dispara):
+Stationary
+|
+None
+|
+Walked
+|
++1
+|
+Ran
+|
++2
+|
+Jumped
+|
++3
+|
+Prone
+|
++2
+|
+Así mismo un mech que se mueve ofrece una dificultad a ser impactado generando también modificadores al disparo del que es objetivo (a añadir a la habilidad de disparo del warrior que dispara):
+Moved 0-2 hexes
+|
++0
+|
+Moved 3-4 hexes
+|
++1
+|
+Moved 5-6 hexes
+|
++2
+|
+Moved 7-9 hexes
+|
++3
+|
+Moved 10+ hexes
+|
++4
+|
+Jumped
+|
++1 additional
+|
+Is battle armor unit
+|
++1
+|
+Is stuck in Swamp hex
+|
+-2
+|
+La posición del mech objetivo asi como el tipo de terreno en el que se encuentra (o terreno que se encuentre en LDT) tambien afectan al disparo (a añadir a la habilidad de disparo del warrior que dispara):
+Terrain
+| |
+Light Woods
+|
++1 per intervening hex,
+|
+|
++1 if target in Light Woods
+|
+Heavy Woods
+|
++2 per intervening hex,
+|
+|
++2 if target in Heavy Woods
+|
+Water**
+| |
+Depth 1
+|
+-1 to hit a BattleMech in Water hex.
+|
+|
+Partial Cover also applies
+|
+|
++1 to hit for BattleMech firing from Water hex
+|
+Depth 2
+|
+BattleMechs cannot fire into or out of Depth 2+ water
+|
+Partial Cover
+|
++1 (Leg location hits strike cover, apply damage to cover, quad mechs apply to both front and rear legs)
+|
+TargetProne
+|
+-2 from adjacent hex, +1 from all others
+|
+TargetImmobile
+|
+-4
+|
+TargetSkidding
+|
++2
+|
+Una vez calculados todos los modificadores al disparo realizamos la tirada de 2d6 obteniendo un impacto si el resultado de la tirada es igual o superior al requerido. Si tras aplicar los modificadores el resultado necesario para impactar es superio a 12 el disparo NO SE REALIZA.
+Si el disparo ha impactado se resuelve inmediatamente, según por que lado hayamos disparado al objetivo localizamos el lugar del impacto (ver tablas de localización o el diagrama que teneis en la caja) y se aplica el daño. Los afustes de misiles causan un numero variable de impactos que se comprueba en la tabla de impactos de misil realizando una segunda tirada 2d6, luego la localización  se hara por grupos de 5 misiles para los AMLA y de uno en uno para los AMCA.
+Si al tirar la localización de un impacto obtenemos un DOBLE 1 aplicaremos la regla del CRITICO FLOTANTE: En una tirada de localización no modificada de ‘doble uno’, en vez de tirar una posibilidad de críticos en el torso central o en el torso lateral correspondiente, se realizará una nueva tirada de localización que determinará la zona del BattleMech en la que se tirará la posibilidad de daños críticos.
+El resultado del critico se aplica inmediatamente (mas adelante veremos como se resuelven los críticos)
+Al aplicar el daño recibido se reduce primero el blindaje exterior y una vez reducido a 0 el daño se aplica en la estructura interna, cada vez que se cause un daño en la estructura interna tiraremos en la tabla de daños críticos para ver si se produjo algún daño critico que aplicaremos de inmediato en la zona afectada. Cuando toda la estructura interna de una zona del mech es destruida todos los sistemas y funciones asociados a esta quedan inutilizados (si no fueron destruidos anteriormente), y cualquier daño sobrante de este impacto o cualquiera posterior será transferido a la siguiente zona lógica del mech. Cuando un torso lateral de un mech es destruido la extremidad unida a ese lateral es desprendida del mech.
+Si se causa un daño CRITICO este puede afectar a los componentes de una zona concreta aun cuando esta no haya sido destruida (averiar el arma, explosión de munición, impacto en el reactor, giróscopo...). El resultado de la tirada en la tabla de daños críticos nos indicara cuantos sistemas se verán afectados y luego localizaremos esos sistemas en las tablas de módulos de la hoja de control del mech (si el modulo seleccionado corresponde a una línea vacía entonces tacharemos 1 punto de estructura interna)
+Una vez realizados todos los disparos se aplican los efectos de los mismos antes de pasar a los ataques físicos por lo que los daños sufridos hasta aquí se tendrán en cuenta antes de resolver los ataques físicos.
+fb@100002550624396
+Antiguo socio
+Mensajes: 744
+Desde: 07/Oct/2012
+#2
+• 19/May/2016, 15:10
+pronto seguire con mas
+vallehly
+Socio Habemus Ludum
+Mensajes: 230
+Desde: 14/Abr/2016
+#3
+• 20/May/2016, 14:08
+¡Buen trabajo!
+https://www.instagram.com/vallehly/
+Grebla
+Antiguo socio
+Mensajes: 465
+Desde: 27/May/2012
+#4
+• 20/May/2016, 15:18
+Un trabajo genial
+¿Que es lo mejor de la vida?
+Aplastar enemigos, verles destrozados y oir el lamento de sus mujeres
+Arriba
+Responder
+|
+ATENCIÓN: Este tema no tiene actividad desde hace más de 6 MESES,
+te recomendamos abrir un nuevo tema en lugar de responder al actual
+|
+Inicio
+Foros
+ROL, JUEGOS DE MESA Y OTROS
+Battletech
+Buscar
+|
+Opciones:
+Suscribir
+Ir al subforo:
+General Presentaciones Off topic Mercadillo Actividades, Eventos y demas informacion sobre la asociacion Museo de Pintura Ligas, Campañas y demás de Infinity Torneos, Ligas y Campañas de Warhammer 40000 Malifaux Torneos, Ligas y Campañas de Warhammer El Señor de los Anillos (ESDLA) Draculas America Frostgrave Bolt Action, Flames of War y demás wargames de la IIGM Saga y demás juegos de historia antigua LVDVS: Gloria y codicia CONGO Discusion General, Torneos y demás eventos Juegos de Mesa Battletech X-Wing / Imperial Assault / Armada Krosmaster Torneos y Ligas de bloodbowl
+|
+Permisos:
+TU NO PUEDES Escribir nuevos temas
+TU NO PUEDES Responder a los temas
+TU NO PUEDES Editar tus propios mensajes
+TU NO PUEDES Borrar tus propios mensajes
+Contactar con el administrador de esta comunidad
+Ahora son las 06:19 UTC+01:00
+Powered by miarroba.com versión 1.9.9

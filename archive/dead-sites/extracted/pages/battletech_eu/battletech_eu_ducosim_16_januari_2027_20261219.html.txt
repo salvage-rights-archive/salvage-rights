@@ -1,0 +1,10 @@
+SOURCE: https://battletech.eu/t/ducosim-16-januari-2027/9
+LIVE FETCH: 20261219060000 UTC
+FILE: pages/battletech_eu/battletech_eu_ducosim_16_januari_2027_20261219.html
+TITLE: Ducosim 16 januari 2027 - Evenementen & battle reports - Battletech Nederland
+
+= 40rem)" rel="stylesheet" data-target="chat_desktop" />
+= 40rem)" rel="stylesheet" data-target="discourse-events_desktop" />
+= 40rem)" rel="stylesheet" data-target="discourse-locations_desktop" />
+= 40rem)" rel="stylesheet" data-target="discourse-reactions_desktop" />
+= 40rem)" rel="stylesheet" data-target="poll_desktop" />

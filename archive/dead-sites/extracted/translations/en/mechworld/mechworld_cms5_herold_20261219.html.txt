@@ -1,0 +1,12 @@
+# English translation (machine translation)
+Source file: pages/mechworld/mechworld_cms5_herold_20261219.html
+Title: Mechworld - German BattleTech League
+Source URL: http://battletech.hagelpilot.de/?display=cms&subdisplay=display&CMS_Id=5
+Source language: German (de)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (1659 characters)
+Translation date: 2026-12-19
+---
+This is the world of games, games, and games. This is a game of games. It's a game about the world. This game is a free game.
+
+13th, 14th, 15th, 16th, 17th, 18th, 19th, 20th, 21st, 22nd, 23rd, 24th, 25th, 26th, 27th, 28th, 29th, 30th, 31st, and so on.

@@ -1,0 +1,10 @@
+SOURCE: https://battletech.eu/t/battletech-propaganda-posters/20
+LIVE FETCH: 20261219060000 UTC
+FILE: pages/battletech_eu/battletech_eu_battletech_propaganda_posters_20261219.html
+TITLE: Battletech propaganda posters - Battletech Algemeen - Battletech Nederland
+
+= 40rem)" rel="stylesheet" data-target="chat_desktop" />
+= 40rem)" rel="stylesheet" data-target="discourse-events_desktop" />
+= 40rem)" rel="stylesheet" data-target="discourse-locations_desktop" />
+= 40rem)" rel="stylesheet" data-target="discourse-reactions_desktop" />
+= 40rem)" rel="stylesheet" data-target="poll_desktop" />

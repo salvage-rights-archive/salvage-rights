@@ -1,0 +1,10 @@
+# English translation (machine translation)
+Source file: pages/battletech_eu/battletech_eu_welkom_bij_battletech_nederland_20261219.html
+Title: Welkom bij Battletech Nederland! 👋 - Battletech Algemeen - Battletech Nederland
+Source URL: https://battletech.eu/t/welkom-bij-battletech-nederland/5
+Source language: Dutch (nl)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (596 characters)
+Translation date: 2026-12-19
+---
+The following is the list of the main types of data that are used in the database:

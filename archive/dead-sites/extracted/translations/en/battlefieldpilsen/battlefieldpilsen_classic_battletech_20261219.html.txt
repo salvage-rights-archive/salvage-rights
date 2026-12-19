@@ -1,0 +1,26 @@
+# English translation (machine translation)
+Source file: pages/battlefieldpilsen/battlefieldpilsen_classic_battletech_20261219.html
+Title: BATTLEFIELD PILSEN: Classic Battletech
+Source URL: https://battlefieldpilsen.blogspot.com/2019/11/classic-battletech.html
+Source language: Czech (cs)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (9267 characters)
+Translation date: 2026-12-19
+---
+Unlike most modern games, the game is played on hex maps and not on stationary wargaming tables (although this option is also available) and is a more stored and fully playable board game that was first released in 1984 so 35 years ago. The game "simulates" the battle of the giant Battles in the distant future of the 31st century. The mechanics of the game are clear and the gameplay characters are already familiar.
+
+The loser starts moving first using the standard alternate activation. The firing phase follows where all the machines/units fire from their chosen weapons, but the firing effect only begins at the end of the phase. This ensures that all the firers will fire even if they are destroyed by enemy fire in this wheel.
+
+And then there's the phase that was doing Battletech Battleteche -- the HEAT phase. Everything your mech did during the cycle -- walking, using jumping jets, shooting, creating some heat, and if there'll be more heat than the cooling machine has, problems start -- the higher the heat, the worse the problems -- the effects on movement, the effects of shooting, the man's injury to the pilot, the explosion of ammunition, or the machine goes out.
+
+In the game, players use the so-called Mech Record Sheets (in Czech, the Dust of the OBRs). This card/sheet contains data not only about the machine but also about the pilots - how fast the machine moves, runs, if it has jumping jets and where it lands. They follow weapons systems where the right-handed fighters are charged, how they generate heat when firing, how far they shoot and what damage they have.
+
+In some situations (e.g. if he gets a huge damage, is attacked up close, moves in the water, etc.) the pilot must throw a so-called piloting check if the mech fails to hit the ground and cause damage. Gunnery is then logically used in shooting. Not only the machine but also in some situations it gets damaged - a blow to the head, a fall of a machine, an explosion of ammunition or a huge heartbeat.
+
+The best way to start is the Battletech box - A Game of Armoured Combat as mentioned above contains plastic bags worth about 9,000 points (and more in cardboard form), hex maps, Mech Record Sheets, rules, and many more. The box cell is actually all you need to play, but there are other bags, various expansions, other hex cards, and it's just up to you how much you'll invest in BT.
+
+The writers of Battletech know very well that not everyone is dragging hex maps and that many suffer from having the visual experience that the Battleteche game tables provide in classic wargaming. Adjusting the rules here is more about a few cosmetic changes to the Battlettech verdict despite its age.
+
+Reply Jimák 9 November 2019 at 11:33 a Small flaw is that the game was released in 1984 - recently the 35th anniversary of the game. 3D Battletech is more ideal on a 3D hex map, because a game without hex will lead to classic wargamming complications... Reply Delete Reply Reply Reply Hayden 9 November 2019, at 13:14 thanks to guys, corrected. As yes CBT is better on a hexmap, on the other hand, the wargaming complex is better treated with one of the best settings is a rounded and clear leveling of the story and terrain. On reddit and twitter you will find a lot of feedback on the "3D" terrain to respond to a reply to a message on the blog Archivist's blog.
+
+The following is the list of the topics covered by the article: "The following are the topical topics that you should consider in this article:

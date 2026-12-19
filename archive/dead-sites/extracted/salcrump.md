@@ -695,3 +695,339 @@ Wraith
 visitors-miniatures
 Name
 
+## SalCrump's Mech Garage image: home/b1.jpg
+
+- Local file: `pages/salcrump/salcrump_home_b1_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/b1.jpg
+- Wayback capture: 20010817142357
+
+JPEG image (1836 bytes).
+
+## SalCrump's Mech Garage image: home/b2.jpg
+
+- Local file: `pages/salcrump/salcrump_home_b2_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/b2.jpg
+- Wayback capture: 20010610144811
+
+JPEG image (1987 bytes).
+
+## SalCrump's Mech Garage image: home/b3.jpg
+
+- Local file: `pages/salcrump/salcrump_home_b3_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/b3.jpg
+- Wayback capture: 20010610145514
+
+JPEG image (1952 bytes).
+
+## SalCrump's Mech Garage image: home/b4.jpg
+
+- Local file: `pages/salcrump/salcrump_home_b4_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/b4.jpg
+- Wayback capture: 20010610150833
+
+JPEG image (1912 bytes).
+
+## SalCrump's Mech Garage image: home/b5.jpg
+
+- Local file: `pages/salcrump/salcrump_home_b5_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/b5.jpg
+- Wayback capture: 20010610143233
+
+JPEG image (1890 bytes).
+
+## SalCrump's Mech Garage image: home/b6.jpg
+
+- Local file: `pages/salcrump/salcrump_home_b6_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/b6.jpg
+- Wayback capture: 20010610144137
+
+JPEG image (1968 bytes).
+
+## SalCrump's Mech Garage image: home/b7.jpg
+
+- Local file: `pages/salcrump/salcrump_home_b7_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/b7.jpg
+- Wayback capture: 20010610144409
+
+JPEG image (2002 bytes).
+
+## SalCrump's Mech Garage image: home/b8.jpg
+
+- Local file: `pages/salcrump/salcrump_home_b8_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/b8.jpg
+- Wayback capture: 20010817153751
+
+JPEG image (2415 bytes).
+
+## SalCrump's Mech Garage image: home/bio/image1.jpg
+
+- Local file: `pages/salcrump/salcrump_home_bio_image1_jpg_20261219.jpg`
+- Source: http://www.1freespace.com:80/game/salcrump/home/Bio/Image1.jpg
+- Wayback capture: 20010623025728
+
+JPEG image (40246 bytes).
+
+## SalCrump's Mech Garage image: home/bio/image3.jpg
+
+- Local file: `pages/salcrump/salcrump_home_bio_image3_jpg_20261219.jpg`
+- Source: http://www.1freespace.com:80/game/salcrump/home/Bio/Image3.jpg
+- Wayback capture: 20010623025021
+
+JPEG image (9707 bytes).
+
+## SalCrump's Mech Garage image: home/dragoons/51.jpg
+
+- Local file: `pages/salcrump/salcrump_home_dragoons_51_jpg_20261219.jpg`
+- Source: http://www.1freespace.com:80/game/salcrump/home/Dragoons/51.jpg
+- Wayback capture: 20010623025528
+
+JPEG image (35364 bytes).
+
+## SalCrump's Mech Garage image: home/dragoons/nazg2comp.jpg
+
+- Local file: `pages/salcrump/salcrump_home_dragoons_nazg2comp_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/Dragoons/Nazg2comp.jpg
+- Wayback capture: 20020224152336
+
+JPEG image (77548 bytes).
+
+## SalCrump's Mech Garage image: home/dragoons/nazg3comp.jpg
+
+- Local file: `pages/salcrump/salcrump_home_dragoons_nazg3comp_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/Dragoons/Nazg3comp.jpg
+- Wayback capture: 20020224043900
+
+JPEG image (75552 bytes).
+
+## SalCrump's Mech Garage image: home/dragoons/suport.jpg
+
+- Local file: `pages/salcrump/salcrump_home_dragoons_suport_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/Dragoons/suport.jpg
+- Wayback capture: 20020302213659
+
+JPEG image (86769 bytes).
+
+## SalCrump's Mech Garage image: home/info/ba.jpg
+
+- Local file: `pages/salcrump/salcrump_home_info_ba_jpg_20261219.jpg`
+- Source: http://www.1freespace.com:80/game/salcrump/home/Info/BA.jpg
+- Wayback capture: 20010623024250
+
+JPEG image (17097 bytes).
+
+## SalCrump's Mech Garage image: home/info/comtc.jpg
+
+- Local file: `pages/salcrump/salcrump_home_info_comtc_jpg_20261219.jpg`
+- Source: http://www.1freespace.com:80/game/salcrump/home/Info/ComTC.jpg
+- Wayback capture: 20010623024125
+
+JPEG image (18510 bytes).
+
+## SalCrump's Mech Garage image: home/info/droptc.jpg
+
+- Local file: `pages/salcrump/salcrump_home_info_droptc_jpg_20261219.jpg`
+- Source: http://www.1freespace.com:80/game/salcrump/home/Info/dropTC.jpg
+- Wayback capture: 20010623024405
+
+JPEG image (108853 bytes).
+
+## SalCrump's Mech Garage image: home/info/droptc2.jpg
+
+- Local file: `pages/salcrump/salcrump_home_info_droptc2_jpg_20261219.jpg`
+- Source: http://www.1freespace.com:80/game/salcrump/home/Info/dropTC2.jpg
+- Wayback capture: 20010623025609
+
+JPEG image (50694 bytes).
+
+## SalCrump's Mech Garage image: home/info/kadiac.jpg
+
+- Local file: `pages/salcrump/salcrump_home_info_kadiac_jpg_20261219.jpg`
+- Source: http://www.1freespace.com:80/game/salcrump/home/Info/kadiac.jpg
+- Wayback capture: 20010623024525
+
+JPEG image (47281 bytes).
+
+## SalCrump's Mech Garage image: home/info/millfalc.jpg
+
+- Local file: `pages/salcrump/salcrump_home_info_millfalc_jpg_20261219.jpg`
+- Source: http://www.1freespace.com:80/game/salcrump/home/Info/millfalc.jpg
+- Wayback capture: 20010623024749
+
+JPEG image (64486 bytes).
+
+## SalCrump's Mech Garage image: home/info/overlc.jpg
+
+- Local file: `pages/salcrump/salcrump_home_info_overlc_jpg_20261219.jpg`
+- Source: http://www.1freespace.com:80/game/salcrump/home/Info/overlC.jpg
+- Wayback capture: 20010623024640
+
+JPEG image (16618 bytes).
+
+## SalCrump's Mech Garage image: home/info/overlc2.jpg
+
+- Local file: `pages/salcrump/salcrump_home_info_overlc2_jpg_20261219.jpg`
+- Source: http://www.1freespace.com:80/game/salcrump/home/Info/overlC2.jpg
+- Wayback capture: 20010623025539
+
+JPEG image (27787 bytes).
+
+## SalCrump's Mech Garage image: home/info/phx2c.jpg
+
+- Local file: `pages/salcrump/salcrump_home_info_phx2c_jpg_20261219.jpg`
+- Source: http://www.1freespace.com:80/game/salcrump/home/Info/PHX2c.jpg
+- Wayback capture: 20010623025207
+
+JPEG image (25266 bytes).
+
+## SalCrump's Mech Garage image: home/info/predrop1.jpg
+
+- Local file: `pages/salcrump/salcrump_home_info_predrop1_jpg_20261219.jpg`
+- Source: http://www.1freespace.com:80/game/salcrump/home/Info/Predrop1.jpg
+- Wayback capture: 20010623025014
+
+JPEG image (40967 bytes).
+
+## SalCrump's Mech Garage image: home/info/sttr.jpg
+
+- Local file: `pages/salcrump/salcrump_home_info_sttr_jpg_20261219.jpg`
+- Source: http://www.1freespace.com:80/game/salcrump/home/Info/sttr.jpg
+- Wayback capture: 20010623024117
+
+JPEG image (34910 bytes).
+
+## SalCrump's Mech Garage image: home/info/swart.jpg
+
+- Local file: `pages/salcrump/salcrump_home_info_swart_jpg_20261219.jpg`
+- Source: http://www.1freespace.com:80/game/salcrump/home/Info/SWart.jpg
+- Wayback capture: 20010623024718
+
+JPEG image (130058 bytes).
+
+## SalCrump's Mech Garage image: home/info/viking.jpg
+
+- Local file: `pages/salcrump/salcrump_home_info_viking_jpg_20261219.jpg`
+- Source: http://www.1freespace.com:80/game/salcrump/home/Info/viking.jpg
+- Wayback capture: 20010623025024
+
+JPEG image (31592 bytes).
+
+## SalCrump's Mech Garage image: home/mainscreen.jpg
+
+- Local file: `pages/salcrump/salcrump_home_mainscreen_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/mainscreen.jpg
+- Wayback capture: 20010610150436
+
+JPEG image (7225 bytes).
+
+## SalCrump's Mech Garage image: home/nav3-1_00.gif
+
+- Local file: `pages/salcrump/salcrump_home_nav3_1_00_gif_20261219.gif`
+- Source: http://1freespace.com:80/game/salcrump/home/nav3-1_00.gif
+- Wayback capture: 20010610143043
+
+GIF image (43 bytes).
+
+## SalCrump's Mech Garage image: home/nav3-1_01_01.jpg
+
+- Local file: `pages/salcrump/salcrump_home_nav3_1_01_01_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/nav3-1_01_01.jpg
+- Wayback capture: 20010610144255
+
+JPEG image (4675 bytes).
+
+## SalCrump's Mech Garage image: home/nav3-1_01_04.jpg
+
+- Local file: `pages/salcrump/salcrump_home_nav3_1_01_04_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/nav3-1_01_04.jpg
+- Wayback capture: 20010610144415
+
+JPEG image (2831 bytes).
+
+## SalCrump's Mech Garage image: home/nav3-1_02_04.jpg
+
+- Local file: `pages/salcrump/salcrump_home_nav3_1_02_04_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/nav3-1_02_04.jpg
+- Wayback capture: 20010817163749
+
+JPEG image (2476 bytes).
+
+## SalCrump's Mech Garage image: home/nav3-1_02_06.jpg
+
+- Local file: `pages/salcrump/salcrump_home_nav3_1_02_06_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/nav3-1_02_06.jpg
+- Wayback capture: 20010610150040
+
+JPEG image (5156 bytes).
+
+## SalCrump's Mech Garage image: home/nav3-1_03_01.jpg
+
+- Local file: `pages/salcrump/salcrump_home_nav3_1_03_01_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/nav3-1_03_01.jpg
+- Wayback capture: 20010610143128
+
+JPEG image (4649 bytes).
+
+## SalCrump's Mech Garage image: home/nav3-1_03_03.jpg
+
+- Local file: `pages/salcrump/salcrump_home_nav3_1_03_03_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/nav3-1_03_03.jpg
+- Wayback capture: 20010610143933
+
+JPEG image (18429 bytes).
+
+## SalCrump's Mech Garage image: home/nav3-1_07_05.jpg
+
+- Local file: `pages/salcrump/salcrump_home_nav3_1_07_05_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/nav3-1_07_05.jpg
+- Wayback capture: 20010610144812
+
+JPEG image (2991 bytes).
+
+## SalCrump's Mech Garage image: home/nav3-1_09_04.jpg
+
+- Local file: `pages/salcrump/salcrump_home_nav3_1_09_04_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/nav3-1_09_04.jpg
+- Wayback capture: 20010610145640
+
+JPEG image (17795 bytes).
+
+## SalCrump's Mech Garage image: home/pics2001/kanaba2.jpg
+
+- Local file: `pages/salcrump/salcrump_home_pics2001_kanaba2_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/pics2001/KanaBA2.jpg
+- Wayback capture: 20020311185407
+
+JPEG image (89301 bytes).
+
+## SalCrump's Mech Garage image: home/pics2001/kanuba.jpg
+
+- Local file: `pages/salcrump/salcrump_home_pics2001_kanuba_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/pics2001/KanuBA.jpg
+- Wayback capture: 20020311192456
+
+JPEG image (19478 bytes).
+
+## SalCrump's Mech Garage image: home/pics2001/lao1.jpg
+
+- Local file: `pages/salcrump/salcrump_home_pics2001_lao1_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/pics2001/Lao1.jpg
+- Wayback capture: 20020311194709
+
+JPEG image (37151 bytes).
+
+## SalCrump's Mech Garage image: home/pics2001/lao2.jpg
+
+- Local file: `pages/salcrump/salcrump_home_pics2001_lao2_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/pics2001/Lao2.jpg
+- Wayback capture: 20020311201152
+
+JPEG image (33400 bytes).
+
+## SalCrump's Mech Garage image: home/pics2001/pics2002/bknight.jpg
+
+- Local file: `pages/salcrump/salcrump_home_pics2001_pics2002_bknight_jpg_20261219.jpg`
+- Source: http://1freespace.com:80/game/salcrump/home/pics2001/pics2002/Bknight.jpg
+- Wayback capture: 20020311210440
+
+JPEG image (42197 bytes).
+

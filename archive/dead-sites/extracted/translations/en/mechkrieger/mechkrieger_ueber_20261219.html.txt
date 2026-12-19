@@ -1,0 +1,12 @@
+# English translation (machine translation)
+Source file: pages/mechkrieger/mechkrieger_ueber_20261219.html
+Title: Über Mechkrieger.de – Mechkrieger – BattleTech Hub
+Source URL: https://mechkrieger.de/ueber-mechkrieger-de/
+Source language: German (de)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (1415 characters)
+Translation date: 2026-12-19
+---
+The content of the BattleTech Hub blog is to make it easy for new and old players and interested parties to find other players, websites and shops. Additionally, a few articles are planned to facilitate entry into the more than 40 years old BattleTech universe. Since almost everything is published in English today, there is not much information available in German. We want to help find the relevant sites and thus act as the first link.
+
+3152 Clan Sea Fox

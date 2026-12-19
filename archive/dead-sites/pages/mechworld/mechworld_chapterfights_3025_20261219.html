@@ -1,0 +1,2485 @@
+<html>
+<head>
+<title>Mechworld - German BattleTech League</title>
+<link rel="SHORTCUT ICON" href="http://www.mechworld.de/mechworld.ico">
+<link rel=stylesheet href=ressource/styles/style.css type="text/css">
+<script language = 'JavaScript' type = 'text/Javascript'>
+_editor_url = "./ressource/includes/htmlarea/";
+_editor_lang = "en";
+</script>
+<script language = 'JavaScript' type = 'text/Javascript' src="./ressource/includes/htmlarea/htmlarea.js">
+</script>
+<script language = 'JavaScript' type = 'text/Javascript'>
+<!--
+function cookie_info()
+	{
+	if(document.cookie)
+		{
+		cookie = document.cookie;
+		alert(cookie);
+		}
+	}
+
+function cookie_handle()
+	{
+	if(document.cookie)
+		{
+		cookie = document.cookie +";";
+		//alert(cookie);
+		fieldname = new Array();
+		fieldstyle = new Array();
+		count = 0;
+		while(cookie != '')
+			{
+			//alert(cookie);
+			fieldname[count] = cookie.substring(0,cookie.search('='));
+			fieldstyle[count] = cookie.substring(cookie.search('=')+1,cookie.search(';'));
+			if (fieldstyle[count] == '')
+				{
+				fieldstyle[count] = cookie.substring(cookie.search('='),cookie.length);
+				}
+
+			i = cookie.search(';')+2;
+			cookie = cookie.substring(i, cookie.length);
+			count++;
+			}
+        x = 0;
+		y = count - 1;
+        while (x <= y)
+            {
+            if (fieldname[x] != 'PHPSESSID')
+                {
+                var exists = document.getElementById(fieldname[x]);
+                if(exists == null)
+                    {
+                    //alert("Fehler"+ fieldname[x] +" does not exist!");
+                    }
+                else
+                    {
+                    vergleich = document.getElementById(fieldname[x]).style.display;
+                    if (vergleich != fieldstyle[x])
+                        {
+                        document.getElementById(fieldname[x]).style.display =
+                        document.getElementById(fieldname[x]).style.display == "none" ? "block" : "none";
+                        }
+                    }
+                }
+            x++;
+            }
+		}
+	}
+
+function expand_menu(field)
+    {
+    document.getElementById(field).style.display =
+    document.getElementById(field).style.display == "none" ? "block" : "none";
+	if (document.cookie)
+		{
+		cookie_data = field +"="+ document.getElementById(field).style.display;
+	    document.cookie = cookie_data;
+	    }
+    }
+
+function expand(field)
+    {
+    document.getElementById(field).style.display =
+    document.getElementById(field).style.display == "none" ? "block" : "none";
+    }
+
+function expand_once(field)
+    {
+    document.getElementById(field).style.display = "block";
+    }
+
+function alter_textfield(field,fieldval)
+	{
+	//alert(document.getElementsByName(field)[0].value);
+	//alert (field +" und "+ fieldval);
+	document.getElementsByName(field)[0].value = document.getElementsByName(field)[0].value +""+ fieldval;
+	}
+
+function showhide_layer(layer, v)
+	{
+    var obj = document.getElementById(layer);
+    if(obj == null)
+        {
+        alert("Fehler: "+ layer +" does not exist!");
+        }
+    else
+        {
+		if (obj.style)
+			{
+			obj=obj.style; v=(v=='show')?'visible':(v=='hide')?'hidden':v;
+			}
+		obj.visibility=v;
+        }
+	}
+
+function check_forbrowser()
+	{
+	if (navigator.appVersion.substring(0, 1) == "5")
+		{
+		}
+	else
+		{
+		HTMLArea.replaceAll();
+		}
+	}
+
+-->
+</script>
+</head>
+<body bgcolor = #000000 style = "margin:0px" text = #CCCC99 onLoad = cookie_handle();check_forbrowser();>
+<font face = Arial>
+<table width = 1000 height = 768 cellspacing = 0 cellpadding = 0 align = center  background = graphics/layout/mechworldback.gif style = "background-repeat: no-repeat;">
+	<tr>
+		<td width = 220 valign = top>
+		<table width = 100% cellspacing = 0 cellpadding = 0>
+			<tr>
+				<td width = 220 height = 313 valign = top background = "graphics/layout/linksoben.gif">
+				<table width = 220 cellspacing = 0 cellpadding = 0>
+					<tr>
+						<td width = 50 height = 135>&nbsp;
+						
+						</td>
+						<td width = 141 height = 135>&nbsp;
+						
+						</td>
+						<td width = 29 height = 135>&nbsp;
+						
+						</td>
+					</tr>
+					<tr>
+						<td width = 50 height = 91>
+						</td>
+						<td width = 141 height = 91 valign = top>
+						<font style = "font-size:11px">
+		                        <form action = action.php method = post style = "margin:0px">
+        <table width = 141 height = 91 cellspacing = 0 cellpadding = 0 background = "graphics/layout/login_flaeche_up.gif" border = 0>
+            <tr>
+            	<td width = 17 height = 41>
+            	&nbsp;
+            	</td>
+                <td width = 74 height = 41 align = left valign = bottom>
+                <font style = "font-size:11px"><input type = text name = login style = "filter:Alpha(opacity=80, finishopacity=80, style=0)" size = 11 class = login tabindex = 1></font>
+                </td>
+                <td width = 50 height = 100% rowspan = 4 valign = top align = left>
+                <table width = 100% height = 85 cellspacing = 0 cellpadding = 0 border = 0>
+                	<tr>
+                		<td width = 100% height = 100% valign = bottom align = left>
+		                <input type = image src = graphics/layout/loginbutton.gif style = "background-color:transparent; border:0px">
+		                </td>
+		            </tr>
+		        </table>
+                </td>
+            </tr>
+            <tr>
+            	<td width = 91 height = 5 colspan = 2>
+            	</td>
+            </tr>
+            </tr>
+            <tr>
+            	<td width = 17 height = 37>
+            	&nbsp;
+            	</td>
+                <td width = 74 height = 37 align = left valign = bottom>
+                <font style = "font-size:11px"><input type = password name = password style = "filter:Alpha(opacity=80, finishopacity=80, style=0)" size = 10 class = login tabindex = 2></font>
+                </td>
+            </tr>
+            <tr>
+            	<td width = 141 height = 8 colspan = 3>
+            	</td>
+            </tr>
+        </table>
+        <input type = hidden name = action value = login>
+        <input type = hidden name = dest value = index.php>
+        <input type = hidden name = time value = 3>
+        </form>
+								</font>
+						</td>
+						<td width = 29 height = 91>
+						</td>
+					</tr>
+				</table>
+				</td>
+			</tr>
+			<tr>
+				<td width = 220 height = 121 valign = top background = "graphics/layout/linksendlos.gif">
+				<table width = 220 cellspacing = 0 cellpadding = 0>
+					<tr>
+						<td width = 40>&nbsp;
+						
+						</td>
+						<td width = 110 valign = top align = center>
+						<font style = "font-size:11px">
+		                		                    <table width = 100% cellspacing = 0 cellpadding = 0 class = border>
+        <tr>
+            <td width = 100% height = 20 align = center valign = center bgcolor = #6C6C55 colspan = 2>
+            <font style = "font-size:11px">
+            <b><a href=# onClick=expand_menu('MWService')>Mechworld Service</a></b>            </font>
+            </td>
+        </tr>
+            <tr id = "MWService" style = "display : block">            <td width = 1% align = center valign = center>
+            <font style = "font-size:11px">
+            &nbsp;
+            </font>
+            </td>
+            <td width = 99% align = left valign = center>
+            <font style = "font-size:11px">
+            <a href=?display=home>Mechworld Home</a><br><a href=?display=public&subdisplay=userlist>Mechworld Spieler</a><br><a href=?display=public&subdisplay=usermap>Mechworld UserMap</a><br><a href = ?display=cms&subdisplay=display&CMS_Id=5><b>Freedonian Herold</b></a><br><a href = ?display=cms&subdisplay=display&CMS_Id=1>Downloads</a><br>            </font>
+            </td>
+        </tr>
+    </table>
+    <table width = 100% cellspacing = 0 cellpadding = 0>
+        <tr>
+            <td width = 100 height = 4 align = center valign = center>
+            </td>
+        </tr>
+    </table>
+            <table width = 100% cellspacing = 0 cellpadding = 0 class = border>
+            <tr>
+                <td width = 100% height = 20 align = center valign = center bgcolor = #6C6C55 colspan = 2>
+                <font style = "font-size:11px">
+                <b><a href=# onClick=expand_menu('MWT1')>Mechworld 3025</a></b>                </font>
+                </td>
+            </tr>
+                <tr id = "MWT1" style = "display : block">                <td width = 1% align = center valign = center>
+                <font style = "font-size:11px">
+                &nbsp;
+                </font>
+                </td>
+                <td width = 99% align = left valign = center>
+                <font style = "font-size:11px">
+                <a href=?display=public&subdisplay=ranking&T_Id=1>Ranking 3025</a><br><a href=?display=public&subdisplay=cflist&T_Id=1>Chapterfights 3025</a><br><a href=?display=public&subdisplay=listbm&T_Id=1>Varianten 3025</a><br><a href=?display=public&subdisplay=houselist&T_Id=1>Häuser 3025</a><br><a href=?display=public&subdisplay=chapterlist&T_Id=1>Chapter 3025</a><br><a href=?display=public&subdisplay=rules&T_Id=1>Regeln 3025</a><br><a href=?display=rpg&subdisplay=public_rpghselect&T_Id=1>RPG 3025</a><br>                </font>
+                </td>
+            </tr>
+        </table>
+        <table width = 100% cellspacing = 0 cellpadding = 0>
+            <tr>
+                <td width = 100 height = 4 align = center valign = center>
+                </td>
+            </tr>
+        </table>
+                <table width = 100% cellspacing = 0 cellpadding = 0 class = border>
+            <tr>
+                <td width = 100% height = 20 align = center valign = center bgcolor = #6C6C55 colspan = 2>
+                <font style = "font-size:11px">
+                <b><a href=# onClick=expand_menu('MWT6')>Mechworld 3067</a></b>                </font>
+                </td>
+            </tr>
+                <tr id = "MWT6" style = "display : block">                <td width = 1% align = center valign = center>
+                <font style = "font-size:11px">
+                &nbsp;
+                </font>
+                </td>
+                <td width = 99% align = left valign = center>
+                <font style = "font-size:11px">
+                <a href=?display=public&subdisplay=ranking&T_Id=6>Ranking 3067</a><br><a href=?display=public&subdisplay=cflist&T_Id=6>Chapterfights 3067</a><br><a href=?display=public&subdisplay=listbm&T_Id=6>Varianten 3067</a><br><a href=?display=public&subdisplay=houselist&T_Id=6>Häuser 3067</a><br><a href=?display=public&subdisplay=chapterlist&T_Id=6>Chapter 3067</a><br><a href=?display=public&subdisplay=rules&T_Id=6>Regeln 3067</a><br><a href=?display=rpg&subdisplay=public_rpghselect&T_Id=6>RPG 3067</a><br>                </font>
+                </td>
+            </tr>
+        </table>
+        <table width = 100% cellspacing = 0 cellpadding = 0>
+            <tr>
+                <td width = 100 height = 4 align = center valign = center>
+                </td>
+            </tr>
+        </table>
+        						</font>
+						</td>
+						<td width = 70>&nbsp;
+						
+						</td>
+					</tr>
+				</table>
+				</td>
+			</tr>
+			<tr>
+				<td width = 220 height = 104 background = "graphics/layout/linksunten.gif">&nbsp;
+				
+				</td>
+			</tr>
+		</table>
+		</td>
+		<td width = 780 valign = top>
+		<table width = 780 cellspacing = 0 cellpadding = 0>
+			<tr>
+                <td width = 780  height = 146 valign = top colspan = 2>
+                <table width = 780 height = 146 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 300 height = 146 valign = top rowspan = 2 background = "graphics/layout/mittelinks.gif">
+                        </td>
+                        <td width = 480 height = 77 align = center valign = center background = "graphics/layout/atlas.gif">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 480 height = 69 valign = top background = "graphics/layout/navleiste.gif">
+                            <div id="Navleiste" style="position:relative; left:0px; top:0px; width:350px; height:23px; z-index:0; visibility: visible;">
+    <!-- Hier die Links !-->
+    <div id="News" style="position:absolute; left:0px; top:24px; z-index:1; visibility: visible">
+    <a href = "javascript:;"  onMouseOver="showhide_layer('Newsmenu', 'show');showhide_layer('Infomenu', 'hide');showhide_layer('Servicemenu', 'hide');showhide_layer('Communitymenu', 'hide');"><img src = graphics/layout/newsleiste/newsbutton.gif border = 0></a>
+    </div>
+    <div id="Info" style="position:absolute; left:85px; top:24px; z-index:2; visibility: visible">
+    <a href = "javascript:;"  onMouseOver="showhide_layer('Infomenu', 'show');showhide_layer('Newsmenu', 'hide');showhide_layer('Servicemenu', 'hide');showhide_layer('Communitymenu', 'hide');"><img src = graphics/layout/infoleiste/infobutton.gif border = 0></a>
+    </div>
+    <div id="Service" style="position:absolute; left:157px; top:24px; z-index:3; visibility: visible">
+    <a href = "javascript:;"  onMouseOver="showhide_layer('Servicemenu', 'show');showhide_layer('Newsmenu', 'hide');showhide_layer('Infomenu', 'hide');showhide_layer('Communitymenu', 'hide');"><img src = graphics/layout/serviceleiste/servicebutton.gif border = 0></a>
+    </div>
+    <div id="Community" style="position:absolute; left:231px; top:24px; z-index:4; visibility: visible">
+    <a href = "javascript:;"  onMouseOver="showhide_layer('Communitymenu', 'show');showhide_layer('Newsmenu', 'hide');showhide_layer('Infomenu', 'hide');showhide_layer('Servicemenu', 'hide');"><img src = graphics/layout/communityleiste/communitybutton.gif border = 0></a>
+    </div>
+    <div id="Community" style="position:absolute; left:335px; top:24px; z-index:5; visibility: visible">
+    <a href = "?display=register" onMouseOver="showhide_layer('Communitymenu', 'hide');showhide_layer('Newsmenu', 'hide');showhide_layer('Infomenu', 'hide');showhide_layer('Servicemenu', 'hide');"><img src = graphics/layout/registerleiste/registerbutton.gif border = 0></a>
+    </div>
+    <!-- Hier die Popups !-->
+    <!-- News !-->
+    <div id="Newsmenu" style="position:absolute; left:0px; top:24px; width:110px; height:181px; z-index:6; visibility: hidden; margin:0px;" onMouseOut="showhide_layer('Newsmenu', 'hide')" onMouseOver="showhide_layer('Newsmenu', 'show')">
+    <a href = ?display=news&N_Cat=all><img src = graphics/layout/newsleiste/newsall.gif border = 0 onMouseOut="showhide_layer('Newsmenu', 'show')" style = "margin:0px"></a><br>
+    <a href = ?display=news&N_Cat=1><img src = graphics/layout/newsleiste/newsbattletech.gif border = 0 onMouseOut="showhide_layer('Newsmenu', 'show')" style = "margin:0px"></a><br>
+    <a href = ?display=news&N_Cat=2><img src = graphics/layout/newsleiste/newssystem.gif border = 0 onMouseOut="showhide_layer('Newsmenu', 'show')" style = "margin:0px"></a><br>
+    <a href = ?display=news&N_Cat=3><img src = graphics/layout/newsleiste/newsrpg.gif border = 0 onMouseOut="showhide_layer('Newsmenu', 'show')" style = "margin:0px"></a><br>
+    <a href = ?display=news&N_Cat=4><img src = graphics/layout/newsleiste/newsironwind.gif border = 0 onMouseOut="showhide_layer('Newsmenu', 'show')" style = "margin:0px"></a><br>
+    <img src = graphics/layout/newsleiste/newsfoot.gif border = 0 onMouseOut="showhide_layer('Newsmenu', 'show')" style = "margin:0px">
+    </div>
+    <!-- Info !-->
+    <div id="Infomenu" style="position:absolute; left:85px; top:24px; width:95px; height:181px; z-index:7; visibility: hidden; margin:0px;" onMouseOut="showhide_layer('Infomenu', 'hide')" onMouseOver="showhide_layer('Infomenu', 'show')">
+    <a href = ?display=impressum><img src = graphics/layout/infoleiste/01infoimprint.gif border = 0 onMouseOut="showhide_layer('Infomenu', 'show')" style = "margin:0px"></a><br>
+    <a href = ?display=cms&subdisplay=display&CMS_Id=2><img src = graphics/layout/infoleiste/02infoaboutus.gif border = 0 onMouseOut="showhide_layer('Infomenu', 'show')" style = "margin:0px"></a><br>
+    <a href = ?display=public&subdisplay=faq><img src = graphics/layout/infoleiste/03infofaq.gif border = 0 onMouseOut="showhide_layer('Infomenu', 'show')" style = "margin:0px"></a><br>
+    <a href = ?display=cms&subdisplay=display&CMS_Id=3><img src = graphics/layout/infoleiste/04infoorganization.gif border = 0 onMouseOut="showhide_layer('Infomenu', 'show')" style = "margin:0px"></a><br>
+    <a href = ?display=contact&subdisplay=public><img src = graphics/layout/infoleiste/05infocontact.gif border = 0 onMouseOut="showhide_layer('Infomenu', 'show')" style = "margin:0px"></a><br>
+    <img src = graphics/layout/infoleiste/06infofoot.gif border = 0 onMouseOut="showhide_layer('Infomenu', 'show')" style = "margin:0px">
+    </div>
+    <!-- Service !-->
+    <div id="Servicemenu" style="position:absolute; left:157px; top:24px; width:95px; height:181px; z-index:8; visibility: hidden; margin:0px;" onMouseOut="showhide_layer('Servicemenu', 'hide')" onMouseOver="showhide_layer('Servicemenu', 'show')">
+    <a href = #><img src = graphics/layout/serviceleiste/01servicerules.gif border = 0 onMouseOver="showhide_layer('Sub-Rules', 'show');" onMouseOut="showhide_layer('Servicemenu', 'show'); showhide_layer('Sub-Rules', 'hide');" style = "margin:0px"></a><br>
+    	<!-- Rules Submenu !-->
+        <div id="Sub-Rules" style="position:absolute; left:80px; top:5px; width:100px; z-index:8; visibility: hidden; margin:0px;" onMouseOut="showhide_layer('Servicemenu', 'hide');showhide_layer('Sub-Rules', 'hide');" onMouseOver="showhide_layer('Servicemenu', 'show');showhide_layer('Sub-Rules', 'show');">
+        <table width = 120 cellspacing = 0 cellpadding = 0 class = borderblack>
+        	<tr>
+                <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+        		<font style = "font-size:11px">
+        		&nbsp;
+        		</font>
+        		</td>
+        	</tr>
+        	                <tr>
+                    <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                    <font style = "font-size:11px">
+                    <a href = index.php?display=public&subdisplay=rules&T_Id=1>3025</a>                    </font>
+                    </td>
+                </tr>
+        		                <tr>
+                    <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                    <font style = "font-size:11px">
+                    <a href = index.php?display=public&subdisplay=rules&T_Id=6>3067</a>                    </font>
+                    </td>
+                </tr>
+        		        	<tr>
+                <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+        		<font style = "font-size:11px">
+        		&nbsp;
+        		</font>
+        		</td>
+        	</tr>
+        </table>
+        </div>
+    <a href = ?display=cms&subdisplay=display&CMS_Id=5><img src = graphics/layout/serviceleiste/02servicemagazine.gif border = 0 onMouseOut="showhide_layer('Servicemenu', 'show')" style = "margin:0px"></a><br>
+    <a href = #><img src = graphics/layout/serviceleiste/03servicestarmaps.gif border = 0 onMouseOver="showhide_layer('Sub-Chart', 'show');" onMouseOut="showhide_layer('Servicemenu', 'show'); showhide_layer('Sub-Chart', 'hide');" style = "margin:0px"></a><br>
+    	<!-- Rules Submenu !-->
+        <div id="Sub-Chart" style="position:absolute; left:80px; top:60px; width:100px; z-index:8; visibility: hidden; margin:0px;" onMouseOut="showhide_layer('Servicemenu', 'hide');showhide_layer('Sub-Chart', 'hide');" onMouseOver="showhide_layer('Servicemenu', 'show');showhide_layer('Sub-Chart', 'show');">
+        <table width = 120 cellspacing = 0 cellpadding = 0 class = borderblack>
+        	<tr>
+                <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+        		<font style = "font-size:11px">
+        		&nbsp;
+        		</font>
+        		</td>
+        	</tr>
+        	                <tr>
+                    <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                    <font style = "font-size:11px">
+                    <a href = index.php?display=public&subdisplay=chart&T_Id=1&preselect=0>3025</a>                    </font>
+                    </td>
+                </tr>
+        		                <tr>
+                    <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                    <font style = "font-size:11px">
+                    <a href = index.php?display=public&subdisplay=chart&T_Id=6&preselect=0>3067</a>                    </font>
+                    </td>
+                </tr>
+        		        	<tr>
+                <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+        		<font style = "font-size:11px">
+        		&nbsp;
+        		</font>
+        		</td>
+        	</tr>
+        </table>
+        </div>
+    <a href = ?display=cms&subdisplay=display&CMS_Id=1><img src = graphics/layout/serviceleiste/04servicedownload.gif border = 0 onMouseOut="showhide_layer('Servicemenu', 'show')" style = "margin:0px"></a><br>
+    <a href = ?display=cms&subdisplay=display&CMS_Id=6><img src = graphics/layout/serviceleiste/05servicepress.gif border = 0 onMouseOut="showhide_layer('Servicemenu', 'show')" style = "margin:0px"></a><br>
+    <img src = graphics/layout/serviceleiste/06servicefoot.gif border = 0 onMouseOut="showhide_layer('Servicemenu', 'show')" style = "margin:0px">
+    </div>
+    <!-- Community !-->
+    <div id="Communitymenu" style="position:absolute; left:231px; top:24px; width:118px; height:181px; z-index:9; visibility: hidden; margin:0px;" onMouseOut="showhide_layer('Communitymenu', 'hide')" onMouseOver="showhide_layer('Communitymenu', 'show')">
+    <a href = http://mwforum.hagelpilot.de target = _blank><img src = graphics/layout/communityleiste/01communityforum.gif border = 0 onMouseOut="showhide_layer('Communitymenu', 'show')" style = "margin:0px"></a><br>
+    <a href = ?display=public&subdisplay=event_year&year=2026><img src = graphics/layout/communityleiste/02communityconventions.gif border = 0 onMouseOut="showhide_layer('Communitymenu', 'show')" style = "margin:0px"></a><br>
+    <a href = ?display=public&subdisplay=userlist><img src = graphics/layout/communityleiste/03communityplayersearch.gif border = 0 onMouseOut="showhide_layer('Communitymenu', 'show')" style = "margin:0px"></a><br>
+    <a href = #><img src = graphics/layout/communityleiste/04communitychaptersearch.gif border = 0 onMouseOver="showhide_layer('Sub-Chapter', 'show');" onMouseOut="showhide_layer('Communitymenu', 'show');showhide_layer('Sub-Chapter', 'hide')" style = "margin:0px"></a><br>
+    	<!-- Chaptersearch Submenu !-->
+        <div id="Sub-Chapter" style="position:absolute; left:100px; top:85px; width:100px; z-index:8; visibility: hidden; margin:0px;" onMouseOut="showhide_layer('Communitymenu', 'hide');showhide_layer('Sub-Chapter', 'hide');" onMouseOver="showhide_layer('Communitymenu', 'show');showhide_layer('Sub-Chapter', 'show');">
+        <table width = 120 cellspacing = 0 cellpadding = 0 class = borderblack>
+        	<tr>
+                <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+        		<font style = "font-size:11px">
+        		&nbsp;
+        		</font>
+        		</td>
+        	</tr>
+        	                <tr>
+                    <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                    <font style = "font-size:11px">
+                    <a href = index.php?display=public&subdisplay=chapterlist&T_Id=1>3025</a>                    </font>
+                    </td>
+                </tr>
+        		                <tr>
+                    <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                    <font style = "font-size:11px">
+                    <a href = index.php?display=public&subdisplay=chapterlist&T_Id=6>3067</a>                    </font>
+                    </td>
+                </tr>
+        		        	<tr>
+                <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+        		<font style = "font-size:11px">
+        		&nbsp;
+        		</font>
+        		</td>
+        	</tr>
+        </table>
+        </div>
+    <a href = ?display=cms&subdisplay=display&CMS_Id=4><img src = graphics/layout/communityleiste/05communitylinks.gif border = 0 onMouseOut="showhide_layer('Communitymenu', 'show')" style = "margin:0px"></a><br>
+    <img src = graphics/layout/communityleiste/06communityfoot.gif border = 0 onMouseOut="showhide_layer('Communitymenu', 'show')" style = "margin:0px">
+    </div>
+    <!-- Layer-Ende !-->
+    </div>
+	                        </td>
+                    </tr>
+                </table>
+                </td>
+            </tr>
+            <tr>
+                <td width = 600 valign = top>
+                <table width = 600 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 600 align = center valign = top>
+                        <table width = 600 cellspacing = 0 cellpadding = 0>
+                        	<tr>
+                        		<td height = 43 background = graphics/layout/inhalthead.gif>
+                        		</td>
+                        	</tr>
+                        	<tr>
+                        		<td width = 600 background = graphics/layout/inhaltendlos.gif align = center>
+                                <font style = "font-size:11px">
+                                <b>
+                                    <table width = 90% cellspacing = 0 cellpadding = 0 align = center bgcolor = #4D4D3B class = border>
+        <tr>
+            <td width = 100% height = 25 align = center valign = center bgcolor = #6C6C55>
+            <font style = "font-size:11px">
+            <b>M</b>echworld <b>Cha</b>pterfight <b>D</b>atabase <b>3025</b>            </font>
+            </td>
+        </tr>
+    </table>
+	<br>
+    <form action=index.php method = get style = "margin:0px">
+    <table width = 90% cellspacing = 0 cellpadding = 0 align = center>
+        <tr>
+            <td width = 100% height = 30 align = center valign = center bgcolor = #4D4D3B class = border>
+            <font style = "font-size:11px">
+            Kriterium: <select name = s_crit>
+            <option value = All selected>Alle zeigen</option>
+            <option value = id>Fight-ID</option>
+            <option value = C_Name>Chapter</option>
+            <option value = H_Name>Haus</option>
+            <option value = Raid_since>Raids seit</option>
+            <option value = Invasion_since>Invasionen seit</option>
+            <option value = Planet>Planet</option>
+            </select>
+            &nbsp;
+            Suchphrase: <input type = text name = s_string>
+            &nbsp;
+            <input type = submit value = Filtern!>
+            </font>
+            </td>
+        </tr>
+    </table>
+    <input type = hidden name = T_Id value = 1>    <input type = hidden name = display value = public>
+    <input type = hidden name = subdisplay value = cflist>
+    </form>
+    </b>Aktuelles Kriterium: <b>Alle zeigen</b> Phrase: <b>N/A</b>	<br><br>
+            <table width = 90% cellspacing = 0 cellpadding = 0 class = border>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #CC6600 class = separatebottom>
+                <font style = "font-size:11px" color = #FFFFFF>
+                2016-11-15 20:17:38<br><b>#5168</b> / <b>3025</b>                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Hill Hunter</b> (DC3025)<br>für <b>DC3025</b>                </font>
+                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Cash & Carry</b> (MERC3025)<br>für <b>LC3025</b>                </font>
+                </td>
+                <td width = 15% height = 25 align = center valign = center bgcolor = #6C6C55 rowspan = 2>
+                <font style = "font-size:11px">
+                <form action = index.php method = post style = "margin:0px">
+                <input type = submit value = "Anzeigen">
+                <input type = hidden name = display value = public>
+                <input type = hidden name = subdisplay value = cfdetail>
+                <input type = hidden name = CF_Id value = 5168>                </form>
+                </font>
+                </td>
+            </tr>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Raid                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Abejorral                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                <b>Gewinner Seite A</b>                </font>
+                </td>
+            </tr>
+        </table>
+        <table width = 90% cellspacing = 0 cellpadding = 0>
+            <tr>
+                <td width = 100% height = 5 align = center valign = center>
+                </td>
+            </tr>
+        </table>
+                    <table width = 90% cellspacing = 0 cellpadding = 0 class = border>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #CC6600 class = separatebottom>
+                <font style = "font-size:11px" color = #FFFFFF>
+                2016-10-18 22:10:08<br><b>#5166</b> / <b>3025</b>                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Cash & Carry</b> (MERC3025)<br>für <b>LC3025</b>                </font>
+                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Phool of Radiance</b> (MERC3025)<br>für <b>FS3025</b>                </font>
+                </td>
+                <td width = 15% height = 25 align = center valign = center bgcolor = #6C6C55 rowspan = 2>
+                <font style = "font-size:11px">
+                <form action = index.php method = post style = "margin:0px">
+                <input type = submit value = "Anzeigen">
+                <input type = hidden name = display value = public>
+                <input type = hidden name = subdisplay value = cfdetail>
+                <input type = hidden name = CF_Id value = 5166>                </form>
+                </font>
+                </td>
+            </tr>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Raid                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                A Place                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                <b>Gewinner Seite A</b>                </font>
+                </td>
+            </tr>
+        </table>
+        <table width = 90% cellspacing = 0 cellpadding = 0>
+            <tr>
+                <td width = 100% height = 5 align = center valign = center>
+                </td>
+            </tr>
+        </table>
+                    <table width = 90% cellspacing = 0 cellpadding = 0 class = border>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #CC6600 class = separatebottom>
+                <font style = "font-size:11px" color = #FFFFFF>
+                2016-10-09 16:51:40<br><b>#5165</b> / <b>3025</b>                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Tikki´s Samurai</b> (DC3025)<br>für <b>DC3025</b>                </font>
+                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Ambermarles Highlander</b> (CC3025)<br>für <b>CC3025</b>                </font>
+                </td>
+                <td width = 15% height = 25 align = center valign = center bgcolor = #6C6C55 rowspan = 2>
+                <font style = "font-size:11px">
+                <form action = index.php method = post style = "margin:0px">
+                <input type = submit value = "Anzeigen">
+                <input type = hidden name = display value = public>
+                <input type = hidden name = subdisplay value = cfdetail>
+                <input type = hidden name = CF_Id value = 5165>                </form>
+                </font>
+                </td>
+            </tr>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Raid                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Alshain                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                <b>Gewinner Seite A</b>                </font>
+                </td>
+            </tr>
+        </table>
+        <table width = 90% cellspacing = 0 cellpadding = 0>
+            <tr>
+                <td width = 100% height = 5 align = center valign = center>
+                </td>
+            </tr>
+        </table>
+                    <table width = 90% cellspacing = 0 cellpadding = 0 class = border>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #CC6600 class = separatebottom>
+                <font style = "font-size:11px" color = #FFFFFF>
+                2016-08-14 19:42:58<br><b>#5161</b> / <b>3025</b>                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Canopian Highland Eagles</b> (PMC3025)<br>für <b>PMC3025</b>                </font>
+                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Tikki´s Samurai</b> (DC3025)<br>für <b>DC3025</b>                </font>
+                </td>
+                <td width = 15% height = 25 align = center valign = center bgcolor = #6C6C55 rowspan = 2>
+                <font style = "font-size:11px">
+                <form action = index.php method = post style = "margin:0px">
+                <input type = submit value = "Anzeigen">
+                <input type = hidden name = display value = public>
+                <input type = hidden name = subdisplay value = cfdetail>
+                <input type = hidden name = CF_Id value = 5161>                </form>
+                </font>
+                </td>
+            </tr>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Raid                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Terra                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                <b>Unentschieden</b>                </font>
+                </td>
+            </tr>
+        </table>
+        <table width = 90% cellspacing = 0 cellpadding = 0>
+            <tr>
+                <td width = 100% height = 5 align = center valign = center>
+                </td>
+            </tr>
+        </table>
+                    <table width = 90% cellspacing = 0 cellpadding = 0 class = border>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #CC6600 class = separatebottom>
+                <font style = "font-size:11px" color = #FFFFFF>
+                2016-07-13 21:07:55<br><b>#5160</b> / <b>3025</b>                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>The Blue Stars</b> (MERC3025)<br>für <b>FRR3025</b>                </font>
+                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Scharlachrote Wache</b> (PCF3025)<br>für <b>PCF3025</b>                </font>
+                </td>
+                <td width = 15% height = 25 align = center valign = center bgcolor = #6C6C55 rowspan = 2>
+                <font style = "font-size:11px">
+                <form action = index.php method = post style = "margin:0px">
+                <input type = submit value = "Anzeigen">
+                <input type = hidden name = display value = public>
+                <input type = hidden name = subdisplay value = cfdetail>
+                <input type = hidden name = CF_Id value = 5160>                </form>
+                </font>
+                </td>
+            </tr>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Raid                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Abadan                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                <b>Unentschieden</b>                </font>
+                </td>
+            </tr>
+        </table>
+        <table width = 90% cellspacing = 0 cellpadding = 0>
+            <tr>
+                <td width = 100% height = 5 align = center valign = center>
+                </td>
+            </tr>
+        </table>
+                    <table width = 90% cellspacing = 0 cellpadding = 0 class = border>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #CC6600 class = separatebottom>
+                <font style = "font-size:11px" color = #FFFFFF>
+                2016-07-09 22:45:03<br><b>#5159</b> / <b>3025</b>                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Ambermarles Highlander</b> (CC3025)<br>für <b>CC3025</b>                </font>
+                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Tikki´s Samurai</b> (DC3025)<br>für <b>DC3025</b>                </font>
+                </td>
+                <td width = 15% height = 25 align = center valign = center bgcolor = #6C6C55 rowspan = 2>
+                <font style = "font-size:11px">
+                <form action = index.php method = post style = "margin:0px">
+                <input type = submit value = "Anzeigen">
+                <input type = hidden name = display value = public>
+                <input type = hidden name = subdisplay value = cfdetail>
+                <input type = hidden name = CF_Id value = 5159>                </form>
+                </font>
+                </td>
+            </tr>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Raid                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Terra                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                <b>Gewinner Seite B</b>                </font>
+                </td>
+            </tr>
+        </table>
+        <table width = 90% cellspacing = 0 cellpadding = 0>
+            <tr>
+                <td width = 100% height = 5 align = center valign = center>
+                </td>
+            </tr>
+        </table>
+                    <table width = 90% cellspacing = 0 cellpadding = 0 class = border>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #CC6600 class = separatebottom>
+                <font style = "font-size:11px" color = #FFFFFF>
+                2016-07-03 21:28:06<br><b>#5157</b> / <b>3025</b>                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>The Blue Stars</b> (MERC3025)<br>für <b>FRR3025</b>                </font>
+                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Magic Masters</b> (DC3025)<br>für <b>DC3025</b>                </font>
+                </td>
+                <td width = 15% height = 25 align = center valign = center bgcolor = #6C6C55 rowspan = 2>
+                <font style = "font-size:11px">
+                <form action = index.php method = post style = "margin:0px">
+                <input type = submit value = "Anzeigen">
+                <input type = hidden name = display value = public>
+                <input type = hidden name = subdisplay value = cfdetail>
+                <input type = hidden name = CF_Id value = 5157>                </form>
+                </font>
+                </td>
+            </tr>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Raid                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Abejorral                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                <b>Unentschieden</b>                </font>
+                </td>
+            </tr>
+        </table>
+        <table width = 90% cellspacing = 0 cellpadding = 0>
+            <tr>
+                <td width = 100% height = 5 align = center valign = center>
+                </td>
+            </tr>
+        </table>
+                    <table width = 90% cellspacing = 0 cellpadding = 0 class = border>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #CC6600 class = separatebottom>
+                <font style = "font-size:11px" color = #FFFFFF>
+                2016-05-19 17:26:15<br><b>#5153</b> / <b>3025</b>                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Black Sheeps</b> (MERC3025)<br>für <b>FWL3025</b>                </font>
+                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Thors Zwillinge</b> (LC3025)<br>für <b>LC3025</b>                </font>
+                </td>
+                <td width = 15% height = 25 align = center valign = center bgcolor = #6C6C55 rowspan = 2>
+                <font style = "font-size:11px">
+                <form action = index.php method = post style = "margin:0px">
+                <input type = submit value = "Anzeigen">
+                <input type = hidden name = display value = public>
+                <input type = hidden name = subdisplay value = cfdetail>
+                <input type = hidden name = CF_Id value = 5153>                </form>
+                </font>
+                </td>
+            </tr>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Raid                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Abadan                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                <b>Gewinner Seite B</b>                </font>
+                </td>
+            </tr>
+        </table>
+        <table width = 90% cellspacing = 0 cellpadding = 0>
+            <tr>
+                <td width = 100% height = 5 align = center valign = center>
+                </td>
+            </tr>
+        </table>
+                    <table width = 90% cellspacing = 0 cellpadding = 0 class = border>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #CC6600 class = separatebottom>
+                <font style = "font-size:11px" color = #FFFFFF>
+                2016-03-28 20:06:14<br><b>#5150</b> / <b>3025</b>                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Tikki´s Samurai</b> (DC3025)<br>für <b>DC3025</b>                </font>
+                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>maxx chaos</b> (FWL3025)<br>für <b>FWL3025</b>                </font>
+                </td>
+                <td width = 15% height = 25 align = center valign = center bgcolor = #6C6C55 rowspan = 2>
+                <font style = "font-size:11px">
+                <form action = index.php method = post style = "margin:0px">
+                <input type = submit value = "Anzeigen">
+                <input type = hidden name = display value = public>
+                <input type = hidden name = subdisplay value = cfdetail>
+                <input type = hidden name = CF_Id value = 5150>                </form>
+                </font>
+                </td>
+            </tr>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Raid                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Terra                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                <b>Gewinner Seite B</b>                </font>
+                </td>
+            </tr>
+        </table>
+        <table width = 90% cellspacing = 0 cellpadding = 0>
+            <tr>
+                <td width = 100% height = 5 align = center valign = center>
+                </td>
+            </tr>
+        </table>
+                    <table width = 90% cellspacing = 0 cellpadding = 0 class = border>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #CC6600 class = separatebottom>
+                <font style = "font-size:11px" color = #FFFFFF>
+                2016-03-18 12:36:50<br><b>#5147</b> / <b>3025</b>                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Black Sheeps</b> (MERC3025)<br>für <b>FWL3025</b>                </font>
+                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Bremer Gardejäger</b> (MERC3025)<br>für <b>CS3025</b>                </font>
+                </td>
+                <td width = 15% height = 25 align = center valign = center bgcolor = #6C6C55 rowspan = 2>
+                <font style = "font-size:11px">
+                <form action = index.php method = post style = "margin:0px">
+                <input type = submit value = "Anzeigen">
+                <input type = hidden name = display value = public>
+                <input type = hidden name = subdisplay value = cfdetail>
+                <input type = hidden name = CF_Id value = 5147>                </form>
+                </font>
+                </td>
+            </tr>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Raid                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Abadan                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                <b>Gewinner Seite B</b>                </font>
+                </td>
+            </tr>
+        </table>
+        <table width = 90% cellspacing = 0 cellpadding = 0>
+            <tr>
+                <td width = 100% height = 5 align = center valign = center>
+                </td>
+            </tr>
+        </table>
+                    <table width = 90% cellspacing = 0 cellpadding = 0 class = border>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #CC6600 class = separatebottom>
+                <font style = "font-size:11px" color = #FFFFFF>
+                2016-03-05 16:50:24<br><b>#5145</b> / <b>3025</b>                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Ambermarles Highlander</b> (CC3025)<br>für <b>CC3025</b>                </font>
+                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Phoenix Guard</b> (MERC3025)<br>für <b>CS3025</b>                </font>
+                </td>
+                <td width = 15% height = 25 align = center valign = center bgcolor = #6C6C55 rowspan = 2>
+                <font style = "font-size:11px">
+                <form action = index.php method = post style = "margin:0px">
+                <input type = submit value = "Anzeigen">
+                <input type = hidden name = display value = public>
+                <input type = hidden name = subdisplay value = cfdetail>
+                <input type = hidden name = CF_Id value = 5145>                </form>
+                </font>
+                </td>
+            </tr>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Raid                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Terra                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                <b>Gewinner Seite B</b>                </font>
+                </td>
+            </tr>
+        </table>
+        <table width = 90% cellspacing = 0 cellpadding = 0>
+            <tr>
+                <td width = 100% height = 5 align = center valign = center>
+                </td>
+            </tr>
+        </table>
+                    <table width = 90% cellspacing = 0 cellpadding = 0 class = border>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #CC6600 class = separatebottom>
+                <font style = "font-size:11px" color = #FFFFFF>
+                2016-02-28 18:01:25<br><b>#5144</b> / <b>3025</b>                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Ambermarles Highlander</b> (CC3025)<br>für <b>CC3025</b>                </font>
+                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>maxx chaos</b> (FWL3025)<br>für <b>FWL3025</b>                </font>
+                </td>
+                <td width = 15% height = 25 align = center valign = center bgcolor = #6C6C55 rowspan = 2>
+                <font style = "font-size:11px">
+                <form action = index.php method = post style = "margin:0px">
+                <input type = submit value = "Anzeigen">
+                <input type = hidden name = display value = public>
+                <input type = hidden name = subdisplay value = cfdetail>
+                <input type = hidden name = CF_Id value = 5144>                </form>
+                </font>
+                </td>
+            </tr>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Raid                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Terra                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                <b>Gewinner Seite B</b>                </font>
+                </td>
+            </tr>
+        </table>
+        <table width = 90% cellspacing = 0 cellpadding = 0>
+            <tr>
+                <td width = 100% height = 5 align = center valign = center>
+                </td>
+            </tr>
+        </table>
+                    <table width = 90% cellspacing = 0 cellpadding = 0 class = border>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #CC6600 class = separatebottom>
+                <font style = "font-size:11px" color = #FFFFFF>
+                2016-02-13 20:39:19<br><b>#5143</b> / <b>3025</b>                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Tikki´s Samurai</b> (DC3025)<br>für <b>DC3025</b>                </font>
+                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Bremer Gardejäger</b> (MERC3025)<br>für <b>CS3025</b>                </font>
+                </td>
+                <td width = 15% height = 25 align = center valign = center bgcolor = #6C6C55 rowspan = 2>
+                <font style = "font-size:11px">
+                <form action = index.php method = post style = "margin:0px">
+                <input type = submit value = "Anzeigen">
+                <input type = hidden name = display value = public>
+                <input type = hidden name = subdisplay value = cfdetail>
+                <input type = hidden name = CF_Id value = 5143>                </form>
+                </font>
+                </td>
+            </tr>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Raid                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Abiydi                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                <b>Gewinner Seite A</b>                </font>
+                </td>
+            </tr>
+        </table>
+        <table width = 90% cellspacing = 0 cellpadding = 0>
+            <tr>
+                <td width = 100% height = 5 align = center valign = center>
+                </td>
+            </tr>
+        </table>
+                    <table width = 90% cellspacing = 0 cellpadding = 0 class = border>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #CC6600 class = separatebottom>
+                <font style = "font-size:11px" color = #FFFFFF>
+                2016-02-01 19:09:57<br><b>#5141</b> / <b>3025</b>                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>maxx chaos</b> (FWL3025)<br>für <b>FWL3025</b>                </font>
+                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Canopian Highland Eagles</b> (PMC3025)<br>für <b>PMC3025</b>                </font>
+                </td>
+                <td width = 15% height = 25 align = center valign = center bgcolor = #6C6C55 rowspan = 2>
+                <font style = "font-size:11px">
+                <form action = index.php method = post style = "margin:0px">
+                <input type = submit value = "Anzeigen">
+                <input type = hidden name = display value = public>
+                <input type = hidden name = subdisplay value = cfdetail>
+                <input type = hidden name = CF_Id value = 5141>                </form>
+                </font>
+                </td>
+            </tr>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Raid                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Abadan                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                <b>Unentschieden</b>                </font>
+                </td>
+            </tr>
+        </table>
+        <table width = 90% cellspacing = 0 cellpadding = 0>
+            <tr>
+                <td width = 100% height = 5 align = center valign = center>
+                </td>
+            </tr>
+        </table>
+                    <table width = 90% cellspacing = 0 cellpadding = 0 class = border>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #CC6600 class = separatebottom>
+                <font style = "font-size:11px" color = #FFFFFF>
+                2015-12-29 01:44:25<br><b>#5128</b> / <b>3025</b>                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>maxx chaos</b> (FWL3025)<br>für <b>FWL3025</b>                </font>
+                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>1st Thors Hammers</b> (LC3025)<br>für <b>LC3025</b>                </font>
+                </td>
+                <td width = 15% height = 25 align = center valign = center bgcolor = #6C6C55 rowspan = 2>
+                <font style = "font-size:11px">
+                <form action = index.php method = post style = "margin:0px">
+                <input type = submit value = "Anzeigen">
+                <input type = hidden name = display value = public>
+                <input type = hidden name = subdisplay value = cfdetail>
+                <input type = hidden name = CF_Id value = 5128>                </form>
+                </font>
+                </td>
+            </tr>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Raid                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Abadan                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                <b>Gewinner Seite A</b>                </font>
+                </td>
+            </tr>
+        </table>
+        <table width = 90% cellspacing = 0 cellpadding = 0>
+            <tr>
+                <td width = 100% height = 5 align = center valign = center>
+                </td>
+            </tr>
+        </table>
+                    <table width = 90% cellspacing = 0 cellpadding = 0 class = border>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #CC6600 class = separatebottom>
+                <font style = "font-size:11px" color = #FFFFFF>
+                2015-12-12 20:05:37<br><b>#5126</b> / <b>3025</b>                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Canopian Highland Eagles</b> (PMC3025)<br>für <b>PMC3025</b>                </font>
+                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>maxx chaos</b> (FWL3025)<br>für <b>FWL3025</b>                </font>
+                </td>
+                <td width = 15% height = 25 align = center valign = center bgcolor = #6C6C55 rowspan = 2>
+                <font style = "font-size:11px">
+                <form action = index.php method = post style = "margin:0px">
+                <input type = submit value = "Anzeigen">
+                <input type = hidden name = display value = public>
+                <input type = hidden name = subdisplay value = cfdetail>
+                <input type = hidden name = CF_Id value = 5126>                </form>
+                </font>
+                </td>
+            </tr>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Raid                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Terra                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                <b>Gewinner Seite B</b>                </font>
+                </td>
+            </tr>
+        </table>
+        <table width = 90% cellspacing = 0 cellpadding = 0>
+            <tr>
+                <td width = 100% height = 5 align = center valign = center>
+                </td>
+            </tr>
+        </table>
+                    <table width = 90% cellspacing = 0 cellpadding = 0 class = border>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #CC6600 class = separatebottom>
+                <font style = "font-size:11px" color = #FFFFFF>
+                2015-12-05 23:01:48<br><b>#5124</b> / <b>3025</b>                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Delmenhorst Geckos</b> (LC3025)<br>für <b>LC3025</b>                </font>
+                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Thors Zwillinge</b> (LC3025)<br>für <b>LC3025</b>                </font>
+                </td>
+                <td width = 15% height = 25 align = center valign = center bgcolor = #6C6C55 rowspan = 2>
+                <font style = "font-size:11px">
+                <form action = index.php method = post style = "margin:0px">
+                <input type = submit value = "Anzeigen">
+                <input type = hidden name = display value = public>
+                <input type = hidden name = subdisplay value = cfdetail>
+                <input type = hidden name = CF_Id value = 5124>                </form>
+                </font>
+                </td>
+            </tr>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Raid                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Accrington                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                <b>Gewinner Seite B</b>                </font>
+                </td>
+            </tr>
+        </table>
+        <table width = 90% cellspacing = 0 cellpadding = 0>
+            <tr>
+                <td width = 100% height = 5 align = center valign = center>
+                </td>
+            </tr>
+        </table>
+                    <table width = 90% cellspacing = 0 cellpadding = 0 class = border>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #CC6600 class = separatebottom>
+                <font style = "font-size:11px" color = #FFFFFF>
+                2015-11-13 23:00:24<br><b>#5122</b> / <b>3025</b>                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b></b> (FWL3025)<br>für <b>FWL3025</b>                </font>
+                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Thors Zwillinge</b> (LC3025)<br>für <b>LC3025</b>                </font>
+                </td>
+                <td width = 15% height = 25 align = center valign = center bgcolor = #6C6C55 rowspan = 2>
+                <font style = "font-size:11px">
+                <form action = index.php method = post style = "margin:0px">
+                <input type = submit value = "Anzeigen">
+                <input type = hidden name = display value = public>
+                <input type = hidden name = subdisplay value = cfdetail>
+                <input type = hidden name = CF_Id value = 5122>                </form>
+                </font>
+                </td>
+            </tr>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Raid                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                A Place                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                <b>Gewinner Seite B</b>                </font>
+                </td>
+            </tr>
+        </table>
+        <table width = 90% cellspacing = 0 cellpadding = 0>
+            <tr>
+                <td width = 100% height = 5 align = center valign = center>
+                </td>
+            </tr>
+        </table>
+                    <table width = 90% cellspacing = 0 cellpadding = 0 class = border>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #CC6600 class = separatebottom>
+                <font style = "font-size:11px" color = #FFFFFF>
+                2015-10-31 21:21:19<br><b>#5121</b> / <b>3025</b>                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Ambermarles Highlander</b> (CC3025)<br>für <b>CC3025</b>                </font>
+                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Daito-no-kin</b> (DC3025)<br>für <b>DC3025</b>                </font>
+                </td>
+                <td width = 15% height = 25 align = center valign = center bgcolor = #6C6C55 rowspan = 2>
+                <font style = "font-size:11px">
+                <form action = index.php method = post style = "margin:0px">
+                <input type = submit value = "Anzeigen">
+                <input type = hidden name = display value = public>
+                <input type = hidden name = subdisplay value = cfdetail>
+                <input type = hidden name = CF_Id value = 5121>                </form>
+                </font>
+                </td>
+            </tr>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Raid                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Terra                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                <b>Unentschieden</b>                </font>
+                </td>
+            </tr>
+        </table>
+        <table width = 90% cellspacing = 0 cellpadding = 0>
+            <tr>
+                <td width = 100% height = 5 align = center valign = center>
+                </td>
+            </tr>
+        </table>
+                    <table width = 90% cellspacing = 0 cellpadding = 0 class = border>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #CC6600 class = separatebottom>
+                <font style = "font-size:11px" color = #FFFFFF>
+                2015-10-25 10:04:24<br><b>#5119</b> / <b>3025</b>                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b></b> (FWL3025)<br>für <b>FWL3025</b>                </font>
+                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separatebottom>
+                <font style = "font-size:11px">
+                <b>Thors Zwillinge</b> (LC3025)<br>für <b>LC3025</b>                </font>
+                </td>
+                <td width = 15% height = 25 align = center valign = center bgcolor = #6C6C55 rowspan = 2>
+                <font style = "font-size:11px">
+                <form action = index.php method = post style = "margin:0px">
+                <input type = submit value = "Anzeigen">
+                <input type = hidden name = display value = public>
+                <input type = hidden name = subdisplay value = cfdetail>
+                <input type = hidden name = CF_Id value = 5119>                </form>
+                </font>
+                </td>
+            </tr>
+            <tr>
+                <td width = 20% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Raid                </font>
+                </td>
+                <td width = 30% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                Abadan                </td>
+                <td width = 35% height = 25 align = center valign = center bgcolor = #4D4D3B class = separate>
+                <font style = "font-size:11px">
+                <b>Gewinner Seite B</b>                </font>
+                </td>
+            </tr>
+        </table>
+        <table width = 90% cellspacing = 0 cellpadding = 0>
+            <tr>
+                <td width = 100% height = 5 align = center valign = center>
+                </td>
+            </tr>
+        </table>
+                <table width = 90% cellspacing = 0 cellpadding = 0>
+        <tr>
+            <td height = 30 valign = center align = left>
+            <font style = "font-size:11px">
+            <b><i>
+                        </i></b>
+            </font>
+            </td>
+            <td height = 30 valign = center align = right>
+            <font style = "font-size:11px">
+            <b><i>
+             <a href = ?display=public&subdisplay=cflist&T_Id=1&start=20&s_crit=all&s_string=>Die nächsten 20 Fights =></a>            </i></b>
+            </font>
+            </td>
+        </tr>
+    </table>
+    <table width = 90% cellspacing = 0 cellpadding = 0>
+        <tr>
+            <td height = 20 valign = center align = center>
+            <font style = "font-size:11px">
+            <b><i>
+            Seiten: 1 / 149            </b></i>
+            </font>
+            </td>
+        </tr>
+        <tr>
+            <td height = 20 valign = center align = center>
+            <font style = "font-size:11px" color = #CC6600>
+            <b>[1]</b> <a href = ?display=public&subdisplay=cflist&T_Id=1&start=20&s_crit=all&s_string=>[2]</a> <a href = ?display=public&subdisplay=cflist&T_Id=1&start=40&s_crit=all&s_string=>[3]</a> <a href = ?display=public&subdisplay=cflist&T_Id=1&start=60&s_crit=all&s_string=>[4]</a> <a href = ?display=public&subdisplay=cflist&T_Id=1&start=80&s_crit=all&s_string=>[5]</a> <a href = ?display=public&subdisplay=cflist&T_Id=1&start=100&s_crit=all&s_string=>[6]</a> <font color = #4D4D3B><b> ... ... </b></font><a href = ?display=public&subdisplay=cflist&T_Id=1&start=2960&s_crit=all&s_string=>[149]</a>            </font>
+            </td>
+        </tr>
+        <tr>
+            <td height = 15 valign = center align = right>
+            <font size = 1>
+            <i>
+            2967 Einträge            </i>
+            </font>
+            </td>
+        </tr>
+	</table>
+	                                </b>
+                                </font>
+                        		</td>
+                        	</tr>
+                        	<tr>
+                        		<td height = 41 background = graphics/layout/inhaltfoot.gif>
+                        		</td>
+                        	</tr>
+                        </table>
+						<font style = "font-size:11px">
+						BattleTech®, Mechwarrior®, Mechs® sind registrierte Marken der <a href = http://www.wizkidsgames.com  target=_blank>WizKids Company</a>. Alle Rechte vorbehalten.<br>
+						<a href = ?display=impressum>[Impressum]</a>
+						</font>
+                        </td>
+                    </tr>
+                </table>
+                </td>
+                <td width = 180 valign = top>
+                <table width = 180 height = 392 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 180 align = right valign = top>
+                        <table width = 180 cellspacing = 0 cellpadding = 0 align = center>
+                        	<tr>
+                        		<td width = 180 height = 54 background = "graphics/layout/comstarnav.gif" align = center valign = center>&nbsp;
+                        		
+                        		</td>
+                        	</tr>
+                        	<tr>
+                        		<td width = 180 background = "graphics/layout/comstarendlos.gif" align = center valign = center>
+                                <table width = 160 cellspacing = 0 cellpadding = 0 align = center>
+                          <tr> 
+                            <td align = center valign = center><a href = "http://battletech.hagelpilot.de/index.php?display=cms&subdisplay=display&CMS_Id=5&PHPSESSID=5c76df2a70e7681290b8821c9ad2f88a" target = "_blank"><img src = graphics/layout/herold.gif border = 0></a></td>
+                          </tr>
+						  <tr> 
+                            <td align = center valign = center> <a href = "http://www.fanen.com" target = "_blank"><img src = graphics/banner/fanen.gif border = 0></a> 
+                            </td>
+						  <tr> 
+                            <td height = 5> </td>
+                          </tr>
+							<td align = center valign = center> <a href = "http://www.brueckenkopf-online.com" target = "_blank"><img src = graphics/banner/bk_small.jpg border = 0></a> 
+                            </td>
+						  <tr> 
+                            <td height = 5> </td>
+                          </tr>
+							<td align = center valign = center> <a href = "http://www.nimmyshorrorladen.de" target = "_blank"><img src = graphics/banner/nimmysbanner.gif border = 0></a> 
+                            </td>
+                          <tr> 
+                            <td height = 5> </td>
+                          </tr>
+                         Keine kommenden Cons
+                          </tr>
+                          <tr> 
+                            <td align = center valign = center><a href="http://www.mechforce.de" target="_blank"><img src="graphics/layout/koop/koop_mechforce.gif" width="141" height="45" border="0"></a></td>
+                          </tr>
+                          <tr> 
+                            <td align = center valign = center><a href="http://www.battletech-liga.de/" target="_blank"><img src="graphics/layout/koop/koop_battletech_liga.gif" width="141" height="42" border="0"></a></td>
+                          </tr>
+                          <tr> 
+                            <td align = center valign = center><a href="http://www.trueborn.net/" target="_blank"><img src="graphics/layout/koop/koop_team_trueborn.gif" width="141" height="22" border="0"></a></td>
+                          </tr>
+                          <tr> 
+                            <td height = 5> </td>
+                          </tr>
+                          <tr> 
+                            <td align = center valign = center> <font style = "font-size:11px"> 
+                              	<table width = 140 cellspacing = 0 cellpadding = 0>
+		<tr>
+			<td align = center valign = center height = 15 colspan = 7 bgcolor = #6C6C55 class = top>
+			<font style = "font-size:10px">
+            <a href = ?display=public&subdisplay=event_month&year=2026&month=12>December</a> <a href = ?display=public&subdisplay=event_year&year=2026>2026</a>
+			</font>
+			</td>
+		</tr>
+		<tr>
+			<td width = 20 align = center valign = center height = 15 bgcolor = #4D4D3B class = bottom>
+			<font style = "font-size:10px" color = #FFFFFF>
+			Mo
+			</font>
+			</td>
+			<td width = 20 align = center valign = center height = 15 bgcolor = #4D4D3B class = bottom>
+			<font style = "font-size:10px" color = #FFFFFF>
+			Di
+			</font>
+			</td>
+			<td width = 20 align = center valign = center height = 15 bgcolor = #4D4D3B class = bottom>
+			<font style = "font-size:10px" color = #FFFFFF>
+			Mi
+			</font>
+			</td>
+			<td width = 20 align = center valign = center height = 15 bgcolor = #4D4D3B class = bottom>
+			<font style = "font-size:10px" color = #FFFFFF>
+			Do
+			</font>
+			</td>
+			<td width = 20 align = center valign = center height = 15 bgcolor = #4D4D3B class = bottom>
+			<font style = "font-size:10px" color = #FFFFFF>
+			Fr
+			</font>
+			</td>
+			<td width = 20 align = center valign = center height = 15 bgcolor = #4D4D3B class = bottom>
+			<font style = "font-size:10px" color = #FFFFFF>
+			Sa
+			</font>
+			</td>
+			<td width = 20 align = center valign = center height = 15 bgcolor = #4D4D3B class = bottom>
+			<font style = "font-size:10px" color = #FFFFFF>
+			So
+			</font>
+			</td>
+		</tr>
+		<tr>
+		                <td width = 20 align = center valign = center height = 15>
+	            <font style = "font-size:10px">
+	            &nbsp;
+	            </font>
+	            </td>
+				                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day1" style="position:relative; z-index:30;">                1                <div id="Day-Popup1" style="position:absolute; left:10px; top:10px; width:100px; z-index:1; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day2" style="position:relative; z-index:29;">                2                <div id="Day-Popup2" style="position:absolute; left:10px; top:10px; width:100px; z-index:2; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day3" style="position:relative; z-index:28;">                3                <div id="Day-Popup3" style="position:absolute; left:10px; top:10px; width:100px; z-index:3; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day4" style="position:relative; z-index:27;">                4                <div id="Day-Popup4" style="position:absolute; left:10px; top:10px; width:100px; z-index:4; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day5" style="position:relative; z-index:26;">                5                <div id="Day-Popup5" style="position:absolute; left:10px; top:10px; width:100px; z-index:5; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day6" style="position:relative; z-index:25;">                6                <div id="Day-Popup6" style="position:absolute; left:10px; top:10px; width:100px; z-index:6; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                				</tr>
+				<tr>
+				                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day7" style="position:relative; z-index:24;">                7                <div id="Day-Popup7" style="position:absolute; left:10px; top:10px; width:100px; z-index:7; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day8" style="position:relative; z-index:23;">                8                <div id="Day-Popup8" style="position:absolute; left:10px; top:10px; width:100px; z-index:8; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day9" style="position:relative; z-index:22;">                9                <div id="Day-Popup9" style="position:absolute; left:10px; top:10px; width:100px; z-index:9; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day10" style="position:relative; z-index:21;">                10                <div id="Day-Popup10" style="position:absolute; left:10px; top:10px; width:100px; z-index:10; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day11" style="position:relative; z-index:20;">                11                <div id="Day-Popup11" style="position:absolute; left:10px; top:10px; width:100px; z-index:11; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day12" style="position:relative; z-index:19;">                12                <div id="Day-Popup12" style="position:absolute; left:10px; top:10px; width:100px; z-index:12; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day13" style="position:relative; z-index:18;">                13                <div id="Day-Popup13" style="position:absolute; left:10px; top:10px; width:100px; z-index:13; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                				</tr>
+				<tr>
+				                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day14" style="position:relative; z-index:17;">                14                <div id="Day-Popup14" style="position:absolute; left:10px; top:10px; width:100px; z-index:14; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day15" style="position:relative; z-index:16;">                15                <div id="Day-Popup15" style="position:absolute; left:10px; top:10px; width:100px; z-index:15; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day16" style="position:relative; z-index:15;">                16                <div id="Day-Popup16" style="position:absolute; left:10px; top:10px; width:100px; z-index:16; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day17" style="position:relative; z-index:14;">                17                <div id="Day-Popup17" style="position:absolute; left:10px; top:10px; width:100px; z-index:17; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day18" style="position:relative; z-index:13;">                18                <div id="Day-Popup18" style="position:absolute; left:10px; top:10px; width:100px; z-index:18; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 bgcolor = #CC6600>                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day19" style="position:relative; z-index:12;">                19                <div id="Day-Popup19" style="position:absolute; left:10px; top:10px; width:100px; z-index:19; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day20" style="position:relative; z-index:11;">                20                <div id="Day-Popup20" style="position:absolute; left:10px; top:10px; width:100px; z-index:20; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                				</tr>
+				<tr>
+				                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day21" style="position:relative; z-index:10;">                21                <div id="Day-Popup21" style="position:absolute; left:10px; top:10px; width:100px; z-index:21; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day22" style="position:relative; z-index:9;">                22                <div id="Day-Popup22" style="position:absolute; left:10px; top:10px; width:100px; z-index:22; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day23" style="position:relative; z-index:8;">                23                <div id="Day-Popup23" style="position:absolute; left:10px; top:10px; width:100px; z-index:23; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day24" style="position:relative; z-index:7;">                24                <div id="Day-Popup24" style="position:absolute; left:10px; top:10px; width:100px; z-index:24; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day25" style="position:relative; z-index:6;">                25                <div id="Day-Popup25" style="position:absolute; left:10px; top:10px; width:100px; z-index:25; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day26" style="position:relative; z-index:5;">                26                <div id="Day-Popup26" style="position:absolute; left:10px; top:10px; width:100px; z-index:26; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day27" style="position:relative; z-index:4;">                27                <div id="Day-Popup27" style="position:absolute; left:10px; top:10px; width:100px; z-index:27; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                				</tr>
+				<tr>
+				                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day28" style="position:relative; z-index:3;">                28                <div id="Day-Popup28" style="position:absolute; left:10px; top:10px; width:100px; z-index:28; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day29" style="position:relative; z-index:2;">                29                <div id="Day-Popup29" style="position:absolute; left:10px; top:10px; width:100px; z-index:29; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day30" style="position:relative; z-index:1;">                30                <div id="Day-Popup30" style="position:absolute; left:10px; top:10px; width:100px; z-index:30; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15 >                <font style = "font-size:10px" color = #FFFFFF>
+                <div id="Day31" style="position:relative; z-index:0;">                31                <div id="Day-Popup31" style="position:absolute; left:10px; top:10px; width:100px; z-index:31; visibility: hidden; margin:0px;">                <table width = 120 cellspacing = 0 cellpadding = 0>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxtop.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 align = center background = graphics/layout/navbox/navboxmiddle.gif>
+                        <font style = "font-size:9px">
+                                                </font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width = 120 height = 20 align = center background = graphics/layout/navbox/navboxfoot.gif>
+                        <font style = "font-size:11px">
+                        &nbsp;
+                        </font>
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                </div>
+                </font>
+                </td>
+                                <td width = 20 align = center valign = center height = 15>
+	            <font style = "font-size:10px">
+	            &nbsp;
+	            </font>
+	            </td>
+				                <td width = 20 align = center valign = center height = 15>
+	            <font style = "font-size:10px">
+	            &nbsp;
+	            </font>
+	            </td>
+				                <td width = 20 align = center valign = center height = 15>
+	            <font style = "font-size:10px">
+	            &nbsp;
+	            </font>
+	            </td>
+								</tr>
+				<tr>
+				                <td width = 20 align = center valign = center height = 15>
+	            <font style = "font-size:10px">
+	            &nbsp;
+	            </font>
+	            </td>
+				                <td width = 20 align = center valign = center height = 15>
+	            <font style = "font-size:10px">
+	            &nbsp;
+	            </font>
+	            </td>
+				                <td width = 20 align = center valign = center height = 15>
+	            <font style = "font-size:10px">
+	            &nbsp;
+	            </font>
+	            </td>
+				                <td width = 20 align = center valign = center height = 15>
+	            <font style = "font-size:10px">
+	            &nbsp;
+	            </font>
+	            </td>
+				                <td width = 20 align = center valign = center height = 15>
+	            <font style = "font-size:10px">
+	            &nbsp;
+	            </font>
+	            </td>
+				                <td width = 20 align = center valign = center height = 15>
+	            <font style = "font-size:10px">
+	            &nbsp;
+	            </font>
+	            </td>
+				                <td width = 20 align = center valign = center height = 15>
+	            <font style = "font-size:10px">
+	            &nbsp;
+	            </font>
+	            </td>
+								</tr>
+				<tr>
+						</tr>
+	</table>
+	                              </font> </td>
+                          </tr>
+                          <tr> 
+                            <td align = center valign = center><a href = "http://www.battletech-newsletter.de" target = "_blank"><img src = graphics/layout/frontpage/battletechnewsletter.gif border = 0></a></td>
+                          </tr>
+                          <tr> 
+                            <td align = center valign = center> <a href = "http://www.classicbattletech.com" target = "_blank"><img src = graphics/layout/classicbattletech.gif border = 0></a> 
+                            </td>
+                          </tr>
+                        </table>
+                        		</td>
+                        	</tr>
+                        	<tr>
+                        		<td width = 180 height = 77 background = "graphics/layout/comstarend.gif" align = center valign = center>&nbsp;
+                        		
+                        		</td>
+                        	</tr>
+                        </table>
+                        </td>
+                    </tr>
+                </table>
+                </td>
+            </tr>
+        </table>
+    	</td>
+	</tr>
+</table>
+</font>
+</body>
+</html>

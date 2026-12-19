@@ -1,0 +1,10 @@
+# English translation (machine translation)
+Source file: pages/battletech_eu/battletech_eu_305th_assault_cluster_advies_gevraagd_20261219.html
+Title: 305th Assault Cluster, advies gevraagd - Battletech Algemeen - Battletech Nederland
+Source URL: https://battletech.eu/t/305th-assault-cluster-advies-gevraagd/18
+Source language: Dutch (nl)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (613 characters)
+Translation date: 2026-12-19
+---
+The following is the list of the main types of data that are used in the database:

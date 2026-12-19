@@ -1,0 +1,20 @@
+# English translation (machine translation)
+Source file: pages/mechworld/mechworld_cms2_home_20261219.html
+Title: Mechworld - German BattleTech League
+Source URL: http://battletech.hagelpilot.de/?display=cms&subdisplay=display&CMS_Id=2
+Source language: German (de)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (6044 characters)
+Translation date: 2026-12-19
+---
+Mechworld 3025 Downloads MechWorld 3025 Ranking 3025 Chapterfights 3025 Variants 3025 Houses 3025 Chapters 3025 Rules 3025 RPGs 3025 Mech World 3067 Ranking 367 Chapterfighting 3067 Variants 367 Houses 367 Chapters 367 Rules 3067 RPG 3067 There is a Battle Room There is an important rule of thumb, what are we doing here?
+
+Battletech is a conflict simulation, but with a complete role-playing background. It is a "Brittany" game with a background, but a bit more complicated than Monopoly or Halma. Classic BattleTech focuses on the tactical area, i.e. individual battleships, tanks, hunters, ships and infantry units fight against each other, not entire armies.
+
+Battletech is set in the 31st century, so it has a science fiction background. Humanity has made its way into space, developed supersonic spaceflight and settled colonies. A large empire (the Star Alliance) united these colonies, but was broken up in the long run by intrigue and civil war. For over 300 years, various ruling houses have been fighting for dominance in human-occupied space, and over time, much of the technical knowledge has been developed into spacecraft, so that some machines, although operated, could not be built. These machines, technical knowledge and resources are called the ruling pilots in the context of the Next World War. What is a machine?
+
+Yes, it shares the background story with the Mechwarrior games. But that's where the similarities end, because Battletech is usually played at a table with tin miniatures, cards and bows that capture the status of the respective Mechs (called databooks or record sheets) by several people. Where can I try Battleteche? That depends a bit on where you live.
+
+No, we're going to use the prehistory until about 3027, then we'll split our background from the official background. It would be boring if I could read in novels about how my next fight should go, right? The 3067s track will be separated from the formal background sometime after 3060. 3025? 3067? What does that mean? There's a significant separation in the background, the arrival of the Battle Clans, the most technologically advanced conquerors from outside the known space.
+
+No coming cons, no coming December 2026 Mo, no going to my, no, no going to my.

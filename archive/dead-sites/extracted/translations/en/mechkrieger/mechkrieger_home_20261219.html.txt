@@ -1,0 +1,14 @@
+# English translation (machine translation)
+Source file: pages/mechkrieger/mechkrieger_home_20261219.html
+Title: Mechkrieger – BattleTech Hub – Hub für BattleTech und Mechwarrior
+Source URL: https://mechkrieger.de/
+Source language: German (de)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (2925 characters)
+Translation date: 2026-12-19
+---
+Welcome to Mechkrieger.de, the German-language hub for BattleTech! Beginners and interested parties can find many useful links and articles to help them get started, as well as videos. For advanced users, there is the event calendar, an overview of the BattleTech maps and the merchants. As a hub we provide links to other websites and articles in the form of practical overviews. The posts are updated as needed, e.g. I add new cards directly to the table of contents.
+
+General , Introduction , Explanations , Products German Mechanisms  Basic boxes Explanation , List , Products IlClan Age Battle Battle Battle Allin , List, Products What is BattleTech? General , Listing , Universe IlCran Age Personality and Units Introduction , Listings , UniverseIlClan Era Primer Part 1 Story General , Incorporation , History How do I get started with Alpha Strike?
+
+BattleTech is a registered trademark of The Topps Company, Inc. The official licensee is Catalyst Game Labs. Links Videos Merchants Events Home Page Blog Rules and Boxes About Privacy Policy 3152 Clan Sea Fox
