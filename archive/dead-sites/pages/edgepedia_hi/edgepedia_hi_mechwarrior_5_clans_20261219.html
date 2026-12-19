@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="hi" dir="ltr" data-mobile="app">
+<head>
+<script>(function(){var m=/^#ept=([^&]*)/.exec(location.hash);if(m){try{history.replaceState(history.state,'',location.pathname+location.search)}catch(e){location.hash=''}var c=m[1];try{c=decodeURIComponent(c)}catch(e){}try{sessionStorage.setItem('ep_code',c)}catch(e){window.epCode=c}}try{var n=String(window.name||'');if(n.indexOf('ep_code:')===0){window.epCode=n.slice(8);window.name=''}}catch(e){}}());</script>
+<script>window.EP_UI="hi";window.EP_TOPIC_SRC="/assets/tree-labels/hi.json?v=e2be1796a7";window.EP_I18N={"ach.toast":"आपको “{topic}” के लिए “{tier}” उपलब्धि मिली है।","ach.toast_app":"{tier} उपलब्धि: {topic}","tier.bronze":"कांस्य","tier.silver":"रजत","nudge.title":"Edgepedia पसंद है?","nudge.text":"इस तक पहुँच हमेशा बनाए रखें।","nudge.download":"EdgeChat डाउनलोड करें","nudge.never":"फिर कभी न दिखाएँ","common.close":"बंद करें","common.share":"शेयर करें","common.copied":"कॉपी हो गया","consent.label":"कुकीज़","consent.body":"साइट का इस्तेमाल कैसे होता है, यह जानने के लिए हम विश्लेषण संबंधी कुकीज़ का उपयोग करते हैं।","consent.privacy":"निजता","consent.no":"अस्वीकार","consent.yes":"स्वीकार","feedback.sending":"भेज रहे हैं…","feedback.sent":"धन्यवाद — रिपोर्ट भेज दी गई है। आप “तकनीकी गड़बड़ी बताएँ” पृष्ठ पर इसकी स्थिति देख सकते हैं।","feedback.sent_id":"धन्यवाद — रिपोर्ट {id} के रूप में भेज दी गई है। आप “तकनीकी गड़बड़ी बताएँ” पृष्ठ पर इसकी स्थिति देख सकते हैं।","feedback.failed":"रिपोर्ट नहीं भेजी जा सकी।","common.retry_minute":"कृपया एक मिनट बाद फिर कोशिश करें।","feedback.pick":"कम से कम एक कारण चुनें।","article.add_favorite":"पसंदीदा में जोड़ें","article.remove_favorite":"पसंदीदा से हटाएँ","article.delete_note":"नोट मिटाएँ","article.note_when":"{date} को {time} बजे","home.topic.physical":"भौतिक जगत और गणित","home.topic.life":"जीवन और स्वास्थ्य","home.topic.places":"स्थान और भूगोल","home.topic.technology":"प्रौद्योगिकी और निर्मित जगत","home.topic.society":"समाज और इतिहास","home.topic.culture":"कला और संस्कृति","home.topic.play":"खेलकूद, खेल और मनोरंजन","geo.region.us":"संयुक्त राज्य अमेरिका","geo.region.weu":"पश्चिमी यूरोप","geo.region.eeu":"पूर्वी यूरोप","geo.region.mena":"मध्य पूर्व और उत्तरी अफ्रीका","geo.region.chn":"चीन","geo.region.ind":"भारत","geo.region.asia":"एशिया (अन्य)","geo.region.afr":"उप-सहारा अफ्रीका","geo.region.latam":"लातिन अमेरिका और कैरिबियन","geo.region.other":"अन्य (कनाडा, ओशिआनिया, ध्रुवीय इलाके, महासागर)","geo.region.nongeo":"गैर-भौगोलिक","geo.time.tbc":"500 ई.पू. से पहले","geo.time.t500":"500 ई.पू.–999 ई.","geo.time.t1000":"1000 से 1799","geo.time.t1800":"1800 से 1945","geo.time.t1946":"1946 से 2000","geo.time.t2001":"2001 से 2020","geo.time.t2021":"2021 और उसके बाद","geo.time.nodate":"तिथि नहीं दी गई"};window.EP_TOPIC_FIND=function(id,label){var D=window.EP_I18N||{},N=window.EP_TOPIC_NAMED||{},I=N._ids||{},o=function(m,k){return Object.prototype.hasOwnProperty.call(m,k)&&typeof m[k]==='string'&&m[k]?m[k]:null;},q=String(id).split('.'),w=o(I,id)||(q[0]==='geo'&&q.length>3?o(I,q.slice(3).join('.')):null)||(label!=='_ids'?o(N,label):null);if(w)return w;var p=String(id).split('.'),l=p[p.length-1];if(p[0]==='geo'&&p.length===3&&o(D,'geo.region.'+p[1])&&o(D,'geo.time.'+l))return D['geo.region.'+p[1]]+' · '+D['geo.time.'+l];var k=p[0]==='geo'?(p.length===2?'geo.region.':p.length===3?'geo.time.':p.length===4?'home.topic.':'-')+l:p.length===1?'home.topic.'+l:'-';return o(D,k);};window.EP_TOPIC=function(id,label){var w=window.EP_TOPIC_FIND(id,label);return w===null?label:w;};window.EP_TOPIC_HAS=function(id,label){return window.EP_TOPIC_FIND(id,label)!==null;};window.EP_TOPIC_NAMES=function(){return window.EP_TOPIC_ASKED||(window.EP_TOPIC_ASKED=fetch(window.EP_TOPIC_SRC||('/api/edgepedia-home?labels='+encodeURIComponent(window.EP_UI))).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(function(d){window.EP_TOPIC_NAMED=d||{};return d;}));};</script><script async src="/assets/consent.js?v=57f3a7f5"></script>   <!-- loads Google Analytics and Hotjar, asking first in the EU, EEA, UK, and Switzerland -->
+
+<meta charset="utf-8">
+<meta http-equiv="content-language" content="hi">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>मेकवॉरियर 5: क्लैन्स (MechWarrior 5: Clans) — Edgepedia</title>
+<meta name="description" content="मेकवॉरियर 5: क्लैन्स बैटलटेक की दुनिया पर आधारित एक स्वतंत्र मेक-युद्ध वीडियो गेम है, जिसे पिरान्हा गेम्स इंक. ने विकसित और प्रकाशित किया।">
+<link rel="canonical" href="https://www.edgepedia.org/hi/%E0%A4%AE%E0%A5%87%E0%A4%95%E0%A4%B5%E0%A5%89%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%B0-5-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A5%88%E0%A4%A8%E0%A5%8D%E0%A4%B8">
+<link rel="alternate" hreflang="en" href="https://www.edgepedia.org/mechwarrior-5-clans">
+<link rel="alternate" hreflang="zh-Hans" href="https://www.edgepedia.org/zh/%E6%9C%BA%E7%94%B2%E6%88%98%E5%A3%AB5-%E6%B0%8F%E6%97%8F">
+<link rel="alternate" hreflang="ar" href="https://www.edgepedia.org/ar/%D9%85%D9%8A%D9%83-%D9%88%D8%A7%D8%B1%D9%8A%D9%88%D8%B1-5-%D8%A7%D9%84%D8%B9%D8%B4%D8%A7%D8%A6%D8%B1">
+<link rel="alternate" hreflang="hi" href="https://www.edgepedia.org/hi/%E0%A4%AE%E0%A5%87%E0%A4%95%E0%A4%B5%E0%A5%89%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%B0-5-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A5%88%E0%A4%A8%E0%A5%8D%E0%A4%B8">
+<link rel="alternate" hreflang="x-default" href="https://www.edgepedia.org/mechwarrior-5-clans">
+<link rel="alternate" type="text/markdown" href="https://www.edgepedia.org/hi/%E0%A4%AE%E0%A5%87%E0%A4%95%E0%A4%B5%E0%A5%89%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%B0-5-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A5%88%E0%A4%A8%E0%A5%8D%E0%A4%B8.md">
+<link rel="alternate" type="application/json" href="https://www.edgepedia.org/api/v1/articles/mechwarrior-5-clans?lang=hi">
+<link rel="search" type="application/opensearchdescription+xml" title="Edgepedia" href="https://www.edgepedia.org/opensearch.xml">
+<link rel="alternate" type="application/json+oembed" href="https://www.edgepedia.org/oembed?url=https%3A%2F%2Fwww.edgepedia.org%2Fhi%2F%25E0%25A4%25AE%25E0%25A5%2587%25E0%25A4%2595%25E0%25A4%25B5%25E0%25A5%2589%25E0%25A4%25B0%25E0%25A4%25BF%25E0%25A4%25AF%25E0%25A4%25B0-5-%25E0%25A4%2595%25E0%25A5%258D%25E0%25A4%25B2%25E0%25A5%2588%25E0%25A4%25A8%25E0%25A5%258D%25E0%25A4%25B8&amp;format=json" title="मेकवॉरियर 5: क्लैन्स">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Edgepedia">
+<meta property="og:locale" content="hi_IN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:title" content="मेकवॉरियर 5: क्लैन्स">
+<meta property="og:description" content="मेकवॉरियर 5: क्लैन्स बैटलटेक की दुनिया पर आधारित एक स्वतंत्र मेक-युद्ध वीडियो गेम है, जिसे पिरान्हा गेम्स इंक. ने विकसित और प्रकाशित किया। यह 16 अक्टूबर 2024 को प्लेस्टेशन 5, एक्सबॉक्स सीरीज़ S|X और पीसी के लिए जारी हुआ।">
+<meta property="og:url" content="https://www.edgepedia.org/hi/%E0%A4%AE%E0%A5%87%E0%A4%95%E0%A4%B5%E0%A5%89%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%B0-5-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A5%88%E0%A4%A8%E0%A5%8D%E0%A4%B8">
+<meta property="og:image" content="https://www.edgepedia.org/og/article/mechwarrior-5-clans?lang=hi">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="मेकवॉरियर 5: क्लैन्स — Edgepedia">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-09-17">
+<meta property="article:modified_time" content="2026-10-25">
+<meta name="robots" content="max-snippet:-1, max-image-preview:large">
+<link rel="alternate" type="application/atom+xml" title="Edgepedia" href="https://www.edgepedia.org/edgepedia/feed.xml">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="/assets/edgepedia-mark.svg?v=2">
+<link rel="apple-touch-icon" href="/assets/edgepedia-mark-180.png?v=2">
+<link rel="stylesheet" href="/assets/fonts/manrope.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="/assets/fonts/manrope.css"></noscript>
+<script src="/assets/edgepedia-progress.js?v=e3b54ad779" data-ids15="on" defer></script>
+
+<script src="/assets/edgepedia-nudge.js?v=6c5f5db512" defer></script>
+<script src="/assets/edgepedia-share.js?v=1b76d631b7" defer></script>
+<style>
+.tagline .ep-dl { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 28px; height: 28px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--dim); }
+.tagline .ep-dl:hover, .tagline .ep-dl:focus-visible { color: var(--violet); border-color: var(--violet); outline: none; }
+.tagline .ep-dl svg { display: block; }
+</style>
+<style>
+.ep-related { margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--line); }
+.ep-related h2 { margin-top: 0; font-size: 20px; font-weight: 800; letter-spacing: -.02em; color: var(--ink); }
+.ep-related ul { margin-top: 12px; padding-left: 0; list-style: none; display: grid; gap: 12px; }
+.ep-related li { margin: 0; }
+.ep-related a { color: var(--violet); font-weight: 700; text-decoration: none; font-size: 16.5px; }
+.ep-related a:hover { text-decoration: underline; }
+.ep-rel-snip { display: block; margin-top: 2px; color: var(--dim); font-size: 14px; line-height: 1.5; }
+.ep-ring { margin-top: 16px; display: flex; justify-content: space-between; gap: 12px; font-size: 13.5px; font-weight: 700; }
+.ep-ring a { color: var(--dim); text-decoration: none; }
+.ep-ring a:hover { color: var(--ink); text-decoration: underline; }
+</style>
+
+<script src="/assets/edgepedia-saved.js?v=45ce2f1242" defer></script>
+<script>
+(function () {   // the EdgeChat app's reader on phones (library/switches.json → mobile: "app"; IOS_SPEC §2.4)
+  var A = {"id":"epqkp16pvq","slug":"mechwarrior-5-clans","title":"मेकवॉरियर 5: क्लैन्स","excerpt":"मेकवॉरियर 5: क्लैन्स बैटलटेक की दुनिया पर आधारित एक स्वतंत्र मेक-युद्ध वीडियो गेम है, जिसे पिरान्हा गेम्स इंक. ने विकसित और प्रकाशित किया। यह 16 अक्टूबर 2024 को प्लेस्टेशन 5, एक्सबॉक्स सीरीज़ S|X और पीसी के लिए जारी हुआ।","topic":"Science fiction and fantasy shooters"};
+  function T(k, en) { var d = window.EP_I18N; return d && typeof d[k] === 'string' ? d[k] : en; }
+  var PHONE = window.matchMedia ? window.matchMedia('(max-width: 480px)') : null;
+  document.addEventListener('DOMContentLoaded', function () {
+    var S = window.EdgepediaSaved;
+    if (!S) { console.warn('Edgepedia saved items could not be loaded; the heart and the notes stay hidden.'); return; }
+    // the open goes into History only on a phone (the only width that shows it); a window that narrows to one records it then
+    var visited = false;
+    function visitOnPhone() { if (!visited && PHONE && PHONE.matches) { visited = true; S.visit(A); } }
+    visitOnPhone();
+    if (PHONE && PHONE.addEventListener) PHONE.addEventListener('change', visitOnPhone); else if (PHONE && PHONE.addListener) PHONE.addListener(visitOnPhone);
+    var heart = document.querySelector('.ep-heart'), notes = document.querySelector('.ep-notes');
+    if (!notes) { console.error('The article is missing its notes.'); return; }
+    var list = notes.querySelector('.ep-notes-list'), input = notes.querySelector('textarea'), send = notes.querySelector('.ep-note-send');
+    function paintHeart() { if (!heart) return; var on = S.isFavorite(A.id); heart.setAttribute('aria-pressed', String(on)); heart.setAttribute('aria-label', on ? T('article.remove_favorite', 'Remove from Favorites') : T('article.add_favorite', 'Add to Favorites')); }
+    function when(t) { var d = new Date(t), loc = window.EP_UI || 'en-US'; try { return T('article.note_when', '{date} at {time}').replace('{date}', d.toLocaleDateString(loc, { month: 'short', day: 'numeric', year: 'numeric' })).replace('{time}', d.toLocaleTimeString(loc, { hour: 'numeric', minute: '2-digit' })); } catch (e) { return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) + ' at ' + d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }); } }
+    function paintNotes() {
+      list.textContent = '';
+      S.notesFor(A.id).forEach(function (n) {
+        var card = document.createElement('div'), text = document.createElement('p'), at = document.createElement('span'), del = document.createElement('button');
+        card.className = 'ep-note'; text.textContent = n.text; at.className = 'ep-note-at'; at.textContent = when(n.at);
+        del.type = 'button'; del.className = 'ep-note-del'; del.setAttribute('aria-label', T('article.delete_note', 'Delete note'));
+        del.innerHTML = '<svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8"/></svg>';
+        del.addEventListener('click', function () { S.deleteNote(n.id); });
+        card.appendChild(text); card.appendChild(at); card.appendChild(del); list.appendChild(card);
+      });
+    }
+    function grow() { input.style.height = 'auto'; input.style.height = Math.min(input.scrollHeight + 2, 125) + 'px'; send.disabled = !input.value.trim(); }
+    if (heart) heart.addEventListener('click', function () { S.toggleFavorite(A); });
+    send.addEventListener('click', function () { if (S.addNote({ articleId: A.id, slug: A.slug, articleTitle: A.title, text: input.value })) { input.value = ''; grow(); } });
+    input.addEventListener('input', grow);
+    window.addEventListener('edgepedia:saved', function (e) { var kind = e.detail && e.detail.kind; if (kind === 'favorites') paintHeart(); else if (kind === 'notes') paintNotes(); });
+    if (heart) heart.hidden = false; notes.hidden = false; paintHeart(); paintNotes(); grow();
+    window.addEventListener('pageshow', function (e) { if (e.persisted) { visited = false; visitOnPhone(); paintHeart(); paintNotes(); } });   // back from the browser's cache: reopened (on a phone), and saved elsewhere since
+  });
+})();
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"मेकवॉरियर 5: क्लैन्स","alternateName":"MechWarrior 5: Clans","description":"मेकवॉरियर 5: क्लैन्स बैटलटेक की दुनिया पर आधारित एक स्वतंत्र मेक-युद्ध वीडियो गेम है, जिसे पिरान्हा गेम्स इंक. ने विकसित और प्रकाशित किया। यह 16 अक्टूबर 2024 को प्लेस्टेशन 5, एक्सबॉक्स सीरीज़ S|X और पीसी के लिए जारी हुआ।","image":{"@type":"ImageObject","url":"https://www.edgepedia.org/og/article/mechwarrior-5-clans?lang=hi","width":1200,"height":630},"datePublished":"2026-09-17","dateModified":"2026-10-25","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.edgepedia.org/hi/%E0%A4%AE%E0%A5%87%E0%A4%95%E0%A4%B5%E0%A5%89%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%B0-5-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A5%88%E0%A4%A8%E0%A5%8D%E0%A4%B8"},"author":{"@type":"Organization","name":"Biostate AI","url":"https://www.biostate.ai"},"publisher":{"@type":"Organization","name":"EdgePlat","url":"https://www.biostate.ai","logo":{"@type":"ImageObject","url":"https://www.edgepedia.org/assets/edgepedia-mark-512.png"}},"isAccessibleForFree":true,"inLanguage":"hi","wordCount":1382,"translationOfWork":{"@type":"Article","name":"MechWarrior 5: Clans","inLanguage":"en","url":"https://www.edgepedia.org/mechwarrior-5-clans"},"license":"https://www.edgepedia.org/edgepedia/license","citation":["https://www.youtube.com/watch?v=yCGOHQSEaYE","https://www.pcgamer.com/games/action/mechwarrior-5-clans-review/","https://www.pcgamer.com/games/sim/how-mechwarrior-5-clans-is-bringing-a-narrative-focus-and-intricate-handcrafted-missions-back-to-the-storied-series/","https://www.worthplaying.com/article/2024/10/16/reviews/143868-pc-review-mechwarrior-5-clans/","https://storage.mfn.se/a/enad-global-7/6dd93338-6a7a-4330-ae33-25ef45766109/q3-2024-investor-presentation-v-11.pdf","https://mw5clans.com/","https://attachment.news.eu.nasdaq.com/ae926742730e1d69b09f81a5dc997f4ce","https://arstechnica.com/gaming/2024/10/i-tried-to-get-into-mechwarrior-5-clans-as-a-newcomer-but-its-for-the-fans/","https://www.pcgamer.com/games/sim/with-mechwarrior-5-clans-mechwarrior-is-so-extremely-back-again/","https://cogconnected.com/review/mechwarrior-5-clans-review/","https://mw5clans.com/downloads/Mechwarrior5-CLANS-game-manual.pdf","https://www.youtube.com/watch?v=cuORqjXoRhE","https://www.pcgamer.com/games/action/how-a-trio-of-canadian-modders-stumbled-into-making-an-official-die-hard-game-ive-had-projects-disappear-that-had-10-times-the-promise-that-this-did/","https://attachment.news.eu.nasdaq.com/af0df64a28091ea51bf9d74c7cac90822","https://www.pcgamer.com/games/action/mechwarrior-5s-beefy-story-expansion-is-out-and-it-has-the-most-videogame-title-ive-ever-had-the-pleasure-to-read/","https://store.steampowered.com/dlc/2000890/MechWarrior_5_Clans/","https://forum.mw5mercs.com/news/2026/02/180-mw5-clans-patch-notes-and-update","https://www.metacritic.com/game/mechwarrior-5-clans/critic-reviews/?platform=pc","https://www.pushsquare.com/reviews/ps5/mechwarrior-5-clans","https://steammaho.com/app/2000890","https://www.pcgamer.com/gaming-industry/mechwarrior-studio-piranha-games-lays-off-30-percent-of-its-employees/","https://www.mw5clans.com/news/2024/09/116-clans-release-date-update"],"about":{"@type":"Thing","name":"मेकवॉरियर 5: क्लैन्स","alternateName":"MechWarrior 5: Clans"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Edgepedia","item":"https://www.edgepedia.org/hi/"},{"@type":"ListItem","position":2,"name":"खेलकूद, खेल और मनोरंजन","item":"https://www.edgepedia.org/hi/edgepedia/topic/play"},{"@type":"ListItem","position":3,"name":"वीडियो गेम और डिजिटल खेल","item":"https://www.edgepedia.org/hi/edgepedia/topic/play.digital"},{"@type":"ListItem","position":4,"name":"गेम और गेमप्ले","item":"https://www.edgepedia.org/hi/edgepedia/topic/play.digital.games"},{"@type":"ListItem","position":5,"name":"अलग-अलग गेम","item":"https://www.edgepedia.org/hi/edgepedia/topic/play.digital.games.titles"},{"@type":"ListItem","position":6,"name":"PC और कंप्यूटर प्लेटफॉर्म के अलग-अलग गेम","item":"https://www.edgepedia.org/hi/edgepedia/topic/play.digital.games.titles.titles.pc"},{"@type":"ListItem","position":7,"name":"शूटर गेम","item":"https://www.edgepedia.org/hi/edgepedia/topic/play.digital.games.titles.titles.pc.shooter-game-titles"},{"@type":"ListItem","position":8,"name":"विज्ञान-कथा और फैंटेसी शूटर गेम","item":"https://www.edgepedia.org/hi/edgepedia/topic/play.digital.games.titles.titles.pc.shooter-game-titles.science-fiction-and-fantasy-shooters"},{"@type":"ListItem","position":9,"name":"मेकवॉरियर 5: क्लैन्स","item":"https://www.edgepedia.org/hi/%E0%A4%AE%E0%A5%87%E0%A4%95%E0%A4%B5%E0%A5%89%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%B0-5-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A5%88%E0%A4%A8%E0%A5%8D%E0%A4%B8"}]}</script>
+<style>
+:root { --ink: #14151f; --dim: #5c5f70; --violet: #4e43db; --line: #e3e6f2; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { background: #fff; color: var(--ink); font-family: Manrope, -apple-system, "Segoe UI", sans-serif; line-height: 1.7; }
+a { color: inherit; }
+@media (max-width: 480px) { article > :is(p, ul, ol, blockquote) :is(a, code), article > .spoilers > :is(p, ul, ol, blockquote) :is(a, code) { overflow-wrap: anywhere; } }   /* a bare URL in a paragraph (the license, /developers) widened the page past a 360 px phone; tables keep their own sideways scroll */
+/* The reading column (Rainy 2026-09-21: "有点太窄了"). It was 680px of box, 632px of text, and at 16.5px that ran
+   80 characters to the line with a peak of 85 — past the 45-75 a reader is comfortable in, not short of it. So the
+   column gets its width, and the type goes up with it. Measured over fifteen lines of real prose: 632px at 16.5px
+   ran 80 characters, 732px at 20px ran 75, and this — 792px at 21px — runs 78. That is the last step still inside
+   the band; 880px at 22px runs 78 as well and 920px at 23px turns back up to 79, so widening stops paying here
+   (Rainy asked twice, 2026-09-21). Widening without the type would have been 93. */
+main { max-width: 840px; margin: 0 auto; padding: 52px 24px 72px; }
+.crumbs { font-size: 13px; font-weight: 700; color: var(--dim); line-height: 1.75; }
+.crumbs a { color: var(--violet); text-decoration: none; }
+.tagline { margin-top: 22px; display: flex; align-items: center; gap: 12px; font-size: 12.5px; font-weight: 800; }
+.chip { padding: 4px 11px; border-radius: 999px; background: #e9ebfb; color: var(--violet); letter-spacing: .04em; text-transform: uppercase; }
+.tagline time, .tagline > span { color: var(--dim); font-weight: 600; }
+h1 { margin-top: 14px; font-size: clamp(30px, 5vw, 42px); line-height: 1.14; letter-spacing: -.035em; font-weight: 800; }
+.doc-head { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 18px; }
+.doc-head h1 { margin-top: 0; }
+.doc-pill { flex: none; padding: 9px 16px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); font-size: 13px; font-weight: 800; line-height: 1; text-decoration: none; white-space: nowrap; }
+.doc-pill:hover { border-color: #FF963F; color: #FF963F; }
+button.doc-pill { background: #fff; font-family: inherit; cursor: pointer; min-height: 44px; }   /* the privacy page's Cookie settings */
+article > p, article > .spoilers > p { margin-top: 21px; color: #33364a; font-size: 21px; }
+article > p a, article > .spoilers > p a { color: var(--violet); }
+article > ul, article > .spoilers > ul { margin-top: 21px; padding-left: 27px; color: #33364a; font-size: 21px; }
+article > ul li + li, article > .spoilers > ul li + li { margin-top: 8px; }
+article .spoilers { margin-top: 42px; }
+article .spoilers > summary { cursor: pointer; }
+article .spoilers > summary h2 { display: inline; margin: 0; }
+article h2 { margin-top: 42px; font-size: 27px; letter-spacing: -.025em; font-weight: 800; }
+article [id] { scroll-margin-top: 110px; }   /* a #anchor jump (What's new → /edgepedia/updates#1.5) lands below the fixed 86px nav, not under it */
+article h3 { margin-top: 31px; font-size: 22px; letter-spacing: -.02em; font-weight: 800; }
+article h4 { margin-top: 25px; font-size: 19px; font-weight: 800; }
+article > ol, article > .spoilers > ol { margin-top: 21px; padding-left: 29px; color: #33364a; font-size: 19px; }
+article > ol li + li, article > .spoilers > ol li + li { margin-top: 7px; }
+article > ol a, article > .spoilers > ol a, article table a { color: var(--violet); word-break: break-word; }
+article > blockquote, article > .spoilers > blockquote { margin-top: 21px; padding: 4px 0 4px 21px; border-left: 3px solid var(--line); color: #33364a; font-size: 21px; }
+article > hr, article > .spoilers > hr { margin-top: 34px; border: 0; border-top: 1px solid var(--line); }
+article > hr ~ p, article > .spoilers > hr ~ p { color: var(--dim); font-size: 15px; }
+article sup { font-size: .7em; line-height: 0; }
+article sup a { color: var(--violet); text-decoration: none; }
+article code { padding: 1px 5px; border-radius: 5px; background: #f1f2f8; font-size: .92em; }
+.table-wrap { margin-top: 18px; overflow-x: auto; }
+.katex-display { margin: 14px 0; overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
+.table-wrap table { width: 100%; border-collapse: collapse; color: #33364a; font-size: 17px; }
+.table-wrap th, .table-wrap td { padding: 8px 11px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+.table-wrap th { background: #f6f6fd; font-weight: 800; }
+.promo:has(> [data-promo]:empty) { display: none; }
+.promo { margin: 30px 0 12px; padding: 20px 22px; border: 1px solid var(--line); border-left: 3px solid var(--violet); border-radius: 14px; background: #fff; }
+.promo p { color: #33364a; font-size: 14.5px; }
+.promo a { color: var(--violet); font-weight: 700; }
+.promo-cta { margin-top: 10px; display: inline-block; font-size: 13.5px; font-weight: 800; color: var(--violet); text-decoration: none; }
+.promo-cta:hover { text-decoration: underline; }
+.disclaimer { margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--dim); font-size: 13px; }
+.rights { margin-top: 12px; color: var(--dim); font-size: 13px; }
+.rights a { color: var(--violet); }
+.byline { margin-top: 10px; color: var(--dim); font-size: 13.5px; font-weight: 600; }
+.byline a { color: var(--violet); text-decoration: none; }
+.sources { margin-top: 34px; }
+.sources ol { margin-top: 10px; padding-left: 22px; color: #33364a; font-size: 14.5px; }
+.sources li + li { margin-top: 6px; }
+.sources a { color: var(--violet); }
+.related { margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--line); }
+.related h2 { margin-top: 0; font-size: 13px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--dim); }
+.related ul { margin-top: 10px; padding-left: 0; list-style: none; display: grid; gap: 8px; }
+.related a { color: var(--violet); font-weight: 700; text-decoration: none; font-size: 15.5px; }
+.related a:hover { text-decoration: underline; }
+footer { border-top: 1px solid var(--line); }
+.foot-in { max-width: 1080px; margin: 0 auto; padding: 26px 24px; display: flex; flex-wrap: wrap; gap: 14px 26px; align-items: center; color: var(--dim); font-size: 13px; }
+.foot-in a { color: var(--dim); text-decoration: none; font-weight: 700; }
+.foot-in a:hover { color: var(--ink); }
+.ep-wdate { display: none; }
+article p:has(> span > em > .ep-wdate:only-child), article p:has(> em > .ep-wdate:only-child) { display: none; }
+article hr:has(+ p > span > em > .ep-wdate:only-child) { display: none; }
+/* the column is the viewport here, so the type comes back down or the lines run too short to read (26 characters
+   at 320px, where 18px holds 32) */
+@media (max-width: 480px) {
+  article > p, article > ul, article > blockquote, article > .spoilers > p, article > .spoilers > ul, article > .spoilers > blockquote { font-size: 18px; }
+  article > ol, article > .spoilers > ol { font-size: 16.5px; }
+  article h2 { font-size: 23px; }
+  article h3 { font-size: 19px; }
+  .table-wrap table { font-size: 15px; }
+}
+/* Report an error (Dave 2026-09-16): a button on every article; the modal is 30 % reasons, 70 % comment + submit. */
+.report-row { margin-top: 30px; display: flex; justify-content: flex-end; }
+.report-btn { display: inline-flex; align-items: center; gap: 8px; padding: 9px 15px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--dim); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; transition: color .18s ease, border-color .18s ease; }
+.report-btn:hover { color: var(--ink); border-color: #c9cfe9; }
+.report-btn:focus-visible { outline: 2px solid #6766c8; outline-offset: 3px; }
+.report { width: min(760px, calc(100% - 32px)); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: #fff; color: var(--ink); box-shadow: 0 30px 80px rgba(20,21,31,.22); }
+.report::backdrop { background: rgba(20,21,31,.45); }
+.report-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 22px 0; }
+.report-head h2 { margin: 0; font-size: 18px; font-weight: 800; letter-spacing: -.02em; }
+.report-close { width: 36px; height: 36px; border: 0; border-radius: 999px; background: transparent; color: var(--dim); font-size: 22px; line-height: 1; cursor: pointer; }
+.report-close:hover { background: #f1f2f8; color: var(--ink); }
+.report-body { display: grid; grid-template-columns: 30fr 70fr; gap: 18px; padding: 16px 22px 22px; }
+.report-body.no-reasons { grid-template-columns: 1fr; }
+.report-reasons { display: flex; flex-direction: column; gap: 8px; }
+.report-reasons button { padding: 11px 13px; border: 1px solid var(--line); border-radius: 12px; background: #fff; color: var(--dim); font: inherit; font-size: 13.5px; font-weight: 700; text-align: left; cursor: pointer; transition: color .18s ease, border-color .18s ease, background .18s ease; }
+.report-reasons button:hover { color: var(--ink); border-color: #c9cfe9; }
+.report-reasons button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.report-reasons button:focus-visible { outline: 2px solid #6766c8; outline-offset: 3px; }
+.report-side { display: flex; flex-direction: column; gap: 10px; }
+.report-side textarea { width: 100%; min-height: 150px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: #fff; color: var(--ink); font: inherit; font-size: 14.5px; line-height: 1.5; resize: vertical; }
+.report-side textarea:focus { outline: none; border-color: #b9bfe8; }
+.report-actions { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.report-hint { color: var(--dim); font-size: 12.5px; }
+.report-submit { padding: 11px 18px; border: 0; border-radius: 999px; background: var(--ink); color: #fff; font: inherit; font-size: 13.5px; font-weight: 800; cursor: pointer; }
+.report-submit:disabled { background: #c9cbd8; cursor: default; }
+.report-status { min-height: 1.2em; font-size: 13px; font-weight: 600; color: var(--dim); }
+.report-status.err { color: #b3261e; }
+.report-status.ok { color: #1b7f4f; }
+@media (max-width: 640px) { .report-body { grid-template-columns: 1fr; } .report-reasons { flex-direction: row; flex-wrap: wrap; } .report-reasons button { flex: 1 1 45%; } }
+.report-row{justify-content:flex-end;align-items:center;gap:12px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+.report-btn{min-height:44px}
+.report{margin:auto;max-height:calc(100dvh - 40px);overflow:hidden}
+.report[open]{display:flex;flex-direction:column}
+.report-form{display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.report-form>[data-nosnippet]{display:contents}
+.report-head{flex:none;padding:18px 22px 0}
+.report-close{width:44px;height:44px;flex:none}
+.report-article{padding:2px 22px 12px;color:var(--dim);font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:none}
+.report-body{overflow-y:auto;overscroll-behavior:contain;min-height:0}
+.report-body[hidden],.report-success[hidden]{display:none}
+.report-side{min-width:0}
+.report-success{padding:24px;text-align:center;overflow-y:auto}
+.report-success h3{font-size:20px;margin:12px 0 8px}
+.report-success p{font-size:14px;color:var(--dim);margin-bottom:24px}
+.report-check{margin:auto;width:44px;height:44px;border-radius:50%;background:#f1f2f4;display:grid;place-items:center;font-size:24px}
+.report-success .report-submit{min-width:140px;min-height:44px}
+.report-close:focus-visible,.report-submit:focus-visible{outline:2px solid #6766c8;outline-offset:3px}
+@media(max-width:640px){
+ .report{position:fixed;inset:auto 0 0;margin:0;width:100%;max-width:none;max-height:calc(100dvh - 12px);border-radius:22px 22px 0 0;border-bottom:0}
+ .report[open]{animation:report-rise .2s ease-out}
+ .report-head{padding:12px 20px 0}.report-head h2{font-size:18px;line-height:1.4}
+ .report-article{padding:2px 20px 12px}
+ .report-body{padding:8px 20px max(20px,env(safe-area-inset-bottom));gap:20px}
+ .report-reasons{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .report-reasons button{min-height:48px;font-size:13px}
+ .report-side textarea{font-size:16px;min-height:110px;resize:none}
+ .report-actions{flex-direction:column;align-items:stretch;gap:10px}
+ .report-submit{min-height:48px;border-radius:12px}
+ .report-status:empty{display:none}
+ .report-success{padding-bottom:max(24px,env(safe-area-inset-bottom))}
+ .report-success .report-submit{width:100%}
+}
+@keyframes report-rise{from{transform:translateY(32px);opacity:0}to{transform:translateY(0);opacity:1}}
+@media(prefers-reduced-motion:reduce){.report[open]{animation:none}}
+</style>
+<style>
+.tagline .ep-share { display: inline-flex; align-items: center; justify-content: center; gap: 5px; flex: none; height: 28px; padding: 0 11px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--dim); font-family: inherit; font-size: 12px; font-weight: 700; line-height: 1; white-space: nowrap; cursor: pointer; transition: color .15s ease, border-color .15s ease, background .15s ease; }
+.tagline .ep-share span { color: inherit; font-weight: inherit; }
+.tagline .ep-share-txt { display: inline-grid; }
+.tagline .ep-share-txt > span { grid-area: 1 / 1; }
+.tagline .ep-share-ph { visibility: hidden; height: 0; overflow: hidden; }
+.tagline .ep-share:hover, .tagline .ep-share:focus-visible { color: var(--violet); border-color: var(--violet); outline: none; }
+.tagline .ep-share[data-copied="true"] { color: #24663c; border-color: #8bc49e; background: #f2fbf5; }
+.tagline .ep-share svg { display: block; flex: none; }
+</style>
+<style>
+.ep-heart, .ep-notes { display: none; }
+@media (max-width: 480px) {
+  html[data-mobile="app"] { --epa-ground: #ffffff; --epa-surface: #ffffff; --epa-ink: #202020; --epa-prose: #33302c; --epa-dim: #74716d; --epa-faint: #938a80; --epa-line: #e7e4df; --epa-accent: #ff963f; --epa-accent-ink: #d76d24; --epa-field: #faf9f7; --epa-placeholder: #96918b; --epa-lift: 0 1px 2px rgba(0, 0, 0, .06), 0 6px 18px rgba(0, 0, 0, .10); --epa-font: Manrope, -apple-system, 'Segoe UI', sans-serif; }
+  html[data-mobile="app"] body { background: var(--epa-ground); font-family: var(--epa-font); }
+  html[data-mobile="app"] :focus-visible { outline: 2px solid var(--epa-accent) !important; outline-offset: 3px; }
+  html[data-mobile="app"] .ep-heart:not([hidden]) { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 44px; height: 44px; margin-left: auto; padding: 0; border: 0; border-radius: 50%; background: var(--epa-surface); box-shadow: var(--epa-lift); color: var(--epa-accent-ink); cursor: pointer; }
+  html[data-mobile="app"] .ep-heart path { fill: none; stroke: currentColor; stroke-width: 2.1; stroke-linejoin: round; }
+  html[data-mobile="app"] .ep-heart[aria-pressed="true"] path { fill: currentColor; }
+  html[data-mobile="app"] main { padding: 4px 20px 40px; }
+  html[data-mobile="app"] article { overflow-wrap: break-word; }
+  html[data-mobile="app"] .crumbs { margin: 0; overflow-x: auto; overflow-y: hidden; white-space: nowrap; scrollbar-width: none; font-size: 13px; font-weight: 700; line-height: 44px; color: var(--epa-accent-ink); }
+  html[data-mobile="app"] .crumbs::-webkit-scrollbar { display: none; }
+  html[data-mobile="app"] .crumbs > span { display: inline-flex; gap: 4px; }
+  html[data-mobile="app"] .crumbs a { color: var(--epa-accent-ink); text-decoration: none; }
+  html[data-mobile="app"] .crumbs .ep-sep { font-weight: 600; color: var(--epa-line); }
+  html[data-mobile="app"] .tagline { display: none; }
+  html[data-mobile="app"] .tagline:has(.ep-dl), html[data-mobile="app"] .tagline:has(.ep-share) { display: flex; margin: 6px 0 10px; }
+  html[data-mobile="app"] .tagline:has(.ep-dl) > :not(.ep-dl):not(.ep-share), html[data-mobile="app"] .tagline:has(.ep-share) > :not(.ep-dl):not(.ep-share) { display: none; }
+  html[data-mobile="app"] .ep-wdate { display: inline; }
+  html[data-mobile="app"] article p:has(> span > em > .ep-wdate:only-child), html[data-mobile="app"] article p:has(> em > .ep-wdate:only-child) { display: block; }
+  html[data-mobile="app"] article hr:has(+ p > span > em > .ep-wdate:only-child) { display: block; }
+  html[data-mobile="app"] article h1 { margin: 0 0 16px; font-size: 32px; font-weight: 800; line-height: 1.15; letter-spacing: -.035em; color: var(--epa-ink); }
+  html[data-mobile="app"] article > p, html[data-mobile="app"] article > ul, html[data-mobile="app"] article > ol, html[data-mobile="app"] article > blockquote, html[data-mobile="app"] article > .spoilers > p, html[data-mobile="app"] article > .spoilers > ul, html[data-mobile="app"] article > .spoilers > ol, html[data-mobile="app"] article > .spoilers > blockquote { margin: 16px 0 0; font-size: 17px; font-weight: 500; line-height: 32px; color: var(--epa-prose); }
+  html[data-mobile="app"] article > ul, html[data-mobile="app"] article > ol, html[data-mobile="app"] article > .spoilers > ul, html[data-mobile="app"] article > .spoilers > ol { padding-left: 24px; }
+  html[data-mobile="app"] article > ul li + li, html[data-mobile="app"] article > ol li + li, html[data-mobile="app"] article > .spoilers > ul li + li, html[data-mobile="app"] article > .spoilers > ol li + li { margin-top: 4px; }
+  html[data-mobile="app"] article > blockquote, html[data-mobile="app"] article > .spoilers > blockquote { padding: 0 0 0 16px; border-left: 3px solid var(--epa-line); }
+  html[data-mobile="app"] article a { color: var(--epa-accent-ink); text-decoration: none; }
+  html[data-mobile="app"] article sup:has(> a) { font-size: 1em; line-height: inherit; vertical-align: baseline; }
+  html[data-mobile="app"] article sup > a::before { content: "["; }
+  html[data-mobile="app"] article sup > a::after { content: "]"; }
+  html[data-mobile="app"] article sup:not(:has(a)):has(+ sup > a) { display: none; }
+  html[data-mobile="app"] article h2 { margin: 28px 0 0; font-size: 23px; font-weight: 800; line-height: 1.3; letter-spacing: -.02em; color: var(--epa-ink); }
+  html[data-mobile="app"] article h3, html[data-mobile="app"] article h4 { margin: 24px 0 0; font-size: 19px; font-weight: 800; line-height: 1.35; letter-spacing: -.01em; color: var(--epa-ink); }
+  html[data-mobile="app"] article .spoilers { margin-top: 28px; }
+  html[data-mobile="app"] article .spoilers > summary { color: var(--epa-accent); }
+  html[data-mobile="app"] article .spoilers > summary h2 { font-size: 19px; }
+  html[data-mobile="app"] article > hr, html[data-mobile="app"] article > .spoilers > hr { margin: 28px 0 16px; border: 0; border-top: 1px solid var(--epa-line); }
+  html[data-mobile="app"] article > hr ~ p, html[data-mobile="app"] article > .spoilers > hr ~ p { margin-top: 12px; font-size: 15px; line-height: 26px; color: var(--epa-dim); }
+  html[data-mobile="app"] article code { padding: 1px 5px; border-radius: 5px; background: var(--epa-field); font-family: ui-monospace, Menlo, monospace; font-size: 13px; }
+  html[data-mobile="app"] .table-wrap { margin-top: 16px; overflow-x: auto; border: 1px solid var(--epa-line); border-radius: 12px; background: var(--epa-surface); }
+  html[data-mobile="app"] .table-wrap table { font-size: 15px; line-height: 1.5; color: var(--epa-prose); }
+  html[data-mobile="app"] .table-wrap th, html[data-mobile="app"] .table-wrap td { min-width: 120px; padding: 10px 12px; border: 0; border-bottom: 1px solid var(--epa-line); }
+  html[data-mobile="app"] .table-wrap tr:last-child td { border-bottom: 0; }
+  html[data-mobile="app"] .table-wrap th { background: var(--epa-field); font-weight: 600; color: var(--epa-ink); }
+  html[data-mobile="app"] .katex-display { overflow-x: auto; }
+  html[data-mobile="app"] .ep-notes:not([hidden]) { display: flex; flex-direction: column; gap: 10px; margin-top: 30px; }
+  html[data-mobile="app"] .ep-eyebrow, html[data-mobile="app"] .related h2, html[data-mobile="app"] .sources h2 { margin: 0; font-size: 11px; font-weight: 800; line-height: 1.3; letter-spacing: .6px; text-transform: uppercase; color: var(--epa-accent-ink); }
+  html[data-mobile="app"] .ep-notes-list { display: flex; flex-direction: column; gap: 10px; }
+  html[data-mobile="app"] .ep-notes-list:empty { display: none; }
+  html[data-mobile="app"] .ep-note { position: relative; padding: 12px 44px 12px 12px; border: 1px solid var(--epa-line); border-radius: 14px; background: var(--epa-surface); }
+  html[data-mobile="app"] .ep-note p { margin: 0; font-size: 15px; font-weight: 500; line-height: 1.45; white-space: pre-wrap; color: var(--epa-ink); }
+  html[data-mobile="app"] .ep-note-at { display: block; margin-top: 4px; font-size: 11px; font-weight: 600; line-height: 1.3; color: var(--epa-faint); }
+  html[data-mobile="app"] .ep-note-del { position: absolute; top: 0; right: 0; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 0; background: none; color: var(--epa-dim); cursor: pointer; }
+  html[data-mobile="app"] .ep-note-new { display: flex; align-items: flex-end; gap: 8px; }
+  html[data-mobile="app"] .ep-note-new textarea { flex: 1; min-width: 0; height: 41px; max-height: 125px; padding: 9px 12px; border: 1px solid var(--epa-line); border-radius: 16px; outline: 0; background: var(--epa-field); color: var(--epa-ink); font: 500 16px/21px var(--epa-font); resize: none; overflow-y: auto; -webkit-appearance: none; appearance: none; }
+  html[data-mobile="app"] .ep-note-new textarea:focus { border-color: var(--epa-accent); }
+  html[data-mobile="app"] .ep-note-new textarea::placeholder { color: var(--epa-placeholder); opacity: 1; }
+  html[data-mobile="app"] .ep-note-send { position: relative; flex: none; display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; margin-bottom: 2.5px; padding: 0; border: 0; border-radius: 50%; background: var(--epa-accent); color: #ffffff; cursor: pointer; }
+  html[data-mobile="app"] .ep-note-send::after { content: ""; position: absolute; inset: -4px; }
+  html[data-mobile="app"] .ep-note-send:disabled { background: var(--epa-dim); opacity: .4; cursor: default; }
+  html[data-mobile="app"] .sources { margin-top: 30px; }
+  html[data-mobile="app"] .sources ol { margin-top: 8px; font-size: 14px; color: var(--epa-prose); }
+  html[data-mobile="app"] .related { margin-top: 32px; padding-top: 0; border-top: 0; }
+  html[data-mobile="app"] .related ul { display: block; margin: 2px 0 0; }
+  html[data-mobile="app"] .related li { border-bottom: 1px solid var(--epa-line); }
+  html[data-mobile="app"] .related li a { display: block; padding: 14px 0; font-size: 17px; font-weight: 800; line-height: 1.3; letter-spacing: -.02em; color: var(--epa-ink); }
+  html[data-mobile="app"] .report-row { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--epa-line); font-size: 13px; font-weight: 600; color: var(--epa-dim); }
+  html[data-mobile="app"] .report-row .report-btn { min-height: 40px; padding: 0 14px; border: 1px solid; border-radius: 12px; border-color: var(--epa-line) !important; background: var(--epa-surface) !important; color: var(--epa-ink) !important; font-size: 13.5px; font-weight: 700; }
+  html[data-mobile="app"] .promo { border: 1px solid var(--epa-line); border-radius: 18px; background: linear-gradient(135deg, #fff6eb 0%, var(--epa-surface) 70%); }
+  html[data-mobile="app"] .promo, html[data-mobile="app"] .promo p { font-size: 14px; color: var(--epa-dim); }
+  html[data-mobile="app"] .promo-cta { color: var(--epa-accent-ink); }
+  html[data-mobile="app"] .rights, html[data-mobile="app"] .disclaimer, html[data-mobile="app"] .byline { font-size: 13px; color: var(--epa-dim); }
+}
+</style>
+<!-- Vercel Web Analytics: the same snippet as index.html, so this page counts in the admin page's Subpages tab
+     (Dave 2026-09-08: "are people looking at our Library, or our Cartoons, or our About page?"; until 2026-09-14
+     only the home page carried it, so the tab was always empty; Rainy 2026-09-14). -->
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js" onerror="console.warn('Analytics could not be loaded; this visit will not be counted.')"></script>
+<!-- Edgepedia's own reader count (Dave 2026-11-11: «run our own analytics»): one request for /hit.gif per page a browser runs (none from a browser under automation, none after a Decline in the cookie bar or with Global Privacy Control on; no cookie, nothing stored), carrying the browser's language (and canonical slug + translation flag on articles), the page's address, and what sent the reader; the log drain counts it (modal/analytics_export.py → reader_ping) and keeps only labels, never the address or referrer. -->
+<script>(function(){try{var d;try{d=localStorage.getItem('ec-consent');}catch(e){}if(navigator.webdriver||navigator.globalPrivacyControl||d==='denied')return;new Image().src='/hit.gif?l='+encodeURIComponent(String(navigator.language||'').split('-')[0])+'&s=mechwarrior-5-clans&tr=1&u='+encodeURIComponent(location.pathname+location.search)+'&r='+encodeURIComponent((document.referrer||'').slice(0,400));}catch(e){}})();</script>
+<link rel="stylesheet" href="/assets/chestnut-theme.css?v=32">
+<link rel="stylesheet" href="/assets/site-nav.css?v=5">
+<link rel="stylesheet" href="/assets/fonts/geist.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="/assets/fonts/geist.css"></noscript>
+<link rel="stylesheet" href="/assets/edgepedia-head.css?v=15">
+<script>document.documentElement.setAttribute('data-fit-min', '1100'); document.documentElement.setAttribute('data-fit-head', '');</script>
+<script>
+(function () {
+  var WIDTH = 1440, HEIGHT = 900, LEAST = 0.8, DESKTOP = 1024;   // LEAST: the smallest scale, for the narrowest desktop
+  var TALL = 640;   // a wide window is drawn larger only as far as the page is still laid out this tall
+  var UNDER = [760, 720];   // the page heights that rules ask about (start-b2.css)
+  var root = document.documentElement;
+
+  var probe = document.createElement('div');
+  probe.style.cssText = 'position:absolute;left:0;top:0;width:1px;height:100vh;zoom:0.5;visibility:hidden;pointer-events:none';
+  root.appendChild(probe);
+  var ratio = probe.getBoundingClientRect().height / window.innerHeight;
+  var shrinks = ratio < 0.75;
+  root.removeChild(probe);
+  var cqProbe = document.createElement('div');
+  cqProbe.style.cssText = 'position:absolute;left:0;top:0;zoom:0.5;visibility:hidden;pointer-events:none';
+  var cqBox = cqProbe.appendChild(document.createElement('div')), cqLine = cqBox.appendChild(document.createElement('div'));
+  cqBox.style.cssText = 'width:100px;container-type:inline-size';
+  cqLine.style.cssText = 'width:100' + 'cqw;height:1px';   // split, so tools/fit-units.mjs leaves the measuring length alone
+  root.appendChild(cqProbe);
+  var box = cqBox.getBoundingClientRect().width;
+  var cqTwice = box > 0 && cqLine.getBoundingClientRect().width / box < 0.75;
+  root.removeChild(cqProbe);
+  var works = ratio < 1.5 && !!(window.CSS && CSS.supports && CSS.supports('zoom', '0.5'));
+
+  var style = document.createElement('style');
+  style.textContent = 'html[data-fit] body{zoom:var(--fit-z)}';
+  (document.head || root).appendChild(style);
+
+  var last = '', current = 1;
+  window.EdgeChatFit = { scale: function () { return current; } };
+  function fit() {
+    var w = root.clientWidth || window.innerWidth, h = window.innerHeight;
+    var desk = (window.innerWidth || w) >= DESKTOP;
+    var z;
+    if (w > WIDTH) {
+      z = Math.max(1, Math.min(w / WIDTH, h / TALL));
+      z = Math.ceil(z * 1000) / 1000;
+    } else {
+      z = desk && h < HEIGHT ? Math.max(LEAST, Math.min(1, w / WIDTH)) : 1;
+      if (z > 0.97) z = 1;   // a scale this close to 1 is not worth the blur
+      var least = Number(root.getAttribute('data-fit-min')) || 0;
+      if (least && desk && w < least) z = Math.min(z, Math.floor(w / least * 1000) / 1000);   // rounded down: never wider than the window
+      z = Math.round(z * 1000) / 1000;
+    }
+    if (!works) z = 1;
+    var outer = window.top === window.self ? window.outerWidth : 0;
+    var zoom = outer && window.innerWidth ? outer / window.innerWidth : 1;
+    if (zoom > 1.05 && z < 1) z = 1;
+    if (zoom < 0.95 && z > 1) z = 1;
+    var under = z !== 1 ? UNDER.filter(function (u) { return h / z < u; }).join(' ') : '';
+    var key = z + '|' + under;
+    if (key === last) return;
+    last = key;
+    current = z;
+    if (z !== 1) {
+      root.style.setProperty('--fit-z', String(z));
+      root.style.setProperty('--fit-zc', shrinks ? String(z) : '1');
+      root.style.setProperty('--fit-cq', cqTwice ? String(z) : '1');
+      root.setAttribute('data-fit', '');
+      if (under) root.setAttribute('data-fit-under', under); else root.removeAttribute('data-fit-under');
+    } else {
+      root.style.removeProperty('--fit-z');
+      root.style.removeProperty('--fit-zc');
+      root.style.removeProperty('--fit-cq');
+      root.removeAttribute('data-fit');
+      root.removeAttribute('data-fit-under');
+    }
+  }
+  fit();
+  var queued = false;
+  function later() {
+    if (queued) return;
+    queued = true;
+    window.requestAnimationFrame(function () { queued = false; fit(); });
+  }
+  window.addEventListener('resize', later);
+  var lastWidth = root.clientWidth, leftWidth = -1;
+  window.addEventListener('resize', function () { leftWidth = -1; });
+  if (window.ResizeObserver) {
+    new ResizeObserver(function () {
+      var w = root.clientWidth;
+      if (w === lastWidth) return;
+      var flip = w === leftWidth && w > lastWidth;
+      leftWidth = lastWidth; lastWidth = w;
+      if (!flip) later();
+    }).observe(root);
+  } else {
+    window.addEventListener('load', later);
+  }
+}());
+</script>
+<script>window.EdgeChatFit.scale = function () { return 1; };</script>
+</head>
+<body>
+<header class="eph" data-nosnippet><p class="eph-word"><span class="eph-glyph" aria-hidden="true"></span><a href="/hi/">edgepedia</a></p><nav class="eph-nav" aria-label="Edgepedia"><a href="/hi/" aria-current="page">लेख</a><a href="/hi/books">पुस्तकें</a><a href="https://translate.edgepedia.ai/hi/">अनुवाद</a><a href="/hi/edgepedia/about">परिचय</a></nav><div class="eph-lang" data-ep-lang="hi" data-ep-path="/mechwarrior-5-clans"><button type="button" class="eph-langb" aria-haspopup="true" aria-expanded="false" aria-label="भाषा"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="7.6"/><path d="M2.4 10h15.2M10 2.4c2.3 2.2 3.4 4.8 3.4 7.6s-1.1 5.4-3.4 7.6c-2.3-2.2-3.4-4.8-3.4-7.6S7.7 4.6 10 2.4z"/></svg><span>हिन्दी</span></button><div class="eph-langp" hidden><input type="search" class="eph-langq" placeholder="खोजें" aria-label="भाषाएँ खोजें" autocomplete="off" spellcheck="false"><ul class="eph-langl"><li><a href="/" lang="en" data-lang="en" data-names="english english en">English</a></li><li><a href="/zh/%E6%9C%BA%E7%94%B2%E6%88%98%E5%A3%AB5-%E6%B0%8F%E6%97%8F" lang="zh-Hans" data-lang="zh" data-names="中文 chinese zh" data-ep-href="/zh/%E6%9C%BA%E7%94%B2%E6%88%98%E5%A3%AB5-%E6%B0%8F%E6%97%8F">中文</a></li><li><a href="/ar/%D9%85%D9%8A%D9%83-%D9%88%D8%A7%D8%B1%D9%8A%D9%88%D8%B1-5-%D8%A7%D9%84%D8%B9%D8%B4%D8%A7%D8%A6%D8%B1" lang="ar" data-lang="ar" data-names="العربية arabic ar" data-ep-href="/ar/%D9%85%D9%8A%D9%83-%D9%88%D8%A7%D8%B1%D9%8A%D9%88%D8%B1-5-%D8%A7%D9%84%D8%B9%D8%B4%D8%A7%D8%A6%D8%B1">العربية</a></li><li><a href="/hi/%E0%A4%AE%E0%A5%87%E0%A4%95%E0%A4%B5%E0%A5%89%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%B0-5-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A5%88%E0%A4%A8%E0%A5%8D%E0%A4%B8" lang="hi" data-lang="hi" data-names="हिन्दी hindi hi" data-ep-href="/hi/%E0%A4%AE%E0%A5%87%E0%A4%95%E0%A4%B5%E0%A5%89%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%B0-5-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A5%88%E0%A4%A8%E0%A5%8D%E0%A4%B8" aria-current="true">हिन्दी</a></li><li><a href="/es/" lang="es" data-lang="es" data-names="español spanish es">Español</a></li><li><a href="/fr/" lang="fr" data-lang="fr" data-names="français french fr">Français</a></li><li><a href="/bn/" lang="bn" data-lang="bn" data-names="বাংলা bengali bn">বাংলা</a></li><li><a href="/pt/" lang="pt" data-lang="pt" data-names="português portuguese pt">Português</a></li><li><a href="/id/" lang="id" data-lang="id" data-names="bahasa indonesia indonesian id">Bahasa Indonesia</a></li><li><a href="/ur/" lang="ur" data-lang="ur" data-names="اردو urdu ur">اردو</a></li><li><a href="/ru/" lang="ru" data-lang="ru" data-names="русский russian ru">Русский</a></li><li><a href="/de/" lang="de" data-lang="de" data-names="deutsch german de">Deutsch</a></li><li><a href="/ja/" lang="ja" data-lang="ja" data-names="日本語 japanese ja">日本語</a></li><li><a href="/pa/" lang="pa" data-lang="pa" data-names="ਪੰਜਾਬੀ punjabi pa">ਪੰਜਾਬੀ</a></li><li><a href="/mr/" lang="mr" data-lang="mr" data-names="मराठी marathi mr">मराठी</a></li><li><a href="/vi/" lang="vi" data-lang="vi" data-names="tiếng việt vietnamese vi">Tiếng Việt</a></li><li><a href="/te/" lang="te" data-lang="te" data-names="తెలుగు telugu te">తెలుగు</a></li><li><a href="/tr/" lang="tr" data-lang="tr" data-names="türkçe turkish tr">Türkçe</a></li><li><a href="/tl/" lang="tl" data-lang="tl" data-names="filipino filipino tl">Filipino</a></li><li><a href="/ta/" lang="ta" data-lang="ta" data-names="தமிழ் tamil ta">தமிழ்</a></li><li><a href="/fa/" lang="fa" data-lang="fa" data-names="فارسی persian fa">فارسی</a></li><li><a href="/ko/" lang="ko" data-lang="ko" data-names="한국어 korean ko">한국어</a></li><li><a href="/th/" lang="th" data-lang="th" data-names="ไทย thai th">ไทย</a></li><li><a href="/it/" lang="it" data-lang="it" data-names="italiano italian it">Italiano</a></li><li><a href="/gu/" lang="gu" data-lang="gu" data-names="ગુજરાતી gujarati gu">ગુજરાતી</a></li><li><a href="/kn/" lang="kn" data-lang="kn" data-names="ಕನ್ನಡ kannada kn">ಕನ್ನಡ</a></li><li><a href="/my/" lang="my" data-lang="my" data-names="မြန်မာ burmese my">မြန်မာ</a></li><li><a href="/pl/" lang="pl" data-lang="pl" data-names="polski polish pl">Polski</a></li><li><a href="/uk/" lang="uk" data-lang="uk" data-names="українська ukrainian uk">Українська</a></li><li><a href="/or/" lang="or" data-lang="or" data-names="ଓଡ଼ିଆ odia or">ଓଡ଼ିଆ</a></li><li><a href="/ml/" lang="ml" data-lang="ml" data-names="മലയാളം malayalam ml">മലയാളം</a></li></ul><p class="eph-lang0" hidden>कोई मेल नहीं</p></div></div><script src="/assets/edgepedia-lang.js?v=73a744f192" defer></script><div class="eph-acct" data-ep-acct data-ui="hi" data-base="https://translate.edgepedia.ai" data-t="{&quot;login&quot;:&quot;लॉगिन करें&quot;,&quot;aria&quot;:&quot;खाता&quot;,&quot;balance&quot;:&quot;{n} क्रेडिट&quot;,&quot;plans&quot;:&quot;योजनाएँ और क्रेडिट&quot;,&quot;signout&quot;:&quot;साइन आउट करें&quot;}"><button type="button" class="eph-acctb" data-acct-login>लॉगिन करें</button></div><link rel="stylesheet" href="/assets/edgepedia-translate.css?v=b272ed3911"><script src="/assets/edgepedia-account.js?v=c4bad7ba53" defer></script></header>
+<main>
+  <p class="crumbs"><span data-nosnippet><a href="/hi/edgepedia/topic/play">खेलकूद, खेल और मनोरंजन</a> <span class="ep-sep">/</span> <a href="/hi/edgepedia/topic/play.digital">वीडियो गेम और डिजिटल खेल</a> <span class="ep-sep">/</span> <a href="/hi/edgepedia/topic/play.digital.games">गेम और गेमप्ले</a> <span class="ep-sep">/</span> <a href="/hi/edgepedia/topic/play.digital.games.titles">अलग-अलग गेम</a> <span class="ep-sep">/</span> <a href="/hi/edgepedia/topic/play.digital.games.titles.titles.pc">PC और कंप्यूटर प्लेटफॉर्म के अलग-अलग गेम</a> <span class="ep-sep">/</span> <a href="/hi/edgepedia/topic/play.digital.games.titles.titles.pc.shooter-game-titles">शूटर गेम</a> <span class="ep-sep">/</span> <a href="/hi/edgepedia/topic/play.digital.games.titles.titles.pc.shooter-game-titles.science-fiction-and-fantasy-shooters">विज्ञान-कथा और फैंटेसी शूटर गेम</a></span></p>
+  <article lang="hi" dir="ltr" class="ep-translated">
+    <div class="tagline" data-nosnippet lang="hi" dir="ltr"><span class="chip">सामान्य · Edgepedia</span><time datetime="2026-09-17">17 सितंबर 2026</time><span>6 मिनट पठन</span><a class="ep-dl" href="/hi/%E0%A4%AE%E0%A5%87%E0%A4%95%E0%A4%B5%E0%A5%89%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%B0-5-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A5%88%E0%A4%A8%E0%A5%8D%E0%A4%B8.md?download=1" rel="nofollow" download="मेकवॉरियर-5-क्लैन्स.md" title="डाउनलोड करें (.md)" aria-label="डाउनलोड करें (.md)"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M8 2v8m-3.5-3.5L8 10l3.5-3.5M3 13h10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a><button type="button" class="ep-share" data-ep-share data-share-label="शेयर करें" data-copied-label="कॉपी हो गया" title="शेयर करें" aria-label="शेयर करें"><span data-ep-share-icon aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M8 2.2v7.3M5 5.2 8 2.2l3 3M3 9.5v3a1.2 1.2 0 0 0 1.2 1.2h7.6A1.2 1.2 0 0 0 13 12.5v-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="ep-share-txt"><span data-ep-share-label>शेयर करें</span><span class="ep-share-ph" aria-hidden="true">शेयर करें</span><span class="ep-share-ph" aria-hidden="true">कॉपी हो गया</span></span></button></div>
+    <h1>मेकवॉरियर 5: क्लैन्स</h1>
+    <p class="ep-ft-orig" data-nosnippet><a href="/mechwarrior-5-clans" hreflang="en" data-lang="en">अंग्रेज़ी मूल पढ़ें</a></p>
+    <script>(function(){var p="/mechwarrior-5-clans",a=document.currentScript&&document.currentScript.previousElementSibling&&document.currentScript.previousElementSibling.querySelector('a[data-lang="en"]');if(!a)return;function go(e){if(!e.target||!a.contains(e.target))return;if(e.type==='keydown'&&e.key!=='Enter')return;e.stopPropagation();var h=a.getAttribute('href')||'';if(h===p||(a.pathname===p&&!/[?&]ui=en(?:&|$)/.test(a.search||'')))a.setAttribute('href',p+'?ui='+'en');}['mousedown','auxclick','contextmenu','touchstart','click','keydown'].forEach(function(t){window.addEventListener(t,go,true);});}());</script>
+      <p><strong>मेकवॉरियर 5: क्लैन्स</strong> <a href="/hi/%E0%A4%AC%E0%A5%88%E0%A4%9F%E0%A4%B2%E0%A4%9F%E0%A5%87%E0%A4%95">बैटलटेक</a> की दुनिया पर आधारित एक स्वतंत्र मेक-युद्ध वीडियो गेम है, जिसे पिरान्हा गेम्स इंक. ने विकसित और प्रकाशित किया। यह 16 अक्टूबर 2024 को <a href="/hi/%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%87%E0%A4%B6%E0%A4%A8-5">प्लेस्टेशन 5</a>, एक्सबॉक्स सीरीज़ S|X और पीसी के लिए जारी हुआ।<sup><a href="https://www.youtube.com/watch?v=yCGOHQSEaYE" rel="nofollow noopener">1</a></sup><sup> • </sup><sup><a href="https://www.mw5clans.com/news/2024/09/116-clans-release-date-update" rel="nofollow noopener">22</a></sup> यह मेकवॉरियर 5: मर्सेनरीज़ (2020) की अगली कड़ी है। इसमें शृंखला के भाड़े के सैनिकों वाले खुली दुनिया के खेल की जगह एक रैखिक, कथानक-प्रधान अभियान है, जो 3049 के क्लैन आक्रमण के दौरान हमलावर क्लैन स्मोक जैगुआर के नजरिए से खेला जाता है। यह आक्रमण बैटलटेक के टेबलटॉप खेल की कथा-परंपरा में एक निर्णायक मोड़ है।<sup><a href="https://www.pcgamer.com/games/action/mechwarrior-5-clans-review/" rel="nofollow noopener">2</a></sup><sup> • </sup><sup><a href="https://www.pcgamer.com/games/sim/how-mechwarrior-5-clans-is-bringing-a-narrative-focus-and-intricate-handcrafted-missions-back-to-the-storied-series/" rel="nofollow noopener">3</a></sup></p>
+      <div class="table-wrap"><table><thead><tr><th>मुख्य तथ्य</th><th>विवरण</th></tr></thead><tbody><tr><td>रिलीज़</td><td>आधिकारिक रिलीज़ डेट ट्रेलर के अनुसार 16 अक्टूबर 2024; पीसी गेमर की समीक्षा में भी यही तारीख दी गई है।<sup><a href="https://www.mw5clans.com/news/2024/09/116-clans-release-date-update" rel="nofollow noopener">22</a></sup><sup> • </sup><sup><a href="https://www.youtube.com/watch?v=yCGOHQSEaYE" rel="nofollow noopener">1</a></sup><sup> • </sup><sup><a href="https://www.pcgamer.com/games/action/mechwarrior-5-clans-review/" rel="nofollow noopener">2</a></sup></td></tr><tr><td>प्लेटफ़ॉर्म</td><td>प्लेस्टेशन 5, एक्सबॉक्स सीरीज़ S</td><td>X और पीसी; 1 से 5 खिलाड़ियों के लिए क्रॉस-प्ले सहकारी खेल।<sup><a href="https://www.youtube.com/watch?v=yCGOHQSEaYE" rel="nofollow noopener">1</a></sup></td></tr><tr><td>कथाभूमि</td><td>योद्धा जेडन के नेतृत्व में क्लैन स्मोक जैगुआर की पाँच मेकों वाली एक नौसिखिया स्टार प्रशिक्षण से निकलकर 3049 के क्लैन आक्रमण में भाग लेती है।<sup><a href="https://www.pcgamer.com/games/sim/how-mechwarrior-5-clans-is-bringing-a-narrative-focus-and-intricate-handcrafted-missions-back-to-the-storied-series/" rel="nofollow noopener">3</a></sup><sup> • </sup><sup><a href="https://www.worthplaying.com/article/2024/10/16/reviews/143868-pc-review-mechwarrior-5-clans/" rel="nofollow noopener">4</a></sup></td></tr><tr><td>समीक्षा के समय कीमत</td><td>49.99 डॉलर / 41.99 पाउंड<sup><a href="https://www.pcgamer.com/games/action/mechwarrior-5-clans-review/" rel="nofollow noopener">2</a></sup></td></tr><tr><td>समीक्षकीय प्रतिक्रिया</td><td>प्रकाशक एनैड ग्लोबल 7 की 2024 की तीसरी तिमाही की रिपोर्ट के अनुसार मेटाक्रिटिक रेटिंग 79, जबकि मेकवॉरियर 5: मर्सेनरीज़ की 73 थी।<sup><a href="https://storage.mfn.se/a/enad-global-7/6dd93338-6a7a-4330-ae33-25ef45766109/q3-2024-investor-presentation-v-11.pdf" rel="nofollow noopener">5</a></sup></td></tr><tr><td>इंजन</td><td>अनरियल इंजन 5, जिसमें बारीक परिवेश और गतिशील विध्वंस है।<sup><a href="https://mw5clans.com/" rel="nofollow noopener">6</a></sup></td></tr><tr><td>व्यावसायिक नतीजा</td><td>अपेक्षा से कम बिक्री के बाद चौथी तिमाही में बही मूल्य में 6.84 करोड़ स्वीडिश क्रोनर की कटौती की गई।<sup><a href="https://attachment.news.eu.nasdaq.com/ae926742730e1d69b09f81a5dc997f4ce" rel="nofollow noopener">7</a></sup></td></tr></tbody></table></div>
+      <h2>परिवेश और कहानी</h2>
+      <p>अभियान क्लैन स्मोक जैगुआर की एक स्टार—पाँच मेकों के दस्ते—पर केंद्रित है और योद्धाओं के प्रशिक्षण की समाप्ति से लेकर 3049 के क्लैन आक्रमण में उनकी भागीदारी तक की कहानी कहता है।<sup><a href="https://www.pcgamer.com/games/sim/how-mechwarrior-5-clans-is-bringing-a-narrative-focus-and-intricate-handcrafted-missions-back-to-the-storied-series/" rel="nofollow noopener">3</a></sup> खिलाड़ी का पात्र जेडन है, जो पाँच मेक पायलटों की इस स्टार का नेता है।<sup><a href="https://www.worthplaying.com/article/2024/10/16/reviews/143868-pc-review-mechwarrior-5-clans/" rel="nofollow noopener">4</a></sup> मुख्य पात्र अपने क्लैन के प्रजनन कार्यक्रम की आनुवंशिक अभियांत्रिकी से पैदा किए गए हैं और सौ प्रयोगों वाले एक सिबको में जीवित बचे लोग हैं। कहानी मानवता के बारे में क्लैन की कठोर अवधारणा के नाम पर <a href="/hi/%E0%A4%87%E0%A4%A8%E0%A4%B0-%E0%A4%B8%E0%A5%8D%E0%A4%AB%E0%A5%80%E0%A4%AF%E0%A4%B0">इनर स्फीयर</a> को फिर से जीतने की नैतिकता पर सवाल उठाती है।<sup><a href="https://www.pcgamer.com/games/action/mechwarrior-5-clans-review/" rel="nofollow noopener">2</a></sup><sup> • </sup><sup><a href="https://arstechnica.com/gaming/2024/10/i-tried-to-get-into-mechwarrior-5-clans-as-a-newcomer-but-its-for-the-fans/" rel="nofollow noopener">8</a></sup></p>
+      <aside class="promo" aria-label="EdgeChat के बारे में" lang="hi" dir="ltr"><div data-nosnippet data-promo></div></aside>
+      <script>document.currentScript.previousElementSibling.firstElementChild.innerHTML = "\n        \u003cp>Edgepedia लेखों का एक निःशुल्क, सुव्यवस्थित संग्रह है, जिसे Biostate AI लिखता और अद्यतन रखता है। अपने डिवाइस पर EdgeChat ऐप के ज़रिए Edgepedia के लेख ब्राउज़ करें और खोजें।\u003c/p>\n        \u003ca class=\"promo-cta\" href=\"/download\">अपने डिवाइस पर EdgeChat मुफ़्त डाउनलोड करें\u003cspan aria-hidden=\"true\"> ↗\u003c/span>\u003c/a>\n      ";</script>
+      <p>यह गेम शृंखला में कुछ नया करने की कोशिश करता है: बैटलटेक के उपन्यासों जैसी कहानी, जो मोशन-कैप्चर सिनेमाई दृश्यों के जरिए रोबोटों के भीतर और उनके पीछे मौजूद मानवीय पात्रों पर केंद्रित है। <a href="/hi/%E0%A4%AA%E0%A5%80%E0%A4%B8%E0%A5%80-%E0%A4%97%E0%A5%87%E0%A4%AE%E0%A4%B0">पीसी गेमर</a> के समीक्षक को कहानी इतनी आकर्षक लगी कि उन्होंने उसे अंत तक पूरा किया, हालांकि उन्होंने संवाद के कभी-कभी बनावटी लगने और चेहरे के एनीमेशन में अनकैनी वैली प्रभाव का जिक्र भी किया।<sup><a href="https://www.pcgamer.com/games/action/mechwarrior-5-clans-review/" rel="nofollow noopener">2</a></sup> स्मोक जैगुआर को ऐसे क्लैन के रूप में दिखाया गया है जिसे व्यापक रूप से सैन्यवादी क्लैन समाजों में सबसे रूढ़िवादी, पूर्वाग्रही और दमनकारी माना जाता है। क्लैन के आदर्शों और जिन संस्कृतियों पर वह आक्रमण करता है, उनके बीच का टकराव कथा का बहुत-सा मसाला देता है।<sup><a href="https://www.pcgamer.com/games/action/mechwarrior-5-clans-review/" rel="nofollow noopener">2</a></sup></p>
+      <h2>खेल की कार्यप्रणाली</h2>
+      <p>खेल का अधिकांश समय लगभग 25 से 100 टन की युद्ध मशीनों, बैटलमेकों, को चलाते हुए इनर स्फीयर की सेनाओं से लड़ने में बीतता है। क्लैन की भाषा में इन्हें “स्फेरॉइड” कहा जाता है; इन सेनाओं में मेक, जमीनी वाहन, विमान और हथियारबंद ड्रॉपशिप शामिल हैं।<sup><a href="https://www.pcgamer.com/games/sim/with-mechwarrior-5-clans-mechwarrior-is-so-extremely-back-again/" rel="nofollow noopener">9</a></sup><sup> • </sup><sup><a href="https://www.pcgamer.com/games/action/mechwarrior-5-clans-review/" rel="nofollow noopener">2</a></sup> क्लैन के मेक उन्नत मशीनें हैं, जो इनर स्फीयर द्वारा मैदान में उतारी जाने वाली मशीनों से कहीं आगे हैं, और दस्ते के मिशनों में अक्सर खिलाड़ी के पाँच मेकों को अपनी संख्या से कई गुना अधिक दुश्मनों का सामना करना पड़ता है।<sup><a href="https://www.pcgamer.com/games/action/mechwarrior-5-clans-review/" rel="nofollow noopener">2</a></sup></p>
+      <p><strong>दस्ते की कमान और अनुकूलन।</strong> खिलाड़ी कमांड व्हील के जरिए कृत्रिम बुद्धिमत्ता से संचालित अपने चार साथियों को आदेश देता है और बैटलग्रिड की मदद से ऊपर से देखने वाले परिप्रेक्ष्य में स्टार का निर्देशन कर सकता है। बैटलग्रिड वास्तविक समय की रणनीति वाले इंटरफ़ेस की तरह काम करता है; खिलाड़ी समूह के किसी भी मेक का सीधा नियंत्रण भी अपने हाथ में ले सकता है।<sup><a href="https://www.worthplaying.com/article/2024/10/16/reviews/143868-pc-review-mechwarrior-5-clans/" rel="nofollow noopener">4</a></sup><sup> • </sup><sup><a href="https://cogconnected.com/review/mechwarrior-5-clans-review/" rel="nofollow noopener">10</a></sup> मिशनों के बीच खिलाड़ी चालक दल का प्रबंधन करते हैं, मेक आवंटित करते हैं, हथियार बदलते हैं और युद्ध से बरामद सामग्री की मदद से उन्नयनों पर शोध करते हैं। यह सब क्लैन की शैली में बनी मेकलैब में होता है, जिसका केंद्र ओम्निमेक का विन्यास है।<sup><a href="https://cogconnected.com/review/mechwarrior-5-clans-review/" rel="nofollow noopener">10</a></sup><sup> • </sup><sup><a href="https://mw5clans.com/" rel="nofollow noopener">6</a></sup> समीक्षकों की इस व्यवस्था पर राय अलग-अलग थी: पीसी गेमर ने सरल बनाए गए आधुनिक विकल्पों के साथ उन बारीक बदलावों की भी प्रशंसा की जिनकी HOTAS—थ्रॉटल और स्टिक वाले उड़ान-नियंत्रण सेटअप—का उपयोग करने वाले खिलाड़ी अपेक्षा करते हैं। वहीं वर्थप्लेइंग को मेकलैब इतनी सीमित लगी कि हथियार-सज्जा में सार्थक बदलाव करना शायद ही कभी फायदेमंद महसूस हुआ।<sup><a href="https://www.pcgamer.com/games/action/mechwarrior-5-clans-review/" rel="nofollow noopener">2</a></sup><sup> • </sup><sup><a href="https://www.worthplaying.com/article/2024/10/16/reviews/143868-pc-review-mechwarrior-5-clans/" rel="nofollow noopener">4</a></sup> पायलट की प्रगति प्रणाली और मेक के अनुभव-अंक से मिलने वाले उन्नयन मिशनों के बीच पायलटों और मशीनों की क्षमता बढ़ाते हैं।<sup><a href="https://mw5clans.com/" rel="nofollow noopener">6</a></sup><sup> • </sup><sup><a href="https://mw5clans.com/downloads/Mechwarrior5-CLANS-game-manual.pdf" rel="nofollow noopener">11</a></sup></p>
+      <p>यह गेम तीनों प्लेटफ़ॉर्मों पर 1 से 5 खिलाड़ियों के लिए क्रॉस-प्ले सहकारी खेल की सुविधा देता है। साथ खेलने वाले खिलाड़ियों को मिशन चुनने, पात्रों के अनुकूलन, शोध, बाज़ार और मेक हैंगरों तक पूरी पहुँच मिलती है।<sup><a href="https://www.youtube.com/watch?v=cuORqjXoRhE" rel="nofollow noopener">12</a></sup><sup> • </sup><sup><a href="https://www.pcgamer.com/games/action/mechwarrior-5-clans-review/" rel="nofollow noopener">2</a></sup></p>
+      <h2>विकास और रिलीज़</h2>
+      <p>वैंकूवर स्थित स्टूडियो पिरान्हा गेम्स, जिसने मेकवॉरियर ऑनलाइन और मेकवॉरियर 5: मर्सेनरीज़ बनाए थे, ने जून 2024 में रिलीज़ की तारीख घोषित की और उसी साल अक्टूबर में <a href="/hi/%E0%A4%85%E0%A4%A8%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%B2-%E0%A4%87%E0%A4%82%E0%A4%9C%E0%A4%A8-5">अनरियल इंजन 5</a> पर बना यह गेम पूरी तरह स्वतंत्र शीर्षक के रूप में जारी किया।<sup><a href="https://www.youtube.com/watch?v=yCGOHQSEaYE" rel="nofollow noopener">1</a></sup><sup> • </sup><sup><a href="https://www.pcgamer.com/games/action/how-a-trio-of-canadian-modders-stumbled-into-making-an-official-die-hard-game-ive-had-projects-disappear-that-had-10-times-the-promise-that-this-did/" rel="nofollow noopener">13</a></sup><sup> • </sup><sup><a href="https://mw5clans.com/" rel="nofollow noopener">6</a></sup> स्टूडियो के अनुसार उसका लक्ष्य मर्सेनरीज़ की प्रक्रियात्मक रूप से तैयार सामग्री के विपरीत, इस पुरानी और प्रतिष्ठित शृंखला में कथा पर ध्यान और जटिल, हाथ से गढ़े गए मिशनों को वापस लाना था।<sup><a href="https://www.pcgamer.com/games/sim/how-mechwarrior-5-clans-is-bringing-a-narrative-focus-and-intricate-handcrafted-missions-back-to-the-storied-series/" rel="nofollow noopener">3</a></sup></p>
+      <h2>डाउनलोड करने योग्य सामग्री</h2>
+      <p>रिलीज़ के बाद पिरान्हा ने इस गेम के लिए डीएलसी बनाना शुरू किया।<sup><a href="https://attachment.news.eu.nasdaq.com/af0df64a28091ea51bf9d74c7cac90822" rel="nofollow noopener">14</a></sup> पहला विस्तार, <strong>मेकवॉरियर 5: क्लैन्स - घोस्ट बेयर: फ्लैश स्टॉर्म</strong> (मई 2025, 20 डॉलर / 16.75 पाउंड), 12 मिशनों का एक अभियान जोड़ता है। इसमें खिलाड़ी औद्योगिक दुनिया अलशैन के लिए लड़ते हुए क्लैन घोस्ट बेयर की सिल्वररूट केशिक के मेक चलाते हैं। इसमें कक्षीय युद्ध और कमांड जहाज़ ग्रिज़ली की बाहरी सतह पर लड़ाई भी शामिल है। यह आठ नए, चलाने योग्य मेक जोड़ता है: ओम्निमेक नाइट गायर, एबन जैगुआर, फायर मॉथ और हंट्समैन, तथा बैटलमेक कोडिएक (100 टन), जेनर IIC (35 टन), हंचबैक IIC (50 टन) और राइफलमैन IIC (65 टन)। इन्हें विस्तारित मेकलैब में इस्तेमाल किया जा सकता है, जहाँ इंजन बदलने की सुविधा भी है।<sup><a href="https://www.pcgamer.com/games/action/mechwarrior-5s-beefy-story-expansion-is-out-and-it-has-the-most-videogame-title-ive-ever-had-the-pleasure-to-read/" rel="nofollow noopener">15</a></sup></p>
+      <p>दूसरा विस्तार, <strong>वुल्व्स ऑफ टुकैयड</strong> (4 दिसंबर 2025), खिलाड़ियों को 20 मिशनों के अभियान में नताशा केरेंस्की की वुल्फ स्पाइडर्स की भूमिका देता है, जबकि कॉमस्टार क्लैन के खतरे का सामना करता है।<sup><a href="https://store.steampowered.com/dlc/2000890/MechWarrior_5_Clans/" rel="nofollow noopener">16</a></sup> डीएलसी के साथ आए फरवरी 2026 के एक पैच ने ऐरो IV तोपखाना प्रणाली की गड़बड़ियाँ ठीक कीं, <a href="/hi/%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A5%82-%E0%A4%97%E0%A5%87%E0%A4%AE-%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%B8">न्यू गेम प्लस</a> में उपलब्ध मेकों के समूह में बदलाव किया और डिजिटल एक्स्ट्राज़ के मालिकों के लिए वुल्व्स ऑफ टुकैयड की आर्ट बुक की सामग्री जोड़ी।<sup><a href="https://forum.mw5mercs.com/news/2026/02/180-mw5-clans-patch-notes-and-update" rel="nofollow noopener">17</a></sup> तीसरा डीएलसी, ऐशेज़ एंड असेंशन, 6 अक्टूबर 2026 को जारी हुआ।<sup><a href="https://mw5clans.com/" rel="nofollow noopener">6</a></sup></p>
+      <h2>समीक्षकीय प्रतिक्रिया और व्यावसायिक प्रदर्शन</h2>
+      <p>समीक्षकीय प्रतिक्रिया सकारात्मक थी। एनैड ग्लोबल 7 की 2024 की तीसरी तिमाही की निवेशक रिपोर्ट के अनुसार गेम की मेटाक्रिटिक रेटिंग 79 थी, जबकि मेकवॉरियर 5: मर्सेनरीज़ की 73 थी।<sup><a href="https://storage.mfn.se/a/enad-global-7/6dd93338-6a7a-4330-ae33-25ef45766109/q3-2024-investor-presentation-v-11.pdf" rel="nofollow noopener">5</a></sup> पीसी गेमर ने इसे 82% अंक दिए और इसे “संघर्षरत युवा योद्धाओं की एक सशक्त कहानी, जिसके साथ इसका प्रतिष्ठित, भारी-भरकम मेक युद्ध अपने अब तक के सबसे अच्छे रूप में है” बताया।<sup><a href="https://www.pcgamer.com/games/action/mechwarrior-5-clans-review/" rel="nofollow noopener">2</a></sup> आईजीएन की समीक्षा ने उत्कृष्ट मिशनों और शानदार कहानी कहने के ढंग की प्रशंसा की, हालांकि यह भी कहा कि रिलीज़ के बाद पैच के जरिए इसकी समस्याएँ ठीक करनी होंगी।<sup><a href="https://www.metacritic.com/game/mechwarrior-5-clans/critic-reviews/?platform=pc" rel="nofollow noopener">18</a></sup> आम आलोचनाओं में कंसोल पर पल-पल का जमीनी युद्ध एकरस लगना, दस्ते को आदेश देने की झंझट भरी व्यवस्था—जिसमें खेल रोककर आदेश नहीं दिए जा सकते—और कृत्रिम बुद्धिमत्ता से संचालित साथियों का खराब निशाना शामिल थे।<sup><a href="https://www.pushsquare.com/reviews/ps5/mechwarrior-5-clans" rel="nofollow noopener">19</a></sup><sup> • </sup><sup><a href="https://cogconnected.com/review/mechwarrior-5-clans-review/" rel="nofollow noopener">10</a></sup><sup> • </sup><sup><a href="https://steammaho.com/app/2000890" rel="nofollow noopener">20</a></sup> नए खिलाड़ियों को ध्यान में रखकर की गई <a href="/hi/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%B8-%E0%A4%9F%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%A8%E0%A4%BF%E0%A4%95%E0%A4%BE">आर्स टेक्निका</a> की समीक्षा का निष्कर्ष था कि यह गेम पहली बार खेलने वालों के बजाय पहले से मेक के प्रशंसकों के लिए बनाया गया है।<sup><a href="https://arstechnica.com/gaming/2024/10/i-tried-to-get-into-mechwarrior-5-clans-as-a-newcomer-but-its-for-the-fans/" rel="nofollow noopener">8</a></sup></p>
+      <p>व्यावसायिक दृष्टि से गेम का प्रदर्शन अपेक्षा से कम रहा। एनैड ग्लोबल 7 ने कहा कि गुणवत्ता और मेटाक्रिटिक अंक अपेक्षाओं से अधिक थे, लेकिन व्यावसायिक लाभ वैसा नहीं हुआ, और उसने चौथी तिमाही में गेम के शेष बही मूल्य में 6.84 करोड़ स्वीडिश क्रोनर की कटौती की।<sup><a href="https://attachment.news.eu.nasdaq.com/ae926742730e1d69b09f81a5dc997f4ce" rel="nofollow noopener">7</a></sup> प्रकाशक ने कहा कि गेम “नए दर्शकों तक पहुँचने और अपने मूल दर्शक-वर्ग को अपेक्षा के अनुरूप बढ़ाने में विफल रहा और इसलिए बिक्री के आवश्यक लक्ष्य पूरे नहीं कर पाया।”<sup><a href="https://www.pcgamer.com/gaming-industry/mechwarrior-studio-piranha-games-lays-off-30-percent-of-its-employees/" rel="nofollow noopener">21</a></sup> पिरान्हा गेम्स ने रिलीज़ के कुछ महीने बाद जनवरी 2025 में 38 कर्मचारियों को निकाला और अप्रैल 2026 में 17 और कर्मचारियों, यानी स्टूडियो के लगभग 30% कर्मचारियों, की छँटनी की, हालांकि डीएलसी पर काम जारी रहा।<sup><a href="https://www.pcgamer.com/gaming-industry/mechwarrior-studio-piranha-games-lays-off-30-percent-of-its-employees/" rel="nofollow noopener">21</a></sup></p>
+      <section class="ep-related" aria-label="संबंधित लेख"><h2 lang="hi" dir="ltr">संबंधित लेख</h2><ul lang="hi" dir="ltr">
+        <li><a href="/hi/%E0%A4%A6-%E0%A4%AB%E0%A4%BC%E0%A4%B0%E0%A5%8D%E0%A4%B8%E0%A5%8D%E0%A4%9F-%E0%A4%A1%E0%A4%BF%E0%A4%B8%E0%A5%87%E0%A4%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%9F">द फ़र्स्ट डिसेंडेंट</a><span class="ep-rel-snip">द फ़र्स्ट डिसेंडेंट (퍼스트 디센던트) एक निःशुल्क थर्ड-पर्सन सहकारी ऐक्शन आरपीजी लूटर शूटर है, जिसे…</span></li>
+        <li><a href="/hi/%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%AB%E0%A5%8D%E0%A4%B2%E0%A5%8B%E0%A4%B0-3">किलिंग फ्लोर 3</a><span class="ep-rel-snip">किलिंग फ्लोर 3 एक सहकारी फर्स्ट-पर्सन शूटर है, जिसे ट्रिपवायर इंटरैक्टिव ने विकसित और प्रकाशित…</span></li>
+        <li><a href="/hi/%E0%A4%AC%E0%A5%89%E0%A4%B0%E0%A5%8D%E0%A4%A1%E0%A4%B0%E0%A4%B2%E0%A5%88%E0%A4%82%E0%A4%A1%E0%A5%8D%E0%A4%B8-4">बॉर्डरलैंड्स 4</a><span class="ep-rel-snip">बॉर्डरलैंड्स 4 प्रथम-पुरुष दृष्टिकोण वाला लूट और गोलीबारी का खेल है, जिसे गियरबॉक्स सॉफ्टवेयर ने…</span></li>
+        <li><a href="/hi/%E0%A4%B9%E0%A4%BE%E0%A4%88-%E0%A4%91%E0%A4%A8-%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AB%E0%A4%BC-2">हाई ऑन लाइफ़ 2</a><span class="ep-rel-snip">हाई ऑन लाइफ़ 2 एक हास्यप्रधान फ़र्स्ट-पर्सन शूटर गेम है, जिसे स्क्वांच गेम्स ने विकसित और प्रकाशित…</span></li>
+        <li><a href="/hi/%E0%A4%8F%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A4%A8-%E0%A4%B9%E0%A5%8B%E0%A4%AE%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%A1-%E0%A4%87%E0%A4%A8%E0%A4%B5%E0%A5%87%E0%A4%9C%E0%A4%BC%E0%A4%A8">एलियन होमिनिड इनवेज़न</a><span class="ep-rel-snip">एलियन होमिनिड इनवेज़न एक सहकारी रन-ऐंड-गन वीडियो गेम है, जिसे द बेहेमोथ ने विकसित और प्रकाशित किया…</span></li>
+      </ul></section>
+      <h2 lang="en" dir="ltr">References</h2>
+      <ol lang="en" dir="ltr"><li><a href="https://www.youtube.com/watch?v=yCGOHQSEaYE" rel="nofollow noopener">MechWarrior 5: CLANS Release Date Reveal Trailer, GameSpot Trailers (YouTube)</a></li><li><a href="https://www.pcgamer.com/games/action/mechwarrior-5-clans-review/" rel="nofollow noopener">Mechwarrior 5: Clans review, PC Gamer (Jonathan Bolding, 16 October 2024)</a></li><li><a href="https://www.pcgamer.com/games/sim/how-mechwarrior-5-clans-is-bringing-a-narrative-focus-and-intricate-handcrafted-missions-back-to-the-storied-series/" rel="nofollow noopener">How MechWarrior 5: Clans is bringing a narrative focus and intricate, handcrafted missions back to the storied series, PC Gamer (Ted Litchfield)</a></li><li><a href="https://www.worthplaying.com/article/2024/10/16/reviews/143868-pc-review-mechwarrior-5-clans/" rel="nofollow noopener">PC Review - 'Mechwarrior 5: Clans', Worthplaying</a></li><li><a href="https://storage.mfn.se/a/enad-global-7/6dd93338-6a7a-4330-ae33-25ef45766109/q3-2024-investor-presentation-v-11.pdf" rel="nofollow noopener">EG7 Q3 2024 Interim Report</a></li><li><a href="https://mw5clans.com/" rel="nofollow noopener">MechWarrior 5: Clans official site</a></li><li><a href="https://attachment.news.eu.nasdaq.com/ae926742730e1d69b09f81a5dc997f4ce" rel="nofollow noopener">Enad Global 7 write-down announcement, Nasdaq attachment</a></li><li><a href="https://arstechnica.com/gaming/2024/10/i-tried-to-get-into-mechwarrior-5-clans-as-a-newcomer-but-its-for-the-fans/" rel="nofollow noopener">MechWarrior 5: Clans is supposed to be newbie-friendly, and I put it to the test, Ars Technica</a></li><li><a href="https://www.pcgamer.com/games/sim/with-mechwarrior-5-clans-mechwarrior-is-so-extremely-back-again/" rel="nofollow noopener">With Mechwarrior 5: Clans, MechWarrior is so extremely back (again), PC Gamer</a></li><li><a href="https://cogconnected.com/review/mechwarrior-5-clans-review/" rel="nofollow noopener">MechWarrior 5: Clans Review - Battlefield Drama, Cogconnected</a></li><li><a href="https://mw5clans.com/downloads/Mechwarrior5-CLANS-game-manual.pdf" rel="nofollow noopener">MW5: Clans Game Manual, Piranha Games</a></li><li><a href="https://www.youtube.com/watch?v=cuORqjXoRhE" rel="nofollow noopener">mechwarrior 5:clans - release date reveal trailer - youtube</a></li><li><a href="https://www.pcgamer.com/games/action/how-a-trio-of-canadian-modders-stumbled-into-making-an-official-die-hard-game-ive-had-projects-disappear-that-had-10-times-the-promise-that-this-did/" rel="nofollow noopener">How a trio of Canadian modders stumbled into making an official Die Hard game, PC Gamer</a></li><li><a href="https://attachment.news.eu.nasdaq.com/af0df64a28091ea51bf9d74c7cac90822" rel="nofollow noopener">MW5 Clans DLCs, Enad Global 7 disclosure, Nasdaq attachment</a></li><li><a href="https://www.pcgamer.com/games/action/mechwarrior-5s-beefy-story-expansion-is-out-and-it-has-the-most-videogame-title-ive-ever-had-the-pleasure-to-read/" rel="nofollow noopener">MechWarrior 5's beefy story expansion is out, PC Gamer (Rick Lane, 11 May 2025)</a></li><li><a href="https://store.steampowered.com/dlc/2000890/MechWarrior_5_Clans/" rel="nofollow noopener">Steam DLC Page: MechWarrior 5: Clans</a></li><li><a href="https://forum.mw5mercs.com/news/2026/02/180-mw5-clans-patch-notes-and-update" rel="nofollow noopener">MW5 Clans Patch Notes and Update, February 2026, Piranha Games forum</a></li><li><a href="https://www.metacritic.com/game/mechwarrior-5-clans/critic-reviews/?platform=pc" rel="nofollow noopener">MechWarrior 5: Clans critic reviews (PC), Metacritic</a></li><li><a href="https://www.pushsquare.com/reviews/ps5/mechwarrior-5-clans" rel="nofollow noopener">Mini Review: MechWarrior 5: Clans (PS5), Push Square</a></li><li><a href="https://steammaho.com/app/2000890" rel="nofollow noopener">MechWarrior 5: Clans, SteamMaho</a></li><li><a href="https://www.pcgamer.com/gaming-industry/mechwarrior-studio-piranha-games-lays-off-30-percent-of-its-employees/" rel="nofollow noopener">MechWarrior studio Piranha Games lays off 30% of its employees, PC Gamer (2 April 2026)</a></li><li><a href="https://www.mw5clans.com/news/2024/09/116-clans-release-date-update" rel="nofollow noopener">MechWarrior 5: Clans, mw5clans.com</a></li></ol>
+      <hr lang="en" dir="ltr">
+      <p lang="en" dir="ltr"><span data-nosnippet><em><span class="ep-wdate">Initially written Sep 17, 2026 · </span>Reviewed: Sep 30, 2026; Oct 21, 2026 · Edited: Sep 30, 2026; Oct 11, 2026; Oct 15, 2026; Oct 21, 2026; Oct 25, 2026</em></span></p>
+    <div class="ep-end" data-ep-id="epqkp16pvq" data-ep-node="play.digital.games.titles.titles.pc.shooter-game-titles.science-fiction-and-fantasy-shooters" data-ep-label="Science fiction and fantasy shooters" aria-hidden="true" style="height:1px"></div>
+    <section class="ep-notes" aria-label="आपके नोट्स" hidden data-nosnippet data-hj-suppress><p class="ep-eyebrow">आपके नोट्स</p><div class="ep-notes-list"></div><div class="ep-note-new"><textarea rows="1" placeholder="नोट जोड़ें" aria-label="नोट जोड़ें" data-hj-suppress></textarea><button type="button" class="ep-note-send" aria-label="नोट सहेजें" disabled><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 12V2M2.5 6.5 7 2l4.5 4.5"/></svg></button></div></section>
+    <nav class="related" aria-label="Edgepedia में और लेख"><div data-nosnippet>
+      <h2 lang="hi" dir="ltr">विज्ञान-कथा और फैंटेसी शूटर गेम में और लेख</h2>
+      <ul>
+        <li><a href="/hi/%E0%A4%AE%E0%A5%87%E0%A4%9F%E0%A4%B2-%E0%A4%88%E0%A4%A1%E0%A4%A8">मेटल ईडन</a></li>
+        <li><a href="/hi/%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%B2-%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A4%B2%E0%A5%8D%E0%A4%B8">मार्वल राइवल्स</a></li>
+        <li><a href="/hi/%E0%A4%AE%E0%A5%87%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%8B-2039">मेट्रो 2039</a></li>
+        <li><a href="/hi/%E0%A4%AE%E0%A5%88%E0%A4%B0%E0%A4%BE%E0%A4%A5%E0%A4%A8-%E0%A4%B5%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B-%E0%A4%97%E0%A5%87%E0%A4%AE">मैराथन (वीडियो गेम)</a></li>
+        <li><a href="/hi/%E0%A4%93%E0%A4%A8%E0%A5%80-%E0%A4%B5%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B-%E0%A4%97%E0%A5%87%E0%A4%AE">ओनी (वीडियो गेम)</a></li>
+      </ul>
+    </div></nav>
+    <nav class="ep-ring" aria-label="निकटवर्ती लेख" data-nosnippet><span>‹ <a href="/hi/%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%B2-%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A4%B2%E0%A5%8D%E0%A4%B8" rel="prev">मार्वल राइवल्स</a></span><span><a href="/hi/%E0%A4%AE%E0%A5%87%E0%A4%9F%E0%A4%B2-%E0%A4%88%E0%A4%A1%E0%A4%A8" rel="next">मेटल ईडन</a> ›</span></nav>
+    <div class="report-row" data-nosnippet lang="hi" dir="ltr"><button type="button" class="report-btn" data-report aria-haspopup="dialog" aria-controls="reportDialog">त्रुटि बताएँ</button></div>
+    <p class="rights" lang="hi" dir="ltr"><span data-nosnippet>© 2026 Biostate AI. <a href="/hi/edgepedia/license">Edgepedia Community License</a> के तहत श्रेय देकर निःशुल्क उपयोग किया जा सकता है। <a href="/hi/developers#reference-cards">संदर्भ कार्ड एम्बेड करें</a>।</span></p>
+  </article>
+</main>
+<dialog class="report" id="reportDialog" aria-labelledby="reportTitle" data-nosnippet>
+  <form method="dialog" class="report-form" novalidate><div data-nosnippet>
+    <div class="report-head"><h2 id="reportTitle">त्रुटि बताएँ</h2><button type="button" class="report-close" data-report-close aria-label="बंद करें">×</button></div>
+    <p class="report-article">मेकवॉरियर 5: क्लैन्स</p>
+    <div class="report-body">
+      <div class="report-reasons" role="group" aria-label="क्या गलत है">
+        <button type="button" data-reason="factually_wrong" aria-pressed="false">तथ्य गलत हैं</button>
+        <button type="button" data-reason="wording_confusing" aria-pressed="false">भाषा अस्पष्ट है</button>
+        <button type="button" data-reason="missing_facts" aria-pressed="false">तथ्य छूट गए हैं</button>
+        <button type="button" data-reason="other" aria-pressed="false">अन्य</button>
+      </div>
+      <div class="report-side">
+        <label class="report-hint" for="reportComment">हमें और बताएँ (वैकल्पिक)</label>
+        <textarea id="reportComment" name="comment" maxlength="4000" placeholder="कोई वाक्य या उद्धरण मददगार होगा।"></textarea>
+        <div class="report-actions"><span class="report-hint" id="reportHint">कम से कम एक कारण चुनें।</span><button type="submit" class="report-submit" id="reportSubmit" disabled>रिपोर्ट भेजें</button></div>
+        <p class="report-status" id="reportStatus" aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="report-success" hidden><div class="report-check" aria-hidden="true">✓</div><h3>आपकी प्रतिक्रिया के लिए धन्यवाद</h3><p>आपकी रिपोर्ट मिल गई है।</p><button type="button" class="report-submit" data-report-done>हो गया</button></div>
+  </div></form>
+</dialog>
+<script>
+(function () {
+  var context = {"id":"report","opener":"[data-report]","heading":"त्रुटि बताएँ","needReason":true,"needText":false,"hintPick":"कम से कम एक कारण चुनें।","hintText":"","submitLabel":"रिपोर्ट भेजें","title":"Edgepedia: मेकवॉरियर 5: क्लैन्स","titlePrefix":"","titleFallback":"","head":"Reader report on an Edgepedia article.","reasonsName":"What is wrong","tail":"Article: https://www.edgepedia.org/mechwarrior-5-clans\nApp: Edgepedia · Sports, games, and recreation\nSlug: mechwarrior-5-clans","category":"edge_app","priority":"P3","app":"","words":{"sending":"भेज रहे हैं…","sent":"धन्यवाद — रिपोर्ट भेज दी गई है। आप “तकनीकी गड़बड़ी बताएँ” पृष्ठ पर इसकी स्थिति देख सकते हैं।","sentId":"धन्यवाद — रिपोर्ट {id} के रूप में भेज दी गई है। आप “तकनीकी गड़बड़ी बताएँ” पृष्ठ पर इसकी स्थिति देख सकते हैं।","failed":"रिपोर्ट नहीं भेजी जा सकी।","retry":"कृपया एक मिनट बाद फिर कोशिश करें।"}};
+  var dialog = document.getElementById(context.id + 'Dialog');
+  var open = document.querySelectorAll(context.opener);
+  if (!dialog || !open.length || typeof dialog.showModal !== 'function') { console.error(context.heading + ' dialog is unavailable.'); return; }
+  var reasons = Array.prototype.slice.call(dialog.querySelectorAll('[data-reason]'));
+  var submit = document.getElementById(context.id + 'Submit');
+  var hint = document.getElementById(context.id + 'Hint');
+  var status = document.getElementById(context.id + 'Status');
+  var comment = document.getElementById(context.id + 'Comment');
+  var sending = false;
+  var success = dialog.querySelector('.report-success');
+  var bodyPanel = dialog.querySelector('.report-body');
+  function picked() { return reasons.filter(function (b) { return b.getAttribute('aria-pressed') === 'true'; }); }
+  function missing() {
+    if (context.needReason && picked().length === 0) return context.hintPick;
+    if (context.needText && !String(comment.value || '').trim()) return context.hintText;
+    return '';
+  }
+  function sync() {
+    var why = missing();
+    submit.disabled = sending || !!why;
+    hint.textContent = why;
+  }
+  function reporterKey() {
+    try {
+      var key = localStorage.getItem('edgechat_bug_key');
+      if (!key || !/^rk_[A-Za-z0-9]{8,32}$/.test(key)) {
+        var bytes = crypto.getRandomValues(new Uint8Array(12));
+        key = 'rk_' + Array.prototype.map.call(bytes, function (b) { return 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789'[b % 62]; }).join('');
+        localStorage.setItem('edgechat_bug_key', key);
+      }
+      return key;
+    } catch (e) { console.warn('Feedback reporter identity could not be saved.', e); return null; }
+  }
+  reasons.forEach(function (b) { b.addEventListener('click', function () { b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true')); sync(); }); });
+  if (context.needText) comment.addEventListener('input', sync);
+  var previousOverflow;
+  open.forEach(function (button) { button.addEventListener('click', function () {
+    previousOverflow = document.documentElement.style.overflow;
+    document.documentElement.style.overflow = 'hidden';
+    dialog.showModal();
+    if (!success.hidden) dialog.querySelector('[data-report-done]').focus();
+    else if (context.needReason) (picked()[0] || reasons[0]).focus();
+    else comment.focus();
+  }); });
+  dialog.addEventListener('close', function () { document.documentElement.style.overflow = previousOverflow || ''; });
+  dialog.querySelector('[data-report-done]').addEventListener('click', function () {
+    dialog.close(); success.hidden = true; bodyPanel.hidden = false;
+  });
+  dialog.querySelector('[data-report-close]').addEventListener('click', function () { dialog.close(); });
+  dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
+  dialog.querySelector('form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var chosen = picked();
+    if (sending || missing()) { sync(); return; }
+    var labels = chosen.map(function (b) { return b.textContent.trim(); });
+    var text = comment.value.trim();
+    var first = text.split('\n')[0].trim();
+    var body = {
+      title: context.title || (context.titlePrefix + (first ? (first.length > 100 ? first.slice(0, 99) + '…' : first) : context.titleFallback)),
+      description: context.head + '\n' + (labels.length ? '\n' + context.reasonsName + ': ' + labels.join(', ') + '\n' : '') + (text ? '\nComment: ' + text + '\n' : '') +
+        '\n' + context.tail,
+      category: context.category, priority: context.priority, reporter_key: reporterKey() || undefined
+    };
+    if (context.app) body.app = context.app;
+    sending = true;
+    reasons.forEach(function (b) { b.disabled = true; }); comment.disabled = true;
+    submit.disabled = true; submit.textContent = (context.words && context.words.sending) || 'Sending…'; status.textContent = ''; status.className = 'report-status';
+    // the bug tracker stays on www.edgechat.ai (Olivia 2026-11-08): posted there cross-origin, allowed there for edgepedia.org
+    fetch('https://www.edgechat.ai/api/bugs?action=create', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, data: d }; }); })
+      .then(function (res) {
+        if (!res.ok) throw new Error(context.words ? context.words.failed : res.data.error || 'The report could not be sent.');
+        var id = res.data.bug && res.data.bug.id ? res.data.bug.id : '';
+        status.className = 'report-status ok';
+        status.textContent = context.words ? (id ? context.words.sentId.replace('{id}', id) : context.words.sent) : 'Thank you — sent' + (id ? ' as ' + id : '') + '. You can follow it on the Report a bug page.';
+        reasons.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); }); comment.value = '';
+        bodyPanel.hidden = true; success.hidden = false;
+        success.querySelector('p').textContent = status.textContent;
+        if (dialog.open) dialog.querySelector('[data-report-done]').focus();
+      })
+      .catch(function (err) {
+        console.error(context.heading + ' submission failed.', err);
+        status.className = 'report-status err';
+        status.textContent = err.message + ' ' + ((context.words && context.words.retry) || 'Please try again in a minute.');
+      }).finally(function () {
+        sending = false; reasons.forEach(function (b) { b.disabled = false; }); comment.disabled = false;
+        submit.textContent = context.submitLabel; sync();
+      });
+  });
+  sync();
+})();
+</script>
+<div class="sfoot" role="contentinfo"><div class="sfoot-in" data-nosnippet><span>© 2026 Biostate AI</span><div class="sfoot-links"><a href="/hi/edgepedia/about">परिचय</a><a href="/hi/edgepedia/quality">Edgepedia गुणवत्ता आश्वासन</a><a href="/hi/edgepedia/updates">बदलावों की सूची</a><a href="/hi/developers">डेवलपर</a><a href="/hi/edgepedia/privacy">निजता</a><a href="/hi/#report">तकनीकी गड़बड़ी बताएँ</a></div></div></div>
+</body>
+</html>

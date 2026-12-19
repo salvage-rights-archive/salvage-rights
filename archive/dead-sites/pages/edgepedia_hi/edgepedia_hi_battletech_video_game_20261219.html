@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="hi" dir="ltr" data-mobile="app">
+<head>
+<script>(function(){var m=/^#ept=([^&]*)/.exec(location.hash);if(m){try{history.replaceState(history.state,'',location.pathname+location.search)}catch(e){location.hash=''}var c=m[1];try{c=decodeURIComponent(c)}catch(e){}try{sessionStorage.setItem('ep_code',c)}catch(e){window.epCode=c}}try{var n=String(window.name||'');if(n.indexOf('ep_code:')===0){window.epCode=n.slice(8);window.name=''}}catch(e){}}());</script>
+<script>window.EP_UI="hi";window.EP_TOPIC_SRC="/assets/tree-labels/hi.json?v=e2be1796a7";window.EP_I18N={"ach.toast":"आपको “{topic}” के लिए “{tier}” उपलब्धि मिली है।","ach.toast_app":"{tier} उपलब्धि: {topic}","tier.bronze":"कांस्य","tier.silver":"रजत","nudge.title":"Edgepedia पसंद है?","nudge.text":"इस तक पहुँच हमेशा बनाए रखें।","nudge.download":"EdgeChat डाउनलोड करें","nudge.never":"फिर कभी न दिखाएँ","common.close":"बंद करें","common.share":"शेयर करें","common.copied":"कॉपी हो गया","consent.label":"कुकीज़","consent.body":"साइट का इस्तेमाल कैसे होता है, यह जानने के लिए हम विश्लेषण संबंधी कुकीज़ का उपयोग करते हैं।","consent.privacy":"निजता","consent.no":"अस्वीकार","consent.yes":"स्वीकार","feedback.sending":"भेज रहे हैं…","feedback.sent":"धन्यवाद — रिपोर्ट भेज दी गई है। आप “तकनीकी गड़बड़ी बताएँ” पृष्ठ पर इसकी स्थिति देख सकते हैं।","feedback.sent_id":"धन्यवाद — रिपोर्ट {id} के रूप में भेज दी गई है। आप “तकनीकी गड़बड़ी बताएँ” पृष्ठ पर इसकी स्थिति देख सकते हैं।","feedback.failed":"रिपोर्ट नहीं भेजी जा सकी।","common.retry_minute":"कृपया एक मिनट बाद फिर कोशिश करें।","feedback.pick":"कम से कम एक कारण चुनें।","article.add_favorite":"पसंदीदा में जोड़ें","article.remove_favorite":"पसंदीदा से हटाएँ","article.delete_note":"नोट मिटाएँ","article.note_when":"{date} को {time} बजे","home.topic.physical":"भौतिक जगत और गणित","home.topic.life":"जीवन और स्वास्थ्य","home.topic.places":"स्थान और भूगोल","home.topic.technology":"प्रौद्योगिकी और निर्मित जगत","home.topic.society":"समाज और इतिहास","home.topic.culture":"कला और संस्कृति","home.topic.play":"खेलकूद, खेल और मनोरंजन","geo.region.us":"संयुक्त राज्य अमेरिका","geo.region.weu":"पश्चिमी यूरोप","geo.region.eeu":"पूर्वी यूरोप","geo.region.mena":"मध्य पूर्व और उत्तरी अफ्रीका","geo.region.chn":"चीन","geo.region.ind":"भारत","geo.region.asia":"एशिया (अन्य)","geo.region.afr":"उप-सहारा अफ्रीका","geo.region.latam":"लातिन अमेरिका और कैरिबियन","geo.region.other":"अन्य (कनाडा, ओशिआनिया, ध्रुवीय इलाके, महासागर)","geo.region.nongeo":"गैर-भौगोलिक","geo.time.tbc":"500 ई.पू. से पहले","geo.time.t500":"500 ई.पू.–999 ई.","geo.time.t1000":"1000 से 1799","geo.time.t1800":"1800 से 1945","geo.time.t1946":"1946 से 2000","geo.time.t2001":"2001 से 2020","geo.time.t2021":"2021 और उसके बाद","geo.time.nodate":"तिथि नहीं दी गई"};window.EP_TOPIC_FIND=function(id,label){var D=window.EP_I18N||{},N=window.EP_TOPIC_NAMED||{},I=N._ids||{},o=function(m,k){return Object.prototype.hasOwnProperty.call(m,k)&&typeof m[k]==='string'&&m[k]?m[k]:null;},q=String(id).split('.'),w=o(I,id)||(q[0]==='geo'&&q.length>3?o(I,q.slice(3).join('.')):null)||(label!=='_ids'?o(N,label):null);if(w)return w;var p=String(id).split('.'),l=p[p.length-1];if(p[0]==='geo'&&p.length===3&&o(D,'geo.region.'+p[1])&&o(D,'geo.time.'+l))return D['geo.region.'+p[1]]+' · '+D['geo.time.'+l];var k=p[0]==='geo'?(p.length===2?'geo.region.':p.length===3?'geo.time.':p.length===4?'home.topic.':'-')+l:p.length===1?'home.topic.'+l:'-';return o(D,k);};window.EP_TOPIC=function(id,label){var w=window.EP_TOPIC_FIND(id,label);return w===null?label:w;};window.EP_TOPIC_HAS=function(id,label){return window.EP_TOPIC_FIND(id,label)!==null;};window.EP_TOPIC_NAMES=function(){return window.EP_TOPIC_ASKED||(window.EP_TOPIC_ASKED=fetch(window.EP_TOPIC_SRC||('/api/edgepedia-home?labels='+encodeURIComponent(window.EP_UI))).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(function(d){window.EP_TOPIC_NAMED=d||{};return d;}));};</script><script async src="/assets/consent.js?v=57f3a7f5"></script>   <!-- loads Google Analytics and Hotjar, asking first in the EU, EEA, UK, and Switzerland -->
+
+<meta charset="utf-8">
+<meta http-equiv="content-language" content="hi">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>बैटलटेक (वीडियो गेम) — BattleTech — Edgepedia</title>
+<meta name="description" content="बैटलटेक 2018 का एक बारी-आधारित सामरिक रणनीति वीडियो गेम है, जिसे हेयरब्रेंड स्कीम्स ने विकसित और पैराडॉक्स इंटरैक्टिव ने प्रकाशित किया।">
+<link rel="canonical" href="https://www.edgepedia.org/hi/%E0%A4%AC%E0%A5%88%E0%A4%9F%E0%A4%B2%E0%A4%9F%E0%A5%87%E0%A4%95-%E0%A4%B5%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B-%E0%A4%97%E0%A5%87%E0%A4%AE">
+<link rel="alternate" hreflang="en" href="https://www.edgepedia.org/battletech-video-game">
+<link rel="alternate" hreflang="zh-Hans" href="https://www.edgepedia.org/zh/%E6%88%98%E6%96%97%E7%A7%91%E6%8A%80-%E7%94%B5%E5%AD%90%E6%B8%B8%E6%88%8F">
+<link rel="alternate" hreflang="ar" href="https://www.edgepedia.org/ar/%D8%A8%D8%A7%D8%AA%D9%84-%D8%AA%D9%83-%D9%84%D8%B9%D8%A8%D8%A9-%D9%81%D9%8A%D8%AF%D9%8A%D9%88">
+<link rel="alternate" hreflang="hi" href="https://www.edgepedia.org/hi/%E0%A4%AC%E0%A5%88%E0%A4%9F%E0%A4%B2%E0%A4%9F%E0%A5%87%E0%A4%95-%E0%A4%B5%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B-%E0%A4%97%E0%A5%87%E0%A4%AE">
+<link rel="alternate" hreflang="x-default" href="https://www.edgepedia.org/battletech-video-game">
+<link rel="alternate" type="text/markdown" href="https://www.edgepedia.org/hi/%E0%A4%AC%E0%A5%88%E0%A4%9F%E0%A4%B2%E0%A4%9F%E0%A5%87%E0%A4%95-%E0%A4%B5%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B-%E0%A4%97%E0%A5%87%E0%A4%AE.md">
+<link rel="alternate" type="application/json" href="https://www.edgepedia.org/api/v1/articles/battletech-video-game?lang=hi">
+<link rel="search" type="application/opensearchdescription+xml" title="Edgepedia" href="https://www.edgepedia.org/opensearch.xml">
+<link rel="alternate" type="application/json+oembed" href="https://www.edgepedia.org/oembed?url=https%3A%2F%2Fwww.edgepedia.org%2Fhi%2F%25E0%25A4%25AC%25E0%25A5%2588%25E0%25A4%259F%25E0%25A4%25B2%25E0%25A4%259F%25E0%25A5%2587%25E0%25A4%2595-%25E0%25A4%25B5%25E0%25A5%2580%25E0%25A4%25A1%25E0%25A4%25BF%25E0%25A4%25AF%25E0%25A5%258B-%25E0%25A4%2597%25E0%25A5%2587%25E0%25A4%25AE&amp;format=json" title="बैटलटेक (वीडियो गेम)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Edgepedia">
+<meta property="og:locale" content="hi_IN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:title" content="बैटलटेक (वीडियो गेम)">
+<meta property="og:description" content="बैटलटेक 2018 का एक बारी-आधारित सामरिक रणनीति वीडियो गेम है, जिसे हेयरब्रेंड स्कीम्स ने विकसित और पैराडॉक्स इंटरैक्टिव ने प्रकाशित किया। इसकी पृष्ठभूमि इसी नाम के टेबलटॉप युद्ध-खेल का बैटलटेक ब्रह्मांड है।">
+<meta property="og:url" content="https://www.edgepedia.org/hi/%E0%A4%AC%E0%A5%88%E0%A4%9F%E0%A4%B2%E0%A4%9F%E0%A5%87%E0%A4%95-%E0%A4%B5%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B-%E0%A4%97%E0%A5%87%E0%A4%AE">
+<meta property="og:image" content="https://www.edgepedia.org/og/article/battletech-video-game?lang=hi">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="बैटलटेक (वीडियो गेम) — Edgepedia">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-09-17">
+<meta property="article:modified_time" content="2026-10-21">
+<meta name="robots" content="max-snippet:-1, max-image-preview:large">
+<link rel="alternate" type="application/atom+xml" title="Edgepedia" href="https://www.edgepedia.org/edgepedia/feed.xml">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="/assets/edgepedia-mark.svg?v=2">
+<link rel="apple-touch-icon" href="/assets/edgepedia-mark-180.png?v=2">
+<link rel="stylesheet" href="/assets/fonts/manrope.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="/assets/fonts/manrope.css"></noscript>
+<script src="/assets/edgepedia-progress.js?v=e3b54ad779" data-ids15="on" defer></script>
+
+<script src="/assets/edgepedia-nudge.js?v=6c5f5db512" defer></script>
+<script src="/assets/edgepedia-share.js?v=1b76d631b7" defer></script>
+<style>
+.tagline .ep-dl { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 28px; height: 28px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--dim); }
+.tagline .ep-dl:hover, .tagline .ep-dl:focus-visible { color: var(--violet); border-color: var(--violet); outline: none; }
+.tagline .ep-dl svg { display: block; }
+</style>
+<style>
+.ep-related { margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--line); }
+.ep-related h2 { margin-top: 0; font-size: 20px; font-weight: 800; letter-spacing: -.02em; color: var(--ink); }
+.ep-related ul { margin-top: 12px; padding-left: 0; list-style: none; display: grid; gap: 12px; }
+.ep-related li { margin: 0; }
+.ep-related a { color: var(--violet); font-weight: 700; text-decoration: none; font-size: 16.5px; }
+.ep-related a:hover { text-decoration: underline; }
+.ep-rel-snip { display: block; margin-top: 2px; color: var(--dim); font-size: 14px; line-height: 1.5; }
+.ep-ring { margin-top: 16px; display: flex; justify-content: space-between; gap: 12px; font-size: 13.5px; font-weight: 700; }
+.ep-ring a { color: var(--dim); text-decoration: none; }
+.ep-ring a:hover { color: var(--ink); text-decoration: underline; }
+</style>
+
+<script src="/assets/edgepedia-saved.js?v=45ce2f1242" defer></script>
+<script>
+(function () {   // the EdgeChat app's reader on phones (library/switches.json → mobile: "app"; IOS_SPEC §2.4)
+  var A = {"id":"ep4txw1aqt","slug":"battletech-video-game","title":"बैटलटेक (वीडियो गेम)","excerpt":"बैटलटेक 2018 का एक बारी-आधारित सामरिक रणनीति वीडियो गेम है, जिसे हेयरब्रेंड स्कीम्स ने विकसित और पैराडॉक्स इंटरैक्टिव ने प्रकाशित किया। इसकी पृष्ठभूमि इसी नाम के टेबलटॉप युद्ध-खेल का बैटलटेक ब्रह्मांड है।","topic":"Strategy and tactics titles"};
+  function T(k, en) { var d = window.EP_I18N; return d && typeof d[k] === 'string' ? d[k] : en; }
+  var PHONE = window.matchMedia ? window.matchMedia('(max-width: 480px)') : null;
+  document.addEventListener('DOMContentLoaded', function () {
+    var S = window.EdgepediaSaved;
+    if (!S) { console.warn('Edgepedia saved items could not be loaded; the heart and the notes stay hidden.'); return; }
+    // the open goes into History only on a phone (the only width that shows it); a window that narrows to one records it then
+    var visited = false;
+    function visitOnPhone() { if (!visited && PHONE && PHONE.matches) { visited = true; S.visit(A); } }
+    visitOnPhone();
+    if (PHONE && PHONE.addEventListener) PHONE.addEventListener('change', visitOnPhone); else if (PHONE && PHONE.addListener) PHONE.addListener(visitOnPhone);
+    var heart = document.querySelector('.ep-heart'), notes = document.querySelector('.ep-notes');
+    if (!notes) { console.error('The article is missing its notes.'); return; }
+    var list = notes.querySelector('.ep-notes-list'), input = notes.querySelector('textarea'), send = notes.querySelector('.ep-note-send');
+    function paintHeart() { if (!heart) return; var on = S.isFavorite(A.id); heart.setAttribute('aria-pressed', String(on)); heart.setAttribute('aria-label', on ? T('article.remove_favorite', 'Remove from Favorites') : T('article.add_favorite', 'Add to Favorites')); }
+    function when(t) { var d = new Date(t), loc = window.EP_UI || 'en-US'; try { return T('article.note_when', '{date} at {time}').replace('{date}', d.toLocaleDateString(loc, { month: 'short', day: 'numeric', year: 'numeric' })).replace('{time}', d.toLocaleTimeString(loc, { hour: 'numeric', minute: '2-digit' })); } catch (e) { return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) + ' at ' + d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }); } }
+    function paintNotes() {
+      list.textContent = '';
+      S.notesFor(A.id).forEach(function (n) {
+        var card = document.createElement('div'), text = document.createElement('p'), at = document.createElement('span'), del = document.createElement('button');
+        card.className = 'ep-note'; text.textContent = n.text; at.className = 'ep-note-at'; at.textContent = when(n.at);
+        del.type = 'button'; del.className = 'ep-note-del'; del.setAttribute('aria-label', T('article.delete_note', 'Delete note'));
+        del.innerHTML = '<svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8"/></svg>';
+        del.addEventListener('click', function () { S.deleteNote(n.id); });
+        card.appendChild(text); card.appendChild(at); card.appendChild(del); list.appendChild(card);
+      });
+    }
+    function grow() { input.style.height = 'auto'; input.style.height = Math.min(input.scrollHeight + 2, 125) + 'px'; send.disabled = !input.value.trim(); }
+    if (heart) heart.addEventListener('click', function () { S.toggleFavorite(A); });
+    send.addEventListener('click', function () { if (S.addNote({ articleId: A.id, slug: A.slug, articleTitle: A.title, text: input.value })) { input.value = ''; grow(); } });
+    input.addEventListener('input', grow);
+    window.addEventListener('edgepedia:saved', function (e) { var kind = e.detail && e.detail.kind; if (kind === 'favorites') paintHeart(); else if (kind === 'notes') paintNotes(); });
+    if (heart) heart.hidden = false; notes.hidden = false; paintHeart(); paintNotes(); grow();
+    window.addEventListener('pageshow', function (e) { if (e.persisted) { visited = false; visitOnPhone(); paintHeart(); paintNotes(); } });   // back from the browser's cache: reopened (on a phone), and saved elsewhere since
+  });
+})();
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"बैटलटेक (वीडियो गेम)","alternateName":"BattleTech (video game)","description":"बैटलटेक 2018 का एक बारी-आधारित सामरिक रणनीति वीडियो गेम है, जिसे हेयरब्रेंड स्कीम्स ने विकसित और पैराडॉक्स इंटरैक्टिव ने प्रकाशित किया। इसकी पृष्ठभूमि इसी नाम के टेबलटॉप युद्ध-खेल का बैटलटेक ब्रह्मांड है।","image":{"@type":"ImageObject","url":"https://www.edgepedia.org/og/article/battletech-video-game?lang=hi","width":1200,"height":630},"datePublished":"2026-09-17","dateModified":"2026-10-21","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.edgepedia.org/hi/%E0%A4%AC%E0%A5%88%E0%A4%9F%E0%A4%B2%E0%A4%9F%E0%A5%87%E0%A4%95-%E0%A4%B5%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B-%E0%A4%97%E0%A5%87%E0%A4%AE"},"author":{"@type":"Organization","name":"Biostate AI","url":"https://www.biostate.ai"},"publisher":{"@type":"Organization","name":"EdgePlat","url":"https://www.biostate.ai","logo":{"@type":"ImageObject","url":"https://www.edgepedia.org/assets/edgepedia-mark-512.png"}},"isAccessibleForFree":true,"inLanguage":"hi","wordCount":1036,"translationOfWork":{"@type":"Article","name":"BattleTech (video game)","inLanguage":"en","url":"https://www.edgepedia.org/battletech-video-game"},"license":"https://www.edgepedia.org/edgepedia/license","citation":["https://www.sarna.net/wiki/BattleTech_(Video_Game","https://www.pcgamer.com/battletech-review/","https://battletech.com/video-games/","https://battletech.fandom.com/wiki/Campaign","https://www.metacritic.com/game/battletech/?ftag=MCD-06-10aaa1f","https://www.kickstarter.com/projects/webeharebrained/battletech/","https://mb.cision.com/Main/13927/2591444/890992.pdf","https://time.com/4620695/most-anticipated-video-games-2017/","https://www.gamedeveloper.com/design/inside-the-harebrained-task-of-reviving-i-battletech-i-","https://www.pcworld.com/article/401860/battletech-review-pc-performance.html","https://www.pcgamer.com/the-best-strategy-games/","https://gameinformer.com/games/battletech/b/pc/archive/2018/04/27/middling-mechanized-mayhem.aspx","https://www.theguardian.com/games/2018/jun/21/battletech-review-initially-ponderous-then-glorious","https://www.pcgamer.com/how-battletech-mixed-defeat-with-victory/","https://www.geekwire.com/2018/review-harebraineds-battletech-old-school-license-suggests/","https://steamcommunity.com/app/637090/discussions/0/1642039362995069407/"],"about":{"@type":"Thing","name":"बैटलटेक (वीडियो गेम)","alternateName":"BattleTech (video game)"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Edgepedia","item":"https://www.edgepedia.org/hi/"},{"@type":"ListItem","position":2,"name":"खेलकूद, खेल और मनोरंजन","item":"https://www.edgepedia.org/hi/edgepedia/topic/play"},{"@type":"ListItem","position":3,"name":"वीडियो गेम और डिजिटल खेल","item":"https://www.edgepedia.org/hi/edgepedia/topic/play.digital"},{"@type":"ListItem","position":4,"name":"गेम और गेमप्ले","item":"https://www.edgepedia.org/hi/edgepedia/topic/play.digital.games"},{"@type":"ListItem","position":5,"name":"अलग-अलग गेम","item":"https://www.edgepedia.org/hi/edgepedia/topic/play.digital.games.titles"},{"@type":"ListItem","position":6,"name":"PC और कंप्यूटर प्लेटफॉर्म के अलग-अलग गेम","item":"https://www.edgepedia.org/hi/edgepedia/topic/play.digital.games.titles.titles.pc"},{"@type":"ListItem","position":7,"name":"रणनीति और सामरिक गेम","item":"https://www.edgepedia.org/hi/edgepedia/topic/play.digital.games.titles.titles.pc.strategy-and-tactics-titles"},{"@type":"ListItem","position":8,"name":"बैटलटेक (वीडियो गेम)","item":"https://www.edgepedia.org/hi/%E0%A4%AC%E0%A5%88%E0%A4%9F%E0%A4%B2%E0%A4%9F%E0%A5%87%E0%A4%95-%E0%A4%B5%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B-%E0%A4%97%E0%A5%87%E0%A4%AE"}]}</script>
+<style>
+:root { --ink: #14151f; --dim: #5c5f70; --violet: #4e43db; --line: #e3e6f2; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { background: #fff; color: var(--ink); font-family: Manrope, -apple-system, "Segoe UI", sans-serif; line-height: 1.7; }
+a { color: inherit; }
+@media (max-width: 480px) { article > :is(p, ul, ol, blockquote) :is(a, code), article > .spoilers > :is(p, ul, ol, blockquote) :is(a, code) { overflow-wrap: anywhere; } }   /* a bare URL in a paragraph (the license, /developers) widened the page past a 360 px phone; tables keep their own sideways scroll */
+/* The reading column (Rainy 2026-09-21: "有点太窄了"). It was 680px of box, 632px of text, and at 16.5px that ran
+   80 characters to the line with a peak of 85 — past the 45-75 a reader is comfortable in, not short of it. So the
+   column gets its width, and the type goes up with it. Measured over fifteen lines of real prose: 632px at 16.5px
+   ran 80 characters, 732px at 20px ran 75, and this — 792px at 21px — runs 78. That is the last step still inside
+   the band; 880px at 22px runs 78 as well and 920px at 23px turns back up to 79, so widening stops paying here
+   (Rainy asked twice, 2026-09-21). Widening without the type would have been 93. */
+main { max-width: 840px; margin: 0 auto; padding: 52px 24px 72px; }
+.crumbs { font-size: 13px; font-weight: 700; color: var(--dim); line-height: 1.75; }
+.crumbs a { color: var(--violet); text-decoration: none; }
+.tagline { margin-top: 22px; display: flex; align-items: center; gap: 12px; font-size: 12.5px; font-weight: 800; }
+.chip { padding: 4px 11px; border-radius: 999px; background: #e9ebfb; color: var(--violet); letter-spacing: .04em; text-transform: uppercase; }
+.tagline time, .tagline > span { color: var(--dim); font-weight: 600; }
+h1 { margin-top: 14px; font-size: clamp(30px, 5vw, 42px); line-height: 1.14; letter-spacing: -.035em; font-weight: 800; }
+.doc-head { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 18px; }
+.doc-head h1 { margin-top: 0; }
+.doc-pill { flex: none; padding: 9px 16px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); font-size: 13px; font-weight: 800; line-height: 1; text-decoration: none; white-space: nowrap; }
+.doc-pill:hover { border-color: #FF963F; color: #FF963F; }
+button.doc-pill { background: #fff; font-family: inherit; cursor: pointer; min-height: 44px; }   /* the privacy page's Cookie settings */
+article > p, article > .spoilers > p { margin-top: 21px; color: #33364a; font-size: 21px; }
+article > p a, article > .spoilers > p a { color: var(--violet); }
+article > ul, article > .spoilers > ul { margin-top: 21px; padding-left: 27px; color: #33364a; font-size: 21px; }
+article > ul li + li, article > .spoilers > ul li + li { margin-top: 8px; }
+article .spoilers { margin-top: 42px; }
+article .spoilers > summary { cursor: pointer; }
+article .spoilers > summary h2 { display: inline; margin: 0; }
+article h2 { margin-top: 42px; font-size: 27px; letter-spacing: -.025em; font-weight: 800; }
+article [id] { scroll-margin-top: 110px; }   /* a #anchor jump (What's new → /edgepedia/updates#1.5) lands below the fixed 86px nav, not under it */
+article h3 { margin-top: 31px; font-size: 22px; letter-spacing: -.02em; font-weight: 800; }
+article h4 { margin-top: 25px; font-size: 19px; font-weight: 800; }
+article > ol, article > .spoilers > ol { margin-top: 21px; padding-left: 29px; color: #33364a; font-size: 19px; }
+article > ol li + li, article > .spoilers > ol li + li { margin-top: 7px; }
+article > ol a, article > .spoilers > ol a, article table a { color: var(--violet); word-break: break-word; }
+article > blockquote, article > .spoilers > blockquote { margin-top: 21px; padding: 4px 0 4px 21px; border-left: 3px solid var(--line); color: #33364a; font-size: 21px; }
+article > hr, article > .spoilers > hr { margin-top: 34px; border: 0; border-top: 1px solid var(--line); }
+article > hr ~ p, article > .spoilers > hr ~ p { color: var(--dim); font-size: 15px; }
+article sup { font-size: .7em; line-height: 0; }
+article sup a { color: var(--violet); text-decoration: none; }
+article code { padding: 1px 5px; border-radius: 5px; background: #f1f2f8; font-size: .92em; }
+.table-wrap { margin-top: 18px; overflow-x: auto; }
+.katex-display { margin: 14px 0; overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
+.table-wrap table { width: 100%; border-collapse: collapse; color: #33364a; font-size: 17px; }
+.table-wrap th, .table-wrap td { padding: 8px 11px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+.table-wrap th { background: #f6f6fd; font-weight: 800; }
+.promo:has(> [data-promo]:empty) { display: none; }
+.promo { margin: 30px 0 12px; padding: 20px 22px; border: 1px solid var(--line); border-left: 3px solid var(--violet); border-radius: 14px; background: #fff; }
+.promo p { color: #33364a; font-size: 14.5px; }
+.promo a { color: var(--violet); font-weight: 700; }
+.promo-cta { margin-top: 10px; display: inline-block; font-size: 13.5px; font-weight: 800; color: var(--violet); text-decoration: none; }
+.promo-cta:hover { text-decoration: underline; }
+.disclaimer { margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--dim); font-size: 13px; }
+.rights { margin-top: 12px; color: var(--dim); font-size: 13px; }
+.rights a { color: var(--violet); }
+.byline { margin-top: 10px; color: var(--dim); font-size: 13.5px; font-weight: 600; }
+.byline a { color: var(--violet); text-decoration: none; }
+.sources { margin-top: 34px; }
+.sources ol { margin-top: 10px; padding-left: 22px; color: #33364a; font-size: 14.5px; }
+.sources li + li { margin-top: 6px; }
+.sources a { color: var(--violet); }
+.related { margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--line); }
+.related h2 { margin-top: 0; font-size: 13px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--dim); }
+.related ul { margin-top: 10px; padding-left: 0; list-style: none; display: grid; gap: 8px; }
+.related a { color: var(--violet); font-weight: 700; text-decoration: none; font-size: 15.5px; }
+.related a:hover { text-decoration: underline; }
+footer { border-top: 1px solid var(--line); }
+.foot-in { max-width: 1080px; margin: 0 auto; padding: 26px 24px; display: flex; flex-wrap: wrap; gap: 14px 26px; align-items: center; color: var(--dim); font-size: 13px; }
+.foot-in a { color: var(--dim); text-decoration: none; font-weight: 700; }
+.foot-in a:hover { color: var(--ink); }
+.ep-wdate { display: none; }
+article p:has(> span > em > .ep-wdate:only-child), article p:has(> em > .ep-wdate:only-child) { display: none; }
+article hr:has(+ p > span > em > .ep-wdate:only-child) { display: none; }
+/* the column is the viewport here, so the type comes back down or the lines run too short to read (26 characters
+   at 320px, where 18px holds 32) */
+@media (max-width: 480px) {
+  article > p, article > ul, article > blockquote, article > .spoilers > p, article > .spoilers > ul, article > .spoilers > blockquote { font-size: 18px; }
+  article > ol, article > .spoilers > ol { font-size: 16.5px; }
+  article h2 { font-size: 23px; }
+  article h3 { font-size: 19px; }
+  .table-wrap table { font-size: 15px; }
+}
+/* Report an error (Dave 2026-09-16): a button on every article; the modal is 30 % reasons, 70 % comment + submit. */
+.report-row { margin-top: 30px; display: flex; justify-content: flex-end; }
+.report-btn { display: inline-flex; align-items: center; gap: 8px; padding: 9px 15px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--dim); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; transition: color .18s ease, border-color .18s ease; }
+.report-btn:hover { color: var(--ink); border-color: #c9cfe9; }
+.report-btn:focus-visible { outline: 2px solid #6766c8; outline-offset: 3px; }
+.report { width: min(760px, calc(100% - 32px)); padding: 0; border: 1px solid var(--line); border-radius: 18px; background: #fff; color: var(--ink); box-shadow: 0 30px 80px rgba(20,21,31,.22); }
+.report::backdrop { background: rgba(20,21,31,.45); }
+.report-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 22px 0; }
+.report-head h2 { margin: 0; font-size: 18px; font-weight: 800; letter-spacing: -.02em; }
+.report-close { width: 36px; height: 36px; border: 0; border-radius: 999px; background: transparent; color: var(--dim); font-size: 22px; line-height: 1; cursor: pointer; }
+.report-close:hover { background: #f1f2f8; color: var(--ink); }
+.report-body { display: grid; grid-template-columns: 30fr 70fr; gap: 18px; padding: 16px 22px 22px; }
+.report-body.no-reasons { grid-template-columns: 1fr; }
+.report-reasons { display: flex; flex-direction: column; gap: 8px; }
+.report-reasons button { padding: 11px 13px; border: 1px solid var(--line); border-radius: 12px; background: #fff; color: var(--dim); font: inherit; font-size: 13.5px; font-weight: 700; text-align: left; cursor: pointer; transition: color .18s ease, border-color .18s ease, background .18s ease; }
+.report-reasons button:hover { color: var(--ink); border-color: #c9cfe9; }
+.report-reasons button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.report-reasons button:focus-visible { outline: 2px solid #6766c8; outline-offset: 3px; }
+.report-side { display: flex; flex-direction: column; gap: 10px; }
+.report-side textarea { width: 100%; min-height: 150px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: #fff; color: var(--ink); font: inherit; font-size: 14.5px; line-height: 1.5; resize: vertical; }
+.report-side textarea:focus { outline: none; border-color: #b9bfe8; }
+.report-actions { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.report-hint { color: var(--dim); font-size: 12.5px; }
+.report-submit { padding: 11px 18px; border: 0; border-radius: 999px; background: var(--ink); color: #fff; font: inherit; font-size: 13.5px; font-weight: 800; cursor: pointer; }
+.report-submit:disabled { background: #c9cbd8; cursor: default; }
+.report-status { min-height: 1.2em; font-size: 13px; font-weight: 600; color: var(--dim); }
+.report-status.err { color: #b3261e; }
+.report-status.ok { color: #1b7f4f; }
+@media (max-width: 640px) { .report-body { grid-template-columns: 1fr; } .report-reasons { flex-direction: row; flex-wrap: wrap; } .report-reasons button { flex: 1 1 45%; } }
+.report-row{justify-content:flex-end;align-items:center;gap:12px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+.report-btn{min-height:44px}
+.report{margin:auto;max-height:calc(100dvh - 40px);overflow:hidden}
+.report[open]{display:flex;flex-direction:column}
+.report-form{display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.report-form>[data-nosnippet]{display:contents}
+.report-head{flex:none;padding:18px 22px 0}
+.report-close{width:44px;height:44px;flex:none}
+.report-article{padding:2px 22px 12px;color:var(--dim);font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:none}
+.report-body{overflow-y:auto;overscroll-behavior:contain;min-height:0}
+.report-body[hidden],.report-success[hidden]{display:none}
+.report-side{min-width:0}
+.report-success{padding:24px;text-align:center;overflow-y:auto}
+.report-success h3{font-size:20px;margin:12px 0 8px}
+.report-success p{font-size:14px;color:var(--dim);margin-bottom:24px}
+.report-check{margin:auto;width:44px;height:44px;border-radius:50%;background:#f1f2f4;display:grid;place-items:center;font-size:24px}
+.report-success .report-submit{min-width:140px;min-height:44px}
+.report-close:focus-visible,.report-submit:focus-visible{outline:2px solid #6766c8;outline-offset:3px}
+@media(max-width:640px){
+ .report{position:fixed;inset:auto 0 0;margin:0;width:100%;max-width:none;max-height:calc(100dvh - 12px);border-radius:22px 22px 0 0;border-bottom:0}
+ .report[open]{animation:report-rise .2s ease-out}
+ .report-head{padding:12px 20px 0}.report-head h2{font-size:18px;line-height:1.4}
+ .report-article{padding:2px 20px 12px}
+ .report-body{padding:8px 20px max(20px,env(safe-area-inset-bottom));gap:20px}
+ .report-reasons{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .report-reasons button{min-height:48px;font-size:13px}
+ .report-side textarea{font-size:16px;min-height:110px;resize:none}
+ .report-actions{flex-direction:column;align-items:stretch;gap:10px}
+ .report-submit{min-height:48px;border-radius:12px}
+ .report-status:empty{display:none}
+ .report-success{padding-bottom:max(24px,env(safe-area-inset-bottom))}
+ .report-success .report-submit{width:100%}
+}
+@keyframes report-rise{from{transform:translateY(32px);opacity:0}to{transform:translateY(0);opacity:1}}
+@media(prefers-reduced-motion:reduce){.report[open]{animation:none}}
+</style>
+<style>
+.tagline .ep-share { display: inline-flex; align-items: center; justify-content: center; gap: 5px; flex: none; height: 28px; padding: 0 11px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--dim); font-family: inherit; font-size: 12px; font-weight: 700; line-height: 1; white-space: nowrap; cursor: pointer; transition: color .15s ease, border-color .15s ease, background .15s ease; }
+.tagline .ep-share span { color: inherit; font-weight: inherit; }
+.tagline .ep-share-txt { display: inline-grid; }
+.tagline .ep-share-txt > span { grid-area: 1 / 1; }
+.tagline .ep-share-ph { visibility: hidden; height: 0; overflow: hidden; }
+.tagline .ep-share:hover, .tagline .ep-share:focus-visible { color: var(--violet); border-color: var(--violet); outline: none; }
+.tagline .ep-share[data-copied="true"] { color: #24663c; border-color: #8bc49e; background: #f2fbf5; }
+.tagline .ep-share svg { display: block; flex: none; }
+</style>
+<style>
+.ep-heart, .ep-notes { display: none; }
+@media (max-width: 480px) {
+  html[data-mobile="app"] { --epa-ground: #ffffff; --epa-surface: #ffffff; --epa-ink: #202020; --epa-prose: #33302c; --epa-dim: #74716d; --epa-faint: #938a80; --epa-line: #e7e4df; --epa-accent: #ff963f; --epa-accent-ink: #d76d24; --epa-field: #faf9f7; --epa-placeholder: #96918b; --epa-lift: 0 1px 2px rgba(0, 0, 0, .06), 0 6px 18px rgba(0, 0, 0, .10); --epa-font: Manrope, -apple-system, 'Segoe UI', sans-serif; }
+  html[data-mobile="app"] body { background: var(--epa-ground); font-family: var(--epa-font); }
+  html[data-mobile="app"] :focus-visible { outline: 2px solid var(--epa-accent) !important; outline-offset: 3px; }
+  html[data-mobile="app"] .ep-heart:not([hidden]) { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 44px; height: 44px; margin-left: auto; padding: 0; border: 0; border-radius: 50%; background: var(--epa-surface); box-shadow: var(--epa-lift); color: var(--epa-accent-ink); cursor: pointer; }
+  html[data-mobile="app"] .ep-heart path { fill: none; stroke: currentColor; stroke-width: 2.1; stroke-linejoin: round; }
+  html[data-mobile="app"] .ep-heart[aria-pressed="true"] path { fill: currentColor; }
+  html[data-mobile="app"] main { padding: 4px 20px 40px; }
+  html[data-mobile="app"] article { overflow-wrap: break-word; }
+  html[data-mobile="app"] .crumbs { margin: 0; overflow-x: auto; overflow-y: hidden; white-space: nowrap; scrollbar-width: none; font-size: 13px; font-weight: 700; line-height: 44px; color: var(--epa-accent-ink); }
+  html[data-mobile="app"] .crumbs::-webkit-scrollbar { display: none; }
+  html[data-mobile="app"] .crumbs > span { display: inline-flex; gap: 4px; }
+  html[data-mobile="app"] .crumbs a { color: var(--epa-accent-ink); text-decoration: none; }
+  html[data-mobile="app"] .crumbs .ep-sep { font-weight: 600; color: var(--epa-line); }
+  html[data-mobile="app"] .tagline { display: none; }
+  html[data-mobile="app"] .tagline:has(.ep-dl), html[data-mobile="app"] .tagline:has(.ep-share) { display: flex; margin: 6px 0 10px; }
+  html[data-mobile="app"] .tagline:has(.ep-dl) > :not(.ep-dl):not(.ep-share), html[data-mobile="app"] .tagline:has(.ep-share) > :not(.ep-dl):not(.ep-share) { display: none; }
+  html[data-mobile="app"] .ep-wdate { display: inline; }
+  html[data-mobile="app"] article p:has(> span > em > .ep-wdate:only-child), html[data-mobile="app"] article p:has(> em > .ep-wdate:only-child) { display: block; }
+  html[data-mobile="app"] article hr:has(+ p > span > em > .ep-wdate:only-child) { display: block; }
+  html[data-mobile="app"] article h1 { margin: 0 0 16px; font-size: 32px; font-weight: 800; line-height: 1.15; letter-spacing: -.035em; color: var(--epa-ink); }
+  html[data-mobile="app"] article > p, html[data-mobile="app"] article > ul, html[data-mobile="app"] article > ol, html[data-mobile="app"] article > blockquote, html[data-mobile="app"] article > .spoilers > p, html[data-mobile="app"] article > .spoilers > ul, html[data-mobile="app"] article > .spoilers > ol, html[data-mobile="app"] article > .spoilers > blockquote { margin: 16px 0 0; font-size: 17px; font-weight: 500; line-height: 32px; color: var(--epa-prose); }
+  html[data-mobile="app"] article > ul, html[data-mobile="app"] article > ol, html[data-mobile="app"] article > .spoilers > ul, html[data-mobile="app"] article > .spoilers > ol { padding-left: 24px; }
+  html[data-mobile="app"] article > ul li + li, html[data-mobile="app"] article > ol li + li, html[data-mobile="app"] article > .spoilers > ul li + li, html[data-mobile="app"] article > .spoilers > ol li + li { margin-top: 4px; }
+  html[data-mobile="app"] article > blockquote, html[data-mobile="app"] article > .spoilers > blockquote { padding: 0 0 0 16px; border-left: 3px solid var(--epa-line); }
+  html[data-mobile="app"] article a { color: var(--epa-accent-ink); text-decoration: none; }
+  html[data-mobile="app"] article sup:has(> a) { font-size: 1em; line-height: inherit; vertical-align: baseline; }
+  html[data-mobile="app"] article sup > a::before { content: "["; }
+  html[data-mobile="app"] article sup > a::after { content: "]"; }
+  html[data-mobile="app"] article sup:not(:has(a)):has(+ sup > a) { display: none; }
+  html[data-mobile="app"] article h2 { margin: 28px 0 0; font-size: 23px; font-weight: 800; line-height: 1.3; letter-spacing: -.02em; color: var(--epa-ink); }
+  html[data-mobile="app"] article h3, html[data-mobile="app"] article h4 { margin: 24px 0 0; font-size: 19px; font-weight: 800; line-height: 1.35; letter-spacing: -.01em; color: var(--epa-ink); }
+  html[data-mobile="app"] article .spoilers { margin-top: 28px; }
+  html[data-mobile="app"] article .spoilers > summary { color: var(--epa-accent); }
+  html[data-mobile="app"] article .spoilers > summary h2 { font-size: 19px; }
+  html[data-mobile="app"] article > hr, html[data-mobile="app"] article > .spoilers > hr { margin: 28px 0 16px; border: 0; border-top: 1px solid var(--epa-line); }
+  html[data-mobile="app"] article > hr ~ p, html[data-mobile="app"] article > .spoilers > hr ~ p { margin-top: 12px; font-size: 15px; line-height: 26px; color: var(--epa-dim); }
+  html[data-mobile="app"] article code { padding: 1px 5px; border-radius: 5px; background: var(--epa-field); font-family: ui-monospace, Menlo, monospace; font-size: 13px; }
+  html[data-mobile="app"] .table-wrap { margin-top: 16px; overflow-x: auto; border: 1px solid var(--epa-line); border-radius: 12px; background: var(--epa-surface); }
+  html[data-mobile="app"] .table-wrap table { font-size: 15px; line-height: 1.5; color: var(--epa-prose); }
+  html[data-mobile="app"] .table-wrap th, html[data-mobile="app"] .table-wrap td { min-width: 120px; padding: 10px 12px; border: 0; border-bottom: 1px solid var(--epa-line); }
+  html[data-mobile="app"] .table-wrap tr:last-child td { border-bottom: 0; }
+  html[data-mobile="app"] .table-wrap th { background: var(--epa-field); font-weight: 600; color: var(--epa-ink); }
+  html[data-mobile="app"] .katex-display { overflow-x: auto; }
+  html[data-mobile="app"] .ep-notes:not([hidden]) { display: flex; flex-direction: column; gap: 10px; margin-top: 30px; }
+  html[data-mobile="app"] .ep-eyebrow, html[data-mobile="app"] .related h2, html[data-mobile="app"] .sources h2 { margin: 0; font-size: 11px; font-weight: 800; line-height: 1.3; letter-spacing: .6px; text-transform: uppercase; color: var(--epa-accent-ink); }
+  html[data-mobile="app"] .ep-notes-list { display: flex; flex-direction: column; gap: 10px; }
+  html[data-mobile="app"] .ep-notes-list:empty { display: none; }
+  html[data-mobile="app"] .ep-note { position: relative; padding: 12px 44px 12px 12px; border: 1px solid var(--epa-line); border-radius: 14px; background: var(--epa-surface); }
+  html[data-mobile="app"] .ep-note p { margin: 0; font-size: 15px; font-weight: 500; line-height: 1.45; white-space: pre-wrap; color: var(--epa-ink); }
+  html[data-mobile="app"] .ep-note-at { display: block; margin-top: 4px; font-size: 11px; font-weight: 600; line-height: 1.3; color: var(--epa-faint); }
+  html[data-mobile="app"] .ep-note-del { position: absolute; top: 0; right: 0; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 0; background: none; color: var(--epa-dim); cursor: pointer; }
+  html[data-mobile="app"] .ep-note-new { display: flex; align-items: flex-end; gap: 8px; }
+  html[data-mobile="app"] .ep-note-new textarea { flex: 1; min-width: 0; height: 41px; max-height: 125px; padding: 9px 12px; border: 1px solid var(--epa-line); border-radius: 16px; outline: 0; background: var(--epa-field); color: var(--epa-ink); font: 500 16px/21px var(--epa-font); resize: none; overflow-y: auto; -webkit-appearance: none; appearance: none; }
+  html[data-mobile="app"] .ep-note-new textarea:focus { border-color: var(--epa-accent); }
+  html[data-mobile="app"] .ep-note-new textarea::placeholder { color: var(--epa-placeholder); opacity: 1; }
+  html[data-mobile="app"] .ep-note-send { position: relative; flex: none; display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; margin-bottom: 2.5px; padding: 0; border: 0; border-radius: 50%; background: var(--epa-accent); color: #ffffff; cursor: pointer; }
+  html[data-mobile="app"] .ep-note-send::after { content: ""; position: absolute; inset: -4px; }
+  html[data-mobile="app"] .ep-note-send:disabled { background: var(--epa-dim); opacity: .4; cursor: default; }
+  html[data-mobile="app"] .sources { margin-top: 30px; }
+  html[data-mobile="app"] .sources ol { margin-top: 8px; font-size: 14px; color: var(--epa-prose); }
+  html[data-mobile="app"] .related { margin-top: 32px; padding-top: 0; border-top: 0; }
+  html[data-mobile="app"] .related ul { display: block; margin: 2px 0 0; }
+  html[data-mobile="app"] .related li { border-bottom: 1px solid var(--epa-line); }
+  html[data-mobile="app"] .related li a { display: block; padding: 14px 0; font-size: 17px; font-weight: 800; line-height: 1.3; letter-spacing: -.02em; color: var(--epa-ink); }
+  html[data-mobile="app"] .report-row { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--epa-line); font-size: 13px; font-weight: 600; color: var(--epa-dim); }
+  html[data-mobile="app"] .report-row .report-btn { min-height: 40px; padding: 0 14px; border: 1px solid; border-radius: 12px; border-color: var(--epa-line) !important; background: var(--epa-surface) !important; color: var(--epa-ink) !important; font-size: 13.5px; font-weight: 700; }
+  html[data-mobile="app"] .promo { border: 1px solid var(--epa-line); border-radius: 18px; background: linear-gradient(135deg, #fff6eb 0%, var(--epa-surface) 70%); }
+  html[data-mobile="app"] .promo, html[data-mobile="app"] .promo p { font-size: 14px; color: var(--epa-dim); }
+  html[data-mobile="app"] .promo-cta { color: var(--epa-accent-ink); }
+  html[data-mobile="app"] .rights, html[data-mobile="app"] .disclaimer, html[data-mobile="app"] .byline { font-size: 13px; color: var(--epa-dim); }
+}
+</style>
+<!-- Vercel Web Analytics: the same snippet as index.html, so this page counts in the admin page's Subpages tab
+     (Dave 2026-09-08: "are people looking at our Library, or our Cartoons, or our About page?"; until 2026-09-14
+     only the home page carried it, so the tab was always empty; Rainy 2026-09-14). -->
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js" onerror="console.warn('Analytics could not be loaded; this visit will not be counted.')"></script>
+<!-- Edgepedia's own reader count (Dave 2026-11-11: «run our own analytics»): one request for /hit.gif per page a browser runs (none from a browser under automation, none after a Decline in the cookie bar or with Global Privacy Control on; no cookie, nothing stored), carrying the browser's language (and canonical slug + translation flag on articles), the page's address, and what sent the reader; the log drain counts it (modal/analytics_export.py → reader_ping) and keeps only labels, never the address or referrer. -->
+<script>(function(){try{var d;try{d=localStorage.getItem('ec-consent');}catch(e){}if(navigator.webdriver||navigator.globalPrivacyControl||d==='denied')return;new Image().src='/hit.gif?l='+encodeURIComponent(String(navigator.language||'').split('-')[0])+'&s=battletech-video-game&tr=1&u='+encodeURIComponent(location.pathname+location.search)+'&r='+encodeURIComponent((document.referrer||'').slice(0,400));}catch(e){}})();</script>
+<link rel="stylesheet" href="/assets/chestnut-theme.css?v=32">
+<link rel="stylesheet" href="/assets/site-nav.css?v=5">
+<link rel="stylesheet" href="/assets/fonts/geist.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="/assets/fonts/geist.css"></noscript>
+<link rel="stylesheet" href="/assets/edgepedia-head.css?v=15">
+<script>document.documentElement.setAttribute('data-fit-min', '1100'); document.documentElement.setAttribute('data-fit-head', '');</script>
+<script>
+(function () {
+  var WIDTH = 1440, HEIGHT = 900, LEAST = 0.8, DESKTOP = 1024;   // LEAST: the smallest scale, for the narrowest desktop
+  var TALL = 640;   // a wide window is drawn larger only as far as the page is still laid out this tall
+  var UNDER = [760, 720];   // the page heights that rules ask about (start-b2.css)
+  var root = document.documentElement;
+
+  var probe = document.createElement('div');
+  probe.style.cssText = 'position:absolute;left:0;top:0;width:1px;height:100vh;zoom:0.5;visibility:hidden;pointer-events:none';
+  root.appendChild(probe);
+  var ratio = probe.getBoundingClientRect().height / window.innerHeight;
+  var shrinks = ratio < 0.75;
+  root.removeChild(probe);
+  var cqProbe = document.createElement('div');
+  cqProbe.style.cssText = 'position:absolute;left:0;top:0;zoom:0.5;visibility:hidden;pointer-events:none';
+  var cqBox = cqProbe.appendChild(document.createElement('div')), cqLine = cqBox.appendChild(document.createElement('div'));
+  cqBox.style.cssText = 'width:100px;container-type:inline-size';
+  cqLine.style.cssText = 'width:100' + 'cqw;height:1px';   // split, so tools/fit-units.mjs leaves the measuring length alone
+  root.appendChild(cqProbe);
+  var box = cqBox.getBoundingClientRect().width;
+  var cqTwice = box > 0 && cqLine.getBoundingClientRect().width / box < 0.75;
+  root.removeChild(cqProbe);
+  var works = ratio < 1.5 && !!(window.CSS && CSS.supports && CSS.supports('zoom', '0.5'));
+
+  var style = document.createElement('style');
+  style.textContent = 'html[data-fit] body{zoom:var(--fit-z)}';
+  (document.head || root).appendChild(style);
+
+  var last = '', current = 1;
+  window.EdgeChatFit = { scale: function () { return current; } };
+  function fit() {
+    var w = root.clientWidth || window.innerWidth, h = window.innerHeight;
+    var desk = (window.innerWidth || w) >= DESKTOP;
+    var z;
+    if (w > WIDTH) {
+      z = Math.max(1, Math.min(w / WIDTH, h / TALL));
+      z = Math.ceil(z * 1000) / 1000;
+    } else {
+      z = desk && h < HEIGHT ? Math.max(LEAST, Math.min(1, w / WIDTH)) : 1;
+      if (z > 0.97) z = 1;   // a scale this close to 1 is not worth the blur
+      var least = Number(root.getAttribute('data-fit-min')) || 0;
+      if (least && desk && w < least) z = Math.min(z, Math.floor(w / least * 1000) / 1000);   // rounded down: never wider than the window
+      z = Math.round(z * 1000) / 1000;
+    }
+    if (!works) z = 1;
+    var outer = window.top === window.self ? window.outerWidth : 0;
+    var zoom = outer && window.innerWidth ? outer / window.innerWidth : 1;
+    if (zoom > 1.05 && z < 1) z = 1;
+    if (zoom < 0.95 && z > 1) z = 1;
+    var under = z !== 1 ? UNDER.filter(function (u) { return h / z < u; }).join(' ') : '';
+    var key = z + '|' + under;
+    if (key === last) return;
+    last = key;
+    current = z;
+    if (z !== 1) {
+      root.style.setProperty('--fit-z', String(z));
+      root.style.setProperty('--fit-zc', shrinks ? String(z) : '1');
+      root.style.setProperty('--fit-cq', cqTwice ? String(z) : '1');
+      root.setAttribute('data-fit', '');
+      if (under) root.setAttribute('data-fit-under', under); else root.removeAttribute('data-fit-under');
+    } else {
+      root.style.removeProperty('--fit-z');
+      root.style.removeProperty('--fit-zc');
+      root.style.removeProperty('--fit-cq');
+      root.removeAttribute('data-fit');
+      root.removeAttribute('data-fit-under');
+    }
+  }
+  fit();
+  var queued = false;
+  function later() {
+    if (queued) return;
+    queued = true;
+    window.requestAnimationFrame(function () { queued = false; fit(); });
+  }
+  window.addEventListener('resize', later);
+  var lastWidth = root.clientWidth, leftWidth = -1;
+  window.addEventListener('resize', function () { leftWidth = -1; });
+  if (window.ResizeObserver) {
+    new ResizeObserver(function () {
+      var w = root.clientWidth;
+      if (w === lastWidth) return;
+      var flip = w === leftWidth && w > lastWidth;
+      leftWidth = lastWidth; lastWidth = w;
+      if (!flip) later();
+    }).observe(root);
+  } else {
+    window.addEventListener('load', later);
+  }
+}());
+</script>
+<script>window.EdgeChatFit.scale = function () { return 1; };</script>
+</head>
+<body>
+<header class="eph" data-nosnippet><p class="eph-word"><span class="eph-glyph" aria-hidden="true"></span><a href="/hi/">edgepedia</a></p><nav class="eph-nav" aria-label="Edgepedia"><a href="/hi/" aria-current="page">लेख</a><a href="/hi/books">पुस्तकें</a><a href="https://translate.edgepedia.ai/hi/">अनुवाद</a><a href="/hi/edgepedia/about">परिचय</a></nav><div class="eph-lang" data-ep-lang="hi" data-ep-path="/battletech-video-game"><button type="button" class="eph-langb" aria-haspopup="true" aria-expanded="false" aria-label="भाषा"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="7.6"/><path d="M2.4 10h15.2M10 2.4c2.3 2.2 3.4 4.8 3.4 7.6s-1.1 5.4-3.4 7.6c-2.3-2.2-3.4-4.8-3.4-7.6S7.7 4.6 10 2.4z"/></svg><span>हिन्दी</span></button><div class="eph-langp" hidden><input type="search" class="eph-langq" placeholder="खोजें" aria-label="भाषाएँ खोजें" autocomplete="off" spellcheck="false"><ul class="eph-langl"><li><a href="/" lang="en" data-lang="en" data-names="english english en">English</a></li><li><a href="/zh/%E6%88%98%E6%96%97%E7%A7%91%E6%8A%80-%E7%94%B5%E5%AD%90%E6%B8%B8%E6%88%8F" lang="zh-Hans" data-lang="zh" data-names="中文 chinese zh" data-ep-href="/zh/%E6%88%98%E6%96%97%E7%A7%91%E6%8A%80-%E7%94%B5%E5%AD%90%E6%B8%B8%E6%88%8F">中文</a></li><li><a href="/ar/%D8%A8%D8%A7%D8%AA%D9%84-%D8%AA%D9%83-%D9%84%D8%B9%D8%A8%D8%A9-%D9%81%D9%8A%D8%AF%D9%8A%D9%88" lang="ar" data-lang="ar" data-names="العربية arabic ar" data-ep-href="/ar/%D8%A8%D8%A7%D8%AA%D9%84-%D8%AA%D9%83-%D9%84%D8%B9%D8%A8%D8%A9-%D9%81%D9%8A%D8%AF%D9%8A%D9%88">العربية</a></li><li><a href="/hi/%E0%A4%AC%E0%A5%88%E0%A4%9F%E0%A4%B2%E0%A4%9F%E0%A5%87%E0%A4%95-%E0%A4%B5%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B-%E0%A4%97%E0%A5%87%E0%A4%AE" lang="hi" data-lang="hi" data-names="हिन्दी hindi hi" data-ep-href="/hi/%E0%A4%AC%E0%A5%88%E0%A4%9F%E0%A4%B2%E0%A4%9F%E0%A5%87%E0%A4%95-%E0%A4%B5%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B-%E0%A4%97%E0%A5%87%E0%A4%AE" aria-current="true">हिन्दी</a></li><li><a href="/es/" lang="es" data-lang="es" data-names="español spanish es">Español</a></li><li><a href="/fr/" lang="fr" data-lang="fr" data-names="français french fr">Français</a></li><li><a href="/bn/" lang="bn" data-lang="bn" data-names="বাংলা bengali bn">বাংলা</a></li><li><a href="/pt/" lang="pt" data-lang="pt" data-names="português portuguese pt">Português</a></li><li><a href="/id/" lang="id" data-lang="id" data-names="bahasa indonesia indonesian id">Bahasa Indonesia</a></li><li><a href="/ur/" lang="ur" data-lang="ur" data-names="اردو urdu ur">اردو</a></li><li><a href="/ru/" lang="ru" data-lang="ru" data-names="русский russian ru">Русский</a></li><li><a href="/de/" lang="de" data-lang="de" data-names="deutsch german de">Deutsch</a></li><li><a href="/ja/" lang="ja" data-lang="ja" data-names="日本語 japanese ja">日本語</a></li><li><a href="/pa/" lang="pa" data-lang="pa" data-names="ਪੰਜਾਬੀ punjabi pa">ਪੰਜਾਬੀ</a></li><li><a href="/mr/" lang="mr" data-lang="mr" data-names="मराठी marathi mr">मराठी</a></li><li><a href="/vi/" lang="vi" data-lang="vi" data-names="tiếng việt vietnamese vi">Tiếng Việt</a></li><li><a href="/te/" lang="te" data-lang="te" data-names="తెలుగు telugu te">తెలుగు</a></li><li><a href="/tr/" lang="tr" data-lang="tr" data-names="türkçe turkish tr">Türkçe</a></li><li><a href="/tl/" lang="tl" data-lang="tl" data-names="filipino filipino tl">Filipino</a></li><li><a href="/ta/" lang="ta" data-lang="ta" data-names="தமிழ் tamil ta">தமிழ்</a></li><li><a href="/fa/" lang="fa" data-lang="fa" data-names="فارسی persian fa">فارسی</a></li><li><a href="/ko/" lang="ko" data-lang="ko" data-names="한국어 korean ko">한국어</a></li><li><a href="/th/" lang="th" data-lang="th" data-names="ไทย thai th">ไทย</a></li><li><a href="/it/" lang="it" data-lang="it" data-names="italiano italian it">Italiano</a></li><li><a href="/gu/" lang="gu" data-lang="gu" data-names="ગુજરાતી gujarati gu">ગુજરાતી</a></li><li><a href="/kn/" lang="kn" data-lang="kn" data-names="ಕನ್ನಡ kannada kn">ಕನ್ನಡ</a></li><li><a href="/my/" lang="my" data-lang="my" data-names="မြန်မာ burmese my">မြန်မာ</a></li><li><a href="/pl/" lang="pl" data-lang="pl" data-names="polski polish pl">Polski</a></li><li><a href="/uk/" lang="uk" data-lang="uk" data-names="українська ukrainian uk">Українська</a></li><li><a href="/or/" lang="or" data-lang="or" data-names="ଓଡ଼ିଆ odia or">ଓଡ଼ିଆ</a></li><li><a href="/ml/" lang="ml" data-lang="ml" data-names="മലയാളം malayalam ml">മലയാളം</a></li></ul><p class="eph-lang0" hidden>कोई मेल नहीं</p></div></div><script src="/assets/edgepedia-lang.js?v=73a744f192" defer></script><div class="eph-acct" data-ep-acct data-ui="hi" data-base="https://translate.edgepedia.ai" data-t="{&quot;login&quot;:&quot;लॉगिन करें&quot;,&quot;aria&quot;:&quot;खाता&quot;,&quot;balance&quot;:&quot;{n} क्रेडिट&quot;,&quot;plans&quot;:&quot;योजनाएँ और क्रेडिट&quot;,&quot;signout&quot;:&quot;साइन आउट करें&quot;}"><button type="button" class="eph-acctb" data-acct-login>लॉगिन करें</button></div><link rel="stylesheet" href="/assets/edgepedia-translate.css?v=b272ed3911"><script src="/assets/edgepedia-account.js?v=c4bad7ba53" defer></script></header>
+<main>
+  <p class="crumbs"><span data-nosnippet><a href="/hi/edgepedia/topic/play">खेलकूद, खेल और मनोरंजन</a> <span class="ep-sep">/</span> <a href="/hi/edgepedia/topic/play.digital">वीडियो गेम और डिजिटल खेल</a> <span class="ep-sep">/</span> <a href="/hi/edgepedia/topic/play.digital.games">गेम और गेमप्ले</a> <span class="ep-sep">/</span> <a href="/hi/edgepedia/topic/play.digital.games.titles">अलग-अलग गेम</a> <span class="ep-sep">/</span> <a href="/hi/edgepedia/topic/play.digital.games.titles.titles.pc">PC और कंप्यूटर प्लेटफॉर्म के अलग-अलग गेम</a> <span class="ep-sep">/</span> <a href="/hi/edgepedia/topic/play.digital.games.titles.titles.pc.strategy-and-tactics-titles">रणनीति और सामरिक गेम</a></span></p>
+  <article lang="hi" dir="ltr" class="ep-translated">
+    <div class="tagline" data-nosnippet lang="hi" dir="ltr"><span class="chip">सामान्य · Edgepedia</span><time datetime="2026-09-17">17 सितंबर 2026</time><span>5 मिनट पठन</span><a class="ep-dl" href="/hi/%E0%A4%AC%E0%A5%88%E0%A4%9F%E0%A4%B2%E0%A4%9F%E0%A5%87%E0%A4%95-%E0%A4%B5%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B-%E0%A4%97%E0%A5%87%E0%A4%AE.md?download=1" rel="nofollow" download="बैटलटेक-वीडियो-गेम.md" title="डाउनलोड करें (.md)" aria-label="डाउनलोड करें (.md)"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M8 2v8m-3.5-3.5L8 10l3.5-3.5M3 13h10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a><button type="button" class="ep-share" data-ep-share data-share-label="शेयर करें" data-copied-label="कॉपी हो गया" title="शेयर करें" aria-label="शेयर करें"><span data-ep-share-icon aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M8 2.2v7.3M5 5.2 8 2.2l3 3M3 9.5v3a1.2 1.2 0 0 0 1.2 1.2h7.6A1.2 1.2 0 0 0 13 12.5v-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="ep-share-txt"><span data-ep-share-label>शेयर करें</span><span class="ep-share-ph" aria-hidden="true">शेयर करें</span><span class="ep-share-ph" aria-hidden="true">कॉपी हो गया</span></span></button></div>
+    <h1>बैटलटेक (वीडियो गेम)</h1>
+    <p class="ep-ft-orig" data-nosnippet><a href="/battletech-video-game" hreflang="en" data-lang="en">अंग्रेज़ी मूल पढ़ें</a></p>
+    <script>(function(){var p="/battletech-video-game",a=document.currentScript&&document.currentScript.previousElementSibling&&document.currentScript.previousElementSibling.querySelector('a[data-lang="en"]');if(!a)return;function go(e){if(!e.target||!a.contains(e.target))return;if(e.type==='keydown'&&e.key!=='Enter')return;e.stopPropagation();var h=a.getAttribute('href')||'';if(h===p||(a.pathname===p&&!/[?&]ui=en(?:&|$)/.test(a.search||'')))a.setAttribute('href',p+'?ui='+'en');}['mousedown','auxclick','contextmenu','touchstart','click','keydown'].forEach(function(t){window.addEventListener(t,go,true);});}());</script>
+      <p><strong>बैटलटेक</strong> 2018 का एक बारी-आधारित सामरिक रणनीति वीडियो गेम है, जिसे हेयरब्रेंड स्कीम्स ने विकसित और <a href="/hi/%E0%A4%AA%E0%A5%88%E0%A4%B0%E0%A4%BE%E0%A4%A1%E0%A5%89%E0%A4%95%E0%A5%8D%E0%A4%B8-%E0%A4%87%E0%A4%82%E0%A4%9F%E0%A4%B0%E0%A5%88%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%B5">पैराडॉक्स इंटरैक्टिव</a> ने प्रकाशित किया। इसकी पृष्ठभूमि इसी नाम के टेबलटॉप युद्ध-खेल का बैटलटेक ब्रह्मांड है।<sup><a href="https://www.sarna.net/wiki/BattleTech_(Video_Game)" rel="nofollow noopener">1</a></sup><sup> • </sup><sup><a href="https://www.pcgamer.com/battletech-review/" rel="nofollow noopener">2</a></sup> खिलाड़ी 3025 के उत्तराधिकार युद्धों के दौर में बैटलमेक पायलटों की एक भाड़े की कंपनी की कमान संभालता है, ठेके लेता है, मेकों को अपनी जरूरत के अनुसार ढालता है और षट्कोणीय खानों वाले युद्धक्षेत्र में बारी-बारी से लड़ाइयाँ लड़ता है।<sup><a href="https://battletech.com/video-games/" rel="nofollow noopener">3</a></sup><sup> • </sup><sup><a href="https://battletech.fandom.com/wiki/Campaign" rel="nofollow noopener">4</a></sup></p>
+      <div class="table-wrap"><table><thead><tr><th>प्रमुख तथ्य</th><th>विवरण</th></tr></thead><tbody><tr><td>रिलीज़</td><td>पीसी के लिए 24 अप्रैल 2018<sup><a href="https://www.metacritic.com/game/battletech/?ftag=MCD-06-10aaa1f" rel="nofollow noopener">5</a></sup></td></tr><tr><td>डेवलपर / प्रकाशक</td><td>हेयरब्रेंड स्कीम्स / पैराडॉक्स इंटरैक्टिव<sup><a href="https://www.pcgamer.com/battletech-review/" rel="nofollow noopener">2</a></sup></td></tr><tr><td>वित्तपोषण</td><td>किकस्टार्टर पर 29 सितंबर से 3 नवंबर 2015 के बीच 250,000 डॉलर के लक्ष्य के मुकाबले 41,733 समर्थकों से 2,785,537 डॉलर जुटे<sup><a href="https://www.kickstarter.com/projects/webeharebrained/battletech/" rel="nofollow noopener">6</a></sup></td></tr><tr><td>विधा</td><td>एक्सकॉम-शैली के अभियान मोड के साथ बारी-आधारित सामरिक मेक युद्ध; अधिकतम 2 खिलाड़ियों के लिए ऑनलाइन मल्टीप्लेयर<sup><a href="https://www.pcgamer.com/battletech-review/" rel="nofollow noopener">2</a></sup></td></tr><tr><td>पृष्ठभूमि</td><td>बैटलटेक ब्रह्मांड में 3025 के उत्तराधिकार युद्धों का दौर<sup><a href="https://battletech.com/video-games/" rel="nofollow noopener">3</a></sup></td></tr><tr><td>प्रतिक्रिया</td><td>मेटाक्रिटिक पर 78 अंक; रिलीज़ के समय स्टीम पर उपयोगकर्ता समीक्षाओं में 73%; पीसी गेमर ने 85 अंक दिए<sup><a href="https://mb.cision.com/Main/13927/2591444/890992.pdf" rel="nofollow noopener">7</a></sup><sup> • </sup><sup><a href="https://www.pcgamer.com/battletech-review/" rel="nofollow noopener">2</a></sup></td></tr><tr><td>समीक्षा के समय कीमत</td><td>40 डॉलर / 35 पाउंड<sup><a href="https://www.pcgamer.com/battletech-review/" rel="nofollow noopener">2</a></sup></td></tr></tbody></table></div>
+      <h2>विकास और वित्तपोषण</h2>
+      <p><a href="/hi/%E0%A4%AC%E0%A5%88%E0%A4%9F%E0%A4%B2%E0%A4%9F%E0%A5%87%E0%A4%95">बैटलटेक</a> के सह-निर्माता जॉर्डन वाइसमैन के नेतृत्व में स्थापित सिएटल क्षेत्र के स्टूडियो हेयरब्रेंड स्कीम्स ने बैटलटेक की ओर रुख करने से पहले <a href="/hi/%E0%A4%B6%E0%A5%88%E0%A4%A1%E0%A5%8B%E0%A4%B0%E0%A4%A8">शैडोरन</a> फ्रैंचाइज़ को पुनर्जीवित किया था। 2015 की शुरुआत में स्टूडियो ने कहा कि वह जल्द ही वाइसमैन की एक और कृति पर काम शुरू करेगा, और अटकलें बैटलटेक के पुनरुद्धार की ओर इशारा करने लगीं।<sup><a href="https://www.sarna.net/wiki/BattleTech_(Video_Game)" rel="nofollow noopener">1</a></sup> किकस्टार्टर अभियान 29 सितंबर से 3 नवंबर 2015 तक चला और इसमें 41,733 समर्थकों ने 2,785,537 डॉलर देने का वादा किया, जो 250,000 डॉलर के लक्ष्य से ग्यारह गुने से भी अधिक था।<sup><a href="https://www.kickstarter.com/projects/webeharebrained/battletech/" rel="nofollow noopener">6</a></sup> टाइम ने इस गेम को 2017 के अपने सर्वाधिक प्रतीक्षित खेलों में शामिल किया और बताया कि इसके नए संस्करण का नेतृत्व शृंखला के सह-डिजाइनर जॉर्डन वाइसमैन कर रहे थे।<sup><a href="https://time.com/4620695/most-anticipated-video-games-2017/" rel="nofollow noopener">8</a></sup></p>
+      <aside class="promo" aria-label="EdgeChat के बारे में" lang="hi" dir="ltr"><div data-nosnippet data-promo></div></aside>
+      <script>document.currentScript.previousElementSibling.firstElementChild.innerHTML = "\n        \u003cp>Edgepedia लेखों का एक निःशुल्क, सुव्यवस्थित संग्रह है, जिसे Biostate AI लिखता और अद्यतन रखता है। अपने डिवाइस पर EdgeChat ऐप के ज़रिए Edgepedia के लेख ब्राउज़ करें और खोजें।\u003c/p>\n        \u003ca class=\"promo-cta\" href=\"/download\">अपने डिवाइस पर EdgeChat मुफ़्त डाउनलोड करें\u003cspan aria-hidden=\"true\"> ↗\u003c/span>\u003c/a>\n      ";</script>
+      <p>गेम निर्देशक माइक मैकेन ने टेबलटॉप खेल की परंपराओं को वीडियो गेम के रूप में ढालने का डिजाइन लक्ष्य बताया। एक घोषित उद्देश्य हल्के मेकों को युद्धक्षेत्र में अहम भूमिका देना था, क्योंकि खेल के शुरुआती संस्करणों में सबसे बड़े हथियारों से लैस सबसे भारी मेक उतारने की होड़ लग गई थी। टोह लेने और हल्की इकाइयों को उपयोगी बनाने के लिए सेंसर लॉक जैसी क्षमताएँ जोड़ी गईं। इसकी मदद से पायलट रडार पर दूर दिखने वाले संकेत को चिह्नित कर सकता है और वहाँ तक लांस की दृष्टि-सीमा बढ़ा सकता है।<sup><a href="https://www.gamedeveloper.com/design/inside-the-harebrained-task-of-reviving-i-battletech-i-" rel="nofollow noopener">9</a></sup></p>
+      <h2>खेल-प्रणाली</h2>
+      <p>लड़ाइयाँ चार मेकों की एक टीम, यानी लांस, बारी-आधारित मुकाबले में लड़ती है। चलाया गया हर हथियार ऊष्मा पैदा करता है और एक मेक खुद को नुकसान पहुँचने से पहले केवल एक सीमा तक ही ऊष्मा सह सकता है; इसलिए हर मुठभेड़ का स्वरूप ऊष्मा प्रबंधन से तय होता है।<sup><a href="https://www.pcworld.com/article/401860/battletech-review-pc-performance.html" rel="nofollow noopener">10</a></sup> खिलाड़ी कवच, कोण, गति और आसपास के वातावरण को ध्यान में रखते हुए दुश्मन मेकों के खास हिस्सों को निशाना बनाते हैं और लड़ाई प्रतिकूल होने पर उन्हें कठिन फैसले लेने पड़ते हैं।<sup><a href="https://www.pcgamer.com/the-best-strategy-games/" rel="nofollow noopener">11</a></sup> समीक्षकों ने इसकी सामरिक संरचना की तुलना एक्सकॉम से की: <a href="/hi/%E0%A4%97%E0%A5%87%E0%A4%AE-%E0%A4%87%E0%A4%A8%E0%A5%8D%E0%A4%AB%E0%A5%89%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%B0">गेम इन्फॉर्मर</a> ने लिखा कि एक्सकॉम जैसे आधुनिक रणनीति खेलों के खिलाड़ी मुठभेड़ का सामान्य ढाँचा पहचान लेंगे।<sup><a href="https://gameinformer.com/games/battletech/b/pc/archive/2018/04/27/middling-mechanized-mayhem.aspx" rel="nofollow noopener">12</a></sup></p>
+      <p><strong>अनुकूलन</strong> इसकी एक केंद्रीय विशेषता है। खिलाड़ी हीट सिंक, जंप जेट और पार्टिकल प्रोजेक्शन कैनन (पीपीसी) जैसे हथियारों से मेकों की साज-सज्जा बदलते हैं। पायलट भी आड़ से रक्षात्मक मुद्रा में गोली चलाने या कई लक्ष्यों पर हमला करने जैसे कौशल हासिल करते हैं।<sup><a href="https://gameinformer.com/games/battletech/b/pc/archive/2018/04/27/middling-mechanized-mayhem.aspx" rel="nofollow noopener">12</a></sup> द गार्जियन ने खेल की गति को जानबूझकर धीमी और भारी-भरकम बताया—तेज रफ्तार रोबोट युद्ध के बजाय यह दूसरे विश्व युद्ध के उन टैंकों जैसा है जो एक-दूसरे की कमजोर जगहें तलाशते हैं।<sup><a href="https://www.theguardian.com/games/2018/jun/21/battletech-review-initially-ponderous-then-glorious" rel="nofollow noopener">13</a></sup></p>
+      <h2>अभियान और भाड़े की कंपनी का प्रबंधन</h2>
+      <p>एकल-खिलाड़ी अभियान कहानी मोड है। पात्र बनाने और प्रशिक्षण मिशनों के बाद खिलाड़ी भाड़े की एक कंपनी का प्रबंधन करता है। आर्गो नामक गतिशील आधार-पोत पर सवार होकर वह मेकों में बदलाव और उनकी साज-सज्जा से लेकर मेकवॉरियरों के वेतन और कौशल-विकास तक, दस्ते के वित्त और रसद का जिम्मा संभालता है।<sup><a href="https://battletech.fandom.com/wiki/Campaign" rel="nofollow noopener">4</a></sup> ठेकों की कठिनाई संबंधित तारा-तंत्र की कठिनाई और कहानी की प्रगति के साथ बढ़ती है, और पैसा कंपनी की जीवनरेखा है: बुरी तरह हारी गई लड़ाई या नष्ट हुआ मेक किसी इकाई को खेल के समय के हिसाब से हफ्तों तक काम से बाहर कर सकता है।<sup><a href="https://www.pcworld.com/article/401860/battletech-review-pc-performance.html" rel="nofollow noopener">10</a></sup> हर मिशन से पहले खिलाड़ी पैसे, कबाड़ से मिलने वाले पुर्जों और किसी गुट में प्रतिष्ठा के बीच संतुलन साधते हुए ठेके का इनाम चुनता है।<sup><a href="https://www.pcgamer.com/how-battletech-mixed-defeat-with-victory/" rel="nofollow noopener">14</a></sup></p>
+      <p>बाद के पैचों में एक मुक्त खेल मोड जोड़ा गया, जिसे अभियान मोड या करियर मोड कहा जाता है। इसमें कहानी का अनुसरण करने के बजाय सर्वोच्च करियर रैंक हासिल करना लक्ष्य है।<sup><a href="https://battletech.fandom.com/wiki/Campaign" rel="nofollow noopener">4</a></sup></p>
+      <h2>प्रतिक्रिया</h2>
+      <p>गेम को आम तौर पर अनुकूल समीक्षाएँ मिलीं। <a href="/hi/%E0%A4%AA%E0%A5%80%E0%A4%B8%E0%A5%80-%E0%A4%97%E0%A5%87%E0%A4%AE%E0%A4%B0">पीसी गेमर</a> ने इसे 85 अंक देते हुए कहा कि यह “मजबूत बुनियाद वाला एक गहन सामरिक युद्ध-खेल है, जिस पर एक व्यापक रूप से सफल अभियान प्रणाली टिकी है”; उसी समीक्षा में परीक्षण के लिए इस्तेमाल किए गए हार्डवेयर पर प्रदर्शन और लोडिंग की बनी हुई समस्याओं का भी उल्लेख था।<sup><a href="https://www.pcgamer.com/battletech-review/" rel="nofollow noopener">2</a></sup> पीसीवर्ल्ड ने इसकी रणनीति की प्रशंसा की, लेकिन प्रदर्शन संबंधी समस्याओं और लोड होने में लगने वाले समय की आलोचना की।<sup><a href="https://www.pcworld.com/article/401860/battletech-review-pc-performance.html" rel="nofollow noopener">10</a></sup> गीकवायर ने इसे बेहद कठिन और सीखने में काफी मेहनत माँगने वाला रणनीति खेल बताया, जिसमें दुर्भाग्य से लगा एक ही निर्णायक प्रहार किसी मिशन का फैसला कर सकता है।<sup><a href="https://www.geekwire.com/2018/review-harebraineds-battletech-old-school-license-suggests/" rel="nofollow noopener">15</a></sup> 2018 की पहली छमाही को समेटने वाली पैराडॉक्स की एक अंतरिम रिपोर्ट में मेटाक्रिटिक पर 78 अंक और <a href="/hi/%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%80%E0%A4%AE-%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE">स्टीम</a> की उपयोगकर्ता समीक्षाओं में 73 प्रतिशत दिखाया गया।<sup><a href="https://mb.cision.com/Main/13927/2591444/890992.pdf" rel="nofollow noopener">7</a></sup> बाद में पीसी गेमर ने इसे पीसी के सर्वश्रेष्ठ रणनीति खेलों में शामिल किया और इसे टेबलटॉप खेल के रूपांतरण तथा एक्सकॉम के डिजाइन ढाँचे का मेल बताया।<sup><a href="https://www.pcgamer.com/the-best-strategy-games/" rel="nofollow noopener">11</a></sup></p>
+      <h2>रिलीज़ के बाद की सामग्री</h2>
+      <p>डाउनलोड की जा सकने वाली सामग्री से नए मेक, फ्लैशपॉइंट कथानक और अन्य सामग्री जुड़े, लेकिन डीएलसी में अभियान की कहानी का कोई नया मिशन नहीं जोड़ा गया; फ्लैशपॉइंट कहानी से अलग मोडों से जुड़े हैं।<sup><a href="https://steamcommunity.com/app/637090/discussions/0/1642039362995069407/" rel="nofollow noopener">16</a></sup> बैटलटेक की आधिकारिक साइट 2018 के इस गेम को 3025 के उत्तराधिकार युद्धों की पृष्ठभूमि वाला बारी-आधारित सामरिक रणनीति खेल बताती है, जिसकी गहन कहानी और मेक अनुकूलन की प्रशंसा हुई है और जो पीसी पर स्टीम और जीओजी के माध्यम से उपलब्ध है।<sup><a href="https://battletech.com/video-games/" rel="nofollow noopener">3</a></sup> बीईएक्स और रोगटेक जैसे समुदाय-निर्मित व्यापक बदलाव वाले मॉडों ने रिलीज़ के बाद खेल का विस्तार किया, और अक्सर पिरान्हा गेम्स के अलग मेकवॉरियर 5 खेलों के साथ इसकी सिफारिश की जाती है।<sup><a href="https://battletech.com/video-games/" rel="nofollow noopener">3</a></sup></p>
+      <section class="ep-related" aria-label="संबंधित लेख"><h2 lang="hi" dir="ltr">संबंधित लेख</h2><ul lang="hi" dir="ltr">
+        <li><a href="/hi/%E0%A4%8F%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A4%BE%E0%A4%AF%E0%A4%B0-%E0%A4%91%E0%A4%AB-%E0%A4%B8%E0%A4%BF%E0%A4%A8-%E0%A4%B5%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B-%E0%A4%97%E0%A5%87%E0%A4%AE">एम्पायर ऑफ सिन (वीडियो गेम)</a><span class="ep-rel-snip">एम्पायर ऑफ सिन पात्रों पर केंद्रित एक रणनीतिक गेम है, जिसे रोमेरो गेम्स ने विकसित और पैराडॉक्स…</span></li>
+        <li><a href="/hi/%E0%A4%B5%E0%A5%89%E0%A4%B0%E0%A4%B9%E0%A5%88%E0%A4%AE%E0%A4%B0-40-000-%E0%A4%AE%E0%A5%87%E0%A4%95%E0%A5%88%E0%A4%A8%E0%A4%BF%E0%A4%95%E0%A4%B8-ii">वॉरहैमर 40,000: मेकैनिकस II</a><span class="ep-rel-snip">वॉरहैमर 40,000: मेकैनिकस II बारी-आधारित सामरिक रणनीति गेम है, जिसे फ्रांसीसी स्टूडियो बुलवार्क…</span></li>
+        <li><a href="/hi/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%8B%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE-%E0%A4%8F%E0%A4%A8-%E0%A4%8F%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A4%BE%E0%A4%AF%E0%A4%B0-%E0%A4%85%E0%A4%82%E0%A4%A1%E0%A4%B0-%E0%A4%A6-%E0%A4%B8%E0%A4%A8">विक्टोरिया: एन एम्पायर अंडर द सन</a><span class="ep-rel-snip">विक्टोरिया: एन एम्पायर अंडर द सन स्वीडिश स्टूडियो पैराडॉक्स एंटरटेनमेंट (अब पैराडॉक्स इंटरएक्टिव)…</span></li>
+        <li><a href="/hi/%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8-%E0%A4%95%E0%A5%89%E0%A4%AE-%E0%A4%9F%E0%A5%87%E0%A4%B0%E0%A4%B0-%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%89%E0%A4%AE-%E0%A4%A6-%E0%A4%A1%E0%A5%80%E0%A4%AA">एक्स-कॉम: टेरर फ्रॉम द डीप</a><span class="ep-rel-snip">एक्स-कॉम: टेरर फ्रॉम द डीप बारी-आधारित रणनीति का एक खेल है, जिसे माइक्रोप्रोज़ ने 1995 में डॉस के…</span></li>
+        <li><a href="/hi/%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%97%E0%A4%A1%E0%A4%AE-%E0%A4%B5%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B-%E0%A4%97%E0%A5%87%E0%A4%AE">किंगडम (वीडियो गेम)</a><span class="ep-rel-snip">किंगडम एक न्यूनतम शैली का 2D साइड-स्क्रॉलिंग रणनीति और प्रबंधन गेम है। इसमें घोड़े पर सवार एक…</span></li>
+      </ul></section>
+      <h2 lang="en" dir="ltr">References</h2>
+      <ol lang="en" dir="ltr"><li><a href="https://www.sarna.net/wiki/BattleTech_(Video_Game)" rel="nofollow noopener">BattleTech (Video Game) – BattleTechWiki (Sarna.net)</a></li><li><a href="https://www.pcgamer.com/battletech-review/" rel="nofollow noopener">BattleTech review – PC Gamer</a></li><li><a href="https://battletech.com/video-games/" rel="nofollow noopener">Video Games – BATTLETECH, official site</a></li><li><a href="https://battletech.fandom.com/wiki/Campaign" rel="nofollow noopener">Campaign – Battletech Wiki (Fandom)</a></li><li><a href="https://www.metacritic.com/game/battletech/?ftag=MCD-06-10aaa1f" rel="nofollow noopener">BattleTech Reviews – Metacritic</a></li><li><a href="https://www.kickstarter.com/projects/webeharebrained/battletech/" rel="nofollow noopener">BATTLETECH – Kickstarter, Harebrained Schemes LLC</a></li><li><a href="https://mb.cision.com/Main/13927/2591444/890992.pdf" rel="nofollow noopener">Paradox Interactive interim report, Q1–Q2 2018 (Cision)</a></li><li><a href="https://time.com/4620695/most-anticipated-video-games-2017/" rel="nofollow noopener">TIME's 50 Most Anticipated Video Games of 2017</a></li><li><a href="https://www.gamedeveloper.com/design/inside-the-harebrained-task-of-reviving-i-battletech-i-" rel="nofollow noopener">Inside the Harebrained task of reviving Battletech – Game Developer</a></li><li><a href="https://www.pcworld.com/article/401860/battletech-review-pc-performance.html" rel="nofollow noopener">BattleTech review-in-progress – PCWorld</a></li><li><a href="https://www.pcgamer.com/the-best-strategy-games/" rel="nofollow noopener">The best strategy games on PC – PC Gamer</a></li><li><a href="https://gameinformer.com/games/battletech/b/pc/archive/2018/04/27/middling-mechanized-mayhem.aspx" rel="nofollow noopener">Battletech Review: Middling Mechanized Mayhem – Game Informer</a></li><li><a href="https://www.theguardian.com/games/2018/jun/21/battletech-review-initially-ponderous-then-glorious" rel="nofollow noopener">BattleTech review – The Guardian</a></li><li><a href="https://www.pcgamer.com/how-battletech-mixed-defeat-with-victory/" rel="nofollow noopener">How BattleTech mixed defeat with victory – PC Gamer</a></li><li><a href="https://www.geekwire.com/2018/review-harebraineds-battletech-old-school-license-suggests/" rel="nofollow noopener">Review: Harebrained's 'BattleTech' – GeekWire</a></li><li><a href="https://steamcommunity.com/app/637090/discussions/0/1642039362995069407/" rel="nofollow noopener">BATTLETECH General Discussions – Steam Community</a></li></ol>
+      <hr lang="en" dir="ltr">
+      <p lang="en" dir="ltr"><span data-nosnippet><em><span class="ep-wdate">Initially written Sep 17, 2026 · </span>Reviewed: Sep 30, 2026; Oct 21, 2026 · Edited: Sep 30, 2026; Oct 21, 2026</em></span></p>
+    <div class="ep-end" data-ep-id="ep4txw1aqt" data-ep-node="play.digital.games.titles.titles.pc.strategy-and-tactics-titles" data-ep-label="Strategy and tactics titles" aria-hidden="true" style="height:1px"></div>
+    <section class="ep-notes" aria-label="आपके नोट्स" hidden data-nosnippet data-hj-suppress><p class="ep-eyebrow">आपके नोट्स</p><div class="ep-notes-list"></div><div class="ep-note-new"><textarea rows="1" placeholder="नोट जोड़ें" aria-label="नोट जोड़ें" data-hj-suppress></textarea><button type="button" class="ep-note-send" aria-label="नोट सहेजें" disabled><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 12V2M2.5 6.5 7 2l4.5 4.5"/></svg></button></div></section>
+    <nav class="related" aria-label="Edgepedia में और लेख"><div data-nosnippet>
+      <h2 lang="hi" dir="ltr">रणनीति और सामरिक गेम में और लेख</h2>
+      <ul>
+        <li><a href="/hi/%E0%A4%AC%E0%A4%BF%E0%A4%AF%E0%A5%89%E0%A4%A8%E0%A5%8D%E0%A4%A1-%E0%A4%91%E0%A4%B2-%E0%A4%B0%E0%A5%80%E0%A4%9C%E0%A4%A8">बियॉन्ड ऑल रीजन</a></li>
+        <li><a href="/hi/%E0%A4%8F%E0%A4%9C-%E0%A4%91%E0%A4%AB-%E0%A4%8F%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A4%BE%E0%A4%AF%E0%A4%B0%E0%A5%8D%E0%A4%B8-%E0%A4%A6-%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC-%E0%A4%91%E0%A4%AB-%E0%A4%B0%E0%A5%8B%E0%A4%AE">एज ऑफ एम्पायर्स: द राइज़ ऑफ रोम</a></li>
+        <li><a href="/hi/%E0%A4%AC%E0%A5%8D%E0%A4%B2%E0%A4%BF%E0%A4%9F%E0%A5%8D%E0%A4%9C%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%97-%E0%A4%B5%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B-%E0%A4%97%E0%A5%87%E0%A4%AE">ब्लिट्जक्रिग (वीडियो गेम)</a></li>
+        <li><a href="/hi/%E0%A4%8F%E0%A4%9C-%E0%A4%91%E0%A4%AB-%E0%A4%8F%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A4%BE%E0%A4%AF%E0%A4%B0%E0%A5%8D%E0%A4%B8-ii">एज ऑफ एम्पायर्स II</a></li>
+        <li><a href="/hi/%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%95%E0%A4%A8-%E0%A4%90%E0%A4%B0%E0%A5%8B-%E0%A4%B5%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B-%E0%A4%97%E0%A5%87%E0%A4%AE">ब्रोकन ऐरो (वीडियो गेम)</a></li>
+      </ul>
+    </div></nav>
+    <nav class="ep-ring" aria-label="निकटवर्ती लेख" data-nosnippet><span>‹ <a href="/hi/%E0%A4%8F%E0%A4%9C-%E0%A4%91%E0%A4%AB-%E0%A4%8F%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A4%BE%E0%A4%AF%E0%A4%B0%E0%A5%8D%E0%A4%B8-%E0%A4%A6-%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC-%E0%A4%91%E0%A4%AB-%E0%A4%B0%E0%A5%8B%E0%A4%AE" rel="prev">एज ऑफ एम्पायर्स: द राइज़ ऑफ रोम</a></span><span><a href="/hi/%E0%A4%AC%E0%A4%BF%E0%A4%AF%E0%A5%89%E0%A4%A8%E0%A5%8D%E0%A4%A1-%E0%A4%91%E0%A4%B2-%E0%A4%B0%E0%A5%80%E0%A4%9C%E0%A4%A8" rel="next">बियॉन्ड ऑल रीजन</a> ›</span></nav>
+    <div class="report-row" data-nosnippet lang="hi" dir="ltr"><button type="button" class="report-btn" data-report aria-haspopup="dialog" aria-controls="reportDialog">त्रुटि बताएँ</button></div>
+    <p class="rights" lang="hi" dir="ltr"><span data-nosnippet>© 2026 Biostate AI. <a href="/hi/edgepedia/license">Edgepedia Community License</a> के तहत श्रेय देकर निःशुल्क उपयोग किया जा सकता है। <a href="/hi/developers#reference-cards">संदर्भ कार्ड एम्बेड करें</a>।</span></p>
+  </article>
+</main>
+<dialog class="report" id="reportDialog" aria-labelledby="reportTitle" data-nosnippet>
+  <form method="dialog" class="report-form" novalidate><div data-nosnippet>
+    <div class="report-head"><h2 id="reportTitle">त्रुटि बताएँ</h2><button type="button" class="report-close" data-report-close aria-label="बंद करें">×</button></div>
+    <p class="report-article">बैटलटेक (वीडियो गेम)</p>
+    <div class="report-body">
+      <div class="report-reasons" role="group" aria-label="क्या गलत है">
+        <button type="button" data-reason="factually_wrong" aria-pressed="false">तथ्य गलत हैं</button>
+        <button type="button" data-reason="wording_confusing" aria-pressed="false">भाषा अस्पष्ट है</button>
+        <button type="button" data-reason="missing_facts" aria-pressed="false">तथ्य छूट गए हैं</button>
+        <button type="button" data-reason="other" aria-pressed="false">अन्य</button>
+      </div>
+      <div class="report-side">
+        <label class="report-hint" for="reportComment">हमें और बताएँ (वैकल्पिक)</label>
+        <textarea id="reportComment" name="comment" maxlength="4000" placeholder="कोई वाक्य या उद्धरण मददगार होगा।"></textarea>
+        <div class="report-actions"><span class="report-hint" id="reportHint">कम से कम एक कारण चुनें।</span><button type="submit" class="report-submit" id="reportSubmit" disabled>रिपोर्ट भेजें</button></div>
+        <p class="report-status" id="reportStatus" aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="report-success" hidden><div class="report-check" aria-hidden="true">✓</div><h3>आपकी प्रतिक्रिया के लिए धन्यवाद</h3><p>आपकी रिपोर्ट मिल गई है।</p><button type="button" class="report-submit" data-report-done>हो गया</button></div>
+  </div></form>
+</dialog>
+<script>
+(function () {
+  var context = {"id":"report","opener":"[data-report]","heading":"त्रुटि बताएँ","needReason":true,"needText":false,"hintPick":"कम से कम एक कारण चुनें।","hintText":"","submitLabel":"रिपोर्ट भेजें","title":"Edgepedia: बैटलटेक (वीडियो गेम)","titlePrefix":"","titleFallback":"","head":"Reader report on an Edgepedia article.","reasonsName":"What is wrong","tail":"Article: https://www.edgepedia.org/battletech-video-game\nApp: Edgepedia · Sports, games, and recreation\nSlug: battletech-video-game","category":"edge_app","priority":"P3","app":"","words":{"sending":"भेज रहे हैं…","sent":"धन्यवाद — रिपोर्ट भेज दी गई है। आप “तकनीकी गड़बड़ी बताएँ” पृष्ठ पर इसकी स्थिति देख सकते हैं।","sentId":"धन्यवाद — रिपोर्ट {id} के रूप में भेज दी गई है। आप “तकनीकी गड़बड़ी बताएँ” पृष्ठ पर इसकी स्थिति देख सकते हैं।","failed":"रिपोर्ट नहीं भेजी जा सकी।","retry":"कृपया एक मिनट बाद फिर कोशिश करें।"}};
+  var dialog = document.getElementById(context.id + 'Dialog');
+  var open = document.querySelectorAll(context.opener);
+  if (!dialog || !open.length || typeof dialog.showModal !== 'function') { console.error(context.heading + ' dialog is unavailable.'); return; }
+  var reasons = Array.prototype.slice.call(dialog.querySelectorAll('[data-reason]'));
+  var submit = document.getElementById(context.id + 'Submit');
+  var hint = document.getElementById(context.id + 'Hint');
+  var status = document.getElementById(context.id + 'Status');
+  var comment = document.getElementById(context.id + 'Comment');
+  var sending = false;
+  var success = dialog.querySelector('.report-success');
+  var bodyPanel = dialog.querySelector('.report-body');
+  function picked() { return reasons.filter(function (b) { return b.getAttribute('aria-pressed') === 'true'; }); }
+  function missing() {
+    if (context.needReason && picked().length === 0) return context.hintPick;
+    if (context.needText && !String(comment.value || '').trim()) return context.hintText;
+    return '';
+  }
+  function sync() {
+    var why = missing();
+    submit.disabled = sending || !!why;
+    hint.textContent = why;
+  }
+  function reporterKey() {
+    try {
+      var key = localStorage.getItem('edgechat_bug_key');
+      if (!key || !/^rk_[A-Za-z0-9]{8,32}$/.test(key)) {
+        var bytes = crypto.getRandomValues(new Uint8Array(12));
+        key = 'rk_' + Array.prototype.map.call(bytes, function (b) { return 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789'[b % 62]; }).join('');
+        localStorage.setItem('edgechat_bug_key', key);
+      }
+      return key;
+    } catch (e) { console.warn('Feedback reporter identity could not be saved.', e); return null; }
+  }
+  reasons.forEach(function (b) { b.addEventListener('click', function () { b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true')); sync(); }); });
+  if (context.needText) comment.addEventListener('input', sync);
+  var previousOverflow;
+  open.forEach(function (button) { button.addEventListener('click', function () {
+    previousOverflow = document.documentElement.style.overflow;
+    document.documentElement.style.overflow = 'hidden';
+    dialog.showModal();
+    if (!success.hidden) dialog.querySelector('[data-report-done]').focus();
+    else if (context.needReason) (picked()[0] || reasons[0]).focus();
+    else comment.focus();
+  }); });
+  dialog.addEventListener('close', function () { document.documentElement.style.overflow = previousOverflow || ''; });
+  dialog.querySelector('[data-report-done]').addEventListener('click', function () {
+    dialog.close(); success.hidden = true; bodyPanel.hidden = false;
+  });
+  dialog.querySelector('[data-report-close]').addEventListener('click', function () { dialog.close(); });
+  dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
+  dialog.querySelector('form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var chosen = picked();
+    if (sending || missing()) { sync(); return; }
+    var labels = chosen.map(function (b) { return b.textContent.trim(); });
+    var text = comment.value.trim();
+    var first = text.split('\n')[0].trim();
+    var body = {
+      title: context.title || (context.titlePrefix + (first ? (first.length > 100 ? first.slice(0, 99) + '…' : first) : context.titleFallback)),
+      description: context.head + '\n' + (labels.length ? '\n' + context.reasonsName + ': ' + labels.join(', ') + '\n' : '') + (text ? '\nComment: ' + text + '\n' : '') +
+        '\n' + context.tail,
+      category: context.category, priority: context.priority, reporter_key: reporterKey() || undefined
+    };
+    if (context.app) body.app = context.app;
+    sending = true;
+    reasons.forEach(function (b) { b.disabled = true; }); comment.disabled = true;
+    submit.disabled = true; submit.textContent = (context.words && context.words.sending) || 'Sending…'; status.textContent = ''; status.className = 'report-status';
+    // the bug tracker stays on www.edgechat.ai (Olivia 2026-11-08): posted there cross-origin, allowed there for edgepedia.org
+    fetch('https://www.edgechat.ai/api/bugs?action=create', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, data: d }; }); })
+      .then(function (res) {
+        if (!res.ok) throw new Error(context.words ? context.words.failed : res.data.error || 'The report could not be sent.');
+        var id = res.data.bug && res.data.bug.id ? res.data.bug.id : '';
+        status.className = 'report-status ok';
+        status.textContent = context.words ? (id ? context.words.sentId.replace('{id}', id) : context.words.sent) : 'Thank you — sent' + (id ? ' as ' + id : '') + '. You can follow it on the Report a bug page.';
+        reasons.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); }); comment.value = '';
+        bodyPanel.hidden = true; success.hidden = false;
+        success.querySelector('p').textContent = status.textContent;
+        if (dialog.open) dialog.querySelector('[data-report-done]').focus();
+      })
+      .catch(function (err) {
+        console.error(context.heading + ' submission failed.', err);
+        status.className = 'report-status err';
+        status.textContent = err.message + ' ' + ((context.words && context.words.retry) || 'Please try again in a minute.');
+      }).finally(function () {
+        sending = false; reasons.forEach(function (b) { b.disabled = false; }); comment.disabled = false;
+        submit.textContent = context.submitLabel; sync();
+      });
+  });
+  sync();
+})();
+</script>
+<div class="sfoot" role="contentinfo"><div class="sfoot-in" data-nosnippet><span>© 2026 Biostate AI</span><div class="sfoot-links"><a href="/hi/edgepedia/about">परिचय</a><a href="/hi/edgepedia/quality">Edgepedia गुणवत्ता आश्वासन</a><a href="/hi/edgepedia/updates">बदलावों की सूची</a><a href="/hi/developers">डेवलपर</a><a href="/hi/edgepedia/privacy">निजता</a><a href="/hi/#report">तकनीकी गड़बड़ी बताएँ</a></div></div></div>
+</body>
+</html>

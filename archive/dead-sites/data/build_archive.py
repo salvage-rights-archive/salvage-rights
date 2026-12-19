@@ -233,6 +233,8 @@ SITES = [
     ('battletech_ko_dcinside', 'DCInside BattleTech-MechWarrior minor gallery (배틀테크-맥워리어 마이너 갤러리)', 'https://gall.dcinside.com/mgallery/board/lists?id=mwo', 'live, Korean community gallery', 'archived 2026-12-18 (live copies)', 'Korean BattleTech-MechWarrior community on DCInside; gallery main page and a MechWarrior 5: Clans Korean localization patch release post saved.'),
     ('battletech_pt_tribogamer', 'Fórum Tribo Gamer - BATTLETECH translation project', 'https://forum.tribogamer.com/viewtopic.php?t=48817', 'live, Brazilian gaming forum', 'archived 2026-12-18 (live copy)', 'Brazilian Portuguese forum thread for the BATTLETECH Digital Deluxe Content fan translation project; thread page saved.'),
     ('fondationdraco', 'Fondation Draco - BattleTech (French)', 'https://fondationdraco.fr/category/battletech/', 'live, active French fan site', 'archived 2026-12-18 (live copies)', 'French Shadowrun/BattleTech fan site Fondation Draco; BattleTech category page and all 50 BattleTech posts (2009-2025) saved and translated to English.'),
+    ('edgepedia_hi', 'Edgepedia - BattleTech articles (Hindi)', 'https://www.edgepedia.org/hi/बैटलटेक', 'live, AI-written encyclopedia', 'archived 2026-12-19 (live copies)', 'Hindi-language Edgepedia encyclopedia articles: BattleTech, BattleTech (video game), MechWarrior 5: Mercenaries, MechWarrior 5: Clans and FASA; Edgepedia (Biostate AI), Edgepedia Community License 1.1 (free to use with credit); archived as the only Hindi BattleTech content found.'),
+    ('edgepedia_ar', 'Edgepedia - BattleTech articles (Arabic)', 'https://www.edgepedia.org/ar/باتل-تك', 'live, AI-written encyclopedia', 'archived 2026-12-19 (live copies)', 'Arabic-language Edgepedia encyclopedia articles: BattleTech, BattleTech (video game), MechWarrior 5: Mercenaries, MechWarrior 5: Clans and FASA; Edgepedia (Biostate AI), Edgepedia Community License 1.1 (free to use with credit); archived as the only Arabic BattleTech content found.'),
 ]
 
 PAGES = [
@@ -1520,6 +1522,11 @@ CHECKS = [
     ('facebook.com/groups/449983991492289', 'https://www.facebook.com/groups/449983991492289', 'login', 'login wall', 'Thai Battletech Thailand Facebook group; only found Thai BattleTech community, requires Facebook login, so not archived.'),
     ('hmong.in.th/wiki/BattleTech', 'https://hmong.in.th/wiki/BattleTech', '200', 'Wikipedia mirror', 'Thai-language Wikipedia mirror article, not fan content; not archived.'),
     ('Indonesian BattleTech sources', 'https://www.google.com/', 'none', 'no fan site found', 'Searches found no Indonesian BattleTech fan site, blog or community page in this pass.'),
+    ('www.edgepedia.org', 'https://www.edgepedia.org/battletech', '200', 'live, AI-written encyclopedia', 'Hindi and Arabic Edgepedia BattleTech/MechWarrior/FASA articles (5 each) archived 2026-12-19 with credit under the Edgepedia Community License 1.1.'),
+    ('hi.wikipedia.org / ar.wikipedia.org BattleTech', 'https://en.wikipedia.org/wiki/BattleTech', '200', 'no Hindi or Arabic article', 'The English BattleTech article lists 12 language editions; none are Hindi, Arabic or other Indian languages.'),
+    ('amazon.in Hindi BattleTech listings', 'https://www.amazon.in/', '200', 'live, commercial product listings', 'Hindi auto-translated pages for official Catalyst Game Labs BattleTech products found; not archived as commercial listings.'),
+    ('Indian-language BattleTech search', 'https://www.bing.com/', 'none', 'no other Indian-language content found', 'Searches in Hindi, Bengali, Tamil, Telugu, Marathi, Urdu, Punjabi, Gujarati, Kannada, Malayalam, Odia and Assamese found only Edgepedia Hindi articles and Amazon.in product listings; no fan sites, wikis or Hindi videos.'),
+    ('Arabic BattleTech search', 'https://www.bing.com/', 'none', 'no Arabic fan content found', 'Searches found Edgepedia Arabic articles only; no Arabic fan sites, forums, blogs or videos, and Arabic Wikipedia has no BattleTech article.'),
 ]
 
 
