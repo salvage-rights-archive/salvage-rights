@@ -16,6 +16,7 @@
 import type { AsWeaponRow } from "./as-convert";
 import { SAMPSON_FIGURES_BOOK } from "./archaeology-sampson-figures";
 import { EXTENDABLE_TURRET_BOOK, EXTENDABLE_TURRET_IDS } from "./extendable-turret";
+import { OPTICAL_PROBE_CITE, VEHICLE_SEALING_CITE } from "./solaris7-vehicle-gear";
 import {
   PLEIADES_AC12, PLEIADES_ALCYONE, PLEIADES_AMMO_FEED, PLEIADES_AUTOCANNONS, PLEIADES_BLUE_SAVIOUR, PLEIADES_BOOSTED_AMMO, PLEIADES_GRAB_BAG, PLEIADES_PERSONAL_ECM,
   PLEIADES_SMOKE_LAUNCHER, PLEIADES_SR1,
@@ -87,6 +88,9 @@ export const FAN_EQUIPMENT_SPECIALS: FanEquipmentSpecial[] = [
   { codes: ["DMS"], ids: ["spider-drone-sensor-module-is"], because: "sensor modules for its drones", cite: SAMPSON, counted: true },
   { codes: ["DMC"], ids: ["spider-drone-courier-module-is"], because: "courier modules for its drones", cite: SAMPSON, counted: true },
   { codes: ["XTUR"], ids: [...EXTENDABLE_TURRET_IDS], because: "an extendable turret (Thunder's idea)", cite: { book: EXTENDABLE_TURRET_BOOK, page: 1, checked: "text" } },
+  // The vehicles of the old Solaris7 armories (data/solaris7-vehicle-gear.ts). Sealing also earns SOA with an engine that needs no air (rules/as-convert-vehicle.ts).
+  { codes: ["RCN"], ids: ["advanced-optical-probe-is"], because: "an Advanced Optical Probe", cite: { book: OPTICAL_PROBE_CITE.book, page: 1, checked: "text" } },
+  { codes: ["SEAL"], ids: ["vehicle-environmental-sealing-is"], because: "environmental sealing", cite: { book: VEHICLE_SEALING_CITE.book, page: 1, checked: "text" } },
   // Pleiades Mechworks. The personal ECM suite works in its own hex only: the book's Light ECM, "ECM with a 2-inch bubble".
   { codes: ["LECM"], ids: ["personal-ecm-suite-is"], because: "a \"Personal\" ECM Suite (ECM in its own hex only)", cite: post(PLEIADES_PERSONAL_ECM) },
   { codes: ["AAF"], ids: ["advanced-ammunition-feed-is"], because: "an Advanced Ammunition Feed", cite: post(PLEIADES_AMMO_FEED) },

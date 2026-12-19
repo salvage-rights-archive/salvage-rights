@@ -69,6 +69,8 @@ function partLines(edition: string): string[] {
 const ADDED_SINCE = new Set([
   // The extendable turret (Thunder's idea, data/extendable-turret.ts), held by rules/extendable-turret.test.ts and rules/fan-made-rows.test.ts.
   "extendable-turret-is", "extendable-turret-clan",
+  // The gear of the old Solaris7 armories' vehicles (data/solaris7-vehicle-gear.ts), held by rules/solaris7-vehicle-gear.test.ts and rules/fan-made-rows.test.ts.
+  "advanced-optical-probe-is", "luxury-passenger-bay-is", "vehicle-environmental-sealing-is",
   // Battle armor: one-shot launchers, anti-personnel mount, mission equipment, advanced PDS (rules/battlearmor/equipment.test.ts).
   "ba-srm-1-os-is", "ba-srm-2-os-is", "ba-srm-3-os-is", "ba-srm-4-os-is", "ba-srm-5-os-is", "ba-srm-6-os-is", "ba-lrm-2-os-is", "ba-srm-1-os-clan", "ba-srm-2-os-clan", "ba-srm-3-os-clan", "ba-srm-5-os-clan", "ba-lrm-2-os-clan", "ba-lrm-5-os-clan", "ba-advanced-srm-2-os-clan", "ba-advanced-srm-4-os-clan", "ba-ap-mount-is", "ba-ap-mount-clan", "ba-mission-equipment-is", "ba-mission-equipment-clan", "ba-apds-is",
   // The hand-held searchlight (TM p. 237), held by rules/support-vehicle/blk.test.ts.
@@ -224,10 +226,12 @@ const GOLDEN: Golden = {
   // Parts retaken on 2026-12-17 (GOLDEN_DUMP, lines read): stealth armor's slots per body gained the fan-made hexapod's (data/hexapod.ts), the one line that moved in all three editions; rows and sample units are unchanged.
   // Sample units retaken on 2026-12-18 (GOLDEN_DUMP, diffed) in all three editions: automatic Clan CASE read as Mordel reads it (rules/case.ts). The one line that moved is the Clan OmniMech, whose
   // left torso holds only Gauss ammunition and so pays no automatic CASE there; every other unit is unchanged.
-  "total-warfare": { parts: [83, "fee358f9cd59105b"], rows: [1624, "f3155ebf3674d29d"], units: [73, "24f87afc2089c109"] },
+  // Rows retaken on 2026-12-19 (GOLDEN_DUMP with and without the change, diffed) for both current editions: the six bridgelayer rows may go on a vehicle, at one slot (TechManual pp. 242 and 344).
+  // Those six lines are all that moved; parts and sample units are unchanged.
+  "total-warfare": { parts: [83, "fee358f9cd59105b"], rows: [1624, "540cb831e191c0cd"], units: [73, "24f87afc2089c109"] },
   // Rows retaken (bcr-tm only, same count, units unchanged): the Artemis-capable ammunition row feeds the Extended LRM under the Core Rulebook (errata v0.2 p. 5).
   // Rows retaken on 2026-12-15: one more row, the Fan-made Conversion Gear, with availability 3150; parts and sample units are unchanged.
-  "bcr-tm": { parts: [83, "fee358f9cd59105b"], rows: [1624, "92ed5b1dce447dde"], units: [73, "24f87afc2089c109"] },
+  "bcr-tm": { parts: [83, "fee358f9cd59105b"], rows: [1624, "073706ccd27d19c6"], units: [73, "24f87afc2089c109"] },
   // The sample units were run at 3cab3b2 and at a516340 (a temporary worktree of that commit, the same test file). The current editions were equal. Master Rules, Revised differed by two lines: a "level" error
   // on the tripod and on the Land-Air 'Mech, cited to IO:AE in Advanced's words, that the Level Three slice let through (review 9, T8: a book named only for a weight joined the books the edition plays, and
   // the level check, now on for the edition, asked the body for TechManual's level and not the list's). The fix removes both: every checksum here is a516340's exactly.

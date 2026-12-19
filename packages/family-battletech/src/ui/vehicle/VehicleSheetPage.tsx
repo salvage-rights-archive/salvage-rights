@@ -7,6 +7,7 @@ import { BASE, omniLinkOf, primaryOf } from "../../rules/omni-core";
 import { DEFAULT_EDITION } from "../../data/editions";
 import { homebrewSpecOf } from "../../data/homebrew-designs";
 import { homebrewDesignOf } from "../../rules/homebrew-designs";
+import { solaris7VehicleOf } from "../../rules/solaris7-vehicles";
 import { teamSampleSpecOf } from "../../data/team-samples";
 import { teamSampleRecordOf } from "../../rules/team-samples";
 import { vehicleOmni } from "../../rules/vehicle/omni";
@@ -56,7 +57,11 @@ function SheetLoader({ id }: { id: string }) {
           else {
             const team = teamSampleSpecOf(id);
             if (team?.family === "vehicle" && team.recordSheet === true) setLoaded({ state: "ready", catalog, record: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, savedId: id, chassis: false });
-            else setLoaded({ state: "missing" });
+            else {
+              const armory = await solaris7VehicleOf(id, catalog);
+              if (!live) return;
+              setLoaded(armory === undefined ? { state: "missing" } : { state: "ready", catalog, record: armory, savedId: id, chassis: false });
+            }
           }
         } else if (entry.chassis) {
           // An OmniVehicle chassis prints one configuration, or the base (c=base); the Primary where the address names none.

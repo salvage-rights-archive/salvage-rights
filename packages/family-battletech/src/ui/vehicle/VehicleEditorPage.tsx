@@ -45,6 +45,7 @@ import { DEFAULT_EDITION, bvLabel, bvSpelled, bvWord, editionName } from "../../
 import { homebrewSpecOf } from "../../data/homebrew-designs";
 import { homebrewDesignOf } from "../../rules/homebrew-designs";
 import { teamSampleRecordOf } from "../../rules/team-samples";
+import { solaris7VehicleOf } from "../../rules/solaris7-vehicles";
 import { teamSampleSpecOf } from "../../data/team-samples";
 import { vehicleBookOf, figureNotes, pageOf } from "./book";
 
@@ -87,7 +88,11 @@ function Loader({ id }: { id: string }) {
           else {
             const team = teamSampleSpecOf(id);
             if (team?.family === "vehicle") setLoaded({ state: "ready", storage, catalog, doc: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as VehicleRecord, unsaved: true });
-            else setLoaded({ state: "missing" });
+            else {
+              const armory = await solaris7VehicleOf(id, catalog);
+              if (!live) return;
+              setLoaded(armory === undefined ? { state: "missing" } : { state: "ready", storage, catalog, doc: armory, unsaved: true });
+            }
           }
         } else if (entry.chassis) setLoaded({ state: "ready", storage, catalog, doc: entry.chassis });
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
@@ -346,6 +351,11 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
           </ul>
         )}
         {dirty && <p className="bt-hint">{neverSaved ? "This vehicle is not saved yet. Review it, then press Save." : "You have changes that are not saved."}</p>}
+        {record.notes["notes"] !== undefined && record.notes["notes"] !== "" && (
+          <p className="bt-hint bt-unit-note" data-testid="vehicle-note">
+            {record.notes["notes"]}
+          </p>
+        )}
         {notes.length > 0 && (
           <details className="bt-notes" aria-labelledby={notesId}>
             <summary id={notesId}>{notesTitle}</summary>

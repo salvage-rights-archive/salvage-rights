@@ -396,6 +396,7 @@ export default function VehicleSheet({ record, catalog, textHeading, quirksInPla
         </table>
         {adjusted && <p>{HEAT_KEY}</p>}
         <p>{`Ammo: ${ammo.length === 0 ? "none" : ammo.join("; ")}`}</p>
+        {record.notes["notes"] !== undefined && record.notes["notes"] !== "" && <p>{record.notes["notes"]}</p>}
         {[...omniNotes, ...move.notes, ...(bv.levelThreeNote === undefined ? [] : [bv.levelThreeNote])].map((note) => (
           <p key={note}>{note}</p>
         ))}

@@ -4,6 +4,7 @@ import { ARMORY_TYPES, SOLARIS7_ARMORIES } from "../../data/solaris7-armories";
 import { SOLARIS7_HOME } from "./archaeology";
 import { ARMORY_BLURB, armoriesState, armoryHref, armoryMeta, armoryName, armoryOwner, armoryState, armoryTotalLine, armoryTotals, armoryTypes } from "./armories";
 import { BayEmblem } from "./ArchaeologyTiles";
+import Solaris7VehicleRules from "./Solaris7VehicleRules";
 import TileBrowser from "./TileBrowser";
 import type { BrowsableTile } from "./TileBrowser";
 import { StateMark } from "./WiringMark";
@@ -44,6 +45,7 @@ export default function Solaris7ArmoriesPage() {
         noun="armories"
         pageSize={60}
       />
+      <Solaris7VehicleRules />
     </div>
   );
 }

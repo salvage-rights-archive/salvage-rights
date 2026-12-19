@@ -41,7 +41,7 @@ const byId = async (id: string) =>
     return found as HTMLInputElement;
   });
 const optionTexts = (select: HTMLElement) => [...(select as HTMLSelectElement).options].map((o) => o.text);
-const options = () => [...(screen.queryByRole("heading", { name: "Level Three construction options" })?.closest("section")?.querySelectorAll("input[type=checkbox]:not([id=field-l3-reinforced]):not([id^=field-l3-patch-])") ?? [])].map((box) => (box as HTMLInputElement).labels?.[0]?.textContent?.split(" (")[0] ?? "");
+const options = () => [...(screen.queryByRole("heading", { name: "Level Three construction options" })?.closest("section")?.querySelectorAll("input[type=checkbox]:not([id=field-l3-reinforced]):not([id^=field-l3-patch-]):not([id=field-l3-fractional])") ?? [])].map((box) => (box as HTMLInputElement).labels?.[0]?.textContent?.split(" (")[0] ?? "");
 
 describe("the Level Three options of a vehicle", () => {
   it("are not on a Level Two vehicle", async () => {
@@ -69,6 +69,15 @@ describe("the Level Three options of a vehicle", () => {
     await byId("field-motive");
     expect(options()).toEqual(["Sponson turrets", "Chin turret"]);
     expect(optionTexts(await byId("field-rotors"))).toEqual(["Main and stabilizing rotor", "Dual rotors", "Co-axial rotors"]);
+  });
+  it("offer fractional accounting, which is kept on the vehicle", async () => {
+    const user = userEvent.setup();
+    await save(unit());
+    openEditor("t1");
+    const box = await byId("field-l3-fractional");
+    expect([box.checked, box.closest("label")?.textContent?.includes(`${MAXIMUM}, p. 57`)]).toEqual([false, true]);
+    await user.click(box);
+    await waitFor(() => expect((document.getElementById("field-l3-fractional") as HTMLInputElement).checked).toBe(true));
   });
   it("make the second turret a place of its own: armor to put in it, and weapons to mount there", async () => {
     const user = userEvent.setup();

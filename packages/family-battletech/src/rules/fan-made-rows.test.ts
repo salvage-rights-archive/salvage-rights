@@ -56,9 +56,10 @@ describe("a Fan-made row", () => {
     const { TRANSFORMABLE_EQUIPMENT } = await import("../data/transformable-gear");
     const { ARCHAEOLOGY_EQUIPMENT } = await import("../data/archaeology-tro");
     const { EXTENDABLE_TURRET_EQUIPMENT } = await import("../data/extendable-turret");
+    const { SOLARIS7_VEHICLE_GEAR } = await import("../data/solaris7-vehicle-gear");
     const fanMade = (groups: EquipmentGroup[]) =>
       groups.flatMap((group) => group.items.filter((item) => (item.rulesLevel ?? group.defaults.rulesLevel) === "fan-made").map((item) => item.id));
-    const expected = [...fanMade(PLEIADES_EQUIPMENT), ...fanMade(TRANSFORMABLE_EQUIPMENT), ...fanMade(ARCHAEOLOGY_EQUIPMENT), ...fanMade(EXTENDABLE_TURRET_EQUIPMENT)].sort();
+    const expected = [...fanMade(PLEIADES_EQUIPMENT), ...fanMade(TRANSFORMABLE_EQUIPMENT), ...fanMade(ARCHAEOLOGY_EQUIPMENT), ...fanMade(EXTENDABLE_TURRET_EQUIPMENT), ...fanMade(SOLARIS7_VEHICLE_GEAR)].sort();
     expect((await loadCatalog()).all().filter((r) => r.rulesLevel === "fan-made").map((r) => r.id).sort()).toEqual(expected);
   });
   it("is not refused by the availability check at Fan-made and is refused below it, and the level it asks is Fan-made, not Unlimited", () => {

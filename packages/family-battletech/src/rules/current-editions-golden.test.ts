@@ -22,6 +22,8 @@ beforeAll(async () => {
 const ADDED_SINCE = new Set([
   // The extendable turret (Thunder's idea, data/extendable-turret.ts), held by rules/extendable-turret.test.ts and rules/fan-made-rows.test.ts.
   "extendable-turret-is", "extendable-turret-clan",
+  // The gear of the old Solaris7 armories' vehicles (data/solaris7-vehicle-gear.ts), held by rules/solaris7-vehicle-gear.test.ts and rules/fan-made-rows.test.ts.
+  "advanced-optical-probe-is", "luxury-passenger-bay-is", "vehicle-environmental-sealing-is",
   // Battle armor: one-shot launchers, anti-personnel mount, mission equipment, advanced PDS (rules/battlearmor/equipment.test.ts).
   "ba-srm-1-os-is", "ba-srm-2-os-is", "ba-srm-3-os-is", "ba-srm-4-os-is", "ba-srm-5-os-is", "ba-srm-6-os-is", "ba-lrm-2-os-is", "ba-srm-1-os-clan", "ba-srm-2-os-clan", "ba-srm-3-os-clan", "ba-srm-5-os-clan", "ba-lrm-2-os-clan", "ba-lrm-5-os-clan", "ba-advanced-srm-2-os-clan", "ba-advanced-srm-4-os-clan", "ba-ap-mount-is", "ba-ap-mount-clan", "ba-mission-equipment-is", "ba-mission-equipment-clan", "ba-apds-is",
   // The hand-held searchlight (TM p. 237), held by rules/support-vehicle/blk.test.ts.

@@ -219,6 +219,29 @@ test("a Solaris7 armory's 'Mech opens its record sheet, its editor preview and i
   await page.screenshot({ path: info.outputPath("solaris7-card.png"), fullPage: true });
 });
 
+// A player's vehicle from an armory: an OmniVehicle's configuration, built as a vehicle of its own.
+test("a Solaris7 armory's vehicle opens its record sheet, its editor preview and its Alpha Strike card", async ({ page }, info) => {
+  const open = async (link: string) => {
+    await page.goto(`${DEV}/battletech/fan-tros/units`);
+    await page.getByRole("searchbox").fill("perun solaris7");
+    await page.getByRole("combobox", { name: "Perun model" }).selectOption("B2");
+    await page.getByRole("link", { name: `Perun B2: ${link}` }).click();
+  };
+  await open("Record sheet");
+  await expect(page.getByRole("heading", { level: 1, name: "Perun B2 record sheet" })).toBeVisible();
+  await page.locator("svg").first().waitFor();
+  // The sheet prints who designed it, and the editor says it too.
+  await expect(page.locator("[data-note-line]").filter({ hasText: "Designed by Thunder." })).toHaveCount(1);
+  await page.screenshot({ path: info.outputPath("solaris7-vehicle-sheet.png"), fullPage: true });
+  await open("Open");
+  await expect(page.getByText(/is not saved yet/)).toBeVisible();
+  await expect(page.getByText(/Designed by Thunder\./)).toBeVisible();
+  await page.screenshot({ path: info.outputPath("solaris7-vehicle-editor.png"), fullPage: true });
+  await open("Alpha Strike card");
+  await expect(page.getByRole("heading", { level: 1, name: /Perun/ })).toBeVisible();
+  await page.screenshot({ path: info.outputPath("solaris7-vehicle-card.png"), fullPage: true });
+});
+
 // The reverse OmniMech (docs/house-rule-reverse-omnimech.md): one sheet for each power pack, and the editor's panel trades them.
 test("the Sparrow prints with either power pack and trades them in the editor", async ({ page }, info) => {
   await page.goto(`${DEV}/battletech/classic/sheet?id=pleiades-sparrow-spa-1g`);

@@ -426,7 +426,7 @@ export function toBlk(record: VehicleRecord, catalog: Catalog): { fileName: stri
   const armorBase = ARMOR.types[armorType]?.techBase;
   const clanArmor = armorType.endsWith("-clan") || armorBase === "clan" || (armorBase !== "inner-sphere" && clan);
   if (own(ARMOR_NUMBERS, armorType) === undefined) warnings.push(`A vehicle file has no code for the armor "${armorType}", so it is written as standard armor.`);
-  if (record.levelThree?.patchwork || record.levelThree?.rotors || record.levelThree?.reinforced) warnings.push("The Level Three construction options (patchwork armor, reinforced structure, extra rotors) are not written to the file.");
+  if (record.levelThree?.patchwork || record.levelThree?.rotors || record.levelThree?.reinforced || record.levelThree?.fractional) warnings.push("The Level Three construction options (patchwork armor, reinforced structure, extra rotors, fractional accounting) are not written to the file.");
   put("armor_type", own(ARMOR_NUMBERS, armorType) ?? 0);
   put("armor_tech_level", clanArmor ? 2 : 1);
   if (omni) put("omni", 1);

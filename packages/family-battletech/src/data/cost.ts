@@ -11,6 +11,7 @@
 // book prints one cost for a part both tech bases share. Where the book does not say the Clan version costs the same, the
 // row says `assumed: true` and the result reports it in its notes instead of presenting it as printed.
 
+import { LUXURY_BAY_PRICE, OPTICAL_PROBE_CITE } from "./solaris7-vehicle-gear";
 import type { Cite, Checked } from "./chassis";
 import { SAMPSON_FIGURES_BOOK, SAMPSON_PRICES } from "./archaeology-sampson-figures";
 import { PLEIADES_AC12, PLEIADES_ALCYONE, PLEIADES_AMMO_FEED, PLEIADES_AUTOCANNONS, PLEIADES_BLUE_SAVIOUR, PLEIADES_GRAB_BAG, PLEIADES_PERSONAL_ECM, PLEIADES_PILOT_SUIT, PLEIADES_SMOKE_LAUNCHER, PLEIADES_SR1 } from "./pleiades-books";
@@ -618,6 +619,18 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     cite: { book: TO, page: 223 },
     checked: "page",
     prices: { "extendable-turret": { perWeight: 10_000 } },
+  },
+  {
+    // The gear of the old Solaris7 armories' vehicles (data/solaris7-vehicle-gear.ts): the probe's price is its designer's, the bay's what is left of its vehicle's printed cost.
+    cite: OPTICAL_PROBE_CITE,
+    checked: "text",
+    prices: { "advanced-optical-probe": 50_000, "luxury-passenger-bay": LUXURY_BAY_PRICE },
+  },
+  {
+    // Environmental sealing on a vehicle: the rate TechManual p. 278 charges an IndustrialMech, 225 for each ton of the unit. Ours.
+    cite: { book: TM, page: 278 },
+    checked: "page",
+    prices: { "vehicle-environmental-sealing": { perUnitTon: 225 } },
   },
   {
     // TechManual pp.292-293 (Industrial Equipment): searchlight (mounted), ejection seat (IndustrialMech), extended fuel tanks, communications

@@ -7,6 +7,7 @@
 // The equipment figures are keyed by catalog row id (rules/catalog.ts) and grouped, so a weapon and its ammunition are one
 // line. A catalog row with no line here has no printed BV: the rules module reports it as unvalued and does not guess.
 
+import { OPTICAL_PROBE_CITE, SOLARIS7_GEAR_BV } from "./solaris7-vehicle-gear";
 import { SAMPSON_FIGURES_BOOK, SAMPSON_VALUES } from "./archaeology-sampson-figures";
 import type { SampsonValue } from "./archaeology-sampson-figures";
 import { PLEIADES_AC12, PLEIADES_AMMO_FEED, PLEIADES_AUTOCANNONS, PLEIADES_BOOSTED_AMMO, PLEIADES_GRAB_BAG, PLEIADES_IMPROVED, PLEIADES_PERSONAL_ECM } from "./pleiades-books";
@@ -871,6 +872,8 @@ export const EQUIPMENT_BV: BvGroup[] = [
   { cite: { book: "Salvage Rights Archive Team: Transformable Units", page: 1 }, checked: "text", rows: [["conversion-gear-is", 0], ["vtolam-jet-booster-is", 0], ["tandem-rotor-is", 0], ["transformable-bay-infantry-foot-is", 0], ["transformable-quarters-steerage-is", 0]] },
   // The extendable turret adds no Battle Value of its own (data/extendable-turret.ts rule B, our ruling); its weapons count as usual.
   { cite: { book: "Solaris7: Extendable turret, an idea by Thunder; house rule written by the Salvage Rights Archive Team", page: 1 }, checked: "text", rows: [["extendable-turret-is", 0], ["extendable-turret-clan", 0]] },
+  // The gear of the old Solaris7 armories' vehicles: the probe's 35 is its designer's.
+  { cite: OPTICAL_PROBE_CITE, checked: "text", rows: Object.entries(SOLARIS7_GEAR_BV).map(([id, bv]) => [id, bv, undefined, { defensive: true }]) },
   {
     cite: { book: TM, page: 317 },
     checked: "page",

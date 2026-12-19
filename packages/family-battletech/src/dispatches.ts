@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-19",
     kind: "added",
+    title: "Solaris7: 70 vehicles from the old armories are playable",
+    text: "The players' own vehicles from the old Solaris7 armories now follow their 'Mechs. We have built 70 of the 72 designs whose pages were saved, 112 units with their configurations: tanks, hovercraft, VTOLs, boats, a drone and a submarine. All are in Classic, and all but eight have an Alpha Strike card. Find them under All fan units in the Fan TROs, in the fan-made list on the Alpha Strike home page, and on their armories' pages. The pages date from 2004 to 2014, and most of the designs were made by the BattleTech Master Rules, Revised, so each opens under the book it was made for. Of the 74 units whose page prints a Battle Value, 50 then match it. A note on each unit names its designer and its book, and tells you what we corrected and when a design breaks a rule. A few needed more: the list of armories has our write-up of three fan-made items and an \"as designed\" rule for one submarine that is over its weight. The vehicle editor also has fractional accounting now, from Maximum Tech, for vehicles under Master Rules, Revised. Two designs stay out because their pages were never finished: the Duke 01 and the MASH truck Mk-IV. Fighters, ships and battle armor are not built yet.",
+  },
+  {
+    date: "2026-12-19",
+    kind: "added",
     title: "Solaris7: 678 designs from the old armories are playable",
     text: "We have built 678 of the players' own 'Mechs from the old Solaris7 armories, 815 units with their variants. All are in Classic, and all but six have an Alpha Strike card. Find them under All fan units in the Fan TROs, in the fan-made list on the Alpha Strike home page, and on the pages of 101 armories. Each names its designer where the old site did. For 128 units the source names nobody; if one is yours, tell us. Where the page did not give the slots, we placed the equipment ourselves, and a note on the unit says so. The note also tells you when a design has no year or breaks a rule. We left out designs that did not come to their weight, did not fit, or used items we could not identify. Vehicles, fighters and the rest are not built yet.",
   },

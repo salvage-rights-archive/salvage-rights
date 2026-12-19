@@ -12,7 +12,7 @@ import { omniLinkOf } from "../../rules/omni-core";
 import { asksLevels, rulesetOf } from "../../data/rulesets";
 import { turretFiguresOf } from "../../rules/vehicle/omni";
 import {
-  amplifierTons, armorLimit, armorTonsOf, armorTypeAt, patchworkActive, armorLocations, armorPointsFor, armorTonsFor, assignedArmor, baseRating, crewOf, playMovement, energyHeat, engineRating, engineSlots, engineWeight, freeHeatSinks, isFusion, itemFacts, motiveRowOf, mountLocations, slotTally, structurePoints, structureTons, suspensionFactor,
+  amplifierTons, armorLimit, armorTonsOf, armorTypeAt, patchworkActive, armorLocations, armorPointsFor, armorTonsFor, assignedArmor, baseRating, crewOf, playMovement, energyHeat, engineRating, engineSlots, engineWeight, freeHeatSinks, isFractional, isFusion, itemFacts, motiveRowOf, mountLocations, slotTally, structurePoints, structureTons, suspensionFactor,
   vehicleLocationName, vehicleRulesOf,
 } from "../../rules/vehicle/vehicle";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
@@ -301,7 +301,7 @@ export function ArmorPanel({ record, onEdit, selected, onSelect, fixed = false }
         lines={[
           available === null ? undefined : `${plural(record.armor.tons, "ton")} give ${plural(available, "armor point")}; ${plural(assigned, "point")} assigned${max === null ? "" : `; the most this vehicle may mount is ${String(max)}`}.`,
           patchwork ? `Armor by location: ${armorLocations(record).map((loc) => `${vehicleLocationName(loc)} ${armorTypeAt(record, loc)}`).join(", ")}.` : undefined,
-          available !== null && assigned < available ? `Armor tons for the points assigned: ${num(armorTonsFor(record.armor.type, assigned, record.editionId) ?? 0)}.` : undefined,
+          available !== null && assigned < available ? `Armor tons for the points assigned: ${num(armorTonsFor(record.armor.type, assigned, record.editionId, isFractional(record)) ?? 0)}.` : undefined,
         ]}
       />
       <p className="bt-hint">Pick a location in the drawing to go to its field.</p>

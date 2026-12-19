@@ -97,7 +97,8 @@ describe("All fan units", () => {
     expect(screen.getByRole("status").textContent).toBe(`${countText(GROUPS)}.`);
     const entries = () => screen.getAllByRole("heading", { level: 3 });
     expect(entries().length).toBeLessThan(GROUPS.length);
-    for (let more = screen.queryByRole("button", { name: /^Show more/ }); more !== null; more = screen.queryByRole("button", { name: /^Show more/ })) fireEvent.click(more);
+    // Each type has a button of its own.
+    for (let more = screen.queryAllByRole("button", { name: /^Show more/ })[0]; more !== undefined; more = screen.queryAllByRole("button", { name: /^Show more/ })[0]) fireEvent.click(more);
     expect(entries().map((node) => node.textContent).sort()).toEqual(GROUPS.map(entryName).sort());
   }, 60_000);
 

@@ -79,6 +79,8 @@ export interface VehicleRecord {
   /** The definitions of the custom quirks this unit uses. Absent: none. */
   customQuirks?: CustomQuirk[];
   official?: OfficialMark;
+  /** Fan-made house rule (docs/house-rule-solaris7-vehicles.md): the tons a design of someone else's may weigh over its tonnage, kept as its designer made it. The weight check then notes it. Absent: none. */
+  overTons?: number;
   /** A wheeled or tracked flatbed: an unpowered trailer that carries its cargo outside (TO:AUE p. 63). Absent: not one. */
   flatbed?: boolean;
   omni?: unknown;
@@ -96,6 +98,8 @@ export interface VehicleLevelThree {
   reinforced?: true;
   /** Patchwork armor (p. 75): the armor type of each location that wears another than the vehicle's own `armor.type`, by location code. A location holds one type; the vehicle loses the slots of the type that takes most, and the armor weighs and costs by location. */
   patchwork?: Record<string, string>;
+  /** Fractional accounting (Maximum Tech p. 57, "Level 3 'Mechs and vehicles"): no weight is rounded but to two decimals, and ammunition comes in any amount. */
+  fractional?: true;
 }
 
 // ---- Locations ----------------------------------------------------------------------------------------------------------------
@@ -223,7 +227,7 @@ function mountOf(v: Record<string, unknown>, index: number): VehicleMount {
   return mount;
 }
 
-const RECORD_KEYS = ["schema", "id", "editionId", "name", "motive", "techBase", "year", "era", "rulesLevel", "tons", "cruise", "engine", "turret", "turretTons", "turret2Tons", "armor", "heatSinks", "mounts", "official", "omni", "levelThree", "notes", "picture", "quirks", "customQuirks", "flatbed"] as const;
+const RECORD_KEYS = ["schema", "id", "editionId", "name", "motive", "techBase", "year", "era", "rulesLevel", "tons", "cruise", "engine", "turret", "turretTons", "turret2Tons", "overTons", "armor", "heatSinks", "mounts", "official", "omni", "levelThree", "notes", "picture", "quirks", "customQuirks", "flatbed"] as const;
 
 /** The Level Three choices of a stored record: only the shapes this version writes; anything else is dropped. */
 function levelThreeOfRecord(value: unknown): VehicleLevelThree | undefined {
@@ -238,6 +242,7 @@ function levelThreeOfRecord(value: unknown): VehicleLevelThree | undefined {
   }
   if (value.rotors === "dual" || value.rotors === "co-axial") out.rotors = value.rotors;
   if (value.reinforced === true) out.reinforced = true;
+  if (value.fractional === true) out.fractional = true;
   if (isObject(value.patchwork)) {
     const at: Record<string, string> = {};
     for (const [loc, type] of Object.entries(value.patchwork)) if (typeof type === "string") at[loc] = type;
@@ -298,6 +303,7 @@ export function withDefaults(value: unknown, fallbackId = ""): VehicleRecord | u
   if (levelThree !== undefined) record.levelThree = levelThree;
   if (isNumber(v.turretTons)) record.turretTons = v.turretTons;
   if (isNumber(v.turret2Tons)) record.turret2Tons = v.turret2Tons;
+  if (isNumber(v.overTons) && v.overTons > 0) record.overTons = v.overTons;
   if (isNumber(v.crew) && v.crew > 0) record.crew = v.crew;
   if (v.quirks !== undefined && isUnitQuirks(v.quirks)) record.quirks = structuredClone(v.quirks as UnitQuirk[]);
   const custom = Array.isArray(v.customQuirks) ? v.customQuirks.filter(isCustomQuirk) : [];
@@ -311,6 +317,8 @@ export function withDefaults(value: unknown, fallbackId = ""): VehicleRecord | u
 // ---- Chassis, engine, controls --------------------------------------------------------------------------------------------------
 
 const ceilHalf = (x: number): number => Math.ceil(tidy(x * 2)) / 2;
+/** Two decimal places, as Maximum Tech p. 57 has fractional accounting round. */
+const hundredth = (x: number): number => Math.round(tidy(x * 100)) / 100;
 
 /** How the record's edition builds a vehicle where its book differs from TechManual (data/master-rules.ts); undefined where the edition has no rules of its own, and every rule below then stays as it was. */
 export const vehicleRulesOf = (record: Pick<VehicleRecord, "editionId">): EditionVehicleRules | undefined => rulesetOf(record.editionId).rules?.vehicle;
@@ -319,6 +327,14 @@ export const vehicleRulesOf = (record: Pick<VehicleRecord, "editionId">): Editio
 export const levelThreeOf = (record: Pick<VehicleRecord, "editionId">): EditionVehicleLevelThree | undefined => vehicleRulesOf(record)?.levelThree;
 
 /** The Level Three engine row of the record's engine (the Combined Engines Table, p. 58): its vehicle items, share of the weight and whether it is a large engine; undefined for an engine that is not one of those. */
+/** What a record must say for fractional accounting to be read off it. */
+type FractionFacts = Partial<Pick<VehicleRecord, "editionId" | "rulesLevel" | "levelThree">>;
+/** Whether the vehicle is built with fractional accounting (Maximum Tech p. 57): its edition has the book, its level reaches Level Three and the option is chosen. */
+export const isFractional = (record: FractionFacts): boolean =>
+  record.levelThree?.fractional === true && record.editionId !== undefined && levelThreeOf({ editionId: record.editionId }) !== undefined && atLevelThree(rulesetOf(record.editionId), record.rulesLevel);
+/** A weight the book rounds up to the half ton: kept to the hundredth under fractional accounting. */
+const rounded = (record: FractionFacts, x: number): number => (isFractional(record) ? hundredth(x) : ceilHalf(x));
+
 const levelThreeEngine = (record: Partial<Pick<VehicleRecord, "editionId">> & Pick<VehicleRecord, "engine">) =>
   record.editionId === undefined ? undefined : own(levelThreeOf({ editionId: record.editionId })?.engines ?? {}, record.engine.type);
 
@@ -338,7 +354,7 @@ export const structureTons = (record: Pick<VehicleRecord, "tons"> & Partial<Pick
   const book = record.editionId === undefined ? undefined : levelThreeOf({ editionId: record.editionId });
   const reinforced = book !== undefined && record.editionId !== undefined && record.levelThree?.reinforced === true && atLevelThree(rulesetOf(record.editionId), record.rulesLevel);
   const heavy = record.motive !== undefined && isSuperHeavy({ motive: record.motive, tons: record.tons, editionId: record.editionId }) && motiveRowOf({ motive: record.motive })?.naval !== true;
-  return ceilHalf(record.tons * (heavy ? SUPER_HEAVY.structureShare : VEHICLE_RULES.structure.share) * (reinforced ? (book?.reinforced.weight ?? 1) : 1));
+  return rounded(record, record.tons * (heavy ? SUPER_HEAVY.structureShare : VEHICLE_RULES.structure.share) * (reinforced ? (book?.reinforced.weight ?? 1) : 1));
 };
 
 /** Structure points in each location, the turret and rotor included: a tenth of the tons, up to the whole point (p. 98). */
@@ -460,14 +476,14 @@ export const needsAmplifiers = (engineType: string): boolean => vehicleEngineOf(
 
 /** A hover vehicle's least engine weight: the share of its tons that its edition's book prints (`hoverEngine` in the ruleset: CityTech p. 31, the Manual p. 80, the Compendium p. 124, the Rules of Warfare
  * p. 108, the Master Rules p. 118, the Revised p. 127), or TechManual's fifth (p. 101) for an edition with no vehicle rules of its own. A ruleset without the field has no minimum. */
-export const hoverMinimum = (record: Pick<VehicleRecord, "tons"> & Partial<Pick<VehicleRecord, "editionId">>): number => {
+export const hoverMinimum = (record: Pick<VehicleRecord, "tons"> & FractionFacts): number => {
   const book = record.editionId === undefined ? undefined : vehicleRulesOf({ editionId: record.editionId });
   const share = book === undefined ? VEHICLE_RULES.fusionShield.hoverMinShare : (book as Partial<EditionVehicleRules>).hoverEngine?.share;
-  return share === undefined ? 0 : ceilHalf(record.tons * share);
+  return share === undefined ? 0 : rounded(record, record.tons * share);
 };
 
 /** Engine weight: the Master Engine Table's, times 1.5 for a fusion engine (up to the half ton), and for a hover vehicle no less than a fifth of the tons (pp. 101-102). null for a rating or type the table lacks. */
-export function engineWeight(record: Pick<VehicleRecord, "motive" | "tons" | "cruise" | "engine"> & Partial<Pick<VehicleRecord, "editionId" | "mounts">>): number | null {
+export function engineWeight(record: Pick<VehicleRecord, "motive" | "tons" | "cruise" | "engine"> & Partial<Pick<VehicleRecord, "editionId" | "rulesLevel" | "levelThree" | "mounts">>): number | null {
   if (unpowered(record)) return 0;
   if (typeof record.engine.tons === "number" && Number.isFinite(record.engine.tons)) return record.engine.tons;
   const rating = engineRating(record);
@@ -477,17 +493,17 @@ export function engineWeight(record: Pick<VehicleRecord, "motive" | "tons" | "cr
   if (level3 !== undefined) {
     const table = rating === null ? undefined : own(level3.large ? LARGE_ENGINE_WEIGHTS : ENGINE_WEIGHTS.rows, String(rating));
     if (table === undefined) return null;
-    const weight = ceilHalf(level3.fusion ? table * VEHICLE_RULES.fusionShield.factor * level3.share : table * level3.share);
+    const weight = rounded(record, level3.fusion ? table * VEHICLE_RULES.fusionShield.factor * level3.share : table * level3.share);
     return record.motive === "hover" ? Math.max(weight, hoverMinimum(record)) : weight;
   }
   // Master Rules, Revised p. 128, our reading: the book has the XL engine cut "the total weight of the engine plus shielding" in half and the Light engine's by three-quarters, so the weight is that share
   // of (the standard table weight x 1.5), rounded up to the half ton once. TechManual rounds the XL or Light engine to the half ton first and then shields it.
   const share = record.editionId === undefined ? undefined : own(vehicleRulesOf({ editionId: record.editionId })?.engineShare ?? {}, record.engine.type);
-  const table = rating === null ? null : engineTons(share === undefined ? record.engine.type : "standard", rating);
+  const table = rating === null ? null : engineTons(share === undefined ? record.engine.type : "standard", rating, isFractional(record));
   if (table === null) return null;
   // Shielding: every fusion engine and the fission engine (TO:AUE p. 118), not an internal combustion or fuel cell one.
   const shield = vehicleEngineOf(record.engine.type)?.shielded ?? isFusion(record.engine.type);
-  const shielded = share !== undefined ? ceilHalf(table * VEHICLE_RULES.fusionShield.factor * share) : shield ? ceilHalf(table * VEHICLE_RULES.fusionShield.factor) : table;
+  const shielded = share !== undefined ? rounded(record, table * VEHICLE_RULES.fusionShield.factor * share) : shield ? rounded(record, table * VEHICLE_RULES.fusionShield.factor) : table;
   return record.motive === "hover" ? Math.max(shielded, hoverMinimum(record)) : shielded;
 }
 
@@ -495,13 +511,13 @@ export function engineWeight(record: Pick<VehicleRecord, "motive" | "tons" | "cr
 export const engineSlots = (record: Pick<VehicleRecord, "engine"> & Partial<Pick<VehicleRecord, "editionId">>): number => levelThreeEngine(record)?.slots ?? VEHICLE_ENGINES.find((e) => e.id === record.engine.type)?.slots ?? 0;
 
 /** Lift, dive or rotor weight: a tenth of the tons, up to the half ton; none for the other motive types (p. 102). */
-export function liftTons(record: Pick<VehicleRecord, "motive" | "tons">): number {
-  return motiveRowOf(record)?.lift === undefined ? 0 : ceilHalf(record.tons * VEHICLE_RULES.lift.share);
+export function liftTons(record: Pick<VehicleRecord, "motive" | "tons"> & FractionFacts): number {
+  return motiveRowOf(record)?.lift === undefined ? 0 : rounded(record, record.tons * VEHICLE_RULES.lift.share);
 }
 export const LIFT_LABELS = { lift: "Lift equipment", dive: "Dive equipment", rotor: "Rotors" } as const;
 
 /** Control systems: a twentieth of the tons, up to the half ton (p. 103); none for a trailer (p. 99). */
-export const controlTons = (record: Pick<VehicleRecord, "tons"> & Partial<Pick<VehicleRecord, "cruise" | "motive" | "mounts" | "engine">>): number => (unpowered(record) ? 0 : ceilHalf(record.tons * VEHICLE_RULES.controls.share));
+export const controlTons = (record: Pick<VehicleRecord, "tons"> & FractionFacts & Partial<Pick<VehicleRecord, "cruise" | "motive" | "mounts" | "engine">>): number => (unpowered(record) ? 0 : rounded(record, record.tons * VEHICLE_RULES.controls.share));
 
 /** One crewman for every 15 tons or part of 15 (p. 103); none for a trailer (p. 99). */
 export const crewOf = (record: Pick<VehicleRecord, "tons"> & Partial<Pick<VehicleRecord, "cruise" | "motive" | "mounts" | "engine" | "crew">>): number =>
@@ -557,7 +573,7 @@ export function armorTonsByType(record: ArmorFacts): Record<string, number | nul
   const out: Record<string, number | null> = {};
   for (const loc of armorLocations(record)) {
     const type = armorTypeAt(record, loc);
-    const here = armorTonsFor(type, record.armor.points[loc] ?? 0, record.editionId);
+    const here = armorTonsFor(type, record.armor.points[loc] ?? 0, record.editionId, isFractional(record));
     const so = out[type];
     out[type] = here === null || so === null ? null : tidy((so ?? 0) + here);
   }
@@ -573,11 +589,12 @@ export function armorTonsOf(record: ArmorFacts): number | null {
 /** The points assigned to the locations the vehicle has. */
 export const assignedArmor = (record: Pick<VehicleRecord, "motive" | "turret" | "armor">): number => armorLocations(record).reduce((sum, loc) => sum + (record.armor.points[loc] ?? 0), 0);
 
-/** The weight that gives `points` of the armor type, in half-ton lots (p. 105); null for a type the table lacks. */
-export function armorTonsFor(type: string, points: number, editionId?: string): number | null {
+/** The weight that gives `points` of the armor type, in half-ton lots (p. 105), or to the hundredth with fractional accounting (Maximum Tech p. 57); null for a type the table lacks. */
+export function armorTonsFor(type: string, points: number, editionId?: string, fractional = false): number | null {
   const row = own(ARMOR.types, type) ? ARMOR.types[type] : undefined;
   if (row === undefined) return null;
   const perTon = VEHICLE_RULES.armor.perTon * row.multiplier;
+  if (fractional) return hundredth(points / perTon);
   if (editionId === undefined || rulesetOf(editionId).rules?.armorRounding !== "nearest") return Math.ceil(tidy(points / perTon) * 2) / 2;
   // Points that round to the nearest: the smallest half ton whose points, rounded, reach the figure.
   if (points <= 0) return 0;
@@ -627,9 +644,10 @@ export function itemFacts(mount: VehicleMount, record: VehicleRecord, catalog: C
   const ammo = row.kind === "ammunition";
   let tons: number | null;
   if (ammo) tons = mount.amount ?? VEHICLE_RULES.ammo.minTons;
-  else if (row.tons === "vtol-booster-tons") tons = ceilHalf((engineWeight(record) ?? 0) / 10); // a tenth of this vehicle's own engine weight (TO:AUE p. 162)
+  else if (row.tons === "vtol-booster-tons") tons = rounded(record, (engineWeight(record) ?? 0) / 10); // a tenth of this vehicle's own engine weight (TO:AUE p. 162)
   // The supercharger of Maximum Tech, Revised (p. 84) weighs a tenth of the engine's weight, up to the half ton, and a vehicle's engine weighs its shielded weight (p. 128): the vehicle's own engine, not a 'Mech's.
-  else if (row.tons === "supercharger" && levelThreeOf(record) !== undefined) tons = ceilHalf((engineWeight(record) ?? 0) / 10);
+  else if (row.tons === "supercharger" && levelThreeOf(record) !== undefined) tons = rounded(record, (engineWeight(record) ?? 0) / 10);
+  else if (row.tons === "tenth-tons" && isFractional(record)) tons = hundredth(record.tons / 10); // the drone's remote equipment (Maximum Tech p. 71)
   else if (typeof by?.tons === "number") tons = by.tons;
   else if (typeof row.tons === "number") tons = row.tons;
   // A turret item of the current rules weighs a tenth of what its turret holds, up to the half ton (TO:AUE p. 158); the sponsons together.
@@ -690,7 +708,7 @@ export function turretTons(record: VehicleRecord, catalog: Catalog): number {
     const facts = itemFacts(m, record, catalog);
     return facts.ammo || (weaponsOnly && !facts.weapon) ? sum : sum + (facts.tons ?? 0);
   }, 0);
-  return ceilHalf(held * VEHICLE_RULES.turret.share);
+  return rounded(record, held * VEHICLE_RULES.turret.share);
 }
 
 /** What is mounted in the given locations, ammunition left out, and the other equipment too where the edition counts only weapons (as `turretTons`). */
@@ -707,12 +725,12 @@ export function heldIn(record: VehicleRecord, catalog: Catalog, places: readonly
 export function extraTurretTons(record: VehicleRecord, catalog: Catalog, place: "t2" | "ch"): number {
   // An OmniVehicle's second turret has the weight its base gave it, as the first turret does (TechManual p. 108).
   if (place === "t2" && record.turret2Tons !== undefined && armorLocations(record).includes(place)) return record.turret2Tons;
-  return armorLocations(record).includes(place) ? ceilHalf(heldIn(record, catalog, [place]) * VEHICLE_RULES.turret.share) : 0;
+  return armorLocations(record).includes(place) ? rounded(record, heldIn(record, catalog, [place]) * VEHICLE_RULES.turret.share) : 0;
 }
 
 /** A pair of sponsons' weight (p. 66): a tenth of the contents of both, weapons and other equipment (the check that the two hold the same counts the same), up to the half ton. Zero without sponsons. */
 export function sponsonTons(record: VehicleRecord, catalog: Catalog): number {
-  return turretOptions(record).sponsons === true ? ceilHalf(heldIn(record, catalog, ["sl", "sr"], true) * VEHICLE_RULES.turret.share) : 0;
+  return turretOptions(record).sponsons === true ? rounded(record, heldIn(record, catalog, ["sl", "sr"], true) * VEHICLE_RULES.turret.share) : 0;
 }
 
 /** Power amplifiers: an ICE or fuel cell engine's weight share of the energy weapons, up to the half ton (p. 107; TO:AUE p. 118). */
@@ -724,6 +742,7 @@ export function amplifierTons(record: VehicleRecord, catalog: Catalog): number {
   }, 0);
   if (energy === 0) return 0;
   // Master Rules, Revised p. 128: rounded up to the tenth of a ton, where TechManual rounds up to the half ton.
+  if (isFractional(record)) return hundredth(energy * VEHICLE_RULES.amplifiers.share);
   const step = vehicleRulesOf(record)?.amplifierStep;
   if (step === undefined) return ceilHalf(energy * VEHICLE_RULES.amplifiers.share);
   const perTon = Math.round(1 / step);

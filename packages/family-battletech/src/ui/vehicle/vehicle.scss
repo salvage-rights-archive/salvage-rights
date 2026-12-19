@@ -28,3 +28,9 @@
   gap: var(--sr-space-2);
   align-items: flex-end;
 }
+
+// A unit's own note may hold a long address and the blank lines its source had.
+.bt-unit-note {
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}

@@ -31,6 +31,7 @@ import {
   EXPLOSIVE,
   HEAT_RULE,
   HEAT_WEAPONS,
+  INDUSTRIAL_ENV,
   LARGE,
   MELEE_CITE,
   MELEE_IDS,
@@ -545,6 +546,8 @@ export function convertVehicleSpecials(record: VehicleRecord, catalog: Catalog, 
   }
 
   for (const e of fanGearSpecials(count)) add(make(e.code, e.values), e.because, e.cite);
+  // As for a sealed IndustrialMech: with an engine that needs no air it works in a vacuum.
+  if (count(["vehicle-environmental-sealing-is"]) > 0 && INDUSTRIAL_ENV.soaEngines.includes(record.engine.type)) add(make("SOA"), "sealing and a fusion, fission or fuel cell engine", INDUSTRIAL_ENV.soa);
 
   // ---- Armor, engine, size, Omni ----
   const armorType = record.armor.type;

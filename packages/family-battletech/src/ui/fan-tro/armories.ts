@@ -65,7 +65,7 @@ export function armoryTotals(rows: readonly ArmoryRow[] = SOLARIS7_ARMORIES) {
 }
 
 export const ARMORY_BLURB =
-  "These are the lists of designs players kept in their own armories on the old site. Some are variants of official units. The 'Mechs whose archived page or builder file tells the whole design, and weighs what it should, are built: an armory's page lists them.";
+  "These are the lists of designs players kept in their own armories on the old site. Some are variants of official units. The 'Mechs and vehicles whose archived page or builder file tells the whole design, and weigh what they should, are built: an armory's page lists them.";
 
 export const armoryTotalLine = (totals: ReturnType<typeof armoryTotals>): string =>
   `${String(totals.armories)} armories. ${totals.designs.toLocaleString("en-US")} designs: ${totals.byType.map(([type, n]) => `${type} ${n.toLocaleString("en-US")}`).join(", ")}.`;

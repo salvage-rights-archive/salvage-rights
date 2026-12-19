@@ -6,7 +6,7 @@ import { PLEIADES_DESIGNS, pleiadesChassisId, pleiadesConfigurationId, pleiadesD
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
 import { PLEIADES_SUITS } from "../../data/pleiades-suits";
 import type { PleiadesSuitSpec } from "../../data/pleiades-suits";
-import { SOLARIS7_UNITS } from "../../data/solaris7-units";
+import { SOLARIS7_UNITS, SOLARIS7_VEHICLES } from "../../data/solaris7-units";
 import type { Solaris7UnitRow } from "../../data/solaris7-units";
 import { TEAM_SAMPLES } from "../../data/team-samples";
 import type { TeamSampleSpec } from "../../data/team-samples";
@@ -124,14 +124,14 @@ const sampsonUnit = ({ chassis, type, mass, id, name, model, by, editor, sheet, 
   ],
 });
 
-/** A player's own 'Mech from an armory of the old Solaris7 site (rules/solaris7-units.ts). */
+/** A player's own 'Mech or vehicle from an armory of the old Solaris7 site (rules/solaris7-units.ts, rules/solaris7-vehicles.ts). */
 export const SOLARIS7_MAKER = "Solaris7 armories";
-function solaris7Unit([id, chassis, model, tons, by, armories, card]: Solaris7UnitRow): FanUnit {
+function solaris7Unit(family: "mech" | "vehicle", [id, chassis, model, tons, by, armories, card]: Solaris7UnitRow): FanUnit {
   const name = `${chassis} ${model}`.trim();
   const query = `id=${encodeURIComponent(id)}`;
   return {
     chassis,
-    type: "'Mech",
+    type: family === "mech" ? "'Mech" : "Vehicle",
     mass: massText(tons),
     id,
     name,
@@ -139,8 +139,8 @@ function solaris7Unit([id, chassis, model, tons, by, armories, card]: Solaris7Un
     maker: SOLARIS7_MAKER,
     about: armories[0] === undefined ? ARMORIES_HOME : armoryHref(armories[0]),
     ...(by === "" ? {} : { by }),
-    editor: `${PAGES.mech.editor}?${query}`,
-    sheet: `${PAGES.mech.sheet}?${query}`,
+    editor: `${PAGES[family].editor}?${query}`,
+    sheet: `${PAGES[family].sheet}?${query}`,
     ...(card === 1 ? { card: cardHref(id) } : {}),
     wiring: [
       { game: "Classic", wired: true },
@@ -148,10 +148,14 @@ function solaris7Unit([id, chassis, model, tons, by, armories, card]: Solaris7Un
     ],
   };
 }
-/** An armory's designs that are built, in the order of their names. */
-export const armoryUnits = (key: string): FanUnit[] => SOLARIS7_UNITS.filter((row) => row[5].includes(key)).map(solaris7Unit);
+const solaris7Units = (wanted: (row: Solaris7UnitRow) => boolean): FanUnit[] => [
+  ...SOLARIS7_UNITS.filter(wanted).map((row) => solaris7Unit("mech", row)),
+  ...SOLARIS7_VEHICLES.filter(wanted).map((row) => solaris7Unit("vehicle", row)),
+];
+/** An armory's designs that are built, the 'Mechs first, each in the order of their names. */
+export const armoryUnits = (key: string): FanUnit[] => solaris7Units((row) => row[5].includes(key));
 
-export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...[...PLEIADES_DESIGNS, ...PLEIADES_SUITS].map(pleiadesUnit), ...TEAM_SAMPLES.map(teamUnit), ...SOLARIS7_UNITS.map(solaris7Unit)];
+export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...[...PLEIADES_DESIGNS, ...PLEIADES_SUITS].map(pleiadesUnit), ...TEAM_SAMPLES.map(teamUnit), ...solaris7Units(() => true)];
 export const FAN_MAKERS: readonly string[] = [...new Set(FAN_UNITS.map((unit) => unit.maker))];
 
 export const groupFanUnits = (units: readonly FanUnit[]): ChassisGroup<FanUnit>[] => groupByChassis(units, (unit) => unit);

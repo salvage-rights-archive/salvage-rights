@@ -1,0 +1,70 @@
+# House rule: the players' vehicles of the old Solaris7 armories
+
+Players kept their own vehicle designs in armories on the old Solaris7 site. The app builds them as they
+were designed. Most need no house rule at all, only the right rulebook. This page says which book each kind
+of design uses, and gives the one rule and the three items that no book prints.
+
+The app reads the rules below from `packages/family-battletech/src/data/solaris7-vehicle-gear.ts`.
+
+## Which rulebook a design was built for
+
+The pages were posted from April 2004 to December 2014. All of them name their rules as "Level 1", "Level 2"
+or "Level 3", which is how the BattleTech Master Rules, Revised sorts them. The Battle Value a page prints
+is the best evidence, because the old and the new systems give very different figures. Of the 74 units whose page
+prints a usable one, 50 come out at it or within half a percent of it, under these books:
+
+- **Master Rules, Revised** for most of them, including many posted after Total Warfare came out in 2006.
+  Players went on using builders that followed the older book.
+- **The current rules** for a design that uses newer equipment, or whose Battle Value is that of the current
+  system. The app also uses them for the whole Perun family, because half of its configurations need them.
+
+A note on each unit gives the day it was posted and the rules it is built under.
+
+Two books of the older edition matter here:
+
+- **Fractional accounting** (Maximum Tech, Revised, p. 57): weights keep their fractions to the hundredth of
+  a ton, and armor and ammunition come in any amount. The vehicle editor offers it under Master Rules, Revised
+  at Level Three. **Ours:** that the tonnage of the vehicle may have a fraction too, which the 1.35-ton
+  Nagareboshi needs.
+- **Drones, MASH units and additional crew** (Maximum Tech, Revised, pp. 67-71).
+
+## As designed (ours)
+
+A player's old design that weighs more than its tonnage may be played as its designer made it. The check says
+by how much it is over, as a note and not an error. Nothing else about it changes: its armor, speed and Battle
+Value are those of its sheet. Weight that the designer did not put there is still an error. Agree on it with
+your opponent before the game.
+
+The Tetra STT-412 submarine needs it. It is 6 tons over its 35.
+
+## Advanced Optical Probe, by Orochi Cavalcanti
+
+1 ton, 1 item, 50,000 C-bills, Battle Value 35. It sees all around the vehicle, as far as its line of sight
+goes. It identifies every unit it can see, infantry included, and gives its exact position. The pictures can be
+recorded, or sent to a remote computer. It cannot see through anything that blocks line of sight. The vehicle's
+own attacks at night take no worse than a +1 modifier for darkness.
+
+**Ours:** available from 3067, the year of the drone it was made for; its Battle Value is counted as an active
+probe's is; on an Alpha Strike card it gives Recon (RCN).
+
+## Luxury Passenger Bay, by Orochi Cavalcanti
+
+1 ton, 1 item. It seats four passengers in comfort.
+
+**Ours:** it carries people, but no infantry platoon or battle armor. It costs nothing and adds no Battle Value,
+because the printed cost and Battle Value of the Hotaru HTU-M1 are those of the rest of the vehicle.
+
+## Vehicle Environmental Sealing, as truegrit used it
+
+A tenth of the vehicle's tonnage, rounded up to the whole ton, and 1 item, in the body. The vehicle can operate
+where there is no air.
+
+**Ours:** everything but the weight, which the Yojimbo Patrol prints. The price is the 225 C-bills a ton that
+TechManual charges an IndustrialMech. It adds no Battle Value. Only a vehicle whose engine needs no air (fusion,
+fission or fuel cell) may move or fight in a vacuum. An Alpha Strike card gets Environmental Sealing (SEAL), and
+Space Operations Adaptation (SOA) with such an engine.
+
+## Designs we could not build
+
+Two pages were never finished. The Duke 01 has no armor figures, and its designer wrote that two more weapons were
+still to be added. The MASH truck Mk-IV gives its tonnage and nothing else.

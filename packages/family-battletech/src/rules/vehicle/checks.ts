@@ -27,7 +27,7 @@ import { enginePossible, engineKnown, equipmentOffered, armorPossible, partInBoo
 import { levelThreeFindings } from "./level-three";
 import { omniFindings, omniWeights } from "./omni";
 import {
-  SMALL_BIN, ammoIdOf, amplifierTons, armorLimit, armorLocations, armorPointsFor, armorTypesWorn, assignedArmor, patchworkActive, baseRating, baseSlots, engineRating, engineSlots, engineWeight, energyHeat, flankMP, freeHeatSinks, hoverMinimum, isFusion, itemFacts, motiveRowOf, topRating,
+  SMALL_BIN, ammoIdOf, amplifierTons, armorLimit, armorLocations, armorPointsFor, armorTypesWorn, assignedArmor, patchworkActive, baseRating, baseSlots, engineRating, engineSlots, engineWeight, energyHeat, flankMP, freeHeatSinks, hoverMinimum, isFractional, isFusion, itemFacts, motiveRowOf, topRating,
   levelThreeOf, mountLocations, rowOf, slotTally, suspensionFactor, vehicleLocationName, vehicleTally, isTrailer, unpowered, NO_ENGINE, TRAILER_CITE, FLATBED_CITE, flatbedSpareTons, isFlatbed,
 } from "./vehicle";
 import type { VehicleRecord } from "./vehicle";
@@ -81,7 +81,8 @@ const typeCheck: VehicleCheck = {
         }),
       );
     }
-    if (!Number.isInteger(record.tons) || record.tons < 1) out.push(finding("type", "error", `A vehicle weighs a whole number of tons from 1; this one is ${num(record.tons)}.`, { where: { field: "tons" }, cite: tm(98) }));
+    // Fractional accounting (Maximum Tech p. 57) keeps every fraction; that it lets the tonnage itself have one is our reading, for the players' designs built that way.
+    if ((!Number.isInteger(record.tons) && !isFractional(record)) || record.tons < 1) out.push(finding("type", "error", `A vehicle weighs a whole number of tons from 1; this one is ${num(record.tons)}.`, { where: { field: "tons" }, cite: tm(98) }));
     else if (record.tons > row.maxTons) {
       // Heavier than the motive type's limit: a super-heavy vehicle, where the current rules allow one (TO:AUE p. 190, Advanced); else over the limit.
       const heavy = edition ? undefined : SUPER_HEAVY.motives[row.id];
@@ -145,6 +146,7 @@ const weightCheck: VehicleCheck = {
     // Master Rules, Revised p. 129 says the same for its OmniVehicles: the equipment in the pods may not exceed the tons the base leaves.
     const pods = omniWeights(record, catalog);
     if (tally.total > record.tons && pods !== undefined) out.push(finding("weight", "error", `The pods weigh ${tons(pods.podTons)}, which is ${tons(tally.total - record.tons)} over the pod space of ${tons(pods.space)}.`, { where: { field: "tons" }, cite: tm(95), rule: "omni-overweight" }));
+    else if (tally.total > record.tons && tidy(tally.total - record.tons) <= (record.overTons ?? 0) && levelAtLeast(record.rulesLevel ?? DEFAULT_LEVEL, "fan-made")) out.push(finding("weight", "note", `The parts weigh ${tons(tally.total)}, ${tons(tally.total - record.tons)} over the vehicle's ${tons(record.tons)}. It is kept as its designer made it, under our "as designed" house rule: agree on it with your opponent.`, { where: { field: "tons" } }));
     else if (tally.total > record.tons) out.push(finding("weight", "error", `The parts weigh ${tons(tally.total)}, which is ${tons(tally.total - record.tons)} over the vehicle's ${tons(record.tons)}.`, { where: { field: "tons" }, cite: tm(97) }));
     // The base of an OmniVehicle is not a finished unit: what its fixed parts leave is pod space, which the Omni check says, not waste.
     else if (tally.total < record.tons && omniLinkOf(record.omni)?.isBase !== true && !isFlatbed(record)) {
@@ -273,7 +275,7 @@ const armorCheck: VehicleCheck = {
       if (type === VEHICULAR_STEALTH.id) out.push(finding("armor", "note", "Modular armor stops stealth armor working.", { where: { field: "armor.type" }, cite: MODULAR_ARMOR.cite }));
     }
     const patchwork = patchworkActive(record);
-    if (!patchwork && (record.armor.tons < 0 || !Number.isInteger(tidy(record.armor.tons * 2)))) out.push(finding("armor", "error", "Armor comes in lots of a half ton or a whole ton.", { where: { field: "armor.tons" }, cite: ARMOR_CITE }));
+    if (!patchwork && (record.armor.tons < 0 || (!Number.isInteger(tidy(record.armor.tons * 2)) && !isFractional(record)))) out.push(finding("armor", "error", "Armor comes in lots of a half ton or a whole ton.", { where: { field: "armor.tons" }, cite: ARMOR_CITE }));
     const available = patchwork ? null : armorPointsFor(type, record.armor.tons, record.editionId);
     const assigned = assignedArmor(record);
     // Master Rules, Revised p. 128 states no total cap: the sheet's boxes are no limit, and only a VTOL's rotor is held to 2 points (below).
@@ -406,9 +408,17 @@ const equipmentCheck: VehicleCheck = {
           const least = small ? VEHICLE_RULES.ammo.smallMinTons : VEHICLE_RULES.ammo.minTons;
           const lot = edition === undefined ? undefined : small ? edition.rules.ammoLot.machineGunTons : edition.rules.ammoLot.tons;
           // The book sells ammunition by the ton, machine gun ammunition by the half ton (p. 120); the book's own minimum is the check below.
-          if (lot !== undefined) {
+          // Fractional accounting has ammunition in any amount (Maximum Tech p. 57).
+          if (isFractional(record)) {
+            if ((facts.tons ?? 0) <= 0) out.push(finding("equipment", "error", `${name} is an empty bin.`, { where: at, cite: VEHICLE_RULES.ammo.cite, rule: "equipment-ammo" }));
+          } else if (lot !== undefined) {
             if (!Number.isInteger(tidy((facts.tons ?? 0) / lot))) out.push(finding("equipment", "error", `${name} is a bin of ${tons(facts.tons ?? 0)}; the book sells ${small ? "machine gun ammunition by the half ton" : "this ammunition by the ton"}.`, { where: at, cite: VEHICLE_RULES.ammo.cite, rule: "equipment-ammo" }));
           } else if ((facts.tons ?? 0) < least) out.push(finding("equipment", "error", `${name} is a bin of ${tons(facts.tons ?? 0)}; a bin of this ammunition is at least ${tons(least)}.`, { where: at, cite: VEHICLE_RULES.ammo.cite, rule: "equipment-ammo" }));
+        }
+        // TechManual p. 242: ground and naval vehicles, not a VTOL, and one to a location.
+        if (!edition && stemOf(row.id).startsWith("bridgelayer-")) {
+          if (record.motive === "vtol") out.push(finding("equipment", "error", "A VTOL may not carry a bridgelayer.", { where: at, cite: { book: "TechManual", page: 242 } }));
+          else if (record.mounts.some((other) => other.id !== m.id && other.location === m.location && (other.equipmentId ?? "").startsWith("bridgelayer-"))) out.push(finding("equipment", "error", `${name}: a location holds one bridgelayer.`, { where: at, cite: { book: "TechManual", page: 242 } }));
         }
         if (m.location === "body" && facts.weapon) out.push(finding("equipment", "error", `${name} is a weapon in the body, which has no firing arc; put it in a side, the rear, the front or the turret.`, { where: at, cite: tm(107), rule: "equipment-place" }));
       }
@@ -551,7 +561,8 @@ const minimumAmmoCheck: VehicleCheck = {
     for (const m of record.mounts) {
       const facts = itemFacts(m, record, catalog);
       if (facts.row === undefined) continue;
-      if (facts.ammo) bins.push({ row: facts.row, tons: facts.tons ?? VEHICLE_RULES.ammo.minTons });
+      // With fractional accounting any amount will do (Maximum Tech p. 57), so a bin counts as the least the book asks.
+      if (facts.ammo) bins.push({ row: facts.row, tons: isFractional(record) ? Math.max(VEHICLE_RULES.ammo.minTons, facts.tons ?? 0) : (facts.tons ?? VEHICLE_RULES.ammo.minTons) });
       else weapons.push({ mountId: m.id, row: facts.row, place: ` in the ${vehicleLocationName(m.location)}` });
     }
     return ammoShortfalls(edition.book, weapons, bins, catalog).map(({ mountId, message }) => finding("minimum-ammo", "error", message, { where: { mountId }, cite: { book: vehicleBook(edition.book), page: edition.book.minimumAmmo.page } }));
