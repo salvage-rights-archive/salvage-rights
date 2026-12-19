@@ -3,7 +3,8 @@
 // working that earned it (our own short wording and the page); an item the record holds that earns an ability the book gives no figure
 // for here is a finding, never a guess. Abilities that need the weapon damage (AC, LRM, SRM, IF and the rest) are worked out from the
 // damage lines of part two with the heat of part three.
-import { FAN_HEAT_WEAPONS } from "../data/as-convert-fan";
+import { FAN_EXPLOSIVE_IDS, FAN_HEAT_WEAPONS } from "../data/as-convert-fan";
+import { fanGearSpecials, groundEffect } from "./as-convert-fan-gear";
 import {
   ALSO_EARNS,
   ARMOR_SPECIALS,
@@ -97,6 +98,12 @@ export function convertSpecials(record: MechRecord, catalog: Catalog, conversion
   if (hasConversionGear(record)) {
     add({ code: "CONV", values: [], raw: "CONV" }, "fan-made Conversion Gear: the card uses the unofficial transformable rules", CONVERSION_WORKING.cite);
   }
+
+  // Our fan-made gear's abilities, the ground-effect skim among them.
+  for (const e of fanGearSpecials(count)) add(make(e.code, e.values), e.because, e.cite);
+  const skim = groundEffect(record, items, card.move);
+  if (skim.earned) add(make(skim.earned.code, skim.earned.values), skim.earned.because, skim.earned.cite);
+  if (skim.finding) findings.push(skim.finding);
 
   // ---- Armor, engine, cockpit, size ----
   const armorSpecial = Object.hasOwn(ARMOR_SPECIALS, record.chassis.armorType) ? ARMOR_SPECIALS[record.chassis.armorType] : undefined;
@@ -277,7 +284,7 @@ function explosiveComponents(items: Item[]): string[] {
     const id = i.row.id;
     if (i.row.kind === "ammunition") {
       if (!EXPLOSIVE.ammoNot.some((s) => id.includes(s))) out.push(i.mount.name);
-    } else if (EXPLOSIVE.weaponStems.some((s) => id.includes(s)) || EXPLOSIVE.weaponIds.includes(id) || EXPLOSIVE.items.includes(id)) {
+    } else if (EXPLOSIVE.weaponStems.some((s) => id.includes(s)) || EXPLOSIVE.weaponIds.includes(id) || EXPLOSIVE.items.includes(id) || FAN_EXPLOSIVE_IDS.includes(id)) {
       out.push(i.mount.name);
     }
   }

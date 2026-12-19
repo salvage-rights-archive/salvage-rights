@@ -3,6 +3,8 @@ import { ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
 import type { SampsonDesign } from "../../data/archaeology-sampson";
 import { sampsonUnitsOf } from "./sampson-records";
 import type { ArchaeologySite } from "../../data/archaeology-tro";
+import { familyState, itemWiring, wiringState } from "../../data/fan-tro-wiring";
+import type { FanGame, Wiring, WiringState } from "../../data/fan-tro-wiring";
 import { SOLARIS7_BAYS } from "../../data/solaris7-bays";
 import type { Solaris7Bay, Solaris7Work } from "../../data/solaris7-bays";
 import { ARCHAEOLOGY_EQUIPMENT } from "../../data/archaeology-tro";
@@ -36,17 +38,32 @@ export function initials(author: string): string {
   return letters.join("").toUpperCase();
 }
 
-// What is built and in the game. A site's rows and armor mappings are catalog rows, so each one is built once it is in the catalog;
-// a site's design and a Solaris7 work are built when we have marked what we made from it (`built`). A family (a site, a bay, the Solaris7 site) is built when
-// everything in it is.
-// The ids come straight from the groups (expanding them would pull the catalog code into the Fan TROs page's chunk).
-const BUILT_ROWS: ReadonlySet<string> = new Set(ARCHAEOLOGY_EQUIPMENT.flatMap((group) => group.items.map((item) => item.id)));
-export const rowBuilt = (id: string): boolean => BUILT_ROWS.has(id);
-export const workBuilt = (work: Solaris7Work): boolean => work.built !== undefined;
-export const bayBuilt = (bay: Solaris7Bay): boolean => bay.works.length > 0 && bay.works.every(workBuilt);
-/** A Sampson design entry is built when at least one unit of the game is made from it (ui/fan-tro/sampson-records.ts). */
-export const designBuilt = (design: SampsonDesign): boolean => sampsonUnitsOf(design.id).length > 0;
-export const siteBuilt = (site: ArchaeologySite): boolean =>
-  site.itemIds.length + (site.armor?.length ?? 0) > 0 && site.itemIds.every(rowBuilt) && (site.designs ?? []).every(designBuilt);
-export const solaris7Built = (): boolean => SOLARIS7_BAYS.length > 0 && SOLARIS7_BAYS.every(bayBuilt);
-export const BUILT_TEXT = "Built and in the game";
+// What is wired into the games (data/fan-tro-wiring.ts says which games an entry applies to). A family (a site, a bay, the Solaris7 site) takes its state
+// from everything in it. The ids come straight from the groups (expanding them would pull the catalog code into the Fan TROs page's chunk).
+const ROW_UNITS: ReadonlyMap<string, readonly string[] | undefined> = new Map(
+  ARCHAEOLOGY_EQUIPMENT.flatMap((group) => group.items.map((item) => [item.id, item.units ?? group.defaults.units] as const)),
+);
+export const rowWiring = (id: string): Wiring => itemWiring(id, ROW_UNITS.get(id));
+/** The armor mappings name canon armor types that every game's builder offers: Reactive and Laser-Reflective. */
+export const ARMOR_WIRING: Wiring = [
+  { game: "Classic", wired: true },
+  { game: "Alpha Strike", wired: true },
+  { game: "AeroTech", wired: true },
+];
+/** A design: the game each of its units is of, and Alpha Strike when every one of them has a card. */
+export function designWiring(design: SampsonDesign): Wiring {
+  const units = sampsonUnitsOf(design.id);
+  const games = [...new Set(units.map((unit) => unit.game))];
+  return [
+    ...(games.length === 0 ? [{ game: "Classic" as const, wired: false }] : games.map((game) => ({ game, wired: true }))),
+    { game: "Alpha Strike", wired: units.length > 0 && units.every((unit) => unit.card !== undefined) },
+  ];
+}
+export const workWiring = (work: Solaris7Work): Wiring => {
+  const built = work.builtIn ?? [];
+  return [...new Set<FanGame>(["Classic", "Alpha Strike", ...built])].map((game) => ({ game, wired: built.includes(game) }));
+};
+export const bayState = (bay: Solaris7Bay): WiringState => familyState(bay.works.map((work) => wiringState(workWiring(work))));
+export const siteState = (site: ArchaeologySite): WiringState =>
+  familyState([...site.itemIds.map(rowWiring), ...(site.armor ?? []).map(() => ARMOR_WIRING), ...(site.designs ?? []).map(designWiring)].map(wiringState));
+export const solaris7State = (): WiringState => familyState(SOLARIS7_BAYS.map(bayState));

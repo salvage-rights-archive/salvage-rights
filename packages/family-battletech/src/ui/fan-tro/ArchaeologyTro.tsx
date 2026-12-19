@@ -2,8 +2,10 @@
 // Each tile opens that site's own page (ArchaeologySitePage.tsx, Solaris7Page.tsx).
 import { ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
 import { SOLARIS7_BAYS, SOLARIS7_META } from "../../data/solaris7-bays";
-import { SOLARIS7_HOME, SOLARIS7_WORK_COUNT, siteBuilt, siteHref, solaris7Built } from "./archaeology";
-import { BuiltMark, SiteEmblem, Tiles } from "./ArchaeologyTiles";
+import { SOLARIS7_HOME, SOLARIS7_WORK_COUNT, siteHref, siteState, solaris7State } from "./archaeology";
+import { familyState } from "../../data/fan-tro-wiring";
+import { SiteEmblem, Tiles } from "./ArchaeologyTiles";
+import { StateMark } from "./WiringMark";
 import type { TileItem } from "./ArchaeologyTiles";
 
 const TILES: readonly TileItem[] = [
@@ -12,28 +14,30 @@ const TILES: readonly TileItem[] = [
     to: siteHref(site.id),
     name: site.title,
     meta: site.meta,
-    emblem: <SiteEmblem id={site.id} built={siteBuilt(site)} />,
-    built: siteBuilt(site),
+    emblem: <SiteEmblem id={site.id} state={siteState(site)} />,
+    state: siteState(site),
   })),
   {
     id: "solaris7",
     to: SOLARIS7_HOME,
     name: SOLARIS7_META.title,
     meta: `Dead site · ${String(SOLARIS7_BAYS.length)} author bays · ${String(SOLARIS7_WORK_COUNT)} works`,
-    emblem: <SiteEmblem id="solaris7" built={solaris7Built()} />,
-    built: solaris7Built(),
+    emblem: <SiteEmblem id="solaris7" state={solaris7State()} />,
+    state: solaris7State(),
   },
 ];
-/** The whole family is built when every site in it is. */
-const FAMILY_BUILT = TILES.every((tile) => tile.built === true);
+/** The whole family's state, from its sites'. */
+const FAMILY_STATE = familyState(TILES.map((tile) => tile.state));
 
 export default function ArchaeologyTro() {
   return (
     <section className="ft-family" aria-labelledby="ft-tro-archaeology-title">
-      <h2 className="ft-family__name" id="ft-tro-archaeology-title">
-        Archaeology-TRO
-        {FAMILY_BUILT && <BuiltMark />}
-      </h2>
+      <div className="ft-headed">
+        <h2 className="ft-family__name" id="ft-tro-archaeology-title">
+          Archaeology-TRO
+        </h2>
+        <StateMark state={FAMILY_STATE} />
+      </div>
       <p className="ft-family__blurb">
         Fan work dug out of dead BattleTech sites, each site kept apart under its own name. Open a site to see who posted
         its work, when, and what was saved.

@@ -1,5 +1,6 @@
 // Alpha Strike identifiers: what a unit card's type, role and special-ability fields can hold. Codes and names as identifiers
 // only, each with the page it is read from; no rules wording. Plain data; nothing here runs.
+import { FAN_ABILITY_CODES } from "./as-fan-abilities";
 import { AS_SPECIALS } from "./as-specials";
 
 /** The play book the roster follows (its row in `BOOKS` comes with the edition piece). */
@@ -163,7 +164,7 @@ export const AS_AMMO_SAFE = ["CASEII", "ENE"] as const;
  * p. 6). CONV is our unofficial code for a fan-made transformable unit with Conversion Gear. The books we hold print the ideas but
  * not these codes, so they are kept as our identifiers.
  */
-export const AS_PLAY_SPECIAL_CODES = ["CF", "IMMOBILE", "CONV", "TNDM", "LCT", "HEX"];
+export const AS_PLAY_SPECIAL_CODES = ["CF", "IMMOBILE", "CONV", "TNDM", "LCT", "HEX", ...FAN_ABILITY_CODES];
 /** Special-ability codes the Alpha Strike Companion's aerospace conversion prints (pp. 116-133) that the Commander's Edition table does not: kept as written, never reported unknown. */
 export const AS_AERO_SPECIAL_CODES = ["FUEL", "DT", "SPC", "KF", "LF", "ATMO", "SDS", "CAP", "SCAP", "MSL", "TELE", "NC3"];
 // ==== PLAY-2: attack core rows (own block; the table-state and Aces pieces add theirs elsewhere in this file) ==================

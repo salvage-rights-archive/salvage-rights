@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-18",
+    kind: "added",
+    title: "Fan TROs: marks that say which games an entry is in",
+    text: "Every entry and family in the Fan TROs now carries a mark. A green check means it is in every game it applies to: Classic, Alpha Strike, and AeroTech where it flies. A yellow X means some of them, and an orange X means none yet. Sampson is green throughout: its drones, Screamer pods and ground-effect jump jets now do something on an Alpha Strike card, under codes of our own. Thunder's extendable turret gets its card code by itself too. The Alpha Strike page has a new list, Fan-made designs, that opens any of the Fan TROs' cards. Pleiades is yellow: most of its equipment, its battle armor and three of its 'Mechs still lack an Alpha Strike side.",
+  },
+  {
+    date: "2026-12-18",
     kind: "patched",
     title: "Sampson's designs now build by the rules, and its dates fit its story",
     text: "Where a Sampson page broke the construction rules, we corrected the design and say so in its notes, beside the page's own figure: too much armor for the tons, parts in slots they do not fit, and the Conqueror's lines of up to 40 guns, cut to the eight a DropShip bay may hold. Spelling slips copied from the pages are corrected, and an editing note on the site page lists every one. The six reader designs with no description carry Technical Readout text of our own, and each says so. The gear's dates now follow the site's story: prototypes from 3056 and production in 3058, four years after the colonists landed.",

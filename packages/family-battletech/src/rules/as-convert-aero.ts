@@ -4,7 +4,8 @@
 // nothing throws on a record it does not understand. The figures and their pages are in data/as-convert-aero.ts; the ground conversion this
 // follows (and borrows its heat functions and tables from) is rules/as-convert.ts. Only a record of the current edition is converted: the Companion
 // converts from the current construction figures, so an older edition's record is first copied to the current edition (a finding says so).
-import { FAN_AS_WEAPON_TABLE, FAN_EQUIPMENT_SPECIALS, FAN_WEAPON_ROW_OF } from "../data/as-convert-fan";
+import { FAN_AS_WEAPON_TABLE, FAN_WEAPON_ROW_OF } from "../data/as-convert-fan";
+import { fanGearSpecials } from "./as-convert-fan-gear";
 import {
   AERO_ARMOR,
   AERO_ARMOR_RULES,
@@ -933,7 +934,7 @@ function convertAeroSpecials(record: AeroRecord, catalog: Catalog, code: AeroCod
     for (const also of ALSO_EARNS) if (also.from.some((id) => ids.includes(id))) for (const code2 of also.adds) add(make(code2), `${e.because} also earns it`, also.cite);
   }
   // Our fan-made equipment's abilities (data/as-convert-fan.ts).
-  for (const e of FAN_EQUIPMENT_SPECIALS) if (countOf(e.ids) > 0) for (const code of e.codes) add(make(code), e.because, e.cite);
+  for (const e of fanGearSpecials(countOf)) add(make(e.code, e.values), e.because, e.cite);
   // Armor and engine abilities. A patchwork unit gets none of its types' abilities (p. 97, errata v1.6).
   const types = new Set([record.armor.type, ...Object.values(record.armor.patchwork ?? {})]);
   if (types.size === 1) {

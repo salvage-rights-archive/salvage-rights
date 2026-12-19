@@ -2,6 +2,7 @@
 // (pp. 138-141, errata v1.6). A pure function of the card: the same method gives a Point Value to a card the player typed, imported or
 // converted. It returns the value with the working (our own short wording and the page) and its findings; where the book's method needs
 // a figure the card does not hold (an artillery blast radius) the value is null and a finding says so, never a guess.
+import { FAN_FORCE_BONUS } from "../data/as-fan-abilities";
 import {
   PV_ARMOR_MULTIPLIER,
   PV_BLANKET,
@@ -331,6 +332,8 @@ export function pointValue(card: AsCard): PointValue {
       const r = ratingOf(sp);
       b = r <= PV_MHQ.direct ? r : PV_MHQ.base + Math.ceil(r / PV_MHQ.divisor);
     }
+    // Our fan-made gear adds its own figure for each one carried (data/as-fan-abilities.ts).
+    if (Object.hasOwn(FAN_FORCE_BONUS, sp.code)) b = tidy((FAN_FORCE_BONUS[sp.code] ?? 0) * ratingOf(sp));
     if (b === undefined) continue;
     bonus += b;
     bonusParts.push(`${sp.code} ${fmt(b)}`);

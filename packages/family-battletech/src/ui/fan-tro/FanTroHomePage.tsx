@@ -19,6 +19,9 @@ import { expand } from "../../rules/catalog";
 import type { EquipmentRow } from "../../rules/catalog";
 import GamePicture from "../GamePicture";
 import ArchaeologyTro from "./ArchaeologyTro";
+import { familyState, itemWiring, pleiadesWiring, wiringState } from "../../data/fan-tro-wiring";
+import type { Wiring, WiringState } from "../../data/fan-tro-wiring";
+import { MarkKey, StateMark, WiringMark, wiringWords } from "./WiringMark";
 import { Paragraphs, PostFluff } from "./PostText";
 import "./fan-tro.scss";
 
@@ -120,6 +123,20 @@ function suitFields(spec: PleiadesSuitSpec): FanTroField[] {
 
 type AnySpec = PleiadesMechSpec | PleiadesVehicleSpec | PleiadesSuitSpec;
 
+/** A team unit: each mode's own game (Classic, or AeroTech for a shuttle), and Alpha Strike, whose cards the samples carry (rules/team-samples.ts). */
+function teamWiring(unitId: string): Wiring {
+  const variants = teamSamplesForUnit(unitId);
+  if (variants.length === 0) return [{ game: "Classic", wired: false }, { game: "Alpha Strike", wired: false }];
+  const games = [...new Set(variants.map((variant) => (variant.family === "aero" ? ("AeroTech" as const) : ("Classic" as const))))];
+  return [...games.map((game) => ({ game, wired: true })), { game: "Alpha Strike", wired: true }];
+}
+const classState = (classId: string): WiringState => familyState(SALVAGE_RIGHTS_PUBLISHER.units.filter((unit) => unit.classId === classId).map((unit) => wiringState(teamWiring(unit.id))));
+const TEAM_STATE = familyState(SALVAGE_RIGHTS_PUBLISHER.classes.map((type) => classState(type.id)));
+const PLEIADES_STATE = familyState([
+  ...[...PLEIADES_UNITS, ...PLEIADES_SUITS].map((spec) => wiringState(pleiadesWiring(spec))),
+  ...PLEIADES_ROWS.map((row) => wiringState(itemWiring(row.id, row.units))),
+]);
+
 function Notes({ spec }: { spec: AnySpec }) {
   const own = spec.family === "mech" ? spec.overview : spec.note;
   // Every design carries the credit line; the page has said it above, so only what a note adds to it is shown.
@@ -189,7 +206,10 @@ function OmniEntry({ configurations }: { configurations: readonly PleiadesMechSp
   return (
     <details className="ft-entry">
       <summary>
-        <span className="ft-entry__name">{name}</span>
+        <span className="ft-entry__name">
+          {name}
+          <WiringMark wiring={pleiadesWiring(first)} />
+        </span>
         <span className="ft-entry__meta">{`OmniMech, ${String(first.tons)} t, ${String(first.year)}, configurations: ${configurations.map((one) => one.model).join(", ")}`}</span>
       </summary>
       <div className="ft-entry__body">
@@ -228,7 +248,10 @@ function DesignEntry({ spec }: { spec: AnySpec }) {
   return (
     <details className="ft-entry">
       <summary>
-        <span className="ft-entry__name">{spec.name}</span>
+        <span className="ft-entry__name">
+          {spec.name}
+          <WiringMark wiring={pleiadesWiring(spec)} />
+        </span>
         <span className="ft-entry__meta">{metaOf(spec)}</span>
       </summary>
       <div className="ft-entry__body">
@@ -250,7 +273,10 @@ function EquipmentEntry({ row }: { row: EquipmentRow }) {
   return (
     <details className="ft-entry">
       <summary>
-        <span className="ft-entry__name">{row.name}</span>
+        <span className="ft-entry__name">
+          {row.name}
+          <WiringMark wiring={itemWiring(row.id, row.units)} />
+        </span>
         <span className="ft-entry__meta">{`${KINDS[row.kind]}, ${amount(row.tons)}, ${slotsText(row.slots)}`}</span>
       </summary>
       <div className="ft-entry__body">
@@ -265,6 +291,7 @@ function EquipmentEntry({ row }: { row: EquipmentRow }) {
             { label: "Mass", value: amount(row.tons) },
             { label: "Critical slots", value: slotsText(row.slots) },
             { label: "Tech base", value: row.techBase === "clan" ? "Clan" : "Inner Sphere" },
+            { label: "Games", value: wiringWords(itemWiring(row.id, row.units)) },
             { label: "Source post", value: row.cite.book },
           ]}
         />
@@ -285,7 +312,10 @@ function ClassEntry({ type }: { type: FanTroClass }) {
   const chassis = SALVAGE_RIGHTS_PUBLISHER.units.filter((unit) => unit.classId === type.id);
   return (
     <section className="ft-class" aria-labelledby={`ft-class-${type.id}`}>
-      <h3 id={`ft-class-${type.id}`}>{type.name}</h3>
+      <div className="ft-headed">
+        <h3 id={`ft-class-${type.id}`}>{type.name}</h3>
+        <StateMark state={classState(type.id)} />
+      </div>
       <p className="ft-class__line">{type.short}</p>
       <p>{type.summary}</p>
       <section className="ft-class__writeup" aria-label={`${type.name} fluff`}>
@@ -312,7 +342,10 @@ function UnitEntry({ unit }: { unit: FanTroUnit }) {
   const variants = teamSamplesForUnit(unit.id);
   return (
     <article className="ft-unit" aria-labelledby={`ft-unit-${unit.id}`}>
-      <h5 id={`ft-unit-${unit.id}`}>{unit.name}</h5>
+      <div className="ft-headed">
+        <h5 id={`ft-unit-${unit.id}`}>{unit.name}</h5>
+        <WiringMark wiring={teamWiring(unit.id)} />
+      </div>
       <p className="ft-unit__line">{unit.line}</p>
       <p>{unit.summary}</p>
       {variants.map((variant) => {
@@ -360,7 +393,7 @@ function UnitEntry({ unit }: { unit: FanTroUnit }) {
   );
 }
 
-function TroCard({ id, title, meta, children }: { id: string; title: string; meta: string; children: ReactNode }) {
+function TroCard({ id, title, meta, state, children }: { id: string; title: string; meta: string; state: WiringState; children: ReactNode }) {
   const [open, setOpen] = useState(false);
   const titleId = `ft-tro-${id}-title`;
   const bodyId = `ft-tro-${id}-body`;
@@ -376,7 +409,10 @@ function TroCard({ id, title, meta, children }: { id: string; title: string; met
             setOpen(!open);
           }}
         >
-          <span className="ft-tro__name">{title}</span>
+          <span className="ft-tro__name">
+            {title}
+            <StateMark state={state} />
+          </span>
           <span className="ft-tro__meta">{meta}</span>
           <span className="ft-tro__action" aria-hidden="true">
             {open ? "Close" : "Open"}
@@ -406,14 +442,17 @@ export default function FanTroHomePage() {
         Archaeology-TRO every recovered site has a page of its own. The Salvage
         Rights Archive Team section describes each new unit class with its own fluff and rules, then lists the chassis
         built under them with their figures and links. Every Pleiades design and every Salvage Rights Archive Team sample
-        links to its built-out Classic unit and to its Alpha Strike card (battle armor has none yet); every Pleiades
+        links to its built-out Classic unit and to its Alpha Strike card (battle armor has none yet, and three 'Mechs' cards are incomplete); every Pleiades
         design, every settled sample and the Gabion also links to its record sheet. A link opens a preview: nothing is saved until you press Save.
       </p>
+
+      <MarkKey />
 
       <div className="ft-tros">
         <TroCard
           id="pleiades"
           title="Pleiades Mechworks"
+          state={PLEIADES_STATE}
           meta={`${String(designers)} designs, ${String(PLEIADES_ROWS.length)} equipment rows`}
         >
           <div className="ft-publisher">
@@ -487,6 +526,7 @@ export default function FanTroHomePage() {
         <TroCard
           id="srat"
           title={SALVAGE_RIGHTS_PUBLISHER.name}
+          state={TEAM_STATE}
           meta={`${String(SALVAGE_RIGHTS_PUBLISHER.classes.length)} classes, ${String(SALVAGE_RIGHTS_PUBLISHER.units.length)} units`}
         >
           <div className="ft-publisher">

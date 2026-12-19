@@ -13,6 +13,7 @@
 // - The Ultra PPC fires once in four turns: its damage and heat are a quarter, as its Battle Value is.
 import type { AsWeaponRow } from "./as-convert";
 import { SAMPSON_FIGURES_BOOK } from "./archaeology-sampson-figures";
+import { EXTENDABLE_TURRET_BOOK, EXTENDABLE_TURRET_IDS } from "./extendable-turret";
 
 const SAMPSON = { book: SAMPSON_FIGURES_BOOK, page: 1, checked: "text" as const };
 
@@ -49,9 +50,32 @@ export const FAN_AS_WEAPON_TABLE: AsWeaponRow[] = [
 
 /** Abilities our fan-made equipment earns, as the book's equipment table (p. 117 on) gives them for canon items. The Stealth Cloak acts as an Angel
  * ECM suite even when off (AECM), and while on no weapon may fire at the craft in space and fire at it in the atmosphere is at +4: Stealth (STL). */
-export const FAN_EQUIPMENT_SPECIALS: { codes: string[]; ids: string[]; because: string; cite: typeof SAMPSON }[] = [
+export interface FanEquipmentSpecial {
+  codes: string[];
+  ids: string[];
+  because: string;
+  cite: { book: string; page: number; checked: "text" };
+  /** The ability is written with how many the unit carries. */
+  counted?: true;
+}
+
+/* The codes that are not the book's (SCRM, BSD, ASD, DMB, DMS, DMC, XTUR, and GEJ below) are ours: data/as-fan-abilities.ts names and explains them. */
+export const FAN_EQUIPMENT_SPECIALS: FanEquipmentSpecial[] = [
   { codes: ["AECM", "STL"], ids: ["stealth-cloak-is"], because: "a Sampson Stealth Cloak (an Angel ECM suite even when off; stealth while on)", cite: SAMPSON },
+  { codes: ["SCRM"], ids: ["ammo-screamer-narc-pods-is"], because: "Screamer pods for its Narc launcher", cite: SAMPSON },
+  { codes: ["BSD"], ids: ["basic-spider-drone-is"], because: "basic Spider drones", cite: SAMPSON, counted: true },
+  { codes: ["ASD"], ids: ["advanced-spider-drone-is"], because: "advanced Spider drones", cite: SAMPSON, counted: true },
+  { codes: ["DMB"], ids: ["spider-drone-bomb-module-is"], because: "bomb modules for its drones", cite: SAMPSON, counted: true },
+  { codes: ["DMS"], ids: ["spider-drone-sensor-module-is"], because: "sensor modules for its drones", cite: SAMPSON, counted: true },
+  { codes: ["DMC"], ids: ["spider-drone-courier-module-is"], because: "courier modules for its drones", cite: SAMPSON, counted: true },
+  { codes: ["XTUR"], ids: [...EXTENDABLE_TURRET_IDS], because: "an extendable turret (Thunder's idea)", cite: { book: EXTENDABLE_TURRET_BOOK, page: 1, checked: "text" } },
 ];
+
+/** Ground-effect jump jets (rules/as-convert-fan-gear.ts): the page lets a 'Mech of up to 75 tons move up to triple its Jumping MP along the ground. */
+export const GROUND_EFFECT = { id: "ground-effect-jump-jets-is", code: "GEJ", maxTons: 75, times: 3, cite: SAMPSON } as const;
+
+/** Our items that count as explosive components (so the unit has no ENE): the grenades, which a critical hit sets off, and the drones' bombs. */
+export const FAN_EXPLOSIVE_IDS: readonly string[] = ["mini-grenade-is", "mech-grenade-is", "demolition-charge-is", "spider-drone-bomb-module-is"];
 
 /** Which of our rows each catalog weapon uses. */
 export const FAN_WEAPON_ROW_OF: { id: string; tech: "is" | "clan"; name: string }[] = [

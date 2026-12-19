@@ -14,6 +14,7 @@ import AsMulImport from "./AsMulImport";
 import AsMordelFile from "./AsMordelFile";
 import AsConvert from "./AsConvert";
 import AsConvertAero from "./AsConvertAero";
+import AsFanMade from "./AsFanMade";
 import AsPlayFilter from "./AsPlayFilter";
 import GamePicture from "../GamePicture";
 import { ACES_HEADING, ACES_HOME } from "../aces/routes";
@@ -264,6 +265,8 @@ export default function AsHomePage() {
           </Link>
         </p>
       </section>
+
+      <AsFanMade />
 
       <section className="bt-section" aria-labelledby="as-aids">
         <h2 id="as-aids">Play aids</h2>

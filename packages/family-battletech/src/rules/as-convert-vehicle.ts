@@ -3,7 +3,8 @@
 // the special abilities, a suggested role and the Point Value. Combat Vehicles do not track heat, so they have no heat step, no heat
 // modification and no Overheat Value; their damage rounds up to whole numbers (0* under 0.5). Pure functions over the record and the
 // catalog; nothing throws on a record it does not understand. The tables are in data/as-convert-vehicle.ts and data/as-convert.ts.
-import { FAN_AS_WEAPON_TABLE, FAN_HEAT_WEAPONS, FAN_WEAPON_ROW_OF } from "../data/as-convert-fan";
+import { FAN_AS_WEAPON_TABLE, FAN_EXPLOSIVE_IDS, FAN_HEAT_WEAPONS, FAN_WEAPON_ROW_OF } from "../data/as-convert-fan";
+import { fanGearSpecials } from "./as-convert-fan-gear";
 import {
   AS_WEAPON_TABLE,
   ASC_PAGES,
@@ -463,7 +464,7 @@ function explosiveComponents(items: VehicleItem[]): string[] {
     const id = i.row.id;
     if (i.row.kind === "ammunition") {
       if (!EXPLOSIVE.ammoNot.some((s) => id.includes(s))) out.push(i.mount.name);
-    } else if (EXPLOSIVE.weaponStems.some((s) => id.includes(s)) || EXPLOSIVE.weaponIds.includes(id) || EXPLOSIVE.items.includes(id)) {
+    } else if (EXPLOSIVE.weaponStems.some((s) => id.includes(s)) || EXPLOSIVE.weaponIds.includes(id) || EXPLOSIVE.items.includes(id) || FAN_EXPLOSIVE_IDS.includes(id)) {
       out.push(i.mount.name);
     }
   }
@@ -536,6 +537,8 @@ export function convertVehicleSpecials(record: VehicleRecord, catalog: Catalog, 
   if (hasConversionGear(record)) {
     add(make("CONV"), "fan-made Conversion Gear: the card uses the unofficial transformable rules", CONVERSION_WORKING.cite);
   }
+
+  for (const e of fanGearSpecials(count)) add(make(e.code, e.values), e.because, e.cite);
 
   // ---- Armor, engine, size, Omni ----
   const armorType = record.armor.type;

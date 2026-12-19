@@ -78,13 +78,13 @@ export const EXTENDABLE_TURRET_CLASSIC_RULES: readonly HexapodRule[] = [
   },
 ];
 
-/** Alpha Strike and Aces: our reading, as text only; the card converter does not add the special. */
+/** Alpha Strike and Aces: our reading. The card converter adds the special (data/as-convert-fan.ts). */
 export const EXTENDABLE_TURRET_AS_RULES: readonly HexapodRule[] = [
   {
     letter: "",
     title: "The card",
-    text: "A unit with an extendable turret converts as one without it; its weapons count as usual. Add the special XTUR (Extendable Turret, unofficial) to the card by hand.",
-    ours: "XTUR is our code, not a printed one, and the converter does not add it yet.",
+    text: "A unit with an extendable turret converts as one without it; its weapons count as usual. Its card gets the special XTUR (Extendable Turret, unofficial).",
+    ours: "XTUR is our code, not a printed one.",
   },
   {
     letter: "",
