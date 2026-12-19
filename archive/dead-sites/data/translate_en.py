@@ -55,8 +55,16 @@ LANGUAGES = {
     'battletechesp': 'es',
     'classicbattletech_es': 'es',
     'classicbattletech_freeforums': 'es',
+    'battletech_zh_huiji': 'zh',
+    'battletech_zh_gcores': 'zh',
+    'battletech_zh_bilibili': 'zh',
+    'battletech_ko_naver': 'ko',
+    'battletech_ko_github': 'ko',
+    'battletech_ko_dcinside': 'ko',
+    'battletech_pt_tribogamer': 'pt',
+    'fondationdraco': 'fr',
 }
-LANGUAGE_NAMES = {'ja': 'Japanese', 'de': 'German', 'ru': 'Russian', 'pt': 'Portuguese', 'fr': 'French', 'es': 'Spanish'}
+LANGUAGE_NAMES = {'ja': 'Japanese', 'de': 'German', 'ru': 'Russian', 'pt': 'Portuguese', 'fr': 'French', 'es': 'Spanish', 'zh': 'Chinese', 'ko': 'Korean'}
 
 NLLB_MODEL = 'facebook/nllb-200-distilled-600M'
 NLLB_LANG = {
@@ -66,9 +74,11 @@ NLLB_LANG = {
     'fr': ('fra_Latn', 'eng_Latn'),
     'es': ('spa_Latn', 'eng_Latn'),
     'pt': ('por_Latn', 'eng_Latn'),
+    'zh': ('zho_Hans', 'eng_Latn'),
+    'ko': ('kor_Hang', 'eng_Latn'),
 }
 # character budget per chunk (model input limit is 512 tokens)
-LOCAL_CHUNK = {'ja': 600}
+LOCAL_CHUNK = {'ja': 600, 'zh': 350, 'ko': 500}
 
 
 class LocalTranslator:
@@ -532,11 +542,15 @@ def main():
         total = len(text)
         piece = text if MAX_CHARS is None else text[:MAX_CHARS]
         partial = MAX_CHARS is not None and total > MAX_CHARS
+        body = piece
+        meta = re.match(r'^(?:(?:SOURCE|LIVE FETCH|WAYBACK CAPTURE|COMMON CRAWL CAPTURE|FILE|TITLE):[^\n]*\n)+\n?', piece)
+        if meta and p['site'] != FORUM_SITE:
+            body = piece[meta.end():]
         if local:
             if p['site'] == FORUM_SITE:
                 translated = translate_forum_text(piece, local, src)
             else:
-                pieces = chunks_from(piece, LOCAL_CHUNK.get(src, 1200))
+                pieces = chunks_from(body, LOCAL_CHUNK.get(src, 1200))
                 translated = '\n\n'.join(x.strip('\n') for x in local.translate_chunks(pieces, src))
         else:
             translated = translate_text(piece, src)
@@ -560,7 +574,7 @@ def main():
         return {
             'site': p['site'], 'language': src, 'local_path': p['local_path'], 'title': p['title'],
             'source_url': p['source_url'], 'extracted_text': p['extracted_text'],
-            'translation_path': rel_path, 'chars_total': total, 'chars_translated': len(piece),
+            'translation_path': rel_path, 'chars_total': total, 'chars_translated': len(piece) if partial else total,
             'partial': 'yes' if partial else 'no', 'method': method,
         }
 
