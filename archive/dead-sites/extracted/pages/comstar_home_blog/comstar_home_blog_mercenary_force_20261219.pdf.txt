@@ -1,0 +1,26 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2023/02/mercenary-force.pdf
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_mercenary_force_20261219.pdf
+TITLE: mercenary-force.pdf
+
+Master Unit List - Forces
+
+Unit                 Type        Skill             PV       Tonnage
+Atlas AS7-S4         BattleMech                 3
+Warhammer WHM-8R     BattleMech                 4      66            100
+Archer ARC-7C        BattleMech                 4
+Wraith TR5           BattleMech                 4      40            70
+Phoenix Hawk PXH-4M  BattleMech                 4
+Blackjack BJ-5       BattleMech                 4      49            70
+Wasp WSP-5A          BattleMech                 4
+Locust LCT-7V        BattleMech                 4      42            55
+8 Units
+                                                       31            45
+
+                                                       27            45
+
+                                                       17            20
+
+                                                       25            20
+
+                                                       297           425

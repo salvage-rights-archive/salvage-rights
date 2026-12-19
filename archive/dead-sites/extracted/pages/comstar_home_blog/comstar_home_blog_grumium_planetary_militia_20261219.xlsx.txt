@@ -1,0 +1,174 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2026/10/grumium-planetary-militia.xlsx
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_grumium_planetary_militia_20261219.xlsx
+TITLE: grumium-planetary-militia.xlsx
+
+[Workbook sheets: Grumium Planetary Militia, DropShips and JumpShips, Tables]
+
+[Sheet: Grumium Planetary Militia]
+Bat | Company | Lance | Unit | Model | Tonnage | Name | Skill | BV |  | G | P | Experience | Type | Carried By | 
+1st Battalion | HQ |  | Behemoth Heavy Tank |  | 100 | Valdherres Lemah Subadio | Gunnery / Driving: 4/5 | 1173 |  | 4 | 5 | Regular | Heavy Vehicle | Gazelle | 
+ |  |  | Bulldog Medium Tank |  | 60 | Abdirahman Kristiansen | Gunnery / Driving: 3/5 | 726 |  | 3 | 5 | Regular | Heavy Vehicle | Gazelle | 
+ |  |  | Bulldog Medium Tank |  | 60 | Steve bin Tahir | Gunnery / Driving: 4/6 | 575 |  | 4 | 6 | Green | Heavy Vehicle | Gazelle | 
+ |  |  | SRM Carrier |  | 60 | Yeliz Erol | Gunnery / Driving: 4/5 | 816 |  | 4 | 5 | Regular | Heavy Vehicle | Gazelle | 
+ | 1st BattleMech Company | 1st Heavy Lance | Manticore Heavy Tank |  | 60 | Steve Sharif | Gunnery / Driving: 4/5 | 993 |  | 4 | 5 | Regular | Heavy Vehicle | Gazelle | 
+ |  |  | Manticore Heavy Tank |  | 60 | Roberto Contreras | Gunnery / Driving: 4/4 | 1092 |  | 4 | 4 | Veteran | Heavy Vehicle | Gazelle | 
+ |  |  | Manticore Heavy Tank |  | 60 | Sergey Kadlec | Gunnery / Driving: 4/5 | 993 |  | 4 | 5 | Regular | Heavy Vehicle | Gazelle | 
+ |  |  | Manticore Heavy Tank |  | 60 | Maxine Hoyer | Gunnery / Driving: 4/4 | 1092 |  | 4 | 4 | Veteran | Heavy Vehicle | Gazelle | 
+ |  | 2nd Heavy Lance | Striker Light Tank |  | 35 | Sung-Shim Huang | Gunnery / Driving: 4/4 | 620 |  | 4 | 4 | Veteran | Light Vehicle | Gazelle | 
+ |  |  | Striker Light Tank |  | 35 | Sanaaa bin Farraj | Gunnery / Driving: 4/6 | 536 |  | 4 | 6 | Green | Light Vehicle | Gazelle | 
+ |  |  | Striker Light Tank |  | 35 | Manchu Jianbua | Gunnery / Driving: 3/4 | 744 |  | 3 | 4 | Veteran | Light Vehicle | Gazelle | 
+ |  |  | Striker Light Tank |  | 35 | Adil Inonu | Gunnery / Driving: 4/6 | 536 |  | 4 | 6 | Green | Light Vehicle | Gazelle | 
+ |  | 3rd Medium Lance | Hunter Light Support Tank |  | 35 | Daruna Yogish | Gunnery / Driving: 4/5 | 648 |  | 4 | 5 | Regular | Light Vehicle | Condor | 
+ |  |  | Hunter Light Support Tank |  | 35 | Nayoung Yoshioka | Gunnery / Driving: 3/5 | 778 |  | 3 | 5 | Regular | Light Vehicle | Condor | 
+ |  |  | LRM Carrier |  | 60 | Gerald Kennedy | Gunnery / Driving: 3/5 | 1000 |  | 3 | 5 | Regular | Heavy Vehicle | Gazelle | 
+ |  |  | LRM Carrier |  | 60 | Akrodhana Sivasubramaniam | Gunnery / Driving: 3/6 | 966 |  | 3 | 6 | Green | Heavy Vehicle | Gazelle | 
+ | 2nd BattleMech Company | 1st Heavy Lance | J. Edgar Light Hover Tank | (ICE) | 25 | Bo-Bae Underwood | Gunnery / Driving: 4/5 | 433 |  | 4 | 5 | Regular | Light Vehicle | Condor | 
+ |  |  | J. Edgar Light Hover Tank | (ICE) | 25 | Maria-Lourdes Daoang | Gunnery / Driving: 2/5 | 606 |  | 2 | 5 | Regular | Light Vehicle | Condor | 
+ |  |  | J. Edgar Light Hover Tank | (ICE) | 25 | Natala Rodríguez | Gunnery / Driving: 4/5 | 433 |  | 4 | 5 | Regular | Light Vehicle | Condor | 
+ |  |  | J. Edgar Light Hover Tank | (ICE) | 25 | Emily Dibble | Gunnery / Driving: 3/4 | 572 |  | 3 | 4 | Veteran | Light Vehicle | Condor | 
+ |  | 2nd Medium Lance | Harasser Missile Platform |  | 25 | Sika Akinwunmi | Gunnery / Driving: 2/4 | 636 |  | 2 | 4 | Veteran | Light Vehicle | Condor | 
+ |  |  | Harasser Missile Platform |  | 25 | Donna Sinaan | Gunnery / Driving: 4/6 | 392 |  | 4 | 6 | Green | Light Vehicle | Condor | 
+ |  |  | Harasser Missile Platform |  | 25 | Soo-Jung Benesov | Gunnery / Driving: 3/6 | 479 |  | 3 | 6 | Green | Light Vehicle | Condor | 
+ |  |  | Harasser Missile Platform |  | 25 | Craig Bowser | Gunnery / Driving: 3/4 | 545 |  | 3 | 4 | Veteran | Light Vehicle | Condor | 
+ |  | 3rd Light Lance | Pegasus Scout Hover Tank |  | 35 | Bob Jasiri | Gunnery / Driving: 2/3 | 1075 |  | 2 | 3 | Elite | Light Vehicle | Condor | 
+ |  |  | Pegasus Scout Hover Tank |  | 35 | Karen Ottoboni | Gunnery / Driving: 4/5 | 640 |  | 4 | 5 | Regular | Light Vehicle | Condor | 
+ |  |  | Maxim Heavy Hover Transport |  | 50 | Maulânâ Fabiszak | Gunnery / Driving: 4/6 | 726 |  | 4 | 6 | Green | Light Vehicle | Condor | 
+ |  |  | Maxim Heavy Hover Transport |  | 50 | Mulatu bin Hadi | Gunnery / Driving: 4/4 | 840 |  | 4 | 4 | Veteran | Light Vehicle | Condor | 
+ | Support Company | 1st Medium Lance | Warrior Attack Helicopter | H-7A | 21 | Vui Colston | Gunnery / Driving: 2/5 | 409 |  | 2 | 5 | Regular | Light Vehicle | Condor | 
+ |  |  | Warrior Attack Helicopter | H-7A | 21 | Birgitte Rue | Gunnery / Driving: 4/4 | 321 |  | 4 | 4 | Veteran | Light Vehicle | Condor | 
+ |  |  | Warrior Attack Helicopter | H-7A | 21 | Helen Stuiber | Gunnery / Driving: 4/6 | 277 |  | 4 | 6 | Green | Light Vehicle | Condor | 
+ |  |  | Warrior Attack Helicopter | H-7A | 21 | Miao-yin Mclean | Gunnery / Driving: 3/5 | 350 |  | 3 | 5 | Regular | Light Vehicle | Condor | 
+ |  | 1st Munitions Lance | J-27 Ordnance Transport |  | 10 | Chika Mahir | Gunnery / Driving: 4/5 | 47 |  | 4 | 4 | Veteran | Light Vehicle | Condor | 
+ |  |  | J-27 Ordnance Transport |  | 10 | Joe MacNeil | Gunnery / Driving: 3/5 | 56 |  | 4 | 5 | Regular |  | Condor | 
+ |  |  | J-27 Ordnance Transport |  | 10 | Andela Grujic | Gunnery / Driving: 3/4 | 62 |  | 4 | 5 | Regular | Light Vehicle |  | 
+ |  |  | J-27 Ordnance Transport |  | 10 | Otsana Núñez | Gunnery / Driving: 4/5 | 47 |  | 4 | 5 | Regular |  |  | 
+ |  |  | J-27 Ordnance Transport | (Trailer) | 10 | Unnamed | Gunnery / Driving: 4/5 | 44 |  | 4 | 5 | Regular | Light Vehicle |  | 
+ |  |  | J-27 Ordnance Transport | (Trailer) | 10 | Unnamed | Gunnery / Driving: 4/5 | 44 |  | 4 | 5 | Regular |  |  | 
+ |  |  | J-27 Ordnance Transport | (Trailer) | 10 | Unnamed | Gunnery / Driving: 4/5 | 44 |  | 4 | 4 | Veteran | Light Vehicle |  | 
+ |  |  | J-27 Ordnance Transport | (Trailer) | 10 | Unnamed | Gunnery / Driving: 4/5 | 44 |  | 4 | 5 | Regular |  |  | 
+ |  | 2ndMunitions Lance | J-27 Ordnance Transport |  | 10 | Adryão Lulli | Gunnery / Driving: 4/6 | 45 |  | 4 | 4 | Veteran | Light Vehicle |  | 
+ |  |  | J-27 Ordnance Transport |  | 10 | Shadhaa Fakhiri | Gunnery / Driving: 4/6 | 45 |  | 4 | 5 | Regular |  |  | 
+ |  |  | J-27 Ordnance Transport |  | 10 | Alona Kubik | Gunnery / Driving: 4/6 | 45 |  | 4 | 5 | Regular | Light Vehicle |  | 
+ |  |  | J-27 Ordnance Transport |  | 10 | Christine Tournikiotis | Gunnery / Driving: 3/6 | 55 |  | 4 | 5 | Regular |  |  | 
+ |  |  | J-27 Ordnance Transport | (Trailer) | 10 | Unnamed | Gunnery / Driving: 4/5 | 44 |  | 4 | 5 | Regular | Light Vehicle |  | 
+ |  |  | J-27 Ordnance Transport | (Trailer) | 10 | Unnamed | Gunnery / Driving: 4/5 | 44 |  | 4 | 5 | Regular |  |  | 
+ |  |  | J-27 Ordnance Transport | (Trailer) | 10 | Unnamed | Gunnery / Driving: 4/5 | 44 |  | 4 | 4 | Veteran | Light Vehicle |  | 
+ |  |  | J-27 Ordnance Transport | (Trailer) | 10 | Unnamed | Gunnery / Driving: 4/5 | 44 |  | 4 | 5 | Regular |  |  | 
+ |  | 3rd Logistics Lance | Flatbed Truck |  | 10 | Maci Couch | Gunnery / Driving: 4/4 | 37 |  | 4 | 4 | Veteran | Light Vehicle | Gazelle | 
+ |  |  | Flatbed Truck |  | 10 | Han-soo Sumeet | Gunnery / Driving: 3/4 | 45 |  | 3 | 4 | Veteran | Light Vehicle |  | 
+ |  |  | Flatbed Truck |  | 10 | Graciana van Rey | Gunnery / Driving: 4/5 | 34 |  | 4 | 5 | Regular | Light Vehicle |  | 
+ |  |  | Flatbed Truck |  | 10 | Sadaharu Kondo | Gunnery / Driving: 4/6 | 32 |  | 4 | 6 | Green | Light Vehicle |  | 
+ |  | 4th HQ Support Lance | Mobile Headquarters |  | 25 | Donatella Pagliuca | Gunnery / Driving: 4/4 | 351 |  | 4 | 4 | Veteran | Light Vehicle | Condor | 
+ |  |  | MASH Truck |  | 20 | Edythe Nakayama | Gunnery / Driving: 3/5 | 264 |  | 3 | 5 | Regular | Light Vehicle |  | 
+ |  |  | MASH Truck |  | 20 | Sharif bin Umayr | Gunnery / Driving: 4/5 | 220 |  | 4 | 5 | Regular | Light Vehicle |  | 
+ |  |  | MASH Truck |  | 20 | Hollie Anthony | Gunnery / Driving: 4/4 | 242 |  | 4 | 4 | Veteran | Light Vehicle |  | 
+ | Mechanised Infantry Company |  | Mechanized Wheeled Platoon | (MG) | 24 | Keefe Terry | Gunnery / Anti-Mek: 4/8 | 71 |  | 8 | 8 | Ultra Green | Mec. Infantry |  | 
+ |  |  | Mechanized Wheeled Platoon | (MG) | 24 | Özay Inonu | Gunnery / Anti-Mek: 4/8 | 71 |  | 8 | 8 | Ultra Green | Mec. Infantry |  | 
+ |  |  | Mechanized Wheeled Platoon | (MG) | 24 | Sıdık Quint | Gunnery / Anti-Mek: 4/8 | 71 |  | 8 | 8 | Ultra Green | Mec. Infantry |  | 
+ |  |  |  |  |  |  |  | 24214 |  | 4 | 5 | Regular |  |  | 
+2rd Infantry Garrison Battalion (Draco) | HQ |  | Foot Squad | (Rifle) | 1 | Sarah Vu-Pham | Gunnery / Anti-Mek: 4/8 | 20 |  | 4 | 8 | Regular | Foot Infantry | Fury #1 | 
+ | 1st MI Company |  | Foot Platoon | (Rifle) | 2.5 | Meher Eiras | Gunnery / Anti-Mek: 4/8 | 77 |  | 3 | 8 | Veteran | Mec. Infantry | Fury #1 | 
+ |  |  | Foot Platoon | (Rifle) | 2.5 | Wayne Stephens | Gunnery / Anti-Mek: 4/8 | 77 |  | 3 | 8 | Veteran | Mec. Infantry | Fury #1 | 
+ |  |  | Foot Platoon | (MG) | 2.5 | Riaz Reini | Gunnery / Anti-Mek: 4/8 | 71 |  | 3 | 8 | Veteran | Mec. Infantry | Fury #1 | 
+ | 2nd Foot Company |  | Foot Platoon | (Rifle) | 2.5 | Craig Amiti | Gunnery / Anti-Mek: 3/8 | 94 |  | 3 | 8 | Veteran | Foot Infantry | Fury #2 | 
+ |  |  | Foot Platoon | (Rifle) | 2.5 | Rıza Korcan | Gunnery / Anti-Mek: 4/8 | 77 |  | 4 | 8 | Regular | Foot Infantry | Fury #2 | 
+ |  |  | Foot Platoon | (SRM) | 2.5 | Amnah Purbacaraka | Gunnery / Anti-Mek: 4/8 | 67 |  | 4 | 8 | Regular | Foot Infantry | Fury #2 | 
+ | 3rd Security Company |  | Foot Platoon | (Rifle) | 2.5 | Elvis Gobetti | Gunnery / Anti-Mek: 4/8 | 77 |  | 3 | 8 | Veteran | Foot Infantry | Fury #3 | 
+ |  |  | Foot Platoon | (Rifle) | 2.5 | Akatelaji Uuka | Gunnery / Anti-Mek: 3/8 | 94 |  | 3 | 8 | Veteran | Foot Infantry | Fury #3 | 
+ |  |  | Foot Platoon | (Heavy Mortar) | 3 | Elizaveta Finiguerra | Gunnery / Anti-Mek: 3/5 | 119 |  | 3 | 5 | Veteran | Foot Infantry | Fury #3 | 
+ | 4th Transport Company | 1st Armoured Transport Lance | Armored Personnel Carrier | (Wheeled) | 10 | Valerie Saddler | Gunnery / Driving: 4/5 | 140 |  | 4 | 6 | Regular | Light Vehicle | Fury #1 | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Scott Aguilar | Gunnery / Driving: 4/5 | 140 |  | 4 | 6 | Regular | Light Vehicle | Fury #1 | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Ruksana Khan | Gunnery / Driving: 4/6 | 133 |  | 3 | 6 | Veteran | Light Vehicle | Fury #1 | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Charissa Katsantonis | Gunnery / Driving: 3/5 | 168 |  | 3 | 4 | Veteran | Light Vehicle | Fury #1 | 
+ |  | 2nd Armoured Transport Lance | Armored Personnel Carrier | (Wheeled) | 10 | Mu'hsina Nan | Gunnery / Driving: 4/4 | 154 |  | 3 | 6 | Veteran | Light Vehicle | Fury #2 | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Wiruherumina Takayama | Gunnery / Driving: 4/5 | 140 |  | 3 | 4 | Veteran | Light Vehicle | Fury #2 | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Ebru Fifett | Gunnery / Driving: 4/5 | 140 |  | 4 | 5 | Regular | Light Vehicle | Fury #2 | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Peter Takahashi | Gunnery / Driving: 3/4 | 185 |  | 4 | 4 | Veteran | Light Vehicle | Fury #2 | 
+ |  | 3rd Armoured Transport Lance | Armored Personnel Carrier | (Wheeled) | 10 | Amara Klazens | Gunnery / Driving: 4/6 | 133 |  | 4 | 4 | Veteran | Light Vehicle | Fury #3 | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Maria-Christina Esquieres | Gunnery / Driving: 3/6 | 162 |  | 4 | 6 | Regular | Light Vehicle | Fury #3 | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Terhi Lae | Gunnery / Driving: 4/5 | 140 |  | 3 | 4 | Veteran | Light Vehicle | Fury #3 | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Octávio Broci | Gunnery / Driving: 4/4 | 154 |  | 4 | 5 | Regular | Light Vehicle | Fury #3 | 
+ |  |  |  |  |  |  |  | 2562 |  | 3 | 6 | Veteran |  |  | 
+3rdInfantry Garrison Battalion (Crater) | HQ |  | Foot Squad | (Rifle) | 1 | Alona Braun | Gunnery / Anti-Mek: 4/8 | 20 |  | 4 | 8 | Regular | Foot Infantry |  | 
+ | 1st MI Company |  | Foot Platoon | (Rifle) | 2.5 | Meher Eiras | Gunnery / Anti-Mek: 4/8 | 77 |  | 3 | 8 | Veteran | Mec. Infantry |  | 
+ |  |  | Foot Platoon | (Rifle) | 2.5 | Wayne Stephens | Gunnery / Anti-Mek: 4/8 | 77 |  | 3 | 8 | Veteran | Mec. Infantry |  | 
+ |  |  | Foot Platoon | (MG) | 2.5 | Riaz Reini | Gunnery / Anti-Mek: 4/8 | 71 |  | 3 | 8 | Veteran | Mec. Infantry |  | 
+ | 2nd Foot Company |  | Foot Platoon | (Rifle) | 2.5 | Craig Amiti | Gunnery / Anti-Mek: 3/8 | 94 |  | 3 | 8 | Veteran | Foot Infantry |  | 
+ |  |  | Foot Platoon | (Rifle) | 2.5 | Rıza Korcan | Gunnery / Anti-Mek: 4/8 | 77 |  | 4 | 8 | Regular | Foot Infantry |  | 
+ |  |  | Foot Platoon | (SRM) | 2.5 | Amnah Purbacaraka | Gunnery / Anti-Mek: 4/8 | 67 |  | 4 | 8 | Regular | Foot Infantry |  | 
+ | 3rd Security Company |  | Foot Platoon | (Rifle) | 2.5 | Elvis Gobetti | Gunnery / Anti-Mek: 4/8 | 77 |  | 3 | 8 | Veteran | Foot Infantry |  | 
+ |  |  | Foot Platoon | (Rifle) | 2.5 | Akatelaji Uuka | Gunnery / Anti-Mek: 3/8 | 94 |  | 3 | 8 | Veteran | Foot Infantry |  | 
+ |  |  | Foot Platoon | (Heavy Mortar) | 3 | Elizaveta Finiguerra | Gunnery / Anti-Mek: 3/5 | 119 |  | 3 | 5 | Veteran | Foot Infantry |  | 
+ | 4th Transport Company | 1st Armoured Transport Lance | Armored Personnel Carrier | (Wheeled) | 10 | Valerie Saddler | Gunnery / Driving: 4/5 | 140 |  | 4 | 6 | Regular | Light Vehicle |  | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Scott Aguilar | Gunnery / Driving: 4/5 | 140 |  | 4 | 6 | Regular | Light Vehicle |  | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Ruksana Khan | Gunnery / Driving: 4/6 | 133 |  | 3 | 6 | Veteran | Light Vehicle |  | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Charissa Katsantonis | Gunnery / Driving: 3/5 | 168 |  | 3 | 4 | Veteran | Light Vehicle |  | 
+ |  | 2nd Armoured Transport Lance | Armored Personnel Carrier | (Wheeled) | 10 | Mu'hsina Nan | Gunnery / Driving: 4/4 | 154 |  | 3 | 6 | Veteran | Light Vehicle |  | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Wiruherumina Takayama | Gunnery / Driving: 4/5 | 140 |  | 3 | 4 | Veteran | Light Vehicle |  | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Ebru Fifett | Gunnery / Driving: 4/5 | 140 |  | 4 | 5 | Regular | Light Vehicle |  | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Peter Takahashi | Gunnery / Driving: 3/4 | 185 |  | 4 | 4 | Veteran | Light Vehicle |  | 
+ |  | 3rd Armoured Transport Lance | Armored Personnel Carrier | (Wheeled) | 10 | Amara Klazens | Gunnery / Driving: 4/6 | 133 |  | 4 | 4 | Veteran | Light Vehicle |  | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Maria-Christina Esquieres | Gunnery / Driving: 3/6 | 162 |  | 4 | 6 | Regular | Light Vehicle |  | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Terhi Lae | Gunnery / Driving: 4/5 | 140 |  | 3 | 4 | Veteran | Light Vehicle |  | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Octávio Broci | Gunnery / Driving: 4/4 | 154 |  | 4 | 5 | Regular | Light Vehicle |  | 
+ |  |  |  |  |  |  |  | 2562 |  | 3 | 6 | Veteran |  |  | 
+4th Infantry Garrison Battalion (McAdoo) | HQ |  | Foot Squad | (Rifle) | 1 | Mu'mina Abdul-Ghaffar | Gunnery / Anti-Mek: 3/8 | 24 |  | 4 | 8 | Regular | Foot Infantry |  | 
+ | 1st MI Company |  | Foot Platoon | (Rifle) | 2.5 | Meher Eiras | Gunnery / Anti-Mek: 4/8 | 77 |  | 3 | 8 | Veteran | Mec. Infantry |  | 
+ |  |  | Foot Platoon | (Rifle) | 2.5 | Wayne Stephens | Gunnery / Anti-Mek: 4/8 | 77 |  | 3 | 8 | Veteran | Mec. Infantry |  | 
+ |  |  | Foot Platoon | (MG) | 2.5 | Riaz Reini | Gunnery / Anti-Mek: 4/8 | 71 |  | 3 | 8 | Veteran | Mec. Infantry |  | 
+ | 2nd Foot Company |  | Foot Platoon | (Rifle) | 2.5 | Craig Amiti | Gunnery / Anti-Mek: 3/8 | 94 |  | 3 | 8 | Veteran | Foot Infantry |  | 
+ |  |  | Foot Platoon | (Rifle) | 2.5 | Rıza Korcan | Gunnery / Anti-Mek: 4/8 | 77 |  | 4 | 8 | Regular | Foot Infantry |  | 
+ |  |  | Foot Platoon | (SRM) | 2.5 | Amnah Purbacaraka | Gunnery / Anti-Mek: 4/8 | 67 |  | 4 | 8 | Regular | Foot Infantry |  | 
+ | 3rd Security Company |  | Foot Platoon | (Rifle) | 2.5 | Elvis Gobetti | Gunnery / Anti-Mek: 4/8 | 77 |  | 3 | 8 | Veteran | Foot Infantry |  | 
+ |  |  | Foot Platoon | (Rifle) | 2.5 | Akatelaji Uuka | Gunnery / Anti-Mek: 3/8 | 94 |  | 3 | 8 | Veteran | Foot Infantry |  | 
+ |  |  | Foot Platoon | (Heavy Mortar) | 3 | Elizaveta Finiguerra | Gunnery / Anti-Mek: 3/5 | 119 |  | 3 | 5 | Veteran | Foot Infantry |  | 
+ | 4th Transport Company | 1st Armoured Transport Lance | Armored Personnel Carrier | (Wheeled) | 10 | Valerie Saddler | Gunnery / Driving: 4/5 | 140 |  | 4 | 6 | Regular | Light Vehicle |  | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Scott Aguilar | Gunnery / Driving: 4/5 | 140 |  | 4 | 6 | Regular | Light Vehicle |  | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Ruksana Khan | Gunnery / Driving: 4/6 | 133 |  | 3 | 6 | Veteran | Light Vehicle |  | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Charissa Katsantonis | Gunnery / Driving: 3/5 | 168 |  | 3 | 4 | Veteran | Light Vehicle |  | 
+ |  | 2nd Armoured Transport Lance | Armored Personnel Carrier | (Wheeled) | 10 | Mu'hsina Nan | Gunnery / Driving: 4/4 | 154 |  | 3 | 6 | Veteran | Light Vehicle |  | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Wiruherumina Takayama | Gunnery / Driving: 4/5 | 140 |  | 3 | 4 | Veteran | Light Vehicle |  | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Ebru Fifett | Gunnery / Driving: 4/5 | 140 |  | 4 | 5 | Regular | Light Vehicle |  | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Peter Takahashi | Gunnery / Driving: 3/4 | 185 |  | 4 | 4 | Veteran | Light Vehicle |  | 
+ |  | 3rd Armoured Transport Lance | Armored Personnel Carrier | (Wheeled) | 10 | Amara Klazens | Gunnery / Driving: 4/6 | 133 |  | 4 | 4 | Veteran | Light Vehicle |  | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Maria-Christina Esquieres | Gunnery / Driving: 3/6 | 162 |  | 4 | 6 | Regular | Light Vehicle |  | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Terhi Lae | Gunnery / Driving: 4/5 | 140 |  | 3 | 4 | Veteran | Light Vehicle |  | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Octávio Broci | Gunnery / Driving: 4/4 | 154 |  | 4 | 5 | Regular | Light Vehicle |  | 
+ |  |  |  |  |  |  |  | 2566 |  | 3 | 6 | Veteran |  |  | 
+AeroSpace Flight | 1st Sq. |  | Heavy Strike Fighter | Inseki | 45 | Ainsley Cooper | Gunnery / Piloting: 4/5 | 398 |  | 2 | 3 | Elite | AS Fighter |  | 
+ |  |  | Heavy Strike Fighter | Inseki | 45 | Elna Summerford | Gunnery / Piloting: 4/4 | 438 |  | 4 | 4 | Veteran | AS Fighter |  | 
+ | 2nd Sq. |  | Heavy Strike Fighter | Inseki II | 45 | Janetta Brown | Gunnery / Piloting: 3/4 | 805 |  | 4 | 5 | Regular | AS Fighter |  | 
+ |  |  | Heavy Strike Fighter | Inseki II | 45 | Amelia Fawson | Gunnery / Piloting: 4/6 | 580 |  | 3 | 4 | Veteran | AS Fighter |  | 
+ | 3rd Sq. |  | Mechbuster |  | 50 | Nakeisha Mufid | Gunnery / Piloting: 4/6 | 381 |  | 4 | 4 | Veteran | AS Fighter |  | 
+ |  |  | Mechbuster |  | 50 | Damon Mkufunzi | Gunnery / Piloting: 3/6 | 465 |  | 4 | 6 | Regular | AS Fighter |  | 
+ |  |  |  |  |  |  |  | 3067 |  | 4 | 4 | Veteran |  |  | 
+1st Transport |  |  | Gazelle | (Heavy Vehicle) | 2900 | Jennifer An | Gunnery / Piloting: 4/6 | 2228 |  | 3 | 4 | Veteran | DropShip |  | 
+ |  |  | Condor | -2801 | 4500 | Uolevi Hirvonen | Gunnery / Piloting: 4/6 | 2455 |  | 4 | 5 | Regular | DropShip |  | 
+ |  |  | Fury #1 | -2638 | 1900 | Rosemary McFarland | Gunnery / Piloting: 4/4 | 2287 |  | 4 | 5 | Regular | DropShip |  | 
+ |  |  | Fury #2 | -2638 | 1900 | Dana Ito | Gunnery / Piloting: 4/4 | 2287 |  | 4 | 5 | Regular | DropShip |  | 
+ |  |  | Fury #3 | -2638 | 1900 | Enrico Montoya | Gunnery / Piloting: 4/4 | 2287 |  | 4 | 4 | Veteran | DropShip |  | 
+ |  |  |  |  |  |  |  | 11544 |  | 4 | 5 | Regular |  |  | 
+
+[Sheet: DropShips and JumpShips]
+ | Unit | Model | Type | Capacity | BattleMech | Light Vehicle | Heavy Vehicle | Foot Infantry | AS Fighter | Small Craft | DropShip | Carried | BattleMech | Light Vehicle | Heavy Vehicle | Foot Infantry | AS Fighter | Small Craft | DropShip
+1st Transport | Gazelle | (Heavy Vehicle) | DropShip |  |  |  | 15 |  |  |  |  |  |  |  | 0 |  |  |  | 
+ | Condor | -2801 | DropShip |  |  | 20 |  | 12 |  |  |  |  |  | 0 |  | 12 |  |  | 
+ | Fury #1 | -2638 | DropShip |  |  | 4 |  | 4 |  |  |  |  |  | 0 |  | 3 |  |  | 
+ | Fury #2 | -2638 | DropShip |  |  | 4 |  | 4 |  |  |  |  |  | 0 |  | 1 |  |  | 
+ | Fury #3 | -2638 | DropShip |  |  | 4 |  | 4 |  |  |  |  |  | 0 |  | 1 |  |  | 
+ |  |  |  | Total | 0 | 32 | 15 | 24 | 0 | 0 | 0 |  |  |  |  |  |  |  | 
+ |  |  |  | Used | 0 | 74 | 10 | 21 | 6 | 0 | 5 |  |  |  |  |  |  |  | 
+ |  |  |  | Remaining | 0 | -42 | 5 | 3 | -6 | 0 | -5 | Remaining | 0 | 0 | 0 | 17 | 0 | 0 | 0
+
+[Sheet: Tables]
+Skill | Experience
+0 | Legendary
+1 | Heroic
+2 | Elite
+3 | Veteran
+4 | Regular
+5 | Green
+6 | Very Green
+7 | Ultra Green
+8 | Civillian

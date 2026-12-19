@@ -1,0 +1,246 @@
+SOURCE: https://www.dropbox.com/scl/fi/8wtbixutgrd1mv07xq4sk/BattleTech-Mercenaries-2025-12-29-v2.01.pdf?rlkey=7udaj3dq2j4io39h37706xkeq&st=7h8pixmq&dl=1
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_battletech_mercenaries_2025_12_29_v2_01_20261219.pdf
+TITLE: BattleTech-Mercenaries-2025-12-29-v2.01.pdf
+
+BattleTech: Mercenaries Errata v2.01  Page 1 of 4
+
+BattleTech: Mercenaries
+
+(Version 2.01)
+
+The following is a compiled rules errata for the first printing of the BattleTech: Mercenaries box set as of 29 March, 2025.
+
+NEW ADDITIONS
+
+Prior to this release there was no compiled errata for this product. All errata here is for the first printing (2024). Please note
+that, in the interests of brevity, typo and minor formatting corrections have not been listed unless they affect an understanding
+of the rules.
+
+ Combat (p. 6)
+     1) Replace the fourth paragraph with the following:
+
+               Unlike other units, the Target Movement Modifier (TMM) of an Asset is always the same: it is a fixed modifier
+           indicated on the Asset card that applies regardless of how many hexes it has moved (even if it does not move at all).
+           The only exceptions are when an Asset is making an indirect fire attack (see below) or Artillery attack (see Artillery, p.
+           8).
+
+     2) After "Emplacements", insert the following new paragraph:
+
+               Infantry: These Assets can fire at targets in their own hex.
+
+ Indirect Fire (p. 7)
+Second paragraph, second sentence
+
+The Asset loses its TMM for that turn, but also does not count as moving when calculating its Target Number.
+Change to:
+The Asset loses its TMM for that turn, but applies a -2 modifier to its Target Number.
+
+ Armored Personnel Carrier (APC X) (p. 8)
+Rename the "Battle Armor" paragraph to "Mechanized Battle Armor" and insert the following new paragraph before it:
+
+    Battle Armor: These Assets can ride inside other Assets in the same way as foot or jump infantry but, unlike when
+mechanized, they require a full 2 points of APC Special on the transporting Asset for each Battle Armor Asset to be transported in
+this fashion, instead of 1.
+
+ Arrow IV (p. 9)
+Fourth paragraph, first sentence
+
+If an Arrow IV attack hits, it deals 20 AE damage to the target and 5 AE damage to any other unit in the hex, friend or foe.
+Change to:
+If an Arrow IV attack hits, it deals 20 AE damage to the target (applied as a single damage group, not clusters) and 5 AE damage
+to any other unit in the hex, friend or foe.
+
+ Battlefield Support: Strikes (p. 13)
+Under "Damage Value Groupings", last sentence
+
+For example, the Heavy Bombing has five Damage Value groupings, so it would apply a total 25 points of damage, in five Damage
+Value groupings of 5 damage each.
+Change to:
+For example, the Heavy Bombing has six Damage Value groupings, so it would apply a total of 30 points of damage, in six
+Damage Value groupings of 5 damage each.
+
+
+BattleTech: Mercenaries Errata v2.01                                                                  Page 2 of 4
+
+ 2. Battle Value Integration (p. 16)
+Second paragraph, second sentence
+
+For example, as noted on the Strikes table, a Light Air Strike Aerospace Support costs 240 BV and a Medium Density Minefield
+costs 200 BV, while a Maxim Hover Transport Asset would then cost 460 BV.
+Change to:
+For example, as noted on the Strikes table, a Light Air Strike Aerospace Support costs 180 BV and a Medium Density Minefield
+costs 160 BV, while a Maxim Hover Transport Asset would then cost 460 BV.
+
+ Skills (p. 17)
+At the end of the first paragraph insert the following new para:
+
+    In Chaos Campaign: Mercenaries, you do not adjust BV or PV for skill advances. This includes the initial skill advances above,
+as well as skill advances purchased later in the campaign.
+
+ Mercenaries Box Set 'Mech List (p. 17)                            FFL-5A   996
+     1) After the Flea entry add the following new row: Firefly    CLN-7Z   1,527
+     2) Delete the Quickdraw and Ostsol entries
+     3) After the Flea entry add the following new row: Chameleon
+
+ Scale [example text] (p. 18)
+Replace the entire example with the following:
+
+    Arthur is ready for a mercenary campaign. He wants a strong, tough unit for his commander and goes with the Caesar CES-3R
+at 1,587 BV. This gives him 1,413 BV remaining. He would like something faster for grabbing loot, scanning, or other objectives.
+He takes a Chameleon CLN-7V at 1,042 BV. This gives a total of 2,629 BV. The remaining 371 BV is converted to 18 additional
+Battlefield SPs. Adding this to the initial 32 BSP gives Arthur 50 BSP total for the first track.
+
+    After reviewing the Battlefield Support rules and cards, Arthur plans for a pair of veteran Galleon GAL-100 assets at 15 BSP
+each and two Light Air Strike at 9 BSP each (48 BSP total). The Galleons can either perform reconnaissance, support the Ostsol in
+quick strikes, or maneuver into the rear of any tough unit threatening the Caesar. The Air Strikes can be called in to finish off
+enemy units or objectives as needed.
+
+    Arthur has two Skill Advances to apply. He assigns one to lower the Caesar's Gunnery from 4 to 3. Precise firepower is the
+dream of any mercenary. The second Skill Advance is used to lower the Chameleon's Piloting from 5 to 4. This will hopefully allow
+the Chameleon to get in and out.
+
+    Arthur marks down the 3,000 SP as the beginning Warchest, the initial Scale of 1, and the initial Reputation of 1 on the
+Mercenary Force Record sheet. The final step is naming his mercenary company, and the Henshin Tigers have registered as a new
+mercenary command!
+
+    Arthur's mercenary life continues on page 21 as he negotiates his first contract.
+
+ General Contract Terms (p. 20)
+Under "Combat Pay", second sentence
+
+Combat payment is based upon and equal to the negotiated Base Pay of the contract. If the negotiated Base Pay is 110 percent,
+550 SP, then the Combat Pay is also 550 SP.
+Change to:
+Combat payment is a base of 500 SP, multiplied by the track scale.
+
+ Command Complication Table (p. 24)
+8+ Result
+
+Roll twice and apply both effects.
+Change to:
+Roll twice and apply both effects. A roll of a duplicate complication is discarded and not rerolled.
+
+ Special Rules (p. 24)
+     1) Under "Pearl Dragon", second sentence
+
+           Morlon pilots a Quickdraw QKD-5M and has Piloting 4, Gunnery 4.
+
+
+BattleTech: Mercenaries Errata v2.01                                                                       Page 3 of 4
+
+     Change to:
+     Morlon pilots a Quickdraw QKD-9G (2,224 BV) and has Gunnery 4, Piloting 4.
+
+     2) Under "Great Eagle", second sentence
+
+          Tanya pilots an Ostsol OTL-5M and has Piloting 5, Gunnery 3.
+          Change to:
+          Tanya pilots an Ostsol OTL-8E (1,552 BV) and has Gunnery 3, Piloting 5.
+
+ Purchase Options (p. 24)
+Second paragraph, last sentence
+
+Morlon and their Quickdraw for 1,200 SP or Tanya and her Ostsol for 1,200 SP.
+Change to:
+Morlon and their Quickdraw for 2,224 SP or Tanya and her Ostsol for 1,552 SP.
+
+ Zhongshan Market Random Allocation Table (p. 24)
+Replace the entire table with the following:
+
+1D6  Chassis/Model      BV (SP Cost)
+
+1    Flea FLE-21                      823
+
+2    Chameleon CLN-7Z                 1,527
+
+3    Ostsol OTL-8E                    1,552
+
+4    Caesar CES-5R                    2,192
+
+5    Starslayer STY-4C                2,218
+
+6    Quickdraw QKD-9G                 2,224
+
+ Repairs, Purchasing, Salvaging, and Other Expenses (p. 29)
+Replace the "Repairs" paragraph with the following:
+
+      Repairs: A unit's repair cost is based on the severity of the damage to be repaired. If the unit has only taken armor damage,
+this is the lowest severity and the lowest cost. If it has taken any structural damage or critical hits, then it is the next repair level.
+If it has reached crippled status, that's more severe, and if it has been destroyed (while not truly destroyed, see right), that's the
+highest repair level. You only pay for the highest severity of repairs necessary. If needed, to save SPs, a unit can have only its
+armor repaired. This will not restore armor on locations that have structural damage; nor will it repair any critical effects.
+
+ Personnel Training (p. 29)
+Third paragraph, last sentence
+
+but they may not advance either Skill by two or more ratings in between tracks nor both Skills by one.
+Change to:
+but they may not advance either Skill by two or more ratings in between contracts nor both Skills by one.
+
+ Breaking Contract [example text] (p. 31)
+Replace the entire example with the following:
+
+    Arthur then looks over the Mission Briefing details for the Great Eagle Garrison contract. The track is randomly rolled and
+comes up as Strike. Arthur plays the track out with his force and a friend plays theirs as the opposing force. After setting up the
+track, Arthur rolls for command complications and finds his Liaison Command Rights are going to give him an Initiative penalty in
+the first couple turns. But hopefully the money will be worth it.
+
+    Arthur's Chameleon successfully locates the headquarters for the Strike objective and destroys it. He then withdraws his
+forces. Having achieved one objective (locate and destroy the HQ) and managing not to get his force destroyed or his commander
+destroyed, he has 200 VP from objectives versus 0 for the opposing force. This is a successful track! Arthur adds one to his
+Reputation for a successful track. He completed the one and only objective, and the opponent did not complete any objectives, so
+Arthur gets the full 500 SP base combat pay. This successful track also entitles Arthur to collect salvage. Arthur only has 50
+percent salvage rights and only destroyed or crippled a single enemy 'Mech, the Flea. A Flea's selling price is 20 tons times 10 SP
+for 200 SP. Arthur collects 100 SP for his 50 percent salvage rights and then can choose to pay the 200 SP to keep the (crippled)
+Flea. Arthur's not so sure the Flea is what he wanted and just keeps the 100 SP.
+
+
+BattleTech: Mercenaries Errata v2.01  Page 4 of 4
+
+    The Chameleon took some internal and armor damage but was not crippled, and the Caesar only took armor damage. The
+Chameleon's 50 tons * 2 in SP will repair its damage for 100 SP. The Caesar only needs armor repair, but it is 70 tons /2 for 35 SP.
+As it is mixed technology, he has to multiply the repair total by 1.5, for 53 SP. He also wants to rearm one ton of ammunition at
+10 SP each for another 10 SP. Arthur needs 163 SP to do the planned repair/rearm tasks. He received 100 SP from selling the
+salvaged Flea, leaving 63 SP to pay.
+
+    He now has his initial 3,000 SP, minus 500 for maintenance pay, plus 550 for Base Pay, minus 300 for travel and plus 300 for
+travel reimbursement, plus 500 for combat pay and minus 63 for salvaging, repairs and rearming, for a new total of 3,487 SP.
+
+    Arthur is ready for month two of paying the bills and fighting the fight.
+
+ BattleTech Mercenary Contract Record Sheet (p. 33)
+Replace the "Common Costs/Pay" section with the following (and duplicate these changes on the sample contracts on p. 32):
+
+    Contract Terms:
+    Travel: 300 SP � Scale
+    Mon. Maintenance:
+    500 SP � Scale
+
+    Combat Bonus:
+    Break Contract: 0
+    No Success: 50% Combat Pay
+    Success: 100% Combat Pay
+    All Obj: 150% Combat Pay
+
+    Support:
+    Repair Armor Only: Ton /2
+    Repair Internal/Critical: Ton x2
+    Repair Crippled: Ton x3
+    Repair Destroyed: Ton x5
+    Multiple Repair x 1.5 for Clan/Mixed tech
+    Rearm: 10 SP/Ton
+    Purchase 'Mech: BV
+    Sell (Repaired) 'Mech: BV /2
+
+    Salvage:
+    Salvage Value: BV /2
+
+SPECIAL NOTE: BFS Cards
+There is a discrepancy between the cost of the Inner Sphere Battle Armor BFS card in the Mercenaries box versus the Inner
+Sphere Battle Armor Platoon Force Pack. The 13 (15) cost in the Mercenaries box is correct.
+
+�2025 The Topps Company Inc. All Rights Reserved.
+Classic BattleTech, BattleTech, BattleMech, 'Mech, and MechWarrior are registered trademarks and/or trademarks of The Topps Company Inc. in the
+United States and/or other countries.
+Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC.

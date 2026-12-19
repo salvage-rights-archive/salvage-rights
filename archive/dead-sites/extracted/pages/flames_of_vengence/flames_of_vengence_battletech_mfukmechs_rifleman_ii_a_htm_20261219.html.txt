@@ -1,0 +1,192 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/RIFLEMAN%20II%20A.htm
+WAYBACK CAPTURE: 20030127225924
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_rifleman_ii_a_htm_20261219.html
+TITLE: RIFLEMAN II A
+
+BattleMech Technical Readout
+Type/Model: |
+RIFLEMAN II A |
+Tech: |
+Inner Sphere / 3055 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+80 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+320 Pitban XL Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+2 ER Large Lasers
+2 Gauss Rifles
+1 C³ Slave Unit
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+RIFLEMAN II A |
+Mass: |
+80 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+122 pts Endo Steel |
+14 |
+4.00 |
+(Endo Steel Loc: 7 LT, 7 RT)
+Engine: |
+320 XL |
+12 |
+11.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+200 pts Standard |
+0 |
+12.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+25 |
+29 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+17 |
+25/25 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+13 |
+22/22 |
+|
+L/R Leg: |
+17 |
+24/24 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Large Laser |
+RA |
+12 |
+|
+2 |
+5.00 |
+1 Gauss Rifle |
+RA |
+1 |
+32 |
+11 |
+19.00 |
+(Ammo Loc: 2 LT, 2 RT)
+1 ER Large Laser |
+LA |
+12 |
+|
+2 |
+5.00 |
+1 Gauss Rifle |
+LA |
+1 |
+|
+7 |
+15.00 |
+1 C³ Slave Unit |
+HD |
+0 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+26 |
+|
+70 |
+80.00 |
+Crits & Tons Left: |
+|
+|
+|
+8 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+18,561,001 C-Bills |
+Battle Value: |
+1,661 (+339 for C³) |
+Cost per BV: |
+11,174.59 |
+Weapon Value: |
+2,341 / 2,341 (Ratio = 1.41 / 1.41) |
+Damage Factors:     |
+SRDmg = 29; MRDmg = 26; LRDmg = 15 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 5/3 |
+|
+Damage PB/M/L: 5/4/4,    Overheat: 0 |
+|
+Class: MA,    Point Value: 17 |
+|
+Specials: c3s |

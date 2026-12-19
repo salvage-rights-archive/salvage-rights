@@ -1,0 +1,197 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/LAMs/Phoenix%20Hawk%20LAM%20PHX-HK2-M.htm
+WAYBACK CAPTURE: 20030330083724
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_lams_phoenix_hawk_lam_phx_hk2_m_htm_20261219.html
+TITLE: Flames of Vengence: Battletech/Lams/Phoenix Hawk Lam Phx Hk2 M
+
+BattleMech Technical Readout
+Type/Model: |
+Phoenix Hawk LAM PHX-HK2-M |
+Tech: |
+Inner Sphere / 3025 |
+Config: |
+Land Air BattleMech |
+Rules: |
+Level 3, Standard design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Dort 100 Standard |
+Power Plant: |
+250 Allied Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+5 Standard Jump Jets |
+Jump Capacity:    |
+150 meters |
+Armor Type: |
+Durallex Light Standard |
+Armament:
+2 Maxum 50 Medium Lasers
+2 Holly LRM 5s
+Manufacturer:    Allied AeroSpace Incorporated
+Communications System:    Hartford J25 A
+Targeting & Tracking System: Hartord S2000
+Type/Model: |
+Phoenix Hawk LAM PHX-HK2-M |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Standard |
+0 |
+5.00 |
+Engine: |
+250 |
+6 |
+12.50 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+5 [15] |
+|
+|
+Heat Sinks: |
+12 Single |
+2 |
+2.00 |
+(Heat Sink Loc: 1 LL, 1 RL)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors:
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+144 pts Standard |
+0 |
+9.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+24 |
+|
+Center Torso (Rear): |
+|
+5 |
+|
+L/R Side Torso: |
+12 |
+20/20 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+8 |
+12/12 |
+|
+L/R Leg: |
+12 |
+17/17 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Medium Laser |
+RA |
+3 |
+|
+1 |
+1.00 |
+1 Medium Laser |
+LA |
+3 |
+|
+1 |
+1.00 |
+1 LRM 5 |
+RT |
+2 |
+48 |
+3 |
+4.00 |
+(Ammo Loc: 1 LT, 1 RT)
+1 LRM 5 |
+LT |
+2 |
+|
+1 |
+2.00 |
+5 Standard Jump Jets: |
+LT |
+|
+|
+5 |
+2.50 |
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+5 Standard Jump Jets:LAM Conversion Equipment: |
+LT |
+|
+|
+0 |
+5.00 |
+TOTALS: |
+|
+10 |
+|
+44 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+34 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+7,369,250 C-Bills |
+Battle Value: |
+1,459 |
+Cost per BV: |
+5,050.89 |
+Weapon Value: |
+556 / 556 (Ratio = .38 / .38) |
+Damage Factors:    |
+SRDmg = 11; MRDmg = 6; LRDmg = 2 |
+|
+Damage PB/M/L: 2/2/1,   Overheat: 0 |
+|
+Class: MM,   Point Value: 15 |
+|
+Specials: if |
+BattleForce2: |
+MP: 5J,   Armor/Structure: 4/4 |

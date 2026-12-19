@@ -1,0 +1,220 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/HIGHLANDER%20II-CLAY.htm
+WAYBACK CAPTURE: 20030117205459
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_highlander_ii_clay_htm_20261219.html
+TITLE: HIGHLANDER II-CLAY
+
+BattleMech Technical Readout
+Type/Model: |
+HIGHLANDER II-CLAY |
+Tech: |
+Inner Sphere / 3058 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+90 tons |
+Chassis: |
+Standard |
+Power Plant: |
+270 GM Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 [64.8] km/h |
+Jump Jets: |
+3 Standard Jump Jets |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 Gauss Rifle
+1 C³ Slave Unit
+2 Medium Pulse Lasers
+1 ER Small Laser
+1 Streak SRM 6
+2 Streak SRM 4s
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+HIGHLANDER II-CLAY |
+Mass: |
+90 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+138 pts Standard |
+0 |
+9.00 |
+Engine: |
+270 |
+6 |
+14.50 |
+Walking MP: |
+3 [4] |
+|
+|
+Running MP: |
+5 [6] |
+|
+|
+Jumping MP: |
+3 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Triple Strength Myomer: |
+|
+6 |
+.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA |
+14 |
+.00 |
+Armor Factor: |
+251 pts Ferro-Fibrous |
+14 |
+14.00 |
+(Armor Crit Loc: 1 RA, 6 LT, 4 RT, 1 CT, 1 LL, 1 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+29 |
+41 |
+|
+Center Torso (Rear): |
+|
+13 |
+|
+L/R Side Torso: |
+19 |
+26/26 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+15 |
+26/26 |
+|
+L/R Leg: |
+19 |
+34/34 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Gauss Rifle |
+RA |
+1 |
+16 |
+9 |
+17.00 |
+(Ammo Loc: 2 RA)
+1 C³ Slave Unit |
+RT |
+0 |
+|
+1 |
+1.00 |
+2 Medium Pulse Lasers |
+RT |
+8 |
+|
+2 |
+4.00 |
+1 ER Small Laser |
+RT(R) |
+2 |
+|
+1 |
+.50 |
+1 Streak SRM 6 |
+LT |
+4 |
+15 |
+3 |
+5.50 |
+(Ammo Loc: 1 LT)
+2 Streak SRM 4s |
+LT |
+6 |
+25 |
+3 |
+7.00 |
+(Ammo Loc: 1 LT)
+1 Sword: |
+LA |
+|
+|
+6 |
+4.50 |
+3 Standard Jump Jets: |
+|
+|
+|
+3 |
+6.00 |
+(Jump Jet Loc: 1 CT, 1 LL, 1 RL)
+TOTALS: |
+|
+21 |
+|
+78 |
+90.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+11,789,405 C-Bills |
+Battle Value: |
+2,011 (+221 for C³) |
+Cost per BV: |
+5,862.46 |
+Weapon Value: |
+3,660 / 3,097 (Ratio = 1.82 / 1.54) |
+Damage Factors:     |
+SRDmg = 44; MRDmg = 14; LRDmg = 7 |
+BattleForce2: |
+MP: 3J,    Armor/Structure: 6/7 |
+|
+Damage PB/M/L: 8/6/2,    Overheat: 0 |
+|
+Class: MA,    Point Value: 20 |
+|
+Specials: c3s |

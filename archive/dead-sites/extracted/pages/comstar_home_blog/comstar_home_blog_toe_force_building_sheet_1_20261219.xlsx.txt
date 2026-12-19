@@ -1,0 +1,50 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2022/01/toe-force-building-sheet-1.xlsx
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_toe_force_building_sheet_1_20261219.xlsx
+TITLE: toe-force-building-sheet-1.xlsx
+
+[Workbook sheets: TO&E, Skill Multiplier]
+
+[Sheet: TO&E]
+Unit | MechWarrior/Pilot | Formation | Base BV Cost | Gunnery | Piloting / AntiMech | Training | Skill Multiplier | TAG BV Cost | Additional BV Multiplier (e.g. C3) | Guided Munitions BV | TAG | Final BV | Notes
+ |  |  |  |  |  | #N/A | 2.42 | 0 |  |  |  | 0 | 
+ |  |  |  |  |  | #N/A | 2.42 | 0 |  |  |  | 0 | 
+ |  |  |  |  |  | #N/A | 2.42 | 0 |  |  |  | 0 | 
+ |  |  |  |  |  | #N/A | 2.42 | 0 |  |  |  | 0 | 
+ |  |  |  |  |  | #N/A | 2.42 | 0 |  |  |  | 0 | 
+ |  |  |  |  |  | #N/A | 2.42 | 0 |  |  |  | 0 | 
+ |  |  |  |  |  | #N/A | 2.42 | 0 |  |  |  | 0 | 
+ |  |  |  |  |  | #N/A | 2.42 | 0 |  |  |  | 0 | 
+ |  |  |  |  |  | #N/A | 2.42 | 0 |  |  |  | 0 | 
+ |  |  |  |  |  | #N/A | 2.42 | 0 |  |  |  | 0 | 
+ |  |  |  |  |  | #N/A | 2.42 | 0 |  |  |  | 0 | 
+ |  |  |  |  |  | #N/A | 2.42 | 0 |  |  |  | 0 | 
+ |  |  |  |  |  | #N/A | 2.42 | 0 |  |  |  | 0 | 
+ |  |  |  |  |  | #N/A | 2.42 | 0 |  |  |  | 0 | 
+ |  |  |  |  |  | #N/A | 2.42 | 0 |  |  |  | 0 | 
+ |  |  |  |  |  | #N/A | 2.42 | 0 |  |  |  | 0 | 
+ |  |  |  |  |  | #N/A | 2.42 | 0 |  |  |  | 0 | 
+ |  |  |  |  |  | #N/A | 2.42 | 0 |  |  |  | 0 | 
+Force Notes: |  |  | Total Base BV | Average Gunnery | Average Piloting | Average Training |  | Total TAG BV Cost |  | Total Guided Munitions BV |  | Total Battle Force  Modified BV | Forces Notes:
+ |  |  | 0 | #DIV/0! | #DIV/0! | #DIV/0! |  | 0 |  | 0 |  | 0 | 
+
+[Sheet: Skill Multiplier]
+Gunnery | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
+0 | 2.42 | 2.31 | 2.21 | 2.1 | 1.93 | 1.75 | 1.68 | 1.59 | 1.5
+1 | 2.21 | 2.11 | 2.02 | 1.92 | 1.76 | 1.6 | 1.54 | 1.46 | 1.38
+2 | 1.93 | 1.85 | 1.76 | 1.68 | 1.54 | 1.4 | 1.35 | 1.28 | 1.21
+3 | 1.66 | 1.58 | 1.51 | 1.44 | 1.32 | 1.2 | 1.16 | 1.1 | 1.04
+4 | 1.38 | 1.32 | 1.26 | 1.2 | 1.1 | 1 | 0.95 | 0.9 | 0.85
+5 | 1.31 | 1.19 | 1.13 | 1.08 | 0.99 | 0.9 | 0.86 | 0.81 | 0.77
+6 | 1.24 | 1.12 | 1.07 | 1.02 | 0.94 | 0.85 | 0.81 | 0.77 | 0.72
+7 | 1.17 | 1.06 | 1.01 | 0.96 | 0.88 | 0.8 | 0.76 | 0.72 | 0.68
+8 | 1.1 | 0.99 | 0.95 | 0.9 | 0.83 | 0.75 | 0.71 | 0.68 | 0.64
+Skill | Training |  |  |  |  |  |  |  | 
+0 | Legendary |  |  |  |  |  |  |  | 
+1 | Heroic |  |  |  |  |  |  |  | 
+2 | Elite |  |  |  |  |  |  |  | 
+3 | Veteran |  |  |  |  |  |  |  | 
+4 | Regular |  |  |  |  |  |  |  | 
+6 | Green |  |  |  |  |  |  |  | 
+7 | Very Green |  |  |  |  |  |  |  | 
+8 | Civillian |  |  |  |  |  |  |  | 

@@ -1,0 +1,185 @@
+SOURCE: https://comstar.home.blog/2020/02/09/the-battle-of-coventry-scenario-1-port-st-william-space-port/
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_post_the_battle_of_coventry_scenario_1_port_st_william_space_port_20261219.html
+TITLE: The Battle of Coventry Scenario 1 Port St William Space Port – ComStar
+
+Skip to content
+ComStar
+BattleTech A Game of Armoured Combat
+Menu
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+The Battle of Coventry Scenario 1 Port St William Space Port
+Posted on February 9, 2020 February 9, 2020 by Stuart Marsh
+Historical Note
+[Sarna Net]
+The Jade Falcon Incursion
+The campaign that came to known as the Jade Falcon Incursion was a direct result of the Jade Falcon need to prove the strength of their  touman  in the aftermath of the bitter  Refusal War  fought against  Clan Wolf  and thereby fend off attacks from the other Clans. The Incursion quickly became a battle of vital consequence to both the Falcons and the  Inner Sphere , as the nations of the Inner Sphere needed to quickly quash the incursion or risk the other Clans seeing Jade Falcon successes as a sign of weakness on the part of the Inner Sphere and a direct encouragement to launch a further wave of attacks or even another full-scale invasion.
+The Jade Falcon Incursion began on the 30th of January 3058, with a wave of attacks that hit the  Bucklands ,  Engadine ,  Neerabup  and  Willunga  systems, swiftly defeating most of the defending forces in bloody battles that typically saw technologically advanced Jade Falcon BattleMechs facing outdated garrison ‘Mechs or even, as was the case with the Bucklands Militia,  AgroMechs  retrofitted with armor plate and heavy machine guns.
+Port St. William Spaceport
+The initial two targets attacked on Coventry by the Jade Falcons were the Port St. William Spaceport and the nearby  Coventry Military Academy . The spaceport was attacked first, although the attack on the Academy began whilst the fighting still raged at the spaceport. The  Second Falcon Jaegers  attacked the spaceport via a high-speed combat drop, battling the Third Battalion of the  Tenth Skye Rangers .  Kommandant   Heinrich Oheler  commanded the Third Battalion and was unable to call on air support, but attempted to battle the Jaegers with a combination of a rolling defensive artillery barrage and direct attacks. Due to an error on the part of either Oheler or the fire director the initial artillery bombardment fell short, inflicting damage on local buildings including a large petrochemical storage facility that promptly exploded, inflicting a number of civilian casualties. Although infantry spotters from the Third managed to redirect the artillery and inflict casualties on the Jaegers, the Jaegers successfully pushed the Tenth Skye Rangers forces out of the spaceport, and the Third Battalion withdrew to a location northeast of the city to regroup.
+Scenario 1 Port St William SpacePort
+Port St William Spaceport
+Coventry , Lyran CommonWealth
+15th March 3058
+In the initial actions on Coventry the Second Falcon Jaegers performed a high altitude combat drop from their orbiting dropships into the city of Port St William.
+After the Refusal war against Clan Wolf, Clan Jade Wolf was suffering for a severe lack of both seasoned Mechwarriors and OmniMechs.  The Second Falcon Jaegers force consisted of only a hand full of veteran Clan MechWarriors piloting OmniMechs.  The remained of the force was made up from unblooded sibko’s piloting second line clan Mechs.
+Just to the north of the space port is a strategically important petrochemical facility which both sides need to secure.
+Force Construction
+Second Falcon Jaegers Talon Nova 137 [18,000 BV]
+The Jaegers forces are made up of 2 mixed Stars of BattleMechs and Elementals.
+Each Star must include one OmniMech piloted by a Veteran MechWarrior [3/4].  The remaining Mechs in the star should either be IIC models or older SLDF technology/  These unblooded MechWarriors have a regular level of training [4/5].  The force may also be supported by Elemental Points (containing 5 Elementals).
+One Mech in the force should be designated a Command Mech.
+During this Scenario the Clan Forces operative under Clan Honour Level 3 (Opportunistic) and can make physical attacks.
+Tenth Skye Rangers Bravo Company, 3rd Battalion [18,000 BV]
+The Tenth Sky Rangers have deployed a reinforced company of BattleMechs, Vehicles and Infantry.  The company must consist of 12-16 combat units and 4-8 platoons of infantry.  Lances must be led by a Veteran 3/4 Lieutenant/Captain.
+Battlefield Setup
+The map should consist of 6 map sheets (3×2).  The central two mapsheets should be urban settings with the Centre North mapsheet being Port St William and the Center South Mapsheet being the Space Port.
+On the north edge of the south central map are 8  Level 1 Medium Buildings with a CF of  40.  They are arranged around the strategically important petrochemical facility (A 3 hex level 3, Medium structure).  These are Fuel Storage Pods part of the petrochemical plant (Each spaced at range 2 of the central facility).  If they are destroyed they explode causing an area of effect attack with a strength of 80 [0]// 40 [1]/ 20 [2]/ 10 [3]/ 5 [4].  When they explode they ignite fires in all adjacent hexes which last for the rest of the scenario and generate smoke.
+Attackers Deployment
+The attacking forces may combat drop at the start of turn 1 anywhere on the northern map sheets.  Elementals must combat drop attached to OmniMechs.
+Defenders Deployment
+The Defender may deploy at the start of the game on any of the southern three map-sheets.
+Special Options
+Missed Shots (Page 81 Tactical Operations)
+If when LoF is drawn from an Attacker to a defender and it passes either across a hex with a petrochemical tanker or facility OR the LoF line when drawn would continue on passed the defender and hit the facility (up to the maximum range of the weapon) then roll 2 dice.  On an 8+ the stay shot hits the facility.
+For cluster munitions if any of the munitions miss they also may strike the buildings.  Roll to hit with each cluster.
+Forced Withdrawal
+Any Mech or Vehicle that enters Forced Withdrawal is abandoned (Mech Warrior Ejects).  Conventional Infantry surrender when they reach 75% casualties.  Elementals will withdraw when their is only 1 unit left (or all Elementals have taken 75% damage.
+Off board Artillery (Tactical Operations Page 179)
+The Defender has access to 4 Long Tom Artillery Pieces which can each fire once per turn.  These are off board and have a flight time of 1 turn. Artillery fore can be called in to any hex with a target number of 11 (Gunnery 4 +7 Modifier).  If a spotter unit has the target hex on LoF at the end of the movement phase of the turn when the artillery was fired the TN is at a -1.  TAG may also be used.  Shots scatter by 1 hex per point of Margin of Failure.
+Long Toms fire HE rounds with a damage of  25/15/5 (Radius 2).
+The Defending Player may select 2 hexes per mapsheet which are pre designated.
+Command And Control Facility/Mechs
+The 10th Skye Rangers have a Command and Control (CnC) bunker (level 1 Hardened building CF 150).  The defender may place this anywhere on the southern central mapsheet. Next to the control bunker is a turret (Medium Level 1 40 CF) with an LRM 20, and two Medium lasers.  The facility is staffed by a Foot Rifle Platoon.  If 75% of the Platoon is killed, the staff is considered to have surrendered.  Enemy infantry may breach the bunker from an agacent hex if it has taken more than 50% damage.
+If the CnC building is destroyed (or the CnC Staff are all killed) then the defending players loses access to the off board artillery.  The defending player receives a -2 initiative for the next turn until CnC is transfer.  The Defending player may have one backup CnC unit which can either be a Mobile HQ or a Mech with a command console (e.g. BattleMaster/Cyclops).  If the back up CnC is destroyed then the -2 Initiative modifier is permanent.
+The attacking player should have a mech which is designated as the force commanders Mech (it must be an Omni Mech).  If that mech is destroyed/forced withdrawal then the attacking forces receive a -2 to initiative for one turn.  During the next turn the second Omni Mech takes command, but if this is also destroyed the -2 initiative penalty stays in effect.
+Victory Conditions/Retreat
+25% of BV destroyed 200 OP
+50% of BV destroyed 400 OP
+75% of BV destroyed 600 OP
+100% of BV destroyed 800 OP
+Per Petrochemical contain destroyed [-100 for the player who destroyed it]
+CnC Structure/Command Mech Destroyed [400]
+Once a force has reached half BV is must retreat towards its home map edge, but may still engage in combat.
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like Loading...
+Related
+Categories: Uncategorized
+One thought on “ The Battle of Coventry Scenario 1 Port St William Space Port ”
+Pingback: The Battle of Coventry Scenario 2 Graduation Day – ComStar
+Leave a Reply Cancel reply
+Name
+Email
+Website
+Δ
+Published by Stuart Marsh
+View all posts by Stuart Marsh
+Post navigation
+Previous Flashpoint: The Invasion of Alderbaran
+Next FlashPoint Sarna
+Follow ComStar on WordPress.com
+Follow Us
+Facebook
+Categories
+Categories
+Select Category
+AlphaStrike
+Battle Report
+BattleReview
+BattleTech: Mercenary Company
+Campaign Operations
+Chaos Campaign
+Era Report
+Faction guide
+Fiction
+Force Building
+Gallery
+House Rules
+How to…
+Ilclan
+MegaMek
+Mercenaries
+Narrative Event
+Online
+Operation
+Rules
+Scenarios
+Tactics
+The Battle of Tukayyid
+Timelines
+Tools
+Touring the Stars
+Tournament
+TRO
+Turning Point
+Uncategorized
+Category Cloud
+AlphaStrike Battle Report BattleReview BattleTech: Mercenary Company Campaign Operations Chaos Campaign Era Report Faction guide Fiction Force Building Gallery House Rules How to... Ilclan MegaMek Mercenaries Narrative Event Online Operation Rules Scenarios Tactics The Battle of Tukayyid Timelines Tools Touring the Stars Tournament TRO Turning Point Uncategorized
+Strategos Level 3
+Strategos Level 3
+Blog at WordPress.com.
+Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here:
+Cookie Policy
+Comment
+Reblog
+Subscribe
+Subscribed
+ComStar
+Sign me up
+Have a WordPress.com account? Log in now.
+ComStar
+Copy shortlink
+View post in Reader
+Manage subscriptions Sign up Log in
+Report this content
+Collapse this bar
+Loading Comments...
+Write a Comment...
+Email (Required)
+Name (Required)
+Website
+%d
+Create your own website, free on WordPress.com. Create your own website.
+Start free

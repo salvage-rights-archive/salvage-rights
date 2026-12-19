@@ -1,0 +1,132 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2022/03/122nd-militia-mechanized-infantry-tro.pdf
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_122nd_militia_mechanized_infantry_tro_20261219.pdf
+TITLE: 122nd-militia-mechanized-infantry-tro.pdf
+
+TRO Infantry
+
+Mechaniszed Armored Infantry (Tracked)
+
+Notable Unit: 122nd Militia (RotS)
+Tech Base (Rating): Inner Sphere (D/X-X-D)
+Transport Weight: 28.0
+Equipment:
+
+         Primary Weapon: 20 Rifle (Federated Barret M42B) Small Standard (B)
+         Secondary Weapon: 8 Machine Gun (Support) Medium Support (B)
+
+                  Number per Squad: 2
+                  Crew: 1
+         Field Gun/Artillery:
+                  Tons/Crew Per Gun:
+                  Ammo Per Gun:
+         Armor: Ballistic Plate, Standard
+         XCT Training: N
+         AntiMech Kit: N
+         Paramedics: 0
+Battle Value: Base 153 BV (Regular Gunnery 4/AntiMech 5 - 153 BV)
+Notes: None
+Beast Mount: None
+
+Platoon Type (Specialty): Mechanized Tracked (None)
+         Ground MP: 3
+         Jump/VTOL MP: 0
+         Prohibited Terrain: Woods (Heavy), Water (Depth 1+)
+
+Platoon Size (Troopers per Squad/Squads per Platoon): 28 (7/4)
+Armor Divisor: 2
+
+To-Hit Modifier:
+
+Maximum Weapon Damage: (vs Conventional Infantry )
+                                                                                                                                                                    21 X
+                                                                                                                                                            20 X
+                                                                                                                                                    19 X
+                                                                                                                                             18 X
+                                                                                                                                     17 X
+                                                                                                                             16 X
+                                                                                                                     15 X
+                                                                                                             14 X
+                                                                                                     13 X
+                                                                                             12 X
+                                                                                      11 X
+                                                                              10 X
+                                                                      9 X
+                                                              8 X
+                                                      7 X
+                                              6 4
+                                       5 4
+                               4 2
+                       3 2
+               2 0
+       1 0
+0 -1
+
+                                                                                                                                                                      30 X
+                                                                                                                                                                29 X
+                                                                                                                                                           28 28
+                                                                                                                                                     27 27
+                                                                                                                                               26 26
+                                                                                                                                         25 25
+                                                                                                                                    24 24
+                                                                                                                              23 23
+                                                                                                                        22 22
+                                                                                                                  21 21
+                                                                                                             20 20
+                                                                                                       19 19
+                                                                                                 18 18
+                                                                                           17 17
+                                                                                      16 16
+                                                                                15 15
+                                                                          14 14
+                                                                    13 13
+                                                               12 12
+                                                         11 11
+                                                   10 10
+                                              9 9
+                                        8 8
+                                  7 7
+                            6 6
+                      5 5
+                 4 4
+           3 3
+     2 2
+1 1
+
+
+Battle Value Calculations for Mechaniszed Armored Infantry (Tracked)           1.1
+Defensive Battle Rating Calculation:                                           ------------
+Base Target Movement Modifier:                                                 1.1
+                                                                               2
+Target Movement Modifier:                                28 x 1.5 x 1.1 x 2 =
+Damage Divisor:                                          20 x 3.12 =           92.4
+Cybernetics Implants Defensive Battle Rating:
+                                                                               62.4
+         Number of troopers x 1.5 x TMM x DD + Implants
+                                                                               38.4
+Offensive Battle Rating Calculations:
+Primary Weapon Battle Rating:                                                  0
+
+         Rifle (Federated Barret M42B)                                         0
+                                                                               ------------
+Secondary Weapon Battle Rating:                                                100.8
+         Machine Gun (Support)                                                 0.77
+                                                                               77.62
+                                                         8 x 4.8 =             170.02
+                                                                               0.9
+Field Guns/Artillery: Battle Rating                                            ------------
+                                                                         x     0.9
+                                                                               153
+Cybernetic Implant Weapon Battle Rating:
+
+Anti-Mech BV:
+
+Weapon Battle Rating:                                    100.8 x 0.77 =
+Speed Factor:                                            92.4 + 77.62 =
+Weapon Battle Rating x Speed Factor:
+Defensive BR + Offensive BR:
+Cybernetic Implant Battle Value:
+Base Unit Type Modifier:
+
+Total Unit Type Modifier:
+Final BV:

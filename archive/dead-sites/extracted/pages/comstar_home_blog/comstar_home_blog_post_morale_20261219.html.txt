@@ -1,0 +1,300 @@
+SOURCE: https://comstar.home.blog/2026/10/26/morale/
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_post_morale_20261219.html
+TITLE: Morale – ComStar
+
+Skip to content
+ComStar
+BattleTech A Game of Armoured Combat
+Menu
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Morale
+Posted on October 26, 2026 October 27, 2026 by Stuart Marsh
+morale (noun) mor·ale [məˈrɑːl]
+the confidence, enthusiasm, and discipline of a person or group at a particular time: “the team’s morale was high”
+The morale system has appeared in several places across several BattleTech sourcebooks, including Total Warfare, Campaign Operations, and Interstellar Operations: BattleForce.
+This article aims to unite these systems and expand them. There are two types of morale covered here: Tactical Morale , covering individual battles, and Strategic Morale , covering campaigns.
+Tactical Morale
+“In war, resolution; in defeat, defiance; in victory, magnanimity.” Winston Churchill
+During a BattleTech scenario, individual units are affected by one of four morale states.
+Steady – The normal state of morale. Units operate as normal.
+Forced Withdrawal – A unit has become so damaged that the MechWarrior/Crew decides to make an ordered forced withdrawal from the table.
+The unit must move at least 1 hex towards their forces deployment edge.
+The unit must attempt not to advance towards the enemy, if possible. If this is not possible, the unit must take the quickest route to their deployment zone.
+The unit may continue to fight as normal with no penalty
+When the unit leaves the table, it returns to the owner’s lines for campaign play.
+If no movement is possible due to the unit being reduced to 0 MP (from a non-heat effect) or immobilised, the MekWarrior ejects/the crew abandon the vehicle.
+All further morale checks are now at a -2 TN.
+Broken Morale – The MechWarrior/Crew’s nerve breaks. They flee the field as quickly as possible.
+The unit must expend all movement points possible to exit the closest map edge (that is not the enemy’s deployment zone). If several movement modes are available (e.g. Jump or Run), the unit must use the one that will cover the most hexes.
+The unit must attempt not to advance towards the enemy – if possible. If this is not possible, the unit must take the quickest route to their deployment zone.
+The unit is at a +3 to all gunnery tests
+When the unit leaves the table, the unit may desert or mutiny. Immediately make a test for both (see Strategic Morale Section).
+If no movement is possible due to the unit being reduced to 0 MP (from a non-heat effect) or immobilised, the MekWarrior ejects/the crew abandon the vehicle.
+All morale checks are now at a -4
+If a unit fails another morale check, they surrender.
+Rallied – The unit’s MechWarrior/Crew receives a +2 to all morale checks.
+The Morale Test
+Morale tests are made in the end phase of the turn after all other effects are resolved.
+A morale test is made by rolling 2d6 vs a target number depending on the units experience that their formations loyalty.
+Unit Quality | Modifier |
+Legendary | 0 |
+Heroic | 1 |
+Elite | 2 |
+Veteran | 3 |
+Regular | 4 |
+Green | 5 |
+Very Green | 6 |
+Ultra Green | 7 |
+Civillian | 8 |
+Sitiation | Modifier to Moral Roll |
+Esprit de Corps (CO Force Ability) | +4 |
+Fanatical Loyalty | +2 |
+Reliable Loyalty | 0 |
+Questionable Loyalty | -1 |
+Rallied Morale | +2 |
+Force Withdrawal | -2 |
+Broken Morale | -4 |
+BattleMech / ASF | +1 |
+Combat Vehicle /Mechanised Infantry | 0 |
+Battle Armour | 0 |
+Infantry in the open | -1 |
+Infantry in building or dug | +2 |
+Support/Non-Combat Vehicle | -2 |
+DropShip | 0 |
+Units need to make a morale test under the following conditions. If the modified target number is 2 or less, no roll is required.
+Situation | Target Number Mod |
+Entering Battle/Attack a target | -4 |
+Taking Damage | -2 |
+Heavy Damage | 0 |
+Crippling Damage | +2 |
+Unit Immobilised | +4 |
+Heat 17+ (BattleMech Only) | +1 (+ another 1 per extra 3 heat above 17) |
+Attacked by any Flame (Infantry Only) | +4 |
+Attacked by Anti-Personnel Weapon (Infantry Only) | +2 |
+Attacked by Inferno SRMs | +1 Mech/+2 Vehicle or BA (Unless flame resistant) |
+Commander Present | -2 |
+Formation Commander Dead or in Broken Morale (Lance/Star/Level II) | +2 |
+Force Commander Dead or in Broken Morale (Company/Level III/Tinary/Binary) | +2 |
+Seriously injured | +1 (4 hits) +2 (5 hits)
+For vehicles: Driver Hit +1
+Commander Hit +1 |
+Fatigued (CO Rule) | + Fatigue Modifier |
+Unit in formation is destroyed | +1 per unit |
+Heavy Damage – A unit that has any location with internal damage or any Critical Hits has heavy damage. For vehicles – heavy damage is when any location is reduced to 25% of its starting armour, or the unit is immobilised. For Infantry – heavy damage is when the number of troopers is at 50% or less.
+Crippling Damage – As per Total Warfare, any unit with:
+Mech – Internal damage to two Torso locations or three limbs. 2 Engine hits. 2 Gyro Hits. 1 Engine and 1 Gyro Hit. 4 MechWarrior hits
+Vehicle/AeroSpace Fighter – Any section has taken internal damage. Driver and Commander hits
+Aerospace Fighter – All armour in one location destroyed. Structural Integrity Damaged by half. 4 Pilot hits
+Infantry – Number of troopers is down to 25% or less.
+All usable weapons with a range of 5+ are destroyed (doesn’t count if the unit started with no weapons with a range of 5+)
+Commander/SubCommander Present – The formation (Lance/Star/Level II) has a SubCommander in place (e.g. Leutenant/Star Commander/Adept). ATOW optional rule: Commanders should make a Leadership skill test (Target of 8 – skill rank) modified as below. If successful, the MoS/MoF modifies the morale check.
+Leadership | Modifier |
+No Leadership skill | +2 |
+Leader seriously injured | +1 (4 hits) +2 (5 hits)
+For vehicles: Driver Hit +1
+Commander Hit +1 |
+Force leader more than 6 hexes away | +1 per 2 hexes over 6. |
+Oversized formation | +1 per unit over 6 |
+Overall formation commander (leading a sub-formation that they are not part of) | +2 |
+Force outnumbered 2 x BV or greater | +2 |
+| |
+Margin of Success/Failure
+Margin of Success/Failure | Result |
++4 | Unit becomes rallied |
+0 | Unit becomes/remains steady |
+-2 | Unit enters force withdrawal |
+-4 | Unit morale is broken |
+-6 | Unit ejects or abandons vehicle and is in a state of surrender if an enemy unit is present. |
+State of Surrender – When a Crew/Mechwarrior etc are in a state of surrender, they remain stationary. If an enemy unit with cargo/crew capacity enters their hex, in the end phase they are captured. If an allied unit with cargo/crew capacity enters their hex, in the end phase they are rescued. [ANY Combat Vehicle can accommodate 1 extra crew].
+BattleMechs and Hands – BattleMechs with hands can pick up 1 personnel. If the BattleMech falls, the personnel is killed. Any hit to the arm will result in the personnel’s death on a 5-6 on a 1d6 roll (per hit). A crit to the hand, or the arm being blown off, will also kill the personnel.
+Rally Check – Units may be rallied in the end phase. Make an optional morale test, but this test could lead to the morale becoming worse
+PTSD (ATOW) – If a unit is in Forced Withdrawal and has rolled a double 1 on the morale check, assign that character a minor negative trait (-2 TP). If a unit has broken morale and has rolled a double 1, assign that character a severe negative trait (-2 TP). If a unit has surrendered and has rolled a double 1, assign that character an extreme negative trait (-3 TP), e.g. combat paralysis.
+Strategic Morale
+Strategic morale tracks the morale of units in a campaign, e.g. Campaign Operations or Chaos Campaign.
+In a campaign, a strategic morale test is made for each sub-formation at the end of each week where a battle occurred, or a unit has 5+ fatigue, or after any battle (or in a Chaos Campaign after a scenario/track).
+Calculate the average force quality table by averaging the best skill between gunnery and piloting/driving/anti-mech -1, rounding to the nearest whole number, and consulting the table below.
+Average skill | Force Quality |
+0 | Legendary |
+1 | Heroic |
+2 | Elite |
+3 | Veteran |
+4 | Regular |
+5 | Green |
+6 | Very Green |
+7 | Ultra Green |
+8 | Civillian |
+The base taget number for a strategic morale test is as follows:
+Situation | Modifier |
+Legendary | 0 |
+Heroic | 1 |
+Elite | 2 |
+Veteran | 3 |
+Regular | 4 |
+Green | 5 |
+Very Green | 6 |
+Ultra Green | 7 |
+Civillian | 8 |
+Situation | Roll Modifier |
+Esprit de Corps (CO Force Ability) | +4 |
+Fanatical Loyalty | +2 |
+Reliable Loyalty | 0 |
+Questionable Loyalty | -1 |
+Rallied Morale | +2 |
+Clan | +1 |
+House Regulars | 0 |
+Mercenaries | -1 |
+Pirates/Mobs | -2 |
+BattleMech / ASF Formation | +1 |
+Combat Vehicle/Mechanised Infantry Formation | 0 |
+BattleArmor Formation | 0 |
+Infantry Formation | -1 |
+Support/Non-Combat Formation | -2 |
+DropShip | 0 |
+Fully Staffed Technical Personnel | +1 |
+Medical Facilities/MASH | +1 |
+Lack of supplies (Ammo/Food/Parts) | -1 |
+Fatigue (CO) | + modifier |
+Per successive battle lost | -1 per battle (max -4) |
+Unit leadership* | +2 |
+Leader killed | -2 |
+Per unit lost from formation | -1 per unit |
+Force has a platoon of Infantry assigned to security as Military Police (per Battalion) | +1 |
+Past desertions this month | -1 |
+Past mutiny this month | -3 |
+Unit Leadership – Modified in the same way as for tactical morale.
+Morale Rating
+Each sub force has a Strategic Morale. This morale usually starts at 4 (Normal).
+At the end of a battle or morale period, make a morale check for each subformation (e.g. lance, Star, Level II or Infantry Company). If the roll is successful, morale is unchanged. If the roll was passed by 4 decrease the Morale Rating by 1
+If the morale check fails, the Morale Rating increases by 1 point (2 points if it fails by 4 or more).
+Formation Morale Rating | Tactical Morale Bonus | Desertion Check | Mutiny Check |
+0 (Fearless) | +4 | 0 | 0 |
+1 (Unbreakable) | +3 | 0 | 0 |
+2 (Very High) | +2 | 0 | 0 |
+3 (High) | +1 | 0 | 0 |
+4 (Normal) | 0 | 2 | 0 |
+5 (Low) | -1 | 4 | 2 |
+6 (Very Low) | -2 | 6 | 4 |
+7 (Broken) | -3 | 8 | 6 |
+8 (Routed) | -4 | 10 | 8 |
+Desertion Check – Roll 2D6. If the result is less than the Desertion Check TN, that personnel leaves the force but leaves any equipment. If the desertion check rolls. If the desertion check is more than 2 points below the unit’s current Morale Rating, that personnel leaves the force taking their combat equipment. If anyone is present to stop them, a battle starts. If a desertion check fails, then roll a mutiny check.
+Mutiny Check – Roll 2D6. If the result is less than the Mutiny Check TN, that personnel starts a battle with the players’ other forces and attempts, if possible, to kill their commanding officer.
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like Loading...
+Related
+Categories: Uncategorized
+Leave a Reply Cancel reply
+Name
+Email
+Website
+Δ
+Published by Stuart Marsh
+View all posts by Stuart Marsh
+Post navigation
+Previous Turning Point: Grumium
+Follow ComStar on WordPress.com
+Follow Us
+Facebook
+Categories
+Categories
+Select Category
+AlphaStrike
+Battle Report
+BattleReview
+BattleTech: Mercenary Company
+Campaign Operations
+Chaos Campaign
+Era Report
+Faction guide
+Fiction
+Force Building
+Gallery
+House Rules
+How to…
+Ilclan
+MegaMek
+Mercenaries
+Narrative Event
+Online
+Operation
+Rules
+Scenarios
+Tactics
+The Battle of Tukayyid
+Timelines
+Tools
+Touring the Stars
+Tournament
+TRO
+Turning Point
+Uncategorized
+Category Cloud
+AlphaStrike Battle Report BattleReview BattleTech: Mercenary Company Campaign Operations Chaos Campaign Era Report Faction guide Fiction Force Building Gallery House Rules How to... Ilclan MegaMek Mercenaries Narrative Event Online Operation Rules Scenarios Tactics The Battle of Tukayyid Timelines Tools Touring the Stars Tournament TRO Turning Point Uncategorized
+Strategos Level 3
+Strategos Level 3
+Create a free website or blog at WordPress.com.
+Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here:
+Cookie Policy
+Comment
+Reblog
+Subscribe
+Subscribed
+ComStar
+Sign me up
+Have a WordPress.com account? Log in now.
+ComStar
+Copy shortlink
+View post in Reader
+Manage subscriptions Sign up Log in
+Report this content
+Collapse this bar
+Loading Comments...
+Write a Comment...
+Email (Required)
+Name (Required)
+Website
+%d
+Create your own website, free on WordPress.com. Create your own website.
+Start free

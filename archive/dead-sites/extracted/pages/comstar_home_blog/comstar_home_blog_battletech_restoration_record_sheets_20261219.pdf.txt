@@ -1,0 +1,76 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2019/07/battletech-restoration-record-sheets.pdf
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_battletech_restoration_record_sheets_20261219.pdf
+TITLE: battletech-restoration-record-sheets.pdf
+
+WHEELED VEHICLE RECORD SHEET                                                                                       ARMOR DIAGRAM
+
+ VEHICLE DATA                                           CREW DATA                                                                           Front Armor
+                                                                                                                                                 (50)
+Type: Vargr APC Tank                                    Crew:
+                                                                                                                                           Turret Armor
+  Movement Points:             Tonnage: 65              Gunnery Skill:               Driving Skill:                                        (46)
+    Cruising: 4
+    Flank: 6                   Tech Base: Inner Sphere  Commander Hit +1             Driver Hit           +2
+                                               2944
+  Movement Type: Wheeled                                Modifier to all Skill rolls  Modifier to Driving
+  Engine Type: I.C.E.
+                                                                                     Skill rolls
+
+Weapons & Equipment Inventory (hexes)                   CRITICAL DAMAGE                                       Left Side Armor (46)                       Right Side Armor (46)
+
+Qty Type         Loc Dmg Min Sht Med Lng                Turret Locked                Engine Hit
+
+1 Trailer Hitch  RR            --       -- -- ----      Sensor Hits                  +1 +2 +3 D
+
+2 Machine Gun    TU            2        --1 23          Motive System Hits           +1 +2 +3
+                                                                                         Right
+                               [DB,AI]                               Stabilizers
+
+2 Medium Laser   TU 5 [DE] -- 3 6 9                     Front           Left
+
+Infantry Compartment (7 tons)                           Rear            Turret
+
+Ammo: (Machine Gun) 100                                                                                                             Rear Armor
+  BV: 758                                                                                                                                (44)
+
+� 2019 WizKids, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of WizKids, Inc. All rights reserved. Catalyst Game Labs and the Catalyst Game Labs logo
+                                                                     are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+                                                                                                                              ARMOR DIAGRAM
+
+                 WHEELED VEHICLE RECORD SHEET                                                                                       Front Armor
+                                                                                                                                          (50)
+ VEHICLE DATA                                           CREW DATA
+                                                                                                                                    Turret Armor
+Type: Vargr APC LRM Tank                                Crew:                                                                       (46)
+
+Movement Points:               Tonnage: 65              Gunnery Skill:               Driving Skill:
+  Cruising: 4
+  Flank: 6                     Tech Base: Inner Sphere  Commander Hit +1             Driver Hit           +2
+                                               2945
+Movement Type: Wheeled                                  Modifier to all Skill rolls  Modifier to Driving
+Engine Type: I.C.E.
+                                                                                     Skill rolls
+
+Weapons & Equipment Inventory (hexes)                   CRITICAL DAMAGE                                       Left Side Armor (46)                       Right Side Armor (46)
+
+Qty Type         Loc Dmg Min Sht Med Lng                Turret Locked                Engine Hit
+
+1 Trailer Hitch  RR            --       -- -- ----      Sensor Hits                  +1 +2 +3 D
+
+1 LRM 15         TU 1/Msl               6 7 14 21       Motive System Hits           +1 +2 +3
+                         [M,C,S]                                                         Right
+                                                                     Stabilizers
+2 Machine Gun    TU            2        --1 23
+                                                        Front           Left
+                               [DB,AI]
+                                                        Rear            Turret
+
+Infantry Compartment (7 tons)
+
+Ammo: (Machine Gun) 100, (LRM 15) 8                                                                                                 Rear Armor
+  BV: 827                                                                                                                                (44)
+
+� 2019 WizKids, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of WizKids, Inc. All rights reserved. Catalyst Game Labs and the Catalyst Game Labs logo
+                                                                     are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.

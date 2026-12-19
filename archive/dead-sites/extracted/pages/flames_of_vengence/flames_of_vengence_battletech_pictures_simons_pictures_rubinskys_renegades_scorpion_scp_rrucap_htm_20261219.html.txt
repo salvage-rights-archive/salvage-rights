@@ -1,0 +1,202 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/pictures/simons_pictures/rubinskys_renegades/scorpion_scp-rrucap.htm
+WAYBACK CAPTURE: 20020503132023
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_pictures_simons_pictures_rubinskys_renegades_scorpion_scp_rrucap_htm_20261219.html
+TITLE: Scorpion SCP-RRCUAP
+
+BattleMech Technical Readout
+Type/Model: |
+Scorpion SCP-RRCUAP |
+Tech: |
+Inner Sphere / 3058 |
+Config: |
+Quad BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+55 tons |
+Chassis: |
+Standard |
+Power Plant: |
+330 VOX XL Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 [129.6] km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+12 Machine Guns
+1 Streak SRM 6
+1 Guardian ECM
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Scorpion SCP-RRCUAP |
+Mass: |
+55 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+99 pts Standard |
+0 |
+5.50 |
+Engine: |
+330 XL |
+12 |
+12.50 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 [12] |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Single |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+MASC: |
+|
+3 |
+3.00 |
+Leg Act: |
+Hip + UpLeg + LowLeg + Foot |
+16 |
+.00 |
+Armor Factor: |
+201 pts Standard |
+0 |
+13.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+18 |
+26 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+L/R Side Torso: |
+13 |
+18/18 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Front Leg: |
+13 |
+26/26 |
+|
+L/R Rear Leg: |
+13 |
+26/26 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 Machine Guns |
+RFL |
+0 |
+200 |
+3 |
+2.00 |
+(Ammo Loc: 1 CT)
+2 Machine Guns |
+LFL |
+0 |
+|
+2 |
+1.00 |
+1 Streak SRM 6 |
+RT |
+4 |
+15 |
+3 |
+5.50 |
+(Ammo Loc: 1 CT)
+4 Machine Guns |
+RT |
+0 |
+|
+4 |
+2.00 |
+1 Guardian ECM |
+LT |
+0 |
+|
+2 |
+1.50 |
+4 Machine Guns |
+LT |
+0 |
+|
+4 |
+2.00 |
+TOTALS: |
+|
+4 |
+|
+58 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+8 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+12,633,740 C-Bills |
+Battle Value: |
+1,036 |
+Cost per BV: |
+12,194.73 |
+Weapon Value: |
+802 / 616 (Ratio = .77 / .59) |
+Damage Factors:     |
+SRDmg = 16; MRDmg = 1; LRDmg = 0 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 5/2 |
+|
+Damage PB/M/L: 5/1/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 10 |
+|
+Specials: ecm |

@@ -1,0 +1,307 @@
+SOURCE: https://www.dropbox.com/scl/fi/47zk6zapsom3km47gpdow/CT-MIssion-Pack-2026-7-v1.1.pdf?rlkey=nzuwh2jkxmxmgc7dv10ac7yfc&dl=1
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/talesperiphery/talesperiphery_crown_tourney_mission_pack_2026_7_v1_1_20261219.pdf
+TITLE: Crown Tourney Mission Pack 2026-7 v1.1
+
+Crown Tourney Series
+      Season 1 2026-7
+
+Push The Line v3
+
+Map
+
+Players roll o , with the winner choosing a Long edge to be their home edge.
+
+Setup
+
+Players roll o , starting with the loser, alternately placing an objective. Objectives must be placed exactly
+9 hexes directly forward from your deployment edge. Objectives must be placed further than 4 hexes
+away from other objectives or the map edge. Continue until a total of 4 objectives have been placed. You
+may not place an objective such that it prevents any more being legally placed. Markers will be provided.
+
+Deployment
+
+Units deploy in turn (using front-loaded initiative) on the edge of the board starting with the loser of
+initiative. This does not count as the rst turn.
+
+Battle Length
+
+Maximum 8 turns, regardless of opponent destruction.
+
+Special Rules
+
+After the Heat phase, a unit that is conscious and standing on any objective is considered controlling that
+objective, and displaces the objective hex one hex (ignoring terrain) directly towards the opponent
+deployment zone per weight class (Light=1, Medium=2, Heavy=3, Assault=4) regardless of terrain.
+Objectives displaced o the map are removed from play.
+A player whose unit is on an objective may choose to eject and destroy his mech as that unit's movement.
+Crippled (BMM p81) units displace objective hexes half the distance rounded up.
+
+Victory Conditions
+
+At the end of the game, Score 2 Points for each hex an objective is displaced toward the opponent's
+deployment edge from its starting position, to a maximum of 60.
+Score its BV/100 Points (rounding up) for each enemy unit that is destroyed (BMM p81) at the end of the
+game, half that many Points (rounding up) if they are crippled. A maximum of 40 points can be
+achieved for this objective.
+Credits: MechBay Podcast/Mike Whitaker
+
+f ff f ff fi
+
+
+     Crown Tourney
+     Series 2026-7
+
+Handle With Care v4
+
+Map
+
+Players roll o , with the winner choosing a Long edge to be their home edge.
+
+Setup
+
+6 Objectives are placed in two groups of three, at 1008, 1009, 1109 and 2109, 2208, 2209. Markers will
+be provided.
+
+Deployment
+
+Units deploy in turn (using front-loaded initiative) on the edge of the board starting with the loser of
+initiative. This does not count as the rst turn.
+
+Battle Length
+
+Maximum 8 turns, or until one force is destroyed.
+
+Special Rules:
+
+Explosive Cargo: A unit that, after the Heat phase, is conscious and standing on an objective, and has
+hands or lower arm actuators, can pick up that objective. A unit may carry up to two objectives at a time if
+it has hands, one otherwise. Carrying an objective does not prevent shooting or physical attacks (but...)
+Several conditions may cause this unstable cargo to explode:
+
+  � If the carrying unit falls for any reason, check for a detonation immediately after applying fall
+
+      damage, before placing the cargo in the direction of the fall.
+
+  � If the carrying unit takes 20+ DMG in a turn, check for a detonation at the end of the phase.
+  � If the carrying unit moves (or jumps) more than whichever is the greater of half its base run
+
+      movement or 5 hexes, check for detonation at the end of the unit's movement. If the unit jumped,
+      this check is made before the PSR to avoid falling.
+
+  � If the unit does a punch attack while carrying an objective in a hand, it automatically detonates and
+
+      damages both units. If the unit doesn't have hands, it is automatically dropped and detonates.
+Detonation is triggered per carried objective, and can be triggered multiple times per phase.
+Detonation: If any or multiple of the conditions above are met, roll 2d6 once: on an 8+ the cargo
+explodes, dealing 10 damage in two groups of 5, using the full body Front hit location table; on a 10+ the
+objective is destroyed. Units make a Piloting Skill roll at +2 if they jump with an objective, with failure
+resulting in the unit falling.
+When a unit falls, or a mech location is destroyed, it drops the objective in the hex adjacent to itself in the
+direction of the fall. (Roll on the fall direction table if location destroyed does not result in a fall.)
+Events happen at the end of the Heat Phase in the following order:
+
+  � Score carried Objectives
+  � Pick up any eligible Objectives
+  � Put Objective down (does NOT cause it to explode)
+
+Victory Conditions
+
+Score 4 Points for each objective you are carrying at the end of each turn, to a maximum of 60.
+Score its BV/100 Points (rounding up) for each enemy unit that is destroyed (BMM p81) at the end of the
+game, half that many Points (rounding up) if they are crippled. A maximum of 40 points can be
+achieved for this objective.
+
+Credits: Steve Maisel/Mike Whitaker
+
+ff fi
+
+
+         Crown Tourney
+         Series 2026-7
+
+   Hired Escorts v4
+
+      Map
+
+         Players roll o , with the winner choosing a Short edge to be their home edge.
+
+      Setup
+
+         Each player adds a vehicle objective to their force. This all-terrain vehicle moves like a mech for terrain
+         and stacking purposes, has 6 MP, 100 Health, is 1
+         level high, and is always TMM 2. A vehicle model will
+         be provided (which you may keep at the end of the
+         game).
+
+      Deployment
+
+         Units walk on to the board in turn (using front-
+         loaded initiative) starting with the loser of
+         initiative. This does not count as the rst turn.
+
+      Battle Length
+
+         Maximum 8 turns.
+
+      Special Rules
+
+       � The unit must choose to either take its movement
+
+            TMM or the terrain target modi er that is in, but
+            not both simultaneously. Intervening terrain still counts as normal.
+
+       � The vehicle moves over water (like a hovercraft) at a cost of 2 MP.
+       � The vehicle receives damage as if it was a mech, has no arcs for the purpose of receiving damage,
+
+            cannot be displaced, pushed, charged, or DFA'd.
+
+       � The vehicle is added to your force but must be the rst initiative activation per turn.
+       � The vehicle cannot be targeted if LOS goes through a friendly unit.
+       � The vehicle may engage in combat with the above pro le. It does not use an attacker movement
+
+            modi er.
+
+      Victory Conditions
+
+         At the end of the game, Score 1 Point for each hex your vehicle is away from its starting hex, and an
+         additional 10 Points if your vehicle made it o the opponent's deployment edge. You do not score these
+         points if your vehicle is destroyed.
+         At the end of the game, Score 2 Points for each 10 damage the opponent's vehicle took.
+         Score its BV/100 Points (rounding up) for each enemy unit that is destroyed (BMM p81) at the end of the
+         game, half that many Points (rounding up) if they are crippled. A maximum of 40 Points can be
+         achieved for this objective.
+
+         Credits: Steve Maisel/Mike Whitaker
+
+fi ff fi fi ff fi fi
+
+
+      Crown Tourney
+      Series 2026-7
+
+Recon Drones v2
+
+Map
+
+Players roll o , with the winner choosing a Long edge to be their home edge.
+
+Setup
+
+Four data collection and relay drones are hovering over the battle eld. These are placed in hexes 0709,
+1309, 1909, and 2509 of a battlemat. These should form an evenly spaced horizontal line across the centre
+of the mat.
+
+Deployment
+
+Units deploy in turn (using front-loaded initiative) on the edge of the board starting with the loser of
+initiative. This does not count as the rst turn.
+
+Battle Length
+
+Maximum 8 turns, or until one force is destroyed.
+
+Special Rules
+
+   At the end of each turn, after objective points have been calculated, roll a d6 for direction and a d6 for
+   distance for each drone, and move them accordingly (ignoring terrain e ects). If this would cause the
+   drone to leave the map, re-roll.
+   The drones are immune to damage.
+
+Victory Conditions
+
+At the end of each turn, if either player has an active unit (with a conscious pilot) within sensor range of a
+drone, they may scan it to intercept its latest data: by doing so they will score 3 Points per drone scanned.
+[The drones are bu ering data to send, and this action represents grabbing data from the current bu er
+for that turn. You do not get extra points for scanning a drone with multiple `Mechs on a turn.] Sensor
+range is 1 hex (I.e. adjacent) unless the unit has some form of probe, in which case sensor range is the
+range of the probe. If the scanning unit or the drone is in an active enemy ECM eld, it does not score
+(unless it has a probe type immune to that ECM). These points are capped at 60 per player.
+Score its BV/100 Points (rounding up) for each enemy unit that is destroyed (BMM p81) at the end of the
+game, half that many Points (rounding up) if they are crippled. A maximum of 40 Points can be
+achieved for this objective.
+Credits: Mike Whitaker, based on a suggestion by Phillip Ebdon
+
+ff ff fi fi ff fi ff
+
+
+     Crown Tourney
+     Series 2026-7
+
+Base Assault v2
+
+Map
+
+Players roll o , with the winner choosing a Long edge to be their home edge.
+
+Setup
+
+Players roll o , starting with the loser. Players alternate placing buildings, 3 per player, no more
+than 4 hexes away from their home edge and with at least 6 hexes between objectives. Buildings
+can be placed in any hex, replacing the terrain properties of that hex (but at the same height),
+provided the hex is at least as high as the six hexes surrounding it.
+
+Deployment
+
+Units deploy in turn (using front-loaded initiative) on the edge of the board starting with the loser of
+initiative. This does not count as the rst turn.
+
+Battle Length
+
+Maximum 8 turns, or until one force is destroyed.
+
+Special Rules
+
+   Buildings are Level 2 and have a construction factor of 125.
+   Destroyed buildings explode doing 20 points of damage (in groups of 5) to all neighbouring hexes and
+   are removed from play: the hex they occupied then reverts to the map hex it was placed on.
+
+Victory Conditions
+
+At the end of the game, players earn 20 Points for each enemy building destroyed, 10 Points if it has
+less than 50 CF remaining.
+Score its BV/100 Points (rounding up) for each enemy unit that is destroyed (BMM p81) at the end of the
+game, half that many Points (rounding up) if they are crippled. A maximum of 40 Points can be
+achieved for this objective.
+Credits: Mike Whitaker, adapted from a generally available scenario of unknown origin
+
+ff ff fi
+
+
+      Crown Tourney
+      Series 2026-7
+
+Objective Raid v1
+
+Map
+
+Players roll o , with the winner choosing a Long edge to be their home edge.
+
+Setup
+
+Place three objective markers in hexes 0709, 1609 and 2509.
+
+Deployment
+
+Units deploy in turn (using front-loaded initiative) on the edge of the board starting with the loser of
+initiative. This does not count as the rst turn.
+
+Battle Length
+
+Maximum 8 turns, or until one force is destroyed.
+
+Special Rules
+
+   None
+
+Victory Conditions
+
+At the end of each turn after the rst, the player with the greatest total size (as per Alpha Strike - Light
+=1, Medium = 2, Heavy = 3, Assault = 4) of active, non-crippled units within 2 hexes of an objective,
+controls the objective and scores 4 Points, to a maximum of 60.
+Score its BV/100 Points (rounding up) for each enemy unit that is destroyed (BMM p81) at the end of the
+game, half that many Points (rounding up) if they are crippled. A maximum of 40 Points can be
+achieved for this objective.
+Credits: Mike Whitaker, adapted from a standard scenario.
+
+ff fi fi

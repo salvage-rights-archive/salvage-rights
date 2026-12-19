@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<!--[if IE 6]>
+<html id="ie6" lang="en-US">
+<![endif]-->
+<!--[if IE 7]>
+<html id="ie7" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html id="ie8" lang="en-US">
+<![endif]-->
+<!--[if !(IE 6) & !(IE 7) & !(IE 8)]><!-->
+<html lang="en-US">
+<!--<![endif]-->
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>
+Events - Tales From The PeripheryTales From The Periphery	</title>
+<link rel="profile" href="https://gmpg.org/xfn/11" />
+<link rel="stylesheet" type="text/css" media="all" href="https://www.talesfromtheperiphery.org.uk/wp-content/themes/twentyeleven/style.css?ver=20250415" />
+<link rel="pingback" href="https://www.talesfromtheperiphery.org.uk/xmlrpc.php">
+<!--[if lt IE 9]>
+<script data-jetpack-boost="ignore" src="https://www.talesfromtheperiphery.org.uk/wp-content/themes/twentyeleven/js/html5.js?ver=3.7.0" type="text/javascript"></script>
+<![endif]-->
+<style id="jetpack-boost-critical-css">/* Critical CSS Key: singular_page */
+@media all{a,body,div,form,h1,h2,h3,html,label,li,ol,p,span,strong,ul{border:0;font-family:inherit;font-size:100%;font-style:inherit;font-weight:inherit;margin:0;outline:0;padding:0;vertical-align:baseline}body{background:#fff;line-height:1}ol,ul{list-style:none}a img{border:0}article,aside,figure,footer,header,hgroup,nav{display:block}body{padding:0 2em}#page{margin:2em auto;max-width:1000px}#branding hgroup{margin:0 7.6%}#access div{margin:0 7.6%}#primary{float:left;margin:0-26.4%0 0;width:100%}#content{margin:0 34%0 7.6%;width:58.4%}.singular #primary{margin:0}.singular #content{margin:0 7.6%;position:relative;width:auto}.singular .entry-content,.singular .entry-header,.singular footer.entry-meta{margin:0 auto;width:68.9%}.alignright{display:inline;float:right;margin-left:1.625em}body,input{color:#373737;font:15px"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:300;line-height:1.625}body{background:#e2e2e2}#page{background:#fff}h1,h2,h3{clear:both}p{margin-bottom:1.625em}ol,ul{margin:0 0 1.625em 2.5em}ul{list-style:square}ol{list-style-type:decimal}ul ul{margin-bottom:0}strong{font-weight:700}input[type=text]{background:#fafafa;-moz-box-shadow:inset 0 1px 1px rgba(0,0,0,.1);-webkit-box-shadow:inset 0 1px 1px rgba(0,0,0,.1);box-shadow:inset 0 1px 1px rgba(0,0,0,.1);border:1px solid #ddd;color:#888}input[type=text]{padding:3px}input#s{background:url(https://www.talesfromtheperiphery.org.uk/wp-content/themes/twentyeleven/images/search.png) no-repeat 5px 6px;-moz-border-radius:2px;border-radius:2px;font-size:14px;height:22px;line-height:1.2em;padding:4px 10px 4px 28px}input#searchsubmit{display:none}a{color:#1982d1;text-decoration:none}.assistive-text,.screen-reader-text{position:absolute!important;clip:rect(1px 1px 1px 1px);clip:rect(1px,1px,1px,1px);overflow:hidden;height:1px;width:1px}#branding{border-top:2px solid #bbb;padding-bottom:10px;position:relative;z-index:9999}#site-title{margin-right:270px;padding:3.65625em 0 0}#site-title a{color:#111;font-size:30px;font-weight:700;line-height:36px;text-decoration:none}#site-description{color:#7a7a7a;font-size:14px;margin:0 270px 3.65625em 0}#branding img{height:auto;display:block;width:100%}#access{background:#222;background:-moz-linear-gradient(#252525,#0a0a0a);background:-o-linear-gradient(#252525,#0a0a0a);background:-webkit-gradient(linear,0 0,0 100%,from(#252525),to(#0a0a0a));background:-webkit-linear-gradient(#252525,#0a0a0a);-webkit-box-shadow:rgba(0,0,0,.4) 0 1px 2px;-moz-box-shadow:rgba(0,0,0,.4) 0 1px 2px;box-shadow:rgba(0,0,0,.4) 0 1px 2px;clear:both;display:block;float:left;margin:0 auto 6px;width:100%}#access ul{font-size:13px;list-style:none;margin:0 0 0-.8125em;padding-left:0}#access li{float:left;position:relative}#access a{color:#eee;display:block;line-height:3.333em;padding:0 1.2125em;text-decoration:none}#access ul ul{-moz-box-shadow:0 3px 3px rgba(0,0,0,.2);-webkit-box-shadow:0 3px 3px rgba(0,0,0,.2);box-shadow:0 3px 3px rgba(0,0,0,.2);display:none;float:left;margin:0;position:absolute;top:3.333em;left:0;width:188px;z-index:99999}#access ul ul a{background:#f9f9f9;border-bottom:1px dotted #ddd;color:#444;font-size:13px;font-weight:400;height:auto;line-height:1.4em;padding:10px 10px;width:168px}#access .current-menu-item>a,#access .current_page_item>a{font-weight:700}#branding #searchform{position:absolute;top:3.8em;right:7.6%;text-align:right}#branding #s{float:right;width:72px}#branding #searchsubmit{display:none}#main{clear:both;padding:1.625em 0 0}.hentry{border-bottom:1px solid #ddd;margin:0 0 1.625em;padding:0 0 1.625em;position:relative}.entry-title{padding-right:76px}.entry-title{clear:both;color:#222;font-size:26px;font-weight:700;line-height:1.5em;padding-bottom:.3em;padding-top:15px}.entry-title{color:#222;text-decoration:none}.entry-meta{color:#666;clear:both;font-size:12px;line-height:18px}.entry-content{padding:1.625em 0 0}.entry-content h2{color:#000;font-weight:700;margin:0 0 .8125em}.entry-content h3{font-size:10px;letter-spacing:.1em;line-height:2.6em;text-transform:uppercase}.entry-content img{max-width:100%}img[class*=wp-image-]{height:auto}img[class*=wp-image-]{border:1px solid #ddd;padding:6px;max-width:97.5%;max-width:calc(100% - 14px)}.singular .hentry{border-bottom:none;padding:4.875em 0 0;position:relative}.singular.page .hentry{padding:3.5em 0 0}.singular .entry-title{color:#000;font-size:36px;font-weight:700;line-height:48px}.singular .entry-title{padding-right:0}audio{display:inline-block;max-width:100%}#content nav{clear:both;overflow:hidden;padding:0 0 1.625em}.widget-area{font-size:12px}.widget{word-wrap:break-word;-webkit-hyphens:auto;-moz-hyphens:auto;hyphens:auto;clear:both;margin:0 0 2.2em}.widget a{font-weight:700;text-decoration:none}#colophon{clear:both}#supplementary{border-top:1px solid #ddd;padding:1.625em 7.6%;overflow:hidden}#site-generator{background:#f9f9f9;border-top:1px solid #ddd;color:#666;font-size:12px;line-height:2.2em;padding:2.2em .5em;text-align:center}#site-generator a{color:#555;font-weight:700}@-ms-viewport{width:device-width}@viewport{width:device-width}@media (max-width:800px){#main #content{margin:0 7.6%;width:auto}.singular .entry-content,.singular .entry-header,.singular footer.entry-meta{width:100%}#colophon #supplementary .widget-area{float:none;margin-right:0;width:auto}}@media (max-width:650px){body,input{font-size:13px}#site-title a{font-size:24px}#site-description{font-size:12px}#access ul{font-size:12px}.entry-title{font-size:21px}.singular .entry-title{font-size:28px}.entry-meta{font-size:12px}#site-title{padding:5.30625em 0 0}#site-description,#site-title{margin-right:0}#branding #searchform{top:1.625em!important}.alignright{display:block;float:none;margin-left:0;margin-right:0}.singular .hentry{padding:1.625em 0 0}.singular.page .hentry{padding:1.625em 0 0}}@media only screen and (min-device-width:320px) and (max-device-width:480px){body{padding:0}#page{margin-top:0}#branding{border-top:none}}}@media all{.screen-reader-text{clip:rect(1px,1px,1px,1px);word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;overflow-wrap:normal!important;padding:0;position:absolute!important;width:1px}}@media all{.wp-block-image img{box-sizing:border-box;height:auto;max-width:100%;vertical-align:bottom}.wp-block-image .alignright{display:table}.wp-block-image .alignright{float:right;margin:.5em 0 .5em 1em}.wp-block-image figure{margin:0}ol,ul{box-sizing:border-box}.entry-content{counter-reset:footnotes}.screen-reader-text{border:0;clip:rect(1px,1px,1px,1px);-webkit-clip-path:inset(50%);clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-wrap:normal!important}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}#vsel{clear:both}#vsel:after{content:"";display:block;height:0;clear:both}.vsel-content:after{content:"";display:block;height:0;clear:both}#vsel .vsel-content{margin:0 0 20px;padding:0 0 20px;border-bottom:1px solid #ccc}.vsel-content p{margin:0 0 10px;padding:0}.vsel-content p:last-of-type{margin-bottom:0}.vsel-alignleft{float:left}.vsel-alignright{float:right}.vsel-content h3.vsel-meta-title{margin:0 0 5px;padding:0;font-size:1.2em}.vsel-meta>div{margin:0 0 5px}.vsel-meta>div:last-of-type{margin-bottom:0}.vsel-meta-title{clear:both}@media screen and (max-width:767px){.vsel-meta{width:100%!important;clear:both;float:left;margin:0 0 20px;box-sizing:border-box}.vsel-info-block{width:100%!important;clear:both;float:left;box-sizing:border-box}}.screen-reader-text{clip:rect(1px,1px,1px,1px);height:1px;overflow:hidden;position:absolute!important;width:1px;word-wrap:normal!important}.themify_SL_map_container{margin:0 0 1.5em}.tsl_store{margin:0 0 2em}.tsl_loop_wrapper.grid3 .tsl_store{float:left;margin-bottom:2em;margin-left:3.2%;width:31.2%}.tsl_loop_wrapper.grid3 .tsl_store_title{font-size:1.5em}.tsl_loop_wrapper.grid3 .tsl_store:nth-of-type(3n+1){clear:left;margin-left:0}.tsl_pagination{clear:both}.tsl_store_address,.tsl_store_contact_wrap{margin:0 0 1em}.tsl_store_contact_wrap .tsl_contact_label{display:inline-block;font-weight:700;min-width:90px}.tsl_store_contact_wrap .tsl_contact_number{display:inline-block}.tsl_store_hour_wrap{font-size:.9em;margin:0 0 1em}.tsl_store_hour_wrap .tsl_store_hour_day{display:inline-block;font-weight:700;min-width:90px}.tsl_store_hour_wrap .tsl_store_hour_time{display:inline-block}.tsl_loop_wrapper:after,.tsl_store_content_wrap:after{clear:both;content:"";display:table}@media screen and (max-width:680px){.tsl_loop_wrapper.grid3 .tsl_store{float:none;margin-left:0;width:100%}}body{background:#1d1d1d;color:#bbb}#page{background:#0f0f0f}input[type=text]{border:1px solid #222}input#s{background-color:#ddd}#branding{border-top:2px solid #0a0a0a}#site-title a{color:#eee}#site-description{color:#858585}#branding #s{background-color:#ddd}#access{background:#333;background:-moz-linear-gradient(#383838,#272727);background:-webkit-gradient(linear,0 0,0 100%,from(#383838),to(#272727));background:-webkit-linear-gradient(#383838,#272727);border-bottom:1px solid #222}.hentry{border-color:#222}.entry-title{color:#ddd}.entry-title{color:#ddd}.entry-meta{color:#999}.entry-content h2{color:#fff}img[class*=wp-image-]{border-color:#2c2c2c}.singular .entry-title{color:#fff}#supplementary{border-color:#222}#site-generator{background:#060606;border-color:#000}.screen-reader-text{border:0;clip:rect(1px,1px,1px,1px);clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute!important;width:1px;word-wrap:normal!important}}@media all{.screen-reader-text{clip:rect(1px,1px,1px,1px);word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;overflow-wrap:normal!important;padding:0;position:absolute!important;width:1px}:root{--ssp-dark-mode-text-color:#fff;--ssp-dark-mode-bg1-color:#24212c;--ssp-dark-mode-bg2-color:#383344;--ssp-dark-mode-player-panel-bg:#2e2a37;--ssp-dark-mode-player-panel-input-bg:#423d4c;--ssp-progress-bar-color:#df4e4f;--ssp-play-btn-color:#dd4142;--ssp-player-btns-opacity:.5}@font-face{font-family:Poppins;font-style:normal;font-weight:400;font-display:swap;unicode-range:U+0900-097F,U+1CD0-1CF6,U+1CF8-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FB}@font-face{font-family:Poppins;font-style:normal;font-weight:400;font-display:swap;unicode-range:U+0100-024F,U+0259,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:Poppins;font-style:normal;font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:Poppins;font-style:normal;font-weight:500;font-display:swap;unicode-range:U+0900-097F,U+1CD0-1CF6,U+1CF8-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FB}@font-face{font-family:Poppins;font-style:normal;font-weight:500;font-display:swap;unicode-range:U+0100-024F,U+0259,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:Poppins;font-style:normal;font-weight:500;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:Roboto;font-style:normal;font-weight:400;font-display:swap;unicode-range:U+0460-052F,U+1C80-1C88,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}@font-face{font-family:Roboto;font-style:normal;font-weight:400;font-display:swap;unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}@font-face{font-family:Roboto;font-style:normal;font-weight:400;font-display:swap;unicode-range:U+1F00-1FFF}@font-face{font-family:Roboto;font-style:normal;font-weight:400;font-display:swap;unicode-range:U+0370-03FF}@font-face{font-family:Roboto;font-style:normal;font-weight:400;font-display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+1EA0-1EF9,U+20AB}@font-face{font-family:Roboto;font-style:normal;font-weight:400;font-display:swap;unicode-range:U+0100-024F,U+0259,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:Roboto;font-style:normal;font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:Roboto;font-style:normal;font-weight:500;font-display:swap;unicode-range:U+0460-052F,U+1C80-1C88,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}@font-face{font-family:Roboto;font-style:normal;font-weight:500;font-display:swap;unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}@font-face{font-family:Roboto;font-style:normal;font-weight:500;font-display:swap;unicode-range:U+1F00-1FFF}@font-face{font-family:Roboto;font-style:normal;font-weight:500;font-display:swap;unicode-range:U+0370-03FF}@font-face{font-family:Roboto;font-style:normal;font-weight:500;font-display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+1EA0-1EF9,U+20AB}@font-face{font-family:Roboto;font-style:normal;font-weight:500;font-display:swap;unicode-range:U+0100-024F,U+0259,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:Roboto;font-style:normal;font-weight:500;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}.castos-player{font-family:Roboto,sans-serif;line-height:1;position:relative;overflow:hidden}.castos-player button{outline:0;border:none}.castos-player .player{width:100%;height:150px;background:linear-gradient(359.68deg,#24212c 1.03%,#383344 77.9%);border-radius:4px;overflow:hidden}.castos-player .player__podcast-title{font-weight:700}.castos-player .player__main{display:grid;grid-template-columns:150px 1fr;grid-gap:15px;position:relative}.castos-player .player__artwork{line-height:0;z-index:0;height:150px;width:150px}.castos-player .player__artwork img{height:150px;width:150px}.castos-player .player__body{display:grid;grid-template-rows:auto auto 1fr;padding:13px 13px 10px 0}.castos-player .player-panels .player-panel{position:absolute;left:12px;right:12px;top:12px;bottom:0;background:#2e2a37;box-shadow:0 0 12px rgba(0,0,0,.05);border-radius:3px 3px 0 0;z-index:2;transform:translateY(110%)}.castos-player .close-btn{z-index:3;position:absolute;top:-7px;right:-7px;background-color:#fff;border-radius:50%;display:inline-block;width:21px;height:21px}.castos-player .close-btn span{display:inline-block;width:13px;height:2px;background-color:#df4e4f;position:absolute;left:4px;top:9px}.castos-player .close-btn span:first-child{transform:rotate(45deg)}.castos-player .close-btn span:nth-child(2){transform:rotate(-45deg)}.castos-player .player-panel{padding:12px 7px 10px 15px}.castos-player .player-panel .player-panel-row{display:grid;grid-template-columns:70px 1fr 30px;margin-bottom:10px;align-items:center}.castos-player .player-panel .player-panel-row .title{color:#fff;text-transform:uppercase;font-family:Poppins,sans-serif;font-weight:500;font-size:14px}.castos-player .player-panel .player-panel-row button{justify-self:flex-end;padding:16px 13px 15px 14px;border-radius:0 4px 4px 0;display:block;mask-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/icon-copy.svg);mask-repeat:no-repeat;mask-position:center center;-webkit-mask-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/icon-copy.svg);-webkit-mask-repeat:no-repeat;-webkit-mask-position:center center;border:none;background-color:#f8f6f6}.castos-player .icons-holder{display:grid;grid-template-columns:auto auto 1fr}.castos-player .share-icon{width:30px;height:30px;display:grid;align-items:center;justify-content:center;margin-right:10px;border-radius:50%;background-color:#423d4c}.castos-player .share-icon span{mask-repeat:no-repeat;mask-position:center center;-webkit-mask-repeat:no-repeat;-webkit-mask-position:center center;width:14px;height:15px;background-color:#fff}.castos-player .share-icon.facebook span{mask-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/brands/icon-brand-facebook.svg);-webkit-mask-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/brands/icon-brand-facebook.svg)}.castos-player .share-icon.twitter span{mask-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/brands/icon-brand-twitter.svg);-webkit-mask-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/brands/icon-brand-twitter.svg)}.castos-player .share-icon.download span{mask-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/icon-download.svg);-webkit-mask-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/icon-download.svg)}.castos-player .player-panel .player-panel-row input{border:none;padding:7px;margin:0;color:#d4c9c9;background-color:#423d4c;font-size:14px;width:calc(100% - 14px);border-radius:2px;text-overflow:ellipsis}.castos-player .subscribe-icons{display:grid;grid-template-columns:repeat(3,1fr);grid-gap:10px 15px;align-items:center;justify-content:start;margin:5px 0 15px 0}.castos-player .subscribe-icons a{color:#fff;text-decoration:none;font-size:11px;display:grid;grid-template-columns:auto 1fr;align-items:center;grid-gap:5px;opacity:.8;margin:0;float:none}.castos-player .subscribe-icons span{mask-repeat:no-repeat;mask-position:left center;-webkit-mask-repeat:no-repeat;-webkit-mask-position:left center;width:20px;height:20px;background-color:#fff}.castos-player .subscribe-icons .apple_podcasts span{mask-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/brands/icon-brand-apple-podcasts.svg);-webkit-mask-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/brands/icon-brand-apple-podcasts.svg)}.castos-player .subscribe-icons .spotify span{mask-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/brands/icon-brand-spotify.svg);-webkit-mask-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/brands/icon-brand-spotify.svg)}.castos-player .subscribe-icons .amazon span{mask-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/brands/amazon.svg);-webkit-mask-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/brands/amazon.svg)}.castos-player .currently-playing{overflow:hidden;width:100%}.castos-player .currently-playing .show{color:#fff;opacity:.6;font-size:14px;line-height:1.1;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.castos-player .episode-title{color:#fff;font-family:Poppins,sans-serif;font-size:16px;margin:7px 0 4px 0;line-height:1.2;height:25px;text-overflow:ellipsis;white-space:nowrap;overflow:hidden;width:100%}.castos-player .play-progress{display:grid;grid-template-columns:45px 1fr;grid-gap:15px}.castos-player .play-pause-controls{background:#fff;position:relative;width:44px;height:44px;display:block;border-radius:50%}.castos-player .play-pause-controls button{position:absolute}.castos-player .play-progress .play-pause-controls .play-btn{background:var(--ssp-play-btn-color) no-repeat 14px 11px;mask-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/icon-play.svg);-webkit-mask-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/icon-play.svg);mask-position:14px 11px;-webkit-mask-position:14px 11px;mask-repeat:no-repeat;-webkit-mask-repeat:no-repeat;border:none;padding:22px;z-index:2;border-radius:50%;width:44px;height:44px}@media screen\0{.castos-player .play-progress .play-pause-controls .play-btn{background:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/icon-play.svg) no-repeat 14px 11px}}.castos-player .play-progress .play-pause-controls .pause-btn{background:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/icon-pause.svg);background-color:#fff;background-repeat:no-repeat;background-position:13px 13px;border:none;padding:22px;z-index:2;border-radius:50%;width:44px;height:44px}.castos-player .play-pause-controls .hide{display:none}.castos-player .ssp-progress{flex:10;position:relative;display:flex;flex-basis:100%;width:100%;height:8px;border-radius:10px;margin:4px 0;background-color:#4c4659}.castos-player .progress__filled{width:0;flex:0;flex-basis:0;border-radius:10px;background-color:#df4e4f;background-color:var(--ssp-progress-bar-color)}.castos-player .playback{display:grid;grid-template-columns:1fr auto;justify-items:flex-start;padding:5px 0}.castos-player .playback__controls{display:grid;grid-template-columns:repeat(4,auto);justify-content:center;align-items:center;grid-gap:10px}.castos-player .playback__timers{color:#fff;opacity:.4;opacity:var(--ssp-player-btns-opacity);font-size:12px;letter-spacing:normal}.castos-player .playback__timers span{opacity:.6}.castos-player .playback__controls button{opacity:.4;opacity:var(--ssp-player-btns-opacity)}.castos-player .player-btn__fwd,.castos-player .player-btn__rwd,.castos-player .player-btn__volume{mask-repeat:no-repeat;mask-position:left center;-webkit-mask-repeat:no-repeat;-webkit-mask-position:left center}.castos-player .player-btn__volume{mask-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/icon-volume-on.svg);-webkit-mask-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/icon-volume-on.svg);border:none;width:20px;height:18px}.castos-player .player-btn__rwd{mask-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/icon-rwd.svg);-webkit-mask-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/icon-rwd.svg);border:none;width:20px;height:20px;background-color:#fff;padding-right:0}.castos-player .player-btn__fwd{mask-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/icon-fwd.svg);-webkit-mask-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/icon-fwd.svg);border:none;width:20px;height:20px;background-color:#fff}.castos-player .player-btn__speed{font-size:12px;border-radius:4px;background:0 0;padding:1px 4px;width:33px;text-align:center;color:#fff;border:1px solid #fff}.castos-player .player-panels-nav{margin-left:52px;align-self:flex-end;line-height:normal}.castos-player .player-panels-nav button{border:none;padding:3px 10px;font-size:12px;font-family:Poppins,sans-serif;border-radius:4px;text-transform:uppercase;opacity:var(--ssp-player-btns-opacity);color:#fff;background-color:rgba(255,255,255,0)}@media (prefers-color-scheme:light){.castos-player .player{background:linear-gradient(359.68deg,#ddd 1.03%,#f0f0f0 77.9%)}.castos-player .player-panels .player-panel{background:#fff;box-shadow:0 0 12px rgba(0,0,0,.05)}.castos-player .close-btn{background-color:#423d4c}.castos-player .close-btn span{background-color:#fff}.castos-player .currently-playing .show,.castos-player .episode-title,.castos-player .playback__timers,.castos-player .player-panel .player-panel-row .title,.castos-player .subscribe-icons a{color:#4b4659}.castos-player .player-panel .player-panel-row input,.castos-player .share-icon{background-color:#f1f1f1}.castos-player .player-panel .player-panel-row input{color:#5f596e}.castos-player .player-panels-nav button{color:#2e2a37;background-color:rgba(0,0,0,0)}.castos-player .player-btn__speed{color:#4b4659;border:1px solid #4b4659}.castos-player .ssp-progress{background-color:#d3d3d3}.castos-player .player-panel .player-panel-row button{background-color:#5f596e}.castos-player .player-btn__fwd,.castos-player .player-btn__rwd,.castos-player .player-btn__volume,.castos-player .share-icon span,.castos-player .subscribe-icons span{background-color:#4c4659}}.castos-player .playlist__wrapper{height:330px;color:#fff;background:#25222d;border-radius:0 0 4px 4px;overflow:scroll}.castos-player .playlist__wrapper ul{list-style-type:none;margin:0;padding:0}.castos-player .playlist__item{display:grid;grid-template-columns:75px 1fr;background-color:#393445;margin:10px;border-radius:4px;overflow:hidden}.playlist__item img{max-width:100%}.playlist__item__cover{line-height:0}.castos-player .playlist__item__details{padding:10px;overflow:hidden}.castos-player .playlist__item__details h2{margin:0;font-size:16px;font-family:Poppins,sans-serif;font-weight:400;height:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:calc(100% - 20px);position:relative;opacity:.9}.castos-player .playlist__item.active h2{padding-left:16px;color:#e85555}.castos-player .playlist__item.active h2:before{content:"";background-image:url(https://www.talesfromtheperiphery.org.uk/wp-content/plugins/seriously-simple-podcasting/assets/css/images/player/images/active-indicator.svg);background-repeat:no-repeat;position:absolute;left:0;top:2px;width:12px;height:12px}.castos-player .playlist__wrapper .playlist__item.active .playlist__item__details{background-color:#f4f4f4}.castos-player .playlist__item__details p{font-size:11px;padding:0 10px 0 10px;margin:5px 0 0 0;opacity:.7;line-height:1.3;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}@media (max-width:480px){.castos-player .playlist__item__details h2{white-space:pre-wrap;line-height:1.3}.castos-player .playlist__item{grid-template-columns:1fr}}.castos-player.dark-mode .playlist__wrapper{color:#fff;background:#25222d}.castos-player.dark-mode .playlist__item{background-color:#393445}.castos-player.dark-mode .playlist__item.active h2{color:#e85555}.dark-mode .playlist__item .playlist__item__details h2,.dark-mode .playlist__item .playlist__item__details p{color:#fff}.loader{border:2px solid #d75253;border-top:2px solid #f3f3f3;border-radius:50%;width:60px;height:60px;position:absolute;margin-left:45%;margin-top:150px;display:none}.castos-player.dark-mode .player{background:linear-gradient(359.68deg,var(--ssp-dark-mode-bg2-color) 1.03%,var(--ssp-dark-mode-bg1-color) 77.9%)}.castos-player.dark-mode .player-panels .player-panel{background:#2e2a37;background:var(--ssp-dark-mode-player-panel-bg);box-shadow:0 0 12px rgba(0,0,0,.05)}.castos-player.dark-mode .close-btn{background-color:#fff}.castos-player.dark-mode .close-btn span{background-color:#df4e4f}.castos-player.dark-mode .currently-playing .show,.castos-player.dark-mode .episode-title,.castos-player.dark-mode .playback__timers,.castos-player.dark-mode .player-panel .player-panel-row .title,.castos-player.dark-mode .subscribe-icons a{color:#fff;color:var(--ssp-dark-mode-text-color)}.castos-player.dark-mode .player-panel .player-panel-row input,.castos-player.dark-mode .share-icon{color:#d4c9c9;background-color:#423d4c;background-color:var(--ssp-dark-mode-player-panel-input-bg)}.castos-player.dark-mode .player-panels-nav button{color:#fff;color:var(--ssp-dark-mode-text-color);background-color:rgba(255,255,255,0)}.castos-player.dark-mode .player-btn__speed{color:#fff;color:var(--ssp-dark-mode-text-color);border:1px solid #fff;border:1px solid var(--ssp-dark-mode-text-color)}.castos-player.dark-mode .ssp-progress{background-color:#4c4659}.castos-player.dark-mode .player-panel .player-panel-row button{background-color:#f8f6f6}.castos-player.dark-mode .share-icon span,.castos-player.dark-mode .subscribe-icons span{background-color:#fff}.castos-player.dark-mode .playback__controls .player-btn__fwd,.castos-player.dark-mode .playback__controls .player-btn__rwd,.castos-player.dark-mode .playback__controls .player-btn__volume,.castos-player.dark-mode .share-icon span,.castos-player.dark-mode .subscribe-icons span{background-color:#fff;background-color:var(--ssp-dark-mode-text-color)}.castos-player.dark-mode .playlist__wrapper .playlist__item.active .playlist__item__details{background-color:#4b4657}@media (max-width:768px){.castos-player .player__main{grid-template-columns:60px 1fr;grid-gap:0;height:150px}.castos-player .player__artwork img{width:45px;height:45px;margin:12px;border-radius:4px}.castos-player .player__body{padding:12px 12px 4px 12px}.castos-player .player-panels .player-panel{left:0;right:0;top:0;bottom:0;border-radius:0}.castos-player .play-progress{grid-gap:18px;margin-left:-60px;margin-top:4px}.castos-player .play-pause-controls{width:45px;height:45px}.castos-player .playback{align-items:center;padding:5px 0 0 0}.castos-player .panel__inner{height:140px;overflow-y:scroll}.castos-player .close-btn{top:0;right:0;width:26px;height:26px;border-radius:0 0 0 4px}.castos-player .close-btn span{width:16px;height:3px;left:5px;top:11px}.castos-player .player-panels-nav button{padding:5px 10px}.castos-player .player-btn__volume{display:none}.castos-player .player-btn__rwd{width:22px;height:22px;mask-size:contain;-webkit-mask-size:contain}.castos-player .player-btn__speed{width:35px;padding:3px 4px;mask-size:cover;-webkit-mask-size:cover;border-width:1px}.castos-player .player-btn__fwd{width:22px;height:22px;mask-size:contain;-webkit-mask-size:contain}.castos-player .playback .playback__controls{grid-template-columns:repeat(3,auto);grid-gap:8px;justify-content:flex-start}.castos-player .player-panels-nav{margin:3px -8px 0 0;justify-self:flex-end}.castos-player .subscribe-icons{grid-template-columns:1fr 1fr;grid-gap:10px;margin:5px 0 8px 0}.castos-player .playback__timers{margin-right:2px}.castos-player .episode-title{width:calc(100vw - 100px)}.castos-player .show{width:calc(100vw - 100px)}}.castos-player .screen-reader-text{border:0;clip:rect(1px,1px,1px,1px);clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-wrap:normal!important}}</style><meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+
+	<!-- This site is optimized with the Yoast SEO plugin v29.0 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<link rel="canonical" href="https://www.talesfromtheperiphery.org.uk/events/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Events - Tales From The Periphery" />
+	<meta property="og:url" content="https://www.talesfromtheperiphery.org.uk/events/" />
+	<meta property="og:site_name" content="Tales From The Periphery" />
+	<meta property="article:modified_time" content="2024-02-14T11:39:36+00:00" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<script data-jetpack-boost="ignore" type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/www.talesfromtheperiphery.org.uk\/events\/","url":"https:\/\/www.talesfromtheperiphery.org.uk\/events\/","name":"Events - Tales From The Periphery","isPartOf":{"@id":"https:\/\/www.talesfromtheperiphery.org.uk\/#website"},"datePublished":"2024-02-14T11:38:07+00:00","dateModified":"2024-02-14T11:39:36+00:00","breadcrumb":{"@id":"https:\/\/www.talesfromtheperiphery.org.uk\/events\/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/www.talesfromtheperiphery.org.uk\/events\/"]}]},{"@type":"BreadcrumbList","@id":"https:\/\/www.talesfromtheperiphery.org.uk\/events\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/www.talesfromtheperiphery.org.uk\/"},{"@type":"ListItem","position":2,"name":"Events"}]},{"@type":"WebSite","@id":"https:\/\/www.talesfromtheperiphery.org.uk\/#website","url":"https:\/\/www.talesfromtheperiphery.org.uk\/","name":"Tales From The Periphery","description":"A UK BattleTech Podcast","publisher":{"@id":"https:\/\/www.talesfromtheperiphery.org.uk\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/www.talesfromtheperiphery.org.uk\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https:\/\/www.talesfromtheperiphery.org.uk\/#organization","name":"Tales From The Periphery","url":"https:\/\/www.talesfromtheperiphery.org.uk\/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/www.talesfromtheperiphery.org.uk\/#\/schema\/logo\/image\/","url":"https:\/\/i0.wp.com\/www.talesfromtheperiphery.org.uk\/files\/2024\/02\/square-logo-1.png?fit=1000%2C1000&ssl=1","contentUrl":"https:\/\/i0.wp.com\/www.talesfromtheperiphery.org.uk\/files\/2024\/02\/square-logo-1.png?fit=1000%2C1000&ssl=1","width":1000,"height":1000,"caption":"Tales From The Periphery"},"image":{"@id":"https:\/\/www.talesfromtheperiphery.org.uk\/#\/schema\/logo\/image\/"}}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='preconnect' href='//i0.wp.com' />
+<link rel='preconnect' href='//c0.wp.com' />
+<link rel="alternate" type="application/rss+xml" title="Tales From The Periphery &raquo; Feed" href="https://www.talesfromtheperiphery.org.uk/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Tales From The Periphery &raquo; Comments Feed" href="https://www.talesfromtheperiphery.org.uk/comments/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.talesfromtheperiphery.org.uk/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.talesfromtheperiphery.org.uk%2Fevents%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.talesfromtheperiphery.org.uk/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.talesfromtheperiphery.org.uk%2Fevents%2F&#038;format=xml" />
+
+<!-- No Concat CSS wp-img-auto-sizes-contain => Maybe Not Static File  -->
+
+<!-- No Concat CSS wp-emoji-styles => Maybe Not Static File  -->
+
+<!-- No Concat CSS wp-block-library => Maybe Not Static File  -->
+
+<!-- No Concat CSS classic-theme-styles => Maybe Not Static File  -->
+
+<!-- No Concat CSS wp-block-styles-placeholder => Maybe Not Static File  -->
+
+<!-- No Concat CSS tc_woobridge-block => Invalid Path  -->
+
+<!-- No Concat CSS wp-global-styles-placeholder => Maybe Not Static File  -->
+
+<!-- No Concat CSS woocommerce-inline => Maybe Not Static File  -->
+
+<!-- No Concat CSS jetpack-stats => Maybe Not Static File  -->
+<noscript><link data-handles='tc-front,tc-elementor-sc-popup,font-awesome,vsel-styles,woocommerce-layout,woocommerce-general,tc_woobridge-front,twentyeleven-block-style,themify-store-locator,dark,tc-common-front,__EPYT__style' rel='stylesheet' id='all-css-b95256394e574047fbade81e27f509d2' href='https://www.talesfromtheperiphery.org.uk/wp-content/boost-cache/static/d24eb7782e.min.css' type='text/css' media='all' /></noscript><link data-media="all" onload="this.media=this.dataset.media; delete this.dataset.media; this.removeAttribute( &apos;onload&apos; );" data-handles='tc-front,tc-elementor-sc-popup,font-awesome,vsel-styles,woocommerce-layout,woocommerce-general,tc_woobridge-front,twentyeleven-block-style,themify-store-locator,dark,tc-common-front,__EPYT__style' rel='stylesheet' id='all-css-b95256394e574047fbade81e27f509d2' href='https://www.talesfromtheperiphery.org.uk/wp-content/boost-cache/static/d24eb7782e.min.css' type='text/css' media="not all" />
+<style id="woocommerce-layout-inline-css">
+
+	.infinite-scroll .woocommerce-pagination {
+		display: none;
+	}
+/*# sourceURL=woocommerce-layout-inline-css */
+</style>
+<style id="__EPYT__style-inline-css">
+
+                .epyt-gallery-thumb {
+                        width: 33.333%;
+                }
+                
+/*# sourceURL=__EPYT__style-inline-css */
+</style>
+<noscript><link data-handles='woocommerce-smallscreen' rel='stylesheet' id='only-screen-and-max-width-768px-css-377b66d49b0c438523a302d84500f20b' href='https://www.talesfromtheperiphery.org.uk/wp-content/boost-cache/static/012e832f5d.min.css' type='text/css' media='only screen and (max-width: 768px)' /></noscript><link data-media="only screen and (max-width: 768px)" onload="this.media=this.dataset.media; delete this.dataset.media; this.removeAttribute( &apos;onload&apos; );" data-handles='woocommerce-smallscreen' rel='stylesheet' id='only-screen-and-max-width-768px-css-377b66d49b0c438523a302d84500f20b' href='https://www.talesfromtheperiphery.org.uk/wp-content/boost-cache/static/012e832f5d.min.css' type='text/css' media="not all" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+
+<!-- No Concat CSS wp-block-paragraph => Maybe Not Static File  -->
+<style id="wp-block-paragraph-inline-css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=https://www.talesfromtheperiphery.org.uk/wp-includes/blocks/paragraph/style.min.css */
+</style>
+
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<noscript><link rel='stylesheet' id='tc_woobridge-block-css' href='https://www.talesfromtheperiphery.org.uk/wp-content/plugins/bridge-for-woocommerce/includes/classes/../../assets/blocks/build/style-frontend.css?ver=1.2' media='all' />
+</noscript><link data-media="all" onload="this.media=this.dataset.media; delete this.dataset.media; this.removeAttribute( &apos;onload&apos; );" rel='stylesheet' id='tc_woobridge-block-css' href='https://www.talesfromtheperiphery.org.uk/wp-content/plugins/bridge-for-woocommerce/includes/classes/../../assets/blocks/build/style-frontend.css?ver=1.2' media="not all" />
+
+<!-- No Concat CSS global-styles => Maybe Not Static File  -->
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #fff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--blue: #1982d1;--wp--preset--color--dark-gray: #373737;--wp--preset--color--medium-gray: #666;--wp--preset--color--light-gray: #e2e2e2;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-blue-color{color: var(--wp--preset--color--blue) !important;}.has-dark-gray-color{color: var(--wp--preset--color--dark-gray) !important;}.has-medium-gray-color{color: var(--wp--preset--color--medium-gray) !important;}.has-light-gray-color{color: var(--wp--preset--color--light-gray) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-blue-background-color{background-color: var(--wp--preset--color--blue) !important;}.has-dark-gray-background-color{background-color: var(--wp--preset--color--dark-gray) !important;}.has-medium-gray-background-color{background-color: var(--wp--preset--color--medium-gray) !important;}.has-light-gray-background-color{background-color: var(--wp--preset--color--light-gray) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-blue-border-color{border-color: var(--wp--preset--color--blue) !important;}.has-dark-gray-border-color{border-color: var(--wp--preset--color--dark-gray) !important;}.has-medium-gray-border-color{border-color: var(--wp--preset--color--medium-gray) !important;}.has-light-gray-border-color{border-color: var(--wp--preset--color--light-gray) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<style id="woocommerce-inline-inline-css">
+.woocommerce form .form-row .required { visibility: visible; }
+/*# sourceURL=woocommerce-inline-inline-css */
+</style>
+<style id="jetpack-stats-inline-css">
+img#wpstats{display:none}
+/*# sourceURL=jetpack-stats-inline-css */
+</style>
+
+<!-- No Concat JS jquery-core => Excluded option -->
+
+
+<!-- No Concat JS woocommerce-analytics => External URL: https://stats.wp.com/s-202651.js -->
+
+<!-- No Concat JS __ytprefs__ => Has Inline Content -->
+
+
+
+
+
+
+
+
+
+<link rel="https://api.w.org/" href="https://www.talesfromtheperiphery.org.uk/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.talesfromtheperiphery.org.uk/wp-json/wp/v2/pages/87" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.talesfromtheperiphery.org.uk/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.1.5" />
+<meta name="generator" content="Seriously Simple Podcasting 3.18.0" />
+<meta name="generator" content="WooCommerce 11.4.1" />
+<link rel='shortlink' href='https://www.talesfromtheperiphery.org.uk/?p=87' />
+<style type="text/css" id="simple-css-output">#site-description { display: none; }#site-title { display: none; }body { line-height: 1 }h3.vsel-meta-title { line-height: 1; hyphens: none; }.tsl_store_title { font-size: 18pt; }</style>
+<link rel="alternate" type="application/rss+xml" title="Podcast RSS feed" href="https://www.talesfromtheperiphery.org.uk/feed/podcast" />
+
+	<style>
+		/* Link color */
+		a,
+		#site-title a:focus,
+		#site-title a:hover,
+		#site-title a:active,
+		.entry-title a:hover,
+		.entry-title a:focus,
+		.entry-title a:active,
+		.widget_twentyeleven_ephemera .comments-link a:hover,
+		section.recent-posts .other-recent-posts a[rel="bookmark"]:hover,
+		section.recent-posts .other-recent-posts .comments-link a:hover,
+		.format-image footer.entry-meta a:hover,
+		#site-generator a:hover {
+			color: #18f2f9;
+		}
+		section.recent-posts .other-recent-posts .comments-link a:hover {
+			border-color: #18f2f9;
+		}
+		article.feature-image.small .entry-summary p a:hover,
+		.entry-header .comments-link a:hover,
+		.entry-header .comments-link a:focus,
+		.entry-header .comments-link a:active,
+		.feature-slider a.active {
+			background-color: #18f2f9;
+		}
+	</style>
+		<noscript><style>.woocommerce-product-gallery{ opacity: 1 !important; }</style></noscript>
+	<style id="custom-background-css">
+body.custom-background { background-image: url("https://www.talesfromtheperiphery.org.uk/files/2024/02/SkyboxS1_top.png"); background-position: left top; background-size: auto; background-repeat: repeat; background-attachment: scroll; }
+</style>
+<link rel="icon" href="https://i0.wp.com/www.talesfromtheperiphery.org.uk/files/2024/02/cropped-square-logo.png?fit=32%2C32&#038;ssl=1" sizes="32x32" />
+<link rel="icon" href="https://i0.wp.com/www.talesfromtheperiphery.org.uk/files/2024/02/cropped-square-logo.png?fit=192%2C192&#038;ssl=1" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://i0.wp.com/www.talesfromtheperiphery.org.uk/files/2024/02/cropped-square-logo.png?fit=180%2C180&#038;ssl=1" />
+<meta name="msapplication-TileImage" content="https://i0.wp.com/www.talesfromtheperiphery.org.uk/files/2024/02/cropped-square-logo.png?fit=270%2C270&#038;ssl=1" />
+<style id="wp-custom-css">
+.tsl_loop_wrapper.grid3 .tsl_store_title {
+	font-size: 1.2em;
+}
+
+.tsl_loop_wrapper.grid3 .tsl_store {
+	margin-bottom: .5em;
+	padding-top: .5em;
+	border-width: 1px, 1px, 1px, 1px;
+	border-color: #fff;
+}
+
+.singular .entry-content {
+	width: 840px;
+}
+
+.singular .entry-header {
+	width: 840px;
+}
+
+.tsl_loop_wrapper.grid3 .tsl_store_content_wrap {
+	padding: 5px;
+	border-width: 2px;
+	border-style: outset;
+}
+
+h3.vsel-meta-title {
+	text-transform: none;
+	letter-spacing: 0;
+	font-weight: bold;
+}
+</style>
+
+<!-- Styles cached and displayed inline for speed. Generated by http://stylesplugin.com -->
+<style type="text/css" id="styles-plugin-css">
+
+</style>
+
+<!-- No Concat CSS core-block-supports-duotone => Maybe Not Static File  -->
+
+</head>
+
+<body class="wp-singular page-template-default page page-id-87 custom-background wp-embed-responsive wp-theme-twentyeleven theme-twentyeleven woocommerce-no-js styles singular two-column right-sidebar">
+<div class="skip-link"><a class="assistive-text" href="#content">Skip to primary content</a></div><div id="page" class="hfeed">
+	<header id="branding">
+			<hgroup>
+							<h1 id="site-title"><span><a href="https://www.talesfromtheperiphery.org.uk/" rel="home" >Tales From The Periphery</a></span></h1>
+				<h2 id="site-description">A UK BattleTech Podcast</h2>
+			</hgroup>
+
+						<a href="https://www.talesfromtheperiphery.org.uk/" rel="home" >
+				<img src="https://www.talesfromtheperiphery.org.uk/files/2024/02/cropped-banner-1000x288-2.png" width="1000" height="288" alt="Tales From The Periphery" srcset="https://i0.wp.com/www.talesfromtheperiphery.org.uk/files/2024/02/cropped-banner-1000x288-2.png?w=1000&amp;ssl=1 1000w, https://i0.wp.com/www.talesfromtheperiphery.org.uk/files/2024/02/cropped-banner-1000x288-2.png?resize=300%2C86&amp;ssl=1 300w, https://i0.wp.com/www.talesfromtheperiphery.org.uk/files/2024/02/cropped-banner-1000x288-2.png?resize=768%2C221&amp;ssl=1 768w, https://i0.wp.com/www.talesfromtheperiphery.org.uk/files/2024/02/cropped-banner-1000x288-2.png?resize=500%2C144&amp;ssl=1 500w" sizes="(max-width: 1000px) 100vw, 1000px" decoding="async" fetchpriority="high" />			</a>
+			
+									<form method="get" id="searchform" action="https://www.talesfromtheperiphery.org.uk/">
+		<label for="s" class="assistive-text">Search</label>
+		<input type="text" class="field" name="s" id="s" placeholder="Search" />
+		<input type="submit" class="submit" name="submit" id="searchsubmit" value="Search" />
+	</form>
+			
+			<nav id="access">
+				<h3 class="assistive-text">Main menu</h3>
+				<div class="menu-menu-1-container"><ul id="menu-menu-1" class="menu"><li id="menu-item-405" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-405"><a href="https://www.talesfromtheperiphery.org.uk/">Home</a></li>
+<li id="menu-item-411" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-411"><a href="https://www.talesfromtheperiphery.org.uk/episodes/">Episodes</a></li>
+<li id="menu-item-410" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-410"><a href="https://www.talesfromtheperiphery.org.uk/directory/">Directory</a></li>
+<li id="menu-item-412" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-87 current_page_item menu-item-412"><a href="https://www.talesfromtheperiphery.org.uk/events/" aria-current="page">Events</a></li>
+<li id="menu-item-428" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-428"><a href="https://www.talesfromtheperiphery.org.uk/getting-started/">Getting Started</a></li>
+<li id="menu-item-450" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-450"><a href="https://www.talesfromtheperiphery.org.uk/discord/">Discord</a></li>
+<li id="menu-item-406" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-406"><a href="https://www.talesfromtheperiphery.org.uk/about/">About</a></li>
+<li id="menu-item-416" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-416"><a href="#">Store &gt;</a>
+<ul class="sub-menu">
+	<li id="menu-item-414" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-414"><a href="https://www.talesfromtheperiphery.org.uk/shop/">Shop</a></li>
+	<li id="menu-item-407" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-407"><a href="https://www.talesfromtheperiphery.org.uk/cart/">Cart</a></li>
+	<li id="menu-item-408" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-408"><a href="https://www.talesfromtheperiphery.org.uk/checkout/">Checkout</a></li>
+	<li id="menu-item-413" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-413"><a href="https://www.talesfromtheperiphery.org.uk/my-account/">My account</a></li>
+</ul>
+</li>
+<li id="menu-item-1014" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1014"><a href="https://www.talesfromtheperiphery.org.uk/crown-tourney/">Crown Tourney</a>
+<ul class="sub-menu">
+	<li id="menu-item-1015" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1015"><a href="https://www.talesfromtheperiphery.org.uk/crown-tourney-tournament-organiser-info/">TO Guide</a></li>
+</ul>
+</li>
+</ul></div>			</nav><!-- #access -->
+	</header><!-- #branding -->
+
+
+	<div id="main">
+
+		<div id="primary">
+			<div id="content" role="main">
+
+				
+					
+<article id="post-87" class="post-87 page type-page status-publish hentry">
+	<header class="entry-header">
+		<h1 class="entry-title">Events</h1>
+	</header><!-- .entry-header -->
+
+	<div class="entry-content">
+		<div id="vsel" class="vsel-shortcode vsel-shortcode-upcoming-events"><div id="event-1025" class="vsel-content vsel-upcoming vsel-current"><div class="vsel-meta vsel-alignleft" style="width:36%;"><h3 class="vsel-meta-title">The Great Xmas Escape!</h3><div class="vsel-meta-date vsel-meta-single-date">Date: <span>December 19, 2026</span></div><div class="vsel-meta-time">Time: <span>11:00 am &#8211; 4:00 pm</span></div><div class="vsel-meta-location">Location: <span>Players Paradise, 19 St John St, Newport Pagnell MK16 8HE</span></div></div><div class="vsel-info vsel-alignright" style="width:60%;"><div class="vsel-text">
+<p class="wp-block-paragraph">Core Rules &#8211; Bring your 8k or 6k Jihad Era teams and an Urban Mech UM-R80 (not included in your force)<br>Room: (S)<br>Cost: £5 to store</p>
+</div></div></div><div id="event-1027" class="vsel-content vsel-upcoming vsel-future"><div class="vsel-meta vsel-alignleft" style="width:36%;"><h3 class="vsel-meta-title">The Great Festive Big Bash</h3><div class="vsel-meta-date vsel-meta-single-date">Date: <span>December 30, 2026</span></div><div class="vsel-meta-time">Time: <span>12:00 pm &#8211; 8:00 pm</span></div><div class="vsel-meta-location">Location: <span>Players Paradise, 19 St John St, Newport Pagnell MK16 8HE</span></div></div><div class="vsel-info vsel-alignright" style="width:60%;"><div class="vsel-text">
+<p class="wp-block-paragraph">Core Rules &#8211; Bring your 8k or 6k Jihad Era teams!<br>Room: (S)<br>Cost: £5 to store &#8211; £5 to club</p>
+</div></div></div><div id="event-966" class="vsel-content vsel-upcoming vsel-future"><div class="vsel-meta vsel-alignleft" style="width:36%;"><h3 class="vsel-meta-title">MK MechCon</h3><div class="vsel-meta-date vsel-meta-start-date">Start date: <span>February 6, 2027</span></div><div class="vsel-meta-date vsel-meta-end-date">End date: <span>February 7, 2027</span></div><div class="vsel-meta-time">Time: <span>9:00 am &#8211; 6:00 pm</span></div><div class="vsel-meta-location">Location: <span>Player&#8217;s Paradice, Newport Pagnell</span></div><div class="vsel-meta-link"><a href="https://forms.gle/RirAdHJaMgg1L4Tq6" rel="noopener noreferrer" rel="noreferrer" target="_self" title="https://forms.gle/RirAdHJaMgg1L4Tq6">Signup</a></div></div><div class="vsel-info vsel-alignright" style="width:60%;"><div class="vsel-text">
+<p class="wp-block-paragraph">Region: South East<br>Day 1 — Sat 6 Feb 2027, 09:00–17:30<br>Type: Other<br>Format: Classic, Alpha Strike, Demo Games<br>Cost: £17.50<br>Max capacity: 40 for Classic, 12 for AS<br>Day 2 — Sun 7 Feb 2027, 09:00–18:00<br>Type: Tournament<br>Format: Core Rules and Alpha Strike<br>Cost: £15<br>Max capacity: 52<br>Organiser: Sam &#8216;Huntsig&#8217; Qaisar (UK Discord), Silver (UK Discord)<br>Organiser contact: Contact Huntsig on the BattleTech UK discord, or Whatsapp him on 07827 498 071; Discord &#8211; Huntsig, Email &#8211; mkmechkon@gmail.com<br>Notes: There&#8217;s a beginner&#8217;s tournament for people who want to try competitive BattleTech in a less pressured environment. This is running alongside a Crown format classic event. The AS event is using the Wolfnet 350 format.</p>
+</div></div></div><div id="event-1041" class="vsel-content vsel-upcoming vsel-future"><div class="vsel-meta vsel-alignleft" style="width:36%;"><h3 class="vsel-meta-title">Periphery Assault: London</h3><div class="vsel-meta-date vsel-meta-single-date">Date: <span>March 6, 2027</span></div><div class="vsel-meta-time">Time: <span>9:30 am &#8211; 6:00 pm</span></div><div class="vsel-meta-location">Location: <span>Enfield Gamers EN3 5EY</span></div></div><div class="vsel-info vsel-alignright" style="width:60%;"><div class="vsel-text">
+<p class="wp-block-paragraph">Region: South East<br>Type: Tournament<br>Format: Alpha Strike<br>Cost: £15<br>Max capacity: 24<br>Paypal: Londoniumarmouredcavalry@hotmail.com<br>Organiser: Sam Hall<br>Organiser contact: SamH6287<br>Notes: Periphery Assault Tournament using the player packs from Periphery Assault(with thanks to Fleetfoot Mike /TFTP podcast)</p>
+</div></div></div><div id="event-1003" class="vsel-content vsel-upcoming vsel-future"><div class="vsel-meta vsel-alignleft" style="width:36%;"><h3 class="vsel-meta-title">Wolverhampton Crown Tourney</h3><div class="vsel-meta-date vsel-meta-single-date">Date: <span>July 3, 2027</span></div><div class="vsel-meta-time">Time: <span>12:00 pm &#8211; 9:00 pm</span></div><div class="vsel-meta-location">Location: <span>Parish church of St Mathews</span></div><div class="vsel-meta-link"><a href="mailto:joshuagrantking24@gmail.com" rel="noopener noreferrer" rel="noreferrer" target="_self" title="mailto:joshuagrantking24@gmail.com">joshuagrantking24@gmail.com</a></div></div><div class="vsel-info vsel-alignright" style="width:60%;"><div class="vsel-text">
+<p class="wp-block-paragraph">Region: Midlands<br>Type: Tournament<br>Format: Classic<br>Cost: £15<br>Max capacity: 24<br>Signup link: Josh (ELECTROHALO8) &#8211; please mesage on discord or email<br>Organiser: Joshua<br>Organiser contact: josh (ELECTROHALO8)</p>
+</div></div></div><div id="event-1002" class="vsel-content vsel-upcoming vsel-future"><div class="vsel-meta vsel-alignleft" style="width:36%;"><h3 class="vsel-meta-title">Capital Crown Tourney 2027</h3><div class="vsel-meta-date vsel-meta-single-date">Date: <span>September 11, 2027</span></div><div class="vsel-meta-time">Time: <span>9:00 am &#8211; 7:00 pm</span></div><div class="vsel-meta-location">Location: <span>Enfield Gamers Ponders End URC EN3 4EY</span></div><div class="vsel-meta-link"><a href="mailto:Londoniumarmouredcavalry@hotmail.com" rel="noopener noreferrer" rel="noreferrer" target="_self" title="mailto:Londoniumarmouredcavalry@hotmail.com">Londoniumarmouredcavalry@hotmail.com</a></div></div><div class="vsel-info vsel-alignright" style="width:60%;"><div class="vsel-text">
+<p class="wp-block-paragraph">Region: South East<br>Type: Tournament<br>Format: Classic<br>Cost: 15<br>Max capacity: 24<br>Organiser: SamH6287</p>
+</div></div></div><div class="vsel-nav"></div></div>			</div><!-- .entry-content -->
+	<footer class="entry-meta">
+			</footer><!-- .entry-meta -->
+</article><!-- #post-87 -->
+
+						<div id="comments">
+	
+	
+	
+	
+</div><!-- #comments -->
+
+				
+			</div><!-- #content -->
+		</div><!-- #primary -->
+
+
+	</div><!-- #main -->
+
+	<footer id="colophon">
+
+			
+<div id="supplementary" class="one">
+		<div id="first" class="widget-area" role="complementary">
+		<aside id="block-17" class="widget widget_block widget_text">
+<p class="wp-block-paragraph">Tales From The Periphery is © Mike Whitaker 2024-5, and is released under a <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license.</a></p>
+</aside>	</div><!-- #first .widget-area -->
+	
+	
+	</div><!-- #supplementary -->
+
+			<div id="site-generator">
+												<a href="https://wordpress.org/" class="imprint" title="Semantic Personal Publishing Platform">
+					Proudly powered by WordPress				</a>
+			</div>
+	</footer><!-- #colophon -->
+</div><!-- #page -->
+
+
+		
+		
+
+<!-- No Concat JS woocommerce-analytics-client => Filtered `false` -->
+
+<!-- No Concat JS __ytprefsfitvids__ => Has Strict Mode (Third-Party) -->
+
+<!-- No Concat JS jetpack-stats => External URL: https://stats.wp.com/e-202651.js -->
+
+
+
+
+
+
+
+
+<script data-jetpack-boost="ignore" id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://www.talesfromtheperiphery.org.uk/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5"}}
+</script>
+
+		
+		
+<script>window._wca = window._wca || [];</script><script id="WCPAY_ASSETS-js-extra">
+var wcpayAssets = {"url":"https://www.talesfromtheperiphery.org.uk/wp-content/plugins/woocommerce-payments/dist/"};
+//# sourceURL=WCPAY_ASSETS-js-extra
+</script><script id="jquery-core-js" src="https://www.talesfromtheperiphery.org.uk/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script><script id="tc-cart-js-extra">
+var tc_ajax = {"ajaxUrl":"https://www.talesfromtheperiphery.org.uk/wp-admin/admin-ajax.php","ajaxNonce":"2e7e9672de","empty_cart_message":"Are you sure you want to remove all tickets from your cart?","success_message":"Ticket Added!","imgUrl":"https://www.talesfromtheperiphery.org.uk/wp-content/plugins/tickera/images/ajax-loader.gif","addingMsg":"Adding ticket to cart...","outMsg":"In Your Cart","cart_url":"https://www.talesfromtheperiphery.org.uk/cart","update_cart_message":"Please update your cart before to proceed.","empty_cart_confirmation":"Please confirm to remove all of the items from your cart.","tc_provide_your_details":"In order to continue you need to agree to provide your details.","tc_gateway_collection_data":"","tc_error_message":"Only customers aged 16 or older are permitted for purchase on this website","tc_show_age_check":"no","tc_field_error":"This field is required *","alphanumeric_characters_only":"Please use alphanumeric characters only."};
+//# sourceURL=tc-cart-js-extra
+</script><script id="tc-jquery-validate-js-extra">
+var tc_jquery_validate_library_translation = {"required":"This field is required.","remote":"Please fix this field.","email":"Please enter a valid email address.","url":"Please enter a valid URL.","date":"Please enter a valid date.","dateISO":"Please enter a valid date (ISO).","number":"Please enter a valid number.","digits":"Please enter only digits.","equalTo":"Please enter the same value again.","maxlength":"Please enter no more than {0} characters.","minlength":"Please enter at least {0} characters.","rangelength":"Please enter a value between {0} and {1} characters long.","range":"Please enter a value between {0} and {1}.","max":"Please enter a value less than or equal to {0}.","min":"Please enter a value greater than or equal to {0}.","step":"Please enter a multiple of {0}."};
+//# sourceURL=tc-jquery-validate-js-extra
+</script><script id="wc-add-to-cart-js-extra">
+var wc_add_to_cart_params = {"ajax_url":"https://www.talesfromtheperiphery.org.uk/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","i18n_view_cart":"View cart","cart_url":"https://www.talesfromtheperiphery.org.uk/cart/","is_cart":"","cart_redirect_after_add":"no"};
+//# sourceURL=wc-add-to-cart-js-extra
+</script><script id="woocommerce-js-extra">
+var woocommerce_params = {"ajax_url":"https://www.talesfromtheperiphery.org.uk/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","i18n_password_show":"Show password","i18n_password_hide":"Hide password"};
+//# sourceURL=woocommerce-js-extra
+</script><script data-handles='jquery-migrate,tc-cart,tc-jquery-validate,wc-jquery-blockui,wc-add-to-cart,wc-js-cookie,woocommerce,tc_woobridge-front' type='text/javascript' src='https://www.talesfromtheperiphery.org.uk/wp-content/boost-cache/static/c475a7794e.min.js'></script><script data-wp-strategy="defer" defer id="woocommerce-analytics-js" src="https://stats.wp.com/s-202651.js"></script><script id="__ytprefs__-js-before">
+var _EPYT_ = {"ajaxurl":"https:\/\/www.talesfromtheperiphery.org.uk\/wp-admin\/admin-ajax.php","security":"273f818305","gallery_scrolloffset":20,"eppathtoscripts":"https:\/\/www.talesfromtheperiphery.org.uk\/wp-content\/plugins\/youtube-embed-plus\/scripts\/","eppath":"https:\/\/www.talesfromtheperiphery.org.uk\/wp-content\/plugins\/youtube-embed-plus\/","epresponsiveselector":["iframe.__youtube_prefs_widget__"],"epdovol":true,"version":"14.2.7","evselector":"iframe.__youtube_prefs__[src], iframe[src*=\"youtube.com\/embed\/\"], iframe[src*=\"youtube-nocookie.com\/embed\/\"]","ajax_compat":false,"maxres_facade":"eager","ytapi_load":"light","pause_others":false,"stopMobileBuffer":true,"facade_mode":false,"not_live_on_channel":false};
+//# sourceURL=__ytprefs__-js-before
+</script><script id="__ytprefs__-js" src="https://www.talesfromtheperiphery.org.uk/wp-content/plugins/youtube-embed-plus/scripts/ytprefs.min.js?ver=14.2.7"></script><script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/files/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/twentyeleven/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script><script>window.addEventListener( 'load', function() {
+				document.querySelectorAll( 'link' ).forEach( function( e ) {'not all' === e.media && e.dataset.media && ( e.media = e.dataset.media, delete e.dataset.media );} );
+				var e = document.getElementById( 'jetpack-boost-critical-css' );
+				e && ( e.media = 'not all' );
+			} );</script><script id="wc-no-js">
+		(function () {
+			var c = document.body.className;
+			c = c.replace(/woocommerce-no-js/, 'woocommerce-js');
+			document.body.className = c;
+		})();
+		
+</script><script data-handles='comment-reply' type='text/javascript' src='https://www.talesfromtheperiphery.org.uk/wp-includes/js/comment-reply.min.js?m=1796661462'></script><script data-wp-strategy="defer" defer id="woocommerce-analytics-client-js" src="https://www.talesfromtheperiphery.org.uk/wp-content/plugins/jetpack/jetpack_vendor/automattic/woocommerce-analytics/build/woocommerce-analytics-client.js?minify=false&#038;ver=894f296bd6f6d9410418"></script><script id="themify-store-locator-js-extra">
+var themifyStoreLocator = {"ajaxurl":"https://www.talesfromtheperiphery.org.uk/wp-admin/admin-ajax.php","marker_js":"https://www.talesfromtheperiphery.org.uk/wp-content/plugins/themify-store-locator/assets/js/marker.js","map_js":"//maps.googleapis.com/maps/api/js?key=AIzaSyCVnnc5MYdOnIpyADlTEXvx7VrDzUj6cU0"};
+//# sourceURL=themify-store-locator-js-extra
+</script><script id="wc-order-attribution-js-extra">
+var wc_order_attribution = {"params":{"lifetime":1.0e-5,"session":30,"base64":false,"ajaxurl":"https://www.talesfromtheperiphery.org.uk/wp-admin/admin-ajax.php","prefix":"wc_order_attribution_","allowTracking":true,"cookieFields":["current.typ","current_add.rf","current.cmp","current.src","current.mdm","current.cnt","current.id","current.trm","current.plt","current.fmt","current.tct","current_add.ep","current_add.fd","session.pgs","udata.vst","udata.uag"]},"fields":{"source_type":"current.typ","referrer":"current_add.rf","utm_campaign":"current.cmp","utm_source":"current.src","utm_medium":"current.mdm","utm_content":"current.cnt","utm_id":"current.id","utm_term":"current.trm","utm_source_platform":"current.plt","utm_creative_format":"current.fmt","utm_marketing_tactic":"current.tct","session_entry":"current_add.ep","session_start_time":"current_add.fd","session_pages":"session.pgs","session_count":"udata.vst","user_agent":"udata.uag"}};
+//# sourceURL=wc-order-attribution-js-extra
+</script><script data-handles='themify-store-locator,sourcebuster-js,wc-order-attribution' type='text/javascript' src='https://www.talesfromtheperiphery.org.uk/wp-content/boost-cache/static/46f9fd6ee3.min.js'></script><script id="__ytprefsfitvids__-js" src="https://www.talesfromtheperiphery.org.uk/wp-content/plugins/youtube-embed-plus/scripts/fitvids.min.js?ver=14.2.7"></script><script id="jetpack-stats-js-before">
+_stq = window._stq || [];
+_stq.push([ "view", {"v":"ext","blog":"229499465","post":"87","tz":"0","srv":"www.talesfromtheperiphery.org.uk","j":"1:16.4"} ]);
+_stq.push([ "clickTrackerInit", "229499465", "87" ]);
+//# sourceURL=jetpack-stats-js-before
+</script><script data-wp-strategy="defer" defer fetchpriority="low" id="jetpack-stats-js" src="https://stats.wp.com/e-202651.js"></script><script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=https://www.talesfromtheperiphery.org.uk/wp-includes/js/wp-emoji-loader.min.js
+</script><script type="text/javascript">
+			(function() {
+				// Always start from a fresh object: a `||` fallback would keep a same-named DOM element alive.
+				window.wcAnalytics = {};
+				const wcAnalytics = window.wcAnalytics;
+
+				// Set the assets URL for webpack to find the split assets.
+				wcAnalytics.assets_url = 'https://www.talesfromtheperiphery.org.uk/wp-content/plugins/jetpack/jetpack_vendor/automattic/woocommerce-analytics/src/../build/';
+
+				// Set the REST API tracking endpoint URL.
+								wcAnalytics.trackEndpoint = "https://www.talesfromtheperiphery.org.uk/wp-json/woocommerce-analytics/v1/track";
+
+				// Set common properties for all events.
+				wcAnalytics.commonProps = {"ui":0,"blog_id":229499465,"store_id":"50922b7c-ec23-43fb-94bb-08b35927bace","url":"https://www.talesfromtheperiphery.org.uk","woo_version":"11.4.1","wp_version":"7.1.5","store_admin":0,"device":"desktop","store_currency":"GBP","timezone":"+00:00","is_guest":1,"package_version":"0.18.1"};
+
+				// Set the event queue.
+				wcAnalytics.eventQueue = [];
+
+				// Features.
+				wcAnalytics.features = {
+					ch: false,
+					sessionTracking: false,
+					proxy: false,
+				};
+
+				// A delay-JS plugin can hold back the consent API script, so the client cannot rely on its functions to know it has to wait.
+				wcAnalytics.consentManaged = false;
+
+				wcAnalytics.breadcrumbs = ["Events"];
+
+				// Page context flags.
+				wcAnalytics.pages = {
+					isAccountPage: false,
+					isCart: false,
+				};
+			})();
+		</script></body>
+</html>

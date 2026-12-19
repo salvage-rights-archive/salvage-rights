@@ -1,0 +1,23 @@
+SOURCE: https://www.dropbox.com/scl/fi/7bgev7ildyooppt500bmj/PA-Results.xlsx?rlkey=6wdwxij2ftugp5bd7c9k6r0sr&dl=1
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/talesperiphery/talesperiphery_periphery_assault_results_20261219.xlsx
+TITLE: Periphery Assault Results spreadsheet
+
+[Workbook sheets: Sheet 1]
+
+[Sheet: Sheet 1]
+Table 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Name | Force | Round 1 |  |  |  | Round 2 |  |  |  | Total so far | Round 3 |  |  |  | Total so far | Round 4 |  | Final Total |  | 
+ |  | Board | KIlls | Obj | Total | Board | KIlls | Obj | Total |  | Board | KIlls | Obj | Total |  | Board | Kills | Kills | Obj | Total
+Richard Cook | Snord’s Irregulars | City | 280 | 240 | 520 | Moon | 281 | 75 | 356 | 876 | Ice | 222 | 59 | 281 | 1157 | Palms | 596 | 1379 | 374 | 1753
+Rob Sawyers | Wolf Dragoons | Ice | 257 | 195 | 452 | Moon | 199 | 150 | 349 | 801 | City | 217 | 300 | 517 | 1318 | Red Desert | 355 | 1028 | 645 | 1673
+Colin Golder | Free Raselhague Republic | Red Desert | 163 | 210 | 373 | Red Desert | 277 | 300 | 577 | 950 | Desert Hills | 22 | 50 | 72 | 1022 | Moon | 600 | 1062 | 560 | 1622
+Daniel Phillips | Mercenary | Desert Hills | 176.5 | 210 | 386.5 | Palms | 192 | 300 | 492 | 878.5 | Ice | 195 | 50 | 245 | 1123.5 | Red Desert | 377 | 940.5 | 560 | 1500.5
+Joshua Phillips | Kell Hounds | Palms | 265 | 150 | 415 | Palms | 189 | 300 | 489 | 904 | Desert Hills | 42 | 50 | 92 | 996 | Desert Hills | 396 | 892 | 500 | 1392
+Bartosz Debski | Clan Jade Falcon | Palms | 110 | 60 | 170 | Desert Hills | 300 | 150 | 450 | 620 | Moon | 162 | 0 | 162 | 782 | City | 600 | 1172 | 210 | 1382
+Jordan Richards | Federated Commonwealth | Moon | 175 | 20 | 195 | Ice | 156 | 225 | 381 | 576 | Red Desert | 199 | 250 | 449 | 1025 | Palms | 258 | 788 | 495 | 1283
+Sam Qaisar | Clan Ghost Bear | Red Desert | 91 | 30 | 121 | City | 186 | 300 | 486 | 607 | Moon | 162 | 150 | 312 | 919 | Desert Hills | 324 | 763 | 480 | 1243
+Mike Mennell | Draconis Combine | City | 119 | 60 | 179 | Ice | 113 | 225 | 338 | 517 | Red Desert | 209.5 | 250 | 459.5 | 976.5 | Moon | 141 | 582.5 | 535 | 1117.5
+Gavin Campbell | Mercenary | Ice | 91 | 75 | 166 | DesertHills | 180.5 | 0 | 180.5 | 346.5 | Palms | 133 | 150 | 283 | 629.5 | City | 396 | 800.5 | 225 | 1025.5
+Alex Jones | Draconis Combine | Moon | 162.5 | 150 | 312.5 | Red Desert | 125.5 | 225 | 350.5 | 663 | City | 45 | 0 | 45 | 708 | Ice | 129 | 462 | 375 | 837
+Gary Condra | Mercenary | Desert Hills | 108 | 0 | 108 | City | 31.5 |  | 31.5 | 139.5 | Palms | 72.5 | 150 | 222.5 | 362 | Ice | 358 | 570 | 150 | 720

@@ -1,0 +1,341 @@
+SOURCE: https://comstar.home.blog/2021/01/02/a-chaos-campaign-guide-to-the-arano-restoration/
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_post_a_chaos_campaign_guide_to_the_arano_restoration_20261219.html
+TITLE: A Chaos Campaign Guide to the Arano Restoration – ComStar
+
+Skip to content
+ComStar
+BattleTech A Game of Armoured Combat
+Menu
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+A Chaos Campaign Guide to the Arano Restoration
+Posted on January 2, 2021 by Stuart Marsh
+BattleTech: Restoration is a campaign which takes place in 3025-3027 through the events of the Restoration Wars between High Lady Kamea Arano , High Lady of the Aurigan Coalition , against her traitorous uncle, Director Santiago Espinosa and his vision for a Aurigan Directorate .  Either play this as a stand alone scenarios or use the WarChest TouchPoints Chaos Campaign or in your own Campaign Operations campaign.
+When Kamea Arano survived a coup to seize power from her, after the death of her father Tamati Arano II in 3022, she would go into hiding for three years to avoid detection.  On Lady Arano’s returned she would work together with supporters, both House Lords and citizens to fight for them. During this time, she would form the Coalition and go to various planets to assist them break their hold on the Directorate . The Coalition , with the assistance of the mercenary forces, would help Lady Kamea with liberating various planets one by one until the battle would reach Coromodir , ending in the defeat of the Directorate .
+Each Mercenary commander will pledge his support for the Coalition or Directorate and take part in TouchPoint missions each using their choice of BattleMechs from their Company.
+“I am Kamea of House Arano, High Lady of the Aurigan Reach.  Protector of Coromodir and the Sword of Restoration.  But I am not a hero… no matter what the stories say.
+A hero would have sacrificed more, compromised less.  A hero would have done better…
+You know this of course.  You were there.  My father used to tell me stories about the ancient times.  About the Star League.  A golden age of prosperity upheld by the great MechWarrior’s of old.  Guardians of the innocent, protectors of the peace.  I always dreamed of following in their footsteps.
+I was too young to see the truth of things.  Afterall, it wasn’t heroism, or a noble cause that won me the throne.  It was hiring a mercenary.  Skilled enough, perhaps ruthless enough, to carry the day.  Hiring you.
+I still don’t know if you fought for honor, or the thrill of it, for belief in my cause or just in my money.  But whether it was your noble heart, or mercenary mind, your actions gave us hope.  That makes you a hero in the eyes of history.
+Whether you believe it, that’s up to you…”
+Designing Your Mercenary Company
+Each players Mercenary Company consists of 12 BattleMechs, split into three Lances. The total BV of the company should be 15,000 BV. The lances should be designed as follows:
+Light (Recon) Lance 20% of Campaign Force (3000 BV). This Lance may include Light or Medium BattleMechs.
+Medium (Cavalry) Lance 35% of Campaign Force (5000 BV). This Lance may include Light, Medium or heavy BattleMechs.
+Heavy (Command) Lance 45% of Campaign Force (6750 BV). This Lance may include, Medium, Heavy of Assault Mechs.
+Each Lance may include one Lance Captain who has up to an Elite level of training (Gunner 2, Piloting 3), and one Lance Lieutenant who has up to a Veteran level of training (Gunner 3, Piloting 4). The other two mechWarriors should be Regular (Gunnery 4. Piloting 5) or Green (Gunnery 5, Piloting 6).
+Your BattleMech Company has an Equipment Rating of F which means that only a maximum 15% of the Campaign Force (2250 BV) can be Standard Technology units (e.g. pre 3025 Star League vintage units). The rest of the force should contain Introductory Technology only.
+Introductory Technology includes:
+Standard Armor (Not Ferro Fibrous)
+Standard Internal Structure (Not Endo-steel)
+Standard Engines (Not XL)
+AC 2/5/10/20
+Machine Guns
+Small/Medium/Large Lasers
+PPC’s
+SRM 2/4/6
+LRM 5/10/15/20
+While not all BattleMech’s listed in TRO: Succession Wars are Introductory Technology, most are.
+No more than four BattleMechs may be deployed to a track. The company size can’t exceed 12 BattleMechs e.g. if new Mechs are purchased or salvaged.
+Players may choose to select or roll randomly for BattleMechs using the Random Assignment Tables in the House Arano source book.
+BV can be found using the Master Unit List
+For full details on running a Chaos Campaign go to A Chaos Campaign Guide to…
+Rampart Company
+Rampart Company is a pregenerated Mercenary Company which you can use in this narative event and into BattleTech: Mercenary Company (see more in the House Arano sourcebook).
+Command Lance (285 Tons 6624 BV)
+BLG-1G BattleMaster [85] Farida “Apex” Lamb (Veteran 3/4)
+AWS-8Q Awesome [80] Octavio “Sumo” Zhuo (Veteran 3/4)
+CPTL-1C Catapult [65] Oscar “Turnstone” Bianchi (Regular 4/5)
+WVN-6R Wolverine [55] Shane “One Shot” Govender (Regular 4/5)
+Fire Lance (195 Tons 5174 BV)
+TDR-5S Thunderbolt [65] Karen “Sunbird” Andris (Elite 2/3)
+SHD-2H Shadow Hawk [55] Aadya “Mockingbird” Mehra (Veteran 3/5)
+WVN-6R Wolverine [55] Solomon “Wingback” Rossi (Regular 4/5)
+LCT-1E Locust [20] Nicolette “Arclight” McKinney (Regular 4/5)
+Recon Lance (130 Tons 3584 BV)
+SHD-2H Shadow Hawk Agostina “Dropline” Vassos (Veteran 4/4)
+Valkyrie VLK-QA Genevieve “Jammer” Nassar (Veteran 4/4)
+CMD-2D Commando Chris “Dekker” Eck (Regular 4/5)
+LCT-1M Locust [20] Patrick “Recurve” MacDonnell (Regular 4/5)
+Total BV: 14,728 BV
+Find out more about Rampart Company and its MechWarriors in the House Arano Source book (PDF or Print on Demand)
+The Arano Restoration
+You can play the Arano Restoration in three ways.
+Short Play : Pick one of the TouchPoint missions and play it with the suggested force size. For this game play you do not need to keep track of the entire company or use WarChest points
+Regular Play : Play through the five TouchPoint missions. Each force starts with 1000 WarChest Points. The winning player is the one who has won most TouchPoint scenarios.
+Extended Play : Play at the 5 Planetary Locations. On each planet, the players choose/randomly select two tracks to play and then play the TouchPoint Mission. The winning player is the one who had won most Planetary Locations by winning at least 2 out of 3 Tracks/TouchPoint scenarios. Tracks can be found at https://comstar.home.blog/2020/12/08/a-chaos-campaign-guide-to-tracks/
+TouchPoint: The Liberation of Weldry
+Location: Weldry
+Situation
+“ This is it – our first strike against my uncle’s Directorate. Our first step toward justice. While I lead the Restoration Army against Weldry’s primary spaceport, you will launch a sneak attack against the Icebox and liberate it. I know that you can do this, Commander. We can do this. Together.
+Liberating Weldry changes the political landscape of the Reach in one fell stroke, breaking Espinosa’s hold over the Founding Council by securing the hostages he transferred to the planet with the Concordat’s help.
+I want your mercenary company to send your fastest BattleMech’s to a small prison compound where several nobles families are being held hostage.  Bring them back to their families before the Directorate can evacuate them off the planet.”
+-Lady Kamae Arano
+Game Setup
+Place two mapsheets together (long-sides touching).
+On each map sheet place a Prison Building  (Level 2 Medium 2 Hex Building 40 CF per hex) counter on hex 0806/0906 and 0811/0911 (4 in total).
+Attacker (Restoration)
+The Attackers force should consist of no more than 20% of the Campaign Force and should include Light or Medium BattleMechs only (or be your light Lance)
+Attacker enters and exits from the north side.
+In addition to this you will have 2 Sleipnir APC Tank’s.
+Defender (Directorate)
+The Defenders force should consist of no more than 20% of the Campaign Force and should include Light or Medium BattleMechs only (or be your light Lance)
+Attacker enters and exits from the south side.
+In addition to this you will have 2 Sleipnir APC Tank’s.
+Warchest
+Track Cost: 400 WP
+Options
++100 “Winter Winds” – There is a Moderate Gale. Apply a +1 TN Modifier to all Missile attacks.
++100 “Blizzard” – There is a Moderate Snowfall. Apply a +1 TN modifier to all weapon attacks.
++100 “You’ll freeze before your get past the 1 st  marker” – Weldry is an Ice Planet.  The thick ice makes all footing uncertain.  Whenever a BattleMech or Tracked/Wheeled vehicle moves at a run/flank speed it may skid as if on concrete (see Total War).  Any time a unit changes direction when at a Run/Flank speed and then moves into a next hex they must make a Piloting Skill roll or skid a number of hexes equal to the margin of failure.
+Special Rules
+“Damn that’s cold” – All mechs dissipate 1 extra heat per turn.
+“Ready to evacuate” – At the start of a turn, a player may declare they are deploying an APC.  This can be done twice. The APC may drive on from the players deployment edge.
+“Live to fighter another day” – Forced Withdrawal is in effect.
+Objectives (Max 400):
+“You’re only supposed to blow the doors off”  [ 50 points per building ] – If your BattleMech is adjacent to a prison building you may fire on the building to remove the doors.  The doors require 20 points of damage to destroy.  [Note – You may not intentionally target the buildings unless adjacent to them. If a building is destroyed unintentionally – all prisoners are killed]. It is too cold for the prisoners to survive outside the buildings unless they are inside a vehicle.  You may now Evacuate the Prisoners .
+“Evacuate the prisoners” [50 Points per Prisoner] – When an APC starts the turn adjacent to a building which has had its doors removed, the prisoners may board the vehicle using 1MP of the vehicle’s movement.  Once the APC has exited the map you may score points. Each APC may carry up to 4 Prisoners.
+Sleipnir APC Tank’s. 50 Tons. Cruise 5/Flank 8.  I.C.E.  Front 24.  Sides 22/22. Rear 22.  2 Machine Gun (Turret).  Ammo (MG) 200. 2 Medium Lasers (Turret). Infantry Compartment (4 Tons) [ BattleTech Restoration Record Sheets ]
+“Don’t let them escape” [-50 Points per Prisoner killer] – If a building is unintentionally destroyed or an APC is destroyed while carrying a prisoner, the side that destroyed it gets -50 points.  If an APC is destroyed roll 1D6.  On a 1-4 the prisoners survive and may be picked up by another APC.
+Mission Ends
+When all prisoners are evacuated or killed.
+When over 50% of a forces BV of BattleMech’s (not including APCs) are in Forced Withdrawal.  Opposing player scores points for all remaining objectives.
+TouchPoint: Served Cold
+Location: Anvelt
+Situation
+“Your goal is the destruction of an enemy DropShip, the Newgrange. Officially, the ship is certified for commercial flights in the Directorate, the Capellan Confederation, and the Taurian Concordat. Unofficially, it’s a gunrunning ship delivering weapons and ‘Mechs to the Directorate. Since ‘Mechs can’t attack Newgrange directly due to its armor, your goal is to attack the refueling depot used by the DropShip. The resulting blast should destroy it.
+In return, Lord Karosas has promised to set his hostility to Lady Arano aside, stemming from the suffering brought upon his family by the Directorate and the loss of his children, and decipher the hidden drive found onboard the Argo.
+There is a refuelling station next to the Newgrange. If you destroy this the Newgrange will be severely damaged. Once you have destroyed the Newgrange, retreat before you lose any of your forces.”
+Lard Alexander Madeira
+Game Setup
+Place two map sheets together (short-sides touching).
+The Defender a DropShip token anywhere on the Southern Map sheet. The DropShip is considered to be an unarmed immobile structure, 10 levels high with 180 CF.
+Attacker (Restoration)
+The Attackers forces can be up to 35% of the Campaign Force (or the Medium Lance) and enters and exits from the north side.
+Defender (Directorate)
+The Defenders forces can be up to 35% of the Campaign Force (or the Medium Lance) and enters and exits from the South side.
+Warchest
+Track Cost: 400 WP
+Options:
++200 “It went boom!” (Defender Only) – Place a level 1 Medium CF40 building on a hex adjacent to the drop ship. If this building is destroyed it explodes causing 100 damage in (5 hex groups) to all units in the same hex, and then 10 damage less per hex away.
++200 “Where’d those turrets come from?” (Attacker Only) – The defender places 4 turrets anywhere on the southern map sheet. Each turret has a Gunnery of 4, 2 Medium Lasers, 30 Armour Points and 10 Construction points. Not the turrets do not have an initiative slot and declare fire last in the round.
+[ SLDF Light Laser Turrets  Record Sheets]
++100 Dusk/Dawn – All ranged attacks are at +1 Target Number.
+Special Rules
+“Live to fighter another day” – Forced Withdrawal is in effect.  If over 50% of a Lance’s tonnage is in Forced Withdrawal, the force must retreat.
+Objectives (Max 400):
+“Destroy the Newgrange” [200 points] (Attacker Only)
+“The Newgrange Survives” [200 points] (Defender Only)
+“Hammer them”  [100 Points per Battle Mech] (Attacker Only)– For each of the opponents BattleMech’s placed in Forced Withdrawal.
+“Make a break for it”  [100 Points per Battle Mech] (Defender Only)– For each of your BattleMech’s which retreats from the northern map edge after the Newgrange is destroyed.
+Mission Ends
+When over 50% of a forces BV of BattleMech’s are in Forced Withdrawal.  Opposing player scores points for all remaining objectives
+TouchPoint: Raising the Dead
+Location: Artru
+Situation
+“We have discovered a detailed map of the Periphery from the SLDF days, detailing military installations, fortifications, no-fly zones, the whole nine yards. Of greatest interest is the presence of a hitherto unknown Outpost Castle constructed in the Reach by the Star League: Castle Nautilus, on Artru. Hidden for centuries from prying eyes, the find is something which can help balance out the disparity in firepower between the Restoration and the Directorate.
+We have detected a Directorate DropShip on course to the same location – we must get there first!”
+-Lady Kamae Arano
+Game Setup
+Place two map sheets together (long-sides touching).
+Place a turret token on hexes 0706 and 0712 on the right map sheet.
+Place an antenna token on hexes 0709 on the right map sheet.
+Place a turret token on hexes 0906 and 0912 on the left map sheet.
+Place an antenna token on hexes 0909 on the left map sheet.
+Attacker (Restoration)
+The Attackers forces can be up to 35% of the Campaign Force (or the Medium Lance) and enters and exits from the north side.
+Defender (Directorate)
+The Defenders forces can be up to 35% of the Campaign Force (or the Medium Lance) and enters and exits from the South side.
+Warchest
+Track Cost: 400 WP
+Options
++100 “Where’d those turrets come from?” – The turrets start in a hidden state. They may not be targeted.  They will activate once any unit comes within 3 hexes of the antenna they are closest to. Each turret has a Gunnery of 4, 2 Medium Lasers, 30 Armour Points and 10 Construction points.  They will attack the closest target in range (roll to decide in a tie). [Turrets do no take criticals or roll locations in this scenario].
+[ SLDF Light Laser Turrets  Record Sheets]
++200 “Brian Cache” – The winner of this scenario can replace any one BattleMech in his Company TO&E with an SLDF Standard Technology Mech.
+Special Rules
+“Live to fighter another day” – Forced Withdrawal is in effect.
+Objectives (Max 400):
+“Hack the antenna” – Place 3 counters in a stack to one side.  If you have a mech within 3 hexes of an antenna at the end of a turn you may hack the SLDF computer systems.  Take 1 counter.  You may not hack the antenna if an opposing unit is within 3 hexes of that antenna. If your opponent then Hacks the Antenna they first take counters from the opponents stack – before then taking them from the counter stack.
+1 Counter – “Fire Wall disabled” – no further effect. [50 Points]
+2 Counters – “We have the turrets!” . All turrets will now only fire on the opposing units. [50 Points]
+3 Counters – “ The doors! They’re opening” – Scenario Complete. [100 Points]
+“Hold this area!”  [50 Points per Battle Mech] – For each of the opponents BattleMech’s placed in Forced Withdrawal
+Mission Ends
+When one player obtains 3 counters from “Hack the Antenna”. At this point all remaining opposing Mechs Withdraw and the scenario ends. If over 50% of a Lance’s tonnage is in Forced Withdrawal, the force must retreat and the scenario ends.
+Note – If a player’s entire force withdraws, the opponent scores points for each Mech that withdraws (Hold this area).
+TouchPoint: Hold the Line
+Location: Panzyr
+Situation
+“ Under Ostergaards orders, the Taurians are attacking Restoration famine relief efforts on Panzyr, targeting the spaceport used to deliver emergency supplies. If they succeed, a mass starvation will follow. They’re trying to bait Lady Arano into redirecting the main army and taking the field herself… but she can’t let them do that. If the people are to survive, you will have to save them.
+You will be aiding House Decimis alongside remnants of the 2nd Decimis Fusiliers under Lieutenant Karen Andris. Although nearly wiped out, they are still capable of restoring turrets to full operation. “
+-Lady Kamae Arano
+Game Setup
+Place two map sheets together (long-sides touching).
+Place a Turret Control Building (Hardened Level 1 1 Hex 120CF) at the centre of the map. Place 8 Turrets around the turret control building each at a distance of 6 hexes away from the control building.
+Attacker (Directorate)
+The Attackers forces can be up to 45% of the Campaign Force (or the Heavy Lance) and enters and exits from the north side.
+Defender (Restoration)
+The Defenders forces can be up to 45% of the Campaign Force (or the Heavy Lance) and enters and exits from the South side.
+Warchest
+Track Cost: 400 WP
+Options
++200 “Defence Ring” – The turrets start in a deactivated state.  Each turret has a Gunnery of 4, 2 Medium Lasers, 30 Armour Points and 10 Construction points. [Turrets do no take criticals or roll locations in this scenario].
+[ SLDF Light Laser Turrets  Record Sheets]
++100 “Salvage” – If a player is holding the field at the end of the track they may claim any BattleMechs with crippling damage as Salvage.
+Special Rules
+“Live to fighter another day” – Forced Withdrawal is in effect.  If over 50% of a Lance’s tonnage is in Forced Withdrawal, the force must retreat.
+“Controlling the Complex ” Place 3 counters next to the central building. At the end of each round count the number of units within 6 hexes of the central building. If a player has more units that their opponent they gain a counter, either from next to the building or from the opponent. While a player they controls 3 counters they gain control all the turrets, from the start of the next round
+“I’m in command here!” – Designate one of your BattleMechs as your commander.
+Objectives (Max 400):
+. “Hold this area!”  [100 Points per Battle Mech] – For each of the opponents BattleMech’s placed in Forced Withdrawal
+“Take out the lead ‘Mech!” [100 Points] – Destroy or place the enemies commander into Forced Withdrawal.
+Mission Ends
+If 75% of a players forces are in Force Withdrawal, their entire remaining force withdraw, the scenario ends and the opponent holds the field.
+TouchPoint: Show Down
+Location: Coromodir
+Situation
+“Victoria will never stand down. The war has broken her. And now you’re going to end this, in the way that it so nearly began: a duel. I will face off against my cousin in the Arano tourney grounds, and both lances will fight until one of us is dead. Victoria refuses to obey her father’s order to lay down arms – and so, the only option is confrontation.”
+-Lady Kamae Arano
+Game Setup
+Place two map sheets together (long-sides touching).
+Attacker
+The Attacker fields 45% of their Campaign Force. In addition you have an Atlas II AS7-D-HT (House Arano Source Book) Piloted by Lady Kamae Arano (Heroic Pilot 2, Gunnery 1). The Attacker enters and exits from the north side. [ BattleTech Restoration Record Sheets ]
+Defender (Directorate)
+The Defender fields 45% of their Campaign Force. In addition you have an King Crab KGC-000 Piloted by Lady Victoria Espinosa (Heroic Pilot 2, Gunnery 1). The Defender enters and exits from the south side. [ BattleTech Restoration Record Sheets ]
+Warchest
+Track Cost: 400 WP
+Options
++200 “An honorable battle” – Lady Arano or Lady Espinosa may only target each other.  This lasts until either one of their Mechs is targeted in the Weapons Phase by another opponent, of hit by accidental fire.
++100 “Accidental fire” – Each time a weapon attack misses, if there is another unit in a direct line behind the intended target roll a attack roll against the accidental target using a base TN of 4 (in place of the units gunnery skill) +1 for each level of gunnery skill below 4 (e.g. A Gunnery skill of 2 would make the base TN 6). If any attacks in a cluster miss their target, the number of clustered munitions that missed may carry on and attack the next unit.
+Special Rules
+“I’m no use to you any more”  – Each of the players BattleMechs (not including Lady Arano’s or Lady Espinosa’s) must follow Forced Withdrawal.
+Objectives (Max 400):
+“Only a flesh wound” [50] –  Scored when either Lady Arano’s or Lady Espinosa’s Mech when one location takes internal damage.
+“You have not bested me!” [50] –  Scored when either Lady Arano’s or Lady Espinosa’s Mech when one location takes internal damage in two or more limbs, or one torso location.
+“I will fight to the end!” [50] –  Scored when either Lady Arano’s or Lady Espinosa’s Mech when one location takes internal damage in three or more limbs, or two torso locations, or one gyro and one engine critical, or two engine critical.
+“There can be only one!” [50] – Scored when either Lady Arano’s or Lady Espinosa’s Mech is destroyed.
+“…and your faith in your friends is yours!” [50 Points per mech] – Score for each of the opponents Mech’s who are placed in Forced Withdrawal (Not including Lady Arano of Lady Espinosa)..
+Mission Ends
+Lady Arano’s or Lady Espinosa’s BattleMechs are destroyed (No Central Torso, No Head, Pilot Killed, 3 Engine hits, 2 Gyro hits, both legs destroyed, All armament destroyed]).
+Find out more of what happened to the Aurigan Reach in Era Report 3052 The Aurigan Reach
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like Loading...
+Related
+Tags: Arano Restoration Categories: Chaos Campaign , Scenarios
+Leave a Reply Cancel reply
+Name
+Email
+Website
+Δ
+Published by Stuart Marsh
+View all posts by Stuart Marsh
+Post navigation
+Previous Era Report 3052 The Aurigan Reach
+Next Battle of Tukayyid Online
+Follow ComStar on WordPress.com
+Follow Us
+Facebook
+Categories
+Categories
+Select Category
+AlphaStrike
+Battle Report
+BattleReview
+BattleTech: Mercenary Company
+Campaign Operations
+Chaos Campaign
+Era Report
+Faction guide
+Fiction
+Force Building
+Gallery
+House Rules
+How to…
+Ilclan
+MegaMek
+Mercenaries
+Narrative Event
+Online
+Operation
+Rules
+Scenarios
+Tactics
+The Battle of Tukayyid
+Timelines
+Tools
+Touring the Stars
+Tournament
+TRO
+Turning Point
+Uncategorized
+Category Cloud
+AlphaStrike Battle Report BattleReview BattleTech: Mercenary Company Campaign Operations Chaos Campaign Era Report Faction guide Fiction Force Building Gallery House Rules How to... Ilclan MegaMek Mercenaries Narrative Event Online Operation Rules Scenarios Tactics The Battle of Tukayyid Timelines Tools Touring the Stars Tournament TRO Turning Point Uncategorized
+Strategos Level 3
+Strategos Level 3
+Create a free website or blog at WordPress.com.
+Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here:
+Cookie Policy
+Comment
+Reblog
+Subscribe
+Subscribed
+ComStar
+Sign me up
+Have a WordPress.com account? Log in now.
+ComStar
+Copy shortlink
+View post in Reader
+Manage subscriptions Sign up Log in
+Report this content
+Collapse this bar
+Loading Comments...
+Write a Comment...
+Email (Required)
+Name (Required)
+Website
+%d
+Create your own website, free on WordPress.com. Create your own website.
+Start free

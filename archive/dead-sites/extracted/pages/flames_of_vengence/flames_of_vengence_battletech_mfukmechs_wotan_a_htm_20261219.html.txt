@@ -1,0 +1,217 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/MFUKMechs/WOTAN%20A.htm
+WAYBACK CAPTURE: 20030504112326
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_wotan_a_htm_20261219.html
+TITLE: WOTAN A
+
+BattleMech Technical Readout
+Type/Model: |
+WOTAN A |
+Tech: |
+Clan / 3055 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+60 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+300 XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 [108.0] km/h |
+Jump Jets: |
+5 Standard Jump Jets |
+Jump Capacity: |
+150 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 ER Medium Lasers
+4 LRM 15s w/ Artemis IV
+1 ER Small Laser
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+WOTAN A |
+Mass: |
+60 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+99 pts Endo Steel |
+7 |
+3.00 |
+(Endo Steel Loc: 3 LT, 3 RT, 1 CT)
+Engine: |
+300 XL |
+10 |
+9.50 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 [10] |
+|
+|
+Jumping MP: |
+5 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+4 |
+2.00 |
+(Heat Sink Loc: 1 LA, 1 RA)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+MASC: |
+|
+2 |
+2.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+192 pts Ferro-Fibrous |
+7 |
+10.00 |
+(Armor Crit Loc: 3 LA, 4 RA)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+20 |
+30 |
+|
+Center Torso (Rear): |
+|
+9 |
+|
+L/R Side Torso: |
+14 |
+21/21 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+10 |
+19/19 |
+|
+L/R Leg: |
+14 |
+26/26 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 LRM 15 w/ Artemis IV |
+RA |
+5 |
+16 |
+5 |
+6.50 |
+(Ammo Loc: 2 RT)
+1 ER Medium Laser |
+LA |
+5 |
+|
+1 |
+1.00 |
+1 LRM 15 w/ Artemis IV |
+LA |
+5 |
+|
+3 |
+4.50 |
+1 LRM 15 w/ Artemis IV |
+RT |
+5 |
+|
+3 |
+4.50 |
+1 LRM 15 w/ Artemis IV |
+LT |
+5 |
+|
+3 |
+4.50 |
+1 ER Small Laser |
+HD |
+2 |
+|
+1 |
+.50 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+5.00 |
+(Jump Jet Loc: 1 CT, 2 LL, 2 RL)
+TOTALS: |
+|
+32 |
+|
+73 |
+60.00 |
+Crits & Tons Left: |
+|
+|
+|
+5 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+17,906,499 C-Bills |
+Battle Value: |
+2,603 |
+Cost per BV: |
+6,879.18 |
+Weapon Value: |
+3,197 / 2,802 (Ratio = 1.23 / 1.08) |
+Damage Factors:     |
+SRDmg = 45; MRDmg = 32; LRDmg = 19 |
+BattleForce2: |
+MP: 5J,    Armor/Structure: 5/4 |
+|
+Damage PB/M/L: 5/4/3,    Overheat: 2 |
+|
+Class: MH,    Point Value: 26 |
+|
+Specials: omni, if |

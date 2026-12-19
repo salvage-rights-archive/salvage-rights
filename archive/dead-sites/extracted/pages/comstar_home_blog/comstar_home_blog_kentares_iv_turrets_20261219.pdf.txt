@@ -1,0 +1,71 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2019/04/kentares-iv-turrets.pdf
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_kentares_iv_turrets_20261219.pdf
+TITLE: kentares-iv-turrets.pdf
+
+Weapons               Turret     Building (CF)             Description
+
+LRM 20 (10)                     OOOOO OOOOO    OOOOO OOOOO       Level 1 Medium (50) Internal
+Ammo (4 x 6)                    OOOOO OOOOO    OOOOO OOOOO       Framework - 0.5
+OOOOOO OOOOOO                   OOOOO OOOOO    OOOOO OOOOO       Weight of Walls - 17
+OOOOOO OOOOOO                   OO             OOOOO OOOOO       Power Plant - ICE 10 - 1
+                                               OOOOO OOOOO       Power Amp - 1
+LRM 20 (10)                     OOOOO OOOOO                      Armour - 2 (32)
+Ammo (4 x 6)                    OOOOO OOOOO    OOOOO OOOOO       Turret 2
+OOOOOO OOOOOO                   OOOOO OOOOO    OOOOO OOOOO       Total (23.5)
+OOOOOO OOOOOO                   OO             OOOOO OOOOO       Level 1 Medium (50) Internal
+                                               OOOOO OOOOO       Framework - 0.5
+PPC (3)                         OOOOO OOOOO    OOOOO OOOOO       Weight of Walls - 17
+AC5 (8)                         OOOOO OOOOO                      Power Plant - ICE 10 - 1
+Ammo (4 x 20)                   OOOOO OOOOO    OOOOO OOOOO       Power Amp - 1
+OOOOO OOOOO OOOOO OOOOO         OO             OOOOO OOOOO       Armour - 2 (32)
+OOOOO OOOOO OOOOO OOOOO                        OOOOO OOOOO       Turret 2
+OOOOO OOOOO OOOOO OOOOO         OOOOO OOOOO    OOOOO OOOOO       Total (23.5)
+OOOOO OOOOO OOOOO OOOOO         OOOOO OOOOO    OOOOO OOOOO       Level 1 Medium (50) Internal
+Heatsinks 15                    OOOOO OOOOO                      Framework - 0.5
+PPC (3)                         OO             OOOOO OOOOO       Weight of Walls - 17
+AC5 (8) Ammo (4 x 20)                          OOOOO OOOOO       Power Plant - ICE 10 - 1
+OOOOO OOOOO OOOOO OOOOO         OOOOO OOOOO    OOOOO OOOOO       Power Amp - 1
+OOOOO OOOOO OOOOO OOOOO         OOOOO OOOOO    OOOOO OOOOO       Armour - 2 (32)
+OOOOO OOOOO OOOOO OOOOO         OOOOO OOOOO    OOOOO OOOOO       Turret 2
+OOOOO OOOOO OOOOO OOOOO         OO                               Total (23.5)
+Heatsinks 15                                   OOOOO OOOOO       Level 1 Medium (50) Internal
+                                OOOOO OOOOO    OOOOO OOOOO       Framework - 0.5
+1 Large Laser (5)               OOOOO OOOOO    OOOOO OOOOO       Weight of Walls - 17
+2 Medium Lasers (2)             OOOOO OOOOO    OOOOO OOOOO       Power Plant - ICE 10 - 1
+Heatsinks 18 (18)               OO             OOOOO OOOOO       Power Amp - 1
+                                                                 Armour - 2 (32)
+1 Large Laser (5)                              OOOOO OOOOO       Turret 2
+2 Medium Lasers (2)                            OOOOO OOOOO       Total (23.5)
+Heatsinks 18 (18)                              OOOOO OOOOO       Level 1 Medium (50) Internal
+                                               OOOOO OOOOO       Framework - 0.5
+                                               OOOOO OOOOO       Weight of Walls - 17
+                                                                 Power Plant - ICE 10 - 1
+                                                                 Power Amp - 1
+                                                                 Armour - 2 (32)
+                                                                 Turret 2
+                                                                 Total (23.5))
+                                                                 Level 1 Medium (50) Internal
+                                                                 Framework - 0.5
+                                                                 Weight of Walls - 17
+                                                                 Power Plant - ICE 10 - 1
+                                                                 Power Amp - 1
+                                                                 Armour - 2 (32)
+                                                                 Turret 2
+                                                                 Total (23.5)
+
+                          Roll  Effect
+
+                          2     WEAPONS: Weapons Destroyer
+
+                          3     TURRET: Locked
+
+                          4-5   TURRET
+
+                          6-8   BUILDING
+
+                          9-10  TURRET
+
+                          11    TURRET: Locker
+
+                          12    POWERPLANT: Crew Killed

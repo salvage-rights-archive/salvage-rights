@@ -1,0 +1,31 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2020/02/flashpoint-force-building-sheet.xlsx
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_flashpoint_force_building_sheet_20261219.xlsx
+TITLE: flashpoint-force-building-sheet.xlsx
+
+[Workbook sheets: Sheet1]
+
+[Sheet: Sheet1]
+FlashPoint Sarna |  |  |  |  | 
+Team Members |  |  |  |  | 
+Faction |  |  |  |  | 
+BV |  |  |  | 0 | 
+BV Remaining |  |  |  | 18000 | 
+Lance 1 |  |  |  |  | 
+Unit Name | Tonnage | P | G | Notes (e.g. Focre Commander/name) | BV
+ |  |  |  |  | 0
+Lance 2 |  |  |  |  | 
+Unit Name | Tonnage | P | G | Notes (e.g. Focre Commander/name) | BV
+ |  |  |  |  | 0
+Lance 3 |  |  |  |  | 
+Unit Name | Tonnage | P | G | Notes (e.g. Focre Commander/name) | BV
+ |  |  |  |  | 0
+Lance 4 |  |  |  |  | 
+Unit Name | Tonnage | P | G | Notes (e.g. Focre Commander/name) | BV
+ |  |  |  |  | 0
+Infantry Company |  |  |  |  | 
+Unit Name | Type/Cargo | G | AM | Notes (e.g. Focre Commander/name) | BV
+ |  |  |  |  | 0
+Artillery (LongTom 6, Sniper 4, Thumper 3) |  |  |  |  | 
+Unit Name |  |  | G | Notes (e.g. Focre Commander/name) | BSP
+ |  |  |  |  | 0

@@ -1,0 +1,319 @@
+SOURCE: https://comstar.home.blog/2023/12/16/bad-moon-mercenaries-it-all-costs-c-bills/
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_post_bad_moon_mercenaries_it_all_costs_c_bills_20261219.html
+TITLE: Bad Moon Mercenaries – It all Costs C-Bills – ComStar
+
+Skip to content
+ComStar
+BattleTech A Game of Armoured Combat
+Menu
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Bad Moon Mercenaries – It all Costs C-Bills
+Posted on December 16, 2023 June 6, 2024 by Stuart Marsh
+January 3152 – The Hinterlands
+Chaos, strife, war, all of theses words mean one thing to a mercenary! Paycheck!
+A number of small AgroMech production companies are looking to militarise their production lines. They have hired a small (cheap) mercenary company to salvage the parts they need for their very first BattleMech design. Can you help them?
+This is a one day BattleTech event set in 3152 in the IlClan era. Players will build a lance of 4 BattleMechs and play through three scenarios. After each scenario players will use the very quick Chaos Campaign system to repair and re-arm their BattleMechs, train-up their MechWarriors and even replace them.
+For the last scenario you will be able to field your own 50 ton BattleMech design, upgraded with Clan weapons, armour and equipment!
+Force Building
+Forces should be constructed using the following rules. You can build forces using the online Master Unit List Total Warfare Builder , MegaMek, MekFactory etc.
+Forces must consist of exactly 4 BattleMechs (No Superheavy ‘Mechs, ProtoMechs, IndustrialMechs, Vehicles, AeroSpace or Infantry units) with a total BattleValue of up to 8,000 BV .
+Players lance must contain 0-1 Assault, 0-2 Heavy, 0-4 Medium and 0-2 Light BattleMechs.
+BattleMechs with Introductory, Standard or Advanced Rules levels may be selected from the Mercenary Faction Master Unit List , linked in the above table PLUS any unit found in the following documents
+BattleTech Force Packs   Record Sheets – Wave One
+BattleTech Force Packs   Record Sheets – Wave Two
+BattleTech Force Pack   Record Sheets – Wolf’s Dragoons
+BattleTech A Game of Armored Combat
+BattleTech Beginners Box (either version)
+BattleTech Clan Invasion
+Any of the Recognition Guide supplements.
+Each Force may include 1 Force Commander . They may be purchased with a skill of between Gunnery 3/Piloting 4 (Veteran) and Gunnery 2/Piloting 3 (Elite).
+All other MechWarriors must have a skill of no less than Gunnery 4/Piloting 5 (Regular) and no greater than Gunnery 3/Piloting 4 (Veteran).
+There should be no more than a difference of 2 between Piloting and Gunnery Skill.
+The Master Unit List is always the final authority on BV costs overriding any other source
+All Ammo types found in the BattleMech Manual or Total Warfare books may be selected, including BattleMechs with Arrow IV (using the Arrow IV Homing Missiles (Simplified) rules [BMM pg 97].
+C3 systems/TAG and Semiguided missiles may be selected by players must pay the additional costs as detailed in the Tech Manual.
+GAME RULES
+At the start of each game players should share their force list, BV calculations and Record Sheets with opponents.
+Games end at the end of turn 8 OR when time is called (after 1 hour 45 minutes). If one force is eliminated before turn 8, gameplay continues until the end of turn 8 if necessary to allow the opponent to complete objectives.
+Record sheets may be either paper or may be in e-format (e.g. mark up PDF’s on a tablet [Phones are realistically too small], or applications such as the official Tactical Ap or Flechs.). Players must show their record sheets to opponents on request.
+All dice should always be rolled in matched pairs, multiple dice test can be rolled for but it must be clearly indicated before the roll what each set of dice are for.
+All games take place on either two 16×17 hex map sheets or one 32×17 Battle Mat. Additional terrain will be added to the seem between maps.
+At the start of the game players either choose or are assigned (by the event organiser) a scenario. Deployment edges are alway the long (32 hex) map sheet edge. Player roll their first initiative roll. The player who wins initiative chooses the map edge they enter on. Units enter the map sheet using movement points as per normal game play and can enter using any valid movement mode. Only numbered hexes are in use.
+If a players initiatives actions which result their own unit leaving the play area (e.g. skid, sideslip) then that unit is destroyed.
+If a player initiates an action which results in the opponents unit being displaced (e.g. Push, Charge, Death from Above) they opponents unit may only be displaced into a valid, numbered hex, and may not be displaced out of game play. (This includes forced displacement due to domino effect/breaking stacking limits)
+Pre-Game Ammo Dumping:  players may start the game with less ammo than is listed on their sheet. They must remove all ammo in a bin, or crit slot, if they wish to use this option
+There is no painting requirement. Units may be proxied as long as the opponent is aware of this. Cardboard stand ins from sets are allowed in place of miniatures.
+UrbanMech plushies are optional – but may not load Davey Crocket Arrow IV munitions.
+Alternate Forced Withdrawal
+Any unit that has suffered crippling damage (pg. 258, TW) must withdraw from the battlefield and attempt to exit the map via its deployment edge.
+A unit must always move towards its deployment edge and always use the maximum MP possible that is allotted for the chosen movement selection, walking/running/jumping.
+Units in Forced Withdrawal may not contest objectives and are effected by the Broken Moral Optional rule.
+Eject!
+BattleMechs may choose during their Movement Phase to eject. When a MechWarrior ejects they must make a test as per the BattleMech Manual pg. 81 and their BattleMech may no longer be targeted (as per the Mercenary Code of Conduct) and the BattleMech is removed from the table. Ejected MechWarriors are not in play and can’t be targeted. In many cases when playing in a campaign it is preferable to eject rather than continue to be a target!
+Edge
+Each Force Commander has one point of edge they can spend. Players may declare to spend 1 point of edge immediately after any dice roll is made that directly effects their own unit e.g. opponents hit location roll to the head, your ‘Mechs Shut Down Roll, any Piloting or Gunnery Test. The Point of edge refreshes after each scenario.
+Fire For Effect
+Declaration of weapons fire is not separate from firing a unit’s weapons. Using initiative and the unequal number of units rules, as usual, each player chooses a unit or units and then declares and fires all of those unit’s weapons. The next player in initiative order then does the same for one or more of their units. Weapons fire is still considered simultaneous. A unit destroyed during a phase will still be able to declare and use its attacks in that phase before being removed at the end of the phase.
+BattleMech Manual Optional Rules
+Use some or all of the optional rules in the BattleMech Manual.
+Sprinting  (Optional) [BMM pg 14]
+Backwards Level Changes  (Optional) [BMM pg 15]
+Partially Occupied Hexes  (Optional) [BMM Pg 16]
+Careful Stand  (Optional) [BMM pg 19]
+Expanded Arm Flipping  (Optional) [BMM pg 25]
+One-Armed Prone Fire  (Optional) [BMM pg 30]
+Floating Criticals  (Optional) [BMM pg 45]
+Engine Explosions  (Optional) [BMM pg 47]
+Expanded Damage Modifiers  (Optional) [BMM pg 53]
+Forced Withdrawal and Broken Morale  (Simplified Optional) [BMM pg 81]
+Rapid fire Machine Guns (Optional) [BMM pg 101] – remember to declare you are setting Machine Guns to rapid fire at the start of the game.
+Enhanced Missile Defence (Optional) [BMM pg 118]
+Quirks
+Quirks are per the BattleMech Manual are in use for this event. Note that some quicks have additional effects in the Chaos Campaign system.
+Chaos Campaign
+After each you must repair and rearm your BattleMechs back to full working condition, before the next scenario (unless the player runs out of War Chest Points)
+Each force starts with 1000 WarChest Points to spend.
+At the start of each scenario you must pay the WarChest Cost of 100 WP to enter the scenario (to cover the DropShip/JumpShip and other costs), even if this takes you into negative points (see WarChest Debt )
+After each scenario costs for repairs are shown below.
+Activity | WarChest Point Costs |
+Repair ‘Mechs Entire Armor# | Tonnage |
+Repair ‘Mechs Entire Internal Structure# | Tonnage x 2 |
+Replace a BattleMech that has been truly destroyed with a new BattleMech of the same type# | Tonnage x 10 |
+Heal MechWarrior by 1 Hit (Once per Scenario) | 100 |
+Re-arm Unit (Introductory, per ton
+of ammunition [AC, LRM, SRM, MG]) | 5 |
+Re-arm Unit (Standard, per ton
+of ammunition [Streak, Narc, Artemis, Inferno, Smoke, Flak, LBX, Gauss, UAC, AMS, A-POD, B-POD, Flechette, Fragmentation, Precision, Armour Piercing, Semi-Guided, Arrow IV, ATM, MML, HAG]) | 10 |
+Hire new MechWarrior (Gunnery 4 Pilot Skill 5) | 100 |
+#Unit has Clan Technology Base or Clan Mixed Base | Cost x 2 |
+#Unit has Inner Sphere Mixed or Advanced Technology Base | Cost x 1.25 |
+#Unit has Inner Sphere Standard Technology Base | Cost x 1 |
+#Unit has Inner Sphere Introductory Technology Base | Cost x 0.5 |
+Unit has Easy to Maintain, or Rugged Quirk | -10% (per level) |
+Unit has Difficult to Maintain Quirk | +10% |
+Unit has the Obsolete Quirk | +10% per 10 years |
+Heal MechWarrior
+After each scenario any injured pilots may be healed by 1 hit by paying the cost in Support Points shown on the table below. Only 1 hit can be healed per Track. The cost for each 1 hit healed must be paid separately.
+While a MechWarrior/Crew is seriously injured (4+ hits) they are temporarily placed on Medical Leave and must be replaced by another MechWarrior hired to take their place.
+MechWarriors assigned to BattleMechs may not be moved from one unit to another.
+Training
+Any MechWarriors who took part in a scenario may attempt to train to improve their skills. Each skill must be increased separately.  Only one skill may be improved after each scenario.  The difference between Pilot/Drive and Gunnery may be no more than 2.  The cost then to improve the skill is as follows. (Training does not change the units BV cost for the event).
+Skill | Cost |
+5->4 | 150 |
+4->3 | 200 |
+3->2 | 300 |
+2->1 | 500 |
+1->0 | 750 |
+WarChest Debt
+Players may find they run out of WarChest points in the event. If they do, they may not spend any WarChest Points on repair, rearm, healing or training, but may pay the WarChest Point cost of a scenario and go into negative points (WarChest Debt).
+Training
+Any MechWarriors who took part in a scenario may attempt to train to improve their skills. Each skill must be increased separately.  Only one skill may be improved after each scenario.  The difference between Pilot/Drive and Gunnery may be no more than 2.  The cost then to improve the skill is as follows. (Training does not change the units BV cost for the event).
+Skill | Cost |
+5->4 | 150 |
+4->3 | 200 |
+3->2 | 300 |
+2->1 | 500 |
+1->0 | 750 |
+WarChest Debt
+Players may find they run out of WarChest points in the event. If they do, they may not spend any WarChest Points on repair, rearm, healing or training, but may pay the WarChest Point cost of a scenario and go into negative points (WarChest Debt).
+Scenarios
+Scenario 1 – A Call to Arms
+Situation
+The many battles between Clan Jade Falcon and the Republic of the Sphere have left graveyards full of legitimate ClanTech salvage which we can use to build our new BattleMech! The most prized items are OmniMech arms, as they are covered in weapons, and easy to pick up and recover if your BattleMechs has hands.
+Setup
+Place one salvage token at the centre of the map. Place a supply dump token 8 hexes north and south of this, one for each player.
+Roll 1d3+3 and place a salvage token in each hex, that many hexes away from the centre of the map in the direction of Hex sides 3 and 6. Repeat for 2 and 5, and 1 and 4 (for a total of 7 salvage tokens). Re-roll any rolls that go off the table (salvage tokens can be placed under water).
+WarChest Cost: 100
+Objectives (Max 800)
+Eliminate the competition – Each enemy BattleMech that has any internal structure damage/Crits (+50 WP) OR is in Forced Withdrawal, ejected, unconscious or shutdown at the end of turn 8 (+100 WP]
+Armed and dangerous – Each salvage token collected and held by a BattleMech at the end of turn 8, or placed on your supply dump (+100 WP).
+Armed to the teeth – Your force has more salvage tokens in your supply dump than the opponent at the end of turn 8 (or in the last turn of the game) (+100 WP)
+Special Rules
+Any BattleMech that is in a hex with a savage token (including the enemy supply dump) and has a working Hand Actuator (or fine manipulators quirk) may pick up a salvage token by making a Piloting Skill Roll at the end of the Physical Phase. BattleMechs may drop the salvage token at the end of any phase (arm is dropped in the hex they are standing in).
+Medium, Heavy and Assault BattleMechs may carry one arm per hand. Light BattleMechs require both hands to carry one arm.
+BattleMechs may use the arms as clubs (as per the club rules).
+While carrying an arm the BattleMech may not use weapons in that arm, are at -1 MP and may not jump.
+BattleMechs that fall over instantly drop their salvage token 1 hex away in the direction they fall using the random facing table. BattleMechs that choose to go prone drop their salvage token in the hex they are in.
+BattleMechs may, if they have hand actuators, make a special grapple physical attack in the Physical Attack Phase if they have not used any arm weapons. Both players roll Piloting skill rolls, the player who has the highest margin of success grabs the salvage token from the opponent.
+Field Upgrade
+Players that have at least one salvage token, may spend 100 WP to upgrade one weapon system on one of their BattleMechs to its Clan Tech equivalent (Laser or ER Lasers upgrade to Clan ER Lasers, IS Pulse Lasers upgrade to Clan Pulse Lasers, Standard Auto-canons can upgrade to LBX or UAC) . If this saves weight the player may either add additional armour or additional Heatsinks to their Mechs in locations of their choice. (For this event BV values of the BattleMech are not altered)
+Scenario 2 – Vorsprung durch Technik
+Situation
+The Jade Falcons have left a facility containing Clan FerroFibrous Armour. We must take and hold this facility. Destroy the main doors to enable our forces to enter and undertake an aggressive rapid deconstruction of the main fusion rector to deactivate the base defences.
+Setup
+Deployment Zones are either to the west or east map edge.
+Place the Jade Falcon factory map template at the centre of the map.
+Walls and turrets are hardened buildings with a CF of 120 and contain a Clan ER Medium Laser (Damage 7 Range 5/10/15). If a single attack (or cluster) does more damage than 1/10th the Turrets CF at the start of the turn roll a critical chance on 2d6. On a result of 8-12 the weapon systems are destroyed.
+A fusion power generator is a height 1 heavy building located at the centre of the map with a CF of 90. If this is destroyed all turrets stop working. When the fusion plant is destroyed, it may explode as per a BattleMech fusion engine with a rating of 300 on a 10+ on 2d6 as per the BattleMech Manual. This destroys any unit in the same hex, and causes 30/15/8 damage at range 1/2/3 in 5 point clusters.
+Facility Doors are located in the hexes to the east and west between the two towers and may be destroyed (CF of 90, then become rubble), or a BattleMech that is in an adjacent hex to the doors in the Physical Phase may make a Push attack (-2 TN for Assault Mechs +0 for Heavy, +2 for Medium and +4 for Light) to push open the doors without the need to destroy them.
+The central factory building is a heavy building with a CF of 90 per hex and a height of 2.
+compound-4 Download
+WarChest Cost: 100
+Objectives (Max 800)
+Eliminate the competition – Each enemy BattleMech that has any internal structure damage/Crits (+50 WP) OR is in Forced Withdrawal, ejected, unconscious or shutdown at the end of turn 8 (+100 WP)
+Blow the doors off – Destroy/open the door closest to your deployment edge (100 WP)
+Destroy the generator  - If both players fire on the generator in the turn it is destroyed they both score points. (+100 WP)
+Capture the factory – Have more BV of mechs inside the factory walls (not including the hex where the gates are located) that are not in Forced Withdrawal, ejected, KO’d or Shutdown at the end of turn 8 (+200 WP)
+Special Rules
+Turrets can only face hexes outside the facility or on the walls, they can’t target hexes inside the facility) and target the closest BattleMech (rolls randomly if required). Turrets have a Gunnery Skill of 5 (and are remote controlled). If the turret can’t hit the closest target due to TN of 13+ they will target the next closest BattleMech they can hit.
+Field Upgrade
+The Player that finished controlling the factory may choose to spend 100 WP to upgrade one of their BattleMechs to Clan Ferro-Fibrous Armour as long as that BattleMech has InnerSphere Ferro Fibrous Armour OR 7 free critical slots. Clan Ferro-Fibrous gives 19.2 armour points per ton (Increase armour value by 20% from Standard Armour or by 7.1% from InnerSphere Ferro-Fibrous). Armour values may not go above 9 (Head) or 2x Internal Structure (add extra circles to your sheet). (For this event BV values of the BattleMech are not altered)
+Scenario 3 – Proving Ground
+Situation
+A rival company has challenge use to a dual between our new BattleMech designs! It is supposed to be a fair fight between the two prototypes but things may turn ugly, so make sure you keep any enemy BattleMechs focused on your units!
+Setup
+Deployment Zones are either to the North and South of the map.
+Each player has one additional unit (Detailed below).
+WarChest Cost: 100
+Objectives (Max 800)
+Eliminate the competition – Each enemy (non-prototype) BattleMech that has any internal structure damage/Crits (+50 WP) OR is in Forced Withdrawal, ejected, unconscious or shutdown at the end of turn 8 (+100 WP]
+Damaged  - Cause at least 1 point of internal structure damage to the enemy prototype. (+100 WP)
+Withdrawing  - Place the enemy prototype BattleMech into forced withdrawal. (+100 WP)
+Destroyed  - The enemy prototype BattleMech is truly destroyed . (+200 WP)
+A Fair Fight – If any damage caused to the enemy prototype has come from your non-prototype BattleMech (-200 WP)
+Special Rules
+Priority targeting – non enemy BattleMech that was damaged in a prior turn by one of your non-prototype BattleMechs may target your Prototype ‘Mech
+Prototype Mech – Your side fields a 50 ton prototype (Piloted by a MechWarrior with Gunnery 3/Pilot Skill 4).
+Design your own BattleMech (using pen and paper [See Clan Invasion Box or TechManual] or programs like MegaMekLab/MechFactory) or use a published InnerSphere Mixed Technology base 50 Ton Mech (e.g. HunchBack C).
+Prototypes BattleMechs must be:
+50 Tons
+Tech Base: InnerSphere Mixed
+Tech Level: Advanced
+Engine, Heatsinks, Internal Structure, Gyro and Cockpit must be InnerSphere Technology
+Weapons, Armour, JumpJets and Equipment may be InnerSphere or Clan Technology
+Example Prototypes – Ragnarok RNK-1D
+ragnarok-rnk-1d-1 Download
+Example Prototypes – Tantrum TNT-1A
+tantrum-tnt-1a Download
+It all costs C-Bills!
+The final even winner, is the player with the most WarChest points at the end of scenario 3 AFTER they have paid for all BattleMechs to be returned to working condition.
+Example Force
+This force is constructed using the BattleTech A Game of Armored Combat Box.
+Unit | Config | Tons | MechWarior | Gunnery / Piloting | BV |
+BattleMaster | BLR-6G | 85 | Captain Ashleigh Orhan | G2/P4 | 3018 |
+Catapult | CPLT-C5A | 65 | Sandy Middleton | G3/P5 | 2126 |
+Wolverine | WVR-11M | 55 | Kovalan Kishen | G3/P5 | 2134 |
+Locust | LCT-7V2 | 20 | Henri Guerrero | G4/P5 | 634 |
+| | | | | 7912 |
+sampe-force Download
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like Loading...
+Related
+Categories: Chaos Campaign , Ilclan , Narrative Event , Scenarios
+Leave a Reply Cancel reply
+Name
+Email
+Website
+Δ
+Published by Stuart Marsh
+View all posts by Stuart Marsh
+Post navigation
+Previous WWE2023 – At the Cost of Bootlaces
+Next Anatomy of a Raid
+Follow ComStar on WordPress.com
+Follow Us
+Facebook
+Categories
+Categories
+Select Category
+AlphaStrike
+Battle Report
+BattleReview
+BattleTech: Mercenary Company
+Campaign Operations
+Chaos Campaign
+Era Report
+Faction guide
+Fiction
+Force Building
+Gallery
+House Rules
+How to…
+Ilclan
+MegaMek
+Mercenaries
+Narrative Event
+Online
+Operation
+Rules
+Scenarios
+Tactics
+The Battle of Tukayyid
+Timelines
+Tools
+Touring the Stars
+Tournament
+TRO
+Turning Point
+Uncategorized
+Category Cloud
+AlphaStrike Battle Report BattleReview BattleTech: Mercenary Company Campaign Operations Chaos Campaign Era Report Faction guide Fiction Force Building Gallery House Rules How to... Ilclan MegaMek Mercenaries Narrative Event Online Operation Rules Scenarios Tactics The Battle of Tukayyid Timelines Tools Touring the Stars Tournament TRO Turning Point Uncategorized
+Strategos Level 3
+Strategos Level 3
+Blog at WordPress.com.
+Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here:
+Cookie Policy
+Comment
+Reblog
+Subscribe
+Subscribed
+ComStar
+Sign me up
+Have a WordPress.com account? Log in now.
+ComStar
+Copy shortlink
+View post in Reader
+Manage subscriptions Sign up Log in
+Report this content
+Collapse this bar
+Loading Comments...
+Write a Comment...
+Email (Required)
+Name (Required)
+Website
+%d
+Create your own website, free on WordPress.com. Create your own website.
+Start free

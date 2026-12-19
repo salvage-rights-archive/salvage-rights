@@ -1,0 +1,39 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/downloads.html
+WAYBACK CAPTURE: 20020107075657
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_downloads_html_20261219.html
+TITLE: Downloads
+
+The following downloads are ones that I have used and found very helpful.
+by RCW Enterprises
+All
+Validated Mechs (3.4Mb)
+Latest HMP update
+(5.03r4) (1.14Mb)
+HeavyMetal Vee has been updated too.
+All Validated
+Vehicles (744 Kb)
+Latest HMV update
+(2.01r5) (1Mb)
+The latest update to MeavyMetal Lite is here as well.
+All Validated
+Protomechs (24Kb)
+Latest HML Update
+(2.01r3) (800Kb)
+RUS (Random Unit Selector)
+A simple little program to download for free that assists in the selection of
+'Mechs and other units in a random manner. It uses text files which are easily
+made and edited with NotePad or other text editor. You can reproduce the random
+'Mech selection tables, such as those included with the Field Manual: Free
+Worlds League, and use the program to choose the 'Mechs resulting in the same
+probability of getting each 'Mech as if you rolled for it. You can combine
+multiple tables, make your own, even make tables for hit locations, missile
+hits, etc. Samples in the zip include the Equipment Rating A tables from the
+FM:FWL for all four weight classes, hit location tables for Front/Rear and each
+side, Punch location table (front), several Missile hit tables and a couple
+missile hit tables with Artemis. These are basically samples to give you the
+idea. Download the file and unzip into a new directory (not one where you have
+other text files). Run Rus.exe to run the program. Also please read the
+readme.txt file. You'll need several VB6 runtime files, but if you have HMPro
+(and maybe if you have TDB), you already have them.
+RUS
+and the UNIT FILES

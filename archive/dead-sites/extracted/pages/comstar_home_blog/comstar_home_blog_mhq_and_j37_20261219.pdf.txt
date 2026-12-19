@@ -1,0 +1,747 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2023/09/mhq-and-j37.pdf
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_mhq_and_j37_20261219.pdf
+TITLE: mhq-and-j37.pdf
+
+ARMOR DIAGRAM                                                                 TO-HIT MODIFIERS
+                                                                                                                                                                                            Standard Armor
+                                                                                                                                                                                             Front Armor                                                         Attacker
+
+                                                                                                                                                                                                  ( 16 )                                                         Stationary                     +0
+
+                  WHEELED VEHICLE RECORD SHEET                                                                                                                                                Turre t Armor                                                      Cruised                        +1
+                                                                                                                                                                                              ( 10 )
+                                                                                                                                                                                                                                                                 Flanked                        +2
+
+VEHICLE DATA                                                           CREW DATA                                                                                                                                                                                 Skidding                       +1
+
+Type: Mobile Headquarters (ICE)                                                                                                                                                                                                                                  Terrain
+
+                                                                      Crew: Marzooqa Froger                                                                                                                                                                      Light Woods                    +1/hex
+
+Movement Points:                     Tonnage: 25                      Gunnery Skill: 4             Driving Skill: 5
+
+Cruising: 6                          Tech Base: Inner Sphere                                                                                                                                                                                                     Heavy Woods                    +2/hex
+
+Flanking: 9                          Rules Level: Standard                                                                                                                                                                                                       Partial Cover                  +1
+
+Movement Type: Wheeled               Role:      None                  Commander Hit +1             Driver Hit                                  +2                                                                                                                Target
+
+Engine Type: 130 ICE                                                  Modifier to all skill rolls  Modifier to Driving skill rolls
+
+Weapons & Equipment Inventory                                                                                                                                                                                                          Right S ide Armor ( 19 )  Prone (adjacent hex)           -2
+
+Qty Type                Loc Dmg                      (hexes)                                                                                             Le ft S ide Armor ( 19 )                                                                                Prone (other hex)              +1
+                                                Min Sht Med Lng
+                                                                                                                                                                                                                                                                 Immobile                       -4
+1 Medium Laser          TU 5 [DE]               --3 6 9
+
+1 CommsGear:2t          BD [E]                  --------               CRITICAL DAMAGE                                                                                                                                                                           Skidding                       -2
+
+                                                                       Turret Locked                                               Engine Hit                                                                                                                    Moved 0-2 hexes                +0
+
+                                                                       Sensor Hits                                                 +1 +2 +3 D                                                                                                                    Moved 3-4 hexes                +1
+
+                                                                       Motive System Hits                                          +1 +2 +3                                                                                                                      Moved 5-6 hexes                +2
+
+                                                                                          Stabilizers                                                                                                                                                            Moved 7-9 hexes                +3
+
+                                                                       Front              Left                                     Right                                                                                                                         Moved 10-17 hexes              +4
+
+                                                                       Rear               Turret                                                                                                                                                                 Moved 18-24 hexes              +5
+
+                                                                                                                                                                                                                                                                 Moved 25+ hexes                +6
+
+                                                                                                                                                                                                                                                                 Jumped                         +1
+
+                                                                                                                                                                                                                                                                 BattleArmor unit               +1
+
+                                                                                                                                                                                                                                                                 Secondary target (front)       +1
+
+                                                                                                                                                                                                                                                                 Secondary target (side/rear) +2
+
+                                                                                                                                                                                                                                                                 Large support vehicle          -1
+
+                                                                                                                                                                                                                                                                 or grounded DropShip
+
+                                                                                                                                                                                               Rear Armor
+                                                                                                                                                                                                   ( 16 )
+
+BV: 319
+
+                                                                                                                                                                                                                                                                         MOVEMENT COSTS
+
+                                                                                                                                                                                                                                                                 Cost to Enter Any Hex:         1
+
+                                                                                                                                                                                                                                                                 Terrain Cost:
+
+            GROUND COMBAT VEHICLE HIT LOCATION                                                                                                     MOTIVE SYSTEM DAMAGE TABLE                                                                                    Clear                          +0
+
+                                               ATTACK DIRECTION                                                                                2D6 ROLL  EFFECT*                                                                                                 Paved/Bridge                   +0
+                                                                                                                                                    2-5  No Effect
+                  FRONT                                 REAR           SIDES                                                                        6-7  Minor damage; +1 modifier to all Driving Skill Rolls                                                    Road                           +0
+                                                                                                                                                    8-9  Moderate damage; -1 Cruising MP, +2 modifier to all
+2*                Front (critical)              Rear (critical)        Side (critical)                                                                   Driving Skill Rolls
+                                                                                                                                                  10-11  Heavy damage; only half Cruising MP (round fractions up),
+3                    Front                              Rear           Side                                                                              +3 modifier to all Driving Skill Rolls                                                                  Rough                      Prohibited
+                                                                                                                                                    12   Major damage; no movement for the rest of the game
+4                    Front                              Rear           Side                                                                              Vehicle is immobile.
+
+5                 Right Side                    Left Side              Front                                                                                                                                                                                     Light woods                Prohibited
+
+6                     Front                             Rear                 Side                                                                                                                                                                                Heavy woods                Prohibited
+
+7                     Front                             Rear                 Side
+
+8                     Front                             Rear           Side (critical)*                                                                                                                                                                          Water
+
+9                 Left Side                     Right Side             Rear
+
+10                   Turret                             Turret         Turret                                                      Attack Direction Modifier:                                  Vehicle Type Modifier:                                            Depth 0                        +0
+
+11                   Turret                             Turret         Turret                                                      Hit from rear                                       +1      Tracked, Naval          +0                                        Depth 1+                   Prohibited
+
+12*               Turret (critical)             Turret (critical)      Turret (critical)                                           Hit from the sides                                  +2      Wheeled                 +2
+
+                                                                                                                                                                                               Hovercraft, Hydrofoil   +3                                        Rubble                     Prohibited
+
+                                                                                                                                                                                               WiGE                    +4
+
+                                                                                                                                   *All movement and Driving Skill Roll penalties are cumulative. However, each Driving Skill Roll                               Light building                 +1
+                                                                                                                                   modifier can only be applied once. For example, if a roll of 6-7 is made for a vehicle, inflicting
+                                                                                                                                   a +1 modifier, that is the only time that particular +1 can be applied; a subsequent roll of 6-7                              Medium building                +2
+                                                                                                                                   has no additional effect. This means the maximum Driving Skill Roll modifier that can be
+* A result of 2 or 12 (or an 8 if the attack strikes the side) may inflict a critical hit on the vehicle. For each result of 2 or  inflicted from the Motive System Damage Table is +6. If a unit's Cruising MP is reduced                                       Heavy building                 +3
+12 (or 8 for side attacks), apply damage normally to the armor in that section. The attacking player then automatically rolls      to 0, it cannot move for the rest of the game, but is not considered an immobile target. In
+once on the Ground Combat Vehicle Critical Hits Table below (see Combat, p. 192, inTotal Warfare for more information).            addition, all motive system damage takes effect at the end of the phase in which the damage                                   Hardened building              +4
+A result of 12 on the Ground Combat Vehicles Hit Location Table may inflict critical hit against the turret; if the vehicle has    occurred. For example, if two units are attacking the same Combat Vehicle during the
+no turret, a 12 indicates the chance of a critical hit on the side corresponding to the attack direction.                          Weapon Attack Phase and the frst unit inflicts motive system damage and rolls a 12, the -4                                    Level Change (Up or Down)
+ The vehicle may suffer motive system damage even if its armor remains intact. Apply damage normally to the armor in               immobile target modifier would not apply for the second unit. However, the -4 modifier would
+that section, but the attacking player also rolls once on the Motive System Damage Table at right (see Combat, p. 192, in          take effect during the Physical Attack Phase. If a hover vehicle is rendered immobile while                                   1 level                        +2
+Total Warfare for more information).                                                                                               over a Depth 1 or deeper water hex, it sinks and is destroyed.
+� Side hits strike the side as indicated by the attack direction. For example, if an attack hits the right side, all Side results
+strike the right side armor. If the vehicle has no turret, a turret hit strikes the armor on the side attacked.                                                                                                                                                  2+ levels                  Prohibited
+
+                                                                                                                                                                                                                                                                 Additional Movement Actions
+
+                                                                                                                                                                                                                                                                 Facing change                  1/hexside
+
+                                                         GROUND COMBAT VEHICLE CRITICALS TABLE
+
+                                                                                          LOCATION HIT
+
+                                            FRONT                      SIDE                                                               REAR                                                   TURRET                                                          DRIVING SKILL ROLL TABLE
+                                                                                                                                                                                              No Critical Hit
+                  2-5                No Critical Hit                  No Critical Hit                                              No Critical Hit
+                                                                                                                                                                                                  Stabilizer
+                  6                         Driver Hit             Cargo/Infantry Hit                                              Weapon Malfunction                                            Turret Jam                                                      Unit's Actions
+                                                                                                                                                                                           Weapon Malfunction
+                  7                  Weapon Malfunction            Weapon Malfunction                                              Cargo/Infantry Hit                                           Turret Locks                                                     Flanking movement Possible skid
+                                                                                                                                                                                            Weapon Destroyed
+                  8                         Stabilizer                 Crew Stunned                                                       Stabilizer                                          Ammunition**
+                                                                                                                                                                                             Turret Blown Off
+                  9                         Sensors                    Stabilizer                                                  Weapon Destroyed                                                                                                              after facing change
+
+                  10                 Commander Hit                 Weapon Destroyed                                                Engine Hit                                                                                                                    on pavement
+
+                  11                 Weapon Destroyed                  Engine Hit                                                  Ammunition**
+
+                  12                        Crew Killed                Fuel Tank*                                                  Fuel Tank*                                                                                                                    Skidding Movement
+
+          *If Combat Vehicle has ICE engine only. If Combat Vehicle has a fusion engine, treat this result as Engine Hit.                                                                                                                                        Hexes moved in turn
+          ** If Combat Vehicle carries no ammunition, treat this result as Weapon Destroyed.
+                                                                                                                                                                                                                                                                 0-2                            -1
+
+                                                                                                                                                                                                                                                                 3-4                            0
+
+                                                                                                                                                                                                                                                                 5-7                            +1
+
+� 2023 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.                                                                                                               8-10                           +2
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+                                                                                                                                                                                                                                                                 11-17                          +3
+                                                                              MOVEMENT RECORD
+                                                                                                                                                                                                                                                                 18-24                          +4
+
+                                                                                                                                                                                                                                                                 25+                            +5
+
+                                                                                                                                                                                                                                                                 Entering/leaving building hex
+
+Turn #                                      1                   2  3                4              5                                           6                                   7       8            9              10                                        Light building                 0
+Hex/Facing
+Move Mode                                                                                                                                                                                                                                                        Medium building                +1
+
+                                                                                                                                                                                                                                                                 Heavy building                 +2
+
+                                                                                                                                                                                                                                                                 Hardened building              +3
+
+                                                                                                                                                                                                                                                                 Hexes moved in turn
+
+                                                                                                                                                                                                                                                                 1-2                            0
+
+                                                                                                                                                                                                                                                                 3-4                            +1
+
+Turn #                                      11                12   13              14              15                                          16                                  17      18           19             20                                        5-6                            +2
+Hex/Facing
+Move Mode                                                                                                                                                                                                                                                        7-9                            +3
+
+                                                                                                                                                                                                                                                                 10-17                          +4
+
+                                                                                                                                                                                                                                                                 18-24                          +5
+
+                                                                                                                                                                                                                                                                 25+                            +6
+
+
+                                                                                                                                                                                           ARMOR DIAGRAM                                                                 TO-HIT MODIFIERS
+                                                                                                                                                                                                  BAR: 5
+                                                                                                                                                                                                                                                                 Attacker
+                                                                                                                                                                                             Front Armor
+                                                                                                                                                                                                  ( 25 )                                                         Stationary                     +0
+
+MEDIUM WHEELED SUPPORT VEHICLE RECORD SHEET                                                                                                                                                   Turre t Armor                                                      Cruised                        +1
+                                                                                                                                                                                              ( 10 )
+                                                                                                                                                                                                                                                                 Flanked                        +2
+
+VEHICLE DATA                                                           CREW DATA                                                                                                                                                                                 Skidding                       +1
+
+Type: J-37 Ordnance Transport (Original)                                                                                                                                                                                                                         Terrain
+
+                                                                      Crew: Jennifer Boersma                                                                                                                                                                     Light Woods                    +1/hex
+
+Movement Points:                     Tonnage: 50                      Gunnery Skill: 4             Driving Skill: 5
+
+Cruising: 5                          Tech Base: Inner Sphere                                                                                                                                                                                                     Heavy Woods                    +2/hex
+
+Flanking: 8                          Rules Level: Standard                                                                                                                                                                                                       Partial Cover                  +1
+
+Movement Type: Wheeled               Role:      None                  Commander Hit +1             Driver Hit                                  +2                                                                                                                Target
+
+Engine Type: 230 Fusion                                               Modifier to all skill rolls  Modifier to Driving skill rolls
+
+Weapons & Equipment Inventory                                                                                                                                                                                                          Right S ide Armor ( 24 )  Prone (adjacent hex)           -2
+
+Qty Type                Loc Dmg                      (hexes)                                                                                             Le ft S ide Armor ( 24 )                                                                                Prone (other hex)              +1
+                                                Min Sht Med Lng
+                                                                                                                                                                                                                                                                 Immobile                       -4
+1 Small Laser           TU 3 [DE]               --1 2 3
+
+                                                                       CRITICAL DAMAGE                                                                                                                                                                           Skidding                       -2
+
+                                                                       Turret Locked                                               Engine Hit                                                                                                                    Moved 0-2 hexes                +0
+
+                                                                       Sensor Hits                                                 +1 +2 +3 D                                                                                                                    Moved 3-4 hexes                +1
+
+                                                                       Motive System Hits                                          +1 +2 +3                                                                                                                      Moved 5-6 hexes                +2
+
+                                                                                          Stabilizers                                                                                                                                                            Moved 7-9 hexes                +3
+
+                                                                       Front              Left                                     Right                                                                                                                         Moved 10-17 hexes              +4
+
+                                                                       Rear               Turret                                                                                                                                                                 Moved 18-24 hexes              +5
+
+                                                                                                                                                                                                                                                                 Moved 25+ hexes                +6
+
+                                                                                                                                                                                                                                                                 Jumped                         +1
+
+                                                                                                                                                                                                                                                                 BattleArmor unit               +1
+
+                                                                                                                                                                                                                                                                 Secondary target (front)       +1
+
+                                                                                                                                                                                                                                                                 Secondary target (side/rear) +2
+
+Features Off-Road Chassis Mod, Advanced Fire Control,                                                                                                                                                                                                            Large support vehicle          -1
+Cargo (21 tons)
+                                                                                                                                                                                                                                                                 or grounded DropShip
+  BV: 206
+                                                                                                                                                                                               Rear Armor
+                                                                                                                                                                                                   ( 10 )
+
+                                                                                                                                                                                                                                                                         MOVEMENT COSTS
+
+                                                                                                                                                                                                                                                                 Cost to Enter Any Hex:         1
+
+                                                                                                                                                                                                                                                                 Terrain Cost:
+
+               GROUND COMBAT VEHICLE HIT LOCATION                                                                                                  MOTIVE SYSTEM DAMAGE TABLE                                                                                    Clear                          +0
+
+                                               ATTACK DIRECTION                                                                                2D6 ROLL  EFFECT*                                                                                                 Paved/Bridge                   +0
+                                                                                                                                                    2-5  No Effect
+                  FRONT                                 REAR           SIDES                                                                        6-7  Minor damage; +1 modifier to all Driving Skill Rolls                                                    Road                           +0
+                                                                                                                                                    8-9  Moderate damage; -1 Cruising MP, +2 modifier to all
+2*                Front (critical)              Rear (critical)        Side (critical)                                                                   Driving Skill Rolls
+                                                                                                                                                  10-11  Heavy damage; only half Cruising MP (round fractions up),
+3                    Front                              Rear           Side                                                                              +3 modifier to all Driving Skill Rolls                                                                  Rough                      Prohibited
+                                                                                                                                                    12   Major damage; no movement for the rest of the game
+4                    Front                              Rear           Side                                                                              Vehicle is immobile.
+
+5                 Right Side                    Left Side              Front                                                                                                                                                                                     Light woods                Prohibited
+
+6                     Front                             Rear                 Side                                                                                                                                                                                Heavy woods                Prohibited
+
+7                     Front                             Rear                 Side
+
+8                     Front                             Rear           Side (critical)*                                                                                                                                                                          Water
+
+9                 Left Side                     Right Side             Rear
+
+10                   Turret                             Turret         Turret                                                      Attack Direction Modifier:                                  Vehicle Type Modifier:                                            Depth 0                        +0
+
+11                   Turret                             Turret         Turret                                                      Hit from rear                                       +1      Tracked, Naval          +0                                        Depth 1+                   Prohibited
+
+12*               Turret (critical)             Turret (critical)      Turret (critical)                                           Hit from the sides                                  +2      Wheeled                 +2
+
+                                                                                                                                                                                               Hovercraft, Hydrofoil   +3                                        Rubble                     Prohibited
+
+                                                                                                                                                                                               WiGE                    +4
+
+                                                                                                                                   *All movement and Driving Skill Roll penalties are cumulative. However, each Driving Skill Roll                               Light building                 +1
+                                                                                                                                   modifier can only be applied once. For example, if a roll of 6-7 is made for a vehicle, inflicting
+                                                                                                                                   a +1 modifier, that is the only time that particular +1 can be applied; a subsequent roll of 6-7                              Medium building                +2
+                                                                                                                                   has no additional effect. This means the maximum Driving Skill Roll modifier that can be
+* A result of 2 or 12 (or an 8 if the attack strikes the side) may inflict a critical hit on the vehicle. For each result of 2 or  inflicted from the Motive System Damage Table is +6. If a unit's Cruising MP is reduced                                       Heavy building                 +3
+12 (or 8 for side attacks), apply damage normally to the armor in that section. The attacking player then automatically rolls      to 0, it cannot move for the rest of the game, but is not considered an immobile target. In
+once on the Ground Combat Vehicle Critical Hits Table below (see Combat, p. 192, inTotal Warfare for more information).            addition, all motive system damage takes effect at the end of the phase in which the damage                                   Hardened building              +4
+A result of 12 on the Ground Combat Vehicles Hit Location Table may inflict critical hit against the turret; if the vehicle has    occurred. For example, if two units are attacking the same Combat Vehicle during the
+no turret, a 12 indicates the chance of a critical hit on the side corresponding to the attack direction.                          Weapon Attack Phase and the frst unit inflicts motive system damage and rolls a 12, the -4                                    Level Change (Up or Down)
+ The vehicle may suffer motive system damage even if its armor remains intact. Apply damage normally to the armor in               immobile target modifier would not apply for the second unit. However, the -4 modifier would
+that section, but the attacking player also rolls once on the Motive System Damage Table at right (see Combat, p. 192, in          take effect during the Physical Attack Phase. If a hover vehicle is rendered immobile while                                   1 level                        +2
+Total Warfare for more information).                                                                                               over a Depth 1 or deeper water hex, it sinks and is destroyed.
+� Side hits strike the side as indicated by the attack direction. For example, if an attack hits the right side, all Side results
+strike the right side armor. If the vehicle has no turret, a turret hit strikes the armor on the side attacked.                                                                                                                                                  2+ levels                  Prohibited
+
+                                                                                                                                                                                                                                                                 Additional Movement Actions
+
+                                                                                                                                                                                                                                                                 Facing change                  1/hexside
+
+                                                         GROUND COMBAT VEHICLE CRITICALS TABLE
+
+                                                                                          LOCATION HIT
+
+                                            FRONT                      SIDE                                                               REAR                                                   TURRET                                                          DRIVING SKILL ROLL TABLE
+                                                                                                                                                                                              No Critical Hit
+                  2-5                No Critical Hit                  No Critical Hit                                              No Critical Hit
+                                                                                                                                                                                                  Stabilizer
+                  6                         Driver Hit             Cargo/Infantry Hit                                              Weapon Malfunction                                            Turret Jam                                                      Unit's Actions
+                                                                                                                                                                                           Weapon Malfunction
+                  7                  Weapon Malfunction            Weapon Malfunction                                              Cargo/Infantry Hit                                           Turret Locks                                                     Flanking movement Possible skid
+                                                                                                                                                                                            Weapon Destroyed
+                  8                         Stabilizer                 Crew Stunned                                                       Stabilizer                                          Ammunition**
+                                                                                                                                                                                             Turret Blown Off
+                  9                         Sensors                    Stabilizer                                                  Weapon Destroyed                                                                                                              after facing change
+
+                  10                 Commander Hit                 Weapon Destroyed                                                Engine Hit                                                                                                                    on pavement
+
+                  11                 Weapon Destroyed                  Engine Hit                                                  Ammunition**
+
+                  12                        Crew Killed                Fuel Tank*                                                  Fuel Tank*                                                                                                                    Skidding Movement
+
+               *If Combat Vehicle has ICE engine only. If Combat Vehicle has a fusion engine, treat this result as Engine Hit.                                                                                                                                   Hexes moved in turn
+               ** If Combat Vehicle carries no ammunition, treat this result as Weapon Destroyed.
+                                                                                                                                                                                                                                                                 0-2                            -1
+
+                                                                                                                                                                                                                                                                 3-4                            0
+
+                                                                                                                                                                                                                                                                 5-7                            +1
+
+� 2023 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.                                                                                                               8-10                           +2
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+                                                                                                                                                                                                                                                                 11-17                          +3
+                                                                              MOVEMENT RECORD
+                                                                                                                                                                                                                                                                 18-24                          +4
+
+                                                                                                                                                                                                                                                                 25+                            +5
+
+                                                                                                                                                                                                                                                                 Entering/leaving building hex
+
+Turn #                                      1                   2  3                4              5                                           6                                   7       8            9              10                                        Light building                 0
+Hex/Facing
+Move Mode                                                                                                                                                                                                                                                        Medium building                +1
+
+                                                                                                                                                                                                                                                                 Heavy building                 +2
+
+                                                                                                                                                                                                                                                                 Hardened building              +3
+
+                                                                                                                                                                                                                                                                 Hexes moved in turn
+
+                                                                                                                                                                                                                                                                 1-2                            0
+
+                                                                                                                                                                                                                                                                 3-4                            +1
+
+Turn #                                      11                12   13              14              15                                          16                                  17      18           19             20                                        5-6                            +2
+Hex/Facing
+Move Mode                                                                                                                                                                                                                                                        7-9                            +3
+
+                                                                                                                                                                                                                                                                 10-17                          +4
+
+                                                                                                                                                                                                                                                                 18-24                          +5
+
+                                                                                                                                                                                                                                                                 25+                            +6
+
+
+                                                                                                                                                                                           ARMOR DIAGRAM                                                                 TO-HIT MODIFIERS
+                                                                                                                                                                                                  BAR: 5
+                                                                                                                                                                                                                                                                 Attacker
+                                                                                                                                                                                             Front Armor
+                                                                                                                                                                                                  ( 25 )                                                         Stationary                     +0
+
+MEDIUM WHEELED SUPPORT VEHICLE RECORD SHEET                                                                                                                                                   Turre t Armor                                                      Cruised                        +1
+                                                                                                                                                                                              ( 10 )
+                                                                                                                                                                                                                                                                 Flanked                        +2
+
+VEHICLE DATA                                                           CREW DATA                                                                                                                                                                                 Skidding                       +1
+
+Type: J-37 Ordnance Transport (Original)                                                                                                                                                                                                                         Terrain
+
+                                                                      Crew: Silvester Kresch                                                                                                                                                                     Light Woods                    +1/hex
+
+Movement Points:                     Tonnage: 50                      Gunnery Skill: 4             Driving Skill: 5
+
+Cruising: 5                          Tech Base: Inner Sphere                                                                                                                                                                                                     Heavy Woods                    +2/hex
+
+Flanking: 8                          Rules Level: Standard                                                                                                                                                                                                       Partial Cover                  +1
+
+Movement Type: Wheeled               Role:      None                  Commander Hit +1             Driver Hit                                  +2                                                                                                                Target
+
+Engine Type: 230 Fusion                                               Modifier to all skill rolls  Modifier to Driving skill rolls
+
+Weapons & Equipment Inventory                                                                                                                                                                                                          Right S ide Armor ( 24 )  Prone (adjacent hex)           -2
+
+Qty Type                Loc Dmg                      (hexes)                                                                                             Le ft S ide Armor ( 24 )                                                                                Prone (other hex)              +1
+                                                Min Sht Med Lng
+                                                                                                                                                                                                                                                                 Immobile                       -4
+1 Small Laser           TU 3 [DE]               --1 2 3
+
+                                                                       CRITICAL DAMAGE                                                                                                                                                                           Skidding                       -2
+
+                                                                       Turret Locked                                               Engine Hit                                                                                                                    Moved 0-2 hexes                +0
+
+                                                                       Sensor Hits                                                 +1 +2 +3 D                                                                                                                    Moved 3-4 hexes                +1
+
+                                                                       Motive System Hits                                          +1 +2 +3                                                                                                                      Moved 5-6 hexes                +2
+
+                                                                                          Stabilizers                                                                                                                                                            Moved 7-9 hexes                +3
+
+                                                                       Front              Left                                     Right                                                                                                                         Moved 10-17 hexes              +4
+
+                                                                       Rear               Turret                                                                                                                                                                 Moved 18-24 hexes              +5
+
+                                                                                                                                                                                                                                                                 Moved 25+ hexes                +6
+
+                                                                                                                                                                                                                                                                 Jumped                         +1
+
+                                                                                                                                                                                                                                                                 BattleArmor unit               +1
+
+                                                                                                                                                                                                                                                                 Secondary target (front)       +1
+
+                                                                                                                                                                                                                                                                 Secondary target (side/rear) +2
+
+Features Off-Road Chassis Mod, Advanced Fire Control,                                                                                                                                                                                                            Large support vehicle          -1
+Cargo (21 tons)
+                                                                                                                                                                                                                                                                 or grounded DropShip
+  BV: 206
+                                                                                                                                                                                               Rear Armor
+                                                                                                                                                                                                   ( 10 )
+
+                                                                                                                                                                                                                                                                         MOVEMENT COSTS
+
+                                                                                                                                                                                                                                                                 Cost to Enter Any Hex:         1
+
+                                                                                                                                                                                                                                                                 Terrain Cost:
+
+               GROUND COMBAT VEHICLE HIT LOCATION                                                                                                  MOTIVE SYSTEM DAMAGE TABLE                                                                                    Clear                          +0
+
+                                               ATTACK DIRECTION                                                                                2D6 ROLL  EFFECT*                                                                                                 Paved/Bridge                   +0
+                                                                                                                                                    2-5  No Effect
+                  FRONT                                 REAR           SIDES                                                                        6-7  Minor damage; +1 modifier to all Driving Skill Rolls                                                    Road                           +0
+                                                                                                                                                    8-9  Moderate damage; -1 Cruising MP, +2 modifier to all
+2*                Front (critical)              Rear (critical)        Side (critical)                                                                   Driving Skill Rolls
+                                                                                                                                                  10-11  Heavy damage; only half Cruising MP (round fractions up),
+3                    Front                              Rear           Side                                                                              +3 modifier to all Driving Skill Rolls                                                                  Rough                      Prohibited
+                                                                                                                                                    12   Major damage; no movement for the rest of the game
+4                    Front                              Rear           Side                                                                              Vehicle is immobile.
+
+5                 Right Side                    Left Side              Front                                                                                                                                                                                     Light woods                Prohibited
+
+6                     Front                             Rear                 Side                                                                                                                                                                                Heavy woods                Prohibited
+
+7                     Front                             Rear                 Side
+
+8                     Front                             Rear           Side (critical)*                                                                                                                                                                          Water
+
+9                 Left Side                     Right Side             Rear
+
+10                   Turret                             Turret         Turret                                                      Attack Direction Modifier:                                  Vehicle Type Modifier:                                            Depth 0                        +0
+
+11                   Turret                             Turret         Turret                                                      Hit from rear                                       +1      Tracked, Naval          +0                                        Depth 1+                   Prohibited
+
+12*               Turret (critical)             Turret (critical)      Turret (critical)                                           Hit from the sides                                  +2      Wheeled                 +2
+
+                                                                                                                                                                                               Hovercraft, Hydrofoil   +3                                        Rubble                     Prohibited
+
+                                                                                                                                                                                               WiGE                    +4
+
+                                                                                                                                   *All movement and Driving Skill Roll penalties are cumulative. However, each Driving Skill Roll                               Light building                 +1
+                                                                                                                                   modifier can only be applied once. For example, if a roll of 6-7 is made for a vehicle, inflicting
+                                                                                                                                   a +1 modifier, that is the only time that particular +1 can be applied; a subsequent roll of 6-7                              Medium building                +2
+                                                                                                                                   has no additional effect. This means the maximum Driving Skill Roll modifier that can be
+* A result of 2 or 12 (or an 8 if the attack strikes the side) may inflict a critical hit on the vehicle. For each result of 2 or  inflicted from the Motive System Damage Table is +6. If a unit's Cruising MP is reduced                                       Heavy building                 +3
+12 (or 8 for side attacks), apply damage normally to the armor in that section. The attacking player then automatically rolls      to 0, it cannot move for the rest of the game, but is not considered an immobile target. In
+once on the Ground Combat Vehicle Critical Hits Table below (see Combat, p. 192, inTotal Warfare for more information).            addition, all motive system damage takes effect at the end of the phase in which the damage                                   Hardened building              +4
+A result of 12 on the Ground Combat Vehicles Hit Location Table may inflict critical hit against the turret; if the vehicle has    occurred. For example, if two units are attacking the same Combat Vehicle during the
+no turret, a 12 indicates the chance of a critical hit on the side corresponding to the attack direction.                          Weapon Attack Phase and the frst unit inflicts motive system damage and rolls a 12, the -4                                    Level Change (Up or Down)
+ The vehicle may suffer motive system damage even if its armor remains intact. Apply damage normally to the armor in               immobile target modifier would not apply for the second unit. However, the -4 modifier would
+that section, but the attacking player also rolls once on the Motive System Damage Table at right (see Combat, p. 192, in          take effect during the Physical Attack Phase. If a hover vehicle is rendered immobile while                                   1 level                        +2
+Total Warfare for more information).                                                                                               over a Depth 1 or deeper water hex, it sinks and is destroyed.
+� Side hits strike the side as indicated by the attack direction. For example, if an attack hits the right side, all Side results
+strike the right side armor. If the vehicle has no turret, a turret hit strikes the armor on the side attacked.                                                                                                                                                  2+ levels                  Prohibited
+
+                                                                                                                                                                                                                                                                 Additional Movement Actions
+
+                                                                                                                                                                                                                                                                 Facing change                  1/hexside
+
+                                                         GROUND COMBAT VEHICLE CRITICALS TABLE
+
+                                                                                          LOCATION HIT
+
+                                            FRONT                      SIDE                                                               REAR                                                   TURRET                                                          DRIVING SKILL ROLL TABLE
+                                                                                                                                                                                              No Critical Hit
+                  2-5                No Critical Hit                  No Critical Hit                                              No Critical Hit
+                                                                                                                                                                                                  Stabilizer
+                  6                         Driver Hit             Cargo/Infantry Hit                                              Weapon Malfunction                                            Turret Jam                                                      Unit's Actions
+                                                                                                                                                                                           Weapon Malfunction
+                  7                  Weapon Malfunction            Weapon Malfunction                                              Cargo/Infantry Hit                                           Turret Locks                                                     Flanking movement Possible skid
+                                                                                                                                                                                            Weapon Destroyed
+                  8                         Stabilizer                 Crew Stunned                                                       Stabilizer                                          Ammunition**
+                                                                                                                                                                                             Turret Blown Off
+                  9                         Sensors                    Stabilizer                                                  Weapon Destroyed                                                                                                              after facing change
+
+                  10                 Commander Hit                 Weapon Destroyed                                                Engine Hit                                                                                                                    on pavement
+
+                  11                 Weapon Destroyed                  Engine Hit                                                  Ammunition**
+
+                  12                        Crew Killed                Fuel Tank*                                                  Fuel Tank*                                                                                                                    Skidding Movement
+
+               *If Combat Vehicle has ICE engine only. If Combat Vehicle has a fusion engine, treat this result as Engine Hit.                                                                                                                                   Hexes moved in turn
+               ** If Combat Vehicle carries no ammunition, treat this result as Weapon Destroyed.
+                                                                                                                                                                                                                                                                 0-2                            -1
+
+                                                                                                                                                                                                                                                                 3-4                            0
+
+                                                                                                                                                                                                                                                                 5-7                            +1
+
+� 2023 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.                                                                                                               8-10                           +2
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+                                                                                                                                                                                                                                                                 11-17                          +3
+                                                                              MOVEMENT RECORD
+                                                                                                                                                                                                                                                                 18-24                          +4
+
+                                                                                                                                                                                                                                                                 25+                            +5
+
+                                                                                                                                                                                                                                                                 Entering/leaving building hex
+
+Turn #                                      1                   2  3                4              5                                           6                                   7       8            9              10                                        Light building                 0
+Hex/Facing
+Move Mode                                                                                                                                                                                                                                                        Medium building                +1
+
+                                                                                                                                                                                                                                                                 Heavy building                 +2
+
+                                                                                                                                                                                                                                                                 Hardened building              +3
+
+                                                                                                                                                                                                                                                                 Hexes moved in turn
+
+                                                                                                                                                                                                                                                                 1-2                            0
+
+                                                                                                                                                                                                                                                                 3-4                            +1
+
+Turn #                                      11                12   13              14              15                                          16                                  17      18           19             20                                        5-6                            +2
+Hex/Facing
+Move Mode                                                                                                                                                                                                                                                        7-9                            +3
+
+                                                                                                                                                                                                                                                                 10-17                          +4
+
+                                                                                                                                                                                                                                                                 18-24                          +5
+
+                                                                                                                                                                                                                                                                 25+                            +6
+
+
+                                                                                                                                                                                           ARMOR DIAGRAM                                                                 TO-HIT MODIFIERS
+                                                                                                                                                                                                  BAR: 5
+                                                                                                                                                                                                                                                                 Attacker
+                                                                                                                                                                                             Front Armor
+                                                                                                                                                                                                  ( 25 )                                                         Stationary                     +0
+
+MEDIUM WHEELED SUPPORT VEHICLE RECORD SHEET                                                                                                                                                   Turre t Armor                                                      Cruised                        +1
+                                                                                                                                                                                              ( 10 )
+                                                                                                                                                                                                                                                                 Flanked                        +2
+
+VEHICLE DATA                                                           CREW DATA                                                                                                                                                                                 Skidding                       +1
+
+Type: J-37 Ordnance Transport (Original)                                                                                                                                                                                                                         Terrain
+
+Movement Points:                     Tonnage: 50                      Crew: Safwa Sifiye                                                                                                                                                                         Light Woods                    +1/hex
+                                                                      Gunnery Skill: 4
+Cruising: 5                          Tech Base: Inner Sphere                                       Driving Skill: 5                                                                                                                                              Heavy Woods                    +2/hex
+
+Flanking: 8                          Rules Level: Standard                                                                                                                                                                                                       Partial Cover                  +1
+
+Movement Type: Wheeled               Role:      None                  Commander Hit +1             Driver Hit                                  +2                                                                                                                Target
+
+Engine Type: 230 Fusion                                               Modifier to all skill rolls  Modifier to Driving skill rolls
+
+Weapons & Equipment Inventory                                                                                                                                                                                                          Right S ide Armor ( 24 )  Prone (adjacent hex)           -2
+
+Qty Type                Loc Dmg                      (hexes)                                                                                             Le ft S ide Armor ( 24 )                                                                                Prone (other hex)              +1
+                                                Min Sht Med Lng
+                                                                                                                                                                                                                                                                 Immobile                       -4
+1 Small Laser           TU 3 [DE]               --1 2 3
+
+                                                                       CRITICAL DAMAGE                                                                                                                                                                           Skidding                       -2
+
+                                                                       Turret Locked                                               Engine Hit                                                                                                                    Moved 0-2 hexes                +0
+
+                                                                       Sensor Hits                                                 +1 +2 +3 D                                                                                                                    Moved 3-4 hexes                +1
+
+                                                                       Motive System Hits                                          +1 +2 +3                                                                                                                      Moved 5-6 hexes                +2
+
+                                                                                          Stabilizers                                                                                                                                                            Moved 7-9 hexes                +3
+
+                                                                       Front              Left                                     Right                                                                                                                         Moved 10-17 hexes              +4
+
+                                                                       Rear               Turret                                                                                                                                                                 Moved 18-24 hexes              +5
+
+                                                                                                                                                                                                                                                                 Moved 25+ hexes                +6
+
+                                                                                                                                                                                                                                                                 Jumped                         +1
+
+                                                                                                                                                                                                                                                                 BattleArmor unit               +1
+
+                                                                                                                                                                                                                                                                 Secondary target (front)       +1
+
+                                                                                                                                                                                                                                                                 Secondary target (side/rear) +2
+
+Features Off-Road Chassis Mod, Advanced Fire Control,                                                                                                                                                                                                            Large support vehicle          -1
+Cargo (21 tons)
+                                                                                                                                                                                                                                                                 or grounded DropShip
+  BV: 206
+                                                                                                                                                                                               Rear Armor
+                                                                                                                                                                                                   ( 10 )
+
+                                                                                                                                                                                                                                                                         MOVEMENT COSTS
+
+                                                                                                                                                                                                                                                                 Cost to Enter Any Hex:         1
+
+                                                                                                                                                                                                                                                                 Terrain Cost:
+
+               GROUND COMBAT VEHICLE HIT LOCATION                                                                                                  MOTIVE SYSTEM DAMAGE TABLE                                                                                    Clear                          +0
+
+                                               ATTACK DIRECTION                                                                                2D6 ROLL  EFFECT*                                                                                                 Paved/Bridge                   +0
+                                                                                                                                                    2-5  No Effect
+                  FRONT                                 REAR           SIDES                                                                        6-7  Minor damage; +1 modifier to all Driving Skill Rolls                                                    Road                           +0
+                                                                                                                                                    8-9  Moderate damage; -1 Cruising MP, +2 modifier to all
+2*                Front (critical)              Rear (critical)        Side (critical)                                                                   Driving Skill Rolls
+                                                                                                                                                  10-11  Heavy damage; only half Cruising MP (round fractions up),
+3                    Front                              Rear           Side                                                                              +3 modifier to all Driving Skill Rolls                                                                  Rough                      Prohibited
+                                                                                                                                                    12   Major damage; no movement for the rest of the game
+4                    Front                              Rear           Side                                                                              Vehicle is immobile.
+
+5                 Right Side                    Left Side              Front                                                                                                                                                                                     Light woods                Prohibited
+
+6                     Front                             Rear                 Side                                                                                                                                                                                Heavy woods                Prohibited
+
+7                     Front                             Rear                 Side
+
+8                     Front                             Rear           Side (critical)*                                                                                                                                                                          Water
+
+9                 Left Side                     Right Side             Rear
+
+10                   Turret                             Turret         Turret                                                      Attack Direction Modifier:                                  Vehicle Type Modifier:                                            Depth 0                        +0
+
+11                   Turret                             Turret         Turret                                                      Hit from rear                                       +1      Tracked, Naval          +0                                        Depth 1+                   Prohibited
+
+12*               Turret (critical)             Turret (critical)      Turret (critical)                                           Hit from the sides                                  +2      Wheeled                 +2
+
+                                                                                                                                                                                               Hovercraft, Hydrofoil   +3                                        Rubble                     Prohibited
+
+                                                                                                                                                                                               WiGE                    +4
+
+                                                                                                                                   *All movement and Driving Skill Roll penalties are cumulative. However, each Driving Skill Roll                               Light building                 +1
+                                                                                                                                   modifier can only be applied once. For example, if a roll of 6-7 is made for a vehicle, inflicting
+                                                                                                                                   a +1 modifier, that is the only time that particular +1 can be applied; a subsequent roll of 6-7                              Medium building                +2
+                                                                                                                                   has no additional effect. This means the maximum Driving Skill Roll modifier that can be
+* A result of 2 or 12 (or an 8 if the attack strikes the side) may inflict a critical hit on the vehicle. For each result of 2 or  inflicted from the Motive System Damage Table is +6. If a unit's Cruising MP is reduced                                       Heavy building                 +3
+12 (or 8 for side attacks), apply damage normally to the armor in that section. The attacking player then automatically rolls      to 0, it cannot move for the rest of the game, but is not considered an immobile target. In
+once on the Ground Combat Vehicle Critical Hits Table below (see Combat, p. 192, inTotal Warfare for more information).            addition, all motive system damage takes effect at the end of the phase in which the damage                                   Hardened building              +4
+A result of 12 on the Ground Combat Vehicles Hit Location Table may inflict critical hit against the turret; if the vehicle has    occurred. For example, if two units are attacking the same Combat Vehicle during the
+no turret, a 12 indicates the chance of a critical hit on the side corresponding to the attack direction.                          Weapon Attack Phase and the frst unit inflicts motive system damage and rolls a 12, the -4                                    Level Change (Up or Down)
+ The vehicle may suffer motive system damage even if its armor remains intact. Apply damage normally to the armor in               immobile target modifier would not apply for the second unit. However, the -4 modifier would
+that section, but the attacking player also rolls once on the Motive System Damage Table at right (see Combat, p. 192, in          take effect during the Physical Attack Phase. If a hover vehicle is rendered immobile while                                   1 level                        +2
+Total Warfare for more information).                                                                                               over a Depth 1 or deeper water hex, it sinks and is destroyed.
+� Side hits strike the side as indicated by the attack direction. For example, if an attack hits the right side, all Side results
+strike the right side armor. If the vehicle has no turret, a turret hit strikes the armor on the side attacked.                                                                                                                                                  2+ levels                  Prohibited
+
+                                                                                                                                                                                                                                                                 Additional Movement Actions
+
+                                                                                                                                                                                                                                                                 Facing change                  1/hexside
+
+                                                         GROUND COMBAT VEHICLE CRITICALS TABLE
+
+                                                                                          LOCATION HIT
+
+                                            FRONT                      SIDE                                                               REAR                                                   TURRET                                                          DRIVING SKILL ROLL TABLE
+                                                                                                                                                                                              No Critical Hit
+                  2-5                No Critical Hit                  No Critical Hit                                              No Critical Hit
+                                                                                                                                                                                                  Stabilizer
+                  6                         Driver Hit             Cargo/Infantry Hit                                              Weapon Malfunction                                            Turret Jam                                                      Unit's Actions
+                                                                                                                                                                                           Weapon Malfunction
+                  7                  Weapon Malfunction            Weapon Malfunction                                              Cargo/Infantry Hit                                           Turret Locks                                                     Flanking movement Possible skid
+                                                                                                                                                                                            Weapon Destroyed
+                  8                         Stabilizer                 Crew Stunned                                                       Stabilizer                                          Ammunition**
+                                                                                                                                                                                             Turret Blown Off
+                  9                         Sensors                    Stabilizer                                                  Weapon Destroyed                                                                                                              after facing change
+
+                  10                 Commander Hit                 Weapon Destroyed                                                Engine Hit                                                                                                                    on pavement
+
+                  11                 Weapon Destroyed                  Engine Hit                                                  Ammunition**
+
+                  12                        Crew Killed                Fuel Tank*                                                  Fuel Tank*                                                                                                                    Skidding Movement
+
+               *If Combat Vehicle has ICE engine only. If Combat Vehicle has a fusion engine, treat this result as Engine Hit.                                                                                                                                   Hexes moved in turn
+               ** If Combat Vehicle carries no ammunition, treat this result as Weapon Destroyed.
+                                                                                                                                                                                                                                                                 0-2                            -1
+
+                                                                                                                                                                                                                                                                 3-4                            0
+
+                                                                                                                                                                                                                                                                 5-7                            +1
+
+� 2023 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.                                                                                                               8-10                           +2
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+                                                                                                                                                                                                                                                                 11-17                          +3
+                                                                              MOVEMENT RECORD
+                                                                                                                                                                                                                                                                 18-24                          +4
+
+                                                                                                                                                                                                                                                                 25+                            +5
+
+                                                                                                                                                                                                                                                                 Entering/leaving building hex
+
+Turn #                                      1                   2  3                4              5                                           6                                   7       8            9              10                                        Light building                 0
+Hex/Facing
+Move Mode                                                                                                                                                                                                                                                        Medium building                +1
+
+                                                                                                                                                                                                                                                                 Heavy building                 +2
+
+                                                                                                                                                                                                                                                                 Hardened building              +3
+
+                                                                                                                                                                                                                                                                 Hexes moved in turn
+
+                                                                                                                                                                                                                                                                 1-2                            0
+
+                                                                                                                                                                                                                                                                 3-4                            +1
+
+Turn #                                      11                12   13              14              15                                          16                                  17      18           19             20                                        5-6                            +2
+Hex/Facing
+Move Mode                                                                                                                                                                                                                                                        7-9                            +3
+
+                                                                                                                                                                                                                                                                 10-17                          +4
+
+                                                                                                                                                                                                                                                                 18-24                          +5
+
+                                                                                                                                                                                                                                                                 25+                            +6

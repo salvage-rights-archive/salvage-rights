@@ -1,0 +1,251 @@
+SOURCE: https://comstar.home.blog/2023/01/07/battletech-bad-moon-mercenaries-4th-feb-2023/
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_post_battletech_bad_moon_mercenaries_4th_feb_2023_20261219.html
+TITLE: BattleTech: Bad Moon Mercenaries 4th Feb 2023 – ComStar
+
+Skip to content
+ComStar
+BattleTech A Game of Armoured Combat
+Menu
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+BattleTech: Bad Moon Mercenaries 4th Feb 2023
+Posted on January 7, 2023 February 7, 2023 by Stuart Marsh
+Event Details
+BattleTech Bad Moon Mercenaries is a one day event with 3 x 2 hour scenarios. It is designed for new players and uses the Introductory ruleset found in BattleTech A Game of Armored Combat.
+Saturday 4th February 2023
+Bad Moon Cafe, 159A Great Dover Street, London, SE1 4GZ
+Registration 10 am
+Round 1 10:30-12:30
+Lunch 12:30 – 1:00
+Round 2 1:00 – 3:00
+Round 3 3:15 – 5:15
+Final standings 5:30
+Tickets should be purchased in advance of the day and are £10 which covers the table hire. Initially there are 12 places – although this could be expanded. When paying for tickets please use “Friends and Family”
+PayPal Link: paypal.me/LondoniumArmouredCav
+FaceBook Event
+Force Construction Rules
+Level of Rules and Equipment | BV | Era | MUL Link |
+Introductory – BattleTech A Game of Armoured Combat | 5000 | 3005-3049 | MUL |
+BattleTech Mercenaries uses a simple and quick force construction system. You can build forces using the Master Unit List Force Builder .
+Forces must consist of exactly 4 BattleMechs with a 5000 BV limit. (No Superheavy ‘Mechs, ProtoMechs, Vehicles or Infantry units, No Clan Units).
+BattleMechs must be selected from the Mercenary Faction Master Unit List , PLUS any unit found in the following documents (note only Introductory Rules units may be selected)
+BattleTech Force Packs Record Sheets – Wave One
+BattleTech Force Packs Record Sheets – Wave Two
+BattleTech A Game of Armored Combat
+BattleTech Beginners Box (either version)
+Each Force may include 1 Force Commander. They may be purchased with a skill of up to Gunnery 2/Piloting 3 – BV cost for the Force Commander can be found by multiplying the base BV cost by the Skill Multiplier in the table below.
+There should be no more than a difference of 2 between Piloting and Gunnery Skill.
+All other MechWarriors have a fixed skill of Gunnery 4/Piloting 5 which can’t be changed).
+Well Rounded Pilots – After all BattleMechs have been purchased, subtract 1 from the Gunnery and Piloting Skill of all 4 MechWarriors. NO ADDITIONAL BV COST IS REQUIRED FOR THIS!
+The Master Unit List is always the final authority on BV costs overriding any other source
+BattleMechs are considered to be part of the  Introductory Rules  if they have the following equipment. [Note that some of the BattleMechs in the Technical Readout Succession Wars or in Force Packs include Technologies that are not in the Introductory Rules].
+Introductory Rules Equipment |
+Auto-Cannons (AC/2/5/10/20) [DB, Direct Ballistic] |
+Machine Guns [DB, Direct Ballistic] |
+Small/Medium/Large Lasers (SL/ML/LL) [E, Energy] |
+Particle Projection Cannon (PPC) [E, Energy] |
+Flamers [E, Energy] |
+Short-Range Missiles (SRM2/4/6) [M, Missile, C, Cluster] |
+Long-Range Missiles (LRM5/10/15/20) [M, Missile, C, Cluster] |
+Hatchet [Physical] |
+Standard Armor/Standard Internal Structure/Standard Engines |
+Standard Headsinks |
+Example ForceS
+This shows the two teams from the Introductory Rules BTAGOAC box using 5000 BV and BV Skill Multipliers.
+Force A | MechWarrior (Skill) | BV |
+Commando COM-2D | Eudocia Papoutsis (4/5)* | 541 |
+Wolverine WVR-6R | Lt. Dara Tickner (3/4)* (Force Commander) | 1453 |
+Thunderbolt TDR-5S | Vimala Sarika (4/5)* | 1335 |
+Awesome AWS-8Q | Minna Dumoulin (4/5)* | 1605 |
+| Total | 4934 |
+Force B | MechWarrior | BV |
+Locust LCT-1E | Zdenka Melicharov (4/5)* | 553 |
+Shadow Hawk SHD-2H | Katherina de Koning (4/5)* | 1064 |
+Catapult CPLT-C1 | Lt. Zarina Kwasi (3/4)* (Force Commander) | 1857 |
+BattleMaster BLR-1G | Linda Kavli (4/5)* | 1519 |
+| Total | 4993 |
+* Well Rounded Pilots After all BattleMechs have been purchased, subtract 1 from the Gunnery and Piloting Skill of all 4 MechWarriors. NO ADDITIONAL BV COST IS REQUIRED FOR THIS!
+Game Rules
+At the start of each game players should share their force list, BV calculations and Record Sheets with opponents.
+Record sheets may be either paper or may be in e-format (e.g. mark up PDF’s on a tablet [Phones are realistically too small], or applications such as the official Tactical Ap or Flechs.). Players must show their record sheets to opponents on request.
+All dice should always be rolled in matched pairs, multiple dice test can be rolled for but it must be clearly indicated before the roll what each set of dice are for.
+All games take place on either two 16×17 hex map sheets or one 32×17 Battle Mat
+At the start of the game players either choose or are assigned (by the event organiser) a scenario. Deployment edges are alway the long (32 hex) map sheet edge. Player roll their first initiative roll. The player who wins initiative chooses the map edge they enter on. Units enter the map sheet using movement points as per normal game play and can enter using any valid movement mode. Only numbered hexes are in use.
+If a players initiatives actions which result their own unit leaving the play area (e.g. skid, sideslip) then that unit is destroyed.
+If a player initiates an action which results in the opponents unit being displaced (e.g. Push, Charge, Death from Above) they opponents unit may only me displaced into a valid, numbered hex, and may not be displaced out of game play. (This includes forced displacement due to domino effect/breaking stacking limits)
+Games are always 8 turns long. If one force is eliminated before turn 8, gameplay continues until the end of turn 8 to allow the opponent to complete objectives.
+Players should agree between themselves a method of recording attack declarations, which may be notes or verbally.
+All types of munitions available to units as per the game level being played, but must be record on sheets.
+Pre-Game Ammo Dumping: players may start the game with less ammo than is listed on their sheet. They must remove all ammo in a bin, or crit slot, if they wish to use this option
+There is no painting requirement. Units may be proxied as long as the opponent is aware of this. Cardboard stand ins from sets are allowed in place of miniatures.
+Fire For Effect Declaration of weapons fire is not separate from firing a unit’s weapons. Using initiative and the unequal number of units rules, as usual, each player chooses a unit or units and then declares and fires all of those unit’s weapons. The next player in initiative order then does the same for one or more of their units. Weapons fire is still considered simultaneous. A unit destroyed during a phase will still be able to declare and use its attacks in that phase before being removed at the end of the phase.
+Forced Withdrawal/Crippling damage Units must spend all Walk/Cruise MP (where possible) when withdrawing. All moves most be towards the retreat edge of the map (as defined by the scenario), unless there is no legal route to do so (in which case players should agree a valid route). Cripple units are not require to run, nor are they required to turn their back on an enemy and may continue to make attacks as they withdraw. BattleMechs that have their MP permanently reduced to 0 (i.e. not by temporary heat effects), or have lost both legs, should eject.
+UrbanMech plushies are optional – but may not load Davey Crocket Arrow IV munitions.
+Scenarios
+Roll randomly or choose your scenario.
+Round | Scenario |
+1 | King of the Hill |
+2 | No-Mans Land |
+3 | Container Rush |
+Scenario 1 – King of the Hill
+”Take that hill and hold!”
+Setup
+Place a marker on the centre most map hex on the table.
+Objectives (Max 500)
+50 Points Per Friendly BattleMech which is not Crippled, ShutDown, or MechWarrior Knocked Out within range 6 of the centre marker at the end of turn 8.
+50 Points Per Enemy BattleMech which is Crippled at the end of turn 8.
+100 Points have more Friendly BattleMechs which I are not Crippled, ShutDown, or MechWarrior Knocked Out within range 6 of the centre marker at the end of turn 8 than the opponent.
+Special Rules
+Forced Withdrawal on Crippling Damage is in effect.
+Scenario 2 – No-Mans Land
+”Advance!”
+“Through the mine field????”
+Setup
+The map is divided into three zones. For each player, their Friendly Zone is the first 6 hex from the friendly deployment edge. No-mans land is the next 5 hexes. The Enemy zone is the last 6 hexes.
+Objectives (Max 500)
+50 Points Per Enemy BattleMech Crippled, ShutDown, or MechWarrior Knocked Out at the end of turn 8.
+50 At the end of turn 8 have more total BV in the Friendly Zone.
+100 At the end of turn 8 have more total BV in the No-mans land Zone.
+150 At the end of turn 8 have more total BV in the Enemy Zone.
+(When using Beginners or Introductory Rules you may use Tonnage in place of BV)
+Special Rules
+Forced Withdrawal on Crippling Damage is in effect.
+MineFields – Every hex in No-mans land is a minefield (2 Point). Every time a BattleMech enters a hex in the minefield (by walking, running or jumping), roll 2d6. On an 11+, mines explode and cause 10 points of damage in 2 point groups to the BattleMechs Legs. The minefields in each hex are not removed after they explode and can explode multiple times. BattleMechs that jump over minefield hexes are not effected by them.
+Scenario 3 – Container Rush
+”Grab as many containers as possible.”
+Setup
+Place a container park marker at the centre of the each 16×17 hex map sheets and one at the exact centre of the battlefield.
+Place a drop point marker 8 hexes north and south of the central container park.
+Objectives (Max 500)
+50 Points Per Enemy BattleMech Crippled, ShutDown, or MechWarrior Knocked Out at the end of turn 8.
+50 Points per Container which is collected and then dropped at the Drop Point closest to the friendly deployment edge (max 200)
+100 Points having more containers at the Drop Point closest to the friendly deployment edge than the opponent has in their Drop Point closest to the enemy deployment edge
+Special Rules
+Forced Withdrawal on Crippling Damage is in effect.
+Container Damage – Containers can take 20 damage points before being destroyed. Containers can’t be targeted directly by enemy attacks.
+Pick Up Container – In the Physical Phase a BattleMech standing in either a Container park hex, Drop Point Hex or a hex where a container was dropped, may attempt to pick up a container. Make a Piloting Skill Roll at a -1 modifier, further modified by the number of missing or damage hand, lower, upper or should actuators.
+Carry Container – While carrying a Container a BattleMech can’t use any Torso or Arm weapons (except rear facing weapons), or engage in punch or push attacks. Units carrying BattleMechs move at -1 Walking MP (recalculate running MP), and may not jump.
+Drop Container – During the Physical Phase a BattleMech may place down a container with it taking no damage. Any BattleMech that fails a Piloting Skill Roll and falls drops the container 1 hex away in the direction that the mech fell.
+Container Shield – While carrying a container any hits to the Left, Right or Central Torso instead hit the container (but not hits to the rear).
+Container Club – During the Physical Phase, containers can be used as Clubs as per standard club rules. Each time a container does damage to a unit, the container also takes that amount of damage.
+Container Toss – During the Physical Phase, Containers may be thrown at enemy BattleMechs. Make a Piloting Skill Roll with a modifier for range (1/2/3) to hit. Containers do damage equal to the amount of damage they have remaining. Containers that are tossed are automatically destroyed.
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like Loading...
+Related
+Tags: Mercenaries Categories: Mercenaries
+Leave a Reply Cancel reply
+Name
+Email
+Website
+Δ
+Published by Stuart Marsh
+View all posts by Stuart Marsh
+Post navigation
+Previous BattleTech Mercenaries
+Next Formation Based Initiative
+Follow ComStar on WordPress.com
+Follow Us
+Facebook
+Categories
+Categories
+Select Category
+AlphaStrike
+Battle Report
+BattleReview
+BattleTech: Mercenary Company
+Campaign Operations
+Chaos Campaign
+Era Report
+Faction guide
+Fiction
+Force Building
+Gallery
+House Rules
+How to…
+Ilclan
+MegaMek
+Mercenaries
+Narrative Event
+Online
+Operation
+Rules
+Scenarios
+Tactics
+The Battle of Tukayyid
+Timelines
+Tools
+Touring the Stars
+Tournament
+TRO
+Turning Point
+Uncategorized
+Category Cloud
+AlphaStrike Battle Report BattleReview BattleTech: Mercenary Company Campaign Operations Chaos Campaign Era Report Faction guide Fiction Force Building Gallery House Rules How to... Ilclan MegaMek Mercenaries Narrative Event Online Operation Rules Scenarios Tactics The Battle of Tukayyid Timelines Tools Touring the Stars Tournament TRO Turning Point Uncategorized
+Strategos Level 3
+Strategos Level 3
+Blog at WordPress.com.
+Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here:
+Cookie Policy
+Comment
+Reblog
+Subscribe
+Subscribed
+ComStar
+Sign me up
+Have a WordPress.com account? Log in now.
+ComStar
+Copy shortlink
+View post in Reader
+Manage subscriptions Sign up Log in
+Report this content
+Collapse this bar
+Loading Comments...
+Write a Comment...
+Email (Required)
+Name (Required)
+Website
+%d
+Create your own website, free on WordPress.com. Create your own website.
+Start free

@@ -1,0 +1,2362 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2024/12/operation-eruptio.pdf
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_operation_eruptio_20261219.pdf
+TITLE: operation-eruptio.pdf
+
+Operation ERUPTIO
+                                                                                  1
+
+
+Operation ERUPTIO
+                                                                                  2
+
+
+                        Operation
+
+            ERUPTIO!
+
+Welcome to Operation ERUPTIO, a campaign book designed to give players the opportunity to follow
+
+the campaign of Paladin Max Ergen and the X Hastati Sentinels, in one of the landmark campaigns in the
+Republic of the Sphere's darkest hour.
+
+The Factum Est section describes in brief the events from 3132 to the launch of Operation ERUPTIO in 3149
+from the perspective of the mysterious Ghost Knight, who delivered this document to Clive Pearson, of the
+Free Robinson News service.
+
+The Combatants section gives details of the units who participated in the conflict and can be used by
+players who wish to add authenticity to their game. While the units who participated in the battles are
+noted, in most cases the numbers on each side are left undetermined. This allows the players to pursue
+the Tracks with diSerent size forces as they wish.
+
+The Campaign section presents significant Touchpoint tracks, allowing player groups to build campaigns
+set during the events listed. The tracks can be played as standalone scenarios, one of three mini campaigns
+featuring a pair of Combatants, or as a large campaign covering the length of both Operation ERUPTIO, the
+RAF counterattack against Clan Wolf and the final stand of the X Hastati in Geneva. A general guideline for
+how to begin fighting the historical campaign is included in "How to Use the Campaign". Each of the
+Mission Tracks is reusable, and the Touchpoints cover several key battles that occurred during the
+campaign, though they are not the only ones. Players wishing to incorporate these tracks into their "Chaos
+Campaign" campaigns should use the Warchest Points (WP) listed in the brackets.
+
+The Annex section contains a selection of Heroes of the Republic and Enemies of the Republic, Random
+Force Generation table, Random Assignment Tables, and a RISC BattleMech TRO.
+
+CREDITS                          Special thanks to Jaxon Schmetzer (Shell
+                                 Games) Sarna.net, Camo Specs Online,
+Project Developer: Stuart        MegaMek and Catalyst Games Labs (Shattered
+"Strategos"                      Fortress)
+                                 This is a not-for-profit fan written product and is
+Writing and Fiction: Stuart      not endorsed by Catalyst Games Labs.
+"Strategos"
+
+Miniatures: Stuart "Strategos",
+Richard "ShadoBlade", George
+
+Cover Art: FleetFoot Mike
+
+(Cover - Night Sky above
+Geneva)
+
+Operation ERUPTIO
+                                                                                  3
+
+
+Omnia Paratus
+
+Republic Armed Forces Staging Area
+Geneva
+Terra
+20 February 3149
+
+It smelled new. He wasn't sure if it was the fresh paint, the new lubricant oil or the glossy
+finish, but it just smelled new, like a ground vehicle fresh out of the show room.
+
+He gazed up at the 12-meter tall, 80 ton, BattleMech. A brand new Doloire, fresh oZ the
+StarCorps Industries production line, here on Terra. One of the Republic of the Spheres
+most successful designs, it was an OmniMech, just like those used by the Clans. Able to
+change its weapon pods to suit the mission profile. At the moment, it was configured as
+the Prime variant, armed with two Extended Range Medium Lasers, two Large Pulse
+Lasers, and the most devastating weapon, its Gauss Rifle that fired 125 kg ferrous slugs
+using high powered electromagnets. Devlin Stone's last parting gift to him.
+
+He let out a soft whistle of appreciation and almost scared the AsTech working on the
+`Mech out of his skin. The young man, no, not a man, just a boy, spun around looking for
+the source of the sound. In his haste he knocked over a container at his feet and a yellow
+waxy liquid spilled out, over the concrete floor of the hanger. His eyes came to rest on
+Max Ergen, Paladin of the Republic of the Sphere and went wide in astonishment and
+maybe terror.
+
+Snapping his heals together so forcefully, it echoed oZ the walls of the gigantic `Mech bay,
+he shot to attention, almost breaking his back in the process.
+
+"Technicians Mate, 2nd Class, Douglass, reporting for duty" he stammered, and then
+suddenly remembering added a far too assertive and loud "SIR!" before snapping a
+salute.
+
+In his own reverie between `Mech and MechWarrior, Ergen had not even noticed this boy
+and looked him over from head to toe in an exaggerated evaluation of the AsTechs
+appearance.
+
+"At ease son, before you break something" Ergen said, in his smooth and calming
+command voice, practiced over many years.
+
+The boy did not seem calmed and almost involuntarily, moved to stand at ease.
+
+"What you doing here, son?"
+
+The boy looked even more shocked at being spoken to. He seemed to take a long few
+seconds before finding the answer.
+
+"1st Technician Willams, SIR! Tasked by to polish the left foot of this BattleMech, SIR! All
+the buZers are in for service, so I have to do it by hand, SIR!"
+
+Although he tried not to, the smile must have appeared at the corners of Ergens eyes and
+mouth. This young lad, an Assistant Technician, or AsTech, was obviously being hazed by
+his Technician mentor. Asked to perform a menial task, under the pretence of an
+important one. Ergen remembered, back to his days as a MechWarrior's apprentice,
+
+                                       Operation ERUPTIO
+                                                                                                                          4
+
+
+when Lt. Lyle Kowalski, a fast-speaking Italian-American MechWarrior, had asked him to
+remove the carbon scoring from his `Mechs PPC housing... with a toothbrush.
+
+The smile must have tipped oZ the boy, because he sudden when bright red and looked
+incredible sheepish.
+
+"Looks like you're doing a good job there. I bet I could see my face in that finish." - a good
+commander always knew when to praise the troops.
+
+"How old are you son?"
+
+"Erm 16, I mean 17, SIR!" the boy stammered.
+
+Ergen's smile dropped. This boy, no, this young man, was born the year everything went
+to hell. The year of Gray Monday, 7 August 3132, when the HPG's went dark, and the Inner
+Sphere fell into chaos.
+
+O@ice of Exarch
+Geneva
+Terra
+12 October 3146
+
+He smelled old. The lingering odour of sweat and urine that seemed to permeate people
+as they grew older, it reminded him of his own grandfather, Thadius Egren.
+
+Devlin Stone didn't stride; those days were behind him. He shuZled, a walking stick made
+of a rich dark wood in one hand, and the other arm being held by a middle-aged, thin man
+in an expensive but casual suit that in no way suiting him. Tucker Harwell. He was a bit of
+a mystery to Ergen. He seemed to act as Devlin's personal assistant, going everywhere
+with the man, but he was more than that. Despite his sometimes-stammering speech, a
+result of neurological damage at the hands of the "Blessed Order" and apparently his own
+sister, his eyes held a look of intelligence. It reminded him of his own elder brother,
+Michael, who served at the Republic Institute of Strategic Combat.
+
+Stone slumped into a comfortable leather chain behind his huge antique desk, the same
+one that once resided in Admiralty Arch in London and belonged to great leaders such as
+Lord Nelson. He let out a long sigh, then sat forward, regarding Lt. Colonel Max Ergen like
+a big cat would look at his next meal.
+
+"At ease Lt. Colonel before you break something"
+
+Ergen moved smoothly into a more comfortable stance and met the Exarch's gaze.
+
+"I've just finished reading your strategic planning document - `Objective cavalry raids to
+destabilise hostile forces in the Prefecture III...' Catchy title, son."
+
+EZective use of humour and father like address, classic techniques used to build repour
+with oZicers. Stone was a natural leader.
+
+"Thank you, sir."
+
+"I didn't say it was a good plan, son." He smiled a predatory grin, and Ergen inwardly
+winced. The cat was playing with his food.
+
+"But it is the start of what could be a good plan", Stone said decisively.
+
+                                       Operation ERUPTIO
+                                                                                                                          5
+
+
+"Your problem son is you need to think bigger! Oh yes, this plan will put the Draconis
+Combine on the defensive, knock a few teeth out of the mouth of the Dragon, but in a few
+months, they'll be back at our door."
+"Yes sir, but..." Stones gaze cut him oZ.
+"You need to think bigger, beyond the Republic. Julian Davion has returned to the
+Federated Suns and is rallying the AFFS to retake the worlds the Dragon conquered,
+including..." he paused for eZect.
+"... New Avalon."
+Ergen stifled a gasp. Stone had expected that and had paused to drive the point home.
+"The Federated Suns are a long way from being done. I knew Julian's father, he's a good
+boy, and he'll make a fine First Prince, better than that mad man Caleb..."
+Ergen knew that Caleb Davion had led the Federated Suns to one of its worst defeats in
+its history, as Draconis Combine WarShips bombarded the AFFS staging area on Palmyra.
+Whole regiments of AFFS troops had been wiped out under the orbital fire.
+"It's time to think bigger! Dieron is a good first target, those Draconis bastards need to be
+shown they can't steal my worlds!"
+Ergen wasn't sure his was comfortable with Stone's emphasis of "my".
+"We'll hit Dieron like a hammer! Once we've bearded the Dragon in his lair, we'll break oZ
+before they can counterattack, hitting worlds all along the Draconis March border."
+As Stone spoke, a hologram sprang to life in the centre of the room. Animated force
+movements travelled from one world to the next until coming to rest on one final target.
+"This is our final objective. The Dragon's prize... we'll hit Robinson hard, then Julian's
+forces can take the world with little opposition."
+Ergen frowned. Stone caught it immediately.
+"Speak your mind son," he commanded.
+Ergen paused to gather his thoughts.
+"Robinson's way outside the Republics current sphere of influence. Taking the world does
+little to shore up our borders and will expend a lot of resources."
+Devlin Stone smiled wolfishly, and Ergen stopped in his tracks.
+"Think bigger, son. Julian will owe us. He'll owe us for returning the keys to his kingdom,
+and when it comes time for the real battle, we'll call in our marker, and they'll never see
+it coming". He leaned back, arching his fingers almost like some holo-show villain
+gloating over the protagonist.
+"They?" Devlin cut him oZ, almost looking disappointed.
+"The Clans, son. The real battle will be with the Clans!".
+
+                                       Operation ERUPTIO
+                                                                                                                          6
+
+
+Table of Contents
+
+   Gray Monday and the Fortress Republic ______________________________________ 10
+   The Enemy Within___________________________________________________________ 10
+   The Return of a Legend ______________________________________________________ 10
+   An Invitation ________________________________________________________________ 11
+   Return of the Republic ______________________________________________________ 12
+   Arise, Paladin _______________________________________________________________ 12
+   Bearding the Dragon ________________________________________________________ 12
+   The Battle of Fortress Dieron ________________________________________________ 13
+   Contest of Honour __________________________________________________________ 14
+   Hit and run _________________________________________________________________ 15
+   March to Robinson __________________________________________________________ 15
+   Return to Terra ______________________________________________________________ 16
+   Taming the Wolf_____________________________________________________________ 17
+   A Wing and a Prayer _________________________________________________________ 18
+   The Fall of Night_____________________________________________________________ 18
+Combatants __________________________________________________________________ 21
+   Republic of the Sphere ______________________________________________________ 21
+
+       X Hastati Sentinels ________________________________________________________________________ 21
+       First Fides Defenders ______________________________________________________________________ 22
+
+   Draconis Combine __________________________________________________________ 23
+
+       First Dieron Regulars ______________________________________________________________________ 23
+       Second Dieron Regulars ___________________________________________________________________ 24
+       Ryuken-ni ________________________________________________________________________________ 25
+       Eighth Sword of Light ______________________________________________________________________ 26
+
+   Clan Wolf___________________________________________________________________ 27
+
+       Golden Keshik, Alpha Galaxy _______________________________________________________________ 27
+
+   Playing the Operation ERUPTIO campaign ____________________________________ 28
+
+       Scenario Play _____________________________________________________________________________ 28
+       Chaos Campaign _________________________________________________________________________ 28
+       Full Campaign Operations _________________________________________________________________ 28
+       Aerospace and Artillery ____________________________________________________________________ 28
+       DropShips, JumpShips and Travel Times_____________________________________________________ 29
+       Scale 3 Campaigns________________________________________________________________________ 29
+
+Chapter 1 - Dragonslayers! ____________________________________________________ 30
+   TouchPoint 1 - Mother knows best ___________________________________________ 30
+   TouchPoint 2 - The Dragons Lair _____________________________________________ 32
+   TouchPoint 3 - Duel of Honor ________________________________________________ 34
+
+                                       Operation ERUPTIO
+                                                                                                                          7
+
+
+Chapter 2 - Ride to Robinson __________________________________________________ 36
+   TouchPoint 1 - Raiding Cartago ______________________________________________ 36
+   TouchPoint 2 - Rocking around the Ryuken-ni ________________________________ 38
+   TouchPoint 3 - Beheading the Dragon ________________________________________ 40
+
+Chapter 3 - Their Darkest Hour_________________________________________________ 42
+   TouchPoint 1 - Taming the wolf ______________________________________________ 42
+   TouchPoint 2 - One shall stand, and one shall fall...___________________________ 44
+   TouchPoint 3 - Boldly they rode and well _____________________________________ 46
+
+Annex 1: Heroes of the Republic _______________________________________________ 48
+   Paladin Max Ergen __________________________________________________________ 48
+   Captain Elizabeth "Liz" Getty ________________________________________________ 49
+   Major Arisia Nadine _________________________________________________________ 50
+
+Annex 2: Enemies of the Republic ______________________________________________ 51
+   Tai-i Yuki Tanaka ____________________________________________________________ 51
+   Tai-shu Kambei Okamoto____________________________________________________ 51
+   Tai-sa Lincoln Marovitch ____________________________________________________ 52
+   Galaxy Commander Anastasia Kerensky _____________________________________ 53
+   Chingis Khan Malvina Hazen ________________________________________________ 54
+
+Annex 3: Random Assignment Tables __________________________________________ 55
+Annex 4: RISC BattleMechs ____________________________________________________ 58
+
+                                       Operation ERUPTIO
+                                                                                                                          8
+
+
+Factum Est
+
+"Turning and turning in the widening gyre
+The falcon cannot hear the falconer;
+Things fall apart; the centre cannot hold;
+Mere anarchy is loosed upon the world,
+The blood-dimmed tide is loosed, and
+everywhere
+The ceremony of innocence is drowned;
+The best lack all conviction, while the worst
+Are full of passionate intensity."
+-Will Butler Yeats, 1919
+
+The Republic has fallen, and yet it did not go quietly into the night. The brave soldiers,
+Knights and Paladins of Devlin Stone's great dream fought to the end, against the
+Capellan Confederation, the Draconis Combine and finally against Clan Jade Falcon and
+Clan Wolf. Caesar was not killed by one blade, but many, yet the one that cut deepest
+was held by his former friend Brutus. As it was for the Republic. Who am I? That is
+unimportant. I was once a Ghost Knight, someone who gave up their identity to protect
+the Republic, a task I have failed to uphold. All I can do is to tell the truth of how the
+Republic fell, the heroes who gave their lives, and to tell the truth about those who held
+the knife that cut the deepest.
+[My name is Clive Pearson, former reporter for the Free Robinson News. This file was hand
+delivered to my o?ice on June 1st 3152 by an unknown woman, who managed to obscure
+her features on the way in and out of the o?ice. Along with this file were o?icial Republic
+of the Sphere verification codes which my contacts in the AFFS validated. When I took
+this to my editor, he refused to allow me to publish, saying it would harm support for the
+First Prince and would be sedition, so I published it anyway. It's obvious to me that the
+writer of this piece is a true believer in the Republic of the Sphere and in Devlin Stone, and
+it shows obvious bias, but due to the shocking allegations raised by this about our own
+First Prince, Julian Davion, I could not let this story be buried. I was there when the
+Republic liberated Robinson, and only once the RAF had driven o? the snakes, did the
+AFFS turn up to claim victory. Maybe Paladin Max Ergen and the other Republic heroes
+were the true saviours of the Federated Suns. - Clive Pearson, 30 June 3152]
+
+                                       Operation ERUPTIO
+                                                                                                                          9
+
+
+Gray Monday and the Fortress Republic
+
+On 7 August 3132 the interplanetary Hyper-Pulse-Generator
+communications network collapse. Some HPG's simply
+stopped working, some catastrophically melted down, while
+others were sabotaged or attacked by a force of mysterious
+BattleMechs. Without the HPG network to co-ordinate the
+defences of the Republic its enemies fell upon its
+Prefectures, and one by one they fell into chaos.
+
+On 1 October 3136, Exarch Jonah Levin enacted Devlin
+Stones last defence for Fortress Republic. Instantly, the
+thirty-five worlds of Prefecture X were cut oZ from the Inner
+Sphere, including Terra. Every ship with a Kearny-Fuchida
+drive that attempted to jump to those worlds was either
+destroyed or returned to its original co-ordinates as a
+mangled mess of twisted metal and flesh. Now protected
+from the rest of the Inner Sphere, the Republic was able to
+turn its attention inwards.
+
+The Enemy Within
+
+                                         As the rest of the Republic of the Sphere's prefectures
+                                         were attacked and plundered by the so called "Great
+                                         Houses" and the forces of Clan Wolf and Jade Falcon,
+                                         inside the wall, the Republic Armed Forces battled
+                                         against the dissidents in a Senate Rebellion. In a final
+                                         battle on Altair in February 3137, the rebellion was
+                                         defeated and order restored to Prefecture X.
+
+                                         In 3138, a Ghost Knight of the Republic discovered that
+                                         ComStar had rebuilt the "ComGuard" asa secret military
+                                         force on the "hidden" world in the Luyten 68-28 system,
+                                         under the name "Buhl's Blessed Order". An elite strike
+                                         team of RAF troops, including the X Hastati Sentinels,
+                                         assaulted the world and defeated this ComStar sect.
+                                         They rescued the former ComStar Adept Tucker Harwell,
+the only person to have ever repaired a HPG (on Wyatt) since Gray Monday, after he was
+kidnapped in 3135, shortly after completing the repairs. After driving the Blessed Order
+from Luyten 68-28, the RAF eventually destroyed the last of these new ComGuards on
+Epsilon Eridani in February 3138. ComStar's administrative functions were absorbed into
+the Republic bureaucracy, and their military dispanded. The rebuilding and restructuring
+of the Republic could now continue without distraction.
+
+The Return of a Legend
+
+In 3144, Devlin Stone reappeared, having not been seen for 14 years. In 3130 Exarch
+Stone had retired and seemingly vanished, but the man responsible for defeating the
+Word of Blake, saving the Inner Sphere (and Clans), and building the great Republic of the
+
+                                       Operation ERUPTIO
+                                                                                                                          10
+
+
+Sphere did not simply walk away from his duty. Using state of the art technology he had
+himself cryogenically frozen, and attached to an expert system that awoke him when the
+Republic was at is moment of greatest peril. Stone once again took up the title of Exarch
+and was accepted by all of his loyal followers, including Exarch Jonah Levin who stepped
+aside for Stone. Now he had returned, Devlin began to plan for the Republics future - not
+sitting behind the Fortress Wall but taking action.
+
+An Invitation
+
+                                                After First Prince Caleb Davion was killed by the
+                                                Draconis Combine in the rout of the AFFS on
+                                                Palmyra on 25 Jun 3144, the title of first prince was
+                                                inherited by his cousin Julian Davion. Julian,
+                                                however, was currently on the other side of the
+                                                Inner Sphere having taken his 1st Davion Guard to
+                                                defend the Lyran capital of Tharkad from Clan Wolf
+                                                and Clan Jade Falcon, both of whom withdrew from
+                                                the world after Archon Melissa Steiner was killed by
+                                                Clan Wolf troops. Upon being delivered the news
+                                                that he was to be First Prince, Julian made a deal
+                                                with Clan Sea Fox, to help transport him and his
+                                                forces through Capellan Confederation space and
+                                                back to the Federated Suns.
+
+                                                On his way back to the Federated Suns a
+                                                mysterious invitation arrived to come to Terra,
+handwritten by none other than Devlin Stone himself. In June 3146, Julian Davion arrived
+on Terra, successfully crossing the Fortress Republic wall. He met with Devlin Stone and
+the two leaders agreed a new accord. Devlin would provide RAF troops and equipment
+to form the new Task Force with which Julian could secure the future of the Federated
+Suns. Devlin also promised further assistance against the Draconis Combine that
+currently held not only the Draconis March capital of Robinson, but also was attacking
+the Federated Suns capital of New Avalon. In return, once his borders were secure, First
+Prince Julian Davion would assist the Republic of the Sphere when it emerged from the
+fortress.
+
+[Along with this file came two hand-written letters. This was the first. While I don't have
+the means to have the letters analysed in detail, on cursory observation it would appear
+to be Devlin Stone's handwriting. Stone had a fondness for the written word. More
+intriguing was the o?icial TOP SECRET RotS transcript of this conversation. Again, there
+is no way to verify this, but the document included RotS codes, which could be checked
+against their records, if they were available. - Clive Pearson]
+
+Julian travelled at the head of his new taskforce, defeating the Capellans at New Syrtis.
+On 9 September 3146, Julian Davion and Danai Centrella-Liao, sister of the Celestial
+Wisdom - Daoshen Liao, agreed a new peace treaty, allowing the AFFS to put all its eZort
+into the retaking of New Avalon, which had fallen to the Dragon on 3 October 3146.
+
+On 14 March 3147, Julian Davion was oZicially crowned First Prince of the Federated
+Suns in a ceremony on the Periphery March capital of June.
+
+                                       Operation ERUPTIO
+                                                                                                                          11
+
+
+Return of the Republic
+
+After a year of rebuilding the RAF and raising new regiments, according to oZicial
+Republic records, Devlin Stone deactivated the Fortress Republic system at 1600 hours
+Terran Standard Time on 6 January 3149. On 8 January 3149, The Republic finally struck
+out from, the Republic Armed Forces arrived the worlds simultaneously on three diZerent
+worlds in the Free Worlds League's Augustine Alliance. The FWLM didn't engage these
+troops, but it was clear the Republic had returned. Operation SHOFAR consolidated the
+Republics position, attacking forces from Clan Jade Falcon on Lyons, and Clan Wolf on
+Castor.
+
+Arise, Paladin
+
+In 3146, Lt. Colonel Max Ergen was serving as the CO of the X Hastati Sentinels. He
+devised a strategy involving a series of hit and run raids across the borders on the Fortress
+Republic to destabilise the Republics enemies and give them a chance to break out and
+reclaim lost worlds in Prefecture X. The document came to Devlin Stones attention and
+in 3147, Devlin Stone appointed Ergen to the Council of Paladins. Devlin and Ergen
+worked on the plan together, expanding its scope far beyond far beyond Ergen's original
+plan to become, Operation ERUPTIO! Over the next two years, Paladin Ergen built up
+ERUPTIO's task force made of two separate armies, the 1st and 2nd Army Groups. On 5
+March 3149 Operations ERUPTIO launched.
+
+Prefecture X 3145
+
+Bearding the Dragon
+
+The world of Dieron has long been a point of contention for the Draconis Combine, since
+it became part of the Terran Hegemony. When the Star League fell, the Dragon acted to
+retake the world of Dieron and held it throughout the Succession Wars until in 3068 the
+Word of Blake seized the world as part of their Word of Blake Protectorate. After the fall of
+the Blakests, the world was made a part of the Republic of the Sphere in 3081, a constant
+
+                                       Operation ERUPTIO
+                                                                                                                          12
+
+
+point of contention between the Draconis Combine fanatics and the Republic. When the
+first Fortress Republic was established, Dieron was just outside the borders, and quickly
+became a target for invasion by the DCMS. The Draconis Combine, however, has
+underestimated what eZect 50 years of Republic rule would have on the populace of
+Dieron. The average Dieron citizen believed in the Republic, seeing them as heroes after
+liberating the world from the Word of Blake. No longer were these former citizens of the
+Republic going to accept the tyrannical regime of the Dragon.
+
+On 5 March 3149, the First Army group of Task Force ERUPTIO jumped from Altair to a
+pirate point in the Dieron system, while the Second Army group jumped to the Republic
+world of Fomalhaurt and then on to the less defended DCMS held world of Quentin. After
+a brutal and brief aerospace battle swept aside a DCMS aerospace squadron and assault
+DropShip, assets the First Army Group set down on Dieron at the San Martin Space Port.
+
+As the RAF forces moved towards Fortress Dieron, the Second Dieron Regulars, based at
+their barracks in Aldinga, scrambled to move against the advancing X Hastati. The first
+engagement occurred just outside Aldinga between the X Hastati, Bravo Company, 1st
+Battalion commanded by Captain Elizabeth "Liz" Getty, and the Second Dieron Regular's
+1st Battalion C Company "The Red Ring Stalkers". The X Hastati Bravo Company was an
+elite heavy formation and clearly out massed the Stalkers, but the Stalkers used their
+superior mobility to mount a mobile defence. Using classic hit and fade tactics, the
+Stalkers managed to cripple a RAF Avalanche, and severely damage a Shadow Cat II, but
+in return lost a Valkyrie, when it lost a leg, and a Vulture III when its knee was blown out
+by a gauss slug from a RAF Manganel. Taking heavy fire, the Stalkers were forced to retreat
+to Fortress Dieron.
+
+In Aldinga, spontaneous pro-Republic demonstrations broke out, as the people of Dieron
+showed their hatred of the Dragons tyrannical regime. DCMS "Pacifiers" were deployed
+to hold back the demonstration, but it soon devolved into a riot when the DCMS forces
+opened fire on the crowd. Running battles in the streets led the Warlord to order the
+Second Dieron Regulars "Dieron Raptors" Battle Armor Battalion to deploy to all major
+cities to fight back the people of Dieron.
+
+The Battle of Fortress Dieron
+
+First constructed by the Star League, this massive Fortress, built into Mount Shanyu, had
+seen many owners. The DCMS occupied the Fortress for centuries but when the Word of
+Blake took control of the facility that commenced a massive overhall of the facility. When
+the Word fell to the Republic, these secrets fell into the hands of Devlin Stone, who added
+on them even further.
+
+The Battle of Fortress Dieron opened with an advance by a X Hastati Battalion. Bravo
+Company held the middle of the line, led by Captain Liz Getty in her Lament, and awaited
+the signal to attack. A trio of cruise missiles launched from the RAF Duat-class DropShip,
+Oberon was that signal. The X Hastati opened fire at extreme range, firing energy weapons
+into the side of the Mountain and more cruise missiles, rained down huge explosions on
+the mountain side, but all this devastating firepower had little eZect on the mountain,
+other than to rattle and distract those inside, exactly what it was meant to do.
+
+                                       Operation ERUPTIO
+                                                                                                                          13
+
+
+As the side of the mountain lit of fire from the barrage, a wave of low flying aerospace
+fighters attacked. Dropping high explosive ordinance onto the mountain side, many were
+lost but bombs were not the only thing dropped. Four-seven squad, an elite strike team
+of Fides Battle Armor lead by Master Seargent Madeline Eve in her Purifier Battle Armor
+performed a text-book low altitude drop from a Troika aerospace fighter onto the
+mountainside. Once landed, they located a secret hatch, known only to the Republic,
+and entered the facility. With the signal that the strike team were inside, the X Hastati fell
+back.
+
+In a matter of minutes, the strike team had compromised the electronic systems of sector
+nineteen and cut of power to those turrets in that sector. As the power went down, Major
+Arisia Nadine led a charge towards the mountain of almost a Battalions worth of Fides
+Hover Maxim II APCs, loaded with Battle Armor squads, escorted by high speed
+BattleMechs. The deadly gauss rifle and quad PPC turrets were rendered useless, but the
+DCMS gunnery teams worked the LB-X Autocannon turrets by hand, to fire at the Maxim
+II APCs but could not stop their advance - the Maxim II APCs easily crossing over
+antipersonnel and vibro-mine fields. Tai-sho Gonzalez, the DCMS commander of the
+facility, ordered the BattleMechs of the Second Dieron, including the remaining Red Ring
+Stalkers of C Company, to sally out of the mountain and attack the Maxim II APCs, but by
+the time they had deployed, armored figures were scaling the mountain and entering the
+facility through the weapon turrets. With the battle lost, Tai-sho Gonzalez ordered the
+evacuation of the DCMS forces from Fortress Dieron.
+
+Contest of Honour
+
+Tai-shu Kambei Okamoto, Warlord of Dieron, was based at his command
+post at the Dragon's Roost. Upon hearing that Fortress Dieron, Okamoto
+marched his forces, the First Battalion, First Dieron regulars, towards the
+Iznakki Interplanetary SpacePort to board their DropShips and move to
+retake the fortress. Paladin Ergen has expected this. Taking Bravo
+Company from the X Hastati as his
+personal bodyguard, Paladin Ergen and a
+Battalion of X Triarii Protectors travelled by
+DropShips in a short suborbital hop, towards the space
+port. Once landed, they deployed to engage the Warlord before he could
+board his DropShips. As the two forces squared oZ the Warlord
+transmitted on an open channel a personal challenge, and Paladin Max
+Ergen accepted.
+
+While the X Triarrii engaged the First Dieron Regulars, Paladin Ergen in
+his Doloire, flanked by Captain Liz Getty and Bravo Company of the X
+Hastati, faced Warlord Okamoto in his Shiro and his personal command company. While
+the Hastati fought Okamoto's bodyguards, Ergen and Okamoto squared oZ, exchanging
+fierce weapon fire in a one-on-one duel of honour. Okamoto's Shiro got in close enough
+to deliver a devastating blow with his huge naginata-style blade, shearing oZ the Doloire's
+right arm, but in the last exchange, Okamoto's Shiro stumbled to one knee, placing the
+Shiro's head directly in line with Ergen's gauss-rifle, and in one single shot the Warlord
+was dead and his decapitated `Mech fell to the ground. In a desperate act of vengeance
+
+                                       Operation ERUPTIO
+                                                                                                                          14
+
+
+what remained of Okamoto's command company charged with reckless abandon, and
+were eZiciently cut down by the Hastati BattleMechs.
+
+                                                       [O?icial RAF gun camera footage of this entire
+                                                       battle was leaked to several news agencies
+                                                       across the Inner Sphere. Copies even made it
+                                                       into the Draconis Combine, where several
+                                                       Combine citizens were arrested and executed
+                                                       for position of such "seditious" material.
+                                                       Obviously, the Republic engineered this leak
+                                                       to break the moral of the DCMS, but it had the
+                                                       opposite e?ect, with many praising Okamoto
+                                                       for following the Bushido code even though it
+                                                       resulted in his death. - Clive Pearson]
+
+                                                       With the death of the Warlord, the remainder
+                                                      of the First Dieron Regulars mounted onto
+their DropShips and dusted oZ, burning for orbit and then the JumpPoint. The remaining
+forces of the Second Dieron and the Fortress Dieron garrison had fallen back to Tengu
+base, awaiting reinforcements. They expected the RAF to hunt them down after
+occupying the district capital, but on 29 March, they instead saw the contrails of the
+Republic DropShips boosting for orbit. Despite defeating the Dragon, Task Force ERUPTIO
+was on the move.
+
+Hit and run
+
+Operation ERUPTIO was never designed to be a strategy of planetary invasion, but rather,
+a series of hit and run attacks, targeting the forces of the Draconis Combine along the
+border between the Bengamin Military District and the Federated Suns Draconis March.
+This would allow the Federated Suns forces space and time to rally and retake these
+works. In this regard, their first mission has been a resounding success.
+
+While the First Army group was on Dieron, the Second Army Group had moved through
+Quentin, Towne, and Addicks, destroying strategic targets as they went. The XII Principes
+would hold oZ the planetary militia, while the XII Triarii would engage supply caches,
+communications and military infrastructure. As they went, the peoples of the former-
+Republic worlds revolted against their Draconis Combine oppressors. On Towne, the
+Second Fides gained control of the planets still-functional HPG and used it to broadcast
+disinformation and false reports to other Draconis Combine worlds.
+
+On 12 April, Second Army Group, landed on Ozawa, facing oZ against both the Ryuken-
+go and the First Ghost Regiment, forcing both DCMS regiments to retreat oZ world. On 19
+April the forces of the First Army Group arrived on Ozawa, and the two forces reformed
+into a single task force.
+
+March to Robinson
+
+Robinson was the district capital of the Federated Suns, Draconis March, until it was
+conquered by Kanrei Toranaga and the DCMS with the help of the famous Wolf's
+Dragoons. Departing Ozawa in early May, Task Force ERUPTIO proceeded through the
+
+                                       Operation ERUPTIO
+                                                                                                                          15
+
+
+Draconis Combine Bengamin Military District, via the worlds of Mara, Cartago and
+Olancha, continuing to target key military infrastructure and inciting uprisings against the
+Dragon's tyrannical rule. One they jumped to Clovis, Kanrei Toranaga, was convinced that
+the RAF were heading deeper into the Draconis Combine, even towards Luthien itself! He
+held his forces back, ready to respond, but Paladin Max Ergen's masterful deception had
+masked the real target. On 18 October, Task Force ERUPTIO, jumped from Lucerne to
+Robinson.
+The core of the First Army Group - the X Hastati Sentinals, X Principes Guards and X Triarii
+Protectors attacked the Robinson Standard BattleWorks industrialplex. While the X
+Hastati, including Bravo Company, drew out and fought oZ the fast moving `Mechs of the
+Ryuken-ni, the Principes and Triarii circled around the facility and attacked the Eighth
+Sword of Light. Paladin Ergen in his Doloire, personally destroyed the Eighth's
+commander, Tai-sa Lincoln Marovitch's Tenshi.
+The Second Army Group focused on liberating Beuller, Robinsons capital. The XI and XII
+Principes with the help of the Second Fides and RAF air power drover back the Seventh
+Sword of Light, the Warlord Tai-shu Kyuzu choosing to hold oZ the Republic forces and
+the rest of the DCMS forces boarded DropShips and fled the world.
+On November 25, Paladin Max Ergen declared the capital of the Draconis March
+liberated. In 3150, the First Army Group left Robinson, while the Second Army Group
+garrisoned the world and waited for the Federated Suns forces to arrive and reclaim their
+former world.
+
+Return to Terra
+
+Avoiding habited systems, the First Army Group returned to Terra, to rearm and refit. Here
+they took on new personnel and new units fitted with the latest and highly experimental
+Republic Institute of Strategic Combat (RISC) weapons and equipment. During their
+
+                                       Operation ERUPTIO
+                                                                                                                          16
+
+
+successful mission, Republic Forces has successfully reunited with the forces in the
+Republic Remnant, evacuating the former Exarch and republic hero, Damian Redburn,
+after he sustained injuries fighting against the Republics enemies, and returning him to
+Terra.
+[The true story of what happened with Damien Redburn appears to be far di?erent from
+this account. Sources inside the RAF state that Damien refused to believe Stone had
+returned and even attacked and imprisoned the first RAF forces set to the Remnant. It
+took the former Exarch, Jonah Levin, to deal with the situation. A few shots of Redburn
+being cut out of his Black Knight by Fides Battle Armor have surfaced. Even more
+mysteriously, after this, the Fideles were no longer observed in any RAF actions, and
+rumour is they all returned to New Earth, although the Fides regiments remained with the
+RAF. - Clive Pearsons]
+
+Taming the Wolf
+
+On 25 March, the Fifth and Ninth Wolf Battle Clusters had attacked the world of Callison.
+Star Colonel Krystal Vickers defeated Knight Ariana Zho in single combat, claiming her as
+a bondsman. Clan Wolf continued their advance claiming Marcus, Denebola, Castor and
+five more Republic Worlds.
+In March 3151, the newly re-equipped First Army Group struck the Clan Wolf held world
+of Gacrux, overwhelming the Bronze Kashik and 271st Wolf guard Assault Cluster. In early
+April the Second Army Group arrived on Shiloh and rendezvoused with the First Army
+Group and both forces, on 18 April, struck Phecda, defeating the XI Battle Cluster. Ergen
+and the First Army Group, then defeated the Steel Keshik and Nineteenth Wolf Guard
+Battle Cluster on Wing, cutting oZ most of Clan Wolfs supply lines in their push to Terra.
+
+                                       Operation ERUPTIO
+                                                                                                                          17
+
+
+In late April, a Clan Wolf counterattack began with the Wolves retaking Shiloh and
+defeating a detachment from the First Army Group. The defeated Bronze Keshik and 271st
+Wolf Guard Assault Cluster, with the assistance of the Green Keshik and Ninety-third
+cluster destroyed the XII Triarii to the last man. In May, Phecda fell to the Wolf
+counterattack, driving the XII Principes and Second Fides oZ world, back to the Republic.
+
+A Wing and a Prayer
+
+Paladin Max Ergen decided to make his last stand on Wing, at Port Wyvern. On June 12,
+Khan Alaric Ward sent his best troops, the Golden Keshik, the command trinary of Alpha
+Galaxy, led by Galaxy Commander Anastasia Kerensky and backed by the Third Wolf
+Guard Battle Cluster and 103rd Wolf Guard Striker Cluster. From orbit Anastasia issued a
+Batchall for the planet seeking single combat with Paladin Max Ergen. He of course
+accepted.
+On the Drake Rimelands, just outside the Port Wyvern Spaceport complex, Paladin max
+Ergen in his trusted Doloire, faced Galaxy Commander Anastasia Kerensky in her Savage
+Wolf Prime. Bravo Company of the X Hastati and Binary of Golden Keshik formed a circle
+of equals and in a brutal battle, in which Ergen gained an early upper hand, Kerensky
+managed to down the Paladin's Doloire in a savage strike to the rear, after feigning
+damage to her own `Mech. As the Paladin's `Mech fell, the Golden Keshik launched a
+savage attacked the X Hastati breaking the Batchall. Only a few of the Hastati `Mechs
+survived the battle, and Captain Liz Getty, hero of the Republic, was killed when her
+Lament's cockpit was destroyed by a Clan Wolf Tundra Wolf ER-PPC blast. Paladin Max
+Ergen was successfully med-evaced by the 1st Fides Defenders and escaped to return to
+the Republic along with the shattered remains if the X Hastati Sentinels.
+
+The Fall of Night
+
+What remained of the First and Second Army Groups returned to Terra along with an
+injured Paladin. The remaining worlds outside Terra fell to the Wolves, the Falcons and
+
+                                       Operation ERUPTIO
+                                                                                                                          18
+
+
+the Capellans, while Terra remained safe behind the, now contracted, Fortress Republic
+wall. Max Ergen soon returned to active duty and rebuilt the X Hastati, but soon the end
+would come.
+
+On 1 January 3151, the forces of Clan Wolf jumped into the Terran system and began the
+final assault against the Republic. 11 days later Clan Jade Falcon arrived. In a completely
+surprising move, neither Clan Wolf nor Jade Flacon showed any hostility to each other, as
+they had done in the past. Instead, they each chose diZerent targets on Terra. Clan Jade
+Falcon advanced on the heart of the Republic, Geneve itself, and in a desperate battle
+the Republic defended this last bastion of liberty.
+
+One hope for the Republic remained, the debt unpaid. Devlin sent messages carried by
+his most trusted Knights via the fastest JumpShips to the Federated Suns. First Prince
+Julian Davion had used the blood spilled by the Republic Forces to reclaim many of the
+worlds of the Federated Suns from the teeth of the Dragon, and now planned to retake
+New Avalon. We he received the handwritten letter from his friend and long-time ally,
+Devlin Stone, asking the Federated Suns to help its greatest ally in its darkest hour, Julian
+Davion, First Prince of the Federated Suns, said "No.".
+
+[The second hand-written note in the data pack delivered was a copy, not the original, of
+Devlin Stones letter to the First Prince. In it, he urged the Federated Suns to repay their
+debt and send aid and save the Inner Sphere from the Clans. "Now, First Prince, for the
+sake of all humankind, for the fate of the Inner Sphere, the Republic needs your help. If
+you do not answer this call, Terra may fall. If it does, the Clans will unite under an ilClan,
+and the entire Inner Sphere will burn". Space port records from the time do indicate that
+a Republic registered JumpShip did enter the Argyle system on 18 March 3151, where First
+Prince Julian Davion and the Princes Champion Eric Sandoval-Groell were planning the
+invasion of New Avalon. O?icial records have no record of any o?icial communication
+from the Republic to the Federated Suns. Calling in some old contacts I was able to
+confirm that a Knight of the Republic was seen in the AFFS command post. If it is true that
+the Prince refused the aid the Republic in its time of need, then Julian Davion has indeed
+bough shame to the entire Federated Suns, and dishonoured the fallen Republic Heroes
+that died on worlds like Robinson. - Cline Pearson]
+Paladin Max Ergen himself led the X Hastati in the defence of Geneve. Alongside the 122nd
+Militia, the X Hastati managing to inflict significant losses on the Falcons Alpha Galaxy,
+while enduring orbital bombardment from the Turkina's Pride in orbit above. A last
+desperate attack by the Republic Navy flagship, the Abundantia, managed to severely
+damage and drive away the Jade Falcon WarShip, but the battle was lost. The last of the
+X Hastati withdrew while the Jade Falcon BattleMechs of Rho Galaxy attempted to block
+their retreat. Only a few of the Hastati survived, including Max Ergen, but Stones
+Liberators reported that had evacuated Devlin Stone.
+
+                                       Operation ERUPTIO
+                                                                                                                          19
+
+
+On 14 April, at the last Republic fortress, code
+named Solitude, Devlin Stone surrendered the
+Republic of the Sphere to both Clan Jade Falcon
+and Clan Wolf, and then... they murdered him.
+The figure head of the Republic, the person who
+had defeated the Word of Blake and saved the
+Inner Sphere, and old man who had surrender,
+they killed him in cold blood, claiming he died of
+natural causes...
+After Clan Jade Falcon was defeated by Clan
+Wolf, and Alaric Ward declared himself IlKhan,
+wherever Devlin Stone was buried, I'm sure he
+was smiling in his grave, for not all was lost.
+Some Republic Forces, with the help of Hansen's
+Roughriders has escaped Terra in the final days.
+A determine few Paladins and Knights, who
+sought refuge in the stars with the people they
+once protected vowed that the fight was not yet
+over, and the dream would not die. Amongst
+them stood Max Ergen, one of the last Paladins of the Republic of the Sphere.
+[There have been reports of a large well-trained and equipped force of BattleMechs
+painted in plain grey attacking Wolf Empire worlds. Whether or not these are the forces of
+the former Republic is unclear, but they do seem to have a few Republic BattleMech
+designs. According to the limited reports from Terra, Devlin Stone surrendered all
+Republic forces to Khan Alaric Ward and Khan Malvina Hazen, and then conveniently died
+of natural causes on 25 May, just after Alaric declared himself IlKhan after defeating Clan
+Jade Falcon in a final trial. With the Fortress Republic wall still operational, these facts
+are impossible to verify but now the Inner Sphere is waiting to see what happens when
+the wall comes down again... - Clive Pearson]
+
+                                       Operation ERUPTIO
+                                                                                                                          20
+
+
+Combatants
+
+Republic of the Sphere
+
+X Hastati Sentinels
+
+As the only original member of the Sentinels from before the
+Blackout, the X Hastati is troubled by ghosts of the past.
+While a full seventy percent of the unit is composed of
+soldiers recruited after the creation of the Fortress, older
+veterans are stricken with survivor's guilt. The attitude has
+infected the whole unit, with most believing the entire
+collapse of the Republic was their fault.
+
+The X Hastati fights like they have something to prove. Their commander, Brigadier
+General Preston Mercer, works hard to help redirect his units' frustrations, but as their
+recent participation in DAMNATIO proved, nothing short of liberating the whole Republic
+will suZice to improve the X's attitude. [Sarna]
+
+CO: Brigadier General Preston Mercer
+
+Average Experience: Elite/Fanatical
+
+Force Composition: H/BM/R, H/CV/B, AS/W, BA/B
+
+Radom Assignment Table: Republic of the Sphere (Field Manual 3145)
+
+Special Command Abilities: Marching Fire*, Tactical Specialization/Attack
+
+Notes: Captain Liz Getty is the commanding oZicer of Bravo Company, 1st Battalion of
+the X Hastati. She pilots a Lament LMT-2R. After her company was attached to Paladin
+Max Ergen as his personal bodyguard on Dieron, her company often accompanied him
+into battle.
+
+                                    Bravo Company, 1st Battalion, X Hastati
+
+                                    Sentinels
+
+Special Command Ability -           1 Lance
+Marching Fire                       � Captain Elizabeth Getty - Lament LMT-2R
+
+Walking fire is a highly            � Master Seargent Kline - Archer ARC-9W
+
+specialised technique used by       � Seargent Green - Axman AXM-1N
+
+only the most elite forces to fire  � Seargent Cabrera - Rifleman RFL-8X
+
+in exact unison with every other    2 Lance
+unit.                               � Lieutenant (sg) Jalescu - Mangonel MNL-
+
+This ability can be used once per       3W
+scenario to allow the force to      � Seargent Bennet - Avalanche Prime
+declare and resolve all attacks     � Seargent Colt - Prefect PRF-1
+for one turn, before the enemy      � Seargent Brighton - Warhammer WHD-
+
+                                        10CT
+
+forces attacks are declared and     3 Lance
+
+resolved.                           � Lieutenant (sg) Easton - Shadow Cat II
+
+                                    � Seargent Guinness - Crusader CRD-7W
+
+                                    � Seargent Adams - SKW-2F Shockwave
+
+                                    � Seargent Burke - NH-2 Rook
+
+                          Operation ERUPTIO
+                                                                                                            21
+
+
+First Fides Defenders
+
+"They will seem strange. They have their own customs,
+inherited from their trainers. But they are strong. And they have
+unique...skills...that no other Republic soldier can match."
+-Devlin Stone 3149
+The Fides Defenders are a special forces regiment, who were
+trained by a force on known as the Fidelis, that report directly to
+Devlin Stone, operating outside the RAF chain of command.
+Their CO is a mysterious soldier known only as the "Custos", a
+giant of a man who appears to be of Clan Elemental lineage, albeit a very old one. The
+Fides have worked with Stone since the Jihad and are based on New Terra. They use
+specialised and unique tactics and have unique mannerisms.
+Their origins are <CLASSIFIED>
+CO: The "Custos"
+Average Experience: Elite/Fanatical
+Force Composition: L/BM/B, M/CV/B, BA/B
+Radom Assignment Table: Republic of the Sphere (Field Manual 3145)
+Special Command Abilities: Infiltrators [EA p. 120], Tactical Specialization/Combined
+Arms [EA p. 120].
+Notes: Fides forces often consist of Light BattleMechs (especially faster `Mechs such as
+the Roadrunner, Locust and Flea), Battle Armor Squads (Including Simeon, Purifier and
+Nighthawk) and Combat Vehicle transports (especially fast hover transports such as the
+Maxim II).
+
+                                       Operation ERUPTIO
+                                                                                                                          22
+
+
+Draconis Combine
+
+First Dieron Regulars
+
+The First remained on Dieron with a large amount of ISF "observers" within its ranks, due
+to it being former Warlord Katana Tormark's favored unit, and its relations with her
+replacement and its current commander.
+When the Republic launched Operation ERUPTIO against Dieron on March 5th, 3149,
+Dieron's Warlord, Tai-shu Kambei Okamoto, ordered the First to board their DropShips
+and reinforce the beleaguered Second at Fortress Dieron. As they moved towards the
+Iznakki Interplanetary SpacePort, the X Hastati Sentinels led by Paladin Max Ergen and X
+Triarii Protectors intercepted and defreated them, driving them oZ planet after Ergen
+killed Warlord Okamoto in single combat.
+[Sarna]
+CO: Tai-sa Shiro Watanabe
+Average Experience: Regular/Fanatical
+Force Composition: H/BM/C (Command Company), H/BM/R, H/CV/B (21st Dieron Heavy
+Armor), AS/W (1st Dieron Aerospace Wing), CI/B, BA/B (77th Dieron Infantry)
+Radom Assignment Table: Draconis Combine (Field Manual 3145)
+Special Command Abilities: None
+Notes: The First Dieron although oZicially under the command of Tai-sa Shira Watanabe,
+have become the personal command on the Dieron Warlord Tai-shu Kambei Okamoto.
+Okamoto has used the ISF to purge the First Dieron Regulars of all disloyal elements and
+deals with any hint of disloyalty to the Dragon with an iron fist. He pilots a Shiro SH-1V, a
+personal gift from the Coordinator.
+
+                                       Operation ERUPTIO
+                                                                                                                          23
+
+
+Second Dieron Regulars
+
+The Second Dieron Regulars can claim a heritage that
+goes back to the Alliance of Galedon and an equally
+ancient proto-state: the Dieron Federation. One of many
+twenty-fourth century proto-states in the region of space
+that in later centuries became known as the Draconis
+Combine, the Dieron Federation was persuaded to
+become a part of the Alliance of Galedon in 2310 by Shiro
+Kurita. As a part of the Alliance, the worlds of the Dieron
+Federation were required to provide a tithe of people from
+their population to New Samarkand for military training
+and indoctrination, with the first draft consisting of some
+three thousand men and women.
+
+[Sarna]
+
+CO: Tai-sa Harold Ryan
+
+Average Experience: Regular/Reliable
+
+Force Composition: M/BM/B, H/CV/B, AS/W, BA/B
+
+Radom Assignment Table: Draconis Combine (Field Manual 3145)
+
+Special Command Abilities: None
+
+Notes: During the battle of Dieron, the Second Dieron Regulars Battle Armor Battalion
+(the "Dieron Raptors") were assigned to "pacification" duties in Dierons Capital City to
+supress the Republic loyalist uprising, has they been stations in Fortress Dieron they may
+have repelled the Fides Battle Armor.
+
+The Red Ring Stalkers - C Company, First Battalion of the Second Dieron Defenders is
+commanded by Tai-i Yuki Tanaka. He pilots a Centurion CN-11-O B captured from the
+AFFS. It's a rental.
+
+The Red Ring Stalkers
+
+1 Lance
+
+� Tai-I Yuki Tanaka - Centurion CN11-O B
+� Kashira Jasper Sakura - Black Hawk
+� Gunsho Hajas - Vulture III*
+� Gunsho Varnell - Vulture III
+
+2 Lance
+
+� Chu-i Emilia Jonas - Venom
+� Gunsho Emi Volkov - Wight
+� Gunsho Heruzu - Wight
+� Gunsho Hal Respeth - Valkyrie* (then Wendigo)
+
+3 Lance
+
+� Chu-i Hideki Koto - Ghost
+
+� Gunsho Thad Mogami - Wolfhound
+
+� Gunsho Missy Hogun - Rokurokubi
+
+� Gunsho Arin Yamoto - Hitman
+
+*Destroyed at Aldington        Operation ERUPTIO
+
+                                                                                            24
+
+
+Ryuken-ni
+
+Ryuken-ni took part in the battles against the forces from the
+Draconis March led on an abortive invasion of the Combine by
+Duke Corwin Sandoval. In 3141 Ryuken-ni was campaigning on
+Barlow's Folly when a pair of Narukami Heavy Tanks from the
+regiment fought a notable rearguard action against the Fourth
+Federated Suns Lancers. The commander of Tachi Company,
+Tai-i Garron Toshido, was carrying his battalion commander in
+his 'Mech after hers had been destroyed and elements of the
+Fourth were in pursuit. The crews of the two Narukamis were
+as unwilling to risk injury to their battalion commander as
+Toshido was, and volunteered to serve as the rearguard; the two tanks destroyed a dozen
+of the Fourth's hovertanks as well as six BattleMechs before finally being overcome by
+AFFS battle armor
+[Sarna]
+CO: Tai-sa Hugo Vasquez
+Average Experience: Elite/Reliable
+Force Composition: M/BM/R, M/CV/B, M/AS/W, CI/B, BA/B, Art/L
+Radom Assignment Table: Draconis Combine (Field Manual 3145)
+Special Command Abilities: OZ Map Movement, Tactical Specialization/Combined
+Arms.
+Notes: The Ryuken-ni (ni=2 in Japanese) were stationed on Robinson to defend the
+Robinson Standard BattleWorks (RSBW) industrialplex, alongside the Eighth Sword of
+Light. Tai-sa Hugo Vasquez pilots a Wendigo, salvage from the elimination of Clan Nova
+Cat.
+
+                                       Operation ERUPTIO
+                                                                                                                          25
+
+
+Eighth Sword of Light
+
+The Eighth Sword of Light participated in the assault on
+Robinson in 3144. They fought against the 20th Avalon
+Hussars and alongside the 7th Sword of Light. The Eighth lost
+30% percent of their BattleMech regiment, their aerospace
+regiment lost 90% of its fighters, their infantry regiment was
+reduced to just a company, and their tank regiment lost an
+entire Battalion in the fighting.
+
+In July 3147, Federated Suns workers at the Robinson
+Standard BattleWorks' Atlas production line seized four half-
+finished Atlases and held a portion of the industrial complex
+hostage. This was the most extreme case of work stoppages and riots that were
+commonplace on Combine occupied worlds. Elements of the Eighth used well-placed
+fire to disable the partially armed 'Mechs and a battalion of infantry went through the
+complex eliminating the workers inside, whether or not they were involved in the incident.
+
+The Eighth was still stationed on Robinson in October 18, 3149 when Task Force ERUPTIO
+from the Republic of the Sphere jumped in-system. They, plus Ryuken-ni, were tasked
+with defending the Robinson Standard BattleWorks' against the X Hastati Sentinels, X
+Principes Guards and the X Triarii Protectors. The Ryuken were attacked from multiple
+sides and wilted under the assault, but the members of the Eighth fought like the
+Coordinator herself until their leader, Tai-sa Lincoln Marovitch, was downed. The Eighth
+then conducted a fighting withdrawal that heavily damaged the X Principes. By November
+25th, the Eighth and its sister units were driven from Robinson.
+
+[Sarna]
+
+CO: Tai-sa Lincoln Marovitch
+
+Average Experience: Veteran/Reliable
+
+Force Composition: H/BM/R, H/CV/B (77th Armor), M/AS/W (243rd Aerospace), CI/B, BA/B
+(Savage Dragons)
+
+Radom Assignment Table: Draconis Combine (Field Manual 3145)
+
+Special Command Abilities: Tactical Specialization/Defence
+
+Notes: The Eight Sword of Light are known for
+being a solid line unit, and were bought in to
+defend the Robinson Standard BattleWorks.
+They tend to let the enemy come to them,
+while the Ryoken-ni always take the fight to
+the enemy. Tai-sa Lincoln Marovitch often
+leads the BattleMech forces of the 8th from
+rear despite claiming to follow the Bushido
+code. He pilots a Tenshi R. 1 in 4 BattleMechs
+in the Eighth Sword of Light can be taken from
+the Federated Suns RAT.
+
+                                       Operation ERUPTIO
+                                                                                                                          26
+
+
+Clan Wolf
+
+Golden Keshik, Alpha Galaxy
+
+In 3150 the Golden Keshik, the Fourth Wolf Guard, and
+Third Wolf Guard Battle Clusters attacked Castor. They
+were faced by the XV Hastati Sentinels and the Second
+Fides Defender's. The Golden Keshik and Fourth Guards
+quickly overwhelmed the Fifth Fides Defender's,
+capturing several RISC-designed weapons and
+equipment systems. saKhan Anastasia Kerensky had
+the RISC equipment shipped to Gienah.
+The Golden Keshik, Third Wolf Guard Battle, and 103rd Wolf Guard Striker Clusters won
+the bid to take the planet of Wing. Anastasia Kerensky challenged Paladin Max Ergen to a
+Trial of Possession for the world. He accepted, and during the dual, Kerensky defeated
+him. The X Hastati Sentinels, infuriated, attacked the Golden Keshik. The other two
+Clusters landed and quickly overwhelmed the Sentinels and the X Triarii Protectors. The
+few Hastati Sentinels who survived withdrew from Wing.
+[Sarna]
+CO: Galaxy Commander Anastasia Kerensky
+Average Experience: Elite/Fanatical
+Force Composition: H/BM/T(c)
+Radom Assignment Table: Wolf Empire (Field Manual 3145)
+Special Command Abilities: Espirit de Corps, Assault Operations [EA p. 119]
+Notes: Galaxy Commander Anastasia Kerensky may be the greatest MechWarrior the
+Inner Sphere has seen since her brood-kin Natasha Kerensky. She pilots a Savage Wolf
+Prime.
+
+                                       Operation ERUPTIO
+                                                                                                                          27
+
+
+Playing the Operation ERUPTIO campaign
+
+The Operation ERUPTIO campaign follows the battles of Paladin Max Ergen, Captain
+Elizabeth "Liz" Getty and Bravo Company, X Hastati Sentinels. It can be played in a variety
+of diZerent ways from basic rules to more advanced campaign rules, as well as at
+diZerent scales. It can also easily be adapted to Alpha Strike.
+
+Scenario Play
+
+The simplest way to play the campaign is to just play each scenario individually,
+generating forces (or using the progenerated forces). In this case, there is no need to track
+objective points or damage to units, and after each battle you may decide to restore any
+lost units for the next game.
+
+Chaos Campaign
+
+Each of the Operation ERUPTIO scenarios are written in the form of Chaos Campaign:
+Touch Points, in three campaigns. At the start of each Chapter of the campaign, you start
+with 3000 WarChest Points. At the end of each Chapter, you may refresh the War Chest
+Points to 3000 before starting the next Chapter.
+
+Force Generation
+
+You should generate a Campaign force made up of three separate "company sized"
+forces as suggested below. In each scenario you usually take 33% (1/3rd) of your total
+Campaign Force. Between missions you can make repairs, reload ammo, train pilots, or
+purchase new units to replace destroyed ones.
+
+Games Sizes
+
+The Campaign TouchPoints are base around Company level (Scale 2) games (taking
+between 6-8 hours to complete).
+
+It is also possible to play through the campaign using Lance sized (Scale 1) forces (games
+of 2-3 hours). In this case simply divide the WarChest Points and all Objective Points by
+three.
+
+Campaign Length
+
+The campaign consists of 9 Touch Points in three chapters. You may wish to extend the
+campaign by adding two further random track scenarios between each Touch Point to
+bring the total scenarios per chapter to seven.
+
+Full Campaign Operations
+
+You may decide to play through the entire campaign using the full Campaign Operations
+rules. In this case assume an operational budget of 20% of the C-Bill Value of all the units,
+which can be used to purchase supplies.
+
+Aerospace and Artillery
+
+It you wish to add Aerospace or Artillery units to each force you can either employ the
+BattleField Support Points "Strike Cards", or use the rules as found in Total Warfare (4000
+BV per Company Aerospace [2 Units], 2000 BV per company Artillery [2 Units])
+
+                                       Operation ERUPTIO
+                                                                                                                          28
+
+
+DropShips, JumpShips and Travel Times
+
+You may decide to track the DropShips and JumpShips used by Operation: ERUPTIO. In
+such a case assign appropriate DropShips to each force, plus the Duat-class Oberon,
+Paladin Max Ergen's personal Transport. In such a campaign you may allow players to plot
+their own path through systems using their JumpShips.
+
+Scale 3 Campaigns
+
+Task Force ERUPTIO's First Army Group consisted of Battalions from the X Histati
+Sentinels, X Principes Guards and X Triarii Prorectors, as well as the 1st and 2nd Fides
+Defender's. This campaign can be adapted to much larger engagements using
+AlphaStrike, BattleForce or Strategic BattleForce (using Interstellar Operations: Battle
+Force).
+
+Scale 1                      Scale 2                      Scale 3
+8,000 BV per force           24,000 BV per force          72,000 BV per force
+
+X Hastati Sentinels (Elite)  X Hastati Sentinels (Elite)  X Hastati Sentinels (Elite)
+                             Bravo Company, Heavy
+One-Lance, Bravo             BattleMech Company           Heavy BattleMech
+Company.                                                  Battalion
+
+X Hastati Sentinels (Elite)  X Hastati Sentinels (Elite)  X Triarii Protectors
+                                                          (Veteran)
+Two-Lance, Bravo             Charlie Company, Heavy
+Company.                     BattleMech Company           Heavy BattleMech
+                                                          Battalion
+
+1st Fides Defender's         1st Fides Defender's         X Principes Guards
+(Elite)                      (Elite)                      (Regular)
+
+Hover Tank Lance             Veteran Combined Arms        Medium BattleMech
+                             Battalion                    Battalion
+Battle Armour Company (4
+units)                       Company of Hover Tanks       1st Fides Defender's
+                                                          (Elite)
+Lance Light BattleMechs      Battalion of Battle Armor
+                             (12 units)                   Veteran Combined Arms
+                                                          Battalion
+                             Company of Light
+                             BattleMechs
+
+                             Operation ERUPTIO
+                                                                                                               29
+
+
+Chapter 1 - Dragonslayers!
+
+TouchPoint 1 - Mother knows best
+
+Situation
+
+Outside Aldinga
+Dieron
+Draconis Combine
+5 March, 3149
+"It started innocuously enough, a chirp on a long-range sensor.
+
+   Tanaka was doing a slow detail scan of the area around him, looking for the infantry.
+He should at least be able to spot their blowers...but he couldn't. The chirp made him
+look up from his task, and then farther up, through his HUD at the distant horizon. Man-
+shaped silhouettes moved there.
+
+   BattleMechs.
+   "Look alive," he sent on the general Stalkers frequency.
+   "Reps?" Mogami asked.
+   Tanaka sighed. "No, the kanrei has come for a visit," he snapped. He cringed, knowing
+he shouldn't have let the words slip out. Real professional, his mother's voice told him."
+As Captain Liz Getty led Bravo Company, X Hastati Sentinels towards Aldinga, the
+garrison force, The Red Ring Stalkers - C Company, First Battalion of the Second Dieron
+Defender, moved to intercept them. Tai-i Yuki Tanaka realised his force was out tonned,
+but decided to mount a mobile defence, trying to disable a few of the RAF `Mechs.
+
+Game Setup
+
+Recommended Terrain: Rolling Hills.
+
+Arrange 4 mapsheets in a two-by-two pattern.
+Attacker (X Hastati Sentinels - Elite)
+The Attacker's for should be 1/3rd of the Campaign Force. The Attacker's force enters onto
+the table via the southern map edge at the start of turn one.
+Defender (Second Dieron Regulars - Regular)
+The Defender's force is 50% of the Attacker's forces BV and should be made up of one
+Company (1 Heavy Lance and two Light Lances). The defender sets up the Northern two
+mapsheets before the game begins.
+Note: You may wish to use the force list stated in the Combatants: Second Dieron
+Regulars section that reflects The Red Ring Stalkers as portrayed in the novella Shell
+Games.
+
+Warchest
+
+Track Cost: 300
+
+                                       Operation ERUPTIO
+                                                                                                                          30
+
+
+Optional Bonuses: None
+
+Objectives
+
+Forward March. 50% of the Attacker's for must exit from the Northern map edge. (300
+OP)
+Defend the Flanks. No more than 1/6th (2 Mechs in a Company) must be Crippled or
+Destroyed (300 OP)
+See them O@. 25% of the Defender's force must be Crippled or Destroyed.
+
+Special Rules
+
+Forced withdrawal is in eZect.
+Fall Back. If the Defender's force loses 25% of their units (by number), crippled or
+destroyed, they all retreat from any map edge.
+
+Aftermath
+
+After brushing aside the Second Dieron Regulars, Bravo Company of the X Hastati
+Sentinels moved to attack Fortress Dieron.
+
+                                       Operation ERUPTIO
+                                                                                                                          31
+
+
+TouchPoint 2 - The Dragons Lair
+
+Situation
+
+Fortress Dieron, Section 19
+Mount Shanyu, Dieron
+Draconis Combine
+18 March, 3149
+
+"Nadine knelt atop the hover APC's top armor, sensors focused on the mountain. Her
+comm system chirped with a retransmitted signal, and she clanged the gauntlet of her
+armor against the metal beneath her. The hovercraft's fans screamed into high as the
+driver brought the power up. The APC skittered like hot butter in a pan as it picked up
+speed.
+
+   Behind her, enough APCs for a battalion screamed to life.
+
+   All of them charged into the teeth of the Fortress's defenses."
+
+Captain Liz Getty's Bravo Company, X Hastati Sentinels stood well out of weapon range
+and rained fire upon the mountain side, while Cruise Missiles from the Duat-Class
+DropShip Oberon fell from the sky. RAF aerospace assets blitzed the mountain side, a
+secretly deployed a Fides intrusion team who were able to hack the power systems and
+shut down the grid to all of the Fortresses turrets in Section 19. They then signalled their
+success.
+
+On receiving the signal Major Arisia Nadine of the 1st Fides Defender's gave the go
+command and a company of Maxim II Hovertanks loaded with Battle Armor and flanked
+by fast moving light BattleMechs stormed the mountain!
+
+Game Setup
+
+Recommended Terrain: Rolling Hills, Mountains.
+
+Arrange 4 mapsheets in a two-by-two pattern. The two southern maps should be rolling
+hills. The two northern maps should be Mountain (Large Mountain mapsheet or use
+Foothills).
+
+Place 10 Weapons Turret Bunker counters on the two most northern mapsheets. 7 are
+PPC/Gause Rifle Turrets that have no power. 3 are LB-10X Turrets, which have no power
+but can be fired manually.
+
+Place a token at the centre of the two norther mapsheets to represent the entrance to the
+Mech-Hanger
+
+Attacker (1st Fides Defender's - Elite)
+
+The Attacker's for should be 1/3rd of the Campaign Force. The Attacker's force enters onto
+the table via the southern map edge at the start of turn one. It should consist of 12 Maxim
+II Hover tanks, 4 squads of Purifier Battle Armor, 4 Squads of Simeon Battle Armor and 4
+squads of Nighthawk Battle Armor. The force is flanked by 12 light BatttleMechs, all of
+which should have a Walk movement of no less than 8.
+
+Defender (Second Dieron Regulars - Regular)
+
+                                       Operation ERUPTIO
+                                                                                                                          32
+
+
+The Defender's force is 50% of the Attacker's forces BV, and should be made up of one
+Company (1 Heavy Lance and two Light Lances). The defender enters the map at the start
+of turn 2, deploying from the Mech Bay hex.
+
+Note: You may wish to use the force list stated in the Combatants: Second Dieron
+Regulars section that reflects The Red Ring Stalkers as portrayed in the novella Shell
+Games. If so, you may use the surviving forces from TouchPoint 1, replacing any lost
+Mechs from with Wendigo's.
+
+Warchest
+
+Track Cost: 300
+
+Optional Bonuses: None
+
+Objectives
+
+BREACH! Enter at least 50% of bunkers on the table with Battle Armor Units (300 OP)
+
+Hack the feed. Enter a bunker with a Nighthawk Battle Armor and take control of the
+turret (300 OP)
+
+See them O@. 25% of the Defender's force must be Crippled or Destroyed.
+
+Special Rules
+
+Forced withdrawal is in eZect.
+
+BREACH! If one of the Attacker's Battle Armor units enters a hex containing a Weapons
+Turret Bunker, remove this unit from the game - it has entered the Fortress.
+
+Hacking the feed. The Nighthawk squads are carrying sophisticated hacking equipment.
+If they enter a Weapons Turret Bunker they may take control of the bunker (restoring
+power) 3 complete turns after entering it.
+
+LB-10X Turrets. 3 of the Weapon Turret Bunkers have LB-10X Autocannons and a
+Gunnery of 5 (reduced due to manual aiming). Due to the lack of power these weapons
+can either fire (they start loaded), reload, or change facing. They may only perform one
+of these actions per turn. If a Battle Armor Squad enters the Weapons Turret Bunker it is
+disabled (alternatively you may elect to place a squad of 7 infantry in the bunker than
+need to be killed).
+
+Fall Back. If the Defender's force loses 25% of their units (by number), crippled or
+destroyed, they all retreat from the north map edge.
+
+Taking the mountain. 6 turns after the completion of the BREACH! objective the fortress
+evacuates. Place one Naginata BattleMech (Piloted by Fortress Dieron's Commander Tai-
+sho Gonzalez, Piloting 2, Gunnery 3). This Mech must retreat by the northern map edge.
+
+Aftermath
+
+Once the BattleArmor had breached the Fortress, Nighthawk Battle Armor carrying with
+hacking equipment took control of the bases computers. The DCMS forces had no option
+but to retreat.
+
+                                       Operation ERUPTIO
+                                                                                                                          33
+
+
+TouchPoint 3 - Duel of Honor
+
+Situation
+
+Near Iznakki Interplanetary Spaceport
+Dieron
+Draconis Combine
+18 March, 3149
+"Konnichi wa, Tai-shu Okamoto," a man's voice said.
+
+   Okamoto looked into his HUD as the Shiro's battle computer found the transmitting
+'Mech. It was a Doloire amid the Tenth Hastati 'Mechs.
+
+   Okamoto smiled. Exactly as he'd predicted.
+   "You have me at a disadvantage," he replied in English.
+   "I am Paladin Max Ergen," the Doloire's MechWarrior sent.
+   "Ah," Okamoto said. He knew of no Paladin by that name, but that didn't surprise him.
+He'd already known these forces were from behind the Fortress Republic Wall; it made
+sense that new leaders would have risen as older ones fell from favor."
+Paladin Max Ergen requisitioned Captain Liz Getty's Bravo Company as personal
+bodyguards to face oZ against the Dieron Warlord Tai-shu Okamoto. As Bravo company
+engaged the Tai-Shu's command company, the Warlord and the Paladin engaged in a
+deadly but honourable duel... to the death.
+
+Game Setup
+
+Recommended Terrain: Desert Air Base.
+Arrange 4 mapsheets in a two-by-two pattern.
+Attacker (X Hastati Sentinels- Elite)
+The Attacker's for should be 1/3rd of the Campaign Force. The Attacker's force enters onto
+the table via the southern map edge at the start of turn one. It should consist of 12
+BattleMechs. In addition the player may deploy Paladin Max Ergen in his Doloire Prime.
+Defender (Warlords Command Company, First Dieron Regulars - Veteran)
+The Defender's force is 75% of the Attacker's forces BV. The defender enters the map by
+the northern map edge. The Defender's force should consist of one Company of 12
+BattleMechs (Assault, Heavy and Medium). In addition, the Defender deploys Warlord
+Tai-shu Okamoto in his Shiro SH-1V (Elite. Gunnery 2, Piloting 3. SPA. Stand Aside, Melee
+Master)
+
+Warchest
+
+Track Cost: 300
+Optional Bonuses: None
+
+                                       Operation ERUPTIO
+                                                                                                                          34
+
+
+Objectives
+
+Two Shall Enter, one shall leave. Paladin Max Ergen must destroy Tai-shu Okamoto's
+Shiro SH-1V (300 OP)
+CHARGE! 100% of the enemy force must be destroyed (300 OP)
+Watch the Flanks. 50% of the X Hastati Sentinels must be functional (not crippled or
+destroyed).
+
+Special Rules
+
+Forced withdrawal is in eZect only for the X Hastati Sentinels. The Warlords command
+company have the eZect of the Espirit de Corps and are not aZected by Forced
+Withdrawal. Neither Paladin Max Ergen or Warload Okamato are eZected by Forced
+Withdrawal,
+Duel of honour. BattleMechs may not target Max Ergen's Doloire or Warlord Okamato's
+Shiro, these two units may only target each other. The turn after either one is destroyed,
+this restriction is lifted.
+
+Aftermath
+
+With the Warlord defeated by Paladin Max Ergen, the First Dieron flee the planet, while
+the remains of the Second Dieron flee to secret bases in the wood. Rather than stay to
+secure the world, Task Force ERUPTIO mounts up and heads for Robinson!
+
+                                       Operation ERUPTIO
+                                                                                                                          35
+
+
+Chapter 2 - Ride to Robinson
+
+TouchPoint 1 - Raiding Cartago
+
+Situation
+
+DCMS Supply Cache
+Cartago
+Draconis Combine
+4 September, 3149
+As the First Army Group travelled through the Benjamin Military District of the Draconis
+Combine they set about destroying valuable resources and military equipment.
+
+Game Setup
+
+Recommended Terrain: Rolling Hills.
+Arrange 4 mapsheets in a two-by-two pattern.
+Place 10 supply dump tokens on the mapsheet, each should be at least 3 hexes form any
+map edge and 3 hexes from each other.
+Attacker (X Hastati Sentinels- Elite)
+The Attacker's for should be 1/3rd of the Campaign Force. The Attacker's force combat
+drops onto the table via the southern map edge at the start of turn one. It should consist
+of 12 BattleMechs.
+Defender (Cartago Planetary Militia- Regular)
+The Defender's force is 75% of the Attacker's forces BV. The defender enters the map by
+the northern map edge. The Defender's force should consist of at least one Company of
+12 BattleMechs (Medium or Light) and one Company of Combat Vehicles.
+
+Warchest
+
+Track Cost: 300
+Optional Bonuses:
+-150 Droning On. In this mission Captain Liz Getty has a Lament LMT-2D piloted by a
+Veteran (Gunnery 3, Piloting 4) MechWarrior, while she sits in a Drone Remote Control
+Secondary Cockpit controlling a Lich (at no additional BV).
+
+Objectives
+
+Let them burn. The 10 supply dumps must be destroyed by the end of turn 8.
+Retreat! 50% of the enemy force must be crippled or destroyed, they will then retreat
+from any map edge (300 OP)
+Watch the Flanks. 75% of the X Hastati Sentinels must be functional after turn 8. (not
+crippled or destroyed).
+
+                                       Operation ERUPTIO
+                                                                                                                          36
+
+
+Special Rules
+
+Forced withdrawal is in eZect.
+Combat Drop. Before the game write down a mapsheet and hex number for each of the
+Hastati BattleMechs. At the start of turn 1 place the Hastati BattleMechs in that hex at
+altitude 3. They may fire with a +3 to hit and be fired on by enemy units with a +5 to hit. At
+the end of turn 1 they land. Make a Piloting Skill Roll for each BattleMech. If successful,
+the unit lands and acts normally from next turn. For each 1 margin of Failure (MoF) the
+BattleMech scatters in a random direction 1d6 x MoF hexes and falls from a height equal
+to the MoF. If it scatters oZ the map it is destroyed.
+Supply Dumps. Each supply dump is a level 1 heavy building with 90 CF. When destroyed
+roll 1d6. On a 5 or 6 it contains ammo and detonates in a 3 hex radius area of eZect attack
+doing 40 (0 hexes)/ 30 (1 hex)/ 20 (2 hexes)/ 10 (3 hexes) damage in 5-point clusters.
+Times up! The scenario ends after 8 turns, and the Hastati breakoZ and retreat to their
+DropShip.
+
+Aftermath
+
+Next stop - Robinson!
+
+                                       Operation ERUPTIO
+                                                                                                                          37
+
+
+TouchPoint 2 - Rocking around the Ryuken-ni
+
+Situation
+
+North of the Robinson Standard BattleWorks industrialplex
+Robinson
+Draconis Combine
+23 October, 3149
+As the X Triarii covertly circled around the RSBI, the X Hastati made an obvious advance
+from the north drawing out the rapid Mechs of the Ryoken-ni.
+
+Game Setup
+
+Recommended Terrain: Badlands/Desert.
+Arrange 4 mapsheets in a two-by-two pattern.
+Attacker (X Hastati Sentinels - Elite)
+The Attacker's for should be 1/3rd of the Campaign Force. The Attacker's force combat
+drops onto the table via the northern map edge at the start of turn one. It should consist
+of 12 BattleMechs. The Attacker may also field Paladin Max Ergen in his Doloire Prime.
+Defender (Ryoken-ni - Veteran)
+The Defender's force is 50% of the Attacker's forces BV. The defender enters the map by
+the southern map edge. The Defender's force should consist of at least one Company of
+12 BattleMechs (Heavy, Medium or light - all with at least a Walk of 5.)
+
+Warchest
+
+Track Cost: 300
+Optional Bonuses:
+-100/Missile Cruise Missile Strike. The Attacker may launch an oZ-board Cruise Missile
+50 from the Duat-class Dropship Oberon. It arrives in one turn and can be targeted at a
+hex either via normal artillery fire (TO:AR) or by use of TAG. This ability may be used 3
+times.
+-50 Droning On. In this mission Captain Liz Getty has a Lament LMT-2D piloted by a
+Veteran (Gunnery 3, Piloting 4) MechWarrior, while she sits in a Drone Remote Control
+Secondary Cockpit controlling a Celerity (at no additional BV).
+
+Objectives
+
+March Forward. 50% of the Attacker's force must exit the Battlefield by the southern
+edge of the map sheet by turn 8 (300 OP)
+Retreat! 75% of the enemy force must be crippled or destroyed, they will then retreat
+from any map edge (300 OP)
+Watch the Flanks. 75% of the X Hastati Sentinels must be functional after turn 8. (not
+crippled or destroyed).
+
+                                       Operation ERUPTIO
+                                                                                                                          38
+
+
+Special Rules
+
+Forced withdrawal is in eZect.
+After this mission the X Histati may not expend any support points to reload, repair or heal
+MechWarriors.
+
+Aftermath
+
+While Bravo Company defeated the Ryuken-ni, the Triarii Protectors attacked the 8th
+Sword of Light's rear. As elements of the 8th Turned to face the Triarii, the X Hastati were
+able to isolate the 8th Sword of Light command company and attack.
+
+                                       Operation ERUPTIO
+                                                                                                                          39
+
+
+TouchPoint 3 - Beheading the Dragon
+
+Situation
+
+Robinson Standard BattleWorks industrialplex
+Robinson
+Draconis Combine
+23 October, 3149
+As the 2nd and 3rd Battalion of the 8th Sword of Light turned to defend against the advance
+of the X Triarii, the DCMS forces failed to realise the X Hastati had broken through the
+Ryoken-ni and were marching through the RSBW industrialplex straight towards the
+DCMS command company.
+
+Game Setup
+
+Recommended Terrain: Urban/City.
+
+Arrange 4 mapsheets in a two-by-two pattern.
+
+Attacker (X Hastati Sentinels- Elite)
+The Attacker's for should be 1/3rd of the Campaign Force. The Attacker's force enters onto
+the table via the northern map edge at the start of turn one. It should consist of 12
+BattleMechs. In addition, the Attacker may deploy Paladin Max Ergen in his Doloire Prime.
+Defender (8th Sword of Light Command Company, First Dieron Regulars - Veteran)
+
+The Defender's force is 75% of the Attacker's forces BV. The defender deploys at the start
+of the game anywhere on the southern two mapsheets. The Defender's force should
+consist of one Company of 12 BattleMechs (Assault, Heavy and Medium). In addition,
+the Defender deploys Tai-sa Lincoln Marovitch in a Tenshi.
+
+Warchest
+
+Track Cost: 300
+
+Optional Bonuses:
+
+-100/Missile Cruise Missile Strike. The Attacker may launch an oZ-board Cruise Missile
+50 from the Duat-class Dropship Oberon. It arrives in one turn and can be targeted at a
+hex either via normal artillery fire (TO:AR) or by use of TAG. This ability may be used 3
+times.
+
+-50 Droning On. In this mission Captain Liz Getty has a Lament LMT-2D piloted by a
+Veteran (Gunnery 3, Piloting 4) MechWarrior, while she sits in a Drone Remote Control
+Secondary Cockpit controlling a Celerity (at no additional BV).
+
+Objectives
+
+He's playing with his food again. Paladin Max Ergen must destroy Tai-sa Lincoln
+Marovitch in his Tenshi (300 OP)
+
+Retreat! 75% of the enemy force must be crippled or destroyed, at which point they
+retreat (300 OP)
+
+                                       Operation ERUPTIO
+                                                                                                                          40
+
+
+Watch the Flanks. 50% of the X Hastati Sentinels must be functional (not crippled or
+destroyed).
+
+Special Rules
+
+Forced withdrawal is in eZect. Neither Paladin Max Ergen or Tai-sa Lincoln Marovitch are
+eZected by Forced Withdrawal.
+Duel of honour. BattleMechs may not target Max Ergen's Doloire or Tai-sa Lincoln
+Marovitch's Tenshi, these two units may only target each other. The turn after either one
+is destroyed, this restriction is lifted.
+
+Aftermath
+
+With the world of Robinson secure, the First Army Group and X Hastati returned to Terra
+to rebuild the force ready for its final challenge.
+
+                                       Operation ERUPTIO
+                                                                                                                          41
+
+
+Chapter 3 - Their Darkest Hour
+
+TouchPoint 1 - Taming the wolf
+
+Situation
+
+Clan Wolf Supply Dump
+Gacrux
+Former Republic Remanent World
+14 March, 3150
+As the First Army Group hit the Wolf Empire's supply depot defended by forces consisting
+of the Bronze Kashik and 271st Wolf guard Assault Cluster. Hoping to use the same
+successful cavalry raid tactics used against the Draconis Combine forces, but this time
+the enemy had teeth!
+
+Game Setup
+
+Recommended Terrain: Badlands/Desert.
+Arrange 4 mapsheets in a two-by-two pattern.
+Place 10 supply dump tokens on the mapsheet, each should be at least 3 hexes form any
+map edge and 3 hexes from each other.
+Attacker (X Hastati Sentinels- Elite)
+The Attacker's for should be 1/3rd of the Campaign Force. The Attacker's force combat
+drops onto the table via the southern map edge at the start of turn one. It should consist
+of 12 BattleMechs. The Attacker may include Paladin Max Ergen in his Doloire.
+The player may exchange up to four of his RAF BattleMechs for RISC technology upgrades
+in the same weight class (with no eZect on BV).
+Defender's (Wolf Empire Bronze Keshik and 271st Wolf guard Assault Cluster -
+Veteran)
+The Defender's force is 100% of the Attacker's forces BV. The defender deploys anywhere
+on the map at the start of the game. The Defender's force should consist of at least three
+Stars of BattleMechs (A command Star from the Bronze Kashik and two Stars from the
+271st Wolf guard Assault Cluster) and a Star of Battle Armor. The command Star should
+include Star Captain Roark in his Warhammer IIC 8. (Elite. Gunnery 2, Piloting 3, SPA
+Human TRO [Mech], Blood Stalker).
+
+Warchest
+
+Track Cost: 300
+Optional Bonuses:
+Finally, a Worth Opponent (+300) Star Captain Roark pilots a Cygnus. (Legendary.
+Gunnery 1, Piloting 2, SPA Human TRO [Mech], Blood Stalker, Tactical Genius).
+
+                                       Operation ERUPTIO
+                                                                                                                          42
+
+
+Objectives
+
+Let them burn. The 10 supply dumps must be destroyed before 50% of the Attacker's
+force are crippled or destroyed. (300 OP)
+Retreat! 50% of the enemy force must be crippled or destroyed, they will then retreat
+from any map edge (300 OP)
+Zellbrigen. Paladin Max Ergen should defeat the Star Commander in his Warhammer IIC
+8. (300 OP)
+Fall Back! If 50% of the Attacker's force is crippled or destroyed, they must retreat from
+the southern map edge.
+
+Special Rules
+
+Forced withdrawal is in eZect.
+Combat Drop. Before the game write down a mapsheet and hex number for each of the
+Hastati BattleMechs. At the start of turn 1 place the Hastati BattleMechs in that hex at
+altitude 3. They may fire with a +3 to hit and be fired on by enemy units with a +5 to hit. At
+the end of turn 1 they land. Make a Piloting Skill Roll for each BattleMech. If successful,
+the unit lands and acts normally from next turn. For each 1 margin of Failure (MoF) the
+BattleMech scatters in a random direction 1d6 x MoF hexes and falls from a height equal
+to the MoF. If it scatters oZ the map it is destroyed.
+Supply Dumps. Each supply dump is a level 1 heavy building with 90 CF. When destroyed
+roll 1d6. On a 5 or 6 it contains ammo and detonates in a 3 hex radius area of eZect attack
+doing 40 (0 hexes)/ 30 (1 hex)/ 20 (2 hexes)/ 10 (3 hexes) damage in 5-point clusters.
+Zellbrigen. Wolf Empire forces will follow Clan Honour Level 3. Star Captain Roark of the
+Bronze Keshik will immediately challenge Paladin Max Ergen to single combat. Of course,
+the Paladin accepts.
+Spoils of War. If the Defender's Force retreats and any supply dumps remain, the
+Attacker may gain 100 WarChest Points per undestroyed Supply Dump.
+
+Aftermath
+
+After destroying several of the Wolf Empire supply caches, the Clan Wolf forces launch a
+deadly counterattack, spearheaded by Alpha Galaxies Golden Keshik and the greatest
+MechWarrior in the Inner Sphere, Galaxy Commander Anastasia Kerensky.
+
+                                       Operation ERUPTIO
+                                                                                                                          43
+
+
+TouchPoint 2 - One shall stand, and one shall fall...
+
+Situation
+
+Outside Port Wyvern
+Wing
+Former Republic Remanent World
+28 June, 3150
+"My name is Galaxy Command Anastasia Kerensky, of the Golden Keshik, Alpha Galaxy.
+With what forces do you defend this world?"
+"Me! I Paladin Max Ergen, of the Republic of the Sphere First Army Group will defend this
+world, alone, with my Doloire. Now come and get me you Clan bitch!"
+As Alpha Galaxy, Clan Wolves finest fighting force arrived on the planet of Wing, Paladin
+Max Ergen knew he had one chance to win, bet everything, winner takes all!
+
+Game Setup
+
+Recommended Terrain: Badlands/Desert.
+Arrange 4 mapsheets in a two-by-two pattern.
+Circle of Equals. Taking it in turns each player should place one of his BattleMechs onto
+the table 12 hexes from the centre and at least 1 hex apart. The Attacker's forces deploy
+to the north mapsheet, the Defender's Forces Deploy to the south. Finally place Natasha
+Kerensky's Savage wolf 10 hexes south of the centre of the map and place Paladin Max
+Ergen's Doloire 10 hexes north of the centre.
+Attacker (Golden Keshik - Elite)
+The Attacker's force is 125% of the Defender's forces BV. The Attacker may include Galaxy
+Commander Anastasia Kerensky in her Savage Wolf Prime.
+Defender (X Hastati Sentinels- Elite)
+The Defender's force should be 1/3rd of the Campaign Force. The Defender may include
+Paladin Max Egran in his Doloire.
+The Defender may exchange up to four of his RAF BattleMechs for RISC technology
+upgrades in the same weight class (with no eZect on BV).
+
+Warchest
+
+Track Cost: 300
+Optional Bonuses:
+None
+
+Objectives
+
+Zellbrigen. Paladin Max Ergen should defeat Anastasia Kerensky in her Savage Wolf (300
+OP)
+
+                                       Operation ERUPTIO
+                                                                                                                          44
+
+
+Fight them back! The Attacker must Cripple or Destroy at least 50% of the Attacker's
+units.
+
+Fall Back! If 50% of the Attacker's force is crippled or destroyed, they must retreat from
+the southern map edge. At least 25% must survive and escape (300 OP)
+
+Special Rules
+
+Forced withdrawal is in eZect.
+Zellbrigen. Wolf Empire forces will follow Clan Honour Level 2. If Anastasia Kerensky has
+defeated her honourable opponent she will withdraw, and will not attack any unit unless
+she is attacked or Zellbrigen is broken.
+Duel of the fates. Only Anastasia Kenernsky's and Max Ergens `Mechs may move or
+engage in battle until one is defeated. At this point if Max Ergen is victorious, the Golden
+Keshik withdraws. If Anastasia Kerensky is successful, then the Defender's forces attack
+in an attempt to rescue the Paladin from becoming a Bondsman.
+Search and Rescue. If Paladin Max Ergen's Mech is defeated, 4 Maxim II Hover Craft from
+the 1st Fides carrying Simeon Battle Armor enter the field. If one of them enters the hex of
+the downed Doloire the Paladin is rescued. Clan Wolf forces will not attack the Maxims
+if they are engaged in a Zellbrigen duel but will attack if Zellbrigen is broken.
+
+Aftermath
+
+The defeat on Wing almost shattered the X Histati leaving Captain Liz Getty and many
+others dead. However, when Anastasia Kerensky inspected the fallen Doloire she found
+no sign of the Paladin.
+
+                                       Operation ERUPTIO
+                                                                                                                          45
+
+
+TouchPoint 3 - Boldly they rode and well
+
+Situation
+
+Geneve
+Terra
+Republic of the Sphere
+5 March, 3151
+
+                                         Cannon to right of them,
+
+                                          Cannon to left of them,
+
+                                         Cannon in front of them
+
+                                         Volleyed and thundered;
+
+                                    Stormed at with shot and shell,
+
+                                        Boldly they rode and well,
+
+                                          Into the jaws of Death,
+
+                                           Into the mouth of hell
+
+                                           Rode the six hundred
+
+Geneve had fallen. The BattleMechs of Clan Jade Falcon fly over the walls, and all around
+the ceremony on innocence drowns... The order is given to evacuate the city. Stones
+Liberators and the X Hastati Sentinels must escort Exarch Devlin Stone to the final
+bastion of last resort, Solitude.
+
+[Note - you may wish to run this TouchPoint after completing The Hornets Nest p. 130,
+IlClan]
+
+Game Setup
+
+Recommended Terrain: City.
+
+Arrange 4 mapsheets in a two-by-two pattern.
+Attacker (X Hastati Sentinels, 1st Fides Defender's - Elite)
+The Attacker's for should be 1/3rd of the Campaign Force. The Attacker may include
+Paladin Max Egran. For this final battle, Devlin Stone has gifted Max Ergen his own
+BattleMech - the Atlas II "Phantom". The Attacker deploys from the northern edge of the
+map.
+
+The player may exchange up to four of his RAF BattleMechs for RISC technology upgrades
+in the same weight class (with no eZect on BV).
+
+Defender (Second Falcon Jaegers, Gamma Galaxy - Elite)
+
+The Defender's force should be 150% of the Attacker's force and consist of at least 4 Stars
+of Clan `Mechs. Half of this force (2 Stars) should deploy on the southernmost
+mapsheets before the scenario begins. The other half of the force deploy from the
+northern map edge at the start of turn 3, along with the Chingis Khan Malvina Hazen in
+her Shrike "Black Rose".
+
+                                       Operation ERUPTIO
+                                                                                                                          46
+
+
+Warchest
+
+Track Cost: 300
+Optional Bonuses:
+-100 By dawns early light. The battle takes place at
+the dawn of 5 March. Use the Dawn/Dusk
+environmental eZect from TO:AR.
+-200 Stones Liberators. The Attacker's force
+includes and additional Supernova 5, and a Malice
+(Veteran. Gunnery 3, Piloting 4) that deploy to the
+southern map edge at the start of turn 1.
+
+Objectives
+
+Fight them back! The Attacker must Cripple or
+Destroy at least 50% of the Defender's units (300
+OP).
+Escape! 50% of the Attacker's force must exit from the southern edge of the map. This
+includes any Cripple units if Forced Withdrawal (300 OP).
+To fight another day! Paladin Max Ergen must exit from the southern edge of the map
+(300 OP)
+
+Special Rules
+
+Forced withdrawal is in eZect.
+Bring me his head. Any Clan Jade Falcon `Mech within short range of Paladin Max Ergen
+must attack him instead of other targets.
+Search and Rescue. If Paladin Max Ergen's Mech is defeated, 4 Maxim II Hover Craft from
+the 1st Fides carrying Simeon Battle Armor enter the field. If one of them enters the hex of
+the downed Doloire the Paladin is rescued.
+
+Aftermath
+
+The Republic has fallen... the Paladins and Knights have lain down their swords... or have
+they? In a final desperate mission, Hansen's Roughriders manage to escape Terra
+carrying with them Paladin Max Ergen and the survivors of the Republic Armed Forces.
+The must seek out a new path in the stars, while keeping the Republic alive in their
+hearts...
+Paladin Max Ergen will return...
+
+                                       Operation ERUPTIO
+                                                                                                                          47
+
+
+Annex 1: Heroes of the Republic
+
+Paladin Max Ergen
+
+Paladin. Republic of the Sphere
+Heroic. [Gunnery 1 / Piloting 2]
+Born in 3105 to a former Federated Suns family
+that emigrated to the Republic of the Sphere when
+it was founded, Max Ergen has always led a
+military career, inspired by his grandfather to
+serve. His grandfather, Lucius Ergen, was a PoW on
+Kittery and served in the Kittery Defenders
+alongside Devlin Stone against the Word of Blake.
+Max's father, Peter Ergen, served in the Victoria
+Wars where he was killed in action by the
+Capellans.
+Max enrolled in the Sandhurst Academy in
+England, Terra and was posted as a Lieutenant to
+the VII Triarii before securing a promotion to
+Captain of Bravo Company, 1st Battalion in the X
+Hastati. While deployed on Epsilon Eridani, Major
+Hudson's BattleMech took a Gause round to the
+head, Ergen took charge of the force and led it to victory over Buhl's Blessed Order.
+Finally promoted to Lt. Colonel of the X Hastati after the Blessed order was defeated (and
+his predecessor was removed from his post), Max excelled in the roll, forming the X
+Hastati into an elite fighting unit.
+He drew up plans for limited, quick, cavalry raids outside the Fortress Wall surrounding
+Prefecture X, to throw the Republics enemies oZ-guard. A newly "thawed" Devlin Stone
+took notice of this ambitious plan, and after meeting the Lt. Colonel Max Ergen, made
+him a Paladin of the Republic, giving him the task of planning Operation ERUPTIO!
+Max Ergen's one flaw is his tendency to place himself at the tip of the spear, and to seek
+out the enemies' commanders. "The easiest way to defeat an enemy is to chop oZ its
+head."
+Paladin Max Ergen pilots a new Doloire which he has named "Guinevere" which he uses
+in the Prime variant in most missions.
+Special Pilot Abilities: Stand-Aside [1], Dodge [2], Tactical Genius [3]
+
+                                       Operation ERUPTIO
+                                                                                                                          48
+
+
+Captain Elizabeth "Liz" Getty
+
+Bravo Company, 1st Battalion, X Hastati
+Sentinels, Republic of the Sphere
+Elite. [Gunnery 2 / Piloting 3]
+Liz Getty graduated from Sandhurst one month
+before Gray Monday. Her first actions as a
+Lieutenant/junior grade, in the X Principes
+Guards was riot control... but her calm
+demeanour and iron resolve to complete her
+missions earned her a reputation as a rock
+steady soldier of the Republic. She soon earned
+promotion to Lieutenant in the Principes before
+being transferred to Captain of Bravo Company,
+1st Battalion, X Hastati Sentinels in 3143. Her
+total insistence at being called Elizabeth, not
+Liz at the academy, earned her the call sign
+"Liz" and now she has to put up with it...
+Captain Liz Getty pilots a Lament LMT-2R, although she is also checked out as a Drone
+Pilot for the Revenant, Lich and Celerity systems often using the Lament LMT-2D with its
+experimental Drone Control System.
+Special Pilot Abilities: Drone Jocky*, Inspiring Leadership
+
+    Special Pilot Ability - Drone Jockey [1 Point]
+    Whenever this MechWarrior is piloting a Drone (e.g. Revenant, Celerity and Lich) from a Drone
+    Control Console, of Drone Control Console Secondary Cockpit, they do not receive the +1 to
+    Gunnery and Piloting skill rolls.
+
+                                       Operation ERUPTIO
+                                                                                                                          49
+
+
+Major Arisia Nadine
+
+CO: 1st Fides Defenders, Republic of the Sphere
+Heroic [Battle Armour Gunnery 1, AntiMech 2]
+Elite [Battle Mech - Gunnery 2, Piloting 3]
+Elite [Soldier - Small Arms 2]
+
+"Only a fool is unconcerned before battle, but a true
+warrior knows concern for the precursor of fear.
+And fear is a weapon like any other."
+-Major Nadine, 3149
+
+Major Arisia Nadine started life as a war orphan on
+the streets of new Terra. She was taken in by the
+mysterious Custos and trained by the Fidelis, where
+she <REDACTED>. She is fanatically loyal to the
+Devlin Stone, the Republic of the Sphere and the Fidelis, but when the Fidelis broke ranks
+with the Repulic after <REDACTED> she decided to stay with the 1st Fides Defenders. She
+is a master of combined arms and cross discipline training.
+
+Major Arisia Nadine most often used Simian Battle Armor, but is quite happy to choose
+any tool in the box to suit the needs of the battle.
+
+Special Pilot Abilities: Combined Operations Training* [1], Secondary Training*
+(Soldier, MechWarrior) [2], Urban Guerilla [3]
+
+   Special Pilot Ability - Combined Operations Training [1 Point]
+   Whenever this MechWarrior is commanding a formation that has a mixture of BattleMechs,
+   Vehicles and Infantry they gain a +1 Initiative.
+
+     Special Pilot Ability - Secondary Training (Select Type) [1 Point per area]
+     This pilot has trained in a secondary profession. When rolling skills randomly determine the skill
+     based on one experience level less than their primary profession. In a battle, if forced to eject
+     they may enter and take over another unit on the field. Examples include: MechWarrior, Combat
+     Vehicle (Driver/Gunner), AeroSpace Pilot, Anti-Mech Infantry, Battle Armor, Doctor, Admin,
+     DropShip Pilot, JumpShip Navigator etc
+
+                                       Operation ERUPTIO
+                                                                                                                          50
+
+
+Annex 2: Enemies of the Republic
+
+Tai-i Yuki Tanaka
+
+                   CO, C-Company "The Red Ring Stalkers", 1st
+                   Battalion, 2nd Dieron Regulars
+
+                   Veteran. [Gunnery 4, Piloting 3]
+
+                   Tanaka is not quite sure how he ended up at the CO
+                   of a company. His disarming manner and good
+                   humour allow him to act as an eZective leader, even
+                   though he has been known to tell the occasional
+                   white lie to bolster moral. Although he appears as a
+                   loyal warrior for the Dragon, he is far from a fanatic,
+                   nor does he follow the tenets of the Bushido code.
+                   In his words, "I just do my job, and get the job done."
+                   His mother is, however, very proud of him.
+
+                   Tai-i Yuki Tanaka pilots a salvaged Centurion CN-11-
+                   O B captured from the AFFS. It's a rental.
+
+                   Special Pilot Ability - Inspiring Leadership [1]
+
+Tai-shu Kambei Okamoto
+
+Warlord of Dieron, Draconis Combine
+
+Heroic [Gunnery 3, Piloting 2]
+
+A shrewd political operator Okamoto outwardly
+displays the characteristics of the perfect
+Bushido Warrior. Behind closed doors, he is a
+political schemer who works social advantage
+wherever he can, often at the cost of others. He
+has managed to gain the favour of the dreaded ISF
+and has used their agents to root out any disloyalty
+to the Dragon (or conjure some up) in the First and
+Second Dieron Warriors. He is an inspiring leader,
+who can turn his soldiers into fanatics either by the
+strength of his character or by the threats of the
+ISF.
+
+Tai-shu Kambei Okamoto pilots a Shiro, gifted by the Co-ordinator Vincent Kurita shortly
+before his assassination, which he had nothing to do with... and the installation of
+Warlord Toranaga's "puppet" Yori Kurita, after which he was promoted to Warlord.
+
+Special Pilot Abilities: Inspiring Leadership [1], Melee Specialist [1], Swords Man [2],
+Cluster Hitter [2]
+
+                   Operation ERUPTIO
+                                                                                                     51
+
+
+Tai-sa Lincoln Marovitch
+
+CO: 8th Sword of Light, Draconis Combine
+Elite. [Gunnery 2 / Piloting 3]
+There are leaders who will go down in
+history for their tactical genius and their
+leadership skills, but Lincoln Marovitch will
+not be one of them. He's greatest skill is
+political toadying, always being in the right
+place, always saying the right thing to
+appease the Warlords and the ISF.
+Although he makes a good show of
+following the Bushido code, he will happily
+break it to gain advantage on the field of
+battle. Even in his drew, he plays at being a
+traditional samurai.
+When the 8th Sword of light were tasked with taking Robinson in 3144, he held back his
+forces allowing the 7th Sword of Light to take on the hardest battles, but then sweeping
+in at the end, and even then, the 20th Avalon Hussars managed to destroy 90% of his
+fighters and 30% of his BattleMechs.
+Marovitch is now quite content in his prolonged garrison duty of Robinson alongside the
+Ryoken-ni, who's own CO has little time for Marovitch, having bested his heavier forces
+in several wargames.
+Marovitch's preferred tactics in battle are to take one from the LCAF playbook, push
+forward with your biggest Mechs while the Commanding OZicer looks on from the rear.
+Tai-sa Lincoln Marovitch pilots a giant Tenshi R, an appropriate BattleMech for his ego.
+He particularly likes using the ELRM's to fire from the rear of his force.
+Special Pilot Abilities: Oblique Attacker [1], Range Master (Long) [2]
+
+                                       Operation ERUPTIO
+                                                                                                                          52
+
+
+Galaxy Commander Anastasia Kerensky
+
+Galaxy Commander, Golden Keshik, Alpha Galaxy
+
+Legendary [Gunnery 0, Piloting 0]
+
+Perhaps the greatest MechWarrior of the DarkAge,
+Anastasia is a TrueBorn Clan Warrior from Clan Wolf-
+In-Exile. Her gene mother was the equally legendary
+Natasha Kerensky, and although her gene father is
+unknown, some have suggested it was the former
+Khan of Clan Wolf-in-Exile, Phelan Ward.
+
+Throughout the Dark Age, Anastasia fought on many
+worlds, first as a Clan warrior where she won her
+blood name, not by nomination but through a Grand
+Melee followed by a series of trials. Sidelined and
+disillusioned with Clan Wolf-in-Exile she left the
+clan, posing as an Inner Sphere mercenary under the
+name of Tassa Kay.
+
+She returned to using her real name and brutally
+wrested control of the Steel Wolves mercenary group from Kal Raddik in 3133, before
+gutting the group and reforming as the Wolf Hunters in 3135. The Wolf hunters faced oZ
+against many foes, including Tara Campell on Northwind, and even defeated Alaric Wolf,
+taking his as a captive, torturing him, making him a Bondsman, and then mysteriously
+releasing him. She even at one point tried to invade Terra.
+
+On their next encounter in 3143 Alaric defeated her, but not until she had killed his lover
+Verena Wolf. Despite this, Alaric took her first as a bondsman, and then released her
+making her the Galaxy Commander of Alpha Galaxy (After Anastasia defeated all
+opponents in a Trial of Position).
+
+Galaxy Commander Anastasia Kerensky pilots a Savage Wolf Prime that she has named
+Omega.
+
+Special Pilot Abilities - Human TOR (Mech) [1], Blu@* [2], Combat Intuition [3],
+Sharpshooter [4]
+
+      Special Pilot Ability - BluC [2 Points]
+      The MechWarrior knowns how to read their opponent and bluW, either in the direction of
+      movement or to feign greater injury to the `Mech, luring the opponent in, to gain a decisive
+      advantage. Enemies rarely fall for this twice.
+      Once per scenario, when this unit is due to move, you may instead move this unit last after all
+      opponents and friendly units.
+      This ability many also only be used once against an opponent and can never be used again
+      against the same opponent, even in future battles.
+
+                                       Operation ERUPTIO
+                                                                                                                          53
+
+
+Chingis Khan Malvina Hazen
+
+Khan of Clan Jade Falcon
+
+Legendary [Gunnery 1, Pilot 0]
+
+Some consider her the greatest Jade Falcon Warrior
+who has ever lived, who will lead Clan Jade Falcon to
+ultimate victory over all her enemies and claim the
+title of IlClan. and then slaughter all those who dare
+oppose her. Although, only those who follow her
+Mongol Doctrine believe this. The rest of the Inner
+Sphere, and even some of her own Clan (in secret),
+believe she is a sadistic monster.
+
+Malvina is ultimately a creation of Clan life. The
+ultimate warrior, a blade honed by her Falconer and
+then set lose on the Inner Sphere by Khan Jana Pryde,
+in what become known as the Jade Falcon Desant.
+Jana hoped she would die in battle, but Galaxy
+Commander Beckett Malthus manipulated the
+situation hoping himself to one day become Khan.
+Only her saner brother, Alek Hazen kept her
+monstrous nature in check, but when he died on Skye
+at the hands of Anastasia Kerensky in 3134, nothing
+would stop Malvina letter the Inner Sphere burn, starting with those who had tried to
+manipulate her.
+
+In 3135, she killed Khan Jana Pryde, in an epic duel on the hull of her flagship before
+crashing the WarShip, Emerald Talon, into the city below on Sudeten, wiping out most of
+Jana's loyal followers. When Beckett Malthus tried to betray her in 3145, realising he'd
+lost control, she killed him with her own blade.
+
+Now she leads Clan Jade Falcon in their finest hour, against the Republic of the Sphere
+to take Terra. Never one to disappoint, Malvina went straight for the throat of the Republic
+and attacked Geneve.
+
+She is, however, far from just an insane mad woman some portray her as. A Tactical
+Genius and Legendary MechWarrior, she has studied all her enemies in detail - ready to
+kill them, one-by-one. When she realised Paladin Max Ergen has entered the battle for
+Geneva she decided to tick one more name of her list.
+
+Khan Malvina Hazen pilots a modified Shrike, she calls the Black Rose.
+
+Special Pilot Abilities: Human TRO (Mech) [1], Melee Specialist [1], Blood Stalker [2],
+Melee Master [2], Tactical Genius [3]
+
+                                       Operation ERUPTIO
+                                                                                                                          54
+
+
+Annex 3: Random Assignment Tables
+
+[From Field Manual 3145]
+
+                                       Operation ERUPTIO
+                                                                                                                          55
+
+
+Operation ERUPTIO
+                                                                                  56
+
+
+Operation ERUPTIO
+                                                                                  57
+
+
+Annex 4: RISC BattleMechs
+
+After the X Hastati returned to Terra to rearm and rebuild, they were provided with
+several BattleMechs integrating the latest in RISC (Republic Institute of Strategic
+Combat) technologies.
+These included:
+
+    � RISC Advanced Point Defense System
+    � RISC Emergency Coolant System
+    � RISC Heat Sink Override Kit
+    � RISC Hyper Laser
+    � RISC Laser Pulse Module
+    � RISC Repeating TSEMP
+    � RISC Super-Cooled Myomer
+    � RISC Viral Jamers
+[IO:AE p. 85-89]
+The following new BattleMech variants are included:
+    � Lament LMT-2X RISC
+    � Warhammer WHM-10X RISC
+    � Rifleman RFL-8X RISC
+    � Marauder II MAD-6X RISC
+
+                                       Operation ERUPTIO
+                                                                                                                          58
+
+
+Operation ERUPTIO
+                                                                                  59
+
+
+Operation ERUPTIO
+                                                                                  60
+
+
+Operation ERUPTIO
+                                                                                  61
+
+
+Operation ERUPTIO
+                                                                                  62

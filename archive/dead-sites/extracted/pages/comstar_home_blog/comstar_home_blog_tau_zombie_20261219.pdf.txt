@@ -1,0 +1,136 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2023/10/tau-zombie.pdf
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_tau_zombie_20261219.pdf
+TITLE: tau-zombie.pdf
+
+TRO Infantry
+
+Tau Zombie (WOB)
+
+Notable Unit: Manei Domini "tau Zombie" Attack Squad
+Tech Base (Rating): Inner Sphere (F/X-X-F)
+Transport Weight: 0.5
+Equipment:
+
+         Primary Weapon: 2 Mauser 1200 lSS Small Standard (E)
+         Secondary Weapon: 4 Heavy Support Laser Medium Support (E)
+
+                  Number per Squad: 4
+                  Crew: 1
+         Field Gun/Artillery:
+                  Tons/Crew Per Gun:
+                  Ammo Per Gun:
+         Armor: Word of Blake Standard Infantry Kit
+         XCT Training: N
+         AntiMech Kit: Y
+         Paramedics: 0
+Battle Value: Base 125 BV (Regular Gunnery 4/AntiMech 5 - 125 BV)
+Notes: None
+Beast Mount: None
+
+Platoon Type (Specialty): Foot (None)
+         Ground MP: 1
+         Jump/VTOL MP: 0
+         Prohibited Terrain: Water (any)
+
+Platoon Size (Troopers per Squad/Squads per Platoon): 6 (6/1)
+Armor Divisor: 3
+
+To-Hit Modifier:
+
+Maximum Weapon Damage: (vs Conventional Infantry )
+
+Damage: Primary (Max 0.6 per trooper) - 1.2/Secondary - 5.88
+                                                                                                                                                                    21 X
+                                                                                                                                                            20 X
+                                                                                                                                                    19 X
+                                                                                                                                             18 X
+                                                                                                                                     17 X
+                                                                                                                             16 X
+                                                                                                                     15 4
+                                                                                                             14 4
+                                                                                                     13 4
+                                                                                             12 3
+                                                                                      11 3
+                                                                              10 2
+                                                                      9 2
+                                                              8 2
+                                                      7 1
+                                              6 1
+                                       5 0
+                               4 0
+                       3 0
+               2 0
+       1 0
+0 -1
+
+                                                                                                                                                                      30 X
+                                                                                                                                                                29 X
+                                                                                                                                                           28 X
+                                                                                                                                                     27 X
+                                                                                                                                               26 X
+                                                                                                                                         25 X
+                                                                                                                                    24 X
+                                                                                                                              23 X
+                                                                                                                        22 X
+                                                                                                                  21 X
+                                                                                                             20 X
+                                                                                                       19 X
+                                                                                                 18 X
+                                                                                           17 X
+                                                                                      16 X
+                                                                                15 X
+                                                                          14 X
+                                                                    13 X
+                                                               12 X
+                                                         11 X
+                                                   10 X
+                                              9 X
+                                        8 X
+                                  7 X
+                            6 8
+                      5 6
+                 4 5
+           3 4
+     2 3
+1 1
+
+
+Battle Value Calculations for Tau Zombie (WOB)                              1
+Defensive Battle Rating Calculation:                                        ------------
+Base Target Movement Modifier:                                              1
+                                                                            3
+Target Movement Modifier:                                6 x 1.5 x 1 x 3 =
+Damage Divisor:                                          2 x 5.32 =         27
+Cybernetics Implants Defensive Battle Rating:
+                                                                            10.64
+         Number of troopers x 1.5 x TMM x DD + Implants
+                                                                            69.4
+Offensive Battle Rating Calculations:
+Primary Weapon Battle Rating:                                               0
+                                                                            0.48
+         Mauser 1200 lSS                                                    96.048
+                                                                            ------------
+Secondary Weapon Battle Rating:                                             177.768
+         Heavy Support Laser                                                0.54
+
+                                                         4 x 17.35 =        122.99
+                                                                            1.68
+Field Guns/Artillery: Battle Rating                                         1
+                                                                         x  ------------
+                                                                            1
+Cybernetic Implant Weapon Battle Rating:                                    125
+
+Anti-Mech BV:
+
+Weapon Battle Rating:                                    177.768 x 0.54 =
+Speed Factor:                                            27 + 95.99 =
+Weapon Battle Rating x Speed Factor:
+
+         95.99
+Defensive BR + Offensive BR:
+Cybernetic Implant Battle Value:
+Base Unit Type Modifier:
+
+Total Unit Type Modifier:
+Final BV:

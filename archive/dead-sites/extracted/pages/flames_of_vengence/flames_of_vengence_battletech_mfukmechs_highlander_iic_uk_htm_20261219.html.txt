@@ -1,0 +1,201 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/HIGHLANDER%20IIC%20%20UK.htm
+WAYBACK CAPTURE: 20030120195731
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_highlander_iic_uk_htm_20261219.html
+TITLE: HIGHLANDER IIC (UK)
+
+BattleMech Technical Readout
+Type/Model: |
+HIGHLANDER IIC (UK) |
+Tech: |
+Clan / 3050 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+90 tons |
+Chassis: |
+Standard |
+Power Plant: |
+270 XL Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+3 Standard Jump Jets |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Standard |
+Armament:
+1 Gauss Rifle
+8 Medium Pulse Lasers
+1 LRM 20 w/ Artemis IV
+1 ER Small Laser
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+HIGHLANDER IIC (UK) |
+Mass: |
+90 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+138 pts Standard |
+0 |
+9.00 |
+Engine: |
+270 XL |
+10 |
+7.50 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+3 |
+|
+|
+Heat Sinks: |
+16 Double [32] |
+12 |
+6.00 |
+(Heat Sink Loc: 2 LA, 1 LT, 1 RT, 1 LL, 1 RL)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA |
+15 |
+.00 |
+Armor Factor: |
+272 pts Standard |
+0 |
+17.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+29 |
+43 |
+|
+Center Torso (Rear): |
+|
+14 |
+|
+L/R Side Torso: |
+19 |
+28/28 |
+|
+L/R Side Torso (Rear): |
+|
+9/9 |
+|
+L/R Arm: |
+15 |
+29/29 |
+|
+L/R Leg: |
+19 |
+37/37 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Gauss Rifle |
+RA |
+1 |
+16 |
+8 |
+14.00 |
+(Ammo Loc: 2 RA)
+2 Medium Pulse Lasers |
+LA |
+8 |
+|
+2 |
+4.00 |
+6 Medium Pulse Lasers |
+RT |
+24 |
+|
+6 |
+12.00 |
+1 LRM 20 w/ Artemis IV |
+LT |
+6 |
+12 |
+7 |
+8.00 |
+(Ammo Loc: 2 LT)
+1 ER Small Laser |
+HD |
+2 |
+|
+1 |
+.50 |
+3 Standard Jump Jets: |
+|
+|
+|
+3 |
+6.00 |
+(Jump Jet Loc: 1 LT, 1 RT, 1 CT)
+TOTALS: |
+|
+41 |
+|
+73 |
+90.00 |
+Crits & Tons Left: |
+|
+|
+|
+5 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+18,909,655 C-Bills |
+Battle Value: |
+2,797 |
+Cost per BV: |
+6,760.69 |
+Weapon Value: |
+5,555 / 5,414 (Ratio = 1.99 / 1.94) |
+Damage Factors:     |
+SRDmg = 68; MRDmg = 44; LRDmg = 13 |
+BattleForce2: |
+MP: 3J,    Armor/Structure: 7/5 |
+|
+Damage PB/M/L: 9/8/2,    Overheat: 2 |
+|
+Class: MA,    Point Value: 28 |
+|
+Specials: if |

@@ -1,0 +1,216 @@
+SOURCE: http://flames-of-vengence.co.uk:80/battletech/MFUKMechs/HYDRA.htm
+WAYBACK CAPTURE: 20020505063140
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_hydra_htm_20261219.html
+TITLE: HYDRA
+
+BattleMech Technical Readout
+Type/Model: |
+HYDRA |
+Tech: |
+Clan / 3055 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+70 tons |
+Chassis: |
+Standard |
+Power Plant: |
+280 XL Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 Large Pulse Lasers
+2 Machine Guns
+1 Ultra AC/20
+1 LRM 5
+1 ECM Suite
+1 TAG
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+HYDRA |
+Mass: |
+70 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+107 pts Standard |
+0 |
+7.00 |
+Engine: |
+280 XL |
+10 |
+8.00 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+17 Double [34] |
+12 |
+7.00 |
+(Heat Sink Loc: 2 LA, 2 RA, 1 LL, 1 RL)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+211 pts Ferro-Fibrous |
+7 |
+11.00 |
+(Armor Crit Loc: 6 LT, 1 CT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+22 |
+32 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+L/R Side Torso: |
+15 |
+23/23 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+11 |
+22/22 |
+|
+L/R Leg: |
+15 |
+28/28 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Large Pulse Laser |
+RA |
+10 |
+|
+2 |
+6.00 |
+1 Machine Gun |
+RA |
+0 |
+100 |
+2 |
+.75 |
+(Ammo Loc: 1 LT)
+1 Large Pulse Laser |
+LA |
+10 |
+|
+2 |
+6.00 |
+1 Machine Gun |
+LA |
+0 |
+|
+1 |
+.25 |
+1 Ultra AC/20 |
+RT |
+7 |
+10 |
+10 |
+14.00 |
+(Ammo Loc: 2 RT)
+1 LRM 5 |
+LT |
+2 |
+24 |
+2 |
+2.00 |
+(Ammo Loc: 1 LT)
+1 ECM Suite |
+LT |
+0 |
+|
+1 |
+1.00 |
+1 TAG |
+HD |
+0 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+36 |
+|
+75 |
+70.00 |
+Crits & Tons Left: |
+|
+|
+|
+3 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+14,243,224 C-Bills |
+Battle Value: |
+1,855 |
+Cost per BV: |
+7,678.29 |
+Weapon Value: |
+3,018 / 3,018 (Ratio = 1.63 / 1.63) |
+Damage Factors:     |
+SRDmg = 45; MRDmg = 29; LRDmg = 14 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 5/4 |
+|
+Damage PB/M/L: 7/5/3,    Overheat: 0 |
+|
+Class: MH,    Point Value: 19 |
+|
+Specials: ecm, tag |

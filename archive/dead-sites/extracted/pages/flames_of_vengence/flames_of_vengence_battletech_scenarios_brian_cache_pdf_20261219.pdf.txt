@@ -1,0 +1,55 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/scenarios/Brian%20Cache.PDF
+WAYBACK CAPTURE: 20030514191913
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_scenarios_brian_cache_pdf_20261219.pdf
+TITLE: Flames of Vengence file: battletech/scenarios/brian%20cache.pdf
+
+Brian Cache
+
+Deep in the Periphery a previously untouched Brian Cache has been discovered. It is unknown whether
+this was left by unknown Clan forces, or dates as far back as the Star League.
+The only thing known about it is that since the cache was created the climate on the world has changed
+dramatically and the area around the cache is now a frozen waste that is constantly ravaged by
+electromagnetic storms.
+
+Force Composition
+
+The BPV available for each side is 10,000 points and the only limitation is that no Aerospace or VTOLs
+may be used.
+
+Maps
+
+Any 2 maps may be used but they must be positioned long edge to long edge.
+
+Deployment
+
+The 2 sides have blundered into each other during a snowstorm and as such each unit may be placed
+within 6 hexes of each sides starting edge. The problem is that the units may not actually be where they
+think they are. After placing all of the `Mechs you must roll a d6 to discover which way the Mech is really
+facing (use the falling over chart) and another d6 to find out how far in that direction they have moved
+(Battle Armour only rolls for the direction they move). If this removes a unit from the board then place it on
+the furthest hex that it can be placed on in the direction indicated (stacking rules apply, re-roll if two `Mechs
+would end up sharing the same hex).
+
+Special Rules
+
+The weather plays a large part in the planets recent history and has the unfortunate effect of disrupting
+electronic equipment. This means that in addition to Active Probes of all sorts not working at all, Targeting
+Computers can only be used on targets within 10 hexes and NARCs only work within 15 hexes (the firing
+system that is trying to lock onto the NARC must be within 15 hexes of the target) and that TAG and
+Artemis systems do not work at all due to the diffraction effect of the snow.
+
+The stormy conditions also mean that anything over 5 hexes distant has an additional +1 to hit, anything
+over 10 hexes has a +2 to hit and over 15 hexes has a +3 to hit. There is no firing at over 20 hexes.
+
+Once in a while though the storm clears for a few moments and normal sighting rules apply. This happens
+if either player rolls a 2 or 12 for their initiative.
+
+The cold conditions also make all water frozen and act like paved areas for movement restrictions.
+
+In addition to this all Heat Sinks work at 150% capacity (rounded down). This is a change to the normal
+rules for cold weather as the temperature is so low and the storm so fierce that the heatsinks are
+dissipating heat at a rapidly increased rate.
+
+Victory Conditions
+
+Victory will go to the first player to destroy or disable all of the opponents' forces.

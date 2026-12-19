@@ -1,0 +1,311 @@
+SOURCE: https://comstar.home.blog/2020/12/01/a-chaos-campaign-guide-to-tukayyid/
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_post_a_chaos_campaign_guide_to_tukayyid_20261219.html
+TITLE: A Chaos Campaign Guide to Tukayyid – ComStar
+
+Skip to content
+ComStar
+BattleTech A Game of Armoured Combat
+Menu
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+A Chaos Campaign Guide to Tukayyid
+Posted on December 1, 2020 January 12, 2021 by Stuart Marsh
+This article is a supplemental to the Battle of Tukayyid Book from Catalyst and is designed to give some advice on how to go about run a two player game as well as integrating the full force building rules set from Total Warfare from other Chaos Campaign books. You will need a copy the Battle of Tukayyid Book alongside this guide as well as the free Chaos Campaign Rulebook. These guidelines also refer to Total Warfare, the Clan Invasion Box Booklet, the BattleMech Manual and the Chaos Campaign Rulebook
+Developers Note: This system uses Battle Value rather than the simplified force building/battlefield support Point system detailed in The Battle of Tukkayid.
+a-chaos-campaign-guide-to-tukayyid-v-1.2-3 Download
+Force size and TO&E Construction
+This guide is designed to explain how to run a Chaos Campaign on Tukkayid with an Expected Track Force Size of a Clan Nova (5 OmniMechs and 5 Points of Elementals) vs 3 ComStar Level II’s. The means a Campaign Force Size of 2 Clan Trinaries (1 Trinary of Elemental Battle Armor and 1 Trinary of OmniMechs and 9 ComStar Level II’s.)
+Clan Forces
+The Clan Campaign Force should include 3 Stars of BattleMechs (15 in total) and 3 Stars of Elementals (15 Points in total – each point has 5 Elementals). The total BV of the clan force should be no more than 54,000 BV.
+There are some following guidelines for selecting forces. Consult the Battle of Tukayyid book for suggestions of units for each Clan.
+Clan forces must be at least 2/3rds OmniMechs (no more than one Star of Second Line Clan Mechs)
+All Clan OmniMechs much be purchased by default in the Prime configuration. (They can be reconfigured to other configurations before each Track).
+All Clan Front Line (OmniMech) MechWarriors must have a minimum level of training of Veteran (Piloting 4 and Gunnery 3), but they can be selected at a higher training level.
+All Clan Second Line MechWarriors must have a minimum level of training of Regular (Piloting 5 and Gunnery 4), but they can be selected at a higher training level
+All Elementals Points must either be Laser or Machine gun variants.
+All Elemental Points must have a minimum training of Veteran (Gunnery 3 and Anti-Mech 4).
+Elemental Points may only be deployed to a force if there are enough OmniMechs to carry all the Elementals in that force.
+Clans may not select Vehicles as Combat Units..
+Note – These force building rules allow for the Clan player to take one of each unit found in the Clan Invasion Box, Command Star Force Pack and Battle Star Force Pack. Alongside 15 Points of Elemental Battle Armor this totals about 52,000BV allowing the extra to be spent on pilot upgrades.
+ComStar Forces
+The ComStar Campaign Force consists of 9 Level II’s with a total BV of 54,000 Each Level II’s contains 6 Level I’s, which include the following:
+1 BattleMech
+1 Combat Vehicle
+1 Infantry Platoon of 36 Troopers (30 Jump Troopers)
+It is suggested that in total the force should contain no more than 36 BattleMechs (6 Level IIs) with the rest being Vehicles or Infantry.
+Here are some guidelines for the force. Consult the Battle of Tukayyid book for suggestions of ComStar units.
+ComStar BattleMechs should utalise a majority of Advanced level technology (SLDF) unit, although Introductory Technology units may be selected.
+ComStar Units may have a minimum level of training of Green (Piloting 6/ Gunner 5), , but they can be selected at a higher training level.
+Each Infantry Platoon must be accompanied by a unit that has the capacity to carry that unit.
+Special Rules
+Here are recommendations for special rules for the Tukayyid Chaos Campaign.
+Map Size – All games are played on 2 mapsheets (or 1 Clan invasion Map or BattleMat). This smaller area reflected the higher intensity battle at Tukayyid.
+Forced Withdrawal/Crippling Damage – If a BattleMech receives Crippling Damage its pilot must eject (use the simplified Ejection rules in the BattleMech Manual). Ejection occurs in the movement phase of the turn after Crippling Damage is received. Once a pilot has ejected the BattleMech and MechWarrior removed from play and may not be targeted. The same rules apply for crews of Vechicles. Infantry and BattleArmor that receive crippling damage “lay down their weapons’ and are removed from play.
+Segmented Fire – Use the rules for segmented fire from the BattleMech Manual. Each unit, using initiative order as per movement, declares their target and then resolves their attack in the Weapon Phase and Physical Phase.
+Reconfigure OmniMech – OmniMechs may before the start of each Track change their OmniPods to a different configuration. Valid configurations for the era are listed in The Battle of Tukayyid Book. The new BV for that configuration must be used when calculating the force size for that Track. This costs Tonnage/4 in Support Points.
+Repairing and Rearming – All units that were damaged, and all ammo that is expended must be replaced from Support Points at the end of each Track.
+Destroyed Units and dead pilots – Pilots that survive ejecting and their Mechs are not destroyed and can be repaired. Mechs that retreat are also not destroyed and can be repaired. Elementals and Infantry may be merged to form new Points/ Platoons. If a Point of Elementals or Platoon of Infantry are disbanded in this way the Support Point Cost for them must be paid. If a MechWarrior/Crew dies their unit may be piloted by another MechWarrior/crew from the forces TO&E.
+Reforming Stars/Level II’s – At any time a player may reconfigure the composition of his Stars/Level II’s to create a force to meet the BV requirements of the Track. Forces do not have to be deployed in their original formations.
+Skill Increases – After each track players map elect to increase the skills of their MechWarriors/Vehicle Crews/Elementals or Infantry Platoons. The may only do this once per track and only for units that took part in the track. There must not be a gap of more than 2 between Piloting and Gunnery Skills. Note that the BV of the unit will increase but the Campaign Force Size BV remains constant at its orginnal value (54,000) for calculating % BV for each Track.
+Base Force Size Multiplier – A Clan Trinary normally has a BFSM of x8. Three Nova’s (each a Star Plus up to 5 points of Elementals) is considered to have a BFSM of x11. For ComStar Forces, 6 Level II’s of Mechs has a BFSM of x 11. 3 Level II’s (with six level 2’s of Mechs and three Level 2 of Vehicles/Infantry) has a BFSM of x 18.
+Formations (Optional) – Players may choose to select a formation type for their Level II or Star as per the Clan Invasion Booklet. This is optional however. If a new Star/Level II is created from other units the formation type may be changed at a cost of 100 SP.
+Special Pilot Abilities (Optional) – The commander or each Star and the Adept Commander of each Level II may elect to have 1 level of Special Pilot Abilities (SPA). Additional levels of SPA’s may be purchased with Support Points.
+Tracks and VIctory
+It is recommended that each force start with 1000 WarChest Points. The players should play through the four named tracks listed in The Battle of Tukayyid Book (Using the A Single Track per Region rules on page 13 BOT).
+Players may alternately elect for a longer campaign where they take 2000 WP and roll twice for random Tracks before reaching the named main event track in each region.
+If any player reaches 0 WarChest Points after a track their force retreats and has lost. Otherwise the winner is the player who wins the most (3+) or the Tracks/Locations. A draw occurs if players each win 2 Tracks.
+Example Campaign Clan Jade Falcon
+This includes some examples of BV’s for each track. Note please refer to The Battle of Tukayyid Book for full details of these Tracks. Each track should take between 5 and 7 hours to play at this level (note there is a turn limit in many tracks).
+Track 1 Crossing the Streams
+Attacker (Clan): 33% of Campaign Force – 18,000 BV (One Star + Elementals)
+Defender (ComStar): 120% of Attacking Force – 21,600 BV (3 Level II’s plus additional forces up to 1 Level II)
+Shedding Honor: Any single BattleMech from another Star may be selected regardless of BV.
+Track 2 City of Death
+Attacker (Clan): 33% of Campaign Force – 18,000 BV (One Star + Elementals)
+Defender (ComStar): 80% of Attacking Force (14,400) or 100% if the Oblivious option is selected.
+Track 3 Flower Power
+Attacker (Clan): 33% of Campaign Force – 18,000 BV (One Star Plus Elementals)
+Defender (ComStar): 80% of Attackers force – 14,400 BV
+Shedding Honor: Any single BattleMech from another Star may be selected regardless of BV.
+If Clan Jade Flacon wins Tracks 1-3 they have won the campaign. If not proceed to track 4.
+Track 4 Retreat of the Falcons
+Attacker (ComStar): 125% of Defender – 16,875 BV (or calculated from a lesser amount)
+Defender (Clan): 25% of Campaign Force (or what ever is left if it is less than this) – 13,500 BV OR if the On the Run option is seleced any 1 BattleMech vs any 2 BattleMech’s from the Attackers Campaign Force.
+Chaos Campaign Equipment Rating and Technology Rating Modifier (Expanded)
+For those who have used Chaos Campaign before you may notice that The Battle of Tukayyid doesn’t mention Equipment Rating and technology. For simplicity sake, Clan and ComStar technology are considered to be on par. If you want to increase the complexity you can calculate the Equipment Rating and Technology Rating Modifier as this is effected by taking Introductory Units and Second Line Clan units.
+Equipment rating is calculated simply by placing each ‘Mech into either an Introductory Equipment Category (Use equipment only found in the BTAGOAC box) or a Standard Rules Equipment Category (which includes unit using Advanced or experimental technology), and then working out the % of forces which are Standard.
+Standard Rules Percentage | Equipment Rating |
+15 or less | F |
+16-45 | D |
+46-65 | C |
+66-85 | B |
+86-100 | A |
+Once you know your Campaign Forces Equipment rating you can look up the Technology Rating Modifier.
+When calculating Equipment Rating for forces of mixed InnerSphere, Second Line Clan, and Front Line Clan you should multiply the number of units with that technology by the multiplier.
+A force consists of 4 Introductory Rules units, 4 Standard Rules units, 2 Second Line Clan units and 2 Front-Line Clan Units for a total of 12 units. When calculating the percentages you should multiply the number of Second-Line units by x1.5 (to get 3) and the number of Front-Line Clan units by x2 (to get 4). Percentage is then calculated by the modified number of units. There are 4/15 x 100 % Introductory Units and 11/15 x 100 % Standard Rules Units.
+Equipment Rating | Technology Rating Modifier |
+A | 2.0 |
+B | 1.5 |
+C | 1.25 |
+D | 1.0 |
+F | 0.5 |
+Mixed Forces Clan Front-Line Modifier | 2.0 |
+Mixed Forces Clan Second-Line/Mixed Technology Modifier | 1.5 |
+The next step is to calculate the Base Force Size Multiplier. In BattleTech forces are arranged in Lances (InnerSphere), Stars (Clans), of Level II’s (ComStar).
+The Base Force Size Multiplier can be found in this table.
+Base Force | Multipler |
+Per Lance (4 units) | 1 |
+Per Star (5 units) | 1.25 |
+Per Level II (6 units) | 1.50 |
+Battle Armour | x0.4 |
+Vehicle/Infantry | x0.5 |
+Once you have found the Base Force Multiplier , multiply this by the Campaign Force Size and the Technology Rating Modifier to find the final Base Force Size Multiplier .
+The ComStar force consists of 50% Introductory Technology Units and 50 % Standard so has an Equipment Rating of C and a Technology Rating Modifier of x 1.25.
+The ComStars Campaign Force Size at Tukayyid is 6 Level II’s of ‘Mechs and 3 Level II’s of Vehicles/Infantry. (6 x 1.5 = 9) + (3 x 1.5 x 0.75 = 3.375) for a final size multiplier of 14.475.
+The ComStar final Base Force Size Multiplier is 14.475 x 1.25 = 18.09 (Rounded to 18)
+The Clan Force consists of 100% Front Line Omni-Mechs giving a Equipment Rating of A with a Technology Rating Modifier of 2.0.
+The Clans Campaign Force Size is 3 Stars of ‘Mechs and 3 Stars of Battle Armor. (3 x 1.25 = 3.75) + (3 x 1.25 x 0.4 = 1.5). The gives a final Force Size multiplier of 5.25.
+The Clan Base Force Size Multiplier is 5.25 x 2 = 10.5 (Rounded to x 11) .
+Chaos Campaign Repairs and Rearm Costs (Expanded)
+This is just a summary of the costs for repair and re-arm from The Battle of Tukayyid book as well as various other Chaos Campaign sources.
+Activity | Support Point Costs |
+Repair ‘Mechs Entire Armor* | =Tonnage |
+Repair ‘Mechs Entire Internal Structure** | =Tonnage x 2 |
+Repair Elemental Armor | =No. of suits x 2.5 |
+Purchase ‘Mech (Introductory) | =Tonnage x 10 |
+Purchase ‘Mech (Standard) | =Tonnage x 20 |
+Purchase Elemental | =No. of suits x 50 |
+Selling/Scrapping a ‘Mech*** | =Tonnage x 5 |
+Re-arm Unit (Introductory, per ton
+of ammunition [AC, LRM, SRM, MG]) | =5 |
+Re-arm Unit (Standard, per ton
+of ammunition [Streak, Narc, Artemis, Inferno, Smoke, Flak, LBX, Gauss, UAC, AMS, A-POD, B-POD, Flechette, Fragmentation) | =10 |
+Re-arm Unit (Advanced/Experimental, per ton
+of ammunition [Precision, Armour Piercing, Semi-Guided, Arrow IV, ATM, MML, HAG) | =50 |
+Hire a new MechWarrior**** | =100 |
+Heal MechWarrior | =30 per wound box |
+Heal Vehicle Crew (Driver Hit, Commander Hit) | =100 |
+Reconfigure OmniMech or Vehicle, | =Tonnage/4 |
+Purchase Vehicle (Introductory Rules) | =Tonnage x 5 |
+Purchase Vehicle (Standard Rules) | =Tonnage x 10 |
+Hire new foot infantry platoon | =100 |
+Hire new motorized infantry platoon | =200 |
+Hire new jump infantry platoon | =300 |
+Hire new mechnised infantry platoon | =400 |
+Hire Anti-Mech Infantry | =Infantry Cost x 1.5 |
+Unit has Clan Technology Base | =Cost x 2 |
+Unit has Mixed Technology Base | =Cost x 1.5 |
+* Armor is restored only to locations which do not have internal structure damage.
+** ’Mechs whose center torso internal structure has been reduced to 0 cannot be repaired.
+*** A ’Mech must be fully repaired before it can be sold.
+**** Regular Training Level (Piloting 5, Gunner 4). Clan Front Link Pilots cost 200 SP (Piloting 4, Gunner 3). Does not come with a ’Mech; a new ’Mech must be purchased separately.
+Activity | Support Point Cost |
+MechWarrior/Vehicle Crew Gunnery Skill –1 | =200 |
+MechWarrior/Vehicle Crew Piloting Skill –1 | =150 |
+Special Pilot Ability | =Point Cost x 100 |
+Full Game Example
+The two players select to start with Track 1 – Crossing the Streams.
+The Clan Player fields 18,000 BV – One Star of OmniMechs and 2 Points of Elemental Battle Armor (Laser)
+Executioner Prime (3/4) 3629 BV
+TimberWolf Prime (3/4) 3613 BV
+Nova Prime (3/4) 3515 BV
+Grendel Prime (3/4) 3023 BV
+Adder Prime (3/4) 2750 BV
+2 Points Elemental Battle Armor (Laser) 93/4) (5 per Point) 590BV x2
+Total BV 17,730
+The ComStar Player fields 18,000 BV (plus 20% for a total of 21,600) – they select 3 Level II’s (All at 4/5 unless noted)
+Command Level II
+BattleMaster BLR-3M (3/5) 1679 BV
+Awesome AWS-8Q 1605 BV
+Warhammer WHM-7M 1487 BV
+Rifleman RFL-3N 1039 BV
+Archer ARC-2R 1477 BV
+Phoenix Hawk PXH-3M 1307 BV
+Striker Level II
+Marauder MAD-5M 1471 BV
+Thunderbolt TDR-7M 1495 BV
+Catapult CPLT-C1b 1570 BV
+Wasp WSP-1A 384 BV
+Stinger STG-3R 359 BV
+Valkyrie VLK-QA 723 BV
+Support Level II
+LRM Carrier (Standard) 833 BV
+Saladin Assault Hover Tank (Standard) 596 BV
+Pegasus Scout Hover Tank (Standard) 640 BV
+Maxim Heavy Hover Transport (Standard) 764 BV
+Food Platoon (Rifle) 36 Troopers 108 BV
+Foot Platoon (SRM) 24 Troopers 95 BV
+Total BV 17,998
+The ComStar Player can also bring 20% more BV (3,600 BV) so brings the following units from one of their other Level II’s
+Wolverine WVR-7M 1673 BV
+Griffin GRF-2N 1606 BV
+Stinger STG-3R 359 BV
+Total BV 3628
+The Clan player selects the +200 Shedding Honor Option (Attacker Only). Add to the Track Cost – they must spend 500 WP to enter this Track.
+The ComStar Player selects the +200 Arillery Strikes (Defender Only) Option and must add 200 points to the Track cost of 300. They must spend 500 WP to enter this Track.
+The Clan Player achieved the Getting Across objective and scores 400 WP. This brings their total to 900 WP
+The ComStar Player fails their objective and scores 0 WP. They are not on 500 WP.
+To cover the cost of repairs, for each 100 WP the Clan player selects to convert to Support Points this generates 1100 SP as the Clans have a Base Force Size Multiplier of x 11
+The ComStar Player, for each 100 WP converted to Support points gets 1800 SP as ComStar forces have a Base Force Size Multipler of x 18.
+The players may also increase the skills of their MechWarriors but this will increase their BV.
+The Clan player needs to repair and rearm after the Track. The Executioner (95 Tons) has taken damage to Armor only so costs 95 SP to repair (Tonnage x 1). The Timber Wolf (75 Tones) has taken damage to internal structure so takes 150 SP to repair (Tonnage x 2). The Nova (50 Tons) has taken damage to internal structures and 3 hits to the MechWarrior so takes 100 SP to repair (Tonnage x 2) and 90 SP to heal the MechWarrior (30 SP x number of boxes of damage to MechWarrior). The Grendel (40 Tons) has taken internal structure damage and the MechWarrior was killed when its head was blown off, it costs 80 SP to repair (Tonnage x 2) + 100 SP to hire a new MechWarrior. The Adder (35 Tons) was destroyed by its Central Torso being reduced to 0 Internal Structure although the pilot ejected, it costs 700 SP to replace (Tonnage x20). The Clan Player also needs to rearm 3 of the BattleMechs which used any ammunition (The Adder and Nova have no ammo based weapons) with a cost of 10 per unit for a total of 30 SP. Of the 5 Points of Elementals, 15 take armor damage (15 x 2.5 = 37.5) and 5 are killed and need to be replaced (5 x 50 = 250). Overall the clan player needs to generate 1532.5 SP ( x 2 because this is Clan Technology 3065 SP), not a good day! As The Clan player has a BFSM of x 11 so needs to convert 280 WP to SP.
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like Loading...
+Related
+Tags: Chaos Campaign , The Battle of Tukayyid Categories: Scenarios , The Battle of Tukayyid
+Leave a Reply Cancel reply
+Name
+Email
+Website
+Δ
+Published by Stuart Marsh
+View all posts by Stuart Marsh
+Post navigation
+Previous Clan Invasion: Tactical Briefing
+Next A Chaos Campaign Guide to…
+Follow ComStar on WordPress.com
+Follow Us
+Facebook
+Categories
+Categories
+Select Category
+AlphaStrike
+Battle Report
+BattleReview
+BattleTech: Mercenary Company
+Campaign Operations
+Chaos Campaign
+Era Report
+Faction guide
+Fiction
+Force Building
+Gallery
+House Rules
+How to…
+Ilclan
+MegaMek
+Mercenaries
+Narrative Event
+Online
+Operation
+Rules
+Scenarios
+Tactics
+The Battle of Tukayyid
+Timelines
+Tools
+Touring the Stars
+Tournament
+TRO
+Turning Point
+Uncategorized
+Category Cloud
+AlphaStrike Battle Report BattleReview BattleTech: Mercenary Company Campaign Operations Chaos Campaign Era Report Faction guide Fiction Force Building Gallery House Rules How to... Ilclan MegaMek Mercenaries Narrative Event Online Operation Rules Scenarios Tactics The Battle of Tukayyid Timelines Tools Touring the Stars Tournament TRO Turning Point Uncategorized
+Strategos Level 3
+Strategos Level 3
+Blog at WordPress.com.
+Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here:
+Cookie Policy
+Comment
+Reblog
+Subscribe
+Subscribed
+ComStar
+Sign me up
+Have a WordPress.com account? Log in now.
+ComStar
+Copy shortlink
+View post in Reader
+Manage subscriptions Sign up Log in
+Report this content
+Collapse this bar
+Loading Comments...
+Write a Comment...
+Email (Required)
+Name (Required)
+Website
+%d
+Create your own website, free on WordPress.com. Create your own website.
+Start free

@@ -1,0 +1,76 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/scenarios/The%20Heat%20Of%20Battle.PDF
+WAYBACK CAPTURE: 20030514192133
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_scenarios_the_heat_of_battle_pdf_20261219.pdf
+TITLE: Flames of Vengence file: battletech/scenarios/the%20heat%20of%20battle.pdf
+
+The Heat of Battle!
+
+Situation:
+          The battle has been raging on Quentin IV for weeks now, with neither side
+
+gaining the upper hand. A Union class dropship has been forced down in the volcanic
+mountain area and both sides now rush to locate the crash site in order to claim any
+salvage as their own.
+Game set up:
+Lay out the mapsheets as shown:
+
+                            ^N
+                       Home edge.
+                  Desert Mountain #1
+
+                  Desert Mountain #2
+                        Home edge.
+
+Forces:
+Both Sides Have a BV limit of 5000.
+There is no Tech-level limit.
+Prohibited units:
+� Unarmoured Infantry (Due to extreme temperatures).
+� Aerospace fighters and VTOLS (The Volcanic activity makes the area too
+
+     dangerous to navigate).
+Deployment:
+Both sides will either walk or run onto the board on the first turn.
+Game start:
+Play starts with both sides rolling for initiative.
+Game end:
+Play ends when all of one player's units have been destroyed or have left the map.
+Victory conditions:
+The first side to either locate the source of the crash site or destroy/Cripple the
+enemy wins (see below for full details).
+Victory points:
+Victory points will be scored for the scenario as followed:
+� Destroying/crippling enemy units: BV of unit x2.
+� Each unit that successfully leaves the map to find the dropship: 500pts.
+� Each enemy unit that successfully leaves the map to find the dropship: -500pts.
+� Destruction/crippling of own units: -BV of unit.
+
+
+Special Case Rules:
+
+1. Locating the Crash site:
+The dropship has come down somewhere in the mountains and your forces are trying
+to locate the dropship's transponder signal. Due to the interference caused by the
+rock outcrops this will be no easy task. During the endphase of each turn both sides
+roll 2d6, on a result of a double six that player has located the source of the signal
+and rolls a further d6; on a 1-2 the signal will be coming from the west, a 3-4 the
+signal will be coming from the east, and on a 5-6 the signal will be coming from the
+opposing players home edge. That player may then attempt to move his forces off
+that edge of the board. However until the other player locates the signal he is only
+able to try and stop his opponent from leaving, also he may still continue to roll 2d6
+in the end phase and if successful he may also try and leave the board.
+
+2. Volcanic activity:
+The temperature in this region is above standard levels, due to this each unit will
+build up an extra 5 points of heat per turn.
+Also if at any point during the initiative phase a player rolls a double there is an earth
+tremor, and all Battlemechs will have to make a piloting roll to avoid falling.
+
+3. Crippled Units:
+A unit is considered crippled if it has suffered any of the following damage:
+� All weapons are either destroyed or are out of ammunition.
+� Destruction of 3 or more limbs (battlemech only).
+� Destruction of 1 leg and 1 or more gyro hits (battlemech only).
+� The pilot has suffered 5 hits (battlemech only).
+� The Unit has suffered a critical engine hit (vehicle only).
+� The Unit has lost more than half of its starting troopers (Infantry only).

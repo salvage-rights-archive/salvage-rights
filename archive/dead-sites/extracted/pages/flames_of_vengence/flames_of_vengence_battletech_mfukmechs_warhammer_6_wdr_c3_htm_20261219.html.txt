@@ -1,0 +1,230 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/WARHAMMER%206-WDR-C3.htm
+WAYBACK CAPTURE: 20030201024422
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_warhammer_6_wdr_c3_htm_20261219.html
+TITLE: WARHAMMER 6-WDR-C3
+
+BattleMech Technical Readout
+Type/Model: |
+WARHAMMER 6-WDR-C3 |
+Tech: |
+Clan / 3055 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+70 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+280 XL Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+2 ER PPCs
+2 Streak SRM 6s
+2 Medium Pulse Lasers
+2 ER Medium Lasers
+1 C3 Slave Unit*
+1 Anti-Personnel Pod
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+WARHAMMER 6-WDR-C3 |
+Mass: |
+70 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+107 pts Endo Steel |
+7 |
+3.50 |
+(Endo Steel Loc: 2 LA, 2 RA, 1 LT, 1 RT, 1 RL)
+Engine: |
+280 XL |
+10 |
+8.00 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+17 Double [34] |
+12 |
+7.00 |
+(Heat Sink Loc: 1 LA, 1 RA, 2 RT, 1 CT, 1 LL)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA+LA |
+14 |
+.00 |
+Armor Factor: |
+217 pts Standard |
+0 |
+14.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+22 |
+33 |
+|
+Center Torso (Rear): |
+|
+11 |
+|
+L/R Side Torso: |
+15 |
+22/22 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+11 |
+22/22 |
+|
+L/R Leg: |
+15 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+2 |
+6.00 |
+1 ER PPC |
+LA |
+15 |
+|
+2 |
+6.00 |
+1 Streak SRM 6 |
+RT |
+4 |
+30 |
+4 |
+5.00 |
+(Ammo Loc: 1 LT, 1 RT)
+1 Medium Pulse Laser |
+RT |
+4 |
+|
+1 |
+2.00 |
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 Streak SRM 6 |
+LT |
+4 |
+|
+2 |
+3.00 |
+1 Medium Pulse Laser |
+LT |
+4 |
+|
+1 |
+2.00 |
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+1 C3 Slave Unit* |
+HD |
+0 |
+|
+1 |
+1.00 |
+1 Anti-Personnel Pod |
+RL |
+0 |
+|
+1 |
+.50 |
+1 Targeting Computer |
+LT |
+|
+|
+4 |
+4.00 |
+TOTALS: |
+|
+56 |
+|
+72 |
+70.00 |
+Crits & Tons Left: |
+|
+|
+|
+6 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+14,790,284 C-Bills |
+Battle Value: |
+2,257 |
+Cost per BV: |
+6,553.07 |
+Weapon Value: |
+4,248 / 3,993 (Ratio = 1.88 / 1.77) |
+Damage Factors:     |
+SRDmg = 51; MRDmg = 34; LRDmg = 18 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 5/4 |
+|
+Damage PB/M/L: 7/6/2,    Overheat: 4 |
+|
+Class: MH,    Point Value: 23 |

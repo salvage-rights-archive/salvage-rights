@@ -1,0 +1,220 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/FALCON%20EYRIE%20PRIME.htm
+WAYBACK CAPTURE: 20030112150803
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_falcon_eyrie_prime_htm_20261219.html
+TITLE: FALCON EYRIE PRIME
+
+BattleMech Technical Readout
+Type/Model: |
+FALCON EYRIE PRIME |
+Tech: |
+Clan / 3058 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+90 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+360 XL Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 [86.4] km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+3 LRM 15s
+5 ER Medium Lasers
+1 ER Small Laser
+1 LRM 10
+2 Anti-Missile Systems
+2 ER Large Lasers
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+FALCON EYRIE PRIME |
+Mass: |
+90 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+138 pts Endo Steel |
+7 |
+4.50 |
+(Endo Steel Loc: 6 LA, 1 RA)
+Engine: |
+360 XL |
+10 |
+16.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 [8] |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+21 Double [42] |
+14 |
+11.00 |
+(Heat Sink Loc: 3 LT, 2 RT, 1 LL, 1 RL)
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+MASC: |
+|
+4 |
+4.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+232 pts Standard |
+0 |
+14.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+29 |
+35 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+L/R Side Torso: |
+19 |
+25/25 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+15 |
+25/25 |
+|
+L/R Leg: |
+19 |
+31/31 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+3 LRM 15s |
+RA |
+15 |
+24 |
+9 |
+13.50 |
+(Ammo Loc: 3 RA)
+3 ER Medium Lasers |
+LA |
+15 |
+|
+3 |
+3.00 |
+1 ER Small Laser |
+LA |
+2 |
+|
+1 |
+.50 |
+2 ER Medium Lasers |
+RT |
+10 |
+|
+2 |
+2.00 |
+1 LRM 10 |
+RT |
+4 |
+12 |
+2 |
+3.50 |
+(Ammo Loc: 1 RT)
+1 Anti-Missile System |
+RT |
+1 |
+24 |
+2 |
+1.50 |
+(Ammo Loc: 1 RT)
+2 ER Large Lasers |
+CT |
+24 |
+|
+2 |
+8.00 |
+1 Anti-Missile System |
+HD |
+1 |
+|
+1 |
+.50 |
+TOTALS: |
+|
+72 |
+|
+78 |
+90.00 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+33,830,093 C-Bills |
+Battle Value: |
+2,603 |
+Cost per BV: |
+12,996.58 |
+Weapon Value: |
+4,697 / 4,697 (Ratio = 1.80 / 1.80) |
+Damage Factors:     |
+SRDmg = 55; MRDmg = 37; LRDmg = 23 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 6/5 |
+|
+Damage PB/M/L: 7/5/3,    Overheat: 4 |
+|
+Class: MA,    Point Value: 26 |
+|
+Specials: omni, if |

@@ -1,0 +1,178 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/MFUKMechs/WIND%20COYOTE%20C.htm
+WAYBACK CAPTURE: 20030504111904
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_wind_coyote_c_htm_20261219.html
+TITLE: WIND COYOTE C (UK)
+
+BattleMech Technical Readout
+Type/Model: |
+WIND COYOTE C (UK) |
+Tech: |
+Clan / 3055 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+35 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+280 XL Fusion |
+Walking Speed: |
+86.4 km/h |
+Maximum Speed: |
+129.6 [172.8] km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 ER Large Laser
+2 LRM 10s w/ Artemis IV
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+WIND COYOTE C (UK) |
+Mass: |
+35 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+58 pts Endo Steel |
+7 |
+2.00 |
+(Endo Steel Loc: 1 LT, 1 RT, 1 CT, 2 LL, 2 RL)
+Engine: |
+280 XL |
+10 |
+8.00 |
+Walking MP: |
+8 |
+|
+|
+Running MP: |
+12 [16] |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+MASC: |
+|
+1 |
+1.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+96 pts Ferro-Fibrous |
+7 |
+5.00 |
+(Armor Crit Loc: 1 HD, 3 LT, 3 RT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+8 |
+|
+Center Torso: |
+11 |
+14 |
+|
+Center Torso (Rear): |
+|
+4 |
+|
+L/R Side Torso: |
+8 |
+10/10 |
+|
+L/R Side Torso (Rear): |
+|
+3/3 |
+|
+L/R Arm: |
+6 |
+10/10 |
+|
+L/R Leg: |
+8 |
+12/12 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Large Laser |
+RA |
+12 |
+|
+1 |
+4.00 |
+2 LRM 10s w/ Artemis IV |
+LA |
+8 |
+24 |
+6 |
+9.00 |
+(Ammo Loc: 2 LA)
+TOTALS: |
+|
+20 |
+|
+57 |
+35.00 |
+Crits & Tons Left: |
+|
+|
+|
+21 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+8,791,762 C-Bills |
+Battle Value: |
+1,434 |
+Cost per BV: |
+6,130.94 |
+Weapon Value: |
+1,155 / 1,048 (Ratio = .81 / .73) |
+Damage Factors:     |
+SRDmg = 23; MRDmg = 18; LRDmg = 11 |
+BattleForce2: |
+MP: 8,    Armor/Structure: 2/2 |
+|
+Damage PB/M/L: 3/3/3,    Overheat: 0 |
+|
+Class: ML,    Point Value: 14 |
+|
+Specials: omni, if |

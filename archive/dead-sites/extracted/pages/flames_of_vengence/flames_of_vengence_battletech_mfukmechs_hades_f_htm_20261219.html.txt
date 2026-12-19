@@ -1,0 +1,221 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/HADES%20F.htm
+WAYBACK CAPTURE: 20030117205509
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_hades_f_htm_20261219.html
+TITLE: HADES F
+
+BattleMech Technical Readout
+Type/Model: |
+HADES F |
+Tech: |
+Clan / 3055 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+65 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+325 XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 Large Pulse Lasers
+2 Ultra AC/2s
+4 Light Machine Guns
+2 Heavy Machine Guns
+1 C3 Slave Unit*
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+HADES F |
+Mass: |
+65 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+104 pts Endo Steel |
+7 |
+3.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 1 CT, 2 LL, 2 RL)
+Engine: |
+325 XL |
+10 |
+12.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+13 Double [26] |
+0 |
+3.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+202 pts Ferro-Fibrous |
+7 |
+10.50 |
+(Armor Crit Loc: 1 HD, 1 LA, 1 RA, 2 LT, 2 RT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+21 |
+29 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+L/R Side Torso: |
+15 |
+22/22 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+10 |
+19/19 |
+|
+L/R Leg: |
+15 |
+29/29 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Large Pulse Laser |
+RA |
+10 |
+|
+2 |
+6.00 |
+1 Ultra AC/2 |
+RA |
+1 |
+90 |
+4 |
+7.00 |
+(Ammo Loc: 1 LT, 1 RT)
+2 Light Machine Guns |
+RA |
+0 |
+200 |
+3 |
+1.50 |
+(Ammo Loc: 1 RT)
+1 Heavy Machine Gun |
+RA |
+0 |
+100 |
+2 |
+1.50 |
+(Ammo Loc: 1 LT)
+1 Large Pulse Laser |
+LA |
+10 |
+|
+2 |
+6.00 |
+1 Ultra AC/2 |
+LA |
+1 |
+|
+2 |
+5.00 |
+2 Light Machine Guns |
+LA |
+0 |
+|
+2 |
+.50 |
+1 Heavy Machine Gun |
+LA |
+0 |
+|
+1 |
+.50 |
+1 C3 Slave Unit* |
+CT |
+0 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+24 |
+|
+64 |
+65.00 |
+Crits & Tons Left: |
+|
+|
+|
+14 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+18,092,936 C-Bills |
+Battle Value: |
+1,726 |
+Cost per BV: |
+10,482.58 |
+Weapon Value: |
+2,195 / 2,195 (Ratio = 1.27 / 1.27) |
+Damage Factors:     |
+SRDmg = 28; MRDmg = 23; LRDmg = 16 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 5/4 |
+|
+Damage PB/M/L: 5/3/3,    Overheat: 0 |
+|
+Class: MH,    Point Value: 17 |
+|
+Specials: omni |

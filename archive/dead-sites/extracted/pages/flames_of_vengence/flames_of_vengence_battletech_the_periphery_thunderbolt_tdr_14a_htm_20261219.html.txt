@@ -1,0 +1,211 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/The_Periphery/thunderbolt_tdr-14a.htm
+WAYBACK CAPTURE: 20020831034554
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_the_periphery_thunderbolt_tdr_14a_htm_20261219.html
+TITLE: Thunderbolt TDR-14A
+
+BattleMech Technical Readout
+Type/Model: |
+Thunderbolt TDR-14A |
+Tech: |
+Inner Sphere / 3060 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+65 tons |
+Chassis: |
+Earthwerk TDR Standard |
+Power Plant: |
+260 Magna Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ryerson 150 Ferro-Fibrous |
+Armament:
+1 Magna Firestar ER PPC
+1 Delta Dart LRM 20 w/ Artemis IV
+1 Generation Streak SRM 4
+1 Diverse Optics Type ER Small Laser
+Manufacturer:    Vandenberg Mechanized Industries
+Location:    Pinard / TC (VMI)
+Communications System:    Neil 8000
+Targeting & Tracking System: RCA Instatrac Mark X
+Overview:
+The TDR-5S Thunderbolt is a familiar 'Mech throughout the Successor States. First produced in 2491, it was used extensively in assault lances of the era. Known for its heavy armament and hard-hitting assault capability, the Thunderbolt remains a favorite of many MechWarriors.
+The TDR-5S Thunderbolt was one of the first 'Mechs designed for planetary assault. In its early years, it was also one of the heaviest assault Mechs possible to produce. As technology advanced, the Thunderbolt was inevitably superseded by larger, more advanced heavy 'Mechs. Because of its excellent design, however, the Thunderbolt remained in production, and some of the newer technology was added to its sub-assemblies. The Thunderbolt is respected as a tough opponent all across the Successor States.
+Capabilities:
+The Thunderbolt remains one of the best armed 'Mechs in existence. Its standard Sunglow Type 2 large laser packs a punch that few 'Mechs of any type can withstand. Combined with its three Diverse Optics Type 18 medium lasers and its drum-mounted Delta Dart LRM
+15-rack, the Thunderbolt has more than ample firepower at long and medium ranges. For close-in combat, the 'Mech also carries a Bical short-range missile twin rack and two Voelkers 200 machine guns. There are very few opponent 'Mechs that can match this kind of firepower.
+The Thunderbolts armor is another of the Mech's impressive features. Though not the heaviest armor known today, it is still considered substantial, and many newer heavy 'Mechs have considerably less.
+With all its heavy weaponry, however, the Thunderbolt is more susceptible to heat buildup than many other 'Mechs. Careful salvo firing of the Thunderbolts weapons is a must if the vehicle is to avoid heat overload and shutdown. In many battles, commanders order their Thunderbolts into bodies of water early on, which allows them to fire more of their weapons than normal. Water holes in combat areas are always of great tactical value, but for the Thunderbolts~ they are desperately needed to utilize its entire armament.
+Battle History:
+In a raid on the planet Damian in 2902, 'Mech lances of Helmar Valasek, Bandit King of Santander V, engaged elements of Kurita's 9th Sun Zhang Academy Cadre, which were on the planet for maneuvers. In six hours of pitched battle, three old Thunderbolts standing in the middle of Lake Omenshoulter withstood an assault by at least ten 'Mechs of various types sent against them by the pirate commander. The raiders finally withdrew when reinforcements from Damian's capital arrived on the scene. Forced to their DropShips, they left the planet empty-handed.
+In the year 3000, a reconnaissance in force by the Eridani Light Horse on the Kurita planet Benet led to a costly surprise for that unit. Scouting for a reported secret supply dump, two recon lances supported by four jump-capable Thunderbolts (see Variants) were ambushed by the better part of the First Pesht Regulars. The Eridani commander saw no recourse but to withdraw, and ordered the four Thunderbolts to cover the lighter 'Mechs' retreat. Dodging the traps and enfilades that the Kurita 'Mechs tried to create, the Thunderbolts successfully covered the retreat, but absorbed a tremendous amount of damage doing so. Only one of the four 'Mechs was able to make it to the last DropShip before it lifted off.
+Variants:
+Two major variations on the general Thunderbolt design have been introduced since the beginning of the Succession Wars. The Thunderbolts of House Steiner have replaced the large laser with a Kreuss PPC mounted on the right arm. Also, an SRM six-rack replaces the LRM 15-rack, and two Zippo Mark IX flamers replace the Bical SRM twin-rack. The Eridani Light Horse mercenary regiment has adapted its Thunderbolts to the unit's role as a raiding and reconnaissance force by adding Chilton 420 jump jets and an LRM ten-rack. These improvements are at the expense of the LRM 15-rack, the SRM twin-rack, and the two machine guns.
+Notable 'Mechs & MechWarriors:
+Captain "Dashing John" MacAllister
+Commander of MacAllister's Support Company of the Eridani Light Horse, "Dashing John" models himself after the heavy cavalry officers of ancient Earth history. A student of Napoleon, he is famous for going into battle with Terran-French martial music blaring from the external cockpit speakers of his Thunderbolt, the Toujours L'Audace. His men nearly worship him, and many have adopted bits of old-style Napoleonic uniforms as their trademark. MacAllister is known for his rear-guard actions in support of the Eridani Light Horse, and has tallied 26 kills of his own.
+Mech Warrior Clare Sarton
+Part of Keniston's Assault Lance of House Liao's Seventh St. Ives Armored Cavalry, Clare Sarton is quite young to have achieved a reputation among MechWarriors. Most of her fame is based on the Fourth (and final) battle of Oasis 326 on the desert planet Daniels. Here she single handedly disabled five enemy 'Mechs in as many minutes as they charged down the dunes toward her lance's position. It was mainly Sarton's speed and dexterity at the controls of her Thunderbolt, the Wild One, that forced the Davion attackers to withdraw. With the arrival of additional Davion reinforcements, however, the Liao forces eventually had to evacuate Daniels some weeks later.
+Type/Model: |
+Thunderbolt TDR-14A |
+Mass: |
+65 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+104 pts Standard |
+0 |
+6.50 |
+Engine: |
+260 |
+6 |
+13.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+6 |
+2.00 |
+(Heat Sink Loc: 2 RT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+211 pts Ferro-Fibrous |
+14 |
+12.00 |
+(Armor Crit Loc: 1 LA, 1 RA, 6 RT, 2 CT, 2 LL, 2 RL)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+21 |
+31 |
+|
+Center Torso (Rear): |
+|
+11 |
+|
+L/R Side Torso: |
+15 |
+24/24 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+10 |
+20/20 |
+|
+L/R Leg: |
+15 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+3 |
+7.00 |
+1 LRM 20 w/ Artemis IV |
+LT |
+6 |
+12 |
+8 |
+13.00 |
+(Ammo Loc: 2 LT)
+1 Streak SRM 4 |
+LT |
+3 |
+25 |
+2 |
+4.00 |
+(Ammo Loc: 1 LT)
+1 ER Small Laser |
+HD |
+2 |
+|
+1 |
+.50 |
+CASE Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+26 |
+|
+66 |
+65.00 |
+Crits & Tons Left: |
+|
+|
+|
+12 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,476,773 C-Bills |
+Battle Value: |
+1,370 |
+Cost per BV: |
+4,727.57 |
+Weapon Value: |
+1,831 / 1,608 (Ratio = 1.34 / 1.17) |
+Damage Factors:     |
+SRDmg = 20; MRDmg = 19; LRDmg = 11 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 5/5 |
+|
+Damage PB/M/L: 4/4/3,    Overheat: 0 |
+|
+Class: MH,    Point Value: 14 |

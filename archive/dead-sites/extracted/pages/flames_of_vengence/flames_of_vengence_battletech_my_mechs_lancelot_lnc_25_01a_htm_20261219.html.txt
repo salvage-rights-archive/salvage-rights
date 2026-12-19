@@ -1,0 +1,343 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/My_Mechs/lancelot_lnc_25-01a.htm
+WAYBACK CAPTURE: 20040705040752
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_my_mechs_lancelot_lnc_25_01a_htm_20261219.html
+TITLE: Lancelot LNC 25-01A
+
+BattleMech Technical Readout
+Type/Model:
+|
+Lancelot LNC 25-01A
+|
+Tech:
+|
+Inner Sphere / 2750
+|
+Config:
+|
+Biped BattleMech
+|
+Rules:
+|
+Level 2, Standard design
+|
+|
+|
+Mass:
+|
+60 tons
+|
+Chassis:
+|
+MangoTech 500 SJ (Spiral Jection) Standard
+|
+Power Plant:
+|
+360 Hermes XL Fusion
+|
+Walking Speed:
+|
+64.8 km/h
+|
+Maximum Speed:
+|
+97.2 km/h
+|
+Jump Jets:
+|
+None
+|
+Jump Capacity:
+|
+0 meters
+|
+Armor Type:
+|
+PanzerSlab Type 5 Standard
+|
+Armament:
+5 Krupp Model 12 Medium Lasers
+1 ER PPC
+Manufacturer:
+Krupp Stellar Technologies Incorporated
+Location:
+(Unknown)
+Communications System:
+Krupp-COMM 500
+Targeting & Tracking System:
+KBC Starsight Model
+Overview:
+In 2581, Krupp Stellar Technologies Inc. was awarded a Star League contract to produce a medium weight combat BattleMech. Though well known for their weapons and battle computers, Krupp had yet to produce a 'Mech for the Star League military. Thus did their engineers outdo themselves in the effort to perfect their design, which they named the Lancelot, and which came in slightly overweight, in the heavy classification.
+The Star League Quartermaster Command had laid down relatively simple criteria for the prototype. They asked for a speedy 'Mech that could operate with limited dependence on ammunition or support and that was fast enough for mobile operations. In addition to these qualities, they asked for sufficient firepower to make the 'Mech a viable force in combat.
+Faced with these demands, the design staff at Krupp Stellar equipped the Lancelot with the Hermes 360XL engine system. The XL is a rare engine series that produces extended output and endurance and weighs less than conventional fusion plants.
+During trial runs on Sol during the spring of 2581, the Star League officials were impressed with the Lancelot's displays of firepower and speed. Though Krupp Stellar Technologies was a relatively small firm and the Lancelot would be the first BattleMech, the SLDF granted a contract for an initial order of 250 'Mechs.
+Capabilities:
+The Lancelot is a superior design from a number of standpoints. Its most important design feature is the Hermes 360XL power plant. Subtle alterations in the shielding placement and core positioning allowed the engine's designers to drop tons from the weight of the power plant. THis allowed the addition of several more heat sinks in the 'Mechs center torso, giving it superior heat-venting capability. Designers also added armor to critical locations.
+The Krupp KBC battle computer had long been a standard that other firms used. In the Lancelot, the computer was programmed to monitor a wider range of input to match the capabilities of the engine and the computer. Thus, a Lancelot pilot can check such factors as current armor status and skin temperature. More important, the Lancelot's internal monitering systems do not inhibit the other abilities of the BattleMech in a fighting environment.
+The Lancelot's targeting and tracking system, the Krupp KBC Starsight Model 3, is a perfect example of a manufacturer taking full advantage of a system's abilities. In a fierce battlefield situation, where hundreds of projectiles can fil lthe air in a matter of seconds, the Starsight singles out those 'Mechs targeting the Lancelot, highlighting them for immediate attention. Not only is this a strong advantage in a large scale battle, but the Model 3 also instantly identifies the most serious threat. Most targeting systems can monitor up to 20 different targets simultaneously, but the Starsight Model 3 can manage up to 50, delending on the situation.
+The Lancelot's profile is lean compared to most 'Mechs of the same production era. There are subtle curves in the countour of the PanzerSlab Type 5 armor plates where many 'Mechs show corners and blunt edges. This tends to give the LNC 25-01 a narrower silhouette for enemy BattleMechs to target and hit.
+The Lancelot's main weaponry is not overly impressive for a 'Mech of its weight, however. The Kinslaughter PPC is well known for its difficulties in insulation. If not properly maintained, it will begin to generate more heat than most weapons of the same type, making preventative maintainence more of a prioroty than on other 'Mechs. The Lancelot's other weapons are good. The Krupp Model 32 large lasers (known as "Fur Burners" among MechWarriors who use and favor them) are renowned for their performance, especially when linked with the capabilities of a KBC Battle Computer. The Lancelot also mounts a Krupp Model 12 medium laser in the center torso.
+Type/Model:
+|
+Lancelot LNC 25-01A
+|
+Mass:
+|
+60 tons
+|
+Equipment:
+|
+|
+Crits
+|
+Mass
+|
+Internal Structure:
+|
+99 pts Standard
+|
+0
+|
+6.00
+|
+Engine:
+|
+360 XL
+|
+12
+|
+16.50
+|
+Walking MP:
+|
+6
+|
+|
+|
+Running MP:
+|
+9
+|
+|
+|
+Jumping MP:
+|
+0
+|
+|
+|
+Heat Sinks:
+|
+15 Double [30]
+|
+3
+|
+5.00
+|
+(Heat Sink Loc: 1 LT)
+Gyro:
+|
+|
+4
+|
+4.00
+|
+Cockpit, Life Support, Sensors:
+|
+5
+|
+3.00
+|
+Actuators:
+|
+L: Sh+UA+LA+H, R: Sh+UA+LA+H
+|
+16
+|
+.00
+|
+Armor Factor:
+|
+152 pts Standard
+|
+0
+|
+9.50
+|
+|
+|
+Internal
+|
+Armor
+|
+|
+|
+Structure
+|
+Value
+|
+|
+Head:
+|
+3
+|
+7
+|
+|
+Center Torso:
+|
+20
+|
+21
+|
+|
+Center Torso (Rear):
+|
+|
+16
+|
+|
+L/R Side Torso:
+|
+14
+|
+16/16
+|
+|
+L/R Side Torso (Rear):
+|
+|
+10/10
+|
+|
+L/R Arm:
+|
+10
+|
+14/14
+|
+|
+L/R Leg:
+|
+14
+|
+14/14
+|
+Weapons & Equipment:
+|
+Loc
+|
+Heat
+|
+Ammo
+|
+Crits
+|
+Mass
+|
+2 Medium Lasers
+|
+RA
+|
+6
+|
+|
+2
+|
+2.00
+|
+1 Medium Laser
+|
+LA
+|
+3
+|
+|
+1
+|
+1.00
+|
+1 ER PPC
+|
+RT
+|
+15
+|
+|
+3
+|
+7.00
+|
+2 Medium Lasers
+|
+CT
+|
+6
+|
+|
+2
+|
+2.00
+|
+1 Hatchet:
+|
+LA
+|
+|
+|
+4
+|
+4.00
+|
+TOTALS:
+|
+|
+30
+|
+|
+52
+|
+60.00
+|
+Crits & Tons Left:
+|
+|
+|
+|
+26
+|
+.00
+|
+Calculated Factors:
+|
+Total Cost:
+|
+13,197,760 C-Bills
+|
+Battle Value:
+|
+1,250
+|
+Cost per BV:
+|
+10,558.21
+|
+Weapon Value:
+|
+1,718 / 1,718 (Ratio = 1.37 / 1.37)
+|
+Damage Factors:     |
+SRDmg = 29; MRDmg = 10; LRDmg = 4
+|
+BattleForce2:
+|
+MP:
+6,    Armor/Structure: 4/2
+|
+|
+Damage PB/M/L:
+6/4/1,    Overheat: 0
+|
+|
+Class:
+MH,    Point Value: 13
+|

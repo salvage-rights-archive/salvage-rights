@@ -1,0 +1,191 @@
+SOURCE: http://flames-of-vengence.co.uk:80/battletech/pictures/simons_pictures/rubinskys_renegades/hunchback_hbk-6a.htm
+WAYBACK CAPTURE: 20020528073948
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_pictures_simons_pictures_rubinskys_renegades_hunchback_hbk_6a_htm_20261219.html
+TITLE: HUNCHBACK HBK-6A
+
+BattleMech Technical Readout
+Type/Model: |
+HUNCHBACK HBK-6A |
+Tech: |
+Inner Sphere / 3058 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+50 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+300 Vlar XL Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+6 Standard Jump Jets |
+Jump Capacity: |
+180 meters |
+Armor Type: |
+Standard |
+Armament:
+2 Medium Lasers
+1 Autocannon/20
+1 Small Laser
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+HUNCHBACK HBK-6A |
+Mass: |
+50 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+83 pts Endo Steel |
+14 |
+2.50 |
+(Endo Steel Loc: 7 LA, 7 RA)
+Engine: |
+300 XL |
+12 |
+9.50 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+6 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+168 pts Standard |
+0 |
+10.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+16 |
+25 |
+|
+Center Torso (Rear): |
+|
+6 |
+|
+L/R Side Torso: |
+12 |
+18/18 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+8 |
+16/16 |
+|
+L/R Leg: |
+12 |
+24/24 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Medium Laser |
+RA |
+3 |
+|
+1 |
+1.00 |
+1 Medium Laser |
+LA |
+3 |
+|
+1 |
+1.00 |
+1 Autocannon/20 |
+RT |
+7 |
+10 |
+12 |
+16.00 |
+(Ammo Loc: 2 LT)
+1 Small Laser |
+HD |
+1 |
+|
+1 |
+.50 |
+6 Standard Jump Jets: |
+|
+|
+|
+6 |
+3.00 |
+(Jump Jet Loc: 1 LT, 1 RT, 2 LL, 2 RL)
+TOTALS: |
+|
+14 |
+|
+72 |
+50.00 |
+Crits & Tons Left: |
+|
+|
+|
+6 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+9,636,375 C-Bills |
+Battle Value: |
+1,264 |
+Cost per BV: |
+7,623.71 |
+Weapon Value: |
+1,039 / 1,039 (Ratio = .82 / .82) |
+Damage Factors:     |
+SRDmg = 24; MRDmg = 4; LRDmg = 0 |
+BattleForce2: |
+MP: 6J,    Armor/Structure: 4/2 |
+|
+Damage PB/M/L: 4/3/-,    Overheat: 0 |
+|
+Class: MM,    Point Value: 13 |

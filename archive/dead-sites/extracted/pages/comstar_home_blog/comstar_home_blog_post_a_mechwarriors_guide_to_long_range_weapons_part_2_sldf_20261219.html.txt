@@ -1,0 +1,197 @@
+SOURCE: https://comstar.home.blog/2023/05/12/a-mechwarriors-guide-to-long-range-weapons-part-2-sldf/
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_post_a_mechwarriors_guide_to_long_range_weapons_part_2_sldf_20261219.html
+TITLE: A MechWarriors Guide to… Long Range Weapons Part 2 SLDF – ComStar
+
+Skip to content
+ComStar
+BattleTech A Game of Armoured Combat
+Menu
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+A MechWarriors Guide to… Long Range Weapons Part 2 SLDF
+Posted on May 12, 2023 May 13, 2023 by Stuart Marsh
+“This is a guide for new MechWarrior recruits to understand the weaponry at your disposal on your BattleMechs and the weaponry you will face both against InnerSphere and Clan based technology.  We will look at different eras, and compare weapons at various range bands, comparing the advantages and disadvantages of each system. Remember, Weapons make the Warrior, but a bad Capellan always blames his tools.”
+Ariana “Raven” Zhou, CO of the Raven’s Remembrance Mercenary Company, 3151.
+This article is a free extract from Clan Sea Fox Mercenary Review Board Monthly.  This first article is free, after reading this you have, by default, agreed to a 36 month subscription at 100 C-Bills per month. Failure to pay will result in exclusion from the Clan Sea Fox Mercenary Database and a Batchall from our claims department.  Have a nice day.  Please click subscribe, and smash the like button on Chatter-Web.
+The Star League
+At its height in 2750 the Star League commanded more BattleMechs than all the great houses combined.  It had reached new levels of technological innovation from the near mythical Venus solar shield, to advanced biotechnology for terraforming worlds and preserving and extending lifespans, but its technology also extended to advanced military technologies.
+To preserve the cutting edge of the their technology, the Terran Hegemony kept a black list of weapon systems that were not to be exported to the nations of the InnerSphere.  These technologies were often fielded in the very best Star League units – the Royal regiments.  These BattleMechs formed the elite fighting core of House Cameron, including many BattleMechs upgraded with state of the art weapons and equipment.  These BattleMechs often ended in the suffix b such as the Warhammer WHM-6Rb.
+With the fall of the Star League to Stephan Amaris the usurper and the exodus of most of the Star Leagues forces under General Kerensky, many units with Star League technology were captured, or even defected to the Great Houses or became Mercenary units.  These cutting edge units were then thrown into the grinder of the 1 st  and 2 nd Secession Wars and by the end of those two vast conflicts, the know how to construct these technologies had been lost, as one after another of the factories were nuked into oblivion.  Now and again, the odd Star League variant unit would turn up in the 3 rd  and 4 th  succession war, but with the technology to repair these weapons lost, these soon fell into disrepair or were downgraded such at the Highlander HGN-733.
+All this changed when the Grey Death Legion discovered a Star League era memory core on the world of Helm in the Nagayan Mountain Castle Brian in 3028.  The core was distributed for free to all houses, but the Federated Suns NAIS were quickest to employ these new technologies and in the War of 3039 rushed into production many prototypes of these ancient weapons.  Over the next ten years these technologies were perfected and upgrade kits produced for many BattleMech Chassis.  New BattleMechs with advanced new technologies began production.
+Unknown to the InnerSphere (although suspected by House Davion) ComStar also had hordes of these weapons stored in warehouse on Terra.  During the War of 3039 they secretly aided the Draconis Combine, by providing them with BattleMechs, supposedly downgraded, although some mysteriously were not!
+When the Clans invaded in 3050 only a small percentage of Great House units fielded these new weapon systems, but many of the ComStar units still did, and when they faced the Clans on Tukayyid in 3052, they did so with the Technology of the SLDF.
+In this article I’ll look at the long range SLDF weapon systems and compare them to their 4 th  Succession War counterparts, as well as expanding to look at other weapons associated with these.
+Ariana “Raven” Zhao is the CO of the Raven’s Remembrance Mercenary Company and a freelance writer for Clan Sea Fox News Media. Her views (especially about Capellans) do not reflect the views held by members of Clan Sea Fox, or the IlKhan.
+Extended Range (ER) Large Laser
+First introduced in the Terran Hegemony in 2620, the ER Large Laser (ERLL) utilised greater capacitors and energy output to increase the range of the Large Laser by 20%, but at the substantial cost of massively increasing the heat output by 50%, but no increase in damage output.  Many InnerSphere BattleMechs with Single Heatsinks were woefully unprepared to deal with this level of heat output of even a single one of these weapons and even those with Double Heatsinks struggled to mount 2 of these systems.  In 3055, when the Rakshasa tired to emulate the Clan Mad Cat with two ER Large Lasers, with 15 double heatsinks, it’s MechWarriors soon found the excessive heat would shut down their ‘Mechs or cause catastrophic ammo explosions.  This lead to many being downgraded to Large Lasers.
+One advantage of the ER Large Laser is it’s compact design, allowing for one of these systems to be placed in the Central Torso of most ‘Mechs.
+Where this weapon system seems to be best suited is in dedicated long range snipers such as the Mongoose II.  Other units such as the Grasshopper GHR-RJ attempt to use these systems, but without being able to effectively manage the heat load.
+The Free World League in 3058 would partially manage to copy Clan Technology to create an inferiors ER Small Laser and ER Medium Laser.
+ER Laser Systems | Heat | Damage | Weight | Critical Slots | Ammo/Ton | Min | S | M | L |
+ER Small Laser | 1 | 3 | 0.5 | 1 | Energy | | 2 | 4 | 5 |
+ER Medium Laser | 6 | 5 | 1 | 1 | Energy | | 4 | 8 | 12 |
+ER Large Laser | 12 | 8 | 5 | 2 | Energy |   | 7 | 14 | 19 |
+Extended Range (ER) PPC
+A massive technological improvement over the standard PPC system, the ER PPC was introduced in 2751 by the Terran Hegemony, and was extensively used in ‘Mechs such as the Warhammer WHM-6Rb and the Marauder MAD-2R.  It had two main advantages, primarily the range increase by a substantial 28% increase in range.  Second, the enhanced focusing technology allowed the particle beam to safely target within 90 m, unlike the original, giving this weapon not minimum range, but this came at the cost of a 50% increase in heat output.  The system is also no more bulky or heavier than the original PPC system.
+While this weapon holds the title of one of the longest range weapons (topped only by the AC/2, UAC/2 or LB-2X) its heat buildup make it a difficult weapon to employ, especially on units that have received a field upgrade and still have standard heat sinks.
+Reintroduced in 3037 by the Draconis Combine (due to their extensive use of PPC systems), this weapon became widely used in units such as the Panther PNT-10K, Vindicator VND-3L and Awesome AWS-9M.
+Despite its lower damage output, the InnerSphere ERPPC is able to match the range of the Clan base system.
+ER PPC Systems | Heat | Damage | Weight | Critical Slots | Ammo/Ton | Min | S | M | L |
+ER PPC | 15 | 10 | 7 | 3 | Energy | | 7 | 14 | 23 |
+LB-10X
+In my prior article I mentioned that I do not consider the Large Laser of AC/10 a long range weapon.  The LB-10X Auto-canon, introduced in 2580 by the Terran Hegemony use a smooth bore, light weight alloys and a higher muzzle velocity to achieve longer ranges, and could also employ special cluster canister rounds.  These canisters were fused to detonate a short distance from the target creating a “shotgun” like effect by releasing much smaller, but high velocity cluster munitions. While individually do little damage, they have a battlefield proven ability to find gaps in armor plates and cause critical damage, or rattle a MechWarrior with a head hit.  As the LB-10X uses higher velocity rounds, it can employ a shorter barrel and this overall decreases the weight.
+One disadvantage both in battle and logistics is the act that LB-X ammo is different to AC ammo, and LB-X auto-canons can’t use any alternate munitions other than the cluster canisters or standard slugs.
+The cluster canisters offer some significant advantages in increased accuracy of landing some damage, especially against VTOL and Aerospace fighters where it acts just like flak ammo.  When cluster rounds are used, the spread does mean than many of the individual submunitions will not hit on target and will be wasted.  One tactics used by BattleMechs is to have 2 tons of ammo, 1 of solid slug and 1 of cluster.  The ‘Mech used the solid slug to open holes in the armor and then switches to the cluster to increase the chance of critical damage, or to increase chances to hit in a long range shot.  This was a popular technique used by SLDF MechWarriors of the Shadow Hawk SHD-2Hb.
+The LB-10X was recovered in 3035 by the Federated Suns and then improved to the LB-2X/5X and 20X in 3058.
+LB-X Auto-canon | Heat | Damage | Weight | Critical Slots | Ammo/Ton | Min | S | M | L |
+LB-10X | 2 | 10 | 11 | 6 | 10 (Cluster) | 0 | 6 | 12 | 18 |
+LB-2X | 1 | 2 | 6 | 4 | 45 (Cluster) | 4 | 9 | 18 | 27 |
+LB-5X | 1 | 5 | 8 | 5 | 20 (Cluster) | 3 | 7 | 14 | 21 |
+LB-20X | 6 | 20 | 14 | 11 | 5 (Cluster) | 0 | 4 | 8 | 12 |
+Ultra Auto-Cannon/5 (UAC/5)
+The original Auto-Cannon systems could be pushed to higher rates of fire, but with the risk of critical failure!  The Ultra Auto-Cannon system, developed in 2640 by the Terran Hegemony, enhanced and improved this design, allowing for double the rate of fire compared to a standard auto-canon (often called Double-Tapping).  This however still in some cases lead to overheating of the barrel causing jamming of the feed mechanisms.  Although, due to technological improvements, this did not lead to the catastrophic explosions when rapid firing a standard auto-canon.  Some MechWarriors modified their UAC’s and developed techniques to allow them to clear these blockages, a technique then employed in the later Rotary Auto-Canon designs.
+Although the UAC allowed for rapid fire, the amount of recoil from the first burst would quite often cause the 2 nd  burst to go wide in as much a 60% of shots, leading to a low rate of accuracy, greater use of ammo and greater heat production (although still very small for the UAC/5).  Many an inexperience MechWarrior will waste large amounts of ammo by double-tapping even at long ranges.
+The UAC system is also limited by not being able to accept alternate ammunition types and requiring it’s own ammo type different from standard AC rounds.
+The UAC/5 was rediscovered in 3035 by the Federated Commonwealth, the UAC/2 and UAC/10 in 3057 by the Free Worlds League and finally the UAC/20 by the Lyran Alliance in 3060.
+Ultra Auto-canon | Heat | Damage | Weight | Critical Slots | Ammo/Ton | Min | S | M | L |
+UAC/5 | 1 | 5 | 9 | 5 | 20 | 0 | 6 | 13 | 20 |
+UAC/2 | 1 | 2 | 7 | 3 | 45 | 3 | 8 | 17 | 25 |
+UAC/10 | 4 | 10 | 13 | 7 | 10 | 2 | 6 | 12 | 18 |
+UAC/20 | 8 | 20 | 15 | 10 | 5 | 0 | 3 | 7 | 10 |
+Gauss Rifle
+A fearsome weapon developed in the 21 st  century on large naval warships, this technology using magnetic fields to fire a nickel-ferrous slug was miniaturised for use on BattleMechs and vehicles by the Terran Hegemony in 2590.
+Often considered a great balancer for the InnerSphere vs Clans, the InnerSphere version has the same range and damage, but being a bit more bulky.
+The Gauss rifle has one of the most damaging attacks of any BattleMech weapon, on par with a Clan ER PPC, and is the only weapon that will routinely take the head off of a BattleMech in one hit – often referred to as head capping.  Although the Gauss Rifle has a slightly less range than an ERPPC its flight profile gives it a slight edge in moderate ranges.  It produces relatively little heat (only that of an AC/5) but has some serious disadvantages which in my view make this weapon not as great as many claim.
+This truly huge weapon has a mass of 15 Tons making it heavier and as bulky as an UAC/10, a weapon that is often considered as a contender or equal by some MechWarriors.  It only has 8 shots per ton with each shot roughly being 125 KG!  Some BattleMech designs, especially some Clan Mechs, often only have 1 ton of ammo, leading to very limited combat engagements.
+While it is considered a major advantage that the ammo is itself non-explosive (a hit will just jam the ammo system), this has to be balanced by the fact that any hit onto the Gauss Rifles critical internal components can cause a catastrophic explosion of the capacitors causing enough damage to take off the arm of a Mech, or cripple a torso.  CASE technology can stop this, but the neuro-feedback will often cause the MechWarrior to blackout.  In my view, being that the Gauss Rifle is so large, it makes any prolonged battle a case of when and not if the Gauss Rile with receive a critical hit.  Many MechWariors have modified their control systems to allow them to power down the Gauss Rifle, so if it has run out of ammo (or the ammo bins are hit), or the armor on the housing location has been destroyed, they can power down the Gauss Rifle and avoid the explosion form the capacitor discharge.
+The Gauss Rifle was reintroduced by the Federated Commonwealth, Draconis Combine and Free Worlds League in 3040.
+In my humble opinion, the Gauss Rifle is a liability in battle and lacks the staying power in a longer battle or series of engagements, but remains very popular in Assault Mechs such as the Pillager PLG-4Z, Thunder Hawk TDK-7X and the legendary Gauss-zilla Annihilator with 5 Gauss Rifles!  However, I feel one of the most effective uses of this system is in the 35 ton Hollander BZK-F3
+Gauss Systems | Heat | Damage | Weight | Critical Slots | Ammo/Ton | Min | S | M | L |
+Gauss Rifle | 1 | 15 | 15 | 7 | 8 | 3 | 7 | 15 | 22 |
+Artemis IV
+Although not a weapon system in its own right, the Artemis IV system is a simple upgrade to any LRM system allowing for increased accuracy when using direct fire only.  It however doesn’t effect indirect fire, which due to its additional weight, make me believe that in some systems where indirect fire is at a premium (e.g Long Bows and LRM Carriers), it’s a disadvantage.  It also required dedicated Artemis IV missiles with additional guidance which add to their cost.  This system can be blocked by ECM.
+NARC
+NARC pods are delivered via a system much like an SRM launcher.  The pods do no damage but firmly attach to the target and allow for increase missile accuracy at all ranges.  It’s most effective ability is to guide in indirect fire without the need for a spotter.  When employed on BattleMechs such as the Raven RVN-3L in combination with indirect fire platforms, this combination can lead to excellent accuracy.  This system can be blocked by ECM.
+C3 Systems
+It would be quite possible to write an entire article on C3 systems and their effectiveness, but for this article I will constrain myself to this simple phase.  When employed in a lance with Long Range weapons, the C3 system is truly deadly.  It allows the closest unit to the target to feed back targeting data to units at long range allowing for highly accurate fire from distant units.  This system does not benefit indirect fire and can be blocked by ECM, an is a good reason for lances to include at least 1 ECM unit.
+In part 3 we’ll be looking at the cutting edge of InnerSphere long range weaponry and at Clan technology.
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like Loading...
+Related
+Categories: Uncategorized
+Leave a Reply Cancel reply
+Name
+Email
+Website
+Δ
+Published by Stuart Marsh
+View all posts by Stuart Marsh
+Post navigation
+Previous A MechWarriors Guide to – Long Ranged Weapons Part 1
+Next The Battle of Lootera City
+Follow ComStar on WordPress.com
+Follow Us
+Facebook
+Categories
+Categories
+Select Category
+AlphaStrike
+Battle Report
+BattleReview
+BattleTech: Mercenary Company
+Campaign Operations
+Chaos Campaign
+Era Report
+Faction guide
+Fiction
+Force Building
+Gallery
+House Rules
+How to…
+Ilclan
+MegaMek
+Mercenaries
+Narrative Event
+Online
+Operation
+Rules
+Scenarios
+Tactics
+The Battle of Tukayyid
+Timelines
+Tools
+Touring the Stars
+Tournament
+TRO
+Turning Point
+Uncategorized
+Category Cloud
+AlphaStrike Battle Report BattleReview BattleTech: Mercenary Company Campaign Operations Chaos Campaign Era Report Faction guide Fiction Force Building Gallery House Rules How to... Ilclan MegaMek Mercenaries Narrative Event Online Operation Rules Scenarios Tactics The Battle of Tukayyid Timelines Tools Touring the Stars Tournament TRO Turning Point Uncategorized
+Strategos Level 3
+Strategos Level 3
+Blog at WordPress.com.
+Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here:
+Cookie Policy
+Comment
+Reblog
+Subscribe
+Subscribed
+ComStar
+Sign me up
+Have a WordPress.com account? Log in now.
+ComStar
+Copy shortlink
+View post in Reader
+Manage subscriptions Sign up Log in
+Report this content
+Collapse this bar
+Loading Comments...
+Write a Comment...
+Email (Required)
+Name (Required)
+Website
+%d
+Create your own website, free on WordPress.com. Create your own website.
+Start free

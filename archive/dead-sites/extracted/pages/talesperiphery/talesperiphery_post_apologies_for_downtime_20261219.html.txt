@@ -1,0 +1,46 @@
+SOURCE: https://www.talesfromtheperiphery.org.uk/2024/05/29/apologies-for-downtime/
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/talesperiphery/talesperiphery_post_apologies_for_downtime_20261219.html
+TITLE: Tales From The Periphery
+
+Skip to primary content
+Tales From The Periphery
+A UK BattleTech Podcast
+Search
+Main menu
+Home
+Episodes
+Directory
+Events
+Getting Started
+Discord
+About
+Store >
+Shop
+Cart
+Checkout
+My account
+Crown Tourney
+TO Guide
+Post navigation
+← Previous
+Next →
+Apologies for downtime
+Posted on May 29, 2024 by Mike Whitaker
+Having got back from the BattleTech English Nationals with two hot podcast recordings burning a hole in my pocket (semi-literally, they were on the iPhone!), I arrived home to this…
+In case you’re curious, that’s our house top left (click on image for news report)!
+We’re fine, although some of our downstairs flooring isn’t, and there’s still a massive hole in the road outside our front window. Unfortunately, I shut down the house webserver (on which this site lives) for safety overnight on Sunday, and the boot SSD decided not to come back on Monday morning. We are now back up on a new, faster server (actually a VPS in the cloud) and I’m just troubleshooting the last of the issues with the recovery.
+Hoping to get the first of the podcasts up tonight (Weds 28th).
+This entry was posted in Administrivia by Mike Whitaker . Bookmark the permalink .
+Leave a Reply Cancel reply
+Your email address will not be published. Required fields are marked *
+Comment *
+Name *
+Email *
+Website
+Save my name, email, and website in this browser for the next time I comment.
+Notify me of follow-up comments by email.
+Notify me of new posts by email.
+Δ
+Tales From The Periphery is © Mike Whitaker 2024-5, and is released under a  Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license.
+Proudly powered by WordPress

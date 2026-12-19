@@ -1,0 +1,591 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2024/03/game-1-sheets.pdf
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_game_1_sheets_20261219.pdf
+TITLE: game-1-sheets.pdf
+
+ARMOR DIAGRAM
+
+                                                                                                                                    Standard Armor
+
+                                                                                                                                                   He ad ( 8 )
+
+                                                                                                                                    Le ft Tors o                 Right Tors o
+                                                                                                                                          ( 20 )                ( 20 )
+
+                            BATTLEMECH RECORD SHEET
+
+'MECH DATA                                                               WARRIOR DATA
+
+Type: Wolverine WVR-6R      Tonnage: 55                                  Name: Zdeno Skoch       Piloting Skill: 4
+                                                                         Gunnery Skill: 4
+ Movement Points:           Tech Base: Inner Sphere
+ Walking: 5
+ Running: 8                 Rules Level: Introductory                         Hits Taken 1 2 3 4 5 6
+ Jumping: 5                                                              Consciousness # 3 5 7 10 11 Dead
+ Engine Type: 275 Fusion    Role:       Skirmisher
+
+Weapons & Equipment Inventory                (hexes)
+                                        Min Sht Med Lng
+Qty Type                 Loc Ht Dmg
+                                         3 6 12 18
+1 AC/5                   RA 1 5 [DB,S]
+
+1 SRM 6                  LT 4 2/Msl     --3 6 9                                                                      Le ft Arm                     Ce nte r                    Right Arm
+                                                                                                                        ( 16 )                      Tors o                        ( 16 )
+                            [M,C,S]                                                                                                                 ( 20 )
+                                                                                                                    Le ft                                                            Rig ht
+1 Medium Laser           HD 3 5 [DE]    --3 6 9                                                                     Le g                           Ce nte r                           Le g
+                                                                                                                    ( 16 )                         Tors o                            ( 16 )
+
+                                                                                                                                                     ( 8 )
+
+Ammo: (AC/5) 20, (SRM 6) 15                                                                                              Le ft                                      Rig ht
+Quirks: Command Mek, Extended Torso Twist, Improved                                                                 Tors o Re ar                                Tors o Re ar
+Communications, Protected Actuators, Ubiquitous (Inner
+Sphere), Ubiquitous (Clans), Cramped Cockpit                                                                             ( 6 )                                       ( 6 )
+
+BV: 1,211                                                                                                           INTERNAL STRUCTURE DIAGRAM
+
+                                                                                                                                    Standard Structure                               Heat
+                                                                                                                                                                                     Scale
+CRITICAL TABLE                                                                                                                              He ad
+                                                                                                                    Le ft Tors o ( 13 )                                              Overflow
+                                        Head                                                                                                                    Right Tors o ( 13 )
+
+       Left Arm                       1. Life Support                           Right Arm                                                                                            30*
+                                      2. Sensors
+1-3  1. Shoulder                      3. Cockpit                         1-3  1. Shoulder                                                                                            29
+     2. Upper Arm Actuator            4. Medium Laser                         2. Upper Arm Actuator
+     3. Lower Arm Actuator            5. Sensors                              3. Lower Arm Actuator                                                                                  28*
+     4. Hand Actuator                 6. Life Support                         4. Hand Actuator
+     5. Roll Again                                                            5. AC/5
+     6. Roll Again                                                            6. AC/5                               Le ft                                       Rig ht               27
+                                                                                                                    Arm
+         1. Roll Again                  Center Torso                             1.  AC/5                           ( 9 )                                       Arm                  26*
+         2. Roll Again                                                           2.  AC/5
+         3. Roll Again                1. Fusion Engine                           3.  Ammo (AC/5) 20                       Le ft                                 ( 9 )                25*
+                                      2. Fusion Engine                               Roll Again                           Le g
+4-6 4. Roll Again                     3. Fusion Engine                   4-6 4.      Roll Again                             ( 13 )                Ce nte r                           24*
+                                      4. Gyro                                        Roll Again                                                   Tors o
+         5. Roll Again      1-3       5. Gyro                                    5.                                                                ( 18 )                            23*
+         6. Roll Again                6. Gyro                                    6.
+                                                                                                                                                                                  22*
+       Left Torso                   1. Gyro                                     Right Torso                                                                     Right 21
+                                    2. Fusion Engine                                                                                                             Le g
+     1. SRM 6                       3. Fusion Engine                          1. Heat Sink                                                                       ( 13 ) 20*
+     2. SRM 6                                                                 2. Roll Again
+     3. Ammo (SRM 6) 15     4-6 4. Fusion Engine                              3. Roll Again                                                                                       19*
+     4. Roll Again                                                            4. Roll Again
+     5. Roll Again                  5. Jump Jet                               5. Roll Again                                                                                          18*
+     6. Roll Again                  6. Roll Again                             6. Roll Again
+                                                                                                                                                                                     17*
+
+1-3                                                                      1-3                                        HEAT DATA                                   Heat Sinks:          16
+
+                                                                                                                     Heat                                                            15*
+                                                                                                                    Level*                                      12 14*
+                                         Engine Hits                                                                                Effects
+         1. Roll Again                     Gyro Hits                             1.  Roll Again                       30    Shutdown                                                 13*
+         2. Roll Again                                                           2.  Roll Again                       28    Ammo Exp, avoid on 8+
+         3. Roll Again                  Sensor Hits                              3.  Roll Again                       26    Shutdown, avoid on 10+                                   12
+                                        Life Support                                 Roll Again                       25    -5 Movement Points
+4-6 4. Roll Again                                                        4-6 4.      Roll Again                       24    +4 Modifier to Fire                                      11
+                                                                                     Roll Again                       23    Ammo Exp, avoid on 6+
+         5. Roll Again                                                           5.                                   22    Shutdown, avoid on 8+                                    10*
+         6. Roll Again                                                           6.                                   20    -4 Movement Points
+                                                                                                                      19    Ammo Exp, avoid on 4+                                    9
+                                                                                                                      18    Shutdown, avoid on 6+
+                                                                                                                      17    +3 Modifier to Fire                                      8*
+                                                                                                                      15    -3 Movement Points
+                                                                                                                      14    Shutdown, avoid on 4+                                    7
+                                                                                                                      13    +2 Modifier to Fire
+       Left Leg                                                                 Right Leg                             10    -2 Movement Points                                       6
+                                                                                                                       8    +1 Modifier to Fire
+     1. Hip                                                                   1. Hip                                   5    -1 Movement Points                                       5*
+     2. Upper Leg Actuator                                                    2. Upper Leg Actuator
+     3. Lower Leg Actuator                                                    3. Lower Leg Actuator                                                                                  4
+     4. Foot Actuator                                                         4. Foot Actuator
+     5. Jump Jet                                                              5. Jump Jet                                                                                            3
+     6. Jump Jet                                                              6. Jump Jet
+                                                        Damage Transfer                                                                                                              2
+                                                             Diagram
+                                                                                                                                                                                     1
+
+                                                                                                                                                                                     0
+
+� 2024 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                                         ARMOR DIAGRAM
+
+                                                                                                                                         Standard Armor
+
+                                                                                                                                                        He ad ( 9 )
+
+                                                                                                                                         Le ft Tors o                 Right Tors o
+                                                                                                                                               ( 18 )                ( 18 )
+
+                            BATTLEMECH RECORD SHEET
+
+'MECH DATA                                                                    WARRIOR DATA
+
+Type: Shadow Hawk SHD-2H                                                      Name: Diane Cho
+                                                                              Gunnery Skill: 4
+Movement Points:            Tonnage: 55                                                               Piloting Skill: 4
+
+Walking: 5                  Tech Base: Inner Sphere
+
+Running: 8                  Rules Level: Introductory                              Hits Taken 1 2 3 4 5 6
+                                                                              Consciousness # 3 5 7 10 11 Dead
+Jumping: 3                  Role:      Skirmisher
+
+Engine Type: 275 Fusion
+
+Weapons & Equipment Inventory               (hexes)
+                                       Min Sht Med Lng
+Qty Type                Loc Ht Dmg      --3 6 9
+
+1 Medium Laser          RA 3 5 [DE]
+
+1 AC/5                  LT 1 5 [DB,S]  3 6 12 18                                                                          Le ft Arm                     Ce nte r                    Right Arm
+                                                                                                                             ( 16 )                      Tors o                        ( 16 )
+1 LRM 5                 RT 2 1/Msl     6 7 14 21                                                                                                         ( 23 )
+                                                                                                                         Le ft                                                            Rig ht
+                            [M,C,S]                                                                                      Le g                           Ce nte r                           Le g
+                                                                                                                         ( 16 )                         Tors o                            ( 16 )
+1 SRM 2                 HD 2 2/Msl     --3 6 9
+                                                                                                                                                          ( 8 )
+                            [M,C,S]
+
+Ammo: (AC/5) 20, (LRM 5) 24, (SRM 2) 50                                                                                       Le ft                                      Rig ht
+Quirks: Battle Fists (LA), Battle Fists (RA), Improved Life                                                              Tors o Re ar                                Tors o Re ar
+Support, Rugged (1 Point), Ubiquitous (Inner Sphere),
+Ubiquitous (Clans)                                                                                                            ( 6 )                                       ( 6 )
+
+BV: 1,170                                                                                                                INTERNAL STRUCTURE DIAGRAM
+
+                                                                                                                                         Standard Structure                               Heat
+                                                                                                                                                                                          Scale
+CRITICAL TABLE                                                                                                                                   He ad
+                                                                                                                         Le ft Tors o ( 13 )                                              Overflow
+                                       Head                                                                                                                          Right Tors o ( 13 )
+
+       Left Arm                      1. Life Support                                 Right Arm                                                                                            30*
+                                     2. Sensors
+1-3  1. Shoulder                     3. Cockpit                               1-3  1. Shoulder                                                                                            29
+     2. Upper Arm Actuator           4. SRM 2                                      2. Upper Arm Actuator
+     3. Lower Arm Actuator           5. Sensors                                    3. Lower Arm Actuator                                                                                  28*
+     4. Hand Actuator                6. Life Support                               4. Hand Actuator
+     5. Roll Again                                                                 5. Medium Laser
+     6. Roll Again                                                                 6. Roll Again                         Le ft                                       Rig ht               27
+                                                                                                                         Arm
+         1. Roll Again                 Center Torso                                   1.  Roll Again                     ( 9 )                                       Arm                  26*
+         2. Roll Again                                                                2.  Roll Again
+         3. Roll Again               1. Fusion Engine                                 3.  Roll Again                           Le ft                                 ( 9 )                25*
+                                     2. Fusion Engine                                     Roll Again                           Le g
+4-6 4. Roll Again                    3. Fusion Engine                         4-6 4.      Roll Again                             ( 13 )                Ce nte r                           24*
+                                     4. Gyro                                              Roll Again                                                   Tors o
+         5. Roll Again      1-3      5. Gyro                                          5.                                                                ( 18 )                            23*
+         6. Roll Again               6. Gyro                                          6.
+                                                                                                                                                                                       22*
+       Left Torso                   1. Gyro                                          Right Torso                                                                     Right 21
+                                    2. Fusion Engine                                                                                                                  Le g
+     1. Jump Jet                    3. Fusion Engine                               1. Heat Sink                                                                       ( 13 ) 20*
+     2. AC/5                                                                       2. Jump Jet
+     3. AC/5                4-6 4. Fusion Engine                                   3. LRM 5                                                                                            19*
+     4. AC/5                                                                       4. Ammo (LRM 5) 24
+     5. AC/5                        5. Jump Jet                                    5. Roll Again                                                                                          18*
+     6. Ammo (AC/5) 20              6. Ammo (SRM 2) 50                             6. Roll Again
+                                                                                                                                                                                          17*
+
+1-3                                                                           1-3                                        HEAT DATA                                   Heat Sinks:          16
+
+                                                                                                                          Heat                                                            15*
+                                                                                                                         Level*                                      12 14*
+                                        Engine Hits                                                                                      Effects
+         1. Roll Again                    Gyro Hits                                   1.  Roll Again                       30    Shutdown                                                 13*
+         2. Roll Again                                                                2.  Roll Again                       28    Ammo Exp, avoid on 8+
+         3. Roll Again                 Sensor Hits                                    3.  Roll Again                       26    Shutdown, avoid on 10+                                   12
+                                       Life Support                                       Roll Again                       25    -5 Movement Points
+4-6 4. Roll Again                                                             4-6 4.      Roll Again                       24    +4 Modifier to Fire                                      11
+                                                                                          Roll Again                       23    Ammo Exp, avoid on 6+
+         5. Roll Again                                                                5.                                   22    Shutdown, avoid on 8+                                    10*
+         6. Roll Again                                                                6.                                   20    -4 Movement Points
+                                                                                                                           19    Ammo Exp, avoid on 4+                                    9
+                                                                                                                           18    Shutdown, avoid on 6+
+                                                                                                                           17    +3 Modifier to Fire                                      8*
+                                                                                                                           15    -3 Movement Points
+                                                                                                                           14    Shutdown, avoid on 4+                                    7
+                                                                                                                           13    +2 Modifier to Fire
+       Left Leg                                                                      Right Leg                             10    -2 Movement Points                                       6
+                                                                                                                            8    +1 Modifier to Fire
+     1. Hip                                                                        1. Hip                                   5    -1 Movement Points                                       5*
+     2. Upper Leg Actuator                                                         2. Upper Leg Actuator
+     3. Lower Leg Actuator                                                         3. Lower Leg Actuator                                                                                  4
+     4. Foot Actuator                                                              4. Foot Actuator
+     5. Roll Again                                                                 5. Roll Again                                                                                          3
+     6. Roll Again                                                                 6. Roll Again
+                                                             Damage Transfer                                                                                                              2
+                                                                  Diagram
+                                                                                                                                                                                          1
+
+                                                                                                                                                                                          0
+
+� 2024 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                                               ARMOR DIAGRAM
+
+                                                                                                                                               Standard Armor
+
+                                                                                                                                                              He ad ( 9 )
+
+                                                                                                                                               Le ft Tors o                 Right Tors o
+                                                                                                                                                     ( 20 )                ( 20 )
+
+                            BATTLEMECH RECORD SHEET
+
+'MECH DATA                                                                        WARRIOR DATA
+
+Type: Griffin GRF-1RG                                                             Name: Dan Frunzulica
+
+ Movement Points:           Tonnage: 55                                           Gunnery Skill: 4          Piloting Skill: 5
+ Walking: 5
+ Running: 8                 Tech Base: Inner Sphere
+ Jumping: 0
+ Engine Type: 275 Fusion    Rules Level: Introductory                                  Hits Taken 1 2 3 4 5 6
+                                                                                  Consciousness # 3 5 7 10 11 Dead
+                            Role:    Skirmisher
+
+Weapons & Equipment Inventory             (hexes)
+                                     Min Sht Med Lng
+Qty Type                Loc Ht Dmg    -- 5 10 15
+
+1 Large Laser           RA 8 8 [DE]
+
+1 Medium Laser          RA 3 5 [DE]  --3 6 9                                                                                    Le ft Arm                     Ce nte r                    Right Arm
+                                                                                                                                   ( 14 )                      Tors o                        ( 14 )
+1 Medium Laser          LT 3 5 [DE]  --3 6 9                                                                                                                   ( 20 )
+                                                                                                                               Le ft                                                            Rig ht
+1 Small Laser           LT 1 3 [DE]  --1 2 3                                                                                   Le g                           Ce nte r                           Le g
+                                                                                                                               ( 18 )                         Tors o                            ( 18 )
+1 Machine Gun           LT -- 2 [DB,AI] -- 1 2 3
+                                                                                                                                                                ( 7 )
+1 Medium Laser          RT 3 5 [DE]  --3 6 9
+
+1 Small Laser           RT 1 3 [DE]  --1 2 3
+
+1 Machine Gun           RT -- 2 [DB,AI] -- 1 2 3
+
+Ammo: (MG) 200                                                                                                                      Le ft                                      Rig ht
+Quirks: Battle Fists (LA), Battle Fists (RA), Rugged (1 Point),                                                                Tors o Re ar                                Tors o Re ar
+Ubiquitous (Inner Sphere), Ubiquitous (Clans)
+                                                                                                                                    ( 6 )                                       ( 6 )
+
+BV: 1,141                                                                                                                      INTERNAL STRUCTURE DIAGRAM
+
+                                                                                                                                               Standard Structure                               Heat
+                                                                                                                                                                                                Scale
+CRITICAL TABLE                                                                                                                                         He ad
+                                                                                                                               Le ft Tors o ( 13 )                                              Overflow
+                                       Head                                                                                                                                Right Tors o ( 13 )
+
+       Left Arm                      1. Life Support                                     Right Arm                                                                                              30*
+                                     2. Sensors
+1-3  1. Shoulder                     3. Cockpit                                   1-3  1. Shoulder                                                                                              29
+     2. Upper Arm Actuator           4. Heat Sink                                      2. Upper Arm Actuator
+     3. Lower Arm Actuator           5. Sensors                                        3. Lower Arm Actuator                                                                                    28*
+     4. Hand Actuator                6. Life Support                                   4. Hand Actuator
+     5. Roll Again                                                                     5. Large Laser
+     6. Roll Again                                                                     6. Large Laser                          Le ft                                       Rig ht               27
+                                                                                                                               Arm
+         1. Roll Again                 Center Torso                                       1.  Medium Laser                     ( 9 )                                       Arm                  26*
+         2. Roll Again                                                                    2.  Roll Again
+         3. Roll Again               1. Fusion Engine                                     3.  Roll Again                             Le ft                                 ( 9 )                25*
+                                     2. Fusion Engine                                         Roll Again                             Le g
+4-6 4. Roll Again                    3. Fusion Engine                             4-6 4.      Roll Again                               ( 13 )                Ce nte r                           24*
+                                     4. Gyro                                                  Roll Again                                                     Tors o
+         5. Roll Again      1-3      5. Gyro                                              5.                                                                  ( 18 )                            23*
+         6. Roll Again               6. Gyro                                              6.
+                                                                                                                                                                                             22*
+       Left Torso                   1. Gyro                                              Right Torso                                                                       Right 21
+                                    2. Fusion Engine                                                                                                                        Le g
+     1. Medium Laser                3. Fusion Engine                                   1. Medium Laser                                                                      ( 13 ) 20*
+     2. Small Laser                                                                    2. Small Laser
+     3. Machine Gun         4-6 4. Fusion Engine                                       3. Machine Gun                                                                                        19*
+     4. Ammo (MG) 100                                                                  4. Ammo (MG) 100
+     5. Roll Again                  5. Heat Sink                                       5. Roll Again                                                                                            18*
+     6. Roll Again                  6. Roll Again                                      6. Roll Again
+                                                                                                                                                                                                17*
+
+1-3                                                                               1-3                                          HEAT DATA                                   Heat Sinks:          16
+
+                                                                                                                                Heat                                                            15*
+                                                                                                                               Level*                                      17 14*
+                                      Engine Hits                                                                                              Effects
+         1. Roll Again                  Gyro Hits                                         1.  Roll Again                         30    Shutdown                                                 13*
+         2. Roll Again                                                                    2.  Roll Again                         28    Ammo Exp, avoid on 8+
+         3. Roll Again               Sensor Hits                                          3.  Roll Again                         26    Shutdown, avoid on 10+                                   12
+                                     Life Support                                             Roll Again                         25    -5 Movement Points
+4-6 4. Roll Again                                                                 4-6 4.      Roll Again                         24    +4 Modifier to Fire                                      11
+                                                                                              Roll Again                         23    Ammo Exp, avoid on 6+
+         5. Roll Again                                                                    5.                                     22    Shutdown, avoid on 8+                                    10*
+         6. Roll Again                                                                    6.                                     20    -4 Movement Points
+                                                                                                                                 19    Ammo Exp, avoid on 4+                                    9
+                                                                                                                                 18    Shutdown, avoid on 6+
+                                                                                                                                 17    +3 Modifier to Fire                                      8*
+                                                                                                                                 15    -3 Movement Points
+                                                                                                                                 14    Shutdown, avoid on 4+                                    7
+                                                                                                                                 13    +2 Modifier to Fire
+       Left Leg                                                                          Right Leg                               10    -2 Movement Points                                       6
+                                                                                                                                  8    +1 Modifier to Fire
+     1. Hip                                                                            1. Hip                                     5    -1 Movement Points                                       5*
+     2. Upper Leg Actuator                                                             2. Upper Leg Actuator
+     3. Lower Leg Actuator                                                             3. Lower Leg Actuator                                                                                    4
+     4. Foot Actuator                                                                  4. Foot Actuator
+     5. Heat Sink                                                                      5. Heat Sink                                                                                             3
+     6. Heat Sink                                                                      6. Heat Sink
+                                                                 Damage Transfer                                                                                                                2
+                                                                      Diagram
+                                                                                                                                                                                                1
+
+                                                                                                                                                                                                0
+
+� 2024 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                           ARMOR DIAGRAM
+
+                                                                                                                           Standard Armor
+
+                                                                                                                                          He ad ( 9 )
+
+                                                                                                                           Le ft Tors o                 Right Tors o
+                                                                                                                                 ( 16 )                ( 16 )
+
+                            BATTLEMECH RECORD SHEET
+
+'MECH DATA                                                      WARRIOR DATA
+
+Type: Vindicator VND-1R                                         Name: Ji-ni Yamamoto
+
+ Movement Points:           Tonnage: 45                         Gunnery Skill: 4        Piloting Skill: 4
+ Walking: 4
+ Running: 6                 Tech Base: Inner Sphere
+ Jumping: 4
+ Engine Type: 180 Fusion    Rules Level: Introductory                Hits Taken 1 2 3 4 5 6
+                                                                Consciousness # 3 5 7 10 11 Dead
+                            Role:             Brawler
+
+Weapons & Equipment Inventory                      (hexes)
+                                              Min Sht Med Lng
+Qty Type                 Loc Ht Dmg            --1 2 3
+
+1 Small Laser            LA 1 3 [DE]
+
+1 PPC                    RA 10 10 [DE]        3 6 12 18                                                     Le ft Arm                     Ce nte r                    Right Arm
+                                                                                                               ( 14 )                      Tors o                        ( 14 )
+1 LRM 5                  LT 2 1/Msl           6 7 14 21                                                                                    ( 18 )
+                                                                                                           Le ft                                                            Rig ht
+                            [M,C,S]                                                                        Le g                           Ce nte r                           Le g
+                                                                                                           ( 18 )                         Tors o                            ( 18 )
+1 Medium Laser           HD 3 5 [DE]          --3 6 9
+                                                                                                                                            ( 9 )
+
+Ammo: (LRM 5) 24                                                                                                Le ft                                      Rig ht
+Quirks: Rugged (1 Point), Difficult Ejection                                                               Tors o Re ar                                Tors o Re ar
+
+                                                                                                                ( 6 )                                       ( 6 )
+
+BV: 1,126                                                                                                  INTERNAL STRUCTURE DIAGRAM
+
+                                                                                                                           Standard Structure                               Heat
+                                                                                                                                                                            Scale
+CRITICAL TABLE                                                                                                                     He ad
+                                                                                                           Le ft Tors o ( 11 )                                              Overflow
+                                                Head                                                                                                   Right Tors o ( 11 )
+
+       Left Arm                               1. Life Support          Right Arm                                                                                            30*
+                                              2. Sensors
+1-3  1. Shoulder                              3. Cockpit        1-3  1. Shoulder                                                                                            29
+     2. Upper Arm Actuator                    4. Medium Laser        2. Upper Arm Actuator
+     3. Lower Arm Actuator                    5. Sensors             3. Lower Arm Actuator                                                                                  28*
+     4. Hand Actuator                         6. Life Support        4. PPC
+     5. Small Laser                                                  5. PPC
+     6. Roll Again                                                   6. PPC                                Le ft                                       Rig ht               27
+                                                                                                           Arm
+         1. Roll Again                          Center Torso            1.  Roll Again                     ( 7 )                                       Arm                  26*
+         2. Roll Again                                                  2.  Roll Again
+         3. Roll Again                        1. Fusion Engine          3.  Roll Again                           Le ft                                 ( 7 )                25*
+                                              2. Fusion Engine              Roll Again                           Le g
+4-6 4. Roll Again                             3. Fusion Engine  4-6 4.      Roll Again                             ( 11 )                Ce nte r                           24*
+                                              4. Gyro                       Roll Again                                                   Tors o
+         5. Roll Again      1-3               5. Gyro                   5.                                                                ( 14 )                            23*
+         6. Roll Again                        6. Gyro                   6.
+                                                                                                                                                                         22*
+       Left Torso                   1. Gyro                            Right Torso                                                                     Right 21
+                                    2. Fusion Engine                                                                                                    Le g
+     1. Heat Sink                   3. Fusion Engine                 1. Heat Sink                                                                       ( 11 ) 20*
+     2. Heat Sink                                                    2. Heat Sink
+     3. Heat Sink           4-6 4. Fusion Engine                     3. Heat Sink                                                                                        19*
+     4. Heat Sink                                                    4. Heat Sink
+     5. LRM 5                       5. Jump Jet                      5. Heat Sink                                                                                           18*
+     6. Ammo (LRM 5) 24             6. Jump Jet                      6. Roll Again
+                                                                                                                                                                            17*
+
+1-3                                                             1-3                                        HEAT DATA                                   Heat Sinks:          16
+
+                                                                                                            Heat                                                            15*
+                                                                                                           Level*                                      16 14*
+                                               Engine Hits                                                                 Effects
+         1. Roll Again                           Gyro Hits              1.  Roll Again                       30    Shutdown                                                 13*
+         2. Roll Again                                                  2.  Roll Again                       28    Ammo Exp, avoid on 8+
+         3. Roll Again                        Sensor Hits               3.  Roll Again                       26    Shutdown, avoid on 10+                                   12
+                                              Life Support                  Roll Again                       25    -5 Movement Points
+4-6 4. Roll Again                                               4-6 4.      Roll Again                       24    +4 Modifier to Fire                                      11
+                                                                            Roll Again                       23    Ammo Exp, avoid on 6+
+         5. Roll Again                                                  5.                                   22    Shutdown, avoid on 8+                                    10*
+         6. Roll Again                                                  6.                                   20    -4 Movement Points
+                                                                                                             19    Ammo Exp, avoid on 4+                                    9
+                                                                                                             18    Shutdown, avoid on 6+
+                                                                                                             17    +3 Modifier to Fire                                      8*
+                                                                                                             15    -3 Movement Points
+                                                                                                             14    Shutdown, avoid on 4+                                    7
+                                                                                                             13    +2 Modifier to Fire
+       Left Leg                                                        Right Leg                             10    -2 Movement Points                                       6
+                                                                                                              8    +1 Modifier to Fire
+     1. Hip                                                          1. Hip                                   5    -1 Movement Points                                       5*
+     2. Upper Leg Actuator                                           2. Upper Leg Actuator
+     3. Lower Leg Actuator                                           3. Lower Leg Actuator                                                                                  4
+     4. Foot Actuator                                                4. Foot Actuator
+     5. Jump Jet                                                     5. Jump Jet                                                                                            3
+     6. Roll Again                                                   6. Roll Again
+                                              Damage Transfer                                                                                                               2
+                                                   Diagram
+                                                                                                                                                                            1
+
+                                                                                                                                                                            0
+
+� 2024 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+
+                                                                                                                             ARMOR DIAGRAM
+
+                                                                                                                             Standard Armor
+
+                                                                                                                                            He ad ( 6 )
+
+                                                                                                                             Le ft Tors o                 Right Tors o
+                                                                                                                                   ( 18 )                ( 18 )
+
+                            BATTLEMECH RECORD SHEET
+
+'MECH DATA                                                      WARRIOR DATA
+
+Type: Phoenix Hawk PXH-1                                        Name: Denver bin Isra'il
+
+Movement Points:            Tonnage: 45                         Gunnery Skill: 4          Piloting Skill: 4
+
+Walking: 6                  Tech Base: Inner Sphere
+
+Running: 9                  Rules Level: Introductory                Hits Taken 1 2 3 4 5 6
+                                                                Consciousness # 3 5 7 10 11 Dead
+Jumping: 6                  Role:              Skirmisher
+
+Engine Type: 270 Fusion
+
+Weapons & Equipment Inventory                       (hexes)
+                                               Min Sht Med Lng
+Qty Type                Loc Ht Dmg              --3 6 9
+
+1 Medium Laser          LA 3 5 [DE]
+
+1 Machine Gun           LA -- 2 [DB,AI] -- 1 2 3                                                              Le ft Arm                     Ce nte r                    Right Arm
+                                                                                                                 ( 10 )                      Tors o                        ( 10 )
+1 Large Laser           RA 8 8 [DE]            -- 5 10 15                                                                                    ( 23 )
+                                                                                                             Le ft                                                            Rig ht
+1 Medium Laser          RA 3 5 [DE]            --3 6 9                                                       Le g                           Ce nte r                           Le g
+                                                                                                             ( 15 )                         Tors o                            ( 15 )
+1 Machine Gun           RA -- 2 [DB,AI] -- 1 2 3
+                                                                                                                                              ( 5 )
+
+Ammo: (MG) 200                                                                                                    Le ft                                      Rig ht
+Quirks: Command Mek, Improved Communications,                                                                Tors o Re ar                                Tors o Re ar
+Ubiquitous (Inner Sphere), Ubiquitous (Clans)
+                                                                                                                  ( 4 )                                       ( 4 )
+
+BV: 1,145                                                                                                    INTERNAL STRUCTURE DIAGRAM
+
+                                                                                                                             Standard Structure                               Heat
+                                                                                                                                                                              Scale
+CRITICAL TABLE                                                                                                                       He ad
+                                                                                                             Le ft Tors o ( 11 )                                              Overflow
+                                       Head                                                                                                              Right Tors o ( 11 )
+
+       Left Arm                      1. Life Support                   Right Arm                                                                                              30*
+                                     2. Sensors
+1-3  1. Shoulder                     3. Cockpit                 1-3  1. Shoulder                                                                                              29
+     2. Upper Arm Actuator           4. Roll Again                   2. Upper Arm Actuator
+     3. Lower Arm Actuator           5. Sensors                      3. Lower Arm Actuator                                                                                    28*
+     4. Hand Actuator                6. Life Support                 4. Hand Actuator
+     5. Medium Laser                                                 5. Large Laser
+     6. Machine Gun                                                  6. Large Laser                          Le ft                                       Rig ht               27
+                                                                                                             Arm
+         1. Roll Again                 Center Torso                     1.  Medium Laser                     ( 7 )                                       Arm                  26*
+         2. Roll Again                                                  2.  Machine Gun
+         3. Roll Again               1. Fusion Engine                   3.  Roll Again                             Le ft                                 ( 7 )                25*
+                                     2. Fusion Engine                       Roll Again                             Le g
+4-6 4. Roll Again                    3. Fusion Engine           4-6 4.      Roll Again                               ( 11 )                Ce nte r                           24*
+                                     4. Gyro                                Roll Again                                                     Tors o
+         5. Roll Again      1-3      5. Gyro                            5.                                                                  ( 14 )                            23*
+         6. Roll Again               6. Gyro                            6.
+                                                                                                                                                                           22*
+       Left Torso                   1. Gyro                            Right Torso                                                                       Right 21
+                                    2. Fusion Engine                                                                                                      Le g
+     1. Jump Jet                    3. Fusion Engine                 1. Jump Jet                                                                          ( 11 ) 20*
+     2. Jump Jet                                                     2. Jump Jet
+     3. Jump Jet            4-6 4. Fusion Engine                     3. Jump Jet                                                                                           19*
+     4. Roll Again                                                   4. Roll Again
+     5. Roll Again                  5. Ammo (MG) 200                 5. Roll Again                                                                                            18*
+     6. Roll Again                  6. Roll Again                    6. Roll Again
+                                                                                                                                                                              17*
+
+1-3                                                             1-3                                          HEAT DATA                                   Heat Sinks:          16
+
+                                                                                                              Heat                                                            15*
+                                                                                                             Level*                                      10 14*
+                                      Engine Hits                                                                            Effects
+         1. Roll Again                  Gyro Hits                       1.  Roll Again                         30    Shutdown                                                 13*
+         2. Roll Again                                                  2.  Roll Again                         28    Ammo Exp, avoid on 8+
+         3. Roll Again               Sensor Hits                        3.  Roll Again                         26    Shutdown, avoid on 10+                                   12
+                                     Life Support                           Roll Again                         25    -5 Movement Points
+4-6 4. Roll Again                                               4-6 4.      Roll Again                         24    +4 Modifier to Fire                                      11
+                                                                            Roll Again                         23    Ammo Exp, avoid on 6+
+         5. Roll Again                                                  5.                                     22    Shutdown, avoid on 8+                                    10*
+         6. Roll Again                                                  6.                                     20    -4 Movement Points
+                                                                                                               19    Ammo Exp, avoid on 4+                                    9
+                                                                                                               18    Shutdown, avoid on 6+
+                                                                                                               17    +3 Modifier to Fire                                      8*
+                                                                                                               15    -3 Movement Points
+                                                                                                               14    Shutdown, avoid on 4+                                    7
+                                                                                                               13    +2 Modifier to Fire
+       Left Leg                                                        Right Leg                               10    -2 Movement Points                                       6
+                                                                                                                8    +1 Modifier to Fire
+     1. Hip                                                          1. Hip                                     5    -1 Movement Points                                       5*
+     2. Upper Leg Actuator                                           2. Upper Leg Actuator
+     3. Lower Leg Actuator                                           3. Lower Leg Actuator                                                                                    4
+     4. Foot Actuator                                                4. Foot Actuator
+     5. Roll Again                                                   5. Roll Again                                                                                            3
+     6. Roll Again                                                   6. Roll Again
+                                               Damage Transfer                                                                                                                2
+                                                    Diagram
+                                                                                                                                                                              1
+
+                                                                                                                                                                              0
+
+� 2024 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.

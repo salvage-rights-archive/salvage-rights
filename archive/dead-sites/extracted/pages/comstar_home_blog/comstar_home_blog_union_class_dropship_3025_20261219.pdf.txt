@@ -1,0 +1,72 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2019/08/union-class-dropship-3025.pdf
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_union_class_dropship_3025_20261219.pdf
+TITLE: union-class-dropship-3025.pdf
+
+Union (Obsolete Version)
+
+                             SPHEROID DROPSHIP RECORD SHEET                                                 Spheroid DropShip
+
+                                              Nose 180(18)                                                  3600 tons
+
+                                                                                                                       3 (1.5g)         5 (2.5g)
+
+                                                                                                            Inner Sphere / 2708
+
+                                                                                                  Standard Scale       Nose 10 10 10 --                --
+                                                                                                  1 PPC
+                                                                                                  2 AC/5               Nose 2    10 10 --              --
+                                                                                                  2 LRM 20
+                                                                                                  2 Medium             Nose 12 24 24 24 --
+                                                                                                  1 PPC
+                                                                                                  2 AC/5               Nose 6    10 --           --    --
+                                                                                                  2 LRM 20
+                                                                                                  1 Large              FL/R 20 10 10 --                --
+
+                                                                                                      2 Medium         FL/R 4    10 10 --              --
+                                                                                                  1 Large
+                                                                                                                       FL/R 24 24 24 24 --
+                                                                                                      2 Medium
+                                                                                                  1 Large              FL/R 16 18 8              --    --
+
+                                                                                                      2 Medium              12 -- --             --    --
+
+                                                                                                                       AL/R 16 18 8              --    --
+
+                                                                                                                            12 -- --             --    --
+
+                                                                                                                       Aft 8     18 8            --    --
+
+                                                                                                                            6    -- --           --    --
+
+                                                                                                  Ammo            LRM20:72
+                                                                                                  AC/5:100
+
+                             Standard Scale SI:11                                                 Cargo Bays/Equipments
+
+          Left Side 180(18)                                   Right Side 180(18)                  BattleMechs (4) with 2 doors
+                                                                                                  BattleMechs (8) with 2 doors
+                                                                                                  Fighters (2) with 2 doors
+                                                                                                  Cargo (1) with 2 doors (Cargo capacity:32.5t)
+                                                                                                  Life Boats/Escape Pods: 0/7
+
+                             Aft 100(10)
+
+Standard Scale Standard Armor (Damage Threshold)
+
+Nose            Left Side                         Right Side            Aft
+                                                                       100 (10)
+180 (18)        180 (18)                          180 (18)    FCS
+                                                              KF-Boom
+Avionics                     Sensors                          Right Thruster
+Life Support                 Engine
+Docking Collar               Left Thruster                         220t Fuel Burn Day:1.84 t/day
+Landing Gear
+                                                                                                                            90 Single
+                                                                                                  Nose: 30                                (148 total)
+                                                                                                  Aft: 14
+                                                                                                                  FL/R: 2x38 AL/R: 2x14
+
+6600                                                                                                        42                                         0
+
+                                                                                                                                 Printed by Mech Factory

@@ -1,0 +1,201 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/MFUKMechs/TIMBER%20WOLF%20KH.htm
+WAYBACK CAPTURE: 20030502071636
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_timber_wolf_kh_htm_20261219.html
+TITLE: TIMBER WOLF (MAD CAT) KH
+
+BattleMech Technical Readout
+Type/Model: |
+TIMBER WOLF (MAD CAT) KH |
+Tech: |
+Clan / 3055 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+75 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+375 XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 ER PPCs
+4 Streak SRM 4s
+1 ER Small Laser
+1 C3 Slave Unit*
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+TIMBER WOLF (MAD CAT) KH |
+Mass: |
+75 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+114 pts Endo Steel |
+7 |
+4.00 |
+(Endo Steel Loc: 1 LT, 1 RT, 1 CT, 2 LL, 2 RL)
+Engine: |
+375 XL |
+10 |
+19.50 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+19 Double [38] |
+8 |
+9.00 |
+(Heat Sink Loc: 1 LA, 1 RA, 1 LT, 1 RT)
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+230 pts Ferro-Fibrous |
+7 |
+12.00 |
+(Armor Crit Loc: 1 HD, 1 LA, 1 RA, 2 LT, 2 RT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+23 |
+36 |
+|
+Center Torso (Rear): |
+|
+9 |
+|
+L/R Side Torso: |
+16 |
+25/25 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+12 |
+24/24 |
+|
+L/R Leg: |
+16 |
+32/32 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+2 |
+6.00 |
+1 ER PPC |
+LA |
+15 |
+|
+2 |
+6.00 |
+2 Streak SRM 4s |
+RT |
+6 |
+50 |
+4 |
+6.00 |
+(Ammo Loc: 1 LT, 1 RT)
+1 ER Small Laser |
+RT |
+2 |
+|
+1 |
+.50 |
+2 Streak SRM 4s |
+LT |
+6 |
+|
+2 |
+4.00 |
+1 C3 Slave Unit* |
+CT |
+0 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+44 |
+|
+65 |
+75.00 |
+Crits & Tons Left: |
+|
+|
+|
+13 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+24,545,392 C-Bills |
+Battle Value: |
+2,440 |
+Cost per BV: |
+10,059.59 |
+Weapon Value: |
+4,021 / 3,499 (Ratio = 1.65 / 1.43) |
+Damage Factors:     |
+SRDmg = 51; MRDmg = 30; LRDmg = 12 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 6/4 |
+|
+Damage PB/M/L: 7/6/3,    Overheat: 1 |
+|
+Class: MH,    Point Value: 24 |
+|
+Specials: omni |

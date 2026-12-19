@@ -1,0 +1,428 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2022/08/battletech-master-glossary.xlsx
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_battletech_master_glossary_20261219.xlsx
+TITLE: battletech-master-glossary.xlsx
+
+[Workbook sheets: TacOps Advanced Rules]
+
+[Sheet: TacOps Advanced Rules]
+Chapter | Section | Topic | Paragraph | Page | Rule in Use | Notes
+ADVANCED GROUND MOVEMENT |  |  |  | 16 | 1 | 
+ | MOVEMENT MODES |  |  | 16 | 1 | 
+ |  | STANDING STILL (EXPANDED: MOVEMENT MODE) |  | 16 | 1 | 
+ |  | SPRINTING (MOVEMENT MODE) |  | 16 | 1 | Sprinting (Optional) [BMM pg 14]
+ |  | EVADING (MOVEMENT MODE) |  | 16 | 1 | 
+ |  |  | Skilled Evading |  | 1 | 
+ |  | SHIELDING (MOVEMENT MODE) |  | 17 | 1 | 
+ |  | PHYSICAL DEFENSE (MOVEMENT MODE) |  | 18 | 1 | 
+ |  | CRAWLING (MOVEMENT MODE) |  | 18 | 1 | 
+ |  | HURRIED MOVEMENT |  | 18 | 1 | 
+ |  | HULL DOWN |  | 19 | 1 | 
+ |  |  | Hull Down Vehicles | 20 | 1 | 
+ |  | BACKWARD MOVEMENT (EXPANDED) |  | 20 | 1 | Backwards Level Changes (Optional) [BMM pg 15]
+ |  | CLIMBING AND LEAPING |  |  | 1 | 
+ |  |  | Climbing |  | 1 | 
+ |  |  | Leaping |  | 1 | 
+ |  |  | Dangle-and-Drop |  | 1 | 
+ |  | STACKING (EXPANDED) |  | 20 | 1 | Partially Occupied Hexes (Optional) [BMM Pg 16]
+ | SKIDDING |  |  | 21 | 1 | 
+ | PILOTING SKILL ROLLS |  |  | 21 | 1 | 
+ |  | FUMBLES |  | 21 |  | 
+ |  | TAKING DAMAGE |  | 21 | 1 | 
+ |  | LEG DAMAGE |  | 22 |  | 
+ |  | FALLING (EXPANDED) |  | 22 |  | 
+ |  | ATTEMPTING TO STAND |  | 22 | 1 | 
+ |  |  | Careful Stand | 22 | 1 | Careful Stand (Optional) [BMM pg 19]
+ | VEHICLES |  |  | 22 |  | 
+ |  | MOVEMENT |  | 22 |  | 
+ |  |  | Lance Movement | 22 |  | 
+ |  |  | Speed | 22 |  | 
+ |  |  | Turn Modes | 22 |  | 
+ |  |  | Advanced Maneuvers | 23 |  | 
+ |  |  | Flipping Over | 24 |  | 
+ | INFANTRY |  |  | 25 | 1 | 
+ |  | SQUAD DEPLOYMENT |  | 25 | 1 | 
+ |  | MOVEMENT ON PAVEMENT |  | 25 | 1 | 
+ |  | FAST MOVEMENT |  | 25 | 1 | 
+ |  | CLIMBING |  | 25 | 1 | 
+ | MOVEMENT DICE (TIPS AND SUGGESTIONS) |  |  | 25 | 1 | 
+ | PLANETARY CONDITIONS |  |  | 26 | 1 | 
+ |  | EXPANDED MOVEMENT COST AND PLANETARY CONDITIONS RULES |  | 26 | 1 | 
+ |  |  | Units and Planetary Conditions | 27 | 1 | 
+ |  |  | Base Terrain, Terrain Modifications,
+Terrain Conditions and Weather Conditions | 28 | 1 | 
+ |  |  | Assigning Planetary Conditions | 28 | 1 | 
+ |  |  | Conflicting Planetary Conditions | 28 | 1 | 
+ |  | BASE TERRAIN TYPES |  | 28 | 1 | 
+ |  |  | Buildings | 28 | 1 | 
+ |  |  | Gravel Piles | 28 | 1 | 
+ |  |  | Half Levels | 29 | 1 | 
+ |  |  | Heavy Industrial Zone | 29 | 1 | 
+ |  |  | Jungle | 34 | 1 | 
+ |  |  | Magma | 34 | 1 | 
+ |  |  | Planted Fields | 36 | 1 | 
+ |  |  | Rough (Ultra) | 37 | 1 | 
+ |  |  | Rubble (Ultra) | 37 | 1 | 
+ |  |  | Sand | 37 | 1 | 
+ |  |  | Sheer Cliffs | 37 | 1 | 
+ |  |  | Tundra | 38 | 1 | 
+ |  |  | Woods (Ultra-Heavy) | 38 | 1 | 
+ |  | TERRAIN MODIFICATIONS |  | 38 | 1 | 
+ |  |  | Black Ice | 38 | 1 | 
+ |  |  | Bug Storms | 38 | 1 | 
+ |  |  | Deep Snow | 39 | 1 | 
+ |  |  | Extreme Depths | 40 | 1 | 
+ |  |  | Fire | 41 | 1 | 
+ |  | FIRE AND SMOKE RESOLUTION SEQUENCE |  |  | 1 | 
+ |  |  | Smoke | 45 | 1 | 
+ |  |  | Geyser | 46 | 1 | 
+ |  |  | Hazardous Liquid Pools | 47 | 1 | 
+ |  |  | Ice | 48 | 1 | 
+ |  |  | Mud | 48 | 1 | 
+ |  |  | Rapids | 48 | 1 | 
+ |  |  | Rails | 49 | 1 | 
+ |  |  | Roads | 49 | 1 | 
+ |  |  | Swamp | 49 | 1 | 
+ |  |  | Thin Snow | 50 | 1 | 
+ |  |  | Torrent | 50 | 1 | 
+ |  |  | Water Flow | 50 | 1 | 
+ |  | TERRAIN CONDITIONS |  | 52 | 1 | 
+ |  |  | Atmospheric Pressure (Density) | 52 | 1 | 
+ |  |  | Earthquake | 53 | 1 | 
+ |  |  | Electromagnetic Interference (EMI) | 53 | 1 | 
+ |  |  | High/Low Gravity | 53 | 1 | 
+ |  |  | Meteor Showers | 54 | 1 | 
+ |  |  | Tainted and Toxic Atmospheres | 54 | 1 | 
+ |  | WEATHER CONDITIONS |  | 55 | 1 | 
+ |  |  | FOG | 55 | 1 | 
+ |  |  | HAIL | 56 | 1 | 
+ |  |  | LIGHT | 56 | 1 | 
+ |  |  | RAIN | 57 | 1 | 
+ |  |  | SNOW | 58 | 1 | 
+ |  |  | WIND | 59 | 1 | 
+ |  |  | MISC. | 60 | 1 | 
+ |  | EXTREME TEMPERATURES |  | 60 | 1 | 
+ |  | BOG DOWN RULES |  | 60 | 1 | 
+ |  |  | Displacement | 60 | 1 | 
+ |  | CAREFUL MOVEMENT |  | 61 | 1 | 
+ |  | HEAT SCALE MODIFIERS |  | 62 | 1 | 
+ |  | TERRAIN FACTOR RULES |  | 63 | 1 | 
+ |  |  | Movement Damage |  | 1 | 
+ |  |  | Combat Damage |  | 1 | 
+ |  |  | Terrain Displacement |  | 1 | 
+ |  | PLANETARY CONDITIONS TABLES |  | 66 | 1 | 
+ADVANCED COMBAT |  |  |  | 72 | 1 | 
+ | GENERAL RULES |  |  | 72 | 1 | 
+ |  | EXPANDED CRITICAL HITS AND DAMAGE |  | 72 | 1 | 
+ |  |  | Advanced Determining Critical Hits |  | 1 | 
+ |  |  | Expanded Critical Damage |  |  | Expanded Damage Modifiers (Optional) [BMM pg 53]
+ |  |  | Keeping Damage Secret |  |  | 
+ |  | FUMBLES |  | 73 |  | 
+ |  | FLOATING CRITICAL RULE |  | 75 | 1 | Floating Criticals (Optional) [BMM pg 45]
+ |  | ADVANCED HIT LOCATIONS |  | 75 |  | 
+ |  |  | Four-Legged and Prone ’Mech Hit Location Table |  |  | 
+ |  |  | Advanced ’Mech Hit Location Table |  |  | 
+ |  | ENGINE EXPLOSIONS |  | 76 | 1 | Engine Explosions (Optional) [BMM pg 47]
+ |  |  | Ammunition |  | 1 | 
+ |  |  | Self-Destruct Sequence |  | 1 | 
+ |  | CALLED SHOTS |  | 76 | 1 | 
+ | WEAPON ATTACKS |  |  | 77 |  | 
+ |  | LINE OF SIGHT AND DEAD ZONES |  | 77 |  | 
+ |  |  | Dead Zone Rule |  |  | 
+ |  |  | Diagramming LOS |  |  | 
+ |  | GLANCING/DIRECT BLOWS |  | 78 |  | 
+ |  |  | Glancing Blow |  |  | 
+ |  |  | Direct Blow |  |  | 
+ |  | MISSED SHOTS |  | 79 |  | 
+ |  |  | Determining Where a Missed Shot Hit |  |  | 
+ |  |  | Level Difference |  |  | 
+ |  | DAMAGE |  | 81 |  | 
+ |  |  | Altered Energy Weapon Damage |  |  | 
+ |  |  | Woods Cover |  |  | 
+ |  |  | Cluster Hit Penalties |  |  | 
+ |  | ADVANCED FIRING |  | 82 | 1 | 
+ |  |  | Attacks Against Large Infantry Formations |  |  | 
+ |  |  | Bracing |  |  | 
+ |  |  | Careful Aim |  |  | 
+ |  |  | Extreme Range |  |  | 
+ |  |  | LOS Range |  |  | 
+ |  |  | Firing When Down |  | 1 | One-Armed Prone Fire (Optional) [BMM pg 30]
+ |  |  | Linking Weapons |  |  | 
+ |  |  | Opportunity Fire |  |  | 
+ |  |  | Opportunity Fire: Firing on the Move |  |  | 
+ |  |  | Expanded Reversing (Flipping) Arms |  | 1 | Expanded Arm Flipping (Optional) [BMM pg 25]
+ |  |  | Suppressing Fire |  |  | 
+ |  | PARTIAL COVER |  | 85 |  | 
+ |  |  | Expanded Partial Cover |  |  | 
+ |  |  | Taking Cover |  |  | 
+ | PHYSICAL COMBAT |  |  | 86 | 1 | 
+ |  | WEIGHT CLASS PHYSICAL ATTACK MODIFIERS |  | 86 | 1 | 
+ |  | NEW PHYSICAL ATTACK WEAPONS |  | 86 | 1 | 
+ |  | NEW ATTACK TYPES |  | 86 | 1 | 
+ |  |  | Blocking a Physical Attack |  | 1 | 
+ |  |  | Grabbing |  | 1 | 
+ |  |  | Grappling |  | 1 | 
+ |  |  | Jump Jet Attack |  | 1 | 
+ |  |  | Tripping |  | 1 | 
+ |  | CHARGING |  | 89 | 1 | 
+ |  | DEATH FROM ABOVE |  | 89 | 1 | 
+ |  | INTENTIONAL FALLS FROM ABOVE |  | 89 | 1 | 
+ | PICKING UP AND THROWING OBJECTS |  |  | 90 |  | 
+ |  |  | Throwing Capabilities | 90 |  | 
+ |  | PICKING UP INANIMATE OBJECTS |  | 90 |  | 
+ |  |  | Carrying Inanimate Objects/Units |  |  | 
+ |  |  | Throwing Inanimate Objects |  |  | 
+ |  | THROWING ’MECHS AND PROTOMECHS |  | 93 |  | 
+ |  |  | Attacks Against Units Carrying ’Mechs/ProtoMechs |  |  | 
+ |  | PICKING UP AND THROWING VEHICLES |  | 94 |  | 
+ |  |  | Picking Up a Friendly Vehicle |  |  | 
+ |  |  | Picking Up an Enemy Vehicle |  |  | 
+ |  |  | Throwing a Vehicle |  |  | 
+ |  |  | Attacks Against Units Carrying Vehicles |  |  | 
+ |  | PICKING UP AND THROWING BATTLE ARMOR |  | 95 |  | 
+ |  |  | Picking Up Friendly Battle Armor |  |  | 
+ |  |  | Picking Up Enemy Battle Armor |  |  | 
+ |  |  | Throwing Battle Armor |  |  | 
+ |  |  | Attacks Against Units Carrying Battle Armor |  |  | 
+ |  | DROPPING OR SETTING DOWN INANIMATE OBJECTS |  | 96 |  | 
+ |  | DRAGGING A ’MECH |  | 97 |  | 
+ | OTHER COMBAT WEAPONS AND EQUIPMENT |  |  | 97 | 1 | 
+ |  | SPECIAL: SHUTTING OFF EQUIPMENT |  | 97 | 1 | 
+ |  | ACTIVE PROBES |  | 97 | 1 | 
+ |  |  | Hidden Units (Expanded) |  | 1 | 
+ |  |  | Targeting |  | 1 | 
+ |  |  | Concealing Information |  | 1 | 
+ |  |  | Minefields |  | 1 | 
+ |  |  | ECM Suites |  | 1 | 
+ |  | ANTI-MISSILE SYSTEMS |  | 98 | 1 | 
+ |  |  | Enhanced Missile Defense |  | 1 | 
+ |  |  | Used As a Weapon |  | 1 | 
+ |  | AUTOCANNONS |  |  | 1 | 
+ |  |  | Optional Firing Modes | 98 | 1 | 
+ |  | ECM SUITES |  | 98 | 1 | 
+ |  |  | ECCM |  | 1 | 
+ |  |  | Ghost Targets |  | 1 | 
+ |  | ENERGY WEAPONS |  | 100 | 1 | 
+ |  | MACHINE GUNS |  | 100 | 1 | 
+ |  |  | Rapid-Fire Mode |  | 1 | 
+ |  | MISSILES |  | 101 | 1 | 
+ |  | PARTICLE PROJECTOR CANNON (PPC) |  | 101 | 1 | 
+ |  |  | Disengaging Inhibitor |  | 1 | 
+ |  |  | Overcharging |  | 1 | 
+ |  | RETRACTABLE BLADE |  | 102 | 1 | 
+ | HEAT |  |  | 102 |  | 
+ |  | AVOIDING SHUTDOWN |  | 102 |  | 
+ |  | REROUTING HEAT SINK COOLANT (’MECHS ONLY) |  | 103 |  | 
+ |  | HEAT SINK COOLANT FAILURE (’MECHS ONLY) |  | 103 |  | 
+ |  |  | Coolant Systems |  |  | 
+ | VEHICLES |  |  | 105 |  | 
+ |  | AMMUNITION TRAILERS |  | 105 |  | 
+ |  | FIRING ARCS |  | 105 | 1 | 
+ |  | VEHICLE EFFECTIVENESS |  | 105 |  | 
+ |  |  | Ground Combat Vehicle Hit Location Table |  |  | 
+ |  |  | Motive System Damage Table |  |  | 
+ |  | VEHICLES AND FIELDWORKS |  | 105 |  | 
+ |  | VTOL BOMBING |  | 106 | 1 | 
+ | INFANTRY |  |  |  |  | 
+ |  | DIGGING IN |  | 106 | 1 | 
+ |  |  | Hitting the Deck |  | 1 | 
+ |  | CONVENTIONAL INFANTRY SQUAD DEPLOYMENT |  | 106 | 1 | 
+ |  | USING NON-INFANTRY UNITS AS COVER |  | 106 | 1 | 
+ |  | INFANTRY MORTARS |  | 106 | 1 | 
+ |  | BATTLE ARMOR INFANTRY |  | 106 | 1 | 
+ |  | BATTLE ARMOR VS. BATTLE ARMOR |  | 107 | 1 | 
+ |  | BATTLE ARMOR UNDERWATER |  | 107 | 1 | 
+ | WEAPON RESOLUTION DICE (TIPS AND IDEAS) |  |  | 107 |  | 
+ADVANCED BUILDINGS |  |  |  | 112 | 1 | 
+ | ADVANCED BUILDING CLASSIFICATIONS |  |  | 112 | 1 | 
+ |  | BUILDING CLASSIFICATIONS |  | 114 | 1 | 
+ |  |  | Tents | 114 | 1 | 
+ |  |  | Hangars | 114 | 1 | 
+ |  |  | Standard Buildings | 114 | 1 | 
+ |  |  | Walls | 114 | 1 | 
+ |  |  | Bridges | 114 | 1 | 
+ |  |  | Gun Emplacements | 115 | 1 | 
+ |  |  | Fortresses | 115 | 1 | 
+ |  |  | Castles Brian | 115 | 1 | 
+ | STANDARD RULES EXPANSIONS |  |  | 116 | 1 | 
+ |  | MOVING THROUGH ADVANCED BUILDINGS |  | 116 | 1 | 
+ |  |  | Climbing Buildings |  | 1 | 
+ |  |  | Small Buildings |  | 1 | 
+ |  |  | Advanced Building Features |  | 1 | 
+ |  | ADVANCED BUILDING CRITICAL DAMAGE |  | 118 | 1 | 
+ |  |  | Critical Hit Effects |  | 1 | 
+ |  | ARMORED BUILDINGS |  | 119 | 1 | 
+ |  | ATTACKING BUILDINGS FROM WITHIN |  | 119 | 1 | 
+ |  | CONSTRUCTION FACTOR (EXPANDED) |  | 119 | 1 | 
+ |  | BUILDING COLLAPSE (EXPANDED) |  | 121 | 1 | 
+ |  |  | Multi-Hex Building Collapse |  | 1 | 
+ |  |  | Building Collapse Splash Damage |  | 1 | 
+ |  |  | Scaled Damage |  | 1 | 
+ |  |  | Order of Damage |  | 1 | 
+ |  |  | Domino Effect |  | 1 | 
+ |  | SCALED DAMAGE |  | 124 | 1 | 
+ | BUILDING CONSTRUCTION |  |  | 126 | 1 | 
+ |  | BUILDING BASICS |  | 126 | 1 | 
+ |  |  | Technology Base |  | 1 | 
+ |  |  | Building Classification |  | 1 | 
+ |  |  | Construction Factor (CF) |  | 1 | 
+ |  |  | Complexes |  | 1 | 
+ |  | THE DESIGN PROCESS |  | 126 | 1 | 
+ |  | STEP 1: ESTABLISH SUPERSTRUCTURE |  | 126 | 1 | 
+ |  |  | Choose Technology Base |  | 1 | 
+ |  |  | Choose Building Classification |  | 1 | 
+ |  |  | Choose Building Type |  | 1 | 
+ |  |  | Choose Construction Factor |  | 1 | 
+ |  |  | Choose Size and Shape |  | 1 | 
+ |  |  | Complexes |  | 1 | 
+ |  | STEP 2: ADD ARMOR |  | 128 | 1 | 
+ |  | STEP 3: INSTALL COMPONENTS |  | 129 | 1 | 
+ |  |  | Unspecified Equipment |  | 1 | 
+ |  |  | Light and Medium Weapons |  | 1 | 
+ |  |  | Heavy and Capital Weapons |  | 1 | 
+ |  |  | Power Systems and Power Amplifiers |  | 1 | 
+ |  |  | Crew Systems and Quarters |  | 1 | 
+ |  | STEP 4: COMPLETE THE RECORD SHEET |  | 131 | 1 | 
+ | ADVANCED BUILDING EQUIPMENT |  |  | 131 | 1 | 
+ |  | AUTOMATED WEAPONS |  | 131 | 1 | 
+ |  | POWER GENERATORS |  | 131 | 1 | 
+ |  | LIQUID FUEL/CHEMICAL STORAGE TANKS |  | 132 | 1 | 
+ |  |  | Generator Fuel |  | 1 | 
+ |  |  | Construction Rules |  | 1 | 
+ |  | ENVIRONMENTAL SEALING |  | 134 | 1 | 
+ |  | HEAVY METAL SUPERSTRUCTURE |  | 135 | 1 | 
+ |  | HIGH/LOW CEILINGS |  | 135 | 1 | 
+ |  | INDUSTRIAL ELEVATORS |  | 135 | 1 | 
+ |  | LARGE DOORS |  | 136 | 1 | 
+ |  | OPEN-SPACE CONSTRUCTION |  | 138 | 1 | 
+ |  | SUBSURFACE/UNDERWATER STRUCTURES |  | 139 | 1 | 
+ |  | TUNNELS |  | 139 | 1 | 
+ | CASTLES BRIAN COMPLEXES |  |  |  | 1 | 
+GENERAL RULES |  |  |  | 146 | 1 | 
+ | ADVANCED SCATTER |  |  | 146 |  | 
+ |  | ADVANCED ALTITUDE BOMBING SCATTER |  | 146 |  | 
+ | ARTILLERY |  |  | 147 | 1 | 
+ |  | ARTILLERY NOT DIRECTLY ON THE PLAYING AREA |  |  | 1 | 
+ |  |  | Artillery and Rolling Maps |  | 1 | 
+ |  |  | Pre-Designated Hexes |  | 1 | 
+ |  | TARGETING |  | 147 | 1 | 
+ |  |  | Airborne Targeting |  | 1 | 
+ |  |  | Artillery Spotters |  | 1 | 
+ |  |  | Determining Hits |  | 1 | 
+ |  | DAMAGE |  | 150 | 1 | 
+ |  | DIRECT-FIRE ARTILLERY |  | 153 | 1 | 
+ |  |  | Direct Fire |  | 1 | 
+ |  |  | Indirect Fire at Targets Seventeen Hexes or Less Away |  | 1 | 
+ |  |  | Bore Sighting |  | 1 | 
+ |  |  | Pointblank Attacks |  | 1 | 
+ |  |  | Flak |  | 1 | 
+ |  | COUNTER-BATTERY FIRE |  | 154 | 1 | 
+ |  | PLANETARY CONDITIONS |  | 154 | 1 | 
+ |  |  | Weather Conditions |  | 1 | 
+ |  |  | Atmospheric Pressure (Density) |  | 1 | 
+ |  |  | High/Low Gravity |  | 1 | 
+ | BATTLE ARMOR WEIGHTS |  |  | 154 | 1 | 
+ | BATTLEFIELD WRECKAGE |  |  | 155 | 1 | 
+ | BOARDING ACTIONS (NON-INFANTRY) |  |  | 156 | 1 | 
+ |  | MOUNTING THROUGH A BAY DOOR (INTO A CARGO BAY) |  | 156 | 1 | 
+ |  | WEAPON ATTACKS IN CARGO BAYS |  | 156 | 1 | 
+ |  |  | Attacks Against the Interior of a DropShip or Large Naval Vessel |  | 1 | 
+ |  |  | Attacks Against Cargo |  | 1 | 
+ |  |  | Attacks Against Transport Bays |  | 1 | 
+ |  |  | Weapon Attacks Against Active Units in Cargo Bays |  | 1 | 
+ |  | FIRE DUE TO WEAPON ATTACKS IN CARGO BAYS |  | 158 | 1 | 
+ | COMMAND-LEVEL (TACTICAL) COMMS |  |  | 159 | 1 | 
+ |  | COMMANDERS |  | 159 | 1 | 
+ |  |  | Banking Initiative (Force Commander Only) |  |  | 
+ |  |  | Forcing the Initiative (Force Commander Only) |  |  | 
+ |  |  | Off-Map Movement |  |  | 
+ |  |  | Overrun Combat |  |  | 
+ |  |  | Communications Disruption |  |  | 
+ |  |  | Zone of Control (Sub-Force Commander Only) |  |  | 
+ |  |  | Sharp Shooters (Sub-Force Commander Only) |  |  | 
+ |  |  | Brawlers (Sub-Force Commander Only) |  |  | 
+ |  |  | Anti-Aircraft Specialists (Sub-Force Commander Only) |  |  | 
+ |  |  | Ground Attack Specialists (Sub-Force Commander Only) |  |  | 
+ |  | SATELLITES |  | 161 | 1 | 
+ |  |  | Establishing Uplink |  | 1 | 
+ |  |  | Communications Equipment (Mobile HQs) |  | 1 | 
+ |  |  | Satellite Imagers |  | 1 | 
+ |  |  | Electronic Countermeasures |  | 1 | 
+ | EJECTION AND ABANDONING UNITS |  |  | 164 | 1 | 
+ |  | ’MECHS |  |  | 1 | 
+ |  | VEHICLES |  |  | 1 | 
+ |  | NAVAL VESSELS |  |  | 1 | 
+ | FATIGUE |  |  | 166 |  | 
+ | IMPROVED POSITIONS |  |  | 166 | 1 | 
+ | INFANTRY VS. INFANTRY ACTIONS |  |  | 167 | 1 | 
+ |  | BOARDING ACTIONS (INFANTRY) |  | 167 | 1 | 
+ |  |  | Docking and Grappling Aerospace Units |  | 1 | 
+ |  |  | Grappling Large Naval Vessels |  | 1 | 
+ |  |  | Grappling Mobile Structures |  | 1 | 
+ |  | INFANTRY VS. INFANTRY ACTION INSIDE A BUILDING |  | 169 | 1 | 
+ |  | RESOLVING INFANTRY VS. INFANTRY ACTIONS |  | 169 | 1 | 
+ |  |  | Marine Points Score |  | 1 | 
+ |  |  | Building Modifier |  | 1 | 
+ |  |  | Ratio of Attackers vs. Defenders |  | 1 | 
+ |  |  | Infantry vs. Infantry Action Roll |  | 1 | 
+ |  |  | Letters on the Infantry vs. Infantry Action Table |  | 1 | 
+ |  | RE-CONVERTING MARINE POINTS SCORE |  | 173 | 1 | 
+ |  | CREW LOSSES AND CREW HITS |  | 174 | 1 | 
+ |  | USING A CAPTURED UNIT/BUILDING |  | 175 | 1 | 
+ | MINEFIELDS |  |  | 175 | 1 | 
+ |  | CONVENTIONAL MINEFIELDS |  | 176 | 1 | 
+ |  | COMMAND-DETONATED MINEFIELDS |  | 177 | 1 | 
+ |  | VIBRABOMB MINEFIELDS |  | 177 | 1 | 
+ |  | ACTIVE MINEFIELDS |  | 177 | 1 | 
+ |  | COMBINED MINEFIELDS |  | 178 | 1 | 
+ |  | WEAPON-DELIVERED MINEFIELDS |  | 178 | 1 | 
+ |  | CLEARING MINEFIELDS |  | 178 | 1 | 
+ | MORALE |  |  | 179 | 1 | Forced Withdrawal and Broken Morale (Simplified Optional) [BMM pg 81]
+ |  | MORALE CHECKS |  | 179 | 1 | 
+ |  |  | Non-Infantry Units |  | 1 | 
+ |  |  | Conventional Infantry |  | 1 | 
+ |  |  | Battle Armor |  | 1 | 
+ |  |  | Making the Morale Check |  | 1 | 
+ |  | BROKEN MORALE |  | 180 | 1 | 
+ |  | RECOVERING NERVE |  | 181 | 1 | 
+ | REARMING UNDER FIRE |  |  | 181 | 1 | 
+ |  |  | Rearming Aerospace Units |  | 1 | 
+ | ROLLING MAPS |  |  | 182 | 1 | 
+ | SIMULTANEOUS MOVEMENT |  |  | 183 |  | 
+ |  | PLOTTING MOVEMENT |  | 183 |  | 
+ |  | MOVEMENT |  | 183 |  | 
+ |  |  | Stacking |  |  | 
+ | TAKING CONTROL OF A UNIT |  |  | 184 | 1 | 
+ |  | ABANDONED UNITS |  | 184 | 1 | 
+ |  | SWARMING |  | 185 | 1 | 
+ | TRANSPORT BAYS (EXPANDED) |  |  | 185 | 1 | 
+ | VEHICLE CREWS |  |  | 186 | 1 | 
+ |  | CREW NUMBERS AND ABILITIES |  | 186 | 1 | 
+ |  |  | Single Crewman |  | 1 | 
+ |  |  | Two Crewmen |  | 1 | 
+ |  |  | Multiple Crewmen |  | 1 | 
+ | ZIP LINES |  |  | 187 | 1 | 
+ | CONCEALING INFORMATION |  |  | 187 |  | 
+ |  | RECORD SHEETS AND SET-UP |  | 187 |  | 
+ |  | AVAILABLE INFORMATION |  | 187 |  | 
+ |  | SCANNING |  | 187 |  | 
+ |  |  | Active Sensors |  |  | 
+ |  |  | Active Probes |  |  | 
+ |  |  | Standard Sensors |  |  | 
+ |  |  | Visual Inspection |  |  | 
+ | DOUBLE-BLIND RULES |  |  | 188 |  | 
+ |  |  | Simultaneous Movement | 188 |  | 
+ |  |  | Double-Blind Play on the Space Map | 188 |  | 
+ |  | SEQUENCE OF PLAY |  | 188 |  | 
+ |  | INITIATIVE PHASE |  | 188 |  | 
+ |  | MOVEMENT PHASE (SPOTTING PHASE) |  | 192 |  | 
+ |  |  | Visual Spotting |  |  | 
+ |  |  | Sensor Spotting |  |  | 
+ |  |  | ECM/Stealth Systems |  |  | 
+ |  | WEAPON ATTACK PHASE |  | 193 |  | 
+ | UNDERWATER COMBAT |  |  | 193 |  | 
+ |  |  | Underwater Visual Range |  |  | 
+ |  |  | Sensor Ranges |  |  | 
+ |  |  | Water Line LOS |  |  | 
+ |  |  | Attacking Across The Water Line |  |  | 
+ |  |  | Torpedoes |  |  | 

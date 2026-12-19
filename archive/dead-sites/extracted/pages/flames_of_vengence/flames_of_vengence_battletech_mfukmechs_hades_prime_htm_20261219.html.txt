@@ -1,0 +1,223 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/HADES%20PRIME.htm
+WAYBACK CAPTURE: 20030117210601
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_hades_prime_htm_20261219.html
+TITLE: HADES PRIME
+
+BattleMech Technical Readout
+Type/Model: |
+HADES PRIME |
+Tech: |
+Clan / 3055 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+65 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+325 XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 ER PPCs
+1 Streak SRM 6
+1 Active Probe
+1 Anti-Missile System
+3 ER Medium Lasers
+1 ECM Suite
+1 C3 Slave Unit*
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+HADES PRIME |
+Mass: |
+65 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+104 pts Endo Steel |
+7 |
+3.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 1 CT, 2 LL, 2 RL)
+Engine: |
+325 XL |
+10 |
+12.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+15 Double [30] |
+4 |
+5.00 |
+(Heat Sink Loc: 1 LA, 1 RA)
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+211 pts Ferro-Fibrous |
+7 |
+11.00 |
+(Armor Crit Loc: 1 HD, 1 LA, 1 RA, 2 LT, 2 RT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+21 |
+35 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+15 |
+23/23 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+10 |
+20/20 |
+|
+L/R Leg: |
+15 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+2 |
+6.00 |
+1 ER PPC |
+LA |
+15 |
+|
+2 |
+6.00 |
+1 Streak SRM 6 |
+RT |
+4 |
+15 |
+3 |
+4.00 |
+(Ammo Loc: 1 RT)
+1 Active Probe |
+RT |
+0 |
+|
+1 |
+1.00 |
+1 Anti-Missile System |
+RT |
+1 |
+24 |
+2 |
+1.50 |
+(Ammo Loc: 1 RT)
+3 ER Medium Lasers |
+LT |
+15 |
+|
+3 |
+3.00 |
+1 ECM Suite |
+LT |
+0 |
+|
+1 |
+1.00 |
+1 C3 Slave Unit* |
+CT |
+0 |
+|
+1 |
+1.00 |
+1 Targeting Computer |
+LT |
+|
+|
+3 |
+3.00 |
+TOTALS: |
+|
+50 |
+|
+67 |
+65.00 |
+Crits & Tons Left: |
+|
+|
+|
+11 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+19,927,530 C-Bills |
+Battle Value: |
+2,514 |
+Cost per BV: |
+7,926.62 |
+Weapon Value: |
+3,318 / 3,195 (Ratio = 1.32 / 1.27) |
+Damage Factors:     |
+SRDmg = 39; MRDmg = 27; LRDmg = 18 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 5/4 |
+|
+Damage PB/M/L: 6/4/2,    Overheat: 3 |
+|
+Class: MH,    Point Value: 25 |
+|
+Specials: omni, ecm, prb |

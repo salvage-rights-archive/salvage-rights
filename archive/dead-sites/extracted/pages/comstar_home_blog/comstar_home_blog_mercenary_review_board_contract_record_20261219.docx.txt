@@ -1,0 +1,170 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2024/07/mercenary-review-board-contract-record.docx
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_mercenary_review_board_contract_record_20261219.docx
+TITLE: mercenary-review-board-contract-record.docx
+
+4888865-476250Player Name
+0Player Name
+2406015-476250Current WarChest Points
+0Current WarChest Points
+-153035-476250Force Name/Faction
+0Force Name/Faction
+Mercenary Review Board Contract Record
+BattleTech Missions: The Dr Thomas Hughes Affair
+Mission 1: Recon [Force BV:_________] [WarChest Points Earned:________]
+Unit (Variant)
+Type
+Tons
+G/P
+BV
+K
+T
+A
+I
+AM
+H
+WP
+
+Mission 2: Skirmish [Force BV:_________] [WarChest Points Earned:________]
+Unit (Variant)
+Type
+Tons
+G/P
+BV
+K
+T
+A
+I
+AM
+H
+WP
+
+Mission 3: Assault [Force BV:_________] [WarChest Points Earned:________]
+Unit (Variant)
+Type
+Tons
+G/P
+BV
+K
+T
+A
+I
+AM
+H
+WP
+
+Reinforcements [Starting BV:_________]
+Unit
+Type
+Tons
+G/P
+BV
+K
+T
+A
+I
+AM
+H
+WP
+
+[New WarChest Points Total:_________] (Record Units to Sell/Buy on next page)
+BV = BattleValue K=Kills T=Train A= Armor Damage I= Internal Damage AM=Ammo H=Crew/MW Hits
+Repair and Rearm
+WP Cost
+Repair ‘Mechs Entire Armor* #
+Tonnage
+Repair ‘Mechs Entire Internal Structure** #
+Tonnage x 2
+Purchase ‘Mech (Introductory) #
+Tonnage x 10
+Purchase ‘Mech (Standard) #
+Tonnage x 20
+Purchase ‘Mech (Advanced) #
+Tonnage x 30
+Repair Vehicles Entire Armor* #
+Tonnage/2
+Repair Vehicles Entire Internal Structure** #
+Tonnage
+Purchase Vehicle (Introductory Rules) #
+Tonnage x 5
+Purchase Vehicle (Standard Rules) #
+Tonnage x 10
+Purchase Vehicle (Advanced Rules) #
+Tonnage x 15
+Repair Battle Armor #
+No. of suits x tonnage per suit x 2.5
+Purchase Battle Armor (Includes Pilot) #
+No. of suits x Tonnage per suit x 50
+Sell ‘Mech*** #
+Tonnage x 5
+Sell Vehicle *** #
+Tonnage x 2.5
+Re-arm Unit (Introductory, per ton
+of ammunition [AC, LRM, SRM, MG])
+5
+Re-arm Unit (Standard, per ton
+of ammunition [Streak, Narc, Artemis, Inferno, Smoke, Flak, LBX, Gauss, UAC, AMS, A-POD, B-POD, Flechette, Fragmentation, Precision, Armour Piercing, Semi-Guided, Arrow IV, ATM, MML, HAG])
+10
+Re-arm Unit (Advanced/Experimental, per ton
+of ammunition – Any ammo types found in Tech Manual or TacOps)
+50
+Hire new MechWarrior ****
+100
+Hire new Vehicle Crew ****
+200
+Heal MechWarrior/Crew
+See below
+Reconfigure Omni-Mech or Omni-Vehicle. #
+Tonnage/4
+Hire new foot infantry platoon (Per Squad)
+100 (20)
+Hire new motorized infantry platoon (Per Squad)
+200 (40)
+Hire new jump infantry platoon (Per Squad)
+300 (60)
+Hire new mechanized infantry platoon (Per Squad)
+400 (100)
+Hire Anti-Mech Infantry
+Infantry Cost x 1.5
+#Unit has Clan or Clan Mixed Technology Base
+Cost x 2
+#Unit has Inner Sphere Mixed Technology Base
+Cost x 1.25
+Convert DropShip Bay
+100
+Skill
+Cost
+Injury
+Cost
+5->4
+150
+1 Hit (Lightly Wounded)
+10
+4->3
+200
+2 Hits (Moderately Wounded)
+30
+3->2
+300
+3 Hits (Heavily Wounded)
+60
+2->1
+500
+4 Hits (Critically Wounded)
+100
+1->0
+750
+5 Hits (Incapacitated)
+150
+Buy new SPA
+100 X SPA Level
+6 Hits (KIA)
+Not Possible
+
+Heal Vehicle Crew (Driver and/or Commander hit results)
+60 per damage
+* Armor is restored only to locations which do not have internal structure damage.
+** ’Mechs whose center torso internal structure has been reduced to 0 cannot be repaired.
+*** A ’Mech must be fully repaired before it can be sold.
+**** Regular Training Level (Piloting 5, Gunner 4). Does not come with a ’Mech; a new ’Mech must be purchased separately. See Hiring Hall for expanded rules
+Units to buy/sell: ->

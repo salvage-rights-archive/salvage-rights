@@ -1,0 +1,299 @@
+SOURCE: https://comstar.home.blog/2023/05/27/the-battle-of-lootera-city/
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_post_the_battle_of_lootera_city_20261219.html
+TITLE: The Battle of Lootera City – ComStar
+
+Skip to content
+ComStar
+BattleTech A Game of Armoured Combat
+Menu
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+The Battle of Lootera City
+Posted on May 27, 2023 August 10, 2023 by Stuart Marsh
+The Battle for Lootera City is a Multiplayer special event format designed for 4-8 players over 8-10 hours of game play.
+Historical Overview
+The Battle for Huntress is over! The Second Star League forces of Task Force Serpent, following the exodus road provided by the former Clan MechWarrior, Trent, has led the forces of the Second Star League to the homeworld of Clan Smoke Jaguar in Clan Space.
+Led by Brevet General Ariana Winston and the forces of the Eridani Light Horse, Task Force Serpent defeated two galaxies of second line, mostly solhama forces that garrisoned Huntress. All that remains of the Smoke Jaguars now is a small rebel force led by the once commander of the Huntress garrison, Galaxy Commander Russou Howell.
+With the defeat of Clan Smoke Jaguar on Huntress, the Second Star League Forces set about dismantling or destroying the war infrastructure on the world, from BattleMechs to Factories. Unknown to Task Force Serpent, a large contingent of Clan Smoke Jaguar forces were on route back to Huntress after being defeated by Task Force Bulldog and retreating from the former Clan Smoke Jaguar Occupation Zone.
+This force, made of a mixture of frontline Omni-Mechs, 2nd line BattleMechs and even Inner Sphere BattleMechs taken as Isorla, entered the system and immediately launched a counter offensive sending DropShips containing combat forces to Lootera and the Abysmal continent.
+The forces of the Second Star League Task Force Serpent, while rested and repaired, now faced a fight for their lives against the very best forces of Clan Smoke Jaguar.
+Force Construction Rules
+Each Players Force may have 15,000 BV of units. BV may not be exceeded or shared with other players.
+Forces may have a maximum of 12 units organised into Formations as detailed below.
+Inner Sphere forces may contain 1-3 Formations. Inner Sphere Formations are Lances and contains 4 units (BattleMechs, Combat Vehicles, BattleArmour or Conventional Infantry)
+Clan forces may contain 1-2 Formations. Clan Formations are Star and contains 5 Points. A Point can be either 1 BattleMech, 2 Combat Vehicles, 1 Squad of BattleArmour or 1 Platoon of Conventional Infantry.
+ComStar forces may contain 1-2 Formations. ComStar Formations are Level II’s and contains 6 Level 1. A Level 1 can be either 1 BattleMech, 1 Combat Vehicles, 1 Squad of BattleArmour or 1 Platoon of Conventional Infantry.
+Partial Formations are not permitted, but Formations may be made of mixed unit types.
+BV does not have to be split equally between Formations .
+Each Force may have between 4-12 BattleMechs
+Each Force may include 0-8 support units (choose from Combat Vehicles , BattleArmour , Conventional Infantry , Protomechs [Clan Only] )
+No AeroSpace units may be selected.
+Units must have an Introduction Date of of 3060 or before.
+Forces may be chosen from the appropriate Master Unit List for that faction.
+Clan Smoke Jaguar may also use the Generic IS Clan MUL
+Task Force Serpent Forces may also use Generic Inner Sphere MUL and Second Star League MUL
+Each Force may include no more than one unit that have artillery weapons.
+Forces may not share the effects of C3 , NARC or TAG abilities in battle with other friendly forces, but may act as Spotters for Indirect Fire.
+Each force may include 1 salvage/isorla unit (BattleMech or Combat Vechicle) from another MUL
+Units may have a Training Level of Regular (G4/P5) to Elite (G2/P3). Forces may include up to one Heroic (G1/P2) or Legendary Unit (G0/P0).
+Each Formation should have one Formation Commander . Each Force should have one Force Commander . These units may select Special Pilot Abilities as shown below.
+Each Formation may choose a Formation Type (Campaign Ops/Clan Invasion Box).
+Foot Infantry, Jump Infantry and BattleArmour must have a unit in the force which has Troop Capacity to carry them or Mechanised BattleArmour can be carrier by Omni-Units (or any units if the BattleArmour are equipped with MagClamps). Motorised Infantry, Mechanised Infantry, or Battle Armour with a ground movement of 3P do not need transport.
+Force Commanders
+Force commanders provide a +2 to initiative while they are in play and not in Forced Withdrawal or Truly Destroyed. When using initiative cards this allows the player to shift their card one place higher in the ranking.
+Players may select for their Force Commander to have Special Pilot Abilities (as found in Campaign Operations). The number of abilities is based on the Force Commanders Training Level.
+The rules for SPA’s can be found in Campaign Operations pg. 70, of they may be found on the character cards available in force packs.
+Training Level | Maximum Number of Special Pilot Abilities | SPA Points |
+Veteran | 1 | 1 |
+Elite | 2 | 3 |
+Heroic | 4 | 6 |
+Legendary | 6 | 10 |
+SKILLS AND EXPERIENCE
+Players may when purchasing forces select which level of experience they want the MechWarrior, Vehicle Crew or Infantry to have. Changing training level is a useful way of using BV effectively in force construction.
+Training Level | Gunnery/
+Piloting | Gunnery/
+Piloting | Gunnery/
+Piloting | Gunnery/
+Piloting | Gunnery/
+Piloting |
+Regular | | | | 4/5 | |
+Veteran | | 5/4 | 4/4 | 3/4 | 3/5 |
+Elite | 5/3 | 4/3 | 3/3 | 2/3 | 2/4 |
+Heroic* | 4/2 | 3/2 | 2/2 | 1/2 | 1/3 |
+Legendary* | 3/1 | 2/1 | 1/1 (0/0) | 0/1 | 0/2 |
+* One Heroic or Legendary unit per force.
+Replace Piloting with Driving for Vehicles or AntiMech Skill for Infantry.
+RULES FOR THE DAY
+Players must roll dice in identical pairs. Cocked or off table (or out of dice box) dice should be rerolled. No virtual rolling apps are allowed.
+Players should bring a Force List to show to their opponent.
+Players may either use Paper Sheets or may use Flechs on a Tablet (not phone) (for Mech Sheets only – no dice rolls on Flechs).
+Players must be able to show their opponent their record sheets when asked.
+There is no painting requirement.
+The correct Card Stand-ins may be used in place of Mechs.
+Players may proxy units if it is clear to the opponent what that unit is (This should be the exception rather than the majority of your force!).
+Players must mark their Target Number Modifiers for Movement next to their Mechs. The preferred way is using dice (e.g. white – walk/black – run/red – jump/yellow – stationary/purple – sprint) but other methods/tokens are acceptable.
+Players may bring UrbanMech plushies.
+Players may not load UrbanMechs (or other units) with Davy Crockett battlefield nuclear devices.
+Optional Rules
+The following Optional Rules are in effect [BMM = BattleMech Manual]
+Sprinting  (Optional) [BMM pg 14]
+Backwards Level Changes  (Optional) [BMM pg 15]
+Partially Occupied Hexes  (Optional) [BMM Pg 16]
+Careful Stand  (Optional) [BMM pg 19]
+Expanded Arm Flipping  (Optional) [BMM pg 25]
+One-Armed Prone Fire  (Optional) [BMM pg 30]
+Floating Criticals  (Optional) [BMM pg 45]
+Engine Explosions  (Optional) [BMM pg 47]
+Expanded Damage Modifiers  (Optional) [BMM pg 53]
+Forced Withdrawal and Broken Morale  (Simplified Optional) [BMM pg 81]
+Weapon Attacks – Damage  [TO:AR pg 81] – A fuller version of the rules in BMM, as well as taking a +1 to PSRs for each 20 points of damage taken, this also modifies the roll based on the weight class of the ‘Mech (Assault ‘Mechs are harder to knock down).
+Physical Combat – New Physical Attack Weapons  [TO:AR pg 86] – Covers new melee weapons such as Swords, Talons etc.
+Other Combat Weapons and Equipment – Shutting off equipment  [TO:AR pg 97] – Simply put this allows you to turn off equipment. This is most useful for turning off Gauss Rifles (and other exploding weapons like Improved Heavy Lasers) when you have run out of ammo or the location is very damaged, to prevent the catastrophic discharge if a critical hit lands on a Gauss Rifle slot.
+Other Combat Weapons and Equipment – Active Probes  [TO:AR pg 97] – Unless you are playing a scenario using the Hidden Units option Active Probes are not very useful and are often shunned as useless. This optional rule allows units with Active Probes to reduce the effect of Woods, Smoke and other intervening terrain giving units with an Active Probe an edge in combat.
+Other Combat Weapons and Equipment – Anti-Missile Systems [TO:AR pg 98] – A very small change, and quite honestly its the way the rule should work, this rule allows the -4 to closer rolls to reduce the cluster roll to 0, rather than just to 2.
+Other Combat Weapons and Equipment – ECM Systems  [TO:AR pg 98] – This is a more complex rule but well worth using. If you are not playing against C3 or lots of Streak or Artemis units ECM may seem a little pointless. This adds rules for an active gaming technique called Ghost Targets, which give a unit with ECM potential penalties to be hit. ECM can also be switch to ECCM to counter ECM allowing forces using C3 and other technologies to guard against ECM systems.
+Battle Armor Infantry – Battle Armor vs Battle Armor  [TO:AR pg 106] – Another very simple rule, this allows certain Battle Armor weapons to do more damage vs other Battle Armor e.g King David Gauss Rifle, Bearhunter Superheavy AC and Plasma Rifles. This makes certain configurations of Battle Armor excellent to hunt other Battle Armor.
+Battle Armor Weights  [TO:AR pg 155] – In the Standard Rules all Battle Armor weight 1 ton per suit, but in this rule each type of Battle Armor has its own weight which is important for transporting units in vehicles
+Alternate Forced Withdrawal – Any unit that has suffered crippling damage (pg. 258, TW) must withdraw from the battlefield and attempt to exit the map on the side nearest its controlling player. A unit must always move towards its controlling player’s board edge and always use the maximum MP possible that is allotted for the chosen movement selection, walking/running/jumping. Units crippled, shut down, or whose pilot is unconscious on the battlefield at the end of the game are counted as crippled/destroyed.
+Fire For Effect – Declaration of weapons fire is not separate from firing a unit’s weapons. Using initiative and the unequal number of units rules, as usual, each player chooses a unit or units and then declares and fires all of those unit’s weapons. The next player in initiative order then does the same for one or more of their units. Weapons fire is still considered simultaneous. A unit destroyed during a phase will still be able to declare and use its attacks in that phase before being removed at the end of the phase.
+Formation Based Initiative/Initiative Cards – See https://comstar.home.blog/2023/01/17/formation-based-initiative/
+Factions and MULs
+Task Force Serpent
+1st Knights of the InnerSphere (FWLM)
+11th Lyran Guards (LAAF)
+Kingston’s Legionnaires (CCAF)
+2nd St. Ives Lances (St. Ives Compact)*
+4th Drakons (Rasalhague KungsArmé)
+1st Kathil Uhlans (AFFS)
+Rabid Fox Teams (AFFS)
+DEST Teams (DCMS)
+Macleods’s Regiment Northwind Highlanders (Mercenary)
+-Royal Black Watch Company (Mercenary)
+-First Gurkhas (Mercenary)
+Com Guard 2nd Division (The Falconeers IV-Epsilon) (ComStar)*
+Eridani Light Horse (Mercenary)
+-71st Light Horse Regiment (White Horses) (Mercenary)**
+-151st Light Horse Regiment (Dark Horse) (Mercenary)**
+-21st Striker Regiment (Mercenary)*
+*Took part in the defence of Lootera in the Northern Army Group
+**Held in Reserve in the defence of Lootera
+Clan Smoke Jaguar Provisional Galaxy
+Khan Osis’s Body Guard (Front Line Omni)*
+The Jaguar’s Den (Front Line Omni)*
+The Shroud Keshik (Front Line Omni)
+The Jaguars Heart (Front Line Omni)
+The Watchmen Galaxy (Front Line Omni)
+-28th Battle Cluster (2nd Line)
+-63rd Solahma Cluster (2nd Line)
+-44th Solahma Cluser (2nd Line)
+The Iron guard Galaxy (Front Line Omni)
+-48th Battle Cluster (Front Line Omni))
+-33rd Assault Cluser (Front Line Omni)
+-12th Solahama Cluster (InnerSphere Isorla)
+-77th Solahma Cluser (InnerSphere Isorla)
+Smoke Jaguar Provisional Galaxy
+-Alpha Cluster (Front Line Omni)*
+-Bravo Cluser (Front Line Omni)*
+-Charlie Cluster (Front Line Omni)**
+-Delta Cluster (2nd Line)**
+-Echo Cluster (2nd Line)**
+*Involved in the Battle of Lootera
+**Reserve Force
+Example Force (Eridani Light Horse/Task Force Serpent) [14,974 BV]
+Unit | Config | Ton | MechWarrior/Pilot | Skill | BV | Force |
+Cyclops | CP-11-A | 90 | Brevet General Ariana Winston | Gunnery / Piloting: 2/3 | 2599 | ELH Command Company Alpha Lance |
+Atlas | AS7-K | 100 | Lt Duffy Turtle | Gunnery / Piloting: 3/4 | 2871 | ELH Command Company Alpha Lance |
+Grasshopper | GHR-5J | 70 | Lizelle Larson | Gunnery / Piloting: 3/4 | 1787 | ELH Command Company Alpha Lance |
+Hercules | HRC-LS-9000 | 70 | Sui-Lin Wu | Gunnery / Piloting: 3/4 | 2061 | ELH Command Company Alpha Lance |
+Hunchback | HBK-5M | 50 | Captain Chi-Cong Xuan | Gunnery / Piloting: 3/5 | 1267 | ELH Command Company Beta Lance |
+Kintaro | KTO-20 | 55 | Lenny Kimura | Gunnery / Piloting: 4/5 | 1357 | ELH Command Company Beta Lance |
+Marauder | MAD-5D | 75 | Corina Wong | Gunnery / Piloting: 4/5 | 1787 | ELH Command Company Beta Lance |
+Ostsol | OTL-5M | 60 | Ester Weiss | Gunnery / Piloting: 4/5 | 1245 | ELH Command Company Beta Lance |
+Scenario – The Battle For Lootera: Counter Attack
+Situation
+Lootera, Huntress Kerensky Cluster, Clan Space.
+26 March 3060.
+The forces of Clan Smoke Jaguar landed their primary force of the Clan Smoke Jaguar Provisional Galaxy on the Lootera Plains and then marched on the city. The defending forces including the Eridani Light Horse, ComGuard 2nd Division (The Falconeers IV-Epsilon), the 2nd St. Ives Lances (CCAF) and the 1st Kathil Uhlans (AFFS), as well as a small detachment of DEST Infantry from the DCMS.
+Game Setup
+The scenario takes place on either a 3×2 or 4×2 map sheet. The western 1/3 or the map is Lootera City (2 Map Sheets) and includes the key strategic points of the Snake Jaguar Genetic Repository, the secondary C3 (Command, Communications and Control) facility, both of these strategic points should be placed on the border between the eastern most map sheets and the central map sheets. The Field of Hunters where Task Force Serpent have placed their command post should be placed in the centre of the eastern two eastern map sheets.
+The middle third of the map (2 map sheets) is the space port, which includes the strategic point of the main control tower (roughly at the centre of the map).
+The eastern 1/3rd (2-4 map sheets) is the plains of Lootera.
+Defenders (Task force Serpent)
+The forces or Task Force Serpent may deploy 2/3rd of their forces anywhere on the eastern half of the map. 1/3rd of their force must be deployed on the Eastern 2 map sheets.
+The defenders force must deploy first.
+Attacker (Clan Smoke Jaguar Provisional Galaxy)
+The forces of Clan Smoke Jaguar walk onto the map from the Western map edge (Lootera Plains) at the Star of Turn 1.
+Up to 1/3rd of the Clan Smoke Jaguar force may deploy as a flanking force choosing either to enter the map sheets of the Space port from either the north map edge or the southern map edge. The Clan player may choose on which turn this happens.
+Objectives
+100 OP (Attacker Only) – At least 75% (by BV) of Clan Smoke Jaguar Forces deployed in the Lootera Plains make it across the Lottery Plains to the SpacePort maps sheets
+100 OP (Defender Only) – Destroy more than 25% (by BV) of Clan Smoke Jaguar Forces deployed in the Lootera Plains make it across the Lottery Plains to the SpacePort maps sheets
+200 OP At the end of the scenario control the Control Tower.
+100 OP At the end of the scenario control the Genetic Repository.
+100 OP At the end of the scenario control the C3 Complex.
+200 OP At the end of the scenario control the Field of Hunters.
+Special Rules
+RAGE of the Jaguar – Each turn Clan Smoke Jaguar are controlling a strategic point, have no units in the Lootera Plains or have a unit damaged by an artillery attack (once per turn) the force gain a RAGE token. The RAGE token allows them to reroll one gunnery skill roll or physical attack roll.
+SHAME of the Jaguar – Place 6 Jaguar Statues on the map (one at the centre of each map sheet). Each statue has a CF of 90. For each statue that is destroyed the forces of Task Force Serpent gain a SHAME token. At anytime they may spend a SHAME token to force a Clan Smoke Jaguar Unit to reroll any one Gunner or Piloting skill roll.
+Genetic Repository – This ziggurat shaped building covers 7 hexes. It contains the Genetic materials (Giftakes) of the Clan Smoke Jaguar Warriors, and the eternal light of the clan. If the Inner Sphere destroy any hex of the building the Smoke Jaguars gain a -1 bonus to all piloting and gunnery target numbers for the rest of the game. If a Clan Smoke Jaguar force destroys any hex, they have a penalty of +1 to all target numbers for piloting and gunnery for the rest of the game.
+Control a Strategic Point – To control a Strategic Point, a force must have more BV that the opponent within 3 hexes of the centre hex of the strategic point. There must also by no enemy Battle Armour or Infantry alive within the structure. Units that are Shutdown, Crippled or with a KO’d MechWarrior can not contest a Strategic Point.
+Scenario Length – The scenario should last at least 12 turns or as decided by the event organiser.
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like Loading...
+Related
+Categories: Narrative Event , Scenarios
+Leave a Reply Cancel reply
+Name
+Email
+Website
+Δ
+Published by Stuart Marsh
+View all posts by Stuart Marsh
+Post navigation
+Previous A MechWarriors Guide to… Long Range Weapons Part 2 SLDF
+Next Bad Moon Mercenaries The Clan Invasion Era
+Follow ComStar on WordPress.com
+Follow Us
+Facebook
+Categories
+Categories
+Select Category
+AlphaStrike
+Battle Report
+BattleReview
+BattleTech: Mercenary Company
+Campaign Operations
+Chaos Campaign
+Era Report
+Faction guide
+Fiction
+Force Building
+Gallery
+House Rules
+How to…
+Ilclan
+MegaMek
+Mercenaries
+Narrative Event
+Online
+Operation
+Rules
+Scenarios
+Tactics
+The Battle of Tukayyid
+Timelines
+Tools
+Touring the Stars
+Tournament
+TRO
+Turning Point
+Uncategorized
+Category Cloud
+AlphaStrike Battle Report BattleReview BattleTech: Mercenary Company Campaign Operations Chaos Campaign Era Report Faction guide Fiction Force Building Gallery House Rules How to... Ilclan MegaMek Mercenaries Narrative Event Online Operation Rules Scenarios Tactics The Battle of Tukayyid Timelines Tools Touring the Stars Tournament TRO Turning Point Uncategorized
+Strategos Level 3
+Strategos Level 3
+Create a free website or blog at WordPress.com.
+Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here:
+Cookie Policy
+Comment
+Reblog
+Subscribe
+Subscribed
+ComStar
+Sign me up
+Have a WordPress.com account? Log in now.
+ComStar
+Copy shortlink
+View post in Reader
+Manage subscriptions Sign up Log in
+Report this content
+Collapse this bar
+Loading Comments...
+Write a Comment...
+Email (Required)
+Name (Required)
+Website
+%d
+Create your own website, free on WordPress.com. Create your own website.
+Start free

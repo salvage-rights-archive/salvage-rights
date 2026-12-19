@@ -1,0 +1,894 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2022/05/the-great-refusal-1-ver-3.xlsx
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_the_great_refusal_1_ver_3_20261219.xlsx
+TITLE: the-great-refusal-1-ver-3.xlsx
+
+[Workbook sheets: TO&E, MUL, Skill Multiplier, Allowed Skills, CBS, CFM, CHH, CIH, CJF, CSA, CW, CSJ, DCMS, CCAF, FRR, CNC, COM, FWL, SIC, FC, Salvage]
+
+[Sheet: TO&E]
+Unit (Dropdown) | MechWarrior/Pilot | MUL | Type | Tonnage | Role | Source | Level | Year | Base BV Cost | Gunnery | Piloting / AntiMech | Skill Multiplier | TAG BV Cost | Additional BV Multiplier (e.g. C3) | Guided Munitions BV | TAG Y/N | Final BV | Notes
+ |  | CSJ | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 4 | 1.32 | 0 | 1 |  | N | 0 | 
+ |  | CSJ | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 4 | 1.32 | 0 | 1 |  | N | 0 | 
+ |  | CSJ | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 4 | 1.32 | 0 | 1 |  | N | 0 | 
+ |  | CSJ | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 4 | 1.32 | 0 | 1 |  | N | 0 | 
+ |  | CSJ | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 4 | 1.32 | 0 | 1 |  | N | 0 | 
+ |  | CSJ | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 4 | 1.32 | 0 | 1 |  | N | 0 | 
+ |  | CSJ | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 4 | 1.32 | 0 | 1 |  | N | 0 | 
+ |  | CSJ | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 4 | 1.32 | 0 | 1 |  | N | 0 | 
+ |  | CSJ | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 4 | 1.32 | 0 | 1 |  | N | 0 | 
+ |  | CSJ | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 4 | 1.32 | 0 | 1 |  | N | 0 | 
+ |  | CSJ | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 4 | 1.32 | 0 | 1 |  | N | 0 | 
+ |  | CSJ | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 4 | 1.32 | 0 | 1 |  | N | 0 | 
+ |  | SALVAGE |  |  |  |  |  |  |  | 3 | 4 | 1.32 | 0 | 1 |  | N |  | 
+ |  | SALVAGE |  |  |  |  |  |  |  | 3 | 4 | 1.32 | 0 | 1 |  | N |  | 
+ |  | CSJ | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 4 | 1.32 | 0 | 1 |  | N | 0 | 
+ |  | CSJ | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 4 | 1.32 | 0 | 1 |  | N | 0 | 
+ |  | CSJ | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 4 | 1.32 | 0 | 1 |  | N | 0 | 
+ |  | CSJ | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 4 | 1.32 | 0 | 1 |  | N | 0 | 
+ |  | CSJ | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 4 | 1.32 | 0 | 1 |  | N | 0 | 
+ |  | CSJ | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 4 | 1.32 | 0 | 1 |  | N | 0 | 
+FACTION | Notes |  |  |  |  |  |  |  | Total Base BV | Average | Avergae |  | Total TAG BV Cost |  | Total Guided Munitions BV | No | Total Battle Force  Modified BV | 
+CSJ |  |  |  |  |  |  |  |  | 0 | 3 | 4 |  | 0 |  | 0 | 0 | 0 | 
+ | Green = Legal/Red = Illegal | Number |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | BattleMech | 0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Vehicle | 0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Infantry | 0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Combat Vehicles | 0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+
+[Sheet: MUL]
+CODE | Unit | Type | Tonnage | BV | PV | Role | Source | Level |  | Date
+1 | Dasher (Fire Moth) A | BattleMech | 20 | 639 | 20 | Scout | TRCI RSCI | Standard | 0 | 2874
+2 | Dasher (Fire Moth) B | BattleMech | 20 | 1064 | 24 | Striker | TRCI RSCI | Standard | 0 | 2874
+3 | Dasher (Fire Moth) C | BattleMech | 20 | 741 | 19 | Missile Boat | TRCI RSCI | Standard | 0 | 2874
+4 | Dasher (Fire Moth) D | BattleMech | 20 | 2307 | 30 | Striker | TRCI RSCI | Standard | 0 | 2874
+5 | Dasher (Fire Moth) E | BattleMech | 20 | 822 | 18 | Scout | TRCI RSCI | Standard | 0 | 3055
+6 | Dasher (Fire Moth) H | BattleMech | 20 | 779 | 25 | Striker | TRCI RSCI | Standard | 0 | 3060
+7 | Dasher (Fire Moth) Prime | BattleMech | 20 | 1251 | 28 | Striker | TRCI RSCI | Standard | 0 | 2874
+8 | Piranha (Standard) | BattleMech | 20 | 998 | 25 | Striker | TRCI RSCI | Standard | 0 | 3051
+9 | Stinger STG-3Gb | BattleMech | 20 | 674 | 22 | Striker | RG13 RG13 | Standard | 0 | 2720
+10 | Thorn THE-N | BattleMech | 20 | 546 | 18 | Striker | TRSW RSSW | Standard | 0 | 2549
+11 | Koshi (Mist Lynx) A | BattleMech | 25 | 608 | 18 | Scout | TRCI RSCI | Standard | 0 | 2926
+12 | Koshi (Mist Lynx) B | BattleMech | 25 | 1209 | 35 | Striker | TRCI RSCI | Standard | 0 | 2926
+13 | Koshi (Mist Lynx) C | BattleMech | 25 | 1320 | 29 | Striker | TRCI RSCI | Standard | 0 | 2926
+14 | Koshi (Mist Lynx) D | BattleMech | 25 | 842 | 25 | Striker | TRCI RSCI | Standard | 0 | 2926
+15 | Koshi (Mist Lynx) E | BattleMech | 25 | 997 | 32 | Striker | TRCI RSCI | Standard | 0 | 3054
+16 | Koshi (Mist Lynx) H | BattleMech | 25 | 982 | 32 | Striker | TRCI RSCI | Standard | 0 | 3059
+17 | Koshi (Mist Lynx) P | BattleMech | 25 | 1064 | 23 | Scout | TRCI RSCI | Standard | 0 | 3061
+18 | Koshi (Mist Lynx) Prime | BattleMech | 25 | 871 | 27 | Scout | TRCI RSCI | Standard | 0 | 2926
+19 | Locust IIC (Standard) | BattleMech | 25 | 1100 | 42 | Striker | RG16 RG16 | Standard | 0 | 2832
+20 | Locust IIC 3 | BattleMech | 25 | 980 | 28 | Striker | RG16 RG16 | Standard | 0 | 2853
+21 | Mongoose MON-66 | BattleMech | 25 | 758 | 30 | Scout | TRSW RSSW | Standard | 0 | 2660
+22 | Mongoose MON-66b | BattleMech | 25 | 934 | 30 | Striker | TR3075 RS3075u-AW | Standard | 0 | 2740
+23 | Firefly C | BattleMech | 30 | 1290 | 33 | Striker | TR3050U RS3050Uu-I | Standard | 0 | 2839
+24 | Hankyu (Arctic Cheetah) A | BattleMech | 30 | 1117 | 32 | Striker | TRCI RSCI | Standard | 0 | 3037
+25 | Hankyu (Arctic Cheetah) B | BattleMech | 30 | 1076 | 28 | Striker | TRCI RSCI | Standard | 0 | 3037
+26 | Hankyu (Arctic Cheetah) C | BattleMech | 30 | 1840 | 37 | Striker | TRCI RSCI | Standard | 0 | 3037
+27 | Hankyu (Arctic Cheetah) D | BattleMech | 30 | 1080 | 30 | Missile Boat | TRCI RSCI | Standard | 0 | 3037
+28 | Hankyu (Arctic Cheetah) Prime | BattleMech | 30 | 1334 | 36 | Striker | TRCI RSCI | Standard | 0 | 3037
+29 | Hussar HSR-200-D | BattleMech | 30 | 636 | 18 | Scout | TRSW RSSW | Standard | 0 | 2620
+30 | Hussar HSR-200-Db | BattleMech | 30 | 934 | 26 | Scout | TR3075 RS3075u-AW | Standard | 0 | 2735
+31 | Uller (Kit Fox) A | BattleMech | 30 | 1310 | 26 | Sniper | TRCI RSCI | Standard | 0 | 2890
+32 | Uller (Kit Fox) B | BattleMech | 30 | 1087 | 30 | Striker | TRCI RSCI | Standard | 0 | 2890
+33 | Uller (Kit Fox) C | BattleMech | 30 | 1147 | 27 | Striker | TRCI RSCI | Standard | 0 | 3050
+34 | Uller (Kit Fox) D | BattleMech | 30 | 1142 | 30 | Missile Boat | TRCI RSCI | Standard | 0 | 2890
+35 | Uller (Kit Fox) E | BattleMech | 30 | 1415 | 26 | Striker | TRCI RSCI | Standard | 0 | 3054
+36 | Uller (Kit Fox) G | BattleMech | 30 | 1368 | 30 | Sniper | RG11 RG11 | Standard | 0 | 3054
+37 | Uller (Kit Fox) H | BattleMech | 30 | 1214 | 30 | Striker | TRCI RS3050Uu-C | Standard | 0 | 3059
+38 | Uller (Kit Fox) J | BattleMech | 30 | 1178 | 25 | Striker | RG11 RG11 | Standard | 0 | 3060
+39 | Uller (Kit Fox) Prime | BattleMech | 30 | 1085 | 26 | Sniper | TRCI RSCI | Standard | 0 | 2890
+40 | Uller (Kit Fox) S | BattleMech | 30 | 1342 | 27 | Striker | TRCI RSCI | Standard | 0 | 3050
+41 | Uller (Kit Fox) W | BattleMech | 30 | 1431 | 28 | Sniper | TRCI RSCI | Standard | 0 | 3051
+42 | Vixen (Incubus) (Standard) | BattleMech | 30 | 1596 | 38 | Striker | RG07 RG07 | Standard | 0 | 2954
+43 | Vixen (Incubus) 2 | BattleMech | 30 | 1913 | 38 | Striker | RG07 RG07 | Standard | 0 | 2960
+44 | Vixen (Incubus) 3 | BattleMech | 30 | 1324 | 36 | Striker | RG07 RG07 | Standard | 0 | 3025
+45 | Vixen (Incubus) 7 | BattleMech | 30 | 1175 | 32 | Striker | RG07 RG07 | Standard | 0 | 2961
+46 | Vixen (Incubus) 8 | BattleMech | 30 | 1557 | 38 | Striker | RG07 RG07 | Standard | 0 | 2962
+47 | Cougar A | BattleMech | 35 | 1697 | 41 | Missile Boat | TRCI RSCI | Standard | 0 | 3058
+48 | Cougar B | BattleMech | 35 | 1774 | 33 | Sniper | TRCI RSCI | Standard | 0 | 3058
+49 | Cougar C | BattleMech | 35 | 1785 | 35 | Brawler | TRCI RSCI | Standard | 0 | 3058
+50 | Cougar D | BattleMech | 35 | 1309 | 33 | Sniper | TRCI RSCI | Standard | 0 | 3058
+51 | Cougar Prime | BattleMech | 35 | 1485 | 31 | Sniper | TRCI RSCI | Standard | 0 | 3058
+52 | Jenner IIC (Standard) | BattleMech | 35 | 1047 | 29 | Striker | RG18 RG18 | Standard | 0 | 3042
+53 | Night Hawk NTK-2Q | BattleMech | 35 | 997 | 27 | Striker | TRSW RSSW | Standard | 0 | 2656
+54 | Ostscout OTT-7Jb | BattleMech | 35 | 610 | 24 | Scout | TR3075 RS3075u-AW | Standard | 0 | 2600
+55 | Peregrine (Horned Owl) (Standard) | BattleMech | 35 | 1434 | 28 | Striker | RG11 RG11 | Standard | 0 | 2835
+56 | Peregrine (Horned Owl) 2 | BattleMech | 35 | 1191 | 26 | Missile Boat | RG11 RG11 | Standard | 0 | 2856
+57 | Puma (Adder) A | BattleMech | 35 | 1437 | 35 | Missile Boat | TRCI RSCI | Standard | 0 | 3012
+58 | Puma (Adder) B | BattleMech | 35 | 1422 | 28 | Sniper | TRCI RSCI | Standard | 0 | 3010
+59 | Puma (Adder) C | BattleMech | 35 | 1372 | 31 | Missile Boat | TRCI RSCI | Standard | 0 | 3012
+60 | Puma (Adder) D | BattleMech | 35 | 1255 | 28 | Sniper | TRCI RSCI | Standard | 0 | 3010
+61 | Puma (Adder) E | BattleMech | 35 | 1272 | 31 | Sniper | TRCI RSCI | Standard | 0 | 3060
+62 | Puma (Adder) H | BattleMech | 35 | 1453 | 28 | Brawler | TRCI RSCI | Standard | 0 | 3059
+63 | Puma (Adder) Prime | BattleMech | 35 | 2083 | 30 | Sniper | TRCI RSCI | Standard | 0 | 3010
+64 | Puma (Adder) S | BattleMech | 35 | 1427 | 38 | Scout | RG03 RG03 | Standard | 0 | 3050
+65 | Talon TLN-5W | BattleMech | 35 | 1175 | 31 | Striker | TRSW RSSW | Standard | 0 | 2760
+66 | Clint IIC (Standard) | BattleMech | 40 | 1395 | 25 | Striker | TR3060 RS3060u | Standard | 0 | 2842
+67 | Dragonfly (Viper) A | BattleMech | 40 | 1989 | 38 | Striker | TRCI RSCI | Standard | 0 | 2940
+68 | Dragonfly (Viper) B | BattleMech | 40 | 1830 | 34 | Striker | TRCI RSCI | Standard | 0 | 2940
+69 | Dragonfly (Viper) C | BattleMech | 40 | 1344 | 36 | Striker | TRCI RSCI | Standard | 0 | 2940
+70 | Dragonfly (Viper) D | BattleMech | 40 | 1779 | 42 | Striker | TRCI RSCI | Standard | 0 | 2940
+71 | Dragonfly (Viper) E | BattleMech | 40 | 1561 | 38 | Striker | TRCI RSCI | Standard | 0 | 3054
+72 | Dragonfly (Viper) Prime | BattleMech | 40 | 1450 | 37 | Scout | TRCI RSCI | Standard | 0 | 2940
+73 | Griffin IIC (Standard) | BattleMech | 40 | 1608 | 31 | Missile Boat | RG14 RG14 | Standard | 0 | 2852
+74 | Griffin IIC 3 | BattleMech | 40 | 1532 | 30 | Striker | TRJ RS3085u-PP | Standard | 0 | 3060
+75 | Griffin IIC 4 | BattleMech | 40 | 1475 | 30 | Striker | TRJ RS3085u-PP | Standard | 0 | 3060
+76 | Sentinel STN-3L | BattleMech | 40 | 717 | 23 | Striker | TRSW RSSW | Standard | 0 | 2652
+77 | Fenris (Ice Ferret) A | BattleMech | 45 | 1323 | 36 | Striker | TRCI RSCI | Standard | 0 | 2948
+78 | Fenris (Ice Ferret) B | BattleMech | 45 | 1461 | 40 | Striker | TRCI RSCI | Standard | 0 | 2948
+79 | Fenris (Ice Ferret) C | BattleMech | 45 | 1211 | 37 | Missile Boat | TRCI RSCI | Standard | 0 | 2948
+80 | Fenris (Ice Ferret) D | BattleMech | 45 | 1653 | 45 | Striker | TRCI TRCI | Standard | 0 | 2948
+81 | Fenris (Ice Ferret) E | BattleMech | 45 | 1483 | 41 | Striker | TRCI RSCI | Standard | 0 | 3056
+82 | Fenris (Ice Ferret) H | BattleMech | 45 | 1619 | 45 | Striker | TRCI RSCI | Standard | 0 | 3061
+83 | Fenris (Ice Ferret) Prime | BattleMech | 45 | 1678 | 44 | Striker | TRCI RSCI | Standard | 0 | 2948
+84 | Great Wyrm (Standard) | BattleMech | 45 | 1331 | 36 | Brawler | TR3060 RS3060u | Standard | 0 | 2844
+85 | Grendel (Mongrel) A | BattleMech | 45 | 2031 | 48 | Missile Boat | TRCI RSCI | Standard | 0 | 3053
+86 | Grendel (Mongrel) B | BattleMech | 45 | 1903 | 45 | Striker | TRCI RSCI | Standard | 0 | 3053
+87 | Grendel (Mongrel) C | BattleMech | 45 | 1465 | 36 | Striker | TRCI RSCI | Standard | 0 | 3053
+88 | Grendel (Mongrel) D | BattleMech | 45 | 2212 | 43 | Striker | TRCI RSCI | Standard | 0 | 3053
+89 | Grendel (Mongrel) Prime | BattleMech | 45 | 2290 | 46 | Striker | TRCI RSCI | Standard | 0 | 3052
+90 | Phoenix Hawk C | BattleMech | 45 | 1396 | 31 | Striker | RG11 RG11 | Standard | 0 | 2831
+91 | Phoenix Hawk PXH-1b "Special" | BattleMech | 45 | 1512 | 28 | Skirmisher | TR3075 RS3075u-AW | Standard | 0 | 2760
+92 | Shadow Cat A | BattleMech | 45 | 2220 | 42 | Sniper | TRCI RSCI | Standard | 0 | 3003
+93 | Shadow Cat B | BattleMech | 45 | 2420 | 51 | Missile Boat | TRCI RSCI | Standard | 0 | 3003
+94 | Shadow Cat M | BattleMech | 45 | 2438 | 40 | Striker | RG09 RG09 | Standard | 0 | 3054
+95 | Shadow Cat Prime | BattleMech | 45 | 2156 | 41 | Striker | TRCI RSCI | Standard | 0 | 3003
+96 | Shadow Hawk IIC (Standard) | BattleMech | 45 | 1732 | 37 | Striker | RG20 RG20 | Standard | 0 | 2831
+97 | Wyvern IIC (Standard) | BattleMech | 45 | 1624 | 34 | Skirmisher | TR3060 RS3060u | Standard | 0 | 2843
+98 | Wyvern WVE-5Nb | BattleMech | 45 | 1006 | 25 | Missile Boat | TR3075 RS3075u-AW | Standard | 0 | 2660
+99 | Black Hawk (Nova) A | BattleMech | 50 | 2422 | 35 | Sniper | TRCI RSCI | Standard | 0 | 2870
+100 | Black Hawk (Nova) B | BattleMech | 50 | 1543 | 32 | Sniper | TRCI RSCI | Standard | 0 | 2870
+101 | Black Hawk (Nova) C | BattleMech | 50 | 1515 | 31 | Sniper | TRCI RSCI | Standard | 0 | 2870
+102 | Black Hawk (Nova) D | BattleMech | 50 | 1450 | 29 | Missile Boat | TRCI RSCI | Standard | 0 | 2870
+103 | Black Hawk (Nova) E | BattleMech | 50 | 2078 | 40 | Skirmisher | TRCI RSCI | Standard | 0 | 3054
+104 | Black Hawk (Nova) H | BattleMech | 50 | 1832 | 45 | Skirmisher | TRCI RSCI | Standard | 0 | 3059
+105 | Black Hawk (Nova) Prime | BattleMech | 50 | 2663 | 41 | Skirmisher | TRCI RSCI | Standard | 0 | 2870
+106 | Black Hawk (Nova) S | BattleMech | 50 | 2056 | 43 | Skirmisher | TRCI RSCI | Standard | 0 | 3050
+107 | Crab CRB-27 | BattleMech | 50 | 1198 | 29 | Skirmisher | TRSW RSSW | Standard | 0 | 2719
+108 | Crab CRB-27b | BattleMech | 50 | 1308 | 33 | Sniper | TR3075 RS3075u-AW | Standard | 0 | 2719
+109 | Hellhound (Conjurer) (Standard) | BattleMech | 50 | 1813 | 35 | Skirmisher | RG05 RG05 | Standard | 0 | 2829
+110 | Hellhound (Conjurer) 7 | BattleMech | 50 | 1845 | 36 | Skirmisher | RG05 RG05 | Standard | 0 | 2836
+111 | Hunchback IIC (Standard) | BattleMech | 50 | 1679 | 26 | Ambusher | TRCI RSCI | Standard | 0 | 2856
+112 | Goshawk (Vapor Eagle) (Standard) | BattleMech | 55 | 2368 | 41 | Skirmisher | RG09 RG09 | Standard | 0 | 2863
+113 | Goshawk (Vapor Eagle) 2 | BattleMech | 55 | 1989 | 40 | Skirmisher | RG09 RG09 | Standard | 0 | 2912
+114 | Goshawk (Vapor Eagle) 5 | BattleMech | 55 | 2572 | 45 | Skirmisher | RG09 RG09 | Standard | 0 | 2922
+115 | Goshawk (Vapor Eagle) 6 | BattleMech | 55 | 1959 | 35 | Skirmisher | RG09 RG09 | Standard | 0 | 2840
+116 | Griffin GRF-2N | BattleMech | 55 | 1606 | 38 | Skirmisher | RG01 RG01 | Standard | 0 | 2751
+117 | Kintaro KTO-19 | BattleMech | 55 | 1160 | 36 | Skirmisher | TRSW RSSW | Standard | 0 | 2587
+118 | Kintaro KTO-19b | BattleMech | 55 | 1265 | 39 | Skirmisher | TR3075 RS3075u-AW | Standard | 0 | 2731
+119 | Lynx C | BattleMech | 55 | 2712 | 42 | Skirmisher | TRGC TRGC | Standard | 0 | 2848
+120 | Lynx LNX-9Q | BattleMech | 55 | 1725 | 38 | Skirmisher | TR3058U RS3058Uu-C | Standard | 0 | 2761
+121 | Ryoken (Stormcrow) (Kotare) | BattleMech | 55 | 2382 | 46 | Skirmisher | TRCI RS3050Uu-I | Standard | 0 | 3059
+122 | Ryoken (Stormcrow) A | BattleMech | 55 | 2319 | 45 | Striker | TRCI RSCI | Standard | 0 | 2930
+123 | Ryoken (Stormcrow) B | BattleMech | 55 | 2281 | 39 | Striker | TRCI RSCI | Standard | 0 | 2930
+124 | Ryoken (Stormcrow) C | BattleMech | 55 | 1881 | 39 | Striker | TRCI RSCI | Standard | 0 | 2930
+125 | Ryoken (Stormcrow) D | BattleMech | 55 | 1863 | 39 | Missile Boat | TRCI RSCI | Standard | 0 | 2930
+126 | Ryoken (Stormcrow) E | BattleMech | 55 | 2110 | 52 | Striker | TRCI RSCI | Standard | 0 | 3054
+127 | Ryoken (Stormcrow) H | BattleMech | 55 | 2061 | 42 | Striker | TRCI RSCI | Standard | 0 | 3059
+128 | Ryoken (Stormcrow) I | BattleMech | 55 | 2319 | 42 | Sniper | RG07 RG07 | Standard | 0 | 3059
+129 | Ryoken (Stormcrow) P | BattleMech | 55 | 2213 | 41 | Striker | RG07 RG07 | Standard | 0 | 3049
+130 | Ryoken (Stormcrow) Prime | BattleMech | 55 | 2073 | 43 | Striker | TRCI RSCI | Standard | 0 | 2930
+131 | Ryoken (Stormcrow) TC | BattleMech | 55 | 2373 | 43 | Skirmisher | BoT BoT | Standard | 0 | 3052
+132 | Shadow Hawk SHD-2Hb | BattleMech | 55 | 1354 | 34 | Skirmisher | RG12 RG12 | Standard | 0 | 2752
+133 | Champion C | BattleMech | 60 | 2191 | 40 | Skirmisher | TR3050U RS3050Uu-C | Standard | 0 | 2867
+134 | Galahad (Glass Spider) (Standard) | BattleMech | 60 | 1825 | 36 | Sniper | RG13 RG13 | Standard | 0 | 2834
+135 | Lancelot LNC25-01 | BattleMech | 60 | 1422 | 33 | Skirmisher | TRSW RSSW | Standard | 0 | 2581
+136 | Ostroc OSR-2Cb | BattleMech | 60 | 1478 | 36 | Skirmisher | TR3075 RS3075u-AW | Standard | 0 | 2729
+137 | Thresher (Standard) | BattleMech | 60 | 2314 | 42 | Skirmisher | TR3058U RS3058Uu-C | Standard | 0 | 2849
+138 | Vulture (Mad Dog) A | BattleMech | 60 | 1923 | 42 | Skirmisher | TRCI RSCI | Standard | 0 | 2963
+139 | Vulture (Mad Dog) B | BattleMech | 60 | 2284 | 41 | Skirmisher | TRCI RSCI | Standard | 0 | 2963
+140 | Vulture (Mad Dog) C | BattleMech | 60 | 1892 | 33 | Sniper | TRCI RSCI | Standard | 0 | 2963
+141 | Vulture (Mad Dog) D | BattleMech | 60 | 2447 | 48 | Skirmisher | TRCI RSCI | Standard | 0 | 3054
+142 | Vulture (Mad Dog) DD | BattleMech | 60 | 1970 | 41 | Brawler | RG10 RG10 | Standard | 0 | 3050
+143 | Vulture (Mad Dog) H | BattleMech | 60 | 2097 | 48 | Missile Boat | TRCI RSCI | Standard | 0 | 3059
+144 | Vulture (Mad Dog) Prime | BattleMech | 60 | 2351 | 42 | Missile Boat | TRCI RSCI | Standard | 0 | 2963
+145 | Vulture (Mad Dog) S | BattleMech | 60 | 2676 | 42 | Skirmisher | BoT BoT | Standard | 0 | 3052
+146 | Bombardier BMB-12D | BattleMech | 65 | 1480 | 39 | Missile Boat | TRSW RSSW | Standard | 0 | 2735
+147 | Cauldron-Born (Ebon Jaguar) (Samantha) | BattleMech | 65 | 2372 | 43 | Skirmisher | TRCI HTP: Luzerne | Standard | 0 | 3059
+148 | Cauldron-Born (Ebon Jaguar) A | BattleMech | 65 | 2429 | 41 | Skirmisher | TRCI RSCI | Standard | 0 | 3049
+149 | Cauldron-Born (Ebon Jaguar) B | BattleMech | 65 | 2535 | 47 | Sniper | TRCI RSCI | Standard | 0 | 3049
+150 | Cauldron-Born (Ebon Jaguar) C | BattleMech | 65 | 1831 | 43 | Missile Boat | TRCI RSCI | Standard | 0 | 3049
+151 | Cauldron-Born (Ebon Jaguar) D | BattleMech | 65 | 2228 | 47 | Skirmisher | TRCI RSCI | Standard | 0 | 3059
+152 | Cauldron-Born (Ebon Jaguar) Prime | BattleMech | 65 | 1952 | 41 | Skirmisher | TRJ RSCI | Standard | 0 | 3049
+153 | Crossbow A | BattleMech | 65 | 1797 | 45 | Skirmisher | TRCI RSCI | Standard | 0 | 2870
+154 | Crossbow B | BattleMech | 65 | 1687 | 43 | Skirmisher | TRCI RSCI | Standard | 0 | 2870
+155 | Crossbow Prime | BattleMech | 65 | 1829 | 46 | Missile Boat | TRCI RSCI | Standard | 0 | 2870
+156 | Crusader CRD-2R | BattleMech | 65 | 1533 | 38 | Missile Boat | TR3075 RS3075u-AW | Standard | 0 | 2649
+157 | Exterminator EXT-4D | BattleMech | 65 | 1385 | 37 | Skirmisher | TRSW RSSW | Standard | 0 | 2630
+158 | Loki (Hellbringer) A | BattleMech | 65 | 1948 | 42 | Striker | TRCI RSCI | Standard | 0 | 2926
+159 | Loki (Hellbringer) B | BattleMech | 65 | 1592 | 35 | Striker | TRCI RSCI | Standard | 0 | 2926
+160 | Loki (Hellbringer) C | BattleMech | 65 | 2076 | 40 | Striker | TRCI RSCI | Standard | 0 | 3054
+161 | Loki (Hellbringer) F | BattleMech | 65 | 1839 | 39 | Striker | RG01 RG01 | Standard | 0 | 3054
+162 | Loki (Hellbringer) H | BattleMech | 65 | 1952 | 40 | Sniper | TRCI RSCI | Standard | 0 | 3059
+163 | Loki (Hellbringer) J | BattleMech | 65 | 2415 | 42 | Scout | RG01 RG01 | Standard | 0 | 3058
+164 | Loki (Hellbringer) Prime | BattleMech | 65 | 2654 | 44 | Striker | TRCI RSCI | Standard | 0 | 2926
+165 | Rifleman IIC (Standard) | BattleMech | 65 | 2307 | 47 | Sniper | RG23 RG23 | Standard | 0 | 2845
+166 | Rifleman IIC 2 | BattleMech | 65 | 1345 | 31 | Sniper | RG23 RG23 | Standard | 0 | 2997
+167 | Thunderbolt TDR-5Sb | BattleMech | 65 | 1613 | 41 | Brawler | His: OK RSOK | Standard | 0 | 2753
+168 | Archer ARC-2Rb | BattleMech | 70 | 1705 | 45 | Missile Boat | RG10 RG10 | Standard | 0 | 2752
+169 | Excalibur EXC-B2 | BattleMech | 70 | 1533 | 38 | Skirmisher | TRSW RSSW | Standard | 0 | 2620
+170 | Excalibur EXC-B2b | BattleMech | 70 | 1715 | 43 | Missile Boat | TRSW RSSW | Standard | 0 | 2735
+171 | Grizzly (Standard) | BattleMech | 70 | 2219 | 45 | Skirmisher | TRCI RSCI | Standard | 0 | 2947
+172 | Guillotine IIC (Standard) | BattleMech | 70 | 2377 | 41 | Skirmisher | TR3060 RS3060u | Standard | 0 | 2889
+173 | Nova Cat A | BattleMech | 70 | 2629 | 43 | Sniper | TRCI RSCI | Standard | 0 | 3059
+174 | Nova Cat B | BattleMech | 70 | 2492 | 53 | Missile Boat | TRCI RSCI | Standard | 0 | 3059
+175 | Nova Cat C | BattleMech | 70 | 1944 | 42 | Sniper | TRCI RSCI | Standard | 0 | 3059
+176 | Nova Cat D | BattleMech | 70 | 2084 | 40 | Brawler | TRCI RSCI | Standard | 0 | 3059
+177 | Nova Cat Prime | BattleMech | 70 | 2530 | 44 | Sniper | TRCI RSCI | Standard | 0 | 3059
+178 | Shootist ST-8A | BattleMech | 70 | 1507 | 41 | Brawler | TRSW RSSW | Standard | 0 | 2621
+179 | Thor (Summoner) A | BattleMech | 70 | 2145 | 40 | Sniper | TRCI RSCI | Standard | 0 | 2872
+180 | Thor (Summoner) B | BattleMech | 70 | 2159 | 45 | Missile Boat | TRCI RSCI | Standard | 0 | 2872
+181 | Thor (Summoner) C | BattleMech | 70 | 2379 | 43 | Skirmisher | TRCI RSCI | Standard | 0 | 2872
+182 | Thor (Summoner) D | BattleMech | 70 | 2643 | 43 | Sniper | TRCI RSCI | Standard | 0 | 2872
+183 | Thor (Summoner) E | BattleMech | 70 | 2612 | 46 | Skirmisher | TRCI RSCI | Standard | 0 | 3054
+184 | Thor (Summoner) F | BattleMech | 70 | 2186 | 46 | Skirmisher | RG03 RG03 | Standard | 0 | 3054
+185 | Thor (Summoner) H | BattleMech | 70 | 2536 | 43 | Skirmisher | TRCI RSCI | Standard | 0 | 3059
+186 | Thor (Summoner) M | BattleMech | 70 | 2251 | 41 | Sniper | TRCI RSCI | Standard | 0 | 3051
+187 | Thor (Summoner) Prime | BattleMech | 70 | 2298 | 43 | Sniper | TRCI RSCI | Standard | 0 | 2872
+188 | Warhammer WHM-6Rb | BattleMech | 70 | 1431 | 38 | Brawler | TR3075 RS3075u-AW | Standard | 0 | 2599
+189 | Black Knight BL-6-KNT | BattleMech | 75 | 1551 | 39 | Brawler | TRSW RSSW | Standard | 0 | 2578
+190 | Flashman FLS-8K | BattleMech | 75 | 1779 | 41 | Skirmisher | TRSW RSSW | Standard | 0 | 2701
+191 | Mad Cat (Timber Wolf) A | BattleMech | 75 | 2854 | 59 | Skirmisher | TRCI RSCI | Standard | 0 | 2945
+192 | Mad Cat (Timber Wolf) B | BattleMech | 75 | 2224 | 48 | Sniper | TRCI RSCI | Standard | 0 | 2945
+193 | Mad Cat (Timber Wolf) C | BattleMech | 75 | 2500 | 50 | Sniper | TRCI RSCI | Standard | 0 | 2945
+194 | Mad Cat (Timber Wolf) D | BattleMech | 75 | 2682 | 51 | Skirmisher | TRCI RSCI | Standard | 0 | 2945
+195 | Mad Cat (Timber Wolf) E | BattleMech | 75 | 2444 | 53 | Sniper | TRCI RSCI | Standard | 0 | 3054
+196 | Mad Cat (Timber Wolf) H | BattleMech | 75 | 2627 | 59 | Missile Boat | TRCI RSCI | Standard | 0 | 3059
+197 | Mad Cat (Timber Wolf) N | BattleMech | 75 | 2862 | 53 | Brawler | RG05 RG05 | Standard | 0 | 3050
+198 | Mad Cat (Timber Wolf) Prime | BattleMech | 75 | 2737 | 54 | Brawler | TRCI RSCI | Standard | 0 | 2945
+199 | Mad Cat (Timber Wolf) S | BattleMech | 75 | 2462 | 54 | Skirmisher | TRCI RSCI | Standard | 0 | 3050
+200 | Marauder MAD-1R | BattleMech | 75 | 1420 | 37 | Sniper | TR3075 RS3075u-AW | Standard | 0 | 2612
+201 | Marauder MAD-2R | BattleMech | 75 | 1630 | 40 | Sniper | TR3075 RS3075u-AW | Standard | 0 | 2760
+202 | Night Gyr A | BattleMech | 75 | 2680 | 45 | Skirmisher | TRJ RS3058Uu-C | Standard | 0 | 3052
+203 | Night Gyr B | BattleMech | 75 | 2140 | 38 | Sniper | TRJ RS3058Uu-C | Standard | 0 | 3052
+204 | Night Gyr C | BattleMech | 75 | 2468 | 43 | Skirmisher | TRJ RS3058Uu-C | Standard | 0 | 3052
+205 | Night Gyr D | BattleMech | 75 | 2889 | 47 | Missile Boat | TRJ RS3058Uu-C | Standard | 0 | 3052
+206 | Night Gyr Prime | BattleMech | 75 | 2830 | 47 | Skirmisher | TRJ RS3058Uu-C | Standard | 0 | 3052
+207 | Man O' War (Gargoyle) A | BattleMech | 80 | 2689 | 47 | Skirmisher | TRCI RSCI | Standard | 0 | 2945
+208 | Man O' War (Gargoyle) B | BattleMech | 80 | 1843 | 41 | Sniper | TRCI RSCI | Standard | 0 | 2945
+209 | Man O' War (Gargoyle) C | BattleMech | 80 | 2437 | 50 | Skirmisher | TRCI RSCI | Standard | 0 | 2945
+210 | Man O' War (Gargoyle) D | BattleMech | 80 | 2499 | 52 | Skirmisher | TRCI RSCI | Standard | 0 | 2945
+211 | Man O' War (Gargoyle) E | BattleMech | 80 | 2257 | 56 | Skirmisher | TRCI RSCI | Standard | 0 | 3060
+212 | Man O' War (Gargoyle) H | BattleMech | 80 | 2183 | 50 | Skirmisher | TRCI RSCI | Standard | 0 | 3059
+213 | Man O' War (Gargoyle) Prime | BattleMech | 80 | 1537 | 38 | Skirmisher | TRCI RSCI | Standard | 0 | 2945
+214 | Phoenix Hawk IIC (Standard) | BattleMech | 80 | 2057 | 41 | Sniper | RG15 RG15 | Standard | 0 | 2851
+215 | Thug THG-11E | BattleMech | 80 | 1640 | 41 | Brawler | TRSW RSSW | Standard | 0 | 2572
+216 | Thug THG-11Eb | BattleMech | 80 | 1759 | 41 | Brawler | TR3075 RS3075u-AW | Standard | 0 | 2760
+217 | Warhammer IIC (Standard) | BattleMech | 80 | 2570 | 50 | Brawler | RG04 RG04 | Standard | 0 | 2829
+218 | Warhammer IIC 2 | BattleMech | 80 | 2482 | 52 | Missile Boat | RG04 RG04 | Standard | 0 | 2920
+219 | Warhammer IIC 3 | BattleMech | 80 | 2382 | 49 | Brawler | TRCI RSCI | Standard | 0 | 3060
+220 | BattleMaster BLR-1Gb | BattleMech | 85 | 1825 | 44 | Brawler | TR3075 RS3075u-AW | Standard | 0 | 2760
+221 | BattleMaster BLR-1Gbc | BattleMech | 85 | 1825 | 42 | Brawler | TR3075 RS3075u-AW | Standard | 0 | 2763
+222 | Crockett CRK-5003-1 | BattleMech | 85 | 1923 | 46 | Sniper | TRSW RSSW | Standard | 0 | 2735
+223 | Marauder IIC (Standard) | BattleMech | 85 | 2680 | 51 | Brawler | RG06 RG06 | Standard | 0 | 2828
+224 | Marauder IIC 8 | BattleMech | 85 | 2554 | 53 | Brawler | RG06 RG06 | Standard | 0 | 3025
+225 | Marauder IIC 9 | BattleMech | 85 | 2595 | 50 | Sniper | RG06 RG06 | Standard | 0 | 2831
+226 | Masakari (Warhawk) A | BattleMech | 85 | 2399 | 49 | Sniper | TRCI RSCI | Standard | 0 | 2999
+227 | Masakari (Warhawk) B | BattleMech | 85 | 2320 | 52 | Brawler | TRCI RSCI | Standard | 0 | 2999
+228 | Masakari (Warhawk) C | BattleMech | 85 | 2998 | 53 | Sniper | TRCI RSCI | Standard | 0 | 2999
+229 | Masakari (Warhawk) D | BattleMech | 85 | 2474 | 53 | Sniper | TRCI RSCI | Standard | 0 | 3054
+230 | Masakari (Warhawk) F | BattleMech | 85 | 2775 | 55 | Sniper | RG20 RG20 | Standard | 0 | 3054
+231 | Masakari (Warhawk) H | BattleMech | 85 | 2601 | 53 | Brawler | TRCI RSCI | Standard | 0 | 3059
+232 | Masakari (Warhawk) I | BattleMech | 85 | 3026 | 54 | Sniper | RG20 RG20 | Standard | 0 | 3050
+233 | Masakari (Warhawk) Prime | BattleMech | 85 | 3194 | 52 | Sniper | TRCI RSCI | Standard | 0 | 2999
+234 | Stalker STK-3Fb | BattleMech | 85 | 2029 | 51 | Juggernaut | His: OK RSOK | Standard | 0 | 2705
+235 | Emperor EMP-6A | BattleMech | 90 | 1969 | 42 | Juggernaut | TRSW RSSW | Standard | 0 | 2612
+236 | Highlander HGN-732 | BattleMech | 90 | 2227 | 48 | Sniper | TRSW RSSW | Standard | 0 | 2592
+237 | Highlander HGN-732b | BattleMech | 90 | 2335 | 54 | Sniper | TR3075 RS3075u-AW | Standard | 0 | 2598
+238 | Highlander IIC (Standard) | BattleMech | 90 | 2979 | 59 | Missile Boat | TRCI RSCI | Standard | 0 | 2858
+239 | Kingfisher A | BattleMech | 90 | 2261 | 49 | Brawler | TRCI RSCI | Standard | 0 | 2887
+240 | Kingfisher B | BattleMech | 90 | 2472 | 49 | Brawler | TRCI RSCI | Standard | 0 | 2887
+241 | Kingfisher C | BattleMech | 90 | 2644 | 52 | Brawler | TRCI RSCI | Standard | 0 | 2887
+242 | Kingfisher D | BattleMech | 90 | 2364 | 48 | Sniper | TRCI RSCI | Standard | 0 | 2887
+243 | Kingfisher Prime | BattleMech | 90 | 2401 | 54 | Brawler | TRCI RSCI | Standard | 0 | 2887
+244 | Supernova (Standard) | BattleMech | 90 | 2801 | 50 | Sniper | TRCI RSCI | Standard | 0 | 2846
+245 | Gladiator (Executioner) A | BattleMech | 95 | 3112 | 57 | Skirmisher | TRCI RSCI | Standard | 0 | 3001
+246 | Gladiator (Executioner) B | BattleMech | 95 | 2940 | 54 | Skirmisher | TRCI RSCI | Standard | 0 | 3001
+247 | Gladiator (Executioner) C | BattleMech | 95 | 2740 | 55 | Missile Boat | TRCI RSCI | Standard | 0 | 3001
+248 | Gladiator (Executioner) D | BattleMech | 95 | 2698 | 62 | Skirmisher | TRCI RSCI | Standard | 0 | 3001
+249 | Gladiator (Executioner) E | BattleMech | 95 | 2988 | 58 | Skirmisher | TRCI RSCI | Standard | 0 | 3060
+250 | Gladiator (Executioner) H | BattleMech | 95 | 3059 | 53 | Skirmisher | TRCI RSCI | Standard | 0 | 3059
+251 | Gladiator (Executioner) Prime | BattleMech | 95 | 2749 | 51 | Sniper | TRCI RSCI | Standard | 0 | 3001
+252 | Turkina A | BattleMech | 95 | 2906 | 56 | Missile Boat | TRCI RSCI | Standard | 0 | 3052
+253 | Turkina B | BattleMech | 95 | 3420 | 58 | Juggernaut | TRCI RSCI | Standard | 0 | 3052
+254 | Turkina C | BattleMech | 95 | 2798 | 54 | Juggernaut | TRCI RSCI | Standard | 0 | 3052
+255 | Turkina M | BattleMech | 95 | 2495 | 49 | Sniper | RG16 RG16 | Standard | 0 | 3058
+256 | Turkina Prime | BattleMech | 95 | 2944 | 56 | Sniper | TRCI RSCI | Standard | 0 | 3052
+257 | Annihilator ANH-1A | BattleMech | 100 | 1434 | 31 | Juggernaut | TR3050U RS3050Uu-I | Introductory | 0 | 3009
+258 | Annihilator C | BattleMech | 100 | 2520 | 57 | Sniper | His: OK RSOK | Standard | 0 | 2848
+259 | Annihilator C 2 | BattleMech | 100 | 2722 | 60 | Sniper | His: OK RSOK | Standard | 0 | 2850
+260 | Atlas C 2 | BattleMech | 100 | 2736 | 57 | Juggernaut | RG24 RG24 | Standard | 0 | 2840
+261 | Atlas II AS7-D-H | BattleMech | 100 | 2169 | 52 | Juggernaut | TRJ RS3075u-AW | Standard | 0 | 2765
+262 | Atlas II AS7-D-H2 | BattleMech | 100 | 2340 | 56 | Juggernaut | TRJ RS3075u-AW | Standard | 0 | 2780
+263 | Behemoth (Stone Rhino) (Standard) | BattleMech | 100 | 3001 | 56 | Sniper | RG02 RG02 | Standard | 0 | 2847
+264 | Behemoth (Stone Rhino) 4 | BattleMech | 100 | 2601 | 45 | Juggernaut | RG02 RG02 | Standard | 0 | 2846
+265 | Behemoth (Stone Rhino) 5 | BattleMech | 100 | 2157 | 46 | Juggernaut | RG02 RG02 | Standard | 0 | 2846
+266 | Behemoth (Stone Rhino) 6 | BattleMech | 100 | 2981 | 56 | Brawler | RG02 RG02 | Standard | 0 | 2999
+267 | Behemoth (Stone Rhino) 7 | BattleMech | 100 | 2916 | 57 | Sniper | RG02 RG02 | Standard | 0 | 3001
+268 | Daishi (Dire Wolf) A | BattleMech | 100 | 2855 | 59 | Juggernaut | TRCI RSCI | Standard | 0 | 3010
+269 | Daishi (Dire Wolf) B | BattleMech | 100 | 2609 | 51 | Sniper | TRCI RSCI | Standard | 0 | 3010
+270 | Daishi (Dire Wolf) C | BattleMech | 100 | 3610 | 64 | Juggernaut | TRCI RSCI | Standard | 0 | 3054
+271 | Daishi (Dire Wolf) H | BattleMech | 100 | 2992 | 56 | Juggernaut | TRCI RSCI | Standard | 0 | 3059
+272 | Daishi (Dire Wolf) Prime | BattleMech | 100 | 2712 | 56 | Juggernaut | TRCI RSCI | Standard | 0 | 3010
+273 | Daishi (Dire Wolf) S | BattleMech | 100 | 2985 | 58 | Juggernaut | TRCI RSCI | Standard | 0 | 3050
+274 | Daishi (Dire Wolf) W | BattleMech | 100 | 2951 | 59 | Juggernaut | TRCI RSCI | Standard | 0 | 3049
+275 | Daishi (Dire Wolf) X | BattleMech | 100 | 2645 | 57 | Juggernaut | TRCI RG13 | Standard | 0 | 3060
+276 | Imp C | BattleMech | 100 | 3070 | 66 | Juggernaut | TR3050U RS3050Uu-I | Standard | 0 | 2863
+277 | Iron Cheetah A | BattleMech | 100 | 2708 | 59 | Juggernaut | RG19 RG19 | Standard | 0 | 3054
+278 | Iron Cheetah B | BattleMech | 100 | 3303 | 57 | Juggernaut | RG19 RG19 | Standard | 0 | 3054
+279 | Iron Cheetah C | BattleMech | 100 | 2915 | 57 | Brawler | RG19 RG19 | Standard | 0 | 3054
+280 | Iron Cheetah D | BattleMech | 100 | 2871 | 54 | Brawler | RG19 RG19 | Standard | 0 | 3054
+281 | Iron Cheetah Prime | BattleMech | 100 | 3155 | 58 | Sniper | RG19 RG19 | Standard | 0 | 3054
+282 | Kodiak (Standard) | BattleMech | 100 | 2927 | 53 | Brawler | TRCI RSCI | Standard | 0 | 3001
+283 | Kraken (Bane) (Standard) | BattleMech | 100 | 1950 | 42 | Sniper | RG17 RG17 | Standard | 0 | 2827
+284 | Pillager PLG-3Z | BattleMech | 100 | 2697 | 51 | Juggernaut | TRSW RSSW | Standard | 0 | 2594
+285 | Thunder Hawk TDK-7X | BattleMech | 100 | 2577 | 51 | Sniper | TRSW RSSW | Standard | 0 | 2771
+286 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+287 | Jet Sled (Standard) | Vehicle | 3 | 36 | 0 | None | MW1e None | Introductory | 0 | Unknown
+288 | Jeep (Standard) | Vehicle | 5 | 78 | 0 | None | MW1e None | Introductory | 0 | Unknown
+289 | Speeder (Standard) | Vehicle | 5 | 69 | 0 | None | MW1e None | Introductory | 0 | Unknown
+290 | Flatbed Truck (Standard) | Vehicle | 10 | 34 | 2 | Scout | TR3060 RS3060u | Introductory | 0 | 2580
+291 | Ripper Infantry Transport (Royal) | Vehicle | 10 | 228 | 15 | Scout | TR3075 RS3075u-AW | Standard | 0 | 2696
+292 | Maultier Hover APC (Standard) | Vehicle | 15 | 209 | 9 | Scout | TR3058U RS3058Uu-C | Standard | 0 | 2647
+293 | Asshur Artillery Spotter (Standard) | Vehicle | 20 | 930 | 25 | Striker | TR3060 RS3060u | Standard | 0 | 2893
+294 | Asshur Fast Reconnaissance Vehicle (Standard) | Vehicle | 20 | 952 | 25 | Striker | TR3060 RS3060u | Standard | 0 | 2842
+295 | Heavy Hover APC (LRM) | Vehicle | 20 | 284 | 14 | Scout | TR3060 RS3060u | Introductory | 0 | 2470
+296 | Heavy Hover APC (MG) | Vehicle | 20 | 218 | 12 | Scout | TR3060 RS3060u | Introductory | 0 | 2470
+297 | Heavy Hover APC (SRM) | Vehicle | 20 | 271 | 15 | Scout | TR3060 RS3060u | Introductory | 0 | 2470
+298 | Heavy Hover APC (Standard) | Vehicle | 20 | 188 | 11 | Scout | TR3060 RS3060u | Introductory | 0 | 2470
+299 | Heavy Tracked APC (LRM) | Vehicle | 20 | 276 | 10 | Scout | TR3060 RS3060u | Introductory | 0 | 2470
+300 | Heavy Tracked APC (MG) | Vehicle | 20 | 228 | 6 | Scout | TR3060 RS3060u | Introductory | 0 | 2470
+301 | Heavy Tracked APC (SRM) | Vehicle | 20 | 266 | 11 | Scout | TR3060 RS3060u | Introductory | 0 | 2470
+302 | Heavy Tracked APC (Standard) | Vehicle | 20 | 206 | 5 | Scout | TR3060 RS3060u | Introductory | 0 | 2470
+303 | Heavy Wheeled APC (LRM) | Vehicle | 20 | 265 | 11 | Scout | TR3060 RS3060u | Introductory | 0 | 2470
+304 | Heavy Wheeled APC (MG) | Vehicle | 20 | 213 | 8 | Scout | TR3060 RS3060u | Introductory | 0 | 2470
+305 | Heavy Wheeled APC (SRM) | Vehicle | 20 | 255 | 11 | Scout | TR3060 RS3060u | Introductory | 0 | 2470
+306 | Heavy Wheeled APC (Standard) | Vehicle | 20 | 189 | 8 | Scout | TR3060 RS3060u | Introductory | 0 | 2470
+307 | J-27 Ordnance Transport Trailer (Standard) | Vehicle | 20 | 36 | 3 | None | TR3039 RS3039u | Introductory | 0 | 2650
+308 | Odin Scout Tank (Standard) | Vehicle | 20 | 691 | 25 | Striker | TR3060 RS3060u | Standard | 0 | 2844
+309 | Donar Assault Helicopter (Standard) | Vehicle | 21 | 915 | 23 | Striker | TR3060 RS3060u | Standard | 0 | 3017
+310 | Kestrel VTOL (Clan) | Vehicle | 25 | 166 | 13 | Scout | TR3058U RS3058Uu-I | Standard | 0 | 2880
+311 | Mithras Light Tank (Standard) | Vehicle | 25 | 670 | 17 | Striker | TR3060 RS3060u | Standard | 0 | 2845
+312 | Nightshade ECM VTOL (Royal) | Vehicle | 25 | 631 | 20 | Scout | TR3075 RS3075u-AW | Standard | 0 | 2717
+313 | Anhur Transport (Standard) | Vehicle | 30 | 720 | 22 | Striker | TR3060 RS3060u | Standard | 0 | 2840
+314 | Coolant Truck (Tracked) | Vehicle | 30 | 357 | 9 | None | TR3039 RS3039u | Introductory | 0 | 2592
+315 | Coolant Truck 135-K "Lifesaver" | Vehicle | 30 | 321 | 8 | Ambusher | TR3039 RS3039u | Introductory | 0 | 2583
+316 | Cyrano Gunship (Royal) | Vehicle | 30 | 740 | 23 | Scout | TR3075 RS3075u-AW | Standard | 0 | 2721
+317 | Indra Infantry Transport (Standard) | Vehicle | 35 | 897 | 21 | Sniper | TR3060 RS3060u | Standard | 0 | 2842
+318 | Lightning Attack Hovercraft (Royal) | Vehicle | 35 | 633 | 32 | Striker | TR3075 RS3075u-AW | Standard | 0 | 2720
+319 | Svantovit Infantry Fighting Vehicle (Original) | Vehicle | 35 | 889 | 34 | Striker | TR3060 RS3060u | Standard | 0 | 2843
+320 | Svantovit Infantry Fighting Vehicle (Standard) | Vehicle | 35 | 698 | 28 | Missile Boat | TR3060 RS3060u | Standard | 0 | 2870
+321 | Zorya Light Tank (Ammo) | Vehicle | 35 | 575 | 14 | Missile Boat | TR3060 RS3060u | Standard | 0 | 2842
+322 | Zorya Light Tank (Standard) | Vehicle | 35 | 562 | 18 | Missile Boat | TR3060 RS3060u | Standard | 0 | 2842
+323 | Ares Medium Tank (Standard) | Vehicle | 40 | 1151 | 27 | Missile Boat | TR3060 RS3060u | Standard | 0 | 2842
+324 | Engineering Vehicle (Standard) | Vehicle | 40 | 194 | 6 | None | TR3039 RS3039u | Standard | 0 | 2570
+325 | Zephyr Hovertank (Royal) | Vehicle | 40 | 811 | 31 | Striker | TR3075 RS3075u-AW | Standard | 0 | 2621
+326 | BattleMech Recovery Vehicle (Standard) | Vehicle | 50 | 90 | 4 | None | TR3060 RS3060u | Introductory | 0 | 2500
+327 | Hachiman Fire Support Tank (Standard) | Vehicle | 50 | 1484 | 37 | Missile Boat | TR3060 RS3060u | Standard | 0 | 2842
+328 | Ku Wheeled Assault Tank (Standard) | Vehicle | 50 | 1091 | 27 | Brawler | TR3060 RS3060u | Standard | 0 | 2842
+329 | Maxim Heavy Hover Transport (Clan) | Vehicle | 50 | 1147 | 38 | Striker | TR3058U RS3058Uu-I | Standard | 0 | 3059
+330 | Demon Tank (Royal) | Vehicle | 60 | 1333 | 38 | Skirmisher | TR3075 RS3075u-AW | Standard | 0 | 2744
+331 | Demon Tank (Standard) | Vehicle | 60 | 1094 | 28 | Brawler | TR3050U RS3050Uu-C | Standard | 0 | 2716
+332 | Oro Heavy Tank (Standard) | Vehicle | 60 | 1116 | 26 | Brawler | TR3060 RS3060u | Standard | 0 | 2844
+333 | Pike Support Vehicle (Clan) | Vehicle | 60 | 892 | 22 | Sniper | TR3039 RS3058Uu-I | Standard | 0 | 3055
+334 | Ishtar Heavy Fire Support Tank (Standard) | Vehicle | 65 | 1404 | 36 | Sniper | TR3060 RS3060u | Standard | 0 | 2976
+335 | Heavy BattleMech Recovery Vehicle (Standard) | Vehicle | 70 | 176 | 6 | None | TR3060 RS3060u | Introductory | 0 | 2500
+336 | Kokou Defense Tank (Standard) | Vehicle | 70 | 1189 | 33 | Sniper | TRGC TRGC | Standard | 0 | 2843
+337 | Kokou Defense Tank (XL) | Vehicle | 70 | 1474 | 34 | Sniper | TRGC TRGC | Standard | 0 | 2843
+338 | Demolisher Heavy Tank (Clan) | Vehicle | 80 | 1563 | 33 | Juggernaut | TR3039 RS3058Uu-I | Standard | 0 | 3058
+339 | Fury Command Tank (Royal) | Vehicle | 80 | 1255 | 30 | Sniper | TR3075 RS3075u-AW | Standard | 0 | 2751
+340 | Rhino Fire Support Tank (Royal) | Vehicle | 80 | 1670 | 46 | Missile Boat | TR3075 RS3075u-AW | Standard | 0 | 2708
+341 | Puma Assault Tank PAT-005b | Vehicle | 95 | 1546 | 43 | Missile Boat | TR3075 RS3075u-AW | Standard | 0 | 2751
+342 | Mars Assault Vehicle (Standard) | Vehicle | 100 | 2076 | 56 | Missile Boat | TR3060 RS3060u | Standard | 0 | 2871
+343 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+344 | Elemental Battle Armor (Space) [Flamer] | BA5 | 1 | 216 | 10 | Ambusher | TR3085 RS3085u-ONN | Standard | 0 | 2903
+345 | Elemental Battle Armor (Space) [MG] | BA5 | 1 | 216 | 10 | Ambusher | TR3085 RS3085u-ONN | Standard | 0 | 2903
+346 | Elemental Battle Armor [ERMicroL] | BA5 | 1 | 316 | 16 | Ambusher | TR3058U RS3058Uu-C | Standard | 0 | 3060
+347 | Elemental Battle Armor [Flamer] | BA5 | 1 | 300 | 17 | Ambusher | TR3058U RS3058Uu-C | Standard | 0 | 2868
+348 | Elemental Battle Armor [HMG] | BA5 | 1 | 308 | 16 | Ambusher | TR3058U RS3058Uu-C | Standard | 0 | 3059
+349 | Elemental Battle Armor [Laser] | BA5 | 1 | 332 | 16 | Ambusher | TR3058U RS3058Uu-C | Standard | 0 | 2868
+350 | Elemental Battle Armor [MG] | BA5 | 1 | 300 | 16 | Ambusher | TR3058U RS3058Uu-C | Standard | 0 | 2868
+351 | Elemental Battle Armor [MicroPL] | BA5 | 1 | 356 | 16 | Ambusher | TR3058U RS3058Uu-C | Standard | 0 | 3060
+352 | Salamander Battle Armor (Standard) | BA5 | 1 | 276 | 17 | Ambusher | TR3058U RS3058Uu-C | Standard | 0 | 3058
+353 | Gnome Battle Armor (Standard) | BA5 | 1.5 | 431 | 15 | Juggernaut | TR3058U RS3058Uu-C | Standard | 0 | 3056
+354 | Clan Foot Point (Flamer) | Infantry | 3 | 67 | 6 | Ambusher | TW TM | Standard | 0 | 2815
+355 | Clan Foot Point (Laser) | Infantry | 3 | 61 | 10 | Ambusher | TW TM | Standard | 0 | 2815
+356 | Clan Foot Point (MG) | Infantry | 3 | 76 | 6 | Ambusher | TW TM | Standard | 0 | 2815
+357 | Clan Foot Point (Rifle) | Infantry | 3 | 72 | 6 | Ambusher | TW TM | Standard | 0 | 2815
+358 | Clan Foot Point (SRM) | Infantry | 3 | 77 | 10 | Ambusher | TW TM | Standard | 0 | 2815
+359 | Foot Platoon (MG) | Infantry | 3 | 83 | 4 | Ambusher | TW TM | Introductory | 0 | PS
+360 | Clan Jump Point (Flamer) | Infantry | 4 | 42 | 6 | Ambusher | TW TM | Standard | 0 | 2815
+361 | Clan Jump Point (Laser) | Infantry | 4 | 63 | 14 | Ambusher | TW TM | Standard | 0 | 2815
+362 | Clan Jump Point (MG) | Infantry | 4 | 70 | 6 | Ambusher | TW TM | Standard | 0 | 2815
+363 | Clan Jump Point (Rifle) | Infantry | 4 | 75 | 9 | Ambusher | TW TM | Standard | 0 | 2815
+364 | Clan Jump Point (SRM) | Infantry | 4 | 71 | 10 | Ambusher | TW TM | Standard | 0 | 2815
+365 | Clan Motorized Point (Flamer) | Infantry | 6 | 83 | 6 | Ambusher | TW TM | Standard | 0 | 2815
+366 | Clan Motorized Point (Laser) | Infantry | 6 | 75 | 15 | Ambusher | TW TM | Standard | 0 | 2815
+367 | Clan Motorized Point (MG) | Infantry | 6 | 95 | 6 | Ambusher | TW TM | Standard | 0 | 2815
+368 | Clan Motorized Point (Rifle) | Infantry | 6 | 91 | 10 | Ambusher | TW TM | Standard | 0 | 2815
+369 | Clan Motorized Point (SRM) | Infantry | 6 | 97 | 10 | Ambusher | TW TM | Standard | 0 | 2815
+370 | Motorized Infantry Dark Caste Bandits | Infantry | 6 | 65 | 6 | Ambusher | TR3085 RS3085u-CE | Standard | 0 | 2830
+371 | Clan Mechanized Hover Point (Flamer) | Infantry | 20 | 58 | 7 | Ambusher | TW TM | Standard | 0 | 2815
+372 | Clan Mechanized Hover Point (Laser) | Infantry | 20 | 54 | 12 | Striker | TW TM | Standard | 0 | 2815
+373 | Clan Mechanized Hover Point (MG) | Infantry | 20 | 64 | 7 | Ambusher | TW TM | Standard | 0 | 2815
+374 | Clan Mechanized Hover Point (Rifle) | Infantry | 20 | 62 | 7 | Scout | TW TM | Standard | 0 | 2815
+375 | Clan Mechanized Hover Point (SRM) | Infantry | 20 | 49 | 11 | Ambusher | TW TM | Standard | 0 | 2815
+376 | Clan Mechanized Wheeled Point (Flamer) | Infantry | 24 | 65 | 7 | Ambusher | TW TM | Standard | 0 | 2815
+377 | Clan Mechanized Wheeled Point (Laser) | Infantry | 24 | 61 | 11 | Ambusher | TW TM | Standard | 0 | 2815
+378 | Clan Mechanized Wheeled Point (MG) | Infantry | 24 | 72 | 6 | Ambusher | TW TM | Standard | 0 | 2815
+379 | Clan Mechanized Wheeled Point (Rifle) | Infantry | 24 | 69 | 7 | Ambusher | TW TM | Standard | 0 | 2815
+380 | Clan Mechanized Wheeled Point (SRM) | Infantry | 24 | 59 | 10 | Ambusher | TW TM | Standard | 0 | 2815
+381 | Clan Mechanized Tracked Point (Flamer) | Infantry | 28 | 62 | 7 | Ambusher | TW TM | Standard | 0 | 2815
+382 | Clan Mechanized Tracked Point (Laser) | Infantry | 28 | 58 | 10 | Ambusher | TW TM | Standard | 0 | 2815
+383 | Clan Mechanized Tracked Point (MG) | Infantry | 28 | 68 | 6 | Ambusher | TW TM | Standard | 0 | 2815
+384 | Clan Mechanized Tracked Point (Rifle) | Infantry | 28 | 66 | 6 | Ambusher | TW TM | Standard | 0 | 2815
+385 | Clan Mechanized Tracked Point (SRM) | Infantry | 28 | 69 | 10 | Ambusher | TW TM | Standard | 0 | 2815
+386 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+387 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+388 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+389 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+390 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+391 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+392 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+393 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+394 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+395 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+396 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+397 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+398 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+399 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+400 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+401 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+402 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+403 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+404 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+405 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+406 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+407 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+408 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+409 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+410 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+411 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+412 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+413 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+414 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+415 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+416 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+417 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+418 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+419 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+420 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+421 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+422 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+423 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+424 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+425 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+426 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+427 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+428 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+429 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+430 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+431 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+432 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+433 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+434 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+435 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+436 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+437 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+438 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+439 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+440 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+441 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+442 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+443 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+444 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+445 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+446 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+447 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+448 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+449 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+450 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+451 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+452 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+453 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+454 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+455 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+456 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+457 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+458 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+459 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+460 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+461 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+462 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+463 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+464 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+465 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+466 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+467 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+468 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+469 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+470 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+471 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+472 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+473 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+474 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+475 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+476 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+477 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+478 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+479 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+480 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+481 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+482 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+483 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+484 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+485 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+486 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+487 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+488 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+489 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+490 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+491 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+492 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+493 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+494 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+495 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+496 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+497 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+498 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+499 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+500 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+
+[Sheet: Skill Multiplier]
+Gunnery | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
+0 | 2.42 | 2.31 | 2.21 | 2.1 | 1.93 | 1.75 | 1.68 | 1.59 | 1.5
+1 | 2.21 | 2.11 | 2.02 | 1.92 | 1.76 | 1.6 | 1.54 | 1.46 | 1.38
+2 | 1.93 | 1.85 | 1.76 | 1.68 | 1.54 | 1.4 | 1.35 | 1.28 | 1.21
+3 | 1.66 | 1.58 | 1.51 | 1.44 | 1.32 | 1.2 | 1.16 | 1.1 | 1.04
+4 | 1.38 | 1.32 | 1.26 | 1.2 | 1.1 | 1 | 0.95 | 0.9 | 0.85
+5 | 1.31 | 1.19 | 1.13 | 1.08 | 0.99 | 0.9 | 0.86 | 0.81 | 0.77
+6 | 1.24 | 1.12 | 1.07 | 1.02 | 0.94 | 0.85 | 0.81 | 0.77 | 0.72
+7 | 1.17 | 1.06 | 1.01 | 0.96 | 0.88 | 0.8 | 0.76 | 0.72 | 0.68
+8 | 1.1 | 0.99 | 0.95 | 0.9 | 0.83 | 0.75 | 0.71 | 0.68 | 0.64
+
+[Sheet: Allowed Skills]
+Gunnery | Piloting |  | CBS
+0 | 0 |  | CFM
+1 | 1 |  | CHH
+2 | 2 |  | CIH
+3 | 3 |  | CJF
+ | 4 |  | CSA
+ | 5 |  | CW
+ | 8 |  | CSJ
+ |  |  | DCMS
+ |  |  | CCAF
+ |  |  | FRR
+ |  |  | CNC
+ |  |  | COM
+ |  |  | FWL
+ |  |  | SIC
+ |  |  | FC
+
+[Sheet: CBS]
+CODE | Unit | Type | Tonnage | BV | PV | Role | Source | Level |  | Date
+1 | Dasher (Fire Moth) A | BattleMech | 20 | 639 | 20 | Scout | TRCI RSCI | Standard |  | 2874
+2 | Dasher (Fire Moth) B | BattleMech | 20 | 1064 | 24 | Striker | TRCI RSCI | Standard |  | 2874
+3 | Dasher (Fire Moth) C | BattleMech | 20 | 741 | 19 | Missile Boat | TRCI RSCI | Standard |  | 2874
+4 | Dasher (Fire Moth) D | BattleMech | 20 | 2307 | 30 | Striker | TRCI RSCI | Standard |  | 2874
+5 | Dasher (Fire Moth) E | BattleMech | 20 | 822 | 18 | Scout | TRCI RSCI | Standard |  | 3055
+6 | Dasher (Fire Moth) H | BattleMech | 20 | 779 | 25 | Striker | TRCI RSCI | Standard |  | 3060
+7 | Dasher (Fire Moth) Prime | BattleMech | 20 | 1251 | 28 | Striker | TRCI RSCI | Standard |  | 2874
+8 | Piranha (Standard) | BattleMech | 20 | 998 | 25 | Striker | TRCI RSCI | Standard |  | 3051
+9 | Stinger STG-3Gb | BattleMech | 20 | 674 | 22 | Striker | RG13 RG13 | Standard |  | 2720
+10 | Thorn THE-N | BattleMech | 20 | 546 | 18 | Striker | TRSW RSSW | Standard |  | 2549
+11 | Koshi (Mist Lynx) A | BattleMech | 25 | 608 | 18 | Scout | TRCI RSCI | Standard |  | 2926
+12 | Koshi (Mist Lynx) B | BattleMech | 25 | 1209 | 35 | Striker | TRCI RSCI | Standard |  | 2926
+13 | Koshi (Mist Lynx) C | BattleMech | 25 | 1320 | 29 | Striker | TRCI RSCI | Standard |  | 2926
+14 | Koshi (Mist Lynx) D | BattleMech | 25 | 842 | 25 | Striker | TRCI RSCI | Standard |  | 2926
+15 | Koshi (Mist Lynx) E | BattleMech | 25 | 997 | 32 | Striker | TRCI RSCI | Standard |  | 3054
+16 | Koshi (Mist Lynx) H | BattleMech | 25 | 982 | 32 | Striker | TRCI RSCI | Standard |  | 3059
+17 | Koshi (Mist Lynx) P | BattleMech | 25 | 1064 | 23 | Scout | TRCI RSCI | Standard |  | 3061
+18 | Koshi (Mist Lynx) Prime | BattleMech | 25 | 871 | 27 | Scout | TRCI RSCI | Standard |  | 2926
+19 | Locust IIC (Standard) | BattleMech | 25 | 1100 | 42 | Striker | RG16 RG16 | Standard |  | 2832
+20 | Mongoose MON-66 | BattleMech | 25 | 758 | 30 | Scout | TRSW RSSW | Standard |  | 2660
+21 | Mongoose MON-66b | BattleMech | 25 | 934 | 30 | Striker | TR3075 RS3075u-AW | Standard |  | 2740
+22 | Firefly C | BattleMech | 30 | 1290 | 33 | Striker | TR3050U RS3050Uu-I | Standard |  | 2839
+23 | Hankyu (Arctic Cheetah) A | BattleMech | 30 | 1117 | 32 | Striker | TRCI RSCI | Standard |  | 3037
+24 | Hankyu (Arctic Cheetah) B | BattleMech | 30 | 1076 | 28 | Striker | TRCI RSCI | Standard |  | 3037
+25 | Hankyu (Arctic Cheetah) C | BattleMech | 30 | 1840 | 37 | Striker | TRCI RSCI | Standard |  | 3037
+26 | Hankyu (Arctic Cheetah) D | BattleMech | 30 | 1080 | 30 | Missile Boat | TRCI RSCI | Standard |  | 3037
+27 | Hankyu (Arctic Cheetah) Prime | BattleMech | 30 | 1334 | 36 | Striker | TRCI RSCI | Standard |  | 3037
+28 | Hussar HSR-200-D | BattleMech | 30 | 636 | 18 | Scout | TRSW RSSW | Standard |  | 2620
+29 | Hussar HSR-200-Db | BattleMech | 30 | 934 | 26 | Scout | TR3075 RS3075u-AW | Standard |  | 2735
+30 | Uller (Kit Fox) A | BattleMech | 30 | 1310 | 26 | Sniper | TRCI RSCI | Standard |  | 2890
+31 | Uller (Kit Fox) B | BattleMech | 30 | 1087 | 30 | Striker | TRCI RSCI | Standard |  | 2890
+32 | Uller (Kit Fox) C | BattleMech | 30 | 1147 | 27 | Striker | TRCI RSCI | Standard |  | 3050
+33 | Uller (Kit Fox) D | BattleMech | 30 | 1142 | 30 | Missile Boat | TRCI RSCI | Standard |  | 2890
+34 | Uller (Kit Fox) E | BattleMech | 30 | 1415 | 26 | Striker | TRCI RSCI | Standard |  | 3054
+35 | Uller (Kit Fox) G | BattleMech | 30 | 1368 | 30 | Sniper | RG11 RG11 | Standard |  | 3054
+36 | Uller (Kit Fox) H | BattleMech | 30 | 1214 | 30 | Striker | TRCI RS3050Uu-C | Standard |  | 3059
+37 | Uller (Kit Fox) J | BattleMech | 30 | 1178 | 25 | Striker | RG11 RG11 | Standard |  | 3060
+38 | Uller (Kit Fox) Prime | BattleMech | 30 | 1085 | 26 | Sniper | TRCI RSCI | Standard |  | 2890
+39 | Uller (Kit Fox) S | BattleMech | 30 | 1342 | 27 | Striker | TRCI RSCI | Standard |  | 3050
+40 | Uller (Kit Fox) W | BattleMech | 30 | 1431 | 28 | Sniper | TRCI RSCI | Standard |  | 3051
+41 | Vixen (Incubus) (Standard) | BattleMech | 30 | 1596 | 38 | Striker | RG07 RG07 | Standard |  | 2954
+42 | Vixen (Incubus) 2 | BattleMech | 30 | 1913 | 38 | Striker | RG07 RG07 | Standard |  | 2960
+43 | Vixen (Incubus) 3 | BattleMech | 30 | 1324 | 36 | Striker | RG07 RG07 | Standard |  | 3025
+44 | Vixen (Incubus) 7 | BattleMech | 30 | 1175 | 32 | Striker | RG07 RG07 | Standard |  | 2961
+45 | Vixen (Incubus) 8 | BattleMech | 30 | 1557 | 38 | Striker | RG07 RG07 | Standard |  | 2962
+46 | Jenner IIC (Standard) | BattleMech | 35 | 1047 | 29 | Striker | RG18 RG18 | Standard |  | 3042
+47 | Night Hawk NTK-2Q | BattleMech | 35 | 997 | 27 | Striker | TRSW RSSW | Standard |  | 2656
+48 | Ostscout OTT-7Jb | BattleMech | 35 | 610 | 24 | Scout | TR3075 RS3075u-AW | Standard |  | 2600
+49 | Peregrine (Horned Owl) (Standard) | BattleMech | 35 | 1434 | 28 | Striker | RG11 RG11 | Standard |  | 2835
+50 | Peregrine (Horned Owl) 2 | BattleMech | 35 | 1191 | 26 | Missile Boat | RG11 RG11 | Standard |  | 2856
+51 | Puma (Adder) A | BattleMech | 35 | 1437 | 35 | Missile Boat | TRCI RSCI | Standard |  | 3012
+52 | Puma (Adder) B | BattleMech | 35 | 1422 | 28 | Sniper | TRCI RSCI | Standard |  | 3010
+53 | Puma (Adder) C | BattleMech | 35 | 1372 | 31 | Missile Boat | TRCI RSCI | Standard |  | 3012
+54 | Puma (Adder) D | BattleMech | 35 | 1255 | 28 | Sniper | TRCI RSCI | Standard |  | 3010
+55 | Puma (Adder) E | BattleMech | 35 | 1272 | 31 | Sniper | TRCI RSCI | Standard |  | 3060
+56 | Puma (Adder) H | BattleMech | 35 | 1453 | 28 | Brawler | TRCI RSCI | Standard |  | 3059
+57 | Puma (Adder) Prime | BattleMech | 35 | 2083 | 30 | Sniper | TRCI RSCI | Standard |  | 3010
+58 | Puma (Adder) S | BattleMech | 35 | 1427 | 38 | Scout | RG03 RG03 | Standard |  | 3050
+59 | Talon TLN-5W | BattleMech | 35 | 1175 | 31 | Striker | TRSW RSSW | Standard |  | 2760
+60 | Battle Cobra A | BattleMech | 40 | 1466 | 33 | Striker | TRCI RSCI | Standard |  | 2873
+61 | Battle Cobra B | BattleMech | 40 | 1892 | 32 | Sniper | TRCI RSCI | Standard |  | 2873
+62 | Battle Cobra F | BattleMech | 40 | 1507 | 29 | Striker | RG22 RG22 | Standard |  | 3057
+63 | Battle Cobra H | BattleMech | 40 | 1592 | 34 | Striker | TRCI RSCI | Standard |  | 3061
+64 | Battle Cobra Prime | BattleMech | 40 | 1487 | 31 | Sniper | TRCI RSCI | Standard |  | 2873
+65 | Clint IIC (Standard) | BattleMech | 40 | 1395 | 25 | Striker | TR3060 RS3060u | Standard |  | 2842
+66 | Dragonfly (Viper) A | BattleMech | 40 | 1989 | 38 | Striker | TRCI RSCI | Standard |  | 2940
+67 | Dragonfly (Viper) B | BattleMech | 40 | 1830 | 34 | Striker | TRCI RSCI | Standard |  | 2940
+68 | Dragonfly (Viper) C | BattleMech | 40 | 1344 | 36 | Striker | TRCI RSCI | Standard |  | 2940
+69 | Dragonfly (Viper) D | BattleMech | 40 | 1779 | 42 | Striker | TRCI RSCI | Standard |  | 2940
+70 | Dragonfly (Viper) E | BattleMech | 40 | 1561 | 38 | Striker | TRCI RSCI | Standard |  | 3054
+71 | Dragonfly (Viper) Prime | BattleMech | 40 | 1450 | 37 | Scout | TRCI RSCI | Standard |  | 2940
+72 | Griffin IIC (Standard) | BattleMech | 40 | 1608 | 31 | Missile Boat | RG14 RG14 | Standard |  | 2852
+73 | Griffin IIC 2 | BattleMech | 40 | 1516 | 30 | Striker | RG14 RG14 | Standard |  | 2973
+74 | Griffin IIC 3 | BattleMech | 40 | 1532 | 30 | Striker | TRJ RS3085u-PP | Standard |  | 3060
+75 | Griffin IIC 4 | BattleMech | 40 | 1475 | 30 | Striker | TRJ RS3085u-PP | Standard |  | 3060
+76 | Sentinel STN-3L | BattleMech | 40 | 717 | 23 | Striker | TRSW RSSW | Standard |  | 2652
+77 | Fenris (Ice Ferret) A | BattleMech | 45 | 1323 | 36 | Striker | TRCI RSCI | Standard |  | 2948
+78 | Fenris (Ice Ferret) B | BattleMech | 45 | 1461 | 40 | Striker | TRCI RSCI | Standard |  | 2948
+79 | Fenris (Ice Ferret) C | BattleMech | 45 | 1211 | 37 | Missile Boat | TRCI RSCI | Standard |  | 2948
+80 | Fenris (Ice Ferret) D | BattleMech | 45 | 1653 | 45 | Striker | TRCI TRCI | Standard |  | 2948
+81 | Fenris (Ice Ferret) E | BattleMech | 45 | 1483 | 41 | Striker | TRCI RSCI | Standard |  | 3056
+82 | Fenris (Ice Ferret) H | BattleMech | 45 | 1619 | 45 | Striker | TRCI RSCI | Standard |  | 3061
+83 | Fenris (Ice Ferret) Prime | BattleMech | 45 | 1678 | 44 | Striker | TRCI RSCI | Standard |  | 2948
+84 | Great Wyrm (Standard) | BattleMech | 45 | 1331 | 36 | Brawler | TR3060 RS3060u | Standard |  | 2844
+85 | Phoenix Hawk PXH-1b "Special" | BattleMech | 45 | 1512 | 28 | Skirmisher | TR3075 RS3075u-AW | Standard |  | 2760
+86 | Shadow Hawk IIC (Standard) | BattleMech | 45 | 1732 | 37 | Striker | RG20 RG20 | Standard |  | 2831
+87 | Wyvern IIC (Standard) | BattleMech | 45 | 1624 | 34 | Skirmisher | TR3060 RS3060u | Standard |  | 2843
+88 | Wyvern WVE-5Nb | BattleMech | 45 | 1006 | 25 | Missile Boat | TR3075 RS3075u-AW | Standard |  | 2660
+89 | Black Hawk (Nova) A | BattleMech | 50 | 2422 | 35 | Sniper | TRCI RSCI | Standard |  | 2870
+90 | Black Hawk (Nova) B | BattleMech | 50 | 1543 | 32 | Sniper | TRCI RSCI | Standard |  | 2870
+91 | Black Hawk (Nova) C | BattleMech | 50 | 1515 | 31 | Sniper | TRCI RSCI | Standard |  | 2870
+92 | Black Hawk (Nova) D | BattleMech | 50 | 1450 | 29 | Missile Boat | TRCI RSCI | Standard |  | 2870
+93 | Black Hawk (Nova) E | BattleMech | 50 | 2078 | 40 | Skirmisher | TRCI RSCI | Standard |  | 3054
+94 | Black Hawk (Nova) H | BattleMech | 50 | 1832 | 45 | Skirmisher | TRCI RSCI | Standard |  | 3059
+95 | Black Hawk (Nova) Prime | BattleMech | 50 | 2663 | 41 | Skirmisher | TRCI RSCI | Standard |  | 2870
+96 | Black Hawk (Nova) S | BattleMech | 50 | 2056 | 43 | Skirmisher | TRCI RSCI | Standard |  | 3050
+97 | Crab CRB-27 | BattleMech | 50 | 1198 | 29 | Skirmisher | TRSW RSSW | Standard |  | 2719
+98 | Crab CRB-27b | BattleMech | 50 | 1308 | 33 | Sniper | TR3075 RS3075u-AW | Standard |  | 2719
+99 | Hellhound (Conjurer) (Standard) | BattleMech | 50 | 1813 | 35 | Skirmisher | RG05 RG05 | Standard |  | 2829
+100 | Hellhound (Conjurer) 7 | BattleMech | 50 | 1845 | 36 | Skirmisher | RG05 RG05 | Standard |  | 2836
+101 | Hunchback IIC (Standard) | BattleMech | 50 | 1679 | 26 | Ambusher | TRCI RSCI | Standard |  | 2856
+102 | Hunchback IIC 2 | BattleMech | 50 | 1869 | 29 | Ambusher | TRCI RS3058Uu-C | Standard |  | 3061
+103 | Goshawk (Vapor Eagle) (Standard) | BattleMech | 55 | 2368 | 41 | Skirmisher | RG09 RG09 | Standard |  | 2863
+104 | Goshawk (Vapor Eagle) 2 | BattleMech | 55 | 1989 | 40 | Skirmisher | RG09 RG09 | Standard |  | 2912
+105 | Goshawk (Vapor Eagle) 5 | BattleMech | 55 | 2572 | 45 | Skirmisher | RG09 RG09 | Standard |  | 2922
+106 | Goshawk (Vapor Eagle) 6 | BattleMech | 55 | 1959 | 35 | Skirmisher | RG09 RG09 | Standard |  | 2840
+107 | Griffin GRF-2N | BattleMech | 55 | 1606 | 38 | Skirmisher | RG01 RG01 | Standard |  | 2751
+108 | Hoplite HOP-4Bb | BattleMech | 55 | 1413 | 36 | Brawler | His: OK RSOK | Standard |  | 2795
+109 | Kintaro KTO-19 | BattleMech | 55 | 1160 | 36 | Skirmisher | TRSW RSSW | Standard |  | 2587
+110 | Kintaro KTO-19b | BattleMech | 55 | 1265 | 39 | Skirmisher | TR3075 RS3075u-AW | Standard |  | 2731
+111 | Lynx LNX-9Q | BattleMech | 55 | 1725 | 38 | Skirmisher | TR3058U RS3058Uu-C | Standard |  | 2761
+112 | Ryoken (Stormcrow) A | BattleMech | 55 | 2319 | 45 | Striker | TRCI RSCI | Standard |  | 2930
+113 | Ryoken (Stormcrow) B | BattleMech | 55 | 2281 | 39 | Striker | TRCI RSCI | Standard |  | 2930
+114 | Ryoken (Stormcrow) C | BattleMech | 55 | 1881 | 39 | Striker | TRCI RSCI | Standard |  | 2930
+115 | Ryoken (Stormcrow) D | BattleMech | 55 | 1863 | 39 | Missile Boat | TRCI RSCI | Standard |  | 2930
+116 | Ryoken (Stormcrow) E | BattleMech | 55 | 2110 | 52 | Striker | TRCI RSCI | Standard |  | 3054
+117 | Ryoken (Stormcrow) H | BattleMech | 55 | 2061 | 42 | Striker | TRCI RSCI | Standard |  | 3059
+118 | Ryoken (Stormcrow) I | BattleMech | 55 | 2319 | 42 | Sniper | RG07 RG07 | Standard |  | 3059
+119 | Ryoken (Stormcrow) P | BattleMech | 55 | 2213 | 41 | Striker | RG07 RG07 | Standard |  | 3049
+120 | Ryoken (Stormcrow) Prime | BattleMech | 55 | 2073 | 43 | Striker | TRCI RSCI | Standard |  | 2930
+121 | Shadow Hawk SHD-2Hb | BattleMech | 55 | 1354 | 34 | Skirmisher | RG12 RG12 | Standard |  | 2752
+122 | Stooping Hawk A | BattleMech | 55 | 2319 | 38 | Sniper | TR3060 RS3060u | Standard |  | 2970
+123 | Stooping Hawk B | BattleMech | 55 | 2111 | 47 | Missile Boat | TR3060 RS3060u | Standard |  | 2970
+124 | Stooping Hawk C | BattleMech | 55 | 2435 | 42 | Sniper | TR3060 RS3060u | Standard |  | 2970
+125 | Stooping Hawk D | BattleMech | 55 | 1838 | 48 | Skirmisher | TR3060 RS3060u | Standard |  | 3060
+126 | Stooping Hawk E | BattleMech | 55 | 1674 | 41 | Skirmisher | TR3060 RS3060u | Standard |  | 3061
+127 | Stooping Hawk Prime | BattleMech | 55 | 2147 | 42 | Skirmisher | TR3060 RS3060u | Standard |  | 2970
+128 | Champion C | BattleMech | 60 | 2191 | 40 | Skirmisher | TR3050U RS3050Uu-C | Standard |  | 2867
+129 | Galahad (Glass Spider) (Standard) | BattleMech | 60 | 1825 | 36 | Sniper | RG13 RG13 | Standard |  | 2834
+130 | Lancelot LNC25-01 | BattleMech | 60 | 1422 | 33 | Skirmisher | TRSW RSSW | Standard |  | 2581
+131 | Ostroc OSR-2Cb | BattleMech | 60 | 1478 | 36 | Skirmisher | TR3075 RS3075u-AW | Standard |  | 2729
+132 | Thresher (Standard) | BattleMech | 60 | 2314 | 42 | Skirmisher | TR3058U RS3058Uu-C | Standard |  | 2849
+133 | Vulture (Mad Dog) A | BattleMech | 60 | 1923 | 42 | Skirmisher | TRCI RSCI | Standard |  | 2963
+134 | Vulture (Mad Dog) B | BattleMech | 60 | 2284 | 41 | Skirmisher | TRCI RSCI | Standard |  | 2963
+135 | Vulture (Mad Dog) C | BattleMech | 60 | 1892 | 33 | Sniper | TRCI RSCI | Standard |  | 2963
+136 | Vulture (Mad Dog) D | BattleMech | 60 | 2447 | 48 | Skirmisher | TRCI RSCI | Standard |  | 3054
+137 | Vulture (Mad Dog) DD | BattleMech | 60 | 1970 | 41 | Brawler | RG10 RG10 | Standard |  | 3050
+138 | Vulture (Mad Dog) H | BattleMech | 60 | 2097 | 48 | Missile Boat | TRCI RSCI | Standard |  | 3059
+139 | Vulture (Mad Dog) Prime | BattleMech | 60 | 2351 | 42 | Missile Boat | TRCI RSCI | Standard |  | 2963
+140 | Bombardier BMB-12D | BattleMech | 65 | 1480 | 39 | Missile Boat | TRSW RSSW | Standard |  | 2735
+141 | Cauldron-Born (Ebon Jaguar) A | BattleMech | 65 | 2429 | 41 | Skirmisher | TRCI RSCI | Standard |  | 3049
+142 | Cauldron-Born (Ebon Jaguar) B | BattleMech | 65 | 2535 | 47 | Sniper | TRCI RSCI | Standard |  | 3049
+143 | Cauldron-Born (Ebon Jaguar) C | BattleMech | 65 | 1831 | 43 | Missile Boat | TRCI RSCI | Standard |  | 3049
+144 | Cauldron-Born (Ebon Jaguar) D | BattleMech | 65 | 2228 | 47 | Skirmisher | TRCI RSCI | Standard |  | 3059
+145 | Cauldron-Born (Ebon Jaguar) Prime | BattleMech | 65 | 1952 | 41 | Skirmisher | TRJ RSCI | Standard |  | 3049
+146 | Crossbow A | BattleMech | 65 | 1797 | 45 | Skirmisher | TRCI RSCI | Standard |  | 2870
+147 | Crossbow B | BattleMech | 65 | 1687 | 43 | Skirmisher | TRCI RSCI | Standard |  | 2870
+148 | Crossbow H | BattleMech | 65 | 1707 | 41 | Skirmisher | TRCI RS3058Uu-C | Standard |  | 3061
+149 | Crossbow Prime | BattleMech | 65 | 1829 | 46 | Missile Boat | TRCI RSCI | Standard |  | 2870
+150 | Crusader CRD-2R | BattleMech | 65 | 1533 | 38 | Missile Boat | TR3075 RS3075u-AW | Standard |  | 2649
+151 | Exterminator EXT-4D | BattleMech | 65 | 1385 | 37 | Skirmisher | TRSW RSSW | Standard |  | 2630
+152 | Ha Otoko (Standard) | BattleMech | 65 | 1873 | 40 | Missile Boat | TRJ RS3060u | Standard |  | 3060
+153 | Loki (Hellbringer) A | BattleMech | 65 | 1948 | 42 | Striker | TRCI RSCI | Standard |  | 2926
+154 | Loki (Hellbringer) B | BattleMech | 65 | 1592 | 35 | Striker | TRCI RSCI | Standard |  | 2926
+155 | Loki (Hellbringer) C | BattleMech | 65 | 2076 | 40 | Striker | TRCI RSCI | Standard |  | 3054
+156 | Loki (Hellbringer) F | BattleMech | 65 | 1839 | 39 | Striker | RG01 RG01 | Standard |  | 3054
+157 | Loki (Hellbringer) H | BattleMech | 65 | 1952 | 40 | Sniper | TRCI RSCI | Standard |  | 3059
+158 | Loki (Hellbringer) J | BattleMech | 65 | 2415 | 42 | Scout | RG01 RG01 | Standard |  | 3058
+159 | Loki (Hellbringer) Prime | BattleMech | 65 | 2654 | 44 | Striker | TRCI RSCI | Standard |  | 2926
+160 | Rifleman IIC (Standard) | BattleMech | 65 | 2307 | 47 | Sniper | RG23 RG23 | Standard |  | 2845
+161 | Rifleman IIC 2 | BattleMech | 65 | 1345 | 31 | Sniper | RG23 RG23 | Standard |  | 2997
+162 | Thunderbolt TDR-5Sb | BattleMech | 65 | 1613 | 41 | Brawler | His: OK RSOK | Standard |  | 2753
+163 | Archer ARC-2Rb | BattleMech | 70 | 1705 | 45 | Missile Boat | RG10 RG10 | Standard |  | 2752
+164 | Excalibur EXC-B2 | BattleMech | 70 | 1533 | 38 | Skirmisher | TRSW RSSW | Standard |  | 2620
+165 | Excalibur EXC-B2b | BattleMech | 70 | 1715 | 43 | Missile Boat | TRSW RSSW | Standard |  | 2735
+166 | Grizzly (Standard) | BattleMech | 70 | 2219 | 45 | Skirmisher | TRCI RSCI | Standard |  | 2947
+167 | Guillotine IIC (Standard) | BattleMech | 70 | 2377 | 41 | Skirmisher | TR3060 RS3060u | Standard |  | 2889
+168 | Nova Cat A | BattleMech | 70 | 2629 | 43 | Sniper | TRCI RSCI | Standard |  | 3059
+169 | Nova Cat B | BattleMech | 70 | 2492 | 53 | Missile Boat | TRCI RSCI | Standard |  | 3059
+170 | Nova Cat C | BattleMech | 70 | 1944 | 42 | Sniper | TRCI RSCI | Standard |  | 3059
+171 | Nova Cat D | BattleMech | 70 | 2084 | 40 | Brawler | TRCI RSCI | Standard |  | 3059
+172 | Nova Cat Prime | BattleMech | 70 | 2530 | 44 | Sniper | TRCI RSCI | Standard |  | 3059
+173 | Shootist ST-8A | BattleMech | 70 | 1507 | 41 | Brawler | TRSW RSSW | Standard |  | 2621
+174 | Thor (Summoner) A | BattleMech | 70 | 2145 | 40 | Sniper | TRCI RSCI | Standard |  | 2872
+175 | Thor (Summoner) B | BattleMech | 70 | 2159 | 45 | Missile Boat | TRCI RSCI | Standard |  | 2872
+176 | Thor (Summoner) C | BattleMech | 70 | 2379 | 43 | Skirmisher | TRCI RSCI | Standard |  | 2872
+177 | Thor (Summoner) D | BattleMech | 70 | 2643 | 43 | Sniper | TRCI RSCI | Standard |  | 2872
+178 | Thor (Summoner) E | BattleMech | 70 | 2612 | 46 | Skirmisher | TRCI RSCI | Standard |  | 3054
+179 | Thor (Summoner) F | BattleMech | 70 | 2186 | 46 | Skirmisher | RG03 RG03 | Standard |  | 3054
+180 | Thor (Summoner) H | BattleMech | 70 | 2536 | 43 | Skirmisher | TRCI RSCI | Standard |  | 3059
+181 | Thor (Summoner) M | BattleMech | 70 | 2251 | 41 | Sniper | TRCI RSCI | Standard |  | 3051
+182 | Thor (Summoner) Prime | BattleMech | 70 | 2298 | 43 | Sniper | TRCI RSCI | Standard |  | 2872
+183 | Warhammer WHM-6Rb | BattleMech | 70 | 1431 | 38 | Brawler | TR3075 RS3075u-AW | Standard |  | 2599
+184 | Black Knight BL-6-KNT | BattleMech | 75 | 1551 | 39 | Brawler | TRSW RSSW | Standard |  | 2578
+185 | Flashman FLS-8K | BattleMech | 75 | 1779 | 41 | Skirmisher | TRSW RSSW | Standard |  | 2701
+186 | Mad Cat (Timber Wolf) A | BattleMech | 75 | 2854 | 59 | Skirmisher | TRCI RSCI | Standard |  | 2945
+187 | Mad Cat (Timber Wolf) B | BattleMech | 75 | 2224 | 48 | Sniper | TRCI RSCI | Standard |  | 2945
+188 | Mad Cat (Timber Wolf) C | BattleMech | 75 | 2500 | 50 | Sniper | TRCI RSCI | Standard |  | 2945
+189 | Mad Cat (Timber Wolf) D | BattleMech | 75 | 2682 | 51 | Skirmisher | TRCI RSCI | Standard |  | 2945
+190 | Mad Cat (Timber Wolf) E | BattleMech | 75 | 2444 | 53 | Sniper | TRCI RSCI | Standard |  | 3054
+191 | Mad Cat (Timber Wolf) H | BattleMech | 75 | 2627 | 59 | Missile Boat | TRCI RSCI | Standard |  | 3059
+192 | Mad Cat (Timber Wolf) N | BattleMech | 75 | 2862 | 53 | Brawler | RG05 RG05 | Standard |  | 3050
+193 | Mad Cat (Timber Wolf) Prime | BattleMech | 75 | 2737 | 54 | Brawler | TRCI RSCI | Standard |  | 2945
+194 | Mad Cat (Timber Wolf) S | BattleMech | 75 | 2462 | 54 | Skirmisher | TRCI RSCI | Standard |  | 3050
+195 | Marauder MAD-1R | BattleMech | 75 | 1420 | 37 | Sniper | TR3075 RS3075u-AW | Standard |  | 2612
+196 | Marauder MAD-2R | BattleMech | 75 | 1630 | 40 | Sniper | TR3075 RS3075u-AW | Standard |  | 2760
+197 | Man O' War (Gargoyle) A | BattleMech | 80 | 2689 | 47 | Skirmisher | TRCI RSCI | Standard |  | 2945
+198 | Man O' War (Gargoyle) B | BattleMech | 80 | 1843 | 41 | Sniper | TRCI RSCI | Standard |  | 2945
+199 | Man O' War (Gargoyle) C | BattleMech | 80 | 2437 | 50 | Skirmisher | TRCI RSCI | Standard |  | 2945
+200 | Man O' War (Gargoyle) D | BattleMech | 80 | 2499 | 52 | Skirmisher | TRCI RSCI | Standard |  | 2945
+201 | Man O' War (Gargoyle) E | BattleMech | 80 | 2257 | 56 | Skirmisher | TRCI RSCI | Standard |  | 3060
+202 | Man O' War (Gargoyle) H | BattleMech | 80 | 2183 | 50 | Skirmisher | TRCI RSCI | Standard |  | 3059
+203 | Man O' War (Gargoyle) Prime | BattleMech | 80 | 1537 | 38 | Skirmisher | TRCI RSCI | Standard |  | 2945
+204 | Phoenix Hawk IIC (Standard) | BattleMech | 80 | 2057 | 41 | Sniper | RG15 RG15 | Standard |  | 2851
+205 | Thug THG-11E | BattleMech | 80 | 1640 | 41 | Brawler | TRSW RSSW | Standard |  | 2572
+206 | Thug THG-11Eb | BattleMech | 80 | 1759 | 41 | Brawler | TR3075 RS3075u-AW | Standard |  | 2760
+207 | Warhammer IIC (Standard) | BattleMech | 80 | 2570 | 50 | Brawler | RG04 RG04 | Standard |  | 2829
+208 | Warhammer IIC 2 | BattleMech | 80 | 2482 | 52 | Missile Boat | RG04 RG04 | Standard |  | 2920
+209 | Warhammer IIC 3 | BattleMech | 80 | 2382 | 49 | Brawler | TRCI RSCI | Standard |  | 3060
+210 | BattleMaster BLR-1Gb | BattleMech | 85 | 1825 | 44 | Brawler | TR3075 RS3075u-AW | Standard |  | 2760
+211 | BattleMaster BLR-1Gbc | BattleMech | 85 | 1825 | 42 | Brawler | TR3075 RS3075u-AW | Standard |  | 2763
+212 | Blood Kite (Standard) | BattleMech | 85 | 2776 | 56 | Sniper | TR3067 RS3067u | Standard |  | 2907
+213 | Crockett CRK-5003-1 | BattleMech | 85 | 1923 | 46 | Sniper | TRSW RSSW | Standard |  | 2735
+214 | Marauder IIC (Standard) | BattleMech | 85 | 2680 | 51 | Brawler | RG06 RG06 | Standard |  | 2828
+215 | Marauder IIC 8 | BattleMech | 85 | 2554 | 53 | Brawler | RG06 RG06 | Standard |  | 3025
+216 | Marauder IIC 9 | BattleMech | 85 | 2595 | 50 | Sniper | RG06 RG06 | Standard |  | 2831
+217 | Masakari (Warhawk) A | BattleMech | 85 | 2399 | 49 | Sniper | TRCI RSCI | Standard |  | 2999
+218 | Masakari (Warhawk) B | BattleMech | 85 | 2320 | 52 | Brawler | TRCI RSCI | Standard |  | 2999
+219 | Masakari (Warhawk) C | BattleMech | 85 | 2998 | 53 | Sniper | TRCI RSCI | Standard |  | 2999
+220 | Masakari (Warhawk) D | BattleMech | 85 | 2474 | 53 | Sniper | TRCI RSCI | Standard |  | 3054
+221 | Masakari (Warhawk) F | BattleMech | 85 | 2775 | 55 | Sniper | RG20 RG20 | Standard |  | 3054
+222 | Masakari (Warhawk) H | BattleMech | 85 | 2601 | 53 | Brawler | TRCI RSCI | Standard |  | 3059
+223 | Masakari (Warhawk) I | BattleMech | 85 | 3026 | 54 | Sniper | RG20 RG20 | Standard |  | 3050
+224 | Masakari (Warhawk) Prime | BattleMech | 85 | 3194 | 52 | Sniper | TRCI RSCI | Standard |  | 2999
+225 | Shogun C | BattleMech | 85 | 3032 | 59 | Missile Boat | TR3050U RS3050Uu-I | Standard |  | 2850
+226 | Stalker STK-3Fb | BattleMech | 85 | 2029 | 51 | Juggernaut | His: OK RSOK | Standard |  | 2705
+227 | Emperor EMP-6A | BattleMech | 90 | 1969 | 42 | Juggernaut | TRSW RSSW | Standard |  | 2612
+228 | Highlander HGN-732 | BattleMech | 90 | 2227 | 48 | Sniper | TRSW RSSW | Standard |  | 2592
+229 | Highlander HGN-732b | BattleMech | 90 | 2335 | 54 | Sniper | TR3075 RS3075u-AW | Standard |  | 2598
+230 | Highlander IIC (Standard) | BattleMech | 90 | 2979 | 59 | Missile Boat | TRCI RSCI | Standard |  | 2858
+231 | Kingfisher A | BattleMech | 90 | 2261 | 49 | Brawler | TRCI RSCI | Standard |  | 2887
+232 | Kingfisher B | BattleMech | 90 | 2472 | 49 | Brawler | TRCI RSCI | Standard |  | 2887
+233 | Kingfisher C | BattleMech | 90 | 2644 | 52 | Brawler | TRCI RSCI | Standard |  | 2887
+234 | Kingfisher D | BattleMech | 90 | 2364 | 48 | Sniper | TRCI RSCI | Standard |  | 2887
+235 | Kingfisher Prime | BattleMech | 90 | 2401 | 54 | Brawler | TRCI RSCI | Standard |  | 2887
+236 | Supernova (Standard) | BattleMech | 90 | 2801 | 50 | Sniper | TRCI RSCI | Standard |  | 2846
+237 | Gladiator (Executioner) A | BattleMech | 95 | 3112 | 57 | Skirmisher | TRCI RSCI | Standard |  | 3001
+238 | Gladiator (Executioner) B | BattleMech | 95 | 2940 | 54 | Skirmisher | TRCI RSCI | Standard |  | 3001
+239 | Gladiator (Executioner) C | BattleMech | 95 | 2740 | 55 | Missile Boat | TRCI RSCI | Standard |  | 3001
+240 | Gladiator (Executioner) D | BattleMech | 95 | 2698 | 62 | Skirmisher | TRCI RSCI | Standard |  | 3001
+241 | Gladiator (Executioner) E | BattleMech | 95 | 2988 | 58 | Skirmisher | TRCI RSCI | Standard |  | 3060
+242 | Gladiator (Executioner) H | BattleMech | 95 | 3059 | 53 | Skirmisher | TRCI RSCI | Standard |  | 3059
+243 | Gladiator (Executioner) Prime | BattleMech | 95 | 2749 | 51 | Sniper | TRCI RSCI | Standard |  | 3001
+244 | Annihilator ANH-1A | BattleMech | 100 | 1434 | 31 | Juggernaut | TR3050U RS3050Uu-I | Introductory |  | 3009
+245 | Annihilator C | BattleMech | 100 | 2520 | 57 | Sniper | His: OK RSOK | Standard |  | 2848
+246 | Annihilator C 2 | BattleMech | 100 | 2722 | 60 | Sniper | His: OK RSOK | Standard |  | 2850
+247 | Atlas C 2 | BattleMech | 100 | 2736 | 57 | Juggernaut | RG24 RG24 | Standard |  | 2840
+248 | Atlas II AS7-D-H | BattleMech | 100 | 2169 | 52 | Juggernaut | TRJ RS3075u-AW | Standard |  | 2765
+249 | Atlas II AS7-D-H2 | BattleMech | 100 | 2340 | 56 | Juggernaut | TRJ RS3075u-AW | Standard |  | 2780
+250 | Behemoth (Stone Rhino) (Standard) | BattleMech | 100 | 3001 | 56 | Sniper | RG02 RG02 | Standard |  | 2847
+251 | Behemoth (Stone Rhino) 4 | BattleMech | 100 | 2601 | 45 | Juggernaut | RG02 RG02 | Standard |  | 2846
+252 | Behemoth (Stone Rhino) 5 | BattleMech | 100 | 2157 | 46 | Juggernaut | RG02 RG02 | Standard |  | 2846
+253 | Behemoth (Stone Rhino) 6 | BattleMech | 100 | 2981 | 56 | Brawler | RG02 RG02 | Standard |  | 2999
+254 | Behemoth (Stone Rhino) 7 | BattleMech | 100 | 2916 | 57 | Sniper | RG02 RG02 | Standard |  | 3001
+255 | Daishi (Dire Wolf) A | BattleMech | 100 | 2855 | 59 | Juggernaut | TRCI RSCI | Standard |  | 3010
+256 | Daishi (Dire Wolf) B | BattleMech | 100 | 2609 | 51 | Sniper | TRCI RSCI | Standard |  | 3010
+257 | Daishi (Dire Wolf) C | BattleMech | 100 | 3610 | 64 | Juggernaut | TRCI RSCI | Standard |  | 3054
+258 | Daishi (Dire Wolf) H | BattleMech | 100 | 2992 | 56 | Juggernaut | TRCI RSCI | Standard |  | 3059
+259 | Daishi (Dire Wolf) Prime | BattleMech | 100 | 2712 | 56 | Juggernaut | TRCI RSCI | Standard |  | 3010
+260 | Daishi (Dire Wolf) S | BattleMech | 100 | 2985 | 58 | Juggernaut | TRCI RSCI | Standard |  | 3050
+261 | Daishi (Dire Wolf) W | BattleMech | 100 | 2951 | 59 | Juggernaut | TRCI RSCI | Standard |  | 3049
+262 | Daishi (Dire Wolf) X | BattleMech | 100 | 2645 | 57 | Juggernaut | TRCI RG13 | Standard |  | 3060
+263 | Imp C | BattleMech | 100 | 3070 | 66 | Juggernaut | TR3050U RS3050Uu-I | Standard |  | 2863
+264 | Kraken (Bane) (Standard) | BattleMech | 100 | 1950 | 42 | Sniper | RG17 RG17 | Standard |  | 2827
+265 | Pillager PLG-3Z | BattleMech | 100 | 2697 | 51 | Juggernaut | TRSW RSSW | Standard |  | 2594
+266 | Thunder Hawk TDK-7X | BattleMech | 100 | 2577 | 51 | Sniper | TRSW RSSW | Standard |  | 2771
+267 |  |  |  |  |  |  |  |  |  | 
+268 | Jet Sled (Standard) | Vehicle | 3 | 36 |  | None | MW1e None | Introductory |  | Unknown
+269 | Jeep (Standard) | Vehicle | 5 | 78 |  | None | MW1e None | Introductory |  | Unknown
+270 | Speeder (Standard) | Vehicle | 5 | 69 |  | None | MW1e None | Introductory |  | Unknown
+271 | Flatbed Truck (Standard) | Vehicle | 10 | 34 | 2 | Scout | TR3060 RS3060u | Introductory |  | 2580
+272 | Ripper Infantry Transport (Royal) | Vehicle | 10 | 228 | 15 | Scout | TR3075 RS3075u-AW | Standard |  | 2696
+273 | Shamash Reconnaissance Vehicle (Standard) | Vehicle | 11 | 504 | 21 | Scout | TR3060 RS3060u | Standard |  | 2887
+274 | Maultier Hover APC (Standard) | Vehicle | 15 | 209 | 9 | Scout | TR3058U RS3058Uu-C | Standard |  | 2647
+275 | Asshur Artillery Spotter (Standard) | Vehicle | 20 | 930 | 25 | Striker | TR3060 RS3060u | Standard |  | 2893
+276 | Asshur Fast Reconnaissance Vehicle (Standard) | Vehicle | 20 | 952 | 25 | Striker | TR3060 RS3060u | Standard |  | 2842
+277 | Heavy Hover APC (LRM) | Vehicle | 20 | 284 | 14 | Scout | TR3060 RS3060u | Introductory |  | 2470
+278 | Heavy Hover APC (MG) | Vehicle | 20 | 218 | 12 | Scout | TR3060 RS3060u | Introductory |  | 2470
+279 | Heavy Hover APC (SRM) | Vehicle | 20 | 271 | 15 | Scout | TR3060 RS3060u | Introductory |  | 2470
+280 | Heavy Hover APC (Standard) | Vehicle | 20 | 188 | 11 | Scout | TR3060 RS3060u | Introductory |  | 2470
+281 | Heavy Tracked APC (LRM) | Vehicle | 20 | 276 | 10 | Scout | TR3060 RS3060u | Introductory |  | 2470
+282 | Heavy Tracked APC (MG) | Vehicle | 20 | 228 | 6 | Scout | TR3060 RS3060u | Introductory |  | 2470
+283 | Heavy Tracked APC (SRM) | Vehicle | 20 | 266 | 11 | Scout | TR3060 RS3060u | Introductory |  | 2470
+284 | Heavy Tracked APC (Standard) | Vehicle | 20 | 206 | 5 | Scout | TR3060 RS3060u | Introductory |  | 2470
+285 | Heavy Wheeled APC (LRM) | Vehicle | 20 | 265 | 11 | Scout | TR3060 RS3060u | Introductory |  | 2470
+286 | Heavy Wheeled APC (MG) | Vehicle | 20 | 213 | 8 | Scout | TR3060 RS3060u | Introductory |  | 2470
+287 | Heavy Wheeled APC (SRM) | Vehicle | 20 | 255 | 11 | Scout | TR3060 RS3060u | Introductory |  | 2470
+288 | Heavy Wheeled APC (Standard) | Vehicle | 20 | 189 | 8 | Scout | TR3060 RS3060u | Introductory |  | 2470
+289 | J-27 Ordnance Transport Trailer (Standard) | Vehicle | 20 | 36 | 3 | None | TR3039 RS3039u | Introductory |  | 2650
+290 | Odin Scout Tank (Standard) | Vehicle | 20 | 691 | 25 | Striker | TR3060 RS3060u | Standard |  | 2844
+291 | Donar Assault Helicopter (Standard) | Vehicle | 21 | 915 | 23 | Striker | TR3060 RS3060u | Standard |  | 3017
+292 | Kestrel VTOL (Clan) | Vehicle | 25 | 166 | 13 | Scout | TR3058U RS3058Uu-I | Standard |  | 2880
+293 | Mithras Light Tank (Standard) | Vehicle | 25 | 670 | 17 | Striker | TR3060 RS3060u | Standard |  | 2845
+294 | Nightshade ECM VTOL (Royal) | Vehicle | 25 | 631 | 20 | Scout | TR3075 RS3075u-AW | Standard |  | 2717
+295 | Anhur Transport (Standard) | Vehicle | 30 | 720 | 22 | Striker | TR3060 RS3060u | Standard |  | 2840
+296 | Coolant Truck (Tracked) | Vehicle | 30 | 357 | 9 | None | TR3039 RS3039u | Introductory |  | 2592
+297 | Coolant Truck 135-K "Lifesaver" | Vehicle | 30 | 321 | 8 | Ambusher | TR3039 RS3039u | Introductory |  | 2583
+298 | Cyrano Gunship (Royal) | Vehicle | 30 | 740 | 23 | Scout | TR3075 RS3075u-AW | Standard |  | 2721
+299 | Indra Infantry Transport (Standard) | Vehicle | 35 | 897 | 21 | Sniper | TR3060 RS3060u | Standard |  | 2842
+300 | Lightning Attack Hovercraft (Royal) | Vehicle | 35 | 633 | 32 | Striker | TR3075 RS3075u-AW | Standard |  | 2720
+301 | Svantovit Infantry Fighting Vehicle (Original) | Vehicle | 35 | 889 | 34 | Striker | TR3060 RS3060u | Standard |  | 2843
+302 | Svantovit Infantry Fighting Vehicle (Standard) | Vehicle | 35 | 698 | 28 | Missile Boat | TR3060 RS3060u | Standard |  | 2870
+303 | Zorya Light Tank (Ammo) | Vehicle | 35 | 575 | 14 | Missile Boat | TR3060 RS3060u | Standard |  | 2842
+304 | Zorya Light Tank (Standard) | Vehicle | 35 | 562 | 18 | Missile Boat | TR3060 RS3060u | Standard |  | 2842
+305 | Ares Medium Tank (Standard) | Vehicle | 40 | 1151 | 27 | Missile Boat | TR3060 RS3060u | Standard |  | 2842
+306 | Engineering Vehicle (Standard) | Vehicle | 40 | 194 | 6 | None | TR3039 RS3039u | Standard |  | 2570
+307 | Zephyr Hovertank (Royal) | Vehicle | 40 | 811 | 31 | Striker | TR3075 RS3075u-AW | Standard |  | 2621
+308 | BattleMech Recovery Vehicle (Standard) | Vehicle | 50 | 90 | 4 | None | TR3060 RS3060u | Introductory |  | 2500
+309 | Hachiman Fire Support Tank (Standard) | Vehicle | 50 | 1484 | 37 | Missile Boat | TR3060 RS3060u | Standard |  | 2842
+310 | Ku Wheeled Assault Tank (Standard) | Vehicle | 50 | 1091 | 27 | Brawler | TR3060 RS3060u | Standard |  | 2842
+311 | Maxim Heavy Hover Transport (Clan) | Vehicle | 50 | 1147 | 38 | Striker | TR3058U RS3058Uu-I | Standard |  | 3059
+312 | Demon Tank (Royal) | Vehicle | 60 | 1333 | 38 | Skirmisher | TR3075 RS3075u-AW | Standard |  | 2744
+313 | Demon Tank (Standard) | Vehicle | 60 | 1094 | 28 | Brawler | TR3050U RS3050Uu-C | Standard |  | 2716
+314 | Oro Heavy Tank (Standard) | Vehicle | 60 | 1116 | 26 | Brawler | TR3060 RS3060u | Standard |  | 2844
+315 | Pike Support Vehicle (Clan) | Vehicle | 60 | 892 | 22 | Sniper | TR3039 RS3058Uu-I | Standard |  | 3055
+316 | Ishtar Heavy Fire Support Tank (Standard) | Vehicle | 65 | 1404 | 36 | Sniper | TR3060 RS3060u | Standard |  | 2976
+317 | Heavy BattleMech Recovery Vehicle (Standard) | Vehicle | 70 | 176 | 6 | None | TR3060 RS3060u | Introductory |  | 2500
+318 | Kokou Defense Tank (Standard) | Vehicle | 70 | 1189 | 33 | Sniper | TRGC TRGC | Standard |  | 2843
+319 | Kokou Defense Tank (XL) | Vehicle | 70 | 1474 | 34 | Sniper | TRGC TRGC | Standard |  | 2843
+320 | Demolisher Heavy Tank (Clan) | Vehicle | 80 | 1563 | 33 | Juggernaut | TR3039 RS3058Uu-I | Standard |  | 3058
+321 | Fury Command Tank (Royal) | Vehicle | 80 | 1255 | 30 | Sniper | TR3075 RS3075u-AW | Standard |  | 2751
+[further sheets omitted to keep extract short]

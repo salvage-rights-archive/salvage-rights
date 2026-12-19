@@ -1,0 +1,391 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2026/10/1st-proserpina-hussars-toe-1.xlsx
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_1st_proserpina_hussars_toe_1_20261219.xlsx
+TITLE: 1st-proserpina-hussars-toe-1.xlsx
+
+[Workbook sheets: 1st Proseroina Hussars, DropShips and JumpShips, Tables]
+
+[Sheet: 1st Proseroina Hussars]
+Bat | Company | Lance | Unit | Model | Tonnage | Name | Skill | BV |  | G | P | Experience | Type | Carried By | 
+1st Battalion | HQ |  | Warhammer | WHM-6R | 70 | Hermengildo Torres | Gunnery / Piloting: 2/3 | 2182 |  | 2 | 3 | Elite | BattleMech | Fortress #1 | 
+ |  |  | Archer | ARC-2R | 70 | Tai-sa Rokuro Kamei | Gunnery / Piloting: 1/3 | 2836 |  | 1 | 3 | Heroic | BattleMech | Fortress #1 | 
+ |  |  | Grand Dragon | DRG-1G | 60 | Martha Schiffer | Gunnery / Piloting: 3/5 | 1560 |  | 3 | 5 | Veteran | BattleMech | Fortress #1 | 
+ |  |  | Grasshopper | GHR-5N | 70 | Rapu Anka | Gunnery / Piloting: 3/4 | 1995 |  | 3 | 4 | Veteran | BattleMech | Fortress #1 | 
+ | 1st BattleMech Company | 1st Heavy Lance | Warhammer | WHM-6R | 70 | Megan Erkan | Gunnery / Piloting: 4/3 | 1559 |  | 4 | 3 | Elite | BattleMech | Fortress #1 | 
+ |  |  | Archer | ARC-2R | 70 | Shu-sa Jacinthe Dumas | Gunnery / Piloting: 2/3 | 2481 |  | 2 | 3 | Elite | BattleMech | Fortress #1 | 
+ |  |  | Warhammer | WHM-6K | 70 | Arhippa Lahtela | Gunnery / Piloting: 2/3 | 2192 |  | 2 | 3 | Elite | BattleMech | Fortress #1 | 
+ |  |  | Warhammer | WHM-6R | 70 | Carol Tasilova | Gunnery / Piloting: 3/4 | 1715 |  | 3 | 4 | Veteran | BattleMech | Fortress #1 | 
+ |  | 2nd Heavy Lance | Grand Dragon | DRG-1G | 60 | John Douglas | Gunnery / Piloting: 3/4 | 1716 |  | 3 | 4 | Veteran | BattleMech | Fortress #1 | 
+ |  |  | Dragon | DRG-1N | 60 | Ansansa Cu | Gunnery / Piloting: 1/4 | 1980 |  | 1 | 4 | Heroic | BattleMech | Fortress #1 | 
+ |  |  | Grand Dragon | DRG-1G | 60 | Chu-i Jack Bignal | Gunnery / Piloting: 4/3 | 1560 |  | 4 | 3 | Elite | BattleMech | Fortress #1 | 
+ |  |  | Dragon | DRG-1N | 60 | Shamim Priyavardhan | Gunnery / Piloting: 3/3 | 1620 |  | 3 | 3 | Elite | BattleMech | Fortress #1 | 
+ |  | 3rd Medium Lance | Hunchback | HBK-4P | 50 | Wilfried de Deugd | Gunnery / Piloting: 2/4 | 1753 |  | 2 | 4 | Elite | BattleMech | Union #1 | 
+ |  |  | Trebuchet | TBT-5N | 50 | Tracy Evans | Gunnery / Piloting: 2/3 | 2001 |  | 2 | 3 | Elite | BattleMech | Union #1 | 
+ |  |  | Griffin | GRF-1N | 55 | Chu-i Robert Hammond | Gunnery / Piloting: 3/3 | 1832 |  | 3 | 3 | Elite | BattleMech | Union #1 | 
+ |  |  | Hunchback | HBK-4P | 50 | Saamyya Minhas | Gunnery / Piloting: 4/6 | 1081 |  | 4 | 6 | Regular | BattleMech | Union #1 | 
+ | 2nd BattleMech Company | 1st Heavy Lance | Grasshopper | GHR-5N | 70 | Sandy Wadley | Gunnery / Piloting: 3/3 | 2176 |  | 3 | 3 | Elite | BattleMech | Union #1 | 
+ |  |  | Orion | ON1-K | 75 | Tai-i Armin Zhu | Gunnery / Piloting: 1/2 | 2887 |  | 1 | 2 | Heroic | BattleMech | Union #1 | 
+ |  |  | Grasshopper | GHR-5N | 70 | Abigail Pels | Gunnery / Piloting: 3/5 | 1813 |  | 3 | 5 | Veteran | BattleMech | Union #1 | 
+ |  |  | Warhammer | WHM-6R | 70 | Callum Flitney | Gunnery / Piloting: 2/3 | 2182 |  | 2 | 3 | Elite | BattleMech | Union #1 | 
+ |  | 2nd Medium Lance | Shadow Hawk | SHD-2H | 55 | Chu-i Tetsu Ishihara | Gunnery / Piloting: 2/3 | 1788 |  | 2 | 3 | Elite | BattleMech | Union #1 | 
+ |  |  | Phoenix Hawk | PXH-1 | 45 | Pat Øie | Gunnery / Piloting: 3/5 | 1249 |  | 3 | 5 | Veteran | BattleMech | Union #1 | 
+ |  |  | Griffin | GRF-1N | 55 | Joann Martynski | Gunnery / Piloting: 4/5 | 1272 |  | 4 | 5 | Regular | BattleMech | Union #1 | 
+ |  |  | Trebuchet | TBT-5N | 50 | Tahira Veeramany | Gunnery / Piloting: 3/5 | 1429 |  | 3 | 5 | Veteran | BattleMech | Union #1 | 
+ |  | 3rd Light Lance | Firestarter | FS9-H | 35 | Chu-i Diana Ruggieri | Gunnery / Piloting: 3/3 | 999 |  | 3 | 3 | Elite | BattleMech | Union #2 | 
+ |  |  | Panther | PNT-9R | 35 | Brody Young | Gunnery / Piloting: 4/4 | 846 |  | 4 | 4 | Veteran | BattleMech | Union #2 | 
+ |  |  | Panther | PNT-9R | 35 | Thanh-Tam Fellner | Gunnery / Piloting: 2/4 | 1184 |  | 2 | 4 | Elite | BattleMech | Union #2 | 
+ |  |  | Panther | PNT-9R | 35 | Theron bin Wakil | Gunnery / Piloting: 4/6 | 731 |  | 4 | 6 | Regular | BattleMech | Union #2 | 
+ | 3rd BattleMech Company | 1st Medium Lance | Phoenix Hawk | PXH-1 | 45 | Kamella Augier | Gunnery / Piloting: 2/3 | 1749 |  | 2 | 3 | Elite | BattleMech | Union #2 | 
+ |  |  | Wolverine | WVR-6R | 55 | Tai-i Monica Yun | Gunnery / Piloting: 2/2 | 1938 |  | 2 | 2 | Heroic | BattleMech | Union #2 | 
+ |  |  | Shadow Hawk | SHD-2H | 55 | Crissa Baldwin | Gunnery / Piloting: 4/5 | 1064 |  | 4 | 5 | Regular | BattleMech | Union #2 | 
+ |  |  | Vulcan | VL-2T | 40 | Kazusa Furusato | Gunnery / Piloting: 4/5 | 642 |  | 4 | 5 | Regular | BattleMech | Union #2 | 
+ |  | 2nd Light Lance | Wasp | WSP-1A | 20 | Carol Eremitani | Gunnery / Piloting: 2/5 | 538 |  | 2 | 5 | Elite | BattleMech | Union #2 | 
+ |  |  | Wasp | WSP-1K | 20 | Chu-i Inam Jam | Gunnery / Piloting: 3/4 | 496 |  | 3 | 4 | Veteran | BattleMech | Union #2 | 
+ |  |  | Firestarter | FS9-H | 35 | Faith Fooks | Gunnery / Piloting: 4/5 | 694 |  | 4 | 5 | Regular | BattleMech | Union #2 | 
+ |  |  | Jenner | JR7-D | 35 | A-Yeh Wu | Gunnery / Piloting: 3/4 | 1155 |  | 3 | 4 | Veteran | BattleMech | Union #2 | 
+ |  | 3rd Light Lance | Firestarter | FS9-H | 35 | Chu-i Miron Enns | Gunnery / Piloting: 4/4 | 763 |  | 4 | 4 | Veteran | BattleMech | Leopard #1 | 
+ |  |  | Jenner | JR7-D | 35 | Lara Ford | Gunnery / Piloting: 3/6 | 1015 |  | 3 | 6 | Veteran | BattleMech | Leopard #1 | 
+ |  |  | Firestarter | FS9-H | 35 | Karel de Meij | Gunnery / Piloting: 4/5 | 694 |  | 4 | 5 | Regular | BattleMech | Leopard #1 | 
+ |  |  | Firestarter | FS9-H | 35 | Chong-Kak Yi | Gunnery / Piloting: 3/4 | 916 |  | 3 | 4 | Veteran | BattleMech | Leopard #1 | 
+ |  |  |  |  |  |  |  | 60283 |  | 3 | 4 | Veteran |  |  | 
+2nd Battalion | HQ |  | Warhammer | WHM-6K | 70 | Seiki Ake | Gunnery / Piloting: 2/3 | 2192 |  | 2 | 3 | Elite | BattleMech | Fortress #2 | 
+ |  |  | Orion | ON1-K | 75 | Rushi-ru Kim | Gunnery / Piloting: 4/4 | 1572 |  | 4 | 4 | Veteran | BattleMech | Fortress #2 | 
+ |  |  | Crusader | CRD-3R | 65 | Sami bin Rabi | Gunnery / Piloting: 2/5 | 1844 |  | 2 | 5 | Elite | BattleMech | Fortress #2 | 
+ |  |  | Archer | ARC-2R | 70 | Chu-sa Iman Nordberg | Gunnery / Piloting: 2/3 | 2481 |  | 2 | 3 | Elite | BattleMech | Fortress #2 | 
+ | 1st BattleMech Company | 1st Heavy Lance | Grand Dragon | DRG-1G | 60 | Fred Fearn | Gunnery / Piloting: 1/2 | 2626 |  | 1 | 2 | Heroic | BattleMech | Fortress #2 | 
+ |  |  | Grasshopper | GHR-5N | 70 | Chu-i Mitsuharu Suitani | Gunnery / Piloting: 2/5 | 2115 |  | 2 | 5 | Elite | BattleMech | Fortress #2 | 
+ |  |  | Orion | ON1-K | 75 | Sang-kuk Tveiten | Gunnery / Piloting: 3/5 | 1715 |  | 3 | 5 | Veteran | BattleMech | Fortress #2 | 
+ |  |  | Grand Dragon | DRG-1G | 60 | Johnny Bhatti | Gunnery / Piloting: 3/3 | 1872 |  | 3 | 3 | Elite | BattleMech | Fortress #2 | 
+ |  | 2nd Heavy Lance | Grand Dragon | DRG-1G | 60 | Sho-sa Vicky Farr | Gunnery / Piloting: 1/4 | 2288 |  | 1 | 4 | Heroic | BattleMech | Fortress #2 | 
+ |  |  | Orion | ON1-K | 75 | Tavifa Melerovich | Gunnery / Piloting: 4/5 | 1429 |  | 4 | 5 | Regular | BattleMech | Fortress #2 | 
+ |  |  | Orion | ON1-K | 75 | Euzebia Kichikawa | Gunnery / Piloting: 2/3 | 2401 |  | 2 | 3 | Elite | BattleMech | Fortress #2 | 
+ |  |  | Rifleman | RFL-3N | 60 | Amin Fakhir | Gunnery / Piloting: 2/5 | 1455 |  | 2 | 5 | Elite | BattleMech | Fortress #2 | 
+ |  | 3rd Medium Lance | Hunchback | HBK-4J | 50 | Chu-i Eiji Maghdud Khel | Gunnery / Piloting: 3/5 | 1372 |  | 3 | 5 | Veteran | BattleMech | Union #3 | 
+ |  |  | Whitworth | WTH-1 | 40 | Orran Gozzoli | Gunnery / Piloting: 4/5 | 982 |  | 4 | 5 | Regular | BattleMech | Union #3 | 
+ |  |  | Trebuchet | TBT-5N | 50 | Sayoshi Kahil | Gunnery / Piloting: 4/5 | 1191 |  | 4 | 5 | Regular | BattleMech | Union #3 | 
+ |  |  | Hunchback | HBK-4J | 50 | Chu-i Camryn Coombes | Gunnery / Piloting: 4/4 | 1257 |  | 4 | 4 | Veteran | BattleMech | Union #3 | 
+ | 2nd BattleMech Company | 1st Heavy Lance | Shadow Hawk | SHD-2H | 55 | Emely Mayer | Gunnery / Piloting: 2/4 | 1639 |  | 2 | 4 | Elite | BattleMech | Union #3 | 
+ |  |  | Hermes II | HER-4K 'Hermes III' | 40 | Tine Aagesen | Gunnery / Piloting: 4/5 | 976 |  | 4 | 5 | Regular | BattleMech | Union #3 | 
+ |  |  | Phoenix Hawk | PXH-1 | 45 | Tai-i Eleanoor Knaus | Gunnery / Piloting: 1/2 | 2103 |  | 1 | 2 | Heroic | BattleMech | Union #3 | 
+ |  |  | Griffin | GRF-1N | 55 | Mikulas Holgado | Gunnery / Piloting: 3/4 | 1679 |  | 3 | 4 | Veteran | BattleMech | Union #3 | 
+ |  | 2nd Medium Lance | Jenner | JR7-D | 35 | Chu-i Dexter Pruijs | Gunnery / Piloting: 4/6 | 831 |  | 4 | 6 | Regular | BattleMech | Union #3 | 
+ |  |  | Jenner | JR7-D | 35 | Dara-Jingga Hasangjekaj | Gunnery / Piloting: 4/6 | 831 |  | 4 | 6 | Regular | BattleMech | Union #3 | 
+ |  |  | Wasp | WSP-1K | 20 | Ichiyouko Fujii | Gunnery / Piloting: 3/5 | 451 |  | 3 | 5 | Veteran | BattleMech | Union #3 | 
+ |  |  | Stinger | STG-3G | 20 | Tina Abt | Gunnery / Piloting: 4/4 | 547 |  | 4 | 4 | Veteran | BattleMech | Union #3 | 
+ |  | 3rd Light Lance | Jenner | JR7-D | 35 | Chu-i Sireen Maya | Gunnery / Piloting: 3/5 | 1050 |  | 3 | 5 | Veteran | BattleMech | Union #4 | 
+ |  |  | Locust | LCT-3V | 20 | Carl Shihab | Gunnery / Piloting: 4/6 | 466 |  | 4 | 6 | Regular | BattleMech | Union #4 | 
+ |  |  | Locust | LCT-3V | 20 | Jolie Orpen | Gunnery / Piloting: 4/5 | 490 |  | 4 | 5 | Regular | BattleMech | Union #4 | 
+ |  |  | Spider | SDR-5K | 30 | Gisuhildu Bonekamp | Gunnery / Piloting: 4/6 | 478 |  | 4 | 6 | Regular | BattleMech | Union #4 | 
+ | 3rd BattleMech Company | 1st Medium Lance | Quickdraw | QKD-4G | 60 | Tai-i Xian Socha | Gunnery / Piloting: 4/5 | 1192 |  | 4 | 5 | Regular | BattleMech | Union #4 | 
+ |  |  | Orion | ON1-K | 75 | Bungay Umipig | Gunnery / Piloting: 3/5 | 1715 |  | 3 | 5 | Veteran | BattleMech | Union #4 | 
+ |  |  | Crusader | CRD-3R | 65 | Richard Hall | Gunnery / Piloting: 2/3 | 2213 |  | 2 | 3 | Elite | BattleMech | Union #4 | 
+ |  |  | Quickdraw | QKD-4G | 60 | Dan Bell | Gunnery / Piloting: 3/4 | 1573 |  | 3 | 4 | Veteran | BattleMech | Union #4 | 
+ |  | 2nd Light Lance | Phoenix Hawk | PXH-1 | 45 | Chu-i David Chelanga | Gunnery / Piloting: 3/5 | 1249 |  | 3 | 5 | Veteran | BattleMech | Union #4 | 
+ |  |  | Whitworth | WTH-1 | 40 | Randy Shol | Gunnery / Piloting: 4/5 | 982 |  | 4 | 5 | Regular | BattleMech | Union #4 | 
+ |  |  | Hunchback | HBK-4J | 50 | Domnika Malek | Gunnery / Piloting: 3/4 | 1509 |  | 3 | 4 | Veteran | BattleMech | Union #4 | 
+ |  |  | Whitworth | WTH-1 | 40 | Tori Erevu | Gunnery / Piloting: 4/6 | 933 |  | 4 | 6 | Regular | BattleMech | Union #4 | 
+ |  | 3rd Light Lance | Jenner | JR7-D | 35 | Chu-i Taoko Shibata | Gunnery / Piloting: 3/4 | 1155 |  | 3 | 4 | Veteran | BattleMech | Leopard #2 | 
+ |  |  | Firestarter | FS9-H | 35 | Roberta Skagestad | Gunnery / Piloting: 3/4 | 916 |  | 3 | 4 | Veteran | BattleMech | Leopard #2 | 
+ |  |  | Wasp | WSP-1A | 20 | Chris Sahadev | Gunnery / Piloting: 3/4 | 507 |  | 3 | 4 | Veteran | BattleMech | Leopard #2 | 
+ |  |  | Wasp | WSP-1K | 20 | Katsumi Yamamoto | Gunnery / Piloting: 4/5 | 376 |  | 4 | 5 | Regular | BattleMech | Leopard #2 | 
+ |  |  |  |  |  |  |  | 54653 |  | 3 | 4 | Veteran |  |  | 
+3rd Battalion | HQ |  | Crusader | CRD-3K | 65 | Chu-sa Viktoria Björkström | Gunnery / Piloting: 3/4 | 1703 |  | 3 | 4 | Veteran | BattleMech | Overlord | 
+ |  |  | Dragon | DRG-1N | 60 | Kuma Ishida | Gunnery / Piloting: 4/4 | 1238 |  | 4 | 4 | Veteran | BattleMech | Overlord | 
+ |  |  | Warhammer | WHM-6K | 70 | Crissa Jubb | Gunnery / Piloting: 4/5 | 1305 |  | 4 | 5 | Regular | BattleMech | Overlord | 
+ |  |  | Dragon | DRG-1N | 60 | Jamie Newth | Gunnery / Piloting: 3/5 | 1350 |  | 3 | 5 | Veteran | BattleMech | Overlord | 
+ | 1st BattleMech Company | 1st Heavy Lance | Quickdraw | QKD-4G | 60 | Chu-i Kenkichi Kato | Gunnery / Piloting: 3/5 | 1430 |  | 3 | 5 | Veteran | BattleMech | Overlord | 
+ |  |  | Quickdraw | QKD-4G | 60 | Hallisey Bell | Gunnery / Piloting: 3/5 | 1430 |  | 3 | 5 | Veteran | BattleMech | Overlord | 
+ |  |  | Archer | ARC-2R | 70 | Liam Higuchi | Gunnery / Piloting: 3/4 | 1950 |  | 3 | 4 | Veteran | BattleMech | Overlord | 
+ |  |  | Warhammer | WHM-6R | 70 | Lila Takano | Gunnery / Piloting: 4/4 | 1429 |  | 4 | 4 | Veteran | BattleMech | Overlord | 
+ |  | 2nd Heavy Lance | Quickdraw | QKD-4G | 60 | Sho-sa Colleen Zebic | Gunnery / Piloting: 4/5 | 1192 |  | 4 | 5 | Regular | BattleMech | Overlord | 
+ |  |  | Dragon | DRG-1N | 60 | Sulaiman Qudamah | Gunnery / Piloting: 4/6 | 1069 |  | 4 | 6 | Regular | BattleMech | Overlord | 
+ |  |  | Orion | ON1-K | 75 | Ernest Fenner | Gunnery / Piloting: 4/5 | 1429 |  | 4 | 5 | Regular | BattleMech | Overlord | 
+ |  |  | Warhammer | WHM-6R | 70 | Greg Shimizu | Gunnery / Piloting: 4/5 | 1299 |  | 4 | 5 | Regular | BattleMech | Overlord | 
+ |  | 3rd Medium Lance | Hunchback | HBK-4J | 50 | Chu-i Apelama Schreiner | Gunnery / Piloting: 3/5 | 1372 |  | 3 | 5 | Veteran | BattleMech | Overlord | 
+ |  |  | Trebuchet | TBT-5N | 50 | Janne Holme | Gunnery / Piloting: 4/6 | 1131 |  | 4 | 6 | Regular | BattleMech | Overlord | 
+ |  |  | Shadow Hawk | SHD-2H | 55 | Gusti Watanabe | Gunnery / Piloting: 3/6 | 1234 |  | 3 | 6 | Veteran | BattleMech | Overlord | 
+ |  |  | Phoenix Hawk | PXH-1K | 45 | Cittaprabha Ramanuja | Gunnery / Piloting: 4/5 | 1073 |  | 4 | 5 | Regular | BattleMech | Overlord | 
+ | 2nd BattleMech Company | 1st Heavy Lance | Warhammer | WHM-6K | 70 | Tai-i Yasutoki Uchida | Gunnery / Piloting: 3/5 | 1566 |  | 3 | 5 | Veteran | BattleMech | Overlord | 
+ |  |  | Orion | ON1-K | 75 | Camryn Truslove | Gunnery / Piloting: 3/5 | 1715 |  | 3 | 5 | Veteran | BattleMech | Overlord | 
+ |  |  | Warhammer | WHM-6K | 70 | Maile Moscopolis | Gunnery / Piloting: 4/4 | 1436 |  | 4 | 4 | Veteran | BattleMech | Overlord | 
+ |  |  | Warhammer | WHM-6K | 70 | Kyung-chor Iida | Gunnery / Piloting: 3/3 | 1879 |  | 3 | 3 | Elite | BattleMech | Overlord | 
+ |  | 2nd Medium Lance | Trebuchet | TBT-5N | 50 | Chu-i Johan Ditlefsen | Gunnery / Piloting: 3/5 | 1429 |  | 3 | 5 | Veteran | BattleMech | Overlord | 
+ |  |  | Trebuchet | TBT-5N | 50 | Israa bin Nabil | Gunnery / Piloting: 4/4 | 1310 |  | 4 | 4 | Veteran | BattleMech | Overlord | 
+ |  |  | Whitworth | WTH-1 | 40 | Avni Müge | Gunnery / Piloting: 4/4 | 1080 |  | 4 | 4 | Veteran | BattleMech | Overlord | 
+ |  |  | Whitworth | WTH-1 | 40 | Guido Mu'tazz | Gunnery / Piloting: 4/4 | 1080 |  | 4 | 4 | Veteran | BattleMech | Overlord | 
+ |  | 3rd Light Lance | Panther | PNT-9R | 35 | Chu-i Duncan Fassbinder | Gunnery / Piloting: 3/5 | 923 |  | 3 | 5 | Veteran | BattleMech | Overlord | 
+ |  |  | Wasp | WSP-1A | 20 | Jalil Ala' al din | Gunnery / Piloting: 4/5 | 384 |  | 4 | 5 | Regular | BattleMech | Overlord | 
+ |  |  | Wasp | WSP-1A | 20 | Maurice van de Ven | Gunnery / Piloting: 4/6 | 365 |  | 4 | 6 | Regular | BattleMech | Overlord | 
+ |  |  | Panther | PNT-9R | 35 | Devindra Ragha | Gunnery / Piloting: 3/5 | 923 |  | 3 | 5 | Veteran | BattleMech | Overlord | 
+ | 3rd BattleMech Company | 1st Medium Lance | Wolverine | WVR-6R | 55 | Tai-i Allena Taki | Gunnery / Piloting: 3/4 | 1453 |  | 3 | 4 | Veteran | BattleMech | Overlord | 
+ |  |  | Wolverine | WVR-6R | 55 | David Paakkonen | Gunnery / Piloting: 4/6 | 1046 |  | 4 | 6 | Regular | BattleMech | Overlord | 
+ |  |  | Vulcan | VL-2T | 40 | Su-shun Aparecida | Gunnery / Piloting: 3/5 | 770 |  | 3 | 5 | Veteran | BattleMech | Overlord | 
+ |  |  | Shadow Hawk | SHD-2H | 55 | Samuel Podhola | Gunnery / Piloting: 4/6 | 1011 |  | 4 | 6 | Regular | BattleMech | Overlord | 
+ |  | 2nd Light Lance | Wasp | WSP-1A | 20 | Thelma Nakano | Gunnery / Piloting: 3/4 | 507 |  | 3 | 4 | Veteran | BattleMech | Overlord | 
+ |  |  | Jenner | JR7-D | 35 | Chu-i Gina Muñóz | Gunnery / Piloting: 3/5 | 1050 |  | 3 | 5 | Veteran | BattleMech | Overlord | 
+ |  |  | Wasp | WSP-1A | 20 | Pierre Tablang | Gunnery / Piloting: 4/5 | 384 |  | 4 | 5 | Regular | BattleMech | Overlord | 
+ |  |  | Locust | LCT-3V | 20 | Debora Sato | Gunnery / Piloting: 4/5 | 490 |  | 4 | 5 | Regular | BattleMech | Overlord | 
+ |  | 3rd Light Lance | Spider | SDR-5K | 30 | Chu-i Chun-Ja Kim | Gunnery / Piloting: 4/5 | 503 |  | 4 | 5 | Regular | BattleMech | Leopard #3 | 
+ |  |  | Wasp | WSP-1K | 20 | Edina Crilly | Gunnery / Piloting: 3/5 | 451 |  | 3 | 5 | Veteran | BattleMech | Leopard #3 | 
+ |  |  | Wasp | WSP-1A | 20 | Elizabeth Parker | Gunnery / Piloting: 4/6 | 365 |  | 4 | 6 | Regular | BattleMech | Leopard #3 | 
+ |  |  | Jenner | JR7-D | 35 | Frances Danh | Gunnery / Piloting: 3/5 | 1050 |  | 3 | 5 | Veteran | BattleMech | Leopard #3 | 
+ |  |  |  |  |  |  |  | 44804 |  | 4 | 5 | Regular |  |  | 
+4th Armoured Battalion | HQ |  | Behemoth Heavy Tank | (Kurita) | 100 | Chu-sa Jim Christl | Gunnery / Driving: 3/5 | 1603 |  | 3 | 5 | Veteran | Heavy Vehicle | Gazelle | 
+ |  |  | Demolisher Heavy Tank | (Mk. II) | 80 | Bogna Niedzielski | Gunnery / Driving: 2/5 | 1373 |  | 2 | 5 | Elite | Heavy Vehicle | Gazelle | 
+ |  |  | Von Luckner Heavy Tank | VNL-K100 | 75 | Nichelle Petiri | Gunnery / Driving: 4/4 | 1101 |  | 4 | 4 | Veteran | Heavy Vehicle | Gazelle | 
+ |  |  | Partisan Heavy Tank |  | 80 | Varnava Rucklova | Gunnery / Driving: 3/4 | 888 |  | 3 | 4 | Veteran | Heavy Vehicle | Gazelle | 
+ | 1st Armourd Company | 1st Assault Armoured Lance | Von Luckner Heavy Tank | VNL-K100 | 75 | Tai-i Gael Proctor | Gunnery / Driving: 4/5 | 1001 |  | 4 | 5 | Regular | Heavy Vehicle | Fortress #1 | 
+ |  |  | Von Luckner Heavy Tank | VNL-K100 | 75 | Terri Dallapiccola | Gunnery / Driving: 4/5 | 1001 |  | 4 | 5 | Regular | Heavy Vehicle | Fortress #1 | 
+ |  |  | Demolisher Heavy Tank | (Mk. II) | 80 | Kiera Borkowski | Gunnery / Driving: 4/4 | 1079 |  | 4 | 4 | Veteran | Heavy Vehicle | Fortress #1 | 
+ |  |  | Demolisher Heavy Tank | (Mk. II) | 80 | Luke Newell | Gunnery / Driving: 4/4 | 1079 |  | 4 | 4 | Veteran | Heavy Vehicle | Fortress #1 | 
+ |  | 2nd Heavy Armoured Lance | Manticore Heavy Tank |  | 60 | Chu-i Will Osada | Gunnery / Driving: 4/6 | 943 |  | 4 | 6 | Regular | Heavy Vehicle | Fortress #1 | 
+ |  |  | Manticore Heavy Tank |  | 60 | Airi Ito | Gunnery / Driving: 3/6 | 1152 |  | 3 | 6 | Veteran | Heavy Vehicle | Fortress #1 | 
+ |  |  | Rommel Tank |  | 65 | Melissa Braschi | Gunnery / Driving: 4/5 | 933 |  | 4 | 5 | Regular | Heavy Vehicle | Fortress #1 | 
+ |  |  | Rommel Tank |  | 65 | Tabitha Narup | Gunnery / Driving: 2/3 | 1567 |  | 2 | 3 | Elite | Heavy Vehicle | Fortress #1 | 
+ |  | 3rd Anti-Air Lance | Pike Support Vehicle |  | 60 | Chu-i Don Ichihara | Gunnery / Driving: 3/3 | 933 |  | 3 | 3 | Elite | Heavy Vehicle | Fortress #1 | 
+ |  |  | Pike Support Vehicle |  | 60 | Haniyya Lain | Gunnery / Driving: 4/6 | 616 |  | 4 | 6 | Regular | Heavy Vehicle | Fortress #1 | 
+ |  |  | Pike Support Vehicle |  | 60 | Muriel Boyd | Gunnery / Driving: 4/5 | 648 |  | 4 | 5 | Regular | Heavy Vehicle | Fortress #1 | 
+ |  |  | Pike Support Vehicle |  | 60 | Yutaka Shimizu | Gunnery / Driving: 4/4 | 713 |  | 4 | 4 | Veteran | Heavy Vehicle | Fortress #1 | 
+ | 2nd Armourd Company | 1st Light Indirect Fire Lance | Harasser Missile Platform |  | 25 | Tai-i Ron Elahi | Gunnery / Driving: 3/4 | 545 |  | 3 | 4 | Veteran | Light Vehicle | Fortress #2 | 
+ |  |  | Harasser Missile Platform |  | 25 | Aleah Al-Suhrawardî | Gunnery / Driving: 3/6 | 479 |  | 3 | 6 | Veteran | Light Vehicle | Fortress #2 | 
+ |  |  | Harasser Missile Platform |  | 25 | Samuel Luxa | Gunnery / Driving: 3/6 | 479 |  | 3 | 6 | Veteran | Light Vehicle | Fortress #2 | 
+ |  |  | Harasser Missile Platform |  | 25 | Eru Banga | Gunnery / Driving: 3/5 | 496 |  | 3 | 5 | Veteran | Light Vehicle | Fortress #2 | 
+ |  | 2nd Heavy Indirect Fire Lance | LRM Carrier |  | 60 | Chu-i Tuxa Hernández | Gunnery / Driving: 3/4 | 1100 |  | 3 | 4 | Veteran | Heavy Vehicle | Fortress #2 | 
+ |  |  | LRM Carrier |  | 60 | Sayf bin Akil | Gunnery / Driving: 4/4 | 916 |  | 4 | 4 | Veteran | Heavy Vehicle | Fortress #2 | 
+ |  |  | LRM Carrier |  | 60 | Renee Ojwang | Gunnery / Driving: 4/4 | 916 |  | 4 | 4 | Veteran | Heavy Vehicle | Fortress #2 | 
+ |  |  | LRM Carrier |  | 60 | Ou-Yang Gutsche | Gunnery / Driving: 4/5 | 833 |  | 4 | 5 | Regular | Heavy Vehicle | Fortress #2 | 
+ |  | 3rd Artiullary Lance | Marksman Artillery Vehicle |  | 65 | Chu-i Courtney Prabhath | Gunnery / Driving: 4/4 | 757 |  | 4 | 4 | Veteran | Heavy Vehicle | Fortress #2 | 
+ |  |  | Marksman Artillery Vehicle |  | 65 | Kuniyo Wheeler | Gunnery / Driving: 4/5 | 688 |  | 4 | 5 | Regular | Heavy Vehicle | Fortress #2 | 
+ |  |  | Marksman Artillery Vehicle |  | 65 | Agniya Dugas | Gunnery / Driving: 4/6 | 654 |  | 4 | 6 | Regular | Heavy Vehicle | Fortress #2 | 
+ |  |  | Marksman Artillery Vehicle |  | 65 | Arima Ueno | Gunnery / Driving: 3/5 | 826 |  | 3 | 5 | Veteran | Heavy Vehicle | Fortress #2 | 
+ | 3rd  Armourd Company | 1st Light Recon Lance | J. Edgar Light Hover Tank |  | 25 | Lorenz Djønne | Gunnery / Driving: 3/5 | 653 |  | 3 | 5 | Veteran | Light Vehicle | Seeker | 
+ |  |  | J. Edgar Light Hover Tank |  | 25 | Sasa Morita | Gunnery / Driving: 4/4 | 598 |  | 4 | 4 | Veteran | Light Vehicle | Seeker | 
+ |  |  | Condor Heavy Hover Tank |  | 50 | Jarka Stulc | Gunnery / Driving: 4/6 | 620 |  | 4 | 6 | Regular | Light Vehicle | Seeker | 
+ |  |  | Condor Heavy Hover Tank |  | 50 | Jakki Rangaraj | Gunnery / Driving: 4/4 | 718 |  | 4 | 4 | Veteran | Light Vehicle | Seeker | 
+ |  | 2nd Light Recon Lance | Packrat LRPV | PKR-T5 | 20 | Chu-i Merci Delalande | Gunnery / Driving: 4/5 | 344 |  | 4 | 5 | Regular | Light Vehicle | Seeker | 
+ |  |  | Packrat LRPV | PKR-T5 | 20 | Mu'hsina Sahir | Gunnery / Driving: 4/6 | 327 |  | 4 | 6 | Regular | Light Vehicle | Seeker | 
+ |  |  | Skulker Wheeled Scout Tank |  | 20 | Norberto Ocampo | Gunnery / Driving: 4/5 | 314 |  | 4 | 5 | Regular | Light Vehicle | Seeker | 
+ |  |  | Skulker Wheeled Scout Tank |  | 20 | Izza Afridi | Gunnery / Driving: 4/4 | 345 |  | 4 | 4 | Veteran | Light Vehicle | Seeker | 
+ |  | 3rd Light Recon Lance | Galleon Light Tank | GAL-100 | 30 | Chu-i Olavo Morna | Gunnery / Driving: 4/6 | 294 |  | 4 | 6 | Regular | Light Vehicle | Seeker | 
+ |  |  | Galleon Light Tank | GAL-100 | 30 | Takanobu Quartermass | Gunnery / Driving: 4/6 | 294 |  | 4 | 6 | Regular | Light Vehicle | Seeker | 
+ |  |  | Scorpion Light Tank |  | 25 | Eirik Andersen | Gunnery / Driving: 3/5 | 367 |  | 3 | 5 | Veteran | Light Vehicle | Seeker | 
+ |  |  | Scorpion Light Tank |  | 25 | Duane Hyling | Gunnery / Driving: 3/3 | 441 |  | 3 | 3 | Elite | Light Vehicle | Seeker | 
+ | 4th  Armourd Company | 1st Airbourne Recon Lance | Warrior Attack Helicopter | H-7 | 21 | Alphonso Ai | Gunnery / Driving: 4/4 | 325 |  | 4 | 4 | Veteran | Light Vehicle | Seeker | 
+ |  |  | Warrior Attack Helicopter | H-7 | 21 | Sophia bin Mahir | Gunnery / Driving: 4/5 | 295 |  | 4 | 5 | Regular | Light Vehicle | Seeker | 
+ |  |  | Warrior Attack Helicopter | H-7 | 21 | Le-Nhung Joosten | Gunnery / Driving: 4/4 | 325 |  | 4 | 4 | Veteran | Light Vehicle | Seeker | 
+ |  |  | Warrior Attack Helicopter | H-7 | 21 | Sumaira Kharoti | Gunnery / Driving: 4/4 | 325 |  | 4 | 4 | Veteran | Light Vehicle | Seeker | 
+ |  | 2nd Airborne Striker Lance | Peregrine Attack VTOL | (Kurita) | 30 | Chu-i Kunitaro Sasaki | Gunnery / Driving: 3/5 | 677 |  | 3 | 5 | Veteran | Light Vehicle | Seeker | 
+ |  |  | Peregrine Attack VTOL | (Kurita) | 30 | Morie Oreta | Gunnery / Driving: 4/6 | 536 |  | 4 | 6 | Regular | Light Vehicle | Seeker | 
+ |  |  | Peregrine Attack VTOL | (Kurita) | 30 | Erica Shoulders | Gunnery / Driving: 3/6 | 654 |  | 3 | 6 | Veteran | Light Vehicle | Seeker | 
+ |  |  | Peregrine Attack VTOL | (Kurita) | 30 | Geniy Vecheslov | Gunnery / Driving: 2/5 | 790 |  | 2 | 5 | Elite | Light Vehicle | Seeker | 
+ |  | 3rd Airbourne Tranport Lance | Karnov UR Transport | (AC) | 30 | Chu-i Jonatan Tollefsen | Gunnery / Driving: 4/5 | 556 |  | 4 | 5 | Regular | Light Vehicle | Seeker | 
+ |  |  | Karnov UR Transport | (AC) | 30 | Al'Alim bin Yusuf | Gunnery / Driving: 4/4 | 612 |  | 4 | 4 | Veteran | Light Vehicle | Seeker | 
+ |  |  | Karnov UR Transport |  | 30 | Habika Khelefu | Gunnery / Driving: 3/4 | 165 |  | 3 | 4 | Veteran | Light Vehicle | Seeker | 
+ |  |  | Karnov UR Transport |  | 30 | Idoia Ontiveros | Gunnery / Driving: 4/6 | 119 |  | 4 | 6 | Regular | Light Vehicle | Seeker | 
+ |  |  |  |  |  |  |  | 36013 |  | 4 | 5 | Regular |  |  | 
+5th Infantry Battalion | HQ |  | Foot Squad | (Rifle) | 1 | Chu-sa Josefa Forjaz | Gunnery / Anti-Mek: 4/8 | 20 |  | 4 | 8 | Regular | Foot Infantry | Fury #1 | 
+ | 1st MI Company |  | Mechanized Tracked Platoon | (MG) | 28 | Tai-i Zamir Farooqi | Gunnery / Anti-Mek: 3/8 | 100 |  | 3 | 8 | Veteran | Mec. Infantry | Seeker | 
+ |  |  | Mechanized Tracked Platoon | (MG) | 28 | Chu-i Harley Iles | Gunnery / Anti-Mek: 3/8 | 100 |  | 3 | 8 | Veteran | Mec. Infantry | Seeker | 
+ |  |  | Mechanized Tracked Platoon | (SRM) | 24 | Chu-i Anne Zahid | Gunnery / Anti-Mek: 3/8 | 92 |  | 3 | 8 | Veteran | Mec. Infantry | Seeker | 
+ | 2nd Foot Company |  | Foot Platoon | (Rifle) | 2.5 | Tai-i Jame Miles | Gunnery / Anti-Mek: 3/8 | 94 |  | 3 | 8 | Veteran | Foot Infantry | Fury #1 | 
+ |  |  | Foot Platoon | (MG) | 2.5 | Chu-i Sharon bin Bishr | Gunnery / Anti-Mek: 4/8 | 71 |  | 4 | 8 | Regular | Foot Infantry | Fury #1 | 
+ |  |  | Foot Platoon | (SRM) | 2.5 | Chu-i Jenifa Meshizuka | Gunnery / Anti-Mek: 4/8 | 67 |  | 4 | 8 | Regular | Foot Infantry | Fury #1 | 
+ | 3rd Security Company |  | Foot Platoon | (Rifle) | 2.5 | Tai-i Rui Pak | Gunnery / Anti-Mek: 3/8 | 94 |  | 3 | 8 | Veteran | Foot Infantry | Fury #2 | 
+ |  |  | Foot Platoon | (SRM) | 2.5 | Chu-i Morissa Pérez | Gunnery / Anti-Mek: 3/8 | 82 |  | 3 | 8 | Veteran | Foot Infantry | Fury #2 | 
+ |  |  | Foot Platoon | (Heavy Mortar) | 3 | Chu-i Torborg Røsand | Gunnery / Anti-Mek: 3/5 | 119 |  | 3 | 5 | Veteran | Foot Infantry | Fury #2 | 
+ | 4th Transport Company | 1st Armoured Transport Lance | Goblin Medium Tank |  | 45 | Tai-i Mubeena Pennington | Gunnery / Driving: 4/6 | 527 |  | 4 | 6 | Regular | Light Vehicle | Seeker | 
+ |  |  | Goblin Medium Tank |  | 45 | Wafaaa Burhan | Gunnery / Driving: 4/6 | 527 |  | 4 | 6 | Regular | Light Vehicle | Seeker | 
+ |  |  | Goblin Medium Tank |  | 45 | Mee-Yon Chavarría | Gunnery / Driving: 3/6 | 644 |  | 3 | 6 | Veteran | Light Vehicle | Seeker | 
+ |  |  | Goblin Medium Tank |  | 45 | Nakheel bin Jibril | Gunnery / Driving: 3/4 | 733 |  | 3 | 4 | Veteran | Light Vehicle | Seeker | 
+ |  | 2nd Armoured Transport Lance | Armored Personnel Carrier | (Wheeled) | 10 | Chu-i Alheib Tantawi | Gunnery / Driving: 3/6 | 162 |  | 3 | 6 | Veteran | Light Vehicle | Fury #1 | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Tanosuke Nakamura | Gunnery / Driving: 3/4 | 185 |  | 3 | 4 | Veteran | Light Vehicle | Fury #1 | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Alistair Alatas | Gunnery / Driving: 4/5 | 140 |  | 4 | 5 | Regular | Light Vehicle | Fury #1 | 
+ |  |  | Armored Personnel Carrier | (Wheeled) | 10 | Jamie Colquhoun | Gunnery / Driving: 4/4 | 154 |  | 4 | 4 | Veteran | Light Vehicle | Fury #1 | 
+ |  | 3rd Armoured Transport Lance | Armored Personnel Carrier | (Hover) | 10 | Chu-i Augusto Cabrera | Gunnery / Driving: 4/4 | 112 |  | 4 | 4 | Veteran | Light Vehicle | Fury #2 | 
+ |  |  | Armored Personnel Carrier | (Hover) | 10 | Ramla Dziewanowski | Gunnery / Driving: 4/6 | 97 |  | 4 | 6 | Regular | Light Vehicle | Fury #2 | 
+ |  |  | Armored Personnel Carrier | (Hover) | 10 | Jesús Gabriel | Gunnery / Driving: 3/4 | 135 |  | 3 | 4 | Veteran | Light Vehicle | Fury #2 | 
+ |  |  | Armored Personnel Carrier | (Hover) | 10 | Nawwaara Abdul-Aliyy | Gunnery / Driving: 4/5 | 102 |  | 4 | 5 | Regular | Light Vehicle | Fury #2 | 
+ |  |  |  |  |  |  |  | 4357 |  | 3 | 6 | Veteran |  |  | 
+Support Battalion | HQ |  | Mobile Headquarters |  | 25 | Chu-sa Milan Eida | Gunnery / Driving: 3/5 | 383 |  | 3 | 5 | Veteran | Light Vehicle | Seeker | 
+ |  |  | Mobile Headquarters |  | 25 | Lorena Kanno | Gunnery / Driving: 4/4 | 351 |  | 4 | 4 | Veteran | Light Vehicle | Condor #1 | 
+ |  |  | Mobile Headquarters |  | 25 | Alma Joa | Gunnery / Driving: 4/4 | 351 |  | 4 | 4 | Veteran | Light Vehicle | Condor #1 | 
+ |  |  | Mobile Headquarters |  | 25 | Tuuli Inoue | Gunnery / Driving: 3/5 | 383 |  | 3 | 5 | Veteran | Light Vehicle | Condor #1 | 
+ | 1st Support Company | MASH Lance | MASH Truck |  | 20 | Tsumemasa Kvandal | Gunnery / Driving: 4/5 | 220 |  | 4 | 5 | Regular | Light Vehicle | Seeker | 
+ |  |  | MASH Truck |  | 20 | Hye-min Sin | Gunnery / Driving: 4/5 | 220 |  | 4 | 5 | Regular | Light Vehicle | Condor #1 | 
+ |  |  | MASH Truck |  | 20 | Carisa Watson | Gunnery / Driving: 3/4 | 290 |  | 3 | 4 | Veteran | Light Vehicle | Condor #1 | 
+ |  |  | MASH Truck |  | 20 | Fernanda Hageland | Gunnery / Driving: 4/4 | 242 |  | 4 | 4 | Veteran | Light Vehicle | Condor #1 | 
+ |  | Coolant Lance | Coolant Truck | 135-K | 30 | Gil Scotton | Gunnery / Driving: 4/5 | 321 |  | 4 | 5 | Regular | Light Vehicle | Seeker | 
+ |  |  | Coolant Truck | 135-K | 30 | Espen Wiuff | Gunnery / Driving: 4/6 | 305 |  | 4 | 6 | Regular | Light Vehicle | Condor #1 | 
+ |  |  | Coolant Truck | 135-K | 30 | Moriarty Combs | Gunnery / Driving: 4/4 | 353 |  | 4 | 4 | Veteran | Light Vehicle | Condor #1 | 
+ |  |  | Coolant Truck | 135-K | 30 | Linette Dubreuil | Gunnery / Driving: 4/5 | 321 |  | 4 | 5 | Regular | Light Vehicle | Condor #1 | 
+ |  | Canteen Lance | Sherpa Armored Truck | (Mobile Canteen) | 35 | Valio Vaner | Gunnery / Driving: 4/6 | 135 |  | 4 | 6 | Regular | Light Vehicle | Seeker | 
+ |  |  | Sherpa Armored Truck | (Mobile Canteen) | 35 | Kagetoki Yamasaki | Gunnery / Driving: 3/4 | 187 |  | 3 | 4 | Veteran | Light Vehicle | Seeker | 
+ |  |  | Sherpa Armored Truck | (Mobile Canteen) | 35 | My-Tran Tah | Gunnery / Driving: 4/5 | 142 |  | 4 | 5 | Regular | Light Vehicle | Seeker | 
+ |  |  | Sherpa Armored Truck | (Mobile Canteen) | 35 | Frank Rao | Gunnery / Driving: 3/5 | 170 |  | 3 | 5 | Veteran | Light Vehicle | Seeker | 
+ | 2nd Logistics Company | 1st Logistics Lance | Flatbed Truck |  | 10 | Lúcio Rodríguez | Gunnery / Driving: 3/6 | 39 |  | 3 | 6 | Veteran | Light Vehicle | Seeker | 
+ |  |  | Flatbed Truck |  | 10 | Bura Sato | Gunnery / Driving: 4/5 | 34 |  | 4 | 5 | Regular | Light Vehicle | Seeker | 
+ |  |  | Flatbed Truck |  | 10 | Rey Fraenckel | Gunnery / Driving: 3/4 | 45 |  | 3 | 4 | Veteran | Light Vehicle | Seeker | 
+ |  |  | Flatbed Truck |  | 10 | Rei Jeftanovic | Gunnery / Driving: 4/5 | 34 |  | 4 | 5 | Regular | Light Vehicle | Seeker | 
+ |  | 2nd Logistics Lance | Flatbed Truck |  | 10 | Miki Ulvik | Gunnery / Driving: 4/5 | 34 |  | 4 | 5 | Regular | Light Vehicle | Condor #1 | 
+ |  |  | Flatbed Truck |  | 10 | Bohumila Schulz | Gunnery / Driving: 3/6 | 39 |  | 3 | 6 | Veteran | Light Vehicle | Condor #1 | 
+ |  |  | Flatbed Truck |  | 10 | Oscar Nakamura | Gunnery / Driving: 3/4 | 45 |  | 3 | 4 | Veteran | Light Vehicle | Condor #1 | 
+ |  |  | Flatbed Truck |  | 10 | Tormod Furset | Gunnery / Driving: 4/6 | 32 |  | 4 | 6 | Regular | Light Vehicle | Condor #1 | 
+ |  | 3rd Logistics Lance | Flatbed Truck |  | 10 | Mana Tonga | Gunnery / Driving: 4/4 | 37 |  | 4 | 4 | Veteran | Light Vehicle | Condor #1 | 
+ |  |  | Flatbed Truck |  | 10 | Rosana Rodríguez | Gunnery / Driving: 3/4 | 45 |  | 3 | 4 | Veteran | Light Vehicle | Condor #1 | 
+ |  |  | Flatbed Truck |  | 10 | Yaeko Lustgarten | Gunnery / Driving: 4/6 | 32 |  | 4 | 6 | Regular | Light Vehicle | Condor #1 | 
+ |  |  | Flatbed Truck |  | 10 | Joana Nichols | Gunnery / Driving: 3/4 | 45 |  | 3 | 4 | Veteran | Light Vehicle | Condor #1 | 
+ | 3rd Recover Company | 1st Recovery Lance | BattleMech Recovery Vehicle |  | 50 | Dan Smith | Gunnery / Driving: 3/5 | 108 |  | 3 | 5 | Veteran | Light Vehicle | Seeker | 
+ |  |  | BattleMech Recovery Vehicle |  | 50 | Maana Schuerbrock | Gunnery / Driving: 4/4 | 99 |  | 4 | 4 | Veteran | Light Vehicle | Condor #1 | 
+ |  |  | BattleMech Recovery Vehicle |  | 50 | Pat Kogawa | Gunnery / Driving: 4/5 | 90 |  | 4 | 5 | Regular | Light Vehicle | Condor #1 | 
+ |  |  | Heavy BattleMech Recovery Vehicle |  | 70 | Ludvik Apenzeller | Gunnery / Driving: 4/5 | 176 |  | 4 | 5 | Regular | Heavy Vehicle | Gazelle | 
+ |  | 2nd Recovery Lance | BattleMech Recovery Vehicle |  | 50 | Kuma Koch | Gunnery / Driving: 4/4 | 99 |  | 4 | 4 | Veteran | Light Vehicle | Condor #2 | 
+ |  |  | BattleMech Recovery Vehicle |  | 50 | Ryoko MacFillan | Gunnery / Driving: 4/6 | 86 |  | 4 | 6 | Regular | Light Vehicle | Condor #2 | 
+ |  |  | BattleMech Recovery Vehicle |  | 50 | John González | Gunnery / Driving: 4/5 | 90 |  | 4 | 5 | Regular | Light Vehicle | Condor #2 | 
+ |  |  | Heavy BattleMech Recovery Vehicle |  | 70 | Sonia Svehla | Gunnery / Driving: 3/4 | 232 |  | 3 | 4 | Veteran | Heavy Vehicle | Gazelle | 
+ |  | 3rd Recovery Lance | BattleMech Recovery Vehicle |  | 50 | André Monnier | Gunnery / Driving: 4/6 | 86 |  | 4 | 6 | Regular | Light Vehicle | Condor #2 | 
+ |  |  | BattleMech Recovery Vehicle |  | 50 | Janne Fossheim | Gunnery / Driving: 4/5 | 90 |  | 4 | 5 | Regular | Light Vehicle | Condor #2 | 
+ |  |  | BattleMech Recovery Vehicle |  | 50 | Slavko Iamam | Gunnery / Driving: 3/6 | 104 |  | 3 | 6 | Veteran | Light Vehicle | Condor #2 | 
+ |  |  | Heavy BattleMech Recovery Vehicle |  | 70 | Patrick Haberfeld | Gunnery / Driving: 4/6 | 167 |  | 4 | 6 | Regular | Heavy Vehicle | Gazelle | 
+ | 4th Munitions Company | 1st Munitions Lance | J-27 Ordnance Transport |  | 10 | Dennis Olivo | Gunnery / Driving: 4/4 | 52 |  | 4 | 4 | Veteran | Light Vehicle | Condor #2 | 
+ |  |  | J-27 Ordnance Transport | (Trailer) | 10 | Unnamed | Gunnery / Driving: 4/5 | 44 |  | 4 | 5 | Regular |  |  | 
+ |  |  | J-27 Ordnance Transport |  | 10 | Karl Ulvin | Gunnery / Driving: 4/5 | 47 |  | 4 | 5 | Regular | Light Vehicle | Condor #2 | 
+ |  |  | J-27 Ordnance Transport | (Trailer) | 10 | Unnamed | Gunnery / Driving: 4/5 | 44 |  | 4 | 5 | Regular |  |  | 
+ |  |  | J-27 Ordnance Transport |  | 10 | Nina Suitani | Gunnery / Driving: 4/5 | 47 |  | 4 | 5 | Regular | Light Vehicle | Condor #2 | 
+ |  |  | J-27 Ordnance Transport | (Trailer) | 10 | Unnamed | Gunnery / Driving: 4/5 | 44 |  | 4 | 5 | Regular |  |  | 
+ |  |  | J-27 Ordnance Transport |  | 10 | Abdul Karim de Munnik | Gunnery / Driving: 4/4 | 52 |  | 4 | 4 | Veteran | Light Vehicle | Condor #2 | 
+ |  |  | J-27 Ordnance Transport | (Trailer) | 10 | Unnamed | Gunnery / Driving: 4/5 | 44 |  | 4 | 5 | Regular |  |  | 
+ |  | 2nd Munitions Lance | J-27 Ordnance Transport |  | 10 | Billy Giap | Gunnery / Driving: 4/4 | 52 |  | 4 | 4 | Veteran | Light Vehicle | Condor #2 | 
+ |  |  | J-27 Ordnance Transport | (Trailer) | 10 | Unnamed | Gunnery / Driving: 4/5 | 44 |  | 4 | 5 | Regular |  |  | 
+ |  |  | J-27 Ordnance Transport |  | 10 | Moromao Marie | Gunnery / Driving: 3/6 | 55 |  | 3 | 6 | Veteran | Light Vehicle | Condor #2 | 
+ |  |  | J-27 Ordnance Transport | (Trailer) | 10 | Unnamed | Gunnery / Driving: 4/5 | 44 |  | 4 | 5 | Regular |  |  | 
+ |  |  | J-27 Ordnance Transport |  | 10 | Kshama Jensen | Gunnery / Driving: 4/4 | 52 |  | 4 | 4 | Veteran | Light Vehicle | Condor #2 | 
+ |  |  | J-27 Ordnance Transport | (Trailer) | 10 | Unnamed | Gunnery / Driving: 4/5 | 44 |  | 4 | 5 | Regular |  |  | 
+ |  |  | J-27 Ordnance Transport |  | 10 | Masashige Mtavila | Gunnery / Driving: 4/5 | 47 |  | 4 | 5 | Regular | Light Vehicle | Condor #2 | 
+ |  |  | J-27 Ordnance Transport | (Trailer) | 10 | Unnamed | Gunnery / Driving: 4/5 | 44 |  | 4 | 5 | Regular |  |  | 
+ |  | 3rd Munitions Lance | J-27 Ordnance Transport |  | 10 | Kaori Birgen | Gunnery / Driving: 4/6 | 45 |  | 4 | 6 | Regular | Light Vehicle | Condor #2 | 
+ |  |  | J-27 Ordnance Transport | (Trailer) | 10 | Unnamed | Gunnery / Driving: 4/5 | 44 |  | 4 | 5 | Regular |  |  | 
+ |  |  | J-27 Ordnance Transport |  | 10 | Josef Kuster | Gunnery / Driving: 4/4 | 52 |  | 4 | 4 | Veteran | Light Vehicle | Condor #2 | 
+ |  |  | J-27 Ordnance Transport | (Trailer) | 10 | Unnamed | Gunnery / Driving: 4/5 | 44 |  | 4 | 5 | Regular |  |  | 
+ |  |  | J-27 Ordnance Transport |  | 10 | Andrew O'Fahy | Gunnery / Driving: 3/5 | 56 |  | 3 | 5 | Veteran | Light Vehicle | Condor #2 | 
+ |  |  | J-27 Ordnance Transport | (Trailer) | 10 | Unnamed | Gunnery / Driving: 4/5 | 44 |  | 4 | 5 | Regular |  |  | 
+ |  |  | J-27 Ordnance Transport |  | 10 | Masayuki Thaqib | Gunnery / Driving: 4/4 | 52 |  | 4 | 4 | Veteran | Light Vehicle | Condor #2 | 
+ |  |  | J-27 Ordnance Transport | (Trailer) | 10 | Unnamed | Gunnery / Driving: 4/5 | 44 |  | 4 | 5 | Regular |  |  | 
+ |  |  |  |  |  |  |  | 7399 |  | 4 | 5 | Regular |  |  | 
+AeroSpace Wing | HQ Sq. |  | Lucifer | LCF-R15 | 65 | Tai-i Nomi Yi | Gunnery / Piloting: 2/3 | 2233 |  | 2 | 3 | Elite | AS Fighter | Achilles | 
+ |  |  | Lucifer | LCF-R15 | 65 | Lyndon Asseev | Gunnery / Piloting: 4/4 | 1462 |  | 4 | 4 | Veteran | AS Fighter | Achilles | 
+ | 1st Sq. |  | Sparrowhawk | SPR-H5K | 30 | Lester Tyack | Gunnery / Piloting: 4/5 | 508 |  | 4 | 5 | Regular | AS Fighter | Union #1 | 
+ |  |  | Sparrowhawk | SPR-H5K | 30 | Chu-i Yahya Syeda | Gunnery / Piloting: 3/4 | 671 |  | 3 | 4 | Veteran | AS Fighter | Union #1 | 
+ | 2nd Sq. |  | Lightning | LTN-G15 | 50 | Chu-i Alex Adams | Gunnery / Piloting: 4/4 | 1183 |  | 4 | 4 | Veteran | AS Fighter | Leopard #1 | 
+ |  |  | Lightning | LTN-G15 | 50 | Medha Ganapathy | Gunnery / Piloting: 4/6 | 1021 |  | 4 | 6 | Regular | AS Fighter | Leopard #1 | 
+ | 3rd Sq. |  | Slayer | SL-15 | 80 | Tai-i Hee-joon Ho | Gunnery / Piloting: 3/3 | 1881 |  | 3 | 3 | Elite | AS Fighter | Union #2 | 
+ |  |  | Slayer | SL-15 | 80 | Christoffer Stein | Gunnery / Piloting: 4/5 | 1306 |  | 4 | 5 | Regular | AS Fighter | Union #2 | 
+ | 4th Sq. |  | Sparrowhawk | SPR-H5K | 30 | Chu-i Bemus Scudamore | Gunnery / Piloting: 4/5 | 508 |  | 4 | 5 | Regular | AS Fighter | Union #3 | 
+ |  |  | Sparrowhawk | SPR-H5K | 30 | Alberte Corneliussen | Gunnery / Piloting: 4/6 | 483 |  | 4 | 6 | Regular | AS Fighter | Union #3 | 
+ | 5th Sq. |  | Lightning | LTN-G15 | 50 | Chu-i Emmalee Tañón | Gunnery / Piloting: 4/5 | 1075 |  | 4 | 5 | Regular | AS Fighter | Leopard #2 | 
+ |  |  | Lightning | LTN-G15 | 50 | Fred Hagger | Gunnery / Piloting: 4/6 | 1021 |  | 4 | 6 | Regular | AS Fighter | Leopard #2 | 
+ | 6th Sq. |  | Slayer | SL-15 | 80 | Tai-i Aureli Lalochkin | Gunnery / Piloting: 3/3 | 1881 |  | 3 | 3 | Elite | AS Fighter | Union #4 | 
+ |  |  | Slayer | SL-15 | 80 | Jameela Skah | Gunnery / Piloting: 3/4 | 1724 |  | 3 | 4 | Veteran | AS Fighter | Union #4 | 
+ |  |  |  |  |  |  |  | 16957 |  | 4 | 5 | Regular |  |  | 
+1st Transport |  |  | Union #1 | -2708 | 3600 | [1 Bat] Chui-i Gwendolyn Lukasewicz | Gunnery / Piloting: 3/4 | 5243 |  | 3 | 4 | Veteran | DropShip | Star Lord JumpShip | 
+ |  |  | Union #2 | -2708 | 3600 | [1 Bat] Chui-i Andrew Malti | Gunnery / Piloting: 4/5 | 3972 |  | 4 | 5 | Regular | DropShip | Star Lord JumpShip | 
+ |  |  | Fortress #1 | -2613 | 6000 | [1 Bat] Chui-i Dhaval Ramchandra | Gunnery / Piloting: 4/5 | 5826 |  | 4 | 5 | Regular | DropShip | Star Lord JumpShip | 
+ |  |  | Leopard #1 | -2537 | 1900 | [1 Bat] Chui-i Kieran MacSpaden | Gunnery / Piloting: 4/5 | 2999 |  | 4 | 5 | Regular | DropShip | Star Lord JumpShip | 
+ |  |  | Mule #1 | -2737 | 11200 | [1 Bat] Chui-i Aubrey Klima | Gunnery / Piloting: 4/4 | 1427 |  | 4 | 4 | Veteran | DropShip | Star Lord JumpShip | 
+ |  |  | Fury #1 | -2638 | 1900 | [1 Bat] Chui-i Isrita Moorthy | Gunnery / Piloting: 3/4 | 2744 |  | 3 | 4 | Veteran | DropShip | Star Lord JumpShip | 
+ |  |  | Star Lord JumpShip | -2841 | 274000 | Shindi | Gunnery / Piloting: 3/6 | 713 |  | 3 | 6 | Veteran | JumpShip |  | 
+ |  |  | Shuttle | ST-46C | 100 | Humberto | Gunnery / Piloting: 3/6 | 1186 |  | 3 | 6 | Veteran | Small Craft | Star Lord JumpShip | 
+ |  |  | Bus | S-7A | 100 | Eddie Chenault | Gunnery / Piloting: 4/5 | 420 |  | 4 | 5 | Regular | Small Craft | Star Lord JumpShip | 
+ |  |  | Bus | S-7A | 100 | Achaius Karsumaatmaja | Gunnery / Piloting: 4/5 | 420 |  | 4 | 5 | Regular | Small Craft | Star Lord JumpShip | 
+ |  |  | Shuttle | ST-46C | 100 | Noora | Gunnery / Piloting: 4/6 | 971 |  | 4 | 6 | Regular | Small Craft | Star Lord JumpShip | 
+2nd Transport |  |  | Union #3 | -2708 | 3600 | [2 Bat] Chui-i Kudrat Modi | Gunnery / Piloting: 3/4 | 5243 |  | 3 | 4 | Veteran | DropShip | Invader JumpShip #1 | 
+ |  |  | Union #4 | -2708 | 3600 | [2 Bat] Chui-i Sook-Hi Thai | Gunnery / Piloting: 4/4 | 4369 |  | 4 | 4 | Veteran | DropShip | Invader JumpShip #1 | 
+ |  |  | Fortress #2 | -2613 | 6000 | [2 Bat] Chui-i Adéla Pokoj | Gunnery / Piloting: 3/5 | 6991 |  | 3 | 5 | Veteran | DropShip | Invader JumpShip #1 | 
+ |  |  | Leopard #2 | -2537 | 1900 | [2 Bat] Chui-i Tin Moreno | Gunnery / Piloting: 4/5 | 2999 |  | 4 | 5 | Regular | DropShip | Invader JumpShip #2 | 
+ |  |  | Mule #2 | -2737 | 11200 | [2 Bat] Chui-i Bich-Hong Tanh | Gunnery / Piloting: 3/5 | 1556 |  | 3 | 5 | Veteran | DropShip | Invader JumpShip #2 | 
+ |  |  | Fury #2 | -2638 | 1900 | [2 Bat] Chui-i Gap Muljana | Gunnery / Piloting: 4/6 | 1975 |  | 4 | 6 | Regular | DropShip | Invader JumpShip #2 | 
+ |  |  | Invader JumpShip | -2850 | 152000 | Captain Adairia Martin | Gunnery / Piloting: 3/6 | 1038 |  | 3 | 6 | Veteran | JumpShip |  | 
+ |  |  | Invader JumpShip | -2850 | 152000 | Captain Miranda | Gunnery / Piloting: 4/6 | 850 |  | 4 | 6 | Regular | JumpShip |  | 
+ |  |  | Bus | S-7A | 100 | Kasim Safwan | Gunnery / Piloting: 3/5 | 504 |  | 3 | 5 | Veteran | Small Craft | Invader JumpShip #1 | 
+ |  |  | Shuttle | ST-46C | 100 | Thian | Gunnery / Piloting: 3/4 | 1349 |  | 3 | 4 | Veteran | Small Craft | Invader JumpShip #1 | 
+ |  |  | Bus | S-7A | 100 | Michelle Pan | Gunnery / Piloting: 4/5 | 420 |  | 4 | 5 | Regular | Small Craft | Invader JumpShip #2 | 
+ |  |  | Shuttle | ST-46C | 100 | Chip | Gunnery / Piloting: 4/4 | 1124 |  | 4 | 4 | Veteran | Small Craft | Invader JumpShip #2 | 
+3rd Transport |  |  | Overlord | -2762 | 9700 | [3 Bat] Min Kim | Gunnery / Piloting: 4/6 | 4438 |  | 4 | 6 | Regular | DropShip | Invader JumpShip #3 | 
+ |  |  | Leopard #3 | -2537 | 1900 | [3 Bat] Chui-i Maridel Otazu | Gunnery / Piloting: 4/4 | 3299 |  | 4 | 4 | Veteran | DropShip | Invader JumpShip #3 | 
+ |  |  | Mule #3 | -2737 | 11200 | [3 Bat] Chui-i Thyra Warholm | Gunnery / Piloting: 3/5 | 1556 |  | 3 | 5 | Veteran | DropShip | Invader JumpShip #3 | 
+ |  |  | Invader JumpShip | -2850 | 152000 | Captain Francijntje | Gunnery / Piloting: 3/5 | 1074 |  | 3 | 5 | Veteran | JumpShip |  | 
+ |  |  | Bus | S-7A | 100 | Aanisa Mu'adh | Gunnery / Piloting: 4/6 | 399 |  | 4 | 6 | Regular | Small Craft | Invader JumpShip #3 | 
+ |  |  | Shuttle | ST-46C | 100 | Bill | Gunnery / Piloting: 4/4 | 1124 |  | 4 | 4 | Veteran | Small Craft | Invader JumpShip #3 | 
+4th Transport |  |  | Seeker | -2815 | 4700 | [4 Bat] Chui-i Corri Gray | Gunnery / Piloting: 3/6 | 2641 |  | 3 | 6 | Veteran | DropShip | Invader JumpShip #4 | 
+ |  |  | Gazelle | (Heavy Vehicle) | 2900 | [4 Bat] Chui-i Israel Gabriel | Gunnery / Piloting: 3/4 | 3095 |  | 3 | 4 | Veteran | DropShip | Invader JumpShip #4 | 
+ |  |  | Achilles | -2582 | 4500 | [4 Bat] Chui-i Fue-Xue Li | Gunnery / Piloting: 4/6 | 8247 |  | 4 | 6 | Regular | DropShip | Invader JumpShip #4 | 
+ |  |  | Ares Assault Craft | Mark VII | 150 | Cosmo Till | Gunnery / Piloting: 4/6 | 817 |  | 4 | 6 | Regular | Small Craft | Achilles | 
+ |  |  | Ares Assault Craft | Mark VII | 150 | Karen Montgomery | Gunnery / Piloting: 4/6 | 817 |  | 4 | 6 | Regular | Small Craft | Achilles | 
+ |  |  | Condor #1 | -2801 | 4500 | [4 Bat] Shane Khalil | Gunnery / Piloting: 4/6 | 2455 |  | 4 | 6 | Regular | DropShip | Merchant JumpShip | 
+ |  |  | Condor #2 | -2801 | 4500 | {4 Bat] Phi Trinh | Gunnery / Piloting: 4/5 | 2584 |  | 4 | 5 | Regular | DropShip | Merchant JumpShip | 
+ |  |  | Merchant JumpShip | -2901 | 120000 | Captain Ngoc-Hanh | Gunnery / Piloting: 4/6 | 478 |  | 4 | 6 | Regular | JumpShip |  | 
+ |  |  | Bus | S-7A | 100 | Latarsha Koryzis | Gunnery / Piloting: 4/5 | 420 |  | 4 | 5 | Regular | Small Craft | Merchant JumpShip | 
+ |  |  | Shuttle | ST-46 | 100 | Yasmin Manjhi | Gunnery / Piloting: 3/4 | 1072 |  | 3 | 4 | Veteran | Small Craft | Merchant JumpShip | 
+ |  |  | Invader JumpShip | -2850 | 152000 | Sung-heun | Gunnery / Piloting: 4/6 | 850 |  | 4 | 6 | Regular | JumpShip |  | 
+ |  |  | Shuttle | ST-46 | 100 | Katine Dudzik | Gunnery / Piloting: 3/5 | 974 |  | 3 | 5 | Veteran | Small Craft | Invader JumpShip #4 | 
+ |  |  | Bus | S-7A | 100 | Anice Jewell | Gunnery / Piloting: 3/4 | 554 |  | 3 | 4 | Veteran | Small Craft | Invader JumpShip #4 | 
+ |  |  |  |  |  |  |  | 91233 |  | 4 | 5 | Regular |  |  | 
+
+[Sheet: DropShips and JumpShips]
+ | Unit | Model | Type | Capacity | BattleMech | Light Vehicle | Heavy Vehicle | Foot Infantry | AS Fighter | Small Craft | DropShip | Carried | BattleMech | Light Vehicle | Heavy Vehicle | Foot Infantry | AS Fighter | Small Craft | DropShip
+1st Battalion | Union #1 | -2708 | DropShip |  | 12 |  |  |  | 2 |  |  |  | 0 |  |  |  | 0 |  | 
+ | Union #2 | -2708 | DropShip |  | 12 |  |  |  | 2 |  |  |  | 0 |  |  |  | 0 |  | 
+ | Fortress #1 | -2613 | DropShip |  | 12 |  | 12 |  |  |  |  |  | 0 |  | 0 |  |  |  | 
+ | Leopard #1 | -2537 | DropShip |  | 4 |  |  |  | 2 |  |  |  | 0 |  |  |  | 0 |  | 
+ | Mule #1 | -2737 | DropShip |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Fury #1 | -2638 | DropShip |  |  | 4 |  | 4 |  |  |  |  |  | 0 |  | 0 |  |  | 
+ | Star Lord JumpShip | -2841 | JumpShip |  |  |  |  |  |  | 4 | 6 |  |  |  |  |  |  | 0 | 0
+ | Shuttle | ST-46C | Small Craft |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Bus | S-7A | Small Craft |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Bus | S-7A | Small Craft |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Shuttle | ST-46C | Small Craft |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+2nd Battalion | Union #3 | -2708 | DropShip |  | 12 |  |  |  | 2 |  |  |  | 0 |  |  |  | 0 |  | 
+ | Union #4 | -2708 | DropShip |  | 12 |  |  |  | 2 |  |  |  | 0 |  |  |  | 0 |  | 
+ | Fortress #2 | -2613 | DropShip |  | 12 |  | 12 |  |  |  |  |  | 0 |  | 0 |  |  |  | 
+ | Leopard #2 | -2537 | DropShip |  | 4 |  |  |  | 2 |  |  |  | 0 |  |  |  | 0 |  | 
+ | Mule #2 | -2737 | DropShip |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Fury #2 | -2638 | DropShip |  |  | 4 |  | 4 |  |  |  |  |  | 0 |  | 1 |  |  | 
+ | Invader JumpShip #1 | -2850 | JumpShip |  |  |  |  |  |  | 2 | 3 |  |  |  |  |  |  | 0 | 0
+ | Invader JumpShip #2 | -2850 | JumpShip |  |  |  |  |  |  | 2 | 3 |  |  |  |  |  |  | 0 | 0
+ | Bus | S-7A | Small Craft |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Shuttle | ST-46C | Small Craft |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Bus | S-7A | Small Craft |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Shuttle | ST-46C | Small Craft |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+3rd Battalion | Overlord | -2762 | DropShip |  | 36 |  |  |  |  |  |  |  | 0 |  |  |  |  |  | 
+ | Leopard #3 | -2537 | DropShip |  | 4 |  |  |  | 2 |  |  |  | 0 |  |  |  | 2 |  | 
+ | Mule #3 | -2737 | DropShip |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Invader JumpShip #3 | -2850 | JumpShip |  |  |  |  |  |  | 2 | 3 |  |  |  |  |  |  | 0 | 0
+ | Bus | S-7A | Small Craft |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Shuttle | ST-46C | Small Craft |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+4th Battalion | Seeker | -2815 | DropShip |  |  | 40 |  | 4 |  |  |  |  |  | 0 |  | 4 |  |  | 
+ | Gazelle | (Heavy Vehicle) | DropShip |  |  |  | 15 |  |  |  |  |  |  |  | 8 |  |  |  | 
+ | Achilles | -2582 | DropShip |  |  |  |  |  | 2 | 2 |  |  |  |  |  |  | 0 | 0 | 
+ | Ares Assault Craft | Mark VII | Small Craft |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Ares Assault Craft | Mark VII | Small Craft |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Condor #1 | -2801 | DropShip |  |  | 20 |  |  |  |  |  |  |  | 1 |  |  |  |  | 
+ | Condor #2 | -2801 | DropShip |  |  | 20 |  |  |  |  |  |  |  | 2 |  |  |  |  | 
+ | Merchant JumpShip | -2901 | JumpShip |  |  |  |  |  |  | 2 | 2 |  |  |  |  |  |  | 0 | 0
+ | Bus | S-7A | Small Craft |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Shuttle | ST-46 | Small Craft |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Invader JumpShip #4 | -2850 | JumpShip |  |  |  |  |  |  | 2 | 3 |  |  |  |  |  |  | 0 | 0
+ | Shuttle | ST-46 | Small Craft |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Bus | S-7A | Small Craft |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  | Total | 120 | 88 | 39 | 12 | 16 | 16 | 20 |  |  |  |  |  |  |  | 
+ |  |  |  | Used | 120 | 89 | 27 | 7 | 14 | 16 | 20 |  |  |  |  |  |  |  | 
+ |  |  |  | Remaining | 0 | -1 | 12 | 5 | 2 | 0 | 0 | Remaining | 0 | 3 | 8 | 5 | 2 | 0 | 0
+
+[Sheet: Tables]
+Skill | Experience
+0 | Legendary
+1 | Heroic
+2 | Elite
+3 | Veteran
+4 | Regular
+5 | Green
+6 | Very Green
+7 | Ultra Green
+8 | Civillian

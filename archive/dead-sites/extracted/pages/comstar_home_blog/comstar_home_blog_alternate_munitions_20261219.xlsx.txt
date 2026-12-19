@@ -1,0 +1,66 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2022/06/alternate-munitions.xlsx
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_alternate_munitions_20261219.xlsx
+TITLE: alternate-munitions.xlsx
+
+[Workbook sheets: Sheet1]
+
+[Sheet: Sheet1]
+Ammunition | Weapons | Rules Level | Production |  | Extinct |  | Reintroduction |  | Common | 
+ |  |  | IS | Clan | IS | Clan | IS | Clan | IS | Clan
+Armour Piercing | AC/LAC | Standard | 3059 (FS) | NA |  | NA |  | NA | 3063 | NA
+Flechette | AC/LAC | Standard | 3055 (FS) | NA |  | NA |  | NA | 3058 | NA
+Pecision | AC/LAC | Standard | 3062 (FA) | NA |  | NA |  | NA | 3066 | NA
+Caseless | AC/LAC | Advanced | 3056 | NA |  | NA |  | NA | 3079 | NA
+Flak | AC/LAC | Advanced | 2310 | 2310 |  |  |  |  |  | 
+Tracer | AC/LAC | Advanced | 2300 | 2300 |  |  |  |  |  | 
+ER Missles | ATM | Standard | NA | 3054 (CSA) | NA |  | NA |  | NA | 
+HE Missiles | ATM | Standard | NA | 3054 (CSY) | NA |  | NA |  | NA | 
+Artemis-Capable | LRM/SRM/MML | Standard | 2598 (TH) | 2599 (TH) | 2855 |  | 3035 (FW) |  | 3045 | 
+Artimus V Capable | LRM/SRM/MML | Standard | NA | 3061 |  |  |  |  |  | 
+Fragmentation | LRM/SRM/MML | Standard | 2385 (TH) | 2386 (TH) | 2810 |  | 3050 (FW) |  | 3058 | 
+Harpoon | SRM | Standard | 2400 (LC) | 2401 (LC) |  |  |  |  |  | 
+Incendary | LRM | Standard | 3053 (FW) | NA |  | NA |  | NA |  | NA
+Inferno | SRM | Standard | 2380 (TC) | 2381 (TC) |  |  |  |  |  | 
+Semi-guided | LRM | Standard | 3057 (FW) | NA |  | NA |  | NA | 3065 | NA
+Smoke | LRM/SRM/MML | Advanced | 2370 (TH) | 2371 (TH) |  |  |  |  |  | 
+Swarm | LRM | Standard | 2621 (TH) | 2622 (TH) | 2810 |  | 3053 (FC) |  |  | 
+Swarm-I | LRM | Standard | 3057 (FW) | NA |  | NA |  | NA |  | NA
+Tandem-Charge | SRM/MML | Advanced | 2757 (TH) | 2758 (TH) |  |  |  |  |  | 
+Tear Gas | SRM | Advanced | 2375 (TH) | 2375 (TH) |  |  |  |  |  | 
+Thunder | LRM | Advanced | 2620 (TH) | 2620 (TH) | 2840 |  | 3052 (TC) |  |  | 
+Thunder-Augmented | LRM | Advanced | 3057 (CC) | NA |  | NA |  | NA |  | NA
+Thunder-Infero | LRM | Advanced | 3056 (CC) | NA |  | NA |  | NA |  | NA
+Thunder-Vibrobomb | LRM | Advanced | 3057 (CC) | NA |  | NA |  | NA |  | NA
+Thunder-Active | LRM | Advanced | 3058 (CC) | NA |  | NA |  | NA |  | NA
+Torpedo | LRM/SRM/MML | Standard | 2380 (TH) | 2380 (TH) |  |  |  |  |  | 
+Narc-Capable | LRM/SRM/MML | Standard | 2597 (TH) | 2597 (TH) | 2795 |  | 3035 (FW) |  | 3049 | 
+Acid (AX) | SRM | Advanced | 3053 (FC) | NA |  |  |  |  |  | 
+Anti-Radiation Missiles | LRM/SRM/MML | Advanced | 3066 (FWL) | 3057 (CSJ) |  |  |  |  |  | 
+Bola | LRM/SRM/MML | Advanced | 3056 (CC) | NA |  |  |  |  |  | 
+Follow-the-leader | LRM | Advanced | 2755 (TH) | 2755 (TH) |  |  | 3053 (FC) |  |  | 
+Heat-Seaking | LRM/SRM/MML | Advanced | 2340 (TH) | 2340 (TH) |  |  |  |  |  | 
+Magnetic-Pulse | LRM/SRM/MML | Advanced | 3057 (FW) | NA | 3065 |  |  |  |  | 
+Mine Clearance | SRM | Advanced | 3069 (FS) | NA |  |  |  |  |  | 
+Narc Missile Beacon - Homing | Narc Beacon Launcer | Standard | 2587 (TH) | 2588 (TH) | 2795 |  | 3035 (FW) |  | 3066 | 
+Narc Missile Beacon - Explosive | Narc Beacon Launcer | Standard | 3060 (DC) | NA |  | NA |  | NA | 3066 | NA
+iNarc Missile Beacon - Homing | iNarc Beacon Launcher | Standard | 3062 (CS) | NA |  | NA |  | NA | 3066 | NA
+iNarc Missile Beacon - ECM | iNarc Beacon Launcher | Standard | 3063 (CS) | NA |  | NA |  | NA | 3066 | NA
+iNarc Missile Beacon - Explosive | iNarc Beacon Launcher | Standard | 3064 (CS) | NA |  | NA |  | NA | 3066 | NA
+iNarc Missile Beacon - Haywire | iNarc Beacon Launcher | Standard | 3065 (CS) | NA |  | NA |  | NA | 3066 | NA
+iNarc Missile Beacon - Nemesis | iNarc Beacon Launcher | Standard | 3066 (CS) | NA |  | NA |  | NA | 3066 | NA
+Air-Defence Arrow | Arrow | Advanced | 3068 |  |  |  | 3045 |  |  | 
+Arrow IV (Homing) | Arrow | Advanced | 2600 | 2600 |  |  | 3044 |  |  | 
+Arrow IV (Non-Homing) | Arrow | Advanced | 2600 | 2600 |  |  | 3047 |  |  | 
+Arrow IV (Cluster) | Arrow | Advanced | 2620 | 2620 |  |  | 3047 |  |  | 
+Cluster | Artillery | Advanced | PS | PS |  |  |  |  |  | 
+Copperhead | Artillery | Advanced | 2645 | 2646 |  |  | 3051 |  |  | 
+Flechette | Artillery | Advanced | PS | PS |  |  |  |  |  | 
+Arrow IV (Illumination) | Arrow | Advanced | 3047 | NA |  |  | 2621 |  |  | 
+Illumination | Artillery | Advanced | PS | PS |  |  |  |  |  | 
+Arriw IV (Laser-Inhibiting) | Artillery | Advanced | 3053 | NA |  | NA |  | NA |  | NA
+Inferno IV | Arrow | Advanced | 3055 | NA |  | NA |  | NA |  | NA
+Smoke | Artillery | Advanced | PS | PS |  |  |  |  |  | 
+Thunder | Artillery | Advanced | 2621 | 2621 |  |  | 3051 |  |  | 
+Thunder Active-IV | Arrow | Advanced | 3065 | NA |  | NA |  | NA |  | NA
+Thunder Vibrobomb-IV | Arrow | Advanced | 3065 | NA |  | NA |  | NA |  | NA

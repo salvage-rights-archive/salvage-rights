@@ -1,0 +1,213 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/The_Periphery/raven_rvn-14a.htm
+WAYBACK CAPTURE: 20020225211641
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_the_periphery_raven_rvn_14a_htm_20261219.html
+TITLE: Raven RVN-14A
+
+BattleMech Technical Readout
+Type/Model: |
+Raven RVN-14A |
+Tech: |
+Inner Sphere / 3060 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Modified design |
+|
+|
+Mass: |
+35 tons |
+Chassis: |
+Hellespont Type R Endo Steel |
+Power Plant: |
+210 Magna Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Hellespont Lite w. CASE Ferro-Fibrous |
+Armament:
+2 Diverse Optics Type ER Medium Lasers
+1 Diverse Optics Type ER Small Laser
+1 Generation Streak SRM 4
+1 Apple Churchill Guardian Guardian ECM
+1 Apple Churchill Beagle Beagle Active Probe
+1 Apple Churchill 442x TAG TAG
+Manufacturer:    Majesty Metals and Manufacturing
+Location:    Dunianshire / MC (MMM)
+Communications System:    Ceres Metals Model 666 w. Guardian ECM
+Targeting & Tracking System: Apple Churchill 2000 w. Beagle Probe and 442x TAG
+Overview:
+Two decades ago, the Raven was a House Liao experimental attempt to produce a 'Mech that could provide a battalion or regiment with sophisticated electronic-warfare capabilities. The equipment was not a complete success, both because it was too heavy and because it was not sophisticated enough to turn the tide of a baffle. Recovered technology has changed all that. Produced only by Hellespont Industries on Sian, the Raven is striding off the assembly line bristling with the most advanced electronics ever seen in the Inner Sphere.
+The keys to making it all work are the lighter materials and equipment now available. The Hermes 210 XL engine saved enough mass to equip the Raven with even more electronic gear than planned in 3025. The Guardian Electronic Counter-Measures help shield the Raven and the rest of its unit from enemy sensors. The Beagle Probe, which meshes especially well with the Apple Churchill 2000 targeting system, locates even hidden enemy units. Once it locates the enemy, the Raven can bombard him to rubble in two ways. The target-acquisition gear, hooked directly to the Beagle Probe, spots the enemy accurately for friendly fire from the Arrow IV artillery missile. Besides this, the Apple Churchill Guiding Light Narc Beacon provides a magnet for directfire missiles, from the Raven and from the rest of its unit.
+The economy of weight allows Hellespont Industries to make the Raven better protected as well. An additional half-ton of armor protects the front torso and arms, and Cellular Ammunition Storage Equipment shields the missile reloads against an internal explosion.
+Type/Model: |
+Raven RVN-14A |
+Mass: |
+35 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+58 pts Endo Steel |
+14 |
+2.00 |
+(Endo Steel Loc: 1 LA, 1 RA, 9 LT, 3 RT)
+Engine: |
+210 |
+6 |
+9.00 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+6 |
+.00 |
+(Heat Sink Loc: 2 RT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+119 pts Ferro-Fibrous |
+14 |
+7.00 |
+(Armor Crit Loc: 7 LA, 7 RA)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+11 |
+16 |
+|
+Center Torso (Rear): |
+|
+6 |
+|
+L/R Side Torso: |
+8 |
+12/12 |
+|
+L/R Side Torso (Rear): |
+|
+4/4 |
+|
+L/R Arm: |
+6 |
+12/12 |
+|
+L/R Leg: |
+8 |
+16/16 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 ER Medium Lasers |
+RA |
+10 |
+|
+2 |
+2.00 |
+1 ER Small Laser |
+LA |
+2 |
+|
+1 |
+.50 |
+1 Streak SRM 4 |
+LA |
+3 |
+25 |
+2 |
+4.00 |
+(Ammo Loc: 1 LT)
+1 Guardian ECM |
+RT |
+0 |
+|
+2 |
+1.50 |
+1 Beagle Active Probe |
+CT |
+0 |
+|
+2 |
+1.50 |
+1 TAG |
+HD |
+0 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+TOTALS: |
+|
+15 |
+|
+72 |
+35.00 |
+Crits & Tons Left: |
+|
+|
+|
+6 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+3,891,712 C-Bills |
+Battle Value: |
+873 |
+Cost per BV: |
+4,457.86 |
+Weapon Value: |
+630 / 562 (Ratio = .72 / .64) |
+Damage Factors:     |
+SRDmg = 16; MRDmg = 4; LRDmg = 0 |
+BattleForce2: |
+MP: 6,    Armor/Structure: 3/3 |
+|
+Damage PB/M/L: 3/2/-,    Overheat: 0 |
+|
+Class: ML,    Point Value: 9 |
+|
+Specials: ecm, tag, prb |

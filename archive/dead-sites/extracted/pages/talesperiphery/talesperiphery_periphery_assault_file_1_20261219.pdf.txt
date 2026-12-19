@@ -1,0 +1,564 @@
+SOURCE: https://drive.google.com/uc?export=download&id=1ghyNvGYCpojPYmxRY6lk-AZX-1ybZB8t
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/talesperiphery/talesperiphery_periphery_assault_file_1_20261219.pdf
+TITLE: Tales From The Periphery linked Google Drive fan file
+
+Alpha Strike Matched Play
+
+           This is a beta test proposal for BattleTech: Alpha Strike, intended to be used with the Alpha Strike:
+     Commander's Edition rulebook. Feedback should go to NCKestrel at joshuafranklin@catalystgamelabs.com. I'm
+     going to be listening, not trying to convince people, so don't expect a reply. Give your thoughts and feedback.
+     Please include the name you would like to be credited as for beta testing as well, with your emailed feedback.
+     Thanks.
+
+     The Matched Play rules exist as a quick start format for two players to create a stereotypical Alpha Strike game
+where each can build their force ahead of game day and show up ready to play. The BattleTech universe is vast, and
+this format is not meant to be the only way to play Alpha Strike. The MechCommander's Handbook has rules for playing
+Alpha Strike as a narrative campaign. Many BattleTech sourcebooks will feature scenarios to reenact specific conflicts
+in BattleTech history. The Force Manual sourcebooks will give players more options specific to the many factions and
+eras. Events, including tournaments, may publish their own format rules. And players are welcome to create their own
+stories within the BattleTech universe and play games to fit their stories.
+
+      V0.2: changed name to Matched Play. Detachments can be mixed unit types. Stated short/long edges for home edges on
+deployment templates. Some objectives had `Mech changed to unit. Rarity for infantry units changed to per model rather than per
+chassis. Simplified formations to just have at least as many `mechs as other unit types, and then organize them into formations after
+you select units. Drop some options to have a more singular rules set. Minor wording fixes and reognization.
+
+      V0.3: never use 3' edge as home edge. Minor tweaks. Unit limits.
+
+   Force Building Summary
+
+     Each player builds a force to control during a game of Alpha Strike. The following Force Building rules cover a
+standard pick-up game of Alpha Strike. The game size sets the force limits for each player's force, as well as
+recommended play area, how long the game is likely to take, and game size specific rules.
+
+     Each player then individually builds their force. If using Faction and Era rules, each player selects a single
+combination of faction and era for their force. Each player then selects an Experience Rating for their force.
+
+     A player then selects units with a total Point Value (PV) less than the game size's limit, adjusting the individual
+unit's PV for the Skill rating chosen by the player. The Skill ratings the player may select for their units are limited based
+on the force's overall experience rating. A force must have at least as many `Mech units as units of other unit types
+(battle armor, combat vehicles, conventional infantry and protomechs). Rarity forces the player to vary the units in their
+force, and the player must organize their units into Formations.
+
+     A player selects an organization type for their force, either Inner Sphere (Lances of four), Clan (Stars of five) or
+ComStar (Level IIs of six). A player must fill each formation before building another. `Mechs must be in `Mech formations,
+other unit types in detachment formations.
+
+   Game Size
+
+     The players must agree on a game size before building their force, Skirmish or Battle. Skirmish games are typically
+an hour to an hour and a half, while Battle sized games may be two+ hours. With more units in play, Battle sized games
+will generally require a larger play area. And there are some rules required for different size games (see Lance/Star
+Movement p. 33, AS:CE and Multiple Attack Rolls p. 175, AS:CE).
+
+Game Size Table  PV Limit  Play Area         Rules
+     Size        250       3'x4' (or 4'x4')  Multiple Attack Rolls
+     Skirmish    500       4'x6'             Lance/Star Movement
+     Battle
+
+Rules
+     No other optional rules (except those suggested for the Game Size) are used in a Matched Play game.
+     The Optional Special Abilities section of Special Abilities is not used in Matched Play except for:
+           A) The abilities may be used in Matched Play despite being listed under Optional Special Abilities:
+                 ABA, BRA, BTAS, CNARC, CR, HTC, IRA, INARC, LG, LTAG, MCS/UCS, MDS, MTAS, PAR,
+                 QV, RHS, RCA, REL, RFA, SNARC, TAG, TSEMP.
+           B) Units with AC, BH, LPRB, LRM, MQH, PRB, RCN, SRM, and SRCH can be taken, but those
+                 Special Abilities cannot be used unless an objective or scenario says so, or another ability
+                 references them (AMS affecting attacks from units with LRM for example).
+           C) Units with other special abilities from the Optional Special Abilities cannot be placed in a force
+                 in the standard format.
+
+
+     The following sections are not used in Matched Play: Battlefield (except for Battlefield Support, see below), Urban
+Combat, Force Building, Special Command Abilities, Scenarios, Optional Rules and Aerospace chapters
+
+Special Abilities Not Allowed in Matched Play: BIM, BT, BRID, CASEP, DN, DRO, DCC, DJ, DUN, ECS, ENG, FF,
+HJ, IATM, LAM, MASH, MFB, MTN, NOVA, TSMX, RSD, RAMS, RBT, SAW, TRN, TSI, VRT, VR.
+There are also a number of Special Abilities that are not allowed but are only found on unit types that are not allowed,
+so I did not list them here. This includes all space combat and capital/sub-capital equipment, all very large and super
+large units, and all transport bays that carry any unit type other than infantry (conventional and battle armor).
+
+   Experience Rating
+
+     Force must select an experience rating (Elite - 2, Veteran - 3, Regular -4, Green - 5), and all units must have a
+skill level within 1 of the force's experience rating. A Veteran force can have Skills of 2, 3 or 4, but cannot have any
+units with Skill 1 or Skill 5.
+
+Experience Rating Table  Allowed Unit Skills
+     Experience Rating   6, 5, 4
+     Green (5)           5, 4, 3
+     Regular (4)         4, 3, 2
+     Veteran (3)         3, 2, 1
+     Elite (2)
+
+   SELECTING UNITS
+
+     A player must select the units for their force with a total, modified PV no greater than the game size PV limit.
+     A force must have at least as many `Mech units as there are non-`Mech units. A force with 4 `Mechs, 2 vehicles
+and 2 infantry units, must add another `Mech unit before adding another vehicle or infantry unit.
+     Allowed unit types: Battle Armor (BA), BattleMechs (BM), Combat Vehicles (CV), Conventional Infantry (CI),
+ProtoMechs (PM).
+     Unit Limits: A Skirmish force can have no more than 12 units, and a Battle force can have no more than 20 units.
+
+     Rarity
+     No more than two of any non-infantry unit may be included in a force. This includes variants of the same chassis.
+If the units share the exact same name, but have different model numbers, then they are the same chassis. Your force
+can have two MAD-5R Marauders, or a MAD-5R Marauder and a MAD-2R Marauder, but you can't have two MAD-5R
+Marauders and a MAD-2R Marauder. MAD-5A Marauder II and MAD-5D Marauder are two different chassis. All
+OmniMech configurations are variants of the same chassis. A Timber Wolf (Mad Cat) Prime and Timber Wolf (Mad
+Cat) A are the same chassis.
+     Infantry units are limited to two of the same model, rather than same chassis. A force can have two Elemental
+points with flamers, and two Elemental points with machine guns, but can't have three Elemental points with flamers.
+
+     Faction and Era
+     Forces can be built for specific factions, limiting the units available to the force. Faction choices are also limited by
+era, and so the combination of faction and era must both be selected when using faction rules. Your force can be
+Federated Suns in the Clan Invasion era, or Clan Wolf in the ilClan era. There are two options for determining the units
+available to a faction when using faction limits, the Master Unit List and Force Manuals.
+     Master Unit List: The Master Unit List (MUL) is a free website available at http://masterunitlist.info. From the main
+page, you can go to the Factions tab, select the faction by clicking on its image, select an era the faction has available,
+and then get a list of all units available to that faction.
+     If the MUL lists a unit as Unique, along with the faction for your force, then you are limited to having just one of
+that unit. You can only have one Unique unit in your force total. All other units listed as available to the faction in the
+era use the standard rarity rules (see above).
+     Force Manuals: Force Manuals are being published, each covering a single faction. The main series of the Force
+Manuals cover the Late Succession Wars, Early Clan Invasion, and Late Clan Invasion eras for the faction. The Force
+Manual ilClan Supplemental series then expands the Force Manual to cover the ilClan era for that faction. The Force
+Manuals list the units available to the faction for each era, and also list a rarity for each unit listed. The rarity rules in
+the Force Manuals replace the general Rarity rule in Matched Play.
+
+     Point Value
+     A force is limited to a total Point Value (PV) of all its units. A force may not exceed the Point Value limit set for the
+game. Units have a standard PV that are listed on their Unit Card, that are based on a standard Skill level of 4 (Regular).
+A lower or higher Skill will modify the Point Value of the unit (See Adjusting PV for Skill p. 29, AS:CE).
+
+
+FORMATIONS
+
+Militaries organize their units into formations. The names and sizes of these formations vary by faction (and
+
+sometimes by era). You must organize your units into formations using the organization of your faction. The most
+
+common of these for `Mechs are Lances of four `Mechs for the Inner Sphere, Stars of five `Mechs for the Clans, and
+
+Level IIs of six `Mechs for ComStar and the Word of Blake. You must use one of these organizations (and only one) for
+
+your force.
+
+Organization
+
+Inner Sphere 4 units
+
+Clans         5 units
+
+ComStar 6 units
+
+The player must organize their force into formations based on their chosen organization. `Mechs must be placed
+
+in `Mech formations and all other unit types must be placed in detachment formations. Each `Mech formation must be
+
+filled before another `Mech formation is created, and each detachment formation must be filled before another
+
+detachment formation is created.
+
+Non-`Mech Formation Sizes: For matched play, forces ignore other organization requirements such as Clan Stars
+
+containing ten vehicles. They are too unwieldy for matched play. Matched play only uses the organization as described
+
+above in order to fill a formation.
+
+     COMBINED ARMS
+     ComStar (and Word of Blake) must use the Level II organization of 6 units per formation but may freely mix unit
+types in formations. They do not use detachments. They must fill each Level II before creating another Level II.
+
+   BATTLEFIELD SUPPORT
+
+     Each player receives a number of BattleField Support Points (BSPs) for the game. The number of BSPs received
+depends on the game size selected. In a Skirmish size game, each player receives 5 BSPs, and in a Battle size game,
+each player receives 12 BSPs. Each player spends their Battlefield Support Points before setup begins. The list of
+Battlefield Support options, their costs and their effects are found on page 54 of the Alpha Strike: Commander's Edition
+rulebook.
+
+
+  SETUP                                        the order  listed. The battlefield is built by placing terrain, deployment
+                                               and then   objectives are determined and placed. Finally, the units are
+     The following steps must be completed in
+template is selected and home edges chosen,
+deployed.
+
+     Setup Order
+     1-Terrain
+     2-Deployment Template/Home Edges
+     3-Objectives
+     4-Deployment of Units
+
+     An initiative roll, 2d6 by each player with the higher roll winning initiative, is made at the start of game setup. For
+the duration of the game setup, the player with the highest dice result is the setup Initiative winner. Do not roll a separate
+initiative for each step. This initiative roll is not modified by any unit, pilot or command abilities that affect initiative.
+
+   BATTLEFIELD
+
+     For skirmish games (250 PV), a 3'x4' or 4'x4' play area is recommended. A game mat is useful for defining the
+play area. For battle games (500 PV), a 4'x6' play area is recommended. The players will be facing off across the 4'
+of the play area in either game size, the larger play area for battle games gives more front for the battle to wage across.
+
+     Terrain
+     Terrain in Alpha Strike can affect movement, combat and serve as objectives. The amount of terrain can greatly
+affect the speed of play and feel of a battle. A primary terrain type is often specified in a scenario, can be selected by
+the players, or randomly determined. The primary terrain type determines what size and types of terrain are to be
+placed on the battlefield.
+     The default terrain is clear. Terrain pieces are placed on the play area to add other terrain types to the battlefield.
+Terrain pieces are typically assumed to be approximately 6" across on their longest diagonal (including height).
+     Large terrain pieces, over 8" across, count as two terrain choices and both players should agree to any large terrain
+pieces used in the game. These count as two terrain pieces, and the player skips their next terrain placement after
+placing large terrain.
+     Small terrain, 4" or less across, can deployed with two terrain pieces counting as a single terrain piece.
+     The Terrain Summary in the appendix (see p. XX) covers how various terrain can be represented in Alpha Strike
+in more detail.
+     Each player selects an opposing edge, with the 4' length of the play area between them. If necessary, the initiative
+winner selects their edge and the initiative loser receives the opposite edge.
+     The play area is divided into three zones. A central zone, and two zones with one on each player's side. The
+central zone is all the play area within 6" of the center line of the play area. Each player's zone then covers from the
+edge of the central zone toward their home edge (18"). The primary terrain type will specify how many and which terrain
+each player may place in each of these zones. The entirety of the terrain piece must fit within the zone.
+     Terrain must be placed at least 2" from any other terrain, and at least 2" from the edge of the play area. Terrain
+may be stacked on top of hills or buildings, including more hills or buildings. Unless a scenario specifies otherwise, two
+"stacks" of terrain (one terrain stacked on top of another) is the maximum allowed. You cannot stack three hills on top
+of each other, or two buildings on top of a hill, or more than one Woods template on top of a hill, etc.
+     Secondary terrain can be any of the following terrain types: Woods, Hills, Building, Water, Rough.
+     If a building is placed, one road may also be placed as long as the road touches the placed building.
+     Pre-Placed Terrain: The terrain may be placed by a neutral party without the players placing any terrain. The
+neutral party follows the rules above for placing terrain.
+     Player Placed Terrain: Initiative order is used to alternate placing terrain. Initiative winner places terrain first, and
+then placement alternates. If a large terrain piece is played, the player then skips their next terrain placement.
+     A player must place all of the terrain pieces required in each zone.
+
+     Primary Terrain
+     The primary terrain for a game is determined by a 2d6 roll. Players may override the primary terrain and density
+rolls if both agree on the terrain to be used.
+
+Primary Terrain Determination Table
+2d6 Primary Terrain
+2 Dense Wooded
+3 Dense Light Industrial
+4 Mountains
+5 Urban
+
+
+     6 Light Industrial
+     7 Grassland (Sparse and Roll Again*)
+     8 Hills
+     9 Wetlands
+     10 Desert
+     11 Urban
+     12 Dense Wetlands
+     * Second result of 7 is Sparse Wooded
+Terrain Placement by Primary Terrain
+     Wooded: 2 woods and 2 secondary in your own field, and 1 woods and 1 secondary in the central zone, and 1
+Woods and 1 secondary in your opponent's field.
+     Light Industrial: 2 buildings and 2 secondary in your own field, 2 buildings and 1 secondary in the central zone,
+and 2 buildings in your opponent's field.
+     Urban: As Light Industrial, but each building may stack an additional building on top of any placed building. This
+extra building does not count as a terrain placement, the combined stacked building counts as a single building placed.
+Or, large buildings (over 6" tall) may be placed as a single terrain placement.
+     Hills: 2 hills and 2 secondary in your own field, 2 Hills and 1 secondary in the central zone, and 1 hill and 1
+secondary in your opponent's field.
+     Mountains: As hills, but each hill placed may stack an additional hill on top. The restriction on stacking hills is
+doubled to allow up to four "levels" of hills. Or, large hills (over 8" across) may be placed as a single terrain placement.
+     Wetlands: 2 water and 2 secondary in your own field, 1 water and 1 secondary in the central zone, and 1 water
+and 1 secondary in your opponent's field.
+     Desert: 1 rough, 1 hill and 1 secondary in your own field, 1 rough and 1 secondary in the central zone, and 1 rough
+and 1 hill in your opponent's field.
+Sparse or Dense Terrain
+     A primary terrain can be modified by being Sparse or Dense. Sparse terrain halves the number of terrain pieces in
+each zone. If there are 1 of a terrain and 1 secondary in the same terrain zone, the player may choose one or the other.
+Dense terrain doubles the number of terrain pieces in each zone.
+
+     Figure 1 Ignore numbers and deployment zone, this is just to show center and own/opponent regions.
+
+
+
+
+DEPLOYMENT TEMPLATE
+
+     Each game uses a deployment template that defines where each player may deploy their units. There are five
+types of deployment templates. A scenario may specify the deployment to be used, or you may randomly roll of the
+Deployment Template Determination Table. The Combat Drop template is not on the Deployment Template
+Determination Table, it should only be used when specifically called for or if the players both agree to use it.
+
+Deployment Template Determination Table
+
+D6 Roll     Deployment Template
+
+1-2 Lines
+
+3 Corner
+
+4 Attack-Defend
+
+5-6 Moving
+
+          The game setup initiative roll is used to determine which player chooses their home edge. The initiative winner
+chooses the edge to be their home edge, and the initiative loser gets the opposing edge as their home edge.
+
+     Note that units are not deployed at this time. This only determines the home edges and which type of deployment
+the players will be using. The home edge of a 3' x 4' play area is always one of the 3' "short" edges.
+
+     In the diagrams below, the deployment zones are defined by black lines, with the two home edges in red.
+     For a Battle game size, increase all 6" restrictions in deployment to 8" to give more room for additional units.
+
+LINES
+     Home edges along short edges of 3' x 4' play area, or long edges of 6' x 4' play area. Deployment zone is within
+
+3" of home edge.
+
+     CORNER
+     Home edges along short edges. Deployment zones are within 6" of opposite corner along home edge. First player
+to deploy a unit determines which corner they are deploying to, other player gets opposing corner.
+
+
+ATTACK-DEFEND
+     Home edges along short edges of 3' x 4' or long edges of 6' x 4'. First player deploys in a triangular area formed
+
+by a spot 12" from center of their home edge, back to each corner of their home edge. Second player can deploy within
+6" of either corner of their home edge.
+
+MOVING
+     Home edges are the short edges of 3' x 4' or long edges of 6' x 4'. No units are deployed. Units enter the play
+
+area from anywhere on their home edge during their movement on the first turn of the game.
+
+
+COMBAT DROP
+     The first player is assigned another deployment template, this determines the home edges for each player. The
+
+second player uses the combat drop template and deploys within 6" of the center of the play area. If both players are
+using combat drop deployment template, the home edges are the long edges, and each player moves their combat
+drop deployment template 6" towards the center of their home edge.
+
+
+OBJECTIVES
+
+     Each player is given an objective to complete in order to achieve victory. For a balanced game, it is highly
+recommended to give both players the same objective. Separate objectives for each player is likely to produce a less
+serious (but fun) game.
+
+     Players may agree on an objective to play, or randomly select one. To randomly select an objective, first roll 1d6.
+On a 1 through 4, use the first set of objectives. On a 5 or 6, use the second set of objectives. Then roll another 1d6
+to determine the specific objective.
+
+Random Objective Table
+
+First 1d6  Second 1d6   Objective
+
+1-4        1            Objective Raid
+                        Control the Field
+           2            Destroy the Enemy
+                        Hold the Fort
+           3            Breakthrough
+                        Find the Target
+           4            Extraction
+                        Escort
+           5            Reconnaissance
+                        King of the Hill
+           6            Capture the Flag
+                        Headhunter
+5-6        1
+
+           2
+
+           3
+
+           4
+
+           5
+
+           6
+
+     Objective Terrain: If both players are placing terrain required by their objective, alternate initiative order with game
+setup initiative winner placing an objective terrain first.
+
+     Objective Tokens: These should be 2" AOE markers or the objective tokens from the Alpha Strike Box Set.
+Objective tokens themselves do not affect movement. Unless the objective rules specify otherwise, objective tokens
+can not be placed on top of terrain (other than clear). If the objective specifies the objective token is placed on a building,
+the entire building is considered to be the objective. Range to an objective token is measured from the nearest edge of
+the token.
+
+     Sprinting and Airborne Units: Unless specified otherwise, sprinting and airborne units cannot pick up, control or
+otherwise interact with objectives.
+
+     Victory Conditions: Each objective details how the player earns victory points. Victory point totals are calculated
+at the end of each End Phase (after all other End Phase tasks are completed, such as removing destroyed units). For
+a Skirmish game size, a player needs 10 Victory Points to win the game. For a Battle game size, a player needs 15
+Victory Points to win the game.
+
+     Default Turn Limit: Each objective has a limit of six turns to complete. If the game has not completed earlier, then
+play through the End Phase of Turn 6 and then the game ends.
+
+     Tiebreakers: If the game ends by turn limit, or if both players reach their victory condition in the same End Phase,
+the following tiebreakers are used to determine the victor.
+
+     1. The player with the most VP is the winner.
+
+     2. If tied for VP, count the remaining PV for surviving, non-crippled units for each player, and the higher total
+
+           remaining PV wins.
+     3. If it's still tied, this game is a draw.
+
+Breakthrough
+     There is no set up needed for this objective. If a player's unit is in base-to-base contact with their opponent's home
+
+edge during the End Phase of a turn, remove the unit from the game and score 1 victory point for every 10 PV of that
+unit (round down, minimum of 1).
+
+Capture the Flag
+     Each player places an objective token within 8" of their opponent's home edge. If a player's unit is in base-to-base
+
+contact with one of their objective tokens in the End Phase, it may pick up the objective token. The flag will slow down
+the carrier. If the flag carrier is Size 1 or less, the flag carrier's MV and TMM is halved (round down). If the flag carrier
+is Size 2 or more, the flag carrier's MV is reduced by 2" and its TMM by 1.
+
+     If a flag carrier is destroyed, place the objective token in place of the destroyed unit. If a flag carrier is in base-to-
+base contact with their home edge, the objective token is removed from its possession and returned to the map using
+the same setup instructions above, and that player scores 10 victory points. This objective always requires 10 victory
+points, regardless of game size.
+
+
+Control the Field
+     There is no set up needed for this objective. Each End Phase in which one or more of a player's units is within 12"
+
+of their opponent's home edge, that player scores the unit's Size in victory points. Players may score multiple victory
+points in a turn if they have multiple units within 12" of their opponent's home edge, and at least 12" away from any
+other unit that they scored with this turn.
+
+Destroy the Enemy
+     There is no additional set up needed for this objective. Players score 1 victory point for every 15 PV (round down,
+
+minimum of 1) of an enemy unit that is destroyed or crippled (see p. 126).
+
+Escort
+     The player receives 1 wheeled cargo truck, a J-37 Ordnance Transport, for every 100 PV of their force (round up).
+
+Each of these cargo trucks has 3 armor and 3 structure, MV of 10"w, TMM 2, the Off-Road (ORO) special ability and
+no damage values or weapon attacks. These cargo trucks enter the battlefield on turn 1 during the Movement Phase
+from the player's home edge. For each of these cargo trucks that make it to the opponent's home edge this turn, the
+player scores 10 victory points in the End Phase. If a player has scored 10 points by the End Phase of any turn, the
+scenario ends, and that player wins the scenario.
+
+     The cargo trucks do not count towards the player count of units for initiative, but always move before any other
+units. The cargo trucks cannot do anything other than move. They cannot spot, call in battlefield support or attack.
+
+     A player needs 10 victory points to win this objective, regardless of game size.
+
+Extraction
+     The player must place some of their units in an extraction zone. These units will be the only units that can score
+
+victory points for the player and only units with a TMM of 2 or less can score victory points. When deploying, the player
+with this objective places up to one-half of their total PV in units within 12" of the opponent's home edge, ignoring the
+deployment template for these units. None of these units can have transports in the extraction zone. For example, if
+you place an OmniMech as one of these units, then you can't place any units with MEC/XMEC (mechanized battle
+armor) with them. For each of these units that the player moves to within 3" of their own home edge, the player can
+earn victory points. The number of victory points for the unit is based on its initial Target Movement Modifier (TMM)
+plus its strong jump (JMPS) rating, if any. A unit with TMM 1 and JMPS2 would count as a TMM 3 unit.
+
+     TMM 0-1: 10 victory points
+     TMM 2: 5 victory points
+     TMM 3+: 0 victory points
+
+Find the Target
+     The player places three objective tokens on buildings within 12" of your opponent's home edge, and at least 8"
+
+away from any of your other objective tokens. If a unit of yours is within 6" of one of your objective tokens in the End
+Phase, it may scan for the target. Roll 2d6 and on a 7+ the building is a target. You may subtract one from the target
+number if the scanning unit has the RCN special ability. On a successful scan, beginning with the next turn, you may
+now attack the target. It is immobile and can take 15 damage before being destroyed. If you fail the scan roll, you may
+not scan that building again until next turn.
+
+     If there are no buildings in the area for you to place the objective token, you may place a small building with the
+objective token.
+
+     You score 5 victory points in the End Phase for each target building you have destroyed this turn.
+
+Headhunter
+     Players score 1 victory point for every 10 PV (round down, minimum of 1) of an enemy unit that is destroyed or
+
+crippled (see p. 126). Each player selects one unit in each formation as their command unit. This unit is worth an extra
+two victory points.
+
+Hold the Fort
+     The player places two of their objective tokens at least 12" from their home edge, with each token at least 14" away
+
+from any other of their objective tokens. Starting on the End Phase of Turn 3 if no enemy unit is within 12" of your
+objective tokens during the End Phase, and at least one of a player's units is within 6" of the same objective token, that
+player scores 2 victory points. Players can score for both of their objective tokens each End Phase, for a maximum of
+5 victory points per turn.
+
+King of the Hill
+     Each player places one token within 3" of the center of the play area. Each player also places two secondary
+
+
+objective tokens at least 12" from their home edge, with each token at least 18" away from any other of their objective
+tokens. Starting on the End Phase of Turn 3, if no enemy unit is within 8" of your secondary objective token during the
+End Phase, and at least one of a player's units is within 6" of their secondary objective token, that player scores a
+victory point. The center objective token is worth three victory points.
+
+Objective Raid
+The player places their three tokens at least 21" from their home edge, with each token at least 12" away from any
+other of their objective tokens. If a player's 'Mech is in base-to-base contact with one of their objective tokens in the
+End Phase, it may pick up the objective token. A non-'Mech unit must spend a full turn using standstill movement in
+base-to-base contact with their objective token to pick up the objective token in the End Phase. If a unit carrying an
+objective token is destroyed, place the objective token in place of the destroyed unit. If a player's unit with an
+objective token is in base-to-base contact with their home edge in the End Phase, the objective token is removed
+from its possession and returned to the map using the same setup instructions above, and that player scores 5
+victory points.
+
+Reconnaissance
+     The player must give the opposing player 6 small and/or medium buildings along with their three objective tokens.
+
+The opposing player places these buildings in addition to any other terrain they get to place and places the three
+objective tokens in three separate buildings. If the tokens cannot be hidden within the buildings, the opposing player
+must note somewhere which buildings are the objectives. These buildings must be placed at least 12" from either
+player's home edge, within 12" of the center of the play area and at least 2" away from each other. The player with the
+Reconnaissance objective must scan each of the buildings to determine which are the objective.
+
+     To successfully scan a building, an Attacker unit must either end its Movement Phase in base-to-base contact with
+the building and spend the Combat Phase scanning (in which case the unit cannot make any weapon attacks of its
+own), or by coming within range of any active probes it carries (including LPRB, PRB, BH, or WAT specials) and making
+a successful scanning "attack" against the building (use the standard weapon attack rules for this scanning "attack",
+including modifiers for range, attacker's movement, and intervening terrain, but ignore the building's immobile target
+modifier). If hostile ECM capable of blocking the active probe type used for such a scan is within range to do so, the
+scan will fail automatically. If a building is successfully scanned, the opposing player reveals if the building contains an
+objective token.
+
+     If a building is destroyed for any reason before an objective hidden within can be revealed, the opposing player
+must also reveal if it's an objective, but the Reconnaissance player only receives victory credit for the now destroyed
+objective if the building was destroyed by their opponent.
+
+     Each successfully scanned and revealed objective is worth 5 victory points.
+
+DEPLOYMENT
+
+     After the objective has been determined, the players now deploy their forces.
+     Most deployments then specify a zone where each player can deploy their units. The initiative winner deploys the
+first unit, then the initiative loser, alternating until all units have been deployed. If there are unequal numbers of units
+for the two sides, use the unequal numbers of units rule from movement to determine the number of units each side
+must deploy. Units must be deployed so that at least some part of the unit's base is overlapping the deployment zone.
+     If the player has units and there is no legal space in the deployment template for them to be placed, the extra units
+are not used in this game.
+     Units may be deployed with any facing desired, and can be declared mounted on transports, towed by other units,
+or elevated (if unit has VTOL movement type) up to 12" as part of Setup. To be declared mounted on a transport, the
+transport to be mounted must already be deployed. Any choices that can be made for a unit in the End Phase may be
+selected as the unit during deployment (see Stealth p. XX, ECM/ECCM p. XX). C3 networks need to be designated
+during deployment as well (see p. 82).
+     The Moving template starts with no units deployed. Instead, units begin play off the battlefield, and enter the
+battlefield area only during the first turn from their home edge. Units must declare their status (see paragraph above)
+during deployment, and they enter the battlefield in that state.
+
+
+   Beta Testers
+
+     Thank you to all that took the time to respond to the feedback request! Omar Bailey, Tim Bradfield, Zach Caschetta,
+Brian "Davion" Critchley, Red Rick Dias, Nicholas Daniluk, Filkin, John Hansen, Heath Holloway, Jordan Johnson,
+William E. Karnesky, Kirk Lanciani, Colton Mercer, Normie, Andrew Piotrowski, Damien Ramirez, Jim Ripley, Phil
+Schmidt, Tom Stanley, Rob Thomas, Mike Tunez, Kris VanVelding, Gage Verronneau.

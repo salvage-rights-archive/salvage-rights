@@ -1,0 +1,212 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/The_Periphery/guillotine_glt-14a.htm
+WAYBACK CAPTURE: 20020224035327
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_the_periphery_guillotine_glt_14a_htm_20261219.html
+TITLE: Guillotine GLT-14A
+
+BattleMech Technical Readout
+Type/Model: |
+Guillotine GLT-14A |
+Tech: |
+Inner Sphere / 3060 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+70 tons |
+Chassis: |
+Crucis-I Endo Steel Standard |
+Power Plant: |
+280 VOX Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+4 Anderson 398 Standard Jump Jets |
+Jump Capacity: |
+120 meters |
+Armor Type: |
+Ulston Prime Standard |
+Armament:
+4 Diverse Optics Type ER Medium Lasers
+1 Diverse Optics Type 30X ER Large Laser
+1 Generation Streak SRM 6
+Manufacturer:    Pinard Protectorates Limited
+Location:    Pinard / TC (PPL)
+Communications System:    StarLink 955G
+Targeting & Tracking System: Pulsar Tri-X
+Overview:
+The Guillotine is a venerable design. Commissioned in 2499, the 'Mech has seen action in every major Star League Defense Forces action. The Guillotine was the standard heavy 'Mech for generations, working with companies of Griffins to provide heavy firepower. As time passed, however, technological improvements made bigger and bigger 'Mechs possible. Though still a capable design, the Guillotine is no longer as common as in ages past.
+When heavier assault 'Mechs came into existence, the Guillotine's role changed from that of line trooper to raider. Few of the newer, heavier 'Mechs could match the maneuverability and staying power of the Guillotine, which is why it remained in production, despite being under-armed compared to other 'Mechs.
+Capabilities:
+New Guillotine pilots are often surprised by the 'Mech's nimbleness. Despite carrying twelve tons of armor, the 'Mech moves with considerable ease. The four jump jet nozzles can propel the Guillotine 120 meters and allow it to land with bone-crushing force. The pilot's command chair is specially designed to compensate for the force of these landings.
+The Guillotine's primary weapon is the left-arm-mounted Sunglow Large Laser, backed up by four ExoStar II Medium Lasers, one on each side of the torso and two mounted on the right arm. These energy weapons give the 'Mech a good cutting force, but they do not give the 'Mech the punch of other heavy 'Mechs. Though the Sunglow is a dependable weapon, occasional problems may arise with the power cables leading from the chest to the arm. As the cables pass through the shoulder, they run near the surface of the underarm and may bind when the 'Mech raises its left arm over its head. Experienced pilots know to lower the arm and try again, but rookies sometimes attempt to force the line, snapping the feeds in the process and rendering the 'Mech's most potent weapon inoperable. The repair is also costly and time-consuming, as each severed cable must be completely rerun from chest to forearm.
+When originally installed, the medium lasers were considered the cutting edge of technology, though now they are quite common. Each laser has two components, the power-supply unit in the heart of the Guillotine and the fire-control system in the barrel. Eight pairs of fiber-optic cables carry power to the firing mechanism. The system has an excellent combat survival rate because the bulky power supply, normally the first casualty, is well hidden.
+The secondary weapon system is the Coventry-6 short-range missile system and CASE. Located in the center torso, the SRM provides back-up armament. As with many add-ons, the system had several annoying glitches, most of which were repaired early in the 'Mech's career. Some, however, persist to this day. The most serious is the arming regulator. For unknown reasons, the system sometimes fails to arm missiles five and six. An erratic problem, the cause of the failure has never been traced, despite a complete redesign of the arming system and countless hours of computer diagnoses. Because the occurrence of the problem is irregular, it has not stopped the production of the Guillotine, nor has it significantly decreased its usefulness.
+The Cellular Ammunition Storage Equipment protects the Guillotine's internal systems, should the stored missiles detonate. Lining the missile storage compartment with additional Ferro-Fibrous plating minimizes damage to other components.
+Type/Model: |
+Guillotine GLT-14A |
+Mass: |
+70 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+107 pts Standard |
+0 |
+7.00 |
+Engine: |
+280 |
+6 |
+16.00 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+4 |
+|
+|
+Heat Sinks: |
+18 Double [36] |
+21 |
+8.00 |
+(Heat Sink Loc: 1 LA, 1 RA, 3 LT, 2 RT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA+LA |
+13 |
+.00 |
+Armor Factor: |
+217 pts Standard |
+0 |
+14.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+22 |
+32 |
+|
+Center Torso (Rear): |
+|
+12 |
+|
+L/R Side Torso: |
+15 |
+22/22 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+11 |
+22/22 |
+|
+L/R Leg: |
+15 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 ER Medium Lasers |
+RA |
+10 |
+|
+2 |
+2.00 |
+1 ER Large Laser |
+LA |
+12 |
+|
+2 |
+5.00 |
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 Streak SRM 6 |
+CT |
+4 |
+15 |
+3 |
+5.50 |
+(Ammo Loc: 1 LT)
+1 ER Medium Laser |
+HD |
+5 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+4 Standard Jump Jets: |
+|
+|
+|
+4 |
+4.00 |
+(Jump Jet Loc: 1 LT, 1 RT, 1 LL, 1 RL)
+TOTALS: |
+|
+36 |
+|
+63 |
+70.00 |
+Crits & Tons Left: |
+|
+|
+|
+15 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+6,880,184 C-Bills |
+Battle Value: |
+1,596 |
+Cost per BV: |
+4,310.89 |
+Weapon Value: |
+2,258 / 2,105 (Ratio = 1.41 / 1.32) |
+Damage Factors:     |
+SRDmg = 33; MRDmg = 14; LRDmg = 2 |
+BattleForce2: |
+MP: 4J,    Armor/Structure: 5/5 |
+|
+Damage PB/M/L: 5/4/1,    Overheat: 0 |
+|
+Class: MH,    Point Value: 16 |

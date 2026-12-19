@@ -1,0 +1,203 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/pictures/simons_pictures/rubinskys_renegades/rifleman_rfl-rrucap.htm
+WAYBACK CAPTURE: 20020702010949
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_pictures_simons_pictures_rubinskys_renegades_rifleman_rfl_rrucap_htm_20261219.html
+TITLE: Rifleman RFL-RRCUAP
+
+BattleMech Technical Readout
+Type/Model: |
+Rifleman RFL-RRCUAP |
+Tech: |
+Inner Sphere / 3058 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+60 tons |
+Chassis: |
+Standard |
+Power Plant: |
+240 Pitban Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 km/h |
+Jump Jets: |
+4 Standard Jump Jets |
+Jump Capacity: |
+120 meters |
+Armor Type: |
+Standard |
+Armament:
+11 Medium Lasers
+1 Guardian ECM
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Rifleman RFL-RRCUAP |
+Mass: |
+60 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+99 pts Standard |
+0 |
+6.00 |
+Engine: |
+240 |
+6 |
+11.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 |
+|
+|
+Jumping MP: |
+4 |
+|
+|
+Heat Sinks: |
+17 Double [34] |
+24 |
+7.00 |
+(Heat Sink Loc: 1 LA, 1 RA, 3 LT, 3 RT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+201 pts Standard |
+0 |
+13.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+20 |
+28 |
+|
+Center Torso (Rear): |
+|
+12 |
+|
+L/R Side Torso: |
+14 |
+20/20 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+10 |
+20/20 |
+|
+L/R Leg: |
+14 |
+28/28 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 Medium Lasers |
+RA |
+6 |
+|
+2 |
+2.00 |
+2 Medium Lasers |
+LA |
+6 |
+|
+2 |
+2.00 |
+3 Medium Lasers |
+RT |
+9 |
+|
+3 |
+3.00 |
+3 Medium Lasers |
+LT |
+9 |
+|
+3 |
+3.00 |
+1 Guardian ECM |
+CT |
+0 |
+|
+2 |
+1.50 |
+1 Medium Laser |
+HD |
+3 |
+|
+1 |
+1.00 |
+4 Standard Jump Jets: |
+|
+|
+|
+4 |
+4.00 |
+(Jump Jet Loc: 2 LL, 2 RL)
+TOTALS: |
+|
+33 |
+|
+68 |
+60.00 |
+Crits & Tons Left: |
+|
+|
+|
+10 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,587,200 C-Bills |
+Battle Value: |
+1,579 |
+Cost per BV: |
+3,538.44 |
+Weapon Value: |
+2,370 / 2,370 (Ratio = 1.50 / 1.50) |
+Damage Factors:     |
+SRDmg = 42; MRDmg = 7; LRDmg = 0 |
+BattleForce2: |
+MP: 4J,    Armor/Structure: 5/5 |
+|
+Damage PB/M/L: 7/6/-,    Overheat: 0 |
+|
+Class: MH,    Point Value: 16 |
+|
+Specials: ecm |

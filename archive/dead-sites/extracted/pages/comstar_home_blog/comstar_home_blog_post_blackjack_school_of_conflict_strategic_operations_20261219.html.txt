@@ -1,0 +1,210 @@
+SOURCE: https://comstar.home.blog/2024/07/07/blackjack-school-of-conflict-strategic-operations/
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_post_blackjack_school_of_conflict_strategic_operations_20261219.html
+TITLE: Blackjack School of Conflict Strategic Operations – ComStar
+
+Skip to content
+ComStar
+BattleTech A Game of Armoured Combat
+Menu
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Blackjack School of Conflict Strategic Operations
+Posted on July 7, 2024 July 9, 2024 by Stuart Marsh
+Welcome to this new semester at the Blackjack School of Conflict. We’d like to thank our sponsors and patrons the Alyina Mercantile Guild for funding our new courses and we’d like to welcome the Officers here who have come from across the InnerSphere.
+In this session we’ll be looking at the concept of Strategic movement of forces. What’s the difference between Tactical and Strategic movement? Tactical movement is the movement of units and forces once you’ve engaged the enemy in battle, while strategic movement is the movement of forces on in the larger theatre of combat before you engage the enemy.
+In large multi formation battles, you can lose the war before you’ve even fired the first shot by not achieving local strategic supremacy, and by not having an awareness of the location and composition of the enemies’ forces.
+Standard Strategic Movement
+The idea of Standard Strategic Movement (SSM) was first coined by the SLDF Divisions. This SSM is based on the speed of move heavy BattleMechs and tanks at just over 40 km/h, but in reality the actual SSM rate is calculated at about 20 km/h. Why so slow? Because most terrain isn’t flat, taking into account lightly forested terrain, rolling hills etc most BattleMechs in reality only will make about 20 km/h.  In addition to this, the formation is not in constant motion, there are frequent pauses to check the terrain, to check navigation/direction and to ensure that all the formation is accounted for.  SLDF doctrine was that the standard division would cover about 100 km in a day based on forces being in motion for roughly 5-6 hours per day. Formations including Assault Mechs or slower vehicles like the Long Tom Mobile Artillery Carriage would of course move slower.
+Formations
+The composition of most multi-role companies used in today’s actions usually consists of a Recon Lance, a Fire Lance and a Battle lance mostly consisting of Juggernauts, Brawls, Snipers or Missile Boats. Although the below sections discuss mostly BattleMechs, a variety of vehicles can also fulfil these roles.
+Recon Lance
+These formations consist of fast moving mostly light units, the role of this Lance is twofold.  Scouts move well in advance of the formation, often acting independently.  They will advance to a target area of operations, collect intel and the fall back. The Locust, Mercury, Ostscout and Dasher are all idea in these roles.
+Recon BattleMechs, are indented to act as a “Recon Screen” in the front and to the rear of a formation, detecting the presence on the enemy and increasing the company’s detection radius. The detection radius is the area in which the company can expect to detect an enemy formation. Failure of has a large detection radius will result in formations being ambushed of attacked at close range. Standard doctrine is to have 4 Recon Mech’s.  One directly in front of the formation, one each on the left and right flank, and one in the rear – whose function is to detect enemy pursuit or shadowing manoeuvres. These units usually operate at least 2-5 km away from the main formation. If the enemy is detected, they assess the strength of the formation, report back by coms and collapse back to the main formation.
+At times when the recon elements of two forces meet they will engage in a recon battle. These fast-moving skirmishes don’t usually last long, as the recon ‘Mechs role is not to win tactical superiority but to report back and achieve strategic awareness. Some ‘Mechs are however especially good at recon battles, including the Jenner, Phoenix Hawk and Kit Fox.
+Fire Lance
+The Fire Lance is usually made up of Medium  Skirmisher  or  Striker  BattleMechs that move faster than the Standard Strategic Movement.  The most famous of these are the Shadow Hawk and Wolverine. Many clan BattleMechs such as the MadCat and Vulture have the movement profile and weapon loadout to be considered a Skirmisher, which is a very scary concept! The role the Fire Lance is, once the enemy has been detected, to move up and skirmish at range (usually between 270-360 meters) and harass the enemies’ advice, while not becoming fully engaged. This will delay the enemy for long enough for the heavier forces to arrive.  Once the heavier forces get into range the Striker/Cavalry Lance can flank the enemy moving behind the enemy lines towards the enemies vulnerable rear if possible. Obviously, the enemies own Fire Lance formations will try to oppose this leading to fact moving highly manoeuvrable battles on the flanks in an attempt to outflank, while also screening the heavier units. The key difference between a  Striker  and  Skirmisher  is that a Skirmisher will attempt to stay at range, while a striker will move in close for a short-range attack then move away.
+Battle Lance
+The Battle Lance is the slowest formation.  These Mech’s are mostly Heavies e.g. Battlemaster, Marauder, Thunderbolts, Catapults etc, although many medium BattleMech’s such as the Hunchback, Centurion and Whitworth also fall into this category. The Battle lance often has the most variety including:
+Brawlers  – units with short range weapons who’s goal is to close as quick as possible and deliver short range salvos as well as melee attacks. E.g. Battlemaster, Hunchback
+Juggernauts  – these units are equipped with weapons at a variety of ranges, heavily armoured, slow moving and designed to punch through enemy lines e.g. Atlas
+Snipers  – primarily armed with long range weapons, these units stay back an engage at range. E.g. Awesome
+Missile Boats  – Similar to the sniper role, but with the additional function of indirect fire support using Recon/Scout units as spotters.
+Battalion Level Formations
+A Battalion consists of 3 companies, which often in modern warfare act as independent formations each with a Recon, Fire and Battle Lance. In the days of the SLDF it was often the case that a whole Company would be dedicated to each role, scaling up the above mentioned strategic movement to the Battalion Level.  Most mercenary companies don’t operate in this way, preferring to keep their companies independent, but lager house regiments often are modelled in this way. The disadvantage of this is that each company can’t operate independently and the force can’t easily be split into independent company level formations to achieve different objectives.
+Additional Formation Elements
+Mechanised Infantry
+Mechanised Infantry are classed as any Infantry that are transported inside powered vehicles. This has come to mead various types including Squads of Troopers in small 5-6 ton vehicles, to Infantry being transported in larger vehicles e.g. Maxims, Goblins, Karnovs, but also now includes infantry in powered Battle Armour e.g. Elementals, Achillies, Longinus, either riding in transports or carried by OmniMechs.
+Mechanised Infantry often attached to Fire Lances and Recon Lances to allow them to be deployed into forward positions quickly, engage the enemy and then be extracted.
+Mechanised Infantry attached to Battle Lances often act as screens and additional fire support to heavier BattleMechs, as well as guarding their rear against faster moving units.
+Artillery
+Thumper, Sniper and the dreaded Long Tom all are available through mobile vehicles (although sometimes slow moving), or towed by Motorised or Mechanised Infantry. Some artillery systems are even mounted on BattleMechs, and can even be mounted on Spheroid DropShips. The most versatile artillery system is the Arrow IV system which can use a variety of ammo types from smoke, to inferno, to the feared TAG/homing missile system.
+When moving strategically, artillery pose a problem. Being often slow (especially the Long Tom) they can slow strategic movement to a crawl. Commanders will need to decided if they: 1) Deploy the artillery in an artillery park several km from the battle – leading to longer flight times and the need to leave security to protect it. 2) Deploy it close to the front line 1-3 km away, leading to short flight times, but making it vulnerable to breakthrough attacks to the rear. 3) Bring it onto the battlefield – usually this is only done with BattleMechs such as the Catapult CPLT-C3/5 Arrow IV system or with the more mobile Thumper Cannon and is not suitable for slow moving lightly armoured Long Time Mobile Carriages.
+Against strategic targets (e.g. weapon emplacements, power generators etc) or landed DropShips artillery is devastating and has only has three counters – counter battery fire from enemy artillery, air strikes, or fast-moving cavalry raids by vehicles or Mechs.
+Baggage Train and Logistics
+The “Baggage train’ is often defined as those vehicles who support the company but don’t engage directly in combat. This includes Mobile HQ’s, M.A.S.H. units, ammunition carriers, Mech recovery vehicles, coolant trucks as well as general transport vehicles carrying armour and spare parts. It also includes APC’s to carry technical crews to deal with the aftermath of the battle.
+When it is clear that a battle is about to begin the call of “Baggage to the rear” is a time honoured one, in which the support vehicles move behind the lines. While it generally is part of the articles of war that these non-combat units are not to be targeted (although ammunition transports are usually considered fair game) – there have been many times where a bloodthirsty enemy unit has broken through to the rear and attacked the mostly helpless baggage train, killing technical crew and destroyed vital supplies.  The Jade Falcons under Malvina Hazen’s command was infamous for these tactics. If a situation does arise where a baggage train comes under attack, it is standard practice for their unconditional surrender, usually without a shot fired (maybe the odd tyre blown out). The valuable technical crews are then often ransomed back to their mercenary company, or even offered a new job!
+Mercenary units that perform such actions run the risk of being barred from hiring halls, and the new Clan Sea Fox mercenary guild has already acted the blacklist such mercenary brigands.
+You might ask, given the risks why keep the baggage train with the company? In some situations, baggage are left behind in secured areas, but the leaves the company without access to vital supplies, logistical support and medical staff. It also requires additional forces to act as security for them.
+Although the baggage train can carry a great deal, it’s often only enough to resupply a company after a single battle, after which the baggage train and/pr company will need to resupply via a supply cache. These are often carried on the units DropShips. When the baggage train travels from the company to the supply cache it is at its most vulnerable if unguarded and may come under attack.
+As the saying goes, boys study tactics, men study strategy and generals study logistics.
+Air Power
+Often companies of BattleMechs are supported by a wing of 2 aerospace fighters.  These fighters are deployed to escort the DropShip from orbit to the surface, but once the DropShip has landed they can perform several different rules.  As all AeroSpace fighters have VTOL capabilities they can land easily with the DropShip and resupply.
+Overflight Recognisance
+AeroSpace fighters often fly above the engagement ceiling beyond the rand of ground attack and use high powered look down radar, infrared and optical cameras to identify enemy units and ascertain their location. It is hard to hide the heat output from the fusion engines of a company of BattleMechs stomping through the undergrowth! These overflight operations can be defeated by cloud cover or by enemy fighters flying CAP (Combat Air Patrol). In rare cases the AeroSpace fighter may descend below the cloud cover, but this runs the risk of engagement by anti-air assets.
+AeroSpace fighters can even act as satellites by launching into geostationary of low orbits, although only for short times due to the supplies need by the pilot.
+Conventional aircraft including unmanned drones carried in the holds of DropShips are often assembled upon landing and launched to carry out such roles, one common example is the Boomerang which is able to take off on very short runways including most flat terrain and often civilian roads.
+Search and Rescue
+AeroSpace fighters can undertake Search and Rescue missions (most have enough space for a passenger) but most often the AeroSpace unit will be confined to searching and once an EVAC is located a SAR VTOL or fast-moving hover vehicle can be dispatched. Of course SAR activities can be undertaken to find enemy combatants that have ejected and capture them for interrogation or ransom (or just to salvage their hardware). The mercenary charter and articles of war prohibit the targeting of ejected pilots, but war crimes do happen…
+Strike Missions
+AeroSpace fighters can be directed to engage enemy ground forces directly, typically via bombing missions. High altitude bombing is the safest but least accurate, but AeroSpace Pilots often use dive bombing tactics to place their munitions on target, although at greater risk from anti-air assets. The most risky attacks are strike and strafing attacks which leave the AeroSpace fighter very vulnerable to ground fire from all sources (bar short range infantry attacks). Strike missions are therefor usually reserved for situations where air-superiority has been achieved, attacked on lightly armed vehicles such as ammo trucks.
+In tactically difficult situations calling in an air strike on a key unit or structure (such as a power generator or weapons emplacement) can tip the battle, even though it is at great risk for the pilots.
+Low altitude strike missions allow for the AeroSpace fighters to fly undetected by ground radar, although they can be detected via look down Radar on satellites or AeroSpace fighters on Combat Air Patrol.
+Combat Air Patrol (CAP)
+This mission profile involves flying aircover over a certain area, allowing rapid response to either enemy air assets or a quick response to requests for strike missions on vital targets. Most AeroSpace fighters can last from 4-6 hours on CAP before refuelling.
+Fast Response
+This is when AeroSpace assets are either grounded or awaiting in orbit.  Neither of this required fuel expenditure, so the AeroSpace assets can remain on standby ready to respond. For grounded units this does rely on a RADAR system to spot the enemy units, or another AeroSpace fighter on Combat Air Patrol. Fast response units can either be launched from the ground or from AeroSpace luachers, which enable the fighters to reach higher velocities quicker than taking off via VTOL.
+DropShip Support
+As you know DropShips come in two types Aerodyne and Spheroid.
+Aerodyne DropShips can be used in any of the above roles, although the loss of a DropShip from ground fire is far more significant and costly than an AeroSpace fighter. Assault DropShips are particularly deadly due to their high amount of weaponry and one Assault DropShip can decimate a company of BattleMechs in strike and strafing runs.
+Spheroid DropShips make poor fighter craft, and generally Spheroid DropShips like the Union either go up, or down, although in reality they can perform a slow sideways drift while hovering in VTOL mode. Although they can fire their weapons and AeroSpace fighters while dropping or rising, they are easy targets and very vulnerable, hence the importance of air cover.
+Where DropShips true strength lies is in transporting formations. Aerodyne DropShips have the capacity to fly like regular fighters and so can fly under RADAR coverage allowing them to surprise targets. Their weakness is their lack of ability to land without a suitable runway, as yes before you say anything – the holovids often show Leopard Class Dropships hovering and landing using their main drive.  This is nonsense, and while it is possible, will result in the Aerodyne DropShip melting its landing gear, or having to land “belly down’ with no gear, neither of which is ideal.
+Both Aerodyne and Spheroid DropShips can hover over targets and deploy units for combat drops. This can be anywhere from orbit or high altitude (requiring re-entry pods), to low altitude (even 50 meters off the ground) – which only requires the BattleMechs have Jump Jets to deploy (or strap on jump packs), or parachutes, often used for vehicles and infantry. It’s important to realised that hovering DropShips and falling BattleMechs make great target practice for enemy aerospace assets (as infamously the Nova Cats found at Tukayyid!).
+The Spheroid DropShips true strength is when it lands and acts as a mobile base and fire support platform. Due to the communications equipment on board, the bridge of a DropShip makes for a great command centre equal to that of a Mobile HQ. The extra fire support can be enough to deter even company level formations from engaging, but they are vulnerable to artillery strikes. Aerodyne DropShips can fire when grounded but their fire is limited in direction.
+Spheroid DropShips will often keep the engines on hot standby so if needed they can dust off within 60 seconds, and retreat to orbit where they will be safer, or another location.
+The deployment of DropShips into their field is not without risk. Spheroid DropShips may bitch a landing on soft ground, damaging landing struts or even crashing. The destruction of a DropShip causing the formation to be marooned on the planet is the worst outcome.
+Lastly, many DropShips can carry a large amount of cargo. Unions have quite limited cargo, just enough for limited resupply, but other DropShips such as the Mule carry enough cargo to support a war effort for years! This is why many forces have combat DropShips to carry units and a support DropShip to carry supplies. Although the best way to carry units into battle is in a dedicated bay (which includes quarters for the technicians and pilots), often units are packed in standard cargo holds. This does require a greater amount of time to unpack and deploy them, than simply walking out of a Mech Bay.
+Suborbital Hops
+Both DropShips and AeroSpace fighters (but not conventional fighters) can reach anywhere on a planet in a quick time. It takes 10 minutes for either to reach a low orbit from the ground. Once in orbit they AeroSpace asset can reach any point withing 50 minutes and the insert into the atmosphere, landing withing 10 minutes. This enables AeroSpace fighters and DropShips carrying BattleMechs to quickly redeploy either to surprise an enemy, or to respond to an enemy that has just arrived. Forces on raiding missions know that they have less than 1 hour to land, capture the objectives and dust off before another DropShip arrives from the other side of the planet carrying a world of hurt in its Mech Bays.
+AeroSpace Logistics
+While DropShips produce thrust via their main fusion drive and carry more than enough enough reaction mass for reaction control thrusters, AeroSpace fighters use more fuel for their RCT systems, although their main drive is still fusion based. Therefore, a DropShip carrying AeroSpace fighters will need to carry additional fuel for the fighters, on a local supply will need to be found. Life support systems can be recharged on board using electrical systems to split water into hydrogen and oxygen.
+Rest and Repair
+At times it will be necessary for formations to stop, rearm, repair and in some cases sleep and rest up (especially after forced marches). These are the times when a formation is most vulnerable. It takes at least 2-3 minutes for a Mech Warrior to go from downing some food, to being in their Mech’s cockpit ready to fight. When deciding to rest and repair its essential the formation deploys at least 1 Lance on patrol, this will allow for the warning to be raised if an attack occurs. Light or Medium lances are often used for this, as they can fall back once they detect an enemy. Heavier lances might detect the enemy, but can then become isolated and over-whelmed (the enemy gains local strategic superiority) before relief can arrive. At night its often the case that lances will take shifts, allowing each lance to get some shut eye before the next day. Night attacks are risky but can be devastating to unprepared formations. Infantry sentires carrying mobile seismographs can often detect approaching BattleMechs.
+Stealth and Ambush
+While its hard to miss a 10-12 meter tall BattleMech, there are measure that forces can take to obfuscate their units.
+The Capellan developed Stealth Armour System sheds the heat from BattleMechs so effectively that the force of moving BattleMechs will not appear on the infrared sensors of AeroSpace or Satellite observation platforms, allowing formations equipped with these to move “stealthily”. Void systems and null signature systems (such on the Chameleon) are also reported to be effective in keeping BattleMechs undetected.
+When resting it is common to throw camouflage netting over units that are powered down. These nets can be packed away to pit in cockpits, but require time to deploy. They also will not defeat mag-scans.
+Pits, mine shafts, heavy forests, buildings and even water can be used to hide units, even from mag-scans. This allows for a true ambush situation, where a BattleMech can emerge from concealment and surprise the enemy. Active Probes are sensitive enough to detect concealed BattleMechs, Vehicles or ProtoMechs but struggle against the BattleArmour and Infantry.
+While laying an ambush can feel like an effective way to engage the enemy at a decisive advantage, it only works if the enemy comes to you. If they simply go around you, the ambush is for nothing. A common tactic is to bait the enemy with a fraction of the force, which the rest of the force is concealed in hidden deployment. This is wear effective scouts/recon units are invaluable as they can discover potential ambushes, and hopefully escape, although some commanders approach to ambushes is to simply form up the heavy and assault BattleMechs and walk into the ambush – a tactic that I would not recommend.
+Once the ambush is sprung, ECM can block radio/microwave communications, but most BattleMechs do have LoS laser/optical communications for such situations.
+Summary
+When MechWarriors first get into a Mech, their thoughts are all about engaging in glorious combat against other BattleMechs. When a Lieutenant first gets their stripes, they worry about staying in formation, covering each others backs and statying on mission. As Captains, Majors or Generals, you need to see the larger picture. How you get to and from a battle is sometimes the decided factor in victory or defeat, and running out of ammunition on the battlefield is an embarrassing way to die…
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like Loading...
+Related
+Categories: Uncategorized
+Leave a Reply Cancel reply
+Name
+Email
+Website
+Δ
+Published by Stuart Marsh
+View all posts by Stuart Marsh
+Post navigation
+Previous Operation Tripwire
+Next MERCENARY Missions
+Follow ComStar on WordPress.com
+Follow Us
+Facebook
+Categories
+Categories
+Select Category
+AlphaStrike
+Battle Report
+BattleReview
+BattleTech: Mercenary Company
+Campaign Operations
+Chaos Campaign
+Era Report
+Faction guide
+Fiction
+Force Building
+Gallery
+House Rules
+How to…
+Ilclan
+MegaMek
+Mercenaries
+Narrative Event
+Online
+Operation
+Rules
+Scenarios
+Tactics
+The Battle of Tukayyid
+Timelines
+Tools
+Touring the Stars
+Tournament
+TRO
+Turning Point
+Uncategorized
+Category Cloud
+AlphaStrike Battle Report BattleReview BattleTech: Mercenary Company Campaign Operations Chaos Campaign Era Report Faction guide Fiction Force Building Gallery House Rules How to... Ilclan MegaMek Mercenaries Narrative Event Online Operation Rules Scenarios Tactics The Battle of Tukayyid Timelines Tools Touring the Stars Tournament TRO Turning Point Uncategorized
+Strategos Level 3
+Strategos Level 3
+Create a free website or blog at WordPress.com.
+Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here:
+Cookie Policy
+Comment
+Reblog
+Subscribe
+Subscribed
+ComStar
+Sign me up
+Have a WordPress.com account? Log in now.
+ComStar
+Copy shortlink
+View post in Reader
+Manage subscriptions Sign up Log in
+Report this content
+Collapse this bar
+Loading Comments...
+Write a Comment...
+Email (Required)
+Name (Required)
+Website
+%d
+Create your own website, free on WordPress.com. Create your own website.
+Start free

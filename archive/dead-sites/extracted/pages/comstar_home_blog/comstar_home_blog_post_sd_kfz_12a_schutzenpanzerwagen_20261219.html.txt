@@ -1,0 +1,184 @@
+SOURCE: https://comstar.home.blog/2023/08/18/sd-kfz-12a-schutzenpanzerwagen/
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_post_sd_kfz_12a_schutzenpanzerwagen_20261219.html
+TITLE: SD-KFZ 12A Schützenpanzerwagen – ComStar
+
+Skip to content
+ComStar
+BattleTech A Game of Armoured Combat
+Menu
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+SD-KFZ 12A Schützenpanzerwagen
+Posted on August 18, 2023 by Stuart Marsh
+Description
+The Schützenpanzerwagen (SPW) was designed and produced in record time by Defiance Industries for the LCAF in response to the joint operations training with the AFFS in 3022 in the run up to the launch of Operation GÖTTERDÄMMERUNG in 3028.
+The LCAF Marine Corp, required a rugged Infantry transport for a platoon of foot or jump marines that could also act as a medium tank to support combined forces actions, allowing the vehicle to engage both enemy tanks and infantry.
+At 50 tons the SPW is also able to deploy in the Light Vehicle bay of DropShips and is planned to be attached to a Battalion of Marines (3 Companies/12 Platoons) for planetary invasions onboard a Condor DropShip.
+Weapons and Equipment
+The SPW is built with common off the shelf components making it easy to support in the logistics train. It has a standard crew of 4, 1 diver, gunner, 1 loader and 1 commander.
+Its primary weapon is a Turret mounted 55mm smooth bore Auto-cannon/5, which has seen centuries of service on the Vedette Medium Tank. Able to engage Tanks at effective ranges of 540m it can also be loaded with smoke rounds conceal infantry, or flak rounds to target VTOL’s and aerospace assets. The shorter barrel length, compared to the Vedette does lead to slightly less accuracy a long range.
+The SPW also includes a turret mounted support machine gun for infantry operations. This support MG has a unique feature in that it can be detached in under 30 seconds from the SPW’s Turret and turned into a man portable support weapon for infantry squads.
+The SPW is protected by an impressive 10 tons of armor to fully protect the SPW and its cargo. This comes at the price of a low powered InterCombust 150 ICE engine (also used in many Armored transport vehicles) which has a maximum flank speed of 54 km/h, slower than most heavy or medium Lyran BattleMech or tank formations. Lyran commanders have pointed out that this is acceptable to most Lyran Battalions as it moves as fast as an Atlas. The SPW’s tracked automotive system also allows it to traverse uneven terrain much better than wheeled APC’s and is much more durable in combat than hover APC’s.
+The SPW features a spacious 4 ton infantry compartment, able to accommodate a full platoon of foot or even jump infantry. A single offloading ramp at the rear of the SPW lowers to allow troops to disembark from the rear while covered by the SPW. One criticism of this design is that the armor on the rear of the SPW is particularly weak due to this egress point.
+The SPW also includes 1 ton of dedicated cargo space. Originally designed to carry supplies and combat rations to support the platoon in extended manoeuvres, this cargo space is often used in high intensity combat for the storage of another 1 ton of AC ammo, although this ammo needs to be manually moved from the cargo area to the ammo loading area to be used.
+The most unique feature of the SPW is its Life-Line Environmental Sealing and Support System LESASS. This enables the vehicle to transport troopers in relative comfort through hostile environments from deserts, to tainted atmospheres and even the surface of atmosphere-less moons and asteroids.
+This rugged and versatile Infantry Fighting Vehicle is set to fill an important role in the LCAF Marines
+Quirks: Limited Accuracy (Long) [+1 to hit at long ranges). Rugged. Easy to Maintain.
+Variants
+SD-KFZ 12C – A command variant, the 12 C uses the 1 ton of cargo space and 1 ton of infantry space to install 2 ton of communications equipment, allowing for an excellent command and control platform. (Quirk – Command Vehicle)
+SD-KFC 12AMP – A fully amphibious version, the 12AMP replaces the 5 tons LESASS Enviroseal system with the equipment needed for a full Amphibious operations system allowing it to move using a water jet system at 4 km/h even in deep water
+Product Information
+Manufacture – Defiance Industries
+Production Year – 3022
+Mission – Infantry Fighting Vehicle
+Type – Tracked
+Cost –
+Technical Specifications
+Mass – 50
+Armor – ProtecTech 6
+Engine – InterComBust 150
+Speed – 54 km/h
+Crew – 4
+Communications System – ComStar Rover
+Heat Sinks – None
+Armamen t
+-1 x A/C 5 (1 ton ammo)
+-1 x Machine Gun (1 ton ammo)
+TRO:
+Motive Type : Tracked
+Engine: 150 ICE
+Cruise: 3 MP
+Flank: 5 MP
+Armou r (160 – 10 tons)
+Front: 40
+L/R Side: 33
+Rear: 20
+Turret: 34
+Weapons and Equipment
+A/C 5 (Turret)
+Ammo (A/C 5) 20 (Body – 1 ton)
+Machine Gun (Turret)
+Ammo (MG) 200 (Body – 1 ton)
+Full Environmental Sealing (5 tons)
+Infantry Compartment – 4 tons
+Cargo Compartment – 1 Tons
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like Loading...
+Related
+Tags: Vehicles Categories: TRO
+Leave a Reply Cancel reply
+Name
+Email
+Website
+Δ
+Published by Stuart Marsh
+View all posts by Stuart Marsh
+Post navigation
+Previous A Mercenary Life
+Next Bad Moon Mercenaries: Operation GUERRERO
+Follow ComStar on WordPress.com
+Follow Us
+Facebook
+Categories
+Categories
+Select Category
+AlphaStrike
+Battle Report
+BattleReview
+BattleTech: Mercenary Company
+Campaign Operations
+Chaos Campaign
+Era Report
+Faction guide
+Fiction
+Force Building
+Gallery
+House Rules
+How to…
+Ilclan
+MegaMek
+Mercenaries
+Narrative Event
+Online
+Operation
+Rules
+Scenarios
+Tactics
+The Battle of Tukayyid
+Timelines
+Tools
+Touring the Stars
+Tournament
+TRO
+Turning Point
+Uncategorized
+Category Cloud
+AlphaStrike Battle Report BattleReview BattleTech: Mercenary Company Campaign Operations Chaos Campaign Era Report Faction guide Fiction Force Building Gallery House Rules How to... Ilclan MegaMek Mercenaries Narrative Event Online Operation Rules Scenarios Tactics The Battle of Tukayyid Timelines Tools Touring the Stars Tournament TRO Turning Point Uncategorized
+Strategos Level 3
+Strategos Level 3
+Blog at WordPress.com.
+Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here:
+Cookie Policy
+Comment
+Reblog
+Subscribe
+Subscribed
+ComStar
+Sign me up
+Have a WordPress.com account? Log in now.
+ComStar
+Copy shortlink
+View post in Reader
+Manage subscriptions Sign up Log in
+Report this content
+Collapse this bar
+Loading Comments...
+Write a Comment...
+Email (Required)
+Name (Required)
+Website
+%d
+Create your own website, free on WordPress.com. Create your own website.
+Start free

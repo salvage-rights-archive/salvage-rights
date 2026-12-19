@@ -1,0 +1,79 @@
+SOURCE: https://www.talesfromtheperiphery.org.uk/episodes/
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/talesperiphery/talesperiphery_episodes_20261219.html
+TITLE: Tales From The Periphery
+
+Skip to primary content
+Tales From The Periphery
+A UK BattleTech Podcast
+Search
+Main menu
+Home
+Episodes
+Directory
+Events
+Getting Started
+Discord
+About
+Store >
+Shop
+Cart
+Checkout
+My account
+Crown Tourney
+TO Guide
+Episodes
+Tales From The Periphery
+Episode 0
+Play Episode
+Pause Episode
+1x
+00:00
+/
+00:15:16
+Subscribe
+Share
+Amazon
+Apple Podcasts
+Spotify
+RSS Feed
+Share
+Link
+Embed
+<blockquote class="wp-embedded-content" data-secret="5503dk1Wuo"><a href="https://www.talesfromtheperiphery.org.uk/episodes/">Episodes</a></blockquote><iframe sandbox="allow-scripts" security="restricted" src="https://www.talesfromtheperiphery.org.uk/episodes/embed/#?secret=5503dk1Wuo" width="500" height="350" title="&#8220;Episodes&#8221; &#8212; Tales From The Periphery" data-secret="5503dk1Wuo" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" class="wp-embedded-content"></iframe><script>
+/*! This file is auto-generated */
+!function(d,l){"use strict";l.querySelector&&d.addEventListener&&"undefined"!=typeof URL&&(d.wp=d.wp||{},d.wp.receiveEmbedMessage||(d.wp.receiveEmbedMessage=function(e){var t=e.data;if((t||t.secret||t.message||t.value)&&!/[^a-zA-Z0-9]/.test(t.secret)){for(var s,r,n,a=l.querySelectorAll('iframe[data-secret="'+t.secret+'"]'),o=l.querySelectorAll('blockquote[data-secret="'+t.secret+'"]'),c=new RegExp("^https?:$","i"),i=0;i<o.length;i++)o[i].style.display="none";for(i=0;i<a.length;i++)s=a[i],e.source===s.contentWindow&&(s.removeAttribute("style"),"height"===t.message?(1e3<(r=parseInt(t.value,10))?r=1e3:~~r<200&&(r=200),s.height=r):"link"===t.message&&(r=new URL(s.getAttribute("src")),n=new URL(t.value),c.test(n.protocol))&&n.host===r.host&&l.activeElement===s&&(d.top.location.href=t.value))}},d.addEventListener("message",d.wp.receiveEmbedMessage,!1),l.addEventListener("DOMContentLoaded",function(){for(var e,t,s=l.querySelectorAll("iframe.wp-embedded-content"),r=0;r<s.length;r++)(t=(e=s[r]).getAttribute("data-secret"))||(t=Math.random().toString(36).substring(2,12),e.src+="#?secret="+t,e.setAttribute("data-secret",t)),e.contentWindow.postMessage({message:"ready",secret:t},"*")},!1)))}(window,document);
+//# sourceURL=https://www.talesfromtheperiphery.org.uk/wp-includes/js/wp-embed.min.js
+</script>
+Episode 0
+Feb 13, 2024 • 00:15:16
+In which Mike attempts to explain The Plan, and runs through some news and upcoming events. Useful links from the episode:
+Episode 1
+Mar 10, 2024 • 01:02:05
+In which Mike and guest Andy Dickinson of Leeds Wargames Club attempt to remember when they first met, discuss LAMs, Camospecs, running clubs and shows, as well as upcoming events including Adepticon and the English Nationals. And digress a lot … Continue reading →
+Episode 2
+Mar 31, 2024 • 00:34:26
+In which MIke gets all nostalgic for 1990’s multi-user BattleTech technology, command-line terminals and online rôle-play. Useful links: Note: I mostly edited this podcast using the AI features of the paid version of Riverside.FM. I have to say it is … Continue reading →
+Episode 3
+Apr 12, 2024 • 01:36:57
+In which Mike and Stuart Marsh discuss running games at clubs, stores and shows, community building, and decide to leave 3D printing to a future episode. Useful links
+Episode 4
+May 7, 2024 • 00:35:56
+In which Mike does a bit of shopping, plays a few games, visits a wargames show. Useful links
+Episode 5
+May 29, 2024 • 01:31:46
+In which Mike, in no particular order, gets flooded, rebuilds the web server, visits the English Nationals, has fun, sells used ‘Mechs… …and just happens to get to interview Randall and Bryn Bills! Useful links:
+Episode 6
+Jul 7, 2024 • 00:49:08
+In which Mike is late. Profuse apologise for the lateness of this episode, especially to interviewees Ed and Kendall. The interview was actually mostly recorded at the English Nationals (at the end of May), and the rest of the episode … Continue reading →
+Episode 7
+Jul 15, 2024 • 01:09:38
+In which Mike interviews BattleTech author Craig A. Reed Jr… …in a conversation that covers most of the last century-and-a-half of the history of the Inner Sphere, as well as some sound advice on how to get started writing for … Continue reading →
+Episode 8
+Aug 14, 2024 • 00:55:09
+In which Mike catches up with UK BattleTech-er and games developer Tom Lovewell (and finally figures out they probably met a lot longer ago than he originally thought!). Useful links:
+Episode 9
+Oct 8, 2024 • 00:50:19
+In which Mike looks at the various new releases coming out, and talks to Sam Hall of Enfield Gamers about their upcoming WolfNet 350 Alpha Strike tournament. [Note: apologies for the audio quality of Sam’s voice in places – it … Continue reading →
+Tales From The Periphery is © Mike Whitaker 2024-5, and is released under a  Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license.
+Proudly powered by WordPress

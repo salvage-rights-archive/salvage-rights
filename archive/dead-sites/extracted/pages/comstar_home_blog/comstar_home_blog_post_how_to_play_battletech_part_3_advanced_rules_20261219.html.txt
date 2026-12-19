@@ -1,0 +1,316 @@
+SOURCE: https://comstar.home.blog/2022/08/23/how-to-play-battletech-part-3-advanced-rules/
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_post_how_to_play_battletech_part_3_advanced_rules_20261219.html
+TITLE: How to Play BattleTech Part 3 – Advanced Rules – ComStar
+
+Skip to content
+ComStar
+BattleTech A Game of Armoured Combat
+Menu
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+How to Play BattleTech Part 3 – Advanced Rules
+Posted on August 23, 2022 August 23, 2022 by Stuart Marsh
+In this article we are going to look at what is meant by the terms “Advanced Rules” and “Advanced Units and Equipment” and look at ways in which to introduce using Advanced Rules into your causal games and in events.
+Rules Levels
+BattleTech has 4 different rules levels in the game:
+Beginners (Level 0) – This rule set is a simplified Quickstart set of rules found in the BattleTech Beginners Box. It is best suited for beginner games for younger players or those new to tabletop gaming.
+Introductory (Level 1) – This rules set is found in the BattleTech a Game of Armored Combat Box Set. It’s the ideal rule set to use when learning the game.
+Standard (Level 2) – This is considered the “Standard” rule set used for both casual games and events/tournaments. This rule set is covered by the Total Warfare core rule book. The TechManual core rule book is also part of the Standard Rules but you can play Standard Rules games without the TechManual in most instances (it contains mainly lore about equipment, but also rules on constructing units and calculating BattleValue).
+The BattleMech Manual contains all the Standard Rules for playing BattleMechs and using Buildings, but also includes many commonly used Advanced Rules which we’ll look into.
+The Clan Invasion box also included more Standard Level Rules which are found in Total Warfare, but also some advanced rules such as Formations.
+Advanced (Level 3) – The definition of the Advanced Rule Set is simply any book that goes beyond Total Warfare/TechManual. The Advanced Core Rules Books include:
+Tactical Operations – Advanced Rules
+Tactical Operations – Advanced Units and Equipment
+Strategic Operations – Advanced AeroSpace (Aerospace only)
+Campaign Operations
+Interstellar Operations – Alternate Eras
+Unit and Equipment Levels
+One area of confusion is between the terms Advanced Rules and Advanced Units and Equipment. The two terms should be considered separately and independently. Unit and Equipment Level should not be considered to be an Advanced Rule, and when playing in games using the Standard Rules level you may make use of Advanced Equipment, although some events may seek to limit equipment to that in the Introductory Rules or Standard Rules.
+Advanced Units and Equipment also shouldn’t be thought of as necessarily of a higher technology level e.g. Smoke ammunition and Artillery have been part of warfare since the Early Spaceflight/Terran Hegemony.
+The definitions of unit/equipment ratings is summarised below. A unit is considered to be at the level of the highest equipment it has.
+Introductory Equipment – Introductory equipment is most commonly associated with units from the Late Succession Wars era. The following weapons and equipment are considered Introductory Equipment.
+Introductory Weapons – AC/2/5/10/20. SRM2/4/6. LRM 5/10/15/20. Machine Gun. Small/Medium/Large Laser. PPC. Standard Ammo.
+Introductory Equipment – Standard Armor, Standard Engine, Standard Cockpit, Standard Gyro, Standard Internal Structure.
+Standard Equipment – Equipment is considered standard if it appears in the Total Warfare or TechManual core rules books. All of this equipment is considered to be available by 3067, although if you are playing a scenario at a particular date the TechManual details the introductory date and faction for each piece of equipment.
+Advanced Equipment – Equipment found outside the Total Warfare/Tech Manual core rule books is considered Advanced Equipment. Any unit carrying Artillery is automatically considered an advanced unit. Much “Advanced” equipment is in fact not high technology, and has been in use since Pre-spaceflight/Terran Hegemony. Advanced Equipment can also be found on other supplements such as Field Manual 3145.
+Experimental Equipment – Maybe the most difficult term to define, Experimental Equipment is dependent on the era you are playing in and is detailed in Interstellar Operations – Alternate Eras. Experimental Technology is the cutting edge of what is available in that era, and only small amount of units are being produced, or it is only being produced by certain factions. e.g in 3039 Prototype Medium Pulse Lasers were starting to appear. In 3150 the mighty Ares Superheavy Mech is considered experimental technology. Word of Blake and the Clans both make use of “Experimental” cybernetics.
+BattleMech Manual – Advanced Rules
+The BattleMech Manual is now considered to be a great entry point into the game either after buying the BattleTech A Game of Armored Combat Box or as a start point (alongside some Force Packs/miniatures and maps).
+The BattleMech Manual covered all the Standard Level rules for BattleMechs and Buildings found in Total Warfare, but no rules on Vehicles, Infantry, Battle Armor (including Elementals) and AeroSpace.
+The BattleMech Manual also includes advanced “Optional Rules”, Special Case Rules and Quirks which are found in other BattleTech core rule books. The Battlefield Support Point rules are only found in the BattleMech Manual and are not found in any other core rule book (and are summarised on the Battlefield Support Deck).
+BattleMech Manual – Optional Rules
+There are 10 Advanced “Optional” rules listed in the BattleMech Manual which are a great way to introduce more complexity and fun to your game. In most of the events I run I make use of all of these rules, the only rules that is a little controversial which some players dislike is Engine Explosions.
+The BattleMech Manual Advanced “Optional” Rules are detailed below. I’ve also listed the page reference from the original rule book they are found in.
+Sprinting  (Optional) [BMM pg 14] [TO:AR pg 16]
+Backwards Level Changes  (Optional) [BMM pg 15] [TO:AR pg 20]
+Partially Occupied Hexes  (Optional) [BMM Pg 16] [TO:AR pg 20]
+Careful Stand  (Optional) [BMM pg 19] [TO:AR pg 22]
+Expanded Arm Flipping  (Optional) [BMM pg 25] [TP:AO pg 82]
+One-Armed Prone Fire  (Optional) [BMM pg 30] [TP:AO pg 82]
+Floating Criticals  (Optional) [BMM pg 45] [TO:AR pg 75]
+Engine Explosions  (Optional) [BMM pg 47] [TO:AR pg 76]
+Expanded Damage Modifiers  (Optional) [BMM pg 53] [TO:AR pg 72 – Note the rules in TO:AR also include modifiers base on BattleMech tonnage not in BMM]
+Forced Withdrawal and Broken Morale  (Simplified Optional) [BMM pg 81] [TO:AR pg 179 More complete Morale rules]
+All of the above rules do not add much “rules load” to the game. Players of HBS Battletech will be familiar with Sprinting as it allows movement at double walk MP but means you can’t attack (this can be an unbalancing rule is used in breakthrough scenarios). Backwards Level Change allows you to walk backwards while changing level on s successful PSR. Careful Stand is a great rule when you are fed up of constantly failing your PSR to stand! Floating Criticals is a really important optional rule that most people play with, allowing a through armour critical (on a 2) to effect any location not just the torsos (including the Head – Cockpit!!!).
+Engine explosions, often called Stackpoling after the author Michael StackPole and his tendency to have Fusion Engines and their Mechs explode spectacularly with an area of effect. Although very fun (is it only me who likes huge explosions?), it can be considered a little random and very powerful and even open to abuse (when your opponent runs a Mech with a powerful Engine next to your BattleMech and when you destroy it, its engine may explode (albeit only on a roll of 10+).
+Forced Withdrawal is perhaps one of the the best rules in the game for helping to make games shorter and is detailed in Total Warfare (although it is not a core rule and is still considered optional). Broken Morale then added to Forced Withdrawal, making attacks by cripple units more difficult.
+HOUSE RULE: Forced Withdrawal
+One issue with Forced Withdrawal is that the rules do not explicitly explain how to manage how far units need to withdraw. I often use these house rules to help clarify this.
+Units must spend all Walk/Cruise MP (where possible) when withdrawing. All moves most be towards the retreat edge of the map (as defined by the scenario), unless there is no legal route to do so (in which case players should agree a valid route). Cripple units are not require to run, nor are they required to turn their back on an enemy and may continue to make attacks as they withdraw.
+Units which are Immobilised (by Automotive Criticals), or have their MP permanently reduced to 0 (i.e. not by temporary heat effects), or BattleMechs which have lost both legs, should eject or abandon their vehicle.
+Units that and crippled or withdraw successfully are only with half BV for objectives. |
+Design Quirks [BMM pg 82] [CO pg 225]
+Quirks are characteristics that different units have. The BattleMech Manual covers Quirks for BattleMechs, but Campaign Ops includes Quirks for other units. Quirks can also be found on http://www.sarna.net and in MegaMek.
+Quirks are a great way to add fluff (lore) to the game, making similar BattleMechs act very differently. However, for those die hard war gamers out there, Quirks are not balanced! They do not cost BV and while some have no effect on a normal tabletop skirmish (e.g. Easy to Maintain or Ubiquitous), some are very powerful and elevate Mechs to whole new levels (e.g. Marauder – Narrow/Low Profile) and some are negative (Nova – No Torso Twist). Players who are looking to min/max a force can easily abuse quirks.
+The Command Console/Command Mech quirks e.g. Wolverine, BattleMaster etc can be very important when selecting units in scenario or campaigns as they provide initiative bonuses. These rules can be enhanced further with the Communications Equipment rules in TO:AR and the Command Cockpit in TO:AUE.
+Tactical Operations – Advanced Rules
+The main book covering advanced rules is Tactical Operations – Advanced Rules. There are a large number of optional rules in the book, some very easy to implement and some which change the game considerably. If you are running a casual game or are planning an event and want to make use of optional rules, it’s important to clearly define the one you are using. The easiest way to do this is to fire to the paragraph headings and page numbers.
+Some of the optional rules (beyond those already mentioned with are also in BMM) are very useful and quite easy to implement without too much rules load.
+TO:AR – Easy Difficulty Rules
+Weapon Attacks – Damage [TO:AR pg 81] – A fuller version of the rules in BMM, as well as taking a +1 to PSRs for each 20 points of damage taken, this also modifies the roll based on the weight class of the ‘Mech (Assault ‘Mechs are harder to knock down).
+Physical Combat – Charges [TO:AR pg 82] – This rules change from the Standard Charging rules helps to reduce the effect of very fast light units charging larger slower units and causing considerable damage, while taking little in return.
+Physical Combat – New Physical Attack Weapons [TO:AR pg 86] – Covers new melee weapons such as Swords, Talons etc.
+Other Combat Weapons and Equipment – Shutting off equipment [TO:AR pg 97] – Simply put this allows you to turn off equipment. This is most useful for turning off Gauss Rifles (and other exploding weapons like Improved Heavy Lasers) when you have run out of ammo or the location is very damaged, to prevent the catastrophic discharge if a critical hit lands on a Gauss Rifle slot.
+Other Combat Weapons and Equipment – Active Probes [TO:AR pg 97] – Unless you are playing a scenario using the Hidden Units option Active Probes are not very useful and are often shunned as useless. This optional rule allows units with Active Probes to reduce the effect of Woods, Smoke and other intervening terrain giving units with an Active Probe an edge in combat.
+Other Combat Weapons and Equipment – Anti-Missile Systems [TO:AR pg 98] – A very small change, and quite honestly its the way the rule should work, this rule allows the -4 to closer rolls to reduce the cluster roll to 0, rather than just to 2.
+Other Combat Weapons and Equipment – ECM Systems [TO:AR pg 98] – This is a more complex rule but well worth using. If you are not playing against C3 or lots of Streak or Artemis units ECM may seem a little pointless. This adds rules for an active gaming technique called Ghost Targets, which give a unit with ECM potential penalties to be hit. ECM can also be switch to ECCM to counter ECM allowing forces using C3 and other technologies to guard against ECM systems.
+Battle Armor Infantry – Battle Armor vs Battle Armor [TO:AR pg 106] – Another very simple rule, this allows certain Battle Armor weapons to do more damage vs other Battle Armor e.g King David Gauss Rifle, Bearhunter Superheavy AC and Plasma Rifles. This makes certain configurations of Battle Armor excellent to hunt other Battle Armor.
+Battle Armor Weights [TO:AR pg 155] – In the Standard Rules all Battle Armor weight 1 ton per suit, but in this rule each type of Battle Armor has its own weight which is important for transporting units in vehicles.
+TO:AR – Medium Difficultly Rules
+If you’ve implemented the Easy Difficulty optional rules and want to ramp it up, this is my suggestion for the next rules to explore.
+Movement Modes – Standing Still [TO: AR pg 16]
+Movement Modes – Evading [TO: AR pg 16]
+Movement Modes – Climbing/Leaping [TO: AR pg 16]
+Movement Modes – Stacking (Expanded) [TO: AR pg 16]
+Movement Modes – Crawling [TO: AR pg 18]
+Skidding [TO: AR pg 21]
+Infantry – Squad Deployment/Movement on Pavement/fast Movement/Climbing [TO:AR pg 25]
+General Rules – Called Shots [TO: AR pg 72]
+Physics Combat – Weigh Class Physical Attack Modifiers [TO:AR pg 86]
+Other Combat Weapons and Equipment – Auto Cannons [TO:AR pg 98] – Allows all auto cannons to Rapid Fire like Ultra AutoCannons but with chances of misfire!
+Other Combat Weapons and Equipment – Machine Guns [TO:AR pg 98] – Increases the effectiveness of Machine Guns by having a Rapid Fire mode that randomly does damage but also produces more heat.
+Other Combat Weapons and Equipment – Missiles [TO:AR pg 100] – Allows missiles to be hot loaded, removing the minimum range but allowing for missile racks to be ignited by enemy fire!
+Other Combat Weapons and Equipment – PPC [TO:AR pg 101] – Allows the PPC inhibitors to be released, removing the minimum range but allowing for catastrophic misfire! Also enables overcharging PPC’s.
+TO:AR – Hard Difficultly Rules
+If your ready for MAXIMUM CRUNCHYNESS then go for these rules:
+Movement Modes – Shielding [TO: AR pg 16]
+Movement Modes – Hurried Movement [TO: AR pg 18]
+Movement Modes – Hull Down [TO: AR pg 19]
+Piloting Skill Rolls – Leg Damage [TO: AR pg 22]
+General Rules – Expanded Critical Hits and Damage [TO: AR pg 72]
+Weapon Attacks – Glancing/Direct Blows [TO: AR pg 79]
+Weapon Attacks – Advanced Firing [TO: AR pg 82]
+Weapon Attacks – Partial Cover [TO: AR pg 85]
+Physical Combat – New Attack Types [TO:AR pg 89] – Worth it just for the Star Captain Joanna jump jet to the face manoeuvre!
+Physical Combat – Death From Above [TO:AR pg 89]
+Physical Combat – Intentional Falls from Above [TO:AR pg 89]
+Picking up and throwing objects [TO:AR pg 90] – Also known as BattleArmor Football!
+TO:AR – Extreme Difficultly Rules
+Extreme rules are when you’ve been playing BattleTech too long and the lines blur between reality and gameplay!
+Piloting Skill Rolls – Fumbles [TO: AR pg 21]
+Piloting Skill Rolls – Falling (Expanded) [TO: AR pg 21]
+Piloting Skill Rolls – Vehicles [TO: AR pg 21]
+General – Fumbles [TO: AR pg 73]
+General – Advanced Hit Locations [TO: AR pg 73]
+Weapon Attacks – Line of Sign and Dead Zones [TO: AR pg 77]
+Weapon Attacks – Missed Shots [TO: AR pg 77] NOTE – This is a very good rule to implement for particular scenarios e.g. where there are valuable buildings that must survive (no War Crimes please we’re Davions), Clan Zellbrigen where a stray shot could trigger a melee!
+Weapon Attacks – Damage [TO: AR pg 77]
+Weapon Attacks – Advanced Firing [TO: AR pg 77] – Expanded Reversing (Flipping) Arms is the one simpler rule in this section which is used in the BMM.
+AlTernate Munitions
+The Advanced Rules set makes available a huge variety of ammunition types from very simple (Flak and Smoke) to highly complex (Tandem Charge, Heat Seeking etc), beyond those found in Total WarFare/BMM.
+Only guided munitions add to BV value (Semi-Guided Missiles are covered in Total Warfare/TechManual, guided artillery are mentioned below). Other Ammo-Types are balanced with by a disadvantage or by having less shots per ton.
+The easiest way to manage ammo types is to define the era and the factions in use and consult this master table. e.g the Free-Worlds League has access to SemiGuided Missiles by 3057, and they become common to all factions by 3062.
+alternate-munitions Download
+Planetary Conditions (TO: AR pg 26]
+This section covers new terrain types and introducing weather conditions from Light Rain to Tornado’s. One of the most useful rules in this section are those on managing smoke and fire on maps. Scenarios such as the Holth Forest in the Battle of Tukayyid book make use of these rules, as do the Alien Worlds Map.
+The ultimate test of any MechWarrior is playing on a moon surface with low g and vacuum – it sucks (or does it blow?).
+How do I manage Artillery?
+Artillery is a very powerful mechanic which can take a bit of record keeping but can make large games great fun!
+BattleField Support Version [BMM pg 75]
+The simplest way to use artillery is to use the BMM rules for Battlefield Support Points. By awarding the same BSP’s to each side, or having Scenarios where players have a certain number of BSP’s available it is easy to manage and rules light. These rules are not compatible with the full TO:AR version.
+Arrow IV (Simplified) [BMM pg 97]
+This is a simplified way of using Arrow IV systems and TAG.
+TO:AR Artillery [TO:AR pg 147]
+Full artillery rules allow the use of a variety of artillery types including tube artillery (Thumper, Sniper, Longtom), Arrow IV and even Cruise Missiles, as well as a wide variety of ammo types.
+It is important when including artillery in games to give very fixed parameters in force construction or within a scenario to balance the numbers of artillery pieces. If players are allowed to include artillery systems based only on BV (in a free play way), artillery can get quickly overpowered.
+The main ways to manage artillery are:
+Limit number of Artillery Weapon Systems or Unit (e.g. no more than 1 artillery unit per 4 Units)
+Limit BV spend on Artillery capable units
+Define in the scenarios the artillery pieces.
+It’s important to establish who controls the battlefield at the start of the game. If no side controls the battlefield then Pre-Designated Hexes are not usually used. Otherwise only the defender benefits from pre-designated hexes. Artillery can also be considered off table or on table. Off table artillery can often seem impossible to counter unless both players have artillery and can use counter battery fire. In such case you can implement a scenario rule allowing units to move off the opponent’s side of the table and then attack the artillery park – or to allow aerospace assets (either full rules or BSP’s) to attack artillery.
+Note that as per Semim Guided Missiles and TAG, guided munitions (Arrow IV homing, CopperHead Artillery, Cruise Missiles) cost additional BV which is added to TAG units (TO: AUE pg 198).
+How do I manage Mines?
+Mines can be used in a variety of ways, either deployed defensively by a player in a scenario, or deployed from Thunder/FASCAM munitions or minelaying using such as Fa Shih Battle Armour.
+BattleField Support Version [BMM pg 75]
+The simplest way to manage minefield is using Battlefield Support Points and allowing the defending player in the scenario to spend points on mine fields (Light, medium or heavy).
+TO:AR Mines [TO: AR pg 175]
+In TO: AR pre-laid mine fields cost the defender BV points. Mines can also be deployed with mine delivery weapon systems e.g. LRM base FASCAM/Thunder ammo or Arrow IV FASCAM/Thunder. There are also several units with mine layers such as the Fa Shih Battle Armor.
+Advanced Buildings (TO:AR pg 112)
+This is a very useful addition to the Standard Rule Set building rules and allows you to design buildings including Gun Emplacement and Fortress Turrets (like on the Forward Operating Base and River ComCentre maps).
+Advance Buildings Construction Spreadsheet (Beta)
+building-design-sheet Download
+Campaign Ops [CO] – Advanced Force Rules
+Campaign Ops and other products make use of three systems which players may wish to use when playing Scenarios. None of these systems are balanced by BV so it’s important to build them in to the scenario in a balanced way.
+Special Pilot Abilities (SPA’s) [CO pg 70]
+Every force needs a hero. Player may decide that each force will contain MechWarriors and other units that have Special Pilot Abilities. Usually only the Force Commander is given SPA’s, but it is up to players to decide on how many characters have SPA’s. SPA’s are also limited by training level. Only Veteran or above units have SPA’s.
+SPA’s are listed in CA: pg 70, but can also be found on Character Cards provided with the new Force Packs.
+SPA’s do not cost BV and are not always balanced. There are a few SPA’s which are problematic such as Jumping Jack, Range Master and Oblique Attacker which are very powerful – In an upcoming article I will be suggesting Errata’s for these.
+New SPA’s have also appeared in Tamar Rising and Empire Alone.
+HOUSE RULE: SPA Costs
+I use the below table when using SPA’s and calculating the number each unit receives. It makes slightly more sense than the number suggested in CO: pg 70.
+Training Level | Maximum Number of Special Pilot Abilities | SPA Points |
+Veteran | 1 | 1 |
+Elite | 2 | 3 |
+Heroic | 3 | 6 |
+Legendary | 4 | 10 |
+Special Force Abilities [CO pg 83]
+Each force may also have a number of Special Force abilities based on the average training level of the force. If you average all Pilot skills and gunner skills and the work out the average training level – Veteran Forces receive 1 SFA, Elite 2, Heroic 3 etc.
+SFA’s are used in many products such as Battle for Tukayyid, Tamar Rising, and Empire Alone.
+Formation Building [CO pg 56]
+These rules are found both in Campaign Operations and in the Clan Invasion Box (BattleMech Formations Only). There are however differences in the text between these products (e.g. Nova) – and players are advised to consider the Clan Invasion Box to be the most recent version.
+Different formations award different abilities (mostly SPA’s) to units in that formation while the Force Commander of that formation is not Crippled/destroyed.
+Advanced Scenario Rules
+The last rules to look at revolve around advanced scenario construction – and very specific instances. These can be found in General Rules [TO: AR pg 146]
+Boarding Actions (Non Infantry)
+Ejection
+Fatigue
+Improved Positions
+Infantry vs Infantry Actions
+Morale (full rules)
+Rearming Under Firm
+Roling Maps
+Simulatious Movement
+Taking Control of a Unit
+Transport Bays (Extended) – originally in StratOps
+vehicle Crews
+Zip Lines
+Concealing Information
+Underwater Combat
+Perhaps the ultimate form of BattleTech – but the most difficult to achieve and manage are the Double Blind rules, where two separate identical maps are used and a GM compares the two maps and decides what units become visible – very hard to do in person, but great fun in MegaMek (Online play).
+Ultimate Glossary
+To finish this article I’ve been working on an Ultimate Glossary of all advanced rules. It is a useful tool for reference and for listing what rules you will use in each game. It’s not complete yet as it only contains TO: AR.
+battletech-master-glossary Download
+Example Events
+To see a good way in which to set out rules for events take a look at this:
+A Bonfire of Worlds
+War of 3039
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like Loading...
+Related
+Categories: How to...
+Leave a Reply Cancel reply
+Name
+Email
+Website
+Δ
+Published by Stuart Marsh
+View all posts by Stuart Marsh
+Post navigation
+Previous A Chaos Campaign Guide to … The Silver Hawk Irregulars
+Next BattleTech Mercenaries
+Follow ComStar on WordPress.com
+Follow Us
+Facebook
+Categories
+Categories
+Select Category
+AlphaStrike
+Battle Report
+BattleReview
+BattleTech: Mercenary Company
+Campaign Operations
+Chaos Campaign
+Era Report
+Faction guide
+Fiction
+Force Building
+Gallery
+House Rules
+How to…
+Ilclan
+MegaMek
+Mercenaries
+Narrative Event
+Online
+Operation
+Rules
+Scenarios
+Tactics
+The Battle of Tukayyid
+Timelines
+Tools
+Touring the Stars
+Tournament
+TRO
+Turning Point
+Uncategorized
+Category Cloud
+AlphaStrike Battle Report BattleReview BattleTech: Mercenary Company Campaign Operations Chaos Campaign Era Report Faction guide Fiction Force Building Gallery House Rules How to... Ilclan MegaMek Mercenaries Narrative Event Online Operation Rules Scenarios Tactics The Battle of Tukayyid Timelines Tools Touring the Stars Tournament TRO Turning Point Uncategorized
+Strategos Level 3
+Strategos Level 3
+Blog at WordPress.com.
+Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here:
+Cookie Policy
+Comment
+Reblog
+Subscribe
+Subscribed
+ComStar
+Sign me up
+Have a WordPress.com account? Log in now.
+ComStar
+Copy shortlink
+View post in Reader
+Manage subscriptions Sign up Log in
+Report this content
+Collapse this bar
+Loading Comments...
+Write a Comment...
+Email (Required)
+Name (Required)
+Website
+%d
+Create your own website, free on WordPress.com. Create your own website.
+Start free

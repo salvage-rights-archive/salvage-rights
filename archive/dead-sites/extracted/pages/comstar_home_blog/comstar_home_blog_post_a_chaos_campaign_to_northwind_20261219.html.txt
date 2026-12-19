@@ -1,0 +1,300 @@
+SOURCE: https://comstar.home.blog/2021/05/02/a-chaos-campaign-to-northwind/
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_post_a_chaos_campaign_to_northwind_20261219.html
+TITLE: A Chaos Campaign Guide to Northwind – ComStar
+
+Skip to content
+ComStar
+BattleTech A Game of Armoured Combat
+Menu
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+A Chaos Campaign Guide to Northwind
+Posted on May 2, 2021 May 3, 2021 by Stuart Marsh
+“Surrounded by the Enemy…
+In the 32nd Century, the Republic of the Sphere is beset on all sides, its enemies seeking the most important weapon in the Inner Sphere: interstellar communication. As the forces of the Capellan Confederation advance toward the heart of the crumbling Republic, they are laser-focused on the one goal that will give them the upper hand and help destroy the Republic once and for all: the planet of Northwind.
+Homeworld of the famed Northwind Highlanders mercenaries, Northwind represents not only the site of a century-old betrayal , but it boasts the only working hyperpulse generator along the line of the Confederation’s advance. Sang-shao Lindsey Baxter and the Fourth McCarron’s Armored Cavalry have been tasked with taking Northwind at all costs, and the besieged Republic is unable to lend further support to the defending XII Hastati Sentinels. Northwind will be easy pickings, and other sharks smell blood in the water. The Highlanders’ honor remains strong, but will it be enough to survive the coming storm?”
+[Excerpt From: Michael J. Ciaravella. “BattleTech: Grey Watch Protocol: The Highlander Covenant, Book One.]
+[Preface: I would like to thank the author Michael J. Ciaravella for such an excellent series of books (Grey Watch Protocol and Paid in Blood) and to Sarna.net for being the best Wiki in the InnerSphere. This article is strictly a not for profit fan production and all rights to materials reside with their owners.]
+Historical Update
+Northwind
+Republic of the Sphere
+19 November 3150
+“Citizens, we stand here on the cusp of an auspicious day! Not only do we have the opportunity to strike back at Stone’s Republic, but we can administer a lesson on loyalty that has been decades in the making.”
+– Gao-shiao-zhang Jiang Hui, in a message to Task Force Clarity
+[Excerpt From: Michael J. Ciaravella. “BattleTech: Grey Watch Protocol: The Highlander Covenant, Book One.]
+After the devastation of the Jihad, the surviving Northwind Highlanders joined Devlin Stone’s new Republic of the Sphere. In a pact between the Highlander Clan Elders and Devlin Stone, called the Highlander Covenant, the Highlanders vowed to support and defend the Republic. In return, Devlin Stone would ensure the Highlander Clans claim to their ancestral home on Northwind. Many of the Highlanders BattleMechs were decommissioned as part of Stone’s Swords to Plowshares initiative. The remaining forces were rolled into the Republic of the Sphere XII Hastati Sentinels.
+On Gray Monday in 3132, the majority of the InnerSphere’s HPG stations were destroyed, either by malfunctions or by unknown covert military forces. The HPG on Northwind was mysteriously unaffected. Even a task force of ComStar Adepts led by Bianca Haller working on the HPG was unable to determine why. During the chaos that followed Gray Monday, Tara Campbell and the Northwind Highlanders honored their pledge to defend Terra from Anastasia Kerensky and the Steel Wolves.
+In 3150, the Capellan Confederation were ready to begin Operation Clarity, their final march towards Terra. Daoshen Liao assemble a force consisting of units from Warrior House Imarra (Under the command of Grand Master Gao-shiao-zhang Jiang Hui), the Fourth McCarron’s Armoured Cavalry (Under the command of Sang-shao Lindsey Baxter), and a regiment of the First Canopian Lances (under the command of Colonel Valeria Centrella-Tompkins). Their first target, Northwind.
+Devlin Stone, former Exarch of the Republic of the Sphere, and recently awoken from cryostasis, had predicted this move by the Capellan’s and while he couldn’t spare any more forces from behind the Fortress Republic, he did dispatch the Highlander Knight, Lady Maeve Stirling, to warn and prepare the defenders of Northwind.
+“From a strategic standpoint, this planet’s working HPG makes you an ideal target, even if the Capellans had somehow forgotten how much they hate us for all that they lost in the Fourth Succession War. When you combine the two, I have no doubt the temptation has finally proven irresistible.”
+-Lady Maeve Stirling, Knight of the Republic of the Sphere
+[Excerpt From: Michael J. Ciaravella. “BattleTech: Grey Watch Protocol: The Highlander Covenant, Book One.].
+The Capellan Forces split into two forces. Warrior House Imarra and the mercenary company Laurel’s Legion attacked Fort Barret on the northern continent of New Lanmark. The Fourth McCarron Cavalry and the Canopian Lancers led the assault on three major targets, the Northwind Military Academy, the city of Tara and the seat of power for the Highlanders, Castle Northwind. Out of all of these targets, the first priority was to secure the HPG compound in Tara.
+The Capellan forces outnumbered the XII Histati Sentinels 3 to 1, but as the Highlanders prepared to make their final stand, a mysterious signal was sent from Castle Northwind – “Activate the Grey Watch Protocol.”… and then the BagPipes began to play….
+Highlander Covenant Chaos Campaign
+This Chaos Campaign is designed to be played either as single stand-alone tracks or as part of a wider Chaos Campaign, as player v player, or player vs GM, and can even be played by teams of players.
+Each force starts with 1000 WP and follows the rules for Chaos Campaign which can be found in Strategic Operations or at A Chaos Campaign Guide to…
+Highlander Forces
+The Northwind forces consist of:
+XII Hastati Sentinels, 1st Batallion, Alpha Company(21,000 BV)
+Experience Rating: Regular
+Force Composition: Company (2 Lances BattleMechs, 1 Lance Vehicles)
+Commander: Captain Declan Casey, MAD-6S Marauder II
+Notes:
+This unit consists of a mixture of state of the art Republic of the Sphere BattleMechs and Vehicles as part of the garrison on Northwind under Brigadier General Luis McNamara. Although some of the MechWarriors of the Sentinels are from other parts of the Republic of the Sphere, the vast majority are locals to Northwind, and some (such as Ellie Taggart and Declan Casey) are even descendants of the original Northwind Highlanders.
+This force should be made of 2 Lances of BattleMechs and 1 Lance of Vehicles. Each Lance is led by a Lieutenant with a minimum of a Veteran level of training. Captain Declan Casey has an Elite level of training.
+Grey Watch (21,000 BV)
+Experience Rating: Veteran
+Force Composition: Company (3 Lances of BattleMechs)
+Commander: Lieutenant Colonel Cahda Jaffray, HGN-732 Highlander
+Notes:
+Avoiding Stone’s Swords to Plowshares, the finest of the NorthWind Highlanders secretly cached their BattleMechs across the planet. Operating in cells consisting of Lances, the Grey Watch utilised Classic BattleMechs from the era of the 4th Succession War or before. When the call to “Activate the Grey Watch Protocol” came, the MechWarriors of the Grey Watch stood ready to defend Northwind with their lives.
+This force consists of 3 Lances of BattleMechs. All BattleMechs must only include Introductory or Star League era Technology units. All members of the Grey Watch have a minimum of a Veteran level of training. Each lance leader has an elite level of training. Lt Col Jaffray has Legendary Level of training.
+Campbell’s Highlanders (21,000 BV)
+Experience Rating: Regular
+Force Composition: Company
+Commander: Countess Tara Campbell, BLR-4S-A  BattleMaster
+Notes:
+Tara Campbell’s Northwind Highlanders were serving in the defence of Terra when the call came that Northwind was being attacked. Despite initially opposing their leaving Terra, Devlin Stone finally gave approval for Tara Campbell to lead her force to Northwind’s aid. In addition to the Highlander forces, Stone sent a battalion of Stone’s Defenders and the Sixth Fides.
+This force consists of:
+1 Lance of Tara Campell’s Highlanders. Tara Campell has a legendary level of training, while the rest of her lance have a Veteran level of training.
+1 Lance of Stones Defenders, all with a Regular Level of Training.
+1 Lance of Fides Vehicles and 1 Lance of Battle Armor all with a Veteran level of training.
+Capellan Confederation Operation Clarity Taskforce
+The Operation Clarity Taskforce consist of:
+Fourth McCarron Cavalry (29,000 BV)
+Experience Rating: Regular
+Force Composition: Company (3 Lances of BattleMechs and 1 Lance of Vehicles)
+Commander: Sang-shao Lindsey Baxter, PLG-3Z Pillager
+Although technically a Mercenary Command the McCarron Cavalry have served the Capellan Confederation for over 100 years. The have been given access to the latest in CCAF BattleMechs and Vehicles. The “Big MAC” often operate outside of the CCAF’s command structure but in Operation Clarity they have been placed under the strategic command of Grand Master Gao-shiao-zhang Jiang Hui, although he allows Sang-shao Lindsey Baxter to retain tactical command in the field.
+This force consists of 3 lances of BattleMechs and 1 lance of vehicles with a regular level of training. Each lance is commanded by a Sang – wei with a veteran level of training.   Sang-shao Lindsey Baxter has an Elite level of training.
+First Canopian Lancers (14,000 BV)
+Experience Rating: Regular
+Force Composition: Company (3 Lances of Medium and Light BattleMechs)
+Commander: Colonel Valeria Centrella-Tompkins, SHD-8L Shadow Hawk
+As part of the trinity alliance, the Magistracy of Canopus, led by Ilsa Centrella-Liao, have pledged several front line units to Operation Clarity. The Lancers are a fast moving unit consist of light and medium BattleMechs.
+This force consists of 3 BattleMech Lances with a Regular level of training. The Lancers have no Assault or Heavy BattleMechs or vehicles. Each Lance is led by an Ensign with a Veteran level of training. Colonel Valeria Centrella-Tompkins has a Veteran Level of Training.
+Warrior House Imarra (21,000 BV)
+Experience Rating: Regular
+Force Composition: Company (3 Lances of Mechs and 1 of Vehicles)
+Commander: Grand Master Gao-shiao-zhang Jiang Hui, Y-H10G Yu Huang
+One of the foremost Warrior Houses in the Capellan Confederation, this unit was founded by philosopher-soldier Kamachi Imarra in 2864, and is the spear tip of Operation Clarity.
+It consists of 3 Lances of BattleMechs and one lance of vehicles. Each lance is commanded by a Sang – wei with a veteran level of training.   G ao-shiao-zhang Jiang Hui has a Legendary level of training.
+Track – Grey Watch ProtoCol
+Situation
+“The Operation Clarity tasks force has three objectives. Secure the McNamara Military Academy (NMA), secure the HPG Compound, and finally, secure Castle Northwind. We will divide our forces between the first two objectives, and once these are secure, we shall isolate and take the Castle.
+Mask intelligence has revealed the existence of secret tunnels which lead from nearby the NMA and Tara into Castle Northwind. If our forces can secure these entrances we can gain access into the Castle as well as cutting off the retreat of the Northwind forces.”
+– Sang-shao Lindsey Baxter
+Game Setup
+Place 9 maps in a 3 x 3 grid. The Northern most map should be Grasslands Forward Base and represents Castle Northwind. The Eastern most map should be a City Tech map or other urban map with a variety of buildings (most of which should be heavy reinforced warehouses [CF90], while some are light civillian structures [CF15], including a walled compound containing the HPG array (Hardened Level 3 Stucture 9 Hexes [CF120]). The Western maps should be the River ComCenter which represents the Northwind Military Academy.
+Place three WayPoint counter at the center the maps containing the NMA, Castle Northwind and HPG Centre.
+Place two secret tunnel entrance markers, one on the NE map and one on the NW map. Units may move between the Northwind Castle and this point using normal movement without being targeted by enemy units (unless both are in the tunnel)
+[Custom MegaMek Maps and MUL’s for forces can be found here ]
+NORTH
+Attacker (Capellan Confederation)
+This force should included 66% of the Campaign force including the Fourth McCarron Cavalry and the First Canopian Lancers.
+The Attackers entire forces deploy within 3 hexes of the southern map edge before turn 1 (after the defender deploys).
+Fourth McCarron’s Armoured Cavalry (28,921 BV)
+Unit | MechWarrior | BV |
+Pillager PLG-3Z | Sang-Shao Lindsey Baxter (2/3) | 4531 |
+Victor VTR-9D | Kyle Endrin (4/5) | 1717 |
+Penetrator PTR-6M | Evan Palos (4/5) | 1639 |
+Ti Ts’ang TSG-10L | Qing Rao (4/5) | 1730 |
+Emperor EMP-8L | Natália Tuhina (3/4) | 3148 |
+Lu Wei Bing LN-4B | Elvira Metternich (4/5) | 2045 |
+Vandal LI-O | Juliana Nodin (4/5) | 1881 |
+Lao Hu LHU-4E | Shao-Ping Cen (4/5) | 2123 |
+Tian-Zong TNZ-N3 | Chang-lit Zou (3/4) | 2735 |
+Wraith TR1 | Luzvimindo Lassman (4/5) | 1287 |
+Eyleuka EYL-45A | Kerianne McDonald (4/5) | 1387 |
+Men Shen MS1-OF | Fearcharia Evans (4/5) | 1648 |
+Pegasus Scout Hover Tank (3058 Upgrade) | Sandra Fernandez (3/4) | 932 |
+Pegasus Scout Hover Tank (3058 Upgrade) #2 | Curt Gran (4/5) | 706 |
+Pegasus Scout Hover Tank (3058 Upgrade) #3 | Lia Casacubierta (4/5) | 706 |
+Pegasus Scout Hover Tank (3058 Upgrade) #4 | Chua chay Tien (4/5) | 706 |
+First Canopian Lancers (13,852 BV)
+Unit | MechWarrior | BV |
+Shadow Hawk SHD-8L | Colonel Valeria Centrella-Tompkins (3/4) | 2028 |
+Marshal MHL-3MC | Ulla Osland (4/5) | 1714 |
+Vindicator VND-3Lr | Cynthia Domamir (4/5) | 1045 |
+Men Shen MS1-O | Iffat Yasin (4/5) | 1550 |
+Anubis ABS-5Y | Ivona Brozobohaty (4/5) | 1042 |
+Agrotera AGT-1A | Aileana Ellis (4/5) | 1578 |
+Raven II RVN-5X | Shafaaa Park (4/5) | 1858 |
+Ebony MEB-10 | Dohm-Phu Romero (4/5) | 1020 |
+Duan Gung D9-G10 | Marzooqa Waga (4/5) | 886 |
+Stinger STG-5G | Dino Coriolano (4/5) | 614 |
+Wasp WSP-5A | Josephina-Antonia Goderie (4/5) | 517 |
+Defender (Northwind)
+This force should include 66% of the Campaign force including the XII Hastati Sentinels and the Grey Watch.
+The XII Hastati Sentinels deploy at the start of the game anywhere on the northern two rows of maps.
+The Grey Watch deploy at the start of turn 3 from either the eastern or western map edges.
+XII Hastati Sentinels (20,976 BV)
+Unit | MechWarrior | BV |
+Marauder II MAD-6S | Captain Declan Casey (2/3) | 4277 |
+Osprey OSP-36 | Ellie Taggart (4/5) | 1450 |
+Lament LMT-2R | John Oedhe (4/5) | 1999 |
+Ostsol OTL-9R | Charlene Fairchild (4/5) | 1654 |
+Thunderbolt TDR-11SE | Lt Tim McCloud (3/4) | 2315 |
+Gallant GLT-10-0 | Matai Ciobanu (4/5) | 1555 |
+Blade BLD-7R | Marybeth Shilmani (4/5) | 1227 |
+Nightsky NGS-6T | Britany Tonetti (4/5) | 1462 |
+JES III Missile Carrier (Standard) | Downett Halil (4/6) | 985 |
+Demon Tank (HGR) (C3i.10) | Roodan Lerwill (4/6) | 1248 |
+Demon Tank (HGR) #2 (C3i.14) | David Spyridis (4/5) | 1314 |
+Regulator II Hovertank (RAC) | Tayla Amara (4/5) | 1490 |
+Grey Watch (20,876 BV)
+Unit | MechWarrior | B V |
+Highlander HGN-732 | Lieutenant Colonel Jaffray (1/2) | 4499 |
+Black Knight BL-7-KNT | Jenson McDougall (3/4) | 1905 |
+Orion ON1-K | Josh Craig (3/4) | 1886 |
+Awesome AWS-8Q | Sam Duffy (3/4) | 2119 |
+Marauder MAD-3R | Seamus Casey (2/3) | 2290 |
+Phoenix Hawk PXH-1 | Lyra Fraser (3/4) | 1374 |
+Warhammer WHM-6D | Isabella McGowan (3/4) | 1942 |
+Rifleman RFL-3N | Tommy Finnegan (2/3) | 1746 |
+Commando COM-1D | Tomas Olsen (2/3) | 937 |
+Panther PNT-9R | Alyssa Muir (3/4) | 1015 |
+Stinger STG-3G | Tara Walter (3/4) | 656 |
+Wasp WSP-1A | Euan Allan (3/4) | 507 |
+WarChest
+Track Cost: 300
+Options:
++200 (Defender) Rapid Strike Force  The Attacked has a force of 2 Fa Shih Battle Armour groups (Veteran 3/4) and 2 Maxim Battle Armor Transports (Regular 4/5).
++200 (Attacker)  Minefield  At the start of the game the Defender places 30 vibro-bombs on the southern row of map sheets (no more than 10 per map) at least 6 hexes from the southern edge.
+Objectives
+Wound Them! (+100)  Destroy 25% by BV of the opponents forces.
+Hammer Them! (+100)  Destroy 50% by BV of the opponents forces.
+Destroy Them! (+100)  Destroy 75% by BV of the opponents forces.
+Secure Way Point (McNamara Military Academy) (+100) At the end of turn 12 count the total BV of units within 6 hexes of each Waypoint marker. The force with the most BV controls the waypoint and score the objective points.
+Secure Way Point (HPG Compound) (+200) At the end of turn 12 count the total BV of units within 6 hexes of each Waypoint marker. The force with the most BV controls the waypoint and score the objective points.
+Secure Way Point (Castle Northwind) (+300) At the end of turn 12 count the total BV of units within 6 hexes of each Waypoint marker. The force with the most BV controls the waypoint and score the objective points.
+The HPG’s been destroyed! (-300) If the HPG Stations center hex is destroyed both sides lose 300 Objective points.
+Special Rules
+Salvage . The Defender may claim any units which are crippled or destroyed but not truly destroyed as salvage with in 12 hexes of a Waypoint if they control that WayPoint at the end of turn 12.
+Forced Withdrawal . Both forces follow the rules of Forced Withdrawal on Crippling Damage. If a crippled ‘Mech is no longer able to move at a rate faster than 1 MP walking the MechWarrior must eject.
+Time Limit. At the end of turn 12 Tara Campbell’s Highlanders arrive and combat drop into the battle and the track ends.
+Friendly Fire: While inside the HPG Compound any BattleMech or Vehicle attacks that misses their target (including missed cluster munitions) but could continue on to hit the HPG building will hit the building on a 4+ (check this by continuing a straight line through the centre of the hex from the attacker to the target and the on to see of it hits the HPG building).
+Outcome
+As the forces of Northwind made their last stand at the entrance to the tunnels to Castle Northwind, the sound of Bagpipes filled the air, and every frequency as the forces of Tara Cambell’s Highlanders combat dropped into the field of battle from Avenger DropShips. Realising that victory could not be won, Sang-shao Lindsey Baxter ordered her forces to fall back and secure their positions before the next battle.
+Next Track  Paid in Blood .
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like Loading...
+Related
+Categories: Chaos Campaign , MegaMek , Scenarios
+Leave a Reply Cancel reply
+Name
+Email
+Website
+Δ
+Published by Stuart Marsh
+View all posts by Stuart Marsh
+Post navigation
+Previous Operation: KLONDIKE – Clan Star Adder
+Next Operation GUERRERO – Van Diemen IV
+Follow ComStar on WordPress.com
+Follow Us
+Facebook
+Categories
+Categories
+Select Category
+AlphaStrike
+Battle Report
+BattleReview
+BattleTech: Mercenary Company
+Campaign Operations
+Chaos Campaign
+Era Report
+Faction guide
+Fiction
+Force Building
+Gallery
+House Rules
+How to…
+Ilclan
+MegaMek
+Mercenaries
+Narrative Event
+Online
+Operation
+Rules
+Scenarios
+Tactics
+The Battle of Tukayyid
+Timelines
+Tools
+Touring the Stars
+Tournament
+TRO
+Turning Point
+Uncategorized
+Category Cloud
+AlphaStrike Battle Report BattleReview BattleTech: Mercenary Company Campaign Operations Chaos Campaign Era Report Faction guide Fiction Force Building Gallery House Rules How to... Ilclan MegaMek Mercenaries Narrative Event Online Operation Rules Scenarios Tactics The Battle of Tukayyid Timelines Tools Touring the Stars Tournament TRO Turning Point Uncategorized
+Strategos Level 3
+Strategos Level 3
+Blog at WordPress.com.
+Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here:
+Cookie Policy
+Comment
+Reblog
+Subscribe
+Subscribed
+ComStar
+Sign me up
+Have a WordPress.com account? Log in now.
+ComStar
+Copy shortlink
+View post in Reader
+Manage subscriptions Sign up Log in
+Report this content
+Collapse this bar
+Loading Comments...
+Write a Comment...
+Email (Required)
+Name (Required)
+Website
+%d
+Create your own website, free on WordPress.com. Create your own website.
+Start free

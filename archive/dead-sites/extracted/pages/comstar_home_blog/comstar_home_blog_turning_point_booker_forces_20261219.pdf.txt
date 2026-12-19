@@ -1,0 +1,605 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2024/05/turning-point-booker-forces.pdf
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_turning_point_booker_forces_20261219.pdf
+TITLE: turning-point-booker-forces.pdf
+
+1st Maniple  Assault         Type      Class              Unit         Rank     P     G        BV                 Name              Notes
+                Century  BattleMech      A    Atlas AS-7Dr (Brinkman)    4      2     1      5014     Prefect Dominic Brinkman      Notes
+                         BattleMech      A                               0      5     3      2678                                   Notes
+             Heavy       BattleMech      H      HGN-740 Highlander       0      3     3      2288        Beniamino Cannavaro        Notes
+                Century  BattleMech      H      TDR-9T Thunderbolt       0      5     2      2439           Gianina Funicello       Notes
+                         BattleMech      M                               0      3     3      2121             Alcine Ciocca         Notes
+                                                  ARC-4M2 Archer                           14540 BV
+                             Type      Class     CPLT-H2 Catapult      Rank     P     G        BV        Costantino Bresciani
+                         BattleMech      H                               1      2     1      2732
+                         BattleMech      H                Unit           0      5     4      1227                 Name
+                         BattleMech      H         ARC-2R Archer         0      3     4      1559      Centurion Virgilio Berneri
+                         BattleMech      M        RFL-5M Rifleman        0      3     4      1123
+                         BattleMech      M     WHM-6R Warhammer          0      3     4      1520            Daniele Piovani
+                                                WTH-2H Whitworth                            8161 BV            Renzo Lucci
+2nd Maniple  Heavy             Type    Class       MLN-1C Merlin       Rank     P   Total  22701 BV           Bettino Pucci
+                Century    BattleMech    A                               2      2                              Yvan Pacho
+                           BattleMech    H                Unit           0      5     G        BV
+             Heavy         BattleMech    H        EMP-6A Emperor         0      4     2      3465                 Name
+                Century    BattleMech    H     WHM-6R Warhammer          0      5     2      1819    Principies Bianca Terminiello
+                           BattleMech    M        RFL-5M Rifleman        0      4     3      1620
+                                                   MLN-1C Merlin                      2      1774         Urbano Guiccardini
+                               Type    Class     TBT-5N Trebuchet      Rank     P     3      1572          Lisa Suryanarayan
+                           BattleMech    H                               1      2          10250 BV          Cahayani Taylor
+                           BattleMech    H                Unit           0      5     G        BV
+                           BattleMech    H        RFL-5M Rifleman        0      3     2      2160              Ign�c Chara
+                           BattleMech    H         MLN-1C Merlin         0      5     3      1520
+                           BattleMech    H       JM6-H JaegerMech        0      3     2      2265                 Name
+                                                QKD-5M Quickdraw                      2      1732       Centurion Kaniela Ulani
+3rd Maniple  Heavy             Type    Class      ARC-4M2 Archer       Rank     P     2      1625
+                Century    BattleMech    H                               2      3           9302 BV          Katsuko Hirose
+                           BattleMech    H                Unit           0      3   Total  19552 BV           Monika Blaku
+             Medium        BattleMech    H     WHM-6R Warhammer          0      4                       Adityasena Emankumar
+                A F        BattleMech    H                               0      3     G        BV              Shasa Ayoob
+                           BattleMech    H       JM6-H JaegerMech        0      4     1      2494
+                    Century                     QKD-5M Quickdraw                      4      1618                 Name
+                               Type    Class     JM6-H JaegerMech      Rank     P     3      1633      Principies Rino Zacagnini
+                           AeroSpace     H                               1      2     4      1618
+                           AeroSpace     M         ARC-2R Archer         0      3     3      1950            Tiberia Nargiso
+                           AeroSpace     M                               0      5           9313 BV         Arrighetto Berruti
+                           AeroSpace     M                Unit           0      4     G        BV           Maura Ancellotti
+                           AeroSpace     M          SL-15R Slayer        0      3     1      2796
+                                                    F-92 Stingray                     3      2213             Cataldo Bessi
+                                                 LTN-G15 Lightning           Cohor    3      1290
+                                                    CMT-3T Trolka                     2      2908                 Name
+                                                 LTN-G15 Lightning                    4      1290      Centurion Danilo Moravia
+                                                                                           10497 BV
+                                                                                    Total  19810 BV        Florentina Ruggieri
+                                                                                    Total  62063 BV          Pero Cingolani
+                                                                                                            Georgio Antonelli
+                                                                                                            Martino Cuttitta
+
+
+1st Maniple  Heavy           Type    Class           Unit        Rank     P     G        BV                  Name            Notes
+                Century  BattleMech    H     MAD-2R Marauder       3      3     3      2347         Prefect Oswaldo Jude     Notes
+                         BattleMech    H    TDR-7M Thunderbolt     0      4     4      1645          Kutsumi Mochizuki       Notes
+             Heavy       BattleMech    H                           0      5     3      1520                                  Notes
+                Century  BattleMech    H       MLN-1C Merlin       0      6     4      1399             Cathal Pellow        Notes
+                         BattleMech    H     CPLT-H2 Catapult      0      4     4      1607          Nhu Fehrenbacher        Notes
+                                                                                      8518 BV          Daniela Lacatus
+                             Type    Class     STK-4P Stalker    Rank     P     G        BV
+                         BattleMech    H                           1      3     2      2078                  Name
+                         BattleMech    H             Unit          0      6     3      1713     Centurion Gaspare Cafagna
+                         BattleMech    H    QKD-5M Quickdraw       0      5     3      1484
+                         BattleMech    M                           0      5     4      1495               Ivan Strolin
+                         BattleMech    M       ARC-2R Archer       0      6     4      1182               Ben Anasa
+                                            QKD-5M Quickdraw                          7952 BV         Severin Fredskild
+2nd Maniple  Heavy           Type    Class  TDR-7M Thunderbolt   Rank     P   Total  16470 BV            Bum-ho Lew
+                Century  BattleMech    A                           2      5
+                         BattleMech    H        GST-11 Ghost       0      6     G        BV                  Name
+             Heavy       BattleMech    H                           0      6     4      1559     Principies Gianpaolo Ciocca
+                Century  BattleMech    H             Unit          0      5     4      1268
+                         BattleMech    M       STK-3F Stalker      0      4     4      1175           Annuziata Dispina
+                                            TDR-5S Thunderbolt                  4      1477               Ines Cervini
+                             Type    Class  QKD-5M Quickdraw     Rank     P     4      1361
+                         BattleMech    A       ARC-2R Archer       1      3           6840 BV           Donnie Collina
+                         BattleMech    H    QKD-5M Quickdraw       0      5     G        BV            Ottaviano Trillo
+                         BattleMech    H                           0      5     4      2363
+                         BattleMech    H             Unit          0      6     3      1715                  Name
+                         BattleMech    M      EMP-6A Emperor       0      6     4      1067         Ensign Germain Tozzi
+                                                                                4      1420
+3rd Maniple  Medium          Type    Class      ON1-K Orion      Rank     P     4       937              Elenore Stufi
+                Century  BattleMech    M    HBK-4H Hunchback       2      5           7502 BV         Vittoriano Erbetto
+                         BattleMech    M    TDR-7M Thunderbolt     0      6   Total  14342 BV
+             Medium      BattleMech    M                           0      4                             Remo Ferrero
+                Century  BattleMech    M       ICR-2S Icarus II    0      5     G        BV          Fiammetta Grande
+                         BattleMech    M                           0      5     2      1716
+                                                     Unit                       4       889                  Name
+                             Type    Class   CN9-Ar Centurion    Rank     P     4      1310      Principies Darcia O'Hagan
+                         BattleMech    H     WTH-2 Whitworth       1      6     4      1148
+                         BattleMech    M     TBT-5N Trebuchet      0      6     4      1226          Hakeema Ghassan
+                         BattleMech    M    WTH-2H Whitworth       0      5           6289 BV       Tawfeeqa Barendran
+                         BattleMech    M     CN9-Ar Centurion      0      5     G        BV
+                         BattleMech    M                           0      4     4      1166            Chris bin Wasim
+                                                     Unit                       3      1470          Gheorghe Paduretu
+                                              RFL-5M Rifleman          Cohor    4      1778
+                                               MLN-1C Merlin                    3      1895                  Name
+                                            WVR-11M Wolverine                   4      1085    Centurion Vera Chandramouli
+                                              CNS-5M Cronus                           7394 BV
+                                                                              Total  13683 BV         Ryan MacFetridge
+                                               ICR-2S Icaris II               Total  44495 BV        Orlando Fern�ndez
+
+                                                                                                          Akili Garang
+                                                                                                   Sharon Karsumaatmaja
+
+
+1st Maniple  Heavy                 Type    Class            Unit                        Rank     P     G        BV                 Name               Notes
+                Century        BattleMech    M     WVR-11M Wolverine                      3      3     3      2560        Legatus Jonas Haskins       Notes
+                               BattleMech    H                                            0      6     4      1403                                    Notes
+             Medium            BattleMech    H        ARC-2R Archer                       0      4     4      1483          Serafino Tapanelli        Notes
+                Century        BattleMech    H      JM6-HJaegerMech                       0      5     4      1473          Geoffroy Altichiero       Notes
+                               BattleMech    M      CPLT-H2 Catapult                      0      6     3      1332                                    Notes
+                                                   WHT-2H Whitworth                                          8251 BV          Jules Capellari
+                                   Type    Class                                        Rank     P     G        BV           Teodoro Albertoni
+                               BattleMech    H              Unit                          1      3     3      1767
+                               BattleMech    M       RFL-5M Rifleman                      0      6     4      1403                 Name
+                               BattleMech    M        ARC-2R Archer                       0      6     4      1234      Centurion Angela Capriati
+                               BattleMech    M    WHM-6R Warhammer                        0      4     4      1263
+                               BattleMech    M     WTH-2H Whitworth                       0      5     3      1378              Zarah Satiro
+                                                   WTH-2H Whitworth                                          7045 BV          Fausta Sonnino
+                                                                                                 P   Total  15296 BV       Leopoldo Genovese
+2nd Maniple  Heavy              Type       Class      Unit                              Rank     5                           Sienna Vitagliano
+                Century        Vehicle       H    LRM Carrier                             2      6     G        BV
+                               Vehicle       H    LRM Carrier                             0      5     2      1166                 Name
+             Heavy             Vehicle       H    LRM Carrier                             0      4     4       791         Principies Vanni Pitti
+                Century        Vehicle       H    LRM Carrier                             0      6     4       833
+                               Vehicle       H    LRM Carrier                             0            3      1100            Claudina Vasti
+                                                                                                 P     4       791         Gregorio DalMaistro
+                                Type       Class      Unit                              Rank     3           4681 BV
+                               Vehicle       H     Po (LB-X)                              1      5     G        BV           Lucas Terminiello
+                               Vehicle       H     Po (LB-X)                              0      6     4       934           Sienna Campione
+                               Vehicle       H     Po (LB-X)                              0      6     3       934
+                               Vehicle       H     Po (LB-X)                              0      4     3       902                 Name
+                               Vehicle       H     Po (LB-X)                              0            3       902    Centurion Maurizio Deangelo
+                                                                                                 P     4       856
+3rd Maniple                     Type       Class                      Unit              Rank     5           4528 BV          Gregorio Morra
+                               Vehicle       H    LT-MOB-25F Mobile Long Tom Artillery    2          Total  9209 BV           Rosalia Piepoli
+          Artillery Artillery  Vehicle        L                                           0      4                           Virgilio Torrigiano
+                               Vehicle        L                Loader Carriage            0            G        BV            George Bettiza
+                               Vehicle       H                Support Carriage            0      P     2      1016
+                               Vehicle        L   LT-MOB-25F Mobile Long Tom Artillery    0      5             148                 Name
+                                                               Loader Carriage                         4       152    Principies Serafina Savoldelli
+                                Type       Class                                        Rank     6             799
+                               Vehicle       H                        Unit                1            G       148           Valerio Minutillo
+                               Vehicle        L   LT-MOB-25F Mobile Long Tom Artillery    0   Cohor    4     2263 BV          Carolina Sospiri
+                               Vehicle        L                                           0                     BV
+                               Vehicle       H                 Loader Carriage            0            4       726              Virginia Esini
+                               Vehicle        L            Ammunition Carriage            0                    148            Vedetta Fiorelli
+                                                  LT-MOB-25F Mobile Long Tom Artillery               Total     148
+                                                                                                     Total     690                 Name
+                                                               Loader Carriage                                 148      Centurion Omero Folena
+                                                                                                             1860 BV
+                                                                                                            4123 BV            Agnella Tadini
+                                                                                                            28628 BV         Brunetta Panatta
+
+                                                                                                                               Ceria Daniele
+                                                                                                                              Fabiana Brando
+
+
+1st Company  Medium        Type    Class             Unit       Rank      P        G        BV                   Name          Notes  Force  Veteran
+                Lance  BattleMech    H          TundraWolf 5      4       2        1      5343    Colonel Ashley Gorman        Notes
+                       BattleMech    M    SHD-7H Shadow Hawk      0       3        4      1673                                 Notes
+             Medium    BattleMech    M    SHD-7H Shadow Hawk      0       5        2      1952                Ratko Gvero
+                Lance  BattleMech    M        EYL-45A Eyleuka     0       4        4      1526               Rexhep Coven      Notes
+                                                                                        10494 BV           Barbara Makungu     Notes
+             Medium        Type    Class             Unit       Rank      P        G        BV                                 Notes
+                Lance  BattleMech    H    SHD-7H Shadow Hawk      1       2        2      2453                   Name
+                       BattleMech    M                            0       5        4      1467              Ensign Ty Were     Notes
+                       BattleMech    M      MHL-6MC Marshall      0       3        3      1997               Kian Acheson      Notes
+                       BattleMech    M        EYL-45A Eyleuka     0       5        3      1350               Shawn Brown       Notes
+                                                                                         7267 BV             Isayu Mankad
+                           Type    Class    CAL-1MAF Calliope   Rank      P        G        BV
+                       BattleMech    M                            1       3        1      3030                   Name
+                       BattleMech    M               Unit         0       3        2      2465            Ensign Todd Albats
+                       BattleMech    M        AGT-1A Agrotera     0       5        3      1277             Casandra Kurucz
+                       BattleMech    M      MHL-6MC Marshall      0       5        4      1125
+                                          SHD-2H Shadow Hawk                             7897 BV            Benigna Sciama
+                                            CAL-1MAF Calliope   Rank      P      Total  25658 BV        M-sra Task�pr�l�z�de
+                                                                  2       3
+2nd Company  Medium        Type    Class             Unit         0       5        G        BV                 Name
+                Lance  BattleMech    M      CAL-1MAF Calliope     0       4        1      2160    Commander Maitilde Carter
+                       BattleMech    M      MHL-6MC Marshall      0       3        4      1467
+             Medium    BattleMech    M    SHD-2Hb Shadow Hawk                      2      2085          Fatuimoana Alkira
+                Lance  BattleMech    M      MHL-6MC Marshall    Rank      P        3      2112              Stan Pestov
+                                                                  1       5              7824 BV
+             Medium        Type    Class             Unit         0       5        G        BV         Summer McQueale
+                Lance  BattleMech    H       MAD-5LMarauder       0       4        2      3142
+                       BattleMech    M    SHD-2Hb Shadow Hawk     0       5        2      1896                 Name
+                       BattleMech    M      CAL-1MAF Calliope                      2      1733        Ensign Roshni Veena
+                       BattleMech     L                         Rank      P        2       952
+                                               STG-6L Stinger     1       3              7723 BV          Advika Liekmar
+                           Type    Class                          0       4        G        BV             Fraser Atholl
+                       BattleMech    H               Unit         0       3        2      2796
+                       BattleMech    M      CTF-3LL Cataphract    0       5        2      2124               Dave Men
+                       BattleMech    M                                             2      2275
+                       BattleMech     L        SYU-2b Sha Yu    Rank      P        2      1610                 Name
+                                          SHD-2Hb Shadow Hawk     2       3              8805 BV       Ensign Ki-seop Han
+                                                                  0       4      Total  24352 BV        Josephine Jortikka
+                                               ABS-3T Anubis      0       5
+                                                                  0       5        G                       Nawaal Jabir
+                                                     Unit                          3                      Bilel Salomon
+                                            CTF-3LL Cataphract  Rank      P        2
+3rd Company  Medium        Type    Class                          1       4        3        BV                   Name
+                Lance  BattleMech    H        THR-C4 Thunder      0       5        2      2396    Commander Barbara Olszewski
+                       BattleMech    H      VND-3Lr Vindicator    0       4               3123
+             Medium    BattleMech    M                            0       5        G      1254               Rich Nykvist
+                Lance  BattleMech    M        EYL-45A Eyleuka                      2      1942             Rafi bin Nu'man
+                                                                Rank      P        2     8715 BV           Jedrik Bartoszak
+             Medium        Type    Class             Unit         1       4        3        BV
+                Lance  BattleMech    H       CRD-8L Crusader      0       4        3      2620                   Name
+                       BattleMech    M        EYL-45A Eyleuka     0       4               1942        Ensign Tomelty Ventriss
+                       BattleMech    M      MHL-6MC Marshall      0       5        G      1936
+                       BattleMech    M    SHD-7H Shadow Hawk                       4      1736               Dylan Lahiri
+                                                                      Battalion    2     8234 BV            Xiao-mei Goei
+                           Type    Class             Unit                          3        BV             Melaine Massari
+                       BattleMech    H      CTF 3LL Cataphract                     3      1830
+                       BattleMech    M    PHX-4W Phoenix Hawk                             2148                   Name
+                       BattleMech    M    PHX-4W Phoenix Hawk                    Total    1841        Ensign Pamela Venktesh
+                       BattleMech    M    PHX-4W Phoenix Hawk                    Total    1674
+                                                                                         7493 BV         Richello bin Kardal
+                                                                                        24442 BV            Davide Lemos
+                                                                                        74452 BV            Sean Hickmott
+
+
+1st Company  Medium        Type    Class             Unit       Rank      P        G        BV                  Name             Notes  Force  Veteran
+                Lance  BattleMech    H       MAD-7R Maruader      3       3        2      3733      Lt Colonel Isolde Centrella  Notes
+                       BattleMech    M    SHD-2Hb Shadow Hawk     0       6        3      1571                                   Notes
+             Medium    BattleMech    M      CAL-1MAF Calliope     0       6        4      1069               Brock Sallis
+                Lance  BattleMech    M    PXH-4W Phoenix Hawk     0       4        3      1841           Brittani Bainbrigge     Notes
+                                                                                         8214 BV         Afeefa bin Hashim       Notes
+             Medium        Type    Class             Unit       Rank      P        G        BV                                   Notes
+                Lance  BattleMech    M        EYL-45A Elueuka     1       4        4      1526                  Name
+                       BattleMech    M    SHD-2Hb Shadow Hawk     0       6        3      1571     Ensign Maximilien Guillaume   Notes
+                       BattleMech    M      CAL-1MAF Calliope     0       5        4      1125                                   Notes
+                       BattleMech    M      CAL-1MAF Calliope     0       6        4      1069               Carol Griffin       Notes
+                                                                                         5291 BV         Mandisa Chiwanda
+                           Type    Class             Unit       Rank      P        G        BV
+                       BattleMech    H    PEN-2MAF Penthesilea    1       4        4      2017              Miguel Vargas
+                       BattleMech    M                            0       6        4      1499
+                       BattleMech    M        AGT-1A Agrotera     0       5        3      1674                  Name
+                       BattleMech    M    PHX-4W Phoenix Hawk     0       5        3      1760          Ensign Libby Johnsen
+                                                                                         6950 BV         Eririn Kobayakawa
+2nd Company  Medium        Type    Class     MHL-6MC Marshal    Rank      P      Total  20455 BV
+                Lance  BattleMech    H                            2       4                                  Iva Bagadion
+                       BattleMech    M               Unit         0       4        G        BV        Mairanoush Sirakanian
+             Medium    BattleMech    M      CPLT-C5A Catapult     0       4        3      2339
+                Lance  BattleMech    M      CAL-1MAF Calliope     0       6        4      1238                  Name
+                                                                                   3      1820    Commander Corina Antonescu
+             Medium        Type    Class       SYU-2B Sha Yu    Rank      P        3      1617
+                Lance  BattleMech    H    SHD-7H Shadow Hawk      1       4              7014 BV        Isabelle Schichegger
+                       BattleMech    H                            0       4        G        BV               Lewis Wyatt
+                       BattleMech    M               Unit         0       4        4      1949               Wasim Jafar
+                       BattleMech    M      CPLT-C5A Catapult     0       6        3      2421
+                                          PEN-2MAF Penthesilea                     3      1831                  Name
+                           Type    Class                        Rank      P        3      1617        Ensign Eveline Descultu
+                       BattleMech    H        EYL-45A Elueuka     1       4              7818 BV
+                       BattleMech    M    SHD-7H Shadow Hawk      0       4        G        BV           Jeannette Dupont
+                       BattleMech    M                            0       5        3      2339          Collena McQuhirrie
+                       BattleMech    M               Unit         0       6        3      1936
+                                            CPLT-C5A Catapult                      4      1125              K�z�bas Riedel
+3rd Company  Light         Type    Class     MHL-6MC Marshal    Rank      P        3      1212
+                Lance  BattleMech    M      CAL-1MAF Calliope     2       3              6612 BV                Name
+                       BattleMech     L     VND-3Lr Vindicator    0       4      Total  21444 BV        Ensign Ahmad Cockx
+             Light     BattleMech     L                           0       6
+                Lance  BattleMech     L              Unit         0       5        G        BV             Lemira Zalesov
+                                              EYK-4SA Elueuka                      4      1664           Femmetje Michels
+             Light         Type    Class       ABS-4C Anubis    Rank      P        4       916
+                Lance  BattleMech    M                            1       3        3      1013               Saad Fudail
+                       BattleMech     L        RVN-4L Raven       0       6        4      1012
+                       BattleMech     L         MEB-9 Ebony       0       6              4605 BV                Name
+                       BattleMech     L                           0       4        G        BV         Captain Imoko Kokawa
+                                                     Unit                          2      2651
+                           Type    Class       AGT-1A Agotera   Rank      P        4       829              Mychele Fariq
+                       BattleMech    H         RVN-4L Raven       1       3        4      1093               Katie Stites
+                       BattleMech    M         ABS-3T Anubis      0       4        3      1518              Sean Perham
+                       BattleMech     L        ABS-3T Anubis      0       6              6091 BV
+                       BattleMech     L                           0       4        G        BV                  Name
+                                                     Unit                          4      2201           Lt. Felicity Dupree
+                                          PEN-2MAF Penthesilea        Battalion    4      1736           Hallinan MacKinley
+                                                                                   3      1013
+                                              AGT-1A Agrotera                      3      1170              Dahna Ferrari
+                                               RVN-4L Raven                              6120 BV        Aleksander S�rensen
+                                            D9-G10 Duan Gung                     Total  16816 BV
+                                                                                 Total  58715 BV                Name
+                                                                                                         Lt. Zubaida Shareef
+
+                                                                                                           Dereje Mothudi
+                                                                                                         Ruth Parthasarathy
+
+                                                                                                          Feopent Chikodi
+
+
+1st Company  Medium        Type    Class           Unit      Rank  P  G  BV           Name                       Notes  Force  Veteran
+                Lance  BattleMech    H        Crossbow G                                                         Notes
+                       BattleMech    H       OTL-8E Ostsol   4     4  2  2657         Colonel Gabrielle Martino  Notes
+                       BattleMech    H       HD-2F Hound
+                       BattleMech    M         ERS-2H Eris   0     5  4  1552         Frank Holden
+
+                           Type    Class           Unit      0     4  4  1528         Hakem Ghuman
+                       BattleMech    H       AGS-4D Argus
+                       BattleMech    H      FLC-8R Falconer  0     4  4  1841         Boguslaw Wojcik
+                       BattleMech    H       AGS-4D Argus
+                       BattleMech    M    CRN-7M Carronade               7578 BV
+
+             Medium        Type    Class           Unit      Rank  P  G  BV           Name
+                Lance  BattleMech    H         Dominator
+                       BattleMech    H       HD-2F Hound     1     5  3  1966         Lt. Jake Frenkiel
+                       BattleMech    H       AGS-4D Argus
+                       BattleMech    M       AGS-4D Argus    0     4  3  2945         Minh Minh
+
+                                                             0     6  4  1556         Joel Dinh
+
+                                                             0     6  4  1709         Kirit Visvanathan
+
+                                                                         8176 BV
+
+             Medium                                          Rank  P  G  BV           Name
+                Lance
+                                                             1     6  3  3501         Lt. Rom�o
+
+                                                             0     5  4  1389         Ahupathi Ogola
+
+                                                             0     6  4  1556         Masaharu Fujii
+
+                                                             0     6  3  1900         Chris Mestnikov
+
+                                                                         8346 BV
+
+                                                                      Total 24100 BV
+
+
+1st Company  Medium        Type    Class            Unit        Rank      P        G        BV                Name          Notes  Force  Veteran
+                Lance  BattleMech    H     TDR-7S Thunderbolt     3       4        2      2436         Major Miju Bomas     Notes
+                       BattleMech    M                            0       5        4      2131                              Notes
+             Medium    BattleMech    M            Griffin C       0       4        3      2559                Naomi
+                Lance  BattleMech    M      RWD-R1 Rawhide        0       5        3      1610            Clare Zbruev      Notes
+                                          GDR-1C Gravedigger                             8736 BV           Joe Vrbohny      Notes
+             Medium        Type    Class                        Rank      P        G        BV                              Notes
+                Lance  BattleMech    M              Unit          1       6        4      1275                Name
+                       BattleMech    M    GDR-1C Gravedigger      0       4        3      1955          Lt. Leigh Krasicki  Notes
+                       BattleMech    M      WVR-9R Wolverine      0       5        4      1342          Avdikiy Steveson    Notes
+                       BattleMech    M    GDR-1C Gravedigger      0       4        4      2133                              Notes
+                                                                                         6705 BV           Heli Zeitler
+                           Type    Class    RWD-R1 Rawhide      Rank      P        G        BV           Aubree Pengilly
+                       BattleMech    M                            1       4        4      1525
+                       BattleMech    M              Unit          0       4        3      2017                Name
+                       BattleMech    M      LGN-2D Legionare      0       4        4      1629        Lt. Regina Rucklova
+                       BattleMech    M       CMA-2K Chimera       0       5        3      1610
+                                            WVR-9R Wolverine                             6781 BV          Veli Hatsutori
+2nd Company  Medium        Type    Class  GDR-1C Gravedigger    Rank      P      Total  22222 BV           Jania Tilden
+                Lance  BattleMech    M                            2       4                                Zoya Pesko
+                       BattleMech    M              Unit          0       5        G        BV
+             Medium    BattleMech    M           Goshawk          0       6        4      2605                Name
+                Lance  BattleMech    M     ENF-6M Enforcer III    0       6        4      1460      Captain Carolyn Foster
+                                            WVR-9R Wolverine                       4      1407
+             Medium        Type    Class   LGN-2D Legionnaire   Rank      P        4      1317          Ruzena Valdaev
+                Lance  BattleMech    H                            1       3              6789 BV           Oran Jones
+                       BattleMech    M              Unit          0       4        G        BV
+                       BattleMech    M          Mad Cat IV        0       5        2      4504        Daisy Baghdasarian
+                       BattleMech    M     BSW-X4 Bushwaker       0       4        4      1926
+                                           ENF-6M Enforcer III                     4      1460                Name
+                           Type    Class   BSW-X4 Bushwaker     Rank      P        3      2311          Lt. Esme Roland
+                       BattleMech    M                            1       5             10201 BV         Teguh Tarpana
+                       BattleMech    M              Unit          0       4        G        BV          Parasher Pritish
+                       BattleMech    M     ENF-6M Enforcer III    0       6        3      1752         Raghavan Daruka
+                       BattleMech    M                            0       6        3      1778
+                                             DV-6Mr Dervish                        4      1275                Name
+3rd Company  Medium        Type    Class  GDR-1C Gravedigger    Rank      P        4      1275            Lt. Chau Kang
+                Lance  BattleMech    M    GDR-1C Gravedigger      2       4              6080 BV        Alyona Akhapkin
+                       BattleMech    M                            0       6      Total  23070 BV          Luther Zhang
+             Medium    BattleMech    M              Unit          0       5                              Debra Watson
+                Lance  BattleMech    M          Hellhound 8       0       6        G        BV
+                                            RWD-R1 Rawhide                         4      2417                Name
+             Medium        Type    Class   LGN-2D Legionnaire   Rank      P        4      1842      Captain Tori Hajdaraga
+                Lance  BattleMech    H    GDR-1C Gravedigger      1       4        4      1386    Hoang-Thanh Nguyen-Khoa
+                       BattleMech    M                            0       6        3      1557
+                       BattleMech    M              Unit          0       5              7202 BV        Shih-Kuan Kwan
+                       BattleMech     L   WHD-8R Warhammer        0       4        G        BV       Maxine Pagkalinawan
+                                           LGN-2D Legionnaire                      4      1867
+                           Type    Class                        Rank      P        4      1317                Name
+                       BattleMech    H          ERS-2H Eris       1       5        4      1674          Lt. Ceri Baldena
+                       BattleMech    M       CMA-2K Chimera       0       6        3      2017       Ruwaida Abu al Khayr
+                       BattleMech    M                            0       4              6875 BV
+                       BattleMech    M              Unit          0       4        G        BV             Yann Murri
+                                          WHM-8R Warhammer                         2      2376               Mary Ou
+                                                                      Battalion    3      1772
+                                             CMA-2K Chimera                        4      1476                Name
+                                          GDR-1C Gravedigger                       4      1525         Lt. Margita Gorecki
+                                           LGN-2D Legionnaire                            7149 BV
+                                                                                 Total  21226 BV          Randolph Kis
+                                                                                 Total  66518 BV         Alanna Cormier
+                                                                                                         Randa Kutaiba
+
+
+1st Company  Light         Type    Class            Unit        Rank      P        G        BV               Name           Notes  Force  Veteran
+                Lance  BattleMech    M        Hunchback C         3       5        2      2650        Major Joya Renaud     Notes
+                       BattleMech    M     ENF-6M Enforcer III    0       4        4      1606                              Notes
+             Light     BattleMech     L     VLK-QDD Valkyrie      0       5        4       834            Olga Harvey
+                Lance  BattleMech     L     VLK-QDD Valkyrie      0       5        3      1001       Teodozji Klarkowski    Notes
+                                                                                         6091 BV                            Notes
+             Light         Type    Class            Unit        Rank      P        G        BV         Nhunguyen Xiong      Notes
+                Lance  BattleMech    M    B3-HND Bloodhound       1       5        4      1005
+                       BattleMech     L                           0       4        3      1233               Name           Notes
+                       BattleMech     L      GRM-01B Garm         0       5        4       804       Lt. Adrienne O'Bryan   Notes
+                       BattleMech     L       NXS1-C Nexus        0       6        4       946                              Notes
+                                            PNT-13K Panther                              3988 BV         Vidaloca Catli
+                           Type    Class                        Rank      P        G        BV          Cameron Zaim
+                       BattleMech    H              Unit          1       6        4      1666         Claudio Mart�nez
+                       BattleMech    M    GHR-8K Grasshopper      0       4        4      1482
+                       BattleMech     L                           0       4        3      1056               Name
+                       BattleMech     L      DV-6Mr Dervish       0       4        4       983           Lt. Heidi Loth
+                                              EGL-2M Eagle                               5187 BV       Bernard Beddoes
+2nd Company  Light         Type    Class   V4-LNT-K7 Valliant   Rank      P      Total  15266 BV       Dan Fassbaender
+                Lance  BattleMech    M                            2       4                          Krzysztof Aghaniants
+                       BattleMech    M              Unit          0       6        G        BV
+             Light     BattleMech     L    ENF-6M Enforcer III    0       6        3      1927               Name
+                Lance  BattleMech     L   LGN-2D Legionnaire      0       5        4      1317     Captain Tarika Chadhar
+                                          HMC-13 Herbit Crab                       4       694
+             Light         Type    Class                        Rank      P        3      1109        Tristan Hagelauer
+                Lance  BattleMech    M          NX-80 Nyx         1       3              5047 BV        Pietrek Dudynic
+                       BattleMech    M                            0       6        G        BV       Snjezana Jokanovic
+                       BattleMech     L             Unit          0       6        2      1688
+                       BattleMech     L   B3-HND Bloodhound       0       5        4      1452               Name
+                                                                                   4       878       Lt. Beatrice Wassel
+                           Type    Class    CMA-2K Chimera      Rank      P        3      1195
+                       BattleMech    M          NX-80 Nyx         1       4              5213 BV           Kala Sachi
+                       BattleMech    M                            0       6        G        BV          Ashraf bin Afeef
+                       BattleMech     L     PNT-13K Panther       0       6        4      1280       Leontine Duimelaar
+                       BattleMech     L                           0       4        4      1557
+                                                    Unit                           3       983               Name
+3rd Company  Light         Type    Class     DV-6Mr Dervish     Rank      P        4       792         Lt. Fermina Lalas
+                Lance  BattleMech    M    GDR-1C Gravedigger      2       3              4612 BV
+                       BattleMech    M     V4-LNT-K7 Valliant     0       6      Total  14872 BV         Rachel Baruti
+             Light     BattleMech     L     VLK-QDD Valkyrie      0       6                            F�rid� Darichev
+                Lance  BattleMech     L                           0       4        G        BV          Saalima Domki
+                                                    Unit                           2      2942
+             Light         Type    Class  BSW-X4 Bushwacker     Rank      P        4      1407               Name
+                Lance  BattleMech    M    VWVR-9R Wolveringe      1       3        4       887    Captain Rogelia Robinson
+                       BattleMech    M                            0       5        3      1180
+                       BattleMech     L      GRM-01B Garm         0       4              6416 BV       Caitlin Sheppard
+                       BattleMech     L    V4-LNT-K7 Valliant     0       5        G        BV            Ludovic Mas
+                                                                                   4      1675            Elmo Boian
+                           Type    Class            Unit        Rank      P        3      2327
+                       BattleMech    M       Phoenix Hawk C       1       3        4       983               Name
+                       BattleMech    M      RWD-R1 Rawhide        0       6        4       834        Lt. Conn Quodling
+                       BattleMech     L    V4-LNT-K7 Valliant     0       4              5819 BV
+                       BattleMech     L     VLK-QDD Valkyrie      0       4        G        BV           Lewis Bradley
+                                                                                   2      2942          Jordan Neelesh
+                                                    Unit              Battalion    4      1107          Arthur Gj�sund
+                                          BSW-X4 Bushwacker                        4       756
+                                                                                   4       983               Name
+                                              BJ-5 Blackjack                             5788 BV      Borghild Skoglund
+                                             SDR-9M Spider                       Total  18023 BV     Marjaana bin Dawud
+                                           V4-LNT-K7 Valliant                    Total  48161 BV
+                                                                                                          Eva Resotka
+                                                                                                         Thanos Mihas
+
+
+1st Company  Medium        Type  Class           Unit       Rank      P        G        BV            Name             Notes  Force  Veteran
+                Lance  Vehicle     H            Pilum         3       5        4      1121    Major Bernard Chen       Notes
+                       Vehicle     M    LRM Carrier (3055)    0       5        4       798                             Notes
+             Medium    Vehicle     M    LRM Carrier (3055)    0       5        4       798        Jilenko Brion
+                Lance  Vehicle      L       Tamerlane 2       0       5        4       359       Daniele Ciappi        Notes
+                                                                                     3076 BV      Iraten Karani        Notes
+             Medium        Type  Class           Unit       Rank      P        G        BV                             Notes
+                Lance  Vehicle     H           Kinnol         1       6        4      1165            Name
+                       Vehicle     M      Carindal (VTOL)     0       4        4       705      Lt. Jos� Campos        Notes
+                       Vehicle     M      Carindal (VTOL)     0       4        4       705    Angelica Bainbridge      Notes
+                       Vehicle      L     Pegasus (3058)      0       6        3       819                             Notes
+                                                                                     3394 BV        Ami Serra
+                           Type  Class           Unit       Rank      P        G        BV       Laire Mahoney
+                       Vehicle     M        JES 1 (3082)      1       5        4       978
+                       Vehicle     M        JES 1 (3082)      0       6        3      1134            Name
+                       Vehicle     M        JES 1 (3082)      0       6        4       929     Lt. Fusik Poborsky
+                       Vehicle     M        JES 1 (3082)      0       4        4      1076      Corinne Sherrill
+                                                                                     4117 BV   Kurara Nakamura
+                                                 Unit       Rank      P      Total  10587 BV
+                                              Vedette         2       5                          Valarae Molina
+                                              Vedette         0       5        G
+2nd Company  Medium        Type  Class        Vedette         0       5        3        BV              Name
+                Lance  Vehicle     M          Vedette         0       4        4       570    Captain Luann Rucker
+                       Vehicle     M                                           4       475
+             Medium    Vehicle     M             Unit       Rank      P        4       475          Jamie Cayzer
+                Lance  Vehicle     M      Stygian (Armor)     1       3                523            Kafi Ghali
+                                          Stygian (Armor)     0       4        G     2043 BV
+             Medium        Type  Class    Stygian (Armor)     0       4        4        BV      Maria-Lourdes Nery
+                Lance  Vehicle     M      Stygian (Armor)     0       4        4      1201
+                       Vehicle     M                                           4      1101              Name
+                       Vehicle     M             Unit       Rank      P        4      1101    Lt. Adelajda Paradowski
+                       Vehicle     M          Predator        1       4               1101
+                                              Predator        0       6        G     4504 BV      Eugene Biacchi
+                           Type  Class        Predator        0       5        3        BV         Rachel Brown
+                       Vehicle     M          Predator        0       4        4      1023        Elisabete Arrighi
+                       Vehicle     M                                           4       736
+                       Vehicle     M             Unit       Rank      P        3       775              Name
+                       Vehicle     M       Patton (Ultra)     2       3               1023      Lt. Bob Korkizoglou
+                                            JES 1 (3082)      0       5      Total   3557 BV   Sheridan Wonnacott
+                                                              0       5             10104 BV
+                                               Cavalry        0       6        G                    Dylan Alatas
+                                               Cavalry                         3                 Jaime Veerasamy
+                                                            Rank      P        4
+3rd Company  Light         Type  Class           Unit         1       6        4        BV               Name
+                Lance  Vehicle     H         Tokugawa         0       4        3      1670    Captain Run-ming Zheng
+                       Vehicle     M         Musketeer        0       6                978
+             Light     Vehicle      L       JES 1 (3082)      0       5        G       503         Patricia Benson
+                Lance  Vehicle      L       JES 1 (3082)                       3       583          Elijah McCall
+                                                            Rank      P        4     3734 BV       Mae Kovacevic
+             Light         Type  Class           Unit         1       5        3        BV
+                Lance  Vehicle     H     Main Gauche (XL)     0       6        4      1058               Name
+                       Vehicle     M     Main Gauche (XL)     0       6               1232         Lt. Fitri Subadio
+                       Vehicle      L    Main Gauche (XL)     0       5        G      1134        Priscilla Sukarno
+                       Vehicle      L    Main Gauche (XL)                      4       978        Lois Kartosuwiryo
+                                                                  Battalion    4     4402 BV       Fevroniya Le D�
+                           Type  Class                                         3        BV
+                       Vehicle      L                                          3       464               Name
+                       Vehicle      L                                                  441        Lt. Wira Chrobak
+                       Vehicle      L                                        Total     538
+                       Vehicle      L                                        Total     557           Luis V�zquez
+                                                                                     2000 BV    Olga Kianyandaarwa
+                                                                                    10136 BV
+                                                                                    30827 BV         Neda Nderu
+
+
+            Medium        Type    Class           Unit       Rank  P  G     BV       Name              Notes  Force  Veteran
+               Flight  AeroSpace    M      LCF-R16 Lucifer                                             Notes
+                       AeroSpace    M    LTN-G15b Lightning  2     5  2     2020 Captain Cipto Sumual  Notes
+
+Light Wing                                        Unit       0     6  4     1587     Abidin Kabaila
+                                            F-11 Cheetah
+                                          SYD-Z3A Seydlitz                  3607 BV
+
+                          Type    Class           Unit       Rank  P  G     BV       Name
+                       AeroSpace     L       SB-29 Sabre
+            Light      AeroSpace     L       SB-29 Sabre     1     4  4     619      Lt. Hui Zhou
+               Flight
+
+                                                             0     6  4     488      Wiwit Comino
+
+                                                                            1107 BV
+
+                          Type    Class                      Rank  P  G     BV       Name
+                       AeroSpace     L
+            Light      AeroSpace     L                       1     6  3     915      Lt. Gunna Towes
+               Flight
+
+                                                             0     4  4     868      Thu-Nguyet Phu
+
+                                                                            1783 BV
+
+                                                                      Wing  6497 BV
+
+
+Artillery Company  Battery  Type     Class  Unit                                  Rank  P  G      BV       Name                Notes                                   Force  Veteran
+                      1
+                            Vehicle  H      LT-MOB-25F Nobile Long Tom Artillery  1     6  3      842 Captain Rasheeda Nyoike
+
+                            Vehicle  L      Ammunition Carriage                                   148      Liach Featherstone
+
+                            Vehicle  L      Loader Carriage                                       148      Maisara Mothudi
+
+                            Vehicle  L      Support Carriage                                      152      Luljetz Alfaro      4 Tons Comms Equipment (+2 Initiative)
+
+                                                                                                  1290 BV
+
+                   Battery  Type     Class  Unit                                  Rank  P  G      BV       Name                Notes
+                      2
+                            Vehicle         LT-MOB-25F Nobile Long Tom Artillery  0     6  4      690      Shafiq Ueno
+
+                            Vehicle         Ammunition Carriage                                   148      Bert Ghey
+
+                            Vehicle         Loader Carriage                                       148      Kalena Loreto
+
+                            Vehicle         Drone Command Cariage                                 152      Fakhry Reda         UAV Drone (Spotter)
+
+                                                                                                  1138 BV
+
+                   Battery  Type     Class  Unit                                  Rank  P  G      BV       Name                Notes
+                      3
+                            Vehicle  H      LT-MOB-25F Nobile Long Tom Artillery  0     6  4      690      Derek Wright
+
+                            Vehicle  L      Ammunition Carriage                                   148      Tat�na Krejcha
+
+                            Vehicle  L      Loader Carriage                                       148      Isoke Chuma
+
+                            Vehicle  L      Drone Command Cariage                                 152      Dore Mammeri        UAV Drone (Spotter)
+
+                                                                                                  1138 BV
+
+                   Battery  Type     Class  Unit                                  Rank  P  G      BV       Name                Notes
+                      4
+                            Vehicle  H      LT-MOB-25F Nobile Long Tom Artillery  0     6  3      842      Keijo Koskimaki
+
+                            Vehicle  L      Ammunition Carriage                                   148      Steve Boehm
+
+                            Vehicle  L      Loader Carriage                                       148      Henryk Moiseev
+
+                            Vehicle  L      Drone Command Cariage                                 152      Kai Marushko        UAV Drone (Spotter)
+
+                                                                                                  1290 BV
+
+                                                                                           Total  4856 BV

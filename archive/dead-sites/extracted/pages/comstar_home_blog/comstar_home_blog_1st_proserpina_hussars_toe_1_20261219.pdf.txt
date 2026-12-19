@@ -1,0 +1,759 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2026/10/1st-proserpina-hussars-toe-1.pdf
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_1st_proserpina_hussars_toe_1_20261219.pdf
+TITLE: 1st-proserpina-hussars-toe-1.pdf
+
+Bat Company Lance                                                                                                 Unit   Model   Tonnage                     Name            Skill            BV   G  P  Experience  Type        Carried By
+                                                                                                                        WHM-6R                                     Gunnery / Piloting: 2/3                                       Fortress #1
+                                                                                                     Warhammer          ARC-2R      70    Hermengildo Torres       Gunnery / Piloting: 1/3  2182   2  3  Elite       BattleMech  Fortress #1
+                                                                                                                        DRG-1G      70    Tai-sa Rokuro Kamei      Gunnery / Piloting: 3/5  2836                                 Fortress #1
+                                                                                     HQ              Archer             GHR-5N      60    Martha Schiffer          Gunnery / Piloting: 3/4  1560   1  3  Heroic      BattleMech  Fortress #1
+                                                                                                                        WHM-6R      70    Rapu Anka                Gunnery / Piloting: 4/3  1995                                 Fortress #1
+                                                                                                     Grand Dragon       ARC-2R      70    Megan Erkan              Gunnery / Piloting: 2/3  1559   3  5  Veteran     BattleMech  Fortress #1
+                                                                                                                        WHM-6K      70    Shu-sa Jacinthe Dumas    Gunnery / Piloting: 2/3  2481                                 Fortress #1
+                                                                                                     Grasshopper        WHM-6R      70    Arhippa Lahtela          Gunnery / Piloting: 3/4  2192   3  4  Veteran     BattleMech  Fortress #1
+                                                                                                                        DRG-1G      70    Carol Tasilova           Gunnery / Piloting: 3/4  1715                                 Fortress #1
+               3rd BattleMech Company 2nd BattleMech Company 1st BattleMech Company      1st Heavy   Warhammer          DRG-1N      60    John Douglas             Gunnery / Piloting: 1/4  1716   4  3  Elite       BattleMech  Fortress #1
+                                                                                             Lance                      DRG-1G      60    Ansansa Cu               Gunnery / Piloting: 4/3  1980                                 Fortress #1
+                                                                                                     Archer             DRG-1N      60    Chu-i Jack Bignal        Gunnery / Piloting: 3/3  1560   2  3  Elite       BattleMech  Fortress #1
+                                                                                                                        HBK-4P      60    Shamim Priyavardhan      Gunnery / Piloting: 2/4  1620                                  Union #1
+                                                                                                     Warhammer           TBT-5N     50    Wilfried de Deugd        Gunnery / Piloting: 2/3  1753   2  3  Elite       BattleMech   Union #1
+                                                                                                                        GRF-1N      50    Tracy Evans              Gunnery / Piloting: 3/3  2001                                  Union #1
+                                                                                                     Warhammer          HBK-4P      55    Chu-i Robert Hammond     Gunnery / Piloting: 4/6  1832   3  4  Veteran     BattleMech   Union #1
+                                                                                                                        GHR-5N      50    Saamyya Minhas           Gunnery / Piloting: 3/3  1081                                  Union #1
+                                                                                         2nd Heavy   Grand Dragon        ON1-K      70    Sandy Wadley             Gunnery / Piloting: 1/2  2176   3  4  Veteran     BattleMech   Union #1
+                                                                                             Lance                      GHR-5N      75    Tai-i Armin Zhu          Gunnery / Piloting: 3/5  2887                                  Union #1
+                                                                                                     Dragon             WHM-6R      70    Abigail Pels             Gunnery / Piloting: 2/3  1813   1  4  Heroic      BattleMech   Union #1
+                                                                                                                        SHD-2H      70    Callum Flitney           Gunnery / Piloting: 2/3  2182                                  Union #1
+                                                                                                     Grand Dragon                   55    Chu-i Tetsu Ishihara     Gunnery / Piloting: 3/5  1788   4  3  Elite       BattleMech   Union #1
+                                                                                                                         PXH-1      45    Pat �ie                  Gunnery / Piloting: 4/5  1249                                  Union #1
+                                                                                                     Dragon             GRF-1N      55    Joann Martynski          Gunnery / Piloting: 3/5  1272   3  3  Elite       BattleMech   Union #1
+                                                                                                                         TBT-5N     50    Tahira Veeramany         Gunnery / Piloting: 3/3  1429                                  Union #2
+                                                                                         3rd Medium  Hunchback           FS9-H      35    Chu-i Diana Ruggieri     Gunnery / Piloting: 4/4   999   2  4  Elite       BattleMech   Union #2
+                                                                                             Lance                      PNT-9R      35    Brody Young              Gunnery / Piloting: 2/4   846                                  Union #2
+                                                                                                     Trebuchet          PNT-9R      35    Thanh-Tam Fellner        Gunnery / Piloting: 4/6  1184   2  3  Elite       BattleMech   Union #2
+                                                                                                                        PNT-9R      35    Theron bin Wakil         Gunnery / Piloting: 2/3   731                                  Union #2
+                                                                                                     Griffin             PXH-1      45    Kamella Augier           Gunnery / Piloting: 2/2  1749   3  3  Elite       BattleMech   Union #2
+                                                                                                                        WVR-6R      55    Tai-i Monica Yun         Gunnery / Piloting: 4/5  1938                                  Union #2
+                                                                                                     Hunchback          SHD-2H      55    Crissa Baldwin           Gunnery / Piloting: 4/5  1064   4  6  Regular     BattleMech   Union #2
+                                                                                                                          VL-2T     40    Kazusa Furusato          Gunnery / Piloting: 2/5   642                                  Union #2
+                                                                                         1st Heavy   Grasshopper        WSP-1A      20    Carol Eremitani          Gunnery / Piloting: 3/4   538   3  3  Elite       BattleMech   Union #2
+                                                                                             Lance                      WSP-1K      20    Chu-i Inam Jam           Gunnery / Piloting: 4/5   496                                  Union #2
+1st Battalion                                                                                        Orion               FS9-H      35    Faith Fooks              Gunnery / Piloting: 3/4   694   1  2  Heroic      BattleMech   Union #2
+                                                                                                                         JR7-D      35    A-Yeh Wu                 Gunnery / Piloting: 4/4  1155                                 Leopard #1
+                                                                                                     Grasshopper         FS9-H      35    Chu-i Miron Enns         Gunnery / Piloting: 3/6   763   3  5  Veteran     BattleMech  Leopard #1
+                                                                                                                         JR7-D      35    Lara Ford                Gunnery / Piloting: 4/5  1015                                 Leopard #1
+                                                                                                     Warhammer           FS9-H      35    Karel de Meij            Gunnery / Piloting: 3/4   694   2  3  Elite       BattleMech  Leopard #1
+                                                                                                                         FS9-H      35    Chong-Kak Yi                                       916
+                                                                                         2nd Medium  Shadow Hawk                                                   Gunnery / Piloting: 2/3         2  3  Elite       BattleMech  Fortress #2
+                                                                                             Lance                      WHM-6K                                     Gunnery / Piloting: 4/4  60283                                Fortress #2
+                                                                                                     Phoenix Hawk        ON1-K                                     Gunnery / Piloting: 2/5         3  5  Veteran     BattleMech  Fortress #2
+                                                                                                                        CRD-3R                                     Gunnery / Piloting: 2/3  2192                                 Fortress #2
+                                                                                                     Griffin            ARC-2R                                     Gunnery / Piloting: 1/2  1572   4  5  Regular     BattleMech  Fortress #2
+                                                                                                                        DRG-1G                                     Gunnery / Piloting: 2/5  1844                                 Fortress #2
+                                                                                                     Trebuchet          GHR-5N                                     Gunnery / Piloting: 3/5  2481   3  5  Veteran     BattleMech  Fortress #2
+                                                                                                                         ON1-K                                     Gunnery / Piloting: 3/3  2626                                 Fortress #2
+                                                                                         3rd Light   Firestarter        DRG-1G                                     Gunnery / Piloting: 1/4  2115   3  3  Elite       BattleMech  Fortress #2
+                                                                                             Lance                      DRG-1G                                                              1715
+                                                                                                     Panther                                                                                1872   4  4  Veteran     BattleMech
+                                                                                                                                                                                            2288
+                                                                                                     Panther                                                                                       2  4  Elite       BattleMech
+
+                                                                                                     Panther                                                                                       4  6  Regular     BattleMech
+
+                                                                                         1st Medium  Phoenix Hawk                                                                                  2  3  Elite       BattleMech
+                                                                                             Lance
+                                                                                                     Wolverine                                                                                     2  2  Heroic      BattleMech
+
+                                                                                                     Shadow Hawk                                                                                   4  5  Regular     BattleMech
+
+                                                                                                     Vulcan                                                                                        4  5  Regular     BattleMech
+
+                                                                                         2nd Light   Wasp                                                                                          2  5  Elite       BattleMech
+                                                                                             Lance
+                                                                                                     Wasp                                                                                          3  4  Veteran     BattleMech
+
+                                                                                                     Firestarter                                                                                   4  5  Regular     BattleMech
+
+                                                                                                     Jenner                                                                                        3  4  Veteran     BattleMech
+
+                                                                                         3rd Light   Firestarter                                                                                   4  4  Veteran     BattleMech
+                                                                                             Lance
+                                                                                                     Jenner                                                                                        3  6  Veteran     BattleMech
+
+                                                                                                     Firestarter                                                                                   4  5  Regular     BattleMech
+
+                                                                                                     Firestarter                                                                                   3  4  Veteran     BattleMech
+
+                                                                                                                                                                                                   3  4  Veteran
+
+                                                                                                     Warhammer                   70 Seiki Ake                                                      2  3  Elite       BattleMech
+                                                                                                     Orion                       75 Rushi-ru Kim
+                                                                                     HQ              Crusader                    65 Sami bin Rabi                                                  4  4  Veteran     BattleMech
+                                                                                                     Archer                      70 Chu-sa Iman Nordberg
+                                                                                                     Grand Dragon                60 Fred Fearn                                                     2  5  Elite       BattleMech
+                                                                                                     Grasshopper                 70 Chu-i Mitsuharu Suitani
+                                                                                                     Orion                       75 Sang-kuk Tveiten                                               2  3  Elite       BattleMech
+                                                                                                     Grand Dragon                60 Johnny Bhatti
+               1st BattleMech Company                                                    1st Heavy   Grand Dragon                60 Sho-sa Vicky Farr                                              1  2  Heroic      BattleMech
+                                                                                             Lance
+                                                                                                                                                                                                   2  5  Elite       BattleMech
+
+                                                                                                                                                                                                   3  5  Veteran     BattleMech
+
+                                                                                                                                                                                                   3  3  Elite       BattleMech
+
+                                                                                         2nd Heavy                                                                                                 1  4  Heroic      BattleMech
+                                                                                             Lance
+
+
+2nd Battalion                                                                      2nd Heavy   Orion                ON1-K         75 Tavifa Melerovich           Gunnery / Piloting: 4/5  1429   4  5  Regular  BattleMech  Fortress #2
+         3rd BattleMech Company 2nd BattleMech Company 1st BattleMech Company          Lance   Orion                ON1-K         75 Euzebia Kichikawa           Gunnery / Piloting: 2/3  2401           Elite  BattleMech  Fortress #2
+                                                                                               Rifleman             RFL-3N        60 Amin Fakhir                 Gunnery / Piloting: 2/5  1455   2  3    Elite  BattleMech  Fortress #2
+                                                                                               Hunchback            HBK-4J        50 Chu-i Eiji Maghdud Khel     Gunnery / Piloting: 3/5  1372                  BattleMech   Union #3
+                                                                                               Whitworth            WTH-1         40 Orran Gozzoli               Gunnery / Piloting: 4/5   982   2  5  Veteran  BattleMech   Union #3
+                                                                                               Trebuchet            TBT-5N        50 Sayoshi Kahil               Gunnery / Piloting: 4/5  1191         Regular  BattleMech   Union #3
+                                                                                   3rd Medium  Hunchback            HBK-4J        50 Chu-i Camryn Coombes        Gunnery / Piloting: 4/4  1257   3  5  Regular  BattleMech   Union #3
+                                                                                       Lance   Shadow Hawk         SHD-2H         55 Emely Mayer                 Gunnery / Piloting: 2/4  1639         Veteran  BattleMech   Union #3
+                                                                                               Hermes II     HER-4K 'Hermes III'  40 Tine Aagesen                Gunnery / Piloting: 4/5   976   4  5           BattleMech   Union #3
+                                                                                               Phoenix Hawk         PXH-1         45 Tai-i Eleanoor Knaus        Gunnery / Piloting: 1/2  2103           Elite  BattleMech   Union #3
+                                                                                               Griffin             GRF-1N         55 Mikulas Holgado             Gunnery / Piloting: 3/4  1679   4  5  Regular  BattleMech   Union #3
+                                                                                               Jenner                JR7-D        35 Chu-i Dexter Pruijs         Gunnery / Piloting: 4/6   831         Heroic   BattleMech   Union #3
+                                                                                               Jenner                JR7-D        35 Dara-Jingga Hasangjekaj     Gunnery / Piloting: 4/6   831   4  4  Veteran  BattleMech   Union #3
+                                                                                               Wasp                WSP-1K         20 Ichiyouko Fujii             Gunnery / Piloting: 3/5   451         Regular  BattleMech   Union #3
+                                                                                   1st Heavy   Stinger              STG-3G        20 Tina Abt                    Gunnery / Piloting: 4/4   547   2  4  Regular  BattleMech   Union #3
+                                                                                       Lance   Jenner                JR7-D        35 Chu-i Sireen Maya           Gunnery / Piloting: 3/5  1050         Veteran  BattleMech   Union #4
+                                                                                               Locust               LCT-3V        20 Carl Shihab                 Gunnery / Piloting: 4/6   466   4  5  Veteran  BattleMech   Union #4
+                                                                                               Locust               LCT-3V        20 Jolie Orpen                 Gunnery / Piloting: 4/5   490         Veteran  BattleMech   Union #4
+                                                                                               Spider               SDR-5K        30 Gisuhildu Bonekamp          Gunnery / Piloting: 4/6   478   1  2  Regular  BattleMech   Union #4
+                                                                                               Quickdraw           QKD-4G         60 Tai-i Xian Socha            Gunnery / Piloting: 4/5  1192         Regular  BattleMech   Union #4
+                                                                                               Orion                ON1-K         75 Bungay Umipig               Gunnery / Piloting: 3/5  1715   3  4  Regular  BattleMech   Union #4
+                                                                                               Crusader            CRD-3R         65 Richard Hall                Gunnery / Piloting: 2/3  2213         Regular  BattleMech   Union #4
+                                                                                   2nd Medium  Quickdraw           QKD-4G         60 Dan Bell                    Gunnery / Piloting: 3/4  1573   4  6  Veteran  BattleMech   Union #4
+                                                                                       Lance   Phoenix Hawk         PXH-1         45 Chu-i David Chelanga        Gunnery / Piloting: 3/5  1249                  BattleMech   Union #4
+                                                                                               Whitworth            WTH-1         40 Randy Shol                  Gunnery / Piloting: 4/5   982   4  6    Elite  BattleMech   Union #4
+                                                                                               Hunchback            HBK-4J        50 Domnika Malek               Gunnery / Piloting: 3/4  1509         Veteran  BattleMech   Union #4
+                                                                                               Whitworth            WTH-1         40 Tori Erevu                  Gunnery / Piloting: 4/6   933   3  5  Veteran  BattleMech   Union #4
+                                                                                               Jenner                JR7-D        35 Chu-i Taoko Shibata         Gunnery / Piloting: 3/4  1155         Regular  BattleMech  Leopard #2
+                                                                                               Firestarter          FS9-H         35 Roberta Skagestad           Gunnery / Piloting: 3/4   916   4  4  Veteran  BattleMech  Leopard #2
+                                                                                               Wasp                WSP-1A         20 Chris Sahadev               Gunnery / Piloting: 3/4   507         Regular  BattleMech  Leopard #2
+                                                                                   3rd Light   Wasp                WSP-1K         20 Katsumi Yamamoto            Gunnery / Piloting: 4/5   376   3  5  Veteran  BattleMech  Leopard #2
+                                                                                       Lance                                                                                                           Veteran
+                                                                                               Crusader            CRD-3K         65 Chu-sa Viktoria Bj�rkstr�m  Gunnery / Piloting: 3/4  54653  4  6  Veteran  BattleMech   Overlord
+                                                                                               Dragon              DRG-1N         60 Kuma Ishida                 Gunnery / Piloting: 4/4               Regular  BattleMech   Overlord
+                                                                                               Warhammer           WHM-6K         70 Crissa Jubb                 Gunnery / Piloting: 4/5  1703   4  5           BattleMech   Overlord
+                                                                                               Dragon              DRG-1N         60 Jamie Newth                 Gunnery / Piloting: 3/5  1238         Veteran  BattleMech   Overlord
+                                                                                               Quickdraw           QKD-4G         60 Chu-i Kenkichi Kato         Gunnery / Piloting: 3/5  1305   4  6           BattleMech   Overlord
+                                                                                               Quickdraw           QKD-4G         60 Hallisey Bell               Gunnery / Piloting: 3/5  1350         Veteran  BattleMech   Overlord
+                                                                                   1st Medium  Archer               ARC-2R        70 Liam Higuchi                Gunnery / Piloting: 3/4  1430   4  5  Veteran  BattleMech   Overlord
+                                                                                       Lance   Warhammer           WHM-6R         70 Lila Takano                 Gunnery / Piloting: 4/4  1430         Regular  BattleMech   Overlord
+                                                                                               Quickdraw           QKD-4G         60 Sho-sa Colleen Zebic        Gunnery / Piloting: 4/5  1950   3  5  Veteran  BattleMech   Overlord
+                                                                                               Dragon              DRG-1N         60 Sulaiman Qudamah            Gunnery / Piloting: 4/6  1429         Veteran  BattleMech   Overlord
+                                                                                               Orion                ON1-K         75 Ernest Fenner               Gunnery / Piloting: 4/5  1192   2  3  Veteran  BattleMech   Overlord
+                                                                                               Warhammer           WHM-6R         70 Greg Shimizu                Gunnery / Piloting: 4/5  1069         Veteran  BattleMech   Overlord
+                                                                                               Hunchback            HBK-4J        50 Chu-i Apelama Schreiner     Gunnery / Piloting: 3/5  1429   3  4  Veteran  BattleMech   Overlord
+                                                                                               Trebuchet            TBT-5N        50 Janne Holme                 Gunnery / Piloting: 4/6  1299         Regular  BattleMech   Overlord
+                                                                                   2nd Light   Shadow Hawk         SHD-2H         55 Gusti Watanabe              Gunnery / Piloting: 3/6  1372   3  5  Regular  BattleMech   Overlord
+                                                                                       Lance   Phoenix Hawk         PXH-1K        45 Cittaprabha Ramanuja        Gunnery / Piloting: 4/5  1131         Regular  BattleMech   Overlord
+                                                                                               Warhammer           WHM-6K         70 Tai-i Yasutoki Uchida       Gunnery / Piloting: 3/5  1234   4  5  Regular  BattleMech   Overlord
+                                                                                               Orion                ON1-K         75 Camryn Truslove             Gunnery / Piloting: 3/5  1073         Veteran  BattleMech   Overlord
+                                                                                               Warhammer           WHM-6K         70 Maile Moscopolis            Gunnery / Piloting: 4/4  1566   3  4  Regular  BattleMech   Overlord
+                                                                                                                                                                                          1715         Veteran
+                                                                                                                                                                                          1436   4  6  Regular
+                                                                                                                                                                                                       Veteran
+                                                                                   3rd Light                                                                                                     3  4  Veteran
+                                                                                       Lance                                                                                                           Veteran
+                                                                                                                                                                                                 3  4
+
+                                                                                                                                                                                                 3  4
+
+                                                                                                                                                                                                 4  5
+
+                                                                                                                                                                                                 3  4
+
+                                                                                                                                                                                                 3  4
+
+                                                                               HQ                                                                                                                4  4
+
+                                                                                                                                                                                                 4  5
+
+                                                                                                                                                                                                 3  5
+
+               attleMech Company 1st BattleMech Company                            1st Heavy                                                                                                     3  5
+                                                                                       Lance
+                                                                                                                                                                                                 3  5
+
+                                                                                                                                                                                                 3  4
+
+                                                                                                                                                                                                 4  4
+
+                                                                                   2nd Heavy                                                                                                     4  5
+                                                                                       Lance
+                                                                                                                                                                                                 4  6
+
+                                                                                                                                                                                                 4  5
+
+                                                                                                                                                                                                 4  5
+
+                                                                                   3rd Medium                                                                                                    3  5
+                                                                                       Lance
+                                                                                                                                                                                                 4  6
+
+                                                                                                                                                                                                 3  6
+
+                                                                                                                                                                                                 4  5
+
+                                                                                   1st Heavy                                                                                                     3  5
+                                                                                       Lance
+3rd Battalion                                                                                                                                                                                    3  5
+
+                                                                                                                                                                                                 4  4
+
+
+3rd Battalion                                                                     1st Heavy        Warhammer                   WHM-6K     70 Kyung-chor Iida          Gunnery / Piloting: 3/3  1879   3  3    Elite   BattleMech     Overlord
+         3rd BattleMech Company 2nd BattleMech Company                                Lance        Trebuchet                    TBT-5N    50 Chu-i Johan Ditlefsen    Gunnery / Piloting: 3/5  1429         Veteran   BattleMech     Overlord
+                                                                                                   Trebuchet                    TBT-5N    50 Israa bin Nabil          Gunnery / Piloting: 4/4  1310         Veteran   BattleMech     Overlord
+                                                                                  2nd Medium       Whitworth                    WTH-1     40 Avni M�ge                Gunnery / Piloting: 4/4  1080   3  5  Veteran   BattleMech     Overlord
+                                                                                      Lance        Whitworth                    WTH-1     40 Guido Mu'tazz            Gunnery / Piloting: 4/4  1080         Veteran   BattleMech     Overlord
+                                                                                                   Panther                      PNT-9R    35 Chu-i Duncan Fassbinder  Gunnery / Piloting: 3/5   923   4  4  Veteran   BattleMech     Overlord
+                                                                                                   Wasp                         WSP-1A    20 Jalil Ala' al din        Gunnery / Piloting: 4/5   384         Regular   BattleMech     Overlord
+                                                                                                   Wasp                         WSP-1A    20 Maurice van de Ven       Gunnery / Piloting: 4/6   365   4  4  Regular   BattleMech     Overlord
+                                                                                                   Panther                      PNT-9R    35 Devindra Ragha           Gunnery / Piloting: 3/5   923         Veteran   BattleMech     Overlord
+                                                                                                   Wolverine                    WVR-6R    55 Tai-i Allena Taki        Gunnery / Piloting: 3/4  1453   4  4  Veteran   BattleMech     Overlord
+                                                                                                   Wolverine                    WVR-6R    55 David Paakkonen          Gunnery / Piloting: 4/6  1046         Regular   BattleMech     Overlord
+                                                                                  3rd Light        Vulcan                        VL-2T    40 Su-shun Aparecida        Gunnery / Piloting: 3/5   770   3  5  Veteran   BattleMech     Overlord
+                                                                                      Lance        Shadow Hawk                  SHD-2H    55 Samuel Podhola           Gunnery / Piloting: 4/6  1011         Regular   BattleMech     Overlord
+                                                                                                   Wasp                         WSP-1A    20 Thelma Nakano            Gunnery / Piloting: 3/4   507   4  5  Veteran   BattleMech     Overlord
+                                                                                                   Jenner                        JR7-D    35 Chu-i Gina Mu��z         Gunnery / Piloting: 3/5  1050         Veteran   BattleMech     Overlord
+                                                                                                   Wasp                         WSP-1A    20 Pierre Tablang           Gunnery / Piloting: 4/5   384   4  6  Regular   BattleMech     Overlord
+                                                                                                   Locust                       LCT-3V    20 Debora Sato              Gunnery / Piloting: 4/5   490         Regular   BattleMech     Overlord
+                                                                                                   Spider                       SDR-5K    30 Chu-i Chun-Ja Kim        Gunnery / Piloting: 4/5   503   3  5  Regular   BattleMech    Leopard #3
+                                                                                                   Wasp                         WSP-1K    20 Edina Crilly             Gunnery / Piloting: 3/5   451         Veteran   BattleMech    Leopard #3
+                                                                                  1st Medium       Wasp                         WSP-1A    20 Elizabeth Parker         Gunnery / Piloting: 4/6   365   3  4  Regular   BattleMech    Leopard #3
+                                                                                      Lance        Jenner                        JR7-D    35 Frances Danh             Gunnery / Piloting: 3/5  1050         Veteran   BattleMech    Leopard #3
+                                                                                                                                                                                                      4  6
+                                                                                                   Behemoth Heavy Tank          (Kurita)  100 Chu-sa Jim Christl      Gunnery / Driving: 3/5   44804        Regular  Heavy Vehicle    Gazelle
+                                                                                                   Demolisher Heavy Tank        (Mk. II)  80 Bogna Niedzielski        Gunnery / Driving: 2/5          3  5           Heavy Vehicle    Gazelle
+                                                                                                   Von Luckner Heavy Tank      VNL-K100   75 Nichelle Petiri          Gunnery / Driving: 4/4   1603         Veteran  Heavy Vehicle    Gazelle
+                                                                                                   Partisan Heavy Tank                    80 Varnava Rucklova         Gunnery / Driving: 3/4   1373   4  6    Elite  Heavy Vehicle    Gazelle
+                                                                                                   Von Luckner Heavy Tank      VNL-K100   75 Tai-i Gael Proctor       Gunnery / Driving: 4/5   1101                  Heavy Vehicle  Fortress #1
+                                                                                  2nd Light        Von Luckner Heavy Tank      VNL-K100   75 Terri Dallapiccola       Gunnery / Driving: 4/5    888   3  4  Veteran  Heavy Vehicle  Fortress #1
+                                                                                      Lance        Demolisher Heavy Tank                  80 Kiera Borkowski          Gunnery / Driving: 4/4   1001         Veteran  Heavy Vehicle  Fortress #1
+                                                                                                   Demolisher Heavy Tank        (Mk. II)  80 Luke Newell              Gunnery / Driving: 4/4   1001   3  5  Regular  Heavy Vehicle  Fortress #1
+                                                                                                   Manticore Heavy Tank         (Mk. II)  60 Chu-i Will Osada         Gunnery / Driving: 4/6   1079         Regular  Heavy Vehicle  Fortress #1
+                                                                                                   Manticore Heavy Tank                   60 Airi Ito                 Gunnery / Driving: 3/6   1079   4  5  Veteran  Heavy Vehicle  Fortress #1
+                                                                                                   Rommel Tank                            65 Melissa Braschi          Gunnery / Driving: 4/5    943         Veteran  Heavy Vehicle  Fortress #1
+                                                                                                   Rommel Tank                            65 Tabitha Narup            Gunnery / Driving: 2/3   1152   4  5  Regular  Heavy Vehicle  Fortress #1
+                                                                                                   Pike Support Vehicle                   60 Chu-i Don Ichihara       Gunnery / Driving: 3/3    933         Veteran  Heavy Vehicle  Fortress #1
+                                                                                  3rd Light        Pike Support Vehicle                   60 Haniyya Lain             Gunnery / Driving: 4/6   1567   4  5  Regular  Heavy Vehicle  Fortress #1
+                                                                                      Lance        Pike Support Vehicle                   60 Muriel Boyd              Gunnery / Driving: 4/5    933                  Heavy Vehicle  Fortress #1
+                                                                                                   Pike Support Vehicle                   60 Yutaka Shimizu           Gunnery / Driving: 4/4    616   3  5    Elite  Heavy Vehicle  Fortress #1
+                                                                                                   Harasser Missile Platform              25 Tai-i Ron Elahi          Gunnery / Driving: 3/4    648           Elite  Light Vehicle  Fortress #2
+                                                                                                   Harasser Missile Platform              25 Aleah Al-Suhraward�      Gunnery / Driving: 3/6    713   4  6  Regular  Light Vehicle  Fortress #2
+                                                                                                   Harasser Missile Platform              25 Samuel Luxa              Gunnery / Driving: 3/6    545         Regular  Light Vehicle  Fortress #2
+                                                                                                   Harasser Missile Platform              25 Eru Banga                Gunnery / Driving: 3/5    479   3  5  Veteran  Light Vehicle  Fortress #2
+                                                                                                   LRM Carrier                            60 Chu-i Tuxa Hern�ndez     Gunnery / Driving: 3/4    479         Veteran  Heavy Vehicle  Fortress #2
+                                                                                                   LRM Carrier                            60 Sayf bin Akil            Gunnery / Driving: 4/4    496   4  5  Veteran  Heavy Vehicle  Fortress #2
+                                                                                                   LRM Carrier                            60 Renee Ojwang             Gunnery / Driving: 4/4   1100         Veteran  Heavy Vehicle  Fortress #2
+                                                                                                   LRM Carrier                            60 Ou-Yang Gutsche          Gunnery / Driving: 4/5    916   3  5  Veteran  Heavy Vehicle  Fortress #2
+                                                                                                   Marksman Artillery Vehicle             65 Chu-i Courtney Prabhath  Gunnery / Driving: 4/4    916         Veteran  Heavy Vehicle  Fortress #2
+                                                                              HQ                   Marksman Artillery Vehicle             65 Kuniyo Wheeler           Gunnery / Driving: 4/5    833   2  5  Veteran  Heavy Vehicle  Fortress #2
+                                                                                                   Marksman Artillery Vehicle             65 Agniya Dugas             Gunnery / Driving: 4/6    757         Veteran  Heavy Vehicle  Fortress #2
+                                                                                                   Marksman Artillery Vehicle             65 Arima Ueno               Gunnery / Driving: 3/5    688   4  4  Regular  Heavy Vehicle  Fortress #2
+                                                                                                   J. Edgar Light Hover Tank              25 Lorenz Dj�nne            Gunnery / Driving: 3/5    654         Veteran  Light Vehicle    Seeker
+                                                                                                                                                                                                826   3  4  Regular
+                                                                                                                                                                                                653         Regular
+                        ourd Company 2nd Armourd Company 1st Armourd Company  1st Assault                                                                                                             4  5  Veteran
+                                                                                  Armoured                                                                                                                  Veteran
+                                                                                                                                                                                                      4  5
+                                                                                      Lance
+                                                                                                                                                                                                      4  4
+
+                                                                                                                                                                                                      4  4
+
+                                                                              2nd Heavy                                                                                                               4  6
+                                                                                  Armoured
+                                                                                                                                                                                                      3  6
+                                                                                      Lance
+                                                                                                                                                                                                      4  5
+
+                                                                                                                                                                                                      2  3
+
+                                                                                  3rd Anti-Air                                                                                                        3  3
+                                                                                      Lance
+                                                                                                                                                                                                      4  6
+
+                                                                                                                                                                                                      4  5
+
+                                                                                                                                                                                                      4  4
+
+                                                                              1st Light                                                                                                               3  4
+                                                                                  Indirect Fire
+                                                                                                                                                                                                      3  6
+                                                                                      Lance
+                                                                                                                                                                                                      3  6
+
+                                                                                                                                                                                                      3  5
+
+4th Armoured Battalion                                                        2nd Heavy                                                                                                               3  4
+                                                                                  Indirect Fire
+                                                                                                                                                                                                      4  4
+                                                                                      Lance
+                                                                                                                                                                                                      4  4
+
+                                                                                                                                                                                                      4  5
+
+                                                                                  3rd Artiullary                                                                                                      4  4
+                                                                                      Lance
+                                                                                                                                                                                                      4  5
+
+                                                                                                                                                                                                      4  6
+
+                                                                                                                                                                                                      3  5
+
+                                                                                  1st Light                                                                                                           3  5
+                                                                                      Recon Lance
+
+
+4th Armoured Bat        4th Armourd Company 3rd Armourd Company  Tranport 3rd Airbourne 2nd Airborne 1st Airbourne 3rd Light 2nd Light 1st Light  J. Edgar Light Hover Tank                   25 Sasa Morita                    Gunnery / Driving: 4/4 598   4  4  Veteran  Light Vehicle    Seeker
+                                                                       Lance Striker Lance Recon Lance Recon Lance Recon Lance Recon Lance                                                                                                                         Regular  Light Vehicle    Seeker
+                                                                                                                                                  Condor Heavy Hover Tank                     50 Jarka Stulc                    Gunnery / Driving: 4/6 620   4  6  Veteran  Light Vehicle    Seeker
+                                                                                                                                                                                                                                                                   Regular  Light Vehicle    Seeker
+                                                                                                                                                  Condor Heavy Hover Tank                     50 Jakki Rangaraj                 Gunnery / Driving: 4/4 718   4  4  Regular  Light Vehicle    Seeker
+                                                                                                                                                                                                                                                                   Regular  Light Vehicle    Seeker
+                                                                                                                                                  Packrat LRPV                PKR-T5          20 Chu-i Merci Delalande          Gunnery / Driving: 4/5 344   4  5  Veteran  Light Vehicle    Seeker
+                                                                                                                                                                                                                                                                   Regular  Light Vehicle    Seeker
+                                                                                                                                                  Packrat LRPV                PKR-T5          20 Mu'hsina Sahir                 Gunnery / Driving: 4/6 327   4  6  Regular  Light Vehicle    Seeker
+                                                                                                                                                                                                                                                                   Veteran  Light Vehicle    Seeker
+                                                                                                                                                  Skulker Wheeled Scout Tank                  20 Norberto Ocampo                Gunnery / Driving: 4/5 314   4  5           Light Vehicle    Seeker
+                                                                                                                                                                                                                                                                     Elite  Light Vehicle    Seeker
+                                                                                                                                                  Skulker Wheeled Scout Tank                  20 Izza Afridi                    Gunnery / Driving: 4/4 345   4  4  Veteran  Light Vehicle    Seeker
+                                                                                                                                                                                                                                                                   Regular  Light Vehicle    Seeker
+                                                                                                                                                  Galleon Light Tank          GAL-100         30 Chu-i Olavo Morna              Gunnery / Driving: 4/6 294   4  6  Veteran  Light Vehicle    Seeker
+                                                                                                                                                                                                                                                                   Veteran  Light Vehicle    Seeker
+                                                                                                                                                  Galleon Light Tank          GAL-100         30 Takanobu Quartermass           Gunnery / Driving: 4/6 294   4  6  Veteran  Light Vehicle    Seeker
+                                                                                                                                                                                                                                                                   Regular  Light Vehicle    Seeker
+                                                                                                                                                  Scorpion Light Tank                         25 Eirik Andersen                 Gunnery / Driving: 3/5 367   3  5  Veteran  Light Vehicle    Seeker
+                                                                                                                                                                                                                                                                            Light Vehicle    Seeker
+                                                                                                                                                  Scorpion Light Tank                         25                 Duane Hyling   Gunnery / Driving: 3/3 441   3  3    Elite  Light Vehicle    Seeker
+                                                                                                                                                                                                                                                                   Regular  Light Vehicle    Seeker
+                                                                                                                                                  Warrior Attack Helicopter   H-7             21                 Alphonso Ai    Gunnery / Driving: 4/4 325   4  4  Veteran  Light Vehicle    Seeker
+                                                                                                                                                                                                                                                                   Veteran
+                                                                                                                                                  Warrior Attack Helicopter   H-7             21              Sophia bin Mahir  Gunnery / Driving: 4/5 295   4  5  Regular  Foot Infantry   Fury #1
+                                                                                                                                                                                                                                                                            Mec. Infantry    Seeker
+                                                                                                                                                  Warrior Attack Helicopter   H-7             21              Le-Nhung Joosten  Gunnery / Driving: 4/4 325   4  4  Regular  Mec. Infantry    Seeker
+                                                                                                                                                                                                                                                                            Mec. Infantry    Seeker
+                                                                                                                                                  Warrior Attack Helicopter   H-7             21              Sumaira Kharoti   Gunnery / Driving: 4/4 325   4  4  Regular  Foot Infantry   Fury #1
+                                                                                                                                                                                                                                                                   Veteran  Foot Infantry   Fury #1
+                                                                                                                                                  Peregrine Attack VTOL       (Kurita)        30 Chu-i Kunitaro Sasaki          Gunnery / Driving: 3/5 677   3  5  Veteran  Foot Infantry   Fury #1
+                                                                                                                                                                                                                                                                   Veteran  Foot Infantry   Fury #2
+                                                                                                                                                  Peregrine Attack VTOL       (Kurita)        30 Morie Oreta                    Gunnery / Driving: 4/6 536   4  6  Veteran  Foot Infantry   Fury #2
+                                                                                                                                                                                                                                                                   Regular  Foot Infantry   Fury #2
+                                                                                                                                                  Peregrine Attack VTOL       (Kurita)        30 Erica Shoulders                Gunnery / Driving: 3/6 654   3  6  Regular  Light Vehicle    Seeker
+                                                                                                                                                                                                                                                                   Veteran  Light Vehicle    Seeker
+                                                                                                                                                  Peregrine Attack VTOL       (Kurita)        30 Geniy Vecheslov                Gunnery / Driving: 2/5 790   2  5  Veteran  Light Vehicle    Seeker
+                                                                                                                                                                                                                                                                   Veteran  Light Vehicle    Seeker
+                                                                                                                                                  Karnov UR Transport         (AC)            30 Chu-i Jonatan Tollefsen        Gunnery / Driving: 4/5 556   4  5  Regular  Light Vehicle   Fury #1
+                                                                                                                                                                                                                                                                   Regular  Light Vehicle   Fury #1
+                                                                                                                                                  Karnov UR Transport         (AC)            30 Al'Alim bin Yusuf              Gunnery / Driving: 4/4 612   4  4  Veteran  Light Vehicle   Fury #1
+                                                                                                                                                                                                                                                                   Veteran  Light Vehicle   Fury #1
+                                                                                                                                                  Karnov UR Transport                         30 Habika Khelefu                 Gunnery / Driving: 3/4 165   3  4  Veteran  Light Vehicle   Fury #2
+                                                                                                                                                                                                                                                                   Veteran  Light Vehicle   Fury #2
+                                                                                                                                                  Karnov UR Transport                         30 Idoia Ontiveros                Gunnery / Driving: 4/6 119   4  6  Regular  Light Vehicle   Fury #2
+                                                                                                                                                                                                                                                                   Veteran  Light Vehicle   Fury #2
+                                                                                                                                                                                                                                36013                        4  5  Veteran
+                                                                                                                                                                                                                                                                   Regular  Light Vehicle    Seeker
+                                                                 HQ                                                                               Foot Squad                  (Rifle)         1   Chu-sa Josefa Forjaz          Gunnery / Anti-Mek: 4/8 20   4  8  Veteran  Light Vehicle  Condor #1
+                                                                                                                                                                                                                                                                   Regular  Light Vehicle  Condor #1
+                                                                 1st MI                                                                           Mechanized Tracked Platoon  (MG)            28 Tai-i Zamir Farooqi            Gunnery / Anti-Mek: 3/8 100  3  8           Light Vehicle  Condor #1
+                                                                     Company                                                                                                                                                                                       Veteran
+                                                                                                                                                  Mechanized Tracked Platoon  (MG)            28 Chu-i Harley Iles              Gunnery / Anti-Mek: 3/8 100  3  8
+                                                                                                                                                                                                                                                                   Veteran
+                                                                                                                                                  Mechanized Tracked Platoon  (SRM)           24 Chu-i Anne Zahid               Gunnery / Anti-Mek: 3/8 92   3  8  Veteran
+                                                                                                                                                                                                                                                                   Veteran
+                                                                 2nd Foot                                                                         Foot Platoon                (Rifle)         2 5 Tai-i Jame Miles              Gunnery / Anti-Mek: 3/8 94   3  8  Veteran
+                                                                     Company
+                                                                                                                                                  Foot Platoon                (MG)            2 5 Chu-i Sharon bin Bishr        Gunnery / Anti-Mek: 4/8 71   4  8
+
+5th Infantry Battalion                                                                                                                            Foot Platoon                (SRM)           2 5 Chu-i Jenifa Meshizuka        Gunnery / Anti-Mek: 4/8 67   4  8
+
+                                                                 3r d                                                                             Foot Platoon                (Rifle)         2 5 Tai-i Rui Pak                 Gunnery / Anti-Mek: 3/8 94   3  8
+                                                                     Security
+                                                                         Company                                                                  Foot Platoon                (SRM)           2 5 Chu-i Morissa P�rez           Gunnery / Anti-Mek: 3/8 82   3  8
+
+                                                                                                                                                  Foot Platoon                (Heavy Mortar)  3   Chu-i Torborg R�sand          Gunnery / Anti-Mek: 3/5 119  3  5
+
+                        4th Transport Company                    1st Armoured                                                                     Goblin Medium Tank                          45 Tai-i Mubeena Pennington       Gunnery / Driving: 4/6 527   4  6
+                                                                     Transport
+                                                                         Lance                                                                    Goblin Medium Tank                          45 Wafaaa Burhan                  Gunnery / Driving: 4/6 527   4  6
+
+                                                                                                                                                  Goblin Medium Tank                          45 Mee-Yon Chavarr�a              Gunnery / Driving: 3/6 644   3  6
+
+                                                                                                                                                  Goblin Medium Tank                          45 Nakheel bin Jibril             Gunnery / Driving: 3/4 733   3  4
+
+                                                                 2nd                                                                              Armored Personnel Carrier   (Wheeled)       10 Chu-i Alheib Tantawi           Gunnery / Driving: 3/6 162   3  6
+                                                                     Armoured
+                                                                         Transport                                                                Armored Personnel Carrier   (Wheeled)       10 Tanosuke Nakamura              Gunnery / Driving: 3/4 185   3  4
+
+                                                                             Lance                                                                Armored Personnel Carrier   (Wheeled)       10 Alistair Alatas                Gunnery / Driving: 4/5 140   4  5
+
+                                                                                                                                                  Armored Personnel Carrier   (Wheeled)       10 Jamie Colquhoun                Gunnery / Driving: 4/4 154   4  4
+
+                                                                 3rd Armoured                                                                     Armored Personnel Carrier   (Hover)         10 Chu-i Augusto Cabrera          Gunnery / Driving: 4/4 112   4  4
+                                                                     Transport
+                                                                         Lance                                                                    Armored Personnel Carrier   (Hover)         10 Ramla Dziewanowski             Gunnery / Driving: 4/6 97    4  6
+
+                                                                                                                                                  Armored Personnel Carrier   (Hover)         10 Jes�s Gabriel                  Gunnery / Driving: 3/4 135   3  4
+
+                                                                                                                                                  Armored Personnel Carrier   (Hover)         10 Nawwaara Abdul-Aliyy           Gunnery / Driving: 4/5 102   4  5
+
+                                                                                                                                                                                                                                4357                         3  6
+
+                                                                                                                                                  Mobile Headquarters                         25 Chu-sa Milan Eida              Gunnery / Driving: 3/5 383   3  5
+                                                                                                                                                  Mobile Headquarters                         25 Lorena Kanno                   Gunnery / Driving: 4/4 351
+                                                                 HQ                                                                               Mobile Headquarters                         25 Alma Joa                       Gunnery / Driving: 4/4 351   4  4
+                                                                                                                                                  Mobile Headquarters                         25 Tuuli Inoue                    Gunnery / Driving: 3/5 383
+                                                                                                                                                                                                                                                             4  4
+
+                                                                                                                                                                                                                                                             3  5
+
+
+                                                                        MASH Lance                                                                               MASH Truck                                     20 Tsumemasa Kvandal      Gunnery / Driving: 4/5 220  4  5  Regular  Light Vehicle    Seeker
+                                                                                                                                                                                                                20 Hye-min Sin            Gunnery / Driving: 4/5 220        Regular  Light Vehicle  Condor #1
+Support Battalion                                                                                                                                                MASH Truck                                     20 Carisa Watson          Gunnery / Driving: 3/4 290  4  5  Veteran  Light Vehicle  Condor #1
+         3rd Recover Company 2nd Logistics Company 1st Support Company                                                                                                                                          20 Fernanda Hageland      Gunnery / Driving: 4/4 242        Veteran  Light Vehicle  Condor #1
+                                                                                                                                                                 MASH Truck                                     30 Gil Scotton            Gunnery / Driving: 4/5 321  3  4  Regular  Light Vehicle
+                                                                                                                                                                                                                30 Espen Wiuff            Gunnery / Driving: 4/6 305        Regular  Light Vehicle    Seeker
+                                                                                                                                                                 MASH Truck                                     30 Moriarty Combs         Gunnery / Driving: 4/4 353  4  4  Veteran  Light Vehicle  Condor #1
+                                                                                                                                                                                                                30 Linette Dubreuil       Gunnery / Driving: 4/5 321        Regular  Light Vehicle  Condor #1
+                                                                        Coolant                                                                                  Coolant Truck                      135-K       35 Valio Vaner            Gunnery / Driving: 4/6 135  4  5  Regular  Light Vehicle  Condor #1
+                                                                            Lance                                                                                                                               35 Kagetoki Yamasaki      Gunnery / Driving: 3/4 187        Veteran  Light Vehicle
+                                                                                                                                                                 Coolant Truck                      135-K       35 My-Tran Tah            Gunnery / Driving: 4/5 142  4  6  Regular  Light Vehicle    Seeker
+                                                                                                                                                                                                                35 Frank Rao              Gunnery / Driving: 3/5 170        Veteran  Light Vehicle    Seeker
+                                                                                                                                                                 Coolant Truck                      135-K       10 L�cio Rodr�guez        Gunnery / Driving: 3/6 39   4  4  Veteran  Light Vehicle    Seeker
+                                                                                                                                                                                                                10 Bura Sato              Gunnery / Driving: 4/5 34         Regular  Light Vehicle    Seeker
+                                                                                                                                                                 Coolant Truck                      135-K       10 Rey Fraenckel          Gunnery / Driving: 3/4 45   4  5  Veteran  Light Vehicle    Seeker
+                                                                                                                                                                                                                10 Rei Jeftanovic         Gunnery / Driving: 4/5 34         Regular  Light Vehicle    Seeker
+                                                                        Canteen                                                                                  Sherpa Armored Truck         (Mobile Canteen)  10 Miki Ulvik             Gunnery / Driving: 4/5 34   4  6  Regular  Light Vehicle    Seeker
+                                                                            Lance                                                                                                                               10 Bohumila Schulz        Gunnery / Driving: 3/6 39         Veteran  Light Vehicle    Seeker
+                                                                                                                                                                 Sherpa Armored Truck         (Mobile Canteen)  10 Oscar Nakamura         Gunnery / Driving: 3/4 45   3  4  Veteran  Light Vehicle  Condor #1
+                                                                                                                                                                                                                10 Tormod Furset          Gunnery / Driving: 4/6 32         Regular  Light Vehicle  Condor #1
+                                                                                                                                                                 Sherpa Armored Truck         (Mobile Canteen)  10 Mana Tonga             Gunnery / Driving: 4/4 37   4  5  Veteran  Light Vehicle  Condor #1
+                                                                                                                                                                                                                10 Rosana Rodr�guez       Gunnery / Driving: 3/4 45         Veteran  Light Vehicle  Condor #1
+                                                                                                                                                                 Sherpa Armored Truck         (Mobile Canteen)  10 Yaeko Lustgarten       Gunnery / Driving: 4/6 32   3  5  Regular  Light Vehicle  Condor #1
+                                                                                                                                                                                                                10 Joana Nichols          Gunnery / Driving: 3/4 45         Veteran  Light Vehicle  Condor #1
+                                                                        3rd Recovery 2nd Recovery 1st Recovery 3rd Logistics 2nd Logistics 1st Logistics         Flatbed Truck                                  50 Dan Smith              Gunnery / Driving: 3/5 108  3  6  Veteran  Light Vehicle  Condor #1
+                                                                                                                                                                                                                50 Maana Schuerbrock      Gunnery / Driving: 4/4 99         Veteran  Light Vehicle  Condor #1
+                                                                                                                                                          Lance  Flatbed Truck                                  50 Pat Kogawa             Gunnery / Driving: 4/5 90   4  5  Regular  Light Vehicle    Seeker
+                                                                                                                                                                                                                70 Ludvik Apenzeller      Gunnery / Driving: 4/5 176        Regular  Heavy Vehicle  Condor #1
+                                                                                                                                                                 Flatbed Truck                                  50 Kuma Koch              Gunnery / Driving: 4/4 99   3  4  Veteran  Light Vehicle  Condor #1
+                                                                                                                                                                                                                50 Ryoko MacFillan        Gunnery / Driving: 4/6 86         Regular  Light Vehicle   Gazelle
+                                                                                                                                                                 Flatbed Truck                                  50 John Gonz�lez          Gunnery / Driving: 4/5 90   4  5  Regular  Light Vehicle  Condor #2
+                                                                                                                                                                                                                70 Sonia Svehla           Gunnery / Driving: 3/4 232        Veteran  Heavy Vehicle  Condor #2
+                                                                                                                                                                 Flatbed Truck                                  50 Andr� Monnier          Gunnery / Driving: 4/6 86   4  5  Regular  Light Vehicle  Condor #2
+                                                                                                                                                                                                                50 Janne Fossheim         Gunnery / Driving: 4/5 90         Regular  Light Vehicle   Gazelle
+                                                                                                                                                          Lance  Flatbed Truck                                  50 Slavko Iamam           Gunnery / Driving: 3/6 104  3  6  Veteran  Light Vehicle  Condor #2
+                                                                                                                                                                                                                70 Patrick Haberfeld      Gunnery / Driving: 4/6 167        Regular  Heavy Vehicle  Condor #2
+                                                                                                                                                                 Flatbed Truck                                  10 Dennis Olivo           Gunnery / Driving: 4/4 52   3  4  Veteran  Light Vehicle  Condor #2
+                                                                                                                                                                                                                10 Unnamed                Gunnery / Driving: 4/5 44         Regular                  Gazelle
+                                                                                                                                                                 Flatbed Truck                                  10 Karl Ulvin             Gunnery / Driving: 4/5 47   4  6  Regular  Light Vehicle  Condor #2
+                                                                                                                                                                                                                10 Unnamed                Gunnery / Driving: 4/5 44         Regular
+                                                                                                                                                                 Flatbed Truck                                  10 Nina Suitani           Gunnery / Driving: 4/5 47   4  4  Regular  Light Vehicle  Condor #2
+                                                                                                                                                                                                                10 Unnamed                Gunnery / Driving: 4/5 44         Regular
+                                                                                                                                                          Lance  Flatbed Truck                                  10 Abdul Karim de Munnik  Gunnery / Driving: 4/4 52   3  4  Veteran  Light Vehicle  Condor #2
+                                                                                                                                                                                                                10 Unnamed                Gunnery / Driving: 4/5 44         Regular
+                                                                                                                                                                 Flatbed Truck                                  10 Billy Giap             Gunnery / Driving: 4/4 52   4  6  Veteran  Light Vehicle  Condor #2
+                                                                                                                                                                                                                10 Unnamed                Gunnery / Driving: 4/5 44         Regular
+                                                                                                                                                                 Flatbed Truck                                  10 Moromao Marie          Gunnery / Driving: 3/6 55   3  4  Veteran  Light Vehicle  Condor #2
+                                                                                                                                                                                                                10 Unnamed                Gunnery / Driving: 4/5 44         Regular
+                                                                                                                                                                 BattleMech Recovery Vehicle                    10 Kshama Jensen          Gunnery / Driving: 4/4 52   3  5  Veteran  Light Vehicle  Condor #2
+                                                                                                                                                                                                                10 Unnamed                Gunnery / Driving: 4/5 44         Regular
+                                                                                                                                                          Lance  BattleMech Recovery Vehicle                    10 Masashige Mtavila      Gunnery / Driving: 4/5 47   4  4  Regular  Light Vehicle  Condor #2
+
+                                                                                                                                                                 BattleMech Recovery Vehicle                                                                          4  5                          Condor #2
+
+                                                                                                                                                                 Heavy BattleMech Recovery Vehicle                                                                    4  5
+
+                                                                                                                                                                 BattleMech Recovery Vehicle                                                                          4  4
+
+                                                                                                                                                          Lance  BattleMech Recovery Vehicle                                                                          4  6
+
+                                                                                                                                                                 BattleMech Recovery Vehicle                                                                          4  5
+
+                                                                                                                                                                 Heavy BattleMech Recovery Vehicle                                                                    3  4
+
+                                                                                                                                                                 BattleMech Recovery Vehicle                                                                          4  6
+
+                                                                                                                                                          Lance  BattleMech Recovery Vehicle                                                                          4  5
+
+                                                                                                                                                                 BattleMech Recovery Vehicle                                                                          3  6
+
+                                                                                                                                                                 Heavy BattleMech Recovery Vehicle                                                                    4  6
+
+                                                                                                                                                                 J-27 Ordnance Transport                                                                              4  4
+
+                                                                        1st Munitions Lance                                                                      J-27 Ordnance Transport            (Trailer)                                                         4  5
+
+                                                                                                                                                                 J-27 Ordnance Transport                                                                              4  5
+
+                                                                                                                                                                 J-27 Ordnance Transport            (Trailer)                                                         4  5
+
+                                                                                                                                                                 J-27 Ordnance Transport                                                                              4  5
+
+                                                                                                                                                                 J-27 Ordnance Transport            (Trailer)                                                         4  5
+
+4th Munitions Company                                                                                                                                            J-27 Ordnance Transport                                                                              4  4
+
+                                                                                                                                                                 J-27 Ordnance Transport            (Trailer)                                                         4  5
+
+                                                                                                                                                                 J-27 Ordnance Transport                                                                              4  4
+
+                                                                        2nd Munitions Lance                                                                      J-27 Ordnance Transport            (Trailer)                                                         4  5
+
+                                                                                                                                                                 J-27 Ordnance Transport                                                                              3  6
+
+                                                                                                                                                                 J-27 Ordnance Transport            (Trailer)                                                         4  5
+
+                                                                                                                                                                 J-27 Ordnance Transport                                                                              4  4
+
+                                                                                                                                                                 J-27 Ordnance Transport            (Trailer)                                                         4  5
+
+                                                                                                                                                                 J-27 Ordnance Transport                                                                              4  5
+
+
+                4th Munitions Co  2nd Munitions Lanc
+
+                                                       J-27 Ordnance Transport  (Trailer)  10 Unnamed                                    Gunnery / Driving: 4/5     44   4  5  Regular
+                                                       J-27 Ordnance Transport             10 Kaori Birgen                               Gunnery / Driving: 4/6     45         Regular
+                                                       J-27 Ordnance Transport  (Trailer)  10 Unnamed                                    Gunnery / Driving: 4/5     44   4  6  Regular  Light Vehicle  Condor #2
+                                                       J-27 Ordnance Transport             10 Josef Kuster                               Gunnery / Driving: 4/4     52         Veteran  Light Vehicle  Condor #2
+                                  3rd Munitions Lance  J-27 Ordnance Transport  (Trailer)  10 Unnamed                                    Gunnery / Driving: 4/5     44   4  5  Regular  Light Vehicle  Condor #2
+                                                       J-27 Ordnance Transport             10 Andrew O'Fahy                              Gunnery / Driving: 3/5     56         Veteran  Light Vehicle  Condor #2
+                                                       J-27 Ordnance Transport  (Trailer)  10 Unnamed                                    Gunnery / Driving: 4/5     44   4  4  Regular
+                                                       J-27 Ordnance Transport             10 Masayuki Thaqib                            Gunnery / Driving: 4/4     52         Veteran
+                                                       J-27 Ordnance Transport  (Trailer)  10 Unnamed                                    Gunnery / Driving: 4/5     44   4  5  Regular
+
+                                                       Lucifer                  LCF-R15                                                  Gunnery / Piloting: 2/3  7399   3  5  Regular
+                                                       Lucifer                  LCF-R15                                                  Gunnery / Piloting: 4/4
+                                                       Sparrowhawk              SPR-H5K                                                  Gunnery / Piloting: 4/5  2233   4  5    Elite
+                                                       Sparrowhawk              SPR-H5K                                                  Gunnery / Piloting: 3/4  1462         Veteran
+                                                       Lightning                LTN-G15                                                  Gunnery / Piloting: 4/4   508   4  4  Regular
+                                                       Lightning                LTN-G15                                                  Gunnery / Piloting: 4/6   671         Veteran
+                                                       Slayer                                                                            Gunnery / Piloting: 3/3  1183   4  5  Veteran
+                                                       Slayer                    SL-15                                                   Gunnery / Piloting: 4/5  1021         Regular
+                                                       Sparrowhawk               SL-15                                                   Gunnery / Piloting: 4/5  1881   4  5
+                                                       Sparrowhawk              SPR-H5K                                                  Gunnery / Piloting: 4/6  1306           Elite
+                HQ Sq.                                 Lightning                SPR-H5K    65 Tai-i Nomi Yi                              Gunnery / Piloting: 4/5   508   2  3  Regular  AS Fighter            Achilles
+                1st Sq.                                Lightning                LTN-G15    65 Lyndon Asseev                              Gunnery / Piloting: 4/6   483         Regular  AS Fighter            Achilles
+                2nd Sq.                                Slayer                   LTN-G15    30 Lester Tyack                               Gunnery / Piloting: 3/3  1075   4  4  Regular  AS Fighter            Union #1
+                3rd Sq.                                Slayer                    SL-15     30 Chu-i Yahya Syeda                          Gunnery / Piloting: 3/4  1021         Regular  AS Fighter            Union #1
+                4th Sq.                                                          SL-15     50 Chu-i Alex Adams                                                    1881   4  5  Regular  AS Fighter          Leopard #1
+                5th Sq.                                Union #1                            50 Medha Ganapathy                            Gunnery / Piloting: 3/4  1724                  AS Fighter          Leopard #1
+AeroSpace Wing  6th Sq.                                Union #2                  -2708     80 Tai-i Hee-joon Ho                          Gunnery / Piloting: 4/5         3  4    Elite  AS Fighter            Union #2
+                                                       Fortress #1               -2708     80 Christoffer Stein                          Gunnery / Piloting: 4/5  16957        Veteran  AS Fighter            Union #2
+                                                       Leopard #1                -2613     30 Chu-i Bemus Scudamore                      Gunnery / Piloting: 4/5         4  4           AS Fighter            Union #3
+                                                       Mule #1                   -2537     30 Alberte Corneliussen                       Gunnery / Piloting: 4/4  5243         Regular  AS Fighter            Union #3
+                                                       Fury #1                   -2737     50 Chu-i Emmalee Ta��n                        Gunnery / Piloting: 3/4  3972   4  6           AS Fighter          Leopard #2
+                                                       Star Lord JumpShip        -2638     50 Fred Hagger                                Gunnery / Piloting: 3/6  5826         Veteran  AS Fighter          Leopard #2
+                                                       Shuttle                   -2841     80 Tai-i Aureli Lalochkin                     Gunnery / Piloting: 3/6  2999   3  3  Regular  AS Fighter            Union #4
+                                                       Bus                       ST-46C    80 Jameela Skah                               Gunnery / Piloting: 4/5  1427         Regular  AS Fighter            Union #4
+                                                       Bus                        S-7A                                                   Gunnery / Piloting: 4/5  2744   4  5  Regular
+                                                       Shuttle                    S-7A                                                   Gunnery / Piloting: 4/6   713         Veteran   DropShip      Star Lord JumpShip
+                                                       Union #3                  ST-46C                                                  Gunnery / Piloting: 3/4  1186   4  5  Veteran   DropShip      Star Lord JumpShip
+                                                       Union #4                  -2708                                                   Gunnery / Piloting: 4/4   420         Veteran   DropShip      Star Lord JumpShip
+                                                       Fortress #2               -2708                                                   Gunnery / Piloting: 3/5   420   4  6  Veteran   DropShip      Star Lord JumpShip
+                                                       Leopard #2                -2613                                                   Gunnery / Piloting: 4/5   971         Regular   DropShip      Star Lord JumpShip
+                                                       Mule #2                   -2537                                                   Gunnery / Piloting: 3/5  5243   4  5  Regular   DropShip      Star Lord JumpShip
+                                                       Fury #2                   -2737                                                   Gunnery / Piloting: 4/6  4369         Regular  JumpShip
+                                                       Invader JumpShip          -2638                                                   Gunnery / Piloting: 3/6  6991   4  6  Veteran  Small Craft    Star Lord JumpShip
+                                                       Invader JumpShip          -2850                                                   Gunnery / Piloting: 4/6  2999         Veteran  Small Craft    Star Lord JumpShip
+                                                       Bus                       -2850                                                   Gunnery / Piloting: 3/5  1556   3  3  Veteran  Small Craft    Star Lord JumpShip
+                                                       Shuttle                    S-7A                                                   Gunnery / Piloting: 3/4  1975         Regular  Small Craft    Star Lord JumpShip
+                                                       Bus                       ST-46C                                                  Gunnery / Piloting: 4/5  1038   3  4  Veteran   DropShip      Invader JumpShip #1
+                                                       Shuttle                    S-7A                                                   Gunnery / Piloting: 4/4   850         Regular   DropShip      Invader JumpShip #1
+                                                       Overlord                  ST-46C                                                  Gunnery / Piloting: 4/6   504   4  5  Veteran   DropShip      Invader JumpShip #1
+                                                       Leopard #3                -2762                                                   Gunnery / Piloting: 4/4  1349         Regular   DropShip      Invader JumpShip #2
+                                                       Mule #3                   -2537      3 600   [1 Bat] Chui-i Gwendolyn Lukasewicz  Gunnery / Piloting: 3/5   420   3  4  Veteran   DropShip      Invader JumpShip #2
+                                                                                 -2737      3 600   [1 Bat] Chui-i Andrew Malti                                   1124         Veteran   DropShip      Invader JumpShip #2
+                                                                                            6 000   [1 Bat] Chui-i Dhaval Ramchandra                              4438   4  5  Regular  JumpShip
+                                                                                            1 900   [1 Bat] Chui-i Kieran MacSpaden                               3299         Veteran  JumpShip       Invader JumpShip #1
+1st Transport                                                                              11 200   [1 Bat] Chui-i Aubrey Klima                                   1556   4  5  Regular  Small Craft    Invader JumpShip #1
+                                                                                            1 900   [1 Bat] Chui-i Isrita Moorthy                                              Veteran  Small Craft    Invader JumpShip #2
+                                                                                           274 000  Shindi                                                               4  5  Veteran  Small Craft    Invader JumpShip #2
+                                                                                             100    Humberto                                                                            Small Craft    Invader JumpShip #3
+                                                                                             100    Eddie Chenault                                                       4  4            DropShip      Invader JumpShip #3
+                                                                                             100    Achaius Karsumaatmaja                                                                DropShip      Invader JumpShip #3
+                                                                                             100    Noora                                                                3  4            DropShip
+                                                                                            3 600   [2 Bat] Chui-i Kudrat Modi
+                                                                                            3 600   [2 Bat] Chui-i Sook-Hi Thai                                          3  6
+                                                                                            6 000   [2 Bat] Chui-i Ad�la Pokoj
+                                                                                            1 900   [2 Bat] Chui-i Tin Moreno                                            3  6
+                                                                                           11 200   [2 Bat] Chui-i Bich-Hong Tanh
+                                                                                            1 900   [2 Bat] Chui-i Gap Muljana                                           4  5
+                                                                                           152 000  Captain Adairia Martin
+                                                                                           152 000  Captain Miranda                                                      4  5
+                                                                                             100    Kasim Safwan
+                                                                                             100    Thian                                                                4  6
+                                                                                             100    Michelle Pan
+                                                                                             100    Chip                                                                 3  4
+                                                                                            9 700   [3 Bat] Min Kim
+                                                                                            1 900   [3 Bat] Chui-i Maridel Otazu                                         4  4
+                                                                                           11 200   [3 Bat] Chui-i Thyra Warholm
+2nd Transport                                                                                                                                                            3  5
+
+                                                                                                                                                                         4  5
+
+                                                                                                                                                                         3  5
+
+                                                                                                                                                                         4  6
+
+                                                                                                                                                                         3  6
+
+                                                                                                                                                                         4  6
+
+                                                                                                                                                                         3  5
+
+                                                                                                                                                                         3  4
+
+                                                                                                                                                                         4  5
+
+                                                                                                                                                                         4  4
+
+3r d                                                                                                                                                                     4  6
+    Transport
+                                                                                                                                                                         4  4
+
+                                                                                                                                                                         3  5
+
+
+3r d           Invader JumpShip         -2850       152 000  Captain Francijntje            Gunnery / Piloting: 3/5  1074   3  5  Veteran  JumpShip
+    Transport  Bus                       S-7A         100    Aanisa Mu'adh                  Gunnery / Piloting: 4/6   399         Regular  Small Craft
+               Shuttle                 ST-46C         100    Bill                           Gunnery / Piloting: 4/4  1124   4  6  Veteran  Small Craft  Invader JumpShip #3
+               Seeker                   -2815        4 700   [4 Bat] Chui-i Corri Gray      Gunnery / Piloting: 3/6  2641         Veteran   DropShip    Invader JumpShip #3
+               Gazelle             (Heavy Vehicle)   2 900   [4 Bat] Chui-i Israel Gabriel  Gunnery / Piloting: 3/4  3095   4  4  Veteran   DropShip    Invader JumpShip #4
+               Achilles                 -2582        4 500   [4 Bat] Chui-i Fue-Xue Li      Gunnery / Piloting: 4/6  8247         Regular   DropShip    Invader JumpShip #4
+               Ares Assault Craft      Mark VII       150    Cosmo Till                     Gunnery / Piloting: 4/6   817   3  6  Regular  Small Craft  Invader JumpShip #4
+               Ares Assault Craft      Mark VII       150    Karen Montgomery               Gunnery / Piloting: 4/6   817         Regular  Small Craft
+               Condor #1                -2801        4 500   [4 Bat] Shane Khalil           Gunnery / Piloting: 4/6  2455   3  4  Regular   DropShip           Achilles
+               Condor #2                -2801        4 500   {4 Bat] Phi Trinh              Gunnery / Piloting: 4/5  2584         Regular   DropShip           Achilles
+               Merchant JumpShip        -2901                Captain Ngoc-Hanh              Gunnery / Piloting: 4/6   478   4  6  Regular  JumpShip     Merchant JumpShip
+               Bus                       S-7A       120 000  Latarsha Koryzis               Gunnery / Piloting: 4/5   420         Regular  Small Craft  Merchant JumpShip
+4th Transport  Shuttle                  ST-46         100    Yasmin Manjhi                  Gunnery / Piloting: 3/4  1072   4  6  Veteran  Small Craft
+               Invader JumpShip         -2850         100    Sung-heun                      Gunnery / Piloting: 4/6   850         Regular  JumpShip     Merchant JumpShip
+               Shuttle                  ST-46                Katine Dudzik                  Gunnery / Piloting: 3/5   974   4  6  Veteran  Small Craft  Merchant JumpShip
+               Bus                       S-7A       152 000  Anice Jewell                   Gunnery / Piloting: 3/4   554         Veteran  Small Craft
+                                                      100                                                                   4  6                        Invader JumpShip #4
+                                                      100                                                            91233        Regular               Invader JumpShip #4
+                                                                                                                            4  5
+
+                                                                                                                            4  6
+
+                                                                                                                            4  5
+
+                                                                                                                            3  4
+
+                                                                                                                            4  6
+
+                                                                                                                            3  5
+
+                                                                                                                            3  4
+
+                                                                                                                            4  5
+
+
+                                 Unit                 Model   Type         Capacity  BattleMech                        Carried
+                                                                                            Light Vehicle
+                                                                                                    Heavy Vehicle
+                                                                                                            Foot Infantry
+
+                                                                                                                    AS Fighter
+                                                                                                                            Small Craft
+                                                                                                                                    DropShip
+                                                                                                                                                              BattleMech
+                                                                                                                                                                      Light Vehicle
+                                                                                                                                                                              Heavy Vehicle
+                                                                                                                                                                                      Foot Infantry
+                                                                                                                                                                                              AS Fighter
+                                                                                                                                                                                                      Small Craft
+                                                                                                                                                                                                              DropShip
+
+                                 Union #1             -2708   DropShip               12                2                        0               0
+                                 Union #2             -2708   DropShip
+                                 Fortress #1          -2613   DropShip               12                2                        0               0
+                                 Leopard #1           -2537   DropShip
+1st Battalion                    Mule #1              -2737   DropShip               12         12                              0         0
+                                 Fury #1              -2638   DropShip
+                                 Star Lord JumpShip   -2841   JumpShip               4                 2                        0               0
+                                 Shuttle              ST-46C  Small Craft
+                                 Bus                   S-7A   Small Craft                4          4                              0         0
+                                 Bus                   S-7A   Small Craft
+                                 Shuttle              ST-46C  Small Craft                                 46                                       00
+                                 Union #3             -2708   DropShip
+                                 Union #4             -2708   DropShip               12                2                        0               0
+                                 Fortress #2          -2613   DropShip
+                                 Leopard #2           -2537   DropShip               12                2                        0               0
+                                 Mule #2              -2737   DropShip
+                                 Fury #2              -2638   DropShip               12         12                              0         0
+                                 Invader JumpShip #1  -2850   JumpShip
+ion Battalion 3rd 2nd Battalion  Invader JumpShip #2  -2850   JumpShip               4                 2                        0               0
+                                 Bus                   S-7A   Small Craft
+                                 Shuttle              ST-46C  Small Craft                4          4                              0         1
+                                 Bus                   S-7A   Small Craft
+                                 Shuttle              ST-46C  Small Craft                                 23                                       00
+                                 Overlord             -2762   DropShip
+                                 Leopard #3           -2537   DropShip                                    23                                       00
+                                 Mule #3              -2737   DropShip
+                                 Invader JumpShip #3  -2850   JumpShip               36                    2                    0                   2
+                                 Bus                   S-7A   Small Craft            4                             23           0                           00
+                                 Shuttle              ST-46C  Small Craft
+                                 Seeker               -2815   DropShip                      40      4                                  0     4
+
+
+               Gazelle             (Heavy Vehicle)DropShip                             15                                  8
+                                                                                                        22
+               Achilles            -2582 DropShip                                                                   1         00
+                                                                               20                                   2
+4th Battalion  Ares Assault Craft  Mark VII Small Craft                        20                                                    00
+                                                                                                                                     00
+               Ares Assault Craft  Mark VII Small Craft                                                         22
+
+               Condor #1           -2801 DropShip                                                               23
+
+               Condor #2           -2801 DropShip                      120 88 39 12 16 16 20
+                                                                       120 89 27 7 14 16 20
+               Merchant JumpShip -2901 JumpShip
+                                                                        0 -1 12 5 2 0 0 Remaining
+               Bus                 S-7A Small Craft
+
+               Shuttle             ST-46 Small Craft
+
+               Invader JumpShip #4 -2850 JumpShip
+
+               Shuttle             ST-46 Small Craft
+
+               Bus                 S-7A Small Craft
+
+                                                            Total                                                   0385200
+                                                            Used
+                                                            Remaining
+
+
+Skill Experience
+
+0  Legendary
+
+1  Heroic
+
+2  Elite
+
+3  Veteran
+
+4  Regular
+
+5  Green
+
+6  Very Green
+
+7  Ultra Green
+
+8  Civillian

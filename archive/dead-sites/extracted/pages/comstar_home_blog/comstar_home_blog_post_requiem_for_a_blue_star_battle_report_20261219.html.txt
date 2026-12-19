@@ -1,0 +1,599 @@
+SOURCE: https://comstar.home.blog/2019/10/27/requiem-for-a-blue-star-battle-report/
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_post_requiem_for_a_blue_star_battle_report_20261219.html
+TITLE: Requiem for a Blue Star Battle Report – ComStar
+
+Skip to content
+ComStar
+BattleTech A Game of Armoured Combat
+Menu
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Requiem for a Blue Star Battle Report
+Posted on October 27, 2019 October 27, 2019 by Stuart Marsh
+“I see what they’re doing. They’re brave. Sacrifice some of the unit for the overall greater good. If they can hold us at the river here, we’ll never get to them in time. They confirm this, maybe load up a battalion of ’Mechs, and off they go. I can appreciate that sort of dedication to the mission and professionalism. It’s a shame they’re fighting against the Republic. I suppose we’ll just have to kill them all the same.”
+—Captain Steven DeFang, Bartlett’s Boxers, 20 March 3150
+“If this is what it takes to save Terra, then La Grande Armée will die.”
+—Captain Tony Winters, Bartlett’s Boxers, 18 March 3150
+“We pissed somebody off back in the Inner Sphere. I guess we have the answer of whether or not this mission was a fool’s run. If we make it out of this I might retire. I’ll certainly be rich enough, I think.”
+—Sergeant Thomas Ramjasitha, La Grande Armée, 19 March 3150
+“This battle will either make us or, well, we will be dead, so it won’t matter.”
+—Marshal Dennise Hague, La Grande Armée, 20 March 3150
+Briefing
+Requiem for a Blue Star was a 10 turn narrative even pitting the Republic of the Sphere backed Bartlett’s Boxers Mercenary Company vs The Grand Armee Mercenary Company contracted by …… (the Draconis Combine.?)
+We ran the event with 4 people at the Mug and Maple Gravesend.  Over the scenario we had quite a few people drop by for a look at the game and the display items we’d set up.
+Buffalo Meadows, Draconis Reach 18 March 3150
+After 200 years of being lost to the Inner Sphere the remains of 295th BattleMech Division was discovered in 3021. The fate of a lost Star League division could be penciled in. But for ComStar this was not welcome news. The division was only a few jumps beyond the Inner Sphere, too far to bring the equipment back covertly, but close enough to the Lyran Commonwealth and especially the Draconis Combine to be a potential source for them. So ComStar hid them and for 130 years that secret remained just that.
+But people talk and secrets leak. In 3150 a descendent of the original discoverer came across information pointing to the source. Seeing this as his ticket to the good life this descendent sold the information to a single bidder. But people talk and secrets leak. Soon enough word reached the Republic who had no interest in those ’Mechs reaching the hands of the people trying to take Terra. And so a race began to get to Buffalo Meadows and gain control of the remains of the 295th.
+La Grande Armée made planetfall the same time Bartlett’s Boxers jumped in system. With their two day head start La Grande Armée rushed to prepare defenses and get as many of the Star League ’Mechs online, either to escape with or to use to defend the rest of the 295th’s facility. La Grande Armée drew their first defenses at a river to the east of the facility.
+VICTORY CONDITIONS
+The game has no official set length but needs to run at least ten turns. GMs are encouraged to fix a length of time appropriate to the size of their game prior to the start of it.
+Attacker
+On Turn 10, and only Turn 10, check for the third victory condition. The attacker earns points in the following manner:
++2 for each destroyed defending ’Mech
++1 for each ’Mech which crosses the river
++X per ’Mech alive and across the river on Turn 10 where “x” equals the number of turns before ten that that ’Mech crossed the river.
+Defender
+The defender’s key objective is to stall for time.
++3 for each destroyed attacking ’Mech
++1 additional for each ’Mech destroyed after crossing the river
++2 per turn after Turn 6 before the first Attacker crosses the river
+The winner is the team with the most points.
+The Forces
+Bartlett’s Boxers
+|
+TRIDENT PRIME |
+Unit |
+Tonnage |
+BV |
+Gunner |
+Pilotting |
+Final BV |
+Proxy |
+Name |
+Blackjack BJ2-OF |
+45 |
+1405 |
+2 |
+3 |
+2557 |
+None Req. |
+Wynn De Ziel (Bartlett’s Boxers) |
+Shockwave SKW-2F |
+50 |
+1453 |
+2 |
+3 |
+2644 |
+Griffin |
+|
+Rifleman RFL-8X |
+60 |
+1798 |
+3 |
+3 |
+2805 |
+None Req. |
+|
+Crusader CRD-7W |
+65 |
+1221 |
+3 |
+4 |
+1685 |
+None Req. |
+|
+|
+220 |
+5877 |
+|
+|
+9691 |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+SHIVA I |
+Unit |
+Tonnage |
+BV |
+Gunner |
+Pilotting |
+Final BV |
+Proxy |
+Name |
+Panther PNT-13K |
+35 |
+996 |
+3 |
+4 |
+1374 |
+None Req. |
+|
+Spector SPR-5S |
+35 |
+1155 |
+4 |
+5 |
+1155 |
+None Req. |
+|
+Icarus II ICR-2S |
+40 |
+986 |
+4 |
+5 |
+986 |
+Commando |
+|
+Uziel UZL-2S |
+50 |
+1352 |
+4 |
+5 |
+1352 |
+None Req. |
+|
+|
+160 |
+4489 |
+|
+|
+4867 |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+SHIVA 2 |
+Unit |
+Tonnage |
+BV |
+Gunner |
+Pilotting |
+Final BV |
+Proxy |
+Name |
+Rook NH-2 |
+55 |
+1525 |
+3 |
+4 |
+2105 |
+Wolverine |
+|
+Axman AXM-3S |
+65 |
+1649 |
+4 |
+5 |
+1649 |
+None Req. |
+|
+Cyclops CP-11-B |
+90 |
+2145 |
+4 |
+5 |
+2145 |
+None Req. |
+|
+Atlas AS7-Dr |
+100 |
+2101 |
+4 |
+5 |
+2101 |
+None Req. |
+|
+|
+310 |
+7420 |
+|
+|
+8000 |
+|
+|
+|
+Total Tonnage |
+Total BV (Base) |
+|
+|
+Total BV |
+|
+|
+|
+690 |
+17786 |
+|
+|
+22558 |
+|
+|
+La Grand Armee
+|
+IMPERIAL GUARD |
+Unit |
+Tonnage |
+BV |
+Gunner |
+Pilotting |
+Final BV |
+Proxy |
+Name |
+Shootist ST-8A |
+70 |
+1507 |
+2 |
+3 |
+2743 |
+Non Req. |
+Nicholas Davout |
+Awesome AWS-9Q |
+85 |
+1875 |
+3 |
+3 |
+2925 |
+None Req. |
+|
+King Crab KGC-009 |
+100 |
+2260 |
+3 |
+4 |
+3119 |
+None Req. |
+|
+Prefect PRF-2R |
+75 |
+1710 |
+3 |
+4 |
+2360 |
+Masakari |
+|
+|
+330 |
+7352 |
+|
+|
+11147 |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+II CORPS |
+Unit |
+Tonnage |
+BV |
+Gunner |
+Pilotting |
+Final BV |
+Proxy |
+Name |
+Chameleon CLN-7V |
+50 |
+1042 |
+4 |
+4 |
+1198 |
+None Req. |
+|
+Assassin ASN-21 |
+40 |
+749 |
+4 |
+5 |
+749 |
+None Req. |
+|
+Hollander III BZK-D1 |
+35 |
+1116 |
+4 |
+5 |
+1116 |
+None Req. |
+|
+Shadow Hawk SHD-12C |
+55 |
+1574 |
+4 |
+5 |
+1574 |
+None Req. |
+|
+|
+180 |
+4481 |
+|
+|
+4637 |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+IV CORPS |
+Unit |
+Tonnage |
+BV |
+Gunner |
+Pilotting |
+Final BV |
+Proxy |
+Name |
+Rifleman RFL-3C |
+60 |
+1066 |
+4 |
+4 |
+1471 |
+None Req. |
+|
+JagerMech JM6-S |
+65 |
+901 |
+4 |
+5 |
+901 |
+None Req. |
+|
+Phoenix Hawk L PXH-11K |
+55 |
+1563 |
+4 |
+5 |
+1563 |
+None Req. |
+|
+Mad Cat IV Prime (Savage Wolf) |
+75 |
+2762 |
+4 |
+5 |
+2781 |
+None Req. |
+|
+|
+255 |
+6292 |
+|
+|
+6716 |
+|
+|
+|
+Total Tonnage |
+Total BV (Base) |
+|
+|
+Total BV |
+|
+|
+|
+765 |
+18125 |
+|
+|
+22500 |
+|
+|
+Setup
+The Grand Armee (GA) first deployed their Imperial Guard Lance on the western maps east of the river.  The Awesome AWS-9Q in heavy woods to the south, Captain Nicholas Davout’s Shootist ST-8A (Proxy Masakari) and Prefect PRF-2R in the center and the King Crab KGC-009 holding the northern river pass.
+Bartlett’s Boxers then deployed all their mechs on the eastern map edge.  Shiva 1 coming in, to the south with the Rook NH-2 (Proxy Wolverine), Axman-3S, Cyclops CP-11-B and fearsome Atlas AS7-Dr.  Trident Prime took the middle in a fire support role Captain Wynn De Ziel’s Blackjack BJ2-OF, Shockwave SKW-2F (Proxy – Griffin), Rifleman RFL-8X and Crusader CRD-7W holding the center line.  The fast moving Shiva I took the north side with the Panther PNT-13K, Spector SPR-5S, Icarus II ICR-2S (Proxy Commando) and Uziel UZL-2S.
+GA then deployed the remainder of their forces on the west side of the river.  II Corps spread out with the Chameleon CLN-7V and Assassin ASN-21 backing up the King Crab on the north, the Hollander II BZK-D1 on fire support on a central hill, and the Shadow Hawk SHD-12C on the southern flank.  IV Corps also spread out with the Jager Mech JM6-S and Rifleman RFL-3C taking position on the central hill with the Hollander , while the Mad Cat IV Prime ( Savage Wolf – purchased on 48 months credit from Clan Sea Fox) and the Pheonix Hawk PXH-11K stood on the center line.
+Turn 1 BB 0 – GA 0
+On the southern flank the BB Rifleman and Crusader started exchanging long range fire with the Awesome in the treeline.  The BB Atlas and Rook moved up.
+In the Centre with BB Blackjack and Cyclops moved up, exchanging fire with the Prefect and Shootist .  GA The Pheonix Hawk jumped the river and the Savage Wolf waded across.
+On the northern flank the GA King Crab held its ground, while the Assassin jumped over the river.  THE BB fast jumper, the Panther (Jump 8) and Spector (Jump 7), jumped forward using the trees for cover while the closer jumping Uziel (Jump 6) and Icarus (Jump 5) jumped into a tree line and laid down some fire on the King Crab .
+Turn 2 BB 0 – GA 0
+On the Southern flank the BB Axman and Atlas moved west.  The GA Shadow Hawk moved to meet them but took an LB-20X to the chest from the Axman and fell over!
+The Rook and Shockwave skirmished forward.  The BB Crusader and Rifleman continued to exchange fire with the GA Awesome .
+In the center the GA Shootist and Prefect pushed east, backed up now by the Savage Wolf .  The BB Cyclops moved to meet them head on with the Blackjack holding back for fire support.  The GA Savage Wolf , Prefect and Shootist all hammered the BB Cyclops which gave fire back on the Shootist .
+The GA Rifleman crossed the river, while the Hollander and Jager Mech continued their fire support.
+On the northern flank, the Panther and Spector continued to jump forward back by the Uziel and Icarus .  The GA King Crab moved to intercept the Panther and Spector but couldn’t land his hits against the fast jumpers. The GA Assassin jumped into the woods towards the Panther and Spector .
+Turn 3 BB 2 – GA 3
+On the Southern Flank, the GA Shadow Hawk beat a quick tactical withdrawal into the woods.  The BB Axman and Atlas continued their slow advance, while the Rook cut to the south to cover them and the Shockwave moved to the north to support the downed Cyclops .  The GA Awesome continued to take fire from the Crusader and Rifleman and lost a PPC to a through armour critical (TAC).
+In the center the Blackjack ran forward to support the downed Cyclops but was out maneuvered by the Prefect , who got into his 6!  The Shootist closed in for the kill on the Cyclops while the Savage Wolf stayed back in the trees moving north, putting long range ER PPC’s into the Cyclops .
+The combined firepower on the Cyclops proved too much and punched through the left torso armour – hitting both the Gause Rifle and the LRM ammo – the double neurofeedback from the ammo explosions fired the MechWarriors brain (RIP Chrisine Maryadi) [GA +3 Points].  The GA Shootist however in an unluck turn of events took a second head hit from the Blackjack ’s ER Medium laser and lost its head! (RIP Captain Nicholas Davout) [BB +2 Points].
+The drama continued on the northern flank.  The Panther and Spector took a risk and jumped into the woods right near the King Crab , which opened up on the Panther at range 2 and took of its Left Arm (and Plasa Rifle).
+The Icarus and Assassin danced in the woods but with no effective outcome, while the Uziel tried to back up the Icarus but couldn’t land a hit on the Assassin .
+Turn 4 BB 4 – GA 3
+The GA Awesome continued to take a beating but kept standing!  The Atlas finally got into shooting range and started unloading on the Awesome as well to little effect.  The BB Axman charged towards the Awesome while the Rook jumped to cover the GA Shadow Hawk .
+The Shockwave and Prefect continued their little dance, while the Timber Wolf vowed vengeance on the Wynn’s Blackjack and charged for her (Rumor is the Timber Wolf’s MechWarrior was a descendent of a surviving Smoke Jaguar).
+The Assassin jumped back followed by the Icarus again not causing any damage, while the Uziel moved up to bother the King Crab (although only in the way a fly bothers a large bull!)
+The Spector jumped 7 across the river {BB +1 Point], and face to face with the Chameleon who tried to push him into the river but failed.  The Panther jumper past the King Crab and onto the other side of the river [BB +1 Point].
+Turn 5 BB 5 – GA 7
+The barely damaged BB Rook jumped over the river, but immediately got his head removed by the GA Shadow Hawk s Heavy PPC to the head! [GA +4 Points]
+The Axman charged the Awesome but it still stood firm even with a Hatchet to the right leg which chopped off a foot.  The Atlas ponderously moved up, firing in the Awesome .
+The GA Prefect instead of fighting the Shockwave managed to get around the back of the Crusader and delivered a devastating quad PPC hit (2 Snubs and 2 Lights).  The Shockwave managed to clear is jammed Rotary AC and deliver a couple of punches to the Prefect ’s back.
+The Blackjack jumped back pursued with the rampaging Savage Wolf !
+The Uziel made a break for in and jumped right next to the King Crab delivering a double PPC had and knocking it over!
+In the clear the Panther and Spector jumper into heavy woods away from fire.
+Turn 6 BB 6 – GA 10
+On the Southern flank, the GA Shadow Hawk jumped back to protect the Awesome from the BB Axman , which then jumped back on the left side of the Shadow Hawk .  The Atlas continued its ponderous advance.
+The GA Hollander , JagerMech and Rifleman all focused fire on the Crusader which cut through and destroyed the right torso, blowing out its XL Engine [GA +3 Points].  The BB Rifleman charged forwards towards the river and delivered a close range strike on the right side of the GA Rifleman , knocking it down.
+The Prefect with the help of the Pheonix Hawk and Chameleon , turned its full attention on the Shockwave taking off its left leg, and then blowing out its left torso and XL Engine.
+The Savage Wolf and Blackjack continued to dance – but this time the Savage Wolf delivered a critical to the Backjack’s hip!
+The Uziel jumped clear of the King Crab across the river [BB +1 Point] and into heavy woods, while the BB Icarus sprinted forward to the east short of the river and laid fire onto the GA Chameleon .
+The Panther and Spector continued to jump along the western edge of the map.
+Turn 7 BB 7 – GA 10
+All the fighting now really focused down onto the south western map.
+The Axman made a break for it and jumped across the river [BB +1 Point] onto the hill with the Hollander and JagerMech .  The Panther jumped into back him up along with the Spector .  The Axman managed to hit the JagerMech hard, punching through 2 XL Engines and a gyro placing it into Forced Withdrawal and knocking it down, but in return the Axman suffered a rain of fire which landed one head hit, and then knocked over the Axman who then took another head hit and fell unconscious (nighty night!).  The Spector jumped in to finish off the JagerMech , tried to kick it, but failed and fell.
+The GA Phoenix Hawk south towards the Atlas .
+The Prefect , Rifleman and Assassin all focus fire into the BB Rifleman , and knocked it to the ground.
+The Icarus jumped over the water making it to the other side of the river [BB +1 Point], while the Uziel continued to jump away from the King Crab and towards the action in the south west.
+Turn 8 BB 7- GA 10
+The Atlas broke into a charge and got to the rivers eastern bank while firing on the Shadow Hawk which jumped away towards the now immobile Axman .  The Shadow Hawk and Hollander rained fire on the immobile and prone Axman . The Spector got up and managed to run around to threaten the Shadow Hawk .
+The GA Pheonix Hawk managed to land a TSEMP hit on the Atlas but the massive Atlas took only an Interference effect.
+The Uziel continued to duel with the Savage Wolf , Captain Wynn’s excellent piloting allowed it to keep using its jump jets to pull back (despite the broken hip).
+The footless Awesome slowly back out of the woods.
+The BB Rifleman managed to get to its feet and delivered an alpha strike on the Prefect which had moved up to attack it (Burning up to 20 heat).  The Prefect ’s PPC combo managed to punch though the BB Rifleman ’s central torso and critical the Engine (so now up to 25 heat), and predictably it Shutdown!
+The Axman ’s MechWarrior woke up at the end of the turn!
+Turn 9 BB 7 – GA 17
+The Atlas waded into the river still firing for little effect on the GA Shadow Hawk which stood stationary above the Axman .  The Hollander and Shadow Hawk buried more fire into the Axman until its left torso caved in touching off the LB-20X ammo and blowing out the torso, doing another 2 hits to the Axman ’s MechWarrior and destroying 2 Light Fusion Engine critical hits.  Another hit to the central torso cut through and struck the last required Engine critical hit to destroyed the Axman ’s Fusion core (no Stackpole effect though).  The Axman ’s MechWarrior fell unconscious while his mech burned around him. [GA +4 points]
+The Panther and Spector continued to Jump around trying to land hits of the Shadow Hawk .
+The Prefect finish off the immobile BB Rifleman , destroying its right torso (2 Light Fusiion Engine critical hits) and cutting into its central torso for another Light Fusion Engine critical hit, destroying the fusion reactor.[GA +3 Points]
+The Blackjack managed to jump clear of the Savage Wolf for a turn into deep heavy woods.
+Turn 10 BB 10 – GA 23
+With heat induced movement penalties the Atlas couldn’t make it up the steep western bank of the river.  As he tired the Hollander took aim with his Ultra A/C 10.  One round hit, in the head, critical hit, cockpit… (RIP Private Jamee Stout) [GA +3 Points].  In his last volley of fire, he managed to finally finish off the JagerMech with a third Engine critical hit. [BB +3 points]
+The Savage Wolf finally caught up with the Blackjack and with a full alpha strike of 2 ER PPC’s and 2 SRM6 Streaks, took outs its left torso causing 3 hits to the XL Fusion Engine (we are sure the valiant Captain Winn De Zial managed to eject.  Search and rescue teams are looking for her as we write this report).[GA +3 Points]
+The Panther , Uziel , Spector and Icarus jumped clear of the battle – the last survivors of Bartlett’s Boxers.
+Final Score
+At the end of the game each surviving Bartlett Boxers Mech which cross the river score X where X is the number of turns before turn 10 that the Mech crossed the River.
+Panther crossed in turn 4 (+ 6 Points)
+Spector crossed in turn 4 (+6 Points)
+Uziel crossed in turn 6 (+4 Points)
+Icarus crossed in turn 7 (+3 Points)
+The final result was incredible close with the Grand Armee needing only to destroy one of the last Shiva I lance Mechs for the win!  There was some interesting discussion about the scenario.  The Grand Armee players did feel that if the JagerMech and Rifleman would have had precision ammo things may have turned out different, as the fast moving and jumpoing Shiva I Mechs were very hard to hit!  In the end Bartlett’s Boxers did have a few superior MechWarriors and technology, but they did have only 690 tons to the 765 tons of the Grand Armee).  The Boxer’s may have won the day, but they paid with BLOOD .
+Bartlett’s Boxers 29 – The Grand Armee 26
+The Butcher Bill
+Bartlett’s Boxers
+La Grand Armee
+Epilogue
+Shiva I Lance moved rapidly away from the Battlefield, successfully establishing a bridge head.  But will they manage to stop The Grand Army from excavating the lost 295 th regiment of Mechs.
+Find out in Part 2 – Alpha Strike “…it simply means the river bends”.
+E-CAT35WWE19-Requiem-for-a-Blue-Star-6-4a
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like Loading...
+Related
+Tags: Requiem for a Blue Star , World Wide Event 2019 Categories: Battle Report
+Leave a Reply Cancel reply
+Name
+Email
+Website
+Δ
+Published by Stuart Marsh
+View all posts by Stuart Marsh
+Post navigation
+Previous The 8th Battle of Hesperus
+Next Clan Invasion – The Battle of Winfield
+Follow ComStar on WordPress.com
+Follow Us
+Facebook
+Categories
+Categories
+Select Category
+AlphaStrike
+Battle Report
+BattleReview
+BattleTech: Mercenary Company
+Campaign Operations
+Chaos Campaign
+Era Report
+Faction guide
+Fiction
+Force Building
+Gallery
+House Rules
+How to…
+Ilclan
+MegaMek
+Mercenaries
+Narrative Event
+Online
+Operation
+Rules
+Scenarios
+Tactics
+The Battle of Tukayyid
+Timelines
+Tools
+Touring the Stars
+Tournament
+TRO
+Turning Point
+Uncategorized
+Category Cloud
+AlphaStrike Battle Report BattleReview BattleTech: Mercenary Company Campaign Operations Chaos Campaign Era Report Faction guide Fiction Force Building Gallery House Rules How to... Ilclan MegaMek Mercenaries Narrative Event Online Operation Rules Scenarios Tactics The Battle of Tukayyid Timelines Tools Touring the Stars Tournament TRO Turning Point Uncategorized
+Strategos Level 3
+Strategos Level 3
+Blog at WordPress.com.
+Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here:
+Cookie Policy
+Comment
+Reblog
+Subscribe
+Subscribed
+ComStar
+Sign me up
+Have a WordPress.com account? Log in now.
+ComStar
+Copy shortlink
+View post in Reader
+Manage subscriptions Sign up Log in
+Report this content
+Collapse this bar
+Loading Comments...
+Write a Comment...
+Email (Required)
+Name (Required)
+Website
+%d
+Create your own website, free on WordPress.com. Create your own website.
+Start free

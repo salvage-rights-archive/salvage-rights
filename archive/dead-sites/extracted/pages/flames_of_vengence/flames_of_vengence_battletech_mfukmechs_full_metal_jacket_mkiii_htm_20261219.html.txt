@@ -1,0 +1,206 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/FULL%20METAL%20JACKET%20MKIII.htm
+WAYBACK CAPTURE: 20030112151451
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_full_metal_jacket_mkiii_htm_20261219.html
+TITLE: FULL METAL JACKET MKIII
+
+BattleMech Technical Readout
+Type/Model: |
+FULL METAL JACKET MKIII |
+Tech: |
+Inner Sphere / 3058 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+85 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+255 Strand Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+2 Light Gauss Rifles
+2 Medium Pulse Lasers
+2 ER Large Lasers
+1 C³ Slave Unit
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+FULL METAL JACKET MKIII |
+Mass: |
+85 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+130 pts Endo Steel |
+14 |
+4.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 3 LT, 3 RT, 2 CT, 2 LL, 2 RL)
+Engine: |
+255 |
+6 |
+13.00 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+14 Double [28] |
+12 |
+4.00 |
+(Heat Sink Loc: 2 LT, 2 RT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA+LA |
+14 |
+.00 |
+Armor Factor: |
+232 pts Standard |
+0 |
+14.50 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+27 |
+36 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+18 |
+27/27 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+14 |
+26/26 |
+|
+L/R Leg: |
+18 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Light Gauss Rifle |
+RA |
+1 |
+64 |
+9 |
+16.00 |
+(Ammo Loc: 2 LA, 2 RA)
+1 Medium Pulse Laser |
+RA |
+4 |
+|
+1 |
+2.00 |
+1 Light Gauss Rifle |
+LA |
+1 |
+|
+5 |
+12.00 |
+1 Medium Pulse Laser |
+LA |
+4 |
+|
+1 |
+2.00 |
+1 ER Large Laser |
+RT |
+12 |
+|
+2 |
+5.00 |
+1 ER Large Laser |
+LT |
+12 |
+|
+2 |
+5.00 |
+1 C³ Slave Unit |
+HD |
+0 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+34 |
+|
+76 |
+85.00 |
+Crits & Tons Left: |
+|
+|
+|
+2 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+8,852,250 C-Bills |
+Battle Value: |
+1,526 (+259 for C³) |
+Cost per BV: |
+5,800.95 |
+Weapon Value: |
+2,199 / 2,199 (Ratio = 1.44 / 1.44) |
+Damage Factors:     |
+SRDmg = 29; MRDmg = 24; LRDmg = 14 |
+BattleForce2: |
+MP: 3,    Armor/Structure: 6/7 |
+|
+Damage PB/M/L: 5/4/3,    Overheat: 1 |
+|
+Class: MA,    Point Value: 15 |
+|
+Specials: c3s |

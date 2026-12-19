@@ -1,0 +1,119 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2024/06/alternate-munitions.pdf
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_alternate_munitions_20261219.pdf
+TITLE: alternate-munitions.pdf
+
+Ammunition                      Weapons     Rules Level      Production             Extinct           Reintroduction                Common            PS   Pre Space Flight
+
+Armour Piercing                   AC/LAC                  Standard    IS         Clan        IS           Clan     IS         Clan           IS          Clan      TA   Terra Alliance
+Flechette                         AC/LAC                  Standard
+Pecision                          AC/LAC                  Standard    3059 (FS)  NA                       NA                  NA             3063        NA        TH   Terran Hegemony
+Caseless                          AC/LAC                 Advanced
+Flak                              AC/LAC                 Advanced     3055 (FS)  NA                       NA                  NA             3058        NA        FS   Federated Suns
+Tracer                            AC/LAC                 Advanced
+ER Missles                        ATM                     Standard    3062 (FS)  NA                       NA                  NA             3066        NA        FC   Federated Commonwealth
+HE Missiles                       ATM                     Standard
+Artemis-Capable                   LRM/SRM/MML             Standard    3056       NA                       NA                  NA             3079        NA        LA   Lyran Alliance
+Artimus V Capable                 LRM/SRM/MML             Standard
+Fragmentation                     LRM/SRM/MML             Standard    2310       2310                                                                              LC   Lyran Commonwealth
+Harpoon                           SRM                     Standard
+Incendary                         LRM                     Standard    2300       2300                                                                              DC   Draconis Combine
+Inferno                           SRM                     Standard
+Semi-guided                       LRM                     Standard    NA         3054 (CCY)   NA                        NA                    NA   3054            FWL  Free Worlds League
+Smoke                             LRM/SRM/MML            Advanced                             NA                        NA                    NA   3054
+Swarm                             LRM                     Standard    NA         3054 (CCY)  2855                  3035 (FWL)                3045                  CCY  Clan Coyote
+Swarm-I                           LRM                     Standard                                                                           3058   NA
+Tandem-Charge                     SRM/MML                Advanced     2598 (TH) 2599 (TH)    2810                  3050 (FWL)                       NA             CSJ  Clan Smoke Jaguar
+Tear Gas                          SRM                    Advanced                                                                            3065
+Thunder                           LRM                    Advanced     NA         3061                          NA                        NA                        CW   Clan Wolf
+Thunder-Augmented                 LRM                    Advanced
+Thunder-Infero                    LRM                    Advanced     2385 (TH) 2386 (TH)                      NA                        NA
+Thunder-Vibrobomb                 LRM                    Advanced
+Thunder-Active                    LRM                    Advanced     2400 (LC) 2401 (LC)    2810                   3053 (FC)
+Torpedo                           LRM/SRM/MML             Standard                                             NA                        NA
+Narc-Capable                      LRM/SRM/MML             Standard    3053 (FW)  NA
+Acid (AX)                         SRM                    Advanced
+Anti-Radiation Missiles           LRM/SRM/MML            Advanced     PS         NA
+Bola                              LRM/SRM/MML            Advanced
+Follow-the-leader                 LRM                    Advanced     3057 (FW)  NA
+Heat-Seaking                      LRM/SRM/MML            Advanced
+Magnetic-Pulse                    LRM/SRM/MML            Advanced     2370 (TH) 2371 (TH)
+Mine Clearance                    SRM                    Advanced
+Narc Missile Beacon - Homing      Narc Beacon Launcer     Standard    2621 (TH) 2622 (TH)
+Narc Missile Beacon - Explosive   Narc Beacon Launcer     Standard
+iNarc Missile Beacon - Homing     iNarc Beacon Launcher   Standard    3057 (FW)  NA                                                                      NA
+iNarc Missile Beacon - ECM        iNarc Beacon Launcher   Standard
+iNarc Missile Beacon - Explosive  iNarc Beacon Launcher   Standard    2757 (TH) 2758 (TH)
+iNarc Missile Beacon - Haywire    iNarc Beacon Launcher   Standard
+iNarc Missile Beacon - Nemesis    iNarc Beacon Launcher   Standard    2375 (TH) 2375 (TH)
+Air-Defence Arrow                 Arrow                  Advanced
+Arrow IV (Homing)                 Arrow                  Advanced     2620 (TH) 2620 (TH)    2840                   3052 (TC)
+Arrow IV (Non-Homing)             Arrow                  Advanced                                              NA                        NA
+Arrow IV (Cluster)                Arrow                  Advanced     3057 (CC)  NA                            NA                        NA                    NA
+Cluster                           Artillery              Advanced                                              NA                        NA                    NA
+Copperhead                        Artillery              Advanced     3056 (CC)  NA                            NA                        NA                    NA
+Flechette                         Artillery              Advanced                                                                                              NA
+Arrow IV (Illumination)           Arrow                  Advanced     3057 (CC)  NA          2795                  3035 (FWL)
+                                                                                                                                             3049
+                                                                      3058 (CC)  NA
+
+                                                                      2380 (TH) 2380 (TH)
+
+                                                                      2597 (TH) 2597 (TH)
+
+                                                                      3053 (FC)  NA
+
+                                                                      3066 (FWL) 3057 (CSJ)
+
+                                                                      3056 (CC)  NA
+
+                                                                      2755 (TH) 2755 (TH)                          3053 (FC)
+
+                                                                      2340 (TH) 2340 (TH)
+
+                                                                      3057 (FW)  NA          3065
+
+                                                                      3069 (FS)  NA          2795
+                                                                                                               NA
+                                                                      2587 (TH) 2588 (TH)                      NA  3035 (FWL)                3066
+                                                                                                               NA                        NA
+                                                                      3060 (DC)  NA                            NA                        NA  3066        NA
+                                                                                                               NA                        NA
+                                                                      3062 (CS)  NA                            NA                        NA  3066        NA
+                                                                                                                                         NA
+                                                                      3063 (CS)  NA                                                      NA  3066        NA
+
+                                                                      3064 (CS)  NA                                   3045                   3066        NA
+                                                                                                                      3044
+                                                                      3065 (CS)  NA                                   3047                   3066        NA
+                                                                                                                      3047
+                                                                      3066 (CS)  NA                                                          3066        NA
+                                                                                                                      3051
+                                                                      3068
+                                                                                                                      2621
+                                                                      2600       2600
+
+                                                                      2600       2600
+
+                                                                      2620       2620
+
+                                                                      PS              PS
+
+                                                                      2645       2646
+
+                                                                      PS              PS
+
+                                                                      3047       NA
+
+
+Illumination                 Artillery  Advanced      PS      PS   NA        NA        NA
+Arrow IV (Laser-Inhibiting)  Artillery  Advanced    3053      NA
+Inferno IV                   Arrow      Advanced    3055      NA   NA        NA        NA
+Smoke                        Artillery  Advanced              PS
+Thunder                      Artillery  Advanced      PS     2621      3051
+Thunder Active-IV            Arrow      Advanced    2621      NA
+Thunder Vibrobomb-IV         Arrow      Advanced    3065      NA   NA        NA        NA
+LAC                          LAC        Standard    3065      NA
+                                                  3068 (FS)        NA        NA        NA
+
+                                                                   NA        NA  3070  NA

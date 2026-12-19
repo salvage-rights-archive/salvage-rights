@@ -1,0 +1,218 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/LYKOPHOS%20B.htm
+WAYBACK CAPTURE: 20030126164410
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_lykophos_b_htm_20261219.html
+TITLE: LYKOPHOS B
+
+BattleMech Technical Readout
+Type/Model: |
+LYKOPHOS B |
+Tech: |
+Clan / 3055 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+80 tons |
+Chassis: |
+Standard |
+Power Plant: |
+320 XL Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 [86.4] km/h |
+Jump Jets: |
+4 Standard Jump Jets |
+Jump Capacity: |
+120 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 ER PPC
+1 Gauss Rifle
+2 Streak SRM 6s
+2 ER Small Lasers
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+LYKOPHOS B |
+Mass: |
+80 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+122 pts Standard |
+0 |
+8.00 |
+Engine: |
+320 XL |
+10 |
+11.50 |
+Walking MP: |
+4 |
+|
+|
+Running MP: |
+6 [8] |
+|
+|
+Jumping MP: |
+4 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+4 |
+2.00 |
+(Heat Sink Loc: 2 RA)
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support: |
+5 |
+3.00 |
+MASC: |
+|
+3 |
+3.00 |
+Actuators: |
+L: Sh+UA, R: Sh+UA |
+12 |
+.00 |
+Armor Factor: |
+240 pts Ferro-Fibrous |
+7 |
+12.50 |
+(Armor Crit Loc: 4 LA, 3 RA)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+8 |
+|
+Center Torso: |
+25 |
+37 |
+|
+Center Torso (Rear): |
+|
+13 |
+|
+L/R Side Torso: |
+17 |
+25/25 |
+|
+L/R Side Torso (Rear): |
+|
+9/9 |
+|
+L/R Arm: |
+13 |
+24/24 |
+|
+L/R Leg: |
+17 |
+33/33 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER PPC |
+RA |
+15 |
+|
+2 |
+6.00 |
+1 Gauss Rifle |
+LA |
+1 |
+16 |
+8 |
+14.00 |
+(Ammo Loc: 2 CT)
+1 Streak SRM 6 |
+RT |
+4 |
+15 |
+3 |
+4.00 |
+(Ammo Loc: 1 RT)
+1 ER Small Laser |
+RT |
+2 |
+|
+1 |
+.50 |
+1 Streak SRM 6 |
+LT |
+4 |
+|
+2 |
+3.00 |
+1 ER Small Laser |
+LT |
+2 |
+|
+1 |
+.50 |
+1 Targeting Computer |
+LT |
+|
+|
+4 |
+4.00 |
+4 Standard Jump Jets: |
+|
+|
+|
+4 |
+4.00 |
+(Jump Jet Loc: 2 LL, 2 RL)
+TOTALS: |
+|
+28 |
+|
+70 |
+80.00 |
+Crits & Tons Left: |
+|
+|
+|
+8 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+25,504,126 C-Bills |
+Battle Value: |
+2,961 |
+Cost per BV: |
+8,613.35 |
+Weapon Value: |
+3,860 / 3,484 (Ratio = 1.30 / 1.18) |
+Damage Factors:     |
+SRDmg = 48; MRDmg = 33; LRDmg = 18 |
+BattleForce2: |
+MP: 4J,    Armor/Structure: 6/5 |
+|
+Damage PB/M/L: 6/5/3,    Overheat: 1 |
+|
+Class: MA,    Point Value: 30 |
+|
+Specials: omni |

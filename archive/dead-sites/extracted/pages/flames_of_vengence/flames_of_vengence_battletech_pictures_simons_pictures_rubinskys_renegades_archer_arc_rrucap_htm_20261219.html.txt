@@ -1,0 +1,194 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/pictures/simons_pictures/rubinskys_renegades/archer_arc-rrucap.htm
+WAYBACK CAPTURE: 20040909175606
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_pictures_simons_pictures_rubinskys_renegades_archer_arc_rrucap_htm_20261219.html
+TITLE: Archer ARC-RRUCAP
+
+BattleMech Technical Readout
+Type/Model: |
+Archer ARC-RRUCAP |
+Tech: |
+Inner Sphere / 3058 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+70 tons |
+Chassis: |
+Standard |
+Power Plant: |
+280 VOX Fusion |
+Walking Speed: |
+43.2 km/h |
+Maximum Speed: |
+64.8 [86.4] km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+2 Large Lasers
+2 Streak SRM 6s
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+Archer ARC-RRUCAP |
+Mass: |
+70 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+107 pts Standard |
+0 |
+7.00 |
+Engine: |
+280 |
+6 |
+16.00 |
+Walking MP: |
+4 [5] |
+|
+|
+Running MP: |
+6 [8] |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+12 Double [24] |
+3 |
+2.00 |
+(Heat Sink Loc: 1 LT)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Triple Strength Myomer: |
+|
+6 |
+.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+217 pts Ferro-Fibrous |
+14 |
+12.50 |
+(Armor Crit Loc: 1 HD, 1 LA, 6 LT, 6 RT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+22 |
+32 |
+|
+Center Torso (Rear): |
+|
+12 |
+|
+L/R Side Torso: |
+15 |
+22/22 |
+|
+L/R Side Torso (Rear): |
+|
+8/8 |
+|
+L/R Arm: |
+11 |
+22/22 |
+|
+L/R Leg: |
+15 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 Large Lasers |
+LA |
+16 |
+|
+4 |
+10.00 |
+1 Streak SRM 6 |
+RT |
+4 |
+30 |
+4 |
+6.50 |
+(Ammo Loc: 2 RT)
+1 Streak SRM 6 |
+LT |
+4 |
+|
+2 |
+4.50 |
+CASE Equipment: |
+RT |
+|
+|
+1 |
+.50 |
+1 Hatchet: |
+RA |
+|
+|
+5 |
+5.00 |
+TOTALS: |
+|
+24 |
+|
+70 |
+70.00 |
+Crits & Tons Left: |
+|
+|
+|
+8 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+8,110,474 C-Bills |
+Battle Value: |
+1,445 |
+Cost per BV: |
+5,612.78 |
+Weapon Value: |
+2,604 / 2,203 (Ratio = 1.80 / 1.52) |
+Damage Factors:     |
+SRDmg = 34; MRDmg = 12; LRDmg = 1 |
+BattleForce2: |
+MP: 4,    Armor/Structure: 5/5 |
+|
+Damage PB/M/L: 7/4/-,    Overheat: 0 |
+|
+Class: MH,    Point Value: 14 |

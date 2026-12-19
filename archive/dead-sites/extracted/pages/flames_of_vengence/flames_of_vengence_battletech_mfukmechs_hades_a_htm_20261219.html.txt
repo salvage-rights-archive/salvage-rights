@@ -1,0 +1,212 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/HADES%20A.htm
+WAYBACK CAPTURE: 20030112151142
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_hades_a_htm_20261219.html
+TITLE: HADES A
+
+BattleMech Technical Readout
+Type/Model: |
+HADES A |
+Tech: |
+Clan / 3055 |
+Config: |
+Biped OmniMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+65 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+325 XL Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Ferro-Fibrous |
+Armament:
+1 Ultra AC/5
+2 ER Large Lasers
+1 LRM 20
+1 Machine Gun
+1 ER Medium Laser
+1 Narc Missile Beacon
+1 C3 Slave Unit*
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+HADES A |
+Mass: |
+65 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+104 pts Endo Steel |
+7 |
+3.50 |
+(Endo Steel Loc: 1 LA, 1 RA, 1 CT, 2 LL, 2 RL)
+Engine: |
+325 XL |
+10 |
+12.00 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+13 Double [26] |
+0 |
+3.00 |
+Gyro: |
+|
+4 |
+4.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA |
+13 |
+.00 |
+Armor Factor: |
+211 pts Ferro-Fibrous |
+7 |
+11.00 |
+(Armor Crit Loc: 1 HD, 1 LA, 1 RA, 2 LT, 2 RT)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+21 |
+35 |
+|
+Center Torso (Rear): |
+|
+7 |
+|
+L/R Side Torso: |
+15 |
+23/23 |
+|
+L/R Side Torso (Rear): |
+|
+7/7 |
+|
+L/R Arm: |
+10 |
+20/20 |
+|
+L/R Leg: |
+15 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Ultra AC/5 |
+RA |
+1 |
+20 |
+4 |
+8.00 |
+(Ammo Loc: 1 RA)
+2 ER Large Lasers |
+LA |
+24 |
+|
+2 |
+8.00 |
+1 LRM 20 |
+RT |
+6 |
+6 |
+5 |
+6.00 |
+(Ammo Loc: 1 RT)
+1 Machine Gun |
+RT |
+0 |
+200 |
+2 |
+1.25 |
+(Ammo Loc: 1 RT)
+1 ER Medium Laser |
+LT |
+5 |
+|
+1 |
+1.00 |
+1 Narc Missile Beacon |
+LT |
+0 |
+6 |
+2 |
+3.00 |
+(Ammo Loc: 1 LT)
+1 C3 Slave Unit* |
+CT |
+0 |
+|
+1 |
+1.00 |
+TOTALS: |
+|
+37 |
+|
+63 |
+64.75 |
+Crits & Tons Left: |
+|
+|
+|
+15 |
+.25 |
+Calculated Factors: |
+Total Cost: |
+19,156,672 C-Bills |
+Battle Value: |
+1,873 |
+Cost per BV: |
+10,227.8 |
+Weapon Value: |
+2,570 / 2,570 (Ratio = 1.37 / 1.37) |
+Damage Factors:     |
+SRDmg = 32; MRDmg = 23; LRDmg = 14 |
+BattleForce2: |
+MP: 5,    Armor/Structure: 5/4 |
+|
+Damage PB/M/L: 4/3/3,    Overheat: 2 |
+|
+Class: MH,    Point Value: 19 |
+|
+Specials: omni |

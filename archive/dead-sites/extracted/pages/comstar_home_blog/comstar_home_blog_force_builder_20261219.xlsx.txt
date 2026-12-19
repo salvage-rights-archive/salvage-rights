@@ -1,0 +1,64 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2023/07/force-builder.xlsx
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_force_builder_20261219.xlsx
+TITLE: force-builder.xlsx
+
+[Workbook sheets: TO&E, Example, Skill Multiplier, Allowed Skills]
+
+[Sheet: TO&E]
+Unit | Tech Base | Type | Ton | Role | Base BV Cost | MechWarrior/Pilot | Gunnery | Piloting / AntiMech | Training | Guided Munitions BV | TAG Y/N | TAG BV Cost | TAG Adjusted BV | C3 Network | C3 BV Cost | C3 Adjusted Cost | Skill Multiplier | Skill Adjusted Final BV | Specialist Ammo | Notes
+ |  |  |  |  |  |  |  |  |  |  | N | 0 | 0 |  | 0 | 0 |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | N | 0 | 0 |  | 0 | 0 |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | N | 0 | 0 |  | 0 | 0 |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | N | 0 | 0 |  | 0 | 0 |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | N | 0 | 0 |  | 0 | 0 |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | N | 0 | 0 |  | 0 | 0 |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | N | 0 | 0 |  | 0 | 0 |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | N | 0 | 0 |  | 0 | 0 |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | N | 0 | 0 |  | 0 | 0 |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | N | 0 | 0 |  | 0 | 0 |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | N | 0 | 0 |  | 0 | 0 |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | N | 0 | 0 |  | 0 | 0 |  |  |  | 
+Notes: Grey cells are formula.  White cells are for manual input |  |  |  |  | Total Base BV | Notes | Average | Average |  | Total Guided Munitions BV | No | Base TAG BV Cost | Total TAG Adjusted BV |  |  | Total C3 Adjusted   BV |  | Total Skill Adjusted BV | Guided Munitions BV Cost. Semi Guided LRMs: LRM 5 (6 BV), LRM 10 (11 BV), LRM 15 (17 BV), LRM 20 (23 BV). MML3 (4BV), MML5 (6BV), MML7 (8BV), MML9 (11BV), Arrow IV Homing (30 BV) | 
+ |  |  |  |  | 0 |  | 0 | 0 |  | 0 | 0 | 0 | 0 |  |  | 0 |  | 0 |  | 
+
+[Sheet: Example]
+Unit | Tech Base | Type | Ton | Role | Base BV Cost | MechWarrior/Pilot | Gunnery | Piloting / AntiMech | Training | Guided Munitions BV | TAG Y/N | TAG BV Cost | TAG Adjusted BV | C3 Network | C3 BV Cost | C3 Adjusted Cost | Skill Multiplier | Skill Adjusted Final BV | Specialist Ammo | Notes
+Sunder SD1-OB | Inner Sphere | BattleMech | 90 | Brawler | 1597 | Tai-i Sondre Fiskå | 3 | 4 | Veteran | 34 | Y | 56 | 1653 |  | 0 | 1653 | 1.32 | 2182 | Semi Guided LRM 20 (1 tons/23 BV), Semi Guided LRM 10 (1 Ton/11 BV) | C3 Master (Comapany). C3 Master (Lance Newtork A).
+Black Hawk-KU BHKU-OX | Inner Sphere | BattleMech | 60 | Skirmisher | 1941 | Kai-xi Hsi | 4 | 5 | Regular |  | N | 0 | 1941 |  | 0 | 1941 | 1 | 1941 |  | C3 Slave [A]
+Blackjack NJ2-OB | Inner Sphere | BattleMech | 50 | Sniper | 1323 | Geoffrey Rippel | 4 | 5 | Regular |  | N | 0 | 1323 |  | 0 | 1323 | 1 | 1323 | Artemis LRM 10 | C3 Slave [A]
+Raptor RTX1-OD | Inner Sphere | BattleMech | 25 | Striker | 490 | Juan Pingarrón | 4 | 5 | Regular |  | N | 0 | 490 |  | 0 | 490 | 1 | 490 |  | C3 Slave [A]
+Avatar AV1-OC | Inner Sphere | BattleMech | 70 | Sniper | 1406 | Chu-i Destinie Khaled | 3 | 5 | Veteran | 11 | Y | 56 | 1462 |  | 0 | 1462 | 1.2 | 1754 | Semi Guided LRM 10 (1 Tons/11 BV) | C3 Master (Lance Network B)
+Firestarter FS9-OC | Inner Sphere | BattleMech | 45 | Missile Boat | 1006 | Tisha Carver | 4 | 5 | Regular | 11 | N | 0 | 1006 |  | 0 | 1006 | 1 | 1006 | Semi Guided LRM 10 (1 Tons/11 BV ) | C3 Spave [B]
+Strider SR1-OD | Inner Sphere | BattleMech | 40 | Striker | 873 | Adaira Watson | 4 | 5 | Regular |  | Y | 56 | 929 |  | 0 | 929 | 1 | 929 |  | C3 Spave [B]
+Owens OW-1A | Inner Sphere | BattleMech | 35 | Striker | 680 | Joe Wada | 4 | 5 | Regular |  | Y | 56 | 736 |  | 0 | 736 | 1 | 736 |  | C3 Spave [B]
+Kage Light Battle Armor (Sqd4) | Inner Sphere | Battle Armor | 4 | Scout | 126 | Virginia Carlsson | 4 | 4 | Veteran |  | N | 0 | 126 |  | 0 | 126 | 1.1 | 139 |  | Mounted on Raptor
+Kage Light Battle Armor (Sqd4) | Inner Sphere | Battle Armor | 4 | Scout | 126 | Nisma bin Amid | 4 | 4 | Veteran |  | N | 0 | 126 |  | 0 | 126 | 1.1 | 139 |  | Mounted on Black Hawk-KU
+Kage Light Battle Armor (Sqd4) | Inner Sphere | Battle Armor | 4 | Scout | 126 | Mary Koutek | 4 | 4 | Veteran |  | N | 0 | 126 |  | 0 | 126 | 1.1 | 139 |  | Mounted on Strider
+Kage Light Battle Armor (Sqd4) | Inner Sphere | Battle Armor | 4 | Scout | 126 | Lucja Mohanty | 4 | 4 | Veteran |  | N | 0 | 126 |  | 0 | 126 | 1.1 | 139 |  | Mounted on Owens
+Notes: Grey cells are formula.  White cells are for manual input |  |  |  |  | Total Base BV | Notes | Average | Average |  | Total Guided Munitions BV | No | Base TAG BV Cost | Total TAG Adjusted BV |  |  | Total C3 Adjusted   BV |  | Total Skill Adjusted BV | Guided Munitions BV Cost. Semi Guided LRMs: LRM 5 (6 BV), LRM 10 (11 BV), LRM 15 (17 BV), LRM 20 (23 BV). MML3 (4BV), MML5 (6BV), MML7 (8BV), MML9 (11BV), Arrow IV Homing (30 BV) | 
+ |  |  |  |  | 9820 |  | 4 | 4 |  | 56 | 4 | 224 | 10044 |  |  | 10044 |  | 10917 |  | 
+
+[Sheet: Skill Multiplier]
+Gunnery | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
+0 | 2.42 | 2.31 | 2.21 | 2.1 | 1.93 | 1.75 | 1.68 | 1.59 | 1.5
+1 | 2.21 | 2.11 | 2.02 | 1.92 | 1.76 | 1.6 | 1.54 | 1.46 | 1.38
+2 | 1.93 | 1.85 | 1.76 | 1.68 | 1.54 | 1.4 | 1.35 | 1.28 | 1.21
+3 | 1.66 | 1.58 | 1.51 | 1.44 | 1.32 | 1.2 | 1.16 | 1.1 | 1.04
+4 | 1.38 | 1.32 | 1.26 | 1.2 | 1.1 | 1 | 0.95 | 0.9 | 0.85
+5 | 1.31 | 1.19 | 1.13 | 1.08 | 0.99 | 0.9 | 0.86 | 0.81 | 0.77
+6 | 1.24 | 1.12 | 1.07 | 1.02 | 0.94 | 0.85 | 0.81 | 0.77 | 0.72
+7 | 1.17 | 1.06 | 1.01 | 0.96 | 0.88 | 0.8 | 0.76 | 0.72 | 0.68
+8 | 1.1 | 0.99 | 0.95 | 0.9 | 0.83 | 0.75 | 0.71 | 0.68 | 0.64
+
+[Sheet: Allowed Skills]
+Gunnery | Piloting |  | Skill | Training |  | C3 Network Types |  | 
+0 | 0 |  | 0 | Legendary |  |  |  | 
+1 | 1 |  | 1 | Heroic |  | Lance A |  | Y
+2 | 2 |  | 2 | Elite |  | Lance B |  | N
+3 | 3 |  | 3 | Veteran |  | Lance C |  | 
+4 | 4 |  | 4 | Regular |  | Company |  | 
+5 | 5 |  | 5 | Green |  | Level II α  (C3i) |  | 
+6 | 6 |  | 6 | Very Green |  | Level II β  (C3i) |  | 
+7 | 7 |  | 7 | Civillian |  |  |  | 
+8 | 8 |  |  |  |  |  |  | 

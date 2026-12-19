@@ -1,0 +1,157 @@
+SOURCE: https://www.dropbox.com/scl/fi/epkn3eznfq862al45l0xj/CT-Player-Pack-2026-7-v1.2.pdf?rlkey=5tle7yri2cl3qxn8ze6c39nmo&dl=1
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/talesperiphery/talesperiphery_crown_tourney_player_pack_2026_7_v1_2_20261219.pdf
+TITLE: Crown Tourney Player Pack 2026-7 v1.2
+
+Crown Tourney Series
+      Season 1 2026-7
+
+Player Pack v1.2
+
+These rules are based (with modi cations) on the Southern Assault 2025 player pack - my thanks to
+everyone involved with these, as well as to the crew on #crown-tourney on the Tales From The Periphery
+Discord.
+
+Please see the end of the document for changes from the season 0 (2025-6) Player Pack.
+
+If you have any questions please message @FleetfootMike on the UK BattleTech Discord or the Tales From
+The Periphery Discord, or email crown@talesfromtheperiphery.org.uk .
+
+The Tournament
+
+The overall aim is to have fun, and play BattleTech in a friendly but competitive environment. This is not a
+"win at all costs" event, and some of the awards at the end will re ect that. Our request of you as players is
+to be the kind of opponent you'd like to face.
+
+Pairings
+
+Round 1 pairings will be selected at random, after which we will use a Swiss pairs system to pair players
+with similar records (and avoid repeat matchups).
+
+Submission
+
+Ideally, we would prefer if your list came via sharing a link from MekBay.com. Failing that, we'll happily
+accept a PDF or CSV from any of the popular list builder apps.
+
+Force Building
+
+Basic Summary
+
+Cost: 6000BV (Succession War), 7000BV (CI, CW, Star League), 8000BV (Jihad and beyond)
+Era: TO's discretion
+
+         Capital Crown Tourney 2026: Jihad, 8000BV
+
+Faction: any (but choose one), unless restricted by TO. IS and Clan factions can also choose from the
+respective General list.
+
+Limitations
+
+   BattleMechs only, restricted to Canon variants on the MUL.
+   Only 1 of any chassis type, as determined by the MUL. To clarify, if one `Mech variant appears in the list
+   of "Other Models" on another variant's page+, they are both the same chassis.
+   You may pick a Unique variant provided it is in theme for the faction and unit you have chosen (e.g. you
+   may have Rhonda Snord's `Mech if and only if you are playing Snord's Irregulars in the appropriate era).
+   If you do, you are expected to show your working (Sarna link or similar).
+   A minimum of 3 and a maximum of 6 units.
+   Only equipment from the BattleMech Manual is allowed. (See BMM pg 120-127).
+
+      Units equipped with A-pods and B-pods are allowed but the pods will be considered non-functional.
+   You may replace a force-wide total of one (1) ton of ammo with Special Munitions (BMM pg 106-108)
+   (which may not be split between multiple units) - you may not change it for each round. Your list must
+   note which `Mech has it. You may also take any normal ammo listed as standard on the Record Sheet
+   (e.g. LB-20X slug and cluster). Normal ammo includes ATM, Narc-capable and Artemis-capable missiles.
+   Gunnery and Piloting for a unit must be within 2 of each other, in the range 0-5.
+   No Quirks, SPAs, SCAs or Force Abilities.
+   No Arrow IV or Arrow IV Homing.
+   No more than 2 units with Jump MP of 7 or more
+
+fi fl
+
+
+   No more than 40 pts total Pulse damage, or exactly one single `Mech with Pulse lasers
+
+Please bring physical printed record sheets (apps are all very well but if it crashes, we can't help you)
+The tournament will include objective-based scenarios: please bear this in mind when building a force.
+
+Edge
+
+You will receive one point of Edge, which regenerates between tournament Rounds if you use it. You may
+use it to:
+
+   force you, or your opponent, to re-roll one pair of dice, or
+   adjust your, or your opponent's, Attack or Piloting roll only by +1 or -1.
+
+Optional Rules
+
+   Backwards Level Change (p.15, BMM)
+   Careful Stand (p.19, BMM)
+   One-Armed Prone Fire (p.30, BMM)
+   Floating Critical (p.45, BMM)
+   Enhanced Flamers (p.99, BMM)
+   Piercing Retractable Blade (p.108 BMM)
+   Targeting Active Probe (p.110 BMM)
+   Front-loaded Initiative, note that immobilised `Mechs do not count when calculating movement
+   initiative order (as per Core Rules)
+   Fire Declaration as per BMM p10-11
+   ECCM (p 100, TacOps): "ECCM: An ECM suite can be tuned to act as electronic counter-countermeasures
+   (ECCM) in order to negate enemy ECM systems. The ECM loses its normal functions when used in this
+   way. The player must announce the switch to ECCM in the End Phase of any turn, or may set the suite
+   for ECCM at the start of the scenario. In either case, note the change on the record sheet of the unit in
+   question."
+
+Miniatures
+
+   We would prefer and encourage you to paint your force to at least a basic tabletop standard. It just
+   looks better when we come to photograph them!
+   We would prefer you to use CGL and/or IWL o cial miniatures, representing at least the correct chassis.
+   If the event is being run as part of an o cial event which CGL are sponsoring or are present at, this is
+   not optional.
+   If you need to use a proxy, it must be of the same weight class as the `Mech it's proxying and NOT be
+   the same chassis as any other `Mech in your force.
+
+Dice
+
+   If your dice have logo-ed faces, please make your opponent aware which face is 1 and which is 6.
+   If you wish to use a dice box for multiple rolls, please inform your opponent which order you are taking
+   the rolls in before you roll.
+   You may use a dice rolling app, but if and only if your opponent consents.
+
+Timings
+
+The event timings are subject to local restrictions, but ideally will consist of 3 2 hour 30 minute rounds.
+
+Player conduct
+
+To reiterate, please try and be the kind of opponent you would enjoy playing against. Other than that,
+Wheaton's Law applies.
+
+ff i ff i
+
+
+         Changes from the Season 0 (2025-6) Player Pack
+
+                  The Pulse limit is now 40 pts total, or exactly one `Mech with any amount of Pulse.
+                  Players get one point of Edge, regenerated at the end of the tournament Round if used.
+                  Maximum Pilot/Gunnery di erence is now 2, rather than 1. This is for consistency with the upcoming
+                  Core Rule set.
+                  Missions are all now adjusted (in theory!) to have a maximum of 60 Objective Points and 40 Kill
+                  Points for a total of 100 available points per round.
+                  I have left Handle With Care in the Mission Pack for now. This may change.
+                  ECCM (from TacOps) has been added as the sole non-BMM optional rule.
+
+            Changes from v1
+
+                  ECCM added
+                  Edge +/-1 adjustment restricted to Attack and Piloting rolls only.
+                  Suggested BV for di erent eras added
+                  Con rmation that Unique variants are allowed (with quali cations).
+               As of now (with one exception), the rules will use the BMM as the base ruleset. Once enough people have
+               the new Core Rules, we will switch.
+
+            Changes f rom v1.1
+
+                  immobilised `Mechs do not count when calculating movement initiative order (as per Core Rules)
+                    re declaration reverts to the BMM: declare in initiative order then re in initiative order
+
+fi fi ff ff fi fi

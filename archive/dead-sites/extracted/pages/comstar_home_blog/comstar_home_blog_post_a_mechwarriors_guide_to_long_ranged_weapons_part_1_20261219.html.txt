@@ -1,0 +1,172 @@
+SOURCE: https://comstar.home.blog/2023/04/30/a-mechwarriors-guide-to-long-ranged-weapons-part-1/
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_post_a_mechwarriors_guide_to_long_ranged_weapons_part_1_20261219.html
+TITLE: A MechWarriors Guide to – Long Ranged Weapons Part 1 – ComStar
+
+Skip to content
+ComStar
+BattleTech A Game of Armoured Combat
+Menu
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+A MechWarriors Guide to – Long Ranged Weapons Part 1
+Posted on April 30, 2023 April 30, 2023 by Stuart Marsh
+“This is a guide for new MechWarrior recruits to understand the weaponry at your disposal on your BattleMechs and the weaponry you will face both against InnerSphere and Clan based technology.  We will look at different eras, and compare weapons at various range bands, comparing the advantages and disadvantages of each system. Remember, Weapons make the Warrior, but a bad Capellan always blames his tools.”
+Ariana “Raven” Zhou, CO of the Raven’s Remembrance Mercenary Company, 3151.
+This article is a free extract from Clan Sea Fox Mercenary Review Board Monthly.  This first article is free, after reading this you have, by default, agreed to a 36 month subscription at 100 C-Bills per month. Failure to pay will result in exclusion from the Clan Sea Fox Mercenary Database and a Batchall from our claims department.  Have a nice day.  Please click subscribe, and smash the like button on Chatter-Web.
+Ariana “Raven” Zhao is the CO of the Raven’s Remembrance Mercenary Company and a freelance writer for Clan Sea Fox News Media. Her views (especially about Capellans) do not reflect the views held by members of Clan Sea Fox, or the IlKhan.
+Long Range Weapons
+One of the most misunderstood ideas of range by new recruits, is that the range in the technical specifications are the range the weapons can reach.  There is a clear difference between maximum range, the theoretical longest range a weapon can reach, and effective range, the maximum range when you are likely to hit anything other than the side of a hanger.  While you can hit stationary targets in good conditions beyond Long Range, in battlefield conditions this is very unlikely.  For the purposes of this article I’ve only included those weapons with an effective range to 480m, and while some may claim that the Large Laser or AC/10 are Long Range weapons I would class these as Medium Range systems.
+There are several classes of weapons which operate at the longest ranges.  First will will look at the historical weapons of the 4 th  Secession Wars, and then we will look at those from the modern age in 3151.
+Classic “Introtech” Weapons
+These weapons were used throughout the 3rd and 4th Secession Wars as the tech level was very low, before the discovery of the Helm Memory Core.  These were generally easy to manufacture and service and in many ways were unchanged from weapon systems from the 22 nd  Century.
+AutoCannon Systems
+Autocannon systems fire a stream of hight velocity shells, in bursts with each pull of the trigger.  Some reckless MechWarriors like to remove the timer safety on these bursts to increase their length and number of shots.  While sometimes effective, this often leads to catastrophic barrel failure and a very angry MechTech!  Often due to their long barrel length, AC’s are very limited in close quarters battle (CQB).  All autocannons tend to produce very little heat effect, with most of the heat being dissipated as hot gasses from the barrels.
+The Autocannon/2 and Autocannon/5 class systems are best suited for long ranges, while the AC/10 can’t really be considered a long range weapon.  The AC/2 tends to find very specialised use in AntiAircraft platforms loading Flak ammo.  It has found a niche in some classic BattleMechs such as the Blackjack.  It’s relatively low damage is balanced by its high ammo capacity and very long range (much more than even LRM’s).
+The AC/5 is a ubiquitous weapon of the InnerSphere militaries, found on classic BattleMechs such as the Shadow Hawk and Wolverine, and combat vehicles such as the Vedette.  Its long range, and high shots per ton make it a preferred weapon for skirmishing units, of for light and medium tanks firing at a longer ranges, then retreating.  Its damage while relatively low, is still enough to penetrate the armour of some Light Mech in a single shot.  These weapons due to their longer barrel are again difficult to employ in CQB.
+Autocannons are classed as Tech Rating C, as they can be made in very simple factories by workers with little skill (Capellans?)
+Autocannon Systems | Heat | Damage | Weight | Critical Slots | Ammo/Ton | Min | S | M | L |
+Autocannon/2 | 1 | 2 | 6 | 1 | 45 | 4 | 8 | 16 | 24 |
+Autocannon/5 | 1 | 5 | 8 | 4 | 20 | 3 | 6 | 12 | 18 |
+Shadow Hawk SHD-2H
+LRM Systems
+LRM’s are a rather low tech affair.  Rather than being sophisticated missiles with guidance systems, these are essential very small size, low yield warheads with very limited flight control systems.  They remain popular due to the ease of construction of both the weapons and the ammunition. It’s fair to say, that on a average day, only about 60% of the missiles from any salvo sill actually hit a target even with positive missile lock.  Due to their low tech components and ease of manufacturing these weapons are considered Tech Rating C for Capellans.  LRM systems are generally quite heat effective, although larger racks struggle more with dissipating the heat.
+All LRM systems have the same ranges, but share one advantage of other systems, the ability to employ indirect fire.  Every BattleMech has laser rangefinders built in to their cockpit systems.  While unsophisticated (and later superseded by dedicated Target Acquisition Gear or TAG), these laser rangefinders allow any Mech to give a bearing and range for any target and relay that to an allied unit (smaller rangefinders are carrier by most infantry units as well).  In reality, indirect fire is only really effective in three conditions: 1) The LRM equipped weapon should be stationary, ideally dug in behind a hill or building. 2) The spotted unit should try not to employ any other weapon systems (as this distracts the MechWarrior from giving accurate ranging).  3) The spotter unit should try of get an uninterrupted LoS on the target and ideally not be travelling to fast.  The most effective spotted tend to be infantry on tall points (hills/buildings) and VTOL’s flying high at the edge of the battlefield.  Scout ‘Mechs, such and the Locust, Wasp and Stinger excel at getting to high points quickly to observe targets on the battlefield (although they are often misused getting up too close to enemy Medium and heavier Mechs.).  One of the most effective LRM barrages ever seen on the battlefield was in Coventry in 3060, when the Waco Rangers, against orders, proceeded into a valley, only to be hit by huge amounts of crude but highly effective indirect weapons fire by OmniMechs such as the Nigh Gyr D.  Almost all of the Waco ‘Mechs were destroyed and Wayne Waco’s son killed.  Probably what drove the guy over the edge and to join the Word of Blake toaster worshipers in attacking Wolf’s Dragoons in Outreach in 3067.
+One constant debate between those MechWarriors who favour LRM platforms such as the Trebuchet TBT-5N, Catapult CPLT-C1, Archer ARC-2R, and the queen of LRM fire, the LongBow LGB-7Q, is the arrangement of the LRM’s into racks.  Each LRM rack fires a set number of missiles (racks hold the missiles in magazines, slotted into the ammo bins, and are not interchangeable without dismantling the ammo from the magazines).  An LRM 20 will fire 20 missiles in once salvo using one targeting system, but some MechWarriors advocate changing to 4 LRM 5 packs.  While overall these are lighter and less bulky, as each is independently targeted, it may lead to less accurate fire for effect.
+LRM’s are extremely limited at short ranges and in CQB.  This is due to the fact, for safety reasons, the missiles do not arm until they are between 30 and 180 m from the launcher (this arming fuse tends to be a little random but by 210 m – called the sweet spot – all the missiles are armed).  Some wreck-less MechWarriors get their techs to remove these fuses (an operation that can only be done before the ammo is loaded).  This practice is called Hot Loading and while certainly effective and engaging targets at short range, a single hit to the LRM launchers can result in a catastrophic explosion of the loaded LRM’s and even a chain reaction into the ammo bins!  It certainly is banned in this Mercenary Company!
+Overall, LRM systems are a vital part of any mercenary company, allowing the targeting of units and structures at long range, preferably using indirect fire.  They excel at reducing fortified turrets to scrap, and a well planned LRM barrage can wreck the plans of a slow moving assault ‘Mech, and although some often question the LRM 5 on ‘Mechs such as the Shadow Hawk and Grasshopper, that ability to reach out at range and deal some damage to an energy unit can be invaluable for getting their attention in a tactical situation.
+LRM Systems | Heat | Damage | Weight | Critical Slots | Ammo/Ton | Min | S | M | L |
+LRM 5 | 2 | 5* | 2 | 1 | 24 | 6 | 7 | 14 | 21 |
+LRM 10 | 4 | 10* | 5 | 2 | 12 | 6 | 7  | 14  | 21  |
+LRM 15 | 5 | 15* | 7 | 3 | 8 | 6  | 7  | 14  | 21  |
+LRM 20 | 6 | 20* | 10 | 5 | 6 | 6  | 7  | 14  | 21  |
+Longbow LGB-7Q
+Particle Projection Cannons
+The most modern of the classic long range weapons is the Particle Projection Cannon.  Introduced by the Terran Hegemony in 2460, this weapon uses powerful electromagnetic coils to accelerate and focus ionised particles which are essentially extracted from the air.  These weapons became famous in the 4 th  Secession wars classic Warhammer WHM-6R (used by Natasha Kerensky – the Black Widow) and Marauder MAD-3R (Used by Grayson “Gray Death” Carlyle, is it grey or gray, I never can remember!), as well as being very popular with the Draconis Combine in the Panther PNT-9R, Shadow Hawk SHD-2K and Catapult CPLT-K2.  One key issue with the PPC is that it requires skilled construction and more advanced materials, and is assigned a Tech Rating of D.  This does lead to the PPC being limited in production to higher tech planets and far more expensive to buy!  One PPC costs 200,000 C-Bills!  This is in stark contrast to an LRM 10 at 100,000 C-Bills or an AC/5 at 125,000 C-Bills.  This high cost also impacts on the day to day maintenance cost for spare parts. Where the PPC excels is in its lack of ammo.  Literally pulling its ammo from the air, this make logistics much easier in longer engagements, although the extra spare parts for the system are more expensive.
+PPC’s work by using a magnetic fields to focus the particle beam.  One draw back is that the beam doesn’t focus before 90m making it unsuitable for CQB.  Focusing closer than this point is very dangerous, and can lead to the EM fields creating a feedback in the PPC causing an abrupt catastrophic rapid deconstruction of said PPC.  Obviously, when a safety manual says don’t do it, there are crazy MechWarriors who ignore this, and get their equally crazy Techs to hotwire their PPC’s and focus their PPC’s at point blank range.  The last MechWarrior in my company who did this, I sent a bill for 200,000 C-Bills to his parents, as his ‘Mech didn’t survive the engagement after his Warhammer lost both PPC’s and arms in one close range salvo.
+While the PPC may seem to be the master weapon of the battlefield of 3025, it has one huge drawback.  A typical BattleMech with only 10 heat sinks (the basic amount on a fusion engine) will only manage to fire a single PPC shot before the MechWarrior starts broiling in his own juices.   Most BattleMechs like the Marauder and Warhammer need large umbers of heat sinks and even then have to cycle in a 2-1-2-1 fire pattern.  BattleMechs like the Griffin and Panther often struggle to both jump and fire their single PPC, especially in combination with other weapons.  The most absurd BattleMech (in my humble opinion) is the Black Knight BLK-7K with a PPC, 2 Large Laser and 4 Medium Lasers (and even a Small Laser).  While at long range, the PPC acts as a great sniping weapon, using the PPC with the other weapons can quickly overwhelm the Black Knight to the point of even shutting down in one salvo despite its 28 heat sinks.  The key to any PPC carrying BattleMech is therefore fire discipline and cycling, or failing that, in the case of the Awesome AWS-8Q with 3 PPC’s an absurd number of heatsinks.
+The other drawback of the PPC over the AC is its use on vehicles. Vehicles with a fusion plant can make use of the PPC with no further modification (Such as the feared Schrek PPC Carriers’s triple PPC’s) but other vehicles would need bulky power amplifiers to feed their hungery PPCs from on board generators and batteries.
+PPC Systems | Heat | Damage | Weight | Critical Slots | Ammo/Ton | Min | S | M | L |
+LRM 5 | 10 | 10 | 7 | 3 | Energy | 3 | 6 | 12 | 18 |
+Catapult CPLT-K2
+In conclusion , each of the above weapon systems has its own role in the BattleField.  LRM’s for their indirect fire, AC’s for their low heat and PPC’s for the excellent damage and logistics.  Stick a Lyran  MechWarrior with their SHD-2H in a room with a Draconis Combine MechWarrior with their SHD-2K and you’ll have blood on the walls before they decide which is better (the Federated Suns MechWarior in his SHD-2D meanwhile has already died a tragic death in that coffin of a BattleMech. Capellans don’t have Shadow Hawks, they were wiped out by the Taurian Concordat and the can’t afford more.)
+Next time, we’ll be looking at the Star League weapons from 2750, pressed back into service vs the Clans after the discovery of the Helm Memory Core.  The weapons include the LB-X 10, ER Large Laser, ER PPC and what some people consider the king of the battlefield the Gauss Rifle (although to offer the controversial opinion of this MechWarrior – the Gauss Rifle is overrated!).
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like Loading...
+Related
+Tags: AC , Long Range , PPC , Weapons Categories: Uncategorized
+Leave a Reply Cancel reply
+Name
+Email
+Website
+Δ
+Published by Stuart Marsh
+View all posts by Stuart Marsh
+Post navigation
+Previous The Battle of OutReach
+Next A MechWarriors Guide to… Long Range Weapons Part 2 SLDF
+Follow ComStar on WordPress.com
+Follow Us
+Facebook
+Categories
+Categories
+Select Category
+AlphaStrike
+Battle Report
+BattleReview
+BattleTech: Mercenary Company
+Campaign Operations
+Chaos Campaign
+Era Report
+Faction guide
+Fiction
+Force Building
+Gallery
+House Rules
+How to…
+Ilclan
+MegaMek
+Mercenaries
+Narrative Event
+Online
+Operation
+Rules
+Scenarios
+Tactics
+The Battle of Tukayyid
+Timelines
+Tools
+Touring the Stars
+Tournament
+TRO
+Turning Point
+Uncategorized
+Category Cloud
+AlphaStrike Battle Report BattleReview BattleTech: Mercenary Company Campaign Operations Chaos Campaign Era Report Faction guide Fiction Force Building Gallery House Rules How to... Ilclan MegaMek Mercenaries Narrative Event Online Operation Rules Scenarios Tactics The Battle of Tukayyid Timelines Tools Touring the Stars Tournament TRO Turning Point Uncategorized
+Strategos Level 3
+Strategos Level 3
+Blog at WordPress.com.
+Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here:
+Cookie Policy
+Comment
+Reblog
+Subscribe
+Subscribed
+ComStar
+Sign me up
+Have a WordPress.com account? Log in now.
+ComStar
+Copy shortlink
+View post in Reader
+Manage subscriptions Sign up Log in
+Report this content
+Collapse this bar
+Loading Comments...
+Write a Comment...
+Email (Required)
+Name (Required)
+Website
+%d
+Create your own website, free on WordPress.com. Create your own website.
+Start free

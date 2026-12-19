@@ -1,0 +1,220 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/The_Periphery/shadowhawk_shd-14b.htm
+WAYBACK CAPTURE: 20020618193016
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_the_periphery_shadowhawk_shd_14b_htm_20261219.html
+TITLE: Shadowhawk SHD-14B
+
+BattleMech Technical Readout
+Type/Model: |
+Shadowhawk SHD-14B |
+Tech: |
+Inner Sphere / 3060 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+55 tons |
+Chassis: |
+Lang T1 Endo Steel |
+Power Plant: |
+275 Core Tek Fusion |
+Walking Speed: |
+54.0 km/h |
+Maximum Speed: |
+86.4 km/h |
+Jump Jets: |
+5 Pitban LFT-50 Standard Jump Jets |
+Jump Capacity: |
+150 meters |
+Armor Type: |
+Maximillian Ferro-Fibrous |
+Armament:
+3 Diverse Optics Type ER Medium Lasers
+1 Corean Light Gauss Rifle
+Manufacturer:    Majesty Metals and Manufacturing
+Location:    Dunianshire / MC (MMM)
+Communications System:    O/P 300 COMSET
+Targeting & Tracking System: O/P 2000A
+Overview:
+When originally produced for Star League, the SHD2H Shadow Hawk was considered a multi-function 'Mech. The contract specifically called for a medium 'Mech with both long- and short-range weapons and with jump capability. The SHD-2H filled a number of roles in the military forces, from recon to attack. Its diverse armaments made it able to fit into almost any situation where a 'Mech might be needed.
+Due to pressure plate difficulties, the armor plating system on the SHD series underwent a major overhaul in 2550. The armor plates internally damaged the myomers that controlled the 'Mech's movement, especially in the lower leg areas. The general replacement affected most of the Shadow Hawks and their variants in the field, though some remain unmodified to this day.
+Capabilities:
+The Shadow Hawk is equipped with a number of long-range weapons, including the Holly LRM and the Armstrong autocannon. Its short-range weapons are the Holly SRM and Martell medium laser. This combination means the standard SHD can support long- and short-range combat activities.
+The Shadow Hawk's jump jet system provides it with limited jump capability. As it is rare for a larger 'Mech to support such a system, the jump jets do give the Shadow Hawk an advantage in close combat situations.
+The Sparrow 30W life support system is considered one of the most advanced, as it allows the MechWarrior to operate his system in comfort for an average 30 percent longer than other 'Mechs of the same weight class. For long battles or campaigns, this means a sharper, more relaxed pilot.
+Finally, the Shadow Hawk is equipped with fully manipulative hands that allow it to grasp in close combat. The Lang hand actuator system was one of the most powerful available up to the time of the fall of Star League.
+Battle History:
+The Shadow Hawk has maintained one of the best battlefield records of any 'Mech in its weight class. Even at the peak of the Star League era, it was recognized as a well-balanced fighting machine.
+An example of the 'Mech's durability came at the battle for Hoan. In 2920, forces of House Kurita's Legion of Vega were dug in on the planet, trying to force out the defending House Davion troops. The Legion had several lances made up mainly of the SHD-2K variant so common in Kurita-held space. These forces attacked several key Davion supply bases, taking heavy losses but inflicting far more damage. The supply problems caused by these raids plagued the Davion troops throughout the rest of their campaigns on Hoan.
+The Shadow Hawks frontal armor difficulties cost House Steiner one battle against House Marik on the planet Loric in 2971. Marik's crack Regulan Hussars were attempting to gain control of this water-rich world defended by Steiner's 12th Star Guards. Several messengers guarded by a lance with two Shadow Hawks set off to relay a special series of command orders. When they were intercepted, the Shadow Hawks dug in for a long battle. The armor pressure plates on the two 'Mechs severed several of their key support systems, leaving the two 'Mechs unable to move. This eventually cost the lives of the Shadow Hawk pilots and the messenger, and in turn lost Steiner the battle of Diggers Pass.
+House Davion supports by far the largest number of Shadow Hawks, mostly of the 2D configuration. Several units composed mainly of these units are assigned to the Capellan March Militia and to the 42nd Avalon Hussars. Elements of Davion's elite 7th Crucis Lancers also make extensive use of Shadow Hawks, as seen in the battles for Lincoln and Moore in 3001 and 3010, respectively.
+House Kurita uses the Shadow Hawk 2K variant extensively in its 7th Sword of Light regiment, Sun Zhang Academy cadres, and in the Galedon Regulars. The Galedon Regulars sent their Shadow Hawk units against House Steiner in the running battles for Alexandria and Baxter.
+Variants:
+The two most common Shadow Hawk variants are those of Davion and Kurita. Both Houses managed to obtain stockpiles from the Lang Industries facilities after the fall of Star League.
+The 2D variant in use by House Davion reduces its armor to add another Holly SRM and a medium laser. Also added are an additional two heat sinks.
+The Kurita 2K variant replaces the Armstrong auto-cannon with a Donel PPC system. The 'Mech also carries a total of 17 heat sinks, making it a deadly opponent on the battlefield.
+Notable 'Mechs & MechWarriors:
+Major Sergei Vang (The Death's Head)
+Currently assigned as a training instructor at Davion's Meistmorn Academy on Doneval II, Major Vang has proved himself many times as a competent leader and MechWarrior. Though he bears several scars and a total loss of hair due to encounters with The Black Widow, he is one of the few to have survived fighting the Widow twice.
+MechWarrior Celeste Rio
+Celeste is assigned to the fire lance of Hansen's Roughriders. In a battle during a drop onto the planet Shiloh, she took out two AeroSpace Fighters before a rough landing on the planet's surface. This has earned her a great deal of respect among several of the Houses. The encounter left her with a bionic replacement arm and an even colder, uncaring edge to her personality.
+Type/Model: |
+Shadowhawk SHD-14B |
+Mass: |
+55 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+91 pts Endo Steel |
+14 |
+3.00 |
+(Endo Steel Loc: 1 RA, 3 LT, 9 RT, 1 CT)
+Engine: |
+275 |
+6 |
+15.50 |
+Walking MP: |
+5 |
+|
+|
+Running MP: |
+8 |
+|
+|
+Jumping MP: |
+5 |
+|
+|
+Heat Sinks: |
+11 Double [22] |
+0 |
+1.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+185 pts Ferro-Fibrous |
+14 |
+10.50 |
+(Armor Crit Loc: 8 LA, 6 RA)
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+18 |
+28 |
+|
+Center Torso (Rear): |
+|
+8 |
+|
+L/R Side Torso: |
+13 |
+20/20 |
+|
+L/R Side Torso (Rear): |
+|
+6/6 |
+|
+L/R Arm: |
+9 |
+18/18 |
+|
+L/R Leg: |
+13 |
+26/26 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 ER Medium Laser |
+RA |
+5 |
+|
+1 |
+1.00 |
+1 ER Medium Laser |
+RT |
+5 |
+|
+1 |
+1.00 |
+1 Light Gauss Rifle |
+LT |
+1 |
+16 |
+6 |
+13.00 |
+(Ammo Loc: 1 LT)
+1 ER Medium Laser |
+HD |
+5 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+LT |
+|
+|
+1 |
+.50 |
+5 Standard Jump Jets: |
+|
+|
+|
+5 |
+2.50 |
+(Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+TOTALS: |
+|
+16 |
+|
+74 |
+55.00 |
+Crits & Tons Left: |
+|
+|
+|
+4 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+5,682,506 C-Bills |
+Battle Value: |
+1,467 |
+Cost per BV: |
+3,873.56 |
+Weapon Value: |
+1,157 / 1,157 (Ratio = .79 / .79) |
+Damage Factors:     |
+SRDmg = 18; MRDmg = 11; LRDmg = 4 |
+BattleForce2: |
+MP: 5J,    Armor/Structure: 5/5 |
+|
+Damage PB/M/L: 3/2/1,    Overheat: 0 |
+|
+Class: MM,    Point Value: 15 |

@@ -1,0 +1,347 @@
+SOURCE: https://comstar.home.blog/2021/02/17/a-chaos-campaign-guide-to-the-war-of-3039/
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_post_a_chaos_campaign_guide_to_the_war_of_3039_20261219.html
+TITLE: A Chaos Campaign Guide to the War of 3039 – ComStar
+
+Skip to content
+ComStar
+BattleTech A Game of Armoured Combat
+Menu
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+A Chaos Campaign Guide to the War of 3039
+Posted on February 17, 2021 February 27, 2021 by Stuart Marsh
+[THIS PAGE IS A WORK IN PROGRESS]
+Historical Overview
+On the 16th of April 3039 a wave of Federated Commonwealth JumpShips appeared in several key systems in the Draconis Combine – the War of 3039 had begun.
+The War of 3039 was not a stealth attack or a surprise war, everyone knew it was coming. Two weeks before the start of the war, a car was stolen on Robinson with a briefcase containing detailed invasion plans. An immediate massive security lockdown of the entire planet (including the HPG going offline for unspecified technical reasons) followed. Within 24 hours the self-proclaimed “patriotic thief”, whose identity was never discovered, surrendered the car to be found by the police, with a note assuring officials that the contents of the briefcase had not been copied or shared in any way.
+Rhetoric from both sides grew in intensity with Hanse Davion making a public proclamation against the barbaric treatment of the populace on worlds previously controlled by the Federated Suns. In reality, the new superpower of the Federated Commonwealth was hell-bent on finding an excuse to use its new military might.
+Over the years following the Grey Death Legions recovery of the Helm Memory Core, the Federated Suns New Avalon Institute of Science (NAIS) and Draconis Combine had both been making steady technological advancements. Some prototype technologies were developed as a direct result of the Helm Memory Core such as: Extended Ranger Large Lasers and Medium Pulse Lasers, as well as Endosteel internal structure and Ferro Fibrous armor. The NAIS also managed to develop prototype models of the Gauss Rifle, Ultra and LB-X Autocannons. Both successor states had developed, independent of the Helm Memory Core’s data (although there was also a great deal of espionage involved) a new type of heat sink called a Freezer. Although they couldn’t be integrated into the BattleMech’s engine unlike the Star Leagues Double Heatsinks, they could be added in addition. Field upgrades were made to many old Succession War BattleMech designs, although very few new Mechs were constructed using the new Endosteel internal structure.
+One of the AFFS/LCAF first joint military research projects to come to fruition was the Listen-Kill missile system. Listen-Kill Warheads included new guidance systems which homed in on the EM emissions of BattleMechs. This gave the allies an early advantage in the War of 3039, but improvements in ECM on both sides soon countered this new technology rendering it obsolete.
+The Draconis Combine has made some advancements over the NAIS including an early Active Probe. They had, however, ended all research into Triple Strength Monomer (TSM) after the incident with the betrayal by Justin Allard, and the Federated Suns deployment of a gas missile which reduced the prototype DCMS TSM to the consistency of goo. Meanwhile the rest of the Inner Sphere powers lagged behind in their development of revived Star League Lostech.
+Concerned at the rise of the Federated Commonwealth, with its potential to unite the Inner Sphere under a new power base, ComStar decided to act. They secretly formed an alliance with Theodor Kurita to share intelligence. ComStar provided the DCMS with several Star League era BattleMechs, but only after first stripping them of all advanced weaponry. Hanse Davion did not simply stand by and allow this to happen. He instituted OPERATION Flush, sparking a shadow war between ComStar’s ROM and the MIIO (Ministry of Information, Intelligence and Operations). The NAIS also developed the new Black Box “Fax” machines which allowed for communication via hyperspace without involving ComStar (although at a slower pace).
+Over the first few months LCAF and AFFS units were moved into position. Although the new Federated Commonwealth had been formed years earlier the two militaries still were mostly separate and independent. Although the build up of forces on the border meant the invasion was not a strategic surprise, the sudden rush of the first wave and the secret coordination using the Black Box “Fax” machines did achieve tactical surprise.
+Wave One of the invasion was split into four operations. Operation WINTERSCHNEE concentrated on the Lyran Commonwealth border corewards of the newly founded Free Rasselhague Republic. Operation STURMHAMMER concentrated on the region around the key Kuritan world of Dieron and was spearheaded by the LCAF. Operation GAHERIS was lead by the AFFS and centered on the assault on the Kuritan world of Benjamin. Operation LAUNCELOT was the smallest of the invasions and was lead by the AFFS in driving on a path towards Luthien, although this was mainly as a distraction to draw DCMS forces away from the other theatres. Despite the tactical surprise of Wave One, the DCMS rapidly launched a stunning set of counterattacks by the Ryuken and other DCMS regiments. Their targets included New Earth, Procyon and Saffel. On Caph, poor intelligence lead to the Ryuken-ni and Ryuken-san facing off against two AFFS RCT’s and Wolf’s Dragoons!
+After 300 years the Inner Sphere was still at war!
+War of 3039: Dieron Theatre Chaos Campaign
+The War of 3039: Dieron Theatre is a Chaos Campaign designed to be placed either online using MegaMek or on table top. It can be played as a regular Chaos Campaign (using the Chaos Campaign: Succession Wars book) or can be played with the unofficial Mercenary Company Version 3 rules which add onto Catalyst Games Labs Chaos Campaign.
+The War of 3039: Dieron Theatre takes place during Wave One of the war during Operation STURMHAMMER where the LCAF forces faced the DCMS in the region of space around Dieron. This Dieron Theatre included 24 systems, 12 controlled by each faction.
+For more information see:
+Historical: War of 3039
+Sarna: War of 3039
+Force Construction
+Each player will generate a BattleMech Company of either a LCAF Force or DCMS Force with the following rules. Additional rules for Force generation can be found in Mercenary Company including Edges and Flaws.
+Total Force Size – 15,000 BV made of three lances of BattleMechs
+Expected Track Size is 5000 BV (33% of 15,000) or roughly 1 Lance (although players are not limited to 4 Mechs in their Track Force Selection)
+A Light Lance (2500 BV) made from exactly 4 BattleMechs which includes only Light and Medium BattleMechs
+A Medium Lance (5000 BV) made from exactly 4 BattleMechs which includes Light, Medium or Heavy Mechs.
+A Heavy/Assault lance (7500 BV) made from exactly 4 BattleMechs which includes Medium, Heavy or Assault Mechs
+Any left over BV may be used to purchase vehicles or infantry.
+Each force has a Union Class DropShip with 12 Battle Mech Bays, 50 Tons of Vehicle Bays, 300 Tons of AeroSpace Bays and 200 Tons of Cargo Space (Capable of holding 4 Platoons of Infantry) – [OPTION] Mercenary Company V3 includes rules to reconfigure DropShip Cargo Space)
+Each lance includes one Lieutenant (LCAF – First Leutnant, DCMS – Chu-i) who has a maximum training level of Veteran .
+Each force includes one Captain (LCAF – Hauptmann, DCMS – Tai-i), who should be in the Heavy/Assault Lance and has a maximum training level of Elite .
+All other MechWarriors have a training level of Regular .
+(OPTIONAL) Each player can select 5000 BV of AeroSpace fighters in addition to their ground forces. One of the Aerospace pilots is a Lieutenant with a training level of Veteran.
+Units may only be selected (or could be rolled) from the appropriate Random Assignment Table (for DCMS or FCAF)
+Both forces have an Equipment Rating of D which limits the force to having no more than 16-45% Standard Technology Units – which may include Prototype (X) units or for DCMS forces ComStar Specials. Forces are not limited to this % after the campaign begins.
+Both forces have a Battle Field Force Multiplier of x 3 (3 Lance Formations and a Technology Multiplier of x 1 for Equipment Rating D)
+Each player should decide on the location of their force on the Dieron theatre map. Initially, at the start of Wave One for the LCAF forces these are jumping off points and for DCMS forces are the worlds to defend.
+The below table defines the exact skills for each experience category. There can never be a difference of more than 2 between Gunnery and Piloting.
+Experience Level | Gunnery/Piloting | Gunnery/Piloting | Gunnery/Piloting |
+Civilian | 8/8 | 7/8 | 8/7 |
+Very Green | 7/7 | 6/7 | 7/6 |
+Green | 6/6 | 5/6 | 6/5 |
+Regular | 5/5 | 4/5 | 5/4 |
+Veteran | 4/4 | 3/4 | 4/3 |
+Elite | 3/3 | 2/3 | 3/2 |
+Legendary | 2/2 | 1/2 | 2/1 |
+Heroic | 1/1 | 0/1 | 1/0 (0/0) |
+Random Assignment Tables
+When generating forces, players may choose BattleMechs or roll for them. You can choose either to use the Historical War of 3039 RAT or the enhanced RAT by Xotl (page 29 onwards) Xotl Random Assignment Tables . Units that appear in square brackets are Prototype [X] BattleMechs and count as Standard Technology. ComStar Specials can be taken by the DCMS and count as Standard Technology. All other units are Introductory Technology.
+TRO: War of 3039
+The following Prototypes are shared in this folder (along with MTF files for MegaMek). These units count as Standard Technology for the purposes of Chaos Campaign.
+TRO: War of 3039
+LCAF | DCMS |
+Archer ARC-4R-X | Archer ARC-4R-X |
+Centurion CN9-A-X | |
+Cyclops CP-10-Z-X | |
+Grasshopper GHR-5H-X | Grasshopper GHR-5H-X |
+Javelin JVN-10F-X | Javelin JVN-10F-X |
+Jenner JR7-D-X | Jenner JR7-D-X |
+Orion ON1-K-X | |
+Shadow Hawk SHD-2H-X | |
+Stalker STK-3F-X | Stalker STK-3F-X |
+Victor VTR-9K-X | Victor VTR-9K-X |
+Wolfhound_WLF-1-P | |
+Prototypes and Field Upgrades
+A number of new technologies have been developed which are available to each faction. BattleMechs and Vehicles may be upgraded using the following special action [In Mercenary Company V3 this is available as an Edge]:
+ADVANCED RULES  Upgraded Equipment (Tech Manual) (50 per 5 tons rounded up x  Equipments new Tech Rating Multiplier [2]) SP. BattleMech/Vehicle   Upgrade
+You may replace weapons or equipment on your Mech with upgrades (see table). The new equipment must fit in that location. You may not upgrade engines or internal structure this way.  If your unit has an Introductory Tech Level it now changes to Standard [The Tech Rating Multiplier for Standard units is x2]. To calculate the new BV of the unit you will need to use Tech Manual/Interstellar Operations or a unit building tool such as MegaMekLab.  NOTE: You may not change the heatsinks on the Engine with Freezers. You get Engine Rating/25 (rounded down) single heat sinks for free on the Engine of the BattleMech.  [Mercenary Company ONLY – This edge requires the Level 2 Mech Bay Edge.]
+Both Factions | LCAF Only | DCMS Only |
+Double Heat Sinks (Freezers) | LB-10-X [X] | Active Probe |
+Ferro-Fibrous Armor (X) | UAC/5 [X] | |
+NARC | Gauss Rifle [X] | |
+TAG | TSM | |
+ER Large Laser [X] | Listen Kill LRM
+[Standard Tech Ammo] | |
+Medium Pulse Laser [P] | | |
+CASE | | |
+ECM | | |
+Endo-Steel Internal Structure (X)* | | |
+*Endo-Steel Internal Structure (X) may not be field upgraded using the Upgrade Equipment Option.
+Limits to field upgrades
+Field upgrades may change the weaponry and armor value but can’t change the basic chassis design/weapon hardpoints or break traditional military doctrine.
+Follow the following rules for upgrades
+Total armor value may never be reduced below 50% of the base tonnage maximum
+Weapon upgrades (e.g. ML to MPL-P, LL to ER-LL-P, AC/5 to UAC/5-P) must replace previous weapons up the same type (Energy, Ballistic, Missile)
+Ammo bins must remain in the same locations.
+Gauss Rifles may replace weapons in ballistic slots.
+A unit must have no more than 2 tons of ammo per weapon that requires ammo. (MG ammo must be loaded in full tons if more than one ton is added e.g. not 4 x 0.5 tons)
+Weapons may be downgraded (e.f. AC/10 to AC/5) or removed to make room for additional equipment.
+New equipment (Freezers, Active Probe, Case, TAG, ECM) may be added to any location where it could be added.
+NARC pods can replace any missile slot.
+Field Upgrades may not be made in Force Generation.
+Planetary Control
+The War of 3039: Dieron Theatre uses a map based Planetary Control system.
+Each player’s force starts the game on one Planet in the Dieron Theatre (see map). Blue are FedCom worlds, Red are Draconis Combine worlds. Systems which are white (with a coloured edge) are shown for reference only and are not used in the campaign.
+The LCAF starts with Tactical Initiative – which means each LCAF force can select a DCMS world to attack in Wave One. More than one LCAF force may travel to the same world.
+Each player’s force starts with 2000 Warchest Points . If these WarChest Points ever reach 0, the force is combat ineffective and retreats out of the Dieron Theatre (is no longer part of the campaign). WarChest Points and units may not be transferred between players in the same faction.
+Planetary Invasion Tracks
+When undertaking a Planetary Invasion, each faction (LCAF or DCMS) needs to complete a series of Tracks to control the planet.
+It costs 100 WarChest points to relocate your force from one Planetary System to another. This allows a player’s force to relocate 1 jump or 30 light years as shown in the Dieron Theatre map.
+Each Track can only be played in the order given. Any player in that faction who is in that Planetary System can opt to take part in a track.
+Any opposing player in the Planetary System may act as the OPFOR (Opposing Force) or if they are within 1 jump/30 light years they may spend 100 WP to relocate to that system.
+TactiCal Initiative and Tracks
+The faction with Tactical Initiative is always the Attacker and dictates what the next track will be. At the start of the campaign the LCAF have the Tactical Initiative at each of their jumping off locations. Forces at locations where they have Tactical Initiative can choose to start a Planetary Invasion of another system (within 1 Jump/30 light years) by paying the 100 WP.
+If the Attacker is ever defeated by the Defender in a Track, the Defenders faction gains the Tactical Initiative at that location and may now launch a counterattack which allows them to select the next Track and become the Attacker.
+When a new Planetary Invasion is initiated by a player their faction always has the Tactical Initiative. When a faction is pushed off of a Planetary System the faction that controls the system now has the Tactical Initiative at that location and can initiate a new Planetary Invasion of an enemy Planetary System. The players forces that were forced to retreat from the planet, must win back Tactical Initiative by successfully defending one of their planets before they can launch a new Planetary Invasion.
+The Planetary Invasion Tracks occur in the following order:
+Establish Landing Zone – The Attacker lands their forces and attempts to secure the space port. If the Attacker is successful, the next track is Advance on Objective . If the Attacker loses the Track then that attacking force must relocate to a friendly system within 1 jump/30 Light Years
+Advanced (on Objective) – The Attacker moves their forces towards the Planetary Objective. If the Attacker wins the next Track is Planetary Objective . If the Defender wins they counterattack and become the Attacker for the next track Attack Landing Zone .
+Planetary Objective – The Attacker tries to control the main planetary objective e.g. a Mech Factory, City of Base. Each Planetary System has its unique Planetary Objective to control. If the Attacker wins they move on to Advance Landing Zone . If the Defender wins they counterattack and move to the next Track Advance on Landing Zone) . When a force wins the Planetary Objective the planet changes affiliation to the Attackers faction.
+Advance (on Landing Zone) – Either the Attacker or Defender tries to push the OPFOR back to their Landing Zone. If the Attacker wins the next track is Attack Landing Zone (Defender). If the Defender wins the next track is Attack Landing Zone (Attacker) .
+Attack Landing Zone – Either the Defender or Attacker is forced back to their Landing Zone. If the Attacker wins then all enemy forces at that location must relocate their force to another system within 1 Jump/30 Light years. If the Defender wins they now have Tactical Initiative and may counterattack and move to the Track Advance on Objective where they become the Attacker.
+Example
+The LCAF 1st Lyran Guards and DCMS 2nd Donegal Guards both pay 100 WP to move from Asta to Dieron (within 30 light years). The DCMS 9th Sun Zhang Cadre is on Dieron.
+In Wave One the LCAF have Tactical Initiative. The LCAF 1st Lyran Guards initiate the planetary invasion with Establish Landing Zone as the Attacker. The DCMS 9th Sun Zhang Cadre opposed them as the Defender. The LCAF 1st Lyran Guards win the Track and now the LCAF forces can move to the next Track Advance on Objective.
+The LCAF 2nd Donegal Guards decide to take part in the next Track, Advance on Objective as the Attacker. The 2nd Dieron Regulars who are on Styx (within 1 Jump/30 light years) decide to respond and pay 100 WP to relocate to Dieron, where they will defend. The DCMS 2nd Dieron Regulars defeat the LCAF 2nd Donegal guards so can start a DCMS counterattack. The DCMS now has Tactical Initiate and so the next track will be Attack Landing Zone.
+The DCMS now has a Tactical Initiative. The DCMS 2nd Dieron Regulars decide to be the Attacker for the Track Attack Landing Zone. The LCAF 1st Lyran Guards decide to be the Defender. The DCMS 2nd Dieron Regulars win the Track, so all LCAF forces must now relocate (at no cost) to a friendly system (within 1 jump or 30 light years) .
+The DCMS forces on Dieron now have Tactical Initiative and can now launch a Planetary Invasion of a LCAF Planetary System. The defeated LCAF forces may not launch any new Planetary Invasions until they have regained Tactical Initiative .
+Cut Off
+If a player’s force has to retreat from a system and there is not a friendly system within 1 jump/30 light years they must pay 200 WP per extra jump required to reach a friendly system. This represents the extra recharge time and the need to move via uninhabited systems to avoid enemy systems for their JumpShip.
+Salvage
+The player that earns move Objective points in a Track “Holds the Field”. Any unit which is Immobile (e.g. No Legs for a BattleMech, Immobilised/0 MP for a Vehicle) or Destroyed (but not Truly Destroyed) can be salvaged. MechWarriors/Crews are returned to their owner.
+Any MechWarrior who is unconscious at the end of turn 12 becomes a POW and their BattleMech is taken as salvage. POW’s are lost for the duration of the campaign.
+Salvaged Mechs may be “sold” to convert them to SP and then into WP. A salvaged Mech does not need to be repaired to be sold by only earns Tonnage x 2 SP. Salvage units maybe repaired and added to the TO&E of that players company if there is space on the DropShip to house them,
+DropShip Grounded
+If a players DropShip is destroyed – all forces that are carried onboard are truly destroyed (even those who are not engaged in the Track Force). If the DropShip takes any internal damage it surrenders and all forces on board are taken as Salvage/POW’s.
+If a DropShip surrenders it can be salvaged by the player who “Holds the Field”. In this case it allows the player to have two (or more) DropShips in operation (although a new crew will have to be purchased).
+WEATHER AND Planetary Conditions
+Some Tracks include optional weather bonuses. For each weather category roll on the appropriate table. All Weather Conditions can be found in Tactical Operations: Advanced Rules.
+Options for weather conditions and visibility should be chosen by mutual agreement between players (unless stated as Attacker/Defenders Choice) and provide a WarChest Bonus for both players.
+Minor
+Roll (2d6) | Weather Type |
+2-6 | Light Rain |
+8-9 | Light Rain and Light Gale |
+10 | Light Fog OR Light Snowfall |
+11 | Light Hail |
+12 | Roll again on Major Weather |
+Major
+Roll (2d6) | Weather Type |
+2-6 | Heavy Rain |
+8-9 | Heavy Rain and Moderate Gale |
+10 | Heavy Fog OR Moderate Snowfall |
+11 | Heavy Hail OR Sleet |
+12 | Roll again on Severe Weather |
+Severe
+Roll (2d6) | Weather Type |
+2-6 | Gusting Rain |
+8-9 | Gusting Rain + Strong Gale |
+10 | Torrential Downpour OR Heavy Snowfall |
+11 | Torrential Downpour, Strong Gale and Lightning Storm |
+12 | Roll again on Extreme Weather |
+Extreme
+Roll (2d6) | Weather Type |
+2-6 | Torrential Downpour and Strong Gale |
+8-9 | Torrential Downpour, Strong Gale and Lightning Storm |
+10 | Torrential Downpour, Storm and Lightning Storm OR Storm plus Ice Storm |
+11 | Tornado F1-F3 |
+12 | Tornado F4 |
+Random Track Tables
+The player who has Tactical Initiative may choose which type of Track to select or may roll randomly using the following tables either using the Regular or Special Ops column. Each planetary system has its own Planetary Control Track. Special Ops missions have unique maps.
+Roll | Establish Landing Zone |
+1-2 | SpacePort Safe LZ* |
+3-4 | SpacePort Assault** |
+5-6 | SpacePort Hot LZ** |
+[Optional] | Landing Zone Mega Track |
+* | Players that complete Safe Landing Zone
+must also complete Attack the Space Port. |
+** | Once the Space port is secure players forces
+may move to Advance on Objective |
+Roll | Advance on Objective (Generic ) | (Special Ops) |
+1 | Contact | Assassinate |
+2 | Breakthrough | Bridgehead |
+3 | Assault | Armored Fury |
+4 | Recon | Destroy |
+5 | Retreat | Liberation |
+6 | Pursuit | Control |
+Planetary System | Planetary Control Track | Planetary Conditions |
+DYEV | Novaya Mensk
+TRACK: Secure the City | Dust Storm |
+IMBROS III | TRACK: Mine Craft | 0.9G |
+ASTA | TRACK: Assault the Fortress | 0.74G |
+YORII | TRACK: Iwo Jima | 1.12G |
+KILLBOURNE | TRACK: Assault the Fortress | |
+NEW EARTH | Terex-Schaeff
+TRACK: Secure the Facility | |
+RIGEL KENTARUS | Riken Minor
+TRACK: Moon Walk | 0.85G |
+CAPH | Browning-Corning, Limited
+TRACK: Secure the Facility | 1G |
+FOMALHAUT | TRACK: Iwo Jima | 1.11G |
+SAFFEL | TRACK: Liberation | -20 Degrees. 0.77G |
+QUENTIN | TRACK: Mine Craft | 50 Degrees. 0.74G |
+ERRAI | Errai Prime
+TRACK: Secure the City | 1.02G |
+ALTAIR | | |
+DIERON | | |
+STYX | | |
+ATHENRY | | |
+NIRASAKI | | |
+DENEB ALGEDI | | |
+PIKE IV | | |
+INGLESMOND | | |
+KERVIL | | |
+TELOS IV | | |
+NASHIRA | | |
+AL NA’IR | | |
+Roll | Advance on Landing Zone (Generic ) | (Special Ops) |
+1 | Contact | Convoy |
+2 | Breakthrough | Frontline |
+3 | Assault | Escort |
+4 | Recon | Inferno |
+5 | Retreat | Rescue |
+6 | Pursuit | Minecraft |
+Roll | Attack Landing Zone |
+1-2 | Harass the Retreat |
+3-4 | Drive them Back |
+5-6 | Attack the DropShips |
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like Loading...
+Related
+Tags: BattleTech: Mercenary Company , Chaos Campaign , War of 3039 Categories: Chaos Campaign , MegaMek , Scenarios
+Leave a Reply Cancel reply
+Name
+Email
+Website
+Δ
+Published by Stuart Marsh
+View all posts by Stuart Marsh
+Post navigation
+Previous Battle of Tukayyid Online
+Next A Chaos Campaign Guide to Operation: KLONDIKE
+Follow ComStar on WordPress.com
+Follow Us
+Facebook
+Categories
+Categories
+Select Category
+AlphaStrike
+Battle Report
+BattleReview
+BattleTech: Mercenary Company
+Campaign Operations
+Chaos Campaign
+Era Report
+Faction guide
+Fiction
+Force Building
+Gallery
+House Rules
+How to…
+Ilclan
+MegaMek
+Mercenaries
+Narrative Event
+Online
+Operation
+Rules
+Scenarios
+Tactics
+The Battle of Tukayyid
+Timelines
+Tools
+Touring the Stars
+Tournament
+TRO
+Turning Point
+Uncategorized
+Category Cloud
+AlphaStrike Battle Report BattleReview BattleTech: Mercenary Company Campaign Operations Chaos Campaign Era Report Faction guide Fiction Force Building Gallery House Rules How to... Ilclan MegaMek Mercenaries Narrative Event Online Operation Rules Scenarios Tactics The Battle of Tukayyid Timelines Tools Touring the Stars Tournament TRO Turning Point Uncategorized
+Strategos Level 3
+Strategos Level 3
+Blog at WordPress.com.
+Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here:
+Cookie Policy
+Comment
+Reblog
+Subscribe
+Subscribed
+ComStar
+Sign me up
+Have a WordPress.com account? Log in now.
+ComStar
+Copy shortlink
+View post in Reader
+Manage subscriptions Sign up Log in
+Report this content
+Collapse this bar
+Loading Comments...
+Write a Comment...
+Email (Required)
+Name (Required)
+Website
+%d
+Create your own website, free on WordPress.com. Create your own website.
+Start free

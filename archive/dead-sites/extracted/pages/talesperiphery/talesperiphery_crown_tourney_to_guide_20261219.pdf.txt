@@ -1,0 +1,212 @@
+SOURCE: https://www.dropbox.com/scl/fi/6x6jjygnb5ox6tcd94uno/CT-TO-Guide.pdf?rlkey=t87swmyksvbffazbs01jlkkje&dl=1
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/talesperiphery/talesperiphery_crown_tourney_to_guide_20261219.pdf
+TITLE: Crown Tourney Tournament Organiser Guide
+
+Crown Tourney Series
+          Season 1 2026-7
+
+         Tournament Organiser's Handbook
+
+               Here's what you need to know and print/produce in order to run an event as part of the Crown Tourney
+               Series.
+
+               The most common question we get seems to be some variant on "Can I run a tournament and call it a
+               Crown Tourney?". To which the answer is "If you use the o cial player and mission packs, then heck yes!
+               And we'll even try and send Mike (or some nominated deputy) to help you run it."
+
+         The Player Pack and Mission Pack
+
+               You can nd these where you found this document on the Tales from the Periphery website, via the
+               Crown Tourney link o the top menu bar: there's also an editable Player Pack to customise for your own
+               event (dates, times etc, not rules!) in .DOC format.
+
+          Important
+
+               It may be very tempting to tweak some or all of the list building guidelines, optional rules and scenarios.
+               This is a community format, and we would ask you not to do this, if you want your event to be part of the
+               Crown Tourney Series, without consulting Mike and the regular play testers on the UK BattleTech and/or
+               Tales from the Periphery Discord, for three reasons:
+
+             � Consistency
+
+                  We would like the rules and available scenarios to be consistent from one tourney to the next within a
+                  season. Seasons run from after UKGE to UKGE the following year, and consistency allows us to compare
+                  player performances between events, and, going forward, even potentially seed people based on the
+                  previous season's results. Also, if you make major changes to the format, the tournament software may
+                  not cope. As such, things like the list points values, optional rules and force composition, and scenario
+                  points scores, are very unlikely to change.
+
+             � Playtesting
+
+                  The list building rules and scenarios have taken quite a hammering from the playtest team, in an
+                  attempt to iron out any kinks and exploitable mistakes in them. We'd ask that you not randomly
+                  change things because you don't like them or you think you have a better option, without consulting
+                  us. It may be you've found a genuine loophole or exploit, in which case we'd like to know about it and
+
+                    x it. It may be you have a great idea for a scenario you'd like added to the pack... brilliant. In that case,
+                  let us help you test it before it becomes o cial.
+
+             � Reputation
+
+                  The Crown Tourney format, we're delighted to say, is gaining something of a following, and being
+                  played outside of o cial events. As such, people are starting to know what to expect, and unsolicited
+                  and untested changes can potentially damage the reputation of you as a TO and the Crown Tourney as
+                  a format, by giving people a disappointing tournament experience they didn't expect. If you run a
+                  `proper' Crown Tourney, people will want to come.
+
+fi fi ff i ff ff i ff i
+
+
+        Before the event
+
+             Here are some of the things you will need to consider when you've decided to run a Crown Tourney (or,
+             really any :D) event.
+
+         Let Us Know
+
+             Let us, particularly Mike, know you are planning a Crown Tourney. We will help. Speci cally, if humanly
+             possible, you will get Mike to help you with TO duties, along with the tournament software to do the
+             di cult bits of managing pairings and scoring. As well as free advertising. :D
+
+         Venue
+
+             You will need a venue large enough to hold up to 12 simultaneous games of BattleTech (who knows,
+             possibly more!) on a neoprene mat or two map sheets. A game will t on a single standard 6' x 2'6"
+             "function" table and leave space for sheets, dice and rulebooks. Ideally you want these all in the same
+             room so they can hear the TO's announcements and see the countdown clock.
+
+             In addition to that, you'll need a table for the TO, power to that table and ideally an Internet connection (a
+             mobile hotspot is ne).
+
+             When picking your venue, remember that people may be coming from quite a way away. Make sure you
+             know where public transport links are, and look for somewhere with cheap or ideally free all-day parking.
+             Also, look for somewhere with handy food, either on the premises or within a short walk. Add all these to
+             your player pack.
+
+         Signup
+
+             Build a signup form, whether on Google Forms or whatever. Make sure you collect people's real name,
+             preferred badge name/Discord handle (or both) and email address. You can ask for faction, but allow folks
+             to change their mind. Also ask them if there's an exclusion list of folks they play regularly with who they
+             don't want to meet in round 1.
+
+             Make sure you have a contact email for the event, and be prepared to expect list submissions (ideally as
+             MekBay.com links) from almost day 1. You can send out a MekBay URL which includes the Era lter, to
+             give people a start on lling out their list.
+
+         Advertising
+
+             Plug it everywhere. Every BattleTech Facebook group you're on, any regional BT group within a vaguely
+             sensible distance (the rst Peterborough Crown Tourney had people from Stonehouse, Glossop and
+             Liverpool!), and the UK and regional BattleTech Discords. It's also worth plugging it to any local gaming
+             caf�s and other venues and clubs - you never know who plays BattleTech! Make sure you also submit it via
+             the form on https://sites.google.com/view/ukbattletechcommunity/ as that will add it to several
+             places including the UK BT Discord and the Tales from the Periphery event diary (and get you a mention
+             and maybe an appearance on the podcast!).
+
+             And then plug it again. And again. And again. With dates and signup links. People will notice, say `ooo, I
+             should sign up' and then forget, often multiple times. If you're not at least a little embarrassed by how
+             often you're mentioning the event, you aren't mentioning it enough!
+
+ffi fi f f i i fi fi fi
+
+
+          Pricing
+
+               Really up to you. No-one seems too unhappy at �15/head, which is the least I (Mike) can charge and cover
+               my room hire costs. For some folks, that's enough to even a ord some prize support. If you can manage
+               less, no-one's going to complain.
+
+          Prizes
+
+               If you have a few salvage boxes, lance packs or odd KS swag you don't want, or can pick any of these up
+               for a reasonable price, go for it. If you have a FLGS or someone you can ask for a bit of prize support, then
+               by all means do - the worst they can do is say no. If you do get any help with prizes, remember to publicly
+               thank whoever it was and also mention it every time you mention the event. Prize support for you is
+               advertising for them.
+
+         The week before
+
+             � Make sure you have a contact number or address people can reach you by, and announce it. Trains,
+
+                  buses etc will be late, and people will want to let you know.
+
+             � Check the `things to bring on the day' list at the beginning of the week If not before, start printing and
+
+                    nding stu .
+
+             � Review the lists as they come in, and check they meet the list-building rules. My advice is to save them
+
+                  on your version of MekBay as they arrive, named for the player, with a tag for your event, and add a
+                  `validated' tag when you check them. Drop the player an email to let them know their list is ok AS WELL
+                  as if it isn't.
+
+             � Remind folks on your socials that the event is happening - last minute bookings will happen (and we
+
+                  don't penalise late entrants if they only decide they're coming on the Friday!).
+
+             � If someone is running the tournament software for you, give them a player list (including the exclusion
+
+                  lists) the day before (Ideally with everything you asked for on the form plus faction name and MekBay
+                  link). You can do this from the spreadsheet you can ask Google Forms to dump responses into. (Also, if
+                  it's Mike, get a kettle and some Yorkshire tea).
+
+         Things to bring on the day
+
+             � Enough player packs and mission packs for a minimum of one per table
+             � Enough neoprenes/mapsheets for one 34"x22" battle eld per table. Try and pick maps that aren't
+
+                  wildly asymmetrical in either direction, for scenario balance, and avoid the Lunar map(s) because they
+                  are very hard to read. Beg and borrow if you have to (ask your players!).
+
+             � If you have access to it, enough 3D terrain to ll the maps. Ask us, as we may be able to help.
+             � Spare dice.
+             � Dice trays.
+             � If you can, a computer with network access or a copy of everyone's force list, and a printer. Someone
+
+                  will forget their printouts.
+
+             � Number signs for the tables (there's a downloadable PDF where you got this le). The tournament
+
+                  software does try to ensure no-one plays on the same table twice.
+
+             � Results forms for each round, one per table, for BOTH players to ll in their results on. Again, these are
+
+                  downloadable from where you got this le.
+
+             � Any copies of the current rulebook you can lay your hands on (and/or a tablet with the PDF and errata).
+             � Special items for certain missions: most of these are downloadable as print les or STLs from where you
+
+                  got this le:
+
+               � Escort Mission: one truck model or token and one stat sheet for each player (if you have a 3D printer,
+
+                      the trucks are a nice giveaway).
+
+               � Base Assault: six buildings per table, and one stat sheet for each set of three buildings.
+
+fi fi ff fi fi fi ff fi fi fi
+
+
+� Handle With Care: six crates or tokens per table
+� Recon Drones: four drones or tokens per table
+
+Appendices
+
+Branding and Styling
+
+To keep a cohesive look to your event, you can download the logo and fonts from the site you got this
+document from. Speci cally, the fonts and their usage are:
+
+Font                                                Usage
+
+Rufina Regular                                      Main Crown Tourney heading
+
+Montserrat Black                                    In-document headers
+
+Myriad Pro                                          Body Text
+
+If you need documents made up to t the style drop Mike a note.
+
+      fi fi

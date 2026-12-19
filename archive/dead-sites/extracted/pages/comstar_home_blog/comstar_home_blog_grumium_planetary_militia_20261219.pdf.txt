@@ -1,0 +1,341 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2026/10/grumium-planetary-militia.pdf
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_grumium_planetary_militia_20261219.pdf
+TITLE: grumium-planetary-militia.pdf
+
+Bat Company Lance                                                                                   Unit            Model      Tonnage                Name                    Skill          BV   G  P  Experience  Type           Carried By
+                                                                                                                                                                                                                                    Gazelle
+                                                                                       Behemoth Heavy Tank           (ICE)       100     Valdherres Lemah Subadio   Gunnery / Driving: 4/5  1173  4  5  Regular Heavy Vehicle       Gazelle
+                                                                                                                     (ICE)        60       Abdirahman Kristiansen   Gunnery / Driving: 3/5  726                                     Gazelle
+                                                              HQ                       Bulldog Medium Tank           (ICE)        60            Steve bin Tahir     Gunnery / Driving: 4/6  575   3  5  Regular Heavy Vehicle       Gazelle
+                                                                                                                     (ICE)        60                Yeliz Erol      Gunnery / Driving: 4/5  816                                     Gazelle
+                                                                                       Bulldog Medium Tank                        60              Steve Sharif      Gunnery / Driving: 4/5  993   4  6  Green       Heavy Vehicle   Gazelle
+                                                                                                                     H-7A         60          Roberto Contreras     Gunnery / Driving: 4/4  1092                                    Gazelle
+                                                                                       SRM Carrier                   H-7A         60             Sergey Kadlec      Gunnery / Driving: 4/5  993   4  5  Regular Heavy Vehicle       Gazelle
+                                                                                                                     H-7A         60             Maxine Hoyer       Gunnery / Driving: 4/4  1092                                    Gazelle
+               2nd BattleMech Company 1st BattleMech Company      1st Heavy            Manticore Heavy Tank          H-7A         35          Sung-Shim Huang       Gunnery / Driving: 4/4  620   4  5  Regular Heavy Vehicle       Gazelle
+                                                                      Lance                                                       35           Sanaaa bin Farraj    Gunnery / Driving: 4/6  536                                     Gazelle
+                                                                                       Manticore Heavy Tank         (Trailer)     35            Manchu Jianbua      Gunnery / Driving: 3/4  744   4  4  Veteran Heavy Vehicle       Gazelle
+                                                                                                                    (Trailer)     35               Adil Inonu       Gunnery / Driving: 4/6  536                                     Condor
+                                                                                       Manticore Heavy Tank         (Trailer)     35             Daruna Yogish      Gunnery / Driving: 4/5  648   4  5  Regular Heavy Vehicle       Condor
+                                                                                                                    (Trailer)     35          Nayoung Yoshioka      Gunnery / Driving: 3/5  778                                     Gazelle
+                                                                                       Manticore Heavy Tank                       60            Gerald Kennedy      Gunnery / Driving: 3/5  1000  4  4  Veteran Heavy Vehicle       Gazelle
+                                                                                                                    (Trailer)     60                                Gunnery / Driving: 3/6  966                                     Condor
+                                                                  2nd Heavy            Striker Light Tank           (Trailer)     25    Akrodhana Sivasubramaniam   Gunnery / Driving: 4/5  433   4  4  Veteran     Light Vehicle   Condor
+                                                                      Lance                                         (Trailer)     25          Bo-Bae Underwood      Gunnery / Driving: 2/5  606                                     Condor
+                                                                                       Striker Light Tank           (Trailer)     25                                Gunnery / Driving: 4/5  433   4  6  Green       Light Vehicle   Condor
+                                                                                                                                  25        Maria-Lourdes Daoang    Gunnery / Driving: 3/4  572                                     Condor
+                                                                                       Striker Light Tank                         25           Natala Rodr�guez     Gunnery / Driving: 2/4  636   3  4  Veteran     Light Vehicle   Condor
+                                                                                                                                  25              Emily Dibble      Gunnery / Driving: 4/6  392                                     Condor
+                                                                                       Striker Light Tank                         25            Sika Akinwunmi      Gunnery / Driving: 3/6  479   4  6  Green       Light Vehicle   Condor
+                                                                                                                                  25             Donna Sinaan       Gunnery / Driving: 3/4  545                                     Condor
+                                                                  3rd Medium           Hunter Light Support Tank                  35          Soo-Jung Benesov      Gunnery / Driving: 2/3  1075  4  5  Regular     Light Vehicle   Condor
+                                                                      Lance                                                       35             Craig Bowser       Gunnery / Driving: 4/5  640                                     Condor
+                                                                                       Hunter Light Support Tank                  50                Bob Jasiri      Gunnery / Driving: 4/6  726   3  5  Regular     Light Vehicle   Condor
+                                                                                                                                  50            Karen Ottoboni      Gunnery / Driving: 4/4  840                                     Condor
+                                                                                       LRM Carrier                                21          Maul�n� Fabiszak      Gunnery / Driving: 2/5  409   3  5  Regular Heavy Vehicle       Condor
+                                                                                                                                  21            Mulatu bin Hadi     Gunnery / Driving: 4/4  321                                     Condor
+                                                                                       LRM Carrier                                21              Vui Colston       Gunnery / Driving: 4/6  277   3  6  Green       Heavy Vehicle   Condor
+                                                                                                                                  21              Birgitte Rue      Gunnery / Driving: 3/5  350                                     Condor
+                                                                  1st Heavy            J. Edgar Light Hover Tank                  10             Helen Stuiber      Gunnery / Driving: 4/5   47   4  5  Regular     Light Vehicle   Condor
+                                                                      Lance                                                       10           Miao-yin Mclean      Gunnery / Driving: 3/5   56
+                                                                                       J. Edgar Light Hover Tank                  10              Chika Mahir       Gunnery / Driving: 3/4   62   2  5  Regular     Light Vehicle   Gazelle
+                                                                                                                                  10              Joe MacNeil       Gunnery / Driving: 4/5   47
+                                                                                       J. Edgar Light Hover Tank                  10             Andela Grujic      Gunnery / Driving: 4/5   44   4  5  Regular     Light Vehicle
+                                                                                                                                  10             Otsana N��ez       Gunnery / Driving: 4/5   44
+                                                                                       J. Edgar Light Hover Tank                  10               Unnamed          Gunnery / Driving: 4/5   44   3  4  Veteran     Light Vehicle
+                                                                                                                                  10               Unnamed          Gunnery / Driving: 4/5   44
+                                                                  2nd Medium           Harasser Missile Platform                  10               Unnamed          Gunnery / Driving: 4/6   45   2  4  Veteran     Light Vehicle
+                                                                      Lance                                                       10               Unnamed          Gunnery / Driving: 4/6   45
+                                                                                       Harasser Missile Platform                  10              Adry�o Lulli      Gunnery / Driving: 4/6   45   4  6  Green       Light Vehicle
+                                                                                                                                  10            Shadhaa Fakhiri     Gunnery / Driving: 3/6   55
+                                                                                       Harasser Missile Platform                  10              Alona Kubik       Gunnery / Driving: 4/5   44   3  6  Green       Light Vehicle
+                                                                                                                                  10                                Gunnery / Driving: 4/5   44
+                                                                                       Harasser Missile Platform                  10        Christine Tournikiotis  Gunnery / Driving: 4/5   44   3  4  Veteran     Light Vehicle
+                                                                                                                                  10               Unnamed          Gunnery / Driving: 4/5   44
+                                                                  3rd Light            Pegasus Scout Hover Tank                   10               Unnamed          Gunnery / Driving: 4/4   37   2  3  Elite       Light Vehicle
+                                                                      Lance                                                       10               Unnamed          Gunnery / Driving: 3/4   45
+                                                                                       Pegasus Scout Hover Tank                                    Unnamed                                        4  5  Regular     Light Vehicle
+                                                                                                                                                  Maci Couch
+1st Battalion                                                                          Maxim Heavy Hover Transport                                                                                4  6  Green       Light Vehicle
+                                                                                                                                               Han-soo Sumeet
+                                                                                       Maxim Heavy Hover Transport                                                                                4  4  Veteran     Light Vehicle
+
+                                                                  1st Medium           Warrior Attack Helicopter                                                                                  2  5  Regular     Light Vehicle
+                                                                      Lance
+                                                                                       Warrior Attack Helicopter                                                                                  4  4  Veteran     Light Vehicle
+
+                                                                                       Warrior Attack Helicopter                                                                                  4  6  Green       Light Vehicle
+
+                                                                                       Warrior Attack Helicopter                                                                                  3  5  Regular     Light Vehicle
+
+                                                                                       J-27 Ordnance Transport                                                                                    4  4  Veteran     Light Vehicle
+
+                                                                  1st Munitions Lance  J-27 Ordnance Transport                                                                                    4  5  Regular
+
+                                                                                       J-27 Ordnance Transport                                                                                    4  5  Regular     Light Vehicle
+
+                                                                                       J-27 Ordnance Transport                                                                                    4  5  Regular
+
+                                                                                       J-27 Ordnance Transport                                                                                    4  5  Regular     Light Vehicle
+
+               Support Company                                                         J-27 Ordnance Transport                                                                                    4  5  Regular
+
+                                                                                       J-27 Ordnance Transport                                                                                    4  4  Veteran     Light Vehicle
+
+                                                                                       J-27 Ordnance Transport                                                                                    4  5  Regular
+
+                                                                                       J-27 Ordnance Transport                                                                                    4  4  Veteran     Light Vehicle
+
+                                                                  2ndMunitions Lance   J-27 Ordnance Transport                                                                                    4  5  Regular
+
+                                                                                       J-27 Ordnance Transport                                                                                    4  5  Regular     Light Vehicle
+
+                                                                                       J-27 Ordnance Transport                                                                                    4  5  Regular
+
+                                                                                       J-27 Ordnance Transport                                                                                    4  5  Regular     Light Vehicle
+
+                                                                                       J-27 Ordnance Transport                                                                                    4  5  Regular
+
+                                                                                       J-27 Ordnance Transport                                                                                    4  4  Veteran     Light Vehicle
+
+                                                                                       J-27 Ordnance Transport                                                                                    4  5  Regular
+
+                                                                  3rd Logistics        Flatbed Truck                                                                                              4  4  Veteran     Light Vehicle
+                                                                      Lance
+                                                                                       Flatbed Truck                                                                                              3  4  Veteran     Light Vehicle
+
+
+                                         Sup
+
+                                                                             3rd Logistics  Flatbed Truck                               10   Graciana van Rey           Gunnery / Driving: 4/5 34    4  5  Regular  Light Vehicle
+                                                                                 Lance
+                                                                                            Flatbed Truck                               10   Sadaharu Kondo             Gunnery / Driving: 4/6 32    4  6  Green    Light Vehicle
+
+                                                                4th HQ                      Mobile Headquarters                         25   Donatella Pagliuca         Gunnery / Driving: 4/4 351   4  4  Veteran  Light Vehicle     Condor
+                                                                    Suppor t
+                                                                        Lance               MASH Truck                                  20   Edythe Nakayama            Gunnery / Driving: 3/5 264   3  5  Regular  Light Vehicle     Fury #1
+                                                                                                                                                                                                                                      Fury #1
+                                                                                            MASH Truck                                  20   Sharif bin Umayr           Gunnery / Driving: 4/5 220   4  5  Regular  Light Vehicle     Fury #1
+                                                                                                                                                                                                                                      Fury #1
+                                                                                            MASH Truck                                  20   Hollie Anthony             Gunnery / Driving: 4/4 242   4  4  Veteran  Light Vehicle     Fury #2
+                                                                                                                                                                                                                                      Fury #2
+                                                                Mechanis                    Mechanized Wheeled Platoon  (MG)            24   Keefe Terry                Gunnery / Anti-Mek: 4/8 71   8  8  Ultra Green Mec. Infantry  Fury #2
+                                                                    ed Infantry                                                                                                                                                       Fury #3
+                                                                        Company             Mechanized Wheeled Platoon  (MG)            24   �zay Inonu                 Gunnery / Anti-Mek: 4/8 71   8  8  Ultra Green Mec. Infantry  Fury #3
+                                                                                                                                                                                                                                      Fury #3
+                                                                                            Mechanized Wheeled Platoon  (MG)            24   Sidik Quint                Gunnery / Anti-Mek: 4/8 71   8  8  Ultra Green Mec. Infantry  Fury #1
+                                                                                                                                                                                                                                      Fury #1
+                                                                                                                                                                        24214                        4  5  Regular                    Fury #1
+                                                                                                                                                                                                                                      Fury #1
+                                                                HQ                          Foot Squad                  (Rifle)         1    Sarah Vu-Pham              Gunnery / Anti-Mek: 4/8 20   4  8  Regular  Foot Infantry     Fury #2
+                                                                                                                                                                                                                                      Fury #2
+                                                                1st MI                      Foot Platoon                (Rifle)         2 5  Meher Eiras                Gunnery / Anti-Mek: 4/8 77   3  8  Veteran  Mec. Infantry     Fury #2
+                                                                    Company                                                                                                                                                           Fury #2
+2rd Infantry Garrison Battalion (Draco)                                                     Foot Platoon                (Rifle)         2 5  Wayne Stephens             Gunnery / Anti-Mek: 4/8 77   3  8  Veteran  Mec. Infantry     Fury #3
+                                                                                                                                                                                                                                      Fury #3
+                                                                                            Foot Platoon                (MG)            2 5  Riaz Reini                 Gunnery / Anti-Mek: 4/8 71   3  8  Veteran  Mec. Infantry     Fury #3
+                                                                                                                                                                                                                                      Fury #3
+                                                                2nd Foot                    Foot Platoon                (Rifle)         2 5  Craig Amiti                Gunnery / Anti-Mek: 3/8 94   3  8  Veteran  Foot Infantry
+                                                                    Company
+                                                                                            Foot Platoon                (Rifle)         2 5  Riza Korcan                Gunnery / Anti-Mek: 4/8 77   4  8  Regular  Foot Infantry
+
+                                                                                            Foot Platoon                (SRM)           2 5  Amnah Purbacaraka          Gunnery / Anti-Mek: 4/8 67   4  8  Regular  Foot Infantry
+
+                                                                3r d                        Foot Platoon                (Rifle)         2 5  Elvis Gobetti              Gunnery / Anti-Mek: 4/8 77   3  8  Veteran  Foot Infantry
+                                                                    Security
+                                                                        Company             Foot Platoon                (Rifle)         2 5  Akatelaji Uuka             Gunnery / Anti-Mek: 3/8 94   3  8  Veteran  Foot Infantry
+
+                                                                                            Foot Platoon                (Heavy Mortar)  3    Elizaveta Finiguerra       Gunnery / Anti-Mek: 3/5 119  3  5  Veteran  Foot Infantry
+
+                                         4th Transport Company  1st Armoured                Armored Personnel Carrier   (Wheeled)       10   Valerie Saddler            Gunnery / Driving: 4/5 140   4  6  Regular  Light Vehicle
+                                                                    Transport
+                                                                        Lance               Armored Personnel Carrier   (Wheeled)       10   Scott Aguilar              Gunnery / Driving: 4/5 140   4  6  Regular  Light Vehicle
+
+                                                                                            Armored Personnel Carrier   (Wheeled)       10   Ruksana Khan               Gunnery / Driving: 4/6 133   3  6  Veteran  Light Vehicle
+
+                                                                                            Armored Personnel Carrier   (Wheeled)       10   Charissa Katsantonis       Gunnery / Driving: 3/5 168   3  4  Veteran  Light Vehicle
+
+                                                                2nd                         Armored Personnel Carrier   (Wheeled)       10   Mu'hsina Nan               Gunnery / Driving: 4/4 154   3  6  Veteran  Light Vehicle
+                                                                    Armoured
+                                                                        Transport           Armored Personnel Carrier   (Wheeled)       10   Wiruherumina Takayama      Gunnery / Driving: 4/5 140   3  4  Veteran  Light Vehicle
+
+                                                                            Lance           Armored Personnel Carrier   (Wheeled)       10   Ebru Fifett                Gunnery / Driving: 4/5 140   4  5  Regular  Light Vehicle
+
+                                                                                            Armored Personnel Carrier   (Wheeled)       10   Peter Takahashi            Gunnery / Driving: 3/4 185   4  4  Veteran  Light Vehicle
+
+                                                                3rd Armoured                Armored Personnel Carrier   (Wheeled)       10   Amara Klazens              Gunnery / Driving: 4/6 133   4  4  Veteran  Light Vehicle
+                                                                    Transport
+                                                                        Lance               Armored Personnel Carrier   (Wheeled)       10   Maria-Christina Esquieres  Gunnery / Driving: 3/6 162   4  6  Regular  Light Vehicle
+
+                                                                                            Armored Personnel Carrier   (Wheeled)       10   Terhi Lae                  Gunnery / Driving: 4/5 140   3  4  Veteran  Light Vehicle
+
+                                                                                            Armored Personnel Carrier   (Wheeled)       10   Oct�vio Broci              Gunnery / Driving: 4/4 154   4  5  Regular  Light Vehicle
+
+                                                                                                                                                                        2562                         3  6  Veteran
+
+                                                                HQ                          Foot Squad                  (Rifle)         1    Alona Braun                Gunnery / Anti-Mek: 4/8 20   4  8  Regular  Foot Infantry
+
+                                                                1st MI                      Foot Platoon                (Rifle)         2 5  Meher Eiras                Gunnery / Anti-Mek: 4/8 77   3  8  Veteran  Mec. Infantry
+                                                                    Company
+3rdInfantry Garrison Battalion (Crater)                                                     Foot Platoon                (Rifle)         2 5  Wayne Stephens             Gunnery / Anti-Mek: 4/8 77   3  8  Veteran  Mec. Infantry
+
+                                                                                            Foot Platoon                (MG)            2 5  Riaz Reini                 Gunnery / Anti-Mek: 4/8 71   3  8  Veteran  Mec. Infantry
+
+                                                                2nd Foot                    Foot Platoon                (Rifle)         2 5  Craig Amiti                Gunnery / Anti-Mek: 3/8 94   3  8  Veteran  Foot Infantry
+                                                                    Company
+                                                                                            Foot Platoon                (Rifle)         2 5  Riza Korcan                Gunnery / Anti-Mek: 4/8 77   4  8  Regular  Foot Infantry
+
+                                                                                            Foot Platoon                (SRM)           2 5  Amnah Purbacaraka          Gunnery / Anti-Mek: 4/8 67   4  8  Regular  Foot Infantry
+
+                                                                3r d                        Foot Platoon                (Rifle)         2 5  Elvis Gobetti              Gunnery / Anti-Mek: 4/8 77   3  8  Veteran  Foot Infantry
+                                                                    Security
+                                                                        Company             Foot Platoon                (Rifle)         2 5  Akatelaji Uuka             Gunnery / Anti-Mek: 3/8 94   3  8  Veteran  Foot Infantry
+
+                                                                                            Foot Platoon                (Heavy Mortar)  3    Elizaveta Finiguerra       Gunnery / Anti-Mek: 3/5 119  3  5  Veteran  Foot Infantry
+
+                                         4th Transport Company  1st Armoured                Armored Personnel Carrier   (Wheeled)       10   Valerie Saddler            Gunnery / Driving: 4/5 140   4  6  Regular  Light Vehicle
+                                                                    Transport
+                                                                        Lance               Armored Personnel Carrier   (Wheeled)       10   Scott Aguilar              Gunnery / Driving: 4/5 140   4  6  Regular  Light Vehicle
+
+                                                                                            Armored Personnel Carrier   (Wheeled)       10   Ruksana Khan               Gunnery / Driving: 4/6 133   3  6  Veteran  Light Vehicle
+
+                                                                                            Armored Personnel Carrier   (Wheeled)       10   Charissa Katsantonis       Gunnery / Driving: 3/5 168   3  4  Veteran  Light Vehicle
+
+                                                                2nd                         Armored Personnel Carrier   (Wheeled)       10   Mu'hsina Nan               Gunnery / Driving: 4/4 154   3  6  Veteran  Light Vehicle
+                                                                    Armoured
+                                                                        Transport           Armored Personnel Carrier   (Wheeled)       10   Wiruherumina Takayama      Gunnery / Driving: 4/5 140   3  4  Veteran  Light Vehicle
+
+                                                                            Lance           Armored Personnel Carrier   (Wheeled)       10   Ebru Fifett                Gunnery / Driving: 4/5 140   4  5  Regular  Light Vehicle
+
+                                                                                            Armored Personnel Carrier   (Wheeled)       10   Peter Takahashi            Gunnery / Driving: 3/4 185   4  4  Veteran  Light Vehicle
+
+
+3rdInfantry Garr                                                                         Armored Personnel Carrier     (Wheeled)       10         Amara Klazens         Gunnery / Driving: 4/6   133   4  4  Veteran  Light Vehicle
+         4th Transport Comp                                                              Armored Personnel Carrier     (Wheeled)       10   Maria-Christina Esquieres   Gunnery / Driving: 3/6   162         Regular  Light Vehicle
+                                                                                         Armored Personnel Carrier     (Wheeled)       10                               Gunnery / Driving: 4/5   140   4  6  Veteran  Light Vehicle
+                             3rd Armoured                                                Armored Personnel Carrier     (Wheeled)       10             Terhi Lae         Gunnery / Driving: 4/4   154         Regular  Light Vehicle
+                                  Transport                                                                                                        Oct�vio Broci                                       3  4
+                                      Lance                                              Foot Squad                      (Rifle)       1                               Gunnery / Anti-Mek: 3/8  2562         Veteran  Foot Infantry
+                                                                                         Foot Platoon                    (Rifle)      2 5    Mu'mina Abdul-Ghaffar     Gunnery / Anti-Mek: 4/8         4  5           Mec. Infantry
+                                                                                         Foot Platoon                    (Rifle)      2 5           Meher Eiras        Gunnery / Anti-Mek: 4/8    24         Regular  Mec. Infantry
+                                                                                         Foot Platoon                     (MG)        2 5                              Gunnery / Anti-Mek: 4/8    77   3  6  Veteran  Mec. Infantry
+                                                                                         Foot Platoon                    (Rifle)      2 5        Wayne Stephens        Gunnery / Anti-Mek: 3/8    77         Veteran  Foot Infantry
+                                                                   HQ                    Foot Platoon                    (Rifle)      2 5            Riaz Reini        Gunnery / Anti-Mek: 4/8    71   4  8  Veteran  Foot Infantry
+                                                                                         Foot Platoon                    (SRM)        2 5           Craig Amiti        Gunnery / Anti-Mek: 4/8    94         Veteran  Foot Infantry
+                                                               1st Sq.1st MI             Foot Platoon                    (Rifle)      2 5           Riza Korcan        Gunnery / Anti-Mek: 4/8    77   3  8  Regular  Foot Infantry
+                                                               2nd Sq.Company            Foot Platoon                    (Rifle)      2 5                              Gunnery / Anti-Mek: 3/8    67         Regular  Foot Infantry
+4th Infantry Garrison Battalion (McAdoo)                       3rd Sq.                   Foot Platoon               (Heavy Mortar)     3       Amnah Purbacaraka       Gunnery / Anti-Mek: 3/5    77   3  8  Veteran  Foot Infantry
+                                                                                         Armored Personnel Carrier     (Wheeled)       10           Elvis Gobetti       Gunnery / Driving: 4/5    94         Veteran  Light Vehicle
+                                                                                         Armored Personnel Carrier     (Wheeled)       10         Akatelaji Uuka        Gunnery / Driving: 4/5   119   3  8  Veteran  Light Vehicle
+                                                                                         Armored Personnel Carrier     (Wheeled)       10                               Gunnery / Driving: 4/6   140         Regular  Light Vehicle
+                                                                 2nd Foot                Armored Personnel Carrier     (Wheeled)       10      Elizaveta Finiguerra     Gunnery / Driving: 3/5   140   3  8  Regular  Light Vehicle
+                                                                     Company             Armored Personnel Carrier     (Wheeled)       10         Valerie Saddler       Gunnery / Driving: 4/4   133         Veteran  Light Vehicle
+                                                                                         Armored Personnel Carrier     (Wheeled)       10          Scott Aguilar        Gunnery / Driving: 4/5   168   4  8  Veteran  Light Vehicle
+                                                                                         Armored Personnel Carrier     (Wheeled)       10          Ruksana Khan         Gunnery / Driving: 4/5   154         Veteran  Light Vehicle
+                                                                                         Armored Personnel Carrier     (Wheeled)       10                               Gunnery / Driving: 3/4   140   4  8  Veteran  Light Vehicle
+                                                                                         Armored Personnel Carrier     (Wheeled)       10     Charissa Katsantonis      Gunnery / Driving: 4/6   140         Regular  Light Vehicle
+                                                                 3r d                    Armored Personnel Carrier     (Wheeled)       10          Mu'hsina Nan         Gunnery / Driving: 3/6   185   3  8  Veteran  Light Vehicle
+                                                                     Security            Armored Personnel Carrier     (Wheeled)       10                               Gunnery / Driving: 4/5   133         Veteran  Light Vehicle
+                                                                         Company         Armored Personnel Carrier     (Wheeled)       10   Wiruherumina Takayama       Gunnery / Driving: 4/4   162   3  8  Regular  Light Vehicle
+                                                                                                                                                     Ebru Fifett                                 140         Veteran
+                                                                                         Heavy Strike Fighter            Inseki        45                              Gunnery / Piloting: 4/5   154   3  5  Regular   AS Fighter
+                                                                                         Heavy Strike Fighter            Inseki        45         Peter Takahashi      Gunnery / Piloting: 4/4                         AS Fighter
+                                          4th Transport Company       1st Armoured       Heavy Strike Fighter           Inseki II      45         Amara Klazens        Gunnery / Piloting: 3/4  2566   4  6  Veteran   AS Fighter
+                                                                          Transport      Heavy Strike Fighter           Inseki II      45   Maria-Christina Esquieres  Gunnery / Piloting: 4/6                         AS Fighter
+                                                                              Lance      Mechbuster                                    50                              Gunnery / Piloting: 4/6   398   4  6    Elite   AS Fighter
+                                                                                         Mechbuster                 (Heavy Vehicle)    50             Terhi Lae        Gunnery / Piloting: 3/6   438         Veteran   AS Fighter
+                                                                                                                         -2801                     Oct�vio Broci                                 805   3  6  Regular
+                                                                                         Gazelle                         -2638       2 900                             Gunnery / Piloting: 4/6   580         Veteran    DropShip
+                                                                                         Condor                          -2638       4 500        Ainsley Cooper       Gunnery / Piloting: 4/6   381   3  4  Veteran    DropShip
+                                                                                         Fury #1                         -2638       1 900       Elna Summerford       Gunnery / Piloting: 4/4   465         Regular    DropShip
+                                                                      2nd                Fury #2                                     1 900                             Gunnery / Piloting: 4/4  3067   3  6  Veteran    DropShip
+                                                                          Armoured       Fury #3                                     1 900         Janetta Brown       Gunnery / Piloting: 4/4                          DropShip
+                                                                              Transport                                                           Amelia Fawson                                 2228   3  4  Veteran
+                                                                                                                                                  Nakeisha Mufid                                2455         Regular
+                                                                                  Lance                                                          Damon Mkufunzi                                 2287   4  5  Regular
+                                                                                                                                                                                                2287         Regular
+                                                                                                                                                     Jennifer An                                2287   4  4  Veteran
+                                                                                                                                                  Uolevi Hirvonen                               11544        Regular
+                                                                      3rd Armoured                                                            Rosemary McFarland                                       4  4
+                                                                          Transport
+                                                                              Lance                                                                   Dana Ito                                         4  6
+                                                                                                                                                  Enrico Montoya
+                                                                                                                                                                                                       3  4
+
+                                                                                                                                                                                                       4  5
+
+                                                                                                                                                                                                       3  6
+
+AeroSpace                                                                                                                                                                                              2  3
+    Flight
+                                                                                                                                                                                                       4  4
+
+                                                                                                                                                                                                       4  5
+
+                                                                                                                                                                                                       3  4
+
+                                                                                                                                                                                                       4  4
+
+                                                                                                                                                                                                       4  6
+
+                                                                                                                                                                                                       4  4
+
+1st                                                                                                                                                                                                    3  4
+    Transport
+                                                                                                                                                                                                       4  5
+
+                                                                                                                                                                                                       4  5
+
+                                                                                                                                                                                                       4  5
+
+                                                                                                                                                                                                       4  4
+
+                                                                                                                                                                                                       4  5
+
+
+          Unit1stModel           Type      Capacity                     Carried
+    Transport
+Gazelle         (Heavy Vehicle)  DropShip                 15                          0
+Condor                                                                                            BattleMech-2801DropShip
+Fury #1                                                                                                   Light Vehicle-2638DropShip2012012
+Fury #2                                                                                                           Heavy Vehicle-2638DropShip
+Fury #3                                                                                                                  Foot Infantry-2638DropShip4403
+
+                                                                                                                                 AS Fighter4401
+                                                                                                                                         Small Craft
+                                                                                                                                                 DropShip4401
+                                                                                                                                                                           BattleMech
+                                                                                                                                                                                   Light Vehicle
+                                                                                                                                                                                           Heavy Vehicle
+                                                                                                                                                                                                   Foot Infantry
+                                                                                                                                                                                                           AS Fighter
+                                                                                                                                                                                                                   Small Craft
+                                                                                                                                                                                                                           DropShip
+
+                                           Total      0 32 15 24 0 0 0
+                                           Used
+                                           Remaining  0 74 10 21 6 0 5
+
+                                                      0 -42 5 3 -6 0 -5 Remaining  0 0 0 17 0 0 0
+
+
+Skill Experience
+
+0  Legendary
+
+1  Heroic
+
+2  Elite
+
+3  Veteran
+
+4  Regular
+
+5  Green
+
+6  Very Green
+
+7  Ultra Green
+
+8  Civillian

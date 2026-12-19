@@ -1,0 +1,254 @@
+SOURCE: https://comstar.home.blog/2025/01/01/chaos-campaign-mercenaries-update/
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_post_chaos_campaign_mercenaries_update_20261219.html
+TITLE: Chaos Campaign Mercenaries (Update) – ComStar
+
+Skip to content
+ComStar
+BattleTech A Game of Armoured Combat
+Menu
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Chaos Campaign Mercenaries (Update)
+Posted on January 1, 2025 January 1, 2025 by Stuart Marsh
+WHAT IS CHAOS CAMPAIGN?
+CHAOS CAMPAIGN is an abstract system which allows players to design a FORCE  consisting on UNITS from a FACTION of their choice in a particular ERA . Each of these battles is referred to as a  TRACK . During each track the players forces will achieve  OBJECTIVES  and earn  WARCHEST POINTS . After each battle the players will need to use WarChest points to buy  SUPPORT POINTS  to pay to  REPAIR AND REARM .
+Glossary
+This is a glossary of terms from the new BattleTech Mercenaries 2024 iteration of Chaos Campaign as used in BattleTech: Mercenaries and HotSpots: Hinterlands.
+Unit: Whenever the term unit is usined, it refers to a single game piece. In other-words, a BattleMech, Combat Vehicle, Support Vehicle, Squad of BattleArmour, Squad of Conventional Infantry, Single ProtoMech
+Force: The term “Force” refers to the total collection of units that a given side has available. Players may control seperate Forces or share command of the same Force.
+Contract: A collection of negotiated terms for pay and rights and determines the Tracks/TouchPoints and conditions for battle.
+Intensity: The number of Tracks/TouchPoints in a contract.
+Month: The standard form tracking time within the campaign, Salaries and mantenance must be paid for each month, and the contact has a Base Pay to cover most or all of this amount or even a bonus on top. There may be one or more tracks/touchpoints each month.
+Track: A singular battle scenario (game session). The track determines the objectives, deployment, and setup of the battle. Each track has objectives, and mercenaries are paid combat bonuses for each track with highter bonuses for successfully completing the objectives.
+TouchPoint: An important milestone battle scenario. Identical to tracks, but while tracks are often random, TouchPoints are specific events that occur in the Contract. [In the 2024 Mercenaries version the term TouchPoint is no longer used and replaced by Track]
+Support Points: A representation of the funds and other assest the player has to maintain, transport, repair, purchase, or improve their mercenary company. [WarChest Points and Support Points are often interchangable. Technically WarChest Points x Scale (or as it was called in prior versions – Battlefield Force Multiplier) = Support Points. In the 2024 Mercenaries version the term WarChest Points is no longer used.]
+Scale: A factor used to represent the size of your force. All maintenance costs, transportation costs and combat pay are multiplied by the Scale. Scale 1: Mixed Lance. 1-2 Mechs and Support Forces Scale 2: Augmented Lance. 3-4 Mech and Support Forces Scale 3: Mixed Companyt. 5-8 Mechs and Support Forces Scale 4: Full Company. 8-12 Mechs and Support Forces [Scale was previously referred to as Base Force Size Multiplier]
+Reputation: A measure of a forces experience, and notoriety. Each force starts with a reputation of 1. Reputation and be used to assist in negotiating contracts.
+Base Pay: The amount of Support Points a contact provides per month. This is usually 500 SP (modified by contract negotiation and scale). [This mechanic is new to BattleTech Mercenaries 2024]
+Combat Pay: The amount of Support Points awarded after a Track/TouchPoint is completed. This is usually 500 SP (modified by contract negotiation and scale). [This mechanic is new to BattleTech Mercenaries 2024]
+Maintenance Costs: This amount covers the equipment maintenance and salaries for the force in a month. It is set at 500 SP x Scale. It can be offset by Support Rights in a contract. [This mechanic is new to BattleTech Mercenaries 2024]
+Transportation Costs: The cost required to travel from one system to another (regardless of distance). It is set at 300 SP x Scale. Optional: 50 SP (For the hire of a DropShip) + (50 SP x number of jumps). [This mechanic is new to BattleTech Mercenaries 2024]
+Repair Costs/Support Activities: The cost in SP to repair units, rearm, train units and create formations.
+BattleField Losses: The SP worth of units that have be truly destroyed or abandoned on the BattleField (to be salvaged by the opponent).
+Command Rights: Who is in command of the forces actions to complete a contract. Independent: Force can complete in contract in any reasonable way it deems appropriate. Liaison: A liaison is assigned to the force (with appropriate unit) and may provide suggestions/direction. House: The force is a separate and distinct combat command within the structure of a langer force and may be given direct orders via the chain of command in that force e.g. a house regiment Integrated: The force can be assigned, split and added to other forces as the employer sees fit. The Mercenary Commander does not retain any command rights.
+Support Rights: The % of SP that an employer will pay of the forces maintenance per month.
+Battle Support Rights: The % of SP that an employer will refund in BattleField Losses.
+Exchange Salvage Rights: A force has the option after a track to spend SP to “buy” any salvage in the battle.
+Salvage Rights: The % of SP value of the enemy salvaged units SP sale value that a unit can claim. These can either be in for form of SP (funds) or units. If the SP value doesn’t cover a unit, additional SP may be spent to purchase it.
+Chaos Campaign: Reading List
+All of the below references are for prior versions of Chaos Campaign Rules (in order of release)
+Total Chaos https://store.catalystgamelabs.com/products/battletech-total-chaos-pdf
+Campaign Operations https://store.catalystgamelabs.com/products/battletech-campaign-operations-pdf
+Chaos Campaign (Free PDF) http://bg.battletech.com/download/CAT35600_ChaosCampaign_Rulebook.pdf
+Chaos Campaign: Succession Wars (Free PDF) https://store.catalystgamelabs.com/products/battletech-chaos-campaign-succession-wars
+Battle of Tukayyid https://store.catalystgamelabs.com/products/battletech-battle-of-tukayyid
+BattleTech Mercenaries
+HotSpots: Hinterlands https://store.catalystgamelabs.com/products/battletech-hot-spots-hinterlands
+Also below are links link some of the Chaos Campaign Supplements that I have created:
+https://comstar.home.blog/2020/12/06/a-chaos-campaign-guide-to/
+https://comstar.home.blog/battletech-mercenary-company-3-0/
+https://comstar.home.blog/tracks/ https://comstar.home.blog/2021/07/10/a-chaos-campaign-guide-to-betrayal-of-ideas/
+https://comstar.home.blog/2022/07/31/a-chaos-campaign-guide-to-the-silver-hawk-irregulars/
+https://comstar.home.blog/2021/05/02/a-chaos-campaign-to-northwind/
+https://comstar.home.blog/2021/03/27/a-chaos-campaign-guide-to-operation-klondike/
+https://comstar.home.blog/2021/02/17/a-chaos-campaign-guide-to-the-war-of-3039/
+https://comstar.home.blog/2021/01/02/a-chaos-campaign-guide-to-the-arano-restoration/
+https://comstar.home.blog/2020/12/12/a-chaos-campaign-guide-to-barcelona/
+https://comstar.home.blog/2024/12/07/operation-eruptio/
+https://comstar.home.blog/2024/11/09/turning-points-betelgeuse/
+https://comstar.home.blog/2024/05/10/turning-point-booker/
+Campaign FlowChart
+Once Per Contract
+Negotiate the Contract
+Transportation Costs
+Once Per Month
+Maintenance Costs -Collect Base Pay
+Play Track(s)
+After Track Completion
+Collect Combat Pay
+Reputation
+Salvage
+Support Costs
+After Contract Completion
+Training Activities
+New Contract
+—-
+Contract Template
+Contract#:
+Employer:
+Intensity:
+Lore
+Location (Primary Terrain)
+Type of Action:
+Length of Contract:
+Base Pay:
+Support Rights:
+Transportation Rights:
+Salvage Rights:
+Command Rights
+Behind the Scenes:
+Track Table:
+Mapsheet
+Table:
+Command Complications Table:
+Unofficial FAQ
+If you have a question about Chaos Campaign, BattleTech: Mercenaries or Hotspots: Hiterlands please ask it and we’ll post answers here (in an unofficial capacity as Catalyst Demo Agents)
+SP Activity Cost Table (BT:M p. 30) (HS:H p. 30)
+There is a discrepancy between these two sources. I have merged the two as much as possible
+Support Activities
+Repair ‘Mechs Armor (no location at 0 Armor remaining) X = Tonnage/2 Repair
+‘Mechs Entire Armor X = Tonnage
+Repair ‘Mechs Internal Structure (no locations at 0 internal structure remaining) XX = Tonnage
+Repair ‘Mechs Entire Internal Structure XX = Tonnage x 2
+Repair ‘Mech Entire Internal Structure XX (Crippled) = Tonnage x 3
+Repair ‘Mech Entire Internal Structure XX (Destroyed) = Tonnage x 5 (Destroyed = Head distruction or Engine Destruction)
+Repair ‘Mech (Truly Destroyed) = Not possible
+Reconfigure OmniMech = Tonnage /4
+Purchase ‘Mech = Tonnage x 20
+Purchase ‘Mech (Clan/Mixed Technology) = Tonnage x30
+Selling a ‘Mech XXX = Tonnage x 10
+Selling a ‘Mech XXX (Clan/Mixed Technology) = Tonnage x 15
+Rearm Unit (per ton of ammunition) = 10
+Hire a new Regular MechWarrior XXXX= 100
+Hire a new Green MechWarrior XXXXX = 0
+Heal MechWarrior = 30 per Wounds box: 1 per month
+X Armor is restored only to locations that do not have internal structure damage
+XX ‘Mechs whoese center torso internal structure has been reduced to 0 cannot be repaired [they are Truly destroyed]. Paying this cost also repairs all critical hits.
+XXX A ‘Mech must be fully repaired before it can be sold.
+XXXX Does not come with their own ‘Mech; a new ‘Mech must be purchased pr salvaged separateky. New MechWarrior is Piloting: 5, Gunnery 4.
+XXXXX Green MechWarriors are Piloting: 6, Gunnery 5
+Personnel Training Activities
+MechWarrior increases:
+Piloting:
+6 –> 3 = 25 (Or any higher skill)
+5 –> 4 = 50
+4 –> 3 = 100
+3 –> 2 = 200
+2 –> 1 = 400
+1 –> 0 = 800
+AS Skill:
+6 –> 3 = 50 (Or any higher skill)
+5 –> 4 = 125
+4 –> 3 = 250
+3 –> 2 = 500
+2 –> 1 = 1000
+1 –> 0 = 1500
+Special Piloting Ability = SPA Point Cost x 200
+Force Training Activities:
+Create a new Formation = 10 per unit in base formation type (e.g 4 Inner Sphere Lance, 5 Clan Star, 6 ComStar Level II)
+Change an Existing Formation = 5 per unit in base formation type (e.g 4 Inner Sphere Lance, 5 Clan Star, 6 ComStar Level II)
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like Loading...
+Related
+Tags: battletech Categories: Chaos Campaign
+Leave a Reply Cancel reply
+Name
+Email
+Website
+Δ
+Published by Stuart Marsh
+View all posts by Stuart Marsh
+Post navigation
+Previous Operation Eruptio
+Next A Chaos Campaign guide to Contracts (IlClan)
+Follow ComStar on WordPress.com
+Follow Us
+Facebook
+Categories
+Categories
+Select Category
+AlphaStrike
+Battle Report
+BattleReview
+BattleTech: Mercenary Company
+Campaign Operations
+Chaos Campaign
+Era Report
+Faction guide
+Fiction
+Force Building
+Gallery
+House Rules
+How to…
+Ilclan
+MegaMek
+Mercenaries
+Narrative Event
+Online
+Operation
+Rules
+Scenarios
+Tactics
+The Battle of Tukayyid
+Timelines
+Tools
+Touring the Stars
+Tournament
+TRO
+Turning Point
+Uncategorized
+Category Cloud
+AlphaStrike Battle Report BattleReview BattleTech: Mercenary Company Campaign Operations Chaos Campaign Era Report Faction guide Fiction Force Building Gallery House Rules How to... Ilclan MegaMek Mercenaries Narrative Event Online Operation Rules Scenarios Tactics The Battle of Tukayyid Timelines Tools Touring the Stars Tournament TRO Turning Point Uncategorized
+Strategos Level 3
+Strategos Level 3
+Create a free website or blog at WordPress.com.
+Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here:
+Cookie Policy
+Comment
+Reblog
+Subscribe
+Subscribed
+ComStar
+Sign me up
+Have a WordPress.com account? Log in now.
+ComStar
+Copy shortlink
+View post in Reader
+Manage subscriptions Sign up Log in
+Report this content
+Collapse this bar
+%d
+Create your own website, free on WordPress.com. Create your own website.
+Start free

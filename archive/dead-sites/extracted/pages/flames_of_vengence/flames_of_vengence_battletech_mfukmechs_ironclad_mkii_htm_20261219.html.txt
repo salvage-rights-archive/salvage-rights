@@ -1,0 +1,225 @@
+SOURCE: http://flames-of-vengence.co.uk:80/Battletech/MFUKMechs/IRONCLAD%20MKII.htm
+WAYBACK CAPTURE: 20030125021301
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_ironclad_mkii_htm_20261219.html
+TITLE: IRONCLAD MKII
+
+BattleMech Technical Readout
+Type/Model: |
+IRONCLAD MKII |
+Tech: |
+Inner Sphere / 3050 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+85 tons |
+Chassis: |
+Endo Steel |
+Power Plant: |
+255 Strand Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+None |
+Jump Capacity: |
+0 meters |
+Armor Type: |
+Standard |
+Armament:
+2 Gauss Rifles
+2 Medium Pulse Lasers
+2 Medium Lasers
+1 Flamer
+1 Guardian ECM
+1 C³ Slave Unit
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+IRONCLAD MKII |
+Mass: |
+85 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+130 pts Endo Steel |
+14 |
+4.50 |
+(Endo Steel Loc: 5 LT, 5 RT, 2 LL, 2 RL)
+Engine: |
+255 |
+6 |
+13.00 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+0 |
+|
+|
+Heat Sinks: |
+10 Double [20] |
+0 |
+.00 |
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA, R: Sh+UA+LA |
+14 |
+.00 |
+Armor Factor: |
+240 pts Standard |
+0 |
+15.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+27 |
+37 |
+|
+Center Torso (Rear): |
+|
+10 |
+|
+L/R Side Torso: |
+18 |
+27/27 |
+|
+L/R Side Torso (Rear): |
+|
+9/9 |
+|
+L/R Arm: |
+14 |
+26/26 |
+|
+L/R Leg: |
+18 |
+30/30 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Gauss Rifle |
+RA |
+1 |
+48 |
+13 |
+21.00 |
+(Ammo Loc: 1 LA, 1 RA, 2 LT, 2 RT)
+1 Medium Pulse Laser |
+RA |
+4 |
+|
+1 |
+2.00 |
+1 Gauss Rifle |
+LA |
+1 |
+|
+7 |
+15.00 |
+1 Medium Pulse Laser |
+LA |
+4 |
+|
+1 |
+2.00 |
+1 Medium Laser |
+RT |
+3 |
+|
+1 |
+1.00 |
+1 Medium Laser |
+LT |
+3 |
+|
+1 |
+1.00 |
+1 Flamer |
+LT |
+3 |
+|
+1 |
+1.00 |
+1 Guardian ECM |
+CT |
+0 |
+|
+2 |
+1.50 |
+1 C³ Slave Unit |
+HD |
+0 |
+|
+1 |
+1.00 |
+CASE Equipment: |
+LT RT |
+|
+|
+2 |
+1.00 |
+TOTALS: |
+|
+19 |
+|
+73 |
+85.00 |
+Crits & Tons Left: |
+|
+|
+|
+5 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+8,960,475 C-Bills |
+Battle Value: |
+2,012 (+293 for C³) |
+Cost per BV: |
+4,453.52 |
+Weapon Value: |
+2,489 / 2,489 (Ratio = 1.24 / 1.24) |
+Damage Factors:     |
+SRDmg = 39; MRDmg = 23; LRDmg = 14 |
+BattleForce2: |
+MP: 3,    Armor/Structure: 6/7 |
+|
+Damage PB/M/L: 6/5/3,    Overheat: 0 |
+|
+Class: MA,    Point Value: 20 |
+|
+Specials: ecm, c3s |

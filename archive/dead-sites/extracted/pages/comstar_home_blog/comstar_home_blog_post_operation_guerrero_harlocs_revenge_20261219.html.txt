@@ -1,0 +1,230 @@
+SOURCE: https://comstar.home.blog/2021/08/24/operation-guerrero-harlocs-revenge/
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_post_operation_guerrero_harlocs_revenge_20261219.html
+TITLE: Operation GUERRERO – Harloc’s Revenge – ComStar
+
+Skip to content
+ComStar
+BattleTech A Game of Armoured Combat
+Menu
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Operation GUERRERO – Harloc’s Revenge
+Posted on August 24, 2021 December 27, 2021 by Stuart Marsh
+Historical Note
+In September 3057, Thomas Marik ordered the Free Worlds League Militia to attack several worlds controlled by the Federated Commonwealth in the Sarna March. This action was taken in direct response to the duplicitous plot to replace the much beloved and innocent Joshua Marik with a child double to cover his death at the hands of the incompetent medical staff at the NAIS. As part of a insidious scheme, the dastardly Prince Victor Steiner-Davion had promised to use the advanced medicine of the NAIS to cure Joshua of his rare Leukemia, in return for war materials to cover gaps in the House Davions economy.
+Thomas Marik (Sarna.net)
+Our great and glorious Chancellor Sun-Tzu Liao, in support of Thomas Marik against this evil Davion machination, pledged his full support for Thomas Marik and launched a simultaneous assault on several of the worlds rightfully owned by the Capellan Confederation, which had fallen to the boot of the Davion war machine in the 4th Succession War. He even, in an act of great diplomacy, persuaded Princess Katherine Steiner-Davion or her brothers betrayal. In response announced the formation of the Lyran Alliance and issued a recall to all troops loyal to House Steiner to return to Steiner space and signed a peace treaty with the Capellan Confederation and Free Worlds League, allowing the Capellan Confederation to take the first step in the reformation of the Star League.
+Sun Tzu Liao (Sarna.net)
+The freedom fighters of the Zhanzeng de Guang had struck the first blow for justice in 3056, attacking the oppressive police and military units on Aldebaran, Gan Singh, Zurich, and Styk.
+Our most honored and elite Warrior Houses liberated Liao, without the need for a shot to be fired, as the cowardly Davion backed Sarna Militia surrendered. At the same time, the Zhanzeng de Guang took control of Zurich, overthrowing the existing pro-Davion government.
+Our glorious Chancellor Sun Tzu Liao then ordered the invasion of nine worlds in the Sarna March held by Davion forces, while the friendly forces of House Steiner relocated to the newly formed Lyran Alliance, refusing to take part in any unjust conflicts.
+As part of the invasion force a Mercenary Regiment, the Harloc Raiders, struck the world of Second Try.
+An Official History of the InnerSphere, Professor Ah Lam Wang, Capellan State Historical Services.
+Sarna March borders in 3052
+Harloc’s Return
+Situation
+Foxtrot Uniform Air Base
+Second Try
+Sarna March
+5 October 3057
+Jumping to a pirate point, Harloc’s raiders gained strategic surprise over the FedCom forces on Second Chance.
+Harloc’s Raiders struck a several key points on Second Try, the most important was Foxtrot Airbase, which was attacked by 1st Battalion, commanded by Zhong-shao Man De Dan, supported by two trios of AeroSpace fighters from Harloc’s Corsairs. The Raiders also utilized Leopard Class Aerodyne drop ships for rapid insertion of BattleMech lances into battle using the dangerous combat drop maneuver.
+The pro-Davion 8th FedCom Regimental Combat Team “The Katzbalger” were stationed on Second Try, under the command of Hauptmann General Mitchell Weintraub. Katherine Steiner ordered the 1st and 2nd Battalions to report to the Clan Front after concerns about Clan Jade Falcons movements, but also to secure their support. The 3rd Battalion was commanded by a pro-Davion loyalist, Major Michael Burger.
+The Foxtrot air base had a significant number of Anti-Aircraft defences, and always had 2 fighters on hot standby. The other fighters would however take time to launch. The Harloc Raiders timed their assault just right, to attack after four of the fighters had returned from a training exercise and were positioned at the refueling stations. The Harloc Corsairs had that dangerous task of flying into the Anti-Air defences to hit the refueling stations, hoping the explosions would destroy the Davion fighters.
+Game Setup
+This scenario is designed to make use of advanced rules and will require:
+Total War
+TacOps (Advanced Rules and Equipment)
+Strategic Operations (Advanced AeroSpace)
+Campaign Ops
+This scenario requires at least 4 maps (or 2 BattleMats) (Although this can be played on a lager area). The north 2 maps should be rolling hills or similar, but may also include a small number of Level 1 CF15 Light civilian buildings.
+The southern 2 maps should be the airfield. For this you can use the new Desert Airbase maps from Catalyst or the HexTech Airbase from Thunderhead Studios ( www.steelwarrirostudios.com ).
+Air and SpacePort by Thunderhead Studios
+The southern map should include two refueling stations. Each refueling station has three adjacent 1 hex refueling tanks which are Medium CF 40 and explode on destruction with an AOE blast of 50 [0]/40 [1]/30 [2]/ 20 [3]/10 [4] damage in 5 point groups. Destroying 1 fuel tank will cause a catastrophic chain reaction which also destroys any adjacent fuel tanks.
+The southern map should also include one hex (which could be of a larger building) designated as the aircraft control tower.
+The southern map should also include three buildings designated as BattleMech Hangers.
+62×64 Hex Map of Second Try for MegaMek
+MegMek .Board file https://1drv.ms/u/s!Asv8Dn0xvFQPisJwJikpqmMGFGnmPA?e=fhVxo2
+AeroBase from Map Pack: Deserts (To be released)
+Force Construction
+Each force should consist of a 36000 BV Company broken down as follows:
+A Company of exactly 12 BattleMechs (maximum of 18,000 BV)
+A Company of 12-16 Vehicles, including up to 4 Artillery Pieces (Long Tom, Sniper or Thumper units). Note Arrow IV capable units may also be used in addition to this.
+A Company of Infantry, including infantry carrying vehicles. Enough Vehicles should be included to carry any Jump or Foot platoons. Motorised or Mechanised Infantry do not require transport.
+6 AeroSpace Fighters (No more than 6000 BV) with Regular Training (and one Lt with Veteran). These fighters may also select bombs.
+Each Company will have one overall commander (For the BattleMech Company this is Davion – Major Michael Burger, Capellan – Zhong-shao Man De Dan) who has an Elite level of training. Each Lance should have a Lieutenant/Sang-Wei with a Veteran level of training. Other forces should have a Regular level of training.
+Special Pilot Abilities
+Each BattleMech Force Command (Davion – Major Michael Burger, Capellan – Zhong-shao Man De Dan) may be given 2 1pt SPA’s and one 2 pt SPA (Campaign Ops). Each BattleMech Force Lt (Veteran) may be give 1 x 1pt SPA.
+Attacker (Harloc Raiders)
+The Harloc Raiders forces enter the battlefield before turn 1, after the Defender has deployed, from the northern map edge.
+The Raiders may elect to Combat Drop from a Leopard Dropship from altitude 1-3) up to one Lance of BattleMechs anywhere on the battlefield (Either using the simplified rules in the BMM or the full StratOps rules.).
+Harloc Raiders 1st Battalion
+Commanding Officer : Zhong-shao Man De Dan
+Experience Rating: Regular
+Upgrade rating/Tech Level: C. A maximum of 50% of units in each Company are ungraded to Standard/Star League) Technology.
+Composition: 1 BattleMech Company, 1 Vehicle Company, 1 Infantry Company, 1 Squadron of Aerospace Fighters
+Notes: BattleMechs in this force must be chosen from the FWLM RAT/MUL. Forces can also include FWLM Battle Armour.
+The Harloc Raiders were raised in 3053 on Harlock when Thomas Marik gifted a Battalion of FWLM BattleMechs to the Capellan Confederation as part of Isis Mariks dowery. They served with distinction but in 3054 were discovered in a “Black-Op” to capture renegade Capellan Forces on the Free Worlds League planet of Hassad. This caused a diplomatic incident (both due to the fact a Marik world was harbouring dissidents from the Free-Capella movement and that Capellan Forces had crossed a border without permission). Both Thomas Marik and Sun-Tzu Liao both wanted to deal with quietly with as little loss of face as possible, but there had to be a publicly seen consequence. The solution was to de-roll the Regiment to become a Mercenary Command, but with the secret agreement that they were to return to the CCAF when requested.
+For the next four years Harloc Raiders served in a variety of Mercenary contracts but finally in August 3057 were recalled to duty with the CCAF in preparation for Operation GUERRERO. There payment for success would not only be a return to favoured status (as with other regiments such as the McCarrons Armored Cavalry) but also an award of the world of Second Try as their own homeworld and fiefdom.
+Harloc Raiders Anubis (by MadDog on CamoSpecs.com)
+Defender (8Th FedCom RCT)
+Two lances of BattleMechs are required to start in any adjacent hex to a BattleMech Hanger as they have just deployed).
+The Vehicle and Infantry Companies can deploy anywhere of the southern map sheets.
+The Defender should place six infantry bunkers (1 Hex, Level 1, 120 CF, Hardened) on the southern mapsheet and may have infantry stationed in these.
+The Defender should place six anti-aitcraft turrets (1 Hex, Level 2, 120CF, Hardened, Gun Emplacements) with turret mounted AC-5s (each with 1 tons of Regular and 2 Tons of Flack ammunition)
+Any non-motorised/mechanised infantry deployed by the defender may be considered a hidden unit.
+8th FedCom RCT 3rd Battalion
+Commanding Officer : Major Michael Burger
+Experience Rating: Regular
+Upgrade rating/Tech Level: C. A maximum of 50% of units in each Company are ungraded to Standard/Star League) Technology.
+Composition: 1 BattleMech Company, 1 Vehicle Company, 1 Infantry Company, 1 Squadron of Aerospace Fighters
+Notes: BattleMechs in this force must be chosen from the Federated Suns RAT/MUL. Forces can also include FWLM Battle Armour.
+The Regimental Combat Team concept was first created in 3041 as a way of integrating the forces of the Lyran Commonwealth and Federated Suns. Unfortunately it failed and division inside these new FCT was all too common.
+The command of the 8th FedCom RCT was given to a staunch Lyran supported of noble birth, Hauptmann General Mitchell Weintraub. Weintraub was a staunch supported of Katherine Steiner and made no secret of this. He ensured that the 1st and 2nd Battalion were staffed with like minded personnel and even ensure that all BattleMechs of a Lyran design were placed in those regiments. The 3rd Battalion was commanded by the pro-Davion supporter Major Michael Burger. All Devionist trouble makers were sent to this Battalion as well as any inferior Davion BattleMechs. Despite this the 3rd Battalion became an effective and skilled fighting force.
+In 3049 the 8t FedCom RCT was sent to garrison Second Try in the Sarna March. Hauptmann General Mitchell Weintraub saw this backwater assignment as a snub to his unit and although his vocal anti Davion sentiment was noted by his superiors, he was protected and supported by those in the chain of command with Lyran loyalties.
+In August 3057 Katherine Steiner issued orders for the 1st and 2nd Battalions to redeploy to the newly formed Lyran Alliance as part of her arrangement with Thomas Marik and Sun-Tzu Liao. The Davion loyalist 3rd Battalion was left to garrison Second Try with the fact that they may come under Capellan attack kept from its commander, Major Michael Burger.
+8th FedCom RCT Salamander (by Jal Phoenix on CampSpec.com)
+WarChest
+Track Cost: 300
+Optional Bonuses:
+Combat Drop (+200) (Defender Only): The Attacking forces may combat drop 1 lance of BattleMechs from a Leopard AeroDyne DropShip during any turn of their choice (either using the BMM or CampOp rules).
+Grounded (+200) (Defender Only): The Attacking forces must place four of their Aerospace fighters on the ground next to the fuel tanks (2 next to each refueling station). These AeroSpace fighters are not ready for flight until the end of turn 6.
+Anti-Aircraft Defense (+200) (Attacker Only): The Defending Force has 6 x 1 Hex, Level 2, Hardened Gun Emplacements with 2 AC/5’s with 5 tons of regular ammo and 5 tons of flack ammo.
+Infantry bunkers (+200) (Attacker Only): The Defending Force has 6 x 1 Hex, Level 1, Hardened Infantry bunkers.
+Objectives
+Wound them! (+100)  Cripple or Destroy 25% of the opponent’s forces BattleMechs.
+Destroy them! (+100)  Cripple or Destroy 50% of the opponent’s forces BattleMechs.
+Hammer them! (+100)  Cripple or Destroy 75% of the opponent’s forces BattleMechs.
+Head Hunter (+100)  Cripple or Destroy the opposing commander.
+Control The Tower (+100) Have more infantry in the air control tower that the opponent. (Each BA suit counts as 7 troops)
+Secure The Tower (+100) The opponent has no opposing infantry troops in the tower.
+Air Superiority (+200) Destroy all opposing aerospace fighters.
+Special Rules
+Forced Withdrawal is in effect.
+Anti-Aircraft defences. If the Attacker has an infantry unit on top of or next to an anti-aircraft tower, they may forgo their normal Weapon Attack and instead breach the tower and kill the crew (disabling the tower).
+The game ends when 75% of the opposing BattleMechs have been destroyed (or with a turn limit decided by the payers).
+AeroSpace: Players may choose to use the full Total Warfare AeroSpace rules, or may elect to use the more abstract StratOps rules.
+Command Initiative: While in a non-crippled state, the Force Commander gives a +2 to Intiave rolls.
+Chaos Campaign
+This scenario can be used as a track/touchpoint as part of a Planetary Invasion Chaos Campaign. If used as a stand alone scenario, ignore all reference to WarChest Points and consider all the Options to be in play.
+Sarna March post Operation GUERRERO
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like Loading...
+Related
+Tags: Capellan Confederation , Federated Commonwealth , Second Chance Categories: Chaos Campaign , Scenarios
+Leave a Reply Cancel reply
+Name
+Email
+Website
+Δ
+Published by Stuart Marsh
+View all posts by Stuart Marsh
+Post navigation
+Previous BattleTech World Wide Event 2020
+Next Operation BULLDOG
+Follow ComStar on WordPress.com
+Follow Us
+Facebook
+Categories
+Categories
+Select Category
+AlphaStrike
+Battle Report
+BattleReview
+BattleTech: Mercenary Company
+Campaign Operations
+Chaos Campaign
+Era Report
+Faction guide
+Fiction
+Force Building
+Gallery
+House Rules
+How to…
+Ilclan
+MegaMek
+Mercenaries
+Narrative Event
+Online
+Operation
+Rules
+Scenarios
+Tactics
+The Battle of Tukayyid
+Timelines
+Tools
+Touring the Stars
+Tournament
+TRO
+Turning Point
+Uncategorized
+Category Cloud
+AlphaStrike Battle Report BattleReview BattleTech: Mercenary Company Campaign Operations Chaos Campaign Era Report Faction guide Fiction Force Building Gallery House Rules How to... Ilclan MegaMek Mercenaries Narrative Event Online Operation Rules Scenarios Tactics The Battle of Tukayyid Timelines Tools Touring the Stars Tournament TRO Turning Point Uncategorized
+Strategos Level 3
+Strategos Level 3
+Blog at WordPress.com.
+Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here:
+Cookie Policy
+Comment
+Reblog
+Subscribe
+Subscribed
+ComStar
+Sign me up
+Have a WordPress.com account? Log in now.
+ComStar
+Copy shortlink
+View post in Reader
+Manage subscriptions Sign up Log in
+Report this content
+Collapse this bar
+Loading Comments...
+Write a Comment...
+Email (Required)
+Name (Required)
+Website
+%d
+Create your own website, free on WordPress.com. Create your own website.
+Start free

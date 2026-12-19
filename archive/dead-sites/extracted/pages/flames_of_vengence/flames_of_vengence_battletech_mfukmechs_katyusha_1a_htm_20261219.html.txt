@@ -1,0 +1,217 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/MFUKMechs/KATYUSHA%201A.htm
+WAYBACK CAPTURE: 20030502071435
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_mfukmechs_katyusha_1a_htm_20261219.html
+TITLE: KATYUSHA 1A
+
+BattleMech Technical Readout
+Type/Model: |
+KATYUSHA 1A |
+Tech: |
+Inner Sphere / 3055 |
+Config: |
+Biped BattleMech |
+Rules: |
+Level 2, Standard design |
+|
+|
+Mass: |
+100 tons |
+Chassis: |
+Standard |
+Power Plant: |
+300 Vlar XL Fusion |
+Walking Speed: |
+32.4 km/h |
+Maximum Speed: |
+54.0 km/h |
+Jump Jets: |
+3 Standard Jump Jets |
+Jump Capacity: |
+90 meters |
+Armor Type: |
+Standard |
+Armament:
+7 Medium Pulse Lasers
+2 MRM 40s
+1 C³ Slave Unit
+Manufacturer:    (Unknown)
+Location:    (Unknown)
+Communications System:    (Unknown)
+Targeting & Tracking System: (Unknown)
+Type/Model: |
+KATYUSHA 1A |
+Mass: |
+100 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+152 pts Standard |
+0 |
+10.00 |
+Engine: |
+300 XL |
+12 |
+9.50 |
+Walking MP: |
+3 |
+|
+|
+Running MP: |
+5 |
+|
+|
+Jumping MP: |
+3 |
+|
+|
+Heat Sinks: |
+16 Double [32] |
+12 |
+6.00 |
+(Heat Sink Loc: 2 LA, 2 RA)
+Gyro: |
+|
+4 |
+3.00 |
+Cockpit, Life Support, Sensors: |
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+304 pts Standard |
+0 |
+19.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+31 |
+46 |
+|
+Center Torso (Rear): |
+|
+15 |
+|
+L/R Side Torso: |
+21 |
+30/30 |
+|
+L/R Side Torso (Rear): |
+|
+12/12 |
+|
+L/R Arm: |
+17 |
+34/34 |
+|
+L/R Leg: |
+21 |
+41/41 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+2 Medium Pulse Lasers |
+RA |
+8 |
+|
+2 |
+4.00 |
+2 Medium Pulse Lasers |
+LA |
+8 |
+|
+2 |
+4.00 |
+1 MRM 40 |
+RT |
+12 |
+24 |
+11 |
+16.00 |
+(Ammo Loc: 2 LT, 2 RT)
+1 MRM 40 |
+LT |
+12 |
+|
+7 |
+12.00 |
+1 Medium Pulse Laser |
+CT |
+4 |
+|
+1 |
+2.00 |
+1 C³ Slave Unit |
+HD |
+0 |
+|
+1 |
+1.00 |
+1 Medium Pulse Laser |
+LL |
+4 |
+|
+1 |
+2.00 |
+1 Medium Pulse Laser |
+RL |
+4 |
+|
+1 |
+2.00 |
+3 Standard Jump Jets: |
+|
+|
+|
+3 |
+6.00 |
+(Jump Jet Loc: 1 CT, 1 LL, 1 RL)
+TOTALS: |
+|
+52 |
+|
+78 |
+99.50 |
+Crits & Tons Left: |
+|
+|
+|
+0 |
+.50 |
+Calculated Factors: |
+Total Cost: |
+23,124,000 C-Bills |
+Battle Value: |
+1,723 (+274 for C³) |
+Cost per BV: |
+13,420.78 |
+Weapon Value: |
+2,491 / 2,491 (Ratio = 1.45 / 1.45) |
+Damage Factors:     |
+SRDmg = 46; MRDmg = 16; LRDmg = 2 |
+BattleForce2: |
+MP: 3J,    Armor/Structure: 8/4 |
+|
+Damage PB/M/L: 7/4/-,    Overheat: 4 |
+|
+Class: MA,    Point Value: 17 |
+|
+Specials: c3s |

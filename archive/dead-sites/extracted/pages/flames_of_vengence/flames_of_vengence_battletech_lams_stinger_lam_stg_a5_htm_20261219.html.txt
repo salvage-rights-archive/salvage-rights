@@ -1,0 +1,187 @@
+SOURCE: http://www.flames-of-vengence.co.uk:80/Battletech/LAMs/Stinger%20LAM%20STG-A5.htm
+WAYBACK CAPTURE: 20030728190458
+FILE: pages/flames_of_vengence/flames_of_vengence_battletech_lams_stinger_lam_stg_a5_htm_20261219.html
+TITLE: Flames of Vengence: Battletech/Lams/Stinger Lam Stg A5
+
+BattleMech Technical Readout
+Type/Model: |
+Stinger LAM STG-A5 |
+Tech: |
+Inner Sphere / 3025 |
+Config: |
+Land Air BattleMech |
+Rules: |
+Level 3, Standard design |
+|
+|
+Mass: |
+30 tons |
+Chassis: |
+LexaTech 300 Standard |
+Power Plant: |
+180 GM Fusion |
+Walking Speed: |
+64.8 km/h |
+Maximum Speed: |
+97.2 km/h |
+Jump Jets: |
+6 Standard Jump Jets |
+Jump Capacity:    |
+180 meters |
+Armor Type: |
+Riese-100 Standard |
+Armament:
+3 Magna Mk II Medium Lasers
+Manufacturer:    LexaTech Industries
+Communications System:    O/P 900
+Targeting & Tracking System: O/P LAMTRACK 50
+Type/Model: |
+Stinger LAM STG-A5 |
+Mass: |
+30 tons |
+Equipment: |
+|
+Crits |
+Mass |
+Internal Structure: |
+51 pts Standard |
+0 |
+3.00 |
+Engine: |
+180 |
+6 |
+7.00 |
+Walking MP: |
+6 |
+|
+|
+Running MP: |
+9 |
+|
+|
+Jumping MP: |
+6 [18] |
+|
+|
+Heat Sinks: |
+11 Single |
+4 |
+1.00 |
+(Heat Sink Loc: 2 LL, 2 RL)
+Gyro: |
+|
+4 |
+2.00 |
+Cockpit, Life Support, Sensors:
+5 |
+3.00 |
+Actuators: |
+L: Sh+UA+LA+H, R: Sh+UA+LA+H |
+16 |
+.00 |
+Armor Factor: |
+80 pts Standard |
+0 |
+5.00 |
+|
+|
+Internal |
+Armor |
+|
+|
+Structure |
+Value |
+|
+Head: |
+3 |
+9 |
+|
+Center Torso: |
+10 |
+12 |
+|
+Center Torso (Rear): |
+|
+3 |
+|
+L/R Side Torso: |
+7 |
+9/9 |
+|
+L/R Side Torso (Rear): |
+|
+3/3 |
+|
+L/R Arm: |
+5 |
+6/6 |
+|
+L/R Leg: |
+7 |
+10/10 |
+Weapons & Equipment: |
+Loc |
+Heat |
+Ammo |
+Crits |
+Mass |
+1 Medium Laser |
+RA |
+3 |
+|
+1 |
+1.00 |
+1 Medium Laser |
+LA |
+3 |
+|
+1 |
+1.00 |
+1 Medium Laser |
+HD |
+3 |
+|
+1 |
+1.00 |
+6 Standard Jump Jets: |
+HD |
+|
+|
+6 |
+3.00 |
+(Jump Jet Loc: 2 LT, 2 RT, 2 CT)
+6 Standard Jump Jets:LAM Conversion Equipment: |
+HD |
+|
+|
+0 |
+3.00 |
+TOTALS: |
+|
+9 |
+|
+44 |
+30.00 |
+Crits & Tons Left: |
+|
+|
+|
+34 |
+.00 |
+Calculated Factors: |
+Total Cost: |
+4,017,195 C-Bills |
+Battle Value: |
+1,049 |
+Cost per BV: |
+3,829.55 |
+Weapon Value: |
+295 / 295 (Ratio = .28 / .28) |
+Damage Factors:    |
+SRDmg = 11; MRDmg = 2; LRDmg = 0 |
+BattleForce2: |
+MP: 6J,   Armor/Structure: 2/3 |
+|
+Damage PB/M/L: 2/2/-,   Overheat: 0 |
+|
+Class: ML,   Point Value: 11 |

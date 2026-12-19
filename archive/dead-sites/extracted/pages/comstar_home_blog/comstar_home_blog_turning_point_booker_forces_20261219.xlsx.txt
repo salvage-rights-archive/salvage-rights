@@ -1,0 +1,640 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2024/05/turning-point-booker-forces.xlsx
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_turning_point_booker_forces_20261219.xlsx
+TITLE: turning-point-booker-forces.xlsx
+
+[Workbook sheets: Template MAF, Template MHAF, MHAF Legio VI Prima, MHAF Legio VI Tertia, MHAF Legio VI Quinta, 1st Canopian Brigade 1 Bat, 1st Canopian Brigade 2 Bat, Gabrielle's Pride Cmd Company, Gabrielle's Pride 1 Bat, Gabrielle's Pride 2 Bat, Gabrielle's Pride 3 Bat, Gabrielle's Pride AF Wing, Gabrielle's Pride Artillery, Skills]
+
+[Sheet: Template MAF]
+1st Company | Medium Lance | Type | Class | Unit | Rank | P | G | Name | Notes |  |  | Force | Veteran
+ |  | BattleMech |  | 11 | 3 | 3 | 3 |  |  |  |  |  | 
+ |  | BattleMech |  | 13 | 0 | 5 | 3 |  |  |  |  |  | 
+ |  | BattleMech |  | 14 | 0 | 5 | 4 |  |  |  |  |  | 
+ |  | BattleMech |  | 16 | 0 | 5 | 4 |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | Name | Notes |  |  |  | 
+ |  | BattleMech |  | 7 | 1 | 4 | 4 |  |  |  |  |  | 
+ |  | BattleMech |  | 11 | 0 | 6 | 3 |  |  |  |  |  | 
+ |  | BattleMech |  | 6 | 0 | 5 | 3 |  |  |  |  |  | 
+ |  | BattleMech |  | 9 | 0 | 5 | 3 |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | Name | Notes |  |  |  | 
+ |  | BattleMech |  | 8 | 1 | 5 | 4 |  |  |  |  |  | 
+ |  | BattleMech |  | 12 | 0 | 5 | 4 |  |  |  |  |  | 
+ |  | BattleMech |  | 9 | 0 | 6 | 4 |  |  |  |  |  | 
+ |  | BattleMech |  | 6 | 0 | 4 | 4 |  |  |  |  |  | 
+2nd Company | Medium Lance | Type | Class | Unit | Rank | P | G | Name | Notes |  |  |  | 
+ |  | BattleMech |  | 12 | 2 | 5 | 3 |  |  |  |  |  | 
+ |  | BattleMech |  | 11 | 0 | 6 | 4 |  |  |  |  |  | 
+ |  | BattleMech |  | 10 | 0 | 5 | 4 |  |  |  |  |  | 
+ |  | BattleMech |  | 11 | 0 | 4 | 3 |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | Name | Notes |  |  |  | 
+ |  | BattleMech |  | 10 | 1 | 5 | 3 |  |  |  |  |  | 
+ |  | BattleMech |  | 9 | 0 | 6 | 3 |  |  |  |  |  | 
+ |  | BattleMech |  | 7 | 0 | 6 | 4 |  |  |  |  |  | 
+ |  | BattleMech |  | 14 | 0 | 4 | 4 |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | Name | Notes |  |  |  | 
+ |  | BattleMech |  | 8 | 1 | 6 | 3 |  |  |  |  |  | 
+ |  | BattleMech |  | 11 | 0 | 6 | 3 |  |  |  |  |  | 
+ |  | BattleMech |  | 10 | 0 | 6 | 3 |  |  |  |  |  | 
+ |  | BattleMech |  | 6 | 0 | 5 | 4 |  |  |  |  |  | 
+3rd Company | Medium Lance | Type | Class | Unit | Rank | P | G | Name | Notes |  |  |  | 
+ |  | BattleMech |  | 13 | 2 | 4 | 3 |  |  |  |  |  | 
+ |  | BattleMech |  | 10 | 0 | 4 | 3 |  |  |  |  |  | 
+ |  | BattleMech |  | 9 | 0 | 6 | 4 |  |  |  |  |  | 
+ |  | BattleMech |  | 9 | 0 | 5 | 3 |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | Name | Notes |  |  |  | 
+ |  | BattleMech |  | 9 | 1 | 4 | 3 |  |  |  |  |  | 
+ |  | BattleMech |  | 11 | 0 | 6 | 4 |  |  |  |  |  | 
+ |  | BattleMech |  | 10 | 0 | 5 | 4 |  |  |  |  |  | 
+ |  | BattleMech |  | 15 | 0 | 5 | 4 |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | Name | Notes |  |  |  | 
+ |  | BattleMech |  | 14 | 1 | 5 | 4 |  |  |  |  |  | 
+ |  | BattleMech |  | 10 | 0 | 5 | 3 |  |  |  |  |  | 
+ |  | BattleMech |  | 15 | 0 | 4 | 3 |  |  |  |  |  | 
+ |  | BattleMech |  | 11 | 0 | 6 | 3 |  |  |  |  |  | 
+
+[Sheet: Template MHAF]
+1st Maniple | Century | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  |  |  | 13 | 4 | 3 | 3 |  |  | 
+ |  |  |  | 9 | 0 | 4 | 3 |  |  | 
+ |  |  |  | 10 | 0 | 4 | 2 |  |  | 
+ |  |  |  | 9 | 0 | 4 | 3 |  |  | 
+ |  |  |  | 13 | 0 | 4 | 2 |  |  | 
+ | Century | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  |  |  | 9 | 1 | 3 | 3 |  |  | 
+ |  |  |  | 11 | 0 | 4 | 3 |  |  | 
+ |  |  |  | 12 | 0 | 3 | 3 |  |  | 
+ |  |  |  | 14 | 0 | 4 | 2 |  |  | 
+ |  |  |  | 13 | 0 | 4 | 2 |  |  | 
+1st Maniple | Century | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  |  |  | 13 | 2 | 3 | 3 |  |  | 
+ |  |  |  | 6 | 0 | 3 | 3 |  |  | 
+ |  |  |  | 9 | 0 | 3 | 2 |  |  | 
+ |  |  |  | 13 | 0 | 4 | 2 |  |  | 
+ |  |  |  | 13 | 0 | 3 | 2 |  |  | 
+ | Century | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  |  |  | 5 | 1 | 3 | 2 |  |  | 
+ |  |  |  | 6 | 0 | 3 | 2 |  |  | 
+ |  |  |  | 12 | 0 | 3 | 3 |  |  | 
+ |  |  |  | 10 | 0 | 3 | 3 |  |  | 
+ |  |  |  | 8 | 0 | 4 | 2 |  |  | 
+1st Maniple | Century | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  |  |  | 17 | 2 | 3 | 2 |  |  | 
+ |  |  |  | 10 | 0 | 3 | 3 |  |  | 
+ |  |  |  | 11 | 0 | 4 | 2 |  |  | 
+ |  |  |  | 9 | 0 | 3 | 2 |  |  | 
+ |  |  |  | 12 | 0 | 4 | 2 |  |  | 
+ | Century | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  |  |  | 9 | 1 | 4 | 2 |  |  | 
+ |  |  |  | 12 | 0 | 4 | 2 |  |  | 
+ |  |  |  | 9 | 0 | 3 | 2 |  |  | 
+ |  |  |  | 9 | 0 | 3 | 3 |  |  | 
+ |  |  |  | 16 | 0 | 3 | 2 |  |  | 
+
+[Sheet: MHAF Legio VI Prima]
+1st Maniple | Assault Century | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  | BattleMech | A | Atlas AS-7Dr (Brinkman) | 4 | 2 | 1 | 5014 | Prefect Dominic Brinkman | 
+ |  | BattleMech | A | HGN-740 Highlander | 0 | 5 | 3 | 2678 | Beniamino Cannavaro | 
+ |  | BattleMech | H | TDR-9T Thunderbolt | 0 | 3 | 3 | 2288 | Gianina Funicello | 
+ |  | BattleMech | H | ARC-4M2 Archer | 0 | 5 | 2 | 2439 | Alcine Ciocca | 
+ |  | BattleMech | M | CPLT-H2 Catapult | 0 | 3 | 3 | 2121 | Costantino Bresciani | 
+ |  |  |  |  |  |  |  | 14540 BV |  | 
+ | Heavy Century | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  | BattleMech | H | ARC-2R Archer | 1 | 2 | 1 | 2732 | Centurion Virgilio Berneri | 
+ |  | BattleMech | H | RFL-5M Rifleman | 0 | 5 | 4 | 1227 | Daniele Piovani | 
+ |  | BattleMech | H | WHM-6R Warhammer | 0 | 3 | 4 | 1559 | Renzo Lucci | 
+ |  | BattleMech | M | WTH-2H Whitworth | 0 | 3 | 4 | 1123 | Bettino Pucci | 
+ |  | BattleMech | M | MLN-1C Merlin | 0 | 3 | 4 | 1520 | Yvan Pacho | 
+ |  |  |  |  |  |  |  | 8161 BV |  | 
+ |  |  |  |  |  |  | Total | 22701 BV |  | 
+2nd Maniple | Heavy Century | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  | BattleMech | A | EMP-6A Emperor | 2 | 2 | 2 | 3465 | Principies Bianca Terminiello | 
+ |  | BattleMech | H | WHM-6R Warhammer | 0 | 5 | 2 | 1819 | Urbano Guiccardini | 
+ |  | BattleMech | H | RFL-5M Rifleman | 0 | 4 | 3 | 1620 | Lisa Suryanarayan | 
+ |  | BattleMech | H | MLN-1C Merlin | 0 | 5 | 2 | 1774 | Cahayani Taylor | 
+ |  | BattleMech | M | TBT-5N Trebuchet | 0 | 4 | 3 | 1572 | Ignác Chara | 
+ |  |  |  |  |  |  |  | 10250 BV |  | 
+ | Heavy Century | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  | BattleMech | H | RFL-5M Rifleman | 1 | 2 | 2 | 2160 | Centurion Kaniela Ulani | 
+ |  | BattleMech | H | MLN-1C Merlin | 0 | 5 | 3 | 1520 | Katsuko Hirose | 
+ |  | BattleMech | H | JM6-H JaegerMech | 0 | 3 | 2 | 2265 | Monika Blaku | 
+ |  | BattleMech | H | QKD-5M Quickdraw | 0 | 5 | 2 | 1732 | Adityasena Emankumar | 
+ |  | BattleMech | H | ARC-4M2 Archer | 0 | 3 | 2 | 1625 | Shasa Ayoob | 
+ |  |  |  |  |  |  |  | 9302 BV |  | 
+ |  |  |  |  |  |  | Total | 19552 BV |  | 
+3rd Maniple | Heavy Century | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  | BattleMech | H | WHM-6R Warhammer | 2 | 3 | 1 | 2494 | Principies Rino Zacagnini | 
+ |  | BattleMech | H | JM6-H JaegerMech | 0 | 3 | 4 | 1618 | Tiberia Nargiso | 
+ |  | BattleMech | H | QKD-5M Quickdraw | 0 | 4 | 3 | 1633 | Arrighetto Berruti | 
+ |  | BattleMech | H | JM6-H JaegerMech | 0 | 3 | 4 | 1618 | Maura Ancellotti | 
+ |  | BattleMech | H | ARC-2R Archer | 0 | 4 | 3 | 1950 | Cataldo Bessi | 
+ |  |  |  |  |  |  |  | 9313 BV |  | 
+ | Medium AF Century | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  | AeroSpace | H | SL-15R Slayer | 1 | 2 | 1 | 2796 | Centurion Danilo Moravia | 
+ |  | AeroSpace | M | F-92 Stingray | 0 | 3 | 3 | 2213 | Florentina Ruggieri | 
+ |  | AeroSpace | M | LTN-G15 Lightning | 0 | 5 | 3 | 1290 | Pero Cingolani | 
+ |  | AeroSpace | M | CMT-3T Trolka | 0 | 4 | 2 | 2908 | Georgio Antonelli | 
+ |  | AeroSpace | M | LTN-G15 Lightning | 0 | 3 | 4 | 1290 | Martino Cuttitta | 
+ |  |  |  |  |  |  |  | 10497 BV |  | 
+ |  |  |  |  |  |  | Total | 19810 BV |  | 
+ |  |  |  |  |  | Cohor | Total | 62063 BV |  | 
+
+[Sheet: MHAF Legio VI Tertia]
+1st Maniple | Heavy Century | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  | BattleMech | H | MAD-2R Marauder | 3 | 3 | 3 | 2347 | Prefect Oswaldo Jude | 
+ |  | BattleMech | H | TDR-7M Thunderbolt | 0 | 4 | 4 | 1645 | Kutsumi Mochizuki | 
+ |  | BattleMech | H | MLN-1C Merlin | 0 | 5 | 3 | 1520 | Cathal Pellow | 
+ |  | BattleMech | H | CPLT-H2 Catapult | 0 | 6 | 4 | 1399 | Nhu Fehrenbacher | 
+ |  | BattleMech | H | STK-4P Stalker | 0 | 4 | 4 | 1607 | Daniela Lacatus | 
+ |  |  |  |  |  |  |  | 8518 BV |  | 
+ | Heavy Century | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  | BattleMech | H | QKD-5M Quickdraw | 1 | 3 | 2 | 2078 | Centurion Gaspare Cafagna | 
+ |  | BattleMech | H | ARC-2R Archer | 0 | 6 | 3 | 1713 | Ivan Strolin | 
+ |  | BattleMech | H | QKD-5M Quickdraw | 0 | 5 | 3 | 1484 | Ben Anasa | 
+ |  | BattleMech | M | TDR-7M Thunderbolt | 0 | 5 | 4 | 1495 | Severin Fredskild | 
+ |  | BattleMech | M | GST-11 Ghost | 0 | 6 | 4 | 1182 | Bum-ho Lew | 
+ |  |  |  |  |  |  |  | 7952 BV |  | 
+ |  |  |  |  |  |  | Total | 16470 BV |  | 
+2nd Maniple | Heavy Century | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  | BattleMech | A | STK-3F Stalker | 2 | 5 | 4 | 1559 | Principies Gianpaolo Ciocca | 
+ |  | BattleMech | H | TDR-5S Thunderbolt | 0 | 6 | 4 | 1268 | Annuziata Dispina | 
+ |  | BattleMech | H | QKD-5M Quickdraw | 0 | 6 | 4 | 1175 | Ines Cervini | 
+ |  | BattleMech | H | ARC-2R Archer | 0 | 5 | 4 | 1477 | Donnie Collina | 
+ |  | BattleMech | M | QKD-5M Quickdraw | 0 | 4 | 4 | 1361 | Ottaviano Trillo | 
+ |  |  |  |  |  |  |  | 6840 BV |  | 
+ | Heavy Century | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  | BattleMech | A | EMP-6A Emperor | 1 | 3 | 4 | 2363 | Ensign Germain Tozzi | 
+ |  | BattleMech | H | ON1-K Orion | 0 | 5 | 3 | 1715 | Elenore Stufi | 
+ |  | BattleMech | H | HBK-4H Hunchback | 0 | 5 | 4 | 1067 | Vittoriano Erbetto | 
+ |  | BattleMech | H | TDR-7M Thunderbolt | 0 | 6 | 4 | 1420 | Remo Ferrero | 
+ |  | BattleMech | M | ICR-2S Icarus II | 0 | 6 | 4 | 937 | Fiammetta Grande | 
+ |  |  |  |  |  |  |  | 7502 BV |  | 
+ |  |  |  |  |  |  | Total | 14342 BV |  | 
+3rd Maniple | Medium Century | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  | BattleMech | M | CN9-Ar Centurion | 2 | 5 | 2 | 1716 | Principies Darcia O'Hagan | 
+ |  | BattleMech | M | WTH-2 Whitworth | 0 | 6 | 4 | 889 | Hakeema Ghassan | 
+ |  | BattleMech | M | TBT-5N Trebuchet | 0 | 4 | 4 | 1310 | Tawfeeqa Barendran | 
+ |  | BattleMech | M | WTH-2H Whitworth | 0 | 5 | 4 | 1148 | Chris bin Wasim | 
+ |  | BattleMech | M | CN9-Ar Centurion | 0 | 5 | 4 | 1226 | Gheorghe Paduretu | 
+ |  |  |  |  |  |  |  | 6289 BV |  | 
+ | Medium Century | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  | BattleMech | H | RFL-5M Rifleman | 1 | 6 | 4 | 1166 | Centurion Vera Chandramouli | 
+ |  | BattleMech | M | MLN-1C Merlin | 0 | 6 | 3 | 1470 | Ryan MacFetridge | 
+ |  | BattleMech | M | WVR-11M Wolverine | 0 | 5 | 4 | 1778 | Orlando Fernández | 
+ |  | BattleMech | M | CNS-5M Cronus | 0 | 5 | 3 | 1895 | Akili Garang | 
+ |  | BattleMech | M | ICR-2S Icaris II | 0 | 4 | 4 | 1085 | Sharon Karsumaatmaja | 
+ |  |  |  |  |  |  |  | 7394 BV |  | 
+ |  |  |  |  |  |  | Total | 13683 BV |  | 
+ |  |  |  |  |  | Cohor | Total | 44495 BV |  | 
+
+[Sheet: MHAF Legio VI Quinta]
+1st Maniple | Heavy Century | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  | BattleMech | M | WVR-11M Wolverine | 3 | 3 | 3 | 2560 | Legatus Jonas Haskins | 
+ |  | BattleMech | H | ARC-2R Archer | 0 | 6 | 4 | 1403 | Serafino Tapanelli | 
+ |  | BattleMech | H | JM6-HJaegerMech | 0 | 4 | 4 | 1483 | Geoffroy Altichiero | 
+ |  | BattleMech | H | CPLT-H2 Catapult | 0 | 5 | 4 | 1473 | Jules Capellari | 
+ |  | BattleMech | M | WHT-2H Whitworth | 0 | 6 | 3 | 1332 | Teodoro Albertoni | 
+ |  |  |  |  |  |  |  | 8251 BV |  | 
+ | Medium Century | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  | BattleMech | H | RFL-5M Rifleman | 1 | 3 | 3 | 1767 | Centurion Angela Capriati | 
+ |  | BattleMech | M | ARC-2R Archer | 0 | 6 | 4 | 1403 | Zarah Satiro | 
+ |  | BattleMech | M | WHM-6R Warhammer | 0 | 6 | 4 | 1234 | Fausta Sonnino | 
+ |  | BattleMech | M | WTH-2H Whitworth | 0 | 4 | 4 | 1263 | Leopoldo Genovese | 
+ |  | BattleMech | M | WTH-2H Whitworth | 0 | 5 | 3 | 1378 | Sienna Vitagliano | 
+ |  |  |  |  |  |  |  | 7045 BV |  | 
+ |  |  |  |  |  |  | Total | 15296 BV |  | 
+2nd Maniple | Heavy Century | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  | Vehicle | H | LRM Carrier | 2 | 5 | 2 | 1166 | Principies Vanni Pitti | 
+ |  | Vehicle | H | LRM Carrier | 0 | 6 | 4 | 791 | Claudina Vasti | 
+ |  | Vehicle | H | LRM Carrier | 0 | 5 | 4 | 833 | Gregorio DalMaistro | 
+ |  | Vehicle | H | LRM Carrier | 0 | 4 | 3 | 1100 | Lucas Terminiello | 
+ |  | Vehicle | H | LRM Carrier | 0 | 6 | 4 | 791 | Sienna Campione | 
+ |  |  |  |  |  |  |  | 4681 BV |  | 
+ | Heavy Century | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  | Vehicle | H | Po (LB-X) | 1 | 3 | 4 | 934 | Centurion Maurizio Deangelo | 
+ |  | Vehicle | H | Po (LB-X) | 0 | 5 | 3 | 934 | Gregorio Morra | 
+ |  | Vehicle | H | Po (LB-X) | 0 | 6 | 3 | 902 | Rosalia Piepoli | 
+ |  | Vehicle | H | Po (LB-X) | 0 | 6 | 3 | 902 | Virgilio Torrigiano | 
+ |  | Vehicle | H | Po (LB-X) | 0 | 4 | 4 | 856 | George Bettiza | 
+ |  |  |  |  |  |  |  | 4528 BV |  | 
+ |  |  |  |  |  |  | Total | 9209 BV |  | 
+3rd Maniple | Artillery | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  | Vehicle | H | LT-MOB-25F Mobile Long Tom Artillery | 2 | 5 | 2 | 1016 | Principies Serafina Savoldelli | 
+ |  | Vehicle | L | Loader Carriage | 0 |  |  | 148 | Valerio Minutillo | 
+ |  | Vehicle | L | Support Carriage | 0 |  |  | 152 | Carolina Sospiri | 
+ |  | Vehicle | H | LT-MOB-25F Mobile Long Tom Artillery | 0 | 4 | 4 | 799 | Virginia Esini | 
+ |  | Vehicle | L | Loader Carriage | 0 |  |  | 148 | Vedetta Fiorelli | 
+ |  |  |  |  |  |  |  | 2263 BV |  | 
+ | Artillery | Type | Class | Unit | Rank | P | G | BV | Name | Notes
+ |  | Vehicle | H | LT-MOB-25F Mobile Long Tom Artillery | 1 | 5 | 4 | 726 | Centurion Omero Folena | 
+ |  | Vehicle | L | Loader Carriage | 0 |  |  | 148 | Agnella Tadini | 
+ |  | Vehicle | L | Ammunition Carriage | 0 |  |  | 148 | Brunetta Panatta | 
+ |  | Vehicle | H | LT-MOB-25F Mobile Long Tom Artillery | 0 | 6 | 4 | 690 | Ceria Daniele | 
+ |  | Vehicle | L | Loader Carriage | 0 |  |  | 148 | Fabiana Brando | 
+ |  |  |  |  |  |  |  | 1860 BV |  | 
+ |  |  |  |  |  |  | Total | 4123 BV |  | 
+ |  |  |  |  |  | Cohor | Total | 28628 BV |  | 
+
+[Sheet: 1st Canopian Brigade 1 Bat]
+1st Company | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  | Force | Veteran
+ |  | BattleMech | H | TundraWolf  5 | 4 | 2 | 1 | 5343 | Colonel Ashley Gorman |  |  |  |  | 
+ |  | BattleMech | M | SHD-7H Shadow Hawk | 0 | 3 | 4 | 1673 | Ratko Gvero |  |  |  |  | 
+ |  | BattleMech | M | SHD-7H Shadow Hawk | 0 | 5 | 2 | 1952 | Rexhep Coven |  |  |  |  | 
+ |  | BattleMech | M | EYL-45A Eyleuka | 0 | 4 | 4 | 1526 | Barbara Makungu |  |  |  |  | 
+ |  |  |  |  |  |  |  | 10494 BV |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | H | SHD-7H Shadow Hawk | 1 | 2 | 2 | 2453 | Ensign Ty Were |  |  |  |  | 
+ |  | BattleMech | M | MHL-6MC Marshall | 0 | 5 | 4 | 1467 | Kian Acheson |  |  |  |  | 
+ |  | BattleMech | M | EYL-45A Eyleuka | 0 | 3 | 3 | 1997 | Shawn Brown |  |  |  |  | 
+ |  | BattleMech | M | CAL-1MAF Calliope | 0 | 5 | 3 | 1350 | Isayu Mankad |  |  |  |  | 
+ |  |  |  |  |  |  |  | 7267 BV |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | M | AGT-1A Agrotera | 1 | 3 | 1 | 3030 | Ensign Todd Albats |  |  |  |  | 
+ |  | BattleMech | M | MHL-6MC Marshall | 0 | 3 | 2 | 2465 | Casandra Kurucz |  |  |  |  | 
+ |  | BattleMech | M | SHD-2H Shadow Hawk | 0 | 5 | 3 | 1277 | Benigna Sciama |  |  |  |  | 
+ |  | BattleMech | M | CAL-1MAF Calliope | 0 | 5 | 4 | 1125 | M-sra Tasköprülüzâde |  |  |  |  | 
+ |  |  |  |  |  |  |  | 7897 BV |  |  |  |  |  | 
+ |  |  |  |  |  |  | Total | 25658 BV |  |  |  |  |  | 
+2nd Company | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | M | CAL-1MAF Calliope | 2 | 3 | 1 | 2160 | Commander Maitilde Carter |  |  |  |  | 
+ |  | BattleMech | M | MHL-6MC Marshall | 0 | 5 | 4 | 1467 | Fatuimoana Alkira |  |  |  |  | 
+ |  | BattleMech | M | SHD-2Hb Shadow Hawk | 0 | 4 | 2 | 2085 | Stan Pestov |  |  |  |  | 
+ |  | BattleMech | M | MHL-6MC Marshall | 0 | 3 | 3 | 2112 | Summer McQueale |  |  |  |  | 
+ |  |  |  |  |  |  |  | 7824 BV |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | H | MAD-5LMarauder | 1 | 5 | 2 | 3142 | Ensign Roshni Veena |  |  |  |  | 
+ |  | BattleMech | M | SHD-2Hb Shadow Hawk | 0 | 5 | 2 | 1896 | Advika Liekmar |  |  |  |  | 
+ |  | BattleMech | M | CAL-1MAF Calliope | 0 | 4 | 2 | 1733 | Fraser Atholl |  |  |  |  | 
+ |  | BattleMech | L | STG-6L Stinger | 0 | 5 | 2 | 952 | Dave Men |  |  |  |  | 
+ |  |  |  |  |  |  |  | 7723 BV |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | H | CTF-3LL Cataphract | 1 | 3 | 2 | 2796 | Ensign Ki-seop Han |  |  |  |  | 
+ |  | BattleMech | M | SYU-2b Sha Yu | 0 | 4 | 2 | 2124 | Josephine Jortikka |  |  |  |  | 
+ |  | BattleMech | M | SHD-2Hb Shadow Hawk | 0 | 3 | 2 | 2275 | Nawaal Jabir |  |  |  |  | 
+ |  | BattleMech | L | ABS-3T Anubis | 0 | 5 | 2 | 1610 | Bilel Salomon |  |  |  |  | 
+ |  |  |  |  |  |  |  | 8805 BV |  |  |  |  |  | 
+ |  |  |  |  |  |  | Total | 24352 BV |  |  |  |  |  | 
+3rd Company | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | H | CTF-3LL Cataphract | 2 | 3 | 3 | 2396 | Commander Barbara Olszewski |  |  |  |  | 
+ |  | BattleMech | H | THR-C4 Thunder | 0 | 4 | 2 | 3123 | Rich Nykvist |  |  |  |  | 
+ |  | BattleMech | M | VND-3Lr Vindicator | 0 | 5 | 3 | 1254 | Rafi bin Nu'man |  |  |  |  | 
+ |  | BattleMech | M | EYL-45A Eyleuka | 0 | 5 | 2 | 1942 | Jedrik Bartoszak |  |  |  |  | 
+ |  |  |  |  |  |  |  | 8715 BV |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | H | CRD-8L Crusader | 1 | 4 | 2 | 2620 | Ensign Tomelty Ventriss |  |  |  |  | 
+ |  | BattleMech | M | EYL-45A Eyleuka | 0 | 5 | 2 | 1942 | Dylan Lahiri |  |  |  |  | 
+ |  | BattleMech | M | MHL-6MC Marshall | 0 | 4 | 3 | 1936 | Xiao-mei Goei |  |  |  |  | 
+ |  | BattleMech | M | SHD-7H Shadow Hawk | 0 | 5 | 3 | 1736 | Melaine Massari |  |  |  |  | 
+ |  |  |  |  |  |  |  | 8234 BV |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | H | CTF 3LL Cataphract | 1 | 4 | 4 | 1830 | Ensign Pamela Venktesh |  |  |  |  | 
+ |  | BattleMech | M | PHX-4W Phoenix Hawk | 0 | 4 | 2 | 2148 | Richello bin Kardal |  |  |  |  | 
+ |  | BattleMech | M | PHX-4W Phoenix Hawk | 0 | 4 | 3 | 1841 | Davide Lemos |  |  |  |  | 
+ |  | BattleMech | M | PHX-4W Phoenix Hawk | 0 | 5 | 3 | 1674 | Sean Hickmott |  |  |  |  | 
+ |  |  |  |  |  |  |  | 7493 BV |  |  |  |  |  | 
+ |  |  |  |  |  |  | Total | 24442 BV |  |  |  |  |  | 
+ |  |  |  |  |  | Battalion | Total | 74452 BV |  |  |  |  |  | 
+
+[Sheet: 1st Canopian Brigade 2 Bat]
+1st Company | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  | Force | Veteran
+ |  | BattleMech | H | MAD-7R Maruader | 3 | 3 | 2 | 3733 | Lt Colonel Isolde Centrella |  |  |  |  | 
+ |  | BattleMech | M | SHD-2Hb Shadow Hawk | 0 | 6 | 3 | 1571 | Brock Sallis |  |  |  |  | 
+ |  | BattleMech | M | CAL-1MAF Calliope | 0 | 6 | 4 | 1069 | Brittani Bainbrigge |  |  |  |  | 
+ |  | BattleMech | M | PXH-4W Phoenix Hawk | 0 | 4 | 3 | 1841 | Afeefa bin Hashim |  |  |  |  | 
+ |  |  |  |  |  |  |  | 8214 BV |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | M | EYL-45A Elueuka | 1 | 4 | 4 | 1526 | Ensign Maximilien Guillaume |  |  |  |  | 
+ |  | BattleMech | M | SHD-2Hb Shadow Hawk | 0 | 6 | 3 | 1571 | Carol Griffin |  |  |  |  | 
+ |  | BattleMech | M | CAL-1MAF Calliope | 0 | 5 | 4 | 1125 | Mandisa Chiwanda |  |  |  |  | 
+ |  | BattleMech | M | CAL-1MAF Calliope | 0 | 6 | 4 | 1069 | Miguel Vargas |  |  |  |  | 
+ |  |  |  |  |  |  |  | 5291 BV |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | H | PEN-2MAF Penthesilea | 1 | 4 | 4 | 2017 | Ensign Libby Johnsen |  |  |  |  | 
+ |  | BattleMech | M | AGT-1A Agrotera | 0 | 6 | 4 | 1499 | Eririn Kobayakawa |  |  |  |  | 
+ |  | BattleMech | M | PHX-4W Phoenix Hawk | 0 | 5 | 3 | 1674 | Iva Bagadion |  |  |  |  | 
+ |  | BattleMech | M | MHL-6MC Marshal | 0 | 5 | 3 | 1760 | Mairanoush Sirakanian |  |  |  |  | 
+ |  |  |  |  |  |  |  | 6950 BV |  |  |  |  |  | 
+ |  |  |  |  |  |  | Total | 20455 BV |  |  |  |  |  | 
+2nd Company | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | H | CPLT-C5A Catapult | 2 | 4 | 3 | 2339 | Commander Corina Antonescu |  |  |  |  | 
+ |  | BattleMech | M | CAL-1MAF Calliope | 0 | 4 | 4 | 1238 | Isabelle Schichegger |  |  |  |  | 
+ |  | BattleMech | M | SYU-2B Sha Yu | 0 | 4 | 3 | 1820 | Lewis Wyatt |  |  |  |  | 
+ |  | BattleMech | M | SHD-7H Shadow Hawk | 0 | 6 | 3 | 1617 | Wasim Jafar |  |  |  |  | 
+ |  |  |  |  |  |  |  | 7014 BV |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | H | CPLT-C5A Catapult | 1 | 4 | 4 | 1949 | Ensign Eveline Descultu |  |  |  |  | 
+ |  | BattleMech | H | PEN-2MAF Penthesilea | 0 | 4 | 3 | 2421 | Jeannette Dupont |  |  |  |  | 
+ |  | BattleMech | M | EYL-45A Elueuka | 0 | 4 | 3 | 1831 | Collena McQuhirrie |  |  |  |  | 
+ |  | BattleMech | M | SHD-7H Shadow Hawk | 0 | 6 | 3 | 1617 | Kîzîbas Riedel |  |  |  |  | 
+ |  |  |  |  |  |  |  | 7818 BV |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | H | CPLT-C5A Catapult | 1 | 4 | 3 | 2339 | Ensign Ahmad Cockx |  |  |  |  | 
+ |  | BattleMech | M | MHL-6MC Marshal | 0 | 4 | 3 | 1936 | Lemira Zalesov |  |  |  |  | 
+ |  | BattleMech | M | CAL-1MAF Calliope | 0 | 5 | 4 | 1125 | Femmetje Michels |  |  |  |  | 
+ |  | BattleMech | M | VND-3Lr Vindicator | 0 | 6 | 3 | 1212 | Saad Fudail |  |  |  |  | 
+ |  |  |  |  |  |  |  | 6612 BV |  |  |  |  |  | 
+ |  |  |  |  |  |  | Total | 21444 BV |  |  |  |  |  | 
+3rd Company | Light Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | M | EYK-4SA Elueuka | 2 | 3 | 4 | 1664 | Captain Imoko Kokawa |  |  |  |  | 
+ |  | BattleMech | L | ABS-4C Anubis | 0 | 4 | 4 | 916 | Mychele Fariq |  |  |  |  | 
+ |  | BattleMech | L | RVN-4L Raven | 0 | 6 | 3 | 1013 | Katie Stites |  |  |  |  | 
+ |  | BattleMech | L | MEB-9 Ebony | 0 | 5 | 4 | 1012 | Sean Perham |  |  |  |  | 
+ |  |  |  |  |  |  |  | 4605 BV |  |  |  |  |  | 
+ | Light Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | M | AGT-1A Agotera | 1 | 3 | 2 | 2651 | Lt. Felicity Dupree |  |  |  |  | 
+ |  | BattleMech | L | RVN-4L Raven | 0 | 6 | 4 | 829 | Hallinan MacKinley |  |  |  |  | 
+ |  | BattleMech | L | ABS-3T Anubis | 0 | 6 | 4 | 1093 | Dahna Ferrari |  |  |  |  | 
+ |  | BattleMech | L | ABS-3T Anubis | 0 | 4 | 3 | 1518 | Aleksander Sørensen |  |  |  |  | 
+ |  |  |  |  |  |  |  | 6091 BV |  |  |  |  |  | 
+ | Light Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | H | PEN-2MAF Penthesilea | 1 | 3 | 4 | 2201 | Lt. Zubaida Shareef |  |  |  |  | 
+ |  | BattleMech | M | AGT-1A Agrotera | 0 | 4 | 4 | 1736 | Dereje Mothudi |  |  |  |  | 
+ |  | BattleMech | L | RVN-4L Raven | 0 | 6 | 3 | 1013 | Ruth Parthasarathy |  |  |  |  | 
+ |  | BattleMech | L | D9-G10 Duan Gung | 0 | 4 | 3 | 1170 | Feopent Chikodi |  |  |  |  | 
+ |  |  |  |  |  |  |  | 6120 BV |  |  |  |  |  | 
+ |  |  |  |  |  |  | Total | 16816 BV |  |  |  |  |  | 
+ |  |  |  |  |  | Battalion | Total | 58715 BV |  |  |  |  |  | 
+
+[Sheet: Gabrielle's Pride Cmd Company]
+1st Company | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  | Force | Veteran
+ |  | BattleMech | H | Crossbow G | 4 | 4 | 2 | 2657 | Colonel Gabrielle Martino |  |  |  |  | 
+ |  | BattleMech | H | OTL-8E Ostsol | 0 | 5 | 4 | 1552 | Frank Holden |  |  |  |  | 
+ |  | BattleMech | H | HD-2F Hound | 0 | 4 | 4 | 1528 | Hakem Ghuman |  |  |  |  | 
+ |  | BattleMech | M | ERS-2H Eris | 0 | 4 | 4 | 1841 | Boguslaw Wojcik |  |  |  |  | 
+ |  |  |  |  |  |  |  | 7578 BV |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | H | AGS-4D Argus | 1 | 5 | 3 | 1966 | Lt. Jake Frenkiel |  |  |  |  | 
+ |  | BattleMech | H | FLC-8R Falconer | 0 | 4 | 3 | 2945 | Minh Minh |  |  |  |  | 
+ |  | BattleMech | H | AGS-4D Argus | 0 | 6 | 4 | 1556 | Joel Dinh |  |  |  |  | 
+ |  | BattleMech | M | CRN-7M Carronade | 0 | 6 | 4 | 1709 | Kirit Visvanathan |  |  |  |  | 
+ |  |  |  |  |  |  |  | 8176 BV |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | H | Dominator | 1 | 6 | 3 | 3501 | Lt. Romão |  |  |  |  | 
+ |  | BattleMech | H | HD-2F Hound | 0 | 5 | 4 | 1389 | Ahupathi Ogola |  |  |  |  | 
+ |  | BattleMech | H | AGS-4D Argus | 0 | 6 | 4 | 1556 | Masaharu Fujii |  |  |  |  | 
+ |  | BattleMech | M | AGS-4D Argus | 0 | 6 | 3 | 1900 | Chris Mestnikov |  |  |  |  | 
+ |  |  |  |  |  |  |  | 8346 BV |  |  |  |  |  | 
+ |  |  |  |  |  |  | Total | 24100 BV |  |  |  |  |  | 
+
+[Sheet: Gabrielle's Pride 1 Bat]
+1st Company | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  | Force | Veteran
+ |  | BattleMech | H | TDR-7S Thunderbolt | 3 | 4 | 2 | 2436 | Major Miju Bomas |  |  |  |  | 
+ |  | BattleMech | M | Griffin C | 0 | 5 | 4 | 2131 | Naomi |  |  |  |  | 
+ |  | BattleMech | M | RWD-R1 Rawhide | 0 | 4 | 3 | 2559 | Clare Zbruev |  |  |  |  | 
+ |  | BattleMech | M | GDR-1C Gravedigger | 0 | 5 | 3 | 1610 | Joe Vrbohny |  |  |  |  | 
+ |  |  |  |  |  |  |  | 8736 BV |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | M | GDR-1C Gravedigger | 1 | 6 | 4 | 1275 | Lt. Leigh Krasicki |  |  |  |  | 
+ |  | BattleMech | M | WVR-9R Wolverine | 0 | 4 | 3 | 1955 | Avdikiy Steveson |  |  |  |  | 
+ |  | BattleMech | M | GDR-1C Gravedigger | 0 | 5 | 4 | 1342 | Heli Zeitler |  |  |  |  | 
+ |  | BattleMech | M | RWD-R1 Rawhide | 0 | 4 | 4 | 2133 | Aubree Pengilly |  |  |  |  | 
+ |  |  |  |  |  |  |  | 6705 BV |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | M | LGN-2D Legionare | 1 | 4 | 4 | 1525 | Lt. Regina Rucklova |  |  |  |  | 
+ |  | BattleMech | M | CMA-2K Chimera | 0 | 4 | 3 | 2017 | Veli Hatsutori |  |  |  |  | 
+ |  | BattleMech | M | WVR-9R Wolverine | 0 | 4 | 4 | 1629 | Jania Tilden |  |  |  |  | 
+ |  | BattleMech | M | GDR-1C Gravedigger | 0 | 5 | 3 | 1610 | Zoya Pesko |  |  |  |  | 
+ |  |  |  |  |  |  |  | 6781 BV |  |  |  |  |  | 
+ |  |  |  |  |  |  | Total | 22222 BV |  |  |  |  |  | 
+2nd Company | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | M | Goshawk | 2 | 4 | 4 | 2605 | Captain Carolyn Foster |  |  |  |  | 
+ |  | BattleMech | M | ENF-6M Enforcer III | 0 | 5 | 4 | 1460 | Ružena Valdaev |  |  |  |  | 
+ |  | BattleMech | M | WVR-9R Wolverine | 0 | 6 | 4 | 1407 | Oran Jones |  |  |  |  | 
+ |  | BattleMech | M | LGN-2D Legionnaire | 0 | 6 | 4 | 1317 | Daisy Baghdasarian |  |  |  |  | 
+ |  |  |  |  |  |  |  | 6789 BV |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | H | Mad Cat IV | 1 | 3 | 2 | 4504 | Lt. Esme Roland |  |  |  |  | 
+ |  | BattleMech | M | BSW-X4 Bushwaker | 0 | 4 | 4 | 1926 | Teguh Tarpana |  |  |  |  | 
+ |  | BattleMech | M | ENF-6M Enforcer III | 0 | 5 | 4 | 1460 | Parasher Pritish |  |  |  |  | 
+ |  | BattleMech | M | BSW-X4 Bushwaker | 0 | 4 | 3 | 2311 | Raghavan Daruka |  |  |  |  | 
+ |  |  |  |  |  |  |  | 10201 BV |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | M | ENF-6M Enforcer III | 1 | 5 | 3 | 1752 | Lt. Chau Kang |  |  |  |  | 
+ |  | BattleMech | M | DV-6Mr Dervish | 0 | 4 | 3 | 1778 | Alyona Akhapkin |  |  |  |  | 
+ |  | BattleMech | M | GDR-1C Gravedigger | 0 | 6 | 4 | 1275 | Luther Zhang |  |  |  |  | 
+ |  | BattleMech | M | GDR-1C Gravedigger | 0 | 6 | 4 | 1275 | Debra Watson |  |  |  |  | 
+ |  |  |  |  |  |  |  | 6080 BV |  |  |  |  |  | 
+ |  |  |  |  |  |  | Total | 23070 BV |  |  |  |  |  | 
+3rd Company | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | M | Hellhound 8 | 2 | 4 | 4 | 2417 | Captain Tori Hajdaraga |  |  |  |  | 
+ |  | BattleMech | M | RWD-R1 Rawhide | 0 | 6 | 4 | 1842 | Hoang-Thanh Nguyen-Khoa |  |  |  |  | 
+ |  | BattleMech | M | LGN-2D Legionnaire | 0 | 5 | 4 | 1386 | Shih-Kuan Kwan |  |  |  |  | 
+ |  | BattleMech | M | GDR-1C Gravedigger | 0 | 6 | 3 | 1557 | Maxine Pagkalinawan |  |  |  |  | 
+ |  |  |  |  |  |  |  | 7202 BV |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | H | WHD-8R Warhammer | 1 | 4 | 4 | 1867 | Lt. Ceri Baldena |  |  |  |  | 
+ |  | BattleMech | M | LGN-2D Legionnaire | 0 | 6 | 4 | 1317 | Ruwaida Abu al Khayr |  |  |  |  | 
+ |  | BattleMech | M | ERS-2H Eris | 0 | 5 | 4 | 1674 | Yann Murri |  |  |  |  | 
+ |  | BattleMech | L | CMA-2K Chimera | 0 | 4 | 3 | 2017 | Mary Ou |  |  |  |  | 
+ |  |  |  |  |  |  |  | 6875 BV |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | H | WHM-8R Warhammer | 1 | 5 | 2 | 2376 | Lt. Margita Gorecki |  |  |  |  | 
+ |  | BattleMech | M | CMA-2K Chimera | 0 | 6 | 3 | 1772 | Randolph Kis |  |  |  |  | 
+ |  | BattleMech | M | GDR-1C Gravedigger | 0 | 4 | 4 | 1476 | Alanna Cormier |  |  |  |  | 
+ |  | BattleMech | M | LGN-2D Legionnaire | 0 | 4 | 4 | 1525 | Randa Kutaiba |  |  |  |  | 
+ |  |  |  |  |  |  |  | 7149 BV |  |  |  |  |  | 
+ |  |  |  |  |  |  | Total | 21226 BV |  |  |  |  |  | 
+ |  |  |  |  |  | Battalion | Total | 66518 BV |  |  |  |  |  | 
+
+[Sheet: Gabrielle's Pride 2 Bat]
+1st Company | Light Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  | Force | Veteran
+ |  | BattleMech | M | Hunchback C | 3 | 5 | 2 | 2650 | Major Joya Renaud |  |  |  |  | 
+ |  | BattleMech | M | ENF-6M Enforcer III | 0 | 4 | 4 | 1606 | Olga Harvey |  |  |  |  | 
+ |  | BattleMech | L | VLK-QDD Valkyrie | 0 | 5 | 4 | 834 | Teodozji Klarkowski |  |  |  |  | 
+ |  | BattleMech | L | VLK-QDD Valkyrie | 0 | 5 | 3 | 1001 | Nhunguyen Xiong |  |  |  |  | 
+ |  |  |  |  |  |  |  | 6091 BV |  |  |  |  |  | 
+ | Light Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | M | B3-HND Bloodhound | 1 | 5 | 4 | 1005 | Lt. Adrienne O'Bryan |  |  |  |  | 
+ |  | BattleMech | L | GRM-01B Garm | 0 | 4 | 3 | 1233 | Vidaloca Catli |  |  |  |  | 
+ |  | BattleMech | L | NXS1-C Nexus | 0 | 5 | 4 | 804 | Cameron Zaim |  |  |  |  | 
+ |  | BattleMech | L | PNT-13K Panther | 0 | 6 | 4 | 946 | Claudio Martínez |  |  |  |  | 
+ |  |  |  |  |  |  |  | 3988 BV |  |  |  |  |  | 
+ | Light Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | H | GHR-8K Grasshopper | 1 | 6 | 4 | 1666 | Lt. Heidi Loth |  |  |  |  | 
+ |  | BattleMech | M | DV-6Mr Dervish | 0 | 4 | 4 | 1482 | Bernard Beddoes |  |  |  |  | 
+ |  | BattleMech | L | EGL-2M Eagle | 0 | 4 | 3 | 1056 | Dan Fassbaender |  |  |  |  | 
+ |  | BattleMech | L | V4-LNT-K7 Valliant | 0 | 4 | 4 | 983 | Krzysztof Aghaniants |  |  |  |  | 
+ |  |  |  |  |  |  |  | 5187 BV |  |  |  |  |  | 
+ |  |  |  |  |  |  | Total | 15266 BV |  |  |  |  |  | 
+2nd Company | Light Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | M | ENF-6M Enforcer III | 2 | 4 | 3 | 1927 | Captain Tarika Chadhar |  |  |  |  | 
+ |  | BattleMech | M | LGN-2D Legionnaire | 0 | 6 | 4 | 1317 | Tristan Hagelauer |  |  |  |  | 
+ |  | BattleMech | L | HMC-13 Herbit Crab | 0 | 6 | 4 | 694 | Pietrek Dudynic |  |  |  |  | 
+ |  | BattleMech | L | NX-80 Nyx | 0 | 5 | 3 | 1109 | Snjezana Jokanovic |  |  |  |  | 
+ |  |  |  |  |  |  |  | 5047 BV |  |  |  |  |  | 
+ | Light Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | M | B3-HND Bloodhound | 1 | 3 | 2 | 1688 | Lt. Beatrice Wassel |  |  |  |  | 
+ |  | BattleMech | M | CMA-2K Chimera | 0 | 6 | 4 | 1452 | Kala Sachi |  |  |  |  | 
+ |  | BattleMech | L | NX-80 Nyx | 0 | 6 | 4 | 878 | Ashraf bin Afeef |  |  |  |  | 
+ |  | BattleMech | L | PNT-13K Panther | 0 | 5 | 3 | 1195 | Leontine Duimelaar |  |  |  |  | 
+ |  |  |  |  |  |  |  | 5213 BV |  |  |  |  |  | 
+ | Light Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | M | DV-6Mr Dervish | 1 | 4 | 4 | 1280 | Lt. Fermina Lalas |  |  |  |  | 
+ |  | BattleMech | M | GDR-1C Gravedigger | 0 | 6 | 4 | 1557 | Rachel Baruti |  |  |  |  | 
+ |  | BattleMech | L | V4-LNT-K7 Valliant | 0 | 6 | 3 | 983 | Färidä Darichev |  |  |  |  | 
+ |  | BattleMech | L | VLK-QDD Valkyrie | 0 | 4 | 4 | 792 | Saalima Domki |  |  |  |  | 
+ |  |  |  |  |  |  |  | 4612 BV |  |  |  |  |  | 
+ |  |  |  |  |  |  | Total | 14872 BV |  |  |  |  |  | 
+3rd Company | Light Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | M | BSW-X4 Bushwacker | 2 | 3 | 2 | 2942 | Captain Rogelia Robinson |  |  |  |  | 
+ |  | BattleMech | M | VWVR-9R Wolveringe | 0 | 6 | 4 | 1407 | Caitlin Sheppard |  |  |  |  | 
+ |  | BattleMech | L | GRM-01B Garm | 0 | 6 | 4 | 887 | Ludovic Mas |  |  |  |  | 
+ |  | BattleMech | L | V4-LNT-K7 Valliant | 0 | 4 | 3 | 1180 | Elmo Boian |  |  |  |  | 
+ |  |  |  |  |  |  |  | 6416 BV |  |  |  |  |  | 
+ | Light Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | M | Phoenix Hawk C | 1 | 3 | 4 | 1675 | Lt. Conn Quodling |  |  |  |  | 
+ |  | BattleMech | M | RWD-R1 Rawhide | 0 | 5 | 3 | 2327 | Lewis Bradley |  |  |  |  | 
+ |  | BattleMech | L | V4-LNT-K7 Valliant | 0 | 4 | 4 | 983 | Jordan Neelesh |  |  |  |  | 
+ |  | BattleMech | L | VLK-QDD Valkyrie | 0 | 5 | 4 | 834 | Arthur Gjøsund |  |  |  |  | 
+ |  |  |  |  |  |  |  | 5819 BV |  |  |  |  |  | 
+ | Light Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | BattleMech | M | BSW-X4 Bushwacker | 1 | 3 | 2 | 2942 | Borghild Skoglund |  |  |  |  | 
+ |  | BattleMech | M | BJ-5 Blackjack | 0 | 6 | 4 | 1107 | Marjaana bin Dawud |  |  |  |  | 
+ |  | BattleMech | L | SDR-9M Spider | 0 | 4 | 4 | 756 | Eva Resotka |  |  |  |  | 
+ |  | BattleMech | L | V4-LNT-K7 Valliant | 0 | 4 | 4 | 983 | Thanos Mihas |  |  |  |  | 
+ |  |  |  |  |  |  |  | 5788 BV |  |  |  |  |  | 
+ |  |  |  |  |  |  | Total | 18023 BV |  |  |  |  |  | 
+ |  |  |  |  |  | Battalion | Total | 48161 BV |  |  |  |  |  | 
+
+[Sheet: Gabrielle's Pride 3 Bat]
+1st Company | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  | Force | Veteran
+ |  | Vehicle | H | Pilum | 3 | 5 | 4 | 1121 | Major Bernard Chen |  |  |  |  | 
+ |  | Vehicle | M | LRM Carrier (3055) | 0 | 5 | 4 | 798 | Jilenko Brion |  |  |  |  | 
+ |  | Vehicle | M | LRM Carrier (3055) | 0 | 5 | 4 | 798 | Daniele Ciappi |  |  |  |  | 
+ |  | Vehicle | L | Tamerlane 2 | 0 | 5 | 4 | 359 | Iraten Karani |  |  |  |  | 
+ |  |  |  |  |  |  |  | 3076 BV |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | Vehicle | H | Kinnol | 1 | 6 | 4 | 1165 | Lt. José Campos |  |  |  |  | 
+ |  | Vehicle | M | Carindal (VTOL) | 0 | 4 | 4 | 705 | Angelica Bainbridge |  |  |  |  | 
+ |  | Vehicle | M | Carindal (VTOL) | 0 | 4 | 4 | 705 | Ami Serra |  |  |  |  | 
+ |  | Vehicle | L | Pegasus (3058) | 0 | 6 | 3 | 819 | Laire Mahoney |  |  |  |  | 
+ |  |  |  |  |  |  |  | 3394 BV |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | Vehicle | M | JES 1 (3082) | 1 | 5 | 4 | 978 | Lt. Fusik Poborsky |  |  |  |  | 
+ |  | Vehicle | M | JES 1 (3082) | 0 | 6 | 3 | 1134 | Corinne Sherrill |  |  |  |  | 
+ |  | Vehicle | M | JES 1 (3082) | 0 | 6 | 4 | 929 | Kurara Nakamura |  |  |  |  | 
+ |  | Vehicle | M | JES 1 (3082) | 0 | 4 | 4 | 1076 | Valarae Molina |  |  |  |  | 
+ |  |  |  |  |  |  |  | 4117 BV |  |  |  |  |  | 
+ |  |  |  |  |  |  | Total | 10587 BV |  |  |  |  |  | 
+2nd Company | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | Vehicle | M | Vedette | 2 | 5 | 3 | 570 | Captain Luann Rucker |  |  |  |  | 
+ |  | Vehicle | M | Vedette | 0 | 5 | 4 | 475 | Jamie Cayzer |  |  |  |  | 
+ |  | Vehicle | M | Vedette | 0 | 5 | 4 | 475 | Kafi Ghali |  |  |  |  | 
+ |  | Vehicle | M | Vedette | 0 | 4 | 4 | 523 | Maria-Lourdes Nery |  |  |  |  | 
+ |  |  |  |  |  |  |  | 2043 BV |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | Vehicle | M | Stygian (Armor) | 1 | 3 | 4 | 1201 | Lt. Adelajda Paradowski |  |  |  |  | 
+ |  | Vehicle | M | Stygian (Armor) | 0 | 4 | 4 | 1101 | Eugene Biacchi |  |  |  |  | 
+ |  | Vehicle | M | Stygian (Armor) | 0 | 4 | 4 | 1101 | Rachel Brown |  |  |  |  | 
+ |  | Vehicle | M | Stygian (Armor) | 0 | 4 | 4 | 1101 | Elisabete Arrighi |  |  |  |  | 
+ |  |  |  |  |  |  |  | 4504 BV |  |  |  |  |  | 
+ | Medium Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | Vehicle | M | Predator | 1 | 4 | 3 | 1023 | Lt. Bob Korkizoglou |  |  |  |  | 
+ |  | Vehicle | M | Predator | 0 | 6 | 4 | 736 | Sheridan Wonnacott |  |  |  |  | 
+ |  | Vehicle | M | Predator | 0 | 5 | 4 | 775 | Dylan Alatas |  |  |  |  | 
+ |  | Vehicle | M | Predator | 0 | 4 | 3 | 1023 | Jaime Veerasamy |  |  |  |  | 
+ |  |  |  |  |  |  |  | 3557 BV |  |  |  |  |  | 
+ |  |  |  |  |  |  | Total | 10104 BV |  |  |  |  |  | 
+3rd Company | Light Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | Vehicle | H | Patton (Ultra) | 2 | 3 | 3 | 1670 | Captain Run-ming Zheng |  |  |  |  | 
+ |  | Vehicle | M | JES 1 (3082) | 0 | 5 | 4 | 978 | Patricia Benson |  |  |  |  | 
+ |  | Vehicle | L | Cavalry | 0 | 5 | 4 | 503 | Elijah McCall |  |  |  |  | 
+ |  | Vehicle | L | Cavalry | 0 | 6 | 3 | 583 | Mae Kovacevic |  |  |  |  | 
+ |  |  |  |  |  |  |  | 3734 BV |  |  |  |  |  | 
+ | Light Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | Vehicle | H | Tokugawa | 1 | 6 | 3 | 1058 | Lt. Fitri Subadio |  |  |  |  | 
+ |  | Vehicle | M | Musketeer | 0 | 4 | 4 | 1232 | Priscilla Sukarno |  |  |  |  | 
+ |  | Vehicle | L | JES 1 (3082) | 0 | 6 | 3 | 1134 | Lois Kartosuwiryo |  |  |  |  | 
+ |  | Vehicle | L | JES 1 (3082) | 0 | 5 | 4 | 978 | Fevroniya Le Dû |  |  |  |  | 
+ |  |  |  |  |  |  |  | 4402 BV |  |  |  |  |  | 
+ | Light Lance | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | Vehicle | L | Main Gauche (XL) | 1 | 5 | 4 | 464 | Lt. Wira Chrobak |  |  |  |  | 
+ |  | Vehicle | L | Main Gauche (XL) | 0 | 6 | 4 | 441 | Luis Vázquez |  |  |  |  | 
+ |  | Vehicle | L | Main Gauche (XL) | 0 | 6 | 3 | 538 | Olga Kianyandaarwa |  |  |  |  | 
+ |  | Vehicle | L | Main Gauche (XL) | 0 | 5 | 3 | 557 | Neda Nderu |  |  |  |  | 
+ |  |  |  |  |  |  |  | 2000 BV |  |  |  |  |  | 
+ |  |  |  |  |  |  | Total | 10136 BV |  |  |  |  |  | 
+ |  |  |  |  |  | Battalion | Total | 30827 BV |  |  |  |  |  | 
+
+[Sheet: Gabrielle's Pride AF Wing]
+Light Wing | Medium Flight | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  | Force | Veteran
+ |  | AeroSpace | M | LCF-R16 Lucifer | 2 | 5 | 2 | 2020 | Captain Cipto Sumual |  |  |  |  | 
+ |  | AeroSpace | M | LTN-G15b Lightning | 0 | 6 | 4 | 1587 | Abidin Kabaila |  |  |  |  | 
+ |  |  |  |  |  |  |  | 3607 BV |  |  |  |  |  | 
+ | Light Flight | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | AeroSpace | L | F-11 Cheetah | 1 | 4 | 4 | 619 | Lt. Hui Zhou |  |  |  |  | 
+ |  | AeroSpace | L | SYD-Z3A Seydlitz | 0 | 6 | 4 | 488 | Wiwit Comino |  |  |  |  | 
+ |  |  |  |  |  |  |  | 1107 BV |  |  |  |  |  | 
+ | Light Flight | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | AeroSpace | L | SB-29 Sabre | 1 | 6 | 3 | 915 | Lt. Gunna Towes |  |  |  |  | 
+ |  | AeroSpace | L | SB-29 Sabre | 0 | 4 | 4 | 868 | Thu-Nguyet Phu |  |  |  |  | 
+ |  |  |  |  |  |  |  | 1783 BV |  |  |  |  |  | 
+ |  |  |  |  |  |  | Wing | 6497 BV |  |  |  |  |  | 
+
+[Sheet: Gabrielle's Pride Artillery]
+Artillery Company | Battery 1 | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  | Force | Veteran
+ |  | Vehicle | H | LT-MOB-25F Nobile Long Tom Artillery | 1 | 6 | 3 | 842 | Captain Rasheeda Nyoike |  |  |  |  | 
+ |  | Vehicle | L | Ammunition Carriage |  |  |  | 148 | Liach Featherstone |  |  |  |  | 
+ |  | Vehicle | L | Loader Carriage |  |  |  | 148 | Maisara Mothudi |  |  |  |  | 
+ |  | Vehicle | L | Support Carriage |  |  |  | 152 | Luljetz Alfaro | 4 Tons Comms Equipment (+2 Initiative) |  |  |  | 
+ |  |  |  |  |  |  |  | 1290 BV |  |  |  |  |  | 
+ | Battery 2 | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | Vehicle |  | LT-MOB-25F Nobile Long Tom Artillery | 0 | 6 | 4 | 690 | Shafiq Ueno |  |  |  |  | 
+ |  | Vehicle |  | Ammunition Carriage |  |  |  | 148 | Bert Ghey |  |  |  |  | 
+ |  | Vehicle |  | Loader Carriage |  |  |  | 148 | Kalena Loreto |  |  |  |  | 
+ |  | Vehicle |  | Drone Command Cariage |  |  |  | 152 | Fakhry Reda | UAV Drone (Spotter) |  |  |  | 
+ |  |  |  |  |  |  |  | 1138 BV |  |  |  |  |  | 
+ | Battery 3 | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | Vehicle | H | LT-MOB-25F Nobile Long Tom Artillery | 0 | 6 | 4 | 690 | Derek Wright |  |  |  |  | 
+ |  | Vehicle | L | Ammunition Carriage |  |  |  | 148 | Tatána Krejcha |  |  |  |  | 
+ |  | Vehicle | L | Loader Carriage |  |  |  | 148 | Isoke Chuma |  |  |  |  | 
+ |  | Vehicle | L | Drone Command Cariage |  |  |  | 152 | Dore Mammeri | UAV Drone (Spotter) |  |  |  | 
+ |  |  |  |  |  |  |  | 1138 BV |  |  |  |  |  | 
+ | Battery 4 | Type | Class | Unit | Rank | P | G | BV | Name | Notes |  |  |  | 
+ |  | Vehicle | H | LT-MOB-25F Nobile Long Tom Artillery | 0 | 6 | 3 | 842 | Keijo Koskimaki |  |  |  |  | 
+ |  | Vehicle | L | Ammunition Carriage |  |  |  | 148 | Steve Boehm |  |  |  |  | 
+ |  | Vehicle | L | Loader Carriage |  |  |  | 148 | Henryk Moiseev |  |  |  |  | 
+ |  | Vehicle | L | Drone Command Cariage |  |  |  | 152 | Kai Marushko | UAV Drone (Spotter) |  |  |  | 
+ |  |  |  |  |  |  |  | 1290 BV |  |  |  |  |  | 
+ |  |  |  |  |  |  | Total | 4856 BV |  |  |  |  |  | 
+
+[Sheet: Skills]
+Green | P | G
+0 | 7 | 7
+1 | 7 | 6
+2 | 6 | 5
+3 | 6 | 5
+4 | 6 | 4
+5 | 6 | 4
+6 | 5 | 4
+7 | 5 | 4
+8 | 4 | 3
+Regular | P | G
+0 | 6 | 5
+1 | 6 | 4
+2 | 6 | 4
+3 | 5 | 4
+4 | 5 | 4
+5 | 4 | 3
+6 | 4 | 3
+7 | 3 | 2
+8 | 3 | 2
+Veteran | P | G
+0 | 6 | 4
+1 | 5 | 4
+2 | 5 | 4
+3 | 4 | 3
+4 | 4 | 3
+5 | 3 | 2
+6 | 3 | 2
+7 | 2 | 1
+8 | 2 | 1
+Elite | P | G
+0 | 5 | 4
+1 | 4 | 3
+2 | 4 | 3
+3 | 3 | 2
+4 | 3 | 2
+5 | 2 | 1
+6 | 2 | 1
+7 | 1 | 0
+8 | 1 | 0

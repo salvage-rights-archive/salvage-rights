@@ -1,0 +1,1492 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2026/10/formation-crib-sheets.pdf
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_formation_crib_sheets_20261219.pdf
+TITLE: formation-crib-sheets.pdf
+
+Inner Sphere Standard Forma/ons
+
+Forma&on               Defini&on
+
+Lance (Ba1leMech)      4 Ba%leMechs
+
+Lance (Vehicle)        4 Combat Vehicles
+
+Lance (Ba1le Armor)    4 Squads of Ba%le Armor
+
+Squad (Ba%le Armor)    4 Troopers
+
+Company (ConvenAonal   4 Platoons
+Infantry)
+
+Platoon (ConvenAonal   3-4 Squads of 2-8 Troopers
+Infantry)
+
+Company                3-4 Lances
+
+Ba%alion               3-4 Companies
+
+Regiment               3-4 ba%alions
+
+Brigade                3-6 regiments
+
+ComStar/Word of Blake Standard Forma/ons
+
+Forma&on               Defini&on
+
+Level I (ConvenAonal   30-36 Troopers
+Infantry)
+
+Level I (Ba%le Armor)  1 Squad of Ba%le Armor (6 Troopers)
+
+Level I (Ba%leMech)    1 Ba%leMech
+
+Level I (Combat Vehicle) 1 Combat Vehicle
+
+Level II (Demi-Company) 6 x Level I
+
+Level III (Ba%alion)   6 x Level II
+
+Level IV (Division)    6 x Level III
+
+Level V (Army)         6 x Level IV
+
+Choir (WoB Nova)       1 x Level II (OmniMechs), 1 x Level II (Ba%le Armor)
+
+
+Clan Standard Forma/ons
+
+Forma&on                 Defini&on
+
+Point (Ba%leMech)        1 Ba%leMech
+
+Point (Ba%leArmor)       1 Squad of 5 Ba%le Armor
+
+Point (Vehicle)          2 Combat Vehicles
+
+Point (ConvenAonal       20-25 Troopers (4-5 Squads of 5 troopers)
+Infantry)
+
+Point (AeroSpace)        2 AeroSpace Fighters
+
+Star                     5 Points
+
+Nova                     5 Points (OmniMechs) + 5 Points (Ba%le Armor)
+
+Super Nova Binary        2 Nova's
+
+Binary                   2 Stars
+
+Trinary                  3 Stars
+
+Cluster                  3-5 Binaries or Trinaries
+
+Galaxy                   3-5 Clusters
+
+Special Forma/ons        Defini&on
+
+ Forma&on
+
+CCAF (Augmented Lance) 4 Ba%leMech + 2 Vehicles/2 Ba%le Armor Squads
+
+Clan Snow Raven (R-Team) 2 BattleMech Points, 2 Elemental Points, and a team of
+
+                                        combat-trained technicians,
+
+Clan Goliath Scorpion    2 Ba%leMechs, 2 Ba%le Armor Points, AeroSpace Point
+(Composite/SAnger Star)
+
+Clan Wolf (TacAcal Assault 6 Ba%leMechs (Light or Medium)
+Star)
+
+Mercenary (Demi-         A demi-company is an ad hoc formaAon of six units working
+Company)                 together that a small number of mercenary commands use
+                         as permanent formaAons, with two demi-companies
+                         comprising one company
+
+Air Lance                An air lance consists of four Ba%leMechs (usually a standard
+                         lance) with a flight of aerospace fighters
+
+
+Forma&on Type                                            Air (CO p 61)
+Requirements
+                A lance of ground units (of any non-infantry type), plus a lance of two aerospace
+                or convenAonal fighters.
+                In addiAon to the requirements of the FormaAon Type chosen by the ground
+                units, the two a%ached fighters must be idenAcal units.
+
+Bonus Abili&es  No addiAonal bonus ability is granted by this FormaAon; the fighters do not
+                benefit from the bonus abiliAes gained by the ground units' FormaAon Type, and
+                are not counted towards any of the Air Lance's requirements.
+
+
+Forma&on Type                                   An&-Mech Lance (CO p 61)
+Requirements    All units must be infantry.
+
+Bonus Abili&es  DistracAng Swarm--units in an AnA-'Mech Lance swarming an enemy unit (see
+                p. 220, TW) cause a +1 To- Hit Modifier to any weapon a%acks made by the
+                enemy unit.
+
+
+Forma&on Type                                 Assault Lance (CO p 61 CI p 21)
+Requirements
+                At least three units in a basic Assault Lance must be heavy or larger, and the
+Bonus Abili&es  FormaAon may not include light units. All units in an Assault Lance must have at
+                least 135 armor points, and at least 75 percent of the units in the FormaAon
+                must be able to do at least 25 points of damage at a range of 7 hexes.
+
+                An Assault Lance must contain at least one unit with the Juggernaut Role, or two
+                units with the Sniper Role.
+
+                At the beginning of play, the Assault Lance's controlling player must choose
+                either the Demoralizer or the MulA-Tasker SPAs (see pp. 74 and 78, respecAvely).
+                At the beginning of each turn, the player may designate up to two units in the
+                Assault Lance to receive the chosen ability for the duraAon of the turn. The
+                ability can be switched to other units in the FormaAon each turn, but the SPA
+                chosen at the start of play cannot be changed during the scenario.
+
+Demoralizer     A MechWarrior, pilot or vehicle crew commander with the Demoralizer Ability can make his
+Mul--Tasker     unit a holy terror on the ba<lefield, projec?ng an in?mida?ng presence that seems to
+                manifest in the way he operates his machine and taunts his enemy (with or without the use
+                of communica?ons equipment).
+
+                The Demoralizer Ability can be used against any single opposing ba<lefield unit to which the
+                Demoralizer's unit has a clear line of sight, at a range no greater than 10 hexes. The
+                Demoralizer must then make a special "psychological" a<ack on the target in place of a
+                normal weapon a<ack, in the form of a Pilo?ng Skill Roll with a +4 target modifier. If the
+                Demoralizer- controlled unit succeeds in this roll, the target unit becomes demoralized.
+                During the following turn, the demoralized unit cannot use any movement rate faster than
+                Walking/Cruising/Safe Thrust, and cannot deliberately move closer to the Demoralizer
+                (though factors such as momentum or the Demoralizer's own movement may s?ll narrow
+                the gap between the two units). In addi?on, the demoralized unit suffers a +1 To-Hit
+                Modifier to all a<ack rolls made against the Demoralizer's unit, reflec?ng the fear the
+                demoralizer has managed to ins?ll in their opponent. These effects last for only one turn,
+                during which ?me the Demoralizer may maneuver and execute a<acks of his own as
+                normal. If the demoralizer's psychological a<ack fails, both units act normally in the
+                following turn, though the Demoralizer may a<empt to use his ability again in the following
+                turn.
+
+                While well-trained pilots and crews can perform mul?ple tasks simultaneously, accurately
+                targe?ng mul?ple foes isn't something many gunners can do with ease, resul?ng in the
+                applica?on of a modifier for any secondary targets within the unit's firing arcs. The Mul?-
+                Tasker Ability reduces the penalty modifiers for a<acks against mul?ple targets (see pp. 109-
+                110, TW) by 1. A<acks against secondary targets in the unit's forward arc receive a +0 roll
+                modifier, while a<acks against secondary targets in the unit's rear and side arcs receive a +1
+                To-Hit Modifier.
+
+                In addi?on, crewed vehicles with mul?ple weapons can reduce their recommended number
+                of gunners by 1 for every 2 Ra?ngs (or frac?on thereof ) that the Mul?-Tasker gunner has in
+                his Gunnery Skill. A vehicle cannot be reduced to less than 1 gunner in this fashion,
+                however.
+
+
+Forma&on Type                                 Assault Lance - Anvil (CO p 62)
+Requirements
+                Exclusive to House Marik Forces. All units must be medium or larger, possess at
+                least 105 points of armor, and at least 50 percent of the units must have an
+                autocannon, LRM or SRM.
+
+Bonus Abili&es  At the beginning of each turn, up to two units in this FormaAon may receive the
+                Cluster Hi%er or Sandblaster SPA (see pp. 73 and 79, respecAvely). The player
+                may assign the same SPA to both units, or one unit Sandblaster and the other
+                unit Cluster Hi%er.
+
+Cluster Hi5er   The warrior who has the Cluster Hi%er Ability has spent hours mastering the
+Sand Blaster    focus of clustering weapons such as missile and rocket launchers, ultra and
+                rotary autocannons, and LB-X style weapons. Able to more Aghtly group his
+                shots, the Cluster Hi%er can make an Aimed A%ack with any one of his unit's
+                cluster- type weapons using all of the rules for the Marksman SPA (see p. 77). On
+                a successful hit, this focused a%ack will deliver all of the shot's clustered rounds
+                to the targeted locaAon. When not a%empAng this focused a%ack, the Cluster
+                Hi%er receives a +1 roll modifier on the Cluster Hits Table for all applicable
+                weapons.
+
+                The Cluster Hi%er SPA cannot be used in conjuncAon with the Oblique A%acker
+                SPA (see p. 78), or the Sandblaster SPA (see p. 79).
+
+                Similar to the Cluster Hi%er, the gunner with the Sandblaster Ability has spent
+                hours mastering the unique properAes of one type of clustering weapon, be it a
+                missile or rocket launcher, an ultra or rotary autocannon, or an LB-X style
+                weapon, selected at the beginning of a scenario. While the Cluster Hi%er focuses
+                their shots for Aghter grouping, the Sandblaster favors quanAty over quality.
+                When using this ability with their favored weapon, the Sandblaster receives a +2
+                roll modifier on the Cluster Hits Table for any a%ack that hits at long or extreme
+                range; a +3 modifier if the hit occurs at medium range; and a +4 modifier if
+                hiing a target at short range.
+
+
+Forma&on        Assault - Fast Assault (CO p 62)
+Type
+
+Requirements    At least three units in a basic Assault Lance must be heavy or larger, and the Forma8on may not include
+                light units. All units in an Assault Lance must have at least 135 armor points, and at least 75 percent of
+                the units in the Forma8on must be able to do at least 25 points of damage at a range of 7 hexes.
+
+                An Assault Lance must contain at least one unit with the Juggernaut Role, or two units with the Sniper
+                Role.
+
+                In addi8on to the requirements listed for the basic Assault Lance above, all units must have a minimum
+                ground- based Walk/Cruise speed of 5, or possess jump jets, to qualify as a Fast Assault Lance.
+
+Bonus Abili&es  At the beginning of play, the Assault Lance's controlling player must choose either the Demoralizer or
+                the Mul8-Tasker SPAs (see pp. 74 and 78, respec8vely). At the beginning of each turn, the player may
+                designate up to two units in the Assault Lance to receive the chosen ability for the dura8on of the turn.
+                The ability can be switched to other units in the Forma8on each turn, but the SPA chosen at the start of
+                play cannot be changed during the scenario.
+
+                In addi8on to the bonus ability granted for the standard Assault Lance, at the beginning of each turn up
+                to two units per Fast Assault Lance may also receive the Stand-Aside SPA each turn (see p. 80). These
+                units need not be the same ones that are granted the Demoralizer or Mul8-Tasker abili8es.
+
+Demoralizer     A MechWarrior, pilot or vehicle crew commander with the Demoralizer Ability can make his unit a holy terror on
+Mul--Tasker     the ba<lefield, projec?ng an in?mida?ng presence that seems to manifest in the way he operates his machine and
+                taunts his enemy (with or without the use of communica?ons equipment).
+
+                The Demoralizer Ability can be used against any single opposing ba<lefield unit to which the Demoralizer's unit has
+                a clear line of sight, at a range no greater than 10 hexes. The Demoralizer must then make a special "psychological"
+                a<ack on the target in place of a normal weapon a<ack, in the form of a Pilo?ng Skill Roll with a +4 target modifier.
+                If the Demoralizer- controlled unit succeeds in this roll, the target unit becomes demoralized. During the following
+                turn, the demoralized unit cannot use any movement rate faster than Walking/Cruising/Safe Thrust, and cannot
+                deliberately move closer to the Demoralizer (though factors such as momentum or the Demoralizer's own
+                movement may s?ll narrow the gap between the two units). In addi?on, the demoralized unit suffers a +1 To-Hit
+                Modifier to all a<ack rolls made against the Demoralizer's unit, reflec?ng the fear the demoralizer has managed to
+                ins?ll in their opponent. These effects last for only one turn, during which ?me the Demoralizer may maneuver and
+                execute a<acks of his own as normal. If the demoralizer's psychological a<ack fails, both units act normally in the
+                following turn, though the Demoralizer may a<empt to use his ability again in the following turn.
+
+                While well-trained pilots and crews can perform mul?ple tasks simultaneously, accurately targe?ng mul?ple foes
+                isn't something many gunners can do with ease, resul?ng in the applica?on of a modifier for any secondary targets
+                within the unit's firing arcs. The Mul?-Tasker Ability reduces the penalty modifiers for a<acks against mul?ple
+                targets (see pp. 109-110, TW) by 1. A<acks against secondary targets in the unit's forward arc receive a +0 roll
+                modifier, while a<acks against secondary targets in the unit's rear and side arcs receive a +1 To-Hit Modifier.
+
+                In addi?on, crewed vehicles with mul?ple weapons can reduce their recommended number of gunners by 1 for
+                every 2 Ra?ngs (or frac?on thereof ) that the Mul?-Tasker gunner has in his Gunnery Skill. A vehicle cannot be
+                reduced to less than 1 gunner in this fashion, however.
+
+Stand Aside     A character with the Stand-Aside Ability uses skill and determina?on to force their way through occupied terrain.
+                Instead of finding a hex impassable due to the presence of an opposing unit, the Stand-Aside pilot may make a
+                Pilo?ng Skill Roll with a +2 target modifier.
+
+                For every weight class by which the opposing pilot's machine outweighs his own, the Stand-Aside pilot applies a +1
+                modifier to this roll. If the Stand-Aside pilot's machine is heavier, they receive a -2 modifier to the roll for every
+                weight class of difference instead.
+
+                If the check succeeds, the pilot using the Stand-Aside Ability passes through the enemy-occupied space at a cost of
+                1 addi?onal MP. Otherwise, the Stand-Aside pilot's unit loses half of its remaining MP (rounding down) and must
+                move around the contested area.
+
+                Regardless of the outcome, no damage is applied to either unit for the use of this ability.
+
+
+Forma&on Type                             Assault Lance - Hunter Lance (CO p 62)
+Requirements
+                 At least 50 percent of the units in this FormaAon must have the Ambusher or
+                 Juggernaut Role.
+
+Bonus Abili&es   At the beginning of each turn, 50 percent of the units in the FormaAon may be
+                 granted the Combat IntuiAon SPA (see p. 73).
+
+Combat Intui-on  A MechWarrior, pilot, or vehicle crew commander with the Combat IntuiAon SPA
+                 can accurately predict an opponent's acAons by focusing intently on them. To
+                 use this special ability, a player must declare that a pilot with this SPA is focusing
+                 on his environment during the End Phase. This acAon is extremely taxing, and
+                 inflicts 1 point of pilot damage to the pilot. (For vehicle crews, they are stunned
+                 in the turn ajer next.) No Consciousness Roll is required when this damage is
+                 taken. Though Combat IntuiAon may be used as ojen as every turn, this damage
+                 effect can pose a danger to the warrior if the ability is overused.
+
+                 In the following turn, the unit whose pilot has Combat IntuiAon may take all of
+                 its acAons ajer all other units have acted (as if the unit with Combat IntuiAon
+                 won IniAaAve over all other units in the field). AlternaAvely, the combat intuiAve
+                 unit may "pre-empt" the acAons of any other single unit that turn, and perform
+                 all of its movement and combat acAons before its chosen target can do so, and
+                 therefore the target's locaAon (for range purposes) and movement modifiers
+                 from its last turn sAll apply. The effects of damage inflicted by an a%ack made by
+                 Combat IntuiAon take place immediately.
+
+
+Forma&on Type                                      Ba1le (CO p 62 CI p 21)
+Requirements
+Bonus Abili&es  At least 50 percent of the units in this FormaAon must be heavy or larger. If the
+                Ba%le Lance consists of combat vehicles, there must be at least two matched
+Lucky           pairs of heavy units.
+
+                At least three units in this FormaAon must have any combinaAon of the Brawler,
+                Sniper and/or Skirmisher Unit Roles
+
+                The Ba%le Lance FormaAon receives the equivalent of a 6-point Lucky Special
+                Pilot Ability (see p. 77), except that it may be used by any unit in the FormaAon.
+                This ability need not be assigned to a specific unit, and may be used a maximum
+                of six Ames. As with the Lucky SPA, only one re-roll per failed a%ack or
+                PiloAng/Driving Skill Roll is possible.
+
+                This bonus ability may be stacked with a Lucky SPA assigned to one or more of
+                the Ba%le Lance's member units. However, a Ba%le Lance unit may not make
+                more than four re-rolls in a single scenario, between both the pilot's ability and
+                this FormaAon bonus.
+
+                It's not really skill that's placing this pilot's shots, but nobody cares as long as
+                they get the job done. For every point spent on this SPA, the unit may reroll 1
+                failed A%ack Roll or 1 failed PiloAng Skill Roll per scenario. The second roll result
+                stands, even if it fails or is worse than the first; the Lucky SPA may not be used
+                again for that parAcular roll. This ability may not be used to change the outcome
+                of other roll types, such as criAcal hit checks, hull breach checks, IniAaAve, or
+                Morale rolls.
+
+
+Forma&on Type                                      Ba1le - Light (CO p 63)
+Requirements
+                At least 75 percent of the units in this FormaAon must be light, and no units of
+                assault weight may be included. If the FormaAon consists of combat vehicles,
+                there must be at least two matched pairs of light units.
+                At least one of the units in a Light Ba%le Lance must have the Scout Unit Role.
+
+Bonus Abili&es  The Ba%le Lance FormaAon receives the equivalent of a 6-point Lucky Special
+Lucky           Pilot Ability (see p. 77), except that it may be used by any unit in the FormaAon.
+                This ability need not be assigned to a specific unit, and may be used a maximum
+                of six Ames. As with the Lucky SPA, only one re-roll per failed a%ack or
+                PiloAng/Driving Skill Roll is possible.
+
+                This bonus ability may be stacked with a Lucky SPA assigned to one or more of
+                the Ba%le Lance's member units. However, a Ba%le Lance unit may not make
+                more than four re-rolls in a single scenario, between both the pilot's ability and
+                this FormaAon bonus.
+
+                It's not really skill that's placing this pilot's shots, but nobody cares as long as
+                they get the job done. For every point spent on this SPA, the unit may reroll 1
+                failed A%ack Roll or 1 failed PiloAng Skill Roll per scenario. The second roll result
+                stands, even if it fails or is worse than the first; the Lucky SPA may not be used
+                again for that parAcular roll. This ability may not be used to change the outcome
+                of other roll types, such as criAcal hit checks, hull breach checks, IniAaAve, or
+                Morale rolls.
+
+
+Forma&on Type                                    Ba1le - Medium (CO p 63)
+Requirements
+                At least 50 percent of the units in this FormaAon must be medium, and no units
+                of assault weight may be included. If the FormaAon consists of combat vehicles,
+                there must be at least two matched pairs of medium units.
+
+Bonus Abili&es  The Ba%le Lance FormaAon receives the equivalent of a 6-point Lucky Special
+Lucky           Pilot Ability (see p. 77), except that it may be used by any unit in the FormaAon.
+                This ability need not be assigned to a specific unit, and may be used a maximum
+                of six Ames. As with the Lucky SPA, only one re-roll per failed a%ack or
+                PiloAng/Driving Skill Roll is possible.
+
+                This bonus ability may be stacked with a Lucky SPA assigned to one or more of
+                the Ba%le Lance's member units. However, a Ba%le Lance unit may not make
+                more than four re-rolls in a single scenario, between both the pilot's ability and
+                this FormaAon bonus.
+
+                It's not really skill that's placing this pilot's shots, but nobody cares as long as
+                they get the job done. For every point spent on this SPA, the unit may reroll 1
+                failed A%ack Roll or 1 failed PiloAng Skill Roll per scenario. The second roll result
+                stands, even if it fails or is worse than the first; the Lucky SPA may not be used
+                again for that parAcular roll. This ability may not be used to change the outcome
+                of other roll types, such as criAcal hit checks, hull breach checks, IniAaAve, or
+                Morale rolls.
+
+
+Forma&on Type                                     Ba1le - Heavy (CO p 63)
+Requirements
+                At least 50 percent of the units in this FormaAon must be heavy or larger, and
+                no units of light weight may be included. If the FormaAon consists of combat
+                vehicles, there must be at least two matched pairs of heavy or larger units.
+
+Bonus Abili&es  The Ba%le Lance FormaAon receives the equivalent of a 6-point Lucky Special
+Lucky           Pilot Ability (see p. 77), except that it may be used by any unit in the FormaAon.
+                This ability need not be assigned to a specific unit, and may be used a maximum
+                of six Ames. As with the Lucky SPA, only one re-roll per failed a%ack or
+                PiloAng/Driving Skill Roll is possible.
+
+                This bonus ability may be stacked with a Lucky SPA assigned to one or more of
+                the Ba%le Lance's member units. However, a Ba%le Lance unit may not make
+                more than four re-rolls in a single scenario, between both the pilot's ability and
+                this FormaAon bonus.
+
+                It's not really skill that's placing this pilot's shots, but nobody cares as long as
+                they get the job done. For every point spent on this SPA, the unit may reroll 1
+                failed A%ack Roll or 1 failed PiloAng Skill Roll per scenario. The second roll result
+                stands, even if it fails or is worse than the first; the Lucky SPA may not be used
+                again for that parAcular roll. This ability may not be used to change the outcome
+                of other roll types, such as criAcal hit checks, hull breach checks, IniAaAve, or
+                Morale rolls.
+
+
+Forma&on Type                                         Ba1le - Rifle (CO p 63)
+Requirements
+                   Exclusive to House Davion Forces. At least 75 percent of the units in this
+Bonus Abili&es     FormaAon must be medium or heavy; no units of light weight may be included.
+                   At least 50 percent of these units must have an autocannon (including LB-X,
+                   Ultra, or Rotary autocannons) and all units must have a minimum Walk/Cruise
+                   speed of 4.
+
+                   At the beginning of each turn, up to two units in this FormaAon may receive
+                   either the Sandblaster or Weapon Specialist SPA (see pp. 79 and 82,
+                   respecAvely). The player may assign the same SPA to both units, or one unit may
+                   receive Weapon Specialist and the other unit Sandblaster.
+
+Sand Blaster       Similar to the Cluster Hi%er, the gunner with the Sandblaster Ability has spent
+                   hours mastering the unique properAes of one type of clustering weapon, be it a
+                   missile or rocket launcher, an ultra or rotary autocannon, or an LB-X style
+                   weapon, selected at the beginning of a scenario. While the Cluster Hi%er focuses
+                   their shots for Aghter grouping, the Sandblaster favors quanAty over quality.
+                   When using this ability with their favored weapon, the Sandblaster receives a +2
+                   roll modifier on the Cluster Hits Table for any a%ack that hits at long or extreme
+                   range; a +3 modifier if the hit occurs at medium range; and a +4 modifier if
+                   hiing a target at short range.
+
+Weapon Specialist  A MechWarrior, ProtoMech pilot, fighter pilot or gunner with the Weapon
+                   Specialist ability is excepAonally proficient with a single type of weapon system.
+                   When acquiring this ability, the warrior must idenAfy a specific weapon as their
+                   ulAmate "weapon of choice" in ba%le. For example, a MechWarrior can choose
+                   the medium laser, while a vehicle gunner might choose the LRM 10. When
+                   making a%acks using their chosen weapon, the Weapon Specialist applies a -2
+                   To-Hit Modifier.
+
+
+Forma&on Type                                   Ba1le - Berserker (CO p 63)
+Requirements
+Bonus Abili&es  At least 50 percent of the units in this FormaAon must be heavy or larger. If the
+Swordsman       Ba%le Lance consists of combat vehicles, there must be at least two matched
+                pairs of heavy units.
+Zweihander
+                At least three units in this FormaAon must have any combinaAon of the Brawler,
+                Sniper and/or Skirmisher Unit Roles
+
+                Two units in this FormaAon receive the Swordsman or Zweihander SPA (see pp.
+                80 and 82, respecAvely). The same ability must be assigned to both units.
+
+                The pilot with the Swordsman SPA has taken their own advanced understanding of melee
+                weapons of outside the cockpit and fused it with their mastery of the physical combat
+                capabili8es of their BaZleMech or ProtoMech. Swordsman are capable of delivering ultra-precise
+                aZacks using any melee weapons mounted on their machines--be they hatchets, swords,
+                retractable blades, or even the variety of ProtoMech-scale melee weapons. If the 'Mech or
+                ProtoMech lacks such weaponry, the Swordsman cannot use this ability in combat.
+
+                The Swordsman can use his machine's melee weapons to deliver either an Aimed Shot aZack or
+                an armor-piercing strike. These two special aZacks may not be combined in the same ac8on.
+
+                Aimed Shot: When using melee weapons to deliver an Aimed Shot aZack, the Swordsman uses
+                the rules for a targe8ng computer (see p. 143, TW) as if the melee weapon were a standard,
+                direct-fire energy weapon. Any modifiers associated with the melee weapon (such as the -1 To-
+                Hit modifier for BaZleMech swords, or the +1 To-Hit modifier for BaZleMech maces) also apply
+                to this aZack. Any special Pilo8ng Skill Rolls for missed strikes and other requirements also apply.
+
+                Piercing Strike: When using melee weapons to deliver a piercing strike, the Swordsman applies a
+                +2 To-Hit modifier to their aZack roll. If the aZack hits, the Swordsman makes an addi8onal
+                Cri8cal Hit check for the area struck aaer assessing the weapon's normal damage. Apply a -1 roll
+                modifier to this bonus Cri8cal Hit check if the loca8on is s8ll protected by any armor.
+
+                A MechWarrior with the Zweihander Ability has mastered the ability to use his 'Mech's muscles,
+                melee weapons, and mass to their most devasta8ng effect in close combat.
+
+                Rather than focusing on speed like the Melee Master, the Zweihander focuses on power aZacks,
+                especially when using melee weapons such as clubs, swords, and hatchets. Though the brute
+                force they employ can poten8ally damage the aZacker's weapon, the sheer force can easily
+                cripple opponents in one blow.
+
+                The Zweihander ability grants the MechWarrior the ability to punch or use any one-handed
+                physical aZack weapons with both of his BaZleMech's arms, as long as the warrior's 'Mech is
+                equipped with hand actuators on both arms. A two-handed aZack can only be delivered to
+                targets in the Zweihander's front arc, and applies all To-Hit Modifiers for any damage to
+                actuators in both arms, in addi8on to the normal modifiers for movement and terrain. If this
+                aZack succeeds, it delivers addi8onal damage equal to 1 point per 10 full tons of the aZacker's
+                weight (2 if the aZacker's 'Mech has Triple-Strength Myomer ac8ve). However, the aZacker must
+                then make an immediate Cri8cal Hit check against his own unit on the arm where the aZacking
+                weapon is mounted (or on both arms, if the Zweihander aZack is delivered unarmed).
+
+                Any cri8cal hit effects that occur will apply in the End Phase of the current turn, and will not
+                affect the damage delivered by the Zweihander aZack itself.
+
+                If a Zweihander aZack fails, the MechWarrior must make an immediate Pilo8ng Skill Roll to avoid
+                falling, as if the aZacker failed at a kick aZack.
+
+                This ability can be used with improvised clubs (see pp. 145-146, TW), but automa8cally destroys
+                such clubs on a successful aZack, regardless of the club's construc8on.
+
+
+Forma&on Type                                   Command (CO p 63 CI p 21)
+Requirements
+Bonus Abili&es  At least one unit in the Command Lance must be designated as either the Force
+                commander; if addiAonal Command Lances are included, one unit in each must
+Antagoniser     be designated as a key lieutenant.
+
+                At least 50 percent of the units in this FormaAon must have one of the following
+                Unit Roles: Sniper, Missile Boat, Skirmisher, or Juggernaut. One addiAonal unit in
+                the lance must be a Brawler, Striker, or Scout. The unit designated as the Force
+                commander may be any of these prerequisite units.
+
+                Prior to the beginning of play, two of the non- commander units in this
+                formaAon receive one of the following Special Pilot AbiliAes for free (each unit
+                may receive a different SPA): Antagonizer (see p. 73), Combat IntuiAon (see p.
+                73), Blood Stalker (see p. 73), Eagle Eyes (see p. 74), Marksman (see p. 77), or
+                MulA-Tasker (see p. 78).
+
+                In addiAon to this, the commander's unit receives the TacAcal Genius SPA (see p.
+                80). If the Special Pilot AbiliAes rules are in effect and the commander already
+                has the TacAcal Genius SPA, instead add a +1 modifier to the force's IniAaAve roll
+                results, including any rerolls made as a result of the TacAcal Genius SPA).
+
+                The Antagonizer is a MechWarrior, pilot, or vehicle commander who has the uncanny
+                ability to get under an enemy's skin so much that the enemy forgets all other
+                considera?ons and concentrates solely on defea?ng the Antagonizer. To use this ability,
+                the Antagonizer must select a single opponent within 10 hexes of his own unit and have
+                line of sight to that opponent. The Antagonizer must then make a special
+                "psychological" aFack on the target in place of a normal weapon aFack, in the form of a
+                Pilo?ng Skill Roll with a +4 target modifier. If the Antagonizer-controlled unit succeeds in
+                this roll, the target unit becomes enraged at him for a number of turns equal to the
+                margin by which the roll succeeded. The enraged opponent unit must move toward the
+                Antagonizer at its best possible speed, using the most direct, passable route available.
+                The enraged unit may not target any other unit during this period; all weapons and
+                physical aFacks executed must be directed at the Antagonizer alone. If the raging unit
+                suffers damage from a weapon or physical aFack delivered by another unit, or the
+                Antagonizer moves more than 10 hexes away from the raging unit, the rage will "break,"
+                and the raging unit may resume normal ac?vity.
+
+                The Antagonizer can aFempt to taunt only one unit per turn, but may enrage mul?ple
+                units in this fashion. AFemp?ng to once again antagonize a unit that has already been
+                enraged in the current scenario results in a +2 target modifier to the Antagonizer's
+                Pilo?ng Skill roll per past success, reflec?ng the opposing warrior's realiza?on that they
+                are being toyed with.
+
+Blood Stalker   A ques?onable, but strangely effec?ve ability in many situa?ons, the Blood Stalker SPA
+                reflects a character's ability to single-mindedly focus on one--and only one--enemy
+                target, whether for reasons of personal honor, rage or simply an intense focus on a
+                single tac?cal objec?ve. This ability need not be tapped in every scenario in which the
+                character takes part, but if used, it can only be focused on one enemy unit per combat
+                scenario.
+
+                When used, the Blood Stalker Ability applies a -1 To-Hit modifier for all ranged aFacks
+                made by the warrior against his designated target. In exchange, however, any aFacks
+                directed against targets other than the one the Blood Stalker has designated suffer a +2
+                To-Hit modifier. These modifiers last un?l the End Phase of the first turn aZer the
+
+
+                 designated target retreats, or is otherwise defeated or destroyed. AZerwards, the ability
+                 deac?vates and the Blood Stalker modifiers no longer apply.
+
+Combat Intui-on  A MechWarrior, pilot, or vehicle crew commander with the Combat Intui?on SPA can
+                 accurately predict an opponent's ac?ons by focusing intently on them. To use this
+                 special ability, a player must declare that a pilot with this SPA is focusing on his
+                 environment during the End Phase. This ac?on is extremely taxing, and inflicts 1 point
+                 of pilot damage to the pilot. (For vehicle crews, they are stunned in the turn aZer next.)
+                 No Consciousness Roll is required when this damage is taken. Though Combat Intui?on
+                 may be used as oZen as every turn, this damage effect can pose a danger to the warrior
+                 if the ability is overused.
+
+                 In the following turn, the unit whose pilot has Combat Intui?on may take all of its
+                 ac?ons aZer all other units have acted (as if the unit with Combat Intui?on won
+                 Ini?a?ve over all other units in the field). Alterna?vely, the combat intui?ve unit may
+                 "pre-empt" the ac?ons of any other single unit that turn, and perform all of its
+                 movement and combat ac?ons before its chosen target can do so, and therefore the
+                 target's loca?on (for range purposes) and movement modifiers from its last turn s?ll
+                 apply. The effects of damage inflicted by an aFack made by Combat Intui?on take place
+                 immediately.
+
+Eagle's Eyes     The Eagle's Eyes ability reflects the capability of a par?cularly alert and sensor-savvy
+Marksman         warrior who can prac?cally detect threats even before his baFle computers iden?fy
+                 them.
+
+                 This ability grants the unit the effec?ve benefits of a Beagle Ac?ve Probe with a range of
+                 1 hex. If the unit already possesses advanced sensors or other technology that provides
+                 ac?ve probe capabili?es, the Eagle's Eyes ability stacks with this technology, adding 1
+                 hex of range to the probe's radius. In addi?on to this, a warrior with Eagle's Eyes can
+                 quickly discern the presence of any sta?c defense traps in the immediate vicinity--
+                 including pit traps and minefields of any kind. This capability adds a +2 target modifier
+                 to target numbers for minefields, booby traps or similar aFacks from traps. If the unit
+                 has the ability to clear minefields or traps, the unit receives a -2 target modifier to do
+                 so.
+
+                 The Marksman Ability enables a MechWarrior, ProtoMech pilot, fighter pilot, or
+                 vehicular crew gunner to potentially hit any desired location on a target. A pilot or
+                 gunner with the Marksman SPA can make a special Aimed Shot attack as if using a
+                 targeting computer (see p. 143, TW). The pilot's unit must remain stationary and make
+                 no physical attacks during the round in which he uses this ability. In addition, only one
+                 of the unit's weapons may be used; no other weapon may be fired in the same turn.
+
+                 The Marksman Ability may be combined with a targeting computer or enhanced-
+                 imaging technology; if the warrior's unit is equipped with such items and they are
+                 active when this ability is used, the Aimed Shot attack receives a -2 To-Hit modifier.
+
+
+Forma&on Type                                  Command - Order (CO p 63)
+Requirements
+                Exclusive to House Kurita Forces. All units must be of the same weight class and
+                model (all Dragons, Grand Dragons, Panthers, etc.).
+
+Bonus Abili&es  Designate one unit as the FormaAon's commander; that unit receives the
+                TacAcal Genius, Antagonizer or Sniper SPA (see pp. 73 and 80). All units in the
+                FormaAon receive the Iron Will or Speed Demon SPA SPA (see pp. 76 and 80,
+                respecAvely); the enAre FormaAon must select the same ability.
+
+Antagoniser     The Antagonizer is a MechWarrior, pilot, or vehicle commander who has the uncanny
+Sniper          ability to get under an enemy's skin so much that the enemy forgets all other
+                considera?ons and concentrates solely on defea?ng the Antagonizer. To use this ability,
+                the Antagonizer must select a single opponent within 10 hexes of his own unit and have
+                line of sight to that opponent. The Antagonizer must then make a special
+                "psychological" aFack on the target in place of a normal weapon aFack, in the form of a
+                Pilo?ng Skill Roll with a +4 target modifier. If the Antagonizer-controlled unit succeeds in
+                this roll, the target unit becomes enraged at him for a number of turns equal to the
+                margin by which the roll succeeded. The enraged opponent unit must move toward the
+                Antagonizer at its best possible speed, using the most direct, passable route available.
+                The enraged unit may not target any other unit during this period; all weapons and
+                physical aFacks executed must be directed at the Antagonizer alone. If the raging unit
+                suffers damage from a weapon or physical aFack delivered by another unit, or the
+                Antagonizer moves more than 10 hexes away from the raging unit, the rage will "break,"
+                and the raging unit may resume normal ac?vity.
+
+                The Antagonizer can aFempt to taunt only one unit per turn, but may enrage mul?ple
+                units in this fashion. AFemp?ng to once again antagonize a unit that has already been
+                enraged in the current scenario results in a +2 target modifier to the Antagonizer's
+                Pilo?ng Skill roll per past success, reflec?ng the opposing warrior's realiza?on that they
+                are being toyed with.
+
+                The Sniper Special Pilot Ability reduces the Medium and Long Range A%ack
+                modifiers by half, so an a%ack delivered at Medium, Long or Extreme ranges
+                applies a +1 To-Hit modifier at Medium Range (rather than +2), and a +2 To-Hit
+                modifier at Long Range (rather than +4).
+
+
+Tac-cal Genius  A Force commander with the TacAcal Genius SPA has a superior grasp of the
+Iron Will       ba%lefield situaAon over and above his own innate combat sense, and can tap
+Speed Demon     into this ability to maintain control in even the most chaoAc firefights. This
+                ability has no effect, however, if the character is not the field commander for his
+                Force.
+                A commander with the TacAcal Genius ability may re-roll his force's IniAaAve.
+                However, this second roll stands, even if the result is worse than the first.
+
+                This warrior knows no fear. A unit with this ability is resistant to "psychological
+                a%acks" by opposing units, and can even overcome the natural impulse to flee
+                when all hope seems lost. When an opponent uses the Animal Mimicry,
+                Antagonizer, or Demoralizer SPAs against a unit will Iron Will, apply a +2 target
+                modifier to the PiloAng Skill Roll required to acAvate the ability.
+                Furthermore, if Morale rules are in play (see p. 179, TO:AR), a unit controlled by
+                a pilot or crew with this ability adds a -2 modifier to avoid being routed or when
+                recovering its nerve.
+
+                A pilot with the Speed Demon SPA can really pour it on! As long as his unit
+                makes no weapon or physical a%acks during a turn, a vehicle piloted/driven by a
+                character with the Speed Demon ability adds 1 MP to the unit's
+                Running/Flanking movement and 2 MPs to its SprinAng movement.
+
+
+Forma&on Type                                  Command - Vehicle (CO p 63)
+Requirements
+Bonus Abili&es  One unit in the Vehicle Command Lance must be designated as the Force
+                commander's unit. One pair of vehicles needs to have the Sniper, Missile Boat,
+Antagoniser     Skirmisher, or Juggernaut Unit Roles.
+
+                Prior to the beginning of play, two of the non- commander units in this
+                formaAon receive one of the following Special Pilot AbiliAes for free (each unit
+                may receive a different SPA): Antagonizer (see p. 73), Combat IntuiAon (see p.
+                73), Blood Stalker (see p. 73), Eagle Eyes (see p. 74), Marksman (see p. 77), or
+                MulA-Tasker (see p. 78).
+
+                In addiAon to this, the commander's unit receives the TacAcal Genius SPA (see p.
+                80). If the Special Pilot AbiliAes rules are in effect and the commander already
+                has the TacAcal Genius SPA, instead add a +1 modifier to the force's IniAaAve roll
+                results, including any rerolls made as a result of the TacAcal Genius SPA).
+
+                The Antagonizer is a MechWarrior, pilot, or vehicle commander who has the uncanny
+                ability to get under an enemy's skin so much that the enemy forgets all other
+                considera?ons and concentrates solely on defea?ng the Antagonizer. To use this ability,
+                the Antagonizer must select a single opponent within 10 hexes of his own unit and have
+                line of sight to that opponent. The Antagonizer must then make a special
+                "psychological" aFack on the target in place of a normal weapon aFack, in the form of a
+                Pilo?ng Skill Roll with a +4 target modifier. If the Antagonizer-controlled unit succeeds in
+                this roll, the target unit becomes enraged at him for a number of turns equal to the
+                margin by which the roll succeeded. The enraged opponent unit must move toward the
+                Antagonizer at its best possible speed, using the most direct, passable route available.
+                The enraged unit may not target any other unit during this period; all weapons and
+                physical aFacks executed must be directed at the Antagonizer alone. If the raging unit
+                suffers damage from a weapon or physical aFack delivered by another unit, or the
+                Antagonizer moves more than 10 hexes away from the raging unit, the rage will "break,"
+                and the raging unit may resume normal ac?vity.
+
+                The Antagonizer can aFempt to taunt only one unit per turn, but may enrage mul?ple
+                units in this fashion. AFemp?ng to once again antagonize a unit that has already been
+                enraged in the current scenario results in a +2 target modifier to the Antagonizer's
+                Pilo?ng Skill roll per past success, reflec?ng the opposing warrior's realiza?on that they
+                are being toyed with.
+
+Blood Stalker   A ques?onable, but strangely effec?ve ability in many situa?ons, the Blood Stalker SPA
+                reflects a character's ability to single-mindedly focus on one--and only one--enemy
+                target, whether for reasons of personal honor, rage or simply an intense focus on a
+                single tac?cal objec?ve. This ability need not be tapped in every scenario in which the
+                character takes part, but if used, it can only be focused on one enemy unit per combat
+                scenario.
+
+                When used, the Blood Stalker Ability applies a -1 To-Hit modifier for all ranged aFacks
+                made by the warrior against his designated target. In exchange, however, any aFacks
+                directed against targets other than the one the Blood Stalker has designated suffer a +2
+                To-Hit modifier. These modifiers last un?l the End Phase of the first turn aZer the
+                designated target retreats, or is otherwise defeated or destroyed. AZerwards, the ability
+                deac?vates and the Blood Stalker modifiers no longer apply.
+
+
+Combat Intui-on  A MechWarrior, pilot, or vehicle crew commander with the Combat Intui?on SPA can
+                 accurately predict an opponent's ac?ons by focusing intently on them. To use this
+                 special ability, a player must declare that a pilot with this SPA is focusing on his
+                 environment during the End Phase. This ac?on is extremely taxing, and inflicts 1 point
+                 of pilot damage to the pilot. (For vehicle crews, they are stunned in the turn aZer next.)
+                 No Consciousness Roll is required when this damage is taken. Though Combat Intui?on
+                 may be used as oZen as every turn, this damage effect can pose a danger to the warrior
+                 if the ability is overused.
+
+                 In the following turn, the unit whose pilot has Combat Intui?on may take all of its
+                 ac?ons aZer all other units have acted (as if the unit with Combat Intui?on won
+                 Ini?a?ve over all other units in the field). Alterna?vely, the combat intui?ve unit may
+                 "pre-empt" the ac?ons of any other single unit that turn, and perform all of its
+                 movement and combat ac?ons before its chosen target can do so, and therefore the
+                 target's loca?on (for range purposes) and movement modifiers from its last turn s?ll
+                 apply. The effects of damage inflicted by an aFack made by Combat Intui?on take place
+                 immediately.
+
+Eagle's Eyes     The Eagle's Eyes ability reflects the capability of a par?cularly alert and sensor-savvy
+Marksman         warrior who can prac?cally detect threats even before his baFle computers iden?fy
+                 them.
+
+                 This ability grants the unit the effec?ve benefits of a Beagle Ac?ve Probe with a range of
+                 1 hex. If the unit already possesses advanced sensors or other technology that provides
+                 ac?ve probe capabili?es, the Eagle's Eyes ability stacks with this technology, adding 1
+                 hex of range to the probe's radius. In addi?on to this, a warrior with Eagle's Eyes can
+                 quickly discern the presence of any sta?c defense traps in the immediate vicinity--
+                 including pit traps and minefields of any kind. This capability adds a +2 target modifier
+                 to target numbers for minefields, booby traps or similar aFacks from traps. If the unit
+                 has the ability to clear minefields or traps, the unit receives a -2 target modifier to do
+                 so.
+
+                 The Marksman Ability enables a MechWarrior, ProtoMech pilot, fighter pilot, or
+                 vehicular crew gunner to potentially hit any desired location on a target. A pilot or
+                 gunner with the Marksman SPA can make a special Aimed Shot attack as if using a
+                 targeting computer (see p. 143, TW). The pilot's unit must remain stationary and make
+                 no physical attacks during the round in which he uses this ability. In addition, only one
+                 of the unit's weapons may be used; no other weapon may be fired in the same turn.
+
+                 The Marksman Ability may be combined with a targeting computer or enhanced-
+                 imaging technology; if the warrior's unit is equipped with such items and they are
+                 active when this ability is used, the Aimed Shot attack receives a -2 To-Hit modifier.
+
+Tac-cal Genius   A Force commander with the Tac?cal Genius SPA has a superior grasp of the baFlefield
+                 situa?on over and above his own innate combat sense, and can tap into this ability to
+                 maintain control in even the most chao?c firefights. This ability has no effect, however,
+                 if the character is not the field commander for his Force.
+
+                 A commander with the Tac?cal Genius ability may re-roll his force's Ini?a?ve. However,
+                 this second roll stands, even if the result is worse than the first.
+
+
+Forma&on Type                                       Fire (CO p 64 CI p 21)
+Requirements
+                At least 75 percent of the units in this FormaAon must have either the Missile
+                Boat or Sniper Unit Roles.
+
+Bonus Abili&es  At the beginning of each turn, up to two units in this FormaAon may receive the
+                Sniper Special Pilot Ability (see p. 80), which will affect their weapon a%acks
+                during that turn.
+
+Sniper          The Sniper Special Pilot Ability reduces the Medium and Long Range A%ack
+                modifiers by half, so an a%ack delivered at Medium, Long or Extreme ranges
+                applies a +1 To-Hit modifier at Medium Range (rather than +2), and a +2 To-Hit
+                modifier at Long Range (rather than +4).
+
+
+Forma&on Type                                     Fire - An&-Air (CO p 64)
+Requirements
+                At least 75 percent of the units in this FormaAon must have either the Missile
+                Boat or Sniper Unit Roles.
+
+                In addiAon to the requirements of the standard Fire Lance, at least two units in
+                an AnA-Air Lance must possess an LBX autocannon, a standard autocannon, an
+                arAllery weapon, or the AnA-Aircraj TargeAng Quirk (see p. 225, p. 60, ASC).
+
+Bonus Abili&es  At the beginning of each turn, up to two units in this FormaAon may receive the
+                AnA-Aircraj Specialist Special Command Ability (see p. 83). This Special
+                Command Ability will affect the weapon a%acks made by the designated units
+                during that turn.
+
+An--AircraI     A porAon of the Force specializes in a%acks against airborne units. Any number
+TargeJng SCA    of units in the Force may be designated as AnA-Aircraj Specialists. All weapon
+                a%acks against airborne units from AnA-Aircraj Specialists receive a -2 To-Hit
+                modifier. Against all ground targets (including grounded aerospace units), apply
+                a +1 To-Hit modifier. This ability can only be taken by non-aerospace units; any
+                aerospace units in a Force with this ability do not gain its benefits.
+
+
+Forma&on Type                                     Fire - Ar&llery (CO p 64)
+Requirements    At least two units in this FormaAon must have an ArAllery weapon.
+
+Bonus Abili&es  At the beginning of each turn, up to two units in this FormaAon may receive the
+                Oblique ArAlleryman Special Pilot Ability (see p. 78), which will affect their
+                arAllery weapon a%acks made during that turn
+
+Oblique         The Oblique ArAlleryman Ability grants the operator of any arAllery piece the
+Ar-lleryman     ability to direct strikes against targets farther away than the weapon is normally
+                rated to reach. Able to quickly sense the opAmum trajectory and take weather
+                condiAons into account, a gunner with this ability increases the range of his
+                arAllery weapon by 10 percent (rounded up) in meters. (For reference: the
+                arAllery weapon ranges given in Tac2cal Opera2ons: AR represent the weapon's
+                range in Ba7leTech mapsheets, each of which represents an area roughly 500
+                meters across. To find an arAllery weapon's range in meters, simply mulAply its
+                Tac2cal Opera2ons range by 500. Thus, the Inner Sphere Arrow IV Missile, with a
+                range of 8, can reach targets up to 4,000 meters away. This is extended to 4,400
+                meters by the Oblique ArAlleryman Ability.)
+
+                In addiAon to extending the weapon's range, if an arAllery a%ack misses, the
+                Oblique ArAlleryman ability reduces the shot's sca%er distance by 2 hexes (to a
+                minimum of 0).
+
+
+Forma&on Type                                       Fire - Direct Fire (CO p 64)
+Requirements
+                   At least two units in this FormaAon must be heavy or larger, and all units in this
+                   FormaAon must be able to deliver at least 10 points of damage at a range of 18
+                   hexes or more.
+
+Bonus Abili&es     At the beginning of each turn, up to two units in this FormaAon may receive the
+                   Weapon Specialist SPA (see p. 82). This ability will affect the weapon a%acks
+                   made by the designated units during that turn.
+
+Weapon Specialist  A MechWarrior, ProtoMech pilot, fighter pilot or gunner with the Weapon
+                   Specialist ability is excepAonally proficient with a single type of weapon system.
+                   When acquiring this ability, the warrior must idenAfy a specific weapon as their
+                   ulAmate "weapon of choice" in ba%le. For example, a MechWarrior can choose
+                   the medium laser, while a vehicle gunner might choose the LRM 10. When
+                   making a%acks using their chosen weapon, the Weapon Specialist applies a -2
+                   To-Hit Modifier.
+
+
+Forma&on Type                                   Fire - Fire Support (CO p 64)
+Requirements
+                 At least three units in this FormaAon must have a weapon capable of indirect
+                 fire.
+
+Bonus Abili&es   At the beginning of each turn, up to two units in this FormaAon may receive the
+                 Oblique A%acker Special Pilot Ability (see p. 78), which will affect their indirect
+                 weapon a%acks during that turn.
+
+Oblique A5acker  A MechWarrior or gunner with the Oblique A%acker Ability is well versed at
+                 execuAng indirect-fire a%acks using LRMs and arAllery (see p. 111, TW, and pp.
+                 147-154, TO:AR). In addiAon to receiving a -1 To-Hit Modifier to their a%ack
+                 when firing indirectly, this warrior can idenAfy the target's locaAon without the
+                 benefit of a spo%er.
+
+
+Forma&on Type                                    Fire - Light Fire (CO p 64)
+Requirements
+                No unit of heavy weight or larger may be included. At least 75 percent of the
+                units in this FormaAon must have either the Missile Boat or Sniper Unit Roles
+
+Bonus Abili&es  Coordinated Fire Support--If a unit in this FormaAon hits a target with at least
+                one of its weapons, other units in this FormaAon making weapon a%acks against
+                the same target receive a -1 modifier to their a%ack rolls. This bonus is
+                cumulaAve per a%acking unit, up to a -3 To-Hit Modifier.
+
+
+Forma&on Type                                     Nova (CO p 64 CI p 23*)
+Requirements
+Bonus Abili&es  A Clan 'Mech Star (which may be constructed to claim any other applicable
+                FormaAon Type), plus a Star of Clan ba%le armor units.
+Non-Clan
+                All five 'Mechs in the Nova must be OmniMechs (OMNI special ability in Alpha
+                Strike), while all five ba%le armor units must be mechanized ba%le armor (MEC
+                special ability in Alpha Strike).
+
+                The 'Mech units in this FormaAon receive the bonus abiliAes appropriate to their
+                FormaAon Type. The ba%le armor units in a Nova do not receive these benefits,
+                nor do they count towards the 'Mech Star's FormaAon requirements.
+
+                [Mounted infantry in a Nova Forma2on may make weapon a7acks. These
+                mounted a7acks use the a7acker movement modifier of the transport along
+                with an addi2onal +2 Target Number modifier for being mounted] * Addi-on
+                from CI
+
+                The Inner Sphere eventually adopted similar formaAons to the Clan Nova as they
+                began to develop ba%le armor units of their own. For the most part, the Inner
+                Sphere, Periphery, and mercenary groups that did so treated such groupings as
+                transient formaAons, and thus counted the composite 'Mech and ba%le armor
+                lances as separate formaAons working close together, with one 4-'Mech lance
+                playing transport for one 4-squad lance of ba%le armor troops. The Word of
+                Blake did much the same, but with a specialized 6-'Mech Level II formaAon that
+                combined with a 6-squad ba%le armor Level II to create what they called a
+                "Choir" formaAon.
+
+                Aside from the different number of 'Mech units (to an equal number of ba%le
+                armor squads), these non-Clan Nova equivalents differ from the Clan version in
+                that they do not require all of their 'Mechs to be OmniMechs. However, for
+                every 'Mech that lacks the OMNI special, a corresponding number of ba%le
+                armor units must have the XMEC special instead of the MEC special.
+
+                Other than these changes, non-Clan mechanized ba%le armor combinaAons
+                follow the same organizaAonal and bonus ability rules as the basic Clan Nova
+                formaAon.
+
+
+Forma&on Type                                          Pursuit (CO p 65)
+Requirements
+                All units in this FormaAon must be light or medium, and 75 percent of the units
+                in this FormaAon must have a Walk/Cruise speed of 6 or more, regardless of
+                jumping capability. At least one unit in the Pursuit Lance must have a weapon
+                that can deal 5 or more points of damage at a range of 15 hexes or more.
+
+Bonus Abili&es  75 percent of the units in this FormaAon receive the Blood Stalker Special Pilot
+                Ability (see p. 73).
+
+Blood Stalker   A ques?onable, but strangely effec?ve ability in many situa?ons, the Blood Stalker SPA
+                reflects a character's ability to single-mindedly focus on one--and only one--enemy
+                target, whether for reasons of personal honor, rage or simply an intense focus on a
+                single tac?cal objec?ve. This ability need not be tapped in every scenario in which the
+                character takes part, but if used, it can only be focused on one enemy unit per combat
+                scenario.
+
+                When used, the Blood Stalker Ability applies a -1 To-Hit modifier for all ranged aFacks
+                made by the warrior against his designated target. In exchange, however, any aFacks
+                directed against targets other than the one the Blood Stalker has designated suffer a +2
+                To-Hit modifier. These modifiers last un?l the End Phase of the first turn aZer the
+                designated target retreats, or is otherwise defeated or destroyed. AZerwards, the ability
+                deac?vates and the Blood Stalker modifiers no longer apply.
+
+
+Forma&on Type                                    Pursuit - Probe (CO p 65)
+Requirements
+                No units of assault weight or larger may be included, and 75 percent of the units
+                in this FormaAon must have a Walk/Cruise speed of 6 or more, regardless of
+                jump capability. All units must be able to deliver at least 10 points of damage at
+                a range of 9 hexes or more.
+
+Bonus Abili&es  75 percent of the units in this FormaAon receive the Blood Stalker Special Pilot
+                Ability (see p. 73).
+
+Blood Stalker   A ques?onable, but strangely effec?ve ability in many situa?ons, the Blood Stalker SPA
+                reflects a character's ability to single-mindedly focus on one--and only one--enemy
+                target, whether for reasons of personal honor, rage or simply an intense focus on a
+                single tac?cal objec?ve. This ability need not be tapped in every scenario in which the
+                character takes part, but if used, it can only be focused on one enemy unit per combat
+                scenario.
+
+                When used, the Blood Stalker Ability applies a -1 To-Hit modifier for all ranged aFacks
+                made by the warrior against his designated target. In exchange, however, any aFacks
+                directed against targets other than the one the Blood Stalker has designated suffer a +2
+                To-Hit modifier. These modifiers last un?l the End Phase of the first turn aZer the
+                designated target retreats, or is otherwise defeated or destroyed. AZerwards, the ability
+                deac?vates and the Blood Stalker modifiers no longer apply.
+
+
+Forma&on Type                                    Pursuit - Sweep (CO p 65)
+Requirements
+                All units in this FormaAon must be light or medium, and have a Walk/Cruise
+                speed of 5 or more, regardless of jumping capability. All Sweep Lance units must
+                be able to deliver at least 10 points of damage at a range of 6 hexes or more.
+
+Bonus Abili&es  75 percent of the units in this FormaAon receive the Blood Stalker Special Pilot
+                Ability (see p. 73).
+
+Blood Stalker   A ques?onable, but strangely effec?ve ability in many situa?ons, the Blood Stalker SPA
+                reflects a character's ability to single-mindedly focus on one--and only one--enemy
+                target, whether for reasons of personal honor, rage or simply an intense focus on a
+                single tac?cal objec?ve. This ability need not be tapped in every scenario in which the
+                character takes part, but if used, it can only be focused on one enemy unit per combat
+                scenario.
+
+                When used, the Blood Stalker Ability applies a -1 To-Hit modifier for all ranged aFacks
+                made by the warrior against his designated target. In exchange, however, any aFacks
+                directed against targets other than the one the Blood Stalker has designated suffer a +2
+                To-Hit modifier. These modifiers last un?l the End Phase of the first turn aZer the
+                designated target retreats, or is otherwise defeated or destroyed. AZerwards, the ability
+                deac?vates and the Blood Stalker modifiers no longer apply.
+
+
+Forma&on Type                                       Recon (CO p 65 CI p 22)
+Requirements
+Bonus Abili&es    All units in this FormaAon must possess a minimum Walk/Cruise speed of 5. At
+                  least two units in this FormaAon must have the Scout or Striker Unit Roles.
+Eagle's Eyes
+                  At the beginning of play, the Recon Lance's controlling player must choose either
+Maneuvering Ace   the Eagle's Eyes or Maneuvering Ace SPAs (see pp. 74 and 77, respecAvely), and
+                  apply the chosen ability to up to three units in the FormaAon. The ability cannot
+                  be switched to other units in the FormaAon during the game, nor can the SPA
+                  chosen at the start of play be changed during the scenario.
+
+                  In addiAon, all units in this FormaAon receive the Forward Observer SPA (see p.
+                  75).
+
+                  The Eagle's Eyes ability reflects the capability of a par?cularly alert and sensor-savvy
+                  warrior who can prac?cally detect threats even before his baFle computers iden?fy
+                  them.
+
+                  This ability grants the unit the effec?ve benefits of a Beagle Ac?ve Probe with a range of
+                  1 hex. If the unit already possesses advanced sensors or other technology that provides
+                  ac?ve probe capabili?es, the Eagle's Eyes ability stacks with this technology, adding 1
+                  hex of range to the probe's radius. In addi?on to this, a warrior with Eagle's Eyes can
+                  quickly discern the presence of any sta?c defense traps in the immediate vicinity--
+                  including pit traps and minefields of any kind. This capability adds a +2 target modifier
+                  to target numbers for minefields, booby traps or similar aFacks from traps. If the unit
+                  has the ability to clear minefields or traps, the unit receives a -2 target modifier to do
+                  so.
+
+                  MechWarriors and crews with the Maneuvering Ace SPA are especially good at
+                  execu?ng quick turns and maneuvering in ?ght confines. Bipedal 'Mech units and VTOL
+                  units at Cruising speed whose pilots possess this ability can perform the lateral shiZ
+                  maneuver normally available only to four-legged 'Mechs (see p. 50, TW), while four-
+                  legged 'Mechs can perform the same ac?on for 1 less MP than usual. Vehicle crews
+                  receive a -1 target modifier on any Pilo?ng Skill Rolls required if the vehicle fails to fulfill
+                  the requirements for a turn mode (see p. 23, TO:AR), while aerospace units reduce the
+                  Thrust Point costs for any special maneuvers by 1.
+
+                  In addi?on to the above, all units piloted by a Maneuvering Ace receive a -1 target
+                  modifier for any Pilo?ng Skill Rolls needed to avoid skidding, sideslipping or, in the case
+                  of aerospace units, out-of-control effects.
+
+Forward Observer  The Forward Observer is a warrior whose finely-honed direc?on sense, keen eyesight,
+                  and intelligence have made him an invaluable asset for ar?llery direc?on. When this
+                  character spots for an ar?llery unit, the ar?llery unit receives a -1 target modifier on
+                  their ar?llery aFack roll. Furthermore, when helping the ar?llery gunner adjust his fire,
+                  the Forward Observer's ability applies an addi?onal -2 target modifier un?l the ar?llery
+                  gunner strikes his designated target area. The Forward Observer can spot without giving
+                  a To-Hit Modifier to the ar?llery aFack for the spoFer firing.
+
+
+Forma&on Type                                             Recon - Heavy
+Requirements
+Bonus Abili&es    All units in this FormaAon must have a Walk/Cruise speed of 4 or more, and at
+Eagle's Eyes      least two must have a Walk/ Cruise of 5 or more; both requirements are
+                  regardless of jump capability. At least one unit must be heavy or assault weight.
+Maneuvering Ace   At least two units in this FormaAon must have the Scout Unit Role
+
+                  At the beginning of play, the Recon Lance's controlling player must choose either
+                  the Eagle's Eyes or Maneuvering Ace SPAs (see pp. 74 and 77, respecAvely), and
+                  apply the chosen ability to up to two units in the FormaAon. The ability cannot
+                  be switched to other units in the FormaAon during the game, nor can the SPA
+                  chosen at the start of play be changed during the scenario.
+
+                  In addiAon, all units in this FormaAon receive the Forward Observer SPA (see p.
+                  75).
+
+                  The Eagle's Eyes ability reflects the capability of a par?cularly alert and sensor-savvy
+                  warrior who can prac?cally detect threats even before his baFle computers iden?fy
+                  them.
+
+                  This ability grants the unit the effec?ve benefits of a Beagle Ac?ve Probe with a range of
+                  1 hex. If the unit already possesses advanced sensors or other technology that provides
+                  ac?ve probe capabili?es, the Eagle's Eyes ability stacks with this technology, adding 1
+                  hex of range to the probe's radius. In addi?on to this, a warrior with Eagle's Eyes can
+                  quickly discern the presence of any sta?c defense traps in the immediate vicinity--
+                  including pit traps and minefields of any kind. This capability adds a +2 target modifier
+                  to target numbers for minefields, booby traps or similar aFacks from traps. If the unit
+                  has the ability to clear minefields or traps, the unit receives a -2 target modifier to do
+                  so.
+
+                  MechWarriors and crews with the Maneuvering Ace SPA are especially good at
+                  execu?ng quick turns and maneuvering in ?ght confines. Bipedal 'Mech units and VTOL
+                  units at Cruising speed whose pilots possess this ability can perform the lateral shiZ
+                  maneuver normally available only to four-legged 'Mechs (see p. 50, TW), while four-
+                  legged 'Mechs can perform the same ac?on for 1 less MP than usual. Vehicle crews
+                  receive a -1 target modifier on any Pilo?ng Skill Rolls required if the vehicle fails to fulfill
+                  the requirements for a turn mode (see p. 23, TO:AR), while aerospace units reduce the
+                  Thrust Point costs for any special maneuvers by 1.
+
+                  In addi?on to the above, all units piloted by a Maneuvering Ace receive a -1 target
+                  modifier for any Pilo?ng Skill Rolls needed to avoid skidding, sideslipping or, in the case
+                  of aerospace units, out-of-control effects.
+
+Forward Observer  The Forward Observer is a warrior whose finely-honed direc?on sense, keen eyesight,
+                  and intelligence have made him an invaluable asset for ar?llery direc?on. When this
+                  character spots for an ar?llery unit, the ar?llery unit receives a -1 target modifier on
+                  their ar?llery aFack roll. Furthermore, when helping the ar?llery gunner adjust his fire,
+                  the Forward Observer's ability applies an addi?onal -2 target modifier un?l the ar?llery
+                  gunner strikes his designated target area. The Forward Observer can spot without giving
+                  a To-Hit Modifier to the ar?llery aFack for the spoFer firing.
+
+
+Forma&on Type                                       Recon - Light (CO p 65)
+Requirements
+                  All units in this FormaAon must be light, with a minimum Walk/Cruise speed of
+Bonus Abili&es    6, regardless of jump capability. Furthermore, all units in this FormaAon must
+                  have the Scout Unit Role.
+
+                  At the beginning of play, the Recon Lance's controlling player must choose either
+                  the Eagle's Eyes or Maneuvering Ace SPAs (see pp. 74 and 77, respecAvely), and
+                  apply the chosen ability to all units in the FormaAon. The ability cannot be
+                  switched to other units in the FormaAon during the game, nor can the SPA
+                  chosen at the start of play be changed during the scenario.
+
+                  In addiAon, all units in this FormaAon receive the Forward Observer SPA (see p.
+                  75).
+
+Eagle's Eyes      The Eagle's Eyes ability reflects the capability of a par?cularly alert and sensor-savvy
+Maneuvering Ace   warrior who can prac?cally detect threats even before his baFle computers iden?fy
+                  them.
+
+                  This ability grants the unit the effec?ve benefits of a Beagle Ac?ve Probe with a range of
+                  1 hex. If the unit already possesses advanced sensors or other technology that provides
+                  ac?ve probe capabili?es, the Eagle's Eyes ability stacks with this technology, adding 1
+                  hex of range to the probe's radius. In addi?on to this, a warrior with Eagle's Eyes can
+                  quickly discern the presence of any sta?c defense traps in the immediate vicinity--
+                  including pit traps and minefields of any kind. This capability adds a +2 target modifier
+                  to target numbers for minefields, booby traps or similar aFacks from traps. If the unit
+                  has the ability to clear minefields or traps, the unit receives a -2 target modifier to do
+                  so.
+
+                  MechWarriors and crews with the Maneuvering Ace SPA are especially good at
+                  execu?ng quick turns and maneuvering in ?ght confines. Bipedal 'Mech units and VTOL
+                  units at Cruising speed whose pilots possess this ability can perform the lateral shiZ
+                  maneuver normally available only to four-legged 'Mechs (see p. 50, TW), while four-
+                  legged 'Mechs can perform the same ac?on for 1 less MP than usual. Vehicle crews
+                  receive a -1 target modifier on any Pilo?ng Skill Rolls required if the vehicle fails to fulfill
+                  the requirements for a turn mode (see p. 23, TO:AR), while aerospace units reduce the
+                  Thrust Point costs for any special maneuvers by 1.
+
+                  In addi?on to the above, all units piloted by a Maneuvering Ace receive a -1 target
+                  modifier for any Pilo?ng Skill Rolls needed to avoid skidding, sideslipping or, in the case
+                  of aerospace units, out-of-control effects.
+
+Forward Observer  The Forward Observer is a warrior whose finely-honed direc?on sense, keen eyesight,
+                  and intelligence have made him an invaluable asset for ar?llery direc?on. When this
+                  character spots for an ar?llery unit, the ar?llery unit receives a -1 target modifier on
+                  their ar?llery aFack roll. Furthermore, when helping the ar?llery gunner adjust his fire,
+                  the Forward Observer's ability applies an addi?onal -2 target modifier un?l the ar?llery
+                  gunner strikes his designated target area. The Forward Observer can spot without giving
+                  a To-Hit Modifier to the ar?llery aFack for the spoFer firing.
+
+
+Forma&on Type                                           Security (CO p 65)
+Requirements
+Bonus Abili&es    At least one unit in this FormaAon must have the Scout or Striker Unit Role, and
+                  at least one unit must have the Sniper or Missile Boat Unit Role. Only one
+Environmental     assault unit may be included in the FormaAon.
+Specialist
+                  If acAng as the Defender in a scenario, at the beginning of play 75 percent of the
+                  units in this FormaAon are assigned Environmental Specialist or Terrain Master
+                  SPA (see pp. 74 and 81, respecAvely) of their choice; the same variaAon of the
+                  SPA must be chosen for each unit. If not acAng as the Defender, 75 percent of
+                  the units in this FormaAon are assigned the Speed Demon SPA at the beginning
+                  of play.
+
+                  The Environmental Specialist not only has learned to survive in a harsh environment,
+                  but can actually thrive in it. Unlike the Terrain Master ability, the Environmental
+                  Specialist ability only applies to those weather and atmospheric condi?ons that would
+                  incur modifiers to movement and targe?ng, such as constantly strong winds, heavy
+                  rains, snow and ice condi?ons, and the like.
+
+                  An Environmental Specialist reduces by half (rounding down) all movement and Pilo?ng
+                  Skill penal?es related to the environment they are specialized in, when opera?ng under
+                  such condi?ons.
+
+                  Furthermore, if the environment affects weapon aFacks in any way, the Environmental
+                  Specialist receives a -1 target modifier for all aFacks he makes under these condi?ons.
+
+Terrain Master -  Unit Type: Combat Vehicle (only if the unit has the tracked or wheeled mo?ve types)
+Drag Racer
+                  Can only be used by Tracked and Wheeled Vehicles. Drag Racer Terrain Masters are the
+Terrain Master    terror of urban environments. This ability provides an extra +1 MP to the Drag Racer's
+(Forest Ranger)   Cruise MP, +2 to the unit's Flank MP, and +3 to its Sprint MP as long as the road surface
+                  is Paved, Ice, or even Black Ice. These modifiers are cumula?ve with the effects of the
+                  Speed Demon SPA--see page 80. In addi?on, the Drag Racer receives a -2 target
+                  modifier to all Driving Skill Rolls made while on such smooth surfaces, including rolls
+                  made to avoid skidding. As a special maneuver, Drag Racers moving at Flank speed or
+                  faster can also execute a forward-only Lateral ShiZ maneuver, similar to four-legged
+                  'Mechs (see p. 50, TW).
+
+                  Unit Type: Any non-airborne unit
+
+                  Forest Ranger Terrain Masters are skilled at making good choices when moving their
+                  vehicles through light or heavy foliage. This ability subtracts 1 MP from all movement
+                  costs the Forest Ranger's unit incurs when crossing through all woods and jungle
+                  terrain, and applies a -1 target modifier to any Pilo?ng Skill Rolls required when
+                  crossing through jungle terrain. Furthermore, if the Forest Ranger uses Walking or
+                  Cruising movement rates, they can use the trees, brush, and uneven ground for beFer
+                  cover than most, imposing an addi?onal +1 To-Hit Modifier against any aFacks directed
+                  against the unit while it is within wooded or jungle terrain.
+
+
+Terrain Master  Unit Type: 'Mechs, ProtoMechs
+(Frogman)
+                Can only be used by 'Mechs and ProtoMechs. Frogman Terrain Masters are skilled at
+Terrain Master  moving through water. This ability subtracts 1 MP from all movement costs the 'Mech
+(Mountaineer)   or ProtoMech incurs when maneuvering through water terrain deeper than Depth 1,
+                and applies a -1 target modifier to any Pilo?ng Skill Rolls required when submerged,
+Terrain Master  including those used for physical aFacks.
+(Nightwalker)
+                Furthermore, if using the Extreme Depth rules (see p. 40, TO:AR), the Frogman applies a
+Terrain Master  +2 target modifier for any Crush Depth Checks.
+(Swamp Beast)
+                Unit Type: Any non-airborne unit
+Speed Demon
+                The Mountaineer Terrain Master has extensive experience naviga?ng the rocky features
+                and sleep slopes common to mountainous regions. The Mountaineer subtracts 1 MP
+                from all movement costs their unit incurs when crossing through gravel piles,
+                rough/ultra-rough, or rubble/ultra-rubble terrain, and for any level changes, including
+                those that involve sheer cliffs. In addi?on, the Mountaineer Terrain Master applies a -1
+                target modifier to any Pilo?ng Skill Rolls required when crossing through such terrain.
+
+                Unit Type: Any non-airborne unit
+
+                The Nightwalker Terrain Master can ignore all night- or darkness-based MP modifiers
+                imposed by unusual light conditions, including Dawn, Dusk, Glare, Full Moon, Night,
+                Moonless Night, Pitch Black, or Solar Flare, as long as the unit maintains a Walk or
+                Cruise movement rate. If the unit spends Flank, Jumping, Running, or Sprinting MPs, the
+                Nightwalker may only reduce the MP costs imposed by these conditions by 1 MP (to a
+                minimum of 0). This ability does not affect the Nightwalker's Gunnery Skill.
+                Unit Type: Any non-airborne unit
+
+                Swamp Beast Terrain Masters are used to the hindering effects of muddy or swampy
+                terrain. This ability subtracts 1 MP from all movement costs the Swamp Beast's unit
+                incurs when crossing through mud or swamp land, and applies a -1 target modifier to
+                any Piloting Skill Rolls required when crossing such surfaces--including checks needed
+                to avoid bogging down.
+
+                In addition to this, if the Swamp Beast uses Running or Flank movement rates, they can
+                spend one extra MP per hex to throw up a cloud of mud, muck, and loose brush around
+                their unit, the result of which imposes an additional +1 target modifier against any
+                attacks directed against the unit while it remains within muddy or swampy terrain.
+
+                A pilot with the Speed Demon SPA can really pour it on! As long as his unit makes no
+                weapon or physical aFacks during a turn, a vehicle piloted/driven by a character with
+                the Speed Demon ability adds 1 MP to the unit's Running/Flanking movement and 2
+                MPs to its Sprin?ng movement.
+
+
+Forma&on Type                                Striker/Cavalry (CO p 66 CI p 22)
+Requirements
+                All units in a Striker/Cavalry Lance must have a minimum Walk/Cruise speed of
+Bonus Abili&es  5, or a Jump movement of 4 or more. No units in a Striker/Cavalry Lance may be
+                of assault weight class or above.
+                At least 50 percent of the Striker/Cavalry Lance must have the Striker or
+                Skirmisher Unit Roles.
+
+                75 percent of the units in this FormaAon receive the Speed Demon Special Pilot
+                Ability (see p. 80).
+
+Speed Demon     A pilot with the Speed Demon SPA can really pour it on! As long as his unit
+                makes no weapon or physical a%acks during a turn, a vehicle piloted/driven by a
+                character with the Speed Demon ability adds 1 MP to the unit's
+                Running/Flanking movement and 2 MPs to its SprinAng movement.
+
+
+Forma&on Type                              Striker/Cavalry - Hammer (CO p 66)
+Requirements
+                Exclusive to House Marik Forces. All units must have a minimum Walk/Cruise
+                speed of 5.
+
+Bonus Abili&es  At the beginning of each turn, up to two Hammer Lance units may receive either
+                the Jumping Jack or Speed Demon SPA (see pp. 76 and 80, respecAvely). The
+                player may assign the same SPA to both units, or one unit may receive Jumping
+                Jack and the other unit Speed Demon.
+
+Speed Demon     A pilot with the Speed Demon SPA can really pour it on! As long as his unit
+                makes no weapon or physical a%acks during a turn, a vehicle piloted/driven by a
+                character with the Speed Demon ability adds 1 MP to the unit's
+                Running/Flanking movement and 2 MPs to its SprinAng movement.
+
+Jumping Jack    Jump jet-equipped 'Mechs and ProtoMechs are among the most agile ba%lefield
+                combatants, but to call them graceful is an u%er fabricaAon. However, while
+                most 'Mech jumps demonstrate the brute-force-over-physics approach with
+                every earth-shuddering leap, some pilots have become astonishingly adept at
+                such maneuvers. The Jumping Jack SPA reduces the normal +3 to-hit a%acker
+                movement modifier (including for spoing) for using Jumping movement to a +1
+                modifier.
+
+
+Forma&on Type                           Striker/Cavalry - Heavy (CO p 66 CI p 22)
+Requirements
+                All units in this FormaAon must have a minimum Walk/Cruise speed of 4,
+                regardless of jumping capability. At least three units must be heavy or larger;
+                light units may not be included. At least one unit in this FormaAon must have a
+                weapon that can do at least 5 damage at a range of 18 hexes or more.
+
+                At least two units in this FormaAon must have the Striker or Skirmisher Unit
+                Roles.
+
+Bonus Abili&es  75 percent of the units in this FormaAon receive the Speed Demon Special Pilot
+                Ability (see p. 80).
+
+Speed Demon     A pilot with the Speed Demon SPA can really pour it on! As long as his unit
+                makes no weapon or physical a%acks during a turn, a vehicle piloted/driven by a
+                character with the Speed Demon ability adds 1 MP to the unit's
+                Running/Flanking movement and 2 MPs to its SprinAng movement.
+
+
+Forma&on Type                                Striker/Cavalry - Horde (CO p 66)
+Requirements
+                The FormaAon must consist of five to ten units; all units must be light. No unit
+                may have the ability to do more than 10 damage at a range of 9 hexes or more.
+
+Bonus Abili&es  Swarm--When any unit in this FormaAon is targeted by an enemy a%ack, that
+                unit's player may switch the target to any other unit in this FormaAon that is sAll
+                a legal target (e.g., within line of sight) and at the same range or less from the
+                a%acker. This ability can only be used by units which spent Running, Jumping, or
+                Flank movement points that turn.
+
+
+Forma&on Type                                Striker/Cavalry - Light (CO p 66)
+Requirements
+                All units in this FormaAon must have a minimum Walk/Cruise speed of 5,
+                regardless of jumping capability. No unit may be heavy or larger, and at least two
+                units in this formaAon must have a weapon that can do at least 5 damage at a
+                range of 18 hexes or more.
+
+                At least two members of the Light Striker/Cavalry Lance must have the Striker or
+                Skirmisher Unit Roles.
+
+Bonus Abili&es  75 percent of the units in this FormaAon receive the Speed Demon Special Pilot
+                Ability (see p. 80).
+
+Speed Demon     A pilot with the Speed Demon SPA can really pour it on! As long as his unit
+                makes no weapon or physical a%acks during a turn, a vehicle piloted/driven by a
+                character with the Speed Demon ability adds 1 MP to the unit's
+                Running/Flanking movement and 2 MPs to its SprinAng movement.
+
+
+Forma&on Type                                 Striker/Cavalry - Ranger (CO p 66)
+Requirements      No unit in this FormaAon may be assault weight or larger.
+
+Bonus Abili&es    At the beginning of play, 75 percent of the units in this FormaAon receive one
+                  Terrain Master SPA (see p. 81). The same Terrain Master variaAon must be
+                  assigned to these units.
+
+Terrain Master -  Unit Type: Combat Vehicle (only if the unit has the tracked or wheeled mo?ve types)
+Drag Racer
+                  Can only be used by Tracked and Wheeled Vehicles. Drag Racer Terrain Masters are the
+Terrain Master    terror of urban environments. This ability provides an extra +1 MP to the Drag Racer's
+(Forest Ranger)   Cruise MP, +2 to the unit's Flank MP, and +3 to its Sprint MP as long as the road surface
+                  is Paved, Ice, or even Black Ice. These modifiers are cumula?ve with the effects of the
+Terrain Master    Speed Demon SPA--see page 80. In addi?on, the Drag Racer receives a -2 target
+(Frogman)         modifier to all Driving Skill Rolls made while on such smooth surfaces, including rolls
+                  made to avoid skidding. As a special maneuver, Drag Racers moving at Flank speed or
+                  faster can also execute a forward-only Lateral ShiZ maneuver, similar to four-legged
+                  'Mechs (see p. 50, TW).
+
+                  Unit Type: Any non-airborne unit
+
+                  Forest Ranger Terrain Masters are skilled at making good choices when moving their
+                  vehicles through light or heavy foliage. This ability subtracts 1 MP from all movement
+                  costs the Forest Ranger's unit incurs when crossing through all woods and jungle
+                  terrain, and applies a -1 target modifier to any Pilo?ng Skill Rolls required when
+                  crossing through jungle terrain. Furthermore, if the Forest Ranger uses Walking or
+                  Cruising movement rates, they can use the trees, brush, and uneven ground for beFer
+                  cover than most, imposing an addi?onal +1 To-Hit Modifier against any aFacks directed
+                  against the unit while it is within wooded or jungle terrain.
+
+                  Unit Type: 'Mechs, ProtoMechs
+
+                  Can only be used by 'Mechs and ProtoMechs. Frogman Terrain Masters are skilled at
+                  moving through water. This ability subtracts 1 MP from all movement costs the 'Mech
+                  or ProtoMech incurs when maneuvering through water terrain deeper than Depth 1,
+                  and applies a -1 target modifier to any Pilo?ng Skill Rolls required when submerged,
+                  including those used for physical aFacks.
+
+                  Furthermore, if using the Extreme Depth rules (see p. 40, TO:AR), the Frogman applies a
+                  +2 target modifier for any Crush Depth Checks.
+
+
+Terrain Master  Unit Type: Any non-airborne unit
+(Mountaineer)
+                The Mountaineer Terrain Master has extensive experience naviga?ng the rocky features
+Terrain Master  and sleep slopes common to mountainous regions. The Mountaineer subtracts 1 MP
+(Nightwalker)   from all movement costs their unit incurs when crossing through gravel piles,
+                rough/ultra-rough, or rubble/ultra-rubble terrain, and for any level changes, including
+Terrain Master  those that involve sheer cliffs. In addi?on, the Mountaineer Terrain Master applies a -1
+(Swamp Beast)   target modifier to any Pilo?ng Skill Rolls required when crossing through such terrain.
+
+                Unit Type: Any non-airborne unit
+
+                The Nightwalker Terrain Master can ignore all night- or darkness-based MP modifiers
+                imposed by unusual light condi?ons, including Dawn, Dusk, Glare, Full Moon, Night,
+                Moonless Night, Pitch Black, or Solar Flare, as long as the unit maintains a Walk or
+                Cruise movement rate. If the unit spends Flank, Jumping, Running, or Sprin?ng MPs, the
+                Nightwalker may only reduce the MP costs imposed by these condi?ons by 1 MP (to a
+                minimum of 0). This ability does not affect the Nightwalker's Gunnery Skill.
+
+                Unit Type: Any non-airborne unit
+
+                Swamp Beast Terrain Masters are used to the hindering effects of muddy or swampy
+                terrain. This ability subtracts 1 MP from all movement costs the Swamp Beast's unit
+                incurs when crossing through mud or swamp land, and applies a -1 target modifier to
+                any Piloting Skill Rolls required when crossing such surfaces--including checks needed
+                to avoid bogging down.
+
+                In addition to this, if the Swamp Beast uses Running or Flank movement rates, they can
+                spend one extra MP per hex to throw up a cloud of mud, muck, and loose brush around
+                their unit, the result of which imposes an additional +1 target modifier against any
+                attacks directed against the unit while it remains within muddy or swampy terrain.
+
+
+Forma&on Type         Support (CO p 66 CI p 22)
+Requirements
+                None
+
+Bonus Abili&es  Before the start of play, each Support Lance must designate one other
+                FormaAon Type in the Force to support. For every two units in the supported
+                FormaAon that make use of a bonus ability provided by its FormaAon Type, one
+                unit in the Support Lance receives the same ability. This bonus ability is retained
+                as long as the Support Lance sAll has three or more acAve units on the field; it is
+                not lost if the supported lance is reduced below its own ability to retain the
+                bonus ability. If the supported FormaAon can choose from a selecAon of SPAs,
+                the Support Lance must select which SPAs it receives at the start of play, and
+                may not change the selecAon during game play.
+
+                If the Support Lance is supporAng a Command Lance, it receives the two SPAs
+                granted to the Command Lance's non-commander units, and may assign one
+                SPA each to any Support Lance unit which meets the requirements for that SPA.
+                However, the Support Lance does not receive the commander's TacAcal Genius
+                Special Pilot Ability.
+
+
+Forma&on Type                                      Urban Combat (CO p 67)
+Requirements
+Bonus Abili&es   At least 50 percent of the units in this FormaAon must have jump movement or
+Street Fighter   be infantry (ConvenAonal or Ba%le Armor). At least 50 percent of the units in
+                 this FormaAon must have a maximum Walk/Cruise speed of 4.
+Urban Guerrilla
+                 At the beginning of each turn, up to 75 percent of the units in this FormaAon
+Marksman         may receive the Street Fighter (if 'Mech or ProtoMech) or Urban Guerrilla (if
+Lucky            infantry) SPAs (see pp. 80 and 82, respecAvely). Vehicles receive the equivalent
+                 of 1-point of Luck and a one-Ame use of the Marksman SPA (see p. 77).
+
+                 A pilot with the Street Fighter ability can conduct physical aZacks in the same space of 8me they
+                 fire ranged weapons, combining all of these ac8ons together to execute any punches, kicks, and
+                 other melee combat ac8ons before the end of the Weapon AZack Phase. These physical aZack
+                 maneuvers retain the same restric8ons as normal aZacks of that type; weapons mounted in the
+                 limbs used for physical aZacks may not be fired, and weapon aZacks may not be aZempted
+                 during movement-based physical aZacks, such as Death from Above and Charging.
+
+                 A Street Fighter who uses this ability may not execute a physical aZack in the same turn's
+                 Physical AZack Phase aaer having already used Street Fighter to deliver one in the Weapon
+                 AZack Phase.
+
+                 The Urban Guerrilla ability is effec8ve with infantry squads that use any mo8ve type, as long as
+                 they can func8on within an urban environment and enter buildings. Urban Guerrilla squad
+                 leaders have trained their troops to use the ambient cover of any urban or suburban seing,
+                 from buildings and statues to parked vehicles and street lamps, to maximum effect, enabling
+                 them to claim cover even when out in the open. This ability applies a -1 roll modifier for all
+                 weapon aZacks made against members of an infantry squad led by an Urban Guerrilla. It also
+                 reduces the damage from vehicular weapons targe8ng infantry by elimina8ng the double-
+                 damage effect for aZacking infantry in the open.
+
+                 Offensively, an Urban Guerrilla can call upon "local support" within an urban area once per
+                 scenario-- typically made up of armed residents ranging from the neighborhood watch to local
+                 street thugs. When called up, this "support" will take the form of a new Rifle (Ballis8c) Foot
+                 Platoon with a Skill Ra8ng of Green.
+
+                 This "suppor8ng infantry" will aZack a target of the Urban Guerrilla's choice from any structure
+                 within 3 hexes of the Urban Guerrilla's posi8on, but will scaZer as soon as their numbers are
+                 reduced to half or less.
+
+                 The Marksman Ability enables a MechWarrior, ProtoMech pilot, fighter pilot, or vehicular crew
+                 gunner to potentially hit any desired location on a target. A pilot or gunner with the Marksman
+                 SPA can make a special Aimed Shot attack as if using a targeting computer (see p. 143, TW). The
+                 pilot's unit must remain stationary and make no physical attacks during the round in which he
+                 uses this ability. In addition, only one of the unit's weapons may be used; no other weapon may
+                 be fired in the same turn.
+
+                 The Marksman Ability may be combined with a targeting computer or enhanced- imaging
+                 technology; if the warrior's unit is equipped with such items and they are active when this ability
+                 is used, the Aimed Shot attack receives a -2 To-Hit modifier.
+
+                 It's not really skill that's placing this pilot's shots, but nobody cares as long as they get the job
+                 done. For every point spent on this SPA, the unit may reroll 1 failed AZack Roll or 1 failed Pilo8ng
+                 Skill Roll per scenario. The second roll result stands, even if it fails or is worse than the first; the
+                 Lucky SPA may not be used again for that par8cular roll. This ability may not be used to change
+                 the outcome of other roll types, such as cri8cal hit checks, hull breach checks, Ini8a8ve, or
+                 Morale rolls.

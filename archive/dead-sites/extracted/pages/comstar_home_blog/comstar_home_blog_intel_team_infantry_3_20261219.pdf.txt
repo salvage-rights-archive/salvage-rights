@@ -1,0 +1,146 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2024/06/intel-team-infantry-3.pdf
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_intel_team_infantry_3_20261219.pdf
+TITLE: intel-team-infantry-3.pdf
+
+CONVENTIONAL                                                               TO-HIT MODIFIERS
+                                                                                                                                           INFANTRY RECORD
+                                                                                                                                                                                                                  Terrain                    +1/hex
+                                                                                                                                                    SHEET                                                            Light Woods             +2/hex
+                                                                                                                                                                                                                     Heavy Woods
+  Intel Team Infantry                                                                        Armor Type: Sneak Suit (Camo/IR/ECM) Damage Divisor: 1.0                                                                Partial Cover             +1
+
+Commander:                          30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1                                                                                              Target                       -2
+Gunnery Skill:                                                                                                                                                                                                       Prone (adjacent hex)      +1
+Anti-'Mech Skill:                   ---------------------------------------------- 3 3 2 2 1 1 0                                                                                                                     Prone (other hex)         -4
+Role: Sniper                                                                                                                                                                                                         Immobile                  -2
+Max Weapon Damage*                  *Damage is always applied in 2-point Damage Value groupings                               RANGE IN HEXES (TO-HIT MODIFIER)                                                       Skidding                  +0
+Notes:                                                                                              6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21                                                                      Moved 0-2 hexes           +1
+Invisible to standard/light active  Range:     012345                                               +1 +1 +2 +2 +2 +3 +3 +4 +4 +4 -- -- -- -- -- --                                                                  Moved 3-4 hexes           +2
+probes.                                                                                                                                                                                                              Moved 5-6 hexes           +3
+                                    Range Modifier: -1 0 0 0 0 0                                                                                                                                                     Moved 7-9 hexes           +4
+                                                                                                                                                                                                                     Moved 10-17 hexes         +5
+                                                                                                        MPs Used:                      0 1 2 3+                                                                      Moved 18-24 hexes         +6
+                                                                                                                                                                                                                     Moved 25+ hexes           +1
+                                                                                                        To-Hit Modifier: +3 +2 +1 0                                                                                  Jumped                    -1
+                                                                                                                                                                                                                     Large support vehicle
+                                                                                                        (All Attackers)                                                                                              or grounded DropShip
+
+                                    BV: 25     Transport Wt: 1.0 tons                               Movement MP: 1                         Type: Ground
+
+  Intel Team Infantry                                                                        Armor Type: Sneak Suit (Camo/IR/ECM) Damage Divisor: 1.0                                                                   MOVEMENT COSTS
+
+Commander:                          30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1
+Gunnery Skill:
+Anti-'Mech Skill:                                                                                                                                                                                                 Move                       Cost
+Role: Sniper
+Max Weapon Damage*                                                                                                                                                                                                Cost to Enter Any Hex:     1
+Notes:
+Invisible to standard/light active  ---------------------------------------------- 3 3 2 2 1 1 0                                                                                                                  Terrain Cost:
+probes.
+                                                                                                                                                                                                                  Clear                      +0
+
+                                    *Damage is always applied in 2-point Damage Value groupings                               RANGE IN HEXES (TO-HIT MODIFIER)                                                    Paved/Bridge               +0
+                                                                                                    6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+                                    Range:     012345                                               +1 +1 +2 +2 +2 +3 +3 +4 +4 +4 -- -- -- -- -- --
+
+                                    Range Modifier: -1 0 0 0 0 0                                                                                                                                                  Road                       +0
+
+                                                                                                        MPs Used:                      0 1 2 3+                                                                   Rough                      +1
+
+                                                                                                        To-Hit Modifier: +3 +2 +1 0                                                                               Light woods                +0
+
+                                                                                                        (All Attackers)
+
+                                                                                                                                                                                                                  Heavy woods                +1
+
+                                                                                                                                                                                                                  Water
+
+                                    BV: 25     Transport Wt: 1.0 tons                               Movement MP: 1                         Type: Ground                                                               Depth 1+               Prohibited
+
+                                                                                                                                                                                                                  Rubble                     +1
+
+  Intel Team Infantry                                                                                                                                                                                             Building
+
+Commander:                                                                                   Armor Type: Sneak Suit (Camo/IR/ECM) Damage Divisor: 1.0                                                                 Nonmechanized          +0
+Gunnery Skill:
+Anti-'Mech Skill:                   30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1                                                                                              Level Change (Up or Down)
+Role: Sniper
+Max Weapon Damage*                                                                                                                                                                                                1 level                    +2
+Notes:
+Invisible to standard/light active                                                                                                                                                                                2+ levels                  Prohibited
+probes.
+                                    ---------------------------------------------- 3 3 2 2 1 1 0
+
+                                    *Damage is always applied in 2-point Damage Value groupings                               RANGE IN HEXES (TO-HIT MODIFIER)                                                    ANTI-'MECH ATTACK TABLE
+                                                                                                    6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+                                    Range:     012345                                               +1 +1 +2 +2 +2 +3 +3 +4 +4 +4 -- -- -- -- -- --                                                                Active        Leg         Swarm
+                                                                                                                                                                                                                  troopers
+                                    Range Modifier: -1 0 0 0 0 0
+                                                                                                                                                                                                                     22+
+                                                                                                                                                                                                                   16-21         Attack Attack
+                                                                                                                                                                                                                   10-15
+                                                                                                        MPs Used:                      0 1 2 3+                                                                                      0       +2
+                                                                                                                                                                                                                     5-9
+                                                                                                        To-Hit Modifier: +3 +2 +1 0                                                                                  1-4
+
+                                                                                                        (All Attackers)                                                                                                             +2       +5
+
+                                                                                                                                                                                                                                    +5 Not possible
+
+                                    BV: 25     Transport Wt: 1.0 tons                               Movement MP: 1                         Type: Ground                                                                             +7 Not possible
+
+                                                                                                                                                                                                                                 Not possible Not possible
+
+   BURST-FIRE WEAPON DAMAGE VS. CONVENTIONAL INFANTRY                                               NON-INFANTRY WEAPON AGAINST INFANTRY
+
+'MECHS, PROTOMECHS AND VEHICLES
+
+WEAPON                                         DAMAGE VS. CONVENTIONAL INFANTRY                     WEAPON TYPE*                                     NUMBER OF CONVENTIONAL                                       SWARM ATTACKS HIT LOCATION
+AP Gauss Rifle                                                             2D6                      Direct Fire (Energy or Ballistic)                         TROOPERS HIT
+Light Machine Gun                                                          1D6                      Cluster (Ballistic)                                        Damage Value / 10                                  2D6            Bipedal Four-Legged
+Machine Gun                                                                2D6                      Pulse**
+Heavy Machine Gun                                                          3D6                      Cluster (Missile)                                        Damage Value / 10 + 1                                Roll           Location Location
+Small/Micro Pulse Laser                                                    2D6                      Area Effect (AE)                                         Damage Value / 10 + 2
+Flamer                                                                     4D6                      Burst-Fire                                                                                                    2              H           H
+                                                                                                    Heat Effect Weapons                                         Damage Value / 5
+                                                                                                                                                                Damage Value / 5                                  3              CT(R)       RT
+                                                                                                                                                        See Burst-Fire Weapons Table
+BATTLE ARMOR                                                                                                                                              See Heat-Effect Weapons                                 4              RT(R)       CT(R)
+
+WEAPON                                         DAMAGE VS. CONVENTIONAL INFANTRY                     *See Combat, p. 113 inTotal Warfare , for weapon terminology.                                                 5              RT          RT(R)
+Light Machine Gun                                                  1D6/2 (round up)                 **Except for Small and Micro Pulse Lasers, which are treated as Burst-Fire Weapons.
+Machine Gun                                                                1D6                      This equals the number of conventional infantry troopers hit and eliminated, regardless of armor protection.  6              RA          RT
+Heavy Machine Gun                                                          2D6                      Attacks by non-infantry weapons against mechanized infantry double the number of troopers eliminated;
+Flamer                                                                     3D6                      round fractions up.                                                                                           7              CT          CT
+Light Recoilless Rifle                                                     1D6                      Each Heat-Effect Weapon has specific damage against conventional infantry,
+Medium Recoilless Rifle                                                    2D6                      as noted on either the appropriate Weapon and Equipment Tables or inOther                                     8              LA          LT
+Heavy Recoilless Rifle                                                     2D6                      Combat Weapons and Equipment (see p. 129 inTotal Warfare ).
+Light Mortar                                                               1D6                                                                                                                                    9              LT          LT(R)
+Heavy Mortar                                                               1D6
+Automatic Grenade Launcher                                         1D6/2 (round up)                                                                                                                               10             LT(R)       CT(R)
+Heavy Grenade Launcher                                                     1D6
+                                                                                                                                                                                                                  11             CT(R)       LT
+
+                                                                                                                                                                                                                  12             H           H
+
+� 2024 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+                                                                              MOVEMENT RECORD
+
+Turn #                                      1  2   3                                             4  5   6                              7         8       9   10                                                        CLUSTER HITS TABLE
+Hex
+Move Mode                                                                                                                                                                                                         Die Roll
+                                                                                                                                                                                                                   (2D6) 2 3 4 5 6 7
+Turn #                              11         12  13                  14                           15  16                             17        18      19  20                                                       2111122
+Hex                                                                                                                                                                                                                   3112222
+Move Mode                                                                                                                                                                                                             4112233
+                                                                                                                                                                                                                      5122334
+                                                                                                                                                                                                                      6122344
+                                                                                                                                                                                                                      7123344
+                                                                                                                                                                                                                      8223344
+                                                                                                                                                                                                                      9223456
+                                                                                                                                                                                                                     10 2 3 3 4 5 6
+                                                                                                                                                                                                                     11 2 3 4 5 6 7
+                                                                                                                                                                                                                     12 2 3 4 5 6 7

@@ -1,0 +1,164 @@
+SOURCE: https://comstar.home.blog/wp-content/uploads/2023/12/ragnarok-rnk-1d-1.pdf
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_ragnarok_rnk_1d_1_20261219.pdf
+TITLE: ragnarok-rnk-1d-1.pdf
+
+ARMOR DIAGRAM                                                  HIT LOCATION TABLE
+                                                                                                                             Ferro-Fibrous
+
+                                                                                                                                                                                       Die Roll
+
+                                                                                                                                         He ad ( 9 )                                   (2D6)       LS       F/R                    RS
+
+                                                                                                                           Le ft Tors o                 Right Tors o                   2*        LT(C) CT(C) RT(C)
+                                                                                                                                 ( 18 )                ( 18 )
+                       BATTLEMECH RECORD SHEET
+                                                                                                                                                                                       3           LL       RA                     RL
+
+                                                                                                                                                                                       4           LA       RA                     RA
+
+'MECH DATA                                                           WARRIOR DATA                                                                                                      5           LA       RL                     RA
+
+Type: Ragnarok RNK-1D                                                                                                                                                                  6           LL       RT                     RL
+
+ Movement Points:      Tonnage: 50                                   Name:                                                                                                             7           LT       CT                     RT
+ Walking: 6 [7]        Tech Base: Mixed                              Gunnery Skill:
+ Running: 9 [11]       Rules Level: Standard                                         Piloting Skill:                                                                                   8           CT       LT                     CT
+ Jumping: 6
+ Engine Type: 300 XL                                                      Hits Taken 1 2 3 4 5 6                                                                                       9           RT       LL                     LT
+                                                                     Consciousness # 3 5 7 10 11 Dead
+                                                                                                                                                                                       10          RA       LA                     LA
+
+                                                                                                                                                                                       11          RL       LA                     LL
+
+Weapons & Equipment Inventory                                                                                                                                                          12          HD       HD                     HD
+
+                                              (hexes)                                                                                                                                  *A result of 2 may inflict a critical hit.
+                                         Min Sht Med Lng
+Qty Type            Loc Ht Dmg
+
+6 Medium Pulse      LA 4 7 [P]                    -- 4 8 12
+
+Laser (C)
+
+1 Hatchet           RA -- 10                      --------                                                 Le ft Arm                     Ce nte r                     Right Arm               TO-HIT MODIFIERS
+                                                                                                             ( 16 )                      Tors o                          ( 16 )
+                                                                                                                                          ( 24 )                                       Attacker
+                                                                                                                                                                                          Stationary
+                                                                                                           Le ft                         Ce nte r                     Rig ht              Walked                             +0
+                                                                                                           Le g                          Tors o                        Le g               Ran                                +1
+                                                                                                           ( 24 )                                                     ( 24 )              Jumped                             +2
+                                                                                                                                           ( 8 )                                          Prone                              +3
+                                                                                                                                                                                          Skidding                           +2
+                                                                                                                Le ft                                      Rig ht                                                            +1
+                                                                                                           Tors o Re ar                                Tors o Re ar                    Terrain
+                                                                                                                                                                                          Light Woods                      +1/hex
+                                                                                                                ( 6 )                                       ( 6 )                         Heavy Woods                      +2/hex
+                                                                                                                                                                                          Partial Cover
+BV: 2,423                                                                                                          INTERNAL STRUCTURE DIAGRAM                                                                                +1
+                                                                                                                                                                                       Target
+ CRITICAL TABLE                        Head                                                                                    Endo Steel                                       Heat      Prone (adjacent hex)               -2
+                                                                                                                                                                                Scale     Prone (other hex)                  +1
+        Left Arm                     1. Life Support                                                                               He ad                                                  Immobile                           -4
+                                     2. Sensors                                                            Le ft Tors o ( 12 )                         Right Tors o ( 12 ) Overflow       Skidding                           -2
+       1. Shoulder                   3. Cockpit                                                                                                                                           Moved 0-2 hexes                    +0
+       2. Upper Arm Actuator         4. Endo Steel                           Right Arm                                                                                30*                 Moved 3-4 hexes                    +1
+       3. Lower Arm Actuator         5. Sensors                                                                                                                                           Moved 5-6 hexes                    +2
+                                     6. Life Support                        1. Shoulder                                                                               29                  Moved 7-9 hexes                    +3
+1-3 4. Medium Pulse Laser [Clan]                                            2. Upper Arm Actuator                                                                                         Moved 10-17 hexes                  +4
+                                                                            3. Lower Arm Actuator                                                                     28*                 Moved 18-24 hexes                  +5
+       5. Medium Pulse Laser [Clan]                                                                                                                                                       Moved 25+ hexes                    +6
+       6. Medium Pulse Laser [Clan]                                  1-3 4. Hand Actuator                  Le ft                                                      Right 27            Jumped                             +1
+                                                                                                                                                                                          BattleArmor unit                   +1
+1. Medium Pulse Laser [Clan]            Center Torso                        5. Hatchet                     Arm                                                        Arm 26*             Secondary target (front)           +1
+                                                                            6. Hatchet                                                                                                    Secondary target (side/rear)       +2
+2. Medium Pulse Laser [Clan]         1. XL Fusion Engine                                                   ( 8 )                                                      ( 8 ) 25*           Large support vehicle              -1
+                                                                            1. Hatchet                                                                                                    or grounded DropShip
+       3. Medium Pulse Laser [Clan]  2. XL Fusion Engine                    2. Hatchet                                                   Ce nte r                     24*                                                    +2
+                                     3. XL Fusion Engine                    3. Endo Steel                                                Tors o                                        Damage                                +4
+4-6 4. Endo Steel                    1-3 4. Gyro                                                                                          ( 16 )                      23*                 Sensor hit                         +1
+                                                                     4-6 4. Ferro-Fibrous [Clan]                                                                                          Shoulder hit
+5. Endo Steel                                                                                                                                                                             Arm Actuator
+                                                                            5. Ferro-Fibrous [Clan]
+6. Roll Again                        5. Gyro                                6. Ferro-Fibrous [Clan]                                                                   22*
+
+                                     6. Gyro                                 Right Torso                          Le ft                                Rig ht         21
+                                                                                                                  Le g
+                                     1. Gyro                                1. XL Fusion Engine                    ( 12 )                              Le g                                  PHYSICAL ATTACKS
+                                     2. XL Fusion Engine                    2. XL Fusion Engine                                                        ( 12 ) 20*
+                                                                            3. Jump Jet
+Left Torso                                                                                                                                                            19*
+                                                                     1-3 4. Jump Jet
+1. XL Fusion Engine                         3. XL Fusion Engine                                                                                                       18*              Attack          To-Hit              Damage
+2. XL Fusion Engine                                                         5. Endo Steel
+                                     4-6 4. XL Fusion Engine                6. Endo Steel                                                                             17*              Punch (LA)      +1                  5 [10]
+
+       3. Jump Jet                   5. Jump Jet                            1. Ferro-Fibrous [Clan]        HEAT DATA                                                  16               Punch (RA)      +0                  5 [10]
+                                     6. Jump Jet                            2. Ferro-Fibrous [Clan]
+1-3 4. Jump Jet                                                             3. Ferro-Fibrous [Clan]        Heat Double Heat Sinks: 12 (24) 15*                                         Kick            -2                  10 [20]
+
+5. Endo Steel                                                        4-6 4. Triple Strength Myomer                                                                                     Push            -1                  --
+
+6. Endo Steel                            Engine Hits                        5. Triple Strength Myomer      Level*          Effects                                    14*
+                                                                            6. Triple Strength Myomer
+                                        Gyro Hits                                                          30 Shutdown 13*                                                             Charge          +0*                 5/Hex
+                                     Sensor Hits
+       1. Endo Steel                 Life Support                                                          28 Ammo Exp, avoid on 8+                                                    DFA             +0*                 15
+       2. Endo Steel
+       3. Ferro-Fibrous [Clan]                                                                             26 Shutdown, avoid on 10+                                  12               Hatchet         -1                  10
+
+4-6 4. Triple Strength Myomer                                                                              25 -5 Movement Points                                      11               *Modified by target piloting skill
+
+5. Triple Strength Myomer                                                                                  24 +4 Modifier to Fire                                     10*
+
+6. Triple Strength Myomer                                                                                  23 Ammo Exp, avoid on 6+ 9
+                                                                                                           22 Shutdown, avoid on 8+
+                                                                                                                                                                      8*
+                                                                                                           20 -4 Movement Points                                                       PUNCH LOCATION TABLE
+
+                                                                                                           19 Ammo Exp, avoid on 4+                                   7
+
+  Left Leg                                                             Right Leg                           18 Shutdown, avoid on 6+                                   6                Die Roll
+
+1. Hip                                                               1. Hip                                17 +3 Modifier to Fire                                     5*               (1D6)       LS       F/R                    RS
+2. Upper Leg Actuator                                                2. Upper Leg Actuator
+3. Lower Leg Actuator                                                3. Lower Leg Actuator                 15 -3 Movement Points                                      4                1           LT       LA                     RT
+4. Foot Actuator                                                     4. Foot Actuator
+5. Endo Steel                                                        5. Endo Steel                         14 Shutdown, avoid on 4+                                                    2           LT       LT                     RT
+6. Endo Steel                                                        6. Endo Steel
+                                                                                                           13 +2 Modifier to Fire                                     3                3           CT       CT                     CT
+
+                                                  Damage Transfer                                          10 -2 Movement Points                                      2                4           LA       RT                     RA
+                                                       Diagram
+                                                                                                                  8 +1 Modifier to Fire                               1                5           LA       RA                     RA
+
+                                                                                                                  5 -1 Movement Points                                0                6           HD       HD                     HD
+
+� 2023 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.
+
+                                                                     MOVEMENT RECORD                                                                                                   KICK LOCATION TABLE
+
+                                                                                                                                                                                       Die Roll
+
+Turn #                               1            2              3   4               5                 6           7       8                       9   10                              (1D6)       LS       F/R                    RS
+Hex/Facing
+Move Mode                                                                                                                                                                              1-3         LL       RL                     RL
+
+                                                                                                                                                                                       4-6         LL       LL                     RL
+
+                                                                                                                                                                                            FACING AFTER FALL
+
+                                                                                                                                                                                       Die Roll    New Facing Hit Location
+                                                                                                                                                                                        (1D6)
+Turn #                               11           12             13  14              15                16         17       18                      19  20                                  1       Same Direction          Front
+Hex/Facing                                                                                                                                                                                 2
+Move Mode                                                                                                                                                                                  3     1 Hexside Right Right Side
+                                                                                                                                                                                           4
+                                                                                                                                                                                           5     2 Hexsides Right Right Side
+                                                                                                                                                                                           6
+                                                                                                                                                                                                 Opposite Direction Rear
+
+                                                                                                                                                                                                   2 Hexsides Left Left Side
+
+                                                                                                                                                                                                   1 Hexside Left Left Side

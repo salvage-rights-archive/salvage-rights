@@ -1,0 +1,243 @@
+SOURCE: https://comstar.home.blog/2023/03/28/the-battle-of-outreach/
+LIVE FETCH: 20261219030000 UTC
+FILE: pages/comstar_home_blog/comstar_home_blog_post_the_battle_of_outreach_20261219.html
+TITLE: The Battle of OutReach – ComStar
+
+Skip to content
+ComStar
+BattleTech A Game of Armoured Combat
+Menu
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+Home
+A Chaos Campaign Guide to Tracks
+Contact
+Useful Weblinks
+BattleTech Player Groups
+Gallery
+BattleTech: Restoration Narative Scenario
+War of 3039 Vega Narative Event
+The Invasion of Aldebaran Narrative Event
+Clan Invasion Event Format
+Building Mounted Weaponry and Battle Value
+BattleTech: Mercenary Company 3.0
+SpacePort Safe LZ
+SpacePort Assault
+SpacePort Hot LZ
+Assault
+Defence
+Assault the Fortress
+Secure the City
+The Battle of OutReach
+Posted on March 28, 2023 September 5, 2023 by Stuart Marsh
+Harlech Outreach
+18 October 3067
+“Gray One to all Dragoons. Wolf Actual…down! Wolf Actual is down!” A crackle of static. Then, “Set Condition Feral.”
+Wide swaths of Harlech still burned. Entire city blocks lay in flame and ruin, and dark, roiling smoke scorched the sky, blotting out the sun for the third straight day. Fires baked the air so dry it stole the moisture from a man’s body the moment he cracked his cockpit hatch. As if Hell itself had come visiting.
+Historical Note
+On the 18th of October 3067 Wayne Waco , Mercenary Commander of the Waco Rangers , working for The Word of Blake , lead a group of mercenaries in a surprise attack on the capital city of Harlech on the world of Outreach . They all had one thing in common, an axe to grind with the Wolf’s Dragoons.
+Wolf’s Dragoons , under the leadership of Jaime Wolf , had assembled a group of mercenaries under the Allied Mercenary Command (AMC) , to help stabilise the region around Terra, known as the Chaos March, and fight against the shadowy influence of the ever more aggressive Word of Blake.
+The Word of Blake had seized the world of Terra from ComStar, and had set about increasing their influence in the region by creating the Word of Blake Protectorate .
+The Battle for Harlech City, is felt to be the opening battle in the Word of Blake Jihad.
+NOTE: Read the short story An Ice-Cold Dish in Shrapnel Number 5 .
+Force Building
+The Battle of Outreach is a Mercenaries Kickstarter inspired multiplayer event, ideal for new players. Each player will play a lance of BattleMech’s either allied with the Waco Rangers/Word of Blake Mercenaries or the Wolf’s Dragoons/Allied Mercenary Command . Players can choose to play just BattleMechs but also have the options to add COMBINED ARMS to their forces, including Combat Vehicles, Infantry and BattleArmour.
+The following rules should be used in force building:
+Each player has 7000 BV to spend on there force.
+Forces must include exactly 4 BattleMechs .
+OPTIONAL COMBINED ARMS – Forces may include 0-4 Combat Vehicles , Conventional Infantry or BattleArmour units.
+Players may select their units to have a Regular or Veteran skill level. (See below table). Skills must be no more than 2 apart e.g. Gunnery 3 Piloting 5, but NOT Gunner 2 Piloting 5)
+All units must be Standard Rules e.g equipment found in Total Warfare , Tech Manual or the BattleMech Manual (No Advanced Rules e.g. No artillery/arrow IV).
+Players may select forces from the following Master Unit Lists (Civil War Era):
+Waco Rangers/Word of Blake – InnerSphere General , Mercenary , Word of Blake
+Wolf’s Dragoons/Allied Mercenary Command – InnerSphere General , Mercenary , Wolf’s Dragoons
+SALVAGE Players may select one unit from another Master Unit list in the Civil War Era
+Players may not select non-generic named units such as The Bounty Hunters Marauder (with the exception of Jaime Wolf’s Archer and Wayne Waco’s BattleMaster).
+ALTERNATE MUNITIONS Players may employ any alternate munitions available in the the Standard Rules (Total Warfare, BattleMech Manual, Tech Manual). Note additional BV costs are required for Semi-Guided Missiles as per Tech Manual.
+Players may select one unit to be their Mercenary Commander , who will have a skill level up to Heroic (Pilot Skill up to 2 and Gunnery up to 1). Mercenary Commanders may also select Special Pilot Abilities either from Campaign Operations, Pilot Cards in Force packs, or any other valid source [Note errata’s and extra SPA’s below).
+EXPERIENCED FORCES After forces have been constructed, improve the Piloting Skill and Gunnery Skill of each unit by 1 (e.g. 4 improves to 3). This costs no additional BV .
+Skills and Experience
+Players may when purchasing forces select which level of experience they want the MechWarrior, Vehicle Crew or Infantry to have. Changing training level is a useful way of using BV effectively in force construction.
+Training Level | Gunnery/
+Piloting | Gunnery/
+Piloting | Gunnery/
+Piloting | Gunnery/
+Piloting | Gunnery/
+Piloting |
+Regular | 7/5 | 6/5 | 5/5 | 4/5 | 4/6 |
+Veteran | 6/4 | 5/4 | 4/4 | 3/4 | 3/5 |
+Elite (Commander Only) | 5/3 | 4/3 | 3/3 | 2/3 | 2/4 |
+Mercenary Commanders
+Mercenary commanders provide a +2 to initiative while they are in play and not in Forced Withdrawal or Truly Destroyed. (When using an initiative deck, each player without an active commandeer is moved one place down the initiative ranking)
+Players may select for their Mercenary Commander to have Special Pilot Abilities (as found in Campaign Operations). The number of abilities is based on the Force Commanders Training Level (after adjustments for Experience Forces e.g An Elite Commander becomes a Heroic Commander).
+The rules for SPA’s can be found in Campaign Operations pg. 70, of they may be found on the character cards available in force packs.
+Training Level | Maximum Number of Special Pilot Abilities | SPA Points |
+Veteran | 1 | 1 |
+Elite | 2 | 3 |
+Heroic | 4 | 6 |
+Legendary | 6 | 10 |
+Special Pilot Abilities
+The following are new SPA’s or ‘house’ errata’s for some SPA’s which are considered over powered. SPA’s from Tamar Rising may also be purchased.
+Honor Bound (1 SPA) (NEW)
+At the start of a turn, you make declare a challenge against one opponent. You receive a –1 to all attack rolls but may not attack any other target, even if you are attacked by them. Like with Clan honour this effect is negated if on three separate turns the target is either out of Line of Sight or out of usable weapons range for the attackers ‘Mech. This ability can only be used once per scenario. This is a favoured ability for honourable Draconis Combine Tai-i (Captains).
+Inspiring Words (1-3 SPA) (NEW)
+After rolling initiative, you may apply a +1 bonus to the roll. This ability may be used once per scenario but may be taken multiple times to increase the bonus.
+Lucky (1-3 SPA)    [Changed from Camp Ops]
+You may re-roll one dice roll, or force your opponent to reroll one dice roll . You must announce this straight after that dice roll is made. This ability can be taken more than once. If both players have Lucky, the second player could cause a re-roll again. This can’t be used to effect initiative dice or hull breaches.
+Toughness (1-3 SPA) (NEW)
+You receive a +1 to all consciousness rolls. This ability may be taken multiple times.
+Up-Close and Personal (Weapon System) (1 SPA) (NEW)
+Choose one weapon system type. Reduce the minimum range of one weapon system by 1.
+Oblique attacker (2 SPA)   [Changed from Camp Ops]
+You receive a +1 on all attack rolls for indirect fire attacks with LRM’s. [Unlike the Campaign Ops version – this DOES NOT allow you to fire indirectly without a spotted]
+Jumping Jack (2 SPA)    [Changed from Camp Ops]
+When jumping you receive a +2 to hit modifier instead of the normal +3 modifier
+Kip-Up (2 SPA) [NEW]
+Receive a –1 to Piloting Skill Rolls to stand and it only costs 1 MP.
+Lead from the front (2 SPA)    [NEW]
+If your Mech is at less range to any enemy than between any other fiendly and enemy Mech you get a –1 to attack rolls.
+Range Master (Medium or Long) (2 SPA)    [Changed from Camp Ops]
+Choose one range band. Recieve a -1 to hit for direct fire attacks in that range band.
+RULES FOR THE DAY
+Each game will be played on 6 map sheets (or a 6’ x 4’ mat)
+Players must roll dice in identical pairs. Cocked or off table (or out of dice box) dice should be rerolled. No virtual rolling apps are allowed.
+Players should bring a Force List to show to their opponent.
+Players may either use Paper Sheets or may use Flechs on a Tablet (not phone) (for Mech Sheets only – no dice rolls on Flechs).
+Players must be able to show their opponent their record sheets when asked.
+There is no painting requirement.
+The correct Card Stand-ins may be used in place of Mechs.
+Players may proxy units if it is clear to the opponent what that unit is (This should be the exception rather than the majority of your force!).
+Players must mark their Target Number Modifiers for Movement next to their Mechs. The preferred way is using dice (e.g. white – walk/black – run/red – jump/yellow – stationary/purple – sprint) but other methods/tokens are acceptable.
+Each Players Force rolls their own initiative (or an initiative deck can be used) Using the force based initiative rules.
+Players may bring UrbanMech plushies.
+Players may not load UrbanMechs (or other units) with Davy Crockett battlefield nuclear devices (Not even the Word of Blake forces).
+Optional Rules
+The following Optional Rules are in effect [BMM = BattleMech Manual]
+Sprinting  (Optional) [BMM pg 14]
+Backwards Level Changes  (Optional) [BMM pg 15]
+Partially Occupied Hexes  (Optional) [BMM Pg 16]
+Careful Stand  (Optional) [BMM pg 19]
+Expanded Arm Flipping  (Optional) [BMM pg 25]
+One-Armed Prone Fire  (Optional) [BMM pg 30]
+Floating Criticals  (Optional) [BMM pg 45]
+Engine Explosions  (Optional) [BMM pg 47]
+Expanded Damage Modifiers  (Optional) [BMM pg 53]
+Forced Withdrawal and Broken Morale  (Simplified Optional) [BMM pg 81]
+Enhanced Flamers (Optional) [BMM pg 99]
+Scenario – Battle for Harlech City
+Setup
+The Waco Rangers and their Word of Black hired allies are attaching Harlech City defended by Wolf’s Dragoons and the Allied Mercenary Command (AMC).
+One large circular building should be placed at the centre of the map (at least 7 hexes in size and height 4)). This is the Mercenary Hiring Hall. All AMC forces should start deployed with 5 hexes of the central building hex. The AMC forces deploy first.
+Force each AMC player, place one Strategic Point token (or marked by a building) 10 hexes away from the centre of the map. These points can’t be destroyed (although the builds can). Each Strategic Point should be placed roughly equal distances apart in a circular pattern around the centre of the map.
+Once all AMC forces are deployed the Waco Rangers forces deploy anywhere on the map at least 16 hexes away from the centre of the map.
+If there is an unbalanced number of players then one player play control two forces.
+Ideally one player should select Jaime Wolf and Wolf’s Dragoons, and one player should select Wayne Waco and the Waco Rangers as their Force.
+Objectives
+At the end of each turn, add up the BV points of all units within 3 hexes of each strategic point. The side with the most BV points contesting that point scores 1 Objective Point during the end phase of each turn.
+If the Waco Rangers have move BV than the Wolf’s Dragoons/AMC within 6 hexes of the Mercenary Hiring Hall during the end phase, they score an extra 2 Objective Points.
+Units that are Shutdown, in Forced Withdrawal/Crippled on their crew or pilots are unconscious or dead do not contest points. (Note Immobilised Vehicles do count)
+Victory
+At the end of the playing period (as decided by the organiser) the faction with the highest total Objective Points wins.
+Legendary BattleMechs
+Jaime Wolf’s Archer
+Wayne Waco’s BattleMaster
+Share this:
+Share on X (Opens in new window)
+X
+Share on Facebook (Opens in new window)
+Facebook
+Like Loading...
+Related
+Categories: Mercenaries , Narrative Event
+Leave a Reply Cancel reply
+Name
+Email
+Website
+Δ
+Published by Stuart Marsh
+View all posts by Stuart Marsh
+Post navigation
+Previous Airbase Assault
+Next A MechWarriors Guide to – Long Ranged Weapons Part 1
+Follow ComStar on WordPress.com
+Follow Us
+Facebook
+Categories
+Categories
+Select Category
+AlphaStrike
+Battle Report
+BattleReview
+BattleTech: Mercenary Company
+Campaign Operations
+Chaos Campaign
+Era Report
+Faction guide
+Fiction
+Force Building
+Gallery
+House Rules
+How to…
+Ilclan
+MegaMek
+Mercenaries
+Narrative Event
+Online
+Operation
+Rules
+Scenarios
+Tactics
+The Battle of Tukayyid
+Timelines
+Tools
+Touring the Stars
+Tournament
+TRO
+Turning Point
+Uncategorized
+Category Cloud
+AlphaStrike Battle Report BattleReview BattleTech: Mercenary Company Campaign Operations Chaos Campaign Era Report Faction guide Fiction Force Building Gallery House Rules How to... Ilclan MegaMek Mercenaries Narrative Event Online Operation Rules Scenarios Tactics The Battle of Tukayyid Timelines Tools Touring the Stars Tournament TRO Turning Point Uncategorized
+Strategos Level 3
+Strategos Level 3
+Create a free website or blog at WordPress.com.
+Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here:
+Cookie Policy
+Comment
+Reblog
+Subscribe
+Subscribed
+ComStar
+Sign me up
+Have a WordPress.com account? Log in now.
+ComStar
+Copy shortlink
+View post in Reader
+Manage subscriptions Sign up Log in
+Report this content
+Collapse this bar
+Loading Comments...
+Write a Comment...
+Email (Required)
+Name (Required)
+Website
+%d
+Create your own website, free on WordPress.com. Create your own website.
+Start free
