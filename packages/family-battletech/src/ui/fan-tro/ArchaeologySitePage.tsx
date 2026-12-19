@@ -195,6 +195,12 @@ export default function ArchaeologySitePage() {
         </p>
         <Fields fields={siteFields(site)} />
       </section>
+      {site.editingNote !== undefined && (
+        <section className="ft-panel" aria-labelledby="ft-site-editing">
+          <h2 id="ft-site-editing">Editing note</h2>
+          <p>{site.editingNote}</p>
+        </section>
+      )}
       {(site.story ?? []).map((part, i) => (
         <section key={part.heading} className="ft-panel" aria-labelledby={`ft-site-story-${String(i)}`}>
           <h2 id={`ft-site-story-${String(i)}`}>{part.heading}</h2>

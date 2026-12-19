@@ -222,10 +222,12 @@ const GOLDEN: Golden = {
   // Parts retaken on 2026-12-14: the Pleiades Mechworks pilot suit cockpit (5 tons, full-head ejection, no gyro) is one more part row; the rows and the sample units are unchanged.
   // Rows retaken on 2026-12-15: the Fan-made Conversion Gear row (docs/fan-tro-transformables.md section 7) is the one new row, and its availability moved from 3152 to 3150 so the 3151 Gabion draws no warning; parts and sample units are unchanged.
   // Parts retaken on 2026-12-17 (GOLDEN_DUMP, lines read): stealth armor's slots per body gained the fan-made hexapod's (data/hexapod.ts), the one line that moved in all three editions; rows and sample units are unchanged.
-  "total-warfare": { parts: [83, "fee358f9cd59105b"], rows: [1624, "f3155ebf3674d29d"], units: [73, "c731d92fc77fa095"] },
+  // Sample units retaken on 2026-12-18 (GOLDEN_DUMP, diffed) in all three editions: automatic Clan CASE read as Mordel reads it (rules/case.ts). The one line that moved is the Clan OmniMech, whose
+  // left torso holds only Gauss ammunition and so pays no automatic CASE there; every other unit is unchanged.
+  "total-warfare": { parts: [83, "fee358f9cd59105b"], rows: [1624, "f3155ebf3674d29d"], units: [73, "24f87afc2089c109"] },
   // Rows retaken (bcr-tm only, same count, units unchanged): the Artemis-capable ammunition row feeds the Extended LRM under the Core Rulebook (errata v0.2 p. 5).
   // Rows retaken on 2026-12-15: one more row, the Fan-made Conversion Gear, with availability 3150; parts and sample units are unchanged.
-  "bcr-tm": { parts: [83, "fee358f9cd59105b"], rows: [1624, "92ed5b1dce447dde"], units: [73, "c731d92fc77fa095"] },
+  "bcr-tm": { parts: [83, "fee358f9cd59105b"], rows: [1624, "92ed5b1dce447dde"], units: [73, "24f87afc2089c109"] },
   // The sample units were run at 3cab3b2 and at a516340 (a temporary worktree of that commit, the same test file). The current editions were equal. Master Rules, Revised differed by two lines: a "level" error
   // on the tripod and on the Land-Air 'Mech, cited to IO:AE in Advanced's words, that the Level Three slice let through (review 9, T8: a book named only for a weight joined the books the edition plays, and
   // the level check, now on for the edition, asked the body for TechManual's level and not the list's). The fix removes both: every checksum here is a516340's exactly.
@@ -233,7 +235,7 @@ const GOLDEN: Golden = {
   // Parts retaken again the same day (lines diffed): the large engines and the laser heat sinks gained the page that prints their level, and nothing else moved.
   // jump jets (p. 160), the rows a combat vehicle may now mount with their one item slot (none for the Artemis IV; TechManual pp. 98, 342-343, TO:AUE p. 217, IO:AE p. 215), and the ammunition rows that take
   // their weapon's units (`withAmmoUnits`). Every sample unit's line is as it was. Later the same day the Core Rulebook rows again: the Beagle probe at 2 slots (owner ruling, as Mordel).
-  "master-rules-revised": { parts: [20, "c5046424113d8f91"], rows: [276, "e84bceb6453249a2"], units: [89, "9f52134be9eba5e2"] },
+  "master-rules-revised": { parts: [20, "c5046424113d8f91"], rows: [276, "e84bceb6453249a2"], units: [89, "472cd2d9363c5def"] },
 };
 
 describe("the part overlays, row figures and sample units of the current editions and of Master Rules, Revised at Level Two", () => {

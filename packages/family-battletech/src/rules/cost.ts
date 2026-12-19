@@ -45,7 +45,7 @@ import { ONE_SHOT } from "../data/equipment/one-shot";
 import { ammoIdOf } from "./vehicle-shared";
 import { launcherFamily } from "./catalog";
 import type { Catalog, EquipmentRow } from "./catalog";
-import { CLAN_CASE_IDS, clanStructure, explosiveLocations } from "./case";
+import { CLAN_CASE_IDS, automaticCase, automaticCaseLocations } from "./case";
 import { armoredParts, armorTypeAt, armorTypesUsed, armsOf, configurationOf, engineRatingOf, industrialRulesOf, patchworkActive, patchworkTons, primitiveRulesOf, superheavyOf } from "./mech";
 import type { LocationCode, MechRecord, Mount } from "./mech";
 import { equipmentItems, mascOf, own, stemOf, tsmOf, TSM_ROWS, weightLine } from "./walk";
@@ -512,7 +512,7 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
       }
       continue;
     }
-    if (CLAN_CASE_IDS.includes(row.id) && clanStructure(record)) continue; // a Clan structure's CASE is automatic and priced by location, below (p.210)
+    if (CLAN_CASE_IDS.includes(row.id) && automaticCase(record)) continue; // a Clan structure's CASE is automatic and priced by location, below (p.210)
     // A sensor package is priced in the sensors line (Maximum Tech p. 87), and only the first one counts (a 'Mech has one targeting system).
     if (own(pricing?.cost.levelThree?.sensors ?? {}, stemOf(row.id))) continue;
     if (stemOf(row.id) === "umu") {
@@ -602,12 +602,14 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
       else add(equipment, mount.name, perTonCost(found.price.perTon, itemTons), `${money(found.price.perTon)} x ${Math.ceil(itemTons)} tons`, found);
     }
   }
-  // Automatic CASE on a Clan internal structure: 50,000 for each location that holds ammunition or explosive equipment (TechManual p.210, price p.292).
-  if (clanStructure(record)) {
+  // Automatic CASE on a Clan internal structure: 50,000 for each location that holds ammunition or explosive equipment (TechManual p.210, price p.292),
+  // read as Mordel reads it (rules/case.ts `automaticCaseLocations`).
+  const automatic = automaticCaseLocations(record, items);
+  if (automatic.length > 0) {
     const price = priceOf({ id: "case-clan" } as EquipmentRow, record.editionId);
     // Under Master Rules, Revised the book says the automatic CASE costs no weight or slots (p. 136) and prints no price of its own: the table's CASE price is our reading.
     const how = (cost: number) => (edition ? `${money(cost)} (the book prints no separate price for automatic CASE; the table's CASE price is used, our reading)` : money(cost));
-    if (price && typeof price.price === "number") for (const loc of explosiveLocations(items)) add(equipment, `CASE (${loc})`, price.price, how(price.price), price);
+    if (price && typeof price.price === "number") for (const loc of automatic) add(equipment, `CASE (${loc})`, price.price, how(price.price), price);
   }
   if (boosters.length > 0) {
     // The set is bought once, at the Jumping MP the player chose (the same on every leg).

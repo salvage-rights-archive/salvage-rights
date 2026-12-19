@@ -228,11 +228,22 @@ export function DesignEntry({ design, page, items = [] }: { design: SampsonDesig
       </summary>
       <div className="ft-entry__body">
         {design.tro !== undefined && <TroHeader name={design.name} lines={design.tro} />}
-        {design.fluff.length === 0 ? <p>The page prints the design without a description.</p> : design.fluff.map((text, i) => <p key={i}>{text}</p>)}
+        {design.fluff.length > 0 ? (
+          design.fluff.map((text, i) => <p key={i}>{text}</p>)
+        ) : design.ourFluff !== undefined ? (
+          <>
+            <p className="ft-entry__ours">The page prints the design without a description. The text below is ours, written by the Salvage Rights Archive Team in Technical Readout style.</p>
+            {design.ourFluff.map((text, i) => (
+              <p key={i}>{text}</p>
+            ))}
+          </>
+        ) : (
+          <p>The page prints the design without a description.</p>
+        )}
         <Fields fields={fields} />
         {units.length > 0 && (
           <>
-            <p className="ft-built-note">{`Built and in the game: ${units.length === 1 ? "one unit" : `${String(units.length)} units`}, each with what does not add up in its notes.`}</p>
+            <p className="ft-built-note">{`Built and in the game: ${units.length === 1 ? "one unit" : `${String(units.length)} units`}, each with our corrections and what we read from the page in its notes.`}</p>
             <ul className="ft-units">
               {units.map((unit) => (
                 <li key={unit.id}>

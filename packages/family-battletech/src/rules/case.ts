@@ -2,9 +2,11 @@
 // automatically in all locations that store ammunition or explosive equipment"; priced 50,000 on p.292; the Battle Value footnote
 // on p.303 assumes it for a Clan 'Mech). Owner ruling 2026-11-25: Clan CASE belongs only to a Clan internal structure, where it is
 // automatic, or to a FrankenMech on Clan parts. An engine alone grants nothing. Pure functions over the record; they never throw.
-// A known difference, kept (owner, 2026-12-08): Mordel and MegaMekLab give automatic CASE by the chassis's tech base, so an Inner Sphere
-// chassis with Clan endo steel has none there and has it here. TechManual errata v8.0 (p. 18 of the errata) replaced "Units built using
-// Clan technology" with "Units built with a Clan internal structure", which is the rule below.
+// TechManual errata v8.0 (p. 18 of the errata) replaced "Units built using Clan technology" with "Units built with a Clan internal
+// structure", which is `clanStructure` below. Where the automatic CASE is priced (`automaticCaseLocations`), we take Mordel's reading
+// (Scott, discussion #3, answered 2026-12-18), which was a known difference before: an Inner Sphere chassis with Clan endo steel has none;
+// a location that already holds Inner Sphere CASE or CASE II needs none; and ammunition that cannot explode (Gauss, plasma, nail/rivet)
+// does not call for it, though a Gauss weapon itself does.
 import { STRUCTURE_TYPES } from "../data/chassis";
 import { COOLANT_POD_IDS, EQUIPMENT_BV, WEAPON_BV } from "../data/bv";
 import type { Item } from "./walk";
@@ -33,6 +35,32 @@ export function clanStructure(record: Pick<MechRecord, "techBase"> & { chassis?:
 export function clanCaseAllowed(record: Pick<MechRecord, "techBase" | "frankenmech"> & { chassis?: Pick<MechRecord["chassis"], "structure" | "structureTech"> }): boolean {
   return clanStructure(record) || record.frankenmech !== undefined;
 }
+
+/** CASE that already protects a location, so the automatic Clan CASE adds nothing there. */
+const OTHER_CASE_IDS = ["case-is", "case-ii-is", "case-ii-clan"];
+
+/** True when the unit has automatic Clan CASE: a Clan internal structure, but not on a mixed unit whose chassis is Inner Sphere (Mordel's reading). */
+export function automaticCase(record: Pick<MechRecord, "techBase"> & { chassis?: Pick<MechRecord["chassis"], "structure" | "structureTech" | "base"> }): boolean {
+  if (record.techBase === "mixed" && record.chassis?.base === "inner-sphere") return false;
+  return clanStructure(record);
+}
+
+/** The locations the automatic Clan CASE is priced in: those holding ammunition that can explode or explosive equipment, less any that
+ * another CASE already protects. None when the unit has no automatic CASE. */
+export function automaticCaseLocations(record: Parameters<typeof automaticCase>[0], items: Item[]): LocationCode[] {
+  if (!automaticCase(record)) return [];
+  const covered = new Set(items.filter(({ mount, row }) => mount.location !== null && OTHER_CASE_IDS.includes(row.id)).map(({ mount }) => mount.location));
+  const found = new Set<LocationCode>();
+  for (const { mount, row } of items) {
+    if (mount.location === null || covered.has(mount.location)) continue;
+    if (row.kind === "ammunition" && INERT_AMMO.test(row.id)) continue;
+    if (row.kind === "ammunition" || GAUSS_IDS.has(row.id) || FUEL_TANK_IDS.includes(row.id) || COOLANT_POD_IDS.includes(row.id)) found.add(mount.location);
+  }
+  return [...found];
+}
+
+/** Ammunition that does not explode: Gauss slugs, plasma and nail/rivet rounds. */
+const INERT_AMMO = /^ammo-(.*gauss.*|.*plasma.*|nail-rivet-gun.*)$/;
 
 /** The locations that hold ammunition or explosive equipment (Gauss weapons, fuel tanks, coolant pods). */
 export function explosiveLocations(items: Item[]): LocationCode[] {

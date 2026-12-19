@@ -131,6 +131,19 @@ describe("the checks of a built bay", () => {
   });
 });
 
+describe("the eight-weapon limit", () => {
+  it("holds a DropShip's standard bay to eight weapons and lets a WarShip's hold any number (Rulebook pp. 68 and 75)", () => {
+    const many = (name: string) => {
+      const record = bsRecordOf(BS_CATALOG.find((d) => d.kind === name) ?? BS_CATALOG[0]!);
+      if (record.bs === undefined) throw new Error("no section");
+      record.bs.weapons = [bsBuiltBay("Nose", [part("is-er-ppc", 15)])];
+      return checkBattleSpace(record).filter((f) => f.check === "bs-bay" && /at most 8 weapons/.test(f.message)).length;
+    };
+    expect(many("dropship")).toBe(1);
+    expect(many("warship")).toBe(0);
+  });
+});
+
 describe("copy out of BattleSpace", () => {
   it("turns a built bay back into mounts and names a printed class line as lost", async () => {
     const catalog = await loadCatalog();

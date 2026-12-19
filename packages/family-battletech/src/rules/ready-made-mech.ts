@@ -83,6 +83,8 @@ export interface PlacedMounts {
   sideEngine?: number;
   /** A sheet whose layout does not fit: an item that finds no room stays unplaced (the slot check reports it) instead of stopping the build. */
   overflow?: true;
+  /** Items the sheet lays over two locations, which the caller places afterwards: one that finds no room here stays unplaced without stopping the build. */
+  split?: readonly string[];
   /** A four-legged 'Mech, whether or not the sheet puts an item in a front leg. */
   quad?: true;
   /** Cells the sheet fills itself, kept out of the builder's way: [location, first slot, count]. */
@@ -103,7 +105,7 @@ export function placedMounts(spec: PlacedMounts): Mount[] {
   const put = (equipmentId: string, location: LocationCode, rear = false, amount?: number): void => {
     const needed = slotsOf(equipmentId, amount);
     const slot = needed === 0 ? (slots.find(location, 0) ?? 0) : slots.take(location, needed);
-    if (slot === undefined && spec.overflow !== true) throw new Error(`${spec.model}: ${location} has no room for ${equipmentId}`);
+    if (slot === undefined && spec.overflow !== true && spec.split?.includes(equipmentId) !== true) throw new Error(`${spec.model}: ${location} has no room for ${equipmentId}`);
     const at = slot === undefined ? { location: null, slot: null } : { location, slot };
     mounts.push({ id: idOf(equipmentId), equipmentId, name: rowOf(equipmentId)?.name ?? equipmentId, techBase: "inner-sphere", ...at, ...(rear ? { rear: true as const } : {}), ...(amount === undefined ? {} : { amount }) });
   };

@@ -10,12 +10,13 @@ import type { SampsonFighterSpec, SampsonLargeLine, SampsonLargeSpec } from "../
 import { sampsonAeroEditions, sampsonPublished } from "../data/sampson-editions";
 import type { BsBay } from "../data/battlespace-types";
 import { bsWeaponById } from "../data/battlespace-weapons";
-import { locationsOf } from "./aero";
+import { fighterArmor, locationsOf, vessel } from "./aero";
 import type { AeroRecord } from "./aero";
 import { copyAeroToEdition } from "./aero-copy";
 import { aeroSpecRecord, fourFacings } from "./aero-ready-made";
 import { bsBuiltBay } from "./battlespace-bays";
 import { bsFromAero, bsLacksIn } from "./battlespace-copy";
+import { bsFighterMpv } from "./battlespace-fighter";
 import { bsRecordOf } from "./battlespace-ready-made";
 import { BATTLESPACE } from "./battlespace-section";
 import type { Catalog } from "./catalog";
@@ -48,15 +49,51 @@ export function sampsonFighterRecord(spec: SampsonFighterSpec, catalog: Catalog,
     record.armor = { type: "standard", tons: 0, points: {} };
     const lacks = bsLacksIn(base, catalog);
     record.notes = { ...record.notes, ...notes, conversion: `Converted by BattleSpace pp. 78-79, from the AeroTech statistics the page prints. ${lacks.map((lack) => `${lack.what}${lack.why === undefined ? "" : ` (${lack.why})`}`).join("; ")}` };
+    // The page prints no Combat Value for its fighters, and we found none in any errata; the Rulebook's own approximation (p. 57) stands in for it.
+    const { mpv } = bsFighterMpv(record, record.bs);
+    if (mpv !== null)
+      record.notes.mpv = `Maintenance Point Value ${mpv.toLocaleString("en-US")} (ours): BattleSpace's approximation of a fighter's Combat Value (Rulebook p. 57), worked from the converted record. The page prints no Combat Value, the Mercenary's Handbook 3055 that prints them for canon fighters cannot hold a fan design, and no errata gives one. Weapons the Master Weapons Table lacks add no Fire Factors.`;
     return record;
   }
   const record = aeroSpecRecord({ ...spec, edition: editionId, book: BOOK, page: ARCHAEOLOGY_SAMPSON_BOOK.page }, catalog);
   delete record.official;
   record.id = sampsonFighterId(spec);
   levelFor(record, editionId, spec.rulesLevel ?? "fan-made");
-  if ("FU" in record.armor.points && !locationsOf(record).armor.includes("FU")) record.armor.points = fourFacings(record.armor.points);
+  if ("FU" in record.armor.points && !locationsOf(record).armor.includes("FU")) record.armor.points = fitFacings(record, fourFacings(record.armor.points));
   record.notes = { ...record.notes, ...notes };
   return record;
+}
+
+/** Our correction of the six printed areas carried onto four facings: where they come to more points than the armor's tons buy, every
+ * facing is cut in proportion (the largest remainders keep the odd points), so the fighter carries exactly what its tons buy. */
+function fitFacings(record: AeroRecord, points: AeroRecord["armor"]["points"]): AeroRecord["armor"]["points"] {
+  const available = fighterArmor({ ...record, armor: { ...record.armor, points } }).available;
+  return available === null ? points : scaledTo(points, available);
+}
+
+/** Points cut in proportion to `available` when they come to more (the largest remainders keep the odd points); unchanged when they fit. */
+function scaledTo(points: AeroRecord["armor"]["points"], available: number): AeroRecord["armor"]["points"] {
+  const have = Object.values(points).reduce((sum, n) => sum + n, 0);
+  if (have <= available) return points;
+  const scaled = Object.entries(points).map(([facing, n]) => ({ facing, exact: (n * available) / have }));
+  const kept = scaled.map(({ facing, exact }) => ({ facing, n: Math.floor(exact), left: exact - Math.floor(exact) }));
+  let spare = available - kept.reduce((sum, one) => sum + one.n, 0);
+  for (const one of [...kept].sort((a, b) => b.left - a.left)) {
+    if (spare <= 0) break;
+    one.n += 1;
+    spare -= 1;
+  }
+  return Object.fromEntries(kept.map(({ facing, n }) => [facing, n]));
+}
+
+/** Our correction of a large craft's armor: where the points read from the page weigh more than the structure lets it carry, the armor is cut to that limit and every facing
+ * in proportion to what the limit buys. */
+function fitVesselArmor(record: AeroRecord, catalog: Catalog): void {
+  const armor = vessel(record, catalog)?.armor;
+  if (!armor || armor.limitTons === null || armor.tonsOver === null || armor.tonsOver <= 0) return;
+  record.armor = { ...record.armor, tons: armor.limitTons };
+  const available = vessel(record, catalog)?.armor?.available;
+  if (available !== null && available !== undefined) record.armor.points = scaledTo(record.armor.points, available);
 }
 
 /** One line of a large craft as BattleSpace builds it from the Master Weapons Table; a line of AR10 launchers, which take the figures of the missile they fire and stand in no
@@ -102,10 +139,19 @@ export function sampsonLargeRecord(spec: SampsonLargeSpec, catalog?: Catalog, ed
   record.heatSinks = { type: heatSinkType, count: spec.heatSinks ?? 0 };
   record.bays = [...bays.map((bay) => ({ ...bay })), ...(spec.cargoTons === undefined ? [] : [{ kind: "cargo", capacity: spec.cargoTons, doors: 1 }])];
   if (systems !== undefined) record.systems = { ...systems };
+  for (const mount of record.mounts) {
+    const swapped = mount.equipmentId === null ? undefined : spec.convert.swap?.[mount.equipmentId];
+    if (swapped !== undefined) {
+      mount.equipmentId = swapped;
+      mount.name = (catalog.rowFor(swapped, editionId) ?? catalog.byId(swapped))?.name ?? swapped;
+    }
+  }
+  if (spec.convert.crew !== undefined) record.crew = spec.convert.crew;
   for (const [arc, equipmentId, tons] of spec.convert.ammo ?? []) {
     const row = catalog.rowFor(equipmentId, editionId) ?? catalog.byId(equipmentId);
     record.mounts.push({ id: `ammo-${String(record.mounts.length + 1)}`, equipmentId, name: row?.name ?? equipmentId, arc, amount: tons });
   }
+  fitVesselArmor(record, catalog);
   levelFor(record, editionId, "fan-made");
   const carried = lacks.filter((lack) => lack.what !== "The OFFICIAL mark" && lack.what !== "The armor values");
   record.notes = {
@@ -121,7 +167,7 @@ const fighterRow = (spec: SampsonFighterSpec): ReadyMadeDesign => ({
 });
 /** The conversion slip a large craft carries in a later book, after the page's own. */
 const CONVERTED =
-  "Copied out of BattleSpace, where the page's figures are: the weapon lines built from single weapons become those weapons, and the AR-10 lines, printed with no figures, are not carried. The armor, bays and ship systems are read from the page (the record's conversion note says how); the check reports what the later book's construction makes of the rest (the weights, the crew, the quarters). The print is kept.";
+  "Copied out of BattleSpace, where the page's figures are: the weapon lines built from single weapons become those weapons, and the AR-10 lines, printed with no figures, are not carried. The armor, bays and ship systems are read from the page (the record's conversion note says how); the later book's construction checks the rest (the weights, the crew, the quarters), and where the page goes over one of its limits, our correction is in the notes that follow.";
 const largeRow = (spec: SampsonLargeSpec, editionId: string): ReadyMadeDesign => ({
   id: sampsonLargeId(spec), name: sampsonLargeName(spec), sheet: 1, book: BOOK, section: spec.kind === "dropship" ? "DropShips" : "WarShips", ...(spec.introduced === undefined ? {} : { year: spec.introduced }),
   official: false, fanMade: true, slips: editionId === BATTLESPACE ? spec.slips : [...spec.slips, CONVERTED, ...spec.convert.slips],

@@ -57,3 +57,35 @@ export function bsFighterWeaponsCost(bs: Pick<BsSection, "weapons">): { cost: nu
   }
   return { cost, unpricedLines };
 }
+
+/** The page of the fighter MPV formula. */
+export const BS_MPV_PAGE = "BattleSpace Rulebook, p. 57";
+
+/** A fighter's or small craft's Maintenance Point Value by the formula of p. 57, and the figures it took. */
+export interface BsFighterMpv {
+  /** The MPV; null when a figure the formula needs is not set. */
+  mpv: number | null;
+  tons: number;
+  heatSinks: number | undefined;
+  thrust: number | undefined;
+  fireFactors: number;
+  armorValue: number | undefined;
+}
+
+/**
+ * The approximate Maintenance Point Value of p. 57: (Craft Tons x Heat Sinks) + (Craft Tons x Thrust) + (Total Fire Factors x 90) + (Armor Value x 15). The book offers it in
+ * place of the Combat Value the Mercenary's Handbook 3055 prints for a fighter, and says a calculated MPV "will only approximate" that value. Two readings are ours, as the
+ * book does not say: the Thrust is the Maximum Thrust (the thrust a BattleSpace fighter prints; Safe Thrust where none is set), and the Total Fire Factors are the weapon
+ * lines' short-range Fire Factors added up (every weapon in a bay fires at short range, p. 78).
+ */
+export function bsFighterMpv(record: Pick<AeroRecord, "tons" | "thrust">, bs: Pick<BsSection, "heatSinks" | "maxThrust" | "weapons" | "armorValue">): BsFighterMpv {
+  const tons = record.tons;
+  const thrust = bs.maxThrust ?? (record.thrust.safe > 0 ? record.thrust.safe : undefined);
+  const fireFactors = bs.weapons.reduce((sum, line) => sum + (typeof line.s === "number" ? line.s : 0), 0);
+  const { heatSinks, armorValue } = bs;
+  const mpv =
+    heatSinks === undefined || thrust === undefined || armorValue === undefined || tons <= 0
+      ? null
+      : Math.round(tidy(tons * heatSinks + tons * thrust + fireFactors * 90 + armorValue * 15));
+  return { mpv, tons, heatSinks, thrust, fireFactors, armorValue };
+}

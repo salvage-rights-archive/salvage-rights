@@ -45,6 +45,18 @@ describe("automatic Clan CASE", () => {
     expect(unitCost(mixed, catalog).lines.find((l) => l.label === "case-LT")?.cost).toBe(50_000);
   });
 
+  it("is priced as Mordel reads it: not where other CASE protects, not for ammunition that cannot explode, not on an Inner Sphere chassis", () => {
+    const gaussAmmo = clanMount("gauss-ammo", "ammo-gauss-rifle-clan", "RT", null);
+    const isCase = clanMount("is-case", "case-is", "LT", null);
+    expect(caseLines(unit({ techBase: "clan", mounts: [ammoAt("LT"), ammoAt("RT"), gaussAmmo] }))).toEqual([50_000, 50_000]);
+    expect(caseLines(unit({ techBase: "clan", mounts: [gaussAmmo] }))).toEqual([]);
+    expect(caseLines(unit({ techBase: "clan", mounts: [ammoAt("LT"), isCase, ammoAt("RT")] }))).toEqual([50_000]);
+    const isChassis = withChassis(unit({ techBase: "mixed", mounts: [ammoAt("LT")] }), { structure: "endo-steel-clan", base: "inner-sphere" });
+    expect(caseLines(isChassis)).toEqual([]);
+    expect(battleValue(isChassis, catalog).defensive.explosiveAmmo).toBe(15);
+    expect(caseLines(withChassis(isChassis, { base: "clan" }))).toEqual([50_000]);
+  });
+
   it("is hidden in the picker on an Inner Sphere structure and offered on a Clan one", () => {
     const row = catalog.byId("case-clan")!;
     const offered = (record: MechRecord) => equipmentAvailable(row, record, catalog, true);
