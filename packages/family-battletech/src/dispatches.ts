@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-19",
     kind: "found",
+    title: "Solaris7: the old armories are on the list",
+    text: "The old Solaris7 let players keep their own armories of custom designs. We have found 629 of them in the Internet Archive so far, with 8,469 designs between them. Eleven stood on both versions of the site. Each armory now has a page that lists its designs by name. None of them is built into our games yet, so every one has the orange X.",
+  },
+  {
+    date: "2026-12-19",
+    kind: "found",
     title: "Nuts and Bolts: 30 more contest designs have their authors back",
     text: "The armories of the old Solaris7, kept by the Internet Archive, told us who made 30 more designs of the forum's Nuts and Bolts contests. They are now in their authors' bays, and .Dragon, cavalcanti and Ironraven have bays of their own. The Knightmare KN-5-MAE moved from Warhawk to OdMagnus, whose own page had it. That makes 68 of the 177 with a known author. If one of the other 109 is yours, tell us.",
   },

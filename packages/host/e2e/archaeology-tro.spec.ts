@@ -73,6 +73,55 @@ test("the Archaeology-TRO opens site by site and bay by bay, clean in both theme
   }
 });
 
+// The armories of the old Solaris7 site: the Solaris7 page links to the list, the list shows its first tiles and filters, and an armory opens with its designs.
+test("the Solaris7 armories list and one armory page are clean in both themes and at 320 px, with 44 px controls", async ({ page }, info) => {
+  test.setTimeout(120_000);
+  for (const theme of ["Light", "Dark"]) {
+    await page.goto(`${DEV}/settings`);
+    await page.getByRole("radio", { name: theme }).check();
+    await page.setViewportSize({ width: 1280, height: 900 });
+    await page.goto(`${DEV}/battletech/fan-tros/archaeology/solaris7`);
+    const part = page.getByRole("region", { name: "Armories from the old site" });
+    await expect(part.getByText(/^\d+ armories\./)).toBeVisible();
+    await part.getByRole("link", { name: "See the armories" }).click();
+    await expect(page.getByRole("heading", { level: 1, name: "Armories from the old site" })).toBeVisible();
+    await expect(page.locator("body")).toHaveClass(theme.toLowerCase());
+    const tiles = page.locator("a.ft-tile");
+    expect(await tiles.count()).toBeLessThanOrEqual(60);
+    for (const label of ["Find an armory by name or owner", "Show armories with"]) {
+      expect((await page.getByLabel(label).boundingBox())?.height ?? 0, label).toBeGreaterThanOrEqual(44);
+    }
+    const more = page.getByRole("button", { name: /^Show more/ });
+    if ((await more.count()) > 0) {
+      expect((await more.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
+      const before = await tiles.count();
+      await more.click();
+      expect(await tiles.count()).toBeGreaterThan(before);
+    }
+    expect((await new AxeBuilder({ page }).analyze()).violations, `${theme} theme, armories`).toEqual([]);
+    await page.screenshot({ path: info.outputPath(`armories-${theme}.png`) });
+    await page.setViewportSize({ width: 320, height: 700 });
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBe(0);
+    if (theme === "Light") await page.screenshot({ path: info.outputPath("armories-320.png") });
+
+    await page.setViewportSize({ width: 1280, height: 900 });
+    await tiles.first().click();
+    await expect(page.getByRole("link", { name: "Archived copy" })).toBeVisible();
+    const group = page.locator("details.ft-titles").first();
+    await expect(group).toBeVisible();
+    await group.locator("summary").click();
+    await expect(group.getByRole("listitem").first()).toBeVisible();
+    expect((await group.locator("summary").boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
+    expect((await page.getByLabel("Filter titles").boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
+    expect((await page.getByRole("link", { name: "Archived copy" }).boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
+    expect((await new AxeBuilder({ page }).analyze()).violations, `${theme} theme, armory`).toEqual([]);
+    await page.screenshot({ path: info.outputPath(`armory-${theme}.png`), fullPage: true });
+    await page.setViewportSize({ width: 320, height: 700 });
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBe(0);
+    if (theme === "Light") await page.screenshot({ path: info.outputPath("armory-320.png"), fullPage: true });
+  }
+});
+
 test("a Sampson design opens from the Alpha Strike home, saves, and joins the player's units; the list is clean in both themes and at 320 px", async ({ page }, info) => {
   test.setTimeout(120_000);
   for (const theme of ["Light", "Dark"]) {

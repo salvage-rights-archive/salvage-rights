@@ -6,31 +6,14 @@ import { FAN_TRO_HOME, bayHref, leadKinds, leadMeta, leadState, leadWiring } fro
 import { Fields } from "./ArchaeologyEntries";
 import type { Field } from "./ArchaeologyEntries";
 import { BayEmblem } from "./ArchaeologyTiles";
+import TitleGroups from "./TitleGroups";
 import { StateMark, wiringWords } from "./WiringMark";
 import "../classic.scss";
 import "./fan-tro.scss";
 
 type Titles = Readonly<Partial<Record<LeadKind, readonly string[]>>>;
 
-/** One kind's titles, folded away until opened. A filter that matches opens the groups it matches. */
-function TitleGroup({ kind, count, titles, query }: { kind: LeadKind; count: number; titles: readonly string[]; query: string }) {
-  const needle = query.trim().toLowerCase();
-  const shown = needle === "" ? titles : titles.filter((title) => title.toLowerCase().includes(needle));
-  if (needle !== "" && shown.length === 0) return null;
-  return (
-    <details className="ft-titles" open={needle !== "" ? true : undefined}>
-      <summary>{needle === "" ? `${kind} (${String(count)})` : `${kind} (${String(shown.length)} of ${String(count)})`}</summary>
-      <ul>
-        {shown.map((title, i) => (
-          <li key={i}>{title}</li>
-        ))}
-      </ul>
-    </details>
-  );
-}
-
 export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead }) {
-  const [query, setQuery] = useState("");
   const kinds = leadKinds(lead);
   const fields: Field[] = [
     { label: "Credited to", value: lead.credit },
@@ -94,18 +77,9 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
           </ul>
         )}
         {titles === undefined && kinds.length > 0 && <p role="status">Loading titles…</p>}
-        {titles !== undefined && <input
-            className="ft-leads__filter"
-            type="search"
-            aria-label="Filter titles"
-            placeholder="Filter titles"
-            value={query}
-            onChange={(event) => setQuery(event.target.value)}
-          />}
-        {titles !== undefined &&
-          kinds.map(([kind, count]) => (
-            <TitleGroup key={kind} kind={kind} count={count} titles={titles[kind] ?? []} query={query} />
-          ))}
+        {titles !== undefined && (
+          <TitleGroups groups={kinds.map(([kind, count]) => ({ key: kind, label: kind, count, titles: titles[kind] ?? [] }))} />
+        )}
       </section>
     </div>
   );

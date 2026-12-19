@@ -1,0 +1,116 @@
+import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
+import { createElement } from "react";
+import { MemoryRouter } from "react-router";
+import { afterEach, describe, expect, it } from "vitest";
+import { SOLARIS7_AUTHOR_BAYS } from "../../data/solaris7-bays";
+import { ARMORY_TYPES, SOLARIS7_ARMORIES } from "../../data/solaris7-armories";
+import { armoryArchive, armoryBay, armoryCount, armoryHref, armoryState, armoryTotalLine, armoryTotals, armoryTypes } from "./armories";
+import Solaris7ArmoriesPage from "./Solaris7ArmoriesPage";
+import Solaris7ArmoryPage from "./Solaris7ArmoryPage";
+import Solaris7Page from "./Solaris7Page";
+
+afterEach(cleanup);
+
+const show = (page: () => React.JSX.Element, at = "/") => render(<MemoryRouter initialEntries={[at]}>{createElement(page)}</MemoryRouter>);
+
+describe("The armories of the old Solaris7 site", () => {
+  it("has unique keys, sorted by designs then name, with counts that add up and no e-mail address", () => {
+    const keys = SOLARIS7_ARMORIES.map((row) => row[0]);
+    expect(new Set(keys).size).toBe(keys.length);
+    expect(keys.length).toBeGreaterThan(0);
+    for (const row of SOLARIS7_ARMORIES) {
+      expect(row[5], row[0]).toHaveLength(ARMORY_TYPES.length);
+      expect(armoryCount(row), row[0]).toBeGreaterThan(0);
+      expect(row[4], row[0]).toMatch(/^\d{14}$/);
+      expect(row[3], row[0]).toMatch(/^https?:\/\//);
+      expect(row.join(" "), row[0]).not.toMatch(/\S+@\S+\.\S+/);
+    }
+    for (let i = 1; i < SOLARIS7_ARMORIES.length; i++) {
+      const [a, b] = [SOLARIS7_ARMORIES[i - 1], SOLARIS7_ARMORIES[i]];
+      if (a === undefined || b === undefined) continue;
+      expect(armoryCount(a) > armoryCount(b) || (armoryCount(a) === armoryCount(b) && a[1].toLowerCase() <= b[1].toLowerCase()), b[0]).toBe(true);
+    }
+  });
+
+  it("lists designs that add up to the counts, type by type, and leaves out the official collections and Lionel Industries", async () => {
+    const { ARMORY_DESIGNS } = await import("../../data/solaris7-armory-designs");
+    expect(Object.keys(ARMORY_DESIGNS).sort()).toEqual(SOLARIS7_ARMORIES.map((row) => row[0]).sort());
+    for (const row of SOLARIS7_ARMORIES) {
+      const groups = ARMORY_DESIGNS[row[0]] ?? [];
+      expect(groups.map((group) => group.length), row[0]).toEqual([...row[5]]);
+      expect(JSON.stringify(groups), row[0]).not.toMatch(/\S+@\S+\.\S+/);
+      expect(row[2], row[0]).not.toMatch(/^(FASA|FanPro)$/i);
+      expect(`${row[1]} ${row[2]}`, row[0]).not.toMatch(/lionel/i);
+    }
+  });
+
+  it("marks every armory with the orange X from the wiring code", () => {
+    expect(armoryState()).toBe("none");
+  });
+
+  it("links Thunder's armories to Thunder's bay", () => {
+    const owned = SOLARIS7_ARMORIES.filter((row) => row[2] === "Thunder");
+    expect(owned.length).toBeGreaterThan(0);
+    expect(owned.map(armoryBay)).toEqual(owned.map(() => "Thunder"));
+  });
+
+  it("links an owner to an author bay only where the names match ignoring case, spaces and punctuation", () => {
+    const real = SOLARIS7_AUTHOR_BAYS[0];
+    expect(real).toBeDefined();
+    const row = ["x", "A", ` ${(real?.author ?? "").toUpperCase()}.`, "http://example.com/", "20070101000000", [1, 0, 0, 0, 0, 0, 0]] as const;
+    expect(armoryBay(row)).toBe(real?.author);
+    expect(armoryBay([...row.slice(0, 2), "Nobody At All", ...row.slice(3)] as unknown as typeof row)).toBeUndefined();
+    for (const one of SOLARIS7_ARMORIES) {
+      const bay = armoryBay(one);
+      if (bay !== undefined) expect(SOLARIS7_AUTHOR_BAYS.map((b) => b.author)).toContain(bay);
+    }
+  });
+
+  it("says what it is on the Solaris7 page, with a total line and one link", () => {
+    show(Solaris7Page);
+    const heading = screen.getByRole("heading", { name: "Armories from the old site" });
+    const part = heading.closest("section") as HTMLElement;
+    expect(within(part).getByText(/lists of designs players kept in their own armories/)).toBeTruthy();
+    expect(within(part).getByText(armoryTotalLine(armoryTotals()))).toBeTruthy();
+    expect(within(part).getAllByRole("link")).toHaveLength(1);
+  });
+
+  it("draws only the first tiles and shows more on request, and filters by name and type", () => {
+    show(Solaris7ArmoriesPage);
+    const links = () => screen.getAllByRole("link").filter((link) => link.className.includes("ft-tile"));
+    expect(links().length).toBe(Math.min(60, SOLARIS7_ARMORIES.length));
+    expect(screen.getByRole("status").textContent).toBe(`Showing ${String(SOLARIS7_ARMORIES.length)} of ${String(SOLARIS7_ARMORIES.length)} armories.`);
+    if (SOLARIS7_ARMORIES.length > 60) {
+      fireEvent.click(screen.getByRole("button", { name: /^Show more/ }));
+      expect(links().length).toBe(Math.min(120, SOLARIS7_ARMORIES.length));
+    }
+    const first = SOLARIS7_ARMORIES[0];
+    if (first === undefined) return;
+    fireEvent.change(screen.getByLabelText("Find an armory by name or owner"), { target: { value: first[1].toLowerCase() } });
+    expect(links().some((link) => link.getAttribute("href") === armoryHref(first[0]))).toBe(true);
+    fireEvent.change(screen.getByLabelText("Find an armory by name or owner"), { target: { value: "" } });
+    const [type] = armoryTypes(first)[0] ?? [];
+    fireEvent.change(screen.getByLabelText("Show armories with"), { target: { value: type } });
+    const expected = SOLARIS7_ARMORIES.filter((row) => armoryTypes(row).some(([one]) => one === type)).length;
+    expect(screen.getByRole("status").textContent).toBe(`Showing ${String(expected)} of ${String(SOLARIS7_ARMORIES.length)} armories.`);
+  });
+
+  it("opens an armory on a page of its own with the archived copy, the counts and its designs by type", async () => {
+    const row = SOLARIS7_ARMORIES[0];
+    if (row === undefined) return;
+    show(Solaris7ArmoryPage, armoryHref(row[0]));
+    expect(screen.getByRole("heading", { level: 1 }).textContent).toBe(row[1]);
+    expect(screen.getByRole("link", { name: "Archived copy" }).getAttribute("href")).toBe(armoryArchive(row));
+    expect(screen.getAllByRole("img", { name: /^Not in any game yet/ }).length).toBeGreaterThan(0);
+    const [type, count] = armoryTypes(row)[0] ?? ["BattleMech", 0];
+    const group = (await screen.findByText(`${type} (${String(count)})`)).closest("details") as HTMLElement;
+    expect(within(group).getAllByRole("listitem")).toHaveLength(count);
+    fireEvent.change(screen.getByLabelText("Filter titles"), { target: { value: "zzzqq" } });
+    expect(screen.queryByText(new RegExp(`^${type} \\(`))).toBeNull();
+  });
+
+  it("says so when an armory is not in the list", () => {
+    show(Solaris7ArmoryPage, "/?id=nowhere");
+    expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Armory not found");
+  });
+});

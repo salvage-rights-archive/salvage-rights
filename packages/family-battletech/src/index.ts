@@ -75,6 +75,8 @@ const fanTroRoutes: FamilyRoute[] = [
   { path: "units", label: "BattleTech: All fan units", section: "archive", load: () => import("./ui/fan-tro/FanUnitsPage") },
   { path: "archaeology/site", label: "Archaeology-TRO: recovered site", section: "archive", load: () => import("./ui/fan-tro/ArchaeologySitePage") },
   { path: "archaeology/solaris7", label: "Archaeology-TRO: Solaris7", section: "archive", load: () => import("./ui/fan-tro/Solaris7Page") },
+  { path: "archaeology/solaris7/armories", label: "Solaris7: armories from the old site", section: "archive", load: () => import("./ui/fan-tro/Solaris7ArmoriesPage") },
+  { path: "archaeology/solaris7/armory", label: "Solaris7: one armory", section: "archive", load: () => import("./ui/fan-tro/Solaris7ArmoryPage") },
   { path: "archaeology/solaris7/bay", label: "Solaris7: author bay", section: "archive", load: () => import("./ui/fan-tro/Solaris7BayPage") },
 ];
 

@@ -4,6 +4,7 @@ import { SOLARIS7_AUTHOR_BAYS, SOLARIS7_META } from "../../data/solaris7-bays";
 import { FAN_TRO_HOME, SOLARIS7_WORK_COUNT, bayHref, bayMeta, bayState, solaris7State } from "./archaeology";
 import { NUTS_AND_BOLTS_BAY } from "../../data/nuts-and-bolts";
 import { SOLARIS7_COMMANDS } from "../../data/solaris7-commands";
+import { ARMORIES_HOME, ARMORY_BLURB, armoryTotalLine, armoryTotals } from "./armories";
 import { CommandList, Fields } from "./ArchaeologyEntries";
 import { BayEmblem, SiteEmblem, Tiles } from "./ArchaeologyTiles";
 import { StateMark } from "./WiringMark";
@@ -59,6 +60,18 @@ export default function Solaris7Page() {
             },
           ]}
         />
+      </section>
+      <section aria-labelledby="ft-solaris7-armories">
+        <h2 id="ft-solaris7-armories">Armories from the old site</h2>
+        <p>{ARMORY_BLURB}</p>
+        <p>
+          <strong>{armoryTotalLine(armoryTotals())}</strong>
+        </p>
+        <p className="ft-links">
+          <Link className="bt-button bt-button--secondary" to={ARMORIES_HOME}>
+            See the armories
+          </Link>
+        </p>
       </section>
       <section aria-labelledby="ft-solaris7-commands">
         <h2 id="ft-solaris7-commands">{`Commands from the old site (${String(SOLARIS7_COMMANDS.length)})`}</h2>
