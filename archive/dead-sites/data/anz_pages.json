@@ -1,0 +1,3661 @@
+{
+ "pages": [
+  [
+   "battletechhq",
+   "battletechhq_home_20261219.html",
+   "https://battletechhq.com/",
+   "20261219100000",
+   "BattleTech HQ — Guides, Tools & Lore for MechWarriors",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_lance_builder_20261219.html",
+   "https://battletechhq.com/lance-builder/",
+   "20261219100000",
+   "BattleTech Lance Builder and Force Planner | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_compare_20261219.html",
+   "https://battletechhq.com/compare/",
+   "20261219100000",
+   "Mech Compare: BattleTech Variants Side by Side | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_mech_finder_20261219.html",
+   "https://battletechhq.com/mech-finder/",
+   "20261219100000",
+   "Which BattleTech Mech Should I Play? Mech Finder | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_paint_tool_20261219.html",
+   "https://battletechhq.com/paint-tool/",
+   "20261219100000",
+   "BattleTech Paint Schemes Matched to Real Paints | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_battletech_lore_explained_20261219.html",
+   "https://battletechhq.com/articles/battletech-lore-explained/",
+   "20261219100000",
+   "BattleTech Lore Explained: The Complete Guide | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_star_league_20261219.html",
+   "https://battletechhq.com/articles/star-league/",
+   "20261219100000",
+   "BattleTech Star League: Rise, Fall and the Exodus | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_succession_wars_explained_20261219.html",
+   "https://battletechhq.com/articles/succession-wars-explained/",
+   "20261219100000",
+   "Succession Wars Explained: A BattleTech Overview | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_succession_wars_deep_dive_20261219.html",
+   "https://battletechhq.com/articles/succession-wars-deep-dive/",
+   "20261219100000",
+   "BattleTech Succession Wars: The Complete History | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_great_houses_guide_20261219.html",
+   "https://battletechhq.com/articles/great-houses-guide/",
+   "20261219100000",
+   "The Great Houses of BattleTech: Faction Guide | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_clan_invasion_20261219.html",
+   "https://battletechhq.com/articles/clan-invasion/",
+   "20261219100000",
+   "Clan Invasion: Operation Revival Explained | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_fedcom_civil_war_20261219.html",
+   "https://battletechhq.com/articles/fedcom-civil-war/",
+   "20261219100000",
+   "BattleTech FedCom Civil War: Complete History | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_jihad_deep_dive_20261219.html",
+   "https://battletechhq.com/articles/jihad-deep-dive/",
+   "20261219100000",
+   "BattleTech Jihad: The Word of Blake Holy War | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_dark_age_20261219.html",
+   "https://battletechhq.com/articles/dark-age/",
+   "20261219100000",
+   "BattleTech Dark Age: The HPG Blackout Explained | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_clans_explained_20261219.html",
+   "https://battletechhq.com/articles/clans-explained/",
+   "20261219100000",
+   "The Clans Explained: Trials and Bloodnames | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_comstar_20261219.html",
+   "https://battletechhq.com/articles/comstar/",
+   "20261219100000",
+   "ComStar Explained: HPGs, Blake and Tukayyid | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_the_periphery_20261219.html",
+   "https://battletechhq.com/articles/the-periphery/",
+   "20261219100000",
+   "The Periphery Explained: BattleTech's Frontier | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_how_battlemechs_work_20261219.html",
+   "https://battletechhq.com/articles/how-battlemechs-work/",
+   "20261219100000",
+   "How BattleMechs Work: The Lore Explained | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_mercenaries_explained_20261219.html",
+   "https://battletechhq.com/articles/mercenaries-explained/",
+   "20261219100000",
+   "BattleTech Mercenaries Explained | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_ilclan_20261219.html",
+   "https://battletechhq.com/articles/ilclan/",
+   "20261219100000",
+   "BattleTech ilClan Era: Clan Wolf and Terra | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_battletech_beginner_guide_20261219.html",
+   "https://battletechhq.com/articles/battletech-beginner-guide/",
+   "20261219100000",
+   "BattleTech Beginner Guide: How to Start in 2026 | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_best_starter_sets_20261219.html",
+   "https://battletechhq.com/articles/best-starter-sets/",
+   "20261219100000",
+   "Best BattleTech Starter Sets, Ranked | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_where_to_buy_battletech_20261219.html",
+   "https://battletechhq.com/articles/where-to-buy-battletech/",
+   "20261219100000",
+   "Where to Buy BattleTech: Complete Retailer Guide | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_budget_battletech_army_20261219.html",
+   "https://battletechhq.com/articles/budget-battletech-army/",
+   "20261219100000",
+   "How to Build a BattleTech Army on a Budget | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_battletech_vs_warhammer_20261219.html",
+   "https://battletechhq.com/articles/battletech-vs-warhammer/",
+   "20261219100000",
+   "BattleTech vs Warhammer 40K: Honest Comparison | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_alpha_strike_vs_classic_20261219.html",
+   "https://battletechhq.com/articles/alpha-strike-vs-classic/",
+   "20261219100000",
+   "Alpha Strike vs Classic BattleTech Compared | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_lance_building_guide_20261219.html",
+   "https://battletechhq.com/articles/lance-building-guide/",
+   "20261219100000",
+   "Lance Building Guide: Roles and Tactics | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_heat_management_guide_20261219.html",
+   "https://battletechhq.com/articles/heat-management-guide/",
+   "20261219100000",
+   "BattleTech Heat Management: Scale and Tactics | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_best_beginner_mechs_20261219.html",
+   "https://battletechhq.com/articles/best-beginner-mechs/",
+   "20261219100000",
+   "10 Best BattleTech 'Mechs for Beginners | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_best_light_mechs_20261219.html",
+   "https://battletechhq.com/articles/best-light-mechs/",
+   "20261219100000",
+   "Best Light 'Mechs in BattleTech, Ranked | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_best_heavy_mechs_20261219.html",
+   "https://battletechhq.com/articles/best-heavy-mechs/",
+   "20261219100000",
+   "Best Heavy 'Mechs in BattleTech, Ranked | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_megamek_guide_20261219.html",
+   "https://battletechhq.com/articles/megamek-guide/",
+   "20261219100000",
+   "MegaMek: How to Play BattleTech Online for Free | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_battletech_painting_tutorial_20261219.html",
+   "https://battletechhq.com/articles/battletech-painting-tutorial/",
+   "20261219100000",
+   "BattleTech Painting Tutorial for Beginners | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_speed_painting_battletech_20261219.html",
+   "https://battletechhq.com/articles/speed-painting-battletech/",
+   "20261219100000",
+   "Speed Painting BattleTech: A Lance in One Evening | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_best_battletech_paints_20261219.html",
+   "https://battletechhq.com/articles/best-battletech-paints/",
+   "20261219100000",
+   "Best Paints for BattleTech Miniatures | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_faction_color_schemes_20261219.html",
+   "https://battletechhq.com/articles/faction-color-schemes/",
+   "20261219100000",
+   "BattleTech Faction Paint Schemes: Houses & Clans | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_battletech_terrain_building_20261219.html",
+   "https://battletechhq.com/articles/battletech-terrain-building/",
+   "20261219100000",
+   "BattleTech Terrain on a Budget: DIY Guide | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_lance_builder_update_20261219.html",
+   "https://battletechhq.com/articles/lance-builder-update/",
+   "20261219100000",
+   "Lance Builder Update: What's New | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_about_20261219.html",
+   "https://battletechhq.com/about/",
+   "20261219100000",
+   "About | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_game_tracker_20261219.html",
+   "https://battletechhq.com/game-tracker/",
+   "20261219100000",
+   "Game Tracker — Alpha Strike & Classic | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_cheat_sheets_20261219.html",
+   "https://battletechhq.com/cheat-sheets/",
+   "20261219100000",
+   "Printable BattleTech Rules Cheat Sheets | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_dice_roller_20261219.html",
+   "https://battletechhq.com/dice-roller/",
+   "20261219100000",
+   "BattleTech Dice and Hit Location Roller | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_opfor_command_20261219.html",
+   "https://battletechhq.com/opfor-command/",
+   "20261219100000",
+   "OpFor Command · BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_campaign_20261219.html",
+   "https://battletechhq.com/campaign/",
+   "20261219100000",
+   "Campaign Tracker — Alpha Strike | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_scenario_generator_20261219.html",
+   "https://battletechhq.com/scenario-generator/",
+   "20261219100000",
+   "BattleTech Scenario Generator: Missions and Maps | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_gator_to_hit_guide_20261219.html",
+   "https://battletechhq.com/articles/gator-to-hit-guide/",
+   "20261219100000",
+   "BattleTech GATOR: How to Calculate To-Hit Numbers | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_core_rulebook_changes_20261219.html",
+   "https://battletechhq.com/articles/core-rulebook-changes/",
+   "20261219100000",
+   "New BattleTech Core Rulebook: What Changed | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_mechs_20261219.html",
+   "https://battletechhq.com/mechs/",
+   "20261219100000",
+   "Mech Guides: Every Variant Ranked | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_marauder_20261219.html",
+   "https://battletechhq.com/marauder/",
+   "20261219100000",
+   "Marauder: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_warhammer_20261219.html",
+   "https://battletechhq.com/warhammer/",
+   "20261219100000",
+   "Warhammer: Variants Ranked & How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_rating_scale_20261219.html",
+   "https://battletechhq.com/rating-scale/",
+   "20261219100000",
+   "How We Rate Mech Variants | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_guides_20261219.html",
+   "https://battletechhq.com/guides/",
+   "20261219100000",
+   "All Guides and Articles | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_highlander_20261219.html",
+   "https://battletechhq.com/highlander/",
+   "20261219100000",
+   "Highlander: Variants Ranked & How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_battlemaster_20261219.html",
+   "https://battletechhq.com/battlemaster/",
+   "20261219100000",
+   "BattleMaster: Variants Ranked & How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_axman_20261219.html",
+   "https://battletechhq.com/axman/",
+   "20261219100000",
+   "Axman: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_bushwacker_20261219.html",
+   "https://battletechhq.com/bushwacker/",
+   "20261219100000",
+   "Bushwacker: Variants Ranked & How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_timber_wolf_20261219.html",
+   "https://battletechhq.com/timber-wolf/",
+   "20261219100000",
+   "Timber Wolf (Mad Cat): Every Configuration Ranked | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_ostroc_20261219.html",
+   "https://battletechhq.com/ostroc/",
+   "20261219100000",
+   "Ostroc: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_thunderbolt_20261219.html",
+   "https://battletechhq.com/thunderbolt/",
+   "20261219100000",
+   "Thunderbolt: Variants Ranked & How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_enforcer_20261219.html",
+   "https://battletechhq.com/enforcer/",
+   "20261219100000",
+   "Enforcer: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_atlas_20261219.html",
+   "https://battletechhq.com/atlas/",
+   "20261219100000",
+   "Atlas: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_locust_20261219.html",
+   "https://battletechhq.com/locust/",
+   "20261219100000",
+   "Locust: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_awesome_20261219.html",
+   "https://battletechhq.com/awesome/",
+   "20261219100000",
+   "Awesome: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_catapult_20261219.html",
+   "https://battletechhq.com/catapult/",
+   "20261219100000",
+   "Catapult: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_rifleman_20261219.html",
+   "https://battletechhq.com/rifleman/",
+   "20261219100000",
+   "Rifleman: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_centurion_20261219.html",
+   "https://battletechhq.com/centurion/",
+   "20261219100000",
+   "Centurion: Variants Ranked & How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_shadow_hawk_20261219.html",
+   "https://battletechhq.com/shadow-hawk/",
+   "20261219100000",
+   "Shadow Hawk: Variants Ranked & How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_dire_wolf_20261219.html",
+   "https://battletechhq.com/dire-wolf/",
+   "20261219100000",
+   "Dire Wolf (Daishi): Every Configuration Ranked | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_mad_dog_20261219.html",
+   "https://battletechhq.com/mad-dog/",
+   "20261219100000",
+   "Mad Dog (Vulture): Every Configuration Ranked | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_summoner_20261219.html",
+   "https://battletechhq.com/summoner/",
+   "20261219100000",
+   "Summoner (Thor): Every Configuration Ranked | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_griffin_20261219.html",
+   "https://battletechhq.com/griffin/",
+   "20261219100000",
+   "Griffin: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_crusader_20261219.html",
+   "https://battletechhq.com/crusader/",
+   "20261219100000",
+   "Crusader: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_archer_20261219.html",
+   "https://battletechhq.com/archer/",
+   "20261219100000",
+   "Archer: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_commando_20261219.html",
+   "https://battletechhq.com/commando/",
+   "20261219100000",
+   "Commando: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_wolverine_20261219.html",
+   "https://battletechhq.com/wolverine/",
+   "20261219100000",
+   "Wolverine: Variants Ranked & How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_vindicator_20261219.html",
+   "https://battletechhq.com/vindicator/",
+   "20261219100000",
+   "Vindicator: Variants Ranked & How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_nova_20261219.html",
+   "https://battletechhq.com/nova/",
+   "20261219100000",
+   "Nova (Black Hawk): Every Configuration Ranked | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_phoenix_hawk_20261219.html",
+   "https://battletechhq.com/phoenix-hawk/",
+   "20261219100000",
+   "Phoenix Hawk: Variants Ranked & How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_jenner_20261219.html",
+   "https://battletechhq.com/jenner/",
+   "20261219100000",
+   "Jenner: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_executioner_20261219.html",
+   "https://battletechhq.com/executioner/",
+   "20261219100000",
+   "Executioner (Gladiator): Configurations Ranked | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_adder_20261219.html",
+   "https://battletechhq.com/adder/",
+   "20261219100000",
+   "Adder (Puma): Every Configuration Ranked | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_grendel_20261219.html",
+   "https://battletechhq.com/grendel/",
+   "20261219100000",
+   "Grendel (Mongrel): Every Configuration Ranked | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_tools_20261219.html",
+   "https://battletechhq.com/tools/",
+   "20261219100000",
+   "Free BattleTech Tools: Lance Builder and Trackers | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_image_credits_20261219.html",
+   "https://battletechhq.com/image-credits/",
+   "20261219100000",
+   "Image Credits | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_units_20261219.html",
+   "https://battletechhq.com/units/",
+   "20261219100000",
+   "Famous BattleTech Units: Mercenary Legends | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_wolfs_dragoons_20261219.html",
+   "https://battletechhq.com/articles/wolfs-dragoons/",
+   "20261219100000",
+   "Wolf's Dragoons: History, Lance and Paint Scheme | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_kell_hounds_20261219.html",
+   "https://battletechhq.com/articles/kell-hounds/",
+   "20261219100000",
+   "Kell Hounds: History, Lance and Paint Scheme | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_northwind_highlanders_20261219.html",
+   "https://battletechhq.com/articles/northwind-highlanders/",
+   "20261219100000",
+   "Northwind Highlanders: History, Lance and Paint | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_eridani_light_horse_20261219.html",
+   "https://battletechhq.com/articles/eridani-light-horse/",
+   "20261219100000",
+   "Eridani Light Horse: History, Lance and Paint | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_demolisher_20261219.html",
+   "https://battletechhq.com/demolisher/",
+   "20261219100000",
+   "Demolisher Heavy Tank: Every Variant Ranked | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_manticore_20261219.html",
+   "https://battletechhq.com/manticore/",
+   "20261219100000",
+   "Manticore Heavy Tank: Every Variant Ranked | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_schrek_20261219.html",
+   "https://battletechhq.com/schrek/",
+   "20261219100000",
+   "Schrek PPC Carrier: Every Variant Ranked | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_bulldog_20261219.html",
+   "https://battletechhq.com/bulldog/",
+   "20261219100000",
+   "Bulldog Medium Tank: Every Variant Ranked | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_pegasus_20261219.html",
+   "https://battletechhq.com/pegasus/",
+   "20261219100000",
+   "Pegasus Hover Tank: Every Variant Ranked | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "battletechhq",
+   "battletechhq_articles_combined_arms_guide_20261219.html",
+   "https://battletechhq.com/articles/combined-arms-guide/",
+   "20261219100000",
+   "Combined Arms in BattleTech: Tanks and Battle Armor | BattleTech HQ",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "nwa",
+   "nwa_category_battletech_20261219.html",
+   "https://nwa.org.au/category/science-fiction-fantasy/battletech/",
+   "20261219100000",
+   "Battletech Archives - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "nwa",
+   "nwa_tag_battletech_20261219.html",
+   "https://nwa.org.au/tag/battletech/",
+   "20261219100000",
+   "Battletech Archives - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "nwa",
+   "nwa_tag_alpha_strike_20261219.html",
+   "https://nwa.org.au/tag/alpha-strike/",
+   "20261219100000",
+   "Alpha Strike Archives - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "nwa",
+   "nwa_battletech_blackburn_20261219.html",
+   "https://nwa.org.au/battletech-blackburn/",
+   "20261219100000",
+   "Battletech @ Blackburn - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "nwa",
+   "nwa_nwa_despatches_april_2023_20261219.html",
+   "https://nwa.org.au/nwa-despatches-april-2023/",
+   "20261219100000",
+   "NWA Despatches - April 2023 - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "nwa",
+   "nwa_nwa_despatches_mayjune_20261219.html",
+   "https://nwa.org.au/nwa-despatches-mayjune/",
+   "20261219100000",
+   "NWA Despatches - May|June - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "nwa",
+   "nwa_nwa_despatches_july_20261219.html",
+   "https://nwa.org.au/nwa-despatches-july/",
+   "20261219100000",
+   "NWA Despatches - July - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "nwa",
+   "nwa_nwa_despatches_august_20261219.html",
+   "https://nwa.org.au/nwa-despatches-august/",
+   "20261219100000",
+   "NWA Despatches - August - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "nwa",
+   "nwa_alpha_strike_sample_list_20261219.html",
+   "https://nwa.org.au/alpha-strike-sample-list/",
+   "20261219100000",
+   "Alpha Strike Sample Tournament List - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "nwa",
+   "nwa_alphastrikecombinedarms_20261219.html",
+   "https://nwa.org.au/alphastrikecombinedarms/",
+   "20261219100000",
+   "AlphaStrikeCombinedArms - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "nwa",
+   "nwa_january_2024_despatches_20261219.html",
+   "https://nwa.org.au/january-2024-despatches/",
+   "20261219100000",
+   "January 2024 Despatches - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "nwa",
+   "nwa_3_box_400_pv_force_20261219.html",
+   "https://nwa.org.au/3-box-400-pv-force/",
+   "20261219100000",
+   "3 Box 400 PV Force - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "nwa",
+   "nwa_el_presidente_wants_an_ogre_20261219.html",
+   "https://nwa.org.au/el-presidente-wants-an-ogre/",
+   "20261219100000",
+   "El Presidente Wants an Ogre. - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "nwa",
+   "nwa_the_right_mech_for_the_job_20261219.html",
+   "https://nwa.org.au/the-right-mech-for-the-job/",
+   "20261219100000",
+   "The Right Mech For The Job - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "nwa",
+   "nwa_dealing_with_high_tmm_targets_20261219.html",
+   "https://nwa.org.au/dealing-with-high-tmm-targets/",
+   "20261219100000",
+   "Dealing With High TMM Targets - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "nwa",
+   "nwa_february_24_despatches_20261219.html",
+   "https://nwa.org.au/february-24-despatches/",
+   "20261219100000",
+   "February '24 Despatches - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "nwa",
+   "nwa_2024_alpha_strike_tournament_wrap_up_20261219.html",
+   "https://nwa.org.au/2024-alpha-strike-tournament-wrap-up/",
+   "20261219100000",
+   "2024 Alpha Strike Tournament Wrap Up - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "nwa",
+   "nwa_march_24_despatches_20261219.html",
+   "https://nwa.org.au/march-24-despatches/",
+   "20261219100000",
+   "March '24 Despatches - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "nwa",
+   "nwa_january_25_despatches_20261219.html",
+   "https://nwa.org.au/january-25-despatches/",
+   "20261219100000",
+   "January '25 Despatches - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "nwa",
+   "nwa_hot_spots_melbourne_wrap_up_20261219.html",
+   "https://nwa.org.au/hot-spots-melbourne-wrap-up/",
+   "20261219100000",
+   "Hot Spots Melbourne Wrap-Up - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "nwa",
+   "nwa_hotspots_melbourne_2026_wrap_up_20261219.html",
+   "https://nwa.org.au/hotspots-melbourne-2026-wrap-up/",
+   "20261219100000",
+   "Hotspots Melbourne 2026 Wrap-Up - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "nwa",
+   "nwa_victorius_24_participation_games_20261219.html",
+   "https://nwa.org.au/victorius/victorius-24-particiption-games/",
+   "20261219100000",
+   "Victorius 24 Particiption Games - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_tag_battletech_20261219.html",
+   "https://www.mondayknights.org.au/tag/battletech/",
+   "20261219100000",
+   "Battletech - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_tag_alpha_strike_20261219.html",
+   "https://www.mondayknights.org.au/tag/alpha-strike/",
+   "20261219100000",
+   "Alpha Strike - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_battletech_20261219.html",
+   "https://www.mondayknights.org.au/battletech/",
+   "20261219100000",
+   "Battletech - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_some_battletech_20261219.html",
+   "https://www.mondayknights.org.au/some-battletech/",
+   "20261219100000",
+   "Some Battletech - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_trophy_wip_one_night_battletech_madness_20261219.html",
+   "https://www.mondayknights.org.au/trophy-work-in-progress-one-night-battletech-madness/",
+   "20261219100000",
+   "Trophy work in progress - One Night Battletech Madness - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_unseen_battlemechs_20261219.html",
+   "https://www.mondayknights.org.au/unseen-battlemechs/",
+   "20261219100000",
+   "Unseen Battlemechs - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_making_battletech_trees_20261219.html",
+   "https://www.mondayknights.org.au/making-battletech-trees/",
+   "20261219100000",
+   "Making Battletech Trees - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_battletech_2nd_line_clan_mechs_20261219.html",
+   "https://www.mondayknights.org.au/battletech-2nd-line-clan-mechs/",
+   "20261219100000",
+   "Battletech: 2nd Line Clan Mechs - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_battletech_blue_fist_mercanarys_20261219.html",
+   "https://www.mondayknights.org.au/battletech-blue-fist-mercanarys/",
+   "20261219100000",
+   "Battletech Blue Fist Mercanary's - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_corona_vii_play_by_mail_battletech_20261219.html",
+   "https://www.mondayknights.org.au/corona-vii-play-by-mail-battletech/",
+   "20261219100000",
+   "CORONA VII - Play by Mail Battletech - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_battletech_unseen_20261219.html",
+   "https://www.mondayknights.org.au/battletech-unseen/",
+   "20261219100000",
+   "Battletech Unseen Mechs - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_corona_vii_wrap_up_play_by_mail_battletech_20261219.html",
+   "https://www.mondayknights.org.au/corona-vii-wrap-up-play-by-mail-battletech/",
+   "20261219100000",
+   "CORONA VII Wrap Up – Play by Mail Battletech - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_innersphere_mechs_part_1_20261219.html",
+   "https://www.mondayknights.org.au/innersphere-mechs-part-1/",
+   "20261219100000",
+   "Innersphere Mechs Part 1 - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_battletech_clan_ghost_bear_decals_20261219.html",
+   "https://www.mondayknights.org.au/battletech-clan-ghost-bear-decals/",
+   "20261219100000",
+   "Battletech Clan Ghost Bear Decals - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_that_battletech_project_i_have_been_putting_off_20261219.html",
+   "https://www.mondayknights.org.au/that-battletech-project-i-have-been-putting-off/",
+   "20261219100000",
+   "That Battletech project I have been putting off - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_innersphere_mechs_part_2_20261219.html",
+   "https://www.mondayknights.org.au/innersphere-mechs-part-2/",
+   "20261219100000",
+   "Innersphere Mechs Part 2 - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_clan_jade_falcon_cluster_project_part_1_20261219.html",
+   "https://www.mondayknights.org.au/clan-jade-falcon-cluster-project-part-1/",
+   "20261219100000",
+   "Clan Jade Falcon Cluster Project - Part 1 - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_clan_jade_falcon_cluster_project_part_2_20261219.html",
+   "https://www.mondayknights.org.au/clan-jade-falcon-cluster-project-part-2/",
+   "20261219100000",
+   "Clan Jade Falcon Cluster Project – Part 2 - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_clan_jade_falcon_alpha_trinary_talon_1_20261219.html",
+   "https://www.mondayknights.org.au/clan-jade-falcon-alpha-trinary-talon-1/",
+   "20261219100000",
+   "Clan Jade Falcon - Alpha Trinary Talon 1 - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_clan_jade_falcon_alpha_trinary_talon_2_20261219.html",
+   "https://www.mondayknights.org.au/clan-jade-falcon/",
+   "20261219100000",
+   "Clan Jade Falcon – Alpha Trinary Talon 2 - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_clan_jade_falcon_alpha_trinary_beak_20261219.html",
+   "https://www.mondayknights.org.au/clan-jade-falcon-alpha-trinary-beak/",
+   "20261219100000",
+   "Clan Jade Falcon – Alpha Trinary Beak - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_clan_jade_falcon_bravo_trinary_talon_20261219.html",
+   "https://www.mondayknights.org.au/clan-jade-falcon-bravo-trinary-talon/",
+   "20261219100000",
+   "Clan Jade Falcon – Bravo Trinary Talon - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_clan_jade_falcon_charlie_super_nova_beak_20261219.html",
+   "https://www.mondayknights.org.au/clan-jade-falcon-charlie-super-nova-talon/",
+   "20261219100000",
+   "Clan Jade Falcon – Charlie Super Nova Beak - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_clan_jade_falcon_bravo_trinary_eye_20261219.html",
+   "https://www.mondayknights.org.au/clan-jade-falcon-bravo-trinary-eye/",
+   "20261219100000",
+   "Clan Jade Falcon - Bravo Trinary Eye - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_clan_jade_falcon_bravo_trinary_beak_20261219.html",
+   "https://www.mondayknights.org.au/clan-jade-falcon-bravo-trinary-beak/",
+   "20261219100000",
+   "Clan Jade Falcon - Bravo Trinary Beak - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_clan_jade_falcon_charlie_supernova_beak_2_20261219.html",
+   "https://www.mondayknights.org.au/clan-jade-falcon-charlie-super-nova-eye/",
+   "20261219100000",
+   "Clan Jade Falcon – Charlie Supernova Beak 2 - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_clan_jade_falcon_delta_supernova_eye_20261219.html",
+   "https://www.mondayknights.org.au/clan-jade-falcon-delta-super-nova-eye/",
+   "20261219100000",
+   "Clan Jade Falcon – Delta Supernova Eye - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_clan_jade_falcon_delta_supernova_eye_2_20261219.html",
+   "https://www.mondayknights.org.au/clan-jade-falcon-delta-super-nova-eye-2/",
+   "20261219100000",
+   "Clan Jade Falcon – Delta Supernova Eye 2 - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_4_clan_blood_scorpion_mechs_20261219.html",
+   "https://www.mondayknights.org.au/4-clan-blood-scorpion-mechs/",
+   "20261219100000",
+   "4 Clan Blood Scorpion mechs - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_2020_the_year_we_had_to_have_20261219.html",
+   "https://www.mondayknights.org.au/2020-the-year-we-had-to-have/",
+   "20261219100000",
+   "2020 the year we had to have! - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_april_2024_recap_20261219.html",
+   "https://www.mondayknights.org.au/april-2024-recap/",
+   "20261219100000",
+   "April 2024 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_may_2024_recap_20261219.html",
+   "https://www.mondayknights.org.au/may-2024-recap/",
+   "20261219100000",
+   "May 2024 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_june_2024_recap_20261219.html",
+   "https://www.mondayknights.org.au/june-2024-recap/",
+   "20261219100000",
+   "June 2024 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_july_2024_recap_20261219.html",
+   "https://www.mondayknights.org.au/july-2024-recap/",
+   "20261219100000",
+   "July 2024 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_knights_of_the_sphere_alpha_strike_tournament_20261219.html",
+   "https://www.mondayknights.org.au/knights-of-the-sphere-alpha-strike-tournament/",
+   "20261219100000",
+   "Knights of the Sphere - Alpha Strike Tournament - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_august_2024_recap_20261219.html",
+   "https://www.mondayknights.org.au/august-2024-recap/",
+   "20261219100000",
+   "August 2024 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_tournament_recap_knights_of_the_sphere_20261219.html",
+   "https://www.mondayknights.org.au/tournament-recap-knights-of-the-sphere/",
+   "20261219100000",
+   "Tournament Recap: Knights Of The Sphere - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_november_2024_recap_20261219.html",
+   "https://www.mondayknights.org.au/november-2024-recap/",
+   "20261219100000",
+   "November 2024 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_january_2025_recap_20261219.html",
+   "https://www.mondayknights.org.au/january-2025-recap/",
+   "20261219100000",
+   "January 2025 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_february_2025_recap_20261219.html",
+   "https://www.mondayknights.org.au/february-2025-recap/",
+   "20261219100000",
+   "February 2025 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_may_2025_recap_20261219.html",
+   "https://www.mondayknights.org.au/may-2025-recap/",
+   "20261219100000",
+   "May 2025 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_june_2025_recap_20261219.html",
+   "https://www.mondayknights.org.au/june-2025-recap/",
+   "20261219100000",
+   "June 2025 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_july_august_2025_recap_20261219.html",
+   "https://www.mondayknights.org.au/july-august-2025-recap/",
+   "20261219100000",
+   "July/August 2025 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_september_2025_recap_20261219.html",
+   "https://www.mondayknights.org.au/september-2025-recap/",
+   "20261219100000",
+   "September 2025 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_october_2025_recap_20261219.html",
+   "https://www.mondayknights.org.au/october-2025-recap/",
+   "20261219100000",
+   "October 2025 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_november_2025_recap_20261219.html",
+   "https://www.mondayknights.org.au/november-2025-recap/",
+   "20261219100000",
+   "November 2025 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_december_2025_recap_20261219.html",
+   "https://www.mondayknights.org.au/december-2025-recap/",
+   "20261219100000",
+   "December 2025 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "mondayknights",
+   "mondayknights_february_2026_recap_20261219.html",
+   "https://www.mondayknights.org.au/february-2026-recap/",
+   "20261219100000",
+   "February 2026 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "lxgbrisbane",
+   "lxgbrisbane_tag_battletech_20261219.html",
+   "https://lxgbrisbane.com/tag/battletech/",
+   "20261219100000",
+   "battletech – LXG Brisbane",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "lxgbrisbane",
+   "lxgbrisbane_december_meeting_and_2009_review_20261219.html",
+   "https://lxgbrisbane.com/december-meeting-and-2009-review/",
+   "20261219100000",
+   "December Meeting and 2009 Review – LXG Brisbane",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "lxgbrisbane",
+   "lxgbrisbane_leagues_ready_to_roll_20261219.html",
+   "https://lxgbrisbane.com/leagues-ready-to-roll/",
+   "20261219100000",
+   "Leagues Ready to Roll – LXG Brisbane",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "lxgbrisbane",
+   "lxgbrisbane_mechs_on_standby_20261219.html",
+   "https://lxgbrisbane.com/mechs-on-standby/",
+   "20261219100000",
+   "Mechs on Standby… – LXG Brisbane",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "lxgbrisbane",
+   "lxgbrisbane_july_meeting_preview_20261219.html",
+   "https://lxgbrisbane.com/july-meeting-preview/",
+   "20261219100000",
+   "July Meeting Preview – LXG Brisbane",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "lxgbrisbane",
+   "lxgbrisbane_terrain_is_on_its_way_20261219.html",
+   "https://lxgbrisbane.com/terrain-is-on-its-way/",
+   "20261219100000",
+   "Terrain is on its way! – LXG Brisbane",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "lxgbrisbane",
+   "lxgbrisbane_slugfest_is_live_20261219.html",
+   "https://lxgbrisbane.com/slugfest-is-live/",
+   "20261219100000",
+   "Slugfest is live! – LXG Brisbane",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "lxgbrisbane",
+   "lxgbrisbane_september_meeting_preview_20261219.html",
+   "https://lxgbrisbane.com/september-meeting-preview/",
+   "20261219100000",
+   "September Meeting Preview – LXG Brisbane",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "lxgbrisbane",
+   "lxgbrisbane_october_meeting_preview_20261219.html",
+   "https://lxgbrisbane.com/october/",
+   "20261219100000",
+   "October Meeting Preview – LXG Brisbane",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "lxgbrisbane",
+   "lxgbrisbane_mechwarrior_online_20261219.html",
+   "https://lxgbrisbane.com/mechwarrior-online/",
+   "20261219100000",
+   "Mechwarrior Online! – LXG Brisbane",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "lxgbrisbane",
+   "lxgbrisbane_one_gamers_diary_part_3_1_20261219.html",
+   "https://lxgbrisbane.com/ogd31/",
+   "20261219100000",
+   "One Gamer’s Diary, Part 3.1 – LXG Brisbane",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "lxgbrisbane",
+   "lxgbrisbane_one_gamers_diary_5_2_20261219.html",
+   "https://lxgbrisbane.com/one-gamers-diary-5-2/",
+   "20261219100000",
+   "One Gamer’s Diary 5.2 – LXG Brisbane",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "lxgbrisbane",
+   "lxgbrisbane_battletech_to_hit_legends_weekend_20261219.html",
+   "https://lxgbrisbane.com/battletech-to-hit-legends-weekend/",
+   "20261219100000",
+   "BATTLETECH TO HIT LEGENDS WEEKEND! – LXG Brisbane",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "lxgbrisbane",
+   "lxgbrisbane_lxg_2019_slugfest_battletech_league_20261219.html",
+   "https://lxgbrisbane.com/lxg-2019-slugfest-battletech-league/",
+   "20261219100000",
+   "LXG 2019 Slugfest Battletech league – LXG Brisbane",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "groupnorth",
+   "groupnorth_2026_game_plays_20261219.html",
+   "https://www.groupnorth.club/2026/08/02/game-plays-for-the-year/",
+   "20261219100000",
+   "Game Plays for the year – Group North Wargaming Club",
+   "Group North Wargaming Club (South Australia, Australia); club reports and event pages with BattleTech Classic and Alpha Strike activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "groupnorth",
+   "groupnorth_2024_game_plays_20261219.html",
+   "https://www.groupnorth.club/2024/08/03/game-plays-for-23-24/",
+   "20261219100000",
+   "Game plays for 23//24 – Group North Wargaming Club",
+   "Group North Wargaming Club (South Australia, Australia); club reports and event pages with BattleTech Classic and Alpha Strike activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "groupnorth",
+   "groupnorth_open_day_20261219.html",
+   "https://www.groupnorth.club/events/open-day/",
+   "20261219100000",
+   "Open Day – Group North Wargaming Club",
+   "Group North Wargaming Club (South Australia, Australia); club reports and event pages with BattleTech Classic and Alpha Strike activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "groupnorth",
+   "groupnorth_2017_open_day_games_20261219.html",
+   "https://www.groupnorth.club/2017/10/10/what-to-play-on-the-open-day/",
+   "20261219100000",
+   "What to play on the Open Day – Group North Wargaming Club",
+   "Group North Wargaming Club (South Australia, Australia); club reports and event pages with BattleTech Classic and Alpha Strike activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "groupnorth",
+   "groupnorth_2017_australia_day_gaming_20261219.html",
+   "https://www.groupnorth.club/2017/01/26/australia-day-gaming/",
+   "20261219100000",
+   "Australia Day Gaming – Group North Wargaming Club",
+   "Group North Wargaming Club (South Australia, Australia); club reports and event pages with BattleTech Classic and Alpha Strike activity; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "glancinghit",
+   "glancinghit_sign_up_battletech_defence_20261219.html",
+   "https://glancinghit.substack.com/p/sign-up-for-the-battletech-defence",
+   "20261219100000",
+   "Sign up for the BattleTech 'Defence of the Star League' event in Werribee",
+   "Glancing Hit (Melbourne, Victoria, Australia); BattleTech Alpha Strike event post for Werribee; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "professorchae",
+   "professorchae_battletech_alpha_strike_at_victorious_20261219.html",
+   "https://professorchae.substack.com/p/battletech-alpha-strike-at-victorious",
+   "20261219100000",
+   "Battletech: Alpha Strike at Victorious! - Professor Chae",
+   "Professor Chae (Victoria, Australia); BattleTech Alpha Strike convention report from Victorious, Melbourne; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "warlords",
+   "warlords_scifi_games_20261219.html",
+   "https://warlords.org.nz/scifi-games",
+   "20261219100000",
+   "Sci-Fi Games — Wellington Warlords",
+   "Wellington Warlords (Wellington, New Zealand); club sci-fi games page listing Classic BattleTech and Alpha Strike; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_home_20261219.html",
+   "https://luckyspacecadet.tumblr.com/",
+   "20261219100000",
+   "Mech Mercs: For Hire",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_tagged_battletech_20261219.html",
+   "https://luckyspacecadet.tumblr.com/tagged/battletech",
+   "20261219100000",
+   "Mech Mercs: For Hire (Posts tagged battletech)",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_819891703789043712_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/819891703789043712",
+   "20261219100000",
+   "Mech Mercs: For Hire — *hops on Facebook because it's the only place some...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Fri, 19 Jun 2026.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_818122251730894848_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/818122251730894848",
+   "20261219100000",
+   "Mech Mercs: For Hire — Battletech UK Demo Team at UKGE The abomination...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Sun, 31 May 2026.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_817208878766931968_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/817208878766931968",
+   "20261219100000",
+   "Mech Mercs: For Hire — Howdy Folks, moots, and Tabletop Fans. Having...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Thu, 21 May 2026.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_805582690248196096_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/805582690248196096",
+   "20261219100000",
+   "Mech Mercs: For Hire — 2026 Battletech campaign restarted with an event...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Mon, 12 Jan 2026.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_795433049460555776_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/795433049460555776",
+   "20261219100000",
+   "Mech Mercs: For Hire — So I've been playing through Ye-Old FASA Grey...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Mon, 22 Sep 2025.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_776968056023973888_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/776968056023973888",
+   "20261219100000",
+   "Mech Mercs: For Hire — Bored at work and planning for another alpha...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Sun, 02 Mar 2025.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_775957602123366400_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/775957602123366400",
+   "20261219100000",
+   "Mech Mercs: For Hire — Alpha Strike tournament highlights. 300 PV, 1...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Wed, 19 Feb 2025.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_774498679436509184_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/774498679436509184",
+   "20261219100000",
+   "Mech Mercs: For Hire — Alpha Strike: Draft",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Mon, 03 Feb 2025.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_768187319459168256_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/768187319459168256",
+   "20261219100000",
+   "Mech Mercs: For Hire — Bit of a brush up on Alpha Strike, teaching a...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Tue, 26 Nov 2024.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_761844439557750784_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/761844439557750784",
+   "20261219100000",
+   "Mech Mercs: For Hire — Tournament Recap: Knights Of The Sphere - Monday...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Tue, 17 Sep 2024.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_759582898275958784_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/759582898275958784",
+   "20261219100000",
+   "Mech Mercs: For Hire — Have been debating wether to post this or not. Got...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Fri, 23 Aug 2024.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_758833392070590464_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/758833392070590464",
+   "20261219100000",
+   "Mech Mercs: For Hire — I wonder how Alpha Strike would play in table-top...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Wed, 14 Aug 2024.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_758288899470753792_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/758288899470753792",
+   "20261219100000",
+   "Mech Mercs: For Hire — Been a bit between posts - too busy churning...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Thu, 08 Aug 2024.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_756504747566055424_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/756504747566055424",
+   "20261219100000",
+   "Mech Mercs: For Hire — Battletech Auction Tournament. First Place...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Sat, 20 Jul 2024.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_756224104599781376_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/756224104599781376",
+   "20261219100000",
+   "Mech Mercs: For Hire — Battletech Grinder ! It was a 5 player...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Wed, 17 Jul 2024.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_752888702462738432_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/752888702462738432",
+   "20261219100000",
+   "Mech Mercs: For Hire — And now for something a lil different. Making some...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Mon, 10 Jun 2024.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_752134158412906496_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/752134158412906496",
+   "20261219100000",
+   "Mech Mercs: For Hire — Decided I ought post more - and to post more I...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Sat, 01 Jun 2024.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_750093222727090176_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/750093222727090176",
+   "20261219100000",
+   "Mech Mercs: For Hire — Battletech Classic in a Capture the Flag...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Fri, 10 May 2024.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_748421550429143040_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/748421550429143040",
+   "20261219100000",
+   "Mech Mercs: For Hire — Bellerophon, a blast from the past. Steiners...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Sun, 21 Apr 2024.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_741756424658550784_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/741756424658550784",
+   "20261219100000",
+   "Mech Mercs: For Hire — Latest Space Cadets to sign up. Got a few Iron...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Thu, 08 Feb 2024.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_741519782608814080_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/741519782608814080",
+   "20261219100000",
+   "Mech Mercs: For Hire — Final Alpha Strike game until Friday. Ran an intro...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Mon, 05 Feb 2024.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_741393051930574848_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/741393051930574848",
+   "20261219100000",
+   "Mech Mercs: For Hire — Game one of Alpha Strike this weekend. Got...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Sun, 04 Feb 2024.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_740259067240513536_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/740259067240513536",
+   "20261219100000",
+   "Mech Mercs: For Hire — Clans hit the field for some Alpha Strike and blew...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Mon, 22 Jan 2024.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_729144473382240256_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/729144473382240256",
+   "20261219100000",
+   "Mech Mercs: For Hire — Quick Mechwarrior scribble, admiring their mechs...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Fri, 22 Sep 2023.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_726696922320109568_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/726696922320109568",
+   "20261219100000",
+   "Mech Mercs: For Hire — Local Club ran a Battletech Grinder with drop-in...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Sat, 26 Aug 2023.",
+   "live"
+  ],
+  [
+   "luckyspacecadet",
+   "luckyspacecadet_post_724058018415869952_20261219.html",
+   "https://luckyspacecadet.tumblr.com/post/724058018415869952",
+   "20261219100000",
+   "Mech Mercs: For Hire — Your coolest running Jenner pilot be like: \"Still...",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Thu, 27 Jul 2023.",
+   "live"
+  ]
+ ],
+ "fan": [
+  [
+   "battletechhq",
+   "Fan site home page",
+   "BattleTech HQ — Guides, Tools & Lore for MechWarriors",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_home_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan tool page",
+   "BattleTech Lance Builder and Force Planner | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_lance_builder_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan tool page",
+   "Mech Compare: BattleTech Variants Side by Side | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_compare_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan tool page",
+   "Which BattleTech Mech Should I Play? Mech Finder | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_mech_finder_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan tool page",
+   "BattleTech Paint Schemes Matched to Real Paints | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_paint_tool_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "BattleTech Lore Explained: The Complete Guide | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_battletech_lore_explained_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "BattleTech Star League: Rise, Fall and the Exodus | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_star_league_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "Succession Wars Explained: A BattleTech Overview | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_succession_wars_explained_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "BattleTech Succession Wars: The Complete History | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_succession_wars_deep_dive_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "The Great Houses of BattleTech: Faction Guide | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_great_houses_guide_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "Clan Invasion: Operation Revival Explained | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_clan_invasion_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "BattleTech FedCom Civil War: Complete History | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_fedcom_civil_war_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "BattleTech Jihad: The Word of Blake Holy War | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_jihad_deep_dive_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "BattleTech Dark Age: The HPG Blackout Explained | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_dark_age_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "The Clans Explained: Trials and Bloodnames | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_clans_explained_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "ComStar Explained: HPGs, Blake and Tukayyid | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_comstar_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "The Periphery Explained: BattleTech's Frontier | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_the_periphery_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "How BattleMechs Work: The Lore Explained | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_how_battlemechs_work_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "BattleTech Mercenaries Explained | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_mercenaries_explained_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "BattleTech ilClan Era: Clan Wolf and Terra | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_ilclan_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "BattleTech Beginner Guide: How to Start in 2026 | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_battletech_beginner_guide_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "Best BattleTech Starter Sets, Ranked | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_best_starter_sets_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "Where to Buy BattleTech: Complete Retailer Guide | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_where_to_buy_battletech_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "How to Build a BattleTech Army on a Budget | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_budget_battletech_army_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "BattleTech vs Warhammer 40K: Honest Comparison | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_battletech_vs_warhammer_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "Alpha Strike vs Classic BattleTech Compared | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_alpha_strike_vs_classic_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "Lance Building Guide: Roles and Tactics | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_lance_building_guide_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "BattleTech Heat Management: Scale and Tactics | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_heat_management_guide_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "10 Best BattleTech 'Mechs for Beginners | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_best_beginner_mechs_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "Best Light 'Mechs in BattleTech, Ranked | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_best_light_mechs_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "Best Heavy 'Mechs in BattleTech, Ranked | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_best_heavy_mechs_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "MegaMek: How to Play BattleTech Online for Free | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_megamek_guide_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "BattleTech Painting Tutorial for Beginners | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_battletech_painting_tutorial_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "Speed Painting BattleTech: A Lance in One Evening | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_speed_painting_battletech_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "Best Paints for BattleTech Miniatures | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_best_battletech_paints_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "BattleTech Faction Paint Schemes: Houses & Clans | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_faction_color_schemes_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "BattleTech Terrain on a Budget: DIY Guide | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_battletech_terrain_building_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "Lance Builder Update: What's New | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_lance_builder_update_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan site about page",
+   "About | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_about_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan tool page",
+   "Game Tracker — Alpha Strike & Classic | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_game_tracker_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan tool page",
+   "Printable BattleTech Rules Cheat Sheets | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_cheat_sheets_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan tool page",
+   "BattleTech Dice and Hit Location Roller | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_dice_roller_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan tool page",
+   "OpFor Command · BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_opfor_command_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan tool page",
+   "Campaign Tracker — Alpha Strike | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_campaign_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan tool page",
+   "BattleTech Scenario Generator: Missions and Maps | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_scenario_generator_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "BattleTech GATOR: How to Calculate To-Hit Numbers | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_gator_to_hit_guide_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "New BattleTech Core Rulebook: What Changed | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_core_rulebook_changes_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan reference page",
+   "Mech Guides: Every Variant Ranked | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_mechs_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Marauder: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_marauder_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Warhammer: Variants Ranked & How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_warhammer_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan reference page",
+   "How We Rate Mech Variants | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_rating_scale_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan reference page",
+   "All Guides and Articles | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_guides_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Highlander: Variants Ranked & How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_highlander_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "BattleMaster: Variants Ranked & How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_battlemaster_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Axman: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_axman_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Bushwacker: Variants Ranked & How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_bushwacker_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Timber Wolf (Mad Cat): Every Configuration Ranked | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_timber_wolf_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Ostroc: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_ostroc_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Thunderbolt: Variants Ranked & How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_thunderbolt_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Enforcer: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_enforcer_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Atlas: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_atlas_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Locust: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_locust_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Awesome: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_awesome_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Catapult: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_catapult_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Rifleman: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_rifleman_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Centurion: Variants Ranked & How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_centurion_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Shadow Hawk: Variants Ranked & How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_shadow_hawk_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Dire Wolf (Daishi): Every Configuration Ranked | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_dire_wolf_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Mad Dog (Vulture): Every Configuration Ranked | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_mad_dog_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Summoner (Thor): Every Configuration Ranked | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_summoner_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Griffin: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_griffin_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Crusader: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_crusader_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Archer: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_archer_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Commando: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_commando_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Wolverine: Variants Ranked & How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_wolverine_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Vindicator: Variants Ranked & How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_vindicator_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Nova (Black Hawk): Every Configuration Ranked | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_nova_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Phoenix Hawk: Variants Ranked & How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_phoenix_hawk_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Jenner: Every Variant Ranked and How to Play It | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_jenner_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Executioner (Gladiator): Configurations Ranked | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_executioner_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Adder (Puma): Every Configuration Ranked | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_adder_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Grendel (Mongrel): Every Configuration Ranked | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_grendel_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan tool page",
+   "Free BattleTech Tools: Lance Builder and Trackers | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_tools_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan site page",
+   "Image Credits | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_image_credits_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan reference page",
+   "Famous BattleTech Units: Mercenary Legends | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_units_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "Wolf's Dragoons: History, Lance and Paint Scheme | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_wolfs_dragoons_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "Kell Hounds: History, Lance and Paint Scheme | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_kell_hounds_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "Northwind Highlanders: History, Lance and Paint | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_northwind_highlanders_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "Eridani Light Horse: History, Lance and Paint | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_eridani_light_horse_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Demolisher Heavy Tank: Every Variant Ranked | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_demolisher_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Manticore Heavy Tank: Every Variant Ranked | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_manticore_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Schrek PPC Carrier: Every Variant Ranked | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_schrek_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Bulldog Medium Tank: Every Variant Ranked | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_bulldog_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan Mech guide",
+   "Pegasus Hover Tank: Every Variant Ranked | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_pegasus_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "battletechhq",
+   "Fan article",
+   "Combined Arms in BattleTech: Tanks and Battle Armor | BattleTech HQ",
+   "David (BattleTech HQ / BattleTech Down Under, Australia)",
+   "battletechhq_articles_combined_arms_guide_20261219.html",
+   "BattleTech HQ (BattleTech Down Under community, Australia); fan guides, tools, lore and Mech references; found through Exa MCP search."
+  ],
+  [
+   "nwa",
+   "Fan club blog category page",
+   "Battletech Archives - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Australia)",
+   "nwa_category_battletech_20261219.html",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search."
+  ],
+  [
+   "nwa",
+   "Fan club blog tag page",
+   "Battletech Archives - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Australia)",
+   "nwa_tag_battletech_20261219.html",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search."
+  ],
+  [
+   "nwa",
+   "Fan club blog tag page",
+   "Alpha Strike Archives - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Australia)",
+   "nwa_tag_alpha_strike_20261219.html",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search."
+  ],
+  [
+   "nwa",
+   "Fan club blog post",
+   "Battletech @ Blackburn - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Australia)",
+   "nwa_battletech_blackburn_20261219.html",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search."
+  ],
+  [
+   "nwa",
+   "Fan club blog post",
+   "NWA Despatches - April 2023 - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Australia)",
+   "nwa_nwa_despatches_april_2023_20261219.html",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search."
+  ],
+  [
+   "nwa",
+   "Fan club blog post",
+   "NWA Despatches - May|June - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Australia)",
+   "nwa_nwa_despatches_mayjune_20261219.html",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search."
+  ],
+  [
+   "nwa",
+   "Fan club blog post",
+   "NWA Despatches - July - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Australia)",
+   "nwa_nwa_despatches_july_20261219.html",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search."
+  ],
+  [
+   "nwa",
+   "Fan club blog post",
+   "NWA Despatches - August - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Australia)",
+   "nwa_nwa_despatches_august_20261219.html",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search."
+  ],
+  [
+   "nwa",
+   "Fan club blog post",
+   "Alpha Strike Sample Tournament List - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Australia)",
+   "nwa_alpha_strike_sample_list_20261219.html",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search."
+  ],
+  [
+   "nwa",
+   "Fan club blog post",
+   "AlphaStrikeCombinedArms - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Australia)",
+   "nwa_alphastrikecombinedarms_20261219.html",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search."
+  ],
+  [
+   "nwa",
+   "Fan club blog post",
+   "January 2024 Despatches - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Australia)",
+   "nwa_january_2024_despatches_20261219.html",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search."
+  ],
+  [
+   "nwa",
+   "Fan club blog post",
+   "3 Box 400 PV Force - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Australia)",
+   "nwa_3_box_400_pv_force_20261219.html",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search."
+  ],
+  [
+   "nwa",
+   "Fan club blog post",
+   "El Presidente Wants an Ogre. - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Australia)",
+   "nwa_el_presidente_wants_an_ogre_20261219.html",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search."
+  ],
+  [
+   "nwa",
+   "Fan club blog post",
+   "The Right Mech For The Job - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Australia)",
+   "nwa_the_right_mech_for_the_job_20261219.html",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search."
+  ],
+  [
+   "nwa",
+   "Fan club blog post",
+   "Dealing With High TMM Targets - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Australia)",
+   "nwa_dealing_with_high_tmm_targets_20261219.html",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search."
+  ],
+  [
+   "nwa",
+   "Fan club blog post",
+   "February '24 Despatches - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Australia)",
+   "nwa_february_24_despatches_20261219.html",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search."
+  ],
+  [
+   "nwa",
+   "Fan club blog post",
+   "2024 Alpha Strike Tournament Wrap Up - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Australia)",
+   "nwa_2024_alpha_strike_tournament_wrap_up_20261219.html",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search."
+  ],
+  [
+   "nwa",
+   "Fan club blog post",
+   "March '24 Despatches - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Australia)",
+   "nwa_march_24_despatches_20261219.html",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search."
+  ],
+  [
+   "nwa",
+   "Fan club blog post",
+   "January '25 Despatches - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Australia)",
+   "nwa_january_25_despatches_20261219.html",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search."
+  ],
+  [
+   "nwa",
+   "Fan club blog post",
+   "Hot Spots Melbourne Wrap-Up - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Australia)",
+   "nwa_hot_spots_melbourne_wrap_up_20261219.html",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search."
+  ],
+  [
+   "nwa",
+   "Fan club blog post",
+   "Hotspots Melbourne 2026 Wrap-Up - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Australia)",
+   "nwa_hotspots_melbourne_2026_wrap_up_20261219.html",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search."
+  ],
+  [
+   "nwa",
+   "Fan club event page",
+   "Victorius 24 Particiption Games - Nunawading Wargames Association",
+   "Nunawading Wargames Association (Melbourne, Australia)",
+   "nwa_victorius_24_participation_games_20261219.html",
+   "Nunawading Wargames Association (Melbourne, Victoria, Australia); BattleTech and Alpha Strike club activity; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog tag page",
+   "Battletech - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_tag_battletech_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog tag page",
+   "Alpha Strike - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_tag_alpha_strike_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "Battletech - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_battletech_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "Some Battletech - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_some_battletech_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "Trophy work in progress - One Night Battletech Madness - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_trophy_wip_one_night_battletech_madness_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "Unseen Battlemechs - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_unseen_battlemechs_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "Making Battletech Trees - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_making_battletech_trees_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "Battletech: 2nd Line Clan Mechs - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_battletech_2nd_line_clan_mechs_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "Battletech Blue Fist Mercanary's - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_battletech_blue_fist_mercanarys_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "CORONA VII - Play by Mail Battletech - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_corona_vii_play_by_mail_battletech_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "Battletech Unseen Mechs - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_battletech_unseen_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "CORONA VII Wrap Up – Play by Mail Battletech - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_corona_vii_wrap_up_play_by_mail_battletech_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "Innersphere Mechs Part 1 - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_innersphere_mechs_part_1_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "Battletech Clan Ghost Bear Decals - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_battletech_clan_ghost_bear_decals_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "That Battletech project I have been putting off - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_that_battletech_project_i_have_been_putting_off_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "Innersphere Mechs Part 2 - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_innersphere_mechs_part_2_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan painting log",
+   "Clan Jade Falcon Cluster Project - Part 1 - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_clan_jade_falcon_cluster_project_part_1_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan painting log",
+   "Clan Jade Falcon Cluster Project – Part 2 - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_clan_jade_falcon_cluster_project_part_2_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan painting log",
+   "Clan Jade Falcon - Alpha Trinary Talon 1 - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_clan_jade_falcon_alpha_trinary_talon_1_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan painting log",
+   "Clan Jade Falcon – Alpha Trinary Talon 2 - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_clan_jade_falcon_alpha_trinary_talon_2_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan painting log",
+   "Clan Jade Falcon – Alpha Trinary Beak - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_clan_jade_falcon_alpha_trinary_beak_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan painting log",
+   "Clan Jade Falcon – Bravo Trinary Talon - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_clan_jade_falcon_bravo_trinary_talon_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan painting log",
+   "Clan Jade Falcon – Charlie Super Nova Beak - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_clan_jade_falcon_charlie_super_nova_beak_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan painting log",
+   "Clan Jade Falcon - Bravo Trinary Eye - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_clan_jade_falcon_bravo_trinary_eye_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan painting log",
+   "Clan Jade Falcon - Bravo Trinary Beak - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_clan_jade_falcon_bravo_trinary_beak_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan painting log",
+   "Clan Jade Falcon – Charlie Supernova Beak 2 - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_clan_jade_falcon_charlie_supernova_beak_2_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan painting log",
+   "Clan Jade Falcon – Delta Supernova Eye - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_clan_jade_falcon_delta_supernova_eye_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan painting log",
+   "Clan Jade Falcon – Delta Supernova Eye 2 - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_clan_jade_falcon_delta_supernova_eye_2_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "4 Clan Blood Scorpion mechs - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_4_clan_blood_scorpion_mechs_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "2020 the year we had to have! - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_2020_the_year_we_had_to_have_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "April 2024 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_april_2024_recap_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "May 2024 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_may_2024_recap_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "June 2024 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_june_2024_recap_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "July 2024 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_july_2024_recap_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "Knights of the Sphere - Alpha Strike Tournament - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_knights_of_the_sphere_alpha_strike_tournament_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "August 2024 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_august_2024_recap_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "Tournament Recap: Knights Of The Sphere - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_tournament_recap_knights_of_the_sphere_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "November 2024 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_november_2024_recap_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "January 2025 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_january_2025_recap_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "February 2025 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_february_2025_recap_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "May 2025 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_may_2025_recap_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "June 2025 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_june_2025_recap_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "July/August 2025 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_july_august_2025_recap_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "September 2025 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_september_2025_recap_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "October 2025 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_october_2025_recap_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "November 2025 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_november_2025_recap_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "December 2025 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_december_2025_recap_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "mondayknights",
+   "Fan club blog post",
+   "February 2026 Recap - Monday Knights Wargaming Club",
+   "Monday Knights Wargaming Club contributors (Melbourne, Australia)",
+   "mondayknights_february_2026_recap_20261219.html",
+   "Monday Knights Wargaming Club (Hawthorn East, Melbourne, Victoria, Australia); BattleTech, Alpha Strike and Clan Jade Falcon hobby posts; found through Exa MCP search."
+  ],
+  [
+   "lxgbrisbane",
+   "Fan club blog tag page",
+   "battletech – LXG Brisbane",
+   "LXG Brisbane club contributors (Brisbane, Australia)",
+   "lxgbrisbane_tag_battletech_20261219.html",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search."
+  ],
+  [
+   "lxgbrisbane",
+   "Fan club blog post",
+   "December Meeting and 2009 Review – LXG Brisbane",
+   "LXG Brisbane club contributors (Brisbane, Australia)",
+   "lxgbrisbane_december_meeting_and_2009_review_20261219.html",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search."
+  ],
+  [
+   "lxgbrisbane",
+   "Fan club blog post",
+   "Leagues Ready to Roll – LXG Brisbane",
+   "LXG Brisbane club contributors (Brisbane, Australia)",
+   "lxgbrisbane_leagues_ready_to_roll_20261219.html",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search."
+  ],
+  [
+   "lxgbrisbane",
+   "Fan club blog post",
+   "Mechs on Standby… – LXG Brisbane",
+   "LXG Brisbane club contributors (Brisbane, Australia)",
+   "lxgbrisbane_mechs_on_standby_20261219.html",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search."
+  ],
+  [
+   "lxgbrisbane",
+   "Fan club blog post",
+   "July Meeting Preview – LXG Brisbane",
+   "LXG Brisbane club contributors (Brisbane, Australia)",
+   "lxgbrisbane_july_meeting_preview_20261219.html",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search."
+  ],
+  [
+   "lxgbrisbane",
+   "Fan club blog post",
+   "Terrain is on its way! – LXG Brisbane",
+   "LXG Brisbane club contributors (Brisbane, Australia)",
+   "lxgbrisbane_terrain_is_on_its_way_20261219.html",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search."
+  ],
+  [
+   "lxgbrisbane",
+   "Fan club blog post",
+   "Slugfest is live! – LXG Brisbane",
+   "LXG Brisbane club contributors (Brisbane, Australia)",
+   "lxgbrisbane_slugfest_is_live_20261219.html",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search."
+  ],
+  [
+   "lxgbrisbane",
+   "Fan club blog post",
+   "September Meeting Preview – LXG Brisbane",
+   "LXG Brisbane club contributors (Brisbane, Australia)",
+   "lxgbrisbane_september_meeting_preview_20261219.html",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search."
+  ],
+  [
+   "lxgbrisbane",
+   "Fan club blog post",
+   "October Meeting Preview – LXG Brisbane",
+   "LXG Brisbane club contributors (Brisbane, Australia)",
+   "lxgbrisbane_october_meeting_preview_20261219.html",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search."
+  ],
+  [
+   "lxgbrisbane",
+   "Fan club blog post",
+   "Mechwarrior Online! – LXG Brisbane",
+   "LXG Brisbane club contributors (Brisbane, Australia)",
+   "lxgbrisbane_mechwarrior_online_20261219.html",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search."
+  ],
+  [
+   "lxgbrisbane",
+   "Fan club blog post",
+   "One Gamer’s Diary, Part 3.1 – LXG Brisbane",
+   "LXG Brisbane club contributors (Brisbane, Australia)",
+   "lxgbrisbane_one_gamers_diary_part_3_1_20261219.html",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search."
+  ],
+  [
+   "lxgbrisbane",
+   "Fan club blog post",
+   "One Gamer’s Diary 5.2 – LXG Brisbane",
+   "LXG Brisbane club contributors (Brisbane, Australia)",
+   "lxgbrisbane_one_gamers_diary_5_2_20261219.html",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search."
+  ],
+  [
+   "lxgbrisbane",
+   "Fan club blog post",
+   "BATTLETECH TO HIT LEGENDS WEEKEND! – LXG Brisbane",
+   "LXG Brisbane club contributors (Brisbane, Australia)",
+   "lxgbrisbane_battletech_to_hit_legends_weekend_20261219.html",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search."
+  ],
+  [
+   "lxgbrisbane",
+   "Fan club blog post",
+   "LXG 2019 Slugfest Battletech league – LXG Brisbane",
+   "LXG Brisbane club contributors (Brisbane, Australia)",
+   "lxgbrisbane_lxg_2019_slugfest_battletech_league_20261219.html",
+   "League of Extraordinary Gamers Brisbane (Queensland, Australia); BattleTech and MechWarrior club league posts; found through Exa MCP search."
+  ],
+  [
+   "groupnorth",
+   "Fan club blog post",
+   "Game Plays for the year – Group North Wargaming Club",
+   "Group North Wargaming Club (South Australia, Australia)",
+   "groupnorth_2026_game_plays_20261219.html",
+   "Group North Wargaming Club (South Australia, Australia); club reports and event pages with BattleTech Classic and Alpha Strike activity; found through Exa MCP search."
+  ],
+  [
+   "groupnorth",
+   "Fan club blog post",
+   "Game plays for 23//24 – Group North Wargaming Club",
+   "Group North Wargaming Club (South Australia, Australia)",
+   "groupnorth_2024_game_plays_20261219.html",
+   "Group North Wargaming Club (South Australia, Australia); club reports and event pages with BattleTech Classic and Alpha Strike activity; found through Exa MCP search."
+  ],
+  [
+   "groupnorth",
+   "Fan club page",
+   "Open Day – Group North Wargaming Club",
+   "Group North Wargaming Club (South Australia, Australia)",
+   "groupnorth_open_day_20261219.html",
+   "Group North Wargaming Club (South Australia, Australia); club reports and event pages with BattleTech Classic and Alpha Strike activity; found through Exa MCP search."
+  ],
+  [
+   "groupnorth",
+   "Fan club blog post",
+   "What to play on the Open Day – Group North Wargaming Club",
+   "Group North Wargaming Club (South Australia, Australia)",
+   "groupnorth_2017_open_day_games_20261219.html",
+   "Group North Wargaming Club (South Australia, Australia); club reports and event pages with BattleTech Classic and Alpha Strike activity; found through Exa MCP search."
+  ],
+  [
+   "groupnorth",
+   "Fan club blog post",
+   "Australia Day Gaming – Group North Wargaming Club",
+   "Group North Wargaming Club (South Australia, Australia)",
+   "groupnorth_2017_australia_day_gaming_20261219.html",
+   "Group North Wargaming Club (South Australia, Australia); club reports and event pages with BattleTech Classic and Alpha Strike activity; found through Exa MCP search."
+  ],
+  [
+   "glancinghit",
+   "Fan blog post",
+   "Sign up for the BattleTech 'Defence of the Star League' event in Werribee",
+   "Word Tweak (Glancing Hit, Melbourne, Australia)",
+   "glancinghit_sign_up_battletech_defence_20261219.html",
+   "Glancing Hit (Melbourne, Victoria, Australia); BattleTech Alpha Strike event post for Werribee; found through Exa MCP search."
+  ],
+  [
+   "professorchae",
+   "Fan blog post",
+   "Battletech: Alpha Strike at Victorious! - Professor Chae",
+   "Professor Chae (Victoria, Australia)",
+   "professorchae_battletech_alpha_strike_at_victorious_20261219.html",
+   "Professor Chae (Victoria, Australia); BattleTech Alpha Strike convention report from Victorious, Melbourne; found through Exa MCP search."
+  ],
+  [
+   "warlords",
+   "Fan club game page",
+   "Sci-Fi Games — Wellington Warlords",
+   "Wellington Warlords (New Zealand)",
+   "warlords_scifi_games_20261219.html",
+   "Wellington Warlords (Wellington, New Zealand); club sci-fi games page listing Classic BattleTech and Alpha Strike; found through Exa MCP search."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog home page",
+   "Mech Mercs: For Hire",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_home_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog tag page",
+   "Mech Mercs: For Hire (Posts tagged battletech)",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_tagged_battletech_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — *hops on Facebook because it's the only place some...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_819891703789043712_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Fri, 19 Jun 2026."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — Battletech UK Demo Team at UKGE The abomination...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_818122251730894848_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Sun, 31 May 2026."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — Howdy Folks, moots, and Tabletop Fans. Having...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_817208878766931968_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Thu, 21 May 2026."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — 2026 Battletech campaign restarted with an event...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_805582690248196096_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Mon, 12 Jan 2026."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — So I've been playing through Ye-Old FASA Grey...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_795433049460555776_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Mon, 22 Sep 2025."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — Bored at work and planning for another alpha...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_776968056023973888_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Sun, 02 Mar 2025."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — Alpha Strike tournament highlights. 300 PV, 1...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_775957602123366400_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Wed, 19 Feb 2025."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — Alpha Strike: Draft",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_774498679436509184_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Mon, 03 Feb 2025."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — Bit of a brush up on Alpha Strike, teaching a...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_768187319459168256_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Tue, 26 Nov 2024."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — Tournament Recap: Knights Of The Sphere - Monday...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_761844439557750784_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Tue, 17 Sep 2024."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — Have been debating wether to post this or not. Got...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_759582898275958784_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Fri, 23 Aug 2024."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — I wonder how Alpha Strike would play in table-top...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_758833392070590464_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Wed, 14 Aug 2024."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — Been a bit between posts - too busy churning...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_758288899470753792_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Thu, 08 Aug 2024."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — Battletech Auction Tournament. First Place...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_756504747566055424_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Sat, 20 Jul 2024."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — Battletech Grinder ! It was a 5 player...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_756224104599781376_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Wed, 17 Jul 2024."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — And now for something a lil different. Making some...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_752888702462738432_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Mon, 10 Jun 2024."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — Decided I ought post more - and to post more I...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_752134158412906496_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Sat, 01 Jun 2024."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — Battletech Classic in a Capture the Flag...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_750093222727090176_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Fri, 10 May 2024."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — Bellerophon, a blast from the past. Steiners...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_748421550429143040_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Sun, 21 Apr 2024."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — Latest Space Cadets to sign up. Got a few Iron...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_741756424658550784_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Thu, 08 Feb 2024."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — Final Alpha Strike game until Friday. Ran an intro...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_741519782608814080_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Mon, 05 Feb 2024."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — Game one of Alpha Strike this weekend. Got...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_741393051930574848_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Sun, 04 Feb 2024."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — Clans hit the field for some Alpha Strike and blew...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_740259067240513536_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Mon, 22 Jan 2024."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — Quick Mechwarrior scribble, admiring their mechs...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_729144473382240256_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Fri, 22 Sep 2023."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — Local Club ran a Battletech Grinder with drop-in...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_726696922320109568_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Sat, 26 Aug 2023."
+  ],
+  [
+   "luckyspacecadet",
+   "Fan blog post",
+   "Mech Mercs: For Hire — Your coolest running Jenner pilot be like: \"Still...",
+   "luckyspacecadet (Mech Mercs: For Hire, Australia)",
+   "luckyspacecadet_post_724058018415869952_20261219.html",
+   "Mech Mercs: For Hire (luckyspacecadet, Australian BattleTech hobby blog); original BattleTech and Alpha Strike post; found through Exa MCP search. Post date: Thu, 27 Jul 2023."
+  ]
+ ]
+}

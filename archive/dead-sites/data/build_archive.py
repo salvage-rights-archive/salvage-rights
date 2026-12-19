@@ -361,6 +361,33 @@ SITES = [
     ('czakiczaki', 'Gloria victis / Czaki (Poland)', 'https://czakiczaki.blogspot.com/',
      'live hobby blog, inactive since 2013', 'archived 2026-12-19 (live copies)',
      'Polish wargaming blog; BattleTech label page and 2 BattleTech posts saved (3 pages) and translated to English; found through Exa MCP search.'),
+    ('battletechhq', 'BattleTech HQ (BattleTech Down Under community, Australia)', 'https://battletechhq.com/',
+     'live, active (sitemap updated 2026-12-18)', 'archived 2026-12-19 (live copies)',
+     'Australian BattleTech community site by David (BattleTech Down Under): guides, tools, lore, Mech pages and unit references; 95 HTML pages saved; found through Exa MCP search.'),
+    ('nwa', 'Nunawading Wargames Association (Melbourne, Australia)', 'https://nwa.org.au/',
+     'live fan club, active', 'archived 2026-12-19 (live copies)',
+     'Melbourne club; Battletech and Alpha Strike blog category, tag pages, 18 posts and the Victorius 24 participation games page saved (22 pages); found through Exa MCP search.'),
+    ('mondayknights', 'Monday Knights Wargaming Club (Melbourne, Australia)', 'https://www.mondayknights.org.au/',
+     'live fan club, active', 'archived 2026-12-19 (live copies)',
+     'Melbourne club; BattleTech and Alpha Strike tag pages, BattleTech and Clan Jade Falcon hobby posts and monthly recaps saved (48 pages); found through Exa MCP search.'),
+    ('lxgbrisbane', 'LXG Brisbane (Australia)', 'https://lxgbrisbane.com/',
+     'live fan club, last BattleTech post 2019', 'archived 2026-12-19 (live copies)',
+     'Brisbane club; BattleTech tag page and 13 BattleTech league and meeting posts saved (14 pages); found through Exa MCP search.'),
+    ('groupnorth', 'Group North Wargaming Club (South Australia)', 'https://www.groupnorth.club/',
+     'live fan club, active', 'archived 2026-12-19 (live copies)',
+     'South Australian club; four club reports and the Open Day page with BattleTech Classic and Alpha Strike activity saved (5 pages); found through Exa MCP search.'),
+    ('glancinghit', 'Glancing Hit (Melbourne, Australia)', 'https://glancinghit.substack.com/',
+     'live hobby blog, active', 'archived 2026-12-19 (live copy)',
+     'Melbourne hobby blog by Word Tweak; BattleTech Defence of the Star League Alpha Strike event post for Werribee saved (1 page); found through Exa MCP search.'),
+    ('professorchae', 'Professor Chae (Victoria, Australia)', 'https://professorchae.substack.com/',
+     'live hobby blog, active', 'archived 2026-12-19 (live copy)',
+     'Victorian hobby blog by Professor Chae; BattleTech Alpha Strike convention report from Victorious, Melbourne saved (1 page); found through Exa MCP search.'),
+    ('luckyspacecadet', 'Mech Mercs: For Hire (Australia)', 'https://luckyspacecadet.tumblr.com/',
+     'live hobby blog, active', 'archived 2026-12-19 (live copies)',
+     'Australian BattleTech hobby blog Mech Mercs: For Hire; home page, battletech tag page and 26 original BattleTech posts saved (28 pages); reblogs and non-BattleTech posts skipped; found through Exa MCP search.'),
+    ('warlords', 'Wellington Warlords (New Zealand)', 'https://warlords.org.nz/',
+     'live fan club, active', 'archived 2026-12-19 (live copy)',
+     'Wellington, New Zealand club; Sci-Fi Games page listing Classic BattleTech and Alpha Strike saved (1 page); found through Exa MCP search.'),
 ]
 
 PAGES = [
@@ -1466,6 +1493,13 @@ if os.path.exists(_EU_PAGES_PATH):
     PAGES.extend(tuple(row) for row in _eu_data['pages'])
     FAN_CONTENT.extend(tuple(row) for row in _eu_data['fan'])
 
+_ANZ_PAGES_PATH = os.path.join(ROOT, 'data', 'anz_pages.json')
+if os.path.exists(_ANZ_PAGES_PATH):
+    with open(_ANZ_PAGES_PATH, encoding='utf-8') as _anz_file:
+        _anz_data = json.load(_anz_file)
+    PAGES.extend(tuple(row) for row in _anz_data['pages'])
+    FAN_CONTENT.extend(tuple(row) for row in _anz_data['fan'])
+
 _flames_images = sum(1 for _p in PAGES if _p[0] == 'flames_of_vengence' and str(_p[1]).lower().endswith(('.jpg', '.gif')))
 _salcrump_images = sum(1 for _p in PAGES if _p[0] == 'salcrump' and str(_p[1]).lower().endswith(('.jpg', '.gif')))
 
@@ -1714,8 +1748,13 @@ CHECKS = [
     ('Tabletop tournament and event listings', 'https://www.tabletopturniere.de/', '200', 'event listing threads skipped', 'Single event or listing threads on tabletopturniere.de, tablettoptournaments.net, longshanks.org, labsk and darkstone were checked but skipped as event listings.'),
     ('black-book-editions.fr forum', 'https://www.black-book-editions.fr/', '200', 'commercial publisher forum skipped', 'French BattleTech publisher forum checked and skipped as commercial/official.'),
     ('seekgo.de, datrollskingdom.de and dreid.nl', 'https://seekgo.de/', '200', 'Wikipedia copy, shop or thin pages skipped', 'seekgo.de is a Wikipedia copy; datrollskingdom.de and dreid.nl are shop or thin pages; none archived.'),
-    ('battletechhq.com', 'https://www.battletechhq.com/', '200', 'Australia; outside Europe pass', 'Australian fan site found in searches; not part of this European pass and not archived.'),
+    ('battletechhq.com', 'https://battletechhq.com/', '200', 'archived in Australia/New Zealand pass', 'Australian BattleTech Down Under community site; all 95 sitemap content pages saved on 2026-12-19.'),
     ('European label and empty pages', 'http://psbwar.blogspot.com/search/label/Battletech', '200', 'skipped', 'Mixed An Old Belgian Otaku label page (includes unrelated posts) and empty Borsuczy warsztat Battletech label page were skipped; only BattleTech posts and label pages with BattleTech posts were kept.'),
+    ('Exa MCP Australia and New Zealand searches', 'https://mcp.exa.ai/mcp', '200', 'AU and NZ searched; leads filtered', 'Used web_search_advanced_exa with excludeDomains and userLocation AU and NZ across general, city, domain and legacy queries. Results were checked live and filtered against manifest_pages.csv and local libraries; 9 live fan sites and 215 pages added. Old Australian sites wolvesau.net and healey.com.au RetroTech were already archived.'),
+    ('GP Forums New Zealand threads', 'https://www.gpforums.co.nz/who-plays-what-t272045.html', '403', 'Cloudflare blocked', 'New Zealand general forum threads found in Exa search returned HTTP 403 Cloudflare challenge; not archived.'),
+    ('Victoria Wargames Calendar (vicwarcal.com)', 'https://vicwarcal.com/', '429', 'unavailable / rate-limited', 'Exa search found Victorian wargaming club and event pages on vicwarcal.com; live site returned HTTP 429 and a website unavailable page; not archived.'),
+    ('Nunawading past event pages', 'https://nwa.org.au/event/battletech-operation-demon-star/', '404', 'event pages now 404', 'Two NWA BattleTech event URLs returned HTTP 404; the same events are recorded in the saved NWA blog wrap-up posts.'),
+    ('New Zealand and Australian clubs without BattleTech pages', 'https://www.nswc.org.nz/', '200', 'no BattleTech pages; commercial and social pages skipped', 'North Shore Wargames Club, Kiwidave gaming wiki and Kiwi Alliance of Gamers had no BattleTech pages; Hobby Master, Iron Knight Gaming, Card Merchant, SmartfoxNZ, The Hall of Heroes, Alpha Gaming, Tactics WA and alphastrike.com.au were commercial and skipped; Longshanks and Huddle event listings, Facebook, Reddit, Discord and YouTube were not archived.'),
 ]
 
 
