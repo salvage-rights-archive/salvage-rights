@@ -64,7 +64,9 @@ TechManual charges an IndustrialMech. It adds no Battle Value. Only a vehicle wh
 fission or fuel cell) may move or fight in a vacuum. An Alpha Strike card gets Environmental Sealing (SEAL), and
 Space Operations Adaptation (SOA) with such an engine.
 
-## Designs we could not build
+## Designs that were never finished
 
-Two pages were never finished. The Duke 01 has no armor figures, and its designer wrote that two more weapons were
-still to be added. The MASH truck Mk-IV gives its tonnage and nothing else.
+Two pages have too little to rebuild the original. The Duke 01 has no armor figures, and its designer wrote that two
+more weapons were still to be added. The MASH truck Mk-IV gives its tonnage, its wheels and its job. We made our own
+versions of both, the Duke DUK-1SR and the MASH Truck Mk-IVSR, in the Salvage Rights Archive Team's own TRO under
+"Rebuilt designs". Each says what came from the page and what is ours.

@@ -42,6 +42,8 @@ export interface FanTroUnit {
   readonly fields: readonly FanTroField[];
   readonly sections?: readonly FanTroSection[];
   readonly notes?: readonly string[];
+  /** The archived page of the fan design this one is our own version of. */
+  readonly source?: { readonly label: string; readonly url: string };
 }
 
 export interface FanTroPublisher {
@@ -57,7 +59,7 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
   id: "salvage-rights-archive-team",
   name: "Salvage Rights Archive Team",
   intro:
-    "Our own units. Each new class gets a write-up of where it came from and the rules to build and play it, then the machines built under it. The Gabion goes with the lockdown artillery house rule. The six transformable classes each have one sample to show how the rules work out on a real hull, and the Barbican is there for the tandem rotor and the thin-air rule. All of it is fan work, not official BattleTech.",
+    "Our own units. Each new class gets a write-up of where it came from and the rules to build and play it, then the machines built under it. The Gabion goes with the lockdown artillery house rule. The six transformable classes each have one sample to show how the rules work out on a real hull, and the Barbican is there for the tandem rotor and the thin-air rule. The rebuilt designs are our own versions of fan designs whose originals were lost or never finished. All of it is fan work, not official BattleTech.",
   licence: "Made by the Salvage Rights Archive Team. GPL-3.0-or-later for the code; the unit text and figures are the team's own.",
   classes: [
     {
@@ -218,6 +220,20 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
         "Underwater combat: a submarine at Depth 1 or more is submerged and uses the standard underwater combat rules (Total Warfare pp. 108-109 and 121). Only weapons on the Underwater Weapon Ranges table or torpedoes can fire underwater. A submerged boat can attack or be attacked only by another unit underwater, except with torpedoes; an attack against a surface vessel can always be made.",
         "Torpedoes: a dive boat may mount torpedo launchers (SRT or LRT) in place of standard SRM or LRM launchers, with torpedo ammunition. Each mount is one or the other, never both, at the same mass and slots. Torpedoes fire only from or into a water hex of Depth 1 or more, with line of sight through water of Depth 1 or more (Total Warfare p. 138).",
         "Damage and mode lock: a critical hit on the conversion gear jams the current mode; a hit during a change fails the change. The shared lift and dive assembly has no critical slot of its own, but a critical hit that destroys the lift or dive equipment locks the boat in its current mode until repaired. One vehicle record sheet serves both modes.",
+      ],
+    },
+    {
+      id: "rebuilt-designs",
+      name: "Rebuilt designs",
+      short: "Our own versions of lost or unfinished fan designs",
+      summary: "Some fan designs on the old sites survive only in part: a page with a name, a tonnage and a story, but no finished sheet. Where enough is left to go on, we build our own version.",
+      fluff: [
+        "The old fan sites were workshops as much as libraries. Players posted an idea first and the numbers later, and sometimes later never came. The archive then holds a tank with no armor, or a truck with a job and no engine. These pages are somebody's good idea, and we would rather finish the thought than leave the entry blank.",
+      ],
+      rules: [
+        "What a rebuilt design is: ours, not the original. We keep every fact the old page gives, and fill the rest by the current rules. The entry says which parts came from the page and which are ours, names the designer whose idea it was, and links to the archived page.",
+        "How it plays: as any other combat vehicle. There are no special rules.",
+        "If one of these began as your design and you still have the sheet, tell us. We will gladly put the real one in its place.",
       ],
     },
   ],
@@ -658,6 +674,78 @@ export const SALVAGE_RIGHTS_PUBLISHER: FanTroPublisher = {
       notes: [
         "One vehicle record sheet covers both modes.",
         "Conversion Gear is available at the Fan-made rules level in every edition that prints the hydrofoil and submarine hulls. At 5%, the gear weighs 1.5 tons on the 30-ton hull.",
+      ],
+    },
+    {
+      id: "duke-duk-1sr",
+      classId: "rebuilt-designs",
+      name: "Duke DUK-1SR",
+      line: "Tracked medium tank, 55 tons, Inner Sphere, Civil War (3067)",
+      summary: "A 55-ton tank with an ER large laser in the turret and a pair of Streak launchers in the nose. Our own version of the Duke 01 by Tigershark.",
+      source: { label: "The original Duke 01 (archived)", url: "https://web.archive.org/web/20071012003201/http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1241" },
+      fields: [
+        { label: "Type", value: "Tracked combat vehicle" },
+        { label: "Mass", value: "55 tons" },
+        { label: "Movement", value: "Cruise 5, flank 8" },
+        { label: "Engine", value: "275 XL fusion (12 tons with its shielding)" },
+        { label: "Heat sinks", value: "19 single" },
+        { label: "Turret", value: "1 ton" },
+        { label: "Armament", value: "1 ER large laser and 1 ER medium laser in the turret; 2 Streak SRM 4s, 1 small pulse laser and 1 machine gun in front" },
+        { label: "Ammunition", value: "1 ton for the Streak SRM 4s (25 shots), half a ton for the machine gun (100 rounds), with CASE" },
+        { label: "Armour", value: "9 tons ferro-fibrous (161 points: front 44, sides 30, rear 22, turret 35)" },
+        { label: "Crew", value: "4" },
+        { label: "Battle Value", value: "1,065" },
+        { label: "Cost", value: "7,521,116.67 C-bills" },
+      ],
+      sections: [
+        {
+          heading: "Overview",
+          text: "The Duke is a medium tank for commanders who want a heavy tank's gun on something that keeps pace with a medium 'Mech lance. An XL engine buys the room for it. The big laser needs no ammunition truck behind it, so a Duke company can stay out for as long as its crews can.",
+        },
+        {
+          heading: "Capabilities",
+          text: "The turret carries an ER large laser and an ER medium laser, and nineteen heat sinks let the crew fire every energy weapon every turn. Two Streak SRM 4s in the nose wait for whatever the large laser opens up. A small pulse laser and a machine gun deal with infantry. The weak point is the price: the engine costs more than the rest of the tank together, and losing a Duke hurts.",
+        },
+      ],
+      notes: [
+        "From the original page: 55 tons, tracks, 3067, an XL engine, 54 and 86 km/h (cruise 5, flank 8), ferro-fibrous armor, an ER large laser, an ER medium laser, a small pulse laser and a machine gun. It was made for House Davion by a company called American Arms.",
+        "Ours: the two Streak SRM 4s (the page says two more weapons were to be added, not which), the ammunition, CASE, the heat sinks, the turret, where the weapons sit, the armor values and the story.",
+      ],
+    },
+    {
+      id: "mash-truck-mk-ivsr",
+      classId: "rebuilt-designs",
+      name: "MASH Truck Mk-IVSR",
+      line: "Wheeled field hospital, 51 tons, Inner Sphere, Star League (2750)",
+      summary: "A 51-ton unarmed hospital truck with four operating theaters and room for its stretcher teams. Our own version of the MASH truck Mk-IV by ammoman.",
+      source: { label: "The original MASH truck Mk-IV (archived)", url: "https://web.archive.org/web/20050215102603/http://solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=530" },
+      fields: [
+        { label: "Type", value: "Wheeled combat vehicle, unarmed" },
+        { label: "Mass", value: "51 tons" },
+        { label: "Movement", value: "Cruise 4, flank 6" },
+        { label: "Engine", value: "185 standard fusion (11.5 tons with its shielding)" },
+        { label: "Medical equipment", value: "MASH unit with 4 operating theaters (6.5 tons), 2 sets of paramedic equipment (half a ton)" },
+        { label: "Transport", value: "4-ton infantry compartment for stretcher teams or wounded; 12 tons of cargo for medical supplies" },
+        { label: "Armament", value: "None" },
+        { label: "Armour", value: "8 tons standard (128 points: front 40, sides 32, rear 24)" },
+        { label: "Crew", value: "4" },
+        { label: "Battle Value", value: "370" },
+        { label: "Cost", value: "1,096,870 C-bills" },
+      ],
+      sections: [
+        {
+          heading: "Overview",
+          text: "A MASH truck drives along the line of battle and picks up wounded MechWarriors and tank crews. The Mk-IVSR carries enough to operate on them too. Its back doors open on four theaters, and its hold takes the supplies to keep them running for days.",
+        },
+        {
+          heading: "Capabilities",
+          text: "It has no weapons, and cruise 4 will not outrun anything that means it harm. The eight tons of armor are there to get the patients out, not to let the truck stay. If it is fired on, the driver calls the nearest friendly 'Mech and keeps driving.",
+        },
+      ],
+      notes: [
+        "From the original page: 51 tons, wheels, 2750, no weapons, \"some what slow\", medical supplies and machines on board, pilots and tank crews picked up along the lines, and the driver's call for a 'Mech when fired at.",
+        "Ours: the engine, the speed in MP, the armor, the number of theaters, the compartment, the cargo and the wording.",
+        "The page calls the truck Clan. The Clans did not exist in 2750, so ours is an Inner Sphere vehicle of the Star League.",
       ],
     },
   ],

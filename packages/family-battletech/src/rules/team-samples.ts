@@ -112,7 +112,7 @@ function vehicleRecord(spec: TeamVehicleSpec, editionId: string, catalog: Catalo
   if (spec.modeSheetOf !== undefined) record.modeSheetOf = spec.modeSheetOf;
   record.engine = { type: spec.engine, ...(spec.engineRating === undefined ? {} : { rating: spec.engineRating }) };
   record.turret = spec.turret;
-  if (spec.armorTons > 0) record.armor = { type: "standard", tons: spec.armorTons, points: { ...spec.armor } };
+  if (spec.armorTons > 0) record.armor = { type: spec.armorType ?? "standard", tons: spec.armorTons, points: { ...spec.armor } };
   record.heatSinks = { count: spec.heatSinks ?? 10 };
   if (spec.crew !== undefined) record.crew = spec.crew;
   record.mounts = spec.mounts.map(([equipmentId, location, amount], i) => ({
@@ -207,6 +207,7 @@ export function teamSampleCardOf(id: string, catalog: Catalog, editionId: string
   const note = [
     mode === "" ? "" : `${mode}.`,
     "Fan-made Salvage Rights Archive Team sample (UNOFFICIAL).",
+    spec.inspiredBy?.text ?? "",
     classRule === undefined ? "" : `${classRule.name} rule: ${classRule.summary}`,
     gear ? AS_CONVERSION_GENERAL : "",
     flies ? `${THIN_AIR_RULE.name}: ${THIN_AIR_RULE.summary}` : "",

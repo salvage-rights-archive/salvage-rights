@@ -312,7 +312,7 @@ export default function AsUnitPage() {
             else setLoaded({ state: "ready", storage, unit: conversionDraft(record, convertClassicVehicle(record, catalog), id, new Date().toISOString()), isNew: true, review: true });
           } else if (solaris7UnitOf(id) !== undefined) {
             const catalog = await loadCatalog();
-            const record = await solaris7MechOf(id, DEFAULT_EDITION, catalog);
+            const record = await solaris7MechOf(id, catalog);
             if (!live) return;
             if (record === undefined) setLoaded({ state: "missing" });
             else setLoaded({ state: "ready", storage, unit: conversionDraft(record, convertClassicMech(record, catalog), id, new Date().toISOString()), isNew: true, review: true });

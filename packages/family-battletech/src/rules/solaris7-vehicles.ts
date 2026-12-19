@@ -2,7 +2,7 @@
 // page and kept only where it came to what it should weigh. Each opens under the book it was built for: nearly all of them were posted while Master Rules, Revised was the
 // rulebook, or with a builder that still followed it, and its rounding is what makes them weigh what their pages say. What each is made of is a chunk of its own, loaded when one is opened.
 import type { Catalog } from "./catalog";
-import { solaris7Credit, solaris7Notes } from "./solaris7-units";
+import { solaris7Credit, solaris7Edition, solaris7Notes } from "./solaris7-units";
 import { armorTonsFor, isFractional, newVehicleRecord } from "./vehicle/vehicle";
 import type { MotiveId, VehicleMount, VehicleRecord } from "./vehicle/vehicle";
 import { SOLARIS7_VEHICLES } from "../data/solaris7-units";
@@ -18,9 +18,6 @@ const REMARKS: readonly (readonly [mark: string, text: string])[] = [
   ["y", "The source gives no year. Set one in the editor."],
   ["r", "The checks find a rules error in this design, such as more items than it has slots for. We kept it as its designer made it."],
 ];
-
-/** "2005-07-09" as "9 July 2005". */
-const dayText = (day: string): string => new Date(`${day}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
 /** One of these vehicles as an unsaved record of the edition it was built for, or of `editionId`; undefined for any other id. */
 export async function solaris7VehicleOf(id: string, catalog: Catalog, editionId?: string): Promise<VehicleRecord | undefined> {
@@ -47,6 +44,6 @@ export async function solaris7VehicleOf(id: string, catalog: Catalog, editionId?
   const remarks = REMARKS.filter(([mark]) => marks.includes(mark)).map(([, text]) => text);
   // The marks are the vehicles' own, so the shared note is asked for with none.
   // "notes" is what the record sheet prints and the editor shows.
-  record.notes = { ...record.notes, notes: [solaris7Credit(row), `Posted on ${dayText(posted)}, and built here under ${home === "master-rules-revised" ? "Master Rules, Revised" : "the current rules"}.`, ...remarks, solaris7Notes(["", unused, doubts, url, capture, ""])].join(" ") };
+  record.notes = { ...record.notes, notes: [solaris7Credit(row), solaris7Edition(posted, home), ...remarks, solaris7Notes(["", unused, doubts, url, capture])].join(" ") };
   return record;
 }

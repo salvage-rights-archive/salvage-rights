@@ -52,7 +52,7 @@ describe("Aces sample cards", () => {
 
   it("make a lance of four flagged units whose roles match the two decks, and a sample unit steps aside for the player's own of the same name", () => {
     expect(lance.slice(0, 4).map((u) => [u.sample, u.card.role])).toEqual([[true, "Brawler"], [true, "Brawler"], [true, "Sniper"], [true, "Sniper"]]);
-    expect(lance.length).toBe(20);
+    expect(lance.length).toBe(22);
     expect(lance.every((u) => u.sample === true)).toBe(true);
     expect(new Set(lance.map((u) => u.id)).size).toBe(lance.length);
     const mine: AsUnit = { ...structuredClone(lance[0]!), id: "mine" };

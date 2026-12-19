@@ -4,6 +4,7 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { SOLARIS7_UNITS } from "../data/solaris7-units";
 import { SOLARIS7_UNIT_FILES } from "../data/solaris7-unit-files";
 import { convertClassicMech } from "./as-convert-all";
+import { battleValueOf } from "./battle-value";
 import { loadCatalog } from "./catalog";
 import { runChecks } from "./checks";
 import type { Catalog } from "./catalog";
@@ -30,7 +31,7 @@ describe("the Solaris7 armories' 'Mechs", () => {
   it("build at their tonnage, not over it, with a complete card exactly where the list says", async () => {
     const wrong: unknown[] = [];
     for (const [id, chassis, model, tons, , , card] of SOLARIS7_UNITS) {
-      const record = await solaris7MechOf(id, "total-warfare", catalog);
+      const record = await solaris7MechOf(id, catalog);
       if (record === undefined) throw new Error(id);
       const conversion = convertClassicMech(record, catalog);
       const complete = (conversion.unit.card.pv ?? 0) > 0 && !conversion.findings.some((finding) => BLOCKS.includes(finding.code));
@@ -38,19 +39,36 @@ describe("the Solaris7 armories' 'Mechs", () => {
       const { conflicts, unplaced, overflow } = layout(record, catalog.factsOf);
       const misplaced = conflicts.length + unplaced.length + overflow.length;
       const unknown = record.mounts.filter((mount) => mount.equipmentId === undefined).length;
-      const ok = record.id === id && record.name.chassis === chassis && record.name.model === model && record.tons === tons && complete === (card === 1) && weight <= tons && weight >= tons - 2 && unknown === 0 && misplaced === 0;
+      const ok = record.id === id && record.editionId === SOLARIS7_UNIT_FILES[id]?.[7] && record.name.chassis === chassis && record.name.model === model && record.tons === tons && complete === (card === 1) && weight <= tons && weight >= tons - 2 && unknown === 0 && misplaced === 0;
       if (!ok) wrong.push([id, record.name.chassis, record.name.model, record.tons, weight, complete, unknown, misplaced]);
       // The note on a unit must own up to every error the checks will show.
-      const errors = runChecks(record, catalog).filter((finding) => finding.level === "error");
+      const errors = runChecks(record, catalog).filter((finding) => finding.level === "error" && !finding.message.startsWith("This 'Mech needs a year"));
       const marks = SOLARIS7_UNIT_FILES[id]?.[0] ?? "";
-      const yearless = record.year === null ? 1 : 0;
-      expect([id, marks.includes("y"), marks.includes("r")]).toEqual([id, yearless === 1, errors.length > yearless]);
+      expect([id, marks.includes("y"), marks.includes("r")]).toEqual([id, record.year === null, errors.length > 0]);
       expect([id, record.rulesLevel, "source" in record]).toEqual([id, "fan-made", false]);
     }
     expect(wrong).toEqual([]);
   }, 120_000);
 
+  it("come to the Battle Value their pages print, under the book each was built for", async () => {
+    const printed: readonly (readonly [string, number])[] = [
+      // Master Rules, Revised, 2003 to 2008.
+      ["solaris7-448", 3131], ["solaris7-2080", 970], ["solaris7-6269", 1367], ["solaris7-4461", 1412], ["solaris7-7210", 2221], ["solaris7-8674", 1059], ["solaris7-8997", 1749], ["solaris7-10029", 1469],
+      // The current rules, 2007 to 2014.
+      ["solaris7-8618", 1030], ["solaris7-14620", 2205], ["solaris7-15069", 3010], ["solaris7-15105", 1477], ["solaris7-16370", 848], ["solaris7-17950", 1398], ["solaris7-18793", 2027], ["solaris7-18920", 1482],
+    ];
+    const ours = await Promise.all(printed.map(async ([id]) => {
+      const record = await solaris7MechOf(id, catalog);
+      return [id, record === undefined ? 0 : battleValueOf(record, catalog).total];
+    }));
+    expect(ours).toEqual(printed);
+  });
+
+  it("say when they were posted and by which rules they are built", async () => {
+    expect((await solaris7MechOf("solaris7-8096", catalog))?.notes["overview"]).toMatch(/Posted on \d+ \w+ 20\d\d, and built here under the current rules\./);
+  });
+
   it("is nothing for another id", async () => {
-    expect(await solaris7MechOf("atlas", "total-warfare", catalog)).toBeUndefined();
+    expect(await solaris7MechOf("atlas", catalog)).toBeUndefined();
   });
 });

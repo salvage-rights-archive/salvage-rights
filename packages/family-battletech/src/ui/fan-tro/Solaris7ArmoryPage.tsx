@@ -3,7 +3,8 @@ import { useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { ARMORY_TYPES } from "../../data/solaris7-armories";
 import type { ArmoryDesign } from "../../data/solaris7-armory-designs";
-import { SOLARIS7_HOME, bayHref } from "./archaeology";
+import { TEAM_SAMPLES } from "../../data/team-samples";
+import { FAN_TRO_HOME, SOLARIS7_HOME, bayHref } from "./archaeology";
 import {
   ARMORIES_HOME,
   armoryArchive,
@@ -68,6 +69,8 @@ export default function Solaris7ArmoryPage() {
     { label: "In our games", value: armoryWords(row) },
   ];
   const types = armoryTypes(row);
+  // Designs of this armory whose page was never finished, and that we built a version of ourselves.
+  const ours = TEAM_SAMPLES.filter((spec) => spec.inspiredBy?.armory === row[0]);
   const built = groupFanUnits(armoryUnits(row[0]));
   return (
     <div className="sr-page ft-page">
@@ -110,6 +113,12 @@ export default function Solaris7ArmoryPage() {
           <ChassisList groups={built} noun="chassis" />
         </section>
       )}
+      {ours.map((spec) => (
+        <p key={spec.id}>
+          {`The ${spec.inspiredBy?.original ?? ""} was never finished here. We made our own version, the ${spec.name}: see `}
+          <Link to={FAN_TRO_HOME}>the Salvage Rights Archive Team&apos;s TRO</Link>.
+        </p>
+      ))}
       <section aria-labelledby="ft-armory-designs">
         <h2 id="ft-armory-designs">What is there</h2>
         <ul className="ft-key" aria-labelledby="ft-armory-designs">

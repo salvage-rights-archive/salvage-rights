@@ -614,9 +614,9 @@ export function convertVehicleSpecials(record: VehicleRecord, catalog: Catalog, 
     if (code !== undefined) artillery.set(code, (artillery.get(code) ?? 0) + 1);
   }
   for (const [code, n] of artillery) add(make(`ART${code}`, [String(n)]), `${String(n)} artillery weapon${n === 1 ? "" : "s"}`, ARTILLERY_CITE);
-  for (const n of [{ ids: ["mash-core-unit-is", "mash-core-unit-clan", "mash-added-theater-is", "mash-added-theater-clan"], code: "MASH" }]) {
-    if (hasAny(n.ids)) findings.push({ code: "mash", part: "MASH equipment", message: "The MASH ability's number is the operating theatres in the unit's specs, which our record does not hold; add MASH by hand.", cite: { book: "Alpha Strike Companion", page: 127, errata: "v1.6", checked: "page" } });
-  }
+  // The number is the operating theaters: the core unit has one, and each added theater is one more (TechManual p. 228).
+  const theaters = count(["mash-core-unit-is", "mash-core-unit-clan", "mash-added-theater-is", "mash-added-theater-clan"]);
+  if (theaters > 0) add(make("MASH", [String(theaters)]), `${String(theaters)} operating theater${theaters === 1 ? "" : "s"}`, { book: "Alpha Strike Companion", page: 127, errata: "v1.6", checked: "page" });
 
   const weapons = conversion.weapons as VehicleWeaponDamage | null;
   if (weapons) {

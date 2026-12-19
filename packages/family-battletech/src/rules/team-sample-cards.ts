@@ -959,5 +959,123 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
         }
       ]
     }
-  }
+  },
+  {
+    "id": "team-duke-duk-1sr",
+    "unitId": "duke-duk-1sr",
+    "mode": "",
+    "name": "Duke DUK-1SR",
+    "chassis": "Duke",
+    "model": "DUK-1SR",
+    "year": 3067,
+    "card": {
+      "type": "CV",
+      "size": 2,
+      "tmm": 2,
+      "move": [
+        {
+          "inches": 10,
+          "mode": "t"
+        }
+      ],
+      "role": "Striker",
+      "pv": 30,
+      "damage": {
+        "s": {
+          "value": 4
+        },
+        "m": {
+          "value": 3
+        },
+        "l": {
+          "value": 1
+        }
+      },
+      "ov": 0,
+      "armor": 5,
+      "structure": 3,
+      "specials": [
+        {
+          "code": "CASE",
+          "values": [],
+          "raw": "CASE"
+        },
+        {
+          "code": "PNT",
+          "values": [
+            "1"
+          ],
+          "raw": "PNT1"
+        },
+        {
+          "code": "TUR",
+          "values": [
+            "2",
+            "2",
+            "1"
+          ],
+          "raw": "TUR(2/2/1)",
+          "inner": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "team-mash-truck-mk-ivsr",
+    "unitId": "mash-truck-mk-ivsr",
+    "mode": "",
+    "name": "MASH Truck Mk-IVSR",
+    "chassis": "MASH Truck",
+    "model": "Mk-IVSR",
+    "year": 2750,
+    "card": {
+      "type": "CV",
+      "size": 2,
+      "tmm": 1,
+      "move": [
+        {
+          "inches": 8,
+          "mode": "w"
+        }
+      ],
+      "role": null,
+      "pv": 12,
+      "damage": {
+        "s": null,
+        "m": null,
+        "l": null
+      },
+      "ov": 0,
+      "armor": 4,
+      "structure": 3,
+      "specials": [
+        {
+          "code": "CT",
+          "values": [
+            "12"
+          ],
+          "raw": "CT12"
+        },
+        {
+          "code": "ENE",
+          "values": [],
+          "raw": "ENE"
+        },
+        {
+          "code": "IT",
+          "values": [
+            "4"
+          ],
+          "raw": "IT4"
+        },
+        {
+          "code": "MASH",
+          "values": [
+            "4"
+          ],
+          "raw": "MASH4"
+        }
+      ]
+    }
+  },
 ];

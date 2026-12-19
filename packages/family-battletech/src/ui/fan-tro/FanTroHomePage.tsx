@@ -368,6 +368,13 @@ function UnitEntry({ unit }: { unit: FanTroUnit }) {
           </p>
         );
       })}
+      {unit.source !== undefined && (
+        <p className="ft-links">
+          <a className="bt-button bt-button--secondary" href={unit.source.url} target="_blank" rel="noreferrer">
+            {unit.source.label}
+          </a>
+        </p>
+      )}
       <Fields fields={unit.fields} />
       {unit.sections?.map((section) => (
         <section key={section.heading} className="ft-unit__section">

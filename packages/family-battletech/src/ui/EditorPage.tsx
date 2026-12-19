@@ -477,7 +477,7 @@ function EditorLoader() {
               const record = teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as MechRecord;
               setLoaded({ state: "ready", storage, catalog, doc: withLevel(record, catalog), unsaved: true });
             } else {
-              const armory = await solaris7MechOf(id, DEFAULT_EDITION, catalog);
+              const armory = await solaris7MechOf(id, catalog);
               if (!live) return;
               setLoaded(armory === undefined ? { state: "missing" } : { state: "ready", storage, catalog, doc: withLevel(armory, catalog), unsaved: true });
             }

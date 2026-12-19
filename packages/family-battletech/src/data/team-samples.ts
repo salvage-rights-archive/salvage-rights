@@ -38,6 +38,9 @@ export interface TeamSampleBase {
   sheetNote?: string;
   /** A second-mode record of a unit built once (as a 'Mech): the id of that build, whose sheet the unit is played on in every mode. Its weight is the build's. */
   modeSheetOf?: string;
+  /** Our own version of a fan design whose original was never finished: what we took it from, printed on the sheet and the card, its archived page, and the
+   * Solaris7 armory (data/solaris7-armories.ts) that listed it, whose page then links here. */
+  inspiredBy?: { readonly text: string; readonly original: string; readonly url: string; readonly armory: string };
 }
 
 export interface TeamMechSpec extends TeamSampleBase {
@@ -66,6 +69,8 @@ export interface TeamVehicleSpec extends TeamSampleBase {
   heatSinks?: number;
   crew?: number;
   turret: boolean;
+  /** Standard where none is named. */
+  armorType?: string;
   armorTons: number;
   armor: Readonly<Record<string, number>>;
   mounts: readonly VehiclePlaced[];
@@ -266,6 +271,32 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
     mounts: [
       ["medium-laser-is", "t"], ["medium-laser-is", "t"], ["srm-4-is", "f"], ["lrm-5-is", "f"],
       ["ammo-srm-4-is", "body", 1], ["ammo-lrm-5-is", "body", 1], [GEAR, "body", 5],
+    ],
+  },
+  // ---- Duke DUK-1SR: tracked medium tank, 55 tons, our version of Tigershark's unfinished Duke 01 ------------
+  {
+    family: "vehicle", id: "team-duke-duk-1sr", unitId: "duke-duk-1sr", mode: "", name: "Duke DUK-1SR", chassis: "Duke", model: "DUK-1SR",
+    tons: 55, year: 3067, recordSheet: true,
+    sheetNote: "Our own version of the Duke 01 by Tigershark, from the old Solaris7 site. The original gives its tonnage, XL engine, speed, ferro-fibrous armor and first four weapons, and says two more weapons were to come. The two Streak SRM 4s, the ammunition, CASE, heat sinks, turret and armor values are ours. Built by the current rules.",
+    inspiredBy: { text: "Our own version by the current rules, inspired by the Duke 01 by Tigershark (Solaris7, 2 June 2007), which was never finished.", original: "Duke 01", url: "https://web.archive.org/web/20071012003201/http://www.solaris7.com/TRO/Vehicle/VehicleInfo.asp?ID=1241", armory: "new-1418" },
+    motive: "tracked", cruise: 5, engine: "xl", heatSinks: 19, turret: true, armorType: "ferro-fibrous", armorTons: 9,
+    armor: { f: 44, l: 30, r: 30, b: 22, t: 35 },
+    mounts: [
+      ["er-large-laser-is", "t"], ["er-medium-laser-is", "t"], ["small-pulse-laser-is", "f"], ["machine-gun-is", "f"], ["streak-srm-4-is", "f"], ["streak-srm-4-is", "f"],
+      ["ammo-streak-srm-4-is", "body", 1], ["ammo-machine-gun-half-is", "body", 0.5], ["case-is", "body"],
+    ],
+  },
+  // ---- MASH Truck Mk-IVSR: wheeled field hospital, 51 tons, our version of ammoman's unfinished MASH truck Mk-IV ----
+  {
+    family: "vehicle", id: "team-mash-truck-mk-ivsr", unitId: "mash-truck-mk-ivsr", mode: "", name: "MASH Truck Mk-IVSR", chassis: "MASH Truck", model: "Mk-IVSR",
+    tons: 51, year: 2750, recordSheet: true,
+    sheetNote: "Our own version of the MASH truck Mk-IV by ammoman, from the old Solaris7 site. The original gives 51 tons, wheels, the year 2750, no weapons, a slow speed and its job. The engine, armor, theaters, compartment and cargo are ours. It calls the truck Clan, but there were no Clans in 2750, so ours is Inner Sphere. Built by the current rules.",
+    inspiredBy: { text: "Our own version by the current rules, inspired by the MASH truck Mk-IV by ammoman (Solaris7, 31 January 2005), which was never finished.", original: "MASH truck Mk-IV", url: "https://web.archive.org/web/20050215102603/http://solaris7.com:80/TRO/Vehicle/VehicleInfo.asp?ID=530", armory: "new-1058" },
+    motive: "wheeled", cruise: 4, engine: "standard", turret: false, armorTons: 8,
+    armor: { f: 40, l: 32, r: 32, b: 24 },
+    mounts: [
+      ["mash-core-unit-is", "b"], ["mash-added-theater-is", "b"], ["mash-added-theater-is", "b"], ["mash-added-theater-is", "b"],
+      ["paramedic-equipment-is", "body"], ["paramedic-equipment-is", "body"], ["compartment-infantry-is", "body", 4], ["cargo-standard-is", "body", 12],
     ],
   },
 ];

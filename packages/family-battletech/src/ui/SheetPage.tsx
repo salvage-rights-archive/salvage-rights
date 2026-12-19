@@ -75,7 +75,7 @@ function SheetLoader() {
           else if (spec?.family === "mech") setLoaded({ state: "ready", catalog, record: homebrewDesignOf(id, DEFAULT_EDITION, catalog) as MechRecord });
           else if (team?.family === "mech" && team.recordSheet === true) setLoaded({ state: "ready", catalog, record: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as MechRecord });
           else {
-            const record = await solaris7MechOf(id, DEFAULT_EDITION, catalog);
+            const record = await solaris7MechOf(id, catalog);
             if (!live) return;
             setLoaded(record === undefined ? { state: "missing" } : { state: "ready", catalog, record });
           }

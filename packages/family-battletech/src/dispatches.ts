@@ -8,6 +8,18 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-19",
     kind: "added",
+    title: "Two rebuilt vehicles: the Duke and the MASH Truck",
+    text: "Two vehicle pages on the old Solaris7 site were never finished: the Duke 01 by Tigershark and the MASH truck Mk-IV by ammoman. Enough was there to go on, so we built our own versions. The Duke DUK-1SR is a 55-ton tank with an ER large laser, and the MASH Truck Mk-IVSR is a 51-ton unarmed field hospital. They are in the Salvage Rights Archive Team's TRO under Rebuilt designs, for Classic and Alpha Strike. Each entry says what came from the old page and what is ours, and links to the page. A vehicle with a MASH unit now gets the MASH ability on its converted Alpha Strike card too.",
+  },
+  {
+    date: "2026-12-19",
+    kind: "patched",
+    title: "Solaris7: the armories' 'Mechs open under the rules they were built for",
+    text: "We had built every 'Mech from the old Solaris7 armories by the current rules, but most of them were designed by the BattleTech Master Rules, Revised. Of 818 units, 629 now open under that book and 189 under the current rules. The Battle Value a page prints, the program that made the design and the rules checks told us which. A note on each says when it was posted, where we know, and which rules it uses. Most of the designs we had taken one armor point from have it back: they were right all along. Units you have already saved do not change; open the design again to get the new version. Three more designs now fit and are added.",
+  },
+  {
+    date: "2026-12-19",
+    kind: "added",
     title: "Solaris7: 70 vehicles from the old armories are playable",
     text: "The players' own vehicles from the old Solaris7 armories now follow their 'Mechs. We have built 70 of the 72 designs whose pages were saved, 112 units with their configurations: tanks, hovercraft, VTOLs, boats, a drone and a submarine. All are in Classic, and all but eight have an Alpha Strike card. Find them under All fan units in the Fan TROs, in the fan-made list on the Alpha Strike home page, and on their armories' pages. The pages date from 2004 to 2014, and most of the designs were made by the BattleTech Master Rules, Revised, so each opens under the book it was made for. Of the 74 units whose page prints a Battle Value, 50 then match it. A note on each unit names its designer and its book, and tells you what we corrected and when a design breaks a rule. A few needed more: the list of armories has our write-up of three fan-made items and an \"as designed\" rule for one submarine that is over its weight. The vehicle editor also has fractional accounting now, from Maximum Tech, for vehicles under Master Rules, Revised. Two designs stay out because their pages were never finished: the Duke 01 and the MASH truck Mk-IV. Fighters, ships and battle armor are not built yet.",
   },
