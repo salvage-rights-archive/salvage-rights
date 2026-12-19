@@ -1,0 +1,133 @@
+SOURCE: https://btchile.blogspot.com/2012/09/arboles-en-miniatura-enrollado-pintado.html
+LIVE FETCH: 20261219013426 UTC
+FILE: pages/btchile/btchile_arboles-en-miniatura-enrollado-pintado_20261219.html
+TITLE: Arboles en miniatura - Enrollado, pintado y postura
+
+Classic Battletech Chile
+domingo, 30 de septiembre de 2012
+Arboles en miniatura - Enrollado, pintado y postura
+Hola a todos!
+Hoy veremos los primeros pasos en nuestro árbol. En este tutoríal veremos uno solo, hecho con un material que ya conocemos: el cable de cobre. Esta cable es muy barato, fácil de encontrar y mucho mas fácil de trabajar.
+Algo interesante es que varios de los procesos requieren tiempo de secado, por lo que pueden hacer 5 o 6 en paralelo sin ningún problema. Partamos...
+1) Materiales
+En la actualidad, existen varios tipos de cables: para teléfono, para 110 - 220 VAC (Volts, corriente alterna), cables de red, de audio, fibra óptica, etc. Estos cables se usan para la transmisión de poder, señales análogas e incluso información digitales, como son la ramificación eléctrica de una casa, las señales de voz de un teléfono de red fija o los mismos cables que conectan nuestro computador al virulento internet. De los ejemplos anteriores, todos, salvo la fibra óptica, están hechos principalmente de cobre.
+|
+Cable que encontré botado en la calle. |
+Lo que ustedes necesitaran es simplemente cable de transmisión de corriente de múltiples hebras. Estos salen unos 300 pesos el metro en el Easy y pueden pillar de diferentes grosores. El grosor solo aumentara la cantidad de hebras, pero seguirán siendo las mismas. También pueden encontrarlo en desarmadurías de autos, basureros o hasta robárselo a algún vecino maldito que se haya colgado del TV cable: Karma is a bitch!
+Para el cable necesitarán un alicate cortante y algo para pelar el cable y no, no me refiero a ningún panelista de SQP ni alguien con quien criticar a VTR. Pueden usar desde pelacables profecionales, el mismo alicate cortante, cuchillos cartoneros, los dientes, etc ( Ojo con los dientes , pueden pelarse un pedazo de una paleta como me paso a mi. Podríamos decir que tengo un pelacables natural. Evitare fotos al respecto a no ser que sean necesarias en alguna otra entrada del blog)
+También necesitaremos cola fría . Sale unos 1.000 pesos en Lapiz Lopez en frascos chicos faciles de manipular. Esto será útil para corregir unos detalles propios del enrollado. Con esto, un pincel y un vaso de agua servirán para aplicar la cola fría. Yo usare un pincel Artel número 6. Pronto haré un tutoríal sobre los pinceles en Chile y dejenme adelantarles que, por experiencia, los pinceles Artel están muy subvalorados y son muy buenos, con una excelente relación precio/calidad. El pincel que uso me costó 290 pesos en una librería genérica en Quilpué (Librería Titín, para los que la conozcan)
+Otra cosa mas que necesitarán, a no ser que estén haciendo arboles para una maqueta, necesitaran un lugar donde ponerlo . Pueden usar una moneda vieja , un pedazo de cartón piedra , un trozo de madera o una golilla . Yo usaré una moneda vieja de 5 pesos que saldría unos, eh... 5 pesos.
+Para el tronco necesitaremos alguna pintura . No vamos a especificar marca, color ni tipo para este momento.  Por lo pronto, quedémonos con algún "color tronco" que ustedes encuentren adecuado. Personalmente, usaré pintura acrílica por su secado rápido, bajo costo y gran variedad de colores. Específicamente, usare un Palmer color café ( coffee , como la bebida y el personaje de The Green Mile, pero con dos 'e'.). Para efectos prácticos, pueden hasta usar tempera común y corriente. Si tienen hijos chicos, es muy probable que tengan tempera. Yo no tengo hijos, a si que lamentablemente tube que invertir unos 800 pesos en comprar un frasco de pintura.
+Finalmente, para pegar el árbol a la base, cualquier pegamento fuerte puede servir. Personalmente, prefiero usar resina de dos partes , como el Poxipol. Sale unos 1.500 pesos en el Homecenter en formato de 16 gramos y la encuentran, generalmente, al lado de las pilas y revistas en las cajas. También pueden usar silicona caliente , pero eviten pegamentos muy flexibles como el Agorex o la misma cola fría aunque son bienvenidos a experimentar con estos. Eviten a toda costa los pegamentos de contacto como el cianoacrilato, mas conocido como La Gotita. Hablaremos de pegamentos en otra sección del blog.
+En resumen :
+Cable
+Alicate cortante
+Pelacables (puede ser el mismo alicate cortante)
+Cola fría
+Pincel
+Vaso con agua (para dejar el pincel)
+Base
+Pegamento fuerte rígido
+Pintura "color tronco"
+2) Preparación
+El árbol que vamos a hacer será de unos 5 centímetros de alto. No nos basaremos en ningún árbol existente para que sea una sorpresa cuando termine, aunque esto no priva la posibilidad de que ustedes intenten uno con un patrón predeterminado. Ya verán que la diferencia entre hacer uno al lote contra uno conocido no es mucha. Solo es importante estar al tanto de la escala (lo vimos en la entrada anterior del blog!)
+Vamos a partir por quitarle el recubrimiento plástico al cable y cortar segmentos de unos 7 centímetros. Generalmente me gusta trabajar con un par de centímetros mas que el tamaño que queremos, total, podemos cortar lo que sobre. También les recomiendo mucho que pelen el cable primero antes de cortarlo. Pelar cables de 7 centímetros puede ser un forro mas o menos (vieron lo que hice... pelar cables, es un forro... eh? alguien?). También, no sean muy drásticos pelando el cable o se podría deprimir y enojar. Sean buenos con el. El cable los quiere, quiéranlo de vuelta.
+|
+7 grupos de cables. Nótese que igual están disparejos |
+Pueden cortar tantos segmentos como quieran. No es necesario ser exacto: si cortan segmentos de 6,5 o 7,5 centímetros... da lo mismo! Le dará un toque adicional de aleatoriedad! Yo trabajaré con 7 segmentos por que se me dio la gana. En un principio fueron 8, pero un grupo se me cayó al suelo y deje la cagada, a si que ignoraremos ese grupo, y trabajaré con 7.
+3) Manos al árbol o Manos a la obra
+Vamos a partir juntando todos los alambres de cobre, tratando de alinearlos a la base, y enrollaremos un segmento cercano a ella. Dejaremos de 0,5 a 1 centímetro al aire. Esta parte será nuestra base del árbol y lo que enrollemos será nuestro tronco principal. Como se pueden dar cuenta, mientras mas hebras de cobre tengamos, mas grueso será el tronco principal. Tengan eso en cuenta a la hora de "diseñar" un árbol. También, tengamos cuidado de enrollar de manera firme y compacta para que nuestro intento de árbol no se desarme en el proceso
+|
+OJO! La base tiene hebras sueltas! |
+Una vez que tengan el tronco firme, separaremos el montón de hebras en dos grupos y enrollaremos estas de forma independiente. Es importante que aprieten bien la base de esta nueva separación para que se mantenga compacto. No es importante que separen justo la mitad. Es mas, lo mejor es siempre dejar una mitad mas grande que la otra. Dará un aspecto mas natural. Enrollen un segmento no tan largo.
+Cuando tengan ambos grupos separados y enrollados, vuelvan a separar en dos (o por que no tres o cuatro?) grupos de hebras y vuelvan a enrollar de manera firme y compacta. Nótese como los grupos de hebras se van haciendo cada vez mas angostos y empiezan a seguir senderos casi aleatorios. Esto es bueno! Sigan así hasta que tengan grupos de dos o 3 hebras solamente. Nuevamente, si se quedan cortos con un montón de hebras, da lo mismo! La naturaleza nos creó a nosotros, a si que bien puede crear arboles imperfectos también!
+Cuando terminen, abran bien la base y estas serán las raíces que sobre salen del suelo. Les dejo una secuencia de fotos del proceso de enrollado.
+|
+Separado en dos |
+|
+|
+|
+|
+|
+|
+|
+Separado en cuatro |
+|
+|
+|
+Una mitad lista |
+|
+|
+Terminado de enrollar con la base abierta. Use una moneda para sostenerlo |
+|
+|
+Es importante que consideren que un árbol crece en un mundo tridimensional. Abran ramas hacia arriba, abajo, izquierda, derecha, adelante y atrás. No construyan un árbol plano ya que verá muy artificial. Si encuentran que quedó muy grande, pueden "podarlo" con el alicate cortante.
+Una variante que pueden hacer, una vez que tengan el cuerpo listo, es soldarle directamente otras ramas. Personalmente, me gusta hacer los arboles de una. Preocupense de usar pasta de soldar de manera que el estaño fluya y no se apelotone.
+4) Fijarlo a la base
+En este momento, pueden fijarlo al suelo, enterrarlo en plumavit (sin abrirle la base, dejándola como una punta), ponerlo en alguna base, etc... En mi caso, lo fijaré a una moneda antigua. (Numismáticos, no se preocupen! Son monedas muy gastadas y que no están en condición de coleccionar. Relájense!).
+|
+Base con resina sobre 5 pesos del 1977 |
+Para fijarlo, como vimos en la sección de materiales, pueden usar resina de dos partes como el Poxipol. Pueden usar también silicona o pueden intentar directamente con cola fría o Agorex. No lo recomiendo, pero pueden intentarlo
+Yo trabajaré con resina, así que pondré un poco de ambas partes en un costado y las mezclaré bien para que quede homogéneo con un palito de fósforo. Luego, pongo un poco sobre la moneda, pongo el árbol encima y, con el fósforo, distribuyo la resina para que cubra de forma suave y no muy gruesa. Si el árbol se cae hacia un costado, afírmenlo sin tocar la resina. Se demorara 10 minutos en curar, pero al minuto ya tendrá suficiente rigidez para que se cure por su cuenta. Un minuto de paciencia...
+Una cosa práctica es hacer un poco mas resina de lo que necesitan o deja un poco de pegamento en un costado. Usen esta muestra para ver si el pegamento secó o no. Con eso evitan meter los dedos al pegamento fresco en la base del árbol y terminar con "telarañas". Vuelvo en 10 minutos mientras la resina se cura...
+...
+...Una vez que la base esta seca, les recomiendo que tomen el árbol y lo "peinen" moviendo las ramas y posicionándolas de manera que se vea realista, casi como un árbol seco, pero echo de cobre.
+5) Recubrimiento
+Cuando estén satisfechos con la posición de las ramas, vamos a usar cola fría común y corriente y se la vamos a pasar al árbol usando un pincel. Tengan listo un vaso con agua para la sed y para dejar el pincel una ves que terminen. No es recomendable que sigan tomando de ese vaso una vez que dejen el pincel con cola fría dentro.
+El objetivo no es tanto darle mayor rigidez, sino cortar (nuevamente, de manera casi aleatoria) la veta del cobre enrollado. Ningún árbol tiene una corteza así, por lo que la cola fría es ideal para esconder esto. No es necesario cubrirlo completamente y que parezca un tubo de plástico blanco. Esta bien dejar un par de vetas del cobre expuestas.
+Al aplicarlo, eviten dejar goterones de cola fría en las puntas. Si quieren, pueden empapar el pincel en agua antes de aplicar la cola fría. Esto hará que la cola fría fluya mas facilmente.
+|
+Satisfecho con la pose |
+|
+Cubierto de cola fría. Eviten goterones! |
+Algo simpático que pueden hacer es dejar cavidades en la parte baja del árbol, como madrigueras. Si ven bien en su próxima caminata por el Jardín Botánico, los arboles tienen recovecos donde se esconden animalitos. Le da un toque.
+Algo con lo que pueden experimentar, idealmente para escalas mayores y de mayor detalle, es usar pasta de muro en vez de cola fría. Para escalas chicas como 1:200 o 1:500, la cola fría es suficiente. Pero si van a algo como 1:100 o 1:50 (pensándolo bien, con harta paciencia podrían hacer hasta un bonsái así, por lo que 1:1 es viable), la pasta de muro les da la posibilidad de tallar la veta de la corteza y que se vea mas realista aun. No he trabajado con esto aún pero, en caso de que me anime, haré algunos experimentos y les diré como me fue mas adelante.
+Dejamos secar la cola fría un par de horas y, cuando esté listo, pasamos a la siguiente etapa.
+6) Pintado
+No usaremos ninguna técnica especial. Simplemente pintaremos de forma plana y sin efectos. Como siempre, esto no limita a que ustedes prueben conceptos mas complejos en función de algún modelo que ustedes ya tengan considerado.
+Yo pintaré el árbol con mi anterior pincel Artel número 6 con pintura acrílica que les mencioné antes mezclada con un poco de agua. Digamos unas 4 gotas de pintura por cada 2 de agua. Si encuentran que es muy densa, sientanse en libertad de agregar un poco mas de agua o, por el contrario, mas pintura si la encuentran muy aguada.
+|
+Pincel, árbol y pintura lista (tengo que limpiar mi paleta, lo sé...) |
+A medida que pinten, miren el árbol desde diferentes ángulos para asegurarse de que quede completamente pintado. Es fácil pasar por alto alguna rama.
+Otra observación es que no es necesario ser parejo con la pintura. Si quedan lugares con mas pintura y otros con menos, les dará un toque mas aleatorio y, por ende, mas natural.
+Mientras pinten, puede que el pincel se ponga agresivo y empiece a torcer las ramas mas delicadas. De ser así, no se preocupen. Cuando se seque, pueden volver corregir esto.
+|
+Arbolito en proceso |
+Una vez que tengan pintado, terminarán con algo como esto. Dejen secar unos minutos (u horas, si usaron pintura en base a esmaltes) y estamos listos para pasar a la segunda parte del tutorial. Un tanto mas artesanal, pero bastante interesante.
+Nos llevamos el arbolito a la tercera parte: Volumen y cuerpo
+Saludos a todos!
+Buda
+Publicado por
+Unknown
+en
+21:06
+Enviar por correo electrónico Escribe un blog Compartir en X Compartir con Facebook Compartir en Pinterest
+Etiquetas:
+Arboles
+No hay comentarios:
+Publicar un comentario
+Entrada más reciente
+Entrada antigua
+Inicio
+Suscribirse a:
+Enviar comentarios (Atom)
+Archivo del blog
+▼
+2012
+(5)
+▼
+septiembre
+(4)
+Inicio
+Arboles en miniatura - Intro
+Arboles en miniatura - Que es un árbol? Naturaleza...
+Arboles en miniatura - Enrollado, pintado y postura
+►
+octubre
+(1)
+Datos personales
+Unknown
+Ver todo mi perfil
+|
+|
+Tema Fantástico, S.A.. Con la tecnología de Blogger .

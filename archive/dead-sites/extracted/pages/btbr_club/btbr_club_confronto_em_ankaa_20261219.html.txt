@@ -1,0 +1,112 @@
+SOURCE: https://btbr.club/confronto-em-ankaa/
+WAYBACK CAPTURE: 20260516050206
+FILE: pages/btbr_club/btbr_club_confronto_em_ankaa_20261219.html
+TITLE: Confronto em Ankaa
+
+Skip to content
+Battletech Brasil
+Comunidade Brasileira de Battletech
+Início
+Comece aqui
+Campanhas
+Campanha Battletech Histórias
+Página Inicial
+O que é?
+Regras
+Prelúdio
+Posts
+Capítulos e Missões
+Cronologia
+[Campanha] Batalha de Tukayyid
+Regras Batalha de Tukayyid
+Tilhas Batalha de Tukayyid
+Inscrições
+A conquista de Ankaa
+Battletech em Português (pt-BR)
+Search for:
+Home
+Battletech
+Confronto em Ankaa
+Confronto em Ankaa
+glebeduarte
+21/09/2025
+Battletech
+Cenários e Missões
+BattleTech
+Missões
+Local: Ankaa, Setor de Nan Zhou (Dois Mapas de Deserto lado a lado)
+Era: Pós-Operação RAT/Guerra de 3039 (c. 3039-3049)
+I. Narrativa (O Inferno de Ankaa)
+Ankaa, outrora conhecida como a “joia da Terran Hegemony”, é agora uma terra desolada, onde as temperaturas equatoriais atingem regularmente 65° Celsius. Após a Quarta Guerra de Sucessão, o planeta caiu sob a esfera de influência da Comunidade Federada (Davion), liderada pelo Marechal-Presidente Said Ma’lak. Para consolidar o novo regime e explorar as vastas reservas minerais do planeta, a Comunidade Federada estabeleceu infraestruturas críticas.
+A Guarda Ma’lak (Lança B) está defendendo um Posto Avançado de Comunicações (PAC) vital, que coordena a segurança das minas e dos assentamentos circundantes. A Confederação Capellana, humilhada pela derrota na Guerra de 3039 e determinada a minar a presença Davion, contratou a lança mercenária “Cobras do Deserto” (Lança A) para uma incursão de sabotagem. A missão dos mercenários é destruir o PAC para desorganizar a comunicação da Guarda Ma’lak, forçando-os a lutar cegos sob o sol escaldante de Ankaa.
+II. Configuração do Jogo (Ajustado para BattleTech Clássico)
+Área de Jogo: Dois mapas de deserto lado a lado.
+Objetivo do Mapa: Coloque um marcador de Edifício/Posição Fixa (o PAC) no hexágono central da área de jogo.
+Posto Avançado de Comunicações (PAC): Esta é uma Estrutura Enrijecida (Hardened Building) [CH] com Fator de Construção (CF) de 50 pontos .
+O PAC é um alvo imóvel. Ataques contra ele têm um modificador de Número Alvo de –4 .
+Habilidade dos Pilotos: Todas as unidades são consideradas regulares.
+Lança A Comandante (BattleMaster) e Lança B Comandante (Awesome) usam Artilharia 3 / Pilotagem 4 .
+Todas as outras unidades usam Artilharia 4 / Pilotagem 5 .
+Zonas de Desembarque (Deployment Zones):
+Lança A (Atacante – Cobras do Deserto): Escolhe uma borda curta como Borda Base. Desembarca em até 4 hexágonos da Borda Base.
+Lança B (Defensor – Guarda Ma’lak): Utiliza a borda curta oposta como Borda Base. Desembarca em até 6 hexágonos da Borda Base.
+III. Forças
+Lança A: Cobras do Deserto (Mercenários)
+Unidade | Classe | Função de Combate | Piloto / Artilharia / Pilotagem |
+Locust | Leve | Batedor (Scout) | 4 / 5 |
+Wolverine | Médio | Atacante (Striker) | 4 / 5 |
+Catapult | Pesado | Suporte de Fogo (Fire Support) | 4 / 5 |
+BattleMaster | Assalto | Comandante/Linha | 3 / 4 (Comandante) |
+Lança B: Guarda Ma’lak (Comunidade Federada)
+Unidade | Classe | Função de Combate | Piloto / Artilharia / Pilotagem |
+Commando | Leve | Emboscador (Ambusher) | 4 / 5 |
+Shadow Hawk | Médio | Escaramuça (Skirmisher) | 4 / 5 |
+Thunderbolt | Pesado | Lutador (Brawler) | 4 / 5 |
+Awesome | Assalto | Comandante/Suporte | 3 / 4 (Comandante) |
+IV. Regras Especiais
+Duração do Jogo: O cenário termina após a Fase Final do Turno 8 .
+Temperaturas Extremas (60°C): Devido ao clima extremo de Ankaa, todos os BattleMechs adicionam 1 Ponto de Calor (Heat Point) extra na Fase de Calor de cada turno, antes de resolverem o calor gerado pelas armas.
+Retirada Forçada (Dano Incapacitante): Se um Mech sofrer dano incapacitante (quatro ou mais pontos de dano ao MechWarrior; destruição de todos os slots de sensor; giroscópio e motor críticos; dois acertos críticos no motor; destruição de um torso lateral; ou dano à estrutura interna em três ou mais membros/dois ou mais locais do torso), ele deve se mover em direção à sua Borda Base para se retirar. Se sair do mapa, é considerado aleijado/destruído.
+V. Condições de Vitória (Objetivos)
+O lado que acumular mais Pontos de Vitória (PV) até o final do Turno 8, ou antes, se um lado for aniquilado, vence.
+Objetivo | Lança A (Atacante) – Cobras do Deserto | Lança B (Defensor) – Guarda Ma’lak | Pontos de Vitória (PV) |
+Neutralizar o PAC | Destruir o Edifício Enrijecido (CF 50). | O PAC sobrevive ao final do Turno 8 (CF > 0). | 200 PV |
+Cortar a Cabeça | Destruir ou Aleijar o Awesome (Comandante da Lança B). | Destruir ou Aleijar o BattleMaster (Comandante da Lança A) | 150 PV |
+Blitzkrieg / Segurar a Linha | Destruir ou Aleijar pelo menos 75% da força inimiga (3 unidades). | Destruir ou Aleijar pelo menos 50% da força inimiga (2 unidades) E ter pelo menos 50% de sua força remanescente no mapa ao final do Turno 8 (2 unidades). | 300 PV |
+glebeduarte
+Battletech
+Encontro Capixaba de Battletech – Mech Bay ES
+21/03/2026
+No dia 21/03/2026, a cena capixaba de BattleTech ganhou um marco: nasceu o Mech Bay ES, encontro presencial realizado na Taverna Geek, em Vitória/ES, com a presença de Pablo Ofrante, Alex Fuzari e Rosemberg Alves. A proposta foi simples e poderosa: colocar BattleTech na mesa, abrir espaço para curiosos e iniciar, de forma organizada, um […]
+veja mais
+Battletech
+Cenários e Missões
+Lore
+Sem Categoria
+Ecos no Lamento de Sísifo
+15/03/2026
+Olá MechWarriors, sejam todos bem-vindos. Hoje trazemos um evento único — e histórico — porque ele marca o instante em que a Esfera Interior percebeu que existia algo além de todas as guerras que ela já conhecia. Sim, estamos falando do primeiro confronto real entre duas forças que se tornariam lendárias e temidas por toda […]
+veja mais
+Alpha Strike
+Battletech
+Cenários e Missões
+O Crepúsculo de Metal em Ankaa
+08/01/2026
+Narrativa O ar em Ankaa não é apenas quente; ele tem gosto de cobre e poeira radioativa. A 65°C na sombra das torres brutalistas deixadas pela ocupação original, o horizonte treme em uma miragem constante. O Major Julian, da vanguarda dos Sóis Federados, ajustou os filtros de seu neurohelmet enquanto seu Marauder avançava pesadamente pelas […]
+veja mais
+Categorias
+Alpha Strike
+Battletech
+Cenários e Missões
+Conto
+Ferramentas
+Lore
+Materiais
+Regras
+Sem Categoria
+Encontro Capixaba de Battletech – Mech Bay ES
+Ecos no Lamento de Sísifo
+O Crepúsculo de Metal em Ankaa
+Especial de Natal 2025
+O ESTRANGULAMENTO DE HIGHLANDER
+Comunidade Brasileira de Battletech

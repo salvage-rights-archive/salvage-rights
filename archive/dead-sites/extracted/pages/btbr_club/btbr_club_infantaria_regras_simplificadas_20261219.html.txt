@@ -1,0 +1,107 @@
+SOURCE: https://btbr.club/infantaria-regras-simplificadas/
+WAYBACK CAPTURE: 20250318161513
+FILE: pages/btbr_club/btbr_club_infantaria_regras_simplificadas_20261219.html
+TITLE: Infantaria – regras simplificadas
+
+Skip to content
+Battletech Brasil
+Comunidade Brasileira de Battletech
+Início
+Comece aqui
+Campanhas
+Campanha Battletech Histórias
+Página Inicial
+O que é?
+Regras
+Prelúdio
+Posts
+Capítulos e Missões
+Cronologia
+[Campanha] Batalha de Tukayyid
+Regras Batalha de Tukayyid
+Tilhas Batalha de Tukayyid
+Inscrições
+A conquista de Ankaa
+Quiz
+Search for:
+Home
+Regras
+Infantaria – regras simplificadas
+Infantaria – regras simplificadas
+10/12/2021
+Battletech
+Regras
+Equipados apenas com armas leves,as unidades de infantaria se atrevem a desafiar os Mechs em ataques suicidas à queima-roupa. Organizados em grupos de 28 homens, armados com metralhadoras e bazucas, e totalmente desprotegidos das armas dos Mechs, só resta a infantaria buscar proteção no terreno ao seu redor, principalmente florestas e edifícios, de onde preparam emboscadas para seus inimigos.
+Unidades de infantaria podem ser representadas por pedaços de cartolina recortada, com desenhos apropriados ou miniaturas diversas que representem os soldados em escala aproximada.
+Para efeitos de balanceamento de cenários considere que uma unidade de infantaria equivale a um Mech de 10 toneladas.
+Movimento
+Uma unidade de infantaria dispõe de apenas 1 PM por turno, e pode se mover em qualquer direção a menos que esteja bloqueada pelo terreno. Infantaria não é capaz de atressar Água em nível 1 ou mais ou de subir elevações com mais de 1 nível. Porém, infantaria pode entrar normalmente em edifícios sem nenhuma penalidade.
+Infantaria pode ser transportada por qualquer veículo com pelo menos 3 toneladas de espaço no compartimento de carga. Desembarcar ou embarcar, custa 1 PM ao veículo. Uma infantaria que desembarque no turno não pode atirar no mesmo turno. Enquanto embarcadas, as infantarias não podem atirar e são destruídas se o veículo em que estão for destruído.
+Independente quem tenha a ganho a iniciativa no turno, sempre mova todas as infantarias antes dos Battlemechs e veículos, sendo primeiro o jogador que perdeu a iniciatiava e depois o que ganhou.
+Combate
+Unidades seguem as mesmas regras e modificadores do mechs, exceto por não sofrem modificador de tiro ao se mover – ou seja, mesmo se movendo um hexágono, a infantaria não adiciona +1 no número para acertar.
+Os Números Base para Acertar são baseados no pequeno alcance das armas de infantaria:
+Dist. em hex : | Nº Base p/ acertar: |
+0 | 2 |
+1 | 4 |
+2 | 6 |
+3 | 8 |
+Cada unidade de infantaria provoca 10 pontos de dano, divididos em dois grupos de 5 pontos que que devem ser rolados separadamente para determinar a localização do dano.
+As metralhadoras usadas pelos Mechs e veículos são armas especializadas no combate à infantaria. Sempre que uma metralhadora atingir uma unidade de infantaria role 2d6 para definir quantos pontos de dano foram causados. Lança-chamas (flamers) são ainda mais mortíferos, causando 4d6 de dano!
+Por outro lado, as demais armas usadas pelos BattleMechs e veículos são muito pouco eficientes contra infantaria. Reduza o dano de cada outra arma a 1! Ou seja, não importa se é um AC/20 ou um Laser Médio, o dano causado é sempre 1. Misseis de curto alcance causam 1 de dano por míssel que atinge o alvo. Mísseis de longo alcance causam 1 ponto de dano por  cluster  de dano (ou seja, se um LRM10 atinge com dois grupo de dano:  5 e 3, ele causa 1 e 1 de dano).
+Para cada ponto de dano que uma unidade de infantaria sofrer, um soldado é eliminado e o dano que a infantaria pode causar também é reduzido proporcionalmente, conforme a tabela abaixo:
+homens | 28 | 27 | 26 | 25 | 24 | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 |
+dano | 10 | 9 | 9 | 8 | 8 | 8 | 7 | 7 | 7 | 6 | 6 | 6 | 5 | 5 | 5 | 4 | 4 | 4 | 3 | 3 | 3 | 2 | 2 | 2 | 1 | 1 | 1 | 1 |
+Ao totalizar 28 pontos de dano sofrido, a unidade de infantaria foi eliminada e deve ser retirada do mapa.
+Infantaria em edifícios
+Infantaria atira normalmente de dentro de edifícios e é parcialmente protegida por eles. Sempre que o edifício for atingido, apenas metade do dano é aplicado diretamente à unidade de infantaria (e esta não pode ser atingida diretamente enquanto estiver dentro do edifício).
+glebeduarte
+Deixe um comentário Cancelar resposta
+O seu endereço de e-mail não será publicado. Campos obrigatórios são marcados com *
+Comentário *
+Nome *
+E-mail *
+Site
+Salvar meus dados neste navegador para a próxima vez que eu comentar.
+Δ
+Battletech
+Cenários e Missões
+Especial de Natal 2024
+16/12/2024
+Operação Estrela de Natal Missão O Bom Velhinho Companhia Mercenária Grinch – Defensor [Jogadores] Companhia Mercenária Red-Nosed Reindeer – Atacante [IA MegaMek] ou [Jogadores adversários] Situação Winter, 24 de dezembro de 3077, 11h. Após dois anos de perseguição implacável, o rastro do General Noel finalmente foi encontrado. Em meio às nevascas brutais de Winter, planeta […]
+veja mais
+Battletech
+Cenários e Missões
+Especial Solaris 7 de Setembro
+03/09/2024
+7 de setembro
+BattleTech
+MechWarrior
+MegaMek
+Missão
+Arena Solaris 7 de Setembro – Participe Agora!
+Em 3059, no icônico planeta Solaris VII, uma nova arena surge: a Solaris 7 de Setembro. Este campo de batalha lendário vai desafiar os pilotos mais habilidosos de BattleMechs de toda a Esfera Interior. Com apenas uma oportunidade anual, a arena oferece fama, glória e uma chance única de escrever seu nome na história.
+Data do Torneio: 7 de setembro
+Plataforma: MegaMek
+Inscrições: Exclusivamente pelo grupo de WhatsApp Battletech Brasil.
+Prepare-se para a batalha mais aguardada do ano e mostre que você é o verdadeiro campeão! Inscreva-se agora e não perca a chance de ser coroado o herói da Solaris 7 de Setembro!
+veja mais
+Battletech
+Cenários e Missões
+Aurora em Queda
+31/03/2024
+“A escuridão do espaço sempre foi um lar para aqueles que buscam a liberdade entre as estrelas. Mas, mesmo no vazio, o perigo espreita onde menos se espera. Em uma missão de retirada após um conflito esquecido nos confins da Esfera Interior, a lança de guerreiros encontrou mais do que vazios estelares à sua espera. […]
+veja mais
+Categorias
+Alpha Strike
+Battletech
+Cenários e Missões
+Ferramentas
+Materiais
+Regras
+Especial de Natal 2024
+Especial Solaris 7 de Setembro
+Aurora em Queda
+Especial de Natal 2023
+Especial de Halloween – Battletech
+Comunidade Brasileira de Battletech
