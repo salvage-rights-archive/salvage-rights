@@ -33,8 +33,8 @@ ours. The app reads them from `packages/family-battletech/src/data/extendable-tu
 
 ## Alpha Strike and Aces (all ours)
 
-- **The card.** Convert as a unit without the turret and add **XTUR** (Extendable Turret, unofficial) by
-  hand; the converter does not add it yet.
+- **The card.** Convert as a unit without the turret; the converter adds **XTUR** (Extendable Turret,
+  unofficial).
 - **Play.** At the end of its movement the unit raises or lowers the turret. Raised, it counts as 1" taller
   for line of sight both ways. An attack that has line of sight only because of the turret deals half
   damage (rounded down, minimum 0*), and the target gets the partial cover modifier. A weapons critical

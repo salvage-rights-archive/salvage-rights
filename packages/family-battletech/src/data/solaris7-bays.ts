@@ -1,6 +1,8 @@
 // Solaris7 dead-site author bays. Generated from the 2026-11-24 Solaris7 scrape.
 // Full page text is in archive/dead-sites/extracted/pages/solaris7/.
 
+import type { FanGame } from "./fan-tro-wiring";
+
 export interface Solaris7Work {
   readonly id: string;
   readonly title: string;
@@ -12,8 +14,10 @@ export interface Solaris7Work {
   readonly originalUrl: string;
   /** The Internet Archive's copy of the thread, where we link it. */
   readonly waybackUrl?: string;
-  /** What we built from the work and put in the game, where we did: the entry then carries the green check. */
+  /** What we built from the work and put in the game, where we did, in words. */
   readonly built?: string;
+  /** The games it is wired into, where we built it. */
+  readonly builtIn?: readonly FanGame[];
   readonly archiveFile: string;
 }
 
@@ -437,6 +441,7 @@ export const SOLARIS7_BAYS: readonly Solaris7Bay[] = [
         originalUrl: "http://solaris7.com/thread/6-legged-mechs/",
         waybackUrl: "https://web.archive.org/web/20260516075618/http://solaris7.com/thread/6-legged-mechs/",
         built: "The Hexapod (six-legged) body in Classic, Alpha Strike and Aces, and the Extendable Turret, both Fan-made in every edition.",
+        builtIn: ["Classic", "Alpha Strike"],
         archiveFile: "s7_thread_6-legged-mechs.html",
       },
       {

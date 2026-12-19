@@ -111,9 +111,21 @@ The Alpha Strike Companion lists only canon weapons, and says an item its tables
 | Light Mech Buster (15, minimum 1, 2/6/18) | 8 | 1.375 / 1.5 / 1.5 / - | |
 | Heavy Mech Buster (30, minimum 2, 3/8/22) | 15 | 2.49 / 3 / 3 / - | |
 
-Abilities: the Stealth Cloak earns AECM (it acts as an Angel ECM suite even when off) and STL (while on, no weapon may fire at the craft in space, and fire at it in the atmosphere is at +4). The drones and Screamer pods earn nothing: the Companion has no ability for them, and the ground-effect jets change only how the jets move.
+Abilities: the Stealth Cloak earns AECM (it acts as an Angel ECM suite even when off) and STL (while on, no weapon may fire at the craft in space, and fire at it in the atmosphere is at +4). The Companion has no ability for the rest of the gear, so each item earns one of ours (data/as-fan-abilities.ts, where the play rules are written out):
 
-With these rows every Sampson 'Mech, vehicle and fighter converts with nothing left unplaced, and each design's entry links its Alpha Strike card (the fighters and large craft too, under the current aerospace rules).
+| Row | Ability | What it does | Point Value for each |
+| --- | --- | --- | --- |
+| Ground-Effect Jump Jets | GEJ# | a skim of three times the jump Move, as a hover vehicle | none (no Battle Value) |
+| Screamer NARC pods | SCRM | a Narc-marked target also counts as marked by TAG | none (Battle Value 0) |
+| Basic Spider Drone | BSD# | Move 4", destroyed by 1 damage, moves on orders | 1 |
+| Advanced Spider Drone | ASD# | Move 10", destroyed by 2 damage, moves freely | 2.5 |
+| Bomb Module | DMB# | 6 / 4 / 2 damage to the target, within 1", within 3" | 2 |
+| Sensor Module | DMS# | spots; on an advanced drone also TAG or C3 slave | 1 |
+| Courier Module | DMC# | carries a message or small cargo | none |
+
+The figures are the page's in Alpha Strike's scale: 1 MP is 2", damage is a tenth, rounded up for the drones' 8 and 16. The Point Values sit beside the book's force bonuses (p. 140) for canon items of about the same Battle Value: Beagle probe 10 BV is 1 point, Bloodhound 25 and Guardian ECM 61 are 2, Angel ECM 100 is 3. The grenades and the bomb module count as explosive components, so a unit with one has no ENE. The Mech Buster rounds have no ability of their own: they feed the book's ammunition rule.
+
+With these rows every Sampson 'Mech, vehicle and fighter converts with nothing left unplaced, the large craft included, and each design's entry links its Alpha Strike card (the aerospace ones under the current rules). The Alpha Strike home lists them all under Fan-made designs.
 
 
 ## 7. Dates: prototypes and production

@@ -4,8 +4,8 @@ import type { ArchaeologyArmorMapping } from "../../data/archaeology-tro";
 import type { SampsonDesign, SampsonPage, SampsonTroLine } from "../../data/archaeology-sampson";
 import type { Solaris7Work } from "../../data/solaris7-bays";
 import HexapodRules from "./HexapodRules";
-import { BuiltMark } from "./ArchaeologyTiles";
-import { designBuilt, rowBuilt, workBuilt } from "./archaeology";
+import { ARMOR_WIRING, designWiring, rowWiring, workWiring } from "./archaeology";
+import { WiringMark, wiringWords } from "./WiringMark";
 import { Link } from "react-router";
 import { sampsonUnitsOf } from "./sampson-records";
 import ExtendableTurretRules from "./ExtendableTurretRules";
@@ -54,6 +54,7 @@ export function EquipmentEntry({ row }: { row: EquipmentRow }) {
     { label: "Critical slots", value: slotsText(row.slots) },
     { label: "Tech base", value: row.techBase === "clan" ? "Clan" : "Inner Sphere" },
     { label: "Rules level", value: rulesLevelText(row) },
+    { label: "Games", value: wiringWords(rowWiring(row.id)) },
   ];
   if (row.heat !== undefined) fields.push({ label: "Heat", value: String(row.heat) });
   if (row.damage !== undefined) fields.push({ label: "Damage", value: row.damage });
@@ -67,7 +68,7 @@ export function EquipmentEntry({ row }: { row: EquipmentRow }) {
       <summary>
         <span className="ft-entry__name">
           {row.name}
-          {rowBuilt(row.id) && <BuiltMark />}
+          <WiringMark wiring={rowWiring(row.id)} />
         </span>
         <span className="ft-entry__meta">{`${KINDS[row.kind]}, ${amount(row.tons)}, ${slotsText(row.slots)}, ${rulesLevelText(row)}`}</span>
       </summary>
@@ -85,7 +86,7 @@ export function ArmorEntry({ armor }: { armor: ArchaeologyArmorMapping }) {
       <summary>
         <span className="ft-entry__name">
           {armor.sourceName}
-          <BuiltMark />
+          <WiringMark wiring={ARMOR_WIRING} />
         </span>
         <span className="ft-entry__meta">{`Armor type, maps to ${armor.catalogName}`}</span>
       </summary>
@@ -97,6 +98,7 @@ export function ArmorEntry({ armor }: { armor: ArchaeologyArmorMapping }) {
             { label: "Catalog armor", value: `${armor.catalogName} (${armor.catalogId})` },
             { label: "Tech base", value: armor.techBase },
             { label: "Rules level", value: "Experimental (existing canon armor type)" },
+            { label: "Games", value: wiringWords(ARMOR_WIRING) },
             { label: "Source", value: "The Human Sphere technology page" },
           ]}
         />
@@ -113,7 +115,7 @@ export function Solaris7WorkEntry({ work, author }: { work: Solaris7Work; author
       <summary>
         <span className="ft-entry__name">
           {work.title}
-          {workBuilt(work) && <BuiltMark />}
+          <WiringMark wiring={workWiring(work)} />
         </span>
         <span className="ft-entry__meta">
           {`${work.kinds.join(" · ")}${work.postedWhen === "" ? "" : ` · ${work.postedWhen}`}`}
@@ -125,6 +127,7 @@ export function Solaris7WorkEntry({ work, author }: { work: Solaris7Work; author
         <Fields
           fields={[
             { label: "Kinds", value: work.kinds.join(", ") },
+            { label: "Games", value: wiringWords(workWiring(work)) },
             { label: "Posted", value: work.postedWhen === "" ? "Unknown" : work.postedWhen },
             { label: "Posts", value: String(work.posts) },
             { label: "Contributors", value: work.contributors.length === 0 ? "None" : work.contributors.join(", ") },
@@ -212,6 +215,7 @@ export function DesignEntry({ design, page, items = [] }: { design: SampsonDesig
     { label: "Kind", value: design.kind },
     { label: "Mass", value: mass },
     { label: "By", value: design.by },
+    { label: "Games", value: wiringWords(designWiring(design)) },
   ];
   if (design.mark !== undefined) fields.push({ label: "Catalogue mark", value: `${design.mark} ${MARKS[design.mark]}` });
   if (design.mordel !== undefined) fields.push({ label: "On Mordel", value: design.mordel });
@@ -222,7 +226,7 @@ export function DesignEntry({ design, page, items = [] }: { design: SampsonDesig
       <summary>
         <span className="ft-entry__name">
           {design.name}
-          {designBuilt(design) && <BuiltMark />}
+          <WiringMark wiring={designWiring(design)} />
         </span>
         <span className="ft-entry__meta">{`${design.kind}, ${mass}`}</span>
       </summary>

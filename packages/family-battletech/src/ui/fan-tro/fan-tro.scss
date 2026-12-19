@@ -254,7 +254,7 @@
   background: var(--sr-secondary-bg);
   color: var(--sr-on-secondary);
 
-  // Everything in the site or bay is built and in the game.
+  // Everything in the site or bay is in every game it applies to.
   &--built {
     background: var(--sr-ok);
     color: var(--sr-bg);
@@ -434,12 +434,51 @@
   color: var(--sr-ink-muted);
 }
 
-// The green check of an entry or a family that is built and in the game.
-.ft-built {
+// The mark of an entry or a family: a green check when it is in every game it applies to, a yellow X when in some, an orange X when in none.
+// The yellow and orange are the shell's own only in the dark theme, so each has a darker one for the light theme.
+.ft-mark {
   display: inline-flex;
+  flex: none;
   vertical-align: middle;
   margin-inline-start: 0.35em;
-  color: var(--sr-ok);
+
+  &--all {
+    color: var(--sr-ok);
+  }
+
+  &--some {
+    color: var(--sr-hazard); // where light-dark() is not known
+    color: light-dark(#947600, #f5d838);
+  }
+
+  &--none {
+    color: var(--sr-danger);
+    color: light-dark(#c75300, #ff9142);
+  }
+}
+
+// A heading with its mark beside it: the mark is not part of the heading's name.
+.ft-headed {
+  display: flex;
+  align-items: center;
+
+  > :first-child {
+    min-width: 0;
+  }
+}
+
+// What the three marks mean, above the TROs.
+.ft-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sr-space-2) var(--sr-space-4);
+  margin: 0 0 var(--sr-space-3);
+  padding: 0;
+  list-style: none;
+
+  .ft-mark {
+    margin-inline-start: 0;
+  }
 }
 
 .ft-built-note {

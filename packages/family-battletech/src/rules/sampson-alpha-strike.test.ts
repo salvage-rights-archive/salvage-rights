@@ -3,12 +3,15 @@
 // PPC at Unlimited), to the unit types it is for.
 import { beforeAll, describe, expect, it } from "vitest";
 import { AS_WEAPON_TABLE } from "../data/as-convert";
-import { FAN_AS_WEAPON_TABLE, FAN_HEAT_WEAPONS, FAN_WEAPON_ROW_OF } from "../data/as-convert-fan";
+import { FAN_ABILITIES } from "../data/as-fan-abilities";
+import { FAN_AS_WEAPON_TABLE, FAN_EQUIPMENT_SPECIALS, FAN_HEAT_WEAPONS, FAN_WEAPON_ROW_OF, GROUND_EFFECT } from "../data/as-convert-fan";
 import { ARCHAEOLOGY_EQUIPMENT, ARCHAEOLOGY_SITES } from "../data/archaeology-tro";
 import { SAMPSON_FIGHTERS } from "../data/sampson-aero";
 import { SAMPSON_SPECS, sampsonDesignId } from "../data/sampson-designs";
 import { convertClassicMech, convertClassicVehicle } from "./as-convert-all";
 import { convertAero } from "./as-convert-aero";
+import { playGlossOf, playNameOf } from "./as-specials";
+import { knownSpecial, parseSpecials } from "./as-unit";
 import { equipmentAvailable } from "./availability";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
@@ -111,6 +114,52 @@ describe("Sampson's weapons in Alpha Strike", () => {
       mounts: [...avenger.mounts, { ...tpl, id: "mb", equipmentId: "mech-buster-heavy-is", name: "Heavy Mech Buster Assault Cannon" }, { ...tpl, id: "mba", equipmentId: "ammo-mech-buster-heavy-is", name: "Heavy Mech Buster Ammo" }],
     };
     expect(blocks(convertClassicVehicle(busted, catalog))).toEqual([]);
+  });
+});
+
+describe("Sampson's other gear in Alpha Strike", () => {
+  const JETS = ["LL", "RL", "CT"] as const;
+  const jumper = (over: Partial<MechRecord> = {}): MechRecord => {
+    const record = mech("Hudson HUD-5Q");
+    const bare = record.mounts.filter((one) => catalog.byId(one.equipmentId ?? "")?.kind !== "jump-jet");
+    const jets = JETS.map((location, i) => ({ ...record.mounts[0]!, id: `jet-${String(i)}`, equipmentId: "jump-jet-is", name: "Jump Jet", location }));
+    return { ...record, ...over, mounts: [...bare, ...jets] };
+  };
+
+  it("gives the ground-effect jets a skim of three times the jump Move, and nothing to a 'Mech they do not fit", () => {
+    expect(specials(convertClassicMech(withMount(jumper(), "ground-effect-jump-jets-is"), catalog))).toContain("GEJ18");
+    for (const record of [{ ...jumper(), tons: 80 }, { ...jumper(), mounts: jumper().mounts.filter((one) => one.location !== "LL" || one.equipmentId !== "jump-jet-is") }]) {
+      const conversion = convertClassicMech(withMount(record, "ground-effect-jump-jets-is"), catalog);
+      expect(specials(conversion).some((raw) => raw.startsWith("GEJ"))).toBe(false);
+      expect(conversion.findings.map((finding) => finding.code)).toContain("ground-effect");
+    }
+  });
+
+  it("counts the Spider drones and their modules, adds their Point Value, and takes a bomb for an explosive", () => {
+    const base = mech("Hudson HUD-5Q");
+    const plain = convertClassicMech(base, catalog);
+    const two = convertClassicMech(withMount(base, "advanced-spider-drone-is", 2), catalog);
+    expect(specials(two)).toContain("ASD2");
+    expect((two.unit.card.pv ?? 0) - (plain.unit.card.pv ?? 0)).toBe(5);
+    expect(specials(convertClassicMech(withMount(base, "basic-spider-drone-is"), catalog))).toContain("BSD1");
+    const bomb = withMount(withMount(mech("Gunslinger GUN-3R"), "basic-spider-drone-is"), "spider-drone-bomb-module-is");
+    expect(specials(convertClassicMech(bomb, catalog))).toEqual(expect.arrayContaining(["BSD1", "DMB1"]));
+    expect(specials(convertClassicMech(bomb, catalog))).not.toContain("ENE");
+    const avenger = vehicle("Avenger AVG-1");
+    const carrier: VehicleRecord = { ...avenger, mounts: [...avenger.mounts, ...["advanced-spider-drone-is", "spider-drone-sensor-module-is", "ammo-screamer-narc-pods-is"].map((id) => ({ ...avenger.mounts[0]!, id, equipmentId: id, name: id }))] };
+    expect(specials(convertClassicVehicle(carrier, catalog))).toEqual(expect.arrayContaining(["ASD1", "DMS1", "SCRM"]));
+  });
+
+  it("explains every code of ours, and reads each back from a card's text", () => {
+    for (const { code } of FAN_ABILITIES) {
+      expect([code, knownSpecial(code), playNameOf(code) !== undefined, playGlossOf(code) !== undefined]).toEqual([code, true, true, true]);
+      expect(parseSpecials(`${code}2`)[0]).toMatchObject({ code, values: ["2"] });
+    }
+    for (const entry of [...FAN_EQUIPMENT_SPECIALS.flatMap((one) => one.codes), GROUND_EFFECT.code]) expect([entry, knownSpecial(entry)]).toEqual([entry, true]);
+  });
+
+  it("gives the extendable turret its XTUR", () => {
+    expect(specials(convertClassicMech(withMount(mech("Hudson HUD-5Q"), "extendable-turret-is"), catalog))).toContain("XTUR");
   });
 });
 

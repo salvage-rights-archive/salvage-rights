@@ -4,7 +4,7 @@ import { MemoryRouter } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
 import { SOLARIS7_BAYS } from "../../data/solaris7-bays";
 import { bayHref, initials } from "./archaeology";
-import ArchaeologySitePage from "./ArchaeologySitePage";
+import ArchaeologySitePage, { sectionOf } from "./ArchaeologySitePage";
 import FanTroHomePage from "./FanTroHomePage";
 import Solaris7BayPage from "./Solaris7BayPage";
 import Solaris7Page from "./Solaris7Page";
@@ -46,13 +46,16 @@ describe("The Archaeology-TRO", () => {
   it("lays a site out under six headers, each design under its own, with the R+D page and rows under Equipment and the rest under Other", () => {
     show(ArchaeologySitePage, "/?id=sampson");
     const headers = screen.getAllByRole("heading", { level: 2 }).map((h) => h.textContent);
-    // 24 'Mechs (16 of Sampson's and 8 from readers), 5 aerospace designs (3 fighters, the DropShip and the WarShip), 2 vehicles, no naval craft;
+    // 24 'Mechs (16 of Sampson's and 8 from readers), 3 fighters, 2 vehicles, and the DropShip and the WarShip under Naval;
     // 22 rows and the R+D page; the main page, history and catalogue pages and the jukebox (36 pages less the 28 the designs came from, less the R+D page).
-    expect(headers.slice(-6)).toEqual(["'Mechs (24)", "Aerospace (5)", "Vehicles (2)", "Naval (0)", "Equipment (23)", "Other (7)"]);
+    expect(headers.slice(-6)).toEqual(["'Mechs (24)", "Aerospace (3)", "Vehicles (2)", "Naval (2)", "Equipment (23)", "Other (7)"]);
     const section = (name: string) => screen.getByRole("region", { name });
-    expect(within(section("Naval (0)")).getByText("None on this site.")).toBeTruthy();
+    const subheads = (name: string) => [...section(name).querySelectorAll(".ft-class > h3")].map((h) => h.textContent);
+    expect(subheads("Naval (2)")).toEqual(["DropShips", "WarShips"]);
+    expect(subheads("Aerospace (3)")).toEqual(["Fighters"]);
+    expect(within(section("DropShips")).getByText("Conqueror Space Control DropShip")).toBeTruthy();
     expect(within(section("'Mechs (24)")).getByRole("heading", { level: 3, name: "Mech from the Internet" })).toBeTruthy();
-    expect(within(section("Aerospace (5)")).getByText("Halifax Exploratory Cruiser")).toBeTruthy();
+    expect(within(section("WarShips")).getByText("Halifax Exploratory Cruiser")).toBeTruthy();
     expect(within(section("Vehicles (2)")).getByText("Paranoia Hovertank")).toBeTruthy();
     expect(within(section("Equipment (23)")).getByText("New Equipment Page (R+D Special Equipment)")).toBeTruthy();
     expect(within(section("Other (7)")).getByText("Sampson Mechanized Industries: main page")).toBeTruthy();
@@ -64,6 +67,13 @@ describe("The Archaeology-TRO", () => {
     show(ArchaeologySitePage, "/?id=pryderock");
     expect(within(screen.getByRole("region", { name: "Equipment (2)" })).getAllByText("Blazer Armor").length).toBeGreaterThan(0);
     expect(within(screen.getByRole("region", { name: "'Mechs (0)" })).getByText("None on this site.")).toBeTruthy();
+  });
+
+  it("files the black navy under Naval, smaller craft under Aerospace and wet-navy craft under Vehicles", () => {
+    for (const kind of ["Aerodyne DropShip", "JumpShip", "WarShip", "Space station", "Satellite"]) expect([kind, sectionOf(kind)]).toEqual([kind, "naval"]);
+    for (const kind of ["Aerospace fighter", "Conventional fighter", "Small craft", "Shuttle"]) expect([kind, sectionOf(kind)]).toEqual([kind, "aero"]);
+    for (const kind of ["Naval vehicle", "Submarine", "Hydrofoil", "Hover vehicle"]) expect([kind, sectionOf(kind)]).toEqual([kind, "vehicles"]);
+    expect(sectionOf("Four-legged BattleMech")).toBe("mechs");
   });
 
   it("keeps everything of a design in its one entry: readout, units with their sheets and card, its page, and the special equipment it carries", () => {
@@ -134,25 +144,35 @@ describe("The Archaeology-TRO", () => {
     expect(rules.textContent).toContain("Being fired on (rule E)");
   });
 
-  it("puts a green check on every entry that is built and in the game, and on a family once all of it is", () => {
+  it("marks each entry and family: a green check in every game it applies to, a yellow X in some, an orange X in none", () => {
+    const ALL = /^In every game it applies to/;
+    const SOME = /^In some of its games, not all/;
+    const NONE = /^Not in any game yet/;
     show(Solaris7BayPage, bayHref("Thunder"));
-    const built = screen.getAllByRole("img", { name: "Built and in the game" });
-    expect(built).toHaveLength(1);
-    expect(built[0]?.closest("summary")?.textContent).toContain("6 Legged mechs");
+    const entry = (title: RegExp) => screen.getByText(title, { selector: ".ft-entry__name" });
+    expect(within(entry(/^6 Legged mechs/)).getByRole("img", { name: "In every game it applies to. Classic: yes. Alpha Strike: yes." }).className).toContain("ft-mark--all");
+    expect(within(entry(/^Airships/)).getByRole("img", { name: "Not in any game yet. Classic: not yet. Alpha Strike: not yet." }).className).toContain("ft-mark--none");
+    expect(within(screen.getByRole("heading", { level: 1 }).parentElement!).getByRole("img", { name: SOME }).className).toContain("ft-mark--some");
     cleanup();
     show(FanTroHomePage);
     const card = screen.getByRole("region", { name: "Archaeology-TRO" });
-    // Sampson's equipment rows and all thirty-one of its designs are built, so the site is.
-    const sampson = within(card).getByRole("link", { name: /Sampson/ });
-    expect(within(sampson).getByRole("img", { name: "Built and in the game" })).toBeTruthy();
+    expect(within(within(card).getByRole("heading", { level: 2 }).parentElement!).getByRole("img", { name: SOME })).toBeTruthy();
+    expect(within(within(card).getByRole("link", { name: /Sampson/ })).getByRole("img", { name: ALL })).toBeTruthy();
     const pryde = within(card).getByRole("link", { name: /Pryde Rock/ });
-    expect(within(pryde).getByRole("img", { name: "Built and in the game" })).toBeTruthy();
+    expect(within(pryde).getByRole("img", { name: ALL })).toBeTruthy();
     expect(pryde.querySelector(".ft-emblem--built")).not.toBeNull();
     const solaris7 = within(card).getByRole("link", { name: /Solaris7/ });
-    expect(within(solaris7).queryByRole("img", { name: "Built and in the game" })).toBeNull();
+    expect(within(solaris7).getByRole("img", { name: SOME })).toBeTruthy();
+    expect(solaris7.querySelector(".ft-emblem--built")).toBeNull();
+    // Pleiades' battle armor and most of its equipment have no Alpha Strike side; the team's units all do.
+    expect(within(screen.getByRole("button", { name: /^Pleiades Mechworks/ })).getByRole("img", { name: SOME })).toBeTruthy();
+    expect(within(screen.getByRole("button", { name: /^Salvage Rights Archive Team/ })).getByRole("img", { name: ALL })).toBeTruthy();
+    expect(within(screen.getByRole("list", { name: "What the marks mean" })).getAllByRole("listitem")).toHaveLength(3);
     cleanup();
     show(ArchaeologySitePage, "/?id=sampson");
-    expect(screen.getAllByRole("img", { name: "Built and in the game" }).length).toBeGreaterThan(0);
+    expect(screen.queryAllByRole("img", { name: SOME })).toHaveLength(0);
+    expect(screen.queryAllByRole("img", { name: NONE })).toHaveLength(0);
+    expect(screen.getAllByRole("img", { name: ALL }).length).toBeGreaterThan(50);
     // Each design entry links the units built from it: the Avenger series' five tanks, the Halifax on the BattleSpace section.
     expect(screen.getByRole("link", { name: "Avenger AVG-5: Record sheet" }).getAttribute("href")).toBe("/battletech/classic/vehicle-sheet?id=sampson-avenger-avg-5");
     expect(screen.getAllByRole("link", { name: /^Avenger AVG-\d: Open$/ })).toHaveLength(5);

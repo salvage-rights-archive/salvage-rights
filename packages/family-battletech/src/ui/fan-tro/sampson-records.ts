@@ -1,10 +1,11 @@
 // The units built from each design entry of the Sampson Mechanized Industries site (data/archaeology-sampson.ts): the 'Mechs and vehicles of data/sampson-designs.ts and the
-// aerospace designs of data/sampson-aero.ts, each with where it opens. An entry with at least one unit carries the green check.
+// aerospace designs of data/sampson-aero.ts, each with where it opens. The entry's mark comes from the games these units are in (archaeology.ts).
 import { SAMPSON_DESIGNS } from "../../data/archaeology-sampson";
 import { sampsonEntryOf } from "../../data/sampson-editions";
 import { SAMPSON_SPECS, sampsonDesignId } from "../../data/sampson-designs";
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
 import { SAMPSON_FIGHTERS, SAMPSON_LARGE, sampsonFighterId, sampsonLargeId, sampsonLargeName } from "../../data/sampson-aero";
+import type { FanGame } from "../../data/fan-tro-wiring";
 import { editorHref, sheetHref } from "../aero/routes";
 
 export interface SampsonUnitLink {
@@ -14,6 +15,8 @@ export interface SampsonUnitLink {
   editor: string;
   sheet: string;
   card?: string;
+  /** The game its record belongs to. */
+  game: FanGame;
   /** The game and edition it is built under, in words. */
   where: string;
 }
@@ -36,6 +39,7 @@ const groundLink = (spec: PleiadesMechSpec | PleiadesVehicleSpec): SampsonUnitLi
     editor: `${mech ? "/battletech/classic/editor" : "/battletech/classic/vehicle-editor"}?id=${id}`,
     sheet: `${mech ? "/battletech/classic/sheet" : "/battletech/classic/vehicle-sheet"}?id=${id}`,
     card: cardHref(sampsonDesignId(spec)),
+    game: "Classic",
     where: CLASSIC,
   };
 };
@@ -43,10 +47,10 @@ const groundLink = (spec: PleiadesMechSpec | PleiadesVehicleSpec): SampsonUnitLi
 const UNITS: readonly (SampsonUnitLink & { entry: string | undefined })[] = [
   ...SAMPSON_SPECS.map((spec) => ({ ...groundLink(spec), entry: sampsonEntryOf(spec) })),
   ...SAMPSON_FIGHTERS.map((spec) => ({
-    id: sampsonFighterId(spec), name: spec.name, editor: editorHref(sampsonFighterId(spec)), sheet: sheetHref(sampsonFighterId(spec)), card: cardHref(sampsonFighterId(spec)), where: AERO, entry: spec.entry,
+    id: sampsonFighterId(spec), name: spec.name, editor: editorHref(sampsonFighterId(spec)), sheet: sheetHref(sampsonFighterId(spec)), card: cardHref(sampsonFighterId(spec)), game: "AeroTech" as const, where: AERO, entry: spec.entry,
   })),
   ...SAMPSON_LARGE.map((spec) => ({
-    id: sampsonLargeId(spec), name: sampsonLargeName(spec), editor: editorHref(sampsonLargeId(spec)), sheet: sheetHref(sampsonLargeId(spec)), card: cardHref(sampsonLargeId(spec)), where: AERO, entry: spec.entry,
+    id: sampsonLargeId(spec), name: sampsonLargeName(spec), editor: editorHref(sampsonLargeId(spec)), sheet: sheetHref(sampsonLargeId(spec)), card: cardHref(sampsonLargeId(spec)), game: "AeroTech" as const, where: AERO, entry: spec.entry,
   })),
 ];
 

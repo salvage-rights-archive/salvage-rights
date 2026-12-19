@@ -43,6 +43,27 @@ test("the Archaeology-TRO opens site by site and bay by bay, clean in both theme
   }
 });
 
+test("a Sampson design opens from the Alpha Strike home, saves, and joins the player's units; the list is clean in both themes and at 320 px", async ({ page }) => {
+  test.setTimeout(120_000);
+  for (const theme of ["Light", "Dark"]) {
+    await page.setViewportSize({ width: 1280, height: 900 });
+    await page.goto(`${DEV}/settings`);
+    await page.getByRole("radio", { name: theme }).check();
+    await page.goto(`${DEV}/battletech/alpha-strike/home`);
+    await page.getByText("Sampson Mechanized Industries (38)").click();
+    await expect(page.getByRole("link", { name: "Gunslinger GUN-3R: open the card" })).toBeVisible();
+    expect((await new AxeBuilder({ page }).analyze()).violations, theme).toEqual([]);
+    await page.setViewportSize({ width: 320, height: 700 });
+    const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
+    expect(widths.scroll, theme).toBe(widths.client);
+  }
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.getByRole("link", { name: "Halifax Exploratory Cruiser: open the card" }).click();
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await page.goto(`${DEV}/battletech/alpha-strike/home`);
+  await expect(page.getByRole("link", { name: /^Open Halifax/ })).toBeVisible();
+});
+
 test("the Pleiades Mechworks fluff reads in its entries, clean in both themes and at 320 px", async ({ page }, info) => {
   test.setTimeout(120_000);
   for (const theme of ["Light", "Dark"]) {
