@@ -1,0 +1,89 @@
+SOURCE: http://www.geocities.com/TimesSquare/Maze/8509/coffin.txt
+WAYBACK CAPTURE: 20000109022710
+FILE: pages/other_geocities/linked/sub179_coffin.txt
+
+CFN-2E Coffin
+Mass: 65 tons
+Chassis: LI/2A Messar
+Power Plant: Magna 260
+Cruising Speed: 45 kph
+Maximum Speed: 68 kph
+Jump Jets: None
+  Jump Capacity: None
+Armor: Scaletex/3
+Armament:
+  1 Lionel 105mm Autocannon
+  2 Lionel Mk II Medium Lasers
+  2 Lionel-6 SRM Racks
+Manufacturer: Lionel Industries
+  Primary Factories: Inside, Corey, Manapire
+Communications System: Extel-3
+Targeting and Tracking System: L/I 055
+
+Overview:
+  Early models of the Coffin carried several tons of ammuntion, and
+every test pilot called it the Coffin before it was even officially
+named.  Before the engineers could redesign it, the name 'Coffin'
+somehow became the official name.  Rumor has it that one of the pilots
+testing the machine snuck into the computer center and managed to
+enter that as the name of the 'Mech in the database.  What is more
+likely was that there was some kind of clerical error.  So far, the
+name has not affected sales of the 'Mech in any noticeable way.
+
+Capabilities:
+  Of the 65 tons, half is taken up by armor and weaponry.  The Coffin
+is biult to be a pure assault 'Mech that can hold its own.  Heavily
+ammo dependent, the ammo bins will run dry quickly in heated
+engagements.  Although this is not usually good, it forces the pilots
+to choose which targets to fire at.  The AC/10 is the main weapon.
+The right hand actuator was removed part way into the design process
+for better placement of the autocannon.  Dual SRM-6 packs give the 
+Coffin its short range punch.  These SRM packs are protected by
+armored shutters that open before firing.  Two medium lasers are
+there for the pilot to fall back on when times get tough or ammo runs
+low.
+
+Deployment:
+  Limited numbers of the Coffin are deployed by the FC, CC, and the 
+FWL.  These are usually assigned to second-line units, and sometimes
+can be seen in some of the Capellan warrior houses.  Mercenary units
+use the Coffin as a replacement for battle losses.
+
+
+Type: CFN-2E Coffin
+Technology Base: Inner Sphere
+Tonnage: 65
+Battle Value: 1188
+Cost: 6,000,000 C-bills
+
+Equipment                                                      Mass
+Internal Structure:                                             6.5
+Engine:                           Magna 260                    13.5
+  Walking MP:                        4
+  Running MP:                        6
+  Jumping MP:                        0
+Heat Sinks:                        11(22)                        1
+Gyro:                                                            3
+Cockpit:                                                         3
+Armor:                              208                         13
+ Head:                 3                         9
+ Center Torso:        21                        28
+ Center Torso (rear):                           13
+ R/L Torso:           15                        20
+ R/L Torso (rear):                              10
+ R/L Arm:             10                        20
+ R/L Leg:             15                        29
+Weapons and Armor                                    Loc. Cri. Mass
+Autocannon/10                                         RA    7   12
+Ammo Autocannon/10 (20)                               RT    2    2
+Medium Laser                                          LA    1    1
+Medium Laser                                          LA    1    1
+SRM-6                                                 RT    2    3
+Ammo SRM-6 (15)                                       RT    1    1
+CASE                                                  RT    1   0.5
+SRM-6                                                 LT    2    3
+Ammo SRM-6 (15)                                       LT    1    1
+CASE                                                  LT    1   0.5
+
+Created by Lone Wolf
+@3/10/99

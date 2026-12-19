@@ -1,0 +1,79 @@
+RVT-01B Riveter
+Mass: 40 tons
+Chassis: LI/1A Messar
+Power Plant: VOX 280 Extralight
+Cruising Speed: 77 kph
+Maximum Speed: 114 kph
+Jump Jets: None
+  Jump Capacity: None
+Armor: Scaletex/2
+Armament:
+  1 Nightwind Large Laser
+  1 Shigunga MRM-20 Launcher
+  3 Lionel Mk II Medium Lasers
+Manufacturer: Lionel Industries
+  Primary Factory: Kiesen
+Communications System: Extel-2a
+Targeting and Tracking System: HunterTrac-10x
+
+Overview:
+  Originally, the Riveter was designed as a fast-response 'Mech 
+for garrison units.  It can rapidly bring a fair amount of firepower
+to bear on any part of the battle.  Strangely enough, pilots have
+been using the Riveter for other things such as a heavy scout,
+a hunter-killer, and sometimes as a help in peacetime construction.
+  Also, this 'Mech is only constructed within the Draconis Combine,
+the only condition given for the use of the Shigunga MRM-20 system.
+
+Capabilities:
+  The two main focuses of the Riveter are firepower and speed.  A
+280 rated extralight fusion engine provides enough power to push
+the speed up to 114 kph.  It is faster than many medium 'Mechs in
+existence and can keep up with many fast 'Mechs.  The main weapons
+of the Riveter are the large laser and MRM-20, backed up by three
+medium lasers.  The lasers and MRM launcher were used because it
+was felt they could deliver the most firepower to the target then
+other systems could.  Armor protection is average at best and 
+mediocre at worst, forcing Riveter pilots to depend on speed and
+firepower to survive on the modern battlefield.
+
+Deployment:
+  About 150 Riveters are stationed with garrisons and planetary
+militias throughout the Combine, many along the borders.  A handful
+of Riveters have made it out into some mercenary units that raid or
+have contracts with the Combine.
+
+
+Type: RVT-01B Riveter
+Technology Base: Inner Sphere
+Tonnage: 40
+Battle Value: 947
+Cost: 6,800,000 C-bills
+
+Equipment                                                      Mass
+Internal Structure:                                              4
+Engine:                           VOX 280 XL                     8
+  Walking MP:                        7
+  Running MP:                       11
+  Jumping MP:                        0
+Heat Sinks:                        10(20)                        0
+Gyro:                                                            3
+Cockpit:                                                         3
+Armor:                               96                          6
+ Head:                 3                         9
+ Center Torso:        12                        12
+ Center Torso (rear):                            7
+ R/L Torso:           10                         8
+ R/L Torso (rear):                               5
+ R/L Arm:              6                         9
+ R/L Leg:             10                        12
+Weapons and Ammo                                     Loc. Cri. Mass
+Large Laser                                           RA    2    5
+MRM-20                                                RT    3    7
+Ammo MRM-20 (12)                                      CT    1    1
+Medium Laser                                          LT    1    1
+Medium Laser                                          LA    1    1
+Medium Laser                                          CT    1    1
+
+Created by Lone Wolf
+@3/10/99

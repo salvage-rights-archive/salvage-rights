@@ -1439,6 +1439,231 @@
    "Wolfhound IIC 3",
    "Solaris7 forum thread in unit designs; started by Snowjeepney on 30 December 2018; 2 posts.",
    "live"
+  ],
+  [
+   "solaris7",
+   "s7_thread_home-defense-meme.html",
+   "http://solaris7.com/thread/home-defense-meme/",
+   "20261124175908",
+   "Home Defense Meme",
+   "Solaris7 forum thread; started by Captain on 18 August 2023; 5 posts.",
+   "live"
+  ],
+  [
+   "solaris7",
+   "s7_thread_stolen-images.html",
+   "http://solaris7.com/thread/stolen-images/",
+   "20261124175908",
+   "Stolen Images",
+   "Solaris7 forum thread; started by Thunder on 25 June 2018; 21 posts.",
+   "live"
+  ],
+  [
+   "solaris7",
+   "s7_fabrizo_design_list_20261218.csv",
+   "https://docs.google.com/spreadsheets/d/1Hie0ngdDFOdzvLmcfB3s_ApbrgYy-7a0Gk1mK8H4jV4/export?format=csv",
+   "20261219042254",
+   "Fabrizo's list of designs from the old Solaris 7",
+   "The sheet linked from Fabrizo's thread \"List of Other People's Designs I Have From the Old Solaris 7\": designer or armory, unit, tons and notes.",
+   "live"
+  ],
+  [
+   "solaris7",
+   "s7_lionel_armory_20000607.html",
+   "http://www.solaris7.com:80/armory/armoryinfo.asp?ID=178",
+   "20000607035006",
+   "Lionel Industries (armory of LoneWolf)",
+   "The armory's page on the old site, with its whole list of designs. E-mail addresses were removed from this copy.",
+   "wayback"
+  ],
+  [
+   "solaris7",
+   "s7_lionel_mechs_page1_2000.html",
+   "http://www.solaris7.com:80/btech/mechlist.asp?rs_PagingMove=PageNum&PageNum=1&Action=Move&CompanyID=178&Update=",
+   "20001119152700",
+   "Lionel Industries BattleMechs, page 1",
+   "The armory's BattleMech list: name, model, tonnage and rating.",
+   "wayback"
+  ],
+  [
+   "solaris7",
+   "s7_lionel_mechs_page2_2000.html",
+   "http://www.solaris7.com:80/btech/mechlist.asp?rs_PagingMove=PageNum&PageNum=2&Action=Move&CompanyID=178&Update=",
+   "20001119174700",
+   "Lionel Industries BattleMechs, page 2",
+   "The armory's BattleMech list: name, model, tonnage and rating.",
+   "wayback"
+  ],
+  [
+   "solaris7",
+   "s7_lionel_mechs_page3_2000.html",
+   "http://www.solaris7.com:80/btech/mechlist.asp?rs_PagingMove=PageNum&PageNum=3&Action=Move&CompanyID=178&Update=",
+   "20001119185700",
+   "Lionel Industries BattleMechs, page 3",
+   "The armory's BattleMech list: name, model, tonnage and rating.",
+   "wayback"
+  ],
+  [
+   "solaris7",
+   "s7_lionel_vehicles_2000.html",
+   "http://www.solaris7.com:80/vehicles/vehiclelist.asp?CompanyID=178",
+   "20001118231100",
+   "Lionel Industries vehicles",
+   "The armory's list of vehicles.",
+   "wayback"
+  ],
+  [
+   "solaris7",
+   "s7_lionel_fighters_2000.html",
+   "http://www.solaris7.com:80/aero/aerolist.asp?CompanyID=178",
+   "20000415032436",
+   "Lionel Industries fighters",
+   "The armory's list of fighters.",
+   "wayback"
+  ],
+  [
+   "solaris7",
+   "s7_lionel_protomechs_2000.html",
+   "http://www.solaris7.com:80/protomechs/protolist.asp?CompanyID=178",
+   "20000419162851",
+   "Lionel Industries protomechs",
+   "The armory's list of protomechs.",
+   "wayback"
+  ],
+  [
+   "solaris7",
+   "s7_lionel_ships_2000.html",
+   "http://www.solaris7.com:80/ships/shiplist.asp?CompanyID=178",
+   "20001002204120",
+   "Lionel Industries ships",
+   "The armory's list of ships.",
+   "wayback"
+  ],
+  [
+   "solaris7",
+   "s7_lionel_weapons_2000.html",
+   "http://www.solaris7.com:80/weapons/weaponlist.asp?CompanyID=178",
+   "20000417204846",
+   "Lionel Industries weapons",
+   "The armory's list of weapons.",
+   "wayback"
+  ],
+  [
+   "solaris7",
+   "s7_lionel_ship_corianon.html",
+   "http://www.solaris7.com:80/ships/shipinfo.asp?ID=152",
+   "20000622073036",
+   "Corianon COR-1",
+   "Design page. E-mail addresses were removed from this copy.",
+   "wayback"
+  ],
+  [
+   "solaris7",
+   "s7_lionel_ship_carivima.html",
+   "http://www.solaris7.com:80/ships/shipinfo.asp?ID=175",
+   "20001030070754",
+   "Carivima Bulk Cruiser CRV-1CR",
+   "Design page. E-mail addresses were removed from this copy.",
+   "wayback"
+  ],
+  [
+   "solaris7",
+   "s7_lionel_weapon_pulse-cannon.html",
+   "http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=363",
+   "20001026104115",
+   "Pulse Cannon",
+   "Weapon page. E-mail addresses were removed from this copy.",
+   "wayback"
+  ],
+  [
+   "solaris7",
+   "s7_lionel_weapon_multihead-rocket-launcher.html",
+   "http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=364",
+   "20001026112048",
+   "Multihead Rocket Launcher",
+   "Weapon page. E-mail addresses were removed from this copy.",
+   "wayback"
+  ],
+  [
+   "solaris7",
+   "s7_lionel_weapon_micromissile-lrm-5.html",
+   "http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=568",
+   "20001026114349",
+   "MicroMissile LRM-5",
+   "Weapon page. E-mail addresses were removed from this copy.",
+   "wayback"
+  ],
+  [
+   "solaris7",
+   "s7_lionel_weapon_micromissile-lrm-10.html",
+   "http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=569",
+   "20001026132152",
+   "MicroMissile LRM-10",
+   "Weapon page. E-mail addresses were removed from this copy.",
+   "wayback"
+  ],
+  [
+   "solaris7",
+   "s7_lionel_weapon_micromissile-lrm-15.html",
+   "http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=570",
+   "20001026130459",
+   "MicroMissile LRM-15",
+   "Weapon page. E-mail addresses were removed from this copy.",
+   "wayback"
+  ],
+  [
+   "solaris7",
+   "s7_lionel_weapon_micromissile-lrm-20.html",
+   "http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=571",
+   "20001026140817",
+   "MicroMissile LRM-20",
+   "Weapon page. E-mail addresses were removed from this copy.",
+   "wayback"
+  ],
+  [
+   "solaris7",
+   "s7_lionel_weapon_firebolt-missile-launcher.html",
+   "http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=572",
+   "20001026142812",
+   "Firebolt Missile Launcher",
+   "Weapon page. E-mail addresses were removed from this copy.",
+   "wayback"
+  ],
+  [
+   "solaris7",
+   "s7_lionel_weapon_sniper-rifle.html",
+   "http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=611",
+   "20001120075800",
+   "Sniper Rifle",
+   "Weapon page. E-mail addresses were removed from this copy.",
+   "wayback"
+  ],
+  [
+   "solaris7",
+   "s7_lionel_weapon_45mm-chain-gun.html",
+   "http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=612",
+   "20001026155123",
+   "45mm Chain Gun",
+   "Weapon page. E-mail addresses were removed from this copy.",
+   "wayback"
+  ],
+  [
+   "solaris7",
+   "s7_lionel_weapon_fire-blossom-small.html",
+   "http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=613",
+   "20001008174746",
+   "Fire Blossom (Small)",
+   "Weapon page. E-mail addresses were removed from this copy.",
+   "wayback"
+  ],
+  [
+   "solaris7",
+   "s7_lionel_weapon_fire-blossom-large.html",
+   "http://www.solaris7.com:80/weapons/weaponinfo.asp?ID=614",
+   "20001008165828",
+   "Fire Blossom (Large)",
+   "Weapon page. E-mail addresses were removed from this copy.",
+   "wayback"
   ]
  ],
  "fan": [
@@ -2569,6 +2794,142 @@
    "Snowjeepney",
    "s7_thread_wolfhound-iic-3.html",
    "The page details the design specifications and capabilities of the Wolfhound IIC 3 battlemech, a Clan-tech variant of the Wolfhound. 2 posts; started 30 December 2018."
+  ],
+  [
+   "solaris7",
+   "Fiction / Humor",
+   "Home Defense Meme",
+   "Captain; contributors Warhawk, Prince",
+   "s7_thread_home-defense-meme.html",
+   "A short comic piece: four pirates, one hangar, and an Atlas kept for home defense. 5 posts; started 18 August 2023."
+  ],
+  [
+   "solaris7",
+   "Artwork / Alpha Strike",
+   "Stolen Images",
+   "Thunder; contributors Prince, icehellion, Snowjeepney",
+   "s7_thread_stolen-images.html",
+   "Custom Alpha Strike cards posted as pictures; the card art comes from other artists. The pictures themselves were not saved. 21 posts; started 25 June 2018."
+  ],
+  [
+   "solaris7",
+   "Archive / BattleMech",
+   "List of Other People's Designs I Have From the Old Solaris 7 (the sheet)",
+   "Fabrizo",
+   "s7_fabrizo_design_list_20261218.csv",
+   "The list itself: who designed what, by armory, with tonnages. The design files are not in it."
+  ],
+  [
+   "solaris7",
+   "Archive / Armory",
+   "Lionel Industries",
+   "LoneWolf",
+   "s7_lionel_armory_20000607.html",
+   "The armory's own list: 52 BattleMechs, 6 ProtoMechs, 6 fighters, 19 vehicles, 2 ships and 11 weapons. Its author's own site was on GeoCities: see archive/geocities, Lone Wolf's Battletech Den."
+  ],
+  [
+   "solaris7",
+   "JumpShip",
+   "Corianon COR-1",
+   "LoneWolf",
+   "s7_lionel_ship_corianon.html",
+   "A 100,000-ton combat JumpShip with its full weapon list."
+  ],
+  [
+   "solaris7",
+   "WarShip",
+   "Carivima Bulk Cruiser CRV-1CR",
+   "LoneWolf",
+   "s7_lionel_ship_carivima.html",
+   "An 850,000-ton WarShip with its full weapon list."
+  ],
+  [
+   "solaris7",
+   "Equipment / Rules",
+   "Pulse Cannon",
+   "LoneWolf",
+   "s7_lionel_weapon_pulse-cannon.html",
+   "A custom weapon with its figures and rules."
+  ],
+  [
+   "solaris7",
+   "Equipment / Rules",
+   "Multihead Rocket Launcher",
+   "LoneWolf",
+   "s7_lionel_weapon_multihead-rocket-launcher.html",
+   "A custom weapon with its figures and rules."
+  ],
+  [
+   "solaris7",
+   "Equipment / Rules",
+   "MicroMissile LRM-5",
+   "LoneWolf",
+   "s7_lionel_weapon_micromissile-lrm-5.html",
+   "A custom weapon with its figures and rules."
+  ],
+  [
+   "solaris7",
+   "Equipment / Rules",
+   "MicroMissile LRM-10",
+   "LoneWolf",
+   "s7_lionel_weapon_micromissile-lrm-10.html",
+   "A custom weapon with its figures and rules."
+  ],
+  [
+   "solaris7",
+   "Equipment / Rules",
+   "MicroMissile LRM-15",
+   "LoneWolf",
+   "s7_lionel_weapon_micromissile-lrm-15.html",
+   "A custom weapon with its figures and rules."
+  ],
+  [
+   "solaris7",
+   "Equipment / Rules",
+   "MicroMissile LRM-20",
+   "LoneWolf",
+   "s7_lionel_weapon_micromissile-lrm-20.html",
+   "A custom weapon with its figures and rules."
+  ],
+  [
+   "solaris7",
+   "Equipment / Rules",
+   "Firebolt Missile Launcher",
+   "LoneWolf",
+   "s7_lionel_weapon_firebolt-missile-launcher.html",
+   "A custom weapon with its figures and rules."
+  ],
+  [
+   "solaris7",
+   "Equipment / Rules",
+   "Sniper Rifle",
+   "LoneWolf",
+   "s7_lionel_weapon_sniper-rifle.html",
+   "A custom weapon with its figures and rules."
+  ],
+  [
+   "solaris7",
+   "Equipment / Rules",
+   "45mm Chain Gun",
+   "LoneWolf",
+   "s7_lionel_weapon_45mm-chain-gun.html",
+   "A custom weapon with its figures and rules."
+  ],
+  [
+   "solaris7",
+   "Equipment / Rules",
+   "Fire Blossom (Small)",
+   "LoneWolf",
+   "s7_lionel_weapon_fire-blossom-small.html",
+   "A custom weapon with its figures and rules."
+  ],
+  [
+   "solaris7",
+   "Equipment / Rules",
+   "Fire Blossom (Large)",
+   "LoneWolf",
+   "s7_lionel_weapon_fire-blossom-large.html",
+   "A custom weapon with its figures and rules."
   ]
  ]
 }

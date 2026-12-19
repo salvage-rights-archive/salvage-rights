@@ -10,6 +10,26 @@ This report was extended in a second pass on the same day: the **47 other Geocit
 
 **Image retry pass (2026-12-16):** the unsaved continuation image links were retried in small batches with pauses and retries. The queue held **606 Geocities-host links** (the old 584-item queue plus 22 linked-page image links not saved before); **448 new images were saved** and **158 links with no Wayback image capture were removed from the queue**. Five non-Geocities assets (counters, ads and a webring logo) were skipped. No links were left failed.
 
+## Lone Wolf's Battletech Den: design files and Solaris7 (2026-12-18)
+
+The Den (`pages/other_geocities/og16_geocities.com_lone_wolf_s_battletech_den.html`) is the author's own site for **Lionel Industries**. Its production page (`linked/sub061_Mechs.html`) links to the author's armory on Solaris7, and that armory's page links back here, so the two are by the same person. The author signs as Lone Wolf here and as LoneWolf on Solaris7.
+
+The second pass saved the production page but not the seven design files behind it. They are saved now from captures of 9 January 2000, as `pages/other_geocities/linked/sub173` to `sub179`:
+
+| File | Design |
+|---|---|
+| `sub173_yellowj.txt` | YLJ-3 Yellowjacket, 25 tons |
+| `sub174_lynx.txt` | LNX-1 Lynx, 30 tons |
+| `sub175_riveter.txt` | RVT-01B Riveter, 40 tons |
+| `sub176_hunter3F.txt` | HTR-3F Hunter, 40 tons |
+| `sub177_hunter4B.txt` | HTR-4B Hunter, 50 tons |
+| `sub178_ranger.txt` | R-1R Ranger, 60 tons |
+| `sub179_coffin.txt` | CFN-2E Coffin, 65 tons |
+
+They are in the three CSV indexes; the counts elsewhere in this report are those of the earlier passes. The Solaris7 side (the armory's list of 96 designs, and the pages of the two ships and eleven weapons among them) is in `archive/dead-sites/pages/solaris7/s7_lionel_*`.
+
+E-mail addresses in these copies were replaced with `e-mail-removed` on 2026-12-19, so the sizes in the manifests are those of the pages as captured. Run `python archive/strip-addresses.py --apply` after any rebuild. Zip and PDF files are kept as they were.
+
 ## How this folder is organised
 
 | Path | Contents |
@@ -341,7 +361,7 @@ This report was extended in a second pass on the same day: the **47 other Geocit
 | Geocities | other_geocities | `pages/other_geocities/linked/sub060_Inside.html` | Capital of the Perith System Lionel Industries HQ Diameter: 15,575 KM Gravity: 1.2 Gs Compostion: Medium-Iron Length of | — | — | 20090805055559 | 2730 | http://www.geocities.com/TimesSquare/Maze/8509/Inside.html |
 | Geocities | other_geocities | `pages/other_geocities/linked/sub061_Mechs.html` | Main Lines of Lionel Products This is a link to my armory on Solaris7. It has various lines of mechs, vehicles, and othe | — | — | 20090805055559 | 6630 | http://www.geocities.com/TimesSquare/Maze/8509/Mechs.html |
 | Geocities | other_geocities | `pages/other_geocities/linked/sub062_techno.html` | Lionel Research Labs Welcome to the Lionel Research Labs, where all kinds of new and unusual weapons and gadgets are bei | — | — | 20090805055601 | 2077 | http://www.geocities.com/TimesSquare/Maze/8509/techno.html |
-| Geocities | other_geocities | `pages/other_geocities/linked/sub063_aerobuild.txt` | Subject: Aerotech Date: Tue, 07 Jul 1998 18:33:48 -0400 From: Halliday Chris <e-mail-removed> To: dtwill@frognet. | — | — | 20090805055600 | 2543 | http://www.geocities.com/TimesSquare/Maze/8509/aerobuild.txt |
+| Geocities | other_geocities | `pages/other_geocities/linked/sub063_aerobuild.txt` | Subject: Aerotech Date: Tue, 07 Jul 1998 18:33:48 -0400 From: Halliday Chris <e-mail-removed> To: e-mail-removed | — | — | 20090805055600 | 2543 | http://www.geocities.com/TimesSquare/Maze/8509/aerobuild.txt |
 | Geocities | other_geocities | `pages/other_geocities/linked/sub064_aeroclass1.txt` | These are some of my ideas about how Aerospace Fighters should be used in the game. Some players will just use fighters | — | — | 20090805055600 | 4212 | http://www.geocities.com/TimesSquare/Maze/8509/aeroclass1.txt |
 | Geocities | other_geocities | `pages/other_geocities/linked/sub065_index2.html` | 'Kami's Main Page Welcome! Welcome! Welcome to my new and improved homepage! I will hope to update this section more oft | — | — | 20090805055600 | 3337 | http://www.geocities.com/TimesSquare/Maze/8509/index2.html |
 | Geocities | other_geocities | `pages/other_geocities/linked/sub066_gall1.html` | Image gallery links (21): 3_mechs.gif, tm3_mechs.GIF, 33twlake.jpg, tm33twlake.JPG, arena.jpg, tmarena.JPG, artillery.jp | — | — | 20090829185217 | 1844 | http://geocities.com/Area51/Meteor/6408/gall1.html |

@@ -1,0 +1,474 @@
+SOURCE: http://www.solaris7.com:80/armory/armoryinfo.asp?ID=178
+WAYBACK CAPTURE: 20000607035006
+FILE: pages/solaris7/s7_lionel_armory_20000607.html
+TITLE: Lionel Industries (armory of LoneWolf)
+
+|
+|
+|
+|
+Lionel Industries |
+President:
+LoneWolf
+Location:
+Unknown |
+|
+Lionel Industries, located in the now-Chaos
+March, was established in 3029 as a small
+civilian-vehicle company. In the following
+years, the company has grown to include many
+lines of military production as well as the
+civilian vehicles. It is our purpose to come
+out with quality designs and cheap units
+(usually not both at the same time). We now
+have a working orbital shipyard for producing
+the various dropships, jumpships, and warships
+that everyone is clamoring for. The ProtoMech
+designs that are available here do not come
+out into production until 3090. I figure that
+the Inner Sphere will have been able to reverse
+engineer the Clan ProtoMechs by that time.
+You can also visit the main offices in the Chaos March.
+As of 12/16/3062, Lionel Industries and Rare
+BattleMechs Unlimited have merged. It has now
+become a subsidiary of Lionel Industries.
+|
+|
+|
+BattleMechs - OLD |
+BattleMech Name |
+Tons |
+Files |
+Review? |
+|
+Flinn FLN-1 |
+20T |
+|
+3 |
+Yellowjacket YLJ-1 |
+20T |
+|
+2 |
+Green Hornet GRH-1 |
+20T |
+|
+3 |
+Scouter SCT-2A |
+25T |
+|
+4 |
+Tocscout TCT-1 |
+30T |
+|
+4 |
+Blackguard BLGD-3 |
+30T |
+|
+3 |
+Gremlin GRM-9 |
+30T |
+|
+2 |
+Hollander II BZK-F5 |
+35T |
+|
+5 |
+Goblin GBL-2 |
+35T |
+|
+4 |
+Brown Spider BOS-1A |
+35T |
+|
+4 |
+Prometheus PRM-1H |
+40T |
+|
+3 |
+Shortbow STB-1 |
+40T |
+|
+3 |
+Taipan TAI-1 |
+40T |
+|
+3 |
+Hempsted HSD-1 |
+40T |
+|
+4 |
+SecurityMech SMT-1B |
+45T |
+|
+4 |
+SkyFalcon SKF-1 |
+45T |
+|
+2 |
+Hobgoblin HBG-2 |
+45T |
+|
+3 |
+Dragon Claw DRC-2L |
+50T |
+|
+4 |
+Seraph TRS-1 |
+50T |
+|
+4 |
+Tocseil TCS-1 |
+50T |
+|
+3 |
+Boomslang BOM-1 |
+50T |
+|
+2 |
+Ringhals RGH-1 |
+50T |
+|
+4 |
+Blitzkrieg BTZ-3G |
+50T |
+|
+3 |
+Killer Bee KLB-1 |
+50T |
+|
+2 |
+Badger BDG-1 |
+50T |
+|
+3 |
+Nova NV-1A |
+50T |
+|
+4 |
+Storm Crow STM-1D |
+55T |
+|
+5 |
+Sphinx SPX-1 |
+55T |
+|
+2 |
+Denko DNO-1 |
+60T |
+|
+4 |
+Sniper SPE-1A |
+60T |
+|
+4 |
+Tiger Fang TGF-1G |
+65T |
+|
+2 |
+Thunderer TND-70 |
+65T |
+|
+3 |
+Onager ONG-3s |
+65T |
+|
+4 |
+Cannoneer CAN-1 |
+65T |
+|
+3 |
+Seraph TRS-2 |
+70T |
+|
+3 |
+Templar TMP-1R |
+70T |
+|
+3 |
+Tockris TCK-1 |
+70T |
+|
+2 |
+Battleaxe BTX-1 |
+70T |
+|
+3 |
+Typhoon TYH-A22 |
+75T |
+|
+4 |
+Mamoru MAR-A1 |
+75T |
+|
+4 |
+Orc OR-2C |
+75T |
+|
+4 |
+Gargoyle GRG-1F |
+80T |
+|
+2 |
+VertiMech VRT-C |
+80T |
+|
+|
+VertiMech VRT-D |
+80T |
+|
+|
+VertiMech VRT-K |
+80T |
+|
+|
+VertiMech VRT-M |
+80T |
+|
+|
+VertiMech VRT-S |
+80T |
+|
+3 |
+Warhawk WAH-1K |
+85T |
+|
+3 |
+Highlander III HGN-741 |
+90T |
+|
+4 |
+Lion Crab LCR-000 |
+90T |
+|
+4 |
+Lion Crab LCR-001 |
+90T |
+|
+3 |
+Seraph TSR-3 |
+90T |
+|
+4 |
+|
+ProtoMechs |
+Protomech Name |
+Version |
+Tons |
+Review? |
+|
+Scout |
+1 |
+2T |
+1 |
+Fire Ant |
+1 |
+3T |
+4 |
+Poison Frog |
+1 |
+5T |
+|
+Little Dragon |
+LD-1 |
+5T |
+5 |
+Termite |
+1 |
+7T |
+|
+Azteca Ant |
+AA-1 |
+8T |
+|
+|
+Fighters |
+Fighter Name |
+Version |
+Tons |
+Review? |
+|
+Flying Pirahna |
+FLP-1 |
+20T |
+|
+Guardian (conv.) |
+GDR-1 |
+20T |
+|
+Alpha class Starfury |
+StF-A |
+35T |
+|
+Delta class Starfury |
+StF-D |
+35T |
+|
+Weller |
+WLR-1A |
+40T |
+|
+Marauder Fighter-Bomber(conv.) |
+MFB-1 |
+50T |
+|
+|
+Vehicles |
+Vehicle Name |
+Version |
+Tons |
+Review? |
+|
+Civil Transport |
+CIV-24 |
+5T |
+5 |
+Hovercar |
+CIV-26 |
+10T |
+4 |
+Freight Truck |
+CIV-25 |
+15T |
+5 |
+Fireclaw Flame Tank |
+FFT-1 |
+15T |
+4 |
+Combat Bulldozer |
+CB-1 |
+25T |
+3 |
+Cargo Skiff |
+CIV-28 |
+30T |
+5 |
+Rhino |
+RHO-1 |
+35T |
+3 |
+Whirlwind |
+WRH-1 |
+35T |
+4 |
+Razorback |
+RZB-1 |
+35T |
+3 |
+Predator |
+PDT-1 |
+35T |
+5 |
+Light Armor Vehicle |
+LAV-B1 |
+40T |
+5 |
+Aegis |
+AE-4 |
+50T |
+5 |
+Aegis |
+AE-4A |
+50T |
+5 |
+Aegis |
+AE-5 |
+50T |
+5 |
+Demolisher |
+DMR-1 |
+50T |
+4 |
+Lionel Pro |
+LPr-1 |
+50T |
+5 |
+Hierophant Mortar Carrier |
+HMC-1 |
+70T |
+5 |
+Hydra AA Platform |
+HAAP-1 |
+75T |
+4 |
+Manticore Missile Carrier |
+MMC-1 |
+75T |
+5 |
+|
+Spaceships |
+Ship Name |
+Version |
+Tech |
+|
+Corianon |
+COR-1 |
+Standard |
+Carivima Bulk Cruiser |
+CRV-1CR |
+Standard |
+|
+Weapons |
+Weapon Name |
+Usage |
+Review? |
+|
+Pulse Cannon |
+BattleMech |
+|
+Multihead Rocket Launcher |
+BattleMech |
+|
+MicroMissile LRM-5 |
+BattleMech |
+|
+MicroMissile LRM-10 |
+BattleMech |
+|
+MicroMissile LRM-15 |
+BattleMech |
+|
+MicroMissile LRM-20 |
+BattleMech |
+|
+Firebolt Missile Launcher |
+BattleMech |
+|
+Sniper Rifle |
+BattleMech |
+|
+45mm Chain Gun |
+BattleMech |
+|
+Fire Blossom (Small) |
+Naval |
+|
+Fire Blossom (Large) |
+Naval |
+|
+|
+Warrior Reviews |
+Post Review |
+|
+sremmos
+12/18/99 1:35:26 AM |
+Rating 3
+|
+|
+One question... Can I buy a train from you? |
+|
+|
+Weasel
+10/6/99 3:47:42 PM |
+Rating 3
+|
+|
+There's some worthwhile equipment here...unfortunately,
+there's a bit of repitition, or in some cases, an exact
+copy of an existing design. No errors to speak of.
+Serviceable fluff, but no valid reasoning for the amount of
+designs. No logo either, but what the heck... |
+|
+|
+|
+Overall Rating
+3   |

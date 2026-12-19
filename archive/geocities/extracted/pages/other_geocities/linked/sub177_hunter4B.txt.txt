@@ -1,0 +1,87 @@
+SOURCE: http://www.geocities.com/TimesSquare/Maze/8509/hunter4B.txt
+WAYBACK CAPTURE: 20000109090920
+FILE: pages/other_geocities/linked/sub177_hunter4B.txt
+
+HTR-4B Hunter
+Mass: 50 tons
+Chassis: Lionel Medium Type A
+Power Plant: Magna 250
+Cruising Speed: 54 kph
+Maximum Speed: 88 kph
+Jump Jets: Loadlifter-15
+  Jump Capacity: 150 meters
+Armor: Scaletex/A3 Ferro Fibrous
+Armament:
+  1 Sunflare PPC
+  3 Lionel-4 SRM Racks
+  1 Exar Type A-1 Light Laser
+Manufacturer: Lionel Industries
+  Primary Factory: Inside, Kiesen
+Communications System: Extel-2a
+Targeting and Tracking System: L/I 010
+
+Overview:
+  To make up for the debacle that the 3F Hunter caused, designers
+at Lionel Industries began reworking the design.  Several DCMS
+officials were included in the design process to make comments
+and provide some ideas for improvements.  Five long months later
+the new HTR-4B Hunter began trial runs in the Draconis Combine.
+
+Capabilities:
+  The HTR-4B is a vast improvement over its predecessor in many
+ways.  It is powered by a Magna 250 fusion plant that generates a
+top speed of 88 kph.  Five Loadlifter-15s provide enough lift to
+propel the 'Mech up to 150 meters in any direction.  Armor
+protection is improved by up to 68% with the use of nine tons of
+ferro fibrous armor.  Use of a standard engine and CASE protection
+increases the survivability of the Hunter.
+  A more powerful primary weapon was discussed and several types
+such as the AC/20 were suggested.  Eventually, a PPC was used as
+the main weapon because of weight restrictions.  Three SRM-4 racks
+are the main midrange array for peppering enemies with missiles.
+A small laser provides token damage at point blank range.
+
+Deployment:
+  After thorough testing, the first production run of Hunters now
+accompany many heavy and assault class 'Mechs throughout the
+Combine.  Limited numbers of the HTR-4B are manufactured in the
+main factories in the Chaos March.
+
+
+Type: HTR-4B Hunter
+Technology Base: Inner Sphere
+Tonnage: 50
+Battle Value: 1174
+Cost: 5,000,000 C-bills
+
+Equipment                                                      Mass
+Internal Structure:                                              5
+Engine:                           Magna 250                    12.5
+  Walking MP:                        5
+  Running MP:                        8
+  Jumping MP:                        5
+Heat Sinks:                        10(20)                        0
+Gyro:                                                            3
+Cockpit:                                                         3
+Armor:                              161 FF                       9
+ Head:                 3                         9
+ Center Torso:        16                        20
+ Center Torso (rear):                            8
+ R/L Torso:           12                        16
+ R/L Torso (rear):                               6
+ R/L Arm:              8                        16
+ R/L Leg:             12                        24
+Weapons and Ammo                                     Loc. Cri. Mass
+PPC                                                   RA    3    7
+Small Laser                                            H    1   0.5
+SRM-4                                                 LA    1    2
+SRM-4                                                 LT    1    2
+SRM-4                                                 CT    1    2
+Ammo SRM-4 (25)                                       LT    1    1
+CASE                                                  LT    1   0.5
+2 Jump Jets                                           RT    2    1
+2 Jump Jets                                           LT    2    1
+Jump Jet                                              CT    1   0.5
+
+Created by Lone Wolf
+@7/26/99

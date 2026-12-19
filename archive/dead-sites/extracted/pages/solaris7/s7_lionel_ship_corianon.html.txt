@@ -1,0 +1,160 @@
+SOURCE: http://www.solaris7.com:80/ships/shipinfo.asp?ID=152
+WAYBACK CAPTURE: 20000622073036
+FILE: pages/solaris7/s7_lionel_ship_corianon.html
+TITLE: Corianon COR-1
+
+Corianon Class Jumpship
+Designer: e-mail-removed
+Tech: Standard
+Introduced: 3051
+Mass: 100000 tons
+Length: 313 meters
+Width: 46 meters
+Height: 40 meters
+Sail Diameter: 878 meters
+Fuel: 120 tons tons
+Tons/Burn-day: 11.85
+Safe Thrust: 0.4
+Maximum Thrust:
+Sail Integrity: 3
+KF Drive Integrity: 3
+Heat Sinks: 114
+Structural Integrity: 1
+Armor
+Fore: 13
+Fore-Sides: 11
+Aft-Sides: 11
+Aft: 9
+Weapons |
+Range Values |
+Arc |
+Type |
+Heat |
+S |
+M |
+L |
+Extreme |
+FTR |
+Aft |
+PPC |
+60 |
+1 |
+1 |
+- |
+- |
+- |
+AL |
+Laser |
+24 |
+1 |
+1 |
+- |
+- |
+- |
+AL |
+Laser |
+12 |
+1 |
+- |
+- |
+- |
+- |
+AR |
+Laser |
+24 |
+1 |
+1 |
+- |
+- |
+- |
+AR |
+Laser |
+12 |
+1 |
+- |
+- |
+- |
+- |
+FL |
+Laser |
+16 |
+1 |
+1 |
+- |
+- |
+- |
+FL |
+Laser |
+12 |
+1 |
+- |
+- |
+- |
+- |
+FR |
+Laser |
+16 |
+1 |
+1 |
+- |
+- |
+- |
+FR |
+Laser |
+12 |
+1 |
+- |
+- |
+- |
+- |
+Nose |
+NL |
+52 |
+7 |
+7 |
+7 |
+- |
+- |
+Nose |
+PPC |
+30 |
+2 |
+2 |
+2 |
+- |
+- |
+Nose |
+Laser |
+9 |
+1 |
+- |
+- |
+- |
+- |
+Cargo: 274 tons
+Bay 1:
+Cargo
+(2)
+2
+Door(s)
+Bay 2:
+N/A
+()
+0 Door(s)
+Bay 3:
+N/A
+()
+0 Door(s)
+Dropship Capacity: 0
+Grav Deck: 1
+Escape Pods: 0
+Life Boats: 0
+Crew: 0
+Armament
+1 NL/35
+2 ER PPCs
+6 PPCs
+10 Large Lasers
+17 Medium Lasers
+Notes: The Corianon is an attempt to make a Combat Jumpship. This particular model is in the corvette class for warships and is built for anti-fighter/anti-dropship roles for planetary defense, fleet escort, and to accompany warships that do not have anti-fighter capabilities. It carries many different energy weapons for it's anti-fighter role. For dropships and larger targets we were able to fit an NL/35 capital laser onto the nose. This provides it with a formidable armament for it's size.
+History: From 3051 to 3060, 20 of these ships have been finished, with three remaining with our factory center for defense. So far, we are unable to fill out orders for this ship and are planning an extension to the shipyards.
