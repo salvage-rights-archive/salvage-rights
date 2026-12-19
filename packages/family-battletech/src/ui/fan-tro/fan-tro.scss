@@ -486,18 +486,36 @@
   font-weight: 600;
 }
 
-/* The units built from a Sampson design entry, one line each with its links. */
-.ft-units {
-  list-style: none;
-  padding: 0;
-  display: grid;
-  gap: 0.5rem;
+// The model chooser of a chassis entry, no wider than its names need.
+.ft-model {
+  flex: 0 1 24rem;
+  max-width: 24rem;
+  margin: 0;
 }
-.ft-units li {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.4rem;
+
+.ft-all {
+  margin-bottom: var(--sr-space-3);
+}
+
+.ft-commands {
+  margin: var(--sr-space-2) 0 0;
+  padding-left: var(--sr-space-4);
+  overflow-wrap: anywhere;
+}
+
+// A chassis on the page of all fan units: its name and maker, its model to choose, its links.
+.ft-chassis {
+  display: grid;
+  gap: var(--sr-space-2);
+  padding: var(--sr-space-3);
+  background: var(--sr-surface);
+  border: var(--sr-border) solid var(--sr-line);
+  border-radius: var(--sr-radius);
+
+  h3,
+  p {
+    margin: 0;
+  }
 }
 
 // A design entry's own list of the special equipment it carries, under its readout and story.

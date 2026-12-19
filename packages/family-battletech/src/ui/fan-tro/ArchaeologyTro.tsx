@@ -1,7 +1,7 @@
 // The Archaeology-TRO on the Fan TROs page: a family card of its own, with a tile for each dead fan site it was dug out of.
 // Each tile opens that site's own page (ArchaeologySitePage.tsx, Solaris7Page.tsx).
 import { ARCHAEOLOGY_SITES } from "../../data/archaeology-tro";
-import { SOLARIS7_BAYS, SOLARIS7_META } from "../../data/solaris7-bays";
+import { SOLARIS7_AUTHOR_BAYS, SOLARIS7_META } from "../../data/solaris7-bays";
 import { SOLARIS7_HOME, SOLARIS7_WORK_COUNT, siteHref, siteState, solaris7State } from "./archaeology";
 import { familyState } from "../../data/fan-tro-wiring";
 import { SiteEmblem, Tiles } from "./ArchaeologyTiles";
@@ -21,7 +21,7 @@ const TILES: readonly TileItem[] = [
     id: "solaris7",
     to: SOLARIS7_HOME,
     name: SOLARIS7_META.title,
-    meta: `Dead site · ${String(SOLARIS7_BAYS.length)} author bays · ${String(SOLARIS7_WORK_COUNT)} works`,
+    meta: `Dead site · ${String(SOLARIS7_AUTHOR_BAYS.length)} author bays · ${String(SOLARIS7_WORK_COUNT)} works`,
     emblem: <SiteEmblem id="solaris7" state={solaris7State()} />,
     state: solaris7State(),
   },

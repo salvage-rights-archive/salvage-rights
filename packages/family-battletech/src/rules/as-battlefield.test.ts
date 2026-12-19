@@ -228,7 +228,10 @@ describe("munitions and special armor (ASCE pp. 76-91, 143-150)", () => {
     expect(munitionEffect({ id: "precision", damage: 3, value: 2, targetType: "BM", tmm: 2 })).toMatchObject({ nearMiss: 2, nearDamage: 2 });
     expect(munitionEffect({ id: "inferno", damage: 3, value: 3, targetType: "BM" })).toMatchObject({ damage: 1, heat: 2 });
     expect(munitionEffect({ id: "thunder", damage: 3, value: 0, targetType: "BM" }).density).toBe(1);
-    expect(MUNITIONS.every((m) => Number(m.page) >= 145 && Number(m.page) <= 150)).toBe(true);
+    const fanMade = MUNITIONS.filter((m) => m.page === "fan-made");
+    expect(fanMade.map((m) => m.id)).toEqual(["boosted-ac", "beehive", "spitfire"]);
+    expect(fanMade.every((m) => m.name.endsWith(", fan-made"))).toBe(true);
+    expect(MUNITIONS.filter((m) => !fanMade.includes(m)).every((m) => Number(m.page) >= 145 && Number(m.page) <= 150)).toBe(true);
   });
 
   it("takes armor and missile defence off a hit", () => {

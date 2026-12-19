@@ -15,10 +15,19 @@ export interface FanEarned {
 
 /** The abilities the gear earns, given how many of a set of catalog ids the unit carries. */
 export function fanGearSpecials(countOf: (ids: string[]) => number): FanEarned[] {
-  return FAN_EQUIPMENT_SPECIALS.flatMap((entry) => {
+  const earned = new Map<string, FanEarned>();
+  for (const entry of FAN_EQUIPMENT_SPECIALS) {
     const n = countOf(entry.ids);
-    return n === 0 ? [] : entry.codes.map((code) => ({ code, values: entry.counted === true ? [String(n)] : [], because: entry.because, cite: entry.cite }));
-  });
+    if (n === 0) continue;
+    const values = entry.counted === true ? [String(n)] : entry.value === undefined ? [] : [entry.value];
+    for (const code of entry.codes) {
+      const had = earned.get(code);
+      // Boosted rounds of two bores are one ability that names both: BAC5/10.
+      if (had) had.values.push(...values);
+      else earned.set(code, { code, values, because: entry.because, cite: entry.cite });
+    }
+  }
+  return [...earned.values()];
 }
 
 const TORSO = new Set(["CT", "LT", "RT"]);

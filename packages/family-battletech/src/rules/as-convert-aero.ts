@@ -4,7 +4,7 @@
 // nothing throws on a record it does not understand. The figures and their pages are in data/as-convert-aero.ts; the ground conversion this
 // follows (and borrows its heat functions and tables from) is rules/as-convert.ts. Only a record of the current edition is converted: the Companion
 // converts from the current construction figures, so an older edition's record is first copied to the current edition (a finding says so).
-import { FAN_AS_WEAPON_TABLE, FAN_WEAPON_ROW_OF } from "../data/as-convert-fan";
+import { FAN_AS_WEAPON_TABLE, FAN_WEAPON_ROW_OF, fanAmmoIds } from "../data/as-convert-fan";
 import { fanGearSpecials } from "./as-convert-fan-gear";
 import {
   AERO_ARMOR,
@@ -107,7 +107,7 @@ function ammoIdsFor(weaponId: string): string[] {
   const stem = stemOf(weaponId).replace(/-lsw$/, "");
   const lb = /^lb-(\d+)-x-ac$/.exec(stem);
   if (lb) return [`ammo-lb-${lb[1]}-x-${tech}`, `ammo-lb-${lb[1]}-x-cluster-${tech}`];
-  return [`ammo-${stem}-${tech}`, `ammo-${stem}-half-${tech}`];
+  return [`ammo-${stem}-${tech}`, `ammo-${stem}-half-${tech}`, ...fanAmmoIds(weaponId)];
 }
 
 /**

@@ -3,6 +3,7 @@
 import { beforeAll, describe, expect, it } from "vitest";
 import { ARCHAEOLOGY_EQUIPMENT } from "../../data/archaeology-tro";
 import { DEFAULT_AERO_EDITION } from "../../data/aero";
+import { FAN_EQUIPMENT_SPECIALS } from "../../data/as-convert-fan";
 import { PLEIADES_WITHOUT_CARD, familyState, itemWiring, pleiadesWiring, wiringState } from "../../data/fan-tro-wiring";
 import { PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
 import { PLEIADES_EQUIPMENT } from "../../data/pleiades-mechworks";
@@ -88,8 +89,14 @@ describe("the equipment", () => {
     }
   });
 
+  it("of Pleiades and the archive is all in Alpha Strike", () => {
+    expect(ROWS.filter((row) => itemWiring(row.id, row.units).some((one) => !one.wired)).map((row) => row.id)).toEqual([]);
+  });
+
   it("changes a card exactly where the wiring says Alpha Strike takes notice of it", () => {
-    for (const row of ROWS.filter((one) => one.kind !== "ammunition" || one.id === "ammo-screamer-narc-pods-is")) {
+    // A weapon's plain rounds are counted with the weapon; a round that earns an ability is held to it here.
+    const special = new Set(FAN_EQUIPMENT_SPECIALS.flatMap((one) => one.ids));
+    for (const row of ROWS.filter((one) => one.kind !== "ammunition" || special.has(one.id))) {
       const wired = itemWiring(row.id, row.units).find((one) => one.game === "Alpha Strike")?.wired;
       const types = row.units ?? ["mech"];
       let before: string;

@@ -1,51 +1,56 @@
 // The fan-made designs of the Fan TROs on the Alpha Strike home: each opens as a converted card to check and save (AsUnitPage.tsx). A saved card is an
 // ordinary unit of the player's, so a force, the table and an Aces game can take it.
+import { useState } from "react";
 import { Link } from "react-router";
-import { PLEIADES_WITHOUT_CARD } from "../../data/fan-tro-wiring";
-import { PLEIADES_DESIGNS, pleiadesDesignId } from "../../data/pleiades-designs";
-import { SAMPSON_FIGHTERS, SAMPSON_LARGE, sampsonFighterId, sampsonLargeId, sampsonLargeName } from "../../data/sampson-aero";
-import { SAMPSON_SPECS, sampsonDesignId } from "../../data/sampson-designs";
-import { TEAM_SAMPLES } from "../../data/team-samples";
+import { countText } from "../fan-tro/chassis-groups";
+import type { ChassisGroup } from "../fan-tro/chassis-groups";
+import { FAN_MAKERS, FAN_UNITS, choiceWord, entryName, groupFanUnits, optionLabel } from "../fan-tro/fan-units";
+import type { FanUnit } from "../fan-tro/fan-units";
+import ModelPicker from "../fan-tro/ModelPicker";
 
-interface FanCard {
-  id: string;
-  name: string;
+/** Each maker's designs that have a complete card, one row for each chassis. */
+const MAKERS = FAN_MAKERS.map((name) => ({ name, groups: groupFanUnits(FAN_UNITS.filter((unit) => unit.maker === name && unit.card !== undefined)) }));
+
+function ChassisRow({ group }: { group: ChassisGroup<FanUnit> }) {
+  const [picked, setPicked] = useState(group.models[0].id);
+  const unit = group.models.find((one) => one.id === picked) ?? group.models[0];
+  return (
+    <li className="bt-row">
+      <span className="bt-row__text">{entryName(group)}</span>
+      {group.models.length > 1 && (
+        <ModelPicker
+          chassis={group.chassis}
+          word={choiceWord(group)}
+          options={group.models.map((one) => ({ id: one.id, label: optionLabel(one, group) }))}
+          value={unit.id}
+          onChange={setPicked}
+        />
+      )}
+      {unit.card !== undefined && (
+        <span className="bt-row__actions">
+          <Link className="bt-button bt-button--secondary" aria-label={`${unit.name}: open the card`} to={unit.card}>
+            Open
+          </Link>
+        </span>
+      )}
+    </li>
+  );
 }
-
-const MAKERS: readonly { name: string; cards: readonly FanCard[] }[] = [
-  {
-    name: "Sampson Mechanized Industries",
-    cards: [
-      ...SAMPSON_SPECS.map((spec) => ({ id: sampsonDesignId(spec), name: spec.name })),
-      ...SAMPSON_FIGHTERS.map((spec) => ({ id: sampsonFighterId(spec), name: spec.name })),
-      ...SAMPSON_LARGE.map((spec) => ({ id: sampsonLargeId(spec), name: sampsonLargeName(spec) })),
-    ],
-  },
-  { name: "Pleiades Mechworks", cards: PLEIADES_DESIGNS.filter((spec) => !PLEIADES_WITHOUT_CARD.includes(spec.name)).map((spec) => ({ id: pleiadesDesignId(spec), name: spec.name })) },
-  { name: "Salvage Rights Archive Team", cards: TEAM_SAMPLES.map((spec) => ({ id: spec.id, name: spec.mode === "" ? spec.name : `${spec.name} (${spec.mode})` })) },
-];
 
 export default function AsFanMade() {
   return (
     <section className="bt-section" aria-labelledby="as-fan-made">
       <h2 id="as-fan-made">Fan-made designs</h2>
       <p className="bt-hint">
-        The designs of the Fan TROs, converted from their Classic or AeroTech records. Open one to check its card; it is saved only when you press Save, and then
+        The designs of the Fan TROs, converted from their Classic or AeroTech records. Where a chassis has several models, choose one. Open it to check its card; it is saved only when you press Save, and then
         your forces and Aces games can use it. Never OFFICIAL.
       </p>
       {MAKERS.map((maker) => (
         <details key={maker.name}>
-          <summary>{`${maker.name} (${String(maker.cards.length)})`}</summary>
+          <summary>{`${maker.name} (${countText(maker.groups)})`}</summary>
           <ul className="bt-list">
-            {maker.cards.map((card) => (
-              <li key={card.id} className="bt-row">
-                <span className="bt-row__text">{card.name}</span>
-                <span className="bt-row__actions">
-                  <Link className="bt-button bt-button--secondary" aria-label={`${card.name}: open the card`} to={`/battletech/alpha-strike/unit?id=${encodeURIComponent(card.id)}`}>
-                    Open
-                  </Link>
-                </span>
-              </li>
+            {maker.groups.map((group) => (
+              <ChassisRow key={group.key} group={group} />
             ))}
           </ul>
         </details>

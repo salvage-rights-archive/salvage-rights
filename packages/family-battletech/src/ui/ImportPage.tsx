@@ -57,7 +57,9 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
   const [builtUnder, setBuiltUnder] = useState<string>();
   const [typedKey, setTypedKey] = useState("");
   const [showKey, setShowKey] = useState(false);
-  const [reference, setReference] = useState("");
+  // An entry elsewhere in the app may name the unit to import (?ref=bm 474).
+  const asked = parseMordelRef(params.get("ref") ?? "") === null ? "" : (params.get("ref") ?? "");
+  const [reference, setReference] = useState(asked);
   const [status, setStatus] = useState("");
   const [problem, setProblem] = useState("");
   const waiting = () => {
@@ -412,6 +414,7 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
       <>
       <section className="bt-section" aria-labelledby="bt-key">
         <h2 id="bt-key">Your key</h2>
+        {asked !== "" && !storedKey && <p>{`To import Mordel unit ${asked}, save your own Mordel key here first. The unit is then filled in below, ready to import.`}</p>}
         {storedKey ? (
           <>
             <p>A key is saved on this device.</p>

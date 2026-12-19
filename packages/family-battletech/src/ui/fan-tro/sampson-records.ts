@@ -7,10 +7,15 @@ import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-
 import { SAMPSON_FIGHTERS, SAMPSON_LARGE, sampsonFighterId, sampsonLargeId, sampsonLargeName } from "../../data/sampson-aero";
 import type { FanGame } from "../../data/fan-tro-wiring";
 import { editorHref, sheetHref } from "../aero/routes";
+import { massText } from "./chassis-groups";
+import type { ChassisKey } from "./chassis-groups";
 
-export interface SampsonUnitLink {
+export interface SampsonUnitLink extends ChassisKey {
   id: string;
   name: string;
+  model: string;
+  /** Its designer, where the site carried someone else's design. */
+  by?: string;
   /** Where it opens and prints, and its Alpha Strike card where the app makes one. */
   editor: string;
   sheet: string;
@@ -36,6 +41,10 @@ const groundLink = (spec: PleiadesMechSpec | PleiadesVehicleSpec): SampsonUnitLi
   return {
     id: sampsonDesignId(spec),
     name: spec.name,
+    chassis: spec.chassis,
+    type: mech ? "'Mech" : "Vehicle",
+    mass: massText(spec.tons),
+    model: spec.model === "" ? spec.name : spec.model,
     editor: `${mech ? "/battletech/classic/editor" : "/battletech/classic/vehicle-editor"}?id=${id}`,
     sheet: `${mech ? "/battletech/classic/sheet" : "/battletech/classic/vehicle-sheet"}?id=${id}`,
     card: cardHref(sampsonDesignId(spec)),
@@ -44,15 +53,24 @@ const groundLink = (spec: PleiadesMechSpec | PleiadesVehicleSpec): SampsonUnitLi
   };
 };
 
+/** The site's own designs are by its two authors; the others name their designer, as far as the page does. */
+const byOf = (entry: string | undefined): { by?: string } => {
+  const by = SAMPSON_DESIGNS.find((design) => design.id === entry)?.by;
+  return by === undefined || by === "Nic and Chris" ? {} : { by };
+};
+const LARGE_TYPES: Readonly<Record<string, string>> = { dropship: "DropShip", jumpship: "JumpShip", warship: "WarShip", station: "Space station" };
+
 const UNITS: readonly (SampsonUnitLink & { entry: string | undefined })[] = [
-  ...SAMPSON_SPECS.map((spec) => ({ ...groundLink(spec), entry: sampsonEntryOf(spec) })),
+  ...SAMPSON_SPECS.map((spec) => ({ ...groundLink(spec), ...byOf(sampsonEntryOf(spec)), entry: sampsonEntryOf(spec) })),
   ...SAMPSON_FIGHTERS.map((spec) => ({
-    id: sampsonFighterId(spec), name: spec.name, editor: editorHref(sampsonFighterId(spec)), sheet: sheetHref(sampsonFighterId(spec)), card: cardHref(sampsonFighterId(spec)), game: "AeroTech" as const, where: AERO, entry: spec.entry,
+    id: sampsonFighterId(spec), name: spec.name, chassis: spec.chassis, type: "Aerospace fighter", mass: massText(spec.tons), model: spec.model, editor: editorHref(sampsonFighterId(spec)), sheet: sheetHref(sampsonFighterId(spec)), card: cardHref(sampsonFighterId(spec)), game: "AeroTech" as const, where: AERO, entry: spec.entry,
   })),
   ...SAMPSON_LARGE.map((spec) => ({
-    id: sampsonLargeId(spec), name: sampsonLargeName(spec), editor: editorHref(sampsonLargeId(spec)), sheet: sheetHref(sampsonLargeId(spec)), card: cardHref(sampsonLargeId(spec)), game: "AeroTech" as const, where: AERO, entry: spec.entry,
+    id: sampsonLargeId(spec), name: sampsonLargeName(spec), chassis: spec.name, type: LARGE_TYPES[spec.kind] ?? spec.kind, mass: massText(spec.mass), model: spec.designation ?? spec.name, editor: editorHref(sampsonLargeId(spec)), sheet: sheetHref(sampsonLargeId(spec)), card: cardHref(sampsonLargeId(spec)), game: "AeroTech" as const, where: AERO, entry: spec.entry,
   })),
 ];
+
+export const SAMPSON_UNITS: readonly SampsonUnitLink[] = UNITS;
 
 /** Every catalog id a design entry's units mount, from their specs (a ground mount is [id, location, n], an aerospace one [arc, id, n]). */
 const MOUNTED = new Map<string, Set<string>>();

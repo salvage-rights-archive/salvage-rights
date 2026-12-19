@@ -11,11 +11,18 @@
 // - What Alpha Strike has no rule for is left out and said so: splash around the target (the Block Clearer, the Ultra PPC), the EMP cannon's +3
 //   to-hit, and the Mech Buster's struts.
 // - The Ultra PPC fires once in four turns: its damage and heat are a quarter, as its Battle Value is.
+// - Pleiades Mechworks (docs/pleiades-alpha-strike.md): a rotary autocannon does the damage of 4 shots and makes the heat of 6, as the canon
+//   rotary rows do (RAC/5: 4 x 5 is 2, heat 6). An improved weapon fires as the standard one, so it uses the book's own row.
 import type { AsWeaponRow } from "./as-convert";
 import { SAMPSON_FIGURES_BOOK } from "./archaeology-sampson-figures";
 import { EXTENDABLE_TURRET_BOOK, EXTENDABLE_TURRET_IDS } from "./extendable-turret";
+import {
+  PLEIADES_AC12, PLEIADES_ALCYONE, PLEIADES_AMMO_FEED, PLEIADES_AUTOCANNONS, PLEIADES_BLUE_SAVIOUR, PLEIADES_BOOSTED_AMMO, PLEIADES_GRAB_BAG, PLEIADES_PERSONAL_ECM,
+  PLEIADES_SMOKE_LAUNCHER, PLEIADES_SR1,
+} from "./pleiades-books";
 
 const SAMPSON = { book: SAMPSON_FIGURES_BOOK, page: 1, checked: "text" as const };
+const post = (book: string) => ({ book, page: 1, checked: "text" as const });
 
 const fan = (
   section: AsWeaponRow["section"],
@@ -25,7 +32,8 @@ const fan = (
   tc: boolean,
   notes: string[],
   builtInRounds = false,
-): AsWeaponRow => ({ tech: "is", section, name, heat, short, medium, long, extreme, tc, notes, cite: SAMPSON, checked: "text", ...(builtInRounds ? { builtInRounds: true } : {}) });
+  cite: AsWeaponRow["cite"] = SAMPSON,
+): AsWeaponRow => ({ tech: "is", section, name, heat, short, medium, long, extreme, tc, notes, cite, checked: "text", ...(builtInRounds ? { builtInRounds: true } : {}) });
 
 /** Our rows, keyed like the book's by `tech/name`; the names keep clear of the book's (the Sampson Heavy Flamer is not the canon Heavy Flamer). */
 export const FAN_AS_WEAPON_TABLE: AsWeaponRow[] = [
@@ -46,6 +54,14 @@ export const FAN_AS_WEAPON_TABLE: AsWeaponRow[] = [
   // Mech Busters: 15 damage, minimum 1, 2/6/18 (Short x 11/12); 30 damage, minimum 2, 3/8/22 (Short x 0.83, as the Gauss Rifle).
   fan("ballistic", "Light Mech Buster Assault Cannon", 8, [1.375, 1.5, 1.5, null], true, []),
   fan("ballistic", "Heavy Mech Buster Assault Cannon", 15, [2.49, 3, 3, null], true, []),
+  // Pleiades autocannons: 12 damage at 4/8/12; light 10 at 4/8/12 and 20 at 2/4/6; rotary 4 x 10 and 4 x 20 at the same ranges, heat 6 x 3 and 6 x 7.
+  fan("ballistic", "Autocannon/12", 4, [1.2, 1.2, null, null], true, ["AC"], false, post(PLEIADES_AC12)),
+  fan("ballistic", "Light Autocannon/10", 3, [1, 1, null, null], true, ["AC"], false, post(PLEIADES_AUTOCANNONS)),
+  fan("ballistic", "Light Autocannon/20", 7, [2, 2, null, null], true, ["AC"], false, post(PLEIADES_AUTOCANNONS)),
+  fan("ballistic", "Rotary Autocannon/10", 18, [4, 4, null, null], true, [], false, post(PLEIADES_AUTOCANNONS)),
+  fan("ballistic", "Rotary Autocannon/20", 42, [8, 8, null, null], true, [], false, post(PLEIADES_AUTOCANNONS)),
+  // The vehicle recoilless rifle: 3 damage at 2/4/6, as the canon Light Rifle's 0.3. Its 2D6 against infantry has no Alpha Strike rule.
+  fan("ballistic", "Vehicle-Mounted Recoilless Rifle", 0, [0.3, 0.3, null, null], true, [], false, post(PLEIADES_GRAB_BAG)),
 ];
 
 /** Abilities our fan-made equipment earns, as the book's equipment table (p. 117 on) gives them for canon items. The Stealth Cloak acts as an Angel
@@ -57,6 +73,8 @@ export interface FanEquipmentSpecial {
   cite: { book: string; page: number; checked: "text" };
   /** The ability is written with how many the unit carries. */
   counted?: true;
+  /** The ability is written with this number; entries that share a code write all theirs, as BAC5/10. */
+  value?: string;
 }
 
 /* The codes that are not the book's (SCRM, BSD, ASD, DMB, DMS, DMC, XTUR, and GEJ below) are ours: data/as-fan-abilities.ts names and explains them. */
@@ -69,15 +87,40 @@ export const FAN_EQUIPMENT_SPECIALS: FanEquipmentSpecial[] = [
   { codes: ["DMS"], ids: ["spider-drone-sensor-module-is"], because: "sensor modules for its drones", cite: SAMPSON, counted: true },
   { codes: ["DMC"], ids: ["spider-drone-courier-module-is"], because: "courier modules for its drones", cite: SAMPSON, counted: true },
   { codes: ["XTUR"], ids: [...EXTENDABLE_TURRET_IDS], because: "an extendable turret (Thunder's idea)", cite: { book: EXTENDABLE_TURRET_BOOK, page: 1, checked: "text" } },
+  // Pleiades Mechworks. The personal ECM suite works in its own hex only: the book's Light ECM, "ECM with a 2-inch bubble".
+  { codes: ["LECM"], ids: ["personal-ecm-suite-is"], because: "a \"Personal\" ECM Suite (ECM in its own hex only)", cite: post(PLEIADES_PERSONAL_ECM) },
+  { codes: ["AAF"], ids: ["advanced-ammunition-feed-is"], because: "an Advanced Ammunition Feed", cite: post(PLEIADES_AMMO_FEED) },
+  { codes: ["BSF"], ids: ["blue-saviour-dispersion-field-is"], because: "a Blue Saviour Dispersion Field", cite: post(PLEIADES_BLUE_SAVIOUR) },
+  { codes: ["ALC"], ids: ["alcyone-targeting-system-is"], because: "an Alcyone Targeting System on a launcher", cite: post(PLEIADES_ALCYONE) },
+  ...["2", "5", "10", "12", "20"].map((size): FanEquipmentSpecial => ({ codes: ["BAC"], ids: [`ammo-boosted-ac-${size}-is`], because: "boosted rounds for its autocannons", cite: post(PLEIADES_BOOSTED_AMMO), value: size })),
+  { codes: ["SPF"], ids: ["ammo-spitfire-lrm-is"], because: "Spitfire rounds for its LRMs", cite: post(PLEIADES_GRAB_BAG) },
+  { codes: ["BEE"], ids: ["ammo-beehive-lrm-is"], because: "Beehive rounds for its LRMs", cite: post(PLEIADES_GRAB_BAG) },
+  { codes: ["RDL"], ids: ["recon-drone-is"], because: "Recon Drone launchers", cite: post(PLEIADES_GRAB_BAG), counted: true },
+  { codes: ["ASL"], ids: ["assault-smoke-launcher-is"], because: "Assault Smoke Launchers", cite: post(PLEIADES_SMOKE_LAUNCHER), counted: true },
+  { codes: ["JHS"], ids: ["sr1-heat-sink-is"], because: "SR-1 heat sinks it can jettison", cite: post(PLEIADES_SR1), counted: true },
+  { codes: ["HRR"], ids: ["rac-10-is"], because: "the recoil of its Rotary Autocannon/10", cite: post(PLEIADES_AUTOCANNONS) },
+  { codes: ["SRR"], ids: ["rac-20-is"], because: "the recoil of its Rotary Autocannon/20", cite: post(PLEIADES_AUTOCANNONS) },
 ];
 
 /** Ground-effect jump jets (rules/as-convert-fan-gear.ts): the page lets a 'Mech of up to 75 tons move up to triple its Jumping MP along the ground. */
 export const GROUND_EFFECT = { id: "ground-effect-jump-jets-is", code: "GEJ", maxTons: 75, times: 3, cite: SAMPSON } as const;
 
-/** Our items that count as explosive components (so the unit has no ENE): the grenades, which a critical hit sets off, and the drones' bombs. */
-export const FAN_EXPLOSIVE_IDS: readonly string[] = ["mini-grenade-is", "mech-grenade-is", "demolition-charge-is", "spider-drone-bomb-module-is"];
+/** Our items that count as explosive components (so the unit has no ENE): the grenades, which a critical hit sets off, the drones' bombs, and two of
+ * Pleiades' items whose posts make a critical hit a 5-point explosion (the Blue Saviour while it is on, an unfired smoke launcher). */
+export const FAN_EXPLOSIVE_IDS: readonly string[] = ["mini-grenade-is", "mech-grenade-is", "demolition-charge-is", "spider-drone-bomb-module-is", "blue-saviour-dispersion-field-is", "assault-smoke-launcher-is"];
 
-/** Which of our rows each catalog weapon uses. */
+/** Our rounds that feed any LRM and count as its shots. The book does not say how special munitions count; for our own rounds we do. */
+export const FAN_LRM_AMMO_IDS: readonly string[] = ["ammo-spitfire-lrm-is", "ammo-beehive-lrm-is"];
+
+/** More ammunition rows that feed an autocannon: an improved one fires the standard rounds, and the boosted rounds fit every standard, improved
+ * or 12 bore (the post bars only light autocannons). */
+export function fanAmmoIds(weaponId: string): string[] {
+  const [, improved, bore] = /^(improved-)?ac-(2|5|10|12|20)-is$/.exec(weaponId) ?? [];
+  if (bore === undefined) return [];
+  return [...(improved === undefined ? [] : [`ammo-ac-${bore}-is`, `ammo-ac-${bore}-half-is`]), `ammo-boosted-ac-${bore}-is`];
+}
+
+/** Which row each fan-made catalog weapon uses: one of ours, or for Pleiades' improved weapons the standard weapon's row in the book. */
 export const FAN_WEAPON_ROW_OF: { id: string; tech: "is" | "clan"; name: string }[] = [
   { id: "mini-grenade-is", tech: "is", name: "Mini-Grenade" },
   { id: "mech-grenade-is", tech: "is", name: "Mech Grenade" },
@@ -91,6 +134,18 @@ export const FAN_WEAPON_ROW_OF: { id: string; tech: "is" | "clan"; name: string 
   { id: "ultra-ppc-is", tech: "is", name: "Ultra PPC" },
   { id: "mech-buster-light-is", tech: "is", name: "Light Mech Buster Assault Cannon" },
   { id: "mech-buster-heavy-is", tech: "is", name: "Heavy Mech Buster Assault Cannon" },
+  { id: "improved-large-laser-is", tech: "is", name: "Large Laser" },
+  { id: "improved-ppc-is", tech: "is", name: "PPC" },
+  { id: "improved-ac-2-is", tech: "is", name: "Autocannon/2" },
+  { id: "improved-ac-5-is", tech: "is", name: "Autocannon/5" },
+  { id: "improved-ac-10-is", tech: "is", name: "Autocannon/10" },
+  { id: "improved-ac-20-is", tech: "is", name: "Autocannon/20" },
+  { id: "ac-12-is", tech: "is", name: "Autocannon/12" },
+  { id: "light-ac-10-is", tech: "is", name: "Light Autocannon/10" },
+  { id: "light-ac-20-is", tech: "is", name: "Light Autocannon/20" },
+  { id: "rac-10-is", tech: "is", name: "Rotary Autocannon/10" },
+  { id: "rac-20-is", tech: "is", name: "Rotary Autocannon/20" },
+  { id: "recoilless-rifle-vehicle-is", tech: "is", name: "Vehicle-Mounted Recoilless Rifle" },
 ];
 
 /** Our lines of the Heat-Generating Weaponry Table (p. 124): the heat each puts on its target at Short, Medium and Long, where its range reaches. */

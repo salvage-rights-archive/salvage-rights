@@ -1,13 +1,19 @@
 // The entries on the Archaeology-TRO pages: a fact list, a catalog row, an armor mapping and a saved Solaris7 work.
-import { Fragment, type ComponentType } from "react";
+import { Fragment, useState, type ComponentType } from "react";
 import type { ArchaeologyArmorMapping } from "../../data/archaeology-tro";
 import type { SampsonDesign, SampsonPage, SampsonTroLine } from "../../data/archaeology-sampson";
 import type { Solaris7Work } from "../../data/solaris7-bays";
+import { SOLARIS7_MORDEL, mordelPage } from "../../data/solaris7-mordel";
+import type { MordelRef } from "../../data/solaris7-mordel";
+import type { Solaris7Command } from "../../data/solaris7-commands";
 import HexapodRules from "./HexapodRules";
 import { ARMOR_WIRING, designWiring, rowWiring, workWiring } from "./archaeology";
 import { WiringMark, wiringWords } from "./WiringMark";
 import { Link } from "react-router";
 import { sampsonUnitsOf } from "./sampson-records";
+import type { SampsonUnitLink } from "./sampson-records";
+import type { ChassisGroup } from "./chassis-groups";
+import ModelPicker from "./ModelPicker";
 import ExtendableTurretRules from "./ExtendableTurretRules";
 import { sampsonFigureFields } from "../../data/archaeology-sampson-figures";
 
@@ -108,46 +114,108 @@ export function ArmorEntry({ armor }: { armor: ArchaeologyArmorMapping }) {
   );
 }
 
-export function Solaris7WorkEntry({ work, author }: { work: Solaris7Work; author?: string }) {
-  const houseRules = author === undefined ? [] : (HOUSE_RULES[`${author}/${work.id}`] ?? []);
+/** Commands from the old site's list: the name, its faction, its player (unless the page is that player's) and its day. */
+export function CommandList({ commands, players = true }: { commands: readonly Solaris7Command[]; players?: boolean }) {
+  return (
+    <ul className="ft-commands">
+      {commands.map((one, i) => (
+        <li key={i}>
+          <strong>{one.name}</strong>
+          {` (${[one.faction, ...(players ? [`by ${one.player}`] : []), one.posted].filter((text) => text !== "").join(", ")})`}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/** A design that is on Mordel too: its page there, and our import with the unit filled in. The import uses the player's own key. */
+function OnMordel({ refs }: { refs: readonly MordelRef[] }) {
+  return (
+    <section aria-label="On Mordel">
+      <h3 className="ft-entry__subhead">On Mordel</h3>
+      <p>The full design is on mordel.net. The import loads it into your own units with your own Mordel key; if none is saved on this device, the import page asks for it first.</p>
+      {refs.map((ref) => (
+        <div key={ref.id}>
+          <p>{[`${ref.name}, by ${ref.designer}.`, ...(ref.note === undefined ? [] : [ref.note])].join(" ")}</p>
+          <p className="ft-links">
+            <a className="bt-button bt-button--secondary" aria-label={`${ref.name}: Mordel page`} href={mordelPage(ref)} target="_blank" rel="noreferrer">
+              Mordel page
+            </a>
+            <Link className="bt-button bt-button--secondary" aria-label={`${ref.name}: Import from Mordel`} to={mordelImportHref(ref)}>
+              Import from Mordel
+            </Link>
+          </p>
+        </div>
+      ))}
+    </section>
+  );
+}
+
+/** One saved thread: what it holds, the facts about it, its links and our write-ups. */
+function WorkBody({ work, author }: { work: Solaris7Work; author: string }) {
+  const houseRules = HOUSE_RULES[`${author}/${work.id}`] ?? [];
+  const onMordel = SOLARIS7_MORDEL[`${author}/${work.id}`];
+  return (
+    <>
+      <p>{work.summary}</p>
+      {work.built !== undefined && <p className="ft-built-note">{`Built and in the game: ${work.built}`}</p>}
+      <Fields
+        fields={[
+          { label: "Kinds", value: work.kinds.join(", ") },
+          { label: "Games", value: wiringWords(workWiring(work)) },
+          { label: "Posted", value: work.postedWhen === "" ? "Unknown" : work.postedWhen },
+          ...(work.posts === 0 ? [] : [{ label: "Posts", value: String(work.posts) }]),
+          { label: "Contributors", value: work.contributors.length === 0 ? "None" : work.contributors.join(", ") },
+          { label: "Original URL", value: work.originalUrl },
+          ...(work.archiveFile === undefined ? [] : [{ label: "Archive file", value: work.archiveFile.includes("/") ? work.archiveFile : `archive/dead-sites/pages/solaris7/${work.archiveFile}` }]),
+        ]}
+      />
+      <p className="ft-links">
+        <a className="bt-button bt-button--secondary" href={work.originalUrl} target="_blank" rel="noreferrer">
+          {work.originalUrl.includes("/thread/") ? "Original thread" : "Original page"}
+        </a>
+        {work.waybackUrl !== undefined && (
+          <a className="bt-button bt-button--secondary" href={work.waybackUrl} target="_blank" rel="noreferrer">
+            Archive.org copy
+          </a>
+        )}
+      </p>
+      {onMordel !== undefined && <OnMordel refs={onMordel} />}
+      {houseRules.map((HouseRule, i) => (
+        <HouseRule key={i} />
+      ))}
+    </>
+  );
+}
+
+/** The import page with a Mordel unit filled in. */
+export const mordelImportHref = (ref: MordelRef): string => `/battletech/classic/import?${new URLSearchParams({ ...(ref.unitType === "cv" ? { type: "vehicle" } : {}), ref: `${ref.unitType} ${String(ref.id)}` }).toString()}`;
+
+const workModel = (work: Solaris7Work): string => work.unit?.model ?? work.title;
+
+/** A work, or the models of one chassis the author posted in threads of their own: one entry, with the model to choose. */
+export function Solaris7WorkEntry({ group: { chassis, mass, models }, author }: { group: ChassisGroup<Solaris7Work>; author: string }) {
+  const [picked, setPicked] = useState(models[0].id);
+  const work = models.find((one) => one.id === picked) ?? models[0];
+  const several = models.length > 1;
+  const about = several ? `${mass} · models: ${models.map(workModel).join(", ")}` : [mass, work.postedWhen].filter((text) => text !== "").join(" · ");
   return (
     <details className="ft-entry ft-bay-work">
       <summary>
         <span className="ft-entry__name">
-          {work.title}
+          {several ? chassis : work.title}
           <WiringMark wiring={workWiring(work)} />
         </span>
-        <span className="ft-entry__meta">
-          {`${work.kinds.join(" · ")}${work.postedWhen === "" ? "" : ` · ${work.postedWhen}`}`}
-        </span>
+        <span className="ft-entry__meta">{[...work.kinds, about].filter((text) => text !== "").join(" · ")}</span>
       </summary>
       <div className="ft-entry__body">
-        <p>{work.summary}</p>
-        {work.built !== undefined && <p className="ft-built-note">{`Built and in the game: ${work.built}`}</p>}
-        <Fields
-          fields={[
-            { label: "Kinds", value: work.kinds.join(", ") },
-            { label: "Games", value: wiringWords(workWiring(work)) },
-            { label: "Posted", value: work.postedWhen === "" ? "Unknown" : work.postedWhen },
-            { label: "Posts", value: String(work.posts) },
-            { label: "Contributors", value: work.contributors.length === 0 ? "None" : work.contributors.join(", ") },
-            { label: "Original URL", value: work.originalUrl },
-            { label: "Archive file", value: `archive/dead-sites/pages/solaris7/${work.archiveFile}` },
-          ]}
-        />
-        <p className="ft-links">
-          <a className="bt-button bt-button--secondary" href={work.originalUrl} target="_blank" rel="noreferrer">
-            Original thread
-          </a>
-          {work.waybackUrl !== undefined && (
-            <a className="bt-button bt-button--secondary" href={work.waybackUrl} target="_blank" rel="noreferrer">
-              Archive.org copy
-            </a>
-          )}
-        </p>
-        {houseRules.map((HouseRule, i) => (
-          <HouseRule key={i} />
-        ))}
+        {several && (
+          <>
+            <ModelPicker chassis={chassis} options={models.map((one) => ({ id: one.id, label: workModel(one) }))} value={work.id} onChange={setPicked} />
+            <h3 className="ft-entry__subhead">{work.title}</h3>
+          </>
+        )}
+        <WorkBody work={work} author={author} />
       </div>
     </details>
   );
@@ -207,6 +275,33 @@ function TroHeader({ name, lines }: { name: string; lines: readonly SampsonTroLi
 
 const MARKS = { "*": "uses Tactical Handbook equipment", "#": "uses special equipment from the R+D page or another site" } as const;
 
+/** The units built from a design entry: the links of one of them, and the model to choose where there are several. */
+function BuiltUnits({ units }: { units: readonly [SampsonUnitLink, ...SampsonUnitLink[]] }) {
+  const [picked, setPicked] = useState(units[0].id);
+  const unit = units.find((one) => one.id === picked) ?? units[0];
+  const several = units.length > 1;
+  return (
+    <>
+      <p className="ft-built-note">{`Built and in the game: ${several ? `${String(units.length)} models, each` : "one unit,"} with our corrections and what we read from the page in its notes.`}</p>
+      {several && <ModelPicker chassis={unit.chassis} options={units.map((one) => ({ id: one.id, label: one.model }))} value={unit.id} onChange={setPicked} />}
+      <p>{`${unit.name} (${unit.where})`}</p>
+      <p className="ft-links">
+        <Link className="bt-button bt-button--secondary" aria-label={`${unit.name}: Open`} to={unit.editor}>
+          Open
+        </Link>
+        <Link className="bt-button bt-button--secondary" aria-label={`${unit.name}: Record sheet`} to={unit.sheet}>
+          Record sheet
+        </Link>
+        {unit.card !== undefined && (
+          <Link className="bt-button bt-button--secondary" aria-label={`${unit.name}: Alpha Strike card`} to={unit.card}>
+            Alpha Strike card
+          </Link>
+        )}
+      </p>
+    </>
+  );
+}
+
 /** `items`: the site's own catalog rows the design's units carry, shown inside its entry so that everything of the design is in one place. */
 export function DesignEntry({ design, page, items = [] }: { design: SampsonDesign; page?: SampsonPage; items?: readonly EquipmentRow[] }) {
   const mass = design.tons === null ? "mass not printed" : `${design.tons.toLocaleString("en")} t`;
@@ -219,8 +314,8 @@ export function DesignEntry({ design, page, items = [] }: { design: SampsonDesig
   ];
   if (design.mark !== undefined) fields.push({ label: "Catalogue mark", value: `${design.mark} ${MARKS[design.mark]}` });
   if (design.mordel !== undefined) fields.push({ label: "On Mordel", value: design.mordel });
-  const units = sampsonUnitsOf(design.id);
-  if (units.length === 0) fields.push({ label: "Built", value: "Not yet: the record is still to be built and checked." });
+  const [firstUnit, ...otherUnits] = sampsonUnitsOf(design.id);
+  if (firstUnit === undefined) fields.push({ label: "Built", value: "Not yet: the record is still to be built and checked." });
   return (
     <details className="ft-entry" id={`ft-design-${design.id}`}>
       <summary>
@@ -245,32 +340,7 @@ export function DesignEntry({ design, page, items = [] }: { design: SampsonDesig
           <p>The page prints the design without a description.</p>
         )}
         <Fields fields={fields} />
-        {units.length > 0 && (
-          <>
-            <p className="ft-built-note">{`Built and in the game: ${units.length === 1 ? "one unit" : `${String(units.length)} units`}, each with our corrections and what we read from the page in its notes.`}</p>
-            <ul className="ft-units">
-              {units.map((unit) => (
-                <li key={unit.id}>
-                  <span>{`${unit.name} (${unit.where})`}</span>{" "}
-                  <Link className="bt-button bt-button--secondary" aria-label={`${unit.name}: Open`} to={unit.editor}>
-                    Open
-                  </Link>{" "}
-                  <Link className="bt-button bt-button--secondary" aria-label={`${unit.name}: Record sheet`} to={unit.sheet}>
-                    Record sheet
-                  </Link>
-                  {unit.card !== undefined && (
-                    <>
-                      {" "}
-                      <Link className="bt-button bt-button--secondary" aria-label={`${unit.name}: Alpha Strike card`} to={unit.card}>
-                        Alpha Strike card
-                      </Link>
-                    </>
-                  )}
-                </li>
-              ))}
-            </ul>
-          </>
-        )}
+        {firstUnit !== undefined && <BuiltUnits units={[firstUnit, ...otherUnits]} />}
         {items.length > 0 && (
           <section aria-label={`${design.name}: special equipment`}>
             <h4 className="ft-entry__subhead">Special equipment it carries</h4>

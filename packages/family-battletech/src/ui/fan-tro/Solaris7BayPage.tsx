@@ -1,8 +1,11 @@
 // One author's bay from Solaris7: that author's space, with every work of theirs saved from the forum.
+import { Fragment } from "react";
 import { Link, useSearchParams } from "react-router";
 import { SOLARIS7_HOME, bayByAuthor, bayMeta, bayState } from "./archaeology";
-import { Solaris7WorkEntry } from "./ArchaeologyEntries";
+import { commandsOf } from "../../data/solaris7-commands";
+import { CommandList, Solaris7WorkEntry } from "./ArchaeologyEntries";
 import { BayEmblem } from "./ArchaeologyTiles";
+import { groupByChassis } from "./chassis-groups";
 import { StateMark } from "./WiringMark";
 import "../classic.scss";
 import "./fan-tro.scss";
@@ -24,6 +27,8 @@ export default function Solaris7BayPage() {
       </div>
     );
   }
+  const commands = commandsOf(bay.author);
+  const sections = [...new Set(bay.works.map((work) => work.section))];
   return (
     <div className="sr-page ft-page">
       {back}
@@ -39,14 +44,36 @@ export default function Solaris7BayPage() {
       </div>
       <section aria-labelledby="ft-bay-works">
         <h2 id="ft-bay-works">{`Works (${String(bay.works.length)})`}</h2>
-        <ul className="ft-entries">
-          {bay.works.map((work) => (
-            <li key={work.id}>
-              <Solaris7WorkEntry work={work} author={bay.author} />
-            </li>
-          ))}
-        </ul>
+        {bay.about !== undefined && <p>{bay.about}</p>}
+        {bay.links !== undefined && (
+          <p className="ft-links">
+            {bay.links.map((link) => (
+              <a key={link.url} className="bt-button bt-button--secondary" href={link.url} target="_blank" rel="noreferrer">
+                {link.label}
+              </a>
+            ))}
+          </p>
+        )}
+        {sections.map((section) => (
+          <Fragment key={section ?? ""}>
+            {section !== undefined && <h3>{section}</h3>}
+            <ul className="ft-entries" aria-label={section}>
+              {groupByChassis(bay.works.filter((work) => work.section === section), (work) => work.unit ?? { chassis: work.id, type: "Thread", mass: "" }).map((group) => (
+                <li key={group.key}>
+                  <Solaris7WorkEntry group={group} author={bay.author} />
+                </li>
+              ))}
+            </ul>
+          </Fragment>
+        ))}
       </section>
+      {commands.length > 0 && (
+        <section className="ft-panel" aria-labelledby="ft-bay-commands">
+          <h2 id="ft-bay-commands">{`Commands on the old site (${String(commands.length)})`}</h2>
+          <p>From the old site&apos;s list of players&apos; commands. Only the list was saved, not the page of each command.</p>
+          <CommandList commands={commands} players={false} />
+        </section>
+      )}
     </div>
   );
 }

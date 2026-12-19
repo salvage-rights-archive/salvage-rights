@@ -1,6 +1,6 @@
 // Alpha Strike and Aces abilities for fan-made gear that is not a weapon: our own codes, not printed ones. The Companion ignores an item it does not
 // list (p. 101), so without these the gear would do nothing on a card. The converters add them (data/as-convert-fan.ts says which item earns which),
-// the unit page and the play aids explain them, and the method is in docs/archaeology-sampson-figures.md section 6.
+// the unit page and the play aids explain them, and the method is in docs/archaeology-sampson-figures.md section 6 and, for Pleiades Mechworks, docs/pleiades-alpha-strike.md.
 // This file imports nothing, so the pages that only explain the codes do not load the catalog rows.
 
 export interface FanAbility {
@@ -10,6 +10,12 @@ export interface FanAbility {
   /** What each one adds to the Point Value, as the book's force bonuses do. Set beside the canon items of about the same Battle Value: Beagle probe
    * 10 BV is 1 point, Bloodhound 25 and Guardian ECM 61 are 2, Angel ECM 100 is 3 (ASC p. 140). Left out: an item with a Battle Value of 0, or none. */
   readonly pv?: number;
+  /** The share it adds to the unit's Armor Factor. The Blue Saviour takes the Blue Shield's: Battle Value adds 0.2 to the armor's multiplier of 1
+   * (TO:AUE p. 192). The Companion gives the Blue Shield itself no ability and no Point Value. */
+  readonly pvArmor?: number;
+  /** The share of the card's LRM and SRM damage it adds, counted as the Attack Damage Factor counts damage. Alcyone takes Artemis IV's, which it is
+   * mounted like and rules out: Battle Value multiplies the launcher by 1.2 (TechManual). */
+  readonly pvMissiles?: number;
 }
 
 const DRONE_PLAY =
@@ -63,6 +69,76 @@ export const FAN_ABILITIES: readonly FanAbility[] = [
     name: "Extendable Turret (unofficial)",
     gloss:
       "At the end of its movement the unit raises or lowers its turret. Raised, it counts as 1\" taller for line of sight, both ways. An attack that has line of sight only because of the raised turret deals half damage (rounded down, minimum 0*), and the target gets the partial cover modifier. A critical hit to weapons jams the turret as it is. See Thunder's Solaris7 bay.",
+  },
+  // Pleiades Mechworks.
+  {
+    code: "AAF",
+    name: "Advanced Ammunition Feed (unofficial)",
+    gloss:
+      "One attack may use two kinds of autocannon ammunition: split the AC value between them as you like, and each part follows its own rules.",
+    pv: 1,
+  },
+  {
+    code: "ALC",
+    name: "Alcyone Targeting System (unofficial)",
+    gloss:
+      "In place of its normal attack it may attack with its LRM or SRM value alone, 1 less (least 1), and ignore the target's TMM. It may do so as an indirect attack only if the spotter also has ALC and shares its C3 network.",
+    pvMissiles: 0.2,
+  },
+  {
+    code: "ASL",
+    name: "Assault Smoke Launcher (unofficial)",
+    gloss:
+      "That many times in a game, at any point of its move, it may lay heavy smoke in a circle 6\" across, centred 2\" in front of it (behind it, if the launcher faces the rear). The smoke is gone at the start of the next Movement Phase.",
+  },
+  {
+    code: "BAC",
+    name: "Boosted Autocannon Rounds (unofficial)",
+    gloss:
+      "For its autocannons of these bores. In place of its normal attack it may attack with the AC value alone: +1 to hit at Short range, -1 at Long, and no change at Medium, except -1 for BAC20. BAC5 also reaches Extreme range with the Long value, and BAC10 reaches Long range with the Medium value. Bores of 10 and up add 1 heat to a unit that tracks heat. Not for light autocannons.",
+  },
+  {
+    code: "BEE",
+    name: "Beehive LRM Rounds (unofficial)",
+    gloss:
+      "In place of its normal attack, at 12\" or less, it may attack with its LRM value alone at +1 to hit, using the Medium value even at Short range: these rounds have no minimum range.",
+  },
+  {
+    code: "BSF",
+    name: "Blue Saviour Dispersion Field (unofficial)",
+    gloss:
+      "Switched on or off in the End Phase. While on: an attack from a unit with ENE does half damage to it (rounded down, least 1) and any other weapon attack 1 less (least 1), except one made with an AC value alone; its own weapon attacks lose 1 (least 1). It works as AMS, counts as inside hostile ECM, loses STL, cannot hide, and takes 1 heat each End Phase. After six turns of use roll 2D6 each turn: under 2 plus the turns past six, it shuts down for the game. A critical hit while it is on ends it and does 1 damage, unless the unit has CASE.",
+    pvArmor: 0.2,
+  },
+  {
+    code: "HRR",
+    name: "Heavy Rotary Recoil (unofficial)",
+    gloss:
+      "When it attacks after moving, first roll 2D6: it needs its Skill +1, or Skill +7 if it jumped. If it fails, the attack is at +2, and a 'Mech falls after it and takes 1 damage. It may fire single shots instead: no roll, but 3 less damage for each Rotary AC/10.",
+  },
+  {
+    code: "JHS",
+    name: "Jettison-Capable Heat Sink (unofficial)",
+    gloss:
+      "That many times in a game, at the start of the End Phase, it may throw off a heat sink to lower its heat by 1.",
+  },
+  {
+    code: "RDL",
+    name: "Recon Drone Launcher (unofficial)",
+    gloss:
+      "Each launcher holds two drones; it may launch one a turn in place of its attack. A drone starts 8\" up and sinks 1\" a turn. It either looks one way, with line of sight from its own height, or shows everything within 16\" of where it was launched; it may change over each turn. The unit may spot through it. Anyone with line of sight to a point 8\" above the launcher knows that a drone went up.",
+  },
+  {
+    code: "SPF",
+    name: "Spitfire LRM Rounds (unofficial)",
+    gloss:
+      "An attack that uses its LRMs may fire Spitfire rounds: 1 less damage (least 1), but if it damages structure, make two critical hit rolls and not one.",
+  },
+  {
+    code: "SRR",
+    name: "Super-Heavy Rotary Recoil (unofficial)",
+    gloss:
+      "Whenever it attacks, first roll 2D6: it needs its Skill +2 if it stood still, or Skill +7 if it moved. If it fails, the attack is at +2, and a 'Mech falls after it and takes 1 damage. A 'Mech that jumped is destroyed after the attack. It may fire single shots instead: no roll, but 6 less damage for each Rotary AC/20.",
   },
 ];
 

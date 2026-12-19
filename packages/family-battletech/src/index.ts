@@ -72,6 +72,7 @@ const gothicRoutes: FamilyRoute[] = [
 // Archaeology-TRO has its own page, and each author of Solaris7 a bay of their own (?id=, ?author=).
 const fanTroRoutes: FamilyRoute[] = [
   { path: "home", label: "BattleTech: Fan TROs", section: "archive", load: () => import("./ui/fan-tro/FanTroHomePage") },
+  { path: "units", label: "BattleTech: All fan units", section: "archive", load: () => import("./ui/fan-tro/FanUnitsPage") },
   { path: "archaeology/site", label: "Archaeology-TRO: recovered site", section: "archive", load: () => import("./ui/fan-tro/ArchaeologySitePage") },
   { path: "archaeology/solaris7", label: "Archaeology-TRO: Solaris7", section: "archive", load: () => import("./ui/fan-tro/Solaris7Page") },
   { path: "archaeology/solaris7/bay", label: "Solaris7: author bay", section: "archive", load: () => import("./ui/fan-tro/Solaris7BayPage") },
