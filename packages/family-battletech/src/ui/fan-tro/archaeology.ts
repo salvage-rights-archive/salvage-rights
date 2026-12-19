@@ -89,7 +89,7 @@ export const leadKinds = (lead: ArchaeologyLead): [LeadKind, number][] =>
 export function leadMeta(lead: ArchaeologyLead): string {
   const works = leadWorkCount(lead);
   const where = lead.offline === true ? "Offline" : "Online";
-  if (works === 0) return `${where} · ${String(lead.pages ?? 0)} pages saved, not sorted yet`;
+  if (works === 0) return `${where} · no works counted`;
   const top = leadKinds(lead).slice(0, 3);
   return `${where} · ${String(works)} ${works === 1 ? "work" : "works"} · ${top.map(([kind, count]) => `${kind} ${String(count)}`).join(" · ")}`;
 }

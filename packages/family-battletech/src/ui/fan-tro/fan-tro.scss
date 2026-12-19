@@ -525,6 +525,34 @@
 }
 
 // The sites found but not built yet: a total line and two filters above the tiles.
+// A found site's titles: one folded group per kind, with a filter above.
+.ft-titles {
+  margin: var(--sr-space-2) 0;
+
+  summary {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  ul {
+    margin: 0 0 var(--sr-space-2);
+    padding-left: var(--sr-space-4);
+    overflow-wrap: anywhere;
+  }
+}
+
+.ft-leads__filter {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 24rem;
+  min-height: 44px;
+  margin: var(--sr-space-2) 0;
+}
+
 .ft-leads {
   margin-top: var(--sr-space-4);
 

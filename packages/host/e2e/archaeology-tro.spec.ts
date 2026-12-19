@@ -43,6 +43,7 @@ test("the Archaeology-TRO opens site by site and bay by bay, clean in both theme
     lionel: "/battletech/fan-tros/archaeology/solaris7/bay?author=LoneWolf",
     lead: "/battletech/fan-tros/archaeology/site?id=iscs",
     leadWithBay: "/battletech/fan-tros/archaeology/site?id=geo-lonewolf",
+    fanon: "/battletech/fan-tros/archaeology/site?id=fanonwiki",
   };
   for (const theme of ["Light", "Dark"]) {
     await page.goto(`${DEV}/settings`);
@@ -52,6 +53,16 @@ test("the Archaeology-TRO opens site by site and bay by bay, clean in both theme
       await page.goto(`${DEV}${path}`);
       await expect(page.locator("body")).toHaveClass(theme.toLowerCase());
       await expect(page.getByRole("heading", { level: 2 }).first()).toBeVisible();
+      if (name === "fanon" || name === "lead") {
+        // The titles load on their own; open the first group so its list is checked and seen.
+        const group = page.locator("details.ft-titles").first();
+        await expect(group).toBeVisible();
+        await group.locator("summary").click();
+        await expect(group.getByRole("listitem").first()).toBeVisible();
+        await expect(page.getByLabel("Filter titles")).toBeVisible();
+        expect((await page.getByLabel("Filter titles").boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
+        expect((await group.locator("summary").boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
+      }
       expect((await new AxeBuilder({ page }).analyze()).violations, `${theme} theme, ${path}`).toEqual([]);
       await page.screenshot({ path: info.outputPath(`${name}-${theme}.png`), fullPage: true });
       await page.setViewportSize({ width: 320, height: 700 });

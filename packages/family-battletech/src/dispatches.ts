@@ -8,8 +8,8 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-19",
     kind: "found",
-    title: "Archaeology-TRO: 106 more fan sites on the list",
-    text: "The Archaeology-TRO now lists 106 more fan sites we found and saved, each with a page of its own. We counted 1,493 fan works on 89 of them, from units and maps to scenarios and rules; the other 17 are still to be sorted. None of it is built into our games yet, so every one has the orange X.",
+    title: "Archaeology-TRO: 100 more fan sites on the list",
+    text: "The Archaeology-TRO now lists 100 more fan sites we found and saved, each with a page of its own. Together they hold 1,584 fan works, from units and maps to scenarios and rules, and each page lists them by title. None of it is built into our games yet, so every one has the orange X.",
   },
   {
     date: "2026-12-18",

@@ -28,7 +28,7 @@ describe("The sites found but not built yet", () => {
 
   it("gives every site a work to count or the pages saved as its reason to be listed, and no e-mail address", () => {
     for (const lead of ARCHAEOLOGY_LEADS) {
-      expect(leadWorkCount(lead) > 0 || (lead.pages ?? 0) > 0, lead.id).toBe(true);
+      expect(leadWorkCount(lead), lead.id).toBeGreaterThan(0);
       for (const [kind, count] of Object.entries(lead.counts)) {
         expect(LEAD_KINDS, lead.id).toContain(kind);
         expect(count, lead.id).toBeGreaterThan(0);
@@ -36,9 +36,19 @@ describe("The sites found but not built yet", () => {
       expect(lead.credit.trim(), lead.id).not.toBe("");
       expect(lead.url, lead.id).toMatch(/^https?:\/\//);
       expect(JSON.stringify(lead), lead.id).not.toMatch(/\S+@\S+\.\S+/);
-      if (lead.works !== undefined) expect(lead.works.length, lead.id).toBe(leadWorkCount(lead));
       if (lead.bay !== undefined) expect(SOLARIS7_AUTHOR_BAYS.map((bay) => bay.author), lead.id).toContain(lead.bay);
     }
+  });
+
+  it("lists titles that add up to the counts, kind by kind, with no e-mail address", async () => {
+    const { LEAD_TITLES } = await import("../../data/archaeology-lead-titles");
+    expect(Object.keys(LEAD_TITLES).sort()).toEqual(ARCHAEOLOGY_LEADS.map((lead) => lead.id).sort());
+    for (const lead of ARCHAEOLOGY_LEADS) {
+      const titles = LEAD_TITLES[lead.id] ?? {};
+      for (const kind of LEAD_KINDS) expect(titles[kind]?.length, `${lead.id} ${kind}`).toBe(lead.counts[kind]);
+      for (const list of Object.values(titles)) for (const title of list) expect(title.trim(), lead.id).not.toBe("");
+    }
+    expect(JSON.stringify(LEAD_TITLES)).not.toMatch(/\S+@\S+\.\S+/);
   });
 
   it("marks every site with the orange X, from the wiring code, and turns it yellow or green when games are added", () => {
@@ -86,7 +96,7 @@ describe("The sites found but not built yet", () => {
     expect(within(section()).getAllByRole("link")).toHaveLength(withMaps.length);
   });
 
-  it("opens a site on a page of its own with its credit, addresses and counts, and the orange mark", () => {
+  it("opens a site on a page of its own with its credit, addresses and counts, and the orange mark", async () => {
     const lead = ARCHAEOLOGY_LEADS.find((one) => one.id === "iscs") as ArchaeologyLead;
     show(ArchaeologySitePage, `/?id=${lead.id}`);
     expect(screen.getByRole("heading", { level: 1 }).textContent).toBe(lead.title);
@@ -95,6 +105,10 @@ describe("The sites found but not built yet", () => {
     expect(screen.getByRole("link", { name: "Original page" }).getAttribute("href")).toBe(lead.url);
     expect(screen.getByText(/^Maps: 23$/)).toBeTruthy();
     expect(screen.getAllByRole("img", { name: /^Not in any game yet/ }).length).toBeGreaterThan(0);
+    const mapsGroup = (await screen.findByText(/^Maps \(23\)$/)).closest("details") as HTMLElement;
+    expect(within(mapsGroup).getAllByRole("listitem")).toHaveLength(23);
+    fireEvent.change(screen.getByLabelText("Filter titles"), { target: { value: "zzzqq" } });
+    expect(screen.queryByText(/^Maps \(/)).toBeNull();
   });
 
   it("links the GeoCities half of Lionel Industries to its Solaris7 bay", () => {

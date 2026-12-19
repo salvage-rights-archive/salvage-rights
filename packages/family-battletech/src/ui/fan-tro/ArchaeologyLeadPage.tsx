@@ -1,6 +1,7 @@
 // One found site on a page of its own: where it was, who the site credits, and how much of each kind of work it holds. Nothing from it is built yet.
+import { useEffect, useState } from "react";
 import { Link } from "react-router";
-import type { ArchaeologyLead } from "../../data/archaeology-leads";
+import type { ArchaeologyLead, LeadKind } from "../../data/archaeology-leads";
 import { FAN_TRO_HOME, bayHref, leadKinds, leadMeta, leadState, leadWiring } from "./archaeology";
 import { Fields } from "./ArchaeologyEntries";
 import type { Field } from "./ArchaeologyEntries";
@@ -9,7 +10,27 @@ import { StateMark, wiringWords } from "./WiringMark";
 import "../classic.scss";
 import "./fan-tro.scss";
 
+type Titles = Readonly<Partial<Record<LeadKind, readonly string[]>>>;
+
+/** One kind's titles, folded away until opened. A filter that matches opens the groups it matches. */
+function TitleGroup({ kind, count, titles, query }: { kind: LeadKind; count: number; titles: readonly string[]; query: string }) {
+  const needle = query.trim().toLowerCase();
+  const shown = needle === "" ? titles : titles.filter((title) => title.toLowerCase().includes(needle));
+  if (needle !== "" && shown.length === 0) return null;
+  return (
+    <details className="ft-titles" open={needle !== "" ? true : undefined}>
+      <summary>{needle === "" ? `${kind} (${String(count)})` : `${kind} (${String(shown.length)} of ${String(count)})`}</summary>
+      <ul>
+        {shown.map((title, i) => (
+          <li key={i}>{title}</li>
+        ))}
+      </ul>
+    </details>
+  );
+}
+
 export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead }) {
+  const [query, setQuery] = useState("");
   const kinds = leadKinds(lead);
   const fields: Field[] = [
     { label: "Credited to", value: lead.credit },
@@ -17,7 +38,16 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
     { label: "Original address", value: lead.url },
     { label: "In our games", value: wiringWords(leadWiring(lead)) },
   ];
-  if (lead.pages !== undefined) fields.push({ label: "Pages saved", value: String(lead.pages) });
+  const [titles, setTitles] = useState<Titles | undefined>(undefined);
+  useEffect(() => {
+    let live = true;
+    void import("../../data/archaeology-lead-titles").then((module) => {
+      if (live) setTitles(module.LEAD_TITLES[lead.id] ?? {});
+    });
+    return () => {
+      live = false;
+    };
+  }, [lead.id]);
   return (
     <div className="sr-page ft-page">
       <Link className="bt-back" to={FAN_TRO_HOME}>
@@ -55,7 +85,7 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
       <section aria-labelledby="ft-lead-works">
         <h2 id="ft-lead-works">What is there</h2>
         {kinds.length === 0 ? (
-          <p id="ft-lead-works-none">{`${String(lead.pages ?? 0)} pages are saved. They are not sorted by kind yet.`}</p>
+          <p id="ft-lead-works-none">No works are counted here.</p>
         ) : (
           <ul className="ft-key" aria-labelledby="ft-lead-works">
             {kinds.map(([kind, count]) => (
@@ -63,16 +93,18 @@ export default function ArchaeologyLeadPage({ lead }: { lead: ArchaeologyLead })
             ))}
           </ul>
         )}
-        {lead.works !== undefined &&
-          kinds.map(([kind]) => (
-            <section key={kind} aria-label={`${kind} titles`}>
-              <h3>{kind}</h3>
-              <ul>
-                {lead.works?.filter(([one]) => one === kind).map(([, title], i) => (
-                  <li key={i}>{title}</li>
-                ))}
-              </ul>
-            </section>
+        {titles === undefined && kinds.length > 0 && <p role="status">Loading titles…</p>}
+        {titles !== undefined && <input
+            className="ft-leads__filter"
+            type="search"
+            aria-label="Filter titles"
+            placeholder="Filter titles"
+            value={query}
+            onChange={(event) => setQuery(event.target.value)}
+          />}
+        {titles !== undefined &&
+          kinds.map(([kind, count]) => (
+            <TitleGroup key={kind} kind={kind} count={count} titles={titles[kind] ?? []} query={query} />
           ))}
       </section>
     </div>
