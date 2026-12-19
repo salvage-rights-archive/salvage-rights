@@ -394,6 +394,21 @@ SITES = [
     ('gpforums', 'GP Forums (New Zealand)', 'https://www.gpforums.co.nz/',
      'live forum, Cloudflare blocks automated access', 'archived 2026-12-19 (Wayback copies)',
      'New Zealand general forum; two BattleTech and MechWarrior threads saved from Wayback captures (Battletech Novels and Battlemech game thingie); live site returns HTTP 403 Cloudflare; key April 2023 Tabletop Gaming captures are in the Wayback index but do not play back.'),
+    ('singaporebtechers', 'Classic Battletech in Singapore! (Singapore)', 'http://singapore-btechers.blogspot.com/',
+     'live fan blog, last post 2007', 'archived 2026-12-19 (live copies)',
+     'Singapore BattleTech fan blog by The Wobbly Guy; home page and all 37 posts from 2006-2007 saved (38 pages); found through Exa MCP search.'),
+    ('battletechsg', 'A Singaporean Battletech Blog (Singapore)', 'https://battletechsg.wordpress.com/',
+     'live fan blog, posts 2011-2013', 'archived 2026-12-19 (live copies)',
+     'Singapore BattleTech fan blog with fan fiction, painted models, MercNet 3047 campaign and mercenary pages; home, about and 14 section pages saved (16 pages); found through Exa MCP search.'),
+    ('philgamer', 'Life and Times of a Philippine Gamer (Philippines)', 'https://philgamer.wordpress.com/',
+     'live personal RPG blog, active', 'archived 2026-12-19 (live copies)',
+     'Philippines tabletop RPG blog by pointyman2000; BattleTech - A Time of War category page and two BattleTech posts saved (3 pages); found through Exa MCP search.'),
+    ('adeptusmalaysia', 'Adeptus Malaysia (Malaysia)', 'https://adeptusmalaysia.blogspot.com/',
+     'live hobby blog, BattleTech posts 2010', 'archived 2026-12-19 (live copies)',
+     'Malaysian wargaming blog by deathkorps; Battletech label page and all three labelled BattleTech posts saved (4 pages); found through Exa MCP search.'),
+    ('thunderheadstudio', 'Thunderhead Studio Battlescapes (community blog)', 'https://thunderhead-studio.com/blogs/battlescapes',
+     'live hobby store blog, community article', 'archived 2026-12-19 (live copy)',
+     'Hobby terrain store blog; community article From the Philippines about a small BattleTech community and Alpha Strike event in Cebu saved (1 page); product and store pages skipped; found through Exa MCP search.'),
 ]
 
 PAGES = [
@@ -1506,6 +1521,13 @@ if os.path.exists(_ANZ_PAGES_PATH):
     PAGES.extend(tuple(row) for row in _anz_data['pages'])
     FAN_CONTENT.extend(tuple(row) for row in _anz_data['fan'])
 
+_PH_SEA_PAGES_PATH = os.path.join(ROOT, 'data', 'ph_sea_pages.json')
+if os.path.exists(_PH_SEA_PAGES_PATH):
+    with open(_PH_SEA_PAGES_PATH, encoding='utf-8') as _phsea_file:
+        _phsea_data = json.load(_phsea_file)
+    PAGES.extend(tuple(row) for row in _phsea_data['pages'])
+    FAN_CONTENT.extend(tuple(row) for row in _phsea_data['fan'])
+
 _flames_images = sum(1 for _p in PAGES if _p[0] == 'flames_of_vengence' and str(_p[1]).lower().endswith(('.jpg', '.gif')))
 _salcrump_images = sum(1 for _p in PAGES if _p[0] == 'salcrump' and str(_p[1]).lower().endswith(('.jpg', '.gif')))
 
@@ -1757,7 +1779,10 @@ CHECKS = [
     ('battletechhq.com', 'https://battletechhq.com/', '200', 'archived in Australia/New Zealand pass', 'Australian BattleTech Down Under community site; all 95 sitemap content pages saved on 2026-12-19.'),
     ('European label and empty pages', 'http://psbwar.blogspot.com/search/label/Battletech', '200', 'skipped', 'Mixed An Old Belgian Otaku label page (includes unrelated posts) and empty Borsuczy warsztat Battletech label page were skipped; only BattleTech posts and label pages with BattleTech posts were kept.'),
     ('Exa MCP Australia and New Zealand searches', 'https://mcp.exa.ai/mcp', '200', 'AU and NZ searched; leads filtered', 'Used web_search_advanced_exa with excludeDomains and userLocation AU and NZ across general, city, domain and legacy queries. Results were checked live and filtered against manifest_pages.csv and local libraries; 9 live fan sites and 215 pages added. Old Australian sites wolvesau.net and healey.com.au RetroTech were already archived.'),
-    ('GP Forums New Zealand threads', 'https://www.gpforums.co.nz/who-plays-what-t272045.html', '403', 'Cloudflare blocked live; Wayback captures partly playable', 'Live site returned HTTP 403 Cloudflare. Wayback CDX lists 2023-04-29/30 captures of Who Plays what? (pages 1-3), NZ Clubs, Ironwind Metals, NZ Tournaments and Board dead?, but playback returns HTTP 404 ("The Wayback Machine has not archived that URL"); two replayable threads (Battletech Novels and Battlemech game thingie) were saved.'),
+    ('GP Forums New Zealand threads', 'https://www.gpforums.co.nz/who-plays-what-t272045.html', '403', 'Cloudflare blocked live; Wayback captures partly playable', 'Live site returned HTTP 403 Cloudflare. Wayback CDX lists 2023-04-29/30 captures of Who Plays what? (pages 1-3), NZ Clubs, Ironwind Metals, NZ Tournaments and Board dead?, but playback returns HTTP 404/503; two replayable threads (Battletech Novels and Battlemech game thingie) were saved.'),
+    ('GP Forums blocked threads archive retry', 'https://www.gpforums.co.nz/who-plays-what-t272045.html', '403', 'Common Crawl and other archives had no usable copies', 'Checked on 2026-12-19 for Who Plays what? (pages 1-3), NZ Clubs and Ironwind Metals. Wayback availability API listed 2023-04-29/30 snapshots but replay returned HTTP 404 or HTTP 503. Common Crawl 2023-2026 index queries mostly timed out or returned HTTP 504; collections that answered (CC-MAIN-2024-10, 2025-30 and 2026-05) had no captures. Archive.today returned a CAPTCHA, Arquivo.pt returned 0 results and Memento returned 404 or timed out. No raw HTML was saved.'),
+    ('Exa MCP Philippines and Southeast Asia searches', 'https://mcp.exa.ai/mcp', '200', 'PH and SEA searched; leads filtered', 'Used web_search_advanced_exa with userLocation PH, MY, ID, TH and VN and neutral regional queries. Results were checked live and filtered against manifest_pages.csv; 5 live fan sites and 62 pages added: Classic Battletech in Singapore! (38 pages), A Singaporean Battletech Blog (16), Life and Times of a Philippine Gamer (3), Adeptus Malaysia (4) and Thunderhead Studio Battlescapes community article From the Philippines (1). Thailand returned 0 results; no standalone Indonesia, Thailand or Vietnam fan site was found.'),
+    ('Philippines and Southeast Asia leads skipped', 'https://www.battletech.com/forums/index.php/topic,82099.0.html', '200', 'official forum, events, stores, social and non-BattleTech blogs skipped', 'Official BattleTech forum threads (Battletech in Manila, Iron Riders Cup Cebu, Battletech Singapore and Malaysia Gladius Games), the MWO South East Asia thread, Longshanks/AllEvents/StayHappening/HappeningNext event pages, hobby stores (J\'s Hobby Shop, Green Gate Hobbies, GGs Hobby, Hobby Factory, Nerd Haven Games, The Hidden Lair, Bel Air Games and others), Facebook/Discord/Steam pages and the Thunderhead Studio store pages were skipped. milocopy.weebly.com is an original game inspired by BattleTech, LANCER and Strike! RPG; Barangay Samurai and WMH Philippines are Warmachine blogs with no BattleTech pages. None were archived.'),
     ('Victoria Wargames Calendar (vicwarcal.com)', 'https://vicwarcal.com/', '429', 'unavailable / rate-limited', 'Exa search found Victorian wargaming club and event pages on vicwarcal.com; live site returned HTTP 429 and a website unavailable page; not archived.'),
     ('Nunawading past event pages', 'https://nwa.org.au/event/battletech-operation-demon-star/', '404', 'event pages now 404', 'Two NWA BattleTech event URLs returned HTTP 404; the same events are recorded in the saved NWA blog wrap-up posts.'),
     ('New Zealand and Australian clubs without BattleTech pages', 'https://www.nswc.org.nz/', '200', 'no BattleTech pages; commercial and social pages skipped', 'North Shore Wargames Club, Kiwidave gaming wiki and Kiwi Alliance of Gamers had no BattleTech pages; Hobby Master, Iron Knight Gaming, Card Merchant, SmartfoxNZ, The Hall of Heroes, Alpha Gaming, Tactics WA and alphastrike.com.au were commercial and skipped; Longshanks and Huddle event listings, Facebook, Reddit, Discord and YouTube were not archived.'),
