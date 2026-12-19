@@ -1,0 +1,26 @@
+# English translation (machine translation)
+Source file: pages/battletech_ko_github/battletech_ko_github_mechwarrior5_clans_korean_localization_20261218.html
+Title: angel606k/Mechwarrior-5-Clans-Korean-Localization
+Source URL: https://github.com/angel606k/Mechwarrior-5-Clans-Korean-Localization
+Source language: Korean (ko)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (4383 characters)
+Translation date: 2026-12-18
+---
+Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications
+
+Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelogs Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons
+
+GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise- grade AI features Premium Support Enterprise-grad 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub universe The event for developers, by developers  talks, workshops, and whats next for GitHub. Pricing Search /
+
+Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab, or window; Relood to refree your session; You switched accounts on another tab and window; Reeload for refree of your session: Dismiss alert {{ message }} angel606k Mechwarrior-5-Clans-Korean-Localization Repository navigation Code Issues Pull requests Discussions Actions Projects Security Wiki and quality Insights More items
+
+You must be signed in to change notification settings Fork 0 Star 2 You must have signed in for star a repository About Korean Localization Resources Readme MIT license Activity Stars 2 stars Watchers 1 Watching Forks 0 forks Report repositary master Branches Tags Go to file Code Open more actions menu Latest commit History 42 Commits 42 Committ Folders and files Name Name Name Last commit message Last commit date
+
+Github/workflows Github-workflowers Build, Build screenshots Screenshots, src, srC, Gitignore, GitGignore License, README.md README,md View all files Repository files navigation READ MITME license More items Mechwarrior 5 Clans Unofficial Hanging Patch Steam - Tari_Tomo Macware 5 / Macware Online Community South Korea Macware Gallery Macware online Never Cafe - Macware5 Clan Code Steam - The 20250111 Keypad: The same version of the game is also applicable.
+
+Please check out the link to https://discord.gg/c5MeTpQ8D6! 1. Test patch download and application method: Microsoft Store (Xbox Game Pass) Game Story Legendary Mechanical Action YouTube! [MacWarrior 5: Clan], please refer to the HangPad Play video.
+
+The downloaded file is compressed by uncompressing the Mechwarrior_5_Clans_Korean_Localization.zip and copying it into \MW5Clans\Content. Running the MecWarrior5 clan and selecting Options -> Language option Korea\South Korea, the language change is complete. (※North Korean language is for translation debugging.) 2. Where can I translate/recover and feedback?
+
+Packages Used by Contributors Footer © 2026 GitHub, Inc. Footer navigation Terms Privacy Security Status Community Docs Contact Manage cookies Do not share my personal information You cant perform that action at this time.

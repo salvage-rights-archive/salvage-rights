@@ -1,0 +1,63 @@
+SOURCE: https://www.bilibili.com/opus/960757435090337798
+LIVE FETCH: 20261218235502 UTC
+FILE: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_960757435090337798_20261218.html
+TITLE: 【battletech翻译】【作战单位】【战斗机甲】奇美拉（Chimera）
+
+【battletech翻译】【作战单位】【战斗机甲】奇美拉（Chimera）
+MEch_Gun_Smith
+编辑于 2024年08月03日 18:45
+收录于文集
+共98篇
+原文来自于Sarna资讯网：https://www.sarna.net/wiki/Chimera_(BattleMech)，自行翻译和编辑。
+奇美拉机甲图像
+绘制：Franz Vohwinkel
+图片来源：Technical Readout:3067(2002),p.59;also published in Hardware Handbuch 3067(2002),p.59
+电脑游戏《机甲战士4》系列中的奇美拉机甲，不过这种图像资料被看作是“存在虚构成分/非正规官方出版”
+MekTek团体制作的MekPak3里组装机库的奇美拉机甲
+奇美拉机甲是天龙联合体、联邦合众国和稍后的天琴同盟共同打造（collaborative）的一款战斗兵器。这种机甲和先前列装的持枪匪（Gunslinger）机甲一样、作为联合体和联邦合众国中的戴维恩势力展开合作的象征，用于3058年双方共同实施的斗牛犬行动（Operation BULLDOG）和巨蛇特遣任务（Task Force Serpent）。后来天琴同盟也参与其中，由其委派的工程师很快就在凯瑟琳.斯戴纳-戴维恩（Katherine Steiner-Davion）自任天琴势力执政官之后接管了整个机甲研发项目。
+然而随着各方投入了大量的资金和时间，针对这种机甲的研发工作除了维持后续生产之外别无他法；不过凯瑟琳限制了配发给效忠于自己的联邦合众国部队的机甲产量，联合体的西奥多.栗田首相便将生产许可权转交给了克雷斯利战争工业（Kressly Warworks）、以确保联邦合众国境内支持维克托.斯戴纳-戴维恩（Victor Steiner-Davion）亲王的势力能够获取更多机体。
+二、机体数据
+1、生产数据
+生产商：准将集团（Brigadier Corporation）（生产1S配置）、独立武器企业（Independence Weaponry）（生产1S和C型配置）、克雷斯利战争工业（生产1S和C型配置）
+投产时间：3063年
+基础型号：CMA-1S
+吨位：中型
+生产成本：6722800星币
+2、技术指标
+机甲类别：内天体战斗机甲
+重量：40吨
+底盘：变色龙轻型内置2类（内置钢型）（Chameleon Light Endo 2 [endo steel] ）
+装甲：恒星守卫CCM型（StarGuard CCM）
+引擎：通用汽车公司240功率超轻型（General Motors 240 Extra Light）
+通讯系统：科瑞安跨频段-J12型（Corean Transband-J12）
+目标跟踪系统：焰火追踪者附带距离检测装置（BlazeFire Tracker with Range Check）
+散热器：10台双重型
+时速：每小时97千米
+跳跃装置：罗林斯40型（Rawlings 40）
+配备武器：1架机关枪，1台增程大型激光，1台增程中型激光，1台20联装中程导弹
+三、武器装备
+奇美拉机甲的底盘是变色龙轻型内置2类内置钢型号，装有1台通用汽车公司240超轻型引擎、能够让机体速度达到每小时97.2千米，同时6台罗林斯40型跳跃装置使机体飞行距离达到180米、由此增强了机动性。机体由7吨恒星守卫CCM型装甲提供保护。
+奇美拉机甲携带了种类多样（eclectic）的武器系统，2种主要武器是1台有效打击远距离目标的外星牌增程大型激光（ExoStar ER large laser）和1台提供中距离内强大火力的牌20联装中程导弹发射器（Shigunga MRM-20）；另外1台光明之花牌增程中型激光（Brightbloom ER medium laser）和1架猎枪牌轻型机关枪（Scatter Gun Light machine gun）用于近距离打击。
+四、其它配置型号
+CMA-C型
+从原始配置进行了略微改动，机枪和弹药被换为1台C3仆从计算机（C3 Slave，C3的意思是“指挥、控制、通讯”的首字母缩写）、使机体能够与其它安装了C3系统的单位联网进行数据处理。
+CMA-2K型
+这种产自3069年的配置安装了1台C3仆从计算机、将原先武器替换为1台翘鼻子型粒子炮（Snub-Nose PPC）、1台小型激光、1台小型脉冲激光和4联装中型激光；机体右臂还装备了1把格斗剑，同时三倍力人工肌肉装置（Triple Strength Myomer）能够在机体热量上升时增强这种武器的威力。另外该配置中的大型280额定功率超轻型引擎（280-rated Extra Light Engine）维持着每小时76千米的巡航速度、并且在人工肌肉启动后增加到每小时120千米，跳跃装置使机体达到210米的飞行距离。
+CMA-2K配置型奇美拉机甲
+绘制：Matthew Cross
+图片来源：Shrapnel(magazine),Issue#10(2022),p.7
+五、设计特性
+奇美拉机甲拥有以下特性：
+灵活跳跃（Nimble Jumper）
+六、附注
+在德语版设定资料中，奇美拉机甲的名称被译为“Chimäre”，相应投产型号也改为CME-1S。
+机甲战士 battletech 暴战机甲兵 mechwarrior battlemech
+cv36593829
+分享至
+微信扫一扫分享
+投诉或建议
+给UP主投上硬币
+1硬币
+2硬币
+确定
+经验值+10（今日0/50）

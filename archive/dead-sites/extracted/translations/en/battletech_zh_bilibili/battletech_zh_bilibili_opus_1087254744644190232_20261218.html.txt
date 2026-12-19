@@ -1,0 +1,30 @@
+# English translation (machine translation)
+Source file: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_1087254744644190232_20261218.html
+Title: 【battletech翻译】【战斗机甲】雷狐
+Source URL: https://www.bilibili.com/opus/1087254744644190232
+Source language: Chinese (zh)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (3152 characters)
+Translation date: 2026-12-18
+---
+The first is the "Thunder Fox" (also known as the "Thrunder Fox") and the second is the original "Thonder Fox" from the Sarna News Network.
+
+The rise of the Refox aircraft is attributed to an engineer named Lara Harman, who worked for Mitchell Vehicles and later joined the Skobel MechWorks on Earth in 3075. She managed to steal the Blue Flame four-foot aircraft that the company produced for the Brex Corporation, and the data from which could also have been obtained from Skobels' gold payroll, and then secretly, radically combined the design concept with other Brex words, which gave rise to the Fox aircraft; the body was subsequently popularized by the newly built Army of the Republic of Heaven, and was also exported to the United Kingdom of Heaven and Hell to designers who claimed that the aircraft was not a legitimate prisoner of war and profiteering for the United States.
+
+By the 3130s, when the Inner Earth's super-pulse communications network was blocked by a massive blockade, several separatist factions or pirate groups active within the Inland Republic used the body to attack everywhere, including the Iron Wolf Force (Steel Wolves), Swordsworn Force (Swordsworn) and the Spirit Cats (Spirit Cats).
+
+The main body: Dennenbach-Mitchell Series 8-Modified (Armored: Kempberboard 205 light steel fiber armor, with beehive-type ammunition storage device, Krupp 205 Light Ferro-Fibrous with CASE) Engine: DAV 220 power, DAV 220, communications system: Skobel Industrial Variable Board 13, Skobels Wave 13) Tracking pointing system: VOLVE Enterprise Sentinel, Matabushi Sentinels, heat exchangers, 10 dual-heavy, top speed: 64 km/h, jump system: Rollins 60 Rowlings 60
+
+The main weapons of the REFEX artillery are: 1 light Gauss electromagnetic rifle (Light Gauss Rifle), 1 augmented Large Laser (ER Large laser), 1 pre-locked 4 short range missile (Streak SRM-4); 1 augmentation small laser (ER Small Laser); 4 weapons and equipment The main weapon of the RAF includes 1 Kohli-Land (Korean) light Gaussian electromagnetics rifle and 1 augmentated optical-solar beam (Diverse Optics Sunbeam) with a large laser, with only 1 cannon. The driver can use 1 guided missile 2nd Gen4 Guided Technologies 2nd generation (UGC) when the aircraft is close to the enemy.
+
+The REFIX aircraft had a jump-flight system installed to compensate for the lower travel speeds, allowing the aircraft to jump up to 90 meters away from enemy forces from behind or over difficult terrain. A total of 9 light steel fiber armor provided protection. Five different model configurations, the TFT-C3 were developed by the Dragon Combination in 3085 for piloting and training, dismantling the electromagnetic cannon, replacing the cockpit command controls (Cockpit Command Console) and the C3 command computer, and upgrading the original add-on light to medium specs, and replacing short-range bombs with the X-pulse laser in the middle of the platform.
+
+The United States launched the model in 3082 with a reference model very similar to the Rainbow A.F.: the Blaze A.A. according to Blake. The body uses the latter's 275 hp superlight engine, increasing the top speed to 85 km/h, and also adds a jumping fighter, with the main weapons being 1 pair of short-range short-bore particle cannons (Snub-Nose PPC) and 1 10th jet automatic gun (LB-X AC).
+
+The model was introduced in 3119, featuring a 20-ton hardened armour (Hardened Armor), a head-mounted gun turret (Head Turret) with a Clan-specific particle-added gun and a targeting computer; to create enough space, the body used torso-mounting cockpit technology (Torso-Mounted Cockpit), and a compact gyroscopic (Compact Gyro) and a larger superlight engine, with a top speed of up to 54 mph (58 km/h); the body was equipped with five standard jumping planes, capable of jumping up to 150 mph (150 m).
+
+Type 1 TFX-A1: Type 2 used by the Iron Wolf and Storm Troops (Stormhammers); Type 2 TFX -A1: Model 3 used by Swordsmen; Type 3 TFX: Type 4 used by Cat Troops; Type 2TFX-B2: Type 4 adopted by the Cat Troopers; Type 4TFX: Frigga; Type 5 (Rasalhague Dominion) installed by the Rosalign Autonomous Community; Type 6 TFX; Type 7 TFX (Bull-Bull) - Lightweight sharp-footed Tletoes; Type 9 TFX-4 (Fox) - Design features: Easy to maintain; Easy to Maintain; Fox: Fox features: Flex: Flowers; Flexible drivers Unknown; Flowing Lightning: Blue Lightning Plans; Type 8 Lightning design features: The Lightning Plan is a four-foot project;
+
+The first version of the Rafale was introduced by WiseWise and appeared in the collectible model miniature game Rafale: Destroyer Age Rafale; its initial model was the TFX-A1 Rafale (Thunderfox), but it did not provide any data that matched the style of the battle technology. The first reference to the basic model of the machine was made during the Battle of Breck, but it is not clear whether the various variants of the Dark Age configuration (and no details are given) were still in use.
+
+Complaint or recommendation to the UP owner to bet 1 coin 2 coins to determine experience value +10 ((today 0/50)

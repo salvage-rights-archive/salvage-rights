@@ -1,0 +1,20 @@
+# English translation (machine translation)
+Source file: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_1086398955219058710_20261218.html
+Title: 【battletech翻译】【战斗机甲】闪电战
+Source URL: https://www.bilibili.com/opus/1086398955219058710
+Source language: Chinese (zh)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (2000 characters)
+Translation date: 2026-12-18
+---
+The original text was from the Sarna news network: http://www.sarna.net/wiki/Blitzkrieg_(BattleMech), self-translated and edited.
+
+The name comes from the German warfare of the same name, which was actually a nickname: the Lightning Fighter Armor was based on a lightweight steel base made by Coventry Industries, with a Magna Carta super-light engine, which not only saved enough space for weapons and other equipment, but also increased the maximum speed of the aircraft to 118.8 km/h. The armour relied mainly on high speed to provide protection, but it also fitted with advanced steel fiber armours of 6.5 tonnes in body size produced by Lexington Limited. Three, Section 1 Production Information Manufacturer: Coventary Metal Works, Coventric Metal Industries. Production time: 3061 Production: BTZ-3F Type: 78:107V Type: 2C007V
+
+Armor: Lexington Ltd. High Grade Ferro-Fibrous (High Grade) Armored by Lexington Limited (Higher Grade Fiber) Engine: Magna 350 Power Superlight (Magna 350-rated XL) Communication system: Saxon Industrial Pony Type 54-58K (TharHes Muse 54-58) Tracking pointing system: Unique Eye Giant Type 9b (Cyclops 9b) Heater: 10 dual-type maximum speed: 118 km/h (Jump) Device: Unmanned weapon: 120 Supercars Automatic Gun (Ultra AC/20) Four, weapons and equipment
+
+The cavernous space structure enabled the Lightning Fighter to install one large industrial-resistance grenade launcher, the Defiance Thunder 20, with a super automatic gun firing at twice the rate of conventional automatic guns; this weapon combined with extremely high speed ensured that the aircraft could quickly approach the enemy and withdraw from the battle after pouring a large amount of fire. Five different models configured the 1BTZ-4F, which appeared during the Battle of the Brech, replaced the steel fiber armor with lighter specifications, and the torpedoes with lightweight models to allow the installation of space jumping machines, aiming computers and C3s from the machine, and gun weapons under the heavy armor HPC Pea: No. 6, customized design, no. It has no mechanical characteristics.
+
+7, Famous Pilots Unknown 8, Associated Centennial 1, Dutch: Although the Lightning Fighter was intended to replace the lackluster Dutch fighter with its improved speed, armor and firepower, it lacked one major consideration: it had a secondary weapon unlike other upgrades to the Dutch fighters. 2, Legionnaire: It was originally an upgrade to the Honorable Lady Centurion, and its design ideas and weapons were based on the actual combat performance of the Lighting Fighter during the Civil War. The designers of the Star Federation chose the Centenary Fighter to be equipped with a single-engine, modified weapon similar to the one developed by the H-Gannon. 3, the second generation of the Dutch Fighter, which was used for heavy machine gun control and maintenance in the Netherlands.
+
+In German publications, the name of the lightning fighter was changed to Blitzschlag, which translates to "lightning strike"), the production code remains unchanged; this may have been to avoid confusion and metaphorical confusion with the sensitive term and tactics of the same name adopted by the Third Reich during World War II.

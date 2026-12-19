@@ -1,0 +1,56 @@
+SOURCE: https://www.bilibili.com/opus/1135446244767825991
+LIVE FETCH: 20261218235502 UTC
+FILE: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_1135446244767825991_20261218.html
+TITLE: 【battletech翻译】【拼装机甲】古斯塔夫巨炮（Schwerer Gustav）
+
+【battletech翻译】【拼装机甲】古斯塔夫巨炮（Schwerer Gustav）
+MEch_Gun_Smith
+2025年11月15日 19:11
+收录于文集
+共98篇
+原文来自于Sarna资讯网：https://www.sarna.net/wiki/Schwerer_Gustav，自行翻译和编辑。
+机甲图片
+绘制：Brent Evans
+来源： Brent Evans' Personal Gallery
+Published in Experimental Technical Readout: Mercs (2009), p. 7
+一、简介
+古斯塔夫巨炮机甲是一种诞生在布雷克圣战期间的拼装机体，其名称源自地球二战时期德国开发的那辆独一无二的列车炮；现在这台机体利用“大杂烩”（hodgepodge）一般的混搭结构来证明内天体与氏族技术的相容性。
+二、描述
+据传言所述，重达100吨的古斯塔夫巨炮机甲源自3073年时、皇家之弧（Arc Royal）行星上的一次酒吧赌局，当时担任尤弥尔之牙雇佣兵（Tooth of Ymir）首席技工的塞尔吉.伊万诺维奇（Sergi Ivanovich）与凯尔猎犬雇佣兵（Kell Hounds）的搭档丹尼尔.霍斯坦因（Daniel Holstein）互相争辩、打赌，他们是否在6个月内修复1台因严重受损而被狼龙骑兵废弃（discard）的毁灭者机甲（Annihilator），伊万诺维奇先提出一些处理计划后，这场赌局很快活跃起来；不过当他开始筹备工作时，其所在队伍不仅借此提升了士气、还得到了高级别的援助---来自于凯尔猎犬领导人摩根大公爵的赠品（boon），仅仅2个月后、而非当初夸下海口（brag）说的半年便完成任务，他本人除了被上级百般赞扬（heaps of commendation）之外，还从霍斯坦因那里获得了6箱拉查恩郡麦芽酒（Lachan County Ale）。随后这台同样独一无二的机体加入了尤弥尔之牙雇佣兵的指挥小队。
+古斯塔夫巨炮机甲作为一款名副其实的拼装单位，混搭了6种不同机体的特征：机体主要由毁灭者主体、1台受损的追踪者（Verfolger）和1台拆解的狂战士（Berserker）的可用部件构成，在看似手工打造的奇怪外表下，则是将标准型和内置钢结构底盘拼接而成的混合物、能够稳定地承载常规和先进性装备；1台400功率超轻型引擎配合15台双重散热器、确保机体的高速机动和耐久性，1台紧凑型陀螺仪节省空间、以便在躯干中部容纳寻血猎犬主动探测器（Bloodhound Active Probe）。这种机甲被分配到尤弥尔之牙下属指挥小队，所以在头部安装了能够承担战术官的角色、直接引导作战的指挥控制台（Command Console）。
+在设定书《试验性技术手册：雇佣兵（Experimental Technical Readout：Mercenaries）》中的介绍如下：
+三、参数
+1、生产信息
+制造商：皇家之弧行星战地中心布拉沃-613号工厂（Field Center Bravo-613, Arc-Royal）
+生产时间：3073年
+投产型号：标准型
+吨位类型：突击型
+造价：未知星币
+2、技术指标
+机甲类型：混合技术战斗机甲
+重量：100吨
+底盘：定制化标准型混装底盘、内置钢结构（Custom Hybrid Standard/Endo Steel Chassis）
+装甲：标准型号（）
+引擎：400功率超轻型（400-rated XL）
+通讯系统：品牌不明（）
+跟踪瞄准系统：品牌不明（）
+散热器：15个双重型
+最高时速：60千米/时
+跳跃装置：无
+武器装备：1台二元激光炮（Binary Laser Cannon），1台轰击者火炮（Thumper Artillery Cannon），1台1氏族产5号转轮自动炮（Rotary AC/5）
+四、武器和装备
+古斯塔夫巨炮机甲的武器配置与机体的剩余部位很像、也采取了囊括（eclectic）各种先进性和常规类型设备，主武器与其担任指挥小队用机的任务十分般配、是1台巨大的轰击者火炮，能从比绝大部分机甲武器射程更远的距离发起支援打击；射程较短的直接火力源自1台试验性的氏族规格5号转轮炮和内天体早在2812年就已开发的二元激光炮，凯尔猎犬雇佣兵指挥官摩根.凯尔大公爵（Grand Duke Morgan Kell）对伊万诺维奇的脑洞产物感到有趣、慷慨地赠送（courtesy）了这两种武器。机体右侧躯干内的蜂巢型存储器放置2吨/40发大口径火炮弹药和3吨/60发自动炮弹药，可确保其具备良好的战场效用。
+五、不同型号配置
+目前暂无任何额外型号
+其它定制型号：
+无
+机甲战士 battletech 暴战机甲兵 mechwarrior battlemech
+cv43741917
+分享至
+微信扫一扫分享
+投诉或建议
+给UP主投上硬币
+1硬币
+2硬币
+确定
+经验值+10（今日0/50）

@@ -1,0 +1,22 @@
+# English translation (machine translation)
+Source file: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_994177039517876229_20261218.html
+Title: 【battletech翻译】【战斗机甲】袭击者
+Source URL: https://www.bilibili.com/opus/994177039517876229
+Source language: Chinese (zh)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (2028 characters)
+Translation date: 2026-12-18
+---
+The attackers' armoured fighting vehicle (AAR) was designed by Duane Loose, and was first published in Technical Readout: 3058 Upgrade (2006), p. 223; first published on Technical Readut: 3/58 (1995), p. 139, brief description of an 80-armoured armouring vehicle with a physical force in the attackers.
+
+The attack aircraft was initially commissioned by the Supreme Command of the Inter-Allied Defence Forces in 2571 to design and produce non-royal units allocated to their respective parties (funded by successive states), and subsequently its associated tracker became one of the most common inter-planet aircraft. The attackers demonstrated both rugged and reliable design concepts, but most importantly, their production allowed the successor states to select and stockpile high-quality and limited quantities of strike aircraft from the United States to raise private arms.
+
+Although the attackers' armour demonstrated some reliability, it was not until 3058 that the new attack armoured carrier landing site was quickly marginalised and frozen, and eventually assigned to various militia groups, with only the Earth-dominated edge remaining in the region with a high level of attention; after the destruction of the Stom Vanguard factory in 2867, which was responsible for producing the attack aircraft, fewer than 300 aircraft remained in the carrier until 3058.
+
+Engine: Pitban 320 power type (Rated) Communication system: Baseball 200 type (Basix 200) Tracking targeting system: Land Cross Star Label (Rander Crosshairs) Heater: 15 single type (MVP): 64.8 km Jump device: unpacked: 1 particle gun, 1 large laser gun, 5 automatic gun, 3 medium laser gun and 3 weapon equipments. Attacker aircraft use solid, off-the-shelf technology to withstand large numbers of attacks and easily repair. The body is capable of reaching a maximum speed of 64.8 kilometers per hour, powered by a combined engine powered with a 1 Pitban 320 power; 133,5 mm, and a solid solid surface-to-air heat engine that is responsible for the total body heat dissipation of standard weapons.
+
+The weapons of the attackers' armour were capable of dealing with enemy forces at various distances, with one Hellstar PPC and one Pontiac Class-5 Autocannon/5, for long range combat; when the enemy approached, the aircraft could also use one large-scale laser resistance industrial B3L, but the pilot had to pay close attention to the heat; the laser was provided with close range firepower by three Hellstar B2s (Hellion-b II). Four different types of STC-2D configurations: The Confederate Army adopted this very basic modification, replacing the particle gun with the expansion mode, and the STC-3 was used by the PPC3 to increase the thermal distribution of the laser in the radiator, the S2-2 was also used to dismantle the remaining space in the tank.
+
+In order to better deal with the heat dissipation problem, the United States replaced the large laser and the 5th automatic gun with a 10th automaticgun equipped with 2 tons of ammunition, although the body fire was weakened, but the heat could be easily controlled. The STC-2L configuration: This model, assembled by the Confederation of the Confederacy in the Dark Ages, replaced all weapons with a plasma rifle, supplemented by thermal armour.
+
+2 Coins Determined Experience Value +10 ((today 0/50)

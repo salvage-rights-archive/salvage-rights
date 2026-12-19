@@ -1,0 +1,80 @@
+SOURCE: https://www.bilibili.com/opus/1086431966319869968
+LIVE FETCH: 20261218235502 UTC
+FILE: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_1086431966319869968_20261218.html
+TITLE: 【battletech翻译】【战斗机甲】刀刃
+
+【battletech翻译】【战斗机甲】刀刃
+MEch_Gun_Smith
+2025年07月06日 17:10
+收录于文集
+共98篇
+原文来自于Sarna资讯网：https://www.sarna.net/wiki/Blade_(BattleMech)，自行翻译和编辑。
+机甲图片
+绘制：Stephen Huda
+来源： Technical Readout: 3085 Supplemental (2010), p. 25
+一、简介
+刀刃是内天体共和国（Republic of the Sphere）建立后研制、用于侦察和袭击作战的一种轻型机甲。
+二、描述
+刀刃机甲利用令人恐惧的高速行进突袭体型更大的敌军机体，同时迅速摆脱试图追击的敌军；这种机体能够与其它行动快速的单位、诸如常见的蝗虫（Locust）和氏族的猛冲者（Dasher）一起执行密集猎杀和蜂群式战术。
+刀刃机甲最初由内天体共和国的首任主将（Commanding General）维克托.斯戴纳-戴维恩（Victor Steiner-Davion）委托生产，面对从戴夫林.斯通组建的反抗联合转变为内天体共和国军中显得“琳琅满目（hodgepodge）”的军事硬件，他打算对其进行标准化和简易化处理。
+刀刃机甲在3080年代中旬至3096年间投产，成为了守卫壮年军（Principes Guards）、哨卫青年军（Hastati Sentinels），以及精锐的共和国骑士作战团（Knights of the Sphere）中身份鲜明的作战单位。
+三、参数
+1、生产信息
+制造商：新黑森机甲工业（New Hessen WorkMechs）、格雷厄姆-戴维斯企业（Graham-Davis Enterprises）
+生产时间：3087年
+投产型号：BLD-XL型
+吨位类型：轻型
+造价：6134018星币
+2、技术指标
+机甲类型：内天体战斗机甲
+重量：35吨
+底盘：黑森轻型第1代（Hessen Light Mk.I）
+装甲：星际守卫牌钢纤维装甲（StarGuard Ferro-Fibrous）
+引擎：通用动力牌245功率超轻型（General Motors 245-rated XL）
+通讯系统：尼尔牌6000型（Neil 6000）
+跟踪瞄准系统：八边形目标跟踪系统C型（Octagon Tartrac System C）
+散热器：10个双重型
+最高时速：119千米/时
+跳跃装置：无
+配装武器：1台5号转轮自动炮（Rotary AC/5）、2台增程中型激光（ER Medium Laser）
+四、武器和装备
+作为杰出的近战单位，刀刃机甲以1台麦德隆-龙卷风牌（Mydron Tornado）5号转轮自动炮作为主要武器、拥有3吨备弹，辅以2台多样化光学牌（Diverse Optics）增程中型激光，所有武器都安装在右臂。尽管评论者指出集中布置武器会增加风险，不过这是生产商试图在常规机甲上实现像万能配装机甲那样易于维护的特性。除了肩部促动器、弹药和能量供给设备外，整个右臂显得浑然一体，能在受损后让技工快速、轻易地拆卸和替换。
+五、不同型号配置
+1、BLD-XS型
+这种问世于3087年的型号试图进一步简化维护流程，右侧的武器臂上搭载了1台麦德隆牌B型10号自动炮（Mydron Model B AC/10）和2台多样化光学牌中型激光；尽管该机体能够更便捷地提供支援火力，但吨位更重的火炮却将备弹限制为1吨。
+2、BLD-XR型
+内天体共和国在3125年推出了这种拥有直射火力的支援型号，每个手臂安装了1台轻型粒子炮（Light PPC）和2号轻型自动炮（Light AC/2），为此替换了适应空间的小型驾驶舱，由7.5吨反应式装甲提供保护。
+XR型机甲图片
+绘制： Stephen Huda
+来源： Experimental Technical Readout: Republic, Volume 2 (2015), p. 8
+3、BLD-XX型
+这是以XS型号作为基础的防空版本，机体安装了1台麦德隆-精确牌10号霰射自动炮（Mydron Excel LB 10-X AC）、拥有2吨备弹，不过设计者无法在供弹系统上适配不同种类的弹药，只能使用标准型和集束型装药。
+4、BLD-7R型
+出现于3094年的该型号安装了1台麦德隆牌RC型（Mydron Model RC）5号转轮自动炮，辅以1台璀璨绽放牌（Bright Bloom）增程中型激光和1台外星-精锐牌（Exostar Elite）增程小型激光，并且采用了钢纤维装甲和标准化陀螺仪。
+5、“反廖氏”型号
+据传言称，这是在3135年堡垒共和国（Fortress Republic）建立后、在恒星联邦时任第一亲王的授意下开发的机体，其保留了XR型的反应式装甲、但换回了XL型上更受欢迎的麦德隆-龙卷风牌5号转轮自动炮，并且增加了1对重设计式激光（Re-engineered Laser）。
+其它定制型号：
+无
+六、设计特性
+刀刃机甲拥有以下特性：
+易于维护（Easy to Maintain）
+模块化武器（Modular Weapons）
+暴露的武器连接（Exposed Weapon Linkage）
+静态供弹功能（Static Ammo Feed）
+BLD-XR型号拥有以下特性：
+易于维护
+受保护的促动器（Protected Actuators）
+暴露的武器连接
+静态供弹功能
+七、著名驾驶员
+伊齐基尔.克罗（Ezekiel Crow）：曾经在担任内天体共和国圣骑士时驾驶刀刃机甲，而他的真实身份是3111年廖行星（Liao）遭受御夫座邦联入侵时的著名叛逃者：丹尼尔.彼得森（Daniel Peterson），企业大亨雅各布.班森（Jacob Bannson）的特工设法将其揭露、迫使他伪造了死于地球的情况并逃离了北风高地人雇佣兵（Northwind Highlanders）。
+机甲战士 battletech 暴战机甲兵 mechwarrior battlemech
+cv42235869
+分享至
+微信扫一扫分享
+投诉或建议
+给UP主投上硬币
+1硬币
+2硬币
+确定
+经验值+10（今日0/50）

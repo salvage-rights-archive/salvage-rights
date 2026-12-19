@@ -1,0 +1,78 @@
+SOURCE: https://www.bilibili.com/opus/1087254744644190232
+LIVE FETCH: 20261218235502 UTC
+FILE: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_1087254744644190232_20261218.html
+TITLE: 【battletech翻译】【战斗机甲】雷狐
+
+【battletech翻译】【战斗机甲】雷狐
+MEch_Gun_Smith
+2025年07月08日 22:23
+收录于文集
+共98篇
+原文来自于Sarna资讯网：https://www.sarna.net/wiki/Thunder_Fox，自行翻译和编辑。
+机甲图片
+绘制： Chris Lewis
+来源： Technical Readout: 3085, p. 87
+一、简介
+雷狐是一种利用四足机动的中型机甲，出现于布雷克圣战末期。
+二、描述
+雷狐机甲的问世要归结于名叫拉娜.哈尔曼（Lara Harman）的工程师，她曾供职于米切尔载具企业（Mitchell Vehicles），稍后又在3075年加入了地球上的斯科贝尔机甲工业（Skobel MechWorks）。她设法偷走了米切尔企业为布雷克之言生产的蓝焰四足机甲（Blue Flame）数据（可能也获取了斯科贝尔的酬金（payroll）），然后秘密地、从根本上地将这种机甲和其它布雷克之言的设计概念相结合，由此诞生了雷狐机甲；随后该机体流行于新建的内天体共和国军队，还被出口到天龙联合体和天琴合众国。而设计者拉娜则被指控犯下战争罪和收受不正当利益（profiteering）。
+到了3130年代，当内天体超脉冲通讯网因大屏蔽事件遭到阻断后，活跃于内天体共和国境内的多个分离主义派系或海盗团体也利用这种机体袭扰各地，其中包括铁狼部队（Steel Wolves）、誓剑者部队（Swordsworn）和灵猫组织（Spirit Cats）。
+三、参数
+1、生产信息
+制造商：斯科贝尔机甲工业（Skobel Mech Works）、抵抗工业（Defiance Industries）、卢西恩装甲工业（Luthien Armor Works）
+生产时间：3077年
+投产型号：TFT-A9型
+吨位类型：中型
+造价：4953671星币
+2、技术指标
+机甲类型：内天体战斗机甲
+重量：55吨
+底盘：邓恩巴赫-米切尔系列8号修改型（Dennenbach-Mitchell Series 8-Modified）
+装甲：克虏伯牌205轻型钢纤维装甲、配备蜂巢型弹药储存装置（Krupp 205 Light Ferro-Fibrous with CASE）
+引擎：DAV牌220功率（DAV 220-rated）
+通讯系统：斯科贝尔工业波动牌13号（Skobel Wave 13）
+跟踪瞄准系统：俁伏企业哨卫牌（Matabushi Sentinel）
+散热器：10个双重型
+最高时速：64千米/时
+跳跃装置：罗林斯牌60型（Rawlings 60）
+配装武器：1台轻型高斯电磁步枪（Light Gauss Rifle）、1台增程大型激光（ER Large Laser）、1台预锁定4联装短程导弹（Streak SRM-4）、1台增程小型激光（ER Small Laser）
+四、武器和装备
+雷狐机甲的主要武器包括1台科利安牌（Corean）轻型高斯电磁步枪和1台多样化光学-日光束牌（Diverse Optics Sunbeam）增程大型激光，电磁炮只有1吨备弹。当机体靠近敌军后，驾驶员可以使用1台导引技术牌第2代4（Guided Technologies 2nd Gen）联装预锁定短程导弹和1台多样化光学牌增程小型激光发起攻击，其中导弹也只有1吨备弹、与电磁炮弹一同放置在躯干右侧的蜂巢储存箱中，能够避免机体因弹药殉爆遭到破坏。
+雷狐机甲安装了跳跃飞行器来弥补较低的行进速度，使得机体可以跳到90米远，免于敌军从后方攻击、或是翻越难以通过的地形。总共9吨轻型钢纤维装甲提供保护。
+五、不同型号配置
+1、TFT-C3型
+天龙联合体在3085年开发了这种试验型号、以便进行指挥和训练工作，其拆除了电磁炮、替换为驾驶舱指挥控制台（Cockpit Command Console）和C3指挥计算机，原先的增程小型激光提升为中型规格，并将短程导弹换成1台中型X脉冲激光（Medium X-Pulse Laser）。跳跃飞行器也改成每条腿上的机械式跳跃推进器（Mechanical Jump Booster），满足这些变更所需的吨位源自替换了标准型A9引擎的1台轻型聚变引擎。
+2、TFT-L8型
+天琴合众国于3082年推出了该型号，其配置非常类似雷狐机甲的参考模板：布雷克之言的蓝焰机甲。机体采用了后者的275功率超轻型引擎、将最高速度提升至85千米/时，同时跳跃飞行器也有所增加，主要武器是1对翘鼻子型短管粒子炮（Snub-Nose PPC）和1台10号霰射自动炮（LB 10-X AC）。
+3、TDF-F11
+这种型号出现于3119年，拥有20吨硬化装甲（Hardened Armor），机体头部的炮塔（Head Turret）安装了1台氏族规格的增程粒子炮和1台瞄准计算机；为了腾出足够空间，机体采用了躯干部位驾驶舱技术（Torso-Mounted Cockpit），并且安装了紧凑型陀螺仪（Compact Gyro）和体积更大的超超轻型引擎，行进速度能从58千米/时提升至最高74千米/时；机体配备了5台标准跳跃飞行器、一次就可跳到150米远。
+其它定制型号：
+以下额外配置出现于威世智公司（WizKids）出品的《机甲战士：毁灭时代（MechWarrior：Age of Destruction）》桌游，不过没有任何属于正规性设定的特性或数据记录表
+1、TFX-A1型：被铁狼和风暴之锤部队（Stormhammers）采用的型号
+2、TFX-A1型：被誓剑者部队采用的型号
+3、TFX-B1型：由灵猫派系采用的型号
+4、TFX-B2型：名为“弗丽嘉（Frigga）”，是罗萨利格自治领（Rasalhague Dominion）列装的型号
+5、TFX-B4型：名为“巴特比（Bartlby）”
+6、TFX-C4型：名为“轻盈的足尖（Twinkletoes）”
+六、设计特性
+雷狐机甲拥有以下特性：
+易于维护（Easy to Maintain）
+七、著名驾驶员
+未知
+八、相关机甲
+蓝焰：属于布雷克之言计划投产的四足机甲，是雷狐机甲的设计灵感来源。
+九、附注
+雷狐机甲最初被威世智公司引进《战斗科技》设定、出现于可收集微缩模型桌游《机甲战士：毁灭时代》；其初始型号是TFX-A1型雷狐（Thunderfox），却没有给出任何符合战斗科技风格的数据。设定书《技术手册：3085年纪（Technical Readout：3085）》首次提到、布雷克圣战期间就开始研究该机甲的基础型号，但仍不清楚黑暗时代中的各种变体配置（同时也没有给出任何详细数据）是否算作正统内容。
+微缩模型图片
+作者不详
+来源： MechWarrior: Dark Age Collectable Miniatures Game miniature
+机甲战士 battletech 暴战机甲兵 mechwarrior battlemech
+cv42261129
+分享至
+微信扫一扫分享
+投诉或建议
+给UP主投上硬币
+1硬币
+2硬币
+确定
+经验值+10（今日0/50）

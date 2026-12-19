@@ -1,0 +1,20 @@
+# English translation (machine translation)
+Source file: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_1135493330530992135_20261218.html
+Title: 【battletech翻译】【战斗机甲】犬属（Canis）
+Source URL: https://www.bilibili.com/opus/1135493330530992135
+Source language: Chinese (zh)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (1997 characters)
+Translation date: 2026-12-18
+---
+Mech_Gun_Smith 15 November 2025 22:14 Summary 98 original text from Sarna News Network: http://www.sarna.net/wiki/Canis, self-translated and edited.
+
+The Clan Home Star Zone continued to receive frontal warnings, mentioning that all-weapon armor and related tactics were often delayed in combat, which led to the depletion of ammunition from the main weapons and the inability to effectively counter internal military forces. To eliminate such a problem, a group of scientists from the Clan Suburbs immediately created the Dog Armor, a second-line unit that uses more energy-focused weapons but also relies on real-arms to deliver powerful strikes. To extract enough weight, the machine incorporates an internal steel structure and a more advanced superlight engine; while protecting this fragile engine, the designers have provided enough space outside to use a standard 15 mm armour. Although the machine is capable of jumping at a speed of almost 90 m, it can jump faster than most other units, but it can also jump faster and improve its mobility.
+
+The first large-scale test of the dog-type aircraft was conducted in 3058 during the Harvest Trial against the Yūjō clan; although the Yōjō family took over several bodies after several brief encounters, the Koga family was happy to see their aircraft perform as best they could against the enemy forces. The introduction in the setup manual of the Yīngqū technique 3060 (Technical Readout 3060) is as follows:
+
+The Clan Series Assault SXC Endo Steel (Clan Series) Armor: Forged ZK11 Standard (Forging ZK11) Engine: Clan Type 240 Power Superlight Series (Clean Type 240-rated XL Series) Communication System: TJ6 Type Bell Tire Integrated Communication Equipment (TJ6 "Bell" Integrated Communications System) Tracking targeting system: TRTTS Type 2 Control/Coordination/Integrated Weapons System (TRTTS Mark II CWS) This C may be one of the first three letters in the front?
+
+Arms equipped with 4 large-scale laser (ER Large Laser), 2 10 super-automatic guns (Ultra AC/10) Four weapons and power weapons on the dog armor are four 7Ja series super-large lasers with two arms, capable of a powerful long-range impact, but often resulting in 16 dual-shot heat exchangers not able to handle waste heat; 2 9th class 10 super automatic guns with shoulder-to-shoulder countermeasures to medium-renge targets, but with only one and a half half of the ammunition available. Five different types configured Dog Class 2 model was released. The model was upgraded to a 220-class super-fast-burst magnetic gun, replacing the super-auto gun with the Hyper-Assault Gauss 20 electrical system.
+
+Fast Reload) Aircraft Fighter 4 Mod: Mercenary introduced by Mektek Production Group: The Mechpak series features dog fighters, although weapons change, cannot jump, the number of heat exchangers increases (mod version increases energy weapon heat, reduces initial heat exchanger capacity) Air Force Fighter Battletech Fighter Fighter mechwarrior battlemech cv43743367 Share to email Share complaints or recommendations to the U.P. owner scan coin 1 coin 2 coin Determine experience value +10 today 0/50)

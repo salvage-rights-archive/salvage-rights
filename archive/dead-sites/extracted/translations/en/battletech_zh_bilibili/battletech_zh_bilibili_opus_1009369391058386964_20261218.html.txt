@@ -1,0 +1,22 @@
+# English translation (machine translation)
+Source file: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_1009369391058386964_20261218.html
+Title: 【battletech翻译】【战斗机甲】黑色守望
+Source URL: https://www.bilibili.com/opus/1009369391058386964
+Source language: Chinese (zh)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (1920 characters)
+Translation date: 2026-12-18
+---
+The Black Watch is a fictional spacecraft that was developed in the early 1930s. The Black Guard is a spacecraft fighting vehicle that was designed by Doug Chaffee. Image source: Technical Readout: 3060 (1998), p. 121; also published in Hardware Handbuch 3060 (1999), p. 121 a.
+
+In recognition of the spirit of solidarity as the new design for the newly launched aircraft, the Coushan Arms Company developed and launched the Black Watch in collaboration with Northwind Highlanders and Captain Neil Campbell of the Royal Black Watch.
+
+The body's bottom, like the Crockett, which was mass-assembled in the Old Star Alliance Defence Forces and served with distinction, was fitted with a solidly-mounted 255 hp combined engine, which gave the body a top speed of 54 km/h, while adding mobility to the three additional configurations of the Rollins 54 jumping fighters that jumped to 90 m; 10 twin-turbochargers more suitable for this armament, a total of 15 tons; the heroic shell-mounting ammunition storage device for the built-in beehive armor protects the body from the danger of ammunitions. Three parameters 1 Production information Manufacturer: Kosawa Weapon Company (Cos) Production time: 61 K. Production Time: 2K. Productions: 888 MET: 2R: 1885 METH: 11K.
+
+The Norse Heavy XT2-1A Endo Steel (Norse Heavy) Armor: Warrior Lightning Board Configuration of the Herd Ammunition Storage Device: Valiant Lamellor with CASE Engine: Shoreboard Charter 255 Power Type: Strand 255) Communication System: O/P AIR500 Type, Configured C3 Servant from Computer Tracking Pointing System: DLC Controlled Sensor System: TYper Phased Array Sensor Systems: Heat Dispersers: Double-Temps Maximum Speed: 54 Km Jump Device; Rollins 54 Rawlings 54) Fitted with Super Automatic Gun: 110 Ultra AC/101 Lightning Gauss Lightning Rifle; Magnetic Rifle Lighter; and 4mm Armored Rifle
+
+The main weapon of the Black Watch Armor is the Ruler's (Imperator) light Gaussian electromagnetic rifle, capable of attacking enemy forces at a range of 750 m, and the secondary weapon is the 1 Ruler automatic 10 super-automatic gun, which fires at twice the rate of the standard automatic gun; while in the middle range, the body uses a single Shigunga 40 rocket launcher. However, the Black Guard has been criticized for its extreme reliance on ammunition for weapons, and to make use of these weapons, the organization installed 1 C3 communication command computer sergeant to lock data with the military via network.
+
+The model was introduced during the Breck War, when all weapons were dismantled to accommodate new equipment; the new weapon combination included one heavy particle gun (Heavy PPC) in the right arm, one Gaussian electromagnetic rifle with 1 tonne of ammunition in the left arm, and a 7-round Multi Missiles Launcher on each side, with a total of 4 tonnes of am munitions. Six design features: Easy to Pilot (Easy to Pilot) Seven, related aircraft features: as described above, the Black Watch uses a base plate similar to the Star Alliance Defense Force's training machine, the Star Wars Defense Force, which has good defensive capability and jump protection.
+
+Experience value +10 ((today 0/50)

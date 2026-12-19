@@ -1,0 +1,26 @@
+# English translation (machine translation)
+Source file: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_1072241892619452434_20261218.html
+Title: 【battletech翻译】【战斗机甲】射手
+Source URL: https://www.bilibili.com/opus/1072241892619452434
+Source language: Chinese (zh)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (2735 characters)
+Translation date: 2026-12-18
+---
+The original text is from the Sarna news network: http://www.sarna.net/wiki/Shootist, self-translated and edited.
+
+The launch vehicle appeared in 2621 with the design intent to provide the commanding units of the Royal Air Force of the Inter-Allied Defence Forces with its heavy armor, portable electronic warfare equipment and features. However, the body-equipped electronic equipment was not able to match the cutting edge electronics of the time, and only 10 years later, the production of the Battle Master made the launch vehicle more colorful. The Defence Force then adjusted the use of the launch armor to take advantage of the combination of weapons, speed and heavy armament. The powerful attackers of the heavy-duty Type RAF were later deployed as command information units; but such arrangements were clearly not effective in the long term production of this aircraft.
+
+Manufacturer: Mitchell Vehicles Production Time: 2621 Production time: Model: ST-8A Position Type: Heavy Manufacturing Price: 65555229 Stars 2 Technical Indicator Armor Type: Innerbody Fighter Armor Weight: 70 tons Bottom disc: Dennenbach-Mitchell Mark IV Armor: Mitchell Armored Steel Fiber Armor, equipped with beehive type ammunition storage device MV Ferro-Fibrous with CASE Engine: VOX 280 rating type) Communication system: Dual-mann voice feedback system: Dayman Echo II Track armour system: Wayne-mann signals mark mark Marksman 13 speed: Maximum heat transfer time: 6 miles/minute jump
+
+Armed with 20 automatic cannons (Atuocannon/20), 1 large-speed augmented laser (ER Large Laser), 2 medium-sized pulse lasers (Medium Pulse Laser), 1 small laser (Small Laser) 4 weapons and equipment The mobile gun A has a maximum speed of 64.8 km/h, is the average mechanical level of heavy armour, the body is equipped with 13 dual-discharge heaters to eliminate the heat produced by reloading weapons; a total of 12 tons of steel fiber armoured steel can prevent ammunition from killing off the armoury.
+
+The only remotely operated weapon system capable of attacking enemy forces at multiple ranges is the large laser of the 570-meter range of the Blankensburg ER Large Laser, the medium and close range combat machine gun Deathgiver AC/20, which can be used to solve most light and even medium-range artillery. Two medium-duty Blankets and one small laser of Dinatech Mark III Small Laser are also used to control the face combat. Five different models are configured: ST-8C, which dismantles the small laser, replaces the medium-duration laser with an additional laser, and increases the directional position of the laser for the computer control unit C1C-93C.
+
+The model was based on the 8C, dismantled the automatic gun and a single heat exchanger to install the Gauss Rifle, and converted the aircraft into a fire support unit. Note:[] The following contents are fictional and informal[from the computer game MechCommander 2]: Elite Guard aircraft of Colonel David Renard: Armored Brigade commander on Carver 5 (Planet Carver V): David Leonard had a fully equipped, family-specific close-range armoured personnel carrier, equipped with 120 super-automatic guns, one pre-locked short-renge projectile and three shock-action launchers.
+
+1 Jeremiah Rose: A capable and capable Adopt in the communications star, his mobile gun was destroyed in the Battle of the Turquoise in 3052.[2] According to Blake, he was under the command of the 52nd Shadow Division of the Mane Domini Division, commander of the 52-D Shadow division: Apelon, who was piloting a heavily modified, unusually modified mobile gun gun gun.
+
+The first set of the book, Black Thorns, was published in the Technical Readout 3058 and Record Sheets 3055 and 3058 respectively, and the later edition, in the Main Placement of the ST-8A mobile gun in different areas: 20 automatic cannons were located on the left side of the gun, the beehive storage tank on the right side of a gun, and a large laser was installed on the one arm, the left arm being pulsed; the small laser and the other pulsed laser were unchanged.
+
+The first appearance of the gun in the set book is from Mike Nielsen Source: The Black Thorns (1994), p. 61 Fighter Battletech Fighter mechwarrior battlemech cv41837493 Share to WeChat scan Share complaints or recommendations to the UP main cast coin 1 coin 2 coins Determine experience value +10 Today 0/50)

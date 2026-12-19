@@ -1,0 +1,70 @@
+SOURCE: https://www.bilibili.com/opus/971111506011750406
+LIVE FETCH: 20261218235502 UTC
+FILE: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_971111506011750406_20261218.html
+TITLE: 【battletech翻译】【战斗机甲】大天使（Archangel）
+
+【battletech翻译】【战斗机甲】大天使（Archangel）
+MEch_Gun_Smith
+2024年08月29日 22:48
+收录于文集
+共98篇
+原文来自于Sarna资讯网：https://www.sarna.net/wiki/Archangel，自行翻译和编辑。
+大天使机甲线稿
+绘制：Brent Evans
+图片来源：Technical Readout: 3075 (2008), p. 93
+一、简介
+大天使机甲是由布雷克之言于3069年首次推出的一种战斗机甲，被配备给其麾下经过赛博改造的 “尊主之手（Manei Domini）” 精锐部队。
+这种机甲是其所属的“圣天（Celestial Series）系列”中体型最大、吨位最重的一款机体、作为布雷克之言部队中的支柱（anchor）单位，同时因能承受大量伤害并持续作战而被称为“僵尸机体（zombie mech）”。大天使安装了紧凑型融合引擎（compact fusion engine）、紧凑型陀螺仪（compact gyro）、小型驾驶舱（small cockpit）和重达19.5吨的标准装甲、由此节省出了大量内部空间，而且其配备的内置钢型底盘（Endo Steel chassis）也能节约重量，保证机体拥有足够多的挂载点；此外，机体依靠一台改进型C3计算机进行精准打击。
+二、参数
+1、生产信息
+制造商：吉布森行星联邦机甲工业（Gibson Federated BattleMechs），马丁森武装企业（Martinson Armaments）
+生产时间：3069年
+基础型号：C-ANG-O
+吨位：突击型
+售价：1923万星币
+2、技术指标
+机甲类型：内天体万能机甲型号
+重量：100吨
+底盘：圣天系列AA1E型（Celestial Series AA1E）
+装甲：杜拉雷克斯重型黄金型（Durallex Heavy Gold）
+引擎：永恒300紧凑型融合式（Immortus 300 Compact Fusion）
+通讯系统：尊主之音圣天阿尔法型（Master's Voice Cel-Alpha）
+瞄准系统：尊主之视1-欧米伽型（Master's Sight 1-Omega）
+散热器：12个双重型
+时速： 54千米
+跳跃装置：3个
+配装武器：首要配置/无敌式（Invictus）：1台重型粒子炮（heavy particle projectile cannon），1台等离子步枪（plasma rifle），1把弹簧刀（retractable blade），1台守护者电子反制设备（Guardian Electronics Countermeasure suite），1台瞄准计算机（targeting computer），1个双重型散热器
+三、武器装备
+大天使机甲的首要配置或“无敌式”安装了1台守护者电子反制措施套件、用于干扰敌军电子器材和瞄准系统；为应对远距离战斗，其搭载了1台等离子步枪和重型粒子炮、均接入了能够达到高精度的先进性瞄准计算机；同时为了增加机体机动性、特别是在密集或建筑林立的地形区域行动，其安装的跳跃装置能够飞行90米高，而且机体左臂的一把弹簧刀可以在近距离格斗中提供额外防护。
+四、不同型号配置
+1、A型配置/主宰式（Dominus）：
+这种型号在一双手臂上分别安装了1台重型粒子炮、用以提供强大的远距离火力，头部和躯干中央的1台翘鼻子型粒子炮（snub-nose PPC）和1对增程中型激光（ER medium laser）也能在近距离发起致命攻击；额外配备的8台双重散热器能够控制机体热量。
+2、B型配置/地狱式（Infernus）：
+类似于主宰式配置，这种型号在右臂安装了1台重型粒子炮，但另一个手臂有2台轻型粒子炮，同时利用节省的重量安装了2台翘鼻子型粒子炮，另外机体配备了9台双重散热器。
+3、C型配置/粉碎式（Comminus），词语可能来源于“comminute：使成粉末、粉碎、分割”
+这种较为奇怪（odd out）的配置将粒子炮换成了2台40联装中程导弹（MRM 40）、每台都在蜂巢型弹药储存装置（Cellular Ammunition Storage Equipment）中配备了2吨弹药，同时安装了1对增程中型激光和1台在背部的增程小型激光。1台守护者电子反制设备用于抵御敌军电子攻击，3台额外的双重散热器凑齐了可用吨位。
+4、D型配置/光明式（Luminos）：
+这种型号用于施展比前几个配置距离更远的火力，其主要武器是1对增程粒子炮，搭配跳跃装置能够更快移动到进行狙击的良好位置，1台守护者电子反制设备提供额外保护。为了应对逼近的敌军，集体安装了4台中型脉冲激光（medium pulse laser）、1台增程小型激光和1台小型脉冲激光来严重打击没有装甲保护的步兵；新增的5台双重散热器占据了部分空间。
+5、E型配置/卓越式（Eminus），词语可能来源于“eminent：卓越的，杰出的”
+该型号参考了光明式配置、手臂上安装了1对增程粒子炮，差异之处在于其完全基于地面作战（ground-bound）、更加注重远距离火力；机体只配有1对增程小型激光来对付可能接近的敌军，不过另外加装了一台增程大型激光和轻型粒子炮，内置瞄准计算机让所有武器更加精准，7台额外的双重散热器分布于机体各处。
+6、S型配置/天神式（Caelestis），词语可能源于拉丁文的“celestial：天上的，天堂般的”：
+这是在3075年由布雷克之言暗影作战师（Shadow Division）开发的一种试验平台配置，其右臂安装了一台雷霆10号导弹系统（Thunderbolt 10），左右躯干各有一台二元激光炮（binary laser cannon），另外搭载的支援武器包括：1对安在左臂、氏族制造的增程小型激光，躯干中央的2台氏族增程中型激光和1对头部的增程火焰喷射器（ER flamer）；其中雷霆导弹拥有1吨弹药，总共17台双重散热器控制能量武器持续射击所产生的热量。
+其它定制化配置：
+大天使-贝利斯配置：
+这种型号是专门为领导尊主之手部队、令人恐惧的领唱者贝利斯（Berith）定制的，机体上采用了只能由神经直连操作系统（Vehicular Direct Neuro Interface ）强化的各种先进性和试验性技术，同时全部安装了能量武器：主武器是1台重型粒子炮和2台连接电容（capacitor）的轻型粒子炮，辅以1台中型变速脉冲激光（medium variable speed pulse laser）和1台翘鼻子型粒子炮。
+五、设计特性
+大天使机甲拥有以下设计特性：
+指挥型机体（Command Mech）
+提升的通讯功能（Improved Communications）
+提升的搜索功能（Improved Sensors）
+坏名声/臭名昭著（Bad Reputation）
+机甲战士 battletech 暴战机甲兵 mechwarrior battlemech
+cv37842940
+分享至
+微信扫一扫分享
+投诉或建议
+给UP主投上硬币
+1硬币
+2硬币
+确定
+经验值+10（今日0/50）

@@ -1,0 +1,32 @@
+# English translation (machine translation)
+Source file: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_997832340115816454_20261218.html
+Title: 【battletech翻译】【战斗机甲】斯巴达人
+Source URL: https://www.bilibili.com/opus/997832340115816454
+Source language: Chinese (zh)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (3571 characters)
+Translation date: 2026-12-18
+---
+The original text was translated and edited by Alan Blackwell, Image source: Recognition Guide: ilClan, vol. 33 (2023), p. 144.
+
+Description: In response to the increasing hostilities within the Border Star Zone, the Spartacan began research and development in 2765 - a year before Stephen Maris launched a coup d'état and seized the sovereignty of the Interstellar Union.
+
+The Sparta was designed to deliver a concentrated firepower to the enemy with its fast and reliable combination, based on a geometric 500 core base of up to 80 tons, which was powered by a large Dentrous 400-power superlight engine that increased its top speed to 86.4 km/h. The body was equipped with 13 dual-displacement heaters to eliminate accumulated heat; a total of 14 tons were installed in the 206 Diamond Woven Armor of the Strasbourg Military Enterprise to ensure protection.
+
+However, the Spartan was one of the rarest aircraft in the history of the Inner Sky military, despite the fact that it was destroyed at the time of the Amaris coup, and the fact the Martinson factory was originally responsible for its production was destroyed during the Amares coup, making it more difficult to work afterwards; the resulting turmoil caused by the War of Succession further cut off the possibility of its maintenance. By 3067 the Inserity was still in service, with only 24 of them remaining, 19 of which were retained by the ComGuard communications satellite, while others were left to Snowden's informal mercenaries (Snordnors).
+
+The Clan took part of the aircraft when the evacuation operation was initially carried out, and the Clan Sea Fox sold a considerable number of the Classical Improvements to the Wolf Dragon mercenaries in 3129.[1] However, it is likely that the Confederation of the Wraith managed to obtain the relevant design documents from the liberty planet occupied by the words of Blake in 3078 and thus produce the aircraft.[3] Parameters 1 Production information Manufacturer: Martinson Armaments Corporation (Martinson Armaments) Production time: 2765 Production Time: SPT-N2 Type: Strike Type: Sale Price: 2052639 Heavy Coin 2 Technical Indicator Aircraft: In-Air Combat Aircraft Weight: 80 L: 500 Core Core Core Geometric Core Type: 500
+
+Armor: Strasbourg Armaments 206 Diamond Weave 206 Diamond Woven) Engine: Dantrus 400 Power Super Lightweight Danturus 400 XL) Communication system: Blow 300 SNA Network Type Blow300 SNA Net Tracking targeting system: Vision 40 RNDST Type Scope 40 RnDST Heater 13 dual-lifted maximum speed: 86.4 km Jump device: unmounted weapon: 1 surge particle cannon, 3 medium pulse, 2 tail-tail projectiles, 2 short-range attached projectile (Streak SRM-2), 1 anti-missile system, 1 target seeker, 4 weapons and Gear Gear
+
+The main long-range weapon in Sparta's armour was a Kinslaughter H-Class ER PPC, capable of killing enemy forces within 700 metres; three Blankensburg medium pulse lasers, capable to deliver powerful attacks; two Holly tail-locked short-ranger launchers, mounted in the aircraft, to locate enemy weaknesses; and a target-seeking laser, a Cherry-seed Bullseye, to target enemy enemy arrows. Finally, two Holly-tailed launchers were installed to locally locate the enemy.
+
+The early model of this Spartacan was almost identical to the standard pump-type SPT-N2 introduced and mass-assembled, but the difference was in the cooling system: the N1 had 13 single-shot heat exchangers installed, which allowed the body to be quickly compressed by high heat produced by various advanced weapons; the other difference was the N1-shot short-range missile installed on its right side of the barrel. The SPT -NF configuration: The SPt-NF, which was introduced in 2770, improved the survival rate of the machine, removed the target search engine, replaced the beehive type with a storage device for ammunition on each side of its barrel, and used the Celllar Ammunition Storage Equipment (CAM) to prevent the explosions from killing the machine.
+
+SPT-N4 configuration: With the breakdown of Brake's words, the Sparta Armor was largely lost in the interior until the Dark Ages when the WWE managed to restore the design. The SPT superlight engine ensured the original 86.4 km/h speed by replacing the reinforced structure and superlight engines, while covert armor and electronic anti-aircraft equipment provided the appropriate protection. The model carried three medium X-polar, one Cluster-enhanced particle, two anti-locked tail-munitions, two short-range missiles, one anti-missile system and one target-searching target-based system.
+
+In the early days of the clan's founding, the Clan Fire Mandrill used new techniques to rebuild the Sparta's armour, replacing the original configuration with the Classical built-in steel chassis, steel fiber armor, dual-coil heaters and superlight engines; the weapon system was replaced by components mounted on a total of four Coribri Omega Omega Omega series Coribril Medium Pulse Lasers and one Coribur Delta series Corybril Delta Series Coribra Delta Series Large Pulse lasers, respectively equipped with 1 Coribo Bomb Model J4 Type J4 Coil-Earmed Coriba J4 Short-Earthed Missile that can fit any cracks on the armor; the Coriber Division also installed this type of cartridge storage device to prevent the Corybri Delta family from exploding the bombs in the 1930s, although the Curibril family created a Coribe Coribi in the 1970s.
+
+The Clan Goliath Scorpion, which was involved in the deep-border constellation, managed to recover the production line and incorporate it into its own Imperial army. Six design features The Spartacus had the following characteristics: improved detection/sensors (Improved Sensors) Seven, famous pilot 1, Jessie.
+
+8· In German publications, the name of the Spartacan Armor was changed to Sparta Spartaner, but the model code was not changed.

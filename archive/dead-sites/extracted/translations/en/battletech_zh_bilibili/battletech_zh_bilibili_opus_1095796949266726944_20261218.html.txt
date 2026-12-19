@@ -1,0 +1,24 @@
+# English translation (machine translation)
+Source file: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_1095796949266726944_20261218.html
+Title: 【battletech翻译】【辅助载具】135K级冷却剂运输车
+Source URL: https://www.bilibili.com/opus/1095796949266726944
+Source language: Chinese (zh)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (2525 characters)
+Translation date: 2026-12-18
+---
+The carrier of the carrier is the carriage of the refrigerant in the class 135K MEch_Gun_Smith on 31 July 2025 at 22:51 in the collection of 98 entries.
+
+Source: Technical Readout: 3025 (1986), p. 193; republished in Technical readout; 3025 Revised (1996), p. 137; republishes in Techniical Readouts: 3039 (2009), p. 39; also published in Hardware-Handbuch 3025 (1990); p. 191; also published on Hardware Handbuch 3039 (2012), p.
+
+The 135K-class refrigerant transport vehicle, known as the Lifesaver, was produced by the Buddhist Empire Carrier Enterprise of the Tianjin Union and was widely deployed as a standardised auxiliary unit during the War of Succession, with only differences in weapon configuration between its various models. It appeared in 2588 during the Civil War and was subsequently mass-produced, enabling the Inter-Allied Defense Forces to increase the range of activity on water-scarce frontier planets, and replacing the lost technology of the war in the Hundred Years' War.
+
+The VW has five conveyor tanks equipped with aluminum or plastic long-tubes, used to connect the hull's exterior or interior, four of which are liquid tankers, and one of which is liquid oxygen tankers; the general light and medium tankers only need to connect one cooling tube, but the heavy and attack tankers need to be connected to two, which are very vulnerable to damage when these are connected to coolants. The 135K tankers are injecting fuel into the steam tank (Ferrying 135-K Coolant Truck Refueling a Catapult BattleMech) drawn by Chris Lewis Source: Technical Readout: 3039 (March 2008), p. 101
+
+When the Star Alliance disintegrated in the early 2780s, the internal celestial forces and the subsequent clan forces began to derive a new battlefield etiquette: that is, the Chinese treated the aircraft with particular courtesy and courtesy to conduct cooling operations, and as long as the other side maintained such a ceasefire, the enemy ignored the aircraft, and waited for the other to complete cooling and moved to a few meters away to fire on them. Three parameters 1 Production information Manufacturer: Buddhist Empire Cargo Enterprise (Buda Imperial Vehicles) Production time:2583 Design: Cargo of coolant, load or spray) 2 Technical indicator Type of sub-discs: internal celesteal wheel Cargo Production cost: S150030 Compact: Compacted with the Star System (S13030), Compacts: S10000 S000000T/S150T/C00T
+
+Tracking targeting system: VOLVO Industrial Sentinel: No top speed: 64.8 km/h Passenger number: Unknown Jump Device: No armament: 2 sprayers, 4 weapons and 135K refrigerant conveyor and other similarly functional vehicles are the most noticeable difference between the two Dragon Breecher spraying torches on the top of the vehicle, although rarely used as a means of active attack, the gunner can use the unlimited amount of liquid oxygen carried without worryingly extinguishing fire enough to fire 40 times; while the transporting tank life-saving tank crews can use a heat source similar to the jet fuel sprayed by the tank to generate the dangerous heat from the jet to the fire, and the engine manufacturers notice that the design of the tank has been modified so quickly that it can be used to produce heat and cooling.
+
+The 135K-class refrigerant transport vehicle has two isolated compartments, which store 5,655 tons of liquid hydrogen and 2,175 tons, respectively. Five different model configurations. There are several types of refrigerant transports in the interior, some in the form of gasoline pumps, and others are portable, although most carriers carry two types of liquid that have been over-cooled, but some carry only liquid hydrogen or liquid oxygen. These carriers are usually armed, sometimes with multiple weapons, while others are unarmed. Each succession country is currently studying how to use a configuration similar to the 135K transport vehicle with two functions and high-efficiency jets.
+
+Jerry Nakamua, whose surname may have been missing a r, in the common Japanese name there is no mu): serving as a general in the Union Army of the Dragon as a Gunshō = Sergeant, commanding the 5th Coolidge Operations Squadron in the 14th Weaving Star Regiment under the 14st Legion of Vega; although the group, like the other soldiers in the regiment, was seen as a criminal and a misfit, they played a key role in the war against Weavers during the war of 3039.

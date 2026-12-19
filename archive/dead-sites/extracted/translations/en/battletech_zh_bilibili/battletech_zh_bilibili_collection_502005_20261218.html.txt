@@ -1,0 +1,10 @@
+# English translation (machine translation)
+Source file: pages/battletech_zh_bilibili/battletech_zh_bilibili_collection_502005_20261218.html
+Title: 文集详情-哔哩哔哩专栏
+Source URL: https://www.bilibili.com/read/readlist/rl502005
+Source language: Chinese (zh)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (243 characters)
+Translation date: 2026-12-18
+---
+The article is titled "The author is very smart, and there are also some notes"...

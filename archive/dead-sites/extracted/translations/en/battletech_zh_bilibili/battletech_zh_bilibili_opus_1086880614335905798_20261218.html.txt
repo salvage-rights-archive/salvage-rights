@@ -1,0 +1,28 @@
+# English translation (machine translation)
+Source file: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_1086880614335905798_20261218.html
+Title: 【battletech翻译】【战斗机甲】猞猁（Lynx）
+Source URL: https://www.bilibili.com/opus/1086880614335905798
+Source language: Chinese (zh)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (3009 characters)
+Translation date: 2026-12-18
+---
+Lynx) MEch_Gun_Smith 07 July 2025 22:11 in English All 98 entries from the original source: Sarna News Network: http://www.sarna.net/wiki/BattleMech), self-translated and edited.
+
+Originally developed by Blue Shot Weapons Company on the planet Solaris VII in 2761, the Shotgun was one of the first of its kind to be built on the basis of particle-added cannon, bringing together the speed, mobility, armor and firepower of all the spacecraft. However, Blue Shots Company never actually produced the weapon in mass until after the war that led to the massive decline of the Inner Space Technology, the company's production line continued to shrink until a strike in 2928 destroyed the Free World Alliance; the only surviving aircraft was finally dismantled to obtain available parts.
+
+By 3056, after the clan's invasion, Blue Hit weapons companies had finally invested in and restarted the production line of the Armored Carrier, but this was far from the case in the Interstellar League era. They authorized the Armoured Carrier on the Midway Island (Midway) planet within the Union of the Titans to provide information to mitigate their pressure and plan to restore the carrier to its original reputation. In 3067 before the outbreak of the Battle of the Bulge, the two companies were pleased with the sales performance, and the regular armies of the Union and the Armed Forces of the titans were widely equipped with the carriage, even with mercenary organizations working with the two countries.
+
+The Clan Smoke Jaguar took a batch of aircraft from the Exodus Fleet in 2784 and subsequently joined Operation Klondike in 2821 to fight the Sling, which was later to be used by the Clan's fighters to rebuild the aircraft before the introduction of the technology. The C-class was downgraded to a second-line reserve force, until the C-shaped aircraft was sent to the T Force Serpent in 3058 to raid the Huntress planet, and the C.I.O.C. managed to withstand the ice storm and the ice-cream force that had been launched in the early 3070s.
+
+The majority of the aircraft were destroyed with the complete defeat of the Ice Dragon clan. Three, Parameters 1, Production Information Manufacturer: Blue Shot Weapons, Telfar Battle Mechs, Authorized Production Time: 2661 Production Model: LNX-9Q Type: Medium Manufacturing Price: 10105741 Stars 2 Technical Indicator: Armor: Inner Space Fighter A. Weight: 55 ton Discs: Ram Technology QWT Type: RAMTech QWt Model: Armour: Calon Industrial Unified Textile Type: Kallon Unity Weave Engine: Nissan Model: 275 SuperNissan Power System: 275-Systems: Transmission System: XL-System: Multi-Tyres: Multi Cyclops
+
+The two-wheeled heat exchanger: 15 twin-type maximum speed: 86.4 km/h Jump device: Luxor Load Lifters: Arms: 1 particle-added cannon: ER PPC; 4 medium-sized lasers: 1 medium-size laser: Large Laser; 4 weapons and equipment: The T-arm is powered by a powerful Nissan-designed superlight engine, which increases the maximum speed to 86. 4 km/hr; to further improve mobility, the engine is equipped with a 5 L-shaped jumping fighter up to 150 m.
+
+The design of the Armored Rifle was intended to perform long independent operations and delayed operations, and to meet such a need, the right arm of the aircraft carried one resistance particle gun of the Defiance 1001 type, capable of causing serious deaths from 690 m; the secondary armament was the B3L large laser on the right side of the Rifle Rifle, firing more lethal strikes at medium range, scattered in the center, left and left arm of B3M's medium-range resistance machine gun for close-ride attacks on enemy forces. Five different configurations of the LNX-8 type were produced, the model being completely inherited from the raw material that caused the overall decline of the warfare; the replacement of the Q15 gun, which was easier to handle but had standard engine clusters, the laser batch, the B2M batch was used for a relatively short period of time, and the second type was forced to drop and to reduce the weight of the armoured Rifle.
+
+2 The LNX-9C developed by Tel-Faransa A.A. Increased the short-range firepower of the body by replacing the large lasers with 1 guided-missile 2nd generation pre-locked 2 coupled short-ray missiles (Guided Technologies 2nd Gen Streak SRM-2) with 2 tonnes of ammunition. 3 The LnX-9R was introduced by the LNx-9R Blu-ray Weapons Company. The model increased the conventional large laser to the RAM 1200X (RAMTech 1200X) with the addition of a large laser, and was fitted to the left arm, thus extending the effective range of the wound and matching the efficiency of the particle gun, but the model produced more fire-waste heat. 4 C C
+
+The Tigers rebuilt the Cygnus A with hand-held technology, maintaining speed and jump capability, and replacing the weapon system with 1 Type 22 ER PPC particle cannon, 1 7J series large-scale laser, 1 Kribli-based Delta-tall large-pulse laser, 2a series medium-space laser, and 1b series small-sphere laser, the 1b Series ER Small Laser; to process the increased heat, engineers dismantled 2 tanks to install 2 more dual-heavy thermal dispersion models.
+
+In German publications, the name of the tank was translated as Luchs, and the production code was changed to LUC-5S.

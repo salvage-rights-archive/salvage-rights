@@ -1,0 +1,79 @@
+SOURCE: https://www.bilibili.com/opus/1071237475846848519
+LIVE FETCH: 20261218235502 UTC
+FILE: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_1071237475846848519_20261218.html
+TITLE: 【battletech翻译】【战斗机甲】休伦湖战士
+
+【battletech翻译】【战斗机甲】休伦湖战士
+MEch_Gun_Smith
+2025年05月26日 18:28
+收录于文集
+共98篇
+原文来自于Sarna资讯网：https://www.sarna.net/wiki/Huron_Warrior，自行翻译和编辑。
+一、简介
+休伦湖战士机甲诞生于氏族入侵内天体后，利用重新发掘的海尔姆记忆核心（Helm Memory Core）中的解析技术进行了更新换代。
+休伦湖战士机甲图片
+绘制： Dana Knutson
+来源： Technical Readout: 3055 (1992), p. 43; republished in Technical Readout: 3055 Revised (1996), p. 43
+二、描述
+休伦湖战士的最初设计意图是负责火力支援，但在即将投产之时、设计师根据失传已久的星际联盟技术，以及从对抗入侵氏族前线传回的情报，大幅度地修改了这种机体的配置；后续登场的休伦湖战士能对远处敌军发起直接、致命的打击，同时其携带的10吨装甲和处于平均水平的机动性还可以进一步提升机体威力。
+三、参数
+1、生产信息
+制造商：霍利斯企业（Hollis Incorporated）
+生产时间：3055年
+投产型号：HUR-WO-R4L型
+吨位类型：中型
+造价/售价：8279000星币
+2、技术指标
+机甲类型：内天体战斗机甲
+重量：50吨
+底盘：几何学牌590型内置核心级内置钢结构（Geometric 590 Endo Class Hard Core endo-steel）
+装甲：英勇牌薄板型（Valiant Lamellor）
+引擎：玛格纳牌250功率超轻型（Magna 250 XL）
+通讯系统：O/P公司通讯500型（O/P COM-500）
+跟踪瞄准系统：O/P公司扫描光学5型（O/P Scanoptics Model 5）
+散热器：11个单一型
+最高时速：86千米/时
+跳跃装置：无
+配装武器：1台高斯电磁步枪（Gauss Rifle），1台增程大型激光（ER Large Laser），1台中型脉冲激光（Medium Pulse Laser）
+四、武器和装备
+休伦湖战士的主武器是1台格利扎德牌210型（Grizzard 210）高斯电磁步枪、供给1吨弹药，每一发都能从极远距离上造成有效杀伤；副武器是1台马特尔牌（Martell Series）增程大型激光和中型脉冲激光，前者也能在远距离产生强劲杀伤效果，后者则负责应对近程敌军。
+五、不同型号配置
+1、HUR-WO-R4M型
+这种诞生于3056年的型号仅做了简单修改，将中型脉冲激光换成普通款式，节省的重量用于增加1吨装甲。
+2、HUR-WO-R4N型
+问世于3063年的该型号接近于最初构想配置、重新成为了火力支援用机；机体拆除了所有武器，安装了2台15联装远程导弹和4台中型激光，由蜂巢型储存装置供给弹药，同时采用了全新的隐秘装甲（Stealth Armor）和守护者电子反制设备（Guardian ECM），双重散热器可消除影响隐秘装甲效率的热量，并且结合导弹的远程打击力、足以为友军提供强大的支援火力。
+3、HUR-WO-R4O型
+这种属于战场改修的型号出现于3065年，除了换装双重散热器之外，还拆除了1台以增加电磁步枪的备弹量。
+4、HUR-WO-R5L型
+源自R40的改进型号去掉了增程大型激光和中型脉冲激光、以及1吨高斯电磁步枪备弹和一处关节促动器，增添了1台超轻型陀螺仪（XL Gyro）、隐秘装甲、守护者电子反制设备和1台安装了电容的粒子炮（PPC with Capacitor）。
+其它定制型号：
+HUR-WO-RX4型
+这款机甲安装了1台银色子弹高斯电磁步枪（Silver Bullet Gauss）和1台大型X脉冲激光（Large X-Pulse Laser），配备10吨反应式装甲（Reactive Armor）和1台能够在短时间内、将速度提升至100千米/时的超级充能器（Supercharger）。这台机体原本是为内天体共和国军事特使迪恩.辛格（Legate Dean Singer）进行改修，但被某个小毛贼偷走了。
+RX4型机体图片
+绘制：Matt Plog
+来源：Experimental Technical Readout: Most Wanted, p. 4
+六、设计特性
+休伦湖战士机甲拥有以下特性：
+改进型感应器（Improved Sensors）
+其中HUR-WO-RX4型拥有以下特性：
+指挥用机（Command BattleMech）
+改进型冷却套管（Improved Cooling Jacket）（大型X脉冲激光）
+难以驾驶（Hard to Pilot）
+七、著名驾驶员
+1、艾丽尔.佩里格林（Ariel Peregrine）：是佩里格林的轻骑兵雇佣兵（Peregrine`s Hussars）指挥官的女儿、同时担任队内上尉，在3062年接替战死的父亲管理队伍，不过先由迪克逊少校代行职务。她的座机名为“上校（The Colonel）”。
+2、威廉.麦克劳德（William MacLeod）：在北风高地人雇佣兵（Northwind Highlanders）中担任上校职务，负责指挥麦克劳德作战团（MacLeod Regiment），他接受了御夫座邦联议长廖孙志（Sun-Tzu Liao）赠送的一台休伦湖战士，随后和巨蛇特遣队（Task Force Serpent）进攻烟虎氏族母星亨特列斯行星（Huntress）。
+八、相关机甲
+无
+九、附注
+1、《战斗科技》背景设定作者之一：布莱恩.李.帕多（Blaine Lee Pardoe）在某个博客文章里说，根据他自己可能有错误的记忆，休伦湖战士也是他创造的机甲之一，最初被刊载于设定书《技术手册：3055年纪（Technical Readout：3055）》中；他还补充道，这款机体的名称来源于东密歇根大学（Eastern Michigan University）的旧吉祥物。
+2、在德语出版物中，休伦湖战士机甲的名称被改为Hurone，没有涉及到后面的Warrior一词，所以生产代号也改成HUR-O4L。
+机甲战士 battletech 暴战机甲兵 mechwarrior battlemech
+cv41809080
+分享至
+微信扫一扫分享
+投诉或建议
+给UP主投上硬币
+1硬币
+2硬币
+确定
+经验值+10（今日0/50）

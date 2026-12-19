@@ -1,0 +1,20 @@
+# English translation (machine translation)
+Source file: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_1075688689773838355_20261218.html
+Title: 【battletech翻译】【战斗机甲】修验者/修行者
+Source URL: https://www.bilibili.com/opus/1075688689773838355
+Source language: Chinese (zh)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (1864 characters)
+Translation date: 2026-12-18
+---
+The first is the "Trenon Combat" (Trenone Combat) (Ternon Combats) (M.E.Gun Smith) (June 07, 2025) (Fig. 18-21) (French: FRANZ Vohwinkel) Source: Technical Readout: 3060 (1998), p. 117; also published in Hardware Handbuch 3060 (1999), p. 117 (2) Description:
+
+As a command machine equipped with a C3 command communication system, the test aircraft is based on a VH-1 heavy-duty chassis with a 300-power Virable super-light engine, maintaining a top speed of 64.8 km/h at the expense of some durability saving weight, and keeping up with most of the same positions and sizes on the move. The C3 mainframe in the body will collect and share the various target data transmitted by the servicemen from the aircraft's military, 13 tonne steel fiber armament provides excellent protection, 15 twin-weight heat exchangers eliminate overheating conditions, and also installs a nesting ammunition storage device to prevent machine bombs from killing.
+
+Armor type: Inner-body combat aircraft Armor weight: 75 tons Bottom disc: Vishnu 1st class heavy Alshain Type Heavy Chi Armor: steel fiber type: Ferro-Fibrous Engine: Villa card 300 power type: Vlar 30-rated Communication system: Garrett card T-19F, equipped with C3 computer Garret T-19 F with C 3 Computer Tracking pointing system: Cat Eye card 5 type: Cat's Eye 5) Heater 15 double-speed maximum speed: 64.8 km/h Jump device: unarmed: 1 add-on particle cannon ER PPC, 2 large laser Large, 130 four-speeds inter-stage missile array MRM-30) Laser and weapons
+
+In order to exert effective firepower over long and medium range, the test aircraft had installed one Monarch Light Card 2 particle-enhanced gun (Lord`s Light ER PPC) capable of striking enemy forces from a long range, one Shigunda 30 combined medium-range missile and two Diverse Optics Type 30 multi-optical missiles. Five different models were configured with SJA-8H.
+
+This improved model emerged during the Breck Wars, replacing the superlight engine with a light version, two large lasers with 1 pair of light particle cannons (Light PPC), a Guardian ECM (Guardian Electronic Anti-Combat) which increased body defense while also countering complex equipment such as the improved Type C3 system commonly used by Breck. In the fight against enemy infantry, the body's right leg was fitted with a Type A anti-personnel gun (Hy-Pod), which was used to single-blast, spread debris to the enemy's perimeter within 15 meters. The leg was mounted with 1B anti-mechanical gun (B-Pod) similar to the Type A gun, which was designed to release small bombs to combat the following battlefields. In addition, the actuators retained the system's anti-particle gun (C30), which had the main characteristics of a C-type, and the main structure of the Type 3C-type (C3D) was designed:
+
+Naked actuators (Exposed Actuators) 7 (Famous Drivers) No. 8, related Armor Comodo Giant Komodo: Independent Arms Company purchased the bottom of this armour to develop the testarms, by reinforcing the skeleton to maintain the support of the new 30 tonne of mounting space.

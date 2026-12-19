@@ -1,0 +1,24 @@
+# English translation (machine translation)
+Source file: pages/battletech_ko_github/battletech_ko_github_battletech_korean_localization_20261218.html
+Title: angel606k/BattleTech-Korean-Localization
+Source URL: https://github.com/angel606k/BattleTech-Korean-Localization
+Source language: Korean (ko)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (3980 characters)
+Translation date: 2026-12-18
+---
+Skip to content Navigation Menu Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build & Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications
+
+Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelogs Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By Industry Healthcare Financial services Manufacturing Government See all industries Evaluate GitHub Why GitHub Customer Stories Business insights Trust Center Add-ons
+
+GitHub Advanced Security Enterprise-grade code security Copilot for business Enterprise- grade AI features Premium Support Enterprise-grad 24/7 support Resources Learn & Connect Documentation Resource center Blog Events & webinars Community Forum Customer Stories Integrations Support Customer support Training GitHub Status Company About Partners Changelog GitHub Universe GitHub universe The event for developers, by developers  talks, workshops, and whats next for GitHub. Pricing Search /
+
+Sign in Sign up Appearance settings You signed in with another tab or window. Reload to refresh your session. You signed out in another tab and window.
+
+You must be signed in to change notification settings Fork 0 Star 7 You must have signed in for star a repository About No description, website, or topics provided. Resources Readme MIT license Activity Stars 7 stars Watchers 2 watching Forks 0 forks Report repositary master Branches Tags Go to file Code Open more actions menu Latest commit History 31 Commits 31 Committs Folders and files Name and Name. Last commit message. Last committed date. Build. Built.
+
+Screenshot Screenshot LICENSE README.md README .md View all files Repository files navigation README MIT license More items BatTech Steam PC user tangle patch Steam - Tari_Tomo BatTech user tangled patch. 1. Download and apply the latest version of the BatTech-kor_Test.md Download the zip file. (Download the source code is unnecessary) Unblock the compression of the FontReplaceMod_KOR.zip file in the battech folder. (C:\User's default designation) \Documents\My Games\BattleTechs is moved to the downloaded directory.
+
+(commonly C:\Program Files (x86)\Steam\steamapps\common\BATTLETECH) now covers the compression content of the BattleTech-kor_Test_<version>.zip file in the directory. After running the game, you can change the language to French by using the screenshot below, and applying the mode. Application method screenshot 2. Where can you do translation/review and feedback?
+
+Activity Stars 7 stars Watchers 2 watching Forks 0 forks Report repository Releases Packages Contributors Footer © 2026 GitHub, Inc. Footer navigation Terms Privacy Security Status Community Docs Contact Manage cookies Do not share my personal information You cant perform that action at this time.

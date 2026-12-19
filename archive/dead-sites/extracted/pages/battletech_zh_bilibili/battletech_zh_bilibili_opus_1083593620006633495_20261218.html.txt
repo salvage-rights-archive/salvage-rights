@@ -1,0 +1,63 @@
+SOURCE: https://www.bilibili.com/opus/1083593620006633495
+LIVE FETCH: 20261218235502 UTC
+FILE: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_1083593620006633495_20261218.html
+TITLE: 【battletech翻译】【战斗机甲】布伦熊（Bruin）
+
+【battletech翻译】【战斗机甲】布伦熊（Bruin）
+MEch_Gun_Smith
+2025年06月29日 01:36
+收录于文集
+共98篇
+本文来源于Sarna资讯网：https://www.sarna.net/wiki/Bruin_(BattleMech)，自行翻译和编辑。
+布伦熊名称源自中世纪时出现的法国民间童话《列那狐的故事》（Reynard The Fox）。
+一、简介
+定居罗萨利格星区、建立自治领的鬼熊氏族研发了名为布伦熊的战斗机甲。
+机甲图片
+绘制：David White
+来源： Technical Readout: 3085 (2010), p. 173
+二、描述
+鬼熊氏族自治领（Ghost Bear Dominion）中、建于虚宿一行星（Alshain）的博甘工业（Bergan Industries）设计了布伦熊突击机甲，以便在与鬼熊氏族通融的过程中、统一和增强内天体的经济势态。
+博甘工业中的氏族系团队负责设计工作，凭借着精确定位的各种因素、使机体达到了机动性和心理上的震撼效果。
+三、参数
+1、生产信息
+制造商：博甘工业氏族部门（Bergan Industries C-Division）
+生产时间：3081年
+投产型号：标准型
+吨位类型：突击型
+售价：18474600星币
+2、技术指标
+机甲类型：氏族战斗机甲
+重量：80吨
+底盘：博甘工业第8.4版本标准型（Bergan Version 8.4 Standard）
+装甲：12A1型复合标准型（Compound 12A1 Standard）
+引擎：轻装力量牌320功率超轻型（320-rated Light Force XL）
+通讯系统：加雷特牌L30型（Garret L30）
+跟踪瞄准系统：RCA实时跟踪牌第7类（RCA Instatrac Mark XII）
+散热器：14个双重型
+最高时速：64千米/时
+跳跃装置：氏族标准A3类（Clan Standard Type A3）
+配装武器：1台高斯电磁步枪（Gauss Rifle），1台10联装远程导弹（LRM-10），1台大型脉冲激光（Large Pulse Laser），2台增程中型激光（ER Medium Laser），2台预锁定4联装短程导弹（Streak SRM-4）
+四、武器和装备
+布伦熊机甲的远程武器包括右臂的1台欧米伽12-线圈式（Omega 12-coil ）高斯电磁步枪和躯干中部的1台第10类短弓牌（Type X “Short Bow”）10联装远程导弹发射器，能击穿远距离上的敌军装甲、破坏内部器械。
+在中（intermediate）、近距离范围内（bracket），机体可使用左臂的1台克利布里牌德尔塔系列（Kolibri Delta Series）大型脉冲激光和双臂上的2台2f系列（Series 2f）增程中型激光，以及每侧躯干上的1台精准射击牌第5代（Smartshot Mark V）4联装曳尾式预锁定短程导弹。
+14台氏族规格的双重散热器管理机体热量，整体由15吨氏族标准装甲和内置蜂巢型弹药储存装置提供保护。
+布伦熊机甲搭载的320功率超轻型聚变引擎将行进速度保持在可观的64千米/时，为了加强机动性、特别是应对崎岖地形，机体利用腿部的跳跃飞行器摆脱障碍。
+五、不同型号配置
+布伦熊2型
+这种出现于3083年的型号吸取了从布雷克之言手中解放地球的各个战场经验教训，机体取消了电磁炮和中型激光，换成2台大型脉冲激光和2台5号超级自动炮（Ultra AC/5），同时增加了1台配备地狱火装药（Inferno Warhead）的2联装短程导弹。该型号还安装了机枪来强化反步兵能力。
+其它定制型号：
+无
+六、设计特性
+布伦熊机甲拥有以下特性：
+暴露的促动器（Exposed Actuators）
+结实耐用（rugged）（1类）
+机甲战士 battletech 暴战机甲兵 mechwarrior battlemech
+cv42156477
+分享至
+微信扫一扫分享
+投诉或建议
+给UP主投上硬币
+1硬币
+2硬币
+确定
+经验值+10（今日0/50）

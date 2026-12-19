@@ -1,0 +1,14 @@
+# English translation (machine translation)
+Source file: pages/battletech_ko_naver/battletech_ko_naver_angel606k_223817663732_20261218.html
+Title: [BattleTech] 배틀테크 한글패치 - 번역중
+Source URL: https://m.blog.naver.com/PostView.naver?blogId=angel606k&logNo=223817663732
+Source language: Korean (ko)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (1352 characters)
+Translation date: 2026-12-18
+---
+Homepage right-wing blog Category Moving Wait and Slam... Search MYmenu Opening Hanging Patch Project [BattleTech] Battlekut Hangingpatch - Translating Tarry 2020. 7. 16. 19:28 Neighborhood Next Next Next post Other features Harebrained Schemes production, Paradox Interactive distribution and currently in service at Steam are working on a hanging patch for BattleTech. https://store.steampowered.com/app/637090/BATTLETECH/ BATTLETCH on Steam Take command of your own mercenary outfit of 'Mechs and the MechWarriors that pilot them, struggling to stay afloat as you find yourself drawn into a brutal interstellar civil war. store.steampuwered
+
+The font is currently in public translation, so many others who want to translate it can join in. Below is a link to the corresponding Google spreadsheet. https://docs.google.com/spreadsheets/d/1pAEnrxmN5L1hGGWWY6kHz1hxELhgKTed6_45Y73cw/edit?
+
+In the game, the Korean language user font is 'NanumBarunGothic' and the template for this document is "BattleTech Japanese Language Team docs.google.com Many contributions please!"

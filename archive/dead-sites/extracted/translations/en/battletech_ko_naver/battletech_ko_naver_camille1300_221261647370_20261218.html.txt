@@ -1,0 +1,24 @@
+# English translation (machine translation)
+Source file: pages/battletech_ko_naver/battletech_ko_naver_camille1300_221261647370_20261218.html
+Title: 배틀테크(BattleTech) 맥워리어 시리즈 신작 리뷰/소개
+Source URL: https://m.blog.naver.com/PostView.naver?blogId=camille1300&logNo=221261647370
+Source language: Korean (ko)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (3179 characters)
+Translation date: 2026-12-18
+---
+The latest installment in the series, BattleTech, follows the tradition of the Macwarrie series. Every time I play a paradox game, I feel like I'm a good game company.
+
+The left side of the screenshot is MacWarrior, the right side is MacCommander, which has made MacWarior a strategy game format. BattleTech is a kind of mental legacy of MacWarrand's style. Since the MacWare series, the hardcore, weight-bearing, mecha game itself has rarely been released, and is still being written by a large number of mecha gamers. Recently, newcomers have begun to resurface and are quite a fan favorite.
+
+The game is a three-person strategy view of the game, similar to Maccomanders, where the player is wounded by a Quetta on the day of the Aurangzeb ritual, and is assigned to a Macquarie infantry unit, leading a squad of infantrymen, and then leading a similar adventure. The game's turn-based battle battle battle of BattleTech, like Maccomander, is a third-person strategic view of events. The course is a turn-by-turn, with the player's body and the enemy's torsion being somewhat intert differentiated from the other players in the XCOM series.
+
+Of course, the weapons that are mounted on the Mac are as diverse as the Mac's vision, and are largely divided into laser weapons, guided missiles, and missile weapons. The overhead concept is that heat levels rise when using weapons or using jump jets. When the overhead exceeds the threshold, the object is either put on a structural overhead or is stopped to fire. Each weapon is overheated every time it's fired, and the overload is taken care of, leading to a strategic game of using high-temperature weapons in a limited way. And in Technicolor, there are other approaches to the Mac series, and there are additional close-ups. The lack of close-up attacks in previous works has finally served as a disconcert to many users.
+
+As is traditional in the series, BattleTech has a very well-implemented unit-by-unit demig system, which means that if you fist-out your right hand, the armor that hangs on the right hand is no longer in use, and if you wear a concentrated demig on the dar, your mobility is significantly reduced, and you can't jump if you damage the jumpjet, and it has a really sophisticated unit-based demig systems, which are also a game that runs a full-unit of combat troops, and, as I mentioned earlier, you have to sit in the light dimmer and run a full line of combat teams to make money and grow a full squad of combat units that are taking place on every battlefield in the galaxy, and fight, and dental services, and so on.
+
+And to do the bowl game right, you have to play every mission, every fight, and you have a way to minimize the damage. The mecs that have been defeated in the previous mission are, of course, half-baked even if they recover. The repairable parts can be repaired and repair, but the parts that are completely unrecoverable have to be re-run. Of course, the money will go up and down, and the weapons that were on the part will be vaporized, and if the mecs are not blown up and defeated, the players will have to feel the pain of the breasts, and in addition, if the players hire mecs pilots, and they develop the skills and skills of each pilot, and there are various functions that make me choose the name of the dragon and choose the color of the weapon or the face of the warrior, and then there are different tastes of mecs.
+
+The graphics and optimization are a little bit uncomfortable. The game is a bit unsatisfactory. The price is also a bit low, and the developer is a little between-and-away between the major games and the indie games, so there's nothing uncommon about graphics. It doesn't matter when the strategy is in the game, it's a bit of a battle, it can be a cinematic view, or it can only be a little more in the background of the mechanics, but it'll be a bit more subtle with a little polygon and texture. And the i7 7700 runs on a computer that uses GTX 1080, 16G RAM, and it seems like there'll also be a problem with graphics optimization, like CPU usage, which takes up 70% of the game.
+
+- I like to see huge robots with weight come out and fight, and I have no objection to the XCOM series' turn-based combat style.

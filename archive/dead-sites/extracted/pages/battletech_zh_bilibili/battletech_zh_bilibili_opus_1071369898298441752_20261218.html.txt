@@ -1,0 +1,67 @@
+SOURCE: https://www.bilibili.com/opus/1071369898298441752
+LIVE FETCH: 20261218235502 UTC
+FILE: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_1071369898298441752_20261218.html
+TITLE: 【battletech翻译】【战斗机甲】尼安德特人
+
+【battletech翻译】【战斗机甲】尼安德特人
+MEch_Gun_Smith
+2025年05月27日 03:02
+收录于文集
+共98篇
+原文来自于Sarna资讯网：https://www.sarna.net/wiki/Neanderthal，自行翻译和编辑。
+一、简介
+尼安德特人机甲出现于32世纪前半叶的内天体，生产商是位于天狮星封邑领（Regulan Fiefs）的战术优势有限责任公司（Tactical Advantage Limited Liability Company）
+尼安德特人机甲图片
+绘制： Justin Nelson
+来源： Technical Readout: 3145 Free Worlds League, p. 37, "NTL-AG Neanderthal"
+二、描述
+尼安德特人机甲的设计意图是在重量更轻的机体上重现（embody）由天琴部队列装、重量达到100吨、作战表现既优秀又令人恐惧的狂战士机甲（Berserker）；不过这项研发计划不单单是模仿相关配置，战术优势公司还增添了天狮星势力所具有的独特创意（flair），由此创造了一种同样恐怖的近战单位。
+尼安德特人机甲拥有一副别具一格（distinctive）、浑厚粗壮（blocky）的体型（silhouette），凭借在近距离格斗时所展现出的勇猛（prowess）而声名大噪，并且获得了外界充满胆怯（intimidating）的敬意。尽管机体缺少像狂战士那样的重装配置，却能够保持更长的作战时间，这一点是饱受人工肌肉加速信号回路系统（MASC）失效问题困扰的狂战士机甲所无法比拟的。尼安德特人机甲得益于一台体积庞大的LTV400功率超轻型引擎的加持、行进速度可达86千米/时，而战术优势公司专门增加的三倍力人工肌肉系统（Triple Strength Myomer）则可以在吸收足够热量后启动、将机体速度进一步提升至100千米/时。
+机体安装了加雷特牌C22A型通讯软件、辅以躯干中部的守护者电子反制设备，使机体极难被敌军瞄准，同时利用更多的宝贵时间来提高速度、冲进战场（into the fray）。
+三、参数
+1、生产信息
+制造商：战术优势有限责任公司（）
+生产时间：3128年
+投产型号：NTL-AG型
+吨位类型：突击型
+造价：星币
+2、技术指标
+机甲类型：内天体战斗机甲
+重量：80吨
+底盘：先进优势牌尼安德特人专属型（Advantage NTL）
+装甲：杜拉雷克斯-超级媒介牌钢纤维装甲（Durallex Super Medium Ferro-Fibrous）
+引擎：LTV400功率超轻型（）
+通讯系统：加雷特牌C22A型、搭配守护者电子反制设备（Garret C22A）
+跟踪瞄准系统：瓦萨特入侵者牌12类（Wasat Aggressor Type 12）
+散热器：11个双重型
+最高时速：86千米/时，使用三倍力人工肌肉系统时可达到97千米/时
+跳跃装置：无
+配装武器：2台翘鼻子型短管粒子炮（Snu-Nose PPC）、3台M型爆破溅射荚舱（M-Pod）、1柄斧头（Hatchet）
+四、武器和装备
+尼安德特人机甲的左、右躯干各安装了1台玛格纳-焰星牌（Magna Flarestar）翘鼻子型短管粒子炮，每个都搭配电容器、使机师能够暂时增强粒子炮威力；机体头部、左右躯干还安装了战术射击牌M型爆破溅射荚舱（TacShot M-Pod），右手握持一柄巨大的斧头。
+五、不同型号配置
+NTL-UG型
+这种早期研发型号没有安装短管粒子炮、电容器和M型爆破溅射荚舱，而是在左臂搭载了1台大型脉冲激光，每侧躯干安装了1台大型激光和小型激光；仅仅10台散热器难以消除由此产生的高热量。
+其它定制型号：
+无
+六、设计特性
+尼安德特人机甲拥有以下特性：
+令人分心（Distracting）
+非标准部件（Non-Standard Parts）
+稳定（Stable）
+七、附注
+在剧情设定里，星际新闻网（Interstellar News Network）最先记述了尼安德特人机甲的具体状况：
+“来自于3135年星际新闻网的报道：尼安德特人机甲的中心是一台近乎满载的钢纤维型标准底盘，三倍力人工肌肉系统则会帮助其深入其它机甲的核心。德杰赛斯因为最大程度地利用了M型荚舱而出名。”
+（From INN 3135: A near maxed-out ferro-fibrous standard chassis is at the heart of this Neanderthal variation, and Triple Strength Myomer helps it get to the heart of other ’Mechs. DeJesus is known to employ M-pods to great effect. ）
+Sarna网编辑的备注：按照威世智桌游（WizKids）网页上的描述，尼安德特人机甲完全是一台突击型机甲；但其所属的《机甲战士：毁灭时代（Mechwarrior：Age of Destruction）》产品却写着“重型机甲”，这是因为他们忘记把斧头重量计入机体的总吨位。这款尼安德特人机甲看起来是装备了一把斧头、3台M型荚舱和2台粒子炮。
+在《机甲战士：毁灭时代》桌游产品里的尼安德特人机甲小模型（Miniature）
+机甲战士 battletech 暴战机甲兵 mechwarrior battlemech
+cv41812644
+分享至
+微信扫一扫分享
+投诉或建议
+给UP主投上硬币
+1硬币
+2硬币
+确定
+经验值+10（今日0/50）

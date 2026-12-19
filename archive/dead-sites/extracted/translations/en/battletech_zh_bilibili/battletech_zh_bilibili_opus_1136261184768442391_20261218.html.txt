@@ -1,0 +1,10 @@
+# English translation (machine translation)
+Source file: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_1136261184768442391_20261218.html
+Title: 【battletech翻译】【战斗机甲】柯代夫/尸骸（Cadaver）
+Source URL: https://www.bilibili.com/opus/1136261184768442391
+Source language: Chinese (zh)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (228 characters)
+Translation date: 2026-12-18
+---
+The film is about a young boy who is killed by a car accident in a small town in the south of the country.

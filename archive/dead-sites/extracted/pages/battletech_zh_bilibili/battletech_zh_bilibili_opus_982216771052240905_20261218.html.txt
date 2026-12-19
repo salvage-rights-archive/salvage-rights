@@ -1,0 +1,85 @@
+SOURCE: https://www.bilibili.com/opus/982216771052240905
+LIVE FETCH: 20261218235502 UTC
+FILE: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_982216771052240905_20261218.html
+TITLE: 【battletech翻译】【战斗机甲】阿努比斯（Anubis）
+
+【battletech翻译】【战斗机甲】阿努比斯（Anubis）
+MEch_Gun_Smith
+2024年09月28日 21:02
+收录于文集
+共98篇
+原文来自于Sarna资讯网：https://www.sarna.net/wiki/Anubis，自行翻译和编辑。
+阿努比斯机甲线稿
+绘制：Franz Vohwinkel
+图片来源：Technical Readout: 3067 (2002), p. 49; also published in Hardware Handbuch 3067 (2002), p. 49
+阿努比斯机甲3d形象
+图片来源：Field Manual: Periphery (2000), p. 170; originally published in MechCommander 2
+一、简介
+阿努比斯机甲是御夫座邦联投产和列装的一款轻型机甲，其配置了邦联机甲部队常用的电子战设备。
+二、描述
+阿努比斯机甲最初是由弗里多尼亚工业技术企业（Fredonian Industrial Technologies）的2名工程师：吉特曼（Gittleman）和艾比茨格（Abzug）设计的，其理念是为了让这种机体能够辅助恒星联邦使用的奥西里斯机甲（Osiris），随后他们在水委一战斗机甲企业（Achernar BattleMechs）驳回了相关设计后便转投位于御夫座边境的底特律联合机甲工业（Detroit Consolidated MechWorks），而该机体融合的大量先进技术早已深入与御夫座邦联结盟的船底座主权国（Magistracy of Canopus）和金牛座协约国（Taurian Concordat）境内。
+阿努比斯机甲采用了能够节省重量的底特律3型内置钢底盘，在配备了强劲的谷神星动力牌240功率超轻型引擎后不仅能节省更多空间，还可以将速度提升至每小时129.6千米；机体安装了5.5吨由达达尼尔海峡工业生产的轻量化隐秘装甲、使敌军很难从远距离打倒这种机甲；此外，机体还拥有1台守护者电子反制措施套件（Guardian ECM suite）用以抵抗敌军的先进电子战系统。
+三、参数
+1、生产信息
+制造商：底特律联合机甲工业（Detroit Consolidated MechWorks）
+生产时间：3063年
+投产型号：ABS-3L
+吨位类型：轻型
+售价：5114525星币
+2、技术指标
+机甲类型：内天体战斗机甲
+重量：30吨
+底盘：底特律3型内置钢型（Detroit Type III endo steel）
+装甲：达达尼尔海峡工业轻量隐秘型（Hellespont Lite Stealth）
+引擎：谷神星动力牌240功率超轻型（Ceres Motors 240 XL engine）
+通讯系统：谷神星金属工业666型配置守护者电子反制设备（Ceres Metals Model 666 with Guardian ECM suite）
+跟踪瞄准系统：代纳泰克牌990型（Dynatec 990）
+散热器：10个双重型
+最高时速： 129.6千米
+跳跃装置：无
+配装武器：1台增程小型激光（ER small laser），4台5联装远程导弹（LRM-5）
+四、武器和装备
+阿努比斯是一种非常有效的轻型火力支援机甲，主要武器是4台西安-谷神星美洲虎牌（Sian-Ceres Jaguar）5联装远程导弹发射器、为友军的其它轻型机甲提供远距离火力支援，1台多样光学牌（Diverse Optics）增程小型激光用于近距离攻击。
+五、不同型号配置
+ABS-3R配置：
+这种于3064年投产的型号主要增加了近程武器的攻击距离和火力，其拆除了2台5联装远程导弹、换为1台10联装火箭发射器（Rocket Launcher）和2台15联装火箭发射器。
+ABS-3T配置：
+于3067年推出的这种型号移除了所有导弹、换成1台增程大型激光和2台增程中型激光，并且安装了另外2台双重散热器，但是该机体即使强化了各项功能，还是会在短暂战斗后产生过热问题。
+ABS-3MC配置：
+这种型号由船底座主权国在布雷克圣战结束前的3081年设计，使用2台增程中型激光和2台5联装强化型远程导弹（Enhanced/NLRM）作为主要武器，为了增强防护，其安装了御夫座邦联研制的隐秘装甲（Stealth Armor）、以及用于干扰敌军电子系统的试验型天使电子反制措施套件（Angel ECM）。
+阿努比斯3MC型号
+绘制： Chris Lewis
+图片来源：Experimental Technical Readout: Periphery, p. 3
+ABS-4C配置：
+这种诞生于3082年的型号也配置了隐秘装甲，安装了1对增程小型激光，常见的5联装远程导弹换成2台5联装多重导弹发射器（MML）、配备的2吨弹药存放在躯干左侧；用于强化隐秘效果的守护者电子反制设备安装在机体中央。
+ABS-5Y配置：
+这种型号研发于3121年，将速度减少到每小时118千米、能够按需更换武器系统，其默认配置是2台5联装远程导弹、可以安放散布地雷的战斗部，每个手臂上拥有1台轻型粒子炮（Light PPC）；该机体能够激励驾驶员向敌军展开远距离格斗，多达8.5吨的隐秘装甲此时最为有效。
+阿努比斯5Y型号
+绘制： Matt Plog
+图片来源：Technical Readout: 3145 Capellan Confederation, p.29
+ABS-5Z配置：
+这种投产于3124年、基于5Y型号改进的配置去除了所有武器，换成每个手臂上的1台增程中型激光和每侧躯干的1台4联装短程导弹，头部搭载的目标搜寻器（Target Acquisition Gear）能够召唤炮火支援，其总共配备6.5吨隐秘装甲。
+六、设计特性
+阿努比斯机甲拥有以下特性：
+暴露/裸露的促动器（Exposed Actuators）
+延展的躯干旋转机构（Extended Torso Twist）
+难以维护（Difficult to Maintain）
+其中ABS-3MC型号拥有还以下特性：
+原型设计（Prototype）
+ABS-5Y型号拥有以下特性：
+改进型感应器（Improved Sensors）
+七、著名机师
+简.普洛威尔（Jan Prowell），出身于县行星（Hsien），在加入内天体共和国部队后仍然向往御夫座邦联并庆祝母星的回归，随后他转投邦联军并成为了第2廖氏卫队（2nd Liao Guards）的一名上尉（Sang-wei）。
+苏达香. 拉马那桑（Sudarshan Ramanathan），曾担任弗隆克领（Fronc Reaches）的阿皮安行星（Appian）指挥部元帅（Marshal），当3127年光荣混乱海盗团（Glorious Mayhem）发动袭击之时，他驾驶阿努比斯机甲奋起反击、以性命为代价驱逐了入侵者。
+阿巴斯.萨达特（Abasi Sadat），一名活跃于黑暗时代的自由佣兵，从小认为自己是古代埃及的神祇化身（reincarnation），在经历了从劳工到坦克乘员在内的多个身份后经营起自己的雇佣兵组织；他称呼驾驶的阿努比斯机甲为“哈里-阿（Hari`a）（火，Fire）”。
+赫尔曼.吴（Herman Wu），担任御夫座邦联麾下死亡突击队（Death Commando）的少校职务，一心追随邦联议长的理念、热衷于利用阿努比斯机甲的高速和隐秘装甲去消灭任何针对议长的威胁。
+机甲战士 battletech 暴战机甲兵 mechwarrior battlemech
+cv39207742
+分享至
+微信扫一扫分享
+投诉或建议
+给UP主投上硬币
+1硬币
+2硬币
+确定
+经验值+10（今日0/50）

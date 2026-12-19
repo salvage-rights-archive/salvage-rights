@@ -1,0 +1,30 @@
+# English translation (machine translation)
+Source file: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_982216771052240905_20261218.html
+Title: 【battletech翻译】【战斗机甲】阿努比斯（Anubis）
+Source URL: https://www.bilibili.com/opus/982216771052240905
+Source language: Chinese (zh)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (3430 characters)
+Translation date: 2026-12-18
+---
+Anubis) MEch_Gun_Smith 28 September 2024 21:02 at 9:02 am The original text is from the Sarna news network: http://www.sarna.net/wiki/Anubis, self-translated and edited.
+
+Field Manual: Periphery (2000), p. 170; originally published in MechCommander 2. A brief description: Anubis is a lightweight fighter produced and assembled by the Confederate States of America.
+
+The Anubis aircraft was originally designed by two engineers from Fredonian Industrial Technologies, a company in Florida: Gittleman and Abzug, with the idea of allowing the aircraft to assist the OSIRIS aircraft used by the Star Alliance, which was later rejected by the Aquarius Commission and transferred to Detroit Consolidated MechWorks, a joint aircraft manufacturer on the border of the Commonwealth of Virginia, which had already integrated a number of advanced technologies into the Federation's flagship Magistracy of Canopus and the Golden Bull Concordat.
+
+Anubis's armour uses a Detroit 3 built-in steel bottom that saves weight, and with a powerful 240-power superlight engine from the powerful Vinyl Dynamics 240 that not only saves more space but also increases speed to 129.6 km/h; the body is fitted with 5.5 tonnes of lightweight concealed armor produced by Dardanelles Industries, making it difficult for enemy forces to shoot the armoured from a distance; in addition, the body has a Guardian ECM suite of electronic anti-fouling protective equipment to resist enemy combatants.
+
+The Detroit Type III endo steel armor, the D'Daniel Strait Industrial Light Hidden Type, the Hellespont Lite Stealth engine, the Ceres Motors 240 XL engine, and the communication system, the 666 configuration of the Cereal Metal Industry guard electronic countermeasures, the following are the following: the Ceren Metals Model 666 with Guardian ECM suite, the tracking system, a 990-type Tick-Tick-Type Dynatec 990, the 10 dual-type heaters, the top speed, 129.6 km.
+
+Anubis is a very effective lightweight fire support armour, with the main weapon in 3064 being 4 Sian-Ceres Jaguar 5 attached long-range missile launchers, 1 multi-optical array, 1 small laser for close range attack. The different models were configured with ABS-3R configurations: this model was introduced in 3064, mainly to increase the range and fire of close range weapons, dismantling 2 5 attaching long-run missiles, replacing the 1110 as a rocket launcher, but the launcher was replaced by the Rocket Launcher) and the 215 attached rocket launchers.
+
+Designed by the submarine sovereign states in 3081 before the end of the Battle of the Bulge, the model used two medium-range lasers and two 5-linked enhanced long-ride missiles ("Enhanced/NLRM") as its primary weapon to enhance defense, it installed stealth armour developed by the Commonwealth of the Pacific (WAC) and an experimental model of angel electron countermeasures (Angel ECM) used to interfere with enemy electronic systems.
+
+ABS-5Y configuration: This model was developed in 3121 and reduced to 118 km/h. It has a system capable of changing weapons on demand, with two 5-missile remotely mounted warheads, a mine-scattering combat unit, and a light particle gun (Light PPC) on each arm; the aircraft is capable of encouraging the pilot to engage enemy forces at a distance, with up to 8.5 tons of concealed armor at its most effective.
+
+This launch in 3124 with the 5Y-based improved configuration removed all weapons, replaced with one medium-range laser on each arm and one 4-link short-ranger missile on each side, the head-mounted target search engine (Target Acquisition Gear) capable of calling in cannon fire support, with a total of 6.5 tonne of concealed armor.
+
+Jan Prowell, from the county planet Hsien, who still went to the Federation of the Inner Heavenly Republic and celebrated the return of Mother Star after joining forces, then transferred to the Confederate Army and became a captain of the 2nd Liao Guards Sang-wei.
+
+Abbas Sadat, a free mercenary active in the dark ages, who from childhood considered himself the god of ancient Egypt, reincarnated, and ran his own mercenaries organization after experiencing multiple roles, from labor to tank crew; he called the piloted Anubis Aircraft the Khan Khali-Ahrie (Hari Yo) (Fire), Khan Herman Wu, a major in the death squad under the command of the Confederate Death Commando, following the ideology of the Federal President, keen to use the high speed and stealth of the Armor of Anubish to eliminate any threat to the President.

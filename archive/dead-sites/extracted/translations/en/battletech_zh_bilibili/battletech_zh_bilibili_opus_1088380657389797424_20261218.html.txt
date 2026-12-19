@@ -1,0 +1,32 @@
+# English translation (machine translation)
+Source file: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_1088380657389797424_20261218.html
+Title: 【battletech翻译】【战斗机甲】短剑（Stiletto）
+Source URL: https://www.bilibili.com/opus/1088380657389797424
+Source language: Chinese (zh)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (3347 characters)
+Translation date: 2026-12-18
+---
+STO-4A type armour image Drawing: Matt Plog Source: Field Manual: Lyran Alliance (2000), p. 150 Armour picture Drawing by Franz Vohwinkel Source: Technical Readout: 3067 (2002), p. 57; also published in Hardware Handbuch 3067 (p. 57), briefing
+
+Short Sword is a light aircraft designed and assembled by the United States Army on the eve of the Civil War to attempt to mimic OmniTech.
+
+The design concept of the short-sword armour, which was almost identical to the Black Hawk-KU of the Dragon Combination and the Rosh Hashanah armoured carrier of the Star Federation, was born in a vein of reverse-engineering of the armours captured from the battlefield. The Armour armoury was developed in response to the Battle of Coventry in 3058 and was immediately dismantled by the Black Hawks and the Star Alliance's Rocket Falcon. The short-shift armoure not only inherited the speed of the lightweight armourer but also increased the maximum range of the VX280 engines, which increased the original range to 129.6 km/h, and almost imitated the model designed by the Cannon Armoured Carrier. The company was responsible for the production of the high-speed steel ballistic missile and the high capacity of the Cellsellum steel tank, which contained the Cellum, the Cellolar Cells, and the Cellation Cells.
+
+Production time: 3061 Production model: STO-4A Position type: Lightweight Manufacturing price: 5167125 stars 2; Technical indicators Armor type: Inner-body fighter A. Weight: 35 tons Bottom panel: Marter Technical number 750 built-in steel structure: MatherTch 750 Endo Steel) Armor: Marker of the LXSC, with a steel fiber armor, with beehive-type ammunition storage facilities: LXS LXL LXington Ltd. High Grade Ferro-Fib with C) Engine: VOCX Marker 280 powered Lightweight VOCx 280-Light
+
+Communication system: Unioclear Giant Card Type 14 with guardian electronic anti-missile equipment Cyclops 14 with Guardian ECM suite Tracking targeting system: Uniclear giant-miniature dog card CyclopS-Beagle Heater 10 dual-twin: maximum speed: 129 km/h Jump device: no weapon equipment 2 pre-locked 2 coupled short-range missiles Streak SRM-2 1 5 coupled long-ride missiles LRM-5) 1 guardian electron anti-mide equipment 4 weapons and equipment
+
+The short-sword artillery is equipped with both long-range and short-ranger weapons systems, including two Coventry T4H industrial vertical-rope missiles, which are designed to lock two interchangeable short-ranged missiles for close-runge combat, one Coventary Five-Tube industrial 5-range interchangeably-rangied long-ranging missile, which provides direct or non-direct fire support. However, the configuration and load of the weaponry have been criticized, especially since all the missiles have only one shell, which makes them as easily defenseless as possible after the ammunition is exhausted.
+
+The 3063 model was used to counter criticism from the outside world for the supply of 4A ammunition, dismantling all the missiles and beehive storage tanks, replacing one large-speed laser (ER Large Laser) and two medium-speeds laser (ERT Medium Laser) as well as one jet (Flamer) to combat unarmed enemy soldiers. The 2STO-4C model appeared in 3076 with the weapon configuration being replaced by 1 multi-speer medium-scale laser and 1 multi-5 heavy missile launcher (Multi-Missile Launcher-5) and added additional armor.
+
+The experimental model was designed by Coventry Metal Industries in 3078 with a BattleMech Turret on each side of the body, with a total of four medium-powered lasers; a supercharger in the center and right, respectively, and a bloodhound active probe. Another notable change was the addition of a fully functional arm and arm part.
+
+The 3083 aircraft was a production version of the 6X model, retaining the original weapons, armor and detectors, and the supercharger in the engine area was replaced by a protective electronic anti-ship device capable of interfering with the electronic warfare system widely used by Breck. Note:[] The following is a fictional and informal setting [from the video game MechCommander Commander: 1 FRF-A]. The short sword armor is equipped with 3 long-range missiles and 1 single-renge short-runge missile (One-Shot SRM), 8 armor, and a medium-rngeal range sensor (Intermediate Sensor).[2] The model carries a range of 6mm and more weapons, including a large pulsed, long-ray, and long-running projectile, and has the same design as the JF-JF-F-E, which can jump from a distance of 3 to 4 m.
+
+STO-4A Short Sword A.A. has the following characteristics: Multi-tracking capability: Difficult Ejection: STO-6S Short Swords A.E. has: Bad reputation: Bad Reputation: Difficile to fire: Multi Tracking capabilities: Seven: Famous pilots unknown: Eight: Related A.B. Fire: The design concept of the Short Sward A.C. is derived from the captured Clan Clan Firepower Combat A.F. Nine, attached to 1st Division of the Daven Guard.
+
+2 During the Civil War, the Commonwealth of Nations' aristocratic ruler of Coventry Planet, Duke Frederick Bradford, refused to provide the aircraft to any of the troops supporting Union Regimental Officer Katherine Steiner-Davion. 3 The FASA Interactive Company expanded the name of the aircraft commander in a 1999 video game titled: "Desperate Measures" to the short-sword design, which was published three years later in the Technical Readout 3067 (Table 3067) and was not officially included in the aircraft design. 4 In German-language publications, the name for the shortsword was translated as "STAT" and was also changed to "LAT-4".
+
+5), published in 1988 by FASA Interactive, now considered a fictional StarDrive magazine, has 15 super-light aircraft, known as STL-7D Short Swords, but unrelated to the bodies described above. The magazine's designation of the aircraft is unknown. Source: StarDrive Magazine, p.

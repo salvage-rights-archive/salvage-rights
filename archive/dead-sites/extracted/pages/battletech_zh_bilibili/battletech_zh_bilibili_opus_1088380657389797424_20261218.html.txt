@@ -1,0 +1,96 @@
+SOURCE: https://www.bilibili.com/opus/1088380657389797424
+LIVE FETCH: 20261218235502 UTC
+FILE: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_1088380657389797424_20261218.html
+TITLE: 【battletech翻译】【战斗机甲】短剑（Stiletto）
+
+【battletech翻译】【战斗机甲】短剑（Stiletto）
+MEch_Gun_Smith
+2025年07月11日 23:12
+收录于文集
+共98篇
+原文来自于Sarna资讯网：https://www.sarna.net/wiki/Stiletto_(BattleMech)，自行翻译和编辑。
+STO-4A型机甲图片
+绘制：Matt Plog
+来源： Field Manual: Lyran Alliance (2000), p. 150
+机甲图片
+绘制： Franz Vohwinkel
+来源： Technical Readout: 3067 (2002), p. 57; also published in Hardware Handbuch 3067 (2002), p. 57
+一、简介
+短剑是由联邦合众国的天琴势力在爆发内战前夕、研制和列装的一款试图仿制万能配装技术（OmniTech）的轻型机甲。
+二、描述
+短剑机甲的设计理念几乎与天龙联合体的黑鹰-库（Black Hawk-KU）和恒星联邦的罗刹（Rakshasa）机甲一脉相承（in a vein）、都是依靠从战场缴获的氏族万能配装机甲进行逆向研究而诞生的。天琴方面在3058年考文垂行星之战（Battle of Coventry）后、立即对碧玉鹰氏族的火鹰万能配装机甲（Fire Falcon）展开破解工作。短剑机甲不仅继承了火鹰机甲的速度优势---得益于VOX牌280功率轻型引擎的加持、将最高行进速度提升至129.6千米/时，还几乎模仿了设计原型的外形特征。支撑整体构造的是由马瑟技术公司提供的轻量化750号内置钢底盘和6吨列克星敦有限责任公司生产的高级别钢纤维装甲，以及内置的、预防弹药殉爆危害的蜂巢型存储箱（Cellular Ammunition Storage Equipment）。
+三、参数
+1、生产信息
+制造商：考文垂金属工业（Coventry Metal Works）
+生产时间：3061年
+投产型号：STO-4A型
+吨位类型：轻型
+造价：5167125星币
+2、技术指标
+机甲类型：内天体战斗机甲
+重量：35吨
+底盘：马瑟技术牌750号内置钢结构（MatherTch 750 Endo Steel）
+装甲：列克星敦有限责任公司牌高级钢纤维装甲、配备蜂巢型弹药储存装置（Lexington Ltd. High Grade Ferro-Fibrous with CASE）
+引擎：VOX牌280功率轻型（VOX 280-rated Light）
+通讯系统：独眼巨人牌14型、配备守护者电子反制设备（Cyclops 14 with Guardian ECM suite）
+跟踪瞄准系统：独眼巨人-小猎犬牌（Cyclops-Beagle）
+散热器：10个双重型
+最高时速：129千米/时
+跳跃装置：无
+武器装备：2台预锁定2联装短程导弹（Streak SRM-2）、1台5联装远程导弹（LRM-5）、1台守护者电子反制设备
+四、武器和装备
+短剑机甲同时配备了远程和近程武器系统，其中2台考文垂工业T4H型（Coventry T4H）预锁定2联装短程导弹用于近距离作战，1台考文垂工业5管型（Coventry Five-Tube）5联装远程导弹提供直射或非直射形式的支援火力。不过相关武器配置和荷载引来了不少批评，特别是所有导弹只有1吨备弹、使其在弹药耗尽后便显得手无寸铁。此外，机体拥有1台守护者电子反制设备抵御敌军的先进性电子战系统。
+五、不同型号配置
+1、STO-4B型
+问世于3063年的这种型号用于应对外界针对4A型号弹药供给提出的批评，机体拆除了所有导弹和蜂巢型储存箱，换成1台增程大型激光（ER Large Laser）和2台增程中型激光（ER Medium Laser）、以及1台喷火器（Flamer），这样就能非常有效地对付毫无装甲的敌军士兵。
+2、STO-4C型
+这种型号出现于3076年，武器配置被换为1对增程中型激光和1台5联装多重导弹发射器（Multi-Missile Launcher-5），并且添加了额外装甲。
+3、STO-6X型
+考文垂金属工业在3078年设计了这种试验型号，在机体每侧躯干安装了机甲用炮塔（BattleMech Turret），总共拥有4台增程中型激光；躯干中部和右侧分别安装了超级充能器（Supercharger）和寻血猎犬主动探测器（Bloodhound Active Probe）。另一种值得注意的变化是其配备了功能完备的手部和臂部组件。
+STO-6X型机甲图片
+绘制：Brent Evans and Chris Lewis
+来源： Experimental Technical Readout: Steiner (2011), p. 3
+4、STO-6S型
+出现于3083年的该机体是6X型号的投产版本，保留了原本的武器、装甲和探测器，引擎区域的超级充能器被换为1台守护者电子反制设备，能够干扰曾被布雷克之言广泛采用的电子战系统。
+注：以下[]内容存在虚构和非正规设定
+[来源于电子游戏《机甲指挥官（MechCommander）》：
+1、FRF-A型
+这种短剑机甲配备了3台远程导弹和1台单发型短程导弹（One-Shot SRM），另有8吨装甲和中等距离感应器（Intermediate Sensor）。
+2、FRF-W型
+这种型号携带了6吨装甲和更多武器，包括1台大型脉冲激光、2台远程导弹和中等距离感应器。
+3、FRF-J型
+该型号的武装与A型相同，拥有6吨装甲，跳跃飞行器能够跳到134米远。
+]
+其它定制型号：
+无
+六、设计特性
+STO-4A型短剑机甲拥有以下特性：
+多重跟踪功能（Multi-Trac）
+难以弹射逃生（Difficult Ejection）
+STO-6S型短剑机甲拥有以下特性：
+坏名声（Bad Reputation）
+难以弹射逃生
+多重跟踪功能
+七、著名驾驶员
+未知
+八、相关机甲
+火鹰：短剑机甲的设计概念源自被缴获的氏族火鹰万能配装机甲
+九、附注
+1、第1戴维恩卫队（1st Davion Guards）在亚瑟港（Port Arthur）行星作战中、首次投入了短剑机甲对抗烟虎氏族。
+2、联邦合众国内战期间，考文垂行星的贵族统治者：弗里德里克.布拉德福德公爵（Duke Frederick Bradford）拒绝向任何支持天琴同盟执政官凯瑟琳.斯戴纳-戴维恩（Katherine Steiner-Davion）的队伍提供这种机体。
+3、由FASA互娱公司于1999年出品的电子游戏《机甲指挥官》扩展包：“权宜之计（Desperate Measures）”中出现了短剑机甲，而3年后发行的设定书《技术手册：3067年纪（Technical Readout：3067）》才正式列入了这种机体。
+4、在德语出版物中，短剑机甲的名称被译为Stilett，生产代号也改为STL-4A型。
+5、早在FASA互娱公司在1988年出版、现在被看作存在虚构成分的《星际驱动器（StarDrive）》杂志中、曾出现过名为STL-7D短剑的15吨超轻型机甲，但与上述介绍中的机体毫无关系。
+杂志中出现的机甲
+作者不详
+来源： StarDrive magazine, p. 10
+机甲战士 battletech 暴战机甲兵 mechwarrior battlemech
+cv42296963
+分享至
+微信扫一扫分享
+投诉或建议
+给UP主投上硬币
+1硬币
+2硬币
+确定
+经验值+10（今日0/50）

@@ -1,0 +1,59 @@
+SOURCE: https://www.bilibili.com/opus/1068176414009720902
+LIVE FETCH: 20261218235502 UTC
+FILE: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_1068176414009720902_20261218.html
+TITLE: 【battletech翻译】【战斗机甲】银狐
+
+【battletech翻译】【战斗机甲】银狐
+MEch_Gun_Smith
+2025年05月18日 12:30
+收录于文集
+共98篇
+原文来自于Sarna资讯网：https://www.sarna.net/wiki/Silver_Fox，自行翻译和编辑。
+一、简介
+索拉里斯7号行星竞技场在3060年代自行研发了名为银狐的轻型战斗机甲。
+机甲线稿
+绘制： Chris Lewis
+来源： Technical Readout: 3055 Upgrade (2005), p. 139
+二、描述
+曾活跃在竞技场上的银狐配备了超超轻型引擎、以低吨位来换取速度的极大提升，不过这种体积庞大的引擎也占用了大部分武器空间，但在高速行进的情况下也不是个事。生产商革新设计概念公司（Innovative Design Concepts）为机体安装了7吨弧盾反射性装甲（ArcShield Reflective Armor），尽管其防御导弹或弹道武器的效能与标准装甲一样，却对竞技场上普遍使用的激光能量武器有着卓越抗性。为了提供更多防护力，生产商在机体右躯干配备了1台天使电子反制设备（Angel ECM suite），用于干扰敌军的月神4型火控系统（Artemis-IV FCS）、曳尾式预锁定导弹（Streak Missile）和警探导弹信标（Narc Beacon）。
+三、参数
+1、生产信息
+制造商：革新设计概念公司
+生产时间：3065年
+投产型号：SVR-5X
+吨位类型：轻型
+售价：23752980星币
+2、技术指标
+机甲类型：内天体战斗机甲
+重量：35吨
+底盘：革新设计概念公司狐狸1型（IDC Fox 1）
+装甲：弧盾反射型（Lexington Limited High Grade Ferro-Fibrous with CASE）
+引擎：埃达希奇动力公司315功率超超轻型（Edasich Motors 315 XXL）
+通讯系统：独眼巨人牌20型、配备天使电子反制设备（Cyclops 20 with Angel ECM suite）
+跟踪瞄准系统：独眼巨人牌9b型、配备先进性瞄准模块（Cyclops 9b with advanced targeting module）
+散热器：10个双重型
+最高时速：151千米/时
+跳跃装置：无
+配装武器：5台磁力炮（Magshot），2台增程中型激光，1台增程小型激光
+四、武器和装备
+银狐机甲的主要武器是5台波兰牌主型号C式磁力炮（Poland Main Model C Magshot）和2台多样化光学牌增程中型激光（Diverse Optics ER Medium Laser），辅以1台多样化光学牌增程小型激光；所有武器连接在先进性瞄准计算机上、可以实施精准打击。
+五、不同型号配置
+1、TS-P1型
+这种改进型号使用了更廉价的组件，原来的315功率超超轻型引擎被换成体积更小的245功率轻型引擎，稀有的天使电子反制设备改为更普遍的守护者电子反制设备，武器和装甲配置不变。
+其它定制型号：
+无
+六、设计特性
+海啸机甲拥有以下特性：
+非标准型部件（Non-Standard Parts）
+脆弱的头部装甲（Weak Head Armor）
+不过这种不对称武器排布、速度快的轻型机体，后面在War Robots里倒是有一个类似的：Kumino九尾狐，它都是这种兽足大腿、而非BattleTech里常见的反式鸟足。
+机甲战士 battletech 暴战机甲兵 mechwarrior battlemech
+cv41715213
+分享至
+微信扫一扫分享
+投诉或建议
+给UP主投上硬币
+1硬币
+2硬币
+确定
+经验值+10（今日0/50）

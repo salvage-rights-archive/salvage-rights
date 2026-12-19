@@ -1,0 +1,125 @@
+SOURCE: https://www.bilibili.com/opus/1044291216119693319
+LIVE FETCH: 20261218235502 UTC
+FILE: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_1044291216119693319_20261218.html
+TITLE: 【battletech翻译】【空间舰船】议会级护卫舰
+
+【battletech翻译】【空间舰船】议会级护卫舰
+MEch_Gun_Smith
+2025年03月15日 03:43
+收录于文集
+共98篇
+原文来自于Sarna资讯网：https://www.sarna.net/wiki/Congress，自行翻译和编辑。
+星际联盟时代的议会级护卫舰图像线稿
+绘制：Dana Knutson
+来源： Technical Readout: 2750 (1989), p. 135
+一、简介
+议会级护卫舰建造于26世纪中叶，设计目的是以一种最轻便的护航兼侦察型飞船来替换机动迟缓、过时的堂吉诃德级战舰（Quixote-class）。
+二、数据
+1、投产信息
+生产商：挑战系统企业（Challenge Systems），德柯克空天企业（DeKirk Aerospace）
+生产时间：2542年
+列装时间：2542年
+用途：护航、侦察
+造价：9,099,423,000星币
+2、技术指标
+重量：76万吨
+长度：703米
+直径：1207米
+燃料重量：2000吨
+燃烧效率：
+安全状态推进加速力：1.5G
+最高推进加速力：2.5G
+航行完整度：4
+科尔尼-渊田引擎完整度（Kearny-Fuchida Drive Integrity）：16
+安装锂融合电池阵列：无
+舰载武装：8台大型激光，8台10号舰载自动炮（Naval Autocannon），8台30号舰载自动炮，1台杀人鲸级重磅导弹发射器（Killer Whale Capital Missile Launcher），2台白鲨级重磅导弹发射器（White Shark Capital Missile）
+船体装甲：487吨蓝鼻子牌440CL型铁制硬质合金（Blue Nose 440CL Ferro-Carbide）
+可搭载登陆船：2艘
+乘员数量：
+军事人员：256人，包括：43名官员，192名士兵，21名炮手
+技术人员：50名驾驶员/工程师，46名下级官员/其他非工程类人员，160名二级工程师
+隔舱、接泊湾区操作人员：32名
+重力甲板尺寸：1x90米直径
+逃生舱/救生艇数量：8/8
+舰载散热器：604台双重型
+结构完整度：75
+三、历史
+议会级护卫舰于2542年投产，而这种舰船的起源却先经历了（be marred by）一场长达3年的官司，原因是设立于恒星联邦境内加莱克斯行星（Galax）的挑战系统企业投诉德柯克空天企业涉嫌通过商业间谍行为（espionage）窃取了己方的船只设计，最终地球霸权（Terran Hegemony）出面、于2540年同矛盾双方达成妥协；虽然没有任何一方需要承担相关责任（liability），但挑战系统企业仍然被引荐加入战舰建造工程，同时恒星联邦军方也接受了一批去掉了更加先进的地球霸权技术、而售价也大幅度缩水（discount）的船只订单。
+议会级护卫舰能够以1.5G的加速度航行，拥有该世代护航型舰船所呈现的优秀机动性和武装，同时装备了一些最尖端的传感设备，以满足其具备的第二种功能：前往敌占区收集信息。整艘船的每立方厘米都物尽其用，却仍让船员感到舒适、并能轻易地维护所有主要系统，这便是参与设计的德柯克空天企业的手笔。不过议会级战舰的唯一弱点是相对缺少足够的空天战机支援和防空力量，为了弥补这一点，许多舰船都会挂载诸如复仇级空天母舰（Vengeance-class fighter carrier）或五角级突击炮艇（Pentagon-class assault gunship）这样用于护航的登陆船，其中五角级登陆船最初便是专门提供给议会级战舰使用。
+具备均衡的速度、传感能力和火力等优势，议会级护卫舰在地球霸权和星际联盟军队中备受青睐，以至于在列装的多年间、有200艘这样的舰船都没有被取代，其中还有一小批适于操作、易于维护的船只在防卫军解放地球的战役后幸存下来，甚至是当星际联盟瓦解后现身于内天体的通讯之星麾下舰队、狼龙骑兵雇佣兵（Wolf`s Dragoons）、发动入侵行动的氏族主力军（Clan toumans）中都配备了相当数量的议会级战舰。不过在3067年爆发的布雷克之言圣战（Word of Blake）中，内天体势力损失了所有已知的议会级护卫舰，而经由氏族改造的版本继续活跃至32世纪天蝎帝国（Scorpion Emipre）成立、以及随后的大氏族时代（ilClan Era）。
+参与列奥尼达斯行动的一艘议会级护卫舰
+绘制： Rudy Valle
+来源：Historical: Liberation of Terra Volume 2, p. 60, "The Terran System"
+经由氏族改造的议会级护卫舰
+绘制： Duane Loose
+来源： Technical Readout: 3057 Revised (2004), p. 147; originally published in Technical Readout: 3057 (1994), p. 149; also published in Hardware-Handbuch 3057 (1998), p. 149
+四、配备武装
+议会级护卫舰的主要武器是16台舰载自动炮，其中8台阿姆斯特朗LN-10牌10号舰载自动炮（Armstrong LN-10 Naval Autocannon NAC/10）位于舰体前角部位，另外8台奥利恩特30牌（Oriente-30）30号舰载自动炮位于舰体后端；副武器则是一些重磅导弹发射器，船首安装了1台庞大的杀人鲸级导弹发射管，船体侧舷（broadside）分别安装了1台白鲨级导弹发射器。除此之外，8台玛格纳牌大型激光（Magna Large Laser）却不足以抵御来犯的敌机。
+五、运载能力
+议会级护卫舰拥有2处接泊箍圈（docking collar），其很少搭载携运着士兵或机甲的登陆船，更多时候是对接突击型舰船和战机母舰以满足预设任务，同时强化自身有限的战机护航能力。
+1号泊湾：拥有1处闸门，可携带6架空天战机
+2号泊湾：拥有1处闸门，可携带4艘小型飞船
+3号泊湾：拥有1处闸门，可携带总重169784吨的货物
+六、不同配置型号
+1、氏族方面
+氏族于2914年开始使用经过改造的议会级护卫舰，各氏族主力军配备的这种舰船除了额外使用的一种以船舱密封（hull sealant）技术为基础研制的哈杰尔修补胶（HarJel）之外，其它方面便与当初星际联盟防卫军的版本存在较少差异。氏族改造的议会级将接泊能力提升为符合己方军事体系的10架万能配装战机，随之增加了13名工作人员，同时额外安装的1台锂融合电池阵列倒是将整体装甲吨位削减至433吨、货运能力也减少到163687吨。
+2、恒星联邦方面
+由于当初设计议会级护卫舰时被指控出涉嫌工业间谍活动，作为妥协措施（concession），恒星联邦被允许购买产自挑战系统企业的版本，这些船只被命名为议会-D级、缺少地球霸权采用的任何先进性传感设备，其前端安装的10号舰载自动炮也被换为30号舰载自动炮；而在毁灭性的继承战争中，联邦列装的这种舰船据称悉数被毁。
+七、已知被命名的船只
+佩里海军上将号（Admiral Perry）：
+安克雷奇号（Anchorage）
+贝奥武夫号（Beowulf）
+被狼龙骑兵使用的贝奥武夫号
+绘制： Drew Williams
+来源： AeroTech 2 Revised Edition
+伯恩拉德号（Bernlad）
+布西发拉斯/亚历山大王驹号（Bucephalus）
+地狱马氏族使用的布西发拉斯号
+绘制： Drew Williams
+来源： AeroTech 2 Revised Edition
+净化之火号（Cleansing Fire）
+欧罗巴号（Europe）
+火焰玫瑰号（Fire Rose）
+火焰纹章/火焰羽冠号（FireCrest）
+加隆号（Garlon）
+绿提灯号（Green Lantern）
+哈兰号（Halland）
+霍林斯.约克号（Hollings York）
+莽夫号（Hotspur）
+失误/嚎叫者号（Howler）
+猎人之耀号（Hunter`s Pride）
+克伦斯基之耀号（Kerensky`s Pride）
+碧玉鹰氏族使用的克伦斯基之耀号
+绘制： Drew Williams
+来源： AeroTech 2 Revised Edition
+克林根塔尔号（Klingenthal）
+林森迈尔号（Linsenmayer）
+长征号（Long March）
+喜鹊号（Magpie）
+贵胄号（Noble House）
+里科弗号（Rickover）
+无赖号（Rogue）
+闪亮之爪号（Shining Claw）
+蛇主号（Snake Leader）
+钢铁蝰氏族使用的蛇主号
+绘制：Drew Williams
+来源： AeroTech 2 Revised Edition
+雪豹号（Snow Leopard）
+星魔号（Star Devil）
+星光袭击者号（Starlight Raider）
+斯德哥尔摩号（Stockholm）
+天津号（Tianjin）
+纯正视野号（True Vision）
+行者号（Walker）
+八、附注
+在德语版出版物中，议会级护卫舰的名称被完美地（至少是在1996年德语正字法改革前）译为“Kongreß”，即：代表大会/国会之意。
+机甲战士 battletech 暴战机甲兵 mechwarrior battlemech
+cv41007755
+分享至
+微信扫一扫分享
+投诉或建议
+给UP主投上硬币
+1硬币
+2硬币
+确定
+经验值+10（今日0/50）

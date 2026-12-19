@@ -1,0 +1,28 @@
+# English translation (machine translation)
+Source file: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_1071237475846848519_20261218.html
+Title: 【battletech翻译】【战斗机甲】休伦湖战士
+Source URL: https://www.bilibili.com/opus/1071237475846848519
+Source language: Chinese (zh)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (2904 characters)
+Translation date: 2026-12-18
+---
+The Hull Lake Warrior was born after the Hull River invasion of the Inner Sky, using the analysis technology of the recovered Helm Memory Core. The Holt Lake Warriors' Hull Memorial Core was updated.
+
+The original design intention of the Lake Huron Warrior was to be responsible for fire support, but at the time of the upcoming launch, the designers significantly modified the design of the body based on long-lost interstellar alliance technology and information from the front lines of the Clan of Invasion; the subsequent launching of the Huron Lake Warrior would deliver direct and lethal strikes against distant enemy forces, while its 10-tonne armor and average mobility would further enhance the body's strength. Three parameters 1 production information Manufacturer: Hollis Corporation (Hollis Incorporated) Production time: 3055 years Production Time: HUR-WO-R4L Type: Middle Manufacturing Price/Price: 8279000 2Coin Technical Indicator: Core Core Core Structure: Endometric Steel Core: Endometrial Core: 5905 Core: Core: 50000 Core: Equipment: Core 50000
+
+Armor: Warrior's flagship thin-panel type (Valiant Lamellor) Engine: Magna 250 superlight type (Magna 250 XL) Communication system: O/P Company Communication 500 type (O/P COM-500) Tracking pointing system:O/ P Company Scanning Optics 5 type (o/P Scanoptics Model 5) Heater 11 single type Top speed: 86 km/h Jump device: unarmed: 1 Gauss Magnet Rifle, 1 amplified large laser ER Large Laser, 1 medium pulse laser Medium Pulse Laser) Four weapons and equipment
+
+The main weapon of the Lake Huron Warrior was a 1 Glitzard 210 GAO type (210 Grizard 210), which supplied 1 tonne of ammunition, each of which was effective at killing from a very long distance; the secondary weapon was a Martell Series 1 Martell-powered large laser and medium pulse laser, which also produced powerful kills at a long distance, and the second one was responsible for the response of five near-range enemy forces.
+
+The 3063 model was introduced in close to the initial conception of the configuration, re-entering as a fire-supported machine; the body dismantled all weapons, installed 2 15 combined long-range missiles and 4 medium-renge lasers, and was supplied with ammunition by a beehive storage device, while the new stealth armour and guardian electronic countermeasures were introduced, the dual-discharge heater eliminated the heat that affected the efficiency of the stealth armor, and combined the remotely impacting power of the missile to provide the army with powerful fire support.
+
+The R40 improved model eliminated the additive-action large-scale laser and medium-space pulse laser, along with 1 GASUS electromagnetic rifle artillery shell and a joint propulsion, added 1 superlight gyrosphere (XL Gyro), stealth artillary, protective electronic countermeasures, and 1 power-capable particle cannon (PPC with Capacitor). Other customized models: HUR-WO-RX4 model, the aircraft installed 1 Silver Bullet Laser gun (Silver Bullet Gauss) and 1 large X-pulse Large X-Pulse, equipped with 10 tonne reactive Artillery) and one capable of increasing the speed of the supercharged laser machine in a short time to 100,000 m/hour. The machine was modified for the RX4 but was converted into a small RXL-powered military machine gun.
+
+Design features of the HUR Lake Fighter Armor include improved sensors, including the HOR-WO-RX4 command machine, improved cooling hose, imprinted cooling jacket, large X-polar lasers, difficult to drive, hard to pilot, and well-known drivers.
+
+1 Ariel Peregrine: daughter of Peregrines, commander of the Hussars, who was also a captain in the regiment, succeeding her father who died in 3062 but succeeded Major Dixon as commander. Her seat was given to Colonel William MacLeod, who commanded the Northwind Highlanders, commanding the MacLeods Regiment, who received a gift from the Union Army from Major Sun-Tzu Liao, who later commanded a task force called Task Force Serpent, which attacked the North Wind Highlander, the Northwest Highlanderners, and the North wind Highland.
+
+Blaine Lee Pardoe, one of the authors of the Battle Science and Conflict Setup, said in a blog post that, in his own mistaken memory, Lake Huron Warrior was also one of his creations, originally published in the Technical Readout 3055 of the Book of Setting; he added that the name of the aircraft was derived from an old mascot from Eastern Michigan University. In German publications, the name was changed to Hurone, without the later word "Wor", so the code was changed as HUR-O4L.
+
+Experience value +10 ((today 0/50)

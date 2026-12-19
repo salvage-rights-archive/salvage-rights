@@ -1,0 +1,36 @@
+# English translation (machine translation)
+Source file: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_1073559554193620996_20261218.html
+Title: 【battletech翻译】【战斗机甲】龙火
+Source URL: https://www.bilibili.com/opus/1073559554193620996
+Source language: Chinese (zh)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (4075 characters)
+Translation date: 2026-12-18
+---
+The Dragon Dragon Fire was launched by the Union of the Dragon Alliance and the Dragon Combat Force, but was attacked by the use of brakes on all sides of the inner sky, and subsequently converted into service in the dark. Dragon Dragon Dragon Image: Duane Loose Source: Technical Readout: 3058 Up (2006), p. 147; first published in Technical Radout:. 3058 (1995), p. 129 Dragon Dragon.
+
+Originally published in unshaded form in BattleTech Activity Book 03 (2024), p. 12 ii. Describes the Dragon Fire Heavy Armor, originally developed in the 28th century, as a design project for the Marauder Predator, but not immediately put into actual production. It was not until the late 3020s, decades after the rematch of Helm's Memory Core, that the Dragon Armor was actually put into production in 3058; the body, manufactured by General Power Corporation under the name J.B. Aircraft Corporation, was finally taken over by the Breaker Corporation, a related machine factory.
+
+The Battle of Breck caused the Dragon Torchcraft to fall out of prominence over the decades, with major manufacturers trying to maintain commercial standards, and the overly close ties to Breck, forcing parent General Motors and Independent Weapons to develop new coupled models to reintroduce the aircraft in a major war against the Dragon Tongue conflict zone. Three parameters 1 Production information Manufacturer: J.B. Battle Mechs Incorporated, General Motors, General Power, Independent Weaponry, Production time: 3058 Production: DGR-3F Position Type: 1 11000:15900
+
+The base panel: Royal Star ATE with Endo Steel) Armor: ArcShield Maxi II) Engine: Pitban 300 Power Superlight Pitban300 XL) Communication system: Valley Star Card Communication System Type 21Rs, equipped with guard electronic countermeasures CeresCom Model 21-Rs with Guardian ECM) Tracking and targeting system: Fire Scanner with IndirecTrack) Splicer: 10 dual-weighted maximum speed: 64000 m/h
+
+Arms: 1 10th LB-X AC/10 guns, 1 Gauss electromagnetic rifle, 1 Large Laser, 2 medium-sized pulse lasers, 1 guard electronic anti-ship device, 4 weapons and equipment Dragon Torch Arms carries a remarkable array of weapons, using the half-weight standard engine, the Pitbull Supercar lightweight engine, which maintains a maximum speed of 64.8 km/h; 14.5 arc shields and beehive ammunition storage devices to protect the body from ammunitions, but these devices cannot be stopped by the wave and the automatic shutdown system.
+
+The main weapon of the Dragon Fighter is a Zeus-Bombar bowgun (Zeus Slingshot) Gaussian electromagnetic rifle capable of firing precise long-range strikes; a secondary weapon is a Medellon-Correct Mydron Excel 10 cannon, which can be launched separately as standard and cluster munitions to fight enemy ground-based and airborne forces; an Exostar (Exostar) large laser-replacement weapon that is depleted; and two B4M (Defiance B4 M) medium-renge pulse lasers used for close-ranger attacks. Five different models are configured as the basic version of the DGR-4F model, which uses large-rovered lasers to increase the range of attack equipment, and the NFC-4D, which is used for the further conversion of the standard configuration of the NF-4D to the NFSF-6D, and is not used for electronic warfare.
+
+Small-scale production models by J.B. Aircraft Company after the war attempted to replace the 4F model slightly, with the body replacing the regular medium pulse laser with an X-ray version, adding a second generation beehive storage tank, and using light steel fiber armor. The DGR-6FC model, specifically designed for Brake, installed an additional large laser on the 4 F model, which was converted to an augmented medium laser, mainly powered by the Koch Magnet Rifle and the 10th Armored Rifle, and equipped with additional heaters and improved C3 communications command computers to coordinate military operations, thereby dismantling the electronic countermeasure.
+
+This was a dark-age modification made by the independent weapons company within the Dragon Combination using parts of the same components as the Fujin, dismantling the standard weapons on the 3F, replacing the automatic cannon with particle-action cannons, replaces the Large Variable Speed Pulse Laser, and installs superchargers and ballistic reinforced armour.
+
+Another improvement to the dark-age system was the General Power Corporation's pocket assault, which used a lower-powered Peyton-style 225 hp superlight engine, built-in complex structure and superlight gyros to make room for heavier weapons systems. In addition to the 1 Zeus-Bombard bow-electric rifle, the system also installed 1 Medellon-Dragon Type 5 automatic revolver, the Mydron Torpedo Rotary AC/5, and some family-specifically produced Exostar Pinnacle, the Exostor-top, the 1 Particle-Added Gun, the 2 Large-Adding Laser, and the 2 Medium-Addition Laser.
+
+Driven by Gregory Kishimoto, a secondary lead singer of the 37th Division, the Demicentor, who later served as lead singers, the customized body was equipped with a light fusion engine, an improved C3 communications command computer, a miniaturized cockpit and a built-in steel frame; the weapon was equipping the left arm with a powerful heavy Gaussian electromagnetic rifle, two shells of ammunition, and an auxiliary firepower from a plasma rifle with two spare shells in a beehive storage tank; other weapons used for medium-range attacks were the light particle cannon and the two-stage additive laser.
+
+This improved model, driven by Sollaris Planet Arena fighter Michael Searcy, replaced a lightweight Gaussian electromagnetic rifle with the removal of the guard electron countermeasures to install a resistance-produced, 12-cm caliber Defiance Disintegrator AC; later, a slight modification was made, removing some lasers and replacing them with a large pulse laser.
+
+1 Aubry Larsen: She was in the United States before the Civil War, at the Blackstar Stables of the Solaris Planetary Competition, and then at the Steiner Coliseum, where she was working to protect the other engineers from the attack of her supporters, when the rivalry between Victor Vandergriff and Michael Cersei escalated into a riot on the fifth day after the championship in 3062.
+
+2 Gordon Levi: A pilot for the Dragon Combat Elite Strike Teams during the Battle of Brackett; when Brackets attacked the Dieron in 3068 he drove a Dragon Train to hide the leader of the Internal Security Force.
+
+4 Michael Searcy: After his retirement from the 1st Red Army, he moved to the Sollaris Planet Arena, joined the Black Star Club in support of the Star Federation Force, and after several battles continued to modify his Dragon Torch Raider A.8 and related Dragon Torches Raider B.9 attached In German publications, the name of the Dragon Torcher Raider was translated as Drachenfeuer, production number unchanged.

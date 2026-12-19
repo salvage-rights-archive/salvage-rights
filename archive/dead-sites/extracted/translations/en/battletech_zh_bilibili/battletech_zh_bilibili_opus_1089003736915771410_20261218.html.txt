@@ -1,0 +1,22 @@
+# English translation (machine translation)
+Source file: pages/battletech_zh_bilibili/battletech_zh_bilibili_opus_1089003736915771410_20261218.html
+Title: 【battletech翻译】【战斗机甲】野火（Wildfire）
+Source URL: https://www.bilibili.com/opus/1089003736915771410
+Source language: Chinese (zh)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (2246 characters)
+Translation date: 2026-12-18
+---
+The original text is from the Sarna news network: http://www.sarna.net/wiki/Wildfire, self-translated and edited.
+
+The Crusader, which was born in the same facility as the Neurotropical Interface System, was based on a Crusade Crusaders built in the 1930s, which used a torso cockpit, and was the first aircraft without a head to be built on the same site. It was equipped with a close-range weapon system, lacking any long-rope firepower, which made it highly reliant on heavy armour to withstand attacks and enter effective killing range.
+
+Weight: 65 tons Bottom disc: built-in steel structure, brand unknown) Armor: steel fiber armor: Ferro-Fibrous engine: Magna card 390 power ultralight Magna 390-rated XL) Communication system: brand uncertain) Tracking targeting system: mark uncertainty) Heater: 13 dual-weights Top speed: 95.1 km/h Jump device: unarmed: 1 large pulse laser Large Pulse Laser) 1 medium pulse Laser (Medium Pulse) 1 small pulse pulse tractor Small Pulse (Small Pulse)) 2 pre-locked 2 short-range guides STM SRM-2 2 machine guns 2 Machine Gun (Machine Gun) 4 weapons and weaponry
+
+The main weapon is a set of pulse lasers, which the engineer in the dry-cooler can use to increase the rate of impact of the weapon (i.e. after a normal laser is fired, only waiting for energy recovery, the pulse laser can suspend multiple shots to guarantee life) to overcome various restrictions. After approaching the enemy force, its two pre-locked short-range missiles do not waste any ammunition, and the machine gun can also effectively fight the enemy troops. In defense, the right arm of the fire engine is mounted on the original ammunitions storage facility Cellular Ammunition Storage (E) E. Standards for preventing fire, killing of any kind.
+
+Prototype (Prototype) 7, famous pilot Burke KELL: formerly head of the Star Federation Dark Phantom Project, secretly developing a human brain directly controls the carrier's neural network and virtual reality cockpit (Virtual Reality Piloting Pod), 8, related to the prototype (M1) Prometheus: this test-type was born in the secret factory of the planet Hydr, uses Clan technology to build subjects, and is equipped with a neural direct control system.
+
+1 Unbound contains a large number of errors in the data table of the Unbound series on the tank armour, which does not show the built-in steel chassis, steel fiber armor and superlight engines as detailed on page 73; the head and right arm position of the body for the fatal one-shot designation identifies the anti-missile system and the supply of ammunition, but does not appear in the description of the tank and page 73.
+
+3 In German publications, the name of the field artillery was changed to Feuersturm, meaning Fire Storm, and the production code was changed as P1-FS.
