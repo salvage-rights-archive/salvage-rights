@@ -16,13 +16,16 @@ import {
   armoryState,
   armoryTypes,
   armoryUrl,
-  armoryWiring,
+  armoryWords,
 } from "./armories";
 import { Fields } from "./ArchaeologyEntries";
 import type { Field } from "./ArchaeologyEntries";
 import { BayEmblem } from "./ArchaeologyTiles";
+import ChassisList from "./ChassisList";
+import { countText } from "./chassis-groups";
+import { armoryUnits, groupFanUnits } from "./fan-units";
 import TitleGroups from "./TitleGroups";
-import { StateMark, wiringWords } from "./WiringMark";
+import { StateMark } from "./WiringMark";
 import "../classic.scss";
 import "./fan-tro.scss";
 
@@ -62,20 +65,21 @@ export default function Solaris7ArmoryPage() {
     { label: "Owner", value: armoryOwner(row) },
     { label: "Status", value: "No longer online" },
     { label: "Original address", value: armoryUrl(row) },
-    { label: "In our games", value: wiringWords(armoryWiring()) },
+    { label: "In our games", value: armoryWords(row) },
   ];
   const types = armoryTypes(row);
+  const built = groupFanUnits(armoryUnits(row[0]));
   return (
     <div className="sr-page ft-page">
       <Link className="bt-back" to={ARMORIES_HOME}>
         <span aria-hidden="true">&larr; </span>Armories
       </Link>
       <div className="ft-banner">
-        <BayEmblem author={armoryName(row)} state={armoryState()} />
+        <BayEmblem author={armoryName(row)} state={armoryState(row)} />
         <div>
           <div className="ft-headed">
             <h1>{armoryName(row)}</h1>
-            <StateMark state={armoryState()} />
+            <StateMark state={armoryState(row)} detail={armoryWords(row)} />
           </div>
           <p className="ft-banner__meta">{`Offline · ${armoryMeta(row)}`}</p>
         </div>
@@ -97,6 +101,15 @@ export default function Solaris7ArmoryPage() {
         </p>
         <Fields fields={fields} />
       </section>
+      {built.length > 0 && (
+        <section aria-labelledby="ft-armory-built">
+          <h2 id="ft-armory-built">Built here</h2>
+          <p>
+            {`${countText(built)}. A link opens a preview: nothing is saved until you press Save. None of these is OFFICIAL.`}
+          </p>
+          <ChassisList groups={built} noun="chassis" />
+        </section>
+      )}
       <section aria-labelledby="ft-armory-designs">
         <h2 id="ft-armory-designs">What is there</h2>
         <ul className="ft-key" aria-labelledby="ft-armory-designs">

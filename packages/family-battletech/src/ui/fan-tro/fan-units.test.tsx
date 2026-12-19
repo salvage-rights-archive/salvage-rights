@@ -1,14 +1,15 @@
 // One entry for each chassis wherever fan units are listed (chassis-groups.ts), and the page that lists every maker's.
-import { cleanup, render, screen, within } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
 import { PLEIADES_WITHOUT_CARD } from "../../data/fan-tro-wiring";
 import { SOLARIS7_BAYS } from "../../data/solaris7-bays";
 import AsFanMade from "../as/AsFanMade";
+import ChassisList from "./ChassisList";
 import FanUnitsPage from "./FanUnitsPage";
 import { countText, groupByChassis } from "./chassis-groups";
-import { FAN_UNITS, entryName, groupFanUnits, optionLabel } from "./fan-units";
+import { FAN_UNITS, SOLARIS7_MAKER, entryName, groupFanUnits, optionLabel } from "./fan-units";
 import type { FanUnit } from "./fan-units";
 import { SAMPSON_DESIGNS } from "../../data/archaeology-sampson";
 import { sampsonUnitsOf } from "./sampson-records";
@@ -16,6 +17,8 @@ import { sampsonUnitsOf } from "./sampson-records";
 afterEach(cleanup);
 
 const GROUPS = groupFanUnits(FAN_UNITS);
+/** The makers' units without the armories' hundreds. */
+const MAKERS = groupFanUnits(FAN_UNITS.filter((one) => one.maker !== SOLARIS7_MAKER));
 const unit = (over: Partial<FanUnit>): FanUnit => ({ chassis: "Atlas", type: "'Mech", mass: "100 t", id: "a", name: "Atlas A", model: "A", maker: "One", about: "/", editor: "/", wiring: [], ...over });
 
 describe("the chassis rule", () => {
@@ -39,7 +42,7 @@ describe("the chassis rule", () => {
   });
 
   it("groups the app's fan units, and keeps chassis of another name or tonnage apart", () => {
-    const several = GROUPS.filter((group) => group.models.length > 1);
+    const several = MAKERS.filter((group) => group.models.length > 1);
     expect(several.map((group) => [group.chassis, group.type, group.models.length])).toEqual([
       ["Avenger", "Vehicle", 5],
       ["Arrow II", "Aerospace fighter", 2],
@@ -61,9 +64,9 @@ describe("the chassis rule", () => {
       ["Buttress", "Transforming unit", 2],
       ["Moat", "Transforming unit", 2],
     ]);
-    expect(GROUPS.filter((group) => group.chassis === "Black Widow").map((group) => group.mass)).toEqual(["75 t", "50 t"]);
+    expect(MAKERS.filter((group) => group.chassis === "Black Widow").map((group) => group.mass)).toEqual(["75 t", "50 t"]);
     expect(new Set(FAN_UNITS.map((one) => one.id)).size).toBe(FAN_UNITS.length);
-    for (const group of several) expect([group.chassis, new Set(group.models.map((one) => one.model)).size]).toEqual([group.chassis, group.models.length]);
+    for (const group of GROUPS) expect([group.chassis, new Set(group.models.map((one) => optionLabel(one, group))).size]).toEqual([group.chassis, group.models.length]);
   });
 
   it("gives no chassis two entries on the Sampson site page", () => {
@@ -89,12 +92,20 @@ describe("the chassis rule", () => {
 describe("All fan units", () => {
   const show = () => render(<MemoryRouter><FanUnitsPage /></MemoryRouter>);
 
-  it("lists every chassis once and opens every model of it", async () => {
-    const user = userEvent.setup();
+  it("lists every chassis once, the first 60 of a type until the player asks for more", () => {
     show();
-    expect(screen.getAllByRole("heading", { level: 3 }).map((node) => node.textContent).sort()).toEqual(GROUPS.map(entryName).sort());
     expect(screen.getByRole("status").textContent).toBe(`${countText(GROUPS)}.`);
-    for (const group of GROUPS.filter((one) => one.models.length > 1)) {
+    const entries = () => screen.getAllByRole("heading", { level: 3 });
+    expect(entries().length).toBeLessThan(GROUPS.length);
+    for (let more = screen.queryByRole("button", { name: /^Show more/ }); more !== null; more = screen.queryByRole("button", { name: /^Show more/ })) fireEvent.click(more);
+    expect(entries().map((node) => node.textContent).sort()).toEqual(GROUPS.map(entryName).sort());
+  }, 60_000);
+
+  it("opens every model of a chassis", async () => {
+    const user = userEvent.setup();
+    render(<MemoryRouter><ChassisList groups={MAKERS} noun="chassis" /></MemoryRouter>);
+    for (const more of screen.queryAllByRole("button", { name: /^Show more/ })) fireEvent.click(more);
+    for (const group of MAKERS.filter((one) => one.models.length > 1)) {
       const choice = screen.getByRole("combobox", { name: `${group.chassis} ${group.type === "Transforming unit" ? "mode" : "model"}` });
       for (const one of group.models) {
         await user.selectOptions(choice, one.id);

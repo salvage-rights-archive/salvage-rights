@@ -1,11 +1,13 @@
 // The armories of the old Solaris7 site: the lists of designs players kept in their own armories. Links, lines, marks and the bay match, built from the
 // light index (data/solaris7-armories.ts). The designs themselves are loaded by an armory's own page.
-import { wiringState } from "../../data/fan-tro-wiring";
+import { familyState, wiringState } from "../../data/fan-tro-wiring";
 import type { Wiring, WiringState } from "../../data/fan-tro-wiring";
 import { ARMORY_TYPES, SOLARIS7_ARMORIES } from "../../data/solaris7-armories";
 import type { ArmoryRow, ArmoryType } from "../../data/solaris7-armories";
 import { SOLARIS7_AUTHOR_BAYS } from "../../data/solaris7-bays";
+import { SOLARIS7_BUILT } from "../../data/solaris7-units";
 import { SOLARIS7_HOME } from "./archaeology";
+import { wiringWords } from "./WiringMark";
 
 export const ARMORIES_HOME = `${SOLARIS7_HOME}/armories`;
 export const armoryHref = (key: string): string => `${SOLARIS7_HOME}/armory?id=${encodeURIComponent(key)}`;
@@ -21,12 +23,27 @@ export const armoryCount = (row: ArmoryRow): number => row[5].reduce((sum, count
 export const armoryTypes = (row: ArmoryRow): [ArmoryType, number][] =>
   ARMORY_TYPES.flatMap((type, i): [ArmoryType, number][] => ((row[5][i] ?? 0) > 0 ? [[type, row[5][i] ?? 0]] : [])).sort((a, b) => b[1] - a[1]);
 
-/** Nothing from an armory is in a game: the same two games every lead lists, both not yet. */
-export const armoryWiring = (): Wiring => [
-  { game: "Classic", wired: false },
-  { game: "Alpha Strike", wired: false },
-];
-export const armoryState = (): WiringState => wiringState(armoryWiring());
+/** How many of the list's designs are in each game, and how many more are built that the saved list does not have. */
+const armoryBuilt = (row: ArmoryRow) => SOLARIS7_BUILT[row[0]] ?? ([0, 0, 0] as const);
+/** In a game only when every design of the list is. */
+export const armoryWiring = (row: ArmoryRow): Wiring => {
+  const [classic, alphaStrike] = armoryBuilt(row);
+  return [
+    { game: "Classic", wired: classic >= armoryCount(row) },
+    { game: "Alpha Strike", wired: alphaStrike >= armoryCount(row) },
+  ];
+};
+/** Green when every design is in every game, yellow when some are, orange when none is. */
+export const armoryState = (row: ArmoryRow): WiringState => (armoryBuilt(row).every((count) => count === 0) ? "none" : wiringState(armoryWiring(row)) === "all" ? "all" : "some");
+export const armoriesState = (rows: readonly ArmoryRow[] = SOLARIS7_ARMORIES): WiringState => familyState(rows.map(armoryState));
+/** "Classic: 12 of 45 designs. Alpha Strike: 11 of 45 designs." */
+export const armoryWords = (row: ArmoryRow): string => {
+  const total = `${String(armoryCount(row))} ${armoryCount(row) === 1 ? "design" : "designs"}`;
+  const [classic, alphaStrike, unlisted] = armoryBuilt(row);
+  if (armoryState(row) === "none") return wiringWords(armoryWiring(row));
+  const more = unlisted === 0 ? "" : ` Also built: ${String(unlisted)} that the saved list does not have.`;
+  return `Classic: ${String(classic)} of ${total}. Alpha Strike: ${String(alphaStrike)} of ${total}.${more}`;
+};
 
 export const armoryMeta = (row: ArmoryRow): string => {
   const count = armoryCount(row);
@@ -48,7 +65,7 @@ export function armoryTotals(rows: readonly ArmoryRow[] = SOLARIS7_ARMORIES) {
 }
 
 export const ARMORY_BLURB =
-  "These are the lists of designs players kept in their own armories on the old site. Some are variants of official units. Nothing from them is built yet.";
+  "These are the lists of designs players kept in their own armories on the old site. Some are variants of official units. The 'Mechs whose archived page or builder file tells the whole design, and weighs what it should, are built: an armory's page lists them.";
 
 export const armoryTotalLine = (totals: ReturnType<typeof armoryTotals>): string =>
   `${String(totals.armories)} armories. ${totals.designs.toLocaleString("en-US")} designs: ${totals.byType.map(([type, n]) => `${type} ${n.toLocaleString("en-US")}`).join(", ")}.`;

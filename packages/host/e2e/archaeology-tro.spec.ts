@@ -44,6 +44,7 @@ test("the Archaeology-TRO opens site by site and bay by bay, clean in both theme
     lead: "/battletech/fan-tros/archaeology/site?id=iscs",
     leadWithBay: "/battletech/fan-tros/archaeology/site?id=geo-lonewolf",
     fanon: "/battletech/fan-tros/archaeology/site?id=fanonwiki",
+    armoryBuilt: "/battletech/fan-tros/archaeology/solaris7/armory?id=new-1610",
   };
   for (const theme of ["Light", "Dark"]) {
     await page.goto(`${DEV}/settings`);
@@ -196,6 +197,26 @@ test("a new Pleiades 'Mech, vehicle and suit each open their record sheet and th
     await page.getByRole("link", { name: `${name}: Open in Classic` }).click();
     await expect(page.getByText(/is not saved yet/)).toBeVisible();
   }
+});
+
+// A player's 'Mech from an armory of the old Solaris7 site: its unit file is loaded when one of its three pages opens.
+test("a Solaris7 armory's 'Mech opens its record sheet, its editor preview and its Alpha Strike card", async ({ page }, info) => {
+  const open = async (link: string) => {
+    await page.goto(`${DEV}/battletech/fan-tros/units`);
+    await page.getByRole("searchbox").fill("pisces solaris7");
+    await page.getByRole("combobox", { name: "Pisces model" }).selectOption("PIC-XII Configuration Electronic");
+    await page.getByRole("link", { name: `Pisces PIC-XII Configuration Electronic: ${link}` }).click();
+  };
+  await open("Record sheet");
+  await expect(page.getByRole("heading", { level: 1, name: "Pisces PIC-XII Configuration Electronic record sheet" })).toBeVisible();
+  await page.locator("svg").first().waitFor();
+  await page.screenshot({ path: info.outputPath("solaris7-sheet.png"), fullPage: true });
+  await open("Open");
+  await expect(page.getByText(/is not saved yet/)).toBeVisible();
+  await page.screenshot({ path: info.outputPath("solaris7-editor.png"), fullPage: true });
+  await open("Alpha Strike card");
+  await expect(page.getByRole("heading", { level: 1, name: /Pisces/ })).toBeVisible();
+  await page.screenshot({ path: info.outputPath("solaris7-card.png"), fullPage: true });
 });
 
 // The reverse OmniMech (docs/house-rule-reverse-omnimech.md): one sheet for each power pack, and the editor's panel trades them.

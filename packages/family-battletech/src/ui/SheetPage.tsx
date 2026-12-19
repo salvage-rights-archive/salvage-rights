@@ -15,6 +15,7 @@ import { pleiadesOmniOf } from "../rules/pleiades-designs";
 import { homebrewDesignOf } from "../rules/homebrew-designs";
 import { teamSampleSpecOf } from "../data/team-samples";
 import { teamSampleRecordOf } from "../rules/team-samples";
+import { solaris7MechOf } from "../rules/solaris7-units";
 import RecordBoundary from "./RecordBoundary";
 import RecordSheet from "./sheet/RecordSheet";
 import { printHint, QuirksInPlayBox } from "./sheet/QuirkPage";
@@ -73,7 +74,11 @@ function SheetLoader() {
           if (omni !== undefined) showOmni(omni.chassis, omni.configurationId);
           else if (spec?.family === "mech") setLoaded({ state: "ready", catalog, record: homebrewDesignOf(id, DEFAULT_EDITION, catalog) as MechRecord });
           else if (team?.family === "mech" && team.recordSheet === true) setLoaded({ state: "ready", catalog, record: teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as MechRecord });
-          else setLoaded({ state: "missing" });
+          else {
+            const record = await solaris7MechOf(id, DEFAULT_EDITION, catalog);
+            if (!live) return;
+            setLoaded(record === undefined ? { state: "missing" } : { state: "ready", catalog, record });
+          }
         } else if (entry.chassis) showOmni(entry.chassis);
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", catalog, record: entry.record });

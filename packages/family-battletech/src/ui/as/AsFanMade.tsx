@@ -37,6 +37,22 @@ function ChassisRow({ group }: { group: ChassisGroup<FanUnit> }) {
   );
 }
 
+function Maker({ name, groups }: (typeof MAKERS)[number]) {
+  const [opened, setOpened] = useState(false);
+  return (
+    <details onToggle={(event) => setOpened((was) => was || event.currentTarget.open)}>
+      <summary>{`${name} (${countText(groups)})`}</summary>
+      {opened && (
+        <ul className="bt-list">
+          {groups.map((group) => (
+            <ChassisRow key={group.key} group={group} />
+          ))}
+        </ul>
+      )}
+    </details>
+  );
+}
+
 export default function AsFanMade() {
   return (
     <section className="bt-section" aria-labelledby="as-fan-made">
@@ -46,14 +62,7 @@ export default function AsFanMade() {
         your forces and Aces games can use it. Never OFFICIAL.
       </p>
       {MAKERS.map((maker) => (
-        <details key={maker.name}>
-          <summary>{`${maker.name} (${countText(maker.groups)})`}</summary>
-          <ul className="bt-list">
-            {maker.groups.map((group) => (
-              <ChassisRow key={group.key} group={group} />
-            ))}
-          </ul>
-        </details>
+        <Maker key={maker.name} {...maker} />
       ))}
     </section>
   );

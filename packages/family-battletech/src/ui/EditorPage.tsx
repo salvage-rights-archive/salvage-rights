@@ -10,6 +10,7 @@ import { pleiadesOmniOf } from "../rules/pleiades-designs";
 import { homebrewDesignOf } from "../rules/homebrew-designs";
 import { teamSampleRecordOf } from "../rules/team-samples";
 import { teamSampleSpecOf } from "../data/team-samples";
+import { solaris7MechOf } from "../rules/solaris7-units";
 import { asksLevels, baseOf, gameBase, gameOfPath, listsOpen, namesEras, RULESETS, rulesetOf } from "../data/rulesets";
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import type { ChangeEvent, CSSProperties, ReactNode } from "react";
@@ -475,7 +476,11 @@ function EditorLoader() {
             if (team?.family === "mech") {
               const record = teamSampleRecordOf(id, DEFAULT_EDITION, catalog) as MechRecord;
               setLoaded({ state: "ready", storage, catalog, doc: withLevel(record, catalog), unsaved: true });
-            } else setLoaded({ state: "missing" });
+            } else {
+              const armory = await solaris7MechOf(id, DEFAULT_EDITION, catalog);
+              if (!live) return;
+              setLoaded(armory === undefined ? { state: "missing" } : { state: "ready", storage, catalog, doc: withLevel(armory, catalog), unsaved: true });
+            }
           }
         } else if (entry.chassis) setLoaded({ state: "ready", storage, catalog, doc: entry.chassis });
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });

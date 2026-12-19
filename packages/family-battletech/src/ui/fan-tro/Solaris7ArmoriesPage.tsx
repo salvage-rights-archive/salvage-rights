@@ -2,7 +2,7 @@
 import { Link } from "react-router";
 import { ARMORY_TYPES, SOLARIS7_ARMORIES } from "../../data/solaris7-armories";
 import { SOLARIS7_HOME } from "./archaeology";
-import { ARMORY_BLURB, armoryHref, armoryMeta, armoryName, armoryOwner, armoryState, armoryTotalLine, armoryTotals, armoryTypes } from "./armories";
+import { ARMORY_BLURB, armoriesState, armoryHref, armoryMeta, armoryName, armoryOwner, armoryState, armoryTotalLine, armoryTotals, armoryTypes } from "./armories";
 import { BayEmblem } from "./ArchaeologyTiles";
 import TileBrowser from "./TileBrowser";
 import type { BrowsableTile } from "./TileBrowser";
@@ -15,8 +15,8 @@ const TILES: readonly BrowsableTile[] = SOLARIS7_ARMORIES.map((row) => ({
   to: armoryHref(row[0]),
   name: armoryName(row),
   meta: `${armoryOwner(row)} · ${armoryMeta(row)}`,
-  emblem: <BayEmblem author={armoryName(row)} state={armoryState()} />,
-  state: armoryState(),
+  emblem: <BayEmblem author={armoryName(row)} state={armoryState(row)} />,
+  state: armoryState(row),
   search: `${armoryName(row)} ${armoryOwner(row)}`.toLowerCase(),
   kinds: armoryTypes(row).map(([type]) => type),
 }));
@@ -29,7 +29,7 @@ export default function Solaris7ArmoriesPage() {
       </Link>
       <div className="ft-headed">
         <h1 id="ft-armories-title">Armories from the old site</h1>
-        <StateMark state={armoryState()} />
+        <StateMark state={armoriesState()} />
       </div>
       <p>{ARMORY_BLURB}</p>
       <p>

@@ -4,7 +4,8 @@ import { MemoryRouter } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
 import { SOLARIS7_AUTHOR_BAYS } from "../../data/solaris7-bays";
 import { ARMORY_TYPES, SOLARIS7_ARMORIES } from "../../data/solaris7-armories";
-import { armoryArchive, armoryBay, armoryCount, armoryHref, armoryState, armoryTotalLine, armoryTotals, armoryTypes } from "./armories";
+import { SOLARIS7_BUILT, SOLARIS7_UNITS } from "../../data/solaris7-units";
+import { armoriesState, armoryArchive, armoryBay, armoryCount, armoryHref, armoryState, armoryTotalLine, armoryTotals, armoryTypes, armoryWords } from "./armories";
 import Solaris7ArmoriesPage from "./Solaris7ArmoriesPage";
 import Solaris7ArmoryPage from "./Solaris7ArmoryPage";
 import Solaris7Page from "./Solaris7Page";
@@ -44,8 +45,29 @@ describe("The armories of the old Solaris7 site", () => {
     }
   });
 
-  it("marks every armory with the orange X from the wiring code", () => {
-    expect(armoryState()).toBe("none");
+  it("marks an armory green only when every design of its list is in both games, yellow when some are, orange when none is", () => {
+    for (const row of SOLARIS7_ARMORIES) {
+      const [classic, alphaStrike, unlisted] = SOLARIS7_BUILT[row[0]] ?? [0, 0, 0];
+      expect([row[0], alphaStrike <= classic && classic <= armoryCount(row)]).toEqual([row[0], true]);
+      expect([row[0], armoryState(row)]).toEqual([row[0], classic + unlisted === 0 ? "none" : alphaStrike === armoryCount(row) ? "all" : "some"]);
+      // A mark other than orange has units to show for it, and no unit's armory is left orange.
+      expect([row[0], SOLARIS7_UNITS.some((unit) => unit[5].includes(row[0]))]).toEqual([row[0], classic + unlisted > 0]);
+    }
+    expect(new Set(SOLARIS7_ARMORIES.map((row) => armoryState(row)))).toEqual(new Set(["all", "some", "none"]));
+    expect(armoriesState()).toBe("some");
+    const keys = new Set(SOLARIS7_ARMORIES.map((row) => row[0]));
+    expect(SOLARIS7_UNITS.flatMap((unit) => unit[5]).filter((key) => !keys.has(key))).toEqual([]);
+  });
+
+  it("lists an armory's built units on its page, with the count in each game", () => {
+    const row = SOLARIS7_ARMORIES.find((one) => armoryState(one) === "some");
+    if (row === undefined) throw new Error("no armory with some built");
+    show(Solaris7ArmoryPage, armoryHref(row[0]));
+    const part = screen.getByRole("region", { name: "Built here" });
+    const unit = SOLARIS7_UNITS.find((one) => one[5].includes(row[0]));
+    expect(within(part).getAllByRole("link").map((link) => link.getAttribute("href")).join(" ")).toContain("solaris7-");
+    expect(unit).toBeDefined();
+    expect(screen.getAllByText(armoryWords(row)).length).toBeGreaterThan(0);
   });
 
   it("links Thunder's armories to Thunder's bay", () => {
@@ -96,7 +118,7 @@ describe("The armories of the old Solaris7 site", () => {
   });
 
   it("opens an armory on a page of its own with the archived copy, the counts and its designs by type", async () => {
-    const row = SOLARIS7_ARMORIES[0];
+    const row = SOLARIS7_ARMORIES.find((one) => armoryState(one) === "none");
     if (row === undefined) return;
     show(Solaris7ArmoryPage, armoryHref(row[0]));
     expect(screen.getByRole("heading", { level: 1 }).textContent).toBe(row[1]);

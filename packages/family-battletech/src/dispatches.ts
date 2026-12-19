@@ -8,6 +8,12 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-19",
     kind: "added",
+    title: "Solaris7: 678 designs from the old armories are playable",
+    text: "We have built 678 of the players' own 'Mechs from the old Solaris7 armories, 815 units with their variants. All are in Classic, and all but six have an Alpha Strike card. Find them under All fan units in the Fan TROs, in the fan-made list on the Alpha Strike home page, and on the pages of 101 armories. Each names its designer where the old site did. For 128 units the source names nobody; if one is yours, tell us. Where the page did not give the slots, we placed the equipment ourselves, and a note on the unit says so. The note also tells you when a design has no year or breaks a rule. We left out designs that did not come to their weight, did not fit, or used items we could not identify. Vehicles, fighters and the rest are not built yet.",
+  },
+  {
+    date: "2026-12-19",
+    kind: "added",
     title: "Open the files of the old 'Mech builders",
     text: "If you still have designs from Heavy Metal Pro (.hmp), The Drawing Board (.dbm), Solaris Skunk Werks (.ssw), or the builders that wrote .bmi, .bmc and .mek files, you can bring them in. Use the 'Mech file import on the Classic BattleTech home page. The design opens in the editor with its armor, its equipment and every slot where the file has it. Some rare item numbers we could not identify: they keep their slots, and a note tells you which to replace. An OmniMech comes in with its first configuration. Heavy Metal Vehicle and Heavy Metal Aero files cannot be read yet.",
   },

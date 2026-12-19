@@ -506,6 +506,8 @@
 // A chassis on the page of all fan units: its name and maker, its model to choose, its links.
 .ft-chassis {
   display: grid;
+  // A long model name in the chooser must not widen the page.
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--sr-space-2);
   padding: var(--sr-space-3);
   background: var(--sr-surface);
@@ -515,6 +517,7 @@
   h3,
   p {
     margin: 0;
+    overflow-wrap: anywhere;
   }
 }
 

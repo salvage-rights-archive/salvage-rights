@@ -18,6 +18,7 @@ import { sampsonAeroOf } from "../../rules/sampson-aero";
 import { aeroConversionDraft, convertAero } from "../../rules/as-convert-aero";
 import { teamSampleSpecOf } from "../../data/team-samples";
 import { teamSampleCardOf } from "../../rules/team-samples";
+import { solaris7MechOf, solaris7UnitOf } from "../../rules/solaris7-units";
 import { formatDamage, formatMove, formatSpecials, newAsUnit, parseDamage, parseMove, parseSpecials, unitFindings, unitTitle } from "../../rules/as-unit";
 import type { AsDamage, AsUnit, AsUnitQuirk } from "../../rules/as-unit";
 import { quirkFindings, quirkName } from "../../rules/as-quirks";
@@ -302,6 +303,12 @@ export default function AsUnitPage() {
               const conversion = spec!.family === "vehicle" ? convertClassicVehicle(record as VehicleRecord, catalog) : convertClassicMech(record as MechRecord, catalog);
               setLoaded({ state: "ready", storage, unit: conversionDraft(record, conversion, id, new Date().toISOString()), isNew: true, review: true });
             }
+          } else if (solaris7UnitOf(id) !== undefined) {
+            const catalog = await loadCatalog();
+            const record = await solaris7MechOf(id, DEFAULT_EDITION, catalog);
+            if (!live) return;
+            if (record === undefined) setLoaded({ state: "missing" });
+            else setLoaded({ state: "ready", storage, unit: conversionDraft(record, convertClassicMech(record, catalog), id, new Date().toISOString()), isNew: true, review: true });
           } else setLoaded({ state: "missing" });
         } else if (!entry.unit) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
         else setLoaded({ state: "ready", storage, unit: entry.unit, isNew: false });

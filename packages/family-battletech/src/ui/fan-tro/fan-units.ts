@@ -6,10 +6,13 @@ import { PLEIADES_DESIGNS, pleiadesChassisId, pleiadesConfigurationId, pleiadesD
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
 import { PLEIADES_SUITS } from "../../data/pleiades-suits";
 import type { PleiadesSuitSpec } from "../../data/pleiades-suits";
+import { SOLARIS7_UNITS } from "../../data/solaris7-units";
+import type { Solaris7UnitRow } from "../../data/solaris7-units";
 import { TEAM_SAMPLES } from "../../data/team-samples";
 import type { TeamSampleSpec } from "../../data/team-samples";
 import { editorHref, sheetHref } from "../aero/routes";
 import { FAN_TRO_HOME, siteHref } from "./archaeology";
+import { ARMORIES_HOME, armoryHref } from "./armories";
 import { groupByChassis, massText } from "./chassis-groups";
 import type { ChassisGroup, ChassisKey } from "./chassis-groups";
 import { SAMPSON_UNITS } from "./sampson-records";
@@ -121,7 +124,34 @@ const sampsonUnit = ({ chassis, type, mass, id, name, model, by, editor, sheet, 
   ],
 });
 
-export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...[...PLEIADES_DESIGNS, ...PLEIADES_SUITS].map(pleiadesUnit), ...TEAM_SAMPLES.map(teamUnit)];
+/** A player's own 'Mech from an armory of the old Solaris7 site (rules/solaris7-units.ts). */
+export const SOLARIS7_MAKER = "Solaris7 armories";
+function solaris7Unit([id, chassis, model, tons, by, armories, card]: Solaris7UnitRow): FanUnit {
+  const name = `${chassis} ${model}`.trim();
+  const query = `id=${encodeURIComponent(id)}`;
+  return {
+    chassis,
+    type: "'Mech",
+    mass: massText(tons),
+    id,
+    name,
+    model: modelOf({ model, name }),
+    maker: SOLARIS7_MAKER,
+    about: armories[0] === undefined ? ARMORIES_HOME : armoryHref(armories[0]),
+    ...(by === "" ? {} : { by }),
+    editor: `${PAGES.mech.editor}?${query}`,
+    sheet: `${PAGES.mech.sheet}?${query}`,
+    ...(card === 1 ? { card: cardHref(id) } : {}),
+    wiring: [
+      { game: "Classic", wired: true },
+      { game: "Alpha Strike", wired: card === 1 },
+    ],
+  };
+}
+/** An armory's designs that are built, in the order of their names. */
+export const armoryUnits = (key: string): FanUnit[] => SOLARIS7_UNITS.filter((row) => row[5].includes(key)).map(solaris7Unit);
+
+export const FAN_UNITS: readonly FanUnit[] = [...SAMPSON_UNITS.map(sampsonUnit), ...[...PLEIADES_DESIGNS, ...PLEIADES_SUITS].map(pleiadesUnit), ...TEAM_SAMPLES.map(teamUnit), ...SOLARIS7_UNITS.map(solaris7Unit)];
 export const FAN_MAKERS: readonly string[] = [...new Set(FAN_UNITS.map((unit) => unit.maker))];
 
 export const groupFanUnits = (units: readonly FanUnit[]): ChassisGroup<FanUnit>[] => groupByChassis(units, (unit) => unit);
